@@ -1,0 +1,192 @@
+{
+  "okf_version": "0.3",
+  "slug": "eu-cloud-uk",
+  "title": "United Kingdom Sovereign Cloud & DCs",
+  "dimension": "European Sovereign Cloud & Private DCs",
+  "url": "https://nubenetes.com/eu-cloud-uk/",
+  "resource_count": 13,
+  "fresh_2025_2026_count": 13,
+  "top_tags": [
+    "[EMERGING]",
+    "[SOVEREIGN-EU]",
+    "[GPU]"
+  ],
+  "resources": [
+    {
+      "title": "ANS Group UK Sovereign Cloud and Digital Transformation",
+      "url": "https://www.ans.co.uk",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Manchester-headquartered British cloud and G-Cloud public-sector specialist providing UK-sovereign private cloud, Kubernetes, and security-cleared managed operations for NHS and local government."
+    },
+    {
+      "title": "Brightbox UK Enterprise Cloud",
+      "url": "https://www.brightbox.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Independent British cloud infrastructure pioneer built for high-availability UK data residency, predictable multi-zone British IaaS, and official Terraform provider automation."
+    },
+    {
+      "title": "Civo UK Sovereign Cloud and Managed Kubernetes",
+      "url": "https://www.civo.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Fast-provisioning UK-headquartered Kubernetes and RelaxAI cloud offering dedicated UK Sovereign environments, predictable transparent pricing with generous included egress, and NVIDIA GPU workloads."
+    },
+    {
+      "title": "Crown Hosting Data Centres (UK Cabinet Office and Ark JV)",
+      "url": "https://www.crownhostingdc.co.uk",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Joint venture between the UK Cabinet Office and Ark Data Centres providing high-efficiency, security-cleared sovereign colocation halls for UK central government departments and public bodies."
+    },
+    {
+      "title": "Equinix UK Data Centers (London Docklands, Slough and Manchester)",
+      "url": "https://www.equinix.com/data-centers/europe-colocation/united-kingdom-colocation/london-data-centers",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Neutral British colocation network spanning the Slough Trading Estate low-latency cluster, London Docklands, and Manchester regional resilience nodes."
+    },
+    {
+      "title": "LINX: London Internet Exchange",
+      "url": "https://www.linx.net",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "One of the world's premier member-owned Internet exchanges with dual independent London peering LANs plus Manchester and Scotland IXPs powering UK sovereign cloud traffic."
+    },
+    {
+      "title": "Pulsant UK Edge and Private Cloud",
+      "url": "https://www.pulsant.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Regional UK data center network (12+ facilities across England and Scotland) combining sovereign private cloud, disaster recovery, and low-latency national interconnection."
+    },
+    {
+      "title": "Redcentric UK Public Sector and NHS Sovereign Cloud",
+      "url": "https://www.redcentricplc.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "UK-listed managed cloud and HSCN health-network specialist delivering G-Cloud compliant sovereign IaaS, disaster recovery, and British public-sector hosting across owned UK data centers."
+    },
+    {
+      "title": "Telehouse London Docklands Campus (North, West and South)",
+      "url": "https://www.telehouse.net",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Europe's most densely interconnected London Docklands colocation complex hosting LINX primary switches, global subsea landings, and low-latency British financial infrastructure."
+    },
+    {
+      "title": "UK FCA Operational Resilience Framework",
+      "url": "https://www.fca.org.uk/firms/operational-resilience",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Financial Conduct Authority rulebook mandating impact tolerances, Critical Third Party risk governance, and tested multi-provider cloud exit plans for UK financial institutions."
+    },
+    {
+      "title": "UK G-Cloud Framework Buyers and Procurement Guide",
+      "url": "https://www.gov.uk/guidance/g-cloud-buyers-guide",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Official UK Government Digital Marketplace framework enabling compliant public-sector procurement across British and European cloud hosting, SaaS, and sovereign support vendors."
+    },
+    {
+      "title": "UK ICO: UK GDPR Official Guidance and Resources",
+      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Information Commissioner's Office reference governing post-Brexit UK data protection, international data transfer agreements (IDTA), and EU–UK adequacy compliance."
+    },
+    {
+      "title": "UK NCSC Cloud Security Guidance (14 Cloud Principles)",
+      "url": "https://www.ncsc.gov.uk/collection/cloud",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Authoritative National Cyber Security Centre framework defining encryption, data-in-transit, personnel vetting, and legal jurisdiction assessments for UK government and regulated enterprises."
+    }
+  ]
+}

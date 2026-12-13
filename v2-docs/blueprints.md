@@ -1,0 +1,897 @@
+---
+type: architecture-gallery
+okf_version: "0.3"
+name: "Nubenetes Visual Architecture Blueprints Gallery"
+trust: verified
+freshness: active
+description: "Interactive visual catalog of all 57 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints."
+---
+
+# Visual Architecture Blueprints Gallery
+
+!!! info "57 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks"
+    Browse and filter all **57 Nubenetes vector SVG blueprints** by cloud ecosystem, engineering role, or domain track. Every card links directly to its full **Category Deep Dive** (comparison matrix, YAML/CLI patterns, and HTTP-200 official references), full-resolution vector SVG, and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
+
+<div class="nb-bp-gallery" markdown="0">
+<div class="nb-bp-gallery-controls">
+<div class="nb-bp-controls-top">
+<div class="v2-search-wrapper">
+<label for="nb-bp-search" class="visually-hidden">Filter architecture blueprints</label>
+<input id="nb-bp-search" type="search" class="v2-search-input" placeholder="Search blueprints (e.g. CAF, WAF, eBPF, RAG, Karpenter, DORA)..." autocomplete="off" />
+<kbd class="v2-shortcut-hint" aria-hidden="true">/</kbd>
+</div>
+<div class="v2-sort-group">
+<label for="nb-bp-track" class="v2-sort-label">Track</label>
+<select id="nb-bp-track" class="v2-sort-select">
+<option value="all" selected>All 7 Tracks</option>
+<option value="1">1. Foundations, Kubernetes and Multi-Cloud Security (12)</option>
+<option value="2">2. Kubernetes Virtualization, Multi-Cluster, Storage and Resilience (8)</option>
+<option value="3">3. AI Engineering, Agentic Architectures and RAG (10)</option>
+<option value="4">4. Infrastructure as Code, GitOps and Platform Engineering (11)</option>
+<option value="5">5. Observability and AIOps (4)</option>
+<option value="6">6. APIs, Messaging, Streaming and Enterprise Integration (10)</option>
+<option value="7">7. AI-Era Delivery, Methodologies and Engineering Roles (2)</option>
+</select>
+</div>
+</div>
+<div class="nb-bp-pill-row" role="group" aria-label="Filter blueprints by Cloud or Role">
+<button type="button" class="nb-bp-pill active" data-bp-filter="all" aria-pressed="true">All Blueprints</button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Azure" aria-pressed="false">Azure</button>
+<button type="button" class="nb-bp-pill" data-bp-filter="AWS" aria-pressed="false">AWS</button>
+<button type="button" class="nb-bp-pill" data-bp-filter="GCP" aria-pressed="false">GCP</button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; CNCF" aria-pressed="false">Kubernetes &amp; CNCF</button>
+<button type="button" class="nb-bp-pill" data-bp-filter="EU Sovereign &amp; On-Prem" aria-pressed="false">EU Sovereign &amp; On-Prem</button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Platform &amp; IaC" aria-pressed="false">Platform &amp; IaC</button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; SRE" aria-pressed="false">Kubernetes &amp; SRE</button>
+<button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" aria-pressed="false">AI &amp; MLOps</button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" aria-pressed="false">Security &amp; Governance</button>
+<button type="button" class="nb-bp-pill" data-bp-filter="FinOps &amp; Strategy" aria-pressed="false">FinOps &amp; Strategy</button>
+</div>
+<div class="v2-filter-stats">
+<span class="v2-stats-summary">Showing <strong id="nb-bp-visible">57</strong> of <strong>57</strong> blueprints</span>
+<button type="button" id="nb-bp-reset" class="v2-reset-btn" hidden>Reset filters</button>
+</div>
+</div>
+<section class="nb-bp-track-section" data-track-section="1">
+<h2>Track 1: Foundations, Kubernetes and Multi-Cloud Security</h2>
+<div class="nb-bp-grid">
+<article class="nb-bp-card" data-track="1" data-tags="Kubernetes &amp; CNCF|Kubernetes &amp; SRE|AI &amp; MLOps|Security &amp; Governance" data-search="The DevOps Big Picture: From ls to kubectl Provider-Agnostic · 5 Production Layers Every DevOps journey starts with ls — and before you know it, you are debugging pod events with kubectl at scale. Most engineers jump straight into Kubernetes without mastering the layers underneath, yet in production every layer builds on the one before... Foundations, Kubernetes and Multi-Cloud Security Kubernetes &amp; CNCF Kubernetes &amp; SRE AI &amp; MLOps Security &amp; Governance">
+<a class="nb-bp-card__visual" href="/images/devops-big-picture.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: The DevOps Big Picture: From ls to kubectl"><img class="nb-bp-card__img" src="/images/devops-big-picture.svg" alt="The DevOps Big Picture: From ls to kubectl" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Provider-Agnostic · 5 Production Layers</span>
+</div>
+<h3 class="nb-bp-card__title">The DevOps Big Picture: From ls to kubectl</h3>
+<p class="nb-bp-card__summary">Every DevOps journey starts with ls — and before you know it, you are debugging pod events with kubectl at scale. Most engineers jump straight into Kubernetes without mastering the layers underneath, yet in production every layer builds on the one before...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/devops/">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/devops-big-picture.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="1" data-tags="Kubernetes &amp; CNCF|Platform &amp; IaC|Kubernetes &amp; SRE|AI &amp; MLOps|Security &amp; Governance" data-search="Foundations Blueprint: Docker and Kubernetes (Packaging vs. Orchestration) Docker + K8s · OCI Images · containerd &amp; CRI-O · Control Plane · HPA &amp; Self-Healing Docker (the shipping container) packages application code and dependencies into deterministic OCI images on a single host (dockerd → containerd → runc), whereas Kubernetes (the cargo ship and port authority) pulls those images through the CRI (containerd /... Foundations, Kubernetes and Multi-Cloud Security Kubernetes &amp; CNCF Platform &amp; IaC Kubernetes &amp; SRE AI &amp; MLOps Security &amp; Governance">
+<a class="nb-bp-card__visual" href="/images/nubenetes_docker_plus_kubernetes_architecture.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Foundations Blueprint: Docker and Kubernetes (Packaging vs. Orchestration)"><img class="nb-bp-card__img" src="/images/nubenetes_docker_plus_kubernetes_architecture.svg" alt="Foundations Blueprint: Docker and Kubernetes (Packaging vs. Orchestration)" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Docker + K8s · OCI Images · containerd &amp; CRI-O · Control Plane · HPA &amp; Self-Healing</span>
+</div>
+<h3 class="nb-bp-card__title">Foundations Blueprint: Docker and Kubernetes (Packaging vs. Orchestration)</h3>
+<p class="nb-bp-card__summary">Docker (the shipping container) packages application code and dependencies into deterministic OCI images on a single host (dockerd → containerd → runc), whereas Kubernetes (the cargo ship and port authority) pulls those images through the CRI (containerd /...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/docker/#architectural-blueprint-docker-and-kubernetes-packaging-vs-orchestration">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_docker_plus_kubernetes_architecture.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="1" data-tags="Kubernetes &amp; CNCF|Kubernetes &amp; SRE|AI &amp; MLOps|Security &amp; Governance" data-search="Foundations Blueprint: The Complete Kubernetes Pod Lifecycle (Manifest to Termination) 7 Lifecycle Stages · API Server &amp; etcd · Scheduler · Kubelet CRI/CNI · 5 Pod Phases · Graceful Cleanup Trace every step of a Kubernetes Pod: YAML validation via kube-apiserver and etcd, constraint scoring in kube-scheduler, CRI / CNI Pod sandbox &amp; volume setup under kubelet, container image pull and probe-checked execution across the 5 Pod Phases (Pending,... Foundations, Kubernetes and Multi-Cloud Security Kubernetes &amp; CNCF Kubernetes &amp; SRE AI &amp; MLOps Security &amp; Governance">
+<a class="nb-bp-card__visual" href="/images/nubenetes_kubernetes_pod_lifecycle.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Foundations Blueprint: The Complete Kubernetes Pod Lifecycle (Manifest to Termination)"><img class="nb-bp-card__img" src="/images/nubenetes_kubernetes_pod_lifecycle.svg" alt="Foundations Blueprint: The Complete Kubernetes Pod Lifecycle (Manifest to Termination)" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">7 Lifecycle Stages · API Server &amp; etcd · Scheduler · Kubelet CRI/CNI · 5 Pod Phases · Graceful Cleanup</span>
+</div>
+<h3 class="nb-bp-card__title">Foundations Blueprint: The Complete Kubernetes Pod Lifecycle (Manifest to Termination)</h3>
+<p class="nb-bp-card__summary">Trace every step of a Kubernetes Pod: YAML validation via kube-apiserver and etcd, constraint scoring in kube-scheduler, CRI / CNI Pod sandbox &amp; volume setup under kubelet, container image pull and probe-checked execution across the 5 Pod Phases (Pending,...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/kubernetes/#architectural-blueprint-the-complete-kubernetes-pod-lifecycle-manifest-to-termination">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_kubernetes_pod_lifecycle.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="1" data-tags="Kubernetes &amp; CNCF|Kubernetes &amp; SRE|AI &amp; MLOps|Security &amp; Governance" data-search="Kubernetes 1.38 (KEP-4960): Container Stop Signals Kubernetes 1.38 · KEP-4960 Beta · lifecycle.stopSignal · Zero-Downtime Shutdown Many workloads such as NGINX treat SIGTERM as a fast shutdown and expect SIGQUIT to drain in-flight requests cleanly. KEP-4960 (Container Stop Signals)—alpha in Kubernetes 1.33 and graduating to beta in 1.38—lets you set lifecycle.stopSignal directly in... Foundations, Kubernetes and Multi-Cloud Security Kubernetes &amp; CNCF Kubernetes &amp; SRE AI &amp; MLOps Security &amp; Governance">
+<a class="nb-bp-card__visual" href="/images/nubenetes_k8s_stop_signals_kep4960.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Kubernetes 1.38 (KEP-4960): Container Stop Signals"><img class="nb-bp-card__img" src="/images/nubenetes_k8s_stop_signals_kep4960.svg" alt="Kubernetes 1.38 (KEP-4960): Container Stop Signals" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Kubernetes 1.38 · KEP-4960 Beta · lifecycle.stopSignal · Zero-Downtime Shutdown</span>
+</div>
+<h3 class="nb-bp-card__title">Kubernetes 1.38 (KEP-4960): Container Stop Signals</h3>
+<p class="nb-bp-card__summary">Many workloads such as NGINX treat SIGTERM as a fast shutdown and expect SIGQUIT to drain in-flight requests cleanly. KEP-4960 (Container Stop Signals)—alpha in Kubernetes 1.33 and graduating to beta in 1.38—lets you set lifecycle.stopSignal directly in...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/kubernetes-releases/#kubernetes-138-kep-4960-container-stop-signals">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_k8s_stop_signals_kep4960.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="1" data-tags="Kubernetes &amp; CNCF|Kubernetes &amp; SRE|Security &amp; Governance" data-search="Kubernetes 1.38 (KEP-3541): StatefulSet Recreate Update Strategy Kubernetes 1.38 Beta · KEP-3541 · StatefulSet Recreate · Zero Version Overlap · PVCs Preserved · LWS KEP-3541 (StatefulSetRecreateStrategy) graduates from Alpha to Beta in Kubernetes 1.38 (enabled by default), adding spec.updateStrategy.type: Recreate to StatefulSet. Unlike RollingUpdate or manual OnDelete, Recreate deletes every old-revision pod... Foundations, Kubernetes and Multi-Cloud Security Kubernetes &amp; CNCF Kubernetes &amp; SRE Security &amp; Governance">
+<a class="nb-bp-card__visual" href="/images/nubenetes_k8s_statefulset_recreate_kep3541.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Kubernetes 1.38 (KEP-3541): StatefulSet Recreate Update Strategy"><img class="nb-bp-card__img" src="/images/nubenetes_k8s_statefulset_recreate_kep3541.svg" alt="Kubernetes 1.38 (KEP-3541): StatefulSet Recreate Update Strategy" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Kubernetes 1.38 Beta · KEP-3541 · StatefulSet Recreate · Zero Version Overlap · PVCs Preserved · LWS</span>
+</div>
+<h3 class="nb-bp-card__title">Kubernetes 1.38 (KEP-3541): StatefulSet Recreate Update Strategy</h3>
+<p class="nb-bp-card__summary">KEP-3541 (StatefulSetRecreateStrategy) graduates from Alpha to Beta in Kubernetes 1.38 (enabled by default), adding spec.updateStrategy.type: Recreate to StatefulSet. Unlike RollingUpdate or manual OnDelete, Recreate deletes every old-revision pod...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/kubernetes-releases/#architectural-blueprint-kubernetes-138-kep-3541-statefulset-recreate-update-strategy">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_k8s_statefulset_recreate_kep3541.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="1" data-tags="AWS|Kubernetes &amp; CNCF|Kubernetes &amp; SRE|Security &amp; Governance" data-search="Kubernetes Autoscaling Blueprint: HPA vs. VPA vs. Cluster Autoscaler Kubernetes Autoscaling · HPA (More Pods) · VPA (Bigger Pods) · Cluster Autoscaler (More Nodes) · KEDA &amp; Karpenter All three Kubernetes autoscalers scale differently: HPA adds pod replicas for spiky stateless traffic (ceil(2 × 90 ÷ 60) = 3), VPA right-sizes pod CPU/memory requests (Recommender → Updater → Admission Controller, complemented by In-Place Pod Resize), and... Foundations, Kubernetes and Multi-Cloud Security AWS Kubernetes &amp; CNCF Kubernetes &amp; SRE Security &amp; Governance">
+<a class="nb-bp-card__visual" href="/images/nubenetes_kubernetes_hpa_vpa_cluster_autoscaler.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Kubernetes Autoscaling Blueprint: HPA vs. VPA vs. Cluster Autoscaler"><img class="nb-bp-card__img" src="/images/nubenetes_kubernetes_hpa_vpa_cluster_autoscaler.svg" alt="Kubernetes Autoscaling Blueprint: HPA vs. VPA vs. Cluster Autoscaler" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Kubernetes Autoscaling · HPA (More Pods) · VPA (Bigger Pods) · Cluster Autoscaler (More Nodes) · KEDA &amp; Karpenter</span>
+</div>
+<h3 class="nb-bp-card__title">Kubernetes Autoscaling Blueprint: HPA vs. VPA vs. Cluster Autoscaler</h3>
+<p class="nb-bp-card__summary">All three Kubernetes autoscalers scale differently: HPA adds pod replicas for spiky stateless traffic (ceil(2 × 90 ÷ 60) = 3), VPA right-sizes pod CPU/memory requests (Recommender → Updater → Admission Controller, complemented by In-Place Pod Resize), and...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/kubernetes-autoscaling/#architectural-blueprint-kubernetes-autoscaling-hpa-vs-vpa-vs-cluster-autoscaler">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_kubernetes_hpa_vpa_cluster_autoscaler.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="1" data-tags="Azure|AWS|Kubernetes &amp; CNCF|Kubernetes &amp; SRE|AI &amp; MLOps|Security &amp; Governance" data-search="Node Autoscaling Blueprint: How Karpenter Scales Kubernetes Nodes (6-Step Lifecycle) Karpenter · 6-Step Node Lifecycle · NodePool &amp; NodeClaim · Consolidation · EKS &amp; AKS NAP Karpenter (AWS EKS Best Practices, Azure AKS NAP) executes a continuous 6-step loop — Steady State → Workload Surge (Pending) → Provision (evaluating NodePools and Scheduling Constraints) → Schedule → Scale Down → Consolidate — replacing oversized or empty... Foundations, Kubernetes and Multi-Cloud Security Azure AWS Kubernetes &amp; CNCF Kubernetes &amp; SRE AI &amp; MLOps Security &amp; Governance">
+<a class="nb-bp-card__visual" href="/images/nubenetes_karpenter_node_autoscaling_lifecycle.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Node Autoscaling Blueprint: How Karpenter Scales Kubernetes Nodes (6-Step Lifecycle)"><img class="nb-bp-card__img" src="/images/nubenetes_karpenter_node_autoscaling_lifecycle.svg" alt="Node Autoscaling Blueprint: How Karpenter Scales Kubernetes Nodes (6-Step Lifecycle)" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Karpenter · 6-Step Node Lifecycle · NodePool &amp; NodeClaim · Consolidation · EKS &amp; AKS NAP</span>
+</div>
+<h3 class="nb-bp-card__title">Node Autoscaling Blueprint: How Karpenter Scales Kubernetes Nodes (6-Step Lifecycle)</h3>
+<p class="nb-bp-card__summary">Karpenter (AWS EKS Best Practices, Azure AKS NAP) executes a continuous 6-step loop — Steady State → Workload Surge (Pending) → Provision (evaluating NodePools and Scheduling Constraints) → Schedule → Scale Down → Consolidate — replacing oversized or empty...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/kubernetes-autoscaling/#architectural-blueprint-how-karpenter-scales-kubernetes-nodes-6-step-lifecycle-and-finops-consolidation">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_karpenter_node_autoscaling_lifecycle.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="1" data-tags="Azure|AWS|GCP|EU Sovereign &amp; On-Prem|Kubernetes &amp; CNCF|Platform &amp; IaC|Kubernetes &amp; SRE|AI &amp; MLOps|Security &amp; Governance|FinOps &amp; Strategy" data-search="Migration and FinOps Blueprint: VMs and Docker vs. Serverless Containers vs. Kubernetes FinOps · 1–2 VMs + Docker/Podman · Serverless Containers · AKS / EKS / GKE / OpenShift Running Nginx + App + AI Engine + Kafka + DB on 1–2 VMs via Docker Compose / Podman and Bitbucket Pipelines minimizes early cost (~€40–€250/mo), whereas jumping directly to Kubernetes incurs a fixed control-plane, NAT, and multi-AZ baseline tax... Foundations, Kubernetes and Multi-Cloud Security Azure AWS GCP EU Sovereign &amp; On-Prem Kubernetes &amp; CNCF Platform &amp; IaC Kubernetes &amp; SRE AI &amp; MLOps Security &amp; Governance FinOps &amp; Strategy">
+<a class="nb-bp-card__visual" href="/images/nubenetes_vm_docker_to_kubernetes_migration.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Migration and FinOps Blueprint: VMs and Docker vs. Serverless Containers vs. Kubernetes"><img class="nb-bp-card__img" src="/images/nubenetes_vm_docker_to_kubernetes_migration.svg" alt="Migration and FinOps Blueprint: VMs and Docker vs. Serverless Containers vs. Kubernetes" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">FinOps · 1–2 VMs + Docker/Podman · Serverless Containers · AKS / EKS / GKE / OpenShift</span>
+</div>
+<h3 class="nb-bp-card__title">Migration and FinOps Blueprint: VMs and Docker vs. Serverless Containers vs. Kubernetes</h3>
+<p class="nb-bp-card__summary">Running Nginx + App + AI Engine + Kafka + DB on 1–2 VMs via Docker Compose / Podman and Bitbucket Pipelines minimizes early cost (~€40–€250/mo), whereas jumping directly to Kubernetes incurs a fixed control-plane, NAT, and multi-AZ baseline tax...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/managed-kubernetes-in-public-cloud/#architectural-blueprint-when-to-switch-from-vms-and-docker-to-serverless-containers-or-kubernetes">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_vm_docker_to_kubernetes_migration.svg" target="_blank" rel="noopener noreferrer">🔍 SVG (2) ↗</a>
+<a class="nb-bp-card__action" href="https://www.youtube.com/playlist?list=PLfL-UbeVCZqs" target="_blank" rel="noopener noreferrer">📺 Series ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="1" data-tags="Azure|Kubernetes &amp; CNCF|Platform &amp; IaC|Kubernetes &amp; SRE|Security &amp; Governance|FinOps &amp; Strategy" data-search="Enterprise Kubernetes Platform on Azure: Shared Multi-Tenant AKS Blueprint Shared AKS · IDP &amp; Backstage · Multi-Tenancy · Flux / Argo CD · Entra ID &amp; Policy · FinOps Deploying a single cluster is easy — enabling dozens of product teams to ship independently on Azure Kubernetes Service (AKS) requires a shared Platform Engineering model unifying a Backstage / Golden Paths IDP, multi-tenant AKS (Namespace, ResourceQuota,... Foundations, Kubernetes and Multi-Cloud Security Azure Kubernetes &amp; CNCF Platform &amp; IaC Kubernetes &amp; SRE Security &amp; Governance FinOps &amp; Strategy">
+<a class="nb-bp-card__visual" href="/images/nubenetes_azure_shared_aks_platform.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Enterprise Kubernetes Platform on Azure: Shared Multi-Tenant AKS Blueprint"><img class="nb-bp-card__img" src="/images/nubenetes_azure_shared_aks_platform.svg" alt="Enterprise Kubernetes Platform on Azure: Shared Multi-Tenant AKS Blueprint" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Shared AKS · IDP &amp; Backstage · Multi-Tenancy · Flux / Argo CD · Entra ID &amp; Policy · FinOps</span>
+</div>
+<h3 class="nb-bp-card__title">Enterprise Kubernetes Platform on Azure: Shared Multi-Tenant AKS Blueprint</h3>
+<p class="nb-bp-card__summary">Deploying a single cluster is easy — enabling dozens of product teams to ship independently on Azure Kubernetes Service (AKS) requires a shared Platform Engineering model unifying a Backstage / Golden Paths IDP, multi-tenant AKS (Namespace, ResourceQuota,...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/azure/#architectural-blueprint-enterprise-shared-kubernetes-platforms-on-azure-aks">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_azure_shared_aks_platform.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="1" data-tags="Kubernetes &amp; CNCF|Kubernetes &amp; SRE|AI &amp; MLOps|Security &amp; Governance" data-search="Kubernetes Security in 9 Layers: Defense-in-Depth Architecture 9 Layers · Trivy &amp; Cosign · Kyverno / OPA · RBAC · Cilium · Istio mTLS · Vault · Falco · CIS kube-bench Operating production Kubernetes proves no single control is enough. Chain 9 defense-in-depth layers: Trivy scanning in Harbor, Sigstore Cosign immutable digest signing, Kyverno / OPA Gatekeeper admission, least-privilege RBAC, default-deny Cilium policies,... Foundations, Kubernetes and Multi-Cloud Security Kubernetes &amp; CNCF Kubernetes &amp; SRE AI &amp; MLOps Security &amp; Governance">
+<a class="nb-bp-card__visual" href="/images/nubenetes_kubernetes_security_9_layers.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Kubernetes Security in 9 Layers: Defense-in-Depth Architecture"><img class="nb-bp-card__img" src="/images/nubenetes_kubernetes_security_9_layers.svg" alt="Kubernetes Security in 9 Layers: Defense-in-Depth Architecture" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">9 Layers · Trivy &amp; Cosign · Kyverno / OPA · RBAC · Cilium · Istio mTLS · Vault · Falco · CIS kube-bench</span>
+</div>
+<h3 class="nb-bp-card__title">Kubernetes Security in 9 Layers: Defense-in-Depth Architecture</h3>
+<p class="nb-bp-card__summary">Operating production Kubernetes proves no single control is enough. Chain 9 defense-in-depth layers: Trivy scanning in Harbor, Sigstore Cosign immutable digest signing, Kyverno / OPA Gatekeeper admission, least-privilege RBAC, default-deny Cilium policies,...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/kubernetes-security/#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_kubernetes_security_9_layers.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="1" data-tags="Azure|AWS|GCP|Kubernetes &amp; CNCF|Kubernetes &amp; SRE|Security &amp; Governance" data-search="Multi-Cloud 3-Tier Architecture Security Checklist: AWS, Azure and GCP Multi-Cloud 3-Tier Security · AWS (SG-to-SG) · Azure (NSG/ASG + Private Link) · GCP (SA Firewalls + PSC + VPC-SC) Across every public cloud, 3-tier defense-in-depth isolates your public entrypoint, keeps application compute off the internet, and seals the database behind private backbone endpoints — yet how each cloud implements tier trust boundaries differs... Foundations, Kubernetes and Multi-Cloud Security Azure AWS GCP Kubernetes &amp; CNCF Kubernetes &amp; SRE Security &amp; Governance">
+<a class="nb-bp-card__visual" href="/images/nubenetes_aws_3tier_security_checklist.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Multi-Cloud 3-Tier Architecture Security Checklist: AWS, Azure and GCP"><img class="nb-bp-card__img" src="/images/nubenetes_aws_3tier_security_checklist.svg" alt="Multi-Cloud 3-Tier Architecture Security Checklist: AWS, Azure and GCP" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Multi-Cloud 3-Tier Security · AWS (SG-to-SG) · Azure (NSG/ASG + Private Link) · GCP (SA Firewalls + PSC + VPC-SC)</span>
+</div>
+<h3 class="nb-bp-card__title">Multi-Cloud 3-Tier Architecture Security Checklist: AWS, Azure and GCP</h3>
+<p class="nb-bp-card__summary">Across every public cloud, 3-tier defense-in-depth isolates your public entrypoint, keeps application compute off the internet, and seals the database behind private backbone endpoints — yet how each cloud implements tier trust boundaries differs...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/aws/#architectural-blueprint-aws-3-tier-architecture-security-checklist">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_aws_3tier_security_checklist.svg" target="_blank" rel="noopener noreferrer">🔍 SVG (3) ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="1" data-tags="EU Sovereign &amp; On-Prem|Kubernetes &amp; CNCF|Kubernetes &amp; SRE|Security &amp; Governance" data-search="Cloud Native Networking and Data Plane Modernization: OpenShift 4.20, Unified FQDN and Gateway API OpenShift 4.20 · OVN-K8s · Istio Ambient · Unified FQDN · Cilium eBPF · Traefik v3 · Gateway API v1 Enterprise Kubernetes networking is moving decisively beyond legacy Route / Ingress limitations and per-pod Envoy sidecars (50–250 MB RAM/pod). Explore all three architectural pillars across Red Hat OpenShift 4.20 (OVN-Kubernetes + Gateway API v1 + Istio... Foundations, Kubernetes and Multi-Cloud Security EU Sovereign &amp; On-Prem Kubernetes &amp; CNCF Kubernetes &amp; SRE Security &amp; Governance">
+<a class="nb-bp-card__visual" href="/images/nubenetes_openshift_420_data_plane_evolution.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Cloud Native Networking and Data Plane Modernization: OpenShift 4.20, Unified FQDN and Gateway API"><img class="nb-bp-card__img" src="/images/nubenetes_openshift_420_data_plane_evolution.svg" alt="Cloud Native Networking and Data Plane Modernization: OpenShift 4.20, Unified FQDN and Gateway API" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">OpenShift 4.20 · OVN-K8s · Istio Ambient · Unified FQDN · Cilium eBPF · Traefik v3 · Gateway API v1</span>
+</div>
+<h3 class="nb-bp-card__title">Cloud Native Networking and Data Plane Modernization: OpenShift 4.20, Unified FQDN and Gateway API</h3>
+<p class="nb-bp-card__summary">Enterprise Kubernetes networking is moving decisively beyond legacy Route / Ingress limitations and per-pod Envoy sidecars (50–250 MB RAM/pod). Explore all three architectural pillars across Red Hat OpenShift 4.20 (OVN-Kubernetes + Gateway API v1 + Istio...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/openshift/#architectural-blueprint-red-hat-openshift-420-data-plane-evolution-ovn-kubernetes-gateway-api-and-istio-ambient-mesh">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_openshift_420_data_plane_evolution.svg" target="_blank" rel="noopener noreferrer">🔍 SVG (3) ↗</a>
+<a class="nb-bp-card__action" href="https://github.com/nubenetes/cloudnative-ingress-mesh-lab" target="_blank" rel="noopener noreferrer">🐙 Repo ↗</a>
+</div>
+</div>
+</article>
+</div>
+</section>
+<section class="nb-bp-track-section" data-track-section="2">
+<h2>Track 2: Kubernetes Virtualization, Multi-Cluster, Storage and Resilience</h2>
+<div class="nb-bp-grid">
+<article class="nb-bp-card" data-track="2" data-tags="Kubernetes &amp; CNCF|Kubernetes &amp; SRE|AI &amp; MLOps" data-search="VM Orchestration on Kubernetes: KubeVirt (CNCF Graduated) and KubeSwift (Cloud Hypervisor MicroVMs) KubeVirt (CNCF Graduated Preferred) · KubeSwift (Cloud Hypervisor v0.34) · MicroVM Pods · Zero-NIC vsock · Tenant CSI KubeVirt (CNCF Graduated) is the preferred production enterprise standard for running Linux and Windows VMs alongside container Pods via libvirt + QEMU/KVM, CDI, Multus/OVN-K, DRA GPUs, live migration, and CAPK. KubeSwift (v0.21 → v0.34, pre-1.0) brings... Kubernetes Virtualization, Multi-Cluster, Storage and Resilience Kubernetes &amp; CNCF Kubernetes &amp; SRE AI &amp; MLOps">
+<a class="nb-bp-card__visual" href="/images/nubenetes_kubevirt_architecture.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: VM Orchestration on Kubernetes: KubeVirt (CNCF Graduated) and KubeSwift (Cloud Hypervisor MicroVMs)"><img class="nb-bp-card__img" src="/images/nubenetes_kubevirt_architecture.svg" alt="VM Orchestration on Kubernetes: KubeVirt (CNCF Graduated) and KubeSwift (Cloud Hypervisor MicroVMs)" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">KubeVirt (CNCF Graduated Preferred) · KubeSwift (Cloud Hypervisor v0.34) · MicroVM Pods · Zero-NIC vsock · Tenant CSI</span>
+</div>
+<h3 class="nb-bp-card__title">VM Orchestration on Kubernetes: KubeVirt (CNCF Graduated) and KubeSwift (Cloud Hypervisor MicroVMs)</h3>
+<p class="nb-bp-card__summary">KubeVirt (CNCF Graduated) is the preferred production enterprise standard for running Linux and Windows VMs alongside container Pods via libvirt + QEMU/KVM, CDI, Multus/OVN-K, DRA GPUs, live migration, and CAPK. KubeSwift (v0.21 → v0.34, pre-1.0) brings...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/kubernetes-on-premise/#architectural-blueprint-vm-orchestration-on-kubernetes-kubevirt-cncf-graduated-and-kubeswift-cloud-hypervisor">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_kubevirt_architecture.svg" target="_blank" rel="noopener noreferrer">🔍 SVG (2) ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="2" data-tags="EU Sovereign &amp; On-Prem|Kubernetes &amp; CNCF|Kubernetes &amp; SRE|AI &amp; MLOps" data-search="Architecture Comparison: KubeVirt vs. KubeSwift for Enterprise VMs, Kubernetes-on-Kubernetes and AI Agent Sandboxes Comparison · KubeVirt (CNCF Graduated) vs. KubeSwift (Pre-1.0) · 9 Architectural Dimensions Use KubeVirt (CNCF Graduated) as the default production foundation for regulated VM fleets, Windows workloads, VMware exits, and OpenShift Virtualization / Harvester HCI; evaluate pre-1.0 KubeSwift specifically for zero-NIC vsock AI agent sandboxes, Rust... Kubernetes Virtualization, Multi-Cluster, Storage and Resilience EU Sovereign &amp; On-Prem Kubernetes &amp; CNCF Kubernetes &amp; SRE AI &amp; MLOps">
+<a class="nb-bp-card__visual" href="/images/nubenetes_kubevirt_vs_kubeswift_comparison.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Architecture Comparison: KubeVirt vs. KubeSwift for Enterprise VMs, Kubernetes-on-Kubernetes and AI Agent Sandboxes"><img class="nb-bp-card__img" src="/images/nubenetes_kubevirt_vs_kubeswift_comparison.svg" alt="Architecture Comparison: KubeVirt vs. KubeSwift for Enterprise VMs, Kubernetes-on-Kubernetes and AI Agent Sandboxes" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Comparison · KubeVirt (CNCF Graduated) vs. KubeSwift (Pre-1.0) · 9 Architectural Dimensions</span>
+</div>
+<h3 class="nb-bp-card__title">Architecture Comparison: KubeVirt vs. KubeSwift for Enterprise VMs, Kubernetes-on-Kubernetes and AI Agent Sandboxes</h3>
+<p class="nb-bp-card__summary">Use KubeVirt (CNCF Graduated) as the default production foundation for regulated VM fleets, Windows workloads, VMware exits, and OpenShift Virtualization / Harvester HCI; evaluate pre-1.0 KubeSwift specifically for zero-NIC vsock AI agent sandboxes, Rust...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/kubernetes-on-premise/#architectural-blueprint-kubevirt-vs-kubeswift-enterprise-virtualization-and-ai-agent-microvm-comparison">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_kubevirt_vs_kubeswift_comparison.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="2" data-tags="EU Sovereign &amp; On-Prem|Kubernetes &amp; CNCF|Platform &amp; IaC|Kubernetes &amp; SRE|AI &amp; MLOps" data-search="Enterprise Kubernetes Virtualization and VMware Exit Platforms: OpenShift Virtualization 5 vs. SUSE Harvester (RKE2) vs. Talos and KubeVirt OpenShift Virtualization 5 · SUSE Harvester (RKE2 + Longhorn) · Talos + KubeVirt · Proxmox CAPMOX Enterprise teams rarely run upstream KubeVirt (CNCF Graduated) bare—compare Red Hat OpenShift Virtualization 5 (RHCOS 10 + ODF Rook-Ceph + MTV/Forklift for vSphere &amp; Hyper-V + HyperShift + 5-yr ELC), SUSE Harvester HCI (RKE2) (active FIPS RKE2 replacing... Kubernetes Virtualization, Multi-Cluster, Storage and Resilience EU Sovereign &amp; On-Prem Kubernetes &amp; CNCF Platform &amp; IaC Kubernetes &amp; SRE AI &amp; MLOps">
+<a class="nb-bp-card__visual" href="/images/nubenetes_enterprise_k8s_hci_vmware_exit_platforms.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Enterprise Kubernetes Virtualization and VMware Exit Platforms: OpenShift Virtualization 5 vs. SUSE Harvester (RKE2) vs. Talos and KubeVirt"><img class="nb-bp-card__img" src="/images/nubenetes_enterprise_k8s_hci_vmware_exit_platforms.svg" alt="Enterprise Kubernetes Virtualization and VMware Exit Platforms: OpenShift Virtualization 5 vs. SUSE Harvester (RKE2) vs. Talos and KubeVirt" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">OpenShift Virtualization 5 · SUSE Harvester (RKE2 + Longhorn) · Talos + KubeVirt · Proxmox CAPMOX</span>
+</div>
+<h3 class="nb-bp-card__title">Enterprise Kubernetes Virtualization and VMware Exit Platforms: OpenShift Virtualization 5 vs. SUSE Harvester (RKE2) vs. Talos and KubeVirt</h3>
+<p class="nb-bp-card__summary">Enterprise teams rarely run upstream KubeVirt (CNCF Graduated) bare—compare Red Hat OpenShift Virtualization 5 (RHCOS 10 + ODF Rook-Ceph + MTV/Forklift for vSphere &amp; Hyper-V + HyperShift + 5-yr ELC), SUSE Harvester HCI (RKE2) (active FIPS RKE2 replacing...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/kubernetes-on-premise/#architectural-blueprint-enterprise-kubernetes-virtualization-and-vmware-exit-platforms-openshift-5-suse-harvester-rke2-and-talos">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_enterprise_k8s_hci_vmware_exit_platforms.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="2" data-tags="EU Sovereign &amp; On-Prem|Kubernetes &amp; CNCF|Kubernetes &amp; SRE|AI &amp; MLOps" data-search="Cluster API Infrastructure Providers: Dedicated Cloud and Bare-Metal (CAPA, CAPZ, CAPG, Metal3) and Hosted Control Planes (Kamaji, CAPK) CAPI v1beta2 · CAPA / CAPZ / CAPG · Metal3 (CNCF Incubating) · Kamaji Hosted CPs · CAPK &amp; KubeSwift Kubernetes Cluster API (CAPI) automates multi-cluster provisioning, rolling upgrades, and MachineHealthCheck self-healing declaratively: choose Dedicated Infrastructure Providers (CAPA, CAPZ, CAPG, Metal3 (CAPM3, CNCF Incubating), CAPV) as the preferred... Kubernetes Virtualization, Multi-Cluster, Storage and Resilience EU Sovereign &amp; On-Prem Kubernetes &amp; CNCF Kubernetes &amp; SRE AI &amp; MLOps">
+<a class="nb-bp-card__visual" href="/images/nubenetes_capi_dedicated_providers.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Cluster API Infrastructure Providers: Dedicated Cloud and Bare-Metal (CAPA, CAPZ, CAPG, Metal3) and Hosted Control Planes (Kamaji, CAPK)"><img class="nb-bp-card__img" src="/images/nubenetes_capi_dedicated_providers.svg" alt="Cluster API Infrastructure Providers: Dedicated Cloud and Bare-Metal (CAPA, CAPZ, CAPG, Metal3) and Hosted Control Planes (Kamaji, CAPK)" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">CAPI v1beta2 · CAPA / CAPZ / CAPG · Metal3 (CNCF Incubating) · Kamaji Hosted CPs · CAPK &amp; KubeSwift</span>
+</div>
+<h3 class="nb-bp-card__title">Cluster API Infrastructure Providers: Dedicated Cloud and Bare-Metal (CAPA, CAPZ, CAPG, Metal3) and Hosted Control Planes (Kamaji, CAPK)</h3>
+<p class="nb-bp-card__summary">Kubernetes Cluster API (CAPI) automates multi-cluster provisioning, rolling upgrades, and MachineHealthCheck self-healing declaratively: choose Dedicated Infrastructure Providers (CAPA, CAPZ, CAPG, Metal3 (CAPM3, CNCF Incubating), CAPV) as the preferred...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/kubernetes-operators-controllers/#architectural-blueprint-cluster-api-infrastructure-providers-dedicated-cloud-and-bare-metal-vs-hosted-control-planes">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_capi_dedicated_providers.svg" target="_blank" rel="noopener noreferrer">🔍 SVG (2) ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="2" data-tags="Kubernetes &amp; CNCF|Kubernetes &amp; SRE|AI &amp; MLOps" data-search="Architecture Comparison: Dedicated CAPI Providers vs. Hosted Control Planes and Virtualized KaaS Comparison · Dedicated SIG CAPI vs. Hosted Control Planes (Kamaji + CAPK / KubeSwift) · 9 Dimensions Standardize on Dedicated SIG CAPI (CAPA, CAPZ, CAPG, Metal3) for production clusters demanding strict fault isolation and direct hardware access; choose Kamaji + CAPK / KubeSwift when building high-density multi-tenant KaaS portals where eliminating 3... Kubernetes Virtualization, Multi-Cluster, Storage and Resilience Kubernetes &amp; CNCF Kubernetes &amp; SRE AI &amp; MLOps">
+<a class="nb-bp-card__visual" href="/images/nubenetes_capi_providers_comparison.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Architecture Comparison: Dedicated CAPI Providers vs. Hosted Control Planes and Virtualized KaaS"><img class="nb-bp-card__img" src="/images/nubenetes_capi_providers_comparison.svg" alt="Architecture Comparison: Dedicated CAPI Providers vs. Hosted Control Planes and Virtualized KaaS" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Comparison · Dedicated SIG CAPI vs. Hosted Control Planes (Kamaji + CAPK / KubeSwift) · 9 Dimensions</span>
+</div>
+<h3 class="nb-bp-card__title">Architecture Comparison: Dedicated CAPI Providers vs. Hosted Control Planes and Virtualized KaaS</h3>
+<p class="nb-bp-card__summary">Standardize on Dedicated SIG CAPI (CAPA, CAPZ, CAPG, Metal3) for production clusters demanding strict fault isolation and direct hardware access; choose Kamaji + CAPK / KubeSwift when building high-density multi-tenant KaaS portals where eliminating 3...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/kubernetes-operators-controllers/#architectural-blueprint-cluster-api-provider-comparison-dedicated-multi-cloud-and-bare-metal-vs-hosted-kaas">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_capi_providers_comparison.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="2" data-tags="Kubernetes &amp; CNCF|Kubernetes &amp; SRE|AI &amp; MLOps" data-search="Container Storage on Kubernetes: Rook-Ceph (CNCF Graduated) and Longhorn (CNCF Incubating) Rook-Ceph (CNCF Graduated Preferred) · Longhorn (CNCF Incubating) · OpenEBS LocalPV/Mayastor · K8s CSI Rook-Ceph (CNCF Graduated) is the preferred enterprise unified storage standard, delivering distributed RBD block (RWO/RWX), native POSIX CephFS (RWX), and erasure-coded S3 object (RGW/COSI) on raw NVMe/SSD drives. Longhorn (CNCF Incubating) runs... Kubernetes Virtualization, Multi-Cluster, Storage and Resilience Kubernetes &amp; CNCF Kubernetes &amp; SRE AI &amp; MLOps">
+<a class="nb-bp-card__visual" href="/images/nubenetes_rook_ceph_storage_architecture.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Container Storage on Kubernetes: Rook-Ceph (CNCF Graduated) and Longhorn (CNCF Incubating)"><img class="nb-bp-card__img" src="/images/nubenetes_rook_ceph_storage_architecture.svg" alt="Container Storage on Kubernetes: Rook-Ceph (CNCF Graduated) and Longhorn (CNCF Incubating)" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Rook-Ceph (CNCF Graduated Preferred) · Longhorn (CNCF Incubating) · OpenEBS LocalPV/Mayastor · K8s CSI</span>
+</div>
+<h3 class="nb-bp-card__title">Container Storage on Kubernetes: Rook-Ceph (CNCF Graduated) and Longhorn (CNCF Incubating)</h3>
+<p class="nb-bp-card__summary">Rook-Ceph (CNCF Graduated) is the preferred enterprise unified storage standard, delivering distributed RBD block (RWO/RWX), native POSIX CephFS (RWX), and erasure-coded S3 object (RGW/COSI) on raw NVMe/SSD drives. Longhorn (CNCF Incubating) runs...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/kubernetes-storage/#architectural-blueprint-container-storage-on-kubernetes-rook-ceph-cncf-graduated-and-longhorn-cncf-incubating">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_rook_ceph_storage_architecture.svg" target="_blank" rel="noopener noreferrer">🔍 SVG (2) ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="2" data-tags="EU Sovereign &amp; On-Prem|Kubernetes &amp; CNCF|Kubernetes &amp; SRE|AI &amp; MLOps" data-search="Architecture Comparison: Rook-Ceph vs. Longhorn, OpenEBS and Cloud CSI Drivers Comparison · Rook-Ceph (Graduated) vs. Longhorn (Incubating) · OpenEBS LocalPV &amp; Cloud CSI Adopt Rook-Ceph (CNCF Graduated) as the default enterprise CSI backbone for multi-tenant on-premise, OpenShift, and KubeVirt clusters needing Block + RWX File + S3; use Longhorn for edge/SMB/Harvester HCI clusters without raw disks, OpenEBS LocalPV for... Kubernetes Virtualization, Multi-Cluster, Storage and Resilience EU Sovereign &amp; On-Prem Kubernetes &amp; CNCF Kubernetes &amp; SRE AI &amp; MLOps">
+<a class="nb-bp-card__visual" href="/images/nubenetes_k8s_storage_rook_vs_longhorn_comparison.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Architecture Comparison: Rook-Ceph vs. Longhorn, OpenEBS and Cloud CSI Drivers"><img class="nb-bp-card__img" src="/images/nubenetes_k8s_storage_rook_vs_longhorn_comparison.svg" alt="Architecture Comparison: Rook-Ceph vs. Longhorn, OpenEBS and Cloud CSI Drivers" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Comparison · Rook-Ceph (Graduated) vs. Longhorn (Incubating) · OpenEBS LocalPV &amp; Cloud CSI</span>
+</div>
+<h3 class="nb-bp-card__title">Architecture Comparison: Rook-Ceph vs. Longhorn, OpenEBS and Cloud CSI Drivers</h3>
+<p class="nb-bp-card__summary">Adopt Rook-Ceph (CNCF Graduated) as the default enterprise CSI backbone for multi-tenant on-premise, OpenShift, and KubeVirt clusters needing Block + RWX File + S3; use Longhorn for edge/SMB/Harvester HCI clusters without raw disks, OpenEBS LocalPV for...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/kubernetes-storage/#architectural-blueprint-kubernetes-storage-comparison-rook-ceph-vs-longhorn-openebs-and-cloud-csi-drivers">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_k8s_storage_rook_vs_longhorn_comparison.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="2" data-tags="EU Sovereign &amp; On-Prem|Kubernetes &amp; CNCF|Platform &amp; IaC|Kubernetes &amp; SRE|AI &amp; MLOps|Security &amp; Governance" data-search="Kubernetes Backup, Disaster Recovery and Multi-Region Resilience: Velero, VolSync and DORA Tiers Velero · CSI Snapshots · VolSync · WORM Object Lock · ExternalDNS GSLB · EU DORA RPO/RTO Raw etcd snapshots alone never recover cross-cloud clusters cleanly. Pair GitOps (Argo CD / Flux) for declarative manifests with Velero (CSI VolumeSnapshots + Kopia data mover to cross-account Object Lock WORM buckets), VolSync asynchronous PVC... Kubernetes Virtualization, Multi-Cluster, Storage and Resilience EU Sovereign &amp; On-Prem Kubernetes &amp; CNCF Platform &amp; IaC Kubernetes &amp; SRE AI &amp; MLOps Security &amp; Governance">
+<a class="nb-bp-card__visual" href="/images/nubenetes_k8s_backup_dr_multi_region.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Kubernetes Backup, Disaster Recovery and Multi-Region Resilience: Velero, VolSync and DORA Tiers"><img class="nb-bp-card__img" src="/images/nubenetes_k8s_backup_dr_multi_region.svg" alt="Kubernetes Backup, Disaster Recovery and Multi-Region Resilience: Velero, VolSync and DORA Tiers" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Velero · CSI Snapshots · VolSync · WORM Object Lock · ExternalDNS GSLB · EU DORA RPO/RTO</span>
+</div>
+<h3 class="nb-bp-card__title">Kubernetes Backup, Disaster Recovery and Multi-Region Resilience: Velero, VolSync and DORA Tiers</h3>
+<p class="nb-bp-card__summary">Raw etcd snapshots alone never recover cross-cloud clusters cleanly. Pair GitOps (Argo CD / Flux) for declarative manifests with Velero (CSI VolumeSnapshots + Kopia data mover to cross-account Object Lock WORM buckets), VolSync asynchronous PVC...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/kubernetes-backup-migrations/#architectural-blueprint-kubernetes-backup-disaster-recovery-and-multi-region-resilience">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_k8s_backup_dr_multi_region.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+</div>
+</section>
+<section class="nb-bp-track-section" data-track-section="3">
+<h2>Track 3: AI Engineering, Agentic Architectures and RAG</h2>
+<div class="nb-bp-grid">
+<article class="nb-bp-card" data-track="3" data-tags="EU Sovereign &amp; On-Prem|Kubernetes &amp; CNCF|Platform &amp; IaC|AI &amp; MLOps|Security &amp; Governance" data-search="The AI Engineering Big Picture: From Prompts to MCP Agents Serverless · Managed Cloud · Hybrid Cloud+K8s · Sovereign K8s · 5 Layers Every AI Engineering journey starts with a single prompt — and before you know it, you are operating stateful MCP and A2A agent fleets with hybrid RAG, zero-trust guardrails, and evaluation gates. Crucially, Ring 4 (AI Platform Layer) is a 4-mode... AI Engineering, Agentic Architectures and RAG EU Sovereign &amp; On-Prem Kubernetes &amp; CNCF Platform &amp; IaC AI &amp; MLOps Security &amp; Governance">
+<a class="nb-bp-card__visual" href="/images/ai-big-picture.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: The AI Engineering Big Picture: From Prompts to MCP Agents"><img class="nb-bp-card__img" src="/images/ai-big-picture.svg" alt="The AI Engineering Big Picture: From Prompts to MCP Agents" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Serverless · Managed Cloud · Hybrid Cloud+K8s · Sovereign K8s · 5 Layers</span>
+</div>
+<h3 class="nb-bp-card__title">The AI Engineering Big Picture: From Prompts to MCP Agents</h3>
+<p class="nb-bp-card__summary">Every AI Engineering journey starts with a single prompt — and before you know it, you are operating stateful MCP and A2A agent fleets with hybrid RAG, zero-trust guardrails, and evaluation gates. Crucially, Ring 4 (AI Platform Layer) is a 4-mode...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/ai-engineering/">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/ai-big-picture.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="3" data-tags="Kubernetes &amp; CNCF|AI &amp; MLOps" data-search="AI Concept Atlas: 48 AI-Agnostic Concepts Across 8 Regions (Foundations to Production) 48 Concepts · 8 Regions · 10-Step Route · #orq Multi-Agent · AI-Agnostic Built upon the 48-concept, 8-region hexagonal continent in Mapa de la IA (claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq), this AI-agnostic atlas covers Foundations (6), Models (6), Interaction (5), Knowledge and RAG (5), Agents (9), Evaluation (4),... AI Engineering, Agentic Architectures and RAG Kubernetes &amp; CNCF AI &amp; MLOps">
+<a class="nb-bp-card__visual" href="/images/nubenetes_ai_concept_atlas_48_hexagons.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: AI Concept Atlas: 48 AI-Agnostic Concepts Across 8 Regions (Foundations to Production)"><img class="nb-bp-card__img" src="/images/nubenetes_ai_concept_atlas_48_hexagons.svg" alt="AI Concept Atlas: 48 AI-Agnostic Concepts Across 8 Regions (Foundations to Production)" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">48 Concepts · 8 Regions · 10-Step Route · #orq Multi-Agent · AI-Agnostic</span>
+</div>
+<h3 class="nb-bp-card__title">AI Concept Atlas: 48 AI-Agnostic Concepts Across 8 Regions (Foundations to Production)</h3>
+<p class="nb-bp-card__summary">Built upon the 48-concept, 8-region hexagonal continent in Mapa de la IA (claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq), this AI-agnostic atlas covers Foundations (6), Models (6), Interaction (5), Knowledge and RAG (5), Agents (9), Evaluation (4),...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/ai/#architectural-blueprint-the-48-concept-ai-atlas-ai-agnostic-map-from-foundations-to-production">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_ai_concept_atlas_48_hexagons.svg" target="_blank" rel="noopener noreferrer">🔍 SVG (2) ↗</a>
+<a class="nb-bp-card__action" href="https://www.youtube.com/playlist?list=PLaeTtfcGN1dw" target="_blank" rel="noopener noreferrer">📺 Series ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="3" data-tags="Kubernetes &amp; CNCF|Platform &amp; IaC|AI &amp; MLOps" data-search="Production Agentic AI System Design (The 9-Layer Blueprint) 9 Layers · AI Gateway · Multi-Agent · MCP · Async K8s · Trust Layer · Eval CI/CD A demo agent only needs an LLM and a few tools — a production agentic system is a 9-layer distributed system spanning an AI Gateway, durable multi-agent Orchestration, tiered Models, standardized MCP Tools with human approval, hybrid RAG/GraphRAG Memory,... AI Engineering, Agentic Architectures and RAG Kubernetes &amp; CNCF Platform &amp; IaC AI &amp; MLOps">
+<a class="nb-bp-card__visual" href="/images/nubenetes_agentic_system_design_9_layers.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Production Agentic AI System Design (The 9-Layer Blueprint)"><img class="nb-bp-card__img" src="/images/nubenetes_agentic_system_design_9_layers.svg" alt="Production Agentic AI System Design (The 9-Layer Blueprint)" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">9 Layers · AI Gateway · Multi-Agent · MCP · Async K8s · Trust Layer · Eval CI/CD</span>
+</div>
+<h3 class="nb-bp-card__title">Production Agentic AI System Design (The 9-Layer Blueprint)</h3>
+<p class="nb-bp-card__summary">A demo agent only needs an LLM and a few tools — a production agentic system is a 9-layer distributed system spanning an AI Gateway, durable multi-agent Orchestration, tiered Models, standardized MCP Tools with human approval, hybrid RAG/GraphRAG Memory,...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/ai-agents-mcp/#architectural-blueprint-production-agentic-ai-system-design">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_agentic_system_design_9_layers.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="3" data-tags="Kubernetes &amp; CNCF|Kubernetes &amp; SRE|AI &amp; MLOps|Security &amp; Governance|FinOps &amp; Strategy" data-search="Zero-Trust Agentic Request Path, FinOps and Autonomy Spectrum Zero-Trust · Guardrails · FastAPI &amp; LangGraph · Sandboxed MCP · FinOps · Autonomy Spectrum While FastAPI + LangGraph is a clean baseline for agent orchestration, production enterprise deployments harden every hop with Zero-Trust dual identity (OAuth2 OBO + SPIFFE / SPIRE), Envoy AI Gateway / Kubernetes Gateway API, NVIDIA NeMo Guardrails,... AI Engineering, Agentic Architectures and RAG Kubernetes &amp; CNCF Kubernetes &amp; SRE AI &amp; MLOps Security &amp; Governance FinOps &amp; Strategy">
+<a class="nb-bp-card__visual" href="/images/nubenetes_agentic_request_path_and_autonomy.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Zero-Trust Agentic Request Path, FinOps and Autonomy Spectrum"><img class="nb-bp-card__img" src="/images/nubenetes_agentic_request_path_and_autonomy.svg" alt="Zero-Trust Agentic Request Path, FinOps and Autonomy Spectrum" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Zero-Trust · Guardrails · FastAPI &amp; LangGraph · Sandboxed MCP · FinOps · Autonomy Spectrum</span>
+</div>
+<h3 class="nb-bp-card__title">Zero-Trust Agentic Request Path, FinOps and Autonomy Spectrum</h3>
+<p class="nb-bp-card__summary">While FastAPI + LangGraph is a clean baseline for agent orchestration, production enterprise deployments harden every hop with Zero-Trust dual identity (OAuth2 OBO + SPIFFE / SPIRE), Envoy AI Gateway / Kubernetes Gateway API, NVIDIA NeMo Guardrails,...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/ai-agents-mcp/#architectural-blueprint-zero-trust-agentic-request-path-finops-and-autonomy-spectrum">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_agentic_request_path_and_autonomy.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="3" data-tags="Azure|Platform &amp; IaC|AI &amp; MLOps|Security &amp; Governance" data-search="Managed Hosted LangGraph Agents in Microsoft Foundry Agent Service LangGraph · Foundry Agent Service · Customer-Managed AKS · Azure Pipelines · Entra Workload ID · HITL Approval Taking a LangGraph shopping assistant into real enterprise scenarios means wrapping the graph in Foundry Agent Service managed hosting (Lab 01), Application Insights + Foundry Evaluations (Lab 02), Foundry IQ on Azure AI Search + Inventory API &amp; MCP... AI Engineering, Agentic Architectures and RAG Azure Platform &amp; IaC AI &amp; MLOps Security &amp; Governance">
+<a class="nb-bp-card__visual" href="/images/nubenetes_foundry_langgraph_agent_architecture.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Managed Hosted LangGraph Agents in Microsoft Foundry Agent Service"><img class="nb-bp-card__img" src="/images/nubenetes_foundry_langgraph_agent_architecture.svg" alt="Managed Hosted LangGraph Agents in Microsoft Foundry Agent Service" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">LangGraph · Foundry Agent Service · Customer-Managed AKS · Azure Pipelines · Entra Workload ID · HITL Approval</span>
+</div>
+<h3 class="nb-bp-card__title">Managed Hosted LangGraph Agents in Microsoft Foundry Agent Service</h3>
+<p class="nb-bp-card__summary">Taking a LangGraph shopping assistant into real enterprise scenarios means wrapping the graph in Foundry Agent Service managed hosting (Lab 01), Application Insights + Foundry Evaluations (Lab 02), Foundry IQ on Azure AI Search + Inventory API &amp; MCP...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/ai-agents-mcp/#architectural-blueprint-managed-hosted-langgraph-agents-in-microsoft-foundry-agent-service">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_foundry_langgraph_agent_architecture.svg" target="_blank" rel="noopener noreferrer">🔍 SVG (2) ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="3" data-tags="GCP|Kubernetes &amp; CNCF|Platform &amp; IaC|AI &amp; MLOps" data-search="Production AI Agent Architecture on Google Cloud (8-Layer Enterprise Stack) Gemini 4 (Carbon/Argon/Hydrogen) · 3.8 Flash · ADK 2.0 · MCP · A2A · Apigee · AlloyDB · Model Armor · Agent Runtime · Cloud Run / GKE Picking a model and shipping a pilot demo is the easy part; surviving real enterprise users requires all 8 production layers from the Business Goal: Brain (Gemini 4 Carbon / Argon / Neon, Gemini 4 Hydrogen &amp; 3.8 Flash, Model Garden 200+), Planning (ReAct,... AI Engineering, Agentic Architectures and RAG GCP Kubernetes &amp; CNCF Platform &amp; IaC AI &amp; MLOps">
+<a class="nb-bp-card__visual" href="/images/nubenetes_gcp_production_ai_agent_architecture_stack.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Production AI Agent Architecture on Google Cloud (8-Layer Enterprise Stack)"><img class="nb-bp-card__img" src="/images/nubenetes_gcp_production_ai_agent_architecture_stack.svg" alt="Production AI Agent Architecture on Google Cloud (8-Layer Enterprise Stack)" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Gemini 4 (Carbon/Argon/Hydrogen) · 3.8 Flash · ADK 2.0 · MCP · A2A · Apigee · AlloyDB · Model Armor · Agent Runtime · Cloud Run / GKE</span>
+</div>
+<h3 class="nb-bp-card__title">Production AI Agent Architecture on Google Cloud (8-Layer Enterprise Stack)</h3>
+<p class="nb-bp-card__summary">Picking a model and shipping a pilot demo is the easy part; surviving real enterprise users requires all 8 production layers from the Business Goal: Brain (Gemini 4 Carbon / Argon / Neon, Gemini 4 Hydrogen &amp; 3.8 Flash, Model Garden 200+), Planning (ReAct,...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/ai-agents-mcp/#architectural-blueprint-enterprise-ai-agent-architecture-on-google-cloud">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_gcp_production_ai_agent_architecture_stack.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="3" data-tags="Azure|AI &amp; MLOps|Security &amp; Governance" data-search="Zero-Trust RAG Blueprint: Permission-Aware Enterprise Retrieval (Foundry IQ) Zero-Trust RAG · Foundry IQ · Entra OBO · ADLS ACLs · Blob RBAC · SharePoint Enterprise RAG cannot rely on an all-seeing service account (OWASP LLM Top 10). Microsoft Foundry IQ with Azure AI Search Security Trimming indexes ACLs and RBAC scopes alongside content chunks and filters results at query time using the caller&#x27;s delegated... AI Engineering, Agentic Architectures and RAG Azure AI &amp; MLOps Security &amp; Governance">
+<a class="nb-bp-card__visual" href="/images/nubenetes_permission_aware_rag_foundry_iq.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Zero-Trust RAG Blueprint: Permission-Aware Enterprise Retrieval (Foundry IQ)"><img class="nb-bp-card__img" src="/images/nubenetes_permission_aware_rag_foundry_iq.svg" alt="Zero-Trust RAG Blueprint: Permission-Aware Enterprise Retrieval (Foundry IQ)" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Zero-Trust RAG · Foundry IQ · Entra OBO · ADLS ACLs · Blob RBAC · SharePoint</span>
+</div>
+<h3 class="nb-bp-card__title">Zero-Trust RAG Blueprint: Permission-Aware Enterprise Retrieval (Foundry IQ)</h3>
+<p class="nb-bp-card__summary">Enterprise RAG cannot rely on an all-seeing service account (OWASP LLM Top 10). Microsoft Foundry IQ with Azure AI Search Security Trimming indexes ACLs and RBAC scopes alongside content chunks and filters results at query time using the caller&#x27;s delegated...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/ai-rag-okf/#architectural-blueprint-permission-aware-enterprise-rag-foundry-iq">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_permission_aware_rag_foundry_iq.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="3" data-tags="AWS|GCP|EU Sovereign &amp; On-Prem|Kubernetes &amp; CNCF|Platform &amp; IaC|AI &amp; MLOps|Security &amp; Governance" data-search="Agentic MLOps Blueprint: Kubeflow MCP Server v0.2 Kubeflow MCP v0.2 · 59 Tools · Progressive/Semantic Modes · kagent · OpenShift/EKS/GKE Kubeflow MCP Server v0.2 (kubeflow/mcp-server) unifies Kubeflow Trainer, Pipelines, Spark Operator, Katib, and Agent Skills behind one governed MCP server (Streamable HTTP) with token-efficient Progressive/Semantic tool discovery, K8s RBAC, and... AI Engineering, Agentic Architectures and RAG AWS GCP EU Sovereign &amp; On-Prem Kubernetes &amp; CNCF Platform &amp; IaC AI &amp; MLOps Security &amp; Governance">
+<a class="nb-bp-card__visual" href="/images/nubenetes_kubeflow_mcp_v02.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Agentic MLOps Blueprint: Kubeflow MCP Server v0.2"><img class="nb-bp-card__img" src="/images/nubenetes_kubeflow_mcp_v02.svg" alt="Agentic MLOps Blueprint: Kubeflow MCP Server v0.2" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Kubeflow MCP v0.2 · 59 Tools · Progressive/Semantic Modes · kagent · OpenShift/EKS/GKE</span>
+</div>
+<h3 class="nb-bp-card__title">Agentic MLOps Blueprint: Kubeflow MCP Server v0.2</h3>
+<p class="nb-bp-card__summary">Kubeflow MCP Server v0.2 (kubeflow/mcp-server) unifies Kubeflow Trainer, Pipelines, Spark Operator, Katib, and Agent Skills behind one governed MCP server (Streamable HTTP) with token-efficient Progressive/Semantic tool discovery, K8s RBAC, and...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/mlops/#architectural-blueprint-agentic-mlops-with-kubeflow-mcp-server-v02">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_kubeflow_mcp_v02.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="3" data-tags="Kubernetes &amp; CNCF|Kubernetes &amp; SRE|AI &amp; MLOps" data-search="AI Inference Serving and GPU Scheduling on Kubernetes: vLLM, KServe, DRA, Kueue and Gateway API vLLM · KServe · llm-d · Gateway API Inference Extension · Kueue · K8s DRA · LeaderWorkerSet Self-hosting open-weight LLMs efficiently on Kubernetes connects four cloud-native control planes: Gateway API Inference Extension (InferencePool KV-cache &amp; LoRA prefix routing), vLLM / KServe / llm-d with LeaderWorkerSet multi-node serving, Kueue... AI Engineering, Agentic Architectures and RAG Kubernetes &amp; CNCF Kubernetes &amp; SRE AI &amp; MLOps">
+<a class="nb-bp-card__visual" href="/images/nubenetes_k8s_ai_inference_gpu_serving.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: AI Inference Serving and GPU Scheduling on Kubernetes: vLLM, KServe, DRA, Kueue and Gateway API"><img class="nb-bp-card__img" src="/images/nubenetes_k8s_ai_inference_gpu_serving.svg" alt="AI Inference Serving and GPU Scheduling on Kubernetes: vLLM, KServe, DRA, Kueue and Gateway API" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">vLLM · KServe · llm-d · Gateway API Inference Extension · Kueue · K8s DRA · LeaderWorkerSet</span>
+</div>
+<h3 class="nb-bp-card__title">AI Inference Serving and GPU Scheduling on Kubernetes: vLLM, KServe, DRA, Kueue and Gateway API</h3>
+<p class="nb-bp-card__summary">Self-hosting open-weight LLMs efficiently on Kubernetes connects four cloud-native control planes: Gateway API Inference Extension (InferencePool KV-cache &amp; LoRA prefix routing), vLLM / KServe / llm-d with LeaderWorkerSet multi-node serving, Kueue...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/ai-eng-infra-cloud/#architectural-blueprint-ai-inference-serving-and-gpu-scheduling-on-kubernetes">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_k8s_ai_inference_gpu_serving.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="3" data-tags="Kubernetes &amp; CNCF|AI &amp; MLOps" data-search="AI Gateways Compared: LLM Gateway vs API Gateway vs AI Proxy LLM Gateway · API Gateway · AI Proxy · AI Architecture API Gateway, LLM Gateway, and AI Proxy may sound interchangeable, but each solves a distinct problem in a growing AI stack: managing application traffic, managing model providers, and inspecting/controlling individual AI requests. Explore full API and... AI Engineering, Agentic Architectures and RAG Kubernetes &amp; CNCF AI &amp; MLOps">
+<a class="nb-bp-card__visual" href="/images/nubenetes_ai_gateways_comparison.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: AI Gateways Compared: LLM Gateway vs API Gateway vs AI Proxy"><img class="nb-bp-card__img" src="/images/nubenetes_ai_gateways_comparison.svg" alt="AI Gateways Compared: LLM Gateway vs API Gateway vs AI Proxy" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">LLM Gateway · API Gateway · AI Proxy · AI Architecture</span>
+</div>
+<h3 class="nb-bp-card__title">AI Gateways Compared: LLM Gateway vs API Gateway vs AI Proxy</h3>
+<p class="nb-bp-card__summary">API Gateway, LLM Gateway, and AI Proxy may sound interchangeable, but each solves a distinct problem in a growing AI stack: managing application traffic, managing model providers, and inspecting/controlling individual AI requests. Explore full API and...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/api/#ai-gateways-compared-llm-gateway-vs-api-gateway-vs-ai-proxy">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_ai_gateways_comparison.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+</div>
+</section>
+<section class="nb-bp-track-section" data-track-section="4">
+<h2>Track 4: Infrastructure as Code, GitOps and Platform Engineering</h2>
+<div class="nb-bp-grid">
+<article class="nb-bp-card" data-track="4" data-tags="GCP|Kubernetes &amp; CNCF|Platform &amp; IaC|Kubernetes &amp; SRE|AI &amp; MLOps|FinOps &amp; Strategy" data-search="Nubenetes Reference Platform (jenkins-2026): Full-Lifecycle GKE, GitHub Actions IaC and 4-Engine GitOps Live-Tested on GCP · 34 GHA IaC Workflows · 4 CI Engines · Argo CD · Backstage IDP · 4 Grafanas · k6 &amp; FinOps Built and battle-tested over a full month of live provisioning and load testing with Claude Code Opus 4.8 (plus Gemini Google AI Ultra contributions), where real Google Cloud infrastructure and compute was the primary engineering investment (backed by 28... Infrastructure as Code, GitOps and Platform Engineering GCP Kubernetes &amp; CNCF Platform &amp; IaC Kubernetes &amp; SRE AI &amp; MLOps FinOps &amp; Strategy">
+<a class="nb-bp-card__visual" href="/images/nubenetes_nextgen_platform_lifecycle_finops_multiengine_gitops.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Nubenetes Reference Platform (jenkins-2026): Full-Lifecycle GKE, GitHub Actions IaC and 4-Engine GitOps"><img class="nb-bp-card__img" src="/images/nubenetes_nextgen_platform_lifecycle_finops_multiengine_gitops.svg" alt="Nubenetes Reference Platform (jenkins-2026): Full-Lifecycle GKE, GitHub Actions IaC and 4-Engine GitOps" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Live-Tested on GCP · 34 GHA IaC Workflows · 4 CI Engines · Argo CD · Backstage IDP · 4 Grafanas · k6 &amp; FinOps</span>
+</div>
+<h3 class="nb-bp-card__title">Nubenetes Reference Platform (jenkins-2026): Full-Lifecycle GKE, GitHub Actions IaC and 4-Engine GitOps</h3>
+<p class="nb-bp-card__summary">Built and battle-tested over a full month of live provisioning and load testing with Claude Code Opus 4.8 (plus Gemini Google AI Ultra contributions), where real Google Cloud infrastructure and compute was the primary engineering investment (backed by 28...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/GoogleCloudPlatform/#architectural-blueprint-full-lifecycle-gke-reference-platform-caf-github-actions-iac-and-gke-vs-eks-vs-aks">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_nextgen_platform_lifecycle_finops_multiengine_gitops.svg" target="_blank" rel="noopener noreferrer">🔍 SVG (2) ↗</a>
+<a class="nb-bp-card__action" href="https://github.com/nubenetes/jenkins-2026" target="_blank" rel="noopener noreferrer">🐙 Repo ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="4" data-tags="Azure|Kubernetes &amp; CNCF|Platform &amp; IaC|AI &amp; MLOps|Security &amp; Governance" data-search="Enterprise IaC Blueprint: AVM, Terraform and GitHub Actions AVM · Terraform · GitHub Actions · Managed DevOps Pools · Private Link · AI-Generated IaC Governance · Imperative vs. Declarative Azure Verified Modules (AVM) standardize what gets deployed, Terraform (with OpenTofu compatibility) governs declarative state across Dev/Test/Prod, and GitHub Actions automates Azure Policy-scanned, passwordless Entra OIDC delivery with approval gates. As... Infrastructure as Code, GitOps and Platform Engineering Azure Kubernetes &amp; CNCF Platform &amp; IaC AI &amp; MLOps Security &amp; Governance">
+<a class="nb-bp-card__visual" href="/images/nubenetes_avm_terraform_github_actions.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Enterprise IaC Blueprint: AVM, Terraform and GitHub Actions"><img class="nb-bp-card__img" src="/images/nubenetes_avm_terraform_github_actions.svg" alt="Enterprise IaC Blueprint: AVM, Terraform and GitHub Actions" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">AVM · Terraform · GitHub Actions · Managed DevOps Pools · Private Link · AI-Generated IaC Governance · Imperative vs. Declarative</span>
+</div>
+<h3 class="nb-bp-card__title">Enterprise IaC Blueprint: AVM, Terraform and GitHub Actions</h3>
+<p class="nb-bp-card__summary">Azure Verified Modules (AVM) standardize what gets deployed, Terraform (with OpenTofu compatibility) governs declarative state across Dev/Test/Prod, and GitHub Actions automates Azure Policy-scanned, passwordless Entra OIDC delivery with approval gates. As...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/terraform/#architectural-blueprint-avm-terraform-and-github-actions-for-azure">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_avm_terraform_github_actions.svg" target="_blank" rel="noopener noreferrer">🔍 SVG (4) ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="4" data-tags="Azure|Kubernetes &amp; CNCF|Platform &amp; IaC|Kubernetes &amp; SRE|AI &amp; MLOps|Security &amp; Governance" data-search="Real-World Azure Terraform and Azure DevOps: Simulated Stacks, Dual-Repo Lineage and azurerm v4 Modernization Live Base (v1.8.13) · Agentic v2.5.0 · CAF &amp; WAF Dec 2026 · Zero AVM · 5 Lifecycle Pipelines (Day 0→SRE→Destroy) · 6 terraform test Suites Pair nubenetes/terraform-azure-devops (v1.8.13 live-tested human baseline across 8 Azure roots with d-prefix lab isolation, DRY locals.tf, and manual Day-2 state scripts) with nubenetes/terraform-azure-devops-agentic (v2.5.0-agentic — offline-validated... Infrastructure as Code, GitOps and Platform Engineering Azure Kubernetes &amp; CNCF Platform &amp; IaC Kubernetes &amp; SRE AI &amp; MLOps Security &amp; Governance">
+<a class="nb-bp-card__visual" href="/images/nubenetes_azure_terraform_simulated_stacks_modernization.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Real-World Azure Terraform and Azure DevOps: Simulated Stacks, Dual-Repo Lineage and azurerm v4 Modernization"><img class="nb-bp-card__img" src="/images/nubenetes_azure_terraform_simulated_stacks_modernization.svg" alt="Real-World Azure Terraform and Azure DevOps: Simulated Stacks, Dual-Repo Lineage and azurerm v4 Modernization" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Live Base (v1.8.13) · Agentic v2.5.0 · CAF &amp; WAF Dec 2026 · Zero AVM · 5 Lifecycle Pipelines (Day 0→SRE→Destroy) · 6 terraform test Suites</span>
+</div>
+<h3 class="nb-bp-card__title">Real-World Azure Terraform and Azure DevOps: Simulated Stacks, Dual-Repo Lineage and azurerm v4 Modernization</h3>
+<p class="nb-bp-card__summary">Pair nubenetes/terraform-azure-devops (v1.8.13 live-tested human baseline across 8 Azure roots with d-prefix lab isolation, DRY locals.tf, and manual Day-2 state scripts) with nubenetes/terraform-azure-devops-agentic (v2.5.0-agentic — offline-validated...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/terraform/#architectural-blueprint-multi-region-azure-terraform-and-azure-devops-simulated-stacks-dual-repo-lineage-and-azurerm-v4-modernization">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_azure_terraform_simulated_stacks_modernization.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+<a class="nb-bp-card__action" href="https://github.com/nubenetes/terraform-azure-devops" target="_blank" rel="noopener noreferrer">🐙 Repo ↗</a>
+<a class="nb-bp-card__action" href="https://www.youtube.com/playlist?list=PLVaF5eQPP4Uc" target="_blank" rel="noopener noreferrer">📺 Series ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="4" data-tags="Azure|AWS|GCP|Kubernetes &amp; CNCF|Platform &amp; IaC|Kubernetes &amp; SRE" data-search="IaC Provisioning Control Planes Compared: Terraform and OpenTofu vs. Crossplane vs. Kro, ACK and ASO Terraform &amp; OpenTofu · Crossplane (CNCF Graduated) · Kro · ACK &amp; ASO · Drift Healing Use Terraform / OpenTofu push-based plan → apply gates for Day-0 accounts, VPCs, IAM, and Kubernetes cluster bootstrap; adopt Crossplane (CNCF Graduated) or lightweight vendor-native controllers (Kro, AWS ACK, Azure ASO, GCP Config Connector) for Day-2... Infrastructure as Code, GitOps and Platform Engineering Azure AWS GCP Kubernetes &amp; CNCF Platform &amp; IaC Kubernetes &amp; SRE">
+<a class="nb-bp-card__visual" href="/images/nubenetes_terraform_vs_crossplane_control_planes.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: IaC Provisioning Control Planes Compared: Terraform and OpenTofu vs. Crossplane vs. Kro, ACK and ASO"><img class="nb-bp-card__img" src="/images/nubenetes_terraform_vs_crossplane_control_planes.svg" alt="IaC Provisioning Control Planes Compared: Terraform and OpenTofu vs. Crossplane vs. Kro, ACK and ASO" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Terraform &amp; OpenTofu · Crossplane (CNCF Graduated) · Kro · ACK &amp; ASO · Drift Healing</span>
+</div>
+<h3 class="nb-bp-card__title">IaC Provisioning Control Planes Compared: Terraform and OpenTofu vs. Crossplane vs. Kro, ACK and ASO</h3>
+<p class="nb-bp-card__summary">Use Terraform / OpenTofu push-based plan → apply gates for Day-0 accounts, VPCs, IAM, and Kubernetes cluster bootstrap; adopt Crossplane (CNCF Graduated) or lightweight vendor-native controllers (Kro, AWS ACK, Azure ASO, GCP Config Connector) for Day-2...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/iac/#architectural-blueprint-iac-provisioning-control-planes-terraform-and-opentofu-vs-crossplane-vs-kro-ack-and-aso">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_terraform_vs_crossplane_control_planes.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="4" data-tags="Kubernetes &amp; CNCF|Platform &amp; IaC|Kubernetes &amp; SRE|AI &amp; MLOps" data-search="Ansible Architecture Blueprint: Playbook vs. Role vs. Collection Ansible · Playbook (Execute) · Role (Reuse) · Collection (Distribute) · RHEL &amp; DevOps Scale configuration management across RHEL, Linux fleets, and Kubernetes infrastructure by separating three layers: Playbooks define and execute workflows against managed hosts; Roles (tasks/, handlers/, templates/, defaults/, files/) package standardized... Infrastructure as Code, GitOps and Platform Engineering Kubernetes &amp; CNCF Platform &amp; IaC Kubernetes &amp; SRE AI &amp; MLOps">
+<a class="nb-bp-card__visual" href="/images/nubenetes_ansible_playbook_role_collection.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Ansible Architecture Blueprint: Playbook vs. Role vs. Collection"><img class="nb-bp-card__img" src="/images/nubenetes_ansible_playbook_role_collection.svg" alt="Ansible Architecture Blueprint: Playbook vs. Role vs. Collection" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Ansible · Playbook (Execute) · Role (Reuse) · Collection (Distribute) · RHEL &amp; DevOps</span>
+</div>
+<h3 class="nb-bp-card__title">Ansible Architecture Blueprint: Playbook vs. Role vs. Collection</h3>
+<p class="nb-bp-card__summary">Scale configuration management across RHEL, Linux fleets, and Kubernetes infrastructure by separating three layers: Playbooks define and execute workflows against managed hosts; Roles (tasks/, handlers/, templates/, defaults/, files/) package standardized...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/ansible/#architectural-blueprint-ansible-playbook-vs-role-vs-collection">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_ansible_playbook_role_collection.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="4" data-tags="AWS|Kubernetes &amp; CNCF|Platform &amp; IaC" data-search="Enterprise GitOps Blueprint: Argo CD v3.6 Argo CD v3.6 · Server-Side Diff · ~70% Less RAM · KServe/CNPG Health · SLSA Level 3 Argo CD v3.6.0 (docs) removes legacy Structured-Merge Diff in favor of webhook-safe Server-Side Diff, cuts controller RAM by up to ~70%, adds native CRD health checks for KServe, CloudNativePG, Velero, Kyverno, Gateway API, AWS ACK, Tekton, and Kro, and... Infrastructure as Code, GitOps and Platform Engineering AWS Kubernetes &amp; CNCF Platform &amp; IaC">
+<a class="nb-bp-card__visual" href="/images/nubenetes_argocd_36_architecture.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Enterprise GitOps Blueprint: Argo CD v3.6"><img class="nb-bp-card__img" src="/images/nubenetes_argocd_36_architecture.svg" alt="Enterprise GitOps Blueprint: Argo CD v3.6" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Argo CD v3.6 · Server-Side Diff · ~70% Less RAM · KServe/CNPG Health · SLSA Level 3</span>
+</div>
+<h3 class="nb-bp-card__title">Enterprise GitOps Blueprint: Argo CD v3.6</h3>
+<p class="nb-bp-card__summary">Argo CD v3.6.0 (docs) removes legacy Structured-Merge Diff in favor of webhook-safe Server-Side Diff, cuts controller RAM by up to ~70%, adds native CRD health checks for KServe, CloudNativePG, Velero, Kyverno, Gateway API, AWS ACK, Tekton, and Kro, and...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/argo/#architectural-blueprint-enterprise-gitops-with-argo-cd-v36">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_argocd_36_architecture.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="4" data-tags="Kubernetes &amp; CNCF|Platform &amp; IaC|Kubernetes &amp; SRE|Security &amp; Governance" data-search="Argo CD Multi-Org GitHub App Auth: Repository Credential Templates (repo-creds) and EMU Migrations Argo CD · Multi-Org GitHub Apps · repo-creds Secrets · Longest Prefix Matching · GitHub EMU During GitHub Enterprise Managed Users (EMU) migrations, configure one Kubernetes Secret labeled argocd.argoproj.io/secret-type: repo-creds per organization (Org A → GitHub App A, Org B EMU → GitHub App B). Argo CD resolves repository credentials by... Infrastructure as Code, GitOps and Platform Engineering Kubernetes &amp; CNCF Platform &amp; IaC Kubernetes &amp; SRE Security &amp; Governance">
+<a class="nb-bp-card__visual" href="/images/nubenetes_argocd_multi_org_github_app_repocreds.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Argo CD Multi-Org GitHub App Auth: Repository Credential Templates (repo-creds) and EMU Migrations"><img class="nb-bp-card__img" src="/images/nubenetes_argocd_multi_org_github_app_repocreds.svg" alt="Argo CD Multi-Org GitHub App Auth: Repository Credential Templates (repo-creds) and EMU Migrations" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Argo CD · Multi-Org GitHub Apps · repo-creds Secrets · Longest Prefix Matching · GitHub EMU</span>
+</div>
+<h3 class="nb-bp-card__title">Argo CD Multi-Org GitHub App Auth: Repository Credential Templates (repo-creds) and EMU Migrations</h3>
+<p class="nb-bp-card__summary">During GitHub Enterprise Managed Users (EMU) migrations, configure one Kubernetes Secret labeled argocd.argoproj.io/secret-type: repo-creds per organization (Org A → GitHub App A, Org B EMU → GitHub App B). Argo CD resolves repository credentials by...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/argo/#architectural-blueprint-multi-organization-github-app-authentication-in-argo-cd-repo-creds-and-emu-migrations">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_argocd_multi_org_github_app_repocreds.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="4" data-tags="Kubernetes &amp; CNCF|Platform &amp; IaC" data-search="Enterprise CI and CD GitOps Blueprint: Backstage, Jenkins Job DSL, JCasC and Argo CD Backstage Scaffolder · Jenkins JCasC &amp; Job DSL · Pattern A vs B · SLSA L3 · Argo CD Bridge Harmonize Backstage Software Templates, Jenkins JCasC + Job DSL, SLSA v1.0 rootless builds (Kaniko, Syft CycloneDX, Sigstore Cosign), and Argo CD Sync Options (ServerSideApply=true, PruneLast=true). Contrast Pattern A (Multibranch Jenkinsfile) vs. Pattern... Infrastructure as Code, GitOps and Platform Engineering Kubernetes &amp; CNCF Platform &amp; IaC">
+<a class="nb-bp-card__visual" href="/images/nubenetes_backstage_jenkins_jobdsl_gitops_patterns.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Enterprise CI and CD GitOps Blueprint: Backstage, Jenkins Job DSL, JCasC and Argo CD"><img class="nb-bp-card__img" src="/images/nubenetes_backstage_jenkins_jobdsl_gitops_patterns.svg" alt="Enterprise CI and CD GitOps Blueprint: Backstage, Jenkins Job DSL, JCasC and Argo CD" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Backstage Scaffolder · Jenkins JCasC &amp; Job DSL · Pattern A vs B · SLSA L3 · Argo CD Bridge</span>
+</div>
+<h3 class="nb-bp-card__title">Enterprise CI and CD GitOps Blueprint: Backstage, Jenkins Job DSL, JCasC and Argo CD</h3>
+<p class="nb-bp-card__summary">Harmonize Backstage Software Templates, Jenkins JCasC + Job DSL, SLSA v1.0 rootless builds (Kaniko, Syft CycloneDX, Sigstore Cosign), and Argo CD Sync Options (ServerSideApply=true, PruneLast=true). Contrast Pattern A (Multibranch Jenkinsfile) vs. Pattern...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/jenkins/#architectural-blueprint-harmonizing-backstage-jenkins-job-dsl-jcasc-and-gitops-without-click-ops">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_backstage_jenkins_jobdsl_gitops_patterns.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+<a class="nb-bp-card__action" href="https://github.com/nubenetes/jenkins-backstage-gitops-patterns" target="_blank" rel="noopener noreferrer">🐙 Repo ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="4" data-tags="Azure|Kubernetes &amp; CNCF|Platform &amp; IaC|Security &amp; Governance" data-search="Azure DevOps CI Blueprint: Understanding YAML-Based Azure Pipelines Azure DevOps · YAML CI · Trigger · Pool · Stages · Jobs · Steps · Variables &amp; DevSecOps Defining CI workflows in azure-pipelines.yml turns build, test, and security validation into peer-reviewed code stored alongside application sources: trigger: controls when runs start, pool: selects hosted or private-VNet Managed DevOps Pools, stages: /... Infrastructure as Code, GitOps and Platform Engineering Azure Kubernetes &amp; CNCF Platform &amp; IaC Security &amp; Governance">
+<a class="nb-bp-card__visual" href="/images/nubenetes_azure_pipelines_yaml_ci_anatomy.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Azure DevOps CI Blueprint: Understanding YAML-Based Azure Pipelines"><img class="nb-bp-card__img" src="/images/nubenetes_azure_pipelines_yaml_ci_anatomy.svg" alt="Azure DevOps CI Blueprint: Understanding YAML-Based Azure Pipelines" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Azure DevOps · YAML CI · Trigger · Pool · Stages · Jobs · Steps · Variables &amp; DevSecOps</span>
+</div>
+<h3 class="nb-bp-card__title">Azure DevOps CI Blueprint: Understanding YAML-Based Azure Pipelines</h3>
+<p class="nb-bp-card__summary">Defining CI workflows in azure-pipelines.yml turns build, test, and security validation into peer-reviewed code stored alongside application sources: trigger: controls when runs start, pool: selects hosted or private-VNet Managed DevOps Pools, stages: /...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/cicd/#architectural-blueprint-azure-pipelines-anatomy-of-yaml-based-ci-pipelines">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_azure_pipelines_yaml_ci_anatomy.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="4" data-tags="Kubernetes &amp; CNCF|Platform &amp; IaC|AI &amp; MLOps|Security &amp; Governance" data-search="GitOps Secrets Management Compared: External Secrets Operator vs. Sealed Secrets vs. SOPS vs. Secrets Store CSI OIDC Workload ID · External Secrets Operator · Sealed Secrets · SOPS · Secrets Store CSI (tmpfs) Zero plaintext secrets belong in Git. Compare External Secrets Operator (ESO) (CNCF Incubating enterprise default with automatic polling &amp; dynamic generators), Bitnami Sealed Secrets (air-gapped kubeseal cluster keys), Mozilla SOPS (KMS / Age Git-native... Infrastructure as Code, GitOps and Platform Engineering Kubernetes &amp; CNCF Platform &amp; IaC AI &amp; MLOps Security &amp; Governance">
+<a class="nb-bp-card__visual" href="/images/nubenetes_gitops_secrets_management_compared.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: GitOps Secrets Management Compared: External Secrets Operator vs. Sealed Secrets vs. SOPS vs. Secrets Store CSI"><img class="nb-bp-card__img" src="/images/nubenetes_gitops_secrets_management_compared.svg" alt="GitOps Secrets Management Compared: External Secrets Operator vs. Sealed Secrets vs. SOPS vs. Secrets Store CSI" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">OIDC Workload ID · External Secrets Operator · Sealed Secrets · SOPS · Secrets Store CSI (tmpfs)</span>
+</div>
+<h3 class="nb-bp-card__title">GitOps Secrets Management Compared: External Secrets Operator vs. Sealed Secrets vs. SOPS vs. Secrets Store CSI</h3>
+<p class="nb-bp-card__summary">Zero plaintext secrets belong in Git. Compare External Secrets Operator (ESO) (CNCF Incubating enterprise default with automatic polling &amp; dynamic generators), Bitnami Sealed Secrets (air-gapped kubeseal cluster keys), Mozilla SOPS (KMS / Age Git-native...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/gitops/#architectural-blueprint-gitops-secrets-management-compared-eso-vs-sealed-secrets-vs-sops-vs-secrets-store-csi">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_gitops_secrets_management_compared.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="4" data-tags="Kubernetes &amp; CNCF|Platform &amp; IaC|Kubernetes &amp; SRE|AI &amp; MLOps" data-search="Progressive Delivery and GitOps Engines: Argo CD and Argo Rollouts vs. Flux and Flagger Argo CD + Argo Rollouts · Flux + Flagger · Gateway API Canary · Blue/Green · Auto-Rollback Pair Argo CD with Argo Rollouts (CNCF Graduated), or Flux CD (CNCF Graduated) with Flagger (CNCF Graduated) to shift traffic progressively (5% → 25% → 50% → 100%) over Kubernetes Gateway API HTTPRoute and roll back automatically on Prometheus / Datadog /... Infrastructure as Code, GitOps and Platform Engineering Kubernetes &amp; CNCF Platform &amp; IaC Kubernetes &amp; SRE AI &amp; MLOps">
+<a class="nb-bp-card__visual" href="/images/nubenetes_progressive_delivery_argo_rollouts_vs_flagger.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Progressive Delivery and GitOps Engines: Argo CD and Argo Rollouts vs. Flux and Flagger"><img class="nb-bp-card__img" src="/images/nubenetes_progressive_delivery_argo_rollouts_vs_flagger.svg" alt="Progressive Delivery and GitOps Engines: Argo CD and Argo Rollouts vs. Flux and Flagger" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Argo CD + Argo Rollouts · Flux + Flagger · Gateway API Canary · Blue/Green · Auto-Rollback</span>
+</div>
+<h3 class="nb-bp-card__title">Progressive Delivery and GitOps Engines: Argo CD and Argo Rollouts vs. Flux and Flagger</h3>
+<p class="nb-bp-card__summary">Pair Argo CD with Argo Rollouts (CNCF Graduated), or Flux CD (CNCF Graduated) with Flagger (CNCF Graduated) to shift traffic progressively (5% → 25% → 50% → 100%) over Kubernetes Gateway API HTTPRoute and roll back automatically on Prometheus / Datadog /...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/gitops/#architectural-blueprint-progressive-delivery-and-gitops-engines-argo-cd-and-argo-rollouts-vs-flux-and-flagger">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_progressive_delivery_argo_rollouts_vs_flagger.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+</div>
+</section>
+<section class="nb-bp-track-section" data-track-section="5">
+<h2>Track 5: Observability and AIOps</h2>
+<div class="nb-bp-grid">
+<article class="nb-bp-card" data-track="5" data-tags="Kubernetes &amp; CNCF|Kubernetes &amp; SRE|AI &amp; MLOps" data-search="Observability Blueprint: 7 Pillars, Grafana 13.3.2 OSS and AI Observability 7 Pillars · Grafana 13.3.2 OSS · Grafana Cloud · OTel GenAI · OpenLIT · AI for Obs Modern Cloud Native monitoring spans 7 unified pillars via Grafana Alloy and OpenTelemetry: Metrics (Mimir), Logs (Loki), Traces (Tempo), Profiling (Pyroscope), RUM &amp; Synthetics (Faro / k6), eBPF (Beyla), and AI Telemetry (OTel GenAI / OpenLIT). Pair... Observability and AIOps Kubernetes &amp; CNCF Kubernetes &amp; SRE AI &amp; MLOps">
+<a class="nb-bp-card__visual" href="/images/nubenetes_observability_7_pillars_grafana_13.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Observability Blueprint: 7 Pillars, Grafana 13.3.2 OSS and AI Observability"><img class="nb-bp-card__img" src="/images/nubenetes_observability_7_pillars_grafana_13.svg" alt="Observability Blueprint: 7 Pillars, Grafana 13.3.2 OSS and AI Observability" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">7 Pillars · Grafana 13.3.2 OSS · Grafana Cloud · OTel GenAI · OpenLIT · AI for Obs</span>
+</div>
+<h3 class="nb-bp-card__title">Observability Blueprint: 7 Pillars, Grafana 13.3.2 OSS and AI Observability</h3>
+<p class="nb-bp-card__summary">Modern Cloud Native monitoring spans 7 unified pillars via Grafana Alloy and OpenTelemetry: Metrics (Mimir), Logs (Loki), Traces (Tempo), Profiling (Pyroscope), RUM &amp; Synthetics (Faro / k6), eBPF (Beyla), and AI Telemetry (OTel GenAI / OpenLIT). Pair...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/grafana/#architectural-blueprint-7-pillars-of-observability-with-grafana-1332-oss-and-grafana-cloud">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_observability_7_pillars_grafana_13.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="5" data-tags="Kubernetes &amp; CNCF|Platform &amp; IaC|Kubernetes &amp; SRE|AI &amp; MLOps|FinOps &amp; Strategy" data-search="Observability Blueprint: 7 Pillars with Datadog, GPU Monitoring and Bits AI 7 Pillars · Datadog · eBPF USM/CWS · LLM &amp; GPU Obs · Bits AI · Datadog MCP Datadog unifies all 7 Cloud Native observability pillars via a single DaemonSet Agent and native OpenTelemetry OTLP pipeline: Metrics, Logs, APM Traces, Continuous Profiling, RUM &amp; Synthetics, eBPF USM/NPM/CWS, and full-stack LLM Observability + GPU... Observability and AIOps Kubernetes &amp; CNCF Platform &amp; IaC Kubernetes &amp; SRE AI &amp; MLOps FinOps &amp; Strategy">
+<a class="nb-bp-card__visual" href="/images/nubenetes_observability_7_pillars_datadog.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Observability Blueprint: 7 Pillars with Datadog, GPU Monitoring and Bits AI"><img class="nb-bp-card__img" src="/images/nubenetes_observability_7_pillars_datadog.svg" alt="Observability Blueprint: 7 Pillars with Datadog, GPU Monitoring and Bits AI" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">7 Pillars · Datadog · eBPF USM/CWS · LLM &amp; GPU Obs · Bits AI · Datadog MCP</span>
+</div>
+<h3 class="nb-bp-card__title">Observability Blueprint: 7 Pillars with Datadog, GPU Monitoring and Bits AI</h3>
+<p class="nb-bp-card__summary">Datadog unifies all 7 Cloud Native observability pillars via a single DaemonSet Agent and native OpenTelemetry OTLP pipeline: Metrics, Logs, APM Traces, Continuous Profiling, RUM &amp; Synthetics, eBPF USM/NPM/CWS, and full-stack LLM Observability + GPU...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/monitoring/#architectural-blueprint-7-pillars-of-observability-with-datadog-llm-observability-and-bits-ai">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_observability_7_pillars_datadog.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="5" data-tags="Azure|Kubernetes &amp; SRE|AI &amp; MLOps" data-search="Observability Blueprint: Azure Observability Skills Plugin in VS Code and GitHub Copilot VS Code · GitHub Copilot · Azure Skills Marketplace · Azure Monitor · Microsoft Foundry · AKS · Azure MCP Available on the Azure Skills Marketplace (GitHub-Copilot-for-Azure) (Ignite 2026 Announcement), the Azure Observability Skills Plugin eliminates manual telemetry, Azure MCP Server, API, KQL query, and skill wiring inside VS Code Copilot — turning... Observability and AIOps Azure Kubernetes &amp; SRE AI &amp; MLOps">
+<a class="nb-bp-card__visual" href="/images/nubenetes_azure_observability_skills_plugin_vscode_copilot.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Observability Blueprint: Azure Observability Skills Plugin in VS Code and GitHub Copilot"><img class="nb-bp-card__img" src="/images/nubenetes_azure_observability_skills_plugin_vscode_copilot.svg" alt="Observability Blueprint: Azure Observability Skills Plugin in VS Code and GitHub Copilot" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">VS Code · GitHub Copilot · Azure Skills Marketplace · Azure Monitor · Microsoft Foundry · AKS · Azure MCP</span>
+</div>
+<h3 class="nb-bp-card__title">Observability Blueprint: Azure Observability Skills Plugin in VS Code and GitHub Copilot</h3>
+<p class="nb-bp-card__summary">Available on the Azure Skills Marketplace (GitHub-Copilot-for-Azure) (Ignite 2026 Announcement), the Azure Observability Skills Plugin eliminates manual telemetry, Azure MCP Server, API, KQL query, and skill wiring inside VS Code Copilot — turning...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/monitoring/#architectural-blueprint-azure-observability-skills-plugin-in-vs-code-and-github-copilot">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_azure_observability_skills_plugin_vscode_copilot.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="5" data-tags="Kubernetes &amp; CNCF|Kubernetes &amp; SRE|AI &amp; MLOps|FinOps &amp; Strategy" data-search="OpenTelemetry Collector Architecture and Telemetry FinOps: Agent vs. Gateway, eBPF and Tail Sampling OTLP · Agent DaemonSet · TraceID Load-Balance · Gateway Tail Sampling · eBPF Beyla · 40–70% FinOps Savings Pair OpenTelemetry Collector (OTLP) SDKs and zero-code kernel eBPF (Grafana Beyla) with a decoupled two-tier deployment: lightweight node Agents (k8sattributes + loadbalancing hashed by traceID) feeding scalable Gateway pools performing Tail Sampling (100%... Observability and AIOps Kubernetes &amp; CNCF Kubernetes &amp; SRE AI &amp; MLOps FinOps &amp; Strategy">
+<a class="nb-bp-card__visual" href="/images/nubenetes_opentelemetry_collector_finops_pipeline.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: OpenTelemetry Collector Architecture and Telemetry FinOps: Agent vs. Gateway, eBPF and Tail Sampling"><img class="nb-bp-card__img" src="/images/nubenetes_opentelemetry_collector_finops_pipeline.svg" alt="OpenTelemetry Collector Architecture and Telemetry FinOps: Agent vs. Gateway, eBPF and Tail Sampling" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">OTLP · Agent DaemonSet · TraceID Load-Balance · Gateway Tail Sampling · eBPF Beyla · 40–70% FinOps Savings</span>
+</div>
+<h3 class="nb-bp-card__title">OpenTelemetry Collector Architecture and Telemetry FinOps: Agent vs. Gateway, eBPF and Tail Sampling</h3>
+<p class="nb-bp-card__summary">Pair OpenTelemetry Collector (OTLP) SDKs and zero-code kernel eBPF (Grafana Beyla) with a decoupled two-tier deployment: lightweight node Agents (k8sattributes + loadbalancing hashed by traceID) feeding scalable Gateway pools performing Tail Sampling (100%...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/monitoring/#architectural-blueprint-opentelemetry-collector-architecture-and-telemetry-finops">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_opentelemetry_collector_finops_pipeline.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+</div>
+</section>
+<section class="nb-bp-track-section" data-track-section="6">
+<h2>Track 6: APIs, Messaging, Streaming and Enterprise Integration</h2>
+<div class="nb-bp-grid">
+<article class="nb-bp-card" data-track="6" data-tags="Kubernetes &amp; CNCF|Platform &amp; IaC" data-search="System Design Blueprint: 8 Architecture Patterns Traced Through One Order 8 Architecture Patterns · Modular Monolith · Microservices · Event-Driven · Serverless · CQRS · Hexagonal · Microkernel Trace the exact same customer order (Order #7311) across eight foundational patterns—Layered, Modular Monolith, Microservices, Event-Driven, Serverless, CQRS + Event Sourcing, Hexagonal (Ports &amp; Adapters), and Microkernel—plus the Scale Ladder showing when... APIs, Messaging, Streaming and Enterprise Integration Kubernetes &amp; CNCF Platform &amp; IaC">
+<a class="nb-bp-card__visual" href="/images/nubenetes_eight_architecture_patterns_one_order.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: System Design Blueprint: 8 Architecture Patterns Traced Through One Order"><img class="nb-bp-card__img" src="/images/nubenetes_eight_architecture_patterns_one_order.svg" alt="System Design Blueprint: 8 Architecture Patterns Traced Through One Order" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">8 Architecture Patterns · Modular Monolith · Microservices · Event-Driven · Serverless · CQRS · Hexagonal · Microkernel</span>
+</div>
+<h3 class="nb-bp-card__title">System Design Blueprint: 8 Architecture Patterns Traced Through One Order</h3>
+<p class="nb-bp-card__summary">Trace the exact same customer order (Order #7311) across eight foundational patterns—Layered, Modular Monolith, Microservices, Event-Driven, Serverless, CQRS + Event Sourcing, Hexagonal (Ports &amp; Adapters), and Microkernel—plus the Scale Ladder showing when...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/introduction/#architectural-blueprint-8-software-architecture-patterns-traced-through-one-order">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_eight_architecture_patterns_one_order.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="6" data-tags="Kubernetes &amp; CNCF|AI &amp; MLOps" data-search="Architecture Pattern: REST APIs vs. Event-Driven Architecture (Synchronous vs. Asynchronous) REST APIs · Event-Driven Architecture · Sync vs. Async · OpenAPI · AsyncAPI · CloudEvents Not every service needs to know about every other service, and not every operation needs an immediate response. REST APIs (OpenAPI) shine for immediate request/response, straightforward contracts, and predictable execution when a caller needs an answer... APIs, Messaging, Streaming and Enterprise Integration Kubernetes &amp; CNCF AI &amp; MLOps">
+<a class="nb-bp-card__visual" href="/images/nubenetes_rest_vs_event_driven_architecture.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Architecture Pattern: REST APIs vs. Event-Driven Architecture (Synchronous vs. Asynchronous)"><img class="nb-bp-card__img" src="/images/nubenetes_rest_vs_event_driven_architecture.svg" alt="Architecture Pattern: REST APIs vs. Event-Driven Architecture (Synchronous vs. Asynchronous)" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">REST APIs · Event-Driven Architecture · Sync vs. Async · OpenAPI · AsyncAPI · CloudEvents</span>
+</div>
+<h3 class="nb-bp-card__title">Architecture Pattern: REST APIs vs. Event-Driven Architecture (Synchronous vs. Asynchronous)</h3>
+<p class="nb-bp-card__summary">Not every service needs to know about every other service, and not every operation needs an immediate response. REST APIs (OpenAPI) shine for immediate request/response, straightforward contracts, and predictable execution when a caller needs an answer...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/api/#architectural-blueprint-rest-apis-vs-event-driven-architecture-synchronous-vs-asynchronous">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_rest_vs_event_driven_architecture.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="6" data-tags="Kubernetes &amp; CNCF|AI &amp; MLOps|Security &amp; Governance" data-search="API Design Blueprint: REST vs. RESTful (Richardson Maturity Model and HATEOAS) API Design · Fielding 6 Constraints · Richardson Levels 0–3 · Level 2 vs. Level 3 HATEOAS Coined by Roy Fielding (2000) as 6 architectural constraints (not a protocol), true RESTful compliance culminates at Richardson Maturity Model Level 3 by embedding HATEOAS links in responses so servers can evolve URLs without breaking clients. In practice,... APIs, Messaging, Streaming and Enterprise Integration Kubernetes &amp; CNCF AI &amp; MLOps Security &amp; Governance">
+<a class="nb-bp-card__visual" href="/images/nubenetes_rest_vs_restful_richardson_maturity_model.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: API Design Blueprint: REST vs. RESTful (Richardson Maturity Model and HATEOAS)"><img class="nb-bp-card__img" src="/images/nubenetes_rest_vs_restful_richardson_maturity_model.svg" alt="API Design Blueprint: REST vs. RESTful (Richardson Maturity Model and HATEOAS)" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">API Design · Fielding 6 Constraints · Richardson Levels 0–3 · Level 2 vs. Level 3 HATEOAS</span>
+</div>
+<h3 class="nb-bp-card__title">API Design Blueprint: REST vs. RESTful (Richardson Maturity Model and HATEOAS)</h3>
+<p class="nb-bp-card__summary">Coined by Roy Fielding (2000) as 6 architectural constraints (not a protocol), true RESTful compliance culminates at Richardson Maturity Model Level 3 by embedding HATEOAS links in responses so servers can evolve URLs without breaking clients. In practice,...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/api/#architectural-blueprint-rest-vs-restful-fielding-constraints-richardson-maturity-model-and-hateoas">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_rest_vs_restful_richardson_maturity_model.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="6" data-tags="Kubernetes &amp; CNCF|Kubernetes &amp; SRE|AI &amp; MLOps" data-search="Streaming Blueprint: Modern Apache Kafka 4.x on Kubernetes Kafka 4.x · KRaft · Tiered Storage · Strimzi · Debezium &amp; Flink · AI Backbone Modern Apache Kafka 4.x eliminates ZooKeeper via KRaft, offloads cold segments to S3/GCS/Blob with Tiered Storage, adds queue-style Share Groups (KIP-932), and runs declaratively on Kubernetes via Strimzi alongside Cruise Control, Debezium CDC, Apicurio... APIs, Messaging, Streaming and Enterprise Integration Kubernetes &amp; CNCF Kubernetes &amp; SRE AI &amp; MLOps">
+<a class="nb-bp-card__visual" href="/images/nubenetes_kafka_4x_kubernetes_architecture.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Streaming Blueprint: Modern Apache Kafka 4.x on Kubernetes"><img class="nb-bp-card__img" src="/images/nubenetes_kafka_4x_kubernetes_architecture.svg" alt="Streaming Blueprint: Modern Apache Kafka 4.x on Kubernetes" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Kafka 4.x · KRaft · Tiered Storage · Strimzi · Debezium &amp; Flink · AI Backbone</span>
+</div>
+<h3 class="nb-bp-card__title">Streaming Blueprint: Modern Apache Kafka 4.x on Kubernetes</h3>
+<p class="nb-bp-card__summary">Modern Apache Kafka 4.x eliminates ZooKeeper via KRaft, offloads cold segments to S3/GCS/Blob with Tiered Storage, adds queue-style Share Groups (KIP-932), and runs declaratively on Kubernetes via Strimzi alongside Cruise Control, Debezium CDC, Apicurio...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/message-queue/#architectural-blueprint-modern-apache-kafka-4x-on-kubernetes">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_kafka_4x_kubernetes_architecture.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="6" data-tags="Kubernetes &amp; CNCF|Kubernetes &amp; SRE|AI &amp; MLOps" data-search="Architecture Comparison: Apache Kafka vs. Modern Streaming Alternatives Event Streams vs. Message Delivery · Kafka 4.x · RabbitMQ 4.x · Redpanda · WarpStream &amp; AutoMQ · NATS · Pulsar Both enable asynchronous communication between services with different message lifecycles: Apache Kafka 4.x focuses on event streams (a history book)—storing events in topics/partitions indexed by offsets so events remain retained after reading for... APIs, Messaging, Streaming and Enterprise Integration Kubernetes &amp; CNCF Kubernetes &amp; SRE AI &amp; MLOps">
+<a class="nb-bp-card__visual" href="/images/nubenetes_kafka_vs_rabbitmq_queue_vs_log.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Architecture Comparison: Apache Kafka vs. Modern Streaming Alternatives"><img class="nb-bp-card__img" src="/images/nubenetes_kafka_vs_rabbitmq_queue_vs_log.svg" alt="Architecture Comparison: Apache Kafka vs. Modern Streaming Alternatives" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Event Streams vs. Message Delivery · Kafka 4.x · RabbitMQ 4.x · Redpanda · WarpStream &amp; AutoMQ · NATS · Pulsar</span>
+</div>
+<h3 class="nb-bp-card__title">Architecture Comparison: Apache Kafka vs. Modern Streaming Alternatives</h3>
+<p class="nb-bp-card__summary">Both enable asynchronous communication between services with different message lifecycles: Apache Kafka 4.x focuses on event streams (a history book)—storing events in topics/partitions indexed by offsets so events remain retained after reading for...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/message-queue/#architectural-blueprint-apache-kafka-vs-modern-messaging-and-streaming-alternatives">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_kafka_vs_rabbitmq_queue_vs_log.svg" target="_blank" rel="noopener noreferrer">🔍 SVG (2) ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="6" data-tags="EU Sovereign &amp; On-Prem|Kubernetes &amp; CNCF|Platform &amp; IaC|Kubernetes &amp; SRE|AI &amp; MLOps" data-search="Enterprise Integration Blueprint: Modern TIBCO BWCE on Kubernetes/OpenShift vs. Kafka and Alternatives TIBCO BWCE 6.12/6.13 · OpenShift GitOps · BWCE vs. Kafka · Camel Quarkus · Temporal · MCP Hub TIBCO BusinessWorks Container Edition (BWCE) and unified TIBCO BusinessWorks 6.12 LTS / 6.13 now integrate natively with Kubernetes and Red Hat OpenShift via slimmer bwce-docker OCI images, OpenTelemetry OTLP traces, TIBCO Platform Data Planes &amp; MCP Hub,... APIs, Messaging, Streaming and Enterprise Integration EU Sovereign &amp; On-Prem Kubernetes &amp; CNCF Platform &amp; IaC Kubernetes &amp; SRE AI &amp; MLOps">
+<a class="nb-bp-card__visual" href="/images/nubenetes_tibco_bwce_vs_kafka_kubernetes_openshift.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Enterprise Integration Blueprint: Modern TIBCO BWCE on Kubernetes/OpenShift vs. Kafka and Alternatives"><img class="nb-bp-card__img" src="/images/nubenetes_tibco_bwce_vs_kafka_kubernetes_openshift.svg" alt="Enterprise Integration Blueprint: Modern TIBCO BWCE on Kubernetes/OpenShift vs. Kafka and Alternatives" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">TIBCO BWCE 6.12/6.13 · OpenShift GitOps · BWCE vs. Kafka · Camel Quarkus · Temporal · MCP Hub</span>
+</div>
+<h3 class="nb-bp-card__title">Enterprise Integration Blueprint: Modern TIBCO BWCE on Kubernetes/OpenShift vs. Kafka and Alternatives</h3>
+<p class="nb-bp-card__summary">TIBCO BusinessWorks Container Edition (BWCE) and unified TIBCO BusinessWorks 6.12 LTS / 6.13 now integrate natively with Kubernetes and Red Hat OpenShift via slimmer bwce-docker OCI images, OpenTelemetry OTLP traces, TIBCO Platform Data Planes &amp; MCP Hub,...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/message-queue/#architectural-blueprint-modern-tibco-bwce-on-kubernetes-and-openshift-vs-kafka-and-cloud-native-alternatives">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_tibco_bwce_vs_kafka_kubernetes_openshift.svg" target="_blank" rel="noopener noreferrer">🔍 SVG (2) ↗</a>
+<a class="nb-bp-card__action" href="https://github.com/nubenetes/jenkins-git-parameter-bwce" target="_blank" rel="noopener noreferrer">🐙 Repo ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="6" data-tags="Azure|Kubernetes &amp; CNCF|Platform &amp; IaC|Kubernetes &amp; SRE|AI &amp; MLOps" data-search="System Design Blueprint: Notification System at Scale (Event-Driven Multi-Channel Delivery) System Design · Kafka / RabbitMQ / Service Bus · Preferences · KEDA Workers · Email / SMS / Push · Retries &amp; DLQ A production notification platform requires reliable event ingestion (User Actions, Business Events, Scheduled Jobs, CRM/ERP), Kafka / RabbitMQ / Azure Service Bus buffering, a Preferences Service (opt-in/out, frequency caps, categories), horizontally... APIs, Messaging, Streaming and Enterprise Integration Azure Kubernetes &amp; CNCF Platform &amp; IaC Kubernetes &amp; SRE AI &amp; MLOps">
+<a class="nb-bp-card__visual" href="/images/nubenetes_notification_system_at_scale.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: System Design Blueprint: Notification System at Scale (Event-Driven Multi-Channel Delivery)"><img class="nb-bp-card__img" src="/images/nubenetes_notification_system_at_scale.svg" alt="System Design Blueprint: Notification System at Scale (Event-Driven Multi-Channel Delivery)" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">System Design · Kafka / RabbitMQ / Service Bus · Preferences · KEDA Workers · Email / SMS / Push · Retries &amp; DLQ</span>
+</div>
+<h3 class="nb-bp-card__title">System Design Blueprint: Notification System at Scale (Event-Driven Multi-Channel Delivery)</h3>
+<p class="nb-bp-card__summary">A production notification platform requires reliable event ingestion (User Actions, Business Events, Scheduled Jobs, CRM/ERP), Kafka / RabbitMQ / Azure Service Bus buffering, a Preferences Service (opt-in/out, frequency caps, categories), horizontally...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/message-queue/#architectural-blueprint-notification-system-at-scale-event-driven-multi-channel-delivery">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_notification_system_at_scale.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="6" data-tags="Azure|AI &amp; MLOps" data-search="Messaging Pattern Blueprint: Handling Large Payloads With the Service Bus Claim-Check Pattern Azure Service Bus · Claim-Check Pattern · Blob Private Endpoint · &lt; 5 KB Pointer · Lifecycle TTL · Multi-Cloud Even when Azure Service Bus Premium permits messages up to 100 MB (256 KB on Standard), sending heavy JSON/XML files through queues inflates broker memory pressure, latency, and Dead-Letter Queue (DLQ) replay risk. Using the Claim-Check Pattern, producers... APIs, Messaging, Streaming and Enterprise Integration Azure AI &amp; MLOps">
+<a class="nb-bp-card__visual" href="/images/nubenetes_azure_service_bus_claim_check_pattern.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Messaging Pattern Blueprint: Handling Large Payloads With the Service Bus Claim-Check Pattern"><img class="nb-bp-card__img" src="/images/nubenetes_azure_service_bus_claim_check_pattern.svg" alt="Messaging Pattern Blueprint: Handling Large Payloads With the Service Bus Claim-Check Pattern" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Azure Service Bus · Claim-Check Pattern · Blob Private Endpoint · &lt; 5 KB Pointer · Lifecycle TTL · Multi-Cloud</span>
+</div>
+<h3 class="nb-bp-card__title">Messaging Pattern Blueprint: Handling Large Payloads With the Service Bus Claim-Check Pattern</h3>
+<p class="nb-bp-card__summary">Even when Azure Service Bus Premium permits messages up to 100 MB (256 KB on Standard), sending heavy JSON/XML files through queues inflates broker memory pressure, latency, and Dead-Letter Queue (DLQ) replay risk. Using the Claim-Check Pattern, producers...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/message-queue/#architectural-blueprint-handling-large-payloads-with-the-service-bus-claim-check-pattern">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_azure_service_bus_claim_check_pattern.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="6" data-tags="AWS|Kubernetes &amp; CNCF|Kubernetes &amp; SRE" data-search="Streaming Blueprint: Change Data Capture (CDC) — Database Logs as Real-Time Events CDC · Source WAL / Binlog · Debezium / DMS / Fivetran · Kafka Transport · Search / Redis / Outbox / Iceberg Instead of nightly batch jobs, full table reloads, or repetitive database polling, Change Data Capture (CDC) reads INSERT, UPDATE, and DELETE changes directly from ordered transaction logs (PostgreSQL WAL / MySQL binlog) via Debezium, AWS DMS, or Fivetran... APIs, Messaging, Streaming and Enterprise Integration AWS Kubernetes &amp; CNCF Kubernetes &amp; SRE">
+<a class="nb-bp-card__visual" href="/images/nubenetes_change_data_capture_cdc_architecture.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Streaming Blueprint: Change Data Capture (CDC) — Database Logs as Real-Time Events"><img class="nb-bp-card__img" src="/images/nubenetes_change_data_capture_cdc_architecture.svg" alt="Streaming Blueprint: Change Data Capture (CDC) — Database Logs as Real-Time Events" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">CDC · Source WAL / Binlog · Debezium / DMS / Fivetran · Kafka Transport · Search / Redis / Outbox / Iceberg</span>
+</div>
+<h3 class="nb-bp-card__title">Streaming Blueprint: Change Data Capture (CDC) — Database Logs as Real-Time Events</h3>
+<p class="nb-bp-card__summary">Instead of nightly batch jobs, full table reloads, or repetitive database polling, Change Data Capture (CDC) reads INSERT, UPDATE, and DELETE changes directly from ordered transaction logs (PostgreSQL WAL / MySQL binlog) via Debezium, AWS DMS, or Fivetran...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/databases/#architectural-blueprint-change-data-capture-cdc-from-database-log-to-real-time-event-stream">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_change_data_capture_cdc_architecture.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="6" data-tags="Azure|AWS|GCP|Kubernetes &amp; CNCF|Kubernetes &amp; SRE|AI &amp; MLOps" data-search="Databases on Kubernetes vs. Managed DBaaS: CloudNativePG (CNCF Incubating) vs. RDS, Cloud SQL and Azure Flexible Server CloudNativePG (CNCF Incubating) · LocalPV NVMe · WAL/PITR · RDS / Cloud SQL / Azure Flexible Compare CloudNativePG (CNCF Incubating) (docs) — running declarative Primary + Streaming Replicas on fast OpenEBS LocalPV NVMe with continuous Barman WAL archiving/PITR to object storage — against managed hyperscaler DBaaS (AWS RDS/Aurora, GCP Cloud... APIs, Messaging, Streaming and Enterprise Integration Azure AWS GCP Kubernetes &amp; CNCF Kubernetes &amp; SRE AI &amp; MLOps">
+<a class="nb-bp-card__visual" href="/images/nubenetes_cloudnativepg_vs_managed_dbaas.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Databases on Kubernetes vs. Managed DBaaS: CloudNativePG (CNCF Incubating) vs. RDS, Cloud SQL and Azure Flexible Server"><img class="nb-bp-card__img" src="/images/nubenetes_cloudnativepg_vs_managed_dbaas.svg" alt="Databases on Kubernetes vs. Managed DBaaS: CloudNativePG (CNCF Incubating) vs. RDS, Cloud SQL and Azure Flexible Server" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">CloudNativePG (CNCF Incubating) · LocalPV NVMe · WAL/PITR · RDS / Cloud SQL / Azure Flexible</span>
+</div>
+<h3 class="nb-bp-card__title">Databases on Kubernetes vs. Managed DBaaS: CloudNativePG (CNCF Incubating) vs. RDS, Cloud SQL and Azure Flexible Server</h3>
+<p class="nb-bp-card__summary">Compare CloudNativePG (CNCF Incubating) (docs) — running declarative Primary + Streaming Replicas on fast OpenEBS LocalPV NVMe with continuous Barman WAL archiving/PITR to object storage — against managed hyperscaler DBaaS (AWS RDS/Aurora, GCP Cloud...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/databases/#architectural-blueprint-databases-on-kubernetes-cloudnativepg-vs-managed-cloud-dbaas">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_cloudnativepg_vs_managed_dbaas.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+</div>
+</section>
+<section class="nb-bp-track-section" data-track-section="7">
+<h2>Track 7: AI-Era Delivery, Methodologies and Engineering Roles</h2>
+<div class="nb-bp-grid">
+<article class="nb-bp-card" data-track="7" data-tags="EU Sovereign &amp; On-Prem|Platform &amp; IaC|Kubernetes &amp; SRE|AI &amp; MLOps|Security &amp; Governance|FinOps &amp; Strategy" data-search="Post-Scrum Methodologies and Role Evolution for AI-Agent Teams Kanban WIP · Post-Scrum · AI-DLC · SDD · Software / DevOps / SRE / IaC · DORA As highlighted by Javier Garzás (@javiergarzas), autonomous AI coding agents shift the delivery bottleneck from typing code to Spec-Driven Development (SDD), Context Engineering, WIP-capped PR/.tfplan verification, and platform stability (DORA 2025).... AI-Era Delivery, Methodologies and Engineering Roles EU Sovereign &amp; On-Prem Platform &amp; IaC Kubernetes &amp; SRE AI &amp; MLOps Security &amp; Governance FinOps &amp; Strategy">
+<a class="nb-bp-card__visual" href="/images/nubenetes_post_scrum_agentic_sdlc_blueprint.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Post-Scrum Methodologies and Role Evolution for AI-Agent Teams"><img class="nb-bp-card__img" src="/images/nubenetes_post_scrum_agentic_sdlc_blueprint.svg" alt="Post-Scrum Methodologies and Role Evolution for AI-Agent Teams" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Kanban WIP · Post-Scrum · AI-DLC · SDD · Software / DevOps / SRE / IaC · DORA</span>
+</div>
+<h3 class="nb-bp-card__title">Post-Scrum Methodologies and Role Evolution for AI-Agent Teams</h3>
+<p class="nb-bp-card__summary">As highlighted by Javier Garzás (@javiergarzas), autonomous AI coding agents shift the delivery bottleneck from typing code to Spec-Driven Development (SDD), Context Engineering, WIP-capped PR/.tfplan verification, and platform stability (DORA 2025)....</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/project-management-methodology/#architectural-blueprint-post-scrum-methodologies-and-role-evolution-for-ai-agent-teams">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_post_scrum_agentic_sdlc_blueprint.svg" target="_blank" rel="noopener noreferrer">🔍 SVG (4) ↗</a>
+<a class="nb-bp-card__action" href="https://www.youtube.com/playlist?list=PLB-3xSV3dAoU" target="_blank" rel="noopener noreferrer">📺 Series ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="7" data-tags="Kubernetes &amp; CNCF|AI &amp; MLOps" data-search="Career and Architecture Blueprint: AI Engineer vs. ML Engineer Model Layer · Product Layer · Shared Bridge · RAG &amp; MCP · vLLM &amp; KServe · Career On-Ramp ML Engineers build and optimize the model and GPU compute layer (PyTorch, Hugging Face Transformers, PEFT, Kubeflow Trainer, KubeRay, vLLM, KServe), whereas AI Engineers build the product and agentic layer (LlamaIndex, Qdrant, LangGraph, Google ADK, MCP,... AI-Era Delivery, Methodologies and Engineering Roles Kubernetes &amp; CNCF AI &amp; MLOps">
+<a class="nb-bp-card__visual" href="/images/nubenetes_ai_engineer_vs_ml_engineer.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Career and Architecture Blueprint: AI Engineer vs. ML Engineer"><img class="nb-bp-card__img" src="/images/nubenetes_ai_engineer_vs_ml_engineer.svg" alt="Career and Architecture Blueprint: AI Engineer vs. ML Engineer" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Model Layer · Product Layer · Shared Bridge · RAG &amp; MCP · vLLM &amp; KServe · Career On-Ramp</span>
+</div>
+<h3 class="nb-bp-card__title">Career and Architecture Blueprint: AI Engineer vs. ML Engineer</h3>
+<p class="nb-bp-card__summary">ML Engineers build and optimize the model and GPU compute layer (PyTorch, Hugging Face Transformers, PEFT, Kubeflow Trainer, KubeRay, vLLM, KServe), whereas AI Engineers build the product and agentic layer (LlamaIndex, Qdrant, LangGraph, Google ADK, MCP,...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/ai-engineering/#architectural-blueprint-ai-engineer-vs-ml-engineer-model-layer-vs-product-layer">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_ai_engineer_vs_ml_engineer.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+</div>
+</section>
+</div>

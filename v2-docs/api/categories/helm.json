@@ -1,0 +1,682 @@
+{
+  "okf_version": "0.3",
+  "slug": "helm",
+  "title": "Helm",
+  "dimension": "Architectural Foundations",
+  "url": "https://nubenetes.com/helm/",
+  "resource_count": 99,
+  "fresh_2025_2026_count": 27,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[EMERGING]",
+    "[LEGACY]",
+    "[DE FACTO STANDARD]",
+    "[ENTERPRISE-STABLE]",
+    "[GUIDE]"
+  ],
+  "resources": [
+    {
+      "title": "Helm",
+      "url": "https://github.com/helm/helm",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 30385,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "graduated",
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Official Go implementation of the Helm client, acting as the package manager for Kubernetes. Helm manages complex application definitions through charts, providing repeatable deployments, in-place upgrades, and robust rollback capabilities."
+    },
+    {
+      "title": "Artifact Hub 🌟",
+      "url": "https://artifacthub.io",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The authoritative, CNCF-hosted decentralized web hub designed for discovering, installing, and monitoring cloud-native packages. It aggregates active Helm charts, Kubernetes operators, Tekton tasks, and OCI artifacts with comprehensive security and maintenance tracking."
+    },
+    {
+      "title": "kubeapps.dev 🌟",
+      "url": "https://kubeapps.dev",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A web-based control plane for deploying and managing packaged cloud-native applications on Kubernetes. Provides visual tooling to interact with Helm charts, Operators, and Carvel packages with integrated RBAC and multi-cluster deployment scopes."
+    },
+    {
+      "title": "blog.devops.dev: Stop cloning helm charts! Enough! 🌟",
+      "url": "https://blog.devops.dev/stop-cloning-helm-charts-enough-b40fb5d67ac7?gi=c2cad1327eb5",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and architectural reference for blog.devops.dev: Stop cloning helm charts! Enough! 🌟 in the Helm ecosystem (blog.devops.dev)."
+    },
+    {
+      "title": "itnext.io: Reference Other Values in Helm Chart Values File",
+      "url": "https://itnext.io/reference-other-values-in-helm-chart-values-file-19d44d9276c7?gi=3ff4d2dab194",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and architectural reference for itnext.io: Reference Other Values in Helm Chart Values File in the Helm ecosystem (itnext.io)."
+    },
+    {
+      "title": "github.com/helmfile/helmfile",
+      "url": "https://github.com/helmfile/helmfile",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 5227,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The premier declarative orchestrator for multi-chart environments. Helmfile allows infrastructure-as-code developers to build multi-environment states, map release hierarchies, automate parameter layering, and enforce GitOps deployment sequences seamlessly."
+    },
+    {
+      "title": "Jenkins",
+      "url": "https://github.com/helm/charts/tree/master/stable/jenkins",
+      "year": "2020",
+      "stars": 5,
+      "gh_stars": 15396,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LEGACY]"
+      ],
+      "summary": "The deprecated stable Helm chart repository for Jenkins. It is strongly recommended to avoid this legacy version, as active development and security patches have transitioned exclusively to the official Jenkins community repository on Artifact Hub."
+    },
+    {
+      "title": "sstarcher/helm-exporter",
+      "url": "https://github.com/sstarcher/helm-exporter",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 307,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A Prometheus exporter designed to surface real-time metrics for deployed Helm releases. It monitors charts metadata, tracking status, revisions, and health states across namespaces to empower advanced alert rules."
+    },
+    {
+      "title": "github.com/komodorio/helm-dashboard 🌟",
+      "url": "https://github.com/komodorio/helm-dashboard",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": 5857,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A real-time web UI dashboard tailored for managing, upgrading, and viewing Helm releases. It addresses the visibility gap for platform operators by facilitating live drift visualization, schema validation, and multi-version revision comparisons directly from a user-friendly browser interface."
+    },
+    {
+      "title": "Helm Diff Plugin 🌟",
+      "url": "https://github.com/databus23/helm-diff",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 3513,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "The essential Helm plugin that compares proposed templates with running cluster releases to output an exact color-coded unified diff. A foundational safety gate for continuous delivery, mitigating unexpected state drifts during upgrades."
+    },
+    {
+      "title": "helm-docs",
+      "url": "https://github.com/norwoodj/helm-docs",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": 1745,
+      "gh_license": "GPL-3.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An automated utility designed to generate clear Markdown documentation from Helm chart metadata and schema structures. By analyzing values.yaml schema annotations, it produces clean, standardized configuration tables. This ensures chart configurations remain self-documenting and structurally valid within CI/CD pipelines."
+    },
+    {
+      "title": "Helmsman: Helm Charts as Code 🌟",
+      "url": "https://github.com/mkubaczyk/helmsman",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": 1498,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[LEGACY]"
+      ],
+      "summary": "An enterprise-grade, GitOps-friendly engine for declaring Helm charts as code. By monitoring desired state files, it automates lifecycle tasks including installations, cross-cluster upgrades, namespace setup, and purging deprecated releases."
+    },
+    {
+      "title": "Nelm: A Helm Alternative for Kubernetes Deployments",
+      "url": "https://github.com/werf/nelm",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 1115,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A high-performance deployment engine embedded in Werf that provides a drop-in, robust alternative to standard Helm tracking. It addresses Helm's native state validation limitations by offering deep, real-time resource validation and status monitoring."
+    },
+    {
+      "title": "learn.hashicorp.com: Deploy a Helm-based application automatically with GitOps",
+      "url": "https://github.com/hashicorp/waypoint/tree/main/website/content/docs",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": 4717,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]",
+        "[LEGACY]"
+      ],
+      "summary": "Practical guide deploying Helm-based software within HashiCorp Waypoint pipelines. Compares native Waypoint continuous operations with declarative GitOps reconciliations, establishing streamlined automation protocols."
+    },
+    {
+      "title": "Codecentric Jenkins 🌟",
+      "url": "https://github.com/codecentric/helm-charts",
+      "year": "2025",
+      "stars": 3,
+      "gh_stars": 733,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[EMERGING]"
+      ],
+      "summary": "An active, community-maintained collection of high-quality Helm charts, featuring a robust configuration path for DevOps tooling like Jenkins. It provides clean, production-ready, security-hardened manifests optimized for enterprise use."
+    },
+    {
+      "title": "Helm mapkubeapis Plugin",
+      "url": "https://github.com/helm/helm-mapkubeapis",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 1038,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[LEGACY]"
+      ],
+      "summary": "Fundamental operator utility that edits release metadata in-place to update deprecated or removed Kubernetes APIs. Prevents release locks and upgrade failures when cluster components transition to newer API versions."
+    },
+    {
+      "title": "github: Nova 🌟",
+      "url": "https://github.com/fairwindsops/nova",
+      "year": "2025",
+      "stars": 3,
+      "gh_stars": 876,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[EMERGING]"
+      ],
+      "summary": "A critical cluster auditing utility that proactively scans running environments for outdated, insecure, or orphaned Helm releases. It cross-references current cluster deployments against upstream registries to alert operators of crucial patch requirements."
+    },
+    {
+      "title": "Choerodon Nexus3 🌟",
+      "url": "https://artifacthub.io/packages/helm/choerodon/nexus3",
+      "year": "2024",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An active Helm package designed to configure and orchestrate Sonatype Nexus3 instances. It handles data persistence, ingress routing, and performance tuning configurations optimized for enterprise container workloads."
+    },
+    {
+      "title": "helmwave/helmwave",
+      "url": "https://github.com/helmwave/helmwave",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 901,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "An emerging orchestrator implementing a 'Docker Compose' deployment feel for Helm charts. Featuring parallel execution plans, strict dependency resolution, and declarative configs, it offers platform teams a robust multi-chart orchestration tool."
+    },
+    {
+      "title": "HULL",
+      "url": "https://github.com/vidispine/hull",
+      "year": "2025",
+      "stars": 2,
+      "gh_stars": 295,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The Helm Utility Library Layer (HULL) is an innovative templating library designed to drastically reduce boilerplate code. It allows platform engineers to define Kubernetes resources declaratively within JSON/YAML schemas, minimizing redundant YAML scripting."
+    },
+    {
+      "title": "chart-doc-gen: Helm Chart Documentation Generator",
+      "url": "https://github.com/kubepack/chart-doc-gen",
+      "year": "2022",
+      "stars": 2,
+      "gh_stars": 122,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Command-line utility that extracts configuration variables directly from values.yaml to compile uniform Markdown files. Speeds up delivery by ensuring user manuals and codebases stay perfectly aligned."
+    },
+    {
+      "title": "JovianX/helm-release-plugin",
+      "url": "https://github.com/JovianX/helm-release-plugin",
+      "year": "2022",
+      "stars": 2,
+      "gh_stars": 114,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Utility command plugin allowing cluster administrators to inspect, unpack, and export deployment releases easily. Facilitates troubleshooting across multi-environment states and eases visual configuration comparisons."
+    },
+    {
+      "title": "redhat-certification: chart-verifier: Rules based tool to certify Helm charts' 🌟",
+      "url": "https://github.com/redhat-certification/chart-verifier",
+      "year": "2025",
+      "stars": 2,
+      "gh_stars": 62,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Red Hat's policy-enforcement checker built to certify Helm charts for enterprise deployment suitability on OpenShift platforms. It verifies that packaging templates align with platform standards, security models, and compliance benchmarks."
+    },
+    {
+      "title": "github.com/projectsveltos: sveltosctl",
+      "url": "https://github.com/projectsveltos/sveltosctl",
+      "year": "2025",
+      "stars": 2,
+      "gh_stars": 37,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The CLI dashboard for Project Sveltos. It specializes in executing dry-runs and drift validations on declarative ClusterProfiles to ensure configuration validity prior to propagating resources to remote edge clusters."
+    },
+    {
+      "title": "github.com/mumoshu/helm-x: Helm X Plugin",
+      "url": "https://github.com/mumoshu/helm-x",
+      "year": "2021",
+      "stars": 2,
+      "gh_stars": 178,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "An experimental Helm plugin developed to extend standard chart templates with custom scripting functions and enhanced lifecycle control. This project is now unmaintained, serving purely as a design blueprint."
+    },
+    {
+      "title": "tellerops/helm-teller",
+      "url": "https://github.com/tellerops/helm-teller",
+      "year": "2024",
+      "stars": 2,
+      "gh_stars": 69,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A highly specialized security plugin that interfaces with vault and KMS solutions to fetch secret values dynamically during deployment runtime. It eliminates the risk of committing sensitive configuration details to public code repositories."
+    },
+    {
+      "title": "maorfr/helm-backup: Helm Backup Plugin",
+      "url": "https://github.com/maorfr/helm-backup",
+      "year": "2021",
+      "stars": 2,
+      "gh_stars": 83,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An early state backup plugin designed to preserve localized copies of active Helm releases. Modern declarative GitOps frameworks (such as Argo CD or Flux) have made manual stateful backups obsolete."
+    },
+    {
+      "title": "GenieACS",
+      "url": "https://github.com/GeiserX/genieacs-container",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": 136,
+      "gh_license": "GPL-3.0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for GenieACS covering Helm Charts in Helm (github.com)."
+    },
+    {
+      "title": "Helm Kanvas Snapshot",
+      "url": "https://github.com/meshery-extensions/helm-kanvas-snapshot",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": 45,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Integrates Meshery's visualization layer into Helm pipelines. Enables engineers to capture runtime topology models and visually document deployed resource layouts directly from active releases."
+    },
+    {
+      "title": "Kubecrt",
+      "url": "https://github.com/blendle/kubecrt",
+      "year": "2021",
+      "stars": 1,
+      "gh_stars": 113,
+      "gh_license": "ISC",
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "An archived, early-stage conversion utility built to convert Helm charts into raw Kubernetes manifests. This project has been fully superseded by standard native capabilities like 'helm template' and is preserved solely as a historical reference of early declarative rendering strategies."
+    },
+    {
+      "title": "Automating Kubernetes Deployments with Helm Charts",
+      "url": "https://blog.devops.dev/automating-kubernetes-deployments-with-helm-charts-baaec0e6fbc5?gi=c9d378207430",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Automating Kubernetes Deployments with Helm Charts covering CICD Pipelines With Kubernetes in CI/CD (blog.devops.dev)."
+    },
+    {
+      "title": "blog.devops.dev: Hosting Your Own Helm Chart on GitHub with Chart Releaser",
+      "url": "https://blog.devops.dev/hosting-your-own-helm-chart-on-github-with-chart-releaser-a356ac10ce5c?gi=555cc235ace8",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and architectural reference for blog.devops.dev: Hosting Your Own Helm Chart on GitHub with Chart Releaser in the Helm ecosystem (blog.devops.dev)."
+    },
+    {
+      "title": "blog.searce.com: Transform Kubernetes Manifests into Helm Chart",
+      "url": "https://blog.searce.com/transform-kubernetes-manifests-into-helm-chart-f3d100688423?gi=e3b904bce1f6",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and architectural reference for blog.searce.com: Transform Kubernetes Manifests into Helm Chart in the Helm ecosystem (blog.searce.com)."
+    },
+    {
+      "title": "Doubleword Control Layer",
+      "url": "https://github.com/doublewordai/control-layer-chart",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": 0,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Doubleword Control Layer covering Helm Charts in Helm (github.com)."
+    },
+    {
+      "title": "faun.pub: Helm — Template Actions, Functions, and Pipelines 🌟",
+      "url": "https://faun.pub/helm-template-actions-functions-and-pipelines-16ed23ed336f?gi=ab56fbd27d79",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and architectural reference for faun.pub: Helm — Template Actions, Functions, and Pipelines 🌟 in the Helm ecosystem (faun.pub)."
+    },
+    {
+      "title": "faun.pub: Package and Deploy Your Application Using Helm Chart",
+      "url": "https://faun.pub/package-and-deploy-your-application-using-helm-chart-21f0c568e65c?gi=c6f5043e0d50",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and architectural reference for faun.pub: Package and Deploy Your Application Using Helm Chart in the Helm ecosystem (faun.pub)."
+    },
+    {
+      "title": "itnext.io: Database migrations on Kubernetes using Helm hooks",
+      "url": "https://itnext.io/database-migrations-on-kubernetes-using-helm-hooks-fb80c0d97805?gi=6fa3ad57a5bf",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Database migrations on Kubernetes using Helm hooks covering Database Migrations in Helm (itnext.io)."
+    },
+    {
+      "title": "itnext.io: Helm 3 Umbrella Charts & Standalone Chart Image Tags — An Alternative Approach",
+      "url": "https://itnext.io/helm-3-umbrella-charts-standalone-chart-image-tags-an-alternative-approach-78a218d74e2d?gi=7b0c708b161b",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and architectural reference for itnext.io: Helm 3 Umbrella Charts & Standalone Chart Image Tags — An Alternative Approach in the Helm ecosystem (itnext.io)."
+    },
+    {
+      "title": "itnext.io: Helm: reusable chart — named templates, and a generic chart for multiple applications",
+      "url": "https://itnext.io/helm-reusable-chart-named-templates-and-a-generic-chart-for-multiple-applications-13d9b26e9244?gi=ed6ec1dbc663",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Helm: reusable chart — named templates, and a generic chart for multiple applications covering Helm Chart Documentation in Helm (itnext.io)."
+    },
+    {
+      "title": "levelup.gitconnected.com: Helm 101 for Developers",
+      "url": "https://levelup.gitconnected.com/helm-101-for-developers-1c28e734937e?gi=123a51f04a56",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and architectural reference for levelup.gitconnected.com: Helm 101 for Developers in the Helm ecosystem (levelup.gitconnected.com)."
+    },
+    {
+      "title": "levelup.gitconnected.com: Helm — Data Sharing Between Parent and Child Chart",
+      "url": "https://levelup.gitconnected.com/helm-data-sharing-between-parent-and-child-chart-c4487a452d4e?gi=4d1d07339bc1",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and architectural reference for levelup.gitconnected.com: Helm — Data Sharing Between Parent and Child Chart in the Helm ecosystem (levelup.gitconnected.com)."
+    },
+    {
+      "title": "levelup.gitconnected.com: Helm—Named Templates",
+      "url": "https://levelup.gitconnected.com/helm-named-templates-de2efc3875d0?gi=26acc0b65d45",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and architectural reference for levelup.gitconnected.com: Helm—Named Templates in the Helm ecosystem (levelup.gitconnected.com)."
+    },
+    {
+      "title": "levelup.gitconnected.com: Introduction to Helm Dashboard",
+      "url": "https://levelup.gitconnected.com/introduction-to-helm-dashboard-dddf43e38cc2?gi=73dcdae80b54",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for levelup.gitconnected.com: Introduction to Helm Dashboard covering Helm Dashboard in Helm (levelup.gitconnected.com)."
+    },
+    {
+      "title": "helm-changelog: Create changelogs for Helm Charts, based on git history",
+      "url": "https://github.com/mogensen/helm-changelog",
+      "year": "2024",
+      "stars": 1,
+      "gh_stars": 43,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A smart CLI helper designed to parse git commit logs and automatically compile detailed changelogs for Helm releases. Ideal for maintaining human-readable release histories without manual maintenance bottlenecks during major release cycles."
+    },
+    {
+      "title": "github: Kubernetes Deployment Orchestrator",
+      "url": "https://github.com/SAP-archive/kubernetes-deployment-orchestrator",
+      "year": "2021",
+      "stars": 1,
+      "gh_stars": 11,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[LEGACY]"
+      ],
+      "summary": "An archived, experimental orchestrator developed by SAP to coordinate complex Helm releases and dependency chains across large multi-tenant landscapes. Kept strictly as a historic design blueprint for modular platform workflows."
+    },
+    {
+      "title": "github.com/jkosik: helm-decomposer",
+      "url": "https://github.com/jkosik/helm-decomposer",
+      "year": "2019",
+      "stars": 0,
+      "gh_stars": 53,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "An archived utility that parsed static Kubernetes manifests to automatically generate modular Helm charts. Unmaintained for several years, it serves as a legacy proof-of-concept for automated chart generation."
+    },
+    {
+      "title": "artifacthub.io: Official Helm charts for HAProxy and the HAProxy Kubernetes Ingress Controller on Artifact Hub 🌟",
+      "url": "https://artifacthub.io/packages/search?repo=haproxytech",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The official, production-grade Helm packages for HAProxy load balancers and Ingress Controllers. They offer high-performance routing, custom security profiles, proxy-protocol support, and robust SSL/TLS termination configs suitable for web traffic at scale."
+    },
+    {
+      "title": "Frigate",
+      "url": "https://frigate.readthedocs.io/en/latest",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Open-source documentation generator specializing in extracting complex metadata profiles from Helm values files. Provides teams with structural consistency by eliminating manual developer intervention when writing chart readmes."
+    },
+    {
+      "title": "helm.sh",
+      "url": "https://helm.sh",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Official documentation and getting started guide for Helm. Serves as the authoritative resource for understanding chart anatomy, template engines, and client commands, ensuring standardization in continuous integration pipelines."
+    },
+    {
+      "title": "prometheus-community.github.io: Prometheus Community Kubernetes Helm Charts 🌟",
+      "url": "https://prometheus-community.github.io/helm-charts",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The official Prometheus community Helm charts registry, housing the essential kube-prometheus-stack. This remains the absolute industry standard for managing Prometheus, Grafana dashboards, Alertmanager definitions, and metrics-collector sidecars."
+    }
+  ]
+}

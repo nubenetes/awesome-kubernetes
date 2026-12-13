@@ -1,0 +1,227 @@
+{
+  "okf_version": "0.3",
+  "slug": "eu-cloud-workloads-stack",
+  "title": "Hypervisors, IaaS, K8s & Sovereign AI",
+  "dimension": "European Sovereign Cloud & Private DCs",
+  "url": "https://nubenetes.com/eu-cloud-workloads-stack/",
+  "resource_count": 14,
+  "fresh_2025_2026_count": 14,
+  "top_tags": [
+    "[EMERGING]",
+    "[SOVEREIGN-EU]",
+    "[HYPERVISOR]",
+    "[GPU]",
+    "[NEOCLOUD]",
+    "[LEGACY]",
+    "[LLM]"
+  ],
+  "resources": [
+    {
+      "title": "Apache CloudStack",
+      "url": "https://cloudstack.apache.org",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[HYPERVISOR]"
+      ],
+      "summary": "Lightweight, turn-key multi-hypervisor (KVM, XCP-ng, VMware) IaaS orchestrator widely adopted by European MSPs seeking simpler day-2 operations than full OpenStack deployments."
+    },
+    {
+      "title": "Arsys Managed Kubernetes",
+      "url": "https://www.arsys.es/cloud/kubernetes",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Managed Kubernetes service hosted in Spain under ENS Alto and European GDPR jurisdiction with native load balancers, block storage, and IONOS Cloud API / Terraform integration."
+    },
+    {
+      "title": "Barcelona Supercomputing Center: MareNostrum 5",
+      "url": "https://www.bsc.es/marenostrum/marenostrum-5",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "European EuroHPC pre-exascale supercomputer hosted in Barcelona powered by thousands of NVIDIA Hopper H100 GPUs, anchoring Spain's AI Factory and sovereign foundation model ecosystem (Salamandra / ALIA)."
+    },
+    {
+      "title": "Mistral AI Sovereign Frontier Models",
+      "url": "https://mistral.ai",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[LLM]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Paris-based European AI champion delivering open-weight (Mistral/Mixtral/Codestral) and enterprise models optimized for self-hosted Kubernetes vLLM and European sovereign cloud AI endpoints."
+    },
+    {
+      "title": "Nebius Sovereign AI Cloud (Amsterdam HQ)",
+      "url": "https://nebius.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "European-headquartered AI hyperscaler operating massive InfiniBand-interconnected NVIDIA H100, H200, and Blackwell B200 superclusters in Finland and France with Kubernetes (MK8s), Slurm, and Sovereign S3 storage."
+    },
+    {
+      "title": "Nutanix AHV Enterprise Hypervisor",
+      "url": "https://www.nutanix.com/products/ahv",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[HYPERVISOR]"
+      ],
+      "summary": "Turnkey enterprise KVM-based hyperconverged platform providing Prism Central automation and VMware ESXi migration tooling for risk-averse enterprise private data centers."
+    },
+    {
+      "title": "OpenStack Open Source Cloud Infrastructure",
+      "url": "https://www.openstack.org",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[HYPERVISOR]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Battle-tested open-source IaaS control plane powering Europe's Sovereign Cloud Stack (SCS), OVHcloud, STACKIT, Open Telekom Cloud, Elastx, Cleura, and Stackscale."
+    },
+    {
+      "title": "OVHcloud Managed Kubernetes Service (MKS)",
+      "url": "https://www.ovhcloud.com/en-ie/public-cloud/kubernetes",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[HYPERVISOR]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "CNCF-certified Managed Kubernetes with free multi-master control plane, Cinder/Octavia OpenStack integration, NVIDIA H100/L40S worker pools, and multi-AZ support in Paris."
+    },
+    {
+      "title": "Proxmox Virtual Environment (Proxmox VE)",
+      "url": "https://www.proxmox.com/en/products/proxmox-virtual-environment/overview",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[HYPERVISOR]"
+      ],
+      "summary": "Open-source European KVM and LXC enterprise virtualization platform (Vienna, Austria) featuring Ceph HCI storage, Software-Defined Networking, live migration, and zero per-core Broadcom lock-in."
+    },
+    {
+      "title": "SAP Gardener Multi-Cloud Kubernetes Fleet Engine",
+      "url": "https://gardener.cloud",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "European-originated open-source Kubernetes-as-a-Service control plane powering STACKIT SKE, SysEleven MetaKube, and Cleura multi-AZ managed clusters."
+    },
+    {
+      "title": "Seeweb Cloud and GPU AI Infrastructure",
+      "url": "https://www.seeweb.it/en",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Independent Italian cloud and data center pioneer specializing in NVIDIA H100/L40S/A100 GPU clusters, Kubernetes, sovereign AI inference, and zero hyperscaler egress traps."
+    },
+    {
+      "title": "SUSE Harvester Hyperconverged Infrastructure",
+      "url": "https://harvesterhci.io",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[HYPERVISOR]",
+        "[LEGACY]"
+      ],
+      "summary": "Kubernetes-native open-source HCI built on KubeVirt and Longhorn, running legacy VMs and modern containers side-by-side in Rancher-managed private data centers."
+    },
+    {
+      "title": "SysEleven MetaKube Managed Kubernetes Documentation",
+      "url": "https://documentation.syseleven.de",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[HYPERVISOR]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Berlin-based OpenStack and CNCF Kubernetes documentation hub covering Kubermatic/MetaKube managed clusters across multi-AZ German sovereign data centers (part of the secunet Group)."
+    },
+    {
+      "title": "Talos Linux by Sidero Labs",
+      "url": "https://www.talos.dev",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[HYPERVISOR]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Immutable, API-driven Kubernetes OS eliminating SSH and mutable Linux packages — the gold standard for running secure, declarative Kubernetes on Hetzner bare metal, OVH/Scaleway metal, Proxmox, or colocation."
+    }
+  ]
+}

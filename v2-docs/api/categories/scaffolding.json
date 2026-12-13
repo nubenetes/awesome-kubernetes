@@ -1,0 +1,135 @@
+{
+  "okf_version": "0.3",
+  "slug": "scaffolding",
+  "title": "Scaffolding",
+  "dimension": "Platform & Site Reliability",
+  "url": "https://nubenetes.com/scaffolding/",
+  "resource_count": 9,
+  "fresh_2025_2026_count": 4,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[DE FACTO STANDARD]",
+    "[EMERGING]",
+    "[ENTERPRISE-STABLE]"
+  ],
+  "resources": [
+    {
+      "title": "Azure/Draft 🌟",
+      "url": "https://github.com/Azure/draft",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 646,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Azure Draft simplifies early-stage developer onboarding onto Kubernetes. By scanning source code directories, it automatically generates containerization assets including Dockerfiles, Kubernetes manifests, Helm charts, and deployment workflows."
+    },
+    {
+      "title": "Skaffold 🌟",
+      "url": "https://skaffold.dev",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Google's Skaffold remains an industry-leading workflow engine that orchestrates code building, artifact pushing, and target deployment steps. It features smart caching, file sync capability, and multi-profile handling configurations."
+    },
+    {
+      "title": "Google Cloud Code",
+      "url": "https://cloud.google.com/code",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A powerful suite of IDE plugins (VS Code, IntelliJ) designed to accelerate development of cloud-native systems on GCP. Curator highlights focus on debugging Kubernetes clusters directly from local workstations. Live engineering teams use Cloud Code to minimize the gap between local code changes and GCP deployment environments, driving faster development feedback loops."
+    },
+    {
+      "title": "Maven",
+      "url": "https://nubenetes.com/maven-gradle",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Comparative architectural overview of Maven and Gradle. Outlines declarative XML configurations versus programmatic Groovy/Kotlin Gradle DSL scripts, analyzing cache efficiency, parallel build runtimes, and enterprise dependency-resolution policies."
+    },
+    {
+      "title": "jhipster",
+      "url": "https://www.jhipster.tech",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A prominent development platform used to generate, develop, and deploy full-stack web applications and microservice architectures. Combines Spring Boot with modern front-end frameworks (Angular/React/Vue) and features built-in support for Kubernetes deployment manifests."
+    },
+    {
+      "title": "cloud.google.com: configuring_with_snippets 🌟",
+      "url": "https://docs.cloud.google.com/code/docs/vscode/yaml-editing",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Reference manual for configuring IDE tooling with specialized cloud code snippets. Demonstrates how Cloud Code streamlines the creation of valid Kubernetes YAML definitions directly inside IDE environments like VS Code."
+    },
+    {
+      "title": "Ambassador Edge Stack. K8S Initializer  (scaffolding tool) 🌟",
+      "url": "https://blackbird.a8r.io",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The Ambassador K8s Initializer helps engineers bootstrap cloud-native applications with ready-made Kubernetes configurations. It simplifies ingress setup, routing rules, and observability hooks by generating tailored declarative manifests."
+    },
+    {
+      "title": "garden.io: cloud native devops platform",
+      "url": "https://docs.garden.io",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Architectural specifications for the Garden orchestration tool. Details graph configurations, Helm-based packaging models, pipeline test automation patterns, and enterprise testing setups inside remote clusters."
+    },
+    {
+      "title": "callicoder.com: Scaffolding your Spring Boot Application with Yeoman",
+      "url": "https://www.callicoder.com/scaffolding-your-spring-boot-application",
+      "year": "2018",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Guide to scaffolding custom Spring Boot microservice structures using Yeoman templates. Demonstrates automated directory and build-file generation, promoting unified architecture standards across early development teams."
+    }
+  ]
+}

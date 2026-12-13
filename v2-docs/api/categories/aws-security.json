@@ -1,0 +1,681 @@
+{
+  "okf_version": "0.3",
+  "slug": "aws-security",
+  "title": "AWS Security",
+  "dimension": "Cloud Providers (Hyperscalers)",
+  "url": "https://nubenetes.com/aws-security/",
+  "resource_count": 89,
+  "fresh_2025_2026_count": 19,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[DE FACTO STANDARD]",
+    "[EMERGING]",
+    "[ENTERPRISE-STABLE]",
+    "[CI-CD]",
+    "[CLOUD-AI]",
+    "[DEVSECOPS]",
+    "[GUIDE]"
+  ],
+  "resources": [
+    {
+      "title": "How-To Secure A Linux Server",
+      "url": "https://github.com/imthenachoman/How-To-Secure-A-Linux-Server",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 32006,
+      "gh_license": "CC-BY-SA-4.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A highly comprehensive, widely reference-validated repository providing detailed, step-by-step instructions for securing enterprise Linux installations. Key configurations cover SSH daemon hardening, secure user boundaries, kernel performance optimizations, and automated intrusion monitoring. In modern 2026 operations, this guide remains a vital source for building secure base golden images inside automated IaC pipelines."
+    },
+    {
+      "title": "AWS Vault",
+      "url": "https://github.com/99designs/aws-vault",
+      "year": "2015",
+      "stars": 5,
+      "gh_stars": 8999,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The industry-standard CLI utility for securely storing and accessing AWS credentials in local development workflows. It encrypts keys in OS keystores (like macOS Keychain or KWallet) and exposes temporary STS credentials via environment variables or metadata endpoints, preventing hardcoded local credentials exposure."
+    },
+    {
+      "title": "awslabs/terraform-iam-policy-validator",
+      "url": "https://github.com/awslabs/terraform-iam-policy-validator",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": 347,
+      "gh_license": "MIT-0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A command-line tool designed to parse Terraform plans and validate IAM policies against AWS IAM Access Analyzer's validation rules during CI/CD. This enables automated static security analysis of infrastructure-as-code, blocking insecure policy deployment before they reach live environments."
+    },
+    {
+      "title": "AWS WAF sample rules",
+      "url": "https://github.com/amazon-archives/aws-waf-sample",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 511,
+      "gh_license": "MIT-0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LEGACY]"
+      ],
+      "summary": "A historical repository containing sample AWS WAF rule sets and templates. Note: This repository is now officially archived by AWS. Contemporary deployment architectures rely on AWS Managed Rules or centralized configurations managed through AWS Firewall Manager rather than maintaining customized version-one JSON rules."
+    },
+    {
+      "title": "github.com/aws-samples: Visualize AWS IAM Access Analyzer Policy Validation' Findings",
+      "url": "https://github.com/aws-samples/visualize-iam-access-analyzer-policy-validation-findings",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": 21,
+      "gh_license": "MIT-0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A reference implementation that automates the visualization of AWS IAM Access Analyzer validation findings. By routing findings through Amazon EventBridge, AWS Lambda, and QuickSight, it provides operations teams with a visual dashboard of policy syntax issues and non-compliant definitions across multiple accounts."
+    },
+    {
+      "title": "willdady/cdk-iam-credentials-rotator: IAM Credentials Rotator",
+      "url": "https://github.com/willdady/cdk-iam-credentials-rotator",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": 17,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An AWS CDK construct designed to automatically rotate IAM credentials using AWS Lambda. This tool mitigates security risks of long-lived access keys by orchestrating automated rotation policies via Amazon EventBridge scheduler rules. While a community-focused tool, it provides a functional baseline template for serverless compliance automation."
+    },
+    {
+      "title": "AWS Continuum for code vulnerabilities is now generally available",
+      "url": "https://aws.amazon.com/blogs/aws/aws-continuum-for-code-vulnerabilities-is-now-generally-available",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CI-CD]",
+        "[DEVSECOPS]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[SECURITY-SCANNING]",
+        "[VULNERABILITY-MANAGEMENT]"
+      ],
+      "summary": "Curator Insight: Integrating vulnerability scanning directly into the developer workflow is critical for DevSecOps maturity. Live Grounding: AWS Continuum transitions to General Availability, providing automated, continuous code vulnerability analysis natively within the AWS ecosystem. This service reduces mean time to remediation (MTTR) by shifting security left without requiring third-party tooling integration."
+    },
+    {
+      "title": "iann0036/iamlive",
+      "url": "https://github.com/iann0036/iamlive",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": 3417,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An open-source utility that monitors local AWS CLI or SDK actions via a proxy engine to dynamically generate minimal-privilege IAM policies. This tool reduces the manual work of writing policies by creating accurate least-privilege configurations based on actual API calls."
+    },
+    {
+      "title": "AWS is making a higher standard of security possible",
+      "url": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[MCP]"
+      ],
+      "summary": "Expands AWS Continuum autonomous security across supply chain, threats, and agents, launches AWS Assurance for continuous compliance, and adds AWS WAF AI Security rules for MCP and A2A protocols."
+    },
+    {
+      "title": "AWS WAF adds AI traffic monetization capability to help content owners charge AI bots for content access",
+      "url": "https://aws.amazon.com/blogs/aws/aws-waf-adds-ai-traffic-monetization-capability-to-help-content-owners-charge-ai-bots-for-content-access",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "AWS WAF launches an edge-based capability within Bot Control allowing publishers to charge AI agents for web and API content access."
+    },
+    {
+      "title": "Daybreak Red is now available in AWS GovCloud (US-East)",
+      "url": "https://openai.com/index/daybreak-red-aws-govcloud",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CLOUD-AI]",
+        "[EMERGING]"
+      ],
+      "summary": "OpenAI deploys Daybreak Red (GPT-5.6 Cyber) on Amazon Bedrock in AWS GovCloud (US-East) for authorized federal and regulated vulnerability research and exploit validation."
+    },
+    {
+      "title": "github.com/aws-samples: Service Control Policy examples",
+      "url": "https://github.com/aws-samples/service-control-policy-examples",
+      "year": "2023",
+      "stars": 2,
+      "gh_stars": 305,
+      "gh_license": "MIT-0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A curated directory of structural AWS Service Control Policies (SCPs) utilized within AWS Organizations. It provides architectural JSON blocks to establish hard regional restrictions, enforce multi-factor authentication, restrict dangerous actions, and protect critical cloud monitoring tools."
+    },
+    {
+      "title": "awslabs/cognito-at-edge",
+      "url": "https://github.com/awslabs/cognito-at-edge",
+      "year": "2023",
+      "stars": 2,
+      "gh_stars": 238,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An AWS Labs utility for parsing and verifying Amazon Cognito user authentication tokens directly inside CloudFront Lambda@Edge functions. This shifts JWT parsing to the network edge, avoiding cold starts on regional API servers."
+    },
+    {
+      "title": "github.com/awslabs/sustainability-scanner: Sustainability Scanner (SusScanner)",
+      "url": "https://github.com/awslabs/sustainability-scanner",
+      "year": "2023",
+      "stars": 2,
+      "gh_stars": 124,
+      "gh_license": "MIT-0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An AWS Labs security linter (SusScanner) designed to parse CloudFormation templates, highlighting optimization and resource usage anomalies. The tool aids in reducing carbon footprints and waste overhead by aligning resource choices with the AWS Sustainability Pillar."
+    },
+    {
+      "title": "Automate public TLS certificate issuance with ACME support in AWS Certificate Manager",
+      "url": "https://aws.amazon.com/blogs/aws/automate-public-tls-certificate-issuance-with-acme-support-in-aws-certificate-manager",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Automate public TLS certificate issuance with ACME support in AWS Certificate Manager covering AWS Certificate Manager in AWS Security (aws.amazon.com)."
+    },
+    {
+      "title": "AWS Security Agent adds threat modeling, Kiro power and Claude Code plugin, and more",
+      "url": "https://aws.amazon.com/blogs/aws/aws-security-agent-adds-threat-modeling-kiro-power-and-claude-code-plugin-and-more",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for AWS Security Agent adds threat modeling, Kiro power and Claude Code plugin, and more covering Application Security in AWS Security (aws.amazon.com)."
+    },
+    {
+      "title": "AWS Weekly Roundup: AWS Builder Center at 1 year, Network Scanning in Security Hub, Loom for AWS, and more (July 13, 2026)",
+      "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-aws-builder-center-at-one-year-network-scanning-in-security-hub-loom-for-aws-and-more-july-13-2026",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for AWS Weekly Roundup: AWS Builder Center at 1 year, Network Scanning in Security Hub, Loom for AWS, and more (July 13, 2026) covering AWS Security Scanners in AWS Security (aws.amazon.com)."
+    },
+    {
+      "title": "Daybreak models are now available on AWS",
+      "url": "https://openai.com/index/daybreak-models-are-now-available-on-aws",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Daybreak models are now available on AWS covering AI Security in AWS Security (openai.com)."
+    },
+    {
+      "title": "Trading a Cloud Identity for Your Own: Workload Attestation on Managed Compute",
+      "url": "https://netflixtechblog.com/trading-a-cloud-identity-for-your-own-workload-attestation-on-managed-compute-516d5a29b252?source=rss----2615bd06b42e---4",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Trading a Cloud Identity for Your Own: Workload Attestation on Managed Compute covering AWS IAM in AWS Security (netflixtechblog.com)."
+    },
+    {
+      "title": "AWS Security Blog",
+      "url": "https://aws.amazon.com/blogs/security",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for AWS Security Blog covering Introduction in AWS Security (aws.amazon.com)."
+    },
+    {
+      "title": "blog.devops.dev: Debugging Kubernetes Secrets, Why My Pod Wouldn’t Start",
+      "url": "https://blog.devops.dev/manage-secrets-on-aws-and-helm-as-environment-variables-f7ec998c58fc?gi=db9fa8c2efee",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for blog.devops.dev: Debugging Kubernetes Secrets, Why My Pod Wouldn’t Start covering AWS Secrets Manager in AWS Security (blog.devops.dev)."
+    },
+    {
+      "title": "faun.pub: Handling Exposed AWS Access Key",
+      "url": "https://faun.pub/handling-exposed-aws-access-key-b053362abd73?gi=b22c0e71944a",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for faun.pub: Handling Exposed AWS Access Key covering Introduction in AWS Security (faun.pub)."
+    },
+    {
+      "title": "faun.pub: Set up global rate limiting with AWS WAF in 5 minutes",
+      "url": "https://faun.pub/set-up-global-rate-limiting-with-aws-waf-in-5-minutes-bd43a9309683?gi=5bc79d6739f0",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for faun.pub: Set up global rate limiting with AWS WAF in 5 minutes covering AWS WAF Web Application Firewall in AWS Security (faun.pub)."
+    },
+    {
+      "title": "medium.parttimepolymath.net: No more AWS Access Keys?",
+      "url": "https://medium.parttimepolymath.net/no-more-aws-access-keys-13a3c3f2337a?gi=ea41fba42a1a",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for medium.parttimepolymath.net: No more AWS Access Keys? covering Introduction in AWS Security (medium.parttimepolymath.net)."
+    },
+    {
+      "title": "netflixtechblog.com: ConsoleMe: A Central Control Plane for AWS Permissions and Access",
+      "url": "https://netflixtechblog.com/consoleme-a-central-control-plane-for-aws-permissions-and-access-fd09afdd60a8?gi=42645ddc5bdf",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for netflixtechblog.com: ConsoleMe: A Central Control Plane for AWS Permissions and Access covering CICD Security in AWS Security (netflixtechblog.com)."
+    },
+    {
+      "title": "github.com/aws-samples: How to set up continuous replication from your third-party' secrets manager to AWS Secrets Manager",
+      "url": "https://github.com/aws-samples/aws-secrets-manager-hybrid-secret-replication-from-hashicorp-vault",
+      "year": "2022",
+      "stars": 1,
+      "gh_stars": 16,
+      "gh_license": "MIT-0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An AWS-samples repository containing code to continuously replicate secret assets between external managers (such as HashiCorp Vault) and AWS Secrets Manager. Features serverless execution scripts to maintain secrets synchronization across hybrid-cloud infrastructures."
+    },
+    {
+      "title": "AWS Identity and Access Management - Getting Started",
+      "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/getting-started.html",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The baseline documentation for initiating user and role profiles under AWS IAM. Establishes standard conceptual understandings of IAM JSON constructs, execution context, resource-based policies, and the configuration of multi-factor authentication."
+    },
+    {
+      "title": "AWS Security",
+      "url": "https://aws.amazon.com/security",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[HYPERVISOR]"
+      ],
+      "summary": "Official AWS portal showcasing native infrastructure security solutions. Focuses on physical data center compliance, hypervisor-level boundaries, AWS Shield protection, and global compliance standards (ISO, SOC, and PCI DSS)."
+    },
+    {
+      "title": "AWS Security docs",
+      "url": "https://docs.aws.amazon.com/security",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The main technical documentation index containing exhaustive API references and deployment guides for AWS identity management, key rotation mechanisms, network firewalls, and security telemetry platforms."
+    },
+    {
+      "title": "encrypt and decrypt data: Importing Key Material in AWS Key Management Service (AWS KMS)",
+      "url": "https://docs.aws.amazon.com/kms/latest/developerguide/importing-keys.html",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Official technical reference guide for importing external symmetric/asymmetric cryptographic key materials (BYOK) into AWS KMS. Covers PKCS#1 padding requirements, secure wrapping key transport, token parameters, and operational risks associated with manually importing key lifetimes."
+    },
+    {
+      "title": "Automated Let's Encrypt Certificates in Azure Key Vault with ACME Bot",
+      "url": "https://cloudbuild.co.uk/free-automated-lets-encrypt-certificates-in-azure-key-vault-with-acme-bot-a-step-by-step-guide",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Step-by-step instructional resource on deploying ACME Bot inside Azure. Automates key lifecycles of Let's Encrypt certificates directly into secure Key Vaults."
+    },
+    {
+      "title": "Avoiding Mistakes with AWS OIDC Integration Conditions",
+      "url": "https://www.wiz.io/blog/avoiding-mistakes-with-aws-oidc-integration-conditions",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A security deep dive into AWS IAM OIDC trust relationships. Explains how misconfigured OIDC settings can allow unauthorized actions in GitHub Actions pipelines and outlines steps to prevent account compromise."
+    },
+    {
+      "title": "blog.wut.dev: Moving AWS Accounts and OUs Within An Organization - Not So Simple!",
+      "url": "https://wut.dev/blog/2024/07/05/moving-aws-accounts-within-organization.html",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A highly practical analysis of the pitfalls and administrative hurdles encountered when migrating AWS accounts between Organizational Units (OUs) or organizations. It examines the operational impact on Service Control Policies (SCPs), resource shares, CloudFormation StackSets, and global integrations during transition phases."
+    },
+    {
+      "title": "docs.aws.amazon.com: Application security",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/application-security.html",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Part of the AWS Well-Architected Framework, this section outlines fundamental standards for securing codebases and application delivery models. Focuses on setting up automated continuous security scanning (SAST/DAST), secrets tracking, container execution boundaries, and secure package curation."
+    },
+    {
+      "title": "docs.aws.amazon.com: AWS Security Reference Architecture (AWS SRA) 🌟",
+      "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/security-reference-architecture",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The master prescriptive reference architecture detailing AWS multi-account deployment models. Considers native configurations for security organization units, delegated admin accounts, centralized log aggregation (S3/CloudTrail), and dynamic remediation pipelines."
+    },
+    {
+      "title": "Organizing Your AWS Environment Using Multiple Accounts (white paper for best practices)",
+      "url": "https://docs.aws.amazon.com/whitepapers/latest/organizing-your-aws-environment/organizing-your-aws-environment.html",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The official AWS framework defining multi-account best practices using AWS Organizations and AWS Control Tower. It outlines critical isolation patterns for security, billing, and operational autonomy. Architecturally, it serves as the foundation for modern enterprise landing zones, ensuring strict blast-radius limitation."
+    },
+    {
+      "title": "aws.amazon.com: Automate AWS Control Tower landing zone operations using APIs",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2023/11/automate-aws-control-tower-zone-operations-apis",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An engineering overview of API-driven landing zone automation. By leveraging AWS SDKs and CLI commands for Control Tower lifecycle events, platform teams can programmatically deploy, upgrade, and track the compliance state of landing zones within their CI/CD release cycles."
+    },
+    {
+      "title": "aws.amazon.com: AWS Control Tower",
+      "url": "https://aws.amazon.com/controltower",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Official AWS product reference for AWS Control Tower, a managed service that streamlines multi-account governance and landing zone orchestration. It details how the platform enforces automated guardrails, visualizes enterprise health, and coordinates with AWS Organizations for centralized billing and policy compliance."
+    },
+    {
+      "title": "aws.amazon.com: Update of AWS Security Reference Architecture is now available",
+      "url": "https://aws.amazon.com/blogs/security/update-of-aws-security-reference-architecture-is-now-available",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An architectural announcement detailing updates made to the AWS Security Reference Architecture (SRA). Details integrations with newly evolved AWS security services, updated multi-account strategies, and delegation changes designed to simplify operational overhead."
+    },
+    {
+      "title": "aws.amazon.com: When and where to use IAM permissions boundaries",
+      "url": "https://aws.amazon.com/blogs/security/when-and-where-to-use-iam-permissions-boundaries",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A comprehensive architectural guide on implementing AWS IAM permissions boundaries to delegate authority safely. It explains how to set the maximum privilege level for IAM principals, enabling developers to create roles without escalating privileges. Essential for scaling IAM governance in decentralized engineering organizations."
+    },
+    {
+      "title": "New IAMCTL tool compares multiple IAM roles and policies",
+      "url": "https://aws.amazon.com/es/blogs/security/new-iamctl-tool-compares-multiple-iam-roles-and-policies",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Introduces iamctl, a command-line tool designed to query, compare, and diff multi-account AWS IAM role schemas and security profiles. This utility prevents configuration drift and minimizes human error in pipeline-driven IAM updates."
+    },
+    {
+      "title": "thenewstack.io: A Deep Dive into the Security of IAM in AWS",
+      "url": "https://thenewstack.io/a-deep-dive-into-the-security-of-iam-in-aws",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An exhaustive technical analysis of AWS IAM's internal security mechanics and threat vectors. The piece breaks down role assumption, principal authorization context evaluation, resource-based vs. identity-based policies, and privilege escalation patterns. Essential reading for security architects hardening AWS infrastructure."
+    },
+    {
+      "title": "aws.amazon.com: New – AWS Control Tower Account Factory for Terraform",
+      "url": "https://aws.amazon.com/blogs/aws/new-aws-control-tower-account-factory-for-terraform",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An analytical introduction to the AWS Control Tower Account Factory for Terraform (AFT), enabling GitOps-driven deployment of AWS accounts. Discusses custom pipeline orchestration and landing zone configurations that maintain strict security compliance metrics across large organizations."
+    },
+    {
+      "title": "Deploying to Azure: Secure Your GitHub Workflow with OIDC",
+      "url": "https://thomasthornton.cloud/deploying-to-azure-secure-your-github-workflow-with-oidc",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Analyzes the mechanism of securing deployment pipelines on Azure by leveraging GitHub Actions with OIDC federation. This setup eliminates credential rotation burdens and prevents high-privilege credential leakage. The article guides developers through creating federated credentials in Azure AD and configuring GitHub workflows for passwordless authentication."
+    },
+    {
+      "title": "ermetic.com: Diving Deeply into IAM Policy Evaluation – Highlights from AWS re:Inforce IAM433",
+      "url": "https://www.tenable.com/blog/diving-deeply-into-iam-policy-evaluation-highlights-from-aws-reinforce-iam433",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "An in-depth analysis of AWS Identity and Access Management policy logic based on re:Inforce insights. Decodes complex interaction flows between implicit and explicit denies, SCP policies, permissions boundaries, and resource-based rules."
+    },
+    {
+      "title": "Extend AWS IAM roles to workloads outside of AWS with IAM Roles Anywhere 🌟",
+      "url": "https://aws.amazon.com/blogs/security/extend-aws-iam-roles-to-workloads-outside-of-aws-with-iam-roles-anywhere",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Official announcement and architectural guide detailing IAM Roles Anywhere. This service extends AWS IAM trust to on-premises servers, containers, and databases using X.509 PKI certificates. By eliminating the need for long-lived IAM user keys outside AWS, it significantly enhances hybrid-cloud security postures."
+    },
+    {
+      "title": "How to monitor and query IAM resources at scale – Part 1",
+      "url": "https://aws.amazon.com/blogs/security/how-to-monitor-and-query-iam-resources-at-scale-part-1",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical guide on orchestrating AWS IAM visibility at scale using AWS Config, Amazon Athena, and Amazon QuickSight. It outlines data pipeline architectures to aggregate, query, and visualize IAM configurations across an entire AWS Organization, enabling rapid detection of security regressions and unmanaged IAM entities."
+    },
+    {
+      "title": "How to use AWS Security Hub and Amazon OpenSearch Service for SIEM",
+      "url": "https://aws.amazon.com/blogs/security/how-to-use-aws-security-hub-and-amazon-opensearch-service-for-siem",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A reference architecture blueprint demonstrating how to centralize finding logs from AWS Security Hub and ingestion-routing them into Amazon OpenSearch Service. It serves as a cost-effective, real-time Security Information and Event Management (SIEM) dashboard for continuous log investigation."
+    },
+    {
+      "title": "infoq.com: Incorrect IAM Policy Raised Questions About AWS Access to S3 Data",
+      "url": "https://www.infoq.com/news/2022/01/aws-iam-s3-access",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An InfoQ news analysis detailing a public debate over AWS default managed policy definitions and their theoretical data exposure risks. It highlights why security engineers must review managed boundaries and use customer-defined resource limits for strict security."
+    },
+    {
+      "title": "jimmydqv.com: AWS IAM Anywhere 🌟",
+      "url": "https://jimmydqv.com/iam-anywhere",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A hands-on case study explaining how to integrate on-premises ingestion workloads with AWS S3 using AWS IAM Roles Anywhere. It highlights the PKI handshake mechanism exchanging x.509 certificates for short-lived STS credentials, effectively deprecating long-lived IAM user keys in non-cloud environments."
+    }
+  ]
+}

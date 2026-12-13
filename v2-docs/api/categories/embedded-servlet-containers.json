@@ -1,0 +1,43 @@
+{
+  "okf_version": "0.3",
+  "slug": "embedded-servlet-containers",
+  "title": "Embedded Servlet Containers",
+  "dimension": "Developer Ecosystem",
+  "url": "https://nubenetes.com/embedded-servlet-containers/",
+  "resource_count": 2,
+  "fresh_2025_2026_count": 2,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[DRP-RESILIENCE]",
+    "[LEGACY]"
+  ],
+  "resources": [
+    {
+      "title": "Apache Tomcat migration tool for Jakarta EE",
+      "url": "https://github.com/apache/tomcat-jakartaee-migration",
+      "year": "2021",
+      "stars": 2,
+      "gh_stars": 188,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "A command-line utility designed to automatically migrate legacy Java EE 8 web applications to modern Jakarta EE (9+) architectures. It translates package namespaces from `javax.*` to `jakarta.*` in binaries and source code."
+    },
+    {
+      "title": "Undertow",
+      "url": "https://undertow.io",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "A highly performant, modular web server designed by Red Hat. Written in Java, it features non-blocking, asynchronous capabilities, functioning as a powerful, lightweight container engine for high-density microservices."
+    }
+  ]
+}

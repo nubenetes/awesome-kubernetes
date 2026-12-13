@@ -1,0 +1,360 @@
+{
+  "okf_version": "0.3",
+  "slug": "project-management-tools",
+  "title": "Project Management Tools",
+  "dimension": "Platform & Site Reliability",
+  "url": "https://nubenetes.com/project-management-tools/",
+  "resource_count": 26,
+  "fresh_2025_2026_count": 14,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[EMERGING]",
+    "[ENTERPRISE-STABLE]",
+    "[DE FACTO STANDARD]",
+    "[DRP-RESILIENCE]",
+    "[LEGACY]"
+  ],
+  "resources": [
+    {
+      "title": "joplin",
+      "url": "https://github.com/laurent22/joplin",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 57053,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A widely adopted open-source note-taking and to-do application. Supports End-to-End Encryption (E2EE), Markdown editing, and dynamic synchronization across private cloud systems."
+    },
+    {
+      "title": "Google Docs: doc.new",
+      "url": "https://accounts.google.com/v3/signin/identifier?continue=https%3A%2F%2Fdocs.google.com%2Fdocument%2Fu%2F0%2Fcreate%3Fusp%3Ddot_new&dsh=S-551027576%3A1779031360486315&followup=https%3A%2F%2Fdocs.google.com%2Fdocument%2Fu%2F0%2Fcreate%3Fusp%3Ddot_new&ltmpl=docs&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&ifkv=AWa2PasT3fzmBVDogbYOa448WODYqcNpbr94eLlOd4kL-w5BLgVa3s5bweNB_q-BV6hVUtWFJzfuoQ",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Direct shortcut mechanism for instantly initializing an empty, collaborative Google Doc environment under the user's active Google account identity. Highly useful for collaborative platform runtime documentation and note taking."
+    },
+    {
+      "title": "Spreadsheets: sheet.new",
+      "url": "https://accounts.google.com/v3/signin/identifier?continue=https%3A%2F%2Fdocs.google.com%2Fspreadsheets%2Fu%2F0%2Fcreate%3Fusp%3Ddot_new&dsh=S338656440%3A1779029465061496&followup=https%3A%2F%2Fdocs.google.com%2Fspreadsheets%2Fu%2F0%2Fcreate%3Fusp%3Ddot_new&ltmpl=sheets&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&ifkv=AWa2PauvFLix7FhDQsyeXMzly7IlWofT_GeExGBZD5PeXgcMI8_fmgxBG05tRNkG3ISAaCxExVB7",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Browser shortcut mapping that provisions a blank cloud-based Google Sheets environment immediately. Typically used within operational engineering environments for quick tracking of cluster audits, FinOps billing lists, or migration runbooks."
+    },
+    {
+      "title": "Atlassian Confluence",
+      "url": "https://www.atlassian.com/software/confluence",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "Enterprise corporate wiki and collaborative document editor platform. Helps development teams compile, search, and maintain technical wikis, sprint retrospectives, and Architecture Decision Records (ADRs)."
+    },
+    {
+      "title": "GH Gists: gist.new",
+      "url": "https://gist.github.com/starred",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An efficiency shortcut (`gist.new`) that directs users to GitHub's Gist creation environment. Allows developers to rapidly save, share, and audit isolated code configurations, terminal scripts, or stack traces without initializing full Git trees."
+    },
+    {
+      "title": "GH repos: repo.new",
+      "url": "https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fnew",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The standard browser shortcut (`repo.new`) designed to route authenticated developer sessions directly to GitHub's repository creation workspace. Enables rapid workspace initialization and deployment pipeline seeding."
+    },
+    {
+      "title": "Google meet: meet.new",
+      "url": "https://meet.google.com/unsupported?meetingCode=new",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Google's direct-action domain shortcut ('meet.new') designed to bypass portal menus and launch an encrypted video conference session with a single browser call."
+    },
+    {
+      "title": "ifuckinghatejira.com",
+      "url": "https://ifuckinghatejira.com",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A satirical community-run portal expressing development team frustrations with overly complex Agile/Jira administrative overhead, emphasizing the need for streamlined development workflows."
+    },
+    {
+      "title": "Jira",
+      "url": "https://www.atlassian.com/software/jira",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Industry-standard agile project management and issue-tracking platform. Widely integrated with Git providers and CI/CD triggers to coordinate work items across scale-out software development and platform engineering teams."
+    },
+    {
+      "title": "namelix.com",
+      "url": "https://namelix.com",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An AI-powered naming utility that uses machine learning to suggest brand and project names, assisting developers in rapidly finding high-quality names for new microservices or open-source projects."
+    },
+    {
+      "title": "nextcloud.com",
+      "url": "https://nextcloud.com",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A highly customizable, open-source content collaboration platform providing file sharing, document editing, and workspace tools natively deployable on self-hosted Kubernetes architecture for absolute data sovereignty."
+    },
+    {
+      "title": "OpenProject",
+      "url": "https://www.openproject.org",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Premier open-source web-based project management software supporting hybrid, agile, and classic waterfall projects. Features collaborative planning, roadmapping, and robust issue tracking."
+    },
+    {
+      "title": "Swim",
+      "url": "https://swimm.io",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A modern continuous documentation platform that automatically updates internal technical guides by syncing directly with git repositories and tracking code changes dynamically."
+    },
+    {
+      "title": "Zoom: zoom.new",
+      "url": "https://zoom.us/signin",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Efficiency shortcut (`zoom.new`) routing enterprise authenticated sessions straight to instantly active online conference rooms."
+    },
+    {
+      "title": "openproject.org: How to create, configure and manage your projects with OpenProject",
+      "url": "https://www.openproject.org/blog/create-configure-manage-projects-openproject",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Configuration reference outlining project structures in OpenProject, combined with deployment walk-throughs for hosting the platform using PostgreSQL databases containerized within Kubernetes clusters."
+    },
+    {
+      "title": "Podium",
+      "url": "https://github.com/sa-mw-dach/podium",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": 49,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A developer tool designed to orchestrate server-side-rendered micro-frontends (podlets) in modular architectures, ensuring fast composition and high decoupling of user interfaces."
+    },
+    {
+      "title": "btw.so: Open Source Alternatives 🌟",
+      "url": "https://www.btw.so/open-source-alternatives",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A comprehensive database index mapping popular proprietary SaaS applications to functional, privacy-focused open-source alternatives, assisting companies in reducing licensing expenditures."
+    },
+    {
+      "title": "opensource.com: Open source tools for running a small business in 2022",
+      "url": "https://opensource.com/article/21/12/open-source-business-tools",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Introduces a foundational toolkit of open-source ERP, accounting, and task-tracking platforms designed to help modern startups operate efficiently without proprietary vendor lock-in."
+    },
+    {
+      "title": "devops.com: Clubhouse Becomes Shortcut to Transform Software Project Management",
+      "url": "https://devops.com/clubhouse-becomes-shortcut-to-transform-software-project-management",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Reviews the rebranding and feature expansion of Clubhouse into Shortcut, reinforcing its identity as a fast, highly collaborative agile task and workflow tracking platform built for growth-stage engineering teams."
+    },
+    {
+      "title": "makeuseof.com: The 8 Best Open-Source Project Management Software",
+      "url": "https://www.makeuseof.com/best-open-source-project-management-software",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A practical list highlighting eight high-grade open-source project management platforms that grant software teams full deployment flexibility, customization, and absolute data control."
+    },
+    {
+      "title": "opensource.com: 5 open source alternatives to Zoom",
+      "url": "https://opensource.com/article/21/9/alternatives-zoom",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Reviews five secure open-source video conferencing alternatives (such as Jitsi Meet) that can be easily deployed within self-hosted infrastructures to preserve data isolation."
+    },
+    {
+      "title": "opensource.com: A guide to simplifying invoicing with this open source tool",
+      "url": "https://opensource.com/article/21/7/open-source-invoicing-po",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A guided overview of utilizing modern, open-source invoicing and billing software to streamline purchase order processes and administrative overhead within smaller tech businesses or individual consulting practices."
+    },
+    {
+      "title": "thenewstack.io: Swimm Helps New Dev Hires Stay Afloat with Continuous Documentation",
+      "url": "https://thenewstack.io/swimm-helps-new-dev-hires-stay-afloat-with-continuous-documentation",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Examines how continuous documentation practices supported by Swimm accelerate engineering onboarding, ensuring new developers have real-time, context-aware code blueprints."
+    },
+    {
+      "title": "itsfoss.com: Gitter: A Cross-Platform Open Source Community Platform for Developers",
+      "url": "https://itsfoss.com/gitter",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "An exploration of Gitter, a highly integrated developer-focused chat tool. Note: In late 2020, Gitter migrated its infrastructure to the Matrix network, moving away from legacy proprietary structures."
+    },
+    {
+      "title": "opensource.com: 3 open source alternatives to Confluence",
+      "url": "https://opensource.com/article/20/9/open-source-alternatives-confluence",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A comparative guide highlighting three popular open-source alternatives to Confluence, enabling teams to build customizable, cost-effective, and secure self-hosted internal documentation bases."
+    },
+    {
+      "title": "engineeringmanagement.info: Planning and Schedule Free Templates",
+      "url": "https://www.engineeringmanagement.info/2017/02/planning-and-schedule-free-templates.html",
+      "year": "2017",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A curated repository containing free, downloadable project planning, scheduling, and Gantt chart templates designed to assist engineering managers in tracking milestones and system deployments."
+    }
+  ]
+}

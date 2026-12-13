@@ -1,0 +1,475 @@
+{
+  "okf_version": "0.3",
+  "slug": "chatgpt",
+  "title": "ChatGPT",
+  "dimension": "AI",
+  "url": "https://nubenetes.com/chatgpt/",
+  "resource_count": 34,
+  "fresh_2025_2026_count": 19,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[DRP-RESILIENCE]",
+    "[LLM]",
+    "[ENTERPRISE-STABLE]",
+    "[GUIDE]",
+    "[CASE STUDY]",
+    "[DE FACTO STANDARD]",
+    "[EMERGING]"
+  ],
+  "resources": [
+    {
+      "title": "LLMs-from-scratch",
+      "url": "https://github.com/rasbt/LLMs-from-scratch",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 107277,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LLM]"
+      ],
+      "summary": "Curator Insight highlights this acclaimed resource for building a fully functional PyTorch Transformer from scratch. Live Grounding verifies it is an indispensable textbook for AI engineers, laying bare tokenization, self-attention calculations, optimization loops, and model loading mechanics without library abstractions."
+    },
+    {
+      "title": "Awesome NotebookLM Slide Prompts",
+      "url": "https://github.com/serenakeyitan/awesome-notebookLM-prompts",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": 4764,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A master curation of system-level prompt templates specifically optimized for Google NotebookLM. It accelerates complex source material ingestions, contextual extractions, and structured summarizing processes for technical architects. (Live Grounding: Highlights the 2026 intersection of AI workflow orchestration and engineering documentation maintenance)."
+    },
+    {
+      "title": "How ChatGPT adoption has expanded",
+      "url": "https://openai.com/index/how-chatgpt-adoption-has-expanded",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Data insights on the global widening and deepening of ChatGPT adoption across multiple demographics and regions."
+    },
+    {
+      "title": "chat.openai.com/g/g-6eSNNNvsB-kubernetes-terraformer: Kubernetes Terraformer",
+      "url": "https://chatgpt.com/g/g-6eSNNNvsB-kubernetes-terraformer",
+      "year": "2024",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Specialized custom GPT designed to translate raw Kubernetes service architectures into robust, production-ready declarative Terraform configuration files."
+    },
+    {
+      "title": "A milestone in expanding access to AI: ChatGPT Ads",
+      "url": "https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for A milestone in expanding access to AI: ChatGPT Ads covering ChatGPT Ads in ChatGPT (openai.com)."
+    },
+    {
+      "title": "Australian Payments Plus moves faster with ChatGPT and Codex",
+      "url": "https://openai.com/index/australian-payments-plus",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Australian Payments Plus moves faster with ChatGPT and Codex covering ChatGPT Enterprise in ChatGPT (openai.com)."
+    },
+    {
+      "title": "Building Websites with ChatGPT Sites - Event - OpenAI Academy",
+      "url": "https://openai.com/academy/chatgpt-sites",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Building Websites with ChatGPT Sites - Event - OpenAI Academy covering ChatGPT Sites in ChatGPT (openai.com)."
+    },
+    {
+      "title": "ChatGPT is now a partner for your most ambitious work",
+      "url": "https://openai.com/index/chatgpt-for-your-most-ambitious-work",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for ChatGPT is now a partner for your most ambitious work covering ChatGPT Enterprise in ChatGPT (openai.com)."
+    },
+    {
+      "title": "Healthcare organizations can now connect EHR and additional industry data to ChatGPT",
+      "url": "https://openai.com/index/chatgpt-connects-health-records-and-healthcare-sources",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Healthcare organizations can now connect EHR and additional industry data to ChatGPT covering ChatGPT in Healthcare in ChatGPT (openai.com)."
+    },
+    {
+      "title": "Improving health intelligence in ChatGPT",
+      "url": "https://openai.com/index/improving-health-intelligence-in-chatgpt",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Improving health intelligence in ChatGPT covering ChatGPT in Healthcare in ChatGPT (openai.com)."
+    },
+    {
+      "title": "Introducing GPT-Live",
+      "url": "https://openai.com/index/introducing-gpt-live",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Introducing GPT-Live covering GPT-Live in ChatGPT (openai.com)."
+    },
+    {
+      "title": "Introducing the Admin Plugin for ChatGPT Work and Codex",
+      "url": "https://openai.com/index/introducing-admin-plugin",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Introducing the Admin Plugin for ChatGPT Work and Codex covering Tools in ChatGPT (openai.com)."
+    },
+    {
+      "title": "New usage analytics and updated spend controls for enterprises",
+      "url": "https://openai.com/index/chatgpt-enterprise-spend-controls",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for New usage analytics and updated spend controls for enterprises covering ChatGPT Enterprise in ChatGPT (openai.com)."
+    },
+    {
+      "title": "Sales workflows with ChatGPT Work",
+      "url": "https://openai.com/academy/chatgpt-work/how-sales-teams-use-codex",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Sales workflows with ChatGPT Work covering ChatGPT in Sales in ChatGPT (openai.com)."
+    },
+    {
+      "title": "Testing ads in ChatGPT",
+      "url": "https://openai.com/index/testing-ads-in-chatgpt",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Testing ads in ChatGPT covering ChatGPT Ads in ChatGPT (openai.com)."
+    },
+    {
+      "title": "Why teens deserve access to safe AI",
+      "url": "https://openai.com/index/why-teens-deserve-access-safe-ai",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Why teens deserve access to safe AI covering AI Safety in ChatGPT (openai.com)."
+    },
+    {
+      "title": "businessinsider.es: Uso ChatGPT entre 50 y 70 veces al día para todo, desde preparar reuniones hasta quitarme el pegamento de los dedos",
+      "url": "https://www.businessinsider.es/tecnologia/uso-chatgpt-50-70-veces-dia-ser-productivo-1228162",
+      "year": "2023",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CASE STUDY]",
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "Reportaje de carácter práctico que expone la incorporación intensiva de agentes de IA conversacional dentro del flujo de trabajo corporativo diario, ilustrando la aceleración de tareas de síntesis y redacción técnica. [SPANISH CONTENT]"
+    },
+    {
+      "title": "itnext.io: K8sGPT + LocalAI: Unlock Kubernetes superpowers for free!",
+      "url": "https://itnext.io/k8sgpt-localai-unlock-kubernetes-superpowers-for-free-584790de9b65?gi=79a3a79d2753",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: K8sGPT + LocalAI: Unlock Kubernetes superpowers for free! covering Tools in ChatGPT (itnext.io)."
+    },
+    {
+      "title": "github.com/robusta-dev/kubernetes-chatgpt-bot",
+      "url": "https://github.com/robusta-dev/kubernetes-chatgpt-bot",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": 913,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[LLM]"
+      ],
+      "summary": "An intelligent triage chatbot linking cluster failures directly to LLM advice. Hooks Prometheus alert outputs to supply operators with instantaneous log summaries and debug steps."
+    },
+    {
+      "title": "github.com/robusta-dev/chatgpt-yaml-generator",
+      "url": "https://github.com/robusta-dev/chatgpt-yaml-generator",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": 118,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A tailored schema wizard matching generative prompts to robust Kubernetes structures. Generates production-ready configurations containing service boundaries, volume bindings, and routing structures."
+    },
+    {
+      "title": "Cerebras AI",
+      "url": "https://www.cerebras.ai",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GPU]"
+      ],
+      "summary": "Dedicated AI computer systems utilizing Wafer-Scale Engine (WSE) technology. Delivers unprecedented compute density and memory bandwidth to train large-scale neural networks without the distributed communication overhead of traditional GPU clusters."
+    },
+    {
+      "title": "Claude 101: Free Guides to Master Claude",
+      "url": "https://claude101.com",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "A curated reference hub containing structured tutorials, system prompting templates, and context optimization strategies for leveraging Anthropic's Claude models. Focuses on maximizing the quality of complex reasoning pipelines and architectural code reviews."
+    },
+    {
+      "title": "GitHub Copilot Now Explains Failed Actions Jobs (GA)",
+      "url": "https://github.blog/changelog/2025-01-15-copilot-users-can-ask-about-a-failed-actions-job-ga",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "General availability announcement detailing Copilot's integration into the GitHub Actions run logs. Empowers engineers to ask AI to interpret errors, trace failures, and propose immediate pipeline repair steps."
+    },
+    {
+      "title": "Microsoft Dragon Copilot: Unified Voice AI Assistant for Healthcare",
+      "url": "https://news.microsoft.com/source/2025/03/03/microsoft-dragon-copilot-provides-the-healthcare-industrys-first-unified-voice-ai-assistant-that-enables-clinicians-to-streamline-clinical-documentation-surface-information-and-automate-task",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Examines Microsoft's Dragon Copilot, the healthcare industry's first unified voice AI assistant. It streamlines clinical documentation, automates repetitive administrative tasks, and securely surfaces critical patient records within strict HIPAA compliance parameters."
+    },
+    {
+      "title": "Google Launches Gemini Code Assist, Challenging GitHub Copilot with Generous Free Tier",
+      "url": "https://www.xataka.com/robotica-e-ia/google-lanza-misil-github-copilot-su-asistente-programacion-ofrece-mucho-uso-gratuito-que-microsoft",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Details Google's launch of Gemini Code Assist, leveraging a vast token context window. Emphasizes integration within internal IDEs and Google Cloud Platform services to challenge the GitHub Copilot ecosystem."
+    },
+    {
+      "title": "Think Python",
+      "url": "https://allendowney.github.io/ThinkPython",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An industry-standard manual detailing computer science foundations using Python. Progresses through data structures, algorithms, functional routines, and object-oriented modeling with highly verified, elegant coding conventions."
+    },
+    {
+      "title": "k8sgpt.ai",
+      "url": "https://k8sgpt.ai",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[LLM]"
+      ],
+      "summary": "An innovative, community-driven tool that integrates LLMs directly with Kubernetes diagnostic commands. By parsing cluster states, configuration anomalies, and system logs, k8sgpt provides clear explanations and automated remediation commands. It is a premier tool in the shift towards AI-powered autonomous operations (AIOps)."
+    },
+    {
+      "title": "aihr.com: 21+ ChatGPT Prompts for HR To Accelerate Your Productivity",
+      "url": "https://www.aihr.com/blog/chatgpt-prompts-for-hr",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "A curated handbook of prompt engineering patterns tailored for HR leaders. Accelerates documentation, drafting performance benchmarks, and designing internal team-alignment frameworks."
+    },
+    {
+      "title": "Discussion: Where is AI Still Completely Useless?",
+      "url": "https://www.reddit.com/r/Terraform/comments/1l7my1x/where_is_ai_still_completely_useless_for",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Discussion: Where is AI Still Completely Useless? covering IaC Terraform and AI in AI (reddit.com)."
+    },
+    {
+      "title": "genbeta.com: En la era de la inteligencia artificial, Microsoft es el nuevo' Google",
+      "url": "https://www.genbeta.com/a-fondo/era-inteligencia-artificial-microsoft-nuevo-google",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Analiza la evolución de Microsoft como líder de la revolución de IA generativa a través de su alianza con OpenAI, contrastándolo con la postura reactiva de Google ante los modelos de lenguaje transformadores. [SPANISH CONTENT]"
+    },
+    {
+      "title": "numerous.ai",
+      "url": "https://numerous.ai",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "SaaS productivity engine integrating foundational OpenAI endpoints directly into Google Sheets and Microsoft Excel. Streamlines automated data classification, extraction, and formatting at scale."
+    },
+    {
+      "title": "Tech companies cutting devs for AI",
+      "url": "https://www.reddit.com/r/ProgrammerHumor/comments/1tbzih8/techcompaniescuttingdevsforai",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Tech companies cutting devs for AI covering Programming in AI (reddit.com)."
+    },
+    {
+      "title": "thenewstack.io: Developers Put AI Bots to the Test of Writing Code",
+      "url": "https://thenewstack.io/developers-put-ai-bots-to-the-test-of-writing-code",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Empirical evaluation measuring code-generation accuracy across popular AI engines. Examines compiler error rates, structural vulnerabilities, and the necessity of developer supervision in AI workflows."
+    },
+    {
+      "title": "thenewstack.io: Using ChatGPT for Questions Specific to Your Company Data",
+      "url": "https://thenewstack.io/using-chatgpt-for-questions-specific-to-your-company-data",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DRP-RESILIENCE]",
+        "[ENTERPRISE-STABLE]",
+        "[RAG]"
+      ],
+      "summary": "Technical deep-dive on Retrieval-Augmented Generation (RAG). Outlines how to query private corporate document indexes using semantic vector databases paired with ChatGPT-style APIs securely."
+    }
+  ]
+}

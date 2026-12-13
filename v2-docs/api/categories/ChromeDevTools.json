@@ -1,0 +1,119 @@
+{
+  "okf_version": "0.3",
+  "slug": "ChromeDevTools",
+  "title": "Chrome DevTools",
+  "dimension": "Developer Ecosystem",
+  "url": "https://nubenetes.com/ChromeDevTools/",
+  "resource_count": 8,
+  "fresh_2025_2026_count": 2,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[EMERGING]"
+  ],
+  "resources": [
+    {
+      "title": "jsontoolbox.com",
+      "url": "https://www.jsontoolbox.com",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for jsontoolbox.com covering Other Tools in Chromedevtools (jsontoolbox.com)."
+    },
+    {
+      "title": "devtools.chrome.com",
+      "url": "https://developer.chrome.com/docs/devtools",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The documentation hub for Google Chrome's native development utilities. Explains network packet inspection, layout rendering engines, custom profile snapshots, and live Javascript debugging capabilities."
+    },
+    {
+      "title": "Firefox DevTools",
+      "url": "https://firefox-source-docs.mozilla.org/devtools-user/tools_toolbox/index.html",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Official source files and reference manuals documenting the Firefox Developer Tools suite. Outlines its advanced grid layout debuggers, network request visualizers, and raw telemetry profiling."
+    },
+    {
+      "title": "Port of Firefox's JSON Viewer",
+      "url": "https://chromewebstore.google.com/detail/json-viewer/efknglbfhoddmmfabeihlemgekhhnabb",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A browser extension port bringing Firefox's native, highly interactive JSON viewer layout to Chrome. Implements folding, filtering, syntax highlighting, and visual hierarchy detection for raw JSON responses."
+    },
+    {
+      "title": "twitter.com/ChromeDevTools",
+      "url": "https://x.com/ChromeDevTools",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Official social channel delivering incremental telemetry upgrades, performance hacks, debugging tips, and experimental profiling capabilities integrated within the Chrome developer ecosystem."
+    },
+    {
+      "title": "blog.bitsrc.io: Google Chrome Hidden Features Every Developer Should Know",
+      "url": "https://blog.bitsrc.io/google-chrome-experimental-features-for-developers-a9a7cc9d1b30",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Explores experimental diagnostic protocols, visual overrides, and command-palette functions hidden inside the DevTools application framework to streamline daily workflows."
+    },
+    {
+      "title": "dev.to: My 12 Favorite Chrome Extensions as a Web Developer",
+      "url": "https://dev.to/otomer/my-12-favorite-chrome-extensions-as-a-web-developer-56eg",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A developer-curated list of productivity-focused Google Chrome extensions. Highlights tools tailored for layout styling, security inspection, and high-density JSON schema visualization."
+    },
+    {
+      "title": "digitalocean.com: How To Debug Node.js with the Built-In Debugger and Chrome DevTools",
+      "url": "https://www.digitalocean.com/community/tutorials/how-to-debug-node-js-with-the-built-in-debugger-and-chrome-devtools",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A comprehensive tutorial on attaching Chrome DevTools directly to Node.js backend processes. Step-by-step guidance on setting execution break points, inspecting call stacks, and detecting memory leaks."
+    }
+  ]
+}

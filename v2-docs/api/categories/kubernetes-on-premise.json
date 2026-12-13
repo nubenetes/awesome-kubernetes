@@ -1,0 +1,695 @@
+{
+  "okf_version": "0.3",
+  "slug": "kubernetes-on-premise",
+  "title": "Kubernetes On Premise",
+  "dimension": "The Container Stack",
+  "url": "https://nubenetes.com/kubernetes-on-premise/",
+  "resource_count": 75,
+  "fresh_2025_2026_count": 24,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[DE FACTO STANDARD]",
+    "[HYPERVISOR]",
+    "[LEGACY]",
+    "[EMERGING]",
+    "[GPU]",
+    "[SOVEREIGN-EU]",
+    "[DRP-RESILIENCE]"
+  ],
+  "resources": [
+    {
+      "title": "**Kelsey Hightower: kubernetes the hard way**",
+      "url": "https://github.com/kelseyhightower/kubernetes-the-hard-way",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 50607,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Kelsey Hightower's legendary guide for bootstrapping highly available clusters manually without automated installers. It details SSL/TLS certificate generation, etcd cluster builds, and control plane daemon setup (kube-apiserver, kube-scheduler, etc.), representing the gold standard for understanding low-level Kubernetes engineering."
+    },
+    {
+      "title": "**Kubespray**",
+      "url": "https://github.com/kubernetes-sigs/kubespray",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 18817,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[EBPF]"
+      ],
+      "summary": "The industry standard Ansible automation framework for deploying enterprise-ready, production-grade clusters. Combining Kubeadm with highly flexible, battle-tested playbooks, it handles network policy deployment (CNIs like Calico/Cilium), storage classes, node lifecycle operations, and multi-distribution OS configurations."
+    },
+    {
+      "title": "GitHub: Kubernetes Cluster with Kops",
+      "url": "https://github.com/kubernetes/kops",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 16699,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Kubernetes Operations (kops) is a production-grade orchestration tool designed to configure, scale, and manage highly available clusters on public cloud environments. Its declarative structure manages cloud instances, security groups, route tables, and internal etcd scaling configurations directly, primarily focusing on AWS."
+    },
+    {
+      "title": "K0s - Zero Friction Kubernetes",
+      "url": "https://github.com/k0sproject/k0s",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 6571,
+      "gh_license": null,
+      "cncf_status": "sandbox",
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[EMERGING]"
+      ],
+      "summary": "The official open-source repository for the k0s Kubernetes distribution. Features active enterprise-grade developer tracks, offering built-in advanced networking plugins (Calico CNI, Kube-router), support for virtualized control planes, and automated bootstrapping tools without external dependencies."
+    },
+    {
+      "title": "Kubernetes Cluster with **Kubeadm**",
+      "url": "https://github.com/kubernetes/kubeadm",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 4002,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The standard bootstrapping engine for establishing conformant clusters, maintained by Kubernetes SIG-Cluster-Lifecycle. It abstracts certificate generation, etcd cluster building, and node onboarding into simplified `kubeadm init` and `kubeadm join` commands. It serves as the foundation for higher-level platform controllers."
+    },
+    {
+      "title": "defenseunicorns/zarf",
+      "url": "https://github.com/zarf-dev/zarf",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 2081,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A highly resilient developer tool designed by Defense Unicorns to package, deploy, and manage Kubernetes clusters and cloud-native applications in strictly air-gapped, offline, or secure zero-trust environments. Zarf bundles container registries, Helm charts, binary dependencies, and configurations into a single cryptographically signed archive file, completely removing internet reliance."
+    },
+    {
+      "title": "poseidon/typhoon",
+      "url": "https://github.com/poseidon/typhoon",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 2055,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Typhoon is a minimalist, secure, and performant bare-metal and multi-cloud Kubernetes distribution built entirely with Terraform. It bootstraps standard, upstream CNCF-compliant Kubernetes onto Flatcar Container Linux (and historically CoreOS), providing an excellent reference model for git-driven infrastructure without vendor lock-in."
+    },
+    {
+      "title": "vmware-tanzu/octant",
+      "url": "https://github.com/vmware-archive/octant",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 6234,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LEGACY]"
+      ],
+      "summary": "Octant was an open-source, extensible developer dashboard designed to visualize local and remote Kubernetes cluster states, resource dependencies, and logs. Project development was officially archived in 2023 as developers shifted to other open-source or commercial alternatives like Lens, OpenLens, and K9s."
+    },
+    {
+      "title": "github: Weave Net - Weaving Containers into Applications",
+      "url": "https://github.com/weaveworks/weave",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 6604,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[EBPF]",
+        "[LEGACY]"
+      ],
+      "summary": "Weave Net is a widely adopted container CNI plugin that creates an autonomous peer-to-peer overlay network with no external database requirements. The repository was archived by Weaveworks in 2024, prompting enterprise engineering teams to migrate to active, high-performance CNIs like Cilium (eBPF-driven) or Calico."
+    },
+    {
+      "title": "xiaods/k8e",
+      "url": "https://github.com/xiaods/k8e",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 514,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A lightweight Kubernetes distribution (k8e, standing for \"k8s easy\") modeled after K3s but strictly adhering to standard upstream components. It is tailored for low-resource edge architectures, CI environments, and hobbyist networks requiring low memory profiles and simple setups."
+    },
+    {
+      "title": "github.com/bluxmit: Kubespray Workspace",
+      "url": "https://github.com/bluxmit/alnoda-workspaces",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 1361,
+      "gh_license": "AGPL-3.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A containerized development sandbox and workspace designed to streamline the execution of Kubespray and Ansible playbooks, ensuring dependency insulation and tool consistency across local machine environments."
+    },
+    {
+      "title": "Ansible Role - Kubernetes (Jeff Geerling)",
+      "url": "https://github.com/geerlingguy/ansible-role-kubernetes",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 626,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Jeff Geerling's highly popular, community-standard Ansible role designed to automate core system dependencies, swap disabling, package installations, and initial Kubeadm commands on Debian and RedHat distributions, simplifying playbooks deployment."
+    },
+    {
+      "title": "**k8s-tew**",
+      "url": "https://github.com/darxkies/k8s-tew",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": 307,
+      "gh_license": "GPL-3.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "\"Kubernetes The Easy Way\" (k8s-tew) was a shell wrapper and declarative configuration tool designed to bypass the complex manual configuration steps associated with bootstrapping clusters via kubeadm. With the mature advancement of declarative Cluster API patterns and standard distribution installers, this repository is now obsolete and serves only historical reference value."
+    },
+    {
+      "title": "Kubernetes The Hard Way: AWS Edition",
+      "url": "https://github.com/prabhatsharma/kubernetes-the-hard-way-aws",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": 672,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An educational repository porting 'Kubernetes the Hard Way' directly onto AWS infrastructure. Step-by-step documentation on manually creating VPCs, Security Groups, EC2 nodes, and manually compiling and executing cluster daemons."
+    },
+    {
+      "title": "Weave Kubernetes System Control - wksctl",
+      "url": "https://github.com/weaveworks/wksctl",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 387,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LEGACY]"
+      ],
+      "summary": "Weaveworks' Weave Kubernetes System Control (wksctl) was a GitOps-based tool for cluster creation, configuring infrastructure directly from a declared state stored in git. Curator Insight vs Live Grounding: Following Weaveworks' operational shutdown, this tool has been archived and is considered historical legacy."
+    },
+    {
+      "title": "krd",
+      "url": "https://github.com/electrocucaracha/krd",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 39,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[HYPERVISOR]"
+      ],
+      "summary": "The Kubernetes Reference Deployment (KRD) leverages Ansible playbooks and shell scripts to automate multi-node cluster provisioning with advanced network architectures, hardware acceleration (SR-IOV), nested VM hypervisors, and distributed storage engines."
+    },
+    {
+      "title": "Kata Containers on MicroK8s",
+      "url": "https://github.com/didier-durand/microk8s-kata-containers",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": 35,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[HYPERVISOR]"
+      ],
+      "summary": "A community repository providing integration instructions and configurations to run Kata Containers within a Canonical MicroK8s environment. This architecture allows security teams to deploy hardware-isolated, hypervisor-sandboxed container runtimes (using QEMU or Cloud Hypervisor) inside lightweight local clusters, resolving tenant isolation concerns in multi-tenant environments."
+    },
+    {
+      "title": "MicroK8s & Kubernetes security benchmark from CIS",
+      "url": "https://github.com/didier-durand/microk8s-kube-bench",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": 17,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An open-source tool adapted from Aqua Security's kube-bench designed to validate Canonical MicroK8s clusters against the Center for Internet Security (CIS) Kubernetes Benchmark. It provides granular compliance auditing of control plane configurations, API security settings, and node compliance profiles directly inside lightweight development or edge clusters."
+    },
+    {
+      "title": "github.com: Cluster API Helm Chart",
+      "url": "https://github.com/kgamanji/cluster-api-helm-chart",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": 57,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A community-driven Helm chart designed to package and deploy Cluster API (CAPI) resources and operators inside a management cluster. While it simplified CAPI components deployment via traditional Helm CI/CD pipelines, current production standards in 2026 have shifted entirely to official declarative setups via clusterctl or native GitOps operators, rendering this chart obsolete."
+    },
+    {
+      "title": "weaveworks/cluster-api-provider-existinginfra",
+      "url": "https://github.com/weaveworks/cluster-api-provider-existinginfra",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 45,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LEGACY]"
+      ],
+      "summary": "Formerly known as CAPE, this Cluster API provider enabled declarative cluster bootstrap over pre-existing SSH-accessible infrastructure (bare-metal or legacy virtual machines). Following the shutdown of Weaveworks in 2024, the project was officially archived, yet it continues to serve as an engineering reference for building custom SSH-driven infrastructure control loops."
+    },
+    {
+      "title": "Achieve Productive AI Capacity Faster and More Predictably with NVIDIA DSX POD",
+      "url": "https://developer.nvidia.com/blog/achieve-productive-ai-capacity-faster-and-more-predictably-with-nvidia-dsx-pod",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI-FACTORY]",
+        "[DATACENTER]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[HARDWARE]",
+        "[INFRASTRUCTURE]"
+      ],
+      "summary": "NVIDIA DSX POD is a factory-built reference design that pre-integrates rack-scale AI infrastructure into shipping containers for exhaustive validation prior to site delivery. Aligning with the NVIDIA Vera Rubin platform, it defines coordinated requirements across compute, networking, liquid cooling, and 800V DC power delivery. This containerized approach accelerates AI factory deployments by moving complex integration into controlled environments, allowing operators to rapidly expand capacity with predictable software optimization."
+    },
+    {
+      "title": "Rebuilding a 2,500-VM test lab on KubeVirt: Keeping IPMI provisioning with KubeVirtBMC",
+      "url": "https://www.cncf.io/blog/2026/12/03/rebuilding-2500-vm-test-lab-on-kubevirt",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[HYPERVISOR]"
+      ],
+      "summary": "Production case study detailing an in-place migration of 2,500 test VMs across 300 physical hosts from VMware vSphere to KubeVirt, Metal3, Forklift, and KubeVirtBMC."
+    },
+    {
+      "title": "thenewstack.io: Bad News for Cloud Computing: OpenStack Use Plummets and Discounts Dry Up",
+      "url": "https://thenewstack.io/bad-news-for-cloud-computing-openstack-use-plummets-and-discounts-dry-up",
+      "year": "2019",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[HYPERVISOR]"
+      ],
+      "summary": "An analytical piece detailing the sharp decline in OpenStack market share as public cloud hyperscalers expanded. Live Grounding confirms that OpenStack remains stable only in telecom NFV and niche on-premises private clouds, while generic enterprise deployments have shifted to Kubernetes and hybrid-cloud runtimes."
+    },
+    {
+      "title": "faun.pub: Configuring HA Kubernetes cluster on bare metal servers with kubeadm. 1/3",
+      "url": "https://faun.pub/configuring-ha-kubernetes-cluster-on-bare-metal-servers-with-kubeadm-1-2-1e79f0f7857b?gi=6deba9a0f139",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for faun.pub: Configuring HA Kubernetes cluster on bare metal servers with kubeadm. 1/3 covering Deploying Kubernetes Cluster with Kubeadm in Kubernetes On Premise (faun.pub)."
+    },
+    {
+      "title": "itnext.io: Kubernetes Journey — Up and running out of the cloud — How to setup the Masters using kubeadm bootstrap",
+      "url": "https://itnext.io/kubernetes-journey-up-and-running-out-of-the-cloud-how-to-setup-the-masters-using-kubeadm-9a496a14fbc1?gi=7f135b166a22",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Kubernetes Journey — Up and running out of the cloud — How to setup the Masters using kubeadm bootstrap covering Kubernetes Demos in Demos (itnext.io)."
+    },
+    {
+      "title": "itnext.io: Multi-Cloud and Multi-Cluster Declarative Kubernetes Cluster Creation and Management with Cluster API (CAPI — v1alpha3)",
+      "url": "https://itnext.io/multi-cloud-and-multi-cluster-declarative-kubernetes-cluster-creation-and-management-with-cluster-6df8efdc2a89?gi=8fe61ee6fa7f",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Multi-Cloud and Multi-Cluster Declarative Kubernetes Cluster Creation and Management with Cluster API (CAPI — v1alpha3) covering ClusterAPI in Kubernetes On Premise (itnext.io)."
+    },
+    {
+      "title": "itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps",
+      "url": "https://www.techtarget.com/it-strategy/answer/ITPro-Today-Network-Computing-IoT-World-Today-combine-with-TechTarget",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Technical documentation and implementation reference for itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps covering State of DevOps. Googles DevOps Research and Assessment DORA in DevOps (techtarget.com)."
+    },
+    {
+      "title": "**Conjure up**",
+      "url": "https://canonical.com/juju",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "Curator Insight vs Live Grounding: Canonical's Conjure-up tool was originally developed to orchestrate Juju applications and configure Charmed Kubernetes dynamically. Live status confirms the tool is deprecated and retired, with Canonical directing teams to use direct Juju or MicroK8s setups."
+    },
+    {
+      "title": "**Microk8s**",
+      "url": "https://canonical.com/microk8s",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GPU]"
+      ],
+      "summary": "Canonical's lightweight, zero-ops Kubernetes distribution designed for developers, IoT devices, and edge computing. MicroK8s is packaged as a single snap package with automatic updates, high-availability clustering, and a modular architecture that supports one-click deployment of common add-ons like Istio, Knative, and GPU acceleration."
+    },
+    {
+      "title": "Charmed Kubernetes",
+      "url": "https://ubuntu.com/kubernetes/charmed-k8s",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[HYPERVISOR]"
+      ],
+      "summary": "Canonical's enterprise Kubernetes distribution orchestrated using Juju Charms. This platform automates deployment, scaling, lifecycle management, and day-2 operations of multi-cloud Kubernetes clusters using modular, declarative software models, ensuring easy integration with Ceph, OpenStack, and major public clouds."
+    },
+    {
+      "title": "ClusterAPI",
+      "url": "https://cluster-api.sigs.k8s.io",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The home page of Cluster API (CAPI), a Kubernetes SIG project that implements declarative API-driven cluster management. Utilizing custom controllers and CRDs, CAPI treats clusters, machines, and control planes as native Kubernetes resources, enabling unified multi-cloud infrastructure automation."
+    },
+    {
+      "title": "k0s",
+      "url": "https://k0sproject.io",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Mirantis' zero-friction, single-binary Kubernetes distribution. Designed to operate across any cloud, hybrid, or edge infrastructure, k0s packages all control plane and node dependencies in a single executable, drastically simplifying lifecycle maintenance, upgrading, and operational footprint."
+    },
+    {
+      "title": "kurl.sh",
+      "url": "https://kurl.sh",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An open-source online utility and framework designed to construct custom, production-ready, air-gapped Kubernetes distribution installers. Replicated/kurl aggregates chosen components (like CNIs, storage, and registries) into a single bash-driven installer script to facilitate simple downstream application deliveries."
+    },
+    {
+      "title": "OKD",
+      "url": "https://okd.io",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "The community-backed, open-source upstream counterpart to Red Hat OpenShift. OKD integrates Kubernetes with core Linux container tools (like Fedora CoreOS) to offer a complete self-managing, multi-tenant container platform designed for declarative applications, CI/CD, and simplified enterprise operations."
+    },
+    {
+      "title": "Openshift Container Platform",
+      "url": "https://nubenetes.com/openshift",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Red Hat OpenShift is a premier enterprise-grade hybrid cloud Kubernetes application platform. It adds out-of-the-box developer tooling, integrated security standards, cluster virtualization, internal registry configurations, and Operator-based life cycle management directly over raw Kubernetes."
+    },
+    {
+      "title": "Rancher: Enterprise management for Kubernetes",
+      "url": "https://nubenetes.com/rancher",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Rancher is a unified platform for managing multi-cluster, heterogeneous Kubernetes deployments across diverse cloud providers and bare metal hosts. It simplifies operational management by providing centralized authentication, unified RBAC access, structured audit logs, and simplified Helm catalog deployments."
+    },
+    {
+      "title": "VMware hands-on Labs 🌟",
+      "url": "https://labs.hol.vmware.com/HOL",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A highly rated, free cloud-based interactive training platform provided by Broadcom/VMware. It allows platform engineers and administrators to gain hands-on operational experience with VMware Tanzu, vSphere with Kubernetes, NSX-T, and modern multicloud management tools without needing local hardware."
+    },
+    {
+      "title": "kube.academy/pro 🌟",
+      "url": "https://kube.academy/pro",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A premier education and certification program developed by VMware Tanzu focusing on core Kubernetes principles, multi-cluster management, networking, and security. Curated for intermediate and advanced engineers, offering deep technical tracks and real-world architectures."
+    },
+    {
+      "title": "Autoscalable Kubernetes cluster at Exoscale, using Packer and Terraform",
+      "url": "https://github.com/PhilippeChepy/exoscale-kubernetes-crio",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": 2,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "An IaC blueprint using Packer and Terraform to deploy an auto-scaling cluster on Exoscale with CRI-O. Curator Insight vs Live Grounding: The repository is now inactive, but serves as a historical example of orchestrating custom cloud pools with native container engines."
+    },
+    {
+      "title": "dev.to/saintdle: Deploying Nvidia GPU enabled Tanzu Kubernetes Clusters",
+      "url": "https://dev.to/saintdle/deploying-nvidia-gpu-enabled-tanzu-kubernetes-clusters-40ma",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GPU]"
+      ],
+      "summary": "A detailed engineering walkthrough detailing the enablement of Nvidia GPU acceleration within guest Tanzu Kubernetes Grid (TKG) clusters on vSphere. Covers vGPU profiles, driver configuration, and assigning hardware-accelerated nodes to support AI/ML and deep learning workloads."
+    },
+    {
+      "title": "infoworld.com: 6 Kubernetes distributions leading the container revolution",
+      "url": "https://www.infoworld.com/article/2266054/6-kubernetes-distributions-leading-the-container-revolution.html",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A comparative market overview focusing on major commercial Kubernetes platforms driving enterprise cloud-native architecture. Evaluates core features of Red Hat OpenShift, VMware Tanzu Grid, Rancher Kubernetes Engine (RKE), Mirantis Kubernetes Engine, Docker Enterprise, and Canonical Kubernetes, contrasting their operational models and target markets."
+    },
+    {
+      "title": "zdnet.com: VMware brings Tanzu Application Platform into GA to ease Kubernetes adoption",
+      "url": "https://www.zdnet.com/article/vmware-brings-tanzu-application-platform-into-ga-to-ease-kubernetes-adoption",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "News of VMware's general availability announcement of Tanzu Application Platform (TAP). TAP serves as an enterprise-grade PaaS (Platform-as-a-Service) overlay on Kubernetes, packaging cloud-native buildpacks, API portals, Cartographer supply chains, and security scanning tools to deliver a streamlined developer experience."
+    },
+    {
+      "title": "acloudguru.com: Which Kubernetes distribution is right for you?",
+      "url": "https://www.pluralsight.com/resources/blog/cloud/which-kubernetes-distribution-is-right-for-you",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An analytical guide comparing various Kubernetes distributions (including EKS, GKE, AKS, OpenShift, Rancher, and lightweight distributions like K3s) based on business needs, deployment environments, operational overhead, and budget. It guides enterprise architects in matching target environments with appropriate vendor or vanilla offerings."
+    },
+    {
+      "title": "adamtheautomator.com/kubespray: Conquer Kubernetes Clusters with Ansible Kubespray",
+      "url": "https://adamtheautomator.com/kubespray",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A practical troubleshooting handbook detailing how to configure Ansible inventories, override default deployment parameters, and run Kubespray deployment playbooks successfully against physical or virtual hosts."
+    },
+    {
+      "title": "blog.radwell.codes: Provisioning Single-node Kubernetes Cluster using kubeadm on Ubuntu 20.04",
+      "url": "https://blog.radwell.codes/2021/05/provisioning-single-node-kubernetes-cluster-using-kubeadm-on-ubuntu-20-04",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A step-by-step workflow focused on configuring a single-node Kubernetes cluster on Ubuntu 20.04 using Kubeadm. Outlines how to untaint the control plane node to enable single-node scheduling for development and resource-constrained test beds."
+    },
+    {
+      "title": "containerjournal.com: When Kubernetes-as-a-Service Doesn’t Cut It",
+      "url": "https://cloudnativenow.com/features/when-kubernetes-as-a-service-doesnt-cut-it",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Analyzes the operational and economic conditions where off-the-shelf Kubernetes-as-a-Service platforms fall short. Highlights constraints around custom hardware drivers, performance requirements, data sovereignty, and custom routing options that force organizations toward self-managed bare-metal solutions."
+    },
+    {
+      "title": "Kubernetes GitOps with Azure Arc and Charmed Kubernetes",
+      "url": "https://canonical.com/blog/gitops-with-azure-arc-and-charmed-kubernetes",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A technical case study showcasing hybrid cloud management by linking Canonical's Charmed Kubernetes clusters with Microsoft Azure Arc. It details how Azure Arc acts as an overlay management plane, allowing administrators to push unified GitOps policies, access controls, and application resources to on-premises Charmed clusters."
+    },
+    {
+      "title": "Kubernetes productivity tips and tricks 🌟",
+      "url": "https://www.theodo.com/en-fr/blog",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A practitioner's guide to enhancing CLI-based Kubernetes productivity. It explores advanced setups such as custom shell autocompletion, kubectx/kubens utilities, smart aliases, and log-tailing helpers designed to reduce cognitive overhead during real-time incident responses."
+    },
+    {
+      "title": "mirantis.com: How to install Kubernetes with Kubeadm: A quick and dirty guide",
+      "url": "https://www.mirantis.com/blog/how-install-kubernetes-kubeadm",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Mirantis' architectural guide to installing Kubernetes utilizing Kubeadm. Outlines exact host configurations, networking kernel parameter modifications, and container runtime configs needed to establish a conformant control plane."
+    },
+    {
+      "title": "piotrminkowski.com: Create and Manage Kubernetes Clusters with Cluster API and ArgoCD",
+      "url": "https://piotrminkowski.com/2021/12/03/create-kubernetes-clusters-with-cluster-api-and-argocd",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A comprehensive technical guide showcasing the integration of Cluster API and ArgoCD to manage the infrastructure lifecycle through a GitOps model. The author demonstrates declarative target cluster definitions stored in Git, allowing ArgoCD to reconcile and trigger Cluster API operators on a management cluster for automated target cluster deployments."
+    }
+  ]
+}

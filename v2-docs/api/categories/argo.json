@@ -1,0 +1,686 @@
+{
+  "okf_version": "0.3",
+  "slug": "argo",
+  "title": "Argo",
+  "dimension": "Engineering Pipeline",
+  "url": "https://nubenetes.com/argo/",
+  "resource_count": 62,
+  "fresh_2025_2026_count": 8,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[ENTERPRISE-STABLE]",
+    "[GUIDE]",
+    "[DE FACTO STANDARD]",
+    "[EMERGING]",
+    "[LEGACY]"
+  ],
+  "resources": [
+    {
+      "title": "feat(ui): Add AppSet to Application Resource Tree in Argo CD",
+      "url": "https://github.com/argoproj/argo-cd/pull/26601",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 23128,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The official Argo CD feature enhancement that maps ApplicationSets directly inside the dashboard UI tree. This view simplifies managing multi-tenant topologies and nested application definitions for platform operators."
+    },
+    {
+      "title": "Argo CD",
+      "url": "https://argoproj.github.io/argo-cd",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The absolute industry standard for GitOps-based continuous delivery on Kubernetes. Argo CD synchronizes active cluster states with declarative configurations stored in git repositories, providing robust drift correction, visual dashboarding, and audit controls."
+    },
+    {
+      "title": "argoproj.github.io: Argo Rollouts - Kubernetes Progressive Delivery Controller",
+      "url": "https://argoproj.github.io/argo-rollouts",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Introduces the core concepts of Argo Rollouts, which replaces standard Kubernetes Deployment objects with custom Rollout resources. Enables automatic analysis, metrics integration (Prometheus, Datadog), and automated rollback strategies."
+    },
+    {
+      "title": "akuity.io: How many do you need? - Argo CD Architectures Explained",
+      "url": "https://akuity.io/blog/argo-cd-architectures-explained",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Evaluates different topology designs for ArgoCD deployments in large organizations. Details the trade-offs between a single centralized Hub-and-Spoke cluster controller versus multiple decentralized Argo instances scattered across target clusters."
+    },
+    {
+      "title": "aws.amazon.com: Cloud Native CI/CD with Tekton and ArgoCD on AWS",
+      "url": "https://aws.amazon.com/blogs/containers/cloud-native-ci-cd-with-tekton-and-argocd-on-aws",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Discusses designing an end-to-end, Kubernetes-native CI/CD pipeline on AWS EKS. Uses Tekton for building and containerizing microservices, seamlessly handing off the deployment phase to ArgoCD for pull-based application delivery."
+    },
+    {
+      "title": "argoproj-labs/argocd-autopilot: Argo-CD Autopilot",
+      "url": "https://github.com/argoproj-labs/argocd-autopilot",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 1121,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An official Argo project opinionated tool designed to structure, install, and update Argo CD setups automatically. Uses a clean directory structure separating infrastructure from application manifests, enabling rapid multi-project bootstrap with version tracking and disaster recovery features."
+    },
+    {
+      "title": "argoproj-labs/argocd-vault-plugin",
+      "url": "https://github.com/argoproj-labs/argocd-vault-plugin",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 967,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An indispensable Argo CD plugin built to inject secrets dynamically from HashiCorp Vault, AWS Secrets Manager, or GCP Secret Manager. Replaces custom templating hacks by decrypting and injecting secret values directly into workloads at synchronization time, ensuring zero plaintext secrets enter the Git repository."
+    },
+    {
+      "title": "argoproj-labs/applicationset: Argo CD ApplicationSet Controller",
+      "url": "https://github.com/argoproj/applicationset",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 582,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The standard orchestrator extending Argo CD to support multi-cluster application distribution templates. Processes multi-source configurations, automates environment scaling, and drastically reduces the maintenance overhead of managing distinct Application manifests."
+    },
+    {
+      "title": "developers.redhat.com: Enhance Kubernetes deployment efficiency with Argo CD and ApplicationSet",
+      "url": "https://developers.redhat.com/articles/2024/06/06/enhance-kubernetes-deployment-efficiency-argo-cd-and-applicationset",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Deep technical review of optimization practices when deploying large-scale software footprints using ApplicationSets. Outlines how to maximize rendering efficiency, prevent performance bottlenecks, and design clean matrix-based generators."
+    },
+    {
+      "title": "AWS EKS Argo CD Terraform Component",
+      "url": "https://github.com/cloudposse-terraform-components/aws-eks-argocd",
+      "year": "2023",
+      "stars": 4,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Enterprise-ready Terraform submodule designed to deploy, configure, and bootstrap Argo CD onto an existing AWS EKS cluster. Standardizes complex security configurations, integrates with IAM Roles for Service Accounts (IRSA), and provisions preconfigured Helm releases."
+    },
+    {
+      "title": "dev.to/devsatasurion: Deploying Applications with GitHub Actions and ArgoCD to EKS: Best Practices and Techniques",
+      "url": "https://dev.to/devsatasurion/deploying-applications-with-github-actions-and-argocd-to-eks-best-practices-and-techniques-4epc",
+      "year": "2023",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "A detailed configuration recipe detailing how to orchestrate deployments to AWS EKS using GitHub Actions as the CI pipeline and ArgoCD as the GitOps agent. Includes IAM role assumptions, token handling, and multi-environment promotions."
+    },
+    {
+      "title": "piotrminkowski.com: Manage Kubernetes Operators with ArgoCD",
+      "url": "https://piotrminkowski.com/2023/05/05/manage-kubernetes-operators-with-argocd",
+      "year": "2023",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Addresses challenges and patterns for deploying Kubernetes Operators (e.g., Prometheus Operator, Cert-Manager) via ArgoCD. Analyzes solutions for Custom Resource Definition (CRD) lifecycle management during upgrades and synchronization."
+    },
+    {
+      "title": "armosec.io: CVE 2022-24348 – Argo CD High Severity Vulnerability and its impact on Kubernetes",
+      "url": "https://www.armosec.io/blog/cve-2022-24348-argo-kubernetes",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Highly detailed technical breakdown of CVE-2022-24348, analyzing how Helm/Kustomize relative path resolution was bypassed. Outlines step-by-step remediation plans and security control recommendations to protect clusters."
+    },
+    {
+      "title": "datree.io: ArgoCD Best Practices You Should Know",
+      "url": "https://www.datree.io/resources/argocd-best-practices-you-should-know",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Expands on essential ArgoCD best practices, emphasizing the isolation of Git repositories for source code and Kubernetes manifests, configuring auto-prune, and defining declarative sync policies to maintain platform stability."
+    },
+    {
+      "title": "infoworld.com: How to protect your Kubernetes infrastructure from the Argo CD vulnerability",
+      "url": "https://www.infoworld.com/article/2334525/how-to-protect-your-kubernetes-infrastructure-from-the-argo-cd-vulnerability.html",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Provides concrete mitigation, scanning, and patching guidelines in the wake of CVE-2022-24348. Demonstrates strategies for minimizing risks in ArgoCD, including least-privilege service account configurations and network boundaries."
+    },
+    {
+      "title": "infracloud.io: How to Setup Blue Green Deployments with DNS Routing 🌟",
+      "url": "https://www.infracloud.io/blogs/blue-green-deployments-dns-routing",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Examines advanced architectural design patterns using DNS-based routing to switch traffic for Blue-Green deployments. Discusses how to coordinate external load balancers and global DNS systems during the migration window."
+    },
+    {
+      "title": "infracloud.io: Progressive Delivery with Argo Rollouts : Blue-Green Deployment",
+      "url": "https://www.infracloud.io/blogs/progressive-delivery-argo-rollouts-blue-green-deployment",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Guides engineers through setting up a complete Blue-Green deployment workflow with Argo Rollouts. Outlines routing controls, active/preview service handoffs, and visual UI verification configurations."
+    },
+    {
+      "title": "infracloud.io: Progressive Delivery with Argo Rollouts: Canary Deployment",
+      "url": "https://www.infracloud.io/blogs/progressive-delivery-argo-rollouts-canary-deployment",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Offers a practical exploration of canary rollouts configured via Argo Rollouts. Focuses on setting step-based traffic splitting, managing dynamic service mesh weights (SMI, Linkerd, Istio), and defining automated rollbacks based on analysis metrics."
+    },
+    {
+      "title": "Migrating CI/CD from Jenkins to Argo Workflows",
+      "url": "https://dev.to/intuitdev/migrating-cicd-from-jenkins-to-argo-1km4",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[LEGACY]"
+      ],
+      "summary": "Shares practical lessons from migrating a legacy Jenkins CI pipeline stack over to container-native Argo Workflows. Compares the performance, cost efficiency, resource overhead, and maintainability of step-based DAG flows."
+    },
+    {
+      "title": "openshift.com: Getting Started with ApplicationSets",
+      "url": "https://www.redhat.com/en/blog/getting-started-with-applicationsets",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Deep dive into the ArgoCD ApplicationSet controller, explaining how to model and automate multi-cluster and multi-tenant application deployments. Covers generators like List, Directory, and Git to scale configurations with minimal templating boilerplate."
+    },
+    {
+      "title": "openshift.com: OpenShift Authentication Integration with ArgoCD",
+      "url": "https://www.redhat.com/en/blog/openshift-authentication-integration-with-argocd",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Analyzes the integration of OpenShift's native OAuth server with ArgoCD. Explains how to map OpenShift user groups to ArgoCD RBAC roles, establishing a secure, unified single sign-on (SSO) experience for enterprise platforms."
+    },
+    {
+      "title": "piotrminkowski.com: Manage Kubernetes Cluster with Terraform and Argo CD. Create Kakfa Cluster using GitOps 🌟",
+      "url": "https://piotrminkowski.com/2022/06/28/manage-kubernetes-cluster-with-terraform-and-argo-cd",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Practical demonstration of deploying and managing a Kafka cluster on Kubernetes using a hybrid Terraform and ArgoCD approach. Discusses how to configure infrastructure dependencies with Terraform and declare workload states inside GitOps."
+    },
+    {
+      "title": "piotrminkowski.com: Manage Multiple Kubernetes Clusters with ArgoCD 🌟",
+      "url": "https://piotrminkowski.com/2022/12/09/manage-multiple-kubernetes-clusters-with-argocd",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Step-by-step architectural guide on configuring a centralized ArgoCD instance to manage resources across several remote Kubernetes clusters. Covers network endpoints, remote credentials provisioning, and configuration drift auditing."
+    },
+    {
+      "title": "thenewstack.io: Applied GitOps with ArgoCD",
+      "url": "https://thenewstack.io/applied-gitops-with-argocd",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A comprehensive examination of GitOps workflows operationalized via ArgoCD. Highlights key practices such as declarative environment definition, pull-based synchronization, and automated drift detection to maintain cluster state parity."
+    },
+    {
+      "title": "thenewstack.io: GitOps on Kubernetes: Deciding Between Argo CD and Flux",
+      "url": "https://thenewstack.io/gitops-on-kubernetes-deciding-between-argo-cd-and-flux",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Evaluates the architectural differences, strengths, and trade-offs of the two dominant GitOps controllers: ArgoCD and FluxCD. Compares ArgoCD's powerful web UI and multi-tenancy model against Flux's lightweight, decentralized, and Kubernetes-native approach."
+    },
+    {
+      "title": "dev.to: Argo CD and Sealed Secrets is a perfect match",
+      "url": "https://dev.to/timtsoitt/argo-cd-and-sealed-secrets-is-a-perfect-match-1dbf",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Illustrates the architecture of deploying Bitnami Sealed Secrets alongside ArgoCD. Solves the core GitOps paradox by allowing users to safely commit encrypted secrets to Git, which are then decrypted inside the cluster by the controller."
+    },
+    {
+      "title": "devops.com: The Argo Project: Making GitOps Practical",
+      "url": "https://devops.com/the-argo-project-making-gitops-practical",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Investigates the rapid industry adoption of the Argo ecosystem (Argo CD, Workflows, Rollouts, Events). Explains how the projects solve operational gaps in native Kubernetes, making declarative continuous delivery robust and enterprise-ready."
+    },
+    {
+      "title": "opensource.com: Automatically create multiple applications in Argo CD",
+      "url": "https://opensource.com/article/21/7/automating-argo-cd",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Demonstrates how to leverage the 'App-of-Apps' pattern in ArgoCD to construct recursive, nested application structures. Enables engineers to automate the bootstrapping of complex multi-tier platforms from a single root configuration."
+    },
+    {
+      "title": "github.com/crumbhole/argocd-lovely-plugin: argocd-lovely-plugin",
+      "url": "https://github.com/crumbhole/argocd-lovely-plugin",
+      "year": "2023",
+      "stars": 4,
+      "gh_stars": 493,
+      "gh_license": "BSD-3-Clause",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A flexible Custom Config Management Plugin (CMP) for Argo CD designed to combine Helm, Kustomize, and raw YAML. It solves the nested tooling dilemma by processing multiple template layers without requiring complex shell scripts, simplifying enterprise GitOps chains."
+    },
+    {
+      "title": "When a sync window closes: How Argo CD self-heal skipped the migration hook",
+      "url": "https://www.cncf.io/blog/2026/11/20/when-a-sync-window-closes-how-argo-cd-self-heal-skipped-the-migration-hook",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Reproducible root-cause analysis of an Argo CD race condition where self-heal drift remediation bypassed Sync migration hooks after a deny sync window closed, reporting Synced and Healthy."
+    },
+    {
+      "title": "dev.to: Extending GitOps: Effortless continuous integration and deployment on Kubernetes",
+      "url": "https://dev.to/amplication/extending-gitops-effortless-continuous-integration-and-deployment-on-kubernetes-1oem",
+      "year": "2023",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Explores architectural models for bridging continuous integration (CI) platforms with GitOps-driven deployment mechanisms. Emphasizes clean decoupling where CI updates target config states while Kubernetes reconcile loops execute the rollout."
+    },
+    {
+      "title": "github.com/myspotontheweb/gitops-workloads-demo",
+      "url": "https://github.com/myspotontheweb/gitops-workloads-demo",
+      "year": "2023",
+      "stars": 3,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Comprehensive demo repository showcasing real-world GitOps workload configurations. Provides a structural blueprint for multi-tenant environments, detailing how to cleanly decouple cluster-wide infrastructure configurations from individual application manifests."
+    },
+    {
+      "title": "dev.to: Towards a Modular DevOps Stack",
+      "url": "https://dev.to/camptocamp-ops/towards-a-modular-devops-stack-257c",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Proposes a blueprint for building modular, maintainable DevOps platforms. Focuses on orchestrating infrastructure provisioners, secret engines, and GitOps engines under unified declarative frameworks to minimize vendor lock-in."
+    },
+    {
+      "title": "digitalocean.com: How to Deploy to Kubernetes using Argo CD and GitOps",
+      "url": "https://www.digitalocean.com/community/tutorials/how-to-deploy-to-kubernetes-using-argo-cd-and-gitops",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "A practical implementation guide showcasing the deployment of containerized workloads onto DigitalOcean Kubernetes (DOKS) using ArgoCD. Establishes a complete declarative delivery pipeline driven by version-controlled manifests."
+    },
+    {
+      "title": "kubebyexample.com: Argo CD Overview 🌟",
+      "url": "https://kubebyexample.com/learning-paths/argo-cd/argo-cd-overview",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "A foundational educational overview of the ArgoCD engine, architecture, and UI dashboard. Introduces the concepts of Target State versus Live State, and details the controller-to-API communication model."
+    },
+    {
+      "title": "securityaffairs.co: Argo CD flaw could allow stealing sensitive data from Kubernetes Apps",
+      "url": "https://securityaffairs.com/127708/hacking/kubernetes-argo-cd-flaw.html",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Highlights the threat landscape exposed by vulnerability CVE-2022-24348 in multi-tenant environments. Emphasizes why prompt patching of GitOps controllers is critical when handling multi-tenant repositories on shared control planes."
+    },
+    {
+      "title": "seraf.dev: ArgoCD Tutorial — (with Terraform)",
+      "url": "https://seraf.dev/argocd-tutorial-with-terraform-af77ddea2e6e",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Guides engineers on bootstrapping an entire ArgoCD installation, including repositories, projects, and application instances, declaratively via the official HashiCorp Terraform provider for ArgoCD."
+    },
+    {
+      "title": "thehackernews.com: New Argo CD Bug Could Let Hackers Steal Secret Info from Kubernetes Apps",
+      "url": "https://thehackernews.com/2022/02/new-argo-cd-bug-could-let-hackers-steal.html",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Explains how security researchers identified a critical path-traversal bug (CVE-2022-24348) within the ArgoCD repository-reconciliation component. Evaluates the potential risk exposure of configuration data and key material."
+    },
+    {
+      "title": "thenewstack.io: Why ArgoCD Is the Lifeline of GitOps",
+      "url": "https://thenewstack.io/why-argo-cd-is-the-lifeline-of-gitops",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Evaluates the architectural superiority of ArgoCD as a pull-based GitOps operator. Focuses on its continuous reconciliation loop, granular cluster state visualization, and out-of-the-box self-healing capabilities that minimize human intervention."
+    },
+    {
+      "title": "threatpost.com: Argo CD Security Bug Opens Kubernetes Cloud Apps to Attackers",
+      "url": "https://threatpost.com/argo-cd-security-bug-kubernetes-cloud-apps/178239",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "News coverage of a severe vulnerability affecting ArgoCD. Explains how the path traversal flaw (CVE-2022-24348) allowed malicious manifests to pull sensitive secrets and files from the GitOps control plane cluster."
+    },
+    {
+      "title": "blog.getambassador.io: GitOps in Kubernetes with ArgoCD",
+      "url": "https://blog.getambassador.io/gitops-in-kubernetes-with-argocd-c6ea0e510741",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Describes the conceptual pillars of GitOps and details how ArgoCD implements them on Kubernetes. Explains key mechanisms such as out-of-sync alert signaling, dry-run synchronization, and visual drift visualization."
+    },
+    {
+      "title": "blog.risingstack.com: Argo CD Kubernetes Tutorial",
+      "url": "https://blog.risingstack.com/argo-cd-kubernetes-tutorial",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "A structured starter guide covering ArgoCD installation, repository connection, and application deployment. Outlines core synchronization paradigms and provides a practical walkthrough of transitioning standard manifests to GitOps."
+    },
+    {
+      "title": "cloud.redhat.com: How to Use ArgoCD Deployments with GitHub Tokens",
+      "url": "https://www.redhat.com/en/blog/how-to-use-argocd-deployments-with-github-tokens",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Explains how to securely integrate ArgoCD with private GitHub repositories using Personal Access Tokens (PATs) and fine-grained permissions. Addresses secure secret management inside Kubernetes to safeguard credentials used during the repository fetching phase."
+    },
+    {
+      "title": "github.com/crumbhole/argocd-vault-replacer",
+      "url": "https://github.com/crumbhole/argocd-vault-replacer",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": 108,
+      "gh_license": "BSD-3-Clause",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A specialized replacement utility designed to pull secrets from HashiCorp Vault during the Argo CD rendering phase. Acts as a lightweight precursor/alternative to full plugin integrations, enabling targeted placeholder substitutions within native Kubernetes manifest streams."
+    },
+    {
+      "title": "blog.argoproj.io: Architecting Workflows For Reliability",
+      "url": "https://blog.argoproj.io/architecting-workflows-for-reliability-d33bd720c6cc?gi=06babfc7f53d",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for blog.argoproj.io: Architecting Workflows For Reliability covering Argo Workflows in Argo (blog.argoproj.io)."
+    },
+    {
+      "title": "blog.argoproj.io: Practical Argo Workflows Hardening 🌟",
+      "url": "https://blog.argoproj.io/practical-argo-workflows-hardening-dd8429acc1ce?gi=83f17a508156",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for blog.argoproj.io: Practical Argo Workflows Hardening 🌟 covering Argo Workflows in Argo (blog.argoproj.io)."
+    },
+    {
+      "title": "blog.devgenius.io: Argo CD Introduction",
+      "url": "https://blog.devgenius.io/argo-cd-introduction-4b16f50b0d56?gi=5752a4dc022b",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for blog.devgenius.io: Argo CD Introduction covering Argo CD in Argo (blog.devgenius.io)."
+    },
+    {
+      "title": "blog.devops.dev: GitOps at Scale",
+      "url": "https://blog.devops.dev/gitops-at-scale-69639c9a3dd7?gi=a8c8622eda97",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for blog.devops.dev: GitOps at Scale covering Argo CD in Argo (blog.devops.dev)."
+    },
+    {
+      "title": "faun.pub: ArgoCD Finalizer Shield: Protecting Your Production Clusters from Unintended Deletion",
+      "url": "https://faun.pub/argocd-finalizer-shield-protecting-your-clusters-from-unintended-deletion-c7929a82d983?gi=47f1ab1ab79a",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for faun.pub: ArgoCD Finalizer Shield: Protecting Your Production Clusters from Unintended Deletion covering Argo CD in Argo (faun.pub)."
+    },
+    {
+      "title": "faun.pub: Continuous Deployments of Kubernetes Applications using Argo CD GitOps & Helm Charts",
+      "url": "https://faun.pub/continuous-deployments-of-kubernetes-applications-using-argo-cd-gitops-helm-charts-9df917caa2e4?gi=b1a20ffc675c",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for faun.pub: Continuous Deployments of Kubernetes Applications using Argo CD GitOps & Helm Charts covering Argo CD in Argo (faun.pub)."
+    }
+  ]
+}

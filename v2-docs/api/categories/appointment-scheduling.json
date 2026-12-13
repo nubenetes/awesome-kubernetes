@@ -1,0 +1,160 @@
+{
+  "okf_version": "0.3",
+  "slug": "appointment-scheduling",
+  "title": "Appointment Scheduling",
+  "dimension": "Career & Industry",
+  "url": "https://nubenetes.com/appointment-scheduling/",
+  "resource_count": 11,
+  "fresh_2025_2026_count": 2,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[DE FACTO STANDARD]",
+    "[DRP-RESILIENCE]"
+  ],
+  "resources": [
+    {
+      "title": "cal.com",
+      "url": "https://cal.com",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Cal.com is a highly customizable, open-source scheduling infrastructure. Positioned as a self-hosted, API-driven, GDPR-compliant core alternative to proprietary booking software."
+    },
+    {
+      "title": "Google Calendar appointment slots",
+      "url": "https://support.google.com/calendar/answer/11608416?visit_id=639264263696151393-1274317728&rd=1",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and architectural reference for Google Calendar appointment slots in the Appointment Scheduling ecosystem (support.google.com)."
+    },
+    {
+      "title": "Calendly",
+      "url": "https://calendly.com",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "SaaS scheduling tool providing automated invite links, corporate calendar integration, and round-robin scheduling algorithms to streamline business workflow coordination."
+    },
+    {
+      "title": "Acuity Scheduling",
+      "url": "https://acuityscheduling.com",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "SaaS scheduling platform owned by Squarespace, designed for services industries. Features robust intake-form handling, integrated payment processing, and automated reminder sequences."
+    },
+    {
+      "title": "Doodle",
+      "url": "https://doodle.com/en",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Collaborative scheduling engine specializing in group polling to establish consensus times. Cuts down back-and-forth emails when coordinating meetings across varying external directories."
+    },
+    {
+      "title": "youcanbook.me",
+      "url": "https://youcanbook.me",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Commercial booking platform with advanced team scheduling integrations. Offers CSS layout customization, direct CRM linking, and webhook support for automated post-booking workflows."
+    },
+    {
+      "title": "wpamelia.com: Calendly vs Acuity",
+      "url": "https://wpamelia.com/calendly-vs-acuity",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Contrasts Calendly's simple scheduling workflows with Acuity's robust service booking engine. Analyzes the design paths for each depending on organizational scale and billing needs."
+    },
+    {
+      "title": "wpamelia.com: Calendly vs Doodle",
+      "url": "https://wpamelia.com/calendly-vs-doodle",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Presents a clear use-case contrast between Calendly's automated 1-on-1 bookings and Doodle's group polling mechanism, explaining when to implement each framework."
+    },
+    {
+      "title": "wpamelia.com: Calendly vs YouCanBook.Me",
+      "url": "https://wpamelia.com/calendly-vs-youcanbook-me",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A comparative guide highlighting the functional boundaries of Calendly and YouCanBook.Me. Reviews custom notification loops, pricing tiers, and calendar synchronization speeds."
+    },
+    {
+      "title": "support.google.com: How to set up an appointment schedule",
+      "url": "https://support.google.com/google-workspace-individual/answer/10729749",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Explores the modernized Google Workspace Appointment Schedule booking page ecosystem. Integrates dynamic availability checks to minimize overlap bookings and optimize schedules."
+    },
+    {
+      "title": "timewatch.com: Outlook Resource Scheduling – View and report on Employee Outlook Calendars",
+      "url": "https://www.timewatch.com/blog/outlook-resource-scheduling",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Details Outlook's administrative resource scheduler designed to coordinate shared physical and digital workspace assets like conference rooms, vehicles, and equipment."
+    }
+  ]
+}

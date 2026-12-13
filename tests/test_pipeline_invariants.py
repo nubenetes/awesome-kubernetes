@@ -418,6 +418,49 @@ class TestPipelineInvariants(unittest.TestCase):
             self.assertIn("type: curation-hub", head)
             self.assertIn("trust: verified", head)
 
+    def test_v2_cwv_blueprints_gallery_and_partitioned_api_invariants(self):
+        self.assertTrue(os.path.exists(os.path.join(REPO_ROOT, "docs/images/container_with_cars_v2.avif")))
+        self.assertTrue(os.path.exists(os.path.join(REPO_ROOT, "docs/images/container_with_cars_v2.webp")))
+        self.assertTrue(os.path.exists(os.path.join(REPO_ROOT, "docs/static/fonts/inter-latin.woff2")))
+        self.assertTrue(os.path.exists(os.path.join(REPO_ROOT, "docs/static/fonts/inter-latin-ext.woff2")))
+
+        with open(os.path.join(REPO_ROOT, "v2-mkdocs.yml"), "r", encoding="utf-8") as f:
+            v2_yml = f.read()
+        self.assertNotIn("fonts.googleapis.com", v2_yml)
+        self.assertNotIn("static/ai_atlas.js", v2_yml)
+        self.assertIn("blueprints.md", v2_yml)
+
+        with open(os.path.join(REPO_ROOT, "v2-docs/index.md"), "r", encoding="utf-8") as f:
+            idx_txt = f.read()
+        self.assertIn("<picture>", idx_txt)
+        self.assertIn('fetchpriority="high"', idx_txt)
+        self.assertIn('width="2200" height="728"', idx_txt)
+        self.assertIn('loading="lazy" decoding="async"', idx_txt)
+
+        tags_path = os.path.join(REPO_ROOT, "v2-docs/tags.md")
+        self.assertLess(os.path.getsize(tags_path), 1_600_000)
+        with open(tags_path, "r", encoding="utf-8") as f:
+            self.assertIn("exclude: true", f.read(300))
+        with open(os.path.join(REPO_ROOT, "v2-docs/topic-map.md"), "r", encoding="utf-8") as f:
+            self.assertIn("exclude: true", f.read(350))
+
+        self.assertTrue(os.path.exists(os.path.join(REPO_ROOT, "v2-docs/blueprints.md")))
+        bp_json_path = os.path.join(REPO_ROOT, "v2-docs/api/blueprints.json")
+        self.assertTrue(os.path.exists(bp_json_path))
+        with open(bp_json_path, "r", encoding="utf-8") as f:
+            bp_data = json.load(f)
+        self.assertEqual(bp_data.get("okf_version"), "0.3")
+        self.assertGreaterEqual(bp_data.get("count", 0), 55)
+
+        self.assertTrue(os.path.exists(os.path.join(REPO_ROOT, "v2-docs/api/categories/terraform.json")))
+        with open(os.path.join(REPO_ROOT, "v2-docs/llms-full.txt"), "r", encoding="utf-8") as f:
+            self.assertIn("## Visual Architecture Blueprints", f.read())
+
+        for vfile in ("ai-agents.md", "cloud-native.md", "devops-iac.md", "fundamentals.md", "index.md"):
+            with open(os.path.join(REPO_ROOT, "v2-docs/videos", vfile), "r", encoding="utf-8") as f:
+                vtxt = f.read()
+            self.assertNotIn("<iframe", vtxt, f"Raw <iframe> must not appear in v2-docs/videos/{vfile}")
+
     def test_v1_bullet_regex_captures_description_without_swallowing_nested_bullets(self):
         sample = (
             "- **(2026)** [Parent Resource](https://example.com/parent) 🌟 - Full parent description here.\n"

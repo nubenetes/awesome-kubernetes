@@ -1,0 +1,235 @@
+{
+  "okf_version": "0.3",
+  "slug": "neoclouds-mena",
+  "title": "Middle East & GCC Sovereign AI Factories",
+  "dimension": "Neoclouds & GPU AI Clouds",
+  "url": "https://nubenetes.com/neoclouds-mena/",
+  "resource_count": 15,
+  "fresh_2025_2026_count": 15,
+  "top_tags": [
+    "[EMERGING]",
+    "[NEOCLOUD]",
+    "[GPU]",
+    "[SOVEREIGN-EU]",
+    "[LLM]",
+    "[COMMUNITY-TOOL]",
+    "[EBPF]"
+  ],
+  "resources": [
+    {
+      "title": "Aramco Digital Enterprise and Industrial AI",
+      "url": "https://www.aramcodigital.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Saudi industrial technology champion deploying sovereign AI infrastructure, energy-sector inference clouds, and industrial digital twins inside Saudi borders."
+    },
+    {
+      "title": "center3: Saudi Carrier-Neutral AI and Subsea Hub (STC Group)",
+      "url": "https://www.center3.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "STC digital infrastructure arm combining Riyadh/Jeddah liquid-cooled AI data centers with Europe-to-Asia terrestrial and Red Sea subsea fiber corridors."
+    },
+    {
+      "title": "Core42 Sovereign AI Cloud (G42 Group, UAE)",
+      "url": "https://www.core42.ai",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Abu Dhabi sovereign cloud and Condor Galaxy supercomputer operator uniting Cerebras WSE and NVIDIA GPU fabrics with UAE National Cloud Security and sovereign Azure/AI controls."
+    },
+    {
+      "title": "G42 Technology Holding AI Ecosystem (Abu Dhabi)",
+      "url": "https://www.g42.ai",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Flagship Emirati AI infrastructure and energy conglomerate anchoring national health, space, energy, and Arabic foundation model compute across MENA and Africa."
+    },
+    {
+      "title": "HUMAIN: Saudi Sovereign AI Value-Chain Champion (PIF)",
+      "url": "https://www.humain.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Saudi Public Investment Fund flagship AI company building multi-hundred-megawatt NVIDIA Blackwell AI factories, sovereign cloud platforms, and Arabic multimodal models inside the Kingdom."
+    },
+    {
+      "title": "Inception Jais Bilingual Arabic-English Foundation Models",
+      "url": "https://huggingface.co/inceptionai",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[LLM]"
+      ],
+      "summary": "Open-weight bilingual Arabic-English LLMs trained on Condor Galaxy / Core42 sovereign supercomputers for enterprise Middle East RAG and government digital services."
+    },
+    {
+      "title": "Khazna Data Centers: High-Density UAE Campuses",
+      "url": "https://khaznadatacenters.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[NEOCLOUD]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "MENA's largest wholesale hyperscale data center platform engineering 100+ MW liquid-cooled AI facilities across Abu Dhabi and Dubai for sovereign cloud tenants."
+    },
+    {
+      "title": "MEEZA Qatari Sovereign Cloud and M-VAULT Data Centers",
+      "url": "https://www.meeza.net",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[NEOCLOUD]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Doha-listed managed IT and TIER III+ sovereign data center provider powering Qatari enterprise, finance, and government AI hosting."
+    },
+    {
+      "title": "Moro Hub (DEWA Digital): Solar-Powered Green AI Data Centers (UAE)",
+      "url": "https://www.morohub.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Dubai Electricity and Water Authority digital arm operating Guinness-certified solar-powered Tier III+ sovereign cloud and enterprise AI campuses in Dubai."
+    },
+    {
+      "title": "NVIDIA Sovereign AI News and Reference Blueprints",
+      "url": "https://blogs.nvidia.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Primary NVIDIA announcements and architectural deep dives covering GCC national AI factories (HUMAIN, Ooredoo, Core42) and sovereign GB200/NIM deployments."
+    },
+    {
+      "title": "Ooredoo Sovereign NVIDIA Cloud Partner (Qatar and MENA)",
+      "url": "https://www.ooredoo.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Regional telecom group deploying sovereign NVIDIA GPU-as-a-Service clusters across Qatar, Oman, Kuwait, Tunisia, and Iraq with strict domestic national data residency."
+    },
+    {
+      "title": "Saudi National Cybersecurity Authority (NCA Cloud Controls)",
+      "url": "https://nca.gov.sa/en",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Official Kingdom of Saudi Arabia cybersecurity regulator enforcing Essential Cybersecurity Controls (ECC) and Cloud Cybersecurity Controls (CCC) for sovereign AI and cloud workloads."
+    },
+    {
+      "title": "SDAIA: Saudi Data and AI Authority",
+      "url": "https://sdaia.gov.sa/en",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[LLM]"
+      ],
+      "summary": "National regulatory authority and sovereign compute orchestrator defining Saudi Arabia's National Strategy for Data and AI (NSDAI), PDPL compliance, and ALLAM sovereign LLM ecosystem."
+    },
+    {
+      "title": "TII Falcon Open Foundation Models (Abu Dhabi)",
+      "url": "https://github.com/tiiuae",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EBPF]",
+        "[EMERGING]",
+        "[LLM]"
+      ],
+      "summary": "Technology Innovation Institute open-weight LLM repositories training trillion-token Arabic and English foundation models on sovereign GCC supercomputers."
+    },
+    {
+      "title": "Cerebras AI",
+      "url": "https://www.cerebras.ai",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GPU]"
+      ],
+      "summary": "Dedicated AI computer systems utilizing Wafer-Scale Engine (WSE) technology. Delivers unprecedented compute density and memory bandwidth to train large-scale neural networks without the distributed communication overhead of traditional GPU clusters."
+    }
+  ]
+}

@@ -1,0 +1,684 @@
+{
+  "okf_version": "0.3",
+  "slug": "docker",
+  "title": "Docker",
+  "dimension": "The Container Stack",
+  "url": "https://nubenetes.com/docker/",
+  "resource_count": 180,
+  "fresh_2025_2026_count": 54,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[DE FACTO STANDARD]",
+    "[GUIDE]",
+    "[ENTERPRISE-STABLE]",
+    "[LEGACY]",
+    "[DRP-RESILIENCE]",
+    "[HYPERVISOR]",
+    "[EMERGING]"
+  ],
+  "resources": [
+    {
+      "title": "dive 🌟",
+      "url": "https://github.com/wagoodman/dive",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 54693,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Dive is an indispensable terminal-based tool designed to inspect Docker images, analyze layer contents, and discover ways to shrink image size. By calculating the efficiency metric of individual layers and identifying wasted space from modified or deleted files, it gives platform teams precise insight into image build processes. In 2026, it remains a de facto standard tool for CI/CD optimization pipelines to keep enterprise container sizes lean and secure."
+    },
+    {
+      "title": "jesseduffield/lazydocker",
+      "url": "https://github.com/jesseduffield/lazydocker",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 53269,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Lazydocker is an immersive, keyboard-driven terminal user interface (TUI) for managing Docker and Docker Compose setups. It aggregates container statuses, logs, CPU/Memory resource graphs, filesystem changes, and network mappings into a single cohesive terminal window. By offering quick shortcuts for container operations (restart, prune, executive shells), it drastically enhances developer productivity and local environment troubleshooting."
+    },
+    {
+      "title": "Awesome Compose 🌟",
+      "url": "https://github.com/docker/awesome-compose",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 46621,
+      "gh_license": "CC0-1.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Awesome Compose is an official, highly curated repository of declarative multi-container topologies using Docker Compose. It showcases optimal configuration patterns for databases, caching layers, application servers, and microservices (e.g., PostgreSQL, Redis, Elasticsearch, Go, Python, React). It represents a critical, high-impact reference architecture for platform engineers standardizing local development setups."
+    },
+    {
+      "title": "Floci - An AWS Local Emulator Alternative",
+      "url": "https://github.com/floci-io/floci",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 27472,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An active and highly performant local alternative to localstack. Emulates AWS cloud service behavior locally using specialized lightweight container footprints."
+    },
+    {
+      "title": "containerd - An open and reliable container runtime",
+      "url": "https://github.com/containerd/containerd",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 21449,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "graduated",
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "containerd is an industry-standard container runtime designed to be embedded into larger systems like Kubernetes. Following the deprecation of Docker's native runtime engine in Kubernetes, containerd has emerged as the de facto execution engine for production-grade orchestrators."
+    },
+    {
+      "title": "Awesome Docker 🌟",
+      "url": "https://github.com/veggiemonk/awesome-docker",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 37159,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The premier community directory compiling top-tier runtimes, base images, build extensions, registries, and runtime protection systems. An indispensable reference manual for Cloud Native architects."
+    },
+    {
+      "title": "buildah",
+      "url": "https://buildah.io",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Buildah specializes in crafting OCI-compliant container images without requiring a background container daemon. It enables fine-grained Layer management, dramatically reducing the security footprint of target images by keeping build tools outside the final layers."
+    },
+    {
+      "title": "buildkit",
+      "url": "https://docs.docker.com/build",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LEGACY]"
+      ],
+      "summary": "Docker's next-generation container image building engine, designed to replace the legacy builder. It introduces high-performance features including concurrent stage execution, efficient caching via import/export, and secret-mounting without leaving traces in image history."
+    },
+    {
+      "title": "Gradle Cheat Sheets",
+      "url": "https://nubenetes.com/cheatsheets",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "High-density command syntax cheatsheet for Gradle, highlighting Kotlin/Groovy DSL setups, caching options, task graphs management, and daemon management to significantly improve build execution times."
+    },
+    {
+      "title": "podman",
+      "url": "https://podman.io",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Podman delivers a daemonless container engine framework for executing, managing, and building OCI containers. Rootless orchestration patterns are native to Podman, allowing seamless integration with Linux systemd configurations."
+    },
+    {
+      "title": "ctop 🌟",
+      "url": "https://github.com/bcicen/ctop",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 17764,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "ctop provides a real-time, top-like container metrics display for command-line resource tracking. Built in Go, it supports both Docker and runC runtimes, delivering an instant overview of CPU, memory, network, and disk I/O metrics across active containers. It serves as an essential tool for local container debugging and quick bare-metal performance triage without the overhead of heavy APM agents."
+    },
+    {
+      "title": "github.com/containrrr/watchtower",
+      "url": "https://github.com/containrrr/watchtower",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 24596,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LEGACY]"
+      ],
+      "summary": "Watchtower is an automation utility that monitors running Docker containers and automatically updates them whenever a new version of their base image is pushed to a remote registry. It executes graceful shutdowns, restarts the container with its original configurations, and sends notifications via webhooks. This is an optimal solution for staging, homelab, and edge environments where manual container updates are highly inefficient."
+    },
+    {
+      "title": "ory/dockertest",
+      "url": "https://github.com/ory/dockertest",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 4519,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Dockertest enables developers to spin up ephemeral Docker containers directly from Go, Rust, or other language test suites to act as real dependencies (e.g., PostgreSQL, Redis). Unlike mock interfaces, it guarantees that integration tests run against actual database engines and stateful systems, disposing of them automatically when tests finish. It represents a gold standard in unit and integration testing pipelines for cloud-native microservices."
+    },
+    {
+      "title": "itnext.io: Software development in containers — a cookbook 🌟🌟🌟",
+      "url": "https://itnext.io/software-development-in-containers-a-cookbook-2ba14d07e535?gi=6520a7bdc70b",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Software development in containers — a cookbook 🌟🌟🌟 covering Introduction and Tutorials in Docker (itnext.io)."
+    },
+    {
+      "title": "slim.ai",
+      "url": "https://www.aikido.dev/cloud/hardened-images",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "[youtube: The need for Slim Docker Container Images with @DockerSlim & Slim.AI](https://www.youtube.com/watch?v=1o14tIEhZL0) [==slim.ai: Slim Docker Extension== 🌟](https://www.aikido.dev/cloud/hardened-images)"
+    },
+    {
+      "title": "jib",
+      "url": "https://github.com/GoogleContainerTools/jib",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 14452,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "Jib is a fast, specialized build tool by Google that constructs optimized Docker and OCI images for Java applications without requiring a Docker daemon or Dockerfile. Integrating directly into Maven or Gradle builds, it divides Java applications into granular layers (dependencies, resources, classes) to speed up continuous iteration. It is an industry-standard practice for enterprise JVM application deployment pipelines."
+    },
+    {
+      "title": "nerdctl 🌟",
+      "url": "https://github.com/containerd/nerdctl",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 10460,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Nerdctl is a Docker-compatible CLI designed specifically for containerd, offering matching CLI experiences (e.g., nerdctl run, nerdctl compose) for non-Docker environments. It supports advanced container features like lazy pulling (e.g., eStargz/soci), rootless execution, IPFS container sharing, and encryption. It acts as a bridge for developers migrating to pure containerd-based systems."
+    },
+    {
+      "title": "iximiuz.com: Learning Containers From The Bottom Up | Ivan Velichko 🌟🌟🌟",
+      "url": "https://iximiuz.com/en/posts/container-learning-path",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A highly-rated, bottom-up container learning path created by Ivan Velichko. Traces container concepts back to bare-metal OS fundamentals, covering chroot, cgroups, linux namespaces, and runc."
+    },
+    {
+      "title": "hadolint/hadolint: Haskell Dockerfile Linter",
+      "url": "https://github.com/hadolint/hadolint",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 12504,
+      "gh_license": "GPL-3.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Hadolint is a Haskell-based linter that parses Dockerfiles and validates them against container best practices and Shellcheck rules. It ensures developers avoid common pitfalls such as running as root, using mutable base tags, or failing to clean package manager caches. Integrating Hadolint into CI/CD pipelines ensures secure, standardized, and highly optimized container builds across enterprise teams."
+    },
+    {
+      "title": "kaniko",
+      "url": "https://github.com/GoogleContainerTools/kaniko",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 15749,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[DRP-RESILIENCE]",
+        "[LEGACY]"
+      ],
+      "summary": "Kaniko is an open-source tool developed by Google to build container images from Dockerfiles inside containerized environments (like Kubernetes) without requiring a privileged Docker daemon. It executes each instruction in the Dockerfile entirely in user space, avoiding risky Docker-in-Docker (DinD) security practices. Kaniko remains a de facto standard tool for secure, isolated cloud-native CI/CD build environments."
+    },
+    {
+      "title": "**GitHub build-push-action**",
+      "url": "https://github.com/docker/build-push-action",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 5423,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "The industry standard GitHub Action for building and pushing container images. Supports Docker Buildx, multi-platform builds, cache importing/exporting configurations, and native OCI-compliant registry deployments."
+    },
+    {
+      "title": "github.com/google/go-containerregistry 🌟",
+      "url": "https://github.com/google/go-containerregistry",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 4105,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "go-containerregistry is a powerful library and CLI suite developed by Google for interacting with OCI (Open Container Initiative) registries. It allows Go applications to pull, push, analyze, and manipulate images and manifests directly over the network without needing a running Docker daemon. It serves as the programmatic foundational backbone for many modern cloud-native deployment tools, container security scanners, and custom platform architectures."
+    },
+    {
+      "title": "buildg: Interactive debugger for Dockerfile 🌟",
+      "url": "https://github.com/ktock/buildg",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 1502,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Buildg is an interactive debugger designed specifically for Dockerfiles, built on top of BuildKit. It allows engineers to step through build instructions, set breakpoints, inspect the filesystem state at specific build steps, and launch interactive shells during intermediate builds. This dramatically reduces the trial-and-error loop when debugging complex multi-stage Dockerfiles."
+    },
+    {
+      "title": "stepchowfun/docuum: Docuum: LRU eviction of Docker images 🌟",
+      "url": "https://github.com/stepchowfun/docuum",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 715,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Docuum is a robust, Rust-based daemon designed to run on container hosts to execute Least Recently Used (LRU) image eviction. When host disk usage exceeds a defined threshold, Docuum safely removes inactive images to prevent disk exhaustion without manual intervention. This represents a highly valuable, low-footprint automation utility for long-running CI/CD worker nodes and resource-constrained edge computing environments."
+    },
+    {
+      "title": "img",
+      "url": "https://github.com/genuinetools/img",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 3988,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Img is a standalone, daemonless, and unprivileged container image builder designed on top of BuildKit. It allows users to build OCI images in secure, rootless environments without mounting privileged Docker sockets, which is highly beneficial for isolated CI/CD pipelines. While development has cooled down in favor of upstream BuildKit or Kaniko, it remains a pioneering reference tool for secure image building."
+    },
+    {
+      "title": "cybersecsi/RAUDI",
+      "url": "https://github.com/cybersecsi/RAUDI",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 562,
+      "gh_license": "GPL-3.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "RAUDI is an automated system designed for continuous integration that regularly checks, updates, and rebuilds Docker images containing custom security tools. By automating the build pipelines of individual vulnerability scanners and custom scripts, it ensures security teams always work with up-to-date and compliant container environments. Its architectural value lies in bridging automated vulnerability definitions directly with container supply chain security."
+    },
+    {
+      "title": "sherifabdlnaby/kubephp",
+      "url": "https://github.com/sherifabdlnaby/kubephp",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 455,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LEGACY]"
+      ],
+      "summary": "KubePHP is a specialized repository detailing optimal configurations for deploying PHP applications (particularly PHP-FPM and Nginx sidecars) onto Kubernetes clusters. It addresses PHP-specific cloud-native challenges such as shared volume sessions, OPcache preloading, and graceful shutdown handling. It provides critical scaffolding and architectural advice for modernizing legacy PHP monoliths into production-grade, autoscaled microservices."
+    },
+    {
+      "title": "grosser/preoomkiller",
+      "url": "https://github.com/grosser/preoomkiller",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 77,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "preoomkiller is a lightweight tool designed to monitor process memory consumption in Linux containers and trigger graceful restarts or shutdowns before the kernel's Out-Of-Memory (OOM) killer forcibly terminates the application. This prevents data corruption and allows application runtimes (such as Ruby or Node.js) to drain active connections and write diagnostics logs. It adds an essential layer of reliability to production container runtimes prone to memory leaks."
+    },
+    {
+      "title": "DockSTARTer",
+      "url": "https://github.com/GhostWriters/DockSTARTer",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": 2574,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A user-friendly CLI utility designed to simplify the configuration and installation of self-hosted server software via structured Docker Compose patterns. Serves as a solid entry point for containerization concepts in local server and edge hardware topologies."
+    },
+    {
+      "title": "blog.gougousis.net: File Permissions: the painful side of Docker 🌟",
+      "url": "https://blog.gougousis.net/file-permissions-the-painful-side-of-docker",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Dissects the persistent pain of host-vs-container file permissions in Linux volumes. Showcases the OpenShift-inspired random UID design paradigm as an elegant architectural mechanism to remediate root privilege escalation vectors."
+    },
+    {
+      "title": "docker-curriculum.com: A Docker Tutorial for Beginners 🌟",
+      "url": "https://docker-curriculum.com",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "A highly-rated, beginner-friendly curriculum for learning Docker. Walks through packaging local code, managing multi-container systems, and basic deployment models."
+    },
+    {
+      "title": "iximiuz.com: Containers 101: attach vs. exec - what's the difference?",
+      "url": "https://labs.iximiuz.com/tutorials/docker-run-vs-attach-vs-exec",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Curator Insight breaks down fundamental OCI execution flags. Live Grounding highlights the difference between attaching to a main container process (TTY/STDIN sharing) and starting an independent debug process via exec. Essential reading for system level container operations."
+    },
+    {
+      "title": "iximiuz.com: What Actually Happens When You Publish a Container Port 🌟",
+      "url": "https://iximiuz.com/en/posts/docker-publish-container-ports",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An elite architectural exploration of how published ports route traffic. Explains packet pathways from the host NIC through iptables, DNAT rules, virtual interfaces, and down to the application's listen sockets."
+    },
+    {
+      "title": "technology.doximity.com: Buildpacks vs Dockerfiles 🌟",
+      "url": "https://technology.doximity.com/articles/buildpacks-vs-dockerfiles",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DRP-RESILIENCE]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Contrasts declarative Cloud Native Buildpacks (CNB) with manual imperative Dockerfile structures. Analyzes the security, consistency, and build speed tradeoffs, arguing that CNBs represent a superior approach to packaging corporate applications at scale."
+    },
+    {
+      "title": "docker.com: Year in Review: The Most Viewed Docker Blog Posts of 2020 Part 2 🌟",
+      "url": "https://www.docker.com/blog/year-in-review-the-most-viewed-docker-blog-posts-of-2020-part-2",
+      "year": "2020",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A historical retrospect highlighting the community's primary pain points and engineering triumphs in 2020. Synthesizes trends around build performance, local developer environments, and architectural updates within the container ecosystem."
+    },
+    {
+      "title": "martinheinz.dev: It's Time to Forget About Docker 🌟",
+      "url": "https://martinheinz.dev/blog/35",
+      "year": "2020",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Critically examines the OCI (Open Container Initiative) layer architecture to dismantle the assumption that the Docker daemon is required for packaging applications. Promotes alternative tooling such as Podman, Buildah, and Skopeo to improve daemonless security and run containers without root privileges."
+    },
+    {
+      "title": "Building Guarded Entrypoint for Chainguard Containers",
+      "url": "https://www.chainguard.dev/unchained/building-guarded-entrypoint-for-chainguard-containers",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Chainguard introduces Guarded Entrypoint for Custom Assembly, enabling declarative container startup secret injection, preflight checks, and Java truststore setup without derived Dockerfiles."
+    },
+    {
+      "title": "blog.logrocket.com: Top Docker alternatives for 2022",
+      "url": "https://blog.logrocket.com/docker-alternatives",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An analytical framework evaluating OCI runtime alternatives to standard Docker. Key trade-offs focused on security profiles, developer experience, and system-level dependencies for engines like Podman, Buildah, and Kaniko."
+    },
+    {
+      "title": "github.com/Saniewski/mongo-express-docker-extension",
+      "url": "https://github.com/Saniewski/mongo-express-docker-extension",
+      "year": "2023",
+      "stars": 2,
+      "gh_stars": 11,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A specialized Docker Desktop extension embedding Mongo Express tools into local engineering control panels. Streamlines administrative database actions, collection querying, and sandbox testing workflows."
+    },
+    {
+      "title": "github.com/pabpereza/curated-dockerfiles-examples: Curated Dockerfiles examples",
+      "url": "https://github.com/pabpereza/containers-best-practices",
+      "year": "2024",
+      "stars": 1,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A highly practical repository showing production-hardened Dockerfile recipes for standard enterprise frameworks. Emphasizes pipeline optimization, caching methods, and image size constraints."
+    },
+    {
+      "title": "blog.devgenius.io: Container — Namespace Introduction",
+      "url": "https://blog.devgenius.io/container-namespace-introduction-6a1e26f8707a?gi=81bd386cb555",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for blog.devgenius.io: Container — Namespace Introduction covering Introduction and Tutorials in Docker (blog.devgenius.io)."
+    },
+    {
+      "title": "blog.devgenius.io: DevOps in K8s — Write Dockerfile Efficiently 🌟",
+      "url": "https://blog.devgenius.io/devops-in-k8s-write-dockerfile-efficiently-37eaedf87163?gi=251c8ac7dade",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for blog.devgenius.io: DevOps in K8s — Write Dockerfile Efficiently 🌟 covering How To Build a Smaller Docker Image and write dockerfiles efficiently in Docker (blog.devgenius.io)."
+    },
+    {
+      "title": "faun.pub: Dockerfile Best Practices for Developers | Pavan Belagatti",
+      "url": "https://faun.pub/dockerfile-best-practices-for-developers-87a2c19b4abe?gi=686e2f18c1de",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for faun.pub: Dockerfile Best Practices for Developers | Pavan Belagatti covering Docker Best Practices in Docker (faun.pub)."
+    },
+    {
+      "title": "grafana.com: Docker Integration for Grafana Cloud",
+      "url": "https://grafana.com/docs/grafana-cloud/observe-and-act/monitor-infrastructure/integrations/integration-reference/integration-docker",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for grafana.com: Docker Integration for Grafana Cloud covering Introduction and Tutorials in Docker (grafana.com)."
+    },
+    {
+      "title": "infosecwriteups.com: Attacking and securing Docker containers",
+      "url": "https://infosecwriteups.com/attacking-and-securing-docker-containers-cc8c80f05b5b?gi=4977f2479f36",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for infosecwriteups.com: Attacking and securing Docker containers covering Docker Security in Docker (infosecwriteups.com)."
+    },
+    {
+      "title": "itnext.io: Building Docker Images The Proper Way 🌟",
+      "url": "https://itnext.io/building-docker-images-the-proper-way-3c9807524582?gi=46a905ea9896",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Building Docker Images The Proper Way 🌟 covering How To Build a Smaller Docker Image and write dockerfiles efficiently in Docker (itnext.io)."
+    },
+    {
+      "title": "itnext.io: Getting Started with Docker: Facts You Should Know 🌟",
+      "url": "https://itnext.io/getting-started-with-docker-facts-you-should-know-d000e5815598?gi=a8d175071a6f",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Getting Started with Docker: Facts You Should Know 🌟 covering Introduction and Tutorials in Docker (itnext.io)."
+    },
+    {
+      "title": "itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps",
+      "url": "https://www.techtarget.com/it-strategy/answer/ITPro-Today-Network-Computing-IoT-World-Today-combine-with-TechTarget",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Technical documentation and implementation reference for itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps covering State of DevOps. Googles DevOps Research and Assessment DORA in DevOps (techtarget.com)."
+    },
+    {
+      "title": "Portainer Community Edition",
+      "url": "https://www.portainer.io/get-started",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Portainer Community Edition covering Portainer in Docker (portainer.io)."
+    },
+    {
+      "title": "altoros.com: Streamlining the Creation of Docker Images with Cloud Native Buildpacks",
+      "url": "https://www.altoros.com/blog/streamlining-the-creation-of-docker-images-with-cloud-native-buildpacks",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "This article provides an analytical look at how Cloud Native Buildpacks optimize and automate container image creation within corporate CI/CD pipelines. It explains how decoupling the container packaging definition from standard Dockerfiles reduces security misconfigurations and ensures consistent base OS updates. This is highly useful for organizations scaling up microservice deployments."
+    }
+  ]
+}

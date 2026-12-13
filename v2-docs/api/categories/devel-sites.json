@@ -1,0 +1,486 @@
+{
+  "okf_version": "0.3",
+  "slug": "devel-sites",
+  "title": "Developer Sites",
+  "dimension": "Developer Ecosystem",
+  "url": "https://nubenetes.com/devel-sites/",
+  "resource_count": 36,
+  "fresh_2025_2026_count": 9,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[DE FACTO STANDARD]",
+    "[ENTERPRISE-STABLE]",
+    "[LLM]"
+  ],
+  "resources": [
+    {
+      "title": "Build Your Own X",
+      "url": "https://github.com/codecrafters-io/build-your-own-x",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An immensely popular community-driven compilation of step-by-step guides for building complex software systems (compilers, databases, operating systems, Docker) from scratch. Perfect for deep pedagogical exploration of core engineering systems."
+    },
+    {
+      "title": "GitHub Copilot 🌟",
+      "url": "https://github.com/copilot",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The main landing framework for GitHub Copilot's developer organization. As an AI-assisted development standard, it houses the core SDK components, extension configurations, and telemetry hooks driving modern contextual code synthesis inside major integrated development environments (IDEs)."
+    },
+    {
+      "title": "FreeLens",
+      "url": "https://github.com/freelensapp/freelens",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": 5763,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "FreeLens is a lightweight, open-source alternative desktop client for managing Kubernetes clusters. It provides platform operators with real-time visual telemetry and container log streams, optimizing daily operational tasks without complex terminal overhead."
+    },
+    {
+      "title": "El camino del Frontend Developer",
+      "url": "https://github.com/mrcodedev/frontend-developer-resources",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": 3536,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An extensive frontend development roadmap repository, detailing system tools, CSS architectures, modern frameworks (React, Vue, Angular), and build systems (Vite, Webpack) required for client engineering."
+    },
+    {
+      "title": "hipertextual.com: Así es Devin, la inteligencia artificial que programa software de principio a fin",
+      "url": "https://hipertextual.com/tecnologia/devin-inteligencia-artificial-programa-software",
+      "year": "2024",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[LLM]"
+      ],
+      "summary": "Overview of Cognition's Devin AI agent, demonstrating complete software development automation. Discusses autonomous debugging, repository management, and deployment capabilities representing the cutting-edge intersection of LLMs and DevSecOps pipelines."
+    },
+    {
+      "title": "infoworld.com: Complexity is killing software developers",
+      "url": "https://www.infoworld.com/article/2270714/complexity-is-killing-software-developers.html",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Addresses the rising developer cognitive load induced by the sprawl of cloud-native configurations, tooling, and infrastructure details. Argues for developer-centric abstractions and internal developer platforms (IDPs) to insulate application developers from cloud complexity and boost velocity."
+    },
+    {
+      "title": "python.plainenglish.io: 15 GitHub Repos That Every Developers Must Bookmark Right Now",
+      "url": "https://python.plainenglish.io/15-github-repos-that-every-developers-must-bookmark-right-now-eee01db63977?gi=243ed891f0ab",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for python.plainenglish.io: 15 GitHub Repos That Every Developers Must Bookmark Right Now covering Introduction in Devel Sites (python.plainenglish.io)."
+    },
+    {
+      "title": "Amazon CodeGuru Reviewer",
+      "url": "https://aws.amazon.com/codeguru/profiler",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Amazon CodeGuru Reviewer is an AI-driven security and performance analysis service built to find hard-to-detect defects within CI/CD pipelines. It identifies security vulnerabilities, synchronization issues, and resource leaks. In 2026, it offers refined cloud-native optimization suggestions tailored to AWS service dependencies and serverless execution environments."
+    },
+    {
+      "title": "Amazon CodeWhisperer",
+      "url": "https://aws.amazon.com/q/developer",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Amazon Q Developer (formerly CodeWhisperer) is AWS's flagship generative AI-assisted programming agent. It generates real-time, context-aware code suggestions while performing security scanning and structural code upgrades. Live grounding demonstrates its evolution into a highly secure, enterprise-compliant workspace tool with advanced reference tracking mechanisms."
+    },
+    {
+      "title": "ddev.com",
+      "url": "https://ddev.com",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "DDEV is an open-source local development tool built on Docker that abstracts container complexity for PHP, Node.js, and Python CMS environments. Live grounding confirms its extensive use in enterprise web development, offering automated local SSL, seamless DB migrations, and platform integrations. It remains a key standard for teams looking to mirror production architectures locally with minimal overhead."
+    },
+    {
+      "title": "dhall-lang.org: Dhall Configuration Language",
+      "url": "https://dhall-lang.org",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Dhall is a programmable, statically typed, non-Turing-complete configuration language. It is designed to safely generate standard JSON and YAML configuration maps while eliminating duplicate structural code and dynamic security vectors."
+    },
+    {
+      "title": "firebase.google.com",
+      "url": "https://firebase.google.com",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Google's premium Backend-as-a-Service platform. Features real-time JSON databases, managed authentication, and serverless compute triggers optimized for client applications and lightweight microservices."
+    },
+    {
+      "title": "oclif.io 🌟",
+      "url": "https://oclif.io",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Oclif is an extensible Node.js CLI framework engineered by Salesforce/Heroku for constructing robust command-line tools. It supports self-documenting commands, precise flag parsing, and an advanced, scalable plugin architecture. Live grounding indicates its continued dominance as the underlying engine for enterprise-grade command-line environments and developer tooling kits globally."
+    },
+    {
+      "title": "refactoring.guru: Design Patterns",
+      "url": "https://refactoring.guru/design-patterns",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An exceptional digital guide outlining classical Creational, Structural, and Behavioral software design patterns. Provides clean, production-ready code examples in Go, Python, Java, and TypeScript alongside practical refactoring advice."
+    },
+    {
+      "title": "supabase.com",
+      "url": "https://supabase.com",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The premier open-source Firebase alternative. Leverages production-ready PostgreSQL with real-time sync networks, integrated authentication engines, and automated REST/GraphQL APIs, highly compatible with cloud-native container workloads."
+    },
+    {
+      "title": "geeksforgeeks.org: 7 Most In-Demand and High Paying Programming Jobs",
+      "url": "https://www.geeksforgeeks.org/blogs/7-most-in-demand-and-high-paying-programming-jobs",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An analysis of high-demand cloud and software engineering specializations, highlighting systems architecture, DevOps, machine learning engineering, and backend microservice design."
+    },
+    {
+      "title": "analyticsinsight.net: Top 10 programming languages to learn for better job opportunities in 2022",
+      "url": "https://www.analyticsinsight.net/top-10-programming-languages-to-learn-for-better-job-opportunities-in-2022",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Assesses primary programming languages driving enterprise applications and microservices (including Go, Rust, TypeScript, and Python) based on comprehensive job market metrics."
+    },
+    {
+      "title": "blog.logrocket.com: Working with Supabase Studio",
+      "url": "https://blog.logrocket.com/working-supabase-studio",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A practical exploration of Supabase Studio, an embedded database UI. Shows how to configure relational tables, manage Row-Level Security (RLS) configurations, and run SQL commands without leaving the platform UI."
+    },
+    {
+      "title": "dev.to: 15 Developer Tools to Make You Super Productive",
+      "url": "https://dev.to/sourcegraph/15-developer-tools-to-make-you-super-productive-2g0a",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Examines fifteen specialized software developer tools, covering shell customization utilities, automated search engines, linting systems, and IDE extensions engineered to maximize coding velocity."
+    },
+    {
+      "title": "dev.to: 19 Valuable GitHub Repositories for Beginner Developers 📚✨",
+      "url": "https://dev.to/madza/19-valuable-github-repositories-for-beginner-developers-3i18",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A collection of nineteen core GitHub repositories offering essential templates, API collections, and documentation guidelines to bootstrap professional developers."
+    },
+    {
+      "title": "dev.to: Top 3 sites for programmers",
+      "url": "https://dev.to/why_and_how/top-3-sites-for-programmers-4bmc",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Examines top interactive websites and platforms for software developers to hone programming logic, learn syntax, and prepare for architectural coding interviews."
+    },
+    {
+      "title": "freecodecamp.org: How to Start Learning to Code – Handbook for Beginners",
+      "url": "https://www.freecodecamp.org/news/learn-coding-for-everyone-handbook",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A foundational software engineering handbook designed to quickly familiarize beginner programmers with the UNIX command line, version control operations (Git), and basic application code structures."
+    },
+    {
+      "title": "freecodecamp.org: What is a Full Stack Developer? 2022 Full Stack Engineer Guide",
+      "url": "https://www.freecodecamp.org/news/what-is-a-full-stack-developer-full-stack-engineer-guide",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A career guide details full-stack software development proficiencies, mapping expectations across modern client frameworks, server endpoints, relational/non-relational databases, and fundamental platform operations."
+    },
+    {
+      "title": "IntelliJ vs. VSCode for Rust Development",
+      "url": "https://users.rust-lang.org/t/anyone-here-go-intellij-vscode/84499",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Comparative review evaluating IntelliJ Rust versus VSCode + rust-analyzer. Analyzes memory footprint, compilation speed feedback loops, macro expansion accuracy, and integrated debugger performance."
+    },
+    {
+      "title": "opensource.com: 16 reasons DDEV will be your new favorite web development environment",
+      "url": "https://opensource.com/article/22/12/ddev",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "This foundational guide details DDEV's architecture and outlines several core operational reasons to adopt it for local developer environments. The resource highlights zero-config SSL, automated multisite networking, and seamless cross-platform orchestration. It acts as a clear migration roadmap from customized Docker Compose layouts to a standardized, team-wide orchestration abstraction layer."
+    },
+    {
+      "title": "trio.dev: Angular vs React: Is Angular Dead?",
+      "url": "https://trio.dev/angular-vs-react",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A comparative study evaluating the architectural paradigms of Angular vs. React. Evaluates runtime performance, state management approaches, scaling potential, and long-term maintenance overhead in large-scale enterprise portals."
+    },
+    {
+      "title": "dev.to: 10 best GitHub repos for developers",
+      "url": "https://dev.to/mariamarsh/10-best-github-repos-for-developers-5gmp",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Highlights ten essential GitHub repositories containing computer science guidelines, system architecture patterns, and algorithmic exercises critical for platform and backend software engineering."
+    },
+    {
+      "title": "dev.to: 5 Books and Courses to Learn Object Oriented Programming in Depth",
+      "url": "https://dev.to/javinpaul/5-books-and-courses-to-learn-object-oriented-programming-in-depth-4kff",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Reviews five industry-standard courses and manuals targeting deep Object-Oriented Programming (OOP) architectures, clean design principles (SOLID), and enterprise domain-driven modeling patterns."
+    },
+    {
+      "title": "dev.to: 7 API Tools for REST Developers and Testers",
+      "url": "https://dev.to/javinpaul/7-api-tools-for-rest-developers-and-testers-n67",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Reviews seven essential REST API validation and design tools, analyzing the runtime capabilities and payload assertion performance of modern desktop clients and command-line instruments."
+    },
+    {
+      "title": "dev.to: A Better Way To Code: Documentation Driven Development",
+      "url": "https://dev.to/playfulprogramming/a-better-way-to-code-documentation-driven-development-1kem",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Introduces Documentation Driven Development (DDD). Explains how specifying schemas, system boundaries, and API interfaces in documentation before coding leads to cleaner microservice separation."
+    },
+    {
+      "title": "dev.to: 🚀10 Trending projects on GitHub for web developers - 3rd December 2021",
+      "url": "https://dev.to/iainfreestone/10-trending-projects-on-github-for-web-developers-3rd-december-2021-12f5",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Weekly technical snapshot capturing ten trending open-source projects on GitHub, focusing on next-generation web platforms, development libraries, and modular application utilities."
+    },
+    {
+      "title": "developers.redhat.com: Red Hat Software Collections 3.8 and Red Hat Developer Toolset 11 now generally available",
+      "url": "https://developers.redhat.com/articles/2021/11/15/red-hat-software-collections-38-and-red-hat-developer-toolset-11-now-generally",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Release summary detailing Red Hat Software Collections 3.8 and Developer Toolset 11. Explains runtime lifecycle considerations, package availability, and GCC version upgrades for building enterprise software on RHEL platforms."
+    },
+    {
+      "title": "freecodecamp.org: Frontend VS Backend – What's the Difference?",
+      "url": "https://www.freecodecamp.org/news/frontend-vs-backend-whats-the-difference",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Core documentation outlining the client-server architecture model. Contrasts browser rendering, DOM manipulation, and static client hosting with server runtime execution, API interfaces, and database persistence layers."
+    },
+    {
+      "title": "infoq.com: Ballerina for Full-Stack Developers: A Guide to Creating Backend APIs",
+      "url": "https://www.infoq.com/articles/ballerina-fullstack-rest-api",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A technical evaluation of Ballerina as an open-source programming language specifically designed for backend microservice integration. Focuses on native support for HTTP/2, gRPC, and JSON data transformations."
+    },
+    {
+      "title": "makeuseof.com: The 5 Best Open-Source Webinar Software",
+      "url": "https://www.makeuseof.com/best-open-source-webinar-software",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Evaluation of five dominant open-source platforms suitable for hosting high-density webinars. Assesses audio/video synchronization qualities, deployment flexibility, and server performance requirements."
+    },
+    {
+      "title": "dzone.com: Software Engineering Best Practices That High-Performing Teams' Follow",
+      "url": "https://dzone.com/articles/software-engineering-best-practices-that-high-perf",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for dzone.com: Software Engineering Best Practices That High-Performing Teams' Follow covering Introduction in Devel Sites (dzone.com)."
+    }
+  ]
+}

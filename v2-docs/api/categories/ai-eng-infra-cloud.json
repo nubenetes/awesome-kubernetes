@@ -1,0 +1,750 @@
+{
+  "okf_version": "0.3",
+  "slug": "ai-eng-infra-cloud",
+  "title": "AI Engineering: Cloud & Kubernetes",
+  "dimension": "AI",
+  "url": "https://nubenetes.com/ai-eng-infra-cloud/",
+  "resource_count": 54,
+  "fresh_2025_2026_count": 54,
+  "top_tags": [
+    "[EMERGING]",
+    "[GPU]",
+    "[LLM]",
+    "[NEOCLOUD]",
+    "[CLOUD-AI]",
+    "[DRP-RESILIENCE]",
+    "[MLOPS]",
+    "[DE FACTO STANDARD]"
+  ],
+  "resources": [
+    {
+      "title": "KAITO (Kubernetes AI Toolchain Operator)",
+      "url": "https://github.com/kaito-project/kaito",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 1037,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "sandbox",
+      "tags": [
+        "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[LLM]",
+        "[MLOPS]"
+      ],
+      "summary": "Curator Insight: CNCF Sandbox operator originally created by Microsoft Azure that automates open-weight LLM/SLM inference and fine-tuning on Kubernetes. Live Grounding: Provisions right-sized GPU nodes automatically via Karpenter, serves models with vLLM using pre-built container images, and serves as the native bridge between Azure AI Foundry model catalogs and self-hosted AKS clusters."
+    },
+    {
+      "title": "AI on EKS (AWS Labs)",
+      "url": "https://github.com/awslabs/ai-on-eks",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 228,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
+        "[DRP-RESILIENCE]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[IAC]",
+        "[LLM]",
+        "[MLOPS]"
+      ],
+      "summary": "Curator Insight: Official AWS Labs infrastructure-as-code blueprints for running high-scale GenAI and ML workloads on Amazon EKS. Live Grounding: Provides production-tested Terraform and Argo CD templates for vLLM, Ray (KubeRay), Kueue, NVIDIA GPU/AWS Trainium/Inferentia scheduling, and hybrid integration with Amazon SageMaker HyperPod and Bedrock."
+    },
+    {
+      "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
+      "url": "https://huggingface.co/blog/moe-expert-streaming",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Streaming Mixture-of-Experts weights from SSD using a preallocated LRU slot pool in Hugging Face Transformers to run a 180B-parameter model on 32GB unified memory."
+    },
+    {
+      "title": "AI training and KV Cache inference on GKE with Managed Lustre",
+      "url": "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Kubernetes AI infrastructure deep dive on eliminating GPU/TPU I/O stalls using Google Cloud Managed Lustre CSI for burst checkpointing and shared KV-cache offloading."
+    },
+    {
+      "title": "Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky? — Latent Space",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[LLM]"
+      ],
+      "summary": "Technical analysis of Amazon Ergo-1.0 (1.1T/55B active MoE, 1M context), Hugging Face MXFP4/MXFP8 checkpoints, vLLM/SGLang recipes, and Bedrock Trainium3 inference."
+    },
+    {
+      "title": "Building the Open Intelligence Layer: Quarterly Progress Across PyTorch Foundation Projects",
+      "url": "https://pytorch.org/blog/building-the-open-intelligence-layer-quarterly-progress-across-pytorch-foundation-projects",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[LLM]"
+      ],
+      "summary": "Q3 2026 engineering report detailing major runtime, serving, and checkpoint-loading upgrades across PyTorch 2.15, vLLM, Ray, Safetensors, Helion, and DeepSpeed."
+    },
+    {
+      "title": "Co-Designing Sparse Attention for Efficient Long-Context Inference",
+      "url": "https://developer.nvidia.com/blog/co-designing-sparse-attention-for-efficient-long-context-inference",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Hardware-software co-design guide optimizing sparse attention indexers, Top-k selection, and block-level core attention kernels on NVIDIA GPUs for 100k+ token agentic workloads."
+    },
+    {
+      "title": "Configure, Certify, and Operate Kubernetes GPU Clusters with NVIDIA DSX OS",
+      "url": "https://developer.nvidia.com/blog/configure-certify-and-operate-kubernetes-gpu-clusters-with-nvidia-dsx-os",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Outlines the open-source NVIDIA DSX OS closed-loop GPU cluster lifecycle combining AICR for version-locked configuration, NVCRE for workload certification, and NVSentinel for fault remediation."
+    },
+    {
+      "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
+      "url": "https://openai.com/index/control-room",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Architectural deep dive into OpenAI's out-of-band, fail-closed control plane that tracks distributed research inference workloads and halts unsafe or misaligned jobs within 35 seconds."
+    },
+    {
+      "title": "Cut self-hosted LLM cost and latency with the distributed KV caching agent skill",
+      "url": "https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[LLM]"
+      ],
+      "summary": "Eliminate redundant LLM prefill compute across GPU fleets using distributed KV caching on Amazon ElastiCache over EFA RDMA and an automated coding-agent skill."
+    },
+    {
+      "title": "Docker GenAI and LLM Guides",
+      "url": "https://www.docker.com/solutions/docker-for-ai",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[LLM]"
+      ],
+      "summary": "Official Docker patterns for containerizing LLM stacks, local Model Runner workflows, and Compose agent templates."
+    },
+    {
+      "title": "First-Ever Measured Vera Rubin NVL72 Silicon Performance Stats",
+      "url": "https://wf.coreweave.com/blog/nvidia-vera-rubin-nvl72-on-coreweave-10x-more-tokens-per-megawatt-than-blackwell",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Live silicon benchmarks showing NVIDIA Vera Rubin NVL72 delivering 10x tokens-per-second per megawatt over GB200 NVL72 on DeepSeek R1."
+    },
+    {
+      "title": "Five Ways NVIDIA Co-Design Maximizes the Value of Every Byte in the AI Factory",
+      "url": "https://developer.nvidia.com/blog/five-ways-nvidia-co-design-maximizes-the-value-of-every-byte-in-the-ai-factory",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Breaks down five hardware-software co-design strategies—NVFP4, Wide-EP, NVIDIA Dynamo, Vera CPU memory, and CMX storage—to eliminate wasted HBM and KV-cache recomputation in AI factories."
+    },
+    {
+      "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+      "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[LLM]"
+      ],
+      "summary": "Methodical inference optimization playbook pushing Inkling 2 Mini to ~190 tok/s on a single 96 GB RTX PRO 6000 using bracketed controls, vLLM DSpark speculation, and strict acceptance gates."
+    },
+    {
+      "title": "Hosting an open-source LLM: how to choose the right option",
+      "url": "https://blog.ovhcloud.com/en/posts/open-source-llm-hosting-options",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[LLM]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Architectural decision guide comparing on-demand inference APIs, serverless GPU containers, and managed Kubernetes for open-weight LLM workloads."
+    },
+    {
+      "title": "How Google Cloud Uses AI to Diagnose and Repair Hardware Faster",
+      "url": "https://cloud.google.com/blog/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[LLM]"
+      ],
+      "summary": "Architectural deep dive into HardwareDx, Google's NeurIPS 2026 GNN and LLM diagnostic system for isolating faults across TPU and NVIDIA GPU fleets."
+    },
+    {
+      "title": "How iFood Scales Coding Agents Across 15,000 Repositories",
+      "url": "https://openai.com/business/customer-stories/ifood",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Production architecture for iFood's Remote Agents Platform executing isolated GPT-5.6 Luna coding tasks via REST API across 15,000+ repositories at $0.04 average inference cost."
+    },
+    {
+      "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+      "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Deep-dive into NVIDIA's automated Nsight-guided agentic tuning loop for NIM serving profiles across Hopper and Blackwell GPUs, delivering up to 2x output-token throughput."
+    },
+    {
+      "title": "How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling",
+      "url": "https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Low-level SM120 kernel optimization splitting SageAttention3 score tiles to overlap QK and PV work via register recycling, upstreamed to FlashInfer."
+    },
+    {
+      "title": "How to Run NVIDIA Cosmos 3 on Local AI Devices Using Hugging Face Diffusers",
+      "url": "https://developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Guide to running the 16B NVIDIA Cosmos 3 Nano world model on 12 GB VRAM GPUs using FP8 checkpoints and Hugging Face Diffusers CPU group offloading."
+    },
+    {
+      "title": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
+      "url": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Walkthrough of using open-source NVIDIA Mokka on CPU Kubernetes clusters and NVIDIA DSX Air to validate GPU Operator, DRA drivers, NVLink topology, and Xid fault handling before hardware arrives."
+    },
+    {
+      "title": "How We Built TLX: A Hardware-Native GPU Compiler for Production ML at Scale",
+      "url": "https://engineering.fb.com/2026/11/10/open-source/tlx-a-hardware-native-gpu-compiler-for-production-ml",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[LLM]"
+      ],
+      "summary": "Meta's open-source Triton Low-Level Extensions (TLX) add explicit warp-group orchestration, TMA/TMEM access, and cluster control to Triton for NVIDIA Hopper/Blackwell and AMD GPUs."
+    },
+    {
+      "title": "Introducing Amazon SageMaker HyperPod Global Inference Gateway: One endpoint across Regions and clusters",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-sagemaker-hyperpod-global-inference-gateway-one-endpoint-across-regions-and-clusters",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CLOUD-AI]",
+        "[DRP-RESILIENCE]",
+        "[EMERGING]",
+        "[LLM]"
+      ],
+      "summary": "Route LLM inference traffic across multiple HyperPod clusters and AWS Regions via a single managed endpoint with automatic failover, SigV4 auth, and PrivateLink."
+    },
+    {
+      "title": "Introducing CoreWeave Physical AI Launchables: Run Workloads With One Command",
+      "url": "https://wf.coreweave.com/blog/introducing-coreweave-physical-ai-launchables-run-workloads-with-one-command",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Catalog of pre-tested, single-command workload Templates for robotics and autonomous vehicle simulation, synthetic data, and closed-loop evaluation."
+    },
+    {
+      "title": "Introducing NVIDIA HGX B300 on the Essential Cloud for AI",
+      "url": "https://wf.coreweave.com/blog/engineered-for-agentic-ai-nvidia-hgx-b300-on-coreweave-cloud",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "General availability and inference benchmarks of NVIDIA HGX B300 clusters engineered for long-context agentic AI workloads."
+    },
+    {
+      "title": "Introducing Together Storage Accelerator: fast, free data caching for your GPU cluster",
+      "url": "https://www.together.ai/blog/introducing-together-storage-accelerator",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Distributed NVMe peer-mesh caching layer (ASTRA) for S3 and Hugging Face Hub objects on Together GPU Clusters delivering up to 20x faster warm reads."
+    },
+    {
+      "title": "Kubernetes Gateway API Inference Extension",
+      "url": "https://gateway-api-inference-extension.sigs.k8s.io",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[LLM]"
+      ],
+      "summary": "Official Kubernetes SIGs standard for LLM-aware routing, LoRA adapter selection, and KV-cache load balancing."
+    },
+    {
+      "title": "Last year we built megakernels. This year we deleted them: The road to Together Compiler",
+      "url": "https://www.together.ai/blog/road-to-together-compiler",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Systems engineering retrospective explaining why hand-written GPU megakernels were replaced by CUDA Graphs, PDL, and agent-driven continual compilation (TKCC)."
+    },
+    {
+      "title": "LiteLLM Proxy Documentation",
+      "url": "https://docs.litellm.ai",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[LLM]"
+      ],
+      "summary": "Unified OpenAI-compatible AI gateway supporting 100+ providers, budget limits, and fallbacks."
+    },
+    {
+      "title": "LiteLLM v1.108.26 (LTS)",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.108.26",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[LLM]"
+      ],
+      "summary": "Cosign-signed Long-Term Support (LTS) patch release of the LiteLLM AI Gateway fixing AWS Bedrock service tier billing, case-insensitive Bearer auth, and Vertex function-call streaming."
+    },
+    {
+      "title": "Manage Liquid-Cooled AI Factories with NVIDIA Mission Control",
+      "url": "https://developer.nvidia.com/blog/manage-liquid-cooled-ai-factories-with-nvidia-mission-control",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Architectural guide to unifying IT cluster management and OT building management systems with NVIDIA Mission Control for liquid-cooled rack-scale AI infrastructure."
+    },
+    {
+      "title": "Matt Garman: AWS desplegará dos millones de GPU NVIDIA y acelera la inferencia con Trainium3SR",
+      "url": "https://www.datacentermarket.es/inteligencia-artificial/matt-garman-aws-desplegara-dos-millones-de-gpu-nvidia-y-acelera-la-inferencia-con-trainium3sr",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Resumen de la keynote de Matt Garman en AWS re:Invent 2026 centrada en la infraestructura de silicio para IA agéntica: despliegue de dos millones de GPUs NVIDIA, arquitectura híbrida Trainium3SR con chip SRAM para decodificación rápida, hoja de ruta de Trainium4, Graviton5 y Nitro v7."
+    },
+    {
+      "title": "NVIDIA CUDA 13.5 Brings NVIDIA Vera Rubin GA Support",
+      "url": "https://developer.nvidia.com/blog/nvidia-cuda-13-5-brings-nvidia-vera-rubin-ga-support",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Release overview of CUDA Toolkit 13.5 introducing general availability support for NVIDIA Vera Rubin GPUs, granular SM locality partitioning, MPS v3 weighted timeslicing, and CUDA Tile NVLink multicast."
+    },
+    {
+      "title": "NVIDIA Vera Rubin NVL72 Achieves up to 2x Blackwell Ultra Performance in MLPerf Training v6.1",
+      "url": "https://developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-achieves-up-to-2x-blackwell-ultra-performance-in-mlperf-training-v6-1",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[LLM]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Benchmark analysis of the rack-scale NVIDIA Vera Rubin NVL72 platform debuting in MLPerf Training v6.1 across large-scale LLM pre-training, post-training, and recommender workloads."
+    },
+    {
+      "title": "NVIDIA Vera Rubin NVL72 Leads Agentic Inference Performance on MLPerf Endpoints v1.0",
+      "url": "https://developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-leads-agentic-inference-performance-on-mlperf-endpoints-v1-0",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Architectural and performance breakdown of multi-turn agentic AI serving on Vera Rubin NVL72 under MLPerf Endpoints v1.0 using prefix caching, state reuse, and NVIDIA Dynamo routing."
+    },
+    {
+      "title": "Polymorphic Inference: self-tuning inference for open models",
+      "url": "https://www.together.ai/blog/polymorphic-inference",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Architectural blueprint for adaptive AI serving infrastructure that continuously retunes kernels, routing, and speculative decoding as model architectures and agentic traffic shift."
+    },
+    {
+      "title": "PyTorch Foundation Projects Featured in the Cloud Native AI Stack at KubeCon + CloudNativeCon North America 2026",
+      "url": "https://pytorch.org/blog/pytorch-foundation-projects-featured-in-the-cloud-native-ai-stack-at-kubecon-cloudnativecon-north-america-2026",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[LLM]",
+        "[MLOPS]"
+      ],
+      "summary": "Architectural recap of how PyTorch, DeepSpeed, KubeRay, vLLM, and llm-d integrate with CNCF projects like graduated Kubeflow to power production Kubernetes AI training and agentic inference."
+    },
+    {
+      "title": "Redact secrets from LLM prompts: inside Pookie's design",
+      "url": "https://blog.ovhcloud.com/en/posts/redact-secrets-llm-proxy-design",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[LLM]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Deep architectural dive into OVHcloud's Pookie LLM redaction proxy covering keyed HMAC placeholders, key splitting, AEAD-bound Redis caching, and streaming re-hydration."
+    },
+    {
+      "title": "Reducing Rollout Bottlenecks in Reinforcement Learning with NVIDIA Dynamo",
+      "url": "https://developer.nvidia.com/blog/reducing-rollout-bottlenecks-in-reinforcement-learning-with-nvidia-dynamo",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Deep dive into using NVIDIA Dynamo's KV-aware routing, ModelExpress delta weight transfers, and fault recovery to accelerate RL post-training rollouts."
+    },
+    {
+      "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
+      "url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Benchmarking deterministic microsecond quantum error correction decoding on 256-LPU NVIDIA Groq 3 LPX racks using TCBP+UF and Correlated X+Z Relay-BP decoders."
+    },
+    {
+      "title": "Sandboxes, secure inference, and keeping agents from going rogue",
+      "url": "https://stackoverflow.blog/2026/11/27/sandboxes-secure-inference-and-rogue-agents",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[LLM]"
+      ],
+      "summary": "Two-part technical podcast with Daytona and Blackbox AI covering sub-second multi-OS agent sandboxes, massive RL post-training concurrency, and end-to-end encrypted LLM inference."
+    },
+    {
+      "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+      "url": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Reference architecture unifying compute and shared storage traffic onto high-speed scale-out networks to eliminate GPU I/O starvation in enterprise agentic workloads."
+    },
+    {
+      "title": "Serve open models in production with Foundry Managed Compute",
+      "url": "https://devblogs.microsoft.com/foundry/managed-compute-ga",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CLOUD-AI]",
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "General availability announcement and deployment walkthrough for serving 150+ open-weight Hugging Face models and custom LoRA weights on dedicated NVIDIA and AMD GPUs in Microsoft Foundry."
+    },
+    {
+      "title": "SGLang v1.0.0",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[LLM]"
+      ],
+      "summary": "Landmark 1.0 production release of the high-performance LLM and multimodal inference framework featuring strict config validation, sgl-router integration, and an experimental Rust server."
+    },
+    {
+      "title": "SkyPilot v1.0.0.dev20261124",
+      "url": "https://github.com/skypilot-org/skypilot/releases/tag/v1.0.0.dev20261124",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DRP-RESILIENCE]",
+        "[EMERGING]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Development iteration incorporating cloud credential validator enhancements and distributed logging cleanups."
+    },
+    {
+      "title": "Start and Restore GPU Workloads in Seconds with NVIDIA Snapshot",
+      "url": "https://developer.nvidia.com/blog/start-and-restore-gpu-workloads-in-seconds-with-nvidia-snapshot",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[LLM]"
+      ],
+      "summary": "Introduces NVIDIA Snapshot, an open-source DSX AI Factory component using CRIU and CUDA checkpointing to restore initialized LLM inference engines in seconds."
+    },
+    {
+      "title": "StepFun Step 5 API on Together AI: Pricing, Context Window & Code",
+      "url": "https://www.together.ai/blog/step-5-api",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Serverless API guide and empirical caching/cost benchmark for StepFun Step 5 (`stepfun-ai/Step-5`, 1M context window) on Together AI."
+    },
+    {
+      "title": "Tensormesh Platform Achieves Red Hat OpenShift Certification for Distributed KV-Cache Reuse",
+      "url": "https://www.redhat.com/en/blog/optimizing-enterprise-ai-inference-tensormesh-platform-achieves-red-hat-openshift-certification",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[LLM]"
+      ],
+      "summary": "Red Hat OpenShift certification for Tensormesh Platform, a Kubernetes-native distributed KV-cache reuse layer (built on LMCache) for LLM inference optimization."
+    },
+    {
+      "title": "Together Compiler: Continual Compilation for AI inference",
+      "url": "https://www.together.ai/blog/together-compiler-continual-compilation-for-ai-inference",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[LLM]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Architecture of Together Compiler (TKCC), a continual agentic optimization loop with a Tiered Persistent Engine that hot-reloads LLM forward passes in production."
+    },
+    {
+      "title": "vLLM Official Documentation",
+      "url": "https://docs.vllm.ai",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[LLM]"
+      ],
+      "summary": "High-throughput, memory-efficient LLM inference and serving engine for Kubernetes and GPU clusters."
+    }
+  ]
+}

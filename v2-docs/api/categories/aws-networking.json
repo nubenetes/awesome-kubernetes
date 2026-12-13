@@ -1,0 +1,711 @@
+{
+  "okf_version": "0.3",
+  "slug": "aws-networking",
+  "title": "AWS Networking",
+  "dimension": "Cloud Providers (Hyperscalers)",
+  "url": "https://nubenetes.com/aws-networking/",
+  "resource_count": 59,
+  "fresh_2025_2026_count": 17,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[EMERGING]",
+    "[ENTERPRISE-STABLE]",
+    "[NETWORKING]",
+    "[GPU]",
+    "[LEGACY]",
+    "[AI-INFRASTRUCTURE]",
+    "[DATA-CENTER]"
+  ],
+  "resources": [
+    {
+      "title": "Beyond the patch: Protecting your NetScaler gateway against future vulnerabilities",
+      "url": "https://blog.cloudflare.com/protect-your-netscaler-gateway",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]",
+        "[NETSCALER]",
+        "[NETWORKING]",
+        "[SECURITY]",
+        "[ZERO-TRUST]"
+      ],
+      "summary": "In response to severe vulnerabilities in Citrix NetScaler, Cloudflare advocates for a defense-in-depth strategy that places single sign-on and Zero Trust access policies ahead of any public-facing authentication surface. While emergency patches and WAF rules provide immediate relief, exposing administrative consoles and remote desktop gateways directly to the internet remains inherently risky. By enforcing an independent access boundary before a request ever reaches the origin server, organizations can effectively neutralize unauthenticated command execution exploits. This architectural pattern represents a fundamental shift from perimeter-based security to identity-driven access control for internal applications."
+    },
+    {
+      "title": "Giga-Scale AI and the Ethernet Evolution: How Spectrum-X Ethernet Rewrites the Rules",
+      "url": "https://developer.nvidia.com/blog/giga-scale-ai-ethernet-evolution-spectrum-x-ethernet-rewrites-rules",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI-FACTORY]",
+        "[DATA-CENTER]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[ETHERNET]",
+        "[GPU]",
+        "[NEOCLOUD]",
+        "[NETWORKING]"
+      ],
+      "summary": "The shift towards massive-scale distributed AI training has exposed the structural limitations of traditional Ethernet, specifically concerning hash collisions and slow congestion control under synchronized workloads. NVIDIA Spectrum-X Ethernet solves this by co-designing high-performance switches and SuperNICs to ensure microsecond-scale congestion response and predictable low latency. Its Multiplane technology guarantees near-ideal fabric utilization and robust fault tolerance, maintaining critical performance even during link failures."
+    },
+    {
+      "title": "How DOCA GPUNetIO Unifies GPU-Initiated Networking Across the NVIDIA Software Stack",
+      "url": "https://developer.nvidia.com/blog/doca-gpunetio-gda-ki-unified-gpu-networking",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CUDA]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[NETWORKING]",
+        "[RDMA]"
+      ],
+      "summary": "DOCA GPUNetIO provides a unified GDA-KI foundation that enables CUDA kernels to directly drive Ethernet, RDMA, Verbs, and DMA operations while keeping the CPU out of the critical path. By converging technologies like GPUDirect RDMA and GDRCopy into a GPU-centric networking SDK, it substantially reduces implementation complexity for communication libraries such as NVSHMEM and NCCL. This approach minimizes duplicated code and fragmentation, establishing a robust architecture for real-time packet processing and GPU-controlled data movement."
+    },
+    {
+      "title": "How NVIDIA NVLink 6 Delivers Multi-Layer Resiliency for AI Factories",
+      "url": "https://developer.nvidia.com/blog/how-nvidia-nvlink-6-delivers-multi-layer-resiliency-for-ai-factories",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI-INFRASTRUCTURE]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[NEOCLOUD]",
+        "[NETWORKING]",
+        "[NVLINK]"
+      ],
+      "summary": "This architectural review details the multi-layer resiliency mechanisms engineered into NVIDIA NVLink 6, designed to support the 72-GPU Vera Rubin NVL72 scale-up domain. The fabric eliminates single points of failure through hardware-level Physical Layer Retries (PLR), Forward Error Correction (FEC), and Credit-Based Flow Control (CBFC) for proactive congestion management. By ensuring a natively lossless network environment without the head-of-line blocking seen in traditional reactive protocols, NVLink 6 maintains continuous operational output. This robust design is crucial for sustaining exascale AI training and latency-sensitive inference across massive deployment clusters."
+    },
+    {
+      "title": "Meta Networking at the 2026 OCP Global Summit: Open Innovation for Scale-Up, Scale-Out, and Scale-Across AI Networks",
+      "url": "https://engineering.fb.com/2026/10/26/open-source/ocp-summit-2026-meta-networking-talks",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI-INFRASTRUCTURE]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[NETWORKING]",
+        "[OCP]"
+      ],
+      "summary": "Meta details its latest networking innovations presented at the 2026 OCP Global Summit, focusing on architectures designed for scale-up, scale-out, and scale-across AI workloads. The discussions cover the necessity of open standards to support the massive bandwidth and low-latency requirements of distributed AI training clusters. These advancements showcase the critical evolution of data center networking hardware to keep pace with next-generation machine learning demands."
+    },
+    {
+      "title": "NVIDIA BlueField-4 Powers New Scale in Network Infrastructure for Agentic AI Factories",
+      "url": "https://developer.nvidia.com/blog/nvidia-bluefield-4-powers-new-scale-in-network-infrastructure-for-agentic-ai-factories",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI-FACTORIES]",
+        "[DPU]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[HARDWARE-ACCELERATION]",
+        "[NETWORKING]"
+      ],
+      "summary": "NVIDIA BlueField-4 DPUs introduce a generational leap in network infrastructure, explicitly designed to support the immense throughput required by agentic AI factories. By offloading complex routing, security, and storage tasks from host CPUs, this architecture minimizes latency and maximizes GPU utilization. It acts as a critical enabler for distributed AI workloads, ensuring deterministic performance across massive multi-node clusters."
+    },
+    {
+      "title": "NVIDIA NVLink Fusion Brings NVHBM to Next-Generation AI Infrastructure",
+      "url": "https://developer.nvidia.com/blog/nvidia-nvlink-fusion-brings-nvhbm-to-next-generation-ai-infrastructure",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DATA-CENTER]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[HARDWARE]",
+        "[NETWORKING]",
+        "[NVLINK]"
+      ],
+      "summary": "NVIDIA NVLink Fusion introduces NVHBM capabilities to overcome the memory bandwidth bottleneck in next-generation AI accelerators. By co-designing the network fabric and memory access, it enables hyperscalers and custom ASIC designers to leverage the proven NVIDIA MGX rack architecture for massive-scale agentic AI training. This architecture maximizes package area efficiency and delivers substantial power savings for scalable heterogeneous silicon deployments."
+    },
+    {
+      "title": "Built for enterprise reliability: Inside Google's self-healing global network for the AI era",
+      "url": "https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Engineering overview of Google Cloud's self-healing global backbone featuring three-tier plane isolation, host-level Protective ReRoute, BwE, and multi-shard WANs."
+    },
+    {
+      "title": "Probing DNS at Cloudflare",
+      "url": "https://blog.cloudflare.com/probing-dns-at-cloudflare",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "How Cloudflare extended its Flamingo end-to-end testing framework with global DNS propagation probes tied to SLO burn-rate deployment gates."
+    },
+    {
+      "title": "github.com/seligman/aws-ip-ranges: AWS's ip-ranges.json",
+      "url": "https://github.com/seligman/aws-ip-ranges",
+      "year": "2018",
+      "stars": 3,
+      "gh_stars": 285,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "A vital open-source parser designed to track dynamic AWS IP range changes from ip-ranges.json. Essential for configuring robust hybrid on-premises firewalls and programmatic security rules. Modern setups frequently replace manual parsing with AWS Managed Prefix Lists, rendering manual scripts legacy but historically significant."
+    },
+    {
+      "title": "Adopting AV1 for Real-Time Communication (RTC) at Scale",
+      "url": "https://engineering.fb.com/2026/06/22/video-engineering/adopting-av1-for-real-time-communication-rtc-meta",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Adopting AV1 for Real-Time Communication (RTC) at Scale covering BGP in AWS Networking (engineering.fb.com)."
+    },
+    {
+      "title": "BGP Role model: tracking the adoption of RFC 9234",
+      "url": "https://blog.cloudflare.com/rfc9234-bgp-role-model",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for BGP Role model: tracking the adoption of RFC 9234 covering BGP in AWS Networking (blog.cloudflare.com)."
+    },
+    {
+      "title": "Cloudflare DDoS Threat Report H1 2026: 1 Tbps attacks soar as DNS floods and geopolitical tensions drive a new wave",
+      "url": "https://blog.cloudflare.com/ddos-threat-report-2026-h1",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Cloudflare DDoS Threat Report H1 2026: 1 Tbps attacks soar as DNS floods and geopolitical tensions drive a new wave covering DDoS in AWS Networking (blog.cloudflare.com)."
+    },
+    {
+      "title": "Enforcing the First AS in BGP AS_PATHs - The Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/enforce-first-as-bgp",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Enforcing the First AS in BGP AS_PATHs - The Cloudflare Blog covering BGP in AWS Networking (blog.cloudflare.com)."
+    },
+    {
+      "title": "Inside Petal: Building the World’s First Petabit-Class Transoceanic Subsea Cable",
+      "url": "https://engineering.fb.com/2026/09/21/connectivity/petal-petabit-transoceanic-subsea-cable",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Inside Petal: Building the World’s First Petabit-Class Transoceanic Subsea Cable covering Subsea Cables in AWS Networking (engineering.fb.com)."
+    },
+    {
+      "title": "MetaRoCE: A New RDMA Transport Built for AI-Scale Ethernet",
+      "url": "https://engineering.fb.com/2026/08/24/networking-traffic/metaroce-rdma-transport-ai-ethernet",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for MetaRoCE: A New RDMA Transport Built for AI-Scale Ethernet covering RDMA in AWS Networking (engineering.fb.com)."
+    },
+    {
+      "title": "awstip.com: Setting Up AWS VPC Endpoint Connection",
+      "url": "https://awstip.com/setting-up-aws-vpc-endpoint-connection-d4294d0c2204?gi=aa56490b10f3",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for awstip.com: Setting Up AWS VPC Endpoint Connection covering AWS VPC in AWS Networking (awstip.com)."
+    },
+    {
+      "title": "Configuring Route 53 for cost protection from NXDOMAIN attacks",
+      "url": "https://docs.aws.amazon.com/whitepapers/latest/aws-best-practices-ddos-resiliency",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Configuring Route 53 for cost protection from NXDOMAIN attacks covering AWS Route 53 in AWS Networking (docs.aws.amazon.com)."
+    },
+    {
+      "title": "ealtili.medium.com: Deepdive to VPCs and Connections to VPC",
+      "url": "https://medium.datadriveninvestor.com/deepdive-to-vpcs-and-connections-to-vpc-2de3fb164d7c?gi=f93508c7dad1",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for ealtili.medium.com: Deepdive to VPCs and Connections to VPC covering AWS VPC in AWS Networking (medium.datadriveninvestor.com)."
+    },
+    {
+      "title": "faun.pub: End To End SSL Encryption With AWS Application Load Balancer",
+      "url": "https://faun.pub/end-to-end-ssl-encryption-with-aws-application-load-balancer-b43db918bd9e?gi=4678fd812e2e",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for faun.pub: End To End SSL Encryption With AWS Application Load Balancer covering AWS Application Load Balancer ALB in AWS Networking (faun.pub)."
+    },
+    {
+      "title": "faun.pub: Using AWS API Gateway As Proxy To Our Internal Application",
+      "url": "https://faun.pub/using-aws-api-gateway-as-proxy-to-our-internal-application-369eb115db70?gi=400bb82b0fc8",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for faun.pub: Using AWS API Gateway As Proxy To Our Internal Application covering AWS API Gateway in AWS Networking (faun.pub)."
+    },
+    {
+      "title": "Find the fastest region from your location",
+      "url": "https://latencycheck.altaircp.com",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Find the fastest region from your location covering AWS Latency in AWS Networking (latencycheck.altaircp.com)."
+    },
+    {
+      "title": "towardsaws.com: Accessing a Private REST API from another Private REST API in AWS API Gateway",
+      "url": "https://towardsaws.com/accessing-a-private-rest-api-from-another-private-rest-api-in-aws-api-gateway-5112b835c0d4?gi=0fdc8166675c",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for towardsaws.com: Accessing a Private REST API from another Private REST API in AWS API Gateway covering AWS API Gateway in AWS Networking (towardsaws.com)."
+    },
+    {
+      "title": "towardsaws.com: How to centralize VPC endpoints in AWS",
+      "url": "https://towardsaws.com/how-to-centralize-vpc-endpoints-in-aws-64c68b5b9d50?gi=fa33988c8ac2",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for towardsaws.com: How to centralize VPC endpoints in AWS covering AWS VPC in AWS Networking (towardsaws.com)."
+    },
+    {
+      "title": "towardsaws.com: Networking Basics in AWS",
+      "url": "https://towardsaws.com/networking-basics-in-aws-ab72882855c4?gi=a3ab3b3d2580",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for towardsaws.com: Networking Basics in AWS covering Introduction in AWS Networking (towardsaws.com)."
+    },
+    {
+      "title": "Azure ExpressRoute Resiliency: Best Practices for Production-Critical Workloads",
+      "url": "https://techcommunity.microsoft.com/blog/AzureInfrastructureBlog/azure-expressroute-resiliency-best-practices-for-production-critical-workloads/4394842",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Examines best practices for designing resilient Azure ExpressRoute topologies to safeguard production-critical hybrid cloud environments. Architects are guided through configuring dual-homing, active-active paths, BFD (Bidirectional Forwarding Detection), and automated failover strategies to prevent network isolation."
+    },
+    {
+      "title": "AWS WAF enhances rate-based rules to support lower rate limits",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2024/08/aws-waf-rate-based-rules-lower-rate-limits",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Highlights the critical update reducing AWS WAF rate-based rule limits to protect low-traffic APIs and login endpoints from brute-force attacks. Provides developers with more granular rate-limiting controls to prevent application abuse at the edge."
+    },
+    {
+      "title": "aws.amazon.com/about-aws: Application Load Balancer enables configuring HTTP client keepalive duration",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2024/03/application-load-balancer-http-keepalive-duration",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Details the 2024 update enabling custom HTTP keep-alive duration configurations on ALB. Architects use this feature to align load balancer timeouts with backend server timeouts, effectively eliminating random 502 Bad Gateway errors in microservices."
+    },
+    {
+      "title": "Secure Connectivity from Public to Private: Introducing EC2 Instance Connect Endpoint",
+      "url": "https://aws.amazon.com/blogs/compute/secure-connectivity-from-public-to-private-introducing-ec2-instance-connect-endpoint-june-13-2023",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Introduces the EC2 Instance Connect Endpoint (EICE), a major evolutionary step in secure bastion-free SSH/RDP connectivity. Unlike traditional setups requiring public IPs or VPNs, EICE tunnels secure administrative connections directly through private subnets without exposed bastions."
+    },
+    {
+      "title": "tailscale.com: Connect to an AWS VPC using subnet routes",
+      "url": "https://tailscale.com/docs/install/cloud/aws",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Details the installation of Tailscale inside an AWS VPC to build low-overhead overlay networks using subnet routing. Real-world engineering proves that Tailscale's WireGuard-based routing simplifies cross-cloud access without the complexity of traditional IPsec VPNs."
+    },
+    {
+      "title": "ably.com: Balancing act: the current limits of AWS network load balancers",
+      "url": "https://ably.com/blog/limits-aws-network-load-balancers",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A highly critical real-world analysis detailing the edge-case limitations of AWS Network Load Balancers under extreme load. Outlines connection resets, silent drops, and target group scaling constraints. Live systems use this data to plan high-throughput gRPC and WebSocket infrastructure."
+    },
+    {
+      "title": "aws.amazon.com: Architecture patterns for consuming private APIs cross-account",
+      "url": "https://aws.amazon.com/blogs/compute/architecture-patterns-for-consuming-private-apis-cross-account",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Examines security and network topology blueprints for consuming private APIs across different AWS accounts. Highlights the interaction of VPC endpoints, API Gateway resource policies, and Route 53 resolver rules to secure enterprise SaaS products."
+    },
+    {
+      "title": "aws.amazon.com: Authorization@Edge using cookies: Protect your Amazon CloudFront content from being downloaded by unauthenticated users",
+      "url": "https://aws.amazon.com/de/blogs/networking-and-content-delivery/authorizationedge-using-cookies-protect-your-amazon-cloudfront-content-from-being-downloaded-by-unauthenticated-users",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Presents edge security patterns leveraging Lambda@Edge or CloudFront Functions to validate cookies and JWTs. This approach prevents unauthorized downloads of static content directly at the CDN tier, dramatically reducing backend origin load."
+    },
+    {
+      "title": "Centralize access using VPC interface endpoints to access AWS services across multiple VPCs",
+      "url": "https://aws.amazon.com/blogs/networking-and-content-delivery/centralize-access-using-vpc-interface-endpoints",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An advanced networking pattern describing how to route traffic through centralized VPC endpoints across complex multi-VPC configurations. Live architectures utilize Route 53 Private Hosted Zones and Transit Gateway routing to avoid redundant endpoint charges."
+    },
+    {
+      "title": "Centralized Traffic Inspection with Gateway Load Balancer on AWS",
+      "url": "https://aws.amazon.com/blogs/apn/centralized-traffic-inspection-with-gateway-load-balancer-on-aws",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Provides reference architectures for Gateway Load Balancer (GWLB), routing ingress traffic through third-party virtual security appliances (firewalls, IDS/IPS). Employs GENEVE encapsulation to maintain transparent client source IPs across the inspection cluster."
+    },
+    {
+      "title": "Fine-tuning blue/green deployments on application load balancer",
+      "url": "https://aws.amazon.com/blogs/devops/blue-green-deployments-with-application-load-balancer",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Focuses on ALB's advanced routing capabilities to orchestrate safe blue/green deployments by shifting traffic percentages between target groups. A crucial operational pattern for continuous delivery pipelines, minimizing deployment blast radius."
+    },
+    {
+      "title": "How do I transfer a domain to AWS from another registrar?",
+      "url": "https://repost.aws/knowledge-center",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A granular tutorial on migrating DNS management to Amazon Route 53 from external registrars. While straightforward, real-world deployment requires careful TTL planning and nameserver transition strategies to prevent query dropouts and route interruptions during migration."
+    },
+    {
+      "title": "alexdebrie.com: A Detailed Overview of AWS API Gateway",
+      "url": "https://www.alexdebrie.com/posts/api-gateway-elements",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An extensive architectural analysis of AWS API Gateway, deconstructing HTTP APIs, REST APIs, and WebSockets. Provides deep insights into routing, request validation, and authorization strategies that underpin serverless microservices architectures."
+    },
+    {
+      "title": "Application Load Balancer",
+      "url": "https://aws.amazon.com/elasticloadbalancing/application-load-balancer",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The authoritative landing page for AWS ALB, highlighting its Layer 7 request routing capabilities, HTTP/2 support, and WAF integrations. Modern microservices rely on ALB's path-based and host-based routing to expose APIs dynamically."
+    },
+    {
+      "title": "AWS Cloud Networking – Zero to Hero",
+      "url": "https://www.netdesignarena.com/index.php/2020/04/15/new-blog-series-aws-cloud-networking-zero-to-hero",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "Provides a step-by-step pathway from basic networking to comprehensive AWS network design. Contrasts entry-level topologies with complex multi-region enterprise structures. Essential reading for operations personnel migrating legacy on-prem networks to standard AWS subnets and VPC peers."
+    },
+    {
+      "title": "AWS Networking for Developers",
+      "url": "https://aws.amazon.com/es/blogs/apn/aws-networking-for-developers",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Synthesizes AWS's core networking constructs for software engineers. While early guides treat VPC and subnetting as peripheral, modern development architectures position these as foundational security boundaries. The guide details CIDR blocks, VPC structure, and security groups."
+    },
+    {
+      "title": "dashbird.io: AWS Elastic Load Balancing from a Serverless perspective",
+      "url": "https://dashbird.io/blog/aws-application-load-balancer",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Analyzes Application Load Balancer configurations when integrated with serverless backends like AWS Lambda. Details pricing, cold-starts, and architectural trade-offs compared to API Gateway. Live systems often choose ALB for cost-effective, high-volume HTTP routing."
+    },
+    {
+      "title": "docs.aws.amazon.com: What Is Elastic Load Balancing?",
+      "url": "https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/what-is-load-balancing.html",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The official guide detailing the operational mechanics of Application, Network, Gateway, and Classic load balancers. Details targets, health checks, and cross-zone routing configurations. This represents the primary blueprint for modern ingress systems."
+    },
+    {
+      "title": "Introducing the AWS Load Balancer Controller",
+      "url": "https://aws.amazon.com/blogs/containers/introducing-aws-load-balancer-controller",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Introduces the Kubernetes-native controller that provisions ALBs and NLBs directly from EKS Ingress and Service objects. A de facto standard in EKS architectures, replacing generic reverse proxies with tightly integrated AWS-managed application delivery controllers."
+    },
+    {
+      "title": "Reduce Cost and Increase Security with Amazon VPC Endpoints",
+      "url": "https://aws.amazon.com/blogs/architecture/reduce-cost-and-increase-security-with-amazon-vpc-endpoints",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Highlights the architectural and fiscal benefits of adopting VPC Endpoints (Interface and Gateway types). Contrasts expensive NAT Gateway data processing charges with direct private connectivity to AWS services like S3 and DynamoDB, dramatically reducing costs."
+    },
+    {
+      "title": "Resolve DNS names of Network Load Balancer nodes to limit cross-Zone traffic",
+      "url": "https://aws.amazon.com/blogs/networking-and-content-delivery/resolve-dns-names-of-network-load-balancer-nodes-to-limit-cross-zone-traffic",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Investigates NLB node DNS resolution mechanisms to control cross-zone traffic costs. A critical reference for low-latency systems. Curator insight underlines zonal isolation; live operations utilize cross-zone disabling to reduce inter-availability zone latency and data transfer costs."
+    },
+    {
+      "title": "aws.amazon.com: Creating active/passive BGP connections over AWS Direct Connect",
+      "url": "https://aws.amazon.com/blogs/networking-and-content-delivery/creating-active-passive-bgp-connections-over-aws-direct-connect",
+      "year": "2019",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Explores advanced Route-Maps and BGP configuration options to establish resilient active/passive patterns on AWS Direct Connect. Explains path selection using AS-Path prepending and local preference. Critical for hybrid enterprise integrations demanding robust automated failover."
+    },
+    {
+      "title": "awsfundamentals.blogspot.com: AWS Virtual Private Cloud - VPC",
+      "url": "https://awsfundamentals.blogspot.com/2019/12/aws-vpc-fundamental.html",
+      "year": "2019",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A high-level introductory guide detailing the core components of Amazon VPCs, including Subnets, Route Tables, Internet Gateways, and Security Groups. Ideal for engineers transitioning from traditional infrastructure to virtualized cloud networks."
+    },
+    {
+      "title": "cloudonaut.io: Advanced AWS Networking: Pitfalls That You Should Avoid",
+      "url": "https://cloudonaut.io/advanved-aws-networking-pitfalls-that-you-should-avoid",
+      "year": "2019",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Deconstructs highly complex pitfalls in AWS network implementations, specifically Route 53 routing loops and VPC peering scaling bottlenecks. While historic guides suggest basic VPC peers, live production systems demand Transit Gateways and PrivateLink to scale securely without IP overlap."
+    },
+    {
+      "title": "cloudonaut.io: AWS Client VPN: Connected with the Cloud",
+      "url": "https://cloudonaut.io/aws-client-vpn-connected-with-the-cloud",
+      "year": "2019",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Evaluates AWS Client VPN as a fully managed client-to-site VPN service. Contrasts self-managed OpenVPN boxes with AWS's elastic scale, highlighting directory service integrations, routing configurations, and target network associations."
+    }
+  ]
+}

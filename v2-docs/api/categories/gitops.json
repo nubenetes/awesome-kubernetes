@@ -1,0 +1,685 @@
+{
+  "okf_version": "0.3",
+  "slug": "gitops",
+  "title": "GitOps",
+  "dimension": "Engineering Pipeline",
+  "url": "https://nubenetes.com/gitops/",
+  "resource_count": 123,
+  "fresh_2025_2026_count": 18,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[LEGACY]",
+    "[DE FACTO STANDARD]",
+    "[EMERGING]",
+    "[ENTERPRISE-STABLE]",
+    "[GUIDE]",
+    "[EBPF]",
+    "[HYPERVISOR]"
+  ],
+  "resources": [
+    {
+      "title": "Helm",
+      "url": "https://nubenetes.com/helm",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Deep-dive architecture portal on Helm, the package manager for Kubernetes. Focuses on structuring dry templates, lifecycle hooks, chart dependencies, release versioning, and secure variables management inside GitOps pipelines."
+    },
+    {
+      "title": "github.com/glasskube/glasskube",
+      "url": "https://github.com/glasskube/glasskube",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 3486,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LEGACY]"
+      ],
+      "summary": "The official open-source repository for Glasskube, a next-generation package manager for Kubernetes written in Go. Glasskube simplifies package discovery, automated lifecycle updates, and dependency mapping through structured Custom Resource Definitions (CRDs) and robust validation."
+    },
+    {
+      "title": "github: Weave Net - Weaving Containers into Applications",
+      "url": "https://github.com/weaveworks/weave",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 6604,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[EBPF]",
+        "[LEGACY]"
+      ],
+      "summary": "Weave Net is a widely adopted container CNI plugin that creates an autonomous peer-to-peer overlay network with no external database requirements. The repository was archived by Weaveworks in 2024, prompting enterprise engineering teams to migrate to active, high-performance CNIs like Cilium (eBPF-driven) or Calico."
+    },
+    {
+      "title": "github.com/open-gitops/project 🌟",
+      "url": "https://github.com/open-gitops/project",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": 1178,
+      "gh_license": null,
+      "cncf_status": "sandbox",
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[EMERGING]"
+      ],
+      "summary": "Official open-source home of the OpenGitOps project. Contains formalized declarative infrastructure specifications and standards. Live Grounding verifies this as the canonical source of GitOps principles referenced by enterprises implementing native platform systems."
+    },
+    {
+      "title": "github.com/cloudogu/gitops-playground#example-applications",
+      "url": "https://github.com/cloudogu/gitops-playground",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": 266,
+      "gh_license": "AGPL-3.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A fully configured local testing playground that showcases multi-tool GitOps pipelines. Includes pre-wired sample apps to help developers analyze live sync processes, drift reconciliation, and integration dynamics using ArgoCD and Flux."
+    },
+    {
+      "title": "github.com/cloudogu/gitops-patterns",
+      "url": "https://github.com/cloudogu/gitops-patterns",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": 359,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An open directory detailing tested structural patterns for GitOps repo layouts. Helps architectural teams implement scalable environment propagation, secure branch systems, and robust template overlays cleanly."
+    },
+    {
+      "title": "Weave Kubernetes System Control - wksctl",
+      "url": "https://github.com/weaveworks/wksctl",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 387,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LEGACY]"
+      ],
+      "summary": "Weaveworks' Weave Kubernetes System Control (wksctl) was a GitOps-based tool for cluster creation, configuring infrastructure directly from a declared state stored in git. Curator Insight vs Live Grounding: Following Weaveworks' operational shutdown, this tool has been archived and is considered historical legacy."
+    },
+    {
+      "title": "openshift-applier",
+      "url": "https://github.com/redhat-cop/openshift-applier",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 96,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LEGACY]"
+      ],
+      "summary": "An Ansible-based configuration framework from the Red Hat Community of Practice (CoP). It simplifies OpenShift resource definition by translating complex templates into structured variables, allowing legacy automation tools to interface with Kubernetes."
+    },
+    {
+      "title": "Announcing Private Preview: ArgoCD through Microsoft GitOps",
+      "url": "https://techcommunity.microsoft.com/blog/azurearcblog/announcing-private-preview-argocd-through-microsoft-gitops/4399747",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An announcement regarding native ArgoCD integration managed directly through Azure Arc-enabled Kubernetes and Microsoft GitOps. This development bridges the gap between AKS native extensions and industry-standard GitOps tools, offering declarative cluster state management at scale. It significantly reduces operational overhead by hosting and maintaining control plane elements as a first-class Azure service."
+    },
+    {
+      "title": "AWS EKS Argo CD Terraform Component",
+      "url": "https://github.com/cloudposse-terraform-components/aws-eks-argocd",
+      "year": "2023",
+      "stars": 4,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Enterprise-ready Terraform submodule designed to deploy, configure, and bootstrap Argo CD onto an existing AWS EKS cluster. Standardizes complex security configurations, integrates with IAM Roles for Service Accounts (IRSA), and provisions preconfigured Helm releases."
+    },
+    {
+      "title": "blog.openshift.com/: Introduction to GitOps with OpenShift",
+      "url": "https://www.redhat.com/en/blog/introduction-to-gitops-with-openshift",
+      "year": "2020",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Curator Insight defines the OpenShift declarative application delivery model. Live Grounding details the Red Hat OpenShift GitOps operator powered by Argo CD. This is the official blueprint for establishing structured continuous integration on Red Hat environments."
+    },
+    {
+      "title": "Nelm: A Helm Alternative for Kubernetes Deployments",
+      "url": "https://github.com/werf/nelm",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 1115,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A high-performance deployment engine embedded in Werf that provides a drop-in, robust alternative to standard Helm tracking. It addresses Helm's native state validation limitations by offering deep, real-time resource validation and status monitoring."
+    },
+    {
+      "title": "EntraExporter",
+      "url": "https://github.com/microsoft/entraexporter",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": 889,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[LEGACY]"
+      ],
+      "summary": "An essential open-source PowerShell tool designed to export entire Microsoft Entra ID tenant configurations to local JSON files. In 2026, EntraExporter is widely used by security and architecture teams to establish configuration baselines, detect drift, and archive tenant states for compliance audits."
+    },
+    {
+      "title": "Terraform Best Practices",
+      "url": "https://github.com/antonbabenko/terraform-best-practices",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 2473,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[EMERGING]",
+        "[GUIDE]"
+      ],
+      "summary": "A definitive guide detailing patterns and antipatterns for structural Terraform designs. Features industry-accepted guidelines on monorepo layout, variable validation, dynamic module injection, and drift remediation within production enterprise clouds."
+    },
+    {
+      "title": "Kubestack: Terraform GitOps Framework 🌟",
+      "url": "https://www.kubestack.com",
+      "year": "2024",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Kubestack is a specialized GitOps framework tailored for managing cloud-managed and bare-metal Kubernetes clusters using Terraform. Featuring a robust multi-tier environment structure, it guarantees absolute parity from local development platforms through to multi-zone production configurations. It helps platform engineers declare and provision compliant Kubernetes footprints."
+    },
+    {
+      "title": "blog.openshift.com/: is it too late to integrate GitOps?",
+      "url": "https://www.redhat.com/en/blog/is-it-too-late-to-integrate-gitops",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "Curator Insight maps the path for legacy environments migrating to continuous sync models. Live Grounding reviews incremental conversion blueprints to safe declarative setups under OpenShift. It acts as an advisory piece for migration architects."
+    },
+    {
+      "title": "FossFLOW",
+      "url": "https://github.com/victortassinari/FossFLOW",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": 407,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for FossFLOW covering Tools in CI/CD (github.com)."
+    },
+    {
+      "title": "blog.developersteve.com: GitOps for Kubernetes Canary Deployments",
+      "url": "https://blog.developersteve.com/gitops-for-kubernetes-canary-deployments-4aeab4043727?gi=090d814378fa",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for blog.developersteve.com: GitOps for Kubernetes Canary Deployments covering Introduction in Gitops (blog.developersteve.com)."
+    },
+    {
+      "title": "blog.devops.dev: GitOps — Fundamentals Part 0",
+      "url": "https://blog.devops.dev/gitops-fundamentals-part-0-a8e63f8f9ce8?gi=37ac8334e848",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for blog.devops.dev: GitOps — Fundamentals Part 0 covering Introduction in Gitops (blog.devops.dev)."
+    },
+    {
+      "title": "itnext.io: Continuous GitOps, the way to do DevOps in Kubernetes",
+      "url": "https://itnext.io/continuous-gitops-the-way-to-do-devops-in-kubernetes-896b0ea1d0fb?gi=08e63e4d58c8",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Continuous GitOps, the way to do DevOps in Kubernetes covering Introduction in Gitops (itnext.io)."
+    },
+    {
+      "title": "itnext.io: GitOps with Kubernetes 🌟",
+      "url": "https://itnext.io/gitops-with-kubernetes-740f37ea015b?gi=d3ab8f3b1490",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: GitOps with Kubernetes 🌟 covering Introduction in Gitops (itnext.io)."
+    },
+    {
+      "title": "itnext.io: Managing Kubernetes Secrets Securely with GitOps (SOPS + AWS KMS + Flux)",
+      "url": "https://itnext.io/managing-kubernetes-secrets-securely-with-gitops-b8174b4f4d30?gi=46bee77069f8",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Managing Kubernetes Secrets Securely with GitOps (SOPS + AWS KMS + Flux) covering Introduction in Flux (itnext.io)."
+    },
+    {
+      "title": "itnext.io: Necessary Culture Change with GitOps",
+      "url": "https://itnext.io/necessary-culture-change-with-gitops-2c63f4fe9604?gi=13b3d941ac3f",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Necessary Culture Change with GitOps covering Introduction in Gitops (itnext.io)."
+    },
+    {
+      "title": "itnext.io: Principles, Patterns, and Practices for Effective Infrastructure as Code",
+      "url": "https://itnext.io/principles-patterns-and-practices-for-effective-infrastructure-as-code-e5f7bbe13df1?gi=7cfd5cc3840c",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Principles, Patterns, and Practices for Effective Infrastructure as Code covering Introduction in Gitops (itnext.io)."
+    },
+    {
+      "title": "kumomind.medium.com: Should I consider the GitOps methodology?",
+      "url": "https://madokai.medium.com/should-i-consider-the-gitops-methodology-f49e042b8c22",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for kumomind.medium.com: Should I consider the GitOps methodology? covering Introduction in Gitops (madokai.medium.com)."
+    },
+    {
+      "title": "msrishty.medium.com: Traditional CI-CD vs gitops 🌟",
+      "url": "https://blog.devops.dev/traditional-ci-cd-vs-gitops-e835728642fb?gi=ae79078d3e8f",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for msrishty.medium.com: Traditional CI-CD vs gitops 🌟 covering Introduction in Gitops (blog.devops.dev)."
+    },
+    {
+      "title": "searchitoperations.techtarget.com: GitOps pros grapple with Kubernetes configuration management. GitOps users seek ideal Kubernetes config tool 🌟",
+      "url": "https://www.techtarget.com/it-infrastructure/news/252492459/GitOps-pros-grapple-with-Kubernetes-configuration-management",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for searchitoperations.techtarget.com: GitOps pros grapple with Kubernetes configuration management. GitOps users seek ideal Kubernetes config tool 🌟 covering GitOps Tools in Gitops (techtarget.com)."
+    },
+    {
+      "title": "github.com/stakater/Xposer",
+      "url": "https://github.com/stakater/Xposer",
+      "year": "2021",
+      "stars": 1,
+      "gh_stars": 32,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A lightweight automation operator designed to monitor services and dynamically generate DNS-mapped Ingress resources to reduce manual administrative overhead."
+    },
+    {
+      "title": "GitOps Working Group 🌟",
+      "url": "https://github.com/gitops-working-group/gitops-working-group",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": 539,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[LEGACY]"
+      ],
+      "summary": "CNCF-sponsored GitOps Working Group focusing on developing unified industry specifications. Establishes the core principles of GitOps (declarative state, version control, automated pull, active reconciliation) for tool development interoperability."
+    },
+    {
+      "title": "Charmed Kubernetes",
+      "url": "https://ubuntu.com/kubernetes/charmed-k8s",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[HYPERVISOR]"
+      ],
+      "summary": "Canonical's enterprise Kubernetes distribution orchestrated using Juju Charms. This platform automates deployment, scaling, lifecycle management, and day-2 operations of multi-cloud Kubernetes clusters using modular, declarative software models, ensuring easy integration with Ceph, OpenStack, and major public clouds."
+    },
+    {
+      "title": "github.com/topics/gitops 🌟",
+      "url": "https://github.com/topics/gitops",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "A dynamically aggregated index of GitOps-related source code repositories and tooling hosted on GitHub. It connects engineers to reconciliation agents, helper plugins, and template engines. It serves as a great source for discovering emerging, community-driven deployment automation utilities."
+    },
+    {
+      "title": "How Kubernetes Operators Fit into Platform Building and When Traditional IaC Isn't Enough",
+      "url": "https://www.thestack.technology/how-kubernetes-operators-fit-into-to-platform-building-and-when-traditional-iac-isnt-enough",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Compares traditional static IaC runtimes against active reconciliation patterns in Kubernetes Operators. Highlights instances where platform engineering teams require continuously running controller loops to prevent configuration drifts."
+    },
+    {
+      "title": "Anthos Config Management",
+      "url": "https://docs.cloud.google.com/kubernetes-engine/docs",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The primary management platform docs covering Anthos Config Management. This framework bundles Config Sync, policy-as-code enforcement (Gatekeeper), and tenant isolation to maintain compliant configuration postures across hybrid cloud environments."
+    },
+    {
+      "title": "Config Sync",
+      "url": "https://docs.cloud.google.com/kubernetes-engine/config-sync/docs/overview",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Config Sync is Google Cloud's GitOps-native configuration engine optimized for Anthos and GKE clusters. It securely syncs cluster state configurations and namespace boundaries directly from trusted Git, OCI, or Helm registries with continuous validation."
+    },
+    {
+      "title": "Flux. The GitOps operator for Kubernetes",
+      "url": "https://nubenetes.com/flux",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The main technical documentation and resources for Flux, the CNCF-graduated continuous delivery tool for Kubernetes. Analyzes multi-tenancy configurations, automated image update policies, and source controller optimizations that make Flux a core component of modern GitOps workflows."
+    },
+    {
+      "title": "Kustomize - Template-Free Kubernetes Configuration Customization",
+      "url": "https://nubenetes.com/kustomize",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical reference for Kustomize, the template-free engine used to manage Kubernetes configurations. Details declarative base and overlay architectures, allowing developers to manage configurations for different environments (dev, staging, prod) without using complex Helm template structures."
+    },
+    {
+      "title": "Avoiding Mistakes with AWS OIDC Integration Conditions",
+      "url": "https://www.wiz.io/blog/avoiding-mistakes-with-aws-oidc-integration-conditions",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A security deep dive into AWS IAM OIDC trust relationships. Explains how misconfigured OIDC settings can allow unauthorized actions in GitHub Actions pipelines and outlines steps to prevent account compromise."
+    },
+    {
+      "title": "ClusterClass: Experimental Feature for Streamlined Cluster Lifecycle Management in Cluster API",
+      "url": "https://cluster-api.sigs.k8s.io/tasks/experimental-features/cluster-class",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Outlines the ClusterClass feature inside Kubernetes Cluster API. Enables building reusable, abstract cluster topologies that simplify control-plane configuration and worker node pool management across diverse host infrastructure."
+    },
+    {
+      "title": "Flagger",
+      "url": "https://flagger.app",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Flagger is an industry-standard Kubernetes progressive delivery operator that automates canary rollouts, A/B testing, and blue/green patterns. By orchestrating service mesh routers (Istio, Linkerd) and ingress controllers, Flagger analyzes metrics and safely triggers rollbacks on anomalies."
+    },
+    {
+      "title": "glasskube.dev 🌟",
+      "url": "https://glasskube.dev",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Glasskube.dev represents the homepage and core operational documentation hub for Glasskube, a modern enterprise-grade package manager for Kubernetes. Designed to eliminate Helm syntax overhead, it provides an intuitive visual UI and CLI setup for streamlining complex cluster component lifecycles."
+    },
+    {
+      "title": "waypointproject.io",
+      "url": "https://developer.hashicorp.com/waypoint",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "HashiCorp Waypoint provides developers with a structured application delivery model across multiple underlying orchestrators. Utilizing a single declarative configuration file, it unifies the build, deployment, and release pipeline stages."
+    },
+    {
+      "title": "dailymotion-oss.github.io/octopilot: Octopilot",
+      "url": "https://dailymotion-oss.github.io/octopilot",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Octopilot is an automated multi-repository management CLI built to ease continuous maintenance across GitOps patterns. It facilitates mass pull-request generation, manifest updates, and version bump automation in targeted configurations."
+    },
+    {
+      "title": "devopsera.com: How to Structure Directories in a GitOps Repository for the Best User-Friendliness and Flexibility",
+      "url": "https://devopsera.com/2023/06/how-to-structure-directories-in-a-gitops-repository-for-the-best-user-friendliness-and-flexibility",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Examines repository directory structures designed to maximize user accessibility and operational flexibility. Balances the cognitive load on developer teams with the security controls required for production-grade continuous synchronization."
+    },
+    {
+      "title": "opensourceforu.com: Embracing Progressive Delivery In Kubernetes With GitOps",
+      "url": "https://www.opensourceforu.com/2023/10/embracing-progressive-delivery-in-kubernetes-with-gitops",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Detailing structural implementations of progressive delivery, such as automated canaries, A/B testing, and blue-green rollouts, working in tandem with GitOps tools (like Flagger or Argo Rollouts) to control application lifecycle safety dynamically."
+    },
+    {
+      "title": "youtube.com: GitOps Guide to the Galaxy 🌟🌟🌟",
+      "url": "https://www.youtube.com/playlist?list=PLbMP1JcGBmSGKO8UreWpOBOhCqilejhtd",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A structured educational series focusing on GitOps theory, hands-on architectural patterns, and practical tooling walkthroughs (ArgoCD, Tekton, and Helm). Highly recommended for establishing developer and platform team alignment."
+    },
+    {
+      "title": "containerjournal.com: Best of 2022: GitOps: The Missing Link for CI/CD for Kubernetes",
+      "url": "https://cloudnativenow.com/features/gitops-the-missing-link-for-ci-cd-for-kubernetes",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Examines how GitOps acts as the crucial architectural integration layer in modern Kubernetes CI/CD models. Bridges continuous code integration with cluster-native continuous deployment, resolving long-standing configuration drift dilemmas."
+    },
+    {
+      "title": "containerjournal.com: GitOps Workflows and Principles for Kubernetes",
+      "url": "https://cloudnativenow.com/topics/gitops-workflows-and-principles-for-kubernetes",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Explains foundational workflows of GitOps deployment models on Kubernetes clusters. Illustrates the architecture of local pull-agents, tracking commit states in repositories, and maintaining declarative state consistency within native resources."
+    },
+    {
+      "title": "containerjournal.com: GitOps Workflows Expanding Beyond Kubernetes Clusters",
+      "url": "https://cloudnativenow.com/features/gitops-workflows-expanding-beyond-kubernetes-clusters",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Explains how the GitOps operational paradigm is expanding past native Kubernetes clusters to govern external infrastructure. Showcases utilizing operators like Crossplane to declarative sync public cloud databases, networks, and SaaS services."
+    },
+    {
+      "title": "developers.redhat.com: Git best practices: Workflows for GitOps deployments | Christian Hernandez 🌟",
+      "url": "https://developers.redhat.com/articles/2022/07/20/git-workflows-best-practices-gitops-deployments",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Presents definitive repo workflow practices for GitOps environments. Strongly advocates separating development source repositories from declarative configuration repositories, employing trunk-based workflows, and defining clear access policies."
+    },
+    {
+      "title": "developers.redhat.com: GitOps Cookbook: Kubernetes automation in practice",
+      "url": "https://developers.redhat.com/articles/2022/12/20/gitops-cookbook-kubernetes-automation-practice",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A practical cookbook demonstrating real-world automation recipes for Red Hat OpenShift and vanilla Kubernetes. Emphasizes declarative setup patterns using ArgoCD, helm-based packages, and Kustomize patches for microservice deployments."
+    }
+  ]
+}

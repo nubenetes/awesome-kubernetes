@@ -1,0 +1,226 @@
+{
+  "okf_version": "0.3",
+  "slug": "about",
+  "title": "About",
+  "dimension": "Architectural Foundations",
+  "url": "https://nubenetes.com/about/",
+  "resource_count": 16,
+  "fresh_2025_2026_count": 12,
+  "top_tags": [
+    "[DE FACTO STANDARD]",
+    "[COMMUNITY-TOOL]",
+    "[ENTERPRISE-STABLE]",
+    "[EMERGING]"
+  ],
+  "resources": [
+    {
+      "title": "Helm",
+      "url": "https://github.com/helm/helm",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 30385,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "graduated",
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Official Go implementation of the Helm client, acting as the package manager for Kubernetes. Helm manages complex application definitions through charts, providing repeatable deployments, in-place upgrades, and robust rollback capabilities."
+    },
+    {
+      "title": "AWX",
+      "url": "https://github.com/ansible/awx",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 15453,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "AWX serves as the open-source upstream project for Ansible Automation Platform/Tower. Written in Django and React, it provides a web-based user interface, REST API, and task engine to centrally manage Ansible inventories, credentials, playbooks, and scheduling in containerized environments."
+    },
+    {
+      "title": "Argo CD",
+      "url": "https://argoproj.github.io/argo-cd",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The absolute industry standard for GitOps-based continuous delivery on Kubernetes. Argo CD synchronizes active cluster states with declarative configurations stored in git repositories, providing robust drift correction, visual dashboarding, and audit controls."
+    },
+    {
+      "title": "Postman",
+      "url": "https://www.postman.com",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Postman remains a prominent API collaboration platform. It offers developers comprehensive tools to design, mock, test, document, and monitor APIs within an intuitive, team-oriented development lifecycle workspace."
+    },
+    {
+      "title": "Jenkins Configuration as Code",
+      "url": "https://www.jenkins.io/projects/jcasc",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Core configuration portal resource emphasizing JCasC's role in establishing single-source-of-truth configuration files. It eliminates configuration drift through central, repeatable environments."
+    },
+    {
+      "title": "Terraform Kubernetes Boilerplates 🌟",
+      "url": "https://nubenetes.com/terraform",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A library of enterprise-stable Terraform templates configured specifically for modern Kubernetes environments (EKS, GKE, AKS). Includes pre-tested infrastructure specifications for VPC topologies, private nodes, and dynamic ingress setups."
+    },
+    {
+      "title": "Swagger Codegen",
+      "url": "https://github.com/swagger-api/swagger-codegen",
+      "year": "2015",
+      "stars": 4,
+      "gh_stars": 17793,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Automatic generation of API client libraries and server stubs from OpenAPI/Swagger specifications."
+    },
+    {
+      "title": "Jenkins CLI",
+      "url": "https://www.jenkins.io/doc/book/managing/cli",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "The official command-line runtime interface for administering remote Jenkins controller servers. Allows automated shell execution of administrative tasks, plugin updates, diagnostic tracing, and build queue interventions."
+    },
+    {
+      "title": "docs.ansible.com: kubernetes.core.k8s – Manage Kubernetes objects",
+      "url": "https://docs.ansible.com/projects/ansible/latest/collections/kubernetes/core/k8s_module.html",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Official documentation for the cornerstone `kubernetes.core.k8s` module. It allows direct, declarative definition of Kubernetes objects inside Ansible playbooks using native YAML manifest definitions, enabling a blended hybrid orchestration pattern."
+    },
+    {
+      "title": "Jenkins Remote Access API",
+      "url": "https://www.jenkins.io/doc/book/using/remote-access-api",
+      "year": "N/A",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Official documentation for Jenkins RESTful API integration, enabling remote control, status querying, and programmatic pipeline orchestration."
+    },
+    {
+      "title": "Terraform Kubernetes Provider",
+      "url": "https://registry.terraform.io/providers/hashicorp/kubernetes/latest/docs",
+      "year": "N/A",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Official Kubernetes provider for Terraform, enabling declarative deployment and management of Kubernetes resources using HashiCorp Configuration Language (HCL)."
+    },
+    {
+      "title": "Built to benefit everyone: our plan",
+      "url": "https://openai.com/index/built-to-benefit-everyone-our-plan",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Built to benefit everyone: our plan covering Artificial Intelligence in About (openai.com)."
+    },
+    {
+      "title": "HP Inc. launches Frontier Strategic Partnership with OpenAI",
+      "url": "https://openai.com/index/hp-frontier-partnership",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for HP Inc. launches Frontier Strategic Partnership with OpenAI covering Artificial Intelligence in About (openai.com)."
+    },
+    {
+      "title": "Industrial policy for the Intelligence Age: Ideas to Keep People First",
+      "url": "https://openai.com/index/industrial-policy-for-the-intelligence-age",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Industrial policy for the Intelligence Age: Ideas to Keep People First covering Artificial Intelligence in About (openai.com)."
+    },
+    {
+      "title": "OpenAI appoints Dali Rajic as Chief Revenue Officer",
+      "url": "https://openai.com/index/dali-rajic-chief-revenue-officer",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for OpenAI appoints Dali Rajic as Chief Revenue Officer covering Artificial Intelligence in About (openai.com)."
+    },
+    {
+      "title": "Supporting Europe's Work in Ensuring a Trustworthy AI Ecosystem",
+      "url": "https://openai.com/index/supporting-eu-trustworthy-ai-ecosystem",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Supporting Europe's Work in Ensuring a Trustworthy AI Ecosystem covering Artificial Intelligence in About (openai.com)."
+    }
+  ]
+}

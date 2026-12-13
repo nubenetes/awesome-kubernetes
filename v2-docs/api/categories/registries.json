@@ -1,0 +1,571 @@
+{
+  "okf_version": "0.3",
+  "slug": "registries",
+  "title": "Registries",
+  "dimension": "Engineering Pipeline",
+  "url": "https://nubenetes.com/registries/",
+  "resource_count": 42,
+  "fresh_2025_2026_count": 11,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[LEGACY]",
+    "[DE FACTO STANDARD]",
+    "[GUIDE]"
+  ],
+  "resources": [
+    {
+      "title": "cert-manager/cert-manager",
+      "url": "https://github.com/cert-manager/cert-manager",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 13859,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "graduated",
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Consolidated record of the cert-manager repository, automating certificate lifecycles to guarantee encrypted transport paths between internal microservice runtimes."
+    },
+    {
+      "title": "uber/kraken",
+      "url": "https://github.com/uber/kraken",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 6775,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LEGACY]"
+      ],
+      "summary": "Uber's peer-to-peer (P2P) Docker registry designed for ultra-high-throughput image distribution in highly distributed, large-scale container cluster environments. Real-world grounding shows this project is archived and legacy, with the industry shifting toward CNCF Dragonfly. It remains a historical reference for complex peer-to-peer registry orchestration patterns."
+    },
+    {
+      "title": "Quay Community Edition operator",
+      "url": "https://github.com/quay/quay-operator",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 147,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The official Kubernetes Operator designed to automate the lifecycle, database migrations, and SSL termination of Project Quay registries inside OpenShift and Kubernetes clusters. It handles storage setup, migration tracks, and configuration synchronization natively. Utilizing this operator dramatically reduces the operational overhead of running high-availability registry setups."
+    },
+    {
+      "title": "nicholasamorim/ansible-role-harbor",
+      "url": "https://github.com/nicholasamorim/ansible-role-harbor",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": 26,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An Ansible role built to deploy and configure Harbor container registries on virtual machine hosts. Real-world grounding shows this project is unmaintained, reflecting a classic VM-centric infrastructure-as-code deployment pattern. Modern container-centric deployments strongly favor Kubernetes-native Helm-based installation paths."
+    },
+    {
+      "title": "GitHub: Nexus-CLI",
+      "url": "https://github.com/mlabouardy/nexus-cli",
+      "year": "2020",
+      "stars": 5,
+      "gh_stars": 294,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LEGACY]"
+      ],
+      "summary": "A command-line interface tool written in Go to interact with and manage Nexus repositories. Real-world grounding shows this repository has had no active maintenance in over four years, pointing to a legacy project. Platform operators should pivot to using official Nexus APIs or modern alternative tooling."
+    },
+    {
+      "title": "Configure Docker Service To Use Insecure Registry",
+      "url": "https://github.com/Juniper/contrail-docker/wiki/Configure-docker-service-to-use-insecure-registry",
+      "year": "2020",
+      "stars": 5,
+      "gh_stars": 48,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LEGACY]"
+      ],
+      "summary": "A legacy wiki repository explaining systems-level configurations required to allow the Docker daemon to communicate with insecure, self-hosted registries. It highlights modification of systemd services and the daemon.json config file. This historic resource has been unmaintained for several years and serves solely as a retro technical reference."
+    },
+    {
+      "title": "github.com/samrocketman/nexus3-config-as-code",
+      "url": "https://github.com/samrocketman/nexus3-config-as-code",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": 62,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A declarative Groovy-scripted configuration-as-code bootstrap utility designed for automating Sonatype Nexus 3 settings. Live grounding shows this repository has been unmaintained for over four years. While serving as an architectural blueprint for programmatic configuration management, modern operators have largely replaced direct scripting."
+    },
+    {
+      "title": "Sonatype Nexus Community: Nexus Kubernetes OpenShift 🌟",
+      "url": "https://github.com/sonatype-nexus-community/nexus-kubernetes-openshift",
+      "year": "2020",
+      "stars": 5,
+      "gh_stars": 8,
+      "gh_license": "EPL-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LEGACY]"
+      ],
+      "summary": "A community-driven GitHub repository containing Helm charts and manifest configurations designed to deploy Sonatype Nexus in OpenShift environments. Live grounding confirms this repository has been unmaintained for several years and is now marked legacy. Modern deployments should prioritize official Helm charts from the mainstream Sonatype organization for production use."
+    },
+    {
+      "title": "github.com/cinhtau/sonatype-nexus-waffle",
+      "url": "https://github.com/cinhtau/sonatype-nexus-waffle",
+      "year": "2018",
+      "stars": 5,
+      "gh_stars": 6,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LEGACY]"
+      ],
+      "summary": "An archived community plugin targeting Windows Active Directory single sign-on (SSO) authentication within Sonatype Nexus. Live grounding confirms it is obsolete, unmaintained, and legacy. Useful primarily as vintage integration code, modern Nexus deployments utilize modern OIDC and LDAP endpoints."
+    },
+    {
+      "title": "github.com/quay",
+      "url": "https://github.com/quay",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The master GitHub organization for Project Quay, hosting core engines, the Clair container vulnerability scanner, deployment operators, and custom storage connectors. This collective ecosystem delivers advanced container management utilities designed for high-availability environments. It represents the central technical repository for self-hosted, enterprise-ready image registries."
+    },
+    {
+      "title": "Harbor",
+      "url": "https://goharbor.io",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Harbor is a CNCF Graduated, enterprise-class container registry that secures artifacts with role-based access control, vulnerability scanning (via Trivy), and cryptographic image signing (via Cosign/Notary). It provides multi-tenant capabilities, geographic replication, and advanced audit logging. As a de facto standard for private cloud registries, it is highly adopted globally."
+    },
+    {
+      "title": "JFrog Container Registry",
+      "url": "https://jfrog.com/container-registry",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Focuses on the dedicated, free-tier edition of JFrog Container Registry built specifically for Docker, Helm, and OCI image curation. Powered by Artifactory engine mechanics, it delivers high performance and local caching. It offers a solid starting registry for developers transitioning to robust artifact tracking."
+    },
+    {
+      "title": "Nexus Repository Manager (NXRM) 3 🌟",
+      "url": "https://help.sonatype.com/en/sonatype-nexus-repository.html",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Comprehensive technical documentation for Sonatype Nexus Repository Manager 3 (NXRM3), covering setup, configuration, API utilization, and integration hooks. It detail operations for configuring high-volume artifact staging, blob store provisioning, and granular security role configurations. It acts as the primary reference manual for platform and security engineering teams implementing modern repository topologies."
+    },
+    {
+      "title": "Quay.io",
+      "url": "https://quay.io",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Quay.io is Red Hat's enterprise-grade hosting platform for container images, offering advanced security and vulnerability scanning. It provides built-in support for fine-grained access control, geographic replication, and integration with external identity providers. Quay serves as a critical infrastructure backbone for secure container image distribution across large scale cluster topologies."
+    },
+    {
+      "title": "Sonatype Nexus Community 🌟",
+      "url": "https://github.com/sonatype-nexus-community",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The primary ecosystem landing organization for third-party integrations, developer plugins, and extension scripts built around Sonatype Nexus. It serves as a decentralized catalog of community resources. While containing many unmaintained or vintage projects, it represents an outstanding archival codebase for custom integrations."
+    },
+    {
+      "title": "sonatype.com/nexus-repository-oss",
+      "url": "https://www.sonatype.com/products/sonatype-nexus-repository",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Homepage for Sonatype Nexus Repository OSS, a leading artifact repository manager supporting diverse formats including Maven, npm, Docker, and PyPI. It provides developer platforms with a unified proxy, host, and group layout for secure software development life cycles. As a critical component of CI/CD toolchains, it prevents localized build failures by caching public dependencies."
+    },
+    {
+      "title": "Test an insecure registry 🌟",
+      "url": "https://docs.docker.com/retired",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "Historical reference from the retired Docker documentation archive illustrating how to configure the Docker daemon to handshake with unencrypted registries. It provides flags and config file options required to bypass default TLS validation checks for local testing. In modern secure container platform patterns, this practice is deprecated and replaced by end-to-end TLS."
+    },
+    {
+      "title": "jfrog.com: GitHub vs JFrog: Who Can do the Job for DevOps?",
+      "url": "https://jfrog.com/blog/github-vs-jfrog-who-can-do-the-job-for-devops",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A comparative analysis evaluating the technical capabilities, package registry performance, and CI/CD tools of GitHub (Actions and Packages) versus JFrog's dedicated artifact management ecosystem. It highlights differences in granular access, performance scalability, and enterprise regulatory support. The article advises when to rely on a hybrid model or dedicated artifact platform."
+    },
+    {
+      "title": "Devopscube.com: Setup Nexus Kubernetes 🌟",
+      "url": "https://devopscube.com/setup-nexus-kubernetes",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A detailed walk-through detailing how to install and configure Sonatype Nexus Repository Manager on a Kubernetes cluster. It breaks down persistent volume claims (PVCs), service exposes, and deployment manifest constructs. The guide simplifies the process of establishing a self-managed, centralized artifact cache on top of cloud-native infrastructure."
+    },
+    {
+      "title": "goharbor.io: Deploy Harbor with the Quick Installation Script",
+      "url": "https://goharbor.io/docs/2.0.0/install-config/quick-install-script",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Step-by-step instructions for deploying a Harbor container registry instance quickly using an automated install script. This setup is highly suited for developer local environments, evaluations, and rapid proof-of-concept deployments. In production environments, enterprise-ready architectures should use the official Harbor Helm Chart instead."
+    },
+    {
+      "title": "JFrog Artifactory: Your Kubernetes Registry",
+      "url": "https://jfrog.com/blog/jfrog-artifactory-kubernetes-registry",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Detailed platform landing page showing how JFrog Artifactory serves as an enterprise-grade Kubernetes container registry. It highlights native support for helm charts, secure repository proxies, and geographical cluster mirroring. This product is a leading commercial solution for robust software artifact management."
+    },
+    {
+      "title": "jfrog.com: What Artifactory as your kubernetes docker registry means to you",
+      "url": "https://jfrog.com/integrations/kubernetes-docker-registry",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Explores technical benefits of leveraging JFrog Artifactory as a Kubernetes-native registry, detailing how its universal binary repository engine supports multiple environments simultaneously. It covers secure image scanning, remote repository proxy configuration, and integration with Kubernetes cluster pull secrets. This guide assists architects in scaling their application runtimes securely."
+    },
+    {
+      "title": "seekingalpha.com: JFrog Reminds Me Of MongoDB",
+      "url": "https://seekingalpha.com/article/4427517-jfrog-reminds-me-of-mongodb",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An external market analysis tracing JFrog's economic trajectory and product adoption patterns, comparing its position in the DevOps ecosystem to MongoDB's disruptive influence in databases. It discusses developer adoption, platform consolidation, and commercial growth. The article presents a non-technical overview of JFrog's platform viability."
+    },
+    {
+      "title": "The JFrog journey to kubernetes: best practices for taking your containers all the way to production",
+      "url": "https://jfrog.com/whitepaper/the-jfrog-journey-to-kubernetes-best-practices-for-taking-your-containers-all-the-way-to-production",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An architectural whitepaper addressing modern methodologies and challenges when transitioning containerized systems from development to Kubernetes production. It explores concepts such as immutable builds, metadata tagging, and geo-replication of artifact registries. An essential document for platform architects planning large-scale rollouts."
+    },
+    {
+      "title": "galaxy.ansible.com/mkgin/vmware-harbor",
+      "url": "https://galaxy.ansible.com/mkgin/vmware-harbor",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "An Ansible Galaxy integration hub targeting VMware's deployment instances of the Harbor container registry. This legacy role is built for deploying VM-hosted registries. Modern engineering workflows prioritize containerized cluster deployments instead of Ansible-orchestrated VM-level Harbor runtimes."
+    },
+    {
+      "title": "nexus3-cli.readthedocs.io",
+      "url": "https://nexus3-cli.readthedocs.io/en/latest",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "Documentation portal for a Python-based third-party CLI wrapper targeting Sonatype Nexus 3 APIs. It outlines tasks such as repository setup, user configuration, and image manipulation via CLI scripts. Given modern orchestration shifts toward native declarative operators, this CLI library has transitioned into a legacy tool."
+    },
+    {
+      "title": "openshift.com: Cloud DevOps With OpenShift and JFrog",
+      "url": "https://www.redhat.com/en/blog/cloud-devops-with-openshift-and-jfrog",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "This integration study outlines the cooperative benefits of leveraging Red Hat OpenShift alongside JFrog Artifactory to drive secure, enterprise-grade cloud-native development. It covers automated build triggers, container compliance, and continuous deployment workflows. It showcases how combining these enterprise tools streamlines DevOps practices at scale."
+    },
+    {
+      "title": "openshift.com: Keep Your Applications Secure With Automatic Rebuilds",
+      "url": "https://www.redhat.com/en/blog/keep-your-applications-secure-with-automatic-rebuilds",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Detailed technical guide illustrating how to configure OpenShift's image change triggers and ImageStreams to drive automatic rebuilds of downstream containers when upstream base images update or fix security issues. This methodology tightens SecOps loops, ensuring immediate mitigation of CVEs. It integrates container registry security alerts directly with native cluster build systems."
+    },
+    {
+      "title": "openshift.com: Using JFrog's Artifactory and Red Hat OpenShift Together",
+      "url": "https://www.redhat.com/en/blog/18333-2",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A technical tutorial demonstrating practical steps to configure and run JFrog Artifactory on Red Hat OpenShift container clusters. It guides platform engineers through deployment steps, operator configuration, and cluster-wide pull authorization parameters. It focuses on validating container origin trust within regulated enterprise clusters."
+    },
+    {
+      "title": "youtube: Jenkins Integration with Nexus",
+      "url": "https://www.youtube.com/watch?v=qbO4MTESiJQ",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Video tutorial focusing on the integration of Jenkins CI servers with Sonatype Nexus Repository Manager. It explains plugin configurations, build step triggers, and authentication variables needed to securely push builds to repository hosts. This resource offers a visual walk-through of pipeline configurations."
+    },
+    {
+      "title": "youtube: uploading artifacts from jenkins to nexus",
+      "url": "https://www.youtube.com/watch?v=7NmGSnqLd58",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Video tutorial demonstrating standard techniques for configuring Maven, Gradle, or shell scripts inside Jenkins pipelines to automate artifact delivery to Nexus targets. It details credential management and pipeline syntax. Perfect for developers transitioning from manual delivery configurations to pipeline-managed deliveries."
+    },
+    {
+      "title": "blog.sonatype.com: Using Nexus 3 as Your Repository – Part 3: Docker Images 🌟",
+      "url": "https://www.sonatype.com/blog/using-sonatype-nexus-repository-3-part-3-docker-images",
+      "year": "2019",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical blog post detailing the step-by-step setup of Sonatype Nexus 3 as a private Docker registry. It covers the creation of hosted, proxy, and group Docker repositories to control and optimize image distribution pipelines. The article explains port allocation strategies and security context mechanisms essential for registry configuration."
+    },
+    {
+      "title": "cloudowski.com: Openshift ImageStreams",
+      "url": "https://cloudowski.com/articles/why-managing-container-images-on-openshift-is-better-than-on-kubernetes",
+      "year": "2019",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "This analysis compares OpenShift ImageStreams with vanilla Kubernetes image pulling mechanisms. It explains how ImageStreams provide abstraction layers over container registries, enabling automatic redeployments upon detection of updated remote images (triggers). By decoupling pods from concrete repository URLs, it automates deployment lifecycle workflows for platform engineering teams."
+    },
+    {
+      "title": "Continuous Delivery with Sonatype Nexus, Jenkins and the Cloudogu Ecosystem",
+      "url": "https://platform.cloudogu.com/en/blog/cd-with-nexus-jenkins-ces",
+      "year": "2019",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Illustrates a full CD pipeline design combining Jenkins automation pipelines, Sonatype Nexus artifact caching, and the Cloudogu developer platform ecosystem. It discusses how to decouple build outputs, secure package verification, and trigger orchestrations. It demonstrates how standardizing on artifact-centric builds minimizes drift in multi-environment configurations."
+    },
+    {
+      "title": "hackermoon.com: cleanup old docker images from nexus repository",
+      "url": "https://hackernoon.com/cleanup-old-docker-images-from-nexus-repository-617b1004dad8",
+      "year": "2019",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "Explores operational strategies and garbage collection scripts to prune legacy and unused container images from Sonatype Nexus repository databases. Over time, registry storage can bloat; this guide addresses cleanup tasks and configuration of scheduled maintenance tasks. It provides shell commands and API calls to maintain underlying storage health."
+    },
+    {
+      "title": "mramanathan/ansible-harbor",
+      "url": "https://github.com/mramanathan/ansible-harbor",
+      "year": "2019",
+      "stars": 0,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "A legacy, inactive Ansible playbook repository configured to deploy a Harbor instance. Real-world grounding confirms zero recent updates, classifying it as obsolete. Platform engineers are encouraged to reference standard, actively maintained Kubernetes operator resources or Helm charts instead."
+    },
+    {
+      "title": "Quay 3.0 released in May 2019",
+      "url": "https://www.redhat.com/en/blog/introducing-red-hat-quay-3-registry-your-linux-and-windows-containers",
+      "year": "2019",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "Announcement documentation marking the release of Red Hat Quay 3.0, introducing Windows Container support and a multi-architecture architecture overhaul. This release solidified Quay's capability to orchestrate high-availability registries across diverse operating system nodes. While conceptually informative, it is categorized as legacy given the continuous evolutionary releases of the v3.x and v4.x lineages in modern production."
+    },
+    {
+      "title": "Quay 3.1 Certified Operator is not available in Openshift and must be purchased",
+      "url": "https://www.redhat.com/en/technologies/cloud-computing/quay",
+      "year": "2019",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "Historical reference regarding the commercial positioning and purchasing models of the Red Hat Quay 3.1 Certified Operator within OpenShift ecosystems. While previously highlighting commercial limitations, modern OpenShift ecosystems have integrated operators and community Project Quay alternatives smoothly. This documentation is legacy, detailing enterprise licensing landscapes of the 2019 era."
+    },
+    {
+      "title": "Red Hat Introduces open source Project Quay container registry",
+      "url": "https://www.redhat.com/en/blog/red-hat-introduces-open-source-project-quay-container-registry",
+      "year": "2019",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Official press release detailing Red Hat's open-sourcing of Project Quay, the upstream foundation of Red Hat Quay. This transition opened up the registry engine, vulnerability scanner (Clair), and helper tools to public collaborative development. It established Project Quay as a fully open, scalable option for global container storage and scanning."
+    },
+    {
+      "title": "Running an insecure registry –insecure-registry",
+      "url": "https://forums.docker.com/t/running-an-insecure-registry-insecure-registry/8159",
+      "year": "2018",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Community forum thread detailing user-submitted troubleshooting tips and configuration overrides for the `--insecure-registry` docker daemon parameter. This historical Q&A addresses common handshake and certificate mapping issues during registry prototyping. Modern security postures mandate avoiding insecure setups in production environments."
+    },
+    {
+      "title": "Jenkins: Publish Maven Artifacts to Nexus OSS Using Pipelines or Maven Jobs' 🌟",
+      "url": "https://dzone.com/articles/jenkins-publish-maven-artifacts-to-nexus-oss-using",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Jenkins: Publish Maven Artifacts to Nexus OSS Using Pipelines or Maven Jobs' 🌟 covering Jenkins Integration with Nexus in Registries (dzone.com)."
+    },
+    {
+      "title": "stackoverflow: run nexus3 with docker in a kubernetes cluster",
+      "url": "https://stackoverflow.com/questions/42766349/run-nexus-3-with-docker-in-a-kubernetes-cluster",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for stackoverflow: run nexus3 with docker in a kubernetes cluster covering Setup Nexus Kubernetes. Run nexus3 with docker in a kubernetes cluster in Registries (stackoverflow.com)."
+    }
+  ]
+}

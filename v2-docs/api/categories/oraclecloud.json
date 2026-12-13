@@ -1,0 +1,93 @@
+{
+  "okf_version": "0.3",
+  "slug": "oraclecloud",
+  "title": "Oracle Cloud (OCI)",
+  "dimension": "Cloud Providers (Hyperscalers)",
+  "url": "https://nubenetes.com/oraclecloud/",
+  "resource_count": 6,
+  "fresh_2025_2026_count": 1,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[DE FACTO STANDARD]"
+  ],
+  "resources": [
+    {
+      "title": "github.com/oracle",
+      "url": "https://github.com/oracle",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The main open-source hub hosting Oracle's cloud-native integrations, including the OCI Cloud Controller Manager (CCM) and CSI storage plugins. These modules enable standard cloud interactions and dynamic volume provisioning, bridging physical hardware capability with cloud-native platform control planes."
+    },
+    {
+      "title": "Access OpenAI Models and Codex Through Your Oracle Cloud Commitment",
+      "url": "https://openai.com/index/openai-on-oracle-cloud",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Access OpenAI Models and Codex Through Your Oracle Cloud Commitment covering Artificial Intelligence in Oraclecloud (openai.com)."
+    },
+    {
+      "title": "docs.oracle.com: Overview of Resource Manager",
+      "url": "https://docs.oracle.com/en-us/iaas/Content/ResourceManager/Concepts/resourcemanager.htm",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An overview of Oracle Cloud Infrastructure Resource Manager, a managed service utilizing Terraform to orchestrate cloud-native resource provisioning. It enables platform developers to establish secure, repeatable GitOps workflows and state management natively across Oracle Cloud zones."
+    },
+    {
+      "title": "Oracle Cloud Infrastructure (OCI)",
+      "url": "https://docs.oracle.com/en-us/iaas/Content/GSG/Concepts/baremetalintro.htm",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical reference for Oracle Cloud Infrastructure (OCI) Bare Metal instances, highlighting how virtualized networking and direct hardware access can be utilized to host high-performance enterprise systems. Focuses on low-latency compute topologies ideal for massive Kubernetes databases and high-volume workloads."
+    },
+    {
+      "title": "Oracle Container Engine for Kubernetes (OKE)",
+      "url": "https://docs.oracle.com/en-us/iaas/Content/ContEng/Concepts/contengoverview.htm",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The official product documentation for Oracle Container Engine for Kubernetes (OKE). It highlights the architectural integration of managed master nodes, native storage arrays, virtual cloud networks, and IAM profiles, delivering an enterprise-ready environment for demanding production workloads."
+    },
+    {
+      "title": "thatjeffsmith.com: Best Practices: REST APIs for your Database {Draft!}",
+      "url": "http://www.thatjeffsmith.com/archive/2022/02/best-practices-rest-apis-for-your-database-draft",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An in-depth draft outlining architectural patterns and best practices for creating secure, low-latency REST APIs on top of enterprise relational databases. It details serialization strategies, rate limiting, and optimization pathways using Oracle REST Data Services (ORDS) to construct highly resilient microservices backends."
+    }
+  ]
+}

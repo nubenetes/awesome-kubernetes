@@ -1,0 +1,124 @@
+{
+  "okf_version": "0.3",
+  "slug": "ai-eng-app-frameworks",
+  "title": "AI Engineering: App Frameworks",
+  "dimension": "AI",
+  "url": "https://nubenetes.com/ai-eng-app-frameworks/",
+  "resource_count": 8,
+  "fresh_2025_2026_count": 8,
+  "top_tags": [
+    "[EMERGING]",
+    "[MCP]",
+    "[RAG]"
+  ],
+  "resources": [
+    {
+      "title": "Haystack by deepset",
+      "url": "https://haystack.deepset.ai",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Modular open-source orchestration framework for production hybrid search and customizable RAG pipelines."
+    },
+    {
+      "title": "LangChain and LangGraph Documentation",
+      "url": "https://python.langchain.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Industry-wide Python/TypeScript framework for stateful agent graphs, tool orchestration, and RAG pipelines."
+    },
+    {
+      "title": "LangGraph Runtime v1.2.25",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.2.25",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Fixes live tool-event streaming via stream_mode='tools' and ensures deterministic message ID assignment prior to checkpoint persistence."
+    },
+    {
+      "title": "LlamaIndex Documentation",
+      "url": "https://docs.llamaindex.ai",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[RAG]"
+      ],
+      "summary": "Data-framework specializing in document ingestion, agentic RAG workflows, and structured knowledge indexing."
+    },
+    {
+      "title": "Model Context Protocol (MCP) Specification",
+      "url": "https://modelcontextprotocol.io",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[MCP]"
+      ],
+      "summary": "Open standard connecting AI applications and agents to external tools, APIs, and data sources."
+    },
+    {
+      "title": "Pydantic AI v2.79.0",
+      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.79.0",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[MCP]"
+      ],
+      "summary": "Major feature release introducing media size limits, file conversion, MCP lazy connections, durable CodeMode replay guards, and Pax plan/fork modes."
+    },
+    {
+      "title": "PydanticAI Official Documentation",
+      "url": "https://ai.pydantic.dev",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Model-agnostic Python agent framework built by the Pydantic team with type-safe outputs and native OTel tracing."
+    },
+    {
+      "title": "Qdrant Vector Database Documentation",
+      "url": "https://qdrant.tech/documentation",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[RAG]"
+      ],
+      "summary": "High-performance Rust vector search engine supporting hybrid dense/sparse queries and payload filtering."
+    }
+  ]
+}

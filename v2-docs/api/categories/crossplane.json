@@ -1,0 +1,158 @@
+{
+  "okf_version": "0.3",
+  "slug": "crossplane",
+  "title": "Crossplane",
+  "dimension": "Hardened Infrastructure",
+  "url": "https://nubenetes.com/crossplane/",
+  "resource_count": 11,
+  "fresh_2025_2026_count": 3,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[EMERGING]"
+  ],
+  "resources": [
+    {
+      "title": "Crossplane v2.4.4 Security and Patch Release",
+      "url": "https://github.com/crossplane/crossplane/releases/tag/v2.4.4",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Security and bug-fix release for Crossplane v2.4 enforcing XR composition scope checks, tightening provider ServiceAccount RBAC bindings, and updating dependencies."
+    },
+    {
+      "title": "upbound/platform-ref-multi-k8s: Upbound's reference platform for multi-cloud' Kubernetes with Crossplane",
+      "url": "https://github.com/upbound/platform-ref-multi-k8s",
+      "year": "2023",
+      "stars": 1,
+      "gh_stars": 66,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A blueprint repository illustrating standard compositions and platform-ref layouts for deploying multi-cloud Kubernetes clusters using Crossplane. Provides direct, working configurations for credential partitioning, identity federation, and modular configuration hierarchies that conform to the Upbound control plane architecture."
+    },
+    {
+      "title": "faun.pub: Defining Infrastructure Declaratively with Crossplane",
+      "url": "https://faun.pub/defining-infrastructure-declaratively-with-crossplane-eb9e0a98ae38?gi=607761826ea1",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for faun.pub: Defining Infrastructure Declaratively with Crossplane covering Introduction in Crossplane (faun.pub)."
+    },
+    {
+      "title": "itnext.io: GitOpsify Cloud Infrastructure with Crossplane and Flux",
+      "url": "https://itnext.io/gitopsify-cloud-infrastructure-with-crossplane-and-flux-d605d3043452?gi=1b38e5cb271b",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: GitOpsify Cloud Infrastructure with Crossplane and Flux covering Introduction in Crossplane (itnext.io)."
+    },
+    {
+      "title": "itnext.io: Why do developers find Kubernetes so hard?",
+      "url": "https://itnext.io/why-do-developers-find-kubernetes-hard-6532e8d6ce7f?gi=40eb61ef0050",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Why do developers find Kubernetes so hard? covering Introduction in Crossplane (itnext.io)."
+    },
+    {
+      "title": "crossplane.io",
+      "url": "https://www.crossplane.io",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The official portal for Crossplane, a CNCF incubating framework that extends the Kubernetes API to manage external cloud infrastructure. By transforming Kubernetes clusters into universal control planes, Crossplane allows platform teams to orchestrate cloud databases, VPCs, and serverless resources using custom resources (CRDs) and declarative YAML, standardizing cloud platform automation."
+    },
+    {
+      "title": "Crossplane: A Kubernetes Control Plane to Roll Your Own PaaS",
+      "url": "https://thenewstack.io/crossplane-a-kubernetes-control-plane-to-roll-your-own-paas",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Describes the strategic value proposition of leveraging Crossplane to design highly tailored, enterprise-grade internal Platform-as-a-Service (PaaS) engines. Explains how platform teams can abstract away raw cloud-provider APIs, presenting developers with simplified, customized APIs (Compositions) that ensure automated compliance and operational consistency."
+    },
+    {
+      "title": "Presentation: YAML your cloud",
+      "url": "https://docs.google.com/presentation/d/1IZXCiQl_NUawHMvKJANCG2_LIBZseUpY-XyPjlghj9E/edit",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A technical slide-deck detailing how to leverage Crossplane to declare cloud infrastructure purely using Kubernetes-native YAML. It covers custom resource definitions (CRDs), dynamic provider integration, resource composition layers, and best practices for architectural abstractions to decouple infrastructure definitions from vendor-specific formats."
+    },
+    {
+      "title": "symphony.is: Crossplane - The New Kid in Town",
+      "url": "https://symphony.is/blog/crossplane---the-new-kid-in-town-",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Provides a high-level overview of Crossplane's architectural architecture compared to traditional static provisioning tools like Terraform. Highlights the advantages of continuous reconciliation loops that prevent configuration drift and promote dynamic state enforcement across heterogeneous cloud infrastructures."
+    },
+    {
+      "title": "Crossplane as an OpenShift Operator to manage and provision cloud-native services",
+      "url": "https://blog.crossplane.io/crossplane-openshift-operator-cloud-native-services",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Documents the operational integration of Crossplane as a certified Red Hat OpenShift Operator. It highlights how Enterprise Platform Engineers can leverage OpenShift's native RBAC, security context constraints, and Operator Lifecycle Manager (OLM) to safely orchestrate multi-cloud infrastructure directly from Red Hat deployments, enabling compliant developer self-service."
+    },
+    {
+      "title": "Crossplane, a Universal Control Plane API for Cloud Computing",
+      "url": "https://www.infoq.com/news/2019/01/upbound-crossplane",
+      "year": "2019",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Features the initial release and architectural goals of Crossplane as a universal control plane API designed to transcend traditional Infrastructure as Code (IaC) architectures. Discusses the early-stage vision of running custom resource definitions in Kubernetes to manage heterogeneous cloud providers, establishing the foundation of modern Platform Engineering."
+    }
+  ]
+}

@@ -1,0 +1,303 @@
+{
+  "okf_version": "0.3",
+  "slug": "faq",
+  "title": "FAQ",
+  "dimension": "Architectural Foundations",
+  "url": "https://nubenetes.com/faq/",
+  "resource_count": 22,
+  "fresh_2025_2026_count": 0,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[LEGACY]",
+    "[GUIDE]"
+  ],
+  "resources": [
+    {
+      "title": "clickittech.com: Microservices vs Monolith 🌟",
+      "url": "https://www.clickittech.com/devops/microservices-vs-monolith",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An analytical trade-off comparison between modern microservices and traditional monolithic architectures. It guides decision-makers through evaluation metrics such as deployment velocity, database sharing challenges, operational complexity, and infrastructure expenses, helping teams choose the most sustainable pattern for their organizational maturity."
+    },
+    {
+      "title": "dev.to: Microservice Roadmap",
+      "url": "https://dev.to/mattqafouri/microservice-roadmap-4mci",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "A structured educational roadmap highlighting the developmental journey to master microservices. It lists key technologies and conceptual milestones, including domain-driven design (DDD), containerization, event-driven architectures, API Gateways, distributed tracing with OpenTelemetry, and CI/CD pipelines."
+    },
+    {
+      "title": "k21academy.com: Monolithic vs Microservices – Difference, Advantages & Disadvantages",
+      "url": "https://k21academy.com/kubernetes/monolithic-vs-microservices",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A comprehensive introductory comparative analysis of monolithic and microservices structures. It details deployment mechanics, system modularity, scaling challenges, and runtime isolation properties. It details concrete Kubernetes constructs like pods and namespaces that help isolate microservices in a shared physical cluster."
+    },
+    {
+      "title": "thenewstack.io: Microservices: Align the Pain with the Solution",
+      "url": "https://thenewstack.io/microservices-align-the-pain-with-the-solution",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A pragmatic critique on microservice adoption, warning against premature architectural splitting. It urges engineering leads to identify concrete architectural pain points—like independent scaling bottlenecks or delivery team coordination failures—before shifting from a monolith, ensuring microservices are adopted to solve proven problems rather than follow trends."
+    },
+    {
+      "title": "cybercoders.com: What Hiring Managers look for in a Full Stack Developer",
+      "url": "https://www.cybercoders.com/insights/what-hiring-managers-look-for-in-a-full-stack-developer",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A market intelligence report surveying hiring requirements for full stack engineering roles. It maps out key technical benchmarks such as comfort with distributed system paradigms, experience with container systems like Docker/Kubernetes, and familiarity with cloud platforms, alongside essential communication and agile development competencies."
+    },
+    {
+      "title": "Should I Use A Microservices Architecture? What about the UI? 🌟",
+      "url": "https://www.jamesmichaelhickey.com/microservices-architecture",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An analytical essay exploring the integration patterns of frontends within microservice environments. It addresses the common pitfall of scaling backend services while keeping a monolithic UI, introducing alternative patterns like Micro-frontends and Backend-for-Frontends (BFF) to ensure organizational alignment and independent deployments."
+    },
+    {
+      "title": "thenewstack.io: Choosing Between Container-Native and Container-Ready Storage 🌟",
+      "url": "https://thenewstack.io/choosing-between-container-native-and-container-ready-storage",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A structural comparison between container-native and container-ready storage systems for Kubernetes. It explains how container-native storage operates inside the orchestration engine using CSI (Container Storage Interface), offering dynamic scaling and pod-level isolation, whereas container-ready options rely on enterprise external SAN/NAS storage arrays mapped to Kubernetes nodes."
+    },
+    {
+      "title": "acloudguru.com: What is lift and shift cloud migration?",
+      "url": "https://www.pluralsight.com/resources/blog/business-and-leadership/what-is-lift-and-shift-cloud-migration",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "A lift-and-shift migration strategy involves rehosting legacy applications directly in the cloud with minimal structural modification. While this approach minimizes initial migration time and risk, it fails to exploit cloud-native features such as auto-scaling and managed services, often leading to inflated operating costs. The resource serves as a guide for planning evolutionary cloud strategies post-migration."
+    },
+    {
+      "title": "contino.io: How to Make Enterprise Container Strategies That Last (Part One)",
+      "url": "https://www.contino.io/insights/how-to-make-enterprise-container-strategies-that-last-part-one",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An enterprise-focused strategic guide detailing how to design durable container adoption initiatives. It emphasizes aligning developer enablement with platform engineering teams, setting up proper governance models, and establishing realistic operational metrics, ensuring organization-wide Kubernetes migrations don't stall due to cultural friction."
+    },
+    {
+      "title": "devopsdigest.com: CI/CD Deployments: How to Expedite Across a Kubernetes Environment With DevOps Orchestration",
+      "url": "https://www.devopsdigest.com/cicd-deployments-how-to-expedite-across-a-kubernetes-environment-with-devops-orchestration",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Accelerating release cycles in Kubernetes environments requires modernizing the CI/CD pipeline with cloud-native orchestration techniques. By automating build, test, and container promotion workflows, teams can minimize deployment errors and configuration drift. The focus is on implementing progressive delivery strategies such as canary and blue-green deployments to de-risk production releases."
+    },
+    {
+      "title": "hazelcast.com: Where Is My Cache? Architectural Patterns for Caching Microservices 🌟",
+      "url": "https://hazelcast.com/blog/architectural-patterns-for-caching-microservices",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Caching in distributed microservices architectures requires balancing performance against data consistency. This guide explores multiple caching topologies, comparing client-side caching, sidecar-based caches, and distributed caching tiers. It highlights key trade-offs between architectural complexity, network latency, and cache invalidation strategies in high-throughput microservices environments."
+    },
+    {
+      "title": "dev.to: When are microservices appropriate?",
+      "url": "https://dev.to/tngeene/when-are-microservices-appropriate-g2n",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "While microservices offer unparalleled scaling and organizational autonomy, they introduce significant operational overhead and complexity. This framework provides clear criteria for evaluating when to decompose a monolithic architecture, focusing on team size, system complexity, and independent scaling needs. Successful execution relies on aligning microservices deployment with organizational structure and business capability boundaries."
+    },
+    {
+      "title": "developers.redhat.com: Why Kubernetes native instead of cloud native? 🌟",
+      "url": "https://developers.redhat.com/blog/2020/04/08/why-kubernetes-native-instead-of-cloud-native",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Kubernetes-native applications go beyond merely running on containers; they are specifically compiled, packaged, and optimized to consume the Kubernetes API directly. This paradigm shift utilizes custom resource definitions (CRDs) and operator patterns to achieve deep platform integration, enabling smarter autoscaling and self-healing behaviors. Choosing Kubernetes-native architectures ensures maximum platform efficiency, though it increases vendor-coupling to the orchestrator."
+    },
+    {
+      "title": "infoq.com: Pitfalls and Patterns in Microservice Dependency Management",
+      "url": "https://www.infoq.com/articles/pitfalls-patterns-microservice-dependency-management",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A technical critique addressing dependency management failures in complex microservice topologies. It examines cascading failure patterns, distributed monolith anti-patterns, and over-coupling. The article presents solid remediation patterns including API versioning strategies, consumer-driven contracts, and loose asynchronous messaging designs."
+    },
+    {
+      "title": "From monolith to containers: How Verizon containerized legacy applications on OpenShift 🌟",
+      "url": "https://www.youtube.com/watch?v=Q6i0LK4vHsU",
+      "year": "2019",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "This real-world enterprise case study details Verizon's migration journey from a legacy monolithic architecture to containerized workloads on Red Hat OpenShift. It highlights practical strategies for managing stateful applications, addressing legacy security constraints, and overcoming organizational resistance. The resulting deployment demonstrates how automated orchestration accelerates feature delivery and improves cluster utilization."
+    },
+    {
+      "title": "History of Microservices",
+      "url": "https://docs.google.com/presentation/d/1DFy4ZZdsK2ftREetv_f52E-caZXOGX6GvgzGQlfSLfE/edit?usp=sharing",
+      "year": "2019",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "Tracing the architectural evolution from legacy service-oriented architectures (SOA) to lightweight microservices reveals the driving forces behind contemporary software design. This historical overview contextualizes the shifting demands for rapid delivery, horizontal scaling, and domain-driven design. It demonstrates how infrastructure advancements like containerization catalyzed the widespread adoption of decoupled services."
+    },
+    {
+      "title": "Adoption of Cloud-Native Architecture, Part 1: Architecture Evolution and Maturity",
+      "url": "https://www.infoq.com/articles/cloud-native-architecture-adoption-part1",
+      "year": "2018",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "Transitioning to cloud-native architectures demands a phased evolution from legacy monolithic codebases to distributed, dynamically orchestrated workloads. This architectural guide outlines a clear maturity framework, mapping the progression of configuration, state, and messaging layers. Organizations must balance technical debt reduction with the adoption of platform capabilities like service meshes and managed runtimes."
+    },
+    {
+      "title": "blog.risingstack.com: Designing a Microservices Architecture for Failure",
+      "url": "https://blog.risingstack.com/designing-microservices-architecture-for-failure",
+      "year": "2018",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Architecting microservices requires planning for inevitable network, hardware, and downstream dependency failures. This analysis outlines essential resiliency patterns, such as circuit breakers, retries with exponential backoff, and graceful degradation strategies. Implementing these patterns prevents cascading failures and maintains systemic availability under high-load or degraded operational states."
+    },
+    {
+      "title": "shekhargulati.com: Service Discovery for Modern Distributed Applications",
+      "url": "https://shekhargulati.com/2018/08/01/week-1-service-discovery-for-modern-distributed-applications",
+      "year": "2018",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An educational deep dive exploring service registry and dynamic service discovery mechanisms in distributed environments. It contrasts client-side discovery models (e.g., Netflix Eureka) with server-side proxy models (e.g., Kubernetes DNS and Envoy proxying), explaining how network addressing abstraction ensures decoupled, resilient microservices routing."
+    },
+    {
+      "title": "dzone: 10 Commandments of Microservice Decomposition 🌟",
+      "url": "https://dzone.com/articles/10-commandments-on-microservice-decomposition",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for dzone: 10 Commandments of Microservice Decomposition 🌟 covering Migration Styles. Lift and Shift Cloud Migration Strategy in Faq (dzone.com)."
+    },
+    {
+      "title": "Dzone: Programming Styles Compared: Spring Framework vis-a-vis Eclipse MicroProfile' 🌟🌟",
+      "url": "https://dzone.com/articles/programming-styles-spring-boot-vis-a-vis-with-ecli",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and architectural reference for Dzone: Programming Styles Compared: Spring Framework vis-a-vis Eclipse MicroProfile' 🌟🌟 in the Faq ecosystem (dzone.com)."
+    },
+    {
+      "title": "dzone: The Best Cloud Migration Approach: Lift-And-Shift, Replatform, Or' Refactor?",
+      "url": "https://dzone.com/articles/the-best-cloud-migration-approach-lift-and-shift-r",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for dzone: The Best Cloud Migration Approach: Lift-And-Shift, Replatform, Or' Refactor? covering Migration Styles. Lift and Shift Cloud Migration Strategy in Faq (dzone.com)."
+    }
+  ]
+}

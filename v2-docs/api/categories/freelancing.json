@@ -1,0 +1,520 @@
+{
+  "okf_version": "0.3",
+  "slug": "freelancing",
+  "title": "Freelancing",
+  "dimension": "Career & Industry",
+  "url": "https://nubenetes.com/freelancing/",
+  "resource_count": 38,
+  "fresh_2025_2026_count": 17,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[DRP-RESILIENCE]",
+    "[GUIDE]",
+    "[SOVEREIGN-EU]"
+  ],
+  "resources": [
+    {
+      "title": "adeva",
+      "url": "https://adevait.com",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An exclusive network of vetted tech leaders and developers aimed at building distributed engineering units. The platform supports gender diversity initiatives in technology and offers strategic remote advisory services. Live grounding establishes its strength in supplying talent to scaling digital enterprises."
+    },
+    {
+      "title": "arc - formerly codementor",
+      "url": "https://arc.dev",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Formerly known as Codementor, Arc specializes in matching software developers with mentorship and remote work opportunities. The platform facilitates direct knowledge transfer alongside enterprise recruiting. Live grounding shows robust integration of AI career-guidance tools alongside traditional freelance pipelines."
+    },
+    {
+      "title": "BairesDev",
+      "url": "https://www.bairesdev.com/join-us",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "One of the largest nearshore software development outsourcing firms in Latin America. It leverages massive talent pools to build highly specialized, time-zone-aligned agile engineering teams. Live grounding shows significant expansion in supplying nearshore engineers for high-complexity AI initiatives."
+    },
+    {
+      "title": "certace",
+      "url": "https://a-connect.com",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "A high-end freelance network (formerly Certace, now part of the wider a-connect ecosystem) matching specialized business analysts and project managers with corporate clients. Live grounding shows a rigorous vetting structure that bridges traditional management consulting with agile project execution."
+    },
+    {
+      "title": "contractortaxation.com/contracting-in-spain",
+      "url": "https://contractortaxation.com/contracting-in-spain",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]",
+        "[GUIDE]"
+      ],
+      "summary": "A tactical resource breaking down contractor taxation, social security requirements, and corporate setups in Spain. Useful for foreign engineers seeking to establish legal compliance while maximizing net income. Live grounding confirms the accuracy of its tax-rate tables and structural options under Spanish law."
+    },
+    {
+      "title": "crossover",
+      "url": "https://www.crossover.com",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An enterprise-grade talent matching platform designed for long-term, high-compensation remote roles. It implements standardized testing and rigorous qualification procedures. Live grounding validates its position as a high-density, metrics-driven remote staffing solution for scale-ups and global tech conglomerates."
+    },
+    {
+      "title": "freelance.es",
+      "url": "https://freelance.es",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A dedicated digital portal and community framework supporting freelance professionals in Spain. It offers administrative guides, legal protection updates, and billing services. Live grounding identifies it as a highly reliable resource for navigating complex 'autónomo' tax structures and compliance checks."
+    },
+    {
+      "title": "freelancer 🌟",
+      "url": "https://www.freelancer.com",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Global platform cataloging remote engineering resource pipelines. Offers transactional milestone frameworks and structured API tooling to help engineering management source specialized technical talent on demand."
+    },
+    {
+      "title": "hellobonsai",
+      "url": "https://www.hellobonsai.com",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An all-in-one suite of business tools designed to manage freelance operations including invoicing, contracting, proposals, and accounting. It drastically reduces administrative overhead for independent consultants. Live grounding emphasizes its status as an essential utility for modern solopreneurs."
+    },
+    {
+      "title": "lorem",
+      "url": "https://www.storetasker.com",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A specialized marketplace (operating as Storetasker) that links freelance Shopify developers and e-commerce technical professionals with brands. It streamlines micro-contracting, escrow payments, and technical feedback. Live grounding indicates highly optimized workflows specifically tailored for e-commerce tech stacks."
+    },
+    {
+      "title": "paystream.co.uk: What is an umbrella company?",
+      "url": "https://www.paystream.co.uk/helphub/umbrella/getting-started/what-is-an-umbrella-company",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "An essential guide clarifying the regulatory framework of UK Umbrella Companies under IR35 tax legislation. It explains employer payroll obligations, PAYE calculations, and tax-efficient strategies. Live grounding confirms its vital role as an educational reference for engineers operating in the UK contract market."
+    },
+    {
+      "title": "scalablepath",
+      "url": "https://www.scalablepath.com",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A high-touch technical recruitment platform that matches vetted software developers with specialized enterprise projects. It provides comprehensive technical screening and onboarding workflows. Live grounding confirms its focus on building customized cross-functional remote engineering teams."
+    },
+    {
+      "title": "soshace",
+      "url": "https://soshace.com",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A curated remote work platform targeting web developers, specifically focusing on React, Angular, and Node.js engineers. It offers transparent vetting and direct client-to-developer contracts. Live grounding emphasizes its utility for medium-sized businesses seeking rapid frontend scaling."
+    },
+    {
+      "title": "speedlancer",
+      "url": "https://speedlancer.com",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An on-demand freelance marketplace designed to deliver highly segmented tasks with rapid turnaround times. Its architecture splits complex projects into discrete, concurrent deliverables. Live grounding demonstrates its niche in fast-turnaround creative and technical operations."
+    },
+    {
+      "title": "turing",
+      "url": "https://turing.com",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An AI-powered talent acquisition engine that sources, screens, and manages remote developers globally. Its deep vetting pipeline covers systems architecture, algorithmic efficiency, and soft skills. Live grounding reveals significant market expansion in matching engineers with generative AI training workloads."
+    },
+    {
+      "title": "umbrellaselector.com/Spain",
+      "url": "https://umbrellaselector.com/Spain",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]",
+        "[GUIDE]"
+      ],
+      "summary": "A specialized lookup and compliance advisory engine for umbrella companies operating within the Spanish labor law framework. It helps expatriates and local contractors legally bypass high corporate registration costs. Live grounding highlights the tool as a baseline for navigating complex Spanish payroll environments."
+    },
+    {
+      "title": "worksome",
+      "url": "https://www.worksome.com",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A specialized platform dedicated to managing the compliance, invoicing, and tax liabilities of freelance workforces. It simplifies cross-border payments and contractor verification workflows. Live grounding showcases its extensive utility for HR compliance departments under shifting labor regulations."
+    },
+    {
+      "title": "Acento: Cooperativa de freelance",
+      "url": "https://acentocoop.es",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A cooperative platform in Spain designed to let freelance professionals pool resources, bill clients legally, and manage tax requirements without having to maintain a costly self-employed registration status."
+    },
+    {
+      "title": "calculadora.malt.es",
+      "url": "https://calculadora.malt.es",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "A calculator tool built by Malt Spain that helps freelancers estimate their daily rate (Tasa Diaria Media - TDM) based on localized experience, tech stack, and location. Ideal for software developers transitioning to contracting to properly assess market value and negotiate sustainable client contracts."
+    },
+    {
+      "title": "codementor",
+      "url": "https://www.codementor.io",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A global on-demand peer-to-peer mentoring platform for software engineers. It facilitates live 1-on-1 code reviews, architectural debugging sessions, and technical freelancing options by connecting developers with seasoned experts in real time."
+    },
+    {
+      "title": "declarando.es",
+      "url": "https://declarando.es",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A dedicated tax-management and automated accounting platform engineered for Spanish freelancers. It leverages algorithmic optimizations to automate VAT and personal income tax returns, maximizing deductible business expenses dynamically."
+    },
+    {
+      "title": "guru",
+      "url": "https://www.guru.com",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A long-standing general freelancing marketplace connecting businesses with millions of global freelancers across programming, design, and translation. Features integrated escrow accounts and custom billing configurations for secure client transactions."
+    },
+    {
+      "title": "peopleperhour",
+      "url": "https://www.peopleperhour.com",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A UK-focused global freelance platform featuring a hybrid system of hourly gigs and custom project bids. Includes robust workspace tracking tools and multi-currency billing engines optimized for localized business engagements."
+    },
+    {
+      "title": "toptal",
+      "url": "https://www.toptal.com",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An elite, highly selective talent marketplace matching the top three percent of freelance software developers, designers, and project managers globally. Features rigorous testing and English-proficiency validation to guarantee top-tier delivery for complex enterprise platforms."
+    },
+    {
+      "title": "truelancer",
+      "url": "https://www.truelancer.com",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A global freelance marketplace catering to cost-efficient development services, design, and content creation. Widely utilized for rapid prototyping and quick, transactional dev workloads where cost minimization is the principal objective."
+    },
+    {
+      "title": "upper 🌟",
+      "url": "https://upper.co",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An exclusive, curated recruitment marketplace designed to match top-tier engineering talent with premium contracting engagements globally. It handles identity verification, technical screening, and payment processing to secure highly qualified engagements."
+    },
+    {
+      "title": "yeeply 🌟",
+      "url": "https://yeeply.com",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A curated global matching marketplace that connects enterprises with certified mobile and web development teams or independent contractors. Its strict vetting process and automated project management assurance reduce execution risk for mid-to-large software projects."
+    },
+    {
+      "title": "billin.net: Cómo ser freelance en España en 2022",
+      "url": "https://www.billin.net/blog/como-ser-freelance",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A comprehensive operational roadmap detailing the step-by-step process of registering as a freelance professional in Spain. It addresses tax filings (models 036, 130, 303), municipal licensing, digital signatures, and invoicing norms."
+    },
+    {
+      "title": "cincodias.elpais.com: El teletrabajo impulsa la oferta de ‘freelance’",
+      "url": "https://cincodias.elpais.com/cincodias/2022/02/08/fortunas/1644336556_587972.html",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A business news report outlining how the global shift to remote work has accelerated the demand for independent, highly specialized technical contractors. Focuses on the transition from localized physical staffing to borderless talent pools."
+    },
+    {
+      "title": "marinaaisa.com: Trabajar en remoto desde España como 'contractor'",
+      "url": "https://marinaaisa.com/es/blog/contractor-eeuu-espana",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An engineering-focused personal guide on working remotely from Spain as a contractor for United States entities. Covers dual-taxation avoidance strategies, W-8BEN form management, invoice processes, and structural solutions for managing foreign currency exposure in USD."
+    },
+    {
+      "title": "xataka.com: La Seguridad Social crea una app móvil para gestionar la nueva cuota de autónomos: permitirá cambiar de tramo mensualmente",
+      "url": "https://www.xataka.com/pro/seguridad-social-crea-app-movil-para-gestionar-nueva-cuota-autonomos-permitira-cambiar-tramo-mensualmente-ingresos",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Reporting on the official Spanish Social Security app designed to manage the updated real-income-based contribution system. It describes the integration of digital tools that allow freelancers to dynamically adjust their monthly insurance brackets based on real-time net earnings."
+    },
+    {
+      "title": "autonomosyemprendedor.es: Los autónomos no sólo deben presentar el IVA en octubre, hay más obligaciones tributarias este mes",
+      "url": "https://www.autonomosyemprendedor.es/articulo/finanzas-personales/autonomos-solo-deben-presentar-iva-octubre-mas-obligaciones-tributarias-mes/20210927125637025167.html",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A tax-compliance guide warning Spanish independent contractors of their extensive third-quarter fiscal obligations, beyond standard VAT reporting. Covers personal income tax payments and withholding statements, which are crucial for maintaining compliance and preventing administrative fines."
+    },
+    {
+      "title": "blog.xolo.io: ¿Es rentable ser autónomo en España?",
+      "url": "https://blog.xolo.io/es/es-rentable-ser-aut%C3%B3nomo-en-espa%C3%B1a",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A financial breakdown comparing freelance gross earnings against the net income available after local taxes, insurance contributions, and overheads. It provides practical equations and simulation scenarios for software developers deciding whether to transition from employee to contractor status."
+    },
+    {
+      "title": "diariocordoba.com: «Ser autónomo en España sigue siendo una profesión de riesgo»",
+      "url": "https://www.diariocordoba.com/cordoba-ciudad/2021/12/26/autonomo-espana-sigue-profesion-riesgo-61023753.html",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An opinion piece analyzing the socio-economic and regulatory hurdles faced by independent professionals in Spain. It contrasts high fiscal pressure and flat tax contribution requirements against the relative ease and incentives provided in neighboring European economies."
+    },
+    {
+      "title": "genbeta.com: Siete webs (explicadas a fondo) donde encontrar trabajo freelance o autónomo por si te niegas a volver a la oficina",
+      "url": "https://www.genbeta.com/web/siete-webs-explicadas-a-fondo-donde-encontrar-trabajo-freelance-autonomo-te-niegas-a-volver-a-oficina",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "In-depth technical guide outlining seven crucial websites for discovering remote contracting and freelancing opportunities in Europe. It analyzes platform monetization strategies, vetting procedures, and payout structures, helping remote workers build reliable business strategies without office commutes."
+    },
+    {
+      "title": "linkedin/pulse: Is France the European El Dorado for Freelancing?",
+      "url": "https://www.linkedin.com/pulse/france-european-el-dorado-freelancing-quentin-debavelaere",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "A socio-economic exploration of the rising popularity of IT freelancing in France. It highlights the shifting landscape from traditional consulting firms to independent contracting, discussing the growth of dedicated legal structures, digital matching marketplaces, and regional developer density."
+    },
+    {
+      "title": "youtube: Freelance vs Empleo como Programador | midulive",
+      "url": "https://www.youtube.com/watch?v=81VnO4puNkg",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "A high-impact video discussion by midudev comparing life as an independent freelance developer versus stable corporate employment. It evaluates financial structures, work-life boundaries, operational freedoms, and risk profile trade-offs."
+    },
+    {
+      "title": "¿Informático explotado en una consultora? Las webs para ‘freelances’ te salvarán la vida",
+      "url": "https://www.elconfidencial.com/tecnologia/2018-05-12/informatico-freelance-carnica-freelancer-yeeply_1562518",
+      "year": "2018",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An analytical article pointing out how Spanish IT professionals are leveraging modern freelancing platforms to escape low-paying consulting firms. It introduces freelancing as a viable career transition strategy to achieve fair billing rates, autonomous project selections, and healthier work-life integration."
+    }
+  ]
+}

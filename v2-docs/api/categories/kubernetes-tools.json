@@ -1,0 +1,689 @@
+{
+  "okf_version": "0.3",
+  "slug": "kubernetes-tools",
+  "title": "Kubernetes Tools",
+  "dimension": "Architectural Foundations",
+  "url": "https://nubenetes.com/kubernetes-tools/",
+  "resource_count": 649,
+  "fresh_2025_2026_count": 343,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[DE FACTO STANDARD]",
+    "[LEGACY]",
+    "[EMERGING]",
+    "[ENTERPRISE-STABLE]",
+    "[GUIDE]",
+    "[DRP-RESILIENCE]",
+    "[EBPF]"
+  ],
+  "resources": [
+    {
+      "title": "github.com/portainer/portainer",
+      "url": "https://github.com/portainer/portainer",
+      "year": "2017",
+      "stars": 5,
+      "gh_stars": 38714,
+      "gh_license": "Zlib",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Portainer is a container management application that simplifies configuration and monitoring of multi-engine container environments, including Kubernetes. Featuring an intuitive web interface, it lowers the operational barrier for developers and sysadmins, facilitating application delivery and role-based access control."
+    },
+    {
+      "title": "K9s - Kubernetes CLI To Manage Your Clusters In Style!",
+      "url": "https://github.com/derailed/k9s",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 34901,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "K9s is a widely adopted terminal UI that provides live metrics, log streams, and interactive Shell access inside Kubernetes workloads. It transforms long debugging processes into rapid, keyboard-driven navigation, significantly reducing operational toil. Its integrated resource tracking, RBAC validation screens, and metric charts make it a vital tool for site reliability engineers."
+    },
+    {
+      "title": "Authelia 🌟",
+      "url": "https://github.com/authelia/authelia",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 28049,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Authelia is an open-source authentication and authorization server providing single sign-on (SSO) for applications behind reverse proxies. It supports multi-factor authentication (MFA), dynamic security policies, and user management, offloading auth logic from backend systems."
+    },
+    {
+      "title": "Floci - An AWS Local Emulator Alternative",
+      "url": "https://github.com/floci-io/floci",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 27472,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An active and highly performant local alternative to localstack. Emulates AWS cloud service behavior locally using specialized lightweight container footprints."
+    },
+    {
+      "title": "SigNoz: Open source Application Performance Monitoring (APM) & Observability' tool 🌟",
+      "url": "https://github.com/SigNoz/signoz",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 27334,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A massive open-source APM and observability platform natively integrated with OpenTelemetry. Tracks telemetry, trace spans, metrics, and application logs in a unified, high-performance UI backed by ClickHouse. Widely recognized as a major open-source competitor to Datadog."
+    },
+    {
+      "title": "kubectx + kubens: : Power tools for kubectl🌟🌟",
+      "url": "https://github.com/ahmetb/kubectx",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 19807,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Highly optimized command-line utilities for switching context configurations and namespaces inside kubectl. Indispensable for multi-cluster environments, they radically optimize developer productivity and prevent accidental target execution via clear interactive lists."
+    },
+    {
+      "title": "apache/dolphinscheduler: Apache DolphinScheduler 🌟",
+      "url": "https://github.com/apache/dolphinscheduler",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 14309,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Apache DolphinScheduler is a highly scalable, distributed workflow visualization scheduler tailored for modern big data and machine learning architectures on Kubernetes. It enables enterprise operators to manage complex data dependency DAGs via drag-and-drop interfaces and robust API control. Its native integration with containerized engines like Spark, Flink, and MapReduce makes it an enterprise favorite."
+    },
+    {
+      "title": "nicolaka/netshoot",
+      "url": "https://github.com/nicolaka/netshoot",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 10773,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Netshoot stands as the preeminent diagnostic container containerizing a massive suite of network troubleshooting binaries like tcpdump, tshark, and iperf. Designed to be injected directly as an ephemeral debugging container, it bypasses the constraints of distroless or minimal application pods. It is highly valued by system administrators for executing low-level network packet analyses without mutating running configurations."
+    },
+    {
+      "title": "bridgecrewio/checkov: Policy-as-Code Static Analysis for Terraform",
+      "url": "https://github.com/bridgecrewio/checkov",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 9127,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[IAC]",
+        "[SECURITY]",
+        "[TERRAFORM]"
+      ],
+      "summary": "Graph-based static code analysis tool for Infrastructure as Code with over 1,000 built-in CIS, NIST, and cloud security policies for Terraform, Terraform Plan JSON, Bicep, and Kubernetes."
+    },
+    {
+      "title": "collabnix.github.io/kubetools 🌟",
+      "url": "https://collabnix.github.io/kubetools",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An extensive community-driven index of Kubernetes open-source software, CLI wrappers, and development utilities. Acts as a prominent repository of engineering resources, classifying tools by functional domain from development platforms to production monitoring."
+    },
+    {
+      "title": "Karpenter",
+      "url": "https://karpenter.sh",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Karpenter is a high-performance, Kubernetes-native cluster autoscaler originally developed by AWS and now part of the CNCF. Unlike traditional Cluster Autoscalers that interact with node groups, Karpenter bypasses orchestrator limits to provision customized compute instances directly based on pending pod requirements. This drastically minimizes scheduling latency and optimizes bare-metal/EC2 pricing and spot resource usage."
+    },
+    {
+      "title": "testkube.io 🌟",
+      "url": "https://testkube.io",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LEGACY]"
+      ],
+      "summary": "Testkube is an advanced, Kubernetes-native test execution and orchestration platform. Instead of running tests outside the cluster within legacy CI/CD runners, Testkube executes testing frameworks (Playwright, Postman, JMeter, K6) as native Kubernetes jobs. This keeps test orchestration inside the network perimeter, facilitating secure integration and load testing of microservices."
+    },
+    {
+      "title": "kube-bench 🌟",
+      "url": "https://github.com/aquasecurity/kube-bench",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 8078,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The industry standard tool to check whether Kubernetes clusters are deployed securely according to the Center for Internet Security (CIS) benchmarks. Can be run inside container workloads or directly on node hosts, outputting detailed reports identifying API, TLS, and permissions vulnerabilities."
+    },
+    {
+      "title": "ContainerSSH: Launch containers on demand 🌟🌟",
+      "url": "https://containerssh.io",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An innovative SSH server that dynamically launches temporary sandboxed containers in Kubernetes upon user connection. Excellent for secure bastion hosts, remote development spaces, and terminal interfaces without raw VM exposures. It remains highly active with robust security-centric enterprise support."
+    },
+    {
+      "title": "Pulumi: Infrastructure as Code in Any Programming Language",
+      "url": "https://github.com/pulumi/pulumi",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 25815,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "An open-source, multi-cloud infrastructure platform that enables architects to build, deploy, and manage resources using general-purpose programming languages. Supports TypeScript, Go, Python, C#, and Java, using real language constructs like loops, functions, and standard testing libraries."
+    },
+    {
+      "title": "github.com/Wilfred/difftastic",
+      "url": "https://github.com/Wilfred/difftastic",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": 25487,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Difftastic is a structural diff tool that compares source files based on their abstract syntax trees (ASTs). For platform teams, it filters out noise like formatting shifts in Kubernetes manifests and highlights genuine semantic changes. It dramatically increases review speeds for complex changes."
+    },
+    {
+      "title": "grype: a vulnerability scanner for container images and filesystems",
+      "url": "https://github.com/anchore/grype",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 12400,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A vulnerability scanner for container images and filesystems, renowned for its speed, minimal footprint, and ease of CI/CD integration. It supports multiple vulnerability sources and outputs structured data compatible with enterprise DevSecOps tools. Through 2026, it stands as the industry standard tool for shift-left image security."
+    },
+    {
+      "title": "kubescape",
+      "url": "https://github.com/kubescape/kubescape",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 11847,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "incubating",
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An active CNCF Sandbox tool providing multi-framework configuration scanning, risk analysis, and vulnerability management. It integrates into CI/CD pipelines to ensure continuous verification of compliance frameworks (like CIS and NSA-CISA). Essential for enterprise teams seeking unified security visibility."
+    },
+    {
+      "title": "Nebula",
+      "url": "https://github.com/slackhq/nebula",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 18478,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An ultra-secure, highly scalable overlay networking tool developed by Slack. It utilizes Noise-protocol encryption to link nodes spanning multi-cloud platforms, physical clusters, and home networks. It acts as an exceptionally reliable, high-performance network overlay standard."
+    },
+    {
+      "title": "Kubernetes Janitor",
+      "url": "https://codeberg.org/hjacobs/kube-janitor",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A declarative janitor utility designed to clean up temporary cluster resources based on time-to-live (TTL) rules or custom annotations. Highly utilized in QA/Dev clusters to automatically purge leaked namespaces and test deployments. While migrated to Codeberg, the tool is robust and actively supported for resource hygiene."
+    },
+    {
+      "title": "cdk8s",
+      "url": "https://github.com/cdk8s-team/cdk8s",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 4823,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "sandbox",
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[EMERGING]"
+      ],
+      "summary": "The GitHub repository containing the core source code for CDK8s. It allows developers to model Kubernetes resources as structured code in TypeScript, Python, Java, or Go. It features full support for custom-generated CRDs, letting platform teams build clean, reusable configuration libraries."
+    },
+    {
+      "title": "Meshery",
+      "url": "https://github.com/meshery/meshery",
+      "year": "2019",
+      "stars": 5,
+      "gh_stars": 12133,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "incubating",
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Meshery is a comprehensive multi-service mesh management plane designed to provision, validate, and optimize service mesh infrastructures. Operating as a CNCF project, it supports multiple service mesh architectures from a single portal."
+    },
+    {
+      "title": "github.com/opencontrolplane",
+      "url": "https://github.com/opencontrolplane",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "OpenControlPlane provides abstract control plane frameworks designed to decouple custom APIs from heavy physical compute workloads. Inspired by minimal KCP architectures, it allows API lifecycle orchestration without the operational overhead of managing physical Kubernetes nodes. It is useful for platform teams designing custom APIs."
+    },
+    {
+      "title": "grpc-ecosystem/grpc-gateway: gRPC-Gateway",
+      "url": "https://github.com/grpc-ecosystem/grpc-gateway",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 20012,
+      "gh_license": "BSD-3-Clause",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "gRPC-Gateway is an essential reverse-proxy tool that automatically translates incoming RESTful JSON requests into high-performance gRPC calls. By parsing protobuf service definitions, it maintains single-source API schemas while accommodating heterogeneous web clients. This tool is widely adopted across high-throughput microservice meshes that require seamless external-facing REST APIs."
+    },
+    {
+      "title": "blog.devops.dev: How to use the Kubernetes Resource Recommender tool in a GKE Cluster 🌟",
+      "url": "https://blog.devops.dev/how-to-use-the-kubernetes-resource-recommender-tool-in-a-gke-cluster-ef48a6dea85c?gi=b5f385707d13",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for blog.devops.dev: How to use the Kubernetes Resource Recommender tool in a GKE Cluster 🌟 covering Robusta in Kubernetes Tools (blog.devops.dev)."
+    },
+    {
+      "title": "ramitsurana/awesome-kubernetes: Tools 🌟",
+      "url": "https://github.com/ramitsurana/awesome-kubernetes",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 16130,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An exhaustive resource collection tracking ecosystem projects, documentation, configurations, and utilities. It serves as a comprehensive reference guide for cloud-native architects looking to select vetted tooling across networking, storage, security, and developer platforms."
+    },
+    {
+      "title": "nerdctl 🌟",
+      "url": "https://github.com/containerd/nerdctl",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 10460,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Nerdctl is a Docker-compatible CLI designed specifically for containerd, offering matching CLI experiences (e.g., nerdctl run, nerdctl compose) for non-Docker environments. It supports advanced container features like lazy pulling (e.g., eStargz/soci), rootless execution, IPFS container sharing, and encryption. It acts as a bridge for developers migrating to pure containerd-based systems."
+    },
+    {
+      "title": "NVIDIA/k8s-device-plugin: NVIDIA device plugin for Kubernetes",
+      "url": "https://github.com/NVIDIA/k8s-device-plugin",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 3788,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GPU]"
+      ],
+      "summary": "This specialized DaemonSet exposes physical GPU properties to the local kubelet node manager. Operating as the essential link for hardware-accelerated workloads, it handles task-scheduling configurations and sets device-isolation runtimes so container systems can safely slice and access host GPU hardware."
+    },
+    {
+      "title": "Karmada",
+      "url": "https://github.com/karmada-io/karmada",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 5755,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "graduated",
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An advanced Kubernetes-native multi-cluster management federation engine. Karmada enables seamless scheduling of workloads across diverse clouds and regions, featuring intelligent resource distribution, policy-driven failovers, and unified control planes."
+    },
+    {
+      "title": "Ko: Easy Go Containers 🌟",
+      "url": "https://github.com/ko-build/ko",
+      "year": "2018",
+      "stars": 5,
+      "gh_stars": 8583,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "sandbox",
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[EMERGING]"
+      ],
+      "summary": "A fast, lightweight container image builder custom-tailored for Go applications. ko builds and publishes images without requiring a local Docker daemon, producing secure, minimal distroless-base images by default."
+    },
+    {
+      "title": "github.com/distribution/distribution",
+      "url": "https://github.com/distribution/distribution",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 10670,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "sandbox",
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[EMERGING]"
+      ],
+      "summary": "The Distribution project (formerly Docker Registry) is the foundational codebase implementing the OCI Distribution Specification. It powers the backbone of enterprise image registries worldwide, coordinating reliable, high-performance container manifest storage, replication, and secure transport."
+    },
+    {
+      "title": "stakater/Reloader 🌟",
+      "url": "https://github.com/stakater/Reloader",
+      "year": "2018",
+      "stars": 5,
+      "gh_stars": 10525,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An industry-standard controller that watches configuration changes within ConfigMaps and Secrets. It triggers rolling updates automatically for deployments, statefulsets, and daemonsets to apply dynamic configurations with zero human error."
+    },
+    {
+      "title": "kubevela.io 🌟",
+      "url": "https://kubevela.io",
+      "year": "2020",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "KubeVela is an advanced CNCF-incubating application delivery and multi-cluster orchestrator built upon the Open Application Model (OAM). It decouples application declarations from physical cluster configurations by converting policies and workflows into unified abstractions."
+    },
+    {
+      "title": "open-cluster-management.io",
+      "url": "https://open-cluster-management.io",
+      "year": "2020",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Open Cluster Management (OCM) is a modular, extensible CNCF project designed to orchestrate fleets of Kubernetes clusters at scale. It defines standardized API abstractions for cluster registration, application deployment policies, and compliance management."
+    },
+    {
+      "title": "platformengineering.org/tools/capsule ⭐",
+      "url": "https://platformengineering.org/tools/capsule",
+      "year": "2020",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Capsule provides native multi-tenancy in single Kubernetes clusters by implementing lightweight tenant abstractions. Operating as a custom operator, it manages namespaces without replacing standard Kubernetes APIs or creating separate control planes. It is highly valued for enforcing governance limits in shared enterprise platforms."
+    },
+    {
+      "title": "px.dev: Pixie",
+      "url": "https://px.dev",
+      "year": "2020",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[EBPF]"
+      ],
+      "summary": "Pixie is a CNCF-sandbox eBPF-driven observability platform designed to monitor Kubernetes workloads with zero manual code instrumentation. It dynamically gathers telemetry data including network flow and CPU usage profiles by tapping directly into the Linux kernel."
+    },
+    {
+      "title": "shipwright.io",
+      "url": "https://shipwright.io",
+      "year": "2020",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Shipwright is a CNCF Sandbox build framework designed to compile container images directly inside Kubernetes clusters using pluggable build backends like Tekton, Kaniko, and BuildKit. It abstracts image build pipelines behind a unified, declarative Custom Resource API."
+    },
+    {
+      "title": "Kompose (Kubernetes + Compose) 🌟",
+      "url": "https://github.com/kubernetes/kompose",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 10642,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Kompose is the official translation tool for converting Docker Compose files into native Kubernetes manifests. By generating deployments, services, persistent volumes, and ingress resources automatically, it acts as the primary transition bridge to production environments."
+    },
+    {
+      "title": "KFServing 🌟",
+      "url": "https://github.com/kserve/kserve",
+      "year": "2019",
+      "stars": 5,
+      "gh_stars": 6191,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "incubating",
+      "tags": [
+        "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
+        "[GPU]",
+        "[LLM]"
+      ],
+      "summary": "KServe (formerly KFServing) provides a highly performant, serverless machine learning inference platform on Kubernetes. It abstracts raw routing, scaling, and GPU configurations, supporting frameworks like TensorFlow, PyTorch, and ONNX."
+    },
+    {
+      "title": "github.com: Pixie - Instant Kubernetes-Native Application Observability",
+      "url": "https://github.com/pixie-io/pixie",
+      "year": "2020",
+      "stars": 5,
+      "gh_stars": 6551,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "sandbox",
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[EBPF]",
+        "[EMERGING]"
+      ],
+      "summary": "An entry detailing the Pixie platform's open-source repository, which provides automatic kernel-level telemetry extraction using advanced eBPF probes. This allows immediate system-wide analysis of microservice network communications without app modifications."
+    },
+    {
+      "title": "AWS Controllers for Kubernetes (ACK) 🌟",
+      "url": "https://github.com/aws-controllers-k8s/community",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 2627,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Official community hub for AWS Controllers for Kubernetes (ACK). It allows cloud platform engineers to define and manage AWS resources (like RDS databases, S3 buckets, and SQS queues) directly through standard Kubernetes manifests and controllers."
+    },
+    {
+      "title": "anchore/syft",
+      "url": "https://github.com/anchore/syft",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": 9106,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An advanced security tool engineered to generate detailed Software Bill of Materials (SBOM) from container images, file systems, and archives. Syft identifies package structures to track vulnerable subcomponents in modern supply chain governance."
+    },
+    {
+      "title": "kaniko",
+      "url": "https://github.com/GoogleContainerTools/kaniko",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 15749,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[DRP-RESILIENCE]",
+        "[LEGACY]"
+      ],
+      "summary": "Kaniko is an open-source tool developed by Google to build container images from Dockerfiles inside containerized environments (like Kubernetes) without requiring a privileged Docker daemon. It executes each instruction in the Dockerfile entirely in user space, avoiding risky Docker-in-Docker (DinD) security practices. Kaniko remains a de facto standard tool for secure, isolated cloud-native CI/CD build environments."
+    },
+    {
+      "title": "ddosify/ddosify",
+      "url": "https://github.com/getanteon/anteon",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": 8515,
+      "gh_license": "AGPL-3.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Rebranded from Ddosify to Anteon, this is a high-performance, developer-centric network load-testing and observability platform. It allows simulating high concurrency to benchmark REST APIs, HTTP endpoints, and Kubernetes workloads."
+    },
+    {
+      "title": "robusta-dev/krr",
+      "url": "https://github.com/robusta-dev/krr",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 4757,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Robusta KRR (Kubernetes Resource Recommender) is an open-source CLI tool that optimizes resource requests and limits. By collecting and analyzing historical usage metrics from Prometheus, KRR outputs actionable recommendations to prevent pod OOM-kills while cutting unnecessary CPU and memory over-allocations, making it a critical FinOps instrument."
+    },
+    {
+      "title": "Porter",
+      "url": "https://porter.sh",
+      "year": "2018",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Porter is an open-source tool built around the Cloud Native Application Bundle (CNAB) specification. By bundling Helm charts, Terraform configurations, and raw bash scripts into a single OCI-compliant registry artifact, it provides standardized enterprise installer flows."
+    },
+    {
+      "title": "awslabs/karpenter",
+      "url": "https://github.com/aws/karpenter-provider-aws",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": 7654,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Karpenter is an open-source, high-performance node provisioning operator built for Kubernetes. It bypasses traditional ASG-based scaling by launching right-sized EC2 instances directly in response to unschedulable pods, significantly reducing scheduling latency and resource waste."
+    },
+    {
+      "title": "Devtron",
+      "url": "https://github.com/devtron-labs/devtron",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 5631,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A comprehensive, open-source AppOps platform for Kubernetes designed to consolidate CI/CD pipelines, GitOps, observability, and cost optimization. Provides self-service deployment interfaces, security checks, and deep resource validation for multicluster operations."
+    },
+    {
+      "title": "kubectl-tree",
+      "url": "https://github.com/ahmetb/kubectl-tree",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 3386,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A crucial kubectl plugin that queries Kubernetes APIs to visually construct and present the ownership tree of API objects via ownerReferences. Crucial for tracing the lineage of ReplicaSets, Pods, Deployments, and Custom Resources (CRDs) in active namespaces."
+    },
+    {
+      "title": "Stern 🌟",
+      "url": "https://github.com/stern/stern",
+      "year": "2015",
+      "stars": 5,
+      "gh_stars": 4912,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Stern is a highly efficient Go-based CLI utility that tails logs from multiple pods and containers within a cluster, utilizing regular expressions for flexible Pod selection. It automatically handles the lifecycle of newly spawned pods, appending them to the output stream on the fly."
+    }
+  ]
+}

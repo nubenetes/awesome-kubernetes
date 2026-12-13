@@ -1,0 +1,248 @@
+{
+  "okf_version": "0.3",
+  "slug": "eu-sovereign-cloud",
+  "title": "EU Sovereign Cloud Overview & TCO",
+  "dimension": "European Sovereign Cloud & Private DCs",
+  "url": "https://nubenetes.com/eu-sovereign-cloud/",
+  "resource_count": 17,
+  "fresh_2025_2026_count": 17,
+  "top_tags": [
+    "[EMERGING]",
+    "[SOVEREIGN-EU]",
+    "[COMMUNITY-TOOL]",
+    "[HYPERVISOR]"
+  ],
+  "resources": [
+    {
+      "title": "AWS European Sovereign Cloud (Brandenburg Baseline)",
+      "url": "https://aws.amazon.com/compliance/europe-digital-sovereignty",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Standalone German sovereign cloud region built by AWS to isolate operational control planes inside the EU while retaining full AWS API compatibility — evaluated against German-owned providers under CLOUD Act considerations."
+    },
+    {
+      "title": "Bleu Trusted Cloud (Capgemini and Orange)",
+      "url": "https://www.bleucloud.fr/en",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Independent French company operating sovereign Azure-stack and Microsoft 365 environments within France to address SecNumCloud 3.2 criteria for public administrations."
+    },
+    {
+      "title": "CCN-CERT Esquema Nacional de Seguridad (ENS)",
+      "url": "https://ens.ccn.cni.es/en",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Authoritative Spanish cybersecurity standard (Basico, Medio, Alto) required for government agencies, healthcare, banking suppliers, and regulated digital services in Spain."
+    },
+    {
+      "title": "CISPE: Cloud Infrastructure Services Providers in Europe",
+      "url": "https://cispe.cloud",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Trade association of European cloud infrastructure providers driving fair software licensing principles, GDPR Data Protection Code of Conduct compliance, and anti-lock-in cloud portability standards."
+    },
+    {
+      "title": "Data Transfer Agent (DTA): Open-Source Implementation of EN 18235 Trusted Data Transactions",
+      "url": "https://gaia-x.eu/data-transfer-agent-dta-the-open-source-software-component-enabling-the-implementation-of-the-harmonised-european-standard-en-18235-on-trusted-data-transactions-tdt",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Gaia-X releases the Apache 2.0 Data Transfer Agent (DTA), a lightweight open-source data plane implementing the European EN 18235 Trusted Data Transactions standard."
+    },
+    {
+      "title": "EU Artificial Intelligence Act Regulatory Framework",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Binding European regulatory framework defining risk tiers, model transparency, training-data governance, and sovereign auditability for foundation models and enterprise AI workloads."
+    },
+    {
+      "title": "EU NIS2 Directive Official Policy Portal",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/nis2-directive",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Official European Commission cybersecurity framework governing supply-chain security, 24-hour incident reporting, and encrypted backup resilience across critical infrastructure and cloud MSPs."
+    },
+    {
+      "title": "European Alternatives",
+      "url": "https://european-alternatives.eu",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Curated directory cataloging EU-owned, GDPR-compliant alternatives to non-European cloud hosting, SaaS, object storage, and managed Kubernetes platforms."
+    },
+    {
+      "title": "European Commission Data Protection Adequacy Decisions",
+      "url": "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Authoritative registry governing personal data transfers between the EU/EEA and non-EU third countries including Switzerland and the post-Brexit United Kingdom."
+    },
+    {
+      "title": "EuroStack: European Digital Sovereignty Blueprint",
+      "url": "https://eurostack.eu",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Cross-industry European sovereignty initiative mapping strategic dependencies across chips, sovereign cloud IaaS/PaaS, AI models, and open-source software alternatives."
+    },
+    {
+      "title": "Production Touch Ledger (PTL): Verifiable records for operator transparency in the Sovereign Cloud",
+      "url": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/production-touch-ledger-ptl-verifiable-records-for-operator/ba-p/4573858",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Architectural breakdown of Production Touch Ledger (PTL), an append-only tamper-evident audit pipeline for remote operator access in EU and EFTA Azure Sovereign Public Cloud regions."
+    },
+    {
+      "title": "Regulation (EU) 2022/2554: Digital Operational Resilience Act (DORA)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "EU financial sector regulation enforcing strict ICT third-party risk management, concentration-risk assessments, mandatory tested exit strategies (Articles 28–30), and incident reporting for cloud providers."
+    },
+    {
+      "title": "Regulation (EU) 2023/2854: The EU Data Act",
+      "url": "https://eur-lex.europa.eu/eli/reg/2023/2854/oj",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Binding European regulation mandating cloud interoperability, open switching APIs, capped switching charges during transition, and complete elimination of cloud switching/migration egress fees by January 12, 2027 (Article 29)."
+    },
+    {
+      "title": "S3NS Trusted Cloud (Thales and Google)",
+      "url": "https://www.s3ns.io/en",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "French trusted-cloud joint venture coupling Thales sovereign operational control and encryption custody with Google Cloud infrastructure."
+    },
+    {
+      "title": "Sovereign Cloud Stack (SCS)",
+      "url": "https://scs.community",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[HYPERVISOR]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Open-source European reference stack (OpenStack, Kubernetes, Ceph, IaC standards) backed by OSBA and adopted by German and European sovereign providers such as PlusServer, STACKIT partners, and Cleura to prevent vendor lock-in."
+    },
+    {
+      "title": "cloud-mercato.com: Public Cloud Reference 🌟",
+      "url": "https://pcr.cloud-mercato.com",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An analytical comparative service assessing the VM performance, network throughput, and real-time operational costs of global hyperscalers. It helps platform architects make data-driven infrastructure decisions. Live grounding confirms its status as a vital neutral reference for multi-cloud benchmark analysis."
+    },
+    {
+      "title": "Gaia-X.eu",
+      "url": "https://gaia-x.eu",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Official portal for Gaia-X, a European initiative seeking to establish unified requirements for an open, secure, and federated data architecture. Curated as a data sovereignty system; live grounding reflects its transition from theoretical architectural documents to real-world deployment of Gaia-X Compliance Engines."
+    }
+  ]
+}

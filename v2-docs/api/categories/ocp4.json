@@ -1,0 +1,677 @@
+{
+  "okf_version": "0.3",
+  "slug": "ocp4",
+  "title": "OCP 4",
+  "dimension": "The Container Stack",
+  "url": "https://nubenetes.com/ocp4/",
+  "resource_count": 194,
+  "fresh_2025_2026_count": 26,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[ENTERPRISE-STABLE]",
+    "[DE FACTO STANDARD]",
+    "[LEGACY]",
+    "[GUIDE]",
+    "[HYPERVISOR]",
+    "[SOVEREIGN-EU]",
+    "[DRP-RESILIENCE]"
+  ],
+  "resources": [
+    {
+      "title": "Developer Sandbox",
+      "url": "https://developers.redhat.com/developer-sandbox",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Provides immediate, zero-cost developer access to an active, shared OpenShift cluster environment pre-populated with cloud-native tooling. Eliminates complex infrastructure bootstrapping for developers, letting them deploy containers instantly. In 2026, it is the standard starting sandbox for assessing OpenShift APIs."
+    },
+    {
+      "title": "OpenShift Serverless",
+      "url": "https://www.redhat.com/en/technologies/cloud-computing/openshift/serverless",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Red Hat's production-hardened Knative integration. Provides out-of-the-box scale-to-zero capabilities, event routing, and secure cluster integration under the OpenShift console."
+    },
+    {
+      "title": "Rook",
+      "url": "https://rook.io",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Rook acts as a production-hardened CNCF graduated storage orchestrator that natively embeds Ceph within Kubernetes. By managing disks, pools, and filesystems as declarative resources, Rook eliminates manual storage administration and bridges Kubernetes-native paradigms with high-availability bare metal storage."
+    },
+    {
+      "title": "cloud.redhat.com: OpenShift Sandboxed Containers 101 🌟",
+      "url": "https://www.redhat.com/en/blog/openshift-sandboxed-containers-101",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Introduces OpenShift Sandboxed Containers, detailing how they leverage Kata Containers and QEMU microVMs to run untrusted software. Explains how this architectural model protects the underlying Linux kernel from potential container escape threats."
+    },
+    {
+      "title": "developers.redhat.com: Deploying Kubernetes Operators with Operator Lifecycle Manager bundles",
+      "url": "https://developers.redhat.com/blog/2021/02/08/deploying-kubernetes-operators-with-operator-lifecycle-manager-bundles",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Guides engineers through packaging and deploying operational runtimes using Operator Lifecycle Manager (OLM) bundles. Details the transition from package manifests to unified metadata container images to facilitate automated enterprise deployments."
+    },
+    {
+      "title": "redhat-cop.github.io: Best practices for migrating from OpenShift Container Platform 3 to 4 🌟",
+      "url": "https://redhat-cop.github.io/openshift-migration-best-practices",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An authoritative technical manual for migrating live enterprise applications from OpenShift 3 to OpenShift 4. Covers using the Migration Toolkit for Containers (MTC) to handle data volumes."
+    },
+    {
+      "title": "github.com/vmware-tanzu/velero",
+      "url": "https://github.com/velero-io/velero",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 10366,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "sandbox",
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[DRP-RESILIENCE]",
+        "[EMERGING]"
+      ],
+      "summary": "Velero is the standard open-source utility for safely backing up and restoring entire Kubernetes cluster structures and persistent volumes. Deeply integrates with both raw cloud APIs and file-level utilities like Kopia and Restic."
+    },
+    {
+      "title": "blog.openshift.com: OpenShift Scale: Running 500 Pods Per Node 🌟",
+      "url": "https://www.redhat.com/en/blog/500_pods_per_node",
+      "year": "2020",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Explains the systems engineering and kernel adjustments needed to execute up to 500 pods per cluster node on OpenShift. Focuses on tuning the CRI-O container runtime, garbage collection frequency, CPU scheduler configurations, and CIDR allocation limits."
+    },
+    {
+      "title": "blog.openshift.com: Simplifying OpenShift Case Information Gathering Workflow: **Must-Gather Operator** (In the context of Red Hat OpenShift 4.x and Kubernetes, **it is considered a bad practice to ssh into a node and perform debugging actions**) 🌟",
+      "url": "https://www.redhat.com/en/blog/simplifying-openshift-case-information-gathering-workflow-must-gather-operator",
+      "year": "2020",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Introduces the Must-Gather Operator framework as a secure alternative to direct SSH debugging of underlying cluster nodes. Details how the automated diagnostic engine programmatically aggregates core configuration files, CRDs, namespace event logs, and kernel metrics."
+    },
+    {
+      "title": "GitHub: OKD4",
+      "url": "https://github.com/okd-project/okd/blob/master/README.md",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 2076,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "The core GitHub repository containing build configurations, release pipelines, and architectural trackers for OKD4. Integrating Fedora CoreOS, this platform bridges the gap between raw Kubernetes and enterprise-ready application runtimes, including build pipelines (S2I), route configurations, and multi-tenant tooling natively."
+    },
+    {
+      "title": "AWS Account Set Up 🌟",
+      "url": "https://github.com/openshift/installer/blob/main/docs/user/aws/README.md",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 1550,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "This repository guide outlines the specific IAM policies, resource quotas, Route53 configurations, and networking permissions required to install OpenShift on AWS using the native installer-provisioned infrastructure (IPI). It is a vital technical reference for cloud infrastructure engineers."
+    },
+    {
+      "title": "GitHub Quay (OSS)",
+      "url": "https://github.com/quay/quay",
+      "year": "2019",
+      "stars": 5,
+      "gh_stars": 2838,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Project Quay is the open-source upstream version of Red Hat Quay, providing a highly scalable container registry designed for cloud-native infrastructure. It features multi-tenancy, geo-replication, advanced security pruning, and Clair integration to secure the software delivery pipeline."
+    },
+    {
+      "title": "Red Hat OLM",
+      "url": "https://github.com/operator-framework/operator-lifecycle-manager",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 1857,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Part of the Operator Framework, OLM manages the installation, updates, and role-based access control of Operators running inside a cluster. It acts as an orchestrator for custom resource definitions (CRDs) and controller versions, ensuring dependencies are resolved safely. This tool is standard infrastructure across Red Hat OpenShift and enterprise Kubernetes configurations to scale operations reliably."
+    },
+    {
+      "title": "github.com/openshift/hypershift: HyperShift",
+      "url": "https://github.com/openshift/hypershift",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": 526,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "HyperShift decouples the OpenShift control plane from the infrastructure, hosting it as standard containerized workloads within a central management cluster. This architecture enables lightning-fast provisioning, significantly lower operational overhead, and highly cost-effective multi-tenant fleet management."
+    },
+    {
+      "title": "github.com/redhat-cop/gitops-catalog",
+      "url": "https://github.com/redhat-cop/gitops-catalog",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 384,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An indispensable, community-curated collection of production-ready GitOps blueprints, Argo CD definitions, and cluster config charts maintained by Red Hat CoP."
+    },
+    {
+      "title": "try.openshift.com 🌟",
+      "url": "https://www.redhat.com/en/technologies/cloud-computing/openshift/try-it",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Unified gateway for trialing OpenShift deployments across public clouds, virtualization platforms, and local developer workstations (via OpenShift Local). Enables architects to evaluate operational complexity and developer tooling. Continually updated in 2026 to reflect the latest stable 4.x features."
+    },
+    {
+      "title": "blog.byte.builders: Manage MongoDB in Openshift Using KubeDB",
+      "url": "https://appscode.com/blog/post/openshift-mongodb",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Demonstrates how to run and manage MongoDB instances on OpenShift using the KubeDB Operator. Covers scaling clusters, orchestrating schema updates, configuring persistent disk claims, and executing point-in-time recoveries."
+    },
+    {
+      "title": "cloud.redhat.com: Announcing Bring Your Own Host Support for Windows nodes to Red Hat OpenShift",
+      "url": "https://www.redhat.com/en/blog/announcing-bring-your-own-host-support-for-windows-nodes-to-red-hat-openshift",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Announces Bring Your Own Host (BYOH) capabilities for Windows Server workloads on OpenShift. Explains how this feature allows operators to manually bootstrap pre-configured Windows instances into their clusters."
+    },
+    {
+      "title": "cloud.redhat.com: How to Build a Disconnected OpenShift Cluster With Mirror Registries on RHEL CoreOS Using Podman and Systemd",
+      "url": "https://www.redhat.com/en/blog/how-to-build-a-disconnected-openshift-cluster-with-mirror-registries-on-rhel-coreos-using-podman-and-systemd",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A technical guide to building disconnected, air-gapped OpenShift topologies. Focuses on configuring local mirror registries on RHEL CoreOS using Podman and systemd to deliver base images without public internet access."
+    },
+    {
+      "title": "cloud.redhat.com: OpenShift Sandboxed Containers Operator From Zero to Hero, the Hard Way. The Operator Framework and Its Usage",
+      "url": "https://www.redhat.com/en/blog/openshift-sandboxed-containers-operator-from-zero-to-hero-the-hard-way",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A deep-dive tutorial focused on manually installing and configuring the Sandboxed Containers Operator from first principles. Explains how the Operator manages kernel module injection, runtime definitions, and network virtualization."
+    },
+    {
+      "title": "cloud.redhat.com: Red Hat OpenShift 4.8 Is Now Generally Available",
+      "url": "https://www.redhat.com/en/blog/red-hat-openshift-4.8-is-now-generally-available",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Details the general availability of OpenShift 4.8. Focuses on OVN-Kubernetes networking integrations, multi-network attachments via Multus, IPv6 transition mechanisms, and consolidated sandboxed execution parameters."
+    },
+    {
+      "title": "cloud.redhat.com: Red Hat OpenShift 4.9 Is Now Generally Available",
+      "url": "https://www.redhat.com/en/blog/red-hat-openshift-4.9-is-now-generally-available",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Summarizes the general availability updates of OpenShift 4.9. Focuses on API transitions associated with Kubernetes 1.22, the launch of single-node OpenShift, and automated Bare-Metal provisioning."
+    },
+    {
+      "title": "dev.to: Deep Dive into AWS OIDC identity provider when installing OpenShift using manual authentication mode with STS",
+      "url": "https://dev.to/mtulio/deep-dive-into-aws-oidc-identity-provider-when-installing-openshift-with-iam-sts-manual-sts-support-1bo7",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A granular deep dive detailing OpenShift installation on AWS using manual STS credentials. Explains the verification processes of AWS IAM Roles Anywhere, OIDC identity structures, and token exchanges."
+    },
+    {
+      "title": "developers.redhat.com: A guide to Red Hat OpenShift 4.5 installer-provisioned infrastructure on vSphere 🌟",
+      "url": "https://developers.redhat.com/blog/2021/03/09/a-guide-to-red-hat-openshift-4-5-installer-provisioned-infrastructure-on-vsphere",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A deep dive into Installer-Provisioned Infrastructure (IPI) on VMware vSphere under OpenShift 4.5. Focuses on how the installer uses vSphere APIs to automatically construct VMs, resource pools, and storage connections during ignition bootstrap."
+    },
+    {
+      "title": "developers.redhat.com: Composable software catalogs on Kubernetes: An easier way to update containerized applications",
+      "url": "https://developers.redhat.com/articles/2021/08/20/composable-software-catalogs-kubernetes-easier-way-update-containerized",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Explains how to construct and update software catalogs inside OLM. Focuses on the architectural design of file-based, composable software catalogs to allow administrators to streamline platform updates."
+    },
+    {
+      "title": "developers.redhat.com: Containerize .NET for Red Hat OpenShift: Use a Windows VM like a container",
+      "url": "https://developers.redhat.com/blog/2021/04/29/containerize-net-for-red-hat-openshift-use-a-windows-vm-like-a-container",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[LEGACY]"
+      ],
+      "summary": "Explains how to execute legacy .NET applications alongside Linux containers on OpenShift. Details the usage of the Windows Machine Config Operator (WMCO) to run and manage Windows Server VMs directly inside OpenShift."
+    },
+    {
+      "title": "developers.redhat.com: Troubleshooting application performance with Red Hat OpenShift metrics, Part 4: Gathering performance metrics",
+      "url": "https://developers.redhat.com/articles/2021/07/29/troubleshooting-application-performance-red-hat-openshift-metrics-part-4",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Part 4 of an diagnostics series focusing on scraping application targets and debugging latency. Shows how to use the built-in PromQL interface on OpenShift to trace application runtime anomalies."
+    },
+    {
+      "title": "fiercetelecom.com: Red Hat bundles security, management into OpenShift Plus",
+      "url": "https://www.fierce-network.com/platforms/red-hat-bundles-security-management-into-openshift-plus",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Reviews the functional additions included in Red Hat OpenShift Platform Plus, designed to aggregate container registry services (Quay), multi-cluster orchestration (RHACM), and cloud-native runtime security (RHACS/StackRox) into one platform."
+    },
+    {
+      "title": "mkdev.me: How to upgrade Openshift 4.x 🌟",
+      "url": "https://mkdev.me/posts/how-to-upgrade-openshift-4-x",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Step-by-step upgrade guide for OpenShift 4.x environments. Outlines operator orchestration dependencies, pre-upgrade testing workflows, and the use of the Cincinnati update service to maintain stability."
+    },
+    {
+      "title": "openshift.com: How to Offer Service Running on OpenShift on AWS to Other AWS VPCs, Privately 🌟",
+      "url": "https://www.redhat.com/en/blog/how-to-offer-service-running-on-openshift-on-aws-to-other-aws-vpcs-privately",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Technical blueprint detailing how to expose application endpoints hosted on ROSA (Red Hat OpenShift on AWS) to external AWS VPCs utilizing AWS PrivateLink. Prevents traffic exposure to the public internet by configuring Network Load Balancers (NLBs)."
+    },
+    {
+      "title": "openshift.com: OpenShift on ARM Developer Preview Now Available for AWS",
+      "url": "https://www.redhat.com/en/blog/openshift-on-arm-developer-preview-now-available-for-aws",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Profiles the technical preview of running OpenShift on AWS ARM64 (Graviton) environments. Explains performance metrics, lower operational energy signatures, and compilation steps required for ARM-based microservices."
+    },
+    {
+      "title": "openshift.com: Red Hat OpenShift 4.7 Is Now Available",
+      "url": "https://www.redhat.com/en/blog/red-hat-openshift-4.7-is-now-available",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A programmatic overview of OpenShift 4.7 capabilities, featuring the adoption of Kubernetes 1.20, advanced OpenShift Virtualization tools, simplified bare-metal installs, and enhanced multi-cluster administration integrations via Red Hat Advanced Cluster Management (RHACM)."
+    },
+    {
+      "title": "redhat.com: Planning your migration from Red Hat OpenShift 3 to 4",
+      "url": "https://www.redhat.com/en/blog/openshift-4-migration",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[LEGACY]"
+      ],
+      "summary": "A foundational strategic planning guide for migrating workloads from legacy OpenShift Container Platform 3 to the operator-centric OpenShift 4 architecture. Focuses on addressing application configuration gaps."
+    },
+    {
+      "title": "redhat.com: What is knative?",
+      "url": "https://www.redhat.com/en/topics/microservices/what-is-knative",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Red Hat's baseline structural review of Knative, mapping its internal serving controllers, ingress routes, and cluster event models for enterprise operators."
+    },
+    {
+      "title": "thenewstack.io: IBM, Red Hat Bring Load-Aware Resource Management to Kubernetes",
+      "url": "https://thenewstack.io/ibm-red-hat-bring-load-aware-resource-management-to-kubernetes",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Explores the integration of load-aware scheduling frameworks like Trimaran into Kubernetes and OpenShift. Details how the plugin uses real-time telemetry metrics instead of passive static limits to balance workloads."
+    },
+    {
+      "title": "thenewstack.io: Red Hat OpenShift 4.8 Adds Serverless Functions, Pipelines-As-Code",
+      "url": "https://thenewstack.io/red-hat-openshift-4-8-adds-serverless-functions-pipelines-as-code",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Details key features in OpenShift 4.8, focusing on serverless deployments built on Knative, pipelines-as-code models integrated with Tekton, and the orchestration of sandboxed runtimes for increased host security."
+    },
+    {
+      "title": "blog.openshift.com: Configure the OpenShift Image Registry backed by OpenShift Container Storage",
+      "url": "https://www.redhat.com/en/blog/configure-the-openshift-image-registry-backed-by-openshift-container-storage",
+      "year": "2020",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Step-by-step guide to configuring the built-in OpenShift Image Registry using persistent backends provided by OpenShift Container Storage (now Red Hat OpenShift Data Foundation). Explains the application of ReadWriteMany (RWX) PV allocations to support multiple registry pods."
+    },
+    {
+      "title": "datacenterknowledge.com: Explaining Knative, the Project to Liberate Serverless from Cloud Giants",
+      "url": "https://www.datacenterknowledge.com/servers/explaining-knative-the-project-to-liberate-serverless-from-cloud-giants",
+      "year": "2020",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Examines Knative's industry goal of creating an open, pluggable platform layer that frees enterprise organizations from public cloud vendor lock-in."
+    },
+    {
+      "title": "devclass.com: OpenShift 4.4 goes all out on mixed workloads, puts observability at devs’ fingertips 🌟",
+      "url": "https://www.devclass.com/containers/2020/05/04/openshift-44-goes-all-out-on-mixed-workloads-puts-observability-at-devs-fingertips/1625566",
+      "year": "2020",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Details the application metrics and performance observability enhancements introduced in OpenShift 4.4. Focuses on developer-centric telemetry visualization, built-in Prometheus metric configurations, and unified operations management for mixed VM and container runtimes."
+    },
+    {
+      "title": "developers.redhat.com: OpenShift for Kubernetes developers: Getting started 🌟",
+      "url": "https://developers.redhat.com/blog/2020/08/14/openshift-for-kubernetes-developers-getting-started",
+      "year": "2020",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A transitional developer guide comparing native Kubernetes design abstractions with OpenShift-specific resource types. Explains how components like Routes, BuildConfigs, and DeploymentConfigs interact to streamline application deployment."
+    },
+    {
+      "title": "Enabling OpenShift 4 Clusters to Stop and Resume Cluster VMs",
+      "url": "https://www.redhat.com/en/blog/enabling-openshift-4-clusters-to-stop-and-resume-cluster-vms",
+      "year": "2020",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Outlines the procedural and architectural mechanics required to pause and resume OpenShift 4 clusters running on virtualized or cloud infrastructures. Details how to coordinate VM shutdowns while preventing split-brain scenarios and preserving etcd consensus state upon cluster wake-up."
+    },
+    {
+      "title": "mikeroyal/OpenShift-Guide: OpenShift Guide 🌟🌟",
+      "url": "https://github.com/mikeroyal/OpenShift-Guide",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": 171,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A comprehensive community repository providing structured technical references for OpenShift. Includes instructions for cluster setup, networking tools, persistent storage, and third-party integrations."
+    },
+    {
+      "title": "kubernetes-sigs: Trimaran: Load-aware scheduling plugins 🌟",
+      "url": "https://github.com/kubernetes-sigs/scheduler-plugins/tree/master/pkg/trimaran",
+      "year": "2024",
+      "stars": 3,
+      "gh_stars": 1329,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A collection of scheduling plugins (TargetLoadPacked and LoadWatcher) under the Trimaran umbrella that enable real-time, load-aware scheduling in Kubernetes. Instead of scheduling purely based on static requests, it utilizes actual node resource utilization metrics. Active in 2026, it is vital for optimizing cluster efficiency and reducing overall infrastructure costs."
+    },
+    {
+      "title": "OpenShift MicroShift 4.21.44-202612010846.p0",
+      "url": "https://github.com/openshift/microshift/releases/tag/4.21.44-202612010846.p0",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Maintenance and security release of MicroShift 4.21 (RHSA-2026:104055) delivering edge-optimized OpenShift 4.21 for RHEL 9 across x86_64 and aarch64."
+    },
+    {
+      "title": "github.com/openshift/hive",
+      "url": "https://github.com/openshift/hive",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 277,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "OpenShift Hive is an API-driven operator for provisioning, managing, and scaling OpenShift clusters. Running on a central management hub, Hive accepts declarative custom resources defining target clusters (AWS, GCP, Azure, Bare-Metal) and orchestrates the installer (IPI) to bootstrap, update, and manage the life cycle of target clusters dynamically at scale."
+    },
+    {
+      "title": "blog.knell.it: Commands Kubernetes should adopt from Red Hat OpenShift",
+      "url": "https://christianhuth.de/commands-kubernetes-should-adopt-from-red-hat-openshift",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A UX design comparison highlighting developer-friendly OpenShift oc CLI capabilities that vanilla Kubernetes lacks. Evaluates the efficiency of tools like built-in debugging runtimes and fast namespace switching."
+    },
+    {
+      "title": "cloud.redhat.com: Changes coming for OpenShift.com and Cloud.Redhat.com",
+      "url": "https://www.redhat.com/en/blog/check-out-our-new-look",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "Details operational adjustments regarding the consolidation of Red Hat's container and cloud portals, unifying legacy console properties under the streamlined Red Hat Hybrid Cloud Console dashboard."
+    },
+    {
+      "title": "cloud.redhat.com: Getting Started in OpenShift 🌟",
+      "url": "https://www.redhat.com/en/blog/getting-started-in-openshift",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An introductory platform guide for engineers beginning their transition to OpenShift. Covers simple code deployments, route generation strategies, environment parameter definitions, and container lifecycle actions."
+    },
+    {
+      "title": "finance.yahoo.com: IBM's Red Hat OpenShift Platform to be Leveraged by Siemens",
+      "url": "https://finance.yahoo.com/news/ibms-red-hat-openshift-platform-143702224.html",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Examines Siemens' strategic choice to run its MindSphere industrial cloud platform using Red Hat OpenShift. Discusses the deployment of standardized Kubernetes platforms across physical factories, edge devices, and public cloud architectures."
+    },
+    {
+      "title": "Red Hat OpenShift Platform Plus 🌟",
+      "url": "https://www.redhat.com/en/technologies/cloud-computing/openshift/platform-plus",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Duplicate page detailing OpenShift Platform Plus services. Examines the structural benefits of bundling Quay Enterprise storage with StackRox to automate image scanning and deployment controls."
+    }
+  ]
+}

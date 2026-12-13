@@ -353,6 +353,9 @@ src/__pycache__/
 *.json
 !data/news_digest.json
 !v2-docs/api/index.json
+!v2-docs/api/blueprints.json
+!v2-docs/api/categories/
+!v2-docs/api/categories/*.json
 .env
 nubenetes_agent_env/
 .venv/

@@ -1,0 +1,457 @@
+{
+  "okf_version": "0.3",
+  "slug": "ai-eng-prod-evals",
+  "title": "AI Engineering: Evals & Observability",
+  "dimension": "AI",
+  "url": "https://nubenetes.com/ai-eng-prod-evals/",
+  "resource_count": 32,
+  "fresh_2025_2026_count": 32,
+  "top_tags": [
+    "[EMERGING]",
+    "[LLM]",
+    "[CLOUD-AI]",
+    "[NEOCLOUD]",
+    "[GPU]",
+    "[MCP]",
+    "[RAG]"
+  ],
+  "resources": [
+    {
+      "title": "Agent Optimizer in Microsoft Foundry: From Evaluation to a Better Agent",
+      "url": "https://techcommunity.microsoft.com/blog/-/agent-optimizer-in-microsoft-foundry-from-evaluation-to-a-better/4576836",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CLOUD-AI]",
+        "[EMERGING]"
+      ],
+      "summary": "Walkthrough of Microsoft Foundry Agent Optimizer for automated evaluation-driven tuning of agent instructions, tool descriptions, and model selection."
+    },
+    {
+      "title": "Anthropic: Demystifying Evals for AI Agents",
+      "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Engineering patterns for designing deterministic graders, model-based judges, and agent test suites."
+    },
+    {
+      "title": "Arize Phoenix Documentation",
+      "url": "https://docs.arize.com/phoenix",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Open-source AI observability, OpenTelemetry tracing, and evaluation platform."
+    },
+    {
+      "title": "Arize Phoenix v22.1.0",
+      "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v22.1.0",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Latest minor release of the OpenTelemetry-native AI observability, tracing, and evaluation server with new span APIs and CLI diagnostics."
+    },
+    {
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "NVIDIA's open-source evaluation diagnostic toolkit pairing a fixed taxonomy judge with an agentic coding loop that generates reusable Python detectors to uncover root-cause model and benchmark failures."
+    },
+    {
+      "title": "Building an Agent Harness for OTel Instrumentation with GenAI Semantic Conventions and Weaver",
+      "url": "https://opentelemetry.io/blog/2026/agent-harness-genai-instrumentation",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Multi-agent orchestration architecture that automates OpenTelemetry GenAI framework instrumentation using semantic conventions and OpenTelemetry Weaver live-check validation."
+    },
+    {
+      "title": "Catch AI brand safety risks",
+      "url": "https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Production engineering blueprint from Google Cloud FDE detailing layered AI guardrails, embedding-based outlier detection, and multi-tier stratified sampling."
+    },
+    {
+      "title": "CWE-bench v2: More Coverage, Quality, and Transparency",
+      "url": "https://huggingface.co/blog/cwe-bench",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Collinear AI open-sources 100 deterministic, Docker-sandboxed audit-and-patch cybersecurity tasks spanning 91 CWEs for evaluating AI coding agents."
+    },
+    {
+      "title": "DeepEval Documentation",
+      "url": "https://docs.confident-ai.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[LLM]"
+      ],
+      "summary": "Pytest-compatible evaluation framework for unit-testing RAG and agentic LLM outputs."
+    },
+    {
+      "title": "DeepEval Python v4.3.7 (LLM Evaluation Framework)",
+      "url": "https://github.com/confident-ai/deepeval/releases/tag/python-v4.3.7",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[LLM]"
+      ],
+      "summary": "Latest Python release of Confident AI's Apache-2.0 LLM evaluation and agent testing framework supporting 50+ research-backed metrics and CI/CD regression gating."
+    },
+    {
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "ServiceNow AI's multilingual extension of EVA-Bench testing enterprise voice agents across 213 scenarios in nine languages, exposing significant non-English accuracy and cross-script regressions."
+    },
+    {
+      "title": "Evaluating agents entirely on the Hub",
+      "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "End-to-end architecture for running containerized, multi-turn agentic benchmarks (Google PLE) on Hugging Face Hub using Harbor sandboxes, HF Jobs, Inference Providers, and Landlock isolation."
+    },
+    {
+      "title": "Fact-Checking at Scale: Building a More Accurate and Efficient Synopsis Factuality System",
+      "url": "https://netflixtechblog.com/fact-checking-at-scale-building-a-more-accurate-and-efficient-synopsis-factuality-system-d7d85859d808?source=rss----2615bd06b42e---4",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[LLM]"
+      ],
+      "summary": "Netflix's cascaded LLM-as-a-Judge factuality system reduces evaluation cost by 52.4% while improving Recall-FAIL from 0.77 to 0.86."
+    },
+    {
+      "title": "How to build and maintain an agentic evaluation",
+      "url": "https://huggingface.co/blog/agentic-evals",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Comprehensive guide to designing environment-grounded agent evaluations, auditing verifiers, isolating harness variance, and managing open vs gated benchmark releases."
+    },
+    {
+      "title": "How to Choose Open Models for Coding Agents",
+      "url": "https://wf.coreweave.com/blog/how-to-choose-open-models-for-coding-agents",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[LLM]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Evaluation framework for comparing open-weight LLMs in coding agent workflows across task success, tool-call accuracy, latency, and cost per task."
+    },
+    {
+      "title": "How we make Together AI easy for coding agents to use",
+      "url": "https://www.together.ai/blog/how-we-do-agent-evals-at-together-ai",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Engineering case study on building an internal coding-agent evaluation suite to audit API errors, CLI references, and skill packages, lifting task completion rates from 75% to 97%."
+    },
+    {
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "OpenAI's three-pillar technical framework combining static evals, production telemetry monitoring, and adversarial AI auditing to measure model alignment."
+    },
+    {
+      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt — Latent Space",
+      "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Deep technical breakdown of Artificial Analysis Intelligence Index v5, private agentic benchmarks (AA-Briefcase), task-cost economics, and the Tokedex open-source token router."
+    },
+    {
+      "title": "Introducing Hurdle: Run agent evals on your API, skills, and docs",
+      "url": "https://www.together.ai/blog/introducing-hurdle-run-agent-evals-on-your-api-skills-and-docs",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[MCP]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Open-source npm evaluation harness for running coding agents like Claude Code and Codex against APIs, SDKs, MCP servers, and documentation."
+    },
+    {
+      "title": "Let the LLM Judge, Let Code Do the Math: Using a Rubric to Size Work Consistently",
+      "url": "https://techcommunity.microsoft.com/blog/-/let-the-llm-judge-let-code-do-the-math-using-a-rubric-to-size/4575343",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CLOUD-AI]",
+        "[EMERGING]",
+        "[LLM]"
+      ],
+      "summary": "Architectural pattern separating qualitative LLM checklist judgment from deterministic code-based weighted scoring using Microsoft Foundry rubric evaluators."
+    },
+    {
+      "title": "LifeVal: Measuring AI progress on the tasks that matter in everyday life",
+      "url": "https://openai.com/index/lifeval",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Evaluation benchmark and research paper (LifeVal) measuring how well personal AI agents complete real-world multi-step tasks across browsers, computer-use tools, and connectors."
+    },
+    {
+      "title": "Observe and improve agents built outside Foundry",
+      "url": "https://techcommunity.microsoft.com/blog/-/observe-and-improve-agents-built-outside-foundry/4574508",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CLOUD-AI]",
+        "[EMERGING]"
+      ],
+      "summary": "Step-by-step walkthrough for instrumenting external agents with OpenTelemetry GenAI attributes to detect production gaps and build regression tests in Microsoft Foundry."
+    },
+    {
+      "title": "OpenTelemetry GenAI Semantic Conventions",
+      "url": "https://opentelemetry.io/docs/specs/semconv/gen-ai",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[LLM]"
+      ],
+      "summary": "Vendor-neutral telemetry standard for LLM spans, token metrics, and agent traces."
+    },
+    {
+      "title": "Promptfoo Official Documentation",
+      "url": "https://www.promptfoo.dev/docs/intro",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[LLM]"
+      ],
+      "summary": "Open-source LLM evaluation and automated red-teaming harness built for CI/CD pipelines."
+    },
+    {
+      "title": "Promptfoo v0.127.0 (LLM Evaluation and Red Teaming CLI)",
+      "url": "https://github.com/promptfoo/promptfoo/releases/tag/0.127.0",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[LLM]"
+      ],
+      "summary": "Maintenance and security-hardening release for Promptfoo updating proxy-agent behavior and enforcing modern Node.js runtime baselines."
+    },
+    {
+      "title": "Ragas Documentation",
+      "url": "https://docs.ragas.io",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[RAG]"
+      ],
+      "summary": "Open-source evaluation toolkit specifically targeting RAG retrieval and generation quality."
+    },
+    {
+      "title": "Same harness, new model: how Microsoft-Decision-1.1 improved our agent's decisions",
+      "url": "https://techcommunity.microsoft.com/blog/-/same-harness-new-model-how-microsoft-decision-1-1-improved-our/4577926",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Empirical 435-case evaluation demonstrating how upgrading to Microsoft-Decision-1.1 in a frozen agent harness improved policy gating and intent routing accuracy."
+    },
+    {
+      "title": "Turn Agent Insights into Improvements",
+      "url": "https://techcommunity.microsoft.com/blog/-/turn-agent-insights-into-improvements/4575204",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CLOUD-AI]",
+        "[EMERGING]"
+      ],
+      "summary": "Deep dive into Microsoft Foundry Insights Optimization for converting production agent trace anomalies into evaluated instruction and tool-description proposals."
+    },
+    {
+      "title": "Turn Human Feedback into a Reusable Quality Bar for AI Agents",
+      "url": "https://techcommunity.microsoft.com/blog/-/turn-human-feedback-into-a-reusable-quality-bar-for-ai-agents/4574554",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CLOUD-AI]",
+        "[EMERGING]"
+      ],
+      "summary": "Guide to Microsoft Foundry's human-in-the-loop evaluation workflow for converting reviewed production conversations into reusable golden test cases and rubrics."
+    },
+    {
+      "title": "Use NVIDIA NeMo to Turn Agent Failures into Tests and Harness Fixes",
+      "url": "https://developer.nvidia.com/blog/use-nvidia-nemo-to-turn-agent-failures-into-tests-and-harness-fixes",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Technical guide to automating AI agent reliability improvements using NeMo Relay traces, NeMo Compass issue prioritization, and NeMo Eval Author for automated harness optimization."
+    },
+    {
+      "title": "When AI Writes the Code, What Counts as Evidence?",
+      "url": "https://stackoverflow.blog/2026/11/25/when-ai-writes-the-code-what-counts-as-evidence",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[LLM]"
+      ],
+      "summary": "SRE-driven framework for capturing immutable execution traces from AI coding-agent sessions to distinguish verified behavioral evidence from unvalidated LLM claims."
+    },
+    {
+      "title": "Your coding agent shouldn't grade its own homework",
+      "url": "https://stackoverflow.blog/2026/11/13/your-coding-agent-shouldn-t-grade-its-own-homework",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Empirical study by Momentic's CTO demonstrating why self-verifying coding agents fail and advocating decoupled multi-model QA verification."
+    }
+  ]
+}

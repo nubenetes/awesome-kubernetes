@@ -1,0 +1,676 @@
+{
+  "okf_version": "0.3",
+  "slug": "container-managers",
+  "title": "Container Managers",
+  "dimension": "The Container Stack",
+  "url": "https://nubenetes.com/container-managers/",
+  "resource_count": 78,
+  "fresh_2025_2026_count": 11,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[DE FACTO STANDARD]",
+    "[LEGACY]",
+    "[GUIDE]",
+    "[HYPERVISOR]",
+    "[SOVEREIGN-EU]",
+    "[ENTERPRISE-STABLE]"
+  ],
+  "resources": [
+    {
+      "title": "containerd - An open and reliable container runtime",
+      "url": "https://github.com/containerd/containerd",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 21449,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "graduated",
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "containerd is an industry-standard container runtime designed to be embedded into larger systems like Kubernetes. Following the deprecation of Docker's native runtime engine in Kubernetes, containerd has emerged as the de facto execution engine for production-grade orchestrators."
+    },
+    {
+      "title": "buildah",
+      "url": "https://buildah.io",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Buildah specializes in crafting OCI-compliant container images without requiring a background container daemon. It enables fine-grained Layer management, dramatically reducing the security footprint of target images by keeping build tools outside the final layers."
+    },
+    {
+      "title": "podman",
+      "url": "https://podman.io",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Podman delivers a daemonless container engine framework for executing, managing, and building OCI containers. Rootless orchestration patterns are native to Podman, allowing seamless integration with Linux systemd configurations."
+    },
+    {
+      "title": "runc",
+      "url": "https://github.com/opencontainers/runc",
+      "year": "2015",
+      "stars": 5,
+      "gh_stars": 13282,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The canonical, low-level container runtime engine built in compliance with the OCI specification. Originally contributed by Docker, runc directly spawns and runs containers on Linux by interfacing with namespaces, cgroups, and capabilities without relying on overhead daemons."
+    },
+    {
+      "title": "crun",
+      "url": "https://github.com/containers/crun",
+      "year": "2019",
+      "stars": 5,
+      "gh_stars": 4193,
+      "gh_license": "GPL-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A high-performance, lightweight, and low-memory-footprint OCI runtime written completely in C. It serves as an ultra-fast alternative to Go-based runc, offering native support for advanced Linux features such as cgroups v2, user namespaces, and direct system call mapping."
+    },
+    {
+      "title": "Conmon",
+      "url": "https://github.com/containers/conmon",
+      "year": "2017",
+      "stars": 5,
+      "gh_stars": 506,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An essential, daemonless container monitor written in C, used primarily by Podman and CRI-O. Conmon supervises container lifecycles, capturing standard output/error streams, tracking exit codes, and managing attachment sockets while maintaining a negligible host resource overhead."
+    },
+    {
+      "title": "sherifabdlnaby/kubephp",
+      "url": "https://github.com/sherifabdlnaby/kubephp",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 455,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LEGACY]"
+      ],
+      "summary": "KubePHP is a specialized repository detailing optimal configurations for deploying PHP applications (particularly PHP-FPM and Nginx sidecars) onto Kubernetes clusters. It addresses PHP-specific cloud-native challenges such as shared volume sessions, OPcache preloading, and graceful shutdown handling. It provides critical scaffolding and architectural advice for modernizing legacy PHP monoliths into production-grade, autoscaled microservices."
+    },
+    {
+      "title": "Frakti",
+      "url": "https://github.com/kubernetes-retired/frakti",
+      "year": "2020",
+      "stars": 5,
+      "gh_stars": 674,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[HYPERVISOR]",
+        "[LEGACY]"
+      ],
+      "summary": "Critical Live Grounding: Built originally to support hypervisor-based Container Runtime Interfaces (CRI), Frakti has been officially retired and archived by the Kubernetes organization. Modern environments utilize container-native VM interfaces like Kata Containers or Firecracker integrated directly into containerd."
+    },
+    {
+      "title": "Skopeo",
+      "url": "https://github.com/podman-container-tools/skopeo",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": 11369,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Technical documentation and implementation reference for Skopeo covering Skopeo in Container Managers (github.com)."
+    },
+    {
+      "title": "ubi-micro: RHEL tiny images to build containers 🌟",
+      "url": "https://github.com/fatherlinux/ubi-micro",
+      "year": "2021",
+      "stars": 1,
+      "gh_stars": 27,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An open-source repository dedicated to UBI-Micro, Red Hat's smallest, zero-dependency base image layer designed for extreme attack surface minimization. It contains only essential package databases and relies on host-side tools like Buildah to inject necessary microservice binaries."
+    },
+    {
+      "title": "itnext.io: Docker, Kaniko, Buildah",
+      "url": "https://itnext.io/docker-kaniko-buildah-209abdde5f94?gi=2a3756ed035a",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Docker, Kaniko, Buildah covering Container Tools in Container Managers (itnext.io)."
+    },
+    {
+      "title": "bul: Interactive TUI for Exploring Kubernetes Container Logs",
+      "url": "https://github.com/ynqa/bul",
+      "year": "2020",
+      "stars": 1,
+      "gh_stars": 17,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "An interactive Terminal User Interface (TUI) written in Go designed to query and stream local Kubernetes container logs. Live Grounding Note: Because development has remained inactive for years, it is considered legacy; modern engineers typically use tools like K9s or Stern in active production."
+    },
+    {
+      "title": "blog.alexellis.io: Building containers without Docker 🌟",
+      "url": "https://blog.alexellis.io/building-containers-without-docker",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Written by cloud-native expert Alex Ellis, this post explores build tools (such as BuildKit, Buildah, and Kaniko) that compile container images without relying on a local Docker daemon. It unpacks the benefits of using non-docker setups inside Kubernetes CI/CD runner environments, avoiding Docker-in-Docker (DinD) security compromises. It serves as an essential manual for modern cloud pipeline designs."
+    },
+    {
+      "title": "What is Podman and How Does it Compare to Docker?",
+      "url": "https://build5nines.com/what-is-podman-and-how-does-it-compare-to-docker",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An architectural comparison analyzing the structural differences between Docker and Podman. It highlights Podman's daemonless, rootless-by-default execution model and explains how this design reduces security attack vectors compared to Docker's centralized daemon. It also details Podman's native support for pod-like multi-container groupings, easing transitions toward Kubernetes."
+    },
+    {
+      "title": "Kubernetes.io: Container runtimes",
+      "url": "https://kubernetes.io/docs/setup/production-environment/container-runtimes",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The official Kubernetes documentation detailing installation and integration patterns for CRI-compliant container runtimes. It provides step-by-step production setup configurations for containerd and CRI-O, detailing necessary kernel parameters, socket configurations, and systemd driver alignments."
+    },
+    {
+      "title": "iximiuz.com: In Pursuit of Better Container Images: Alpine, Distroless, Apko, Chisel, DockerSlim, oh my!",
+      "url": "https://iximiuz.com/en/posts/containers-making-images-better",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A deep technical comparison of minimalist base image architectures (apko, Distroless, Chisel, DockerSlim) and their role in shrinking microservice attack surfaces. This guide walks through the trade-offs between packaging minimum system packages and compiling entirely distroless, binary-only configurations."
+    },
+    {
+      "title": "Podman Desktop",
+      "url": "https://podman-desktop.io",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The official product documentation for Podman Desktop, a premier enterprise-stable GUI dashboard designed to orchestrate local container runtimes and Kubernetes configurations. Key capabilities include visual multi-engine management, local cluster creation, and seamless extension integrations."
+    },
+    {
+      "title": "redhat.com/sysadmin/quadlet-podman",
+      "url": "https://www.redhat.com/en/blog/quadlet-podman",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An in-depth review of Quadlet, a tool built into Podman that integrates container management with systemd. Quadlet reads declarative configuration files to dynamically synthesize optimized systemd service definitions, resolving complex container network and dependency issues automatically."
+    },
+    {
+      "title": "blog.kubesimplify.com: Getting started with ko: A fast container image builder for your Go applications",
+      "url": "https://blog.kubesimplify.com/getting-started-with-ko-a-fast-container-image-builder-for-your-go-applications",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Evaluates `ko`, an open-source image synthesis compiler built to package Go applications without requiring Docker or a local daemon. By compiling and pushing binaries directly to registries, it simplifies Go-based microservice shipping with built-in Software Bill of Materials (SBOM) generation."
+    },
+    {
+      "title": "Build trusted pipelines/Guards with Podman containers",
+      "url": "https://www.redhat.com/en/blog/using-container-technology-make-trusted-pipeline",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Analyzes how to design highly secure, isolated CI/CD pipelines using Podman container guards. By isolating execution steps within unprivileged container sandboxes, this architecture protects build systems and host servers from security compromises."
+    },
+    {
+      "title": "dev.to: Containers without Docker (podman, buildah, and skopeo)",
+      "url": "https://dev.to/cedricclyburn/containers-without-docker-podman-buildah-and-skopeo-1eal",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An analysis of the modular container ecosystem, detailing how monolithic Docker tasks are decomposed into specialized, unprivileged utilities: Podman for execution, Buildah for image creation, and Skopeo for registry transfer. This architecture optimizes security and performance in enterprise environments."
+    },
+    {
+      "title": "developers.redhat.com: Podman expands to the Desktop",
+      "url": "https://developers.redhat.com/articles/2022/10/24/podman-expands-desktop",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Introduces the official release of Podman Desktop, analyzing its architecture and how it simplifies unprivileged container management on Windows, macOS, and Linux. It covers packaging local engines and pod configuration tools."
+    },
+    {
+      "title": "How to use the --privileged flag with container engines",
+      "url": "https://www.redhat.com/en/blog/privileged-flag-container-engines",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An in-depth security analysis detailing the architectural risks of running container engines with the `--privileged` flag. This guide explains how this flag bypasses Linux namespace protections and SELinux enforcement, and outlines secure configuration alternatives for hardware access."
+    },
+    {
+      "title": "imaginarycloud.com: Podman vs Docker: What are the differences?",
+      "url": "https://www.imaginarycloud.com/blog/podman-vs-docker",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A structured comparison detailing the architectural contrasts between Docker and Podman. It highlights the security advantages of Podman's unprivileged user execution over Docker's root-privileged centralized socket model, and maps their differences in local systemd integration."
+    },
+    {
+      "title": "opensource.com: Run containers on Linux without sudo in Podman",
+      "url": "https://opensource.com/article/22/1/run-containers-without-sudo-podman",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A deep-dive on configuring host security rules to execute container networks without utilizing `sudo` privileges under Podman. It details how user namespace mappings isolate processes, ensuring that even if a container is compromised, host-level administrative access remains secure."
+    },
+    {
+      "title": "Red Hat Ecosystem Catalog",
+      "url": "https://catalog.redhat.com/en/software/containers/explore",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The access portal to the Red Hat Ecosystem Catalog, providing a registry of verified, security-scanned container images. This resource is an enterprise-stable source for deploying secure database runtimes, middleware, and application frameworks on production clusters."
+    },
+    {
+      "title": "redhat.com: How to replace Docker with Podman on a Mac, revisited",
+      "url": "https://www.redhat.com/en/blog/replace-docker-podman-mac-revisited",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An updated architectural guide on replacing Docker Desktop with Podman on macOS. This revision covers modern updates to Podman Machine, performance-tuned mounting solutions, and port-forwarding schemes that simplify the developer experience on Apple Silicon."
+    },
+    {
+      "title": "scrivano.org: the journey to speed up running OCI containers",
+      "url": "https://scrivano.org/posts/2022-10-21-the-journey-to-speed-up-oci-containers",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An exceptional technical post investigating performance optimization avenues for OCI containers. It explores the historical startup bottlenecks of container initialization and deep dives into storage drivers, container startup phases, and runtime improvements inside tools like crun."
+    },
+    {
+      "title": "thenewstack.io: Container Best Practices: What They Are and Why You Should Care",
+      "url": "https://thenewstack.io/containers/container-best-practices-what-they-are-and-why-you-should-care",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A comprehensive catalog of enterprise-level design guidelines for developing containerized workloads. It focuses on minimized base images, rootless execution models, multi-stage compilation patterns, environment variable isolation, and automated vulnerability scanning at the repository layer."
+    },
+    {
+      "title": "youtube: How to live without Docker for developers - Part 1 | Migration from Docker to Buildah and Podman",
+      "url": "https://www.youtube.com/watch?app=desktop&v=Fl0iLoAMdzc&ab_channel=AndrewMalkov",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A video-based tutorial guiding developers through migration from Docker to Podman and Buildah, detailing how to live without a daemon. It contrasts performance profiles, daemon socket vulnerabilities, and tool-chain integrations. Highly recommended for system architects looking to secure local environments and standardize on OCI-compliant developer workflows."
+    },
+    {
+      "title": "Controlling Process Resources with Linux Control Groups (cgroups)",
+      "url": "https://labs.iximiuz.com/tutorials/controlling-process-resources-with-cgroups",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A system-level deep dive explaining Linux control groups (cgroups v1/v2). Demonstrates how Kubernetes translates resource limits/requests in YAML manifests to cgroup system boundaries, enforcing CPU and memory quotas."
+    },
+    {
+      "title": "crunchtools.com: Should I Use Docker Compose Or Podman Compose With Podman?",
+      "url": "https://crunchtools.com/should-i-use-docker-compose-or-podman-compose-with-podman",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "This architectural comparison contrasts the usage of Podman Compose with Docker Compose running on Podman's virtualized API socket. The synthesis recommends leveraging the Docker-compatible socket configuration in enterprise environments for high-fidelity compatibility with complex multi-container definitions."
+    },
+    {
+      "title": "darumatic.com: Podman - Introduction 🌟",
+      "url": "https://darumatic.com/blog/podman_introduction",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A foundational overview of Podman's primary features, security improvements, and daemon-free design. It explores how fork-exec architectures simplify process mapping within parent cgroups and align directly with Linux security paradigms like auditd tracking."
+    },
+    {
+      "title": "developers.redhat.com: Getting started with Buildah",
+      "url": "https://developers.redhat.com/blog/2021/01/11/getting-started-with-buildah",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "A comprehensive Red Hat Developers guide detailing the architectural transition from Dockerfile-based workflows to Buildah commands. It provides deep insights into script-driven image creation, showing engineers how to build nested filesystems directly inside OCI containers. The guide is highly practical for migrating complex legacy enterprise builds into lightweight Kubernetes-native deployment artifacts."
+    },
+    {
+      "title": "developers.redhat.com: How to pick the right container base image",
+      "url": "https://developers.redhat.com/blog/2021/04/13/how-to-pick-the-right-container-base-image",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Presents a decision matrix to help system architects choose the correct container base image. Evaluates security requirements, language dependencies, distribution sizes, and long-term support obligations across Alpine, Debian, and Red Hat UBI configurations."
+    },
+    {
+      "title": "developers.redhat.com: Using Podman Compose with Microcks: A cloud-native API mocking and testing tool",
+      "url": "https://developers.redhat.com/blog/2021/04/22/using-podman-compose-with-microcks-a-cloud-native-api-mocking-and-testing-tool",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Demonstrates executing Microcks, a cloud-native API mocking and testing tool, with Podman Compose in unprivileged host environments. This integration enables developers to simulate OpenAPI, gRPC, and AsyncAPI services locally without the overhead or security risks of managing a complex virtualized Docker daemon."
+    },
+    {
+      "title": "devopscube.com: Podman Tutorial For Beginners: Step by Step Guides 🌟",
+      "url": "https://devopscube.com/podman-tutorial-beginners",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "A comprehensive introductory manual providing step-by-step guidance on installing, configuring, and operating Podman container systems. It reviews Podman's daemonless, rootless architecture, standard registry authentication workflows, and how it handles container execution relative to Docker CLI."
+    },
+    {
+      "title": "fedoramagazine.org: Manage containers with Podman Compose",
+      "url": "https://fedoramagazine.org/manage-containers-with-podman-compose",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "This resource reviews the configuration of Podman Compose, a Python-based utility developed to interpret YAML schemas and execute local multi-container groupings. While it functions as a lightweight alternative, live grounding highlights that modern enterprise setups prefer native Docker Compose with `podman.sock` compatibility due to its deeper feature coverage."
+    },
+    {
+      "title": "fedoramagazine.org: Use Docker Compose with Podman to Orchestrate Containers on Fedora Linux",
+      "url": "https://fedoramagazine.org/use-docker-compose-with-podman-to-orchestrate-containers-on-fedora",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "An implementation manual focused on configuring Docker Compose pipelines to run on Fedora Linux workstations utilizing Podman's unprivileged user sockets. It explains how to bypass typical daemon-related attack vectors while maintaining high-fidelity support for standard multi-service YAML specs."
+    },
+    {
+      "title": "iongion.github.io: Podman Desktop Companion 🌟",
+      "url": "https://iongion.github.io/podman-desktop-companion",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Outlines an early community-driven Electron GUI companion built to manage Podman containers and networks visually. Live grounding notes that this community initiative has largely been succeeded by the official, enterprise-stable Podman Desktop application developed by Red Hat."
+    },
+    {
+      "title": "kubernetespodcast.com: Podman, with Daniel Walsh and Brent Baude",
+      "url": "https://kubernetespodcast.com/episode/164-podman",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An interview featuring Podman's core creators, Daniel Walsh and Brent Baude, discussing the development of daemonless container engines. They detail the platform's architectural evolution, integration with local desktop managers, and its role as a secure foundation for Kubernetes microservices deployment."
+    },
+    {
+      "title": "opensource.com: Get podman up and running on Windows using Linux",
+      "url": "https://opensource.com/article/21/10/podman-windows-wsl",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A detailed manual on installing and running Podman inside a manual WSL2 Linux distribution on Windows. This approach provides a customizable developer environment, walking through network bridging, storage optimizations, and subUID file mapping configurations."
+    },
+    {
+      "title": "opensource.com: Run a Linux virtual machine in Podman",
+      "url": "https://opensource.com/article/21/7/linux-podman",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "An architectural exploration of executing a nested Linux VM directly within an OCI-compliant container managed by Podman. This setup leverages nested systemd instances, enabling engineers to package legacy system-level workloads, VMs, or multi-process service layers without full VM overhead."
+    },
+    {
+      "title": "Podman remote clients for macOS and Windows",
+      "url": "https://www.redhat.com/en/blog/podman-clients-macos-windows",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "This architectural overview explains how to orchestrate containerized workloads on non-Linux platforms (macOS/Windows) using Podman remote clients. By establishing secure SSH channels to a backend Linux VM, this setup preserves Podman's trademark rootless, daemonless execution model. It eliminates local daemon management overhead while keeping host systems clean and isolated."
+    },
+    {
+      "title": "Promoting container images between registries with skopeo",
+      "url": "https://www.redhat.com/en/blog/promoting-container-images-between-registries-with-skopeo",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An official Red Hat technical article showcasing optimal architectures for promoting container images between registries using Skopeo. It details operational patterns to eliminate the 'docker pull' and 'docker push' steps in secure multi-environment CI/CD deployment gates. This methodology significantly reduces deployment time and prevents disk space exhaustion in worker nodes."
+    },
+    {
+      "title": "pythonspeed.com: Using Podman with BuildKit, the better Docker image builder 🌟",
+      "url": "https://pythonspeed.com/articles/podman-buildkit",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An advanced technical guide exploring how to configure rootless Podman to work with BuildKit, the high-performance image compiler. This configuration combines BuildKit's aggressive layer caching and multi-stage build speed optimizations with Podman's secure, unprivileged execution profile for modern container pipelines."
+    },
+    {
+      "title": "redhat.com: 5 Podman features to try now",
+      "url": "https://www.redhat.com/en/blog/podman-features-1",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Highlights five high-impact Podman features: systemd integration, rootless execution, pod support, multiple image store locations, and advanced CLI capabilities. It helps engineers adopt cloud-native features that bypass standard Docker runtime limitations."
+    },
+    {
+      "title": "redhat.com: Build Kubernetes pods with Podman play kube",
+      "url": "https://www.redhat.com/en/blog/podman-play-kube-updates",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Examines the `podman play kube` command, which allows Podman to parse and deploy standard Kubernetes YAML definitions locally. This capability allows engineers to test and validate multi-container Kubernetes pod networks in a lightweight, local environment without a running Kubernetes cluster."
+    },
+    {
+      "title": "redhat.com: Create fast, easy, and repeatable containers with Podman and shell scripts",
+      "url": "https://www.redhat.com/en/blog/create-containers-podman-quickly",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Demonstrates writing reproducible, automated container management pipelines using lightweight shell scripts coupled with Podman's CLI. It covers passing dynamic configurations, parsing telemetry data, and setting up automated cleanup tasks in resource-constrained environments."
+    },
+    {
+      "title": "redhat.com: Exploring the new Podman secret command 🌟",
+      "url": "https://www.redhat.com/en/blog/new-podman-secrets-command",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An in-depth look at the `podman secret` command subsystem, which manages sensitive credentials securely on the local host keyring rather than hardcoding them in images. This pattern brings Kubernetes-style secret mounting to systemd and standalone container workloads, preventing credentials leakage in microservice environments."
+    }
+  ]
+}

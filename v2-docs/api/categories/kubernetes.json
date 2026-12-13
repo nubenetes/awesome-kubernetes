@@ -1,0 +1,681 @@
+{
+  "okf_version": "0.3",
+  "slug": "kubernetes",
+  "title": "Kubernetes",
+  "dimension": "Architectural Foundations",
+  "url": "https://nubenetes.com/kubernetes/",
+  "resource_count": 668,
+  "fresh_2025_2026_count": 95,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[DE FACTO STANDARD]",
+    "[GUIDE]",
+    "[ENTERPRISE-STABLE]",
+    "[LEGACY]",
+    "[EMERGING]",
+    "[DRP-RESILIENCE]",
+    "[CASE STUDY]"
+  ],
+  "resources": [
+    {
+      "title": "containerd - An open and reliable container runtime",
+      "url": "https://github.com/containerd/containerd",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 21449,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "graduated",
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "containerd is an industry-standard container runtime designed to be embedded into larger systems like Kubernetes. Following the deprecation of Docker's native runtime engine in Kubernetes, containerd has emerged as the de facto execution engine for production-grade orchestrators."
+    },
+    {
+      "title": "Client Libraries for Kubernetes",
+      "url": "https://nubenetes.com/kubernetes-client-libraries",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Complete directory of supported Kubernetes API client libraries (Python, Go, Java, JavaScript, etc.). Details patterns for programmatic service discovery, controller building, and custom automation direct from application runtime code."
+    },
+    {
+      "title": "Crossplane",
+      "url": "https://nubenetes.com/crossplane",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Comprehensive review of Crossplane, a CNCF control-plane framework transforming Kubernetes clusters into universal infrastructure schedulers. Permits declarative definition of cloud resources (RDS, S3, VMs) alongside native Kubernetes schemas."
+    },
+    {
+      "title": "Helm",
+      "url": "https://nubenetes.com/helm",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Deep-dive architecture portal on Helm, the package manager for Kubernetes. Focuses on structuring dry templates, lifecycle hooks, chart dependencies, release versioning, and secure variables management inside GitOps pipelines."
+    },
+    {
+      "title": "Kubernetes Storage - Volumes",
+      "url": "https://nubenetes.com/kubernetes-storage/#kubernetes-volumes",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Detailed catalog explaining stateful execution patterns inside Kubernetes. Focuses on lifecycle dynamics of Ephemeral, Persistent (PV), and PersistentVolumeClaims (PVC), alongside container storage interfaces (CSI) used to integrate modern storage backends."
+    },
+    {
+      "title": "kubernetes.io: Kubernetes API",
+      "url": "https://kubernetes.io/docs/reference/kubernetes-api",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The official documentation reference for the Kubernetes REST API. Maps core concepts, path definitions, custom resources, authorization structures, and api resource versions across stable and beta branches."
+    },
+    {
+      "title": "Serverless Architectures",
+      "url": "https://nubenetes.com/serverless",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "In-depth analysis exploring execution concepts, billing architectures, scalability curves, and performance tradeoffs inherent in Serverless patterns. Details key differences between FaaS, cloud-managed runtimes, and self-hosted Knative workloads."
+    },
+    {
+      "title": "iximiuz.com: Containers vs. Pods - Taking a Deeper Look",
+      "url": "https://labs.iximiuz.com/tutorials/containers-vs-pods",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
+      ],
+      "summary": "Deep technical review of the boundaries separating a standard Linux container from a Kubernetes Pod. Illustrates namespace sharing, IPC barriers, loopback network interfaces, and volume mounting mechanics between multi-container structures."
+    },
+    {
+      "title": "iximiuz.com: How Kubernetes Reinvented Virtual Machines (in a good sense) 🌟🌟",
+      "url": "https://labs.iximiuz.com/tutorials/kubernetes-vs-virtual-machines",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]",
+        "[HYPERVISOR]"
+      ],
+      "summary": "Insightful analysis explaining how Kubernetes replicates hypervisor features through API-driven isolation, network namespaces, and cgroups. Demonstrates how K8s serves as the cloud operating system, abstraction layer, and software-defined datacenter."
+    },
+    {
+      "title": "cdk8s",
+      "url": "https://github.com/cdk8s-team/cdk8s",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 4823,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "sandbox",
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[EMERGING]"
+      ],
+      "summary": "The GitHub repository containing the core source code for CDK8s. It allows developers to model Kubernetes resources as structured code in TypeScript, Python, Java, or Go. It features full support for custom-generated CRDs, letting platform teams build clean, reusable configuration libraries."
+    },
+    {
+      "title": "cloud.google.com: What is Kubernetes? 🌟",
+      "url": "https://cloud.google.com/learn/what-is-kubernetes",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A comprehensive foundation on Kubernetes, detailing its architectural pillars including the control plane, worker nodes, and declarative API engine. It outlines container scheduling, automated self-healing, and service discovery mechanisms essential for running resilient, modern cloud-native systems."
+    },
+    {
+      "title": "engineering.monday.com: monday.com’s Multi-Regional Architecture: A Deep Dive",
+      "url": "https://engineering.monday.com/monday-coms-multi-regional-architecture-a-deep-dive",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CASE STUDY]",
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A real-world architectural dissection of how monday.com implemented a highly resilient, multi-regional cloud strategy to improve latency and adhere to strict regional data regulations. Explains state replication strategies, request routing optimizations, and database scaling bottlenecks encountered during global scaling."
+    },
+    {
+      "title": "\"It's funny: everyone thinks CPU requests are only used for scheduling (WRONG) and memory requests determine who gets OOMKilled (WRONG) but it's actually the opposite! At runtime, memory requests do nothing, but CPU requests DO\" 🌟",
+      "url": "https://x.com/aantn",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A critical technical insight correcting widespread misconceptions about resource allocation. Highlights that CPU requests dictate runtime processing priority shares under CPU contention, while memory limits (not requests) trigger OOM termination events."
+    },
+    {
+      "title": "cloudtechtwitter.com: Introduction to Kubernetes 🌟🌟🌟",
+      "url": "https://www.cloudtechtwitter.com/2022/05/dont-miss-next-article-be-first-to-be.html",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A robust technical introduction mapping out basic abstractions and cluster deployment strategies. Serves as a great portal reference guide for standard definitions of services, controllers, and volumes."
+    },
+    {
+      "title": "compliantkubernetes.io: Compliant Kubernetes is a Certified Kubernetes distribution, that complies with: HIPAA, GDPR, PCI DSS, FFFS 2014:7, ISO 27001, etc. 🌟",
+      "url": "https://elastisys.io/compliantkubernetes",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[EBPF]"
+      ],
+      "summary": "A highly secure, certified Kubernetes distribution engineered by Elastisys to meet rigorous regulatory compliance frameworks including GDPR, HIPAA, and PCI DSS. It features built-in security tooling such as Harbor registry image signing, Falco runtime intrusion detection, Open Policy Agent (OPA) gatekeeper policies, and unified audit logging out of the box."
+    },
+    {
+      "title": "docs.google.com: Kubernetes For Everyone 🌟🌟",
+      "url": "https://docs.google.com/document/d/1p4ZYQYM2VrMCR8K3T68JOMzWHlV-C8Jogrl9Ces77OA/edit",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A collaborative, highly comprehensive community guide detailing core mechanics, networking layers, API objects, and day-to-day kubectl recipes. Essential for deep conceptual comprehension of the Kubernetes api-driven design."
+    },
+    {
+      "title": "kubernetes.io: Kubernetes is Moving on From Dockershim: Commitments and Next Steps",
+      "url": "https://kubernetes.io/blog/2022/01/07/kubernetes-is-moving-on-from-dockershim",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An official advisory detailing the definitive deprecation and removal of Dockershim in Kubernetes 1.24. Instructs cluster administrators on migrating node environments to direct CNI/CRI engines like containerd or CRI-O."
+    },
+    {
+      "title": "awstip.com: Essential plugins for Kubectl CLI",
+      "url": "https://awstip.com/essential-plugins-for-kubectl-cli-e35cbc99037b?gi=992a81a2b606",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for awstip.com: Essential plugins for Kubectl CLI covering Krew a plugin manager for kubectl plugins in Kubernetes (awstip.com)."
+    },
+    {
+      "title": "blog.devgenius.io: Choosing an Optimal Kubernetes Worker Node Size for Your Startup 🌟",
+      "url": "https://blog.devgenius.io/choosing-an-optimal-kubernetes-worker-node-size-e0eacab408c4?gi=f8e6b1442df7",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for blog.devgenius.io: Choosing an Optimal Kubernetes Worker Node Size for Your Startup 🌟 covering Introduction in Kubernetes (blog.devgenius.io)."
+    },
+    {
+      "title": "chrisedrego.medium.com: Power of PriorityClass in Kubernetes 🌟",
+      "url": "https://chrisedwardrego.medium.com/power-of-priorityclass-in-kubernetes-87505260ecb6",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for chrisedrego.medium.com: Power of PriorityClass in Kubernetes 🌟 covering Kubernetes Pods in Kubernetes (chrisedwardrego.medium.com)."
+    },
+    {
+      "title": "faun.pub: Git Clone using Init-container | Kubernetes",
+      "url": "https://faun.pub/git-clone-using-init-container-kubernetes-b49535be6968?gi=ce75be56aab9",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for faun.pub: Git Clone using Init-container | Kubernetes covering Kubernetes Open Source Container Orchestation in Kubernetes (faun.pub)."
+    },
+    {
+      "title": "faun.pub: Hierarchical Namespaces in Kubernetes",
+      "url": "https://faun.pub/hierarchical-namespaces-in-kubernetes-5b07ea2c3e65?gi=f0439e501e1c",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for faun.pub: Hierarchical Namespaces in Kubernetes covering Kubernetes Namespaces and Multi Tenancy. Self Service Namespaces in Kubernetes (faun.pub)."
+    },
+    {
+      "title": "itnext.io: CPU Request + Limit in Kubernetes | Daniele Polencic 🌟🌟",
+      "url": "https://itnext.io/cpu-limits-and-requests-in-kubernetes-fa9d55948b7c?gi=7fb6acf72fdd",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: CPU Request + Limit in Kubernetes | Daniele Polencic 🌟🌟 covering Kubernetes Quality of Service QOS. Kubernetes Resource and Capacity Management. Capacity Planning. Resource Quotas per namespace LimitRanges per namespace Limits and Requests per POD in Kubernetes (itnext.io)."
+    },
+    {
+      "title": "itnext.io: Do You Need Multi-Clusters? 🌟",
+      "url": "https://itnext.io/do-you-need-multi-clusters-6e58556f7f06?gi=3cecdb212034",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Do You Need Multi-Clusters? 🌟 covering Architecting Kubernetes clusters. Node Size. Multi Clusters and Hybrid Cloud in Kubernetes (itnext.io)."
+    },
+    {
+      "title": "itnext.io: Integrating Compliance for Kubernetes Pipeline",
+      "url": "https://itnext.io/integrating-compliance-for-kubernetes-pipeline-c538415401c5?gi=c9ab60e1c07e",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Integrating Compliance for Kubernetes Pipeline covering Kubernetes Best Practices and Tips in Kubernetes (itnext.io)."
+    },
+    {
+      "title": "itnext.io: Kubernetes Graceful Shutdown | Daniele Polencic 🌟",
+      "url": "https://itnext.io/how-do-you-gracefully-shut-down-pods-in-kubernetes-fb19f617cd67?gi=f042b9745e0d",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Kubernetes Graceful Shutdown | Daniele Polencic 🌟 covering Kubernetes Pods in Kubernetes (itnext.io)."
+    },
+    {
+      "title": "itnext.io: Kubernetes Scheduler Deep Dive | Daniele Polencic",
+      "url": "https://itnext.io/kubernetes-scheduler-deep-dive-fdfcb516be30?gi=ecf1e53d42df",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Kubernetes Scheduler Deep Dive | Daniele Polencic covering Kubernetes Pods in Kubernetes (itnext.io)."
+    },
+    {
+      "title": "itnext.io: Labels & Annotations in Kubernetes | Daniele Polencic",
+      "url": "https://itnext.io/labels-and-annotations-in-kubernetes-234944b0f7ab?gi=f2083de568c7",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Labels & Annotations in Kubernetes | Daniele Polencic covering Kubernetes Labels and Selectors in Kubernetes (itnext.io)."
+    },
+    {
+      "title": "itnext.io: Memory Request + Limit in Kubernetes | Daniele Polencic 🌟🌟",
+      "url": "https://itnext.io/memory-requests-and-limits-in-kubernetes-1c9cd573b3ab?gi=638377ee2bdf",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Memory Request + Limit in Kubernetes | Daniele Polencic 🌟🌟 covering Kubernetes Quality of Service QOS. Kubernetes Resource and Capacity Management. Capacity Planning. Resource Quotas per namespace LimitRanges per namespace Limits and Requests per POD in Kubernetes (itnext.io)."
+    },
+    {
+      "title": "itnext.io: Multi-Tenancy in Kubernetes | Daniele Polencic 🌟🌟",
+      "url": "https://itnext.io/multi-tenancy-in-kubernetes-332ff88d55d8?gi=09268a3dee6e",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Multi-Tenancy in Kubernetes | Daniele Polencic 🌟🌟 covering Kubernetes Namespaces and Multi Tenancy. Self Service Namespaces in Kubernetes (itnext.io)."
+    },
+    {
+      "title": "itnext.io: POD rebalancing and allocations in kubernetes | Daniele Polencic 🌟🌟",
+      "url": "https://itnext.io/pod-rebalancing-and-allocations-in-kubernetes-df3dbfb1e2f9?gi=81ab1171fcde",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: POD rebalancing and allocations in kubernetes | Daniele Polencic 🌟🌟 covering Kubernetes Pods in Kubernetes (itnext.io)."
+    },
+    {
+      "title": "itnext.io: Sticky sessions canary releases in kubernetes Daniele Polencic",
+      "url": "https://itnext.io/sticky-sessions-and-canary-releases-in-kubernetes-8c45de2b0a2e?gi=916aeeb61819",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Sticky sessions canary releases in kubernetes Daniele Polencic covering Kubernetes Deployment ReplicaSet Rollling Updates and Rollbacks in Kubernetes (itnext.io)."
+    },
+    {
+      "title": "itnext.io: Working with the kubernetes API | Daniele Polencic 🌟",
+      "url": "https://itnext.io/working-with-the-kubernetes-api-587bc5941992?gi=191e4f2ce204",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Working with the kubernetes API | Daniele Polencic 🌟 covering Kubernetes API in Kubernetes (itnext.io)."
+    },
+    {
+      "title": "levelup.gitconnected.com: How to guess the right size for your Kubernetes Pods?",
+      "url": "https://levelup.gitconnected.com/how-to-guess-the-right-size-for-your-kubernetes-pods-9c88686fec?gi=6ed9367f7c65",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for levelup.gitconnected.com: How to guess the right size for your Kubernetes Pods? covering Kubernetes Best Practices and Tips in Kubernetes (levelup.gitconnected.com)."
+    },
+    {
+      "title": "mixi-developers.mixi.co.jp: Comparing External Secrets Operator with Secret Storage CSI as Kubernetes External Secrets is Deprecated",
+      "url": "https://mixi-developers.mixi.co.jp/compare-eso-with-secret-csi-402bf37f20bc?gi=64ddf3e4fb8c",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LEGACY]"
+      ],
+      "summary": "Technical documentation and implementation reference for mixi-developers.mixi.co.jp: Comparing External Secrets Operator with Secret Storage CSI as Kubernetes External Secrets is Deprecated covering Kubernetes Secrets in Kubernetes (mixi-developers.mixi.co.jp)."
+    },
+    {
+      "title": "github.com/kubecost: kubecost-exporter - Running Kubecost as a Prometheus metric exporter",
+      "url": "https://github.com/opencost/opencost",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 6590,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "incubating",
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The official repository for OpenCost, the CNCF sandbox standard defining vendor-neutral APIs for cloud-native cost allocation. Operates as an open-source real-time metrics exporter for Prometheus, serving as the industry standard benchmark across multi-cloud deployments."
+    },
+    {
+      "title": "kustomize",
+      "url": "https://github.com/kubernetes-sigs/kustomize",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 12194,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Duplicate entry for Kustomize, highlighting its role as a CNCF-backed declarative customization engine. It uses a composition-based system to configure variations of YAML files without standard template parameters, serving as a clean alternative to Helm."
+    },
+    {
+      "title": "bmuschko/ckad-crash-course: Certified Kubernetes Application Developer (CKAD)' Crash Course",
+      "url": "https://github.com/bmuschko/ckad-crash-course",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A repository housing comprehensive code examples, study guides, and hands-on exercises complementing Benjamin Muschko's CKAD Crash Course. It focuses on application design, deployment configurations, security contexts, and troubleshooting methodologies essential to the Linux Foundation blueprint."
+    },
+    {
+      "title": "bmuschko/ckad-prep",
+      "url": "https://github.com/bmuschko/ckad-prep",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An alternative preparation repository designed by Benjamin Muschko, offering structured sample solutions, resource manifests, and command-line blueprints to ace the CKAD exam. It isolates complex concepts like readiness/liveness probes, service definition, and rolling updates into easy-to-digest exercises."
+    },
+    {
+      "title": "infoq.com: The Great Lambda Migration to Kubernetes Jobs—a Journey in Three Parts 🌟",
+      "url": "https://www.infoq.com/articles/lambda-migration-k8s-jobs",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CASE STUDY]",
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A thorough post-mortem migrating heavy serverless infrastructure (AWS Lambda) into native Kubernetes batch Jobs. Discusses runtime optimizations, cost benefits, and developer velocity differences of running self-hosted orchestrations."
+    },
+    {
+      "title": "iximiuz.com: How To Call Kubernetes API using Simple HTTP Client 🌟🌟🌟",
+      "url": "https://iximiuz.com/en/posts/kubernetes-api-call-simple-http-client",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
+      ],
+      "summary": "A highly practical walk-through illustrating how to query the Kubernetes API securely from any external script or HTTP client. Focuses on certificate manipulation and authentication headers."
+    },
+    {
+      "title": "iximiuz.com: How To Extend Kubernetes API - Kubernetes vs. Django",
+      "url": "https://iximiuz.com/en/posts/kubernetes-api-how-to-extend",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Contrasts the architectural approaches of the Kubernetes API with classical web frameworks like Django. Highlights reconciliation loops and declarative infrastructure patterns."
+    },
+    {
+      "title": "iximiuz.com: Working with Kubernetes API",
+      "url": "https://iximiuz.com/en/series/working-with-kubernetes-api",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A comprehensive series dissecting the internal design of the API Server. Thoroughly details etcd storage bindings, API conversion rules, and the mechanics of watch events."
+    },
+    {
+      "title": "iximiuz.com: Working with Kubernetes API - Resources, Kinds, and Objects",
+      "url": "https://iximiuz.com/en/posts/kubernetes-api-structure-and-terminology",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
+      ],
+      "summary": "An elegant structural analysis clarifying confusing terminology in the Kubernetes API. Explores the explicit definitions and dependencies of Kinds, Resources, and active cluster Objects."
+    },
+    {
+      "title": "kubernetes.io: Introducing ClusterClass and Managed Topologies in Cluster API",
+      "url": "https://kubernetes.io/blog/2021/10/08/capi-clusterclass-and-managed-topologies",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Introduces ClusterClass and managed topologies inside Cluster API (CAPI). Explains how to scale bare-metal or cloud platforms using declarative templates and structured configurations."
+    },
+    {
+      "title": "learnk8s.io: Graceful shutdown and zero downtime deployments in Kubernetes",
+      "url": "https://learnkube.com/graceful-shutdown",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "This reference analyzes pod termination lifecycles (SIGTERM, preStop hooks, and endpoint slice propagation delay). It contrasts standard rolling updates with the necessity of configuring a preStop hook to handle delayed traffic shifts, resolving the classic race condition between kubernetes API endpoint updates and pod eviction."
+    },
+    {
+      "title": "submarinerio",
+      "url": "https://x.com/submarinerio",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Official updates and development tracking for Submariner, a CNCF-hosted tool providing direct, secure networking between pods across independent Kubernetes clusters. Facilitates multi-cluster deployments with native IP routing and encrypted tunnels."
+    },
+    {
+      "title": "telepresenceio",
+      "url": "https://x.com/telepresenceio",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Community resources for Telepresence (CNCF Sandbox), a critical developer tool for fast-loop local microservice debugging against remote Kubernetes clusters. Telepresence establishes a bidirectional network proxy, bridging local IDEs with in-cluster dependencies."
+    },
+    {
+      "title": "thenewstack.io: Kubernetes Is Not Just About Containers — It’s About the API 🌟",
+      "url": "https://thenewstack.io/kubernetes-is-not-just-about-containers-its-about-the-api",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A shift in perspective that views Kubernetes not merely as a container tool, but as an extensible universal control plane driven by its declarative API. Introduces the power of custom resources and operators."
+    },
+    {
+      "title": "thenewstack.io: Monolithic Development Practices Kill Powerful Kubernetes Benefits 🌟🌟",
+      "url": "https://thenewstack.io/monolithic-development-practices-kill-powerful-kubernetes-benefits",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Critiques the common anti-pattern of running tightly-coupled monolithic applications on Kubernetes without adjusting architectural paradigms. Demonstrates why horizontal scaling and self-healing require loose coupling."
+    }
+  ]
+}

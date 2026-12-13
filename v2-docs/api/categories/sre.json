@@ -1,0 +1,688 @@
+{
+  "okf_version": "0.3",
+  "slug": "sre",
+  "title": "SRE",
+  "dimension": "Platform & Site Reliability",
+  "url": "https://nubenetes.com/sre/",
+  "resource_count": 58,
+  "fresh_2025_2026_count": 11,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[EMERGING]",
+    "[ENTERPRISE-STABLE]",
+    "[DE FACTO STANDARD]",
+    "[SRE]",
+    "[AI-INFRASTRUCTURE]",
+    "[AIOPS]",
+    "[AZURE]"
+  ],
+  "resources": [
+    {
+      "title": "Skills for Real Engineers",
+      "url": "https://github.com/mattpocock/skills",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 314857,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An exceptionally popular repository detailing the foundational principles, design philosophies, and architectural protocols required for master-level software delivery. While the curator focuses on career advancement, live engineering practice indicates that mastering these fundamentals is vital to surviving rapid AI development shifts. It represents an elite reference for engineering standardizations."
+    },
+    {
+      "title": "Monitoring Distributed Systems - Google SRE Book",
+      "url": "https://sre.google/sre-book/monitoring-distributed-systems",
+      "year": "2016",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The foundational text establishing distributed systems monitoring fundamentals. Introduces the 'four golden signals' (latency, traffic, errors, and saturation) and addresses the core engineering trade-offs between white-box and black-box monitoring. Curator Insight: Seminal SRE literature defining core telemetry metrics. Live Grounding: Remains the architectural blueprint for modern production-grade telemetry frameworks globally."
+    },
+    {
+      "title": "OpenSLO specification 🌟",
+      "url": "https://github.com/OpenSLO/OpenSLO",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": 1496,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The vendor-agnostic OpenSLO specification defines standard YAML schemas for declaring SLOs, SLIs, and error budgets. In 2026, it remains the standard for orchestrating declarative system health models inside GitOps automation."
+    },
+    {
+      "title": "GitHub availability report: September 2026",
+      "url": "https://github.blog/news-insights/company-news/github-availability-report-september-2026",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AZURE]",
+        "[CASE STUDY]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[INCIDENT-MANAGEMENT]",
+        "[SRE]"
+      ],
+      "summary": "This September 2026 availability report provides a transparent post-mortem of GitHub's platform incidents, heavily focusing on their ongoing architectural migration to Azure infrastructure. From an SRE perspective, the report serves as a critical case study in managing distributed state transitions and mitigating cascading failures in hyper-scale developer ecosystems. While not a deployable cloud-native tool, this document offers invaluable architectural telemetry on Day-2 operations, disaster recovery protocols, and enterprise incident management strategies essential for cloud architects designing resilient CI/CD pipelines."
+    },
+    {
+      "title": "How to Check and Configure NVIDIA GPUDirect Storage for Your Platform",
+      "url": "https://developer.nvidia.com/blog/how-to-check-and-configure-nvidia-gpudirect-storage-for-your-platform",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI-INFRASTRUCTURE]",
+        "[DIAGNOSTICS]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[LLM]",
+        "[STORAGE]"
+      ],
+      "summary": "The gds-diag utility provides critical Day-2 diagnostic capabilities for validating NVIDIA GPUDirect Storage (GDS) deployments, ensuring Direct Memory Access (DMA) between NVMe storage and GPU memory successfully bypasses CPU bottlenecks. From an architectural perspective, cloud-native SREs utilize this open-source tool alongside the NVIDIA GPU Operator to audit hardware topologies, MOFED drivers, and PCIe bandwidth limits across high-density Kubernetes AI clusters. As 2026 AI platforms increasingly rely on massive dataset ingestion for LLM inference and training, proactively configuring and validating GDS establishes the foundational storage optimization layer necessary to prevent distributed GPU starvation."
+    },
+    {
+      "title": "How Ultrafast cut incident investigation at OpenAI from hours to minutes",
+      "url": "https://openai.com/index/openai-cut-incident-investigation",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AIOPS]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[INCIDENT-RESPONSE]",
+        "[SRE]"
+      ],
+      "summary": "OpenAI's Site Reliability Engineering teams have adopted a specialized high-speed 'Ultrafast' mode within Codex to drastically reduce incident resolution times. Integrated directly into Slack orchestration channels, the AI agent continuously monitors telemetry, investigates multiple potential failure points simultaneously, and synthesizes root cause analyses in near real-time. This internal operational shift demonstrates the immense value of low-latency AI assistants in high-stress, production-critical SRE environments."
+    },
+    {
+      "title": "How we reduced core unit boot time from hours to minutes",
+      "url": "https://blog.cloudflare.com/optimizing-core-unit-boot-time",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "This technical post explores how Cloudflare diagnosed and optimized a critical UEFI-stage boot bottleneck affecting their Gen12 bare-metal fleet of nearly 2,000 servers. Engineers traced the multi-hour reboot delays to an unoptimized linear search through empty network boot interfaces triggered after routine firmware updates. The resolution involved explicit PXE network boot sequence declarations, custom UEFI configuration validation steps using a stateful `uefi-same-hex` boolean flag, and iPXE automation that brought reboots down from hours to minutes."
+    },
+    {
+      "title": "Iter8",
+      "url": "https://iter8.tools",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A Kubernetes-native release validation and progressive delivery tool. Iter8 enables automated canary testing, A/B testing, and SLO evaluation. It coordinates traffic shifting using Service Meshes or Gateways, evaluating metrics from Prometheus and metrics-server to automate rollbacks or promote stable microservice builds."
+    },
+    {
+      "title": "A Reboot Is Still a Deployment",
+      "url": "https://stackoverflow.blog/2026/11/24/a-reboot-is-still-a-deployment",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "SRE analysis explaining why host reboots alter kernel, mount, and concurrency boundaries and therefore require functional work verification rather than simple process uptime checks."
+    },
+    {
+      "title": "How OpenAI's Performance Factory keeps ChatGPT fast",
+      "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Production engineering breakdown of OpenAI's Codex-powered autonomous system that investigates latency regressions, validates root causes, and verifies post-deploy recovery."
+    },
+    {
+      "title": "Building Service Topology at Scale: Architecture, Challenges, and Lessons Learned",
+      "url": "https://netflixtechblog.com/building-service-topology-at-scale-architecture-challenges-and-lessons-learned-f4b792f3f0d8?source=rss----2615bd06b42e---4",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and architectural reference for Building Service Topology at Scale: Architecture, Challenges, and Lessons Learned in the SRE ecosystem (netflixtechblog.com)."
+    },
+    {
+      "title": "The August 17 outage, and the work ahead",
+      "url": "https://github.blog/news-insights/company-news/the-august-17-outage-and-the-work-ahead",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and architectural reference for The August 17 outage, and the work ahead in the SRE ecosystem (github.blog)."
+    },
+    {
+      "title": "The Data Canary: How Netflix Validates Catalog Metadata",
+      "url": "https://netflixtechblog.com/the-data-canary-how-netflix-validates-catalog-metadata-18b699d58e36?gi=d207ab9cb1e7&source=rss----2615bd06b42e---4",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for The Data Canary: How Netflix Validates Catalog Metadata covering Canary Analysis in SRE (netflixtechblog.com)."
+    },
+    {
+      "title": "blog.acethecloud.com: A Step-by-Step Guide to Calculate SLAs, SLIs, and SLOs for Your IT Services",
+      "url": "https://blog.acethecloud.com/a-step-by-step-guide-to-calculating-slas-slis-and-slos-for-your-it-services-6f0a07b67bb5?gi=cf3ea61a2e17",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for blog.acethecloud.com: A Step-by-Step Guide to Calculate SLAs, SLIs, and SLOs for Your IT Services covering Service Level Objectives SLO in SRE (blog.acethecloud.com)."
+    },
+    {
+      "title": "itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps",
+      "url": "https://www.techtarget.com/it-strategy/answer/ITPro-Today-Network-Computing-IoT-World-Today-combine-with-TechTarget",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Technical documentation and implementation reference for itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps covering State of DevOps. Googles DevOps Research and Assessment DORA in DevOps (techtarget.com)."
+    },
+    {
+      "title": "Platform Democracy: Rethinking Who Builds and Consumes Your Internal Platform",
+      "url": "https://www.syntasso.io/post/platform-democracy-rethinking-who-builds-and-consumes-your-internal-platform",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Explores the shift from top-down platform imposition to a collaborative platform democracy model where users actively influence platform features. Focuses on Kratix-style platform design that co-creates platform capabilities to better align with actual developer workflows and organizational requirements."
+    },
+    {
+      "title": "dev.to: DevOps vs SRE: What's The Difference?",
+      "url": "https://dev.to/thenjdevopsguy/devops-vs-sre-what-s-the-difference-560d",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Presents a clear conceptual division between DevOps and SRE. Articulates the common industry saying 'SRE implements DevOps' by demonstrating how SRE tools like SLOs and error budgets concretely measure DevOps goals."
+    },
+    {
+      "title": "dev.to: What You Need to Break into DevOps and SRE",
+      "url": "https://dev.to/thenjdevopsguy/what-you-need-to-break-into-devops-and-sre-3fp5",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A foundational roadmap detailing the core operating system, networking, programming, and configuration management capabilities required to break into modern DevOps and SRE roles."
+    },
+    {
+      "title": "devops.com: How the SRE Role Is Evolving",
+      "url": "https://devops.com/how-the-sre-role-is-evolving",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Tracks the industry evolution of SRE from isolated teams to a core cross-functional engineering practice. Highlights the transition from managing static infrastructure to developing programmatic automation platforms."
+    },
+    {
+      "title": "devops.com: SRE Vs. Platform Engineering: What’s the Difference?",
+      "url": "https://devops.com/sre-vs-platform-engineering-whats-the-difference",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Differentiates the core focuses of Platform Engineering and SRE. Analyzes how SRE teams protect application reliability, while Platform Engineering optimizes developer velocity by packaging tools into Internal Developer Platforms (IDPs)."
+    },
+    {
+      "title": "devops.com: Top Nine Skills for SREs to Master 🌟",
+      "url": "https://devops.com/top-nine-skills-for-sres-to-master",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Highlights nine critical technical skills for SREs, including writing high-quality infrastructure automation, building telemetry dashboards, designing reliable distributed networks, and mastering cloud platform paradigms."
+    },
+    {
+      "title": "getcortexapp.com: A guide to the best SRE tools",
+      "url": "https://www.cortex.io/post/a-guide-to-the-best-sre-tools",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Cortex's architectural guide evaluating modern SRE tooling stacks. Highlights service catalogs, central tracking, alert deduplication, automated runbooks, and performance benchmarking."
+    },
+    {
+      "title": "infracloud.io: Site Reliability Engineering (SRE) Best Practices",
+      "url": "https://www.infracloud.io/blogs/sre-best-practices",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Compiles architectural and cultural patterns for establishing cloud-native SRE. Key focuses include automated toil elimination, disaster recovery automation, chaos engineering practices, and objective-based release gates."
+    },
+    {
+      "title": "linkedin.com: SRE: Key Insights-\"Done the right way”",
+      "url": "https://www.linkedin.com/pulse/sre-key-insights-done-right-way-shankar-muniyappa",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Outlines foundational SRE principles emphasizing the alignment of software engineering practices with operations. Discusses error budgets, blameless postmortems, and building self-healing systems as pillars to avoid organizational friction."
+    },
+    {
+      "title": "phoenixnap.com: SRE Vs. DevOps: Differences Explained 🌟",
+      "url": "https://phoenixnap.com/blog/sre-vs-devops",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Deep-dive analysis comparing the technical implementation differences between DevOps practices and SRE methods. Concretely defines metrics like SLIs, SLOs, and SLA relationships."
+    },
+    {
+      "title": "thenewstack.io: Automate User Satisfaction with This GitOps-Friendly Spec for Service Level Objectives",
+      "url": "https://thenewstack.io/automate-user-satisfaction-with-this-gitops-friendly-spec-for-service-level-objectives",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Explores using GitOps mechanics to track reliability definitions. Outlines managing SLO declarations as declarative code in Git repository workflows to programmatically configure observability tools."
+    },
+    {
+      "title": "thenewstack.io: Centralized vs. Decentralized Operations",
+      "url": "https://thenewstack.io/sharing-the-operations-burden-centralized-vs-decentralized",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Analyzes the architectural and operational trade-offs of centralized operations versus decentralized embedded-SRE teams. Helps platform architects structure their engineering departments based on business unit autonomy and release velocity."
+    },
+    {
+      "title": "thenewstack.io: How the SRE Experience Is Changing with Cloud Native 🌟",
+      "url": "https://thenewstack.io/how-the-sre-experience-is-changing-with-cloud-native",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Discusses how the shift to highly dynamic microservices and declarative Kubernetes operators has changed SRE workloads. SREs now prioritize building internal control planes and standardizing platform telemetry over manual server patching."
+    },
+    {
+      "title": "thenewstack.io: SRE vs. DevOps? Successful Platform Engineering Needs Both",
+      "url": "https://thenewstack.io/sre-vs-devops-successful-platform-engineering-needs-both",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Argues that successful modern Platform Engineering requires marrying DevOps velocity patterns with SRE reliability practices inside the developer platform tooling layer."
+    },
+    {
+      "title": "thenewstack.io: Validate Service-Level Objectives of REST APIs Using Iter8",
+      "url": "https://thenewstack.io/validate-service-level-objectives-of-rest-apis-using-iter8",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Demonstrates utilizing Iter8 to execute programmatic SLO assertions on REST endpoints. Ideal for modern CI/CD patterns validating performance bounds before traffic transitions to production."
+    },
+    {
+      "title": "circonus.com: Monitoring for Success: What All SREs Need to Know",
+      "url": "https://www.circonus.com/2021/04/monitoring-for-success-what-all-sres-need-to-know",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Examines monitoring frameworks focused on business outcomes rather than raw resource metrics. Guides SREs on setting up context-rich telemetry pipelines that prioritize application-level user experience over physical host utilization."
+    },
+    {
+      "title": "devops.com: Day in the Life of a Site Reliability Engineer (SRE)",
+      "url": "https://devops.com/day-in-the-life-of-a-site-reliability-engineer-sre",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An informative run-through of the operational reality of SRE. Explains typical workflows, on-call paging procedures, metric reviews, postmortem writing, and automated tool-building shifts."
+    },
+    {
+      "title": "devops.com: How SREs Benefit From Feature Flags",
+      "url": "https://devops.com/how-sres-benefit-from-feature-flags",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Investigates the role of feature flags in risk mitigation. Demonstrates how isolating application deployment from runtime feature activation enables SREs to instantly disable buggy paths without executing a full application rollback."
+    },
+    {
+      "title": "infoq.com: Observing and Understanding Failures: SRE Apprentices",
+      "url": "https://www.infoq.com/presentations/sre-apprentices",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "InfoQ presentation highlighting pedagogical methods for onboarding junior SREs. Focuses on developing systemic mental models for debugging multi-tier failures and safely operating complex, distributed live environments."
+    },
+    {
+      "title": "openshift.com: From Ops to SRE - Evolution of the OpenShift Dedicated Team",
+      "url": "https://www.redhat.com/en/blog/from-ops-to-sre-evolution-of-the-openshift-dedicated-team",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Analyses the operational and structural evolution of Red Hat's OpenShift Dedicated SRE team. Documents the shift from classic system administration to an automation-first SRE model to govern fleet-scale, multi-tenant Kubernetes platforms at high availability."
+    },
+    {
+      "title": "SLOconf",
+      "url": "https://www.sloconf.com",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Official site of SLOconf, the premier developer conference and community space focused entirely on Service Level Objectives, error budgets, and reliability-driven service platforms."
+    },
+    {
+      "title": "sre.google/prodcast",
+      "url": "https://sre.google/prodcast",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Google's 'Prodcast' SRE series. Features in-depth architectural and organizational conversations with Google operations engineers regarding multi-region failovers, disaster planning, and fleet-wide maintenance."
+    },
+    {
+      "title": "thenewstack.io: Google SRE: Site Reliability Engineering at a Global Scale",
+      "url": "https://thenewstack.io/google-sre-site-reliability-engineering-at-a-global-scale",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Examines Google's massive-scale SRE methodologies. Detail-oriented profile covering how Google applies engineering to operations, manages error budgets across global infrastructures, and structures on-call shifts to protect engineering sanity."
+    },
+    {
+      "title": "thenewstack.io: The Best Site Reliability Engineering Tools in 2021",
+      "url": "https://thenewstack.io/the-best-site-reliability-engineering-tools-in-2021",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An evaluative overview of top-tier reliability platforms. Focuses on tools addressing continuous anomaly detection, SLO dashboards, chaos engineering, and incident management pipelines."
+    },
+    {
+      "title": "thenewstack.io: The Site Reliability Engineering Tool Stack",
+      "url": "https://thenewstack.io/the-site-reliability-engineering-tool-stack",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Explores the fundamental tooling categories necessary for robust SRE practices, spanning declarative Infrastructure as Code (IaC), performance profiling, on-call management, and automated monitoring integrations."
+    },
+    {
+      "title": "toolbox.com: Site Reliability Engineering: What Is It and How Can It Help Scale Operations? 🌟",
+      "url": "https://www.toolbox.com/tech/devops/articles/automating-sre-to-scale-operations",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Details how SRE scaling models prevent traditional operating overhead from scaling linearly with system volume. Emphasizes shifting operational efforts into reusable platform engineering products."
+    },
+    {
+      "title": "youtube: Platform9’s Madhura Maskasky says observability is also essential for diagnosing and debugging in order for SREs to \"get to the root cause quickly enough so that you can feed that back to the development teams.\" 🌟",
+      "url": "https://www.youtube.com/watch?v=tgRPlAQpHYk&ab_channel=TheNewStack",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Video analysis featuring Platform9 discussing the strategic role of observability in debugging distributed cloud-native infrastructures. Emphasizes establishing tight engineering feedback loops between SREs and application developer teams to dramatically reduce Mean Time to Resolution (MTTR)."
+    },
+    {
+      "title": "youtube: Viktor Farcic - What is the difference between SRE and DevOps?",
+      "url": "https://www.youtube.com/watch?v=jgW4r9FxItI&ab_channel=DevOpsToolkitbyViktorFarcic",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical video analysis contrasting the conceptual responsibilities of DevOps and SRE. Explores modern architectural pillars including service meshes, declarative GitOps workflows, DevSecOps integrations, and platform-driven self-healing mechanisms."
+    },
+    {
+      "title": "cloud.google.com: SRE at Google: Our complete list of CRE life lessons 🌟",
+      "url": "https://cloud.google.com/blog/products/devops-sre/sre-at-google-our-complete-list-of-cre-life-lessons",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A comprehensive aggregation of operational lessons compiled by Google's Customer Reliability Engineering (CRE) team. This resource serves as a core blueprint for implementing user-focused SLOs, identifying operational anti-patterns, and structuring incident communication paths."
+    },
+    {
+      "title": "sre.google: The Art of SLOs",
+      "url": "https://sre.google/resources/practices-and-processes/art-of-slos",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Google's structural guide to defining user-centric Service Level Indicators (SLIs) and Service Level Objectives (SLOs). Features processes to prevent metric fatigue and map indicators directly to consumer utility."
+    },
+    {
+      "title": "thenewstack.io: Where Site Reliability Engineering Overlaps with DevOps",
+      "url": "https://thenewstack.io/where-the-site-reliability-engineer-role-overlaps-with-devops",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Examines the functional overlaps between SREs and DevOps professionals. Highlights how monitoring, CI/CD automation, and shared configuration management unify these roles into a cohesive system reliability and deployment delivery vehicle."
+    },
+    {
+      "title": "devops.com: SRE vs. DevOps vs. Cloud Native: The Server Cage Match",
+      "url": "https://devops.com/sre-devops-cloud-native-server-cage-match",
+      "year": "2019",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A high-energy analysis contrasting SRE, DevOps, and Cloud Native architectures. Explores how container orchestration, microservices, and micro-deployments mandate both cultural DevOps adjustments and programmatic SRE automation to survive at scale."
+    },
+    {
+      "title": "devops.com: SRE vs. DevOps — a False Distinction?",
+      "url": "https://devops.com/sre-vs-devops-false-distinction",
+      "year": "2019",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Deconstructs the industry debate regarding SRE and DevOps, arguing that comparing them creates a false dichotomy. Suggests that successful engineering organizations merge the collaborative philosophy of DevOps with the analytical, code-driven rigor of SRE."
+    },
+    {
+      "title": "linkedin: DevOps vs Site Reliability Engineering",
+      "url": "https://www.linkedin.com/pulse/devops-vs-site-reliability-engineering-sean-washington",
+      "year": "2019",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A professional field perspective outlining differences in day-to-day responsibilities between SREs and DevOps engineers. Synthesizes roles to show that while DevOps builds the automated deployment pipelines, SRE builds the automated telemetry and resilience guardrails."
+    },
+    {
+      "title": "cloud.google.com: SRE vs. DevOps: competing standards or close friends?",
+      "url": "https://cloud.google.com/blog/products/devops-sre",
+      "year": "2018",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A key Google conceptual piece defining SRE as a concrete class implementation of the DevOps interface. Contrasts organizational goals, highlighting how SRE materializes abstract DevOps ideals through structured, software-oriented reliability standards."
+    }
+  ]
+}

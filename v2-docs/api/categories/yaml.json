@@ -1,0 +1,682 @@
+{
+  "okf_version": "0.3",
+  "slug": "yaml",
+  "title": "YAML",
+  "dimension": "Data & Advanced Analytics",
+  "url": "https://nubenetes.com/yaml/",
+  "resource_count": 73,
+  "fresh_2025_2026_count": 15,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[DE FACTO STANDARD]",
+    "[ENTERPRISE-STABLE]",
+    "[EMERGING]",
+    "[LEGACY]",
+    "[YAML]",
+    "[GUIDE]",
+    "[IAC]"
+  ],
+  "resources": [
+    {
+      "title": "yamllint.com: YAML Lint - The YAML Validator",
+      "url": "https://www.yamllint.com",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The web-based standard for pasting, formatting, and validating raw YAML payloads. It provides immediate visual feedback on structural bugs, key duplicates, and spacing issues, serving as a quick helper for DevOps engineers debugging pipelines."
+    },
+    {
+      "title": "yq 🌟",
+      "url": "https://mikefarah.gitbook.io/yq",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A highly popular command-line YAML, JSON, and XML processor written in Go. yq allows operators to search, filter, update, and convert files directly within shell environments. It is a critical component for shell scripts and automated deployment pipelines."
+    },
+    {
+      "title": "blog.devgenius.io: YAML with Python",
+      "url": "https://blog.devgenius.io/yaml-with-python-d6787a9bd8ab?gi=0b4a9f33e4e1",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for blog.devgenius.io: YAML with Python covering Introduction. Templating YAML Files in Yaml (blog.devgenius.io)."
+    },
+    {
+      "title": "Kubectl output options 🌟",
+      "url": "https://gist.github.com/so0k/42313dbb3b547a0f51a547bb968696ba",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A curated technical guide detailing advanced kubectl formatting options. It covers jsonpath extractions, custom columns, and Go templating recipes. This cheat sheet is incredibly valuable for platform engineers querying complex cluster statuses directly from the command line."
+    },
+    {
+      "title": "yaml.org: Anchors and Aliases",
+      "url": "https://yaml.org/spec/1.2/spec.html",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The official YAML spec documentation for anchors and aliases. It details how the reference symbols & and * let you reuse data segments directly in configuration files. This is a crucial concept for keeping complex Kubernetes and CI/CD files DRY and readable."
+    },
+    {
+      "title": "github.com/ynqa/jnv 🌟",
+      "url": "https://github.com/ynqa/jnv",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 6131,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An interactive, terminal-based JSON parser and path finder built with Rust. Provides instant autocompletion of JSON pointer selectors and real-time validation feedback to accelerate complex pipeline debugging."
+    },
+    {
+      "title": "buger/jsonparser",
+      "url": "https://github.com/buger/jsonparser",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 5629,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An ultra-performant, zero-allocation Go JSON parser that bypasses reflection and standard serialization libraries. Reaches nested values directly from byte slices, outperforming standard library structures by up to 10x in high-throughput data pipelines."
+    },
+    {
+      "title": "github.com/tomnomnom/gron 🌟",
+      "url": "https://github.com/tomnomnom/gron",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 14532,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A CLI utility that flattens JSON documents into raw path-assignment patterns. Simplifies schema manipulation by allowing developers to query and filter JSON structures directly with classic grep, awk, or sed commands."
+    },
+    {
+      "title": "github.com/01mf02/jaq",
+      "url": "https://github.com/01mf02/jaq",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 3816,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A modern clone of jq built in Rust, engineered for lightning-fast configuration query processing, enhanced compiler diagnostic outputs, and strict type safety across multi-gigabyte files."
+    },
+    {
+      "title": "KubeLinter",
+      "url": "https://github.com/stackrox/kube-linter",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 3527,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An enterprise-grade static analyzer for raw Kubernetes manifest files and Helm charts. Translates security benchmarks, privileged container checks, and missing resource limits into actionable DevOps signals."
+    },
+    {
+      "title": "Polaris",
+      "url": "https://github.com/FairwindsOps/polaris",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 3399,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A widely adopted configuration validation engine designed to audit Kubernetes manifests, charts, and running pods against dozens of best practices. Identifies issues including lack of resource limits, security context issues, and networking misconfigurations."
+    },
+    {
+      "title": "kislyuk/yq",
+      "url": "https://github.com/kislyuk/yq",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 3002,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A Python wrapper adapting standard jq queries for YAML and XML schemas. Translates input formats to JSON under-the-hood, enabling powerful jq syntax across hybrid multi-format configs."
+    },
+    {
+      "title": "github.com/JFryy/qq",
+      "url": "https://github.com/JFryy/qq",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 740,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A versatile, multi-format query engine supporting YAML, JSON, TOML, and XML processing within a unified execution context. Streamlines data conversion and extraction tasks during schema migrations."
+    },
+    {
+      "title": "naml: Not another markup language",
+      "url": "https://github.com/krisnova/naml",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 1252,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An innovative manifest generator replacing YAML markup with type-safe, compiled Go programs. Introduces compiler safety, automated integration testing, and clean OOP abstractions into GitOps deployment pipelines."
+    },
+    {
+      "title": "github: Kubernetes JSON Schemas 🌟",
+      "url": "https://github.com/instrumenta/kubernetes-json-schema",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 339,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An archive of automatically generated JSON Schemas extracted from official Kubernetes API definitions. Historically key for linting, now superseded by modern integrated IDE validation engines and CRD schemas."
+    },
+    {
+      "title": "github.com/ilyash/show-struct",
+      "url": "https://github.com/ilyash/show-struct",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 132,
+      "gh_license": "GPL-3.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A structural inspection CLI tool for high-dimensional JSON and YAML files. Builds map architectures of configurations, allowing site reliability engineers to immediately decode unfamiliar schema configurations."
+    },
+    {
+      "title": "How to Pretty-Print Your Kubernetes YAML as KYAML and Why You'd Want To",
+      "url": "https://kubernetes.io/blog/2026/08/11/how-to-pretty-print-kubernetes-yaml-as-kyaml",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]",
+        "[KUSTOMIZE]",
+        "[TOOLING]",
+        "[YAML]"
+      ],
+      "summary": "The Kubernetes CLI SIG introduces KYAML, a strict, deterministic dialect of YAML designed to eliminate pervasive indentation and type-coercion footguns without abandoning the existing parser ecosystem. Grounded in KEP 5295 (Stable in Kubernetes v1.37), this standard enforces explicit quoting and bracketed structures, rendering manifests syntactically closer to JSON while natively retaining comments. For 2026 Cloud Architects and AI-driven GitOps workflows, adopting `kubectl get -o kyaml` drastically reduces silent templating failures across Helm and ensures maximum predictability when provisioning declarative infrastructure."
+    },
+    {
+      "title": "docs.ansible.com: YAML anchors and aliases: sharing variable values",
+      "url": "https://docs.ansible.com/projects/ansible/latest/user_guide/playbooks_advanced_syntax.html",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Official Ansible documentation showing how playbooks use YAML anchors and aliases. It demonstrates how to share variable lists, task setups, and connection settings across playbooks. This is a core best practice for maintaining massive infrastructure inventories."
+    },
+    {
+      "title": "Kapitan",
+      "url": "https://kapitan.dev",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An open-source configuration management engine built to generate clean declarative configurations (Kubernetes manifests, Terraform, Ansible) using Python and Jsonnet. Kapitan simplifies managing configurations for multiple environments by using a single source of truth."
+    },
+    {
+      "title": "onlineyamltools.com 🌟",
+      "url": "https://onlineyamltools.com",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An online suite containing helpful tools for mining, converting, and editing YAML payloads. It enables rapid translation between YAML and formatting targets like JSON or CSV."
+    },
+    {
+      "title": "ytt",
+      "url": "https://get-ytt.io",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A structured, command-line template engine designed to process YAML files as semantic AST objects rather than raw strings. Developed by VMware Carvel, ytt uses Python-like Starlark code to safely patch, template, and validate complex cloud-native resource manifests."
+    },
+    {
+      "title": "dev.to: Automating quality checks for Kubernetes YAMLs",
+      "url": "https://dev.to/wkrzywiec/automating-quality-checks-for-kubernetes-yamls-398",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A detailed technical guide demonstrating how to integrate automated quality controls for Kubernetes manifests within build pipelines. It explains how to combine linters and security checks to validate configurations before they are deployed."
+    },
+    {
+      "title": "dev.to: yq : A command line tool that will help you handle your YAML resources better 🌟",
+      "url": "https://dev.to/vikcodes/yq-a-command-line-tool-that-will-help-you-handle-your-yaml-resources-better-8j9",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A step-by-step tutorial and cheat sheet showcasing how to query, patch, and restructure complex YAML configurations using the yq command-line tool. It details common filtering syntax and show developers how to use it for editing Kubernetes objects programmatically."
+    },
+    {
+      "title": "k8syaml.com 🌟",
+      "url": "https://k8syaml.com",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An interactive web environment designed to generate clean, standard Kubernetes manifests based on best-practice configurations. It enables operators to construct and validate resources without writing boilerplate templates from scratch."
+    },
+    {
+      "title": "realpython.com: YAML: The Missing Battery in Python",
+      "url": "https://realpython.com/python-yaml",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A deep-dive Python guide focused on processing and parsing YAML structures. It compares the standard PyYAML package against ruamel.yaml, focusing on safe deserialization techniques using safe_load. This is an essential reference for building secure, YAML-driven internal tools."
+    },
+    {
+      "title": "redhat.com: Understanding YAML for Ansible. Validating YAML files with YAMLlint 🌟",
+      "url": "https://www.redhat.com/en/blog/understanding-yaml-ansible",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A practical guide on how to parse and construct valid Ansible YAML blueprints. It explains YAMLlint configuration options and how to include validation steps in pre-commit git hooks. This is highly useful for maintaining clean syntax across large development teams."
+    },
+    {
+      "title": "thoughtworks.com: Templating in YAML",
+      "url": "https://www.thoughtworks.com/radar/techniques/templating-in-yaml",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A Thoughtworks analysis of the architectural risks and syntactical flaws associated with raw string-based YAML templating (e.g. Jinja). It proposes using semantic, structure-aware AST overlays such as ytt to ensure configuration reliability. This is a helpful resource for teams designing massive Kubernetes deployments."
+    },
+    {
+      "title": "instrumenta/kubeval",
+      "url": "https://github.com/instrumenta/kubeval",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": 3230,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[LEGACY]"
+      ],
+      "summary": "A historic CLI tool used to validate Kubernetes configuration manifests against JSON schemas. Although it is archived and has been largely replaced by Kubeconform, Kubeval remains an important reference point in the evolution of Kubernetes configuration testing."
+    },
+    {
+      "title": "boxunix.com: A Better Way of Organizing Your Kubernetes Manifest Files 🌟",
+      "url": "https://boxunix.com/2020/05/15/a-better-way-of-organizing-your-kubernetes-manifest-files",
+      "year": "2020",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A tactical blog post detailing file hierarchy designs for managing Kubernetes manifests. It compares simple raw file naming to directory segmentation, Kustomize overrides, and Helm charts. This serves as a helpful guide for platform engineers standardizing GitOps setups."
+    },
+    {
+      "title": "developers.redhat.com: How to configure YAML schema to make editing files easier",
+      "url": "https://developers.redhat.com/blog/2020/11/25/how-to-configure-yaml-schema-to-make-editing-files-easier",
+      "year": "2020",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A Red Hat developer tutorial detailing how to configure local JSON/YAML schemas inside IDEs like VS Code and IntelliJ. It shows how pointing schemas to cloud sources enables real-time syntax checking and autocomplete. This is a highly practical way to speed up Kubernetes engineering tasks."
+    },
+    {
+      "title": "23andMe/Yamale",
+      "url": "https://github.com/23andMe/Yamale",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": 775,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A schema validation tool written in Python. Yamale validates YAML files by checking them against defined schemas, making it easy to enforce structural constraints, verify data types, and run assertions in configuration testing pipelines."
+    },
+    {
+      "title": "yh - YAML Highlighter",
+      "url": "https://github.com/andreazorzetto/yh",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": 427,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A specialized, terminal-based syntax highlighter designed explicitly for YAML configurations. Unlike generic highlighters, yh identifies YAML indentation rules and formats outputs from standard pipelines. It is highly useful for reviewing massive Kubernetes manifests directly in terminals."
+    },
+    {
+      "title": "kadet-hub",
+      "url": "https://kadet-hub.org",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[EMERGING]",
+        "[IAC]",
+        "[KUBERNETES]",
+        "[YAML]"
+      ],
+      "summary": "Public OCI registry of composable Kapitan generators for Kubernetes and Terraform configurations. - **Supply-Chain Integrity**: Validates generator modules inside sandboxed compile pipelines and publishes artifacts to `ghcr.io` with provenance attestations and an attached SBOM. - **Configuration Positioning**: Eliminates brittle string-templated YAML by shipping versioned, verifiable generator packages alongside Kapitan."
+    },
+    {
+      "title": "codebeautify.org/yaml-validator",
+      "url": "https://codebeautify.org/yaml-validator",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A versatile online conversion and code-beautifying utility. It formats, lints, and transforms nested JSON and YAML configurations, helping developers quickly test structures from web browsers."
+    },
+    {
+      "title": "github.com/topics/yaml-processor",
+      "url": "https://github.com/topics/yaml-processor",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A curated GitHub topic index tracking popular open-source YAML parsers, processors, and linters. It acts as a helpful starting point for developers looking for specialized CLI libraries, Python engines, and IDE validation tools."
+    },
+    {
+      "title": "spacelift.io/blog/yaml",
+      "url": "https://spacelift.io/blog/yaml",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A detailed Spacelift blog covering modern YAML conventions within Infrastructure-as-Code platforms. It walks through syntax basics, list representations, and multi-document parsing. This is a handy reference for platform developers setting up CI pipelines."
+    },
+    {
+      "title": "yamlvalidator.dev: YAML Validator",
+      "url": "https://yamlvalidator.dev",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A web-based verification environment designed to check the syntax of YAML configurations. It highlights incorrect indentations and missing properties, helping developers quickly resolve syntax errors before running commits."
+    },
+    {
+      "title": "dotnet-helpers.com: How to Convert YAML to JSON / JSON to YAML using PowerShell",
+      "url": "https://dotnet-helpers.com/powershell/convert-yaml-to-json-or-json-to-yaml-using-powershell",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A practical guide showing how to convert configuration formats using PowerShell script pipelines. It demonstrates how to parse and map structures between JSON and YAML, helping administrators automate tasks in Windows-centric environments."
+    },
+    {
+      "title": "linkedin.com/pulse: How to write YAML file for Kubernetes | Megha S.k",
+      "url": "https://www.linkedin.com/pulse/how-write-yaml-file-kubernetes-megha-s-k",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An introductory LinkedIn Pulse guide on designing and formatting Kubernetes configurations. It covers basic resource schemas for Pods, Services, and Deployments, offering a straightforward reference for developers starting with Kubernetes."
+    },
+    {
+      "title": "linuxhandbook.com: YAML Basics Every DevOps Engineer Must Know 🌟",
+      "url": "https://linuxhandbook.com/yaml-basics",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A comprehensive reference detailing common YAML errors and formatting rules. It walks through complex structures such as lists of mappings, inline JSON arrays, and multi-line literal vs folded strings. This is a core reference for resolving linting issues."
+    },
+    {
+      "title": "opensource.com: Make YAML as easy as it looks",
+      "url": "https://opensource.com/article/21/9/yaml-cheat-sheet",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A practical cheat sheet on opensource.com highlighting common YAML syntax formatting traps. It shows how data types are implicitly parsed, how lists represent objects, and how to format clean nested dictionaries. This is a quick-access tool for system administrators."
+    },
+    {
+      "title": "redhat.com: YAML for beginners",
+      "url": "https://www.redhat.com/en/blog/yaml-beginners",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An entry-level Red Hat tutorial introducing the foundational rules of YAML syntax. It covers arrays, mappings, multi-line scalar parameters, and standard key-value conventions. This is a critical starting point for developers working with GitOps templates and automation tasks."
+    },
+    {
+      "title": "support.atlassian.com: YAML anchors and aliases",
+      "url": "https://support.atlassian.com/bitbucket-cloud/docs/yaml-anchors",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Atlassian's reference guide to using YAML anchors and aliases to optimize Bitbucket Cloud Pipelines. It demonstrates how to reuse complex deployment step structures and reduce boilerplate. This is highly useful for CI/CD pipeline administrators."
+    },
+    {
+      "title": "Steve Horsfield: DevOps tricks - Templating YAML files",
+      "url": "https://stevehorsfield.wordpress.com/2019/08/13/devops-tricks-templating-yaml-files",
+      "year": "2019",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A DevOps blog detailing handy techniques and shell scripts for templating configuration files. It explores quick string replacements, bash substitution, and tool-based schema construction. This guide is helpful for engineers looking to dynamically build runtime parameters inside pipelines."
+    },
+    {
+      "title": "theketchio/ketch 🌟",
+      "url": "https://github.com/theketchio/ketch",
+      "year": "2020",
+      "stars": 2,
+      "gh_stars": 661,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An application-focused interface that delivers PaaS-like abstractions directly on top of raw Kubernetes API layers. Ketch handles networking, domain configurations, and ingress controls through unified application interfaces."
+    },
+    {
+      "title": "w3schools.io: YAML - yaml vs yml file",
+      "url": "https://www.w3schools.io/file/yaml-vs-yml",
+      "year": "2021",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An article detailing the historical background and OS-level implications of choosing `.yaml` vs `.yml` file extensions. It clarifies naming behaviors across modern orchestrators and configuration parsers to ensure consistency across teams."
+    },
+    {
+      "title": "azohra/yaml.sh",
+      "url": "https://github.com/azohra/yaml.sh",
+      "year": "2021",
+      "stars": 2,
+      "gh_stars": 34,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "An experimental, pure Bash-based YAML parser designed to extract configurations without external runtime dependencies like Python or Node.js. It is a lightweight helper for minimal edge installations, though mostly inactive in terms of recent development."
+    },
+    {
+      "title": "avencera/yamine",
+      "url": "https://github.com/avencera/yamine",
+      "year": "2021",
+      "stars": 2,
+      "gh_stars": 19,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A fast, Rust-based CLI processor built to parse and validate YAML file structures. While development is inactive, it serves as a lightweight local tool for querying configuration nodes in resource-constrained container images."
+    },
+    {
+      "title": "10 useful Git commands you wish existed – and their alternatives",
+      "url": "https://github.com/datreeio/datree",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": 6330,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[LEGACY]"
+      ],
+      "summary": "Technical documentation and implementation reference for 10 useful Git commands you wish existed – and their alternatives covering Git Distributed Version-Control System in Git (github.com)."
+    },
+    {
+      "title": "javascript.plainenglish.io: Everything You Need To Know About YAML Files",
+      "url": "https://javascript.plainenglish.io/everything-you-need-to-know-about-yaml-files-5423358cc5c9?gi=d99ca1ea538c",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for javascript.plainenglish.io: Everything You Need To Know About YAML Files covering Introduction. Templating YAML Files in Yaml (javascript.plainenglish.io)."
+    }
+  ]
+}

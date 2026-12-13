@@ -1,0 +1,694 @@
+{
+  "okf_version": "0.3",
+  "slug": "kubernetes-networking",
+  "title": "Kubernetes Networking",
+  "dimension": "Networking & Service Mesh",
+  "url": "https://nubenetes.com/kubernetes-networking/",
+  "resource_count": 146,
+  "fresh_2025_2026_count": 27,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[ENTERPRISE-STABLE]",
+    "[DE FACTO STANDARD]",
+    "[GUIDE]",
+    "[EBPF]",
+    "[EMERGING]",
+    "[CASE STUDY]",
+    "[DRP-RESILIENCE]"
+  ],
+  "resources": [
+    {
+      "title": "github.com/containernetworking 🌟",
+      "url": "https://github.com/containernetworking",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The foundational GitHub organization hosting the official CNI specification, runtime engines, and core plugin binaries that drive the cloud-native ecosystem."
+    },
+    {
+      "title": "Application Gateway for Containers with AKS Overlay Networking and VNet Flow Logs",
+      "url": "https://blog.cloudtrooper.net/2025/04/02/application-gateway-for-containers-a-not-so-gentle-intro-4",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A deep-dive technical investigation of Azure's next-generation Application Gateway for Containers (AGC) running atop AKS Overlay Networking. Details the setup, logging mechanics, and network telemetry capture."
+    },
+    {
+      "title": "learnk8s.io: Load balancing and scaling long-lived connections in Kubernetes 🌟🌟🌟",
+      "url": "https://learnkube.com/kubernetes-long-lived-connections",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An exceptional, highly-detailed exploration of how Kubernetes handles long-lived connections such as gRPC, HTTP/2, and WebSockets. Analyzes why standard iptables-based kube-proxy L4 load balancing fails to distribute traffic evenly, causing backend starvation. Live Grounding highlights that resolving these issues requires client-side load balancing, proxy-assisted gRPC routing, or active connection-termination intervals."
+    },
+    {
+      "title": "Learnk8s: Comparison of Kubernetes Ingress Controllers 🌟🌟",
+      "url": "https://docs.google.com/spreadsheets/d/191WWNpjJ2za6-nbG4ZoUMXMpUK8KlCIosvQB0f-oq3k/edit",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An expansive, community-maintained comparison spreadsheet detailing the feature matrices, protocol supports, dynamic reloading behaviors, and ecosystem integrations of various Ingress Controllers. Live Grounding highlights this dynamic reference as an essential resource for architects choosing ingress tools based on enterprise requirements."
+    },
+    {
+      "title": "home.robusta.dev: The ultimate guide to Kubernetes Services, LoadBalancers, and Ingress 🌟🌟🌟",
+      "url": "https://home.robusta.dev/blog/kubernetes-service-vs-loadbalancer-vs-ingress",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
+      ],
+      "summary": "A visual, high-impact guide illuminating structural boundaries and usage paradigms across ClusterIP, NodePort, LoadBalancer, and Ingress. Translates complex routing definitions into clear deployment rules of thumb to help architects select the optimal entry channel based on target budgets and security policies."
+    },
+    {
+      "title": "learnk8s.io: Tracing the path of network traffic in Kubernetes 🌟",
+      "url": "https://learnkube.com/kubernetes-network-packets",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
+      ],
+      "summary": "An exceptionally precise visual reconstruction tracing the physical path of network packets through container boundaries, virtual interfaces, iptables chains, and node boundaries. Invaluable reference for platform engineers tasked with isolating root causes of packet drops and latency spikes."
+    },
+    {
+      "title": "tkng.io/arch: THE KUBERNETES NETWORK MODEL 🌟🌟",
+      "url": "https://www.tkng.io/arch",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A highly precise, deep-dive architectural dissection of the core Kubernetes networking design philosophy. It systematically charts port mappings, interface attachments, loopbacks, and CNI execution chains, demonstrating how flat networks are established and maintained over diverse node pools."
+    },
+    {
+      "title": "tkng.io: The Kubernetes Networking Guide 🌟🌟",
+      "url": "https://www.tkng.io",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An expansive, authoritative reference encyclopedia covering the entirety of the Kubernetes networking domain. Provides deep architectural insights into CNI interface contracts, CoreDNS resolutions, kube-proxy iptables or IPVS modes, and advanced routing patterns."
+    },
+    {
+      "title": "engineering.backmarket.com: How we improved third-party availability and latency with Nginx in Kubernetes 🌟",
+      "url": "https://engineering.backmarket.com/how-we-improved-third-party-availability-and-latency-with-nginx-in-kubernetes-bb3fc7224ae4?gi=50b8610c2c31",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for engineering.backmarket.com: How we improved third-party availability and latency with Nginx in Kubernetes 🌟 covering Nginx Ingress Controller in Kubernetes Networking (engineering.backmarket.com)."
+    },
+    {
+      "title": "faun.pub: Kubernetes Ingress with Nginx",
+      "url": "https://faun.pub/kubernetes-ingress-with-nginx-3c77e703e91a?gi=d556c0b88eaa",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for faun.pub: Kubernetes Ingress with Nginx covering Introduction in Kubernetes Networking (faun.pub)."
+    },
+    {
+      "title": "itnext.io: Autoscaling Ingress Controllers in  Kubernetes (Daniele Polencic)",
+      "url": "https://itnext.io/autoscaling-ingress-controllers-in-kubernetes-c64b47088485?gi=a262fce62ee7",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Autoscaling Ingress Controllers in  Kubernetes (Daniele Polencic) covering Kubernetes Ingress Specification in Kubernetes Networking (itnext.io)."
+    },
+    {
+      "title": "itnext.io: Kubernetes Service Type LB for On Prem Deployments",
+      "url": "https://itnext.io/kubernetes-service-type-lb-for-on-prem-deployments-89e9b2a73a0c?gi=e34dfe24b597",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Kubernetes Service Type LB for On Prem Deployments covering Introduction in Kubernetes Networking (itnext.io)."
+    },
+    {
+      "title": "NGINX Ingress Controller - v1.0.0",
+      "url": "https://github.com/kubernetes/ingress-nginx/releases/tag/controller-v1.0.0",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": 19437,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LEGACY]"
+      ],
+      "summary": "Landmark v1.0.0 release of the community ingress-nginx controller. Highlights include compatibility with the GA ingress API specification, significant security enhancements, and optimized resource consumption."
+    },
+    {
+      "title": "kubernetes.io: Scaling Kubernetes Networking With EndpointSlices",
+      "url": "https://kubernetes.io/blog/2020/09/02/scaling-kubernetes-networking-with-endpointslices",
+      "year": "2020",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Explains how the EndpointSlices API addresses the scalability issues of traditional Endpoints resources. Avoids sending large network update payloads across all cluster nodes by grouping endpoints. Live Grounding shows that EndpointSlices are crucial in large clusters with thousands of pods, keeping control plane traffic minimal."
+    },
+    {
+      "title": "ronaknathani.com: How a Kubernetes Pod Gets an IP Address 🌟",
+      "url": "https://ronaknathani.com/blog/2020/08/how-a-kubernetes-pod-gets-an-ip-address",
+      "year": "2020",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An exquisite, step-by-step technical analysis of the process of container instantiation and network interface creation. Explores how the Kubelet invokes CNI plugins to assign an IP address. Live Grounding validates that understanding the low-level CNI specification and IPC interactions is crucial for debugging cluster networking bottlenecks."
+    },
+    {
+      "title": "speakerdeck.com: Kubernetes and networks. Why is this so dan hard? 🌟",
+      "url": "https://speakerdeck.com/thockin/kubernetes-and-networks-why-is-this-so-dang-hard",
+      "year": "2020",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An essential presentation deck by Tim Hockin (Kubernetes co-founder) exploring why cloud-native networking is complex and explaining the underlying decisions behind the pod-to-pod network design. Live Grounding confirms this slide deck is a legendary reference, outlining crucial design trade-offs regarding IPv4 exhaustion, NAT, routing engines, and Service VIPs."
+    },
+    {
+      "title": "monzo.com: Controlling outbound traffic from Kubernetes",
+      "url": "https://monzo.com/blog/controlling-outbound-traffic-from-kubernetes",
+      "year": "2019",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CASE STUDY]",
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Details the technical execution of isolating and managing external network endpoints from within a production Kubernetes banking cluster. Features strategies on proxy security, dynamic firewall rule sets, and compliance monitoring."
+    },
+    {
+      "title": "Flannel",
+      "url": "https://github.com/flannel-io/flannel",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 9564,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A highly stable, lightweight Layer 3 overlay CNI fabric designed specifically for simplified Kubernetes installations. It provisions a simple local agent on each cluster node to manage subnet allocations via etcd, supporting VXLAN and host-gw backends. While it lacks L7 traffic steering and NetworkPolicy parsing, its operational simplicity remains highly valuable for lightweight resource-constrained environments."
+    },
+    {
+      "title": "ahmetb/kubernetes-network-policy-recipes 🌟",
+      "url": "https://github.com/ahmetb/kubernetes-network-policy-recipes",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": 6144,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The premier open-source repository for reusable NetworkPolicy templates. Provides validated configuration files to handle common cloud-native security patterns."
+    },
+    {
+      "title": "NodeLocal DNSCache",
+      "url": "https://github.com/kubernetes/enhancements",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 3982,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The Kubernetes Enhancement Proposal (KEP) and repository code outlining the deployment of a local DNS caching agent on each node. Running as a DaemonSet, NodeLocal DNSCache intercepts queries at a local loopback IP, bypassing heavy iptables conntrack entries and DNAT rules to reduce latencies and resolve UDP packet drop vulnerabilities."
+    },
+    {
+      "title": "NetMaker",
+      "url": "https://github.com/gravitl/netmaker",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": 11850,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Netmaker is a high-speed, dynamic overlay network orchestrator powered by WireGuard. It facilitates direct, secure mesh networks across multi-cloud, on-premises, and edge Kubernetes nodes, drastically reducing latency compared to traditional overlay options like VXLAN or IPSec. Netmaker is highly valuable for hybrid cluster topologies and secure cross-regional communication."
+    },
+    {
+      "title": "Gateway API v1.6: TCPRoute and UDPRoute Graduate to Standard",
+      "url": "https://kubernetes.io/blog/2026/08/03/gateway-api-v1-6-release",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[GATEWAY-API]",
+        "[INGRESS]",
+        "[LEGACY]",
+        "[NETWORKING]"
+      ],
+      "summary": "Highlights the release of Gateway API v1.6.0, marking the graduation of TCPRoute and UDPRoute to standard status. This shift fundamentally expands standard ingress routing capabilities to Layer 4 traffic, superseding legacy LoadBalancer limitations. Essential for network architects implementing advanced multi-protocol service meshes."
+    },
+    {
+      "title": "Introduction to Azure Application Gateway for Containers (AGC)",
+      "url": "https://blog.cloudtrooper.net/2025/02/28/application-gateway-for-containers-a-not-so-gentle-intro-1",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An introductory architecture guide covering the capabilities of Azure's modern Application Gateway for Containers (AGC). Illustrates how it integrates natively via Gateway API parameters to deliver low-latency application routing."
+    },
+    {
+      "title": "Kubernetes Services and Load Balancing Explained",
+      "url": "https://learnkube.com/kubernetes-services-and-load-balancing",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "A contemporary structural breakdown explaining how Kubernetes leverages service endpoints to build abstract load balancing layers. Reviews the operations of kube-proxy in writing local node routing rules and traces how traffic migrates from virtual endpoints to real pod ports."
+    },
+    {
+      "title": "inlets.dev: How to Get Ingress for Private Kubernetes Clusters",
+      "url": "https://inlets.dev/blog/2023/02/24/ingress-for-local-kubernetes-clusters.html",
+      "year": "2023",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Deconstructs architectures designed to route public traffic into nested enterprise VPN networks. Leverages secure tunnels to channel request paths from public exit nodes directly into localized development networks."
+    },
+    {
+      "title": "Kubernetes Gateway API",
+      "url": "https://github.com/kubernetes-sigs/gateway-api",
+      "year": "2023",
+      "stars": 4,
+      "gh_stars": 3042,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Official GitHub repository for the standard Kubernetes Gateway API. This next-generation specification supersedes standard Ingress, offering expressive, role-oriented, and extensible routing APIs (Gateway, GatewayClass, and Route resources)."
+    },
+    {
+      "title": "api7.ai: How Does APISIX Ingress Support Thousands of Pod Replicas?",
+      "url": "https://api7.ai/blog/apisix-ingress-support-thousands-pod-replicas",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CASE STUDY]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A detailed case study illustrating how the Apache APISIX Ingress Controller achieves near-instant configuration reloads in environments scaling up to thousands of active pod endpoints without increasing overall connection latency."
+    },
+    {
+      "title": "blog.palark.com: Comparing Ingress controllers for Kubernetes",
+      "url": "https://palark.com/blog/comparing-ingress-controllers-for-kubernetes",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Provides a comprehensive architectural analysis and evaluation of popular ingress solutions. Highlights feature readiness for HTTP/3, TLS passthrough paths, and standard authentication middleware integration."
+    },
+    {
+      "title": "community.ops.io: Kubernetes Ingress Controller. How does it work?=",
+      "url": "https://community.ops.io/danielepolencic/learning-how-an-ingress-controller-works-by-building-one-in-bash-3fni",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "A didactic, code-heavy walkthrough that creates a bare-minimum ingress controller from scratch in Bash. Demystifies the core control loop: querying the API server, filtering changes, and rebuilding configurations dynamically."
+    },
+    {
+      "title": "ingressbuilder.jetstack.io 🌟🌟",
+      "url": "https://ingressbuilder.jetstack.io",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An interactive utility created by Jetstack that aids in generating syntactic-proof configurations for Kubernetes Ingress resources. Automates cert-manager annotations and rewrite-target generation, limiting YAML drafting errors."
+    },
+    {
+      "title": "thenewstack.io: Otterize: Intent-Based Access Control for Kubernetes and Cloud",
+      "url": "https://thenewstack.io/otterize-intent-based-access-control-for-kubernetes-and-cloud",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An introduction to Intent-Based Access Control (IBAC) patterns using Otterize. Explains how developers outline communication intents in declarative manifests, which are automatically translated into native CNI policies."
+    },
+    {
+      "title": "blog.cloudflare.com: Moving k8s communication to gRPC",
+      "url": "https://blog.cloudflare.com/moving-k8s-communication-to-grpc",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An insightful case study detailing Cloudflare's transition of internal microservices and Kubernetes cluster control-plane communications from traditional REST/JSON endpoints to high-performance gRPC over HTTP/2. Live Grounding shows that adopting gRPC significantly reduces CPU utilization and network latency across high-throughput distributed architectures."
+    },
+    {
+      "title": "cloud.redhat.com: Global Load Balancer Approaches 🌟",
+      "url": "https://www.redhat.com/en/blog/global-load-balancer-approaches",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CASE STUDY]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Highlights architectural approaches to implement Global Server Load Balancing (GSLB) models across heterogeneous multi-cloud or hybrid clusters. Covers DNS-based and Anycast solutions to facilitate high-availability failover paths."
+    },
+    {
+      "title": "containo.us: Kubernetes Ingress & Service API Demystified",
+      "url": "https://traefik.io/blog/kubernetes-ingress-service-api-demystified",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Demystifies the inner workings of Kubernetes Services, endpoints, and Ingress routing rules. Compares how reverse-proxy solutions like Traefik process these API resources to dynamic configurations. Live Grounding validates that Traefik remains a popular, high-performance edge router in modern multi-tenant environments due to its automated Let's Encrypt and middleware options."
+    },
+    {
+      "title": "dev.to/narasimha1997: Communication between Microservices in a Kubernetes cluster 🌟",
+      "url": "https://dev.to/narasimha1997/communication-between-microservices-in-a-kubernetes-cluster-1n41",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Examines internal communication protocols of microservices deployed across Kubernetes networks. Details local service resolution dynamics, headless services, and the role of service proxies in optimizing intra-cluster communication speeds."
+    },
+    {
+      "title": "devopscube.com: How To Configure Ingress TLS/SSL Certificates in Kubernetes",
+      "url": "https://devopscube.com/configure-ingress-tls-kubernetes",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "A tutorial guiding developers through TLS/SSL certificate generation, binding, and storage in ingress environments. Explains how to leverage native cert-manager pipelines to secure internet-facing applications automatically with Let's Encrypt certificates."
+    },
+    {
+      "title": "devopscube.com: Kubernetes Ingress Tutorial For Beginners 🌟",
+      "url": "https://devopscube.com/kubernetes-ingress-tutorial",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "A detailed step-by-step tutorial addressing the installation and configuration of the NGINX Ingress controller. Focuses on setting up custom host routing rules, implementing path matching, and troubleshooting entry level ingress issues."
+    },
+    {
+      "title": "dustinspecker.com: How Do Kubernetes and Docker Create IP Addresses?!",
+      "url": "https://dustinspecker.com/posts/how-do-kubernetes-and-docker-create-ip-addresses",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A deep technical investigation into the mechanics of Linux network namespaces, virtual ethernet pairs (veth), bridge interfaces, and IP routing rules. Demystifies how Docker and Kubernetes CNI plugins programmatically allocate IPs to containers. Live Grounding shows that understanding these low-level Linux primitives remains highly valuable for troubleshooting complex network packet drops."
+    },
+    {
+      "title": "externalTrafficPolicy=local on kubernetes. How to preserve the source IP in kubernetes",
+      "url": "https://blog.getambassador.io/externaltrafficpolicy-local-on-kubernetes-e66e498212f9",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Addresses how setting the Kubernetes Service configuration `externalTrafficPolicy: Local` preserves client source IPs. Analyzes the associated trade-offs, such as potential uneven load distribution across endpoints. Live Grounding confirms that preserving source IP is crucial for zero-trust authorization, geolocation rules, and audit logging."
+    },
+    {
+      "title": "inlets.dev: Fixing Ingress for short-lived local Kubernetes clusters",
+      "url": "https://inlets.dev/blog/2021/07/08/short-lived-clusters.html",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Addresses traffic ingress problems for temporary local clusters (kind, k3d). Demonstrates how to leverage Inlets as an encrypted websocket bridge to route traffic into isolated dev environments seamlessly."
+    },
+    {
+      "title": "loft.sh: Kubernetes NGINX Ingress: 10 Useful Configuration Options 🌟",
+      "url": "https://www.vcluster.com/blog/kubernetes-nginx-ingress",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "Provides ten practical and essential tuning annotations for NGINX Ingress controllers. Addresses tuning buffer limits, client timeouts, custom headers, and rate limits to maximize safety and application performance in production."
+    },
+    {
+      "title": "openshift.com: gRPC or HTTP/2 Ingress Connectivity in OpenShift 🌟",
+      "url": "https://www.redhat.com/en/blog/grpc-or-http/2-ingress-connectivity-in-openshift",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Examines methods to secure and optimize high-throughput gRPC and HTTP/2 flows through OpenShift and Kubernetes ingress endpoints. Outlines router parameter optimizations and ALPN negotiation configurations to support low-latency microservice interfaces."
+    },
+    {
+      "title": "platform9.com: Ultimate Guide to Kubernetes Ingress Controllers 🌟",
+      "url": "https://platform9.com/blog/ultimate-guide-to-kubernetes-ingress-controllers",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "A definitive reference comparison comparing top ingress technologies (NGINX, Envoy, Traefik, HAProxy, Kong). Benchmarks each against raw throughput, latency profiles, dynamic reload capabilities, and extensibility models."
+    },
+    {
+      "title": "suse.com: NGINX Guest Blog: NGINX Kubernetes Ingress Controller 🌟",
+      "url": "https://www.suse.com/c/nginx-guest-blog-kubernetes-ingress-controller",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Provides an overview of the NGINX Ingress Controller within the SUSE ecosystem, explaining how it maps incoming HTTP traffic to backend pods. Live Grounding shows that NGINX remains the most widely deployed Ingress Controller due to its reliability, ease of configuration, and rich community-supported annotations."
+    },
+    {
+      "title": "thenewstack.io: HAProxy Kubernetes Ingress Controller Moves Outside the Cluster",
+      "url": "https://thenewstack.io/haproxy-kubernetes-ingress-controller-moves-outside-the-cluster",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Discusses the design choice of running HAProxy controllers outside the boundaries of the core Kubernetes cluster. Exposes cluster services to external networks while protecting control-plane components. Live Grounding confirms this topology is highly valued by security teams who prefer dedicated edge tiers separating internal cluster resources from the public internet."
+    },
+    {
+      "title": "altoros.com: Kubernetes Networking: How to Write Your Own CNI Plug-in with Bash",
+      "url": "https://www.altoros.com/blog/kubernetes-networking-writing-your-own-simple-cni-plug-in-with-bash",
+      "year": "2020",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "A fantastic, educational guide explaining how to write a simple CNI plugin from scratch using Bash. Demonstrates interface provisioning, IP allocation, and local host routing rules. Live Grounding shows that while not intended for production systems, this exercise demystifies the CNI specification and improves lower-level debugging skills."
+    },
+    {
+      "title": "blog.alexellis.io: Get a public LoadBalancer for your private Kubernetes cluster 🌟",
+      "url": "https://blog.alexellis.io/ingress-for-your-local-kubernetes-cluster",
+      "year": "2020",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DRP-RESILIENCE]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An operational walkthrough explaining how to attach a public load balancer to private, local Kubernetes configurations using Inlets. Bypasses corporate NAT constraints, making localized clusters easily addressable for demo pipelines."
+    },
+    {
+      "title": "blog.nody.cc: Verify your Kubernetes Cluster Network Policies: From Faith to Proof",
+      "url": "https://blog.nody.cc/posts/2020-06-kubernetes-network-policy-verification",
+      "year": "2020",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EBPF]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Focuses on validating network security policies using automated policy-verification and security-testing tools instead of assuming they work. Explains techniques for writing reliable assertions for ingress and egress rules. Live Grounding notes that modern 2026 enterprise teams actively integrate policy checkers (such as Sonobuoy, Cilium Hubble, or OPA) into CI/CD pipelines."
+    },
+    {
+      "title": "dustinspecker.com: Kubernetes Networking from Scratch: Using BGP and BIRD to Advertise Pod Routes",
+      "url": "https://dustinspecker.com/posts/kubernetes-networking-from-scratch-bgp-bird-advertise-pod-routes",
+      "year": "2020",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "A hands-on, granular guide demonstrating how to build a fully functioning Kubernetes routing topology from scratch using BGP and BIRD. Explains how underlying CNIs interface with actual routing tables to advertise dynamic pod endpoints to outer networks."
+    },
+    {
+      "title": "infoq.com: Kubernetes Ingress Is Now Generally Available",
+      "url": "https://www.infoq.com/news/2020/09/kubernetes-ingress-ga",
+      "year": "2020",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Reports on the milestone GA status of the `networking.k8s.io/v1` Ingress API in Kubernetes 1.19, reflecting years of API maturity, path matching enhancements, and service port mappings. Live Grounding confirms that while Ingress remains widely used, the highly customizable Kubernetes Gateway API has emerged as the primary alternative for complex multi-tenant traffic routing."
+    }
+  ]
+}

@@ -1,0 +1,308 @@
+{
+  "okf_version": "0.3",
+  "slug": "workfromhome",
+  "title": "Work From Home",
+  "dimension": "Career & Industry",
+  "url": "https://nubenetes.com/workfromhome/",
+  "resource_count": 22,
+  "fresh_2025_2026_count": 15,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[DRP-RESILIENCE]",
+    "[CASE STUDY]",
+    "[GUIDE]",
+    "[LEGACY]"
+  ],
+  "resources": [
+    {
+      "title": "opensource.com: 10 tips for maintaining a DevOps mindset for distributed teams",
+      "url": "https://opensource.com/article/20/6/devops-mindset",
+      "year": "2020",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Pragmatic guide focused on remote engineering operations. Details how telemetry alignment, shared ChatOps structures, and open system registries prevent development drift in distributed organizations."
+    },
+    {
+      "title": "atlassian.com/remote",
+      "url": "https://www.atlassian.com/solutions/distributed",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Offers structured blueprints, software configurations, and workflow tips for running globally distributed teams using Jira, Confluence, and Trello. Explores collaborative practices, async task tracking, and transparent documentation routines to maintain alignment across multiple timezones."
+    },
+    {
+      "title": "Google docs & Sheets",
+      "url": "https://accounts.google.com/v3/signin/identifier?continue=https%3A%2F%2Fdocs.google.com%2F&dsh=S20332737%3A1779029801683182&emr=1&followup=https%3A%2F%2Fdocs.google.com%2F&osid=1&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&ifkv=AWa2PauuoeLcrRlG9wsx3FKpxmPOwZ0aEG9g04i8ZgsTyIUOHV3UzhWURaJlrxS0xYmo_YZUJM0_Rw",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Redirect link to Google Docs and Sheets login portal, commonly utilized by operations and product teams for maintaining functional specification spreadsheets and collaborative dynamic documentation."
+    },
+    {
+      "title": "Google meet",
+      "url": "https://workspace.google.com/products/meet",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Google's WebRTC-based enterprise video-conferencing software deeply integrated into the Google Workspace ecosystem. Provides low-latency, highly secure, and browser-native virtual rooms without requiring thick client installations."
+    },
+    {
+      "title": "Instapaper",
+      "url": "https://www.instapaper.com",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A pioneer bookmarking and asynchronous article reader that strips away layout clutter to provide a clean reading interface. Offers robust offline capacities, cross-platform synchronization, and straightforward highlight pipelines into knowledge databases."
+    },
+    {
+      "title": "krisp",
+      "url": "https://krisp.ai",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An AI-driven audio processing utility that removes background noise during video conferencing. Operates as an intelligent virtualization layer on top of local audio APIs to filter out noise, echo, and crosstalk in real-time, improving communication clarity across distributed teams."
+    },
+    {
+      "title": "Matter",
+      "url": "https://www.getmatter.com",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A modern, curated read-it-later application optimized for newsletters, tech blogs, and long-form publications. It delivers an elegant reading UI with integrated text-to-speech rendering and direct syncing integrations into personal databases."
+    },
+    {
+      "title": "Mattermost",
+      "url": "https://mattermost.com",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A secure, open-source chat and operational workflow platform targeted at high-security engineering environments. Features self-hosted orchestration, deep Slack API compatibility, integrated incident management pipelines, and strict compliance profiles suitable for defense and finance industries."
+    },
+    {
+      "title": "Microsoft Teams",
+      "url": "https://www.microsoft.com/microsoft-365/microsoft-teams/group-chat-software",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "Microsoft's enterprise-wide messaging, video conferencing, and document collaboration center. It provides end-to-end integration into Active Directory, Microsoft 365 services, and enterprise security policy engines, acting as the corporate standard for large-scale operations."
+    },
+    {
+      "title": "Miro",
+      "url": "https://miro.com",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A leading interactive digital whiteboard designed to streamline visual collaboration, system architecture diagramming, and agile sprint planning. It features deep third-party integrations (Jira, Slack, Confluence) and pre-built templates for complex technical modeling."
+    },
+    {
+      "title": "Obsidian",
+      "url": "https://obsidian.md",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A highly customizable, local-first knowledge management application built over raw Markdown files. Leveraging an extensive community-plugin ecosystem, it allows engineers to construct a second brain using bidirectional linking, visual graph representations, and robust offline-first operations."
+    },
+    {
+      "title": "Readwise",
+      "url": "https://readwise.io",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A knowledge aggregation and active recall service designed to collect highlights, annotations, and notes from diverse e-reading platforms. Supports bidirectional syncing into professional note-taking ecosystems (such as Obsidian, Notion, and Logseq) to build personal knowledge networks."
+    },
+    {
+      "title": "Rocket Chat",
+      "url": "https://www.rocket.chat",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An open-source, highly customizable collaboration engine designed for organizations requiring strict self-hosted data residency and compliance rules. Features end-to-end encryption, extensive API endpoints, omnichannel support, and seamless integration with container runtimes."
+    },
+    {
+      "title": "Slack",
+      "url": "https://slack.com",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "The industry-standard instant-messaging platform built for business and engineering collaboration. Incorporates channel-based communication, extensive automation integrations, ChatOps hooks, and secure workspace partitioning to align technical teams."
+    },
+    {
+      "title": "Wordpress P2",
+      "url": "https://wordpress.com/p2",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A structured, blogging-centric asynchronous workspace tool developed by Automattic. Designed to minimize synchronous meeting overhead by providing collaborative team hubs where projects, updates, and design decisions are logged in flat, chronological, searchable discussion threads."
+    },
+    {
+      "title": "Zoom",
+      "url": "https://www.zoom.com",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Enterprise-grade video communications architecture providing reliable video conferencing, webinar, chat, and phone capabilities across a highly optimized globally distributed network edge."
+    },
+    {
+      "title": "elconfidencial.com: ¿Qué negociar en el acuerdo de teletrabajo? Guía práctica para empresas y empleados",
+      "url": "https://www.elconfidencial.com/juridico/2021-09-27/negociar-acuerdo-teletrabajo-guia-practica-empresas_3295723",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "A legal analysis of Spain's teleworking regulatory framework (Ley de Teletrabajo). The article provides structured guidance on drafting compliant employment agreements, covering expense allocations, hardware provisioning, digital disconnection rights, and working hour flexibilities."
+    },
+    {
+      "title": "enterprisersproject.com: Remote work: 10 tips to be a better virtual collaborator",
+      "url": "https://enterprisersproject.com/article/2021/2/remote-work-virtual-collaboration-best-practices",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Explores high-level organizational principles for distributed systems engineering teams. Focuses on moving from low-value synchronous updates to high-efficiency asynchronous workflows, introducing clear documentation standards, virtual whiteboarding, and metrics-driven output assessments to prevent meeting fatigue."
+    },
+    {
+      "title": "infoq.com: How to Work Asynchronously as a Remote-First SRE",
+      "url": "https://www.infoq.com/news/2021/12/remote-first-sre",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CASE STUDY]",
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Explores operational patterns for running a globally distributed, remote-first Site Reliability Engineering (SRE) team. Focuses on adopting async communication protocols, using chatops, maintaining comprehensive postmortems, and setting up automated alert escalation systems to reduce incident response overhead."
+    },
+    {
+      "title": "portafolio.co: Claves para liderar equipos de teletrabajo y no fracasar en el intento",
+      "url": "https://www.portafolio.co/tendencias/claves-para-liderar-equipos-de-teletrabajo-y-no-fracasar-en-el-intento-556586",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "Focuses on strategies for leading virtual teams, highlighting methods to establish trust, measure output over physical presence, and implement clear collaboration frameworks. Highlights Spanish-speaking organizational perspectives on easing transition friction for legacy teams."
+    },
+    {
+      "title": "Summarising Top 10 API Testing Tools",
+      "url": "https://miro.com/app/board/o9J_kqwfjqs=",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A curated mind map and comparison board outlining top API testing tools. Visually maps solutions such as Postman, Newman, RestAssured, and Playwright, highlighting their scripting languages, integration capacities, validation types, and target testing scenarios."
+    },
+    {
+      "title": "forbes.com: 5 Essential Coronavirus Work From Home Tech Tips",
+      "url": "https://www.forbes.com/sites/tjmccue/2020/03/13/5-essential-coronavirus-work-from-home-tech-tips",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Discusses tactical solutions for shifting workforce operations to remote environments during the early 2020 lockdowns. Focuses on setting up baseline networking hardware, secure VPN access layers, virtual meeting applications, and establishing boundary protocols to maintain high cognitive output without burning out."
+    }
+  ]
+}

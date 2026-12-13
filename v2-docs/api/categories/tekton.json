@@ -1,0 +1,231 @@
+{
+  "okf_version": "0.3",
+  "slug": "tekton",
+  "title": "Tekton",
+  "dimension": "Engineering Pipeline",
+  "url": "https://nubenetes.com/tekton/",
+  "resource_count": 16,
+  "fresh_2025_2026_count": 2,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[DE FACTO STANDARD]",
+    "[ENTERPRISE-STABLE]",
+    "[GUIDE]",
+    "[LEGACY]"
+  ],
+  "resources": [
+    {
+      "title": "github.com/tektoncd",
+      "url": "https://github.com/tektoncd",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Provides access to the central GitHub repository ecosystem of the Tekton project, housing core pipeline controllers, CLI tools (tkn), trigger mechanisms, and catalog components. Serves as the primary source for inspecting Tekton's open-source Go implementations and resource definitions."
+    },
+    {
+      "title": "OpenShift Tekton pipelines",
+      "url": "https://www.redhat.com/en/topics/devops/what-cicd-pipeline",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An enterprise overview of OpenShift Pipelines, Red Hat's native CI/CD solution built entirely on Tekton. Explains how OpenShift integrates Tekton into its developer console, securing execution with OpenShift RBAC, and offering out-of-the-box cluster tasks to streamline secure container builds."
+    },
+    {
+      "title": "Tekton Pipelines Docs",
+      "url": "https://tekton.dev/docs/pipelines/pipelines",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The authoritative reference documentation for configuring Tekton Pipelines. Covers the specification of custom Tasks, input/output workspaces, parameters, and step sequencing, providing developers with the complete syntax to construct highly complex, secure, and declarative cloud-native build workflows."
+    },
+    {
+      "title": "tekton.dev",
+      "url": "https://tekton.dev",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Analyzes Tekton, a powerful Kubernetes-native, open-source framework for building continuous integration and continuous delivery (CI/CD) pipelines. By using Kubernetes Custom Resource Definitions (CRDs), Tekton allows developers to run build, test, and deploy operations within fully isolated container pods on standard clusters."
+    },
+    {
+      "title": "github: Tekton Pipelines",
+      "url": "https://github.com/tektoncd/pipeline",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 9094,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "incubating",
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A secondary reference to Tekton's core Pipeline engine. Focuses on declarative resource management via Custom Resource Definitions, detailing how Tekton uses specialized Tasks and Steps to run multi-stage workflows natively inside Kubernetes nodes without relying on heavy external build servers."
+    },
+    {
+      "title": "Tekton PetClinic Demo Youtube",
+      "url": "https://www.youtube.com/watch?v=igwFpZOUTnw",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "summary": "A step-by-step video demonstration using the classic Spring PetClinic application to showcase a complete Tekton build-to-deploy workflow. It illustrates cloning Git repos, compiling Java source code into container images via Buildpacks or Jib, and deploying those images straight onto a target Kubernetes cluster."
+    },
+    {
+      "title": "Easily reuse Tekton and Jenkins X from Jenkins",
+      "url": "https://www.jenkins.io/blog/2021/04/21/tekton-plugin",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[LEGACY]"
+      ],
+      "summary": "Details the technical cooperation between Jenkins, Jenkins X, and Tekton. It demonstrates how traditional Jenkins users can trigger Tekton's containerized cloud-native tasks, allowing teams to smoothly modernize their build architectures incrementally without completely rewriting their legacy Jenkinsfiles."
+    },
+    {
+      "title": "opensource.googleblog.com: The Tekton Pipelines Beta release",
+      "url": "https://opensource.googleblog.com/2020/05/the-tekton-pipelines-beta-release.html",
+      "year": "2020",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Details the milestones achieved in the Tekton Pipelines Beta release, focusing on API stabilization, backward compatibility guarantees, and resource maturity. Highlights the design security improvements and scalability enhancements that paved the way for widespread enterprise adoption of Tekton CI/CD."
+    },
+    {
+      "title": "Tekton community",
+      "url": "https://github.com/tektoncd/community",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": 406,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Features the repository hosting governance, contribution guidelines, design proposals (TEPs), and meeting schedules for the Tekton open-source ecosystem. Vital for understanding the community-driven roadmap, architecture reviews, and technical steering decisions shaping the future of Tekton CI/CD."
+    },
+    {
+      "title": "tekline 🌟",
+      "url": "https://github.com/joyrex2001/tekline",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": 11,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Explores Tekline, a lightweight community-driven visualization and command-line helper tool for viewing the status of Tekton Pipeline runs. Bypasses the complex dashboard setups, providing developers with instant, readable feedback on pipeline step executions and container build logs directly in terminal dashboards."
+    },
+    {
+      "title": "itnext.io: Tekton Pipelines Kickstarter. Cloud Native CI/CD with Tekton — Laying The Foundation",
+      "url": "https://itnext.io/cloud-native-ci-cd-with-tekton-laying-the-foundation-a377a1b59ac0",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Tekton Pipelines Kickstarter. Cloud Native CI/CD with Tekton — Laying The Foundation covering Introduction in Tekton (itnext.io)."
+    },
+    {
+      "title": "piotrminkowski.com: Canary Release on Kubernetes with Knative and Tekton",
+      "url": "https://piotrminkowski.com/2022/03/29/canary-release-on-kubernetes-with-knative-and-tekton",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Demonstrates how to build automated canary deployments by chaining Knative's serverless scaling properties with Tekton delivery workflows. By defining declarative Knative service revisions, teams can systematically route a fraction of incoming traffic to green deployments while verifying performance telemetry. It delivers an excellent architectural design for self-healing serverless microservices."
+    },
+    {
+      "title": "piotrminkowski.com: Validate Kubernetes Deployment in CI/CD with Tekton and Datree",
+      "url": "https://piotrminkowski.com/2022/02/21/validate-kubernetes-deployment-in-ci-cd-with-tekton-and-datree",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An in-depth guide to securing and validating Kubernetes manifests prior to production deployment using Datree integrated into a Tekton pipeline. The workflow runs automated schema validation, security compliance checks, and configuration best practices directly against raw YAML assets. This represents a robust DevSecOps guardrail pattern for continuous integration pipelines."
+    },
+    {
+      "title": "opensource.com: Dynamic scheduling of Tekton workloads using Triggers",
+      "url": "https://opensource.com/article/21/11/kubernetes-dynamic-scheduling-tekton",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "This guide details the automation of Tekton pipeline runs through Tekton Triggers. It highlights the use of EventListeners, TriggerBindings, and TriggerTemplates to capture external webhook payload events (e.g., from Git) and dynamically spawn TaskRuns and PipelineRuns. It is an essential pattern for building event-driven, reactive cloud native delivery workflows."
+    },
+    {
+      "title": "opensource.com: Write your first CI/CD pipeline in Kubernetes with Tekton 🌟",
+      "url": "https://opensource.com/article/21/11/cicd-pipeline-kubernetes-tekton",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "A comprehensive tutorial on designing Kubernetes-native CI/CD pipelines with Tekton. The pipeline relies on Tekton’s custom resources (CRDs), like Tasks and Pipelines, to isolate build stages in discrete ephemeral pods. Live Grounding confirms this setup decouples execution configurations from Kubernetes control plane operations, enabling portable pipeline-as-code deployments."
+    },
+    {
+      "title": "openshift.com: Cloud-Native CI/CD with OpenShift Pipelines based on Tekton",
+      "url": "https://www.redhat.com/en/blog/cloud-native-ci-cd-with-openshift-pipelines",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Introduces OpenShift Pipelines as the modern serverless, cloud-native standard built on the Tekton project. Explains how Tekton's CRD-first strategy delivers secure, isolated build containers without a centralized daemon or controller bottlenecks."
+    }
+  ]
+}

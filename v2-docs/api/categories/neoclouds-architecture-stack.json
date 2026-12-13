@@ -1,0 +1,402 @@
+{
+  "okf_version": "0.3",
+  "slug": "neoclouds-architecture-stack",
+  "title": "GPU Fabrics, InfiniBand, Slurm vs K8s & Storage",
+  "dimension": "Neoclouds & GPU AI Clouds",
+  "url": "https://nubenetes.com/neoclouds-architecture-stack/",
+  "resource_count": 25,
+  "fresh_2025_2026_count": 25,
+  "top_tags": [
+    "[EMERGING]",
+    "[GPU]",
+    "[NEOCLOUD]",
+    "[DE FACTO STANDARD]",
+    "[ENTERPRISE-STABLE]",
+    "[LLM]",
+    "[GUIDE]",
+    "[MLOPS]"
+  ],
+  "resources": [
+    {
+      "title": "vLLM on Kubernetes",
+      "url": "https://github.com/vllm-project/vllm",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 96155,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LLM]"
+      ],
+      "summary": "Curator Insight: Integration guides and deployment schemas for hosting vLLM on Kubernetes clusters. Live Grounding: Standardizes memory-efficient LLM serving using PagedAttention. Features rapid integration with Kubernetes HPA (Horizontal Pod Autoscaler) and native Prometheus performance scraping."
+    },
+    {
+      "title": "AI Factory Reference Architectures (NVIDIA Academy)",
+      "url": "https://www.nvidia.com/en-us/training/academy/course-detail/?id=course:16237010",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GPU]",
+        "[GUIDE]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Free ($0 / €0.00), 22-minute NVIDIA Academy mini-course detailing Enterprise AI Factory Reference Architectures across rack-scale GB300 NVL72 clusters and modular RTX PRO AI Factory deployments."
+    },
+    {
+      "title": "llm-d (Kubernetes-Native Distributed LLM Inference)",
+      "url": "https://github.com/llm-d/llm-d",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 5151,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "sandbox",
+      "tags": [
+        "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[LLM]"
+      ],
+      "summary": "Curator Insight: Co-engineered by Red Hat, Google, IBM, and NVIDIA, llm-d is a Kubernetes-native distributed LLM inference framework built on vLLM and the Kubernetes Gateway API Inference Extension. Live Grounding: Delivers disaggregated prefill/decode serving, KV-cache-aware intelligent routing, and elastic multi-host GPU scaling on OpenShift AI and standard Kubernetes clusters."
+    },
+    {
+      "title": "kubernetes-sigs/kueue: Kubernetes-native Job Queueing",
+      "url": "https://github.com/kubernetes-sigs/kueue",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 3132,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
+        "[MLOPS]"
+      ],
+      "summary": "Kueue manages resource quotas across tenant namespaces, supporting complex machine learning and AI orchestration flows. It acts as a cloud-native batch scheduling engine, optimizing utilization within strict resource envelopes."
+    },
+    {
+      "title": "ClusterMinder Fundamentals (NVIDIA Academy)",
+      "url": "https://www.nvidia.com/en-us/training/academy/course-detail/?id=course:16449049",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[GUIDE]"
+      ],
+      "summary": "Free ($0 / €0.00), 3h 03m infrastructure operations course teaching NVIDIA ClusterMinder deployment, Redfish hardware fault detection, cluster health visibility, and automated alerting."
+    },
+    {
+      "title": "Getting Started with NVIDIA DOCA (NVIDIA Academy)",
+      "url": "https://www.nvidia.com/en-us/training/academy/course-detail/?id=course:18501412",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[GUIDE]"
+      ],
+      "summary": "Free ($0 / €0.00), 50-minute foundational curriculum introducing NVIDIA DOCA software frameworks for hardware-accelerated networking on BlueField DPUs and ConnectX SuperNICs."
+    },
+    {
+      "title": "Getting Started with NVIDIA DSX Air (NVIDIA Academy)",
+      "url": "https://www.nvidia.com/en-us/training/academy/course-detail/?id=course:16115386",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[GUIDE]"
+      ],
+      "summary": "Free ($0 / €0.00), 1h 27m SaaS digital-twin course enabling engineers to build and simulate multi-node GPU, BlueField DPU, and switch network topologies risk-free prior to physical rack deployment."
+    },
+    {
+      "title": "NVIDIA TensorRT-LLM High-Performance Inference SDK",
+      "url": "https://github.com/NVIDIA/TensorRT-LLM",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 15156,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[EMERGING]",
+        "[GPU]",
+        "[LLM]"
+      ],
+      "summary": "Open-source CUDA/TensorRT inference compiler optimizing FP8/FP4 quantization, in-flight batching, and multi-node NVLink execution on Hopper and Blackwell GPUs."
+    },
+    {
+      "title": "NVIDIA NCCL Collective Communications Library",
+      "url": "https://github.com/NVIDIA/nccl",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 5267,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Multi-GPU and multi-node collective communication primitives (`AllReduce`, `AllGather`, `ReduceScatter`, `AllToAll`) optimized for NVLink, Quantum InfiniBand, and Spectrum-X RoCEv2."
+    },
+    {
+      "title": "Run:ai / DSX Model Streamer",
+      "url": "https://github.com/dsx-ai-factory/model-streamer",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 415,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[LLM]"
+      ],
+      "summary": "High-concurrency safetensors weight streamer accelerating container startup across Kubernetes vLLM inference fleets from object and file storage."
+    },
+    {
+      "title": "CoreWeave Tensorizer: Ultra-Fast Kubernetes Model Deserialization",
+      "url": "https://github.com/coreweave/tensorizer",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 329,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Open-source PyTorch tensor streaming serializer loading multi-gigabyte model weights directly from S3/HTTP into GPU VRAM in seconds to slash cold-start autoscaling latency."
+    },
+    {
+      "title": "AMD Instinct MI300X HBM3 Accelerators",
+      "url": "https://www.amd.com/en/products/accelerators/instinct/mi300/mi300x.html",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "192 GB HBM3 per-GPU accelerator powering TensorWave and Oracle/Crusoe clusters to host whole 70B–405B models with minimal tensor-parallelism splitting overhead."
+    },
+    {
+      "title": "AMD ROCm Open Software Stack Documentation",
+      "url": "https://rocm.docs.amd.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[LLM]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Official open-source GPU compute documentation covering HIP, RCCL collective communications, PyTorch integration, and vLLM acceleration on AMD Neocloud hardware."
+    },
+    {
+      "title": "DDN EXAScaler Lustre High-Performance Storage",
+      "url": "https://www.ddn.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DRP-RESILIENCE]",
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Enterprise Lustre parallel filesystem powering JUPITER, Leonardo, and NVIDIA DGX SuperPOD reference architectures at extreme sequential checkpoint bandwidth."
+    },
+    {
+      "title": "NVIDIA BlueField Networking Platform (DPUs and SuperNICs)",
+      "url": "https://www.nvidia.com/en-us/networking/products/data-processing-unit",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Hardware-accelerated Data Processing Units isolating multi-tenant Neocloud control planes, storage encryption, and adaptive RoCEv2 congestion telemetry from host CPUs."
+    },
+    {
+      "title": "NVIDIA GB200 NVL72 Rack-Scale Exascale Architecture",
+      "url": "https://www.nvidia.com/en-us/data-center/gb200-nvl72",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Liquid-cooled 72-Blackwell-GPU NVLink coherence domain delivering 130 TB/s intra-rack bandwidth, turning an entire Neocloud rack into a single giant accelerator for trillion-parameter training and MoE inference."
+    },
+    {
+      "title": "NVIDIA KAI Scheduler (Open-Source Run:ai Engine)",
+      "url": "https://github.com/NVIDIA/KAI-Scheduler",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Kubernetes-native GPU scheduler enabling gang scheduling, fractional GPU sharing, fair-share team queues, and preemption across Neocloud and on-prem clusters."
+    },
+    {
+      "title": "NVIDIA Quantum-2 InfiniBand AI Platform",
+      "url": "https://www.nvidia.com/en-us/networking/quantum2",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "400 Gbps (NDR) lossless RDMA switched fabric with in-network SHARP aggregation delivering microsecond tail latency critical for multi-thousand-GPU AllReduce training convergence."
+    },
+    {
+      "title": "NVIDIA Spectrum-X Ethernet for AI Fabrics",
+      "url": "https://www.nvidia.com/en-us/networking/spectrumx",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Adaptive-routing, congestion-controlled RoCEv2 Ethernet fabric achieving up to 95% effective network utilization across multi-tenant Neoclouds and enterprise K8s clusters without proprietary InfiniBand switches."
+    },
+    {
+      "title": "Slurm Workload Manager Documentation",
+      "url": "https://slurm.schedmd.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "De facto bare-metal HPC batch scheduler still preferred by frontier training teams needing rigid topology-aware InfiniBand gang scheduling and zero-overhead PMIx launches."
+    },
+    {
+      "title": "VAST Data AI Operating System",
+      "url": "https://www.vastdata.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Disaggregated shared-everything (DASE) exabyte storage architecture combining GPUDirect Storage throughput with vector database and S3 object tiering inside sovereign Neoclouds."
+    },
+    {
+      "title": "Volcano CNCF Batch and AI Gang Scheduler",
+      "url": "https://volcano.sh",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[MLOPS]"
+      ],
+      "summary": "CNCF Kubernetes batch scheduling system providing gang scheduling, topology-aware GPU bin-packing, and fair-share queues for distributed PyTorch and MPI jobs."
+    },
+    {
+      "title": "WEKA AI-Native Parallel Data Platform Documentation",
+      "url": "https://docs.weka.io",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Sub-millisecond POSIX and S3 NVMe-over-Fabrics parallel filesystem widely deployed inside CoreWeave, Nscale, and European AI Factories to eliminate training checkpoint stalls."
+    },
+    {
+      "title": "CoreWeave SUNK: Slurm on Kubernetes Anywhere",
+      "url": "https://github.com/coreweave/sunk-anywhere",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 14,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Production pattern co-running Slurm HPC job scheduling and Kubernetes control planes natively inside one cluster so research and serving share the same GPU pool dynamically."
+    },
+    {
+      "title": "Kube-Ray",
+      "url": "https://github.com/ray-project/kuberay",
+      "year": "2025",
+      "stars": 2,
+      "gh_stars": 2541,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "sandbox",
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[EMERGING]",
+        "[MLOPS]"
+      ],
+      "summary": "Curator Insight: An open-source Kubernetes Operator enabling the deployment and management of Ray clusters. Live Grounding: Serves as the backbone for distributed machine learning workloads on Kubernetes, abstracting compute node scaling, memory configuration, and actor scheduling."
+    }
+  ]
+}

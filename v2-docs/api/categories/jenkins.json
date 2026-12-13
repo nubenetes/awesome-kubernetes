@@ -1,0 +1,689 @@
+{
+  "okf_version": "0.3",
+  "slug": "jenkins",
+  "title": "Jenkins",
+  "dimension": "Engineering Pipeline",
+  "url": "https://nubenetes.com/jenkins/",
+  "resource_count": 312,
+  "fresh_2025_2026_count": 87,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[DE FACTO STANDARD]",
+    "[LEGACY]",
+    "[ENTERPRISE-STABLE]",
+    "[EMERGING]",
+    "[GUIDE]",
+    "[DRP-RESILIENCE]",
+    "[HYPERVISOR]"
+  ],
+  "resources": [
+    {
+      "title": "Credentials Binding",
+      "url": "https://plugins.jenkins.io/credentials-binding",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Critical security plugin that binds secrets (passwords, API keys, files) to environment variables in pipeline scopes. It masks sensitive data in console logs, preventing accidental exposure of credentials during build logs execution."
+    },
+    {
+      "title": "Gradle Cheat Sheets",
+      "url": "https://nubenetes.com/cheatsheets",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "High-density command syntax cheatsheet for Gradle, highlighting Kotlin/Groovy DSL setups, caching options, task graphs management, and daemon management to significantly improve build execution times."
+    },
+    {
+      "title": "HashiCorp Vault 🌟",
+      "url": "https://plugins.jenkins.io/hashicorp-vault-plugin",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Secures Jenkins builds by directly retrieving static and dynamic secrets from HashiCorp Vault. Supports AppRole, JWT, and Kubernetes authentication, completely bypassing local Jenkins credentials storage to prevent sprawl."
+    },
+    {
+      "title": "Matrix Authorization Strategy 🌟",
+      "url": "https://plugins.jenkins.io/matrix-auth",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Core security authorization plugin providing fine-grained access control tables. Allows administrators to define read, write, and execute permissions globally and per-project for specific users and groups inside Jenkins."
+    },
+    {
+      "title": "Pipeline: SCM Step (workflow-scm-step)",
+      "url": "https://www.jenkins.io/doc/pipeline/steps/workflow-scm-step",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A foundational Jenkins Pipeline plugin providing the `checkout` step. Translates abstract SCM definitions into executable steps, maintaining critical source control parameters, commit histories, and changelogs across execution nodes."
+    },
+    {
+      "title": "Role-based Authorization Strategy 🌟",
+      "url": "https://plugins.jenkins.io/role-strategy",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Enterprise-standard authorization mechanism organizing users into dynamic Roles (Global, Project, Agent) matching LDAP/AD structures. Enables strict multi-tenant isolation and security boundaries in complex shared controllers."
+    },
+    {
+      "title": "SonarQube Scanner 🌟",
+      "url": "https://plugins.jenkins.io/sonar",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The industry standard for integrating SonarQube analysis within Jenkins pipelines. Offers Declarative Pipeline compatibility, quality gate status checks, and automatic build failure triggers based on pre-defined security and code quality criteria."
+    },
+    {
+      "title": "Warnings Next Generation 🌟",
+      "url": "https://plugins.jenkins.io/warnings-ng",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Collects and visualizes static analysis issues from over 100 compiler, linter, and scanner tools. Offers deep-dive dashboards, trend analysis, and granular quality-gates that dynamically fail builds on new warnings or security issues."
+    },
+    {
+      "title": "Amazon EC2 plugin",
+      "url": "https://plugins.jenkins.io/ec2",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Dynamically spins up EC2 instances as Jenkins build agents based on queue load, terminating them after idle thresholds are reached. Includes advanced IAM profile routing, VPC placement, Spot Instance support, and customizable AMI launch configurations."
+    },
+    {
+      "title": "CloudBees AWS Credentials 🌟",
+      "url": "https://plugins.jenkins.io/aws-credentials",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Injects secure AWS credentials (Access Key/Secret Key and IAM Role sessions) into Jenkins builds. Enables seamless authorization with AWS SDK services and CLI commands, serving as the secure backbone for Jenkins-to-AWS cloud integrations."
+    },
+    {
+      "title": "Jenkins Configuration as Code",
+      "url": "https://www.jenkins.io/projects/jcasc",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Core configuration portal resource emphasizing JCasC's role in establishing single-source-of-truth configuration files. It eliminates configuration drift through central, repeatable environments."
+    },
+    {
+      "title": "Kubernetes CLI 🌟",
+      "url": "https://plugins.jenkins.io/kubernetes-cli",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Wraps the `kubectl` CLI utility in Jenkins workflows, configuring cluster credentials (`kubeconfig`) securely within a controlled scope. Simplifies interactions with remote Kubernetes control planes across multiple environments directly from pipeline scripts."
+    },
+    {
+      "title": "Jenkins Kubernetes Plugin",
+      "url": "https://plugins.jenkins.io/kubernetes",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A foundational plugin that integrates Jenkins with Kubernetes clusters to dynamically provision Jenkins agent pods on-demand. By leveraging Kubernetes namespaces and resources, it ensures isolated build environments, scaling agent capacity up during intensive test stages and scaling down to save compute budget."
+    },
+    {
+      "title": "Connecting and authenticating to Jenkins with Teleport Application Access",
+      "url": "https://github.com/gravitational/teleport/discussions/8330",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": 21056,
+      "gh_license": "AGPL-3.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Explains how to secure Jenkins controller instances with identity-aware authorization proxies via Teleport Application Access. *Curator Insight*: Security gateways. *Live Grounding*: Critical blueprint for modern security compliance, eliminating the vulnerability of exposing Jenkins directly to the internet."
+    },
+    {
+      "title": "Kubernetes Continuous Deploy",
+      "url": "https://plugins.jenkins.io/kubernetes-cd",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "A specialized Jenkins plugin designed to coordinate container deployment pipelines, allowing seamless application delivery onto Kubernetes clusters. It handles cluster authentication, manifest interpolation, and rollout verification, although modern enterprise GitOps architectures have largely transitioned target deployments to ArgoCD or Flux."
+    },
+    {
+      "title": "openshift-client",
+      "url": "https://plugins.jenkins.io/openshift-client",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A vital Jenkins plugin that packages and injects the OpenShift CLI (oc) command tool directly into pipeline execution containers. It enables automation scripts to easily authenticate, query, and manipulate OpenShift namespaces, security context constraints (SCCs), and route resources."
+    },
+    {
+      "title": "openshift-pipeline",
+      "url": "https://plugins.jenkins.io/openshift-pipeline",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A key Jenkins integration designed to trigger and coordinate OpenShift source-to-image (S2I) and binary-to-image build pipelines directly from Jenkins stages. It bridges traditional centralized orchestration with OpenShift-native application delivery models. Modern workloads are increasingly migrating toward Tekton-based OpenShift Pipelines."
+    },
+    {
+      "title": "openshift-sync",
+      "url": "https://plugins.jenkins.io/openshift-sync",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A specialized Jenkins plugin designed to continuously synchronize Jenkins Job states, configurations, and build logs directly with OpenShift’s Build configurations and pipelines. By unifying build states, it provides developers with a single dashboard experience within the native OpenShift console interface."
+    },
+    {
+      "title": "faun.pub: Set up Jenkins on a Kubernetes Cluster",
+      "url": "https://faun.pub/set-up-jenkins-on-a-kubernetes-cluster-2b982c840ebe?gi=ab46eba9dbf0",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and architectural reference for faun.pub: Set up Jenkins on a Kubernetes Cluster in the Jenkins ecosystem (faun.pub)."
+    },
+    {
+      "title": "inder-devops.medium.com: CI/CD setup in just 5 mins with basic yaml configuration",
+      "url": "https://towardsdev.com/ci-cd-setup-in-just-5-mins-with-basic-yaml-configuration-95b8e894a110?gi=06ee14792654",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and architectural reference for inder-devops.medium.com: CI/CD setup in just 5 mins with basic yaml configuration in the Jenkins ecosystem (towardsdev.com)."
+    },
+    {
+      "title": "kubernetes-plugin: Kubernetes plugin for Jenkins 🌟",
+      "url": "https://github.com/jenkinsci/kubernetes-plugin",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 2320,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Dynamically coordinates Jenkins execution environments by auto-provisioning isolated worker pods on-demand inside target Kubernetes clusters. It automatically scales runner capacities and terminates inactive pods to achieve optimal hyper-density cost control."
+    },
+    {
+      "title": "github.com/jenkinsci/kubernetes-operator: 🌟",
+      "url": "https://github.com/jenkinsci/kubernetes-operator",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": 643,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The official, production-ready Kubernetes custom controller designed to automate Jenkins lifecycle events inside Kubernetes. This system implements automated provisioning, backup restoration, plugin management, and dynamic execution architecture as first-class Custom Resource Definitions (CRDs)."
+    },
+    {
+      "title": "git-plugin 🌟",
+      "url": "https://github.com/jenkinsci/git-plugin",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 697,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The core, indispensable integration plugin for Git in Jenkins. It provides comprehensive support for Git operations, including clone optimizations, polling, tagging, submodules, and branch tracking across diverse Git hostings (GitHub, GitLab, Gitea)."
+    },
+    {
+      "title": "pipeline-graph-view-plugin 🌟",
+      "url": "https://github.com/jenkinsci/pipeline-graph-view-plugin",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 169,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The underlying backend and visualization architecture for the Pipeline Graph View. Utilizing React components, it interfaces with Jenkins Core APIs to supply real-time execution graphs and state reporting without degrading the performance of the controller."
+    },
+    {
+      "title": "Jenkins Docker Image for Openshift v3",
+      "url": "https://github.com/openshift/jenkins",
+      "year": "2020",
+      "stars": 5,
+      "gh_stars": 261,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Red Hat maintained OpenShift integration image for running Jenkins natively within OpenShift clusters. Includes pre-configured plugins, service-account integration, and S2I build configurations customized for enterprise OpenShift v3/v4 environments."
+    },
+    {
+      "title": "Jenkins Prometheus Metrics Plugin 🌟",
+      "url": "https://github.com/jenkinsci/prometheus-plugin",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 194,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Exposes an endpoint directly scrapable by Prometheus server, outputting standardized Grafana-compatible metrics on JVM state, build durations, queue bottlenecks, and agent counts. Paramount for modern cloud-native Jenkins operations."
+    },
+    {
+      "title": "Parent POM for Jenkins Plugins. Plugin POM 4.0",
+      "url": "https://github.com/jenkinsci/plugin-pom",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 76,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The standardized parent Maven POM definition used by Jenkins plugins to enforce code quality, manage shared build dependencies, and utilize updated Jenkins core capabilities."
+    },
+    {
+      "title": "robot-plugin: Robot Framework Plugin",
+      "url": "https://github.com/jenkinsci/robot-plugin",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 66,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Integrates Robot Framework test suites with Jenkins, providing automated analysis and visualization of test execution trends. It parses Robot XML outputs, generates structured HTML reports, and tracks historic regressions across successive build iterations to ensure stability."
+    },
+    {
+      "title": "Pull Request Monitoring 🌟",
+      "url": "https://github.com/jenkinsci/pull-request-monitoring-plugin",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": 10,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Monitors open pull requests, pulling performance metrics and status metadata directly into the Jenkins user interface. It acts as a lightweight telemetry bridge for engineering teams focused on optimizing cycle times and PR evaluation pipelines."
+    },
+    {
+      "title": "Continuation Passing Style (CPS)",
+      "url": "https://github.com/cloudbees/groovy-cps",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": 95,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Curator Insight introduces the underlying Continuation Passing Style (CPS) engine used for executing asynchronous Groovy scripts in Jenkins pipelines. Live Grounding reveals that understanding CPS is critical for debugging serialization errors during master restarts. This technical library ensures execution state can survive controller crashes and resume safely."
+    },
+    {
+      "title": "Amazon Web Services SDK",
+      "url": "https://plugins.jenkins.io/aws-java-sdk",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Bundles the AWS Java SDK into a single Jenkins plugin, acting as a shared dependency library for other cloud plugins. Prevents dependency conflicts by centralizing the AWS API runtime across the entire controller engine."
+    },
+    {
+      "title": "eksctl: EKS installer",
+      "url": "https://github.com/eksctl-io/eksctl",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": 5217,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "The official CLI orchestration tool for provisioning AWS EKS clusters. It compiles high-level YAML inputs into CloudFormation actions to automatically establish VPC, IAM, and worker nodes."
+    },
+    {
+      "title": "Allure 🌟",
+      "url": "https://plugins.jenkins.io/allure-jenkins-plugin",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Generates beautiful, highly detailed Allure HTML reports directly inside Jenkins builds. Visualizes automated test suites execution timelines, categorizes historical test failures, and tracks instability patterns across runs."
+    },
+    {
+      "title": "AWS Secrets Manager Credentials Provider",
+      "url": "https://plugins.jenkins.io/aws-secrets-manager-credentials-provider",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Configures Jenkins to pull dynamic, encrypted parameters and secrets straight from AWS Secrets Manager. Eliminates manual rotation workflows on Jenkins controllers by querying active AWS API keys or certificates at runtime."
+    },
+    {
+      "title": "Cloudbees Credentials 🌟",
+      "url": "https://plugins.jenkins.io/cloudbees-credentials",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Enhances the standard Jenkins credentials subsystem with enterprise-grade capabilities. Facilitates secure storage, isolation, and refined access controls of critical runtime credentials across multi-tenant controller environments."
+    },
+    {
+      "title": "CloudBees Health Advisor 🌟",
+      "url": "https://plugins.jenkins.io/cloudbees-jenkins-advisor",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Proactively monitors Jenkins controllers for configuration, performance, and security anomalies. It sends diagnostic bundles securely to CloudBees, providing administrators with actionable alerts and remediation guidelines to prevent downtime."
+    },
+    {
+      "title": "Code Average API",
+      "url": "https://plugins.jenkins.io/code-coverage-api",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Consolidates and visualizes code coverage metrics from diverse engines (JaCoCo, Cobertura, OpenClover) inside Jenkins. Offers customizable quality gates, coverage trends, and modern web UI integrations for early software quality enforcement."
+    },
+    {
+      "title": "Copy Artifact",
+      "url": "https://plugins.jenkins.io/copyartifact",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[LEGACY]"
+      ],
+      "summary": "Enables secure and parameterized copying of workspace artifacts between different Jenkins jobs. Crucial for non-pipeline or multi-stage legacy freestyle architectures, though modern pipeline-based artifact repositories are preferred."
+    },
+    {
+      "title": "Fortify",
+      "url": "https://plugins.jenkins.io/fortify",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Integrates Micro Focus Fortify Static Code Analyzer (SCA) into Jenkins pipelines. Automates the compilation, security scanning, and ingestion of vulnerability findings directly into the Fortify Software Security Center (SSC) dashboard."
+    },
+    {
+      "title": "Git Forensics",
+      "url": "https://plugins.jenkins.io/git-forensics",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Analyzes Git repository commit histories to detect code smells, track code velocity, estimate file churn, and measure developer activity. Complements code quality scans by identifying high-risk areas of the codebase."
+    },
+    {
+      "title": "Jenkins CLI",
+      "url": "https://www.jenkins.io/doc/book/managing/cli",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "The official command-line runtime interface for administering remote Jenkins controller servers. Allows automated shell execution of administrative tasks, plugin updates, diagnostic tracing, and build queue interventions."
+    },
+    {
+      "title": "Metrics",
+      "url": "https://plugins.jenkins.io/metrics",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Exposes critical Jenkins operational runtime metrics (thread pools, queue wait times, GC pause, heap usage) via the Dropwizard Metrics API. Serves as the back-end foundation for Prometheus/Grafana system dashboards."
+    },
+    {
+      "title": "pipeline-maven: Pipeline Maven Integration 🌟",
+      "url": "https://plugins.jenkins.io/pipeline-maven",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Provides rich integration between Apache Maven executions and Jenkins Pipelines. It automatically tracks build artifacts, processes downstream test results (Surefire, Failsafe), and manages Maven-based dependency triggering across internal jobs."
+    },
+    {
+      "title": "Declarative Pipeline Migration Assistant 🌟",
+      "url": "https://plugins.jenkins.io/declarative-pipeline-migration-assistant",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[LEGACY]"
+      ],
+      "summary": "Assists teams in migrating legacy Freestyle Jenkins jobs into modern Declarative Pipelines. Best suited as a transitional tool for large-scale enterprise modernization efforts seeking to enforce pipeline-as-code patterns."
+    },
+    {
+      "title": "Robot Framework",
+      "url": "https://plugins.jenkins.io/robot",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Integrates Robot Framework test results within Jenkins pipelines. Captures HTML test outputs, generates interactive charts showing trends, and allows granular compliance and build quality gate integration based on test run metrics."
+    },
+    {
+      "title": "Migrating CI/CD from Jenkins to Argo Workflows",
+      "url": "https://dev.to/intuitdev/migrating-cicd-from-jenkins-to-argo-1km4",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[LEGACY]"
+      ],
+      "summary": "Shares practical lessons from migrating a legacy Jenkins CI pipeline stack over to container-native Argo Workflows. Compares the performance, cost efficiency, resource overhead, and maintainability of step-based DAG flows."
+    },
+    {
+      "title": "itnext.io: Jenkins Tutorial — Part 1 — Pipelines 🌟",
+      "url": "https://itnext.io/jenkins-tutorial-part-1-pipelines-bd1397cf5509?gi=67b4a24546f0",
+      "year": "N/A",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "[itnext.io: Jenkins Tutorial — Part 2 — Pipeline Variables 🌟](https://itnext.io/jenkins-tutorial-part-2-pipeline-variables-5e4783aa2c07?gi=f693c558a03a) [itnext.io: Jenkins Tutorial — Part 3 — Parameterized Pipeline 🌟](https://itnext.io/jenkins-tutorial-part-3-parameterized-pipeline-3898643ac6ad?gi=8139b93da62c) [itnext.io: Jenkins Tutorial — Part 7 — Interactive Pipelines 🌟](https://itnext.io/jenkins-tutorial-part-7-interactive-pipelines-a739b23ac41c?gi=248d3a073994)"
+    },
+    {
+      "title": "How to create initial \"seed\" job",
+      "url": "https://github.com/jenkinsci/configuration-as-code-plugin",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": 2795,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An operational setup manual detailing how to bootstrap a primary seed job inside configuration-as-code files. This enables the controller to dynamically generate all subsequent projects automatically on initial server launch."
+    },
+    {
+      "title": "Easily reuse Tekton and Jenkins X from Jenkins",
+      "url": "https://www.jenkins.io/blog/2021/04/21/tekton-plugin",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[LEGACY]"
+      ],
+      "summary": "Details the technical cooperation between Jenkins, Jenkins X, and Tekton. It demonstrates how traditional Jenkins users can trigger Tekton's containerized cloud-native tasks, allowing teams to smoothly modernize their build architectures incrementally without completely rewriting their legacy Jenkinsfiles."
+    },
+    {
+      "title": "Atlassian's new Bitbucket Server integration for Jenkins 🌟",
+      "url": "https://www.jenkins.io/blog/2020/01/08/atlassians-new-bitbucket-server-integration-for-jenkins",
+      "year": "2020",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Atlassian-supported integration linking Bitbucket Server and Jenkins. Optimizes webhook notifications, automates pull-request build triggers, and feeds build statuses directly back to Bitbucket's UI, streamlining the DevOps feedback loop."
+    }
+  ]
+}

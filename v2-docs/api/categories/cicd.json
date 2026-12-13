@@ -1,0 +1,684 @@
+{
+  "okf_version": "0.3",
+  "slug": "cicd",
+  "title": "CI/CD",
+  "dimension": "Engineering Pipeline",
+  "url": "https://nubenetes.com/cicd/",
+  "resource_count": 115,
+  "fresh_2025_2026_count": 29,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[GUIDE]",
+    "[LEGACY]",
+    "[DE FACTO STANDARD]",
+    "[ENTERPRISE-STABLE]",
+    "[EMERGING]",
+    "[MCP]",
+    "[DRP-RESILIENCE]"
+  ],
+  "resources": [
+    {
+      "title": "feat(ui): Add AppSet to Application Resource Tree in Argo CD",
+      "url": "https://github.com/argoproj/argo-cd/pull/26601",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 23128,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The official Argo CD feature enhancement that maps ApplicationSets directly inside the dashboard UI tree. This view simplifies managing multi-tenant topologies and nested application definitions for platform operators."
+    },
+    {
+      "title": "harness.io: Intro to Deployment Strategies: Blue-Green, Canary, and More 🌟",
+      "url": "https://www.harness.io/blog/blue-green-canary-deployment-strategies",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Highly detailed structural evaluation of Kubernetes deployment paradigms. Contrasts blue-green switches, canary rollouts, and rolling deployments based on system overhead, traffic redirection latency, and blast-radius containment."
+    },
+    {
+      "title": "InfraCost + Terraform PRs: Making Cost Awareness Effortless",
+      "url": "https://www.linkedin.com/pulse/infracost-terraform-prs-making-cost-awareness-martin-jackson-a6sge",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Demonstrates how to integrate Infracost into GitHub Pull Requests to inspect infrastructure cost differences before deployment. Evaluates how shift-left practices can prevent unexpected spend increases by highlighting charges directly in developer workflows."
+    },
+    {
+      "title": "levelup.gitconnected.com: Basics of CI/CD",
+      "url": "https://levelup.gitconnected.com/basics-of-ci-cd-a98340c60b04?gi=408cf78b46a6",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for levelup.gitconnected.com: Basics of CI/CD covering CICD Continuous Integration and Continuous Delivery in CI/CD (levelup.gitconnected.com)."
+    },
+    {
+      "title": "Azure DevOps MCP Server",
+      "url": "https://github.com/microsoft/azure-devops-mcp",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 2081,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[MCP]"
+      ],
+      "summary": "An official Microsoft MCP server repository enabling AI Agents (like Claude or GitHub Copilot) to interact seamlessly with Azure DevOps. Allows agents to manage work items, query repositories, and orchestrate pipeline runs."
+    },
+    {
+      "title": "Terraform & OpenTofu Skill for AI Agents",
+      "url": "https://github.com/antonbabenko/terraform-skill",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 2012,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[LLM]",
+        "[MCP]"
+      ],
+      "summary": "An open-source Model Context Protocol (MCP) skill set built for AI agents. Simplifies parsing, validating, and managing Terraform and OpenTofu infrastructure configurations through intelligent, context-aware LLM tool calls."
+    },
+    {
+      "title": "action-tmate: Debug GitHub Actions via SSH",
+      "url": "https://github.com/mxschmitt/action-tmate",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": 3550,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An essential interactive troubleshooting tool that opens a secure tmate SSH session directly into active GitHub Actions runners, enabling real-time terminal diagnostics of failing pipeline runs."
+    },
+    {
+      "title": "Programming with GitHub Copilot Agent Mode",
+      "url": "https://techcommunity.microsoft.com/blog/azuredevcommunityblog/programming-with-github-copilot-agent-mode/4400630",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A deep dive into the engineering capabilities of GitHub Copilot's 'Agent Mode.' It details how the agent acts autonomously to analyze workspace dependencies, generate multi-file modifications, run localized compilations, and iterate on test suites based on natural language prompts."
+    },
+    {
+      "title": "about.gitlab.com: How to keep up with CI/CD best practices",
+      "url": "https://about.gitlab.com/blog/how-to-keep-up-with-ci-cd-best-practices",
+      "year": "2023",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Synthesis of modern continuous integration frameworks, emphasizing pipeline standardization, artifact isolation, and fast feedback loops. Discusses optimization of runner resource footprints and build steps parallelization."
+    },
+    {
+      "title": "Migrating CI/CD from Jenkins to Argo Workflows",
+      "url": "https://dev.to/intuitdev/migrating-cicd-from-jenkins-to-argo-1km4",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[LEGACY]"
+      ],
+      "summary": "Shares practical lessons from migrating a legacy Jenkins CI pipeline stack over to container-native Argo Workflows. Compares the performance, cost efficiency, resource overhead, and maintainability of step-based DAG flows."
+    },
+    {
+      "title": "Awesome CI/CD 🌟",
+      "url": "https://github.com/cicdops/awesome-ciandcd",
+      "year": "2025",
+      "stars": 3,
+      "gh_stars": 1999,
+      "gh_license": "GPL-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[EMERGING]"
+      ],
+      "summary": "An extensive curated list capturing modern DevOps platforms, delivery engines, automated linting, security scanning, and container validation tools, acting as a foundational technical index for engineering teams."
+    },
+    {
+      "title": "Install Java 23 in an Azure DevOps Pipeline",
+      "url": "https://www.returngis.net/2025/02/como-instalar-java-23-en-una-pipeline-de-azure-devops",
+      "year": "2025",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[EMERGING]"
+      ],
+      "summary": "Demonstrates how to dynamically install Java 23 onto Azure DevOps pipeline agents using automated setup tasks. In 2026, using localized runtime installation tasks is preferred over relying on pre-baked VM images, allowing pipelines to remain flexible and easily adapt to new framework versions."
+    },
+    {
+      "title": "about.gitlab.com: How to learn CI/CD fast",
+      "url": "https://about.gitlab.com/blog/how-to-learn-ci-cd-fast",
+      "year": "2023",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Tactical guide establishing a rapid, practice-centric training program to master continuous delivery fundamentals. Walks through setting up simple multi-stage build pipelines, lint checks, test suites, and Docker deployment actions."
+    },
+    {
+      "title": "testguild.com: Pipeline as Code with Mohamed Labouardy",
+      "url": "https://testguild.com/podcast/a345-mohamed",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Podcast episode reviewing the strategic transition to declarative configuration pipelines (Pipeline as Code). Emphasizes integration of automated compliance scanning, container vulnerability reports, and regression testing suites."
+    },
+    {
+      "title": "Terraform Module Releaser GitHub Action",
+      "url": "https://github.com/techpivot/terraform-module-releaser",
+      "year": "2026",
+      "stars": 2,
+      "gh_stars": 234,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An automated GitHub Action that manages release tagging, semantic version tracking, and registration publication processes for Terraform modules. Mitigates distribution overhead by auto-generating changelogs and managing tags."
+    },
+    {
+      "title": "Gama: Terminal UI for GitHub Actions",
+      "url": "https://github.com/termkit/gama",
+      "year": "2021",
+      "stars": 2,
+      "gh_stars": 482,
+      "gh_license": "GPL-3.0",
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "Terminal UI built to monitor and coordinate GitHub Actions workloads from the CLI. Classified as legacy under MVQ parameters because the repository has been inactive since late 2021 and was superseded by official GitHub CLI `run` commands."
+    },
+    {
+      "title": "Draw.io MCP for Diagram Generation: Why It’s Worth Using",
+      "url": "https://thomasthornton.cloud/draw-io-mcp-for-diagram-generation-why-its-worth-using",
+      "year": "2025",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[MCP]"
+      ],
+      "summary": "Implements the Model Context Protocol (MCP) to dynamically generate and modify Draw.io structures directly via conversational AI interfaces. Seamlessly links large language models with visual blueprint execution, allowing real-time canvas updates and automated layout formatting based on conversational technical specs."
+    },
+    {
+      "title": "dev.to: CI/CD Continuous Integration & Delivery Explained 🌟🌟",
+      "url": "https://dev.to/semaphore/ci-cd-continuous-integration-delivery-explained-75l",
+      "year": "2021",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Deep dive into the operational differences between Continuous Integration, Continuous Delivery, and Continuous Deployment. Examines pipeline automation structures, feedback latency mitigation, and verification strategies to accelerate delivery."
+    },
+    {
+      "title": "aws.amazon.com: Automating safe, hands-off deployments 🌟🌟",
+      "url": "https://aws.amazon.com/es/builders-library/automating-safe-hands-off-deployments",
+      "year": "2020",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A highly technical AWS Builders Library analysis detailing Amazon's safe, automated deployment methodologies. Highlights pipeline design using fractional wave rollouts, automated synthetic testing, and automated rollbacks triggered by alarm thresholds."
+    },
+    {
+      "title": "mindtheproduct.com: The Product Managers’ Guide to Continuous Delivery and DevOps 🌟🌟",
+      "url": "https://www.mindtheproduct.com/what-the-hell-are-ci-cd-and-devops-a-cheatsheet-for-the-rest-of-us",
+      "year": "2020",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Bridges the gap between technical release pipelines and business product management. Explains DevOps principles, release gating, and CD strategies to align cross-functional teams with deployment automation architectures."
+    },
+    {
+      "title": "Purposeful Commits",
+      "url": "https://chrisarcand.com/purposeful-commits",
+      "year": "2018",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "A technical essay discussing optimal commit message hygiene and atomic commits. Argues that purposeful, structured histories are critical for tracking down regression roots and ensuring easy codebase traversability."
+    },
+    {
+      "title": "FossFLOW",
+      "url": "https://github.com/victortassinari/FossFLOW",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": 407,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for FossFLOW covering Tools in CI/CD (github.com)."
+    },
+    {
+      "title": "groundcover.com: Cloud-native CI/CD? Yeah, that’s a thing 🌟",
+      "url": "https://www.groundcover.com/blog/ci-cd-kubernetes",
+      "year": "2023",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Examines the shift to Kubernetes-native continuous delivery models. Compares Tekton and declarative GitOps runtimes like Argo CD and Flux to highlight the safety benefits of in-cluster loops."
+    },
+    {
+      "title": "harness.io: CI/CD Pipeline: Everything You Need to Know 🌟",
+      "url": "https://www.harness.io/blog/ci-cd-pipeline",
+      "year": "2023",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Comprehensive architectural analysis of enterprise CI/CD systems. Evaluates core lifecycle phases from repository check-ins to automated canary strategies and active rollback mechanisms in production environments."
+    },
+    {
+      "title": "harness.io: What is Continuous Integration? 🌟",
+      "url": "https://www.harness.io/harness-devops-academy/what-is-continuous-integration-ci",
+      "year": "2023",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Dissects the mechanical operations of Continuous Integration, exploring branch synchronization rules, build validation execution steps, and regression testing strategies designed to maintain codebase health."
+    },
+    {
+      "title": "spacelift.io: Kubernetes CI/CD Pipelines – 7 Best Practices and Tools | James Walker 🌟",
+      "url": "https://spacelift.io/blog/kubernetes-ci-cd",
+      "year": "2023",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Covers seven best practices for running production-grade Kubernetes CI/CD pipelines. Evaluates declarative branch states, secure RBAC configurations, health check integrations, and automatic drift detection."
+    },
+    {
+      "title": "harness.io: What is a CI/CD Platform and why should I care? 🌟",
+      "url": "https://www.harness.io/blog/what-is-cicd-platform-why-should-i-care",
+      "year": "2022",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "Contrasts custom-built scripts and legacy tooling loops with integrated, enterprise-class CI/CD platforms. Focuses on compliance enforcement, deployment governance, and engineering self-service capabilities."
+    },
+    {
+      "title": "jfrog.com: How to Accelerate Software Delivery with Hybrid Cloud CI/CD (e-commerce) 🌟",
+      "url": "https://jfrog.com/blog/how-to-accelerate-software-delivery-with-hybrid-cloud-ci-cd",
+      "year": "2022",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Architectural blueprint analyzing hybrid-cloud continuous delivery pipeline setups for e-commerce contexts. Discusses the coordination of on-premises assets with public cloud target clusters under strict compliance constraints."
+    },
+    {
+      "title": "thinkinglabs.io: Feature Branching considered evil 🌟",
+      "url": "https://thinkinglabs.io/talks/feature-branching-considered-evil.html",
+      "year": "2022",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An analytical critique of long-lived feature branching practices, advocating strongly for trunk-based development. Explains how delayed merges impede true continuous integration and degrade delivery velocities."
+    },
+    {
+      "title": "Automating Kubernetes Deployments with Helm Charts",
+      "url": "https://blog.devops.dev/automating-kubernetes-deployments-with-helm-charts-baaec0e6fbc5?gi=c9d378207430",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Automating Kubernetes Deployments with Helm Charts covering CICD Pipelines With Kubernetes in CI/CD (blog.devops.dev)."
+    },
+    {
+      "title": "cloudbees.com: Continuous Delivery Tools: The 5 You Absolutely Need to Know in 2021",
+      "url": "https://www.cloudbees.com/blog/enterprise-need-modern-software-delivery",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for cloudbees.com: Continuous Delivery Tools: The 5 You Absolutely Need to Know in 2021 covering Tools in CI/CD (cloudbees.com)."
+    },
+    {
+      "title": "devopsonline.co.uk: ChatOps, DevOps, ScrumOps and 5 Other Ops religions",
+      "url": "https://web.archive.org/web/20201021000000/https://www.devopsonline.co.uk/chatops-devops-scrumops-and-5-other-ops-religions",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for devopsonline.co.uk: ChatOps, DevOps, ScrumOps and 5 Other Ops religions covering CICD Continuous Integration and Continuous Delivery in CI/CD (web.archive.org)."
+    },
+    {
+      "title": "gitconnected.com: Blue-Green with Canary Deployment — A Novel approach",
+      "url": "https://levelup.gitconnected.com/blue-green-with-canary-deployment-a-novel-approach-2cee77ff564d?gi=8c922a4e985a",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for gitconnected.com: Blue-Green with Canary Deployment — A Novel approach covering Deployment Strategies in CI/CD (levelup.gitconnected.com)."
+    },
+    {
+      "title": "harness.io: Streamlining CI/CD and Optimizing AWS Cloud Spend",
+      "url": "https://www.harness.io/blog-sub-categories/continuous-integration",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for harness.io: Streamlining CI/CD and Optimizing AWS Cloud Spend covering CICD Continuous Integration and Continuous Delivery in CI/CD (harness.io)."
+    },
+    {
+      "title": "CI/CD Best Practices 🌟",
+      "url": "https://blog.bitsrc.io/ci-cd-best-practices-bca0ef665677",
+      "year": "2021",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Details essential strategies for optimizing continuous integration speed and reliability. Evaluates modular pipelines, build caching systems, parallelized test execution, and shift-left automated scanning."
+    },
+    {
+      "title": "Top 5 CI/CD best practices for 2021 🌟",
+      "url": "https://circleci.com/blog/top-5-ci-cd-best-practices",
+      "year": "2021",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Tactical handbook outlining key optimizations for modern pipelines. Recommends isolating pipelines into modular micro-jobs, enforcing tight feedback loops, and using declarative branch patterns with secrets managers."
+    },
+    {
+      "title": "continuousdelivery.com: Patterns 🌟",
+      "url": "https://continuousdelivery.com/implementing/patterns",
+      "year": "2020",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A seminal reference of continuous delivery patterns. Evaluates technical blueprints for automated schema updates, blue-green environments, canary verification loops, and clean decoupling of software builds from configurations."
+    },
+    {
+      "title": "ArgoCon North America 2026 Call for Proposals",
+      "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/co-located-events/argocon",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Official Call for Proposals portal for ArgoCon North America 2026. Focuses on collecting real-world architectures, case studies, and enterprise patterns utilizing Argo CD, Argo Workflows, Argo Rollouts, and Argo Events."
+    },
+    {
+      "title": "Best Practices for Using GitHub Copilot",
+      "url": "https://docs.github.com/en/copilot/get-started/best-practices",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Authoritative guidelines from GitHub designed to optimize interaction with Copilot. Covers prompt engineering tactics (such as context-setting files and comments), managing AI security and license compliance, and verifying generated output."
+    },
+    {
+      "title": "Automate Pull Request Descriptions in Azure DevOps with Azure OpenAI",
+      "url": "https://johnlokerse.dev/2025/02/10/automate-pull-request-descriptions-in-azure-devops-with-azure-openai",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A tutorial showing how to automate the generation of pull request descriptions within Azure DevOps pipelines using Azure OpenAI APIs. Streamlines developer velocity and documentation standards."
+    },
+    {
+      "title": "Automate Terraform Testing with Azure DevOps Pipelines",
+      "url": "https://skundunotes.com/2025/01/22/automate-terraform-testing-with-azure-devops-pipelines",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Detailed technical blueprint demonstrating the integration of automated security verification and configuration syntax checks inside Azure DevOps release steps for HashiCorp Terraform."
+    },
+    {
+      "title": "Azure DevOps MCP Server Public Preview",
+      "url": "https://devblogs.microsoft.com/devops/azure-devops-mcp-server-public-preview",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[MCP]"
+      ],
+      "summary": "Official Microsoft announcement outlining the preview release of the Azure DevOps MCP Server. Details how developer agents leverage safe API contexts to build and deploy complex assets."
+    },
+    {
+      "title": "Azure DevOps Terraform Pipeline (Complete Guide + YAML Examples)",
+      "url": "https://deniscooper.co.uk/azure-devops-terraform-pipeline",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A comprehensive configuration guide showing how to set up robust, multi-stage YAML pipelines in Azure DevOps for Terraform configurations. Solves remote backend locking and authentication hurdles."
+    },
+    {
+      "title": "Buildbot",
+      "url": "https://buildbot.net",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A Python-based framework designed for continuous integration testing. Although largely surpassed by Kubernetes-native engines, Buildbot remains a robust, highly extensible platform for complex, non-standard compilation requirements."
+    },
+    {
+      "title": "Canine: A Developer-friendly PaaS for Kubernetes",
+      "url": "https://canine.sh",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A developer-centric, lightweight PaaS layer running directly on top of Kubernetes. Canine simplifies native container deployments and configurations, reducing cognitive load and shortening inner-loop development iterations."
+    },
+    {
+      "title": "Claude Code in Action",
+      "url": "https://anthropic.skilljar.com/claude-code-in-action",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "An official hands-on tutorial and demonstration course by Anthropic showing the real-world utility of Claude Code. It covers basic terminal setups, interactive file refactoring, automated git commit orchestration, and contextual testing loops. Highly valuable for teams integrating terminal-based AI agents directly into daily engineering pipelines."
+    },
+    {
+      "title": "Cloud Posse runs-on: GitHub Actions Self-Hosted Runners",
+      "url": "https://docs.cloudposse.com/components/library/aws/runs-on",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A collection of Cloud Posse Terraform modules designed to automate secure, dynamically autoscaling self-hosted GitHub Actions runners inside AWS networks, optimization execution speed while keeping compute costs minimal."
+    },
+    {
+      "title": "Dependabot Version Updates in Azure DevOps",
+      "url": "https://www.returngis.net/2025/02/dependabot-updates-en-azure-devops",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A configuration guide describing the implementation of automated Dependabot scanning mechanisms inside Azure DevOps repositories to detect and secure third-party dependencies."
+    },
+    {
+      "title": "Devtron Labs: Devtron provides a 'seamless,’ 'implementation agnostic uniform interface' across Kubernetes Life Cycle integrated with most Opensource and commercial tools",
+      "url": "https://devtron.ai",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An open-source, tool-agnostic application management platform for Kubernetes. Unifies discrete CI/CD workflows, GitOps, observability tooling, and cluster resource debugging into a single visual interface, drastically lowering cognitive load."
+    },
+    {
+      "title": "Enhancing Infrastructure as Code Generation with GitHub Copilot for Azure",
+      "url": "https://techcommunity.microsoft.com/blog/AzureDevCommunityBlog/enhancing-infrastructure-as-code-generation-with-github-copilot-for-azure/4388514",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical optimization guide exploring the use of GitHub Copilot for drafting Bicep, ARM, and Terraform configurations. Shows how to engineer precise prompt schemas to maintain syntax standards."
+    }
+  ]
+}

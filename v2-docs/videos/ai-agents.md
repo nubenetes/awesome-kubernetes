@@ -15,8 +15,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="AtB588q1j2g" data-video-url="https://www.youtube.com/embed/AtB588q1j2g" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/AtB588q1j2g/hqdefault.jpg" alt="Así monté una Software Factory con GitHub Copilot" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="AtB588q1j2g" data-video-url="https://www.youtube-nocookie.com/embed/AtB588q1j2g" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/AtB588q1j2g/hqdefault.jpg" alt="Así monté una Software Factory con GitHub Copilot" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -32,7 +32,16 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLTnJqweOdjPU" title="⭐ Nubenetes Microsoft Foundry on AKS: Hosted Agents, AI Manager & Hybrid AI" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLTnJqweOdjPU" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLTnJqweOdjPU" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">⭐ Nubenetes Microsoft Foundry on AKS: Hosted Agents, AI Manager & Hybrid AI</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -44,8 +53,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="_4cAgqw9BNk" data-video-url="https://www.youtube.com/embed/_4cAgqw9BNk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/_4cAgqw9BNk/hqdefault.jpg" alt="Foundry Agents on AKS (6:46)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="_4cAgqw9BNk" data-video-url="https://www.youtube-nocookie.com/embed/_4cAgqw9BNk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/_4cAgqw9BNk/hqdefault.jpg" alt="Foundry Agents on AKS (6:46)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -61,8 +70,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="tg8ckKTRZ90" data-video-url="https://www.youtube.com/embed/tg8ckKTRZ90" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/tg8ckKTRZ90/hqdefault.jpg" alt="Securing Foundry Agents (6:07)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="tg8ckKTRZ90" data-video-url="https://www.youtube-nocookie.com/embed/tg8ckKTRZ90" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/tg8ckKTRZ90/hqdefault.jpg" alt="Securing Foundry Agents (6:07)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -78,8 +87,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="HOj810y8g9g" data-video-url="https://www.youtube.com/embed/HOj810y8g9g" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/HOj810y8g9g/hqdefault.jpg" alt="AI Agent Economics (8:21)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="HOj810y8g9g" data-video-url="https://www.youtube-nocookie.com/embed/HOj810y8g9g" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/HOj810y8g9g/hqdefault.jpg" alt="AI Agent Economics (8:21)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -95,8 +104,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="rwwDHH6CB2I" data-video-url="https://www.youtube.com/embed/rwwDHH6CB2I" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/rwwDHH6CB2I/hqdefault.jpg" alt="Hybrid AI: AKS Flex Nodes & Microsoft Foundry (9:13)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="rwwDHH6CB2I" data-video-url="https://www.youtube-nocookie.com/embed/rwwDHH6CB2I" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/rwwDHH6CB2I/hqdefault.jpg" alt="Hybrid AI: AKS Flex Nodes & Microsoft Foundry (9:13)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -112,8 +121,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="h-lcP1eb_Zg" data-video-url="https://www.youtube.com/embed/h-lcP1eb_Zg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/h-lcP1eb_Zg/hqdefault.jpg" alt="Choosing Your Foundry Agent Communication Protocol [Short] (1:16)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="h-lcP1eb_Zg" data-video-url="https://www.youtube-nocookie.com/embed/h-lcP1eb_Zg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/h-lcP1eb_Zg/hqdefault.jpg" alt="Choosing Your Foundry Agent Communication Protocol [Short] (1:16)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -129,8 +138,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="7w9pz9dwMew" data-video-url="https://www.youtube.com/embed/7w9pz9dwMew" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/7w9pz9dwMew/hqdefault.jpg" alt="How Foundry Agents Run on Private AKS [Short] (1:00)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="7w9pz9dwMew" data-video-url="https://www.youtube-nocookie.com/embed/7w9pz9dwMew" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/7w9pz9dwMew/hqdefault.jpg" alt="How Foundry Agents Run on Private AKS [Short] (1:00)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -146,8 +155,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="1aSBN9fFHNg" data-video-url="https://www.youtube.com/embed/1aSBN9fFHNg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/1aSBN9fFHNg/hqdefault.jpg" alt="Foundry on AKS Division of Roles [Short] (1:07)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="1aSBN9fFHNg" data-video-url="https://www.youtube-nocookie.com/embed/1aSBN9fFHNg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/1aSBN9fFHNg/hqdefault.jpg" alt="Foundry on AKS Division of Roles [Short] (1:07)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -163,8 +172,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="MO4MDktKsXI" data-video-url="https://www.youtube.com/embed/MO4MDktKsXI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/MO4MDktKsXI/hqdefault.jpg" alt="How Memory Snapshots Eliminate Agent Cold Starts [Short] (1:08)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="MO4MDktKsXI" data-video-url="https://www.youtube-nocookie.com/embed/MO4MDktKsXI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/MO4MDktKsXI/hqdefault.jpg" alt="How Memory Snapshots Eliminate Agent Cold Starts [Short] (1:08)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -180,8 +189,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="Tt26ToufqpY" data-video-url="https://www.youtube.com/embed/Tt26ToufqpY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/Tt26ToufqpY/hqdefault.jpg" alt="How Foundry Sandboxes AI Agents [Short] (1:11)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="Tt26ToufqpY" data-video-url="https://www.youtube-nocookie.com/embed/Tt26ToufqpY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/Tt26ToufqpY/hqdefault.jpg" alt="How Foundry Sandboxes AI Agents [Short] (1:11)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -197,8 +206,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="sZTs9qEysx8" data-video-url="https://www.youtube.com/embed/sZTs9qEysx8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/sZTs9qEysx8/hqdefault.jpg" alt="How Image Streaming Boots LLMs in Seconds [Short] (1:06)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="sZTs9qEysx8" data-video-url="https://www.youtube-nocookie.com/embed/sZTs9qEysx8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/sZTs9qEysx8/hqdefault.jpg" alt="How Image Streaming Boots LLMs in Seconds [Short] (1:06)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -216,8 +225,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="iUXoOzv4Wz8" data-video-url="https://www.youtube.com/embed/iUXoOzv4Wz8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/iUXoOzv4Wz8/hqdefault.jpg" alt="How Federated MCP Tames Agent Tool Sprawl in Azure AI Gateway [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="iUXoOzv4Wz8" data-video-url="https://www.youtube-nocookie.com/embed/iUXoOzv4Wz8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/iUXoOzv4Wz8/hqdefault.jpg" alt="How Federated MCP Tames Agent Tool Sprawl in Azure AI Gateway [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -233,8 +242,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="xr8MqD7w1qo" data-video-url="https://www.youtube.com/embed/xr8MqD7w1qo" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/xr8MqD7w1qo/hqdefault.jpg" alt="How Azure AI Gateway Intercepts Malicious Prompts with Prompt Shields [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="xr8MqD7w1qo" data-video-url="https://www.youtube-nocookie.com/embed/xr8MqD7w1qo" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/xr8MqD7w1qo/hqdefault.jpg" alt="How Azure AI Gateway Intercepts Malicious Prompts with Prompt Shields [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -250,8 +259,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="Ssg5qdkC7gs" data-video-url="https://www.youtube.com/embed/Ssg5qdkC7gs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/Ssg5qdkC7gs/hqdefault.jpg" alt="How Azure AI Gateway Stops Surprise Bills with Token Budgets [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="Ssg5qdkC7gs" data-video-url="https://www.youtube-nocookie.com/embed/Ssg5qdkC7gs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/Ssg5qdkC7gs/hqdefault.jpg" alt="How Azure AI Gateway Stops Surprise Bills with Token Budgets [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -267,8 +276,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="adMzCKq6Ouk" data-video-url="https://www.youtube.com/embed/adMzCKq6Ouk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/adMzCKq6Ouk/hqdefault.jpg" alt="How Azure AI Gateway Prevents App Crashes with Model Failover [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="adMzCKq6Ouk" data-video-url="https://www.youtube-nocookie.com/embed/adMzCKq6Ouk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/adMzCKq6Ouk/hqdefault.jpg" alt="How Azure AI Gateway Prevents App Crashes with Model Failover [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -284,8 +293,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="2UXnf-M8LrA" data-video-url="https://www.youtube.com/embed/2UXnf-M8LrA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/2UXnf-M8LrA/hqdefault.jpg" alt="How Azure AI Gateway Secures AI APIs with Entra ID & Private Link [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="2UXnf-M8LrA" data-video-url="https://www.youtube-nocookie.com/embed/2UXnf-M8LrA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/2UXnf-M8LrA/hqdefault.jpg" alt="How Azure AI Gateway Secures AI APIs with Entra ID & Private Link [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -301,8 +310,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="WcyjT5jsAjM" data-video-url="https://www.youtube.com/embed/WcyjT5jsAjM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/WcyjT5jsAjM/hqdefault.jpg" alt="Why Hardcoded API Keys Ruin AI Agents (Use Azure AI Gateway Aliases) [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="WcyjT5jsAjM" data-video-url="https://www.youtube-nocookie.com/embed/WcyjT5jsAjM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/WcyjT5jsAjM/hqdefault.jpg" alt="Why Hardcoded API Keys Ruin AI Agents (Use Azure AI Gateway Aliases) [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -318,7 +327,16 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLLvKIaVqVF78" title="⭐ Nubenetes FinOps for Agentic AI Architectures: Azure TCO, Foundry, AKS & Serverless" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLLvKIaVqVF78" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLLvKIaVqVF78" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">⭐ Nubenetes FinOps for Agentic AI Architectures: Azure TCO, Foundry, AKS & Serverless</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -330,8 +348,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="wbG4ZO3BF_U" data-video-url="https://www.youtube.com/embed/wbG4ZO3BF_U" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/wbG4ZO3BF_U/hqdefault.jpg" alt="Agentic AI on Azure TCO: Serverless, Foundry, AKS & Container Apps FinOps Guide (9:44)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="wbG4ZO3BF_U" data-video-url="https://www.youtube-nocookie.com/embed/wbG4ZO3BF_U" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/wbG4ZO3BF_U/hqdefault.jpg" alt="Agentic AI on Azure TCO: Serverless, Foundry, AKS & Container Apps FinOps Guide (9:44)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -347,8 +365,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="0SH6H5phFP4" data-video-url="https://www.youtube.com/embed/0SH6H5phFP4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/0SH6H5phFP4/hqdefault.jpg" alt="Azure Agentic AI Architectures Compared: Functions, Foundry, AKS & ACA Crossover (7:23)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="0SH6H5phFP4" data-video-url="https://www.youtube-nocookie.com/embed/0SH6H5phFP4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/0SH6H5phFP4/hqdefault.jpg" alt="Azure Agentic AI Architectures Compared: Functions, Foundry, AKS & ACA Crossover (7:23)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -364,8 +382,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="10-s91vgbQs" data-video-url="https://www.youtube.com/embed/10-s91vgbQs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/10-s91vgbQs/hqdefault.jpg" alt="FinOps for Agentic AI: Cost Equations, Model Routing, Caching & PTU Break-Even (7:10)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="10-s91vgbQs" data-video-url="https://www.youtube-nocookie.com/embed/10-s91vgbQs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/10-s91vgbQs/hqdefault.jpg" alt="FinOps for Agentic AI: Cost Equations, Model Routing, Caching & PTU Break-Even (7:10)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -381,8 +399,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="cKmt7jhtCAo" data-video-url="https://www.youtube.com/embed/cKmt7jhtCAo" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/cKmt7jhtCAo/hqdefault.jpg" alt="SaaS vs Build on Azure: Agentic AI Break-Even, Multi-Agent TCO & ROI Model (9:05)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="cKmt7jhtCAo" data-video-url="https://www.youtube-nocookie.com/embed/cKmt7jhtCAo" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/cKmt7jhtCAo/hqdefault.jpg" alt="SaaS vs Build on Azure: Agentic AI Break-Even, Multi-Agent TCO & ROI Model (9:05)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -398,8 +416,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="i5UzI-FrFfU" data-video-url="https://www.youtube.com/embed/i5UzI-FrFfU" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/i5UzI-FrFfU/hqdefault.jpg" alt="Agentic AI FinOps Operations: DEV/PRE/PRO Parity, EU/US Regions & Anti-Patterns (7:40)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="i5UzI-FrFfU" data-video-url="https://www.youtube-nocookie.com/embed/i5UzI-FrFfU" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/i5UzI-FrFfU/hqdefault.jpg" alt="Agentic AI FinOps Operations: DEV/PRE/PRO Parity, EU/US Regions & Anti-Patterns (7:40)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -415,8 +433,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="Dsv6AclJKik" data-video-url="https://www.youtube.com/embed/Dsv6AclJKik" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/Dsv6AclJKik/hqdefault.jpg" alt="Choosing the Most Cost-Effective Azure AI Architecture for Your Enterprise [Short] (1:28)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="Dsv6AclJKik" data-video-url="https://www.youtube-nocookie.com/embed/Dsv6AclJKik" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/Dsv6AclJKik/hqdefault.jpg" alt="Choosing the Most Cost-Effective Azure AI Architecture for Your Enterprise [Short] (1:28)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -432,8 +450,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="vAat9zOBBzI" data-video-url="https://www.youtube.com/embed/vAat9zOBBzI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/vAat9zOBBzI/hqdefault.jpg" alt="How to Stop Overpaying for Azure AI Agents (Pilot Paradox) [Short] (1:28)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="vAat9zOBBzI" data-video-url="https://www.youtube-nocookie.com/embed/vAat9zOBBzI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/vAat9zOBBzI/hqdefault.jpg" alt="How to Stop Overpaying for Azure AI Agents (Pilot Paradox) [Short] (1:28)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -449,8 +467,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="8Lq9pNc7J7g" data-video-url="https://www.youtube.com/embed/8Lq9pNc7J7g" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/8Lq9pNc7J7g/hqdefault.jpg" alt="Why Enterprise AI Architecture Scales by Agents, Not Volume [Short] (1:25)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="8Lq9pNc7J7g" data-video-url="https://www.youtube-nocookie.com/embed/8Lq9pNc7J7g" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/8Lq9pNc7J7g/hqdefault.jpg" alt="Why Enterprise AI Architecture Scales by Agents, Not Volume [Short] (1:25)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -466,8 +484,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="Enu5sqiYstc" data-video-url="https://www.youtube.com/embed/Enu5sqiYstc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/Enu5sqiYstc/hqdefault.jpg" alt="How Break-Even Analysis Dictates Your Enterprise AI Strategy [Short] (1:18)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="Enu5sqiYstc" data-video-url="https://www.youtube-nocookie.com/embed/Enu5sqiYstc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/Enu5sqiYstc/hqdefault.jpg" alt="How Break-Even Analysis Dictates Your Enterprise AI Strategy [Short] (1:18)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -483,8 +501,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="g7LOltuhtx0" data-video-url="https://www.youtube.com/embed/g7LOltuhtx0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/g7LOltuhtx0/hqdefault.jpg" alt="FinOps for AI: The Kubernetes (AKS) Tipping Point on Azure [Short] (1:14)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="g7LOltuhtx0" data-video-url="https://www.youtube-nocookie.com/embed/g7LOltuhtx0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/g7LOltuhtx0/hqdefault.jpg" alt="FinOps for AI: The Kubernetes (AKS) Tipping Point on Azure [Short] (1:14)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -500,8 +518,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="iCGUTVuWwgY" data-video-url="https://www.youtube.com/embed/iCGUTVuWwgY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/iCGUTVuWwgY/hqdefault.jpg" alt="How Model Routing & Semantic Caching Slash Agentic AI Costs [Short] (1:26)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="iCGUTVuWwgY" data-video-url="https://www.youtube-nocookie.com/embed/iCGUTVuWwgY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/iCGUTVuWwgY/hqdefault.jpg" alt="How Model Routing & Semantic Caching Slash Agentic AI Costs [Short] (1:26)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -517,8 +535,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="k8yBySfHSfE" data-video-url="https://www.youtube.com/embed/k8yBySfHSfE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/k8yBySfHSfE/hqdefault.jpg" alt="How Decoupled Agentic AI Architecture Absorbs Traffic Spikes [Short] (1:11)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="k8yBySfHSfE" data-video-url="https://www.youtube-nocookie.com/embed/k8yBySfHSfE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/k8yBySfHSfE/hqdefault.jpg" alt="How Decoupled Agentic AI Architecture Absorbs Traffic Spikes [Short] (1:11)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -534,7 +552,16 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLBZl7QsgYjrw" title="Nubenetes Enterprise AI Platforms: Cloud AI Control Planes vs Kubernetes (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLBZl7QsgYjrw" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLBZl7QsgYjrw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes Enterprise AI Platforms: Cloud AI Control Planes vs Kubernetes (Playlist)</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -548,8 +575,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="FUu4kMc0PL8" data-video-url="https://www.youtube.com/embed/FUu4kMc0PL8?clip=UgkxLbUzIJtyeKPi66qAvxxRlGbofYp_Gr8B&amp;clipt=EIDy0gIY4MbWAg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/FUu4kMc0PL8/hqdefault.jpg" alt="Thursday morning general session - May 9 - Red Hat Summit 2019" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="FUu4kMc0PL8" data-video-url="https://www.youtube-nocookie.com/embed/FUu4kMc0PL8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/FUu4kMc0PL8/hqdefault.jpg" alt="Thursday morning general session - May 9 - Red Hat Summit 2019" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -567,8 +594,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="HI6KleJAZPY" data-video-url="https://www.youtube.com/embed/HI6KleJAZPY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/HI6KleJAZPY/hqdefault.jpg" alt="I Stopped Staring at Dashboards. AI Reads My Grafana Metrics Now." class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="HI6KleJAZPY" data-video-url="https://www.youtube-nocookie.com/embed/HI6KleJAZPY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/HI6KleJAZPY/hqdefault.jpg" alt="I Stopped Staring at Dashboards. AI Reads My Grafana Metrics Now." width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -586,8 +613,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="aZ5EsdnpLMI" data-video-url="https://www.youtube.com/embed/aZ5EsdnpLMI?si=ESsNnVwE8IdWSiWZ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/aZ5EsdnpLMI/hqdefault.jpg" alt="Artificial Intelligence | 60 Minutes Full Episodes" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="aZ5EsdnpLMI" data-video-url="https://www.youtube-nocookie.com/embed/aZ5EsdnpLMI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/aZ5EsdnpLMI/hqdefault.jpg" alt="Artificial Intelligence | 60 Minutes Full Episodes" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -605,8 +632,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="Hc8emNr2igU" data-video-url="https://www.youtube.com/embed/Hc8emNr2igU?si=kehLRUpOAvyK_Bku" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/Hc8emNr2igU/hqdefault.jpg" alt="Red Hat OpenShift AI overview" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="Hc8emNr2igU" data-video-url="https://www.youtube-nocookie.com/embed/Hc8emNr2igU" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/Hc8emNr2igU/hqdefault.jpg" alt="Red Hat OpenShift AI overview" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -624,8 +651,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="-SNaEpRkP58" data-video-url="https://www.youtube.com/embed/-SNaEpRkP58" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/-SNaEpRkP58/hqdefault.jpg" alt="Agent Skills (SKILL.md) & AGENTS.md: Lazy-Loading Runbooks [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="-SNaEpRkP58" data-video-url="https://www.youtube-nocookie.com/embed/-SNaEpRkP58" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/-SNaEpRkP58/hqdefault.jpg" alt="Agent Skills (SKILL.md) & AGENTS.md: Lazy-Loading Runbooks [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -643,8 +670,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="-lmODwav-g4" data-video-url="https://www.youtube.com/embed/-lmODwav-g4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/-lmODwav-g4/hqdefault.jpg" alt="Structured Outputs (JSON Schema & Pydantic): Never Regex-Parse LLMs [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="-lmODwav-g4" data-video-url="https://www.youtube-nocookie.com/embed/-lmODwav-g4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/-lmODwav-g4/hqdefault.jpg" alt="Structured Outputs (JSON Schema & Pydantic): Never Regex-Parse LLMs [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -662,8 +689,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="0fc9QxMQmqA" data-video-url="https://www.youtube.com/embed/0fc9QxMQmqA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/0fc9QxMQmqA/hqdefault.jpg" alt="EU AI Act & NIST AI RMF in 60s: What AI Architects Must Log Today" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="0fc9QxMQmqA" data-video-url="https://www.youtube-nocookie.com/embed/0fc9QxMQmqA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/0fc9QxMQmqA/hqdefault.jpg" alt="EU AI Act & NIST AI RMF in 60s: What AI Architects Must Log Today" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -679,8 +706,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="VyLXyZRoQ6c" data-video-url="https://www.youtube.com/embed/VyLXyZRoQ6c" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/VyLXyZRoQ6c/hqdefault.jpg" alt="Prompt Caching & Batch APIs: Cut LLM Inference Costs by 50–90%" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="VyLXyZRoQ6c" data-video-url="https://www.youtube-nocookie.com/embed/VyLXyZRoQ6c" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/VyLXyZRoQ6c/hqdefault.jpg" alt="Prompt Caching & Batch APIs: Cut LLM Inference Costs by 50–90%" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -696,8 +723,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="mhDlRwRAAiY" data-video-url="https://www.youtube.com/embed/mhDlRwRAAiY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/mhDlRwRAAiY/hqdefault.jpg" alt="LLM-as-a-Judge & CI Eval Gates: Ship Prompts Without Regressions" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="mhDlRwRAAiY" data-video-url="https://www.youtube-nocookie.com/embed/mhDlRwRAAiY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/mhDlRwRAAiY/hqdefault.jpg" alt="LLM-as-a-Judge & CI Eval Gates: Ship Prompts Without Regressions" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -713,8 +740,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="M1qtKgk9YH4" data-video-url="https://www.youtube.com/embed/M1qtKgk9YH4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/M1qtKgk9YH4/hqdefault.jpg" alt="How AI Triages Skin Diseases & Dermatology Lesions [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="M1qtKgk9YH4" data-video-url="https://www.youtube-nocookie.com/embed/M1qtKgk9YH4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/M1qtKgk9YH4/hqdefault.jpg" alt="How AI Triages Skin Diseases & Dermatology Lesions [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -730,8 +757,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="SgdTSjNe5gk" data-video-url="https://www.youtube.com/embed/SgdTSjNe5gk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/SgdTSjNe5gk/hqdefault.jpg" alt="Why Medical AI Becomes an Algorithm Zombie & Model Drift Risks" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="SgdTSjNe5gk" data-video-url="https://www.youtube-nocookie.com/embed/SgdTSjNe5gk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/SgdTSjNe5gk/hqdefault.jpg" alt="Why Medical AI Becomes an Algorithm Zombie & Model Drift Risks" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -747,8 +774,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="5J484Se-Nso" data-video-url="https://www.youtube.com/embed/5J484Se-Nso" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/5J484Se-Nso/hqdefault.jpg" alt="From Prompts to Graph Swarms: Andrej Karpathy's AI Graph Architecture Masterclass" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="5J484Se-Nso" data-video-url="https://www.youtube-nocookie.com/embed/5J484Se-Nso" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/5J484Se-Nso/hqdefault.jpg" alt="From Prompts to Graph Swarms: Andrej Karpathy's AI Graph Architecture Masterclass" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -764,8 +791,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="0jIpmIPxCSs" data-video-url="https://www.youtube.com/embed/0jIpmIPxCSs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/0jIpmIPxCSs/hqdefault.jpg" alt="Microsoft Foundry Masterclass: Complete End-to-End Enterprise AI Guide" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="0jIpmIPxCSs" data-video-url="https://www.youtube-nocookie.com/embed/0jIpmIPxCSs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/0jIpmIPxCSs/hqdefault.jpg" alt="Microsoft Foundry Masterclass: Complete End-to-End Enterprise AI Guide" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -781,8 +808,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="LOUDptSyJQI" data-video-url="https://www.youtube.com/embed/LOUDptSyJQI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/LOUDptSyJQI/hqdefault.jpg" alt="Microsoft Foundry Migration Blueprint: Step-by-Step Code & Infra Transition" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="LOUDptSyJQI" data-video-url="https://www.youtube-nocookie.com/embed/LOUDptSyJQI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/LOUDptSyJQI/hqdefault.jpg" alt="Microsoft Foundry Migration Blueprint: Step-by-Step Code & Infra Transition" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -798,8 +825,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="Y5g-xEnYMYw" data-video-url="https://www.youtube.com/embed/Y5g-xEnYMYw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/Y5g-xEnYMYw/hqdefault.jpg" alt="Guía de Migración a Microsoft Foundry: Estrategia, SDK y Paso a Producción" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="Y5g-xEnYMYw" data-video-url="https://www.youtube-nocookie.com/embed/Y5g-xEnYMYw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/Y5g-xEnYMYw/hqdefault.jpg" alt="Guía de Migración a Microsoft Foundry: Estrategia, SDK y Paso a Producción" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -815,8 +842,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="dG74MjIVo1U" data-video-url="https://www.youtube.com/embed/dG74MjIVo1U" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/dG74MjIVo1U/hqdefault.jpg" alt="The Great Foundry Shift (Part 1): Architectural Transformation & Hub Convergence" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="dG74MjIVo1U" data-video-url="https://www.youtube-nocookie.com/embed/dG74MjIVo1U" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/dG74MjIVo1U/hqdefault.jpg" alt="The Great Foundry Shift (Part 1): Architectural Transformation & Hub Convergence" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -832,8 +859,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="jlYcf5S5Wvw" data-video-url="https://www.youtube.com/embed/jlYcf5S5Wvw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/jlYcf5S5Wvw/hqdefault.jpg" alt="Arquitectura de Microsoft Foundry: Migración Empresarial y Control de Recursos" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="jlYcf5S5Wvw" data-video-url="https://www.youtube-nocookie.com/embed/jlYcf5S5Wvw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/jlYcf5S5Wvw/hqdefault.jpg" alt="Arquitectura de Microsoft Foundry: Migración Empresarial y Control de Recursos" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -849,8 +876,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="pPeNvrZUnV8" data-video-url="https://www.youtube.com/embed/pPeNvrZUnV8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/pPeNvrZUnV8/hqdefault.jpg" alt="Inside Microsoft Foundry's New Architecture | Azure AI Migration [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="pPeNvrZUnV8" data-video-url="https://www.youtube-nocookie.com/embed/pPeNvrZUnV8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/pPeNvrZUnV8/hqdefault.jpg" alt="Inside Microsoft Foundry's New Architecture | Azure AI Migration [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -864,7 +891,16 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLIHPlQVunY48" title="Nubenetes Microsoft Foundry: Enterprise AI Architecture & Migration Guide" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLIHPlQVunY48" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLIHPlQVunY48" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes Microsoft Foundry: Enterprise AI Architecture & Migration Guide</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -876,8 +912,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="Zhn0M9rlw_k" data-video-url="https://www.youtube.com/embed/Zhn0M9rlw_k" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/Zhn0M9rlw_k/hqdefault.jpg" alt="2026 AI Architecture Shift: Lakehouse AI & Serverless Edge Agents" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="Zhn0M9rlw_k" data-video-url="https://www.youtube-nocookie.com/embed/Zhn0M9rlw_k" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/Zhn0M9rlw_k/hqdefault.jpg" alt="2026 AI Architecture Shift: Lakehouse AI & Serverless Edge Agents" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -893,8 +929,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="_EIKE8OLMs8" data-video-url="https://www.youtube.com/embed/_EIKE8OLMs8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/_EIKE8OLMs8/hqdefault.jpg" alt="Enterprise AI Platforms Architecture Unpacked | Identity, Security & FinOps" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="_EIKE8OLMs8" data-video-url="https://www.youtube-nocookie.com/embed/_EIKE8OLMs8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/_EIKE8OLMs8/hqdefault.jpg" alt="Enterprise AI Platforms Architecture Unpacked | Identity, Security & FinOps" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -910,8 +946,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="_RMJLGU2roo" data-video-url="https://www.youtube.com/embed/_RMJLGU2roo" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/_RMJLGU2roo/hqdefault.jpg" alt="The End of DIY Enterprise AI | The 2026 Agentic Control Plane Playbook" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="_RMJLGU2roo" data-video-url="https://www.youtube-nocookie.com/embed/_RMJLGU2roo" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/_RMJLGU2roo/hqdefault.jpg" alt="The End of DIY Enterprise AI | The 2026 Agentic Control Plane Playbook" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -927,8 +963,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="t1ANWLvtsi8" data-video-url="https://www.youtube.com/embed/t1ANWLvtsi8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/t1ANWLvtsi8/hqdefault.jpg" alt="How InstructLab Teaches AI New Skills | Synthetic Data Model Alignment" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="t1ANWLvtsi8" data-video-url="https://www.youtube-nocookie.com/embed/t1ANWLvtsi8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/t1ANWLvtsi8/hqdefault.jpg" alt="How InstructLab Teaches AI New Skills | Synthetic Data Model Alignment" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -944,8 +980,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="MK18kyPzlXo" data-video-url="https://www.youtube.com/embed/MK18kyPzlXo" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/MK18kyPzlXo/hqdefault.jpg" alt="How LLM-as-a-Judge Automates RAG Evaluation (RAGAS & CI/CD)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="MK18kyPzlXo" data-video-url="https://www.youtube-nocookie.com/embed/MK18kyPzlXo" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/MK18kyPzlXo/hqdefault.jpg" alt="How LLM-as-a-Judge Automates RAG Evaluation (RAGAS & CI/CD)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -961,8 +997,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="Zso_jecfmsY" data-video-url="https://www.youtube.com/embed/Zso_jecfmsY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/Zso_jecfmsY/hqdefault.jpg" alt="How AI Chooses Between Caching (CAG) and Tree Search (PageIndex)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="Zso_jecfmsY" data-video-url="https://www.youtube-nocookie.com/embed/Zso_jecfmsY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/Zso_jecfmsY/hqdefault.jpg" alt="How AI Chooses Between Caching (CAG) and Tree Search (PageIndex)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -978,8 +1014,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="SSe1VmVrtw0" data-video-url="https://www.youtube.com/embed/SSe1VmVrtw0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/SSe1VmVrtw0/hqdefault.jpg" alt="What's new in Google AI" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="SSe1VmVrtw0" data-video-url="https://www.youtube-nocookie.com/embed/SSe1VmVrtw0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/SSe1VmVrtw0/hqdefault.jpg" alt="What's new in Google AI" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -995,8 +1031,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="bH2nP-aCFjk" data-video-url="https://www.youtube.com/embed/bH2nP-aCFjk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/bH2nP-aCFjk/hqdefault.jpg" alt="Inside image generation’s Renaissance moment — the OpenAI Podcast Ep. 19" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="bH2nP-aCFjk" data-video-url="https://www.youtube-nocookie.com/embed/bH2nP-aCFjk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/bH2nP-aCFjk/hqdefault.jpg" alt="Inside image generation’s Renaissance moment — the OpenAI Podcast Ep. 19" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1012,8 +1048,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="ppMWxjsmk2k" data-video-url="https://www.youtube.com/embed/ppMWxjsmk2k" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/ppMWxjsmk2k/hqdefault.jpg" alt="ComfyUI + Google Models: A Creator-Friendly Agent Workflow" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="ppMWxjsmk2k" data-video-url="https://www.youtube-nocookie.com/embed/ppMWxjsmk2k" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/ppMWxjsmk2k/hqdefault.jpg" alt="ComfyUI + Google Models: A Creator-Friendly Agent Workflow" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1031,8 +1067,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="7MVCUY9wda0" data-video-url="https://www.youtube.com/embed/7MVCUY9wda0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/7MVCUY9wda0/hqdefault.jpg" alt="Coding Agents: Claude Code vs Gemini CLI, Antigravity, Codex & Cursor" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="7MVCUY9wda0" data-video-url="https://www.youtube-nocookie.com/embed/7MVCUY9wda0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/7MVCUY9wda0/hqdefault.jpg" alt="Coding Agents: Claude Code vs Gemini CLI, Antigravity, Codex & Cursor" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1048,8 +1084,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="KXiYCrOPHNU" data-video-url="https://www.youtube.com/embed/KXiYCrOPHNU" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/KXiYCrOPHNU/hqdefault.jpg" alt="How MCP Eliminates AI-to-API Glue Code [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="KXiYCrOPHNU" data-video-url="https://www.youtube-nocookie.com/embed/KXiYCrOPHNU" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/KXiYCrOPHNU/hqdefault.jpg" alt="How MCP Eliminates AI-to-API Glue Code [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1065,8 +1101,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="cAxPdJSab6A" data-video-url="https://www.youtube.com/embed/cAxPdJSab6A" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/cAxPdJSab6A/hqdefault.jpg" alt="How AI Agents Set Up AWS Emulator (Agent Toolkit Skill) [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="cAxPdJSab6A" data-video-url="https://www.youtube-nocookie.com/embed/cAxPdJSab6A" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/cAxPdJSab6A/hqdefault.jpg" alt="How AI Agents Set Up AWS Emulator (Agent Toolkit Skill) [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1082,8 +1118,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="e15CNmR8oY0" data-video-url="https://www.youtube.com/embed/e15CNmR8oY0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/e15CNmR8oY0/hqdefault.jpg" alt="AWS Emulator: Inside Amazon's AI-Built Local AWS Cloud Clone" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="e15CNmR8oY0" data-video-url="https://www.youtube-nocookie.com/embed/e15CNmR8oY0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/e15CNmR8oY0/hqdefault.jpg" alt="AWS Emulator: Inside Amazon's AI-Built Local AWS Cloud Clone" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1099,8 +1135,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="j8Y2YjNH_Hg" data-video-url="https://www.youtube.com/embed/j8Y2YjNH_Hg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/j8Y2YjNH_Hg/hqdefault.jpg" alt="How AWS Emulator Proves Its Accuracy (Fidelity & Issue Logs) [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="j8Y2YjNH_Hg" data-video-url="https://www.youtube-nocookie.com/embed/j8Y2YjNH_Hg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/j8Y2YjNH_Hg/hqdefault.jpg" alt="How AWS Emulator Proves Its Accuracy (Fidelity & Issue Logs) [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1116,8 +1152,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="-0n4ZfMxLQM" data-video-url="https://www.youtube.com/embed/-0n4ZfMxLQM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/-0n4ZfMxLQM/hqdefault.jpg" alt="How to Measure AI Agent Skill Lift & pass@k in Sandboxed Runs [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="-0n4ZfMxLQM" data-video-url="https://www.youtube-nocookie.com/embed/-0n4ZfMxLQM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/-0n4ZfMxLQM/hqdefault.jpg" alt="How to Measure AI Agent Skill Lift & pass@k in Sandboxed Runs [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1133,8 +1169,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="DVWkJ-5Z_zY" data-video-url="https://www.youtube.com/embed/DVWkJ-5Z_zY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/DVWkJ-5Z_zY/hqdefault.jpg" alt="NVIDIA SkillEvaluator: Three-Tier AI Agent Skills Evaluation & Security Guide" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="DVWkJ-5Z_zY" data-video-url="https://www.youtube-nocookie.com/embed/DVWkJ-5Z_zY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/DVWkJ-5Z_zY/hqdefault.jpg" alt="NVIDIA SkillEvaluator: Three-Tier AI Agent Skills Evaluation & Security Guide" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1150,8 +1186,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="GE7NTMJdd20" data-video-url="https://www.youtube.com/embed/GE7NTMJdd20" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/GE7NTMJdd20/hqdefault.jpg" alt="How SkillEvaluator Detects Overlapping & Conflicting Agent Instructions [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="GE7NTMJdd20" data-video-url="https://www.youtube-nocookie.com/embed/GE7NTMJdd20" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/GE7NTMJdd20/hqdefault.jpg" alt="How SkillEvaluator Detects Overlapping & Conflicting Agent Instructions [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1167,8 +1203,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="JDqpQOK6zjc" data-video-url="https://www.youtube.com/embed/JDqpQOK6zjc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/JDqpQOK6zjc/hqdefault.jpg" alt="How NVIDIA Evaluates AI Agent Skills: Tier 1-3 Pipeline Explained [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="JDqpQOK6zjc" data-video-url="https://www.youtube-nocookie.com/embed/JDqpQOK6zjc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/JDqpQOK6zjc/hqdefault.jpg" alt="How NVIDIA Evaluates AI Agent Skills: Tier 1-3 Pipeline Explained [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1184,8 +1220,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="utYcuHPT1YY" data-video-url="https://www.youtube.com/embed/utYcuHPT1YY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/utYcuHPT1YY/hqdefault.jpg" alt="How SkillEvaluator Tier 1 Secures AI Agents (SkillSpector & PII) [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="utYcuHPT1YY" data-video-url="https://www.youtube-nocookie.com/embed/utYcuHPT1YY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/utYcuHPT1YY/hqdefault.jpg" alt="How SkillEvaluator Tier 1 Secures AI Agents (SkillSpector & PII) [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1201,8 +1237,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="88YDYS56Hbg" data-video-url="https://www.youtube.com/embed/88YDYS56Hbg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/88YDYS56Hbg/hqdefault.jpg" alt="How Karpathy's AI Never Forgets: Compiling Knowledge into Persistent Graphs" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="88YDYS56Hbg" data-video-url="https://www.youtube-nocookie.com/embed/88YDYS56Hbg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/88YDYS56Hbg/hqdefault.jpg" alt="How Karpathy's AI Never Forgets: Compiling Knowledge into Persistent Graphs" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1218,8 +1254,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="r0jvhSmO-dY" data-video-url="https://www.youtube.com/embed/r0jvhSmO-dY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/r0jvhSmO-dY/hqdefault.jpg" alt="How Graphify Compresses Codebases for AI: 71x Token Reduction with ASTs [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="r0jvhSmO-dY" data-video-url="https://www.youtube-nocookie.com/embed/r0jvhSmO-dY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/r0jvhSmO-dY/hqdefault.jpg" alt="How Graphify Compresses Codebases for AI: 71x Token Reduction with ASTs [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1235,8 +1271,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="svU_V0URvIc" data-video-url="https://www.youtube.com/embed/svU_V0URvIc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/svU_V0URvIc/hqdefault.jpg" alt="How AI Swarms Coordinate With Dual Graphs: Commit DAGs vs Knowledge Graphs" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="svU_V0URvIc" data-video-url="https://www.youtube-nocookie.com/embed/svU_V0URvIc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/svU_V0URvIc/hqdefault.jpg" alt="How AI Swarms Coordinate With Dual Graphs: Commit DAGs vs Knowledge Graphs" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1250,7 +1286,16 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLE9XanQNEMZs" title="Andrej Karpathy: AI Graph Architecture, GraphRAG & Swarms Guide" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLE9XanQNEMZs" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLE9XanQNEMZs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Andrej Karpathy: AI Graph Architecture, GraphRAG & Swarms Guide</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -1260,7 +1305,16 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLA6Ht2dJt3SId7vE9P5mppWdj65_l6hl7" title="Model Context Protocol (MCP) and AI Agents in DevOps" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLA6Ht2dJt3SId7vE9P5mppWdj65_l6hl7" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLA6Ht2dJt3SId7vE9P5mppWdj65_l6hl7" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Model Context Protocol (MCP) and AI Agents in DevOps</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -1270,7 +1324,16 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLOU2XLYxmsIJp39MsvkeWYYNwMso-HeNT" title="Cloud at Google I/O 2026" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLOU2XLYxmsIJp39MsvkeWYYNwMso-HeNT" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLOU2XLYxmsIJp39MsvkeWYYNwMso-HeNT" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Cloud at Google I/O 2026</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -1280,7 +1343,16 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/QtXBAz6TU2g?list=PLOU2XLYxmsIKL_eEgkKJWDRhYUEvS9eYz" title="Agent-first workflows from prompt to production" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLOU2XLYxmsIKL_eEgkKJWDRhYUEvS9eYz" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLOU2XLYxmsIKL_eEgkKJWDRhYUEvS9eYz" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Agent-first workflows from prompt to production</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -1294,8 +1366,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="COuF-ptWzVk" data-video-url="https://www.youtube.com/embed/COuF-ptWzVk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/COuF-ptWzVk/hqdefault.jpg" alt="Stop Prompt Injection (OWASP LLM01) & Agent Hijacking with gVisor [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="COuF-ptWzVk" data-video-url="https://www.youtube-nocookie.com/embed/COuF-ptWzVk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/COuF-ptWzVk/hqdefault.jpg" alt="Stop Prompt Injection (OWASP LLM01) & Agent Hijacking with gVisor [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1311,8 +1383,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="W3Dp91U6RiI" data-video-url="https://www.youtube.com/embed/W3Dp91U6RiI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/W3Dp91U6RiI/hqdefault.jpg" alt="MCP (Model Context Protocol) in 60s: The USB-C Standard for AI Tools" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="W3Dp91U6RiI" data-video-url="https://www.youtube-nocookie.com/embed/W3Dp91U6RiI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/W3Dp91U6RiI/hqdefault.jpg" alt="MCP (Model Context Protocol) in 60s: The USB-C Standard for AI Tools" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1328,8 +1400,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="o48DreBhnsc" data-video-url="https://www.youtube.com/embed/o48DreBhnsc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/o48DreBhnsc/hqdefault.jpg" alt="Production AI: Serverless Containers (ACA, Cloud Run) vs Kubernetes [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="o48DreBhnsc" data-video-url="https://www.youtube-nocookie.com/embed/o48DreBhnsc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/o48DreBhnsc/hqdefault.jpg" alt="Production AI: Serverless Containers (ACA, Cloud Run) vs Kubernetes [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1343,7 +1415,16 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLaeTtfcGN1dw" title="Nubenetes The 48-Concept AI Atlas: AI-Agnostic & Cloud Native" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLaeTtfcGN1dw" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLaeTtfcGN1dw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes The 48-Concept AI Atlas: AI-Agnostic & Cloud Native</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -1353,7 +1434,16 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLb6TCKk2t0DE" title="Nubenetes 2026 AI Knowledge Stack: RAG, OKF, GraphRAG, CAG & Agent Memory" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLb6TCKk2t0DE" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLb6TCKk2t0DE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes 2026 AI Knowledge Stack: RAG, OKF, GraphRAG, CAG & Agent Memory</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -1365,8 +1455,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="BsJ73d8GXlc" data-video-url="https://www.youtube.com/embed/BsJ73d8GXlc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/BsJ73d8GXlc/hqdefault.jpg" alt="How MCP Connects AI to OpenShift [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="BsJ73d8GXlc" data-video-url="https://www.youtube-nocookie.com/embed/BsJ73d8GXlc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/BsJ73d8GXlc/hqdefault.jpg" alt="How MCP Connects AI to OpenShift [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1382,8 +1472,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="bLKDTC7jGZs" data-video-url="https://www.youtube.com/embed/bLKDTC7jGZs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/bLKDTC7jGZs/hqdefault.jpg" alt="How MCP Transports Connect AI to Infrastructure [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="bLKDTC7jGZs" data-video-url="https://www.youtube-nocookie.com/embed/bLKDTC7jGZs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/bLKDTC7jGZs/hqdefault.jpg" alt="How MCP Transports Connect AI to Infrastructure [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1399,8 +1489,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="i21cn3cukuI" data-video-url="https://www.youtube.com/embed/i21cn3cukuI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/i21cn3cukuI/hqdefault.jpg" alt="How AI Safely Troubleshoots Kubernetes Clusters" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="i21cn3cukuI" data-video-url="https://www.youtube-nocookie.com/embed/i21cn3cukuI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/i21cn3cukuI/hqdefault.jpg" alt="How AI Safely Troubleshoots Kubernetes Clusters" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1416,8 +1506,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="-1xhWXGE82w" data-video-url="https://www.youtube.com/embed/-1xhWXGE82w" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/-1xhWXGE82w/hqdefault.jpg" alt="How OpenShift 5 Secures AI Workloads: Model Context Protocol & Zero-Trust [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="-1xhWXGE82w" data-video-url="https://www.youtube-nocookie.com/embed/-1xhWXGE82w" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/-1xhWXGE82w/hqdefault.jpg" alt="How OpenShift 5 Secures AI Workloads: Model Context Protocol & Zero-Trust [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1433,8 +1523,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="1bs9TiAjWO8" data-video-url="https://www.youtube.com/embed/1bs9TiAjWO8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/1bs9TiAjWO8/hqdefault.jpg" alt="Red Hat OpenShift 5 Architecture Guide: Kubernetes 1.36, Agentic AI & Virtualization" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="1bs9TiAjWO8" data-video-url="https://www.youtube-nocookie.com/embed/1bs9TiAjWO8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/1bs9TiAjWO8/hqdefault.jpg" alt="Red Hat OpenShift 5 Architecture Guide: Kubernetes 1.36, Agentic AI & Virtualization" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1450,8 +1540,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="4-oLXvCaZiM" data-video-url="https://www.youtube.com/embed/4-oLXvCaZiM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/4-oLXvCaZiM/hqdefault.jpg" alt="Red Hat OpenShift 5 Technical Deep Dive: Enterprise AI, In-Place Upgrades & Virt 5" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="4-oLXvCaZiM" data-video-url="https://www.youtube-nocookie.com/embed/4-oLXvCaZiM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/4-oLXvCaZiM/hqdefault.jpg" alt="Red Hat OpenShift 5 Technical Deep Dive: Enterprise AI, In-Place Upgrades & Virt 5" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1467,8 +1557,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="Xk6zkGfV34s" data-video-url="https://www.youtube.com/embed/Xk6zkGfV34s" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/Xk6zkGfV34s/hqdefault.jpg" alt="How OpenShift Lightspeed Troubleshoots Clusters: Agentic AI & Remediation [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="Xk6zkGfV34s" data-video-url="https://www.youtube-nocookie.com/embed/Xk6zkGfV34s" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/Xk6zkGfV34s/hqdefault.jpg" alt="How OpenShift Lightspeed Troubleshoots Clusters: Agentic AI & Remediation [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1484,8 +1574,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="cn_lMyaAWk4" data-video-url="https://www.youtube.com/embed/cn_lMyaAWk4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/cn_lMyaAWk4/hqdefault.jpg" alt="The Biggest Updates in Red Hat OpenShift 5: Top Architectural Features" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="cn_lMyaAWk4" data-video-url="https://www.youtube-nocookie.com/embed/cn_lMyaAWk4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/cn_lMyaAWk4/hqdefault.jpg" alt="The Biggest Updates in Red Hat OpenShift 5: Top Architectural Features" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1501,8 +1591,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="sYAEKwUDqJY" data-video-url="https://www.youtube.com/embed/sYAEKwUDqJY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/sYAEKwUDqJY/hqdefault.jpg" alt="How OpenShift 5 Simplifies Cluster Upgrades: In-Place Update from 4.22 [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="sYAEKwUDqJY" data-video-url="https://www.youtube-nocookie.com/embed/sYAEKwUDqJY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/sYAEKwUDqJY/hqdefault.jpg" alt="How OpenShift 5 Simplifies Cluster Upgrades: In-Place Update from 4.22 [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1516,7 +1606,16 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLXDBfnEd7RX8" title="⭐ Nubenetes Red Hat OpenShift 5: Architecture, AI & Virtualization Guide" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLXDBfnEd7RX8" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLXDBfnEd7RX8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">⭐ Nubenetes Red Hat OpenShift 5: Architecture, AI & Virtualization Guide</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -1528,8 +1627,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="TFK1tQ0bWnE" data-video-url="https://www.youtube.com/embed/TFK1tQ0bWnE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/TFK1tQ0bWnE/hqdefault.jpg" alt="AI Control Planes vs Kubernetes: 2026 Hybrid Reference Architecture" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="TFK1tQ0bWnE" data-video-url="https://www.youtube-nocookie.com/embed/TFK1tQ0bWnE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/TFK1tQ0bWnE/hqdefault.jpg" alt="AI Control Planes vs Kubernetes: 2026 Hybrid Reference Architecture" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1545,8 +1644,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="elweRHyvWPc" data-video-url="https://www.youtube.com/embed/elweRHyvWPc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/elweRHyvWPc/hqdefault.jpg" alt="Why Managed AI Platforms Are Replacing Kubernetes | 2026 Enterprise Shift" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="elweRHyvWPc" data-video-url="https://www.youtube-nocookie.com/embed/elweRHyvWPc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/elweRHyvWPc/hqdefault.jpg" alt="Why Managed AI Platforms Are Replacing Kubernetes | 2026 Enterprise Shift" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1562,8 +1661,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="sfK3eKrKqOI" data-video-url="https://www.youtube.com/embed/sfK3eKrKqOI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/sfK3eKrKqOI/hqdefault.jpg" alt="2026 AI Architecture Shift: Zero-Trust Agent IAM & Enterprise Governance" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="sfK3eKrKqOI" data-video-url="https://www.youtube-nocookie.com/embed/sfK3eKrKqOI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/sfK3eKrKqOI/hqdefault.jpg" alt="2026 AI Architecture Shift: Zero-Trust Agent IAM & Enterprise Governance" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1579,8 +1678,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="9O1hM2fqfvI" data-video-url="https://www.youtube.com/embed/9O1hM2fqfvI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/9O1hM2fqfvI/hqdefault.jpg" alt="Hardening Enterprise AI Beyond the Demo: The 48-Concept AI Atlas" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="9O1hM2fqfvI" data-video-url="https://www.youtube-nocookie.com/embed/9O1hM2fqfvI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/9O1hM2fqfvI/hqdefault.jpg" alt="Hardening Enterprise AI Beyond the Demo: The 48-Concept AI Atlas" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1598,8 +1697,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="CcjFDvCdxfk" data-video-url="https://www.youtube.com/embed/CcjFDvCdxfk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/CcjFDvCdxfk/hqdefault.jpg" alt="Contextual Retrieval vs GraphRAG & OKF: Fix Broken RAG Chunks [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="CcjFDvCdxfk" data-video-url="https://www.youtube-nocookie.com/embed/CcjFDvCdxfk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/CcjFDvCdxfk/hqdefault.jpg" alt="Contextual Retrieval vs GraphRAG & OKF: Fix Broken RAG Chunks [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1617,8 +1716,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="HUvO6fx9_6s" data-video-url="https://www.youtube.com/embed/HUvO6fx9_6s" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/HUvO6fx9_6s/hqdefault.jpg" alt="Workflows vs Autonomous Agents: When Deterministic Graphs Win [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="HUvO6fx9_6s" data-video-url="https://www.youtube-nocookie.com/embed/HUvO6fx9_6s" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/HUvO6fx9_6s/hqdefault.jpg" alt="Workflows vs Autonomous Agents: When Deterministic Graphs Win [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1636,8 +1735,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="IUh4NZGtYWc" data-video-url="https://www.youtube.com/embed/IUh4NZGtYWc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/IUh4NZGtYWc/hqdefault.jpg" alt="Prompt Engineering vs Context Engineering: Why Prompts Alone Fail" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="IUh4NZGtYWc" data-video-url="https://www.youtube-nocookie.com/embed/IUh4NZGtYWc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/IUh4NZGtYWc/hqdefault.jpg" alt="Prompt Engineering vs Context Engineering: Why Prompts Alone Fail" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1653,8 +1752,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="S6B-JfKPzz8" data-video-url="https://www.youtube.com/embed/S6B-JfKPzz8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/S6B-JfKPzz8/hqdefault.jpg" alt="LangGraph vs Google ADK vs OpenAI Agents vs Claude Agent SDK" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="S6B-JfKPzz8" data-video-url="https://www.youtube-nocookie.com/embed/S6B-JfKPzz8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/S6B-JfKPzz8/hqdefault.jpg" alt="LangGraph vs Google ADK vs OpenAI Agents vs Claude Agent SDK" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1670,8 +1769,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="plkBmgerG54" data-video-url="https://www.youtube.com/embed/plkBmgerG54" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/plkBmgerG54/hqdefault.jpg" alt="Agent Memory: Short-Term Redis Checkpoints vs Episodic Memory" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="plkBmgerG54" data-video-url="https://www.youtube-nocookie.com/embed/plkBmgerG54" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/plkBmgerG54/hqdefault.jpg" alt="Agent Memory: Short-Term Redis Checkpoints vs Episodic Memory" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1687,8 +1786,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="wEe6DAyNGZ0" data-video-url="https://www.youtube.com/embed/wEe6DAyNGZ0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/wEe6DAyNGZ0/hqdefault.jpg" alt="The #orq Multi-Agent Token Trap: Why Multi-Agent Burns 4–15x Tokens" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="wEe6DAyNGZ0" data-video-url="https://www.youtube-nocookie.com/embed/wEe6DAyNGZ0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/wEe6DAyNGZ0/hqdefault.jpg" alt="The #orq Multi-Agent Token Trap: Why Multi-Agent Burns 4–15x Tokens" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1704,8 +1803,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="OrOifrNAO64" data-video-url="https://www.youtube.com/embed/OrOifrNAO64" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/OrOifrNAO64/hqdefault.jpg" alt="How AI Agents Remember Everything (Mem0, Graphiti & Letta)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="OrOifrNAO64" data-video-url="https://www.youtube-nocookie.com/embed/OrOifrNAO64" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/OrOifrNAO64/hqdefault.jpg" alt="How AI Agents Remember Everything (Mem0, Graphiti & Letta)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1721,8 +1820,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="ewVdiEMxP9U" data-video-url="https://www.youtube.com/embed/ewVdiEMxP9U" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/ewVdiEMxP9U/hqdefault.jpg" alt="Inside the 2026 AI Knowledge Architecture: 5 Layers Beyond Vector RAG [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="ewVdiEMxP9U" data-video-url="https://www.youtube-nocookie.com/embed/ewVdiEMxP9U" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/ewVdiEMxP9U/hqdefault.jpg" alt="Inside the 2026 AI Knowledge Architecture: 5 Layers Beyond Vector RAG [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1740,8 +1839,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="M3z_I2I8MJc" data-video-url="https://www.youtube.com/embed/M3z_I2I8MJc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/M3z_I2I8MJc/hqdefault.jpg" alt="Extended Thinking & Reasoning: Claude vs OpenAI o-Series vs Gemini [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="M3z_I2I8MJc" data-video-url="https://www.youtube-nocookie.com/embed/M3z_I2I8MJc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/M3z_I2I8MJc/hqdefault.jpg" alt="Extended Thinking & Reasoning: Claude vs OpenAI o-Series vs Gemini [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1759,8 +1858,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="PfHp3mmzEe4" data-video-url="https://www.youtube.com/embed/PfHp3mmzEe4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/PfHp3mmzEe4/hqdefault.jpg" alt="Why 2M-Token Context Windows Still Fail (Lost-in-the-Middle) [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="PfHp3mmzEe4" data-video-url="https://www.youtube-nocookie.com/embed/PfHp3mmzEe4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/PfHp3mmzEe4/hqdefault.jpg" alt="Why 2M-Token Context Windows Still Fail (Lost-in-the-Middle) [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1776,8 +1875,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="OktZuLOVJ0E" data-video-url="https://www.youtube.com/embed/OktZuLOVJ0E" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/OktZuLOVJ0E/hqdefault.jpg" alt="How LightRAG Cuts GraphRAG Compute Costs" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="OktZuLOVJ0E" data-video-url="https://www.youtube-nocookie.com/embed/OktZuLOVJ0E" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/OktZuLOVJ0E/hqdefault.jpg" alt="How LightRAG Cuts GraphRAG Compute Costs" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1795,8 +1894,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="SqL8d_pUIiM" data-video-url="https://www.youtube.com/embed/SqL8d_pUIiM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/SqL8d_pUIiM/hqdefault.jpg" alt="Why Vector Search Fails on Kubernetes Error Codes & SKUs (Hybrid BM25)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="SqL8d_pUIiM" data-video-url="https://www.youtube-nocookie.com/embed/SqL8d_pUIiM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/SqL8d_pUIiM/hqdefault.jpg" alt="Why Vector Search Fails on Kubernetes Error Codes & SKUs (Hybrid BM25)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1812,8 +1911,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="f1e3zbMt5ds" data-video-url="https://www.youtube.com/embed/f1e3zbMt5ds" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/f1e3zbMt5ds/hqdefault.jpg" alt="AI Engines & LLMs in Containers: Shared VMs vs Serverless GPU vs K8s MIG [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="f1e3zbMt5ds" data-video-url="https://www.youtube-nocookie.com/embed/f1e3zbMt5ds" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/f1e3zbMt5ds/hqdefault.jpg" alt="AI Engines & LLMs in Containers: Shared VMs vs Serverless GPU vs K8s MIG [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1829,8 +1928,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="ILivqueOrS4" data-video-url="https://www.youtube.com/embed/ILivqueOrS4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/ILivqueOrS4/hqdefault.jpg" alt="How Predictive Autoscaling Defeats Lag: Machine Learning & Time-Series Forecasting [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="ILivqueOrS4" data-video-url="https://www.youtube-nocookie.com/embed/ILivqueOrS4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/ILivqueOrS4/hqdefault.jpg" alt="How Predictive Autoscaling Defeats Lag: Machine Learning & Time-Series Forecasting [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1846,8 +1945,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="eyGnHQSPX4w" data-video-url="https://www.youtube.com/embed/eyGnHQSPX4w" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/eyGnHQSPX4w/hqdefault.jpg" alt="How Turnkey Platforms Tame Kubernetes AI | OpenShift AI & watsonx" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="eyGnHQSPX4w" data-video-url="https://www.youtube-nocookie.com/embed/eyGnHQSPX4w" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/eyGnHQSPX4w/hqdefault.jpg" alt="How Turnkey Platforms Tame Kubernetes AI | OpenShift AI & watsonx" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1863,8 +1962,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="uW_1qkhghgc" data-video-url="https://www.youtube.com/embed/uW_1qkhghgc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/uW_1qkhghgc/hqdefault.jpg" alt="Cloud Tethered vs Air Gapped Enterprise AI | Hybrid Control Planes" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="uW_1qkhghgc" data-video-url="https://www.youtube-nocookie.com/embed/uW_1qkhghgc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/uW_1qkhghgc/hqdefault.jpg" alt="Cloud Tethered vs Air Gapped Enterprise AI | Hybrid Control Planes" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1882,8 +1981,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="X6QFbm5Q3Ug" data-video-url="https://www.youtube.com/embed/X6QFbm5Q3Ug" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/X6QFbm5Q3Ug/hqdefault.jpg" alt="The #orq Golden Rule: Split Multi-Agents by Context, Not Task Type [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="X6QFbm5Q3Ug" data-video-url="https://www.youtube-nocookie.com/embed/X6QFbm5Q3Ug" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/X6QFbm5Q3Ug/hqdefault.jpg" alt="The #orq Golden Rule: Split Multi-Agents by Context, Not Task Type [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1899,7 +1998,16 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLTWdjaOFYLCg" title="⭐ Nubenetes Azure AI Gateway: Foundry, Federated MCP, FinOps & Security" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLTWdjaOFYLCg" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLTWdjaOFYLCg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">⭐ Nubenetes Azure AI Gateway: Foundry, Federated MCP, FinOps & Security</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -1911,7 +2019,16 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLU_tovQ-veEc" title="⭐ Nubenetes Azure Red Hat OpenShift (ARO) with Hosted Control Planes (HCP)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLU_tovQ-veEc" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLU_tovQ-veEc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">⭐ Nubenetes Azure Red Hat OpenShift (ARO) with Hosted Control Planes (HCP)</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -1925,8 +2042,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="3pwzlfejHNw" data-video-url="https://www.youtube.com/embed/3pwzlfejHNw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/3pwzlfejHNw/hqdefault.jpg" alt="How Browsers Run Local AI (Built-in AI & WebGPU) [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="3pwzlfejHNw" data-video-url="https://www.youtube-nocookie.com/embed/3pwzlfejHNw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/3pwzlfejHNw/hqdefault.jpg" alt="How Browsers Run Local AI (Built-in AI & WebGPU) [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1944,8 +2061,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="H2kXnDoDWCs" data-video-url="https://www.youtube.com/embed/H2kXnDoDWCs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/H2kXnDoDWCs/hqdefault.jpg" alt="How Modern Web Guidance Fixes AI Code [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="H2kXnDoDWCs" data-video-url="https://www.youtube-nocookie.com/embed/H2kXnDoDWCs" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/H2kXnDoDWCs/hqdefault.jpg" alt="How Modern Web Guidance Fixes AI Code [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1963,8 +2080,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="5uwev9LOrLg" data-video-url="https://www.youtube.com/embed/5uwev9LOrLg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/5uwev9LOrLg/hqdefault.jpg" alt="How Zero-Trust Architecture Secures AI Agents [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="5uwev9LOrLg" data-video-url="https://www.youtube-nocookie.com/embed/5uwev9LOrLg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/5uwev9LOrLg/hqdefault.jpg" alt="How Zero-Trust Architecture Secures AI Agents [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1980,8 +2097,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="JQhHBY2uglw" data-video-url="https://www.youtube.com/embed/JQhHBY2uglw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/JQhHBY2uglw/hqdefault.jpg" alt="How AI SRE Agents Learn From Outages [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="JQhHBY2uglw" data-video-url="https://www.youtube-nocookie.com/embed/JQhHBY2uglw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/JQhHBY2uglw/hqdefault.jpg" alt="How AI SRE Agents Learn From Outages [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -1997,8 +2114,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="JTfFp2lSX18" data-video-url="https://www.youtube.com/embed/JTfFp2lSX18" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/JTfFp2lSX18/hqdefault.jpg" alt="How Ghostjacking Hijacks AI Agents [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="JTfFp2lSX18" data-video-url="https://www.youtube-nocookie.com/embed/JTfFp2lSX18" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/JTfFp2lSX18/hqdefault.jpg" alt="How Ghostjacking Hijacks AI Agents [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2014,8 +2131,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="TdarSrQwDmE" data-video-url="https://www.youtube.com/embed/TdarSrQwDmE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/TdarSrQwDmE/hqdefault.jpg" alt="How Agentic AI Self-Heals Cloud Pipelines [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="TdarSrQwDmE" data-video-url="https://www.youtube-nocookie.com/embed/TdarSrQwDmE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/TdarSrQwDmE/hqdefault.jpg" alt="How Agentic AI Self-Heals Cloud Pipelines [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2031,8 +2148,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="kCNIkzkU7o8" data-video-url="https://www.youtube.com/embed/kCNIkzkU7o8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/kCNIkzkU7o8/hqdefault.jpg" alt="How Poisoned Logs Hijack AI SRE Agents [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="kCNIkzkU7o8" data-video-url="https://www.youtube-nocookie.com/embed/kCNIkzkU7o8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/kCNIkzkU7o8/hqdefault.jpg" alt="How Poisoned Logs Hijack AI SRE Agents [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2048,8 +2165,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="vnkpRyowc5o" data-video-url="https://www.youtube.com/embed/vnkpRyowc5o" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/vnkpRyowc5o/hqdefault.jpg" alt="Why AI Agents Fail at Cloud Operations" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="vnkpRyowc5o" data-video-url="https://www.youtube-nocookie.com/embed/vnkpRyowc5o" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/vnkpRyowc5o/hqdefault.jpg" alt="Why AI Agents Fail at Cloud Operations" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2063,7 +2180,16 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLLasX02E8BPBCP7KdYsjKKFFQUmNEUmE9" title="The Shift Podcast by Microsoft Azure—Agentic Edition" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLLasX02E8BPBCP7KdYsjKKFFQUmNEUmE9" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLLasX02E8BPBCP7KdYsjKKFFQUmNEUmE9" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">The Shift Podcast by Microsoft Azure—Agentic Edition</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -2077,8 +2203,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="j5AsTMy5e3w" data-video-url="https://www.youtube.com/embed/j5AsTMy5e3w" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/j5AsTMy5e3w/hqdefault.jpg" alt="How NVKR Builds NVIDIA Infrastructure (NVKE & AICR) [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="j5AsTMy5e3w" data-video-url="https://www.youtube-nocookie.com/embed/j5AsTMy5e3w" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/j5AsTMy5e3w/hqdefault.jpg" alt="How NVKR Builds NVIDIA Infrastructure (NVKE & AICR) [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2094,8 +2220,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="YbQP5WRSn_o" data-video-url="https://www.youtube.com/embed/YbQP5WRSn_o" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/YbQP5WRSn_o/hqdefault.jpg" alt="Enterprise AI Platforms: Resilient Distributed Training & GPU Orchestration" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="YbQP5WRSn_o" data-video-url="https://www.youtube-nocookie.com/embed/YbQP5WRSn_o" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/YbQP5WRSn_o/hqdefault.jpg" alt="Enterprise AI Platforms: Resilient Distributed Training & GPU Orchestration" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2111,7 +2237,16 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLa99gsQrC--U" title="Nubenetes MCP SRE Agents & Security: Kubernetes, Ghostjacking & Defense in Depth" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLa99gsQrC--U" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLa99gsQrC--U" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes MCP SRE Agents & Security: Kubernetes, Ghostjacking & Defense in Depth</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -2123,7 +2258,16 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLckcDbnSNdbE" title="Nubenetes AI SRE & Agentic Operations: Trust Ladder, Magentic Pattern & Self-Healing" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLckcDbnSNdbE" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLckcDbnSNdbE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes AI SRE & Agentic Operations: Trust Ladder, Magentic Pattern & Self-Healing</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -2137,8 +2281,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="UsaRlPU_Hg8" data-video-url="https://www.youtube.com/embed/UsaRlPU_Hg8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/UsaRlPU_Hg8/hqdefault.jpg" alt="Kafka Schema Registries: Wire Format, Compatibility & CDC Data Contracts" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="UsaRlPU_Hg8" data-video-url="https://www.youtube-nocookie.com/embed/UsaRlPU_Hg8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/UsaRlPU_Hg8/hqdefault.jpg" alt="Kafka Schema Registries: Wire Format, Compatibility & CDC Data Contracts" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2156,8 +2300,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="wJeUCakwZO0" data-video-url="https://www.youtube.com/embed/wJeUCakwZO0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/wJeUCakwZO0/hqdefault.jpg" alt="Surviving AWS Emulator: Terraform, CI/CD, Fidelity Gaps & Trade-Offs" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="wJeUCakwZO0" data-video-url="https://www.youtube-nocookie.com/embed/wJeUCakwZO0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/wJeUCakwZO0/hqdefault.jpg" alt="Surviving AWS Emulator: Terraform, CI/CD, Fidelity Gaps & Trade-Offs" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2175,8 +2319,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="5C7q6zeMq1w" data-video-url="https://www.youtube.com/embed/5C7q6zeMq1w" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/5C7q6zeMq1w/hqdefault.jpg" alt="2026 Medical AI Correction: Clinical Imaging Market & Strategy Deep Dive" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="5C7q6zeMq1w" data-video-url="https://www.youtube-nocookie.com/embed/5C7q6zeMq1w" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/5C7q6zeMq1w/hqdefault.jpg" alt="2026 Medical AI Correction: Clinical Imaging Market & Strategy Deep Dive" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2194,8 +2338,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="6QFZI9L1nUw" data-video-url="https://www.youtube.com/embed/6QFZI9L1nUw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/6QFZI9L1nUw/hqdefault.jpg" alt="How AI Extracts Quantitative Imaging Biomarkers (Quibim)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="6QFZI9L1nUw" data-video-url="https://www.youtube-nocookie.com/embed/6QFZI9L1nUw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/6QFZI9L1nUw/hqdefault.jpg" alt="How AI Extracts Quantitative Imaging Biomarkers (Quibim)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2211,8 +2355,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="AOkBV18m_NQ" data-video-url="https://www.youtube.com/embed/AOkBV18m_NQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/AOkBV18m_NQ/hqdefault.jpg" alt="How Methinks AI Spots Strokes Without Contrast Dye [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="AOkBV18m_NQ" data-video-url="https://www.youtube-nocookie.com/embed/AOkBV18m_NQ" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/AOkBV18m_NQ/hqdefault.jpg" alt="How Methinks AI Spots Strokes Without Contrast Dye [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2228,8 +2372,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="Tvz-CxJr9nM" data-video-url="https://www.youtube.com/embed/Tvz-CxJr9nM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/Tvz-CxJr9nM/hqdefault.jpg" alt="Evolución de la IA Médica en España: Análisis Estratégico del Ecosistema" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="Tvz-CxJr9nM" data-video-url="https://www.youtube-nocookie.com/embed/Tvz-CxJr9nM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/Tvz-CxJr9nM/hqdefault.jpg" alt="Evolución de la IA Médica en España: Análisis Estratégico del Ecosistema" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2245,8 +2389,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="ykrlQKFAhgI" data-video-url="https://www.youtube.com/embed/ykrlQKFAhgI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/ykrlQKFAhgI/hqdefault.jpg" alt="La Corrección Clínica en IA Médica: Estrategia e Imagen en España" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="ykrlQKFAhgI" data-video-url="https://www.youtube-nocookie.com/embed/ykrlQKFAhgI" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/ykrlQKFAhgI/hqdefault.jpg" alt="La Corrección Clínica en IA Médica: Estrategia e Imagen en España" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2264,8 +2408,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="dM2eBP3tSnw" data-video-url="https://www.youtube.com/embed/dM2eBP3tSnw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/dM2eBP3tSnw/hqdefault.jpg" alt="How Incepto Gateway Unifies Medical Imaging AI in Hospitals [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="dM2eBP3tSnw" data-video-url="https://www.youtube-nocookie.com/embed/dM2eBP3tSnw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/dM2eBP3tSnw/hqdefault.jpg" alt="How Incepto Gateway Unifies Medical Imaging AI in Hospitals [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2283,8 +2427,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="eZaHPMBREWg" data-video-url="https://www.youtube.com/embed/eZaHPMBREWg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/eZaHPMBREWg/hqdefault.jpg" alt="Strategic Analysis AI 2026: European Medical Imaging Ecosystem & Platforms" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="eZaHPMBREWg" data-video-url="https://www.youtube-nocookie.com/embed/eZaHPMBREWg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/eZaHPMBREWg/hqdefault.jpg" alt="Strategic Analysis AI 2026: European Medical Imaging Ecosystem & Platforms" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2300,7 +2444,16 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLGtiisOtFk3s" title="Nubenetes NVIDIA SkillEvaluator: AI Agent Skills Evaluation & Security Guide" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLGtiisOtFk3s" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLGtiisOtFk3s" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes NVIDIA SkillEvaluator: AI Agent Skills Evaluation & Security Guide</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -2312,7 +2465,16 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLPshE-mkC590" title="Nubenetes IA en Imagen Médica: Ecosistema Clínico y Estrategia (Español)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLPshE-mkC590" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLPshE-mkC590" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes IA en Imagen Médica: Ecosistema Clínico y Estrategia (Español)</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -2322,7 +2484,16 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLEy77ddIvsH4" title="Nubenetes Medical Imaging AI: Clinical Ecosystem & Strategy (2026)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLEy77ddIvsH4" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLEy77ddIvsH4" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes Medical Imaging AI: Clinical Ecosystem & Strategy (2026)</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -2336,8 +2507,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="BHxPC2TanRk" data-video-url="https://www.youtube.com/embed/BHxPC2TanRk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/BHxPC2TanRk/hqdefault.jpg" alt="How AI Evolved From Prompts to Swarms: The 5-Layer Graph Architecture" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="BHxPC2TanRk" data-video-url="https://www.youtube-nocookie.com/embed/BHxPC2TanRk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/BHxPC2TanRk/hqdefault.jpg" alt="How AI Evolved From Prompts to Swarms: The 5-Layer Graph Architecture" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2355,8 +2526,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="JOX1-fBvoJ0" data-video-url="https://www.youtube.com/embed/JOX1-fBvoJ0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/JOX1-fBvoJ0/hqdefault.jpg" alt="How GraphRAG Fixes Vector RAG Blind Spots: Multi-Hop Reasoning & Accuracy [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="JOX1-fBvoJ0" data-video-url="https://www.youtube-nocookie.com/embed/JOX1-fBvoJ0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/JOX1-fBvoJ0/hqdefault.jpg" alt="How GraphRAG Fixes Vector RAG Blind Spots: Multi-Hop Reasoning & Accuracy [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2374,8 +2545,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="ksF7JeaUqrM" data-video-url="https://www.youtube.com/embed/ksF7JeaUqrM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/ksF7JeaUqrM/hqdefault.jpg" alt="Why GraphRAG Will Not Replace Standard RAG: The 5x Compute Reality Check [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="ksF7JeaUqrM" data-video-url="https://www.youtube-nocookie.com/embed/ksF7JeaUqrM" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/ksF7JeaUqrM/hqdefault.jpg" alt="Why GraphRAG Will Not Replace Standard RAG: The 5x Compute Reality Check [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2391,8 +2562,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="qW-sUej_8gA" data-video-url="https://www.youtube.com/embed/qW-sUej_8gA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/qW-sUej_8gA/hqdefault.jpg" alt="The Great Microsoft Foundry Shift: Phased Enterprise AI Playbook" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="qW-sUej_8gA" data-video-url="https://www.youtube-nocookie.com/embed/qW-sUej_8gA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/qW-sUej_8gA/hqdefault.jpg" alt="The Great Microsoft Foundry Shift: Phased Enterprise AI Playbook" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2408,8 +2579,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="EjkL9runM-o" data-video-url="https://www.youtube.com/embed/EjkL9runM-o" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/EjkL9runM-o/hqdefault.jpg" alt="How llm d Splits AI Compute | Disaggregated Inference on Kubernetes" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="EjkL9runM-o" data-video-url="https://www.youtube-nocookie.com/embed/EjkL9runM-o" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/EjkL9runM-o/hqdefault.jpg" alt="How llm d Splits AI Compute | Disaggregated Inference on Kubernetes" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2425,8 +2596,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="RHHQJUp21Xk" data-video-url="https://www.youtube.com/embed/RHHQJUp21Xk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/RHHQJUp21Xk/hqdefault.jpg" alt="How Kueue Schedules Kubernetes AI Workloads | Fair-Share GPU Queuing" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="RHHQJUp21Xk" data-video-url="https://www.youtube-nocookie.com/embed/RHHQJUp21Xk" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/RHHQJUp21Xk/hqdefault.jpg" alt="How Kueue Schedules Kubernetes AI Workloads | Fair-Share GPU Queuing" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2442,8 +2613,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="TUyX5PzEPGA" data-video-url="https://www.youtube.com/embed/TUyX5PzEPGA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/TUyX5PzEPGA/hqdefault.jpg" alt="The 2026 Infrastructure Fork: Managed Cloud AI vs Disaggregated K8s Serving" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="TUyX5PzEPGA" data-video-url="https://www.youtube-nocookie.com/embed/TUyX5PzEPGA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/TUyX5PzEPGA/hqdefault.jpg" alt="The 2026 Infrastructure Fork: Managed Cloud AI vs Disaggregated K8s Serving" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2461,8 +2632,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="W-tQ_AWBfo0" data-video-url="https://www.youtube.com/embed/W-tQ_AWBfo0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/W-tQ_AWBfo0/hqdefault.jpg" alt="How OpenShift Lightspeed Correlates Observability: Conversational Perses Dashboards [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="W-tQ_AWBfo0" data-video-url="https://www.youtube-nocookie.com/embed/W-tQ_AWBfo0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/W-tQ_AWBfo0/hqdefault.jpg" alt="How OpenShift Lightspeed Correlates Observability: Conversational Perses Dashboards [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2480,8 +2651,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="CkFIcxzEnVw" data-video-url="https://www.youtube.com/embed/CkFIcxzEnVw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/CkFIcxzEnVw/hqdefault.jpg" alt="The Great Foundry Shift: Enterprise AI Operating Model & FinOps Governance" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="CkFIcxzEnVw" data-video-url="https://www.youtube-nocookie.com/embed/CkFIcxzEnVw" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/CkFIcxzEnVw/hqdefault.jpg" alt="The Great Foundry Shift: Enterprise AI Operating Model & FinOps Governance" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2499,8 +2670,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="JDlkNqJIy9Q" data-video-url="https://www.youtube.com/embed/JDlkNqJIy9Q" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/JDlkNqJIy9Q/hqdefault.jpg" alt="Microsoft Foundry Production Readiness: Evaluations, SLAs & Safety [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="JDlkNqJIy9Q" data-video-url="https://www.youtube-nocookie.com/embed/JDlkNqJIy9Q" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/JDlkNqJIy9Q/hqdefault.jpg" alt="Microsoft Foundry Production Readiness: Evaluations, SLAs & Safety [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2514,7 +2685,16 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLCvH88mzNLo8" title="Nubenetes Microsoft Foundry: Arquitectura y Migración Empresarial de IA" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLCvH88mzNLo8" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLCvH88mzNLo8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes Microsoft Foundry: Arquitectura y Migración Empresarial de IA</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -2528,8 +2708,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="STC4L1w2cPg" data-video-url="https://www.youtube.com/embed/STC4L1w2cPg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/STC4L1w2cPg/hqdefault.jpg" alt="Microsoft Foundry Deep Dive: Agent Service, Responses API & Observability" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="STC4L1w2cPg" data-video-url="https://www.youtube-nocookie.com/embed/STC4L1w2cPg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/STC4L1w2cPg/hqdefault.jpg" alt="Microsoft Foundry Deep Dive: Agent Service, Responses API & Observability" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2547,8 +2727,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="t_rzLVBe8CU" data-video-url="https://www.youtube.com/embed/t_rzLVBe8CU" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/t_rzLVBe8CU/hqdefault.jpg" alt="Navigating the Microsoft Foundry Upgrade | SDK & Project Migration" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="t_rzLVBe8CU" data-video-url="https://www.youtube-nocookie.com/embed/t_rzLVBe8CU" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/t_rzLVBe8CU/hqdefault.jpg" alt="Navigating the Microsoft Foundry Upgrade | SDK & Project Migration" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2566,8 +2746,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="PPpSLpXL1HA" data-video-url="https://www.youtube.com/embed/PPpSLpXL1HA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/PPpSLpXL1HA/hqdefault.jpg" alt="How AI Agents Use Company Tools | Model Context Protocol (MCP) Gateways" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="PPpSLpXL1HA" data-video-url="https://www.youtube-nocookie.com/embed/PPpSLpXL1HA" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/PPpSLpXL1HA/hqdefault.jpg" alt="How AI Agents Use Company Tools | Model Context Protocol (MCP) Gateways" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2583,8 +2763,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="nY1J9Wc6V7o" data-video-url="https://www.youtube.com/embed/nY1J9Wc6V7o" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/nY1J9Wc6V7o/hqdefault.jpg" alt="How the Open Knowledge Format (OKF) Works for AI Agents [Short]" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="nY1J9Wc6V7o" data-video-url="https://www.youtube-nocookie.com/embed/nY1J9Wc6V7o" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/nY1J9Wc6V7o/hqdefault.jpg" alt="How the Open Knowledge Format (OKF) Works for AI Agents [Short]" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2602,8 +2782,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="mnkSjYsyfrg" data-video-url="https://www.youtube.com/embed/mnkSjYsyfrg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/mnkSjYsyfrg/hqdefault.jpg" alt="How the Enterprise AI Decision Matrix Works | Cloud AI vs Kubernetes" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="mnkSjYsyfrg" data-video-url="https://www.youtube-nocookie.com/embed/mnkSjYsyfrg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/mnkSjYsyfrg/hqdefault.jpg" alt="How the Enterprise AI Decision Matrix Works | Cloud AI vs Kubernetes" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2619,7 +2799,16 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLH1sVn4CEfPY" title="Nubenetes Awesome Kubernetes and Cloud Native Guide (Playlist)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLH1sVn4CEfPY" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLH1sVn4CEfPY" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes Awesome Kubernetes and Cloud Native Guide (Playlist)</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -2633,8 +2822,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="6eBSHbLKuN0" data-video-url="https://www.youtube.com/embed/6eBSHbLKuN0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/6eBSHbLKuN0/hqdefault.jpg" alt="Mastering Claude Code in 30 minutes" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="6eBSHbLKuN0" data-video-url="https://www.youtube-nocookie.com/embed/6eBSHbLKuN0" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/6eBSHbLKuN0/hqdefault.jpg" alt="Mastering Claude Code in 30 minutes" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2650,8 +2839,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="TUKYbUIXLOE" data-video-url="https://www.youtube.com/embed/TUKYbUIXLOE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/TUKYbUIXLOE/hqdefault.jpg" alt="The 6 Levels of Claude Code Explained" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="TUKYbUIXLOE" data-video-url="https://www.youtube-nocookie.com/embed/TUKYbUIXLOE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/TUKYbUIXLOE/hqdefault.jpg" alt="The 6 Levels of Claude Code Explained" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2669,8 +2858,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="MRIv2IwFTPg" data-video-url="https://www.youtube.com/embed/MRIv2IwFTPg?si=F07g869i6yIfqRdg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/MRIv2IwFTPg/hqdefault.jpg" alt="¿Qué es una Red Neuronal? Parte 1 : La Neurona | DotCSV" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="MRIv2IwFTPg" data-video-url="https://www.youtube-nocookie.com/embed/MRIv2IwFTPg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/MRIv2IwFTPg/hqdefault.jpg" alt="¿Qué es una Red Neuronal? Parte 1 : La Neurona | DotCSV" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2688,8 +2877,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="9vM4p9NN0Ts" data-video-url="https://www.youtube.com/embed/9vM4p9NN0Ts" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/9vM4p9NN0Ts/hqdefault.jpg" alt="Stanford CS229: Building Large Language Models (LLMs)" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="9vM4p9NN0Ts" data-video-url="https://www.youtube-nocookie.com/embed/9vM4p9NN0Ts" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/9vM4p9NN0Ts/hqdefault.jpg" alt="Stanford CS229: Building Large Language Models (LLMs)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2709,8 +2898,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="hWe-j78vNpc" data-video-url="https://www.youtube.com/embed/hWe-j78vNpc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/hWe-j78vNpc/hqdefault.jpg" alt="The Home Repo: The effortless multi-repo agent setup" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="hWe-j78vNpc" data-video-url="https://www.youtube-nocookie.com/embed/hWe-j78vNpc" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/hWe-j78vNpc/hqdefault.jpg" alt="The Home Repo: The effortless multi-repo agent setup" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2728,8 +2917,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="yFXzKT0t5bg" data-video-url="https://www.youtube.com/embed/yFXzKT0t5bg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/yFXzKT0t5bg/hqdefault.jpg" alt="IaC Governance con OGH y Code as Docs: Integrating Azure, Jira, Confluence, and AI Agents" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="yFXzKT0t5bg" data-video-url="https://www.youtube-nocookie.com/embed/yFXzKT0t5bg" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/yFXzKT0t5bg/hqdefault.jpg" alt="IaC Governance con OGH y Code as Docs: Integrating Azure, Jira, Confluence, and AI Agents" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2745,7 +2934,16 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLmsFUfdnGr3w9BdWjQGAwV7UPW0kspwOp" title="Agentic DevOps Live" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLmsFUfdnGr3w9BdWjQGAwV7UPW0kspwOp" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLmsFUfdnGr3w9BdWjQGAwV7UPW0kspwOp" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Agentic DevOps Live</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -2759,8 +2957,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="MFai008Ze84" data-video-url="https://www.youtube.com/embed/MFai008Ze84" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/MFai008Ze84/hqdefault.jpg" alt="AI Observability Deep Dive Demo | Grafana Cloud" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="MFai008Ze84" data-video-url="https://www.youtube-nocookie.com/embed/MFai008Ze84" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/MFai008Ze84/hqdefault.jpg" alt="AI Observability Deep Dive Demo | Grafana Cloud" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2776,7 +2974,16 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/sig3n7XyaaA?list=PLOU2XLYxmsIKL_eEgkKJWDRhYUEvS9eYz" title="What's new in Android" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLOU2XLYxmsIKL_eEgkKJWDRhYUEvS9eYz" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLOU2XLYxmsIKL_eEgkKJWDRhYUEvS9eYz" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">What's new in Android</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -2788,7 +2995,16 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/aqmpZocmR8o?list=PLOU2XLYxmsIKL_eEgkKJWDRhYUEvS9eYz" title="Developer Keynote (Google I/O '24)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLOU2XLYxmsIKL_eEgkKJWDRhYUEvS9eYz" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLOU2XLYxmsIKL_eEgkKJWDRhYUEvS9eYz" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Developer Keynote (Google I/O '24)</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -2802,8 +3018,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="DjBBV7oZxm8" data-video-url="https://www.youtube.com/embed/DjBBV7oZxm8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/DjBBV7oZxm8/hqdefault.jpg" alt="A Hacker's Guide to Language Models" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="DjBBV7oZxm8" data-video-url="https://www.youtube-nocookie.com/embed/DjBBV7oZxm8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/DjBBV7oZxm8/hqdefault.jpg" alt="A Hacker's Guide to Language Models" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2821,8 +3037,8 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <div class="video-lazy-container" data-video-id="BtgZLw8hYiU" data-video-url="https://www.youtube.com/embed/BtgZLw8hYiU" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/BtgZLw8hYiU/hqdefault.jpg" alt="Your AI Agent Has No Identity, Here's Why That's Dangerous" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="BtgZLw8hYiU" data-video-url="https://www.youtube-nocookie.com/embed/BtgZLw8hYiU" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/BtgZLw8hYiU/hqdefault.jpg" alt="Your AI Agent Has No Identity, Here's Why That's Dangerous" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
         <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
       </div>
@@ -2838,7 +3054,16 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/videoseries?list=PLOU2XLYxmsIJuxYe1znksQlhLJ4w8GKCu" title="Dialogues at Google I/O 2026" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLOU2XLYxmsIJuxYe1znksQlhLJ4w8GKCu" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLOU2XLYxmsIJuxYe1znksQlhLJ4w8GKCu" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Dialogues at Google I/O 2026</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>
 
@@ -2850,6 +3075,15 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <center markdown="1">
 
-    <iframe width="720" height="405" src="https://www.youtube.com/embed/iyc69njNYOw?list=PLOU2XLYxmsIKL_eEgkKJWDRhYUEvS9eYz" title="What's new in Android development tools" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px;"></iframe>
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLOU2XLYxmsIKL_eEgkKJWDRhYUEvS9eYz" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLOU2XLYxmsIKL_eEgkKJWDRhYUEvS9eYz" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">What's new in Android development tools</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
 
     </center>

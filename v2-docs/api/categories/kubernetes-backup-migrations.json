@@ -1,0 +1,572 @@
+{
+  "okf_version": "0.3",
+  "slug": "kubernetes-backup-migrations",
+  "title": "Kubernetes Backup & Migrations",
+  "dimension": "The Container Stack",
+  "url": "https://nubenetes.com/kubernetes-backup-migrations/",
+  "resource_count": 41,
+  "fresh_2025_2026_count": 14,
+  "top_tags": [
+    "[ENTERPRISE-STABLE]",
+    "[COMMUNITY-TOOL]",
+    "[EMERGING]",
+    "[DRP-RESILIENCE]",
+    "[DE FACTO STANDARD]",
+    "[LEGACY]",
+    "[GUIDE]",
+    "[HYPERVISOR]"
+  ],
+  "resources": [
+    {
+      "title": "Kasten",
+      "url": "https://www.veeam.com/products/cloud/kubernetes-data-protection.html",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "Kasten K10 by Veeam is the preeminent data protection and disaster recovery platform built natively for Kubernetes. Simplifies metadata protection, block-level persistent backup, and migration via direct cloud storage drivers."
+    },
+    {
+      "title": "github.com/vmware-tanzu/velero",
+      "url": "https://github.com/velero-io/velero",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 10366,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "sandbox",
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[DRP-RESILIENCE]",
+        "[EMERGING]"
+      ],
+      "summary": "Velero is the standard open-source utility for safely backing up and restoring entire Kubernetes cluster structures and persistent volumes. Deeply integrates with both raw cloud APIs and file-level utilities like Kopia and Restic."
+    },
+    {
+      "title": "kubernetes.io: Kubernetes 1.20: Kubernetes Volume Snapshot Moves to GA",
+      "url": "https://kubernetes.io/blog/2020/12/10/kubernetes-1.20-volume-snapshot-moves-to-ga",
+      "year": "2020",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Official release notes from the Kubernetes maintainers marking the promotion of CSI Volume Snapshots to General Availability in v1.20. Standardized the storage-provider APIs across the entire ecosystem."
+    },
+    {
+      "title": "longhorn issue: Move replica to a different server",
+      "url": "https://github.com/longhorn/longhorn/issues/292",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": 8050,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A critical technical discussion dealing with manual scheduling, evacuation, and relocation patterns for Longhorn storage replicas. Serves as an operational guide for maintaining state synchronization across multi-node topologies."
+    },
+    {
+      "title": "Bacula Enterprise for OpenShift and Kubernetes 🌟",
+      "url": "https://www.baculasystems.com",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Bacula Enterprise provides high-volume, multi-tenant physical and cloud-native backup architectures for OpenShift and Kubernetes. Implements specialized volume snapshotting modules with security-hardened air-gapped target integrations."
+    },
+    {
+      "title": "github.com/konveyor 🌟",
+      "url": "https://github.com/konveyor",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An open-source modernization and migration suite designed to analyze, refactor, and migrate complex application workloads to Kubernetes across multiple physical and cloud ecosystems."
+    },
+    {
+      "title": "k8up.io",
+      "url": "https://k8up.io",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "K8up uses standard CRD objects to configure high-frequency Restic backups on selected persistent volumes. Offers integrated S3 exports, backup target management, and pruning policies."
+    },
+    {
+      "title": "PX-Backup: docs",
+      "url": "https://docs.portworx.com/portworx-backup-on-prem",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Official operational documentation for Portworx Backup (PX-Backup). Walks through multi-tenant metadata backups, scheduling pipelines, and application-consistent target snapshots."
+    },
+    {
+      "title": "Trillio",
+      "url": "https://trilio.io",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Trilio offers a Kubernetes-native data protection software suite. Facilitates high-speed, programmatic volume and metadata replication, multi-cloud migration, and ransomware mitigation across large clusters."
+    },
+    {
+      "title": "TrillioVault for Kubernetes",
+      "url": "https://www.trilio.io/triliovault-for-kubernetes",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "TrilioVault for Kubernetes is a policy-driven backup manager designed for GitOps and multi-cloud container setups. Captures complete application layouts, secret configurations, and dynamic CSI volumes."
+    },
+    {
+      "title": "dev.to: Kubernetes Backup & Restore made easy! 🌟",
+      "url": "https://dev.to/techworld_with_nana/kubernetes-backup-restore-made-easy-2nlg",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DRP-RESILIENCE]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A conceptual guide simplifying disaster recovery strategies for new administrators. Compares raw etcdctl database snapshots against enterprise, metadata-aware operator workflows like Velero."
+    },
+    {
+      "title": "infracloud.io: Protecting Kubernetes applications data using Kanister",
+      "url": "https://www.infracloud.io/blogs/protecting-kubernetes-applications-with-kanister",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Provides a comprehensive architectural analysis of utilizing Kanister blueprints to protect critical application data. Kanister maps complex application hooks directly to standard custom resource APIs, safeguarding operational states during live runs."
+    },
+    {
+      "title": "kubebyexample.com: Migrating to Kubernetes with Open Source Tools (Konveyor, Tackle, KubeVirt, Forklift) 🌟",
+      "url": "https://kubebyexample.com/community/blog/migrating-to-kubernetes-with-open-source-tools",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[HYPERVISOR]",
+        "[LEGACY]"
+      ],
+      "summary": "A detailed community report detailing the deployment profiles of Konveyor, Tackle, KubeVirt, and Forklift. Walks through translating legacy application profiles into clean Kubernetes blueprints."
+    },
+    {
+      "title": "akomljen.com: Kubernetes Backup and Restore with Velero 🌟",
+      "url": "https://akomljen.com/kubernetes-backup-and-restore-with-velero",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DRP-RESILIENCE]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A comprehensive configuration guide explaining how to deploy Velero, provision target S3 object storage adapters, and set up recurring scheduled backups for highly dynamic microservices."
+    },
+    {
+      "title": "cloud.google.com: Announcing Backup for GKE: the easiest way to protect GKE workloads",
+      "url": "https://cloud.google.com/blog/products/storage-data-transfer/google-cloud-launches-backups-for-gke",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An announcement introducing Backup for GKE, a fully-managed Google Cloud service for GKE environments. Operates via the GCP API control plane to restore configurations and storage elements natively."
+    },
+    {
+      "title": "cloud.redhat.com: Velero Backup and Restore of an Application Using gp2 StorageClass on ROSA",
+      "url": "https://www.redhat.com/en/blog/velero-backup-and-restore-of-an-application-using-gp2-storageclass-on-rosa",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DRP-RESILIENCE]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A detailed technical walkthrough describing how to deploy Velero to safeguard stateful applications running on Red Hat OpenShift Service on AWS (ROSA) using AWS gp2 and gp3 storage architectures."
+    },
+    {
+      "title": "containerjournal.com: Red Hat, IBM Launch Konveyor to Aggregate Kubernetes Tools",
+      "url": "https://cloudnativenow.com/features/red-hat-ibm-launch-konveyor-to-aggregate-kubernetes-tools",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Announces the launch of the Konveyor community workspace, bringing together migration tools under a single framework backed by Red Hat and IBM to facilitate migration paths into Kubernetes."
+    },
+    {
+      "title": "percona.com: Using Volume Snapshot/Clone in Kubernetes (GKE & Percona Kubernetes Operator for XtraDB Cluster)",
+      "url": "https://www.percona.com/blog/using-volume-snapshot-clone-in-kubernetes",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A technical case study using GKE CSI Volume Snapshots alongside the Percona Operator for MySQL XtraDB. Outlines mechanisms for zero-downtime database point-in-time synchronization and replication strategies."
+    },
+    {
+      "title": "thenewstack.io: Kasten K10 V4.5: Grafana Observability, More Edge Support",
+      "url": "https://thenewstack.io/kasten-k10-v4-5-grafana-observability-more-edge-support",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Explores the Kasten K10 v4.5 software release, introducing native Prometheus-driven Grafana monitoring profiles and enhanced protection rules for decentralized Edge compute clusters."
+    },
+    {
+      "title": "thenewstack.io: Red Hat Brings Backup, Snapshots to OpenShift Container Storage",
+      "url": "https://thenewstack.io/red-hat-brings-backup-snapshots-to-openshift-container-storage",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Examines the native storage snapshot and restoration interfaces added to Red Hat OpenShift Container Storage (now ODF). Demonstrates policy-driven volume protection and native multi-cloud replication architectures."
+    },
+    {
+      "title": "Stash",
+      "url": "https://github.com/stashed/stash",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": 1424,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An advanced Kubernetes-native operator utilizing Restic underneath to back up stateful persistent volumes. Stash implements native CSI VolumeSnapshot integrations to handle application-consistent recovery processes with automated deduplication."
+    },
+    {
+      "title": "github.com/gardener/etcd-backup-restore",
+      "url": "https://github.com/gardener/etcd-backup-restore",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": 336,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Developed under the Gardener project, this agent automates snapshot generation, compression, and synchronization of multi-node ETCD clusters. Continuously writes transactional delta logs to private S3 endpoints."
+    },
+    {
+      "title": "github.com/konveyor/crane: Crane 2.0 🌟",
+      "url": "https://github.com/migtools/crane",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": 58,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Crane 2.0 provides continuous state synchronization, target resource modifications, and mock-run configurations to assist operators with real-time Kubernetes cluster replatforming campaigns."
+    },
+    {
+      "title": "Automate SQL Server Backups with PowerShell",
+      "url": "https://datacrazyworld.com/index.php/2025/03/16/automatiza-backups-de-sql-server-con-powershell",
+      "year": "2025",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[EMERGING]"
+      ],
+      "summary": "Demonstrates native PowerShell script templates to automate Microsoft SQL Server backups. Offers a valuable guide for planning traditional database state transitions into hybrid Kubernetes clusters."
+    },
+    {
+      "title": "rancher.com: The No. 1 Rule of Disaster Recovery",
+      "url": "https://www.suse.com/c/rancher_blog/the-no-1-rule-of-disaster-recovery",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Establishes structural tenets of safe state replication within highly volatile container topologies. Emphasizes separating control-plane (ETCD) states from operational volume backups to enforce predictable restore behaviors."
+    },
+    {
+      "title": "slideshare.net: Migrating Java JBoss EAP Applications to Kubernetes With' S2I",
+      "url": "https://www.slideshare.net/KonveyorIO/migrating-java-jboss-eap-applications-to-kubernetes-with-s2i",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "Presentation outlining migration strategies for porting legacy Java JBoss EAP applications into Red Hat OpenShift/Kubernetes using Source-to-Image (S2I). While S2I remains an enterprise staple in traditional OpenShift pipelines, the industry in 2026 has increasingly shifted toward Cloud Native Buildpacks."
+    },
+    {
+      "title": "thenewstack.io: K8s Backup and Disaster Recovery Is More Important Than Ever",
+      "url": "https://thenewstack.io/k8s-backup-and-disaster-recovery-is-more-important-than-ever",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Explores the growing ransomware threat vectors targeting cloud-native topologies. Explains how mutable container environments require highly distributed, immutable storage targets and separate configuration backups."
+    },
+    {
+      "title": "youtube: Kubernetes.. ETCD Backup and Restore... Very Easy Steps... CKA Exam Tips..",
+      "url": "https://www.youtube.com/watch?app=desktop&v=mODkt1OJDew&ab_channel=AlokKumar",
+      "year": "2022",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Provides step-by-step practical walk-throughs targeting control plane security and ETCD maintenance. Focuses on snapshot generation, certificates handling, and standard cluster restoration patterns."
+    },
+    {
+      "title": "blocksandfiles.com: Red Hat OpenShift now does container storage backup 🌟",
+      "url": "https://www.blocksandfiles.com/container-storage/2021/01/27/red-hat-openshift-now-does-container-storage-backup/1611166",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An industry report outlining Red Hat OpenShift's container storage data protection upgrades. Evaluates backup orchestration solutions addressing scale constraints in multi-tenant enterprise data pools."
+    },
+    {
+      "title": "blog.palark.com: Kubernetes snapshots: What are they and how to use them? 🌟",
+      "url": "https://palark.com/blog/kubernetes-snaphots-usage",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A complete layout detailing how to schedule and declare VolumeSnapshots under modern storage drivers. Details physical storage driver dependencies and resource allocation guidelines."
+    },
+    {
+      "title": "thenewstack.io: Cloud Native Backups, Disaster Recovery and Migrations on Kubernetes",
+      "url": "https://thenewstack.io/cloud-native-backups-disaster-recovery-and-migrations-on-kubernetes",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Examines structural paradigm shifts from VM-level backups to container-native, application-aware snapshots inside Kubernetes. Outlines how to decouple configuration matrices from underlying persistent storage objects for scalable restoration."
+    },
+    {
+      "title": "thenewstack.io: DevSecOps Teams Need Application-Consistent Backups for Kubernetes Workloads",
+      "url": "https://thenewstack.io/devsecops-teams-need-application-consistent-backups-for-kubernetes-workloads",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Advocates for implementing database-consistent backup workflows within DevSecOps delivery pipelines. Details the structural flaws of restoring crash-consistent volumes, pushing for runtime isolation during live backup sessions."
+    },
+    {
+      "title": "youtube: Crane 2 Preview: Introduction and Demo",
+      "url": "https://www.youtube.com/watch?v=esIZS7PVrvs&ab_channel=Konveyor",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A practical walk-through demonstrating Crane's core architecture. Highlights dynamic resource mapping, metadata updates, and persistent volume sync during migration windows."
+    },
+    {
+      "title": "aithority.com: Bacula Systems Announces World’s First Enterprise-Class Backup and Recovery Solution for Red Hat OpenShift",
+      "url": "https://aithority.com/it-and-devops/cloud/bacula-systems-announces-worlds-first-enterprise-class-backup-and-recovery-solution-for-red-hat-openshift",
+      "year": "2020",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Highlights the integration of Bacula's backup engines within Red Hat OpenShift clusters. Offers direct bare-metal and hybrid-cloud state serialization and disaster recovery procedures compatible with traditional SANs."
+    },
+    {
+      "title": "kube-backup: Kubernetes resource state sync to git",
+      "url": "https://github.com/pieterlange/kube-backup",
+      "year": "2023",
+      "stars": 3,
+      "gh_stars": 493,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Automates Kubernetes resource state replication directly to target Git repositories. This pattern acts as an early architectural precursor to fully fledged declarative GitOps platforms, maintaining a point-in-time configuration ledger."
+    },
+    {
+      "title": "k8s-snapshots: Automatic Volume Snapshots on Kubernetes",
+      "url": "https://github.com/miracle2k/k8s-snapshots",
+      "year": "2020",
+      "stars": 2,
+      "gh_stars": 349,
+      "gh_license": "BSD-2-Clause",
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "An early volume snapshotting manager targeting GCE Persistent Disks and AWS EBS volumes inside Kubernetes. It is largely considered legacy, superseded by standardised CSI volume driver capabilities."
+    },
+    {
+      "title": "blog.devgenius.io: Backup, Restore and Migrate Kubernetes Cluster resources using Velero",
+      "url": "https://blog.devgenius.io/backup-restore-and-migrate-kubernetes-cluster-resources-using-velero-a9b6997e4b54?gi=9264b52f5513",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "Technical documentation and implementation reference for blog.devgenius.io: Backup, Restore and Migrate Kubernetes Cluster resources using Velero covering Backup with Velero in Kubernetes Backup Migrations (blog.devgenius.io)."
+    },
+    {
+      "title": "faun.pub: Kasten K10 on KubeSphere to Ensure Kubernetes Backup and Restore",
+      "url": "https://faun.pub/kasten-k10-on-kubesphere-to-ensure-kubernetes-backup-and-restore-1bc59a0b91aa?gi=42a89428618b",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for faun.pub: Kasten K10 on KubeSphere to Ensure Kubernetes Backup and Restore covering Backup with Kasten K10 in Kubernetes Backup Migrations (faun.pub)."
+    },
+    {
+      "title": "RKE2 Standalone Disaster Recovery Guide",
+      "url": "https://support.tools/post/rke2-standalone-disaster-recovery",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Critical disaster recovery operational manual targeting RKE2 standalone clusters. Focuses on backup restoration, etcd snapshot recovery, and certificate rotation when cluster management planes fail."
+    },
+    {
+      "title": "martinheinz.dev: Backup-and-Restore of Containers with Kubernetes Checkpointing API",
+      "url": "https://martinheinz.dev/blog/85",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DRP-RESILIENCE]",
+        "[EMERGING]"
+      ],
+      "summary": "The Kubernetes Checkpointing API introduces the revolutionary ability to freeze and snapshot a running container's state to disk for backup or migration purposes. This technical analysis demonstrates how to leverage this API to capture memory-level states, enabling ultra-fast recovery and deep forensics of active workloads. However, as of 2026, this feature remains highly experimental and runtime-dependent."
+    },
+    {
+      "title": "thenewstack.io: 5 Best Practices to Back up Kubernetes",
+      "url": "https://thenewstack.io/5-best-practices-to-back-up-kubernetes",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Ensuring disaster recovery capability in Kubernetes requires robust backup strategies for both cluster state (etcd) and persistent volume data. This reference highlights best practices including scheduling automated snapshot intervals, isolating backup storage, and regularly testing recovery procedures. Adhering to these patterns safeguards enterprise workloads against data corruption and ransomware."
+    }
+  ]
+}

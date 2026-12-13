@@ -1,0 +1,736 @@
+{
+  "okf_version": "0.3",
+  "slug": "ai",
+  "title": "AI",
+  "dimension": "AI",
+  "url": "https://nubenetes.com/ai/",
+  "resource_count": 125,
+  "fresh_2025_2026_count": 83,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[EMERGING]",
+    "[LLM]",
+    "[CLOUD-AI]",
+    "[DE FACTO STANDARD]",
+    "[GPU]",
+    "[GUIDE]",
+    "[ENTERPRISE-STABLE]"
+  ],
+  "resources": [
+    {
+      "title": "Skills for Real Engineers",
+      "url": "https://github.com/mattpocock/skills",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 314857,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An exceptionally popular repository detailing the foundational principles, design philosophies, and architectural protocols required for master-level software delivery. While the curator focuses on career advancement, live engineering practice indicates that mastering these fundamentals is vital to surviving rapid AI development shifts. It represents an elite reference for engineering standardizations."
+    },
+    {
+      "title": "LLMs-from-scratch",
+      "url": "https://github.com/rasbt/LLMs-from-scratch",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 107277,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LLM]"
+      ],
+      "summary": "Curator Insight highlights this acclaimed resource for building a fully functional PyTorch Transformer from scratch. Live Grounding verifies it is an indispensable textbook for AI engineers, laying bare tokenization, self-attention calculations, optimization loops, and model loading mechanics without library abstractions."
+    },
+    {
+      "title": "Awesome MCP Servers",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 96865,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]",
+        "[MCP]"
+      ],
+      "summary": "Curator Insight: A community-curated collection of servers implementing the Model Context Protocol. Live Grounding: Aggregates verified integrations linking AI models to tools like relational databases, enterprise APIs, version control providers, and local execution runtimes."
+    },
+    {
+      "title": "github.com/microsoft/ML-For-Beginners: Machine Learning for Beginners' - A Curriculum",
+      "url": "https://github.com/microsoft/ML-For-Beginners",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 92020,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "Microsoft's 12-week, 26-lesson classical machine learning curriculum focused heavily on hands-on project-based execution using Scikit-learn. It purposely isolates foundational ML patterns—such as regression, clustering, and basic NLP—from deep learning complexities. It is a premier learning journey for developers seeking to deploy robust predictive systems."
+    },
+    {
+      "title": "github.com/mlabonne/llm-course",
+      "url": "https://github.com/mlabonne/llm-course",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 80120,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LLM]",
+        "[RAG]"
+      ],
+      "summary": "Maxime Labonne's stellar curriculum for mastering Large Language Model engineering. Curator Insight and Live Grounding confirm its value, providing code-driven notebooks covering quantization (bitsandbytes, AWQ, GGUF), LoRA fine-tuning, direct preference optimization (DPO), and advanced retrieval-augmented generation (RAG) paradigms."
+    },
+    {
+      "title": "github.com/openai/openai-cookbook: OpenAI Cookbook",
+      "url": "https://github.com/openai/openai-cookbook",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 74150,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The official, highly detailed cookbook of integration patterns and code recipes from OpenAI. Live Grounding and Curator Insight rate this as the definitive reference for engineering structured JSON model outputs, semantic embedding databases, low-latency streaming endpoints, and high-throughput bulk operations."
+    },
+    {
+      "title": "Claude Code Best Practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 68250,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
+      ],
+      "summary": "Curator Insight: Curated collection of best practices, system prompts, and architecture layouts for Claude Code. Live Grounding: Explores advanced CLI-driven agent workflows, highlighting configuration optimizations, shell integration strategies, and secure execution configurations in local and remote environments."
+    },
+    {
+      "title": "Claude Code Templates",
+      "url": "https://github.com/davila7/claude-code-templates",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 33028,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Claude Code Templates is an extensive community library containing structured system designs, context guidelines, and prompt schemas optimized for Anthropic's Claude Code and CLI. It helps teams configure context-aware coding agents that integrate smoothly into microservice development cycles."
+    },
+    {
+      "title": "AI for All: From Basics to GenAI Practice (NVIDIA Academy)",
+      "url": "https://www.nvidia.com/en-us/training/academy/course-detail/?id=course:15139849",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GPU]",
+        "[GUIDE]",
+        "[LLM]"
+      ],
+      "summary": "Free ($0 / €0.00), 3h 19m active NVIDIA Academy course with completion certificate covering AI fundamentals, neural networks, GenAI/LLMs, Agentic AI, Physical AI, and AI factory stacks."
+    },
+    {
+      "title": "Claude Academy (Anthropic)",
+      "url": "https://academy.claude.com",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]",
+        "[MCP]"
+      ],
+      "summary": "Free ($0 / €0.00) with free Skilljar certificates. Official Anthropic developer education portal hosting tracks on Claude Code, Model Context Protocol (MCP), and agentic tool use."
+    },
+    {
+      "title": "Hugging Face LLM Course",
+      "url": "https://huggingface.co/learn/llm-course/chapter1/1",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]",
+        "[LLM]"
+      ],
+      "summary": "Free ($0 / €0.00). Comprehensive open-source LLM engineering course covering Hugging Face Transformers, tokenizers, datasets, PEFT/LoRA fine-tuning, and Hub evaluation."
+    },
+    {
+      "title": "CAST AI",
+      "url": "https://cast.ai",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Introduces CAST AI, an automated cost-reduction system for EKS, AKS, and GKE. Highlights how its real-time algorithms adjust cluster sizing, configure spot instances, and scale down resources without manual developer effort."
+    },
+    {
+      "title": "cursor.com: Cursor AI Code Editor",
+      "url": "https://cursor.com",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The premier AI-first code editor, built as a fork of VS Code, offering features like Cursor Tab (smart autocomplete), Cmd+K (inline edits), Composer (multi-file agentic code generation), and deep codebase indexing."
+    },
+    {
+      "title": "github.com/XingangPan/DragGAN",
+      "url": "https://github.com/XingangPan/DragGAN",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 35825,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An interactive GAN-based image manipulation system. Users drag specific control points of an image to dynamically alter object dimensions, poses, and facial structures."
+    },
+    {
+      "title": "github.com/jupyterlab/jupyter-ai",
+      "url": "https://github.com/jupyterlab/jupyter-ai",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 4434,
+      "gh_license": "BSD-3-Clause",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An official JupyterLab extension that brings generative AI capabilities to interactive notebooks. It supports inline code synthesis, explanation, and error correction across multiple model APIs."
+    },
+    {
+      "title": "NVDLI: Fundamentals of Deep Learning (Open-Source)",
+      "url": "https://github.com/NVDLI/fundamentals-of-deep-learning",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 289,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GPU]",
+        "[GUIDE]"
+      ],
+      "summary": "Free ($0 / €0.00), Apache-2.0 / CC BY 4.0 open-source NVIDIA DLI Jupyter lab repository with NVIDIA Brev launchables covering CNNs, data augmentation, transfer learning, and Transformers."
+    },
+    {
+      "title": "github.com/SkalskiP/top-cvpr-2023-papers",
+      "url": "https://github.com/SkalskiP/top-cvpr-2023-papers",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 647,
+      "gh_license": "CC0-1.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A curated reference hub detailing top-performing papers and breakthroughs from CVPR 2023. Synthesizes vital engineering advancements across object detection, visual language models, zero-shot segmentation libraries, and advanced neural representations."
+    },
+    {
+      "title": "Google Agents CLI",
+      "url": "https://github.com/google/agents-cli",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": 6272,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[LLM]",
+        "[MCP]"
+      ],
+      "summary": "An official command-line tool from Google built to design, test, and deploy agentic AI workflows. Leveraging the Model Context Protocol (MCP) and Google LLM APIs, it facilitates automated task orchestration across local filesystems and remote cloud APIs."
+    },
+    {
+      "title": "github.com/NielsRogge/Transformers-Tutorials",
+      "url": "https://github.com/NielsRogge/Transformers-Tutorials",
+      "year": "2023",
+      "stars": 4,
+      "gh_stars": 11638,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A robust repository of detailed Jupyter notebooks demonstrating how to fine-tune, optimize, and deploy Hugging Face Transformers. Spanning multiple sensory modalities, it includes code for computer vision, natural language processing, and multimodal tasks. It serves as a go-to code library for enterprise machine learning engineers."
+    },
+    {
+      "title": "Awesome NotebookLM Slide Prompts",
+      "url": "https://github.com/serenakeyitan/awesome-notebookLM-prompts",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": 4764,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A master curation of system-level prompt templates specifically optimized for Google NotebookLM. It accelerates complex source material ingestions, contextual extractions, and structured summarizing processes for technical architects. (Live Grounding: Highlights the 2026 intersection of AI workflow orchestration and engineering documentation maintenance)."
+    },
+    {
+      "title": "Agentic AI Explained (NVIDIA DLI S-FX-39)",
+      "url": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-39+V1",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[GUIDE]"
+      ],
+      "summary": "Free ($0 / €0.00), 1h self-paced NVIDIA DLI conceptual successor to the retired Generative AI Explained module, covering autonomous perception, reasoning, planning, and action loops."
+    },
+    {
+      "title": "Introducing Amazon ECS Gateway: A fully-managed ingress solution for ECS services",
+      "url": "https://aws.amazon.com/blogs/aws/introducing-amazon-ecs-gateway-a-fully-managed-ingress-solution-for-ecs-services",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CONTAINERS]",
+        "[ECS]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[INGRESS]",
+        "[NETWORKING]"
+      ],
+      "summary": "Curator Insight: Simplifying ingress routing for containerized workloads drastically reduces architectural complexity and operational overhead. Live Grounding: Amazon ECS Gateway introduces a fully-managed, native ingress solution specifically tailored for ECS services, deprecating the need to manually provision and configure Application Load Balancers (ALBs) or complex API Gateways for simple container traffic routing. This represents a major leap in ECS developer experience and network automation."
+    },
+    {
+      "title": "Single-Tenant Titus: VM-Level Isolation on a Multi-Tenant Container Platform",
+      "url": "https://netflixtechblog.com/single-tenant-titus-vm-level-isolation-on-a-multi-tenant-container-platform-6d8b1909d163?source=rss----2615bd06b42e---4",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AWS-EC2]",
+        "[CONTAINERS]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[ISOLATION]"
+      ],
+      "summary": "To guarantee predictable performance for critical streaming workloads, Netflix introduced single-tenant VM-level isolation on its multi-tenant Titus container platform. Moving past the limitations of shared-kernel isolation, this implementation utilizes dedicated EC2 instances per task to ensure absolute boundary separation. The architecture successfully balances the resource efficiency of multi-tenant systems with the strict security and performance guarantees of single-tenant environments."
+    },
+    {
+      "title": "The Art of Compressing LLMs: Pruning, Distillation, and Quantization Demystified (DLI S-FX-24)",
+      "url": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-24+V1",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[GUIDE]",
+        "[LLM]"
+      ],
+      "summary": "$90 (~€82.80), 8h deep technical lab on structured pruning, knowledge distillation, quantization, and accuracy-latency benchmarking to cut GPU inference footprint and TCO."
+    },
+    {
+      "title": "Learn to Manage Investments and Cost Efficiency of Azure and AI Workloads",
+      "url": "https://techcommunity.microsoft.com/blog/finopsblog/learn-to-manage-investments-and-cost-efficiency-of-azure-and-ai-workloads/4396862",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[LLM]"
+      ],
+      "summary": "Addresses cost-optimization techniques for AI and large language model (LLM) workloads running on Azure. Discusses GPU node autoprovisioning, vector database optimization, and Azure OpenAI API consumption pricing models."
+    },
+    {
+      "title": "aws.amazon.com/blogs/industries: BMW Group Develops a GenAI Assistant to Accelerate Infrastructure Optimization on AWS",
+      "url": "https://aws.amazon.com/blogs/industries/bmw-group-develops-a-genai-assistant-to-accelerate-infrastructure-optimization-on-aws",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CASE STUDY]",
+        "[ENTERPRISE-STABLE]",
+        "[LLM]"
+      ],
+      "summary": "This case study highlights BMW Group's deployment of a generative AI assistant on AWS designed to automate and optimize cloud infrastructure operations. By synthesizing telemetry data and AWS resource metrics, the assistant accelerates infrastructure diagnostics, reduces operational overhead, and drives cost-efficient resource provisioning. It demonstrates how LLMs can be integrated into enterprise cloud operations (AIOps) to simplify complex architectural decision-making."
+    },
+    {
+      "title": "Programming with GitHub Copilot Agent Mode",
+      "url": "https://techcommunity.microsoft.com/blog/azuredevcommunityblog/programming-with-github-copilot-agent-mode/4400630",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A deep dive into the engineering capabilities of GitHub Copilot's 'Agent Mode.' It details how the agent acts autonomously to analyze workspace dependencies, generate multi-file modifications, run localized compilations, and iterate on test suites based on natural language prompts."
+    },
+    {
+      "title": "OpenOps: No-Code FinOps Automation Platform with AI",
+      "url": "https://github.com/openops-cloud/openops",
+      "year": "2024",
+      "stars": 4,
+      "gh_stars": 1035,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An open-source, no-code platform utilizing AI to identify and automate cloud cost optimizations. Connects directly with Kubernetes metrics to suggest sizing adjustments and automatically remove unused resources."
+    },
+    {
+      "title": "NVDLI: Building LLM Applications With Prompt Engineering (Open-Source)",
+      "url": "https://github.com/NVDLI/llm-applications-with-prompt-engineering",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 1,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[GUIDE]",
+        "[LLM]"
+      ],
+      "summary": "Free ($0 / €0.00) open-source NVIDIA DLI workshop teaching LangChain structured-output pipelines, custom tool calling, agent scaffolding, and OpenAI-compatible NVIDIA API workflows."
+    },
+    {
+      "title": "github.com/tensorchord/Awesome-LLMOps: Awesome LLMOps",
+      "url": "https://github.com/tensorchord/Awesome-LLMOps",
+      "year": "2023",
+      "stars": 3,
+      "gh_stars": 5967,
+      "gh_license": "CC0-1.0",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[LLM]"
+      ],
+      "summary": "An expansive, curated catalog of leading open-source LLMOps tooling, libraries, and frameworks. Curator Insight and Live Grounding validate this repository as a comprehensive roadmap for configuring production vector databases, distributed training trackers, model testing beds, and low-latency inference gateways."
+    },
+    {
+      "title": "AI Courses, NVIDIA DLI/Academy and Alternatives Hub",
+      "url": "https://nubenetes.com/elearning/#ai-courses",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Full verified 2026 course matrix with EUR/USD pricing, retired course warnings, and comparisons against Hugging Face, Anthropic Academy, Microsoft, Google, and DeepLearning.AI."
+    },
+    {
+      "title": "AI Engineering: 2026 Skill Stack, Market Analysis and Career Roadmap",
+      "url": "https://nubenetes.com/ai-engineering",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[LLM]"
+      ],
+      "summary": "2026 job-posting skill benchmarks (Python 68.4%, LLMs 52.8%, RAG 34.7%), 4-pillar technical stack, role comparisons (AI Engineer vs ML Engineer vs Platform Engineer), 7-step production learning roadmap, and industry market data."
+    },
+    {
+      "title": "Amazon Bedrock AgentCore harness adds Strands harness defaults, built-in tools, and lifecycle hooks",
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-bedrock-agentcore-harness-adds-strands-harness-defaults-built-in-tools-and-lifecycle-hooks",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CLOUD-AI]",
+        "[EMERGING]"
+      ],
+      "summary": "Architectural upgrade integrating the open-source Strands harness into Amazon Bedrock AgentCore's managed microVM runtime with built-in subagent tools, prompt caching, and deterministic lifecycle hooks."
+    },
+    {
+      "title": "Amazon SageMaker AI now detects latency drift, idle GPUs, and missed optimizations on your inference endpoints",
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-detects-latency-drift-idle-gpus-and-missed-optimizations-on-your-inference-endpoints",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CLOUD-AI]",
+        "[EMERGING]",
+        "[GPU]",
+        "[LLM]"
+      ],
+      "summary": "Technical overview of default-on continuous inference monitoring in Amazon SageMaker AI that surfaces latency drift, underutilized GPUs, and vLLM optimization gaps via AWS Health."
+    },
+    {
+      "title": "Amazon SageMaker Inference: 2026 launches in review, part 2",
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-inference-2026-launches-in-review-part-2",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CLOUD-AI]",
+        "[DRP-RESILIENCE]",
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Architectural retrospective of 14 Amazon SageMaker AI and HyperPod Inference capabilities shipped in H2 2026 covering GPU partitioning, disaggregated serving, and multi-Region routing."
+    },
+    {
+      "title": "Announcing Amazon Textract Insights: Verifiable generative AI for documents",
+      "url": "https://aws.amazon.com/blogs/machine-learning/announcing-amazon-textract-insights-verifiable-generative-ai-for-documents",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Extract, split, classify, and ground structured data from up to 3,000-page mixed document packets using Amazon Textract Insights' zero-shot generative AI blueprints."
+    },
+    {
+      "title": "AWS builds for more ambitious agents",
+      "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "re:Invent 2026 platform announcement introducing Amazon Ergo open-weight model, AWS Greenlight deterministic agent policy enforcement, Bedrock Gateway, Agent IAM, and Graviton5/Trainium3SR agent infrastructure."
+    },
+    {
+      "title": "AWS incorpora controles de gasto y enrutamiento inteligente en Bedrock para abaratar la inferencia",
+      "url": "https://www.datacentermarket.es/inteligencia-artificial/aws-incorpora-controles-de-gasto-y-enrutamiento-inteligente-en-bedrock-para-abaratar-la-inferencia",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CLOUD-AI]",
+        "[DRP-RESILIENCE]",
+        "[EMERGING]"
+      ],
+      "summary": "Lanzamiento de Amazon Bedrock Gateway y Smart Routing (en gated preview) para gobernar el consumo impredecible de agentes de IA mediante presupuestos estrictos previos a la inferencia por usuario o rol (Okta, Entra ID, IAM) y enrutamiento dinámico por complejidad que reduce el coste de inferencia entre un 40% y un 50%."
+    },
+    {
+      "title": "AWS lleva los modelos de Anthropic y OpenAI a los centros de datos de sus clientes con AI Factories",
+      "url": "https://www.datacentermarket.es/datacenter-infrastructure/aws-lleva-los-modelos-de-anthropic-y-openai-a-los-centros-de-datos-de-sus-clientes-con-ai-factories",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CLOUD-AI]",
+        "[EMERGING]"
+      ],
+      "summary": "Cobertura de los anuncios de AWS re:Invent 2026 que amplían las alianzas con Anthropic y OpenAI para desplegar modelos avanzados y capacidades agénticas directamente en los centros de datos de los clientes mediante AWS AI Factories y las APIs de Amazon Bedrock, con aislamiento Nitro."
+    },
+    {
+      "title": "Build trusted autonomous agents for your team with Microsoft Foundry",
+      "url": "https://devblogs.microsoft.com/foundry/build-trusted-autonomous-agents-for-your-team-with-microsoft-foundry",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CLOUD-AI]",
+        "[EMERGING]"
+      ],
+      "summary": "Architecture for deploying autonomous enterprise agents in Microsoft Foundry with native Microsoft 365 identities, Entra/Purview/Defender governance, and Agent 365 fleet controls."
+    },
+    {
+      "title": "ChatGPT Enterprise now available in AWS Marketplace",
+      "url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "OpenAI launches ChatGPT Enterprise (including Chat, ChatGPT Work, Codex, Dots, and Healthcare/Financial Services SKUs) on AWS Marketplace for unified cloud procurement and EDP commitment drawdown."
+    },
+    {
+      "title": "CIOQuest LLM Cost Calculator",
+      "url": "https://cioquest.com/llm-cost-calculator",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[LLM]"
+      ],
+      "summary": "CIOQuest LLM Cost Calculator: Curated technical resource in Ai."
+    },
+    {
+      "title": "Content Understanding adds GPT-6.1, 6, and 5.6: Choose the right model for your workload",
+      "url": "https://devblogs.microsoft.com/foundry/content-understanding-adds-gpt-5-6-gpt-6-and-gpt-6-1-choose-the-right-model-for-your-workload",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Benchmark-backed model selection guide for Azure Content Understanding across GPT-5.6, GPT-6 (Astra, Sol, Luna), and GPT-6.1 Sol for document, speech, and video extraction."
+    },
+    {
+      "title": "Continuous improvement comes to Microsoft Foundry",
+      "url": "https://azure.microsoft.com/en-us/blog/continuous-improvement-comes-to-microsoft-foundry",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CLOUD-AI]",
+        "[EMERGING]"
+      ],
+      "summary": "Introduces closed-loop agent evaluation, production trace clustering, versioned skill optimization, cost optimization, and intelligent model routing in Microsoft Foundry."
+    },
+    {
+      "title": "Exoscale impulsa su nube soberana en España con IA bajo demanda y soporte para Cloudera",
+      "url": "https://www.datacentermarket.es/datacenter-infrastructure/exoscale-impulsa-su-nube-soberana-en-espana-con-ia-bajo-demanda-y-soporte-para-cloudera",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[RAG]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Lanzamiento de la nueva región cloud soberana de Exoscale (ES-MAD-1) en Madrid junto a Adam Data Center, ofreciendo latencia inferior a 1 ms, Kubernetes gestionado (SKS), PostgreSQL con pgvector, inferencia de IA bajo demanda en Concrete AI y soporte para Cloudera for Digital Sovereignty."
+    },
+    {
+      "title": "External agents in Microsoft Foundry are now generally available",
+      "url": "https://techcommunity.microsoft.com/blog/-/external-agents-in-microsoft-foundry-are-now-generally-available/4572630",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CLOUD-AI]",
+        "[EMERGING]"
+      ],
+      "summary": "GA announcement for registering third-party or self-hosted AI agents in Microsoft Foundry via OpenTelemetry GenAI traces exported to Application Insights."
+    },
+    {
+      "title": "FinOps in Microsoft Foundry: see your token spend, hit your quality bar for less, and set limits",
+      "url": "https://techcommunity.microsoft.com/blog/-/finops-in-microsoft-foundry-see-your-token-spend-hit-your/4570010",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CLOUD-AI]",
+        "[EMERGING]"
+      ],
+      "summary": "End-to-end FinOps walkthrough for Microsoft Foundry covering AI agent cost forecasting, token spend attribution, model optimization, and automated budget guardrails."
+    },
+    {
+      "title": "Google Cloud Gemini for Healthcare Agentic Platform",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Enterprise AI orchestration layer on Gemini Enterprise unifying clinical EHRs, claims, and OMOP data via RBAC-preserving connectors."
+    },
+    {
+      "title": "Gulf Air's Continuous Improvement Journey with Microsoft Foundry",
+      "url": "https://techcommunity.microsoft.com/blog/-/gulf-air-s-continuous-improvement-journey-with-microsoft-foundry/4574913",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CLOUD-AI]",
+        "[EBPF]",
+        "[EMERGING]"
+      ],
+      "summary": "Enterprise case study detailing how Gulf Air scaled voice and chat AI agents for its Falcon Eye application using ~10,000 evaluation scenarios in Microsoft Foundry."
+    },
+    {
+      "title": "Hosted agents in Foundry Agent Service at Ignite 2026: from pilot to production inside your enterprise boundaries",
+      "url": "https://devblogs.microsoft.com/foundry/hosted-agents-foundry-agent-service-ignite-2026",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Production-grade runtime enhancements for Foundry Hosted Agents including shared subnet IPs, egress controls, private CA trust, BYO-AKS deployment, resilient execution, and memory snapshots."
+    }
+  ]
+}

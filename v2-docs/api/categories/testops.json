@@ -1,0 +1,304 @@
+{
+  "okf_version": "0.3",
+  "slug": "testops",
+  "title": "TestOps",
+  "dimension": "Platform & Site Reliability",
+  "url": "https://nubenetes.com/testops/",
+  "resource_count": 22,
+  "fresh_2025_2026_count": 2,
+  "top_tags": [
+    "[ENTERPRISE-STABLE]",
+    "[COMMUNITY-TOOL]",
+    "[DE FACTO STANDARD]",
+    "[DRP-RESILIENCE]"
+  ],
+  "resources": [
+    {
+      "title": "Smocker (server mock) is a simple and efficient HTTP mock server",
+      "url": "https://github.com/smocker-dev/smocker",
+      "year": "2020",
+      "stars": 5,
+      "gh_stars": 1288,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Smocker is an execution-efficient, REST API-driven HTTP mocking utility designed for microservice local integration testing. It allows defining dynamic request matches and custom mocking scenarios via direct YAML configurations."
+    },
+    {
+      "title": "Diffblue",
+      "url": "https://www.diffblue.com",
+      "year": "2022",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Looks at Diffblue's AI-driven approach to automated test generation. Utilizes automated analysis algorithms to maintain Java unit test blocks and reduce manual developer test-writing burdens."
+    },
+    {
+      "title": "Cicada: A tool for testing microservices",
+      "url": "https://cicadatesting.github.io/cicada-2",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Introduces Cicada, a continuous test suite optimized for microservice applications. Streamlines complex assertions across concurrent API and event stream networks in Kubernetes-native topologies."
+    },
+    {
+      "title": "opcito.com: TestOps: How to automate your software pipeline at the speed' of DevOps",
+      "url": "https://www.opcito.com/blogs/testops-how-to-automate-your-software-pipeline-at-the-speed-of-devops",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DRP-RESILIENCE]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Focuses on incorporating high-frequency test automation steps into standard continuous delivery environments. Details patterns for dynamic mock environments and rollback automation based on test feedback loops."
+    },
+    {
+      "title": "xeridia.co.uk: Benefits of Test-Driven Development in DevOps Environments",
+      "url": "https://www.xeridia.co.uk/blog/benefits-test-driven-development-devops-environments",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Highlights the compatibility of Test-Driven Development (TDD) with rapid iteration cycles. Details how creating early test layouts facilitates modular software designs and cuts post-deployment regressions."
+    },
+    {
+      "title": "xeridia.co.uk: The Importance of Testing in DevOps",
+      "url": "https://www.xeridia.co.uk/blog/importance-testing-devops",
+      "year": "2021",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An exploration of testing methods within continuous pipelines. Outlines ways to automate execution steps for integration and compliance scans to ensure consistency across active clusters."
+    },
+    {
+      "title": "developers.redhat.com: Static analysis with KubeAudit for Red Hat OpenShift",
+      "url": "https://developers.redhat.com/blog/2020/10/09/static-analysis-with-kubeaudit-for-red-hat-openshift",
+      "year": "2020",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Walks through deploying KubeAudit to analyze deployment files for Red Hat OpenShift. Demonstrates scanning manifests for security misconfigurations, path privileges, and resource constraints before cluster deployment."
+    },
+    {
+      "title": "devops.com: Shift-Right Testing: The Emergence of TestOps",
+      "url": "https://devops.com/shift-right-testing-the-emergence-of-testops",
+      "year": "2020",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Outlines Shift-Right testing methodologies and TestOps workflows. Advocates validating configurations directly against production deployments under active user loads, supported by analytics and monitoring tools."
+    },
+    {
+      "title": "opensource.com: Cerberus - An open source solution for continuous testing' at scale",
+      "url": "https://opensource.com/article/20/8/cerberus-test-automation",
+      "year": "2020",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Highlights Cerberus, an open-source low-code platform for pipeline test integration. Manages automated test scripts for cross-browser, visual, API, and mobile environments within unified delivery flows."
+    },
+    {
+      "title": "opensource.com: What you need to know about automation testing in CI/CD",
+      "url": "https://opensource.com/article/20/7/automation-testing-cicd",
+      "year": "2020",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Presents strategies for continuous integration-driven automated testing. Highlights the parallel execution of functional tests and dynamic environment teardown approaches to accelerate release cadence."
+    },
+    {
+      "title": "thenewstack.io: Removing the Roadblock to Continuous Performance Testing",
+      "url": "https://thenewstack.io/removing-the-roadblock-to-continuous-performance-testing",
+      "year": "2020",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Presents options for automating continuous load and performance tests inside active pipelines. Looks at scaling out containerized, ephemeral mock testing endpoints to mimic production conditions."
+    },
+    {
+      "title": "copyist",
+      "url": "https://github.com/cockroachdb/copyist",
+      "year": "2020",
+      "stars": 4,
+      "gh_stars": 853,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Details copyist, a Go library developed by CockroachDB to automate SQL mock generations. Records and plays back transactions to let developers perform database testing without spinning up full DBMS clusters."
+    },
+    {
+      "title": "devopsonline.co.uk: DevOps and the emergence of TestOps!",
+      "url": "https://www.devopsonline.co.uk/devops-and-the-emergence-of-testops",
+      "year": "2020",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Addresses operational alignment challenges between DevOps deployment speeds and QA operations. Argues for the programmatic codification of testing metrics and test configurations directly within target pipelines."
+    },
+    {
+      "title": "functionize.com: Testers vs TDD",
+      "url": "https://www.functionize.com/blog/testers-vs-tdd",
+      "year": "2020",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Examines structural differences in perspective between dedicated QA testers and developer-focused TDD processes. Promotes unified test-authoring strategies to combine unit assertions with broader system workflows."
+    },
+    {
+      "title": "gcreddy.com: Domain Knowledge for Software Testers",
+      "url": "https://www.gcreddy.com/2016/06/domain-knowledge-for-testers.html",
+      "year": "2016",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Underlines the value of vertical-specific domain expertise in the software testing lifecycle. Points out that technical automated tests must be paired with functional understanding to capture logic-level bugs."
+    },
+    {
+      "title": "itnext.io: Kubernetes: load-testing and high-load tuning — problems and solutions",
+      "url": "https://itnext.io/kubernetes-load-testing-and-high-load-tuning-problems-and-solutions-244d869a9791?gi=902871e1fce5",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Kubernetes: load-testing and high-load tuning — problems and solutions covering Kubernetes Load Testing and High Load Tuning in Kubernetes Autoscaling (itnext.io)."
+    },
+    {
+      "title": "blog.gurock.com: What Is DevTestOps?",
+      "url": "https://www.testrail.com/blog/what-is-devtestops",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Explores 'DevTestOps', which elevates quality assurance from an external stage to continuous, integrated feedback loops throughout continuous delivery pipelines."
+    },
+    {
+      "title": "softwarebusinessgrowth.com: Parallel System Validation – The End Of DevOps",
+      "url": "https://www.varinsights.com/doc/parallel-system-validation-the-end-of-devops-0001",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A strategic discussion surrounding 'Parallel System Validation', exploring how real-time replication of production traffic to test stages replaces older, sequential Dev-Test-Deploy loops with continuous assurance environments."
+    },
+    {
+      "title": "synopsys.com: How to integrate automated AST tools in your CI/CD pipeline",
+      "url": "https://www.blackduck.com/blog/integrating-automated-ast-tools.html",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "This article describes how to integrate automated Application Security Testing (AST) scanners (SAST, DAST, SCA) inside CI/CD pipelines. It explains how to establish automated quality gates to prevent vulnerable code from progressing to integration and production staging layers."
+    },
+    {
+      "title": "theregister.com: Coding unit tests is boring. Wouldn't it be cool if an AI could do it for you? That's where Diffblue comes in",
+      "url": "https://www.theregister.com/software/2020/09/21/coding-unit-tests-is-boring-wouldnt-it-be-cool-if-an-ai-could-do-it-for-you-thats-where-diffblue-comes-in/318634",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Highlights Diffblue, an AI tool utilizing reinforcement learning to write functional Java unit tests. It helps teams clear technical testing backlogs automatically with zero human developer input."
+    },
+    {
+      "title": "guru99.com: What is Continuous Testing in DevOps? Definition, Benefits,' Tools",
+      "url": "https://www.guru99.com/continuous-testing.html",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for guru99.com: What is Continuous Testing in DevOps? Definition, Benefits,' Tools covering Continuous Testing in DevOps in Testops (guru99.com)."
+    },
+    {
+      "title": "guru99.com: What is Test Driven Development (TDD)? Tutorial with Example",
+      "url": "https://www.guru99.com/test-driven-development.html",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for guru99.com: What is Test Driven Development (TDD)? Tutorial with Example covering Test Driven Development TDD in Testops (guru99.com)."
+    }
+  ]
+}

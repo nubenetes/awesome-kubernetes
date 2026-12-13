@@ -1,0 +1,80 @@
+{
+  "okf_version": "0.3",
+  "slug": "swagger-code-generator-for-rest-apis",
+  "title": "Swagger / OpenAPI Codegen",
+  "dimension": "Developer Ecosystem",
+  "url": "https://nubenetes.com/swagger-code-generator-for-rest-apis/",
+  "resource_count": 5,
+  "fresh_2025_2026_count": 2,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[DE FACTO STANDARD]"
+  ],
+  "resources": [
+    {
+      "title": "Swagger Codegen",
+      "url": "https://github.com/swagger-api/swagger-codegen",
+      "year": "2015",
+      "stars": 4,
+      "gh_stars": 17793,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Automatic generation of API client libraries and server stubs from OpenAPI/Swagger specifications."
+    },
+    {
+      "title": "https://swagger.io",
+      "url": "https://swagger.io",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Swagger.io provides advanced tools for designing, modeling, documenting, and testing RESTful APIs under the OpenAPI specification. It represents the de-facto standard for programmatic contract-first interface engineering."
+    },
+    {
+      "title": "jonnylangefeld.com: Kubernetes: How to View Swagger UI",
+      "url": "https://jonnylangefeld.com/blog/kubernetes-how-to-view-swagger-ui",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "This tutorial shows how to expose Swagger UI within a Kubernetes environment to dynamically explore and test internal cluster APIs. It covers secure proxying, namespace-level configurations, and JWT token passing."
+    },
+    {
+      "title": "youtube.com: SwaggerHub 101 An Introduction to Getting Started with SwaggerHub",
+      "url": "https://www.youtube.com/watch?v=CoUl9_NWdqQ",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A fast-track video guide introducing SwaggerHub, focusing on collaborative design structures, style guide validation, unified organization workspaces, and automatic mock testing for enterprise API platforms."
+    },
+    {
+      "title": "youtube.com: Building an API with Swagger",
+      "url": "https://www.youtube.com/watch?v=PbwQWw7xSOM",
+      "year": "2019",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A practical hands-on video demonstration illustrating how to draft, test, and render interactive REST APIs using Swagger Editor and Swagger UI interfaces."
+    }
+  ]
+}

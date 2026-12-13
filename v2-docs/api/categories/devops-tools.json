@@ -1,0 +1,513 @@
+{
+  "okf_version": "0.3",
+  "slug": "devops-tools",
+  "title": "DevOps Tools",
+  "dimension": "Architectural Foundations",
+  "url": "https://nubenetes.com/devops-tools/",
+  "resource_count": 37,
+  "fresh_2025_2026_count": 22,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[EMERGING]",
+    "[DE FACTO STANDARD]",
+    "[ENTERPRISE-STABLE]",
+    "[GUIDE]",
+    "[LEGACY]",
+    "[DRP-RESILIENCE]",
+    "[GPU]"
+  ],
+  "resources": [
+    {
+      "title": "Awesome Sysadmin",
+      "url": "https://github.com/awesome-foss/awesome-sysadmin",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 34277,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An exhaustive curation of open-source sysadmin resources, listing production-ready system monitors, configuration management tools, security suites, and virtualization frameworks used globally by SREs."
+    },
+    {
+      "title": "Claude Code Templates",
+      "url": "https://github.com/davila7/claude-code-templates",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 33028,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Claude Code Templates is an extensive community library containing structured system designs, context guidelines, and prompt schemas optimized for Anthropic's Claude Code and CLI. It helps teams configure context-aware coding agents that integrate smoothly into microservice development cycles."
+    },
+    {
+      "title": "ASDF 🌟",
+      "url": "https://asdf-vm.com",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An extensible CLI runtime version manager that unifies environment configurations (Node.js, Ruby, Python, Elixir, Go, and more) under a single .tool-versions file. Successfully eliminates environment drift across development machines and CI runners via a robust plugin-driven architecture."
+    },
+    {
+      "title": "Devtron",
+      "url": "https://github.com/devtron-labs/devtron",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 5631,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A comprehensive, open-source AppOps platform for Kubernetes designed to consolidate CI/CD pipelines, GitOps, observability, and cost optimization. Provides self-service deployment interfaces, security checks, and deep resource validation for multicluster operations."
+    },
+    {
+      "title": "Azure DevOps MCP Server",
+      "url": "https://github.com/microsoft/azure-devops-mcp",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 2081,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[MCP]"
+      ],
+      "summary": "An official Microsoft MCP server repository enabling AI Agents (like Claude or GitHub Copilot) to interact seamlessly with Azure DevOps. Allows agents to manage work items, query repositories, and orchestrate pipeline runs."
+    },
+    {
+      "title": "SQL Studio: A Unified SQL Database Explorer",
+      "url": "https://github.com/frectonz/sql-studio",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 3690,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A single-binary SQL database administrator interface written in Rust. It streamlines querying, schema inspection, and data visualization across multiple RDBMS engines (including SQLite, PostgreSQL, and MySQL) in resource-constrained containerized runtimes."
+    },
+    {
+      "title": "action-tmate: Debug GitHub Actions via SSH",
+      "url": "https://github.com/mxschmitt/action-tmate",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": 3550,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "An essential interactive troubleshooting tool that opens a secure tmate SSH session directly into active GitHub Actions runners, enabling real-time terminal diagnostics of failing pipeline runs."
+    },
+    {
+      "title": "Keptn",
+      "url": "https://nubenetes.com/keptn",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Nubenetes architectural reference on Keptn, a CNCF enterprise-grade control plane for cloud-native application lifecycle orchestration. Integrates SLO-based evaluations, automated canary promotions, and zero-touch application remediation out of the box."
+    },
+    {
+      "title": "youtube: Thetips4you 🌟",
+      "url": "https://www.youtube.com/channel/UCoOq-DtESvayx5yJE5H6-qQ/playlists",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A comprehensive DevOps training channel offering structural deep-dives into cloud infrastructure, Kubernetes, Terraform, and CI/CD pipelines. This resource is highly tailored for visual practitioners seeking practical configuration tutorials and real-world system architecture blueprints."
+    },
+    {
+      "title": "QuickRef.ME - Quick Reference Cheat Sheets",
+      "url": "https://quickref.me/index.html",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "QuickRef.ME offers highly organized cheat sheets covering major programming languages, CLI utilities, databases, and platform architectures. It serves as a rapid reference dashboard that reduces lookup overhead during continuous programming cycles."
+    },
+    {
+      "title": "DockSTARTer",
+      "url": "https://github.com/GhostWriters/DockSTARTer",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": 2574,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "A user-friendly CLI utility designed to simplify the configuration and installation of self-hosted server software via structured Docker Compose patterns. Serves as a solid entry point for containerization concepts in local server and edge hardware topologies."
+    },
+    {
+      "title": "Extending LLDB to Debug Applications That Span CPUs and GPUs",
+      "url": "https://engineering.fb.com/2026/11/09/developer-tools/extending-lldb-to-debug-applications-that-span-cpus-and-gpus",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Meta upstreamed a vendor-neutral accelerator plugin architecture in LLVM's lldb-server to debug heterogeneous CPU and GPU AI workloads within a unified debugging session."
+    },
+    {
+      "title": "clarusway.com: Top 21 DevOps Tools Of 2021 (Comprehensive Guide)",
+      "url": "https://clarusway.com/top-21-devops-tools",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A comprehensive breakdown of top DevOps systems spanning monitoring, CI/CD, IaC, and security workflows in 2021. Highlights the shift toward DevSecOps patterns and native cloud integration across hybrid-cloud environments."
+    },
+    {
+      "title": "techradar.com: techradar.com",
+      "url": "https://www.techradar.com/best/best-devops-tools",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A broad consumer-to-enterprise level evaluation of high-availability DevOps tools, assessing overall usability, native API integration vectors, and performance metrics. Provides structural insights into cost-to-benefit ratios for enterprise platforms."
+    },
+    {
+      "title": "hackr.io: Top 10 DevOps Tools To Look For in 2020",
+      "url": "https://hackr.io/blog/top-devops-tools",
+      "year": "2020",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A detailed comparative overview of early-2020s DevOps software suites, with focused coverage on Docker, Kubernetes, Ansible, and Jenkins. Analyzes entry barriers, architectural integration capabilities, and operational deployment overhead across diverse infrastructure styles."
+    },
+    {
+      "title": "raygun.com: The 10 best DevOps tools for 2020",
+      "url": "https://raygun.com/blog/best-devops-tools",
+      "year": "2020",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "A curated technical review of prominent DevOps tooling spanning application monitoring, CI/CD, and infrastructure-as-code (IaC). It contrasts traditional application performance monitoring (APM) approaches with modern observability patterns emerging in distributed cloud topologies."
+    },
+    {
+      "title": "reviewnprep.com: DevOps Tool Primer: Docker, Kubernetes, Ansible",
+      "url": "https://reviewnprep.com/blog/devops-tool-comparison-docker-vs-kubernetes-vs-ansible",
+      "year": "2020",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An educational primer clarifying the exact boundaries of container runtimes, declarative state orchestrators, and agentless configuration engines. Serves as a useful roadmap for platform engineers designing highly reproducible multi-cloud infrastructures."
+    },
+    {
+      "title": "thenewstack.io: DevOps Is Fed by a Tools Culture Loop",
+      "url": "https://thenewstack.io/devops-is-fed-by-a-tools-culture-loop",
+      "year": "2020",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An analytical piece exploring the recursive feedback loop between DevOps tooling evolution and organization culture. It details how daily engineering workflows drive tool adoption, which recursively shapes collaboration patterns and deployment philosophies."
+    },
+    {
+      "title": "cloudtweaks.com: DevOps - Secure and Scalable CI/CD Pipeline with AWS",
+      "url": "https://cloudtweaks.com/2019/05/devops-secure-and-scalable-ci-cd-pipeline-with-aws",
+      "year": "2019",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An architectural guide detailing how to build highly secure, scalable CI/CD pipelines natively on AWS using CodePipeline, CodeBuild, and IAM roles. Discusses security integrations such as static analysis and automated vulnerability scanning at the ingest phase."
+    },
+    {
+      "title": "Kubeterm: Graphical Management Tool for Kubernetes",
+      "url": "https://github.com/kbterm/kubeterm",
+      "year": "2025",
+      "stars": 2,
+      "gh_stars": 231,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An open-source desktop client designed to simplify Kubernetes administration and performance monitoring. By rendering graphical resource mappings, it significantly lowers the cognitive load required to debug deployments, services, and complex namespaces."
+    },
+    {
+      "title": "KubeUI: A Desktop Kubernetes Client",
+      "url": "https://github.com/IvanJosipovic/KubeUI",
+      "year": "2024",
+      "stars": 2,
+      "gh_stars": 325,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A high-performance, desktop-optimized UI designed to stream, monitor, and interact with live cluster metrics and objects. It enhances developer agility through dynamic views of multi-cluster namespaces and active workload metrics."
+    },
+    {
+      "title": "zdnet.com: Puppet introduces beta of cloud-native, event-driven DevOps program: Relay",
+      "url": "https://www.zdnet.com/article/puppet-introduces-beta-of-cloud-native-event-driven-devops-program-relay",
+      "year": "2020",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "Historically documents Puppet's launch of Relay, an event-driven automation engine designed to bridge third-party API events with containerized remediation workflows. Note: Relay was subsequently archived as Puppet's focus shifted post-acquisition, making this of historical interest for cloud-native workflow design."
+    },
+    {
+      "title": "github.com/AdminTurnedDevOps/CapabilityPE",
+      "url": "https://github.com/AdminTurnedDevOps/CapabilityPE",
+      "year": "2024",
+      "stars": 2,
+      "gh_stars": 73,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A research and practical taxonomy repository addressing DevOps platform engineering capability matrices. Assists engineering organizations in evaluating architecture, pipeline velocity, self-service portals, and cloud-native maturity tracks."
+    },
+    {
+      "title": "1Password increases engineering productivity 21% with Codex",
+      "url": "https://openai.com/index/1password",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for 1Password increases engineering productivity 21% with Codex covering OpenAI Codex in DevOps Tools (openai.com)."
+    },
+    {
+      "title": "blog.searce.com: Devtron: One-stop shop for all Kubernetes deployments",
+      "url": "https://blog.searce.com/devtron-one-stop-shop-for-all-kubernetes-deployments-6f1c111a7ba1?gi=74681532aab3",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for blog.searce.com: Devtron: One-stop shop for all Kubernetes deployments covering Devtron. Tool integration platform for kubernetes in DevOps Tools (blog.searce.com)."
+    },
+    {
+      "title": "faun.pub: Top 10 uncommon DevOps tools you should know",
+      "url": "https://faun.pub/top-10-uncommon-devops-tools-you-should-know-f4f4464ec7f3?gi=ed880b09ddb6",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for faun.pub: Top 10 uncommon DevOps tools you should know covering Introduction in DevOps Tools (faun.pub)."
+    },
+    {
+      "title": "Cursor Bugbot Effort Levels Documentation",
+      "url": "https://cursor.com/docs/bugbot",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "This reference document outlines the effort metrics and execution paradigms utilized by Cursor's Bugbot tool inside the editor context. It guides development teams in managing priority levels for automated debugging routines across repositories."
+    },
+    {
+      "title": "GitHub Copilot CLI for Beginners: Getting Started",
+      "url": "https://github.blog/ai-and-ml/github-copilot/github-copilot-cli-for-beginners-getting-started-with-github-copilot-cli",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Highlights setup and early integration techniques for GitHub Copilot CLI, translating natural language prompts into executable terminal and shell scripts. Enhances sysadmin and shell workflow automation while maintaining a human-in-the-loop review step for safety and correctness."
+    },
+    {
+      "title": "Canine: A Developer-friendly PaaS for Kubernetes",
+      "url": "https://canine.sh",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A developer-centric, lightweight PaaS layer running directly on top of Kubernetes. Canine simplifies native container deployments and configurations, reducing cognitive load and shortening inner-loop development iterations."
+    },
+    {
+      "title": "GitHub Copilot Now Explains Failed Actions Jobs (GA)",
+      "url": "https://github.blog/changelog/2025-01-15-copilot-users-can-ask-about-a-failed-actions-job-ga",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "General availability announcement detailing Copilot's integration into the GitHub Actions run logs. Empowers engineers to ask AI to interpret errors, trace failures, and propose immediate pipeline repair steps."
+    },
+    {
+      "title": "Kiro: Engineering Rigor for Agentic Development",
+      "url": "https://kiro.dev",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]",
+        "[LLM]"
+      ],
+      "summary": "Kiro is a testing and engineering framework designed to bring traditional software discipline—such as regression testing, linting, and sandbox executing—to LLM agents and multi-agent workflows. It establishes strict validation steps to ensure agent behaviors remain deterministic, secure, and aligned with standard corporate software engineering guidelines."
+    },
+    {
+      "title": "PMEase QuickBuild",
+      "url": "https://www.pmease.com",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "A powerful commercial build and configuration management tool geared towards large enterprises. Combines high-capacity agents, visual dependency chains, and precise audit trails for legacy and cloud-native workloads."
+    },
+    {
+      "title": "Using Workspaces for AI Changes Across Multiple Repos",
+      "url": "https://ettema.dev/posts/ai-multi-repo-workspaces",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Details advanced patterns for orchestrating automated codebase modifications across distributed multi-repository environments using AI workspaces. Evaluates dependency resolution, unified context indexing, and coordinate git-commit strategies during systemic API breaking updates."
+    },
+    {
+      "title": "devopscube.com: Vagrant Tutorial For Beginners: Getting Started Guide 🌟",
+      "url": "https://devopscube.com/vagrant-tutorial-beginners",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "An introductory guide to Vagrant for configuring local virtual machine environments. It explains how to write Vagrantfiles, configure local networks, and run provisioning engines like Ansible to ensure consistent local developer environments."
+    },
+    {
+      "title": "devops.com: 11 Open Source DevOps Tools We Love For 2021",
+      "url": "https://devops.com/11-open-source-devops-tools-we-love-for-2021",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "This evaluation spotlights eleven critical open-source DevOps projects covering areas like monitoring, infrastructure automation, container workflows, and CI/CD frameworks. It presents real-world architectural trade-offs, helping teams evaluate modern platform engineering toolchains."
+    },
+    {
+      "title": "dzone.com: DevOps Toolchain for Beginners 🌟",
+      "url": "https://dzone.com/articles/devops-toolchain-for-beginners",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for dzone.com: DevOps Toolchain for Beginners 🌟 covering Introduction in DevOps Tools (dzone.com)."
+    },
+    {
+      "title": "guru99.com: 30 Best DevOps Tools & Technologies",
+      "url": "https://www.guru99.com/devops-tools.html",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for guru99.com: 30 Best DevOps Tools & Technologies covering Introduction in DevOps Tools (guru99.com)."
+    }
+  ]
+}

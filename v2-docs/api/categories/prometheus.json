@@ -1,0 +1,674 @@
+{
+  "okf_version": "0.3",
+  "slug": "prometheus",
+  "title": "Prometheus",
+  "dimension": "Architectural Foundations",
+  "url": "https://nubenetes.com/prometheus/",
+  "resource_count": 139,
+  "fresh_2025_2026_count": 40,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[DE FACTO STANDARD]",
+    "[LEGACY]",
+    "[EMERGING]",
+    "[CASE STUDY]",
+    "[ENTERPRISE-STABLE]",
+    "[GPU]",
+    "[GUIDE]"
+  ],
+  "resources": [
+    {
+      "title": "github.com/prometheus/prometheus",
+      "url": "https://github.com/prometheus/prometheus",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 66763,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "graduated",
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Source codebase for Prometheus, the benchmark cloud-native telemetry engine. Employs active scraping mechanics over HTTP alongside a custom-built local TSDB to deliver sub-second querying speeds and powerful alerting capabilities."
+    },
+    {
+      "title": "maven.apache.org",
+      "url": "https://maven.apache.org",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The official documentation gateway to Apache Maven, the foundational software project management and comprehension tool. Standardizes Java project build lifecycles through declarative Project Object Model (POM) XML configurations."
+    },
+    {
+      "title": "OpenTelemetry Collector",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 7132,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A high-performance processing engine capable of receiving, parsing, filtering, and routing traces, metrics, and logs across vendor-agnostic infrastructure. Serves as the central data pipeline component in modern cloud-native observability stacks."
+    },
+    {
+      "title": "Telegraf Prometheus Output Plugin",
+      "url": "https://github.com/influxdata/telegraf/tree/master/plugins/outputs/prometheus_client",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 17891,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Source code and implementation guide for Telegraf's Prometheus output integration. Allows standard push-based collection architectures to export telemetry data via a pull-based scraping API."
+    },
+    {
+      "title": "blog.devops.dev: How to Monitor your Application using Prometheus 🌟",
+      "url": "https://blog.devops.dev/deploying-and-monitoring-an-application-using-prometheus-on-kubernetes-cluster-483773f789f?gi=a9a7640cade4",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for blog.devops.dev: How to Monitor your Application using Prometheus 🌟 covering Introduction in Prometheus (blog.devops.dev)."
+    },
+    {
+      "title": "blog.devops.dev: Monitoring a Spring Boot application in Kubernetes with Prometheus 🌟",
+      "url": "https://blog.devops.dev/monitoring-a-spring-boot-application-in-kubernetes-with-prometheus-a2d4ec7f9922?gi=0c35e998b679",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Technical documentation and implementation reference for blog.devops.dev: Monitoring a Spring Boot application in Kubernetes with Prometheus 🌟 covering Introduction in Prometheus (blog.devops.dev)."
+    },
+    {
+      "title": "github.com/cortexproject/cortex",
+      "url": "https://github.com/cortexproject/cortex",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 5877,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "incubating",
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Open-source repository for Cortex. Implements Prometheus as a service, allowing isolated multi-tenancy, long-term metric durability in object storage (S3/GCS), and horizontally scalable querying."
+    },
+    {
+      "title": "kube-prometheus",
+      "url": "https://github.com/prometheus-operator/kube-prometheus",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 7755,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The reference monitoring deployment for Kubernetes. Orchestrates the Prometheus Operator, Grafana, Alertmanager, and a collection of native exporters designed to monitor master control plane components."
+    },
+    {
+      "title": "Alertmanager 0.23.0-rc.0 with awscloud SNS support is available for testing. There are also bugfixes and features for amtool",
+      "url": "https://github.com/prometheus/alertmanager/releases/tag/v0.23.0-rc.0",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": 8670,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Release analysis of Alertmanager's v0.23 release cycle, detailing the addition of native AWS SNS integrations. Outlines the operational workflow for forwarding alerts straight to mobile endpoints, email, and lambda tasks."
+    },
+    {
+      "title": "blackbox_exporter 🌟",
+      "url": "https://github.com/prometheus/blackbox_exporter",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 5916,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Official Prometheus community-supported exporter designed to probe endpoints over HTTP, HTTPS, DNS, TCP, ICMP, and gRPC protocols. Crucial for verifying application routing availability and TLS certificate statuses."
+    },
+    {
+      "title": "Sloth 🌟",
+      "url": "https://github.com/slok/sloth",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 2564,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Sloth is an automated, developer-friendly generator for SLO alerting. Evaluates declarative YAML templates and outputs production-grade PromQL rules representing complex multi-window, multi-burn-rate algorithms."
+    },
+    {
+      "title": "karma 🌟",
+      "url": "https://github.com/prymitive/karma",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 2691,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A highly functional and responsive dashboard for Prometheus Alertmanager alerts. Enables deep filtering and cluster aggregation across diverse Alertmanager nodes, dramatically improving SRE triage workflows."
+    },
+    {
+      "title": "Pushgateway",
+      "url": "https://github.com/prometheus/pushgateway",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 3374,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Official GitHub repository for Prometheus Pushgateway. Designed to allow ephemeral, short-lived, or batch jobs to push metrics to an intermediate gateway, which Prometheus then scrapes. Note that official guidelines advise against using Pushgateway for standard applications due to structural state issues."
+    },
+    {
+      "title": "Prometheus JMX Exporter 🌟",
+      "url": "https://github.com/prometheus/jmx_exporter",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 3333,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LEGACY]"
+      ],
+      "summary": "A highly critical Prometheus collector that scrapes and formats JVM JMX mBeans. Widely utilized in enterprise legacy clusters running Java applications, Kafka, and Cassandra."
+    },
+    {
+      "title": "prometheus-community/elasticsearch_exporter",
+      "url": "https://github.com/prometheus-community/elasticsearch_exporter",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 2091,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Standard Prometheus-community exporter that queries Elasticsearch cluster health, shard counts, JVM memory usage, indexing metrics, and search latency times."
+    },
+    {
+      "title": "YACE - yet another cloudwatch exporter 🌟",
+      "url": "https://github.com/prometheus-community/yet-another-cloudwatch-exporter",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 1244,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Highly performance-optimized Prometheus exporter (YACE) designed to query metrics from AWS CloudWatch. Leverages cost-effective batched APIs to retrieve data without incurring high AWS costs."
+    },
+    {
+      "title": "enix/x509-certificate-exporter",
+      "url": "https://github.com/enix/x509-certificate-exporter",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 963,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Highly configurable Prometheus exporter focused on scanning and detecting TLS/SSL certificates from filesystems, Kubernetes Secrets, and PEM files. Helps automatically alert on expiring network assets."
+    },
+    {
+      "title": "Promgen 🌟",
+      "url": "https://github.com/line/promgen",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": 1133,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Promgen is a web UI and CLI helper utility designed to simplify the generation of scrape target targets and custom alerting rule files for large-scale Prometheus configurations."
+    },
+    {
+      "title": "Cluster Monitoring stack for ARM / X86-64 platforms",
+      "url": "https://github.com/carlosedp/cluster-monitoring",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 754,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A specialized telemetry suite crafted for physical, edge, and multi-architecture Kubernetes clusters running on ARM or x86 systems. Extends modern operators to resource-constrained environments."
+    },
+    {
+      "title": "SLO Generator",
+      "url": "https://github.com/google/slo-generator",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 564,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A comprehensive open-source tool built to parse SLO specifications and compute service level indicators, supporting data extraction from both Prometheus and diverse multi-cloud storage backends."
+    },
+    {
+      "title": "sstarcher/helm-exporter",
+      "url": "https://github.com/sstarcher/helm-exporter",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 307,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A Prometheus exporter designed to surface real-time metrics for deployed Helm releases. It monitors charts metadata, tracking status, revisions, and health states across namespaces to empower advanced alert rules."
+    },
+    {
+      "title": "k8s-image-availability-exporter",
+      "url": "https://github.com/deckhouse/k8s-image-availability-exporter",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 257,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A specialized Prometheus exporter that continuously verifies container registry availability for images specified in Kubernetes configurations. Helps catch container start failures (e.g., ErrImagePull) before pods crash."
+    },
+    {
+      "title": "Artemis Prometheus Metrics Plugin",
+      "url": "https://github.com/rh-messaging/artemis-prometheus-metrics-plugin",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 29,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Duplicates technical setup for the Artemis-Prometheus plugin, highlighting metrics formatting for queue lengths, active sessions, and underlying JVM memory states."
+    },
+    {
+      "title": "muxinc/certificate-expiry-monitor",
+      "url": "https://github.com/muxinc/certificate-expiry-monitor",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": 169,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Lightweight utility that continuously monitors the expiration of X.509 SSL/TLS certificates. Generates metrics consumable by Prometheus to allow early alerting on certificate renewals."
+    },
+    {
+      "title": "opensource.google: Prometheus SLO example",
+      "url": "https://github.com/google/prometheus-slo-burn-example",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": 143,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LEGACY]"
+      ],
+      "summary": "Google's open-source templates demonstrating complex multi-window, multi-burn-rate Alerting on Service Level Objectives (SLOs) within Prometheus. Establishes the standard implementation of modern SRE monitoring guidelines."
+    },
+    {
+      "title": "slo-libsonnet",
+      "url": "https://github.com/metalmatze/slo-libsonnet",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": 118,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A modular Jsonnet library designed for defining and generating Prometheus-based SLOs, multi-window burn rates, and dashboards using a modular configuration-as-code pattern. Highly compatible with kube-prometheus."
+    },
+    {
+      "title": "Idealista: This ansible role installs a Prometheus Node Exporter in a debian environment",
+      "url": "https://github.com/idealista/prometheus_jmx_exporter_role",
+      "year": "2024",
+      "stars": 5,
+      "gh_stars": 6,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Specialized Ansible playbook role targeting JMX and Node Exporter configurations inside Debian architectures. Ideal for standardized on-premise JVM infrastructure telemetry deployment."
+    },
+    {
+      "title": "Apache ActiveMQ Artemis broker",
+      "url": "https://artemis.apache.org/components/artemis",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "Apache ActiveMQ Artemis is the next-generation messaging broker featuring a high-performance, asynchronous non-blocking execution model. Supporting AMQP, MQTT, STOMP, and JMS, it represents the primary engine under Red Hat AMQ deployments."
+    },
+    {
+      "title": "Apache ActiveMQ Artemis Metrics",
+      "url": "https://artemis.apache.org/components/artemis/documentation/latest/metrics.html",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Apache ActiveMQ Artemis Metrics: Curated technical resource in Prometheus."
+    },
+    {
+      "title": "Exploring Distributed Prometheus.rs: Horizontally Scalable Metrics in Rust",
+      "url": "https://prometheus.io/blog/2026/11/26/exploring-horizontally-scalable-prometheus-in-rust",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Official architectural overview of PROM-116 and Distributed Prometheus.rs, exploring modular Rust crates and Apache Arrow/DataFusion/Parquet columnar storage for horizontally scalable metrics."
+    },
+    {
+      "title": "influxdb-templates",
+      "url": "https://github.com/influxdata/community-templates",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": 377,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for influxdb-templates covering InfluxDB and InfluxDB Templates in Prometheus (github.com)."
+    },
+    {
+      "title": "blog.devops.dev: Deploying Prometheus and Grafana in a Multi-Node Kubernetes Cluster and Auto-Scaling with KEDA",
+      "url": "https://blog.devops.dev/deploying-prometheus-and-grafana-in-a-multi-node-kubernetes-cluster-and-auto-scaling-with-keda-eccecfbd8950?gi=762526e7e461",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for blog.devops.dev: Deploying Prometheus and Grafana in a Multi-Node Kubernetes Cluster and Auto-Scaling with KEDA covering Introduction in Prometheus (blog.devops.dev)."
+    },
+    {
+      "title": "blog.devops.dev: Monitoring MySQL using Prometheus, Grafana and mysqld_exporter in Kubernetes",
+      "url": "https://blog.devops.dev/monitoring-mysql-using-prometheus-and-grafana-in-kubernetes-16e7ae3de5dd?gi=5e7312d4bea8",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for blog.devops.dev: Monitoring MySQL using Prometheus, Grafana and mysqld_exporter in Kubernetes covering Prometheus Exporters. Plug-in architecture and extensibility with Prometheus Exporters collectors in Prometheus (blog.devops.dev)."
+    },
+    {
+      "title": "blog.devops.dev: Observability Concept in Prometheus",
+      "url": "https://blog.devops.dev/observability-concept-in-prometheus-9f0093fa7495?gi=8cd86782784d",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for blog.devops.dev: Observability Concept in Prometheus covering Introduction in Prometheus (blog.devops.dev)."
+    },
+    {
+      "title": "blog.devops.dev: Observability: Better CI for your prometheus alerts with pint instead of promtool 🌟",
+      "url": "https://blog.devops.dev/observability-better-ci-for-your-prometheus-alerts-32aaea3b3d77?gi=cc7605b482a2",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for blog.devops.dev: Observability: Better CI for your prometheus alerts with pint instead of promtool 🌟 covering Introduction in Prometheus (blog.devops.dev)."
+    },
+    {
+      "title": "blog.zelarsoft.com: Website Monitoring By Using Prometheus Blackbox Exporter with Grafana",
+      "url": "https://blog.zelarsoft.com/website-monitoring-by-using-prometheus-blackbox-exporter-with-grafana-c4004bb03131?gi=eee37b7508b4",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for blog.zelarsoft.com: Website Monitoring By Using Prometheus Blackbox Exporter with Grafana covering Introduction in Prometheus (blog.zelarsoft.com)."
+    },
+    {
+      "title": "exporterhub.io 🌟",
+      "url": "https://zedible.io",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for exporterhub.io 🌟 covering Prometheus Exporters. Plug-in architecture and extensibility with Prometheus Exporters collectors in Prometheus (zedible.io)."
+    },
+    {
+      "title": "faun.pub: Production grade Kubernetes Monitoring using Prometheus 🌟",
+      "url": "https://faun.pub/production-grade-kubernetes-monitoring-using-prometheus-78144b835b60?gi=8350eeaba89a",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for faun.pub: Production grade Kubernetes Monitoring using Prometheus 🌟 covering Introduction in Prometheus (faun.pub)."
+    },
+    {
+      "title": "itnext.io - Prometheus: yet-another-cloudwatch-exporter — collecting AWS CloudWatch metrics",
+      "url": "https://itnext.io/prometheus-yet-another-cloudwatch-exporter-collecting-aws-cloudwatch-metrics-806bd34818a8?gi=9806460faa58",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io - Prometheus: yet-another-cloudwatch-exporter — collecting AWS CloudWatch metrics covering Introduction in Prometheus (itnext.io)."
+    },
+    {
+      "title": "itnext.io/prometheus-with-grafana-using-ansible-549e575c9dfa",
+      "url": "https://itnext.io/prometheus-with-grafana-using-ansible-549e575c9dfa?gi=63c876349b70",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "[github.com/MiteshSharma/PrometheusWithGrafana](https://github.com/MiteshSharma/PrometheusWithGrafana)"
+    },
+    {
+      "title": "itnext.io: Hardening Monitoring: a step-by-step guide",
+      "url": "https://itnext.io/hardening-monitoring-a-step-by-step-guide-7a18007c915?gi=9e6cb6f88257",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Hardening Monitoring: a step-by-step guide covering Introduction in Prometheus (itnext.io)."
+    },
+    {
+      "title": "itnext.io: Monitoring Spark Streaming on K8s with Prometheus and Grafana",
+      "url": "https://itnext.io/monitoring-spark-streaming-on-k8s-with-prometheus-and-grafana-e6d8720c4a02?gi=3acd5f500696",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Monitoring Spark Streaming on K8s with Prometheus and Grafana covering Introduction in Prometheus (itnext.io)."
+    },
+    {
+      "title": "itnext.io: Observability at Scale",
+      "url": "https://itnext.io/observability-at-scale-52d0d9a5fb9b?gi=8c0935775a32",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Observability at Scale covering Introduction in Prometheus (itnext.io)."
+    },
+    {
+      "title": "itnext.io: SLOs should be easy, say hi to Sloth 🌟",
+      "url": "https://itnext.io/slos-should-be-easy-say-hi-to-sloth-9c8a225df0d4?gi=f598df6d6104",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: SLOs should be easy, say hi to Sloth 🌟 covering Prometheus SLO Service Level Objectives in Prometheus (itnext.io)."
+    },
+    {
+      "title": "tech.loveholidays.com: Dynamic alert routing with Prometheus and Alertmanager",
+      "url": "https://tech.loveholidays.com/dynamic-alert-routing-with-prometheus-and-alertmanager-f6a919edb5f8?gi=8ecc5717a5b0",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for tech.loveholidays.com: Dynamic alert routing with Prometheus and Alertmanager covering AlertManager in Prometheus (tech.loveholidays.com)."
+    },
+    {
+      "title": "Telegraf Ansible Role",
+      "url": "https://github.com/rossmcdonald/telegraf",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": 138,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Ansible playbook role to provision and configure the Telegraf agent across varied Linux operating systems. Automates configuration generation and systemd unit registration."
+    },
+    {
+      "title": "**Micrometer** Collector",
+      "url": "https://micrometer.io",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The definitive dimensional metrics instrumentation facade for JVM-based programs. Acts as an abstraction layer resembling SLF4J, allowing seamless target conversions to Prometheus, Datadog, or Wavefront formats."
+    },
+    {
+      "title": "**prometheus.io**",
+      "url": "https://prometheus.io",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The official homepage for Prometheus, the graduated CNCF monitoring system. Prometheus utilizes a pull model over HTTP, a multi-dimensional data model with time-series metrics identified by key-value pairs, dynamic target discovery (Kubernetes API integration), and the specialized query language PromQL."
+    },
+    {
+      "title": "activemq.apache.org/components/classic/documentation",
+      "url": "https://activemq.apache.org/components/classic/documentation",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Official operational guidelines for ActiveMQ Classic. Walks developers through configuring JMX performance statistics, thread monitoring, and telemetry collection with tools like Telegraf."
+    },
+    {
+      "title": "Amazon Managed Service for Prometheus",
+      "url": "https://aws.amazon.com/prometheus",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "AWS fully-managed metric service designed around open-source Cortex core architecture. Automatically scales telemetry storage, ingestion, and query resources in secure enterprise environments."
+    }
+  ]
+}

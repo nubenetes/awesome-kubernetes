@@ -1,0 +1,56 @@
+{
+  "okf_version": "0.3",
+  "slug": "hr",
+  "title": "HR",
+  "dimension": "Career & Industry",
+  "url": "https://nubenetes.com/hr/",
+  "resource_count": 3,
+  "fresh_2025_2026_count": 3,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[DRP-RESILIENCE]"
+  ],
+  "resources": [
+    {
+      "title": "about.gitlab.com/handbook",
+      "url": "https://handbook.gitlab.com/handbook",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "GitLab's public corporate handbook is an open-source operations manual. It serves as an architectural blueprint for remote-first team organization, development culture, and structured transparency frameworks."
+    },
+    {
+      "title": "elconfidencial.com: Olvida RRHH, ahora es el Departamento de Diversión: la infantilización del país de las 6.000 'startups'",
+      "url": "https://www.elconfidencial.com/mundo/2023-03-10/milenializacion-mercado-laboral-israeli-startups_3551800",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "An analytical study investigating modern employee retention trends in high-tech environments, specifically exploring the architectural shifts in human resources and corporate cultural structures."
+    },
+    {
+      "title": "xataka.com: \"Han recomendado calcular cuánto dinero queda y al resto despedirles\": las startups españolas frente a la quiebra de SVB",
+      "url": "https://www.xataka.com/empresas-y-economia/han-recomendado-calcular-cuanto-dinero-queda-al-resto-despedirles-startups-espanolas-frente-a-quiebra-svb",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A retrospective analysis examining startup liquidity management techniques during global banking shifts, detailing operational survival models, emergency fund structures, and runway calculations."
+    }
+  ]
+}

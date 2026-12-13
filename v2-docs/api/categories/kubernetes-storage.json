@@ -1,0 +1,704 @@
+{
+  "okf_version": "0.3",
+  "slug": "kubernetes-storage",
+  "title": "Kubernetes Storage",
+  "dimension": "The Container Stack",
+  "url": "https://nubenetes.com/kubernetes-storage/",
+  "resource_count": 85,
+  "fresh_2025_2026_count": 25,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[DE FACTO STANDARD]",
+    "[GUIDE]",
+    "[DRP-RESILIENCE]",
+    "[EMERGING]",
+    "[ENTERPRISE-STABLE]",
+    "[STORAGE]",
+    "[LEGACY]"
+  ],
+  "resources": [
+    {
+      "title": "Ceph: A Distributed Object, Block, and File Storage Platform",
+      "url": "https://github.com/ceph/ceph",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 16707,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An enterprise-grade, highly scalable distributed storage ecosystem providing object, block, and file system storage on a single unified cluster. Widely adopted as the primary storage layer backing cloud platforms and Kubernetes orchestration (Rook-Ceph)."
+    },
+    {
+      "title": "Longhorn",
+      "url": "https://longhorn.io",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Longhorn is a lightweight, distributed block storage system for Kubernetes, engineered as a graduated CNCF project. It abstracts hardware arrays by configuring a replica-aware storage engine for each volume, operating as dynamic microservices to deliver features like snapshots, automated backups, and cross-cluster replication."
+    },
+    {
+      "title": "min.io",
+      "url": "https://www.min.io",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "MinIO is a high-performance, S3-compatible object storage platform built specifically for native Kubernetes deployments. Architected for enterprise private clouds, it delivers high-throughput storage for demanding data workloads, including AI training pipelines and distributed object analytics."
+    },
+    {
+      "title": "OpenEBS",
+      "url": "https://openebs.io",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "OpenEBS is an adaptable Container Attached Storage (CAS) system that transforms local node storage or cloud-attached disks into dedicated dynamic persistent volumes for stateful applications. Utilizing engines like Mayastor and LocalPV, it isolates I/O processing on a per-pod basis to deliver high-performance scalability."
+    },
+    {
+      "title": "Rook",
+      "url": "https://rook.io",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Rook acts as a production-hardened CNCF graduated storage orchestrator that natively embeds Ceph within Kubernetes. By managing disks, pools, and filesystems as declarative resources, Rook eliminates manual storage administration and bridges Kubernetes-native paradigms with high-availability bare metal storage."
+    },
+    {
+      "title": "VolSync 🌟",
+      "url": "https://github.com/backube/volsync",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 978,
+      "gh_license": "AGPL-3.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "VolSync is an open-source Kubernetes operator developed by Backube to orchestrate cross-cluster persistent volume data replication. Supporting engines like rsync, rclone, and restic, it delivers a platform-agnostic framework for executing disaster recovery policies."
+    },
+    {
+      "title": "openebs/zfs-localpv",
+      "url": "https://github.com/openebs/zfs-localpv",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 566,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The official OpenEBS CSI driver for ZFS-LocalPV. It dynamically provisions ZFS pools on local nodes, combining the exceptional performance of raw NVMe storage with ZFS capabilities like snapshots, clones, compression, and high integrity."
+    },
+    {
+      "title": "github.com/kubernetes-sigs: Local Persistence Volume Static Provisioner' 🌟",
+      "url": "https://github.com/kubernetes-sigs/sig-storage-local-static-provisioner",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 1211,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The official Kubernetes-SIGs repository for the local persistence static provisioner. It automates the creation of PVs for local disks, enabling database workloads to achieve raw, low-latency NVMe/SSD IOPS while retaining Kubernetes persistent storage abstractions."
+    },
+    {
+      "title": "openebs/lvm-localpv",
+      "url": "https://github.com/openebs/lvm-localpv",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 344,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An OpenEBS CSI driver designed for dynamic volume provisioning backed by local Logical Volume Manager (LVM) volume groups. It provides raw block or filesystem performance close to bare-metal hardware speed while offering features like snapshotting and size limits directly managed via Kubernetes native CRDs."
+    },
+    {
+      "title": "github.com/yandex-cloud: CSI for S3",
+      "url": "https://github.com/yandex-cloud/k8s-csi-s3",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 893,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LEGACY]"
+      ],
+      "summary": "An open-source CSI driver that allows mounting Amazon S3 object buckets directly as filesystems within Kubernetes pods using local FUSE drivers. This interface permits legacy applications expecting flat directory paths to consume S3 storage backends with minimal code refactoring."
+    },
+    {
+      "title": "SMB CSI Driver for Kubernetes",
+      "url": "https://github.com/kubernetes-csi/csi-driver-smb",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 676,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[DRP-RESILIENCE]",
+        "[LEGACY]"
+      ],
+      "summary": "A specialized CSI driver designed to dynamically provision and mount Server Message Block (SMB) shared directories into Kubernetes pods. This driver is essential for heterogeneous Windows/Linux container clusters and legacy corporate network attached storage (NAS) migrations."
+    },
+    {
+      "title": "openebs/dynamic-localpv-provisioner: Dynamic Kubernetes Local Persistent' Volumes",
+      "url": "https://github.com/openebs/dynamic-localpv-provisioner",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 208,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "An OpenEBS sub-project designed to provision Kubernetes local hostpath or raw block persistent volumes dynamically. This controller eliminates manual static volume definitions, allowing database applications to seamlessly run at native drive speed while relying on Kubernetes scheduling rules."
+    },
+    {
+      "title": "Kadalu",
+      "url": "https://github.com/kadalu/kadalu",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 752,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Kadalu is a lightweight, container-native storage solution that utilizes GlusterFS to orchestrate persistent volumes inside Kubernetes. It runs storage services inside application pods as microservices, offering a lightweight alternative to external GlusterFS cluster configurations."
+    },
+    {
+      "title": "libopenstorage/stork: Stork - Storage Operator Runtime for Kubernetes",
+      "url": "https://github.com/libopenstorage/stork",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 401,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Stork (Storage Operator Runtime for Kubernetes) is an open-source utility developed by Portworx to facilitate storage-aware scheduling and backup operations. It communicates with local storage nodes to ensure container workloads are scheduled on the exact physical hardware housing their replicated volumes."
+    },
+    {
+      "title": "Kubernetes Changed Block Tracking API - Beta Differences",
+      "url": "https://kubernetes.io/blog/2026/09/14/csi-changed-block-tracking-beta",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[BACKUP]",
+        "[CSI]",
+        "[DISASTER-RECOVERY]",
+        "[DRP-RESILIENCE]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[STORAGE]"
+      ],
+      "summary": "Details the architectural refinements of the Changed Block Tracking (CBT) API for CSI drivers as it reaches beta status. The API empowers backup vendors to perform highly efficient, incremental volume snapshots by querying exactly which storage blocks have mutated since the last checkpoint. Grounded evaluation highlights this as a game-changer for reducing RTO/RPO windows and minimizing cluster network saturation during massive stateful backups."
+    },
+    {
+      "title": "Kubernetes v1.37: Storage Version Migration Enabled by Default",
+      "url": "https://kubernetes.io/blog/2026/08/31/kubernetes-v1-37-storage-version-migration-ga",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[ETCD]",
+        "[KUBERNETES]",
+        "[LIFECYCLE-MANAGEMENT]",
+        "[STORAGE]"
+      ],
+      "summary": "Curator Insight highlights that the GA graduation of Storage Version Migration (SVM) in Kubernetes v1.37 fundamentally standardizes Day-2 etcd lifecycle management by natively handling API schema evolution. Grounded operational evidence indicates that SVM automates the background translation of stored API objects to their latest internal versions, eliminating the SRE toil of manual manifest extraction during major cluster upgrades. While enabling this default behavior incurs minor background API server load during active state migrations, the architectural trade-off yields zero-downtime control plane upgrades and robust storage consistency. This embedded mechanism is critical for sustaining automated, agentic release cycles across high-density cloud-native environments."
+    },
+    {
+      "title": "Kubernetes v1.37: Tracking When a PersistentVolumeClaim Was Last Used (Beta)",
+      "url": "https://kubernetes.io/blog/2026/09/21/kubernetes-v1-37-pvc-last-used-time",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COST-OPTIMIZATION]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[FINOPS]",
+        "[PVC]",
+        "[STORAGE]"
+      ],
+      "summary": "Introduces the beta graduation of PersistentVolumeClaimUnusedSinceTime in Kubernetes v1.37, enabling automated lifecycle management for orphaned storage assets. By tracking the exact timestamp a PVC was last actively mounted, FinOps teams can safely garbage-collect idle cloud volumes. This capability significantly curtails cloud storage waste and optimizes dynamic volume provisioning."
+    },
+    {
+      "title": "Spotlight on SIG Storage",
+      "url": "https://kubernetes.io/blog/2026/06/15/sig-storage-spotlight-2026",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CSI]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[LLM]",
+        "[SIG-STORAGE]",
+        "[STATEFUL]",
+        "[STORAGE]"
+      ],
+      "summary": "This official Kubernetes SIG Storage update outlines the 2026 roadmap for stateful workload orchestration, emphasizing advanced Container Storage Interface (CSI) capabilities and robust Day-2 data protection protocols. **Curator Insight**: As stateful AI platforms demand higher IOPS and fault tolerance, the SIG's focus on seamless storage integration directly supports high-availability vector databases and continuous LLM checkpointing. **Live Grounding**: Native Kubernetes storage primitives continue to evolve towards standardized, scalable data management, ensuring that cluster administrators can consistently bridge bare-metal performance with cloud-native resilience."
+    },
+    {
+      "title": "Red Hat Marketplace",
+      "url": "https://marketplace.redhat.com/sunset",
+      "year": "2024",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Originally a portal dedicated to discovering, buying, and provisioning certified operators and third-party software on OpenShift. While the standalone portal has transitioned, the actual operational flow has been assimilated directly into the internal OpenShift OperatorHub interface."
+    },
+    {
+      "title": "blog.devgenius.io: When K8s pods are stuck mounting large volumes",
+      "url": "https://blog.devgenius.io/when-k8s-pods-are-stuck-mounting-large-volumes-2915e6656cb8?gi=d73160878349",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for blog.devgenius.io: When K8s pods are stuck mounting large volumes covering Kubernetes Volumes in Kubernetes Storage (blog.devgenius.io)."
+    },
+    {
+      "title": "itnext.io: Highly Available NFS cluster in Kubernetes, a cloud vendor independent storage solution",
+      "url": "https://itnext.io/highly-available-nfs-cluster-in-kubernetes-a-cloud-vendor-independent-storage-solution-f9a314cfdfcc?gi=1b2b81ea6149",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Highly Available NFS cluster in Kubernetes, a cloud vendor independent storage solution covering Introduction in Kubernetes Storage (itnext.io)."
+    },
+    {
+      "title": "itnext.io: Kubernetes: PersistentVolume and PersistentVolumeClaim — an overview with examples",
+      "url": "https://itnext.io/kubernetes-persistentvolume-and-persistentvolumeclaim-an-overview-with-examples-3c5688222f99?gi=2690fa1938dc",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Kubernetes: PersistentVolume and PersistentVolumeClaim — an overview with examples covering Kubernetes Volumes in Kubernetes Storage (itnext.io)."
+    },
+    {
+      "title": "itnext.io: Resizing StatefulSet Persistent Volumes with zero downtime 🌟",
+      "url": "https://itnext.io/resizing-statefulset-persistent-volumes-with-zero-downtime-916ebc65b1d4?gi=6dc9b6f71f32",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Resizing StatefulSet Persistent Volumes with zero downtime 🌟 covering Kubernetes Volumes in Kubernetes Storage (itnext.io)."
+    },
+    {
+      "title": "itnext.io: State of Persistent Storage in K8s — A Benchmark",
+      "url": "https://itnext.io/state-of-persistent-storage-in-k8s-a-benchmark-77a96bb1ac29?gi=048a91313c0f",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: State of Persistent Storage in K8s — A Benchmark covering Cloud Native Storage Solutions in Kubernetes Storage (itnext.io)."
+    },
+    {
+      "title": "itnext.io: Temporary Storage for Kubernetes Pods",
+      "url": "https://itnext.io/temporary-storage-for-kubernetes-pods-f8330ad8db88?gi=9fd72ede5a10",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Temporary Storage for Kubernetes Pods covering Introduction in Kubernetes Storage (itnext.io)."
+    },
+    {
+      "title": "itnext.io: Using Rook On A K3s Cluster",
+      "url": "https://itnext.io/using-rook-on-a-k3s-cluster-8a97a75ba25e?gi=7dd9bf1069e5",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for itnext.io: Using Rook On A K3s Cluster covering Rook in Kubernetes Storage (itnext.io)."
+    },
+    {
+      "title": "dok.community: DoKC Data on Kubernetes",
+      "url": "https://dok.community",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The central hub for the Data on Kubernetes Community (DoKC), which advocates for running stateful microservices, operators, and relational databases directly inside Kubernetes. It gathers technical resources, patterns, and performance studies to validate production reliability. A leading organization defining stateful application architectures."
+    },
+    {
+      "title": "iomesh.com",
+      "url": "https://www.iomesh.com",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "IOMesh is an enterprise-oriented cloud-native storage product built to support high-throughput, latency-sensitive database workloads on Kubernetes. By pooling host storage assets and executing performance optimizations in user space, it aims to compete directly with proprietary SAN arrays."
+    },
+    {
+      "title": "kubernetes-csi.github.io",
+      "url": "https://kubernetes-csi.github.io",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The official documentation portal for the Kubernetes Container Storage Interface (CSI) specification. It is the definitive engineering reference for storage vendors developing pluggable drivers and platform architects designing interoperable container storage controllers."
+    },
+    {
+      "title": "kubestr.io",
+      "url": "https://kubestr.io",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Kubestr is an open-source CLI toolkit engineered to auto-discover, inspect, and benchmark persistent storage configurations within a Kubernetes cluster. By running in-cluster FIO test cases, it provides architects with validated throughput and latency metrics for active storage configurations."
+    },
+    {
+      "title": "linbit.com: LINSTOR - kubernetes persistent container storage",
+      "url": "https://linbit.com/kubernetes",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "LINSTOR is an open-source storage orchestration engine designed by LINBIT that coordinates block storage nodes using native Linux features like DRBD, LVM, and ZFS. It offers highly performant, low-overhead volume management, providing cluster architects with bare-metal storage speeds in Kubernetes."
+    },
+    {
+      "title": "Red Hat Ceph Storage",
+      "url": "https://ceph.io/en",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "Red Hat Ceph Storage is an enterprise product offering distributed block, file, and object storage coupled with multi-cloud data federation via NooBaa. It incorporates enterprise efficiency tools like global data compression, data deduplication, asynchronous multi-site replication, and strong encryption policies."
+    },
+    {
+      "title": "simplyblock: simplyblock.io",
+      "url": "https://simplyblock.io",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Simplyblock is a high-performance cloud storage platform engineered to optimize block-storage scaling in AWS and Kubernetes. Utilizing NVMe-over-Fabrics disaggregation, dynamic caching, and compression, it significantly lowers cloud storage expenses while keeping sub-millisecond access speeds."
+    },
+    {
+      "title": "linkedin.com/pulse: What are Kubernetes Persistent Volumes?",
+      "url": "https://www.linkedin.com/pulse/what-kubernetes-persistent-volumes-gyan-prakash-1f",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "A high-level overview explaining the conceptual purpose of Persistent Volumes. It targets business-minded platform engineers seeking to understand how storage decouples physical disk infrastructure from container runtime cycles."
+    },
+    {
+      "title": "OpenEBS Features and Benefits",
+      "url": "https://openebs.io/docs",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Comprehensive guide to OpenEBS Container Attached Storage (CAS) engine. Details how local volumes, Jiva, and Mayastor architectures allow teams to build highly resilient, dynamic persistent storage volumes directly using local disk pools. CNCF validation confirms OpenEBS's position as a robust storage framework for stateful microservices."
+    },
+    {
+      "title": "IBM Spectrum",
+      "url": "https://www.ibm.com/solutions",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "IBM Spectrum (now rebranded under IBM Storage) delivers enterprise-grade software-defined storage architectures tailored for highly demanding Kubernetes deployments. The portfolio provides integrated high-performance block, file, and object interfaces designed for secure backup, recovery, and dynamic persistent volume management in complex hybrid-cloud ecosystems."
+    },
+    {
+      "title": "spacelift.io: Kubernetes Persistent Volumes – Tutorial and Examples",
+      "url": "https://spacelift.io/blog/kubernetes-persistent-volumes",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "An extensive, step-by-step tutorial explaining the mechanics of Persistent Volumes, Persistent Volume Claims, and StorageClasses. It provides realistic configuration files, making it an excellent resource for production deployments."
+    },
+    {
+      "title": "adamtheautomator.com: Effortless Storage Management With Kubernetes PVC 🌟",
+      "url": "https://adamtheautomator.com/kubernetes-pvc",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "A step-by-step hands-on tutorial guiding users through configuring PersistentVolumeClaims (PVCs). It provides clear configuration patterns for provisioning, testing, and verifying that backend storage resources bind correctly."
+    },
+    {
+      "title": "armosec.io: Data Storage in Kubernetes",
+      "url": "https://www.armosec.io/blog/kubernetes-data-storage",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A security-minded primer on Kubernetes data storage mechanics. It outlines the core abstractions (PV, PVC, StorageClass) with a focus on data privacy, encryption at rest, and securing access control permissions within multi-tenant clusters."
+    },
+    {
+      "title": "blocksandfiles.com: Kubernetes storage: SmartX’s IOMesh beats Portworx, Longhorn and OpenEBS",
+      "url": "https://www.blocksandfiles.com/block/2021/08/05/kubernetes-storage-smartxs-iomesh-beats-portworx-longhorn-and-openebs/1617691",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A direct performance comparative study highlighting IOMesh outperforming established solutions like Portworx, Longhorn, and OpenEBS in IOPS and write latencies. It provides useful raw performance metrics for platform architects evaluating storage options for stateful cloud native applications."
+    },
+    {
+      "title": "blog.flant.com: Comparing Ceph, LINSTOR, Mayastor, and Vitastor storage performance in Kubernetes",
+      "url": "https://palark.com/blog/kubernetes-storage-performance-linstor-ceph-mayastor-vitastor",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A comprehensive performance comparison of storage systems like Ceph, LINSTOR, Mayastor, and Vitastor in Kubernetes environments. It provides precise raw data across synthetic block tests (FIO), representing a masterclass in storage performance validation."
+    },
+    {
+      "title": "blog.newrelic.com: Kubernetes Fundamentals, Part 5: Working with Kubernetes Volumes",
+      "url": "https://newrelic.com/blog/infrastructure-monitoring/how-to-use-kubernetes-volumes",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "A detailed New Relic platform tutorial detailing how Kubernetes Volumes function. It maps practical configurations from local directories up to persistent network volumes, helping engineers establish robust observability patterns around disk metrics."
+    },
+    {
+      "title": "danielmangum.com: K8s ASA: The Storage Interface",
+      "url": "https://danielmangum.com/posts/k8s-asa-the-storage-interface",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An elegant, lower-level examination of the interface boundary where Kubernetes hooks into system storage. It details the progression of in-tree storage volume plugins to the modern out-of-tree Container Storage Interface (CSI) protocol."
+    },
+    {
+      "title": "developers.redhat.com: How to maximize data storage for microservices and Kubernetes, Part 1: An introduction 🌟",
+      "url": "https://developers.redhat.com/articles/2021/08/11/how-maximize-data-storage-microservices-and-kubernetes-part-1-introduction",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Part one of a premium Red Hat series defining technical best practices for mapping microservices to underlying storage topologies. It highlights the strategic balance between raw database performance demands and the cloud-native flexibility of dynamic storage provisioning."
+    },
+    {
+      "title": "Digital Ocean: Kuberntes PVC ReadWriteMany access mode alternative",
+      "url": "https://www.digitalocean.com/community/questions/kuberntes-pvc-readwritemany-access-mode-alternative",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "This architectural guide details alternatives for resolving ReadWriteMany (RWX) volume constraints in environments like DigitalOcean that natively support only ReadWriteOnce (RWO) block storage. It outlines techniques for deploying in-cluster NFS servers or utilizing shared file systems like CephFS to bridge the storage access limitation."
+    },
+    {
+      "title": "dok.community: Data on Kubernetes 2021 Report",
+      "url": "https://dok.community/dokc-2021-report",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CASE STUDY]",
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "This classic report maps standard adoption trends of stateful workloads in containerized environments. It highlights performance, operations, and resource efficiency as key factors convincing enterprises to run workloads on native Kubernetes storage pools instead of external infrastructure."
+    },
+    {
+      "title": "ibm.com: Using Fio to Tell Whether Your Storage is Fast Enough for Etcd",
+      "url": "https://www.ibm.com/think/cloud",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[HYPERVISOR]"
+      ],
+      "summary": "Practical benchmarking guide using the `fio` utility to measure disk write latency, specifically validating physical storage readiness for critical Kubernetes Etcd backends. Outlines how high write latency triggers cluster-wide instability and master-node leader election failures. Crucial reading for systems administrators configuring bare-metal or hypervisor storage fabrics."
+    },
+    {
+      "title": "infoq.com: Best Practices for Running Stateful Applications on Kubernetes",
+      "url": "https://www.infoq.com/articles/kubernetes-stateful-applications",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An InfoQ blueprint consolidating real-world best practices for operating large-scale stateful applications. It stresses the architectural value of strict volume lifecycle separation, graceful backup policies, and resilient node anti-affinity configuration rules."
+    },
+    {
+      "title": "infoworld.com: Kubernetes object storage best practices",
+      "url": "https://www.infoworld.com/article/2269961/kubernetes-object-storage-best-practices.html",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An InfoWorld expert synthesis offering actionable guidelines on designing applications around object storage APIs instead of direct disk mounts. This approach enhances scaling metrics and simplifies geo-distributed cloud-native architectures."
+    },
+    {
+      "title": "iomesh.com: Outperforming Peer Products, IOMesh Takes Cloud Native Storage to the Next Level",
+      "url": "https://www.iomesh.com/blog/announcing_iomesh_preview",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An introductory release article for IOMesh, explaining how its cloud-native software-defined architecture delivers bare-metal storage speeds. It emphasizes optimized resource utilization, host pooling mechanics, and integrated security frameworks designed for container workloads."
+    }
+  ]
+}

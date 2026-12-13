@@ -109,9 +109,8 @@ jobs:
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
         with:
           path: .cache/plugin
-          key: mkdocs-plugin-cache-${{ runner.os }}-${{ hashFiles('mkdocs.yml', 'v2-mkdocs.yml') }}-${{ github.run_id }}
+          key: mkdocs-plugin-cache-${{ runner.os }}-${{ hashFiles('mkdocs.yml', 'v2-mkdocs.yml', 'docs/overrides/**') }}
           restore-keys: |
-            mkdocs-plugin-cache-${{ runner.os }}-${{ hashFiles('mkdocs.yml', 'v2-mkdocs.yml') }}-
             mkdocs-plugin-cache-${{ runner.os }}-
 
       # 1. Build V1 to temporary staging area

@@ -1,0 +1,674 @@
+{
+  "okf_version": "0.3",
+  "slug": "aws-serverless",
+  "title": "AWS Serverless",
+  "dimension": "Cloud Providers (Hyperscalers)",
+  "url": "https://nubenetes.com/aws-serverless/",
+  "resource_count": 48,
+  "fresh_2025_2026_count": 6,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[GUIDE]",
+    "[EMERGING]",
+    "[ENTERPRISE-STABLE]",
+    "[SERVERLESS]",
+    "[CASE STUDY]",
+    "[DE FACTO STANDARD]",
+    "[GPU]"
+  ],
+  "resources": [
+    {
+      "title": "aidansteele/secretsctx",
+      "url": "https://github.com/aidansteele/secretsctx",
+      "year": "2022",
+      "stars": 5,
+      "gh_stars": 0,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A Go-based runtime library designed to inject dynamic secrets from external storage layers directly into context-aware serverless pipelines. By managing runtime secret validation outside main configuration structures, it significantly reduces code complexity."
+    },
+    {
+      "title": "github.com/awslabs/specctl",
+      "url": "https://github.com/awslabs/specctl",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 258,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "A specialized security tool developed by AWS Labs to parse, extract, and map standard Kubernetes manifest objects or ECS task definitions directly into AWS infrastructure controls. Analyzes security and network isolation requirements."
+    },
+    {
+      "title": "Announcing AWS Lambda Web Functions",
+      "url": "https://aws.amazon.com/blogs/aws/announcing-aws-lambda-web-functions-for-fast-consistent-web-app-performance-anywhere",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EDGE-COMPUTING]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[LAMBDA]",
+        "[SERVERLESS]",
+        "[WEB-FUNCTIONS]"
+      ],
+      "summary": "Curator Insight: The evolution of serverless computing requires minimizing cold starts and optimizing edge delivery for latency-sensitive web apps. Live Grounding: AWS introduces Lambda Web Functions, a specialized compute variant optimized for rapid, consistent HTTP request processing without the overhead of standard Lambda payloads. This marks a critical architectural shift for building high-performance, edge-adjacent web architectures directly on AWS infrastructure."
+    },
+    {
+      "title": "Run a vLLM Server on HF Jobs in One Command",
+      "url": "https://huggingface.co/blog/vllm-jobs",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]",
+        "[INFERENCE]",
+        "[LLM-OPS]",
+        "[LLM]",
+        "[SERVERLESS]"
+      ],
+      "summary": "Hugging Face Jobs provides a streamlined method for deploying private, OpenAI-compatible vLLM endpoints with a single command on managed infrastructure. This pay-per-second serverless execution model eliminates the need for Kubernetes provisioning, making it highly optimal for batch generation, rapid evaluations, and CI/CD testing pipelines. The solution bridges the gap between local development and production-grade Inference Endpoints by offering transient, flexible compute resources."
+    },
+    {
+      "title": "See your serverless: introducing the Headlamp plugin for Knative",
+      "url": "https://kubernetes.io/blog/2026/06/25/headlamp-knative-plugin",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[HEADLAMP]",
+        "[KNATIVE]",
+        "[SERVERLESS]",
+        "[UI]"
+      ],
+      "summary": "The Knative plugin for Headlamp bridges the gap between serverless workload deployments and Kubernetes-native observability. Web grounding demonstrates that the integration allows engineers to visualize scale-to-zero metrics, traffic routing, and event-driven resources within a single cohesive dashboard. This visual capability significantly lowers the operational barrier to adopting serverless architectures on Kubernetes, streamlining debugging for ephemeral workloads."
+    },
+    {
+      "title": "AWS Lambda now supports GPU instances for Event Functions on Lambda Managed Instances",
+      "url": "https://aws.amazon.com/blogs/aws/aws-lambda-now-supports-gpu-instances-for-event-functions-on-lambda-managed-instances",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[LLM]"
+      ],
+      "summary": "Introduces serverless EC2 G-series GPU execution (G4dn, G5, G6, G6e) for OCI-packaged AWS Lambda Event Functions with curated vLLM/PyTorch/CUDA images and multi-request GPU sharing."
+    },
+    {
+      "title": "Run isolated sandboxes with full lifecycle control: AWS Lambda introduces MicroVMs",
+      "url": "https://aws.amazon.com/blogs/aws/run-isolated-sandboxes-with-full-lifecycle-control-aws-lambda-introduces-microvms",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Run isolated sandboxes with full lifecycle control: AWS Lambda introduces MicroVMs covering AWS Lambda in AWS Serverless (aws.amazon.com)."
+    },
+    {
+      "title": "AWS Lambda Limits",
+      "url": "https://docs.aws.amazon.com/lambda/latest/dg/gettingstarted-limits.html",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for AWS Lambda Limits covering Introduction in AWS Serverless (docs.aws.amazon.com)."
+    },
+    {
+      "title": "aws.plainenglish.io: Let's design a serverless ETL pipeline with AWS services",
+      "url": "https://aws.plainenglish.io/lets-design-a-serverless-etl-pipeline-with-aws-services-9ab88c95afd4?gi=43eba997dfd2",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for aws.plainenglish.io: Let's design a serverless ETL pipeline with AWS services covering Introduction in AWS Serverless (aws.plainenglish.io)."
+    },
+    {
+      "title": "blog.devops.dev: Deploying Awesome App on AWS Serverless Services — Step-by-Step Guide",
+      "url": "https://blog.devops.dev/deploying-awesome-app-on-aws-serverless-services-step-by-step-guide-54bc89e4d236?gi=de5362b73d03",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for blog.devops.dev: Deploying Awesome App on AWS Serverless Services — Step-by-Step Guide covering Introduction in AWS Serverless (blog.devops.dev)."
+    },
+    {
+      "title": "faun.pub: Serverless With Spring Boot & AWS Lambda",
+      "url": "https://faun.pub/serverless-with-spring-boot-aws-lambda-bc76c1de2b12?gi=11421b274b13",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for faun.pub: Serverless With Spring Boot & AWS Lambda covering Introduction in AWS Serverless (faun.pub)."
+    },
+    {
+      "title": "terrateam.io: AWS Lambda Function with Terraform",
+      "url": "https://stategraph.com/blog/aws-lambda-function-with-terraform?from=terrateam",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for terrateam.io: AWS Lambda Function with Terraform covering Introduction in AWS Serverless (stategraph.com)."
+    },
+    {
+      "title": "you can use Python with AWS Lambda",
+      "url": "https://docs.aws.amazon.com/lambda/latest/dg/python-package.html",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for you can use Python with AWS Lambda covering Introduction in AWS Serverless (docs.aws.amazon.com)."
+    },
+    {
+      "title": "Youtube channel: AWS Serverless",
+      "url": "https://www.youtube.com/channel/UC_vJsnqdpuEoRseFmlkHMkA",
+      "year": "2025",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "AWS's official developer video channel focusing on serverless systems design. Shares step-by-step engineering tutorials on EventBridge, Step Functions, and API Gateway optimization."
+    },
+    {
+      "title": "AWS Step Functions",
+      "url": "https://aws.amazon.com/step-functions",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A managed serverless orchestration service that simplifies state machine design for multi-step microservices. It coordinates complex distributed workflows, manages execution state, handles built-in retries, and integrates natively with over 200 AWS services to prevent deep nesting of Lambda functions."
+    },
+    {
+      "title": "How do I stop and start EC2 instances at regular intervals using AWS Lambda? (Video)",
+      "url": "https://repost.aws/knowledge-center/start-stop-lambda-eventbridge",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "An operational video walkthrough demonstrating serverless compute cost-reduction routines. Details how to coordinate AWS Lambda with EventBridge cron schedules to automate lifecycle actions for EC2 fleets."
+    },
+    {
+      "title": "aws.amazon.com: Understanding AWS Lambda scaling and throughput",
+      "url": "https://aws.amazon.com/blogs/compute/understanding-aws-lambda-scaling-and-throughput",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Breaks down AWS Lambda's concurrency allocation models, describing burst limits, provisioned concurrency, and account-wide throttling mechanisms. Essential for architects designing low-latency architectures under erratic user workloads."
+    },
+    {
+      "title": "Security Overview of AWS Lambda",
+      "url": "https://d1.awsstatic.com/whitepapers/Overview-AWS-Lambda-Security.pdf",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CASE STUDY]",
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The authoritative AWS security whitepaper detailing the multi-tenant isolation architectures of Firecracker microVMs. Explores IAM execution policies, VPC security group associations, and transport encryption controls."
+    },
+    {
+      "title": "theserverlessmindset.com: Choosing the Best Database for Your Serverless Project",
+      "url": "https://www.theserverlessmindset.com/p/best-serverless-database",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Provides a comprehensive comparison of serverless-friendly databases, covering DynamoDB, Aurora Serverless, Supabase, and PlanetScale. Focuses on scaling limits, execution connection limits, cold-start latency, and transactional suitability."
+    },
+    {
+      "title": "aws.amazon.com: New – Accelerate Your Lambda Functions with Lambda SnapStart",
+      "url": "https://aws.amazon.com/blogs/aws/new-accelerate-your-lambda-functions-with-lambda-snapstart",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Introduces AWS Lambda SnapStart, an optimization technique that dramatically reduces startup latency for Java runtimes by capturing and caching memory/disk snapshots of initialized microcontainers. Sub-second cold starts are achieved with minimal code changes."
+    },
+    {
+      "title": "aws.amazon.com: Scaling AWS Lambda permissions with Attribute-Based Access Control (ABAC)",
+      "url": "https://aws.amazon.com/blogs/compute/scaling-aws-lambda-permissions-with-attribute-based-access-control-abac",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Explores Attribute-Based Access Control (ABAC) strategies to scale AWS Lambda permission management in complex enterprise accounts. Uses resource tags and IAM policies to authorize Lambda actions, avoiding the overhead of managing extensive role definitions."
+    },
+    {
+      "title": "dashbird.io: 4 Tips for AWS Lambda Optimization for Production",
+      "url": "https://dashbird.io/blog/optimizing-aws-lambda-for-production",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Focuses on advanced optimization techniques for AWS Lambda in high-throughput environments. It covers cold start mitigation, memory provisioning tuning to balance cost and performance, connection pooling for databases, and leveraging structured execution logs for real-time observability."
+    },
+    {
+      "title": "Data Caching Across Microservices in a Serverless Architecture",
+      "url": "https://aws.amazon.com/blogs/architecture/data-caching-across-microservices-in-a-serverless-architecture",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Evaluates architectural strategies for distributed caching within serverless applications. It highlights the use of Amazon ElastiCache (Redis) and DynamoDB Accelerator (DAX) to alleviate performance bottlenecks, reduce database round-trips, and maintain low latency in ultra-elastic stateless execution environments."
+    },
+    {
+      "title": "deloitte.com: Fargate con EKS",
+      "url": "https://www.deloitte.com/es/es/services/consulting/blogs/todo-tecnologia/fargate-con-eks.html",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Evaluates using AWS Fargate with Amazon EKS to run serverless Kubernetes pods. Eliminates the overhead of configuring, patching, and scaling standard EC2 worker node pools, transferring structural management duties back to AWS."
+    },
+    {
+      "title": "dev.to/aws-builders: Introduction to AWS SAM (Serverless Application Model)",
+      "url": "https://dev.to/aws-builders/introduction-to-aws-sam-serverless-application-model-12oc",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An introduction to the AWS Serverless Application Model (SAM). Demonstrates how this declarative YAML framework extends CloudFormation, drastically simplifying the resource definition of REST APIs, databases, and scheduled execution scripts."
+    },
+    {
+      "title": "dev.to: Event driven architectures using AWS with example",
+      "url": "https://dev.to/aws-builders/event-driven-architectures-using-aws-with-example-3d2d",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Breaks down standard Event-Driven Architecture (EDA) paradigms, demonstrating asynchronous patterns utilizing AWS EventBridge, SQS, and Lambda. Illustrates decoupling domains to achieve maximum system scalability and operational tolerance."
+    },
+    {
+      "title": "dev.to: Go fast and reduce risk: using CDK to deploy your serverless applications on AWS",
+      "url": "https://dev.to/aws-builders/go-fast-and-reduce-risk-using-cdk-to-deploy-your-serverless-applications-on-aws-2i3k",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Explores the advantages of deploying AWS serverless architectures via the AWS Cloud Development Kit (CDK) over classic raw CloudFormation or SAM. Highlights object-oriented constructs, automated IAM policy generation, and multi-environment validation patterns."
+    },
+    {
+      "title": "dev.to: Manage webhooks at scale with AWS Serverless",
+      "url": "https://dev.to/aws-builders/manage-webhooks-at-scale-with-aws-serverless-fof",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Details a resilient cloud architecture designed to consume, validate, and process high-volume webhook traffic. Employs Amazon API Gateway to ingest requests, Amazon SQS to decouple workloads, and AWS Lambda to asynchronously process events, minimizing drop rates during traffic spikes."
+    },
+    {
+      "title": "element7.io: A Hidden Gem: Two Ways to Improve AWS Fargate Container Launch Times",
+      "url": "https://www.element7.io/2022/10/a-hidden-gem-two-ways-to-improve-aws-fargate-container-launch-times",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Uncovers performance mechanics to drastically reduce boot-up latency in AWS Fargate container instances. Examines optimizing image sizes using alpine/scratch structures and utilizing AWS's Seekable OCI (SOCI) lazy-loading framework."
+    },
+    {
+      "title": "freecodecamp.org: How to Setup a Basic Serverless REST API with AWS Lambda and API Gateway",
+      "url": "https://www.freecodecamp.org/news/how-to-setup-a-basic-serverless-backend-with-aws-lambda-and-api-gateway",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "A beginner-oriented walkthrough demonstrating the integration of Amazon API Gateway with AWS Lambda. Illustrates how to build an HTTP endpoint, configure CORS, parse incoming JSON request payloads, and return standardized JSON responses to a frontend client."
+    },
+    {
+      "title": "How to enforce user quota on AWS AppSync with Lambda Authorizer",
+      "url": "https://aws.amazon.com/blogs/mobile/how-to-enforce-user-quota-on-aws-appsync-with-lambda-authorizer",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Demonstrates how to design custom Lambda Authorizers for AWS AppSync (GraphQL) to implement rate-limiting, user tier quotas, and tenant-based isolation. Reduces compute strain by verifying credentials and quotas at the API edge."
+    },
+    {
+      "title": "infoworld.com: AWS Lambda kickstarts Java functions",
+      "url": "https://www.infoworld.com/article/2337529/aws-lambda-kickstarts-java-functions.html",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Discusses the architectural impacts of AWS Lambda SnapStart on Java microservices. Addresses how this feature shifts the paradigm for enterprise Java, making frameworks like Spring Boot and Quarkus viable alternatives for low-latency serverless operations."
+    },
+    {
+      "title": "Migrating a monolithic .NET REST API to AWS Lambda",
+      "url": "https://aws.amazon.com/blogs/compute/migrating-a-monolithic-net-rest-api-to-aws-lambda",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CASE STUDY]",
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Formulates a structured migration plan to convert a monolithic ASP.NET Core Web API into a serverless AWS Lambda execution environment. Evaluates the use of the Amazon.Lambda.AspNetCoreServer bridge, highlighting cold start profiling and memory management strategies."
+    },
+    {
+      "title": "Achieve up to 34% better price/performance with AWS Lambda Functions powered by AWS Graviton2 processor",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2021/09/better-price-performance-aws-lambda-functions-aws-graviton2-processor",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Documents the architectural benefits of running Lambda functions on ARM64-based Graviton2 processors. Demonstrates how compiled runtimes (Go, Rust) and interpreted runtimes (Node.js, Python) achieve superior cost-efficiency and reduced execution durations compared to traditional x86 architecture."
+    },
+    {
+      "title": "Amazon EFS with Amazon ECS and AWS Fargate – Part 1",
+      "url": "https://aws.amazon.com/es/blogs/containers/developers-guide-to-using-amazon-efs-with-amazon-ecs-and-aws-fargate-part-1",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "A detailed developer's guide showing how to mount elastic, multi-writer shared storage structures (Amazon EFS) onto transient AWS ECS containers running under AWS Fargate. Highly critical for migrating legacy workloads requiring stateful configurations."
+    },
+    {
+      "title": "aws.amazon.com: Operating Lambda: Understanding event-driven architecture – Part 1",
+      "url": "https://aws.amazon.com/blogs/compute/operating-lambda-understanding-event-driven-architecture-part-1",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "A foundational multi-part operational guide from AWS technical evangelists focusing on event-driven serverless architectures. Explores decoupled communication, idempotent execution, and event processing."
+    },
+    {
+      "title": "aws.amazon.com: Optimizing Lambda functions packaged as container images",
+      "url": "https://aws.amazon.com/es/blogs/compute/optimizing-lambda-functions-packaged-as-container-images",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Highly technical optimization guide for serverless containers. Focuses on cache warming, base image choices, and reducing multi-tier image footprints to minimize cold start latency."
+    },
+    {
+      "title": "dashbird.io: Deploying AWS Lambda with Docker Containers: I Gave it a Try and Here’s My Review",
+      "url": "https://dashbird.io/blog/deploying-aws-lambda-with-docker",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An engineering review of packaging and deploying AWS Lambda targets as OCI-compliant Docker containers. Analyzes cold-start impacts, image composition strategies, and orchestration workflow modifications."
+    },
+    {
+      "title": "Deploying AWS Lambda layers automatically across multiple Regions",
+      "url": "https://aws.amazon.com/blogs/compute/deploying-aws-lambda-layers-automatically-across-multiple-regions",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Provides an automation framework for replicating Lambda Layers across multiple geographical AWS regions. Ensures dependency consistency, reduces manual overhead in multi-region failover setups, and leverages CloudFormation and Step Functions for automated version control."
+    },
+    {
+      "title": "infoworld.com: Serverless computing with AWS Lambda, Part 1",
+      "url": "https://www.infoworld.com/article/2254500/serverless-computing-with-aws-lambda.html",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A foundational guide introducing AWS Lambda's core event-driven architecture, compute-on-demand scaling models, and pricing structures. It discusses cold start implications, resource allocation limits, and the initial shift away from persistent virtual machine infrastructure towards highly transient microservices."
+    },
+    {
+      "title": "Introducing AWS SAM Pipelines: Automatically generate deployment pipelines for serverless applications",
+      "url": "https://aws.amazon.com/blogs/compute/introducing-aws-sam-pipelines-automatically-generate-deployment-pipelines-for-serverless-applications",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "Introduces AWS SAM Pipelines, a feature within the Serverless Application Model CLI that auto-generates multi-stage CI/CD pipelines. It supports integration with Jenkins, GitLab, GitHub Actions, and Bitbucket, standardizing infrastructure-as-code deployment procedures across corporate accounts."
+    },
+    {
+      "title": "Issues to Avoid When Implementing Serverless Architecture with AWS Lambda",
+      "url": "https://aws.amazon.com/blogs/architecture/mistakes-to-avoid-when-implementing-serverless-architecture-with-lambda",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Identifies critical pitfalls in serverless system designs, including over-allocated memory tiers, synchronous Lambda chaining, and poor database connection reuse. Offers concrete architectural remediations like asynchronous message queuing and utilizing RDS Proxy for connection pooling."
+    },
+    {
+      "title": "Simplify CI/CD configuration for serverless applications and your favorite CI/CD system — Public Preview",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2021/07/simplify-ci-cd-configuration-serverless-applications-your-favorite-ci-cd-system-public-preview",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Explores AWS's expanded support for external CI/CD toolkits using SAM. It simplifies deployment templates, lowers barriers to multi-environment promotions, and enables secure AWS credential management using OpenID Connect (OIDC) with major git repository providers."
+    },
+    {
+      "title": "tutorialsdojo.com: Real-time Monitoring of 5XX Errors using AWS Lambda, CloudWatch Logs and Slack",
+      "url": "https://tutorialsdojo.com/real-time-monitoring-of-5xx-errors-using-aws-lambda-cloudwatch-logs-slack",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Provides an implementation guide for parsing AWS CloudWatch logs in real-time. Leverages subscription filters and Lambda to extract system-level 5XX errors, instantly routing rich-formatted exception payloads directly to Slack webhooks for rapid operational triage."
+    },
+    {
+      "title": "cloudonaut.io: Serverless Hybrid Cloud: Accessing an API Gateway via VPN or Direct Connect",
+      "url": "https://cloudonaut.io/serverless-hybrid-cloud-accessing-an-api-gateway-via-vpn-or-direct-connect",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An engineering case study showcasing how to securely route public API Gateway requests into localized networks via VPN tunnels or Direct Connect links. Details complex hybrid serverless network setups."
+    },
+    {
+      "title": "Deploy Machine Learning Pipeline on AWS Fargate",
+      "url": "https://www.kdnuggets.com/2020/07/deploy-machine-learning-pipeline-aws-fargate.html",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GPU]",
+        "[GUIDE]"
+      ],
+      "summary": "Describes deploying modular machine learning pipeline tasks onto AWS Fargate containers. Demonstrates cost savings from using serverless container architectures instead of maintaining idle GPU/CPU virtual machine clusters for inference engines."
+    },
+    {
+      "title": "Using Amazon EFS for AWS Lambda in your serverless applications",
+      "url": "https://aws.amazon.com/blogs/compute/using-amazon-efs-for-aws-lambda-in-your-serverless-applications",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Detailed implementation pattern describing how to mount Amazon Elastic File System (EFS) onto serverless Lambda functions. This unlocks local high-performance file sharing, and heavy workload storage operations."
+    },
+    {
+      "title": "AWS Lambda, Echo, and the Future of Cloud Automation",
+      "url": "https://www.logicworks.net/blog/2016/01/aws-lambda-echo-cloud-automation",
+      "year": "2016",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A historical analysis of voice automation and early event-driven serverless architectures using AWS Lambda alongside smart devices. Serves as a reference for evolutionary IoT and API integration models."
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "okf_version": "0.3",
+  "slug": "pulumi",
+  "title": "Pulumi",
+  "dimension": "Hardened Infrastructure",
+  "url": "https://nubenetes.com/pulumi/",
+  "resource_count": 21,
+  "fresh_2025_2026_count": 6,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[GUIDE]",
+    "[LEGACY]",
+    "[EMERGING]"
+  ],
+  "resources": [
+    {
+      "title": "How FIPS led to leaner container images for everyone",
+      "url": "https://www.pulumi.com/blog/fips-images-ga",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Engineering deep-dive on shipping four generally available FIPS 140 container images for self-hosted Pulumi Cloud and runners by migrating to Go cryptographic modules and distroless bases."
+    },
+    {
+      "title": "Least privilege by default: what's new in Pulumi Cloud RBAC",
+      "url": "https://www.pulumi.com/blog/pulumi-cloud-rbac-least-privilege-by-default",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Overhaul of Pulumi Cloud access control introducing restricted-by-default permission mode, dedicated service principals for automation, single-stack sharing, and three built-in roles."
+    },
+    {
+      "title": "pulumi/kube2pulumi",
+      "url": "https://github.com/pulumi/kube2pulumi",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": 107,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[LEGACY]"
+      ],
+      "summary": "Open-source command-line tool designed to convert static Kubernetes YAML templates or dynamically generated Helm outputs directly into isomorphic, compilable Pulumi configurations."
+    },
+    {
+      "title": "pulumi.com: Convert Your Terraform to Pulumi",
+      "url": "https://www.pulumi.com/docs/iac/guides/migration/migrating-to-pulumi/from-terraform",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and architectural reference for pulumi.com: Convert Your Terraform to Pulumi in the Pulumi ecosystem (pulumi.com)."
+    },
+    {
+      "title": "pulumi.com: Running Containers on ECS Fargate",
+      "url": "https://www.pulumi.com/dev/examples/aws-ts-hello-fargate",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and architectural reference for pulumi.com: Running Containers on ECS Fargate in the Pulumi ecosystem (pulumi.com)."
+    },
+    {
+      "title": "Pulumi",
+      "url": "https://www.pulumi.com",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Pulumi is an industry-leading infrastructure-as-code platform enabling multi-cloud resource provisioning through standard programming languages. It provides rich testing utilities, compiler-driven schema safety, and scalable cloud state backends."
+    },
+    {
+      "title": "Pulumi VS Terraform",
+      "url": "https://www.pulumi.com/docs/iac/comparisons/terraform",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A granular comparison detailing architectural differences between Pulumi's language-native, dynamic resource instantiation model and Terraform's static, declarative HCL configurations."
+    },
+    {
+      "title": "pulumi.com: From Kubernetes or Helm YAML",
+      "url": "https://www.pulumi.com/docs/iac/guides/migration/migrating-to-pulumi/from-kubernetes",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "Technical conversion guide outlining methodologies to translate legacy, static Kubernetes YAML definitions or complex Helm charts directly into expressive, compilable Pulumi programs."
+    },
+    {
+      "title": "Pulumi Cloud Providers",
+      "url": "https://www.pulumi.com/registry/packages",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "The central registry portal hosting official Pulumi cloud infrastructure providers. Enables multi-cloud platform declaration (AWS, Kubernetes, Azure, GCP) using modern programming languages, supporting highly parameterized microservice deployments."
+    },
+    {
+      "title": "build5nines.com: Beginner’s Guide to Pulumi CI/CD Pipelines",
+      "url": "https://build5nines.com/beginners-guide-to-pulumi-ci-cd-pipelines",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Technical guide outlining automated PR validations, policy-as-code evaluations, and deployment promotions utilizing GitHub Actions and Pulumi CLI integration."
+    },
+    {
+      "title": "octopus.com: Create an AKS Cluster with Pulumi and Octopus Deploy",
+      "url": "https://octopus.com/blog/pulumi-and-aks-with-octopus-deploy",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Detailed enterprise deployment case study highlighting the instantiation of Azure Kubernetes Service (AKS) clusters via Pulumi code coupled with Octopus Deploy continuous release orchestrations."
+    },
+    {
+      "title": "packetswitch.co.uk: Terraform is Good, but I Like Pulumi",
+      "url": "https://www.packetswitch.co.uk/terraform-is-good-but-i-like-pulumi",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A platform practitioner's case study demonstrating the developer experience advantages of using Pulumi over Terraform, specifically praising testability and modular software abstractions."
+    },
+    {
+      "title": "pulumi.com: Observability with Infrastructure as Code",
+      "url": "https://www.pulumi.com/blog/observability-with-infrastructure-as-code",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Architectural guide explaining how to integrate observability tooling, health checks, and tracing sidecars dynamically during the code-driven resource compilation phase inside Pulumi pipelines."
+    },
+    {
+      "title": "travis.media: Pulumi Tutorial: Automate Kubernetes Deployments and Operations with this Complete Guide",
+      "url": "https://travis.media/blog/pulumi-tutorial-automate-kubernetes-operations",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "End-to-end tutorial detailing the programmatic definition of namespaces, ingress controllers, replicas, and pod affinity rules inside target Kubernetes environments using Pulumi's type-safe bindings."
+    },
+    {
+      "title": "devops.com: Pulumi Moves to Automate Cloud Infrastructure Provisioning",
+      "url": "https://devops.com/pulumi-moves-to-automate-cloud-infrastructure-provisioning",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Analysis of Pulumi's automated delivery engines, evaluating the platform's features for removing configuration drift and synchronizing cluster models with git-managed repositories."
+    },
+    {
+      "title": "pulumi.com: Announcing Pulumi 3.0",
+      "url": "https://www.pulumi.com/blog/pulumi-3-0",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Launch review of Pulumi 3.0, introducing compiled packages across languages, automated code converters, and optimized state management layers to accelerate platform engineering."
+    },
+    {
+      "title": "pulumi.com: Announcing the Pulumi REST API",
+      "url": "https://www.pulumi.com/blog/pulumi-rest-api",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical briefing on the Pulumi REST API, enabling software engineering organizations to programmatically trigger, query, and govern cloud deployments directly from custom developer platforms."
+    },
+    {
+      "title": "pulumi.com: From Terraform to Infrastructure as Software",
+      "url": "https://www.pulumi.com/blog/from-terraform-to-infrastructure-as-software",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A thought leadership piece arguing for the transition from static declarative configuration syntax (HCL) to real-time compilable Infrastructure as Software (IAS) via Pulumi."
+    },
+    {
+      "title": "siliconangle.com: Pulumi’s new registry aims to ease sharing and reusing cloud infrastructure building blocks",
+      "url": "https://siliconangle.com/2021/10/18/pulumis-new-registry-makes-easy-share-reuse-cloud-infrastructure-building-blocks",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Detailed insight into the launch of the Pulumi Registry, a public marketplace supporting modular package sharing and reusability of multi-cloud components across diverse language boundaries."
+    },
+    {
+      "title": "thenewstack.io: The Next Step after DevOps and GitOps Is Cloud Engineering, Pulumi Says",
+      "url": "https://thenewstack.io/the-next-step-after-devops-and-gitops-is-cloud-engineering-pulumi-says",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "A foundational examination of the shift from legacy DevOps models to full Cloud Engineering. Highlights how Pulumi bridges application development and infrastructure via standardized code workflows."
+    },
+    {
+      "title": "thenewstack.io: Pulumi Releases a Kubernetes Operator",
+      "url": "https://thenewstack.io/pulumi-releases-a-kubernetes-operator",
+      "year": "2020",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Product launch overview of the Pulumi Kubernetes Operator, showing how platform engineers can configure GitOps style synchronization between Git repositories and active cloud infrastructure."
+    }
+  ]
+}

@@ -1,0 +1,462 @@
+{
+  "okf_version": "0.3",
+  "slug": "neoclouds-europe",
+  "title": "European Neoclouds & Country AI Factories",
+  "dimension": "Neoclouds & GPU AI Clouds",
+  "url": "https://nubenetes.com/neoclouds-europe/",
+  "resource_count": 30,
+  "fresh_2025_2026_count": 30,
+  "top_tags": [
+    "[EMERGING]",
+    "[GPU]",
+    "[SOVEREIGN-EU]",
+    "[NEOCLOUD]",
+    "[HYPERVISOR]",
+    "[LLM]"
+  ],
+  "resources": [
+    {
+      "title": "Aruba Cloud (Global Cloud Data Centers)",
+      "url": "https://www.arubacloud.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Italy's flagship cloud and trust-services provider operating Tier IV hyper-efficient campuses near Milan (Ponte San Pietro) and Rome with Italian ACN QC3 and AI3 sovereign qualifications for public administration and regulated enterprises."
+    },
+    {
+      "title": "atNorth Nordic High-Density AI Data Centers",
+      "url": "https://atnorth.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[NEOCLOUD]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Pan-Nordic Neocloud-ready AI data center platform across Iceland, Sweden, Finland, and Denmark delivering hydroelectric liquid cooling and PUE below 1.2."
+    },
+    {
+      "title": "BSC MareNostrum 5 and Barcelona AI Factory",
+      "url": "https://www.bsc.es/research-and-development/ai-factory",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Spanish EuroHPC AI Factory at Barcelona Supercomputing Center providing NVIDIA H100 capacity and open multilingual European foundation models (ALIA/Salamandra)."
+    },
+    {
+      "title": "Civo Sovereign AI and Kubernetes (UK)",
+      "url": "https://www.civo.com/ai",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "UK developer-first Neocloud delivering NCSC-aligned sovereign GPU compute and RelaxAI hosting without hyperscaler egress fees or multi-year lock-in."
+    },
+    {
+      "title": "Cloud&Heat German Green Sovereign Cloud",
+      "url": "https://www.cloudandheat.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[HYPERVISOR]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Dresden-based German sovereign OpenStack cloud and direct hot-water liquid-cooled AI compute operator designed for ultra-low PUE heat reuse and zero hyperscaler lock-in."
+    },
+    {
+      "title": "CSCS Alps Supercomputer (Lugano Switzerland)",
+      "url": "https://www.cscs.ch/computers/alps",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Swiss National Supercomputing Centre flagship NVIDIA Grace Hopper (GH200) system powering sovereign Swiss climate, biomedical, and open-weight AI research (Swiss AI Initiative)."
+    },
+    {
+      "title": "DATA4 Madrid Campus",
+      "url": "https://www.data4group.com/en",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "European data center operator (Alcobendas and San Agustin de Guadalix, Madrid) delivering high-density Tier III+ sovereign wholesale and retail colocation with 100% renewable PPA options."
+    },
+    {
+      "title": "EuroHPC JU AI Factories Initiative",
+      "url": "https://eurohpc-ju.europa.eu/ai-factories_en",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "European Union federated program upgrading pan-European supercomputers (BSC Barcelona, CINECA DAMA Bologna, JUPITER Juelich, LUMI Kajaani) into accessible startup and SME AI Factories."
+    },
+    {
+      "title": "evroc: European Sovereign Hyperscale Cloud Initiative",
+      "url": "https://evroc.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Stockholm-headquartered initiative engineering high-security, sustainable European hyperscale cloud and AI data center regions exclusively under EU jurisdiction."
+    },
+    {
+      "title": "Exoscale Swiss and European GPU Cloud",
+      "url": "https://www.exoscale.com/gpu",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Lausanne-headquartered cloud provider (A1 Telekom Austria Group) offering FINMA/GDPR-compliant NVIDIA GPU VMs and SKS Kubernetes across Switzerland and Austria."
+    },
+    {
+      "title": "Gcore AI Infrastructure (Luxembourg HQ)",
+      "url": "https://gcore.com/cloud/ai-gpu",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "European edge and GPU inference Neocloud headquartered in Luxembourg delivering low-latency H100/L40S Everywhere Inference PoPs and Bare Metal AI pods across Europe."
+    },
+    {
+      "title": "Green Mountain Hydro-Powered Data Centers (Norway and UK)",
+      "url": "https://greenmountain.no",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "World-renowned Norwegian ultra-low-PUE colocation operator running fjord-cooled and 100% hydro-powered AI and sovereign enterprise data centers (Stavanger, Rjukan, Oslo)."
+    },
+    {
+      "title": "IONOS GPU Server and AI Cloud (Germany and EU)",
+      "url": "https://www.ionos.com/servers/gpu-server",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "BSI C5-aligned German cloud provider offering sovereign GPU hosting and open-weight AI inference in German facilities (United Internet Group, parent of Arsys Spain)."
+    },
+    {
+      "title": "Isambard-AI National Supercomputing Documentation (UK)",
+      "url": "https://docs.isambard.ac.uk",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Official technical documentation for Britain's 5,448-GPU NVIDIA GH200 national AI supercomputer hosted by the University of Bristol."
+    },
+    {
+      "title": "Juelich Supercomputing Centre: JUPITER Exascale AI",
+      "url": "https://www.fz-juelich.de/en/jsc/systems/supercomputers/jupiter",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Europe's first exascale EuroHPC supercomputer at Forschungszentrum Juelich featuring nearly 24,000 NVIDIA GH200 Grace Hopper Superchips to power sovereign European AI foundation model training."
+    },
+    {
+      "title": "Leafcloud: Dutch Sustainable Heat-Reuse Cloud",
+      "url": "https://www.leaf.cloud",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[HYPERVISOR]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Amsterdam green sovereign Kubernetes and OpenStack cloud placing distributed GPU and compute nodes directly inside urban buildings for residential heating reuse."
+    },
+    {
+      "title": "LUMI Pre-Exascale Supercomputer (CSC Kajaani Finland)",
+      "url": "https://lumi-supercomputer.eu",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "One of Europe's cleanest pre-exascale EuroHPC supercomputers in Kajaani powered 100% by hydroelectricity with waste heat exported directly to the local municipal district heating grid."
+    },
+    {
+      "title": "Merlin-Edged Zero-Water Liquid-Cooled AI Campuses (Spain)",
+      "url": "https://edged.es",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "High-density liquid-cooled Spanish and European data centers across Madrid-Getafe, Barcelona, and Bilbao-Arasur built for 100+ kW NVIDIA GB200 AI Neocloud pods."
+    },
+    {
+      "title": "Mistral AI Sovereign Frontier Models",
+      "url": "https://mistral.ai",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[LLM]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Paris-based European AI champion delivering open-weight (Mistral/Mixtral/Codestral) and enterprise models optimized for self-hosted Kubernetes vLLM and European sovereign cloud AI endpoints."
+    },
+    {
+      "title": "Nebius Managed Kubernetes for GPU (MK8s)",
+      "url": "https://nebius.com/compute/kubernetes",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Turnkey Kubernetes control plane integrated with NVIDIA InfiniBand RDMA, GPU Operator, shared Lustre-class filesystems, and official Terraform provisioning."
+    },
+    {
+      "title": "Nebius Sovereign AI Cloud (Amsterdam HQ)",
+      "url": "https://nebius.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "European-headquartered AI hyperscaler operating massive InfiniBand-interconnected NVIDIA H100, H200, and Blackwell B200 superclusters in Finland and France with Kubernetes (MK8s), Slurm, and Sovereign S3 storage."
+    },
+    {
+      "title": "Northern Data Group and Taiga Cloud (Frankfurt)",
+      "url": "https://www.taigacloud.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Frankfurt-headquartered European Neocloud operating massive 100% renewable-powered NVIDIA H100/H200 and liquid-cooled GPU clusters across Northern Europe."
+    },
+    {
+      "title": "Nscale Sovereign AI Cloud (UK and Europe)",
+      "url": "https://nscale.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "UK-headquartered vertically integrated Neocloud operating renewable liquid-cooled NVIDIA H100/B200 AI factories across Europe, the UK, and North America."
+    },
+    {
+      "title": "OVHcloud Public Cloud AI Training",
+      "url": "https://www.ovhcloud.com/en/public-cloud/ai-training",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "French sovereign cloud and AI training suite pairing GDPR/SecNumCloud-aligned data centers with zero egress fees and Managed Kubernetes GPU worker pools."
+    },
+    {
+      "title": "Regolo.ai (Seeweb Sovereign Inference Cloud)",
+      "url": "https://regolo.ai",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Italian-hosted sustainable AI inference platform delivering OpenAI-compatible open-weight endpoints running exclusively on renewable European GPUs with zero US data transit."
+    },
+    {
+      "title": "Scaleway GPU Cloud (Paris / Iliad Group)",
+      "url": "https://www.scaleway.com/en/gpu-instances",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Leading French Neocloud offering H100 SXM5, L40S, and Blackwell GPU nodes integrated natively with Kapsule Kubernetes and Terraform (`scaleway/scaleway`)."
+    },
+    {
+      "title": "Scaleway Serverless Generative APIs",
+      "url": "https://www.scaleway.com/en/generative-apis",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "European-hosted OpenAI-compatible serverless inference endpoints running open-weight Mistral, Llama, and DeepSeek models inside French data centers with GDPR and EU AI Act compliance."
+    },
+    {
+      "title": "Seeweb Cloud and GPU AI Infrastructure",
+      "url": "https://www.seeweb.it/en",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Independent Italian cloud and data center pioneer specializing in NVIDIA H100/L40S/A100 GPU clusters, Kubernetes, sovereign AI inference, and zero hyperscaler egress traps."
+    },
+    {
+      "title": "Verda (formerly DataCrunch) Nordic Sovereign GPU Neocloud",
+      "url": "https://verda.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "Helsinki-headquartered European AI Neocloud operating 100% renewable-powered NVIDIA H100, H200, and Blackwell B200 InfiniBand clusters across Finland and Iceland under EU jurisdiction."
+    },
+    {
+      "title": "Verne High-Intensity Compute Campuses",
+      "url": "https://www.verneglobal.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[GPU]"
+      ],
+      "summary": "Icelandic and Nordic supercomputing colocation specialist running gigawatt-scale liquid-cooled bare-metal GPU fabrics on geothermal and hydro power."
+    }
+  ]
+}

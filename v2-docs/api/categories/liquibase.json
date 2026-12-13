@@ -1,0 +1,158 @@
+{
+  "okf_version": "0.3",
+  "slug": "liquibase",
+  "title": "Liquibase",
+  "dimension": "Hardened Infrastructure",
+  "url": "https://nubenetes.com/liquibase/",
+  "resource_count": 11,
+  "fresh_2025_2026_count": 1,
+  "top_tags": [
+    "[COMMUNITY-TOOL]",
+    "[DE FACTO STANDARD]"
+  ],
+  "resources": [
+    {
+      "title": "bytebase/bytebase",
+      "url": "https://github.com/bytebase/bytebase",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": 14143,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Open-source, web-based database schema change and collaboration tool engineered for DevOps teams and DBAs. Features GitOps-driven workflow mechanics, automated visual SQL review, and centralized security compliance policies to govern multi-engine environments."
+    },
+    {
+      "title": "liquibase.org",
+      "url": "https://www.liquibase.com/community",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and architectural reference for liquibase.org in the Liquibase ecosystem (liquibase.com)."
+    },
+    {
+      "title": "liquibase.org: Liquibase vs. Flyway",
+      "url": "https://www.liquibase.com/liquibase-vs-flyway",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A detailed evaluation of the architectural trade-offs between Liquibase and Flyway. This resource explores Liquibase's multi-database abstraction layers (XML, YAML, JSON) alongside Flyway's developer-focused, SQL-first approach, explaining their impact on continuous delivery pipelines and database schema version control."
+    },
+    {
+      "title": "martinfowler.com",
+      "url": "https://martinfowler.com/articles/evodb.html",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A seminal essay on evolutionary database architectures. Highlights methods for treating database schemas as declarative code, versioning migrations, and automating data migrations safely inside unified application delivery pipelines."
+    },
+    {
+      "title": "docs.planetscale.com: The PlanetScale workflow 🌟",
+      "url": "https://planetscale.com/docs/vitess/best-practices",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Documentation outlining the schema migration workflow in PlanetScale, powered by Vitess. Introduces non-blocking schema changes and deployment branches, enabling developers to modify production databases without locking tables or causing downtime."
+    },
+    {
+      "title": "piotrminkowski.com: Blue-green deployment with a database on Kubernetes 🌟",
+      "url": "https://piotrminkowski.com/2021/02/18/blue-green-deployment-with-a-database-on-kubernetes",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical blueprint demonstrating blue-green deployments on Kubernetes for applications bound to transactional databases. Explores state synchronization, schema compatibility, and traffic routing mechanisms to prevent transaction loss during rolling updates."
+    },
+    {
+      "title": "dzone: Build a Spring Boot App With Flyway and Postgres",
+      "url": "https://dzone.com/articles/build-a-spring-boot-app-with-flyway-and-postgres",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for dzone: Build a Spring Boot App With Flyway and Postgres covering Flyway in Liquibase (dzone.com)."
+    },
+    {
+      "title": "dzone: Executing Liquibase: 3 Use Cases",
+      "url": "https://dzone.com/articles/executing-liquibase-3-use-cases",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and architectural reference for dzone: Executing Liquibase: 3 Use Cases in the Liquibase ecosystem (dzone.com)."
+    },
+    {
+      "title": "dzone: Introduction to Liquibase and Managing Your Database Source Code",
+      "url": "https://dzone.com/articles/introduction-to-liquibase-and-managing-your-databa",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and architectural reference for dzone: Introduction to Liquibase and Managing Your Database Source Code in the Liquibase ecosystem (dzone.com)."
+    },
+    {
+      "title": "dzone: Managing Your Database With Liquibase and Gradle",
+      "url": "https://dzone.com/articles/managing-your-database-with-liquibase-and-gradle",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and architectural reference for dzone: Managing Your Database With Liquibase and Gradle in the Liquibase ecosystem (dzone.com)."
+    },
+    {
+      "title": "Flyway",
+      "url": "https://www.red-gate.com/products/flyway/community",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for Flyway covering Flyway in Liquibase (red-gate.com)."
+    }
+  ]
+}
