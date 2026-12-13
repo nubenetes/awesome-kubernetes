@@ -1,7 +1,7 @@
 """Dedicated Visual Architecture Blueprints catalog extractor & gallery renderer.
 
 Extracts structured metadata for all Visual Architecture Blueprints curated in
-``v2-docs/index.md`` (57 original vector SVG blueprints across 7 balanced
+``v2-docs/index.md`` (original vector SVG blueprints across balanced
 domain tracks) so Nubenetes can power:
 1. Interactive filterable ``v2-docs/blueprints.md`` (``/blueprints/``)
 2. Machine-readable ``v2-docs/api/blueprints.json`` (OKF v0.3)
