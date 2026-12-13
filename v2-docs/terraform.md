@@ -121,70 +121,68 @@ module "virtual_network" {
 
 ## Architectural Blueprint: Multi-Region Azure Terraform and Azure DevOps — Simulated Stacks, Dual-Repo Lineage and azurerm v4 Modernization
 
-!!! info "Paired Case Study: Live-Tested 2023 Enterprise Baseline vs. 2026 Agentic PoC (`azurerm v4` and Simulated Stacks)"
-    This dual-repository case study pairs **[`nubenetes/terraform-azure-devops`](https://github.com/nubenetes/terraform-azure-devops)** — a **human-crafted, live-tested (`2023`) enterprise Azure codebase** spanning `Shared-Infra`, multi-pool `AKS`, `App-Core`, `App-Catalog`, `App-Users`, `Integration-Service`, and Day-2 Terraform state recovery — with its 2026 AI-modernized sibling **[`nubenetes/terraform-azure-devops-agentic`](https://github.com/nubenetes/terraform-azure-devops-agentic)** (**explicitly UNTESTED against a live Azure subscription**, designed as a breaking-upgrade PoC for `Terraform >= 1.9`, [`azurerm ~> 4.0`](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs), [`azuread v3.x` Graph v1.0](https://registry.terraform.io/providers/hashicorp/azuread/latest/docs), secretless `TF_VAR_` OIDC auth, [`ManualValidation@0`](https://learn.microsoft.com/en-us/azure/devops/pipelines/tasks/reference/manual-validation-v0), and **Simulated Stacks vs. HCP Terraform Stacks**).
+!!! info "Paired Case Study: Live-Tested v1.8.13 Baseline vs. v2.5.0-agentic CAF &amp; WAF Dec 2026 Blueprint (Zero AVM)"
+    This dual-repository case study pairs **[`nubenetes/terraform-azure-devops`](https://github.com/nubenetes/terraform-azure-devops)** (`v1.8.13` **human-crafted, live-tested enterprise Azure codebase** across `Shared-Infra`, multi-pool `AKS`, `App-Core`, `App-Catalog`, `App-Users`, `Integration-Service`, and Day-2 state recovery) with its **December 2026 agentic evolution** **[`nubenetes/terraform-azure-devops-agentic`](https://github.com/nubenetes/terraform-azure-devops-agentic)** (**[`v2.5.0-agentic`](https://github.com/nubenetes/terraform-azure-devops-agentic/releases/tag/v2.5.0-agentic)** — **offline-validated across `10/10` Terraform `1.15.6` roots and `6/6` native `terraform test` suites, yet explicitly UNTESTED against a live Azure subscription**). Engineered via **Google Antigravity** (`Gemini 3.8 Flash` initial generation → `Gemini 4 Carbon` &amp; `Gemini 4 Hydrogen` deep remediation and architecture uplift), `v2.5.0-agentic` delivers full **Microsoft CAF December 2026** and **5-Pillar Azure Well-Architected Framework December 2026 + L7 WAF v2** compliance using **100% sovereign in-house `./modules/*` (zero AVM)** alongside **5 Master Lifecycle Pipelines (`00`..`04`)** spanning Day-0 Bootstrap through Day-2 SRE Drift and Lock-Safe Decommission.
 
 <center markdown="1">
 
-[![Multi-Region Azure Terraform and Azure DevOps — Simulated Stacks, Dual-Repo Lineage and azurerm v4 Modernization by Nubenetes](/images/nubenetes_azure_terraform_simulated_stacks_modernization.svg)](/images/nubenetes_azure_terraform_simulated_stacks_modernization.svg)
+[![Multi-Region Azure Terraform and Azure DevOps — CAF/WAF Dec 2026, Simulated Stacks, Dual-Repo Lineage and Full Lifecycle Pipelines by Nubenetes](/images/nubenetes_azure_terraform_simulated_stacks_modernization.svg)](/images/nubenetes_azure_terraform_simulated_stacks_modernization.svg)
 
 </center>
 
-### Dual-Repo Lineage and Remaining 2026 CAF and AVM Modernization Deltas
+### Dual-Repo Lineage, CAF and WAF December 2026 Compliance (Zero AVM) and Live-Tenant Frontier
 
-| Architectural Area | `nubenetes/terraform-azure-devops` (`2023` Live Baseline) | `nubenetes/terraform-azure-devops-agentic` (`2026` PoC) | Full 2026 Azure CAF / AVM Target Evolution |
+| Architectural Area | `nubenetes/terraform-azure-devops` (`v1.8.13` Live Baseline) | `nubenetes/terraform-azure-devops-agentic` (`v2.5.0-agentic` CAF/WAF Blueprint) | Next Live-Tenant &amp; Platform Evolution |
 | :--- | :--- | :--- | :--- |
-| **Testing &amp; Provenance** | **Human-crafted &amp; live-tested** in active Azure subs (real AKS/AppGw screenshots) | **Agentic refactor — UNTESTED in live Azure** (requires sandbox `plan` verification) | Automated sandbox `plan` + `check` verification in CI |
-| **Terraform &amp; Providers** | `terraform ~&gt; 1.5.2`, `azurerm ~&gt; 3.63.0`, `azuread ~&gt; 2.39.0` | `terraform &gt;= 1.9`, **[`azurerm ~&gt; 4.0`](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs)**, **[`azuread v3.x`](https://registry.terraform.io/providers/hashicorp/azuread/latest/docs)**, `mongodbatlas_advanced_cluster` | Same modern `v4` / `v3` stack (+ OpenTofu portability) |
-| **Module Architecture** | Bespoke modular HCL across `8` decoupled root stacks + DRY `locals.tf` | Upgraded custom modules retaining `d`-prefix lab &amp; dual-region aliases | Migrate bespoke modules toward **[Azure Verified Modules (`AVM`)](https://azure.github.io/Azure-Verified-Modules/)** &amp; **[CAF](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/)** vending |
-| **CI/CD Agents &amp; Secrets** | Microsoft-hosted `ubuntu-latest` + legacy `-var secret_...` flags | Passwordless **[OIDC](https://learn.microsoft.com/en-us/azure/devops/pipelines/library/connect-to-azure)** + masked `TF_VAR_*` + Ubuntu `24.04` + `ManualValidation@0` | Move runners onto VNet-delegated **Azure Managed DevOps Pools** |
-| **AKS Scaling &amp; Ingress** | `Cluster Autoscaler`, `Standard_DS2_v2` pools, `web_app_routing` | Modernized v4 schemas, same core AKS topology &amp; multi-pool split | Evolve to **AKS NAP (`Karpenter`)**, `Dv5` SKUs &amp; **Gateway API** |
+| **Testing &amp; AI Provenance** | **Human-crafted &amp; live-tested** in active Azure subs (real AKS/AppGw screenshots; origin kept immutable) | **Offline-validated PoC (UNTESTED live)** — `10/10` TF roots + `6/6` native **[`terraform test`](https://developer.hashicorp.com/terraform/language/tests)** suites (`10/10` mocked runs); `Gemini 3.8 Flash` → `Gemini 4 Carbon &amp; Hydrogen` | Execute `pipelines/00 → 01 → 04` in an isolated sandbox Azure tenant to prove live RBAC, quotas &amp; DNS |
+| **Terraform, Providers &amp; Scale** | `terraform ~&gt; 1.5.2`, `azurerm ~&gt; 3.63.0`, `azuread ~&gt; 2.39.0`, `8` roots | `Terraform 1.15.6`, **[`azurerm ~&gt; 4.0`](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs)**, **[`azuread ~&gt; 3.0`](https://registry.terraform.io/providers/hashicorp/azuread/latest/docs)**, `mongodbatlas_advanced_cluster`, `10` TF roots, `34` Vision 2026 docs, `76` Mermaid diagrams | Continuous provider upgrades + OpenTofu portability validation |
+| **CAF Dec 2026 Governance &amp; Modules** | `8` decoupled bespoke roots with `"d"`-prefix branch isolation (`rg-dnedev` vs. `rg-nepro`), no MG/Policy root | New Tier-0 `Platform-Governance/` (`11` Management Groups incl. *Workload* &amp; `lz-ai` AI Landing Zone + `9` MG Azure Policies incl. `CostCentre` `Modify` inheritance &amp; Corp PIP deny) + `Day0-Bootstrap/` via **100% custom `./modules/*` (Zero AVM)** | Keep sovereign in-house modules or selectively wrap **[CAF](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/)** / **[AVM](https://azure.github.io/Azure-Verified-Modules/)** subscription vending |
+| **Hub-Spoke Networking &amp; L7 WAF v2** | Regional spoke VNets, inline `waf_configuration` on AppGw, public service endpoints | Regional Hubs (`10.100.0.0/22` NE, `10.101.0.0/22` US), `6` PrivateLink DNS zones, NAT GW, opt-in Multi-AZ Firewall, `/27` Private Endpoints, standalone **[`azurerm_web_application_firewall_policy`](https://learn.microsoft.com/en-us/azure/web-application-framework/ag/ag-overview)** (`DRS 2.1` + `BotManager 1.0` + `AppGwSslPolicy20220101S`) | Evolve public CI/CD reachability into full VNet-injected private state backends |
+| **5-Pillar Azure WAF Dec 2026** | Single-zone defaults, `LRS`/`GRS` storage, no automated budgets or AMBA baseline alerts | Multi-AZ `1-2-3`, `GZRS` (`pro`), AppGw `min_capacity = 2`, `90d` KV Purge Protection, opt-in `CanNotDelete` locks, Defender `Arm`/`PerApiCall`, Sub/RG FinOps Budgets (`80/100/110%`), `allLogs` Diagnostics + **[AMBA](https://azure.github.io/azure-monitor-baseline-alerts/welcome/)** Alerts, `P2v3` Autoscale | Validate live FinOps cost alerts &amp; AMBA thresholds under synthetic load tests |
+| **Full Lifecycle Pipelines (`00`..`04`)** | Per-layer manual pipelines, `-var secret_*` CLI flags, manual Day-2 state scripts | **5 Master Azure Pipelines**: `00` Day-0 `GZRS`+OIDC bootstrap; `01` 7-stage forward DAG (`exportHub`, Secret Groups, Entra CSA ABAC); `02` lock-safe reverse teardown (`unlockBeforeDestroy`); `03` 10-root `TFLint`/`Checkov`/`Trivy`/`terraform test`; `04` weekday `-detailed-exitcode` drift &amp; 7-layer StateOps (`100%` OIDC) | Migrate public `ubuntu-24.04` runners onto VNet-delegated **Azure Managed DevOps Pools** |
+| **AKS Compute &amp; Ingress** | `Cluster Autoscaler`, `Standard_DS2_v2` pools, `web_app_routing` | Multi-AZ `1-2-3`, non-overlapping `10.240.0.0/16` Cilium eBPF / CNI Overlay, `local_account_disabled = true`, OIDC Workload ID | Evolve to **AKS NAP (`Karpenter`)**, `Dv5`/`Dadsv5` SKUs &amp; **Gateway API** |
 
 ### Why Simulated Stacks (Azure DevOps YAML) Beat Proprietary HCP Terraform Stacks Here
 
-| Comparison Axis | Simulated Stacks (`Azure DevOps YAML + Partitioned Root Modules`) | HashiCorp [Terraform Stacks](https://developer.hashicorp.com/terraform/language/stacks) (`.tfstack.hcl`) |
+| Comparison Axis | Simulated Stacks (`5 Master Azure Pipelines + 10 Root Modules`) | HashiCorp [Terraform Stacks](https://developer.hashicorp.com/terraform/language/stacks) (`.tfstack.hcl`) |
 | :--- | :--- | :--- |
-| **Runtime &amp; Vendor Lock-In** | Pure open-source Terraform CLI or OpenTofu executing in Azure Pipelines (`0` SaaS fees) | Tightly coupled to commercial HCP Terraform / HCP Enterprise SaaS |
-| **Approval &amp; ITIL Compliance** | Native **[`ManualValidation@0`](https://learn.microsoft.com/en-us/azure/devops/pipelines/tasks/reference/manual-validation-v0)** (72h InfoSec/architecture plan sign-off) + branch Service Connections | Relies on HCP speculative plan UI outside corporate Azure DevOps ITIL gates |
-| **Imperative Script Interleaving** | Seamlessly runs PowerShell (`Entra Custom Security Attributes`), `kubelogin`, and DB seed scripts | Pure declarative HCL lifecycle struggles with multi-tool post-apply hooks |
-| **State Sovereignty** | Partitioned `.tfstate` stays inside customer-owned Azure Blob Storage behind Private Link | State orchestration lives on external HCP control planes |
+| **Runtime &amp; Vendor Lock-In** | Pure open-source Terraform `1.15.6` CLI or OpenTofu executing in Azure Pipelines (`0` SaaS fees) | Tightly coupled to commercial HCP Terraform / HCP Enterprise SaaS |
+| **Approval &amp; ITIL Compliance** | Native **[`ManualValidation@0`](https://learn.microsoft.com/en-us/azure/devops/pipelines/tasks/reference/manual-validation-v0)** (72h InfoSec/architecture plan sign-off &amp; blast-radius lock guard) + branch Service Connections | Relies on HCP speculative plan UI outside corporate Azure DevOps ITIL gates |
+| **End-to-End Day 0 → Day 2 → Decommission** | Interleaves Day-0 OIDC/state bootstrap (`00`), 7-stage `exportHub` wiring &amp; Entra CSA ABAC (`01`), `unlockBeforeDestroy` lock stripping (`02`), `terraform test` (`03`), and weekday `-detailed-exitcode` drift/StateOps (`04`) | Pure declarative HCL lifecycle struggles with cross-layer RBAC scripts, lock removal &amp; break-glass StateOps |
+| **State Sovereignty** | Partitioned `.tfstate` lives inside customer-owned `GZRS` Azure Blob Storage behind Private Link &amp; OIDC leases | State orchestration lives on external HCP control planes |
 
-### Minimal Production Pipeline Pattern: Branch-Aware Isolation, OIDC and ManualValidation@0
+### Minimal Lifecycle Pipeline Pattern: Shift-Left `terraform test`, OIDC, 72h Gate and Day-2 Drift
 
 ```yaml
-# Conceptual Simulated Stack stage combining d-prefix lab safety, OIDC TF_VAR & 72h compliance gate
+# Conceptual Simulated Stack excerpt combining terraform test + OIDC TF_VAR + 72h gate + Day-2 drift
 stages:
-  - stage: PlanAndAudit
+  - stage: ShiftLeftAuditAndTest
     jobs:
-      - job: TerraformPlan
-        pool: { vmImage: 'ubuntu-latest' } # Evolve to Managed DevOps Pool for private state
+      - job: ComplianceMatrix
+        pool: { vmImage: 'ubuntu-24.04' } # Evolve to Managed DevOps Pool for private state
         steps:
-          - task: TerraformCLI@1
-            inputs:
-              command: plan
-              environmentServiceName: 'azure-oidc-federation.example'
-              commandOptions: '-var-file=$(envPrefix)pro-main.tfvars -out=tfplan'
-            env:
-              TF_VAR_atlas_project_id: $(ATLAS_PROJECT_ID_SECRET)
+          - bash: terraform test
+            workingDirectory: $(layerRoot)
   - stage: SecurityApprovalGate
-    dependsOn: PlanAndAudit
+    dependsOn: ShiftLeftAuditAndTest
     jobs:
       - job: ArchitectureSignOff
         pool: server
         steps:
           - task: ManualValidation@0
             inputs:
-              instructions: 'Verify azurerm v4 plan diff before production apply.'
+              instructions: 'Verify azurerm v4 CAF/WAF plan diff before production apply or break-glass StateOps.'
               timeoutInMinutes: 4320
 ```
 
-*What to Notice:* Keeping `d`-prefix branch isolation (`rg-dnedev` on `develop` vs. `rg-nepro` on `main`), masked `TF_VAR_*` secrets, and explicit `ManualValidation@0` plan gates lets platform teams orchestrate `8` coupled Azure tiers safely using standard Terraform CLI without buying into HCP Stacks — while cleanly isolating the remaining AVM and Managed DevOps Pools upgrade path.
+*What to Notice:* By combining `"d"`-prefix branch isolation (`rg-dnedev` on `develop` vs. `rg-nepro` on `main`), sovereign `./modules/*` (**zero AVM**), `6` offline **[`terraform test`](https://developer.hashicorp.com/terraform/language/tests)** suites, and `5` master YAML pipelines (`00`..`04`), platform teams achieve full CAF/WAF Dec 2026 governance and Day-0-to-Decommission SRE automation with zero HCP Stacks lock-in — leaving live Azure sandbox execution, Managed DevOps Pools, and AKS NAP as cleanly scoped next-horizon steps.
 
 ### Official Documentation and References
 
-- **[`nubenetes/terraform-azure-devops`](https://github.com/nubenetes/terraform-azure-devops)** &amp; **[`nubenetes/terraform-azure-devops-agentic`](https://github.com/nubenetes/terraform-azure-devops-agentic)** — Paired human-crafted 2023 production baseline and 2026 `azurerm v4` / Simulated Stacks PoC.
-- **[Terraform `azurerm` Provider Docs](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs)** · **[`azuread` Provider Docs](https://registry.terraform.io/providers/hashicorp/azuread/latest/docs)** · **[Terraform Stacks Docs](https://developer.hashicorp.com/terraform/language/stacks)** — Official provider and Stacks references.
-- **[Azure DevOps `ManualValidation@0`](https://learn.microsoft.com/en-us/azure/devops/pipelines/tasks/reference/manual-validation-v0)** · **[Azure Workload Identity Federation](https://learn.microsoft.com/en-us/azure/devops/pipelines/library/connect-to-azure)** · **[Azure Verified Modules (`AVM`)](https://azure.github.io/Azure-Verified-Modules/)** · **[Azure CAF Landing Zones](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/)** — Authoritative Microsoft governance and delivery standards.
+- **[`nubenetes/terraform-azure-devops`](https://github.com/nubenetes/terraform-azure-devops)** &amp; **[`nubenetes/terraform-azure-devops-agentic` (`v2.5.0-agentic`)](https://github.com/nubenetes/terraform-azure-devops-agentic/releases/tag/v2.5.0-agentic)** — Immutable `v1.8.13` live-tested human baseline, `v2.5.0-agentic` CAF/WAF Dec 2026 blueprint, and **[26-Video `@nubenetes` Walkthrough Playlist](https://www.youtube.com/playlist?list=PLVaF5eQPP4Uc)**.
+- **[Azure Cloud Adoption Framework Landing Zones](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/)** · **[Azure Well-Architected Framework](https://learn.microsoft.com/en-us/azure/well-architected/)** · **[Azure Application Gateway WAF v2](https://learn.microsoft.com/en-us/azure/web-application-firewall/ag/ag-overview)** · **[Azure Monitor Baseline Alerts (`AMBA`)](https://azure.github.io/azure-monitor-baseline-alerts/welcome/)** — Authoritative Microsoft governance, architecture, and monitoring baselines.
+- **[Terraform `azurerm` Provider Docs](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs)** · **[`azuread` Provider Docs](https://registry.terraform.io/providers/hashicorp/azuread/latest/docs)** · **[Terraform Native Tests (`terraform test`)](https://developer.hashicorp.com/terraform/language/tests)** · **[Terraform Stacks Docs](https://developer.hashicorp.com/terraform/language/stacks)** — Official HashiCorp provider, test, and Stacks references.
+- **[Azure DevOps `ManualValidation@0`](https://learn.microsoft.com/en-us/azure/devops/pipelines/tasks/reference/manual-validation-v0)** · **[Azure Workload Identity Federation](https://learn.microsoft.com/en-us/azure/devops/pipelines/library/connect-to-azure)** · **[Azure Verified Modules (`AVM`)](https://azure.github.io/Azure-Verified-Modules/)** — Microsoft CI/CD federation, approval gates, and AVM references.
 
 *Cross-Linked Hubs: [AVM, Terraform and Managed DevOps Pools](terraform.md#architectural-blueprint-avm-terraform-and-github-actions-for-azure) · [Microsoft Azure Landing Zones](azure.md) · [Azure Pipelines YAML Anatomy](cicd.md#architectural-blueprint-azure-pipelines-anatomy-of-yaml-based-ci-pipelines).*
 

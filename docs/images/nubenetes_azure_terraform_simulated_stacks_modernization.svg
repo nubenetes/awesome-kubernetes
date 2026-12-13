@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="aztf-title aztf-desc">
-  <title id="aztf-title">Enterprise Multi-Region Azure, Terraform and Azure DevOps: Simulated Stacks and Modernization</title>
-  <desc id="aztf-desc">Nubenetes dual-repo architectural blueprint comparing the live-tested human-crafted nubenetes/terraform-azure-devops 2023 baseline with the modernized 2026 azurerm v4 PoC nubenetes/terraform-azure-devops-agentic, Simulated Stacks vs HCP Terraform Stacks, and remaining CAF/AVM deltas.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1210" width="1600" height="1210" role="img" aria-labelledby="aztf-title aztf-desc">
+  <title id="aztf-title">Enterprise Multi-Region Azure, Terraform and Azure DevOps: CAF/WAF 2026 and Simulated Stacks</title>
+  <desc id="aztf-desc">Nubenetes dual-repo architectural blueprint comparing the live-tested human-crafted nubenetes/terraform-azure-devops v1.8.13 baseline with nubenetes/terraform-azure-devops-agentic v2.5.0-agentic featuring CAF December 2026, 5-Pillar Azure Well-Architected Framework December 2026, custom modules with zero AVM, and 5 master Azure DevOps pipelines across Day 0 to Decommission.</desc>
   <style>
     .font-sans { font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif; }
     .font-mono { font-family: "JetBrains Mono", "Fira Code", "SFMono-Regular", Consolas, monospace; }
@@ -25,139 +25,149 @@
     </filter>
   </defs>
 
-  <rect x="0" y="0" width="1600" height="1120" fill="url(#az-bg)" />
-  <rect x="16" y="16" width="1568" height="1088" rx="18" fill="#0F172A" stroke="#1E293B" stroke-width="2" />
+  <rect x="0" y="0" width="1600" height="1210" fill="url(#az-bg)" />
+  <rect x="16" y="16" width="1568" height="1178" rx="18" fill="#0F172A" stroke="#1E293B" stroke-width="2" />
   <rect x="16" y="16" width="1568" height="5" rx="2.5" fill="url(#az-accent)" />
 
   <!-- Header -->
-  <text x="40" y="52" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="26" font-weight="800" fill="#F8FAFC">Multi-Region Azure + Terraform &amp; Azure DevOps: Simulated Stacks &amp; Modernization</text>
-  <text x="40" y="82" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="14" font-weight="600" fill="#7DD3FC">Dual-Repo Lineage: Live-Tested 2023 Baseline (terraform-azure-devops) → 2026 azurerm v4 PoC (terraform-azure-devops-agentic)</text>
+  <text x="40" y="52" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="25" font-weight="800" fill="#F8FAFC">Multi-Region Azure + Terraform &amp; Azure DevOps: CAF/WAF 2026 &amp; Simulated Stacks</text>
+  <text x="40" y="82" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="600" fill="#7DD3FC">Dual-Repo Lineage: Live-Tested Baseline (v1.8.13) → v2.5.0-agentic CAF/WAF Dec 2026 &amp; Full Day-0-to-Decommission SRE Lifecycle</text>
 
-  <rect x="1256" y="36" width="304" height="36" rx="18" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1.4" />
-  <text x="1408" y="54" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12.2" font-weight="800" fill="#BAE6FD">AZURE DEVOPS · SIMULATED STACKS</text>
+  <rect x="1228" y="36" width="332" height="36" rx="18" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1.4" />
+  <text x="1394" y="54" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="800" fill="#BAE6FD">CAF &amp; WAF DEC 2026 · ZERO AVM · v2.5.0</text>
 
   <!-- Feature Pills -->
-  <rect x="40" y="104" width="310" height="28" rx="14" fill="#064E3B" stroke="#10B981" stroke-width="1.2" />
-  <text x="195" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#A7F3D0">Base Repo: Live-Tested 2023 Production</text>
+  <rect x="40" y="104" width="326" height="28" rx="14" fill="#064E3B" stroke="#10B981" stroke-width="1.2" />
+  <text x="203" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.8" font-weight="700" fill="#A7F3D0">Base Repo (v1.8.13): Live-Tested Production</text>
 
-  <rect x="362" y="104" width="335" height="28" rx="14" fill="#78350F" stroke="#F59E0B" stroke-width="1.2" />
-  <text x="529" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#FDE68A">Agentic Repo: Untested 2026 azurerm v4 PoC</text>
+  <rect x="378" y="104" width="404" height="28" rx="14" fill="#78350F" stroke="#F59E0B" stroke-width="1.2" />
+  <text x="580" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.8" font-weight="700" fill="#FDE68A">Agentic v2.5.0: CAF/WAF 2026 (Offline-Tested PoC)</text>
 
-  <rect x="709" y="104" width="320" height="28" rx="14" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1.2" />
-  <text x="869" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#BAE6FD">Simulated Stacks: Zero HCP SaaS Lock-In</text>
+  <rect x="794" y="104" width="390" height="28" rx="14" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1.2" />
+  <text x="989" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.8" font-weight="700" fill="#BAE6FD">Custom Modules (Zero AVM) + Simulated Stacks</text>
 
-  <rect x="1041" y="104" width="285" height="28" rx="14" fill="#2E1065" stroke="#8B5CF6" stroke-width="1.2" />
-  <text x="1183" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#DDD6FE">Next Target: Full AVM + Managed Pools</text>
+  <rect x="1196" y="104" width="364" height="28" rx="14" fill="#2E1065" stroke="#8B5CF6" stroke-width="1.2" />
+  <text x="1378" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.8" font-weight="700" fill="#DDD6FE">5 Master Pipelines: Day 0 → Day 2 SRE → Destroy</text>
 
   <!-- ZONE 1: DUAL-REPO EVOLUTION -->
-  <rect x="36" y="148" width="1528" height="398" rx="14" fill="#111827" stroke="#334155" stroke-width="1.5" filter="url(#az-shadow)" />
-  <text x="56" y="174" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#94A3B8">1. DUAL-REPO ENGINEERING LINEAGE (PROVEN LIVE-TESTED HUMAN PATTERNS → 2026 AGENTIC PROVIDER MODERNIZATION)</text>
+  <rect x="36" y="148" width="1528" height="436" rx="14" fill="#111827" stroke="#334155" stroke-width="1.5" filter="url(#az-shadow)" />
+  <text x="56" y="174" dominant-baseline="central" class="font-sans" font-size="12.2" font-weight="800" letter-spacing="0.6" fill="#94A3B8">1. DUAL-REPO ENGINEERING LINEAGE (LIVE-TESTED HUMAN BASELINE → MULTI-MODEL AGENTIC CAF/WAF DEC 2026 BLUEPRINT)</text>
 
   <!-- Left Card: Live-Tested Base Repo -->
-  <rect x="56" y="198" width="706" height="328" rx="10" fill="#052E2B" stroke="#10B981" stroke-width="1.6" />
-  <rect x="74" y="212" width="230" height="22" rx="11" fill="#065F46" />
-  <text x="189" y="223" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="10.5" font-weight="800" fill="#ECFDF5">LIVE-TESTED IN AZURE (2023 BASE)</text>
+  <rect x="56" y="198" width="690" height="368" rx="10" fill="#052E2B" stroke="#10B981" stroke-width="1.6" />
+  <rect x="74" y="212" width="244" height="22" rx="11" fill="#065F46" />
+  <text x="196" y="223" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="10.5" font-weight="800" fill="#ECFDF5">LIVE-TESTED IN AZURE · v1.8.13</text>
   <text x="74" y="254" dominant-baseline="central" class="font-sans" font-size="16" font-weight="800" fill="#6EE7B7">nubenetes/terraform-azure-devops</text>
-  <text x="74" y="277" dominant-baseline="central" class="font-mono" font-size="11.4" fill="#A7F3D0">Terraform ~&gt; 1.5.2 · azurerm ~&gt; 3.63 · azuread ~&gt; 2.39</text>
+  <text x="74" y="277" dominant-baseline="central" class="font-mono" font-size="11.2" fill="#A7F3D0">Terraform ~&gt; 1.5.2 · azurerm ~&gt; 3.63 · azuread ~&gt; 2.39</text>
 
-  <text x="74" y="308" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#D1FAE5">• 8 Decoupled Tiers: Shared-Infra, AKS, App-Core, App-Catalog, App-Users,</text>
-  <text x="84" y="326" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#D1FAE5">  App-Users-Config, Integration-Service, and Day2-ops.</text>
-  <text x="74" y="350" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#D1FAE5">• Branch-Aware "d" Prefix Isolation: develop branch creates rg-dnedev labs</text>
-  <text x="84" y="368" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#D1FAE5">  safely alongside main branch production estates (rg-nepro).</text>
-  <text x="74" y="392" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#D1FAE5">• DRY locals.tf Engine &amp; Dual-Region Aliases: North Europe + Central US.</text>
-  <text x="74" y="416" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#D1FAE5">• Day-2 State Recovery Pipelines: state-show, state-rm &amp; force-unlock YAML.</text>
-  <text x="74" y="440" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#D1FAE5">• Hybrid Split: Business apps in App Service + ML/K8s in multi-pool AKS.</text>
+  <text x="74" y="308" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">• 8 Decoupled Roots: Shared-Infra, AKS, App-Core, App-Catalog,</text>
+  <text x="84" y="326" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">  App-Users, App-Users-Config, Integration-Service, Day2-ops.</text>
+  <text x="74" y="352" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">• Branch "d" Prefix Lab Isolation: develop builds rg-dnedev</text>
+  <text x="84" y="370" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">  alongside main (rg-nepro) in North Europe + Central US.</text>
+  <text x="74" y="396" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">• DRY locals.tf + Hybrid Compute: App Service + multi-pool AKS.</text>
+  <text x="74" y="422" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">• Per-Layer Pipelines + Day-2 Ops: manual state-rm/force-unlock.</text>
+  <text x="74" y="448" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">• Pre-CAF/WAF Baseline: inline waf_configuration, LRS/GRS storage,</text>
+  <text x="84" y="466" dominant-baseline="central" class="font-sans" font-size="12" fill="#D1FAE5">  single-zone defaults, CLI -var secrets, no MG/Policy tier.</text>
 
-  <rect x="74" y="472" width="670" height="36" rx="8" fill="#064E3B" />
-  <text x="409" y="490" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" font-weight="800" fill="#ECFDF5">Human-Crafted &amp; Battle-Tested With Real AKS/AppGw Rollback Screenshots</text>
+  <rect x="74" y="512" width="654" height="36" rx="8" fill="#064E3B" />
+  <text x="401" y="530" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" font-weight="800" fill="#ECFDF5">Human-Crafted &amp; Battle-Tested in Real Azure Subscriptions (Immutable Origin)</text>
 
-  <line x1="762" y1="362" x2="834" y2="362" stroke="#38BDF8" stroke-width="2.8" marker-end="url(#arr-az-sky)" />
-  <rect x="768" y="328" width="60" height="22" rx="6" fill="#0C4A6E" />
-  <text x="798" y="339" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="10.2" font-weight="700" fill="#E0F2FE">v3→v4</text>
+  <line x1="746" y1="382" x2="844" y2="382" stroke="#38BDF8" stroke-width="2.8" marker-end="url(#arr-az-sky)" />
+  <rect x="758" y="348" width="76" height="22" rx="6" fill="#0C4A6E" />
+  <text x="796" y="359" text-anchor="middle" dominant-baseline="central" class="font-mono" font-size="10.2" font-weight="700" fill="#E0F2FE">v1.8→v2.5</text>
 
-  <!-- Right Card: 2026 Agentic PoC -->
-  <rect x="838" y="198" width="706" height="328" rx="10" fill="#1F160A" stroke="#F59E0B" stroke-width="1.6" />
-  <rect x="856" y="212" width="266" height="22" rx="11" fill="#78350F" />
-  <text x="989" y="223" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="10.5" font-weight="800" fill="#FEF3C7">2026 AGENTIC PoC (UNTESTED LIVE)</text>
-  <text x="856" y="254" dominant-baseline="central" class="font-sans" font-size="16" font-weight="800" fill="#FCD34D">nubenetes/terraform-azure-devops-agentic</text>
-  <text x="856" y="277" dominant-baseline="central" class="font-mono" font-size="11.4" fill="#FDE68A">Terraform &gt;= 1.9 · azurerm ~&gt; 4.0 · azuread v3.x (Graph v1.0)</text>
+  <!-- Right Card: v2.5.0-agentic -->
+  <rect x="850" y="198" width="694" height="368" rx="10" fill="#1F160A" stroke="#F59E0B" stroke-width="1.6" />
+  <rect x="868" y="212" width="320" height="22" rx="11" fill="#78350F" />
+  <text x="1028" y="223" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="10.5" font-weight="800" fill="#FEF3C7">v2.5.0-agentic · OFFLINE-VALIDATED PoC</text>
+  <text x="868" y="254" dominant-baseline="central" class="font-sans" font-size="16" font-weight="800" fill="#FCD34D">nubenetes/terraform-azure-devops-agentic</text>
+  <text x="868" y="277" dominant-baseline="central" class="font-mono" font-size="11" fill="#FDE68A">Terraform 1.15.6 · azurerm ~&gt; 4.0 · azuread ~&gt; 3.0 · Zero AVM (Custom Modules)</text>
 
-  <text x="856" y="308" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#E2E8F0">• Provider Overhaul: Eliminates azurerm v3 deprecations, adopts AzureAD</text>
-  <text x="866" y="326" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#E2E8F0">  Graph v1.0 &amp; upgrades Atlas to mongodbatlas_advanced_cluster.</text>
-  <text x="856" y="350" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#E2E8F0">• Secretless DevSecOps: Replaces CLI -var secrets with masked TF_VAR_*</text>
-  <text x="866" y="368" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#E2E8F0">  env vars, Workload Identity Federation (OIDC) &amp; Ubuntu 24.04 LTS.</text>
-  <text x="856" y="392" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#E2E8F0">• Formal Governance Gates: ManualValidation@0 pauses 72h for plan audit.</text>
-  <text x="856" y="416" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#E2E8F0">• Architectural Thesis: Explains why Simulated Stacks beat HCP Stacks.</text>
-  <text x="856" y="440" dominant-baseline="central" class="font-sans" font-size="12.2" fill="#FDE68A">• Honest Caveat: Explicitly unverified on a live Azure sub — PoC reference.</text>
+  <text x="868" y="308" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">• CAF Dec 2026 (Zero AVM): 10 roots incl. Day0-Bootstrap &amp; Platform-Gov</text>
+  <text x="878" y="326" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">  (11 MGs incl. Workload + lz-ai &amp; 9 MG Policies: CostCentre, MCSB, PIP deny).</text>
+  <text x="868" y="352" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">• 5-Pillar WAF &amp; L7 Edge: Standalone WAF (DRS 2.1 + BotManager 1.0),</text>
+  <text x="878" y="370" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">  Multi-AZ 1-2-3, GZRS, Hub 10.100/22 + 6 DNS zones, /27 PE, AKS 10.240/16.</text>
+  <text x="868" y="396" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">• FinOps, AMBA &amp; Locks: Budgets 80/100/110%, allLogs Diagnostics,</text>
+  <text x="878" y="414" dominant-baseline="central" class="font-sans" font-size="12" fill="#E2E8F0">  AMBA Metric Alerts, P2v3 Autoscale, Defender Arm, 90d KV, CanNotDelete.</text>
+  <text x="868" y="440" dominant-baseline="central" class="font-sans" font-size="12" fill="#FDE68A">• AI Provenance &amp; Validation: Gemini 3.8 Flash → 4 Carbon &amp; Hydrogen</text>
+  <text x="878" y="458" dominant-baseline="central" class="font-sans" font-size="12" fill="#FDE68A">  (10/10 roots valid, 6/6 terraform test suites, 34 docs, 76 Mermaid SVGs).</text>
 
-  <rect x="856" y="472" width="670" height="36" rx="8" fill="#78350F" />
-  <text x="1191" y="490" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" font-weight="800" fill="#FEF3C7">Must Test &amp; Adapt Plans in Sandbox First (Not Unattended Production)</text>
+  <rect x="868" y="512" width="658" height="36" rx="8" fill="#78350F" />
+  <text x="1197" y="530" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" font-weight="800" fill="#FEF3C7">Offline-Tested Blueprint (10/10 Mocked Tests Pass — Verify in Sandbox Before Live Prod)</text>
 
-  <!-- ZONE 2: SIMULATED STACKS VS HCP TERRAFORM STACKS -->
-  <rect x="36" y="566" width="1528" height="260" rx="14" fill="#111827" stroke="#38BDF8" stroke-width="1.5" filter="url(#az-shadow)" />
-  <text x="56" y="592" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#7DD3FC">2. WHY "SIMULATED STACKS" (AZURE DEVOPS YAML + ROOT MODULES) BEAT PROPRIETARY HCP TERRAFORM STACKS HERE</text>
+  <!-- ZONE 2: LIFECYCLE & SIMULATED STACKS -->
+  <rect x="36" y="602" width="1528" height="274" rx="14" fill="#111827" stroke="#38BDF8" stroke-width="1.5" filter="url(#az-shadow)" />
+  <text x="56" y="628" dominant-baseline="central" class="font-sans" font-size="12.2" font-weight="800" letter-spacing="0.6" fill="#7DD3FC">2. FULL DAY-0 TO DECOMMISSION LIFECYCLE &amp; WHY SIMULATED STACKS BEAT PROPRIETARY HCP TERRAFORM STACKS</text>
 
-  <rect x="56" y="616" width="356" height="190" rx="10" fill="#0B1528" stroke="#38BDF8" stroke-width="1.3" />
-  <text x="74" y="642" dominant-baseline="central" class="font-sans" font-size="14.5" font-weight="800" fill="#7DD3FC">1. Zero SaaS / Vendor Lock-In</text>
-  <text x="74" y="670" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#CBD5E1">HCP .tfstack.hcl / .tfdeploy.hcl requires</text>
-  <text x="74" y="690" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#CBD5E1">commercial HCP Terraform SaaS.</text>
-  <text x="74" y="720" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#BAE6FD">Simulated Stacks use standard OSS CLI</text>
-  <text x="74" y="740" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#BAE6FD">or OpenTofu inside Azure Pipelines</text>
-  <text x="74" y="760" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#BAE6FD">with zero HCP license dependencies.</text>
+  <rect x="56" y="650" width="356" height="208" rx="10" fill="#0B1528" stroke="#38BDF8" stroke-width="1.3" />
+  <text x="74" y="676" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#7DD3FC">1. Day-0 &amp; 7-Stage Forward DAG</text>
+  <text x="74" y="704" dominant-baseline="central" class="font-sans" font-size="11.6" fill="#CBD5E1">pipelines/00 deploys Day0-Bootstrap</text>
+  <text x="74" y="724" dominant-baseline="central" class="font-sans" font-size="11.6" fill="#CBD5E1">(GZRS .tfstate + Entra OIDC FICs).</text>
+  <text x="74" y="752" dominant-baseline="central" class="font-sans" font-size="11.6" fill="#BAE6FD">pipelines/01 executes the 7-tier CAF</text>
+  <text x="74" y="772" dominant-baseline="central" class="font-sans" font-size="11.6" fill="#BAE6FD">DAG wiring exportHub outputs, Secret</text>
+  <text x="74" y="792" dominant-baseline="central" class="font-sans" font-size="11.6" fill="#BAE6FD">Groups &amp; post-apply Entra CSA ABAC.</text>
+  <text x="74" y="822" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#7DD3FC">Day0-Bootstrap → 7 Sequenced Tiers</text>
 
-  <rect x="430" y="616" width="356" height="190" rx="10" fill="#0B1528" stroke="#38BDF8" stroke-width="1.3" />
-  <text x="448" y="642" dominant-baseline="central" class="font-sans" font-size="14.5" font-weight="800" fill="#7DD3FC">2. Sovereign State &amp; Isolation</text>
-  <text x="448" y="670" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#CBD5E1">Each of the 8 operational domains</text>
-  <text x="448" y="690" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#CBD5E1">writes partitioned .tfstate into</text>
-  <text x="448" y="720" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#BAE6FD">private Azure Blob Storage behind</text>
-  <text x="448" y="740" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#BAE6FD">Private Link &amp; lease locks — never</text>
-  <text x="448" y="760" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#BAE6FD">hosted in external third-party SaaS.</text>
+  <rect x="430" y="650" width="356" height="208" rx="10" fill="#0B1528" stroke="#38BDF8" stroke-width="1.3" />
+  <text x="448" y="676" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#7DD3FC">2. Shift-Left &amp; Zero HCP Lock-In</text>
+  <text x="448" y="704" dominant-baseline="central" class="font-sans" font-size="11.6" fill="#CBD5E1">Pure OSS Terraform 1.15.6 / OpenTofu</text>
+  <text x="448" y="724" dominant-baseline="central" class="font-sans" font-size="11.6" fill="#CBD5E1">in Azure Pipelines (0 HCP .tfstack fees).</text>
+  <text x="448" y="752" dominant-baseline="central" class="font-sans" font-size="11.6" fill="#BAE6FD">pipelines/03 gates all 10 roots with</text>
+  <text x="448" y="772" dominant-baseline="central" class="font-sans" font-size="11.6" fill="#BAE6FD">fmt/validate, TFLint, Checkov, Trivy</text>
+  <text x="448" y="792" dominant-baseline="central" class="font-sans" font-size="11.6" fill="#BAE6FD">&amp; 6 mocked native terraform test suites.</text>
+  <text x="448" y="822" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#7DD3FC">10/10 Roots · 6/6 Tests · 0 CLI Secrets</text>
 
-  <rect x="804" y="616" width="356" height="190" rx="10" fill="#0B1528" stroke="#38BDF8" stroke-width="1.3" />
-  <text x="822" y="642" dominant-baseline="central" class="font-sans" font-size="14.5" font-weight="800" fill="#7DD3FC">3. ITIL &amp; Security Audit Gates</text>
-  <text x="822" y="670" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#CBD5E1">Azure DevOps Environments enforce</text>
-  <text x="822" y="690" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#CBD5E1">branch-bound Service Connections</text>
-  <text x="822" y="720" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#BAE6FD">and ManualValidation@0 approvals</text>
-  <text x="822" y="740" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#BAE6FD">allowing 72h InfoSec plan reviews</text>
-  <text x="822" y="760" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#BAE6FD">before apply mutates production.</text>
+  <rect x="804" y="650" width="356" height="208" rx="10" fill="#0B1528" stroke="#38BDF8" stroke-width="1.3" />
+  <text x="822" y="676" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#7DD3FC">3. Day-2 SRE Drift &amp; StateOps</text>
+  <text x="822" y="704" dominant-baseline="central" class="font-sans" font-size="11.6" fill="#CBD5E1">pipelines/04 runs weekday live plan</text>
+  <text x="822" y="724" dominant-baseline="central" class="font-sans" font-size="11.6" fill="#CBD5E1">-detailed-exitcode across all 7 tiers.</text>
+  <text x="822" y="752" dominant-baseline="central" class="font-sans" font-size="11.6" fill="#BAE6FD">Includes 72h ManualValidation@0 gated</text>
+  <text x="822" y="772" dominant-baseline="central" class="font-sans" font-size="11.6" fill="#BAE6FD">break-glass state-backup, refresh-only,</text>
+  <text x="822" y="792" dominant-baseline="central" class="font-sans" font-size="11.6" fill="#BAE6FD">state-rm, force-unlock &amp; state-import.</text>
+  <text x="822" y="822" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#7DD3FC">Scheduled Drift + Day2-ops K8s/AMBA</text>
 
-  <rect x="1178" y="616" width="366" height="190" rx="10" fill="#0B1528" stroke="#38BDF8" stroke-width="1.3" />
-  <text x="1196" y="642" dominant-baseline="central" class="font-sans" font-size="14.5" font-weight="800" fill="#7DD3FC">4. Imperative Script Interleaving</text>
-  <text x="1196" y="670" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#CBD5E1">Enterprise deployments need non-HCL</text>
-  <text x="1196" y="690" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#CBD5E1">hooks between Terraform runs:</text>
-  <text x="1196" y="720" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#BAE6FD">• Entra Custom Security Attributes</text>
-  <text x="1196" y="740" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#BAE6FD">• kubelogin OIDC AKS token exchange</text>
-  <text x="1196" y="760" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#BAE6FD">• Post-apply AppGw &amp; Atlas seeding</text>
+  <rect x="1178" y="650" width="366" height="208" rx="10" fill="#0B1528" stroke="#38BDF8" stroke-width="1.3" />
+  <text x="1196" y="676" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#7DD3FC">4. Lock-Safe Reverse Teardown</text>
+  <text x="1196" y="704" dominant-baseline="central" class="font-sans" font-size="11.6" fill="#CBD5E1">pipelines/02 orchestrates safe full-stack</text>
+  <text x="1196" y="724" dominant-baseline="central" class="font-sans" font-size="11.6" fill="#CBD5E1">decommission across dev and prod.</text>
+  <text x="1196" y="752" dominant-baseline="central" class="font-sans" font-size="11.6" fill="#BAE6FD">Enforces blast-radius ManualValidation</text>
+  <text x="1196" y="772" dominant-baseline="central" class="font-sans" font-size="11.6" fill="#BAE6FD">sign-off + automated unlockBeforeDestroy</text>
+  <text x="1196" y="792" dominant-baseline="central" class="font-sans" font-size="11.6" fill="#BAE6FD">to strip CanNotDelete resource locks.</text>
+  <text x="1196" y="822" dominant-baseline="central" class="font-mono" font-size="10.5" fill="#7DD3FC">7-Tier Reverse Destroy + Lock Stripper</text>
 
-  <!-- ZONE 3: REMAINING 2026 CAF / AVM EVOLUTION DELTAS -->
-  <rect x="36" y="846" width="1528" height="198" rx="14" fill="#111827" stroke="#8B5CF6" stroke-width="1.5" filter="url(#az-shadow)" />
-  <text x="56" y="872" dominant-baseline="central" class="font-sans" font-size="12.5" font-weight="800" letter-spacing="0.8" fill="#DDD6FE">3. REMAINING AZURE CAF &amp; AVM EVOLUTION DELTAS (FROM DUAL-REPO PATTERN TO FULL 2026 TARGET)</text>
+  <!-- ZONE 3: DESIGN CHOICES & NEXT EVOLUTION -->
+  <rect x="36" y="894" width="1528" height="232" rx="14" fill="#111827" stroke="#8B5CF6" stroke-width="1.5" filter="url(#az-shadow)" />
+  <text x="56" y="920" dominant-baseline="central" class="font-sans" font-size="12.2" font-weight="800" letter-spacing="0.6" fill="#DDD6FE">3. ARCHITECTURAL DESIGN CHOICES (WHY ZERO AVM) &amp; NEXT LIVE-TENANT EVOLUTION FRONTIER</text>
 
-  <rect x="56" y="896" width="356" height="128" rx="10" fill="#1A1033" stroke="#8B5CF6" stroke-width="1.2" />
-  <text x="74" y="922" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#DDD6FE">1. Azure Verified Modules (AVM)</text>
-  <text x="74" y="948" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#E2E8F0">Adopt official Microsoft AVM modules &amp;</text>
-  <text x="74" y="968" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#E2E8F0">CAF Subscription Vending over custom</text>
-  <text x="74" y="988" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#C4B5FD">bespoke TF module maintenance.</text>
+  <rect x="56" y="942" width="356" height="164" rx="10" fill="#1A1033" stroke="#8B5CF6" stroke-width="1.2" />
+  <text x="74" y="968" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#DDD6FE">1. Sovereign Custom Modules</text>
+  <text x="74" y="996" dominant-baseline="central" class="font-sans" font-size="11.6" fill="#E2E8F0">Deliberately uses 100% custom ./modules/*</text>
+  <text x="74" y="1016" dominant-baseline="central" class="font-sans" font-size="11.6" fill="#E2E8F0">(Zero AVM) to avoid upstream module</text>
+  <text x="74" y="1036" dominant-baseline="central" class="font-sans" font-size="11.6" fill="#E2E8F0">churn while keeping "d"-prefix parity</text>
+  <text x="74" y="1056" dominant-baseline="central" class="font-sans" font-size="11.6" fill="#C4B5FD">with full CAF &amp; WAF Dec 2026 controls.</text>
 
-  <rect x="430" y="896" width="356" height="128" rx="10" fill="#1A1033" stroke="#8B5CF6" stroke-width="1.2" />
-  <text x="448" y="922" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#DDD6FE">2. Managed DevOps Pools</text>
-  <text x="448" y="948" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#E2E8F0">Replace public ubuntu-latest agents</text>
-  <text x="448" y="968" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#E2E8F0">with VNet-delegated pools to reach</text>
-  <text x="448" y="988" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#C4B5FD">private Blob state &amp; Key Vaults.</text>
+  <rect x="430" y="942" width="356" height="164" rx="10" fill="#1A1033" stroke="#8B5CF6" stroke-width="1.2" />
+  <text x="448" y="968" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#DDD6FE">2. Live Azure Sandbox Run</text>
+  <text x="448" y="996" dominant-baseline="central" class="font-sans" font-size="11.6" fill="#E2E8F0">Run pipelines/00 → 01 → 04 in an</text>
+  <text x="448" y="1016" dominant-baseline="central" class="font-sans" font-size="11.6" fill="#E2E8F0">isolated sandbox Azure tenant to prove</text>
+  <text x="448" y="1036" dominant-baseline="central" class="font-sans" font-size="11.6" fill="#E2E8F0">live RBAC propagation, Private Link DNS</text>
+  <text x="448" y="1056" dominant-baseline="central" class="font-sans" font-size="11.6" fill="#C4B5FD">resolution, regional quotas &amp; Atlas peer.</text>
 
-  <rect x="804" y="896" width="356" height="128" rx="10" fill="#1A1033" stroke="#8B5CF6" stroke-width="1.2" />
-  <text x="822" y="922" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#DDD6FE">3. AKS NAP &amp; Modern SKUs</text>
-  <text x="822" y="948" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#E2E8F0">Migrate Cluster Autoscaler &amp; DS2_v2</text>
-  <text x="822" y="968" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#E2E8F0">pools to AKS Node Auto-Provisioning</text>
-  <text x="822" y="988" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#C4B5FD">(Karpenter) and Dv5/Dadsv5 nodes.</text>
+  <rect x="804" y="942" width="356" height="164" rx="10" fill="#1A1033" stroke="#8B5CF6" stroke-width="1.2" />
+  <text x="822" y="968" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#DDD6FE">3. Managed DevOps Pools</text>
+  <text x="822" y="996" dominant-baseline="central" class="font-sans" font-size="11.6" fill="#E2E8F0">Move CI/CD runners from public</text>
+  <text x="822" y="1016" dominant-baseline="central" class="font-sans" font-size="11.6" fill="#E2E8F0">ubuntu-24.04 onto VNet-delegated pools</text>
+  <text x="822" y="1036" dominant-baseline="central" class="font-sans" font-size="11.6" fill="#E2E8F0">so .tfstate Storage &amp; Key Vaults enforce</text>
+  <text x="822" y="1056" dominant-baseline="central" class="font-sans" font-size="11.6" fill="#C4B5FD">publicNetworkAccess: Disabled 100%.</text>
 
-  <rect x="1178" y="896" width="366" height="128" rx="10" fill="#1A1033" stroke="#8B5CF6" stroke-width="1.2" />
-  <text x="1196" y="922" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#DDD6FE">4. Gateway API &amp; Workload ID</text>
-  <text x="1196" y="948" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#E2E8F0">Evolve NGINX web_app_routing toward</text>
-  <text x="1196" y="968" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#E2E8F0">Kubernetes Gateway API + Istio/Cilium</text>
-  <text x="1196" y="988" dominant-baseline="central" class="font-sans" font-size="11.8" fill="#C4B5FD">and Entra Workload ID federation.</text>
+  <rect x="1178" y="942" width="366" height="164" rx="10" fill="#1A1033" stroke="#8B5CF6" stroke-width="1.2" />
+  <text x="1196" y="968" dominant-baseline="central" class="font-sans" font-size="14" font-weight="800" fill="#DDD6FE">4. AKS NAP &amp; Gateway API</text>
+  <text x="1196" y="996" dominant-baseline="central" class="font-sans" font-size="11.6" fill="#E2E8F0">Evolve DS2_v2 Cluster Autoscaler &amp;</text>
+  <text x="1196" y="1016" dominant-baseline="central" class="font-sans" font-size="11.6" fill="#E2E8F0">NGINX web_app_routing toward AKS</text>
+  <text x="1196" y="1036" dominant-baseline="central" class="font-sans" font-size="11.6" fill="#E2E8F0">Node Auto-Provisioning (Karpenter),</text>
+  <text x="1196" y="1056" dominant-baseline="central" class="font-sans" font-size="11.6" fill="#C4B5FD">Dv5/Dadsv5 SKUs &amp; Gateway API.</text>
 
   <!-- Footer -->
-  <text x="40" y="1076" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#64748B">Nubenetes Architecture Series · nubenetes.com · Multi-Region Azure + Terraform &amp; Azure DevOps Simulated Stacks</text>
-  <text x="1560" y="1076" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" fill="#475569">terraform-azure-devops · terraform-azure-devops-agentic · azurerm v4 · CAF/AVM</text>
+  <text x="40" y="1166" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#64748B">Nubenetes Architecture Series · nubenetes.com · Multi-Region Azure + Terraform &amp; Azure DevOps (CAF/WAF Dec 2026)</text>
+  <text x="1560" y="1166" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.3" fill="#475569">terraform-azure-devops (v1.8.13) · terraform-azure-devops-agentic (v2.5.0-agentic) · Zero AVM · 5 Master Pipelines</text>
 </svg>
