@@ -1,0 +1,250 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">Azure Defense-in-Depth Security Checklist: Presentation, Application and Data Tiers</title>
+  <desc id="desc">Azure Defense-in-Depth architecture checklist spanning Presentation Tier (Application Gateway WAF, DDoS, Front Door, NSG, TLS 1.2+), Application Tier (App Service VNet Integration, Private AKS, Managed Identity, Key Vault, ACR + Defender), Data Tier (Private Endpoints for Azure SQL TDE, Storage, Cosmos DB, CMK, PITR), and Cross-Cutting Entra ID, RBAC, Azure Policy, Defender for Cloud, Azure Monitor, Tags and Zero Trust.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="55%" stop-color="#0B1221"/>
+      <stop offset="100%" stop-color="#0E1729"/>
+    </linearGradient>
+    <linearGradient id="hdr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrViolet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#A78BFA"/>
+    </marker>
+    <marker id="arrEmerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+    <style>
+      .t-h1 { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 29px; font-weight: 800; fill: #F8FAFC; }
+      .t-sub { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 15px; font-weight: 500; fill: #94A3B8; }
+      .t-badge { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 13px; font-weight: 700; fill: #38BDF8; }
+      .t-card-h { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 18px; font-weight: 800; fill: #F8FAFC; }
+      .t-sec-h { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 15px; font-weight: 700; fill: #E2E8F0; }
+      .t-body { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13.5px; font-weight: 500; fill: #CBD5E1; }
+      .t-muted { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 12.5px; font-weight: 500; fill: #94A3B8; }
+      .t-mono { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 12px; font-weight: 700; fill: #7DD3FC; }
+      .t-chk { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13.5px; font-weight: 600; fill: #E2E8F0; }
+      .t-foot { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13px; font-weight: 600; fill: #64748B; }
+    </style>
+  </defs>
+  <rect width="1600" height="1120" fill="url(#bg)"/>
+  <g opacity="0.14">
+    <path d="M0 140 H1600 M0 280 H1600 M0 420 H1600 M0 560 H1600 M0 700 H1600 M0 840 H1600 M0 980 H1600" stroke="#334155" stroke-width="1"/>
+    <path d="M160 0 V1120 M320 0 V1120 M480 0 V1120 M640 0 V1120 M800 0 V1120 M960 0 V1120 M1120 0 V1120 M1280 0 V1120 M1440 0 V1120" stroke="#334155" stroke-width="1"/>
+  </g>
+  <rect x="36" y="22" width="1528" height="102" rx="16" fill="url(#hdr)" stroke="#334155" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="58" y="36" width="440" height="24" rx="6" fill="#0EA5E9" fill-opacity="0.16" stroke="#38BDF8" stroke-width="1"/>
+  <text x="70" y="53" class="t-badge">BLUEPRINT #69 · TRACK 1 · AZURE DEFENSE-IN-DEPTH</text>
+  <text x="58" y="87" class="t-h1">Azure Defense-in-Depth Security Checklist (PaaS, Private AKS &amp; Data Tier)</text>
+  <text x="58" y="111" class="t-sub">Identity -&gt; Network -&gt; Workload -&gt; Data -&gt; Governance -&gt; Monitoring across Presentation, Application and Data Tiers</text>
+
+  <!-- Top Flow Row -->
+  <!-- Left Column: User + Entra ID + Azure Policy -->
+  <rect x="36" y="142" width="230" height="108" rx="14" fill="#0F172A" stroke="#64748B" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="54" y="172" class="t-card-h">HTTPS Client</text>
+  <text x="54" y="196" class="t-muted">Public Internet Traffic</text>
+  <rect x="54" y="210" width="194" height="24" rx="6" fill="#1E293B" stroke="#38BDF8" stroke-width="1"/>
+  <text x="151" y="226" text-anchor="middle" class="t-mono">TLS 1.2+ :443 ONLY</text>
+
+  <rect x="36" y="264" width="230" height="114" rx="14" fill="#0F172A" stroke="#38BDF8" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="54" y="294" class="t-sec-h" fill="#7DD3FC">Microsoft Entra ID</text>
+  <text x="54" y="318" class="t-body">Identity &amp; Zero-Trust IAM</text>
+  <text x="54" y="340" class="t-muted">Workload Identity &amp; MFA</text>
+  <text x="54" y="360" class="t-muted">No shared account keys</text>
+
+  <rect x="36" y="392" width="230" height="114" rx="14" fill="#0F172A" stroke="#38BDF8" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="54" y="422" class="t-sec-h" fill="#7DD3FC">Azure Policy</text>
+  <text x="54" y="446" class="t-body">Guardrails &amp; Compliance</text>
+  <text x="54" y="468" class="t-muted">Deny Public IPs / TLS &lt; 1.2</text>
+  <text x="54" y="488" class="t-muted">Enforce Private Link &amp; Tags</text>
+
+  <line x1="266" y1="196" x2="300" y2="196" stroke="#38BDF8" stroke-width="2.4" marker-end="url(#arrCyan)"/>
+
+  <!-- Tier 1: Presentation Tier -->
+  <rect x="304" y="142" width="316" height="364" rx="16" fill="#0F172A" stroke="#38BDF8" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="322" y="158" width="234" height="24" rx="12" fill="#38BDF8"/>
+  <text x="439" y="174" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:12px;font-weight:800;fill:#090E1A;">1 · PRESENTATION TIER (PUBLIC)</text>
+  <rect x="322" y="196" width="280" height="142" rx="12" fill="#111C33" stroke="#0EA5E9" stroke-width="1.4"/>
+  <text x="338" y="222" class="t-sec-h">Azure Application Gateway</text>
+  <text x="338" y="246" class="t-body">WAF v2 (OWASP Top 10 CRS)</text>
+  <text x="338" y="268" class="t-body">DDoS Protection (Standard)</text>
+  <text x="338" y="290" class="t-body">HTTPS (:443) + TLS 1.2+ Ciphers</text>
+  <text x="338" y="314" class="t-muted">NSG limits Edge to 443 + GW probes</text>
+
+  <rect x="322" y="354" width="280" height="134" rx="12" fill="#0D192E" stroke="#38BDF8" stroke-width="1.3" stroke-dasharray="5,3"/>
+  <text x="338" y="380" class="t-sec-h">Azure Front Door (Optional)</text>
+  <text x="338" y="404" class="t-body">Global Anycast Edge &amp; CDN</text>
+  <text x="338" y="426" class="t-body">Multi-Region Routing + Global WAF</text>
+  <text x="338" y="448" class="t-muted">Terminates TLS near end users and</text>
+  <text x="338" y="468" class="t-muted">forwards cleanly to App Gateway</text>
+
+  <line x1="620" y1="274" x2="660" y2="274" stroke="#A78BFA" stroke-width="2.4" marker-end="url(#arrViolet)"/>
+  <text x="640" y="262" text-anchor="middle" style="font-family:JetBrains Mono,monospace;font-size:10px;font-weight:700;fill:#DDD6FE;">NSG</text>
+
+  <!-- Tier 2: Application Tier -->
+  <rect x="664" y="142" width="320" height="364" rx="16" fill="#0F172A" stroke="#A78BFA" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="682" y="158" width="246" height="24" rx="12" fill="#A78BFA"/>
+  <text x="805" y="174" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:12px;font-weight:800;fill:#090E1A;">2 · APPLICATION TIER (PRIVATE)</text>
+
+  <rect x="682" y="196" width="284" height="92" rx="12" fill="#181632" stroke="#A78BFA" stroke-width="1.4"/>
+  <text x="698" y="222" class="t-sec-h">Azure App Service (VNet Int.)</text>
+  <text x="698" y="246" class="t-body">Zero Public IP · NSG-scoped ingress</text>
+  <text x="698" y="268" class="t-muted">System/User Managed Identity</text>
+
+  <rect x="682" y="298" width="284" height="96" rx="12" fill="#181632" stroke="#8B5CF6" stroke-width="1.4"/>
+  <text x="698" y="324" class="t-sec-h">Azure Kubernetes Service (AKS)</text>
+  <text x="698" y="348" class="t-body">Private Cluster API + Entra Workload ID</text>
+  <text x="698" y="370" class="t-muted">ACR + Defender Image Vulnerability Scan</text>
+
+  <rect x="682" y="404" width="284" height="84" rx="12" fill="#14182E" stroke="#FBBF24" stroke-width="1.4"/>
+  <text x="698" y="430" class="t-sec-h" fill="#FDE68A">Azure Key Vault (Certs &amp; Secrets)</text>
+  <text x="698" y="454" class="t-body">CSI Driver / KV references · CMK keys</text>
+  <text x="698" y="474" class="t-muted">App &amp; Diagnostic Logging enabled</text>
+
+  <line x1="984" y1="274" x2="1024" y2="274" stroke="#34D399" stroke-width="2.4" marker-end="url(#arrEmerald)"/>
+  <text x="1004" y="262" text-anchor="middle" style="font-family:JetBrains Mono,monospace;font-size:10px;font-weight:700;fill:#A7F3D0;">1433</text>
+
+  <!-- Tier 3: Data Tier -->
+  <rect x="1028" y="142" width="302" height="364" rx="16" fill="#0F172A" stroke="#34D399" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="1046" y="158" width="218" height="24" rx="12" fill="#34D399"/>
+  <text x="1155" y="174" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:12px;font-weight:800;fill:#090E1A;">3 · DATA TIER (PRIVATE LINK)</text>
+
+  <rect x="1046" y="196" width="266" height="92" rx="12" fill="#0E231F" stroke="#10B981" stroke-width="1.4"/>
+  <text x="1062" y="222" class="t-sec-h">Azure SQL Database</text>
+  <text x="1062" y="246" class="t-body">Private Endpoint + TDE + CMK</text>
+  <text x="1062" y="268" class="t-muted">Entra-Only Auth + PITR Backups</text>
+
+  <rect x="1046" y="298" width="266" height="96" rx="12" fill="#0E231F" stroke="#10B981" stroke-width="1.4"/>
+  <text x="1062" y="324" class="t-sec-h">Azure Storage Account</text>
+  <text x="1062" y="348" class="t-body">Private Endpoint + Public Disabled</text>
+  <text x="1062" y="370" class="t-muted">SSE + TLS 1.2 + Soft Delete + RBAC</text>
+
+  <rect x="1046" y="404" width="266" height="84" rx="12" fill="#0E231F" stroke="#059669" stroke-width="1.4"/>
+  <text x="1062" y="430" class="t-sec-h">Azure Cosmos DB</text>
+  <text x="1062" y="454" class="t-body">Private Endpoint + disableLocalAuth</text>
+  <text x="1062" y="474" class="t-muted">Data-Plane RBAC + Continuous PITR</text>
+
+  <!-- Right Column: RBAC, Defender for Cloud, Monitor & Log Analytics -->
+  <rect x="1348" y="142" width="216" height="114" rx="14" fill="#0F172A" stroke="#34D399" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="1364" y="172" class="t-sec-h" fill="#A7F3D0">Azure RBAC</text>
+  <text x="1364" y="196" class="t-body">Least-Privilege Scopes</text>
+  <text x="1364" y="218" class="t-muted">Control &amp; Data-Plane roles</text>
+  <text x="1364" y="238" class="t-muted">No wildcard Owner perms</text>
+
+  <rect x="1348" y="268" width="216" height="114" rx="14" fill="#0F172A" stroke="#FBBF24" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="1364" y="298" class="t-sec-h" fill="#FDE68A">Defender for Cloud</text>
+  <text x="1364" y="322" class="t-body">CSPM &amp; Threat Protection</text>
+  <text x="1364" y="344" class="t-muted">ACR &amp; AKS vulnerability</text>
+  <text x="1364" y="364" class="t-muted">SQL/Storage runtime alerts</text>
+
+  <rect x="1348" y="394" width="216" height="112" rx="14" fill="#0F172A" stroke="#A78BFA" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="1364" y="424" class="t-sec-h" fill="#DDD6FE">Monitor &amp; Logs</text>
+  <text x="1364" y="448" class="t-body">Log Analytics Workspace</text>
+  <text x="1364" y="470" class="t-muted">VNet Flow Logs + Activity</text>
+  <text x="1364" y="490" class="t-muted">SIEM / Sentinel detection</text>
+
+  <!-- Checklist by Tier Section -->
+  <rect x="36" y="524" width="1528" height="316" rx="16" fill="#0B1324" stroke="#334155" stroke-width="1.6" filter="url(#shadow)"/>
+  <rect x="610" y="536" width="380" height="30" rx="15" fill="#1E293B" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="800" y="556" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:15px;font-weight:800;fill:#F8FAFC;">Security Checklist by Tier (Day-1 Guardrails)</text>
+  <rect x="56" y="580" width="476" height="242" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-width="1.6"/>
+  <rect x="56" y="580" width="476" height="34" rx="10" fill="#38BDF8" fill-opacity="0.22"/>
+  <text x="74" y="602" style="font-family:Inter,sans-serif;font-size:16px;font-weight:800;fill:#F8FAFC;">Presentation Tier</text>
+  <rect x="74" y="626" width="16" height="16" rx="4" fill="#10B981"/>
+  <path d="M 77 634 L 81 638 L 87 630" fill="none" stroke="#090E1A" stroke-width="2.2"/>
+  <text x="100" y="638" class="t-chk">Azure Application Gateway with WAF (OWASP Top 10)</text>
+  <rect x="74" y="657" width="16" height="16" rx="4" fill="#10B981"/>
+  <path d="M 77 665 L 81 669 L 87 661" fill="none" stroke="#090E1A" stroke-width="2.2"/>
+  <text x="100" y="669" class="t-chk">Allow only HTTPS (443) inbound from Internet</text>
+  <rect x="74" y="688" width="16" height="16" rx="4" fill="#10B981"/>
+  <path d="M 77 696 L 81 700 L 87 692" fill="none" stroke="#090E1A" stroke-width="2.2"/>
+  <text x="100" y="700" class="t-chk">Enable Azure DDoS Protection (Standard / IP)</text>
+  <rect x="74" y="719" width="16" height="16" rx="4" fill="#10B981"/>
+  <path d="M 77 727 L 81 731 L 87 723" fill="none" stroke="#090E1A" stroke-width="2.2"/>
+  <text x="100" y="731" class="t-chk">Evaluate Azure Front Door for global edge WAF &amp; CDN</text>
+  <rect x="74" y="750" width="16" height="16" rx="4" fill="#10B981"/>
+  <path d="M 77 758 L 81 762 L 87 754" fill="none" stroke="#090E1A" stroke-width="2.2"/>
+  <text x="100" y="762" class="t-chk">Restrict inbound and outbound traffic with NSGs</text>
+  <rect x="74" y="781" width="16" height="16" rx="4" fill="#10B981"/>
+  <path d="M 77 789 L 81 793 L 87 785" fill="none" stroke="#090E1A" stroke-width="2.2"/>
+  <text x="100" y="793" class="t-chk">Enforce TLS 1.2+ and strong cipher suites</text>
+  <rect x="562" y="580" width="476" height="242" rx="12" fill="#0F172A" stroke="#A78BFA" stroke-width="1.6"/>
+  <rect x="562" y="580" width="476" height="34" rx="10" fill="#A78BFA" fill-opacity="0.22"/>
+  <text x="580" y="602" style="font-family:Inter,sans-serif;font-size:16px;font-weight:800;fill:#F8FAFC;">Application Tier</text>
+  <rect x="580" y="626" width="16" height="16" rx="4" fill="#10B981"/>
+  <path d="M 583 634 L 587 638 L 593 630" fill="none" stroke="#090E1A" stroke-width="2.2"/>
+  <text x="606" y="638" class="t-chk">Deploy App Service (VNet Integration) or Private AKS</text>
+  <rect x="580" y="657" width="16" height="16" rx="4" fill="#10B981"/>
+  <path d="M 583 665 L 587 669 L 593 661" fill="none" stroke="#090E1A" stroke-width="2.2"/>
+  <text x="606" y="669" class="t-chk">Use Managed Identity (system or user-assigned)</text>
+  <rect x="580" y="688" width="16" height="16" rx="4" fill="#10B981"/>
+  <path d="M 583 696 L 587 700 L 593 692" fill="none" stroke="#090E1A" stroke-width="2.2"/>
+  <text x="606" y="700" class="t-chk">Store all secrets, keys &amp; certs in Azure Key Vault</text>
+  <rect x="580" y="719" width="16" height="16" rx="4" fill="#10B981"/>
+  <path d="M 583 727 L 587 731 L 593 723" fill="none" stroke="#090E1A" stroke-width="2.2"/>
+  <text x="606" y="731" class="t-chk">Apply NSGs allowing strictly required ports (80/443)</text>
+  <rect x="580" y="750" width="16" height="16" rx="4" fill="#10B981"/>
+  <path d="M 583 758 L 587 762 L 593 754" fill="none" stroke="#090E1A" stroke-width="2.2"/>
+  <text x="606" y="762" class="t-chk">Scan images in ACR + Microsoft Defender for Cloud</text>
+  <rect x="580" y="781" width="16" height="16" rx="4" fill="#10B981"/>
+  <path d="M 583 789 L 587 793 L 593 785" fill="none" stroke="#090E1A" stroke-width="2.2"/>
+  <text x="606" y="793" class="t-chk">Enable application &amp; diagnostic resource logging</text>
+  <rect x="1068" y="580" width="476" height="242" rx="12" fill="#0F172A" stroke="#34D399" stroke-width="1.6"/>
+  <rect x="1068" y="580" width="476" height="34" rx="10" fill="#34D399" fill-opacity="0.22"/>
+  <text x="1086" y="602" style="font-family:Inter,sans-serif;font-size:16px;font-weight:800;fill:#F8FAFC;">Data Tier</text>
+  <rect x="1086" y="626" width="16" height="16" rx="4" fill="#10B981"/>
+  <path d="M 1089 634 L 1093 638 L 1099 630" fill="none" stroke="#090E1A" stroke-width="2.2"/>
+  <text x="1112" y="638" class="t-chk">Use Private Endpoints for SQL, Storage &amp; Cosmos DB</text>
+  <rect x="1086" y="657" width="16" height="16" rx="4" fill="#10B981"/>
+  <path d="M 1089 665 L 1093 669 L 1099 661" fill="none" stroke="#090E1A" stroke-width="2.2"/>
+  <text x="1112" y="669" class="t-chk">Disable public network access across data services</text>
+  <rect x="1086" y="688" width="16" height="16" rx="4" fill="#10B981"/>
+  <path d="M 1089 696 L 1093 700 L 1099 692" fill="none" stroke="#090E1A" stroke-width="2.2"/>
+  <text x="1112" y="700" class="t-chk">Enforce encryption at rest (SSE) &amp; in transit (TLS)</text>
+  <rect x="1086" y="719" width="16" height="16" rx="4" fill="#10B981"/>
+  <path d="M 1089 727 L 1093 731 L 1099 723" fill="none" stroke="#090E1A" stroke-width="2.2"/>
+  <text x="1112" y="731" class="t-chk">Configure TDE (Azure SQL) / Customer-Managed Keys</text>
+  <rect x="1086" y="750" width="16" height="16" rx="4" fill="#10B981"/>
+  <path d="M 1089 758 L 1093 762 L 1099 754" fill="none" stroke="#090E1A" stroke-width="2.2"/>
+  <text x="1112" y="762" class="t-chk">Apply Entra Data-Plane RBAC &amp; disable local keys</text>
+  <rect x="1086" y="781" width="16" height="16" rx="4" fill="#10B981"/>
+  <path d="M 1089 789 L 1093 793 L 1099 785" fill="none" stroke="#090E1A" stroke-width="2.2"/>
+  <text x="1112" y="793" class="t-chk">Enable backups, soft delete &amp; point-in-time recovery</text>
+  <rect x="36" y="858" width="1528" height="192" rx="16" fill="#0B1324" stroke="#475569" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="58" y="888" class="t-card-h">Cross-Cutting Security Controls (All Tiers)</text>
+  <rect x="58" y="904" width="286" height="72" rx="10" fill="#111C33" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="74" y="930" class="t-sec-h">Microsoft Entra ID &amp; RBAC</text>
+  <text x="74" y="952" class="t-muted">Verify explicitly, least privilege</text>
+
+  <rect x="358" y="904" width="286" height="72" rx="10" fill="#111C33" stroke="#A78BFA" stroke-width="1.2"/>
+  <text x="374" y="930" class="t-sec-h">Azure Policy Guardrails</text>
+  <text x="374" y="952" class="t-muted">Audit &amp; deny drift automatically</text>
+
+  <rect x="658" y="904" width="286" height="72" rx="10" fill="#111C33" stroke="#FBBF24" stroke-width="1.2"/>
+  <text x="674" y="930" class="t-sec-h">Defender for Cloud</text>
+  <text x="674" y="952" class="t-muted">Secure score &amp; threat alerts</text>
+
+  <rect x="958" y="904" width="286" height="72" rx="10" fill="#111C33" stroke="#34D399" stroke-width="1.2"/>
+  <text x="974" y="930" class="t-sec-h">Monitor &amp; Log Analytics</text>
+  <text x="974" y="952" class="t-muted">Centralized audit &amp; alerting</text>
+
+  <rect x="1258" y="904" width="284" height="72" rx="10" fill="#111C33" stroke="#FB7185" stroke-width="1.2"/>
+  <text x="1274" y="930" class="t-sec-h">Tags, FinOps &amp; Zero Trust</text>
+  <text x="1274" y="952" class="t-muted">Ownership, cost budgets &amp; verify</text>
+
+  <rect x="58" y="992" width="1484" height="44" rx="10" fill="#0F172A" stroke="#38BDF8" stroke-width="1.3"/>
+  <text x="800" y="1020" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:15px;font-weight:800;fill:#7DD3FC;">Day-1 Security Layers:   Identity   -&gt;   Network   -&gt;   Workload   -&gt;   Data   -&gt;   Governance   -&gt;   Monitoring</text>
+
+  <rect x="36" y="1066" width="1528" height="36" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <text x="56" y="1089" class="t-foot">Nubenetes Visual Architecture Blueprints · Track 1 (nubenetes.com/azure/)</text>
+  <text x="1544" y="1089" text-anchor="end" class="t-foot">Sources: Microsoft Learn (Application Gateway WAF · DDoS · Private AKS · Private Link · SQL TDE · Azure Policy · Defender · Zero Trust)</text>
+</svg>
