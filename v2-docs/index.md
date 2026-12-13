@@ -1278,9 +1278,9 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 <!-- VIDEO_SPOTLIGHT_END -->
 
-!!! tip "Architecture Blueprints — 6 Domain Tracks (3 Flagship Maps Open, 45 Blueprints Folded)"
+!!! tip "Architecture Blueprints — 6 Domain Tracks (3 Flagship Maps Open, 46 Blueprints Folded)"
     Start from the three open flagship maps (**DevOps Big Picture**, **AI Engineering Big Picture**, and the **Nubenetes GKE Reference Platform [`jenkins-2026`](https://github.com/nubenetes/jenkins-2026)**), then jump to any domain track and expand individual blueprints on demand:
-    **[1. Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`18`) · **[2. AI Engineering, Agentic Architectures and RAG](#ai-engineering-agentic-architectures-and-rag)** (`9`) · **[3. Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`7`) · **[4. Observability and AIOps](#observability-and-aiops)** (`3`) · **[5. APIs, Messaging, Streaming and Enterprise Integration](#apis-messaging-streaming-and-enterprise-integration)** (`9`) · **[6. AI-Era Delivery, Methodologies and Engineering Roles](#ai-era-delivery-methodologies-and-engineering-roles)** (`2`)
+    **[1. Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`19`) · **[2. AI Engineering, Agentic Architectures and RAG](#ai-engineering-agentic-architectures-and-rag)** (`9`) · **[3. Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`7`) · **[4. Observability and AIOps](#observability-and-aiops)** (`3`) · **[5. APIs, Messaging, Streaming and Enterprise Integration](#apis-messaging-streaming-and-enterprise-integration)** (`9`) · **[6. AI-Era Delivery, Methodologies and Engineering Roles](#ai-era-delivery-methodologies-and-engineering-roles)** (`2`)
 
 ## Foundations, Kubernetes and Multi-Cloud Security
 
@@ -1693,6 +1693,42 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
     - Run KubeVirt for core enterprise VM fleets and track KubeSwift as a lightweight Cloud Hypervisor microVM sandbox benchmark.
 
 👉 [**Explore the full KubeVirt vs. KubeSwift decision matrix in Kubernetes On-Premise →**](kubernetes-on-premise.md#architectural-blueprint-kubevirt-vs-kubeswift-enterprise-virtualization-and-ai-agent-microvm-comparison)
+
+</details>
+
+  </div>
+</div>
+
+### Enterprise Kubernetes Virtualization and VMware Exit Platforms: OpenShift Virtualization 5 vs. SUSE Harvester (RKE2) vs. Talos and KubeVirt
+
+!!! info "Turnkey Enterprise HCI Stacks Built on KubeVirt: Unifying Virtualization, Storage (Rook-Ceph vs. Longhorn) and Multi-Cluster Ops"
+    Enterprise teams rarely run upstream **[KubeVirt](https://kubevirt.io/)** ([CNCF Graduated](https://www.cncf.io/projects/kubevirt/)) bare—compare **[Red Hat OpenShift Virtualization 5](https://www.redhat.com/en/technologies/cloud-computing/openshift/virtualization)** (`RHCOS 10` + `ODF Rook-Ceph` + `MTV/Forklift` for vSphere &amp; Hyper-V + `HyperShift` + `5-yr ELC`), **[SUSE Harvester HCI (`RKE2`)](https://harvesterhci.io/)** (active FIPS `RKE2` replacing EOL `RKE1` + `Longhorn` + Rancher unified UI), **[Talos Linux](https://www.talos.dev/) + KubeVirt** (immutable API-only OS, `Cozystack`, zero license lock-in), and hypervisor-first **[Proxmox VE + CAPMOX](https://github.com/ionos-cloud/cluster-api-provider-proxmox)**. Expand below or explore the full matrix in [Kubernetes On-Premise](kubernetes-on-premise.md#architectural-blueprint-enterprise-kubernetes-virtualization-and-vmware-exit-platforms-openshift-5-suse-harvester-rke2-and-talos) and [OpenShift 5](ocp5.md).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">OpenShift Virtualization 5 · SUSE Harvester (RKE2 + Longhorn) · Talos + KubeVirt · Proxmox CAPMOX</span>
+
+[🔍 Open Full-Page Comparison Diagram ↗](images/nubenetes_enterprise_k8s_hci_vmware_exit_platforms.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🏢 Expand Enterprise K8s Virtualization &amp; VMware Exit Matrix (OCP 5 vs. Harvester RKE2 vs. Talos vs. Proxmox)</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Enterprise Kubernetes Virtualization and VMware Exit Platforms — OpenShift Virtualization 5 vs. SUSE Harvester RKE2 vs. Talos and KubeVirt by Nubenetes](images/nubenetes_enterprise_k8s_hci_vmware_exit_platforms.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_enterprise_k8s_hci_vmware_exit_platforms.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page comparison diagram: Enterprise Kubernetes Virtualization Platforms" }
+
+</div>
+
+1. **OpenShift Virtualization 5 ([OCP 5](https://www.redhat.com/en/technologies/cloud-computing/openshift-5), [Forklift/MTV](https://github.com/kubev2v/forklift))**: Regulated enterprise standard unifying `RHCOS 10`, `KubeVirt`, `ODF (Rook-Ceph)`, `HyperShift`, Autopilot Day-1, direct Hyper-V/vSphere migrations, and 5-year ELC SLAs.
+2. **SUSE Harvester HCI ([Harvester](https://harvesterhci.io/), [`RKE2`](https://docs.rke2.io/))**: Lightweight open-source HCI pairing FIPS `RKE2` (replacing EOL `RKE1`) + `KubeVirt` + `Longhorn` + `Kube-OVN` under Rancher's unified VM and Kubernetes console.
+3. **Talos Linux + KubeVirt ([Talos](https://www.talos.dev/), [Cozystack](https://cozystack.io/))**: Immutable zero-SSH bare-metal OS + `KubeVirt` + `Rook-Ceph` (+ `Kamaji` in Cozystack) for EU sovereign clouds and zero license lock-in.
+4. **Proxmox VE + `CAPMOX` ([Proxmox CAPI](https://github.com/ionos-cloud/cluster-api-provider-proxmox))**: Hypervisor-first contrast when teams keep KVM outside Kubernetes while provisioning K8s declaratively via Cluster API.
+
+👉 [**Explore the full Enterprise HCI matrix in Kubernetes On-Premise →**](kubernetes-on-premise.md#architectural-blueprint-enterprise-kubernetes-virtualization-and-vmware-exit-platforms-openshift-5-suse-harvester-rke2-and-talos) · [**Visit OpenShift 5 Hub →**](ocp5.md)
 
 </details>
 

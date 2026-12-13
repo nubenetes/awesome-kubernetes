@@ -64,6 +64,14 @@ Curated architectural reference and resource hub for **Red Hat OpenShift Contain
 
 ## OpenShift Virtualization 5 and Unified Workloads
 
+> **2026+ Nubenetes Architectural Blueprint — Enterprise Kubernetes Virtualization &amp; VMware Exit Platforms (`OCP 5` vs. `SUSE Harvester RKE2` vs. `Talos + KubeVirt` vs. `Proxmox + CAPMOX`):** Contrast how **OpenShift Virtualization 5** (`RHCOS 10` + `KubeVirt` + `ODF Rook-Ceph` + `MTV/Forklift` + `HyperShift` + 5-year ELC) compares with **SUSE Harvester (`RKE2` + `Longhorn`)**, **Talos + KubeVirt**, and **Proxmox VE + `CAPMOX`** in the **[Enterprise K8s Virtualization Blueprint](/kubernetes-on-premise/#architectural-blueprint-enterprise-kubernetes-virtualization-and-vmware-exit-platforms-openshift-5-suse-harvester-rke2-and-talos)**.
+
+<center markdown="1">
+
+[![Enterprise Kubernetes Virtualization and VMware Exit Platforms — OpenShift Virtualization 5 vs. SUSE Harvester RKE2 vs. Talos and KubeVirt by Nubenetes](/images/nubenetes_enterprise_k8s_hci_vmware_exit_platforms.svg)](/images/nubenetes_enterprise_k8s_hci_vmware_exit_platforms.svg)
+
+</center>
+
 - **(2026)** [What is New in Red Hat OpenShift Virtualization 5](https://www.redhat.com/en/blog/unlocking-next-generation-workloads-whats-new-red-hat-openshift-virtualization-5) 🌟 - Official Red Hat deep dive into OpenShift Virtualization 5, introducing Virtualization Autopilot Day-1 baselines, native VM templates, natural-language VM provisioning via Lightspeed, and direct migration from Microsoft Hyper-V.
 - **(2026)** [GitHub: kubevirt/kubevirt](https://github.com/kubevirt/kubevirt) 🌟 - Upstream CNCF virtualization engine powering OpenShift Virtualization 5, enabling side-by-side orchestration of enterprise virtual machines and containers on a single Kubernetes control plane.
 
