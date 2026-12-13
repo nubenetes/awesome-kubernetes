@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="hdrADO" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="42%" stop-color="#005A9E"/>
+      <stop offset="76%" stop-color="#0078D4"/>
+      <stop offset="100%" stop-color="#0E7490"/>
+    </linearGradient>
+    <linearGradient id="banADO" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EFF6FF"/>
+      <stop offset="50%" stop-color="#F0F9FF"/>
+      <stop offset="100%" stop-color="#ECFEFF"/>
+    </linearGradient>
+    <marker id="arrADO" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0078D4"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas & Frame -->
+  <rect x="0" y="0" width="1600" height="1120" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1568" height="1088" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Header Band -->
+  <path d="M 16 34 Q 16 16 34 16 L 1566 16 Q 1584 16 1584 34 L 1584 108 L 16 108 Z" fill="url(#hdrADO)"/>
+  <text x="42" y="44" fill="#BAE6FD" font-size="12.5" font-weight="700" letter-spacing="2.0">NUBENETES CI/CD &amp; DEVSECOPS ARCHITECTURE BLUEPRINT</text>
+  <text x="42" y="81" fill="#FFFFFF" font-size="26.5" font-weight="800" letter-spacing="-0.4">Azure Pipelines YAML — Anatomy of a CI Pipeline (Pipeline as Code)</text>
+  <rect x="1086" y="38" width="472" height="44" rx="22" fill="#0F172A" fill-opacity="0.62" stroke="#BAE6FD" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="1322" y="65" text-anchor="middle" fill="#E0F2FE" font-size="11" font-weight="800" letter-spacing="0.8">TRIGGER · POOL · STAGES · JOBS · STEPS · VARIABLES</text>
+
+  <!-- Subtitle Banner -->
+  <rect x="36" y="120" width="1528" height="44" rx="10" fill="url(#banADO)" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="48" y="129" width="136" height="26" rx="6" fill="#0078D4"/>
+  <text x="116" y="146" text-anchor="middle" fill="#FFFFFF" font-size="10.2" font-weight="800" letter-spacing="0.5">YAML PIPELINE</text>
+  <text x="200" y="147" fill="#1E293B" font-size="13.2" font-weight="700">Define CI/CD workflows as version-controlled code (azure-pipelines.yml) alongside source files for repeatable, PR-reviewed delivery.</text>
+
+  <!-- ==================== ZONE 1: CI PIPELINE WORKFLOW ==================== -->
+  <rect x="36" y="178" width="1528" height="206" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="54" y="192" width="38" height="24" rx="6" fill="#0078D4"/>
+  <text x="73" y="208" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800">01</text>
+  <text x="104" y="209" fill="#0F172A" font-size="15.5" font-weight="800">End-to-End CI Pipeline Workflow Example (Azure Pipelines)</text>
+  <text x="1544" y="208" text-anchor="end" fill="#64748B" font-size="12" font-weight="600">Automated Build · Quality &amp; Security Gates · Immutable Artifacts</text>
+
+  <!-- Code Push Card -->
+  <rect x="56" y="246" width="246" height="114" rx="10" fill="#FFFFFF" stroke="#F97316" stroke-width="1.8"/>
+  <rect x="74" y="258" width="106" height="22" rx="11" fill="#FFEDD5"/>
+  <text x="127" y="273" text-anchor="middle" fill="#9A3412" font-size="10.2" font-weight="800">TRIGGER EVENT</text>
+  <text x="179" y="306" text-anchor="middle" fill="#0F172A" font-size="16" font-weight="800">Code Push / PR</text>
+  <text x="179" y="328" text-anchor="middle" fill="#475569" font-size="12" font-weight="600">Azure Repos · GitHub</text>
+  <text x="179" y="346" text-anchor="middle" fill="#C2410C" font-size="11" font-weight="700">Starts azure-pipelines.yml</text>
+
+  <line x1="304" y1="303" x2="352" y2="303" stroke="#0078D4" stroke-width="2.4" marker-end="url(#arrADO)"/>
+
+  <!-- Azure Pipelines CI Dashed Container -->
+  <rect x="358" y="226" width="1186" height="146" rx="12" fill="#FFFFFF" stroke="#0078D4" stroke-width="1.6" stroke-dasharray="7 5"/>
+  <rect x="376" y="236" width="168" height="22" rx="11" fill="#DBEAFE"/>
+  <text x="460" y="251" text-anchor="middle" fill="#1E40AF" font-size="10.5" font-weight="800">AZURE PIPELINES (CI)</text>
+  <text x="1526" y="251" text-anchor="end" fill="#475569" font-size="11.5" font-weight="700">Microsoft-Hosted Agent / Azure Managed DevOps Pool</text>
+
+  <!-- Stage 1: Build -->
+  <rect x="378" y="268" width="356" height="90" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
+  <rect x="394" y="280" width="76" height="20" rx="10" fill="#1D4ED8"/>
+  <text x="432" y="294" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">STAGE 1</text>
+  <text x="482" y="296" fill="#1E3A8A" font-size="15.5" font-weight="800">Build</text>
+  <text x="394" y="320" fill="#1E293B" font-size="12" font-weight="600">Restore packages, compile solution</text>
+  <text x="394" y="338" fill="#1D4ED8" font-size="11.2" font-weight="700">DotNetCoreCLI@2 / container image build</text>
+
+  <line x1="736" y1="313" x2="764" y2="313" stroke="#0078D4" stroke-width="2.4" marker-end="url(#arrADO)"/>
+
+  <!-- Stage 2: Test & Scan -->
+  <rect x="770" y="268" width="356" height="90" rx="10" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.6"/>
+  <rect x="786" y="280" width="76" height="20" rx="10" fill="#6D28D9"/>
+  <text x="824" y="294" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">STAGE 2</text>
+  <text x="874" y="296" fill="#4C1D95" font-size="15.5" font-weight="800">Test &amp; DevSecOps Scan</text>
+  <text x="786" y="320" fill="#1E293B" font-size="12" font-weight="600">Execute automated tests &amp; code coverage</text>
+  <text x="786" y="338" fill="#6D28D9" font-size="11.2" font-weight="700">SAST · secret scan · dependency CVE check</text>
+
+  <line x1="1128" y1="313" x2="1156" y2="313" stroke="#0078D4" stroke-width="2.4" marker-end="url(#arrADO)"/>
+
+  <!-- Stage 3: Publish -->
+  <rect x="1162" y="268" width="362" height="90" rx="10" fill="#ECFDF5" stroke="#059669" stroke-width="1.6"/>
+  <rect x="1178" y="280" width="76" height="20" rx="10" fill="#059669"/>
+  <text x="1216" y="294" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">STAGE 3</text>
+  <text x="1266" y="296" fill="#065F46" font-size="15.5" font-weight="800">Publish</text>
+  <text x="1178" y="320" fill="#1E293B" font-size="12" font-weight="600">Publish versioned build artifacts</text>
+  <text x="1178" y="338" fill="#047857" font-size="11.2" font-weight="700">Azure Artifacts · ACR · Release readiness</text>
+
+  <!-- ==================== ZONE 2: SAMPLE YAML + ANATOMY BREAKDOWN ==================== -->
+  <!-- Left Panel: Sample YAML -->
+  <rect x="36" y="398" width="664" height="500" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="54" y="412" width="38" height="24" rx="6" fill="#0F172A"/>
+  <text x="73" y="428" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800">02</text>
+  <text x="104" y="429" fill="#0F172A" font-size="15.5" font-weight="800">Sample YAML — CI Pipeline</text>
+
+  <!-- Editor Window -->
+  <rect x="56" y="448" width="624" height="432" rx="10" fill="#0F172A" stroke="#334155" stroke-width="1.4"/>
+  <path d="M 56 458 Q 56 448 66 448 L 670 448 Q 680 448 680 458 L 680 486 L 56 486 Z" fill="#1E293B"/>
+  <circle cx="78" cy="467" r="5" fill="#EF4444"/>
+  <circle cx="96" cy="467" r="5" fill="#F59E0B"/>
+  <circle cx="114" cy="467" r="5" fill="#10B981"/>
+  <text x="136" y="472" fill="#E2E8F0" font-size="12.5" font-weight="700" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace">azure-pipelines.yml</text>
+
+  <!-- Code Lines -->
+  <g font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="13">
+    <text x="74" y="514" fill="#64748B"> 1</text>
+    <text x="108" y="514" fill="#7DD3FC">trigger:</text>
+
+    <text x="74" y="536" fill="#64748B"> 2</text>
+    <text x="108" y="536" fill="#FCD34D">  - main</text>
+
+    <text x="74" y="562" fill="#64748B"> 3</text>
+    <text x="108" y="562" fill="#7DD3FC">variables:</text>
+
+    <text x="74" y="584" fill="#64748B"> 4</text>
+    <text x="108" y="584" fill="#A5F3FC">  buildConfiguration: </text>
+    <text x="278" y="584" fill="#86EFAC">'Release'</text>
+
+    <text x="74" y="610" fill="#64748B"> 5</text>
+    <text x="108" y="610" fill="#C4B5FD">stages:</text>
+
+    <text x="74" y="632" fill="#64748B"> 6</text>
+    <text x="108" y="632" fill="#E2E8F0">  - </text>
+    <text x="139" y="632" fill="#C4B5FD">stage:</text>
+    <text x="194" y="632" fill="#86EFAC"> Build</text>
+
+    <text x="74" y="654" fill="#64748B"> 7</text>
+    <text x="108" y="654" fill="#E2E8F0">    displayName: </text>
+    <text x="242" y="654" fill="#86EFAC">'Build Stage'</text>
+
+    <text x="74" y="676" fill="#64748B"> 8</text>
+    <text x="108" y="676" fill="#86EFAC">    jobs:</text>
+
+    <text x="74" y="698" fill="#64748B"> 9</text>
+    <text x="108" y="698" fill="#E2E8F0">      - </text>
+    <text x="171" y="698" fill="#86EFAC">job:</text>
+    <text x="210" y="698" fill="#FDE68A"> Build</text>
+
+    <text x="74" y="720" fill="#64748B">10</text>
+    <text x="108" y="720" fill="#FDE68A">        pool:</text>
+
+    <text x="74" y="742" fill="#64748B">11</text>
+    <text x="108" y="742" fill="#E2E8F0">          vmImage: </text>
+    <text x="258" y="742" fill="#86EFAC">'ubuntu-latest'</text>
+
+    <text x="74" y="764" fill="#64748B">12</text>
+    <text x="108" y="764" fill="#93C5FD">        steps:</text>
+
+    <text x="74" y="786" fill="#64748B">13</text>
+    <text x="108" y="786" fill="#E2E8F0">          - </text>
+    <text x="202" y="786" fill="#F9A8D4">task:</text>
+    <text x="249" y="786" fill="#FDE68A"> DotNetCoreCLI@2</text>
+
+    <text x="74" y="808" fill="#64748B">14</text>
+    <text x="108" y="808" fill="#E2E8F0">            displayName: </text>
+    <text x="304" y="808" fill="#86EFAC">'Build Solution'</text>
+
+    <text x="74" y="830" fill="#64748B">15</text>
+    <text x="108" y="830" fill="#E2E8F0">            inputs:</text>
+
+    <text x="74" y="852" fill="#64748B">16</text>
+    <text x="108" y="852" fill="#E2E8F0">              command: </text>
+    <text x="290" y="852" fill="#86EFAC">'build'</text>
+
+    <text x="74" y="870" fill="#64748B">17</text>
+    <text x="108" y="870" fill="#E2E8F0">              arguments: </text>
+    <text x="304" y="870" fill="#86EFAC">'--configuration $(buildConfiguration)'</text>
+  </g>
+
+  <!-- Right Panel: YAML Breakdown (7 Components) -->
+  <rect x="718" y="398" width="846" height="500" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="736" y="412" width="38" height="24" rx="6" fill="#0078D4"/>
+  <text x="755" y="428" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800">03</text>
+  <text x="786" y="429" fill="#0F172A" font-size="15.5" font-weight="800">YAML Anatomy Breakdown (7 Core Keywords)</text>
+
+  <!-- 7 Rows neatly spaced from y=448 to y=880 (each h=54, gap=8) -->
+  <!-- Row 1: trigger -->
+  <rect x="738" y="448" width="806" height="54" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="752" y="460" width="134" height="30" rx="7" fill="#DBEAFE"/>
+  <text x="819" y="480" text-anchor="middle" fill="#1E40AF" font-size="13" font-weight="800" font-family="'JetBrains Mono', Consolas, monospace">trigger:</text>
+  <text x="904" y="472" fill="#0F172A" font-size="13" font-weight="800">Defines when the pipeline executes</text>
+  <text x="904" y="490" fill="#475569" font-size="11.5" font-weight="600">Runs automatically on commits to specified branches (e.g., main) or PR validation.</text>
+
+  <!-- Row 2: pool -->
+  <rect x="738" y="510" width="806" height="54" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="752" y="522" width="134" height="30" rx="7" fill="#FEF3C7"/>
+  <text x="819" y="542" text-anchor="middle" fill="#92400E" font-size="13" font-weight="800" font-family="'JetBrains Mono', Consolas, monospace">pool:</text>
+  <text x="904" y="534" fill="#0F172A" font-size="13" font-weight="800">Specifies the agent execution environment</text>
+  <text x="904" y="552" fill="#475569" font-size="11.5" font-weight="600">Targets Microsoft-hosted VMs (ubuntu-latest) or private VNet Azure Managed DevOps Pools.</text>
+
+  <!-- Row 3: stages -->
+  <rect x="738" y="572" width="806" height="54" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="752" y="584" width="134" height="30" rx="7" fill="#EDE9FE"/>
+  <text x="819" y="604" text-anchor="middle" fill="#5B21B6" font-size="13" font-weight="800" font-family="'JetBrains Mono', Consolas, monospace">stages:</text>
+  <text x="904" y="596" fill="#0F172A" font-size="13" font-weight="800">Organizes the pipeline into logical phases</text>
+  <text x="904" y="614" fill="#475569" font-size="11.5" font-weight="600">Separates major boundaries (Build, Security Scan, Deploy) with approvals &amp; dependencies.</text>
+
+  <!-- Row 4: jobs -->
+  <rect x="738" y="634" width="806" height="54" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="752" y="646" width="134" height="30" rx="7" fill="#DCFCE7"/>
+  <text x="819" y="666" text-anchor="middle" fill="#166534" font-size="13" font-weight="800" font-family="'JetBrains Mono', Consolas, monospace">jobs:</text>
+  <text x="904" y="658" fill="#0F172A" font-size="13" font-weight="800">Groups related execution steps on one agent</text>
+  <text x="904" y="676" fill="#475569" font-size="11.5" font-weight="600">Jobs inside a stage can run in parallel across independent agents or depend on each other.</text>
+
+  <!-- Row 5: steps -->
+  <rect x="738" y="696" width="806" height="54" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="752" y="708" width="134" height="30" rx="7" fill="#E0F2FE"/>
+  <text x="819" y="728" text-anchor="middle" fill="#075985" font-size="13" font-weight="800" font-family="'JetBrains Mono', Consolas, monospace">steps:</text>
+  <text x="904" y="720" fill="#0F172A" font-size="13" font-weight="800">Defines ordered scripts or tasks inside a job</text>
+  <text x="904" y="738" fill="#475569" font-size="11.5" font-weight="600">Sequential list of shell scripts, templates, or packaged tasks sharing the agent workspace.</text>
+
+  <!-- Row 6: task -->
+  <rect x="738" y="758" width="806" height="54" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="752" y="770" width="134" height="30" rx="7" fill="#FCE7F3"/>
+  <text x="819" y="790" text-anchor="middle" fill="#9D174D" font-size="13" font-weight="800" font-family="'JetBrains Mono', Consolas, monospace">task:</text>
+  <text x="904" y="782" fill="#0F172A" font-size="13" font-weight="800">Invokes versioned, reusable actions</text>
+  <text x="904" y="800" fill="#475569" font-size="11.5" font-weight="600">Pinned major versions (e.g., DotNetCoreCLI@2) ensure deterministic build &amp; scan behavior.</text>
+
+  <!-- Row 7: variables -->
+  <rect x="738" y="820" width="806" height="60" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="752" y="835" width="134" height="30" rx="7" fill="#CCFBF1"/>
+  <text x="819" y="855" text-anchor="middle" fill="#115E59" font-size="13" font-weight="800" font-family="'JetBrains Mono', Consolas, monospace">variables:</text>
+  <text x="904" y="846" fill="#0F172A" font-size="13" font-weight="800">Centralizes reusable config &amp; Key Vault references</text>
+  <text x="904" y="864" fill="#475569" font-size="11.5" font-weight="600">Parameterizes builds cleanly while delegating secrets to Variable Groups &amp; Entra WIF.</text>
+
+  <!-- ==================== ZONE 3: WHY YAML + DEVSECOPS & KEY TAKEAWAYS ==================== -->
+  <rect x="36" y="912" width="752" height="122" rx="12" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.5"/>
+  <rect x="54" y="926" width="236" height="22" rx="11" fill="#1D4ED8"/>
+  <text x="172" y="941" text-anchor="middle" fill="#FFFFFF" font-size="10.2" font-weight="800">WHY YAML + DEVSECOPS FOUNDATION</text>
+  <text x="54" y="972" fill="#0F172A" font-size="12.5" font-weight="700">✓ Pipeline as Code — Workflow changes are versioned &amp; PR-reviewed like app code</text>
+  <text x="54" y="994" fill="#1E293B" font-size="12.2" font-weight="600">✓ Consistent, repeatable builds across teams via reusable YAML templates</text>
+  <text x="54" y="1016" fill="#1E293B" font-size="12.2" font-weight="600">✓ Built-in DevSecOps gates: SAST, CVE scanning &amp; keyless Workload Identity auth</text>
+
+  <rect x="812" y="912" width="752" height="122" rx="12" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.5"/>
+  <rect x="830" y="926" width="166" height="22" rx="11" fill="#059669"/>
+  <text x="913" y="941" text-anchor="middle" fill="#FFFFFF" font-size="10.2" font-weight="800">KEY ARCHITECT TAKEAWAYS</text>
+  <text x="830" y="972" fill="#0F172A" font-size="12.5" font-weight="700">• Separate structure cleanly: Stages (phases) → Jobs (agents) → Steps (actions)</text>
+  <text x="830" y="994" fill="#1E293B" font-size="12.2" font-weight="600">• Start lean with CI (Build → Test → Publish), then layer security &amp; CD approvals</text>
+  <text x="830" y="1016" fill="#1E293B" font-size="12.2" font-weight="600">• Swap pool targets to Azure Managed DevOps Pools when private VNet access is needed</text>
+
+  <!-- Footer Band -->
+  <rect x="36" y="1048" width="1528" height="44" rx="10" fill="#0F172A"/>
+  <rect x="48" y="1057" width="142" height="26" rx="6" fill="#0078D4"/>
+  <text x="119" y="1074" text-anchor="middle" fill="#FFFFFF" font-size="10.2" font-weight="800" letter-spacing="0.5">PIPELINE AS CODE</text>
+  <text x="206" y="1075" fill="#F8FAFC" font-size="12.5" font-weight="700">Treating CI pipelines as reviewed code ensures reproducible builds, faster onboarding, and auditable DevSecOps security.</text>
+  <text x="1548" y="1075" text-anchor="end" fill="#7DD3FC" font-size="11" font-weight="700">Nubenetes · nubenetes.com/cicd/</text>
+</svg>
