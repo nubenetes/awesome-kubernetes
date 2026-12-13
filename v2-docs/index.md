@@ -98,7 +98,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <a href="/blueprints/" style="text-decoration: none; color: inherit; display: block;">
     <div class="hero-badge-card hero-badge-card--cyan">
       <div class="hero-badge-icon">📐</div>
-      <div class="hero-badge-title">58 Blueprints</div>
+      <div class="hero-badge-title">59 Blueprints</div>
       <div class="hero-badge-subtitle">Vector SVG Gallery</div>
     </div>
   </a>
@@ -1291,13 +1291,13 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 ## Visual Architecture Blueprints: Start Here and Track Guide
 
-Nubenetes curates **58 original, vendor-neutral visual architecture blueprints** organized across **7 balanced domain tracks** (**4 flagship panoramas open by default**, **54 deep-dive diagrams folded on demand** to keep the homepage fast and scannable). Instead of marketing slideware, every SVG distills real production trade-offs — CNCF project maturity, FinOps unit economics, Zero-Trust security boundaries, failure modes, and HTTP-200 verified official documentation — and links straight into a full category hub with YAML/CLI manifests, decision matrices, and V1 historical archives. Prefer a visual filterable catalog? Open the **[📐 Visual Architecture Blueprints Gallery](/blueprints/)** to filter all `58` vector diagrams by Cloud, Role, or Track.
+Nubenetes curates **59 original, vendor-neutral visual architecture blueprints** organized across **7 balanced domain tracks** (**4 flagship panoramas open by default**, **55 deep-dive diagrams folded on demand** to keep the homepage fast and scannable). Instead of marketing slideware, every SVG distills real production trade-offs — CNCF project maturity, FinOps unit economics, Zero-Trust security boundaries, failure modes, and HTTP-200 verified official documentation — and links straight into a full category hub with YAML/CLI manifests, decision matrices, and V1 historical archives. Prefer a visual filterable catalog? Open the **[📐 Visual Architecture Blueprints Gallery](/blueprints/)** to filter all `59` vector diagrams by Cloud, Role, or Track.
 
 1. **[Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`12` blueprints) — Master the core DevOps-to-Kubernetes mental model: Docker + K8s container lifecycle, Kubernetes `1.38` (`KEP-4960` / `KEP-3541`), `HPA`/`VPA`/`CA` and Karpenter scaling, VM-to-K8s FinOps thresholds, 9-layer K8s defense-in-depth, AWS/Azure/GCP 3-tier security isolation, and modern Gateway API + Istio Ambient networking.
 2. **[Kubernetes Virtualization, Multi-Cluster, Storage and Resilience](#kubernetes-virtualization-multi-cluster-storage-and-resilience)** (`8` blueprints) — Essential for hybrid, on-premises, EU sovereign, and VMware-exit architects: `KubeVirt` vs. `KubeSwift`, `OpenShift Virtualization 5` vs. `SUSE Harvester (RKE2)` vs. `Talos`, Cluster API multi-cloud/hosted control planes, `Rook-Ceph` vs. `Longhorn`/`OpenEBS`, and `Velero`/`VolSync` EU DORA disaster recovery.
 3. **[AI Engineering, Agentic Architectures and RAG](#ai-engineering-agentic-architectures-and-rag)** (`10` blueprints) — Bridge 48 foundational AI concepts into production systems: 9-layer agentic design, Zero-Trust request paths, permission-aware RAG (`Foundry IQ`), Google Cloud and Microsoft Foundry stacks, Kubeflow MCP v0.2, self-hosted K8s GPU inference (`vLLM`/`KServe`/`DRA`/`Kueue`), and LLM Gateways.
 4. **[Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`12` blueprints) — Build repeatable Internal Developer Platforms without Click-Ops: the live-validated GKE reference platform ([`jenkins-2026`](https://github.com/nubenetes/jenkins-2026)), `Terraform/OpenTofu` vs. `Crossplane`/`Kro`, `AVM` + AI-generated IaC governance + private Managed DevOps Pools, multi-region Azure `Simulated Stacks` (`terraform-azure-devops` `v1.8.13` + `v2.5.0-agentic` CAF/WAF Dec 2026 & Day-0-to-Decommission SRE blueprint), Ansible, Argo CD v3.6 multi-org `repo-creds`, GitOps Secrets (`ESO`/`Sealed Secrets`/`SOPS`/`CSI`), Progressive Delivery (`Argo Rollouts` vs. `Flux + Flagger`), and **Multi-Agent Read-Only GitOps Operations** (`7` agents, zero prod writes).
-5. **[Observability and AIOps](#observability-and-aiops)** (`4` blueprints) — Own your telemetry economics and cut observability ingest bills by `40–70%`: 7-pillar stacks (`Grafana 13.3.2 OSS` and `Datadog + Bits AI`), VS Code Copilot Azure Observability Skills, and two-tier OpenTelemetry Collector pipelines (`Agent DaemonSet → Gateway` Tail Sampling &amp; `eBPF`).
+5. **[Observability and AIOps](#observability-and-aiops)** (`5` blueprints) — Own your telemetry economics and cut observability ingest bills by `40–70%`: 7-pillar stacks (`Grafana 13.3.2 OSS` and `Datadog + Bits AI`), VS Code Copilot Azure Observability Skills, two-tier OpenTelemetry Collector pipelines (`Agent DaemonSet → Gateway` Tail Sampling &amp; `eBPF`), and regulated multi-account **Amazon EKS AIOps (`Amazon Bedrock AgentCore`, `7` specialist agents, `44` read-only tools, Hub-and-Spoke `AWS STS` boundaries)**.
 6. **[APIs, Messaging, Streaming and Enterprise Integration](#apis-messaging-streaming-and-enterprise-integration)** (`10` blueprints) — Engineer resilient data-in-motion and persistent backends: 8 software architecture patterns traced end-to-end, REST vs. Event-Driven &amp; Richardson HATEOAS, `Apache Kafka 4.x` vs. RabbitMQ/Redpanda/NATS, TIBCO BWCE migration, Notification &amp; Service Bus Claim-Check patterns, CDC, and `CloudNativePG` vs. Managed Cloud DBaaS.
 7. **[AI-Era Delivery, Methodologies and Engineering Roles](#ai-era-delivery-methodologies-and-engineering-roles)** (`2` blueprints) — Adapt engineering operating models and careers for `2026–2027`: Post-Scrum / Kanban WIP / `AWS AI-DLC` / `AI Software Factories` + AI-PM 2027 capabilities, and AI Engineer vs. ML Engineer.
 
@@ -1309,7 +1309,7 @@ Nubenetes curates **58 original, vendor-neutral visual architecture blueprints**
 
     *3-Step Study Loop:* Scan the SVG topology (`30 sec`) → Check the trade-off matrix &amp; production pitfalls (`2 min`) → Adapt the placeholder YAML/CLI reference inside the linked V2 category hub (`5 min`).
 
-    *Navigation Tip:* Use the sticky **On this page** outline in the right sidebar to jump straight to any of the `58` individual blueprints without scrolling through a duplicate table of contents, expand any folded card inline, or click **Open Full-Page Diagram ↗** for full-resolution vector SVG inspection.
+    *Navigation Tip:* Use the sticky **On this page** outline in the right sidebar to jump straight to any of the `59` individual blueprints without scrolling through a duplicate table of contents, expand any folded card inline, or click **Open Full-Page Diagram ↗** for full-resolution vector SVG inspection.
 
 <div class="devops-stack-showcase" markdown="1">
   <div class="devops-stack-guide" markdown="1">
@@ -1319,7 +1319,7 @@ Nubenetes curates **58 original, vendor-neutral visual architecture blueprints**
 
 | Engineering Problem or Question | Start With These Blueprints | Core Architectural Takeaway |
 | :--- | :--- | :--- |
-| **Pod failures, OOMKills, or `Pending` loops** | **[Pod Lifecycle](#foundations-blueprint-the-complete-kubernetes-pod-lifecycle-manifest-to-termination)** · **[HPA/VPA/CA](#kubernetes-autoscaling-blueprint-hpa-vs-vpa-vs-cluster-autoscaler)** · **[Karpenter](#node-autoscaling-blueprint-how-karpenter-scales-kubernetes-nodes-6-step-lifecycle)** | Pair HPA (replicas) + Karpenter (nodes), isolate VPA off HPA CPU metrics, and decode `Pending`/`CrashLoopBackOff` stages cleanly. |
+| **Pod failures, OOMKills, or `Pending` loops** | **[Pod Lifecycle](#foundations-blueprint-the-complete-kubernetes-pod-lifecycle-manifest-to-termination)** · **[HPA/VPA/CA](#kubernetes-autoscaling-blueprint-hpa-vs-vpa-vs-cluster-autoscaler)** · **[Karpenter](#node-autoscaling-blueprint-how-karpenter-scales-kubernetes-nodes-6-step-lifecycle)** · **[Bedrock AgentCore EKS AIOps](#aiops-blueprint-regulated-amazon-eks-troubleshooting-with-amazon-bedrock-agentcore)** | Pair HPA (replicas) + Karpenter (nodes), isolate VPA off HPA CPU metrics, decode `Pending`/`CrashLoopBackOff` stages cleanly, or cut multi-cluster EKS triage to `<15s` (p90) with read-only AgentCore specialists. |
 | **Exiting VMware / running VMs on K8s** | **[KubeVirt vs. KubeSwift](#architecture-comparison-kubevirt-vs-kubeswift-for-enterprise-vms-kubernetes-on-kubernetes-and-ai-agent-sandboxes)** · **[OCP 5 / Harvester / Talos](#enterprise-kubernetes-virtualization-and-vmware-exit-platforms-openshift-virtualization-5-vs-suse-harvester-rke2-vs-talos-and-kubevirt)** | Standardize on **KubeVirt** (CNCF Graduated) via OCP 5, Harvester (RKE2), or Talos; track KubeSwift for zero-NIC AI microVMs. |
 | **Rising observability / SaaS ingest bills** | **[OpenTelemetry Collector FinOps](#opentelemetry-collector-architecture-and-telemetry-finops-agent-vs-gateway-ebpf-and-tail-sampling)** | Separate `Agent` DaemonSets (`traceID` hashing) from `Gateway` Tail Sampling &amp; cardinality drops to cut bills `40–70%`. |
 | **Storing &amp; rotating secrets in GitOps** | **[GitOps Secrets Management](#gitops-secrets-management-compared-external-secrets-operator-vs-sealed-secrets-vs-sops-vs-secrets-store-csi)** | Replace static keys with OIDC Workload Identity first, then pick **ESO** (enterprise default), SOPS (bootstrap), or CSI `tmpfs`. |
@@ -3274,6 +3274,43 @@ Capabilities often overlap—and some platforms cover more than one role—but s
   </div>
 </div>
 
+### AIOps Blueprint: Regulated Amazon EKS Troubleshooting with Amazon Bedrock AgentCore
+
+!!! info "30 Min → Under 15s (p90) Regulated Multi-Account EKS Diagnostics via Read-Only AgentCore Swarms &amp; AWS STS"
+    Built on **[Amazon Bedrock AgentCore](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html)** (featured in the **[Invesco AWS FinServ case study](https://aws.amazon.com/blogs/industries/how-invesco-cut-kubernetes-troubleshooting-from-30-minutes-to-seconds-with-amazon-bedrock-agentcore/)**), a **Coordinator + 7 specialist multi-agent swarm** backed by **44 custom read-only Python tools** compresses multi-cluster Amazon EKS troubleshooting from `~30 minutes` to `<15s` (`p90`) while **[Bedrock Guardrails](https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails.html)**, **[AWS AppConfig](https://docs.aws.amazon.com/appconfig/latest/userguide/what-is-aws-appconfig.html)**, and hub-and-spoke **[AWS STS `AssumeRole`](https://docs.aws.amazon.com/STS/latest/APIReference/API_AssumeRole.html)** IAM boundaries prevent sensitive data exfiltration. Expand below or read the full walkthrough in [Kubernetes Troubleshooting](kubernetes-troubleshooting.md#architectural-blueprint-regulated-amazon-eks-aiops-troubleshooting-with-amazon-bedrock-agentcore).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Amazon Bedrock AgentCore · 7 EKS Specialists · 44 Read-Only Tools · AWS AppConfig · STS AssumeRole Boundary</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_aws_bedrock_agentcore_eks_aiops_troubleshooting.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🛡️ Expand Regulated Amazon EKS AIOps (Amazon Bedrock AgentCore) Blueprint &amp; Diagram</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Regulated Amazon EKS AIOps Troubleshooting with Amazon Bedrock AgentCore by Nubenetes](images/nubenetes_aws_bedrock_agentcore_eks_aiops_troubleshooting.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_aws_bedrock_agentcore_eks_aiops_troubleshooting.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Regulated Amazon EKS AIOps with Bedrock AgentCore" }
+
+</div>
+
+1. **Coordinator + 7 Specialist Agents &amp; 44 Read-Only Python Tools ([AgentCore Runtime](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/agents-tools-runtime.html))**
+    - Splits diagnostic triage across **Troubleshooter, Network, Lookup, Describe, Compliance, Cluster, and Helm** (`8–25` scoped tools each from a shared `44`-tool Python layer) with **[Bedrock Guardrails](https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails.html)**, **[AgentCore Memory](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/memory.html)**, and **[Evaluations](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/evaluations.html)**.
+2. **Hub-and-Spoke `AWS STS AssumeRole`, Dedicated IAM Boundary &amp; `AWS AppConfig`**
+    - A hub `Agent Execution Role` constrained to a single IAM Permissions Boundary path assumes ephemeral read-only roles in spoke EKS accounts via **[EKS Access Entries](https://docs.aws.amazon.com/eks/latest/userguide/access-entries.html)**, while **[AWS AppConfig](https://docs.aws.amazon.com/appconfig/latest/userguide/what-is-aws-appconfig.html)** pushes agent config safely without container redeploys.
+3. **Production Pitfall to Avoid — Sanitize Before Prompt Assembly &amp; Dual-Lock Read-Only**: Filter internal DNS, node IPs, and secret patterns inside the Python tool layer *before* context enters the LLM, and block writes/secrets at *both* IAM Permissions Boundary and Kubernetes RBAC.
+
+👉 [**Explore the full Regulated EKS AIOps blueprint &amp; IAM boundary policy in Kubernetes Troubleshooting →**](kubernetes-troubleshooting.md#architectural-blueprint-regulated-amazon-eks-aiops-troubleshooting-with-amazon-bedrock-agentcore)
+
+</details>
+
+  </div>
+</div>
+
 ## APIs, Messaging, Streaming and Enterprise Integration
 
 ### System Design Blueprint: 8 Architecture Patterns Traced Through One Order
@@ -4072,4 +4109,4 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 
 ---
 
-**Reference:** [📐 58 Architecture Blueprints](blueprints.md) · [🗺️ Full Topic Map](topic-map.md) · [📐 Methodology &amp; Maturity Taxonomy](methodology.md) · [🎥 Agentic Video Hub](videos/index.md) · [🤖 llms-full.txt](/llms-full.txt) · [📦 JSON Catalog](/api/index.json)
+**Reference:** [📐 59 Architecture Blueprints](blueprints.md) · [🗺️ Full Topic Map](topic-map.md) · [📐 Methodology &amp; Maturity Taxonomy](methodology.md) · [🎥 Agentic Video Hub](videos/index.md) · [🤖 llms-full.txt](/llms-full.txt) · [📦 JSON Catalog](/api/index.json)

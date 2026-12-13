@@ -2818,6 +2818,98 @@ stages:
 </center>
 
 *Cross-Linked Hubs: [Complete 7-Stage Pod Lifecycle Blueprint](kubernetes.md#architectural-blueprint-the-complete-kubernetes-pod-lifecycle-manifest-to-termination) · [Kubernetes 1.38 Container Stop Signals (KEP-4960)](kubernetes-releases.md) · [Kubernetes Networking](kubernetes-networking.md#architectural-blueprint-traefik-proxy-v3-vs-kubernetes-gateway-api-on-red-hat-openshift-and-multi-cloud) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth).*
+
+## Architectural Blueprint: Regulated Amazon EKS AIOps Troubleshooting with Amazon Bedrock AgentCore
+
+!!! info "Regulated FinServ AIOps: Cut Multi-Cluster EKS Triage from 30 Minutes to Under 15 Seconds (p90) Without Exfiltrating Sensitive Data"
+    Operating multi-account **[Amazon EKS](https://docs.aws.amazon.com/eks/latest/userguide/what-is-eks.html)** fleets in financial services produces thousands of pod events, CNI routes, Helm releases, and compliance posture signals per incident. As demonstrated in the **[Invesco AWS Bedrock AgentCore case study](https://aws.amazon.com/blogs/industries/how-invesco-cut-kubernetes-troubleshooting-from-30-minutes-to-seconds-with-amazon-bedrock-agentcore/)**, a **Coordinator + 7 specialist multi-agent swarm** backed by **44 custom read-only Python tools** cuts routine incident triage from **~30 minutes to under 15 seconds (`p90`)** — while deterministic tool-layer sanitization, **[Amazon Bedrock Guardrails](https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails.html)**, **[AWS AppConfig](https://docs.aws.amazon.com/appconfig/latest/userguide/what-is-aws-appconfig.html)**, and hub-and-spoke **[AWS STS `AssumeRole`](https://docs.aws.amazon.com/STS/latest/APIReference/API_AssumeRole.html)** **[IAM Permissions Boundaries](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_boundaries.html)** keep every byte of regulated cluster state inside the organization.
+
+<center markdown="1">
+
+[![Regulated Amazon EKS AIOps Troubleshooting with Amazon Bedrock AgentCore by Nubenetes](/images/nubenetes_aws_bedrock_agentcore_eks_aiops_troubleshooting.svg)](/images/nubenetes_aws_bedrock_agentcore_eks_aiops_troubleshooting.svg)
+
+</center>
+
+### 7-Specialist Multi-Agent Swarm and Scoped 44-Tool Read-Only Layer
+
+Instead of exposing one monolithic "god agent" with unrestricted `kubectl` privileges, **[Amazon Bedrock AgentCore Runtime](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/agents-tools-runtime.html)** runs a **[Strands Agents](https://strandsagents.com/latest/)** swarm where the Coordinator dispatches read-only specialists limited to **8–25 scoped tools each** out of a shared **44-tool Python library** (`~20K` LOC):
+
+| Agent Role | Diagnostic Scope | Shared Tool Allocation | Enforced Safety & Data Boundary |
+| :--- | :--- | :--- | :--- |
+| **Coordinator Agent** | Intent classification, parallel specialist delegation, single-turn answer synthesis | Swarm router only (zero direct cluster access) | Enforces **[Bedrock Guardrails](https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails.html)** + user auth scope |
+| **1. Troubleshooter** | `CrashLoopBackOff`, exit codes, OOMKills, recent pod events, failing probes | `8–25` read-only event &amp; log tools | Truncates &amp; redacts tokens/secrets before LLM prompt assembly |
+| **2. Network** | `Service`, `Endpoints`, `Ingress`, `Gateway API`, CoreDNS, AWS VPC CNI &amp; `NetworkPolicy` | `8–25` read-only network inspection tools | Strips internal node IPs &amp; private DNS zones where required |
+| **3. Lookup** | Cross-namespace resource inventory, label selectors, replica counts, ownership chains | `8–25` indexed discovery tools | Strictly `get` / `list` metadata (zero `secrets` list verbs) |
+| **4. Describe** | Deep spec conditions, initContainers, volume claims, recent revision diffs | `8–25` structured describe/diff tools | Masks mounted env keys &amp; `ConfigMap` sensitive patterns |
+| **5. Compliance** | Pod Security Standards, resource quotas, TLS/image-tag posture, policy violations | `8–25` audit &amp; posture tools | Read-only compliance verification across spoke accounts |
+| **6. Cluster** | EKS node health, capacity pressure, add-on versions, Karpenter/nodepool state | `8–25` control-plane &amp; node tools | Delegated via spoke **[EKS Access Entries](https://docs.aws.amazon.com/eks/latest/userguide/access-entries.html)** (`RO`) |
+| **7. Helm** | Helm chart release revisions, rendered manifest diffs, hook failure states | `8–25` read-only Helm release tools | Reads release metadata only; zero `upgrade` / `rollback` verbs |
+
+### AWS Control Plane, Data Sovereignty and Identity Architecture
+
+| Layer | AWS Service / Mechanism | Production Engineering Purpose |
+| :--- | :--- | :--- |
+| **Access Plane** | `ReactJS` UI + `FastAPI` on Amazon EKS | Authenticates `200+` engineers/SREs via corporate SSO, enforces per-user RBAC, and streams queries into Hub Runtime without distributing cluster `kubeconfig` files. |
+| **Agent Runtime** | **[Amazon Bedrock AgentCore Runtime](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html)** | Serverless, session-isolated execution for the Coordinator + 7 specialist swarm inside the regulated Hub AWS account. |
+| **Memory &amp; Evals** | **[AgentCore Memory](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/memory.html)** + **[Evaluations](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/evaluations.html)** | Tracks multi-turn incident correlation in-session while continuously scoring diagnostic accuracy and regression quality. |
+| **Guardrails &amp; Config** | **[Bedrock Guardrails](https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails.html)** + **[AWS AppConfig](https://docs.aws.amazon.com/appconfig/latest/userguide/what-is-aws-appconfig.html)** | Blocks prompt injection/PII leakage and pushes validated agent instructions, feature flags, and model/tool routing rules with zero container redeploys. |
+| **Cross-Account IAM** | **[AWS STS `AssumeRole`](https://docs.aws.amazon.com/STS/latest/APIReference/API_AssumeRole.html)** + **[IAM Permissions Boundary](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_boundaries.html)** | Hub `Agent Execution Role` is restricted to one dedicated IAM path (`/eks-aiops-readonly/*`) and assumes short-lived spoke roles mapped strictly to read-only Kubernetes RBAC. |
+
+### Reference Placeholder IAM Permissions Boundary and Spoke Isolation
+
+```json
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "AllowSTSAssumeSpokeReadOnlyPathOnly",
+      "Effect": "Allow",
+      "Action": [
+        "sts:AssumeRole"
+      ],
+      "Resource": "arn:aws:iam::444455556666:role/eks-aiops-readonly/*"
+    },
+    {
+      "Sid": "AllowScopedEKSDescribeAndAppConfigRead",
+      "Effect": "Allow",
+      "Action": [
+        "eks:DescribeCluster",
+        "eks:ListClusters",
+        "appconfig:StartConfigurationSession",
+        "appconfig:GetLatestConfiguration"
+      ],
+      "Resource": "*"
+    },
+    {
+      "Sid": "ExplicitDenyAnyWriteOrSecretRead",
+      "Effect": "Deny",
+      "Action": [
+        "eks:Create*",
+        "eks:Update*",
+        "eks:Delete*",
+        "secretsmanager:GetSecretValue",
+        "ssm:GetParameter*"
+      ],
+      "Resource": "*"
+    }
+  ]
+}
+```
+
+### What to Notice
+
+1. **Sanitize Inside the Tool Layer Before Model Inference:** Never pass raw `kubectl get secrets`, full pod `env` dumps, internal private IPs, or unredacted customer payloads into the foundation model hoping guardrails catch everything afterward — strip sensitive patterns deterministically inside your Python tool functions first.
+2. **Enforce Read-Only at Both Identity Planes (AWS IAM + EKS RBAC):** Even with a strict `AWS STS` permissions boundary, map the assumed spoke IAM role via **[EKS Access Entries](https://docs.aws.amazon.com/eks/latest/userguide/access-entries.html)** to a `ClusterRole` allowing only `get`, `list`, and `watch` on diagnostic resources (explicitly excluding `secrets`, `pods/exec`, and `pods/portforward`).
+3. **Decouple Prompt and Tool Policy Rollouts with `AWS AppConfig`:** Keeping swarm prompts, confidence thresholds, and specialist tool allowlists in **[AWS AppConfig](https://docs.aws.amazon.com/appconfig/latest/userguide/what-is-aws-appconfig.html)** enables instant canary rollbacks if an evaluation score drops, without rebuilding or redeploying runtime containers.
+
+### Official Documentation and References
+
+- **[AWS Industries Case Study: How Invesco Cut Kubernetes Troubleshooting from 30 Minutes to Seconds with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/industries/how-invesco-cut-kubernetes-troubleshooting-from-30-minutes-to-seconds-with-amazon-bedrock-agentcore/)** — Primary production reference for the 7-specialist swarm, 44-tool read-only Python layer, `<15s` p90 latency, and data-sovereignty architecture.
+- **[What is Amazon Bedrock AgentCore?](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html)** &amp; **[AgentCore Runtime, Memory &amp; Evaluations](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/agents-tools-runtime.html)** — Managed agent execution, session **[Memory](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/memory.html)**, and automated **[Evaluations](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/evaluations.html)** documentation.
+- **[Amazon Bedrock Guardrails](https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails.html)** &amp; **[AWS AppConfig User Guide](https://docs.aws.amazon.com/appconfig/latest/userguide/what-is-aws-appconfig.html)** — Safety policy filtering and dynamic configuration deployments with rollback checks.
+- **[AWS STS `AssumeRole`](https://docs.aws.amazon.com/STS/latest/APIReference/API_AssumeRole.html)**, **[IAM Permissions Boundaries](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_boundaries.html)**, and **[Amazon EKS Access Entries](https://docs.aws.amazon.com/eks/latest/userguide/access-entries.html)** — Cross-account temporary credentials, hard privilege ceilings, and Kubernetes API RBAC mapping.
+
+*Cross-Linked Hubs: [Pod Failure Triage Blueprint](kubernetes-troubleshooting.md#architectural-blueprint-mapping-pod-failures-across-the-kubernetes-pod-lifecycle) · [Multi-Agent RKE2 Read-Only GitOps Blueprint](gitops.md#architectural-blueprint-multi-agent-kubernetes-and-iac-operations-zero-direct-production-write-under-gitops) · [AWS Landing Zones (Core vs. Platform)](aws.md) · [Observability and AIOps Hub](monitoring.md#architectural-blueprint-azure-observability-skills-plugin-in-vs-code-and-github-copilot) · [Kubernetes Security in 9 Layers](kubernetes-security.md).*
 """,
     "databases.md": """## Architectural Blueprint: Change Data Capture (CDC) — From Database Log to Real-Time Event Stream
 
