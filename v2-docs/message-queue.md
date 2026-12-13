@@ -208,6 +208,65 @@ To avoid category errors, architects must evaluate BWCE across **two orthogonal 
 
 *Official References &amp; Cross-Linked Hubs: **[Azure Service Bus](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-messaging-overview)** · **[Service Bus Dead-Letter Queues](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-dead-letter-queues)** · **[KEDA Event-Driven Autoscaler](https://keda.sh/docs/latest/)** · **[Firebase Cloud Messaging](https://firebase.google.com/docs/cloud-messaging)** · **[Apple Push Notification service](https://developer.apple.com/documentation/usernotifications/sending-notification-requests-to-apns)** · **[Amazon SES](https://docs.aws.amazon.com/ses/latest/dg/Welcome.html)** · [Change Data Capture (CDC) Architecture](databases.md#architectural-blueprint-change-data-capture-cdc-from-database-log-to-real-time-event-stream) · [APIs with SOAP, REST and gRPC](api.md#architectural-blueprint-rest-apis-vs-event-driven-architecture-synchronous-vs-asynchronous) · [Monitoring and Observability](monitoring.md).*
 
+## Architectural Blueprint: Handling Large Payloads With the Service Bus Claim-Check Pattern
+
+!!! info "Keep Messaging Fast and Predictable: Store 25 MB Payloads in Private Blob Storage, Route Only `< 5 KB` Pointers Over Service Bus"
+    **[Azure Service Bus](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-messaging-overview)** is engineered for reliable enterprise messaging—not moving `25 MB` JSON or XML documents through the broker. Even though **[Service Bus Premium](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-premium-messaging)** raises the maximum message ceiling to `100 MB` (vs. `256 KB` on Standard), pushing heavy payloads directly through queues increases latency, inflates broker memory pressure, reduces throughput, and complicates **[Dead-Letter Queue (`DLQ`)](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-dead-letter-queues)** triage. The **[Claim-Check Pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/claim-check)** decouples data volume from message control cleanly.
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Azure Service Bus · Claim-Check Pattern · Blob Private Endpoint · &lt; 5 KB Pointer · Entra Managed Identity &amp; Lifecycle TTL</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_azure_service_bus_claim_check_pattern.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-visual" markdown="1">
+
+[![Azure Service Bus Claim-Check Pattern — Decoupling Large Payloads From the Messaging Broker by Nubenetes](images/nubenetes_azure_service_bus_claim_check_pattern.svg){: .devops-stack-image }](images/nubenetes_azure_service_bus_claim_check_pattern.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Azure Service Bus Claim-Check Pattern" }
+
+  </div>
+</div>
+
+### How the 4-Step Claim-Check Flow Works
+
+1. **Upload the Large Payload to Private Blob Storage**: The producer writes the `25 MB` document over HTTPS to **[Azure Blob Storage](https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction)** behind an **[Azure Private Endpoint](https://learn.microsoft.com/en-us/azure/private-link/private-endpoint-overview)** (`publicNetworkAccess: Disabled`) and computes a `SHA-256` checksum.
+2. **Publish a Lightweight Pointer Message (`< 5 KB`)**: Instead of the full document, the producer sends a compact JSON pointer carrying `blobUri`, `correlationId`, `sha256Checksum`, `contentType`, and `payloadSizeBytes` to the Service Bus queue or topic.
+3. **Claim On Demand in Consumers (`Functions` / `Logic Apps` / `AKS`)**: Downstream consumers (**[Azure Functions](https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-service-bus)**, **[Logic Apps Standard](https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-overview)**, or KEDA-scaled Kubernetes workers) receive the pointer, authenticate to Blob Storage via **Microsoft Entra Managed Identity** (prefer RBAC over embedding long-lived SAS URLs inside queue/DLQ messages), download the payload, and validate the `SHA-256` digest.
+4. **Complete, Archive or Delete With Lifecycle TTL Hygiene**: Only after persisting downstream state does the consumer complete the Service Bus message and archive/delete the blob—backed by **[Azure Blob Lifecycle Management](https://learn.microsoft.com/en-us/azure/storage/blobs/lifecycle-management-overview)** TTL policies (`7–30` days) so abandoned or dead-lettered pointers never leak storage.
+
+### Lightweight Claim-Check Pointer Envelope (`< 2 KB`)
+
+```json
+{
+  "messageId": "evt-9c4b2f80-order-batch",
+  "correlationId": "corr-77a1-erp-sync",
+  "blobUri": "https://stclaimprod.blob.core.windows.net/drop/evt-9c4b.json",
+  "sha256Checksum": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "contentType": "application/json",
+  "payloadSizeBytes": 26214400,
+  "authMode": "EntraManagedIdentity"
+}
+```
+
+### Practical Cutover Thresholds and Multi-Cloud Claim-Check Matrix
+
+| Platform Stack | Message Broker Limit | Recommended Claim-Check Threshold | Object Store and Consumer Pairing |
+| :--- | :--- | :--- | :--- |
+| **Microsoft Azure** | `256 KB` (Standard) / `100 MB` (Premium) per **[Service Bus Quotas](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-quotas)** | Inline `&lt; 64–256 KB`; switch to Claim-Check at **`&gt;= 256 KB – 1 MB`** | **Azure Blob Storage** (Private Endpoint) + Entra Managed Identity + **Azure Functions / Logic Apps Standard**. |
+| **Amazon Web Services** | `256 KB` per message (`SQS` / `SNS`) | `256 KB` hard cap (auto-offload via **[SQS Extended Client](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-s3-messages.html)**) | **Amazon S3** (VPC Gateway Endpoint) + IAM role + AWS Lambda / EKS consumers. |
+| **Google Cloud (`GCP`)** | `10 MB` per **[Cloud Pub/Sub](https://cloud.google.com/pubsub/docs/overview)** message | Switch to Claim-Check at **`&gt;= 256 KB – 1 MB`** to keep subscriber fan-out fast | **Cloud Storage (`GCS`)** + Workload Identity + Cloud Run / GKE workers. |
+| **Kubernetes / OSS** | `1 MB` default `message.max.bytes` (Kafka) / practical ~`64 KB–1 MB` (RabbitMQ) | Switch to Claim-Check at **`&gt;= 256 KB – 1 MB`** | **Rook-Ceph `RGW` (S3)** or enterprise S3 object store + KEDA-scaled Kubernetes consumers. |
+
+### Official Documentation and References
+
+- **[Azure Architecture Center — Claim-Check Pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/claim-check)** — Canonical cloud design pattern, trade-offs, and cleanup considerations.
+- **[Azure Service Bus Premium Messaging](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-premium-messaging)** · **[Service Bus Quotas &amp; Limits](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-quotas)** · **[Dead-Letter Queues](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-dead-letter-queues)** — Broker sizing, payload caps, and DLQ recovery semantics.
+- **[Azure Blob Storage Overview](https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction)** · **[Blob Lifecycle Management](https://learn.microsoft.com/en-us/azure/storage/blobs/lifecycle-management-overview)** · **[Azure Private Endpoint Overview](https://learn.microsoft.com/en-us/azure/private-link/private-endpoint-overview)** — Private Link isolation and automated orphan-blob retention policies.
+- **[Azure Functions Service Bus Bindings](https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-service-bus)** · **[Azure Logic Apps](https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-overview)** · **[AWS SQS Large Messages (`S3`)](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-s3-messages.html)** · **[Google Cloud Pub/Sub](https://cloud.google.com/pubsub/docs/overview)** — Consumer integrations and multi-cloud Claim-Check equivalents.
+
+*Cross-Linked Hubs: [Modern Apache Kafka 4.x &amp; RabbitMQ](#architectural-blueprint-modern-apache-kafka-4x-on-kubernetes) · [Notification System at Scale](#architectural-blueprint-notification-system-at-scale-event-driven-multi-channel-delivery) · [Azure Landing Zones](azure.md).*
+
 
 ## Apache Airflow
 

@@ -1278,9 +1278,9 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 <!-- VIDEO_SPOTLIGHT_END -->
 
-!!! tip "Architecture Blueprints — 6 Domain Tracks (3 Flagship Maps Open, 44 Blueprints Folded)"
+!!! tip "Architecture Blueprints — 6 Domain Tracks (3 Flagship Maps Open, 45 Blueprints Folded)"
     Start from the three open flagship maps (**DevOps Big Picture**, **AI Engineering Big Picture**, and the **Nubenetes GKE Reference Platform [`jenkins-2026`](https://github.com/nubenetes/jenkins-2026)**), then jump to any domain track and expand individual blueprints on demand:
-    **[1. Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`18`) · **[2. AI Engineering, Agentic Architectures and RAG](#ai-engineering-agentic-architectures-and-rag)** (`9`) · **[3. Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`7`) · **[4. Observability and AIOps](#observability-and-aiops)** (`3`) · **[5. APIs, Messaging, Streaming and Enterprise Integration](#apis-messaging-streaming-and-enterprise-integration)** (`8`) · **[6. AI-Era Delivery, Methodologies and Engineering Roles](#ai-era-delivery-methodologies-and-engineering-roles)** (`2`)
+    **[1. Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`18`) · **[2. AI Engineering, Agentic Architectures and RAG](#ai-engineering-agentic-architectures-and-rag)** (`9`) · **[3. Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`7`) · **[4. Observability and AIOps](#observability-and-aiops)** (`3`) · **[5. APIs, Messaging, Streaming and Enterprise Integration](#apis-messaging-streaming-and-enterprise-integration)** (`9`) · **[6. AI-Era Delivery, Methodologies and Engineering Roles](#ai-era-delivery-methodologies-and-engineering-roles)** (`2`)
 
 ## Foundations, Kubernetes and Multi-Cloud Security
 
@@ -3184,6 +3184,44 @@ Capabilities often overlap—and some platforms cover more than one role—but s
     - Tracks logs, outcomes, audit trails, and idempotency keys in the **Notification DB**, applies exponential backoff (`1m → 5m → 15m`) to transient faults, and isolates hard failures into a **DLQ** for triage and replay.
 
 👉 [**Explore the full Notification System at Scale blueprint in Message Queue and Streaming →**](message-queue.md#architectural-blueprint-notification-system-at-scale-event-driven-multi-channel-delivery)
+
+</details>
+
+  </div>
+</div>
+
+### Messaging Pattern Blueprint: Handling Large Payloads With the Service Bus Claim-Check Pattern
+
+!!! info "Decouple 25 MB Payloads Into Private Blob Storage — Route Only `< 5 KB` Pointer Metadata Through Service Bus"
+    Even when **[Azure Service Bus Premium](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-premium-messaging)** permits messages up to `100 MB` (`256 KB` on Standard), sending heavy JSON/XML files through queues inflates broker memory pressure, latency, and Dead-Letter Queue (`DLQ`) replay risk. Using the **[Claim-Check Pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/claim-check)**, producers store heavy payloads in **[Azure Blob Storage](https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction)** behind a **[Private Endpoint](https://learn.microsoft.com/en-us/azure/private-link/private-endpoint-overview)** and publish `< 5 KB` pointer messages (`blobUri`, `correlationId`, `sha256Checksum`) for **[Azure Functions](https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-service-bus)** or **[Logic Apps](https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-overview)** to claim on demand. Expand below or read the full thresholds and multi-cloud matrix in [Message Queue and Streaming](message-queue.md#architectural-blueprint-handling-large-payloads-with-the-service-bus-claim-check-pattern).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Azure Service Bus · Claim-Check Pattern · Blob Private Endpoint · &lt; 5 KB Pointer · Lifecycle TTL · Multi-Cloud</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_azure_service_bus_claim_check_pattern.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">📦 Expand Azure Service Bus Claim-Check Pattern Diagram &amp; Threshold Guide</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Azure Service Bus Claim-Check Pattern — Decoupling Large Payloads From the Messaging Broker by Nubenetes](images/nubenetes_azure_service_bus_claim_check_pattern.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_azure_service_bus_claim_check_pattern.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Azure Service Bus Claim-Check Pattern" }
+
+</div>
+
+1. **Store Heavy Payloads in Private Blob Storage ([Azure Blob Storage](https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction), [Private Endpoint](https://learn.microsoft.com/en-us/azure/private-link/private-endpoint-overview))**
+    - Trigger Claim-Check cleanly once payloads cross `256 KB – 1 MB` (`25 MB` JSON/XML documents live in Blob Storage behind `publicNetworkAccess: Disabled`, never saturating Service Bus memory).
+2. **Publish `&lt; 5 KB` Pointer Metadata &amp; Safeguard Auth ([Claim-Check Pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/claim-check), [Service Bus Quotas](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-quotas))**
+    - Send only `blobUri`, `correlationId`, and `sha256Checksum` through Service Bus; authenticate consumers via **Entra Managed Identity** instead of static SAS tokens inside queue/DLQ payloads.
+3. **On-Demand Consumer Retrieval, Lifecycle Cleanup &amp; Multi-Cloud ([Blob Lifecycle](https://learn.microsoft.com/en-us/azure/storage/blobs/lifecycle-management-overview), [AWS SQS+S3](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-s3-messages.html), [GCP Pub/Sub](https://cloud.google.com/pubsub/docs/overview))**
+    - Consumers process and delete/archive claimed blobs backed by automated Blob Lifecycle TTL rules—matching `SQS + S3` on AWS, `Pub/Sub + GCS` on GCP, and `Kafka/RabbitMQ + Rook-Ceph RGW` on Kubernetes.
+
+👉 [**Explore the full Claim-Check JSON envelope &amp; multi-cloud threshold matrix in Message Queue →**](message-queue.md#architectural-blueprint-handling-large-payloads-with-the-service-bus-claim-check-pattern)
 
 </details>
 

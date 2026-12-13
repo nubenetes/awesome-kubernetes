@@ -68,6 +68,14 @@
 
 > **System Design Blueprint — Notification System at Scale**: Delivering notifications reliably at scale combines event-driven ingestion (`User Actions`, `Business Events`, `Scheduled Jobs`, `External CRM/ERP`), a durable broker (**[Kafka](https://kafka.apache.org/documentation/)**, **[RabbitMQ](https://www.rabbitmq.com/docs)**, or **[Azure Service Bus](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-messaging-overview)**), a **Preferences Service** (opt-in/out, frequency caps, categories), horizontally scalable channel workers (**[KEDA](https://keda.sh/docs/latest/)** across `Email`, `SMS`, `Push` [FCM](https://firebase.google.com/docs/cloud-messaging)/[APNs](https://developer.apple.com/documentation/usernotifications/sending-notification-requests-to-apns), and `WhatsApp`), **Notification DB** persistence (status logs, idempotency keys, audit), and exponential-backoff retries with **[Dead-Letter Queues (`DLQ`)](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-dead-letter-queues)**.
 
+<center markdown="1">
+
+[![Azure Service Bus Claim-Check Pattern — Decoupling Large Payloads From the Messaging Broker by Nubenetes](/images/nubenetes_azure_service_bus_claim_check_pattern.svg)](/images/nubenetes_azure_service_bus_claim_check_pattern.svg)
+
+</center>
+
+> **Messaging Pattern Blueprint — Azure Service Bus Claim-Check (`> 1 MB` Payloads)**: Even with Service Bus Premium supporting larger messages, keep heavy `25 MB` JSON/XML documents in **Azure Blob Storage (Private Endpoint)**, publish only `< 5 KB` pointer metadata (`blobUri`, `correlationId`, `sha256Checksum`), and let consumers (`Azure Functions` / `Logic Apps` / `AKS KEDA`) claim, process, and clean up blobs via **Entra Managed Identity** + **Lifecycle TTL** — explore the JSON envelope and multi-cloud matrix in the **[Service Bus Claim-Check Blueprint](/message-queue/#architectural-blueprint-handling-large-payloads-with-the-service-bus-claim-check-pattern)**.
+
 - [Wikipedia: Message Broker](https://en.wikipedia.org/wiki/Message_broker)
 - [Wikipedia: Event-driven messaging](https://en.wikipedia.org/wiki/Event-driven_messaging)
 - [Wikipedia: Streaming Data](https://en.wikipedia.org/wiki/Streaming_data)
