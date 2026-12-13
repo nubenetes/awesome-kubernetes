@@ -2350,4 +2350,100 @@ stages:
 
 *Cross-Linked Hubs: [Message Queue and Streaming (Kafka, RabbitMQ, Debezium, TIBCO BWCE)](message-queue.md#architectural-blueprint-modern-apache-kafka-4x-on-kubernetes) · [APIs, REST vs. Event-Driven Architecture](api.md#architectural-blueprint-rest-apis-vs-event-driven-architecture-synchronous-vs-asynchronous) · [8 Software Architecture Patterns Traced Through One Order](introduction.md#architectural-blueprint-8-software-architecture-patterns-traced-through-one-order).*
 """,
+    "kubernetes-releases.md": """## Architectural Blueprint: Kubernetes 1.38 (KEP-3541) — StatefulSet Recreate Update Strategy
+
+!!! info "KEP-3541 Graduates to Beta in Kubernetes 1.38 (`StatefulSetRecreateStrategy` Enabled by Default)"
+    **[Kubernetes 1.38](https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek)** promotes **[KEP-3541 (`StatefulSet` Recreate Update Strategy)](https://github.com/kubernetes/enhancements/issues/3541)** from Alpha to **Beta**, enabling the [`StatefulSetRecreateStrategy`](https://kubernetes.io/docs/reference/command-line-tools-reference/feature-gates/) feature gate by default. Just like `Deployment` `Recreate` rollouts, setting `spec.updateStrategy.type: Recreate` on a **[`StatefulSet`](https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/)** forces the controller to delete **every pod** from the old revision, wait until all old pods have fully terminated, and only then launch the new revision—eliminating mixed-version overlap and unblocking pods stuck in `ImagePullBackOff` or `Pending` while leaving every **`PersistentVolumeClaim` (`PVC`)** untouched.
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Kubernetes 1.38 Beta · KEP-3541 · StatefulSet Recreate · Zero Version Overlap · PVCs Preserved · LeaderWorkerSet</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_k8s_statefulset_recreate_kep3541.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-visual" markdown="1">
+
+[![Kubernetes 1.38 KEP-3541 StatefulSet Recreate Update Strategy Architecture by Nubenetes](images/nubenetes_k8s_statefulset_recreate_kep3541.svg){: .devops-stack-image }](images/nubenetes_k8s_statefulset_recreate_kep3541.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Kubernetes 1.38 KEP-3541 StatefulSet Recreate Update Strategy" }
+
+  </div>
+</div>
+
+### StatefulSet Update Strategies Compared
+
+| Strategy (`spec.updateStrategy.type`) | Rollout Execution Flow | Mixed-Version Overlap | Stuck Pod Recovery (`ImagePullBackOff` / `Pending`) | Supported Fine-Tuning Knobs | Availability Trade-Off |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **`RollingUpdate`** *(Default)* | Replaces pods one ordinal at a time (reverse ordinal order) or batched via `maxUnavailable`. | **Yes** — old and new pod revisions run side by side briefly during transition. | **Stalls rollout** — a broken/unready pod can block remaining ordinals until manually deleted. | `partition`, `maxUnavailable` | Continuous partial availability (no full cluster stop). |
+| **`OnDelete`** *(Manual)* | Controller creates new revision pods only after an operator or script manually deletes old pods. | Avoidable **only via custom scripts** orchestrating full manual teardown first. | Requires manual `kubectl delete pod` intervention. | Manual operator/script control | Depends on operator runbook. |
+| **`Recreate`** *(Beta in K8s 1.38, KEP-3541)* | Deletes **all** old pods, waits for complete termination, then creates new pods cleanly. | **Zero (`0%`)** — controller guarantees old and new revisions never overlap. | **Automatic** — controller deletes pods regardless of state; push a fixed template to recover. | **None** (`partition` and `maxUnavailable` do not apply) | **Intentional downtime** between deletion and recreation phases. |
+
+### How StatefulSet Recreate Executes and Key Operational Rules
+
+1. **Full Termination Barrier Before New Pods Start**: Once triggered, the `StatefulSet` controller deletes every pod belonging to the old revision and waits until all of them have exited completely (respecting `terminationGracePeriodSeconds`) before creating a single new pod.
+2. **Fixes the `RollingUpdate` Stuck-Pod Deadlock**: Under `RollingUpdate`, a pod stuck in `ImagePullBackOff` or `Pending` can halt a `StatefulSet` rollout indefinitely until someone deletes it manually. Under `Recreate`, the controller deletes old pods regardless of their current phase, so teams recover cleanly simply by pushing a corrected Pod template.
+3. **`podManagementPolicy` Governs Creation Order**: Once every old pod is gone, new pods are created according to `spec.podManagementPolicy`: sequentially in ordinal order (`OrderedReady`, `0 -> 1 -> 2`) or simultaneously (`Parallel`).
+4. **`PersistentVolumeClaims` (`PVCs`) Remain Untouched**: Volume claims created via `volumeClaimTemplates` are **never deleted** during a `Recreate` rollout; each newly created ordinal pod reattaches automatically to its existing persistent disk.
+5. **Explicit Trigger Semantics**: Updating `spec.updateStrategy.type` from `RollingUpdate` to `Recreate` by itself is a **no-op**. A `Recreate` rollout runs only when `spec.template` changes or when you explicitly execute `kubectl rollout restart statefulset/<name>`.
+
+### Production Manifest Example (`apps/v1` StatefulSet)
+
+```yaml
+apiVersion: apps/v1
+kind: StatefulSet
+metadata:
+  name: web
+spec:
+  serviceName: web
+  replicas: 3
+  podManagementPolicy: Parallel
+  updateStrategy:
+    type: Recreate # Graduating to Beta in KEP-3541 (Kubernetes 1.38)
+  selector:
+    matchLabels:
+      app: web
+  template:
+    metadata:
+      labels:
+        app: web
+    spec:
+      terminationGracePeriodSeconds: 30
+      containers:
+        - name: nginx
+          image: nginx:1.27
+          ports:
+            - name: http
+              containerPort: 80
+          volumeMounts:
+            - name: data
+              mountPath: /usr/share/nginx/html
+  volumeClaimTemplates:
+    - metadata:
+        name: data
+      spec:
+        accessModes: ["ReadWriteOnce"]
+        resources:
+          requests:
+            storage: 1Gi
+```
+
+### Target Workloads and Availability Trade-Off
+
+- **Databases With Incompatible On-Disk Format Changes**: Storage engines or clustered data stores where upgrading across releases modifies on-disk layouts and mixed revisions cannot safely share replication or WAL formats.
+- **Protocol-Uniform Distributed Systems**: Stateful consensus or coordination clusters whose members must agree on one strict wire or protocol version across every replica at startup.
+- **Coupled Pod Groups ([LeaderWorkerSet / LWS](https://lws.sigs.k8s.io/docs/overview/))**: Distributed AI inference serving and gang-scheduled worker groups that must terminate and come up together as a single synchronized unit without ad-hoc `OnDelete` wrapper scripts.
+
+!!! warning "Clean Cutover vs. Continuous Availability Trade-Off"
+    **`Recreate` guarantees zero mixed-version overlap at the cost of a full downtime window** between deleting all old pods and bringing new pods to `Ready`. Choose `Recreate` only when a clean cutover matters more than zero-downtime rolling availability; keep `RollingUpdate` for stateless-compatible upgrades that tolerate brief mixed versions.
+
+### Official Documentation and References
+
+- **[KEP-3541 Tracking Issue (`kubernetes/enhancements#3541`)](https://github.com/kubernetes/enhancements/issues/3541)** &amp; **[KEP-3541 SIG-Apps Design Specification](https://github.com/kubernetes/enhancements/tree/master/keps/sig-apps/3541-add-recreate-strategy-to-statefulset)** — Enhancement proposal, graduation criteria, and controller semantics.
+- **[Kubernetes StatefulSets Concepts](https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/)** &amp; **[StatefulSet Basics Tutorial](https://kubernetes.io/docs/tutorials/stateful-application/basic-stateful-set/)** — Official documentation for `updateStrategy`, `podManagementPolicy`, and `volumeClaimTemplates`.
+- **[Kubernetes Feature Gates Reference](https://kubernetes.io/docs/reference/command-line-tools-reference/feature-gates/)** — Reference for the `StatefulSetRecreateStrategy` feature gate (enabled by default in Beta in Kubernetes 1.38).
+- **[Kubernetes v1.38 Sneak Peek](https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek)** — Official Kubernetes 1.38 release overview.
+- **[LeaderWorkerSet (LWS) Documentation](https://lws.sigs.k8s.io/docs/overview/)** &amp; **[`kubernetes-sigs/lws` Repository](https://github.com/kubernetes-sigs/lws)** — Coupled multi-pod AI inference group orchestration that benefits from atomic `Recreate` cutovers.
+
+*Cross-Linked Hubs: [KEP-4960 Container Stop Signals (`kubernetes-releases.md`)](kubernetes-releases.md#kubernetes-138-kep-4960-container-stop-signals) · [Kubernetes Pod Lifecycle](kubernetes.md#architectural-blueprint-the-complete-kubernetes-pod-lifecycle-manifest-to-termination) · [Kubernetes Troubleshooting](kubernetes-troubleshooting.md#architectural-blueprint-mapping-pod-failures-across-the-kubernetes-pod-lifecycle).*
+""",
 }

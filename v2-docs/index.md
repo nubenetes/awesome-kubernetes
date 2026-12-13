@@ -1278,9 +1278,9 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 <!-- VIDEO_SPOTLIGHT_END -->
 
-!!! tip "Architecture Blueprints — 6 Domain Tracks (3 Flagship Maps Open, 36 Blueprints Folded)"
+!!! tip "Architecture Blueprints — 6 Domain Tracks (3 Flagship Maps Open, 37 Blueprints Folded)"
     Start from the three open flagship maps (**DevOps Big Picture**, **AI Engineering Big Picture**, and the **Nubenetes GKE Reference Platform [`jenkins-2026`](https://github.com/nubenetes/jenkins-2026)**), then jump to any domain track and expand individual blueprints on demand:
-    **[1. Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`11`) · **[2. AI Engineering, Agentic Architectures and RAG](#ai-engineering-agentic-architectures-and-rag)** (`9`) · **[3. Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`6`) · **[4. Observability and AIOps](#observability-and-aiops)** (`3`) · **[5. APIs, Messaging, Streaming and Enterprise Integration](#apis-messaging-streaming-and-enterprise-integration)** (`8`) · **[6. AI-Era Delivery, Methodologies and Engineering Roles](#ai-era-delivery-methodologies-and-engineering-roles)** (`2`)
+    **[1. Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`12`) · **[2. AI Engineering, Agentic Architectures and RAG](#ai-engineering-agentic-architectures-and-rag)** (`9`) · **[3. Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`6`) · **[4. Observability and AIOps](#observability-and-aiops)** (`3`) · **[5. APIs, Messaging, Streaming and Enterprise Integration](#apis-messaging-streaming-and-enterprise-integration)** (`8`) · **[6. AI-Era Delivery, Methodologies and Engineering Roles](#ai-era-delivery-methodologies-and-engineering-roles)** (`2`)
 
 ## Foundations, Kubernetes and Multi-Cloud Security
 
@@ -1441,6 +1441,44 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 - **Align grace periods ([Kubernetes](kubernetes.md) · [DevOps](devops.md))**: Pair `stopSignal` with an adequate `terminationGracePeriodSeconds` so in-flight connections drain cleanly before `SIGKILL` is sent.
 
 👉 [**Open the full unfolded guide in Kubernetes Releases →**](kubernetes-releases.md#kubernetes-138-kep-4960-container-stop-signals)
+
+</details>
+
+  </div>
+</div>
+
+### Kubernetes 1.38 (KEP-3541): StatefulSet Recreate Update Strategy
+
+!!! info "Beta by Default in Kubernetes 1.38: Clean StatefulSet Cutovers With Zero Version Overlap and Preserved PVCs"
+    **[KEP-3541 (`StatefulSetRecreateStrategy`)](https://github.com/kubernetes/enhancements/issues/3541)** graduates from Alpha to **Beta** in **[Kubernetes 1.38](https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek)** (enabled by default), adding `spec.updateStrategy.type: Recreate` to **[`StatefulSet`](https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/)**. Unlike `RollingUpdate` or manual `OnDelete`, `Recreate` deletes every old-revision pod (including pods stuck in `ImagePullBackOff` or `Pending`), waits for full termination, and then recreates pods via `podManagementPolicy` while keeping **`PersistentVolumeClaims` (`PVCs`)** untouched—ideal for on-disk format upgrades, strict protocol consensus, and coupled pod groups like **[LeaderWorkerSet (`LWS`)](https://lws.sigs.k8s.io/docs/overview/)**. Expand below or read the full blueprint in [Kubernetes Releases](kubernetes-releases.md#architectural-blueprint-kubernetes-138-kep-3541-statefulset-recreate-update-strategy).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Kubernetes 1.38 Beta · KEP-3541 · StatefulSet Recreate · Zero Version Overlap · PVCs Preserved · LWS</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_k8s_statefulset_recreate_kep3541.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🔄 Expand Kubernetes 1.38 (KEP-3541) StatefulSet Recreate Strategy Diagram &amp; Rules</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Kubernetes 1.38 KEP-3541 StatefulSet Recreate Update Strategy Architecture by Nubenetes](images/nubenetes_k8s_statefulset_recreate_kep3541.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_k8s_statefulset_recreate_kep3541.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Kubernetes 1.38 KEP-3541 StatefulSet Recreate Update Strategy" }
+
+</div>
+
+1. **Zero Mixed-Version Overlap &amp; Stuck-Pod Recovery ([KEP-3541](https://github.com/kubernetes/enhancements/issues/3541))**
+    - Controller deletes all old pods (including `ImagePullBackOff` or `Pending` pods that stall `RollingUpdate`), waits until full termination, and only then launches the new revision.
+2. **`podManagementPolicy`, Untouched PVCs &amp; Rollout Triggers ([StatefulSets](https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/))**
+    - No `partition` or `maxUnavailable` knobs; new pods launch in `OrderedReady` or `Parallel` order and reattach to untouched `PVCs`; rollouts fire only on `spec.template` edits or `kubectl rollout restart`.
+3. **Target Workloads &amp; Availability Trade-Off ([LeaderWorkerSet](https://lws.sigs.k8s.io/docs/overview/))**
+    - Built for database on-disk format changes, strict protocol-version clusters, and coupled pod groups like `LWS`, trading brief cutover downtime for single-version safety.
+
+👉 [**Explore the full KEP-3541 StatefulSet Recreate blueprint &amp; YAML manifest in Kubernetes Releases →**](kubernetes-releases.md#architectural-blueprint-kubernetes-138-kep-3541-statefulset-recreate-update-strategy)
 
 </details>
 
