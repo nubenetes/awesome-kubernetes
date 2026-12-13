@@ -1280,7 +1280,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 ## Visual Architecture Blueprints: Start Here and Track Guide
 
-Nubenetes curates **57 original, vendor-neutral visual architecture blueprints** organized across **7 balanced domain tracks** (**3 flagship panoramas open by default**, **54 deep-dive diagrams folded on demand** to keep the homepage fast and scannable). Instead of marketing slideware, every SVG distills real production trade-offs — CNCF project maturity, FinOps unit economics, Zero-Trust security boundaries, failure modes, and HTTP-200 verified official documentation — and links straight into a full category hub with YAML/CLI manifests, decision matrices, and V1 historical archives.
+Nubenetes curates **57 original, vendor-neutral visual architecture blueprints** organized across **7 balanced domain tracks** (**4 flagship panoramas open by default**, **53 deep-dive diagrams folded on demand** to keep the homepage fast and scannable). Instead of marketing slideware, every SVG distills real production trade-offs — CNCF project maturity, FinOps unit economics, Zero-Trust security boundaries, failure modes, and HTTP-200 verified official documentation — and links straight into a full category hub with YAML/CLI manifests, decision matrices, and V1 historical archives.
 
 1. **[Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`12` blueprints) — Master the core DevOps-to-Kubernetes mental model: Docker + K8s container lifecycle, Kubernetes `1.38` (`KEP-4960` / `KEP-3541`), `HPA`/`VPA`/`CA` and Karpenter scaling, VM-to-K8s FinOps thresholds, 9-layer K8s defense-in-depth, AWS/Azure/GCP 3-tier security isolation, and modern Gateway API + Istio Ambient networking.
 2. **[Kubernetes Virtualization, Multi-Cluster, Storage and Resilience](#kubernetes-virtualization-multi-cluster-storage-and-resilience)** (`8` blueprints) — Essential for hybrid, on-premises, EU sovereign, and VMware-exit architects: `KubeVirt` vs. `KubeSwift`, `OpenShift Virtualization 5` vs. `SUSE Harvester (RKE2)` vs. `Talos`, Cluster API multi-cloud/hosted control planes, `Rook-Ceph` vs. `Longhorn`/`OpenEBS`, and `Velero`/`VolSync` EU DORA disaster recovery.
@@ -2741,9 +2741,9 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 ### Real-World Azure Terraform and Azure DevOps: Simulated Stacks, Dual-Repo Lineage and azurerm v4 Modernization
 
 !!! info "Paired Case Study: Live-Tested 2023 Enterprise Baseline vs. 2026 Agentic PoC (`azurerm v4`, OIDC and Simulated Stacks)"
-    Pair **[`nubenetes/terraform-azure-devops`](https://github.com/nubenetes/terraform-azure-devops)** (a **live-tested, human-crafted 2023 production baseline** across 8 Azure domains with branch-aware `d`-prefix lab isolation, DRY `locals.tf`, Day-2 `state-unlock`/`state-rm` pipelines, and hybrid App Service + AKS compute) with **[`nubenetes/terraform-azure-devops-agentic`](https://github.com/nubenetes/terraform-azure-devops-agentic)** (an **explicitly untested 2026 AI-modernized PoC** upgrading to `Terraform >= 1.9`, [`azurerm ~> 4.0`](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs), [`azuread v3.x`](https://registry.terraform.io/providers/hashicorp/azuread/latest/docs), secretless `TF_VAR_` OIDC auth, [`ManualValidation@0`](https://learn.microsoft.com/en-us/azure/devops/pipelines/tasks/reference/manual-validation-v0), and **Azure DevOps Simulated Stacks vs. proprietary HCP Terraform Stacks**). Expand below or read the full dual-repo comparison and CAF/AVM upgrade delta table in [Terraform and IaC](terraform.md#architectural-blueprint-multi-region-azure-terraform-and-azure-devops-simulated-stacks-dual-repo-lineage-and-azurerm-v4-modernization).
+    Pair **[`nubenetes/terraform-azure-devops`](https://github.com/nubenetes/terraform-azure-devops)** (a **live-tested, human-crafted 2023 production baseline** across 8 Azure domains with branch-aware `d`-prefix lab isolation, DRY `locals.tf`, Day-2 `state-unlock`/`state-rm` pipelines, and hybrid App Service + AKS compute) with **[`nubenetes/terraform-azure-devops-agentic`](https://github.com/nubenetes/terraform-azure-devops-agentic)** (an **explicitly untested 2026 AI-modernized PoC** upgrading to `Terraform >= 1.9`, [`azurerm ~> 4.0`](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs), [`azuread v3.x`](https://registry.terraform.io/providers/hashicorp/azuread/latest/docs), secretless `TF_VAR_` OIDC auth, [`ManualValidation@0`](https://learn.microsoft.com/en-us/azure/devops/pipelines/tasks/reference/manual-validation-v0), and **Azure DevOps Simulated Stacks vs. proprietary HCP Terraform Stacks**). Inspect the dual-repo diagram below, expand the breakdown, or read the full comparison and CAF/AVM upgrade delta table in [Terraform and IaC](terraform.md#architectural-blueprint-multi-region-azure-terraform-and-azure-devops-simulated-stacks-dual-repo-lineage-and-azurerm-v4-modernization).
 
-<div class="devops-stack-showcase" markdown="1">
+<div class="devops-stack-showcase devops-stack-showcase--open" markdown="1">
   <div class="devops-stack-toolbar" markdown="1">
 
 <span class="devops-stack-badge">Live-Tested 2023 Base · 2026 azurerm v4 PoC · Simulated Stacks · OIDC TF_VAR · ManualValidation@0 · CAF/AVM Deltas</span>
@@ -2754,16 +2754,15 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
   </div>
   </div>
-  <div class="devops-stack-guide" markdown="1">
-
-<details class="devops-stack-details" markdown="1">
-<summary class="devops-stack-summary">🧱 Expand Dual-Repo Azure + Terraform Case Study: Simulated Stacks &amp; azurerm v4 Modernization</summary>
-
-<div class="devops-stack-visual" markdown="1">
+  <div class="devops-stack-visual" markdown="1">
 
 [![Multi-Region Azure Terraform and Azure DevOps — Simulated Stacks, Dual-Repo Lineage and azurerm v4 Modernization by Nubenetes](images/nubenetes_azure_terraform_simulated_stacks_modernization.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_azure_terraform_simulated_stacks_modernization.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Multi-Region Azure Terraform & Simulated Stacks" }
 
-</div>
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🧱 Expand Dual-Repo Breakdown, Simulated Stacks Rationale &amp; Remaining CAF/AVM Deltas</summary>
 
 1. **Live-Tested Human Baseline ([`nubenetes/terraform-azure-devops`](https://github.com/nubenetes/terraform-azure-devops))**: Organizes `8` real Azure root tiers with branch-aware `d`-prefix lab environments (`rg-dnedev` vs. `rg-nepro`), dual-region `North Europe`/`Central US` DRY `locals.tf` wiring, App Service + AKS compute, and Day-2 `state-show`/`state-rm`/`force-unlock` operational pipelines.
 2. **2026 Modernization &amp; Simulated Stacks ([`nubenetes/terraform-azure-devops-agentic`](https://github.com/nubenetes/terraform-azure-devops-agentic))**: Upgrades constraints to `Terraform >= 1.9`, [`azurerm ~> 4.0`](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs), [`azuread v3.x` Graph](https://registry.terraform.io/providers/hashicorp/azuread/latest/docs), `mongodbatlas_advanced_cluster`, passwordless OIDC + masked `TF_VAR_*`, and `ManualValidation@0` 72h sign-offs — avoiding commercial HCP [Terraform Stacks](https://developer.hashicorp.com/terraform/language/stacks) (`.tfstack.hcl`) lock-in.
