@@ -1,0 +1,315 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">Azure Availability Zone Down Drills — Infrastructure Resiliency Manager (GA)</title>
+  <desc id="desc">Azure Infrastructure Resiliency Manager (IRM) Availability Zone Down Drills architecture showing the dark-slate Azure Resiliency control plane, 5-stage managed drill lifecycle (Fault Injection, Failover, Reprotect, Reverse Failback, Reverse Reprotect and Report), built-in zonal faults across VM, VMSS, AKS node pools, Azure SQL, PostgreSQL, MySQL Flexible Server, Load Balancer, App Service, Redis, and Custom Runbooks, plus the 3-step architect playbook and paid Usage Plan cost control.</desc>
+  <defs>
+    <style>
+      .font { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+      .mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, monospace; }
+      .h1 { font-size: 26px; font-weight: 800; fill: #F8FAFC; }
+      .sub { font-size: 13.5px; font-weight: 500; fill: #94A3B8; }
+      .sec-title { font-size: 15px; font-weight: 800; fill: #F1F5F9; letter-spacing: 0.4px; }
+      .box-title { font-size: 13.5px; font-weight: 700; fill: #F8FAFC; }
+      .body { font-size: 12px; font-weight: 500; fill: #CBD5E1; }
+      .muted { font-size: 11px; font-weight: 500; fill: #94A3B8; }
+      .pill { font-size: 11px; font-weight: 800; letter-spacing: 0.5px; }
+      .code { font-size: 11.5px; font-weight: 600; fill: #E2E8F0; }
+    </style>
+    <marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F59E0B"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#A78BFA"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1600" height="1120" fill="#090E1A" rx="16"/>
+
+  <!-- Header -->
+  <rect x="28" y="22" width="1544" height="84" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="38" width="84" height="52" rx="10" fill="#0E2942" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="86" y="70" text-anchor="middle" class="font" font-size="18" font-weight="900" fill="#7DD3FC">AZURE</text>
+  <text x="144" y="57" class="font h1">Azure Availability Zone Down Drills — Infrastructure Resiliency Manager (GA)</text>
+  <text x="144" y="84" class="font sub">Never Trust a Zone-Redundant Design Until It Survives Losing a Zone: Fault Injection, Failover, Reprotect, Reverse Failback &amp; Measured RTO</text>
+  <rect x="1202" y="42" width="352" height="44" rx="10" fill="#132238" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="1378" y="69" text-anchor="middle" class="font pill" fill="#7DD3FC">AZURE IRM · CHAOS STUDIO · AKS · SQL · PG / MYSQL</text>
+
+  <!-- LEFT PANEL: Azure Resiliency Control Plane (Portal Schematic + Prerequisites) -->
+  <rect x="28" y="124" width="330" height="908" rx="12" fill="#0F172A" stroke="#0284C7" stroke-width="1.5"/>
+  <rect x="44" y="140" width="298" height="32" rx="6" fill="#132238"/>
+  <text x="193" y="161" text-anchor="middle" class="font sec-title" fill="#BAE6FD">Azure Resiliency Control Plane</text>
+
+  <!-- Portal Blade Schematic -->
+  <rect x="44" y="186" width="298" height="314" rx="10" fill="#111C33" stroke="#334155" stroke-width="1.5"/>
+  <text x="60" y="210" class="font box-title" fill="#38BDF8">Resiliency &gt; Infrastructure resiliency</text>
+
+  <rect x="58" y="224" width="270" height="44" rx="7" fill="#172554" stroke="#38BDF8"/>
+  <text x="72" y="243" class="font box-title">Service groups</text>
+  <text x="72" y="259" class="font muted">Logical app boundary scoped for resiliency</text>
+
+  <rect x="58" y="276" width="270" height="44" rx="7" fill="#1E1B4B" stroke="#818CF8"/>
+  <text x="72" y="295" class="font box-title">Recommendations (Resiliency Agent)</text>
+  <text x="72" y="311" class="font muted">Detect non-zone-redundant posture gaps (Free)</text>
+
+  <rect x="58" y="328" width="270" height="44" rx="7" fill="#1E293B" stroke="#64748B"/>
+  <text x="72" y="347" class="font box-title">Recovery plans</text>
+  <text x="72" y="363" class="font muted">Active-passive failover &amp; reprotect runbooks</text>
+
+  <rect x="58" y="380" width="270" height="48" rx="7" fill="#2B1A0D" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="72" y="400" class="font box-title" fill="#FCD34D">Drills (AZ Down Execution)</text>
+  <text x="72" y="417" class="font muted">Inject zone faults + track failover / downtime</text>
+
+  <rect x="58" y="436" width="270" height="50" rx="7" fill="#2A1215" stroke="#F87171" stroke-width="1.5"/>
+  <text x="72" y="456" class="font box-title" fill="#FCA5A5">Usage plans (Billing Required)</text>
+  <text x="72" y="474" class="font muted">Paid capability — must enroll Service Group</text>
+
+  <!-- Posture Insights Gauge Schematic -->
+  <rect x="44" y="516" width="298" height="170" rx="10" fill="#111C33" stroke="#334155" stroke-width="1.5"/>
+  <text x="60" y="540" class="font box-title" fill="#7DD3FC">Resiliency Insights (Before Drill)</text>
+
+  <rect x="58" y="556" width="130" height="114" rx="8" fill="#172033" stroke="#0EA5E9"/>
+  <text x="123" y="582" text-anchor="middle" class="font" font-size="22" font-weight="800" fill="#38BDF8">Zonal %</text>
+  <text x="123" y="606" text-anchor="middle" class="font body">Zonally Resilient</text>
+  <text x="123" y="626" text-anchor="middle" class="font muted">Non-zonal vs.</text>
+  <text x="123" y="642" text-anchor="middle" class="font muted">zone-redundant</text>
+
+  <rect x="198" y="556" width="130" height="114" rx="8" fill="#172033" stroke="#A78BFA"/>
+  <text x="263" y="582" text-anchor="middle" class="font" font-size="22" font-weight="800" fill="#C4B5FD">Backup %</text>
+  <text x="263" y="606" text-anchor="middle" class="font body">Backup Enabled</text>
+  <text x="263" y="626" text-anchor="middle" class="font muted">Vault protection &amp;</text>
+  <text x="263" y="642" text-anchor="middle" class="font muted">recovery readiness</text>
+
+  <!-- Prerequisites & RBAC Box -->
+  <rect x="44" y="702" width="298" height="314" rx="10" fill="#111C33" stroke="#475569" stroke-width="1.5"/>
+  <text x="60" y="726" class="font box-title" fill="#6EE7B7">Subscription &amp; RBAC Prerequisites</text>
+  <text x="60" y="752" class="font body">1. Register Resource Providers:</text>
+  <text x="72" y="774" class="mono code">• Microsoft.Chaos</text>
+  <text x="72" y="794" class="mono code">• Microsoft.Insights</text>
+  <text x="72" y="814" class="mono code">• Microsoft.OperationalInsights</text>
+  <text x="72" y="834" class="mono code">• Microsoft.Automation</text>
+
+  <text x="60" y="866" class="font body">2. Assign Least-Privilege Roles:</text>
+  <text x="72" y="888" class="font muted">• Azure Resilience Mgmt Drills Admin</text>
+  <text x="72" y="908" class="font muted">• Recovery Plan Contributor</text>
+  <text x="72" y="928" class="font muted">• Target Workload + Monitoring RBAC</text>
+
+  <rect x="58" y="948" width="270" height="52" rx="8" fill="#0B2922" stroke="#10B981"/>
+  <text x="193" y="970" text-anchor="middle" class="font box-title" fill="#6EE7B7">Execution Gate: Status = Ready</text>
+  <text x="193" y="988" text-anchor="middle" class="font muted">Bind target subscription + region + target AZ</text>
+
+  <!-- Arrow Control Plane -> Lifecycle -->
+  <line x1="358" y1="290" x2="386" y2="290" stroke="#38BDF8" stroke-width="2.2" marker-end="url(#arr-cyan)"/>
+
+  <!-- CENTER-TOP PANEL: 5-Stage Managed AZ Down Drill Lifecycle -->
+  <rect x="388" y="124" width="844" height="340" rx="12" fill="#0F172A" stroke="#A78BFA" stroke-width="1.6"/>
+  <text x="410" y="152" class="font sec-title" fill="#DDD6FE">Managed Availability Zone Down Drill Lifecycle (Forward Outage Test + Clean Failback)</text>
+
+  <!-- Highlighted Downtime & Gate Bar -->
+  <rect x="410" y="168" width="800" height="36" rx="8" fill="#1E1B4B" stroke="#818CF8"/>
+  <text x="810" y="191" text-anchor="middle" class="font box-title" fill="#C7D2FE">Continuous Application Downtime &amp; SLI Measurement (Azure Monitor) · Operator Stage Gate ("Mark step as complete")</text>
+
+  <!-- Stage 1 -->
+  <rect x="410" y="224" width="144" height="172" rx="10" fill="#2A1215" stroke="#F87171" stroke-width="1.6"/>
+  <text x="482" y="248" text-anchor="middle" class="font pill" fill="#FCA5A5">STAGE 1</text>
+  <text x="482" y="272" text-anchor="middle" class="font box-title">Fault Injection</text>
+  <text x="482" y="298" text-anchor="middle" class="font body">Simulate Zone Down</text>
+  <text x="482" y="318" text-anchor="middle" class="font muted">Azure Chaos Studio</text>
+  <text x="482" y="336" text-anchor="middle" class="font muted">+ VM/AKS/DB stops</text>
+  <text x="482" y="354" text-anchor="middle" class="font muted">+ Custom Runbooks</text>
+  <text x="482" y="380" text-anchor="middle" class="mono muted">t₀ = Start Timer</text>
+
+  <line x1="554" y1="310" x2="572" y2="310" stroke="#F59E0B" stroke-width="2" marker-end="url(#arr-amber)"/>
+
+  <!-- Stage 2 -->
+  <rect x="574" y="224" width="144" height="172" rx="10" fill="#2B1A0D" stroke="#F59E0B" stroke-width="1.6"/>
+  <text x="646" y="248" text-anchor="middle" class="font pill" fill="#FCD34D">STAGE 2</text>
+  <text x="646" y="272" text-anchor="middle" class="font box-title">Failover</text>
+  <text x="646" y="298" text-anchor="middle" class="font body">Surviving AZs</text>
+  <text x="646" y="318" text-anchor="middle" class="font muted">LB shifts traffic</text>
+  <text x="646" y="336" text-anchor="middle" class="font muted">Recovery Plan runs</text>
+  <text x="646" y="354" text-anchor="middle" class="font muted">DB promotes replica</text>
+  <text x="646" y="380" text-anchor="middle" class="mono muted">Measure Detection</text>
+
+  <line x1="718" y1="310" x2="736" y2="310" stroke="#38BDF8" stroke-width="2" marker-end="url(#arr-cyan)"/>
+
+  <!-- Stage 3 -->
+  <rect x="738" y="224" width="144" height="172" rx="10" fill="#0B2538" stroke="#38BDF8" stroke-width="1.6"/>
+  <text x="810" y="248" text-anchor="middle" class="font pill" fill="#7DD3FC">STAGE 3</text>
+  <text x="810" y="272" text-anchor="middle" class="font box-title">Reprotect</text>
+  <text x="810" y="298" text-anchor="middle" class="font body">Re-establish HA</text>
+  <text x="810" y="318" text-anchor="middle" class="font muted">Sync replica state</text>
+  <text x="810" y="336" text-anchor="middle" class="font muted">across healthy AZs</text>
+  <text x="810" y="354" text-anchor="middle" class="font muted">Verify RPO &amp; health</text>
+  <text x="810" y="380" text-anchor="middle" class="mono muted">Steady Surviving HA</text>
+
+  <line x1="882" y1="310" x2="900" y2="310" stroke="#A78BFA" stroke-width="2" marker-end="url(#arr-purple)"/>
+
+  <!-- Stage 4 -->
+  <rect x="902" y="224" width="144" height="172" rx="10" fill="#23123D" stroke="#A78BFA" stroke-width="1.6"/>
+  <text x="974" y="248" text-anchor="middle" class="font pill" fill="#DDD6FE">STAGE 4</text>
+  <text x="974" y="272" text-anchor="middle" class="font box-title">Reverse Failback</text>
+  <text x="974" y="298" text-anchor="middle" class="font body">Restore Origin AZ</text>
+  <text x="974" y="318" text-anchor="middle" class="font muted">Lift zone fault cleanly</text>
+  <text x="974" y="336" text-anchor="middle" class="font muted">Drain / fail back to</text>
+  <text x="974" y="354" text-anchor="middle" class="font muted">original AZ topology</text>
+  <text x="974" y="380" text-anchor="middle" class="mono muted">Validate Zero Skew</text>
+
+  <line x1="1046" y1="310" x2="1064" y2="310" stroke="#34D399" stroke-width="2" marker-end="url(#arr-green)"/>
+
+  <!-- Stage 5 -->
+  <rect x="1066" y="224" width="144" height="172" rx="10" fill="#0B2922" stroke="#10B981" stroke-width="1.6"/>
+  <text x="1138" y="248" text-anchor="middle" class="font pill" fill="#6EE7B7">STAGE 5</text>
+  <text x="1138" y="272" text-anchor="middle" class="font box-title">Reverse Reprotect</text>
+  <text x="1138" y="298" text-anchor="middle" class="font body">Close &amp; Audit Report</text>
+  <text x="1138" y="318" text-anchor="middle" class="font muted">Reprotect origin HA</text>
+  <text x="1138" y="336" text-anchor="middle" class="font muted">Export downtime log</text>
+  <text x="1138" y="354" text-anchor="middle" class="font muted">Turn gaps → Runbooks</text>
+  <text x="1138" y="380" text-anchor="middle" class="mono muted">RTO / SLI Proof</text>
+
+  <!-- Lifecycle footer callout -->
+  <rect x="410" y="410" width="800" height="38" rx="8" fill="#172033" stroke="#334155"/>
+  <text x="810" y="434" text-anchor="middle" class="font body">Unlike ad-hoc chaos kills, IRM tests the <tspan font-weight="800" fill="#34D399">full round trip (failover + reverse failback)</tspan> and measures end-user downtime.</text>
+
+  <!-- CENTER-BOTTOM PANEL: Built-In Zonal Fault Injection Matrix -->
+  <rect x="388" y="482" width="844" height="550" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+  <text x="410" y="510" class="font sec-title" fill="#7DD3FC">Built-In Zonal Fault Actions Inside a Service Group (Powered by Azure Chaos Studio + Runbooks)</text>
+
+  <!-- Column 1: Compute & Kubernetes -->
+  <rect x="410" y="530" width="256" height="398" rx="10" fill="#111C33" stroke="#0EA5E9" stroke-width="1.5"/>
+  <text x="538" y="556" text-anchor="middle" class="font box-title" fill="#7DD3FC">Compute &amp; Kubernetes</text>
+
+  <rect x="426" y="574" width="224" height="96" rx="8" fill="#172033" stroke="#334155"/>
+  <text x="538" y="596" text-anchor="middle" class="font box-title">Azure VMs &amp; VMSS</text>
+  <text x="538" y="616" text-anchor="middle" class="font body">VM / Scale Set Zone Shutdown</text>
+  <text x="538" y="636" text-anchor="middle" class="font muted">Stops all instances in target AZ;</text>
+  <text x="538" y="654" text-anchor="middle" class="font muted">verifies LB drain &amp; capacity headroom</text>
+
+  <rect x="426" y="684" width="224" height="122" rx="8" fill="#0E2942" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="538" y="707" text-anchor="middle" class="font box-title" fill="#BAE6FD">AKS Node Pool Shutdown</text>
+  <text x="538" y="727" text-anchor="middle" class="font body">Zonal Node Pool Outage</text>
+  <text x="538" y="747" text-anchor="middle" class="font muted">Tests TopologySpreadConstraints,</text>
+  <text x="538" y="765" text-anchor="middle" class="font muted">PodDisruptionBudgets (PDB math),</text>
+  <text x="538" y="783" text-anchor="middle" class="font muted">&amp; Karpenter / NAP surge provisioning</text>
+
+  <rect x="426" y="820" width="224" height="90" rx="8" fill="#172033" stroke="#334155"/>
+  <text x="538" y="844" text-anchor="middle" class="font box-title">App Service Instances</text>
+  <text x="538" y="864" text-anchor="middle" class="font body">Zonal Worker / Instance Stop</text>
+  <text x="538" y="884" text-anchor="middle" class="font muted">Validates 3-AZ worker spread &amp; cold</text>
+  <text x="538" y="900" text-anchor="middle" class="font muted">capacity under zone isolation</text>
+
+  <!-- Column 2: Managed Databases -->
+  <rect x="682" y="530" width="256" height="398" rx="10" fill="#111C33" stroke="#10B981" stroke-width="1.5"/>
+  <text x="810" y="556" text-anchor="middle" class="font box-title" fill="#6EE7B7">Managed Databases</text>
+
+  <rect x="698" y="574" width="224" height="104" rx="8" fill="#0B2922" stroke="#10B981"/>
+  <text x="810" y="596" text-anchor="middle" class="font box-title" fill="#6EE7B7">Azure SQL Database</text>
+  <text x="810" y="616" text-anchor="middle" class="font body">Forced Zonal Failover</text>
+  <text x="810" y="636" text-anchor="middle" class="font muted">Tests Zone-Redundant Business Critical</text>
+  <text x="810" y="654" text-anchor="middle" class="font muted">&amp; app connection-pool retry logic</text>
+
+  <rect x="698" y="692" width="224" height="104" rx="8" fill="#0B2922" stroke="#10B981"/>
+  <text x="810" y="714" text-anchor="middle" class="font box-title" fill="#6EE7B7">PostgreSQL Flexible Server</text>
+  <text x="810" y="734" text-anchor="middle" class="font body">Forced Zone-Redundant Failover</text>
+  <text x="810" y="754" text-anchor="middle" class="font muted">Tests SameZone vs ZoneRedundant HA,</text>
+  <text x="810" y="772" text-anchor="middle" class="font muted">DNS TTL &amp; PgBouncer reconnect RTO</text>
+
+  <rect x="698" y="810" width="224" height="100" rx="8" fill="#0B2922" stroke="#10B981"/>
+  <text x="810" y="832" text-anchor="middle" class="font box-title" fill="#6EE7B7">MySQL Flexible Server</text>
+  <text x="810" y="852" text-anchor="middle" class="font body">Forced Zonal HA Failover</text>
+  <text x="810" y="872" text-anchor="middle" class="font muted">Verifies standby promotion speed &amp;</text>
+  <text x="810" y="890" text-anchor="middle" class="font muted">read-only transaction handling</text>
+
+  <!-- Column 3: Networking, Cache & Custom -->
+  <rect x="954" y="530" width="256" height="398" rx="10" fill="#111C33" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="1082" y="556" text-anchor="middle" class="font box-title" fill="#FCD34D">Network, Cache &amp; Custom</text>
+
+  <rect x="970" y="574" width="224" height="96" rx="8" fill="#2B1A0D" stroke="#F59E0B"/>
+  <text x="1082" y="596" text-anchor="middle" class="font box-title" fill="#FCD34D">Azure Load Balancer</text>
+  <text x="1082" y="616" text-anchor="middle" class="font body">Health Probe Override Fault</text>
+  <text x="1082" y="636" text-anchor="middle" class="font muted">Forces probe-down on targeted AZ</text>
+  <text x="1082" y="654" text-anchor="middle" class="font muted">pool to validate cross-AZ routing</text>
+
+  <rect x="970" y="684" width="224" height="102" rx="8" fill="#2B1A0D" stroke="#F59E0B"/>
+  <text x="1082" y="706" text-anchor="middle" class="font box-title" fill="#FCD34D">Azure Cache for Redis</text>
+  <text x="1082" y="726" text-anchor="middle" class="font body">Primary Shard Node Restart</text>
+  <text x="1082" y="746" text-anchor="middle" class="font muted">Measures replica election &amp; fallback</text>
+  <text x="1082" y="764" text-anchor="middle" class="font muted">behavior during cache miss spikes</text>
+
+  <rect x="970" y="800" width="224" height="110" rx="8" fill="#23123D" stroke="#A78BFA" stroke-width="1.5"/>
+  <text x="1082" y="824" text-anchor="middle" class="font box-title" fill="#DDD6FE">Custom Azure Runbooks</text>
+  <text x="1082" y="844" text-anchor="middle" class="font body">Extend Unsupported Resources</text>
+  <text x="1082" y="864" text-anchor="middle" class="font muted">Override defaults via Azure</text>
+  <text x="1082" y="882" text-anchor="middle" class="font muted">Automation (`Microsoft.Automation`)</text>
+  <text x="1082" y="898" text-anchor="middle" class="font muted">for proprietary / bespoke workloads</text>
+
+  <!-- Hidden Risk Warning Bar -->
+  <rect x="410" y="944" width="800" height="72" rx="10" fill="#2A1215" stroke="#F87171"/>
+  <text x="428" y="969" class="font box-title" fill="#FCA5A5">Hidden Dependencies Exposed Only During Real Zone-Down Drills:</text>
+  <text x="428" y="990" class="font body">• Single-zone LRS disks or un-zoned NAT Gateways blocking Pod rescheduling   • Stale DNS TTLs or missing app retry jitter</text>
+  <text x="428" y="1008" class="font body">• Incorrect AKS `PodDisruptionBudget` blocking evictions • Insufficient surviving-AZ VM quota / headroom</text>
+
+  <!-- RIGHT PANEL: Architect's 3-Step First Drill Playbook & Cost Control -->
+  <rect x="1252" y="124" width="320" height="908" rx="12" fill="#0F172A" stroke="#10B981" stroke-width="1.5"/>
+  <rect x="1268" y="140" width="288" height="32" rx="6" fill="#0B2922"/>
+  <text x="1412" y="161" text-anchor="middle" class="font sec-title" fill="#6EE7B7">Architect Playbook (First Drill)</text>
+
+  <!-- Step 1 -->
+  <rect x="1268" y="188" width="288" height="206" rx="10" fill="#111C33" stroke="#38BDF8" stroke-width="1.5"/>
+  <rect x="1282" y="202" width="76" height="22" rx="5" fill="#172554" stroke="#38BDF8"/>
+  <text x="1320" y="217" text-anchor="middle" class="font pill" fill="#7DD3FC">STEP 1</text>
+  <text x="1282" y="246" class="font box-title">Scope, Hypothesis &amp; Abort Owner</text>
+  <text x="1282" y="272" class="font body">• Pick exactly 1 Service Group</text>
+  <text x="1282" y="294" class="font body">• Write steady-state hypothesis</text>
+  <text x="1294" y="314" class="font muted">(expected RTO, zero data loss,</text>
+  <text x="1294" y="332" class="font muted">SLI error-budget threshold)</text>
+  <text x="1282" y="356" class="font body">• Name who has authority to stop</text>
+  <text x="1294" y="376" class="font muted">the drill immediately on anomaly</text>
+
+  <line x1="1412" y1="394" x2="1412" y2="414" stroke="#10B981" stroke-width="2" marker-end="url(#arr-green)"/>
+
+  <!-- Step 2 -->
+  <rect x="1268" y="418" width="288" height="206" rx="10" fill="#111C33" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="1282" y="432" width="76" height="22" rx="5" fill="#2B1A0D" stroke="#F59E0B"/>
+  <text x="1320" y="447" text-anchor="middle" class="font pill" fill="#FCD34D">STEP 2</text>
+  <text x="1282" y="476" class="font box-title">Run Non-Prod &amp; Time Metrics</text>
+  <text x="1282" y="502" class="font body">• Run first in pre-prod / staging</text>
+  <text x="1282" y="524" class="font body">• Measure three real clocks against</text>
+  <text x="1294" y="544" class="font muted">your architecture SLO baseline:</text>
+  <text x="1294" y="566" class="mono code" fill="#FCD34D">1. Time to Detect Fault</text>
+  <text x="1294" y="586" class="mono code" fill="#FCD34D">2. Failover + Reprotect Time</text>
+  <text x="1294" y="606" class="mono code" fill="#FCD34D">3. Full Reverse Failback RTO</text>
+
+  <line x1="1412" y1="624" x2="1412" y2="644" stroke="#10B981" stroke-width="2" marker-end="url(#arr-green)"/>
+
+  <!-- Step 3 -->
+  <rect x="1268" y="648" width="288" height="178" rx="10" fill="#111C33" stroke="#10B981" stroke-width="1.5"/>
+  <rect x="1282" y="662" width="76" height="22" rx="5" fill="#0B2922" stroke="#10B981"/>
+  <text x="1320" y="677" text-anchor="middle" class="font pill" fill="#6EE7B7">STEP 3</text>
+  <text x="1282" y="706" class="font box-title">Archive Report &amp; Fix Runbooks</text>
+  <text x="1282" y="732" class="font body">• Keep the IRM drill report as</text>
+  <text x="1294" y="752" class="font muted">auditable EU DORA / SOC2 proof</text>
+  <text x="1282" y="776" class="font body">• Convert every surprise timeout,</text>
+  <text x="1294" y="796" class="font muted">quota limit, or manual intervention</text>
+  <text x="1294" y="814" class="font muted">into a Terraform + runbook fix</text>
+
+  <!-- FinOps / Usage Plan Box -->
+  <rect x="1268" y="844" width="288" height="172" rx="10" fill="#2A1215" stroke="#F87171" stroke-width="1.5"/>
+  <text x="1412" y="870" text-anchor="middle" class="font box-title" fill="#FCA5A5">FinOps Alert: Plan for Drill Cost</text>
+  <text x="1284" y="896" class="font body">• Resiliency posture scoring and</text>
+  <text x="1296" y="914" class="font muted">recommendations are free.</text>
+  <text x="1284" y="940" class="font body">• <tspan font-weight="800" fill="#F8FAFC">AZ Down Drills are PAID</tspan> and require</text>
+  <text x="1296" y="958" class="font muted">enrolling each Service Group into</text>
+  <text x="1296" y="976" class="font muted">a billing <tspan font-weight="700" fill="#FCA5A5">Usage Plan</tspan> subscription.</text>
+  <text x="1284" y="1002" class="font muted">Budget quarterly Game Days cleanly.</text>
+
+  <!-- FOOTER CROSS-CLOUD PARITY -->
+  <rect x="28" y="1048" width="1544" height="50" rx="10" fill="#111C33" stroke="#334155"/>
+  <text x="48" y="1078" class="font body"><tspan font-weight="800" fill="#38BDF8">Multi-Cloud Parity:</tspan>  Azure IRM + Chaos Studio (Zone Down Drills)  ↔  AWS Fault Injection Service (AZ Power Interruption)  ↔  GCP Reliability Testing  ↔  K8s LitmusChaos / Chaos Mesh</text>
+  <text x="1550" y="1078" text-anchor="end" class="font pill" fill="#94A3B8">NUBENETES · ARCHITECTURE BLUEPRINTS</text>
+</svg>

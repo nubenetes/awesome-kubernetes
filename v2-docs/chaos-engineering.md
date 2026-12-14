@@ -77,6 +77,57 @@ spec:
 
 *Cross-Linked Hubs: [Kubernetes Backup &amp; DR](kubernetes-backup-migrations.md#architectural-blueprint-kubernetes-backup-disaster-recovery-and-multi-region-resilience) · [AKS + Istio Upgrade 503 Outage RCA](kubernetes-troubleshooting.md) · [Observability &amp; AIOps](grafana.md).*
 
+## Architectural Blueprint: Azure Availability Zone Down Drills With Infrastructure Resiliency Manager
+
+!!! info "Never Trust a Zone-Redundant Design Until You Have Watched It Lose a Zone"
+    Generally available since Microsoft Ignite 2026, **[Azure Infrastructure Resiliency Manager (IRM)](https://learn.microsoft.com/en-us/azure/resiliency/infrastructure-resiliency-manager-overview)** unifies resiliency posture scoring with managed **[Availability Zone Down Drills](https://learn.microsoft.com/en-us/azure/resiliency/availability-zone-down-drills-about)** across a workload **[Service Group](https://learn.microsoft.com/en-us/azure/resiliency/goals-recommendations-assign-goals-view-posture)**. Instead of trusting static architecture diagrams, a single drill walks your stack through the full round trip — **fault injection → failover → reprotect → reverse failback → reverse reprotect** — while measuring real application downtime and SLIs in Azure Monitor.
+
+### The 5-Stage Managed AZ Down Drill Lifecycle and Architect Runbook
+
+1. **Five-Stage Round-Trip Execution ([Execute a Zone-Down Drill](https://learn.microsoft.com/en-us/azure/resiliency/availability-zone-down-drill-execute))**:
+    - **Fault Injection**: Injects Azure-recommended zonal failures powered by **[Azure Chaos Studio](https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-overview)** (plus custom Azure Automation Runbooks for unsupported resources).
+    - **Failover &amp; Reprotect**: Executes integrated **[Recovery Plans](https://learn.microsoft.com/en-us/azure/resiliency/recovery-orchestration-plan-about)** so traffic shifts cleanly and replication re-establishes zone redundancy in surviving zones.
+    - **Reverse Failback &amp; Reverse Reprotect**: Once validated via manual operator stage gates (`Mark step as complete`), returns workloads to the original zone and restores steady-state protection — leaving no lopsided post-drill topology.
+2. **Architect's 3-Step Adoption Playbook**:
+    - **Step 1 — Scope, Hypothesis &amp; Abort Authority**: Pick **one Service Group**, write an explicit steady-state hypothesis (target detection/failover RTO and error-rate limit), and designate who holds authority to abort the drill immediately.
+    - **Step 2 — Run Outside Production &amp; Measure**: Execute the first drill in pre-prod / staging and time **Fault Detection**, **Failover**, and **Full Recovery** against your SLO baseline while tracking live application downtime.
+    - **Step 3 — Archive Report &amp; Harden Runbooks**: Retain the drill report (auditable proof for **EU DORA**, SOC 2, and executive reviews) and turn every surprise quota gap, probe timeout, or manual step into an IaC + runbook fix.
+3. **FinOps &amp; Cost Governance ([IRM Pricing &amp; Usage Plans](https://learn.microsoft.com/en-us/azure/resiliency/infrastructure-resiliency-manager-pricing))**:
+    - Posture assessments and recommendations (`Zonally Resilient %` and `Backup Enabled %`) are free, whereas **Availability Zone Down Drills are a paid capability** requiring you to enroll the Service Group into a billing **Usage Plan** ahead of recurring Game Days.
+
+| Workload Layer | Azure IRM Built-In Zonal Fault ([Support Matrix](https://learn.microsoft.com/en-us/azure/resiliency/availability-zone-down-drills-support-matrix)) | What It Validates Under AZ Loss | AWS / GCP / Kubernetes Equivalents |
+| :--- | :--- | :--- | :--- |
+| **Compute &amp; Containers** | **VM &amp; VMSS zone shutdown** + **AKS zonal node pool shutdown** | Surviving-AZ capacity headroom, **[AKS](https://learn.microsoft.com/en-us/azure/reliability/availability-zones-overview)** `PodDisruptionBudget` drain safety, topology spread, &amp; NAP/Karpenter scaling | **[AWS FIS](https://docs.aws.amazon.com/fis/latest/userguide/what-is.html)** EC2/AZ power interruption · **[LitmusChaos](https://litmuschaos.io/)** / Node drain |
+| **Managed Databases** | Forced zonal failover for **Azure SQL**, **PostgreSQL Flexible Server**, and **MySQL Flexible Server** | Zone-redundant standby promotion latency, DNS TTL behavior, and client connection-pool retry jitter | **[AWS FIS](https://docs.aws.amazon.com/fis/latest/userguide/what-is.html)** RDS failover · **CloudNativePG** switchover + **[Chaos Mesh](https://chaos-mesh.org/docs/)** |
+| **Networking &amp; PaaS** | **Load Balancer** probe override · **App Service** instance stop · **Azure Cache for Redis** primary restart | Clean cross-AZ load-balancer convergence, warm worker capacity, and cache-miss resilience | **[Google Cloud Reliability Testing](https://docs.cloud.google.com/architecture/framework/reliability)** · Envoy outlier ejection |
+| **Custom Workloads** | Overridable defaults via **Azure Automation Runbooks** (`Microsoft.Automation`) | Custom vendor appliances, legacy middleware, and proprietary third-party failover scripts | Custom Argo Workflows / Lambda chaos hooks |
+
+```bash
+# Prerequisites before defining an AZ Down Drill on target Azure subscriptions
+for ns in Microsoft.Chaos Microsoft.Insights Microsoft.OperationalInsights Microsoft.Automation; do
+  az provider register --namespace "$ns" --wait
+done
+
+# Pre-flight AKS check: confirm zonal spread and safe PDB math before triggering node pool shutdown
+az aks nodepool list --resource-group rg-prod-platform --cluster-name aks-shared-eu -o table
+kubectl get pdb -A
+```
+
+### What to Notice (Common AZ Drill Pitfalls and Cost Governance)
+
+- **Forgetting a Usage Plan blocks drill execution**: Baseline `[Resiliency Overview](https://learn.microsoft.com/en-us/azure/resiliency/resiliency-overview)` posture cards work at no extra charge, but defining and executing an AZ Down Drill fails unless the Service Group is enrolled in a billing **Usage Plan**.
+- **Single-zone dependencies hidden inside "zone-redundant" apps**: Drills routinely expose un-zoned NAT Gateways, single-zone LRS persistent disks pinning StatefulSets to the downed zone, or missing connection-pool retry logic after PostgreSQL/SQL failover.
+- **Dangerous AKS `PodDisruptionBudget` defaults**: Setting `minAvailable: 100%` or `maxUnavailable: 0` turns a simulated single-zone node pool outage into a stalled recovery cascade (the exact pattern behind real AKS upgrade 503 outages).
+- **Skipping Reverse Failback**: Stopping a drill after Stage 2 leaves your staging or production topology running in a degraded or asymmetrical zone layout; complete Stages 4–5 to validate return-to-normal RTO as well.
+
+<center markdown="1">
+
+[![Azure Availability Zone Down Drills Architecture Using Infrastructure Resiliency Manager by Nubenetes](/images/nubenetes_azure_az_down_drill_resiliency_manager.svg)](/images/nubenetes_azure_az_down_drill_resiliency_manager.svg)
+
+</center>
+
+*Official References &amp; Cross-Linked Hubs: **[Azure Resiliency Overview](https://learn.microsoft.com/en-us/azure/resiliency/resiliency-overview)** · **[About AZ Down Drills](https://learn.microsoft.com/en-us/azure/resiliency/availability-zone-down-drills-about)** · **[Define Drill](https://learn.microsoft.com/en-us/azure/resiliency/availability-zone-down-drill-define)** · **[IRM Pricing &amp; Usage Plans](https://learn.microsoft.com/en-us/azure/resiliency/infrastructure-resiliency-manager-pricing)** · **[Azure Reliability Testing](https://learn.microsoft.com/en-us/azure/well-architected/reliability/reliability-test)** · [Microsoft Azure](azure.md) · [Kubernetes Backup &amp; DR](kubernetes-backup-migrations.md) · [EU Cloud Resilience &amp; DORA](eu-cloud-resilience-sla.md) · [Kubernetes Troubleshooting](kubernetes-troubleshooting.md).*
+
 
 ## Chaos Engineering For Kubernetesopenshift
 
