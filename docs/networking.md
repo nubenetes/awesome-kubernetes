@@ -40,6 +40,7 @@
 - [awesomeopensource.com: The Top 110 Cidr Open Source Projects on Github 🌟](https://awesomeopensource.com/projects/cidr)
 - [matt-rickard.com: How to Calculate a CIDR](https://mattrickard.com/how-to-calculate-a-cidr)
 - [build5nines.com: IPv4 Address CIDR Range Reference and Calculator](https://build5nines.com/ipv4-address-cidr-range-reference-and-calculator)
+- [jhooq.com: CIDR Calculator](https://jhooq.com/tools/cidr-calculator/) - Browser-based IPv4 and IPv6 CIDR calculator: usable hosts per subnet for AWS, Azure and Google Cloud, IP range to CIDR conversion, overlap check, merge and VLSM split.
 
 ### IPAM Tools. NetBox IPAM
 
