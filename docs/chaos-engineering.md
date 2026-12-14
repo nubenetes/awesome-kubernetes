@@ -94,3 +94,11 @@
 
 ## Infrastructure Chaos Engineering
   - **(2026)** [Lights Out, Systems On: Validating Instant Power Loss Readiness](https://engineering.fb.com/2026/06/03/data-center-engineering/lights-out-systems-on-validating-instant-power-loss-readiness) 🌟 - Meta introduces Instantaneous PowerLoss Storm, a testing paradigm validating zero-notice power loss readiness across entire data center regions.
+
+> **Azure Infrastructure Resiliency Manager — Availability Zone Down Drills ([V2 Chaos Engineering Blueprint](/chaos-engineering/#architectural-blueprint-azure-availability-zone-down-drills-with-infrastructure-resiliency-manager)):** Validate zone-redundant Azure architectures end-to-end with **[Azure Infrastructure Resiliency Manager (IRM)](https://learn.microsoft.com/en-us/azure/resiliency/infrastructure-resiliency-manager-overview)** and **[Availability Zone Down Drills](https://learn.microsoft.com/en-us/azure/resiliency/availability-zone-down-drills-about)** (`fault injection → failover → reprotect → reverse failback → reverse reprotect`) across VMs, VMSS, AKS node pools, and Azure SQL/PostgreSQL/MySQL Flexible Servers under an explicit **[Service Group Usage Plan](https://learn.microsoft.com/en-us/azure/resiliency/infrastructure-resiliency-manager-pricing)**.
+
+<center markdown="1">
+
+[![Azure Availability Zone Down Drills Architecture Using Infrastructure Resiliency Manager by Nubenetes](/images/nubenetes_azure_az_down_drill_resiliency_manager.svg)](/images/nubenetes_azure_az_down_drill_resiliency_manager.svg)
+
+</center>

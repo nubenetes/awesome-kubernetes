@@ -4,13 +4,13 @@ okf_version: "0.3"
 name: "Nubenetes Visual Architecture Blueprints Gallery"
 trust: verified
 freshness: active
-description: "Interactive visual catalog of all 72 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints."
+description: "Interactive visual catalog of all 73 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints."
 ---
 
 # Visual Architecture Blueprints Gallery
 
-!!! info "72 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks"
-    Browse and filter all **72 Nubenetes vector SVG blueprints** by cloud ecosystem, engineering role, or domain track. Every card links directly to its full **Category Deep Dive** (comparison matrix, YAML/CLI patterns, and HTTP-200 official references), full-resolution vector SVG, and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
+!!! info "73 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks"
+    Browse and filter all **73 Nubenetes vector SVG blueprints** by cloud ecosystem, engineering role, or domain track. Every card links directly to its full **Category Deep Dive** (comparison matrix, YAML/CLI patterns, and HTTP-200 official references), full-resolution vector SVG, and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
 
 <div class="nb-bp-gallery" markdown="0">
 <div class="nb-bp-gallery-controls">
@@ -28,7 +28,7 @@ description: "Interactive visual catalog of all 72 original Nubenetes Cloud Nati
 <option value="2">2. Kubernetes Virtualization, Multi-Cluster, Storage and Resilience (9)</option>
 <option value="3">3. AI Engineering, Agentic Architectures and RAG (12)</option>
 <option value="4">4. Infrastructure as Code, GitOps and Platform Engineering (15)</option>
-<option value="5">5. Observability and AIOps (7)</option>
+<option value="5">5. Observability and AIOps (8)</option>
 <option value="6">6. APIs, Messaging, Streaming and Enterprise Integration (11)</option>
 <option value="7">7. AI-Era Delivery, Methodologies and Engineering Roles (2)</option>
 </select>
@@ -48,7 +48,7 @@ description: "Interactive visual catalog of all 72 original Nubenetes Cloud Nati
 <button type="button" class="nb-bp-pill" data-bp-filter="FinOps &amp; Strategy" aria-pressed="false">FinOps &amp; Strategy</button>
 </div>
 <div class="v2-filter-stats">
-<span class="v2-stats-summary">Showing <strong id="nb-bp-visible">72</strong> of <strong>72</strong> blueprints</span>
+<span class="v2-stats-summary">Showing <strong id="nb-bp-visible">73</strong> of <strong>73</strong> blueprints</span>
 <button type="button" id="nb-bp-reset" class="v2-reset-btn" hidden>Reset filters</button>
 </div>
 </div>
@@ -906,6 +906,20 @@ description: "Interactive visual catalog of all 72 original Nubenetes Cloud Nati
 <div class="nb-bp-card__actions">
 <a class="nb-bp-card__action" href="/chaos-engineering/#architectural-blueprint-cloud-native-chaos-engineering-and-resilience-testing-litmuschaos-vs-chaos-mesh-vs-cloud">📖 Deep Dive</a>
 <a class="nb-bp-card__action" href="/images/nubenetes_k8s_chaos_engineering_litmus_vs_chaos_mesh_vs_cloud.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="5" data-tags="Azure|EU Sovereign &amp; On-Prem|Kubernetes &amp; SRE|AI &amp; MLOps|Security &amp; Governance" data-search="Availability Zone Down Drills on Azure: Infrastructure Resiliency Manager, Fault Injection, Failover and Failback Azure IRM (GA) · Zone Down Drills · Chaos Studio · VM / VMSS / AKS / SQL / PG / MySQL · Usage Plan · EU DORA Azure Infrastructure Resiliency Manager (IRM) brings managed Availability Zone Down Drills across a Service Group: fault injection → failover → reprotect → reverse failback → reverse reprotect, complete with built-in faults for VMs, VMSS, AKS node pools,... Observability and AIOps Azure EU Sovereign &amp; On-Prem Kubernetes &amp; SRE AI &amp; MLOps Security &amp; Governance">
+<a class="nb-bp-card__visual" href="/images/nubenetes_azure_az_down_drill_resiliency_manager.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: Availability Zone Down Drills on Azure: Infrastructure Resiliency Manager, Fault Injection, Failover and Failback"><img class="nb-bp-card__img" src="/images/nubenetes_azure_az_down_drill_resiliency_manager.svg" alt="Availability Zone Down Drills on Azure: Infrastructure Resiliency Manager, Fault Injection, Failover and Failback" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Azure IRM (GA) · Zone Down Drills · Chaos Studio · VM / VMSS / AKS / SQL / PG / MySQL · Usage Plan · EU DORA</span>
+</div>
+<h3 class="nb-bp-card__title">Availability Zone Down Drills on Azure: Infrastructure Resiliency Manager, Fault Injection, Failover and Failback</h3>
+<p class="nb-bp-card__summary">Azure Infrastructure Resiliency Manager (IRM) brings managed Availability Zone Down Drills across a Service Group: fault injection → failover → reprotect → reverse failback → reverse reprotect, complete with built-in faults for VMs, VMSS, AKS node pools,...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/chaos-engineering/#architectural-blueprint-azure-availability-zone-down-drills-with-infrastructure-resiliency-manager">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_azure_az_down_drill_resiliency_manager.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
 </div>
 </div>
 </article>
