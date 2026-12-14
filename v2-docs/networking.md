@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Networking"
 dimension: "Networking & Service Mesh"
-resource_count: 44
-fresh_2025_2026_count: 18
+resource_count: 45
+fresh_2025_2026_count: 19
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/networking.md"
@@ -20,6 +20,7 @@ description: "Curated, AI-ranked Networking resources for the 2026 Cloud Native 
 
 ## CIDR Subnets
 
+  - **(2026)** [jhooq.com: CIDR Calculator](https://jhooq.com/tools/cidr-calculator) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Browser-based IPv4 and IPv6 CIDR calculator: usable hosts per subnet for AWS, Azure and Google Cloud, IP range to CIDR conversion, overlap check, merge and VLSM split.
   - [dzone: What Is CIDR (Classless Inter-Domain Routing)](https://dzone.com/articles/what-is-cidr-classless-inter-domain-routing-in-mul)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: What Is CIDR (Classless Inter-Domain Routing) covering CIDR subnets in Networking (dzone.com).
 ## Cloud Infrastructure
 

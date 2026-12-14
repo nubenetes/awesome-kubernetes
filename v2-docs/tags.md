@@ -71,7 +71,7 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 <a class="v2-heat-tag v2-heat-2" href="#edge-ai" title="9 resources">Edge-Ai<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#edge-computing" title="5 resources">Edge-Computing<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#embeddings" title="4 resources">Embeddings<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-5" href="#emerging" title="1672 resources">Emerging<span class="v2-heat-n">1672</span></a>
+<a class="v2-heat-tag v2-heat-5" href="#emerging" title="1673 resources">Emerging<span class="v2-heat-n">1673</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#enterprise-ai" title="4 resources">Enterprise-Ai<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-5" href="#enterprise-stable" title="1600 resources">Enterprise-Stable<span class="v2-heat-n">1600</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#etcd" title="3 resources">Etcd<span class="v2-heat-n">3</span></a>
@@ -224,7 +224,7 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 
 1. [De Facto Standard](#de-facto-standard) (1403 resources)
 1. [Enterprise-Stable](#enterprise-stable) (1600 resources)
-1. [Emerging](#emerging) (1672 resources)
+1. [Emerging](#emerging) (1673 resources)
 1. [Guide](#guide) (1253 resources)
 1. [Case Study](#case-study) (180 resources)
 1. [Community-Tool](#community-tool) (8398 resources)
@@ -392,7 +392,7 @@ Resources indexed by their primary source language or document format.
 ## Emerging {#emerging}
 
 <details markdown="1">
-<summary>Click to view top 60 of 1672 resources under Emerging</summary>
+<summary>Click to view top 60 of 1673 resources under Emerging</summary>
 
   - **(2026)** [==OpenTofu Official GitHub Repository==](https://github.com/opentofu/opentofu) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[TERRAFORM]</span> — *Go to [Section](./iac.md)*
   - **(2026)** [==sops: Simple and flexible tool for managing secrets 🌟==](https://github.com/getsops/sops) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--warning'>[GO CONTENT]</span> — *Go to [Section](./devsecops.md)*
@@ -455,7 +455,7 @@ Resources indexed by their primary source language or document format.
   - **(2026)** [**marketplace.visualstudio.com: Azure App Service for Visual Studio Code**](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azureappservice) 🌟🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--warning'>[TYPESCRIPT CONTENT]</span> — *Go to [Section](./visual-studio.md)*
   - **(2026)** [**Jest**](https://marketplace.visualstudio.com/items?itemName=Orta.vscode-jest) 🌟🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--warning'>[TYPESCRIPT CONTENT]</span> — *Go to [Section](./visual-studio.md)*
 
-*... and 1612 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
+*... and 1613 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>
@@ -2660,8 +2660,8 @@ Resources indexed by their primary source language or document format.
   - **(2020)** [**job-dsl **Gradle** Example**](https://github.com/sheehan/job-dsl-gradle-example) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--warning'>[GROOVY CONTENT]</span> — *Go to [Section](./jenkins.md)*
   - **(2021)** [youtube: Using tfsec and Jenkins to Secure Your Terraform Code](https://www.youtube.com/watch?v=hbMVGEw0HpE&ab_channel=CloudBeesTV) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--warning'>[GROOVY CONTENT]</span> — *Go to [Section](./terraform.md)*
   - **(2018)** [Fabric8 Pipeline Library](https://github.com/fabric8io/fabric8-pipeline-library) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> <span class='md-tag md-tag--warning'>[GROOVY CONTENT]</span> — *Go to [Section](./openshift-pipelines.md)*
-  - **(2021)** [OpenShift Container Pipelines Samples 🌟](https://github.com/redhat-cop/container-pipelines) 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> <span class='md-tag md-tag--warning'>[GROOVY CONTENT]</span> — *Go to [Section](./openshift-pipelines.md)*
   - **(2021)** [Jervis](https://github.com/samrocketman/jervis/wiki) 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--warning'>[GROOVY CONTENT]</span> — *Go to [Section](./jenkins.md)*
+  - **(2021)** [OpenShift Container Pipelines Samples 🌟](https://github.com/redhat-cop/container-pipelines) 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> <span class='md-tag md-tag--warning'>[GROOVY CONTENT]</span> — *Go to [Section](./openshift-pipelines.md)*
   - **(2021)** [Pipeline Global Library for ci.jenkins.io](https://github.com/jenkins-infra/pipeline-library) <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--warning'>[GROOVY CONTENT]</span> — *Go to [Section](./demos.md)*
   - **(2016)** [jenkinsci/jenkins-scripts 🌟](https://github.com/jenkinsci/jenkins-scripts) <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--warning'>[GROOVY CONTENT]</span> — *Go to [Section](./jenkins.md)*
   - **(2024)** [DontShaveTheYak/jenkins-std-lib:  Jenkins Standard Shared Library 🌟](https://github.com/DontShaveTheYak/jenkins-std-lib) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--warning'>[GROOVY CONTENT]</span> — *Go to [Section](./jenkins.md)*

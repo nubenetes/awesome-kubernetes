@@ -798293,3 +798293,29 @@ https://www.youtube.com/playlist?list=PLfdgU1_-HAx8:
   thumb_video_id: U-0idLC4JKA
   hub_href: /videos/cloud-native/#azure-kubernetes-service-aks-for-it-admins
   source_provenance: Official Microsoft Learn YouTube Playlist
+https://jhooq.com/tools/cidr-calculator:
+  title: 'jhooq.com: CIDR Calculator'
+  description: '- Browser-based IPv4 and IPv6 CIDR calculator: usable hosts per subnet
+    for AWS, Azure and Google Cloud, IP range to CIDR conversion, overlap check, merge
+    and VLSM split.'
+  ai_summary: 'Browser-based IPv4 and IPv6 CIDR calculator: usable hosts per subnet
+    for AWS, Azure and Google Cloud, IP range to CIDR conversion, overlap check, merge
+    and VLSM split.'
+  year: '2026'
+  stars: 3
+  status: online
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  hierarchy:
+  - Networking & Service Mesh
+  - Networking
+  - CIDR subnets
+  v1_locations:
+  - docs/networking.md
+  v2_locations:
+  - networking.md
+  addition_method: manual
+  discovered_at: '2026-12-14T09:40:13.494961+01:00'
+  tags:
+  - '[EMERGING]'

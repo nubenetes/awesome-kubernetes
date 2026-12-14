@@ -169,7 +169,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <a class="topic-heatcell th-5" href="/kubernetes-networking/" title="Kubernetes Networking — 146 resources"><span class="topic-heatcell__name">Kubernetes Networking</span><span class="topic-heatcell__n">146</span></a>
 <a class="topic-heatcell th-4" href="/servicemesh/" title="Service Mesh — 69 resources"><span class="topic-heatcell__name">Service Mesh</span><span class="topic-heatcell__n">69</span></a>
 <a class="topic-heatcell th-4" href="/istio/" title="Istio — 64 resources"><span class="topic-heatcell__name">Istio</span><span class="topic-heatcell__n">64</span></a>
-<a class="topic-heatcell th-4" href="/networking/" title="Networking — 44 resources"><span class="topic-heatcell__name">Networking</span><span class="topic-heatcell__n">44</span></a>
+<a class="topic-heatcell th-4" href="/networking/" title="Networking — 45 resources"><span class="topic-heatcell__name">Networking</span><span class="topic-heatcell__n">45</span></a>
 <a class="topic-heatcell th-4" href="/caching/" title="Caching — 35 resources"><span class="topic-heatcell__name">Caching</span><span class="topic-heatcell__n">35</span></a>
 <a class="topic-heatcell th-4" href="/cloudflare/" title="Cloudflare — 34 resources"><span class="topic-heatcell__name">Cloudflare</span><span class="topic-heatcell__n">34</span></a>
 <a class="topic-heatcell th-3" href="/web-servers/" title="Web Servers — 21 resources"><span class="topic-heatcell__name">Web Servers</span><span class="topic-heatcell__n">21</span></a>
@@ -445,7 +445,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 - **[Cloudflare](./cloudflare.md)** <span class="topic-count">34</span>
 - **[Istio](./istio.md)** <span class="topic-count">64</span>
 - **[Kubernetes Networking](./kubernetes-networking.md)** <span class="topic-count">146</span>
-- **[Networking](./networking.md)** <span class="topic-count">44</span>
+- **[Networking](./networking.md)** <span class="topic-count">45</span>
 - **[Service Mesh](./servicemesh.md)** <span class="topic-count">69</span>
 - **[Web Servers](./web-servers.md)** <span class="topic-count">21</span>
 
