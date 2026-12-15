@@ -5,39 +5,39 @@
     <link>https://nubenetes.com/</link>
     <description>AI-curated top picks from the Cloud Native &amp; Kubernetes ecosystem</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 00:00:00 -0000</lastBuildDate>
     <atom:link href="https://nubenetes.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Kyverno v1.20.0</title>
+      <link>https://github.com/kyverno/kyverno/releases/tag/v1.20.0</link>
+      <guid isPermaLink="true">https://github.com/kyverno/kyverno/releases/tag/v1.20.0</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 -0000</pubDate>
+      <category>Security &amp; Compliance</category>
+      <description>[CRITICAL] Kyverno v1.20.0 introduces a major milestone unified CEL-only policy architecture and critical CVE remediation.</description>
+    </item>
+    <item>
+      <title>Cilium v1.21.0-pre.5: ClusterNetworkPolicy Default, ENA Express &amp; Alpha Network QoS CRDs</title>
+      <link>https://github.com/cilium/cilium/releases/tag/1.21.0-pre.5</link>
+      <guid isPermaLink="true">https://github.com/cilium/cilium/releases/tag/1.21.0-pre.5</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 -0000</pubDate>
+      <category>Networking &amp; Service Mesh</category>
+      <description>[CRITICAL] Cilium 1.21 pre-release introduces native ClusterNetworkPolicy by default and important networking QoS and AWS ENA enhancements.</description>
+    </item>
+    <item>
+      <title>Velero v1.19.0</title>
+      <link>https://github.com/velero-io/velero/releases/tag/v1.19.0</link>
+      <guid isPermaLink="true">https://github.com/velero-io/velero/releases/tag/v1.19.0</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 -0000</pubDate>
+      <category>Data, Messaging &amp; Storage</category>
+      <description>[CRITICAL] Velero v1.19.0 introduces native CSI Changed Block Tracking (CBT) and block-level incremental backups while deprecating legacy Restic paths.</description>
+    </item>
     <item>
       <title>wfx-loot: Stolen GitHub tokens pushed a CI secret stealer into 60,000+ repositories (November 2026)</title>
       <link>https://www.chainguard.dev/unchained/wfx-loot-stolen-github-tokens-pushed-a-ci-secret-stealer-into-60-000-repositories-november-2026</link>
       <guid isPermaLink="true">https://www.chainguard.dev/unchained/wfx-loot-stolen-github-tokens-pushed-a-ci-secret-stealer-into-60-000-repositories-november-2026</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 -0000</pubDate>
       <category>Security &amp; Compliance</category>
-      <description>[CRITICAL] Details the massive wfx-loot supply chain attack affecting over 60,000 repositories via compromised CI/CD credentials.</description>
-    </item>
-    <item>
-      <title>Cilium v1.21.0-pre.5: ClusterNetworkPolicy Default, ENA Express &amp; Alpha Network QoS CRDs</title>
-      <link>https://github.com/cilium/cilium/releases/tag/1.21.0-pre.5</link>
-      <guid isPermaLink="true">https://github.com/cilium/cilium/releases/tag/1.21.0-pre.5</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 -0000</pubDate>
-      <category>Networking &amp; Service Mesh</category>
-      <description>[CRITICAL] Cilium 1.21 pre-release advances enterprise security by enabling Kubernetes ClusterNetworkPolicy by default alongside new Network QoS controls.</description>
-    </item>
-    <item>
-      <title>Scheduling the removal of the kube-proxy IPVS backend</title>
-      <link>https://kubernetes.io/blog/2026/11/16/ipvs-removal</link>
-      <guid isPermaLink="true">https://kubernetes.io/blog/2026/11/16/ipvs-removal</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 -0000</pubDate>
-      <category>Networking &amp; Service Mesh</category>
-      <description>[CRITICAL] The official deprecation and scheduled removal of the kube-proxy IPVS backend marks a major architectural shift in core Kubernetes networking.</description>
-    </item>
-    <item>
-      <title>Velero v1.19.0</title>
-      <link>https://github.com/velero-io/velero/releases/tag/v1.19.0</link>
-      <guid isPermaLink="true">https://github.com/velero-io/velero/releases/tag/v1.19.0</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 -0000</pubDate>
-      <category>Data, Messaging &amp; Storage</category>
-      <description>[CRITICAL] Velero v1.19.0 introduces native CSI Changed Block Tracking (CBT) support for efficient block-level incremental backups.</description>
+      <description>[CRITICAL] The wfx-loot supply chain attack compromised over 60,000 GitHub repositories with CI/CD secret stealers.</description>
     </item>
     <item>
       <title>k8s-skills: Read-only Kubernetes troubleshooting skills for AI agents</title>
@@ -46,6 +46,22 @@
       <pubDate>Sun, 15 Nov 2026 00:00:00 -0000</pubDate>
       <category>AI &amp; Agents</category>
       <description>[CRITICAL] Provides direct Model Context Protocol integration and SRE skills for AI agents to troubleshoot Kubernetes clusters.</description>
+    </item>
+    <item>
+      <title>kubernetes-sigs/kueue: Kubernetes-native Job Queueing</title>
+      <link>https://github.com/kubernetes-sigs/kueue</link>
+      <guid isPermaLink="true">https://github.com/kubernetes-sigs/kueue</guid>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 -0000</pubDate>
+      <category>Kubernetes &amp; Orchestration</category>
+      <description>[CRITICAL] Kueue transforms Kubernetes-native batch scheduling and GPU orchestration for AI workloads at enterprise scale.</description>
+    </item>
+    <item>
+      <title>Karmada</title>
+      <link>https://github.com/karmada-io/karmada</link>
+      <guid isPermaLink="true">https://github.com/karmada-io/karmada</guid>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 -0000</pubDate>
+      <category>Kubernetes &amp; Orchestration</category>
+      <description>[CRITICAL] Karmada provides a powerful Kubernetes-native multi-cluster federation engine for cross-cloud orchestration.</description>
     </item>
     <item>
       <title>Red Hat OpenShift AI (RHOAI)</title>
@@ -64,14 +80,6 @@
       <description>[CRITICAL] Unifies Semantic Kernel and AutoGen into a core enterprise multi-language SDK and runtime framework.</description>
     </item>
     <item>
-      <title>Nubenetes ArgoCD and GitOps Automation (Playlist)</title>
-      <link>https://www.youtube.com/playlist?list=PLYbmzkhLGOtI</link>
-      <guid isPermaLink="true">https://www.youtube.com/playlist?list=PLYbmzkhLGOtI</guid>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 -0000</pubDate>
-      <category>CI/CD &amp; GitOps</category>
-      <description>[CRITICAL] Provides essential practical guidance on declarative GitOps deployments and ArgoCD ApplicationSets for modern Kubernetes clusters.</description>
-    </item>
-    <item>
       <title>Nubenetes Kubernetes and Multi-Cloud Observability with OpenTelemetry eBPF (OBI) (Playlist)</title>
       <link>https://www.youtube.com/playlist?list=PLRTV86SuuRbk</link>
       <guid isPermaLink="true">https://www.youtube.com/playlist?list=PLRTV86SuuRbk</guid>
@@ -85,7 +93,7 @@
       <guid isPermaLink="true">https://github.com/opentofu/opentofu</guid>
       <pubDate>Mon, 02 Nov 2026 00:00:00 -0000</pubDate>
       <category>Infrastructure as Code</category>
-      <description>[CRITICAL] Provides the foundational open-source Linux Foundation alternative to Terraform with native state encryption and broad community backing.</description>
+      <description>[CRITICAL] OpenTofu serves as the Linux Foundation-governed open-source standard for IaC, offering native state encryption and addressing critical industry licensing shifts.</description>
     </item>
     <item>
       <title>HashiCorp Terraform Language: Terraform Stacks Overview</title>
@@ -93,7 +101,7 @@
       <guid isPermaLink="true">https://developer.hashicorp.com/terraform/language/stacks</guid>
       <pubDate>Mon, 02 Nov 2026 00:00:00 -0000</pubDate>
       <category>Infrastructure as Code</category>
-      <description>[CRITICAL] Introduces Terraform Stacks to natively orchestrate complex, multi-component, multi-region enterprise infrastructure.</description>
+      <description>[CRITICAL] Terraform Stacks introduce a major paradigm shift for orchestrating multi-component, multi-region, and multi-environment cloud native architectures.</description>
     </item>
     <item>
       <title>Kubernetes v1.37: KubeletInUserNamespace (aka Rootless mode) Graduates to Beta</title>
@@ -101,7 +109,7 @@
       <guid isPermaLink="true">https://kubernetes.io/blog/2026/09/04/kubernetes-v1-37-rootless-beta</guid>
       <pubDate>Sun, 01 Nov 2026 00:00:00 -0000</pubDate>
       <category>Security &amp; Compliance</category>
-      <description>[CRITICAL] Graduation of KubeletInUserNamespace to Beta brings native rootless container execution directly into core Kubernetes control plane operations.</description>
+      <description>[CRITICAL] Kubernetes v1.37 KubeletInUserNamespace (Rootless mode) graduates to Beta, significantly enhancing pod isolation.</description>
     </item>
     <item>
       <title>github: Flux Version 2</title>
@@ -109,7 +117,7 @@
       <guid isPermaLink="true">https://github.com/fluxcd/flux2</guid>
       <pubDate>Sun, 01 Nov 2026 00:00:00 -0000</pubDate>
       <category>CI/CD &amp; GitOps</category>
-      <description>[CRITICAL] Serves as the primary upstream repository for Flux v2, empowering decoupled, parallel cluster reconciliation via the GitOps Toolkit.</description>
+      <description>[CRITICAL] Flux v2 delivers a decoupled, highly parallel reconciliation model that forms a foundational GitOps standard for modern Kubernetes clusters.</description>
     </item>
     <item>
       <title>dagger/dagger: Dagger is a portable devkit for CICD</title>
@@ -117,7 +125,7 @@
       <guid isPermaLink="true">https://github.com/dagger/dagger</guid>
       <pubDate>Sun, 01 Nov 2026 00:00:00 -0000</pubDate>
       <category>CI/CD &amp; GitOps</category>
-      <description>[CRITICAL] Introduces a portable, BuildKit-backed devkit that allows engineering teams to write CI/CD pipelines in general-purpose languages like Go and TypeScript.</description>
+      <description>[CRITICAL] Dagger introduces a portable, BuildKit-backed CI/CD engine that enables writing reliable pipelines in general-purpose languages like Go and TypeScript.</description>
     </item>
     <item>
       <title>Kubernetes v1.37: Native Histograms Graduates to Beta</title>
@@ -133,7 +141,7 @@
       <guid isPermaLink="true">https://kubernetes.io/blog/2026/08/03/gateway-api-v1-6-release</guid>
       <pubDate>Sun, 01 Nov 2026 00:00:00 -0000</pubDate>
       <category>Networking &amp; Service Mesh</category>
-      <description>[CRITICAL] Gateway API v1.6 graduation of TCPRoute and UDPRoute to standard fundamentally expands native Kubernetes ingress capabilities to Layer 4 traffic.</description>
+      <description>[CRITICAL] Graduation of TCPRoute and UDPRoute to standard status significantly expands Kubernetes Gateway API capabilities to Layer 4 traffic.</description>
     </item>
     <item>
       <title>Operating AI/ML Workloads on Kubernetes: A Headlamp Plugin for Kubeflow</title>
@@ -157,15 +165,7 @@
       <guid isPermaLink="true">https://kubernetes.io/blog/2026/08/31/kubernetes-v1-37-storage-version-migration-ga</guid>
       <pubDate>Sun, 01 Nov 2026 00:00:00 -0000</pubDate>
       <category>Data, Messaging &amp; Storage</category>
-      <description>[CRITICAL] Storage Version Migration (SVM) reaches General Availability in Kubernetes v1.37 to streamline Day-2 etcd schema evolution.</description>
-    </item>
-    <item>
-      <title>containerd - An open and reliable container runtime</title>
-      <link>https://github.com/containerd/containerd</link>
-      <guid isPermaLink="true">https://github.com/containerd/containerd</guid>
-      <pubDate>Sat, 31 Oct 2026 00:00:00 -0000</pubDate>
-      <category>Containers &amp; Runtime</category>
-      <description>[CRITICAL] containerd serves as the core industry-standard container runtime powering modern Kubernetes and cloud-native infrastructure.</description>
+      <description>[CRITICAL] The GA graduation of Storage Version Migration in Kubernetes v1.37 natively standardizes Day-2 etcd schema evolution.</description>
     </item>
   </channel>
 </rss>

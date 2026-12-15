@@ -149,7 +149,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 <div class="trending-section">
 <div class="trending-lane">
-<div class="trending-section__title">🔥 Trending Now — Cloud Native Intelligence <span class="trending-section__updated">Updated Dec 07, 2026</span></div>
+<div class="trending-section__title">🔥 Trending Now — Cloud Native Intelligence <span class="trending-section__updated">Updated Dec 15, 2026</span></div>
 <input type="checkbox" id="trend-expand-now" class="trending-toggle">
 <div class="trending-grid">
 <div class="trending-card">
@@ -157,14 +157,14 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <div class="trending-card__category">Data, Messaging & Storage</div>
   <div class="trending-card__title"><a href="https://github.com/velero-io/velero/releases/tag/v1.19.0">Velero v1.19.0</a></div>
   <div class="trending-card__meta">2026-12-13 · 10.4k★</div>
-  <div class="trending-card__why">Velero v1.19.0 introduces native CSI Changed Block Tracking (CBT) support for efficient block-level incremental backups.</div>
+  <div class="trending-card__why">Velero v1.19.0 introduces native CSI Changed Block Tracking (CBT) and block-level incremental backups while deprecating legacy Restic paths.</div>
 </div>
 <div class="trending-card">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL <span class="trending-card__new">🆕 NEW</span></div>
   <div class="trending-card__category">Networking & Service Mesh</div>
   <div class="trending-card__title"><a href="https://github.com/cilium/cilium/releases/tag/1.21.0-pre.5">Cilium v1.21.0-pre.5: ClusterNetworkPolicy Default, ENA Express & Alpha Network QoS CRDs</a></div>
   <div class="trending-card__meta">2026-12-13 · 26k★</div>
-  <div class="trending-card__why">Cilium 1.21 pre-release advances enterprise security by enabling Kubernetes ClusterNetworkPolicy by default alongside new Network QoS controls.</div>
+  <div class="trending-card__why">Cilium 1.21 pre-release introduces native ClusterNetworkPolicy by default and important networking QoS and AWS ENA enhancements.</div>
 </div>
 <div class="trending-card">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL <span class="trending-card__new">🆕 NEW</span></div>
@@ -175,10 +175,10 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 <div class="trending-card">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL <span class="trending-card__new">🆕 NEW</span></div>
-  <div class="trending-card__category">Virtualization & Private Cloud</div>
-  <div class="trending-card__title"><a href="https://github.com/harvester/harvester/releases/tag/v1.9.1">Harvester v1.9.1</a></div>
-  <div class="trending-card__meta">2026-12-13 · 5.3k★</div>
-  <div class="trending-card__why">Delivers production-ready hyperconverged infrastructure with GA Local Storage and VM Auto Balance.</div>
+  <div class="trending-card__category">Security & Compliance</div>
+  <div class="trending-card__title"><a href="https://github.com/kyverno/kyverno/releases/tag/v1.20.0">Kyverno v1.20.0</a></div>
+  <div class="trending-card__meta">2026-12-13 · 8.4k★</div>
+  <div class="trending-card__why">Kyverno v1.20.0 introduces a major milestone unified CEL-only policy architecture and critical CVE remediation.</div>
 </div>
 <div class="trending-card">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL <span class="trending-card__new">🆕 NEW</span></div>
@@ -189,34 +189,41 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 <div class="trending-card">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL <span class="trending-card__new">🆕 NEW</span></div>
+  <div class="trending-card__category">Spain</div>
+  <div class="trending-card__title"><a href="https://www.youtube.com/shorts/f4t9I7E9PNg">When Kubernetes Actually Saves 30–55%: Karpenter Spot, KEDA & OpenCost</a></div>
+  <div class="trending-card__meta">2026-12-09 · 🌟🌟🌟🌟🌟</div>
+  <div class="trending-card__why">Defines enterprise financial optimization for large Kubernetes fleets utilizing Karpenter, KEDA, and OpenCost.</div>
+</div>
+<div class="trending-card">
+  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
   <div class="trending-card__category">Python, Java & Developer Ecosystem</div>
   <div class="trending-card__title"><a href="https://simonwillison.net/2026/Dec/1/ty">ty 1.0</a></div>
   <div class="trending-card__meta">2026-12-06 · 🌟🌟🌟</div>
   <div class="trending-card__why">Astral's 1.0 release of ty brings an ultra-fast Rust-based static type checker and language server to the Python ecosystem, drastically accelerating enterprise CI/CD pipelines.</div>
 </div>
 <div class="trending-card">
-  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL <span class="trending-card__new">🆕 NEW</span></div>
-  <div class="trending-card__category">Azure</div>
-  <div class="trending-card__title"><a href="https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era">Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era</a></div>
+  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
+  <div class="trending-card__category">Virtualization & Private Cloud</div>
+  <div class="trending-card__title"><a href="https://www.cncf.io/blog/2026/12/03/rebuilding-2500-vm-test-lab-on-kubevirt">Rebuilding a 2,500-VM test lab on KubeVirt: Keeping IPMI provisioning with KubeVirtBMC</a></div>
   <div class="trending-card__meta">2026-12-06 · 🌟🌟🌟</div>
-  <div class="trending-card__why">General availability of 132-core Arm-based Cobalt 200 VMs delivers major price-performance shifts for cloud native compute and AKS node pools.</div>
+  <div class="trending-card__why">Demonstrates enterprise-scale migration from legacy VMware vSphere to KubeVirt across thousands of VMs, validating cloud-native virtualization at scale.</div>
 </div>
 <div class="trending-card">
-  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL <span class="trending-card__new">🆕 NEW</span></div>
+  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
   <div class="trending-card__category">Europe</div>
   <div class="trending-card__title"><a href="https://www.vshn.ch/en/blog/vshn-at-taloscon-2026-why-we-started-all-over">VSHN at TalosCon 2026: Why we started all over</a></div>
   <div class="trending-card__meta">2026-12-06 · 🌟🌟🌟</div>
   <div class="trending-card__why">Architectural case study detailing VSHN's migration to Talos Linux for managed Kubernetes platforms.</div>
 </div>
-<div class="trending-card">
-  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL <span class="trending-card__new">🆕 NEW</span></div>
+<div class="trending-card trending-card--extra">
+  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
   <div class="trending-card__category">European Sovereign Cloud</div>
   <div class="trending-card__title"><a href="https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/production-touch-ledger-ptl-verifiable-records-for-operator/ba-p/4573858">Production Touch Ledger (PTL): Verifiable records for operator transparency in the Sovereign Cloud</a></div>
   <div class="trending-card__meta">2026-12-06 · 🌟🌟🌟</div>
   <div class="trending-card__why">Microsoft introduces Production Touch Ledger for verifiable audit trails of remote operator access in EU sovereign cloud regions.</div>
 </div>
 <div class="trending-card trending-card--extra">
-  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL <span class="trending-card__new">🆕 NEW</span></div>
+  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
   <div class="trending-card__category">Neoclouds & GPU AI Clouds</div>
   <div class="trending-card__title"><a href="https://wf.coreweave.com/blog/sunk-slurm-on-kubernetes-implementations">A Slurm on Kubernetes Implementation for HPC and Large Scale AI</a></div>
   <div class="trending-card__meta">2026-12-06 · 🌟🌟🌟</div>
@@ -224,24 +231,17 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 <div class="trending-card trending-card--extra">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
-  <div class="trending-card__category">Spain</div>
-  <div class="trending-card__title"><a href="https://www.youtube.com/playlist?list=PLTnJqweOdjPU">Nubenetes Microsoft Foundry on AKS: Hosted Agents, AI Manager & Hybrid AI</a></div>
-  <div class="trending-card__meta">2026-11-28 · 🌟🌟🌟🌟🌟</div>
-  <div class="trending-card__why">Defines the comprehensive architecture for running Microsoft Foundry agents and AI Manager on AKS.</div>
-</div>
-<div class="trending-card trending-card--extra">
-  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
   <div class="trending-card__category">Certification & Training</div>
   <div class="trending-card__title"><a href="https://www.nvidia.com/en-us/training/academy/course-detail/?id=course:15140020">NVIDIA AI Enterprise Deployment on BareMetal Kubernetes</a></div>
   <div class="trending-card__meta">2026-11-25 · 🌟🌟🌟🌟🌟</div>
-  <div class="trending-card__why">Provides essential hands-on training for provisioning bare-metal Kubernetes and deploying the NVIDIA AI Enterprise GPU Operator stack.</div>
+  <div class="trending-card__why">Provides essential bare-metal Kubernetes training for deploying NVIDIA AI Enterprise stacks and GPU operators.</div>
 </div>
 <div class="trending-card trending-card--extra">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
   <div class="trending-card__category">OpenShift / Red Hat</div>
   <div class="trending-card__title"><a href="https://www.redhat.com/en/blog/announcing-red-hat-openshift-5">Announcing Red Hat OpenShift 5</a></div>
   <div class="trending-card__meta">2026-11-22 · 🌟🌟🌟</div>
-  <div class="trending-card__why">Announces OpenShift 5, bringing Kubernetes 1.36, OLM v1, and AI-driven operations to enterprise hybrid clouds.</div>
+  <div class="trending-card__why">Announces the official engineering launch of OpenShift 5, bringing Kubernetes 1.36, OLM v1, and agentic workflows to enterprise hybrid cloud.</div>
 </div>
 <div class="trending-card trending-card--extra">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
@@ -251,18 +251,18 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <div class="trending-card__why">SoftBank's deployment of Blackwell/GB200 AI factories and distributed AI-RAN compute nodes fundamentally reshapes sovereign telco-cloud infrastructure across Japan.</div>
 </div>
 <div class="trending-card trending-card--extra">
-  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
-  <div class="trending-card__category">AI & Agents</div>
-  <div class="trending-card__title"><a href="https://github.com/k8s-servant/k8s-skills">k8s-skills: Read-only Kubernetes troubleshooting skills for AI agents</a></div>
-  <div class="trending-card__meta">2026-11-15 · 38★</div>
-  <div class="trending-card__why">Provides direct Model Context Protocol integration and SRE skills for AI agents to troubleshoot Kubernetes clusters.</div>
-</div>
-<div class="trending-card trending-card--extra">
   <div class="trending-card__impact trending-card__impact--high">🟡 HIGH <span class="trending-card__new">🆕 NEW</span></div>
   <div class="trending-card__category">Architecture & Microservices</div>
   <div class="trending-card__title"><a href="https://github.com/Agents365-ai/drawio-skill">drawio-skill: AI Agent Skill for Editable and CI-Tested Architecture Diagrams</a></div>
   <div class="trending-card__meta">2026-12-13 · 11.3k★</div>
   <div class="trending-card__why">Provides an AI agent skill and MCP server to automatically generate CI-tested architecture diagrams from code and IaC.</div>
+</div>
+<div class="trending-card trending-card--extra">
+  <div class="trending-card__impact trending-card__impact--high">🟡 HIGH <span class="trending-card__new">🆕 NEW</span></div>
+  <div class="trending-card__category">Kubernetes & Orchestration</div>
+  <div class="trending-card__title"><a href="https://github.com/clastix/kamaji">clastix/kamaji: Build and operate Kubernetes at scale with Control-Plane-as-Pods</a></div>
+  <div class="trending-card__meta">2026-12-13 · 2.1k★</div>
+  <div class="trending-card__why">Kamaji redefines Kubernetes-as-a-Service density by running control planes as lightweight pods.</div>
 </div>
 </div>
 <label for="trend-expand-now" class="trending-showmore"><span class="trending-showmore__more">▼ Show 7 more</span><span class="trending-showmore__less">▲ Show less</span></label>
@@ -283,7 +283,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <div class="trending-card__category">Infrastructure as Code</div>
   <div class="trending-card__title"><a href="https://github.com/opentofu/opentofu">OpenTofu Official GitHub Repository</a></div>
   <div class="trending-card__meta">2026-11-02 · 30.7k★</div>
-  <div class="trending-card__why">Provides the foundational open-source Linux Foundation alternative to Terraform with native state encryption and broad community backing.</div>
+  <div class="trending-card__why">OpenTofu serves as the Linux Foundation-governed open-source standard for IaC, offering native state encryption and addressing critical industry licensing shifts.</div>
 </div>
 <div class="trending-card">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
@@ -297,7 +297,14 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <div class="trending-card__category">CI/CD & GitOps</div>
   <div class="trending-card__title"><a href="https://github.com/dagger/dagger">dagger/dagger: Dagger is a portable devkit for CICD</a></div>
   <div class="trending-card__meta">2026-11-01 · 16.6k★</div>
-  <div class="trending-card__why">Introduces a portable, BuildKit-backed devkit that allows engineering teams to write CI/CD pipelines in general-purpose languages like Go and TypeScript.</div>
+  <div class="trending-card__why">Dagger introduces a portable, BuildKit-backed CI/CD engine that enables writing reliable pipelines in general-purpose languages like Go and TypeScript.</div>
+</div>
+<div class="trending-card">
+  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
+  <div class="trending-card__category">Kubernetes & Orchestration</div>
+  <div class="trending-card__title"><a href="https://github.com/karmada-io/karmada">Karmada</a></div>
+  <div class="trending-card__meta">2026-11-05 · 5.8k★</div>
+  <div class="trending-card__why">Karmada provides a powerful Kubernetes-native multi-cluster federation engine for cross-cloud orchestration.</div>
 </div>
 <div class="trending-card">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
@@ -306,12 +313,12 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <div class="trending-card__meta">2026-11-05 · 5.4k★</div>
   <div class="trending-card__why">Mirrord fundamentally transforms local Kubernetes development by securely routing remote cluster traffic straight to local processes without rebuilding images.</div>
 </div>
-<div class="trending-card">
+<div class="trending-card trending-card--extra">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
-  <div class="trending-card__category">Security & Compliance</div>
-  <div class="trending-card__title"><a href="https://github.com/hashicorp/vault">hashicorp/vault</a></div>
-  <div class="trending-card__meta">2026-11-01 · 36.5k★</div>
-  <div class="trending-card__why">Serves as the premier multi-cloud secret management and dynamic credential broker underpinning enterprise Zero Trust architectures.</div>
+  <div class="trending-card__category">Azure</div>
+  <div class="trending-card__title"><a href="https://github.com/microsoft/azurelinux">CBL-Mariner</a></div>
+  <div class="trending-card__meta">2026-11-05 · 5.4k★</div>
+  <div class="trending-card__why">Provides a lightweight, container-optimized OS designed for minimal footprint and maximum security inside AKS.</div>
 </div>
 <div class="trending-card trending-card--extra">
   <div class="trending-card__impact trending-card__impact--high">🟡 HIGH</div>
@@ -322,38 +329,31 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 <div class="trending-card trending-card--extra">
   <div class="trending-card__impact trending-card__impact--high">🟡 HIGH</div>
-  <div class="trending-card__category">Azure</div>
-  <div class="trending-card__title"><a href="https://github.com/nubenetes/finops-agentic-ai-architectures">FinOps for Agentic-AI Architectures on Azure</a></div>
-  <div class="trending-card__meta">2026-11-15 · 🌟🌟🌟🌟🌟</div>
-  <div class="trending-card__why">Establishes a critical FinOps benchmark and TCO calculation framework for modern Agentic-AI architectures on Azure.</div>
-</div>
-<div class="trending-card trending-card--extra">
-  <div class="trending-card__impact trending-card__impact--high">🟡 HIGH</div>
   <div class="trending-card__category">GCP, OCI & Others</div>
   <div class="trending-card__title"><a href="https://github.com/google/adk-python">Google Agent Development Kit (ADK)</a></div>
   <div class="trending-card__meta">2026-11-05 · 22.1k★</div>
   <div class="trending-card__why">Delivers an open-source framework by Google with native support for the Model Context Protocol.</div>
 </div>
 <div class="trending-card trending-card--extra">
+  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
+  <div class="trending-card__category">Linux & System Foundations</div>
+  <div class="trending-card__title"><a href="https://github.com/imthenachoman/How-To-Secure-A-Linux-Server">How-To Secure A Linux Server</a></div>
+  <div class="trending-card__meta">2026-09-07 · 32k★</div>
+  <div class="trending-card__why">Essential comprehensive guide for hardening enterprise Linux server configurations and SSH daemons.</div>
+</div>
+<div class="trending-card trending-card--extra">
   <div class="trending-card__impact trending-card__impact--high">🟡 HIGH</div>
-  <div class="trending-card__category">Kubernetes & Orchestration</div>
-  <div class="trending-card__title"><a href="https://github.com/derailed/k9s">K9s - Kubernetes CLI To Manage Your Clusters In Style!</a></div>
-  <div class="trending-card__meta">2026-10-31 · 34.9k★</div>
-  <div class="trending-card__why">K9s significantly improves daily operations and troubleshooting for platform engineers through its intuitive terminal UI.</div>
+  <div class="trending-card__category">Security & Compliance</div>
+  <div class="trending-card__title"><a href="https://github.com/hashicorp/vault">hashicorp/vault</a></div>
+  <div class="trending-card__meta">2026-11-01 · 36.5k★</div>
+  <div class="trending-card__why">HashiCorp Vault remains the cornerstone of enterprise Zero Trust architectures and dynamic credential brokering.</div>
 </div>
 <div class="trending-card trending-card--extra">
   <div class="trending-card__impact trending-card__impact--high">🟡 HIGH</div>
   <div class="trending-card__category">OpenShift / Red Hat</div>
   <div class="trending-card__title"><a href="https://github.com/llm-d/llm-d">llm-d (Kubernetes-Native Distributed LLM Inference)</a></div>
   <div class="trending-card__meta">2026-11-05 · 5.2k★</div>
-  <div class="trending-card__why">Co-engineered distributed LLM inference framework built natively on Kubernetes and the Gateway API Inference Extension.</div>
-</div>
-<div class="trending-card trending-card--extra">
-  <div class="trending-card__impact trending-card__impact--high">🟡 HIGH</div>
-  <div class="trending-card__category">Observability, SRE & Testing</div>
-  <div class="trending-card__title"><a href="https://github.com/kubeshark/kubeshark">kubeshark/kubeshark</a></div>
-  <div class="trending-card__meta">2026-11-01 · 12.1k★</div>
-  <div class="trending-card__why">Provides Wireshark-like L7 protocol inspection and network monitoring driven by eBPF at the kernel level.</div>
+  <div class="trending-card__why">Introduces a Kubernetes-native distributed LLM inference framework co-engineered by Red Hat and partners for efficient scaling.</div>
 </div>
 </div>
 <label for="trend-expand-rising" class="trending-showmore"><span class="trending-showmore__more">▼ Show 6 more</span><span class="trending-showmore__less">▲ Show less</span></label>
