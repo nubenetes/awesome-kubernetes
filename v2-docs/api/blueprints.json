@@ -1109,7 +1109,7 @@
       "track_number": 4,
       "track_title": "Infrastructure as Code, GitOps and Platform Engineering",
       "is_flagship_open": true,
-      "badge": "Live Base (v1.8.13) · Agentic v2.5.0 · CAF & WAF Dec 2026 · Zero AVM · 5 Lifecycle Pipelines (Day 0→SRE→Destroy) · 6 terraform test Suites",
+      "badge": "Live Base (v1.8.14) · Agentic v2.5.0 · CAF & WAF Dec 2026 · Zero AVM · 5 Lifecycle Pipelines (Day 0→SRE→Destroy) · 6 terraform test Suites",
       "primary_svg": "/images/nubenetes_azure_terraform_simulated_stacks_modernization.svg",
       "svg_urls": [
         "/images/nubenetes_azure_terraform_simulated_stacks_modernization.svg"
@@ -1133,7 +1133,7 @@
         "AI & MLOps",
         "Security & Governance"
       ],
-      "summary": "Pair nubenetes/terraform-azure-devops (v1.8.13 live-tested human baseline across 8 Azure roots with d-prefix lab isolation, DRY locals.tf, and manual Day-2 state scripts) with nubenetes/terraform-azure-devops-agentic (v2.5.0-agentic — offline-validated..."
+      "summary": "Pair nubenetes/terraform-azure-devops (v1.8.14 live-tested human baseline across 8 Azure roots with d-prefix lab isolation, DRY locals.tf, and manual Day-2 state scripts) with nubenetes/terraform-azure-devops-agentic (v2.5.0-agentic — offline-validated..."
     },
     {
       "id": "bp-41",

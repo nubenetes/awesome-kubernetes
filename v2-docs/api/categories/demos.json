@@ -309,19 +309,6 @@
       "summary": "A comprehensive, multi-platform microservices demonstration application showcasing Azure cloud testing solutions. Features Playwright end-to-end tests, load testing scenarios, and automated regression validations."
     },
     {
-      "title": "Demo of Jenkins Configuration-As-Code with Docker and Groovy Hook Scripts (java11-support branch) 🌟🌟",
-      "url": "https://github.com/oleg-nenashev/demo-jenkins-config-as-code/tree/java11-support",
-      "year": "2021",
-      "stars": 5,
-      "gh_stars": 173,
-      "gh_license": "MIT",
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Curator Insight presents this demo of Jenkins Configuration-as-Code (JCasC) utilizing Docker and Groovy hook scripts. Live Grounding confirms JCasC has revolutionized Jenkins operations by defining configurations within declarative YAML. The inclusion of Java 11 support hooks ensures robust security and plug-in stability in enterprise automation environments."
-    },
-    {
       "title": "github.com/spring-petclinic/spring-petclinic-kubernetes 🌟",
       "url": "https://github.com/spring-petclinic/spring-petclinic-cloud",
       "year": "2024",
@@ -374,6 +361,19 @@
         "[DE FACTO STANDARD]"
       ],
       "summary": "Contains CloudFormation templates and Athena query scripts to establish centralized dashboards for AWS Web Application Firewall (WAF) logs. Empowers security operations to detect anomalous traffic patterns."
+    },
+    {
+      "title": "Demo of Jenkins Configuration-As-Code with Docker and Groovy Hook Scripts (java11-support branch) 🌟🌟",
+      "url": "https://github.com/oleg-nenashev/demo-jenkins-config-as-code/tree/java11-support",
+      "year": "2021",
+      "stars": 5,
+      "gh_stars": 173,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Curator Insight presents this demo of Jenkins Configuration-as-Code (JCasC) utilizing Docker and Groovy hook scripts. Live Grounding confirms JCasC has revolutionized Jenkins operations by defining configurations within declarative YAML. The inclusion of Java 11 support hooks ensures robust security and plug-in stability in enterprise automation environments."
     },
     {
       "title": "github.com/microsoft/azure-digital-twins-postman-samples",

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1210" width="1600" height="1210" role="img" aria-labelledby="aztf-title aztf-desc">
   <title id="aztf-title">Enterprise Multi-Region Azure, Terraform and Azure DevOps: CAF/WAF 2026 and Simulated Stacks</title>
-  <desc id="aztf-desc">Nubenetes dual-repo architectural blueprint comparing the live-tested human-crafted nubenetes/terraform-azure-devops v1.8.13 baseline with nubenetes/terraform-azure-devops-agentic v2.5.0-agentic featuring CAF December 2026, 5-Pillar Azure Well-Architected Framework December 2026, custom modules with zero AVM, and 5 master Azure DevOps pipelines across Day 0 to Decommission.</desc>
+  <desc id="aztf-desc">Nubenetes dual-repo architectural blueprint comparing the live-tested human-crafted nubenetes/terraform-azure-devops v1.8.14 baseline with nubenetes/terraform-azure-devops-agentic v2.5.0-agentic featuring CAF December 2026, 5-Pillar Azure Well-Architected Framework December 2026, custom modules with zero AVM, and 5 master Azure DevOps pipelines across Day 0 to Decommission.</desc>
   <style>
     .font-sans { font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif; }
     .font-mono { font-family: "JetBrains Mono", "Fira Code", "SFMono-Regular", Consolas, monospace; }
@@ -31,14 +31,14 @@
 
   <!-- Header -->
   <text x="40" y="52" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="25" font-weight="800" fill="#F8FAFC">Multi-Region Azure + Terraform &amp; Azure DevOps: CAF/WAF 2026 &amp; Simulated Stacks</text>
-  <text x="40" y="82" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="600" fill="#7DD3FC">Dual-Repo Lineage: Live-Tested Baseline (v1.8.13) → v2.5.0-agentic CAF/WAF Dec 2026 &amp; Full Day-0-to-Decommission SRE Lifecycle</text>
+  <text x="40" y="82" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="600" fill="#7DD3FC">Dual-Repo Lineage: Live-Tested Baseline (v1.8.14) → v2.5.0-agentic CAF/WAF Dec 2026 &amp; Full Day-0-to-Decommission SRE Lifecycle</text>
 
   <rect x="1228" y="36" width="332" height="36" rx="18" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1.4" />
   <text x="1394" y="54" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="800" fill="#BAE6FD">CAF &amp; WAF DEC 2026 · ZERO AVM · v2.5.0</text>
 
   <!-- Feature Pills -->
   <rect x="40" y="104" width="326" height="28" rx="14" fill="#064E3B" stroke="#10B981" stroke-width="1.2" />
-  <text x="203" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.8" font-weight="700" fill="#A7F3D0">Base Repo (v1.8.13): Live-Tested Production</text>
+  <text x="203" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.8" font-weight="700" fill="#A7F3D0">Base Repo (v1.8.14): Live-Tested Production</text>
 
   <rect x="378" y="104" width="404" height="28" rx="14" fill="#78350F" stroke="#F59E0B" stroke-width="1.2" />
   <text x="580" y="118" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.8" font-weight="700" fill="#FDE68A">Agentic v2.5.0: CAF/WAF 2026 (Offline-Tested PoC)</text>
@@ -56,7 +56,7 @@
   <!-- Left Card: Live-Tested Base Repo -->
   <rect x="56" y="198" width="690" height="368" rx="10" fill="#052E2B" stroke="#10B981" stroke-width="1.6" />
   <rect x="74" y="212" width="244" height="22" rx="11" fill="#065F46" />
-  <text x="196" y="223" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="10.5" font-weight="800" fill="#ECFDF5">LIVE-TESTED IN AZURE · v1.8.13</text>
+  <text x="196" y="223" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="10.5" font-weight="800" fill="#ECFDF5">LIVE-TESTED IN AZURE · v1.8.14</text>
   <text x="74" y="254" dominant-baseline="central" class="font-sans" font-size="16" font-weight="800" fill="#6EE7B7">nubenetes/terraform-azure-devops</text>
   <text x="74" y="277" dominant-baseline="central" class="font-mono" font-size="11.2" fill="#A7F3D0">Terraform ~&gt; 1.5.2 · azurerm ~&gt; 3.63 · azuread ~&gt; 2.39</text>
 
@@ -169,5 +169,5 @@
 
   <!-- Footer -->
   <text x="40" y="1166" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#64748B">Nubenetes Architecture Series · nubenetes.com · Multi-Region Azure + Terraform &amp; Azure DevOps (CAF/WAF Dec 2026)</text>
-  <text x="1560" y="1166" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.3" fill="#475569">terraform-azure-devops (v1.8.13) · terraform-azure-devops-agentic (v2.5.0-agentic) · Zero AVM · 5 Master Pipelines</text>
+  <text x="1560" y="1166" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.3" fill="#475569">terraform-azure-devops (v1.8.14) · terraform-azure-devops-agentic (v2.5.0-agentic) · Zero AVM · 5 Master Pipelines</text>
 </svg>
