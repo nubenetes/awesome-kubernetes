@@ -24,6 +24,44 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     </center>
 
+## Microsoft Azure SRE Agent
+
+??? note "🎬 Azure SRE Agent: Enterprise Operations, Security, MCP & FinOps (€) — 19-Part Masterclass"
+    !!! info "Architectural Summary"
+        19-part English architectural and business masterclass (6 deep dives + 1 Deep Dive Podcast + 12 Technical Shorts) covering Azure SRE Agent: executive ROI, 3 operating patterns, Review vs. Autonomous modes, Retained Operational Memory, micro-VM sandbox & VNet security, 5 extensibility primitives (Plugins, Subagents, Python, MCP, Hooks), Bicep IaC, Teams @mentions, AWS/GCP multicloud, and EUR AAU FinOps.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLRghby2v9o6Q" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLRghby2v9o6Q" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Azure SRE Agent: Enterprise Operations, Security, MCP & FinOps (€) — 19-Part Masterclass</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+<div id="video-p9GtEUdZAh8" class="v2-video-anchor"></div>
+
+??? note "🎬 Azure SRE Agent: Executive ROI, Micro-VM Security, MCP & FinOps (€)"
+    !!! info "Architectural Summary"
+        
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="p9GtEUdZAh8" data-video-url="https://www.youtube-nocookie.com/embed/p9GtEUdZAh8" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/p9GtEUdZAh8/hqdefault.jpg" alt="Azure SRE Agent: Executive ROI, Micro-VM Security, MCP & FinOps (€)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
 ## Microsoft Foundry Hosted Agents on AKS
 
 ??? note "🎬 ⭐ Nubenetes Microsoft Foundry on AKS: Hosted Agents, AI Manager & Hybrid AI"
