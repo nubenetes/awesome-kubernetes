@@ -1014,3 +1014,11 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 
 ## Azure Agentic Operations
   - **(2026)** [Advancing Agentic Operations on Azure at Ignite 2026](https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/advancing-agentic-operations-on-azure-at-ignite-2026/ba-p/4573831) 🌟 - Overview of Azure agentic cloud operations updates at Ignite 2026, spanning Azure SRE Agent, Entra Agent ID, ARM MCP Server, Azure Copilot, and Azure Monitor health models.
+
+> **Microsoft Azure SRE Agent — Single-Thread AIOps &amp; Governed Incident Response ([V2 Monitoring Blueprint](/monitoring/#architectural-blueprint-microsoft-azure-sre-agent-for-autonomous-cloud-operations-and-governed-incident-response)):** Unify **[Azure SRE Agent](https://learn.microsoft.com/en-us/azure/sre-agent/overview)** alert triage, proactive **[scheduled sweeps](https://learn.microsoft.com/en-us/azure/sre-agent/scheduled-tasks)**, and source-cited Q&amp;A across Azure Monitor, PagerDuty, ServiceNow, GitHub, Azure DevOps, Teams, SharePoint, and Confluence—extended via **Marketplace Skills, Subagents, Python tools, MCP servers, and Hooks**, protected with VNet, Managed Identity, RBAC, `allow`/`ask`/`deny` **[tool policies](https://learn.microsoft.com/en-us/azure/sre-agent/tool-access-policies)**, **`Review` vs. `Autonomous` [run modes](https://learn.microsoft.com/en-us/azure/sre-agent/run-modes)**, **[Bicep IaC](https://learn.microsoft.com/en-us/azure/sre-agent/deploy-iac)**, and **[retained investigation memory](https://learn.microsoft.com/en-us/azure/sre-agent/memory)**.
+
+<center markdown="1">
+
+[![Microsoft Azure SRE Agent Reference Architecture by Nubenetes showing Single Investigation Thread, 3 Operating Patterns, 5 Extension Points, Enterprise Security Allow/Ask/Deny Policies and Retained Operational Memory](images/nubenetes_azure_sre_agent_aiops_architecture.svg)](images/nubenetes_azure_sre_agent_aiops_architecture.svg)
+
+</center>
