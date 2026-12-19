@@ -93,6 +93,7 @@
     - [edx.org: Introduction to Kubernetes (free)](https://www.edx.org/learn/kubernetes/the-linux-foundation-introduction-to-kubernetes)
     - [udemy.com: Containers 101 (free)](https://www.udemy.com/course/containers-101) Building and deploying containerize applications with Kubernetes, Docker and Helm
 - [devopswithkubernetes.com](https://courses.mooc.fi/org/uh-cs/courses/devops-with-kubernetes) Introductory course to Kubernetes with K3s and GKE
+- [itplaybook.org: Kubernetes Deep Dive](https://itplaybook.org/courses/kubernetes-deep-dive/index.html) Text course with audio narration in 14 chapters, from cluster architecture and workloads to security, operators, observability and managed Kubernetes. Chapter 1 is free; the rest needs a membership.
 
 ## K8s Diagrams
 
