@@ -119,6 +119,54 @@ stages:
 
 *Official Documentation &amp; Cross-Linked Hubs: **[Azure Pipelines YAML Schema](https://learn.microsoft.com/en-us/azure/devops/pipelines/yaml-schema/)** · **[YAML Pipeline Editor](https://learn.microsoft.com/en-us/azure/devops/pipelines/get-started/yaml-pipeline-editor)** · **[CI Triggers](https://learn.microsoft.com/en-us/azure/devops/pipelines/build/triggers)** · **[Agent Pools &amp; Queues](https://learn.microsoft.com/en-us/azure/devops/pipelines/agents/pools-queues)** · **[Stages](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/stages)** · **[Variables](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/variables)** · **[YAML Templates](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/templates)** · **[Pipeline Security](https://learn.microsoft.com/en-us/azure/devops/pipelines/security/overview)** · **[DotNetCoreCLI@2](https://learn.microsoft.com/en-us/azure/devops/pipelines/tasks/reference/dotnet-core-cli-v2)** · [AVM, Terraform &amp; Managed DevOps Pools](terraform.md#architectural-blueprint-avm-terraform-and-github-actions-for-azure) · [Azure Landing Zones](azure.md) · [GitOps Delivery](gitops.md).*
 
+## Architectural Blueprint: GitHub Copilot App With Azure DevOps Repos (Agent Merge, Governance and Branch Policy Guardrails)
+
+!!! info "Off by Default (Settings > Experimental) — Your Azure DevOps Policies Are the Real Guardrails"
+    The standalone **[GitHub Copilot](https://docs.github.com/en/copilot)** app now supports **Azure DevOps Repos** in **public preview** (disabled by default under **`Settings > Experimental`**). Once enabled, an agent can clone a repository, create a branch, commit changes, open a **[Pull Request](https://learn.microsoft.com/en-us/azure/devops/repos/git/pull-requests?view=azure-devops)**, and—when paired with **Agent Merge**—**[complete the PR](https://learn.microsoft.com/en-us/azure/devops/repos/git/complete-pull-requests?view=azure-devops)** strictly *after* your Azure DevOps checks and policies pass. Critically, **the preview has no per-repository allowlist setting and no separate Copilot audit log**: every action runs under the **signed-in developer's identity**, making Azure DevOps permissions, branch policies, and peer review the mandatory security boundary.
+
+### Governance Reality Check and Mandatory Azure DevOps Guardrails
+
+| Governance Dimension | Public Preview Behavior | Mandatory Azure DevOps Guardrail | Official Documentation |
+| :--- | :--- | :--- | :--- |
+| **Opt-In Enablement** | Disabled by default (`Settings > Experimental` in Copilot App) | Pilot only in approved developer teams; optionally pair with **[Azure DevOps Remote MCP Server](https://learn.microsoft.com/en-us/azure/devops/mcp-server/mcp-server-overview?view=azure-devops)** (`microsoft/azure-devops-mcp`) for backlog context | **[GitHub Copilot Docs](https://docs.github.com/en/copilot)** · **[Copilot Policies](https://docs.github.com/en/copilot/how-tos/manage-your-account/manage-policies)** · **[ADO MCP Server](https://github.com/microsoft/azure-devops-mcp)** |
+| **Repository Scope** | **No setting to restrict the app to selected repos**; inherits user access | Enforce least-privilege **[Git repository permissions](https://learn.microsoft.com/en-us/azure/devops/repos/git/set-git-repository-permissions?view=azure-devops)** and **[require branch folders](https://learn.microsoft.com/en-us/azure/devops/repos/git/require-branch-folders?view=azure-devops)** (`docs/*`, `feat/*`, `agent/*`); strip *Bypass policies* and *Force push* | **[Repo Permissions](https://learn.microsoft.com/en-us/azure/devops/repos/git/set-git-repository-permissions?view=azure-devops)** · **[Security Permissions](https://learn.microsoft.com/en-us/azure/devops/organizations/security/permissions?view=azure-devops)** |
+| **Identity &amp; Review** | Commits, PRs, and merges appear under the **signed-in user's name** | Configure **[Branch Policies](https://learn.microsoft.com/en-us/azure/devops/repos/git/branch-policies?view=azure-devops)** with **`Allow requestors to approve their own changes = OFF`**, min `1–2` non-author reviewers, vote reset on push, and required owner reviewers | **[Branch Policies Overview](https://learn.microsoft.com/en-us/azure/devops/repos/git/branch-policies-overview?view=azure-devops)** · **[Branch Policies](https://learn.microsoft.com/en-us/azure/devops/repos/git/branch-policies?view=azure-devops)** |
+| **Checks &amp; Agent Merge** | Agent Merge monitors PRs and completes only after checks succeed | Enforce required **Build Validation CI**, **[PR Status Policies](https://learn.microsoft.com/en-us/azure/devops/repos/git/pr-status-policy?view=azure-devops)** (SAST, secret scans, tests), comment resolution, and **[Pipeline Approvals](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/approvals?view=azure-devops)** | **[PR Status Policy](https://learn.microsoft.com/en-us/azure/devops/repos/git/pr-status-policy?view=azure-devops)** · **[Approvals &amp; Checks](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/approvals?view=azure-devops)** |
+| **Audit Trail** | **No separate Copilot-only audit log** in the preview integration | Stream **[Azure DevOps Auditing](https://learn.microsoft.com/en-us/azure/devops/organizations/audit/azure-devops-auditing?view=azure-devops)** events to SIEM / Log Analytics and enforce PR description/label conventions (`agent-assisted`) for traceability | **[Azure DevOps Auditing](https://learn.microsoft.com/en-us/azure/devops/organizations/audit/azure-devops-auditing?view=azure-devops)** · **[Copilot Sessions](https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/start-copilot-sessions)** |
+
+### Safe Sandbox Pilot Prompt (`sample-orders-api`)
+
+```text
+Create a branch called docs/readme-quickstart. Add a Quick start section to README.md
+with the prerequisites and the command to run the tests. Commit the change and open
+a pull request with a short description. Do not merge it.
+```
+
+### Hardening Azure DevOps Branch Policies Before Enabling `Settings > Experimental`
+
+```bash
+# Require at least 2 reviewers, block self-approval (creator-vote-counts false), and reset votes on new pushes
+az repos policy approver-count create   --organization "https://dev.azure.com/example-org"   --project "example-project"   --repository-id "<repo-guid>"   --branch "main"   --enabled true   --blocking true   --minimum-approver-count 2   --creator-vote-counts false   --allow-downvotes false   --reset-on-source-push true
+
+# Require passing Azure Pipelines CI validation before a human or Agent Merge can complete the PR
+az repos policy build create   --organization "https://dev.azure.com/example-org"   --project "example-project"   --repository-id "<repo-guid>"   --branch "main"   --enabled true   --blocking true   --build-definition-id "<ci-pipeline-id>"   --display-name "PR Build & Test Validation"   --queue-on-source-update-only true   --manual-queue-only false   --valid-duration 720
+```
+
+### What to Notice (Answering the Peer-Review and Audit Questions)
+
+- **If an agent opens a PR under your name, who reviews it?** An **independent teammate** — never yourself. Because Azure DevOps attributes every action to the signed-in user, disabling self-approval (`--creator-vote-counts false`) and enforcing required reviewers is non-negotiable.
+- **Treat the desktop app as a developer client, not a restricted bot**: Without a repo-restriction toggle, any repo the signed-in user can push to is reachable by an authorized session. Apply least-privilege **[Git repository permissions](https://learn.microsoft.com/en-us/azure/devops/repos/git/set-git-repository-permissions?view=azure-devops)** and remove *Bypass policies when completing pull requests* from non-break-glass roles.
+- **Keep auditability clean in Azure DevOps Auditing**: Stream organization audit logs downstream and adopt a consistent PR tag/commit trailer convention so incident responders can distinguish agent-drafted changes from hand-written commits.
+- **Start with `"Do not merge it."` on a sample repo**: Validate branch policies, CI triggers, reviewer notifications, and **`Agent Merge`** behavior on a low-risk repository like `sample-orders-api` before expanding across production or IaC repos.
+
+<center markdown="1">
+
+[![GitHub Copilot App With Azure DevOps Repos Reference Architecture by Nubenetes showing Opt-In Settings Experimental, 5-Step Agentic PR and Agent Merge Flow, Preview Governance Gaps, Signed-In User Attribution and Mandatory Branch Policy Guardrails](/images/nubenetes_github_copilot_azure_devops_repos_governance.svg)](/images/nubenetes_github_copilot_azure_devops_repos_governance.svg)
+
+</center>
+
+*Official Documentation &amp; Cross-Linked Hubs: **[GitHub Copilot Docs](https://docs.github.com/en/copilot)** · **[Copilot Surfaces](https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github)** · **[Start Copilot Sessions](https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/start-copilot-sessions)** · **[Azure Repos Branch Policies](https://learn.microsoft.com/en-us/azure/devops/repos/git/branch-policies?view=azure-devops)** · **[Git Repo Permissions](https://learn.microsoft.com/en-us/azure/devops/repos/git/set-git-repository-permissions?view=azure-devops)** · **[Azure DevOps Auditing](https://learn.microsoft.com/en-us/azure/devops/organizations/audit/azure-devops-auditing?view=azure-devops)** · **[Azure DevOps MCP Server](https://learn.microsoft.com/en-us/azure/devops/mcp-server/mcp-server-overview?view=azure-devops)** · [Azure Pipelines YAML Anatomy](cicd.md#architectural-blueprint-azure-pipelines-anatomy-of-yaml-based-ci-pipelines) · [Terraform &amp; Azure DevOps](terraform.md) · [Microsoft Azure](azure.md) · [AI Software Factories](project-management-methodology.md).*
+
 
 ## AI and Platform Engineering
 

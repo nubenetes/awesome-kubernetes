@@ -4,13 +4,13 @@ okf_version: "0.3"
 name: "Nubenetes Visual Architecture Blueprints Gallery"
 trust: verified
 freshness: active
-description: "Interactive visual catalog of all 74 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints."
+description: "Interactive visual catalog of all 75 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints."
 ---
 
 # Visual Architecture Blueprints Gallery
 
-!!! info "74 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks"
-    Browse and filter all **74 Nubenetes vector SVG blueprints** by cloud ecosystem, engineering role, or domain track. Every card links directly to its full **Category Deep Dive** (comparison matrix, YAML/CLI patterns, and HTTP-200 official references), full-resolution vector SVG, and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
+!!! info "75 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks"
+    Browse and filter all **75 Nubenetes vector SVG blueprints** by cloud ecosystem, engineering role, or domain track. Every card links directly to its full **Category Deep Dive** (comparison matrix, YAML/CLI patterns, and HTTP-200 official references), full-resolution vector SVG, and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
 
 <div class="nb-bp-gallery" markdown="0">
 <div class="nb-bp-gallery-controls">
@@ -27,7 +27,7 @@ description: "Interactive visual catalog of all 74 original Nubenetes Cloud Nati
 <option value="1">1. Foundations, Kubernetes and Multi-Cloud Security (16)</option>
 <option value="2">2. Kubernetes Virtualization, Multi-Cluster, Storage and Resilience (9)</option>
 <option value="3">3. AI Engineering, Agentic Architectures and RAG (12)</option>
-<option value="4">4. Infrastructure as Code, GitOps and Platform Engineering (15)</option>
+<option value="4">4. Infrastructure as Code, GitOps and Platform Engineering (16)</option>
 <option value="5">5. Observability and AIOps (9)</option>
 <option value="6">6. APIs, Messaging, Streaming and Enterprise Integration (11)</option>
 <option value="7">7. AI-Era Delivery, Methodologies and Engineering Roles (2)</option>
@@ -48,7 +48,7 @@ description: "Interactive visual catalog of all 74 original Nubenetes Cloud Nati
 <button type="button" class="nb-bp-pill" data-bp-filter="FinOps &amp; Strategy" aria-pressed="false">FinOps &amp; Strategy</button>
 </div>
 <div class="v2-filter-stats">
-<span class="v2-stats-summary">Showing <strong id="nb-bp-visible">74</strong> of <strong>74</strong> blueprints</span>
+<span class="v2-stats-summary">Showing <strong id="nb-bp-visible">75</strong> of <strong>75</strong> blueprints</span>
 <button type="button" id="nb-bp-reset" class="v2-reset-btn" hidden>Reset filters</button>
 </div>
 </div>
@@ -719,6 +719,20 @@ description: "Interactive visual catalog of all 74 original Nubenetes Cloud Nati
 <div class="nb-bp-card__actions">
 <a class="nb-bp-card__action" href="/cicd/#architectural-blueprint-azure-pipelines-anatomy-of-yaml-based-ci-pipelines">📖 Deep Dive</a>
 <a class="nb-bp-card__action" href="/images/nubenetes_azure_pipelines_yaml_ci_anatomy.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="4" data-tags="Azure|Kubernetes &amp; CNCF|Platform &amp; IaC|AI &amp; MLOps|Security &amp; Governance" data-search="GitHub Copilot App With Azure DevOps Repos: Agent Merge, Identity Governance and Branch Policy Guardrails Copilot App (Preview) · Azure Repos · Agent Merge · Signed-In User Identity · ADO Branch Policies · ADO MCP Server The standalone GitHub Copilot app can now clone Azure DevOps Repos, branch, commit, open Pull Requests, and—with Agent Merge—complete PRs after policies pass. Because the preview has no per-repo restriction setting and no separate audit log, every action... Infrastructure as Code, GitOps and Platform Engineering Azure Kubernetes &amp; CNCF Platform &amp; IaC AI &amp; MLOps Security &amp; Governance">
+<a class="nb-bp-card__visual" href="/images/nubenetes_github_copilot_azure_devops_repos_governance.svg" target="_blank" rel="noopener noreferrer" title="Open full-page SVG: GitHub Copilot App With Azure DevOps Repos: Agent Merge, Identity Governance and Branch Policy Guardrails"><img class="nb-bp-card__img" src="/images/nubenetes_github_copilot_azure_devops_repos_governance.svg" alt="GitHub Copilot App With Azure DevOps Repos: Agent Merge, Identity Governance and Branch Policy Guardrails" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Copilot App (Preview) · Azure Repos · Agent Merge · Signed-In User Identity · ADO Branch Policies · ADO MCP Server</span>
+</div>
+<h3 class="nb-bp-card__title">GitHub Copilot App With Azure DevOps Repos: Agent Merge, Identity Governance and Branch Policy Guardrails</h3>
+<p class="nb-bp-card__summary">The standalone GitHub Copilot app can now clone Azure DevOps Repos, branch, commit, open Pull Requests, and—with Agent Merge—complete PRs after policies pass. Because the preview has no per-repo restriction setting and no separate audit log, every action...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/cicd/#architectural-blueprint-github-copilot-app-with-azure-devops-repos-agent-merge-governance-and-branch-policy-guardrails">📖 Deep Dive</a>
+<a class="nb-bp-card__action" href="/images/nubenetes_github_copilot_azure_devops_repos_governance.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
 </div>
 </div>
 </article>

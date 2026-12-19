@@ -1,0 +1,254 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">GitHub Copilot App With Azure DevOps Repos — Agentic Workflow and Enterprise Governance</title>
+  <desc id="desc">Public preview integration of GitHub Copilot App with Azure DevOps Repos (off by default under Settings &gt; Experimental), showing the 5-step agentic PR and Agent Merge workflow, signed-in user identity attribution, lack of per-repo restriction toggle or separate audit log, mandatory Azure DevOps branch policy guardrails (especially prohibiting self-approval), Remote MCP Server integration, and safe pilot prompt.</desc>
+  <defs>
+    <style>
+      .font { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+      .mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, monospace; }
+      .h1 { font-size: 25.5px; font-weight: 800; fill: #F8FAFC; }
+      .sub { font-size: 13.5px; font-weight: 500; fill: #94A3B8; }
+      .sec-title { font-size: 14.5px; font-weight: 800; fill: #F1F5F9; letter-spacing: 0.4px; }
+      .box-title { font-size: 13.5px; font-weight: 700; fill: #F8FAFC; }
+      .body { font-size: 12px; font-weight: 500; fill: #CBD5E1; }
+      .muted { font-size: 11px; font-weight: 500; fill: #94A3B8; }
+      .pill { font-size: 11px; font-weight: 800; letter-spacing: 0.5px; }
+      .code { font-size: 11px; font-weight: 600; fill: #E2E8F0; }
+    </style>
+    <marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F59E0B"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#A78BFA"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1600" height="1120" fill="#090E1A" rx="16"/>
+
+  <!-- Header -->
+  <rect x="28" y="22" width="1544" height="84" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="38" width="92" height="52" rx="10" fill="#172554" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="90" y="70" text-anchor="middle" class="font" font-size="14.5" font-weight="900" fill="#7DD3FC">GH · ADO</text>
+  <text x="152" y="57" class="font h1">GitHub Copilot App + Azure DevOps Repos — Workflow &amp; Governance</text>
+  <text x="152" y="84" class="font sub">Public Preview (Off by Default: Settings &gt; Experimental) · Signed-In User Identity · Azure DevOps Policies as the Real Guardrail · Agent Merge</text>
+  <rect x="1196" y="42" width="358" height="44" rx="10" fill="#132238" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="1375" y="69" text-anchor="middle" class="font pill" fill="#7DD3FC">COPILOT APP · AZURE REPOS · AGENT MERGE · ADO MCP</text>
+
+  <!-- LEFT COLUMN: Enablement, Safe Pilot Prompt & Peer Review Question -->
+  <rect x="28" y="124" width="346" height="836" rx="12" fill="#0F172A" stroke="#0284C7" stroke-width="1.5"/>
+  <rect x="44" y="140" width="314" height="32" rx="6" fill="#132238"/>
+  <text x="201" y="161" text-anchor="middle" class="font sec-title" fill="#BAE6FD">Enablement &amp; Safe First Trial</text>
+
+  <!-- Opt-In Experimental Toggle -->
+  <rect x="44" y="186" width="314" height="168" rx="10" fill="#111C33" stroke="#38BDF8" stroke-width="1.5"/>
+  <rect x="58" y="200" width="128" height="22" rx="5" fill="#172554" stroke="#38BDF8"/>
+  <text x="122" y="215" text-anchor="middle" class="font pill" fill="#7DD3FC">OFF BY DEFAULT</text>
+  <text x="58" y="242" class="font box-title">Enable in Copilot Desktop App</text>
+  <text x="58" y="264" class="mono code" fill="#BAE6FD">Settings &gt; Experimental</text>
+  <text x="58" y="284" class="font body">→ Toggle Azure DevOps Integration</text>
+  <text x="58" y="308" class="font body">Optional Backlog Context:</text>
+  <text x="58" y="328" class="mono muted">Customize &gt; Installed → ADO Remote MCP</text>
+  <text x="58" y="344" class="font muted">(Connects Azure Boards work items)</text>
+
+  <!-- Safe Pilot Prompt -->
+  <rect x="44" y="370" width="314" height="286" rx="10" fill="#0B2922" stroke="#10B981" stroke-width="1.5"/>
+  <rect x="58" y="384" width="164" height="22" rx="5" fill="#064E3B" stroke="#10B981"/>
+  <text x="140" y="399" text-anchor="middle" class="font pill" fill="#6EE7B7">SAFE PILOT PROMPT</text>
+  <text x="58" y="426" class="font box-title" fill="#D1FAE5">Repo: sample-orders-api</text>
+  <rect x="58" y="440" width="286" height="172" rx="8" fill="#091C18" stroke="#059669"/>
+  <text x="70" y="464" class="mono code" fill="#A7F3D0">Create a branch called</text>
+  <text x="70" y="484" class="mono code" fill="#FCD34D">docs/readme-quickstart.</text>
+  <text x="70" y="508" class="mono code" fill="#A7F3D0">Add a Quick start section to</text>
+  <text x="70" y="528" class="mono code" fill="#A7F3D0">README.md with prerequisites</text>
+  <text x="70" y="548" class="mono code" fill="#A7F3D0">&amp; the test command. Commit &amp;</text>
+  <text x="70" y="568" class="mono code" fill="#A7F3D0">open a PR with a short desc.</text>
+  <text x="70" y="594" class="mono" font-size="12" font-weight="800" fill="#FCA5A5">Do not merge it.</text>
+  <text x="58" y="638" class="font muted">Validate permissions &amp; review rules safely</text>
+
+  <!-- Core Review Governance Question -->
+  <rect x="44" y="672" width="314" height="270" rx="10" fill="#23123D" stroke="#A78BFA" stroke-width="1.8"/>
+  <text x="201" y="700" text-anchor="middle" class="font box-title" fill="#DDD6FE">The #1 Team Governance Question</text>
+  <text x="60" y="728" class="font" font-size="13" font-weight="700" fill="#FCD34D">"If an agent opens a PR under</text>
+  <text x="60" y="748" class="font" font-size="13" font-weight="700" fill="#FCD34D">my name, who reviews it?"</text>
+  <rect x="60" y="766" width="282" height="158" rx="8" fill="#15132B" stroke="#8B5CF6"/>
+  <text x="74" y="790" class="font body">• ADO sees <tspan font-weight="800" fill="#F8FAFC">YOUR user account</tspan> as</text>
+  <text x="86" y="808" class="font muted">the PR author and commit pusher.</text>
+  <text x="74" y="832" class="font body">• <tspan font-weight="800" fill="#FCA5A5">Disable Self-Approval</tspan> immediately:</text>
+  <text x="86" y="850" class="mono muted">creator-vote-counts = false</text>
+  <text x="74" y="874" class="font body">• Require <tspan font-weight="800" fill="#6EE7B7">independent peer review</tspan></text>
+  <text x="86" y="892" class="font muted">(min 1–2 non-author reviewers +</text>
+  <text x="86" y="908" class="font muted">CODEOWNERS / Required Reviewers)</text>
+
+  <!-- CENTER-TOP PANEL: 5-Step Agentic PR & Agent Merge Workflow -->
+  <rect x="394" y="124" width="844" height="330" rx="12" fill="#0F172A" stroke="#8B5CF6" stroke-width="1.8"/>
+  <text x="416" y="152" class="font sec-title" fill="#DDD6FE">End-to-End Agentic PR Workflow Inside Azure DevOps Repos</text>
+
+  <rect x="416" y="168" width="800" height="34" rx="8" fill="#1E1B4B" stroke="#818CF8"/>
+  <text x="816" y="190" text-anchor="middle" class="font box-title" fill="#C7D2FE">All Git &amp; Pull Request Actions Execute Under the Signed-In Developer's Azure DevOps Identity</text>
+
+  <!-- Step 1 -->
+  <rect x="416" y="220" width="144" height="178" rx="10" fill="#111C33" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="488" y="244" text-anchor="middle" class="font pill" fill="#7DD3FC">STEP 1</text>
+  <text x="488" y="268" text-anchor="middle" class="font box-title">Clone &amp; Branch</text>
+  <text x="488" y="294" text-anchor="middle" class="font muted">Clones Azure Repo</text>
+  <text x="488" y="312" text-anchor="middle" class="mono muted">sample-orders-api</text>
+  <text x="488" y="336" text-anchor="middle" class="font muted">Creates branch:</text>
+  <text x="488" y="354" text-anchor="middle" class="mono muted">docs/readme-...</text>
+  <text x="488" y="382" text-anchor="middle" class="font muted">User identity auth</text>
+
+  <line x1="560" y1="309" x2="578" y2="309" stroke="#38BDF8" stroke-width="2" marker-end="url(#arr-cyan)"/>
+
+  <!-- Step 2 -->
+  <rect x="580" y="220" width="144" height="178" rx="10" fill="#111C33" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="652" y="244" text-anchor="middle" class="font pill" fill="#7DD3FC">STEP 2</text>
+  <text x="652" y="268" text-anchor="middle" class="font box-title">Edit &amp; Commit</text>
+  <text x="652" y="294" text-anchor="middle" class="font muted">Applies scoped</text>
+  <text x="652" y="312" text-anchor="middle" class="font muted">code / docs edits</text>
+  <text x="652" y="336" text-anchor="middle" class="font muted">Runs local tests</text>
+  <text x="652" y="354" text-anchor="middle" class="font muted">&amp; pushes commits</text>
+  <text x="652" y="382" text-anchor="middle" class="font muted">Standard Git push</text>
+
+  <line x1="724" y1="309" x2="742" y2="309" stroke="#A78BFA" stroke-width="2" marker-end="url(#arr-purple)"/>
+
+  <!-- Step 3 -->
+  <rect x="744" y="220" width="144" height="178" rx="10" fill="#23123D" stroke="#A78BFA" stroke-width="1.5"/>
+  <text x="816" y="244" text-anchor="middle" class="font pill" fill="#DDD6FE">STEP 3</text>
+  <text x="816" y="268" text-anchor="middle" class="font box-title">Open PR</text>
+  <text x="816" y="294" text-anchor="middle" class="font muted">Opens Azure Repos</text>
+  <text x="816" y="312" text-anchor="middle" class="font muted">Pull Request with</text>
+  <text x="816" y="330" text-anchor="middle" class="font muted">description &amp;</text>
+  <text x="816" y="348" text-anchor="middle" class="font muted">optional Board link</text>
+  <text x="816" y="382" text-anchor="middle" class="font muted">Author = Signed-in user</text>
+
+  <line x1="888" y1="309" x2="906" y2="309" stroke="#F59E0B" stroke-width="2" marker-end="url(#arr-amber)"/>
+
+  <!-- Step 4 -->
+  <rect x="908" y="220" width="144" height="178" rx="10" fill="#2B1A0D" stroke="#F59E0B" stroke-width="1.6"/>
+  <text x="980" y="244" text-anchor="middle" class="font pill" fill="#FCD34D">STEP 4</text>
+  <text x="980" y="268" text-anchor="middle" class="font box-title">ADO Policy Gate</text>
+  <text x="980" y="294" text-anchor="middle" class="font muted">• Build Validation CI</text>
+  <text x="980" y="314" text-anchor="middle" class="font muted">• Status Checks</text>
+  <text x="980" y="334" text-anchor="middle" class="font muted">• Non-Author Review</text>
+  <text x="980" y="354" text-anchor="middle" class="font muted">• Comment Resolution</text>
+  <text x="980" y="382" text-anchor="middle" class="font muted" fill="#FCD34D">Real Guardrail</text>
+
+  <line x1="1052" y1="309" x2="1070" y2="309" stroke="#34D399" stroke-width="2" marker-end="url(#arr-green)"/>
+
+  <!-- Step 5 -->
+  <rect x="1072" y="220" width="144" height="178" rx="10" fill="#0B2922" stroke="#10B981" stroke-width="1.6"/>
+  <text x="1144" y="244" text-anchor="middle" class="font pill" fill="#6EE7B7">STEP 5</text>
+  <text x="1144" y="268" text-anchor="middle" class="font box-title">Merge / Agent</text>
+  <text x="1144" y="294" text-anchor="middle" class="font muted">Human complete OR</text>
+  <text x="1144" y="314" text-anchor="middle" class="font body" font-weight="700" fill="#6EE7B7">Agent Merge</text>
+  <text x="1144" y="336" text-anchor="middle" class="font muted">Completes strictly</text>
+  <text x="1144" y="354" text-anchor="middle" class="font muted">after policies pass</text>
+  <text x="1144" y="382" text-anchor="middle" class="font muted">Audited in ADO</text>
+
+  <rect x="416" y="410" width="800" height="30" rx="6" fill="#172033" stroke="#334155"/>
+  <text x="816" y="430" text-anchor="middle" class="font muted">Agent Merge can monitor CI checks, fix failures, and auto-complete — but NEVER bypasses enforced Azure DevOps branch policies.</text>
+
+  <!-- CENTER-BOTTOM PANEL: Admin Governance Briefing -->
+  <rect x="394" y="472" width="844" height="488" rx="12" fill="#0F172A" stroke="#F87171" stroke-width="1.6"/>
+  <text x="416" y="500" class="font sec-title" fill="#FCA5A5">Admin Governance Briefing: Preview Gaps vs. Mandatory Azure DevOps Guardrails</text>
+
+  <!-- 3 Preview Limitations (Red Banner Row) -->
+  <rect x="416" y="518" width="256" height="122" rx="10" fill="#2A1215" stroke="#F87171" stroke-width="1.5"/>
+  <text x="544" y="544" text-anchor="middle" class="font box-title" fill="#FCA5A5">Gap 1: No Repo Allowlist</text>
+  <text x="544" y="568" text-anchor="middle" class="font body">No app setting to restrict</text>
+  <text x="544" y="586" text-anchor="middle" class="font body">Copilot to selected repos.</text>
+  <text x="544" y="616" text-anchor="middle" class="font muted">Uses user's full ADO access</text>
+
+  <rect x="688" y="518" width="256" height="122" rx="10" fill="#2A1215" stroke="#F87171" stroke-width="1.5"/>
+  <text x="816" y="544" text-anchor="middle" class="font box-title" fill="#FCA5A5">Gap 2: No Separate Audit Log</text>
+  <text x="816" y="568" text-anchor="middle" class="font body">No dedicated Copilot-only</text>
+  <text x="816" y="586" text-anchor="middle" class="font body">audit trail for ADO actions.</text>
+  <text x="816" y="616" text-anchor="middle" class="font muted">Events log inside ADO Auditing</text>
+
+  <rect x="960" y="518" width="256" height="122" rx="10" fill="#2A1215" stroke="#F87171" stroke-width="1.5"/>
+  <text x="1088" y="544" text-anchor="middle" class="font box-title" fill="#FCA5A5">Gap 3: User-Identity Acting</text>
+  <text x="1088" y="568" text-anchor="middle" class="font body">PRs &amp; merges show the</text>
+  <text x="1088" y="586" text-anchor="middle" class="font body">signed-in user's identity.</text>
+  <text x="1088" y="616" text-anchor="middle" class="font muted">Cannot tell human vs agent by ID</text>
+
+  <!-- 4 Mandatory ADO Guardrails (2x2 Grid) -->
+  <rect x="416" y="660" width="390" height="134" rx="10" fill="#111C33" stroke="#10B981" stroke-width="1.5"/>
+  <text x="434" y="686" class="font box-title" fill="#6EE7B7">1. Branch Policies on main / release/*</text>
+  <text x="434" y="710" class="font body">• Minimum reviewers: <tspan font-weight="700" fill="#F8FAFC">≥ 2</tspan> (or ≥ 1 non-author)</text>
+  <text x="434" y="732" class="font body">• <tspan font-weight="700" fill="#FCD34D">Allow self-approval: OFF</tspan> (creator vote denied)</text>
+  <text x="434" y="754" class="font body">• Reset votes on new pushes + Require linked work item</text>
+  <text x="434" y="776" class="font muted">• Automatically include Required Reviewers / owners</text>
+
+  <rect x="826" y="660" width="390" height="134" rx="10" fill="#111C33" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="844" y="686" class="font box-title" fill="#7DD3FC">2. Git Repo &amp; Folder Permissions</text>
+  <text x="844" y="710" class="font body">• Strip <tspan font-weight="700" fill="#F8FAFC">Bypass policies</tspan> &amp; <tspan font-weight="700" fill="#F8FAFC">Force Push</tspan> rights</text>
+  <text x="844" y="732" class="font body">• Apply least-privilege repo ACLs per team/project</text>
+  <text x="844" y="754" class="font body">• Enforce branch folder naming (<tspan class="mono">docs/*</tspan>, <tspan class="mono">feat/*</tspan>)</text>
+  <text x="844" y="776" class="font muted">• Protect production YAML &amp; IaC repos strictly</text>
+
+  <rect x="416" y="810" width="390" height="132" rx="10" fill="#111C33" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="434" y="836" class="font box-title" fill="#FCD34D">3. Build Validation &amp; Status Checks</text>
+  <text x="434" y="860" class="font body">• Required Azure Pipelines CI build + tests</text>
+  <text x="434" y="882" class="font body">• SAST, secret scanning &amp; dependency checks</text>
+  <text x="434" y="904" class="font body">• Pipeline Environment Approvals on prod deploys</text>
+  <text x="434" y="926" class="font muted">• Blocks Agent Merge until every check reports green</text>
+
+  <rect x="826" y="810" width="390" height="132" rx="10" fill="#111C33" stroke="#A78BFA" stroke-width="1.5"/>
+  <text x="844" y="836" class="font box-title" fill="#DDD6FE">4. ADO Auditing &amp; PR Attribution Hygiene</text>
+  <text x="844" y="860" class="font body">• Stream <tspan font-weight="700" fill="#F8FAFC">Azure DevOps Audit Logs</tspan> to SIEM / Sentinel</text>
+  <text x="844" y="882" class="font body">• Require PR convention (<tspan class="mono">agent-assisted</tspan> label /</text>
+  <text x="856" y="900" class="font muted"><tspan class="mono">Co-Authored-By</tspan> footer) for human traceability</text>
+  <text x="844" y="926" class="font muted">• Review experimental-feature usage during pilots</text>
+
+  <!-- RIGHT COLUMN: Responsibility Boundary -->
+  <rect x="1256" y="124" width="316" height="836" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+  <rect x="1272" y="140" width="284" height="32" rx="6" fill="#1E293B"/>
+  <text x="1414" y="161" text-anchor="middle" class="font sec-title">Responsibility Split</text>
+
+  <!-- Copilot App Owns -->
+  <rect x="1272" y="186" width="284" height="304" rx="10" fill="#111C33" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="1288" y="214" class="font box-title" fill="#7DD3FC">GitHub Copilot App Provides</text>
+  <text x="1288" y="242" class="font body">• Opt-in experimental toggle</text>
+  <text x="1298" y="260" class="font muted">(off by default in Preview)</text>
+  <text x="1288" y="288" class="font body">• Clone, branch, edit &amp; commit</text>
+  <text x="1288" y="316" class="font body">• Open Azure Repos Pull Request</text>
+  <text x="1288" y="344" class="font body">• Optional <tspan font-weight="700" fill="#6EE7B7">Agent Merge</tspan> watch</text>
+  <text x="1298" y="362" class="font muted">(fixes CI/conflicts, waits for checks)</text>
+  <text x="1288" y="390" class="font body">• Remote MCP Server integration</text>
+  <text x="1298" y="408" class="font muted">(Azure Boards backlog context)</text>
+  <rect x="1288" y="430" width="252" height="44" rx="7" fill="#2A1215" stroke="#F87171"/>
+  <text x="1414" y="457" text-anchor="middle" class="font pill" fill="#FCA5A5">NO REPO SCOPE · NO OWN AUDIT LOG</text>
+
+  <!-- Azure DevOps Enforces -->
+  <rect x="1272" y="508" width="284" height="434" rx="10" fill="#0B2922" stroke="#10B981" stroke-width="1.5"/>
+  <text x="1288" y="536" class="font box-title" fill="#6EE7B7">Azure DevOps MUST Enforce</text>
+  <text x="1288" y="566" class="font body">✓ Least-privilege Git repo ACLs</text>
+  <text x="1288" y="594" class="font body">✓ Branch policies on protected refs</text>
+  <text x="1288" y="622" class="font body">✓ Disable self-approval on PRs</text>
+  <text x="1288" y="650" class="font body">✓ Required non-author reviewers</text>
+  <text x="1288" y="678" class="font body">✓ Mandatory Build Validation CI</text>
+  <text x="1288" y="706" class="font body">✓ PR status checks &amp; comment gate</text>
+  <text x="1288" y="734" class="font body">✓ Remove bypass-policy permissions</text>
+  <text x="1288" y="762" class="font body">✓ Pipeline Environment Approvals</text>
+  <text x="1288" y="790" class="font body">✓ Org Auditing export to SIEM</text>
+  <text x="1288" y="818" class="font body">✓ Branch folder naming rules</text>
+
+  <rect x="1288" y="846" width="252" height="78" rx="8" fill="#091C18" stroke="#059669"/>
+  <text x="1414" y="874" text-anchor="middle" class="font box-title" fill="#D1FAE5">Core Takeaway</text>
+  <text x="1414" y="896" text-anchor="middle" class="font muted">Treat Copilot App like an interactive</text>
+  <text x="1414" y="914" text-anchor="middle" class="font muted">developer client — not a sandboxed bot.</text>
+
+  <!-- BOTTOM CHECKLIST BAR -->
+  <rect x="28" y="976" width="1544" height="58" rx="10" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+  <text x="48" y="1010" class="font body"><tspan font-weight="800" fill="#FCD34D">Pre-Pilot Checklist:</tspan>  <tspan font-weight="700" fill="#38BDF8">1.</tspan> Disable PR self-approval  ·  <tspan font-weight="700" fill="#38BDF8">2.</tspan> Require Build Validation &amp; peer reviewers  ·  <tspan font-weight="700" fill="#38BDF8">3.</tspan> Strip bypass-policy rights  ·  <tspan font-weight="700" fill="#38BDF8">4.</tspan> Test on sample-orders-api with "Do not merge it."</text>
+
+  <!-- FOOTER -->
+  <rect x="28" y="1048" width="1544" height="50" rx="10" fill="#111C33" stroke="#334155"/>
+  <text x="48" y="1078" class="font body"><tspan font-weight="800" fill="#38BDF8">Official Guardrail Docs:</tspan>  Microsoft Learn (Azure Repos Branch Policies · Permissions · Auditing · Azure DevOps MCP Server)  &amp;  GitHub Docs (Copilot App &amp; Policies)</text>
+  <text x="1550" y="1078" text-anchor="end" class="font pill" fill="#94A3B8">NUBENETES · ARCHITECTURE BLUEPRINTS</text>
+</svg>
