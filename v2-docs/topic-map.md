@@ -45,7 +45,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <a class="topic-heatcell th-5" href="/other-awesome-lists/" title="Other Awesome Lists — 122 resources"><span class="topic-heatcell__name">Other Awesome Lists</span><span class="topic-heatcell__n">122</span></a>
 <a class="topic-heatcell th-5" href="/helm/" title="Helm — 99 resources"><span class="topic-heatcell__name">Helm</span><span class="topic-heatcell__n">99</span></a>
 <a class="topic-heatcell th-4" href="/aws-miscellaneous/" title="AWS Miscellaneous — 50 resources"><span class="topic-heatcell__name">AWS Miscellaneous</span><span class="topic-heatcell__n">50</span></a>
-<a class="topic-heatcell th-4" href="/kubernetes-tutorials/" title="Kubernetes Tutorials — 48 resources"><span class="topic-heatcell__name">Kubernetes Tutorials</span><span class="topic-heatcell__n">48</span></a>
+<a class="topic-heatcell th-4" href="/kubernetes-tutorials/" title="Kubernetes Tutorials — 49 resources"><span class="topic-heatcell__name">Kubernetes Tutorials</span><span class="topic-heatcell__n">49</span></a>
 <a class="topic-heatcell th-4" href="/grafana/" title="Grafana — 48 resources"><span class="topic-heatcell__name">Grafana</span><span class="topic-heatcell__n">48</span></a>
 <a class="topic-heatcell th-4" href="/cloud-arch-diagrams/" title="Cloud Architecture Diagrams — 46 resources"><span class="topic-heatcell__name">Cloud Architecture Diagrams</span><span class="topic-heatcell__n">46</span></a>
 <a class="topic-heatcell th-4" href="/aws-tools-scripts/" title="AWS Tools & Scripts — 45 resources"><span class="topic-heatcell__name">AWS Tools & Scripts</span><span class="topic-heatcell__n">45</span></a>
@@ -326,7 +326,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 - **[Helm](./helm.md)** <span class="topic-count">99</span>
 - **[Introduction](./introduction.md)** <span class="topic-count">229</span>
 - **[Kubernetes Tools](./kubernetes-tools.md)** <span class="topic-count">649</span>
-- **[Kubernetes Tutorials](./kubernetes-tutorials.md)** <span class="topic-count">48</span>
+- **[Kubernetes Tutorials](./kubernetes-tutorials.md)** <span class="topic-count">49</span>
 - **[Kubernetes](./kubernetes.md)** <span class="topic-count">668</span>
 - **[Linux](./linux.md)** <span class="topic-count">202</span>
 - **[Matrix Table](./matrix-table.md)** <span class="topic-count">4</span>

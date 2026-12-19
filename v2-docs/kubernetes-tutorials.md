@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Kubernetes Tutorials"
 dimension: "Architectural Foundations"
-resource_count: 48
-fresh_2025_2026_count: 20
+resource_count: 49
+fresh_2025_2026_count: 21
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-tutorials.md"
@@ -149,6 +149,9 @@ description: "Top Kubernetes Tutorials resources for 2026, AI-ranked: Build Your
 #### Guides
 
   - **(2023)** [Kubernetes Troubleshooting Guide: Common Pitfalls and Solutions](https://autodotes.com/posts/s90PP9397WYTsAWaRapd)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A robust troubleshooting guide compiling common pitfalls, anti-patterns, and direct remedies for everyday Kubernetes operation. It spans topics from service networking misconfigurations to persistent volume mounting failures. This resource provides clear checklists to help platform engineers accelerate incident resolution times.
+## Online Training
+
+  - **(2026)** [itplaybook.org: Kubernetes Deep Dive](https://itplaybook.org/courses/kubernetes-deep-dive/index.html) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Text course with audio narration in 14 chapters, from cluster architecture and workloads to security, operators, observability and managed Kubernetes. Chapter 1 is free; the rest needs a membership.
 ## Orchestration
 
 ### Containers and Kubernetes

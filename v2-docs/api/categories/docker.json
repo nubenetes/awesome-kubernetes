@@ -162,20 +162,6 @@
       "summary": "ctop provides a real-time, top-like container metrics display for command-line resource tracking. Built in Go, it supports both Docker and runC runtimes, delivering an instant overview of CPU, memory, network, and disk I/O metrics across active containers. It serves as an essential tool for local container debugging and quick bare-metal performance triage without the overhead of heavy APM agents."
     },
     {
-      "title": "github.com/containrrr/watchtower",
-      "url": "https://github.com/containrrr/watchtower",
-      "year": "2026",
-      "stars": 5,
-      "gh_stars": 24596,
-      "gh_license": "Apache-2.0",
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]",
-        "[LEGACY]"
-      ],
-      "summary": "Watchtower is an automation utility that monitors running Docker containers and automatically updates them whenever a new version of their base image is pushed to a remote registry. It executes graceful shutdowns, restarts the container with its original configurations, and sends notifications via webhooks. This is an optimal solution for staging, homelab, and edge environments where manual container updates are highly inefficient."
-    },
-    {
       "title": "ory/dockertest",
       "url": "https://github.com/ory/dockertest",
       "year": "2026",
@@ -267,6 +253,20 @@
         "[DE FACTO STANDARD]"
       ],
       "summary": "Hadolint is a Haskell-based linter that parses Dockerfiles and validates them against container best practices and Shellcheck rules. It ensures developers avoid common pitfalls such as running as root, using mutable base tags, or failing to clean package manager caches. Integrating Hadolint into CI/CD pipelines ensures secure, standardized, and highly optimized container builds across enterprise teams."
+    },
+    {
+      "title": "github.com/containrrr/watchtower",
+      "url": "https://github.com/containrrr/watchtower",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 24596,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LEGACY]"
+      ],
+      "summary": "Watchtower is an automation utility that monitors running Docker containers and automatically updates them whenever a new version of their base image is pushed to a remote registry. It executes graceful shutdowns, restarts the container with its original configurations, and sends notifications via webhooks. This is an optimal solution for staging, homelab, and edge environments where manual container updates are highly inefficient."
     },
     {
       "title": "kaniko",

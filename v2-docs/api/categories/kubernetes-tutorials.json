@@ -4,8 +4,8 @@
   "title": "Kubernetes Tutorials",
   "dimension": "Architectural Foundations",
   "url": "https://nubenetes.com/kubernetes-tutorials/",
-  "resource_count": 48,
-  "fresh_2025_2026_count": 20,
+  "resource_count": 49,
+  "fresh_2025_2026_count": 21,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[GUIDE]",
@@ -251,6 +251,19 @@
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Accompanying codebase for Ward Viaene's comprehensive Kubernetes course, demonstrating deployments, configurations, microservice communication patterns, and cloud migrations. (Live Grounding: Widely trusted community-backed repository illustrating production-grade YAML configurations)."
+    },
+    {
+      "title": "itplaybook.org: Kubernetes Deep Dive",
+      "url": "https://itplaybook.org/courses/kubernetes-deep-dive/index.html",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Text course with audio narration in 14 chapters, from cluster architecture and workloads to security, operators, observability and managed Kubernetes. Chapter 1 is free; the rest needs a membership."
     },
     {
       "title": "dev.to: Let's Learn Kubernetes Series' Articles",

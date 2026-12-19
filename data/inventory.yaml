@@ -798298,9 +798298,44 @@ https://jhooq.com/tools/cidr-calculator:
   description: '- Browser-based IPv4 and IPv6 CIDR calculator: usable hosts per subnet
     for AWS, Azure and Google Cloud, IP range to CIDR conversion, overlap check, merge
     and VLSM split.'
+  year: '2026'
+  stars: 3
   ai_summary: 'Browser-based IPv4 and IPv6 CIDR calculator: usable hosts per subnet
     for AWS, Azure and Google Cloud, IP range to CIDR conversion, overlap check, merge
     and VLSM split.'
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-14T09:40:13.494961+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
+  hierarchy:
+  - Networking & Service Mesh
+  - Networking
+  - CIDR subnets
+  tags:
+  - '[EMERGING]'
+  v1_locations:
+  - docs/networking.md
+  v2_locations:
+  - networking.md
+  youtube_mosaic: {}
+https://itplaybook.org/courses/kubernetes-deep-dive/index.html:
+  title: 'itplaybook.org: Kubernetes Deep Dive'
+  description: Text course with audio narration in 14 chapters, from cluster architecture
+    and workloads to security, operators, observability and managed Kubernetes. Chapter
+    1 is free; the rest needs a membership.
+  ai_summary: Text course with audio narration in 14 chapters, from cluster architecture
+    and workloads to security, operators, observability and managed Kubernetes. Chapter
+    1 is free; the rest needs a membership.
   year: '2026'
   stars: 3
   status: online
@@ -798308,14 +798343,14 @@ https://jhooq.com/tools/cidr-calculator:
   resource_type: Reference
   complexity: Intermediate
   hierarchy:
-  - Networking & Service Mesh
-  - Networking
-  - CIDR subnets
+  - Architectural Foundations
+  - Kubernetes Tutorials
+  - Online Training
   v1_locations:
-  - docs/networking.md
+  - docs/kubernetes-tutorials.md
   v2_locations:
-  - networking.md
+  - kubernetes-tutorials.md
   addition_method: manual
-  discovered_at: '2026-12-14T09:40:13.494961+01:00'
+  discovered_at: '2026-12-19T04:57:42.900768+01:00'
   tags:
   - '[EMERGING]'
