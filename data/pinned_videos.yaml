@@ -50,6 +50,22 @@ pinned_videos:
     language: "English"
     stars: 5
     ai_summary: "Official 36-episode (7-module, ~10.5-hour) Microsoft Learn hands-on video course by Principal Cloud Advocate Vinicius Apolinario translating VM, networking, storage, identity, monitoring, AKS Automatic, Azure SRE Agent, and security skills into production Azure Kubernetes Service (AKS) operations."
+  - id: PLRghby2v9o6Q
+    url: https://www.youtube.com/playlist?list=PLRghby2v9o6Q
+    thumb_video_id: jeUSgFSKvmc
+    hub_href: /videos/#enterprise-ai-agents-agentic-sre
+    order: 4
+    expires_at: "2027-01-19"
+    spotlight_label: "Azure SRE Agent · 19-Part Masterclass"
+    badge: "LAUNCH · AZURE SRE AGENT"
+    company: "Nubenetes"
+    category: "AI and Future Operations"
+    technology: "Microsoft Azure SRE Agent"
+    title: "Azure SRE Agent: Enterprise Operations, Security, MCP & FinOps (€) — 19-Part Masterclass"
+    year: "2026"
+    language: "English"
+    stars: 5
+    ai_summary: "19-part English architectural and business masterclass (6 deep dives + 1 Deep Dive Podcast + 12 Technical Shorts) covering Azure SRE Agent: executive ROI, 3 operating patterns, Review vs. Autonomous modes, Retained Operational Memory, micro-VM sandbox & VNet security, 5 extensibility primitives (Plugins, Subagents, Python, MCP, Hooks), Bicep IaC, Teams @mentions, AWS/GCP multicloud, and EUR AAU FinOps."
 
 # Declarative pinned Shorts for the compact single-row Quick-Hit Shorts strip
 # directly below the 16:9 spotlight cards (remaining slots up to 5 auto-fill
@@ -152,5 +168,18 @@ pinned_podcasts:
     language: "Spanish"
     yt_duration: "PT26M50S"
     podcast_playlist_id: "PLB-3xSV3dAoU"
+    year: "2026"
+    stars: 5
+  - id: p9GtEUdZAh8
+    url: https://www.youtube.com/watch?v=p9GtEUdZAh8
+    order: 5
+    expires_at: "2027-01-19"
+    badge: "AZURE SRE AGENT"
+    category: "AI and Future Operations"
+    technology: "Microsoft Azure SRE Agent"
+    title: "Azure SRE Agent: Executive ROI, Micro-VM Security, MCP & FinOps (€)"
+    language: "English"
+    yt_duration: "PT23M21S"
+    podcast_playlist_id: "PLBMAtCXWYfZA"
     year: "2026"
     stars: 5
