@@ -1753,6 +1753,79 @@ stringData:
 
 *Official References &amp; Cross-Linked Hubs: **[Azure Observability Skills Plugin (Ignite 2026 Blog)](https://techcommunity.microsoft.com/blog/appsonazureblog/announcing-azure-observability-skills-plugin-at-ignite-2026/4573940)** · **[GitHub Copilot for Azure Marketplace](https://github.com/microsoft/GitHub-Copilot-for-Azure)** · **[Azure Monitor](https://learn.microsoft.com/en-us/azure/azure-monitor/overview)** · **[Azure MCP Server](https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/overview)** · [Microsoft Azure](azure.md) · [AI Agents and MCP](ai-agents-mcp.md) · [Grafana 13.3.2 OSS](grafana.md).*
 
+## Architectural Blueprint: Microsoft Azure SRE Agent for Autonomous Cloud Operations and Governed Incident Response
+
+!!! info "One Context-Aware Investigation Thread — Zero Tool Switching, Full Governance and Retained Memory"
+    **[Microsoft Azure SRE Agent](https://learn.microsoft.com/en-us/azure/sre-agent/overview)** connects directly to your live Azure resources, observability pipelines, incident platforms, and code repositories inside **a single investigation thread**. Instead of engineers bouncing between portal blades, Log Analytics tabs, PagerDuty tickets, and deployment histories, one context-aware agent gathers signals, correlates recent rollouts, isolates probable root cause, and either proposes or executes mitigations according to its configured **[Run Mode](https://learn.microsoft.com/en-us/azure/sre-agent/run-modes)** (`Review` vs. `Autonomous`) and tool-level **[Access Policies](https://learn.microsoft.com/en-us/azure/sre-agent/tool-access-policies)**.
+
+### Three Operating Patterns, Five Extension Points and Retained Operational Memory
+
+1. **Three Operational Patterns ([Azure SRE Agent Overview](https://learn.microsoft.com/en-us/azure/sre-agent/overview))**:
+    - **Incident Automation on Alert**: Responds automatically to alerts from **[PagerDuty, ServiceNow, and Azure Monitor](https://learn.microsoft.com/en-us/azure/sre-agent/incident-platforms)**, correlates changes across **GitHub** and **Azure DevOps**, identifies root cause, and routes mitigations through policy gates.
+    - **Proactive Health &amp; Compliance Sweeps ([Scheduled Tasks](https://learn.microsoft.com/en-us/azure/sre-agent/scheduled-tasks))**: Runs recurring scheduled inspections across subscriptions and AKS/App Service workloads to surface reliability drift before pages fire.
+    - **Grounded Natural-Language Q&amp;A**: Answers operational questions in the portal or **Microsoft Teams** with live, source-cited evidence backed by Azure telemetry and team documentation.
+2. **Five Extension Points Without Custom Boilerplate Code**:
+    - **[Skills Catalog](https://learn.microsoft.com/en-us/azure/sre-agent/skills)**: Install vetted, governed skills from the marketplace or internal catalog.
+    - **[Custom Subagents](https://learn.microsoft.com/en-us/azure/sre-agent/sub-agents)**: Compose purpose-built specialists scoped to specific services, teams, or Azure tiers.
+    - **[Python Tools](https://learn.microsoft.com/en-us/azure/sre-agent/create-python-tool)**: Add deterministic custom diagnostic scripts alongside sandboxed code execution.
+    - **[MCP Servers](https://learn.microsoft.com/en-us/azure/sre-agent/mcp-server)**: Connect external Model Context Protocol servers for partner observability stacks and internal control planes.
+    - **[Event-Triggered Hooks](https://learn.microsoft.com/en-us/azure/sre-agent/tutorial-agent-hooks)**: Enforce deterministic governance checkpoints, approvals, and audit webhooks around lifecycle events.
+3. **Retained Operational Memory ([Memory &amp; Knowledge](https://learn.microsoft.com/en-us/azure/sre-agent/memory))**:
+    - Retains context, recurring failure signatures, confirmed root causes, and resolution steps across prior incidents — plus organizational runbooks ingested from **[Managed Connectors (SharePoint &amp; Confluence)](https://learn.microsoft.com/en-us/azure/sre-agent/managed-connectors)** — so newly rotated on-call engineers start with institutional operational history rather than investigating from scratch.
+
+| Capability Layer | Microsoft Azure SRE Agent | Multi-Cloud / OSS Counterparts | Operational and Governance Impact |
+| :--- | :--- | :--- | :--- |
+| **Operating Patterns** | Alert-triggered incident triage · **[Scheduled Tasks](https://learn.microsoft.com/en-us/azure/sre-agent/scheduled-tasks)** · Grounded source-cited Q&amp;A | **[AWS Bedrock AgentCore EKS Swarms](kubernetes-troubleshooting.md#architectural-blueprint-regulated-amazon-eks-aiops-troubleshooting-with-amazon-bedrock-agentcore)** · PagerDuty + custom cron bots | Eliminates context switching and catches drift proactively before outages escalate |
+| **5 Zero-Code Extensions** | **[Skills](https://learn.microsoft.com/en-us/azure/sre-agent/skills)** · **[Subagents](https://learn.microsoft.com/en-us/azure/sre-agent/sub-agents)** · **[Python Tools](https://learn.microsoft.com/en-us/azure/sre-agent/create-python-tool)** · **[MCP Servers](https://learn.microsoft.com/en-us/azure/sre-agent/mcp-server)** · **[Agent Hooks](https://learn.microsoft.com/en-us/azure/sre-agent/tutorial-agent-hooks)** | Kubernetes `SKILL.md` catalogs + LangGraph / OpenTelemetry MCP servers | Extends observability and runbook reach cleanly without maintaining glue APIs |
+| **Platform &amp; SaaS Mesh** | Azure Monitor, App Insights, Log Analytics, **[PagerDuty/ServiceNow](https://learn.microsoft.com/en-us/azure/sre-agent/incident-platforms)**, GitHub, ADO, Teams, **[SharePoint &amp; Confluence](https://learn.microsoft.com/en-us/azure/sre-agent/managed-connectors)** | **[Datadog Bits AI MCP](https://docs.datadoghq.com/bits_ai/mcp_server/)** · Grafana Assistant · Slack AI Ops | Unifies telemetry, deploy diffs, paging systems, and company runbooks in one thread |
+| **Security &amp; Governance** | **[Security Overview](https://learn.microsoft.com/en-us/azure/sre-agent/security-overview)** (VNet + Managed Identity + RBAC) · **[Tool Policies (`Allow`/`Ask`/`Deny`)](https://learn.microsoft.com/en-us/azure/sre-agent/tool-access-policies)** · **[Run Modes](https://learn.microsoft.com/en-us/azure/sre-agent/run-modes)** · **[Bicep IaC](https://learn.microsoft.com/en-us/azure/sre-agent/deploy-iac)** | AWS STS `AssumeRole` permissions boundaries + Guardrails + Terraform | Enforces least privilege and human checkpoints before autonomous remediation |
+| **Operational Memory** | **[Retained Investigation Memory](https://learn.microsoft.com/en-us/azure/sre-agent/memory)** (recurring pattern &amp; resolution recall) | **[Bedrock AgentCore Memory](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/memory.html)** · GitOps postmortem wikis | Compresses `MTTD` &amp; `MTTC` and accelerates onboarding for new on-call engineers |
+
+```yaml
+# Governed Azure SRE Agent policy baseline: start in Review Mode with explicit allow / ask / deny boundaries
+sre_agent_policy:
+  run_mode: review  # Validate proposed plans with on-call before promoting selected runbooks to autonomous
+  network:
+    vnet_integration: true
+    managed_identity: user_assigned_least_privilege
+  tool_access_policies:
+    allow:
+      - azure_monitor_query_metrics
+      - log_analytics_run_kql
+      - application_insights_traces
+      - github_read_recent_deployments
+    ask:
+      - aks_rollout_restart_deployment
+      - app_service_scale_instances
+      - github_open_remediation_pr
+    deny:
+      - azure_resource_delete
+      - entra_rbac_role_assignment_write
+```
+
+```bash
+# Provision Azure SRE Agent infrastructure declaratively using Bicep (placeholder parameters)
+az deployment group create \
+  --resource-group rg-sre-ops-prod \
+  --template-file infra/sre-agent.bicep \
+  --parameters agentName=sre-agent-platform runMode=Review
+```
+
+### What to Notice (Safe Rollout Playbook and Operational Pitfalls)
+
+- **Always start in `Review` mode before enabling `Autonomous` workflows**: Connect telemetry, incident platforms, and runbooks first, then inspect root-cause quality and proposed mitigations in `[Review Mode](https://learn.microsoft.com/en-us/azure/sre-agent/run-modes)` until team trust is established.
+- **Lock destructive actions to `deny` and state mutations to `ask`**: Relying solely on prompt instructions rather than `[Tool Access Policies](https://learn.microsoft.com/en-us/azure/sre-agent/tool-access-policies)` and `[Agent Hooks](https://learn.microsoft.com/en-us/azure/sre-agent/tutorial-agent-hooks)` leaves production vulnerable to mistaken automated changes.
+- **Feed incident history and SaaS runbooks early**: Connecting **PagerDuty** / **ServiceNow** alongside **SharePoint** and **Confluence** turns `[Retained Memory](https://learn.microsoft.com/en-us/azure/sre-agent/memory)` into an accurate institutional troubleshooting engine instead of generic LLM guesses.
+- **Deploy cleanly with Bicep + VNet isolation**: Version-control agent skills catalogs, subagent configs, and private VNet/Managed Identity bindings via `[Bicep IaC](https://learn.microsoft.com/en-us/azure/sre-agent/deploy-iac)` rather than manual portal clicks.
+
+<center markdown="1">
+
+[![Microsoft Azure SRE Agent Reference Architecture by Nubenetes showing Single Investigation Thread, 3 Operating Patterns, 5 Extension Points, Enterprise Security Allow/Ask/Deny Policies and Retained Operational Memory](/images/nubenetes_azure_sre_agent_aiops_architecture.svg)](/images/nubenetes_azure_sre_agent_aiops_architecture.svg)
+
+</center>
+
+*Official References &amp; Cross-Linked Hubs: **[What is Azure SRE Agent](https://learn.microsoft.com/en-us/azure/sre-agent/overview)** · **[Run Modes](https://learn.microsoft.com/en-us/azure/sre-agent/run-modes)** · **[Tool Access Policies](https://learn.microsoft.com/en-us/azure/sre-agent/tool-access-policies)** · **[Skills, Subagents &amp; MCP](https://learn.microsoft.com/en-us/azure/sre-agent/mcp-server)** · **[Deploy via Bicep IaC](https://learn.microsoft.com/en-us/azure/sre-agent/deploy-iac)** · [Microsoft Azure](azure.md) · [Kubernetes Troubleshooting](kubernetes-troubleshooting.md) · [AI Agents and MCP](ai-agents-mcp.md) · [Chaos Engineering](chaos-engineering.md).*
+
 ## Architectural Blueprint: OpenTelemetry Collector Architecture and Telemetry FinOps
 
 !!! info "Own Your Telemetry Economics With Two-Tier Collector Pipelines (`Agent DaemonSet → Gateway Pool`)"

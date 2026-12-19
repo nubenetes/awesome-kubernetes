@@ -1,0 +1,258 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">Microsoft Azure SRE Agent — Autonomous Incident Triage and Governed Cloud Operations</title>
+  <desc id="desc">Azure SRE Agent reference architecture showing the single investigation thread, 3 operating patterns (incident automation, scheduled sweeps, grounded Q&amp;A), 5 extension points (marketplace skills, custom subagents, Python tools, MCP servers, event hooks), observability/incident/GitOps/SaaS integrations, enterprise security with VNet, Managed Identity, RBAC, allow/ask/deny tool policies, Review vs Autonomous run modes, Bicep IaC, and retained operational memory across prior investigations.</desc>
+  <defs>
+    <style>
+      .font { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+      .mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, monospace; }
+      .h1 { font-size: 26px; font-weight: 800; fill: #F8FAFC; }
+      .sub { font-size: 13.5px; font-weight: 500; fill: #94A3B8; }
+      .sec-title { font-size: 15px; font-weight: 800; fill: #F1F5F9; letter-spacing: 0.4px; }
+      .box-title { font-size: 13.5px; font-weight: 700; fill: #F8FAFC; }
+      .body { font-size: 12px; font-weight: 500; fill: #CBD5E1; }
+      .muted { font-size: 11px; font-weight: 500; fill: #94A3B8; }
+      .pill { font-size: 11px; font-weight: 800; letter-spacing: 0.5px; }
+      .code { font-size: 11.5px; font-weight: 600; fill: #E2E8F0; }
+    </style>
+    <marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F59E0B"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#A78BFA"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1600" height="1120" fill="#090E1A" rx="16"/>
+
+  <!-- Header -->
+  <rect x="28" y="22" width="1544" height="84" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="38" width="88" height="52" rx="10" fill="#0E2942" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="88" y="70" text-anchor="middle" class="font" font-size="16" font-weight="900" fill="#7DD3FC">SRE AI</text>
+  <text x="148" y="57" class="font h1">Microsoft Azure SRE Agent — Autonomous Triage &amp; Governed Cloud Operations</text>
+  <text x="148" y="84" class="font sub">One Context-Aware Investigation Thread · 3 Operating Patterns · 5 Extension Points · Allow / Ask / Deny Governance · Retained Operational Memory</text>
+  <rect x="1192" y="42" width="362" height="44" rx="10" fill="#132238" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="1373" y="69" text-anchor="middle" class="font pill" fill="#7DD3FC">AZURE SRE AGENT · MCP · SKILLS · BICEP · REVIEW / AUTO</text>
+
+  <!-- LEFT COLUMN: 3 Operating Patterns + Retained Operational Memory -->
+  <rect x="28" y="124" width="340" height="824" rx="12" fill="#0F172A" stroke="#0284C7" stroke-width="1.5"/>
+  <rect x="44" y="140" width="308" height="32" rx="6" fill="#132238"/>
+  <text x="198" y="161" text-anchor="middle" class="font sec-title" fill="#BAE6FD">3 Operating Patterns &amp; Memory</text>
+
+  <!-- Pattern 1 -->
+  <rect x="44" y="186" width="308" height="162" rx="10" fill="#111C33" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="58" y="200" width="94" height="22" rx="5" fill="#2B1A0D" stroke="#F59E0B"/>
+  <text x="105" y="215" text-anchor="middle" class="font pill" fill="#FCD34D">PATTERN 1</text>
+  <text x="58" y="242" class="font box-title">Incident Automation on Alert</text>
+  <text x="58" y="264" class="font body">• Triggered automatically by alerts from</text>
+  <text x="68" y="282" class="font muted">Azure Monitor, PagerDuty, or ServiceNow</text>
+  <text x="58" y="304" class="font body">• Correlates logs, metrics &amp; recent deploys</text>
+  <text x="58" y="324" class="font body">• Proposes or executes mitigation cleanly</text>
+
+  <!-- Pattern 2 -->
+  <rect x="44" y="362" width="308" height="148" rx="10" fill="#111C33" stroke="#38BDF8" stroke-width="1.5"/>
+  <rect x="58" y="376" width="94" height="22" rx="5" fill="#172554" stroke="#38BDF8"/>
+  <text x="105" y="391" text-anchor="middle" class="font pill" fill="#7DD3FC">PATTERN 2</text>
+  <text x="58" y="418" class="font box-title">Scheduled Proactive Sweeps</text>
+  <text x="58" y="440" class="font body">• Runs cron health &amp; reliability checks</text>
+  <text x="58" y="460" class="font body">• Audits compliance, drift &amp; quota risk</text>
+  <text x="58" y="480" class="font body">• Surfaces warnings before paging on-call</text>
+
+  <!-- Pattern 3 -->
+  <rect x="44" y="524" width="308" height="148" rx="10" fill="#111C33" stroke="#10B981" stroke-width="1.5"/>
+  <rect x="58" y="538" width="94" height="22" rx="5" fill="#0B2922" stroke="#10B981"/>
+  <text x="105" y="553" text-anchor="middle" class="font pill" fill="#6EE7B7">PATTERN 3</text>
+  <text x="58" y="580" class="font box-title">Grounded Natural-Language Q&amp;A</text>
+  <text x="58" y="602" class="font body">• Answers live environment questions in</text>
+  <text x="68" y="620" class="font muted">Portal or Microsoft Teams threads</text>
+  <text x="58" y="642" class="font body">• Returns source-cited, telemetry-backed facts</text>
+
+  <!-- Retained Operational Memory -->
+  <rect x="44" y="688" width="308" height="244" rx="10" fill="#23123D" stroke="#A78BFA" stroke-width="1.8"/>
+  <text x="198" y="716" text-anchor="middle" class="font box-title" fill="#DDD6FE">Retained Operational Memory</text>
+  <text x="60" y="742" class="font body">• Preserves context across prior incidents</text>
+  <text x="60" y="764" class="font body">• Recognizes recurring failure signatures</text>
+  <text x="60" y="786" class="font body">• Recalls verified root causes &amp; fixes</text>
+  <text x="60" y="808" class="font body">• Links runbooks (SharePoint / Confluence)</text>
+  <rect x="60" y="832" width="276" height="84" rx="8" fill="#15132B" stroke="#8B5CF6"/>
+  <text x="198" y="856" text-anchor="middle" class="font box-title" fill="#C4B5FD">On-Call Onboarding Accelerator</text>
+  <text x="198" y="878" text-anchor="middle" class="font muted">New engineers start with full historical</text>
+  <text x="198" y="896" text-anchor="middle" class="font muted">context instead of investigating from zero</text>
+
+  <!-- Arrow Patterns -> Thread -->
+  <line x1="368" y1="290" x2="396" y2="290" stroke="#38BDF8" stroke-width="2.2" marker-end="url(#arr-cyan)"/>
+
+  <!-- CENTER-TOP PANEL: Single Investigation Thread & Governance -->
+  <rect x="398" y="124" width="820" height="414" rx="12" fill="#0F172A" stroke="#8B5CF6" stroke-width="1.8"/>
+  <text x="420" y="152" class="font sec-title" fill="#DDD6FE">Single Context-Aware Investigation Thread (No Tool Switching · End-to-End Triage)</text>
+
+  <!-- 4 Horizontal Steps Inside Single Thread -->
+  <rect x="420" y="172" width="180" height="176" rx="10" fill="#111C33" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="510" y="196" text-anchor="middle" class="font pill" fill="#7DD3FC">1. GATHER SIGNALS</text>
+  <text x="510" y="220" text-anchor="middle" class="font box-title">Telemetry &amp; State</text>
+  <text x="510" y="246" text-anchor="middle" class="font muted">• Metrics &amp; Alerts</text>
+  <text x="510" y="266" text-anchor="middle" class="font muted">• KQL Logs &amp; Traces</text>
+  <text x="510" y="286" text-anchor="middle" class="font muted">• Azure Resource Health</text>
+  <text x="510" y="306" text-anchor="middle" class="font muted">• External MCP Signals</text>
+  <text x="510" y="330" text-anchor="middle" class="mono muted">Parallel Fan-Out</text>
+
+  <line x1="600" y1="260" x2="618" y2="260" stroke="#38BDF8" stroke-width="2" marker-end="url(#arr-cyan)"/>
+
+  <rect x="620" y="172" width="180" height="176" rx="10" fill="#111C33" stroke="#A78BFA" stroke-width="1.5"/>
+  <text x="710" y="196" text-anchor="middle" class="font pill" fill="#DDD6FE">2. CORRELATE</text>
+  <text x="710" y="220" text-anchor="middle" class="font box-title">Probable Root Cause</text>
+  <text x="710" y="246" text-anchor="middle" class="font muted">• Recent PRs &amp; Deploys</text>
+  <text x="710" y="266" text-anchor="middle" class="font muted">• Config / IaC Changes</text>
+  <text x="710" y="286" text-anchor="middle" class="font muted">• Retained Memory Hit</text>
+  <text x="710" y="306" text-anchor="middle" class="font muted">• Runbook Grounding</text>
+  <text x="710" y="330" text-anchor="middle" class="mono muted">Cited RCA Hypothesis</text>
+
+  <line x1="800" y1="260" x2="818" y2="260" stroke="#F59E0B" stroke-width="2" marker-end="url(#arr-amber)"/>
+
+  <rect x="820" y="172" width="180" height="176" rx="10" fill="#2B1A0D" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="910" y="196" text-anchor="middle" class="font pill" fill="#FCD34D">3. POLICY GATE</text>
+  <text x="910" y="220" text-anchor="middle" class="font box-title">Run Mode + Hooks</text>
+  <text x="910" y="246" text-anchor="middle" class="font muted">• Review vs Autonomous</text>
+  <text x="910" y="266" text-anchor="middle" class="font muted">• Tool Policy Check</text>
+  <text x="910" y="286" text-anchor="middle" class="font muted">• Pre-Action Hooks</text>
+  <text x="910" y="306" text-anchor="middle" class="font muted">• Human Approval (Ask)</text>
+  <text x="910" y="330" text-anchor="middle" class="mono muted">Fail-Closed Guardrails</text>
+
+  <line x1="1000" y1="260" x2="1018" y2="260" stroke="#34D399" stroke-width="2" marker-end="url(#arr-green)"/>
+
+  <rect x="1020" y="172" width="180" height="176" rx="10" fill="#0B2922" stroke="#10B981" stroke-width="1.5"/>
+  <text x="1110" y="196" text-anchor="middle" class="font pill" fill="#6EE7B7">4. MITIGATE &amp; LOG</text>
+  <text x="1110" y="220" text-anchor="middle" class="font box-title">Governed Remediation</text>
+  <text x="1110" y="246" text-anchor="middle" class="font muted">• Propose / Run Fix</text>
+  <text x="1110" y="266" text-anchor="middle" class="font muted">• Update Incident Ticket</text>
+  <text x="1110" y="286" text-anchor="middle" class="font muted">• Open GitHub / ADO PR</text>
+  <text x="1110" y="306" text-anchor="middle" class="font muted">• Persist RCA Memory</text>
+  <text x="1110" y="330" text-anchor="middle" class="mono muted">Lower MTTD &amp; MTTC</text>
+
+  <!-- Run Modes & Tool-Level Access Policy Bar -->
+  <rect x="420" y="366" width="780" height="154" rx="10" fill="#111C33" stroke="#334155" stroke-width="1.5"/>
+  <text x="438" y="392" class="font box-title" fill="#7DD3FC">Run Modes &amp; Tool-Level Access Control Matrix</text>
+
+  <!-- Run Modes -->
+  <rect x="438" y="408" width="356" height="96" rx="8" fill="#172033" stroke="#38BDF8"/>
+  <text x="454" y="432" class="font box-title" fill="#BAE6FD">Agent Run Modes (Progressive Trust)</text>
+  <text x="454" y="454" class="font body">• <tspan font-weight="800" fill="#FCD34D">Review Mode</tspan>: Investigates &amp; proposes mitigations for</text>
+  <text x="466" y="472" class="font muted">human sign-off first (recommended starting baseline)</text>
+  <text x="454" y="492" class="font body">• <tspan font-weight="800" fill="#6EE7B7">Autonomous Mode</tspan>: Executes approved workflows</text>
+
+  <!-- Allow Ask Deny -->
+  <rect x="810" y="408" width="372" height="96" rx="8" fill="#172033" stroke="#F59E0B"/>
+  <text x="826" y="432" class="font box-title" fill="#FCD34D">Tool-Level Access Control Policies</text>
+  <rect x="826" y="446" width="104" height="44" rx="6" fill="#0B2922" stroke="#10B981"/>
+  <text x="878" y="465" text-anchor="middle" class="font pill" fill="#6EE7B7">ALLOW</text>
+  <text x="878" y="481" text-anchor="middle" class="font muted">Read / KQL</text>
+
+  <rect x="942" y="446" width="108" height="44" rx="6" fill="#2B1A0D" stroke="#F59E0B"/>
+  <text x="996" y="465" text-anchor="middle" class="font pill" fill="#FCD34D">ASK</text>
+  <text x="996" y="481" text-anchor="middle" class="font muted">Restart / Scale</text>
+
+  <rect x="1062" y="446" width="104" height="44" rx="6" fill="#2A1215" stroke="#F87171"/>
+  <text x="1114" y="465" text-anchor="middle" class="font pill" fill="#FCA5A5">DENY</text>
+  <text x="1114" y="481" text-anchor="middle" class="font muted">Delete / IAM</text>
+
+  <!-- CENTER-BOTTOM PANEL: 5 Zero-Custom-Code Extension Points -->
+  <rect x="398" y="556" width="820" height="392" rx="12" fill="#0F172A" stroke="#0284C7" stroke-width="1.5"/>
+  <text x="420" y="584" class="font sec-title" fill="#7DD3FC">5 Extension Points (Customize Operational Reach Without Custom Boilerplate Code)</text>
+
+  <!-- Row 1: 3 Cards -->
+  <rect x="420" y="604" width="248" height="156" rx="10" fill="#111C33" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="436" y="628" class="font pill" fill="#7DD3FC">EXTENSION 1</text>
+  <text x="436" y="652" class="font box-title">Marketplace Skills Catalog</text>
+  <text x="436" y="676" class="font body">• Governed modular skills</text>
+  <text x="436" y="696" class="font body">• Versioned diagnostics &amp;</text>
+  <text x="446" y="714" class="font muted">remediation workflows</text>
+  <text x="436" y="738" class="font muted">• Reusable across service teams</text>
+
+  <rect x="684" y="604" width="248" height="156" rx="10" fill="#111C33" stroke="#A78BFA" stroke-width="1.5"/>
+  <text x="700" y="628" class="font pill" fill="#DDD6FE">EXTENSION 2</text>
+  <text x="700" y="652" class="font box-title">Custom Subagents</text>
+  <text x="700" y="676" class="font body">• Purpose-built domain agents</text>
+  <text x="700" y="696" class="font body">• Scoped instructions, tools</text>
+  <text x="710" y="714" class="font muted">&amp; specialist knowledge per</text>
+  <text x="710" y="738" class="font muted">AKS, DB, or App tier</text>
+
+  <rect x="948" y="604" width="248" height="156" rx="10" fill="#111C33" stroke="#10B981" stroke-width="1.5"/>
+  <text x="964" y="628" class="font pill" fill="#6EE7B7">EXTENSION 3</text>
+  <text x="964" y="652" class="font box-title">Python Diagnostic Tools</text>
+  <text x="964" y="676" class="font body">• Sandboxed Python scripts</text>
+  <text x="964" y="696" class="font body">• Deterministic log parsing,</text>
+  <text x="974" y="714" class="font muted">calculations &amp; metric diffs</text>
+  <text x="964" y="738" class="font muted">• Playground validation loop</text>
+
+  <!-- Row 2: 2 Wide Cards -->
+  <rect x="420" y="776" width="378" height="152" rx="10" fill="#111C33" stroke="#06B6D4" stroke-width="1.5"/>
+  <text x="438" y="802" class="font pill" fill="#67E8F9">EXTENSION 4</text>
+  <text x="438" y="826" class="font box-title">MCP Servers (Partner Observability &amp; APIs)</text>
+  <text x="438" y="852" class="font body">• Plugs partner telemetry &amp; internal platforms into the same thread</text>
+  <text x="438" y="874" class="font body">• Unified Model Context Protocol discovery for Grafana, Datadog,</text>
+  <text x="448" y="894" class="font muted">custom CMDBs, and platform engineering control planes</text>
+
+  <rect x="818" y="776" width="378" height="152" rx="10" fill="#111C33" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="836" y="802" class="font pill" fill="#FCD34D">EXTENSION 5</text>
+  <text x="836" y="826" class="font box-title">Event-Triggered Governance Hooks</text>
+  <text x="836" y="852" class="font body">• Deterministic checkpoints on agent/tool lifecycle events</text>
+  <text x="836" y="874" class="font body">• Enforce pre-mitigation policy validation, Teams escalation,</text>
+  <text x="846" y="894" class="font muted">and mandatory incident audit logging without prompt fragility</text>
+
+  <!-- RIGHT COLUMN: Ecosystem Integrations & Security Boundary -->
+  <rect x="1236" y="124" width="336" height="824" rx="12" fill="#0F172A" stroke="#10B981" stroke-width="1.5"/>
+  <rect x="1252" y="140" width="304" height="32" rx="6" fill="#0B2922"/>
+  <text x="1404" y="161" text-anchor="middle" class="font sec-title" fill="#6EE7B7">Integrations &amp; Security</text>
+
+  <!-- Observability & Incident -->
+  <rect x="1252" y="186" width="304" height="206" rx="10" fill="#111C33" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="1268" y="212" class="font box-title" fill="#7DD3FC">Observability &amp; Incident Stacks</text>
+  <text x="1268" y="238" class="font body">• <tspan font-weight="700" fill="#F8FAFC">Azure Monitor</tspan> (Alerts &amp; Health)</text>
+  <text x="1268" y="260" class="font body">• <tspan font-weight="700" fill="#F8FAFC">Application Insights</tspan> (APM Traces)</text>
+  <text x="1268" y="282" class="font body">• <tspan font-weight="700" fill="#F8FAFC">Log Analytics</tspan> (KQL Workspaces)</text>
+  <text x="1268" y="310" class="font body">• <tspan font-weight="700" fill="#FCD34D">PagerDuty</tspan> &amp; <tspan font-weight="700" fill="#FCD34D">ServiceNow</tspan></text>
+  <text x="1268" y="332" class="font body">• <tspan font-weight="700" fill="#C4B5FD">Microsoft Teams</tspan> (In-Chat Ops)</text>
+  <text x="1268" y="362" class="font muted">Correlates signals &amp; pages in one thread</text>
+
+  <!-- DevOps & SaaS Knowledge -->
+  <rect x="1252" y="408" width="304" height="176" rx="10" fill="#111C33" stroke="#A78BFA" stroke-width="1.5"/>
+  <text x="1268" y="434" class="font box-title" fill="#DDD6FE">Source Code &amp; SaaS Knowledge</text>
+  <text x="1268" y="460" class="font body">• <tspan font-weight="700" fill="#F8FAFC">GitHub</tspan> &amp; <tspan font-weight="700" fill="#F8FAFC">Azure DevOps</tspan></text>
+  <text x="1278" y="478" class="font muted">(Commits, PRs, Deployments, Wikis)</text>
+  <text x="1268" y="506" class="font body">• <tspan font-weight="700" fill="#6EE7B7">Managed Connectors</tspan> for SaaS:</text>
+  <text x="1278" y="528" class="font body">SharePoint &amp; Confluence</text>
+  <text x="1278" y="550" class="font muted">(Runbooks, architecture docs, postmortems)</text>
+
+  <!-- Enterprise Security & IaC -->
+  <rect x="1252" y="600" width="304" height="332" rx="10" fill="#2A1215" stroke="#F87171" stroke-width="1.5"/>
+  <text x="1404" y="628" text-anchor="middle" class="font box-title" fill="#FCA5A5">Enterprise Security &amp; IaC Boundary</text>
+  <text x="1268" y="658" class="font body">• <tspan font-weight="700" fill="#F8FAFC">VNet Integration</tspan>: Private network</text>
+  <text x="1278" y="676" class="font muted">reach &amp; Key Vault firewall allowlisting</text>
+  <text x="1268" y="704" class="font body">• <tspan font-weight="700" fill="#F8FAFC">Managed Identity &amp; Azure RBAC</tspan>:</text>
+  <text x="1278" y="722" class="font muted">Least-privilege scoped permissions</text>
+  <text x="1268" y="750" class="font body">• <tspan font-weight="700" fill="#F8FAFC">Tool Access Policies</tspan>: Explicit</text>
+  <text x="1278" y="768" class="font muted">allow / ask / deny per action</text>
+  <text x="1268" y="796" class="font body">• <tspan font-weight="700" fill="#F8FAFC">Governed Skills Catalog</tspan>: Vetted</text>
+  <text x="1278" y="814" class="font muted">organizational operational playbooks</text>
+  <text x="1268" y="842" class="font body">• <tspan font-weight="700" fill="#7DD3FC">Bicep IaC Deployment</tspan>: Repeatable</text>
+  <text x="1278" y="860" class="font muted">version-controlled SRE Agent rollout</text>
+
+  <rect x="1268" y="878" width="272" height="40" rx="7" fill="#172033" stroke="#F59E0B"/>
+  <text x="1404" y="903" text-anchor="middle" class="font pill" fill="#FCD34D">MTTD &amp; MTTC DOWN · ZERO LOST AUDITABILITY</text>
+
+  <!-- BOTTOM SAFE ADOPTION ROADMAP BAR -->
+  <rect x="28" y="964" width="1544" height="72" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+  <text x="48" y="990" class="font pill" fill="#6EE7B7">RECOMMENDED ENTERPRISE ADOPTION PATH:</text>
+  <text x="48" y="1016" class="font body"><tspan font-weight="800" fill="#38BDF8">1.</tspan> Deploy via Bicep + VNet &amp; Managed Identity  →  <tspan font-weight="800" fill="#38BDF8">2.</tspan> Connect Observability, Incident Platforms &amp; Runbooks  →  <tspan font-weight="800" fill="#38BDF8">3.</tspan> Set <tspan font-weight="700" fill="#FCD34D">allow / ask / deny</tspan> Tool Policies  →  <tspan font-weight="800" fill="#38BDF8">4.</tspan> Validate in <tspan font-weight="700" fill="#FCD34D">Review Mode</tspan> Before Autonomous Workflows</text>
+
+  <!-- FOOTER CROSS-CLOUD PARITY -->
+  <rect x="28" y="1050" width="1544" height="48" rx="10" fill="#111C33" stroke="#334155"/>
+  <text x="48" y="1079" class="font body"><tspan font-weight="800" fill="#38BDF8">Multi-Cloud AIOps Parity:</tspan>  Microsoft Azure SRE Agent (Single Thread + MCP + Hooks)  ↔  AWS Bedrock AgentCore EKS Swarms  ↔  Datadog Bits AI / Grafana Assistant</text>
+  <text x="1550" y="1079" text-anchor="end" class="font pill" fill="#94A3B8">NUBENETES · ARCHITECTURE BLUEPRINTS</text>
+</svg>
