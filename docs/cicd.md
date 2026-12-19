@@ -53,6 +53,14 @@
 
 </center>
 
+> **2026+ Nubenetes Architectural Blueprint — GitHub Copilot App With Azure DevOps Repos (Public Preview):** Connect the standalone **[GitHub Copilot](https://docs.github.com/en/copilot)** app (`Settings > Experimental`, off by default) to **Azure Repos** for agent-authored PRs and **Agent Merge**—while enforcing least-privilege **[Git repository permissions](https://learn.microsoft.com/en-us/azure/devops/repos/git/set-git-repository-permissions?view=azure-devops)**, **[branch policies](https://learn.microsoft.com/en-us/azure/devops/repos/git/branch-policies?view=azure-devops)** (no self-approval when actions run under the signed-in user's name), and **[Azure DevOps Auditing](https://learn.microsoft.com/en-us/azure/devops/organizations/audit/azure-devops-auditing?view=azure-devops)** in the **[Copilot + Azure DevOps Repos Governance Blueprint](/cicd/#architectural-blueprint-github-copilot-app-with-azure-devops-repos-agent-merge-governance-and-branch-policy-guardrails)**.
+
+<center markdown="1">
+
+[![GitHub Copilot App With Azure DevOps Repos Reference Architecture by Nubenetes showing Opt-In Settings Experimental, 5-Step Agentic PR and Agent Merge Flow, Preview Governance Gaps, Signed-In User Attribution and Mandatory Branch Policy Guardrails](/images/nubenetes_github_copilot_azure_devops_repos_governance.svg)](/images/nubenetes_github_copilot_azure_devops_repos_governance.svg)
+
+</center>
+
 - [DZone: Continuous Integration: Servers and Tools](https://dzone.com/refcardz/continuous-integration-servers) Learning to Utilize DevOps with Servers and Tools
 - [sdtimes.com: CI/CD pipelines are expanding 🌟](https://sdtimes.com/devops/ci-cd-pipelines-are-expanding) The “basic” CI/CD pipeline includes five processes, which are: merge, build, test, package and deploy. All of these are individually defined so readers have a common reference point. The basic pipeline includes sub-pipelines associated with each step, such as moving artifacts from a build into a repository.
 - [devopsonline.co.uk: ChatOps, DevOps, ScrumOps and 5 Other Ops religions](https://web.archive.org/web/20201021000000/https://www.devopsonline.co.uk/chatops-devops-scrumops-and-5-other-ops-religions/)
