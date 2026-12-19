@@ -134,15 +134,16 @@ pinned_podcasts:
     podcast_playlist_id: "PLBMAtCXWYfZA"
     year: "2026"
     stars: 5
-  - id: yDesSwJUtwM
-    url: https://www.youtube.com/watch?v=yDesSwJUtwM
+  - id: p9GtEUdZAh8
+    url: https://www.youtube.com/watch?v=p9GtEUdZAh8
     order: 2
-    badge: "FINOPS · K8S"
-    category: "Architecture and Cloud Strategy"
-    technology: "VMs and Docker to Kubernetes"
-    title: "Scaling from 1–2 VMs & Docker to Serverless Containers & Kubernetes"
+    expires_at: "2027-01-19"
+    badge: "AZURE SRE AGENT"
+    category: "AI and Future Operations"
+    technology: "Microsoft Azure SRE Agent"
+    title: "Azure SRE Agent: Executive ROI, Micro-VM Security, MCP & FinOps (€)"
     language: "English"
-    yt_duration: "PT26M14S"
+    yt_duration: "PT23M21S"
     podcast_playlist_id: "PLBMAtCXWYfZA"
     year: "2026"
     stars: 5
@@ -168,18 +169,5 @@ pinned_podcasts:
     language: "Spanish"
     yt_duration: "PT26M50S"
     podcast_playlist_id: "PLB-3xSV3dAoU"
-    year: "2026"
-    stars: 5
-  - id: p9GtEUdZAh8
-    url: https://www.youtube.com/watch?v=p9GtEUdZAh8
-    order: 5
-    expires_at: "2027-01-19"
-    badge: "AZURE SRE AGENT"
-    category: "AI and Future Operations"
-    technology: "Microsoft Azure SRE Agent"
-    title: "Azure SRE Agent: Executive ROI, Micro-VM Security, MCP & FinOps (€)"
-    language: "English"
-    yt_duration: "PT23M21S"
-    podcast_playlist_id: "PLBMAtCXWYfZA"
     year: "2026"
     stars: 5
