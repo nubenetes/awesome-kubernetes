@@ -627,7 +627,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <label for="media-tab-deepdives" class="video-media-tabs__pill video-media-tabs__pill--deepdives">🎬 Nubenetes Deep Dives <span class="video-media-tabs__count">20</span></label>
 </div>
 <div class="video-media-tabs__actions">
-<a href="https://www.youtube.com/playlist?list=PLBMAtCXWYfZA" target="_blank" rel="noopener noreferrer" class="video-media-tabs__action video-media-tabs__action--podcasts">🎧 EN Playlist (20) ↗</a>
+<a href="https://www.youtube.com/playlist?list=PLBMAtCXWYfZA" target="_blank" rel="noopener noreferrer" class="video-media-tabs__action video-media-tabs__action--podcasts">🎧 EN Playlist (21) ↗</a>
 <a href="https://www.youtube.com/playlist?list=PLB-3xSV3dAoU" target="_blank" rel="noopener noreferrer" class="video-media-tabs__action video-media-tabs__action--podcasts">🇪🇸 ES Playlist (22) ↗</a>
 <a href="/videos/" class="video-media-tabs__action video-media-tabs__action--deepdives">🎥 All Video Tracks →</a>
 </div>
