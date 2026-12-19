@@ -1640,7 +1640,10 @@
       "svg_count": 1,
       "deep_dive_url": "/monitoring/#architectural-blueprint-microsoft-azure-sre-agent-for-autonomous-cloud-operations-and-governed-incident-response",
       "repo_urls": [],
-      "video_urls": [],
+      "video_urls": [
+        "https://www.youtube.com/playlist?list=PLRghby2v9o6Q",
+        "https://www.youtube.com/watch?v=p9GtEUdZAh8&list=PLBMAtCXWYfZA"
+      ],
       "clouds": [
         "Azure"
       ],

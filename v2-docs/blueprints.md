@@ -906,6 +906,7 @@ description: "Interactive visual catalog of all 75 original Nubenetes Cloud Nati
 <div class="nb-bp-card__actions">
 <a class="nb-bp-card__action" href="/monitoring/#architectural-blueprint-microsoft-azure-sre-agent-for-autonomous-cloud-operations-and-governed-incident-response">📖 Deep Dive</a>
 <a class="nb-bp-card__action" href="/images/nubenetes_azure_sre_agent_aiops_architecture.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+<a class="nb-bp-card__action" href="https://www.youtube.com/playlist?list=PLRghby2v9o6Q" target="_blank" rel="noopener noreferrer">📺 Series ↗</a>
 </div>
 </div>
 </article>

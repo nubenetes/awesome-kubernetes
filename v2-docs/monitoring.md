@@ -85,7 +85,7 @@ description: "Top Monitoring resources for 2026, AI-ranked: Awesome Sysadmin, Gl
 ## Architectural Blueprint: Microsoft Azure SRE Agent for Autonomous Cloud Operations and Governed Incident Response
 
 !!! info "One Context-Aware Investigation Thread — Zero Tool Switching, Full Governance and Retained Memory"
-    **[Microsoft Azure SRE Agent](https://learn.microsoft.com/en-us/azure/sre-agent/overview)** connects directly to your live Azure resources, observability pipelines, incident platforms, and code repositories inside **a single investigation thread**. Instead of engineers bouncing between portal blades, Log Analytics tabs, PagerDuty tickets, and deployment histories, one context-aware agent gathers signals, correlates recent rollouts, isolates probable root cause, and either proposes or executes mitigations according to its configured **[Run Mode](https://learn.microsoft.com/en-us/azure/sre-agent/run-modes)** (`Review` vs. `Autonomous`) and tool-level **[Access Policies](https://learn.microsoft.com/en-us/azure/sre-agent/tool-access-policies)**.
+    **[Microsoft Azure SRE Agent](https://learn.microsoft.com/en-us/azure/sre-agent/overview)** connects directly to your live Azure resources, observability pipelines, incident platforms, and code repositories inside **a single investigation thread**. Instead of engineers bouncing between portal blades, Log Analytics tabs, PagerDuty tickets, and deployment histories, one context-aware agent gathers signals, correlates recent rollouts, isolates probable root cause, and either proposes or executes mitigations according to its configured **[Run Mode](https://learn.microsoft.com/en-us/azure/sre-agent/run-modes)** (`Review` vs. `Autonomous`) and tool-level **[Access Policies](https://learn.microsoft.com/en-us/azure/sre-agent/tool-access-policies)**. Watch the companion **[19-Part Video Masterclass on `@nubenetes`](https://www.youtube.com/playlist?list=PLRghby2v9o6Q)**, listen to the **[23-Minute Deep Dive Podcast](https://www.youtube.com/watch?v=p9GtEUdZAh8&list=PLBMAtCXWYfZA)**, or browse **[Nubenetes Video Hub](/videos/)**.
 
 ### Three Operating Patterns, Five Extension Points and Retained Operational Memory
 
@@ -149,6 +149,16 @@ az deployment group create   --resource-group rg-sre-ops-prod   --template-file 
 [![Microsoft Azure SRE Agent Reference Architecture by Nubenetes showing Single Investigation Thread, 3 Operating Patterns, 5 Extension Points, Enterprise Security Allow/Ask/Deny Policies and Retained Operational Memory](/images/nubenetes_azure_sre_agent_aiops_architecture.svg)](/images/nubenetes_azure_sre_agent_aiops_architecture.svg)
 
 </center>
+
+<center markdown="1">
+
+[![Azure SRE Agent: Executive ROI, Micro-VM Security, MCP and FinOps (€) — 23-Minute NotebookLM Deep Dive Podcast by Nubenetes](/images/nubenetes_azure_sre_agent_podcast_cover.webp){: .devops-stack-image .devops-stack-image--16x9 }](https://www.youtube.com/watch?v=p9GtEUdZAh8&list=PLBMAtCXWYfZA){: .devops-stack-link .devops-stack-link--video target="_blank" rel="noopener noreferrer" title="Listen to the 23-Min Deep Dive Podcast on YouTube (@nubenetes)" }
+
+*Click the cover above to listen to the 23-minute NotebookLM Deep Dive Podcast on YouTube (`@nubenetes`).*
+
+</center>
+
+**Companion Video Masterclass &amp; Audio Deep Dive (`@nubenetes`)**: [⭐ **19-Part Azure SRE Agent Playlist (6 Deep Dives + 1 Podcast + 12 Shorts)**](https://www.youtube.com/playlist?list=PLRghby2v9o6Q) · [🎙️ **23-Min Deep Dive Podcast**](https://www.youtube.com/watch?v=p9GtEUdZAh8&list=PLBMAtCXWYfZA) · [🎥 **Nubenetes Video Hub (63 Tracks)**](/videos/)
 
 *Official References &amp; Cross-Linked Hubs: **[What is Azure SRE Agent](https://learn.microsoft.com/en-us/azure/sre-agent/overview)** · **[Run Modes](https://learn.microsoft.com/en-us/azure/sre-agent/run-modes)** · **[Tool Access Policies](https://learn.microsoft.com/en-us/azure/sre-agent/tool-access-policies)** · **[Skills, Subagents &amp; MCP](https://learn.microsoft.com/en-us/azure/sre-agent/mcp-server)** · **[Deploy via Bicep IaC](https://learn.microsoft.com/en-us/azure/sre-agent/deploy-iac)** · [Microsoft Azure](azure.md) · [Kubernetes Troubleshooting](kubernetes-troubleshooting.md) · [AI Agents and MCP](ai-agents-mcp.md) · [Chaos Engineering](chaos-engineering.md).*
 
