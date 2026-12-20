@@ -20,7 +20,13 @@ GLOBAL_COOLDOWN_UNTIL = 0
 THROTTLED_MODELS = {} # {model_name: timestamp}
 NO_THINKING_CONFIG_MODELS: set = set()
 _FREE_TIER_COOLDOWN: Dict[str, float] = {}
+EXHAUSTED_SPEND_CAP_KEYS: set = set()
 GLOBAL_AI_SEMAPHORE = asyncio.Semaphore(15) # Increased to 15 for high-tier processing
+
+def _is_spend_cap_429(text: str) -> bool:
+    """Return True when a 429 error body indicates a hard monthly project spend cap."""
+    lower = (text or "").lower()
+    return "monthly spending cap" in lower or "spend cap" in lower
 
 # Conservative Dec 2026 / 2027 EUR per 1M token rates (1 USD ~ 0.95 EUR safety margin)
 TIER_RATES_EUR = {"lite": (0.12, 0.45), "fast": (1.45, 7.15), "frontier": (3.80, 19.00)}
@@ -873,7 +879,12 @@ async def _try_github_models_free(prompt: str, response_format: str, role: str) 
                     },
                 )
                 if resp.status_code == 200 and (resp.text or "").strip():
-                    content = (resp.json().get("choices", [{}])[0].get("message", {}).get("content", ""))
+                    try:
+                        payload_json = resp.json()
+                    except Exception:
+                        log_event(f"  [FREE-AI] GitHub Models ({model_id}) returned non-JSON HTTP 200: {(resp.text or '')[:120]}")
+                        continue
+                    content = (payload_json.get("choices", [{}])[0].get("message", {}).get("content", ""))
                     parsed = _parse_json_or_text(content, response_format)
                     if parsed is not None:
                         SESSION_TRACKER.track_call(
@@ -885,6 +896,8 @@ async def _try_github_models_free(prompt: str, response_format: str, role: str) 
                     _FREE_TIER_COOLDOWN["github_models"] = time.time() + 120
                     log_event(f"  [FREE-AI] GitHub Models HTTP {resp.status_code}; cooling down 120s.")
                     break
+                else:
+                    log_event(f"  [FREE-AI] GitHub Models ({model_id}) HTTP {resp.status_code}: {(resp.text or '')[:120]}")
             except Exception as e:
                 log_event(f"[WARN] GitHub Models ({model_id}) unavailable: {str(e)[:100]}")
     return None
@@ -920,8 +933,14 @@ async def _try_gemini_free_key(prompt: str, response_format: str, role: str) -> 
                     log_event(f"    [FREE-AI] Success: GEMINI_FREE_PR_KEY ({model_id}, €0.00) | Role: {role}")
                     return parsed
             elif resp.status_code == 429:
-                _FREE_TIER_COOLDOWN["gemini_free"] = time.time() + 60
-                log_event("  [FREE-AI] GEMINI_FREE_PR_KEY rate-limited (429); cooling down 60s.")
+                if _is_spend_cap_429(resp.text):
+                    _FREE_TIER_COOLDOWN["gemini_free"] = time.time() + 3600
+                    log_event("  [FREE-AI] GEMINI_FREE_PR_KEY hit monthly spend cap; cooling down 3600s.")
+                else:
+                    _FREE_TIER_COOLDOWN["gemini_free"] = time.time() + 60
+                    log_event("  [FREE-AI] GEMINI_FREE_PR_KEY rate-limited (429); cooling down 60s.")
+            else:
+                log_event(f"  [FREE-AI] GEMINI_FREE_PR_KEY HTTP {resp.status_code}: {(resp.text or '')[:120]}")
     except Exception as e:
         log_event(f"[WARN] GEMINI_FREE_PR_KEY call failed: {str(e)[:100]}")
     return None
@@ -1196,6 +1215,8 @@ async def call_gemini_with_retry(
 
             for key_offset in range(total_keys):
                 current_idx = (CURRENT_KEY_INDEX + key_offset) % total_keys
+                if current_idx in EXHAUSTED_SPEND_CAP_KEYS:
+                    continue
                 api_key = GEMINI_API_KEYS[current_idx]
                 key_label = GEMINI_API_KEYS_DATA[current_idx]["label"]
                 
@@ -1300,6 +1321,11 @@ async def call_gemini_with_retry(
                                 
                                 # TELEMETRY: Log Exact Rejection Reason
                                 log_event(f"    [TELEMETRY] 429 Details: {response.text[:200]}")
+
+                                if _is_spend_cap_429(response.text):
+                                    EXHAUSTED_SPEND_CAP_KEYS.add(current_idx)
+                                    log_event(f"  [🚨] HARD SPEND CAP on Key {current_idx+1} (`{model}`): skipping remaining models on this key (no backoff).")
+                                    break
                                 
                                 # 2. ADAPTIVE TIERING: Mark this specific model as throttled
                                 throttle_duration = 30 if is_pro_frontier_model(model) else 15
@@ -1308,7 +1334,7 @@ async def call_gemini_with_retry(
                                 # 3. GLOBAL THROTTLING: Slow down entire engine
                                 GLOBAL_COOLDOWN_UNTIL = time.time() + 3.0 
                                 
-                                wait = base_wait_time * (1.8 ** (consecutive_429s - 1)) + random.uniform(1.0, 2.0)
+                                wait = min(60.0, base_wait_time * (1.8 ** (consecutive_429s - 1)) + random.uniform(1.0, 2.0))
                                 log_event(f"  [!] API 429 on `{model}` (Key {current_idx+1}). Tiering down & backing off {wait:.1f}s...")
                                 await asyncio.sleep(wait)
                                 
@@ -1342,6 +1368,11 @@ async def call_gemini_with_retry(
                             THROTTLED_MODELS[f"global_{model}"] = time.time() + 120
                             diagnostics.add_attempt(model, 0, str(e))
                             continue
+
+            if total_keys > 0 and all(i in EXHAUSTED_SPEND_CAP_KEYS for i in range(total_keys)):
+                import sys
+                log_event("  [🚨] CIRCUIT BREAKER TRIPPED: All configured Gemini API keys exceeded their monthly spending cap. Emitting exit code 42.")
+                sys.exit(42)
 
             if attempt_round < max_retries:
                 wait_round = base_wait_time * (2 ** attempt_round)

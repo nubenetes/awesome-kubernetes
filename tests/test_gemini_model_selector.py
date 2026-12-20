@@ -589,6 +589,61 @@ class TestGeminiRetryResilience(unittest.TestCase):
         self.assertNotIn("generationConfig", captured_payloads[1])
         self.assertIn("gemini-4-hydrogen", gemini_utils.NO_THINKING_CONFIG_MODELS)
 
+    def test_spend_cap_429_fails_fast_with_exit_42_without_sleep(self):
+        calls = []
+        sleeps = []
+
+        class _FakeResp:
+            def __init__(self, code, payload):
+                self.status_code = code
+                self._payload = payload
+                self.text = json.dumps(payload)
+
+            def json(self):
+                return self._payload
+
+        class _FakeClient:
+            async def __aenter__(self):
+                return self
+
+            async def __aexit__(self, *args):
+                return False
+
+            async def post(self, url, **kwargs):
+                calls.append(url)
+                return _FakeResp(
+                    429,
+                    {"error": {"code": 429, "message": "Your project has exceeded its monthly spending cap. Please go to AI Studio."}},
+                )
+
+        async def _fake_sleep(secs):
+            sleeps.append(secs)
+
+        async def _fake_discover():
+            return ["gemini-2.5-flash", "gemini-2.5-flash-lite"]
+
+        self.assertTrue(gemini_utils._is_spend_cap_429("Your project has exceeded its monthly spending cap."))
+        self.assertTrue(gemini_utils._is_spend_cap_429("Project spend cap reached"))
+        self.assertFalse(gemini_utils._is_spend_cap_429("Quota exceeded for requests per minute"))
+
+        gemini_utils.EXHAUSTED_SPEND_CAP_KEYS.clear()
+        gemini_utils.THROTTLED_MODELS.clear()
+        try:
+            with patch.dict(os.environ, {"GEMINI_FREE_FIRST": "false", "MOCK_AI": "false"}), \
+                 patch.object(gemini_utils, "GEMINI_API_KEYS", ["paid_k1"]), \
+                 patch.object(gemini_utils, "GEMINI_API_KEYS_DATA", [{"key": "paid_k1", "type": "PAY-AS-YOU-GO", "label": "Paid"}]), \
+                 patch.object(gemini_utils, "discover_optimal_models", side_effect=_fake_discover), \
+                 patch("src.gemini_utils.httpx.AsyncClient", return_value=_FakeClient()), \
+                 patch("src.gemini_utils.asyncio.sleep", side_effect=_fake_sleep):
+                with self.assertRaises(SystemExit) as cm:
+                    asyncio.run(call_gemini_with_retry("hello", response_format="json", prefer_flash=True, role="Curator"))
+            self.assertEqual(cm.exception.code, 42)
+            self.assertEqual(len(calls), 1)
+            self.assertEqual(len(sleeps), 0)
+        finally:
+            gemini_utils.EXHAUSTED_SPEND_CAP_KEYS.clear()
+            gemini_utils.THROTTLED_MODELS.clear()
+
 
 if __name__ == "__main__":
     unittest.main()
