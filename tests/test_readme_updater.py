@@ -1,5 +1,6 @@
 import os
 import re
+import subprocess
 import unittest
 
 from src.readme_updater import (
@@ -192,7 +193,17 @@ class TestReadmeUpdaterPillars(unittest.TestCase):
                     missing_workflows.append((i, wf))
         self.assertEqual(missing_workflows, [], f"Missing workflow URLs: {missing_workflows}")
 
-        # 4. All relative local file links exist on disk
+        # 4. All relative local file links exist on disk and are git-tracked
+        tracked_files = set()
+        tracked_dirs = set()
+        if os.path.isdir(".git"):
+            git_out = subprocess.check_output(["git", "ls-files"], text=True)
+            tracked_files = set(git_out.splitlines())
+            for path in tracked_files:
+                parts = path.split("/")
+                for idx in range(1, len(parts)):
+                    tracked_dirs.add("/".join(parts[:idx]))
+
         broken_files = []
         in_code = False
         for i, line in enumerate(lines, 1):
@@ -205,9 +216,12 @@ class TestReadmeUpdaterPillars(unittest.TestCase):
                 target = m.group(2).strip()
                 if target.startswith(("http://", "https://", "mailto:", "#")) or target == "URL":
                     continue
-                if not os.path.exists(target):
+                norm = target.rstrip("/")
+                exists = os.path.exists(target)
+                tracked_ok = (not tracked_files) or (norm in tracked_files) or (norm in tracked_dirs)
+                if not exists or not tracked_ok:
                     broken_files.append((i, m.group(0)))
-        self.assertEqual(broken_files, [], f"Broken relative file links: {broken_files}")
+        self.assertEqual(broken_files, [], f"Broken or untracked relative file links: {broken_files}")
 
 
 if __name__ == "__main__":

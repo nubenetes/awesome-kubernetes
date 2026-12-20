@@ -1481,7 +1481,7 @@ Specifically optimized for core maintainers (e.g., **Chromebook Plus**):
 - **Agentic: Run Curation**: Executes [`src/main.py`](src/main.py) for local testing.
 
 ### 12.4. Recommended settings.json
-These are the recommended editor settings for [`.vscode/settings.json`](.vscode/settings.json).
+These are the recommended editor settings for `.vscode/settings.json`.
 
 ```json
 {
