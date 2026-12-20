@@ -5,6 +5,7 @@ on:
       - master
     paths:
       - 'v2-docs/**'
+      - 'docs/static/**'
       - 'mkdocs.yml'
       - 'v2-mkdocs.yml'
       - 'requirements.txt'
