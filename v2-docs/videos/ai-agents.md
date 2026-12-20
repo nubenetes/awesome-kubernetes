@@ -71,6 +71,31 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <div class="v2-video-card-actions"><a href="https://www.youtube.com/watch?v=p9GtEUdZAh8" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div>
 
+## AI Engineering and Career Architecture
+
+<div id="playlist-PLelL9hvj6Tfo" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · [01/06] History of Modern AI: From Turing & Transformers to Production AI Engineering (18-Part Series)"
+    !!! info "Architectural Summary"
+        Flagship introduction tracing 76 years of AI (Turing, AI Winters, AlexNet, AlphaGo, all 8 Transformer authors, DeepSeek R1, Agents) leading into the 18-part Blueprint #76 masterclass on Software Engineer vs. AI Engineer vs. DevOps/SRE (AI Platform & AgentOps), +6% → +19% pay curve (USD & €), CI evals, OWASP guardrails, and EN/ES Deep Dive Podcasts.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLelL9hvj6Tfo" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLelL9hvj6Tfo" data-channel="nubenetes" data-format="playlist" data-duration-sec="-1" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">[01/06] History of Modern AI: From Turing & Transformers to Production AI Engineering (18-Part Series)</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease; z-index: 2;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-actions"><a href="https://www.youtube.com/watch?v=OoNCZa84c_E&amp;list=PLelL9hvj6Tfo" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div>
+
 ## Microsoft Foundry Hosted Agents on AKS
 
 <div id="playlist-PLTnJqweOdjPU" class="v2-video-anchor"></div>

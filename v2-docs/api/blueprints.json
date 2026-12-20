@@ -2094,7 +2094,15 @@
       "svg_count": 1,
       "deep_dive_url": "/ai-engineering/#architectural-blueprint-software-engineer-vs-ai-engineer-deterministic-code-vs-probabilistic-systems",
       "repo_urls": [],
-      "video_urls": [],
+      "video_urls": [
+        "/videos/#enterprise-ai-agents-agentic-sre",
+        "https://www.youtube.com/playlist?list=PLB-3xSV3dAoU",
+        "https://www.youtube.com/playlist?list=PLBMAtCXWYfZA",
+        "https://www.youtube.com/playlist?list=PLelL9hvj6Tfo",
+        "https://www.youtube.com/watch?v=OoNCZa84c_E&list=PLelL9hvj6Tfo",
+        "https://www.youtube.com/watch?v=aC5vmIZsG8c&list=PLelL9hvj6Tfo",
+        "https://www.youtube.com/watch?v=yuxX4ZqeO9s&list=PLelL9hvj6Tfo"
+      ],
       "clouds": [
         "Kubernetes & CNCF"
       ],

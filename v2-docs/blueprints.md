@@ -48,7 +48,7 @@ search:
 <button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">60</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">38</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="FinOps &amp; Strategy" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">FinOps &amp; Strategy</span><span class="v2-pill-count">9</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Has Companion Video" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">📺 Video Series</span><span class="v2-pill-count">6</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Has Companion Video" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">📺 Video Series</span><span class="v2-pill-count">7</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Has GitHub Repo" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">🐙 GitHub Repo</span><span class="v2-pill-count">5</span></button>
 </div>
 <div class="v2-filter-stats">
@@ -1136,7 +1136,7 @@ search:
 </div>
 </div>
 </article>
-<article class="nb-bp-card" data-track="7" data-tags="Kubernetes &amp; CNCF|Platform &amp; IaC|Kubernetes &amp; SRE|AI &amp; MLOps|Security &amp; Governance" data-svgs="/images/nubenetes_software_engineer_vs_ai_engineer.svg" data-bp-title="Career and Architecture Blueprint: Software Engineer vs. AI Engineer (Pay, Work, Evals, Guardrails and Stack)" data-deep-url="/ai-engineering/#architectural-blueprint-software-engineer-vs-ai-engineer-deterministic-code-vs-probabilistic-systems" data-search="Career and Architecture Blueprint: Software Engineer vs. AI Engineer (Pay, Work, Evals, Guardrails and Stack) Unfolded Analysis · 75% Shared Core · DevOps/SRE AI Platform · +6% Entry → +19% Staff Pay · Evals &amp; OWASP Guardrails · No PhD Software Engineers and AI Engineers share roughly 70–80% of the same engineering core (Python/TypeScript, APIs, databases, Docker/Kubernetes, CI/CD, security, and system design). The true boundary is deterministic code vs. probabilistic systems: AI... AI-Era Delivery, Methodologies and Engineering Roles Kubernetes &amp; CNCF Platform &amp; IaC Kubernetes &amp; SRE AI &amp; MLOps Security &amp; Governance">
+<article class="nb-bp-card" data-track="7" data-tags="Kubernetes &amp; CNCF|Platform &amp; IaC|Kubernetes &amp; SRE|AI &amp; MLOps|Security &amp; Governance|Has Companion Video" data-svgs="/images/nubenetes_software_engineer_vs_ai_engineer.svg" data-bp-title="Career and Architecture Blueprint: Software Engineer vs. AI Engineer (Pay, Work, Evals, Guardrails and Stack)" data-deep-url="/ai-engineering/#architectural-blueprint-software-engineer-vs-ai-engineer-deterministic-code-vs-probabilistic-systems" data-search="Career and Architecture Blueprint: Software Engineer vs. AI Engineer (Pay, Work, Evals, Guardrails and Stack) Unfolded Analysis · 75% Shared Core · DevOps/SRE AI Platform · +6% Entry → +19% Staff Pay · Evals &amp; OWASP Guardrails · No PhD Software Engineers and AI Engineers share roughly 70–80% of the same engineering core (Python/TypeScript, APIs, databases, Docker/Kubernetes, CI/CD, security, and system design). The true boundary is deterministic code vs. probabilistic systems: AI... AI-Era Delivery, Methodologies and Engineering Roles Kubernetes &amp; CNCF Platform &amp; IaC Kubernetes &amp; SRE AI &amp; MLOps Security &amp; Governance Has Companion Video">
 <a class="nb-bp-card__visual" href="/images/nubenetes_software_engineer_vs_ai_engineer.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: Career and Architecture Blueprint: Software Engineer vs. AI Engineer (Pay, Work, Evals, Guardrails and Stack)"><img class="nb-bp-card__img" src="/images/nubenetes_software_engineer_vs_ai_engineer.svg" alt="Career and Architecture Blueprint: Software Engineer vs. AI Engineer (Pay, Work, Evals, Guardrails and Stack)" loading="lazy" decoding="async" /></a>
 <div class="nb-bp-card__body">
 <div class="nb-bp-card__badges">
@@ -1147,6 +1147,7 @@ search:
 <div class="nb-bp-card__actions">
 <a class="nb-bp-card__action" href="/ai-engineering/#architectural-blueprint-software-engineer-vs-ai-engineer-deterministic-code-vs-probabilistic-systems">📖 Deep Dive</a>
 <a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_software_engineer_vs_ai_engineer.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+<a class="nb-bp-card__action" href="/videos/#enterprise-ai-agents-agentic-sre">📺 Series</a>
 </div>
 </div>
 </article>

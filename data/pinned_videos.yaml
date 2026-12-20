@@ -66,6 +66,20 @@ pinned_videos:
     language: "English"
     stars: 5
     ai_summary: "30-part architectural and business masterclass (8 deep dives + 4 Deep Dive Podcasts EN/ES + 18 Technical Shorts) covering Azure SRE Agent: executive ROI, 3 operating patterns, Review vs. Autonomous modes, Retained Operational Memory, micro-VM sandbox & VNet security, 5 extensibility primitives (Plugins, Subagents, Python, MCP, Hooks), Bicep IaC, Teams @mentions, AWS/GCP multicloud, the FinOps Plugin (18-section Dashboard, Decision Briefing, 7 slash commands, ARM MCP, read-only guardrails), and EUR AAU FinOps."
+  - id: OoNCZa84c_E
+    url: https://www.youtube.com/watch?v=OoNCZa84c_E&list=PLelL9hvj6Tfo
+    hub_href: /videos/#enterprise-ai-agents-agentic-sre
+    order: 5
+    spotlight_label: "History of Modern AI · SWE vs. AI Engineer"
+    badge: "INTRO · AI ENGINEERING"
+    company: "Nubenetes"
+    category: "AI and Future Operations"
+    technology: "AI Engineering and Career Architecture"
+    title: "[01/06] History of Modern AI: From Turing & Transformers to Production AI Engineering (18-Part Series)"
+    year: "2026"
+    language: "English"
+    stars: 5
+    ai_summary: "Flagship introduction tracing 76 years of AI (Turing, AI Winters, AlexNet, AlphaGo, all 8 Transformer authors, DeepSeek R1, Agents) leading into the 18-part Blueprint #76 masterclass on Software Engineer vs. AI Engineer vs. DevOps/SRE (AI Platform & AgentOps), +6% → +19% pay curve (USD & €), CI evals, OWASP guardrails, and EN/ES Deep Dive Podcasts."
 
 # Declarative pinned Shorts for the compact single-row Quick-Hit Shorts strip
 # directly below the 16:9 spotlight cards (remaining slots up to 5 auto-fill
