@@ -39,16 +39,18 @@
     *   [5.3. Architecture Comparison Matrix: V1 vs. V2](#53-architecture-comparison-matrix-v1-vs-v2)
     *   [5.4. The Incremental Elite Engine](#54-the-incremental-elite-engine)
     *   [5.5. Decoupled Knowledge Lifecycle (V2 Architecture)](#55-decoupled-knowledge-lifecycle-v2-architecture)
-    *   [5.6. Multi-Language Support Policy](#56-multi-language-support-policy)
+    *   [5.6. Dynamic YouTube Mosaic Engine](#56-dynamic-youtube-mosaic-engine)
+    *   [5.7. Multi-Language Support Policy](#57-multi-language-support-policy)
 6.  [6. The Unified Agentic Database (Coexistence Knowledge Graph)](#6-the-unified-agentic-database-coexistence-knowledge-graph)
-    *   [6.1. Database Components](#61-database-components)
+    *   [6.1. Database Components and SQLite Engine (Option 3 Coexistence)](#61-database-components-and-sqlite-engine-option-3-coexistence)
     *   [6.2. The 'Database-First' Reasoning Protocol (Zero-Redundancy)](#62-the-database-first-reasoning-protocol-zero-redundancy)
     *   [6.3. Database Lifecycle and Hygiene](#63-database-lifecycle-and-hygiene)
     *   [6.4. Multi-Format Synchronization Logic](#64-multi-format-synchronization-logic)
     *   [6.5. Dynamic AI Discovery and Optimization](#65-dynamic-ai-discovery-and-optimization)
-    *   [6.6. AI Intelligence and Observability (Transparency)](#66-ai-intelligence-and-observability-transparency)
-    *   [6.7. Platinum Operational Tier (2026 Standards)](#67-platinum-operational-tier-2026-standards)
-    *   [6.8. Platinum Capability Matrix](#68-platinum-capability-matrix)
+    *   [6.6. High-Fidelity Multimedia Extraction (Mandate 25)](#66-high-fidelity-multimedia-extraction-mandate-25)
+    *   [6.7. Critical Secrets and Environment Variables](#67-critical-secrets-and-environment-variables)
+    *   [6.8. Platinum Operational Tier (2026 Standards)](#68-platinum-operational-tier-2026-standards)
+    *   [6.9. Platinum Capability Matrix](#69-platinum-capability-matrix)
 7.  [7. AI Economic Architecture and Cost Analysis](#7-ai-economic-architecture-and-cost-analysis)
     *   [7.1. Comprehensive Economic Projections (2026 Inception)](#71-comprehensive-economic-projections-2026-inception)
     *   [7.2. Efficiency and Performance Metrics](#72-efficiency-and-performance-metrics)
@@ -83,9 +85,9 @@
     *   [13.4. Agentic AI Source Code](#134-agentic-ai-source-code)
 14. [14. Special Assets and Learning Paths](#14-special-assets-and-learning-paths)
     *   [14.1. Special Assets Management](#141-special-assets-management)
-    *   [14.2. O.Reilly-style Knowledge Architecture](#142-oreilly-style-knowledge-architecture)
+    *   [14.2. O'Reilly-style Knowledge Architecture](#142-oreilly-style-knowledge-architecture)
     *   [14.3. TOC and Structural Exceptions](#143-toc-and-structural-exceptions)
-    *   [14.4. Multimedia Series & Technical Video Shorts (YouTube)](#144-multimedia-series--technical-video-shorts-youtube)
+    *   [14.4. Multimedia Series and Technical Video Shorts (YouTube)](#144-multimedia-series-and-technical-video-shorts-youtube)
 15. [15. Licensing and Legal Disclaimer](#15-licensing-and-legal-disclaimer)
     *   [15.1. Repository License](#151-repository-license)
     *   [15.2. Content Ownership](#152-content-ownership)
@@ -101,17 +103,19 @@ Nubenetes is organized into a dual-edition knowledge engine (V1 Exhaustive Archi
 
 ```text
 awesome-kubernetes/
-├── 📁 v2-docs/                          # ⭐️ V2 AGENTIC ELITE PORTAL: High-impact, AI-curated reference guides
+├── 📁 v2-docs/                          # ⭐️ V2 AGENTIC ELITE PORTAL: High-impact, AI-curated reference guides (182 pages)
 │   ├── 📄 index.md                      # V2 Home Portal with search, category cards, and learning pathways
-│   ├── 📄 microservices.md              # Dedicated microservice architecture & patterns guide
-│   ├── 📁 videos/                       # Curated Cloud Native video hub (nubenetes.com/videos/)
-│   └── 📄 *.md                          # Specialized V2 technical guides (Kubernetes, SRE, GitOps, AI/LLMs)
+│   ├── 📄 blueprints.md                 # Visual Architecture Blueprints gallery (76 dark-slate SVG diagrams)
+│   ├── 📄 topic-map.md                  # Full category directory heatmap with per-category resource counts
+│   ├── 📁 videos/                       # Curated Cloud Native video hub (64 playlists at nubenetes.com/videos/)
+│   └── 📄 *.md                          # Specialized V2 technical guides (Kubernetes, SRE, GitOps, AI/LLMs, Sovereign Cloud)
 │
-├── 📁 docs/                             # 📚 V1 EXHAUSTIVE ARCHIVE: 162 specialized category files (>18,600 links)
+├── 📁 docs/                             # 📚 V1 EXHAUSTIVE ARCHIVE: 193 specialized category files (>21,800 links)
 │   ├── 📄 introduction.md               # Foundational cloud-native architecture & ecosystem concepts
 │   ├── 📄 kubernetes-*.md               # Deep-dive Kubernetes administration, security, networking, storage
-│   ├── 📄 devops-*.md                   # CI/CD, GitOps, IaC, and platform engineering references
-│   └── 📄 ai-agentic-*.md               # Agentic AI, Model Context Protocol (MCP), and LLMOps references
+│   ├── 📄 eu-cloud-*.md                 # European Sovereign Cloud & private data center field guides
+│   ├── 📄 neoclouds-*.md                # Global GPU AI Neoclouds & sovereign AI factory guides
+│   └── 📄 ai-*.md                       # AI Engineering, Agents/MCP (ai-agents-mcp.md), RAG/OKF, Enterprise AI
 │
 ├── 📁 src/                              # 🤖 AGENTIC AI ENGINE & AUTONOMOUS PIPELINES
 │   ├── 📄 main.py                       # Master orchestration core for ingestion, discovery, and evaluation
@@ -124,64 +128,69 @@ awesome-kubernetes/
 │   └── 📄 gemini_utils.py               # Google Gemini API integration, token rate limiting, and session tracking
 │
 ├── 📁 data/                             # 💾 CENTRALIZED KNOWLEDGE GRAPH & SYSTEM MEMORY
-│   ├── 📄 inventory.yaml                # Master database of all link metadata, tags, stars, and audit history
+│   ├── 📄 inventory.sql                 # Flat SQLite text dump (Git source of truth, 1 line per resource)
+│   ├── 📄 inventory.yaml                # Backward-compatible YAML mirror of link metadata, tags, stars, and history
+│   ├── 📄 pinned_videos.yaml            # Declarative registry of pinned V2 homepage Video Spotlight cards
 │   ├── 📄 special_assets.yaml           # Preserved foundational assets protected against automated deletion
 │   └── 📄 link_rules.yaml               # Curation policies, URL exclusions, and categorization rules
 │
-├── 📁 .github/workflows/                # ⚙️ AUTONOMOUS GITHUB ACTIONS WORKFLOWS (9-Stage Pipeline)
+├── 📁 .github/workflows/                # ⚙️ AUTONOMOUS GITHUB ACTIONS WORKFLOWS (17 Autonomous Workflows)
 │   ├── 📄 01.1.agentic_cron.yml         # Scheduled autonomous discovery & AI curation cron
 │   ├── 📄 02.2.agentic_v2_health.yml    # Continuous archive health & network validation
 │   ├── 📄 03.1.agentic_v2_metadata.yml  # Bi-weekly GitHub metrics & social proof synchronization
 │   ├── 📄 03.2.agentic_v2_ai.yml        # On-demand Gemini deep architectural analysis
 │   ├── 📄 04.1.agentic_v2_publish.yml   # Automatic V2 portal building & deployment pipeline
-│   ├── 📄 06.deploy_final.yml           # GitHub Pages dual-portal deployment (V1 Root / V2 Subdirectory)
+│   ├── 📄 06.deploy_final.yml           # GitHub Pages dual-portal deployment (V2 Root / V1 /v1/ Subdirectory)
 │   ├── 📄 07.1.pr_guardian.yml          # Stage 2 Safe PR Gatekeeper & Zero-Token Auto-Merger
-│   └── 📄 07.2.markdown_linter.yml      # Stage 1 Fork-Safe Read-Only PR Markdown Sandbox
+│   ├── 📄 07.2.markdown_linter.yml      # Stage 1 Fork-Safe Read-Only PR Markdown Sandbox
+│   ├── 📄 07.3.unit_tests.yml           # Automated unit test suite & README integrity invariants
+│   └── 📄 09.weekly_digest.yml          # Scheduled weekly AI Intelligence Digest builder
 │
 ├── 📄 AGENTS.md                         # 🤖 Universal cross-agent governance & PR Gatekeeper handbook
-├── 📄 GEMINI.md                         # 🧠 61 Curation mandates (runtime-ingested via mandate_ingestor.py)
+├── 📄 GEMINI.md                         # 🧠 62 Curation mandates (runtime-ingested via mandate_ingestor.py)
 ├── 📄 README.md                         # 📖 Master architecture blueprint, metrics, and technical governance
 ├── 📄 mkdocs.yml                        # MkDocs configuration for V1 Exhaustive Portal
 └── 📄 v2-mkdocs.yml                     # MkDocs Material configuration for V2 Elite Portal
 ```
 
-### ⚖ Dual-Edition Quick Decision Guide
+### Dual-Edition Quick Decision Guide
 
 | Need / Use Case | Recommended Edition | Path | Key Highlights |
 | :--- | :--- | :--- | :--- |
-| **Comprehensive Research & Deep Dives** | **V1: Exhaustive Archive** | [`docs/`](docs/) | 18,600+ links across 162 specialized categories, historical lineage, niche tools |
+| **Comprehensive Research & Deep Dives** | **V1: Exhaustive Archive** | [`docs/`](docs/) | 21,800+ links across 193 specialized categories, historical lineage, niche tools |
 | **Production Decisions & Rapid Curation** | **V2: Agentic Elite Portal** | [`v2-docs/`](v2-docs/) | AI-scored (Impact ≥ 3.5), deduplicated, maturity badges, zero abandonware |
-| **Video Learning & Guided Visual Tours** | **V2 Video Hub** | [`v2-docs/videos/index.md`](v2-docs/videos/index.md) | O'Reilly-style learning paths, yt-dlp enriched transcripts, categorized playlists |
+| **Visual Architecture Blueprints** | **Blueprints Gallery** | [`v2-docs/blueprints.md`](v2-docs/blueprints.md) | 76 original dark-slate SVG architecture blueprints and decision matrices across 7 tracks |
+| **Video Learning & Guided Visual Tours** | **V2 Video Hub** | [`v2-docs/videos/index.md`](v2-docs/videos/index.md) | 64 curated playlists, O'Reilly-style learning paths, yt-dlp enriched metadata |
 | **Automated Knowledge Pipeline** | **Agentic Source Code** | [`src/`](src/) | Python 3.11+ agentic engine leveraging Google Gemini and Model Context Protocol (MCP) |
 
 ---
 <a id="ai-video-shorts"></a>
 ## AI-Generated Technical Video Shorts (YouTube Series)
 
-This repository is accompanied by an educational video series synthesized with **Gemini NotebookLM** based directly on the architectural patterns, agentic curation engine, and cloud-native insights from this project. All technical shorts are freely accessible on YouTube on the [**@nubenetes**](https://youtube.com/@nubenetes) channel and indexed in the [Nubenetes Video Hub (`nubenetes.com/videos/`)](https://nubenetes.com/videos/).
+This repository is accompanied by an educational video series synthesized with **Gemini NotebookLM** based directly on the architectural patterns, agentic curation engine, and cloud-native insights from this project. All technical shorts and **64 curated architectural playlists** are freely accessible on YouTube on the [**@nubenetes**](https://youtube.com/@nubenetes) channel and indexed in the [Nubenetes Video Hub (`nubenetes.com/videos/`)](https://nubenetes.com/videos/).
 
 > [!NOTE]
 > **Multilingual Learning Experience**:  
 > Content features native spoken audio in **English 🇺🇸**, with automated YouTube closed captions (CC) translated into **Spanish 🇪🇸 and 20+ languages** for global engineering teams.
 
-### ⚡ Video Shorts Matrix
+### Video Shorts Matrix
 
 | # | Short Title | Architectural Domain & Focus | Duration | Action |
 |:---:|:---|:---|:---:|:---:|
 | **01** | [How MCP Makes AI Agents Autonomous](https://www.youtube.com/shorts/paAVbwHZ_M8) | **Agentic AI & MCP**<br/>Standardized client-server protocol bridging LLMs to cluster state | `1:25` | [▶️ Watch](https://www.youtube.com/shorts/paAVbwHZ_M8) |
 | **02** | [How GitOps Enforces Cluster Reality](https://www.youtube.com/shorts/VOK9iDu374c) | **GitOps & Reconciliation**<br/>Continuous loops (ArgoCD/Flux) eliminating drift vs push CI/CD | `1:20` | [▶️ Watch](https://www.youtube.com/shorts/VOK9iDu374c) |
-| **03** | [The Ultimate Cloud Native Compass for 2026](https://www.youtube.com/shorts/QnIVrw5RY4c) | **CNCF Navigation**<br/>4 curation pillars filtering chaos and hype across 18,600+ resources | `1:24` | [▶️ Watch](https://www.youtube.com/shorts/QnIVrw5RY4c) |
+| **03** | [The Ultimate Cloud Native Compass for 2026](https://www.youtube.com/shorts/QnIVrw5RY4c) | **CNCF Navigation**<br/>4 curation pillars filtering chaos and hype across 21,800+ resources | `1:24` | [▶️ Watch](https://www.youtube.com/shorts/QnIVrw5RY4c) |
 | **04** | [How Nubenetes V2 Maps the Cloud Native Future](https://www.youtube.com/shorts/8jyMWC0uHwU) | **Dual-Edition Architecture**<br/>Evolution from V1 archive to V2 high-density decision matrix | `1:14` | [▶️ Watch](https://www.youtube.com/shorts/8jyMWC0uHwU) |
 | **05** | [How Nubenetes V2 Curates the Cloud](https://www.youtube.com/shorts/1i5zU-_4WoQ) | **Autonomous Orchestration**<br/>Multi-agent pipelines checking licenses, commit velocity & rot | `1:19` | [▶️ Watch](https://www.youtube.com/shorts/1i5zU-_4WoQ) |
 | **06** | [Top Cloud Native Trends Dominating 2026](https://www.youtube.com/shorts/idbx4gdRxng) | **Emerging 2026 Paradigms**<br/>Inner-loop dev (Mirrord), FinOps, eBPF & AI self-healing operators | `1:16` | [▶️ Watch](https://www.youtube.com/shorts/idbx4gdRxng) |
 
-*For complete descriptions, technical outlines, and direct studio links, see [Section 14.4: Multimedia Series & Technical Video Shorts](#144-multimedia-series--technical-video-shorts-youtube).*
+*For complete descriptions, technical outlines, and direct links, see [Section 14.4: Multimedia Series and Technical Video Shorts](#144-multimedia-series-and-technical-video-shorts-youtube).*
 
 ---
 ## 1. Introduction and Motivation
 
 ### 1.1. Origins
-Nubenetes was born in 2018 during a large-scale Cloud Native consultancy project for the **BMW IT-Zentrum in Munich**, led by an international **Deloitte** team with members from **Germany, Spain, Poland, Albany, Bulgaria, and Portugal**. The project involved building a **self-service developer platform** (BMW ConnectedDrive) with high standards of automation, GitOps patterns, and continuous improvement.
+Nubenetes was born in 2018 during a large-scale Cloud Native consultancy project for the **BMW IT-Zentrum in Munich**, led by an international **Deloitte** team with members from **Germany, Spain, Poland, Albania, Bulgaria, and Portugal**. The project involved building a **self-service developer platform** (BMW ConnectedDrive) with high standards of automation, GitOps patterns, and continuous improvement.
 
 The author of Nubenetes participated as a **contractor for Deloitte Spain**, being an employee of the consultancy **Panel Sistemas Informáticos S.L. (Madrid)**. The project featured international coordination from Munich, remote work, and regular flights between Madrid and Munich to ensure technical alignment and industrial-grade quality.
 
@@ -348,7 +357,7 @@ pie title Nubenetes Major Ecosystem Pillars
 <!-- PILLAR_SUMMARY_END -->
 
 #### 2.4.2. Global Linguistic Diversity
-Reflecting Nubenetes' mission of global access while maintaining technical English as the primary interface.
+Reflecting Nubenetes' mission of global access while maintaining technical English as the primary interface *(estimated linguistic distribution per Mandate 10)*.
 
 <!-- SUB_ECO_CHART_START -->
 ```mermaid
@@ -405,22 +414,22 @@ graph TD
     subgraph "Phase 1: Discovery & Rescue"
         A["X.com / RSS Feeds"] --> B["Agentic Discoverer"]
         B --> C{"Health Pulse"}
-        C -- "Dead" --> D["MCP Web<br>Grounding"]
+        C -- "Dead" --> D["MCP Web<br/>Grounding"]
         D -- "Rescued" --> E["Unified Inventory"]
         C -- "Alive" --> E
     end
 
     subgraph "Phase 2: Intelligent Optimization"
-        E --> F["Gemini AI<br>Curation"]
-        F --> G["V2 Elite<br>Selection"]
+        E --> F["Gemini AI<br/>Curation"]
+        F --> G["V2 Elite<br/>Selection"]
         G --> H["Maturity Tagging"]
     end
 
     subgraph "Phase 3: Hardened CI/CD"
-        H --> I["Concurrency<br>Guard"]
-        I --> J["[skip ci]<br>Loop Prevention"]
-        J --> K["Dependency &<br>Playwright Caching"]
-        K --> L["Native GH Pages<br>Deployment"]
+        H --> I["Concurrency<br/>Guard"]
+        I --> J["[skip ci]<br/>Loop Prevention"]
+        J --> K["Dependency &<br/>Playwright Caching"]
+        K --> L["Native GH Pages<br/>Deployment"]
     end
 
     style I fill:#f96,stroke:#333,stroke-width:2px
@@ -462,11 +471,11 @@ Nubenetes partitions AI Agent tasks between the automated cloud pipeline and loc
 
 ```mermaid
 graph TD
-    A["awesome-kubernetes Repository"] --> B["GEMINI.md<br>(Curation and Data Mandates)"]
-    A --> C[".gemini/skills/<br>awesome-kubernetes-ops/SKILL.md<br>(Local Dev Operations Guide)"]
+    A["awesome-kubernetes Repository"] --> B["GEMINI.md<br/>(Curation and Data Mandates)"]
+    A --> C[".gemini/skills/<br/>awesome-kubernetes-ops/SKILL.md<br/>(Local Dev Operations Guide)"]
 
-    B --> D["Cloud Automation<br>(GitHub Actions runner)"]
-    B --> E["Local Workspace<br>(Antigravity Coding Session)"]
+    B --> D["Cloud Automation<br/>(GitHub Actions runner)"]
+    B --> E["Local Workspace<br/>(Antigravity Coding Session)"]
     
     C --> E
     style C fill:#f9f,stroke:#333,stroke-width:2px
@@ -491,15 +500,13 @@ Nubenetes operates with two distinct editions to serve different engineering nee
 
 ### 5.1. V1: The Exhaustive Archive
 - **Purpose:** Preservation of all technical knowledge since 2018.
-- **SEO Guard:** Deployed at the domain root (`/`) to preserve 6+ years of historical backlinks and deep-links.
-- **Fallback Access:** Also available at [nubenetes.com/v1/](https://nubenetes.com/v1).
+- **Deployment:** Full V1 Archive published at [nubenetes.com/v1/](https://nubenetes.com/v1/), while V1-only pages not present in V2 remain accessible at the domain root (`/`) as fallbacks to preserve historical backlinks and deep-links.
 - **Source of Truth:** The `docs/` directory.
 - **YouTube Mosaic:** Kept as a flat, historically ordered list of channel logos (11 per row) using simple inline width styling (`{: style="width:7%"}`). Newly added channels are appended at the end of this list.
 
 ### 5.2. V2: The Agentic Elite Edition
 - **Purpose:** A high-density, enterprise-grade portal for the modern Cloud Native ecosystem (2026 and beyond).
-- **Default Experience:** Deployed at `/v2/`.
-- **Root Redirection:** The root `index.html` automatically redirects human visitors to this portal.
+- **Default Experience:** Deployed directly at the domain root (`/`) via `06.deploy_final.yml` (overriding matching V1 paths while keeping non-V2 V1 pages as root fallbacks).
 - **Algorithm:** Uses the **Incremental Elite Engine** to select and classify top-tier resources.
 - **Aesthetic:** "Cyber Cloud" styling (pure black backgrounds, neon cyan accents, advanced glassmorphism).
 - **YouTube Mosaic:** Organized as a categorized dashboard grouped into custom border-outlined cards with neon colors, class hooks (`.channel-logo`), and optimized image properties (`width: 48px; height: 48px`).
@@ -513,7 +520,7 @@ Nubenetes operates with two distinct editions to serve different engineering nee
 - **Semantic Cross-Linking:** The portal autonomously identifies and links related categories within the same strategic dimension (e.g., suggesting `Flux` when reading about `Argo`), creating a cohesive **Industrial Knowledge Graph**. Additionally, **cross-dimension "See Also" links** connect pages that share technical tags across different dimensions.
 - **Executive Context**: Every strategic dimension features an AI-generated **State-of-the-Art Introduction** providing high-level architectural context and industry direction before the link listings.
 - **Source of Truth:** The `v2-docs/` directory (Derived from V1).
-- **Deployment:** [nubenetes.com/v2/](https://nubenetes.com/v2)
+- **Deployment:** [nubenetes.com](https://nubenetes.com/)
 
 #### V2 Intelligence Digest (June 2026)
 The V2 portal includes an **AI-powered Intelligence Digest** system that surfaces the most relevant resources from the last 3, 6, and 12 months across **26 curated categories**:
@@ -528,7 +535,7 @@ The V2 portal includes an **AI-powered Intelligence Digest** system that surface
 **Key features:**
 - **Trending Now** cards on the index page with the top cross-category items ranked by Gemini AI
 - **Dedicated digest pages** (`tech-digest.md`, `industry-digest.md`) with tabbed 3/6/12 month views
-- **Temporal tracking** via `discovered_at` field on all 18,000+ inventory entries
+- **Temporal tracking** via `discovered_at` field on all 21,800+ inventory entries
 - **Company & geo-region classification** extracted by Gemini during ingestion for industry digest
 - **Automatic staleness detection**: entries enriched >6 months ago are re-evaluated by AI (`last_ai_eval`)
 
@@ -544,7 +551,7 @@ The V2 portal includes an **AI-powered Intelligence Digest** system that surface
 - **Stale Health Re-check**: Online entries older than 30 days are automatically re-validated instead of being skipped.
 
 #### V2 MkDocs Material Enhancements (June 2026)
-- **Instant Navigation** with prefetch for SPA-like experience across 140+ pages
+- **Instant Navigation** with prefetch for SPA-like experience across 180+ pages
 - **Breadcrumbs** (`navigation.path`) for orientation in deep category hierarchies
 - **Announcement Bar** promoting the Intelligence Digest
 - **Tags Plugin** for native clickable cross-page tag navigation
@@ -793,7 +800,7 @@ graph TD
 - **Parked Domain Detection**: AI-driven content inspection identifies expired domains marked as `DEAD` even if they return an HTTP 200.
 - **Auto-Redirect Fix (Canonical Updates)**: Updates Markdown files with the final **Canonical URL** detected during health checks.
 - **Database Garbage Collection (GC)**: A bi-monthly pruning process identifies orphaned metadata in [`data/inventory.yaml`](data/inventory.yaml).
-- **Maturity Audit Log**: Every evaluation cycle tracks promotions in a public **Audit Log** ([`v2-docs/audit-log.md`](v2-docs/audit-log.md)).
+- **Maturity Audit Tracking**: Evaluation cycles record promotions and metadata changes directly inside `data/inventory.yaml` and PR audit summaries.
 - **Exhaustive Initialization (Cold-Start)**: Supports a `FORCE_FULL_CHECK` mechanism to bypass all local caches.
 
 ### 6.4. Multi-Format Synchronization Logic
@@ -811,18 +818,19 @@ To eliminate configuration overhead and ensure Nubenetes always utilizes the fro
 5.  **Smart AI Batching (High-Speed Processing)**: Groups up to **10 resources into a single AI prompt** to reduce total calls by 90%.
 6.  **Pre-Flight Local Caching**: Performs an autonomous look-up in [`data/inventory.yaml`](data/inventory.yaml) before any AI operation.
 
-### 6.7. High-Fidelity Multimedia Extraction (Mandate 25)
+### 6.6. High-Fidelity Multimedia Extraction (Mandate 25)
 Nubenetes utilizes a production-grade **4-Tier Extraction Hierarchy** to ensure technical videos are curated with absolute fidelity to their original intent:
 1.  **Tier 1: YouTube Data API v3 (Official)**: Guaranteed extraction of official titles and descriptions via Google Cloud endpoints (0% bot-detection failure).
 2.  **Tier 2: Robust Extraction (yt-dlp)**: Secondary layer for extracting deep metadata and **official transcripts** when API keys are unavailable or restricted.
 3.  **Tier 2.5: Standard Metadata (httpx)**: Minimalist HTML scraping fallback for rapid pre-verification of link existence.
 4.  **Tier 3: Gemini Pro Grounding (Search)**: If previous tiers return generic platform data (e.g., "YouTube"), the system triggers a **Gemini Pro Search Audit** to locate verified technical details from the live web.
 
-### 6.8. Critical Secrets and Environment Variables
+### 6.7. Critical Secrets and Environment Variables
 
 | Secret Name | Purpose | Technical Requirement |
 | :--- | :--- | :--- |
-| `GEMINI_API_KEY_1` | Primary AI Engine | Gemini 1.5 Pro/Flash access. |
+| `GEMINI_API_KEY_1` | Primary AI Engine | Gemini 2.5 Flash / Lite / Pro PAYG API access. |
+| `GEMINI_FREE_PR_KEY` | Free-Tier AI Cascade | Free-tier Google AI Studio key for €0.00-first triage and PR checks. |
 | `YOUTUBE_API_KEY` | Official YouTube Metadata | Data API v3 access (Required for Mandate 25). |
 | `GH_TOKEN` | Repository Operations | PR creation and branch management. |
 
@@ -834,16 +842,16 @@ Nubenetes utilizes a production-grade **4-Tier Extraction Hierarchy** to ensure 
 - **Visual AI Dashboard**: Real-time metrics in `report.html` on AI performance and quota management.
 - **Multimedia High-Fidelity Synthesis (YouTube)**: All technical videos in the ecosystem (V1 and V2) are enriched by extracting real-time metadata (titles and descriptions) directly from the source. This raw context is synthesized by Gemini into high-density architectural summaries, ensuring that Nubenetes reflects the original technical intent of the authors.
 
-### 6.7. Platinum Operational Tier (2026 Standards)
+### 6.8. Platinum Operational Tier (2026 Standards)
 The "Platinum" tier represents the highest level of autonomous maintenance, focusing on industrial-grade safety, legal compliance, and real-time infrastructure synchronization.
 
 #### Legal and Compliance Guard
 - **License Integrity Monitoring**: The [Safety Guard](src/safety_guard.py) scans all repository links for license changes.
 - **Restrictive License Alerting**: Immediate detection of transitions to non-free licenses (e.g., BSL, SSPL).
-- **Compliance Dashboard**: Every PR includes a statistical summary of the ecosystem's license distribution to protect Open Source integrity (Mandate 33).
+- **Compliance Dashboard**: Every PR includes a statistical summary of the ecosystem's license distribution to protect Open Source integrity (Mandate 37).
 
 #### Advanced Safety and Standard Hardening
-- **Structural Integrity Audit**: [Safety Guard](src/safety_guard.py) enforces [Mandate 30](GEMINI.md) by blocking ampersands (`&`) and emojis in section titles to ensure cross-platform rendering.
+- **Structural Integrity Audit**: [Safety Guard](src/safety_guard.py) enforces [Mandate 32](GEMINI.md) by blocking ampersands (`&`) and emojis in section titles to ensure cross-platform rendering.
 - **Anchor & TOC Validation**: Verifies that Table of Contents links point to valid, strictly lowercase anchors.
 - **Rendering Risk Detection**: Ensures HTML blocks like `<center markdown="1">` include the mandatory `markdown="1"` attribute ([Mandate 19](GEMINI.md)).
 
@@ -852,9 +860,9 @@ The "Platinum" tier represents the highest level of autonomous maintenance, focu
 
 #### Reputation Pulse (Vaporware Filter)
 - **Community-Based Vetting**: The [Curation Engine](src/agentic_curator.py) utilizes **Google Search Grounding** to cross-reference new tools with platforms like Reddit and Hacker News.
-- **Suspicious Tool Labeling**: Autonomously penalizes and labels projects reported as abandoned or unstable as `[SUSPICIOUS]` in the [Global Inventory](data/inventory.yaml) ([Mandate 32](GEMINI.md)).
+- **Suspicious Tool Labeling**: Autonomously penalizes and labels projects reported as abandoned or unstable as `[SUSPICIOUS]` in the [Global Inventory](data/inventory.yaml) ([Mandate 36](GEMINI.md)).
 
-### 6.8. Platinum Capability Matrix
+### 6.9. Platinum Capability Matrix
 The following matrix details the operational jump from standard automation to the Platinum Agentic Tier:
 
 | # | Capability | Standard Automation | Platinum Agentic Tier (2026) |
@@ -874,10 +882,10 @@ The following matrix details the operational jump from standard automation to th
 graph TD
     A["Curation Source (YAML)"] --> B["[Mandate 11]<br/>UI Auto-Sync"]
     B --> C["GitHub Actions<br/>Interface"]
-    D["Discovery Engine"] --> E["[Mandate 32]<br/>Reputation Grounding"]
+    D["Discovery Engine"] --> E["[Mandate 36]<br/>Reputation Grounding"]
     E --> F["Vaporware Filtering"]
     F --> G["Global Inventory"]
-    G --> H["[Mandate 33]<br/>License Dashboard"]
+    G --> H["[Mandate 37]<br/>License Dashboard"]
     H --> I["PR Platinum Audit<br/>Report"]
 ```
 
@@ -904,7 +912,7 @@ Cost per automated workflow run on the `master` trunk branch (post-December 2026
 | :--- | :--- | :---: | :--- | :---: |
 | **Monthly Agentic Curation (`01.1`)** | 1/month | Up to 150 | Free-First (GitHub Models / Free Key) -> `gemini-2.5-flash` / `lite` | **€0.00–€0.12** (Hard cap **€1.00**) |
 | **Weekly Intelligence Digest (`09`)** | 1/week | Incremental | Free-First -> `gemini-2.5-flash` | **€0.00–€0.04** (Hard cap **€0.25**) |
-| **Quarterly Link Cleaner (`02.1`)** | 1/quarter | 17,000+ health | Local Cache + `gemini-2.5-flash` (capped rescue) | **€0.00–€0.20** (Hard cap **€0.75**) |
+| **Quarterly Link Cleaner (`02.1`)** | 1/quarter | 21,800+ health | Local Cache + `gemini-2.5-flash` (capped rescue) | **€0.00–€0.20** (Hard cap **€0.75**) |
 | **V2 Elite Sync (`04.1` / `04.2`)** | Per merge | Derived V2 | Deterministic `--render-only` | **€0.00** (Zero AI tokens) |
 | **Safe PR Gatekeeper (`07.1`)** | Per PR event | 1-3 | GitHub Models / `GEMINI_FREE_PR_KEY` | **€0.00** |
 
@@ -920,7 +928,7 @@ Projected monthly budget for 24/7 autonomous maintenance with December 2026 FinO
 ### 7.2. Efficiency and Performance Metrics
 Achieves **>90% cost reduction** compared to full-Pro architectures and restores the **30-minute execution standard** by utilizing the **Zero-Redundancy Pipeline**, multi-tier caching, global concurrency semaphores, and structured batching.
 
-- **Zero-Redundancy**: Bypasses 15k+ network checks by trusting the validated health status in the inventory.
+- **Zero-Redundancy**: Bypasses 21k+ network checks by trusting the validated health status in the inventory.
 - **Fast-Track AI**: Increases throughput by 5x (Batch 25 vs 10) and reduces latency by >80% for resources with existing metadata by disabling AI grounding.
 
 <!-- EFFICIENCY_CHART_START -->
@@ -993,8 +1001,8 @@ graph TD
 
 ### 7.6. Strategic Benefits
 - **Incremental Self-Correction**: Reparation of historical precision errors.
-- **Content-URL Precision Standard (Mandate 31)**: AI detects generic redirects and triggers the Rescue Protocol.
-- **Universal Title and TOC Standards (Mandate 30)**: programmatically sanitized section titles and indices.
+- **Content-URL Precision Standard (Mandate 35)**: AI detects generic redirects and triggers the Rescue Protocol.
+- **Universal Title and TOC Standards (Mandate 32)**: programmatically sanitized section titles and indices.
 - **Platinum Lifecycle Management**: Advanced data engineering including **SHA256 Content Fingerprinting**, **Health Reliability Scoring**, and **Source Provenance Tracking**.
 - **Deep Semantic Deduplication**: Consolidates technical projects into **Authoritative Super-Entries** with `aliases`.
 - **VIP Status Inheritance**: Critical project links inherit protected status during consolidation.
@@ -1006,7 +1014,7 @@ graph TD
 - **Zero-to-Hero Learning Paths**: V2 resources systematically grouped by complexity level.
 - **Special Assets Preservation**: High-value documents undergo high-precision semantic grouping in V1 and exhaustive inclusion in V2.
 - **Linguistic Diversity and Global Access**: V1 preserves native language descriptions, while the V2 Portal provides professional English summaries and language tagging.
-- **License & Compliance Guard**: Automated monitoring of repository licenses (Mandate 33). Transitions to restrictive models trigger penalties and review flags.
+- **License & Compliance Guard**: Automated monitoring of repository licenses (Mandate 37). Transitions to restrictive models trigger penalties and review flags.
 - **Social Proof & Reputation Filter**: Real-time community vetting (Reddit, Hacker News) to eliminate unstable tools or "vaporware".
 
 ### 7.7. December 2026 FinOps Overhaul: Incident Audit, Cost Controls, and Active Configuration
@@ -1112,7 +1120,7 @@ The heart of the new Nubenetes is a suite of AI Agents that operate on our `mast
     - **Transparency:** Provides detailed, real-time unbuffered logging of all cleaning operations.
 4.  **DebatePanelEngine ([`src/v2_debate.py`](src/v2_debate.py))**:
     - **Fast-Pass screening (Recommendation #3)**: Runs a single Flash model call at start; clear-cut cases bypass the full panel debate immediately.
-    - **Persona-based Evaluation**: Coordinates specialized expert opinions (Security Architect, SRE, and AI Engineer personas) for borderline cases (initial scores in `[60, 75]`).
+    - **Persona-based Evaluation**: Coordinates specialized expert opinions (Security Architect, SRE, and AI Engineer personas) for borderline cases (initial scores in `[76, 82]`).
     - **Consensus Resolution**: Resolves high score-divergences (>= 15 points) using a round-robin debate structure.
     - **Auto-Corrective Memory**: Appends resolution logs to `src/memory/health_learning.json` for persistent, few-shot alignment.
 5.  **Resilient Architecture Core**:
@@ -1144,10 +1152,10 @@ To eliminate individual LLM rating bias, resolve borderline cases, and prevent a
 ```mermaid
 graph TD
     A["New Resource Found"] --> FP["Fast-Pass Evaluator<br/>(Flash)"]
-    FP -->|Confident Score Outside 60-75| G["Accept /<br/>Reject Directly"]
-    FP -->|Borderline Score 60-75| B["Persona 1:<br/>Security Architect"]
-    FP -->|Borderline Score 60-75| C["Persona 2:<br/>Cloud Native SRE"]
-    FP -->|Borderline Score 60-75| D["Persona 3:<br/>AI Platform Engineer"]
+    FP -->|Confident Score Outside 76-82| G["Accept /<br/>Reject Directly"]
+    FP -->|Borderline Score 76-82| B["Persona 1:<br/>Security Architect"]
+    FP -->|Borderline Score 76-82| C["Persona 2:<br/>Cloud Native SRE"]
+    FP -->|Borderline Score 76-82| D["Persona 3:<br/>AI Platform Engineer"]
     B --> E["Independent Expert<br/>Evaluations"]
     C --> E
     D --> E
@@ -1167,8 +1175,8 @@ The panel consists of three distinct virtual expert roles, each prompting Gemini
 
 #### 8.3.2. Protocol Execution Flow
 The debate protocol executes in the following phases:
-1.  **Fast-Pass Screening**: A single-call evaluator rates the resource. If the rating is highly confident (score $\le 59$ or $\ge 76$), it bypasses the expert panel entirely.
-2.  **Expert Evaluation (Borderline Cases)**: If the screening rating is borderline (`[60, 75]`), the three expert personas (Security, SRE, and AI/Developer DX) independently evaluate the resource (using Google Search Grounding to check the live state of the project). They assign an architectural impact score (0–100) and write a 1–2 sentence justification.
+1.  **Fast-Pass Screening**: A single-call evaluator rates the resource. If the rating is highly confident (score $\le 75$ or $\ge 83$), it bypasses the expert panel entirely.
+2.  **Expert Evaluation (Borderline Cases)**: If the screening rating is borderline (`[76, 82]`), the three expert personas (Security, SRE, and AI/Developer DX) independently evaluate the resource (using Google Search Grounding to check the live state of the project). They assign an architectural impact score (0–100) and write a 1–2 sentence justification.
 3.  **Divergence Assessment and Rebuttal**: If the difference between the highest and lowest assigned scores is **$\ge 15$ points**, a debate round is triggered. Each expert receives the scores and justifications of their peers and is asked to defend or revise their score in a rebuttal round.
 4.  **Consensus and Synthesis**: The final consensus score is the average of the revised scores of the three personas. A curation synthesis agent compiles the justifications and rebuttals, generating a refined, high-density technical summary (2–5 sentences) and selecting precise ecosystem tags (e.g., `[DE FACTO STANDARD]`, `[ENTERPRISE-STABLE]`, `[EMERGING]`).
 
@@ -1188,26 +1196,28 @@ Maintainers can manually trigger and tune workflows via the GitHub Actions UI. T
 
 | # | Phase / Category | Workflow | Primary Manual Flags | Default | Technical Effect |
 | :---: | :--- | :--- | :--- | :---: | :--- |
-| **01** | **Discovery** | [**01.1. Automated Agentic Curation**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/01.1.agentic_cron.yml) | `historical_mode` | ==TRUE== | Processes all discovery sources (ignores 30-day window). |
-| | | | `include_*` | ==TRUE== | Toggles specific topics (k8s, cloud, ai, etc.). |
-| | | [**01.2. Backup-based Curation**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/agentic_backup.yml) | `historical_mode` | ==TRUE== | Ignores time windows for static file processing. |
-| **02** | **Integrity** | [**02.1. Intelligent Link Cleaner**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/intelligent_link_cleaner.yml) | `force_full_check` | ==FALSE== | Bypasses cache for global archive auditing. |
-| | | [**02.2. V2 Health Monitor**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/agentic_v2_health.yml) | `force_full_check` | ==FALSE== | Bypasses 21-day health cache (Live HTTP Check). |
-| | | | `restore_cache` | ==FALSE== | Restores inventory from GHA cache. |
-| **03** | **Enrichment** | [**03.1. V2 Metadata Engine**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/agentic_v2_metadata.yml) | `enrich_metadata` | ==TRUE== | Fetches fresh stars/licenses from GitHub API. |
-| | | | `restore_cache` | ==FALSE== | Restores inventory from GHA cache. |
-| | | [**03.2. V2 AI Curator**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/agentic_v2_ai.yml) | `force_reevaluate` | ==FALSE== | Bypasses AI summary cache (Full Gemini Re-run). |
-| | | | `restore_cache` | ==FALSE== | Restores inventory from GHA cache. |
-| | | [**03.3. V2 Video Hub Builder**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/agentic_v2_videos.yml) | `restore_cache` | ==FALSE== | Restores inventory from GHA cache. |
-| | | | `force_enrich` | ==FALSE== | Bypasses video AI cache for deep re-analysis. |
-| **04** | **Elite Portal** | [**04.1. V2 Publisher**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/agentic_v2_publish.yml) | `restore_cache` | ==FALSE== | Restores inventory from GHA cache. |
-| | | [**04.2. Emergency V2 PR Generator**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/agentic_v2_pr_only.yml) | `restore_cache` | ==FALSE== | Restores inventory from GHA cache. |
-| **05** | **Metrics** | [**05.1. README Automated Sync**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/readme_sync.yml) | N/A | ==AUTO== | Updates metrics and TOC upon `master` trunk push. |
-| **06** | **Deployment** | [**06.1. Final Portal Deploy**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/06.deploy_final.yml) | N/A | ==MASTER== | Native GH Pages deployment from stable artifacts. |
-| **07** | **Quality Gate**| [**07.1. PR Guardian AI**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/07.1.pr_guardian.yml) | `pr_number`, `dry_run` | ==AUTO== | Stage 2 trusted 4-gate PR verifier and safe auto-merger. |
-| | | [**07.2. Markdown Linter**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/07.2.markdown_linter.yml) | N/A | ==AUTO== | Stage 1 read-only fork-safe Markdown syntax sandbox. |
-| **08** | **Maintenance**| [**08.1. Branch Lifecycle Cleanup**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/cleanup_merged_branches.yml) | N/A | ==CRON== | Deletes remote branches merged into `master`. |
-| | | [**08.2. Critical Asset Monitor**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/critical_asset_monitor.yml) | N/A | ==CRON== | Tracks integrity of special assets and banners. |
+| **01** | **Discovery** | [**01.1. Automated Agentic Curation**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/01.1.agentic_cron.yml) | `historical_mode` | `TRUE` | Processes all discovery sources (ignores 30-day window). |
+| | | | `include_*` | `TRUE` | Toggles specific topics (k8s, cloud, ai, etc.). |
+| | | [**01.2. Backup-based Curation**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/01.2.agentic_backup.yml) | `historical_mode` | `TRUE` | Ignores time windows for static file processing. |
+| **02** | **Integrity** | [**02.1. Intelligent Link Cleaner**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/02.1.intelligent_link_cleaner.yml) | `force_full_check` | `FALSE` | Bypasses cache for global archive auditing. |
+| | | [**02.2. V2 Health Monitor**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/02.2.agentic_v2_health.yml) | `force_full_check` | `FALSE` | Bypasses 21-day health cache (Live HTTP Check). |
+| | | | `restore_cache` | `FALSE` | Restores inventory from GHA cache. |
+| **03** | **Enrichment** | [**03.1. V2 Metadata Engine**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/03.1.agentic_v2_metadata.yml) | `enrich_metadata` | `TRUE` | Fetches fresh stars/licenses from GitHub API. |
+| | | | `restore_cache` | `FALSE` | Restores inventory from GHA cache. |
+| | | [**03.2. V2 AI Curator**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/03.2.agentic_v2_ai.yml) | `force_reevaluate` | `FALSE` | Bypasses AI summary cache (Full Gemini Re-run). |
+| | | | `restore_cache` | `FALSE` | Restores inventory from GHA cache. |
+| | | [**03.3. V2 Video Hub Builder**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/03.3.agentic_v2_videos.yml) | `restore_cache` | `FALSE` | Restores inventory from GHA cache. |
+| | | | `force_enrich` | `FALSE` | Bypasses video AI cache for deep re-analysis. |
+| **04** | **Elite Portal** | [**04.1. V2 Publisher**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/04.1.agentic_v2_publish.yml) | `restore_cache` | `FALSE` | Restores inventory from GHA cache. |
+| | | [**04.2. Emergency V2 PR Generator**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/04.2.agentic_v2_pr_only.yml) | `restore_cache` | `FALSE` | Restores inventory from GHA cache. |
+| **05** | **Metrics** | [**05.1. README Automated Sync**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/05.1.readme_sync.yml) | N/A | `AUTO` | Updates metrics and TOC upon `master` trunk push. |
+| **06** | **Deployment** | [**06.1. Final Portal Deploy**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/06.deploy_final.yml) | N/A | `MASTER` | Native GH Pages deployment from stable artifacts. |
+| **07** | **Quality Gate** | [**07.1. PR Guardian AI**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/07.1.pr_guardian.yml) | `pr_number`, `dry_run` | `AUTO` | Stage 2 trusted 4-gate PR verifier and safe auto-merger. |
+| | | [**07.2. Markdown Linter**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/07.2.markdown_linter.yml) | N/A | `AUTO` | Stage 1 read-only fork-safe Markdown syntax sandbox. |
+| | | [**07.3. Unit Tests and Invariants**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/07.3.unit_tests.yml) | N/A | `AUTO` | Runs unit test suite and README/portal invariants on `master`. |
+| **08** | **Maintenance** | [**08.1. Branch Lifecycle Cleanup**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/08.1.cleanup_merged_branches.yml) | N/A | `CRON` | Deletes remote branches merged into `master`. |
+| | | [**08.2. Critical Asset Monitor**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/08.2.critical_asset_monitor.yml) | N/A | `CRON` | Tracks integrity of special assets and banners. |
+| **09** | **Intelligence** | [**09. Weekly Intelligence Digest**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/09.weekly_digest.yml) | N/A | `CRON` | Refreshes weekly AI Tech & Industry Digest pages. |
 
 #### 9.1.1. Optional Cache Restoration Policy
 To protect manual repository updates (e.g., specific metadata fixes or persistent links) from being accidentally overwritten by stale automated data, all V2 workflows implement an **Optional Cache Restoration** policy:
@@ -1220,32 +1230,32 @@ The **Nubenetes Automated Agentic Curation** workflow is designed to be exhausti
 
 | Flag Name | Default | Technical Variable | Effect |
 | :--- | :---: | :--- | :--- |
-| **Historical Mode** | ==ON== | `historical_mode` | Ensures the discovery engine scans beyond the standard 30-day window. |
-| **Topic Toggles** | ==ON== | `include_k8s/cloud/ai` | Controls which domains are active in the current discovery run. |
-| **Backup Key** | ==OFF== | `activate_backup_key` | Enables Identity B (Subscription) for high-volume discovery bursts. |
+| **Historical Mode** | `ON` | `historical_mode` | Ensures the discovery engine scans beyond the standard 30-day window. |
+| **Topic Toggles** | `ON` | `include_k8s/cloud/ai` | Controls which domains are active in the current discovery run. |
+| **Backup Key** | `OFF` | `activate_backup_key` | Enables Identity B (Subscription) for high-volume discovery bursts. |
 
 #### 9.1.3. 02.1. Intelligent Link Cleaner Strategy
 The **Nubenetes Intelligent Link Cleaner** focuses on archive integrity. Its default setup is optimized for incremental maintenance.
 
 | Flag Name | Default | Technical Variable | Effect |
 | :--- | :---: | :--- | :--- |
-| **Force full re-validation** | ==OFF== | `force_full_check` | Bypasses the 21-day "Last Checked" logic to force a full 17k+ link audit. |
+| **Force full re-validation** | `OFF` | `force_full_check` | Bypasses the 21-day "Last Checked" logic to force a full 21k+ link audit. |
 
 #### 9.1.4. 01.2. Backup-based Curation Strategy
 Used for processing legacy data or high-fidelity manual collections.
 
 | Flag Name | Default | Technical Variable | Effect |
 | :--- | :---: | :--- | :--- |
-| **Historical Mode** | ==ON== | `historical_mode` | Forces evaluation of all items in the backup file regardless of date. |
+| **Historical Mode** | `ON` | `historical_mode` | Forces evaluation of all items in the backup file regardless of date. |
 
 #### 9.1.5. 04.2. Emergency V2 PR Generator Strategy (Read-Only Recovery)
 Designed as a "Safety Off-ramp" to recover partially processed data from the GitHub Actions Cache.
 
-| Security Feature | Status | technical Effect |
+| Security Feature | Status | Technical Effect |
 | :--- | :---: | :--- |
-| **Cache Writing** | ==DISABLED== | Guaranteed read-only access to prevent cache corruption. |
-| **AI Processing** | ==BYPASSED== | Uses the `--render-only` flag to skip all Gemini calls (Cost: $0). |
-| **Safety Reset** | ==ACTIVE== | Resets workflow YAMLs to prevent security permission rejections. |
+| **Cache Writing** | `DISABLED` | Guaranteed read-only access to prevent cache corruption. |
+| **AI Processing** | `BYPASSED` | Uses the `--render-only` flag to skip all Gemini calls (Cost: €0.00). |
+| **Safety Reset** | `ACTIVE` | Resets workflow YAMLs to prevent security permission rejections. |
 
 ### 9.2. Recommended Execution Pipeline
 To maintain the archive's integrity, the following logical sequence is followed:
@@ -1341,8 +1351,7 @@ graph LR
     D --> E["V2 Update (master)"]
     E --> C["Pip Cache and<br/>CI/CD Build"]
     C --> F["Upload Pages Artifact"]
-    F --> G["Native Deploy:<br/>V1 (Root/SEO) · V2 (/v2/)<br/>· V1 Fallback (/v1/)"]
-    G --> H["Inject Root<br/>Redirect to /v2/"]
+    F --> G["Native Deploy:<br/>V2 Elite (Root /) · V1 Fallback (Root)<br/>· V1 Archive (/v1/)"]
     Z --> B
 ```
 
@@ -1391,20 +1400,20 @@ graph TD
 #### 3. The 4-Gate Funnel for External Contributors
 1. **Anti-Abuse Quotas and Gate 1 — Structural & Prominence Lock (€0.00 / 0 tokens)**:
     *   **Editorial Balance & Anti-Spam Guardrails (Auto-Decline)**: To keep [nubenetes.com](https://nubenetes.com) focused on top industry references rather than bulk blog or commercial link indexing, external PRs are checked deterministically against rolling contributor rate limits and per-domain caps (major open-source forges and official Cloud Native / cloud vendor documentation hubs are exempt). PRs that exceed these limits are **automatically closed** with label `auto-declined-policy` and a clear explanation (0 AI tokens consumed; maintainers may still reopen manually when an exception is warranted).
-    *   **Structural & Prominence Lock (Hold for Review)**: Blocks auto-approval on any PR touching `v2-docs/**` (since V2 is rendered automatically post-merge), `mkdocs.yml`, `v2-mkdocs.yml`, `src/**`, `data/**`, `.github/**`, `README.md`, `docs/index.md`, or `docs/about.md`, creating/renaming/deleting files, modifying `#`–`######` headings or TOC entries, deleting/editing existing curated lines, adding visual prominence markers (`🌟`, `==highlight==`, or `**bold**` link wrappers), top-posting above existing entries in a section, injecting raw HTML, using URL shorteners (`bit.ly`, `t.co`), including tracking parameters (`utm_*`, `fbclid`), or duplicating an existing URL. Non-compliant PRs are **left open** with label `needs-maintainer-review` and a polite explanation comment for `@inafev`.
+    *   **Structural & Prominence Lock (Hold for Review)**: Blocks auto-approval on any PR touching `v2-docs/**` (since V2 is rendered automatically post-merge), `mkdocs.yml`, `v2-mkdocs.yml`, `src/**`, `data/**`, `.github/**`, `README.md`, `docs/index.md`, or `docs/about.md`, creating/renaming/deleting files, modifying `#`–`######` headings or TOC entries, deleting/editing existing curated lines, adding visual prominence markers (`🌟`, `==highlight==`, or `**bold**` link wrappers), top-posting above existing entries in a section, injecting raw HTML, using URL shorteners (`bit.ly`, `t.co`), including tracking parameters (`utm_*`, `fbclid`), or duplicating an existing URL. Non-compliant PRs are **left open** with label `needs-maintainer-review` and a polite explanation comment for maintainer review.
 2. **Gate 2 — Live URL & Repository MVQ Grounding (€0.00 / 0 tokens)**: Probes every added URL across 3 browser User-Agent profiles to verify HTTP `200 OK`, reject parked domains, login walls, and generic-homepage redirects ([`is_invalid_or_generic_redirect`](src/gemini_utils.py)), scrape ground-truth `<title>` and `<meta description>`, and verify `github.com` repositories (`archived == false`, commit activity `<= 4` years per Mandate 3, permissive FOSS license per Mandate 37).
 3. **Gate 3 — Prompt-Injection-Hardened Category Fit (€0.00 Free Tier)**: Compares the submitted entry against Gate 2's live-scraped metadata, the full catalog of Nubenetes categories, the target `docs/<category>.md` heading hierarchy (`## / ###`), and existing sibling links in that exact subsection. Execution prioritizes €0.00 free-tier inference (native **GitHub Models** with automatic fallback to low-cost Flash-Lite only if needed) and operates **fail-closed** (`confidence >= 0.85`): any category mismatch, promotional/low-signal page, or API outage leaves the PR open with a suggested target file.
 4. **Gate 4 — Auto-Approve, Merge & Zero-Token V2 Sync**: Posts a verification audit table, submits `APPROVE` (requires **Settings -> Actions -> General -> Allow GitHub Actions to create and approve pull requests**), merges into `master`, and emits `post-merge-signal` so [`04.1. V2 Publisher`](.github/workflows/04.1.agentic_v2_publish.yml) (`--render-only`, 0 AI tokens) and [`06.deploy_final.yml`](.github/workflows/06.deploy_final.yml) chain via `workflow_run` even when merged with the default `GITHUB_TOKEN`.
 
 
 ### 9.7. Multi-Part Reporting Engine
-To handle the scale of 17k+ resources, the engine automatically fragments reports into multiple successive PR comments, ensuring 100% observability.
+To handle the scale of 21k+ resources, the engine automatically fragments reports into multiple successive PR comments, ensuring 100% observability.
 
 ### 9.8. Workflow UI Auto-Sync
 Maintains **Mandate 11** by detecting new categories and alerting maintainers to update the GitHub Actions interface.
 
 ### 9.9. Resilience and Massive Recovery (The 6-Hour Rule)
-When processing massive datasets (e.g., full AI re-evaluations of 18k+ links), workflows may hit the **GitHub Actions 6-hour execution limit**. Nubenetes is designed to handle this gracefully:
+When processing massive datasets (e.g., full AI re-evaluations of 21k+ links), workflows may hit the **GitHub Actions 6-hour execution limit**. Nubenetes is designed to handle this gracefully:
 
 1.  **Incremental Persistence**: The engine saves progress to the GitHub Actions Cache periodically (every 20 batches). Even if the job is cancelled or times out, the `Persist Incremental Inventory to Cache` step runs `always()`.
 2.  **Recovery Procedure**: If a workflow fails due to "exceeded the maximum execution time", follow these steps to resume:
@@ -1447,7 +1456,7 @@ To keep [nubenetes.com](https://nubenetes.com) trustworthy, unbiased, and center
 *   **Most Specific Category First**: Place resources in their most specific category and subsection (for example, Kubernetes desktop clients and dashboards belong in `docs/kubernetes-based-devel.md` rather than broad catch-all sections). Disclose authorship in the PR description when submitting your own work.
 *   **Automated Review Outcomes**:
     *   `automerge-verified`: Clean, high-signal additions passing all automated checks are approved, merged, and published to V2 automatically.
-    *   `needs-maintainer-review`: Structural proposals (new headings/files), formatting adjustments, or borderline category fits remain **open** for maintainer review (`@inafev`).
+    *   `needs-maintainer-review`: Structural proposals (new headings/files), formatting adjustments, or borderline category fits remain **open** for maintainer review.
     *   `auto-declined-policy`: PRs that exceed contributor rate limits or per-domain editorial balance caps are **automatically closed** with a clear explanation of the policy triggered. Maintainers may still reopen manually if an exception is warranted.
 
 ---
@@ -1505,7 +1514,7 @@ To maintain transparency and ease of navigation, all key configuration, database
 
 ### 13.1. Core Configuration
 - **Universal Agent Governance:** [`AGENTS.md`](AGENTS.md) - Cross-agent operational rules, Trunk-Based Git workflow, and Safe PR Gatekeeper policy.
-- **Curation Mandates:** [`GEMINI.md`](GEMINI.md) - 61 curation and architectural mandates dynamically ingested by [`src/mandate_ingestor.py`](src/mandate_ingestor.py).
+- **Curation Mandates:** [`GEMINI.md`](GEMINI.md) - 62 curation and architectural mandates dynamically ingested by [`src/mandate_ingestor.py`](src/mandate_ingestor.py).
 - **Claude Quick Reference:** [`CLAUDE.md`](CLAUDE.md) - Concise repository instructions synchronized with `AGENTS.md`.
 - **Link Rules:** [`data/link_rules.yaml`](data/link_rules.yaml) - Defines strictness for URL transformations and deep-link preservation.
 - **Curation Sources:** [`data/curation_sources.yaml`](data/curation_sources.yaml) - Defines monitored X.com accounts and technical topics.
@@ -1514,30 +1523,34 @@ To maintain transparency and ease of navigation, all key configuration, database
 - **Site Config:** [V1 (mkdocs.yml)](mkdocs.yml), [V2 (v2-mkdocs.yml)](v2-mkdocs.yml). Uses `favicon-ultra.png` for visibility and `hero-car.png` for branding.
 
 ### 13.2. Centralized Metadata Databases
-- **Global Inventory:** [`data/inventory.yaml`](data/inventory.yaml) - The "System Memory" containing all link metadata (years, stars, descriptions, and audit history).
+- **SQLite Git Source of Truth:** [`data/inventory.sql`](data/inventory.sql) - Flat single-line-per-resource SQLite text dump compiled in-memory at runtime for fast relational queries and clean git diffs.
+- **YAML Mirror Inventory:** [`data/inventory.yaml`](data/inventory.yaml) - Synchronized backward-compatible mirror containing all link metadata (years, stars, descriptions, and audit history).
 
 ### 13.3. Autonomous Workflows
 - **01.1. Discovery & Curation:** [**Automated Agentic Curation**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/01.1.agentic_cron.yml)
-- **01.2. Backup Data Processor:** [**Backup-based Curation**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/agentic_backup.yml) — Manual JSON/MD ingestion.
-- **02.1. Link Health Check:** [**Intelligent Link Cleaner & Dedup**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/intelligent_link_cleaner.yml) — Perpetual archive integrity engine.
-- **02.2. V2 Health Monitor:** [**V2 Health Monitor**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/agentic_v2_health.yml) — Weekly archive network validation.
-- **03.1. V2 Metadata Engine:** [**V2 Metadata Engine**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/agentic_v2_metadata.yml) — Bi-weekly GitHub social proof extraction.
-- **03.2. V2 AI Curator:** [**V2 AI Curator**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/agentic_v2_ai.yml) — On-demand Gemini-driven deep architectural analysis.
-- **03.3. V2 Video Hub Builder:** [**V2 Video Hub Builder**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/agentic_v2_videos.yml) — Automated builder with **Robust YouTube Extraction** (yt-dlp + Transcripts).
-- **04.1. V2 Publisher:** [**V2 Publisher**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/agentic_v2_publish.yml) — Automatic V2 portal generation (Fast-Track rendering).
-- **04.2. Emergency PR Generator:** [**Emergency V2 PR Generator**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/agentic_v2_pr_only.yml) — Data recovery off-ramp.
-- **05.1. README Metrics Sync:** [**README Automated Sync**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/readme_sync.yml) — Automatic TOC and metric synchronization.
-- **06.1. Deployment Pipeline:** [**Final Portal Deploy**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/06.deploy_final.yml) — Native GitHub Pages artifact deployment (V1 Root / V2 Subdirectory).
+- **01.2. Backup Data Processor:** [**Backup-based Curation**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/01.2.agentic_backup.yml) — Manual JSON/MD ingestion.
+- **02.1. Link Health Check:** [**Intelligent Link Cleaner & Dedup**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/02.1.intelligent_link_cleaner.yml) — Perpetual archive integrity engine.
+- **02.2. V2 Health Monitor:** [**V2 Health Monitor**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/02.2.agentic_v2_health.yml) — Weekly archive network validation.
+- **03.1. V2 Metadata Engine:** [**V2 Metadata Engine**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/03.1.agentic_v2_metadata.yml) — Bi-weekly GitHub social proof extraction.
+- **03.2. V2 AI Curator:** [**V2 AI Curator**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/03.2.agentic_v2_ai.yml) — On-demand Gemini-driven deep architectural analysis.
+- **03.3. V2 Video Hub Builder:** [**V2 Video Hub Builder**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/03.3.agentic_v2_videos.yml) — Automated builder with **Robust YouTube Extraction** (yt-dlp + Transcripts).
+- **04.1. V2 Publisher:** [**V2 Publisher**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/04.1.agentic_v2_publish.yml) — Automatic V2 portal generation (Fast-Track rendering).
+- **04.2. Emergency PR Generator:** [**Emergency V2 PR Generator**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/04.2.agentic_v2_pr_only.yml) — Data recovery off-ramp.
+- **05.1. README Metrics Sync:** [**README Automated Sync**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/05.1.readme_sync.yml) — Automatic TOC and metric synchronization.
+- **06.1. Deployment Pipeline:** [**Final Portal Deploy**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/06.deploy_final.yml) — Native GitHub Pages artifact deployment (V2 Root / V1 `/v1/` Subdirectory).
 - **07.1. Safe PR Gatekeeper:** [**PR Guardian AI**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/07.1.pr_guardian.yml) — Stage 2 fork-safe 4-gate PR verifier and zero-token auto-merger.
 - **07.2. PR Sandbox Linter:** [**Markdown Linter**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/07.2.markdown_linter.yml) — Stage 1 read-only Markdown syntax sandbox.
-- **08.1. Branch Lifecycle:** [**Branch Lifecycle Cleanup**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/cleanup_merged_branches.yml) — Bi-monthly remote branch cleanup.
-- **08.2. Critical Asset Monitor:** [**Critical Asset Monitor**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/critical_asset_monitor.yml) — Vision-based visual integrity tracking.
+- **07.3. Unit Tests & Invariants:** [**Unit Tests & Invariants**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/07.3.unit_tests.yml) — Automated test suite and README/portal sync checks.
+- **08.1. Branch Lifecycle:** [**Branch Lifecycle Cleanup**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/08.1.cleanup_merged_branches.yml) — Bi-monthly remote branch cleanup.
+- **08.2. Critical Asset Monitor:** [**Critical Asset Monitor**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/08.2.critical_asset_monitor.yml) — Vision-based visual integrity tracking.
+- **09. Weekly Intelligence Digest:** [**Weekly Intelligence Digest**](https://github.com/nubenetes/awesome-kubernetes/actions/workflows/09.weekly_digest.yml) — Scheduled weekly AI Tech and Industry Digest refresh.
 
 ### 13.4. Agentic AI Source Code
 - **Orchestration Core:** [`src/main.py`](src/main.py) - Master coordinator for discovery and evaluation.
 - **Curator Logic:** [`src/agentic_curator.py`](src/agentic_curator.py) - Primary classification and description engine.
 - **V2 Vision Engine:** [`src/v2_optimizer.py`](src/v2_optimizer.py) - Elite portal generation and maturity scoring.
-- **V2 Architecture Showcases:** [`src/devops_big_picture_generator.py`](src/devops_big_picture_generator.py) | [`src/ai_big_picture_generator.py`](src/ai_big_picture_generator.py) - Deterministic concentric SVG diagrams and production layer blueprints for Cloud-Native DevOps and Enterprise AI / MCP Agents.
+- **V2 Architecture Showcases & Blueprints:** [`src/blueprints_gallery.py`](src/blueprints_gallery.py) | [`src/cloud_landing_zone_blueprints.py`](src/cloud_landing_zone_blueprints.py) | [`src/eu_sovereign_blueprints.py`](src/eu_sovereign_blueprints.py) | [`src/neoclouds_blueprints.py`](src/neoclouds_blueprints.py) | [`src/ai_engineering_blueprint.py`](src/ai_engineering_blueprint.py) | [`src/devops_big_picture_generator.py`](src/devops_big_picture_generator.py) | [`src/ai_big_picture_generator.py`](src/ai_big_picture_generator.py) - Deterministic dark-slate SVG architecture diagrams, blueprints gallery, Sovereign Cloud, GPU Neoclouds, and AI Engineering blueprints.
+- **README Metrics Updater:** [`src/readme_updater.py`](src/readme_updater.py) - Dynamic database-driven updater for Heart Stats, Top Categories, Growth Charts, and Major Ecosystem Pillars.
 - **Video Hub Enrichment:** [`src/enrich_videos.py`](src/enrich_videos.py) - High-fidelity synthesis using **yt-dlp** and transcripts.
 - **Video Portal Logic:** [`src/v2_video_portal.py`](src/v2_video_portal.py) - Categorized layout with **O'Reilly Journey Builder**, automated watch-to-embed YouTube conversion, and markdownlint-safe bullet formatting.
 - **V2 Specialized Agents:**
@@ -1567,7 +1580,7 @@ Nubenetes prioritizes high-value technical documents through a specialized prese
 ### 14.1. Special Assets Management
 Certain files (Introduction, YAML, Awesome repos) are designated as **Special Assets** ([`data/special_assets.yaml`](data/special_assets.yaml)) due to their foundational importance. These include:
 - **Introduction and Fundamentals**: High-impact fundamental selection for V2, with 100% preservation in V1.
-- **Microservices Ecosystem**: A dedicated V2 document ([`microservices.md`](v2-docs/microservices.md)) extracted from the [`introduction.md`](docs/introduction.md) to maintain architectural focus.
+- **Visual Architecture Blueprints:** Curated dark-slate SVG gallery and decision matrices in [`v2-docs/blueprints.md`](v2-docs/blueprints.md) (76 blueprints across 7 tracks) paired with [`v2-docs/introduction.md`](v2-docs/introduction.md) and [`docs/introduction.md`](docs/introduction.md).
 - **YAML and JSON Ecosystem**: Exhaustive technical references for configuration languages.
 - **Awesome Repositories**: Preserved curation lists that act as gateways to specialized sub-ecosystems.
 
@@ -1579,7 +1592,7 @@ Certain files (Introduction, YAML, Awesome repos) are designated as **Special As
 The V2 Portal is structured as a sophisticated technical reference guide, moving beyond simple lists to an integrated technical hub.
 - **Architectural Hubs**: Critical entry points like [`introduction.md`](docs/introduction.md) feature **Mermaid ecosystem maps** and executive vision prefaces.
 - **Gold Nugget Highlights**: Legendary foundational masterclasses (Impact ≥ 4) featured in distinct visual callout blocks.
-- **Gateway Hub Navigation**: Strategic dimensions are semantically interconnected, with a dedicated **Microservices Guide** extracted for high-density focus.
+- **Gateway Hub Navigation**: Strategic dimensions are semantically interconnected through the **Topic Map** ([`v2-docs/topic-map.md`](v2-docs/topic-map.md)) and **Visual Architecture Blueprints** gallery ([`v2-docs/blueprints.md`](v2-docs/blueprints.md)).
 - **Structured Assimilation**: Information is grouped into technical Areas, Topics, and Subtopics, facilitating learning from foundational theory to advanced engineering internals.
 - **Contextual Hierarchy**: Every page features an automated, clickable Table of Contents (TOC) with nested anchors.
 
@@ -1592,35 +1605,38 @@ Certain files are exempt from the mandatory Table of Contents (TOC) and deep-hie
 
 To bridge the gap between static repository documentation and multimodal learning, Nubenetes publishes an AI-synthesized engineering series on YouTube on the [**@nubenetes**](https://youtube.com/@nubenetes) channel. Each technical short dissects a core cloud-native or agentic concept with rigorous technical precision.
 
+> [!TIP]
+> **Full Video Hub (64 Curated Playlists)**: Beyond the 6 introductory Shorts highlighted below, explore **64 curated architectural playlists** organized across nine focused engineering domains in the [Nubenetes Video Hub (`v2-docs/videos/index.md`)](v2-docs/videos/index.md) or online at [nubenetes.com/videos/](https://nubenetes.com/videos/).
+
 #### 1. [How MCP Makes AI Agents Autonomous](https://www.youtube.com/shorts/paAVbwHZ_M8) `(1:25)`
 - **Category:** Agentic AI & Model Context Protocol (MCP)
 - **Technical Focus:** Explains why large language models (LLMs) are isolated reasoning engines incapable of interacting directly with live Kubernetes infrastructure. Details how Anthropic's Model Context Protocol (MCP) provides a standardized client-server protocol enabling autonomous agents (like Google Gemini) to securely inspect cluster state, query logs, and execute targeted remediation actions with zero hardcoded API glue.
-- **Direct Links:** [Watch Short](https://www.youtube.com/shorts/paAVbwHZ_M8) | [Edit in YouTube Studio](https://studio.youtube.com/video/paAVbwHZ_M8/edit)
+- **Direct Links:** [Watch Short](https://www.youtube.com/shorts/paAVbwHZ_M8)
 
 #### 2. [How GitOps Enforces Cluster Reality](https://www.youtube.com/shorts/VOK9iDu374c) `(1:20)`
 - **Category:** Continuous Reconciliation & State Management
 - **Technical Focus:** Contrasts traditional push-based CI/CD pipelines (which fire once and leave clusters vulnerable to configuration drift and manual tampering) with declarative GitOps reconciliation loops (ArgoCD / Flux). Demonstrates how treating Git as the Single Source of Truth (SSOT) forces live cluster state to continuously converge toward declared manifests.
-- **Direct Links:** [Watch Short](https://www.youtube.com/shorts/VOK9iDu374c) | [Edit in YouTube Studio](https://studio.youtube.com/video/VOK9iDu374c/edit)
+- **Direct Links:** [Watch Short](https://www.youtube.com/shorts/VOK9iDu374c)
 
 #### 3. [The Ultimate Cloud Native Compass for 2026](https://www.youtube.com/shorts/QnIVrw5RY4c) `(1:24)`
 - **Category:** Cloud Native Navigation & Curation Strategy
-- **Technical Focus:** Addresses developer fatigue in the overwhelming CNCF landscape (thousands of overlapping tools). Introduces the four pillars of the Nubenetes V2 Elite Portal: (1) Agentic AI Curation filtering industry noise from 18,600+ resources, (2) Platinum Tier quality standards, (3) Real-time web grounding via MCP, and (4) Dual-edition knowledge graph coexistence.
-- **Direct Links:** [Watch Short](https://www.youtube.com/shorts/QnIVrw5RY4c) | [Edit in YouTube Studio](https://studio.youtube.com/video/QnIVrw5RY4c/edit)
+- **Technical Focus:** Addresses developer fatigue in the overwhelming CNCF landscape (thousands of overlapping tools). Introduces the four pillars of the Nubenetes V2 Elite Portal: (1) Agentic AI Curation filtering industry noise across 21,800+ resources (18,600+ at recording time), (2) Platinum Tier quality standards, (3) Real-time web grounding via MCP, and (4) Dual-edition knowledge graph coexistence.
+- **Direct Links:** [Watch Short](https://www.youtube.com/shorts/QnIVrw5RY4c)
 
 #### 4. [How Nubenetes V2 Maps the Cloud Native Future](https://www.youtube.com/shorts/8jyMWC0uHwU) `(1:14)`
 - **Category:** Dual-Edition Architecture (V1 Archive vs V2 Elite)
-- **Technical Focus:** Details the evolution of Nubenetes from an exhaustive 162-document Markdown encyclopedia (V1) to an intelligent, high-density decision matrix (V2). Explains how automated semantic clustering, impact scoring (Impact ≥ 3.5), and license tracking empower architects to make confident infrastructure choices without drowning in documentation.
-- **Direct Links:** [Watch Short](https://www.youtube.com/shorts/8jyMWC0uHwU) | [Edit in YouTube Studio](https://studio.youtube.com/video/8jyMWC0uHwU/edit)
+- **Technical Focus:** Details the evolution of Nubenetes from an exhaustive Markdown encyclopedia (V1, 162 documents at recording time; now 193) to an intelligent, high-density decision matrix (V2). Explains how automated semantic clustering, impact scoring (Impact ≥ 3.5), and license tracking empower architects to make confident infrastructure choices without drowning in documentation.
+- **Direct Links:** [Watch Short](https://www.youtube.com/shorts/8jyMWC0uHwU)
 
 #### 5. [How Nubenetes V2 Curates the Cloud](https://www.youtube.com/shorts/1i5zU-_4WoQ) `(1:19)`
 - **Category:** Autonomous AI Orchestration & Quality Scoring
 - **Technical Focus:** Inside the autonomous agentic pipeline of Nubenetes V2: how AI agents scan repositories, read documentation, evaluate commit cadence, inspect pull request velocity, monitor license modifications (e.g. Apache 2.0 to BSL shifts), and filter out abandoned repositories to deliver an elite, production-ready archive.
-- **Direct Links:** [Watch Short](https://www.youtube.com/shorts/1i5zU-_4WoQ) | [Edit in YouTube Studio](https://studio.youtube.com/video/1i5zU-_4WoQ/edit)
+- **Direct Links:** [Watch Short](https://www.youtube.com/shorts/1i5zU-_4WoQ)
 
 #### 6. [Top Cloud Native Trends Dominating 2026](https://www.youtube.com/shorts/idbx4gdRxng) `(1:16)`
 - **Category:** Emerging 2026 Cloud Native Tooling & Paradigms
 - **Technical Focus:** Highlights the key architectural shifts defining 2026: (1) Inner-loop local microservice development against mirrored production cluster traffic (Mirrord / Telepresence), (2) FinOps-driven granular container cost allocation (Kubecost / OpenCost), (3) Kernel-level eBPF networking and security (Cilium), and (4) Autonomous self-healing AI operators.
-- **Direct Links:** [Watch Short](https://www.youtube.com/shorts/idbx4gdRxng) | [Edit in YouTube Studio](https://studio.youtube.com/video/idbx4gdRxng/edit)
+- **Direct Links:** [Watch Short](https://www.youtube.com/shorts/idbx4gdRxng)
 
 ---
 

@@ -118,6 +118,97 @@ class TestReadmeUpdaterPillars(unittest.TestCase):
         self.assertIsNone(re.search(r'"Specialized Topics"\s*:', readme))
         self.assertTrue(check_readme())
 
+    def test_readme_links_anchors_workflows_and_headings_are_valid(self):
+        with open("README.md", "r", encoding="utf-8") as f:
+            readme = f.read()
+
+        lines = readme.splitlines()
+
+        def gh_slug(heading: str) -> str:
+            h = re.sub(r"<[^>]+>", "", heading)
+            h = re.sub(r"`([^`]+)`", r"\1", h)
+            h = h.lower().strip()
+            h = re.sub(r"[^\w\s-]", "", h)
+            h = re.sub(r"\s", "-", h)
+            return h
+
+        anchors = set()
+        seen_subsections = {}
+        in_code = False
+        for i, line in enumerate(lines, 1):
+            if line.strip().startswith("```"):
+                in_code = not in_code
+                continue
+            if in_code:
+                continue
+            for m in re.finditer(r'<a\s+id=["\']([^"\']+)["\']', line):
+                anchors.add(m.group(1))
+            m = re.match(r"^(#{2,6})\s+(.*)$", line)
+            if m:
+                level, title = len(m.group(1)), m.group(2).strip()
+                anchors.add(gh_slug(title))
+                if level <= 4:
+                    self.assertNotIn("&", title, f"Ampersand in heading L{i}: {title}")
+                if level == 3:
+                    nm = re.match(r"^(\d+\.\d+)\.", title)
+                    if nm:
+                        num = nm.group(1)
+                        self.assertNotIn(
+                            num,
+                            seen_subsections,
+                            f"Duplicate subsection number {num} at L{i} (prev L{seen_subsections.get(num)})",
+                        )
+                        seen_subsections[num] = i
+
+        # 1. All internal #anchor links resolve
+        broken_anchors = []
+        in_code = False
+        for i, line in enumerate(lines, 1):
+            if line.strip().startswith("```"):
+                in_code = not in_code
+                continue
+            if in_code:
+                continue
+            for m in re.finditer(r"\[([^\]]+)\]\(#([^)]+)\)", line):
+                target = m.group(2)
+                if target not in anchors:
+                    broken_anchors.append((i, m.group(0)))
+        self.assertEqual(broken_anchors, [], f"Broken internal anchors: {broken_anchors}")
+
+        # 2. All TOC entries avoid '&'
+        toc_section = readme.split("---", 1)[0]
+        for i, line in enumerate(toc_section.splitlines(), 1):
+            if line.strip().startswith(("*", "1.", "2.", "3.", "4.", "5.", "6.", "7.", "8.", "9.")):
+                for m in re.finditer(r"\[([^\]]+)\]\(#([^)]+)\)", line):
+                    self.assertNotIn("&", m.group(1), f"Ampersand in TOC entry L{i}: {m.group(1)}")
+
+        # 3. All GitHub workflow URLs point to real workflow files
+        actual_workflows = set(os.listdir(".github/workflows"))
+        missing_workflows = []
+        for i, line in enumerate(lines, 1):
+            for m in re.finditer(r"actions/workflows/([A-Za-z0-9._-]+\.yml)", line):
+                wf = m.group(1)
+                if wf not in actual_workflows:
+                    missing_workflows.append((i, wf))
+        self.assertEqual(missing_workflows, [], f"Missing workflow URLs: {missing_workflows}")
+
+        # 4. All relative local file links exist on disk
+        broken_files = []
+        in_code = False
+        for i, line in enumerate(lines, 1):
+            if line.strip().startswith("```"):
+                in_code = not in_code
+                continue
+            if in_code:
+                continue
+            for m in re.finditer(r"\[([^\]]+)\]\(([^)#]+?)(?:#[^)]+)?\)", line):
+                target = m.group(2).strip()
+                if target.startswith(("http://", "https://", "mailto:", "#")) or target == "URL":
+                    continue
+                if not os.path.exists(target):
+                    broken_files.append((i, m.group(0)))
+        self.assertEqual(broken_files, [], f"Broken relative file links: {broken_files}")
+
 
 if __name__ == "__main__":
     unittest.main()
