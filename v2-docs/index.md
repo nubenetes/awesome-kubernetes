@@ -370,6 +370,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 ## Featured and Recent Videos
 
 <div class="video-spotlight-section">
+<input type="checkbox" id="spotlight-expand-more" class="video-spotlight-toggle" />
 <div class="video-spotlight-grid">
 <div class="video-spotlight-card">
 <a href="/videos/fundamentals/#video-Duvy6xS8R0k" class="video-spotlight-card__media" title="Open El mercado tech en España no cuadra: el Tech Career Report 2026 de Manfred, explicado in Video Hub">
@@ -380,11 +381,11 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <span class="video-spotlight-card__play" aria-hidden="true">▶ Watch</span>
 </a>
 <div class="video-spotlight-card__body">
-<div class="video-spotlight-card__meta">Fundamentals · 2026 · Manfred Tech Career Report 2026 · 11.8k views · [SPANISH CONTENT]</div>
+<div class="video-spotlight-card__meta" title="Fundamentals · 2026 · Manfred Tech Career Report 2026 · 11.8k views · [SPANISH CONTENT]">Fundamentals · 2026 · Manfred Tech Career Report 2026 · 11.8k views · [SPANISH CONTENT]</div>
 <div class="video-spotlight-card__title"><a href="/videos/fundamentals/#video-Duvy6xS8R0k">El mercado tech en España no cuadra: el Tech Career Report 2026 de Manfred, explicado</a></div>
 <p class="video-spotlight-card__summary">Analysis of the Spanish tech job market based on Manfred&#x27;s Tech Career Report 2026, examining salary trends, hiring dynamics, and career progression in software…</p>
 <div class="video-spotlight-card__actions">
-<a href="/videos/fundamentals/#video-Duvy6xS8R0k" class="video-spotlight-card__cta">▶ Open in Video Hub</a>
+<a href="/videos/fundamentals/#video-Duvy6xS8R0k" class="video-spotlight-card__cta" title="Open El mercado tech en España no cuadra: el Tech Career Report 2026 de Manfred, explicado in Video Hub">▶ Video Hub</a>
 <a href="https://www.youtube.com/watch?v=Duvy6xS8R0k" class="video-spotlight-card__yt" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
 </div>
 </div>
@@ -398,11 +399,11 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <span class="video-spotlight-card__play" aria-hidden="true">▶ Watch</span>
 </a>
 <div class="video-spotlight-card__body">
-<div class="video-spotlight-card__meta">AI Agents and MCP · 2026 · GitHub Copilot Software Factory · 10.7k views · [SPANISH CONTENT]</div>
+<div class="video-spotlight-card__meta" title="AI Agents and MCP · 2026 · GitHub Copilot Software Factory · 10.7k views · [SPANISH CONTENT]">AI Agents and MCP · 2026 · GitHub Copilot Software Factory · 10.7k views · [SPANISH CONTENT]</div>
 <div class="video-spotlight-card__title"><a href="/videos/ai-agents/#video-AtB588q1j2g">Así monté una Software Factory con GitHub Copilot</a></div>
 <p class="video-spotlight-card__summary">Technical walkthrough of building an automated Software Factory powered by GitHub Copilot and AI agents, covering workflow orchestration, code generation, and…</p>
 <div class="video-spotlight-card__actions">
-<a href="/videos/ai-agents/#video-AtB588q1j2g" class="video-spotlight-card__cta">▶ Open in Video Hub</a>
+<a href="/videos/ai-agents/#video-AtB588q1j2g" class="video-spotlight-card__cta" title="Open Así monté una Software Factory con GitHub Copilot in Video Hub">▶ Video Hub</a>
 <a href="https://www.youtube.com/watch?v=AtB588q1j2g" class="video-spotlight-card__yt" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
 </div>
 </div>
@@ -415,16 +416,16 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <span class="video-spotlight-card__play" aria-hidden="true">▶ Open Course</span>
 </a>
 <div class="video-spotlight-card__body">
-<div class="video-spotlight-card__meta">Cloud Native Core · Microsoft Learn · AKS for IT Admins (36 Eps)</div>
+<div class="video-spotlight-card__meta" title="Cloud Native Core · Microsoft Learn · AKS for IT Admins (36 Eps)">Cloud Native Core · Microsoft Learn · AKS for IT Admins (36 Eps)</div>
 <div class="video-spotlight-card__title"><a href="/videos/cloud-native/#azure-kubernetes-service-aks-for-it-admins">AKS for IT Admins: Introduction to Containers, Kubernetes &amp; AKS (36-Episode Official Course)</a></div>
 <p class="video-spotlight-card__summary">This official 36-episode Microsoft Learn video course serves as an architectural bridge for traditional IT/Ops and VM administrators transitioning to container…</p>
 <div class="video-spotlight-card__actions">
-<a href="/videos/cloud-native/#azure-kubernetes-service-aks-for-it-admins" class="video-spotlight-card__cta">▶ Open in Video Hub</a>
+<a href="/videos/cloud-native/#azure-kubernetes-service-aks-for-it-admins" class="video-spotlight-card__cta" title="Open AKS for IT Admins: Introduction to Containers, Kubernetes &amp; AKS (36-Episode Official Course) in Video Hub">▶ Video Hub</a>
 <a href="https://www.youtube.com/playlist?list=PLfdgU1_-HAx8" class="video-spotlight-card__yt" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
 </div>
 </div>
 </div>
-<div class="video-spotlight-card">
+<div class="video-spotlight-card video-spotlight-card--extra">
 <a href="/videos/#enterprise-ai-agents-agentic-sre" class="video-spotlight-card__media" title="Open Azure SRE Agent: Enterprise Operations, Security, MCP &amp; FinOps (€) — 30-Part Masterclass in Video Hub">
 <img src="https://i.ytimg.com/vi/jeUSgFSKvmc/hqdefault.jpg" alt="Azure SRE Agent: Enterprise Operations, Security, MCP &amp; FinOps (€) — 30-Part Masterclass" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
 <span class="video-spotlight-card__badge">📌 LAUNCH · AZURE SRE AGENT</span>
@@ -432,32 +433,34 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <span class="video-spotlight-card__play" aria-hidden="true">▶ Open Course</span>
 </a>
 <div class="video-spotlight-card__body">
-<div class="video-spotlight-card__meta">AI Agents and MCP · 2026 · Azure SRE Agent · 30-Part Masterclass</div>
+<div class="video-spotlight-card__meta" title="AI Agents and MCP · 2026 · Azure SRE Agent · 30-Part Masterclass">AI Agents and MCP · 2026 · Azure SRE Agent · 30-Part Masterclass</div>
 <div class="video-spotlight-card__title"><a href="/videos/#enterprise-ai-agents-agentic-sre">Azure SRE Agent: Enterprise Operations, Security, MCP &amp; FinOps (€) — 30-Part Masterclass</a></div>
 <p class="video-spotlight-card__summary">30-part architectural and business masterclass (8 deep dives + 4 Deep Dive Podcasts EN/ES + 18 Technical Shorts) covering Azure SRE Agent: executive ROI, 3…</p>
 <div class="video-spotlight-card__actions">
-<a href="/videos/#enterprise-ai-agents-agentic-sre" class="video-spotlight-card__cta">▶ Open in Video Hub</a>
+<a href="/videos/#enterprise-ai-agents-agentic-sre" class="video-spotlight-card__cta" title="Open Azure SRE Agent: Enterprise Operations, Security, MCP &amp; FinOps (€) — 30-Part Masterclass in Video Hub">▶ Video Hub</a>
 <a href="https://www.youtube.com/playlist?list=PLRghby2v9o6Q" class="video-spotlight-card__yt" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
 </div>
 </div>
 </div>
-<div class="video-spotlight-card">
-<a href="/videos/#enterprise-ai-agents-agentic-sre" class="video-spotlight-card__media video-spotlight-card__media--playlist" title="Open (01/06) History of Modern AI: From Turing &amp; Transformers to Production AI Engineering (18-Part Series) in Video Hub">
+<div class="video-spotlight-card video-spotlight-card--extra">
+<a href="/videos/#enterprise-ai-agents-agentic-sre" class="video-spotlight-card__media" title="Open (01/06) History of Modern AI: From Turing &amp; Transformers to Production AI Engineering (18-Part Series) in Video Hub">
+<img src="https://i.ytimg.com/vi/OoNCZa84c_E/hqdefault.jpg" alt="(01/06) History of Modern AI: From Turing &amp; Transformers to Production AI Engineering (18-Part Series)" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
 <span class="video-spotlight-card__badge">📌 INTRO · AI ENGINEERING</span>
 <span class="video-spotlight-card__lang">EN</span>
 <span class="video-spotlight-card__play" aria-hidden="true">▶ Open Series</span>
 </a>
 <div class="video-spotlight-card__body">
-<div class="video-spotlight-card__meta">AI Agents and MCP · 2026 · History of Modern AI · SWE vs. AI Engineer</div>
+<div class="video-spotlight-card__meta" title="AI Agents and MCP · 2026 · History of Modern AI · SWE vs. AI Engineer">AI Agents and MCP · 2026 · History of Modern AI · SWE vs. AI Engineer</div>
 <div class="video-spotlight-card__title"><a href="/videos/#enterprise-ai-agents-agentic-sre">(01/06) History of Modern AI: From Turing &amp; Transformers to Production AI Engineering (18-Part Series)</a></div>
 <p class="video-spotlight-card__summary">Flagship introduction tracing 76 years of AI (Turing, AI Winters, AlexNet, AlphaGo, all 8 Transformer authors, DeepSeek R1, Agents) leading into the 18-part…</p>
 <div class="video-spotlight-card__actions">
-<a href="/videos/#enterprise-ai-agents-agentic-sre" class="video-spotlight-card__cta">▶ Open in Video Hub</a>
+<a href="/videos/#enterprise-ai-agents-agentic-sre" class="video-spotlight-card__cta" title="Open (01/06) History of Modern AI: From Turing &amp; Transformers to Production AI Engineering (18-Part Series) in Video Hub">▶ Video Hub</a>
 <a href="https://www.youtube.com/watch?v=OoNCZa84c_E&list=PLelL9hvj6Tfo" class="video-spotlight-card__yt" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
 </div>
 </div>
 </div>
 </div>
+<label for="spotlight-expand-more" class="video-shorts-showmore video-spotlight-showmore"><span class="video-shorts-showmore__more">▼ Show 2 more Pinned</span><span class="video-shorts-showmore__less">▲ Show fewer Pinned</span></label>
 <div class="video-shorts-strip">
 <div class="video-shorts-header">
 <span class="video-shorts-header__title">⚡ Quick-Hit Architectural Shorts</span>

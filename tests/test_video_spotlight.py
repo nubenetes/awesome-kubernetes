@@ -196,9 +196,23 @@ class TestVideoSpotlight(unittest.TestCase):
         self.assertNotIn('video-recent-details" open', index_md)
 
         # Every video in data/pinned_videos.yaml must be permanently displayed on the homepage
-        for spec in load_pinned_videos(PINNED_VIDEOS_PATH):
+        pinned_specs = load_pinned_videos(PINNED_VIDEOS_PATH)
+        for spec in pinned_specs:
             self.assertIn(spec["id"], index_md, f"Pinned video {spec['id']} missing from v2-docs/index.md")
             self.assertIn(spec["spotlight_label"], index_md)
+
+        # Fixed 3-column desktop spotlight row + pure-CSS toggle for overflow pinned cards
+        import re as _re
+        self.assertIn('id="spotlight-expand-more"', index_md)
+        self.assertIn('class="video-spotlight-card video-spotlight-card--extra"', index_md)
+        self.assertIn("Show 2 more Pinned", index_md)
+        self.assertIn("https://i.ytimg.com/vi/OoNCZa84c_E/hqdefault.jpg", index_md)
+        m_spot = _re.search(r'<div class="video-spotlight-grid">(.*?)<label for="spotlight-expand-more"', index_md, _re.S)
+        self.assertIsNotNone(m_spot)
+        spot_cards = _re.findall(r'<div class="(video-spotlight-card(?: [^"]*)?)">', m_spot.group(1))
+        self.assertEqual(len(spot_cards), len(pinned_specs))
+        self.assertEqual(sum("--extra" not in c for c in spot_cards), 3)
+        self.assertEqual(sum("--extra" in c for c in spot_cards), len(pinned_specs) - 3)
 
         # Section order: Trending Now -> Featured and Recent Videos -> Foundations Track / DevOps Big Picture
         trending_pos = index_md.index("## Trending Now")
@@ -257,6 +271,12 @@ class TestVideoSpotlight(unittest.TestCase):
 
         with open("docs/static/v2_elite.css", "r", encoding="utf-8") as f:
             css = f.read()
+        self.assertIn(".video-spotlight-grid", css)
+        m_grid = _re.search(r'\.video-spotlight-grid\s*\{([^}]*)\}', css)
+        self.assertIsNotNone(m_grid)
+        self.assertIn("grid-template-columns: repeat(3, minmax(0, 1fr))", m_grid.group(1))
+        self.assertIn(".video-spotlight-toggle", css)
+        self.assertIn(".video-spotlight-card--extra", css)
         self.assertIn(".video-shorts-grid", css)
         self.assertIn(".video-short-card", css)
         self.assertIn(".video-media-tabs", css)
