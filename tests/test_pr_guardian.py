@@ -184,6 +184,35 @@ class TestPRGuardianGates(unittest.TestCase):
         self.assertFalse(ok_maint)
         self.assertTrue(any("script" in r.lower() for r in reasons_maint))
 
+        # Allow inline application/ld+json Schema.org blocks in v2-docs/ only (no src=)
+        for v2_path in ("v2-docs/index.md", "v2-docs/videos/index.md"):
+            ok_jsonld, reasons_jsonld = validate_maintainer_pr(
+                [{"filename": v2_path, "status": "modified", "patch": '+<script type="application/ld+json">{"@context":"https://schema.org"}</script>'}],
+                get_file_content_fn=lambda _: "",
+            )
+            self.assertTrue(ok_jsonld, f"Expected JSON-LD to be allowed in {v2_path}, got: {reasons_jsonld}")
+
+        ok_jsonld_src, reasons_jsonld_src = validate_maintainer_pr(
+            [{"filename": "v2-docs/index.md", "status": "modified", "patch": '+<script type="application/ld+json" src="https://evil.example/x.js"></script>'}],
+            get_file_content_fn=lambda _: "",
+        )
+        self.assertFalse(ok_jsonld_src)
+        self.assertTrue(any("script" in r.lower() for r in reasons_jsonld_src))
+
+        ok_v1_jsonld, reasons_v1_jsonld = validate_maintainer_pr(
+            [{"filename": "docs/azure.md", "status": "modified", "patch": '+<script type="application/ld+json">{}</script>'}],
+            get_file_content_fn=lambda _: "",
+        )
+        self.assertFalse(ok_v1_jsonld)
+        self.assertTrue(any("script" in r.lower() for r in reasons_v1_jsonld))
+
+        ok_v2_inline_js, reasons_v2_inline_js = validate_maintainer_pr(
+            [{"filename": "v2-docs/index.md", "status": "modified", "patch": "+<script>alert(1)</script>"}],
+            get_file_content_fn=lambda _: "",
+        )
+        self.assertFalse(ok_v2_inline_js)
+        self.assertTrue(any("script" in r.lower() for r in reasons_v2_inline_js))
+
     def test_gate2_live_url_and_github_mvq_verification(self):
         def handler(request: httpx.Request) -> httpx.Response:
             u = str(request.url)
