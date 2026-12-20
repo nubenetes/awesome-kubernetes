@@ -68,6 +68,7 @@ pinned_videos:
     ai_summary: "30-part architectural and business masterclass (8 deep dives + 4 Deep Dive Podcasts EN/ES + 18 Technical Shorts) covering Azure SRE Agent: executive ROI, 3 operating patterns, Review vs. Autonomous modes, Retained Operational Memory, micro-VM sandbox & VNet security, 5 extensibility primitives (Plugins, Subagents, Python, MCP, Hooks), Bicep IaC, Teams @mentions, AWS/GCP multicloud, the FinOps Plugin (18-section Dashboard, Decision Briefing, 7 slash commands, ARM MCP, read-only guardrails), and EUR AAU FinOps."
   - id: OoNCZa84c_E
     url: https://www.youtube.com/watch?v=OoNCZa84c_E&list=PLelL9hvj6Tfo
+    thumb_video_id: OoNCZa84c_E
     hub_href: /videos/#enterprise-ai-agents-agentic-sre
     order: 5
     spotlight_label: "History of Modern AI · SWE vs. AI Engineer"

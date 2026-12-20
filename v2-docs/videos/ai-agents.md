@@ -82,6 +82,7 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
     <center markdown="1">
 
     <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLelL9hvj6Tfo" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLelL9hvj6Tfo" data-channel="nubenetes" data-format="playlist" data-duration-sec="-1" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/OoNCZa84c_E/hqdefault.jpg" alt="[01/06] History of Modern AI: From Turing &amp; Transformers to Production AI Engineering (18-Part Series)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-playlist-bg" />
       <div class="video-lazy-playlist-poster">
         <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
         <div class="video-lazy-playlist-title">[01/06] History of Modern AI: From Turing & Transformers to Production AI Engineering (18-Part Series)</div>

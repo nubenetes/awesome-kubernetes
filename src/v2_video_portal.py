@@ -713,6 +713,7 @@ def _engagement_total(entry: dict) -> int:
 def build_video_spotlight_md(
     inventory: dict,
     max_items: int = 17,
+    visible_pinned: int = 3,
     max_shorts: int = 15,
     visible_shorts: int = 5,
     max_podcasts: int = 20,
@@ -724,7 +725,8 @@ def build_video_spotlight_md(
     """
     Build a deterministic, zero-AI-token '## Featured and Recent Videos' section for v2-docs/index.md.
     - Permanently pinned videos (from data/pinned_videos.yaml + highlight_on_index entries) render
-      as always-visible 16:9 spotlight cards with lazy-loaded YouTube thumbnails and zero iframes.
+      as 16:9 spotlight cards with lazy-loaded YouTube thumbnails and zero iframes: 1 visible row
+      of 3 cards on desktop + a 1-click CSS toggle revealing remaining pinned cards.
     - Quick-Hit Shorts strip shows 1 visible row of 5 vertical Shorts + a 1-click CSS toggle
       revealing up to 15 Shorts total.
     - Unified 16:9 Media Switcher (`Deep-Dive Podcasts` default tab | `Long-Form Deep Dives` 1-click tab)
@@ -1220,16 +1222,19 @@ def build_video_spotlight_md(
             watch_href = url
         return video_id or "", theme_title, hub_href, watch_href
 
+    extra_pinned_count = max(len(pinned_selected) - visible_pinned, 0)
     lines = [
         VIDEO_SPOTLIGHT_START,
         "",
         "## Featured and Recent Videos",
         "",
         '<div class="video-spotlight-section">',
-        '<div class="video-spotlight-grid">',
     ]
+    if extra_pinned_count > 0:
+        lines.append('<input type="checkbox" id="spotlight-expand-more" class="video-spotlight-toggle" />')
+    lines.append('<div class="video-spotlight-grid">')
 
-    for url, entry in pinned_selected:
+    for idx, (url, entry) in enumerate(pinned_selected):
         video_id, theme_title, hub_href, watch_href = _resolve_video_links(url, entry)
         safe_title = _sanitize_link_title(entry.get("title", "YouTube Video"))
         html_title = html.escape(safe_title)
@@ -1255,9 +1260,13 @@ def build_video_spotlight_md(
         dur_badge = f'<span class="video-spotlight-card__duration">{html.escape(dur_str)}</span>' if dur_str else ""
 
         thumb_id = video_id or str(entry.get("thumb_video_id") or "").strip()
+        if not thumb_id:
+            m_v = re.search(r"[?&]v=([A-Za-z0-9_-]{11})", url or "")
+            if m_v:
+                thumb_id = m_v.group(1)
         if thumb_id:
             open_title = f"Open {html_title} in Video Hub"
-            play_label = "▶ Watch" if video_id else "▶ Open Course"
+            play_label = "▶ Watch" if video_id else ("▶ Open Series" if "series" in safe_title.lower() else "▶ Open Course")
             media_lines = [
                 f'<a href="{hub_href}" class="video-spotlight-card__media" title="{open_title}">',
                 f'<img src="https://i.ytimg.com/vi/{thumb_id}/hqdefault.jpg" alt="{html_title}" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />',
@@ -1279,15 +1288,16 @@ def build_video_spotlight_md(
                 '</a>',
             ]
 
-        lines.append('<div class="video-spotlight-card">')
+        extra_cls = " video-spotlight-card--extra" if idx >= visible_pinned else ""
+        lines.append(f'<div class="video-spotlight-card{extra_cls}">')
         lines.extend(media_lines)
         lines.extend([
             '<div class="video-spotlight-card__body">',
-            f'<div class="video-spotlight-card__meta">{meta_html}</div>',
+            f'<div class="video-spotlight-card__meta" title="{meta_html}">{meta_html}</div>',
             f'<div class="video-spotlight-card__title"><a href="{hub_href}">{html_title}</a></div>',
             f'<p class="video-spotlight-card__summary">{takeaway_html}</p>',
             '<div class="video-spotlight-card__actions">',
-            f'<a href="{hub_href}" class="video-spotlight-card__cta">▶ Open in Video Hub</a>',
+            f'<a href="{hub_href}" class="video-spotlight-card__cta" title="Open {html_title} in Video Hub">▶ Video Hub</a>',
             f'<a href="{watch_href}" class="video-spotlight-card__yt" target="_blank" rel="noopener noreferrer">YouTube ↗</a>',
             '</div>',
             '</div>',
@@ -1295,6 +1305,13 @@ def build_video_spotlight_md(
         ])
 
     lines.append("</div>")
+    if extra_pinned_count > 0:
+        lines.append(
+            f'<label for="spotlight-expand-more" class="video-shorts-showmore video-spotlight-showmore">'
+            f'<span class="video-shorts-showmore__more">▼ Show {extra_pinned_count} more Pinned</span>'
+            f'<span class="video-shorts-showmore__less">▲ Show fewer Pinned</span>'
+            f'</label>'
+        )
 
     if shorts_selected:
         extra_shorts_count = max(len(shorts_selected) - visible_shorts, 0)
