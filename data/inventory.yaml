@@ -798254,16 +798254,20 @@ https://www.youtube.com/playlist?list=PLfdgU1_-HAx8:
   title: 'AKS for IT Admins: Introduction to Containers, Kubernetes & AKS (36-Episode
     Official Course)'
   description: null
-  year: '2026'
+  year: N/A
   stars: 5
-  ai_summary: Official 36-episode (7-module, ~10.5-hour) Microsoft Learn hands-on
-    video course by Principal Cloud Advocate Vinicius Apolinario helping IT/Ops and
-    VM administrators translate virtual machines, networking, storage, identity, monitoring,
-    AKS Automatic, Azure Copilot, Azure SRE Agent, and security concepts into production
-    containers, Kubernetes, and Azure Kubernetes Service (AKS) operations.
+  ai_summary: This official 36-episode Microsoft Learn video course serves as an architectural
+    bridge for traditional IT/Ops and VM administrators transitioning to container
+    orchestration on Azure Kubernetes Service (AKS). It systematically maps legacy
+    infrastructure primitives—such as virtual machines, networking, storage, and identity—to
+    cloud-native Kubernetes constructs, while introducing modern operational tooling
+    including AKS Automatic, Azure Copilot, and Azure SRE Agent. As a vendor-specific
+    managed service curriculum, it trades multi-cloud portability for deep Azure ecosystem
+    integration, making it an ideal onboarding resource for enterprise teams standardizing
+    on CNCF-conformant AKS.
   language: English
-  resource_type: Video
-  complexity: null
+  resource_type: Course
+  complexity: Intermediate
   is_microservice: false
   status: online
   addition_method: null
@@ -798272,12 +798276,20 @@ https://www.youtube.com/playlist?list=PLfdgU1_-HAx8:
   last_checked: null
   needs_ai_refresh: false
   discovered_at: '2026-11-18T12:00:00+01:00'
-  last_ai_eval: null
+  last_ai_eval: '2026-12-20T12:05:27.124213+01:00'
   company: Microsoft Learn
   geo_region: null
-  hierarchy: []
+  hierarchy:
+  - Cloud Native & Kubernetes
+  - Managed Kubernetes
+  - Azure Kubernetes Service (AKS)
   tags:
-  - '[DE FACTO STANDARD]'
+  - '[GUIDE]'
+  - '[ENTERPRISE-STABLE]'
+  - '[KUBERNETES]'
+  - '[AKS]'
+  - '[AZURE]'
+  - '[CLOUD-AI]'
   v1_locations:
   - docs/azure.md
   - docs/managed-kubernetes-in-public-cloud.md
@@ -798293,6 +798305,8 @@ https://www.youtube.com/playlist?list=PLfdgU1_-HAx8:
   thumb_video_id: U-0idLC4JKA
   hub_href: /videos/cloud-native/#azure-kubernetes-service-aks-for-it-admins
   source_provenance: Official Microsoft Learn YouTube Playlist
+  v1_section: Videos
+  is_special: false
 https://jhooq.com/tools/cidr-calculator:
   title: 'jhooq.com: CIDR Calculator'
   description: '- Browser-based IPv4 and IPv6 CIDR calculator: usable hosts per subnet
