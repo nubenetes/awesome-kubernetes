@@ -8,9 +8,9 @@
   "fresh_2025_2026_count": 11,
   "top_tags": [
     "[COMMUNITY-TOOL]",
-    "[EMERGING]",
-    "[ENTERPRISE-STABLE]",
     "[DE FACTO STANDARD]",
+    "[ENTERPRISE-STABLE]",
+    "[EMERGING]",
     "[SRE]",
     "[AI-INFRASTRUCTURE]",
     "[AIOPS]",
@@ -67,7 +67,6 @@
       "tags": [
         "[AZURE]",
         "[CASE STUDY]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[INCIDENT-MANAGEMENT]",
         "[SRE]"
@@ -85,7 +84,6 @@
       "tags": [
         "[AI-INFRASTRUCTURE]",
         "[DIAGNOSTICS]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[LLM]",
@@ -104,7 +102,6 @@
       "tags": [
         "[AIOPS]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[INCIDENT-RESPONSE]",
         "[SRE]"
       ],
@@ -119,7 +116,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "This technical post explores how Cloudflare diagnosed and optimized a critical UEFI-stage boot bottleneck affecting their Gen12 bare-metal fleet of nearly 2,000 servers. Engineers traced the multi-hour reboot delays to an unoptimized linear search through empty network boot interfaces triggered after routine firmware updates. The resolution involved explicit PXE network boot sequence declarations, custom UEFI configuration validation steps using a stateful `uefi-same-hex` boolean flag, and iPXE automation that brought reboots down from hours to minutes."

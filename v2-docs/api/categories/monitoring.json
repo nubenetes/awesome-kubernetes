@@ -10,10 +10,10 @@
     "[COMMUNITY-TOOL]",
     "[DE FACTO STANDARD]",
     "[LEGACY]",
-    "[EMERGING]",
     "[GUIDE]",
     "[ENTERPRISE-STABLE]",
     "[EBPF]",
+    "[EMERGING]",
     "[LLM]"
   ],
   "resources": [
@@ -221,7 +221,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "A Jenkins Pipeline Shared Library designed to standardize Elastic APM component deployments. While modern GitOps (e.g., ArgoCD) has largely replaced Jenkins for cloud-native delivery, this Groovy library remains highly valuable for organizations maintaining complex, legacy Jenkins-centric pipelines."
@@ -236,7 +235,6 @@
       "cncf_status": null,
       "tags": [
         "[ALERTING]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[PROMETHEUS]"
       ],
@@ -251,7 +249,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "A technical breakdown of the Azure App Service Auto-Heal capability, showing how to trigger automated mitigation actions during performance regressions. It explains how to collect diagnostic artifacts, such as thread dumps, memory dumps, and profiler traces, right before an instance restarts. This proactive debugging practice prevents transient microservice failures from escalating into major outages."
@@ -265,7 +262,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "An active, community-maintained fork of ElastAlert designed to query Elasticsearch and trigger real-time alerts based on specific log patterns, spike anomalies, or flatlines. Integrates directly with Slack, Email, PagerDuty, and custom webhooks."
@@ -279,7 +275,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "A modern APM for metrics,traces and logs, also datav is a lightweight alternative to Grafana. It has fully native support for open-telemetry, is an open-source alternative to DataDog, NewRelic."
@@ -335,7 +330,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[COMMUNITY-TOOL]",
         "[EMERGING]",
         "[KUBERNETES]"
       ],

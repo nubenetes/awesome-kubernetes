@@ -9,8 +9,8 @@
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[GUIDE]",
-    "[DE FACTO STANDARD]",
     "[DRP-RESILIENCE]",
+    "[DE FACTO STANDARD]",
     "[LEGACY]"
   ],
   "resources": [
@@ -23,7 +23,6 @@
       "gh_license": "MIT",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "One of the most starred and utilized Markdown references on GitHub. Curator Insight emphasizes its extreme offline utility. Live Grounding validates its legacy status as the primary standard for formatting across modern source code platforms."

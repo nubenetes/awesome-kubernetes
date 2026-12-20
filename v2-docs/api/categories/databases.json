@@ -4,17 +4,17 @@
   "title": "Databases",
   "dimension": "Data & Advanced Analytics",
   "url": "https://nubenetes.com/databases/",
-  "resource_count": 146,
+  "resource_count": 147,
   "fresh_2025_2026_count": 17,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[GUIDE]",
     "[DE FACTO STANDARD]",
     "[CASE STUDY]",
-    "[EMERGING]",
     "[LEGACY]",
     "[DRP-RESILIENCE]",
-    "[ENTERPRISE-STABLE]"
+    "[EMERGING]",
+    "[DB]"
   ],
   "resources": [
     {
@@ -53,8 +53,7 @@
       "cncf_status": null,
       "tags": [
         "[DB]",
-        "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]"
+        "[DE FACTO STANDARD]"
       ],
       "summary": "CockroachDB documentation for Kubernetes outlines the deployment and management of a distributed SQL database utilizing cloud-native operators. It guarantees high availability, serializable ACID transactions, and automated multi-region data distribution across cluster failure domains. The architectural trade-off involves higher storage overhead and CPU cost in exchange for resilient, linear scalability. It integrates natively via custom operators and StatefulSets in enterprise Kubernetes environments."
     },
@@ -132,7 +131,6 @@
       "gh_license": "MIT",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "An essential database comparison CLI tool and Python library designed to calculate cryptographic data drift and structural differences between massive, disparate relational database environments."
@@ -186,7 +184,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "RadonDB's legacy operator and integration configurations for orchestrating ClickHouse OLAP environments. Highly useful as a historic reference for custom columnar database operators."
@@ -200,8 +197,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
-        "[EMERGING]",
         "[LEGACY]"
       ],
       "summary": "An experimental, lightweight ORM library for Graph databases developed by BBVA. While highly interesting for research, it exhibits low active maintenance and is kept primarily as an architectural design reference."
@@ -228,7 +223,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[COMMUNITY-TOOL]",
         "[EMERGING]"
       ],
       "summary": "Demonstrates native PowerShell script templates to automate Microsoft SQL Server backups. Offers a valuable guide for planning traditional database state transitions into hybrid Kubernetes clusters."

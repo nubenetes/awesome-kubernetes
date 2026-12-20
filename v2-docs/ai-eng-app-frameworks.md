@@ -9,14 +9,14 @@ trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai-eng-app-frameworks.md"
 description: "Top AI Engineering: App Frameworks resources for 2026, AI-ranked: Haystack by deepset, LangGraph Runtime v1.2.25 and more — curated Cloud Native tools, guides."
+search:
+  boost: 2
 ---
 # AI App Development, Agent Frameworks and Retrieval (AI Engineering Pillar 2)
 
-!!! tip "Nubenetes V2 Elite Portal"
-    You are browsing the AI-Curated V2 Elite Edition. Looking for the exhaustive list of references? Check out the [**V1 Historical Archive**](/v1/ai-eng-app-frameworks/).
-
-!!! info "Architectural Context"
-    Detailed reference for AI App Development, Agent Frameworks and Retrieval (AI Engineering Pillar 2) in the context of AI.
+<div class="v2-cat-intel" markdown="0">
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">AI</span><span class="v2-intel-chip"><strong>8</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>8</strong> Fresh (2025–2026)</span><a class="v2-intel-v1" href="/v1/ai-eng-app-frameworks/">📚 V1 Archive ↗</a></div>
+</div>
 
 !!! abstract "Deep-Dive Topic Pages"
     [AI Engineering Roadmap](ai-engineering.md) · [1. Core AI & Models](ai-eng-core-stack.md) · [3. Cloud, Docker & K8s](ai-eng-infra-cloud.md) · [4. Evals & Observability](ai-eng-prod-evals.md) · [RAG, OKF & Knowledge](ai-rag-okf.md) · [AI Agents & MCP](ai-agents-mcp.md)
@@ -97,10 +97,12 @@ Enterprise AI applications combine dense semantic embeddings, sparse keyword sco
 REST APIs (`16.7%`) and TypeScript (`16.6%`) form the application contract between LLM inference and end users: Server-Sent Events (SSE) token streaming, exponential backoff, multi-provider fallbacks ([LiteLLM](https://docs.litellm.ai)), and durable job queues.
 
 
+<div id="curated-resources" class="v2-resources-start"></div>
+
 ## Curated References And Frameworks
 
-  - **(2026)** [LangGraph Runtime v1.2.25](https://github.com/langchain-ai/langgraph/releases/tag/1.2.25) <span class='md-tag md-tag--info'>⭐ 46274</span> <svg class="v2-sparkline" width="50" height="15" viewBox="0 0 50 15" style="vertical-align: middle; display: inline-block; margin-left: 6px;" title="Activity Trend"><defs><linearGradient id="spark-grad-5d04a4fd" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(34, 211, 238, 0.2)" /><stop offset="100%" stop-color="var(--md-accent-fg-color)" /></linearGradient></defs><path class="v2-sparkline-path" d="M 0 5 L 10 6 L 20 12 L 30 13 L 40 2 L 50 5" fill="none" stroke="url(#spark-grad-5d04a4fd)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="50" cy="5" r="2" fill="var(--md-accent-fg-color)" /></svg> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> — Fixes live tool-event streaming via stream_mode='tools' and ensures deterministic message ID assignment prior to checkpoint persistence.
-  - **(2026)** [Pydantic AI v2.79.0](https://github.com/pydantic/pydantic-ai/releases/tag/v2.79.0) <span class='md-tag md-tag--info'>⭐ 21677</span> <svg class="v2-sparkline" width="50" height="15" viewBox="0 0 50 15" style="vertical-align: middle; display: inline-block; margin-left: 6px;" title="Activity Trend"><defs><linearGradient id="spark-grad-d53b2bd0" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(34, 211, 238, 0.2)" /><stop offset="100%" stop-color="var(--md-accent-fg-color)" /></linearGradient></defs><path class="v2-sparkline-path" d="M 0 11 L 10 3 L 20 9 L 30 4 L 40 3 L 50 5" fill="none" stroke="url(#spark-grad-d53b2bd0)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="50" cy="5" r="2" fill="var(--md-accent-fg-color)" /></svg> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — Major feature release introducing media size limits, file conversion, MCP lazy connections, durable CodeMode replay guards, and Pax plan/fork modes.
+  - **(2026)** [LangGraph Runtime v1.2.25](https://github.com/langchain-ai/langgraph/releases/tag/1.2.25) <span class='md-tag md-tag--info'>⭐ 46k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-12-13'>🟢 2026-12</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Fixes live tool-event streaming via stream_mode='tools' and ensures deterministic message ID assignment prior to checkpoint persistence.
+  - **(2026)** [Pydantic AI v2.79.0](https://github.com/pydantic/pydantic-ai/releases/tag/v2.79.0) <span class='md-tag md-tag--info'>⭐ 22k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-12-13'>🟢 2026-12</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — Major feature release introducing media size limits, file conversion, MCP lazy connections, durable CodeMode replay guards, and Pax plan/fork modes.
   - **(2026)** [Haystack by deepset](https://haystack.deepset.ai) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Modular open-source orchestration framework for production hybrid search and customizable RAG pipelines.
   - **(2026)** [LangChain and LangGraph Documentation](https://python.langchain.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Industry-wide Python/TypeScript framework for stateful agent graphs, tool orchestration, and RAG pipelines.
   - **(2026)** [LlamaIndex Documentation](https://docs.llamaindex.ai) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[RAG]</span> — Data-framework specializing in document ingestion, agentic RAG workflows, and structured knowledge indexing.

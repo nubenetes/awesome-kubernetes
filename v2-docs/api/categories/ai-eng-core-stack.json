@@ -66,8 +66,7 @@
       "gh_license": "MIT",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
-        "[EMERGING]"
+        "[DE FACTO STANDARD]"
       ],
       "summary": "Fixes OpenTelemetry 1.46 logging compatibility and documents CSRF security considerations when using Pydantic's Json type."
     },

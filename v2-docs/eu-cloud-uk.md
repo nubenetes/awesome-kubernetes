@@ -9,14 +9,14 @@ trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/eu-cloud-uk.md"
 description: "Curated, AI-ranked United Kingdom Sovereign Cloud & DCs resources for the 2026 Cloud Native architect: top-tier tools, guides and references (European Sovereign."
+search:
+  boost: 2
 ---
 # United Kingdom Sovereign Cloud and Private Data Centers
 
-!!! tip "Nubenetes V2 Elite Portal"
-    You are browsing the AI-Curated V2 Elite Edition. Looking for the exhaustive list of references? Check out the [**V1 Historical Archive**](/v1/eu-cloud-uk/).
-
-!!! info "Architectural Context"
-    Detailed reference for United Kingdom Sovereign Cloud and Private Data Centers in the context of European Sovereign Cloud & Private DCs.
+<div class="v2-cat-intel" markdown="0">
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">European Sovereign Cloud &amp; Private DCs</span><span class="v2-intel-chip"><strong>13</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>13</strong> Fresh (2025–2026)</span><a class="v2-intel-v1" href="/v1/eu-cloud-uk/">📚 V1 Archive ↗</a></div>
+</div>
 
 !!! abstract "Deep-Dive Topic Pages"
     [EU Sovereign Cloud Overview & TCO](eu-sovereign-cloud.md) · [Netherlands & Benelux Cloud & DCs](eu-cloud-benelux.md) · [France Sovereign Cloud & Private DCs](eu-cloud-france.md) · [Nordics Green Cloud & AI Factories](eu-cloud-nordics.md) · [IaC Automation & Maturity](eu-cloud-iac-maturity.md) · [Hypervisors, IaaS, K8s & AI](eu-cloud-workloads-stack.md) · [RPO, RTO, SLAs & DRP](eu-cloud-resilience-sla.md)
@@ -68,6 +68,8 @@ Although **outside the EU-27 / EEA legal bloc** post-Brexit, the **United Kingdo
     5. **Post-Brexit Dual EU + UK Compliance Split:** Use portable [**OpenTofu**](https://opentofu.org) + Kubernetes stacks deploying UK-citizen data to [**Civo London**](https://www.civo.com) / [**Brightbox**](https://www.brightbox.com) and EU-citizen data simultaneously to **Amsterdam** ([**Cyso**](https://cyso.com)/[**Scaleway**](https://www.scaleway.com/en)) or **Paris** ([**OVHcloud**](https://www.ovhcloud.com/en-ie)).
 
 
+<div id="curated-resources" class="v2-resources-start"></div>
+
 ## London Docklands Slough And Regional UK Colocation And AI Data Centers
 
   - **(2026)** [Crown Hosting Data Centres (UK Cabinet Office and Ark JV)](https://www.crownhostingdc.co.uk) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Joint venture between the UK Cabinet Office and Ark Data Centres providing high-efficiency, security-cleared sovereign colocation halls for UK central government departments and public bodies.
@@ -80,15 +82,15 @@ Although **outside the EU-27 / EEA legal bloc** post-Brexit, the **United Kingdo
   - **(2026)** [UK G-Cloud Framework Buyers and Procurement Guide](https://www.gov.uk/guidance/g-cloud-buyers-guide) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Official UK Government Digital Marketplace framework enabling compliant public-sector procurement across British and European cloud hosting, SaaS, and sovereign support vendors.
   - **(2026)** [UK ICO: UK GDPR Official Guidance and Resources](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Information Commissioner's Office reference governing post-Brexit UK data protection, international data transfer agreements (IDTA), and EU–UK adequacy compliance.
   - **(2026)** [UK NCSC Cloud Security Guidance (14 Cloud Principles)](https://www.ncsc.gov.uk/collection/cloud) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Authoritative National Cyber Security Centre framework defining encryption, data-in-transit, personnel vetting, and legal jurisdiction assessments for UK government and regulated enterprises.
-## United Kingdom Sovereign Cloud And Colocation
-
-  - **(2026)** [Civo UK Sovereign Cloud and Managed Kubernetes](https://www.civo.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Fast-provisioning UK-headquartered Kubernetes and RelaxAI cloud offering dedicated UK Sovereign environments, predictable transparent pricing with generous included egress, and NVIDIA GPU workloads.
-  - **(2026)** [Pulsant UK Edge and Private Cloud](https://www.pulsant.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Regional UK data center network (12+ facilities across England and Scotland) combining sovereign private cloud, disaster recovery, and low-latency national interconnection.
 ## United Kingdom Sovereign Cloud And Kubernetes Providers
 
   - **(2026)** [ANS Group UK Sovereign Cloud and Digital Transformation](https://www.ans.co.uk) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Manchester-headquartered British cloud and G-Cloud public-sector specialist providing UK-sovereign private cloud, Kubernetes, and security-cleared managed operations for NHS and local government.
   - **(2026)** [Brightbox UK Enterprise Cloud](https://www.brightbox.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Independent British cloud infrastructure pioneer built for high-availability UK data residency, predictable multi-zone British IaaS, and official Terraform provider automation.
   - **(2026)** [Redcentric UK Public Sector and NHS Sovereign Cloud](https://www.redcentricplc.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — UK-listed managed cloud and HSCN health-network specialist delivering G-Cloud compliant sovereign IaaS, disaster recovery, and British public-sector hosting across owned UK data centers.
+## United Kingdom Sovereign Cloud And Colocation
+
+  - **(2026)** [Civo UK Sovereign Cloud and Managed Kubernetes](https://www.civo.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — Fast-provisioning UK-headquartered Kubernetes and RelaxAI cloud offering dedicated UK Sovereign environments, predictable transparent pricing with generous included egress, and NVIDIA GPU workloads.
+  - **(2026)** [Pulsant UK Edge and Private Cloud](https://www.pulsant.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Regional UK data center network (12+ facilities across England and Scotland) combining sovereign private cloud, disaster recovery, and low-latency national interconnection.
 
 ---
 💡 **Explore Related:** [EU Sovereign Cloud Overview & TCO](./eu-sovereign-cloud.md) | [Spain Sovereign Cloud & Private DCs](./eu-cloud-spain.md) | [Germany Sovereign Cloud & Private DCs](./eu-cloud-germany.md)

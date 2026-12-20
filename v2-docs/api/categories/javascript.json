@@ -4,17 +4,17 @@
   "title": "JavaScript",
   "dimension": "Developer Ecosystem",
   "url": "https://nubenetes.com/javascript/",
-  "resource_count": 30,
-  "fresh_2025_2026_count": 9,
+  "resource_count": 37,
+  "fresh_2025_2026_count": 12,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[DE FACTO STANDARD]",
-    "[EMERGING]",
     "[ENTERPRISE-STABLE]",
     "[GUIDE]",
     "[BROWSER-STORAGE]",
     "[COMPILER]",
-    "[RUST]"
+    "[RUST]",
+    "[TYPESCRIPT]"
   ],
   "resources": [
     {
@@ -53,7 +53,6 @@
       "cncf_status": null,
       "tags": [
         "[BROWSER-STORAGE]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[WEB-ML]"
       ],
@@ -69,7 +68,6 @@
       "cncf_status": null,
       "tags": [
         "[COMPILER]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[RUST]",
         "[TYPESCRIPT]",
@@ -130,6 +128,32 @@
       "summary": "Technical documentation and architectural reference for Getting Started with the DOM in the Javascript ecosystem (edidiongasikpo.com)."
     },
     {
+      "title": "Getting Started with the DOM",
+      "url": "https://edidiongasikpo.com/getting-started-with-the-dom",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and architectural reference for Getting Started with the DOM in the Javascript ecosystem (edidiongasikpo.com)."
+    },
+    {
+      "title": "digitalocean.com: Understanding the DOM — Document Object Model eBook",
+      "url": "https://www.digitalocean.com/community/books/understanding-the-dom-document-object-model-ebook",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A comprehensive pedagogical resource exploring the Document Object Model (DOM) as a programming interface. It introduces how modern browsers parse HTML into tree-like object models and details programmatic mutation approaches using native JavaScript APIs."
+    },
+    {
       "title": "digitalocean.com: Understanding the DOM — Document Object Model eBook",
       "url": "https://www.digitalocean.com/community/books/understanding-the-dom-document-object-model-ebook",
       "year": "2026",
@@ -156,6 +180,19 @@
       "summary": "An analytical guide breaking down DOM traversal and event propagation mechanics (bubbling and capturing). Essential for intermediate UI engineering, it covers the structural boundaries of web browsers and highlights optimization patterns for interface updates."
     },
     {
+      "title": "freecodecamp.org: How the Document Object Model Works in JavaScript – DOM' Tutorial for Beginners",
+      "url": "https://www.freecodecamp.org/news/javascript-dom",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An analytical guide breaking down DOM traversal and event propagation mechanics (bubbling and capturing). Essential for intermediate UI engineering, it covers the structural boundaries of web browsers and highlights optimization patterns for interface updates."
+    },
+    {
       "title": "freecodecamp.org: JavaScript DOM Tutorial – How to Build a Calculator App' in JS",
       "url": "https://www.freecodecamp.org/news/javascript-dom-build-a-calculator-app",
       "year": "2026",
@@ -167,6 +204,32 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "A practical, task-oriented tutorial on DOM manipulation designed for front-end engineers. It walks through building an interactive UI component from scratch, emphasizing dynamic node creation, event handling, and performant state updates in native JavaScript."
+    },
+    {
+      "title": "freecodecamp.org: JavaScript DOM Tutorial – How to Build a Calculator App' in JS",
+      "url": "https://www.freecodecamp.org/news/javascript-dom-build-a-calculator-app",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A practical, task-oriented tutorial on DOM manipulation designed for front-end engineers. It walks through building an interactive UI component from scratch, emphasizing dynamic node creation, event handling, and performant state updates in native JavaScript."
+    },
+    {
+      "title": "freecodecamp.org: How to Get Started With React – A Beginner's Guide",
+      "url": "https://www.freecodecamp.org/news/get-started-with-react-for-beginners",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An introductory foundational guide to React.js. Covers essential SPA concepts including state management, props, components, and virtual DOM, serving as an onboarding tool for full-stack developers."
     },
     {
       "title": "freecodecamp.org: How to Get Started With React – A Beginner's Guide",
@@ -220,6 +283,19 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Comparative review evaluating IntelliJ Rust versus VSCode + rust-analyzer. Analyzes memory footprint, compilation speed feedback loops, macro expansion accuracy, and integrated debugger performance."
+    },
+    {
+      "title": "web.dev/explore/react",
+      "url": "https://web.dev/explore/react",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Google's comprehensive developer resource hub focused on optimizing React application performance. Emphasizes web vitals, code-splitting, bundle reduction, and server-side rendering strategies crucial for designing low-latency web interfaces."
     },
     {
       "title": "web.dev/explore/react",
@@ -351,6 +427,19 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Official announcement details the strategic acquisition of npm by GitHub, paving the way for integrated supply chain security, advanced registry caching, and unified CI/CD workflow security features."
+    },
+    {
+      "title": "useHooks - React Hooks Library",
+      "url": "https://usehooks.com",
+      "year": "2019",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Production-ready React hook recipes facilitating decoupled side effects, event listener bindings, dynamic state persistence, and responsive UI behaviors without custom boilerplate code."
     },
     {
       "title": "useHooks - React Hooks Library",

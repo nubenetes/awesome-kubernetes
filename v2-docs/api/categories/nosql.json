@@ -9,12 +9,12 @@
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[ENTERPRISE-STABLE]",
-    "[EMERGING]",
     "[DE FACTO STANDARD]",
     "[LEGACY]",
     "[DB]",
     "[GPU]",
-    "[GUIDE]"
+    "[GUIDE]",
+    "[HYPERVISOR]"
   ],
   "resources": [
     {
@@ -65,7 +65,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Distributed, schema-free SQL query engine built to query multi-structured data repositories including NoSQL systems, file systems, and cloud object storage pools on-the-fly without metadata pre-definition."
@@ -79,7 +78,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Apache multi-master replicating document database using HTTP/JSON APIs. Features robust, offline-first sync protocols with ACID qualities, backed by Erlang's battle-tested fault tolerance."
@@ -93,7 +91,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Open-source, distributed, column-oriented database running atop Hadoop DFS. Delivers real-time, random read/write storage access to billions of rows, modeled directly after Google's original Bigtable design."
@@ -107,7 +104,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Data warehousing solution built on Apache Hadoop. Translates SQL-like relational queries into underlying MapReduce, Tez, or Spark execution plans, optimizing analytics operations over petabyte-scale data lakes."
@@ -121,7 +117,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Open-source NoSQL database built to push live updates and query changes directly to client-facing web applications. Utilizes its proprietary ReQL language to manage real-time event feeds."
@@ -161,7 +156,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[ENTERPRISE-STABLE]",
         "[LEGACY]"
       ],
       "summary": "Detailed blueprint for migrating legacy relational databases to a hybrid SQL/NoSQL polyglot persistence design. Explores data modeling normalization adjustments, write path segregation, and dual-run synchronization mechanisms."

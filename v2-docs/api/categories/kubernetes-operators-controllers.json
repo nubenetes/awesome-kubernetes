@@ -9,10 +9,10 @@
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[DE FACTO STANDARD]",
-    "[EMERGING]",
-    "[ENTERPRISE-STABLE]",
     "[GPU]",
+    "[EMERGING]",
     "[GUIDE]",
+    "[ENTERPRISE-STABLE]",
     "[LEGACY]",
     "[DRP-RESILIENCE]"
   ],
@@ -66,8 +66,7 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]"
+        "[DE FACTO STANDARD]"
       ],
       "summary": "Surveys advanced production-grade operators that streamline database management, security compliance, and GitOps workflows in enterprise clusters. These controllers reduce human intervention by programmatically enforcing policies and remediating drift. Evaluating third-party operators requires auditing their RBAC permissions and CRD upgrade safety."
     },
@@ -148,7 +147,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[HYPERVISOR]"
       ],
       "summary": "Kamaji turns any Kubernetes management cluster into a high-density Kubernetes-as-a-Service (KaaS) control plane factory by running each tenant kube-apiserver, controller-manager, and scheduler as lightweight Pods backed by a shared multi-tenant etcd, PostgreSQL, or MySQL/NATS datastore. Paired with Cluster API providers (CAPK/KubeVirt, Metal3, or BYOH) and Konnectivity tunnels, it eliminates three dedicated control-plane VMs per tenant cluster and accelerates API provisioning to sub-minute readiness."
@@ -162,8 +160,7 @@
       "gh_license": "Apache-2.0",
       "cncf_status": "sandbox",
       "tags": [
-        "[DE FACTO STANDARD]",
-        "[EMERGING]"
+        "[DE FACTO STANDARD]"
       ],
       "summary": "Capsule aggregates namespaces into virtual 'tenants', providing secure multi-tenancy. It enforces dynamic network isolation, storage limits, and ingress classes, forming a foundation for platform engineering."
     },
@@ -176,8 +173,7 @@
       "gh_license": "Apache-2.0",
       "cncf_status": "sandbox",
       "tags": [
-        "[DE FACTO STANDARD]",
-        "[EMERGING]"
+        "[DE FACTO STANDARD]"
       ],
       "summary": "Kuberhealthy schedules dynamic, real-world actions as background test suites. It detects underlying API, network, or storage decay that static monitoring tools overlook by continually validating that clusters are functionally operational."
     },
@@ -320,7 +316,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "An older monitoring operator designed to orchestrate uptime checks across multiple external platforms. Live Grounding indicates that this project has been archived and deprecated in favor of active native alternatives."
@@ -633,8 +628,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
-        "[EMERGING]",
         "[LEGACY]"
       ],
       "summary": "Reforma is an emerging schema validation and dynamic mutation engine for Kubernetes manifests. Operating ahead of deployment pipelines, it allows engineers to declarative-define mutating policies and structural validations on raw YAML. This functions as a lightweight, modular alternative to complex mutating admission webhooks."

@@ -10,10 +10,10 @@
     "[COMMUNITY-TOOL]",
     "[GUIDE]",
     "[DE FACTO STANDARD]",
-    "[EMERGING]",
-    "[ENTERPRISE-STABLE]",
     "[LEGACY]",
     "[EBPF]",
+    "[ENTERPRISE-STABLE]",
+    "[EMERGING]",
     "[CASE STUDY]"
   ],
   "resources": [
@@ -78,8 +78,7 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]"
+        "[DE FACTO STANDARD]"
       ],
       "summary": "Evaluates container and cluster security scanners designed to detect misconfigurations, exposed secrets, and CVEs in running workloads. These tools integrate with admission controllers to block non-compliant pods at runtime. Operations teams must manage scanner alert fatigue by setting appropriate severity thresholds and automated triage rules."
     },
@@ -107,7 +106,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]"
       ],
       "summary": "Details the automated provisioning and lifecycle management of TLS certificates using Cert-Manager and Let's Encrypt within Kubernetes ingress architectures. The controller automates ACME protocol challenges to ensure seamless certificate renewal without downtime. High-availability setups require configuring proper issuer failover and rate-limit handling."
@@ -136,7 +134,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]"
       ],
       "summary": "Provides a security-first primer tailored for practitioners transitioning into cloud-native environments, covering the Kubernetes threat model and defense-in-depth strategies. It explains authentication, authorization, and network isolation boundaries across cluster nodes. Maintaining cluster security demands continuous auditing of service accounts and cluster-role bindings."
@@ -165,7 +162,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[IAC]"
       ],
@@ -194,7 +190,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "Curator Insight: An open-source Kubernetes RBAC static analysis tool designed to identify risky roles, cluster roles, and broad resource access configurations. Live Grounding: The repository is archived and inactive for over 4 years. While the structural rules engine remains historically valuable, it does not support modern Kubernetes RBAC security vectors."
@@ -234,7 +229,6 @@
       "gh_license": "MIT",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "Curator Insight: An OIDC-helper CLI tool for generating kubectl credential configurations. Live Grounding: Inactive for over 4 years; considered legacy under Nubenetes MVQ rules. It has been superseded by tools like kubelogin."
@@ -248,7 +242,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "Curator Insight: KMS integration designed to encrypt secrets inside etcd using external key management systems. Live Grounding: This repository is unmaintained and archived following Ondat's acquisition. Deprioritized under MVQ rules in favor of native Kubernetes KMS v2 features."
@@ -304,7 +297,6 @@
         "[AGENT-INTRUSION]",
         "[CASE STUDY]",
         "[CYBERSECURITY]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[KUBERNETES-SECURITY]",
         "[LATERAL-MOVEMENT]",
@@ -322,7 +314,6 @@
       "cncf_status": null,
       "tags": [
         "[AI-PLATFORMS]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[FEDERATION]",
         "[GPU]",
@@ -340,7 +331,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[HARDENING]",
         "[SECURITY]",
@@ -358,7 +348,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[KUBERNETES]",
         "[MULTI-TENANCY]",
         "[ROOTLESS]",
@@ -375,7 +364,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[PKI]",
         "[SECURITY]",
@@ -392,7 +380,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "The Kubernetes Security Response Committee (SRC) outlines a critical data hygiene initiative to correct historical CVE records that erroneously indicated fixed version fields for old, unfixed issues. Since these corrected records take effect on June 1, 2026, security and vulnerability scanners will begin newly flagging these unresolved CVEs (such as CVE-2021-25740). The post details mitigation checklists and manual RBAC audit guidelines to help platform engineers proactively assess their exposure and risk tolerance."
@@ -409,7 +396,6 @@
         "[AI-AGENT]",
         "[BREACH]",
         "[CASE STUDY]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[HUGGINGFACE]",
         "[LLM]",
@@ -439,7 +425,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "The official Kubernetes SIG operator for managing Seccomp, AppArmor, and SELinux profiles natively. Live Grounding confirms its active role in highly regulated sectors for hardening container execution spaces. It replaces manual node profiling with declarative, cluster-wide configurations."
@@ -453,7 +438,6 @@
       "gh_license": "MIT",
       "cncf_status": null,
       "tags": [
-        "[ENTERPRISE-STABLE]",
         "[LEGACY]"
       ],
       "summary": "Shopify's kubeaudit is a popular open-source tool targeting configuration analysis. Curators note its ability to audit running clusters or local manifests for root execution or privilege escalations. *Live Grounding (2026)*: The repository is archived/read-only, but its audit logic remains highly influential for policy structures."
@@ -467,7 +451,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Major milestone release making CEL-based policy types the primary standard, adding private Sigstore/GitHub attestations, JSON/Terraform mutation, and CVE-2026-50163 remediation."

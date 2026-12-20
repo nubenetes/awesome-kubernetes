@@ -8,11 +8,11 @@
   "fresh_2025_2026_count": 33,
   "top_tags": [
     "[COMMUNITY-TOOL]",
-    "[EMERGING]",
     "[ENTERPRISE-STABLE]",
     "[SECURITY]",
     "[WAF]",
     "[CLOUDFLARE]",
+    "[EMERGING]",
     "[GUIDE]",
     "[NETWORKING]"
   ],
@@ -26,7 +26,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[INCIDENT]",
@@ -46,7 +45,6 @@
       "cncf_status": null,
       "tags": [
         "[DLP]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[SECURITY]",
         "[SERVERLESS]",
@@ -66,7 +64,6 @@
         "[CRYPTOGRAPHY]",
         "[DATA-SOVEREIGNTY]",
         "[EDGE]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[KEY-MANAGEMENT]",
         "[POST-QUANTUM]"
@@ -83,7 +80,6 @@
       "cncf_status": null,
       "tags": [
         "[CLOUDFLARE]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[PHP]",
         "[SECURITY]",
@@ -101,7 +97,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[NETWORKING]",
         "[PROXY]",
@@ -122,7 +117,6 @@
       "tags": [
         "[BOT-MANAGEMENT]",
         "[EDGE-COMPUTE]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[LLM]",
         "[SECURITY]"
@@ -139,7 +133,6 @@
       "cncf_status": null,
       "tags": [
         "[ANALYTICS]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[NETWORK-SECURITY]",
         "[SRE]",
@@ -156,7 +149,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[IAC]",
         "[JAVASCRIPT]",
@@ -176,7 +168,6 @@
       "tags": [
         "[CLOUDFLARE]",
         "[CYBERSECURITY]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[SECURITY]",
         "[WAF]"
@@ -194,7 +185,6 @@
       "tags": [
         "[BGP]",
         "[CASE STUDY]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[INFRASTRUCTURE]",
         "[MCP]",

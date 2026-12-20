@@ -981,5 +981,41 @@ class TestPipelineInvariants(unittest.TestCase):
                     )
 
 
+    def test_v2_portal_usability_signal_hygiene_and_topic_map(self):
+        with open(os.path.join(REPO_ROOT, "docs/overrides/main.html"), "r", encoding="utf-8") as f:
+            overrides_html = f.read()
+        self.assertIn('popovertarget="nb-pop-blueprints"', overrides_html)
+
+        with open(os.path.join(REPO_ROOT, "v2-docs/topic-map.md"), "r", encoding="utf-8") as f:
+            topic_map = f.read()
+        for bad_slug in (
+            "/Infrastructure as Code/",
+            "/Security and Compliance/",
+            "/xamarin/",
+            "/stackstorm/",
+            "/uncategorized/",
+            "/newsql/",
+            "/chef/",
+        ):
+            self.assertNotIn(bad_slug, topic_map, f"Ghost/redirect slug {bad_slug} leaked into topic-map.md")
+
+        for rel in ("v2-docs/kubernetes.md", "v2-docs/sre.md"):
+            with open(os.path.join(REPO_ROOT, rel), "r", encoding="utf-8") as f:
+                txt = f.read()
+            self.assertIn('class="v2-cat-intel"', txt, f"{rel} missing Category Intelligence Bar")
+            self.assertIn('id="curated-resources"', txt, f"{rel} missing #curated-resources boundary marker")
+            self.assertNotIn("[EN CONTENT]", txt, f"{rel} leaked [EN CONTENT] badge")
+            self.assertNotIn("[YAML CONTENT]", txt, f"{rel} leaked [YAML CONTENT] badge")
+            self.assertNotIn("[GO CONTENT]", txt, f"{rel} leaked [GO CONTENT] badge")
+            self.assertNotIn("v2-sparkline", txt, f"{rel} still renders synthetic hash sparkline")
+            h2_headings = re.findall(r"^##\s+(.+)$", txt, re.MULTILINE)
+            if h2_headings:
+                self.assertNotEqual(
+                    h2_headings[0].strip(),
+                    "Standard Reference",
+                    f"{rel} must not lead with unclassified '## Standard Reference'",
+                )
+
+
 if __name__ == "__main__":
     unittest.main()

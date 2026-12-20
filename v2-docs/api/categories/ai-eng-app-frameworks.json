@@ -22,8 +22,7 @@
       "gh_license": "MIT",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
-        "[EMERGING]"
+        "[DE FACTO STANDARD]"
       ],
       "summary": "Fixes live tool-event streaming via stream_mode='tools' and ensures deterministic message ID assignment prior to checkpoint persistence."
     },
@@ -37,7 +36,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
         "[MCP]"
       ],
       "summary": "Major feature release introducing media size limits, file conversion, MCP lazy connections, durable CodeMode replay guards, and Pax plan/fork modes."

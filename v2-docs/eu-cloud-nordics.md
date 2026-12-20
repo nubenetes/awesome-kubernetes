@@ -9,14 +9,14 @@ trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/eu-cloud-nordics.md"
 description: "Curated, AI-ranked Nordics Green Cloud & AI Factories resources for the 2026 Cloud Native architect: top-tier tools, guides and references (European Sovereign."
+search:
+  boost: 2
 ---
 # Nordics Green Cloud and AI Factories
 
-!!! tip "Nubenetes V2 Elite Portal"
-    You are browsing the AI-Curated V2 Elite Edition. Looking for the exhaustive list of references? Check out the [**V1 Historical Archive**](/v1/eu-cloud-nordics/).
-
-!!! info "Architectural Context"
-    Detailed reference for Nordics Green Cloud and AI Factories in the context of European Sovereign Cloud & Private DCs.
+<div class="v2-cat-intel" markdown="0">
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">European Sovereign Cloud &amp; Private DCs</span><span class="v2-intel-chip"><strong>13</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>13</strong> Fresh (2025–2026)</span><a class="v2-intel-v1" href="/v1/eu-cloud-nordics/">📚 V1 Archive ↗</a></div>
+</div>
 
 !!! abstract "Deep-Dive Topic Pages"
     [EU Sovereign Cloud Overview & TCO](eu-sovereign-cloud.md) · [Germany Sovereign Cloud & Private DCs](eu-cloud-germany.md) · [Netherlands & Benelux Cloud & DCs](eu-cloud-benelux.md) · [United Kingdom Sovereign Cloud & DCs](eu-cloud-uk.md) · [IaC Automation & Maturity](eu-cloud-iac-maturity.md) · [Hypervisors, IaaS, K8s & AI](eu-cloud-workloads-stack.md) · [RPO, RTO, SLAs & DRP](eu-cloud-resilience-sla.md)
@@ -68,27 +68,29 @@ Sweden and Finland (*EU Member States*) together with Norway and Iceland (*EEA G
     5. **Nordic Municipality / University Research Cloud (`eSam + Schrems II`):** Deploy [**Safespring**](https://www.safespring.com), [**Bahnhof**](https://bahnhof.se), or [**GleSYS**](https://glesys.com) on standardized OpenStack + [OpenTofu](https://opentofu.org) templates, meeting strict public procurement law cleanly.
 
 
+<div id="curated-resources" class="v2-resources-start"></div>
+
 ## Hydro And Geothermal AI Data Centers And Eurohpc Supercomputing
 
   - **(2026)** [Bulk Infrastructure Nordic Green Data Centers](https://bulkinfrastructure.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Norwegian hyperscale data center and dark-fiber subsea carrier operating Norway's massive renewable-powered NO1 campus and ultra-low-latency transatlantic/Nordic connectivity.
   - **(2026)** [Green Mountain Hydro-Powered Data Centers (Norway and UK)](https://greenmountain.no) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — World-renowned Norwegian ultra-low-PUE colocation operator running fjord-cooled and 100% hydro-powered AI and sovereign enterprise data centers (Stavanger, Rjukan, Oslo).
   - **(2026)** [LUMI Pre-Exascale Supercomputer (CSC Kajaani Finland)](https://lumi-supercomputer.eu) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — One of Europe's cleanest pre-exascale EuroHPC supercomputers in Kajaani powered 100% by hydroelectricity with waste heat exported directly to the local municipal district heating grid.
   - **(2026)** [Verne Sustainable AI Data Centers (Iceland, Finland and UK)](https://www.verne.co) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — High-density HPC and AI colocation specialist running 100% geothermal and hydro campuses across Keflavik (Iceland) and Finland tailored for multi-megawatt LLM training clusters.
-## Nordic Interconnection And Sovereign Governance
-
-  - **(2026)** [Digg: Swedish Agency for Digital Government](https://www.digg.se/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Official Swedish public-sector digital authority issuing sovereign cloud procurement, security, and Schrems II compliance guidance across Sweden.
-  - **(2026)** [Netnod Neutral Nordic Internet Exchange](https://www.netnod.se) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Non-profit Swedish foundation operating critical Nordic IXP peering across Stockholm, Copenhagen, Gothenburg, Lulea, and Helsinki plus root DNS infrastructure.
 ## Nordic Sovereign Cloud And 3-AZ Openstack Providers
 
   - **(2026)** [Bahnhof Swedish Sovereign Cloud and Bunker Data Centers](https://bahnhof.se) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Iconic independent Swedish ISP and cloud operator running ultra-resilient underground Stockholm facilities (including Pionen) with strict Swedish privacy governance and renewable power.
   - **(2026)** [evroc: European Sovereign Hyperscale Cloud Initiative](https://evroc.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Stockholm-headquartered initiative engineering high-security, sustainable European hyperscale cloud and AI data center regions exclusively under EU jurisdiction.
   - **(2026)** [GleSYS Green European Cloud Infrastructure](https://glesys.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Swedish independent sovereign cloud, bare metal, and colocation provider operating owned eco-friendly facilities in Falkenberg, Stockholm, and Oulu with full API/Terraform automation and zero US CLOUD Act ties.
-  - **(2026)** [Safespring Swedish and Norwegian Public-Sector Cloud](https://www.safespring.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Nordic OpenStack cloud built specifically for European academia, municipalities, and public sector (**eSam / Schrems II** compliant), featuring fast automated S3/Compute APIs on 100% renewable energy.
+  - **(2026)** [Safespring Swedish and Norwegian Public-Sector Cloud](https://www.safespring.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — Nordic OpenStack cloud built specifically for European academia, municipalities, and public sector (**eSam / Schrems II** compliant), featuring fast automated S3/Compute APIs on 100% renewable energy.
 ## Nordics Switzerland And Benelux Cloud And AI Providers
 
-  - **(2026)** [Cleura: Compliant European OpenStack Cloud](https://cleura.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Swedish pioneer in open-source Sovereign Cloud Stack (OpenStack + Gardener Kubernetes) offering 3-AZ Swedish regions, Frankfurt/Karlskrona zones, DORA/NIS2 readiness, and strict European legal jurisdiction.
-  - **(2026)** [Elastx: Swedish 3-AZ Sovereign OpenStack Cloud](https://elastx.se/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Swedish enterprise cloud running genuine 3-Availability-Zone OpenStack IaaS and Managed Kubernetes across three physically separated Stockholm data centers powered by 100% renewable hydro energy.
+  - **(2026)** [Cleura: Compliant European OpenStack Cloud](https://cleura.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — Swedish pioneer in open-source Sovereign Cloud Stack (OpenStack + Gardener Kubernetes) offering 3-AZ Swedish regions, Frankfurt/Karlskrona zones, DORA/NIS2 readiness, and strict European legal jurisdiction.
+  - **(2026)** [Elastx: Swedish 3-AZ Sovereign OpenStack Cloud](https://elastx.se/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — Swedish enterprise cloud running genuine 3-Availability-Zone OpenStack IaaS and Managed Kubernetes across three physically separated Stockholm data centers powered by 100% renewable hydro energy.
   - **(2026)** [UpCloud Sovereign European Cloud](https://upcloud.com/docs) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Finnish-owned cloud infrastructure provider operating high-IOPS MaxIOPS NVMe VMs, Managed Kubernetes, Managed Databases, and an active Madrid (`es-mad1`) region alongside Frankfurt, Amsterdam, Helsinki, and Warsaw.
+## Nordic Interconnection And Sovereign Governance
+
+  - **(2026)** [Digg: Swedish Agency for Digital Government](https://www.digg.se/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Official Swedish public-sector digital authority issuing sovereign cloud procurement, security, and Schrems II compliance guidance across Sweden.
+  - **(2026)** [Netnod Neutral Nordic Internet Exchange](https://www.netnod.se) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Non-profit Swedish foundation operating critical Nordic IXP peering across Stockholm, Copenhagen, Gothenburg, Lulea, and Helsinki plus root DNS infrastructure.
 
 ---
 💡 **Explore Related:** [EU Sovereign Cloud Overview & TCO](./eu-sovereign-cloud.md) | [Spain Sovereign Cloud & Private DCs](./eu-cloud-spain.md) | [Germany Sovereign Cloud & Private DCs](./eu-cloud-germany.md)

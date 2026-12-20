@@ -14,7 +14,7 @@
     "[CLOUD-AI]",
     "[DE FACTO STANDARD]",
     "[DRP-RESILIENCE]",
-    "[ENTERPRISE-STABLE]"
+    "[MLOPS]"
   ],
   "resources": [
     {
@@ -28,8 +28,6 @@
       "tags": [
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
-        "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[LLM]",
         "[MLOPS]"
@@ -48,7 +46,6 @@
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
         "[DRP-RESILIENCE]",
-        "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[IAC]",
         "[LLM]",
@@ -66,7 +63,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
         "[LLM]"
       ],
       "summary": "Cosign-signed Long-Term Support (LTS) patch release of the LiteLLM AI Gateway fixing AWS Bedrock service tier billing, case-insensitive Bearer auth, and Vertex function-call streaming."
@@ -81,7 +77,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
         "[LLM]"
       ],
       "summary": "Landmark 1.0 production release of the high-performance LLM and multimodal inference framework featuring strict config validation, sgl-router integration, and an experimental Rust server."
@@ -96,7 +91,6 @@
       "cncf_status": null,
       "tags": [
         "[DRP-RESILIENCE]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[NEOCLOUD]"
       ],

@@ -12,9 +12,9 @@
     "[DE FACTO STANDARD]",
     "[GUIDE]",
     "[LEGACY]",
-    "[EMERGING]",
     "[CASE STUDY]",
-    "[API-DESIGN]"
+    "[API-DESIGN]",
+    "[API]"
   ],
   "resources": [
     {
@@ -237,7 +237,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[GUIDE]",
         "[LEGACY]"
       ],
@@ -319,7 +318,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "APIDog is an integrated API design, debugging, mocking, and testing toolkit. Merges Swagger, Postman, and mock services into a unified team-based collaborative workspace."
@@ -334,7 +332,6 @@
       "cncf_status": null,
       "tags": [
         "[API-DESIGN]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[PLATFORM-ENGINEERING]",
         "[STATIC-ANALYSIS]"
@@ -353,7 +350,6 @@
         "[API]",
         "[DE FACTO STANDARD]",
         "[DECISIONS-API]",
-        "[ENTERPRISE-STABLE]",
         "[JSON]",
         "[LLM-ROUTING]",
         "[LLM]"
@@ -372,7 +368,6 @@
         "[API-DESIGN]",
         "[CASE STUDY]",
         "[DATABASE]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[PERFORMANCE-OPTIMIZATION]"
       ],
@@ -387,7 +382,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Microcks is a cloud-native platform for mocking and virtualization of APIs (REST, gRPC, GraphQL, AsyncAPI). It speeds up microservices testing by generating mock endpoints and testing compliance directly against enterprise schemas."
@@ -414,7 +408,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[LEGACY]"
       ],
@@ -587,7 +580,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[ENTERPRISE-STABLE]",
         "[LEGACY]"
       ],
       "summary": "Details the trend where mainstream enterprises increasingly operate like software vendors by publishing and consuming high-value API endpoints. By monetizing data and system capabilities through structured APIs, legacy organizations transform static assets into dynamic digital platforms. This shifts business logic borders, making standard interface creation a core commercial objective."
@@ -640,7 +632,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[ENTERPRISE-STABLE]",
         "[LEGACY]"
       ],
       "summary": "Explains why legacy web app application security configurations fall short of API security requirements. Discusses custom API gateway rules, deep OAuth 2.0 validation, and endpoint-level access controls."

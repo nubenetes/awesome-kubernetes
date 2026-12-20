@@ -4,17 +4,17 @@
   "title": "Google Cloud Platform (GCP)",
   "dimension": "Cloud Providers (Hyperscalers)",
   "url": "https://nubenetes.com/GoogleCloudPlatform/",
-  "resource_count": 77,
-  "fresh_2025_2026_count": 40,
+  "resource_count": 78,
+  "fresh_2025_2026_count": 41,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[DE FACTO STANDARD]",
-    "[ENTERPRISE-STABLE]",
     "[GUIDE]",
     "[CLOUD-AI]",
     "[LLM]",
+    "[MCP]",
     "[AI]",
-    "[MCP]"
+    "[ENTERPRISE-STABLE]"
   ],
   "resources": [
     {
@@ -29,7 +29,6 @@
         "[AI]",
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[LLM]",
         "[MCP]"
       ],
@@ -47,7 +46,6 @@
         "[AI]",
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[LLM]",
         "[MCP]"
       ],
@@ -65,7 +63,6 @@
         "[AI]",
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[LLM]",
         "[MCP]"
       ],
@@ -82,8 +79,7 @@
       "tags": [
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[DOCUMENTATION]",
-        "[ENTERPRISE-STABLE]"
+        "[DOCUMENTATION]"
       ],
       "summary": "Google Cloud's flagship enterprise AI platform unifying Model Garden (offering 200+ models including Gemini, Claude, and Llama), Vertex AI Agent Builder, Ray on Vertex AI, and automated evaluation guardrails. Provides seamless portability between managed cloud runtimes and Google Kubernetes Engine (GKE)."
     },
@@ -99,7 +95,6 @@
         "[AI]",
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[LLM]"
       ],
@@ -166,7 +161,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[LLM]",
         "[MCP]"
@@ -182,7 +176,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Google's official product portal mapping its enterprise suite of cloud computing, data analytics, and machine learning services. Serves as a primary reference for system architects evaluating Google's managed offerings, providing documentation and pathing for product integration."
@@ -197,13 +190,26 @@
       "cncf_status": null,
       "tags": [
         "[CLOUD-AI]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[GUIDE]",
         "[MLOPS]"
       ],
       "summary": "Curator Insight: Official Google Cloud repository containing production MLOps pipelines, custom distributed training jobs, and model serving examples on Vertex AI. Live Grounding: Demonstrates Kubeflow-based Vertex AI Pipelines, Ray on Vertex AI, and GPU/TPU workload portability with Google Kubernetes Engine (GKE)."
+    },
+    {
+      "title": "What's new with Google Cloud",
+      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[MCP]"
+      ],
+      "summary": "Canonical weekly engineering changelog detailing new capabilities across Google Cloud AI, managed MCP servers, Dataflow, GKE, and cloud security."
     },
     {
       "title": "itnext.io: Anthos — Multi-cluster Management",
@@ -692,19 +698,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Explains how Google Cloud Functions natively interact with VPC resources using Serverless VPC Access connectors. This integration permits secure, private database queries, internal API routing, and system execution behind private networks without public IP exposure."
-    },
-    {
-      "title": "cloud.google.com: A container story - Google Kubernetes Engine",
-      "url": "https://cloud.google.com/blog/topics/developers-practitioners/container-story-google-kubernetes-engine",
-      "year": "2021",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Outlines the evolutionary architecture of container orchestration leading to Google Kubernetes Engine (GKE). It covers GKE's managed control plane, automated node provisioning, and deep integration with GCP networking, offering a foundational narrative on production-grade containerization."
     }
   ]
 }

@@ -154,35 +154,35 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <div class="trending-grid">
 <div class="trending-card">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL <span class="trending-card__new">🆕 NEW</span></div>
-  <div class="trending-card__category">Data, Messaging & Storage</div>
+  <div class="trending-card__category"><a href="/kubernetes-backup-migrations/">Data, Messaging &amp; Storage →</a></div>
   <div class="trending-card__title"><a href="https://github.com/velero-io/velero/releases/tag/v1.19.0">Velero v1.19.0</a></div>
   <div class="trending-card__meta">2026-12-13 · 10.4k★</div>
   <div class="trending-card__why">Velero v1.19.0 introduces native CSI Changed Block Tracking (CBT) and block-level incremental backups while deprecating legacy Restic paths.</div>
 </div>
 <div class="trending-card">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL <span class="trending-card__new">🆕 NEW</span></div>
-  <div class="trending-card__category">Networking & Service Mesh</div>
+  <div class="trending-card__category"><a href="/kubernetes-networking/">Networking &amp; Service Mesh →</a></div>
   <div class="trending-card__title"><a href="https://github.com/cilium/cilium/releases/tag/1.21.0-pre.5">Cilium v1.21.0-pre.5: ClusterNetworkPolicy Default, ENA Express & Alpha Network QoS CRDs</a></div>
   <div class="trending-card__meta">2026-12-13 · 26k★</div>
   <div class="trending-card__why">Cilium 1.21 pre-release introduces native ClusterNetworkPolicy by default and important networking QoS and AWS ENA enhancements.</div>
 </div>
 <div class="trending-card">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL <span class="trending-card__new">🆕 NEW</span></div>
-  <div class="trending-card__category">Platform Engineering & DevEx</div>
+  <div class="trending-card__category"><a href="/developerportals/">Platform Engineering &amp; DevEx →</a></div>
   <div class="trending-card__title"><a href="https://github.com/backstage/backstage/releases/tag/v1.57.0">Backstage v1.57.0: New Frontend System 1.0 & Router-Independent Navigation</a></div>
   <div class="trending-card__meta">2026-12-13 · 35k★</div>
   <div class="trending-card__why">Promotes the New Frontend System APIs to GA, establishing a major milestone for enterprise internal developer portals.</div>
 </div>
 <div class="trending-card">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL <span class="trending-card__new">🆕 NEW</span></div>
-  <div class="trending-card__category">Security & Compliance</div>
+  <div class="trending-card__category"><a href="/kubernetes-security/">Security &amp; Compliance →</a></div>
   <div class="trending-card__title"><a href="https://github.com/kyverno/kyverno/releases/tag/v1.20.0">Kyverno v1.20.0</a></div>
   <div class="trending-card__meta">2026-12-13 · 8.4k★</div>
   <div class="trending-card__why">Kyverno v1.20.0 introduces a major milestone unified CEL-only policy architecture and critical CVE remediation.</div>
 </div>
 <div class="trending-card">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL <span class="trending-card__new">🆕 NEW</span></div>
-  <div class="trending-card__category">FinOps & Cloud Cost</div>
+  <div class="trending-card__category"><a href="/finops/">FinOps &amp; Cloud Cost →</a></div>
   <div class="trending-card__title"><a href="https://github.com/opencost/opencost/releases/tag/v1.121.5">OpenCost v1.121.5</a></div>
   <div class="trending-card__meta">2026-12-13 · 6.9k★</div>
   <div class="trending-card__why">CNCF OpenCost v1.121.5 delivers critical security patching for Kubernetes cost monitoring pipelines.</div>
@@ -196,70 +196,70 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 <div class="trending-card">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
-  <div class="trending-card__category">Python, Java & Developer Ecosystem</div>
+  <div class="trending-card__category"><a href="/python/">Python, Java &amp; Developer Ecosystem →</a></div>
   <div class="trending-card__title"><a href="https://simonwillison.net/2026/Dec/1/ty">ty 1.0</a></div>
   <div class="trending-card__meta">2026-12-06 · 🌟🌟🌟</div>
   <div class="trending-card__why">Astral's 1.0 release of ty brings an ultra-fast Rust-based static type checker and language server to the Python ecosystem, drastically accelerating enterprise CI/CD pipelines.</div>
 </div>
 <div class="trending-card">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
-  <div class="trending-card__category">Virtualization & Private Cloud</div>
+  <div class="trending-card__category"><a href="/kubernetes-on-premise/">Virtualization &amp; Private Cloud →</a></div>
   <div class="trending-card__title"><a href="https://www.cncf.io/blog/2026/12/03/rebuilding-2500-vm-test-lab-on-kubevirt">Rebuilding a 2,500-VM test lab on KubeVirt: Keeping IPMI provisioning with KubeVirtBMC</a></div>
   <div class="trending-card__meta">2026-12-06 · 🌟🌟🌟</div>
   <div class="trending-card__why">Demonstrates enterprise-scale migration from legacy VMware vSphere to KubeVirt across thousands of VMs, validating cloud-native virtualization at scale.</div>
 </div>
 <div class="trending-card">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
-  <div class="trending-card__category">Europe</div>
+  <div class="trending-card__category"><a href="/cicd-kubernetes-plugins/">Europe →</a></div>
   <div class="trending-card__title"><a href="https://www.vshn.ch/en/blog/vshn-at-taloscon-2026-why-we-started-all-over">VSHN at TalosCon 2026: Why we started all over</a></div>
   <div class="trending-card__meta">2026-12-06 · 🌟🌟🌟</div>
   <div class="trending-card__why">Architectural case study detailing VSHN's migration to Talos Linux for managed Kubernetes platforms.</div>
 </div>
 <div class="trending-card trending-card--extra">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
-  <div class="trending-card__category">European Sovereign Cloud</div>
+  <div class="trending-card__category"><a href="/eu-sovereign-cloud/">European Sovereign Cloud →</a></div>
   <div class="trending-card__title"><a href="https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/production-touch-ledger-ptl-verifiable-records-for-operator/ba-p/4573858">Production Touch Ledger (PTL): Verifiable records for operator transparency in the Sovereign Cloud</a></div>
   <div class="trending-card__meta">2026-12-06 · 🌟🌟🌟</div>
   <div class="trending-card__why">Microsoft introduces Production Touch Ledger for verifiable audit trails of remote operator access in EU sovereign cloud regions.</div>
 </div>
 <div class="trending-card trending-card--extra">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
-  <div class="trending-card__category">Neoclouds & GPU AI Clouds</div>
+  <div class="trending-card__category"><a href="/neoclouds/">Neoclouds &amp; GPU AI Clouds →</a></div>
   <div class="trending-card__title"><a href="https://wf.coreweave.com/blog/sunk-slurm-on-kubernetes-implementations">A Slurm on Kubernetes Implementation for HPC and Large Scale AI</a></div>
   <div class="trending-card__meta">2026-12-06 · 🌟🌟🌟</div>
   <div class="trending-card__why">Uniting Slurm batch scheduling with Kubernetes container orchestration on a single GPU fleet directly addresses the core multi-tenant management challenge of modern AI clouds.</div>
 </div>
 <div class="trending-card trending-card--extra">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
-  <div class="trending-card__category">Certification & Training</div>
+  <div class="trending-card__category"><a href="/elearning/">Certification &amp; Training →</a></div>
   <div class="trending-card__title"><a href="https://www.nvidia.com/en-us/training/academy/course-detail/?id=course:15140020">NVIDIA AI Enterprise Deployment on BareMetal Kubernetes</a></div>
   <div class="trending-card__meta">2026-11-25 · 🌟🌟🌟🌟🌟</div>
   <div class="trending-card__why">Provides essential bare-metal Kubernetes training for deploying NVIDIA AI Enterprise stacks and GPU operators.</div>
 </div>
 <div class="trending-card trending-card--extra">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
-  <div class="trending-card__category">OpenShift / Red Hat</div>
+  <div class="trending-card__category"><a href="/ocp5/">OpenShift / Red Hat →</a></div>
   <div class="trending-card__title"><a href="https://www.redhat.com/en/blog/announcing-red-hat-openshift-5">Announcing Red Hat OpenShift 5</a></div>
   <div class="trending-card__meta">2026-11-22 · 🌟🌟🌟</div>
   <div class="trending-card__why">Announces the official engineering launch of OpenShift 5, bringing Kubernetes 1.36, OLM v1, and agentic workflows to enterprise hybrid cloud.</div>
 </div>
 <div class="trending-card trending-card--extra">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
-  <div class="trending-card__category">Asia-Pacific</div>
+  <div class="trending-card__category"><a href="/neoclouds-apac/">Asia-Pacific →</a></div>
   <div class="trending-card__title"><a href="https://www.softbank.jp/en">SoftBank Sovereign AI Data Center Initiative</a></div>
   <div class="trending-card__meta">2026-11-22 · 🌟🌟🌟</div>
   <div class="trending-card__why">SoftBank's deployment of Blackwell/GB200 AI factories and distributed AI-RAN compute nodes fundamentally reshapes sovereign telco-cloud infrastructure across Japan.</div>
 </div>
 <div class="trending-card trending-card--extra">
   <div class="trending-card__impact trending-card__impact--high">🟡 HIGH <span class="trending-card__new">🆕 NEW</span></div>
-  <div class="trending-card__category">Architecture & Microservices</div>
+  <div class="trending-card__category"><a href="/cloud-arch-diagrams/">Architecture &amp; Microservices →</a></div>
   <div class="trending-card__title"><a href="https://github.com/Agents365-ai/drawio-skill">drawio-skill: AI Agent Skill for Editable and CI-Tested Architecture Diagrams</a></div>
   <div class="trending-card__meta">2026-12-13 · 11.3k★</div>
   <div class="trending-card__why">Provides an AI agent skill and MCP server to automatically generate CI-tested architecture diagrams from code and IaC.</div>
 </div>
 <div class="trending-card trending-card--extra">
   <div class="trending-card__impact trending-card__impact--high">🟡 HIGH <span class="trending-card__new">🆕 NEW</span></div>
-  <div class="trending-card__category">Kubernetes & Orchestration</div>
+  <div class="trending-card__category"><a href="/kubernetes-operators-controllers/">Kubernetes &amp; Orchestration →</a></div>
   <div class="trending-card__title"><a href="https://github.com/clastix/kamaji">clastix/kamaji: Build and operate Kubernetes at scale with Control-Plane-as-Pods</a></div>
   <div class="trending-card__meta">2026-12-13 · 2.1k★</div>
   <div class="trending-card__why">Kamaji redefines Kubernetes-as-a-Service density by running control planes as lightweight pods.</div>
@@ -273,84 +273,84 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <div class="trending-grid">
 <div class="trending-card">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
-  <div class="trending-card__category">AI & Agents</div>
+  <div class="trending-card__category"><a href="/ai-agents-mcp/">AI &amp; Agents →</a></div>
   <div class="trending-card__title"><a href="https://github.com/microsoft/agent-framework">Microsoft Agent Framework</a></div>
   <div class="trending-card__meta">2026-11-05 · 14.5k★</div>
   <div class="trending-card__why">Unifies Semantic Kernel and AutoGen into a core enterprise multi-language SDK and runtime framework.</div>
 </div>
 <div class="trending-card">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
-  <div class="trending-card__category">Infrastructure as Code</div>
+  <div class="trending-card__category"><a href="/terraform/">Infrastructure as Code →</a></div>
   <div class="trending-card__title"><a href="https://github.com/opentofu/opentofu">OpenTofu Official GitHub Repository</a></div>
   <div class="trending-card__meta">2026-11-02 · 30.7k★</div>
   <div class="trending-card__why">OpenTofu serves as the Linux Foundation-governed open-source standard for IaC, offering native state encryption and addressing critical industry licensing shifts.</div>
 </div>
 <div class="trending-card">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
-  <div class="trending-card__category">Containers & Runtime</div>
+  <div class="trending-card__category"><a href="/container-managers/">Containers &amp; Runtime →</a></div>
   <div class="trending-card__title"><a href="https://github.com/containerd/containerd">containerd - An open and reliable container runtime</a></div>
   <div class="trending-card__meta">2026-10-31 · 21.4k★</div>
   <div class="trending-card__why">containerd serves as the core industry-standard container runtime powering modern Kubernetes and cloud-native infrastructure.</div>
 </div>
 <div class="trending-card">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
-  <div class="trending-card__category">CI/CD & GitOps</div>
+  <div class="trending-card__category"><a href="/jenkins-alternatives/">CI/CD &amp; GitOps →</a></div>
   <div class="trending-card__title"><a href="https://github.com/dagger/dagger">dagger/dagger: Dagger is a portable devkit for CICD</a></div>
   <div class="trending-card__meta">2026-11-01 · 16.6k★</div>
   <div class="trending-card__why">Dagger introduces a portable, BuildKit-backed CI/CD engine that enables writing reliable pipelines in general-purpose languages like Go and TypeScript.</div>
 </div>
 <div class="trending-card">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
-  <div class="trending-card__category">Kubernetes & Orchestration</div>
+  <div class="trending-card__category"><a href="/kubernetes-tools/">Kubernetes &amp; Orchestration →</a></div>
   <div class="trending-card__title"><a href="https://github.com/karmada-io/karmada">Karmada</a></div>
   <div class="trending-card__meta">2026-11-05 · 5.8k★</div>
   <div class="trending-card__why">Karmada provides a powerful Kubernetes-native multi-cluster federation engine for cross-cloud orchestration.</div>
 </div>
 <div class="trending-card">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
-  <div class="trending-card__category">Python, Java & Developer Ecosystem</div>
+  <div class="trending-card__category"><a href="/visual-studio/">Python, Java &amp; Developer Ecosystem →</a></div>
   <div class="trending-card__title"><a href="https://github.com/metalbear-co/mirrord">metalbear-co/mirrord</a></div>
   <div class="trending-card__meta">2026-11-05 · 5.4k★</div>
   <div class="trending-card__why">Mirrord fundamentally transforms local Kubernetes development by securely routing remote cluster traffic straight to local processes without rebuilding images.</div>
 </div>
 <div class="trending-card trending-card--extra">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
-  <div class="trending-card__category">Azure</div>
+  <div class="trending-card__category"><a href="/azure/">Azure →</a></div>
   <div class="trending-card__title"><a href="https://github.com/microsoft/azurelinux">CBL-Mariner</a></div>
   <div class="trending-card__meta">2026-11-05 · 5.4k★</div>
   <div class="trending-card__why">Provides a lightweight, container-optimized OS designed for minimal footprint and maximum security inside AKS.</div>
 </div>
 <div class="trending-card trending-card--extra">
   <div class="trending-card__impact trending-card__impact--high">🟡 HIGH</div>
-  <div class="trending-card__category">Asia-Pacific</div>
+  <div class="trending-card__category"><a href="/ai-agents-mcp/">Asia-Pacific →</a></div>
   <div class="trending-card__title"><a href="https://github.com/opensandbox-group/OpenSandbox">OpenSandbox</a></div>
   <div class="trending-card__meta">2026-11-15 · 17.3k★</div>
   <div class="trending-card__why">OpenSandbox introduces a cloud-native execution sandbox with unified APIs and MCP integration tailored for running untrusted AI agent workloads safely.</div>
 </div>
 <div class="trending-card trending-card--extra">
   <div class="trending-card__impact trending-card__impact--high">🟡 HIGH</div>
-  <div class="trending-card__category">GCP, OCI & Others</div>
+  <div class="trending-card__category"><a href="/GoogleCloudPlatform/">GCP, OCI &amp; Others →</a></div>
   <div class="trending-card__title"><a href="https://github.com/google/adk-python">Google Agent Development Kit (ADK)</a></div>
   <div class="trending-card__meta">2026-11-05 · 22.1k★</div>
   <div class="trending-card__why">Delivers an open-source framework by Google with native support for the Model Context Protocol.</div>
 </div>
 <div class="trending-card trending-card--extra">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
-  <div class="trending-card__category">Linux & System Foundations</div>
+  <div class="trending-card__category"><a href="/linux/">Linux &amp; System Foundations →</a></div>
   <div class="trending-card__title"><a href="https://github.com/imthenachoman/How-To-Secure-A-Linux-Server">How-To Secure A Linux Server</a></div>
   <div class="trending-card__meta">2026-09-07 · 32k★</div>
   <div class="trending-card__why">Essential comprehensive guide for hardening enterprise Linux server configurations and SSH daemons.</div>
 </div>
 <div class="trending-card trending-card--extra">
   <div class="trending-card__impact trending-card__impact--high">🟡 HIGH</div>
-  <div class="trending-card__category">Security & Compliance</div>
+  <div class="trending-card__category"><a href="/devsecops/">Security &amp; Compliance →</a></div>
   <div class="trending-card__title"><a href="https://github.com/hashicorp/vault">hashicorp/vault</a></div>
   <div class="trending-card__meta">2026-11-01 · 36.5k★</div>
   <div class="trending-card__why">HashiCorp Vault remains the cornerstone of enterprise Zero Trust architectures and dynamic credential brokering.</div>
 </div>
 <div class="trending-card trending-card--extra">
   <div class="trending-card__impact trending-card__impact--high">🟡 HIGH</div>
-  <div class="trending-card__category">OpenShift / Red Hat</div>
+  <div class="trending-card__category"><a href="/openshift/">OpenShift / Red Hat →</a></div>
   <div class="trending-card__title"><a href="https://github.com/llm-d/llm-d">llm-d (Kubernetes-Native Distributed LLM Inference)</a></div>
   <div class="trending-card__meta">2026-11-05 · 5.2k★</div>
   <div class="trending-card__why">Introduces a Kubernetes-native distributed LLM inference framework co-engineered by Red Hat and partners for efficient scaling.</div>
@@ -670,7 +670,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <img src="https://i.ytimg.com/vi/p9GtEUdZAh8/mqdefault.jpg" alt="Azure SRE Agent: Executive ROI, Micro-VM Security, MCP &amp; FinOps (€)" loading="lazy" decoding="async" class="video-media-card__thumb" />
 <span class="video-media-card__badge">📌 AZURE SRE AGENT</span>
 <span class="video-media-card__lang">EN</span>
-<span class="video-media-card__duration">PT23M21S</span>
+<span class="video-media-card__duration">23:21</span>
 <span class="video-media-card__play" aria-hidden="true">🎙️</span>
 </a>
 <div class="video-media-card__body">
@@ -1294,21 +1294,21 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <details class="devops-stack-details video-recent-details" data-video-drawer="external-curated" markdown="1">
 <summary class="devops-stack-summary video-recent-summary">🌍 Top 15 Community & External Videos in Nubenetes (Non-NotebookLM · Views + Likes + Comments) · Click to expand</summary>
 
-1. **[Elon Musk talks Twitter, Tesla and how his brain works — live at TED2022](/videos/cloud-native/#video-cdZZpaB2kDM)** (`Cloud Native Core · 2022-04-14 · 54:45 · 14.1M views · 239.7k likes · 18k comments`) — This systemic interview highlights architectural principles around open-sourcing core algorithms to enforce platform transparency and trust, directly paralleling modern… · [YouTube](https://www.youtube.com/watch?v=cdZZpaB2kDM)
-2. **[Artificial Intelligence | 60 Minutes Full Episodes](/videos/ai-agents/#video-aZ5EsdnpLMI)** (`AI Agents and MCP · 2023-12-30 · 53:30 · 9.7M views · 97.3k likes · 8.1k comments`) — This documentary anthology traces the rapid evolution of artificial intelligence from early deep learning implementations to advanced generative AI systems like Google's… · [YouTube](https://www.youtube.com/watch?v=aZ5EsdnpLMI)
-3. **[Stanford CS229: Building Large Language Models (LLMs)](/videos/ai-agents/#video-9vM4p9NN0Ts)** (`AI Agents and MCP · 2024-08-27 · 1:44:31 · 3.4M views · 81.5k likes · 1.2k comments`) — This Stanford CS229 technical deep-dive deconstructs the transition from raw autoregressive language models to instruction-tuned assistants, focusing on the systems… · [YouTube](https://www.youtube.com/watch?v=9vM4p9NN0Ts)
-4. **[Mastering Claude Code in 30 minutes](/videos/ai-agents/#video-6eBSHbLKuN0)** (`AI Agents and MCP · 2025-05-22 · 28:07 · 2M views · 42.2k likes`) — This technical session explores the architecture and implementation of Claude Code, Anthropic's agentic CLI designed for autonomous, multi-step engineering tasks. · [YouTube](https://www.youtube.com/watch?v=6eBSHbLKuN0)
-5. **[¿Qué es una Red Neuronal? Parte 1 : La Neurona | DotCSV](/videos/ai-agents/#video-MRIv2IwFTPg)** (`AI Agents and MCP · 2018-03-19 · 9:15 · 881.4k views · 31k likes · 534 comments`) `[SPANISH CONTENT]` — This video deconstructs the foundational mathematical and algorithmic mechanics of a single artificial neuron, illustrating its direct relationship with linear regression… · [YouTube](https://www.youtube.com/watch?v=MRIv2IwFTPg)
-6. **[Kubernetes: The Documentary (PART 1)](/videos/fundamentals/#video-BE77h7dmoQU)** (`Fundamentals · 2022-01-21 · 24:55 · 529.7k views · 12.8k likes · 345 comments`) — This documentary chronicles the origin of Kubernetes from Google's internal cluster managers Borg and Omega, highlighting the pivotal architectural transition from virtual… · [YouTube](https://www.youtube.com/watch?v=BE77h7dmoQU)
-7. **[The Brutal Truth Behind Tech Layoffs](/videos/devops-iac/#video-hAwtrJlBVJY)** (`DevOps, IaC, and SRE · 2024-01-25 · 23:50 · 414.5k views · 15k likes · 3.4k comments`) — This analysis dissects the macroeconomic shift from hyper-growth talent hoarding to hyper-efficiency, highlighting the systemic collapse of bloated engineering teams in… · [YouTube](https://www.youtube.com/watch?v=hAwtrJlBVJY)
-8. **[The Home Repo: The effortless multi-repo agent setup](/videos/ai-agents/#video-hWe-j78vNpc)** (`AI Agents and MCP · 2026-11-12 · 8:54 · 411.6k views · 5.8k likes · 306 comments`) — Architectural walkthrough by Matt Pocock (AI Hero) presenting the "Home Repo" pattern for orchestrating AI coding agents across multiple decoupled Git repositories without… · [YouTube](https://www.youtube.com/watch?v=hWe-j78vNpc)
-9. **[What is DevSecOps? DevSecOps explained in 8 Mins](/videos/devops-iac/#video-nrhxNNH5lt0)** (`DevOps, IaC, and SRE · 2021-05-16 · 8:20 · 317.2k views · 7.6k likes · 215 comments`) — This video details the transition from traditional, late-stage security audits to DevSecOps, explaining how shifting security left eliminates deployment bottlenecks in… · [YouTube](https://www.youtube.com/watch?v=nrhxNNH5lt0)
-10. **[What is Platform Engineering and how it fits into DevOps and Cloud world](/videos/cloud-native/#video-ghzsBm8vOms)** (`Cloud Native Core · 2023-06-07 · 42:41 · 273.6k views · 5k likes · 212 comments`) — This video details the evolution of cloud operations into Platform Engineering, focusing on the architecture and implementation of Internal Developer Platforms (IDPs) to… · [YouTube](https://www.youtube.com/watch?v=ghzsBm8vOms)
-11. **[Kubernetes: The Documentary (PART 2)](/videos/fundamentals/#video-318elIq37PE)** (`Fundamentals · 2022-01-28 · 31:18 · 233.2k views · 6.1k likes · 164 comments`) — This documentary details the pivotal technical evolution and open governance model that led Kubernetes to win the container orchestration wars over competitors like Docker… · [YouTube](https://www.youtube.com/watch?v=318elIq37PE)
-12. **[Branching Strategies Explained](/videos/cloud-native/#video-U_IFGpJDbeU)** (`Cloud Native Core · 2021-05-10 · 18:19 · 191.9k views · 5.1k likes · 315 comments`) — This guide provides a comprehensive architectural evaluation of various Git branching strategies, including Trunk-Based Development, Feature Branches, Git Flow, and… · [YouTube](https://www.youtube.com/watch?v=U_IFGpJDbeU)
-13. **[Kubernetes for SysAdmins | Kelsey Hightower at PuppetConf | Talk & Demo](/videos/cloud-native/#video-HlAXp0-M6SY)** (`Cloud Native Core · 2016-11-07 · 44:37 · 153.3k views · 2.5k likes · 59 comments`) — This seminal presentation outlines the paradigm shift from traditional imperative configuration management to declarative, container-orchestrated infrastructure by… · [YouTube](https://www.youtube.com/watch?v=HlAXp0-M6SY)
-14. **[How a Group of Developers Took Back Control from Enterprise Java | Spring: The Documentary](/videos/fundamentals/#video-0Gb1z-2SjHY)** (`Fundamentals · 2026-05-07 · 34:39 · 151.5k views · 2.6k likes · 138 comments`) — This documentary traces the architectural transition from heavyweight, monolithic Java EE application servers to the lightweight, dependency-injection paradigm of the Spring… · [YouTube](https://www.youtube.com/watch?v=0Gb1z-2SjHY)
-15. **[Prometheus: The Documentary](/videos/devops-iac/#video-rT4fJNbfe14)** (`DevOps, IaC, and SRE · 2022-10-25 · 27:01 · 148.3k views · 3.6k likes · 91 comments`) — This documentary explores the architectural genesis of Prometheus at SoundCloud, detailing how the shift to microservices necessitated a fundamental pivot from host-based… · [YouTube](https://www.youtube.com/watch?v=rT4fJNbfe14)
+1. **[Stanford CS229: Building Large Language Models (LLMs)](/videos/ai-agents/#video-9vM4p9NN0Ts)** (`AI Agents and MCP · 2024-08-27 · 1:44:31 · 3.4M views · 81.5k likes · 1.2k comments`) — This Stanford CS229 technical deep-dive deconstructs the transition from raw autoregressive language models to instruction-tuned assistants, focusing on the systems… · [YouTube](https://www.youtube.com/watch?v=9vM4p9NN0Ts)
+2. **[Mastering Claude Code in 30 minutes](/videos/ai-agents/#video-6eBSHbLKuN0)** (`AI Agents and MCP · 2025-05-22 · 28:07 · 2M views · 42.2k likes`) — This technical session explores the architecture and implementation of Claude Code, Anthropic's agentic CLI designed for autonomous, multi-step engineering tasks. · [YouTube](https://www.youtube.com/watch?v=6eBSHbLKuN0)
+3. **[¿Qué es una Red Neuronal? Parte 1 : La Neurona | DotCSV](/videos/ai-agents/#video-MRIv2IwFTPg)** (`AI Agents and MCP · 2018-03-19 · 9:15 · 881.4k views · 31k likes · 534 comments`) `[SPANISH CONTENT]` — This video deconstructs the foundational mathematical and algorithmic mechanics of a single artificial neuron, illustrating its direct relationship with linear regression… · [YouTube](https://www.youtube.com/watch?v=MRIv2IwFTPg)
+4. **[Kubernetes: The Documentary (PART 1)](/videos/fundamentals/#video-BE77h7dmoQU)** (`Fundamentals · 2022-01-21 · 24:55 · 529.7k views · 12.8k likes · 345 comments`) — This documentary chronicles the origin of Kubernetes from Google's internal cluster managers Borg and Omega, highlighting the pivotal architectural transition from virtual… · [YouTube](https://www.youtube.com/watch?v=BE77h7dmoQU)
+5. **[The Home Repo: The effortless multi-repo agent setup](/videos/ai-agents/#video-hWe-j78vNpc)** (`AI Agents and MCP · 2026-11-12 · 8:54 · 411.6k views · 5.8k likes · 306 comments`) — Architectural walkthrough by Matt Pocock (AI Hero) presenting the "Home Repo" pattern for orchestrating AI coding agents across multiple decoupled Git repositories without… · [YouTube](https://www.youtube.com/watch?v=hWe-j78vNpc)
+6. **[What is DevSecOps? DevSecOps explained in 8 Mins](/videos/devops-iac/#video-nrhxNNH5lt0)** (`DevOps, IaC, and SRE · 2021-05-16 · 8:20 · 317.2k views · 7.6k likes · 215 comments`) — This video details the transition from traditional, late-stage security audits to DevSecOps, explaining how shifting security left eliminates deployment bottlenecks in… · [YouTube](https://www.youtube.com/watch?v=nrhxNNH5lt0)
+7. **[What is Platform Engineering and how it fits into DevOps and Cloud world](/videos/cloud-native/#video-ghzsBm8vOms)** (`Cloud Native Core · 2023-06-07 · 42:41 · 273.6k views · 5k likes · 212 comments`) — This video details the evolution of cloud operations into Platform Engineering, focusing on the architecture and implementation of Internal Developer Platforms (IDPs) to… · [YouTube](https://www.youtube.com/watch?v=ghzsBm8vOms)
+8. **[Kubernetes: The Documentary (PART 2)](/videos/fundamentals/#video-318elIq37PE)** (`Fundamentals · 2022-01-28 · 31:18 · 233.2k views · 6.1k likes · 164 comments`) — This documentary details the pivotal technical evolution and open governance model that led Kubernetes to win the container orchestration wars over competitors like Docker… · [YouTube](https://www.youtube.com/watch?v=318elIq37PE)
+9. **[Branching Strategies Explained](/videos/cloud-native/#video-U_IFGpJDbeU)** (`Cloud Native Core · 2021-05-10 · 18:19 · 191.9k views · 5.1k likes · 315 comments`) — This guide provides a comprehensive architectural evaluation of various Git branching strategies, including Trunk-Based Development, Feature Branches, Git Flow, and… · [YouTube](https://www.youtube.com/watch?v=U_IFGpJDbeU)
+10. **[Kubernetes for SysAdmins | Kelsey Hightower at PuppetConf | Talk & Demo](/videos/cloud-native/#video-HlAXp0-M6SY)** (`Cloud Native Core · 2016-11-07 · 44:37 · 153.3k views · 2.5k likes · 59 comments`) — This seminal presentation outlines the paradigm shift from traditional imperative configuration management to declarative, container-orchestrated infrastructure by… · [YouTube](https://www.youtube.com/watch?v=HlAXp0-M6SY)
+11. **[How a Group of Developers Took Back Control from Enterprise Java | Spring: The Documentary](/videos/fundamentals/#video-0Gb1z-2SjHY)** (`Fundamentals · 2026-05-07 · 34:39 · 151.5k views · 2.6k likes · 138 comments`) — This documentary traces the architectural transition from heavyweight, monolithic Java EE application servers to the lightweight, dependency-injection paradigm of the Spring… · [YouTube](https://www.youtube.com/watch?v=0Gb1z-2SjHY)
+12. **[Prometheus: The Documentary](/videos/devops-iac/#video-rT4fJNbfe14)** (`DevOps, IaC, and SRE · 2022-10-25 · 27:01 · 148.3k views · 3.6k likes · 91 comments`) — This documentary explores the architectural genesis of Prometheus at SoundCloud, detailing how the shift to microservices necessitated a fundamental pivot from host-based… · [YouTube](https://www.youtube.com/watch?v=rT4fJNbfe14)
+13. **[The 6 Levels of Claude Code Explained](/videos/ai-agents/#video-TUKYbUIXLOE)** (`AI Agents and MCP · 2026-03-08 · 32:36 · 134.3k views · 3.5k likes · 89 comments`) — This video provides a structured architectural roadmap for mastering Claude Code, Anthropic's agentic CLI tool for software engineering. · [YouTube](https://www.youtube.com/watch?v=TUKYbUIXLOE)
+14. **[David Heinemeier Hansson: Microservices vs. Monolith](/videos/cloud-native/#video-rkXGSLf-rVQ)** (`Cloud Native Core · 2023-09-07 · 2:43 · 105.7k views · 3.9k likes · 184 comments`) — In this discussion, David Heinemeier Hansson critiques the dogmatic adoption of microservices, highlighting how they introduce substantial operational complexity, network… · [YouTube](https://www.youtube.com/watch?v=rkXGSLf-rVQ)
+15. **[¿De verdad son necesarios los microservicios?](/videos/cloud-native/#video-L8eJh1sfc1U)** (`Cloud Native Core · 2023-12-26 · 33:04 · 72.4k views · 2.4k likes · 396 comments`) `[SPANISH CONTENT]` — This video critically evaluates the over-engineering of distributed systems, examining whether the operational overhead, network latency, and complexity of microservices are… · [YouTube](https://www.youtube.com/watch?v=L8eJh1sfc1U)
 
 </details>
 
@@ -1319,7 +1319,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <a href="/videos/" class="video-spotlight-hub-btn">🎬 Explore all 468 Curated Talks in Video Hub →</a>
 </div>
 
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Nubenetes Featured Cloud Native and AI Videos","numberOfItems":25,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"VideoObject","name":"El mercado tech en España no cuadra: el Tech Career Report 2026 de Manfred, explicado","description":"Analysis of the Spanish tech job market based on Manfred's Tech Career Report 2026, examining salary trends, hiring dynamics, and career progression in software engineering.","thumbnailUrl":["https://i.ytimg.com/vi/Duvy6xS8R0k/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/Duvy6xS8R0k","contentUrl":"https://www.youtube.com/watch?v=Duvy6xS8R0k","uploadDate":"2026-11-26T16:00:07Z","duration":"PT15M58S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":11767}}},{"@type":"ListItem","position":2,"item":{"@type":"VideoObject","name":"Así monté una Software Factory con GitHub Copilot","description":"Technical walkthrough of building an automated Software Factory powered by GitHub Copilot and AI agents, covering workflow orchestration, code generation, and developer productivity patterns.","thumbnailUrl":["https://i.ytimg.com/vi/AtB588q1j2g/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/AtB588q1j2g","contentUrl":"https://www.youtube.com/watch?v=AtB588q1j2g","uploadDate":"2026-11-11T18:07:38Z","duration":"PT42M26S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":10707}}},{"@type":"ListItem","position":3,"item":{"@type":"VideoObject","name":"How Memory Snapshots Eliminate Agent Cold Starts (Short) (1:08)","description":"This 1:08 Technical Short explains how Memory Snapshots (announced at Microsoft Ignite 2026) solve cold-start latency for sandboxed AI agents and code interpreters on AKS by restoring agent sessions instantly from a pre-initialized memory…","thumbnailUrl":["https://i.ytimg.com/vi/MO4MDktKsXI/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/MO4MDktKsXI","contentUrl":"https://www.youtube.com/shorts/MO4MDktKsXI","uploadDate":"2026-11-28T20:00:59Z","duration":"PT1M8S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":13}}},{"@type":"ListItem","position":4,"item":{"@type":"VideoObject","name":"The Biggest Updates in Red Hat OpenShift 5: Top Architectural Features","description":"Red Hat OpenShift 5 establishes a modern enterprise platform foundation built on Kubernetes 1.36 and CRI-O, delivering seamless, non-disruptive in-place upgrades from OpenShift 4.22 alongside storage-agnostic Change Block Tracking (CBT)…","thumbnailUrl":["https://i.ytimg.com/vi/cn_lMyaAWk4/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/cn_lMyaAWk4","contentUrl":"https://www.youtube.com/shorts/cn_lMyaAWk4","uploadDate":"2026-11-11T21:28:58Z","duration":"PT1M34S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":123}}},{"@type":"ListItem","position":5,"item":{"@type":"VideoObject","name":"How Federated MCP Tames Agent Tool Sprawl in Azure AI Gateway (Short)","description":"Architectural overview of using Federated Model Context Protocol (MCP) in Azure AI Gateway to centralize agent tool discovery, authentication, and governance across enterprise workloads.","thumbnailUrl":["https://i.ytimg.com/vi/iUXoOzv4Wz8/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/iUXoOzv4Wz8","contentUrl":"https://www.youtube.com/shorts/iUXoOzv4Wz8","uploadDate":"2026-11-22T09:16:59Z","duration":"PT1M12S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":23}}},{"@type":"ListItem","position":6,"item":{"@type":"VideoObject","name":"Should You Run PostgreSQL on Kubernetes? Managed DB vs CloudNativePG","description":"When migrating workloads off virtual machines, managed PostgreSQL services (such as RDS, Azure Flexible Server, and Cloud SQL) eliminate approximately 80% of operational overhead and risk.","thumbnailUrl":["https://i.ytimg.com/vi/qMQPEvcdbn8/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/qMQPEvcdbn8","contentUrl":"https://www.youtube.com/shorts/qMQPEvcdbn8","uploadDate":"2026-12-07T12:02:29Z","duration":"PT1M21S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":14}}},{"@type":"ListItem","position":7,"item":{"@type":"VideoObject","name":"Agent Memory: Short-Term Redis Checkpoints vs Episodic Memory","description":"This architectural overview contrasts fast session scratchpads managed via Redis checkpoints with persistent episodic and semantic long-term memory systems, emphasizing strict tenant Time-To-Live (TTL) controls for enterprise data…","thumbnailUrl":["https://i.ytimg.com/vi/plkBmgerG54/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/plkBmgerG54","contentUrl":"https://www.youtube.com/shorts/plkBmgerG54","uploadDate":"2026-12-07T14:20:20Z","duration":"PT1M24S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":12}}},{"@type":"ListItem","position":8,"item":{"@type":"VideoObject","name":"How Foundry Sandboxes AI Agents (Short) (1:11)","description":"This 1:11 Technical Short details the Agent Sandbox extension for AKS: each Microsoft Foundry agent session runs in its own pod inside a dedicated lightweight VM, providing hardware-level isolation for untrusted or dynamically generated…","thumbnailUrl":["https://i.ytimg.com/vi/Tt26ToufqpY/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/Tt26ToufqpY","contentUrl":"https://www.youtube.com/shorts/Tt26ToufqpY","uploadDate":"2026-11-28T20:02:03Z","duration":"PT1M11S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":40}}},{"@type":"ListItem","position":9,"item":{"@type":"VideoObject","name":"How AI Agents Use Company Tools | Model Context Protocol (MCP) Gateways","description":"This architectural brief examines how Model Context Protocol (MCP) gateways standardize and secure AI agent interactions with enterprise data stores, serverless APIs, and internal SaaS platforms.","thumbnailUrl":["https://i.ytimg.com/vi/PPpSLpXL1HA/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/PPpSLpXL1HA","contentUrl":"https://www.youtube.com/shorts/PPpSLpXL1HA","uploadDate":"2026-11-07T13:03:12Z","duration":"PT1M9S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":17}}},{"@type":"ListItem","position":10,"item":{"@type":"VideoObject","name":"AI Engines & LLMs in Containers: Shared VMs vs Serverless GPU vs K8s MIG (Short)","description":"This architectural breakdown analyzes how Python AI and RAG workers stress infrastructure across three deployment tiers: managing OOM-kills on shared VMs, tuning cold-starts on Serverless GPUs (Cloud Run and Azure Container Apps), and…","thumbnailUrl":["https://i.ytimg.com/vi/f1e3zbMt5ds/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/f1e3zbMt5ds","contentUrl":"https://www.youtube.com/shorts/f1e3zbMt5ds","uploadDate":"2026-12-07T12:02:25Z","duration":"PT1M24S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":11}}},{"@type":"ListItem","position":11,"item":{"@type":"VideoObject","name":"Before Migrating: 4 Hardening Fixes for 1–2 Docker & Podman VMs","description":"To prevent premature migration to Kubernetes due to default VM instability, administrators should implement four critical hardening techniques: strict container memory limits, Docker log rotation guards, rootless Podman systemd Quadlets…","thumbnailUrl":["https://i.ytimg.com/vi/bdVQCwHbLX4/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/bdVQCwHbLX4","contentUrl":"https://www.youtube.com/shorts/bdVQCwHbLX4","uploadDate":"2026-12-07T12:01:57Z","duration":"PT1M31S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":34}}},{"@type":"ListItem","position":12,"item":{"@type":"VideoObject","name":"Bare Metal, Edge & Sovereign Cloud: Escaping Cloud NAT Fees with K3s & Talos","description":"This video outlines an architectural strategy for escaping costly hyperscaler NAT Gateway and egress fees by migrating traditional Docker and Podman workloads onto lightweight CNCF K3s or immutable, API-driven Talos Linux running on…","thumbnailUrl":["https://i.ytimg.com/vi/PLSg1Y2Qc8E/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/PLSg1Y2Qc8E","contentUrl":"https://www.youtube.com/shorts/PLSg1Y2Qc8E","uploadDate":"2026-12-07T12:03:13Z","duration":"PT1M17S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":33}}},{"@type":"ListItem","position":13,"item":{"@type":"VideoObject","name":"Why Per-Repo Bitbucket SSH Pipelines Break at Scale (& How GitOps Fixes It)","description":"Scaling microservices deployment via individual Bitbucket pipelines SSHing into shared virtual machines creates critical Docker Compose race conditions and environmental configuration drift.","thumbnailUrl":["https://i.ytimg.com/vi/AOa4Os_NSFU/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/AOa4Os_NSFU","contentUrl":"https://www.youtube.com/shorts/AOa4Os_NSFU","uploadDate":"2026-12-07T12:02:01Z","duration":"PT1M24S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":32}}},{"@type":"ListItem","position":14,"item":{"@type":"VideoObject","name":"The Serverless Stepping Stone: Azure Container Apps vs Cloud Run vs Fargate","description":"For teams managing 5–25 microservices, adopting serverless container platforms like Azure Container Apps, Google Cloud Run, and AWS Fargate eliminates day-one cluster operations overhead while cutting idle compute costs by 40–70%.","thumbnailUrl":["https://i.ytimg.com/vi/9IwV5d5vBFc/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/9IwV5d5vBFc","contentUrl":"https://www.youtube.com/shorts/9IwV5d5vBFc","uploadDate":"2026-12-07T12:02:12Z","duration":"PT1M17S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":26}}},{"@type":"ListItem","position":15,"item":{"@type":"VideoObject","name":"Cómo ArgoCD orquesta dependencias complejas","description":"Official @nubenetes Spanish architectural Short: Cómo ArgoCD orquesta dependencias complejas.","thumbnailUrl":["https://i.ytimg.com/vi/vOAP50bVGRk/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/vOAP50bVGRk","contentUrl":"https://www.youtube.com/shorts/vOAP50bVGRk","uploadDate":"2026-09-28T12:51:11Z","duration":"PT1M20S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":261}}},{"@type":"ListItem","position":16,"item":{"@type":"VideoObject","name":"Cómo Funciona HBONE y mTLS en Puerto 15008 con Istio Ambient y Waypoint Proxies","description":"Official @nubenetes Spanish architectural Short: Cómo Funciona HBONE y mTLS en Puerto 15008 con Istio Ambient y Waypoint Proxies.","thumbnailUrl":["https://i.ytimg.com/vi/ZnUcxt7ADN8/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/ZnUcxt7ADN8","contentUrl":"https://www.youtube.com/shorts/ZnUcxt7ADN8","uploadDate":"2026-10-01T16:52:30Z","duration":"PT1M5S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":253}}},{"@type":"ListItem","position":17,"item":{"@type":"VideoObject","name":"Cómo Archivar Facturas Seis Años en Azure sin Arruinarte","description":"Official @nubenetes Spanish architectural Short: Cómo Archivar Facturas Seis Años en Azure sin Arruinarte.","thumbnailUrl":["https://i.ytimg.com/vi/7ZerGBHznr8/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/7ZerGBHznr8","contentUrl":"https://www.youtube.com/shorts/7ZerGBHznr8","uploadDate":"2026-10-14T16:25:43Z","duration":"PT1M8S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":387}}},{"@type":"ListItem","position":18,"item":{"@type":"VideoObject","name":"Hardening Enterprise AI Beyond the Demo: The 48-Concept AI Atlas","description":"This architectural breakdown analyzes the 48-concept, 8-region AI-Agnostic Atlas for production enterprise AI, contrasting naive context window stuffing with advanced Context Engineering, Hybrid BM25/Vector/Reranker RAG, and GraphRAG.","thumbnailUrl":["https://i.ytimg.com/vi/9O1hM2fqfvI/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/9O1hM2fqfvI","contentUrl":"https://www.youtube.com/watch?v=9O1hM2fqfvI","uploadDate":"2026-12-07T14:19:41Z","duration":"PT26M4S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":7}}},{"@type":"ListItem","position":19,"item":{"@type":"VideoObject","name":"Azure SRE Agent: Executive ROI, Micro-VM Security, MCP & FinOps (€)","description":"Azure SRE Agent: Executive ROI, Micro-VM Security, MCP & FinOps (€)","thumbnailUrl":["https://i.ytimg.com/vi/p9GtEUdZAh8/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/p9GtEUdZAh8","contentUrl":"https://www.youtube.com/watch?v=p9GtEUdZAh8","duration":"PT23M21S"}},{"@type":"ListItem","position":20,"item":{"@type":"VideoObject","name":"Podcast Arquitectura OpenShift 4.20: Guía Completa Day 0 a Day 2 y Resiliencia","description":"Official @nubenetes Spanish architectural deep dive: Podcast Arquitectura OpenShift 4.20: Guía Completa Day 0 a Day 2 y Resiliencia.","thumbnailUrl":["https://i.ytimg.com/vi/_1Uq6GKiD7g/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/_1Uq6GKiD7g","contentUrl":"https://www.youtube.com/watch?v=_1Uq6GKiD7g","uploadDate":"2026-12-08T16:41:30Z","duration":"PT16M4S"}},{"@type":"ListItem","position":21,"item":{"@type":"VideoObject","name":"La nueva arquitectura de Azure Landing Zones | Masterclass en Español Podcast","description":"Official @nubenetes Spanish architectural deep dive: La nueva arquitectura de Azure Landing Zones | Masterclass en Español Podcast.","thumbnailUrl":["https://i.ytimg.com/vi/cby_y52Z_1I/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/cby_y52Z_1I","contentUrl":"https://www.youtube.com/watch?v=cby_y52Z_1I","uploadDate":"2026-12-09T18:38:17Z","duration":"PT26M50S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":11}}},{"@type":"ListItem","position":22,"item":{"@type":"VideoObject","name":"Microsoft Entra Policies as Code with Terraform: Declarative Identity Governance","description":"This guide details an architectural approach to managing Microsoft Entra ID tenant policies as code using the microsoft/msgraph and hashicorp/azuread Terraform providers alongside OPA Rego custom resource policies.","thumbnailUrl":["https://i.ytimg.com/vi/qj9KBFSyJRk/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/qj9KBFSyJRk","contentUrl":"https://www.youtube.com/watch?v=qj9KBFSyJRk","uploadDate":"2026-11-29T17:23:51Z","duration":"PT7M41S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":24}}},{"@type":"ListItem","position":23,"item":{"@type":"VideoObject","name":"Identidad en OpenShift con Keycloak","description":"Official @nubenetes Spanish architectural deep dive: Identidad en OpenShift con Keycloak.","thumbnailUrl":["https://i.ytimg.com/vi/iooz56xSOXA/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/iooz56xSOXA","contentUrl":"https://www.youtube.com/watch?v=iooz56xSOXA","uploadDate":"2026-09-11T10:11:54Z","duration":"PT7M5S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":55}}},{"@type":"ListItem","position":24,"item":{"@type":"VideoObject","name":"Microsoft Entra Resource Policy Explained: Guardrails, Enforcement & Architecture","description":"This architectural deep dive explores Microsoft Entra Resource Policy for tenant governance, demonstrating how declarative policies intercept and evaluate incoming Microsoft Graph API requests before state changes are committed.","thumbnailUrl":["https://i.ytimg.com/vi/UI1V9EB7vm4/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/UI1V9EB7vm4","contentUrl":"https://www.youtube.com/watch?v=UI1V9EB7vm4","uploadDate":"2026-11-29T17:23:49Z","duration":"PT5M46S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":13}}},{"@type":"ListItem","position":25,"item":{"@type":"VideoObject","name":"Economía de Redes Híbridas en Azure: ExpressRoute, Firewall y Endpoints","description":"Official @nubenetes Spanish architectural deep dive: Economía de Redes Híbridas en Azure: ExpressRoute, Firewall y Endpoints.","thumbnailUrl":["https://i.ytimg.com/vi/j9HNF-73zDQ/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/j9HNF-73zDQ","contentUrl":"https://www.youtube.com/watch?v=j9HNF-73zDQ","uploadDate":"2026-10-15T16:22:37Z","duration":"PT7M14S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":10}}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Nubenetes Featured Cloud Native and AI Videos","numberOfItems":25,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"VideoObject","name":"El mercado tech en España no cuadra: el Tech Career Report 2026 de Manfred, explicado","description":"Analysis of the Spanish tech job market based on Manfred's Tech Career Report 2026, examining salary trends, hiring dynamics, and career progression in software engineering.","thumbnailUrl":["https://i.ytimg.com/vi/Duvy6xS8R0k/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/Duvy6xS8R0k","contentUrl":"https://www.youtube.com/watch?v=Duvy6xS8R0k","uploadDate":"2026-11-26T16:00:07Z","duration":"PT15M58S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":11767}}},{"@type":"ListItem","position":2,"item":{"@type":"VideoObject","name":"Así monté una Software Factory con GitHub Copilot","description":"Technical walkthrough of building an automated Software Factory powered by GitHub Copilot and AI agents, covering workflow orchestration, code generation, and developer productivity patterns.","thumbnailUrl":["https://i.ytimg.com/vi/AtB588q1j2g/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/AtB588q1j2g","contentUrl":"https://www.youtube.com/watch?v=AtB588q1j2g","uploadDate":"2026-11-11T18:07:38Z","duration":"PT42M26S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":10707}}},{"@type":"ListItem","position":3,"item":{"@type":"VideoObject","name":"How Memory Snapshots Eliminate Agent Cold Starts (Short) (1:08)","description":"This 1:08 Technical Short explains how Memory Snapshots (announced at Microsoft Ignite 2026) solve cold-start latency for sandboxed AI agents and code interpreters on AKS by restoring agent sessions instantly from a pre-initialized memory…","thumbnailUrl":["https://i.ytimg.com/vi/MO4MDktKsXI/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/MO4MDktKsXI","contentUrl":"https://www.youtube.com/shorts/MO4MDktKsXI","uploadDate":"2026-11-28T20:00:59Z","duration":"PT1M8S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":13}}},{"@type":"ListItem","position":4,"item":{"@type":"VideoObject","name":"The Biggest Updates in Red Hat OpenShift 5: Top Architectural Features","description":"Red Hat OpenShift 5 establishes a modern enterprise platform foundation built on Kubernetes 1.36 and CRI-O, delivering seamless, non-disruptive in-place upgrades from OpenShift 4.22 alongside storage-agnostic Change Block Tracking (CBT)…","thumbnailUrl":["https://i.ytimg.com/vi/cn_lMyaAWk4/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/cn_lMyaAWk4","contentUrl":"https://www.youtube.com/shorts/cn_lMyaAWk4","uploadDate":"2026-11-11T21:28:58Z","duration":"PT1M34S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":123}}},{"@type":"ListItem","position":5,"item":{"@type":"VideoObject","name":"How Federated MCP Tames Agent Tool Sprawl in Azure AI Gateway (Short)","description":"Architectural overview of using Federated Model Context Protocol (MCP) in Azure AI Gateway to centralize agent tool discovery, authentication, and governance across enterprise workloads.","thumbnailUrl":["https://i.ytimg.com/vi/iUXoOzv4Wz8/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/iUXoOzv4Wz8","contentUrl":"https://www.youtube.com/shorts/iUXoOzv4Wz8","uploadDate":"2026-11-22T09:16:59Z","duration":"PT1M12S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":23}}},{"@type":"ListItem","position":6,"item":{"@type":"VideoObject","name":"Should You Run PostgreSQL on Kubernetes? Managed DB vs CloudNativePG","description":"When migrating workloads off virtual machines, managed PostgreSQL services (such as RDS, Azure Flexible Server, and Cloud SQL) eliminate approximately 80% of operational overhead and risk.","thumbnailUrl":["https://i.ytimg.com/vi/qMQPEvcdbn8/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/qMQPEvcdbn8","contentUrl":"https://www.youtube.com/shorts/qMQPEvcdbn8","uploadDate":"2026-12-07T12:02:29Z","duration":"PT1M21S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":14}}},{"@type":"ListItem","position":7,"item":{"@type":"VideoObject","name":"Agent Memory: Short-Term Redis Checkpoints vs Episodic Memory","description":"This architectural overview contrasts fast session scratchpads managed via Redis checkpoints with persistent episodic and semantic long-term memory systems, emphasizing strict tenant Time-To-Live (TTL) controls for enterprise data…","thumbnailUrl":["https://i.ytimg.com/vi/plkBmgerG54/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/plkBmgerG54","contentUrl":"https://www.youtube.com/shorts/plkBmgerG54","uploadDate":"2026-12-07T14:20:20Z","duration":"PT1M24S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":12}}},{"@type":"ListItem","position":8,"item":{"@type":"VideoObject","name":"How Foundry Sandboxes AI Agents (Short) (1:11)","description":"This 1:11 Technical Short details the Agent Sandbox extension for AKS: each Microsoft Foundry agent session runs in its own pod inside a dedicated lightweight VM, providing hardware-level isolation for untrusted or dynamically generated…","thumbnailUrl":["https://i.ytimg.com/vi/Tt26ToufqpY/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/Tt26ToufqpY","contentUrl":"https://www.youtube.com/shorts/Tt26ToufqpY","uploadDate":"2026-11-28T20:02:03Z","duration":"PT1M11S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":40}}},{"@type":"ListItem","position":9,"item":{"@type":"VideoObject","name":"How AI Agents Use Company Tools | Model Context Protocol (MCP) Gateways","description":"This architectural brief examines how Model Context Protocol (MCP) gateways standardize and secure AI agent interactions with enterprise data stores, serverless APIs, and internal SaaS platforms.","thumbnailUrl":["https://i.ytimg.com/vi/PPpSLpXL1HA/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/PPpSLpXL1HA","contentUrl":"https://www.youtube.com/shorts/PPpSLpXL1HA","uploadDate":"2026-11-07T13:03:12Z","duration":"PT1M9S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":17}}},{"@type":"ListItem","position":10,"item":{"@type":"VideoObject","name":"AI Engines & LLMs in Containers: Shared VMs vs Serverless GPU vs K8s MIG (Short)","description":"This architectural breakdown analyzes how Python AI and RAG workers stress infrastructure across three deployment tiers: managing OOM-kills on shared VMs, tuning cold-starts on Serverless GPUs (Cloud Run and Azure Container Apps), and…","thumbnailUrl":["https://i.ytimg.com/vi/f1e3zbMt5ds/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/f1e3zbMt5ds","contentUrl":"https://www.youtube.com/shorts/f1e3zbMt5ds","uploadDate":"2026-12-07T12:02:25Z","duration":"PT1M24S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":11}}},{"@type":"ListItem","position":11,"item":{"@type":"VideoObject","name":"Before Migrating: 4 Hardening Fixes for 1–2 Docker & Podman VMs","description":"To prevent premature migration to Kubernetes due to default VM instability, administrators should implement four critical hardening techniques: strict container memory limits, Docker log rotation guards, rootless Podman systemd Quadlets…","thumbnailUrl":["https://i.ytimg.com/vi/bdVQCwHbLX4/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/bdVQCwHbLX4","contentUrl":"https://www.youtube.com/shorts/bdVQCwHbLX4","uploadDate":"2026-12-07T12:01:57Z","duration":"PT1M31S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":34}}},{"@type":"ListItem","position":12,"item":{"@type":"VideoObject","name":"Bare Metal, Edge & Sovereign Cloud: Escaping Cloud NAT Fees with K3s & Talos","description":"This video outlines an architectural strategy for escaping costly hyperscaler NAT Gateway and egress fees by migrating traditional Docker and Podman workloads onto lightweight CNCF K3s or immutable, API-driven Talos Linux running on…","thumbnailUrl":["https://i.ytimg.com/vi/PLSg1Y2Qc8E/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/PLSg1Y2Qc8E","contentUrl":"https://www.youtube.com/shorts/PLSg1Y2Qc8E","uploadDate":"2026-12-07T12:03:13Z","duration":"PT1M17S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":33}}},{"@type":"ListItem","position":13,"item":{"@type":"VideoObject","name":"Why Per-Repo Bitbucket SSH Pipelines Break at Scale (& How GitOps Fixes It)","description":"Scaling microservices deployment via individual Bitbucket pipelines SSHing into shared virtual machines creates critical Docker Compose race conditions and environmental configuration drift.","thumbnailUrl":["https://i.ytimg.com/vi/AOa4Os_NSFU/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/AOa4Os_NSFU","contentUrl":"https://www.youtube.com/shorts/AOa4Os_NSFU","uploadDate":"2026-12-07T12:02:01Z","duration":"PT1M24S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":32}}},{"@type":"ListItem","position":14,"item":{"@type":"VideoObject","name":"The Serverless Stepping Stone: Azure Container Apps vs Cloud Run vs Fargate","description":"For teams managing 5–25 microservices, adopting serverless container platforms like Azure Container Apps, Google Cloud Run, and AWS Fargate eliminates day-one cluster operations overhead while cutting idle compute costs by 40–70%.","thumbnailUrl":["https://i.ytimg.com/vi/9IwV5d5vBFc/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/9IwV5d5vBFc","contentUrl":"https://www.youtube.com/shorts/9IwV5d5vBFc","uploadDate":"2026-12-07T12:02:12Z","duration":"PT1M17S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":26}}},{"@type":"ListItem","position":15,"item":{"@type":"VideoObject","name":"Cómo ArgoCD orquesta dependencias complejas","description":"Official @nubenetes Spanish architectural Short: Cómo ArgoCD orquesta dependencias complejas.","thumbnailUrl":["https://i.ytimg.com/vi/vOAP50bVGRk/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/vOAP50bVGRk","contentUrl":"https://www.youtube.com/shorts/vOAP50bVGRk","uploadDate":"2026-09-28T12:51:11Z","duration":"PT1M20S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":261}}},{"@type":"ListItem","position":16,"item":{"@type":"VideoObject","name":"Cómo Funciona HBONE y mTLS en Puerto 15008 con Istio Ambient y Waypoint Proxies","description":"Official @nubenetes Spanish architectural Short: Cómo Funciona HBONE y mTLS en Puerto 15008 con Istio Ambient y Waypoint Proxies.","thumbnailUrl":["https://i.ytimg.com/vi/ZnUcxt7ADN8/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/ZnUcxt7ADN8","contentUrl":"https://www.youtube.com/shorts/ZnUcxt7ADN8","uploadDate":"2026-10-01T16:52:30Z","duration":"PT1M5S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":253}}},{"@type":"ListItem","position":17,"item":{"@type":"VideoObject","name":"Cómo Archivar Facturas Seis Años en Azure sin Arruinarte","description":"Official @nubenetes Spanish architectural Short: Cómo Archivar Facturas Seis Años en Azure sin Arruinarte.","thumbnailUrl":["https://i.ytimg.com/vi/7ZerGBHznr8/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/7ZerGBHznr8","contentUrl":"https://www.youtube.com/shorts/7ZerGBHznr8","uploadDate":"2026-10-14T16:25:43Z","duration":"PT1M8S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":387}}},{"@type":"ListItem","position":18,"item":{"@type":"VideoObject","name":"Hardening Enterprise AI Beyond the Demo: The 48-Concept AI Atlas","description":"This architectural breakdown analyzes the 48-concept, 8-region AI-Agnostic Atlas for production enterprise AI, contrasting naive context window stuffing with advanced Context Engineering, Hybrid BM25/Vector/Reranker RAG, and GraphRAG.","thumbnailUrl":["https://i.ytimg.com/vi/9O1hM2fqfvI/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/9O1hM2fqfvI","contentUrl":"https://www.youtube.com/watch?v=9O1hM2fqfvI","uploadDate":"2026-12-07T14:19:41Z","duration":"PT26M4S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":7}}},{"@type":"ListItem","position":19,"item":{"@type":"VideoObject","name":"Azure SRE Agent: Executive ROI, Micro-VM Security, MCP & FinOps (€)","description":"Executive and Staff-level architectural podcast dissecting Microsoft Azure SRE Agent: Review vs.","thumbnailUrl":["https://i.ytimg.com/vi/p9GtEUdZAh8/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/p9GtEUdZAh8","contentUrl":"https://www.youtube.com/watch?v=p9GtEUdZAh8","duration":"PT23M21S"}},{"@type":"ListItem","position":20,"item":{"@type":"VideoObject","name":"Podcast Arquitectura OpenShift 4.20: Guía Completa Day 0 a Day 2 y Resiliencia","description":"Official @nubenetes Spanish architectural deep dive: Podcast Arquitectura OpenShift 4.20: Guía Completa Day 0 a Day 2 y Resiliencia.","thumbnailUrl":["https://i.ytimg.com/vi/_1Uq6GKiD7g/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/_1Uq6GKiD7g","contentUrl":"https://www.youtube.com/watch?v=_1Uq6GKiD7g","uploadDate":"2026-12-08T16:41:30Z","duration":"PT16M4S"}},{"@type":"ListItem","position":21,"item":{"@type":"VideoObject","name":"La nueva arquitectura de Azure Landing Zones | Masterclass en Español Podcast","description":"Official @nubenetes Spanish architectural deep dive: La nueva arquitectura de Azure Landing Zones | Masterclass en Español Podcast.","thumbnailUrl":["https://i.ytimg.com/vi/cby_y52Z_1I/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/cby_y52Z_1I","contentUrl":"https://www.youtube.com/watch?v=cby_y52Z_1I","uploadDate":"2026-12-09T18:38:17Z","duration":"PT26M50S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":11}}},{"@type":"ListItem","position":22,"item":{"@type":"VideoObject","name":"Microsoft Entra Policies as Code with Terraform: Declarative Identity Governance","description":"This guide details an architectural approach to managing Microsoft Entra ID tenant policies as code using the microsoft/msgraph and hashicorp/azuread Terraform providers alongside OPA Rego custom resource policies.","thumbnailUrl":["https://i.ytimg.com/vi/qj9KBFSyJRk/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/qj9KBFSyJRk","contentUrl":"https://www.youtube.com/watch?v=qj9KBFSyJRk","uploadDate":"2026-11-29T17:23:51Z","duration":"PT7M41S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":24}}},{"@type":"ListItem","position":23,"item":{"@type":"VideoObject","name":"Identidad en OpenShift con Keycloak","description":"Official @nubenetes Spanish architectural deep dive: Identidad en OpenShift con Keycloak.","thumbnailUrl":["https://i.ytimg.com/vi/iooz56xSOXA/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/iooz56xSOXA","contentUrl":"https://www.youtube.com/watch?v=iooz56xSOXA","uploadDate":"2026-09-11T10:11:54Z","duration":"PT7M5S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":55}}},{"@type":"ListItem","position":24,"item":{"@type":"VideoObject","name":"Microsoft Entra Resource Policy Explained: Guardrails, Enforcement & Architecture","description":"This architectural deep dive explores Microsoft Entra Resource Policy for tenant governance, demonstrating how declarative policies intercept and evaluate incoming Microsoft Graph API requests before state changes are committed.","thumbnailUrl":["https://i.ytimg.com/vi/UI1V9EB7vm4/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/UI1V9EB7vm4","contentUrl":"https://www.youtube.com/watch?v=UI1V9EB7vm4","uploadDate":"2026-11-29T17:23:49Z","duration":"PT5M46S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":13}}},{"@type":"ListItem","position":25,"item":{"@type":"VideoObject","name":"Economía de Redes Híbridas en Azure: ExpressRoute, Firewall y Endpoints","description":"Official @nubenetes Spanish architectural deep dive: Economía de Redes Híbridas en Azure: ExpressRoute, Firewall y Endpoints.","thumbnailUrl":["https://i.ytimg.com/vi/j9HNF-73zDQ/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/j9HNF-73zDQ","contentUrl":"https://www.youtube.com/watch?v=j9HNF-73zDQ","uploadDate":"2026-10-15T16:22:37Z","duration":"PT7M14S","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":10}}}]}</script>
 
 <!-- VIDEO_SPOTLIGHT_END -->
 
@@ -4559,209 +4559,153 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 </div>
 </center>
 
+<p class="v2-mosaic-bridge">🎬 Want playable deep dives from these creators alongside <strong>@nubenetes</strong> masterclasses and podcasts? <a href="/videos/"><strong>Explore the Agentic Video Hub &rarr;</strong></a></p>
+
 ## Label Heatmap
 
 Every technical label across Nubenetes, sized by how many resources carry it. Click any label to open it on the [Technical Tags](/tags/) page.
 
 <div class="v2-tag-heatmap">
-<a class="v2-heat-tag v2-heat-3" href="/tags/#agnostic-content" title="58 resources">Agnostic<span class="v2-heat-n">58</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#ai" title="58 resources">AI<span class="v2-heat-n">58</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#ai-agents" title="83 resources">Ai-Agents<span class="v2-heat-n">83</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#ai-driven-defense" title="3 resources">Ai-Driven-Defense<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#ai-factory" title="6 resources">Ai-Factory<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#ai-factory" title="6 resources">Ai-Factory<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#ai-infrastructure" title="7 resources">Ai-Infrastructure<span class="v2-heat-n">7</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#ai-platform" title="10 resources">Ai-Platform<span class="v2-heat-n">10</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#ai-safety" title="6 resources">Ai-Safety<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#ai-safety" title="6 resources">Ai-Safety<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#ai-security" title="3 resources">Ai-Security<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#aiops" title="4 resources">Aiops<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#analytics" title="3 resources">Analytics<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#ansible-content" title="3 resources">Ansible<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#api" title="4 resources">API<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#architecture" title="8 resources">Architecture<span class="v2-heat-n">8</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#asr" title="4 resources">Asr<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#automation" title="11 resources">Automation<span class="v2-heat-n">11</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#autoscaling" title="4 resources">Autoscaling<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#awk-content" title="3 resources">Awk<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#aws" title="6 resources">AWS<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#aws" title="6 resources">AWS<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#aws-trainium" title="4 resources">Aws-Trainium<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#azure" title="27 resources">Azure<span class="v2-heat-n">27</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#bash-content" title="110 resources">Bash<span class="v2-heat-n">110</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#benchmark" title="5 resources">Benchmark<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#azure" title="27 resources">Azure<span class="v2-heat-n">27</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#benchmark" title="5 resources">Benchmark<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#benchmarking" title="4 resources">Benchmarking<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#bicep-content" title="17 resources">Bicep<span class="v2-heat-n">17</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#c-content" title="29 resources">C<span class="v2-heat-n">29</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#c-sharp-content" title="27 resources">C#<span class="v2-heat-n">27</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#c-plus-plus-content" title="22 resources">C++<span class="v2-heat-n">22</span></a>
 <a class="v2-heat-tag v2-heat-4" href="/tags/#case-study" title="180 resources">Case Study<span class="v2-heat-n">180</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#case-study-2" title="4 resources">Case-Study<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#ci-cd" title="6 resources">Ci-Cd<span class="v2-heat-n">6</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#cicd" title="5 resources">Cicd<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#ci-cd" title="6 resources">Ci-Cd<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#cicd" title="5 resources">Cicd<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#cloud-ai" title="94 resources">CLOUD-AI<span class="v2-heat-n">94</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#code-generation" title="3 resources">Code-Generation<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-6" href="/tags/#community-tool" title="8398 resources">Community-Tool<span class="v2-heat-n">8398</span></a>
+<a class="v2-heat-tag v2-heat-6" href="/tags/#community-tool" title="8224 resources">Community-Tool<span class="v2-heat-n">8224</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#compliance" title="3 resources">Compliance<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#computer-use" title="3 resources">Computer-Use<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#computer-vision" title="5 resources">Computer-Vision<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#conceptual-content" title="13 resources">Conceptual<span class="v2-heat-n">13</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#computer-vision" title="5 resources">Computer-Vision<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#cost-optimization" title="4 resources">Cost-Optimization<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#cuda" title="12 resources">Cuda<span class="v2-heat-n">12</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#data-center" title="4 resources">Data-Center<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#data-engineering" title="6 resources">Data-Engineering<span class="v2-heat-n">6</span></a>
-<a class="v2-heat-tag v2-heat-5" href="/tags/#de-facto-standard" title="1403 resources">De Facto Standard<span class="v2-heat-n">1403</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#data-engineering" title="6 resources">Data-Engineering<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-5" href="/tags/#de-facto-standard" title="1280 resources">De Facto Standard<span class="v2-heat-n">1280</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#devsecops" title="4 resources">Devsecops<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#digital-twin" title="5 resources">Digital-Twin<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#digital-twin" title="5 resources">Digital-Twin<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#distributed-training" title="3 resources">Distributed-Training<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#dockerfile-content" title="20 resources">Dockerfile<span class="v2-heat-n">20</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#dra" title="3 resources">Dra<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-4" href="/tags/#drp-resilience" title="267 resources">DRP-RESILIENCE<span class="v2-heat-n">267</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#ebpf" title="84 resources">EBPF<span class="v2-heat-n">84</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#edge-ai" title="9 resources">Edge-Ai<span class="v2-heat-n">9</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#edge-computing" title="5 resources">Edge-Computing<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#edge-computing" title="5 resources">Edge-Computing<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#embeddings" title="4 resources">Embeddings<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-5" href="/tags/#emerging" title="1674 resources">Emerging<span class="v2-heat-n">1674</span></a>
+<a class="v2-heat-tag v2-heat-5" href="/tags/#emerging" title="952 resources">Emerging<span class="v2-heat-n">952</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#enterprise-ai" title="4 resources">Enterprise-Ai<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-5" href="/tags/#enterprise-stable" title="1601 resources">Enterprise-Stable<span class="v2-heat-n">1601</span></a>
+<a class="v2-heat-tag v2-heat-5" href="/tags/#enterprise-stable" title="1369 resources">Enterprise-Stable<span class="v2-heat-n">1369</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#etcd" title="3 resources">Etcd<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#evaluation" title="10 resources">Evaluation<span class="v2-heat-n">10</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#fine-tuning" title="5 resources">Fine-Tuning<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#fine-tuning" title="5 resources">Fine-Tuning<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#finops" title="11 resources">Finops<span class="v2-heat-n">11</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#foundation-models" title="5 resources">Foundation-Models<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#foundation-models" title="5 resources">Foundation-Models<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#french-content" title="3 resources">French<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#git" title="4 resources">Git<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#github-actions" title="3 resources">Github-Actions<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#gitops" title="3 resources">GITOPS<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#go-javascript-content" title="2 resources">Go / Javascript<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#go-yaml-content" title="2 resources">Go / Yaml<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-5" href="/tags/#go-content" title="1037 resources">Go<span class="v2-heat-n">1037</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#go-yaml-content-2" title="3 resources">Go/Yaml<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#governance" title="4 resources">Governance<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#gpt-6" title="7 resources">Gpt-6<span class="v2-heat-n">7</span></a>
 <a class="v2-heat-tag v2-heat-4" href="/tags/#gpu" title="411 resources">GPU<span class="v2-heat-n">411</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#gpu-acceleration" title="4 resources">Gpu-Acceleration<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#gpu-optimization" title="3 resources">Gpu-Optimization<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#gpu-orchestration" title="3 resources">Gpu-Orchestration<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#groovy-content" title="59 resources">Groovy<span class="v2-heat-n">59</span></a>
 <a class="v2-heat-tag v2-heat-5" href="/tags/#guide" title="1254 resources">Guide<span class="v2-heat-n">1254</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#hardware" title="9 resources">Hardware<span class="v2-heat-n">9</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#hardware-acceleration" title="6 resources">Hardware-Acceleration<span class="v2-heat-n">6</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#haskell-content" title="4 resources">Haskell<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-4" href="/tags/#hcl-content" title="221 resources">Hcl<span class="v2-heat-n">221</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#hcl-yaml-content" title="4 resources">Hcl/Yaml<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#hardware-acceleration" title="6 resources">Hardware-Acceleration<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#headlamp" title="4 resources">Headlamp<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#healthcare" title="3 resources">Healthcare<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#hpc" title="4 resources">Hpc<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#html-content" title="36 resources">Html<span class="v2-heat-n">36</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#hypervisor" title="95 resources">HYPERVISOR<span class="v2-heat-n">95</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#iac" title="55 resources">IAC<span class="v2-heat-n">55</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#inference-optimization" title="3 resources">Inference-Optimization<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#infrastructure" title="4 resources">Infrastructure<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#java-yaml-content" title="2 resources">Java / Yaml<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-4" href="/tags/#java-content" title="446 resources">Java<span class="v2-heat-n">446</span></a>
-<a class="v2-heat-tag v2-heat-4" href="/tags/#javascript-content" title="133 resources">Javascript<span class="v2-heat-n">133</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#javascript-typescript-content" title="2 resources">Javascript/Typescript<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#json-content" title="22 resources">Json<span class="v2-heat-n">22</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#jsonnet-content" title="5 resources">Jsonnet<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#knowledge-graph" title="3 resources">Knowledge-Graph<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#kotlin-content" title="4 resources">Kotlin<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#kql-content" title="5 resources">Kql<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#kubernetes" title="36 resources">Kubernetes<span class="v2-heat-n">36</span></a>
 <a class="v2-heat-tag v2-heat-4" href="/tags/#legacy" title="676 resources">Legacy<span class="v2-heat-n">676</span></a>
 <a class="v2-heat-tag v2-heat-4" href="/tags/#llm" title="291 resources">LLM<span class="v2-heat-n">291</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#llm-ops" title="3 resources">Llm-Ops<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#llmops" title="6 resources">Llmops<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#llmops" title="6 resources">Llmops<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#lora" title="3 resources">Lora<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#lua-content" title="2 resources">Lua<span class="v2-heat-n">2</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#machine-learning" title="4 resources">Machine-Learning<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-4" href="/tags/#markdown-content" title="334 resources">Markdown<span class="v2-heat-n">334</span></a>
 <a class="v2-heat-tag v2-heat-4" href="/tags/#mcp" title="314 resources">MCP<span class="v2-heat-n">314</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#memory-management" title="4 resources">Memory-Management<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#metrics" title="3 resources">Metrics<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#microservices" title="6 resources">Microservices<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#microservices" title="6 resources">Microservices<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#mlops" title="100 resources">MLOPS<span class="v2-heat-n">100</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#moe" title="12 resources">Moe<span class="v2-heat-n">12</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#multi-content" title="2 resources">Multi<span class="v2-heat-n">2</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#multi-cloud" title="3 resources">Multi-Cloud<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#multimodal" title="10 resources">Multimodal<span class="v2-heat-n">10</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#nemotron" title="3 resources">Nemotron<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#neocloud" title="110 resources">Neocloud<span class="v2-heat-n">110</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#networking" title="14 resources">Networking<span class="v2-heat-n">14</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#nix-content" title="2 resources">Nix<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#node-js-content" title="3 resources">Node.Js<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#observability" title="9 resources">Observability<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#ocr" title="3 resources">Ocr<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#okf" title="7 resources">OKF<span class="v2-heat-n">7</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#open-science" title="3 resources">Open-Science<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#open-source" title="5 resources">Open-Source<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#open-weights" title="5 resources">Open-Weights<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#open-source" title="5 resources">Open-Source<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#open-weights" title="5 resources">Open-Weights<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#openusd" title="3 resources">Openusd<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#optimization" title="5 resources">Optimization<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#optimization" title="5 resources">Optimization<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#orchestration" title="3 resources">Orchestration<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#pdf-content" title="10 resources">Pdf<span class="v2-heat-n">10</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#performance" title="8 resources">Performance<span class="v2-heat-n">8</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#performance-optimization" title="5 resources">Performance-Optimization<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#perl-content" title="2 resources">Perl<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#php-content" title="4 resources">Php<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#performance-optimization" title="5 resources">Performance-Optimization<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#platform-engineering" title="4 resources">Platform-Engineering<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#powershell-content" title="65 resources">Powershell<span class="v2-heat-n">65</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#powershell-cli-content" title="3 resources">Powershell/Cli<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#profiling" title="4 resources">Profiling<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#promql-content" title="3 resources">Promql<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#python" title="5 resources">Python<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-4" href="/tags/#python-content" title="380 resources">Python<span class="v2-heat-n">380</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#python-shell-content" title="2 resources">Python/Shell<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#python-yaml-content" title="3 resources">Python/Yaml<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#python" title="5 resources">Python<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#pytorch" title="7 resources">Pytorch<span class="v2-heat-n">7</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#quantization" title="3 resources">Quantization<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#rag" title="49 resources">RAG<span class="v2-heat-n">49</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#recommendation-systems" title="3 resources">Recommendation-Systems<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#rego-content" title="8 resources">Rego<span class="v2-heat-n">8</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#reinforcement-learning" title="4 resources">Reinforcement-Learning<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#release" title="3 resources">Release<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#research" title="3 resources">Research<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#resource-management" title="5 resources">Resource-Management<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#resource-management" title="5 resources">Resource-Management<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#retail" title="3 resources">Retail<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#robotics" title="13 resources">Robotics<span class="v2-heat-n">13</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#ruby-content" title="20 resources">Ruby<span class="v2-heat-n">20</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#rust" title="5 resources">Rust<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#rust-content" title="38 resources">Rust<span class="v2-heat-n">38</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#scala-content" title="4 resources">Scala<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#scheduling" title="5 resources">Scheduling<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#rust" title="5 resources">Rust<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#scheduling" title="5 resources">Scheduling<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#security" title="35 resources">Security<span class="v2-heat-n">35</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#serverless" title="9 resources">Serverless<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#service-mesh" title="3 resources">Service-Mesh<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-4" href="/tags/#shell-content" title="182 resources">Shell<span class="v2-heat-n">182</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#shell-dockerfile-content" title="2 resources">Shell/Dockerfile<span class="v2-heat-n">2</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#simulation" title="9 resources">Simulation<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#slm" title="3 resources">Slm<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#smarty-content" title="2 resources">Smarty<span class="v2-heat-n">2</span></a>
 <a class="v2-heat-tag v2-heat-4" href="/tags/#sovereign-eu" title="205 resources">SOVEREIGN-EU<span class="v2-heat-n">205</span></a>
 <a class="v2-heat-tag v2-heat-4" href="/tags/#spanish-content" title="213 resources">Spanish<span class="v2-heat-n">213</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#sql-content" title="42 resources">Sql<span class="v2-heat-n">42</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#sre" title="11 resources">SRE<span class="v2-heat-n">11</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#storage" title="9 resources">Storage<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#supply-chain" title="3 resources">Supply-Chain<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#tensorrt" title="9 resources">Tensorrt<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#terraform" title="41 resources">Terraform<span class="v2-heat-n">41</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#terraform-content" title="8 resources">Terraform<span class="v2-heat-n">8</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#threat-intelligence" title="3 resources">Threat-Intelligence<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#tool-calling" title="6 resources">Tool-Calling<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#tool-calling" title="6 resources">Tool-Calling<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#tooling" title="4 resources">Tooling<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#transformers" title="4 resources">Transformers<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#tts" title="3 resources">Tts<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-4" href="/tags/#typescript-content" title="190 resources">Typescript<span class="v2-heat-n">190</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#ui" title="4 resources">Ui<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#vlm" title="3 resources">Vlm<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#voice-ai" title="4 resources">Voice-Ai<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#vulnerability-management" title="3 resources">Vulnerability-Management<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#waf" title="4 resources">Waf<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#workflow-automation" title="4 resources">Workflow-Automation<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#xml-content" title="5 resources">Xml<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-4" href="/tags/#yaml-content" title="409 resources">Yaml<span class="v2-heat-n">409</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#yaml-bash-content" title="2 resources">Yaml/Bash<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#yaml-go-content" title="2 resources">Yaml/Go<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#yaml-hcl-content" title="2 resources">Yaml/Hcl<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#yaml-helm-content" title="2 resources">Yaml/Helm<span class="v2-heat-n">2</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#yml-content" title="4 resources">Yml<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#zero-trust" title="3 resources">Zero-Trust<span class="v2-heat-n">3</span></a>
 </div>
 

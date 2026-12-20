@@ -9,8 +9,8 @@
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[GUIDE]",
-    "[ENTERPRISE-STABLE]",
     "[DE FACTO STANDARD]",
+    "[ENTERPRISE-STABLE]",
     "[IAC]",
     "[TERRAFORM]",
     "[LEGACY]",
@@ -27,7 +27,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[IAC]",
         "[SECURITY]",
         "[TERRAFORM]"
@@ -44,8 +43,6 @@
       "cncf_status": "sandbox",
       "tags": [
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
-        "[ENTERPRISE-STABLE]",
         "[IAC]",
         "[TERRAFORM]"
       ],
@@ -61,7 +58,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[IAC]",
         "[SECURITY]",
         "[TERRAFORM]"
@@ -96,7 +92,6 @@
       "tags": [
         "[AWS]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[IAC]",
         "[TERRAFORM]"
       ],
@@ -113,7 +108,6 @@
       "tags": [
         "[AZURE]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[IAC]",
         "[TERRAFORM]"
       ],
@@ -164,7 +158,6 @@
       "tags": [
         "[CICD]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[IAC]",
         "[TERRAFORM]"
@@ -224,8 +217,6 @@
       "cncf_status": null,
       "tags": [
         "[AZURE]",
-        "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[IAC]",
         "[LEGACY]",
@@ -260,7 +251,6 @@
       "cncf_status": null,
       "tags": [
         "[AZURE]",
-        "[DE FACTO STANDARD]",
         "[GUIDE]",
         "[IAC]",
         "[LEGACY]",
@@ -320,7 +310,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[IAC]",
         "[TERRAFORM]"
@@ -370,7 +359,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[IAC]",
         "[TERRAFORM]"
@@ -452,7 +440,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "Documents the operational behaviors of creation-time versus destroy-time provisioners within the lifecycle of a resource. Highlights how failures during creation mark resources as tainted, whereas destroy-time actions execution must be robust against resource loss. Live grounding reinforces the architectural community consensus to treat these mechanisms as legacy design smells, utilizing native engine capabilities instead."
@@ -520,7 +507,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[IAC]"
       ],
       "summary": "A comprehensive boilerplate guide for provisioning production-grade Amazon EKS clusters using Terraform. It configures VPC networking, IAM roles, node groups, and cluster add-ons declaratively. Platform teams utilize this framework to accelerate secure, repeatable Kubernetes cluster deployments on AWS."
@@ -590,7 +576,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "A widely adopted CLI tool that reverse-engineers existing cloud infrastructure into declarative HCL code and states. Acts as a vital tool during migration processes from manual setups to systematic GitOps configurations."
@@ -605,8 +590,6 @@
       "cncf_status": "sandbox",
       "tags": [
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
-        "[ENTERPRISE-STABLE]",
         "[GITOPS]",
         "[IAC]",
         "[TERRAFORM]"
@@ -623,7 +606,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
         "[GITOPS]",
         "[IAC]",
         "[TERRAFORM]"
@@ -652,7 +634,6 @@
       "gh_license": "MPL-2.0",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "A highly robust framework and compiler-aware linter for Terraform configurations. Detects provider-specific errors, catches deprecated constructs, and enforces organizational standards within enterprise delivery pipelines."
@@ -694,7 +675,6 @@
       "tags": [
         "[AZURE]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[IAC]",
         "[TERRAFORM]"
       ],
@@ -724,7 +704,6 @@
       "gh_license": "MIT",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "A lightweight, highly adopted CLI utility for managing multiple concurrent local installations of Terraform. Crucial for platform engineers operating in multi-project environments where legacy workspaces require older HCL runtimes."
@@ -753,7 +732,6 @@
       "gh_license": "MPL-2.0",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "Cloud Development Kit for Terraform (CDKTF) allowing engineers to write imperative application code (TypeScript, Python, Java) to define declarative infrastructure assets. A strong choice for teams moving away from HCL syntax."

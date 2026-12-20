@@ -156,7 +156,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[ENTERPRISE-STABLE]",
         "[LEGACY]"
       ],
       "summary": "Provides strategic architectural guidance on managing platform and DevOps infrastructure operations following organization-wide downsizings. Discusses reducing cognitive load by deprecating legacy microservices, doubling down on managed platform solutions (SaaS/IaaS), automating routine deployment pipelines, and prioritizing high-ROI continuous delivery tasks."

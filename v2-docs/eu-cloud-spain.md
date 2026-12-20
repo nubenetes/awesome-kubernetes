@@ -9,17 +9,17 @@ trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/eu-cloud-spain.md"
 description: "Top Spain Sovereign Cloud & Private DCs resources for 2026, AI-ranked: Arsys Managed Kubernetes, DATA4 Madrid Campus and more — curated Cloud Native tools."
+search:
+  boost: 2
 ---
 # Spain Sovereign Cloud and Private Data Centers
 
-!!! tip "Nubenetes V2 Elite Portal"
-    You are browsing the AI-Curated V2 Elite Edition. Looking for the exhaustive list of references? Check out the [**V1 Historical Archive**](/v1/eu-cloud-spain/).
-
-!!! info "Architectural Context"
-    Detailed reference for Spain Sovereign Cloud and Private Data Centers in the context of European Sovereign Cloud & Private DCs.
+<div class="v2-cat-intel" markdown="0">
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">European Sovereign Cloud &amp; Private DCs</span><span class="v2-intel-chip"><strong>19</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>19</strong> Fresh (2025–2026)</span><a class="v2-intel-v1" href="/v1/eu-cloud-spain/">📚 V1 Archive ↗</a></div>
+</div>
 
 !!! abstract "Deep-Dive Topic Pages"
-    [EU Sovereign Cloud Overview & TCO](eu-sovereign-cloud.md) · [France Sovereign Cloud & Private DCs](eu-cloud-france.md) · [Germany Sovereign Cloud & Private DCs](eu-cloud-germany.md) · [Italy Sovereign Cloud & Private DCs](eu-cloud-italy.md) · [IaC Automation & Maturity](eu-cloud-iac-maturity.md) · [Hypervisors, IaaS, K8s & AI](eu-cloud-workloads-stack.md) · [RPO, RTO, SLAs & DRP](eu-cloud-resilience-sla.md) · [AWS Spain](aws-spain.md)
+    [EU Sovereign Cloud Overview & TCO](eu-sovereign-cloud.md) · [France Sovereign Cloud & Private DCs](eu-cloud-france.md) · [Germany Sovereign Cloud & Private DCs](eu-cloud-germany.md) · [Italy Sovereign Cloud & Private DCs](eu-cloud-italy.md) · [IaC Automation & Maturity](eu-cloud-iac-maturity.md) · [Hypervisors, IaaS, K8s & AI](eu-cloud-workloads-stack.md) · [RPO, RTO, SLAs & DRP](eu-cloud-resilience-sla.md)
 
 ## Pre-Sales Field Guide: Spain Sovereign Cloud and Private Data Centers
 
@@ -72,6 +72,20 @@ Spain has become one of Europe's top-tier digital sovereignty and interconnectio
     5. **Spanish Enterprise GenAI with Confidential IP:** Host [**Mistral AI**](https://mistral.ai) / Llama / Salamandra open-weight inference via `vLLM` + `llm-d` on dedicated liquid-cooled GPU nodes at [**Merlin-Edged**](https://www.merlinproperties.com/en/data-centers) or [**Seeweb**](https://www.seeweb.it/en)/[**Scaleway**](https://www.scaleway.com/en)/[**Nebius**](https://nebius.com), feeding [**Red Hat OpenShift AI**](https://www.redhat.com/en/products/ai/openshift-ai) or RAG pipelines without leaving EU boundaries.
 
 
+<div id="curated-resources" class="v2-resources-start"></div>
+
+## Spanish Sovereign Cloud And Managed Iaas Providers
+
+  - **(2026)** [Acens (Telefonica Group) Cloud Hosting](https://www.acens.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — Spanish business cloud and dedicated server provider offering VMware-backed virtual data centers, corporate backup, and local data residency in Madrid.
+  - **(2026)** [Alhambra IT Sovereign Cloud and Security](https://alhambrait.com/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Spanish managed cloud and cybersecurity specialist operating private and sovereign IaaS platforms with ENS Alto certification, zero hyperscaler egress surprises, tailored SLA contracts, and active-active Madrid DCs.
+  - **(2026)** [Arsys Enterprise Cloud and Private Cloud](https://www.arsys.es/cloud) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Spanish cloud pioneer (IONOS Group) operating ISO 27001 and full-portfolio ENS Alto data centers in Logrono and Madrid with VMware Cloud Director, Enterprise Cloud IaaS, and predictable EUR billing.
+  - **(2026)** [Arsys Managed Kubernetes](https://www.arsys.es/cloud/kubernetes) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Managed Kubernetes service hosted in Spain under ENS Alto and European GDPR jurisdiction with native load balancers, block storage, and IONOS Cloud API / Terraform integration.
+  - **(2026)** [cdmon Sovereign Spanish Infrastructure](https://www.cdmon.com/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Independent 100% Spanish-owned cloud server, VPS, and managed platform provider headquartered in Catalonia with local Spanish customer data residency.
+  - **(2026)** [Dinahosting Spanish Cloud and Dedicated Servers](https://www.dinahosting.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Independent Spanish hosting and cloud infrastructure provider headquartered in Galicia offering local bare metal, VPS, and 24x7 native support in Spanish and Galician.
+  - **(2026)** [Gigas Sovereign Cloud and Converged Services](https://gigas.com/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag v2-tag-hidden' hidden>[HYPERVISOR]</span> — Spanish sovereign cloud and cybersecurity provider serving mid-market enterprises and public administrations with ENS Alto, ISO 27001, VMware/OpenStack-based IaaS, DRaaS, and 24x7 Spanish-language L3 engineering support.
+  - **(2026)** [Raiola Networks Managed Cloud](https://raiolanetworks.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Spanish cloud VPS and managed server provider focused on predictable EUR pricing and Spain/EU data residency for SMB and agency workloads.
+  - **(2026)** [Stackscale (Grupo Aire) Private Cloud and Bare Metal](https://www.stackscale.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — Spanish OpenStack and KVM-based private cloud specialist (Grupo Aire) delivering high-density bare metal, NetApp enterprise storage, zero data-transfer fees, and Madrid/Amsterdam geo-redundant deployments.
+  - **(2026)** [Telefonica Tech Cloud and Sovereign Solutions](https://telefonicatech.com/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Spain's flagship enterprise ICT cloud integrator offering Telefonica Tech Virtual Data Center (VDC), ENS Alto public-administration clouds, and its Spanish sovereign cloud partnership with Google Cloud Data Boundary and Telefónica-custodied encryption keys.
 ## Private Colocation Interconnection And Ai-ready Data Centers In Spain
 
   - **(2026)** [DATA4 Madrid Campus](https://www.data4group.com/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — European data center operator (Alcobendas and San Agustin de Guadalix, Madrid) delivering high-density Tier III+ sovereign wholesale and retail colocation with 100% renewable PPA options.
@@ -83,20 +97,8 @@ Spain has become one of Europe's top-tier digital sovereignty and interconnectio
   - **(2026)** [SpainDC: Spanish Data Center Association](https://spaindc.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Industry association tracking Spain's data center capacity growth, renewable energy integration, and Southern European submarine cable interconnection ecosystem.
 ## Spanish National Compliance And Supercomputing
 
-  - **(2026)** [Barcelona Supercomputing Center: MareNostrum 5](https://www.bsc.es/marenostrum/marenostrum-5) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> — European EuroHPC pre-exascale supercomputer hosted in Barcelona powered by thousands of NVIDIA Hopper H100 GPUs, anchoring Spain's AI Factory and sovereign foundation model ecosystem (Salamandra / ALIA).
+  - **(2026)** [Barcelona Supercomputing Center: MareNostrum 5](https://www.bsc.es/marenostrum/marenostrum-5) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — European EuroHPC pre-exascale supercomputer hosted in Barcelona powered by thousands of NVIDIA Hopper H100 GPUs, anchoring Spain's AI Factory and sovereign foundation model ecosystem (Salamandra / ALIA).
   - **(2026)** [CCN-CERT Esquema Nacional de Seguridad (ENS)](https://ens.ccn.cni.es/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Authoritative Spanish cybersecurity standard (Basico, Medio, Alto) required for government agencies, healthcare, banking suppliers, and regulated digital services in Spain.
-## Spanish Sovereign Cloud And Managed Iaas Providers
-
-  - **(2026)** [Acens (Telefonica Group) Cloud Hosting](https://www.acens.com) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> — Spanish business cloud and dedicated server provider offering VMware-backed virtual data centers, corporate backup, and local data residency in Madrid.
-  - **(2026)** [Alhambra IT Sovereign Cloud and Security](https://alhambrait.com/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Spanish managed cloud and cybersecurity specialist operating private and sovereign IaaS platforms with ENS Alto certification, zero hyperscaler egress surprises, tailored SLA contracts, and active-active Madrid DCs.
-  - **(2026)** [Arsys Enterprise Cloud and Private Cloud](https://www.arsys.es/cloud) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Spanish cloud pioneer (IONOS Group) operating ISO 27001 and full-portfolio ENS Alto data centers in Logrono and Madrid with VMware Cloud Director, Enterprise Cloud IaaS, and predictable EUR billing.
-  - **(2026)** [Arsys Managed Kubernetes](https://www.arsys.es/cloud/kubernetes) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Managed Kubernetes service hosted in Spain under ENS Alto and European GDPR jurisdiction with native load balancers, block storage, and IONOS Cloud API / Terraform integration.
-  - **(2026)** [cdmon Sovereign Spanish Infrastructure](https://www.cdmon.com/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Independent 100% Spanish-owned cloud server, VPS, and managed platform provider headquartered in Catalonia with local Spanish customer data residency.
-  - **(2026)** [Dinahosting Spanish Cloud and Dedicated Servers](https://www.dinahosting.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Independent Spanish hosting and cloud infrastructure provider headquartered in Galicia offering local bare metal, VPS, and 24x7 native support in Spanish and Galician.
-  - **(2026)** [Gigas Sovereign Cloud and Converged Services](https://gigas.com/en) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Spanish sovereign cloud and cybersecurity provider serving mid-market enterprises and public administrations with ENS Alto, ISO 27001, VMware/OpenStack-based IaaS, DRaaS, and 24x7 Spanish-language L3 engineering support.
-  - **(2026)** [Raiola Networks Managed Cloud](https://raiolanetworks.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Spanish cloud VPS and managed server provider focused on predictable EUR pricing and Spain/EU data residency for SMB and agency workloads.
-  - **(2026)** [Stackscale (Grupo Aire) Private Cloud and Bare Metal](https://www.stackscale.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Spanish OpenStack and KVM-based private cloud specialist (Grupo Aire) delivering high-density bare metal, NetApp enterprise storage, zero data-transfer fees, and Madrid/Amsterdam geo-redundant deployments.
-  - **(2026)** [Telefonica Tech Cloud and Sovereign Solutions](https://telefonicatech.com/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Spain's flagship enterprise ICT cloud integrator offering Telefonica Tech Virtual Data Center (VDC), ENS Alto public-administration clouds, and its Spanish sovereign cloud partnership with Google Cloud Data Boundary and Telefónica-custodied encryption keys.
 
 ---
 💡 **Explore Related:** [EU Sovereign Cloud Overview & TCO](./eu-sovereign-cloud.md) | [Germany Sovereign Cloud & Private DCs](./eu-cloud-germany.md) | [France Sovereign Cloud & Private DCs](./eu-cloud-france.md)

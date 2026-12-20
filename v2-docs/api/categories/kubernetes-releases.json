@@ -8,13 +8,13 @@
   "fresh_2025_2026_count": 14,
   "top_tags": [
     "[COMMUNITY-TOOL]",
-    "[ENTERPRISE-STABLE]",
-    "[EMERGING]",
     "[LEGACY]",
-    "[DE FACTO STANDARD]",
+    "[EMERGING]",
     "[KUBERNETES]",
+    "[DE FACTO STANDARD]",
     "[GPU]",
-    "[ARCHITECTURE]"
+    "[ARCHITECTURE]",
+    "[ENTERPRISE-STABLE]"
   ],
   "resources": [
     {
@@ -27,7 +27,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]"
       ],
       "summary": "Examines the impact of Kubernetes API deprecations, specifically focusing on breaking changes introduced in version 1.22 such as the removal of beta Ingress and PodSecurityPolicy APIs. It provides methodologies for auditing cluster manifests and Helm charts prior to execution. Proactive migration strategies prevent catastrophic deployment failures during control plane upgrades."
@@ -42,7 +41,6 @@
       "cncf_status": null,
       "tags": [
         "[DATA-STORE]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[ETCD]",
         "[RELEASE]"
@@ -58,7 +56,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Architectural breakdown of the Mixed Version Proxy (KEP-4020) graduating to Beta and becoming enabled by default in Kubernetes 1.36. The mechanism prevents false 404 errors during mixed-version control plane rolling upgrades by proxying unrecognized resource requests to a newer peer API server. Enforces peer-aggregated discovery data flows, allowing operators to build and upgrade highly available control planes with zero client disruption."
@@ -72,7 +69,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Analysis of the new alpha metric 'route_controller_route_sync_total' introduced in the Kubernetes v1.36 Cloud Controller Manager (CCM). Designed to facilitate A/B validation of the 'CloudControllerManagerWatchBasedRoutesReconciliation' feature gate, transitioning cloud routing loops from fixed polling intervals to reactive, watch-based reconciliation. Drastically reduces redundant control plane queries to underlying hyperscaler APIs, preventing rate-limiting blocks in large-scale cluster architectures."
@@ -89,7 +85,6 @@
         "[ARCHITECTURE]",
         "[DE FACTO STANDARD]",
         "[DEPRECATIONS]",
-        "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[RELEASE]"
       ],
@@ -106,8 +101,6 @@
       "tags": [
         "[AI]",
         "[DRA]",
-        "[EMERGING]",
-        "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[KUBERNETES]",
         "[LEGACY]",
@@ -126,9 +119,7 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[DRA]",
-        "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[KUBERNETES]",
         "[LEGACY]",
@@ -146,7 +137,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[ETCD]",
         "[KUBERNETES]",
         "[PERFORMANCE]",
@@ -165,7 +155,6 @@
       "tags": [
         "[ARCHITECTURE]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[RELEASE]",
         "[UPGRADE]"
       ],
@@ -181,8 +170,6 @@
       "cncf_status": null,
       "tags": [
         "[ARCHITECTURE]",
-        "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[KUBERNETES]",
         "[LEGACY]",
@@ -201,8 +188,6 @@
       "cncf_status": null,
       "tags": [
         "[CGROUPV2]",
-        "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[KUBERNETES]",
         "[LEGACY]",
         "[LLM]",

@@ -27,7 +27,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
         "[LLM]"
       ],
       "summary": "Maintenance and security-hardening release for Promptfoo updating proxy-agent behavior and enforcing modern Node.js runtime baselines."
@@ -42,7 +41,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
         "[LLM]"
       ],
       "summary": "Latest Python release of Confident AI's Apache-2.0 LLM evaluation and agent testing framework supporting 50+ research-backed metrics and CI/CD regression gating."
@@ -56,7 +54,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Latest minor release of the OpenTelemetry-native AI observability, tracing, and evaluation server with new span APIs and CLI diagnostics."

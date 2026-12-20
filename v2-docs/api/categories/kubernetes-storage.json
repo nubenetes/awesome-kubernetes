@@ -11,10 +11,10 @@
     "[DE FACTO STANDARD]",
     "[GUIDE]",
     "[DRP-RESILIENCE]",
-    "[EMERGING]",
-    "[ENTERPRISE-STABLE]",
     "[STORAGE]",
-    "[LEGACY]"
+    "[ENTERPRISE-STABLE]",
+    "[LEGACY]",
+    "[CSI]"
   ],
   "resources": [
     {
@@ -143,7 +143,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "An open-source CSI driver that allows mounting Amazon S3 object buckets directly as filesystems within Kubernetes pods using local FUSE drivers. This interface permits legacy applications expecting flat directory paths to consume S3 storage backends with minimal code refactoring."
@@ -157,7 +156,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[DRP-RESILIENCE]",
         "[LEGACY]"
       ],
@@ -215,7 +213,6 @@
         "[CSI]",
         "[DISASTER-RECOVERY]",
         "[DRP-RESILIENCE]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[STORAGE]"
       ],
@@ -230,7 +227,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[ETCD]",
         "[KUBERNETES]",
@@ -249,7 +245,6 @@
       "cncf_status": null,
       "tags": [
         "[COST-OPTIMIZATION]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[FINOPS]",
         "[PVC]",
@@ -268,7 +263,6 @@
       "tags": [
         "[CSI]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[LLM]",
         "[SIG-STORAGE]",
         "[STATEFUL]",

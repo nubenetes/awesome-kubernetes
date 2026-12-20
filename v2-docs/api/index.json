@@ -18,7 +18,7 @@
     "v2_fresh_2025_2026": 4758,
     "v2_deep_ai_summaries": 12570,
     "v2_cncf_projects": 64,
-    "v2_categories": 166,
+    "v2_categories": 164,
     "v2_architecture_blueprints": 75
   },
   "dimensions": [
@@ -50,12 +50,12 @@
       "fresh_2025_2026_count": 554,
       "freshness": "active",
       "top_tags": [
-        "[EMERGING]",
         "[MCP]",
-        "[ENTERPRISE-STABLE]",
         "[COMMUNITY-TOOL]",
+        "[ENTERPRISE-STABLE]",
         "[LLM]",
         "[GPU]",
+        "[EMERGING]",
         "[CASE STUDY]",
         "[AI-AGENTS]"
       ],
@@ -164,8 +164,7 @@
           "gh_license": "MIT",
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]",
-            "[EMERGING]"
+            "[DE FACTO STANDARD]"
           ],
           "summary": "Fixes live tool-event streaming via stream_mode='tools' and ensures deterministic message ID assignment prior to checkpoint persistence."
         },
@@ -179,7 +178,6 @@
           "cncf_status": null,
           "tags": [
             "[DE FACTO STANDARD]",
-            "[EMERGING]",
             "[MCP]"
           ],
           "summary": "Major feature release introducing media size limits, file conversion, MCP lazy connections, durable CodeMode replay guards, and Pax plan/fork modes."
@@ -298,8 +296,7 @@
           "gh_license": "MIT",
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]",
-            "[EMERGING]"
+            "[DE FACTO STANDARD]"
           ],
           "summary": "Fixes OpenTelemetry 1.46 logging compatibility and documents CSRF security considerations when using Pydantic's Json type."
         },
@@ -338,7 +335,7 @@
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
         "[DRP-RESILIENCE]",
-        "[ENTERPRISE-STABLE]"
+        "[MLOPS]"
       ],
       "top_resources": [
         {
@@ -352,8 +349,6 @@
           "tags": [
             "[CLOUD-AI]",
             "[DE FACTO STANDARD]",
-            "[EMERGING]",
-            "[ENTERPRISE-STABLE]",
             "[GPU]",
             "[LLM]",
             "[MLOPS]"
@@ -372,7 +367,6 @@
             "[CLOUD-AI]",
             "[DE FACTO STANDARD]",
             "[DRP-RESILIENCE]",
-            "[ENTERPRISE-STABLE]",
             "[GPU]",
             "[IAC]",
             "[LLM]",
@@ -390,7 +384,6 @@
           "cncf_status": null,
           "tags": [
             "[DE FACTO STANDARD]",
-            "[EMERGING]",
             "[LLM]"
           ],
           "summary": "Cosign-signed Long-Term Support (LTS) patch release of the LiteLLM AI Gateway fixing AWS Bedrock service tier billing, case-insensitive Bearer auth, and Vertex function-call streaming."
@@ -405,7 +398,6 @@
           "cncf_status": null,
           "tags": [
             "[DE FACTO STANDARD]",
-            "[EMERGING]",
             "[LLM]"
           ],
           "summary": "Landmark 1.0 production release of the high-performance LLM and multimodal inference framework featuring strict config validation, sgl-router integration, and an experimental Rust server."
@@ -420,7 +412,6 @@
           "cncf_status": null,
           "tags": [
             "[DRP-RESILIENCE]",
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]",
             "[NEOCLOUD]"
           ],
@@ -461,7 +452,6 @@
           "cncf_status": null,
           "tags": [
             "[DE FACTO STANDARD]",
-            "[EMERGING]",
             "[LLM]"
           ],
           "summary": "Maintenance and security-hardening release for Promptfoo updating proxy-agent behavior and enforcing modern Node.js runtime baselines."
@@ -476,7 +466,6 @@
           "cncf_status": null,
           "tags": [
             "[DE FACTO STANDARD]",
-            "[EMERGING]",
             "[LLM]"
           ],
           "summary": "Latest Python release of Confident AI's Apache-2.0 LLM evaluation and agent testing framework supporting 50+ research-backed metrics and CI/CD regression gating."
@@ -490,7 +479,6 @@
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]"
           ],
           "summary": "Latest minor release of the OpenTelemetry-native AI observability, tracing, and evaluation server with new span APIs and CLI diagnostics."
@@ -658,7 +646,6 @@
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]",
             "[GPU]",
             "[GUIDE]"
@@ -674,7 +661,6 @@
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]",
             "[GPU]",
             "[GUIDE]",
@@ -691,7 +677,6 @@
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]",
             "[GPU]",
             "[GUIDE]",
@@ -709,7 +694,6 @@
           "cncf_status": null,
           "tags": [
             "[DE FACTO STANDARD]",
-            "[EMERGING]",
             "[GRAPHRAG]",
             "[MCP]"
           ],
@@ -726,8 +710,8 @@
       "v1_url": "https://nubenetes.com/v1/ai/",
       "api_url": "https://nubenetes.com/api/categories/ai.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai.md",
-      "resource_count": 125,
-      "fresh_2025_2026_count": 82,
+      "resource_count": 126,
+      "fresh_2025_2026_count": 83,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -735,9 +719,9 @@
         "[LLM]",
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
         "[GPU]",
-        "[GUIDE]",
-        "[ENTERPRISE-STABLE]"
+        "[GUIDE]"
       ],
       "top_resources": [
         {
@@ -918,13 +902,13 @@
       "freshness": "active",
       "top_tags": [
         "[CLOUD-AI]",
-        "[ENTERPRISE-STABLE]",
         "[DE FACTO STANDARD]",
         "[AI]",
         "[LLM]",
         "[MCP]",
         "[GPU]",
-        "[MLOPS]"
+        "[MLOPS]",
+        "[GUIDE]"
       ],
       "top_resources": [
         {
@@ -956,7 +940,6 @@
             "[AI]",
             "[CLOUD-AI]",
             "[DE FACTO STANDARD]",
-            "[ENTERPRISE-STABLE]",
             "[LLM]",
             "[MCP]"
           ],
@@ -974,7 +957,6 @@
             "[AI]",
             "[CLOUD-AI]",
             "[DE FACTO STANDARD]",
-            "[ENTERPRISE-STABLE]",
             "[MCP]"
           ],
           "summary": "Curator Insight: Open-source multi-language SDK and runtime (Python and .NET) by Microsoft that unifies Semantic Kernel and AutoGen into a single enterprise foundation. Live Grounding: Enables multi-agent..."
@@ -991,7 +973,6 @@
             "[AI]",
             "[CLOUD-AI]",
             "[DE FACTO STANDARD]",
-            "[ENTERPRISE-STABLE]",
             "[GPU]",
             "[LLM]",
             "[MCP]"
@@ -1010,7 +991,6 @@
             "[AI]",
             "[CLOUD-AI]",
             "[DE FACTO STANDARD]",
-            "[ENTERPRISE-STABLE]",
             "[MCP]"
           ],
           "summary": "Curator Insight: AWS's flagship enterprise platform for deploying, governing, and scaling autonomous AI agents in production without managing cluster infrastructure. Live Grounding: Features MicroVM-isolated..."
@@ -1026,18 +1006,18 @@
       "v1_url": "https://nubenetes.com/v1/mlops/",
       "api_url": "https://nubenetes.com/api/categories/mlops.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/mlops.md",
-      "resource_count": 147,
-      "fresh_2025_2026_count": 75,
+      "resource_count": 153,
+      "fresh_2025_2026_count": 81,
       "freshness": "active",
       "top_tags": [
         "[ENTERPRISE-STABLE]",
-        "[MLOPS]",
         "[GPU]",
+        "[MLOPS]",
         "[COMMUNITY-TOOL]",
-        "[EMERGING]",
         "[DE FACTO STANDARD]",
         "[LLM]",
-        "[GUIDE]"
+        "[GUIDE]",
+        "[EMERGING]"
       ],
       "top_resources": [
         {
@@ -1049,7 +1029,6 @@
           "gh_license": "Apache-2.0",
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]",
             "[LEGACY]"
           ],
           "summary": "Surya provides multi-lingual document OCR and accurate layout analysis powered by deep learning. It delivers high-fidelity reading and structuring of dense scientific papers, tables, and financial layouts, serving as..."
@@ -1082,7 +1061,6 @@
             "[CLOUD-AI]",
             "[DE FACTO STANDARD]",
             "[DRP-RESILIENCE]",
-            "[ENTERPRISE-STABLE]",
             "[GPU]",
             "[LLM]",
             "[MLOPS]"
@@ -1101,7 +1079,6 @@
             "[AI]",
             "[CLOUD-AI]",
             "[DE FACTO STANDARD]",
-            "[ENTERPRISE-STABLE]",
             "[LLM]",
             "[MLOPS]"
           ],
@@ -1124,72 +1101,6 @@
       ]
     },
     {
-      "slug": "Infrastructure as Code",
-      "title": "Infrastructure As Code",
-      "long_title": "Infrastructure as code",
-      "dimension": "Architectural Foundations",
-      "url": "https://nubenetes.com/Infrastructure as Code/",
-      "v1_url": "https://nubenetes.com/v1/Infrastructure as Code/",
-      "api_url": "https://nubenetes.com/api/categories/Infrastructure as Code.json",
-      "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/Infrastructure as Code.md",
-      "resource_count": 1,
-      "fresh_2025_2026_count": 1,
-      "freshness": "active",
-      "top_tags": [
-        "[DE FACTO STANDARD]",
-        "[GUIDE]"
-      ],
-      "top_resources": [
-        {
-          "title": "Microsoft Entra Policies as Code with Terraform: Declarative Identity Governance",
-          "url": "https://www.youtube.com/watch?v=qj9KBFSyJRk",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]",
-            "[GUIDE]"
-          ],
-          "summary": "This guide details an architectural approach to managing Microsoft Entra ID tenant policies as code using the microsoft/msgraph and hashicorp/azuread Terraform providers alongside OPA Rego custom resource policies...."
-        }
-      ]
-    },
-    {
-      "slug": "Security and Compliance",
-      "title": "Security And Compliance",
-      "long_title": "Security and compliance",
-      "dimension": "Architectural Foundations",
-      "url": "https://nubenetes.com/Security and Compliance/",
-      "v1_url": "https://nubenetes.com/v1/Security and Compliance/",
-      "api_url": "https://nubenetes.com/api/categories/Security and Compliance.json",
-      "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/Security and Compliance.md",
-      "resource_count": 1,
-      "fresh_2025_2026_count": 1,
-      "freshness": "active",
-      "top_tags": [
-        "[DE FACTO STANDARD]",
-        "[GUIDE]"
-      ],
-      "top_resources": [
-        {
-          "title": "Microsoft Entra Resource Policy Explained: Guardrails, Enforcement & Architecture",
-          "url": "https://www.youtube.com/watch?v=UI1V9EB7vm4",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]",
-            "[GUIDE]"
-          ],
-          "summary": "This architectural deep dive explores Microsoft Entra Resource Policy for tenant governance, demonstrating how declarative policies intercept and evaluate incoming Microsoft Graph API requests before state changes..."
-        }
-      ]
-    },
-    {
       "slug": "about",
       "title": "About",
       "long_title": "About Nubenetes",
@@ -1204,8 +1115,7 @@
       "top_tags": [
         "[DE FACTO STANDARD]",
         "[COMMUNITY-TOOL]",
-        "[ENTERPRISE-STABLE]",
-        "[EMERGING]"
+        "[ENTERPRISE-STABLE]"
       ],
       "top_resources": [
         {
@@ -1292,9 +1202,9 @@
         "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
         "[LEGACY]",
         "[DRP-RESILIENCE]",
+        "[EMERGING]",
         "[CASE STUDY]"
       ],
       "top_resources": [
@@ -1320,7 +1230,6 @@
           "gh_license": "MIT",
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]",
             "[LEGACY]"
           ],
           "summary": "One of the most starred and utilized Markdown references on GitHub. Curator Insight emphasizes its extreme offline utility. Live Grounding validates its legacy status as the primary standard for formatting across..."
@@ -1655,8 +1564,8 @@
         "[LEGACY]",
         "[DE FACTO STANDARD]",
         "[ENTERPRISE-STABLE]",
-        "[EMERGING]",
         "[DRP-RESILIENCE]",
+        "[EMERGING]",
         "[HYPERVISOR]"
       ],
       "top_resources": [
@@ -1744,9 +1653,9 @@
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
-        "[EMERGING]",
         "[DE FACTO STANDARD]",
         "[ENTERPRISE-STABLE]",
+        "[EMERGING]",
         "[GUIDE]",
         "[LEGACY]",
         "[DRP-RESILIENCE]",
@@ -1926,8 +1835,8 @@
         "[ENTERPRISE-STABLE]",
         "[LEGACY]",
         "[CASE STUDY]",
-        "[EMERGING]",
-        "[DRP-RESILIENCE]"
+        "[DRP-RESILIENCE]",
+        "[EMERGING]"
       ],
       "top_resources": [
         {
@@ -2098,9 +2007,9 @@
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
-        "[EMERGING]",
         "[LEGACY]",
         "[DE FACTO STANDARD]",
+        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GUIDE]"
       ],
@@ -2280,8 +2189,8 @@
         "[COMMUNITY-TOOL]",
         "[DE FACTO STANDARD]",
         "[LEGACY]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
+        "[EMERGING]",
         "[GUIDE]",
         "[DRP-RESILIENCE]",
         "[EBPF]"
@@ -2371,9 +2280,9 @@
         "[GUIDE]",
         "[DE FACTO STANDARD]",
         "[ENTERPRISE-STABLE]",
-        "[EMERGING]",
         "[DRP-RESILIENCE]",
         "[EBPF]",
+        "[EMERGING]",
         "[HYPERVISOR]"
       ],
       "top_resources": [
@@ -2468,7 +2377,7 @@
         "[LEGACY]",
         "[DRP-RESILIENCE]",
         "[CASE STUDY]",
-        "[EMERGING]"
+        "[HYPERVISOR]"
       ],
       "top_resources": [
         {
@@ -2553,9 +2462,9 @@
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[GUIDE]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[DE FACTO STANDARD]",
+        "[EMERGING]",
         "[LEGACY]",
         "[DRP-RESILIENCE]",
         "[SOVEREIGN-EU]"
@@ -2719,8 +2628,8 @@
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[GUIDE]",
-        "[DE FACTO STANDARD]",
         "[DRP-RESILIENCE]",
+        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "top_resources": [
@@ -2733,7 +2642,6 @@
           "gh_license": "MIT",
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]",
             "[LEGACY]"
           ],
           "summary": "One of the most starred and utilized Markdown references on GitHub. Curator Insight emphasizes its extreme offline utility. Live Grounding validates its legacy status as the primary standard for formatting across..."
@@ -2808,10 +2716,10 @@
         "[COMMUNITY-TOOL]",
         "[DE FACTO STANDARD]",
         "[LEGACY]",
-        "[EMERGING]",
         "[GUIDE]",
         "[ENTERPRISE-STABLE]",
         "[EBPF]",
+        "[EMERGING]",
         "[LLM]"
       ],
       "top_resources": [
@@ -2897,9 +2805,9 @@
       "top_tags": [
         "[DE FACTO STANDARD]",
         "[COMMUNITY-TOOL]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[LEGACY]",
+        "[EMERGING]",
         "[GUIDE]",
         "[DRP-RESILIENCE]",
         "[EBPF]"
@@ -2989,8 +2897,8 @@
         "[DE FACTO STANDARD]",
         "[LEGACY]",
         "[ENTERPRISE-STABLE]",
-        "[EMERGING]",
         "[CASE STUDY]",
+        "[EMERGING]",
         "[GPU]",
         "[GUIDE]"
       ],
@@ -3043,8 +2951,7 @@
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]",
-            "[ENTERPRISE-STABLE]"
+            "[DE FACTO STANDARD]"
           ],
           "summary": "A comprehensive guide on establishing application observability pipelines via Prometheus operators on Kubernetes. It covers scrape interval tuning, pod annotation strategies, and alert rule configuration. The article..."
         },
@@ -3058,7 +2965,6 @@
           "cncf_status": null,
           "tags": [
             "[DE FACTO STANDARD]",
-            "[ENTERPRISE-STABLE]",
             "[MICROSERVICES]"
           ],
           "summary": "An implementation reference for scraping Micrometer metrics exposed by Spring Boot applications deployed inside Kubernetes clusters using Prometheus. It demonstrates Custom Resource configurations and ServiceMonitor..."
@@ -3080,8 +2986,7 @@
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[DE FACTO STANDARD]",
-        "[DRP-RESILIENCE]",
-        "[EMERGING]"
+        "[DRP-RESILIENCE]"
       ],
       "top_resources": [
         {
@@ -3106,8 +3011,7 @@
           "gh_license": "Apache-2.0",
           "cncf_status": "sandbox",
           "tags": [
-            "[DE FACTO STANDARD]",
-            "[EMERGING]"
+            "[DE FACTO STANDARD]"
           ],
           "summary": "Alibaba's multi-platform chaos engineering tool designed to inject faults across various levels of a system. Specifically targets OS resource exhaustion, network degradation, disk I/O bottlenecks, and deep..."
         },
@@ -3252,18 +3156,18 @@
       "v1_url": "https://nubenetes.com/v1/devops/",
       "api_url": "https://nubenetes.com/api/categories/devops.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/devops.md",
-      "resource_count": 231,
-      "fresh_2025_2026_count": 42,
+      "resource_count": 235,
+      "fresh_2025_2026_count": 46,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[DE FACTO STANDARD]",
         "[DRP-RESILIENCE]",
         "[ENTERPRISE-STABLE]",
-        "[EMERGING]",
-        "[GUIDE]",
         "[LEGACY]",
-        "[SOVEREIGN-EU]"
+        "[GUIDE]",
+        "[SOVEREIGN-EU]",
+        "[CASE STUDY]"
       ],
       "top_resources": [
         {
@@ -3327,8 +3231,6 @@
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]",
-            "[ENTERPRISE-STABLE]",
             "[LEGACY]"
           ],
           "summary": "This architectural overview examines the comprehensive DevOps landscape within traditional on-premises enterprise data centers, spanning legacy virtualization, bare-metal orchestration, and tooling chains. It..."
@@ -3352,7 +3254,6 @@
         "[ENTERPRISE-STABLE]",
         "[DE FACTO STANDARD]",
         "[GUIDE]",
-        "[EMERGING]",
         "[LEGACY]"
       ],
       "top_resources": [
@@ -3417,7 +3318,6 @@
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]"
           ],
           "summary": "Technical review explaining how the Kruize Autotune project leverages prometheus metrics to autonomously profile and adjust microservices allocations on enterprise OpenShift clusters."
@@ -3527,7 +3427,6 @@
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[DE FACTO STANDARD]",
         "[DRP-RESILIENCE]",
@@ -3556,7 +3455,6 @@
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]"
           ],
           "summary": "Direct shortcut mechanism for instantly initializing an empty, collaborative Google Doc environment under the user's active Google account identity. Highly useful for collaborative platform runtime documentation and..."
@@ -3570,7 +3468,6 @@
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]"
           ],
           "summary": "Browser shortcut mapping that provisions a blank cloud-based Google Sheets environment immediately. Typically used within operational engineering environments for quick tracking of cluster audits, FinOps billing..."
@@ -3619,12 +3516,12 @@
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[ENTERPRISE-STABLE]",
-        "[EMERGING]",
         "[DE FACTO STANDARD]",
         "[LEGACY]",
         "[AGENTIC-QA]",
         "[AUTOMATED-TESTING]",
-        "[CASE STUDY]"
+        "[CASE STUDY]",
+        "[DRP-RESILIENCE]"
       ],
       "top_resources": [
         {
@@ -3709,7 +3606,6 @@
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "top_resources": [
@@ -3735,7 +3631,6 @@
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]"
           ],
           "summary": "Google's Skaffold remains an industry-leading workflow engine that orchestrates code building, artifact pushing, and target deployment steps. It features smart caching, file sync capability, and multi-profile..."
@@ -3795,9 +3690,9 @@
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
-        "[EMERGING]",
-        "[ENTERPRISE-STABLE]",
         "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[EMERGING]",
         "[SRE]",
         "[AI-INFRASTRUCTURE]",
         "[AIOPS]",
@@ -3854,7 +3749,6 @@
           "tags": [
             "[AZURE]",
             "[CASE STUDY]",
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]",
             "[INCIDENT-MANAGEMENT]",
             "[SRE]"
@@ -3872,7 +3766,6 @@
           "tags": [
             "[AI-INFRASTRUCTURE]",
             "[DIAGNOSTICS]",
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]",
             "[GPU]",
             "[LLM]",
@@ -4069,18 +3962,18 @@
       "v1_url": "https://nubenetes.com/v1/ansible/",
       "api_url": "https://nubenetes.com/api/categories/ansible.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ansible.md",
-      "resource_count": 191,
-      "fresh_2025_2026_count": 21,
+      "resource_count": 193,
+      "fresh_2025_2026_count": 22,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[LEGACY]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]",
+        "[ENTERPRISE-STABLE]",
         "[DE FACTO STANDARD]",
         "[DRP-RESILIENCE]",
-        "[EMERGING]",
-        "[CLOUD-AI]"
+        "[CLOUD-AI]",
+        "[HYPERVISOR]"
       ],
       "top_resources": [
         {
@@ -4123,6 +4016,19 @@
           "summary": "Chef is an enterprise-grade infrastructure configuration management platform. While traditionally targeting virtual machines, it provides robust cloud-native toolkits to manage bare-metal nodes, OS compliance, and..."
         },
         {
+          "title": "chef.io",
+          "url": "https://www.chef.io",
+          "year": "2025",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "Chef is an enterprise-grade infrastructure configuration management platform. While traditionally targeting virtual machines, it provides robust cloud-native toolkits to manage bare-metal nodes, OS compliance, and..."
+        },
+        {
           "title": "jinja 🌟",
           "url": "https://github.com/pallets/jinja",
           "year": "2024",
@@ -4134,19 +4040,6 @@
             "[DE FACTO STANDARD]"
           ],
           "summary": "The official repository for Jinja, the ubiquitous Python-based templating engine. Jinja underpins all dynamic evaluation structures inside Ansible, enabling programmatic infrastructure assembly."
-        },
-        {
-          "title": "Ansible for DevOps Examples",
-          "url": "https://github.com/geerlingguy/ansible-for-devops",
-          "year": "2024",
-          "stars": 5,
-          "gh_stars": 9939,
-          "gh_license": "MIT",
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "The premier community-standard GitHub repository containing configuration blueprints for Jeff Geerling's 'Ansible for DevOps'. Serves as a primary reference for deploying Kubernetes clusters and microservices."
         }
       ]
     },
@@ -4164,7 +4057,6 @@
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "top_resources": [
@@ -4177,7 +4069,6 @@
           "gh_license": "Apache-2.0",
           "cncf_status": null,
           "tags": [
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]"
           ],
           "summary": "Security and bug-fix release for Crossplane v2.4 enforcing XR composition scope checks, tightening provider ServiceAccount RBAC bindings, and updating dependencies."
@@ -4269,7 +4160,6 @@
           "cncf_status": null,
           "tags": [
             "[DE FACTO STANDARD]",
-            "[ENTERPRISE-STABLE]",
             "[IAC]",
             "[SECURITY]",
             "[TERRAFORM]"
@@ -4340,18 +4230,18 @@
       "v1_url": "https://nubenetes.com/v1/iac/",
       "api_url": "https://nubenetes.com/api/categories/iac.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/iac.md",
-      "resource_count": 79,
-      "fresh_2025_2026_count": 38,
+      "resource_count": 81,
+      "fresh_2025_2026_count": 40,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
+        "[GUIDE]",
         "[IAC]",
         "[TERRAFORM]",
-        "[GUIDE]",
-        "[ENTERPRISE-STABLE]",
-        "[AZURE]"
+        "[AZURE]",
+        "[EMERGING]",
+        "[DRP-RESILIENCE]"
       ],
       "top_resources": [
         {
@@ -4377,8 +4267,6 @@
           "cncf_status": "sandbox",
           "tags": [
             "[DE FACTO STANDARD]",
-            "[EMERGING]",
-            "[ENTERPRISE-STABLE]",
             "[IAC]",
             "[TERRAFORM]"
           ],
@@ -4428,7 +4316,6 @@
           "tags": [
             "[AZURE]",
             "[DE FACTO STANDARD]",
-            "[ENTERPRISE-STABLE]",
             "[IAC]",
             "[TERRAFORM]"
           ],
@@ -4452,10 +4339,10 @@
         "[COMMUNITY-TOOL]",
         "[GUIDE]",
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
-        "[ENTERPRISE-STABLE]",
         "[LEGACY]",
         "[EBPF]",
+        "[ENTERPRISE-STABLE]",
+        "[EMERGING]",
         "[CASE STUDY]"
       ],
       "top_resources": [
@@ -4520,8 +4407,7 @@
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]",
-            "[ENTERPRISE-STABLE]"
+            "[DE FACTO STANDARD]"
           ],
           "summary": "Evaluates container and cluster security scanners designed to detect misconfigurations, exposed secrets, and CVEs in running workloads. These tools integrate with admission controllers to block non-compliant pods at..."
         }
@@ -4755,7 +4641,6 @@
           "gh_license": "Apache-2.0",
           "cncf_status": null,
           "tags": [
-            "[COMMUNITY-TOOL]",
             "[LEGACY]"
           ],
           "summary": "Open-source command-line tool designed to convert static Kubernetes YAML templates or dynamically generated Helm outputs directly into isomorphic, compilable Pulumi configurations."
@@ -4797,8 +4682,8 @@
       "v1_url": "https://nubenetes.com/v1/securityascode/",
       "api_url": "https://nubenetes.com/api/categories/securityascode.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/securityascode.md",
-      "resource_count": 63,
-      "fresh_2025_2026_count": 20,
+      "resource_count": 70,
+      "fresh_2025_2026_count": 23,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -4806,9 +4691,9 @@
         "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[LEGACY]",
+        "[GUIDE]",
         "[DRP-RESILIENCE]",
-        "[ACCESS-CONTROL]",
-        "[AI-ASSISTED]"
+        "[ACCESS-CONTROL]"
       ],
       "top_resources": [
         {
@@ -4823,6 +4708,34 @@
             "[DE FACTO STANDARD]"
           ],
           "summary": "A leading static code analysis utility designed to scan Infrastructure-as-Code configurations (Terraform, Kubernetes, CloudFormation, Helm, Dockerfile) for security misconfigurations. Features out-of-the-box policy..."
+        },
+        {
+          "title": "Microsoft Entra Resource Policy Explained: Guardrails, Enforcement & Architecture",
+          "url": "https://www.youtube.com/watch?v=UI1V9EB7vm4",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]",
+            "[GUIDE]"
+          ],
+          "summary": "This architectural deep dive explores Microsoft Entra Resource Policy for tenant governance, demonstrating how declarative policies intercept and evaluate incoming Microsoft Graph API requests before state changes..."
+        },
+        {
+          "title": "Microsoft Entra Resource Policy Explained: Guardrails, Enforcement & Architecture",
+          "url": "https://www.youtube.com/watch?v=UI1V9EB7vm4",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]",
+            "[GUIDE]"
+          ],
+          "summary": "This architectural deep dive explores Microsoft Entra Resource Policy for tenant governance, demonstrating how declarative policies intercept and evaluate incoming Microsoft Graph API requests before state changes..."
         },
         {
           "title": "OPA Open Policy Agent 🌟",
@@ -4850,32 +4763,6 @@
             "[DE FACTO STANDARD]"
           ],
           "summary": "An open-source, extensible auto-tagging tool designed to dynamically trace infrastructure-as-code from code to cloud. It automatically adds ownership, lineage, and environment metadata tags during pull requests,..."
-        },
-        {
-          "title": "Cloud Custodian",
-          "url": "https://github.com/cloud-custodian/cloud-custodian",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": 6007,
-          "gh_license": "Apache-2.0",
-          "cncf_status": "incubating",
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "A robust, YAML-configured rules engine used by enterprise platform engineers to manage multi-cloud compliance, cost control, and security posture across AWS, Azure, and GCP. Automates cost-saving resource deletions,..."
-        },
-        {
-          "title": "compile OpenPolicyAgent policies into WebAssembly and run them on the edge",
-          "url": "https://github.com/open-policy-agent/contrib/tree/main/wasm/cloudflare-worker",
-          "year": "2025",
-          "stars": 5,
-          "gh_stars": 348,
-          "gh_license": "Apache-2.0",
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "An open-source utility that compiles declarative Open Policy Agent (Rego) policies into high-performance WebAssembly (Wasm) modules. Designed for lightning-fast security and routing decisions at edge platforms like..."
         }
       ]
     },
@@ -4894,8 +4781,8 @@
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[GUIDE]",
-        "[ENTERPRISE-STABLE]",
         "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
         "[IAC]",
         "[TERRAFORM]",
         "[LEGACY]",
@@ -4912,7 +4799,6 @@
           "cncf_status": null,
           "tags": [
             "[DE FACTO STANDARD]",
-            "[ENTERPRISE-STABLE]",
             "[IAC]",
             "[SECURITY]",
             "[TERRAFORM]"
@@ -4929,8 +4815,6 @@
           "cncf_status": "sandbox",
           "tags": [
             "[DE FACTO STANDARD]",
-            "[EMERGING]",
-            "[ENTERPRISE-STABLE]",
             "[IAC]",
             "[TERRAFORM]"
           ],
@@ -4946,7 +4830,6 @@
           "cncf_status": null,
           "tags": [
             "[DE FACTO STANDARD]",
-            "[ENTERPRISE-STABLE]",
             "[IAC]",
             "[SECURITY]",
             "[TERRAFORM]"
@@ -4981,7 +4864,6 @@
           "tags": [
             "[AWS]",
             "[DE FACTO STANDARD]",
-            "[ENTERPRISE-STABLE]",
             "[IAC]",
             "[TERRAFORM]"
           ],
@@ -4998,18 +4880,18 @@
       "v1_url": "https://nubenetes.com/v1/GoogleCloudPlatform/",
       "api_url": "https://nubenetes.com/api/categories/GoogleCloudPlatform.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/GoogleCloudPlatform.md",
-      "resource_count": 77,
-      "fresh_2025_2026_count": 40,
+      "resource_count": 78,
+      "fresh_2025_2026_count": 41,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[CLOUD-AI]",
         "[LLM]",
+        "[MCP]",
         "[AI]",
-        "[MCP]"
+        "[ENTERPRISE-STABLE]"
       ],
       "top_resources": [
         {
@@ -5024,7 +4906,6 @@
             "[AI]",
             "[CLOUD-AI]",
             "[DE FACTO STANDARD]",
-            "[ENTERPRISE-STABLE]",
             "[LLM]",
             "[MCP]"
           ],
@@ -5042,7 +4923,6 @@
             "[AI]",
             "[CLOUD-AI]",
             "[DE FACTO STANDARD]",
-            "[ENTERPRISE-STABLE]",
             "[LLM]",
             "[MCP]"
           ],
@@ -5060,7 +4940,6 @@
             "[AI]",
             "[CLOUD-AI]",
             "[DE FACTO STANDARD]",
-            "[ENTERPRISE-STABLE]",
             "[LLM]",
             "[MCP]"
           ],
@@ -5077,8 +4956,7 @@
           "tags": [
             "[CLOUD-AI]",
             "[DE FACTO STANDARD]",
-            "[DOCUMENTATION]",
-            "[ENTERPRISE-STABLE]"
+            "[DOCUMENTATION]"
           ],
           "summary": "Google Cloud's flagship enterprise AI platform unifying Model Garden (offering 200+ models including Gemini, Claude, and Llama), Vertex AI Agent Builder, Ray on Vertex AI, and automated evaluation guardrails...."
         },
@@ -5094,7 +4972,6 @@
             "[AI]",
             "[CLOUD-AI]",
             "[DE FACTO STANDARD]",
-            "[ENTERPRISE-STABLE]",
             "[GUIDE]",
             "[LLM]"
           ],
@@ -5206,10 +5083,10 @@
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[GUIDE]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[AGENT-SKILLS]",
         "[AWS]",
+        "[EMERGING]",
         "[IAC]",
         "[LEGACY]"
       ],
@@ -5223,7 +5100,6 @@
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]"
           ],
           "summary": "Former2 is an industry-standard open-source browser utility that imports active AWS configurations and outputs valid CloudFormation, Terraform, or AWS CDK structures. Running client-side to protect credentials, it..."
@@ -5239,7 +5115,6 @@
           "tags": [
             "[AGENT-SKILLS]",
             "[AWS]",
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]",
             "[IAC]",
             "[TERRAFORM]"
@@ -5301,13 +5176,13 @@
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
-        "[EMERGING]",
-        "[ENTERPRISE-STABLE]",
         "[NETWORKING]",
+        "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[LEGACY]",
         "[AI-INFRASTRUCTURE]",
-        "[DATA-CENTER]"
+        "[DATA-CENTER]",
+        "[EMERGING]"
       ],
       "top_resources": [
         {
@@ -5319,7 +5194,6 @@
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]",
             "[GUIDE]",
             "[NETSCALER]",
@@ -5340,7 +5214,6 @@
           "tags": [
             "[AI-FACTORY]",
             "[DATA-CENTER]",
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]",
             "[ETHERNET]",
             "[GPU]",
@@ -5359,7 +5232,6 @@
           "cncf_status": null,
           "tags": [
             "[CUDA]",
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]",
             "[GPU]",
             "[NETWORKING]",
@@ -5377,7 +5249,6 @@
           "cncf_status": null,
           "tags": [
             "[AI-INFRASTRUCTURE]",
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]",
             "[GPU]",
             "[NEOCLOUD]",
@@ -5396,7 +5267,6 @@
           "cncf_status": null,
           "tags": [
             "[AI-INFRASTRUCTURE]",
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]",
             "[NETWORKING]",
             "[OCP]"
@@ -5421,9 +5291,9 @@
         "[COMMUNITY-TOOL]",
         "[ENTERPRISE-STABLE]",
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
         "[CLOUD-AI]",
         "[DRP-RESILIENCE]",
+        "[EMERGING]",
         "[LLM]",
         "[AMAZON-BEDROCK]"
       ],
@@ -5566,7 +5436,6 @@
           "gh_license": "MIT-0",
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]",
             "[LEGACY]"
           ],
           "summary": "A historical repository containing sample AWS WAF rule sets and templates. Note: This repository is now officially archived by AWS. Contemporary deployment architectures rely on AWS Managed Rules or centralized..."
@@ -5601,12 +5470,12 @@
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[GUIDE]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[SERVERLESS]",
         "[CASE STUDY]",
         "[DE FACTO STANDARD]",
-        "[GPU]"
+        "[GPU]",
+        "[LLM]"
       ],
       "top_resources": [
         {
@@ -5645,7 +5514,6 @@
           "cncf_status": null,
           "tags": [
             "[EDGE-COMPUTING]",
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]",
             "[LAMBDA]",
             "[SERVERLESS]",
@@ -5662,7 +5530,6 @@
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]",
             "[GUIDE]",
             "[INFERENCE]",
@@ -5681,7 +5548,6 @@
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]",
             "[HEADLAMP]",
             "[KNATIVE]",
@@ -5709,10 +5575,10 @@
         "[GUIDE]",
         "[DRP-RESILIENCE]",
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[FRONTEND]",
-        "[OBJECT-STORAGE]"
+        "[OBJECT-STORAGE]",
+        "[S3]"
       ],
       "top_resources": [
         {
@@ -5737,7 +5603,6 @@
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]",
             "[FRONTEND]",
             "[OBJECT-STORAGE]",
@@ -5796,18 +5661,18 @@
       "v1_url": "https://nubenetes.com/v1/aws/",
       "api_url": "https://nubenetes.com/api/categories/aws.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/aws.md",
-      "resource_count": 395,
-      "fresh_2025_2026_count": 171,
+      "resource_count": 400,
+      "fresh_2025_2026_count": 172,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[DE FACTO STANDARD]",
+        "[EMERGING]",
         "[LEGACY]",
         "[GUIDE]",
-        "[CLOUD-AI]",
-        "[DRP-RESILIENCE]"
+        "[DRP-RESILIENCE]",
+        "[CLOUD-AI]"
       ],
       "top_resources": [
         {
@@ -5819,7 +5684,6 @@
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]",
             "[LEGACY]"
           ],
           "summary": "Curator Insight identifies the open-source repository for LocalStack, the premier AWS cloud emulator. Live Grounding underscores its unparalleled adoption (>65k stars), showing it as a foundational dependency for..."
@@ -5862,7 +5726,6 @@
             "[AI]",
             "[CLOUD-AI]",
             "[DE FACTO STANDARD]",
-            "[ENTERPRISE-STABLE]",
             "[GPU]",
             "[LLM]",
             "[MCP]"
@@ -5881,7 +5744,6 @@
             "[AI]",
             "[CLOUD-AI]",
             "[DE FACTO STANDARD]",
-            "[ENTERPRISE-STABLE]",
             "[MCP]"
           ],
           "summary": "Curator Insight: AWS's flagship enterprise platform for deploying, governing, and scaling autonomous AI agents in production without managing cluster infrastructure. Live Grounding: Features MicroVM-isolated..."
@@ -5903,8 +5765,8 @@
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]",
+        "[ENTERPRISE-STABLE]",
         "[LEGACY]",
         "[EMERGING]",
         "[DRP-RESILIENCE]",
@@ -5923,7 +5785,6 @@
             "[AI]",
             "[CLOUD-AI]",
             "[DE FACTO STANDARD]",
-            "[ENTERPRISE-STABLE]",
             "[MCP]"
           ],
           "summary": "Curator Insight: Open-source multi-language SDK and runtime (Python and .NET) by Microsoft that unifies Semantic Kernel and AutoGen into a single enterprise foundation. Live Grounding: Enables multi-agent..."
@@ -5953,7 +5814,6 @@
             "[AI]",
             "[CLOUD-AI]",
             "[DE FACTO STANDARD]",
-            "[ENTERPRISE-STABLE]",
             "[MCP]"
           ],
           "summary": "Curator Insight: Fully managed enterprise runtime for building, deploying, and scaling stateful multi-agent workflows on Azure. Live Grounding: Provides server-side thread and memory persistence, native Model Context..."
@@ -5970,7 +5830,6 @@
             "[AI]",
             "[CLOUD-AI]",
             "[DE FACTO STANDARD]",
-            "[ENTERPRISE-STABLE]",
             "[GUIDE]",
             "[MCP]"
           ],
@@ -5987,7 +5846,6 @@
           "tags": [
             "[AZURE]",
             "[DE FACTO STANDARD]",
-            "[ENTERPRISE-STABLE]",
             "[IAC]",
             "[TERRAFORM]"
           ],
@@ -6004,7 +5862,7 @@
       "v1_url": "https://nubenetes.com/v1/digitalocean/",
       "api_url": "https://nubenetes.com/api/categories/digitalocean.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/digitalocean.md",
-      "resource_count": 12,
+      "resource_count": 14,
       "fresh_2025_2026_count": 6,
       "freshness": "active",
       "top_tags": [
@@ -6104,10 +5962,10 @@
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
-        "[EMERGING]",
         "[GPU]",
-        "[ENTERPRISE-STABLE]",
+        "[EMERGING]",
         "[EDGE-AI]",
+        "[ENTERPRISE-STABLE]",
         "[LLM]",
         "[TENSORRT]",
         "[AI-PLATFORM]"
@@ -6123,7 +5981,6 @@
           "cncf_status": null,
           "tags": [
             "[EDGE-AI]",
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]",
             "[GPU]",
             "[GUIDE]",
@@ -6143,7 +6000,6 @@
           "cncf_status": null,
           "tags": [
             "[DE FACTO STANDARD]",
-            "[ENTERPRISE-STABLE]",
             "[GPU]",
             "[IN-BROWSER-INFERENCE]",
             "[KERNEL-OPTIMIZATION]",
@@ -6162,7 +6018,6 @@
           "tags": [
             "[AI-PLATFORM]",
             "[EDGE-AI]",
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]",
             "[GPU]",
             "[INFERENCE]",
@@ -6181,7 +6036,6 @@
           "cncf_status": null,
           "tags": [
             "[EDGE-AI]",
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]",
             "[GPU]",
             "[LLM]",
@@ -6219,7 +6073,6 @@
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[DRP-RESILIENCE]",
         "[HYPERVISOR]",
@@ -6235,7 +6088,6 @@
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]"
           ],
           "summary": "The official WebSphere Liberty image on Docker Hub, providing a highly optimized cloud-native runtime designed for Java EE and MicroProfile. Live Grounding emphasizes its value for enterprise application..."
@@ -6249,7 +6101,6 @@
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]"
           ],
           "summary": "The primary GitHub hub containing repositories for Open Liberty, hosting its core runtime, tooling, and integrations. Live Grounding shows a highly collaborative community pushing frequent optimizations for Jakarta..."
@@ -6263,7 +6114,6 @@
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]"
           ],
           "summary": "The business and technical portal for IBM Cloud. Live Grounding highlights its specialization in enterprise hybrid-cloud, secure financial cloud environments, and deep integration with Red Hat OpenShift architectures."
@@ -6277,7 +6127,6 @@
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]"
           ],
           "summary": "The project portal for Open Liberty, IBM's open-source, highly modular Java runtime designed for microservices and cloud-native applications. Live Grounding highlights its performance, dynamic reloading capabilities,..."
@@ -6313,12 +6162,12 @@
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[GUIDE]",
-        "[DE FACTO STANDARD]",
         "[LEGACY]",
+        "[DE FACTO STANDARD]",
         "[ENTERPRISE-STABLE]",
         "[CASE STUDY]",
         "[EBPF]",
-        "[EMERGING]"
+        "[GPU]"
       ],
       "top_resources": [
         {
@@ -6357,7 +6206,6 @@
           "cncf_status": null,
           "tags": [
             "[DE FACTO STANDARD]",
-            "[ENTERPRISE-STABLE]",
             "[GUIDE]"
           ],
           "summary": "Provides enterprise reference architecture and deployment guidance for setting up secure, scalable AKS landing zones in alignment with the Microsoft Cloud Adoption Framework. It covers identity management, network..."
@@ -6374,8 +6222,6 @@
             "[AKS]",
             "[AZURE]",
             "[CLOUD-AI]",
-            "[DE FACTO STANDARD]",
-            "[ENTERPRISE-STABLE]",
             "[GUIDE]",
             "[KUBERNETES]",
             "[LEGACY]"
@@ -6392,7 +6238,6 @@
           "cncf_status": null,
           "tags": [
             "[DE FACTO STANDARD]",
-            "[ENTERPRISE-STABLE]",
             "[GUIDE]"
           ],
           "summary": "Outlines architectural patterns for securely authenticating and accessing AWS services from pods running on Amazon EKS using IAM Roles for Service Accounts (IRSA). This mechanism eliminates the anti-pattern of..."
@@ -7156,7 +7001,6 @@
           "gh_license": "Apache-2.0",
           "cncf_status": null,
           "tags": [
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]"
           ],
           "summary": "Production CNCF storage operator orchestrating Ceph block, file, and S3 object clusters with RBD asynchronous mirroring across European private data centers."
@@ -7789,12 +7633,12 @@
       "fresh_2025_2026_count": 25,
       "freshness": "active",
       "top_tags": [
-        "[EMERGING]",
         "[GPU]",
+        "[EMERGING]",
         "[NEOCLOUD]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[LLM]",
+        "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[MLOPS]"
       ],
@@ -7840,8 +7684,6 @@
           "tags": [
             "[CLOUD-AI]",
             "[DE FACTO STANDARD]",
-            "[EMERGING]",
-            "[ENTERPRISE-STABLE]",
             "[GPU]",
             "[LLM]"
           ],
@@ -7871,7 +7713,6 @@
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]",
             "[GPU]",
             "[GUIDE]"
@@ -8474,7 +8315,7 @@
         "[CACHING]",
         "[CDN]",
         "[EDGE-COMPUTING]",
-        "[EMERGING]"
+        "[GUIDE]"
       ],
       "top_resources": [
         {
@@ -8515,7 +8356,6 @@
             "[CACHING]",
             "[CDN]",
             "[EDGE-COMPUTING]",
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]",
             "[PINGORA]",
             "[RUST]"
@@ -8564,11 +8404,11 @@
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[SECURITY]",
         "[WAF]",
         "[CLOUDFLARE]",
+        "[EMERGING]",
         "[GUIDE]",
         "[NETWORKING]"
       ],
@@ -8582,7 +8422,6 @@
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]",
             "[GUIDE]",
             "[INCIDENT]",
@@ -8602,7 +8441,6 @@
           "cncf_status": null,
           "tags": [
             "[DLP]",
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]",
             "[SECURITY]",
             "[SERVERLESS]",
@@ -8622,7 +8460,6 @@
             "[CRYPTOGRAPHY]",
             "[DATA-SOVEREIGNTY]",
             "[EDGE]",
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]",
             "[KEY-MANAGEMENT]",
             "[POST-QUANTUM]"
@@ -8639,7 +8476,6 @@
           "cncf_status": null,
           "tags": [
             "[CLOUDFLARE]",
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]",
             "[PHP]",
             "[SECURITY]",
@@ -8657,7 +8493,6 @@
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]",
             "[NETWORKING]",
             "[PROXY]",
@@ -8685,11 +8520,11 @@
         "[COMMUNITY-TOOL]",
         "[DE FACTO STANDARD]",
         "[GUIDE]",
-        "[ENTERPRISE-STABLE]",
         "[EBPF]",
         "[LEGACY]",
         "[SERVICE-MESH]",
-        "[CASE STUDY]"
+        "[CASE STUDY]",
+        "[ENTERPRISE-STABLE]"
       ],
       "top_resources": [
         {
@@ -8715,7 +8550,6 @@
           "cncf_status": null,
           "tags": [
             "[DE FACTO STANDARD]",
-            "[ENTERPRISE-STABLE]",
             "[GUIDE]",
             "[SERVICE-MESH]"
           ],
@@ -8731,7 +8565,6 @@
           "cncf_status": null,
           "tags": [
             "[DE FACTO STANDARD]",
-            "[ENTERPRISE-STABLE]",
             "[GUIDE]",
             "[SERVICE-MESH]"
           ],
@@ -8784,8 +8617,8 @@
         "[DE FACTO STANDARD]",
         "[GUIDE]",
         "[EBPF]",
-        "[EMERGING]",
         "[CASE STUDY]",
+        "[EMERGING]",
         "[DRP-RESILIENCE]"
       ],
       "top_resources": [
@@ -8961,9 +8794,9 @@
         "[ENTERPRISE-STABLE]",
         "[DE FACTO STANDARD]",
         "[LEGACY]",
-        "[EMERGING]",
         "[EBPF]",
         "[GUIDE]",
+        "[EMERGING]",
         "[SERVICE-MESH]"
       ],
       "top_resources": [
@@ -9136,8 +8969,8 @@
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
-        "[DE FACTO STANDARD]",
         "[LEGACY]",
+        "[DE FACTO STANDARD]",
         "[GUIDE]",
         "[HYPERVISOR]",
         "[SOVEREIGN-EU]",
@@ -9319,7 +9152,6 @@
         "[ENTERPRISE-STABLE]",
         "[LEGACY]",
         "[DRP-RESILIENCE]",
-        "[EMERGING]",
         "[GUIDE]",
         "[HYPERVISOR]"
       ],
@@ -9408,7 +9240,6 @@
         "[COMMUNITY-TOOL]",
         "[DE FACTO STANDARD]",
         "[LEGACY]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[LLM]",
         "[SOVEREIGN-EU]"
@@ -9436,7 +9267,6 @@
           "gh_license": "MIT",
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]",
             "[LEGACY]"
           ],
           "summary": "A lightweight self-hosted PaaS wrapper utilizing Docker Swarm. Note: Currently inactive (>4 years since last commit), making it a legacy reference rather than a production-grade modern solution."
@@ -9463,7 +9293,6 @@
           "gh_license": "MIT",
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]",
             "[LEGACY]"
           ],
           "summary": "A highly simplified container orchestration tool designed as an alternative to Kubernetes. Lacks active development (>4 years inactive), recommended solely for legacy academic reference."
@@ -9478,7 +9307,6 @@
           "cncf_status": null,
           "tags": [
             "[DE FACTO STANDARD]",
-            "[EMERGING]",
             "[LLM]"
           ],
           "summary": "An experimental bridge connecting llama.cpp with Taubyte WASM modules. Facilitates low-latency, localized LLM inference tasks across decentralized edge node topologies."
@@ -9502,10 +9330,10 @@
         "[DE FACTO STANDARD]",
         "[EMERGING]",
         "[AUTOSCALING]",
-        "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[GUIDE]",
-        "[KUBERNETES]"
+        "[KUBERNETES]",
+        "[EBPF]"
       ],
       "top_resources": [
         {
@@ -9571,7 +9399,6 @@
           "tags": [
             "[AUTOSCALING]",
             "[DE FACTO STANDARD]",
-            "[ENTERPRISE-STABLE]",
             "[FINOPS]",
             "[KUBERNETES]",
             "[SERVERLESS]"
@@ -9595,10 +9422,10 @@
       "top_tags": [
         "[ENTERPRISE-STABLE]",
         "[COMMUNITY-TOOL]",
-        "[EMERGING]",
         "[DRP-RESILIENCE]",
         "[DE FACTO STANDARD]",
         "[LEGACY]",
+        "[EMERGING]",
         "[GUIDE]",
         "[HYPERVISOR]"
       ],
@@ -9627,8 +9454,7 @@
           "cncf_status": "sandbox",
           "tags": [
             "[DE FACTO STANDARD]",
-            "[DRP-RESILIENCE]",
-            "[EMERGING]"
+            "[DRP-RESILIENCE]"
           ],
           "summary": "Velero is the standard open-source utility for safely backing up and restoring entire Kubernetes cluster structures and persistent volumes. Deeply integrates with both raw cloud APIs and file-level utilities like..."
         },
@@ -9667,7 +9493,6 @@
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]"
           ],
           "summary": "Bacula Enterprise provides high-volume, multi-tenant physical and cloud-native backup architectures for OpenShift and Kubernetes. Implements specialized volume snapshotting modules with security-hardened air-gapped..."
@@ -9688,11 +9513,11 @@
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[LEGACY]",
         "[GUIDE]",
         "[DE FACTO STANDARD]",
+        "[EMERGING]",
         "[MCP]",
         "[KUBERNETES]"
       ],
@@ -9837,7 +9662,6 @@
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[ENTERPRISE-STABLE]",
             "[LEGACY]"
           ],
           "summary": "The Databricks Labs UCX project provides a specialized framework designed to upgrade legacy Databricks workspaces to Unity Catalog governance standards. Simplifies catalog and privilege migrations automatically. Live..."
@@ -9873,9 +9697,8 @@
         "[COMMUNITY-TOOL]",
         "[DE FACTO STANDARD]",
         "[GUIDE]",
-        "[ENTERPRISE-STABLE]",
         "[LEGACY]",
-        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
         "[CASE STUDY]"
       ],
       "top_resources": [
@@ -9888,8 +9711,7 @@
           "gh_license": "Apache-2.0",
           "cncf_status": "sandbox",
           "tags": [
-            "[DE FACTO STANDARD]",
-            "[EMERGING]"
+            "[DE FACTO STANDARD]"
           ],
           "summary": "The GitHub repository containing the core source code for CDK8s. It allows developers to model Kubernetes resources as structured code in TypeScript, Python, Java, or Go. It features full support for custom-generated..."
         },
@@ -9964,9 +9786,9 @@
         "[COMMUNITY-TOOL]",
         "[GUIDE]",
         "[DE FACTO STANDARD]",
+        "[EBPF]",
         "[ENTERPRISE-STABLE]",
         "[EMERGING]",
-        "[EBPF]",
         "[GPU]",
         "[METRICS]"
       ],
@@ -10020,8 +9842,6 @@
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]",
-            "[ENTERPRISE-STABLE]",
             "[GUIDE]",
             "[LEGACY]"
           ],
@@ -10051,7 +9871,7 @@
       "v1_url": "https://nubenetes.com/v1/kubernetes-on-premise/",
       "api_url": "https://nubenetes.com/api/categories/kubernetes-on-premise.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-on-premise.md",
-      "resource_count": 76,
+      "resource_count": 77,
       "fresh_2025_2026_count": 25,
       "freshness": "active",
       "top_tags": [
@@ -10059,10 +9879,10 @@
         "[DE FACTO STANDARD]",
         "[HYPERVISOR]",
         "[LEGACY]",
-        "[EMERGING]",
         "[GPU]",
         "[SOVEREIGN-EU]",
-        "[DRP-RESILIENCE]"
+        "[DRP-RESILIENCE]",
+        "[EBPF]"
       ],
       "top_resources": [
         {
@@ -10114,8 +9934,7 @@
           "gh_license": null,
           "cncf_status": "sandbox",
           "tags": [
-            "[DE FACTO STANDARD]",
-            "[EMERGING]"
+            "[DE FACTO STANDARD]"
           ],
           "summary": "The official open-source repository for the k0s Kubernetes distribution. Features active enterprise-grade developer tracks, offering built-in advanced networking plugins (Calico CNI, Kube-router), support for..."
         },
@@ -10149,10 +9968,10 @@
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
-        "[ENTERPRISE-STABLE]",
         "[GPU]",
+        "[EMERGING]",
         "[GUIDE]",
+        "[ENTERPRISE-STABLE]",
         "[LEGACY]",
         "[DRP-RESILIENCE]"
       ],
@@ -10206,8 +10025,7 @@
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]",
-            "[ENTERPRISE-STABLE]"
+            "[DE FACTO STANDARD]"
           ],
           "summary": "Surveys advanced production-grade operators that streamline database management, security compliance, and GitOps workflows in enterprise clusters. These controllers reduce human intervention by programmatically..."
         },
@@ -10241,13 +10059,13 @@
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
-        "[ENTERPRISE-STABLE]",
-        "[EMERGING]",
         "[LEGACY]",
-        "[DE FACTO STANDARD]",
+        "[EMERGING]",
         "[KUBERNETES]",
+        "[DE FACTO STANDARD]",
         "[GPU]",
-        "[ARCHITECTURE]"
+        "[ARCHITECTURE]",
+        "[ENTERPRISE-STABLE]"
       ],
       "top_resources": [
         {
@@ -10260,7 +10078,6 @@
           "cncf_status": null,
           "tags": [
             "[DE FACTO STANDARD]",
-            "[ENTERPRISE-STABLE]",
             "[GUIDE]"
           ],
           "summary": "Examines the impact of Kubernetes API deprecations, specifically focusing on breaking changes introduced in version 1.22 such as the removal of beta Ingress and PodSecurityPolicy APIs. It provides methodologies for..."
@@ -10275,7 +10092,6 @@
           "cncf_status": null,
           "tags": [
             "[DATA-STORE]",
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]",
             "[ETCD]",
             "[RELEASE]"
@@ -10291,7 +10107,6 @@
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]"
           ],
           "summary": "Architectural breakdown of the Mixed Version Proxy (KEP-4020) graduating to Beta and becoming enabled by default in Kubernetes 1.36. The mechanism prevents false 404 errors during mixed-version control plane rolling..."
@@ -10305,7 +10120,6 @@
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]"
           ],
           "summary": "Analysis of the new alpha metric 'route_controller_route_sync_total' introduced in the Kubernetes v1.36 Cloud Controller Manager (CCM). Designed to facilitate A/B validation of the..."
@@ -10322,7 +10136,6 @@
             "[ARCHITECTURE]",
             "[DE FACTO STANDARD]",
             "[DEPRECATIONS]",
-            "[ENTERPRISE-STABLE]",
             "[GPU]",
             "[RELEASE]"
           ],
@@ -10347,10 +10160,10 @@
         "[DE FACTO STANDARD]",
         "[GUIDE]",
         "[DRP-RESILIENCE]",
-        "[EMERGING]",
-        "[ENTERPRISE-STABLE]",
         "[STORAGE]",
-        "[LEGACY]"
+        "[ENTERPRISE-STABLE]",
+        "[LEGACY]",
+        "[CSI]"
       ],
       "top_resources": [
         {
@@ -10437,8 +10250,8 @@
         "[GUIDE]",
         "[DE FACTO STANDARD]",
         "[EBPF]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
+        "[EMERGING]",
         "[LEGACY]",
         "[BATCH]"
       ],
@@ -10467,7 +10280,6 @@
           "tags": [
             "[DE FACTO STANDARD]",
             "[EBPF]",
-            "[ENTERPRISE-STABLE]",
             "[GUIDE]"
           ],
           "summary": "Provides a systematic debugging methodology for diagnosing misconfigured Kubernetes NetworkPolicies that block legitimate inter-pod communication. It covers validating CNI plugin compatibility, inspecting..."
@@ -10494,7 +10306,6 @@
           "gh_license": "Apache-2.0",
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]",
             "[LEGACY]"
           ],
           "summary": "Originally a popular community-built plugin to launch debugging containers within target pods, `kubectl-debug` has largely been superseded by native Kubernetes Ephemeral Containers (`kubectl debug` command) in modern..."
@@ -10612,9 +10423,9 @@
       "fresh_2025_2026_count": 2,
       "freshness": "active",
       "top_tags": [
+        "[GUIDE]",
         "[COMMUNITY-TOOL]",
         "[ENTERPRISE-STABLE]",
-        "[GUIDE]",
         "[DE FACTO STANDARD]",
         "[CASE STUDY]",
         "[LEGACY]",
@@ -10793,10 +10604,9 @@
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
-        "[DE FACTO STANDARD]",
         "[LEGACY]",
         "[CLOUD-AI]",
-        "[ENTERPRISE-STABLE]",
+        "[DE FACTO STANDARD]",
         "[HYPERVISOR]",
         "[MCP]",
         "[SOVEREIGN-EU]"
@@ -10824,9 +10634,6 @@
           "gh_license": "Apache-2.0",
           "cncf_status": "graduated",
           "tags": [
-            "[DE FACTO STANDARD]",
-            "[EMERGING]",
-            "[ENTERPRISE-STABLE]",
             "[HYPERVISOR]",
             "[LEGACY]"
           ],
@@ -10888,12 +10695,12 @@
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[ENTERPRISE-STABLE]",
-        "[EMERGING]",
         "[DE FACTO STANDARD]",
         "[LEGACY]",
         "[CLOUD-AI]",
         "[LLM]",
-        "[MLOPS]"
+        "[MLOPS]",
+        "[GPU]"
       ],
       "top_resources": [
         {
@@ -10960,7 +10767,6 @@
             "[AI]",
             "[CLOUD-AI]",
             "[DE FACTO STANDARD]",
-            "[ENTERPRISE-STABLE]",
             "[LLM]"
           ],
           "summary": "Curator Insight: Enterprise AI and data platform (watsonx.ai, watsonx.data, watsonx.governance) architected on Red Hat OpenShift. Live Grounding: Delivers hybrid-cloud portability, open-source Granite foundation..."
@@ -10982,12 +10788,12 @@
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[ENTERPRISE-STABLE]",
-        "[EMERGING]",
         "[DE FACTO STANDARD]",
         "[EBPF]",
         "[DRP-RESILIENCE]",
         "[HYPERVISOR]",
-        "[LEGACY]"
+        "[LEGACY]",
+        "[SOVEREIGN-EU]"
       ],
       "top_resources": [
         {
@@ -11052,7 +10858,6 @@
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]"
           ],
           "summary": "An utility by Alex Ellis using SSH to provision K3s directly from local machines. It sets up secure, direct API configurations, bridges cluster nodes instantly, and configures target servers for operational readiness."
@@ -11077,9 +10882,9 @@
         "[DE FACTO STANDARD]",
         "[GUIDE]",
         "[CASE STUDY]",
-        "[EMERGING]",
         "[DRP-RESILIENCE]",
-        "[LEGACY]"
+        "[LEGACY]",
+        "[LLM]"
       ],
       "top_resources": [
         {
@@ -11247,7 +11052,7 @@
       "v1_url": "https://nubenetes.com/v1/databases/",
       "api_url": "https://nubenetes.com/api/categories/databases.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/databases.md",
-      "resource_count": 146,
+      "resource_count": 147,
       "fresh_2025_2026_count": 17,
       "freshness": "active",
       "top_tags": [
@@ -11255,10 +11060,10 @@
         "[GUIDE]",
         "[DE FACTO STANDARD]",
         "[CASE STUDY]",
-        "[EMERGING]",
         "[LEGACY]",
         "[DRP-RESILIENCE]",
-        "[ENTERPRISE-STABLE]"
+        "[EMERGING]",
+        "[DB]"
       ],
       "top_resources": [
         {
@@ -11297,8 +11102,7 @@
           "cncf_status": null,
           "tags": [
             "[DB]",
-            "[DE FACTO STANDARD]",
-            "[ENTERPRISE-STABLE]"
+            "[DE FACTO STANDARD]"
           ],
           "summary": "CockroachDB documentation for Kubernetes outlines the deployment and management of a distributed SQL database utilizing cloud-native operators. It guarantees high availability, serializable ACID transactions, and..."
         },
@@ -11347,10 +11151,10 @@
         "[GUIDE]",
         "[DE FACTO STANDARD]",
         "[ENTERPRISE-STABLE]",
-        "[EMERGING]",
         "[LEGACY]",
         "[CASE STUDY]",
-        "[DRP-RESILIENCE]"
+        "[DRP-RESILIENCE]",
+        "[EMERGING]"
       ],
       "top_resources": [
         {
@@ -11435,12 +11239,12 @@
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[ENTERPRISE-STABLE]",
-        "[EMERGING]",
         "[DE FACTO STANDARD]",
         "[LEGACY]",
         "[DB]",
         "[GPU]",
-        "[GUIDE]"
+        "[GUIDE]",
+        "[HYPERVISOR]"
       ],
       "top_resources": [
         {
@@ -11491,7 +11295,6 @@
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]"
           ],
           "summary": "Distributed, schema-free SQL query engine built to query multi-structured data repositories including NoSQL systems, file systems, and cloud object storage pools on-the-fly without metadata pre-definition."
@@ -11505,7 +11308,6 @@
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]"
           ],
           "summary": "Apache multi-master replicating document database using HTTP/JSON APIs. Features robust, offline-first sync protocols with ACID qualities, backed by Erlang's battle-tested fault tolerance."
@@ -11704,10 +11506,10 @@
       "fresh_2025_2026_count": 27,
       "freshness": "active",
       "top_tags": [
-        "[EMERGING]",
-        "[ENTERPRISE-STABLE]",
-        "[DE FACTO STANDARD]",
         "[GPU]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[EMERGING]",
         "[KUBERNETES]",
         "[MLOPS]",
         "[LEGACY]",
@@ -11726,7 +11528,6 @@
             "[CLOUD-NATIVE]",
             "[CONTAINER-ORCHESTRATION]",
             "[DE FACTO STANDARD]",
-            "[ENTERPRISE-STABLE]",
             "[MICROSERVICES]"
           ],
           "summary": "Kubernetes is the foundational open-source platform for managing containerized workloads and services across distributed clusters. Curator Insight: As the de facto standard for cloud-native orchestration, it provides..."
@@ -11795,8 +11596,8 @@
       "v1_url": "https://nubenetes.com/v1/cicd/",
       "api_url": "https://nubenetes.com/api/categories/cicd.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/cicd.md",
-      "resource_count": 115,
-      "fresh_2025_2026_count": 29,
+      "resource_count": 117,
+      "fresh_2025_2026_count": 31,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -11804,9 +11605,9 @@
         "[LEGACY]",
         "[DE FACTO STANDARD]",
         "[ENTERPRISE-STABLE]",
-        "[EMERGING]",
         "[MCP]",
-        "[DRP-RESILIENCE]"
+        "[DRP-RESILIENCE]",
+        "[EMERGING]"
       ],
       "top_resources": [
         {
@@ -11892,8 +11693,8 @@
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
-        "[DE FACTO STANDARD]",
         "[ENTERPRISE-STABLE]",
+        "[DE FACTO STANDARD]",
         "[LEGACY]",
         "[GUIDE]",
         "[SOVEREIGN-EU]"
@@ -11947,7 +11748,6 @@
           "gh_license": "Apache-2.0",
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]",
             "[LEGACY]"
           ],
           "summary": "The deprecated and archived GitHub repository for the original Flux v1 GitOps engine. Completely succeeded by the microservice-driven, decoupled Flux v2 architecture."
@@ -11983,8 +11783,8 @@
         "[COMMUNITY-TOOL]",
         "[LEGACY]",
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
+        "[EMERGING]",
         "[GUIDE]",
         "[EBPF]",
         "[HYPERVISOR]"
@@ -12012,7 +11812,6 @@
           "gh_license": "Apache-2.0",
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]",
             "[LEGACY]"
           ],
           "summary": "The official open-source repository for Glasskube, a next-generation package manager for Kubernetes written in Go. Glasskube simplifies package discovery, automated lifecycle updates, and dependency mapping through..."
@@ -12026,7 +11825,6 @@
           "gh_license": "Apache-2.0",
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]",
             "[EBPF]",
             "[LEGACY]"
           ],
@@ -12041,8 +11839,7 @@
           "gh_license": null,
           "cncf_status": "sandbox",
           "tags": [
-            "[DE FACTO STANDARD]",
-            "[EMERGING]"
+            "[DE FACTO STANDARD]"
           ],
           "summary": "Official open-source home of the OpenGitOps project. Contains formalized declarative infrastructure specifications and standards. Live Grounding verifies this as the canonical source of GitOps principles referenced..."
         },
@@ -12078,10 +11875,10 @@
         "[DE FACTO STANDARD]",
         "[GUIDE]",
         "[LEGACY]",
-        "[EMERGING]",
-        "[ENTERPRISE-STABLE]",
         "[CASE STUDY]",
-        "[DRP-RESILIENCE]"
+        "[DRP-RESILIENCE]",
+        "[ENTERPRISE-STABLE]",
+        "[EMERGING]"
       ],
       "top_resources": [
         {
@@ -12170,9 +11967,9 @@
         "[LEGACY]",
         "[DE FACTO STANDARD]",
         "[ENTERPRISE-STABLE]",
-        "[EMERGING]",
         "[GUIDE]",
         "[DRP-RESILIENCE]",
+        "[EMERGING]",
         "[HYPERVISOR]"
       ],
       "top_resources": [
@@ -12361,7 +12158,6 @@
           "gh_license": "Apache-2.0",
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]",
             "[LEGACY]"
           ],
           "summary": "Repository detailing baseline code configurations, sample pipelines, and deployment manifests engineered to execute scripted Jenkins procedures inside early versions of the OKD community container platform."
@@ -12375,7 +12171,6 @@
           "gh_license": "Apache-2.0",
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]",
             "[LEGACY]"
           ],
           "summary": "Official repository for odo, a developer-centric CLI for Kubernetes and OpenShift. Abstracting away complex Kubernetes YAML manifests, odo prioritizes fast iterative code deployments directly to the cluster from..."
@@ -12402,7 +12197,6 @@
           "gh_license": "Apache-2.0",
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]",
             "[LEGACY]"
           ],
           "summary": "A Maven plugin designed to package Java projects into lightweight Docker/OCI images and generate corresponding Kubernetes resource manifests automatically. Double-Evidence: Note that this project is archived and..."
@@ -12416,7 +12210,6 @@
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]"
           ],
           "summary": "Eclipse JKube is a collection of plugins and libraries used for building container images and generating Kubernetes manifests out of Java projects. Successor to the popular Fabric8 Maven Plugin, it integrates..."
@@ -12464,7 +12257,6 @@
           "gh_license": "Apache-2.0",
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]",
             "[LEGACY]"
           ],
           "summary": "Uber's peer-to-peer (P2P) Docker registry designed for ultra-high-throughput image distribution in highly distributed, large-scale container cluster environments. Real-world grounding shows this project is archived..."
@@ -12504,7 +12296,6 @@
           "gh_license": "MIT",
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]",
             "[LEGACY]"
           ],
           "summary": "A command-line interface tool written in Go to interact with and manage Nexus repositories. Real-world grounding shows this repository has had no active maintenance in over four years, pointing to a legacy project...."
@@ -12859,9 +12650,9 @@
         "[DE FACTO STANDARD]",
         "[GUIDE]",
         "[LEGACY]",
-        "[EMERGING]",
         "[CASE STUDY]",
-        "[API-DESIGN]"
+        "[API-DESIGN]",
+        "[API]"
       ],
       "top_resources": [
         {
@@ -13027,7 +12818,7 @@
       "v1_url": "https://nubenetes.com/v1/dotnet/",
       "api_url": "https://nubenetes.com/api/categories/dotnet.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/dotnet.md",
-      "resource_count": 26,
+      "resource_count": 27,
       "fresh_2025_2026_count": 6,
       "freshness": "active",
       "top_tags": [
@@ -13172,9 +12963,9 @@
         "[ENTERPRISE-STABLE]",
         "[DE FACTO STANDARD]",
         "[LEGACY]",
-        "[EMERGING]",
         "[DRP-RESILIENCE]",
-        "[CASE STUDY]"
+        "[CASE STUDY]",
+        "[EMERGING]"
       ],
       "top_resources": [
         {
@@ -13239,7 +13030,6 @@
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]"
           ],
           "summary": "Curator Insight frames SQLBoiler as a database-first generator tool producing type-safe Go ORM code from database schemas. Live Grounding confirms its widespread production usage where performance and strict static..."
@@ -13347,8 +13137,8 @@
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
+        "[EMERGING]",
         "[LEGACY]"
       ],
       "top_resources": [
@@ -13361,7 +13151,6 @@
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]"
           ],
           "summary": "The official Docker image for Payara Micro, a lightweight, cloud-optimized container runtime designed specifically for MicroProfile applications. Live Grounding shows Payara Micro is extensively used in dynamic,..."
@@ -13375,7 +13164,6 @@
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]"
           ],
           "summary": "The project homepage for WildFly, Red Hat's open-source application server executing modern Jakarta EE specifications. Live Grounding highlights WildFly as a high-performance, modular system featuring fast startup..."
@@ -13389,7 +13177,6 @@
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[EMERGING]",
             "[LEGACY]"
           ],
           "summary": "The official Docker Hub repository for Payara Server Full, providing ready-made container images for complete Jakarta EE runtime capabilities. Live Grounding shows its primary use in legacy system migration, allowing..."
@@ -13403,7 +13190,6 @@
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[COMMUNITY-TOOL]",
             "[EMERGING]"
           ],
           "summary": "Demonstrates how to dynamically install Java 23 onto Azure DevOps pipeline agents using automated setup tasks. In 2026, using localized runtime installation tasks is preferred over relying on pre-baked VM images,..."
@@ -13522,18 +13308,18 @@
       "v1_url": "https://nubenetes.com/v1/javascript/",
       "api_url": "https://nubenetes.com/api/categories/javascript.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/javascript.md",
-      "resource_count": 30,
-      "fresh_2025_2026_count": 9,
+      "resource_count": 37,
+      "fresh_2025_2026_count": 12,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[BROWSER-STORAGE]",
         "[COMPILER]",
-        "[RUST]"
+        "[RUST]",
+        "[TYPESCRIPT]"
       ],
       "top_resources": [
         {
@@ -13572,7 +13358,6 @@
           "cncf_status": null,
           "tags": [
             "[BROWSER-STORAGE]",
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]",
             "[WEB-ML]"
           ],
@@ -13588,7 +13373,6 @@
           "cncf_status": null,
           "tags": [
             "[COMPILER]",
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]",
             "[RUST]",
             "[TYPESCRIPT]",
@@ -13715,8 +13499,8 @@
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[CASE STUDY]",
-        "[EMERGING]",
-        "[DE FACTO STANDARD]"
+        "[DE FACTO STANDARD]",
+        "[EMERGING]"
       ],
       "top_resources": [
         {
@@ -13728,8 +13512,7 @@
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[DE FACTO STANDARD]",
-            "[EMERGING]"
+            "[DE FACTO STANDARD]"
           ],
           "summary": "An extensible, fair-code workflow automation platform combining visual node-based composition with advanced custom coding and native AI agent capabilities."
         },
@@ -13804,9 +13587,9 @@
         "[COMMUNITY-TOOL]",
         "[DE FACTO STANDARD]",
         "[ENTERPRISE-STABLE]",
-        "[EMERGING]",
         "[LEGACY]",
-        "[CASE STUDY]"
+        "[CASE STUDY]",
+        "[EMERGING]"
       ],
       "top_resources": [
         {
@@ -13893,7 +13676,6 @@
         "[GUIDE]",
         "[DE FACTO STANDARD]",
         "[CASE STUDY]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "top_resources": [
@@ -13932,7 +13714,6 @@
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]"
           ],
           "summary": "The official Postman engineering blog highlighting modern practices in API design, automated testing, mocking, and API-first architectures. Contains high-depth articles on security, governance, and integrating API..."
@@ -13985,7 +13766,7 @@
         "[LEGACY]",
         "[DRP-RESILIENCE]",
         "[LLM]",
-        "[EMERGING]"
+        "[PYTHON]"
       ],
       "top_resources": [
         {
@@ -14154,9 +13935,9 @@
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[DE FACTO STANDARD]",
+        "[EMERGING]",
         "[GUIDE]",
         "[LEGACY]",
         "[DRP-RESILIENCE]"
@@ -14386,12 +14167,12 @@
       "freshness": "active",
       "top_tags": [
         "[GUIDE]",
-        "[EMERGING]",
         "[GPU]",
         "[ENTERPRISE-STABLE]",
         "[DE FACTO STANDARD]",
         "[COMMUNITY-TOOL]",
         "[LLM]",
+        "[EMERGING]",
         "[DRP-RESILIENCE]"
       ],
       "top_resources": [
@@ -14482,14 +14263,14 @@
       "v1_url": "https://nubenetes.com/v1/finops/",
       "api_url": "https://nubenetes.com/api/categories/finops.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/finops.md",
-      "resource_count": 71,
-      "fresh_2025_2026_count": 31,
+      "resource_count": 73,
+      "fresh_2025_2026_count": 33,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[ENTERPRISE-STABLE]",
-        "[EMERGING]",
         "[DE FACTO STANDARD]",
+        "[EMERGING]",
         "[GPU]",
         "[FINOPS]",
         "[DRP-RESILIENCE]",
@@ -14728,9 +14509,9 @@
         "[COMMUNITY-TOOL]",
         "[ENTERPRISE-STABLE]",
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
         "[DEVOPS]",
         "[DRP-RESILIENCE]",
+        "[EMERGING]",
         "[GUIDE]",
         "[LEGACY]"
       ],
@@ -14796,7 +14577,6 @@
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[ENTERPRISE-STABLE]",
             "[LEGACY]"
           ],
           "summary": "Investigates Cypress automation framework architecture. Contrasts its in-browser node execution loop against legacy WebDriver protocols, highlighting direct control of application states."
@@ -14837,7 +14617,6 @@
           "tags": [
             "[AI-ASSISTANCE]",
             "[DEVELOPER-PRODUCTIVITY]",
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]",
             "[STATISTICS]",
             "[STRATEGY]"
@@ -14856,7 +14635,6 @@
             "[AGENTIC-READINESS]",
             "[AI-ECOSYSTEM]",
             "[CYBERSECURITY]",
-            "[EMERGING]",
             "[ENTERPRISE-STABLE]",
             "[GUIDE]",
             "[PLATFORM-UPDATES]"

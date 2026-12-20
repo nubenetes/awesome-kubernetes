@@ -9,9 +9,9 @@
   "top_tags": [
     "[DE FACTO STANDARD]",
     "[COMMUNITY-TOOL]",
-    "[EMERGING]",
     "[ENTERPRISE-STABLE]",
     "[LEGACY]",
+    "[EMERGING]",
     "[GUIDE]",
     "[DRP-RESILIENCE]",
     "[EBPF]"
@@ -146,7 +146,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "A premier directory of validated Java frameworks, high-performance serialization libraries, and microservices engines like Spring Boot, Quarkus, and Micronaut. Essential for legacy modernization projects and enterprise-grade distributed systems. Remains a foundational handbook for enterprise JVM optimization."
@@ -408,7 +407,6 @@
       "gh_license": "AGPL-3.0",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "A curated repository detailing modules, cmdlets, and automation patterns using cross-platform PowerShell. Invaluable for platform engineers managing hybrid cloud setups, Windows nodes inside container networks, or Active Directory automation. This serves as a vital tool for enterprise systems integration."
@@ -488,8 +486,7 @@
       "gh_license": "Apache-2.0",
       "cncf_status": "sandbox",
       "tags": [
-        "[DE FACTO STANDARD]",
-        "[EMERGING]"
+        "[DE FACTO STANDARD]"
       ],
       "summary": "Clusterpedia is a high-performance open-source search engine for multi-cluster Kubernetes resources. It periodically synchronizes objects from countless distinct environments into a centralized database, exposing a standard Kubernetes API endpoint to enable low-latency, cross-cluster resource discovery and management."
     },
@@ -515,7 +512,6 @@
       "gh_license": "WTFPL",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "A premier directory of Linux performance diagnostic utilities, shell configurations, system metrics collectors, and custom distributions. This guide is an invaluable reference for platform engineers optimizing base host OS layers for container node hosts."
@@ -620,7 +616,6 @@
       "gh_license": "CC-BY-4.0",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "The official Google Cloud Platform curated ecosystem list, documenting key open-source modules, migration frameworks, and developer tools. It helps cloud engineers bootstrap GCP landing zones and optimize GKE environments. It serves as an authoritative bridge between enterprise multi-cloud setups and native Google engineering guidelines."

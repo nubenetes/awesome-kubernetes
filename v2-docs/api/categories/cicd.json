@@ -4,17 +4,17 @@
   "title": "CI/CD",
   "dimension": "Engineering Pipeline",
   "url": "https://nubenetes.com/cicd/",
-  "resource_count": 115,
-  "fresh_2025_2026_count": 29,
+  "resource_count": 117,
+  "fresh_2025_2026_count": 31,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[GUIDE]",
     "[LEGACY]",
     "[DE FACTO STANDARD]",
     "[ENTERPRISE-STABLE]",
-    "[EMERGING]",
     "[MCP]",
-    "[DRP-RESILIENCE]"
+    "[DRP-RESILIENCE]",
+    "[EMERGING]"
   ],
   "resources": [
     {
@@ -93,7 +93,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[LLM]",
         "[MCP]"
@@ -109,7 +108,6 @@
       "gh_license": "MIT",
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "An essential interactive troubleshooting tool that opens a secure tmate SSH session directly into active GitHub Actions runners, enabling real-time terminal diagnostics of failing pipeline runs."
@@ -149,7 +147,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[ENTERPRISE-STABLE]",
         "[LEGACY]"
       ],
       "summary": "Shares practical lessons from migrating a legacy Jenkins CI pipeline stack over to container-native Argo Workflows. Compares the performance, cost efficiency, resource overhead, and maintainability of step-based DAG flows."
@@ -163,7 +160,6 @@
       "gh_license": "GPL-2.0",
       "cncf_status": null,
       "tags": [
-        "[COMMUNITY-TOOL]",
         "[EMERGING]"
       ],
       "summary": "An extensive curated list capturing modern DevOps platforms, delivery engines, automated linting, security scanning, and container validation tools, acting as a foundational technical index for engineering teams."
@@ -177,7 +173,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[COMMUNITY-TOOL]",
         "[EMERGING]"
       ],
       "summary": "Demonstrates how to dynamically install Java 23 onto Azure DevOps pipeline agents using automated setup tasks. In 2026, using localized runtime installation tasks is preferred over relying on pre-baked VM images, allowing pipelines to remain flexible and easily adapt to new framework versions."

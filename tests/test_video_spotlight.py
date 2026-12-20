@@ -565,6 +565,86 @@ class TestVideoSpotlight(unittest.TestCase):
         self.assertIn("Microsoft Learn · Official Vendor Video Playlist", cn_md)
         self.assertIn('data-video-id="playlist-PLfdgU1_-HAx8"', cn_md)
 
+    def test_video_bugfixes_anchors_provenance_outliers_and_zero_iframes(self):
+        import re as _re
+        from pathlib import Path
+        from src.v2_video_portal import (
+            _format_video_duration,
+            classify_video_provenance,
+            is_technical_engineering_video,
+        )
+
+        # ISO-8601 duration bug fixed
+        self.assertEqual(_format_video_duration({"yt_duration": "PT23M21S"}), "23:21")
+        self.assertEqual(_format_video_duration({"yt_duration": "PT1H2M5S"}), "1:02:05")
+        self.assertEqual(_format_video_duration({"title": "Talk (12:34)"}), "12:34")
+
+        # 3-tier provenance classification
+        self.assertEqual(
+            classify_video_provenance("https://www.youtube.com/playlist?list=PLRghby2v9o6Q", {})[0],
+            "nubenetes",
+        )
+        self.assertEqual(
+            classify_video_provenance(
+                "https://www.youtube.com/playlist?list=PLfdgU1_-HAx8",
+                {"company": "Microsoft Learn"},
+            ),
+            ("vendor", "Microsoft Learn"),
+        )
+        self.assertEqual(
+            classify_video_provenance(
+                "https://www.youtube.com/watch?v=abc12345678",
+                {"title": "Kubernetes: The Documentary"},
+            )[0],
+            "community",
+        )
+
+        # Non-engineering outliers excluded from Top-15 ranking
+        self.assertFalse(is_technical_engineering_video("https://www.youtube.com/watch?v=cdZZpaB2kDM", {"title": "Elon Musk talks Twitter"}))
+        self.assertFalse(is_technical_engineering_video("https://www.youtube.com/watch?v=aZ5EsdnpLMI", {"title": "Artificial Intelligence | 60 Minutes"}))
+        self.assertFalse(is_technical_engineering_video("https://www.youtube.com/watch?v=hAwtrJlBVJY", {"title": "The Brutal Truth Behind Tech Layoffs"}))
+        self.assertTrue(is_technical_engineering_video("https://www.youtube.com/watch?v=k8sTalk1234", {"title": "Kubernetes Internals"}))
+
+        # No raw PT..S duration leak in visible HTML (JSON-LD legitimately uses ISO-8601) & no outliers in Top-15 drawers
+        idx_md = Path("v2-docs/index.md").read_text(encoding="utf-8")
+        idx_visible = _re.sub(r'<script type="application/ld\+json">.*?</script>', '', idx_md, flags=_re.S)
+        hub_md = Path("v2-docs/videos/index.md").read_text(encoding="utf-8")
+        hub_visible = _re.sub(r'<script type="application/ld\+json">.*?</script>', '', hub_md, flags=_re.S)
+        self.assertNotIn("PT23M21S", idx_visible)
+        self.assertNotIn("PT26M4S", idx_visible)
+        self.assertIn('<span class="video-media-card__duration">23:21</span>', idx_visible)
+        self.assertIn("nb-vidhub-controls", hub_md)
+        self.assertIn("v2-mosaic-bridge", idx_md)
+        for outlier_id in ("cdZZpaB2kDM", "aZ5EsdnpLMI", "hAwtrJlBVJY"):
+            self.assertNotIn(outlier_id, idx_visible)
+            self.assertNotIn(outlier_id, hub_visible)
+
+        # Every video subpage card has non-empty Architectural Summary, anchor & deterministic data-channel
+        for sub in ("ai-agents.md", "cloud-native.md", "devops-iac.md", "fundamentals.md"):
+            txt = Path("v2-docs/videos", sub).read_text(encoding="utf-8")
+            cards = _re.findall(r'\?\?\? note "[^"]+"(.*?)(?=\n<div id="(?:video|playlist)-|\n## |\Z)', txt, _re.S)
+            self.assertGreater(len(cards), 0, f"No cards found in {sub}")
+            for card in cards:
+                m_sum = _re.search(r'!!! info "Architectural Summary"\n(.*?)\n\s*<center', card, _re.S)
+                self.assertIsNotNone(m_sum, f"Missing Architectural Summary in {sub}")
+                self.assertTrue(m_sum.group(1).strip(), f"Blank Architectural Summary in {sub}")
+                self.assertRegex(card, r'data-channel="(?:nubenetes|vendor|community)"')
+                self.assertRegex(card, r'data-format="(?:playlist|podcast|deep-dive|short)"')
+
+        cn_md = Path("v2-docs/videos/cloud-native.md").read_text(encoding="utf-8")
+        self.assertIn('<div id="playlist-PLfdgU1_-HAx8" class="v2-video-anchor"></div>', cn_md)
+        self.assertRegex(
+            cn_md,
+            r'data-video-id="playlist-PLfdgU1_-HAx8"[^>]*data-channel="vendor"',
+        )
+
+        # Zero raw <iframe> tags across ALL rendered V2 markdown pages (including jenkins.md & about.md)
+        raw_iframe_pages = [
+            str(p) for p in Path("v2-docs").rglob("*.md")
+            if "<iframe" in p.read_text(encoding="utf-8").lower()
+        ]
+        self.assertEqual(raw_iframe_pages, [], f"Found raw <iframe> in: {raw_iframe_pages}")
+
 
 if __name__ == "__main__":
     unittest.main()

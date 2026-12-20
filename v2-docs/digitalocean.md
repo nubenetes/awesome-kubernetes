@@ -3,7 +3,7 @@ type: curation-hub
 okf_version: "0.3"
 name: "Digital Ocean"
 dimension: "Cloud Providers (Hyperscalers)"
-resource_count: 12
+resource_count: 14
 fresh_2025_2026_count: 6
 trust: verified
 freshness: active
@@ -12,11 +12,9 @@ description: "Top DigitalOcean resources for 2026, AI-ranked: Digital Ocean, Com
 ---
 # Digital Ocean
 
-!!! tip "Nubenetes V2 Elite Portal"
-    You are browsing the AI-Curated V2 Elite Edition. Looking for the exhaustive list of references? Check out the [**V1 Historical Archive**](/v1/digitalocean/).
-
-!!! info "Architectural Context"
-    Detailed reference for Digital Ocean in the context of Cloud Providers (Hyperscalers).
+<div class="v2-cat-intel" markdown="0">
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Cloud Providers (Hyperscalers)</span><span class="v2-intel-chip"><strong>14</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>6</strong> Fresh (2025–2026)</span><a class="v2-intel-v1" href="/v1/digitalocean/">📚 V1 Archive ↗</a></div>
+</div>
 
 ## Architectural Blueprint: DigitalOcean Cloud Foundation (Core vs. Platform)
 
@@ -62,9 +60,28 @@ Ultimately, a DigitalOcean cloud foundation is not merely a collection of Drople
 </center>
 
 
+<div id="curated-resources" class="v2-resources-start"></div>
+
+## Cloud Providers
+
+### Alternative Clouds
+
+  - **(2026)** [Digital Ocean](https://www.digitalocean.com)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A developers-first cloud services platform focusing on simplicity, lower cost predictability, and rapid droplet virtual server allocations. Expanded enterprise capacities to accommodate containerized microservices and modern pipelines.
+  - **(2025)** [Community Tools 🌟](https://www.digitalocean.com/community/tools)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An aggregate repository of developer-led open-source automation templates, networking tools, and infrastructure deployment scripts optimized for the DigitalOcean platform ecosystem.
+  - **(2025)** [Digital Ocean Kubernetes (DOKS)](https://www.digitalocean.com/products/kubernetes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Fully managed Kubernetes distribution that abstracts master node architecture, allowing users to rapidly deploy clusters. Features simplified persistent block storage volumes, automated node auto-scaling, and painless ingress configurations.
+  - **(2022)** [try.digitalocean.com/cloudplex](https://try.digitalocean.com/cloudplex)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Reference landing portal for visual architecture design tools integrated with DigitalOcean Kubernetes. Historically allowed developers to visualize infrastructure topologies and generate corresponding Kubernetes configurations.
+### Paas
+
+  - **(2024)** [App Platform](https://docs.digitalocean.com/products/app-platform) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — App Platform reference document outlining core specs of DigitalOcean's fully managed Platform-as-a-Service (PaaS). Allows automated code deployments directly from Git systems, managing containers, databases, and SSL endpoints.
 ## AI And Machine Learning
 
-  - **(2026)** [Enterprise-ready Generative APIs: Control your costs, keep your data, pick your model](https://www.scaleway.com/en/blog/enterprise-ready-generative-apis) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[MCP]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Scaleway's technical roadmap for agentic-scale LLM inference featuring KV-cache pricing, budget guardrails, MCP compatibility, and sub-200ms EU-sovereign serving.
+  - **(2026)** [Enterprise-ready Generative APIs: Control your costs, keep your data, pick your model](https://www.scaleway.com/en/blog/enterprise-ready-generative-apis) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[MCP]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag v2-tag-hidden' hidden>[LLM]</span> — Scaleway's technical roadmap for agentic-scale LLM inference featuring KV-cache pricing, budget guardrails, MCP compatibility, and sub-200ms EU-sovereign serving.
+## Artificial Intelligence and Machine Learning
+
+  - **(2025)** [How to run Deepseek R1 LLMs on GPU Droplets](https://www.digitalocean.com/community/tutorials/deepseek-r1-gpu-droplets) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag v2-tag-hidden' hidden>[LLM]</span> — A cutting-edge deployment guide illustrating execution profiles of the revolutionary DeepSeek R1 reasoning models inside newly provisioned high-performance DigitalOcean GPU Droplets. Addresses architectural configurations for model weights and CUDA drivers.
+## Web Servers
+
+  - **(2025)** [NGINXConfig](https://www.digitalocean.com/community/tools/nginx)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An interactive visual web config builder for constructing highly secure and performant NGINX configuration templates. Addresses reverse proxy configurations, SSL parameters, caching limits, and security headers.
 ## Architecture
 
 ### Saas
@@ -72,54 +89,18 @@ Ultimately, a DigitalOcean cloud foundation is not merely a collection of Drople
 #### Multi-tenancy
 
   - **(2023)** [blog.scaleway.com: SaaS Solutions - What is the difference between a multi-instance and a multi-tenant architecture](https://www.scaleway.com/en/blog/saas-multi-tenant-vs-multi-instance-architectures)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Compares multi-instance setups (dedicated systems per tenant) against multi-tenant models (shared compute/database with strict software isolation). Examines resource scaling, security boundaries, and noisy neighbor challenges.
-## Artificial Intelligence and Machine Learning
-
-### LLM Deployment
-
-#### Deepseek R1
-
-  - **(2025)** [How to run Deepseek R1 LLMs on GPU Droplets](https://www.digitalocean.com/community/tutorials/deepseek-r1-gpu-droplets) <span class='md-tag md-tag--warning'>[PYTHON/SHELL CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — A cutting-edge deployment guide illustrating execution profiles of the revolutionary DeepSeek R1 reasoning models inside newly provisioned high-performance DigitalOcean GPU Droplets. Addresses architectural configurations for model weights and CUDA drivers.
+  - **(2023)** [blog.scaleway.com: SaaS Solutions - What is the difference between a multi-instance and a multi-tenant architecture](https://www.scaleway.com/en/blog/saas-multi-tenant-vs-multi-instance-architectures)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Compares multi-instance setups (dedicated systems per tenant) against multi-tenant models (shared compute/database with strict software isolation). Examines resource scaling, security boundaries, and noisy neighbor challenges.
 ## Cloud Infrastructure
 
-### Paas
+### Paas (1)
 
 #### Digitalocean
 
   - **(2020)** [thenewstack.io: DigitalOcean App Platform Eases Kubernetes Deployments for Developers](https://thenewstack.io/digitalocean-app-platform-eases-kubernetes-deployments-for-developers)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — This technical review evaluates how the DigitalOcean App Platform utilizes native Kubernetes under the hood. It explains how DO managed to build a serverless PaaS that hides operational complexities like ingress configurations and TLS certificate rotation. The platform simplifies containerized app pipelines for teams without dedicated platform engineers.
   - **(2020)** [theregister.com: DigitalOcean decides to head rivals off at the PaaS, floats App Platform to deploy, run code without juggling servers](https://www.theregister.com/off-prem/2020/10/07/digitalocean-decides-to-head-rivals-off-at-the-paas-floats-app-platform-to-deploy-run-code-without-juggling-servers/802967)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — This article analyzes DigitalOcean's App Platform launch, presenting it as a direct PaaS alternative designed to counter Heroku. The platform abstracts Kubernetes infrastructure to allow multi-tenant zero-config deployments directly from source control. Curator insights highlights its developers-first simplicity, while current industry status verifies its solid integration with modern container workflows.
-## Cloud Providers
-
-### Alternative Clouds
-
-#### Community Portal
-
-  - **(2025)** [Community Tools 🌟](https://www.digitalocean.com/community/tools)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An aggregate repository of developer-led open-source automation templates, networking tools, and infrastructure deployment scripts optimized for the DigitalOcean platform ecosystem.
-#### Digitalocean (1)
-
-  - **(2026)** [Digital Ocean](https://www.digitalocean.com)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A developers-first cloud services platform focusing on simplicity, lower cost predictability, and rapid droplet virtual server allocations. Expanded enterprise capacities to accommodate containerized microservices and modern pipelines.
-#### Kubernetes DOKS
-
-  - **(2025)** [Digital Ocean Kubernetes (DOKS)](https://www.digitalocean.com/products/kubernetes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Fully managed Kubernetes distribution that abstracts master node architecture, allowing users to rapidly deploy clusters. Features simplified persistent block storage volumes, automated node auto-scaling, and painless ingress configurations.
-#### Visual Deployment
-
-  - **(2022)** [try.digitalocean.com/cloudplex](https://try.digitalocean.com/cloudplex)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Reference landing portal for visual architecture design tools integrated with DigitalOcean Kubernetes. Historically allowed developers to visualize infrastructure topologies and generate corresponding Kubernetes configurations.
-### Paas (1)
-
-#### Digitalocean App Platform
-
-  - **(2024)** [App Platform](https://docs.digitalocean.com/products/app-platform) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — App Platform reference document outlining core specs of DigitalOcean's fully managed Platform-as-a-Service (PaaS). Allows automated code deployments directly from Git systems, managing containers, databases, and SSL endpoints.
-## Digitalocean (2)
-
-### General Reference
+## Digitalocean (1)
 
   - [scaleway.com](https://www.scaleway.com/en/en)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Technical documentation and architectural reference for scaleway.com in the Digitalocean ecosystem (scaleway.com).
-## Web Servers
-
-### Nginxconfig
-
-#### Community Tools
-
-  - **(2025)** [NGINXConfig](https://www.digitalocean.com/community/tools/nginx) <span class='md-tag md-tag--warning'>[JAVASCRIPT CONTENT]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An interactive visual web config builder for constructing highly secure and performant NGINX configuration templates. Addresses reverse proxy configurations, SSL parameters, caching limits, and security headers.
 
 ---
 💡 **Explore Related:** [AWS](./aws.md) | [Azure](./azure.md) | [Google Cloud Platform (GCP)](./GoogleCloudPlatform.md)

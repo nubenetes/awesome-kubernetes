@@ -1,10 +1,13 @@
 import os
 import re
+import copy
+import html
 import json
 import math
 import hashlib
 import asyncio
 import yaml
+from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
 try:
     from yaml import CSafeLoader as Loader
 except ImportError:
@@ -53,6 +56,15 @@ from src.k8s_stop_signals_generator import (
 from src.blueprints_gallery import (
     extract_blueprints_catalog,
     render_blueprints_gallery_md,
+)
+from src.v2_video_portal import (
+    PLAYLIST_DATES,
+    classify_video_provenance,
+    extract_playlist_id,
+    extract_youtube_id,
+    get_category_video_tracks,
+    is_short_video,
+    to_embed_url,
 )
 
 
@@ -245,6 +257,25 @@ class V2VisionEngine:
             "Career & Industry": ["recruitment", "hr", "finops", "freelancing", "remote-tech-jobs", "workfromhome", "interview-questions", "elearning", "appointment-scheduling", "newsfeeds"]
         }
 
+        # Non-nav legacy/space-named slugs that redirect to canonical hubs and must
+        # never render as standalone pages in v2-docs/ or /topic-map/.
+        self.redirect_only_merges = {
+            "jvm-parameters-matrix-table": "java-and-java-performance-optimization",
+            "private-cloud-solutions": "kubernetes-on-premise",
+            "stackstorm": "cicd",
+            "chef": "ansible",
+            "newsql": "databases",
+            "scaleway": "digitalocean",
+            "xamarin": "dotnet",
+            "dom": "javascript",
+            "react": "javascript",
+            "oauth": "securityascode",
+            "digital-money": "finops",
+            "aws-spain": "aws",
+            "Infrastructure as Code": "iac",
+            "Security and Compliance": "securityascode",
+        }
+
         # Stub page merge map: content from source pages renders on target pages
         self.merge_map = {
             "jvm-parameters-matrix-table": "java-and-java-performance-optimization",
@@ -259,6 +290,8 @@ class V2VisionEngine:
             "oauth": "securityascode",
             "digital-money": "finops",
             "aws-spain": "aws",
+            "Infrastructure as Code": "iac",
+            "Security and Compliance": "securityascode",
             # AWS de-fragmentation: the near-empty / junk-drawer AWS sub-pages
             # (<=7 links, plus "miscellaneous") merge into the main aws page so
             # it stops being a 3-link stub. The substantial AWS topics
@@ -1413,16 +1446,245 @@ class V2VisionEngine:
         )):
             tags.add("[NEOCLOUD]")
 
-        # 4. Fallback: Only use [COMMUNITY-TOOL] if no other maturity tag is present
-        maturity_tags = {"[DE FACTO STANDARD]", "[ENTERPRISE-STABLE]", "[EMERGING]", "[LEGACY]"}
-        if not (tags & maturity_tags):
-            tags.add("[COMMUNITY-TOOL]")
-        
-        # Clean up: If we have high maturity, remove community-tool
-        if (tags & {"[DE FACTO STANDARD]", "[ENTERPRISE-STABLE]"}) and "[COMMUNITY-TOOL]" in tags:
-            tags.remove("[COMMUNITY-TOOL]")
+        # 4. Enforce mutually exclusive primary maturity tag precedence:
+        # [LEGACY] > [DE FACTO STANDARD] > [ENTERPRISE-STABLE] > [EMERGING] > [COMMUNITY-TOOL]
+        maturity_precedence = [
+            "[LEGACY]",
+            "[DE FACTO STANDARD]",
+            "[ENTERPRISE-STABLE]",
+            "[EMERGING]",
+            "[COMMUNITY-TOOL]",
+        ]
+        maturity_set = set(maturity_precedence)
+        primary_maturity = next((m for m in maturity_precedence if m in tags), "[COMMUNITY-TOOL]")
+        tags = (tags - maturity_set) | {primary_maturity}
 
         return sorted(list(tags))
+
+    @staticmethod
+    def _normalize_human_language_tag(lang: Any) -> str:
+        """Return a display/index tag ONLY for genuine non-English human languages."""
+        raw = str(lang or "").strip().lower()
+        if not raw:
+            return ""
+        lang_map = {
+            "es": "[SPANISH CONTENT]",
+            "spanish": "[SPANISH CONTENT]",
+            "español": "[SPANISH CONTENT]",
+            "espanol": "[SPANISH CONTENT]",
+            "english/spanish": "[SPANISH CONTENT]",
+            "fr": "[FRENCH CONTENT]",
+            "french": "[FRENCH CONTENT]",
+            "français": "[FRENCH CONTENT]",
+            "francais": "[FRENCH CONTENT]",
+            "de": "[GERMAN CONTENT]",
+            "german": "[GERMAN CONTENT]",
+            "deutsch": "[GERMAN CONTENT]",
+            "pt": "[PORTUGUESE CONTENT]",
+            "pt-br": "[PORTUGUESE CONTENT]",
+            "portuguese": "[PORTUGUESE CONTENT]",
+            "português": "[PORTUGUESE CONTENT]",
+            "portugues": "[PORTUGUESE CONTENT]",
+            "it": "[ITALIAN CONTENT]",
+            "italian": "[ITALIAN CONTENT]",
+            "italiano": "[ITALIAN CONTENT]",
+            "zh": "[CHINESE CONTENT]",
+            "zh-cn": "[CHINESE CONTENT]",
+            "zh-tw": "[CHINESE CONTENT]",
+            "chinese": "[CHINESE CONTENT]",
+            "ja": "[JAPANESE CONTENT]",
+            "japanese": "[JAPANESE CONTENT]",
+            "ko": "[KOREAN CONTENT]",
+            "korean": "[KOREAN CONTENT]",
+            "ru": "[RUSSIAN CONTENT]",
+            "russian": "[RUSSIAN CONTENT]",
+            "nl": "[DUTCH CONTENT]",
+            "dutch": "[DUTCH CONTENT]",
+            "pl": "[POLISH CONTENT]",
+            "polish": "[POLISH CONTENT]",
+        }
+        return lang_map.get(raw, "")
+
+    @staticmethod
+    def _clean_display_url(url: str) -> str:
+        """Strip residual RSS/social tracking query params for rendered display links only."""
+        raw = (url or "").strip()
+        if not raw or "?" not in raw:
+            return raw
+        try:
+            parts = urlsplit(raw)
+            if not parts.query:
+                return raw
+            drop_exact = {"gi", "fbclid", "gclid", "mc_cid", "mc_eid", "ab_channel", "mkt_tok", "igshid"}
+            kept = []
+            changed = False
+            for k, v in parse_qsl(parts.query, keep_blank_values=True):
+                kl = k.lower()
+                if kl.startswith("utm_") or kl in drop_exact or (kl == "source" and v.lower().startswith("rss")):
+                    changed = True
+                    continue
+                kept.append((k, v))
+            if not changed:
+                return raw
+            new_query = urlencode(kept, doseq=True)
+            return urlunsplit((parts.scheme, parts.netloc, parts.path, new_query, parts.fragment))
+        except Exception:
+            return raw
+
+    @staticmethod
+    def _format_gh_stars(n: Any) -> str:
+        try:
+            val = int(n or 0)
+        except Exception:
+            return ""
+        if val <= 0:
+            return ""
+        if val >= 10000:
+            return f"{round(val / 1000)}k"
+        if val >= 1000:
+            return f"{val / 1000:.1f}k".replace(".0k", "k")
+        return str(val)
+
+    @staticmethod
+    def _primary_maturity_tag(item: Dict) -> str:
+        tags = set(item.get("tags") or [])
+        for m in ("[LEGACY]", "[DE FACTO STANDARD]", "[ENTERPRISE-STABLE]", "[EMERGING]", "[COMMUNITY-TOOL]"):
+            if m in tags:
+                return m
+        return "[COMMUNITY-TOOL]"
+
+    @staticmethod
+    def _sort_tags_for_display(tags: List[str]) -> List[str]:
+        maturity_order = {"[LEGACY]": 0, "[DE FACTO STANDARD]": 1, "[ENTERPRISE-STABLE]": 2, "[EMERGING]": 3, "[COMMUNITY-TOOL]": 4}
+        format_order = {"[GUIDE]": 10, "[CASE STUDY]": 11}
+        eco_priority = {
+            "[MCP]": 20, "[RAG]": 21, "[OKF]": 22, "[EBPF]": 23,
+            "[SOVEREIGN-EU]": 24, "[NEOCLOUD]": 25, "[CLOUD-AI]": 26,
+            "[GPU]": 27, "[LLM]": 28, "[MLOPS]": 29,
+        }
+
+        def _tkey(t: str):
+            if t in maturity_order:
+                return (maturity_order[t], t)
+            if t in format_order:
+                return (format_order[t], t)
+            if t in eco_priority:
+                return (eco_priority[t], t)
+            return (50, t)
+
+        deduped = list(dict.fromkeys(t for t in tags if isinstance(t, str) and t.strip()))
+        deduped.sort(key=_tkey)
+        return deduped
+
+    @staticmethod
+    def _compact_content_tree(node: Dict, f_name: str, exempt_files: Set[str]) -> Dict:
+        """Flatten overly deep leaves and collapse 1-item H4 / redundant 1-child H3 micro-headings."""
+        if f_name in exempt_files:
+            return node
+
+        def _link_sort_key(x: Dict):
+            return (
+                -(x.get("stars") or 1),
+                -float(x.get("momentum_score") or compute_momentum_score(x)),
+                -(int(x["year"]) if str(x.get("year", "")).isdigit() else 0),
+                (x.get("title") or "").lower(),
+                (x.get("url") or "").lower(),
+            )
+
+        def _dedupe_links(links: List[Dict]) -> List[Dict]:
+            seen = set()
+            out = []
+            for l in links:
+                u = normalize_url(l.get("url", ""))
+                if u in seen:
+                    continue
+                seen.add(u)
+                out.append(l)
+            out.sort(key=_link_sort_key)
+            return out
+
+        def _gather_all(sub: Dict) -> List[Dict]:
+            acc = list(sub.get("__links__", []))
+            for k, v in sub.items():
+                if k != "__links__" and isinstance(v, dict):
+                    acc.extend(_gather_all(v))
+            return acc
+
+        tree = copy.deepcopy(node)
+        # Process H2 nodes
+        for h2_key in list(tree.keys()):
+            if h2_key == "__links__" or not isinstance(tree[h2_key], dict):
+                continue
+            h2_node = tree[h2_key]
+            # Process H3 nodes inside H2
+            for h3_key in list(h2_node.keys()):
+                if h3_key == "__links__" or not isinstance(h2_node[h3_key], dict):
+                    continue
+                h3_node = h2_node[h3_key]
+                # Flatten any subtree deeper than H4 into its H4 parent
+                for h4_key in list(h3_node.keys()):
+                    if h4_key == "__links__" or not isinstance(h3_node[h4_key], dict):
+                        continue
+                    h4_node = h3_node[h4_key]
+                    has_deeper = any(k != "__links__" and isinstance(v, dict) for k, v in h4_node.items())
+                    if has_deeper:
+                        h4_links = _dedupe_links(_gather_all(h4_node))
+                        h3_node[h4_key] = {"__links__": h4_links}
+                    else:
+                        h4_links = list(h4_node.get("__links__", []))
+                    # Collapse 1-item (or empty) H4 leaves into parent H3
+                    if len(h4_links) <= 1:
+                        h3_node.setdefault("__links__", []).extend(h4_links)
+                        del h3_node[h4_key]
+                h3_node["__links__"] = _dedupe_links(h3_node.get("__links__", []))
+
+            # If H2 has 0 direct links and exactly 1 H3 child with no H4s and <= 2 links, collapse H3 into H2
+            h3_children = [k for k, v in h2_node.items() if k != "__links__" and isinstance(v, dict)]
+            if not h2_node.get("__links__") and len(h3_children) == 1:
+                only_h3_key = h3_children[0]
+                only_h3 = h2_node[only_h3_key]
+                has_h4 = any(k != "__links__" and isinstance(v, dict) for k, v in only_h3.items())
+                h3_links = only_h3.get("__links__", [])
+                if not has_h4 and len(h3_links) <= 2:
+                    h2_node["__links__"] = _dedupe_links(h3_links)
+                    del h2_node[only_h3_key]
+            h2_node["__links__"] = _dedupe_links(h2_node.get("__links__", []))
+
+        return tree
+
+    def _resolve_v2_hub_for_item(self, url: str, digest_cat: str, v2_data: Dict = None) -> Tuple[str, str]:
+        """Resolve a digest/trending item to its canonical V2 hub (slug, display_title)."""
+        inv_meta = self.inventory.get(normalize_url(url)) if isinstance(self.inventory, dict) and url else None
+        candidates: List[str] = []
+        if isinstance(inv_meta, dict):
+            for loc in inv_meta.get("v2_locations") or []:
+                base = os.path.basename(str(loc))
+                if not base.endswith(".md") or base == "index.md":
+                    continue
+                slug = base[:-3]
+                if slug in self.redirect_only_merges:
+                    slug = self.redirect_only_merges[slug]
+                if slug == "uncategorized":
+                    continue
+                candidates.append(slug)
+
+        if not candidates and digest_cat:
+            try:
+                from src.news_digest import NewsDigestEngine
+                for slug in NewsDigestEngine.DIGEST_CATEGORIES.get(digest_cat, []):
+                    mapped = self.redirect_only_merges.get(slug, slug)
+                    if mapped != "uncategorized":
+                        candidates.append(mapped)
+                        break
+            except Exception as e:
+                log_event(f"[WARN] digest hub lookup: {str(e)[:100]}")
+
+        for slug in candidates:
+            fname = f"{slug}.md"
+            if (v2_data and fname in v2_data) or os.path.exists(os.path.join(V2_DIR, fname)):
+                title = (v2_data[fname]["title"] if v2_data and fname in v2_data else get_readable_category(fname))
+                return slug, title
+        return "", ""
 
     async def _rebuild_structure(self, library_inventory: List[Dict]):
         special_rules = {sa["file"]: sa for sa in self.special_assets_rules.get("special_assets", [])}
@@ -1446,6 +1708,23 @@ class V2VisionEngine:
             for loc in v1_locations:
                 orig_file = os.path.basename(loc)
                 if not orig_file.endswith(".md") or orig_file == "index.md": continue
+                orig_slug = orig_file[:-3]
+                if orig_slug in self.redirect_only_merges:
+                    orig_file = self.redirect_only_merges[orig_slug] + ".md"
+                elif orig_file == "uncategorized.md":
+                    if (item.get("stars") or 0) >= 3:
+                        item_tags = set(item.get("tags") or [])
+                        url_low = str(item.get("url") or "").lower()
+                        if "[GPU]" in item_tags or "[MLOPS]" in item_tags:
+                            orig_file = "mlops.md"
+                        elif "cloud.google.com" in url_low:
+                            orig_file = "GoogleCloudPlatform.md"
+                        elif "[LLM]" in item_tags or "[AI]" in item_tags:
+                            orig_file = "ai.md"
+                        else:
+                            orig_file = "devops.md"
+                    else:
+                        continue
                 
                 if norm_url in self.inventory:
                     self.inventory[norm_url]["tags"] = item["tags"]
@@ -1551,17 +1830,29 @@ class V2VisionEngine:
         return results
 
     async def _generate_comparison_table(self, links: List[Dict]) -> str:
-        standard_tools = [l for l in links if l.get("stars") or 0 >= 3]
-        if len(standard_tools) < 8: return ""
+        standard_tools = [
+            l for l in links
+            if (l.get("stars") or 0) >= 4
+            or (int(l["gh_stars"]) if str(l.get("gh_stars", "")).isdigit() else 0) >= 500
+            or str(l.get("cncf_status") or "").lower() in ("graduated", "incubating")
+        ]
+        if len(standard_tools) < 8:
+            return ""
         table = "\n??? abstract \"Architect's Technical Comparison Table\"\n"
-        table += "    | Solution | Maturity | Primary Focus | Language | Stars |\n"
-        table += "    | :--- | :--- | :--- | :--- | :--- |\n"
+        table += "    | Solution | Maturity | Stars / Pulse | Focus |\n"
+        table += "    | :--- | :--- | :--- | :--- |\n"
         for l in standard_tools[:10]:
-            stars = "🌟" * l.get("stars") or 0
-            focus = l.get("topic", l.get("hierarchy", ["General"])[-1])
-            # Mandate 30: MD039 - Strip all whitespace (including non-breaking space) from link text
-            clean_title = nuclear_strip(l['title'])
-            table += f"    | [{clean_title}]({l['url'].strip()}) | {l.get('tag','').replace('[','').replace(']','')} | {focus} | {l.get('language','English')} | {stars} |\n"
+            cncf_s = str(l.get("cncf_status") or "").strip().title()
+            mat = f"CNCF {cncf_s}" if cncf_s else self._primary_maturity_tag(l).strip("[]").title()
+            gh_s = self._format_gh_stars(l.get("gh_stars"))
+            gh_p = str(l.get("gh_pushed") or "")[:7]
+            pulse = f"⭐ {gh_s}" if gh_s else ("🌟" * (l.get("stars") or 0))
+            if gh_s and len(gh_p) == 7 and gh_p[:4].isdigit():
+                pulse += f" · {gh_p}"
+            focus = str(l.get("topic") or (l.get("hierarchy") or ["General"])[-1]).replace("|", "-").strip()
+            clean_title = nuclear_strip(l['title']).replace("|", "-")
+            clean_url = self._clean_display_url(l['url'])
+            table += f"    | [{clean_title}]({clean_url}) | {mat} | {pulse} | {focus} |\n"
         return table + "\n"
 
     def generate_sparkline_svg(self, url: str, stars_count: int) -> str:
@@ -1620,26 +1911,53 @@ class V2VisionEngine:
             return True
         return False
 
+    @staticmethod
+    def _render_lazy_video_embed(video_id: str, title: str) -> str:
+        """Render a privacy-enhanced click-to-play YouTube thumbnail card with zero eager iframes."""
+        esc_title = html.escape(title, quote=True)
+        return (
+            f'<div class="video-lazy-container" role="button" tabindex="0" '
+            f'data-video-id="{video_id}" '
+            f'data-video-url="https://www.youtube-nocookie.com/embed/{video_id}" '
+            f'style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">'
+            f'<img src="https://img.youtube.com/vi/{video_id}/hqdefault.jpg" alt="{esc_title}" '
+            f'width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" '
+            f'style="width: 100%; height: 100%; object-fit: cover; opacity: 0.85; transition: opacity 0.3s, transform 0.3s;" />'
+            f'<div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.72); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">'
+            f'<svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff;"><path d="M8 5v14l11-7z"/></svg>'
+            f'</div></div>'
+        )
+
     async def _render_single_link(self, l: Dict, is_intro: bool) -> str:
         md = ""
         is_gold = is_intro and (l.get("stars") or 0) >= 4
+        display_url = self._clean_display_url(l.get('url', ''))
         title = nuclear_strip(str(l.get('title') or ''))
         if not title:
-            url_str = l.get('url', '').strip().rstrip('/')
+            url_str = display_url.rstrip('/')
             slug_part = url_str.split('/')[-1] if '/' in url_str else url_str
             slug_part = re.sub(r'\.(html?|md|php|aspx)$', '', slug_part, flags=re.IGNORECASE)
-            title = slug_part.replace('-', ' ').replace('_', ' ').strip().title() or url_str
+            title = slug_part.replace('-', ' ').replace('_', ' ').strip().title() or display_url
         if is_gold:
             img = f"    ![Preview]({l.get('social_preview_url')})\n" if l.get('social_preview_url') else ""
-            md += f"??? note \"{title}\"\n{img}    **[Access Resource]({l['url'].strip()})** {'🌟'*l.get('stars',4)} | Level: {l.get('complexity', 'Beginner')}\n    \n    {l.get('ai_summary', l.get('description', ''))}\n\n"
+            md += f"??? note \"{title}\"\n{img}    **[Access Resource]({display_url})** {'🌟'*l.get('stars',4)} | Level: {l.get('complexity', 'Beginner')}\n    \n    {l.get('ai_summary', l.get('description', ''))}\n\n"
         else:
             year = l.get('year')
             year_str = str(year).strip() if year is not None else ""
             year_prefix = f"**({year_str})** " if year_str and year_str.lower() not in ('n/a', 'none', 'null', 'unknown', '') else ""
-            gh_info = f" <span class='md-tag md-tag--info'>⭐ {l.get('gh_stars',0)}</span>" if l.get('gh_stars') else ""
-            sparkline = ""
-            if l.get('gh_stars'):
-                sparkline = " " + self.generate_sparkline_svg(l['url'], l.get('gh_stars', 0))
+            gh_stars_fmt = self._format_gh_stars(l.get('gh_stars'))
+            gh_info = f" <span class='md-tag md-tag--info'>⭐ {gh_stars_fmt}</span>" if gh_stars_fmt else ""
+
+            # Verified GitHub push freshness pulse (replaces synthetic hash sparkline)
+            push_badge = ""
+            gh_pushed = str(l.get("gh_pushed") or "").strip()
+            if len(gh_pushed) >= 7 and gh_pushed[:4].isdigit() and gh_pushed[4] == "-":
+                pushed_year = int(gh_pushed[:4])
+                pushed_date = gh_pushed[:10]
+                if pushed_year >= 2025:
+                    push_badge = f" <span class='md-tag md-tag--success' title='Last GitHub push: {pushed_date}'>🟢 {gh_pushed[:7]}</span>"
+                elif pushed_year >= 2023:
+                    push_badge = f" <span class='md-tag md-tag--info' title='Last GitHub push: {pushed_date}'>🕒 {gh_pushed[:4]}</span>"
 
             # Inline Trust Badges: CNCF Maturity & Verified OSS License
             cncf_status = str(l.get("cncf_status") or "").strip().lower()
@@ -1661,8 +1979,33 @@ class V2VisionEngine:
                     lic_tag = f" <span class='md-tag md-tag--info' title='Open-source license'>⚖️ {lic_raw}</span>"
             
             icon = " 🎥" if l.get("is_video") else ""
-            lang = str(l.get("language") or "English").strip()
-            lang_tag = f" <span class='md-tag md-tag--warning'>[{lang.upper()} CONTENT]</span>" if lang.lower() not in ("english", "n/a", "none", "null", "unknown", "") else ""
+            watch_btn = ""
+            prov_badge = ""
+            disp_low = display_url.lower()
+            if "youtube.com/" in disp_low or "youtu.be/" in disp_low:
+                yt_embed = to_embed_url(display_url)
+                yt_vid = extract_youtube_id(yt_embed)
+                yt_plist = extract_playlist_id(display_url)
+                if yt_vid or yt_plist:
+                    is_plist_only = bool(yt_plist and not yt_vid)
+                    icon = " 📚" if is_plist_only else " 🎥"
+                    prov_key, _ = classify_video_provenance(display_url, l)
+                    if prov_key == "nubenetes":
+                        prov_badge = " <span class='md-tag md-tag--success'>[⭐ @NUBENETES]</span>"
+                    elif prov_key == "vendor":
+                        prov_badge = " <span class='md-tag md-tag--primary'>[🎓 OFFICIAL VIDEO]</span>"
+                    play_url = f"https://www.youtube-nocookie.com/embed/videoseries?list={yt_plist}" if is_plist_only else yt_embed
+                    is_sh_flag = "1" if (yt_vid and is_short_video(display_url, l)) else "0"
+                    btn_label = "▶ Playlist" if is_plist_only else ("▶ Short" if is_sh_flag == "1" else "▶ Watch")
+                    watch_btn = (
+                        f" <button type='button' class='v2-inline-watch' "
+                        f"data-yt-embed='{html.escape(play_url, quote=True)}' "
+                        f"data-yt-raw='{html.escape(display_url, quote=True)}' "
+                        f"data-yt-short='{is_sh_flag}' "
+                        f"data-yt-title='{html.escape(title, quote=True)}'>{btn_label}</button>"
+                    )
+            human_lang_tag = self._normalize_human_language_tag(l.get("language"))
+            lang_tag = f" <span class='md-tag md-tag--warning'>{human_lang_tag}</span>" if human_lang_tag else ""
             comp = str(l.get("complexity") or "Intermediate").strip()
             level_tag = f" <span class='md-tag md-tag--critical'>[{comp.upper()} LEVEL]</span>" if comp.lower() in ["architect", "advanced"] else ""
             res_type = str(l.get("resource_type") or "Reference").strip()
@@ -1671,8 +2014,15 @@ class V2VisionEngine:
                 if f"[{res_type.upper()}]" not in l.get("tags", []):
                     type_tag = f" <span class='md-tag md-tag--primary'>[{res_type.upper()}]</span>"
             rich = "".join([f" <small>by **{l['author']}**</small>" if l.get("author") else "", f" <span class='md-tag md-tag--info'>⏱️ {l['duration']}</span>" if l.get("duration") else "", f" <span class='md-tag md-tag--info'>📖 {l['reading_time']}</span>" if l.get("reading_time") else ""])
+
+            # Cap visible inline taxonomy badges to 3 high-signal pills; keep the rest
+            # hidden in DOM so client-side faceted search (v2_filter.js) still indexes 100%.
+            sorted_tags = self._sort_tags_for_display(l.get("tags", ["[COMMUNITY-TOOL]"]))
             tag_html = ""
-            for tag in l.get("tags", ["[COMMUNITY-TOOL]"]):
+            for t_idx, tag in enumerate(sorted_tags):
+                if t_idx >= 3:
+                    tag_html += f" <span class='md-tag v2-tag-hidden' hidden>{tag}</span>"
+                    continue
                 if tag in ["[DE FACTO STANDARD]", "[ENTERPRISE-STABLE]"]:
                     color = "success"
                 elif tag == "[EMERGING]":
@@ -1695,7 +2045,7 @@ class V2VisionEngine:
             elif raw_stars >= 4:
                 link_content = f"**{link_content}**"
             
-            md += f"  - {year_prefix}[{link_content}]({l['url'].strip()}){icon}{gh_info}{sparkline}{cncf_tag}{lic_tag}{lang_tag}{level_tag}{type_tag}{rich} {'🌟'*raw_stars}{tag_html}"
+            md += f"  - {year_prefix}[{link_content}]({display_url}){icon}{watch_btn}{prov_badge}{gh_info}{push_badge}{cncf_tag}{lic_tag}{lang_tag}{level_tag}{type_tag}{rich} {'🌟'*raw_stars}{tag_html}"
 
             # Layer 2: High-Density Technical Summary (Always Visible Inline)
             summary = l.get('ai_summary', l.get('description', '')) or ''
@@ -1757,12 +2107,11 @@ class V2VisionEngine:
                 color = "primary"
             tag_html += f" <span class='md-tag md-tag--{color}'>{tag}</span>"
 
-        lang = str(l.get("language") or "English").strip()
-        lang_tag = ""
-        if lang.lower() not in ("english", "n/a", "none", "null", "unknown", ""):
-            lang_tag = f" <span class='md-tag md-tag--warning'>[{lang.upper()} CONTENT]</span>"
+        human_lang_tag = self._normalize_human_language_tag(l.get("language"))
+        lang_tag = f" <span class='md-tag md-tag--warning'>{human_lang_tag}</span>" if human_lang_tag else ""
 
-        return f"  - {year_prefix}[{link_content}]({l['url'].strip()}){stars_str}{tag_html}{lang_tag}{cat_link}\n"
+        display_url = self._clean_display_url(l['url'])
+        return f"  - {year_prefix}[{link_content}]({display_url}){stars_str}{tag_html}{lang_tag}{cat_link}\n"
 
 
 
@@ -1819,7 +2168,10 @@ class V2VisionEngine:
                             slug_p = u_str.split("/")[-1] if "/" in u_str else u_str
                             t = slug_p.replace("-", " ").replace("_", " ").strip().title() or "Resource"
                         why = (item.get("why", "") or "").replace("|", "-").replace("\n", " ")
-                        md += f'    | {item.get("date", "")} | [{t}]({item.get("url", "#")}) | {impact_badge} {item.get("impact", "medium")} | {why} |\n'
+                        item_url = self._clean_display_url(str(item.get("url", "#")))
+                        hub_slug, hub_title = self._resolve_v2_hub_for_item(item_url, cat)
+                        hub_chip = f" · [📂 {hub_title}](/{hub_slug}/)" if hub_slug else ""
+                        md += f'    | {item.get("date", "")} | [{t}]({item_url}){hub_chip} | {impact_badge} {item.get("impact", "medium")} | {why} |\n'
                     md += "\n"
                 md += "\n"
             return md
@@ -1978,7 +2330,7 @@ class V2VisionEngine:
                 return sel
 
             def _render_cards(items, show_new=True, extra_from=None):
-                html = ""
+                cards_buf = ""
                 for idx, item in enumerate(items):
                     extra_cls = " trending-card--extra" if extra_from is not None and idx >= extra_from else ""
                     impact = item.get("impact", "medium")
@@ -2004,16 +2356,22 @@ class V2VisionEngine:
                             why_text = why_text.rsplit(".", 1)[0].strip() + "."
                         else:
                             why_text = why_text.rsplit(" ", 1)[0].rstrip(",;:-") + "."
-                    html += (
+                    cat_label = str(item.get("digest_category", "") or "")
+                    item_url = self._clean_display_url(str(item.get("url", "#")))
+                    hub_slug, _hub_title = self._resolve_v2_hub_for_item(item_url, cat_label)
+                    cat_html = html.escape(cat_label)
+                    if hub_slug:
+                        cat_html = f'<a href="/{hub_slug}/">{cat_html} →</a>'
+                    cards_buf += (
                         f'<div class="trending-card{extra_cls}">\n'
                         f'  <div class="trending-card__impact trending-card__impact--{impact}">{impact_icons.get(impact, "🔵")} {impact.upper()}{new_pill}</div>\n'
-                        f'  <div class="trending-card__category">{item.get("digest_category", "")}</div>\n'
-                        f'  <div class="trending-card__title"><a href="{item.get("url", "#")}">{_clean_title(item.get("title", "Unknown"))}</a></div>\n'
+                        f'  <div class="trending-card__category">{cat_html}</div>\n'
+                        f'  <div class="trending-card__title"><a href="{item_url}">{_clean_title(item.get("title", "Unknown"))}</a></div>\n'
                         f'  <div class="trending-card__meta">{meta}</div>\n'
                         f'  <div class="trending-card__why">{why_text}</div>\n'
                         f'</div>\n'
                     )
-                return html
+                return cards_buf
 
             def _render_lane(title_html, items, lane_id, visible, show_new=True):
                 # Render a lane's grid; if it has more than `visible` cards, wrap the
@@ -4237,6 +4595,7 @@ class V2VisionEngine:
             "</div>\n\n"
             "## The Cloud Native Universe We Track\n\n"
             f"<center markdown=\"1\">\n{mosaic_html}\n</center>\n\n"
+            "<p class=\"v2-mosaic-bridge\">🎬 Want playable deep dives from these creators alongside <strong>@nubenetes</strong> masterclasses and podcasts? <a href=\"/videos/\"><strong>Explore the Agentic Video Hub &rarr;</strong></a></p>\n\n"
             # Label Heatmap: full tag cloud sized by resource count, deep-linking
             # to the matching section on the Technical Tags page (cross-page).
             f"{index_heatmap}"
@@ -4288,6 +4647,34 @@ class V2VisionEngine:
             with open(bp_path, "w", encoding="utf-8") as f:
                 f.write(blueprints_md)
 
+        # Keep Quick-Nav blueprint count in docs/overrides/main.html synchronized automatically.
+        overrides_path = os.path.join("docs", "overrides", "main.html")
+        if os.path.exists(overrides_path):
+            with open(overrides_path, "r", encoding="utf-8") as f:
+                overrides_src = f.read()
+            overrides_updated = re.sub(
+                r"Architecture Blueprints \(\d+\)",
+                f"Architecture Blueprints ({bp_total})",
+                overrides_src,
+            )
+            overrides_updated = re.sub(
+                r"All \d+ Blueprints Gallery",
+                f"All {bp_total} Blueprints Gallery",
+                overrides_updated,
+            )
+            if overrides_updated != overrides_src:
+                with open(overrides_path, "w", encoding="utf-8") as f:
+                    f.write(overrides_updated)
+
+        # Build blueprint & companion video lookups per V2 category slug
+        bp_by_slug: Dict[str, List[Dict]] = {}
+        for bp in self._blueprints_catalog:
+            raw_deep = str(bp.get("deep_dive_url") or "").strip()
+            path_part = raw_deep.partition("#")[0].strip("/")
+            if path_part:
+                bp_by_slug.setdefault(path_part, []).append(bp)
+        video_tracks_by_slug = get_category_video_tracks()
+
         def _inject_lazy_in_folded(match):
             block = match.group(0)
             return re.sub(
@@ -4304,8 +4691,12 @@ class V2VisionEngine:
         )
 
         # Group by dimension (shared by the Topic Map directory page below).
+        # Skip non-nav redirect stubs and uncategorized so /topic-map/ stays clean.
         dim_groups = {}
         for f_name, info in data.items():
+            slug_check = f_name[:-3] if f_name.endswith(".md") else f_name
+            if slug_check in self.redirect_only_merges or slug_check == "uncategorized":
+                continue
             dim_groups.setdefault(info["dim"], []).append(f_name)
 
         with open(os.path.join(V2_DIR, "index.md"), "w") as f:
@@ -4482,19 +4873,39 @@ class V2VisionEngine:
             out += "\n"
             return out
 
-        async def render_node(node, depth, base_slug, used_headers, is_intro=False, allow_archive=True):
+        async def render_node(node, depth, base_slug, used_headers, is_intro=False, allow_archive=True, impact_sort=True):
             md = ""
-            # Mandate: Process links at this level FIRST if they have NO further hierarchy
-            # This handles links that are candidates but haven't been deeply classified yet (orphans)
-            if "__links__" in node and depth == -1:
-                orphan_links = node["__links__"]
-                if orphan_links:
-                    md += "## Standard Reference\n\n"
-                    md += await _render_link_group(orphan_links, is_intro, allow_archive)
-                    md += "\n"
+            _fallback_names = {"general reference", "miscellaneous", "other", "standard reference", "uncategorized"}
 
-            for name, subnode in sorted(node.items()):
-                if name == "__links__": continue
+            def _node_stats(sub):
+                links = list(sub.get("__links__", []))
+                for k, v in sub.items():
+                    if k != "__links__" and isinstance(v, dict):
+                        sub_links, _ = _node_stats(v)
+                        links.extend(sub_links)
+                return links, len(links)
+
+            child_items = [(n, s) for n, s in node.items() if n != "__links__" and isinstance(s, dict)]
+            if impact_sort and len(child_items) > 1:
+                def _sec_sort_key(pair):
+                    sec_name, sub_node = pair
+                    clean_low = clean_toc_text(sec_name).lower()
+                    is_fb = 1 if clean_low in _fallback_names else 0
+                    all_l, total_l = _node_stats(sub_node)
+                    de_facto = sum(1 for x in all_l if "[DE FACTO STANDARD]" in (x.get("tags") or []) or (x.get("stars") or 0) >= 5)
+                    elite = sum(1 for x in all_l if (x.get("stars") or 0) >= 4)
+                    fresh = sum(
+                        1 for x in all_l
+                        if str(x.get("year") or "").strip() in ("2025", "2026")
+                        or str(x.get("gh_pushed") or "").strip()[:4] in ("2025", "2026")
+                    )
+                    score = de_facto * 5 + elite * 2 + min(fresh, 10) + min(total_l, 15) * 0.2
+                    return (is_fb, -score, sec_name.lower())
+                child_items.sort(key=_sec_sort_key)
+            else:
+                child_items.sort(key=lambda pair: pair[0])
+
+            for name, subnode in child_items:
                 clean_name = clean_toc_text(name)
                 
                 # Mandate 30: MD024 - Deduplicate headings to prevent Linter errors
@@ -4513,13 +4924,28 @@ class V2VisionEngine:
                 if depth == 1 and "__links__" in subnode: 
                     md += await self._generate_comparison_table(subnode["__links__"])
                 
-                md += await render_node(subnode, depth + 1, slug, used_headers, is_intro, allow_archive)
+                md += await render_node(subnode, depth + 1, slug, used_headers, is_intro, allow_archive, impact_sort=impact_sort)
             
             if "__links__" in node and depth >= 0:
                 md += await _render_link_group(node["__links__"], is_intro, allow_archive)
+
+            # Move unclassified/orphan links ("## Standard Reference") to the bottom
+            # so curated domain sections and high-impact standards always lead the page.
+            if "__links__" in node and depth == -1:
+                orphan_links = node["__links__"]
+                if orphan_links:
+                    md += "## Standard Reference\n\n"
+                    md += await _render_link_group(orphan_links, is_intro, allow_archive)
+                    md += "\n"
             return md
 
+        compact_exempt_files = special_file_set | {"jenkins.md", "introduction.md", "about.md", "other-awesome-lists.md"}
+        alpha_order_files = {"other-awesome-lists.md", "introduction.md", "about.md", "jenkins.md"}
+
         for f_name, info in data.items():
+            _slug_check = f_name[:-3] if f_name.endswith(".md") else f_name
+            if _slug_check in self.redirect_only_merges or _slug_check == "uncategorized":
+                continue
             used_headers = {info['long_title']} # Mandate 30: MD024 - Pre-populate with H1 to avoid duplicates
             # Formulate V1 counterpart link dynamically
             v1_link = f"/v1/{f_name.replace('.md', '/')}"
@@ -4585,6 +5011,58 @@ class V2VisionEngine:
             _okf_title = re.sub(r'[\U0001F000-\U0001FAFF☀-➿⭐⭕️]', '', str(info.get("long_title") or info.get("title") or "")).strip()
             _okf_title = (_okf_title or str(info.get("title") or "")).replace("\\", " ").replace('"', "'").strip()
             _okf_dim = str(info.get("dim") or "Architectural Foundations").replace("\\", " ").replace('"', "'").strip()
+            _hub_slug = f_name.replace(".md", "")
+            _page_bps = bp_by_slug.get(_hub_slug, [])
+            _page_videos = video_tracks_by_slug.get(_hub_slug, [])[:3]
+            _cncf_page_count = sum(
+                1 for _l in _page_links
+                if str(_l.get("cncf_status") or "").strip().lower() in ("graduated", "incubating", "sandbox")
+            )
+            _search_boost_yaml = ""
+            if _hub_slug in self.subpage_hubs or _page_bps or _total_page_count >= 100:
+                _search_boost_yaml = "search:\n  boost: 2\n"
+
+            # Build compact Category Intelligence Bar (replaces two generic boilerplate admonitions)
+            _intel_chips = [
+                f'<span class="v2-intel-chip v2-intel-chip--dim">{html.escape(info["dim"])}</span>',
+                f'<span class="v2-intel-chip"><strong>{_total_page_count}</strong> Curated</span>',
+            ]
+            if _fresh_page_count > 0:
+                _intel_chips.append(f'<span class="v2-intel-chip v2-intel-chip--fresh"><strong>{_fresh_page_count}</strong> Fresh (2025–2026)</span>')
+            if _cncf_page_count > 0:
+                _intel_chips.append(f'<span class="v2-intel-chip v2-intel-chip--cncf"><strong>{_cncf_page_count}</strong> CNCF</span>')
+            if _page_bps:
+                _first_bp_url = str(_page_bps[0].get("deep_dive_url") or "")
+                _bp_frag = _first_bp_url.partition("#")[2]
+                _bp_href = f"#{_bp_frag}" if _bp_frag else "#top"
+                _bp_word = "Blueprint" if len(_page_bps) == 1 else "Blueprints"
+                _intel_chips.append(f'<a class="v2-intel-chip v2-intel-chip--bp" href="{html.escape(_bp_href, quote=True)}">📐 {len(_page_bps)} {_bp_word} ↓</a>')
+            if (_page_bps or _total_page_count >= 20) and _total_page_count > 0:
+                _intel_chips.append(f'<a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter {_total_page_count} Links ↓</a>')
+
+            _media_row_html = ""
+            if _page_videos:
+                _vlinks = " · ".join(
+                    f'<a href="{html.escape(v["url"], quote=True)}">{html.escape(v["title"])}</a>'
+                    for v in _page_videos
+                )
+                _media_row_html = (
+                    f'\n<div class="v2-cat-intel__media">'
+                    f'🎥 <strong>Companion Masterclasses:</strong> {_vlinks} · '
+                    f'<a class="v2-intel-media__all" href="/videos/">Video Hub →</a>'
+                    f'</div>'
+                )
+
+            _intel_bar = (
+                f'<div class="v2-cat-intel" markdown="0">\n'
+                f'<div class="v2-cat-intel__stats">'
+                f'{"".join(_intel_chips)}'
+                f'<a class="v2-intel-v1" href="{html.escape(v1_link, quote=True)}">📚 V1 Archive ↗</a>'
+                f'</div>'
+                f'{_media_row_html}\n'
+                f'</div>\n\n'
+            )
+
             md = (
                 f"---\n"
                 f"type: curation-hub\n"
@@ -4597,17 +5075,14 @@ class V2VisionEngine:
                 f"freshness: {_freshness_state}\n"
                 f"provenance: \"https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/{f_name}\"\n"
                 f"description: \"{_seo_desc}\"\n"
+                f"{_search_boost_yaml}"
                 f"---\n"
                 f"# {info['long_title']}\n\n"
-                f"!!! tip \"Nubenetes V2 Elite Portal\"\n"
-                f"    You are browsing the AI-Curated V2 Elite Edition. Looking for the exhaustive list of references? Check out the [**V1 Historical Archive**]({v1_link}).\n\n"
-                f"!!! info \"Architectural Context\"\n"
-                f"    Detailed reference for {info['long_title']} in the context of {info['dim']}.\n\n"
+                f"{_intel_bar}"
             )
 
             # Provider hub: surface the substantial sub-pages that remain after
             # consolidation so the landing page is a navigable index, not a stub.
-            _hub_slug = f_name.replace(".md", "")
             if _hub_slug in self.subpage_hubs:
                 _children = [
                     (c, lbl) for (c, lbl) in self.subpage_hubs[_hub_slug]
@@ -4635,8 +5110,8 @@ class V2VisionEngine:
                     "!!! quote \"The Positive Sum Game\"\n"
                     "    ==*\"Open Source is most successful when is played as a positive sum game\" (Sarah Novotny)*==\n\n"
                     "<div class=\"video-embed-grid\">\n"
-                    "  <div class=\"video-embed\"><iframe src=\"https://www.youtube-nocookie.com/embed/GZl7N8sXyEo\" title=\"Cowboy Bebop - Tank!\" loading=\"lazy\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe></div>\n"
-                    "  <div class=\"video-embed\"><iframe src=\"https://www.youtube-nocookie.com/embed/t_hdOVsdRSE\" title=\"Jimmy Sax - Time\" loading=\"lazy\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe></div>\n"
+                    f"  <div class=\"video-embed\">{self._render_lazy_video_embed('GZl7N8sXyEo', 'Cowboy Bebop - Tank!')}</div>\n"
+                    f"  <div class=\"video-embed\">{self._render_lazy_video_embed('t_hdOVsdRSE', 'Jimmy Sax - Time')}</div>\n"
                     "</div>\n\n"
                     "### 1. The Genesis: Munich 2018\n"
                     "Nubenetes was forged in the internals of a massive Cloud Native transformation for a **major multinational car manufacturer** in Munich. Coordinating hundreds of microservices, thousands of developers, and millions of end-users taught us a fundamental truth: **Standardization, Automation, and GitOps are not \"best practices\"—they are survival requirements.**\n\n"
@@ -4716,14 +5191,155 @@ class V2VisionEngine:
                 )
 
 
+            _compact_tree = self._compact_content_tree(info["content"], f_name, compact_exempt_files)
             _body = await render_node(
-                info["content"],
+                _compact_tree,
                 -1,
                 f_name.replace(".md", ""),
                 used_headers,
                 is_intro=(f_name == "introduction.md" or f_name == "about.md"),
                 allow_archive=(f_name not in archive_exempt_pages),
+                impact_sort=(f_name not in alpha_order_files),
             )
+            # Mark boundary so v2_filter.js scopes search/filter/sort strictly to curated links
+            # (leaving blueprints, comparison matrices, and Essential Picks above untouched).
+            if _body.strip():
+                _body = '<div id="curated-resources" class="v2-resources-start"></div>\n\n' + _body
+
+            # Build Essential Picks strip + Top Tools & OSS Projects matrix on content-rich hubs
+            _essential_block = ""
+            _picks_exempt = {"introduction.md", "about.md", "other-awesome-lists.md", "matrix-table.md", "faq.md"}
+            if f_name not in _picks_exempt and _total_page_count >= 12:
+                _candidates = []
+                for _l in _page_links:
+                    _st = int(_l.get("stars") or 0)
+                    _tags_s = set(_l.get("tags") or [])
+                    _cncf_s = str(_l.get("cncf_status") or "").strip().lower()
+                    _summ = str(_l.get("ai_summary") or _l.get("description") or "").strip()
+                    if is_boilerplate_summary(_summ):
+                        continue
+                    if _st >= 4 or "[DE FACTO STANDARD]" in _tags_s or _cncf_s in ("graduated", "incubating"):
+                        _candidates.append(_l)
+
+                _picks = []
+                _seen_pick_urls = set()
+                _host_counts: Dict[str, int] = {}
+                _repo_seen = set()
+                for _l in _candidates:
+                    _u_clean = self._clean_display_url(_l.get("url", ""))
+                    if _u_clean in _seen_pick_urls:
+                        continue
+                    _host = ""
+                    _repo_key = ""
+                    try:
+                        _parsed = urlsplit(_u_clean)
+                        _host = _parsed.netloc.lower().replace("www.", "")
+                        if _host == "github.com":
+                            _segs = [s for s in _parsed.path.split("/") if s]
+                            if len(_segs) >= 2:
+                                _repo_key = f"{_segs[0].lower()}/{_segs[1].lower()}"
+                    except Exception:
+                        _host = ""
+                    if _repo_key:
+                        if _repo_key in _repo_seen:
+                            continue
+                        _repo_seen.add(_repo_key)
+                    elif _host:
+                        if _host_counts.get(_host, 0) >= 2:
+                            continue
+                        _host_counts[_host] = _host_counts.get(_host, 0) + 1
+                    _seen_pick_urls.add(_u_clean)
+                    _picks.append(_l)
+                    if len(_picks) >= 6:
+                        break
+
+                _oss_tools = []
+                _oss_seen = set()
+                for _l in _page_links:
+                    _u_clean = self._clean_display_url(_l.get("url", ""))
+                    if _u_clean in _oss_seen:
+                        continue
+                    _is_gh = "github.com/" in _u_clean.lower()
+                    _cncf_s = str(_l.get("cncf_status") or "").strip().lower()
+                    _gh_n = int(_l["gh_stars"]) if str(_l.get("gh_stars", "")).isdigit() else 0
+                    _st = int(_l.get("stars") or 0)
+                    if (_is_gh or _cncf_s in ("graduated", "incubating", "sandbox")) and (_st >= 4 or _gh_n >= 300 or _cncf_s):
+                        _oss_seen.add(_u_clean)
+                        _oss_tools.append(_l)
+                _oss_tools.sort(
+                    key=lambda x: (
+                        -(int(x["gh_stars"]) if str(x.get("gh_stars", "")).isdigit() else 0),
+                        -(int(x.get("stars") or 0)),
+                        str(x.get("title") or "").lower(),
+                    )
+                )
+                _oss_tools = _oss_tools[:8]
+
+                if len(_picks) >= 3:
+                    _cards_html = []
+                    for _p in _picks:
+                        _pu = html.escape(self._clean_display_url(_p.get("url", "")), quote=True)
+                        _pt = nuclear_strip(str(_p.get("title") or ""))
+                        if not _pt:
+                            _pt = _pu.rstrip("/").split("/")[-1] or "Resource"
+                        _pm = self._primary_maturity_tag(_p)
+                        _pcncf = str(_p.get("cncf_status") or "").strip().lower()
+                        _badge_label = f"CNCF {_pcncf.upper()}" if _pcncf in ("graduated", "incubating", "sandbox") else _pm.strip("[]")
+                        _gh_fmt = self._format_gh_stars(_p.get("gh_stars"))
+                        _yr = str(_p.get("year") or "").strip()
+                        _meta_parts = []
+                        if _gh_fmt:
+                            _meta_parts.append(f"⭐ {_gh_fmt}")
+                        elif (_p.get("stars") or 0) > 0:
+                            _meta_parts.append("🌟" * int(_p.get("stars") or 0))
+                        if _yr.isdigit():
+                            _meta_parts.append(_yr)
+                        _meta_str = " · ".join(_meta_parts)
+                        _desc_raw = str(_p.get("ai_summary") or _p.get("description") or "").replace("\n", " ").strip()
+                        _desc_raw = re.sub(r"[`*_]{1,3}", "", _desc_raw)
+                        if len(_desc_raw) > 150:
+                            _desc_raw = _desc_raw[:147].rsplit(" ", 1)[0] + "..."
+                        _cards_html.append(
+                            f'<article class="v2-pick-card">\n'
+                            f'  <div class="v2-pick-card__head">'
+                            f'<span class="v2-pick-card__badge">{html.escape(_badge_label)}</span>'
+                            f'<span class="v2-pick-card__meta">{html.escape(_meta_str)}</span>'
+                            f'</div>\n'
+                            f'  <div class="v2-pick-card__title"><a href="{_pu}" target="_blank" rel="noopener noreferrer">{html.escape(_pt)}</a></div>\n'
+                            f'  <p class="v2-pick-card__desc">{html.escape(_desc_raw)}</p>\n'
+                            f'</article>'
+                        )
+                    _essential_block = (
+                        "\n## Essential Picks\n\n"
+                        '<div class="v2-top-picks" markdown="0">\n'
+                        + "\n".join(_cards_html)
+                        + "\n</div>\n\n"
+                    )
+                    if len(_oss_tools) >= 5:
+                        _matrix_lines = [
+                            '??? abstract "Top Tools and Open Source Projects Matrix"',
+                            "    | Project | Maturity | GitHub Stars | Last Push | License | Architectural Role |",
+                            "    | :--- | :--- | :---: | :---: | :---: | :--- |",
+                        ]
+                        for _t in _oss_tools:
+                            _tu = self._clean_display_url(_t.get("url", ""))
+                            _tt = nuclear_strip(str(_t.get("title") or "Project")).replace("|", "-")
+                            _tcncf = str(_t.get("cncf_status") or "").strip().title()
+                            _tmat = f"CNCF {_tcncf}" if _tcncf else self._primary_maturity_tag(_t).strip("[]").title()
+                            _tstars = self._format_gh_stars(_t.get("gh_stars")) or "N/A"
+                            _tpush = str(_t.get("gh_pushed") or "")[:7]
+                            if not (len(_tpush) == 7 and _tpush[:4].isdigit()):
+                                _tpush = "N/A"
+                            _tlic = str(_t.get("gh_license") or "").strip()
+                            if _tlic.upper() in ("", "N/A", "NONE", "NOASSERTION", "NULL", "UNKNOWN", "OTHER"):
+                                _tlic = "N/A"
+                            _trole = str(_t.get("ai_summary") or _t.get("description") or "").replace("\n", " ").replace("|", "-").strip()
+                            if len(_trole) > 95:
+                                _trole = _trole[:92].rsplit(" ", 1)[0] + "..."
+                            _trole = _trole or "Cloud Native reference"
+                            _matrix_lines.append(f"    | [{_tt}]({_tu}) | {_tmat} | {_tstars} | {_tpush} | {_tlic} | {_trole} |")
+                        _essential_block += "\n".join(_matrix_lines) + "\n\n"
+                    _body = _essential_block + _body
             
             if f_name == "jenkins.md":
                 dsl_injection = """
@@ -4827,7 +5443,7 @@ class V2VisionEngine:
                     "  - **[Jenkins Health Advisor by CloudBees](https://plugins.jenkins.io/jenkins-health-advisor-by-cloudbees/)** <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Automatically scans Jenkins controllers for known issues, security vulnerabilities, and performance anomalies.\n"
                 )
                 
-                media_section = """
+                media_section = f"""
 ## Curated Slides and Videos
 
 ??? note "Jenkinsfile Runner slides. Click to expand!"
@@ -4842,9 +5458,9 @@ class V2VisionEngine:
 
     <center markdown="1">
 
-    <iframe width="560" height="315" src="https://www.youtube.com/embed/tuhGzaQx8gY" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    {self._render_lazy_video_embed("tuhGzaQx8gY", "CloudBees Flow Architectural Overview")}
 
-    <iframe width="560" height="315" src="https://www.youtube.com/embed/4RFlwU9klQ8" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    {self._render_lazy_video_embed("4RFlwU9klQ8", "CloudBees Flow Pipeline Walkthrough")}
 
     </center>
 """
@@ -5230,18 +5846,10 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
         by_tag = {}
         for l in active_links.values():
             tags_to_process = [canonical_tag_map.get(t, t) for t in l.get("tags", [])]
-            # Include language indexing for non-English resources (Mandate 10)
-            lang = l.get("language") or "English"
-            # Skip non-language values the AI sometimes emits, so the tag index
-            # is not polluted with meaningless "X Content" buckets.
-            _lang_junk = {
-                "english", "en", "n/a", "na", "none", "null", "unknown", "",
-                "not applicable", "multiple", "multi-language", "polyglot", "various",
-            }
-            if lang.lower() in ["spanish", "es", "english/spanish"]:
-                tags_to_process.append("[SPANISH CONTENT]")
-            elif lang.lower() not in _lang_junk:
-                tags_to_process.append(f"[{lang.upper()} CONTENT]")
+            # Include language indexing ONLY for genuine non-English human languages (Mandate 10)
+            human_lang_tag = self._normalize_human_language_tag(l.get("language"))
+            if human_lang_tag:
+                tags_to_process.append(human_lang_tag)
 
             seen_tags = set()
             for t in tags_to_process:
@@ -5478,7 +6086,7 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
             "",
             "- [The 2026 Vision (Home)](https://nubenetes.com/): High-density entry point with Trending Now, Label Heatmap, and ecosystem overview.",
             f"- [Visual Architecture Blueprints Gallery (/blueprints/)](https://nubenetes.com/blueprints/): Filterable visual gallery of {bp_all_label} Cloud Native, AI, Sovereign Cloud, and Platform Engineering vector SVG diagrams.",
-            "- [Agentic Video Hub (/videos/)](https://nubenetes.com/videos/): 62 curated `@nubenetes` NotebookLM video/podcast playlists across AI Agents, Kubernetes, eBPF, DevSecOps, and IaC + Official Cloud Vendor Video Courses (including Microsoft Learn's 36-episode AKS for IT Admins hands-on series).",
+            f"- [Agentic Video Hub (/videos/)](https://nubenetes.com/videos/): {len(PLAYLIST_DATES)} curated `@nubenetes` NotebookLM video/podcast playlists across AI Agents, Kubernetes, eBPF, DevSecOps, and IaC + Official Cloud Vendor Video Courses (including Microsoft Learn's 36-episode AKS for IT Admins hands-on series).",
             f"- [Full Curated Corpus (llms-full.txt)](https://nubenetes.com/llms-full.txt): Single-file extended markdown digest of {bp_the_label} plus top 300 flagship resources.",
             "- [Static JSON Catalog (/api/index.json)](https://nubenetes.com/api/index.json): Machine-readable OKF v0.3 JSON index of all categories, plus partitioned `/api/blueprints.json` and `/api/categories/<slug>.json` endpoints.",
             "- [Full Topic Map](https://nubenetes.com/topic-map/): Complete directory of all curated Cloud Native and AI categories.",

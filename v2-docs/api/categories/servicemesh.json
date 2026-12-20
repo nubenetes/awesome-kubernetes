@@ -11,9 +11,9 @@
     "[ENTERPRISE-STABLE]",
     "[DE FACTO STANDARD]",
     "[LEGACY]",
-    "[EMERGING]",
     "[EBPF]",
     "[GUIDE]",
+    "[EMERGING]",
     "[SERVICE-MESH]"
   ],
   "resources": [
@@ -122,7 +122,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "HashiCorp's multi-cloud service networking platform featuring integrated service mesh capabilities. Despite HashiCorp's 2023 transition to the Business Source License (BSL), Consul Connect remains highly adopted in enterprise hybrid environments."
@@ -136,7 +135,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "The CNCF multi-mesh manager Meshery. Enables performance benchmarking, conformance checks, and dynamic designing across meshes like Istio, Linkerd, and Consul, using the Service Mesh Performance (SMP) standard."

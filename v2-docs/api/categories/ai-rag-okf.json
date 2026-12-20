@@ -41,7 +41,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[GUIDE]"
@@ -57,7 +56,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[GUIDE]",
@@ -74,7 +72,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[GUIDE]",
@@ -92,7 +89,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
         "[GRAPHRAG]",
         "[MCP]"
       ],
@@ -108,7 +104,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
         "[RAG]"
       ],
       "summary": "Leading open-source enterprise RAG engine built on deep document understanding (complex layout analysis, tables, charts, OCR), grounded citations, and agentic retrieval workflows."
@@ -122,8 +117,7 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
-        "[EMERGING]"
+        "[DE FACTO STANDARD]"
       ],
       "summary": "Universal memory layer for AI applications and autonomous agents that automatically extracts, consolidates, and retrieves cross-session user, session, and organizational facts via hybrid vector-graph storage."
     },
@@ -137,7 +131,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
         "[RAG]"
       ],
       "summary": "Flagship open-source data and orchestration framework for Agentic RAG, hybrid retrieval, structured extraction, and multi-step knowledge workflows over enterprise data sources."
@@ -151,8 +144,7 @@
       "gh_license": "Apache-2.0",
       "cncf_status": "graduated",
       "tags": [
-        "[DE FACTO STANDARD]",
-        "[EMERGING]"
+        "[DE FACTO STANDARD]"
       ],
       "summary": "Distributed, cloud-native vector database architected for billion-scale similarity search with disaggregated compute/storage and official Kubernetes Operator deployment."
     },
@@ -166,7 +158,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
         "[GRAPHRAG]"
       ],
       "summary": "Fast, token-efficient dual-level graph-enhanced RAG framework combining low-level entity retrieval with high-level thematic synthesis at a fraction of traditional GraphRAG indexing and query cost."
@@ -181,7 +172,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
         "[LLM]",
         "[RAG]"
       ],
@@ -197,7 +187,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
         "[GRAPHRAG]",
         "[LLM]",
         "[RAG]"
@@ -214,7 +203,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
         "[RAG]"
       ],
       "summary": "High-performance Rust vector and hybrid search engine featuring binary/scalar quantization, sparse + dense fusion, payload filtering, and native Kubernetes horizontal sharding."
@@ -229,7 +217,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
         "[GRAPHRAG]",
         "[MCP]"
       ],
@@ -245,7 +232,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
         "[GRAPHRAG]",
         "[MCP]"
       ],
@@ -260,8 +246,7 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
-        "[EMERGING]"
+        "[DE FACTO STANDARD]"
       ],
       "summary": "Developer-friendly, open-source AI-native search and embedding database supporting local prototyping and distributed cloud-native deployments."
     },
@@ -275,7 +260,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
         "[LLM]"
       ],
       "summary": "Stateful Agent OS enabling LLMs to explicitly manage their own tiered memory hierarchy (in-context core memory vs archival recall storage) across long-running autonomous tasks."
@@ -290,7 +274,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
         "[RAG]"
       ],
       "summary": "Critical security and compatibility release for the Ragas RAG/agent evaluation library fixing SSRF CVE-2026-6587 and restoring langchain-community 0.4 and Claude/OpenAI support."
@@ -304,8 +287,7 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
-        "[EMERGING]"
+        "[DE FACTO STANDARD]"
       ],
       "summary": "Production-hardened, modular Python framework for composing hybrid retrieval pipelines (BM25 + dense vectors + rerankers), document ingestion, and Kubernetes-ready search microservices."
     },
@@ -319,7 +301,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
         "[RAG]"
       ],
       "summary": "Open-source vector similarity search extension (HNSW and IVFFlat indexes) for PostgreSQL, enabling ACID-compliant hybrid SQL + vector retrieval without operating a separate vector database."
@@ -334,7 +315,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
         "[RAG]"
       ],
       "summary": "Cloud-native AI database combining HNSW vector search, BM25 keyword scoring, multi-tenancy isolation, and modular generative search pipelines on Kubernetes."

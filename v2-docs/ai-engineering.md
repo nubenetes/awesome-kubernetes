@@ -9,14 +9,15 @@ trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai-engineering.md"
 description: "Curated, AI-ranked AI Engineering Roadmap resources for the 2026 Cloud Native architect: top-tier tools, guides and references (AI)."
+search:
+  boost: 2
 ---
 # AI Engineering: 2026 Skill Stack, Market Analysis and Career Roadmap
 
-!!! tip "Nubenetes V2 Elite Portal"
-    You are browsing the AI-Curated V2 Elite Edition. Looking for the exhaustive list of references? Check out the [**V1 Historical Archive**](/v1/ai-engineering/).
-
-!!! info "Architectural Context"
-    Detailed reference for AI Engineering: 2026 Skill Stack, Market Analysis and Career Roadmap in the context of AI.
+<div class="v2-cat-intel" markdown="0">
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">AI</span><span class="v2-intel-chip"><strong>10</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>10</strong> Fresh (2025–2026)</span><a class="v2-intel-chip v2-intel-chip--bp" href="#top">📐 2 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 10 Links ↓</a><a class="v2-intel-v1" href="/v1/ai-engineering/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="https://www.youtube.com/playlist?list=PLaeTtfcGN1dw">The 48-Concept AI Atlas (27-Part)</a> · <a href="https://www.youtube.com/playlist?list=PLdo13p7J73n4">AI Software Factories (25-Part)</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
+</div>
 
 !!! abstract "Deep-Dive Topic Pages"
     [1. Core AI & Models](ai-eng-core-stack.md) · [2. App Frameworks](ai-eng-app-frameworks.md) · [3. Cloud, Docker & K8s](ai-eng-infra-cloud.md) · [4. Evals & Observability](ai-eng-prod-evals.md) · [RAG, OKF & Knowledge](ai-rag-okf.md) · [AI Agents & MCP](ai-agents-mcp.md) · [Enterprise AI Platforms](enterprise-ai-platforms.md) · [AI Courses Hub](elearning.md)
@@ -335,19 +336,21 @@ flowchart LR
 | **Cloud AI and Kubernetes Runtime** | [Azure AI Foundry](https://ai.azure.com), [Amazon Bedrock](https://aws.amazon.com/bedrock), [Google Vertex AI](https://cloud.google.com/vertex-ai), [Red Hat OpenShift AI](https://www.redhat.com/en/products/ai/openshift-ai), [KServe](https://github.com/kserve/kserve), [KAITO](https://github.com/kaito-project/kaito) |
 
 
-## 2026 Industry Market Data And Macro Trends (1)
+<div id="curated-resources" class="v2-resources-start"></div>
 
-  - **(2026)** [State of Open Source on Hugging Face: Fall 2026](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Authoritative Hugging Face ecosystem telemetry report analyzing 3M+ public models, 1M+ datasets, and 1.5M+ Spaces, documenting open-weight cost parity, agentic shifts, and sovereign AI trends.
 ## Curated References Benchmarks And Learning Resources
 
   - **(2026)** [AI Engineering: Building Applications with Foundation Models (Chip Huyen, O'Reilly)](https://www.oreilly.com/library/view/ai-engineering/9781098166298) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Definitive engineering blueprint covering the modern AI stack, RAG, fine-tuning, agentic workflows, evaluation methodologies, and latency/cost optimization.
   - **(2026)** [Anthropic: Building Effective Agents](https://www.anthropic.com/engineering/building-effective-agents) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Essential architectural guide distinguishing deterministic workflows (prompt chaining, routing, parallelization) from autonomous tool-using agents in production.
-  - **(2026)** [Enterprise AI Platforms: Cloud AI Control Planes vs Kubernetes](https://nubenetes.com/enterprise-ai-platforms) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> — Nubenetes architectural guide comparing Azure AI Foundry, Amazon Bedrock AgentCore, Google Vertex AI, and Red Hat OpenShift AI.
+  - **(2026)** [Enterprise AI Platforms: Cloud AI Control Planes vs Kubernetes](https://nubenetes.com/enterprise-ai-platforms) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> — Nubenetes architectural guide comparing Azure AI Foundry, Amazon Bedrock AgentCore, Google Vertex AI, and Red Hat OpenShift AI.
   - **(2026)** [GitHub Octoverse](https://github.blog/news-insights/octoverse) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Annual developer ecosystem report documenting the rapid rise of AI-assisted pull requests, agent workflows, and typed language adoption.
   - **(2026)** [Latent Space: The Rise of the AI Engineer (swyx and Alessio Fanelli)](https://www.latent.space/p/ai-engineer) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Seminal industry essay defining the AI Engineer discipline as software engineers building production products on top of foundation models.
   - **(2026)** [PwC Global AI Jobs Barometer](https://www.pwc.com/gx/en/issues/artificial-intelligence/job-barometer.html) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Global labor-market study analyzing millions of job postings, demonstrating AI skill wage premiums and productivity acceleration.
   - **(2026)** [Roadmap.sh: AI Engineer Roadmap](https://roadmap.sh/ai-engineer) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Interactive community standard roadmap covering foundation model APIs, RAG, vector databases, prompt engineering, and production AI application architecture.
   - **(2026)** [Stanford HAI: AI Index Report](https://hai.stanford.edu/ai-index) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Annual empirical benchmark tracking AI research, enterprise investment, technical performance, and global labor-market trends.
+## 2026 Industry Market Data And Macro Trends (1)
+
+  - **(2026)** [State of Open Source on Hugging Face: Fall 2026](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Authoritative Hugging Face ecosystem telemetry report analyzing 3M+ public models, 1M+ datasets, and 1.5M+ Spaces, documenting open-weight cost parity, agentic shifts, and sovereign AI trends.
 ## Introduction
 
   - **(2026)** [AI Courses, NVIDIA DLI/Academy and Alternatives Hub](https://nubenetes.com/elearning/#ai-courses) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — Full verified 2026 course matrix with EUR/USD pricing, retired course warnings, and comparisons against Hugging Face, Anthropic Academy, Microsoft, Google, and DeepLearning.AI.

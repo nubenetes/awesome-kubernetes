@@ -9,14 +9,14 @@ trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/eu-cloud-workloads-stack.md"
 description: "Top Hypervisors, IaaS, K8s & Sovereign AI resources for 2026, AI-ranked: Apache CloudStack, Arsys Managed Kubernetes and more — curated Cloud Native tools."
+search:
+  boost: 2
 ---
 # Hypervisors, IaaS, Kubernetes and Sovereign AI Stacks in Europe
 
-!!! tip "Nubenetes V2 Elite Portal"
-    You are browsing the AI-Curated V2 Elite Edition. Looking for the exhaustive list of references? Check out the [**V1 Historical Archive**](/v1/eu-cloud-workloads-stack/).
-
-!!! info "Architectural Context"
-    Detailed reference for Hypervisors, IaaS, Kubernetes and Sovereign AI Stacks in Europe in the context of European Sovereign Cloud & Private DCs.
+<div class="v2-cat-intel" markdown="0">
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">European Sovereign Cloud &amp; Private DCs</span><span class="v2-intel-chip"><strong>14</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>14</strong> Fresh (2025–2026)</span><a class="v2-intel-v1" href="/v1/eu-cloud-workloads-stack/">📚 V1 Archive ↗</a></div>
+</div>
 
 !!! abstract "Deep-Dive Topic Pages"
     [EU Sovereign Cloud Overview & TCO](eu-sovereign-cloud.md) · [Germany Sovereign Cloud & Private DCs](eu-cloud-germany.md) · [France Sovereign Cloud & Private DCs](eu-cloud-france.md) · [Netherlands & Benelux Cloud & DCs](eu-cloud-benelux.md) · [Nordics Green Cloud & AI Factories](eu-cloud-nordics.md) · [IaC Automation & Maturity](eu-cloud-iac-maturity.md) · [RPO, RTO, SLAs & DRP](eu-cloud-resilience-sla.md) · [Kubernetes On-Premise](kubernetes-on-premise.md) · [Enterprise AI Platforms](enterprise-ai-platforms.md) · [European Neoclouds & AI Factories](neoclouds-europe.md)
@@ -80,46 +80,40 @@ Do **not** blindly put every workload on virtualized cloud instances. Pitch **De
 *Deep-dive companion guide: [European Neoclouds &amp; Country AI Factories](/neoclouds-europe/) · [GPU Fabrics, InfiniBand, Slurm vs K8s &amp; AI Storage](/neoclouds-architecture-stack/).*
 
 
-## France Sovereign Cloud and Private Dcs
+<div id="curated-resources" class="v2-resources-start"></div>
 
-### French Sovereign Cloud Providers Secnumcloud And AI Factories
-
-  - **(2026)** [Mistral AI Sovereign Frontier Models](https://mistral.ai) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Paris-based European AI champion delivering open-weight (Mistral/Mixtral/Codestral) and enterprise models optimized for self-hosted Kubernetes vLLM and European sovereign cloud AI endpoints.
-  - **(2026)** [OVHcloud Managed Kubernetes Service (MKS)](https://www.ovhcloud.com/en-ie/public-cloud/kubernetes) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — CNCF-certified Managed Kubernetes with free multi-master control plane, Cinder/Octavia OpenStack integration, NVIDIA H100/L40S worker pools, and multi-AZ support in Paris.
-## Germany Sovereign Cloud and Private Dcs
-
-### German Sovereign Cloud And Managed Kubernetes Providers
-
-  - **(2026)** [SysEleven MetaKube Managed Kubernetes Documentation](https://documentation.syseleven.de) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Berlin-based OpenStack and CNCF Kubernetes documentation hub covering Kubermatic/MetaKube managed clusters across multi-AZ German sovereign data centers (part of the secunet Group).
-## Italy Sovereign Cloud and Private Dcs
-
-### Italy Sovereign Cloud And ACN Qualified Providers
-
-  - **(2026)** [Seeweb Cloud and GPU AI Infrastructure](https://www.seeweb.it/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Independent Italian cloud and data center pioneer specializing in NVIDIA H100/L40S/A100 GPU clusters, Kubernetes, sovereign AI inference, and zero hyperscaler egress traps.
-## Managed And Declarative Kubernetes On European Infrastructure
-
-  - **(2026)** [SAP Gardener Multi-Cloud Kubernetes Fleet Engine](https://gardener.cloud) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — European-originated open-source Kubernetes-as-a-Service control plane powering STACKIT SKE, SysEleven MetaKube, and Cleura multi-AZ managed clusters.
-  - **(2026)** [Talos Linux by Sidero Labs](https://www.talos.dev) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Immutable, API-driven Kubernetes OS eliminating SSH and mutable Linux packages — the gold standard for running secure, declarative Kubernetes on Hetzner bare metal, OVH/Scaleway metal, Proxmox, or colocation.
-## Netherlands and Benelux Cloud and Dcs
-
-### Nordics Switzerland And Benelux Cloud And AI Providers
-
-  - **(2026)** [Nebius Sovereign AI Cloud (Amsterdam HQ)](https://nebius.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — European-headquartered AI hyperscaler operating massive InfiniBand-interconnected NVIDIA H100, H200, and Blackwell B200 superclusters in Finland and France with Kubernetes (MK8s), Slurm, and Sovereign S3 storage.
-## Spain Sovereign Cloud and Private Dcs
-
-### Spanish National Compliance And Supercomputing
-
-  - **(2026)** [Barcelona Supercomputing Center: MareNostrum 5](https://www.bsc.es/marenostrum/marenostrum-5) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> — European EuroHPC pre-exascale supercomputer hosted in Barcelona powered by thousands of NVIDIA Hopper H100 GPUs, anchoring Spain's AI Factory and sovereign foundation model ecosystem (Salamandra / ALIA).
-### Spanish Sovereign Cloud And Managed Iaas Providers
-
-  - **(2026)** [Arsys Managed Kubernetes](https://www.arsys.es/cloud/kubernetes) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Managed Kubernetes service hosted in Spain under ENS Alto and European GDPR jurisdiction with native load balancers, block storage, and IONOS Cloud API / Terraform integration.
 ## Traditional Hypervisors And Post-vmware Modernization
 
   - **(2026)** [Apache CloudStack](https://cloudstack.apache.org) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — Lightweight, turn-key multi-hypervisor (KVM, XCP-ng, VMware) IaaS orchestrator widely adopted by European MSPs seeking simpler day-2 operations than full OpenStack deployments.
   - **(2026)** [Nutanix AHV Enterprise Hypervisor](https://www.nutanix.com/products/ahv) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — Turnkey enterprise KVM-based hyperconverged platform providing Prism Central automation and VMware ESXi migration tooling for risk-averse enterprise private data centers.
-  - **(2026)** [OpenStack Open Source Cloud Infrastructure](https://www.openstack.org) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Battle-tested open-source IaaS control plane powering Europe's Sovereign Cloud Stack (SCS), OVHcloud, STACKIT, Open Telekom Cloud, Elastx, Cleura, and Stackscale.
+  - **(2026)** [OpenStack Open Source Cloud Infrastructure](https://www.openstack.org) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — Battle-tested open-source IaaS control plane powering Europe's Sovereign Cloud Stack (SCS), OVHcloud, STACKIT, Open Telekom Cloud, Elastx, Cleura, and Stackscale.
   - **(2026)** [Proxmox Virtual Environment (Proxmox VE)](https://www.proxmox.com/en/products/proxmox-virtual-environment/overview) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — Open-source European KVM and LXC enterprise virtualization platform (Vienna, Austria) featuring Ceph HCI storage, Software-Defined Networking, live migration, and zero per-core Broadcom lock-in.
-  - **(2026)** [SUSE Harvester Hyperconverged Infrastructure](https://harvesterhci.io) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> — Kubernetes-native open-source HCI built on KubeVirt and Longhorn, running legacy VMs and modern containers side-by-side in Rancher-managed private data centers.
+  - **(2026)** [SUSE Harvester Hyperconverged Infrastructure](https://harvesterhci.io) 🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — Kubernetes-native open-source HCI built on KubeVirt and Longhorn, running legacy VMs and modern containers side-by-side in Rancher-managed private data centers.
+## France Sovereign Cloud and Private Dcs
+
+  - **(2026)** [Mistral AI Sovereign Frontier Models](https://mistral.ai) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — Paris-based European AI champion delivering open-weight (Mistral/Mixtral/Codestral) and enterprise models optimized for self-hosted Kubernetes vLLM and European sovereign cloud AI endpoints.
+  - **(2026)** [OVHcloud Managed Kubernetes Service (MKS)](https://www.ovhcloud.com/en-ie/public-cloud/kubernetes) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag v2-tag-hidden' hidden>[HYPERVISOR]</span> — CNCF-certified Managed Kubernetes with free multi-master control plane, Cinder/Octavia OpenStack integration, NVIDIA H100/L40S worker pools, and multi-AZ support in Paris.
+## Managed And Declarative Kubernetes On European Infrastructure
+
+  - **(2026)** [SAP Gardener Multi-Cloud Kubernetes Fleet Engine](https://gardener.cloud) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — European-originated open-source Kubernetes-as-a-Service control plane powering STACKIT SKE, SysEleven MetaKube, and Cleura multi-AZ managed clusters.
+  - **(2026)** [Talos Linux by Sidero Labs](https://www.talos.dev) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — Immutable, API-driven Kubernetes OS eliminating SSH and mutable Linux packages — the gold standard for running secure, declarative Kubernetes on Hetzner bare metal, OVH/Scaleway metal, Proxmox, or colocation.
+## Spain Sovereign Cloud and Private Dcs
+
+### Spanish National Compliance And Supercomputing
+
+  - **(2026)** [Barcelona Supercomputing Center: MareNostrum 5](https://www.bsc.es/marenostrum/marenostrum-5) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — European EuroHPC pre-exascale supercomputer hosted in Barcelona powered by thousands of NVIDIA Hopper H100 GPUs, anchoring Spain's AI Factory and sovereign foundation model ecosystem (Salamandra / ALIA).
+### Spanish Sovereign Cloud And Managed Iaas Providers
+
+  - **(2026)** [Arsys Managed Kubernetes](https://www.arsys.es/cloud/kubernetes) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Managed Kubernetes service hosted in Spain under ENS Alto and European GDPR jurisdiction with native load balancers, block storage, and IONOS Cloud API / Terraform integration.
+## Germany Sovereign Cloud and Private Dcs
+
+  - **(2026)** [SysEleven MetaKube Managed Kubernetes Documentation](https://documentation.syseleven.de) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — Berlin-based OpenStack and CNCF Kubernetes documentation hub covering Kubermatic/MetaKube managed clusters across multi-AZ German sovereign data centers (part of the secunet Group).
+## Italy Sovereign Cloud and Private Dcs
+
+  - **(2026)** [Seeweb Cloud and GPU AI Infrastructure](https://www.seeweb.it/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — Independent Italian cloud and data center pioneer specializing in NVIDIA H100/L40S/A100 GPU clusters, Kubernetes, sovereign AI inference, and zero hyperscaler egress traps.
+## Netherlands and Benelux Cloud and Dcs
+
+  - **(2026)** [Nebius Sovereign AI Cloud (Amsterdam HQ)](https://nebius.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> <span class='md-tag v2-tag-hidden' hidden>[GPU]</span> — European-headquartered AI hyperscaler operating massive InfiniBand-interconnected NVIDIA H100, H200, and Blackwell B200 superclusters in Finland and France with Kubernetes (MK8s), Slurm, and Sovereign S3 storage.
 
 ---
 💡 **Explore Related:** [EU Sovereign Cloud Overview & TCO](./eu-sovereign-cloud.md) | [Spain Sovereign Cloud & Private DCs](./eu-cloud-spain.md) | [Germany Sovereign Cloud & Private DCs](./eu-cloud-germany.md)

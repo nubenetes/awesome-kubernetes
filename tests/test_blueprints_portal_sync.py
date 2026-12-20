@@ -73,6 +73,13 @@ class TestBlueprintsPortalSync(unittest.TestCase):
         self.assertIn(f"**{total} Nubenetes vector SVG blueprints**", self.blueprints_md)
         self.assertEqual(self.blueprints_md.count('<article class="nb-bp-card"'), total)
 
+        overrides_path = os.path.join(REPO_ROOT, "docs", "overrides", "main.html")
+        with open(overrides_path, "r", encoding="utf-8") as f:
+            overrides_html = f.read()
+        self.assertIn('popovertarget="nb-pop-blueprints"', overrides_html)
+        self.assertIn(f"Architecture Blueprints ({total})", overrides_html)
+        self.assertIn(f"All {total} Blueprints Gallery", overrides_html)
+
     def test_homepage_start_here_counts_tracks_and_open_folded_balance(self) -> None:
         """Homepage Hero badge, Start-Here counts, Reference strip, and 7 track counts match rendered H3 cards."""
         blueprints = self.blueprints_json["blueprints"]

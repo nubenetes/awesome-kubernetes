@@ -10,9 +10,9 @@
     "[COMMUNITY-TOOL]",
     "[ENTERPRISE-STABLE]",
     "[DE FACTO STANDARD]",
-    "[EMERGING]",
     "[CLOUD-AI]",
     "[DRP-RESILIENCE]",
+    "[EMERGING]",
     "[LLM]",
     "[AMAZON-BEDROCK]"
   ],
@@ -291,7 +291,6 @@
         "[AMAZON-BEDROCK]",
         "[AWS]",
         "[CLOUD-AI]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[LLM]",
         "[OPENAI]",
@@ -312,7 +311,6 @@
         "[AMAZON-POLLY]",
         "[AWS-TRAINIUM]",
         "[CLOUD-PLATFORM]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[MACHINE-LEARNING]"
@@ -331,7 +329,6 @@
         "[AMAZON-BEDROCK]",
         "[CLAUDE]",
         "[CLOUD-AI]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[FOUNDATION-MODELS]",
         "[LLM]",
@@ -349,7 +346,6 @@
       "cncf_status": null,
       "tags": [
         "[CLOUD-AI]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "This resource details the integration of OpenAI frontier models and Codex into Amazon Bedrock, providing enterprises with secure, governed access. *   **Architectural Value**: Enables enterprise-grade deployments of state-of-the-art models within established AWS compliance, security, and private networking boundaries. *   **Key Features**: Provides direct API access, Codex workspace integration, IAM permission boundaries, PrivateLink encryption, and CloudTrail audit logging. *   **Technical Significance**: Eliminates the exclusivity bottleneck, allowing architects to seamlessly orchestrate multi-model workflows on AWS infrastructure without exposing data."
@@ -363,7 +359,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Product brief of AWS Device Farm, an automated application testing service hosting real physical mobile devices and desktop browser stacks for continuous cross-platform validation."
@@ -563,7 +558,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[LEGACY]"
       ],
@@ -644,7 +638,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[LEGACY]",
         "[LLM]"

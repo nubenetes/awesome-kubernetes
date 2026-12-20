@@ -9,12 +9,12 @@
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[ENTERPRISE-STABLE]",
-    "[EMERGING]",
     "[DE FACTO STANDARD]",
     "[LEGACY]",
     "[AGENTIC-QA]",
     "[AUTOMATED-TESTING]",
-    "[CASE STUDY]"
+    "[CASE STUDY]",
+    "[DRP-RESILIENCE]"
   ],
   "resources": [
     {
@@ -107,7 +107,6 @@
         "[AGENTIC-QA]",
         "[AUTOMATED-TESTING]",
         "[CASE STUDY]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GPT-6]"
       ],
@@ -122,7 +121,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "A highly expressive testing and specification framework optimized for Groovy and Java systems. Utilizes a domain-specific language (DSL) to deliver readable specs and reliable assertions."
@@ -136,7 +134,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "An advanced testing framework for Java applications designed to manage intricate integration suites. Supports XML configuration mappings, parallel thread execution, and parameter injection mechanisms."
@@ -150,7 +147,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Generates beautiful, highly detailed Allure HTML reports directly inside Jenkins builds. Visualizes automated test suites execution timelines, categorizes historical test failures, and tracks instability patterns across runs."
@@ -164,7 +160,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "An elite repository tracking software quality assurance wikis, tools, and paradigms. Focuses on system profiling frameworks, regression suites, and static analysis platforms designed to secure microservice delivery channels."
@@ -582,7 +577,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[COMMUNITY-TOOL]",
         "[DRP-RESILIENCE]",
         "[LEGACY]"
       ],

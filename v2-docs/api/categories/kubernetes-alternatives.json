@@ -10,7 +10,6 @@
     "[COMMUNITY-TOOL]",
     "[DE FACTO STANDARD]",
     "[LEGACY]",
-    "[EMERGING]",
     "[ENTERPRISE-STABLE]",
     "[LLM]",
     "[SOVEREIGN-EU]"
@@ -38,7 +37,6 @@
       "gh_license": "MIT",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "A lightweight self-hosted PaaS wrapper utilizing Docker Swarm. Note: Currently inactive (>4 years since last commit), making it a legacy reference rather than a production-grade modern solution."
@@ -65,7 +63,6 @@
       "gh_license": "MIT",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "A highly simplified container orchestration tool designed as an alternative to Kubernetes. Lacks active development (>4 years inactive), recommended solely for legacy academic reference."
@@ -80,7 +77,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
         "[LLM]"
       ],
       "summary": "An experimental bridge connecting llama.cpp with Taubyte WASM modules. Facilitates low-latency, localized LLM inference tasks across decentralized edge node topologies."

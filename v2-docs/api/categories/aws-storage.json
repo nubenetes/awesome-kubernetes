@@ -11,10 +11,10 @@
     "[GUIDE]",
     "[DRP-RESILIENCE]",
     "[DE FACTO STANDARD]",
-    "[EMERGING]",
     "[ENTERPRISE-STABLE]",
     "[FRONTEND]",
-    "[OBJECT-STORAGE]"
+    "[OBJECT-STORAGE]",
+    "[S3]"
   ],
   "resources": [
     {
@@ -39,7 +39,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[FRONTEND]",
         "[OBJECT-STORAGE]",

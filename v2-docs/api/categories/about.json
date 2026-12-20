@@ -9,8 +9,7 @@
   "top_tags": [
     "[DE FACTO STANDARD]",
     "[COMMUNITY-TOOL]",
-    "[ENTERPRISE-STABLE]",
-    "[EMERGING]"
+    "[ENTERPRISE-STABLE]"
   ],
   "resources": [
     {
@@ -113,7 +112,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "The official command-line runtime interface for administering remote Jenkins controller servers. Allows automated shell execution of administrative tasks, plugin updates, diagnostic tracing, and build queue interventions."

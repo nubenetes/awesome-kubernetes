@@ -4,17 +4,17 @@
   "title": "IaC",
   "dimension": "Hardened Infrastructure",
   "url": "https://nubenetes.com/iac/",
-  "resource_count": 79,
-  "fresh_2025_2026_count": 38,
+  "resource_count": 81,
+  "fresh_2025_2026_count": 40,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[DE FACTO STANDARD]",
-    "[EMERGING]",
+    "[GUIDE]",
     "[IAC]",
     "[TERRAFORM]",
-    "[GUIDE]",
-    "[ENTERPRISE-STABLE]",
-    "[AZURE]"
+    "[AZURE]",
+    "[EMERGING]",
+    "[DRP-RESILIENCE]"
   ],
   "resources": [
     {
@@ -40,8 +40,6 @@
       "cncf_status": "sandbox",
       "tags": [
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
-        "[ENTERPRISE-STABLE]",
         "[IAC]",
         "[TERRAFORM]"
       ],
@@ -91,11 +89,38 @@
       "tags": [
         "[AZURE]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[IAC]",
         "[TERRAFORM]"
       ],
       "summary": "Microsofts unified initiative consolidating official, Microsoft-maintained Bicep and Terraform modules built to Well-Architected Framework (WAF) and Cloud Adoption Framework (CAF) standards. Provides standardized module interfaces for RBAC, Private Endpoints, Diagnostic Settings, Customer-Managed Keys, and Managed Identities across enterprise Azure deployments."
+    },
+    {
+      "title": "Microsoft Entra Policies as Code with Terraform: Declarative Identity Governance",
+      "url": "https://www.youtube.com/watch?v=qj9KBFSyJRk",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
+      ],
+      "summary": "This guide details an architectural approach to managing Microsoft Entra ID tenant policies as code using the microsoft/msgraph and hashicorp/azuread Terraform providers alongside OPA Rego custom resource policies. In a 2026 cloud-native enterprise context, treating identity and tenant governance endpoints declaratively enables automated drift detection, reliable state management, and auditable policy enforcement across distributed environments. By integrating least-privilege CI/CD rollouts with Microsoft Graph tenant governance APIs, platform teams can eliminate manual IAM configuration sprawl and enforce zero-trust compliance at scale."
+    },
+    {
+      "title": "Microsoft Entra Policies as Code with Terraform: Declarative Identity Governance",
+      "url": "https://www.youtube.com/watch?v=qj9KBFSyJRk",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
+      ],
+      "summary": "This guide details an architectural approach to managing Microsoft Entra ID tenant policies as code using the microsoft/msgraph and hashicorp/azuread Terraform providers alongside OPA Rego custom resource policies. In a 2026 cloud-native enterprise context, treating identity and tenant governance endpoints declaratively enables automated drift detection, reliable state management, and auditable policy enforcement across distributed environments. By integrating least-privilege CI/CD rollouts with Microsoft Graph tenant governance APIs, platform teams can eliminate manual IAM configuration sprawl and enforce zero-trust compliance at scale."
     },
     {
       "title": "Nubenetes Azure Landing Zones 2026: Enterprise CAF and Architecture Blueprint (Playlist)",
@@ -107,8 +132,6 @@
       "cncf_status": null,
       "tags": [
         "[AZURE]",
-        "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[IAC]",
         "[LEGACY]",
@@ -170,7 +193,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
         "[GITOPS]",
         "[IAC]",
         "[TERRAFORM]"
@@ -201,7 +223,6 @@
       "tags": [
         "[AZURE]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GITOPS]",
         "[IAC]",
         "[TERRAFORM]"
@@ -243,7 +264,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[LLM]",
         "[MCP]"
@@ -259,7 +279,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[COMMUNITY-TOOL]",
         "[EMERGING]",
         "[GUIDE]"
       ],
@@ -274,7 +293,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Duplicate entry of the AI-powered infrastructure command-line application (aiac). Generates clean IaC templates, Dockerfiles, and CI pipelines through natural language translation engines."
@@ -288,7 +306,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[COMMUNITY-TOOL]",
         "[EMERGING]"
       ],
       "summary": "An open-source static code analysis engine designed to uncover vulnerabilities and structural issues in IaC manifests. Parses Terraform, Kubernetes manifests, Helm charts, Dockerfiles, and Ansible files for compliance discrepancies."
@@ -302,7 +319,6 @@
       "gh_license": "MIT-0",
       "cncf_status": null,
       "tags": [
-        "[COMMUNITY-TOOL]",
         "[EMERGING]"
       ],
       "summary": "An AWS-backed auditing analyzer designed to inspect CloudFormation and Terraform designs against the AWS Well-Architected standard. Evaluates infrastructure-as-code deployments for security vulnerabilities and reliability issues before runtime provisioning."
@@ -684,34 +700,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Analyzes five primary use cases of Internal Developer Platforms (IDPs). Highlights automated environment provisioning, self-service continuous delivery pipelines, unified application configuration, access management, and infrastructure observability to optimize the developer experience."
-    },
-    {
-      "title": "Terraform 2.0 in Practice: Using AI to Generate Infrastructure as Code",
-      "url": "https://markaicode.com/terraform-ai-infrastructure-as-code",
-      "year": "2024",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]",
-        "[LLM]"
-      ],
-      "summary": "Examines workflow improvements, automated code validation, and prompt-to-infrastructure engineering using modern LLM integrations in Terraform development lifecycles."
-    },
-    {
-      "title": "awstrainingwithjagan.com: Comprehensive Comparison of Top Infrastructure as Code (IaC) Tools",
-      "url": "https://awstrainingwithjagan.com/infrastructure-as-code-tool-comparison",
-      "year": "2023",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]",
-        "[DRP-RESILIENCE]"
-      ],
-      "summary": "Provides a comprehensive matrix of top IaC frameworks. Evaluates learning curves, multi-cloud capabilities, configuration language types (YAML, JSON, DSL, or general-purpose languages), and drift remediation mechanisms."
     }
   ]
 }

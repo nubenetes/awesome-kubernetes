@@ -14,7 +14,7 @@
     "[CACHING]",
     "[CDN]",
     "[EDGE-COMPUTING]",
-    "[EMERGING]"
+    "[GUIDE]"
   ],
   "resources": [
     {
@@ -55,7 +55,6 @@
         "[CACHING]",
         "[CDN]",
         "[EDGE-COMPUTING]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[PINGORA]",
         "[RUST]"
@@ -110,7 +109,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[COMMUNITY-TOOL]",
         "[LEGACY]"
       ],
       "summary": "A specialized Kubernetes Operator developed by IBM to deploy, manage, and scale Varnish Cache setups natively within container orchestrators. Although useful for cloud-native setups, in 2026 it faces stiff competition from service meshes offering in-built caching proxies."

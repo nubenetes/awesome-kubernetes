@@ -93,7 +93,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[GUIDE]",
         "[LEGACY]"
       ],
@@ -108,7 +107,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[GUIDE]",
         "[LEGACY]"
       ],
@@ -124,7 +122,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
         "[SERVERLESS]"
       ],
       "summary": "This forward-looking piece explores the evolution of cloud-native infrastructure beyond raw Kubernetes orchestration, examining serverless containers, managed platforms, and developer experience layers. It discusses the operational burden placed on developers when managing complex cluster primitives directly. The architectural trend emphasizes abstracting infrastructure details through platforms like Knative, Vercel, and internal developer platforms (IDPs). It helps architects plan long-term platform engineering roadmaps."
@@ -310,7 +307,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[ENTERPRISE-STABLE]",
         "[LEGACY]"
       ],
       "summary": "Details the strategy of Deloitte's EMEA Center of Excellence for enterprise application modernization. Explains how consulting frameworks assess legacy codebases, evaluate migration paths, and apply cloud-native solutions to modernize large-scale systems."
@@ -390,7 +386,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[ENTERPRISE-STABLE]",
         "[HYPERVISOR]",
         "[LEGACY]"
       ],
@@ -431,7 +426,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[ENTERPRISE-STABLE]",
         "[LEGACY]"
       ],
       "summary": "Identifies scenarios where containerization introduces unnecessary complexity without providing distinct technical or operational benefits. Analyzes drawbacks for monoliths, GUI-heavy desktop programs, static legacy systems, or performance-critical processes requiring bare-metal host communication."
@@ -445,7 +439,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[ENTERPRISE-STABLE]",
         "[LEGACY]"
       ],
       "summary": "Identifies common organizational and architectural pitfalls encountered during cloud-native migrations, such as lifting-and-shifting legacy patterns directly into containers. Stresses the necessity of cultivating a DevOps culture, standardizing platforms, and focusing on cloud-native application patterns."
@@ -524,7 +517,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[ENTERPRISE-STABLE]",
         "[LEGACY]"
       ],
       "summary": "A programmatic playbook detailing the methodologies of migrating legacy infrastructure into public or hybrid cloud topologies. It maps the standard 'R' migration frameworks (Rehost, Replatform, Refactor, etc.), evaluating execution risks, database cutover strategies, and cost-modeling paradigms."
@@ -552,7 +544,6 @@
       "cncf_status": null,
       "tags": [
         "[EBPF]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Outlines five major architectural developments in cloud-native technology, highlighting eBPF-powered networking, WebAssembly (Wasm) runtime integration, and GitOps-centric deployment. Serves as a useful compass for aligning next-generation enterprise platforms with emerging standards."

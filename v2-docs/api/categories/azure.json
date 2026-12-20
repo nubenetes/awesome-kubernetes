@@ -9,8 +9,8 @@
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[DE FACTO STANDARD]",
-    "[ENTERPRISE-STABLE]",
     "[GUIDE]",
+    "[ENTERPRISE-STABLE]",
     "[LEGACY]",
     "[EMERGING]",
     "[DRP-RESILIENCE]",
@@ -29,7 +29,6 @@
         "[AI]",
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[MCP]"
       ],
       "summary": "Curator Insight: Open-source multi-language SDK and runtime (Python and .NET) by Microsoft that unifies Semantic Kernel and AutoGen into a single enterprise foundation. Live Grounding: Enables multi-agent orchestration, deterministic graph workflows, and native Model Context Protocol (MCP) tool execution across both self-hosted Kubernetes clusters and Azure AI Foundry Agent Service."
@@ -59,7 +58,6 @@
         "[AI]",
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[MCP]"
       ],
       "summary": "Curator Insight: Fully managed enterprise runtime for building, deploying, and scaling stateful multi-agent workflows on Azure. Live Grounding: Provides server-side thread and memory persistence, native Model Context Protocol (MCP) tool invocation, isolated code interpreter sandboxes, OpenTelemetry distributed tracing, and Microsoft Entra Agent ID security without requiring custom Kubernetes state orchestration."
@@ -76,7 +74,6 @@
         "[AI]",
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[MCP]"
       ],
@@ -93,7 +90,6 @@
       "tags": [
         "[AZURE]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[IAC]",
         "[TERRAFORM]"
       ],
@@ -182,7 +178,6 @@
         "[AI]",
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[LLM]",
         "[MCP]"
       ],
@@ -340,8 +335,7 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]"
+        "[DE FACTO STANDARD]"
       ],
       "summary": "Azure Virtual Network Manager (AVNM) introduces general availability for its comprehensive topology view, simplifying large-scale multi-region network management and mesh connectivity visualization. It allows cloud architects to centrally define, configure, and monitor security rules and network groups across hundreds of subscriptions. The architectural benefit is reduced operational toil in complex enterprise hub-and-spoke topologies. It serves as a foundational networking layer for hybrid cloud and distributed microservice environments."
     },
@@ -354,8 +348,7 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]"
+        "[DE FACTO STANDARD]"
       ],
       "summary": "Azure Bastion native client support enables secure RDP and SSH connectivity directly from local administrative terminals using native client applications rather than web browsers. This feature streamlines developer workflows while maintaining zero-standing-privilege posture and eliminating public IP exposure on virtual machines. Architectural trade-offs include client-side configuration requirements versus enhanced interactive tunneling performance. It functions as an essential component for secure cloud-native operational management and administrative auditing."
     },
@@ -368,8 +361,7 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]"
+        "[DE FACTO STANDARD]"
       ],
       "summary": "Azure Cross-Region Load Balancer provides low-latency, highly available regional redundancy for mission-critical cloud applications spanning multiple geographic zones. It operates at Layer 4, ensuring rapid failover and optimal routing across regional backends without application-layer overhead. Architectural trade-offs include increased routing complexity versus maximum fault domain isolation. It is vital for resilient, globally distributed Kubernetes and microservices architectures requiring multi-region disaster recovery."
     },
@@ -395,7 +387,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[GUIDE]",
         "[LEGACY]"
       ],
@@ -428,8 +419,6 @@
         "[AKS]",
         "[AZURE]",
         "[CLOUD-AI]",
-        "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[KUBERNETES]",
         "[LEGACY]"
@@ -448,7 +437,6 @@
         "[AI]",
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[LLM]"
       ],
       "summary": "Curator Insight: Flagship production reference architecture for building grounded enterprise RAG and agentic search applications on Azure AI Foundry. Live Grounding: Combines Azure AI Search hybrid vector/semantic ranking, Microsoft Entra ID RBAC document-level security, and containerized deployment templates for Azure Kubernetes Service (AKS) and Azure Container Apps."
@@ -515,7 +503,6 @@
       "gh_license": "MIT",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "Crucial update tracker for the Azure Landing Zones (ALZ) Enterprise-Scale repository. Outlines migration frameworks and monitoring recommendations as the platform deprecates legacy Log Analytics agents in favor of Azure Monitor Agent (AMA). A vital reference for maintaining compliant enterprise monitoring architecture."
@@ -557,8 +544,6 @@
       "tags": [
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
-        "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[LLM]",
         "[MLOPS]"

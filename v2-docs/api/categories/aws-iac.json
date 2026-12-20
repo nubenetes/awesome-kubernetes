@@ -9,10 +9,10 @@
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[GUIDE]",
-    "[EMERGING]",
     "[ENTERPRISE-STABLE]",
     "[AGENT-SKILLS]",
     "[AWS]",
+    "[EMERGING]",
     "[IAC]",
     "[LEGACY]"
   ],
@@ -26,7 +26,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Former2 is an industry-standard open-source browser utility that imports active AWS configurations and outputs valid CloudFormation, Terraform, or AWS CDK structures. Running client-side to protect credentials, it simplifies migrating manually provisioned resources into structured Git repositories."
@@ -42,7 +41,6 @@
       "tags": [
         "[AGENT-SKILLS]",
         "[AWS]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[IAC]",
         "[TERRAFORM]"

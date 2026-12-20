@@ -12,9 +12,9 @@
     "[ENTERPRISE-STABLE]",
     "[DE FACTO STANDARD]",
     "[LEGACY]",
-    "[EMERGING]",
     "[DRP-RESILIENCE]",
-    "[CASE STUDY]"
+    "[CASE STUDY]",
+    "[EMERGING]"
   ],
   "resources": [
     {
@@ -79,7 +79,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Curator Insight frames SQLBoiler as a database-first generator tool producing type-safe Go ORM code from database schemas. Live Grounding confirms its widespread production usage where performance and strict static typing are preferred over runtime-reflective ORMs like GORM."
@@ -106,7 +105,6 @@
       "gh_license": "MIT",
       "cncf_status": null,
       "tags": [
-        "[COMMUNITY-TOOL]",
         "[GUIDE]",
         "[LEGACY]"
       ],
@@ -253,7 +251,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]"
       ],
       "summary": "Comprehensive handbook detailing memory layout, profiling, and concurrency semantics of Go. Features visual diagrams and deep-dives into mechanical sympathy concepts for high-performance engineering."
@@ -267,7 +264,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "A high-density Go reference database. It details Go core syntaxes, standard library definitions, channels, interface rules, and concurrency patterns to accelerate systems-level software development."
@@ -360,7 +356,6 @@
       "gh_license": "MIT",
       "cncf_status": null,
       "tags": [
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[LEGACY]"
       ],
@@ -388,7 +383,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[COMMUNITY-TOOL]",
         "[GUIDE]",
         "[LEGACY]"
       ],
@@ -481,7 +475,6 @@
       "gh_license": "BSD-3-Clause",
       "cncf_status": null,
       "tags": [
-        "[COMMUNITY-TOOL]",
         "[LEGACY]"
       ],
       "summary": "A diagnostic tool that visualizes Go test execution profiles as tracer outputs. Note: This tool is currently inactive (unmaintained for >4 years) but provides key architectural insights into test tracing."
@@ -521,8 +514,6 @@
       "gh_license": "MIT",
       "cncf_status": null,
       "tags": [
-        "[COMMUNITY-TOOL]",
-        "[EMERGING]",
         "[LEGACY]"
       ],
       "summary": "A lightweight web framework designed to simplify microservices development in Go. Features automated dependency injection and routing, though development has cooled in favor of active community-driven alternatives."

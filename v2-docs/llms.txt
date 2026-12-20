@@ -6,7 +6,7 @@
 
 - [The 2026 Vision (Home)](https://nubenetes.com/): High-density entry point with Trending Now, Label Heatmap, and ecosystem overview.
 - [Visual Architecture Blueprints Gallery (/blueprints/)](https://nubenetes.com/blueprints/): Filterable visual gallery of all 75 original Cloud Native, AI, Sovereign Cloud, and Platform Engineering vector SVG diagrams.
-- [Agentic Video Hub (/videos/)](https://nubenetes.com/videos/): 62 curated `@nubenetes` NotebookLM video/podcast playlists across AI Agents, Kubernetes, eBPF, DevSecOps, and IaC + Official Cloud Vendor Video Courses (including Microsoft Learn's 36-episode AKS for IT Admins hands-on series).
+- [Agentic Video Hub (/videos/)](https://nubenetes.com/videos/): 63 curated `@nubenetes` NotebookLM video/podcast playlists across AI Agents, Kubernetes, eBPF, DevSecOps, and IaC + Official Cloud Vendor Video Courses (including Microsoft Learn's 36-episode AKS for IT Admins hands-on series).
 - [Full Curated Corpus (llms-full.txt)](https://nubenetes.com/llms-full.txt): Single-file extended markdown digest of the 75 architecture blueprints plus top 300 flagship resources.
 - [Static JSON Catalog (/api/index.json)](https://nubenetes.com/api/index.json): Machine-readable OKF v0.3 JSON index of all categories, plus partitioned `/api/blueprints.json` and `/api/categories/<slug>.json` endpoints.
 - [Full Topic Map](https://nubenetes.com/topic-map/): Complete directory of all curated Cloud Native and AI categories.
@@ -31,8 +31,6 @@
 - [MLOps](https://nubenetes.com/mlops/)
 
 ### Architectural Foundations
-- [Infrastructure As Code](https://nubenetes.com/Infrastructure as Code/)
-- [Security And Compliance](https://nubenetes.com/Security and Compliance/)
 - [About](https://nubenetes.com/about/)
 - [Cheatsheets](https://nubenetes.com/cheatsheets/)
 - [Cloud Architecture Diagrams](https://nubenetes.com/cloud-arch-diagrams/)

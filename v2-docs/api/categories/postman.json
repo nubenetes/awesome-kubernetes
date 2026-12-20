@@ -11,7 +11,6 @@
     "[GUIDE]",
     "[DE FACTO STANDARD]",
     "[CASE STUDY]",
-    "[EMERGING]",
     "[ENTERPRISE-STABLE]"
   ],
   "resources": [
@@ -50,7 +49,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "The official Postman engineering blog highlighting modern practices in API design, automated testing, mocking, and API-first architectures. Contains high-depth articles on security, governance, and integrating API testing into global pipelines. Offers valuable insights into cross-team API collaboration."
