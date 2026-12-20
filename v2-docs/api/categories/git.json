@@ -153,20 +153,6 @@
       "summary": "Details GitHub's transition away from legacy basic password authentication for Git operations. Highlights security compliance frameworks, token creation protocols (fine-grained vs. classic), SSH key strategies, and automated credential manager operations."
     },
     {
-      "title": "lucidrains/PaLM-rlhf-pytorch",
-      "url": "https://github.com/lucidrains/PaLM-rlhf-pytorch",
-      "year": "2023",
-      "stars": 5,
-      "gh_stars": 7863,
-      "gh_license": "MIT",
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]",
-        "[LLM]"
-      ],
-      "summary": "An open-source PyTorch implementation combining the PaLM architecture with Reinforcement Learning from Human Feedback (RLHF). Crucial blueprint for organizations aiming to construct and fine-tune private, self-hosted LLM engines for internal code synthesis."
-    },
-    {
       "title": "git-lfs/git-lfs: Git Large File Storage",
       "url": "https://github.com/git-lfs/git-lfs",
       "year": "2024",
@@ -257,6 +243,20 @@
         "[DE FACTO STANDARD]"
       ],
       "summary": "Git Credential Manager is a secure, cross-platform helper that simplifies multi-factor authentication for hosts like GitHub, GitLab, and Azure DevOps. It securely stores credentials in platform-native keychains, abstracting token lifecycle management away from developers."
+    },
+    {
+      "title": "lucidrains/PaLM-rlhf-pytorch",
+      "url": "https://github.com/lucidrains/PaLM-rlhf-pytorch",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 7863,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[LLM]"
+      ],
+      "summary": "An open-source PyTorch implementation combining the PaLM architecture with Reinforcement Learning from Human Feedback (RLHF). Crucial blueprint for organizations aiming to construct and fine-tune private, self-hosted LLM engines for internal code synthesis."
     },
     {
       "title": "GitHub Flow",
