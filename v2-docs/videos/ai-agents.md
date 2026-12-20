@@ -26,16 +26,16 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
 ## Microsoft Azure SRE Agent
 
-??? note "🎬 Azure SRE Agent: Enterprise Operations, Security, MCP & FinOps (€) — 19-Part Masterclass"
+??? note "🎬 Azure SRE Agent: Enterprise Operations, Security, MCP & FinOps (€) — 30-Part Masterclass"
     !!! info "Architectural Summary"
-        19-part English architectural and business masterclass (6 deep dives + 1 Deep Dive Podcast + 12 Technical Shorts) covering Azure SRE Agent: executive ROI, 3 operating patterns, Review vs. Autonomous modes, Retained Operational Memory, micro-VM sandbox & VNet security, 5 extensibility primitives (Plugins, Subagents, Python, MCP, Hooks), Bicep IaC, Teams @mentions, AWS/GCP multicloud, and EUR AAU FinOps.
+        30-part architectural and business masterclass (8 deep dives + 4 Deep Dive Podcasts EN/ES + 18 Technical Shorts) covering Azure SRE Agent: executive ROI, 3 operating patterns, Review vs. Autonomous modes, Retained Operational Memory, micro-VM sandbox & VNet security, 5 extensibility primitives (Plugins, Subagents, Python, MCP, Hooks), Bicep IaC, Teams @mentions, AWS/GCP multicloud, the FinOps Plugin (18-section Dashboard, Decision Briefing, 7 slash commands, ARM MCP, read-only guardrails), and EUR AAU FinOps.
 
     <center markdown="1">
 
     <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLRghby2v9o6Q" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLRghby2v9o6Q" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
       <div class="video-lazy-playlist-poster">
         <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
-        <div class="video-lazy-playlist-title">Azure SRE Agent: Enterprise Operations, Security, MCP & FinOps (€) — 19-Part Masterclass</div>
+        <div class="video-lazy-playlist-title">Azure SRE Agent: Enterprise Operations, Security, MCP & FinOps (€) — 30-Part Masterclass</div>
         <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
       </div>
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">

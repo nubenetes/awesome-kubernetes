@@ -425,16 +425,16 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 </div>
 <div class="video-spotlight-card">
-<a href="/videos/#enterprise-ai-agents-agentic-sre" class="video-spotlight-card__media" title="Open Azure SRE Agent: Enterprise Operations, Security, MCP &amp; FinOps (€) — 19-Part Masterclass in Video Hub">
-<img src="https://i.ytimg.com/vi/jeUSgFSKvmc/hqdefault.jpg" alt="Azure SRE Agent: Enterprise Operations, Security, MCP &amp; FinOps (€) — 19-Part Masterclass" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
+<a href="/videos/#enterprise-ai-agents-agentic-sre" class="video-spotlight-card__media" title="Open Azure SRE Agent: Enterprise Operations, Security, MCP &amp; FinOps (€) — 30-Part Masterclass in Video Hub">
+<img src="https://i.ytimg.com/vi/jeUSgFSKvmc/hqdefault.jpg" alt="Azure SRE Agent: Enterprise Operations, Security, MCP &amp; FinOps (€) — 30-Part Masterclass" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
 <span class="video-spotlight-card__badge">📌 LAUNCH · AZURE SRE AGENT</span>
 <span class="video-spotlight-card__lang">EN</span>
 <span class="video-spotlight-card__play" aria-hidden="true">▶ Open Course</span>
 </a>
 <div class="video-spotlight-card__body">
-<div class="video-spotlight-card__meta">AI Agents and MCP · 2026 · Azure SRE Agent · 19-Part Masterclass</div>
-<div class="video-spotlight-card__title"><a href="/videos/#enterprise-ai-agents-agentic-sre">Azure SRE Agent: Enterprise Operations, Security, MCP &amp; FinOps (€) — 19-Part Masterclass</a></div>
-<p class="video-spotlight-card__summary">19-part English architectural and business masterclass (6 deep dives + 1 Deep Dive Podcast + 12 Technical Shorts) covering Azure SRE Agent: executive ROI, 3…</p>
+<div class="video-spotlight-card__meta">AI Agents and MCP · 2026 · Azure SRE Agent · 30-Part Masterclass</div>
+<div class="video-spotlight-card__title"><a href="/videos/#enterprise-ai-agents-agentic-sre">Azure SRE Agent: Enterprise Operations, Security, MCP &amp; FinOps (€) — 30-Part Masterclass</a></div>
+<p class="video-spotlight-card__summary">30-part architectural and business masterclass (8 deep dives + 4 Deep Dive Podcasts EN/ES + 18 Technical Shorts) covering Azure SRE Agent: executive ROI, 3…</p>
 <div class="video-spotlight-card__actions">
 <a href="/videos/#enterprise-ai-agents-agentic-sre" class="video-spotlight-card__cta">▶ Open in Video Hub</a>
 <a href="https://www.youtube.com/playlist?list=PLRghby2v9o6Q" class="video-spotlight-card__yt" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
@@ -644,8 +644,8 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <label for="media-tab-deepdives" class="video-media-tabs__pill video-media-tabs__pill--deepdives">🎬 Nubenetes Deep Dives <span class="video-media-tabs__count">20</span></label>
 </div>
 <div class="video-media-tabs__actions">
-<a href="https://www.youtube.com/playlist?list=PLBMAtCXWYfZA" target="_blank" rel="noopener noreferrer" class="video-media-tabs__action video-media-tabs__action--podcasts">🎧 EN Playlist (21) ↗</a>
-<a href="https://www.youtube.com/playlist?list=PLB-3xSV3dAoU" target="_blank" rel="noopener noreferrer" class="video-media-tabs__action video-media-tabs__action--podcasts">🇪🇸 ES Playlist (23) ↗</a>
+<a href="https://www.youtube.com/playlist?list=PLBMAtCXWYfZA" target="_blank" rel="noopener noreferrer" class="video-media-tabs__action video-media-tabs__action--podcasts">🎧 EN Playlist (22) ↗</a>
+<a href="https://www.youtube.com/playlist?list=PLB-3xSV3dAoU" target="_blank" rel="noopener noreferrer" class="video-media-tabs__action video-media-tabs__action--podcasts">🇪🇸 ES Playlist (24) ↗</a>
 <a href="/videos/" class="video-media-tabs__action video-media-tabs__action--deepdives">🎥 All Video Tracks →</a>
 </div>
 </div>
@@ -3765,7 +3765,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 ### AIOps Blueprint: Microsoft Azure SRE Agent for Autonomous Incident Triage and Governed Cloud Operations
 
 !!! info "One Context-Aware Thread Across Observability, Deployments &amp; Incident Platforms — Governed by Allow/Ask/Deny &amp; Review Mode"
-    **[Microsoft Azure SRE Agent](https://learn.microsoft.com/en-us/azure/sre-agent/overview)** unifies telemetry querying, deployment correlation, root-cause synthesis, and mitigation inside one investigation thread — spanning **3 operating patterns**, **5 zero-code extension points**, **[retained operational memory](https://learn.microsoft.com/en-us/azure/sre-agent/memory)**, and **VNet / Managed Identity / RBAC / Bicep** governance. Expand below or read the complete policy baseline and multi-cloud matrix in [Monitoring and Observability](monitoring.md#architectural-blueprint-microsoft-azure-sre-agent-for-autonomous-cloud-operations-and-governed-incident-response), or watch the [20-Part Video Masterclass (YouTube Playlist)](https://www.youtube.com/playlist?list=PLRghby2v9o6Q), [23-Min Podcast (EN)](https://www.youtube.com/watch?v=p9GtEUdZAh8&list=PLBMAtCXWYfZA), [19-Min Podcast (ES)](https://www.youtube.com/watch?v=67CqvhXG0q4&list=PLB-3xSV3dAoU), and [Nubenetes Video Hub](/videos/#enterprise-ai-agents-agentic-sre).
+    **[Microsoft Azure SRE Agent](https://learn.microsoft.com/en-us/azure/sre-agent/overview)** unifies telemetry querying, deployment correlation, root-cause synthesis, and mitigation inside one investigation thread — spanning **3 operating patterns**, **5 zero-code extension points**, **[retained operational memory](https://learn.microsoft.com/en-us/azure/sre-agent/memory)**, and **VNet / Managed Identity / RBAC / Bicep** governance. Expand below or read the complete policy baseline and multi-cloud matrix in [Monitoring and Observability](monitoring.md#architectural-blueprint-microsoft-azure-sre-agent-for-autonomous-cloud-operations-and-governed-incident-response), or watch the [30-Part Video Masterclass (YouTube Playlist)](https://www.youtube.com/playlist?list=PLRghby2v9o6Q), [FinOps Plugin Podcast (EN)](https://www.youtube.com/watch?v=fLuAhoLzc-U&list=PLBMAtCXWYfZA), [FinOps Plugin Podcast (ES)](https://www.youtube.com/watch?v=mVFWXW3cwlw&list=PLB-3xSV3dAoU), [23-Min Overview Podcast (EN)](https://www.youtube.com/watch?v=p9GtEUdZAh8&list=PLBMAtCXWYfZA), [19-Min Overview Podcast (ES)](https://www.youtube.com/watch?v=67CqvhXG0q4&list=PLB-3xSV3dAoU), and [Nubenetes Video Hub](/videos/#enterprise-ai-agents-agentic-sre).
 
 <div class="devops-stack-showcase" markdown="1">
   <div class="devops-stack-toolbar" markdown="1">
@@ -3774,14 +3774,14 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
   <div class="devops-stack-actions" markdown="1">
 
-[🔍 Full-Page Diagram ↗](images/nubenetes_azure_sre_agent_aiops_architecture.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [📺 20-Video Playlist ↗](https://www.youtube.com/playlist?list=PLRghby2v9o6Q){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [🎙️ 23-Min Podcast (EN) ↗](https://www.youtube.com/watch?v=p9GtEUdZAh8&list=PLBMAtCXWYfZA){: .devops-stack-fullscreen .devops-stack-fullscreen--podcast target="_blank" rel="noopener noreferrer" } [🎙️ 19-Min Podcast (ES) ↗](https://www.youtube.com/watch?v=67CqvhXG0q4&list=PLB-3xSV3dAoU){: .devops-stack-fullscreen .devops-stack-fullscreen--podcast target="_blank" rel="noopener noreferrer" } [🎥 Video Hub Track →](/videos/#enterprise-ai-agents-agentic-sre){: .devops-stack-fullscreen }
+[🔍 Full-Page Diagram ↗](images/nubenetes_azure_sre_agent_aiops_architecture.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [📺 30-Video Playlist ↗](https://www.youtube.com/playlist?list=PLRghby2v9o6Q){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [🎙️ FinOps Podcast (EN) ↗](https://www.youtube.com/watch?v=fLuAhoLzc-U&list=PLBMAtCXWYfZA){: .devops-stack-fullscreen .devops-stack-fullscreen--podcast target="_blank" rel="noopener noreferrer" } [🎙️ FinOps Podcast (ES) ↗](https://www.youtube.com/watch?v=mVFWXW3cwlw&list=PLB-3xSV3dAoU){: .devops-stack-fullscreen .devops-stack-fullscreen--podcast target="_blank" rel="noopener noreferrer" } [🎥 Video Hub Track →](/videos/#enterprise-ai-agents-agentic-sre){: .devops-stack-fullscreen }
 
   </div>
   </div>
   <div class="devops-stack-guide" markdown="1">
 
 <details class="devops-stack-details" markdown="1">
-<summary class="devops-stack-summary">🤖 Expand Microsoft Azure SRE Agent AIOps &amp; Governed Incident Response Blueprint (20-Part Playlist incl. EN/ES Podcasts)</summary>
+<summary class="devops-stack-summary">🤖 Expand Microsoft Azure SRE Agent AIOps &amp; Governed Incident Response Blueprint (30-Part Playlist incl. FinOps Plugin &amp; EN/ES Podcasts)</summary>
 
 <div class="devops-stack-visual" markdown="1">
 
@@ -3795,7 +3795,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 <p class="devops-stack-caption" markdown="1">
 
-🎙️ Click the cover to play the **23-Min Podcast (EN)** · [**19-Min Podcast (ES)** ↗](https://www.youtube.com/watch?v=67CqvhXG0q4&list=PLB-3xSV3dAoU) · 📺 [**20-Part Video Masterclass** ↗](https://www.youtube.com/playlist?list=PLRghby2v9o6Q) · 🎥 [**Video Hub** →](/videos/#enterprise-ai-agents-agentic-sre)
+🎙️ Click the cover to play the **23-Min Podcast (EN)** · [**FinOps Plugin Podcast (EN)** ↗](https://www.youtube.com/watch?v=fLuAhoLzc-U&list=PLBMAtCXWYfZA) · [**FinOps Plugin Podcast (ES)** ↗](https://www.youtube.com/watch?v=mVFWXW3cwlw&list=PLB-3xSV3dAoU) · 📺 [**30-Part Video Masterclass** ↗](https://www.youtube.com/playlist?list=PLRghby2v9o6Q) · 🎥 [**Video Hub** →](/videos/#enterprise-ai-agents-agentic-sre)
 
 </p>
 
@@ -3807,7 +3807,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
     - Connects Azure Monitor, App Insights, Log Analytics, PagerDuty, ServiceNow, GitHub, Azure DevOps, Teams, SharePoint, and Confluence without custom integration boilerplate.
 3. **Enterprise Governance &amp; Rollout Pitfall ([Run Modes](https://learn.microsoft.com/en-us/azure/sre-agent/run-modes), [Tool Policies](https://learn.microsoft.com/en-us/azure/sre-agent/tool-access-policies), [Bicep IaC](https://learn.microsoft.com/en-us/azure/sre-agent/deploy-iac))**: Always lock tool actions into explicit `allow`/`ask`/`deny` buckets, bind VNet + Managed Identity via Bicep, and validate thoroughly in **`Review` mode** before enabling autonomous workflows.
 
-👉 [**Explore the full Azure SRE Agent blueprint, YAML policy &amp; multi-cloud AIOps table in Monitoring →**](monitoring.md#architectural-blueprint-microsoft-azure-sre-agent-for-autonomous-cloud-operations-and-governed-incident-response) · [📺 **20-Part YouTube Masterclass (PLRghby2v9o6Q)** ↗](https://www.youtube.com/playlist?list=PLRghby2v9o6Q) · [🎙️ **23-Min Podcast (EN)** ↗](https://www.youtube.com/watch?v=p9GtEUdZAh8&list=PLBMAtCXWYfZA) · [🎙️ **19-Min Podcast (ES)** ↗](https://www.youtube.com/watch?v=67CqvhXG0q4&list=PLB-3xSV3dAoU) · [🎥 **Nubenetes Video Hub** →](/videos/#enterprise-ai-agents-agentic-sre)
+👉 [**Explore the full Azure SRE Agent blueprint, YAML policy &amp; multi-cloud AIOps table in Monitoring →**](monitoring.md#architectural-blueprint-microsoft-azure-sre-agent-for-autonomous-cloud-operations-and-governed-incident-response) · [📺 **30-Part YouTube Masterclass (PLRghby2v9o6Q)** ↗](https://www.youtube.com/playlist?list=PLRghby2v9o6Q) · [🎙️ **FinOps Podcast (EN)** ↗](https://www.youtube.com/watch?v=fLuAhoLzc-U&list=PLBMAtCXWYfZA) · [🎙️ **FinOps Podcast (ES)** ↗](https://www.youtube.com/watch?v=mVFWXW3cwlw&list=PLB-3xSV3dAoU) · [🎥 **Nubenetes Video Hub** →](/videos/#enterprise-ai-agents-agentic-sre)
 
 </details>
 
