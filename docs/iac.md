@@ -27,6 +27,14 @@
 
 > **2026+ Nubenetes Architectural Blueprint — IaC Control Planes (`Terraform / OpenTofu` vs. `Crossplane` vs. `Kro / ACK / ASO`)**: Combine **Terraform / OpenTofu** push-based CI/CD gates for **Day-0 foundations** (accounts, VPCs, IAM, clusters) with **[Crossplane (`CNCF Graduated`)](https://www.cncf.io/projects/crossplane/)** or **`Kro` + `ACK` / `ASO`** continuous Kubernetes reconciliation for **Day-2 self-service** app infrastructure. Explore the **[V2 IaC Control Planes Matrix](/iac/#architectural-blueprint-iac-provisioning-control-planes-terraform-and-opentofu-vs-crossplane-vs-kro-ack-and-aso)**.
 
+<center markdown="1">
+
+[![AI Agents Writing IaC: Do Engineers Still Need to Understand Bicep, Terraform and Multi-Cloud IaC? by Nubenetes](images/nubenetes_ai_agents_writing_iac_comprehension_bicep_terraform.svg)](images/nubenetes_ai_agents_writing_iac_comprehension_bicep_terraform.svg)
+
+</center>
+
+> **Architectural Blueprint — AI Agents Writing IaC (Bicep, Terraform and Multi-Cloud IaC Comprehension)**: Let AI coding agents draft repetitive boilerplate and migrations, but **never offload architectural comprehension, critique, or production sign-off** across **[Azure Bicep](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/overview)** (`what-if`, `Deployment Stacks`), **[Terraform](https://developer.hashicorp.com/terraform/language/tests)** / **[OpenTofu](https://opentofu.org/docs/)** (`.tfplan`, `moved {}`), **[Pulumi](https://www.pulumi.com/docs/iac/guides/testing/)**, **[Crossplane](https://docs.crossplane.io/latest/)**, or CloudFormation. Explore the **[V2 AI-Authored IaC Matrix and PR Gate YAML](/iac/#architectural-blueprint-ai-agents-writing-iac-do-engineers-still-need-to-understand-bicep-terraform-and-multi-cloud-iac)**.
+
   - [Platform Engineering Guide - 5 Key Use Cases of Internal Developer Platforms](https://www.techworld-with-nana.com/post/platform-engineering-guide) - *(Related to devops topic)*
 
 - [stackoverflow.blog: Infrastructure as code: Create and configure infrastructure elements in seconds](https://stackoverflow.blog/2021/03/08/infrastructure-as-code-create-and-configure-infrastructure-elements-in-seconds) IaC allows developers to supply IT environments with multiple lines of code and can be deployed in a matter of minutes (in contrast to manual infrastructure, which can take hours if not days to be deployed).
