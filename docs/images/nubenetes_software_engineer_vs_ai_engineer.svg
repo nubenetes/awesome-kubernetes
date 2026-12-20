@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
   <title id="title">Software Engineer vs. AI Engineer — Deterministic Code vs. Probabilistic Systems</title>
-  <desc id="desc">Nubenetes Visual Architecture Blueprint #76 comparing Software Engineers and AI Engineers across their 75% shared engineering core, probabilistic failure modes, evals and guardrails, seniority compensation premium (+6% Entry to +19% Staff), and the 4-role PhD boundary strip.</desc>
+  <desc id="desc">Nubenetes Visual Architecture Blueprint #76 comparing Software Engineers and AI Engineers across their 75% shared engineering core, probabilistic failure modes, evals and guardrails, seniority compensation premium (+6% Entry to +19% Staff), and the 5-role PhD boundary strip including DevOps / SRE (AI Platform &amp; AgentOps).</desc>
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#090E1A"/>
@@ -249,8 +249,8 @@
   <!-- Justification Callout -->
   <rect x="56" y="810" width="704" height="49" rx="9" fill="#131C31" stroke="#FBBF24" stroke-opacity="0.45" stroke-width="1"/>
   <text x="72" y="831" fill="#FCD34D" font-size="11.5" font-weight="700">Economic Driver:</text>
-  <text x="172" y="831" fill="#E2E8F0" font-size="11.5">Commoditized prompt wrappers compress entry-level pay; acute scarcity of</text>
-  <text x="72" y="849" fill="#CBD5E1" font-size="11.5">Staff systems design × probabilistic reliability, security &amp; token FinOps multiplies senior compensation.</text>
+  <text x="172" y="831" fill="#E2E8F0" font-size="11.5">Commoditized prompt wrappers compress entry-level pay; acute scarcity of Staff</text>
+  <text x="72" y="849" fill="#CBD5E1" font-size="11.5">SWE &amp; DevOps/SRE systems design × probabilistic reliability, security &amp; token FinOps (€) multiplies pay.</text>
 
   <!-- RIGHT PANEL: Production Verification & Risk Gate (x=812..1564, w=752, h=315) -->
   <rect x="812" y="560" width="752" height="315" rx="14" fill="#0F172A" stroke="#34D399" stroke-width="1.5"/>
@@ -322,52 +322,62 @@
   <text x="1188" y="845" text-anchor="middle" fill="#CBD5E1" font-size="11.5"><tspan font-weight="700" fill="#FDE68A">Key Rule:</tspan> Unit tests still run — but Evals + Guardrails + Online Traces close the non-deterministic quality gap.</text>
 
   <!-- =================================================================== -->
-  <!-- BAND 4: PHD MYTH & 4-ROLE CAREER BOUNDARY STRIP (y=895..1078)       -->
+  <!-- BAND 4: PHD MYTH & 5-ROLE CAREER BOUNDARY STRIP (y=895..1078)       -->
   <!-- =================================================================== -->
   <rect x="36" y="895" width="1528" height="182" rx="14" fill="#0F172A" stroke="#FB7185" stroke-width="1.4"/>
   <rect x="36" y="895" width="1528" height="38" rx="14" fill="#2A121C"/>
   <rect x="36" y="918" width="1528" height="15" fill="#2A121C"/>
   <line x1="36" y1="933" x2="1564" y2="933" stroke="#FB7185" stroke-width="1" opacity="0.45"/>
-  <text x="58" y="920" fill="#FDA4AF" font-size="14.5" font-weight="800">Debunking the PhD Myth — 4-Role Career &amp; Architecture Spectrum</text>
-  <text x="1542" y="920" text-anchor="end" fill="#FECDD3" font-size="11.5" font-weight="600">Product / Systems Engineering  ←→  Frontier Research</text>
+  <text x="58" y="920" fill="#FDA4AF" font-size="14.5" font-weight="800">Debunking the PhD Myth — 5-Role Career &amp; Architecture Spectrum (Incl. DevOps / SRE)</text>
+  <text x="1542" y="920" text-anchor="end" fill="#FECDD3" font-size="11.5" font-weight="600">Product / Systems / Platform Ops  ←→  Frontier Research</text>
 
-  <!-- Role 1: Software Engineer -->
-  <rect x="58" y="948" width="336" height="112" rx="10" fill="#131C31" stroke="#38BDF8" stroke-width="1.4"/>
-  <text x="76" y="974" fill="#38BDF8" font-size="14.5" font-weight="800">1. Software Engineer</text>
-  <text x="76" y="996" fill="#E2E8F0" font-size="11.8">Deterministic products, APIs &amp; systems</text>
-  <text x="76" y="1015" fill="#94A3B8" font-size="11.2">Unit/integration tests · Classic SLOs</text>
-  <rect x="76" y="1026" width="112" height="22" rx="11" fill="#0C4A6E"/>
-  <text x="132" y="1041" text-anchor="middle" fill="#E0F2FE" font-size="10.5" font-weight="700">NO PhD NEEDED</text>
+  <!-- Role 1: Software Engineer (x=52..330, w=278) -->
+  <rect x="52" y="948" width="278" height="112" rx="10" fill="#131C31" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="68" y="974" fill="#38BDF8" font-size="13.8" font-weight="800">1. Software Engineer</text>
+  <text x="68" y="996" fill="#E2E8F0" font-size="11.2">Deterministic apps, APIs &amp; DBs</text>
+  <text x="68" y="1015" fill="#94A3B8" font-size="10.8">Unit tests · Classic SLOs</text>
+  <rect x="68" y="1026" width="118" height="22" rx="11" fill="#0C4A6E"/>
+  <text x="127" y="1041" text-anchor="middle" fill="#E0F2FE" font-size="10" font-weight="700">NO PhD NEEDED</text>
 
-  <line x1="396" y1="1004" x2="430" y2="1004" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrowSlate)"/>
+  <line x1="332" y1="1004" x2="354" y2="1004" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrowSlate)"/>
 
-  <!-- Role 2: AI Engineer (Highlighted) -->
-  <rect x="434" y="948" width="346" height="112" rx="10" fill="#082F29" stroke="#34D399" stroke-width="2"/>
-  <text x="452" y="974" fill="#34D399" font-size="14.5" font-weight="800">2. AI Engineer ★</text>
-  <text x="452" y="996" fill="#ECFDF5" font-size="11.8">Applied models, RAG, MCP, Evals &amp; Guardrails</text>
-  <text x="452" y="1015" fill="#A7F3D0" font-size="11.2">Fastest SWE career ramp · Product &amp; ops focus</text>
-  <rect x="452" y="1026" width="142" height="22" rx="11" fill="#065F46" stroke="#34D399" stroke-width="0.9"/>
-  <text x="523" y="1041" text-anchor="middle" fill="#ECFDF5" font-size="10.5" font-weight="800">NO PhD REQUIRED</text>
+  <!-- Role 2: AI Engineer (x=356..634, w=278) -->
+  <rect x="356" y="948" width="278" height="112" rx="10" fill="#082F29" stroke="#34D399" stroke-width="1.8"/>
+  <text x="372" y="974" fill="#34D399" font-size="13.8" font-weight="800">2. AI Engineer ★</text>
+  <text x="372" y="996" fill="#ECFDF5" font-size="11.2">RAG, MCP, Evals &amp; Guardrails</text>
+  <text x="372" y="1015" fill="#A7F3D0" font-size="10.8">Context eng · Product layer</text>
+  <rect x="372" y="1026" width="134" height="22" rx="11" fill="#065F46" stroke="#34D399" stroke-width="0.9"/>
+  <text x="439" y="1041" text-anchor="middle" fill="#ECFDF5" font-size="10" font-weight="800">NO PhD REQUIRED</text>
 
-  <line x1="782" y1="1004" x2="816" y2="1004" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrowSlate)"/>
+  <line x1="636" y1="1004" x2="658" y2="1004" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrowSlate)"/>
 
-  <!-- Role 3: ML Engineer -->
-  <rect x="820" y="948" width="340" height="112" rx="10" fill="#131C31" stroke="#A78BFA" stroke-width="1.4"/>
-  <text x="838" y="974" fill="#C4B5FD" font-size="14.5" font-weight="800">3. ML Engineer</text>
-  <text x="838" y="996" fill="#E2E8F0" font-size="11.8">Fine-tuning, PyTorch, vLLM/KServe, GPU infra</text>
-  <text x="838" y="1015" fill="#94A3B8" font-size="11.2">Quantization, drift, distributed training</text>
-  <rect x="838" y="1026" width="160" height="22" rx="11" fill="#2E1065"/>
-  <text x="918" y="1041" text-anchor="middle" fill="#DDD6FE" font-size="10.5" font-weight="700">BS/MS + ML DEPTH</text>
+  <!-- Role 3: DevOps / SRE — AI Platform & AgentOps (x=660..938, w=278, Highlighted) -->
+  <rect x="660" y="948" width="278" height="112" rx="10" fill="#29200C" stroke="#FBBF24" stroke-width="2"/>
+  <text x="676" y="974" fill="#FCD34D" font-size="13.8" font-weight="800">3. DevOps / SRE ★</text>
+  <text x="676" y="996" fill="#FEF3C7" font-size="11.2">AI Platform &amp; AgentOps</text>
+  <text x="676" y="1015" fill="#FDE68A" font-size="10.8">K8s GPU/vLLM · Eval CI · FinOps €</text>
+  <rect x="676" y="1026" width="150" height="22" rx="11" fill="#78350F" stroke="#FBBF24" stroke-width="0.9"/>
+  <text x="751" y="1041" text-anchor="middle" fill="#FEF3C7" font-size="9.8" font-weight="800">NO PhD · +19% ZONE</text>
 
-  <line x1="1162" y1="1004" x2="1196" y2="1004" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrowSlate)"/>
+  <line x1="940" y1="1004" x2="962" y2="1004" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrowSlate)"/>
 
-  <!-- Role 4: ML Research Scientist -->
-  <rect x="1200" y="948" width="342" height="112" rx="10" fill="#1F1320" stroke="#FB7185" stroke-width="1.6"/>
-  <text x="1218" y="974" fill="#FB7185" font-size="14.5" font-weight="800">4. ML Research Scientist</text>
-  <text x="1218" y="996" fill="#FFE4E6" font-size="11.8">Pre-training, novel architectures, math &amp; papers</text>
-  <text x="1218" y="1015" fill="#FDA4AF" font-size="11.2">Advancing frontier model capabilities</text>
-  <rect x="1218" y="1026" width="174" height="22" rx="11" fill="#881337"/>
-  <text x="1305" y="1041" text-anchor="middle" fill="#FFE4E6" font-size="10.5" font-weight="800">PhD USUALLY EXPECTED</text>
+  <!-- Role 4: ML Engineer (x=964..1242, w=278) -->
+  <rect x="964" y="948" width="278" height="112" rx="10" fill="#131C31" stroke="#A78BFA" stroke-width="1.4"/>
+  <text x="980" y="974" fill="#C4B5FD" font-size="13.8" font-weight="800">4. ML Engineer</text>
+  <text x="980" y="996" fill="#E2E8F0" font-size="11.2">Fine-tuning, PyTorch, KServe</text>
+  <text x="980" y="1015" fill="#94A3B8" font-size="10.8">Quantization · Drift · Training</text>
+  <rect x="980" y="1026" width="142" height="22" rx="11" fill="#2E1065"/>
+  <text x="1051" y="1041" text-anchor="middle" fill="#DDD6FE" font-size="10" font-weight="700">BS/MS + ML DEPTH</text>
+
+  <line x1="1244" y1="1004" x2="1266" y2="1004" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrowSlate)"/>
+
+  <!-- Role 5: ML Research Scientist (x=1268..1546, w=278) -->
+  <rect x="1268" y="948" width="278" height="112" rx="10" fill="#1F1320" stroke="#FB7185" stroke-width="1.6"/>
+  <text x="1284" y="974" fill="#FB7185" font-size="13.8" font-weight="800">5. ML Research Scientist</text>
+  <text x="1284" y="996" fill="#FFE4E6" font-size="11.2">Pre-training, novel math</text>
+  <text x="1284" y="1015" fill="#FDA4AF" font-size="10.8">Frontier papers &amp; models</text>
+  <rect x="1284" y="1026" width="128" height="22" rx="11" fill="#881337"/>
+  <text x="1348" y="1041" text-anchor="middle" fill="#FFE4E6" font-size="10" font-weight="800">PhD EXPECTED</text>
 
   <!-- FOOTER BAR (y=1086..1115) -->
   <text x="36" y="1104" fill="#64748B" font-size="11" font-weight="600">Nubenetes Visual Architecture Blueprint #76  ·  Verified against Anthropic, OpenAI, Azure AI Foundry, Google Cloud CAF, OWASP LLM Top 10, NIST AI RMF, OTel GenAI &amp; MCP</text>
