@@ -9,14 +9,14 @@ trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/eu-cloud-resilience-sla.md"
 description: "Curated, AI-ranked RPO, RTO, SLAs, DRP & Replication resources for the 2026 Cloud Native architect: top-tier tools, guides and references (European Sovereign."
+search:
+  boost: 2
 ---
 # RPO, RTO, SLAs, DRP and Replication for European Clouds
 
-!!! tip "Nubenetes V2 Elite Portal"
-    You are browsing the AI-Curated V2 Elite Edition. Looking for the exhaustive list of references? Check out the [**V1 Historical Archive**](/v1/eu-cloud-resilience-sla/).
-
-!!! info "Architectural Context"
-    Detailed reference for RPO, RTO, SLAs, DRP and Replication for European Clouds in the context of European Sovereign Cloud & Private DCs.
+<div class="v2-cat-intel" markdown="0">
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">European Sovereign Cloud &amp; Private DCs</span><span class="v2-intel-chip"><strong>6</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>6</strong> Fresh (2025–2026)</span><a class="v2-intel-v1" href="/v1/eu-cloud-resilience-sla/">📚 V1 Archive ↗</a></div>
+</div>
 
 !!! abstract "Deep-Dive Topic Pages"
     [EU Sovereign Cloud Overview & TCO](eu-sovereign-cloud.md) · [Germany Sovereign Cloud & Private DCs](eu-cloud-germany.md) · [France Sovereign Cloud & Private DCs](eu-cloud-france.md) · [Spain Sovereign Cloud & Private DCs](eu-cloud-spain.md) · [Switzerland & Austria (Alpine Sovereign)](eu-cloud-switzerland-dach.md) · [IaC Automation & Maturity](eu-cloud-iac-maturity.md) · [Hypervisors, IaaS, K8s & AI](eu-cloud-workloads-stack.md) · [Kubernetes Backup & Migrations](kubernetes-backup-migrations.md)
@@ -78,16 +78,18 @@ A common trap in cloud migrations is assuming every European provider has 3 phys
     4. **0 Recovery Errors Verified:** Automate weekly Ephemeral Sandbox restore drills checking backup integrity (`CNPG recovery`, `Veeam SureBackup`, `PBS verify`), producing signed audit PDFs for [**DORA**](https://eur-lex.europa.eu/eli/reg/2022/2554/oj) / [**ENS Alto**](https://ens.ccn.cni.es/en) / [**NIS2**](https://digital-strategy.ec.europa.eu/en/policies/nis2-directive) inspectors.
 
 
+<div id="curated-resources" class="v2-resources-start"></div>
+
 ## Cloud-native Kubernetes Disaster Recovery And Storage Replication
 
-  - **(2026)** [Rook Ceph Cloud-Native Storage Operator](https://github.com/rook/rook) <span class='md-tag md-tag--info'>⭐ 13723</span> <svg class="v2-sparkline" width="50" height="15" viewBox="0 0 50 15" style="vertical-align: middle; display: inline-block; margin-left: 6px;" title="Activity Trend"><defs><linearGradient id="spark-grad-60c590cc" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(34, 211, 238, 0.2)" /><stop offset="100%" stop-color="var(--md-accent-fg-color)" /></linearGradient></defs><path class="v2-sparkline-path" d="M 0 6 L 10 3 L 20 6 L 30 10 L 40 5 L 50 5" fill="none" stroke="url(#spark-grad-60c590cc)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="50" cy="5" r="2" fill="var(--md-accent-fg-color)" /></svg> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Production CNCF storage operator orchestrating Ceph block, file, and S3 object clusters with RBD asynchronous mirroring across European private data centers.
-  - **(2026)** [CloudNativePG PostgreSQL Operator](https://cloudnative-pg.io) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> — CNCF PostgreSQL operator enabling synchronous quorum HA across European availability zones, continuous WAL archiving (Barman Cloud), and sub-minute cross-region replica cluster recovery in S3 sovereign buckets.
-  - **(2026)** [Velero Kubernetes Backup and DR](https://velero.io) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> — Standard Kubernetes cluster state and persistent volume snapshot tool supporting multi-cloud migration and scheduled cross-region DR into European S3-compatible object stores.
+  - **(2026)** [Rook Ceph Cloud-Native Storage Operator](https://github.com/rook/rook) <span class='md-tag md-tag--info'>⭐ 14k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-11-27'>🟢 2026-11</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Production CNCF storage operator orchestrating Ceph block, file, and S3 object clusters with RBD asynchronous mirroring across European private data centers.
+  - **(2026)** [CloudNativePG PostgreSQL Operator](https://cloudnative-pg.io) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — CNCF PostgreSQL operator enabling synchronous quorum HA across European availability zones, continuous WAL archiving (Barman Cloud), and sub-minute cross-region replica cluster recovery in S3 sovereign buckets.
+  - **(2026)** [Velero Kubernetes Backup and DR](https://velero.io) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — Standard Kubernetes cluster state and persistent volume snapshot tool supporting multi-cloud migration and scheduled cross-region DR into European S3-compatible object stores.
 ## Virtual Machine Backup CDP And Multi-dc Draas
 
   - **(2026)** [Proxmox Backup Server (PBS)](https://www.proxmox.com/en/products/proxmox-backup-server/overview) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — Enterprise deduplicating backup server with client-side encryption, Zstandard compression, and offsite pull/sync replication for zero-license sovereign Proxmox VE estates.
-  - **(2026)** [Veeam Data Platform and CDP Replication](https://www.veeam.com) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — De facto enterprise standard across Spanish and European Sovereign Cloud MSPs for near-zero RPO Continuous Data Protection (CDP), immutable Hardened Linux Repositories, and S3 Object Lock cross-cloud DR.
-  - **(2026)** [Zerto Continuous Data Protection and DRaaS](https://www.zerto.com) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> — Journal-based continuous VM replication achieving 5–15 second RPO and minutes-level orchestrated RTO failover across VMware Cloud Director, private data centers, and sovereign MSPs.
+  - **(2026)** [Veeam Data Platform and CDP Replication](https://www.veeam.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — De facto enterprise standard across Spanish and European Sovereign Cloud MSPs for near-zero RPO Continuous Data Protection (CDP), immutable Hardened Linux Repositories, and S3 Object Lock cross-cloud DR.
+  - **(2026)** [Zerto Continuous Data Protection and DRaaS](https://www.zerto.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — Journal-based continuous VM replication achieving 5–15 second RPO and minutes-level orchestrated RTO failover across VMware Cloud Director, private data centers, and sovereign MSPs.
 
 ---
 💡 **Explore Related:** [EU Sovereign Cloud Overview & TCO](./eu-sovereign-cloud.md) | [Spain Sovereign Cloud & Private DCs](./eu-cloud-spain.md) | [Germany Sovereign Cloud & Private DCs](./eu-cloud-germany.md)

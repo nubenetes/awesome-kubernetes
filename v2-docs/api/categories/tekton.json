@@ -102,7 +102,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[ENTERPRISE-STABLE]",
         "[LEGACY]"
       ],
       "summary": "Details the technical cooperation between Jenkins, Jenkins X, and Tekton. It demonstrates how traditional Jenkins users can trigger Tekton's containerized cloud-native tasks, allowing teams to smoothly modernize their build architectures incrementally without completely rewriting their legacy Jenkinsfiles."
@@ -222,8 +221,7 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]"
+        "[DE FACTO STANDARD]"
       ],
       "summary": "Introduces OpenShift Pipelines as the modern serverless, cloud-native standard built on the Tekton project. Explains how Tekton's CRD-first strategy delivers secure, isolated build containers without a centralized daemon or controller bottlenecks."
     }

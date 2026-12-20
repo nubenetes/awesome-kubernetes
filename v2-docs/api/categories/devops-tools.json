@@ -8,9 +8,9 @@
   "fresh_2025_2026_count": 22,
   "top_tags": [
     "[COMMUNITY-TOOL]",
-    "[EMERGING]",
     "[DE FACTO STANDARD]",
     "[ENTERPRISE-STABLE]",
+    "[EMERGING]",
     "[GUIDE]",
     "[LEGACY]",
     "[DRP-RESILIENCE]",
@@ -105,7 +105,6 @@
       "gh_license": "MIT",
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "An essential interactive troubleshooting tool that opens a secure tmate SSH session directly into active GitHub Actions runners, enabling real-time terminal diagnostics of failing pipeline runs."
@@ -119,7 +118,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Nubenetes architectural reference on Keptn, a CNCF enterprise-grade control plane for cloud-native application lifecycle orchestration. Integrates SLO-based evaluations, automated canary promotions, and zero-touch application remediation out of the box."
@@ -133,7 +131,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "A comprehensive DevOps training channel offering structural deep-dives into cloud infrastructure, Kubernetes, Terraform, and CI/CD pipelines. This resource is highly tailored for visual practitioners seeking practical configuration tutorials and real-world system architecture blueprints."
@@ -147,7 +144,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "QuickRef.ME offers highly organized cheat sheets covering major programming languages, CLI utilities, databases, and platform architectures. It serves as a rapid reference dashboard that reduces lookup overhead during continuous programming cycles."
@@ -161,7 +157,6 @@
       "gh_license": "MIT",
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "A user-friendly CLI utility designed to simplify the configuration and installation of self-hosted server software via structured Docker Compose patterns. Serves as a solid entry point for containerization concepts in local server and edge hardware topologies."

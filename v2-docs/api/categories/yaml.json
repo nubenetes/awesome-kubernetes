@@ -236,7 +236,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[KUSTOMIZE]",
         "[TOOLING]",
@@ -383,7 +382,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[ENTERPRISE-STABLE]",
         "[LEGACY]"
       ],
       "summary": "A historic CLI tool used to validate Kubernetes configuration manifests against JSON schemas. Although it is archived and has been largely replaced by Kubeconform, Kubeval remains an important reference point in the evolution of Kubernetes configuration testing."
@@ -449,7 +447,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[COMMUNITY-TOOL]",
         "[EMERGING]",
         "[IAC]",
         "[KUBERNETES]",
@@ -661,7 +658,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[ENTERPRISE-STABLE]",
         "[LEGACY]"
       ],
       "summary": "Technical documentation and implementation reference for 10 useful Git commands you wish existed – and their alternatives covering Git Distributed Version-Control System in Git (github.com)."

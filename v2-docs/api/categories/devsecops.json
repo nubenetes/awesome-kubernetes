@@ -27,7 +27,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[IAC]",
         "[SECURITY]",
         "[TERRAFORM]"
@@ -136,8 +135,7 @@
       "gh_license": "MPL-2.0",
       "cncf_status": "sandbox",
       "tags": [
-        "[DE FACTO STANDARD]",
-        "[EMERGING]"
+        "[DE FACTO STANDARD]"
       ],
       "summary": "An essential open-source tool for file-level encryption inside configuration management pipelines. SOPS supports partial file encryption for formats like YAML, JSON, and ENV, integrating natively with AWS KMS, GCP KMS, Azure Key Vault, HashiCorp Vault, age, and PGP. It is highly valued in GitOps workflows for its ability to securely commit encrypted configurations."
     },
@@ -322,7 +320,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "Yahoo's archived, command-line tool designed to detect vulnerable Log4j JAR instances within mounted folder structures and container layers. It uses local binary scanning patterns to identify vulnerabilities, making it a reliable reference for building custom forensic scanning tools."
@@ -336,7 +333,6 @@
       "gh_license": "GPL-3.0",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "A community-focused scanning utility designed to recursively inspect complex directory structures and nested archives for vulnerable Log4j libraries. It is a highly useful offline scanner for validating legacy artifacts and directory paths without needing dynamic agents or runtimes."
@@ -350,7 +346,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "Google's high-speed scanning utility developed to locate vulnerable Log4j dependencies within local file structures and directory trees. Written in Go, it parses unpackaged Java archives to identify compromised signatures. It is an excellent tool for performing fast, offline validation on build artifacts."
@@ -364,7 +359,6 @@
       "gh_license": "GPL-3.0",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "A Python utility designed to scan compiled archives (JAR, WAR, EAR) for compromised Log4j classes. While its active maintenance has slowed, the script remains a useful reference for performing offline filesystem audits on legacy systems. It provides clear patterns for searching deep directory structures."
@@ -378,7 +372,6 @@
       "gh_license": "MIT",
       "cncf_status": "sandbox",
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "A highly resilient reverse-proxy written in Go that validates user identities using OAuth2, OpenID Connect, or third-party providers. Implements stateful session storage, upstream header propagation, and custom claims verification. *Curator Insight vs. Live Grounding*: Confirmed as a stable, ubiquitous standard in modern cloud-native topologies for securing raw backend endpoints without code modifications."
@@ -396,7 +389,6 @@
         "[CYBERSECURITY]",
         "[DE FACTO STANDARD]",
         "[EBPF]",
-        "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[NEMOTRON]",
         "[THREAT-HUNTING]"
@@ -415,7 +407,6 @@
         "[AI-SECURITY]",
         "[CASE STUDY]",
         "[DAYBREAK]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[VULNERABILITY-MANAGEMENT]",
         "[WAF]"
@@ -434,7 +425,6 @@
         "[CASE STUDY]",
         "[CI-CD]",
         "[CODE-SECURITY]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "CodeRabbit has integrated the newly released GPT-6.1 Sol model to power its automated code review and security analysis platform. By leveraging Sol's superior reasoning and highly optimized cached input pricing, CodeRabbit can ingest massive, cross-repository contexts to detect subtle vulnerabilities without incurring prohibitive API costs. This implementation showcases the architectural viability of deploying frontier AI models in high-frequency CI/CD pipelines."
@@ -449,7 +439,6 @@
       "cncf_status": null,
       "tags": [
         "[DRP-RESILIENCE]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "OWASP WrongSecrets is an interactive training app containing purposely exposed secrets across various cloud-native scenarios (e.g., inside Docker layers, K8s configs, cloud stores). Excellent for developer training, team labs, and security awareness auditing."
@@ -467,7 +456,6 @@
         "[CYBERSECURITY]",
         "[DE FACTO STANDARD]",
         "[DEFENSE]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[POLICY]"
       ],
@@ -484,7 +472,6 @@
       "tags": [
         "[CONFIDENTIAL-COMPUTING]",
         "[DATA-PRIVACY]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[LLM]",
@@ -504,7 +491,6 @@
         "[AI-DRIVEN-DEFENSE]",
         "[AUTOMATION]",
         "[CASE STUDY]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[VULNERABILITY-MANAGEMENT]"
       ],
@@ -522,7 +508,6 @@
         "[AI-DEFENSE]",
         "[CASE STUDY]",
         "[CYBERSECURITY]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[LLM]",
         "[THREAT-INTELLIGENCE]"
@@ -538,7 +523,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "An enterprise AI-powered security analysis assistant integrating massive telemetry data with advanced language models. It accelerates incident response, simplifies threat hunting, and automates multi-cloud security posture analysis across IT environments."
@@ -555,7 +539,6 @@
         "[AI-SECURITY]",
         "[CASE STUDY]",
         "[DEFENSE]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[VULNERABILITY-RESEARCH]"
       ],
@@ -572,7 +555,6 @@
       "tags": [
         "[AI-SECURITY]",
         "[CYBERSECURITY]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[RED-TEAMING]"
       ],
@@ -589,7 +571,6 @@
       "tags": [
         "[AI-DRIVEN-DEFENSE]",
         "[CASE STUDY]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[MALWARE-ANALYSIS]",
         "[SECURITY]"
@@ -607,7 +588,6 @@
       "tags": [
         "[AI-DRIVEN-DEFENSE]",
         "[CASE STUDY]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[MDR]",
         "[THREAT-HUNTING]"
@@ -626,7 +606,6 @@
         "[AUTOMATION]",
         "[CASE STUDY]",
         "[DEVSECOPS]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GITHUB-ACTIONS]"
       ],
@@ -641,7 +620,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "A bash-based tool for encrypting sensitive files inside Git repositories using GPG keys. It ensures configuration files containing private keys or credentials can be stored in public repos while remaining inaccessible to unauthorized eyes."

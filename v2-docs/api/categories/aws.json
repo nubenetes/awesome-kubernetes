@@ -4,17 +4,17 @@
   "title": "AWS",
   "dimension": "Cloud Providers (Hyperscalers)",
   "url": "https://nubenetes.com/aws/",
-  "resource_count": 395,
-  "fresh_2025_2026_count": 171,
+  "resource_count": 400,
+  "fresh_2025_2026_count": 172,
   "top_tags": [
     "[COMMUNITY-TOOL]",
-    "[EMERGING]",
     "[ENTERPRISE-STABLE]",
     "[DE FACTO STANDARD]",
+    "[EMERGING]",
     "[LEGACY]",
     "[GUIDE]",
-    "[CLOUD-AI]",
-    "[DRP-RESILIENCE]"
+    "[DRP-RESILIENCE]",
+    "[CLOUD-AI]"
   ],
   "resources": [
     {
@@ -26,7 +26,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "Curator Insight identifies the open-source repository for LocalStack, the premier AWS cloud emulator. Live Grounding underscores its unparalleled adoption (>65k stars), showing it as a foundational dependency for developer productivity, enabling local execution of Lambdas, S3, DynamoDB, and CloudFormation stacks."
@@ -69,7 +68,6 @@
         "[AI]",
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[LLM]",
         "[MCP]"
@@ -88,7 +86,6 @@
         "[AI]",
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[MCP]"
       ],
       "summary": "Curator Insight: AWS's flagship enterprise platform for deploying, governing, and scaling autonomous AI agents in production without managing cluster infrastructure. Live Grounding: Features MicroVM-isolated serverless runtimes with 8-hour execution windows, managed short- and long-term session memory, an AgentCore Gateway that turns OpenAPI/Lambda endpoints into MCP servers, and fine-grained AWS IAM Identity Center governance."
@@ -105,7 +102,6 @@
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
         "[DRP-RESILIENCE]",
-        "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[LLM]",
         "[MLOPS]"
@@ -163,7 +159,6 @@
         "[AI]",
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[MCP]"
       ],
       "summary": "Curator Insight: Open-source, model-driven agent framework created by AWS for building production AI agents with minimal boilerplate. Live Grounding: Supports native Model Context Protocol (MCP) tools, OpenTelemetry observability, and portable execution across Amazon Bedrock AgentCore, AWS Lambda, and Amazon EKS."
@@ -244,7 +239,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "A historical walkthrough illustrating legacy installations of the Nagios monitoring framework inside static virtual instances. Outlines core process definitions, alerting rules, and manual configuration management."
@@ -274,7 +268,6 @@
         "[AI]",
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[LLM]"
       ],
@@ -331,7 +324,6 @@
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
         "[DRP-RESILIENCE]",
-        "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[IAC]",
         "[LLM]",
@@ -426,7 +418,6 @@
       "gh_license": "BSD-3-Clause",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "Metabadger is an open-source CLI tool built by Salesforce to automate the hardening of EC2 Instance Metadata Service (IMDS) endpoints by enforcing IMDSv2. It reduces the risk of SSRF (Server-Side Request Forgery) attacks by auditing and updating running instances to reject token-free metadata requests. It is a highly practical compliance tool for security engineering teams."
@@ -507,7 +498,6 @@
       "tags": [
         "[CASE STUDY]",
         "[DYNAMODB]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[HYPER-SCALE]",
         "[PERFORMANCE]",
@@ -526,7 +516,6 @@
       "tags": [
         "[AI-AGENTS]",
         "[CLOUD-POSTURE]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[FINOPS]",
         "[WELL-ARCHITECTED]"
@@ -542,7 +531,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Curator Insight: Synchronized with the primary project announcement, the official Kubernetes blog highlights the integration benefits of etcd v3.7.0-beta.0 for cluster orchestrators. Live Grounding validates that the RangeStream capability directly alleviates serialization bottlenecks inside the Kubernetes API server when listing large resource collections. This post serves as a crucial engineering guide for cluster administrators preparing to test and validate next-generation state storage under heavy workload scenarios."
@@ -556,7 +544,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "The definitive AWS reference for constructing fine-grained IAM policies. It outlines exact service actions, resource types, and condition context keys required to enforce the principle of least privilege in enterprise architectures. This resource is indispensable for security engineers building cloud access models."
@@ -572,7 +559,6 @@
       "tags": [
         "[AI-PLATFORM]",
         "[AWS-TRAINIUM]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[GUIDE]",
@@ -593,7 +579,6 @@
         "[AI-AGENTS]",
         "[CI-CD]",
         "[DEVOPS]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[PLATFORM-ENGINEERING]"
       ],
@@ -609,7 +594,6 @@
       "cncf_status": null,
       "tags": [
         "[DRP-RESILIENCE]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[LLM]"
       ],
@@ -625,7 +609,6 @@
       "cncf_status": null,
       "tags": [
         "[AI-AGENTS]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GRAPHRAG]",
         "[KNOWLEDGE-GRAPH]",
@@ -643,7 +626,6 @@
       "cncf_status": null,
       "tags": [
         "[AWS-TRAINIUM]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[MLOPS]",
@@ -667,7 +649,6 @@
         "[CASE STUDY]",
         "[DATABASES]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[MULTI-TENANCY]"
       ],
       "summary": "Curator Insight: OpenAI reveals the architectural decisions behind scaling ChatGPT to over 1 billion users. Live Grounding evidence shows they achieved 12x faster read speeds by integrating a reliable multi-tenancy layer, global caching mechanisms, and Azure Cosmos DB for their Habitat platform. This serves as a definitive case study in extreme-scale stateful storage and globally distributed database management."
@@ -682,7 +663,6 @@
       "cncf_status": null,
       "tags": [
         "[CASSANDRA]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[FLINK]",
         "[GPU]",
@@ -701,7 +681,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Official Amazon RDS guide for restoring database environments from snapshots. Details parameter group mappings, VPC/Subnet target assignments, and DB engine storage allocation shifts during reconstruction."
@@ -715,7 +694,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "The official FAQ suite detailing Amazon SQS's scaling behavior, FIFO queue logic, dead-letter configurations, encryption capabilities, and pricing metrics."
@@ -731,7 +709,6 @@
       "tags": [
         "[AWS-TRAINIUM]",
         "[AWS]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[HARDWARE-ACCELERATION]"
@@ -747,7 +724,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "A Docker credential helper that handles seamless, transparent IAM-based authentication for Amazon ECR. By removing the need to run periodic 'aws ecr get-login-password' cron jobs, it enhances runtime security by integrating directly with standard IAM Instance Profiles and local AWS config files."

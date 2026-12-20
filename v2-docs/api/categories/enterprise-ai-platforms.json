@@ -8,13 +8,13 @@
   "fresh_2025_2026_count": 31,
   "top_tags": [
     "[CLOUD-AI]",
-    "[ENTERPRISE-STABLE]",
     "[DE FACTO STANDARD]",
     "[AI]",
     "[LLM]",
     "[MCP]",
     "[GPU]",
-    "[MLOPS]"
+    "[MLOPS]",
+    "[GUIDE]"
   ],
   "resources": [
     {
@@ -46,7 +46,6 @@
         "[AI]",
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[LLM]",
         "[MCP]"
       ],
@@ -64,7 +63,6 @@
         "[AI]",
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[MCP]"
       ],
       "summary": "Curator Insight: Open-source multi-language SDK and runtime (Python and .NET) by Microsoft that unifies Semantic Kernel and AutoGen into a single enterprise foundation. Live Grounding: Enables multi-agent orchestration, deterministic graph workflows, and native Model Context Protocol (MCP) tool execution across both self-hosted Kubernetes clusters and Azure AI Foundry Agent Service."
@@ -81,7 +79,6 @@
         "[AI]",
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[LLM]",
         "[MCP]"
@@ -100,7 +97,6 @@
         "[AI]",
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[MCP]"
       ],
       "summary": "Curator Insight: AWS's flagship enterprise platform for deploying, governing, and scaling autonomous AI agents in production without managing cluster infrastructure. Live Grounding: Features MicroVM-isolated serverless runtimes with 8-hour execution windows, managed short- and long-term session memory, an AgentCore Gateway that turns OpenAPI/Lambda endpoints into MCP servers, and fine-grained AWS IAM Identity Center governance."
@@ -117,7 +113,6 @@
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
         "[DRP-RESILIENCE]",
-        "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[LLM]",
         "[MLOPS]"
@@ -136,7 +131,6 @@
         "[AI]",
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[MCP]"
       ],
       "summary": "Curator Insight: Fully managed enterprise runtime for building, deploying, and scaling stateful multi-agent workflows on Azure. Live Grounding: Provides server-side thread and memory persistence, native Model Context Protocol (MCP) tool invocation, isolated code interpreter sandboxes, OpenTelemetry distributed tracing, and Microsoft Entra Agent ID security without requiring custom Kubernetes state orchestration."
@@ -153,7 +147,6 @@
         "[AI]",
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[MCP]"
       ],
@@ -171,7 +164,6 @@
         "[AI]",
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[MCP]",
         "[SERVERLESS]"
@@ -190,7 +182,6 @@
         "[AI]",
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[LLM]",
         "[MLOPS]"
       ],
@@ -208,7 +199,6 @@
         "[AI]",
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[LLM]",
         "[MCP]"
       ],
@@ -226,7 +216,6 @@
         "[AI]",
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[LLM]",
         "[MCP]"
       ],
@@ -243,8 +232,7 @@
       "tags": [
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[DOCUMENTATION]",
-        "[ENTERPRISE-STABLE]"
+        "[DOCUMENTATION]"
       ],
       "summary": "Google Cloud's flagship enterprise AI platform unifying Model Garden (offering 200+ models including Gemini, Claude, and Llama), Vertex AI Agent Builder, Ray on Vertex AI, and automated evaluation guardrails. Provides seamless portability between managed cloud runtimes and Google Kubernetes Engine (GKE)."
     },
@@ -260,7 +248,6 @@
         "[AI]",
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[LLM]"
       ],
       "summary": "Curator Insight: Enterprise AI and data platform (watsonx.ai, watsonx.data, watsonx.governance) architected on Red Hat OpenShift. Live Grounding: Delivers hybrid-cloud portability, open-source Granite foundation models, agentic workflows, and automated EU AI Act and regulatory model risk compliance."
@@ -277,7 +264,6 @@
         "[AI]",
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[LLM]",
         "[MCP]"
       ],
@@ -294,7 +280,6 @@
       "tags": [
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[LLM]",
         "[MLOPS]",
@@ -314,7 +299,6 @@
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
         "[DOCUMENTATION]",
-        "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[LLM]",
         "[MLOPS]",
@@ -334,7 +318,6 @@
         "[AI]",
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[LLM]"
       ],
@@ -352,7 +335,6 @@
         "[AI]",
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[MCP]"
       ],
       "summary": "Curator Insight: Open-source, model-driven agent framework created by AWS for building production AI agents with minimal boilerplate. Live Grounding: Supports native Model Context Protocol (MCP) tools, OpenTelemetry observability, and portable execution across Amazon Bedrock AgentCore, AWS Lambda, and Amazon EKS."
@@ -368,8 +350,6 @@
       "tags": [
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
-        "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[LLM]"
       ],
@@ -387,7 +367,6 @@
         "[AI]",
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[LLM]"
       ],
       "summary": "Curator Insight: Flagship production reference architecture for building grounded enterprise RAG and agentic search applications on Azure AI Foundry. Live Grounding: Combines Azure AI Search hybrid vector/semantic ranking, Microsoft Entra ID RBAC document-level security, and containerized deployment templates for Azure Kubernetes Service (AKS) and Azure Container Apps."
@@ -435,7 +414,6 @@
         "[AI]",
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[LLM]"
       ],
@@ -452,8 +430,6 @@
       "tags": [
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
-        "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[LLM]",
         "[MLOPS]"
@@ -472,7 +448,6 @@
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
         "[DRP-RESILIENCE]",
-        "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[IAC]",
         "[LLM]",
@@ -490,8 +465,6 @@
       "cncf_status": null,
       "tags": [
         "[CLOUD-AI]",
-        "[EMERGING]",
-        "[ENTERPRISE-STABLE]",
         "[LEGACY]",
         "[LLM]",
         "[MLOPS]"
@@ -509,7 +482,6 @@
       "tags": [
         "[AI]",
         "[CLOUD-AI]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[MCP]"
@@ -526,7 +498,6 @@
       "cncf_status": null,
       "tags": [
         "[CLOUD-AI]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[GUIDE]",
@@ -545,7 +516,6 @@
       "tags": [
         "[AI]",
         "[CLOUD-AI]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[MCP]"

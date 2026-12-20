@@ -48,7 +48,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[COMMUNITY-TOOL]",
         "[LEGACY]"
       ],
       "summary": "Open-source command-line tool designed to convert static Kubernetes YAML templates or dynamically generated Helm outputs directly into isomorphic, compilable Pulumi configurations."

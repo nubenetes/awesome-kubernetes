@@ -114,7 +114,12 @@ class MockElement {
     newNode.parentElement = this;
     this.childNodes.splice(cnIdx, 0, newNode);
     if (newNode.nodeType !== 3) {
-      const cIdx = this.children.indexOf(refNode);
+      let elRef = refNode;
+      while (elRef && elRef.nodeType === 3) {
+        const nextIdx = this.childNodes.indexOf(elRef) + 1;
+        elRef = this.childNodes[nextIdx] || null;
+      }
+      const cIdx = elRef ? this.children.indexOf(elRef) : -1;
       if (cIdx === -1) this.children.push(newNode);
       else this.children.splice(cIdx, 0, newNode);
     }
@@ -197,6 +202,14 @@ class MockElement {
   }
   click() {
     this.dispatchEvent({ type: "click", target: this });
+  }
+  showModal() {
+    this.open = true;
+    this._shownModal = true;
+  }
+  close() {
+    this.open = false;
+    this.dispatchEvent({ type: "close", target: this });
   }
   focus() {
     if (this.ownerDocument) this.ownerDocument.activeElement = this;
@@ -344,9 +357,19 @@ function createEnv(urlStr, contentHtml) {
     activeElement: null,
     head: new MockElement("head"),
     body: new MockElement("body"),
+    _listeners: {},
     createElement(tag) { return new MockElement(tag, doc); },
     createTextNode(t) { return { nodeType: 3, data: String(t), parentNode: null }; },
-    addEventListener(type, fn) { if (type === "DOMContentLoaded") domReadyCb = fn; },
+    addEventListener(type, fn) {
+      if (type === "DOMContentLoaded") domReadyCb = fn;
+      if (!doc._listeners[type]) doc._listeners[type] = [];
+      doc._listeners[type].push(fn);
+    },
+    dispatchEvent(evt) {
+      evt.preventDefault = evt.preventDefault || (() => { evt.defaultPrevented = true; });
+      const list = doc._listeners[evt.type] || [];
+      for (const fn of list) fn.call(doc, evt);
+    },
     querySelector(sel) { return doc.body.querySelector(sel); },
     querySelectorAll(sel) { return doc.body.querySelectorAll(sel); },
     getElementById(id) { return doc.body.querySelector("#" + id); }
@@ -393,7 +416,8 @@ function createEnv(urlStr, contentHtml) {
     URLSearchParams,
     console,
     setTimeout: (fn) => { fn(); return 1; },
-    clearTimeout: () => {}
+    clearTimeout: () => {},
+    requestAnimationFrame: (fn) => { fn(); return 1; }
   };
   vm.createContext(ctx);
   const src = fs.readFileSync(PROCESS_FILTER_JS, "utf8");
@@ -596,6 +620,240 @@ console.log(JSON.stringify(result));
         self.assertEqual(res["podcastVisible"], 1)
         self.assertTrue(res["extAnchorHidden"])
 
+    def test_blueprint_isolation_with_resources_start_marker(self):
+        year = datetime.datetime.now().year
+        html = f"""
+        <h1>Kubernetes</h1>
+        <h2 id="bp-heading">Architectural Blueprint: Pod Lifecycle</h2>
+        <ul>
+          <li><a href="https://kubernetes.io/docs/">Blueprint Bullet Should Never Be Filtered</a></li>
+        </ul>
+        <div id="curated-resources" class="v2-resources-start"></div>
+        <h2>Ecosystem Tools</h2>
+        <ul>
+          <li><strong>({year})</strong> <a href="https://github.com/cilium/cilium">Cilium eBPF</a> <span class="md-tag">[DE FACTO STANDARD]</span> <span class="md-tag">⭐ 26k</span></li>
+          <li><strong>({year - 1})</strong> <a href="https://github.com/fluxcd/flux2">Flux GitOps</a> <span class="md-tag">[CNCF GRADUATED]</span> <span class="md-tag">⭐ 7.5k</span></li>
+        </ul>
+        """
+        res = self._run_node_harness(
+            """
+            const { content } = createEnv(
+              "https://nubenetes.com/kubernetes/",
+              """ + json.dumps(html) + """
+            );
+            const marker = content.querySelector(".v2-resources-start");
+            const filterAfterMarker = marker.nextElementSibling && marker.nextElementSibling.classList.contains("v2-filter-container");
+            const totalText = content.querySelector(".v2-total-count").textContent;
+            const search = content.querySelector("#v2-search-input");
+            search.value = "cilium";
+            search.dispatchEvent({ type: "input", target: search });
+            const bpHeadingHidden = content.querySelector("#bp-heading").classList.contains("v2-filtered-hidden");
+            const bpLiHidden = content.querySelector("ul > li").classList.contains("v2-filtered-hidden");
+            const visibleCount = content.querySelector(".v2-visible-count").textContent;
+            return { filterAfterMarker, totalText, bpHeadingHidden, bpLiHidden, visibleCount };
+            """
+        )
+        self.assertTrue(res["filterAfterMarker"])
+        self.assertEqual(res["totalText"], "2")
+        self.assertFalse(res["bpHeadingHidden"])
+        self.assertFalse(res["bpLiHidden"])
+        self.assertEqual(res["visibleCount"], "1")
+
+    def test_blueprint_gallery_multiselect_facets_and_lightbox(self):
+        html = """
+        <h1>Visual Architecture Blueprints Gallery</h1>
+        <div class="nb-bp-gallery">
+          <div class="nb-bp-gallery-controls">
+            <input id="nb-bp-search" type="search" />
+            <select id="nb-bp-track"><option value="all" selected>All</option></select>
+            <div class="nb-bp-pill-row">
+              <button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All</span><span class="v2-pill-count">3</span></button>
+              <button type="button" class="nb-bp-pill" data-bp-filter="Azure" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Azure</span><span class="v2-pill-count">2</span></button>
+              <button type="button" class="nb-bp-pill" data-bp-filter="AWS" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">AWS</span><span class="v2-pill-count">1</span></button>
+              <button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security</span><span class="v2-pill-count">2</span></button>
+            </div>
+            <strong id="nb-bp-visible">3</strong>
+            <button type="button" id="nb-bp-reset" hidden>Reset</button>
+          </div>
+          <section class="nb-bp-track-section" data-track-section="1">
+            <article class="nb-bp-card" data-track="1" data-tags="Azure|Security &amp; Governance" data-svgs="/images/a.svg|/images/b.svg" data-bp-title="Azure Sec" data-deep-url="/azure/" data-search="azure sec">
+              <a class="nb-bp-card__visual" href="/images/a.svg"><img src="/images/a.svg" alt="Azure Sec" /></a>
+              <h3 class="nb-bp-card__title">Azure Sec</h3>
+            </article>
+            <article class="nb-bp-card" data-track="1" data-tags="Azure|Platform &amp; IaC" data-svgs="/images/c.svg" data-bp-title="Azure IaC" data-deep-url="/terraform/" data-search="azure iac">
+              <a class="nb-bp-card__visual" href="/images/c.svg"><img src="/images/c.svg" alt="Azure IaC" /></a>
+            </article>
+            <article class="nb-bp-card" data-track="1" data-tags="AWS|Security &amp; Governance" data-svgs="/images/d.svg" data-bp-title="AWS Sec" data-deep-url="/aws/" data-search="aws sec">
+              <a class="nb-bp-card__visual" href="/images/d.svg"><img src="/images/d.svg" alt="AWS Sec" /></a>
+            </article>
+          </section>
+        </div>
+        """
+        res = self._run_node_harness(
+            """
+            const { doc, history, content } = createEnv(
+              "https://nubenetes.com/blueprints/",
+              """ + json.dumps(html) + """
+            );
+            content.querySelector("#nb-bp-track").value = "all";
+            // Multi-select: Azure AND Security & Governance -> 1 card
+            content.querySelector('.nb-bp-pill[data-bp-filter="Azure"]').click();
+            content.querySelector('.nb-bp-pill[data-bp-filter="Security & Governance"]').click();
+            const andVisible = content.querySelector("#nb-bp-visible").textContent;
+            // Add AWS (same cloud group as Azure -> OR within group!) -> 2 cards (Azure Sec + AWS Sec)
+            content.querySelector('.nb-bp-pill[data-bp-filter="AWS"]').click();
+            const orAndVisible = content.querySelector("#nb-bp-visible").textContent;
+            const urlTagParam = history.lastUrl;
+
+            // Click blueprint visual to open native <dialog> lightbox
+            const visual = content.querySelector(".nb-bp-card__visual");
+            doc.dispatchEvent({ type: "click", button: 0, target: visual });
+            const lb = doc.getElementById("nb-bp-lightbox");
+            const lbOpened = Boolean(lb && lb.open && lb._shownModal);
+            const lbTabsCount = lb ? lb.querySelectorAll(".nb-bp-lb-tab").length : 0;
+            const lbTitle = lb ? lb.querySelector("#nb-bp-lightbox-title").textContent : "";
+            return { andVisible, orAndVisible, urlTagParam, lbOpened, lbTabsCount, lbTitle };
+            """
+        )
+        self.assertEqual(res["andVisible"], "1")
+        self.assertEqual(res["orAndVisible"], "2")
+        self.assertIn("tag=", res["urlTagParam"])
+        self.assertTrue(res["lbOpened"])
+        self.assertEqual(res["lbTabsCount"], 2)
+        self.assertEqual(res["lbTitle"], "Azure Sec")
+
+    def test_video_provenance_facets_playlist_hash_vidhub_and_theatre_modal(self):
+        # 1. Deterministic 3-tier provenance filtering + #playlist- hash expansion
+        sub_html = """
+        <h1>Cloud Native Core</h1>
+        <h2>AKS Courses</h2>
+        <div id="playlist-PLvendor1" class="v2-video-anchor"></div>
+        <details class="note">
+          <summary>🎬 🎓 Microsoft Learn · AKS for IT Admins</summary>
+          <div class="video-lazy-container" data-video-id="playlist-PLvendor1" data-channel="vendor" data-format="playlist" data-duration-sec="-1"></div>
+        </details>
+        <div id="video-nub1" class="v2-video-anchor"></div>
+        <details class="note">
+          <summary>🎬 Foundry Agents on AKS (6:46)</summary>
+          <div class="video-lazy-container" data-video-id="nub1" data-channel="nubenetes" data-format="deep-dive" data-duration-sec="406"></div>
+        </details>
+        <div id="video-com1" class="v2-video-anchor"></div>
+        <details class="note">
+          <summary>🎬 Kubernetes Documentary (30:00)</summary>
+          <div class="video-lazy-container" data-video-id="com1" data-channel="community" data-format="deep-dive" data-duration-sec="1800"></div>
+        </details>
+        """
+        res1 = self._run_node_harness(
+            """
+            const { content } = createEnv(
+              "https://nubenetes.com/videos/cloud-native/#playlist-PLvendor1",
+              """ + json.dumps(sub_html) + """
+            );
+            const expandedByHash = content.querySelector("details.note").open;
+            const pillKeys = content.querySelectorAll(".v2-pill").map(p => p.getAttribute("data-filter"));
+            content.querySelector('.v2-pill[data-filter="VENDOR"]').click();
+            const vendorVisible = content.querySelectorAll("details.note").filter(d => !d.classList.contains("v2-filtered-hidden")).map(d => d.querySelector(".video-lazy-container").getAttribute("data-video-id"));
+            content.querySelector(".v2-reset-btn").click();
+            content.querySelector('.v2-pill[data-filter="NUBENETES"]').click();
+            const nubVisible = content.querySelectorAll("details.note").filter(d => !d.classList.contains("v2-filtered-hidden")).map(d => d.querySelector(".video-lazy-container").getAttribute("data-video-id"));
+            content.querySelector(".v2-reset-btn").click();
+            content.querySelector('.v2-pill[data-filter="EXTERNAL"]').click();
+            const comVisible = content.querySelectorAll("details.note").filter(d => !d.classList.contains("v2-filtered-hidden")).map(d => d.querySelector(".video-lazy-container").getAttribute("data-video-id"));
+            return { expandedByHash, pillKeys, vendorVisible, nubVisible, comVisible };
+            """
+        )
+        self.assertTrue(res1["expandedByHash"])
+        self.assertIn("VENDOR", res1["pillKeys"])
+        self.assertEqual(res1["vendorVisible"], ["playlist-PLvendor1"])
+        self.assertEqual(res1["nubVisible"], ["nub1"])
+        self.assertEqual(res1["comVisible"], ["com1"])
+
+        # 2. /videos/ catalog filter bar + injected ▶ Play button + <dialog id="nb-yt-theatre"> & close cleanup
+        hub_html = """
+        <h1>Agentic Video Hub</h1>
+        <div class="nb-vidhub-controls">
+          <input type="search" id="nb-vidhub-search" />
+          <span id="nb-vidhub-visible">0</span>
+          <span id="nb-vidhub-total">0</span>
+          <button type="button" id="nb-vidhub-reset" hidden>Reset</button>
+          <button type="button" class="nb-vidhub-pill active" data-vh-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="nb-vidhub-pill" data-vh-filter="vendor" aria-pressed="false">Vendor</button>
+          <button type="button" class="nb-vidhub-pill" data-vh-filter="blueprint" aria-pressed="false">Blueprint</button>
+        </div>
+        <h2>Official Cloud Vendor Video Courses and Learning Playlists</h2>
+        <table>
+          <tr><th>Provider</th><th>Playlist</th></tr>
+          <tr><td>Microsoft Learn</td><td><a href="https://www.youtube.com/playlist?list=PLfdgU1_-HAx8">AKS for IT Admins</a> <a href="/azure/">Blueprint</a></td></tr>
+        </table>
+        <h2>Official Nubenetes NotebookLM Video Playlists</h2>
+        <h3>AI Agents</h3>
+        <table>
+          <tr><th>Dimension</th><th>Playlist</th></tr>
+          <tr><td>Azure SRE Agent</td><td><a href="https://www.youtube.com/playlist?list=PLRghby2v9o6Q">SRE Agent Series</a></td></tr>
+        </table>
+        """
+        res2 = self._run_node_harness(
+            """
+            const { doc, content } = createEnv(
+              "https://nubenetes.com/videos/",
+              """ + json.dumps(hub_html) + """
+            );
+            const totalText = content.querySelector("#nb-vidhub-total").textContent;
+            const playBtns = content.querySelectorAll(".v2-vidhub-play");
+            content.querySelector('.nb-vidhub-pill[data-vh-filter="vendor"]').click();
+            const vendorVisible = content.querySelector("#nb-vidhub-visible").textContent;
+            content.querySelector('.nb-vidhub-pill[data-vh-filter="blueprint"]').click();
+            const bpVisible = content.querySelector("#nb-vidhub-visible").textContent;
+            content.querySelector('.nb-vidhub-pill[data-vh-filter="all"]').click();
+
+            // Click ▶ Play to open native <dialog id="nb-yt-theatre">
+            doc.dispatchEvent({ type: "click", button: 0, target: playBtns[0] });
+            const dlg = doc.getElementById("nb-yt-theatre");
+            const opened = Boolean(dlg && dlg.open && dlg._shownModal);
+            const iframeSrc = dlg && dlg.querySelector("iframe") ? dlg.querySelector("iframe").getAttribute("src") : "";
+            const isShortCls = dlg ? dlg.classList.contains("nb-yt-theatre--short") : true;
+            dlg.close();
+            const iframeAfterClose = dlg ? Boolean(dlg.querySelector("iframe")) : true;
+            return { totalText, playBtnCount: playBtns.length, vendorVisible, bpVisible, opened, iframeSrc, isShortCls, iframeAfterClose };
+            """
+        )
+        self.assertEqual(res2["totalText"], "2")
+        self.assertEqual(res2["playBtnCount"], 2)
+        self.assertEqual(res2["vendorVisible"], "1")
+        self.assertEqual(res2["bpVisible"], "1")
+        self.assertTrue(res2["opened"])
+        self.assertIn("youtube-nocookie.com/embed/videoseries?list=PLfdgU1_-HAx8", res2["iframeSrc"])
+        self.assertFalse(res2["isShortCls"])
+        self.assertFalse(res2["iframeAfterClose"])
+
+        # 3. Homepage Short link opens 9:16 Theatre Modal
+        short_html = """
+        <h1>Nubenetes Elite Portal (V2)</h1>
+        <div class="video-short-card">
+          <a href="https://www.youtube.com/shorts/MO4MDktKsXI" target="_blank" rel="noopener noreferrer" class="video-short-card__media">Play</a>
+          <div class="video-short-card__title"><a href="https://www.youtube.com/shorts/MO4MDktKsXI">Memory Snapshots</a></div>
+        </div>
+        """
+        res3 = self._run_node_harness(
+            """
+            const { doc, content } = createEnv(
+              "https://nubenetes.com/",
+              """ + json.dumps(short_html) + """
+            );
+            const link = content.querySelector(".video-short-card__media");
+            doc.dispatchEvent({ type: "click", button: 0, target: link });
+            const dlg = doc.getElementById("nb-yt-theatre");
+            return {
+              opened: Boolean(dlg && dlg.open),
+              shortCls: Boolean(dlg && dlg.classList.contains("nb-yt-theatre--short")),
+              src: dlg && dlg.querySelector("iframe") ? dlg.querySelector("iframe").getAttribute("src") : ""
+            };
+            """
+        )
+        self.assertTrue(res3["opened"])
+        self.assertTrue(res3["shortCls"])
+        self.assertIn("youtube-nocookie.com/embed/MO4MDktKsXI", res3["src"])
+
     def test_css_and_js_compatibility_guards(self):
         css = ELITE_CSS.read_text(encoding="utf-8")
         for token in (
@@ -605,6 +863,14 @@ console.log(JSON.stringify(result));
             ".v2-seg-btn[aria-pressed=\"true\"]",
             ".v2-more-pills",
             ".v2-flat-toggle",
+            ".v2-cat-intel",
+            ".v2-top-picks",
+            "dialog.nb-bp-lightbox:modal",
+            "dialog.nb-yt-theatre:modal",
+            ".v2-inline-watch",
+            ".nb-vidhub-controls",
+            ".video-lazy-playlist-bg",
+            "overscroll-behavior: contain",
             "@media (pointer: coarse)",
             "@media (forced-colors: active)",
         ):
@@ -616,6 +882,10 @@ console.log(JSON.stringify(result));
             "#video-",
             "initBlueprintGallery",
             "initLazyVideos",
+            "ensureBlueprintLightbox",
+            "ensureVideoTheatreModal",
+            "initVideoHubCatalogFilter",
+            ".v2-resources-start",
             "focusgroup=\"toolbar wrap\"",
         ):
             self.assertIn(token, js)

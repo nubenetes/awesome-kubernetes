@@ -9,12 +9,12 @@
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[GUIDE]",
-    "[EMERGING]",
     "[ENTERPRISE-STABLE]",
     "[SERVERLESS]",
     "[CASE STUDY]",
     "[DE FACTO STANDARD]",
-    "[GPU]"
+    "[GPU]",
+    "[LLM]"
   ],
   "resources": [
     {
@@ -53,7 +53,6 @@
       "cncf_status": null,
       "tags": [
         "[EDGE-COMPUTING]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[LAMBDA]",
         "[SERVERLESS]",
@@ -70,7 +69,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[INFERENCE]",
@@ -89,7 +87,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[HEADLAMP]",
         "[KNATIVE]",

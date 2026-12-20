@@ -7,10 +7,10 @@
   "resource_count": 33,
   "fresh_2025_2026_count": 27,
   "top_tags": [
-    "[EMERGING]",
-    "[ENTERPRISE-STABLE]",
-    "[DE FACTO STANDARD]",
     "[GPU]",
+    "[DE FACTO STANDARD]",
+    "[ENTERPRISE-STABLE]",
+    "[EMERGING]",
     "[KUBERNETES]",
     "[MLOPS]",
     "[LEGACY]",
@@ -29,7 +29,6 @@
         "[CLOUD-NATIVE]",
         "[CONTAINER-ORCHESTRATION]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[MICROSERVICES]"
       ],
       "summary": "Kubernetes is the foundational open-source platform for managing containerized workloads and services across distributed clusters. Curator Insight: As the de facto standard for cloud-native orchestration, it provides resilient scaling, declarative configuration, and extensive extensibility via custom resources. Live Grounding confirms it continues to anchor enterprise infrastructure globally, supporting vast ecosystems of operators and plugins."
@@ -123,7 +122,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[INFRASTRUCTURE-AS-CODE]",
         "[KUBERNETES]",
@@ -141,7 +139,6 @@
       "cncf_status": null,
       "tags": [
         "[CONFORMANCE]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[MULTI-CLOUD]",
         "[WORKLOADS]"
@@ -157,7 +154,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GPU-OPERATOR]",
         "[GPU]",
@@ -178,7 +174,6 @@
         "[ARM]",
         "[CUDA]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[KUBERNETES]",
         "[MULTI-TENANT]"
@@ -197,7 +192,6 @@
         "[AI]",
         "[ARCHITECTURE]",
         "[CONFORMANCE]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[MLOPS]"
@@ -215,7 +209,6 @@
       "tags": [
         "[AIOPS]",
         "[AUTONOMOUS-RECOVERY]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GPU-ORCHESTRATION]",
         "[GPU]",
@@ -233,7 +226,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[HPC]",
         "[NUMA]",
@@ -251,7 +243,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[FLEET-MANAGEMENT]",
         "[GPU]",
@@ -270,7 +261,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GPU-SHARING]",
         "[GPU]",
         "[KUBERNETES]",
@@ -288,7 +278,6 @@
       "cncf_status": null,
       "tags": [
         "[CICD]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GITHUB-ACTIONS]",
         "[GPU]",
@@ -308,7 +297,6 @@
       "tags": [
         "[AI-INFRASTRUCTURE]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[KUBERNETES]",
         "[SCHEDULING]"
@@ -325,8 +313,6 @@
       "cncf_status": null,
       "tags": [
         "[COST-OPTIMIZATION]",
-        "[EMERGING]",
-        "[ENTERPRISE-STABLE]",
         "[LEGACY]",
         "[MEMORY-MANAGEMENT]",
         "[SCHEDULING]"
@@ -345,7 +331,6 @@
         "[AI-AGENTS]",
         "[AUTOMATION]",
         "[CASE STUDY]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Hugging Face transformed its release cycle for the `huggingface_hub` Python client from a monthly cadence to a weekly rhythm by integrating AI into their GitHub Actions pipeline. By utilizing open-weights models to draft release notes and PR summaries, the team decoupled creative drafting from deterministic code validation while maintaining a critical human-in-the-loop checkpoint for final judgment. This architecture demonstrates how maintainers can construct cost-effective, agentic CI/CD workflows using entirely open-source infrastructure."
@@ -361,8 +346,6 @@
       "tags": [
         "[ARCHITECTURE]",
         "[BATCH-PROCESSING]",
-        "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[LEGACY]",
         "[MLOPS]",
         "[STATEFULSETS]",
@@ -380,9 +363,7 @@
       "cncf_status": null,
       "tags": [
         "[AI-INFRASTRUCTURE]",
-        "[DE FACTO STANDARD]",
         "[DRA]",
-        "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[HARDWARE]",
         "[LEGACY]"
@@ -400,7 +381,6 @@
       "tags": [
         "[CGROUPS]",
         "[EBPF]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[LINUX]",
         "[PERFORMANCE]",
@@ -417,7 +397,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GPU-ORCHESTRATION]",
         "[GPU]",

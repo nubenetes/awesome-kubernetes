@@ -4,17 +4,17 @@
   "title": "DevOps",
   "dimension": "Platform & Site Reliability",
   "url": "https://nubenetes.com/devops/",
-  "resource_count": 231,
-  "fresh_2025_2026_count": 42,
+  "resource_count": 235,
+  "fresh_2025_2026_count": 46,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[DE FACTO STANDARD]",
     "[DRP-RESILIENCE]",
     "[ENTERPRISE-STABLE]",
-    "[EMERGING]",
-    "[GUIDE]",
     "[LEGACY]",
-    "[SOVEREIGN-EU]"
+    "[GUIDE]",
+    "[SOVEREIGN-EU]",
+    "[CASE STUDY]"
   ],
   "resources": [
     {
@@ -78,8 +78,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[LEGACY]"
       ],
       "summary": "This architectural overview examines the comprehensive DevOps landscape within traditional on-premises enterprise data centers, spanning legacy virtualization, bare-metal orchestration, and tooling chains. It addresses the friction points of integrating modern CI/CD patterns with strict hardware provisioning constraints. The primary trade-off involves balancing the agility of container adoption against legacy hardware maintenance overhead. It helps organizations bridge traditional enterprise IT with modern cloud-native methodologies."
@@ -150,6 +148,24 @@
       "summary": "An extensive, highly-vetted community map outlining modern DevOps and platform engineering educational pathways. Synthesizes knowledge milestones across systems internals, network protocols, continuous integration/continuous delivery protocols, and hybrid observability."
     },
     {
+      "title": "Behind the Scenes: Evolving Netflix's Ads Event Pipeline for Live — Part II",
+      "url": "https://netflixtechblog.com/behind-the-scenes-evolving-netflixs-ads-event-pipeline-for-live-part-ii-826ebf9ad9fb?source=rss----2615bd06b42e---4",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AD-TECH]",
+        "[CASE STUDY]",
+        "[DATA-PIPELINE]",
+        "[EVENT-DRIVEN]",
+        "[LEGACY]",
+        "[LIVE-STREAMING]"
+      ],
+      "summary": "Netflix details the evolution and scaling of its Ads Event pipeline to support massive live broadcasting workloads. Approaching the challenge as a complex system design problem, the engineering team successfully replaced fragmented, legacy pipelines with a unified, high-throughput event processing architecture. This case study offers critical insights into building resilient, real-time data pipelines capable of handling unpredictable, spiky traffic during global live events."
+    },
+    {
       "title": "DevOps Tools",
       "url": "https://nubenetes.com/devops-tools",
       "year": "2026",
@@ -158,10 +174,22 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Catalog of modern DevOps tooling encompassing continuous integration, artifact storage, automated testing, container scheduling, and real-time telemetry pipelines to build stable, production-ready release processes."
+    },
+    {
+      "title": "Google announces new community investments in Missouri",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/missouri-programs",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]"
+      ],
+      "summary": "* **Curator Insight**: Google's investment strategy in Missouri underscores the growing interdependence between ultra-scale data centers, clean grid energy initiatives, and local workforce preparedness. * **Live Grounding**: Industry analysts note that securing regional power infrastructures is becoming a primary bottleneck for hyper-scale cloud deployments supporting next-generation machine learning workloads."
     },
     {
       "title": "NoOps",
@@ -172,10 +200,42 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Comprehensive conceptual guide on NoOps (No Operations). Describes the strategic path to fully outsourcing infrastructure layers to automated platforms, serverless paradigms, and self-healing systems so engineering can focus 100% on application logic."
+    },
+    {
+      "title": "OpenAI models are coming to Google Cloud",
+      "url": "https://openai.com/index/openai-models-google-cloud",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CODEX]",
+        "[DE FACTO STANDARD]",
+        "[MODEL-GARDEN]",
+        "[MULTI-CLOUD]",
+        "[PARTNERSHIP]"
+      ],
+      "summary": "Curator Insight: Multi-cloud interoperability is essential for enterprise AI adoption in regulated industries. Live Grounding evidence confirms a strategic partnership bringing OpenAI's frontier models and Codex agentic workflows natively to Google Cloud's Model Garden. This integration allows organizations to leverage OpenAI's reasoning capabilities while maintaining Google Cloud's centralized data governance, compliance controls, and high-performance infrastructure."
+    },
+    {
+      "title": "tokenizers v1: encode, decode and scaling, measured",
+      "url": "https://huggingface.co/blog/tokenizers-v1",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[PERFORMANCE-OPTIMIZATION]",
+        "[RUST]",
+        "[TOKENIZATION]"
+      ],
+      "summary": "Hugging Face has released tokenizers v1, migrating to native thread processing and independent instances for dramatic throughput improvements. The architectural shift away from regex to bitstreams drastically accelerates the encode and decode paths, demonstrating up to 30x faster encoding on consumer hardware. This release fortifies the foundational layer of transformer-based data pipelines for industrial-scale deployment."
     },
     {
       "title": "Azure App Service Auto-Heal: Capturing Relevant Data During Performance Issues",
@@ -186,7 +246,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "A technical breakdown of the Azure App Service Auto-Heal capability, showing how to trigger automated mitigation actions during performance regressions. It explains how to collect diagnostic artifacts, such as thread dumps, memory dumps, and profiler traces, right before an instance restarts. This proactive debugging practice prevents transient microservice failures from escalating into major outages."
@@ -244,8 +303,6 @@
       "gh_license": "MIT",
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
-        "[ENTERPRISE-STABLE]",
         "[LEGACY]"
       ],
       "summary": "An essential open-source PowerShell tool designed to export entire Microsoft Entra ID tenant configurations to local JSON files. In 2026, EntraExporter is widely used by security and architecture teams to establish configuration baselines, detect drift, and archive tenant states for compliance audits."
@@ -272,7 +329,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": "sandbox",
       "tags": [
-        "[COMMUNITY-TOOL]",
         "[EMERGING]"
       ],
       "summary": "Kusion is an open-source intent-driven declarative configuration engine. Uses structured schema architectures (KCL) to compile application delivery models into multi-cloud platform resources, helping developers manage infrastructure and application lifecycles natively."
@@ -633,59 +689,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Technical documentation and implementation reference for cloudbees.com: How to Nail DevOps Governance and Compliance in a Highly Regulated Industry 🌟 covering DevOps Docs in DevOps (cloudbees.com)."
-    },
-    {
-      "title": "Debuild",
-      "url": "https://sharif.io",
-      "year": "N/A",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Technical documentation and implementation reference for Debuild covering GPT 3 Tools in DevOps (sharif.io)."
-    },
-    {
-      "title": "Digestible DevOps: The 7 DevOps Practices",
-      "url": "https://levelup.gitconnected.com/digestible-devops-the-7-devops-practices-8bd8b34e1418?gi=2b2636efcded",
-      "year": "N/A",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Technical documentation and implementation reference for Digestible DevOps: The 7 DevOps Practices covering DevOps Docs in DevOps (levelup.gitconnected.com)."
-    },
-    {
-      "title": "Full Cycle Developers at Netflix — Operate What You Build",
-      "url": "https://netflixtechblog.com/full-cycle-developers-at-netflix-a08c31f83249?gi=b0b46c74fee6",
-      "year": "N/A",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Technical documentation and implementation reference for Full Cycle Developers at Netflix — Operate What You Build covering Netflix and DevOps in DevOps (netflixtechblog.com)."
-    },
-    {
-      "title": "itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps",
-      "url": "https://www.techtarget.com/it-strategy/answer/ITPro-Today-Network-Computing-IoT-World-Today-combine-with-TechTarget",
-      "year": "N/A",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]",
-        "[SOVEREIGN-EU]"
-      ],
-      "summary": "Technical documentation and implementation reference for itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps covering State of DevOps. Googles DevOps Research and Assessment DORA in DevOps (techtarget.com)."
     }
   ]
 }

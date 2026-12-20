@@ -65,7 +65,6 @@
       "gh_license": "MIT-0",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "A historical repository containing sample AWS WAF rule sets and templates. Note: This repository is now officially archived by AWS. Contemporary deployment architectures rely on AWS Managed Rules or centralized configurations managed through AWS Firewall Manager rather than maintaining customized version-one JSON rules."
@@ -107,7 +106,6 @@
       "tags": [
         "[CI-CD]",
         "[DEVSECOPS]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[SECURITY-SCANNING]",
         "[VULNERABILITY-MANAGEMENT]"

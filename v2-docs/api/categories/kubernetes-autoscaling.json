@@ -11,10 +11,10 @@
     "[DE FACTO STANDARD]",
     "[EMERGING]",
     "[AUTOSCALING]",
-    "[ENTERPRISE-STABLE]",
     "[GPU]",
     "[GUIDE]",
-    "[KUBERNETES]"
+    "[KUBERNETES]",
+    "[EBPF]"
   ],
   "resources": [
     {
@@ -80,7 +80,6 @@
       "tags": [
         "[AUTOSCALING]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[FINOPS]",
         "[KUBERNETES]",
         "[SERVERLESS]"
@@ -97,8 +96,6 @@
       "cncf_status": null,
       "tags": [
         "[AUTOSCALING]",
-        "[EMERGING]",
-        "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[KUBERNETES]",
         "[LEGACY]",

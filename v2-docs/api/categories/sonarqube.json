@@ -87,7 +87,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[ENTERPRISE-STABLE]",
         "[LEGACY]"
       ],
       "summary": "Technical documentation outlining SonarScanner environment requirements for legacy Ant build systems. It provides baseline compliance parameters for running static code analysis within older enterprise build pipelines. Software architects reference this to maintain code quality gates across non-standard build toolchains."

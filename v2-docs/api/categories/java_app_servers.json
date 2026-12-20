@@ -8,8 +8,8 @@
   "fresh_2025_2026_count": 6,
   "top_tags": [
     "[COMMUNITY-TOOL]",
-    "[EMERGING]",
     "[ENTERPRISE-STABLE]",
+    "[EMERGING]",
     "[LEGACY]"
   ],
   "resources": [
@@ -22,7 +22,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "The official Docker image for Payara Micro, a lightweight, cloud-optimized container runtime designed specifically for MicroProfile applications. Live Grounding shows Payara Micro is extensively used in dynamic, auto-scaling Kubernetes microservice pods due to its rapid startup and low configuration overhead."
@@ -36,7 +35,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "The project homepage for WildFly, Red Hat's open-source application server executing modern Jakarta EE specifications. Live Grounding highlights WildFly as a high-performance, modular system featuring fast startup and low memory usage, heavily favored for container deployments."
@@ -50,7 +48,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[LEGACY]"
       ],
       "summary": "The official Docker Hub repository for Payara Server Full, providing ready-made container images for complete Jakarta EE runtime capabilities. Live Grounding shows its primary use in legacy system migration, allowing enterprise operations to orchestrate monolithic workloads with modern container tooling."
@@ -64,7 +61,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[COMMUNITY-TOOL]",
         "[EMERGING]"
       ],
       "summary": "Demonstrates how to dynamically install Java 23 onto Azure DevOps pipeline agents using automated setup tasks. In 2026, using localized runtime installation tasks is preferred over relying on pre-baked VM images, allowing pipelines to remain flexible and easily adapt to new framework versions."

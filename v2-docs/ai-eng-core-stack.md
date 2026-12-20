@@ -9,14 +9,14 @@ trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai-eng-core-stack.md"
 description: "Top AI Engineering: Core AI & Models resources for 2026, AI-ranked: Hugging Face LLM Course, LLMs-from-scratch and more — curated Cloud Native tools, guides and."
+search:
+  boost: 2
 ---
 # Core AI, Python and Foundation Models Stack (AI Engineering Pillar 1)
 
-!!! tip "Nubenetes V2 Elite Portal"
-    You are browsing the AI-Curated V2 Elite Edition. Looking for the exhaustive list of references? Check out the [**V1 Historical Archive**](/v1/ai-eng-core-stack/).
-
-!!! info "Architectural Context"
-    Detailed reference for Core AI, Python and Foundation Models Stack (AI Engineering Pillar 1) in the context of AI.
+<div class="v2-cat-intel" markdown="0">
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">AI</span><span class="v2-intel-chip"><strong>15</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>15</strong> Fresh (2025–2026)</span><a class="v2-intel-v1" href="/v1/ai-eng-core-stack/">📚 V1 Archive ↗</a></div>
+</div>
 
 !!! abstract "Deep-Dive Topic Pages"
     [AI Engineering Roadmap](ai-engineering.md) · [2. App Frameworks](ai-eng-app-frameworks.md) · [3. Cloud, Docker & K8s](ai-eng-infra-cloud.md) · [4. Evals & Observability](ai-eng-prod-evals.md) · [AI Courses Hub](elearning.md)
@@ -107,25 +107,48 @@ Python appears in **68.4%** of 2026 AI Engineer job postings, but production tea
 While 80%+ of AI applications start with prompting and [RAG](/ai-rag-okf/), **[PyTorch](https://pytorch.org/tutorials/) (`18.6%`)** remains critical for embeddings and domain adaptation via **PEFT / LoRA / QLoRA** ([Hugging Face LLM Course](https://huggingface.co/learn/llm-course/chapter1/1), [LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch), [OpenAI Cookbook](https://github.com/openai/openai-cookbook)).
 
 
+
+## Essential Picks
+
+<div class="v2-top-picks" markdown="0">
+<article class="v2-pick-card">
+  <div class="v2-pick-card__head"><span class="v2-pick-card__badge">DE FACTO STANDARD</span><span class="v2-pick-card__meta">🌟🌟🌟🌟🌟 · 2026</span></div>
+  <div class="v2-pick-card__title"><a href="https://huggingface.co/learn/llm-course/chapter1/1" target="_blank" rel="noopener noreferrer">Hugging Face LLM Course</a></div>
+  <p class="v2-pick-card__desc">Free ($0 / €0.00). Comprehensive open-source LLM engineering course covering Hugging Face Transformers, tokenizers, datasets, PEFT/LoRA...</p>
+</article>
+<article class="v2-pick-card">
+  <div class="v2-pick-card__head"><span class="v2-pick-card__badge">DE FACTO STANDARD</span><span class="v2-pick-card__meta">⭐ 107k · 2024</span></div>
+  <div class="v2-pick-card__title"><a href="https://github.com/rasbt/LLMs-from-scratch" target="_blank" rel="noopener noreferrer">LLMs-from-scratch</a></div>
+  <p class="v2-pick-card__desc">Curator Insight highlights this acclaimed resource for building a fully functional PyTorch Transformer from scratch. Live Grounding verifies it is...</p>
+</article>
+<article class="v2-pick-card">
+  <div class="v2-pick-card__head"><span class="v2-pick-card__badge">DE FACTO STANDARD</span><span class="v2-pick-card__meta">⭐ 74k · 2023</span></div>
+  <div class="v2-pick-card__title"><a href="https://github.com/openai/openai-cookbook" target="_blank" rel="noopener noreferrer">github.com/openai/openai-cookbook: OpenAI Cookbook</a></div>
+  <p class="v2-pick-card__desc">The official, highly detailed cookbook of integration patterns and code recipes from OpenAI. Live Grounding and Curator Insight rate this as the...</p>
+</article>
+<article class="v2-pick-card">
+  <div class="v2-pick-card__head"><span class="v2-pick-card__badge">DE FACTO STANDARD</span><span class="v2-pick-card__meta">⭐ 105k · 2026</span></div>
+  <div class="v2-pick-card__title"><a href="https://github.com/fastapi/fastapi/releases/tag/0.165.2" target="_blank" rel="noopener noreferrer">FastAPI 0.165.2</a></div>
+  <p class="v2-pick-card__desc">Fixes OpenTelemetry 1.46 logging compatibility and documents CSRF security considerations when using Pydantic&#x27;s Json type.</p>
+</article>
+</div>
+
+<div id="curated-resources" class="v2-resources-start"></div>
+
 ## Artificial Intelligence
 
 ### Deep Learning
 
-#### Large Language Models
-
-  - **(2024)** [==LLMs-from-scratch==](https://github.com/rasbt/LLMs-from-scratch) <span class='md-tag md-tag--info'>⭐ 107277</span> <svg class="v2-sparkline" width="50" height="15" viewBox="0 0 50 15" style="vertical-align: middle; display: inline-block; margin-left: 6px;" title="Activity Trend"><defs><linearGradient id="spark-grad-5746f3ae" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(34, 211, 238, 0.2)" /><stop offset="100%" stop-color="var(--md-accent-fg-color)" /></linearGradient></defs><path class="v2-sparkline-path" d="M 0 5 L 10 12 L 20 2 L 30 2 L 40 7 L 50 5" fill="none" stroke="url(#spark-grad-5746f3ae)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="50" cy="5" r="2" fill="var(--md-accent-fg-color)" /></svg> <span class='md-tag md-tag--warning'>[PYTHON CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — Curator Insight highlights this acclaimed resource for building a fully functional PyTorch Transformer from scratch. Live Grounding verifies it is an indispensable textbook for AI engineers, laying bare tokenization, self-attention calculations, optimization loops, and model loading mechanics without library abstractions.
+  - **(2024)** [==LLMs-from-scratch==](https://github.com/rasbt/LLMs-from-scratch) <span class='md-tag md-tag--info'>⭐ 107k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-02'>🟢 2026-10</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — Curator Insight highlights this acclaimed resource for building a fully functional PyTorch Transformer from scratch. Live Grounding verifies it is an indispensable textbook for AI engineers, laying bare tokenization, self-attention calculations, optimization loops, and model loading mechanics without library abstractions.
 ### Generative AI Engineering
 
-#### API Integration Patterns
-
-  - **(2023)** [==github.com/openai/openai-cookbook: OpenAI Cookbook==](https://github.com/openai/openai-cookbook) <span class='md-tag md-tag--info'>⭐ 74150</span> <svg class="v2-sparkline" width="50" height="15" viewBox="0 0 50 15" style="vertical-align: middle; display: inline-block; margin-left: 6px;" title="Activity Trend"><defs><linearGradient id="spark-grad-e9870985" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(34, 211, 238, 0.2)" /><stop offset="100%" stop-color="var(--md-accent-fg-color)" /></linearGradient></defs><path class="v2-sparkline-path" d="M 0 6 L 10 13 L 20 13 L 30 11 L 40 12 L 50 5" fill="none" stroke="url(#spark-grad-e9870985)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="50" cy="5" r="2" fill="var(--md-accent-fg-color)" /></svg> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> <span class='md-tag md-tag--warning'>[PYTHON CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — The official, highly detailed cookbook of integration patterns and code recipes from OpenAI. Live Grounding and Curator Insight rate this as the definitive reference for engineering structured JSON model outputs, semantic embedding databases, low-latency streaming endpoints, and high-throughput bulk operations.
+  - **(2023)** [==github.com/openai/openai-cookbook: OpenAI Cookbook==](https://github.com/openai/openai-cookbook) <span class='md-tag md-tag--info'>⭐ 74k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-06-14'>🟢 2026-06</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — The official, highly detailed cookbook of integration patterns and code recipes from OpenAI. Live Grounding and Curator Insight rate this as the definitive reference for engineering structured JSON model outputs, semantic embedding databases, low-latency streaming endpoints, and high-throughput bulk operations.
 ## Career and Industry
 
-### Elearning
-
-#### Leading Open And Multi-cloud AI Alternatives
-
   - **(2026)** [==Hugging Face LLM Course==](https://huggingface.co/learn/llm-course/chapter1/1) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — Free ($0 / €0.00). Comprehensive open-source LLM engineering course covering Hugging Face Transformers, tokenizers, datasets, PEFT/LoRA fine-tuning, and Hub evaluation.
+## Production Python For AI Systems (1)
+
+  - **(2026)** [FastAPI 0.165.2](https://github.com/fastapi/fastapi/releases/tag/0.165.2) <span class='md-tag md-tag--info'>⭐ 105k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-12-11'>🟢 2026-12</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Fixes OpenTelemetry 1.46 logging compatibility and documents CSRF security considerations when using Pydantic's Json type.
 ## Curated References And Learning Resources
 
   - **(2026)** [Anthropic Prompt Engineering Overview](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Official technical guide covering XML structuring, chain-of-thought, tool schemas, and evaluation-driven prompting.
@@ -136,24 +159,17 @@ While 80%+ of AI applications start with prompting and [RAG](/ai-rag-okf/), **[P
   - **(2026)** [Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile](https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — Technical guide to CUDA 13.5 Tile/SIMT interoperability, enabling tile-based GPU kernels to invoke cuFFTDx and NVSHMEM device libraries inside a single kernel.
   - **(2026)** [TLX.ops: Bridging Kernel Research and Real-World Performance](https://pytorch.org/blog/tlx-ops-bridging-kernel-research-and-real-world-performance) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — First-principles engineering guide to TLX.ops, a reusable PyTorch/Triton GPU kernel catalog for GEMM, Flash Attention, MoE, and normalization achieving up to 1.4x speedups over cuBLAS and hipBLASLt.
   - **(2026)** [TorchTLX: Architecture-Specific TLX Kernels and Fusion in TorchInductor](https://pytorch.org/blog/torchtlx) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — Joint Meta and AMD compiler integration exposing low-level Triton extension (TLX) kernels and advanced fusion templates inside PyTorch 2 TorchInductor for Hopper, Blackwell, and Instinct GPUs.
-## Production Python For AI Systems (1)
-
-  - **(2026)** [FastAPI 0.165.2](https://github.com/fastapi/fastapi/releases/tag/0.165.2) <span class='md-tag md-tag--info'>⭐ 105366</span> <svg class="v2-sparkline" width="50" height="15" viewBox="0 0 50 15" style="vertical-align: middle; display: inline-block; margin-left: 6px;" title="Activity Trend"><defs><linearGradient id="spark-grad-a0f95d2b" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="rgba(34, 211, 238, 0.2)" /><stop offset="100%" stop-color="var(--md-accent-fg-color)" /></linearGradient></defs><path class="v2-sparkline-path" d="M 0 7 L 10 2 L 20 10 L 30 11 L 40 11 L 50 5" fill="none" stroke="url(#spark-grad-a0f95d2b)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="50" cy="5" r="2" fill="var(--md-accent-fg-color)" /></svg> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> — Fixes OpenTelemetry 1.46 logging compatibility and documents CSRF security considerations when using Pydantic's Json type.
-## Prompt Engineering Structured Outputs And Defense
-
-  - **(2026)** [Decision Models in Hugging Face](https://huggingface.co/blog/decision) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Hugging Face introduces the Decision Model interface (`DecisionPipeline`, `AutoModelForDecision`, `/v1/systemone`) to replace slow generative JSON routing with single-pass calibrated probabilities.
 ## Pytorch Embeddings And Fine-tuning PEFT And Lora
 
   - **(2026)** [DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency](https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Pure-RL post-training of Qwen3.8-27B on 1,200 long-horizon agent tasks using RadixArk's Miles framework, hitting 37% MFU and doubling Terminal-Bench 4.1 pass@1 (5.6% to 12.0%).
   - **(2026)** [Palette: Teaching a Small Model to Build Decks in Your Design Language](https://huggingface.co/blog/ibm-research/palette-deck-building) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — IBM Research fine-tunes a 20B open-weight model with a dual-role LoRA adapter and render-repair loop to generate brand-compliant slide decks.
   - **(2026)** [TorchCodec 1.0: The Media Layer of PyTorch](https://pytorch.org/blog/torchcodec-1-0-the-media-layer-of-pytorch) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — GA release of PyTorch's unified video, audio, and image decoding/encoding library featuring hardware-accelerated NVDEC GPU support and stable, GIL-releasing low-level pipeline APIs.
+## Prompt Engineering Structured Outputs And Defense
+
+  - **(2026)** [Decision Models in Hugging Face](https://huggingface.co/blog/decision) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Hugging Face introduces the Decision Model interface (`DecisionPipeline`, `AutoModelForDecision`, `/v1/systemone`) to replace slow generative JSON routing with single-pass calibrated probabilities.
 ## Software Engineering
 
-### Web Frameworks
-
-#### Asynchronous Frameworks
-
-  - **(2026)** [FastAPI 🌟](https://fastapi.tiangolo.com) <span class='md-tag md-tag--warning'>[PYTHON CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Official technical specifications for FastAPI, Python's leading ASGI-compliant framework for building low-latency endpoints. Evaluates native async execution loops, automated Pydantic schema validation, and high-performance routing layouts.
+  - **(2026)** [FastAPI 🌟](https://fastapi.tiangolo.com) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Official technical specifications for FastAPI, Python's leading ASGI-compliant framework for building low-latency endpoints. Evaluates native async execution loops, automated Pydantic schema validation, and high-performance routing layouts.
 
 ---
 💡 **Explore Related:** [AI Engineering Roadmap](./ai-engineering.md) | [AI Engineering: App Frameworks](./ai-eng-app-frameworks.md) | [AI Engineering: Cloud & Kubernetes](./ai-eng-infra-cloud.md)

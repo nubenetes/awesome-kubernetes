@@ -23,7 +23,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Production CNCF storage operator orchestrating Ceph block, file, and S3 object clusters with RBD asynchronous mirroring across European private data centers."

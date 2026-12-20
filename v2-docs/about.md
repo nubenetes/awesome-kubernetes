@@ -12,11 +12,9 @@ description: "Top About resources for 2026, AI-ranked: Argo CD, AWX and more —
 ---
 # About Nubenetes
 
-!!! tip "Nubenetes V2 Elite Portal"
-    You are browsing the AI-Curated V2 Elite Edition. Looking for the exhaustive list of references? Check out the [**V1 Historical Archive**](/v1/about/).
-
-!!! info "Architectural Context"
-    Detailed reference for About Nubenetes in the context of Architectural Foundations.
+<div class="v2-cat-intel" markdown="0">
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Architectural Foundations</span><span class="v2-intel-chip"><strong>16</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>12</strong> Fresh (2025–2026)</span><span class="v2-intel-chip v2-intel-chip--cncf"><strong>1</strong> CNCF</span><a class="v2-intel-v1" href="/v1/about/">📚 V1 Archive ↗</a></div>
+</div>
 
 ## The Nubenetes Engineering Manifest
 
@@ -24,8 +22,8 @@ description: "Top About resources for 2026, AI-ranked: Argo CD, AWX and more —
     ==*"Open Source is most successful when is played as a positive sum game" (Sarah Novotny)*==
 
 <div class="video-embed-grid">
-  <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/GZl7N8sXyEo" title="Cowboy Bebop - Tank!" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
-  <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/t_hdOVsdRSE" title="Jimmy Sax - Time" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+  <div class="video-embed"><div class="video-lazy-container" role="button" tabindex="0" data-video-id="GZl7N8sXyEo" data-video-url="https://www.youtube-nocookie.com/embed/GZl7N8sXyEo" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);"><img src="https://img.youtube.com/vi/GZl7N8sXyEo/hqdefault.jpg" alt="Cowboy Bebop - Tank!" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.85; transition: opacity 0.3s, transform 0.3s;" /><div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.72); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;"><svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff;"><path d="M8 5v14l11-7z"/></svg></div></div></div>
+  <div class="video-embed"><div class="video-lazy-container" role="button" tabindex="0" data-video-id="t_hdOVsdRSE" data-video-url="https://www.youtube-nocookie.com/embed/t_hdOVsdRSE" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);"><img src="https://img.youtube.com/vi/t_hdOVsdRSE/hqdefault.jpg" alt="Jimmy Sax - Time" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.85; transition: opacity 0.3s, transform 0.3s;" /><div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.72); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;"><svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff;"><path d="M8 5v14l11-7z"/></svg></div></div></div>
 </div>
 
 ### 1. The Genesis: Munich 2018
@@ -136,6 +134,8 @@ While certifications like CKA are prominent on CVs, they are frequently utilized
 > *"I am a big fan of the scientific method. Engineers do not build bridges from a right or left perspective... hello! I have a problem, can you help me? Engineers rely on evidence."* — **Mark Stevenson**
 
 ---
+
+<div id="curated-resources" class="v2-resources-start"></div>
 
 ## Artificial Intelligence
 

@@ -10,9 +10,9 @@
     "[COMMUNITY-TOOL]",
     "[GUIDE]",
     "[DE FACTO STANDARD]",
+    "[EBPF]",
     "[ENTERPRISE-STABLE]",
     "[EMERGING]",
-    "[EBPF]",
     "[GPU]",
     "[METRICS]"
   ],
@@ -66,8 +66,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[LEGACY]"
       ],
@@ -136,7 +134,6 @@
       "cncf_status": null,
       "tags": [
         "[EBPF]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "An open-source, eBPF-driven network monitoring and L7 protocol debugging engine offering Wireshark-like inspection for Kubernetes. Captures, decodes, and records TCP/UDP traffic at the kernel level across dynamic microservices."
@@ -151,7 +148,6 @@
       "cncf_status": null,
       "tags": [
         "[AUTOSCALING]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[METRICS]",
@@ -171,7 +167,6 @@
         "[API]",
         "[AUTOSCALING]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[METRICS]"
       ],
       "summary": "Details the graduation of the `metrics.k8s.io` API to stable (v1) in Kubernetes v1.37. This solidifies the foundational API for HPA and resource consumption tracking, ensuring enterprise-grade backward compatibility. A critical milestone for operators relying on standardized telemetry for automated scaling logic."
@@ -186,7 +181,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[KUBERNETES]",
         "[MCP]",
@@ -329,7 +323,6 @@
       "cncf_status": null,
       "tags": [
         "[EBPF]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Microsoft's eBPF-powered cloud-native network observability platform. Delivers deep distributed packet captures, connection tracking, and granular network telemetry for debugging multi-cluster Kubernetes deployments."
@@ -343,7 +336,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": "sandbox",
       "tags": [
-        "[COMMUNITY-TOOL]",
         "[EMERGING]"
       ],
       "summary": "An enterprise-grade Kubernetes operator engineered to automate the lifecycle of Fluentd and Fluent Bit collectors. Simplifies logging pipelines through declarative CRDs, featuring dynamic multi-tenant log isolation, secure buffer management, and reliable downstream routing rules."

@@ -11,8 +11,8 @@
     "[DE FACTO STANDARD]",
     "[LEGACY]",
     "[ENTERPRISE-STABLE]",
-    "[EMERGING]",
     "[CASE STUDY]",
+    "[EMERGING]",
     "[GPU]",
     "[GUIDE]"
   ],
@@ -65,8 +65,7 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]"
+        "[DE FACTO STANDARD]"
       ],
       "summary": "A comprehensive guide on establishing application observability pipelines via Prometheus operators on Kubernetes. It covers scrape interval tuning, pod annotation strategies, and alert rule configuration. The article bridges the gap between raw application runtimes and centralized monitoring planes."
     },
@@ -80,7 +79,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[MICROSERVICES]"
       ],
       "summary": "An implementation reference for scraping Micrometer metrics exposed by Spring Boot applications deployed inside Kubernetes clusters using Prometheus. It demonstrates Custom Resource configurations and ServiceMonitor definitions to automate dynamic target discovery. Production architectures benefit from its standardized approach to JVM telemetry and health aggregation."
@@ -198,7 +196,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "A highly critical Prometheus collector that scrapes and formats JVM JMX mBeans. Widely utilized in enterprise legacy clusters running Java applications, Kafka, and Cassandra."
@@ -342,7 +339,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "Google's open-source templates demonstrating complex multi-window, multi-burn-rate Alerting on Service Level Objectives (SLOs) within Prometheus. Establishes the standard implementation of modern SRE monitoring guidelines."
@@ -382,7 +378,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Apache ActiveMQ Artemis is the next-generation messaging broker featuring a high-performance, asynchronous non-blocking execution model. Supporting AMQP, MQTT, STOMP, and JMS, it represents the primary engine under Red Hat AMQ deployments."

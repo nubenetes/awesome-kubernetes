@@ -9,8 +9,8 @@
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[CASE STUDY]",
-    "[EMERGING]",
-    "[DE FACTO STANDARD]"
+    "[DE FACTO STANDARD]",
+    "[EMERGING]"
   ],
   "resources": [
     {
@@ -22,8 +22,7 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
-        "[EMERGING]"
+        "[DE FACTO STANDARD]"
       ],
       "summary": "An extensible, fair-code workflow automation platform combining visual node-based composition with advanced custom coding and native AI agent capabilities."
     },

@@ -8,13 +8,13 @@
   "fresh_2025_2026_count": 17,
   "top_tags": [
     "[COMMUNITY-TOOL]",
-    "[EMERGING]",
-    "[ENTERPRISE-STABLE]",
     "[NETWORKING]",
+    "[ENTERPRISE-STABLE]",
     "[GPU]",
     "[LEGACY]",
     "[AI-INFRASTRUCTURE]",
-    "[DATA-CENTER]"
+    "[DATA-CENTER]",
+    "[EMERGING]"
   ],
   "resources": [
     {
@@ -26,7 +26,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[NETSCALER]",
@@ -47,7 +46,6 @@
       "tags": [
         "[AI-FACTORY]",
         "[DATA-CENTER]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[ETHERNET]",
         "[GPU]",
@@ -66,7 +64,6 @@
       "cncf_status": null,
       "tags": [
         "[CUDA]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[NETWORKING]",
@@ -84,7 +81,6 @@
       "cncf_status": null,
       "tags": [
         "[AI-INFRASTRUCTURE]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[NEOCLOUD]",
@@ -103,7 +99,6 @@
       "cncf_status": null,
       "tags": [
         "[AI-INFRASTRUCTURE]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[NETWORKING]",
         "[OCP]"
@@ -121,7 +116,6 @@
       "tags": [
         "[AI-FACTORIES]",
         "[DPU]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[HARDWARE-ACCELERATION]",
@@ -140,7 +134,6 @@
       "tags": [
         "[DATA-CENTER]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[HARDWARE]",
         "[NETWORKING]",

@@ -8,11 +8,11 @@
   "fresh_2025_2026_count": 23,
   "top_tags": [
     "[COMMUNITY-TOOL]",
-    "[EMERGING]",
     "[ENTERPRISE-STABLE]",
     "[LEGACY]",
     "[GUIDE]",
     "[DE FACTO STANDARD]",
+    "[EMERGING]",
     "[MCP]",
     "[KUBERNETES]"
   ],
@@ -92,7 +92,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "DevSpace is a high-performance developer command-line tool designed to lower the Kubernetes learning curve. It provides extremely fast, bidirectional file synchronization that bypasses container rebuilding cycles for instant hot-reloading."
@@ -106,7 +105,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Microcks is a cloud-native platform for mocking and virtualization of APIs (REST, gRPC, GraphQL, AsyncAPI). It speeds up microservices testing by generating mock endpoints and testing compliance directly against enterprise schemas."
@@ -120,7 +118,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Google's Skaffold remains an industry-leading workflow engine that orchestrates code building, artifact pushing, and target deployment steps. It features smart caching, file sync capability, and multi-profile handling configurations."
@@ -134,7 +131,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Telepresence is a CNCF proxying tool that connects a local development machine directly to a remote Kubernetes cluster. It redirects service traffic, enabling developers to run integration tests and debug local services as if they were live in the cluster."
@@ -148,7 +144,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Tilt is an advanced local inner-loop orchestrator. It observes codebase modifications to automatically rebuild container filesystems and sync live changes straight into Kubernetes pods, presenting structured status reporting via a local CLI/web UI."
@@ -162,7 +157,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "A blazing fast, multi-cluster desktop client engineered in Rust and Svelte. Unlike traditional heavy Electron alternatives, it excels at low memory footprints and offers multi-cluster resource tracking across different regions in a single UI."
@@ -189,7 +183,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "An open-source developer-focused UI that dynamically generates highly intuitive forms from Kubernetes configurations and Helm schemas. Reduces cognitive overhead for non-operations teams, allowing secure and error-free deployments."
@@ -229,7 +222,6 @@
       "gh_license": "MIT",
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "A lightweight multi-platform open-source navigator designed for mobile devices (iOS, Android) and desktop. Delivers secure cluster troubleshooting, rapid log auditing, and safe shell executions directly on remote servers."
@@ -243,7 +235,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "The official enterprise-grade administrative console for OpenShift environments. Offers advanced visualization dashboards for developers and platform operators, featuring real-time telemetry, custom resource definition (CRD) rendering, and multi-tenant security."
@@ -296,7 +287,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[LEGACY]"
       ],
       "summary": "Why the legacy Kubernetes Dashboard was retired and how the replacements compare: Headlamp as the official successor, plus Portainer, Skooner, Devtron, KubeSphere, Rancher and Octant, with desktop and CLI options, guidance by team type and migration considerations."
@@ -324,7 +314,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[LEGACY]"
       ],
       "summary": "In that previous blog post, I also mentioned another tool – Skaffold. While Skaffold has limited ability to define Kubernetes applications and build and deploy them in CI/CD pipelines, it’s core functionality is creating a development environment for Kubernetes. In this blog post, I’ll discuss the alternative tools of doing just that – spinning up a development environment on Kubernetes. So let’s go into an in-depth comparison of Skaffold, Tilt, and Garden. **I will not be covering Microsoft Draft, as the Github repository appears to be archived and has had no new versions in 2020.**"
@@ -508,7 +497,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[COMMUNITY-TOOL]",
         "[LEGACY]"
       ],
       "summary": "Part 5 of the Rookout developer tooling series explores remote development machine setups and cloud-based IDE environments for Kubernetes workflows. It reviews tools designed to bridge local codebases with remote clusters seamlessly. The trade-off balances cloud workstation subscription costs against robust compute isolation. It highlights early trends in remote cloud development environments."
@@ -522,7 +510,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[COMMUNITY-TOOL]",
         "[LEGACY]"
       ],
       "summary": "Part 4 of the Rookout developer tooling series examines container image building mechanisms tailored for Kubernetes, including Kaniko, Buildpacks, Jib, and Docker daemonless builders. It highlights security benefits of running rootless builds inside cluster pipelines without privileged Docker sockets. The architectural significance lies in secure supply chain construction. It represents a key milestone in modern container image compilation."
@@ -536,7 +523,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[COMMUNITY-TOOL]",
         "[LEGACY]"
       ],
       "summary": "Part 3 of the Rookout developer tooling series surveys Kubernetes management interfaces including Lens, VSCode extensions, IntelliJ plugins, and Gitpod environments. It evaluates how graphical control planes and IDE integrations enhance cluster observability and debugging. The architectural trade-off weighs convenience and visual clarity against raw CLI proficiency. While slightly dated, it outlines core developer experience tooling evolution."
@@ -550,7 +536,6 @@
       "gh_license": "AGPL-3.0",
       "cncf_status": null,
       "tags": [
-        "[COMMUNITY-TOOL]",
         "[EMERGING]",
         "[KUBERNETES]",
         "[MCP]"

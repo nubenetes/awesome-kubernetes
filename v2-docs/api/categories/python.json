@@ -14,7 +14,7 @@
     "[LEGACY]",
     "[DRP-RESILIENCE]",
     "[LLM]",
-    "[EMERGING]"
+    "[PYTHON]"
   ],
   "resources": [
     {
@@ -292,7 +292,6 @@
       "tags": [
         "[CUDA]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GPU-ACCELERATION]",
         "[GPU]",
         "[HPC]",
@@ -310,7 +309,6 @@
       "cncf_status": null,
       "tags": [
         "[DATA-ENGINEERING]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GPUDIRECT-STORAGE]",
         "[GPU]",
@@ -329,7 +327,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[LLM]",
@@ -349,7 +346,6 @@
       "cncf_status": null,
       "tags": [
         "[AI-ASSISTED]",
-        "[EMERGING]",
         "[ENGINEERING-BLOG]",
         "[ENTERPRISE-STABLE]",
         "[PYTHON]",
@@ -366,7 +362,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Curator Insight presents WinPython as a portable, isolated scientific Python distribution for Windows environments. Live Grounding confirms its value for locked-down systems, giving data scientists complete offline capabilities without requiring administrator installation permissions."
@@ -460,7 +455,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[ENTERPRISE-STABLE]",
         "[LEGACY]"
       ],
       "summary": "Curator Insight introduces the early Boto library for AWS programmatic scripting. Live Grounding confirms the library is fully deprecated and obsolete, replaced completely by Boto3; developers must prioritize migration to eliminate compatibility issues with modern AWS endpoints."
@@ -514,7 +508,6 @@
       "gh_license": "MIT",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "Curator Insight highlights Twint as an advanced tool designed to extract social datasets without API authentication. Live Grounding confirms that due to aggressive structural mutations and API restrictions on Twitter/X, Twint is largely non-functional, serving as an indicator of the end of unauthenticated scrapers."

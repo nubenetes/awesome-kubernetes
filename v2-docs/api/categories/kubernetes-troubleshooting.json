@@ -11,8 +11,8 @@
     "[GUIDE]",
     "[DE FACTO STANDARD]",
     "[EBPF]",
-    "[EMERGING]",
     "[ENTERPRISE-STABLE]",
+    "[EMERGING]",
     "[LEGACY]",
     "[BATCH]"
   ],
@@ -41,7 +41,6 @@
       "tags": [
         "[DE FACTO STANDARD]",
         "[EBPF]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]"
       ],
       "summary": "Provides a systematic debugging methodology for diagnosing misconfigured Kubernetes NetworkPolicies that block legitimate inter-pod communication. It covers validating CNI plugin compatibility, inspecting iptables/eBPF rules, and using ephemeral debug containers. Effective troubleshooting requires deep understanding of ingress and egress traffic selectors."
@@ -68,7 +67,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "Originally a popular community-built plugin to launch debugging containers within target pods, `kubectl-debug` has largely been superseded by native Kubernetes Ephemeral Containers (`kubectl debug` command) in modern releases. This project remains a valuable reference for historical context and legacy cluster compatibility. For modern clusters, engineers are strongly advised to transition to built-in Kubernetes diagnostic commands."
@@ -96,7 +94,6 @@
       "cncf_status": null,
       "tags": [
         "[BATCH]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[KUEUE]",
@@ -116,7 +113,6 @@
       "cncf_status": "sandbox",
       "tags": [
         "[EBPF]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "An advanced eBPF-based debugging and observability framework for Kubernetes clusters. It instruments system calls, network flows, and filesystem activities directly at the kernel level without injecting sidecars, delivering low-overhead runtime inspection and security auditing."
@@ -146,7 +142,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[COMMUNITY-TOOL]",
         "[EMERGING]"
       ],
       "summary": "A specialized CLI tool for debugging running containers. Allows attaching ephemeral tooling environments into running, stripped-down containers (even without Kubernetes, working directly with Docker/containerd)."

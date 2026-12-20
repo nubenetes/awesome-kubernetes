@@ -4,17 +4,17 @@
   "title": "Kubernetes On Premise",
   "dimension": "The Container Stack",
   "url": "https://nubenetes.com/kubernetes-on-premise/",
-  "resource_count": 76,
+  "resource_count": 77,
   "fresh_2025_2026_count": 25,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[DE FACTO STANDARD]",
     "[HYPERVISOR]",
     "[LEGACY]",
-    "[EMERGING]",
     "[GPU]",
     "[SOVEREIGN-EU]",
-    "[DRP-RESILIENCE]"
+    "[DRP-RESILIENCE]",
+    "[EBPF]"
   ],
   "resources": [
     {
@@ -66,8 +66,7 @@
       "gh_license": null,
       "cncf_status": "sandbox",
       "tags": [
-        "[DE FACTO STANDARD]",
-        "[EMERGING]"
+        "[DE FACTO STANDARD]"
       ],
       "summary": "The official open-source repository for the k0s Kubernetes distribution. Features active enterprise-grade developer tracks, offering built-in advanced networking plugins (Calico CNI, Kube-router), support for virtualized control planes, and automated bootstrapping tools without external dependencies."
     },
@@ -94,7 +93,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[HYPERVISOR]"
       ],
       "summary": "Kamaji turns any Kubernetes management cluster into a high-density Kubernetes-as-a-Service (KaaS) control plane factory by running each tenant kube-apiserver, controller-manager, and scheduler as lightweight Pods backed by a shared multi-tenant etcd, PostgreSQL, or MySQL/NATS datastore. Paired with Cluster API providers (CAPK/KubeVirt, Metal3, or BYOH) and Konnectivity tunnels, it eliminates three dedicated control-plane VMs per tenant cluster and accelerates API provisioning to sub-minute readiness."
@@ -134,7 +132,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "Octant was an open-source, extensible developer dashboard designed to visualize local and remote Kubernetes cluster states, resource dependencies, and logs. Project development was officially archived in 2023 as developers shifted to other open-source or commercial alternatives like Lens, OpenLens, and K9s."
@@ -148,7 +145,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[EBPF]",
         "[LEGACY]"
       ],
@@ -228,7 +224,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "Weaveworks' Weave Kubernetes System Control (wksctl) was a GitOps-based tool for cluster creation, configuring infrastructure directly from a declared state stored in git. Curator Insight vs Live Grounding: Following Weaveworks' operational shutdown, this tool has been archived and is considered historical legacy."
@@ -296,7 +291,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "Formerly known as CAPE, this Cluster API provider enabled declarative cluster bootstrap over pre-existing SSH-accessible infrastructure (bare-metal or legacy virtual machines). Following the shutdown of Weaveworks in 2024, the project was officially archived, yet it continues to serve as an engineering reference for building custom SSH-driven infrastructure control loops."
@@ -312,7 +306,6 @@
       "tags": [
         "[AI-FACTORY]",
         "[DATACENTER]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[HARDWARE]",
@@ -333,6 +326,20 @@
         "[HYPERVISOR]"
       ],
       "summary": "Production case study detailing an in-place migration of 2,500 test VMs across 300 physical hosts from VMware vSphere to KubeVirt, Metal3, Forklift, and KubeVirtBMC."
+    },
+    {
+      "title": "thenewstack.io: Bad News for Cloud Computing: OpenStack Use Plummets and Discounts Dry Up",
+      "url": "https://thenewstack.io/bad-news-for-cloud-computing-openstack-use-plummets-and-discounts-dry-up",
+      "year": "2019",
+      "stars": 2,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[HYPERVISOR]"
+      ],
+      "summary": "An analytical piece detailing the sharp decline in OpenStack market share as public cloud hyperscalers expanded. Live Grounding confirms that OpenStack remains stable only in telecom NFV and niche on-premises private clouds, while generic enterprise deployments have shifted to Kubernetes and hybrid-cloud runtimes."
     },
     {
       "title": "thenewstack.io: Bad News for Cloud Computing: OpenStack Use Plummets and Discounts Dry Up",
@@ -679,19 +686,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "A practitioner's guide to enhancing CLI-based Kubernetes productivity. It explores advanced setups such as custom shell autocompletion, kubectx/kubens utilities, smart aliases, and log-tailing helpers designed to reduce cognitive overhead during real-time incident responses."
-    },
-    {
-      "title": "mirantis.com: How to install Kubernetes with Kubeadm: A quick and dirty guide",
-      "url": "https://www.mirantis.com/blog/how-install-kubernetes-kubeadm",
-      "year": "2021",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Mirantis' architectural guide to installing Kubernetes utilizing Kubeadm. Outlines exact host configurations, networking kernel parameter modifications, and container runtime configs needed to establish a conformant control plane."
     }
   ]
 }

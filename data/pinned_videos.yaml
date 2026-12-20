@@ -134,6 +134,7 @@ pinned_podcasts:
     podcast_playlist_id: "PLBMAtCXWYfZA"
     year: "2026"
     stars: 5
+    ai_summary: "Two-host architectural podcast distilling the 48-Concept AI Atlas from LLM foundations, Contextual Hybrid RAG, and MCP/SKILL.md context boundaries to Promptfoo evaluations, OWASP/EU AI Act governance, prompt caching, and production vLLM serving on Kubernetes."
   - id: p9GtEUdZAh8
     url: https://www.youtube.com/watch?v=p9GtEUdZAh8
     order: 2
@@ -147,6 +148,7 @@ pinned_podcasts:
     podcast_playlist_id: "PLBMAtCXWYfZA"
     year: "2026"
     stars: 5
+    ai_summary: "Executive and Staff-level architectural podcast dissecting Microsoft Azure SRE Agent: Review vs. Autonomous incident response, Retained Operational Memory, per-agent micro-VM & VNet zero-trust isolation, MCP/Subagent extensibility, ARM FinOps Plugin workflows, and EUR AAU cost modeling."
   - id: _1Uq6GKiD7g
     url: https://www.youtube.com/watch?v=_1Uq6GKiD7g
     order: 3
@@ -159,6 +161,7 @@ pinned_podcasts:
     podcast_playlist_id: "PLB-3xSV3dAoU"
     year: "2026"
     stars: 5
+    ai_summary: "Spanish architectural podcast covering end-to-end Red Hat OpenShift 4.20 enterprise lifecycle from ABI/IPI/UPI bare-metal and disconnected installations to HyperShift Hosted Control Planes, Day-1 security hardening, etcd disaster recovery, and OADP resilience. [SPANISH CONTENT]"
   - id: cby_y52Z_1I
     url: https://www.youtube.com/watch?v=cby_y52Z_1I
     order: 4
@@ -171,3 +174,4 @@ pinned_podcasts:
     podcast_playlist_id: "PLB-3xSV3dAoU"
     year: "2026"
     stars: 5
+    ai_summary: "Spanish architectural podcast examining the modernized 2026 Azure Landing Zones (ALZ) platform architecture, replacing legacy CAF monoliths with Azure Verified Modules (AVM), Management Group governance, Hub-Spoke vs. Virtual WAN networking, Private Link, and secretless OIDC CI/CD. [SPANISH CONTENT]"

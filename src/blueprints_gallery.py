@@ -128,15 +128,29 @@ def extract_blueprints_catalog(index_md: str) -> List[Dict]:
                     deep_url = f"/{any_md.group(1)}/{any_md.group(2) or ''}"
 
             repos = sorted(set(re.findall(r"https://github\.com/nubenetes/[A-Za-z0-9_.-]+", block)))
-            videos = sorted(
-                set(
-                    re.findall(
-                        r"https://www\.youtube\.com/(?:playlist\?list=[A-Za-z0-9_-]+|watch\?v=[A-Za-z0-9_-]+(?:&amp;list=[A-Za-z0-9_-]+|&list=[A-Za-z0-9_-]+)?)",
-                        block,
-                    )
+            videos_found = set(
+                v.replace("&amp;", "&")
+                for v in re.findall(
+                    r"https://www\.youtube\.com/(?:playlist\?list=[A-Za-z0-9_-]+|watch\?v=[A-Za-z0-9_-]+(?:&amp;list=[A-Za-z0-9_-]+|&list=[A-Za-z0-9_-]+)?)",
+                    block,
                 )
             )
-            videos = [v.replace("&amp;", "&") for v in videos]
+            # Also detect internal Video Hub companion links (e.g., videos/index.md#anchor or /videos/#anchor)
+            for vm in re.finditer(
+                r"\]\(((?:https://nubenetes\.com)?/?videos(?:/[a-zA-Z0-9_-]+)?(?:\.md)?/?(?:#[A-Za-z0-9_-]+)?)\)",
+                block,
+            ):
+                raw_v = vm.group(1).strip()
+                if raw_v.startswith("https://nubenetes.com"):
+                    raw_v = raw_v[len("https://nubenetes.com"):]
+                path_p, _, frag_p = raw_v.partition("#")
+                path_p = path_p.strip("/")
+                path_p = re.sub(r"\.md$", "", path_p)
+                if path_p.endswith("/index"):
+                    path_p = path_p[:-len("/index")]
+                norm_v = f"/{path_p}/" + (f"#{frag_p}" if frag_p else "")
+                videos_found.add(norm_v)
+            videos = sorted(videos_found)
 
             is_open = (
                 "devops-stack-showcase--open" in block
@@ -179,6 +193,13 @@ def render_blueprints_gallery_md(catalog: List[Dict]) -> str:
 
     cloud_filters = ["Azure", "AWS", "GCP", "Kubernetes & CNCF", "EU Sovereign & On-Prem"]
     role_filters = ["Platform & IaC", "Kubernetes & SRE", "AI & MLOps", "Security & Governance", "FinOps & Strategy"]
+    asset_defs = [
+        ("Has Companion Video", "📺 Video Series", lambda it: bool(it.get("video_urls"))),
+        ("Has GitHub Repo", "🐙 GitHub Repo", lambda it: bool(it.get("repo_urls"))),
+    ]
+    cloud_counts = {cf: sum(1 for it in catalog if cf in it["clouds"]) for cf in cloud_filters}
+    role_counts = {rf: sum(1 for it in catalog if rf in it["roles"]) for rf in role_filters}
+    asset_counts = {key: sum(1 for it in catalog if pred(it)) for key, _lbl, pred in asset_defs}
 
     lines = [
         "---",
@@ -188,6 +209,8 @@ def render_blueprints_gallery_md(catalog: List[Dict]) -> str:
         "trust: verified",
         "freshness: active",
         f'description: "Interactive visual catalog of all {total} original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints."',
+        "search:",
+        "  boost: 3",
         "---",
         "",
         "# Visual Architecture Blueprints Gallery",
@@ -216,12 +239,20 @@ def render_blueprints_gallery_md(catalog: List[Dict]) -> str:
         '</select>',
         '</div>',
         '</div>',
-        '<div class="nb-bp-pill-row" role="group" aria-label="Filter blueprints by Cloud or Role">',
-        '<button type="button" class="nb-bp-pill active" data-bp-filter="all" aria-pressed="true">All Blueprints</button>',
+        '<div class="nb-bp-pill-row" role="group" aria-label="Filter blueprints by Cloud, Role, or Companion Asset">',
+        f'<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">{total}</span></button>',
     ])
-    for cf in cloud_filters + role_filters:
+    for cf in cloud_filters:
         cf_esc = html.escape(cf, quote=True)
-        lines.append(f'<button type="button" class="nb-bp-pill" data-bp-filter="{cf_esc}" aria-pressed="false">{cf_esc}</button>')
+        lines.append(f'<button type="button" class="nb-bp-pill" data-bp-filter="{cf_esc}" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">{cf_esc}</span><span class="v2-pill-count">{cloud_counts[cf]}</span></button>')
+    for rf in role_filters:
+        rf_esc = html.escape(rf, quote=True)
+        lines.append(f'<button type="button" class="nb-bp-pill" data-bp-filter="{rf_esc}" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">{rf_esc}</span><span class="v2-pill-count">{role_counts[rf]}</span></button>')
+    for akey, albl, _pred in asset_defs:
+        if asset_counts[akey] > 0:
+            ak_esc = html.escape(akey, quote=True)
+            al_esc = html.escape(albl)
+            lines.append(f'<button type="button" class="nb-bp-pill" data-bp-filter="{ak_esc}" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">{al_esc}</span><span class="v2-pill-count">{asset_counts[akey]}</span></button>')
     lines.extend([
         '</div>',
         '<div class="v2-filter-stats">',
@@ -239,10 +270,17 @@ def render_blueprints_gallery_md(catalog: List[Dict]) -> str:
         lines.append('<div class="nb-bp-grid">')
         for item in tracks[tnum]["items"]:
             card_idx += 1
-            tags_joined = "|".join(item["clouds"] + item["roles"])
-            search_blob = f"{item['title']} {item['badge']} {item['summary']} {item['track_title']} {' '.join(item['clouds'])} {' '.join(item['roles'])}"
+            card_tags = list(item["clouds"]) + list(item["roles"])
+            if item.get("video_urls"):
+                card_tags.append("Has Companion Video")
+            if item.get("repo_urls"):
+                card_tags.append("Has GitHub Repo")
+            tags_joined = "|".join(card_tags)
+            svgs_joined = "|".join(item["svg_urls"])
+            search_blob = f"{item['title']} {item['badge']} {item['summary']} {item['track_title']} {' '.join(card_tags)}"
             lazy_attrs = "" if card_idx <= 2 else ' loading="lazy" decoding="async"'
             title_esc = html.escape(item["title"])
+            title_attr = html.escape(item["title"], quote=True)
             badge_esc = html.escape(item["badge"])
             summary_esc = html.escape(item["summary"])
             svg_esc = html.escape(item["primary_svg"], quote=True)
@@ -251,12 +289,15 @@ def render_blueprints_gallery_md(catalog: List[Dict]) -> str:
             lines.append(
                 f'<article class="nb-bp-card" data-track="{tnum}" '
                 f'data-tags="{html.escape(tags_joined, quote=True)}" '
+                f'data-svgs="{html.escape(svgs_joined, quote=True)}" '
+                f'data-bp-title="{title_attr}" '
+                f'data-deep-url="{deep_esc}" '
                 f'data-search="{html.escape(search_blob, quote=True)}">'
             )
             lines.append(
                 f'<a class="nb-bp-card__visual" href="{svg_esc}" target="_blank" rel="noopener noreferrer" '
-                f'title="Open full-page SVG: {html.escape(item["title"], quote=True)}">'
-                f'<img class="nb-bp-card__img" src="{svg_esc}" alt="{html.escape(item["title"], quote=True)}"{lazy_attrs} />'
+                f'title="Inspect diagram: {title_attr}">'
+                f'<img class="nb-bp-card__img" src="{svg_esc}" alt="{title_attr}"{lazy_attrs} />'
                 f'</a>'
             )
             lines.append('<div class="nb-bp-card__body">')
@@ -269,7 +310,7 @@ def render_blueprints_gallery_md(catalog: List[Dict]) -> str:
             lines.append('<div class="nb-bp-card__actions">')
             lines.append(f'<a class="nb-bp-card__action" href="{deep_esc}">📖 Deep Dive</a>')
             lines.append(
-                f'<a class="nb-bp-card__action" href="{svg_esc}" target="_blank" rel="noopener noreferrer">'
+                f'<a class="nb-bp-card__action nb-bp-card__action--svg" href="{svg_esc}" target="_blank" rel="noopener noreferrer">'
                 f'🔍 SVG{" (" + str(item["svg_count"]) + ")" if item["svg_count"] > 1 else ""} ↗</a>'
             )
             if item["repo_urls"]:
@@ -278,9 +319,11 @@ def render_blueprints_gallery_md(catalog: List[Dict]) -> str:
                     f'<a class="nb-bp-card__action" href="{repo_esc}" target="_blank" rel="noopener noreferrer">🐙 Repo ↗</a>'
                 )
             if item["video_urls"]:
-                vid_esc = html.escape(item["video_urls"][0], quote=True)
+                vid_url = item["video_urls"][0]
+                vid_esc = html.escape(vid_url, quote=True)
+                ext_attrs = ' target="_blank" rel="noopener noreferrer"' if vid_url.startswith("http") else ""
                 lines.append(
-                    f'<a class="nb-bp-card__action" href="{vid_esc}" target="_blank" rel="noopener noreferrer">📺 Series ↗</a>'
+                    f'<a class="nb-bp-card__action" href="{vid_esc}"{ext_attrs}>📺 Series{" ↗" if ext_attrs else ""}</a>'
                 )
             lines.append('</div>')
             lines.append('</div>')

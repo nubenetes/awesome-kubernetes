@@ -12,8 +12,8 @@
     "[DE FACTO STANDARD]",
     "[GUIDE]",
     "[EBPF]",
-    "[EMERGING]",
     "[CASE STUDY]",
+    "[EMERGING]",
     "[DRP-RESILIENCE]"
   ],
   "resources": [
@@ -132,7 +132,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "Landmark v1.0.0 release of the community ingress-nginx controller. Highlights include compatibility with the GA ingress API specification, significant security enhancements, and optimized resource consumption."
@@ -147,8 +146,7 @@
       "cncf_status": null,
       "tags": [
         "[CASE STUDY]",
-        "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]"
+        "[DE FACTO STANDARD]"
       ],
       "summary": "A real-world engineering case study detailing optimizations made to NGINX Ingress Controllers to drastically improve third-party API availability and latency. The architecture utilizes advanced connection pooling, upstream keepalive directives, and custom Lua scripts for dynamic traffic shaping. This approach mitigates cascading failures when interacting with unstable external dependencies."
     },
@@ -176,7 +174,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]"
       ],
       "summary": "Addresses the operational challenge of dynamic workload scaling for edge proxy components under fluctuating traffic loads. It details the integration of Horizontal Pod Autoscalers (HPA) with custom metrics pipelines to scale Ingress controllers based on active connections or CPU utilization. Trade-offs involve tuning cooldown periods to prevent oscillation during traffic spikes."
@@ -191,7 +188,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]"
       ],
       "summary": "Explores architectural approaches for exposing Kubernetes services via LoadBalancer types in bare-metal or on-premises environments without native cloud provider integrations. It contrasts software-defined load balancers like MetalLB with BGP routing strategies to achieve high availability. The primary trade-off centers on network topology complexity versus hardware redundancy overhead."
@@ -297,7 +293,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Netmaker is a high-speed, dynamic overlay network orchestrator powered by WireGuard. It facilitates direct, secure mesh networks across multi-cloud, on-premises, and edge Kubernetes nodes, drastically reducing latency compared to traditional overlay options like VXLAN or IPSec. Netmaker is highly valuable for hybrid cluster topologies and secure cross-regional communication."
@@ -311,8 +306,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GATEWAY-API]",
         "[INGRESS]",
         "[LEGACY]",
@@ -329,7 +322,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "An introductory architecture guide covering the capabilities of Azure's modern Application Gateway for Containers (AGC). Illustrates how it integrates natively via Gateway API parameters to deliver low-latency application routing."

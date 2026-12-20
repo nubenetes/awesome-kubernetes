@@ -13,8 +13,8 @@
     "[ENTERPRISE-STABLE]",
     "[LEGACY]",
     "[CASE STUDY]",
-    "[EMERGING]",
-    "[DRP-RESILIENCE]"
+    "[DRP-RESILIENCE]",
+    "[EMERGING]"
   ],
   "resources": [
     {
@@ -105,7 +105,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[GUIDE]",
         "[LEGACY]"
       ],
@@ -147,7 +146,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "Details GitHub's transition away from legacy basic password authentication for Git operations. Highlights security compliance frameworks, token creation protocols (fine-grained vs. classic), SSH key strategies, and automated credential manager operations."
@@ -293,7 +291,6 @@
       "gh_license": "MIT",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "Curator Insight highlights 'hub' as the classic command-line utility wrapping Git to simplify GitHub-specific tasks. Live Grounding verifies that the repository is officially archived by GitHub in favor of the newer 'gh' CLI."
@@ -333,7 +330,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Comprehensive educational portal serving industry-grade developer setups, cloud environments, and pipeline environments directly to students, teachers, and university networks."
@@ -347,7 +343,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "The industry-standard Jenkins integration plugin for GitHub repos. It dynamically scans GitHub Organizations to construct multibranch pipelines, manages webhooks securely, and publishes build status reports to GitHub PRs. Highly recommended for robust Jenkins-centric hybrid cloud environments."
@@ -361,7 +356,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Plastic SCM (now branded as Unity Version Control) is a highly scalable distributed VCS engineered for massive binary assets and parallel branching. Features powerful semantic merging tools, graphical branch explorers, and high-performance repository replication."
@@ -403,7 +397,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Palantir's open-source auto-merge bot for GitHub repositories. Bulldozer monitors label states, status tests, and approval counts to execute configurable squash, rebase, or merge policies. Extremely stable in massive enterprise codebases."
@@ -562,8 +555,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
-        "[ENTERPRISE-STABLE]",
         "[LEGACY]"
       ],
       "summary": "An Elixir-based implementation of the Bors merge coordinator. Uses a highly parallelized merge queue to batch, build, and test PR combinations, keeping the master branch strictly green. Live grounding notes that although currently archived, it remains a landmark model for merge queues."
@@ -625,7 +616,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[COMMUNITY-TOOL]",
         "[EMERGING]"
       ],
       "summary": "A targeted Jenkins integration plugin that listens to Bitbucket push and pull request webhook payloads. Provides highly granular build-triggering controls based on specific branch patterns, reviewer states, and label assignments."

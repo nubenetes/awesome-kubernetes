@@ -9,14 +9,14 @@ trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/neoclouds-mena.md"
 description: "Curated, AI-ranked Middle East & GCC Sovereign AI Factories resources for the 2026 Cloud Native architect: top-tier tools, guides and references (Neoclouds & GPU."
+search:
+  boost: 2
 ---
 # Middle East and GCC Sovereign AI Factories
 
-!!! tip "Nubenetes V2 Elite Portal"
-    You are browsing the AI-Curated V2 Elite Edition. Looking for the exhaustive list of references? Check out the [**V1 Historical Archive**](/v1/neoclouds-mena/).
-
-!!! info "Architectural Context"
-    Detailed reference for Middle East and GCC Sovereign AI Factories in the context of Neoclouds & GPU AI Clouds.
+<div class="v2-cat-intel" markdown="0">
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Neoclouds &amp; GPU AI Clouds</span><span class="v2-intel-chip"><strong>15</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>15</strong> Fresh (2025–2026)</span><a class="v2-intel-v1" href="/v1/neoclouds-mena/">📚 V1 Archive ↗</a></div>
+</div>
 
 !!! abstract "Deep-Dive Topic Pages"
     [Neoclouds Overview & Sovereign Overlap](neoclouds.md) · [European Neoclouds & Country AI Factories](neoclouds-europe.md) · [Asia-Pacific Neoclouds & AI Clouds](neoclouds-apac.md) · [Latin America & Africa AI Cloud Hubs](neoclouds-latam-africa.md) · [GPU Fabrics, InfiniBand, Slurm vs K8s & Storage](neoclouds-architecture-stack.md)
@@ -60,31 +60,29 @@ Backed by sovereign wealth capital and abundant utility-scale energy (**solar + 
 3. **Multi-Country Gulf Telecom &amp; Financial Footprint (`Qatar / Oman / Kuwait`):** Standardize portable Kubernetes + [**OpenTofu**](https://opentofu.org) + [**LiteLLM**](https://github.com/BerriAI/litellm) deployments across [**Ooredoo NCP**](https://www.ooredoo.com) and [**MEEZA**](https://www.meeza.net) Doha (`M-VAULT`), keeping each subsidiary's customer PII strictly inside its national regulator's perimeter.
 
 
-## Infrastructure
+<div id="curated-resources" class="v2-resources-start"></div>
 
-### Artificial Intelligence
-
-#### Hardware Acceleration
-
-  - **(2025)** [Cerebras AI](https://www.cerebras.ai) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — Dedicated AI computer systems utilizing Wafer-Scale Engine (WSE) technology. Delivers unprecedented compute density and memory bandwidth to train large-scale neural networks without the distributed communication overhead of traditional GPU clusters.
 ## Saudi Arabia And Qatar National AI Cloud Factories
 
   - **(2026)** [Aramco Digital Enterprise and Industrial AI](https://www.aramcodigital.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Saudi industrial technology champion deploying sovereign AI infrastructure, energy-sector inference clouds, and industrial digital twins inside Saudi borders.
   - **(2026)** [center3: Saudi Carrier-Neutral AI and Subsea Hub (STC Group)](https://www.center3.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — STC digital infrastructure arm combining Riyadh/Jeddah liquid-cooled AI data centers with Europe-to-Asia terrestrial and Red Sea subsea fiber corridors.
-  - **(2026)** [HUMAIN: Saudi Sovereign AI Value-Chain Champion (PIF)](https://www.humain.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Saudi Public Investment Fund flagship AI company building multi-hundred-megawatt NVIDIA Blackwell AI factories, sovereign cloud platforms, and Arabic multimodal models inside the Kingdom.
-  - **(2026)** [MEEZA Qatari Sovereign Cloud and M-VAULT Data Centers](https://www.meeza.net) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Doha-listed managed IT and TIER III+ sovereign data center provider powering Qatari enterprise, finance, and government AI hosting.
-  - **(2026)** [NVIDIA Sovereign AI News and Reference Blueprints](https://blogs.nvidia.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> — Primary NVIDIA announcements and architectural deep dives covering GCC national AI factories (HUMAIN, Ooredoo, Core42) and sovereign GB200/NIM deployments.
-  - **(2026)** [Ooredoo Sovereign NVIDIA Cloud Partner (Qatar and MENA)](https://www.ooredoo.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> — Regional telecom group deploying sovereign NVIDIA GPU-as-a-Service clusters across Qatar, Oman, Kuwait, Tunisia, and Iraq with strict domestic national data residency.
+  - **(2026)** [HUMAIN: Saudi Sovereign AI Value-Chain Champion (PIF)](https://www.humain.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> <span class='md-tag v2-tag-hidden' hidden>[GPU]</span> — Saudi Public Investment Fund flagship AI company building multi-hundred-megawatt NVIDIA Blackwell AI factories, sovereign cloud platforms, and Arabic multimodal models inside the Kingdom.
+  - **(2026)** [MEEZA Qatari Sovereign Cloud and M-VAULT Data Centers](https://www.meeza.net) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> — Doha-listed managed IT and TIER III+ sovereign data center provider powering Qatari enterprise, finance, and government AI hosting.
+  - **(2026)** [NVIDIA Sovereign AI News and Reference Blueprints](https://blogs.nvidia.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — Primary NVIDIA announcements and architectural deep dives covering GCC national AI factories (HUMAIN, Ooredoo, Core42) and sovereign GB200/NIM deployments.
+  - **(2026)** [Ooredoo Sovereign NVIDIA Cloud Partner (Qatar and MENA)](https://www.ooredoo.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — Regional telecom group deploying sovereign NVIDIA GPU-as-a-Service clusters across Qatar, Oman, Kuwait, Tunisia, and Iraq with strict domestic national data residency.
   - **(2026)** [Saudi National Cybersecurity Authority (NCA Cloud Controls)](https://nca.gov.sa/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Official Kingdom of Saudi Arabia cybersecurity regulator enforcing Essential Cybersecurity Controls (ECC) and Cloud Cybersecurity Controls (CCC) for sovereign AI and cloud workloads.
   - **(2026)** [SDAIA: Saudi Data and AI Authority](https://sdaia.gov.sa/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — National regulatory authority and sovereign compute orchestrator defining Saudi Arabia's National Strategy for Data and AI (NSDAI), PDPL compliance, and ALLAM sovereign LLM ecosystem.
 ## UAE Sovereign AI Infrastructure And Cloud Hubs
 
-  - **(2026)** [Core42 Sovereign AI Cloud (G42 Group, UAE)](https://www.core42.ai) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Abu Dhabi sovereign cloud and Condor Galaxy supercomputer operator uniting Cerebras WSE and NVIDIA GPU fabrics with UAE National Cloud Security and sovereign Azure/AI controls.
+  - **(2026)** [Core42 Sovereign AI Cloud (G42 Group, UAE)](https://www.core42.ai) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> <span class='md-tag v2-tag-hidden' hidden>[GPU]</span> — Abu Dhabi sovereign cloud and Condor Galaxy supercomputer operator uniting Cerebras WSE and NVIDIA GPU fabrics with UAE National Cloud Security and sovereign Azure/AI controls.
   - **(2026)** [G42 Technology Holding AI Ecosystem (Abu Dhabi)](https://www.g42.ai) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Flagship Emirati AI infrastructure and energy conglomerate anchoring national health, space, energy, and Arabic foundation model compute across MENA and Africa.
   - **(2026)** [Inception Jais Bilingual Arabic-English Foundation Models](https://huggingface.co/inceptionai) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — Open-weight bilingual Arabic-English LLMs trained on Condor Galaxy / Core42 sovereign supercomputers for enterprise Middle East RAG and government digital services.
-  - **(2026)** [Khazna Data Centers: High-Density UAE Campuses](https://khaznadatacenters.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — MENA's largest wholesale hyperscale data center platform engineering 100+ MW liquid-cooled AI facilities across Abu Dhabi and Dubai for sovereign cloud tenants.
+  - **(2026)** [Khazna Data Centers: High-Density UAE Campuses](https://khaznadatacenters.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> — MENA's largest wholesale hyperscale data center platform engineering 100+ MW liquid-cooled AI facilities across Abu Dhabi and Dubai for sovereign cloud tenants.
   - **(2026)** [Moro Hub (DEWA Digital): Solar-Powered Green AI Data Centers (UAE)](https://www.morohub.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Dubai Electricity and Water Authority digital arm operating Guinness-certified solar-powered Tier III+ sovereign cloud and enterprise AI campuses in Dubai.
-  - **(2026)** [TII Falcon Open Foundation Models (Abu Dhabi)](https://github.com/tiiuae) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[EBPF]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — Technology Innovation Institute open-weight LLM repositories training trillion-token Arabic and English foundation models on sovereign GCC supercomputers.
+  - **(2026)** [TII Falcon Open Foundation Models (Abu Dhabi)](https://github.com/tiiuae) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[EBPF]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — Technology Innovation Institute open-weight LLM repositories training trillion-token Arabic and English foundation models on sovereign GCC supercomputers.
+## Infrastructure
+
+  - **(2025)** [Cerebras AI](https://www.cerebras.ai) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — Dedicated AI computer systems utilizing Wafer-Scale Engine (WSE) technology. Delivers unprecedented compute density and memory bandwidth to train large-scale neural networks without the distributed communication overhead of traditional GPU clusters.
 
 ---
 💡 **Explore Related:** [Neoclouds Overview, Sovereign Overlap & TCO](./neoclouds.md) | [European Neoclouds & Country AI Factories](./neoclouds-europe.md) | [North America Neoclouds (US & Canada)](./neoclouds-north-america.md)

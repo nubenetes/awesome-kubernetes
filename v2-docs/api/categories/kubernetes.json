@@ -14,7 +14,7 @@
     "[LEGACY]",
     "[DRP-RESILIENCE]",
     "[CASE STUDY]",
-    "[EMERGING]"
+    "[HYPERVISOR]"
   ],
   "resources": [
     {
@@ -146,8 +146,7 @@
       "gh_license": "Apache-2.0",
       "cncf_status": "sandbox",
       "tags": [
-        "[DE FACTO STANDARD]",
-        "[EMERGING]"
+        "[DE FACTO STANDARD]"
       ],
       "summary": "The GitHub repository containing the core source code for CDK8s. It allows developers to model Kubernetes resources as structured code in TypeScript, Python, Java, or Go. It features full support for custom-generated CRDs, letting platform teams build clean, reusable configuration libraries."
     },
@@ -253,8 +252,7 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]"
+        "[DE FACTO STANDARD]"
       ],
       "summary": "Compares the External Secrets Operator (ESO) with the Secret Store CSI Driver, evaluating their architectures in light of the deprecation of native external-secrets integrations. ESO provides robust synchronization from cloud vaults into standard Kubernetes Secret objects, while CSI drivers mount secrets directly as ephemeral volumes. Teams must weigh the immobility of volume mounts against the familiarity of environment and volume-injected secrets."
     },
@@ -307,7 +305,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]"
       ],
       "summary": "Outlines strategic guidelines for selecting optimal Kubernetes worker node instance types and sizes based on workload density, CPU-to-memory ratios, and burst requirements. It addresses the trade-off between massive monolithic nodes versus numerous lightweight nodes regarding scheduling granularity and blast radius. Proper node sizing minimizes stranded cluster capacity."
@@ -348,7 +345,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]"
       ],
       "summary": "Explores how PriorityClasses and preemption policies enable deterministic workload scheduling during resource contention. Critical system components or high-priority batch jobs can evict lower-priority pods to secure compute resources. Architects must establish clear tiering policies to prevent critical production services from starving standard workloads."
@@ -363,7 +359,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]"
       ],
       "summary": "Demonstrates the architectural utility of init containers for performing setup tasks such as cloning Git repositories or awaiting dependent service readiness prior to main application container execution. They execute sequentially to completion, ensuring prerequisite state is established. This pattern decouples configuration ingestion logic from application code."
@@ -378,7 +373,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]"
       ],
       "summary": "Explores the Hierarchical Namespace Controller (HNC) as a solution for propagating policies, RBAC, and quotas across parent-child namespace trees. HNC simplifies organizational structuring within large Kubernetes clusters by automating governance inheritance. This pattern eliminates redundant policy duplication across multi-team business units."
@@ -421,7 +415,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]"
       ],
       "summary": "Evaluates architectural drivers for adopting multi-cluster topologies, weighing operational complexity against requirements for high availability, disaster recovery, and data residency compliance. It contrasts federated management planes with independent cluster architectures. Organizations must assess team maturity before committing to multi-cluster operations."
@@ -436,7 +429,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[IAC]"
       ],
@@ -466,7 +458,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]"
       ],
       "summary": "Provides a deep dive into the Kubernetes scheduler's two-phase architecture consisting of filtering (predicates) and scoring (priorities). It discusses extending scheduling logic via custom scheduler profiles and plugins. Tuning the scheduler optimizes placement decisions for latency-sensitive or resource-heavy workloads."
@@ -523,7 +514,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]"
       ],
       "summary": "Analyzes workload density and resource allocation challenges across heterogeneous worker nodes, exploring strategies for pod rebalancing and bin-packing. It highlights the use of Descheduler and custom eviction strategies to optimize cluster utilization. Balancing workloads prevents hot-spotting and reduces cloud infrastructure costs."
@@ -538,7 +528,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]"
       ],
       "summary": "Details advanced progressive delivery patterns, combining canary rollouts with sticky session affinity to route returning users consistently to specific application versions. It leverages Ingress or Service Mesh traffic splitting capabilities to minimize user-facing disruption during updates. Managing session persistence during canary phases requires careful cookie or header routing configuration."

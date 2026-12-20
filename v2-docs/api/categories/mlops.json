@@ -4,17 +4,17 @@
   "title": "MLOps",
   "dimension": "AI",
   "url": "https://nubenetes.com/mlops/",
-  "resource_count": 147,
-  "fresh_2025_2026_count": 75,
+  "resource_count": 153,
+  "fresh_2025_2026_count": 81,
   "top_tags": [
     "[ENTERPRISE-STABLE]",
-    "[MLOPS]",
     "[GPU]",
+    "[MLOPS]",
     "[COMMUNITY-TOOL]",
-    "[EMERGING]",
     "[DE FACTO STANDARD]",
     "[LLM]",
-    "[GUIDE]"
+    "[GUIDE]",
+    "[EMERGING]"
   ],
   "resources": [
     {
@@ -26,7 +26,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "Surya provides multi-lingual document OCR and accurate layout analysis powered by deep learning. It delivers high-fidelity reading and structuring of dense scientific papers, tables, and financial layouts, serving as a lighter, open substitute for legacy systems."
@@ -59,7 +58,6 @@
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
         "[DRP-RESILIENCE]",
-        "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[LLM]",
         "[MLOPS]"
@@ -78,7 +76,6 @@
         "[AI]",
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[LLM]",
         "[MLOPS]"
       ],
@@ -139,7 +136,6 @@
         "[AI]",
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[LLM]",
         "[MCP]"
       ],
@@ -242,7 +238,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
         "[GPU]"
       ],
       "summary": "Kaggle stands as the premier community catalog and competition hub for data science. It enables engineers to extract real-world datasets, benchmark their model configurations, and leverage managed GPU runtimes for experimental validation."
@@ -313,8 +308,6 @@
       "tags": [
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
-        "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[LLM]",
         "[MLOPS]"
@@ -333,7 +326,6 @@
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
         "[DRP-RESILIENCE]",
-        "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[IAC]",
         "[LLM]",
@@ -377,7 +369,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[GUIDE]"
@@ -395,7 +386,6 @@
       "tags": [
         "[DISTRIBUTED-TRAINING]",
         "[DRP-RESILIENCE]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[LORA]",
         "[RLHF]"
@@ -413,7 +403,6 @@
       "tags": [
         "[AIPERF]",
         "[BENCHMARKING]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[GUIDE]",
@@ -421,6 +410,26 @@
         "[LLM]"
       ],
       "summary": "AIPerf, the architectural successor to GenAI-Perf, is specifically designed to benchmark Large Language Model inference at immense scale by decoupling load generation across distributed worker processes. The toolkit enables hyper-realistic synthetic testing through Poisson arrival patterns and standard deviation injections on input/output tokens, precisely simulating bursty, real-world traffic queues. This detailed telemetry captures rigorous metrics, such as time-to-first-token (TTFT) and inter-token latency (ITL), providing the necessary analytical depth to validate production-ready AI infrastructure."
+    },
+    {
+      "title": "Control How Your GPU Shares Work with Green Contexts",
+      "url": "https://developer.nvidia.com/blog/control-how-your-gpu-shares-work-with-green-contexts",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI-PLATFORM]",
+        "[CUDA]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU-SCHEDULING]",
+        "[GPU]",
+        "[INFERENCE-OPTIMIZATION]",
+        "[LLM]",
+        "[PERFORMANCE]"
+      ],
+      "summary": "NVIDIA Green Contexts provide an advanced, fine-grained CUDA programming abstraction that enables deterministic spatial partitioning of streaming multiprocessors (SMs) within a single execution process. While this low-level optimization maximizes hardware utilization and minimizes context-switching overhead for high-concurrency LLM inference and agentic workflows, it demands explicit developer management of SM resources and deep integration with the application's execution DAG. In cloud-native environments, this operates beneath the orchestrator layer, effectively complementing Kubernetes Dynamic Resource Allocation (DRA) and Multi-Instance GPU (MIG) strategies by heavily optimizing the internal efficiency of dense inference servers like Triton or vLLM."
     },
     {
       "title": "Deploying an HSTU Generative Recommender with NVIDIA Dynamo-Triton",
@@ -432,7 +441,6 @@
       "cncf_status": null,
       "tags": [
         "[EMERGING-ARCHITECTURE]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[INFERENCE]",
@@ -453,13 +461,30 @@
       "cncf_status": null,
       "tags": [
         "[DIGITAL-BIOLOGY]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[FOUNDATION-MODELS]",
         "[GPU]",
         "[MOE]"
       ],
       "summary": "Scaling biological foundation models requires moving beyond dense transformers to mitigate exponential training costs, a challenge addressed by Mixture of Experts (MoE) architectures. Curator insight notes that MoE selectively activates subsets of parameters per token, drastically reducing compute requirements while maintaining genomic reasoning capabilities. Live grounding reveals these techniques are being actively integrated into platforms like NVIDIA BioNeMo, enabling researchers to scale protein and molecular design models efficiently through intelligent load balancing across expert networks."
+    },
+    {
+      "title": "Expanding AI Storage Access with NVIDIA cuObject and the NVIDIA SCADA Server SDK",
+      "url": "https://developer.nvidia.com/blog/expanding-ai-storage-access-with-nvidia-cuobject-and-the-nvidia-scada-server-sdk",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GPU-IO]",
+        "[GPU]",
+        "[OBJECT-STORAGE]",
+        "[PERFORMANCE-OPTIMIZATION]",
+        "[STORAGE]"
+      ],
+      "summary": "AI workloads demand fast and secure access to high-capacity file and object storage to prevent I/O bottlenecks during model training and inference. The NVIDIA cuObject library and SCADA Server SDK provide a scalable architectural solution for AI infrastructure engineers and cloud providers to integrate high-performance storage systems. This accelerates data movement directly to GPUs, ensuring that compute resources are fully saturated and system-wide throughput is maximized."
     },
     {
       "title": "Find the Bottleneck: Optimize AI Pipelines With Nsight Systems (NVIDIA DLI S-AC-14)",
@@ -470,7 +495,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[GUIDE]"
@@ -488,7 +512,6 @@
       "tags": [
         "[AWS]",
         "[CLOUD-AI]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[MLOPS]",
         "[SAGEMAKER]"
@@ -504,7 +527,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[LLM]",
         "[RECOMMENDATION-SYSTEMS]",
@@ -524,7 +546,6 @@
         "[CASE STUDY]",
         "[CUDA]",
         "[DATA-ENGINEERING]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[FINANCE]",
         "[GPU]",
@@ -544,7 +565,6 @@
         "[AI-FACTORY]",
         "[CASE STUDY]",
         "[DSX-MAXLPS]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[NEOCLOUD]",
@@ -563,7 +583,6 @@
       "cncf_status": null,
       "tags": [
         "[AIOPS]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[MLOPS]",
@@ -585,7 +604,6 @@
       "tags": [
         "[AI-INFRASTRUCTURE]",
         "[DATA-CENTER]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[HPC]"
       ],
@@ -602,13 +620,30 @@
       "tags": [
         "[DE FACTO STANDARD]",
         "[EMBEDDINGS]",
-        "[ENTERPRISE-STABLE]",
         "[FINE-TUNING]",
         "[FOUNDATION-MODELS]",
         "[LLM]",
         "[RECOMMENDATION]"
       ],
       "summary": "Netflix details their architectural approach to integrating large-scale foundation models into personalization workflows under strict latency and scale constraints. The engineering strategy highlights three distinct integration patterns—embeddings, subgraphs, and fine-tuning—tailored to specific application requirements and tech stack limitations. This provides a robust enterprise blueprint for transitioning from traditional recommendation models to generative AI systems without compromising production reliability."
+    },
+    {
+      "title": "Introducing CUDA Rust: Two Tracks for Writing GPU Kernels",
+      "url": "https://developer.nvidia.com/blog/introducing-cuda-rust-two-tracks-for-writing-gpu-kernels",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CUDA]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU-ACCELERATION]",
+        "[GPU]",
+        "[MEMORY-SAFETY]",
+        "[RUST]"
+      ],
+      "summary": "**Curator Insight**: The introduction of Rust to the CUDA ecosystem marks a paradigm shift in GPU programming, historically dominated by C++ and Python. **Live Grounding**: NVIDIA's cuTile Rust (`cutile-rs`) framework enforces memory safety and concurrency guarantees at the kernel level by extending Rust's strict ownership model to hardware-accelerated tile operations. This enterprise-grade toolchain provides developers with dual tracks for writing resilient, high-performance GPU kernels while minimizing memory-related vulnerabilities."
     },
     {
       "title": "Making Failure Diagnosis Reliable with Pensive AI",
@@ -621,7 +656,6 @@
       "tags": [
         "[AI]",
         "[CASE STUDY]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[MLOPS]",
         "[ROOT-CAUSE-ANALYSIS]",
@@ -641,12 +675,30 @@
         "[COST-OPTIMIZATION]",
         "[DE FACTO STANDARD]",
         "[DISTILLATION]",
-        "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[GUIDE]",
         "[MLOPS]"
       ],
       "summary": "A recent paper by Multiverse Computing demonstrates how to scale knowledge distillation efficiently by utilizing offline top-K logits and a fused chunked KL loss. This approach successfully distills massive frontier intelligence into a highly compressed format (like a 59B footprint) on commodity single-node GPU clusters. *Curator Insight*: This methodology provides platform engineers with a deterministic blueprint to internalize frontier-level AI, radically reducing inference economics and decoupling systems from centralized API providers."
+    },
+    {
+      "title": "Maximizing AI Factory Performance per Watt with NVIDIA DSX MaxLPS",
+      "url": "https://developer.nvidia.com/blog/maximizing-ai-factory-performance-per-watt-with-nvidia-dsx-maxlps",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI-FACTORY]",
+        "[COOLING]",
+        "[DATA-CENTER]",
+        "[ENERGY-EFFICIENCY]",
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[NEOCLOUD]"
+      ],
+      "summary": "AI factories are increasingly bounded by fixed power budgets rather than physical space, making performance per watt the critical operational metric. NVIDIA DSX MaxLPS addresses this by integrating chip, thermal, system, and software technologies to maximize overall AI throughput within these constraints. By employing advanced techniques like 45°C liquid-cooling for Vera Rubin NVL72 racks and full-stack orchestration, data center operators can reclaim stranded power and significantly increase verified token generation revenue."
     },
     {
       "title": "Measuring the Impact of Personalized Recommendations",
@@ -659,7 +711,6 @@
       "tags": [
         "[CASE-STUDY]",
         "[CAUSAL-INFERENCE]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[MLOPS]",
         "[RECOMMENDATION-SYSTEMS]"
@@ -675,7 +726,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[MLOPS]",
@@ -693,7 +743,6 @@
       "cncf_status": null,
       "tags": [
         "[APPLE-SILICON]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[MPS]",
@@ -711,7 +760,6 @@
       "cncf_status": null,
       "tags": [
         "[DASHBOARD]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[KUBEFLOW]",
         "[MLOPS]",
@@ -729,8 +777,6 @@
       "cncf_status": null,
       "tags": [
         "[AI-PLATFORM]",
-        "[EMERGING]",
-        "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[GRADIO]",
         "[GUIDE]",
@@ -752,7 +798,6 @@
       "cncf_status": null,
       "tags": [
         "[DATA-ENGINEERING]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[MLOPS]",
@@ -770,7 +815,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[INFERENCE]",
@@ -790,7 +834,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[MLOPS]",
@@ -799,85 +842,6 @@
         "[STORAGE]"
       ],
       "summary": "Curator Insight: Presents a pragmatic multi-cloud data management solution to circumvent vendor lock-in. Live Grounding: By turning Hugging Face Storage into a first-class SkyPilot backend, teams avoid egress taxes entirely, seamlessly mounting datasets and models natively via FUSE onto ephemeral GPU instances anywhere."
-    },
-    {
-      "title": "Same Cluster, 33 Points More Utilization: What Changed Was the Order",
-      "url": "https://huggingface.co/blog/Dharma-AI/gpu-management-pt2",
-      "year": "2026",
-      "stars": 4,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[CASE STUDY]",
-        "[EMERGING]",
-        "[ENTERPRISE-STABLE]",
-        "[GPU]",
-        "[HARDWARE]",
-        "[MLOPS]",
-        "[RESOURCE-MANAGEMENT]",
-        "[SCHEDULING]"
-      ],
-      "summary": "Live grounding reveals that Dharma-AI achieved a 33-point increase in GPU cluster utilization by replacing standard FIFO queues with a constraint-aware allocator. The strategy drastically mitigates idle accelerator times during contention. *Curator Insight*: This exposes a crucial architectural pivot where generic cloud-native scheduling is no longer sufficient; AI workloads demand specialized, state-aware resource orchestrators to optimize capital-intensive hardware."
-    },
-    {
-      "title": "Scaling Federated Learning Across Docker, Kubernetes, and Slurm with NVIDIA FLARE",
-      "url": "https://developer.nvidia.com/blog/scaling-federated-learning-across-docker-kubernetes-and-slurm-with-nvidia-flare",
-      "year": "2026",
-      "stars": 4,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DOCKER]",
-        "[EMERGING]",
-        "[ENTERPRISE-STABLE]",
-        "[GPU]",
-        "[KUBERNETES]",
-        "[MLOPS]",
-        "[SLURM]"
-      ],
-      "summary": "This technical guide explains how NVIDIA FLARE (version 2.9) abstracts federation coordination to deploy distributed machine learning workloads across heterogeneous environments. It highlights the framework's ability to translate portable resource specifications natively into Docker, Kubernetes, or Slurm backend requirements depending on site-specific infrastructure. By enforcing strict study-based isolation and keeping sensitive data localized, the architecture ensures enterprise-grade security and compliance. This capability provides a standardized operational model for scaling federated learning initiatives across diverse institutional and hybrid-cloud boundaries."
-    },
-    {
-      "title": "Scaling NVIDIA TensorRT Performance Optimization Beyond a Single Build Route with the Global Performance Tuner, Part 1",
-      "url": "https://developer.nvidia.com/blog/scaling-nvidia-tensorrt-performance-optimization-beyond-a-single-build-route-with-the-global-performance-tuner-part-1",
-      "year": "2026",
-      "stars": 4,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMPILER-THEORY]",
-        "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
-        "[GPU]",
-        "[GUIDE]",
-        "[INFERENCE]",
-        "[OPTIMIZATION]",
-        "[TENSORRT]"
-      ],
-      "summary": "This foundational guide details the mathematical theory and architectural challenges behind deep learning compiler performance optimization. It introduces the NVIDIA TensorRT Global Performance Tuner as a solution for navigating the vast compilation search space when translating network operators into optimized GPU kernels. By formalizing the compilation problem, the article establishes the theoretical basis for achieving accuracy-aware, globally optimized inference routes that outperform traditional heuristic-based single-build strategies."
-    },
-    {
-      "title": "Scaling NVIDIA TensorRT Performance Optimization Beyond a Single Build Route with the Global Performance Tuner, Part 2",
-      "url": "https://developer.nvidia.com/blog/scaling-nvidia-tensorrt-performance-optimization-beyond-a-single-build-route-with-the-global-performance-tuner-part-2",
-      "year": "2026",
-      "stars": 4,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[AUTO-TUNING]",
-        "[COMPILER-OPTIMIZATION]",
-        "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
-        "[GPU]",
-        "[INFERENCE]",
-        "[KERNEL-TUNING]",
-        "[TENSORRT]"
-      ],
-      "summary": "In the second part of the series, NVIDIA explores the advanced modeling and scheduling mechanisms of the Global Performance Tuner introduced in TensorRT 11.1. This automated tuning framework moves beyond static, single-route compilation, dynamically exploring the complex search space of GPU kernel translations to discover optimal execution paths. The tool balances accuracy and inference speed, providing engineers with an automated pipeline to extract maximum kernel performance for complex neural network deployments across varied edge and datacenter hardware."
     }
   ]
 }

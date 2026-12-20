@@ -9,12 +9,12 @@
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[GUIDE]",
-    "[DE FACTO STANDARD]",
     "[LEGACY]",
+    "[DE FACTO STANDARD]",
     "[ENTERPRISE-STABLE]",
     "[CASE STUDY]",
     "[EBPF]",
-    "[EMERGING]"
+    "[GPU]"
   ],
   "resources": [
     {
@@ -53,7 +53,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]"
       ],
       "summary": "Provides enterprise reference architecture and deployment guidance for setting up secure, scalable AKS landing zones in alignment with the Microsoft Cloud Adoption Framework. It covers identity management, network topology, governance, and business continuity. This blueprint establishes a standardized enterprise foundation for production workloads."
@@ -70,8 +69,6 @@
         "[AKS]",
         "[AZURE]",
         "[CLOUD-AI]",
-        "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[KUBERNETES]",
         "[LEGACY]"
@@ -88,7 +85,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]"
       ],
       "summary": "Outlines architectural patterns for securely authenticating and accessing AWS services from pods running on Amazon EKS using IAM Roles for Service Accounts (IRSA). This mechanism eliminates the anti-pattern of storing long-lived AWS credentials within container environments. Proper configuration ensures strict least-privilege access to cloud resources per pod."
@@ -103,7 +99,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]"
       ],
       "summary": "Compares Azure Kubernetes Service (AKS) networking models—Kubenet, Azure CNI, and Azure CNI Overlay—analyzing IP address consumption, routing complexity, and network performance trade-offs. Azure CNI allocates virtual network IPs directly to pods, while overlay models optimize IP conservation at the cost of encapsulation overhead. Selecting the correct CNI is vital for large-scale cluster deployments."
@@ -221,7 +216,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "The AWS Kubernetes Migration Factory provides an automated, programmatic framework for migrating legacy VM-based or on-premises workloads into Amazon EKS. Curator Insight notes its structured pipelines that reduce migration errors, while Live Grounding confirms its utility in enterprise-scale rehosting plans. Key features include source-to-target automation, pre-migration validation, and automated target cluster provisioning."
@@ -235,7 +229,6 @@
       "gh_license": "MIT",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "A lightweight, community-driven development aid designed to bridge local filesystems with Kubernetes volumes. Live Grounding indicates the project has had minimal recent activity, classifying it as a legacy utility. It may serve as a historical reference implementation for simple synchronization mechanisms."
@@ -249,7 +242,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "A production-ready collection of Terraform modules designed to accelerate Amazon EKS cluster deployments. Live Grounding highlights its architecture for bootstrapping clusters with essential add-ons like Karpenter, AWS Load Balancer Controller, and Prometheus. It represents the industry standard for declarative EKS infrastructure provisioning."
@@ -303,7 +295,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "A Go-based command-line utility engineered to rapidly install, configure, and upgrade Kubernetes clusters, KubeSphere components, and runtime layers (containerd, Docker) on bare-metal and cloud environments. It highly excels in air-gapped, offline installations using custom artifact packages. (Live Grounding: KubeKey remains a highly-rated installer alternative to Kubeadm, especially popular in hybrid/on-prem environments requiring deterministic runtime setups)."

@@ -12,7 +12,6 @@
     "[ENTERPRISE-STABLE]",
     "[LEGACY]",
     "[DRP-RESILIENCE]",
-    "[EMERGING]",
     "[GUIDE]",
     "[HYPERVISOR]"
   ],
@@ -131,7 +130,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "A kubectl plugin designed to execute container builds directly on remote BuildKit instances inside clusters. Live grounding confirms the project has been archived under VMware, steering teams to direct BuildKit operators or Kaniko."
@@ -288,8 +286,6 @@
       "gh_license": "MIT",
       "cncf_status": null,
       "tags": [
-        "[COMMUNITY-TOOL]",
-        "[EMERGING]",
         "[LEGACY]"
       ],
       "summary": "Kubecolor is a highly adopted command-line wrapper for kubectl that colorizes terminal outputs. It improves cluster observability by visually distinguishing resource types, labels, statuses, and namespaces during interactive CLI operations."

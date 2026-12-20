@@ -9,14 +9,14 @@ trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/eu-cloud-switzerland-dach.md"
 description: "Curated, AI-ranked Switzerland & Austria (Alpine Sovereign) resources for the 2026 Cloud Native architect: top-tier tools, guides and references (European."
+search:
+  boost: 2
 ---
 # Switzerland and Austria Sovereign Cloud and Private Data Centers
 
-!!! tip "Nubenetes V2 Elite Portal"
-    You are browsing the AI-Curated V2 Elite Edition. Looking for the exhaustive list of references? Check out the [**V1 Historical Archive**](/v1/eu-cloud-switzerland-dach/).
-
-!!! info "Architectural Context"
-    Detailed reference for Switzerland and Austria Sovereign Cloud and Private Data Centers in the context of European Sovereign Cloud & Private DCs.
+<div class="v2-cat-intel" markdown="0">
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">European Sovereign Cloud &amp; Private DCs</span><span class="v2-intel-chip"><strong>13</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>13</strong> Fresh (2025–2026)</span><a class="v2-intel-v1" href="/v1/eu-cloud-switzerland-dach/">📚 V1 Archive ↗</a></div>
+</div>
 
 !!! abstract "Deep-Dive Topic Pages"
     [EU Sovereign Cloud Overview & TCO](eu-sovereign-cloud.md) · [Germany Sovereign Cloud & Private DCs](eu-cloud-germany.md) · [Italy Sovereign Cloud & Private DCs](eu-cloud-italy.md) · [France Sovereign Cloud & Private DCs](eu-cloud-france.md) · [IaC Automation & Maturity](eu-cloud-iac-maturity.md) · [Hypervisors, IaaS, K8s & AI](eu-cloud-workloads-stack.md) · [RPO, RTO, SLAs & DRP](eu-cloud-resilience-sla.md)
@@ -69,6 +69,8 @@ Switzerland (*non-EU / non-EEA sovereign neutrality* with [**EU Adequacy**](http
     5. **Confidential Swiss Pharma / Legal RAG:** Run open-weight [**Mistral AI**](https://mistral.ai) / Llama / Swiss Apertus models on dedicated [**Red Hat OpenShift AI**](https://www.redhat.com/en/products/ai/openshift-ai) clusters in [**Green Datacenter**](https://www.green.ch/en) Lupfig / [**Equinix ZH**](https://www.equinix.com/data-centers/europe-colocation/switzerland-colocation) — zero prompt telemetry ever leaves Switzerland.
 
 
+<div id="curated-resources" class="v2-resources-start"></div>
+
 ## Alpine Private Colocation Interconnection And Supercomputing
 
   - **(2026)** [CSCS Alps Supercomputer (Lugano Switzerland)](https://www.cscs.ch/computers/alps) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — Swiss National Supercomputing Centre flagship NVIDIA Grace Hopper (GH200) system powering sovereign Swiss climate, biomedical, and open-weight AI research (Swiss AI Initiative).
@@ -76,20 +78,20 @@ Switzerland (*non-EU / non-EEA sovereign neutrality* with [**EU Adequacy**](http
   - **(2026)** [Green Datacenter Switzerland (Zurich and Lupfig Campuses)](https://www.green.ch/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — High-efficiency Swiss Tier III/IV colocation campuses supporting dual-site metro synchronization, renewable hydro power, and liquid-cooled high-density AI cages.
   - **(2026)** [SwissIX: Neutral Swiss Internet Exchange](https://www.swissix.ch) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Switzerland's primary neutral peering exchange connecting Swiss banks, sovereign clouds (`cloudscale.ch`, `Exoscale`, `Infomaniak`), and European transit networks in Zurich.
   - **(2026)** [Vienna Internet Exchange (VIX Austria)](https://www.vix.at/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Central Europe's key neutral IXP in Vienna anchoring Austrian domestic cloud traffic and high-availability interconnection across DACH and Central-Eastern Europe.
-## Nordics Switzerland And Benelux Cloud And AI Providers
-
-  - **(2026)** [Infomaniak Public Cloud (Switzerland)](https://www.infomaniak.com/en/hosting/public-cloud) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Swiss independent OpenStack public cloud emphasizing ecological hydro-powered data centers, zero US CLOUD Act exposure, and transparent Pay-as-You-Go billing.
-## Swiss FINMA FADP And Neutrality Compliance
-
-  - **(2026)** [FINMA: Swiss Financial Market Supervisory Authority](https://www.finma.ch/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Official Swiss financial regulator governing bank/insurer cloud outsourcing (Circular 2018/3 Operational Risks and Critical Data Residency audits) requiring clear Swiss legal auditability and tested exit plans.
-  - **(2026)** [Swiss Federal Act on Data Protection (Revised FADP / revDSG)](https://www.fedlex.admin.ch/eli/cc/2022/491/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Official Swiss Confederation data-protection statute governing cross-border data transfers, privacy-by-default controls, and sovereign Swiss data custody.
 ## Switzerland And Austria Sovereign Cloud Providers
 
   - **(2026)** [Anexia World Wide Cloud (Austrian HQ)](https://anexia.com/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Austrian-headquartered enterprise cloud and Kubernetes provider (Klagenfurt and Vienna) delivering ISO 27001 / EU-sovereign IaaS, ANX Cloud Terraform automation, and strict DACH-CEE operational control.
   - **(2026)** [APPUiO Managed Swiss OpenShift Platform](https://www.appuio.ch) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Enterprise Managed OpenShift Platform-as-a-Service engineered in Switzerland enabling regulated Swiss enterprises to deploy containerized apps with strict Swiss data residency.
-  - **(2026)** [cloudscale.ch Swiss IaaS and Managed OpenStack Cloud](https://www.cloudscale.ch/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — 100% Swiss-owned and operated OpenStack cloud across two physically separated locations in Zurich and Lupfig, offering FINMA-friendly transparency, Terraform parity, and zero cross-border data export.
+  - **(2026)** [cloudscale.ch Swiss IaaS and Managed OpenStack Cloud](https://www.cloudscale.ch/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — 100% Swiss-owned and operated OpenStack cloud across two physically separated locations in Zurich and Lupfig, offering FINMA-friendly transparency, Terraform parity, and zero cross-border data export.
   - **(2026)** [Swisscom Enterprise Sovereign Cloud](https://www.swisscom.ch/en/business/enterprise.html) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Switzerland's flagship enterprise ICT and telecommunications provider delivering Swiss-jurisdiction private clouds, FINMA-compliant Managed OpenShift/Kubernetes, and geo-redundant Swiss banking enclaves.
   - **(2026)** [VSHN: Swiss Cloud Native and APPUiO Managed OpenShift](https://www.vshn.ch/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Zurich-based DevOps and CNCF Kubernetes/OpenShift managed service specialist delivering multi-cloud APPUiO platform operations strictly hosted across Swiss sovereign providers (cloudscale.ch, Exoscale).
+## Swiss FINMA FADP And Neutrality Compliance
+
+  - **(2026)** [FINMA: Swiss Financial Market Supervisory Authority](https://www.finma.ch/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Official Swiss financial regulator governing bank/insurer cloud outsourcing (Circular 2018/3 Operational Risks and Critical Data Residency audits) requiring clear Swiss legal auditability and tested exit plans.
+  - **(2026)** [Swiss Federal Act on Data Protection (Revised FADP / revDSG)](https://www.fedlex.admin.ch/eli/cc/2022/491/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Official Swiss Confederation data-protection statute governing cross-border data transfers, privacy-by-default controls, and sovereign Swiss data custody.
+## Nordics Switzerland And Benelux Cloud And AI Providers
+
+  - **(2026)** [Infomaniak Public Cloud (Switzerland)](https://www.infomaniak.com/en/hosting/public-cloud) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — Swiss independent OpenStack public cloud emphasizing ecological hydro-powered data centers, zero US CLOUD Act exposure, and transparent Pay-as-You-Go billing.
 
 ---
 💡 **Explore Related:** [EU Sovereign Cloud Overview & TCO](./eu-sovereign-cloud.md) | [Spain Sovereign Cloud & Private DCs](./eu-cloud-spain.md) | [Germany Sovereign Cloud & Private DCs](./eu-cloud-germany.md)

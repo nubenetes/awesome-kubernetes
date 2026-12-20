@@ -11,9 +11,9 @@
     "[GUIDE]",
     "[DE FACTO STANDARD]",
     "[ENTERPRISE-STABLE]",
-    "[EMERGING]",
     "[DRP-RESILIENCE]",
     "[EBPF]",
+    "[EMERGING]",
     "[HYPERVISOR]"
   ],
   "resources": [
@@ -148,7 +148,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "A massive, community-backed repository organizing study plans, code repositories, structural templates, and practice exercises. Ideal for self-taught DevOps engineers transitioning to system automation roles."
@@ -162,7 +161,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GUIDE]"
       ],
@@ -177,7 +175,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GUIDE]"
       ],
@@ -192,7 +189,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "A robust, free reference guide to Kubernetes cluster configuration. Contains detailed walk-throughs on container networks, continuous integration patterns, and localized diagnostic routines with configuration syntax."

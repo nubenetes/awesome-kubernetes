@@ -7,12 +7,12 @@
   "resource_count": 556,
   "fresh_2025_2026_count": 554,
   "top_tags": [
-    "[EMERGING]",
     "[MCP]",
-    "[ENTERPRISE-STABLE]",
     "[COMMUNITY-TOOL]",
+    "[ENTERPRISE-STABLE]",
     "[LLM]",
     "[GPU]",
+    "[EMERGING]",
     "[CASE STUDY]",
     "[AI-AGENTS]"
   ],
@@ -103,7 +103,6 @@
         "[AI]",
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[LLM]",
         "[MCP]"
       ],
@@ -134,7 +133,6 @@
         "[AI]",
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[MCP]"
       ],
       "summary": "Curator Insight: Open-source multi-language SDK and runtime (Python and .NET) by Microsoft that unifies Semantic Kernel and AutoGen into a single enterprise foundation. Live Grounding: Enables multi-agent orchestration, deterministic graph workflows, and native Model Context Protocol (MCP) tool execution across both self-hosted Kubernetes clusters and Azure AI Foundry Agent Service."
@@ -238,7 +236,6 @@
         "[AI]",
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[MCP]"
       ],
       "summary": "Curator Insight: Open-source, model-driven agent framework created by AWS for building production AI agents with minimal boilerplate. Live Grounding: Supports native Model Context Protocol (MCP) tools, OpenTelemetry observability, and portable execution across Amazon Bedrock AgentCore, AWS Lambda, and Amazon EKS."
@@ -269,7 +266,6 @@
       "tags": [
         "[AI-AGENTS]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GRAPHRAG]",
         "[KNOWLEDGE-GRAPH]",
         "[MCP]",
@@ -303,7 +299,6 @@
       "tags": [
         "[AI-AGENTS]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[EVALUATIONS]",
         "[LLMOPS]",
         "[LLM]",
@@ -324,7 +319,6 @@
         "[CYBERSECURITY]",
         "[DE FACTO STANDARD]",
         "[DEVSECOPS]",
-        "[EMERGING]",
         "[MCP]",
         "[MITRE]"
       ],
@@ -359,7 +353,6 @@
         "[AI-AGENTS]",
         "[DE FACTO STANDARD]",
         "[DOCKER]",
-        "[ENTERPRISE-STABLE]",
         "[KUBERNETES]",
         "[LLM]",
         "[MCP]",
@@ -377,7 +370,6 @@
       "cncf_status": null,
       "tags": [
         "[DRP-RESILIENCE]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "* **Curator Insight**: This central compendium catalogs Google's strategic shift from isolated text models to unified, action-oriented agent frameworks like Gemini Spark and Antigravity 2.0. * **Live Grounding**: Enterprise engineering evaluations confirm that the unified API footprint simplifies the deployment of context-aware background agents across complex corporate ecosystems."
@@ -392,7 +384,6 @@
       "cncf_status": null,
       "tags": [
         "[DGX-SPARK]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[GUIDE]",
@@ -412,7 +403,6 @@
       "cncf_status": null,
       "tags": [
         "[DIGITAL-TWIN]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[GUIDE]",
@@ -434,7 +424,6 @@
       "tags": [
         "[AI-AGENTS]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GPT-6]",
         "[GUIDE]",
         "[LLM]",
@@ -451,7 +440,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "* **Curator Insight**: Leveraging true-to-life volumetric AI rendering, HP Dimension displays, and hardware-accelerated spatial audio, the platform establishes natural eye contact and spatial proximity. * **Live Grounding**: Early pilots demonstrate that Beam mitigates hybrid communication fatigue by accurately mapping spatial sound and non-verbal cues directly to local physical seating arrangements."
@@ -465,7 +453,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[LLM]"
       ],
@@ -480,7 +467,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GUIDE]"
       ],
@@ -497,7 +483,6 @@
       "tags": [
         "[CUDA]",
         "[EDGE-AI]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[GUIDE]",
@@ -515,7 +500,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[JAX]",
@@ -535,7 +519,6 @@
       "cncf_status": null,
       "tags": [
         "[CUDA]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GPU-PROGRAMMING]",
         "[GPU]",
@@ -553,7 +536,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GPU-OPTIMIZATION]",
         "[GPU]",
@@ -571,7 +553,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[MCP]",
@@ -592,7 +573,6 @@
       "tags": [
         "[AI-AGENTS]",
         "[AUTOMATION]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[MCP]",
         "[ROBOTICS]"
@@ -610,7 +590,6 @@
       "tags": [
         "[AGENTIC-AI]",
         "[COMPUTER-USE]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[EVALUATION]",
         "[WORKFLOW-AUTOMATION]"
@@ -627,7 +606,6 @@
       "cncf_status": null,
       "tags": [
         "[DRP-RESILIENCE]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Curator Insight: Establishing authenticity in generative outputs is a crucial security barrier as synthetic media becomes ubiquitous in corporate workflows.  Live Grounding: Released in May 2026, this post covers OpenAI's adoption of Content Credentials (C2PA standard) and Google's SynthID watermarking.  Architectural Context: - Embeds secure, tamper-evident cryptographic metadata directly into generative model outputs. - Employs deep-learning-based imperceptible watermarking to detect modified synthetic materials. - Provisions public inspection tools to audit media origins and maintain digital trust."
@@ -641,7 +619,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "This case study details AdventHealth's adoption of 'ChatGPT for Healthcare', utilizing a secure, HIPAA-compliant workspace to optimize clinical workflows. The integration automates the drafting of post-discharge summaries and parses disconnected medical records, drastically reducing administrative burden without sacrificing clinical accuracy.  Technical focus areas: - Zero-data-retention APIs and secure BAA execution. - Synthesizing unstructured EHR records into high-density clinical summaries. - Mitigating medical administrative burnout through agent-assisted documentation pipelines."
@@ -657,7 +634,6 @@
       "tags": [
         "[AI-AGENTS]",
         "[ARD]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[MCP]",
         "[TOOL-CALLING]"
@@ -675,7 +651,6 @@
       "tags": [
         "[AI-AGENTS]",
         "[CASE STUDY]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[LLM]",
@@ -695,7 +670,6 @@
       "cncf_status": null,
       "tags": [
         "[AI-AGENTS]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GPT-6]",
         "[MCP-READY]",
@@ -716,7 +690,6 @@
       "tags": [
         "[AI-ALIGNMENT]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[LLM]",
         "[MODEL-SPEC]"
       ],
@@ -733,7 +706,6 @@
       "tags": [
         "[AI-AGENTS]",
         "[CASE STUDY]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GPT-6]",
         "[GPT-LIVE]",
@@ -751,7 +723,6 @@
       "cncf_status": null,
       "tags": [
         "[DATA-PIPELINE]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[LLM]",
         "[MCP]",
@@ -769,7 +740,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[LLM]",
         "[OPEN-SCIENCE]",
@@ -790,7 +760,6 @@
         "[BROWSER-AGENTS]",
         "[CASE STUDY]",
         "[COST-OPTIMIZATION]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Asana leveraged GPT-6 Astra running in Codex to autonomously analyze and optimize its StackAI browser automation agent, ultimately transitioning the workflow to GPT-6.1 Sol. This AI-directed experimentation resulted in an architecture that runs 5x faster and is 76x cheaper, empowering developers to navigate websites and extract data without writing manual scripts. *Curator Insight:* The use of frontier AI to benchmark and refactor agentic workflows demonstrates a self-optimizing development lifecycle, where human constraints are bypassed through massive parallel testing of agent topologies."
@@ -806,7 +775,6 @@
       "tags": [
         "[AGENTIC-AI]",
         "[ATLASSIAN]",
-        "[EMERGING]",
         "[ENTERPRISE-CONTEXT]",
         "[ENTERPRISE-STABLE]",
         "[LLM]",
@@ -825,7 +793,6 @@
       "tags": [
         "[AGENTS]",
         "[AI]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[SYNTHETIC-DATA]"
       ],
@@ -840,7 +807,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[INFERENCE]",
         "[MLOPS]",
@@ -857,7 +823,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[EVALUATION]",
         "[IRT]",

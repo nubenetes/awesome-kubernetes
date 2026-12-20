@@ -8,10 +8,10 @@
   "fresh_2025_2026_count": 12,
   "top_tags": [
     "[COMMUNITY-TOOL]",
-    "[EMERGING]",
     "[GPU]",
-    "[ENTERPRISE-STABLE]",
+    "[EMERGING]",
     "[EDGE-AI]",
+    "[ENTERPRISE-STABLE]",
     "[LLM]",
     "[TENSORRT]",
     "[AI-PLATFORM]"
@@ -27,7 +27,6 @@
       "cncf_status": null,
       "tags": [
         "[EDGE-AI]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[GUIDE]",
@@ -47,7 +46,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[IN-BROWSER-INFERENCE]",
         "[KERNEL-OPTIMIZATION]",
@@ -66,7 +64,6 @@
       "tags": [
         "[AI-PLATFORM]",
         "[EDGE-AI]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[INFERENCE]",
@@ -85,7 +82,6 @@
       "cncf_status": null,
       "tags": [
         "[EDGE-AI]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GPU]",
         "[LLM]",

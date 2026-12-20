@@ -10,11 +10,11 @@
     "[COMMUNITY-TOOL]",
     "[DE FACTO STANDARD]",
     "[GUIDE]",
-    "[ENTERPRISE-STABLE]",
     "[EBPF]",
     "[LEGACY]",
     "[SERVICE-MESH]",
-    "[CASE STUDY]"
+    "[CASE STUDY]",
+    "[ENTERPRISE-STABLE]"
   ],
   "resources": [
     {
@@ -40,7 +40,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[SERVICE-MESH]"
       ],
@@ -56,7 +55,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[SERVICE-MESH]"
       ],
@@ -150,7 +148,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "An advanced architectural post demonstrating how Azure Application Gateway for Containers (AGC) integrates with Istio Service Mesh via Kubernetes Gateway API. It details how edge traffic routing seamlessly hands off to internal mesh proxy sidecars while preserving end-to-end mTLS and header-based routing. This integration is critical for high-security microservices topologies demanding zero-trust communication."

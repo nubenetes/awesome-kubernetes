@@ -11,10 +11,10 @@
     "[DE FACTO STANDARD]",
     "[GUIDE]",
     "[LEGACY]",
-    "[EMERGING]",
-    "[ENTERPRISE-STABLE]",
     "[CASE STUDY]",
-    "[DRP-RESILIENCE]"
+    "[DRP-RESILIENCE]",
+    "[ENTERPRISE-STABLE]",
+    "[EMERGING]"
   ],
   "resources": [
     {
@@ -184,7 +184,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Nubenetes architectural reference on Keptn, a CNCF enterprise-grade control plane for cloud-native application lifecycle orchestration. Integrates SLO-based evaluations, automated canary promotions, and zero-touch application remediation out of the box."
@@ -198,7 +197,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Google's Skaffold remains an industry-leading workflow engine that orchestrates code building, artifact pushing, and target deployment steps. It features smart caching, file sync capability, and multi-profile handling configurations."
@@ -239,7 +237,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[LEGACY]"
       ],

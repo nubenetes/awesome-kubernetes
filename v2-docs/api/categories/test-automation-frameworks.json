@@ -312,7 +312,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[LEGACY]"
       ],
@@ -340,7 +339,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[ENTERPRISE-STABLE]",
         "[LEGACY]"
       ],
       "summary": "Provides a comprehensive architectural mapping of features deprecated or completely removed in Selenium 4 (such as DesiredCapabilities, Actions class modifications, and the legacy Grid). Explains the technical motivation behind transitioning to modern, type-safe alternatives aligned with W3C standards. Vital for engineering teams modernizing their testing codebases."

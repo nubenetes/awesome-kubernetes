@@ -9,14 +9,14 @@ trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/eu-cloud-benelux.md"
 description: "Curated, AI-ranked Netherlands & Benelux Cloud & DCs resources for the 2026 Cloud Native architect: top-tier tools, guides and references (European Sovereign."
+search:
+  boost: 2
 ---
 # Netherlands and Benelux Cloud and Data Centers
 
-!!! tip "Nubenetes V2 Elite Portal"
-    You are browsing the AI-Curated V2 Elite Edition. Looking for the exhaustive list of references? Check out the [**V1 Historical Archive**](/v1/eu-cloud-benelux/).
-
-!!! info "Architectural Context"
-    Detailed reference for Netherlands and Benelux Cloud and Data Centers in the context of European Sovereign Cloud & Private DCs.
+<div class="v2-cat-intel" markdown="0">
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">European Sovereign Cloud &amp; Private DCs</span><span class="v2-intel-chip"><strong>16</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>16</strong> Fresh (2025–2026)</span><a class="v2-intel-v1" href="/v1/eu-cloud-benelux/">📚 V1 Archive ↗</a></div>
+</div>
 
 !!! abstract "Deep-Dive Topic Pages"
     [EU Sovereign Cloud Overview & TCO](eu-sovereign-cloud.md) · [Germany Sovereign Cloud & Private DCs](eu-cloud-germany.md) · [France Sovereign Cloud & Private DCs](eu-cloud-france.md) · [Nordics Green Cloud & AI Factories](eu-cloud-nordics.md) · [United Kingdom Sovereign Cloud & DCs](eu-cloud-uk.md) · [IaC Automation & Maturity](eu-cloud-iac-maturity.md) · [Hypervisors, IaaS, K8s & AI](eu-cloud-workloads-stack.md) · [RPO, RTO, SLAs & DRP](eu-cloud-resilience-sla.md)
@@ -69,12 +69,8 @@ The Benelux triangle anchors both **Europe's highest-capacity Internet peering**
     5. **Dual-Country Iberia + Amsterdam Active-Active:** Combine **Madrid ([Stackscale](https://www.stackscale.com))** and **Amsterdam ([Stackscale](https://www.stackscale.com) / [Leaseweb](https://www.leaseweb.com) / [Scaleway](https://www.scaleway.com/en))** on unified OpenStack APIs for ~25 ms EU North–South active replication.
 
 
-## Benelux Cloud Compliance And Digital Infrastructure
+<div id="curated-resources" class="v2-resources-start"></div>
 
-  - **(2026)** [BIO: Baseline Informatiebeveiliging Overheid (Netherlands)](https://www.bio-overheid.nl) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Mandatory Dutch public-sector information security baseline governing cloud architecture and municipal/government data residency in the Netherlands.
-  - **(2026)** [CSSF Luxembourg Financial Sector Regulator (DORA)](https://www.cssf.lu/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Luxembourg's financial supervisory authority overseeing DORA operational resilience, cloud outsourcing, and Tier IV financial data-center governance.
-  - **(2026)** [Dutch Data Center Association (DDA)](https://www.dutchdatacenters.nl) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Official industry association documenting Amsterdam's power-grid policy, Climate Neutral Data Centre Pact adherence, and Dutch/European digital infrastructure regulations.
-  - **(2026)** [NEN 7510 Dutch Healthcare Information Security Standard](https://www.nen.nl/en/certificatie-en-keurmerken-nen-7510) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Statutory Dutch healthcare security certification supported by sovereign cloud operators such as Cyso Cloud and Leaseweb.
 ## FLAP-D Colocation AMS-IX Interconnection And Luxembourg Tier IV Data Centers
 
   - **(2026)** [AMS-IX: Amsterdam Internet Exchange](https://www.ams-ix.net/ams) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — One of the world's largest non-profit neutral peering exchanges anchored in Amsterdam, providing ultra-low-latency European and transatlantic traffic distribution across sovereign clouds and carriers.
@@ -84,15 +80,21 @@ The Benelux triangle anchors both **Europe's highest-capacity Internet peering**
   - **(2026)** [NorthC Regional Dutch and Benelux Data Centers](https://www.northcdatacenters.com/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Regional carrier-neutral data center network across Amsterdam, Rotterdam, Eindhoven, Brussels, and Germany supporting regional edge recovery and strict local data residency.
 ## Netherlands Belgium And Luxembourg Sovereign Cloud And AI Providers
 
-  - **(2026)** [Cyso Cloud Sovereign Dutch OpenStack and Kubernetes](https://cyso.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Dutch sovereign public cloud (Alkmaar) powered 100% by European OpenStack and Managed Kubernetes, offering ISO 27001 / NEN 7510 / BIO compliance for regulated healthcare and SaaS workloads.
-  - **(2026)** [Leafcloud Sustainable European Kubernetes and GPU Cloud](https://leafcloud.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Amsterdam-based green OpenStack and Managed Kubernetes cloud installing compute nodes directly inside urban district heating loops to eliminate traditional data-center cooling waste.
-  - **(2026)** [Leaseweb Bare Metal, Public Cloud and Private DCs (Amsterdam HQ)](https://www.leaseweb.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Global Dutch-headquartered IaaS powerhouse operating high-throughput Amsterdam and Frankfurt facilities with single-tenant bare metal, CloudStack/VMware private clouds, Terraform automation, and generous bandwidth allowances.
+  - **(2026)** [Cyso Cloud Sovereign Dutch OpenStack and Kubernetes](https://cyso.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — Dutch sovereign public cloud (Alkmaar) powered 100% by European OpenStack and Managed Kubernetes, offering ISO 27001 / NEN 7510 / BIO compliance for regulated healthcare and SaaS workloads.
+  - **(2026)** [Leafcloud Sustainable European Kubernetes and GPU Cloud](https://leafcloud.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag v2-tag-hidden' hidden>[HYPERVISOR]</span> — Amsterdam-based green OpenStack and Managed Kubernetes cloud installing compute nodes directly inside urban district heating loops to eliminate traditional data-center cooling waste.
+  - **(2026)** [Leaseweb Bare Metal, Public Cloud and Private DCs (Amsterdam HQ)](https://www.leaseweb.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — Global Dutch-headquartered IaaS powerhouse operating high-throughput Amsterdam and Frankfurt facilities with single-tenant bare metal, CloudStack/VMware private clouds, Terraform automation, and generous bandwidth allowances.
   - **(2026)** [Proximus NXT Sovereign Cloud and Telco IT (Belgium and Luxembourg)](https://www.proximusnxt.be/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Belgian enterprise sovereign ICT and cloud champion delivering multi-DC private clouds, SecNumCloud/DORA-aligned banking platforms, and NATO/EU institutional connectivity across Brussels and Luxembourg.
   - **(2026)** [TransIP Euro-Compliant VPS and Cloud Storage (team.blue)](https://www.transip.eu) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Netherlands-based European IaaS operator (part of team.blue) providing predictable EUR-billed VPS, HA-IP load balancing, private networks, and Dutch data residency for developers and agencies.
+## Benelux Cloud Compliance And Digital Infrastructure
+
+  - **(2026)** [BIO: Baseline Informatiebeveiliging Overheid (Netherlands)](https://www.bio-overheid.nl) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Mandatory Dutch public-sector information security baseline governing cloud architecture and municipal/government data residency in the Netherlands.
+  - **(2026)** [CSSF Luxembourg Financial Sector Regulator (DORA)](https://www.cssf.lu/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Luxembourg's financial supervisory authority overseeing DORA operational resilience, cloud outsourcing, and Tier IV financial data-center governance.
+  - **(2026)** [Dutch Data Center Association (DDA)](https://www.dutchdatacenters.nl) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Official industry association documenting Amsterdam's power-grid policy, Climate Neutral Data Centre Pact adherence, and Dutch/European digital infrastructure regulations.
+  - **(2026)** [NEN 7510 Dutch Healthcare Information Security Standard](https://www.nen.nl/en/certificatie-en-keurmerken-nen-7510) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Statutory Dutch healthcare security certification supported by sovereign cloud operators such as Cyso Cloud and Leaseweb.
 ## Nordics Switzerland And Benelux Cloud And AI Providers
 
   - **(2026)** [Gcore Cloud and Edge AI (Luxembourg HQ)](https://gcore.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — European edge network and AI cloud headquartered in Luxembourg delivering low-latency global PoPs, Managed Kubernetes, bare metal, and European GPU inference nodes.
-  - **(2026)** [Nebius Sovereign AI Cloud (Amsterdam HQ)](https://nebius.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — European-headquartered AI hyperscaler operating massive InfiniBand-interconnected NVIDIA H100, H200, and Blackwell B200 superclusters in Finland and France with Kubernetes (MK8s), Slurm, and Sovereign S3 storage.
+  - **(2026)** [Nebius Sovereign AI Cloud (Amsterdam HQ)](https://nebius.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> <span class='md-tag v2-tag-hidden' hidden>[GPU]</span> — European-headquartered AI hyperscaler operating massive InfiniBand-interconnected NVIDIA H100, H200, and Blackwell B200 superclusters in Finland and France with Kubernetes (MK8s), Slurm, and Sovereign S3 storage.
 
 ---
 💡 **Explore Related:** [EU Sovereign Cloud Overview & TCO](./eu-sovereign-cloud.md) | [Spain Sovereign Cloud & Private DCs](./eu-cloud-spain.md) | [Germany Sovereign Cloud & Private DCs](./eu-cloud-germany.md)

@@ -10,8 +10,8 @@
     "[COMMUNITY-TOOL]",
     "[DE FACTO STANDARD]",
     "[LEGACY]",
-    "[EMERGING]",
     "[ENTERPRISE-STABLE]",
+    "[EMERGING]",
     "[GUIDE]",
     "[DRP-RESILIENCE]",
     "[EBPF]"
@@ -131,7 +131,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[IAC]",
         "[SECURITY]",
         "[TERRAFORM]"
@@ -173,7 +172,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "Testkube is an advanced, Kubernetes-native test execution and orchestration platform. Instead of running tests outside the cluster within legacy CI/CD runners, Testkube executes testing frameworks (Playwright, Postman, JMeter, K6) as native Kubernetes jobs. This keeps test orchestration inside the network perimeter, facilitating secure integration and load testing of microservices."
@@ -292,8 +290,7 @@
       "gh_license": "Apache-2.0",
       "cncf_status": "sandbox",
       "tags": [
-        "[DE FACTO STANDARD]",
-        "[EMERGING]"
+        "[DE FACTO STANDARD]"
       ],
       "summary": "The GitHub repository containing the core source code for CDK8s. It allows developers to model Kubernetes resources as structured code in TypeScript, Python, Java, or Go. It features full support for custom-generated CRDs, letting platform teams build clean, reusable configuration libraries."
     },
@@ -372,7 +369,6 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GUIDE]"
       ],
       "summary": "Explores utilization-based optimization tools like Robusta and Google Kubernetes Engine resource recommenders to right-size container requests and limits. These tools analyze historical metrics to suggest optimal resource allocations, reducing cluster waste. Continuous recommendation loops help prevent both out-of-memory (OOM) kills and idle resource over-provisioning."
@@ -413,8 +409,7 @@
       "gh_license": "Apache-2.0",
       "cncf_status": "sandbox",
       "tags": [
-        "[DE FACTO STANDARD]",
-        "[EMERGING]"
+        "[DE FACTO STANDARD]"
       ],
       "summary": "A fast, lightweight container image builder custom-tailored for Go applications. ko builds and publishes images without requiring a local Docker daemon, producing secure, minimal distroless-base images by default."
     },
@@ -427,8 +422,7 @@
       "gh_license": "Apache-2.0",
       "cncf_status": "sandbox",
       "tags": [
-        "[DE FACTO STANDARD]",
-        "[EMERGING]"
+        "[DE FACTO STANDARD]"
       ],
       "summary": "The Distribution project (formerly Docker Registry) is the foundational codebase implementing the OCI Distribution Specification. It powers the backbone of enterprise image registries worldwide, coordinating reliable, high-performance container manifest storage, replication, and secure transport."
     },
@@ -550,8 +544,7 @@
       "cncf_status": "sandbox",
       "tags": [
         "[DE FACTO STANDARD]",
-        "[EBPF]",
-        "[EMERGING]"
+        "[EBPF]"
       ],
       "summary": "An entry detailing the Pixie platform's open-source repository, which provides automatic kernel-level telemetry extraction using advanced eBPF probes. This allows immediate system-wide analysis of microservice network communications without app modifications."
     },
@@ -590,7 +583,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[DRP-RESILIENCE]",
         "[LEGACY]"
       ],

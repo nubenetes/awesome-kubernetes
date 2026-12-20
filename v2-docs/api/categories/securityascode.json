@@ -4,17 +4,17 @@
   "title": "Security as Code",
   "dimension": "Hardened Infrastructure",
   "url": "https://nubenetes.com/securityascode/",
-  "resource_count": 63,
-  "fresh_2025_2026_count": 20,
+  "resource_count": 70,
+  "fresh_2025_2026_count": 23,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[DE FACTO STANDARD]",
     "[EMERGING]",
     "[ENTERPRISE-STABLE]",
     "[LEGACY]",
+    "[GUIDE]",
     "[DRP-RESILIENCE]",
-    "[ACCESS-CONTROL]",
-    "[AI-ASSISTED]"
+    "[ACCESS-CONTROL]"
   ],
   "resources": [
     {
@@ -29,6 +29,34 @@
         "[DE FACTO STANDARD]"
       ],
       "summary": "A leading static code analysis utility designed to scan Infrastructure-as-Code configurations (Terraform, Kubernetes, CloudFormation, Helm, Dockerfile) for security misconfigurations. Features out-of-the-box policy libraries that enforce industry standards like CIS Benchmarks, SOC2, and HIPAA prior to deployment."
+    },
+    {
+      "title": "Microsoft Entra Resource Policy Explained: Guardrails, Enforcement & Architecture",
+      "url": "https://www.youtube.com/watch?v=UI1V9EB7vm4",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
+      ],
+      "summary": "This architectural deep dive explores Microsoft Entra Resource Policy for tenant governance, demonstrating how declarative policies intercept and evaluate incoming Microsoft Graph API requests before state changes are committed. It contrasts built-in policies with custom Rego rules and outlines progressive rollout strategies using doNotEnforce (report-only) versus enforce modes. For a 2026 cloud-native enterprise, this brings Kubernetes-style admission control and Policy-as-Code directly to the identity plane, establishing deterministic zero-trust guardrails across automated provisioning and multi-cloud environments."
+    },
+    {
+      "title": "Microsoft Entra Resource Policy Explained: Guardrails, Enforcement & Architecture",
+      "url": "https://www.youtube.com/watch?v=UI1V9EB7vm4",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]"
+      ],
+      "summary": "This architectural deep dive explores Microsoft Entra Resource Policy for tenant governance, demonstrating how declarative policies intercept and evaluate incoming Microsoft Graph API requests before state changes are committed. It contrasts built-in policies with custom Rego rules and outlines progressive rollout strategies using doNotEnforce (report-only) versus enforce modes. For a 2026 cloud-native enterprise, this brings Kubernetes-style admission control and Policy-as-Code directly to the identity plane, establishing deterministic zero-trust guardrails across automated provisioning and multi-cloud environments."
     },
     {
       "title": "OPA Open Policy Agent 🌟",
@@ -118,7 +146,6 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]",
         "[LEGACY]"
       ],
       "summary": "A repository hosting robust and ready-to-use security configurations for Kubernetes clusters, heavily focused on replacing deprecated PodSecurityPolicies with Kyverno and OPA alternatives. It is a highly practical compliance baseline library for platform teams seeking rapid deployment of security controls."
@@ -160,7 +187,6 @@
       "tags": [
         "[CASE STUDY]",
         "[CRYPTOGRAPHY]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[INCIDENT-RESPONSE]",
         "[SECURITY]",
@@ -178,7 +204,6 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Specialized gateway and reference documentation for enforcing structural compliance, resource auditing, and governance across Azure resource environments. Explains custom definition policies, policy initiatives, and automated remediation workflows. Critical reference for maintaining operational guardrails in enterprise cloud architectures."
@@ -194,7 +219,6 @@
       "tags": [
         "[AI-ASSISTED]",
         "[DEVSECOPS]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[TESTING]"
       ],
@@ -211,7 +235,6 @@
       "tags": [
         "[ACCESS-CONTROL]",
         "[DATA-GOVERNANCE]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[PRIVACY]"
       ],
@@ -294,6 +317,19 @@
         "[LEGACY]"
       ],
       "summary": "An admission controller developed by T-Mobile that evaluates resources against organizational policy constraints during creation. Written in Node.js, it offered a lightweight alternative to OPA for specific JSON schema validations. By 2026, it has been largely archived, with developers migrating to Gatekeeper or Kyverno."
+    },
+    {
+      "title": "From all-or-nothing to task-based OAuth consent",
+      "url": "https://blog.cloudflare.com/task-based-oauth-consent",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for From all-or-nothing to task-based OAuth consent covering Implementations in Securityascode (blog.cloudflare.com)."
     },
     {
       "title": "From all-or-nothing to task-based OAuth consent",
@@ -481,6 +517,32 @@
       "summary": "An industrial-grade review of the OAuth 2.0 protocol specifications, flows, and grant types. Provides system architects with core design criteria to safely establish authorization states between microservice deployments. Underlines secure handling of access, refresh, and id tokens."
     },
     {
+      "title": "curity.io: OAuth 2.0 Overview",
+      "url": "https://curity.io/resources/learn/oauth-overview",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "An industrial-grade review of the OAuth 2.0 protocol specifications, flows, and grant types. Provides system architects with core design criteria to safely establish authorization states between microservice deployments. Underlines secure handling of access, refresh, and id tokens."
+    },
+    {
+      "title": "curity.io: OpenID Connect Overview",
+      "url": "https://curity.io/resources/learn/openid-connect-overview",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Provides a comprehensive architecture overview of OpenID Connect (OIDC) acting as the authentication layer on top of OAuth 2.0. Analyzes ID token syntax, discovery endpoints, and flows for multi-tenant systems. Essential background knowledge for implementing cloud-native federated identities."
+    },
+    {
       "title": "curity.io: OpenID Connect Overview",
       "url": "https://curity.io/resources/learn/openid-connect-overview",
       "year": "2022",
@@ -533,6 +595,19 @@
       "summary": "A hands-on implementation tutorial detailing the deployment of an OAuth2-compliant resource server using Spring Security. It guides through configuring middleware to parse and authenticate incoming JWT requests."
     },
     {
+      "title": "freecodecamp.org: How to Implement an OAuth2 Resource Server with Spring Security",
+      "url": "https://www.freecodecamp.org/news/oauth2-resourceserver-with-spring-security",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A hands-on implementation tutorial detailing the deployment of an OAuth2-compliant resource server using Spring Security. It guides through configuring middleware to parse and authenticate incoming JWT requests."
+    },
+    {
       "title": "GitHub Code Security Risk Assessment: Free Vulnerability Scanning",
       "url": "https://github.blog/security/application-security/how-exposed-is-your-code-find-out-in-minutes-for-free",
       "year": "2022",
@@ -544,6 +619,19 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Guides users in configuring GitHub's integrated developer security capabilities to find vulnerabilities, scan code dependencies, and detect exposed tokens. Highlights configuring automated pipelines to safeguard repository secrets prior to creating deployment packages. Speeds up software supply-chain validation workflows."
+    },
+    {
+      "title": "rapidapi.com:What is OAuth2.0?",
+      "url": "https://rapidapi.com/guides/oath2-0",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A comprehensive foundational guide breaking down the OAuth 2.0 authorization framework. It delineates core concepts including authentication flows, grant types, token lifecycles, and security delegation mechanics."
     },
     {
       "title": "rapidapi.com:What is OAuth2.0?",
@@ -596,97 +684,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Analyzes the deployment of Kyverno on Amazon EKS to enforce policy as code using native Kubernetes resources. It demonstrates how to write policies to restrict root privileges, mutate incoming resources, and audit cluster compliance directly without writing complex Rego code."
-    },
-    {
-      "title": "cloud.redhat.com: Automate Your Security Practices and Policies on OpenShift With Kyverno 🌟",
-      "url": "https://www.redhat.com/en/blog/automate-your-security-practices-and-policies-on-openshift-with-kyverno",
-      "year": "2021",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Illustrates automated security practice implementation inside OpenShift clusters utilizing Kyverno. Explores Kyverno's YAML-native approach, highlighting how platform engineers write policies using standard Kubernetes resource models without learning new programming languages."
-    },
-    {
-      "title": "dev.to: Default Kyverno Policies for OpenEBS",
-      "url": "https://dev.to/niveditacoder/default-kyverno-policies-for-openebs-4abf",
-      "year": "2021",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Walks through establishing Kyverno policies optimized for workloads using OpenEBS as their persistent storage driver. Demonstrates how to automatically enforce volume attachment limits, dynamic volume provisioning policies, and validate container mount points for improved system stability."
-    },
-    {
-      "title": "dev.to: Using Kyverno To Enforce EKS Best Practices",
-      "url": "https://dev.to/rinkiyakedad/using-kyverno-to-enforce-eks-best-practices-cad",
-      "year": "2021",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Guided tutorial showing how platform engineers can utilize Kyverno to systematically lock down Amazon EKS clusters. Illustrates policy enforcement setups to enforce multi-tenant isolation, require standard resource limits, and disable host networking, using declarative Kubernetes manifests."
-    },
-    {
-      "title": "infracloud.io: Kubernetes Pod Security Policies with Open Policy Agent",
-      "url": "https://www.infracloud.io/blogs/kubernetes-pod-security-policies-opa",
-      "year": "2021",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[LEGACY]"
-      ],
-      "summary": "Evaluates using Open Policy Agent (OPA) and Gatekeeper to enforce pod security. Live grounding alerts: Native Kubernetes Pod Security Policies (PSPs) are fully deprecated. This article remains valuable for migration projects transitioning from legacy PSPs to modern OPA/Gatekeeper policy-as-code equivalents."
-    },
-    {
-      "title": "kubermatic.com: Using Open Policy Agent With Kubermatic Kubernetes Platform",
-      "url": "https://www.kubermatic.com/blog/using-open-policy-agent-with-kubermatic",
-      "year": "2021",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Examines the implementation of OPA Gatekeeper within Kubermatic Kubernetes Platform (KKP) for programmatic multi-cluster fleet management. Illustrates how operators can centrally define, distribute, and enforce admission controller policies across dozens of hybrid and multi-cloud Kubernetes deployments."
-    },
-    {
-      "title": "neonmirrors.net: Kubernetes Policy Comparison: OPA/Gatekeeper vs Kyverno' 🌟",
-      "url": "https://neonmirrors.net/post/2021-02/kubernetes-policy-comparison-opa-gatekeeper-vs-kyverno",
-      "year": "2021",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "A seminal technical comparison contrasting the architecture and design patterns of OPA Gatekeeper (relying on the domain-specific Rego language) against Kyverno (which uses native Kubernetes YAML). Helps engineers evaluate resource consumption, developer velocity, and cognitive overhead for both systems."
-    },
-    {
-      "title": "nirmata.com: Introducing Kyverno 1.4.2: Trusted And More Efficient!",
-      "url": "https://nirmata.com/2021/08/18/introducing-kyverno-1-4-2-trusted-and-more-efficient",
-      "year": "2021",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Reviews release-specific improvements introduced in Kyverno v1.4.2, highlighting optimizations in validation speeds, improved caching models, and expanded schema support. Provides performance benchmarks of Kyverno when subjected to scale workloads across massive enterprise orchestrators."
     }
   ]
 }

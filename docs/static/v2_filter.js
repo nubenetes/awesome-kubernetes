@@ -157,9 +157,32 @@
         // Guard against double-injection (document$ can emit more than once).
         if (contentArea.querySelector(".v2-filter-container")) return;
 
-        // Only inject where there are resources to filter.
-        const listItems = Array.from(contentArea.querySelectorAll("ul > li"));
-        const detailsItems = Array.from(contentArea.querySelectorAll("details.note"));
+        // When a category page marks the curated links boundary with .v2-resources-start,
+        // scope filtering, sorting, flattening, and empty-heading hiding strictly to the
+        // curated links AFTER that marker so Architectural Blueprints and Essential Picks
+        // above stay 100% readable and untouched.
+        const resourcesStart = contentArea.querySelector(".v2-resources-start");
+        let listItems = [];
+        let detailsItems = [];
+        if (resourcesStart) {
+            let sib = resourcesStart.nextElementSibling;
+            while (sib) {
+                if (sib.matches && sib.matches("ul")) {
+                    listItems.push(...Array.from(sib.querySelectorAll("li")));
+                } else if (sib.querySelectorAll) {
+                    listItems.push(...Array.from(sib.querySelectorAll("ul > li")));
+                }
+                if (sib.matches && sib.matches("details.note")) {
+                    detailsItems.push(sib);
+                } else if (sib.querySelectorAll) {
+                    detailsItems.push(...Array.from(sib.querySelectorAll("details.note")));
+                }
+                sib = sib.nextElementSibling;
+            }
+        } else {
+            listItems = Array.from(contentArea.querySelectorAll("ul > li"));
+            detailsItems = Array.from(contentArea.querySelectorAll("details.note"));
+        }
         if (listItems.length === 0 && detailsItems.length === 0) return;
 
         // Skip on curated landing/index pages where the widget adds no value.
@@ -213,6 +236,7 @@
                     href: hrefLower,
                     tags: tagsUpper,
                     isGitHub: hrefLower.includes("github.com/"),
+                    isVideo: Boolean(item.querySelector(".v2-inline-watch")) || hrefLower.includes("youtube.com/") || hrefLower.includes("youtu.be/"),
                     year,
                     ghStars,
                     impactStars,
@@ -241,13 +265,18 @@
             const anchorEl = (prev && prev.classList && prev.classList.contains("v2-video-anchor")) ? prev : null;
             const lazyEl = detail.querySelector(".video-lazy-container");
             const videoId = lazyEl ? (lazyEl.getAttribute("data-video-id") || "") : "";
-            const isPlaylist = videoId.startsWith("playlist-");
-            const isNubenetes = summaryText.includes("⭐ Nubenetes") || textLower.includes("@nubenetes") || isPlaylist;
+            const dataChannel = lazyEl ? (lazyEl.getAttribute("data-channel") || "") : "";
+            const dataFormat = lazyEl ? (lazyEl.getAttribute("data-format") || "") : "";
+            const dataDur = lazyEl ? parseInt(lazyEl.getAttribute("data-duration-sec") || "-1", 10) : -1;
+            const isPlaylist = dataFormat ? dataFormat === "playlist" : videoId.startsWith("playlist-");
+            const isNubenetes = dataChannel ? dataChannel === "nubenetes" : (summaryText.includes("⭐ Nubenetes") || textLower.includes("@nubenetes") || (isPlaylist && !textLower.includes("official vendor")));
+            const isVendor = dataChannel ? dataChannel === "vendor" : textLower.includes("official vendor");
+            const isCommunity = dataChannel ? dataChannel === "community" : (!isNubenetes && !isVendor);
             const isSpanish = /\[SPANISH\b/i.test(textLower) || summaryText.includes("[ES]");
-            const isPodcast = /\bpodcast\b/i.test(summaryText) || /\bdeep dive podcast\b/i.test(textLower);
-            const durationSec = extractDurationSeconds(summaryText);
-            const isShort = /\bshort\b|\[s\d{2}\//i.test(summaryText) || (durationSec > 0 && durationSec <= 180);
-            const isDeepDive = !isPlaylist && !isPodcast && !isShort;
+            const durationSec = (Number.isFinite(dataDur) && dataDur > 0) ? dataDur : extractDurationSeconds(summaryText);
+            const isPodcast = dataFormat ? dataFormat === "podcast" : (/\bpodcast\b/i.test(summaryText) || /\bdeep dive podcast\b/i.test(textLower));
+            const isShort = dataFormat ? dataFormat === "short" : (/\bshort\b|\[s\d{2}\//i.test(summaryText) || (durationSec > 0 && durationSec <= 180));
+            const isDeepDive = dataFormat ? dataFormat === "deep-dive" : (!isPlaylist && !isPodcast && !isShort);
             const sectionTitle = getSectionHeadingText(anchorEl || detail);
 
             const meta = {
@@ -264,6 +293,8 @@
                 isLegacy: year > 0 && year <= legacyMaxYear,
                 isPlaylist,
                 isNubenetes,
+                isVendor,
+                isCommunity,
                 isSpanish,
                 isPodcast,
                 isShort,
@@ -305,6 +336,7 @@
             { key: "EMERGING", group: "maturity", tier: "primary", label: "Emerging" },
             { key: "OFFICIAL-DOCS", group: "source", tier: "primary", label: "Official Docs" },
             { key: "GITHUB", group: "source", tier: "primary", label: "GitHub" },
+            { key: "VIDEO", group: "source", tier: "primary", label: "Video / Talk" },
             { key: "CNCF", group: "topic", tier: "secondary", label: "CNCF" },
             { key: "AI-MCP", group: "topic", tier: "secondary", label: "AI & MCP" },
             { key: "RAG-OKF", group: "topic", tier: "secondary", label: "RAG & OKF" },
@@ -316,6 +348,7 @@
 
         const VIDEO_FACETS = [
             { key: "NUBENETES", group: "channel", tier: "primary", label: "@nubenetes" },
+            { key: "VENDOR", group: "channel", tier: "primary", label: "Official Vendor" },
             { key: "EXTERNAL", group: "channel", tier: "primary", label: "Community" },
             { key: "PLAYLIST", group: "format", tier: "primary", label: "Playlist" },
             { key: "PODCAST", group: "format", tier: "primary", label: "Podcast" },
@@ -339,7 +372,8 @@
         function matchesSingleFilter(item, filterKey) {
             if (isVideoPage) {
                 if (filterKey === "NUBENETES") return Boolean(item.isNubenetes);
-                if (filterKey === "EXTERNAL") return !item.isNubenetes;
+                if (filterKey === "VENDOR") return Boolean(item.isVendor);
+                if (filterKey === "EXTERNAL") return Boolean(item.isCommunity);
                 if (filterKey === "PLAYLIST") return Boolean(item.isPlaylist);
                 if (filterKey === "PODCAST") return Boolean(item.isPodcast);
                 if (filterKey === "DEEP-DIVE") return Boolean(item.isDeepDive);
@@ -372,6 +406,9 @@
             if (filterKey === "GITHUB") {
                 return item.isGitHub;
             }
+            if (filterKey === "VIDEO") {
+                return Boolean(item.isVideo);
+            }
             if (filterKey === "CNCF") {
                 return item.tags.some(tag => tag.includes("CNCF")) || /\b(cncf|graduated|incubating)\b/.test(item.text);
             }
@@ -401,8 +438,7 @@
             if (c === 0) return false;
             if (isVideoPage && f.key === "ENGLISH" && (totalMatchesByKey.get("SPANISH") || 0) === 0) return false;
             if (f.key === "HIDE-LEGACY" && c === targets.length) return false;
-            if (f.key === "EXTERNAL" && (totalMatchesByKey.get("NUBENETES") || 0) === 0) return false;
-            if (f.key === "NUBENETES" && (totalMatchesByKey.get("EXTERNAL") || 0) === 0) return false;
+            if (isVideoPage && f.group === "channel" && c === targets.length) return false;
             return true;
         });
 
@@ -499,8 +535,10 @@
             </div>
         `;
 
-        // Insert directly after the main H1.
-        if (h1 && h1.nextSibling) {
+        // Insert directly after .v2-resources-start (if present), else after the main H1.
+        if (resourcesStart && resourcesStart.parentNode) {
+            resourcesStart.parentNode.insertBefore(filterContainer, resourcesStart.nextSibling);
+        } else if (h1 && h1.nextSibling) {
             h1.parentNode.insertBefore(filterContainer, h1.nextSibling);
         } else {
             contentArea.insertBefore(filterContainer, contentArea.firstChild);
@@ -787,7 +825,18 @@
 
             // Auto-expand archive blocks when search matches inside them, or hide empty archive blocks.
             const hasActiveQuery = Boolean(searchText) || activeFilters.size > 0;
-            contentArea.querySelectorAll("details.archive").forEach(archiveEl => {
+            const scopedArchives = [];
+            if (resourcesStart) {
+                let asib = filterContainer.nextElementSibling;
+                while (asib) {
+                    if (asib.matches && asib.matches("details.archive")) scopedArchives.push(asib);
+                    if (asib.querySelectorAll) scopedArchives.push(...Array.from(asib.querySelectorAll("details.archive")));
+                    asib = asib.nextElementSibling;
+                }
+            } else {
+                scopedArchives.push(...Array.from(contentArea.querySelectorAll("details.archive")));
+            }
+            scopedArchives.forEach(archiveEl => {
                 const archiveItems = Array.from(archiveEl.querySelectorAll("ul > li"));
                 if (archiveItems.length === 0) return;
                 const visibleArchive = archiveItems.filter(li => !li.classList.contains("v2-filtered-hidden")).length;
@@ -810,11 +859,23 @@
             });
 
             // Hide section headings bottom-up (H4 -> H3 -> H2) when their entire subtree has 0 visible items.
+            // When .v2-resources-start is present, inspect only headings AFTER filterContainer so
+            // blueprint headings and tables above the filter bar are never hidden.
             const targetSet = new Set(targets.map(t => t.element));
             [4, 3, 2].forEach(level => {
                 const stopTags = new Set();
                 for (let lv = 1; lv <= level; lv++) stopTags.add(`H${lv}`);
-                contentArea.querySelectorAll(`h${level}`).forEach(heading => {
+                const headingsToCheck = [];
+                if (resourcesStart) {
+                    let hsib = filterContainer.nextElementSibling;
+                    while (hsib) {
+                        if (hsib.tagName === `H${level}`) headingsToCheck.push(hsib);
+                        hsib = hsib.nextElementSibling;
+                    }
+                } else {
+                    headingsToCheck.push(...Array.from(contentArea.querySelectorAll(`h${level}`)));
+                }
+                headingsToCheck.forEach(heading => {
                     let next = heading.nextElementSibling;
                     const siblings = [];
                     let totalItemsInSection = 0;
@@ -1091,7 +1152,7 @@
             if (active && (["INPUT", "TEXTAREA", "SELECT"].includes(active.tagName) || active.isContentEditable)) return;
             const searchModalToggle = document.getElementById("__search");
             if (searchModalToggle && searchModalToggle.checked) return;
-            const targetInput = document.getElementById("nb-bp-search") || document.getElementById("v2-search-input");
+            const targetInput = document.getElementById("nb-bp-search") || document.getElementById("nb-vidhub-search") || document.getElementById("v2-search-input");
             if (!targetInput) return;
             e.preventDefault();
             targetInput.focus();
@@ -1113,11 +1174,71 @@
         const cards = Array.from(gallery.querySelectorAll(".nb-bp-card"));
         const trackSections = Array.from(gallery.querySelectorAll(".nb-bp-track-section"));
 
-        let activeTag = "all";
+        const activeTags = new Set();
+        const tagGroupMap = new Map();
+        pills.forEach(p => {
+            const key = p.getAttribute("data-bp-filter") || "";
+            if (key && key !== "all") {
+                tagGroupMap.set(key, p.getAttribute("data-bp-group") || "tag");
+            }
+        });
+
+        const buildBpGroupMap = () => {
+            const groups = new Map();
+            activeTags.forEach(key => {
+                const grp = tagGroupMap.get(key) || "tag";
+                if (!groups.has(grp)) groups.set(grp, []);
+                groups.get(grp).push(key);
+            });
+            return groups;
+        };
+
+        const matchesBpGroups = (cardTags, groupMap, ignoreGroup) => {
+            for (const [grp, keys] of groupMap.entries()) {
+                if (ignoreGroup && grp === ignoreGroup) continue;
+                if (!keys.some(k => cardTags.includes(k))) return false;
+            }
+            return true;
+        };
+
+        const updateBpPillCounts = (q, track, groupMap) => {
+            const allPill = pills.find(p => (p.getAttribute("data-bp-filter") || "") === "all");
+            if (allPill) {
+                const cntEl = allPill.querySelector(".v2-pill-count");
+                if (cntEl) {
+                    let baseCount = 0;
+                    cards.forEach(card => {
+                        const haystack = (card.dataset.search || "").toLowerCase();
+                        const cardTrack = card.dataset.track || "";
+                        if (matchesSearchTokens(haystack, q) && (track === "all" || cardTrack === track)) baseCount++;
+                    });
+                    cntEl.textContent = String(baseCount);
+                }
+            }
+            pills.forEach(p => {
+                const key = p.getAttribute("data-bp-filter") || "";
+                if (!key || key === "all") return;
+                const grp = tagGroupMap.get(key) || "tag";
+                let cnt = 0;
+                cards.forEach(card => {
+                    const haystack = (card.dataset.search || "").toLowerCase();
+                    const cardTrack = card.dataset.track || "";
+                    const cardTags = (card.dataset.tags || "").split("|");
+                    if (!matchesSearchTokens(haystack, q)) return;
+                    if (track !== "all" && cardTrack !== track) return;
+                    if (!matchesBpGroups(cardTags, groupMap, grp)) return;
+                    if (cardTags.includes(key)) cnt++;
+                });
+                const cntEl = p.querySelector(".v2-pill-count");
+                if (cntEl) cntEl.textContent = String(cnt);
+                p.classList.toggle("v2-pill--zero", cnt === 0 && !activeTags.has(key));
+            });
+        };
 
         const applyGalleryFilters = (pushUrl = true) => {
             const q = (searchInput ? searchInput.value : "").trim().toLowerCase();
-            const track = trackSelect ? trackSelect.value : "all";
+            const track = (trackSelect && trackSelect.value) ? trackSelect.value : "all";
+            const groupMap = buildBpGroupMap();
             let visibleCount = 0;
 
             cards.forEach(card => {
@@ -1127,7 +1248,7 @@
 
                 const okQ = matchesSearchTokens(haystack, q);
                 const okTrack = track === "all" || cardTrack === track;
-                const okTag = activeTag === "all" || cardTags.includes(activeTag);
+                const okTag = activeTags.size === 0 || matchesBpGroups(cardTags, groupMap, null);
                 const match = okQ && okTrack && okTag;
 
                 card.classList.toggle("nb-bp-hidden", !match);
@@ -1139,23 +1260,27 @@
                 sec.classList.toggle("nb-bp-hidden", !anyVisible);
             });
 
+            updateBpPillCounts(q, track, groupMap);
+
             if (visibleEl) visibleEl.textContent = String(visibleCount);
-            if (resetBtn) resetBtn.hidden = !(q || track !== "all" || activeTag !== "all");
+            if (resetBtn) resetBtn.hidden = !(q || track !== "all" || activeTags.size > 0);
 
             if (pushUrl) {
                 try {
                     const url = new URL(window.location.href);
                     q ? url.searchParams.set("q", q) : url.searchParams.delete("q");
                     track !== "all" ? url.searchParams.set("track", track) : url.searchParams.delete("track");
-                    activeTag !== "all" ? url.searchParams.set("tag", activeTag) : url.searchParams.delete("tag");
+                    activeTags.size > 0 ? url.searchParams.set("tag", Array.from(activeTags).join(",")) : url.searchParams.delete("tag");
                     window.history.replaceState(null, "", url.pathname + url.search + url.hash);
                 } catch (_) {}
             }
         };
 
         const syncPills = () => {
+            const isAll = activeTags.size === 0;
             pills.forEach(p => {
-                const isAct = p.dataset.bpFilter === activeTag;
+                const key = p.getAttribute("data-bp-filter") || "";
+                const isAct = key === "all" ? isAll : activeTags.has(key);
                 p.classList.toggle("active", isAct);
                 p.setAttribute("aria-pressed", String(isAct));
             });
@@ -1165,8 +1290,14 @@
         if (trackSelect) trackSelect.addEventListener("change", () => applyGalleryFilters(true));
         pills.forEach(p => {
             p.addEventListener("click", () => {
-                const nextTag = p.dataset.bpFilter || "all";
-                activeTag = (activeTag === nextTag && nextTag !== "all") ? "all" : nextTag;
+                const nextTag = p.getAttribute("data-bp-filter") || "all";
+                if (nextTag === "all") {
+                    activeTags.clear();
+                } else if (activeTags.has(nextTag)) {
+                    activeTags.delete(nextTag);
+                } else {
+                    activeTags.add(nextTag);
+                }
                 syncPills();
                 applyGalleryFilters(true);
             });
@@ -1175,7 +1306,7 @@
             resetBtn.addEventListener("click", () => {
                 if (searchInput) searchInput.value = "";
                 if (trackSelect) trackSelect.value = "all";
-                activeTag = "all";
+                activeTags.clear();
                 syncPills();
                 applyGalleryFilters(true);
             });
@@ -1184,16 +1315,619 @@
         const params = new URLSearchParams(window.location.search);
         if (params.get("q") && searchInput) searchInput.value = params.get("q");
         if (params.get("track") && trackSelect) trackSelect.value = params.get("track");
-        if (params.get("tag")) activeTag = params.get("tag");
+        if (params.get("tag")) {
+            params.get("tag").split(",").forEach(t => {
+                const clean = t.trim();
+                if (clean && clean !== "all" && tagGroupMap.has(clean)) activeTags.add(clean);
+            });
+        }
         syncPills();
-        if (params.get("q") || params.get("track") || params.get("tag")) applyGalleryFilters(false);
+        if (params.get("q") || params.get("track") || activeTags.size > 0) applyGalleryFilters(false);
     }
 
-    // Deep-link support for #video-<id>: auto-expand the collapsed ??? note card
+    // Native <dialog> full-viewport SVG Blueprint Viewer (pan, zoom, multi-SVG switcher,
+    // deep-dive CTA, copy anchor). Follows Modern Web Guidance for native modals:
+    // closedby="any" + Safari pointer fallback, no role="dialog"/aria-modal, CSS scroll containment.
+    function ensureBlueprintLightbox() {
+        let dialog = document.getElementById("nb-bp-lightbox");
+        if (dialog) return dialog;
+        dialog = document.createElement("dialog");
+        dialog.id = "nb-bp-lightbox";
+        dialog.className = "nb-bp-lightbox";
+        dialog.setAttribute("closedby", "any");
+        dialog.setAttribute("aria-labelledby", "nb-bp-lightbox-title");
+        dialog.innerHTML = `
+            <div class="nb-bp-lightbox__header">
+                <h2 id="nb-bp-lightbox-title" class="nb-bp-lightbox__title">Architecture Blueprint</h2>
+                <div class="nb-bp-lightbox__tabs" hidden></div>
+                <div class="nb-bp-lightbox__controls">
+                    <button type="button" class="nb-bp-lb-btn" data-lb-action="zoom-out" aria-label="Zoom out">&minus;</button>
+                    <button type="button" class="nb-bp-lb-btn nb-bp-lb-zoom" data-lb-action="zoom-reset" aria-label="Reset zoom">100%</button>
+                    <button type="button" class="nb-bp-lb-btn" data-lb-action="zoom-in" aria-label="Zoom in">+</button>
+                    <a class="nb-bp-lb-btn nb-bp-lb-deep" href="#" hidden>📖 Deep Dive</a>
+                    <button type="button" class="nb-bp-lb-btn nb-bp-lb-copy" data-lb-action="copy-link">🔗 Copy Link</button>
+                    <a class="nb-bp-lb-btn nb-bp-lb-raw" href="#" target="_blank" rel="noopener noreferrer">↗ Raw SVG</a>
+                    <form method="dialog" class="nb-bp-lb-close-form">
+                        <button type="submit" class="nb-bp-lb-btn nb-bp-lightbox__close" autofocus aria-label="Close diagram viewer">&times;</button>
+                    </form>
+                </div>
+            </div>
+            <div class="nb-bp-lightbox__stage">
+                <img class="nb-bp-lightbox__img" src="" alt="" draggable="false" />
+            </div>
+        `;
+        document.body.appendChild(dialog);
+
+        const imgEl = dialog.querySelector(".nb-bp-lightbox__img");
+        const stageEl = dialog.querySelector(".nb-bp-lightbox__stage");
+        const zoomLabel = dialog.querySelector(".nb-bp-lb-zoom");
+        const tabsEl = dialog.querySelector(".nb-bp-lightbox__tabs");
+        const deepEl = dialog.querySelector(".nb-bp-lb-deep");
+        const rawEl = dialog.querySelector(".nb-bp-lb-raw");
+        const copyBtn = dialog.querySelector(".nb-bp-lb-copy");
+        const titleEl = dialog.querySelector("#nb-bp-lightbox-title");
+
+        let scale = 1;
+        let panX = 0;
+        let panY = 0;
+        let dragging = false;
+        let startX = 0;
+        let startY = 0;
+        let currentSvgs = [];
+        let currentIdx = 0;
+        let currentCopyUrl = "";
+
+        const applyTransform = () => {
+            if (imgEl) {
+                imgEl.style.transform = `translate(${panX}px, ${panY}px) scale(${scale})`;
+            }
+            if (zoomLabel) {
+                zoomLabel.textContent = `${Math.round(scale * 100)}%`;
+            }
+            if (stageEl && stageEl.classList) {
+                stageEl.classList.toggle("is-zoomed", scale > 1.02);
+            }
+        };
+
+        const resetView = () => {
+            scale = 1;
+            panX = 0;
+            panY = 0;
+            applyTransform();
+        };
+
+        const showSvgAt = (idx) => {
+            if (!currentSvgs.length) return;
+            currentIdx = Math.max(0, Math.min(idx, currentSvgs.length - 1));
+            const src = currentSvgs[currentIdx];
+            if (imgEl) {
+                imgEl.setAttribute("src", src);
+                imgEl.setAttribute("alt", titleEl ? titleEl.textContent : "Architecture Blueprint");
+            }
+            if (rawEl) rawEl.setAttribute("href", src);
+            if (tabsEl) {
+                tabsEl.querySelectorAll("button").forEach((btn, i) => {
+                    const active = i === currentIdx;
+                    btn.classList.toggle("is-active", active);
+                    btn.setAttribute("aria-pressed", String(active));
+                });
+            }
+            resetView();
+        };
+
+        dialog.__openBlueprint = (opts) => {
+            const svgs = Array.isArray(opts.svgs) && opts.svgs.length ? opts.svgs : [];
+            if (!svgs.length) return;
+            currentSvgs = svgs;
+            if (titleEl) titleEl.textContent = opts.title || "Architecture Blueprint";
+            if (deepEl) {
+                if (opts.deepUrl) {
+                    deepEl.setAttribute("href", opts.deepUrl);
+                    deepEl.hidden = false;
+                } else {
+                    deepEl.hidden = true;
+                }
+            }
+            currentCopyUrl = opts.copyUrl || svgs[0];
+            if (copyBtn) copyBtn.textContent = "🔗 Copy Link";
+
+            if (tabsEl) {
+                tabsEl.replaceChildren();
+                if (svgs.length > 1) {
+                    svgs.forEach((_s, i) => {
+                        const b = document.createElement("button");
+                        b.type = "button";
+                        b.className = "nb-bp-lb-tab";
+                        b.textContent = `Diagram ${i + 1}`;
+                        b.setAttribute("aria-pressed", String(i === 0));
+                        b.addEventListener("click", () => showSvgAt(i));
+                        tabsEl.appendChild(b);
+                    });
+                    tabsEl.hidden = false;
+                } else {
+                    tabsEl.hidden = true;
+                }
+            }
+            showSvgAt(0);
+            if (typeof dialog.showModal === "function") {
+                dialog.showModal();
+            } else {
+                dialog.open = true;
+            }
+        };
+
+        dialog.addEventListener("click", (e) => {
+            const btn = e.target && e.target.closest ? e.target.closest("[data-lb-action]") : null;
+            if (!btn) return;
+            const act = btn.getAttribute("data-lb-action");
+            if (act === "zoom-in") {
+                scale = Math.min(4, +(scale + 0.35).toFixed(2));
+                applyTransform();
+            } else if (act === "zoom-out") {
+                scale = Math.max(0.5, +(scale - 0.35).toFixed(2));
+                if (scale <= 1) { panX = 0; panY = 0; }
+                applyTransform();
+            } else if (act === "zoom-reset") {
+                resetView();
+            } else if (act === "copy-link") {
+                const absUrl = /^https?:\/\//.test(currentCopyUrl)
+                    ? currentCopyUrl
+                    : `${window.location.origin}${currentCopyUrl.startsWith("/") ? "" : "/"}${currentCopyUrl}`;
+                if (typeof navigator !== "undefined" && navigator.clipboard && navigator.clipboard.writeText) {
+                    navigator.clipboard.writeText(absUrl).then(() => {
+                        btn.textContent = "✅ Copied";
+                        setTimeout(() => { btn.textContent = "🔗 Copy Link"; }, 1800);
+                    }).catch(() => {});
+                }
+            }
+        });
+
+        if (deepEl) {
+            deepEl.addEventListener("click", () => {
+                if (typeof dialog.close === "function") dialog.close();
+            });
+        }
+
+        if (stageEl) {
+            stageEl.addEventListener("wheel", (e) => {
+                if (!dialog.open) return;
+                e.preventDefault();
+                const delta = e.deltaY < 0 ? 0.2 : -0.2;
+                scale = Math.max(0.5, Math.min(4, +(scale + delta).toFixed(2)));
+                if (scale <= 1) { panX = 0; panY = 0; }
+                applyTransform();
+            });
+            stageEl.addEventListener("pointerdown", (e) => {
+                if (scale <= 1 || e.button !== 0) return;
+                dragging = true;
+                startX = e.clientX - panX;
+                startY = e.clientY - panY;
+                if (stageEl.setPointerCapture) stageEl.setPointerCapture(e.pointerId);
+            });
+            stageEl.addEventListener("pointermove", (e) => {
+                if (!dragging) return;
+                panX = e.clientX - startX;
+                panY = e.clientY - startY;
+                applyTransform();
+            });
+            const endDrag = () => { dragging = false; };
+            stageEl.addEventListener("pointerup", endDrag);
+            stageEl.addEventListener("pointercancel", endDrag);
+        }
+
+        // Light-dismiss fallback for browsers without <dialog closedby="any"> (e.g. Safari)
+        if (typeof HTMLDialogElement !== "undefined" && !("closedBy" in HTMLDialogElement.prototype)) {
+            let pressedOutside = false;
+            const isOutside = (e) => {
+                const r = dialog.getBoundingClientRect();
+                return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+            };
+            dialog.addEventListener("pointerdown", (e) => { pressedOutside = isOutside(e); });
+            dialog.addEventListener("pointerup", (e) => {
+                if (pressedOutside && isOutside(e) && typeof dialog.close === "function") dialog.close();
+                pressedOutside = false;
+            });
+        }
+
+        return dialog;
+    }
+
+    function bindBlueprintLightboxOnce() {
+        if (window.__nbBpLightboxBound) return;
+        window.__nbBpLightboxBound = true;
+        document.addEventListener("click", (e) => {
+            if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+            const target = e.target && e.target.closest
+                ? e.target.closest(".nb-bp-card__visual, .nb-bp-card__action--svg, .devops-stack-link, .devops-stack-fullscreen")
+                : null;
+            if (!target) return;
+            const href = target.getAttribute("href") || "";
+            if (!href.toLowerCase().includes(".svg")) return;
+
+            e.preventDefault();
+            const card = target.closest(".nb-bp-card");
+            const showcase = target.closest(".devops-stack-showcase");
+            let svgs = [href];
+            let title = "Architecture Blueprint";
+            let deepUrl = "";
+            let copyUrl = window.location.href;
+
+            if (card) {
+                const rawSvgs = (card.getAttribute("data-svgs") || "").split("|").filter(Boolean);
+                if (rawSvgs.length) svgs = rawSvgs;
+                title = card.getAttribute("data-bp-title") || (card.querySelector(".nb-bp-card__title") ? card.querySelector(".nb-bp-card__title").textContent.trim() : title);
+                deepUrl = card.getAttribute("data-deep-url") || "";
+                copyUrl = deepUrl || href;
+            } else if (showcase) {
+                const found = [];
+                showcase.querySelectorAll("a[href*='.svg'], img[src*='.svg']").forEach(el => {
+                    const u = el.getAttribute("href") || el.getAttribute("src") || "";
+                    if (u && !found.includes(u)) found.push(u);
+                });
+                if (found.length) svgs = found;
+                const img = showcase.querySelector("img");
+                let prev = showcase.previousElementSibling;
+                while (prev && !/^H[2-4]$/.test(prev.tagName)) prev = prev.previousElementSibling;
+                if (prev) {
+                    const clone = prev.cloneNode(true);
+                    if (clone.querySelectorAll) clone.querySelectorAll(".headerlink").forEach(a => a.remove());
+                    title = (clone.textContent || "").trim() || title;
+                    if (prev.id) copyUrl = `${window.location.pathname}#${prev.id}`;
+                } else if (img && img.getAttribute("alt")) {
+                    title = img.getAttribute("alt");
+                }
+            }
+
+            const dialog = ensureBlueprintLightbox();
+            if (dialog && typeof dialog.__openBlueprint === "function") {
+                dialog.__openBlueprint({ svgs, title, deepUrl, copyUrl });
+            }
+        });
+    }
+
+    // Interactive track filter bar & inline ▶ Play enhancer for /videos/ (v2-docs/videos/index.md).
+    function initVideoHubCatalogFilter() {
+        const controls = document.querySelector(".nb-vidhub-controls");
+        if (!controls || controls.dataset.bound === "1") return;
+        controls.dataset.bound = "1";
+
+        const contentArea = document.querySelector(".md-content__inner");
+        if (!contentArea) return;
+
+        const searchInput = controls.querySelector("#nb-vidhub-search");
+        const pills = Array.from(controls.querySelectorAll(".nb-vidhub-pill"));
+        const resetBtn = controls.querySelector("#nb-vidhub-reset");
+        const visibleEl = controls.querySelector("#nb-vidhub-visible");
+        const totalEl = controls.querySelector("#nb-vidhub-total");
+
+        const tables = Array.from(contentArea.querySelectorAll("table"));
+        const rowsMeta = [];
+
+        tables.forEach(table => {
+            let prev = table.previousElementSibling;
+            let sectionH2 = "";
+            let sectionH3 = null;
+            while (prev) {
+                if (!sectionH3 && prev.tagName === "H3") sectionH3 = prev;
+                if (prev.tagName === "H2") {
+                    sectionH2 = (prev.textContent || "").trim();
+                    break;
+                }
+                prev = prev.previousElementSibling;
+            }
+            const isVendorSection = sectionH2.includes("Official Cloud Vendor");
+            const tableRows = Array.from(table.querySelectorAll("tr"));
+
+            tableRows.forEach(row => {
+                if (row.querySelector("th")) return;
+                const anchors = Array.from(row.querySelectorAll("a[href]"));
+                let plistLink = null;
+                let plistId = "";
+                let hasBlueprint = false;
+
+                anchors.forEach(a => {
+                    const href = a.getAttribute("href") || "";
+                    if (!plistLink && href.includes("youtube.com/playlist?list=")) {
+                        const m = href.match(/[?&]list=([^&#]+)/);
+                        if (m) {
+                            plistLink = a;
+                            plistId = m[1];
+                        }
+                    }
+                    if (href.startsWith("/") && !href.startsWith("/videos/") && !href.startsWith("/v1/")) {
+                        hasBlueprint = true;
+                    }
+                });
+
+                if (!plistLink || !plistId) return;
+
+                if (!row.querySelector(".v2-vidhub-play")) {
+                    const playBtn = document.createElement("button");
+                    playBtn.type = "button";
+                    playBtn.className = "v2-inline-watch v2-vidhub-play";
+                    playBtn.setAttribute("data-yt-embed", `https://www.youtube-nocookie.com/embed/videoseries?list=${plistId}`);
+                    playBtn.setAttribute("data-yt-raw", plistLink.getAttribute("href") || "");
+                    playBtn.setAttribute("data-yt-short", "0");
+                    playBtn.setAttribute("data-yt-title", (plistLink.textContent || "Playlist").trim());
+                    playBtn.textContent = "▶ Play";
+                    if (plistLink.nextSibling) {
+                        plistLink.parentNode.insertBefore(playBtn, plistLink.nextSibling);
+                        plistLink.parentNode.insertBefore(document.createTextNode(" "), playBtn);
+                    } else {
+                        plistLink.parentNode.appendChild(document.createTextNode(" "));
+                        plistLink.parentNode.appendChild(playBtn);
+                    }
+                }
+
+                const rowText = (row.textContent || "").toLowerCase();
+                rowsMeta.push({
+                    row,
+                    table,
+                    sectionH3,
+                    text: rowText,
+                    isVendor: isVendorSection,
+                    isNubenetes: !isVendorSection,
+                    isPodcast: plistId === "PLBMAtCXWYfZA" || plistId === "PLB-3xSV3dAoU" || rowText.includes("podcast"),
+                    isSpanish: /\[spanish\b|español/i.test(rowText),
+                    hasBlueprint
+                });
+            });
+        });
+
+        if (totalEl) totalEl.textContent = String(rowsMeta.length);
+        let activeFilter = "all";
+
+        const applyCatalogFilter = () => {
+            const q = (searchInput ? searchInput.value : "").trim().toLowerCase();
+            let visibleCount = 0;
+            const tableVisible = new Map();
+            const headingTables = new Map();
+
+            rowsMeta.forEach(item => {
+                const okQ = matchesSearchTokens(item.text, q);
+                let okF = true;
+                if (activeFilter === "nubenetes") okF = item.isNubenetes;
+                else if (activeFilter === "vendor") okF = item.isVendor;
+                else if (activeFilter === "podcast") okF = item.isPodcast;
+                else if (activeFilter === "spanish") okF = item.isSpanish;
+                else if (activeFilter === "blueprint") okF = item.hasBlueprint;
+                const show = okQ && okF;
+                item.row.classList.toggle("v2-filtered-hidden", !show);
+                if (show) {
+                    visibleCount++;
+                    tableVisible.set(item.table, (tableVisible.get(item.table) || 0) + 1);
+                } else if (!tableVisible.has(item.table)) {
+                    tableVisible.set(item.table, 0);
+                }
+                if (item.sectionH3) {
+                    if (!headingTables.has(item.sectionH3)) headingTables.set(item.sectionH3, new Set());
+                    headingTables.get(item.sectionH3).add(item.table);
+                }
+            });
+
+            tableVisible.forEach((cnt, table) => {
+                table.classList.toggle("v2-filtered-hidden", cnt === 0);
+            });
+            headingTables.forEach((tblSet, h3) => {
+                const anyVis = Array.from(tblSet).some(t => (tableVisible.get(t) || 0) > 0);
+                h3.classList.toggle("v2-filtered-hidden", !anyVis);
+            });
+
+            if (visibleEl) visibleEl.textContent = String(visibleCount);
+            if (resetBtn) resetBtn.hidden = !(q || activeFilter !== "all");
+        };
+
+        const syncPills = () => {
+            pills.forEach(p => {
+                const key = p.getAttribute("data-vh-filter") || "all";
+                const isAct = key === activeFilter;
+                p.classList.toggle("active", isAct);
+                p.setAttribute("aria-pressed", String(isAct));
+            });
+        };
+
+        if (searchInput) searchInput.addEventListener("input", applyCatalogFilter);
+        pills.forEach(p => {
+            p.addEventListener("click", () => {
+                activeFilter = p.getAttribute("data-vh-filter") || "all";
+                syncPills();
+                applyCatalogFilter();
+            });
+        });
+        if (resetBtn) {
+            resetBtn.addEventListener("click", () => {
+                activeFilter = "all";
+                if (searchInput) searchInput.value = "";
+                syncPills();
+                applyCatalogFilter();
+            });
+        }
+        applyCatalogFilter();
+    }
+
+    // Native <dialog> Video & Playlist Theatre Modal (privacy-enhanced youtube-nocookie.com).
+    // Follows Modern Web Guidance: closedby="any" + Safari pointer fallback, CSS scroll containment,
+    // and iframe teardown on close so audio stops immediately on Esc or backdrop dismiss.
+    function ensureVideoTheatreModal() {
+        let dialog = document.getElementById("nb-yt-theatre");
+        if (dialog) return dialog;
+        dialog = document.createElement("dialog");
+        dialog.id = "nb-yt-theatre";
+        dialog.className = "nb-yt-theatre";
+        dialog.setAttribute("closedby", "any");
+        dialog.setAttribute("aria-labelledby", "nb-yt-theatre-title");
+        dialog.innerHTML = `
+            <div class="nb-yt-theatre__header">
+                <h2 id="nb-yt-theatre-title" class="nb-yt-theatre__title">Video Player</h2>
+                <div class="nb-yt-theatre__controls">
+                    <a class="nb-bp-lb-btn nb-yt-theatre__hub" href="#" hidden>📂 Video Hub</a>
+                    <a class="nb-bp-lb-btn nb-yt-theatre__ext" href="#" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+                    <form method="dialog" class="nb-bp-lb-close-form">
+                        <button type="submit" class="nb-bp-lb-btn nb-yt-theatre__close" autofocus aria-label="Close video player">&times;</button>
+                    </form>
+                </div>
+            </div>
+            <div class="nb-yt-theatre__stage"></div>
+        `;
+        document.body.appendChild(dialog);
+
+        const titleEl = dialog.querySelector("#nb-yt-theatre-title");
+        const hubEl = dialog.querySelector(".nb-yt-theatre__hub");
+        const extEl = dialog.querySelector(".nb-yt-theatre__ext");
+        const stageEl = dialog.querySelector(".nb-yt-theatre__stage");
+
+        dialog.addEventListener("close", () => {
+            if (stageEl) stageEl.replaceChildren();
+        });
+
+        if (hubEl) {
+            hubEl.addEventListener("click", () => {
+                if (typeof dialog.close === "function") dialog.close();
+            });
+        }
+
+        dialog.__openVideo = (opts) => {
+            if (!opts || !opts.embedUrl) return;
+            const normUrl = String(opts.embedUrl).replace("https://www.youtube.com/embed/", "https://www.youtube-nocookie.com/embed/");
+            const sep = normUrl.includes("?") ? "&" : "?";
+            const src = normUrl.includes("autoplay=") ? normUrl : `${normUrl}${sep}autoplay=1&rel=0`;
+            dialog.classList.toggle("nb-yt-theatre--short", Boolean(opts.isShort));
+            if (titleEl) titleEl.textContent = opts.title || "YouTube Video";
+            if (extEl) extEl.setAttribute("href", opts.rawUrl || normUrl);
+            if (hubEl) {
+                if (opts.hubUrl) {
+                    hubEl.setAttribute("href", opts.hubUrl);
+                    hubEl.hidden = false;
+                } else {
+                    hubEl.hidden = true;
+                }
+            }
+            if (stageEl) {
+                const iframe = document.createElement("iframe");
+                iframe.setAttribute("src", src);
+                iframe.setAttribute("title", opts.title || "YouTube Video");
+                iframe.setAttribute("frameborder", "0");
+                iframe.setAttribute("allow", "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share");
+                iframe.setAttribute("allowfullscreen", "true");
+                iframe.className = "nb-yt-theatre__iframe";
+                stageEl.replaceChildren(iframe);
+            }
+            if (typeof dialog.showModal === "function") {
+                dialog.showModal();
+            } else {
+                dialog.open = true;
+            }
+        };
+
+        if (typeof HTMLDialogElement !== "undefined" && !("closedBy" in HTMLDialogElement.prototype)) {
+            let pressedOutside = false;
+            const isOutside = (e) => {
+                const r = dialog.getBoundingClientRect();
+                return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+            };
+            dialog.addEventListener("pointerdown", (e) => { pressedOutside = isOutside(e); });
+            dialog.addEventListener("pointerup", (e) => {
+                if (pressedOutside && isOutside(e) && typeof dialog.close === "function") dialog.close();
+                pressedOutside = false;
+            });
+        }
+
+        return dialog;
+    }
+
+    function bindVideoTheatreOnce() {
+        if (window.__nbYtTheatreBound) return;
+        window.__nbYtTheatreBound = true;
+        document.addEventListener("click", (e) => {
+            if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+            const target = e.target && e.target.closest ? e.target : null;
+            if (!target) return;
+
+            // 1. Inline ▶ Watch buttons (category pages + /videos/ table ▶ Play buttons)
+            const watchBtn = target.closest(".v2-inline-watch");
+            if (watchBtn) {
+                const embedUrl = watchBtn.getAttribute("data-yt-embed") || "";
+                if (!embedUrl) return;
+                e.preventDefault();
+                const dialog = ensureVideoTheatreModal();
+                dialog.__openVideo({
+                    embedUrl,
+                    rawUrl: watchBtn.getAttribute("data-yt-raw") || embedUrl,
+                    title: watchBtn.getAttribute("data-yt-title") || "YouTube Video",
+                    isShort: watchBtn.getAttribute("data-yt-short") === "1",
+                    hubUrl: ""
+                });
+                return;
+            }
+
+            // 2. Homepage Quick-Hit Shorts (9:16 vertical theatre)
+            const shortLink = target.closest(".video-short-card__media, .video-short-card__title a");
+            if (shortLink) {
+                const href = shortLink.getAttribute("href") || "";
+                const sm = href.match(/\/shorts\/([^?&#/]+)/);
+                if (!sm) return;
+                e.preventDefault();
+                const card = shortLink.closest(".video-short-card");
+                const titleEl = card ? card.querySelector(".video-short-card__title") : null;
+                const dialog = ensureVideoTheatreModal();
+                dialog.__openVideo({
+                    embedUrl: `https://www.youtube-nocookie.com/embed/${sm[1]}`,
+                    rawUrl: href,
+                    title: titleEl ? (titleEl.textContent || "").trim() : "YouTube Short",
+                    isShort: true,
+                    hubUrl: "/videos/"
+                });
+                return;
+            }
+
+            // 3. Homepage Podcast cards & playlist links (16:9 theatre)
+            const podLink = target.closest(".video-media-card--podcast .video-media-card__media, .video-media-card--podcast .video-media-card__title a, .video-media-tabs__action--podcasts");
+            if (podLink) {
+                const href = podLink.getAttribute("href") || "";
+                const vm = href.match(/[?&]v=([^&#]+)/);
+                const lm = href.match(/[?&]list=([^&#]+)/);
+                if (!vm && !lm) return;
+                e.preventDefault();
+                const card = podLink.closest(".video-media-card");
+                const titleEl = card ? card.querySelector(".video-media-card__title") : null;
+                const embedUrl = vm
+                    ? `https://www.youtube-nocookie.com/embed/${vm[1]}${lm ? `?list=${lm[1]}` : ""}`
+                    : `https://www.youtube-nocookie.com/embed/videoseries?list=${lm[1]}`;
+                const dialog = ensureVideoTheatreModal();
+                dialog.__openVideo({
+                    embedUrl,
+                    rawUrl: href,
+                    title: titleEl ? (titleEl.textContent || "").trim() : (podLink.textContent || "Nubenetes Podcast").trim(),
+                    isShort: false,
+                    hubUrl: "/videos/"
+                });
+                return;
+            }
+
+            // 4. Category Intelligence Bar companion playlist links
+            const intelLink = target.closest(".v2-cat-intel__media a");
+            if (intelLink) {
+                const href = intelLink.getAttribute("href") || "";
+                const lm = href.includes("youtube.com/playlist") ? href.match(/[?&]list=([^&#]+)/) : null;
+                if (!lm) return;
+                e.preventDefault();
+                const dialog = ensureVideoTheatreModal();
+                dialog.__openVideo({
+                    embedUrl: `https://www.youtube-nocookie.com/embed/videoseries?list=${lm[1]}`,
+                    rawUrl: href,
+                    title: (intelLink.textContent || "Companion Playlist").trim(),
+                    isShort: false,
+                    hubUrl: `/videos/`
+                });
+            }
+        });
+    }
+
+    // Deep-link support for #video-<id> and #playlist-<id>: auto-expand the collapsed ??? note card
     // and scroll it smoothly into view so Video Spotlight links open ready to play.
     function openTargetVideoFromHash() {
         const hash = window.location.hash || "";
-        if (!hash.startsWith("#video-")) return;
+        if (!hash.startsWith("#video-") && !hash.startsWith("#playlist-")) return;
         const anchorId = decodeURIComponent(hash.slice(1));
         const anchor = document.getElementById(anchorId);
         if (!anchor) return;
@@ -1219,6 +1953,7 @@
     function init() {
         initFilterWidget();
         initBlueprintGallery();
+        initVideoHubCatalogFilter();
         initLazyVideos();
         openTargetVideoFromHash();
         ensureAiAtlasLoaded();
@@ -1227,6 +1962,8 @@
     bindTagClicksOnce();
     bindVideoHashOnce();
     bindSlashShortcutOnce();
+    bindBlueprintLightboxOnce();
+    bindVideoTheatreOnce();
 
     if (typeof window.document$ !== "undefined" && typeof window.document$.subscribe === "function") {
         window.document$.subscribe(init);
