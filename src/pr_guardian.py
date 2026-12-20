@@ -499,7 +499,15 @@ def validate_maintainer_pr(
                         continue
                     if not in_fence:
                         for m in re.finditer(r"<script\b[^>]*>", added, re.IGNORECASE):
-                            if "platform.twitter.com/widgets.js" not in m.group(0):
+                            tag = m.group(0)
+                            if "platform.twitter.com/widgets.js" in tag:
+                                continue
+                            is_v2_jsonld = (
+                                path.startswith("v2-docs/")
+                                and re.search(r"""\btype\s*=\s*["']application/ld\+json["']""", tag, re.IGNORECASE)
+                                and not re.search(r"\bsrc\s*=", tag, re.IGNORECASE)
+                            )
+                            if not is_v2_jsonld:
                                 reasons.append(f"Forbidden `<script>` tag detected in `{path}`.")
     return (len(reasons) == 0), reasons
 
