@@ -2,7 +2,7 @@
   "okf_version": "0.3",
   "portal": "Nubenetes V2 Visual Architecture Blueprints",
   "gallery_url": "https://nubenetes.com/blueprints/",
-  "count": 75,
+  "count": 76,
   "blueprints": [
     {
       "id": "bp-01",
@@ -2080,6 +2080,34 @@
     },
     {
       "id": "bp-75",
+      "title": "Career and Architecture Blueprint: Software Engineer vs. AI Engineer (Pay, Work, Evals, Guardrails and Stack)",
+      "anchor": "career-and-architecture-blueprint-software-engineer-vs-ai-engineer-pay-work-evals-guardrails-and-stack",
+      "home_url": "https://nubenetes.com/#career-and-architecture-blueprint-software-engineer-vs-ai-engineer-pay-work-evals-guardrails-and-stack",
+      "track_number": 7,
+      "track_title": "AI-Era Delivery, Methodologies and Engineering Roles",
+      "is_flagship_open": true,
+      "badge": "Unfolded Analysis · 75% Shared SWE Core · +6% Entry → +19% Staff Pay · Evals & OWASP Guardrails · No PhD Required",
+      "primary_svg": "/images/nubenetes_software_engineer_vs_ai_engineer.svg",
+      "svg_urls": [
+        "/images/nubenetes_software_engineer_vs_ai_engineer.svg"
+      ],
+      "svg_count": 1,
+      "deep_dive_url": "/ai-engineering/#architectural-blueprint-software-engineer-vs-ai-engineer-deterministic-code-vs-probabilistic-systems",
+      "repo_urls": [],
+      "video_urls": [],
+      "clouds": [
+        "Kubernetes & CNCF"
+      ],
+      "roles": [
+        "Platform & IaC",
+        "Kubernetes & SRE",
+        "AI & MLOps",
+        "Security & Governance"
+      ],
+      "summary": "Software Engineers and AI Engineers share roughly 70–80% of the same engineering core (Python/TypeScript, APIs, databases, Docker/Kubernetes, CI/CD, security, and system design). The true boundary is deterministic code vs. probabilistic systems: AI..."
+    },
+    {
+      "id": "bp-76",
       "title": "Career and Architecture Blueprint: AI Engineer vs. ML Engineer",
       "anchor": "career-and-architecture-blueprint-ai-engineer-vs-ml-engineer",
       "home_url": "https://nubenetes.com/#career-and-architecture-blueprint-ai-engineer-vs-ml-engineer",

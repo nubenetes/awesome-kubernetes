@@ -4,15 +4,15 @@ okf_version: "0.3"
 name: "Nubenetes Visual Architecture Blueprints Gallery"
 trust: verified
 freshness: active
-description: "Interactive visual catalog of all 75 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints."
+description: "Interactive visual catalog of all 76 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints."
 search:
   boost: 3
 ---
 
 # Visual Architecture Blueprints Gallery
 
-!!! info "75 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks"
-    Browse and filter all **75 Nubenetes vector SVG blueprints** by cloud ecosystem, engineering role, or domain track. Every card links directly to its full **Category Deep Dive** (comparison matrix, YAML/CLI patterns, and HTTP-200 official references), full-resolution vector SVG, and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
+!!! info "76 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks"
+    Browse and filter all **76 Nubenetes vector SVG blueprints** by cloud ecosystem, engineering role, or domain track. Every card links directly to its full **Category Deep Dive** (comparison matrix, YAML/CLI patterns, and HTTP-200 official references), full-resolution vector SVG, and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
 
 <div class="nb-bp-gallery" markdown="0">
 <div class="nb-bp-gallery-controls">
@@ -32,27 +32,27 @@ search:
 <option value="4">4. Infrastructure as Code, GitOps and Platform Engineering (16)</option>
 <option value="5">5. Observability and AIOps (9)</option>
 <option value="6">6. APIs, Messaging, Streaming and Enterprise Integration (11)</option>
-<option value="7">7. AI-Era Delivery, Methodologies and Engineering Roles (2)</option>
+<option value="7">7. AI-Era Delivery, Methodologies and Engineering Roles (3)</option>
 </select>
 </div>
 </div>
 <div class="nb-bp-pill-row" role="group" aria-label="Filter blueprints by Cloud, Role, or Companion Asset">
-<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">75</span></button>
+<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">76</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Azure" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Azure</span><span class="v2-pill-count">22</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="AWS" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">AWS</span><span class="v2-pill-count">14</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="GCP" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">GCP</span><span class="v2-pill-count">7</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; CNCF" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; CNCF</span><span class="v2-pill-count">64</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; CNCF" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; CNCF</span><span class="v2-pill-count">65</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="EU Sovereign &amp; On-Prem" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">EU Sovereign &amp; On-Prem</span><span class="v2-pill-count">15</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Platform &amp; IaC" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Platform &amp; IaC</span><span class="v2-pill-count">33</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; SRE" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; SRE</span><span class="v2-pill-count">52</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">59</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">37</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Platform &amp; IaC" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Platform &amp; IaC</span><span class="v2-pill-count">34</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; SRE" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; SRE</span><span class="v2-pill-count">53</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">60</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">38</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="FinOps &amp; Strategy" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">FinOps &amp; Strategy</span><span class="v2-pill-count">9</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Has Companion Video" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">📺 Video Series</span><span class="v2-pill-count">6</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Has GitHub Repo" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">🐙 GitHub Repo</span><span class="v2-pill-count">5</span></button>
 </div>
 <div class="v2-filter-stats">
-<span class="v2-stats-summary">Showing <strong id="nb-bp-visible">75</strong> of <strong>75</strong> blueprints</span>
+<span class="v2-stats-summary">Showing <strong id="nb-bp-visible">76</strong> of <strong>76</strong> blueprints</span>
 <button type="button" id="nb-bp-reset" class="v2-reset-btn" hidden>Reset filters</button>
 </div>
 </div>
@@ -1133,6 +1133,20 @@ search:
 <a class="nb-bp-card__action" href="/project-management-methodology/#architectural-blueprint-post-scrum-methodologies-and-role-evolution-for-ai-agent-teams">📖 Deep Dive</a>
 <a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_post_scrum_agentic_sdlc_blueprint.svg" target="_blank" rel="noopener noreferrer">🔍 SVG (4) ↗</a>
 <a class="nb-bp-card__action" href="https://www.youtube.com/playlist?list=PLB-3xSV3dAoU" target="_blank" rel="noopener noreferrer">📺 Series ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="7" data-tags="Kubernetes &amp; CNCF|Platform &amp; IaC|Kubernetes &amp; SRE|AI &amp; MLOps|Security &amp; Governance" data-svgs="/images/nubenetes_software_engineer_vs_ai_engineer.svg" data-bp-title="Career and Architecture Blueprint: Software Engineer vs. AI Engineer (Pay, Work, Evals, Guardrails and Stack)" data-deep-url="/ai-engineering/#architectural-blueprint-software-engineer-vs-ai-engineer-deterministic-code-vs-probabilistic-systems" data-search="Career and Architecture Blueprint: Software Engineer vs. AI Engineer (Pay, Work, Evals, Guardrails and Stack) Unfolded Analysis · 75% Shared SWE Core · +6% Entry → +19% Staff Pay · Evals &amp; OWASP Guardrails · No PhD Required Software Engineers and AI Engineers share roughly 70–80% of the same engineering core (Python/TypeScript, APIs, databases, Docker/Kubernetes, CI/CD, security, and system design). The true boundary is deterministic code vs. probabilistic systems: AI... AI-Era Delivery, Methodologies and Engineering Roles Kubernetes &amp; CNCF Platform &amp; IaC Kubernetes &amp; SRE AI &amp; MLOps Security &amp; Governance">
+<a class="nb-bp-card__visual" href="/images/nubenetes_software_engineer_vs_ai_engineer.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: Career and Architecture Blueprint: Software Engineer vs. AI Engineer (Pay, Work, Evals, Guardrails and Stack)"><img class="nb-bp-card__img" src="/images/nubenetes_software_engineer_vs_ai_engineer.svg" alt="Career and Architecture Blueprint: Software Engineer vs. AI Engineer (Pay, Work, Evals, Guardrails and Stack)" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Unfolded Analysis · 75% Shared SWE Core · +6% Entry → +19% Staff Pay · Evals &amp; OWASP Guardrails · No PhD Required</span>
+</div>
+<h3 class="nb-bp-card__title">Career and Architecture Blueprint: Software Engineer vs. AI Engineer (Pay, Work, Evals, Guardrails and Stack)</h3>
+<p class="nb-bp-card__summary">Software Engineers and AI Engineers share roughly 70–80% of the same engineering core (Python/TypeScript, APIs, databases, Docker/Kubernetes, CI/CD, security, and system design). The true boundary is deterministic code vs. probabilistic systems: AI...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/ai-engineering/#architectural-blueprint-software-engineer-vs-ai-engineer-deterministic-code-vs-probabilistic-systems">📖 Deep Dive</a>
+<a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_software_engineer_vs_ai_engineer.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
 </div>
 </div>
 </article>

@@ -102,6 +102,14 @@ Understanding where the **AI Engineer** sits relative to adjacent roles prevents
 | **Model Interaction** | Frontier APIs + open-weight endpoints + prompt/tool orchestration | Custom training, pre-training, RLHF/DPO, model compression | Multi-tenant model serving gateways, autoscaling, KV-cache routing |
 | **Observability Focus** | Token cost, latency, agent trace steps, hallucination/eval scores | Model drift, data drift, GPU memory, throughput (tokens/sec) | Cluster SLOs, GPU utilization/goodput, FinOps, pod reliability |
 
+> **Visual Architecture Blueprint — Software Engineer vs. AI Engineer (Deterministic Code vs. Probabilistic Systems):** Software Engineers and AI Engineers share roughly **70–80% of the same production foundation** (Python/TypeScript, APIs, databases, Docker/Kubernetes, CI/CD, security, and system design). The split is **determinism vs. probability**: AI Engineers own non-deterministic failure modes through **golden-dataset evals** (`Promptfoo`, `DeepEval`, OpenAI Evals, Azure AI Foundry), **runtime guardrails** (`OWASP LLM Top 10`, `NIST AI RMF`, `NeMo Guardrails`), **context engineering / hybrid RAG / MCP**, and **OpenTelemetry GenAI** tracing. Entry-level pay premiums compressed (`~10.7% -> ~6%`) as basic prompt wrappers commoditized, whereas **Staff premiums expanded to `~19%` (`18.7%`)** because systems-design depth multiplied by probabilistic reliability remains scarce (*Levels.fyi 2025*). **No PhD is required** for AI Engineering—doctorates belong primarily to ML Research Scientists pre-training frontier architectures.
+
+<center markdown="1">
+
+[![Software Engineer vs. AI Engineer: Deterministic Code vs. Probabilistic Systems by Nubenetes](images/nubenetes_software_engineer_vs_ai_engineer.svg)](images/nubenetes_software_engineer_vs_ai_engineer.svg)
+
+</center>
+
 ## 7-Step AI Engineering Learning Roadmap (Learn, Build, Ship)
 
 Do not try to learn all 20 skills simultaneously. Follow this sequential progression aligned with the three career milestones (**Learn Core Skills**, **Build Real Systems**, **Ship to Production**):

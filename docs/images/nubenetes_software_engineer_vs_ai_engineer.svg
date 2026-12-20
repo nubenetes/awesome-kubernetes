@@ -1,0 +1,375 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">Software Engineer vs. AI Engineer — Deterministic Code vs. Probabilistic Systems</title>
+  <desc id="desc">Nubenetes Visual Architecture Blueprint #76 comparing Software Engineers and AI Engineers across their 75% shared engineering core, probabilistic failure modes, evals and guardrails, seniority compensation premium (+6% Entry to +19% Staff), and the 4-role PhD boundary strip.</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090E1A"/>
+      <stop offset="55%" stop-color="#0B1324"/>
+      <stop offset="100%" stop-color="#090E1A"/>
+    </linearGradient>
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F1D36"/>
+      <stop offset="50%" stop-color="#1A173B"/>
+      <stop offset="100%" stop-color="#0C2629"/>
+    </linearGradient>
+    <linearGradient id="sharedGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E1B4B" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#131C31" stop-opacity="0.98"/>
+    </linearGradient>
+    <linearGradient id="barEntry" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <linearGradient id="barMid" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="barStaff" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#94A3B8"/>
+    </marker>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrowEmerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+    <marker id="arrowViolet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#A78BFA"/>
+    </marker>
+  </defs>
+
+  <style>
+    text { font-family: "Inter", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; }
+    .mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, monospace; }
+  </style>
+
+  <!-- Canvas Background -->
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#bgGrad)"/>
+
+  <!-- Subtle Grid Texture -->
+  <g stroke="#1E293B" stroke-width="0.6" opacity="0.35">
+    <line x1="0" y1="280" x2="1600" y2="280"/>
+    <line x1="0" y1="560" x2="1600" y2="560"/>
+    <line x1="0" y1="840" x2="1600" y2="840"/>
+    <line x1="400" y1="0" x2="400" y2="1120"/>
+    <line x1="800" y1="0" x2="800" y2="1120"/>
+    <line x1="1200" y1="0" x2="1200" y2="1120"/>
+  </g>
+
+  <!-- =================================================================== -->
+  <!-- BAND 1: HEADER (y=20..108)                                          -->
+  <!-- =================================================================== -->
+  <rect x="36" y="20" width="1528" height="88" rx="14" fill="url(#headerGrad)" stroke="#334155" stroke-width="1.5"/>
+  <rect x="58" y="34" width="232" height="22" rx="11" fill="#1E293B" stroke="#A78BFA" stroke-width="1"/>
+  <text x="174" y="49" text-anchor="middle" fill="#C4B5FD" font-size="11" font-weight="700" letter-spacing="0.8">VISUAL ARCHITECTURE BLUEPRINT #76</text>
+
+  <rect x="1352" y="34" width="190" height="22" rx="11" fill="#0F172A" stroke="#34D399" stroke-width="1"/>
+  <text x="1447" y="49" text-anchor="middle" fill="#6EE7B7" font-size="11" font-weight="700" letter-spacing="0.6">nubenetes.com · 2026</text>
+
+  <text x="58" y="80" fill="#F8FAFC" font-size="27" font-weight="800" letter-spacing="-0.3">Software Engineer vs. AI Engineer — Deterministic Code vs. Probabilistic Systems</text>
+  <text x="58" y="100" fill="#94A3B8" font-size="13.5" font-weight="500">Same ~75% Engineering Foundation  ·  Different Failure Modes (Evals &amp; Guardrails)  ·  Divergent Seniority Pay Premium (+6% Entry → +19% Staff)</text>
+
+  <!-- =================================================================== -->
+  <!-- BAND 2: 3-COLUMN ARCHITECTURE & STACK COMPARISON (y=124..540)       -->
+  <!-- =================================================================== -->
+
+  <!-- LEFT COLUMN: Software Engineer (x=36..496, w=460) -->
+  <rect x="36" y="124" width="460" height="416" rx="14" fill="#0F172A" stroke="#38BDF8" stroke-width="1.6"/>
+  <rect x="36" y="124" width="460" height="52" rx="14" fill="#0C2438"/>
+  <rect x="36" y="160" width="460" height="16" fill="#0C2438"/>
+  <line x1="36" y1="176" x2="496" y2="176" stroke="#38BDF8" stroke-width="1" opacity="0.5"/>
+  <text x="56" y="150" fill="#38BDF8" font-size="18" font-weight="800">Software Engineer</text>
+  <rect x="336" y="138" width="142" height="24" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-width="1"/>
+  <text x="407" y="154" text-anchor="middle" fill="#7DD3FC" font-size="10.5" font-weight="700">DETERMINISTIC</text>
+  <text x="56" y="169" fill="#CBD5E1" font-size="11.5">Reproducible logic · Explicit contracts · Exact state</text>
+
+  <!-- Flow Box -->
+  <rect x="54" y="192" width="424" height="54" rx="8" fill="#131C31" stroke="#334155" stroke-width="1"/>
+  <text x="115" y="224" text-anchor="middle" fill="#E2E8F0" font-size="12" font-weight="700">Typed Inputs</text>
+  <line x1="162" y1="219" x2="188" y2="219" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrowCyan)"/>
+  <rect x="194" y="203" width="128" height="32" rx="6" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1"/>
+  <text x="258" y="223" text-anchor="middle" fill="#E0F2FE" font-size="11.5" font-weight="700">Explicit Logic</text>
+  <line x1="326" y1="219" x2="352" y2="219" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrowCyan)"/>
+  <text x="415" y="224" text-anchor="middle" fill="#7DD3FC" font-size="12" font-weight="700">Exact Output</text>
+
+  <!-- Core Stack List -->
+  <text x="56" y="270" fill="#7DD3FC" font-size="11.5" font-weight="700" letter-spacing="0.6">PRIMARY SPECIALIZATION</text>
+  <g font-size="12.5" fill="#E2E8F0">
+    <circle cx="62" cy="291" r="3" fill="#38BDF8"/>
+    <text x="74" y="295"><tspan font-weight="700">Languages:</tspan> Python, TypeScript, Go, Java, Rust</text>
+    <circle cx="62" cy="316" r="3" fill="#38BDF8"/>
+    <text x="74" y="320"><tspan font-weight="700">APIs &amp; Data:</tspan> REST, gRPC, GraphQL, SQL / NoSQL</text>
+    <circle cx="62" cy="341" r="3" fill="#38BDF8"/>
+    <text x="74" y="345"><tspan font-weight="700">Infra:</tspan> Docker, Kubernetes, Queues, Caching</text>
+    <circle cx="62" cy="366" r="3" fill="#38BDF8"/>
+    <text x="74" y="370"><tspan font-weight="700">Verification:</tspan> Unit, Integration &amp; Contract Tests</text>
+    <circle cx="62" cy="391" r="3" fill="#38BDF8"/>
+    <text x="74" y="395"><tspan font-weight="700">Ops:</tspan> CI/CD, APM, Error Rates, Latency SLOs</text>
+  </g>
+
+  <!-- Failure Modes Box -->
+  <rect x="54" y="420" width="424" height="102" rx="10" fill="#131C31" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="70" y="443" fill="#38BDF8" font-size="11.5" font-weight="700" letter-spacing="0.5">FAILURE MODES (REPRODUCIBLE)</text>
+  <text x="70" y="465" fill="#E2E8F0" font-size="12">• Uncaught exceptions, null pointers, stack traces</text>
+  <text x="70" y="486" fill="#E2E8F0" font-size="12">• Race conditions, deadlocks, memory leaks</text>
+  <text x="70" y="507" fill="#CBD5E1" font-size="12">• Network timeouts, schema drift, bad deploys</text>
+
+  <!-- Connector Arrows: Left -> Center & Center -> Right -->
+  <line x1="496" y1="330" x2="518" y2="330" stroke="#A78BFA" stroke-width="2.5" marker-end="url(#arrowViolet)"/>
+  <line x1="1082" y1="330" x2="1102" y2="330" stroke="#34D399" stroke-width="2.5" marker-end="url(#arrowEmerald)"/>
+
+  <!-- CENTER COLUMN: 70-80% Shared Engineering Core (x=520..1080, w=560) -->
+  <rect x="520" y="124" width="560" height="416" rx="14" fill="url(#sharedGrad)" stroke="#A78BFA" stroke-width="2"/>
+  <rect x="520" y="124" width="560" height="52" rx="14" fill="#2E1065" fill-opacity="0.7"/>
+  <rect x="520" y="160" width="560" height="16" fill="#2E1065" fill-opacity="0.7"/>
+  <line x1="520" y1="176" x2="1080" y2="176" stroke="#A78BFA" stroke-width="1.2" opacity="0.6"/>
+  <text x="800" y="150" text-anchor="middle" fill="#DDD6FE" font-size="18.5" font-weight="800">70–80% Shared Engineering Core</text>
+  <text x="800" y="169" text-anchor="middle" fill="#C4B5FD" font-size="12" font-weight="600">Identical Production Foundation — Both Roles Build Real Software</text>
+
+  <!-- 2x4 Grid of Shared Pill Cards -->
+  <g font-size="12.5">
+    <rect x="542" y="196" width="250" height="58" rx="9" fill="#0F172A" stroke="#6D28D9" stroke-width="1"/>
+    <text x="558" y="220" fill="#DDD6FE" font-weight="700">Clean APIs &amp; Async I/O</text>
+    <text x="558" y="240" fill="#94A3B8" font-size="11.5">FastAPI, TS, schemas, retries, backoff</text>
+
+    <rect x="808" y="196" width="250" height="58" rx="9" fill="#0F172A" stroke="#6D28D9" stroke-width="1"/>
+    <text x="824" y="220" fill="#DDD6FE" font-weight="700">Data Modeling &amp; Caching</text>
+    <text x="824" y="240" fill="#94A3B8" font-size="11.5">PostgreSQL, Redis, indexing, consistency</text>
+
+    <rect x="542" y="266" width="250" height="58" rx="9" fill="#0F172A" stroke="#6D28D9" stroke-width="1"/>
+    <text x="558" y="290" fill="#DDD6FE" font-weight="700">Containers &amp; Kubernetes</text>
+    <text x="558" y="310" fill="#94A3B8" font-size="11.5">Docker, pods, HPA/KEDA, health probes</text>
+
+    <rect x="808" y="266" width="250" height="58" rx="9" fill="#0F172A" stroke="#6D28D9" stroke-width="1"/>
+    <text x="824" y="290" fill="#DDD6FE" font-weight="700">AuthN / AuthZ &amp; Secrets</text>
+    <text x="824" y="310" fill="#94A3B8" font-size="11.5">OIDC, RBAC, least privilege, secret stores</text>
+
+    <rect x="542" y="336" width="250" height="58" rx="9" fill="#0F172A" stroke="#6D28D9" stroke-width="1"/>
+    <text x="558" y="360" fill="#DDD6FE" font-weight="700">Automated CI/CD &amp; Rollbacks</text>
+    <text x="558" y="380" fill="#94A3B8" font-size="11.5">GitOps, PR gates, canary &amp; rollback safety</text>
+
+    <rect x="808" y="336" width="250" height="58" rx="9" fill="#0F172A" stroke="#6D28D9" stroke-width="1"/>
+    <text x="824" y="360" fill="#DDD6FE" font-weight="700">Distributed Tracing (OTel)</text>
+    <text x="824" y="380" fill="#94A3B8" font-size="11.5">OpenTelemetry spans, metrics, logs, SLOs</text>
+  </g>
+
+  <!-- Highlighted Thesis Callout inside Center -->
+  <rect x="542" y="410" width="516" height="52" rx="10" fill="#0F172A" stroke="#A78BFA" stroke-width="1.2"/>
+  <text x="800" y="432" text-anchor="middle" fill="#F8FAFC" font-size="12.5" font-weight="700">System Design &amp; FinOps Unit Economics</text>
+  <text x="800" y="450" text-anchor="middle" fill="#94A3B8" font-size="11.5">Throughput, tail latency (p95/p99), resilience, fault isolation &amp; cost-per-request</text>
+
+  <rect x="566" y="476" width="468" height="44" rx="22" fill="#4C1D95" stroke="#C4B5FD" stroke-width="1.2"/>
+  <text x="800" y="503" text-anchor="middle" fill="#F5F3FF" font-size="13.5" font-weight="800">★ Core Thesis: The Best AI Engineers Are Strong SWEs First</text>
+
+  <!-- RIGHT COLUMN: AI Engineer (x=1104..1564, w=460) -->
+  <rect x="1104" y="124" width="460" height="416" rx="14" fill="#0F172A" stroke="#34D399" stroke-width="1.6"/>
+  <rect x="1104" y="124" width="460" height="52" rx="14" fill="#082F29"/>
+  <rect x="1104" y="160" width="460" height="16" fill="#082F29"/>
+  <line x1="1104" y1="176" x2="1564" y2="176" stroke="#34D399" stroke-width="1" opacity="0.5"/>
+  <text x="1124" y="150" fill="#34D399" font-size="18" font-weight="800">AI Engineer</text>
+  <rect x="1392" y="138" width="154" height="24" rx="12" fill="#0F172A" stroke="#34D399" stroke-width="1"/>
+  <text x="1469" y="154" text-anchor="middle" fill="#6EE7B7" font-size="10.5" font-weight="700">PROBABILISTIC</text>
+  <text x="1124" y="169" fill="#CBD5E1" font-size="11.5">Non-deterministic outputs · Eval-gated · Guardrailed</text>
+
+  <!-- Flow Box -->
+  <rect x="1122" y="192" width="424" height="54" rx="8" fill="#131C31" stroke="#334155" stroke-width="1"/>
+  <text x="1182" y="216" text-anchor="middle" fill="#E2E8F0" font-size="11" font-weight="700">Context +</text>
+  <text x="1182" y="231" text-anchor="middle" fill="#E2E8F0" font-size="11" font-weight="700">Prompts/Tools</text>
+  <line x1="1232" y1="219" x2="1256" y2="219" stroke="#34D399" stroke-width="2" marker-end="url(#arrowEmerald)"/>
+  <rect x="1262" y="203" width="128" height="32" rx="6" fill="#064E3B" stroke="#34D399" stroke-width="1"/>
+  <text x="1326" y="223" text-anchor="middle" fill="#D1FAE5" font-size="11.5" font-weight="700">Foundation Model</text>
+  <line x1="1394" y1="219" x2="1418" y2="219" stroke="#34D399" stroke-width="2" marker-end="url(#arrowEmerald)"/>
+  <text x="1484" y="216" text-anchor="middle" fill="#6EE7B7" font-size="11" font-weight="700">Stochastic</text>
+  <text x="1484" y="231" text-anchor="middle" fill="#6EE7B7" font-size="11" font-weight="700">Output</text>
+
+  <!-- Added Stack Delta List -->
+  <text x="1124" y="270" fill="#6EE7B7" font-size="11.5" font-weight="700" letter-spacing="0.6">ADDED STACK DELTA (ON TOP OF SWE CORE)</text>
+  <g font-size="12.2" fill="#E2E8F0">
+    <circle cx="1130" cy="291" r="3" fill="#34D399"/>
+    <text x="1142" y="295"><tspan font-weight="700">Models:</tspan> LLM APIs, Routing, Structured Outputs</text>
+    <circle cx="1130" cy="316" r="3" fill="#34D399"/>
+    <text x="1142" y="320"><tspan font-weight="700">Context / RAG:</tspan> Qdrant, Pinecone, pgvector, Hybrid</text>
+    <circle cx="1130" cy="341" r="3" fill="#34D399"/>
+    <text x="1142" y="345"><tspan font-weight="700">Agents &amp; Tools:</tspan> LangChain/Graph, MCP Harnesses</text>
+    <circle cx="1130" cy="366" r="3" fill="#FBBF24"/>
+    <text x="1142" y="370"><tspan font-weight="700" fill="#FDE68A">Evals (CI):</tspan> Promptfoo, DeepEval, Golden Sets</text>
+    <circle cx="1130" cy="391" r="3" fill="#FBBF24"/>
+    <text x="1142" y="395"><tspan font-weight="700" fill="#FDE68A">Guardrails:</tspan> NeMo, OWASP LLM Top 10, NIST RMF</text>
+    <circle cx="1130" cy="413" r="3" fill="#34D399"/>
+    <text x="1142" y="417"><tspan font-weight="700">GenAI Obs:</tspan> OTel GenAI SemConv, Langfuse</text>
+  </g>
+
+  <!-- Failure Modes Box -->
+  <rect x="1122" y="428" width="424" height="94" rx="10" fill="#131C31" stroke="#FBBF24" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="1138" y="450" fill="#FBBF24" font-size="11.5" font-weight="700" letter-spacing="0.5">NEW FAILURE MODES (SILENT &amp; PROBABILISTIC)</text>
+  <text x="1138" y="471" fill="#E2E8F0" font-size="12">• Hallucinations, fabricated citations, context rot</text>
+  <text x="1138" y="491" fill="#E2E8F0" font-size="12">• Prompt injection, jailbreaks, PII leaks, tool loops</text>
+  <text x="1138" y="511" fill="#CBD5E1" font-size="12">• Retrieval drift, model-update decay, token spikes</text>
+
+  <!-- =================================================================== -->
+  <!-- BAND 3: ANALYTICAL EVIDENCE — PAY & CI/CD GATES (y=560..875)        -->
+  <!-- =================================================================== -->
+
+  <!-- LEFT PANEL: Compensation Divergence (x=36..780, w=744, h=315) -->
+  <rect x="36" y="560" width="744" height="315" rx="14" fill="#0F172A" stroke="#FBBF24" stroke-width="1.5"/>
+  <rect x="36" y="560" width="744" height="44" rx="14" fill="#29200C"/>
+  <rect x="36" y="588" width="744" height="16" fill="#29200C"/>
+  <line x1="36" y1="604" x2="780" y2="604" stroke="#FBBF24" stroke-width="1" opacity="0.45"/>
+  <text x="58" y="588" fill="#FCD34D" font-size="15.5" font-weight="800">Why Compensation Diverges by Seniority (AI Eng Premium vs. SWE)</text>
+  <text x="760" y="587" text-anchor="end" fill="#FDE68A" font-size="11" font-weight="600">Levels.fyi 2025 Analysis</text>
+
+  <!-- Bar 1: Entry / Junior -->
+  <text x="58" y="642" fill="#E2E8F0" font-size="13" font-weight="700">Entry / Junior</text>
+  <text x="58" y="660" fill="#94A3B8" font-size="11">Compressed from ~10.7%</text>
+  <rect x="240" y="628" width="440" height="30" rx="6" fill="#1E293B"/>
+  <rect x="240" y="628" width="132" height="30" rx="6" fill="url(#barEntry)"/>
+  <text x="382" y="648" fill="#7DD3FC" font-size="14" font-weight="800">+6%</text>
+  <text x="424" y="648" fill="#94A3B8" font-size="11.5">API wrapper supply grew rapidly</text>
+
+  <!-- Bar 2: Mid / Senior -->
+  <text x="58" y="706" fill="#E2E8F0" font-size="13" font-weight="700">Mid / Senior</text>
+  <text x="58" y="724" fill="#94A3B8" font-size="11">US ~$381k (~€351k) · EU ~$77k (~€71k)</text>
+  <rect x="240" y="692" width="440" height="30" rx="6" fill="#1E293B"/>
+  <rect x="240" y="692" width="275" height="30" rx="6" fill="url(#barMid)"/>
+  <text x="525" y="712" fill="#DDD6FE" font-size="14" font-weight="800">+10–15%</text>
+  <text x="598" y="712" fill="#94A3B8" font-size="11">RAG + Evals + Prod</text>
+
+  <!-- Bar 3: Staff / Principal -->
+  <text x="58" y="770" fill="#FDE68A" font-size="13" font-weight="800">Staff / Principal</text>
+  <text x="58" y="788" fill="#94A3B8" font-size="11">Expanded from ~15.8%</text>
+  <rect x="240" y="756" width="440" height="30" rx="6" fill="#1E293B"/>
+  <rect x="240" y="756" width="404" height="30" rx="6" fill="url(#barStaff)"/>
+  <text x="652" y="776" fill="#FBBF24" font-size="15" font-weight="800">+19%</text>
+  <text x="698" y="776" fill="#FDE68A" font-size="11.5">(18.7%)</text>
+
+  <!-- Justification Callout -->
+  <rect x="56" y="810" width="704" height="49" rx="9" fill="#131C31" stroke="#FBBF24" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="72" y="831" fill="#FCD34D" font-size="11.5" font-weight="700">Economic Driver:</text>
+  <text x="172" y="831" fill="#E2E8F0" font-size="11.5">Commoditized prompt wrappers compress entry-level pay; acute scarcity of</text>
+  <text x="72" y="849" fill="#CBD5E1" font-size="11.5">Staff systems design × probabilistic reliability, security &amp; token FinOps multiplies senior compensation.</text>
+
+  <!-- RIGHT PANEL: Production Verification & Risk Gate (x=812..1564, w=752, h=315) -->
+  <rect x="812" y="560" width="752" height="315" rx="14" fill="#0F172A" stroke="#34D399" stroke-width="1.5"/>
+  <rect x="812" y="560" width="752" height="44" rx="14" fill="#082F29"/>
+  <rect x="812" y="588" width="752" height="16" fill="#082F29"/>
+  <line x1="812" y1="604" x2="1564" y2="604" stroke="#34D399" stroke-width="1" opacity="0.45"/>
+  <text x="834" y="588" fill="#6EE7B7" font-size="15.5" font-weight="800">Production Verification &amp; Risk Gate (CI/CD Pipeline Comparison)</text>
+
+  <!-- Pipeline 1: SWE CI Gate -->
+  <text x="834" y="636" fill="#7DD3FC" font-size="12" font-weight="700" letter-spacing="0.5">SOFTWARE ENGINEER — BINARY PASS / FAIL GATE</text>
+  <g>
+    <rect x="834" y="648" width="110" height="48" rx="8" fill="#131C31" stroke="#38BDF8" stroke-width="1.2"/>
+    <text x="889" y="670" text-anchor="middle" fill="#F8FAFC" font-size="12" font-weight="700">Code PR</text>
+    <text x="889" y="686" text-anchor="middle" fill="#94A3B8" font-size="10.5">Logic diff</text>
+
+    <line x1="944" y1="672" x2="972" y2="672" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrowCyan)"/>
+
+    <rect x="976" y="648" width="142" height="48" rx="8" fill="#131C31" stroke="#38BDF8" stroke-width="1.2"/>
+    <text x="1047" y="670" text-anchor="middle" fill="#F8FAFC" font-size="12" font-weight="700">Lint &amp; Types</text>
+    <text x="1047" y="686" text-anchor="middle" fill="#94A3B8" font-size="10.5">Static checks</text>
+
+    <line x1="1118" y1="672" x2="1146" y2="672" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrowCyan)"/>
+
+    <rect x="1150" y="648" width="214" height="48" rx="8" fill="#0C2438" stroke="#38BDF8" stroke-width="1.2"/>
+    <text x="1257" y="670" text-anchor="middle" fill="#E0F2FE" font-size="12" font-weight="700">Unit &amp; Integration Tests</text>
+    <text x="1257" y="686" text-anchor="middle" fill="#7DD3FC" font-size="10.5">Deterministic Pass / Fail</text>
+
+    <line x1="1364" y1="672" x2="1392" y2="672" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrowCyan)"/>
+
+    <rect x="1396" y="648" width="146" height="48" rx="8" fill="#131C31" stroke="#38BDF8" stroke-width="1.2"/>
+    <text x="1469" y="670" text-anchor="middle" fill="#F8FAFC" font-size="12" font-weight="700">Deploy + APM</text>
+    <text x="1469" y="686" text-anchor="middle" fill="#94A3B8" font-size="10.5">p99 &amp; 5xx SLOs</text>
+  </g>
+
+  <!-- Divider -->
+  <line x1="834" y1="714" x2="1542" y2="714" stroke="#334155" stroke-dasharray="5,5" stroke-width="1"/>
+
+  <!-- Pipeline 2: AI Engineer CI Gate -->
+  <text x="834" y="738" fill="#6EE7B7" font-size="12" font-weight="700" letter-spacing="0.5">AI ENGINEER — STATISTICAL EVAL + OWASP GUARDRAIL GATE</text>
+  <g>
+    <rect x="834" y="750" width="122" height="58" rx="8" fill="#131C31" stroke="#34D399" stroke-width="1.2"/>
+    <text x="895" y="772" text-anchor="middle" fill="#F8FAFC" font-size="11.5" font-weight="700">Prompt / RAG /</text>
+    <text x="895" y="787" text-anchor="middle" fill="#F8FAFC" font-size="11.5" font-weight="700">Model PR</text>
+    <text x="895" y="801" text-anchor="middle" fill="#94A3B8" font-size="10">Versioned config</text>
+
+    <line x1="956" y1="779" x2="980" y2="779" stroke="#34D399" stroke-width="2" marker-end="url(#arrowEmerald)"/>
+
+    <rect x="984" y="750" width="174" height="58" rx="8" fill="#064E3B" stroke="#34D399" stroke-width="1.3"/>
+    <text x="1071" y="772" text-anchor="middle" fill="#D1FAE5" font-size="11.5" font-weight="700">Golden Dataset Evals</text>
+    <text x="1071" y="787" text-anchor="middle" fill="#6EE7B7" font-size="10">Faithfulness &amp; Precision</text>
+    <text x="1071" y="801" text-anchor="middle" fill="#A7F3D0" font-size="10">Promptfoo · DeepEval</text>
+
+    <line x1="1158" y1="779" x2="1182" y2="779" stroke="#FBBF24" stroke-width="2" marker-end="url(#arrowSlate)"/>
+
+    <rect x="1186" y="750" width="178" height="58" rx="8" fill="#29200C" stroke="#FBBF24" stroke-width="1.3"/>
+    <text x="1275" y="772" text-anchor="middle" fill="#FEF3C7" font-size="11.5" font-weight="700">Red-Team &amp; Guardrails</text>
+    <text x="1275" y="787" text-anchor="middle" fill="#FDE68A" font-size="10">OWASP Injection / PII</text>
+    <text x="1275" y="801" text-anchor="middle" fill="#FCD34D" font-size="10">Token &amp; Cost Ceilings</text>
+
+    <line x1="1364" y1="779" x2="1388" y2="779" stroke="#34D399" stroke-width="2" marker-end="url(#arrowEmerald)"/>
+
+    <rect x="1392" y="750" width="150" height="58" rx="8" fill="#131C31" stroke="#34D399" stroke-width="1.2"/>
+    <text x="1467" y="772" text-anchor="middle" fill="#F8FAFC" font-size="11.5" font-weight="700">Canary + Online</text>
+    <text x="1467" y="787" text-anchor="middle" fill="#6EE7B7" font-size="10">OTel GenAI Traces</text>
+    <text x="1467" y="801" text-anchor="middle" fill="#94A3B8" font-size="10">Langfuse · Alerts</text>
+  </g>
+
+  <rect x="834" y="822" width="708" height="37" rx="8" fill="#131C31" stroke="#334155" stroke-width="1"/>
+  <text x="1188" y="845" text-anchor="middle" fill="#CBD5E1" font-size="11.5"><tspan font-weight="700" fill="#FDE68A">Key Rule:</tspan> Unit tests still run — but Evals + Guardrails + Online Traces close the non-deterministic quality gap.</text>
+
+  <!-- =================================================================== -->
+  <!-- BAND 4: PHD MYTH & 4-ROLE CAREER BOUNDARY STRIP (y=895..1078)       -->
+  <!-- =================================================================== -->
+  <rect x="36" y="895" width="1528" height="182" rx="14" fill="#0F172A" stroke="#FB7185" stroke-width="1.4"/>
+  <rect x="36" y="895" width="1528" height="38" rx="14" fill="#2A121C"/>
+  <rect x="36" y="918" width="1528" height="15" fill="#2A121C"/>
+  <line x1="36" y1="933" x2="1564" y2="933" stroke="#FB7185" stroke-width="1" opacity="0.45"/>
+  <text x="58" y="920" fill="#FDA4AF" font-size="14.5" font-weight="800">Debunking the PhD Myth — 4-Role Career &amp; Architecture Spectrum</text>
+  <text x="1542" y="920" text-anchor="end" fill="#FECDD3" font-size="11.5" font-weight="600">Product / Systems Engineering  ←→  Frontier Research</text>
+
+  <!-- Role 1: Software Engineer -->
+  <rect x="58" y="948" width="336" height="112" rx="10" fill="#131C31" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="76" y="974" fill="#38BDF8" font-size="14.5" font-weight="800">1. Software Engineer</text>
+  <text x="76" y="996" fill="#E2E8F0" font-size="11.8">Deterministic products, APIs &amp; systems</text>
+  <text x="76" y="1015" fill="#94A3B8" font-size="11.2">Unit/integration tests · Classic SLOs</text>
+  <rect x="76" y="1026" width="112" height="22" rx="11" fill="#0C4A6E"/>
+  <text x="132" y="1041" text-anchor="middle" fill="#E0F2FE" font-size="10.5" font-weight="700">NO PhD NEEDED</text>
+
+  <line x1="396" y1="1004" x2="430" y2="1004" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrowSlate)"/>
+
+  <!-- Role 2: AI Engineer (Highlighted) -->
+  <rect x="434" y="948" width="346" height="112" rx="10" fill="#082F29" stroke="#34D399" stroke-width="2"/>
+  <text x="452" y="974" fill="#34D399" font-size="14.5" font-weight="800">2. AI Engineer ★</text>
+  <text x="452" y="996" fill="#ECFDF5" font-size="11.8">Applied models, RAG, MCP, Evals &amp; Guardrails</text>
+  <text x="452" y="1015" fill="#A7F3D0" font-size="11.2">Fastest SWE career ramp · Product &amp; ops focus</text>
+  <rect x="452" y="1026" width="142" height="22" rx="11" fill="#065F46" stroke="#34D399" stroke-width="0.9"/>
+  <text x="523" y="1041" text-anchor="middle" fill="#ECFDF5" font-size="10.5" font-weight="800">NO PhD REQUIRED</text>
+
+  <line x1="782" y1="1004" x2="816" y2="1004" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrowSlate)"/>
+
+  <!-- Role 3: ML Engineer -->
+  <rect x="820" y="948" width="340" height="112" rx="10" fill="#131C31" stroke="#A78BFA" stroke-width="1.4"/>
+  <text x="838" y="974" fill="#C4B5FD" font-size="14.5" font-weight="800">3. ML Engineer</text>
+  <text x="838" y="996" fill="#E2E8F0" font-size="11.8">Fine-tuning, PyTorch, vLLM/KServe, GPU infra</text>
+  <text x="838" y="1015" fill="#94A3B8" font-size="11.2">Quantization, drift, distributed training</text>
+  <rect x="838" y="1026" width="160" height="22" rx="11" fill="#2E1065"/>
+  <text x="918" y="1041" text-anchor="middle" fill="#DDD6FE" font-size="10.5" font-weight="700">BS/MS + ML DEPTH</text>
+
+  <line x1="1162" y1="1004" x2="1196" y2="1004" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrowSlate)"/>
+
+  <!-- Role 4: ML Research Scientist -->
+  <rect x="1200" y="948" width="342" height="112" rx="10" fill="#1F1320" stroke="#FB7185" stroke-width="1.6"/>
+  <text x="1218" y="974" fill="#FB7185" font-size="14.5" font-weight="800">4. ML Research Scientist</text>
+  <text x="1218" y="996" fill="#FFE4E6" font-size="11.8">Pre-training, novel architectures, math &amp; papers</text>
+  <text x="1218" y="1015" fill="#FDA4AF" font-size="11.2">Advancing frontier model capabilities</text>
+  <rect x="1218" y="1026" width="174" height="22" rx="11" fill="#881337"/>
+  <text x="1305" y="1041" text-anchor="middle" fill="#FFE4E6" font-size="10.5" font-weight="800">PhD USUALLY EXPECTED</text>
+
+  <!-- FOOTER BAR (y=1086..1115) -->
+  <text x="36" y="1104" fill="#64748B" font-size="11" font-weight="600">Nubenetes Visual Architecture Blueprint #76  ·  Verified against Anthropic, OpenAI, Azure AI Foundry, Google Cloud CAF, OWASP LLM Top 10, NIST AI RMF, OTel GenAI &amp; MCP</text>
+  <text x="1564" y="1104" text-anchor="end" fill="#64748B" font-size="11" font-weight="600">nubenetes.com/ai-engineering/</text>
+</svg>
