@@ -4,7 +4,7 @@ okf_version: "0.3"
 name: "Microsoft Azure"
 dimension: "Cloud Providers (Hyperscalers)"
 resource_count: 415
-fresh_2025_2026_count: 135
+fresh_2025_2026_count: 134
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/azure.md"
@@ -330,9 +330,6 @@ az storage account blob-service-properties update \
 ## Azure Run Command
 
   - [docs.microsoft.com: Run scripts in your Windows VM by using action Run Commands](https://learn.microsoft.com/en-us/azure/virtual-machines/windows/run-command) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for docs.microsoft.com: Run scripts in your Windows VM by using action Run Commands covering Azure Run Command in Azure (learn.microsoft.com).
-## Azure Training And Certifications
-
-  - **(2026)** [==AKS for IT Admins: Introduction to Containers, Kubernetes & AKS (36-Episode Official Course)==](https://www.youtube.com/playlist?list=PLfdgU1_-HAx8) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Official 36-episode (7-module, ~10.5-hour) Microsoft Learn hands-on video course by Principal Cloud Advocate Vinicius Apolinario helping IT/Ops and VM administrators translate virtual machines, networking, storage, identity, monitoring, AKS Automatic, Azure Copilot, Azure SRE Agent, and security concepts into production containers, Kubernetes, and Azure Kubernetes Service (AKS) operations.
 ## Azure Virtual Machines
 
   - **(2026)** [Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era](https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — General availability announcement for Azure Cobalt 200 VMs built on custom 132-core TSMC 3nm Arm Neoverse CSS V3 silicon, delivering up to 50% higher CPU performance and native AKS node pool support.
@@ -798,6 +795,11 @@ az storage account blob-service-properties update \
 #### Azure Arc Jumpstart
 
   - **(2026)** [==azurearcjumpstart.io==](https://jumpstart.azure.com) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — The comprehensive Azure Arc Jumpstart portal, providing automated, hands-on sandbox scenarios for Arc-enabled infrastructure. It facilitates instant provisioning of hybrid Kubernetes, servers, and data services across multi-cloud environments like AWS and GCP. This portal remains the primary industry reference for testing real-world deployment patterns and complex integration topologies.
+### Managed Kubernetes
+
+#### Azure Kubernetes Service AKS
+
+  - [==AKS for IT Admins: Introduction to Containers, Kubernetes & AKS (36-Episode Official Course)==](https://www.youtube.com/playlist?list=PLfdgU1_-HAx8) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AKS]</span> <span class='md-tag md-tag--primary'>[AZURE]</span> <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[KUBERNETES]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> — This official 36-episode Microsoft Learn video course serves as an architectural bridge for traditional IT/Ops and VM administrators transitioning to container orchestration on Azure Kubernetes Service (AKS). It systematically maps legacy infrastructure primitives—such as virtual machines, networking, storage, and identity—to cloud-native Kubernetes constructs, while introducing modern operational tooling including AKS Automatic, Azure Copilot, and Azure SRE Agent. As a vendor-specific managed service curriculum, it trades multi-cloud portability for deep Azure ecosystem integration, making it an ideal onboarding resource for enterprise teams standardizing on CNCF-conformant AKS.
 ### Monitoring and Observability (1)
 
 #### Managed Prometheus

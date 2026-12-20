@@ -4,7 +4,7 @@ okf_version: "0.3"
 name: "Managed Kubernetes in Public Cloud"
 dimension: "Cloud Providers (Hyperscalers)"
 resource_count: 253
-fresh_2025_2026_count: 27
+fresh_2025_2026_count: 26
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/managed-kubernetes-in-public-cloud.md"
@@ -112,9 +112,6 @@ description: "Top Managed Kubernetes (Public Cloud) resources for 2026, AI-ranke
 #### Terraform Boilerplates
 
   - **(2024)** [==Terraform Kubernetes Boilerplates 🌟==](https://nubenetes.com/terraform) <span class='md-tag md-tag--warning'>[HCL CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A library of enterprise-stable Terraform templates configured specifically for modern Kubernetes environments (EKS, GKE, AKS). Includes pre-tested infrastructure specifications for VPC topologies, private nodes, and dynamic ingress setups.
-## Azure Training And Certifications
-
-  - **(2026)** [==AKS for IT Admins: Introduction to Containers, Kubernetes & AKS (36-Episode Official Course)==](https://www.youtube.com/playlist?list=PLfdgU1_-HAx8) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Official 36-episode (7-module, ~10.5-hour) Microsoft Learn hands-on video course by Principal Cloud Advocate Vinicius Apolinario helping IT/Ops and VM administrators translate virtual machines, networking, storage, identity, monitoring, AKS Automatic, Azure Copilot, Azure SRE Agent, and security concepts into production containers, Kubernetes, and Azure Kubernetes Service (AKS) operations.
 ## CICD
 
 ### Application Packaging
@@ -346,6 +343,11 @@ description: "Top Managed Kubernetes (Public Cloud) resources for 2026, AI-ranke
   - **(2021)** [thenewstack.io: Otomi Container Platform Offers an Integrated Kubernetes Bundle](https://thenewstack.io/otomi-container-platform-offers-an-integrated-kubernetes-bundle) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Product overview of Otomi, which bundles ingress, security benchmarks, network policies, monitoring tools, and service mesh components into a unified, installable suite for Kubernetes.
 ## Cloud Native and Kubernetes
 
+### Managed Kubernetes
+
+#### Azure Kubernetes Service AKS
+
+  - [==AKS for IT Admins: Introduction to Containers, Kubernetes & AKS (36-Episode Official Course)==](https://www.youtube.com/playlist?list=PLfdgU1_-HAx8) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AKS]</span> <span class='md-tag md-tag--primary'>[AZURE]</span> <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[KUBERNETES]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> — This official 36-episode Microsoft Learn video course serves as an architectural bridge for traditional IT/Ops and VM administrators transitioning to container orchestration on Azure Kubernetes Service (AKS). It systematically maps legacy infrastructure primitives—such as virtual machines, networking, storage, and identity—to cloud-native Kubernetes constructs, while introducing modern operational tooling including AKS Automatic, Azure Copilot, and Azure SRE Agent. As a vendor-specific managed service curriculum, it trades multi-cloud portability for deep Azure ecosystem integration, making it an ideal onboarding resource for enterprise teams standardizing on CNCF-conformant AKS.
 ### Monitoring and Observability
 
 #### Network Observability
@@ -462,7 +464,7 @@ description: "Top Managed Kubernetes (Public Cloud) resources for 2026, AI-ranke
 #### Networking (3)
 
   - **(2024)** [docs.microsoft.com: Use dual-stack (IPv4 and IPv6) kubenet networking in Azure Kubernetes Service (AKS) (Preview)](https://learn.microsoft.com/en-us/azure/aks/configure-dual-stack) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Official guidelines detailing dual-stack (IPv4/IPv6) kubenet cluster creation on AKS. Outlines address planning, routing considerations, and target egress traffic controls. Essential pattern for bypassing IPv4 address exhaustion constraints in large enterprises.
-### Azure Kubernetes Service AKS
+### Azure Kubernetes Service AKS (1)
 
 #### API Gateway
 
@@ -623,7 +625,7 @@ description: "Top Managed Kubernetes (Public Cloud) resources for 2026, AI-ranke
 #### Kubernetes Operators
 
   - **(2022)** [learnk8s.io: Provisioning cloud resources (AWS, GCP, Azure) in Kubernetes](https://learnkube.com/cloud-resources-kubernetes) <span class='md-tag md-tag--warning'>[YAML/GO CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Explores the paradigm shift of utilizing Kubernetes-native custom resource definitions (CRDs) and operators to provision external cloud resources (such as AWS ACK, GCP Config Connector, and Azure Service Operator). This declarative Infrastructure-as-Code pattern replaces external Terraform runs with continuous control loops inside the cluster. (Live Grounding: Standardizes management under unified Kubernetes control planes, resolving out-of-band drifts).
-### Managed Kubernetes
+### Managed Kubernetes (1)
 
 #### Azure AKS
 
@@ -645,7 +647,7 @@ description: "Top Managed Kubernetes (Public Cloud) resources for 2026, AI-ranke
 #### Kubesphere (1)
 
   - **(2026)** [kubesphere.io](https://kubesphere.io) <span class='md-tag md-tag--warning'>[GO CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — KubeSphere is a distributed, multi-tenant enterprise container platform built on top of Kubernetes. It provides an intuitive GUI dashboard for managing multi-cloud container orchestration, DevOps pipelines (Jenkins-based), service meshes (Istio), observability, and microservice governance. (Live Grounding: Actively developed in 2026, offering a complete, modular, cloud-agnostic platform alternative to OpenShift).
-#### Managed Kubernetes (1)
+#### Managed Kubernetes (2)
 
   - **(2026)** [Giant Swarm](https://www.giantswarm.io) <span class='md-tag md-tag--warning'>[GO CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Giant Swarm is an enterprise-tier fully managed Kubernetes platform that emphasizes cluster lifecycle management across multi-cloud environments (AWS, Azure) and bare-metal setups. Known for utilizing the Cluster API (CAPI) pattern to automate cluster lifecycle management natively. (Live Grounding: Solidly positioned as a premium provider of GitOps-driven, multi-tenant container orchestration architectures in 2026).
 ## Developer Experience
@@ -981,5 +983,5 @@ description: "Top Managed Kubernetes (Public Cloud) resources for 2026, AI-ranke
 ---
 💡 **Explore Related:** [AWS](./aws.md) | [Azure](./azure.md) | [Google Cloud Platform (GCP)](./GoogleCloudPlatform.md)
 
-🔗 **See Also:** [CI/CD Kubernetes Plugins](./cicd-kubernetes-plugins.md) | [Kubernetes Tools](./kubernetes-tools.md)
+🔗 **See Also:** [Demos](./demos.md) | [Kubernetes Tools](./kubernetes-tools.md)
 

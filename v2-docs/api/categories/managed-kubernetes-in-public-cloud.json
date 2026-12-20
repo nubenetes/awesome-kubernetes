@@ -5,7 +5,7 @@
   "dimension": "Cloud Providers (Hyperscalers)",
   "url": "https://nubenetes.com/managed-kubernetes-in-public-cloud/",
   "resource_count": 253,
-  "fresh_2025_2026_count": 27,
+  "fresh_2025_2026_count": 26,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[GUIDE]",
@@ -17,19 +17,6 @@
     "[EMERGING]"
   ],
   "resources": [
-    {
-      "title": "AKS for IT Admins: Introduction to Containers, Kubernetes & AKS (36-Episode Official Course)",
-      "url": "https://www.youtube.com/playlist?list=PLfdgU1_-HAx8",
-      "year": "2026",
-      "stars": 5,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Official 36-episode (7-module, ~10.5-hour) Microsoft Learn hands-on video course by Principal Cloud Advocate Vinicius Apolinario helping IT/Ops and VM administrators translate virtual machines, networking, storage, identity, monitoring, AKS Automatic, Azure Copilot, Azure SRE Agent, and security concepts into production containers, Kubernetes, and Azure Kubernetes Service (AKS) operations."
-    },
     {
       "title": "Terraform Kubernetes Boilerplates 🌟",
       "url": "https://nubenetes.com/terraform",
@@ -70,6 +57,26 @@
         "[GUIDE]"
       ],
       "summary": "Provides enterprise reference architecture and deployment guidance for setting up secure, scalable AKS landing zones in alignment with the Microsoft Cloud Adoption Framework. It covers identity management, network topology, governance, and business continuity. This blueprint establishes a standardized enterprise foundation for production workloads."
+    },
+    {
+      "title": "AKS for IT Admins: Introduction to Containers, Kubernetes & AKS (36-Episode Official Course)",
+      "url": "https://www.youtube.com/playlist?list=PLfdgU1_-HAx8",
+      "year": "N/A",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AKS]",
+        "[AZURE]",
+        "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]",
+        "[KUBERNETES]",
+        "[LEGACY]"
+      ],
+      "summary": "This official 36-episode Microsoft Learn video course serves as an architectural bridge for traditional IT/Ops and VM administrators transitioning to container orchestration on Azure Kubernetes Service (AKS). It systematically maps legacy infrastructure primitives—such as virtual machines, networking, storage, and identity—to cloud-native Kubernetes constructs, while introducing modern operational tooling including AKS Automatic, Azure Copilot, and Azure SRE Agent. As a vendor-specific managed service curriculum, it trades multi-cloud portability for deep Azure ecosystem integration, making it an ideal onboarding resource for enterprise teams standardizing on CNCF-conformant AKS."
     },
     {
       "title": "faun.pub: How to access AWS services from EKS",

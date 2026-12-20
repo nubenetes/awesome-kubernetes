@@ -138,7 +138,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
     - **V1 Base Archive**: 21,867 total resources indexed since 2018.
     - **V2 Elite Selection**: 17,670 curated references (80.8% density ratio).
     - **Verified Online Links**: 13,501 / 17,670 (76.4%)
-    - **Fresh Ecosystem Signal (2025–2026)**: 4,759 recently published or actively maintained resources.
+    - **Fresh Ecosystem Signal (2025–2026)**: 4,758 recently published or actively maintained resources.
     - **Deep AI Architectural Summaries**: 12,570 / 17,670 (71.1%) *(+5,100 baseline-mapped entries queued for progressive refresh)*
     - **GitHub Metadata & SPDX Licenses**: 2,167 / 2,257 (96.0%) repositories tracked (1,681 with verified open-source licenses)
     - **CNCF Landscape Projects Tracked**: 64 projects (Graduated, Incubating, Sandbox)
@@ -415,9 +415,9 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <span class="video-spotlight-card__play" aria-hidden="true">▶ Open Course</span>
 </a>
 <div class="video-spotlight-card__body">
-<div class="video-spotlight-card__meta">Cloud Native Core · 2026 · Microsoft Learn · AKS for IT Admins (36 Eps)</div>
+<div class="video-spotlight-card__meta">Cloud Native Core · Microsoft Learn · AKS for IT Admins (36 Eps)</div>
 <div class="video-spotlight-card__title"><a href="/videos/cloud-native/#azure-kubernetes-service-aks-for-it-admins">AKS for IT Admins: Introduction to Containers, Kubernetes &amp; AKS (36-Episode Official Course)</a></div>
-<p class="video-spotlight-card__summary">Official 36-episode (7-module, ~10.5-hour) Microsoft Learn hands-on video course by Principal Cloud Advocate Vinicius Apolinario helping IT/Ops and VM…</p>
+<p class="video-spotlight-card__summary">This official 36-episode Microsoft Learn video course serves as an architectural bridge for traditional IT/Ops and VM administrators transitioning to container…</p>
 <div class="video-spotlight-card__actions">
 <a href="/videos/cloud-native/#azure-kubernetes-service-aks-for-it-admins" class="video-spotlight-card__cta">▶ Open in Video Hub</a>
 <a href="https://www.youtube.com/playlist?list=PLfdgU1_-HAx8" class="video-spotlight-card__yt" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
@@ -4584,7 +4584,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-1" href="/tags/#awk-content" title="3 resources">Awk<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#aws" title="6 resources">AWS<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#aws-trainium" title="4 resources">Aws-Trainium<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#azure" title="26 resources">Azure<span class="v2-heat-n">26</span></a>
+<a class="v2-heat-tag v2-heat-3" href="/tags/#azure" title="27 resources">Azure<span class="v2-heat-n">27</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#bash-content" title="110 resources">Bash<span class="v2-heat-n">110</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#benchmark" title="5 resources">Benchmark<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#benchmarking" title="4 resources">Benchmarking<span class="v2-heat-n">4</span></a>
@@ -4596,7 +4596,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-1" href="/tags/#case-study-2" title="4 resources">Case-Study<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#ci-cd" title="6 resources">Ci-Cd<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#cicd" title="5 resources">Cicd<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#cloud-ai" title="93 resources">CLOUD-AI<span class="v2-heat-n">93</span></a>
+<a class="v2-heat-tag v2-heat-3" href="/tags/#cloud-ai" title="94 resources">CLOUD-AI<span class="v2-heat-n">94</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#code-generation" title="3 resources">Code-Generation<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-6" href="/tags/#community-tool" title="8398 resources">Community-Tool<span class="v2-heat-n">8398</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#compliance" title="3 resources">Compliance<span class="v2-heat-n">3</span></a>
@@ -4620,7 +4620,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-1" href="/tags/#embeddings" title="4 resources">Embeddings<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-5" href="/tags/#emerging" title="1674 resources">Emerging<span class="v2-heat-n">1674</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#enterprise-ai" title="4 resources">Enterprise-Ai<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-5" href="/tags/#enterprise-stable" title="1600 resources">Enterprise-Stable<span class="v2-heat-n">1600</span></a>
+<a class="v2-heat-tag v2-heat-5" href="/tags/#enterprise-stable" title="1601 resources">Enterprise-Stable<span class="v2-heat-n">1601</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#etcd" title="3 resources">Etcd<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#evaluation" title="10 resources">Evaluation<span class="v2-heat-n">10</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#fine-tuning" title="5 resources">Fine-Tuning<span class="v2-heat-n">5</span></a>
@@ -4641,7 +4641,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-1" href="/tags/#gpu-optimization" title="3 resources">Gpu-Optimization<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#gpu-orchestration" title="3 resources">Gpu-Orchestration<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#groovy-content" title="59 resources">Groovy<span class="v2-heat-n">59</span></a>
-<a class="v2-heat-tag v2-heat-5" href="/tags/#guide" title="1253 resources">Guide<span class="v2-heat-n">1253</span></a>
+<a class="v2-heat-tag v2-heat-5" href="/tags/#guide" title="1254 resources">Guide<span class="v2-heat-n">1254</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#hardware" title="9 resources">Hardware<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#hardware-acceleration" title="6 resources">Hardware-Acceleration<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#haskell-content" title="4 resources">Haskell<span class="v2-heat-n">4</span></a>
@@ -4664,8 +4664,8 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-1" href="/tags/#knowledge-graph" title="3 resources">Knowledge-Graph<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#kotlin-content" title="4 resources">Kotlin<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#kql-content" title="5 resources">Kql<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#kubernetes" title="35 resources">Kubernetes<span class="v2-heat-n">35</span></a>
-<a class="v2-heat-tag v2-heat-4" href="/tags/#legacy" title="675 resources">Legacy<span class="v2-heat-n">675</span></a>
+<a class="v2-heat-tag v2-heat-3" href="/tags/#kubernetes" title="36 resources">Kubernetes<span class="v2-heat-n">36</span></a>
+<a class="v2-heat-tag v2-heat-4" href="/tags/#legacy" title="676 resources">Legacy<span class="v2-heat-n">676</span></a>
 <a class="v2-heat-tag v2-heat-4" href="/tags/#llm" title="291 resources">LLM<span class="v2-heat-n">291</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#llm-ops" title="3 resources">Llm-Ops<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#llmops" title="6 resources">Llmops<span class="v2-heat-n">6</span></a>

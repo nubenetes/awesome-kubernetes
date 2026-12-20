@@ -798284,12 +798284,14 @@ https://www.youtube.com/playlist?list=PLfdgU1_-HAx8:
   - Managed Kubernetes
   - Azure Kubernetes Service (AKS)
   tags:
-  - '[GUIDE]'
-  - '[ENTERPRISE-STABLE]'
-  - '[KUBERNETES]'
   - '[AKS]'
   - '[AZURE]'
   - '[CLOUD-AI]'
+  - '[DE FACTO STANDARD]'
+  - '[ENTERPRISE-STABLE]'
+  - '[GUIDE]'
+  - '[KUBERNETES]'
+  - '[LEGACY]'
   v1_locations:
   - docs/azure.md
   - docs/managed-kubernetes-in-public-cloud.md
