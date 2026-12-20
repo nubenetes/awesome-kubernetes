@@ -3,17 +3,244 @@ import re
 import subprocess
 import yaml
 from datetime import datetime
+from src.config import MADRID_TZ
 from src.inventory_manager import load_inventory
+from src.logger import log_event
 
 # Unified Path Config
 V1_DIR = "docs"
 V2_DIR = "v2-docs"
 
+FALLBACK_PILLAR = "Other Specialized Topics"
+FALLBACK_PILLAR_SCOPE = "Emerging and uncategorized specialized technical resources"
+
+# Canonical, non-overlapping semantic grouping for README Section 2.4.1.
+# Exact category matches always take precedence over prefix fallbacks so
+# cross-cutting pages (e.g., kubernetes-security, kubernetes-monitoring,
+# kubernetes-networking) stay in their primary architectural pillar.
+ECOSYSTEM_PILLARS = [
+    {
+        "name": "Kubernetes and Containers",
+        "categories": (
+            "kubernetes", "kubernetes-tools", "kubernetes-tutorials", "kubernetes-autoscaling",
+            "kubernetes-operators-controllers", "kubernetes-storage", "kubernetes-troubleshooting",
+            "kubernetes-backup-migrations", "kubernetes-on-premise", "kubernetes-bigdata",
+            "kubernetes-client-libraries", "kubernetes-releases", "kubernetes-based-devel",
+            "kubernetes-alternatives", "kubernetes-newsletters", "kubectl-commands",
+            "managed-kubernetes-in-public-cloud", "helm", "kustomize", "docker",
+            "container-managers", "openshift", "ocp5", "ocp4", "ocp3", "rancher",
+            "serverless", "noops", "matrix-table", "private-cloud-solutions",
+        ),
+        "prefixes": ("kubernetes-", "ocp"),
+        "scope": "Core K8s, tools, operators, autoscaling, storage, Helm, Kustomize, Docker, OpenShift (OCP 3/4/5), Rancher, Managed K8s, Serverless",
+    },
+    {
+        "name": "Hyperscalers and Public Cloud",
+        "categories": (
+            "aws", "aws-architecture", "aws-backup", "aws-containers", "aws-data",
+            "aws-databases", "aws-devops", "aws-iac", "aws-messaging", "aws-miscellaneous",
+            "aws-monitoring", "aws-networking", "aws-newfeatures", "aws-pricing",
+            "aws-security", "aws-serverless", "aws-spain", "aws-storage",
+            "aws-tools-scripts", "aws-training", "azure", "GoogleCloudPlatform",
+            "ibm_cloud", "oraclecloud", "digitalocean", "scaleway",
+            "public-cloud-solutions", "edge-computing", "cloud-arch-diagrams",
+            "cloud-asset-inventory",
+        ),
+        "prefixes": ("aws-", "azure-", "gcp-"),
+        "scope": "AWS (core + specialized sub-hubs), Azure, GCP, IBM Cloud, OCI, DigitalOcean, Edge Computing, Architecture Diagrams",
+    },
+    {
+        "name": "Foundations, Linux and Demos",
+        "categories": (
+            "demos", "introduction", "cheatsheets", "linux", "index",
+            "other-awesome-lists", "faq", "about", "customer", "uncategorized",
+        ),
+        "prefixes": (),
+        "scope": "Cloud Native introductions, Linux internals, live demos and boilerplates, cheatsheets, curated awesome lists",
+    },
+    {
+        "name": "CI/CD, Git and GitOps",
+        "categories": (
+            "git", "cicd", "cicd-kubernetes-plugins", "gitops", "argo", "flux",
+            "tekton", "jenkins", "jenkins-alternatives", "openshift-pipelines",
+            "sonarqube", "registries", "keptn", "stackstorm",
+        ),
+        "prefixes": ("cicd-",),
+        "scope": "Git workflows, Argo CD, Flux, Tekton, Jenkins and alternatives, OpenShift Pipelines, SonarQube, OCI registries",
+    },
+    {
+        "name": "SRE, Observability and Platform Eng",
+        "categories": (
+            "monitoring", "prometheus", "kubernetes-monitoring", "grafana",
+            "devops", "devops-tools", "developerportals", "sre", "chaos-engineering",
+            "qa", "test-automation-frameworks", "testops",
+            "performance-testing-with-jenkins-and-jmeter",
+        ),
+        "prefixes": (),
+        "scope": "Monitoring, Prometheus, Grafana, K8s observability, SRE, DevOps, Developer Portals, Chaos Engineering, QA and TestOps",
+    },
+    {
+        "name": "Developer Ecosystem and APIs",
+        "categories": (
+            "python", "golang", "javascript", "java_frameworks", "java_app_servers",
+            "java-and-java-performance-optimization", "jvm-parameters-matrix-table",
+            "embedded-servlet-containers", "maven-gradle", "dotnet", "xamarin",
+            "angular", "react", "dom", "web3", "api", "swagger-code-generator-for-rest-apis",
+            "postman", "visual-studio", "linux-dev-env", "ChromeDevTools",
+            "lowcode-nocode", "devel-sites", "scaffolding", "mkdocs",
+        ),
+        "prefixes": (),
+        "scope": "Python, Go, Java and JVM tuning, JavaScript, .NET, REST/gRPC/OpenAPI, Postman, VS Code, Chrome DevTools",
+    },
+    {
+        "name": "AI, Agents, MCP and MLOps",
+        "categories": (
+            "ai-agents-mcp", "mlops", "ai", "ai-rag-okf", "ai-eng-infra-cloud",
+            "ai-eng-prod-evals", "chatgpt", "enterprise-ai-platforms",
+            "ai-eng-core-stack", "ai-eng-app-frameworks", "ai-engineering",
+            "AI and Future Operations",
+        ),
+        "prefixes": ("ai-", "mlops", "llm-"),
+        "scope": "AI Agents and MCP, AI Engineering 2026 Roadmap, RAG and OKF, Enterprise AI Platforms, LLM Evals, AI Infra, MLOps",
+    },
+    {
+        "name": "Infra as Code and Config Mgmt",
+        "categories": (
+            "terraform", "ansible", "iac", "pulumi", "crossplane", "liquibase",
+            "chef", "Infrastructure as Code",
+        ),
+        "prefixes": (),
+        "scope": "Terraform/OpenTofu, Ansible, Crossplane, Pulumi, IaC patterns, Liquibase database migrations",
+    },
+    {
+        "name": "Security and DevSecOps",
+        "categories": (
+            "devsecops", "kubernetes-security", "securityascode", "oauth",
+            "Security and Compliance",
+        ),
+        "prefixes": (),
+        "scope": "DevSecOps, Kubernetes security, Policy as Code (OPA/Kyverno), container and supply-chain security",
+    },
+    {
+        "name": "Data, Messaging and Storage",
+        "categories": (
+            "message-queue", "databases", "crunchydata", "yaml", "nosql", "newsql", "bigdata",
+        ),
+        "prefixes": (),
+        "scope": "Relational databases, Crunchy Data PostgreSQL Operator, NoSQL, Kafka/NATS/RabbitMQ messaging, YAML",
+    },
+    {
+        "name": "Networking and Service Mesh",
+        "categories": (
+            "kubernetes-networking", "istio", "servicemesh", "networking",
+            "caching", "cloudflare", "web-servers",
+        ),
+        "prefixes": (),
+        "scope": "K8s CNI/eBPF/Gateway API networking, Istio, Service Mesh, Cloudflare, caching, reverse proxies and web servers",
+    },
+    {
+        "name": "FinOps, Agile and Career",
+        "categories": (
+            "project-management-methodology", "project-management-tools",
+            "finops", "recruitment", "elearning", "interview-questions",
+            "freelancing", "newsfeeds", "workfromhome", "appointment-scheduling",
+            "remote-tech-jobs", "hr", "digital-money",
+        ),
+        "prefixes": (),
+        "scope": "Cloud FinOps, Agile/PM tooling, e-learning, interview preparation, recruitment, freelancing, remote engineering",
+    },
+    {
+        "name": "Sovereign Cloud and AI Neoclouds",
+        "categories": (
+            "eu-sovereign-cloud", "eu-cloud-spain", "eu-cloud-germany", "eu-cloud-france",
+            "eu-cloud-italy", "eu-cloud-benelux", "eu-cloud-switzerland-dach",
+            "eu-cloud-nordics", "eu-cloud-uk", "eu-cloud-iac-maturity",
+            "eu-cloud-workloads-stack", "eu-cloud-resilience-sla",
+            "neoclouds", "neoclouds-europe", "neoclouds-north-america", "neoclouds-apac",
+            "neoclouds-mena", "neoclouds-latam-africa", "neoclouds-architecture-stack",
+            "neoclouds-iac-finops-sla",
+        ),
+        "prefixes": ("eu-cloud-", "eu-sovereign-", "neoclouds"),
+        "scope": "European Sovereign Cloud and Private DCs (12 EU/country guides) and Global GPU AI Neoclouds (8 regional/stack guides)",
+    },
+]
+
+_CATEGORY_TO_PILLAR = {
+    category: pillar["name"]
+    for pillar in ECOSYSTEM_PILLARS
+    for category in pillar["categories"]
+}
+_PILLAR_PREFIXES = [
+    (prefix.lower(), pillar["name"])
+    for pillar in ECOSYSTEM_PILLARS
+    for prefix in pillar["prefixes"]
+]
+_PILLAR_SCOPES = {
+    pillar["name"]: pillar["scope"] for pillar in ECOSYSTEM_PILLARS
+}
+_PILLAR_SCOPES[FALLBACK_PILLAR] = FALLBACK_PILLAR_SCOPE
+
+
+def classify_category_to_pillar(category: str) -> str:
+    """Map a V1 category slug to its canonical ecosystem pillar."""
+    if not category:
+        return FALLBACK_PILLAR
+    if category in _CATEGORY_TO_PILLAR:
+        return _CATEGORY_TO_PILLAR[category]
+    cat_lower = category.lower()
+    for prefix, pillar_name in _PILLAR_PREFIXES:
+        if cat_lower.startswith(prefix):
+            return pillar_name
+    return FALLBACK_PILLAR
+
+
+def build_pillar_metrics(category_counts: dict[str, int]) -> dict:
+    """Aggregate category counts into dynamic pillar totals, Mermaid pie chart, and summary table."""
+    pillar_totals: dict[str, int] = {}
+    pillar_pages: dict[str, int] = {}
+
+    for category, count in category_counts.items():
+        if count <= 0:
+            continue
+        pillar = classify_category_to_pillar(category)
+        pillar_totals[pillar] = pillar_totals.get(pillar, 0) + count
+        pillar_pages[pillar] = pillar_pages.get(pillar, 0) + 1
+
+    sorted_pillars = sorted(
+        ((p, val) for p, val in pillar_totals.items() if val > 0),
+        key=lambda x: (-x[1], x[0]),
+    )
+    total_refs = sum(val for _, val in sorted_pillars)
+
+    chart_lines = ["```mermaid", "pie title Nubenetes Major Ecosystem Pillars"]
+    for pillar_name, val in sorted_pillars:
+        chart_lines.append(f'    "{pillar_name}" : {val}')
+    chart_lines.append("```")
+
+    summary_lines = [
+        "| Ecosystem Pillar | Indexed Refs | Share | Pages | Scope and Key Domains |",
+        "| :--- | :---: | :---: | :---: | :--- |",
+    ]
+    for pillar_name, val in sorted_pillars:
+        pct = (val / total_refs * 100) if total_refs else 0.0
+        pages = pillar_pages.get(pillar_name, 0)
+        scope = _PILLAR_SCOPES.get(pillar_name, FALLBACK_PILLAR_SCOPE)
+        summary_lines.append(
+            f"| **{pillar_name}** | {val:,} | {pct:.1f}% | {pages} | {scope} |"
+        )
+
+    return {
+        "pillar_totals": pillar_totals,
+        "pillar_pages": pillar_pages,
+        "pillar_chart": "\n".join(chart_lines),
+        "pillar_summary": "\n".join(summary_lines),
+    }
+
 def run_command(cmd):
     try:
         return subprocess.check_output(cmd, shell=True).decode('utf-8').strip()
     except Exception as e:
-        print(f"[WARN] Command '{cmd[:60]}' failed: {str(e)[:100]}")
+        log_event(f"[WARN] Command '{cmd[:60]}' failed: {str(e)[:100]}")
         return "0"
 
 def clean_text(text: str) -> str:
@@ -29,7 +256,7 @@ def get_stats():
     try:
         inventory = load_inventory()
     except Exception as e:
-        print(f"[WARN] Failed to load inventory: {str(e)[:100]}")
+        log_event(f"[WARN] Failed to load inventory: {str(e)[:100]}")
 
     # 2. Basic Metrics
     total_links = len([u for u in inventory.keys() if not u.startswith("INTRO:")])
@@ -53,23 +280,10 @@ def get_stats():
         display_name = clean_text(name.replace('-', ' ').title())
         top_categories_rows.append(f"| [{display_name}](docs/{name}.md) | {count} |")
 
-    # 4. Pillar Chart
-    # (Static for now, but in a real scenario this would be derived from category_counts)
-    pillar_totals = {
-        "Kubernetes Ecosystem": 3500,
-        "Developer Ecosystem": 3000,
-        "Public/Private Cloud": 2500,
-        "CI/CD and GitOps": 2200,
-        "Infra as Code": 1200,
-        "SRE and Observability": 1000,
-        "Security and DevSecOps": 1000,
-        "Specialized Topics": total_links - 14400 
-    }
-
-    pillar_chart = "```mermaid\npie title Nubenetes Major Ecosystem Pillars\n"
-    for p, val in sorted(pillar_totals.items(), key=lambda x: x[1], reverse=True):
-        if val > 0: pillar_chart += f"    \"{p}\" : {val}\n"
-    pillar_chart += "```"
+    # 4. Pillar Chart & Summary Table (Dynamically derived from inventory category counts)
+    pillar_metrics = build_pillar_metrics(category_counts)
+    pillar_chart = pillar_metrics["pillar_chart"]
+    pillar_summary = pillar_metrics["pillar_summary"]
 
     # 5. Language Diversity (Mandate 10)
     lang_chart = "```mermaid\npie title Linguistic Diversity (Global Access)\n"
@@ -160,12 +374,13 @@ def get_stats():
         "heart_stats": "\n".join(heart_stats),
         "top_categories": "\n".join(top_categories_rows),
         "pillar_chart": pillar_chart,
+        "pillar_summary": pillar_summary,
         "lang_chart": lang_chart,
         "annual_growth": "\n".join(annual_rows),
         "annual_chart": annual_chart,
         "monthly_surge": "\n".join(monthly_rows),
         "efficiency_chart": efficiency_chart,
-        "last_update": datetime.now().strftime("%Y-%m-%d")
+        "last_update": datetime.now(MADRID_TZ).strftime("%Y-%m-%d")
     }
 
 def replace_section(content, marker_name, new_text):
@@ -191,6 +406,7 @@ def update_readme(stats):
     content = replace_section(content, "MONTHLY_SURGE", stats["monthly_surge"])
     content = replace_section(content, "EFFICIENCY_CHART", stats["efficiency_chart"])
     content = replace_section(content, "PILLAR_CHART", stats["pillar_chart"])
+    content = replace_section(content, "PILLAR_SUMMARY", stats["pillar_summary"])
     content = replace_section(content, "SUB_ECO_CHART", stats["lang_chart"])
 
     # Update date in the text

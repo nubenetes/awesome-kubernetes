@@ -305,28 +305,47 @@ xychart-beta
 
 ### 2.4. Content Distribution and Semantic Clustering
 
-Nubenetes uses AI-driven semantic clustering to organize its 17,000+ resources into logical pillars. Below is a detailed breakdown of how the archive is distributed.
+Nubenetes uses AI-driven semantic clustering to organize its entire curated archive into logical pillars. Below is a detailed breakdown of how the archive is distributed.
 
 #### 2.4.1. Major Ecosystem Pillars
-This chart shows the high-level distribution across the primary domains of Cloud Native engineering.
+This distribution is calculated dynamically from `data/inventory.yaml` across indexed V1 category references (including multi-category cross-references) spanning Cloud Native, Kubernetes, AI/Agents/MCP, Hyperscalers, Sovereign Cloud, GPU Neoclouds, GitOps, IaC, Security, Observability, Data, Networking, and FinOps.
 
 <!-- PILLAR_CHART_START -->
 ```mermaid
 pie title Nubenetes Major Ecosystem Pillars
-    "Specialized Topics" : 7467
-    "Kubernetes Ecosystem" : 3500
-    "Developer Ecosystem" : 3000
-    "Public/Private Cloud" : 2500
-    "CI/CD and GitOps" : 2200
-    "Infra as Code" : 1200
-    "SRE and Observability" : 1000
-    "Security and DevSecOps" : 1000
+    "Kubernetes and Containers" : 5624
+    "Hyperscalers and Public Cloud" : 2422
+    "Foundations, Linux and Demos" : 2222
+    "CI/CD, Git and GitOps" : 2056
+    "SRE, Observability and Platform Eng" : 1824
+    "Developer Ecosystem and APIs" : 1660
+    "AI, Agents, MCP and MLOps" : 1288
+    "Infra as Code and Config Mgmt" : 1285
+    "Security and DevSecOps" : 1058
+    "Data, Messaging and Storage" : 915
+    "Networking and Service Mesh" : 772
+    "FinOps, Agile and Career" : 752
+    "Sovereign Cloud and AI Neoclouds" : 373
 ```
 <!-- PILLAR_CHART_END -->
 
-*   **Kubernetes Ecosystem:** Includes core K8s, tools, networking, security, and operators. This is the heart of the project, with over 3,500 curated references.
-*   **Developer Ecosystem:** Covers programming languages (Go, Python, Java), VSCode, and web technologies. It reflects the "Dev" in DevOps.
-*   **Public/Private Cloud:** Detailed resources for AWS, Azure, GCP, and specialized private cloud solutions like OpenShift and Rancher.
+<!-- PILLAR_SUMMARY_START -->
+| Ecosystem Pillar | Indexed Refs | Share | Pages | Scope and Key Domains |
+| :--- | :---: | :---: | :---: | :--- |
+| **Kubernetes and Containers** | 5,624 | 25.3% | 30 | Core K8s, tools, operators, autoscaling, storage, Helm, Kustomize, Docker, OpenShift (OCP 3/4/5), Rancher, Managed K8s, Serverless |
+| **Hyperscalers and Public Cloud** | 2,422 | 10.9% | 30 | AWS (core + specialized sub-hubs), Azure, GCP, IBM Cloud, OCI, DigitalOcean, Edge Computing, Architecture Diagrams |
+| **Foundations, Linux and Demos** | 2,222 | 10.0% | 10 | Cloud Native introductions, Linux internals, live demos and boilerplates, cheatsheets, curated awesome lists |
+| **CI/CD, Git and GitOps** | 2,056 | 9.2% | 14 | Git workflows, Argo CD, Flux, Tekton, Jenkins and alternatives, OpenShift Pipelines, SonarQube, OCI registries |
+| **SRE, Observability and Platform Eng** | 1,824 | 8.2% | 13 | Monitoring, Prometheus, Grafana, K8s observability, SRE, DevOps, Developer Portals, Chaos Engineering, QA and TestOps |
+| **Developer Ecosystem and APIs** | 1,660 | 7.5% | 25 | Python, Go, Java and JVM tuning, JavaScript, .NET, REST/gRPC/OpenAPI, Postman, VS Code, Chrome DevTools |
+| **AI, Agents, MCP and MLOps** | 1,288 | 5.8% | 11 | AI Agents and MCP, AI Engineering 2026 Roadmap, RAG and OKF, Enterprise AI Platforms, LLM Evals, AI Infra, MLOps |
+| **Infra as Code and Config Mgmt** | 1,285 | 5.8% | 8 | Terraform/OpenTofu, Ansible, Crossplane, Pulumi, IaC patterns, Liquibase database migrations |
+| **Security and DevSecOps** | 1,058 | 4.8% | 5 | DevSecOps, Kubernetes security, Policy as Code (OPA/Kyverno), container and supply-chain security |
+| **Data, Messaging and Storage** | 915 | 4.1% | 6 | Relational databases, Crunchy Data PostgreSQL Operator, NoSQL, Kafka/NATS/RabbitMQ messaging, YAML |
+| **Networking and Service Mesh** | 772 | 3.5% | 7 | K8s CNI/eBPF/Gateway API networking, Istio, Service Mesh, Cloudflare, caching, reverse proxies and web servers |
+| **FinOps, Agile and Career** | 752 | 3.4% | 13 | Cloud FinOps, Agile/PM tooling, e-learning, interview preparation, recruitment, freelancing, remote engineering |
+| **Sovereign Cloud and AI Neoclouds** | 373 | 1.7% | 20 | European Sovereign Cloud and Private DCs (12 EU/country guides) and Global GPU AI Neoclouds (8 regional/stack guides) |
+<!-- PILLAR_SUMMARY_END -->
 
 #### 2.4.2. Global Linguistic Diversity
 Reflecting Nubenetes' mission of global access while maintaining technical English as the primary interface.
