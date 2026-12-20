@@ -1,0 +1,299 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="ai-iac-title ai-iac-desc">
+  <title id="ai-iac-title">AI Agents Writing IaC: Do Engineers Still Need to Understand Bicep, Terraform and Multi-Cloud IaC?</title>
+  <desc id="ai-iac-desc">Nubenetes dark-slate architecture blueprint showing what to offload to AI coding agents, what engineers must understand and critique, deterministic CI Policy-as-Code gates, a 5-family IaC comparison (Azure Bicep, Terraform and OpenTofu, Pulumi and AWS CDK, Crossplane and Kro, AWS CloudFormation), and a 5-step governed delivery loop.</desc>
+  <style>
+    .font-sans { font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif; }
+    .font-mono { font-family: "JetBrains Mono", "Fira Code", "SFMono-Regular", Consolas, monospace; }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#0B1324" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B5CF6" />
+      <stop offset="38%" stop-color="#38BDF8" />
+      <stop offset="72%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    <marker id="arr-sky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#38BDF8" />
+    </marker>
+    <marker id="arr-em" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#10B981" />
+    </marker>
+    <marker id="arr-am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#F59E0B" />
+    </marker>
+    <marker id="arr-vi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#A78BFA" />
+    </marker>
+  </defs>
+
+  <!-- Canvas & Outer Frame -->
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#bg)" />
+  <rect x="16" y="16" width="1568" height="1088" rx="18" fill="#0F172A" stroke="#1E293B" stroke-width="2" />
+  <rect x="16" y="16" width="1568" height="5" rx="2.5" fill="url(#accent)" />
+
+  <!-- Header -->
+  <text x="40" y="52" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="25" font-weight="800" fill="#F8FAFC">AI Agents Writing IaC: Do Engineers Still Need to Understand the Code?</text>
+  <text x="40" y="82" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="13.5" font-weight="600" fill="#C4B5FD">Syntax Memorization Is Commodity — Architectural Critique, Blast-Radius Review &amp; Deterministic CI Gates Across 5 IaC Families</text>
+
+  <rect x="1202" y="34" width="358" height="36" rx="18" fill="#450A0A" stroke="#F87171" stroke-width="1.4" />
+  <text x="1381" y="52" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="800" fill="#FECACA">CRITIQUE &amp; GOVERN — NEVER BLIND APPLY</text>
+
+  <!-- Feature Pills -->
+  <rect x="40" y="102" width="268" height="28" rx="14" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1.2" />
+  <text x="174" y="116" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#BAE6FD">Bicep &amp; Deployment Stacks</text>
+
+  <rect x="320" y="102" width="298" height="28" rx="14" fill="#2E1065" stroke="#8B5CF6" stroke-width="1.2" />
+  <text x="469" y="116" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#DDD6FE">Terraform / OpenTofu &amp; .tfstate</text>
+
+  <rect x="630" y="102" width="348" height="28" rx="14" fill="#064E3B" stroke="#10B981" stroke-width="1.2" />
+  <text x="804" y="116" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#A7F3D0">Pulumi / CDK · Crossplane · CloudFormation</text>
+
+  <rect x="990" y="102" width="318" height="28" rx="14" fill="#451A03" stroke="#F59E0B" stroke-width="1.2" />
+  <text x="1149" y="116" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="12" font-weight="700" fill="#FDE68A">P1 Break-Glass: Maintain If AI Is Down</text>
+
+  <!-- Divider -->
+  <line x1="36" y1="142" x2="1564" y2="142" stroke="#1E293B" stroke-width="1.5" />
+
+  <!-- BAND 1: THE COMPREHENSION SHIFT -->
+  <rect x="36" y="156" width="1528" height="28" rx="6" fill="#1E293B" />
+  <text x="52" y="170" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="12" font-weight="800" fill="#38BDF8" letter-spacing="0.8">1. THE COMPREHENSION SHIFT — WHAT TO OFFLOAD, WHAT TO CRITIQUE &amp; WHAT CI MUST ENFORCE</text>
+  <text x="1548" y="170" text-anchor="end" dominant-baseline="central" class="font-sans" font-size="11.5" font-weight="600" fill="#94A3B8">Rule: Syntax ≠ Judgment · Valid Code ≠ Safe Infrastructure</text>
+
+  <!-- Col 1: Offload to AI Agents -->
+  <rect x="36" y="196" width="496" height="268" rx="12" fill="#111827" stroke="#8B5CF6" stroke-width="1.6" />
+  <rect x="36" y="196" width="496" height="6" rx="3" fill="#8B5CF6" />
+  <rect x="56" y="216" width="230" height="26" rx="6" fill="#2E1065" stroke="#8B5CF6" stroke-width="1" />
+  <text x="171" y="229" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" font-weight="800" fill="#DDD6FE">OFFLOAD TO AI AGENTS</text>
+  <text x="510" y="229" text-anchor="end" dominant-baseline="central" class="font-sans" font-size="11" font-weight="700" fill="#A78BFA">ACCELERATE DRAFTING</text>
+
+  <text x="58" y="268" class="font-sans" font-size="13" font-weight="700" fill="#F8FAFC">• Boilerplate &amp; Resource Scaffolding</text>
+  <text x="72" y="288" class="font-sans" font-size="12" fill="#94A3B8">Generate Bicep/HCL/TS templates, modules &amp; outputs</text>
+
+  <text x="58" y="318" class="font-sans" font-size="13" font-weight="700" fill="#F8FAFC">• Version &amp; Format Migrations</text>
+  <text x="72" y="338" class="font-sans" font-size="12" fill="#94A3B8">ARM JSON → Bicep, Terraform v3 → v4, CFN refactors</text>
+
+  <text x="58" y="368" class="font-sans" font-size="13" font-weight="700" fill="#F8FAFC">• Repetitive Tagging, Naming &amp; Docs</text>
+  <text x="72" y="388" class="font-sans" font-size="12" fill="#94A3B8">Standardize tags, variable schemas &amp; README tables</text>
+
+  <text x="58" y="418" class="font-sans" font-size="13" font-weight="700" fill="#F8FAFC">• Initial Test &amp; Policy Drafting</text>
+  <text x="72" y="438" class="font-sans" font-size="12" fill="#94A3B8">Seed terraform test, CDK assertions &amp; mock suites</text>
+
+  <!-- Col 2: Engineer Must Understand & Critique -->
+  <rect x="552" y="196" width="496" height="268" rx="12" fill="#111827" stroke="#38BDF8" stroke-width="1.6" />
+  <rect x="552" y="196" width="496" height="6" rx="3" fill="#38BDF8" />
+  <rect x="572" y="216" width="276" height="26" rx="6" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1" />
+  <text x="710" y="229" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" font-weight="800" fill="#BAE6FD">ENGINEER MUST CRITIQUE</text>
+  <text x="1026" y="229" text-anchor="end" dominant-baseline="central" class="font-sans" font-size="11" font-weight="700" fill="#38BDF8">NON-NEGOTIABLE</text>
+
+  <text x="574" y="268" class="font-sans" font-size="13" font-weight="700" fill="#F8FAFC">• Challenge Over-Engineered AI Code</text>
+  <text x="588" y="288" class="font-sans" font-size="12" fill="#94A3B8">Ask "Why did you do this? Simplify this module."</text>
+
+  <text x="574" y="318" class="font-sans" font-size="13" font-weight="700" fill="#F8FAFC">• Read Diffs &amp; State Lifecycle Risk</text>
+  <text x="588" y="338" class="font-sans" font-size="12" fill="#94A3B8">Catch force-replace, missing moved {} &amp; deny-settings</text>
+
+  <text x="574" y="368" class="font-sans" font-size="13" font-weight="700" fill="#F8FAFC">• Zero-Trust RBAC, Network &amp; FinOps</text>
+  <text x="588" y="388" class="font-sans" font-size="12" fill="#94A3B8">Reject broad 403 workarounds, public IPs &amp; pricey SKUs</text>
+
+  <text x="574" y="418" class="font-sans" font-size="13" font-weight="700" fill="#F8FAFC">• P1 Break-Glass Without AI</text>
+  <text x="588" y="438" class="font-sans" font-size="12" fill="#94A3B8">Maintain &amp; debug live IaC when AI tooling is down</text>
+
+  <!-- Col 3: Deterministic CI Gates -->
+  <rect x="1068" y="196" width="496" height="268" rx="12" fill="#111827" stroke="#10B981" stroke-width="1.6" />
+  <rect x="1068" y="196" width="496" height="6" rx="3" fill="#10B981" />
+  <rect x="1088" y="216" width="248" height="26" rx="6" fill="#064E3B" stroke="#10B981" stroke-width="1" />
+  <text x="1212" y="229" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="11.5" font-weight="800" fill="#A7F3D0">DETERMINISTIC CI GATES</text>
+  <text x="1542" y="229" text-anchor="end" dominant-baseline="central" class="font-sans" font-size="11" font-weight="700" fill="#34D399">NO LLM SELF-APPROVAL</text>
+
+  <text x="1090" y="268" class="font-sans" font-size="13" font-weight="700" fill="#F8FAFC">• Compile &amp; Strict Static Linters</text>
+  <text x="1104" y="288" class="font-sans" font-size="12" fill="#94A3B8">az bicep build, terraform validate, TFLint, cfn-lint</text>
+
+  <text x="1090" y="318" class="font-sans" font-size="13" font-weight="700" fill="#F8FAFC">• Policy-as-Code &amp; Security Scanners</text>
+  <text x="1104" y="338" class="font-sans" font-size="12" fill="#94A3B8">PSRule, Azure Policy, Checkov, Trivy, OPA, cdk-nag</text>
+
+  <text x="1090" y="368" class="font-sans" font-size="13" font-weight="700" fill="#F8FAFC">• Native IaC Assertions &amp; Mocks</text>
+  <text x="1104" y="388" class="font-sans" font-size="12" fill="#94A3B8">terraform test, Pulumi mocks, CDK assertions, render</text>
+
+  <text x="1090" y="418" class="font-sans" font-size="13" font-weight="700" fill="#F8FAFC">• Preview Artifacts + OIDC Approval</text>
+  <text x="1104" y="438" class="font-sans" font-size="12" fill="#94A3B8">what-if / saved .tfplan / Change Set + human gate</text>
+
+  <!-- BAND 2: MULTI-IAC ABSTRACTION MATRIX -->
+  <rect x="36" y="486" width="1528" height="28" rx="6" fill="#1E293B" />
+  <text x="52" y="500" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="12" font-weight="800" fill="#C4B5FD" letter-spacing="0.8">2. MULTI-IAC ABSTRACTION MATRIX — "PICK YOUR POISON" (WHAT ENGINEERS MUST SPOT IN AI-AUTHORED DIFFS)</text>
+  <text x="1548" y="500" text-anchor="end" dominant-baseline="central" class="font-sans" font-size="11.5" font-weight="600" fill="#94A3B8">5 Declarative &amp; Imperative-Backed IaC Families</text>
+
+  <!-- Card 1: Azure Bicep (x=36, w=292) -->
+  <rect x="36" y="526" width="292" height="388" rx="12" fill="#111827" stroke="#0EA5E9" stroke-width="1.5" />
+  <rect x="36" y="526" width="292" height="5" rx="2.5" fill="#0EA5E9" />
+  <rect x="52" y="544" width="132" height="22" rx="11" fill="#0C4A6E" />
+  <text x="118" y="555" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="10.5" font-weight="800" fill="#BAE6FD">ARM-NATIVE DSL</text>
+  <text x="52" y="590" class="font-sans" font-size="18" font-weight="800" fill="#F8FAFC">Azure Bicep</text>
+  <text x="52" y="610" class="font-mono" font-size="11" fill="#38BDF8">stateless · what-if · Stacks</text>
+  <line x1="52" y1="624" x2="312" y2="624" stroke="#1E293B" stroke-width="1" />
+
+  <text x="52" y="646" class="font-sans" font-size="10.5" font-weight="800" fill="#94A3B8" letter-spacing="0.6">STRENGTHS</text>
+  <text x="52" y="666" class="font-sans" font-size="11.5" fill="#E2E8F0">• Zero state file to corrupt</text>
+  <text x="52" y="685" class="font-sans" font-size="11.5" fill="#E2E8F0">• Day-0 Azure API support</text>
+  <text x="52" y="704" class="font-sans" font-size="11.5" fill="#E2E8F0">• Deployment Stacks deny rules</text>
+
+  <text x="52" y="734" class="font-sans" font-size="10.5" font-weight="800" fill="#F87171" letter-spacing="0.6">HIGH-RISK AI FAILURE MODES</text>
+  <text x="52" y="754" class="font-sans" font-size="11.5" fill="#FECACA">• Stale ARM apiVersion dates</text>
+  <text x="52" y="773" class="font-sans" font-size="11.5" fill="#FECACA">• Wrong existing resource scope</text>
+  <text x="52" y="792" class="font-sans" font-size="11.5" fill="#FECACA">• Missing Stack deny-settings</text>
+  <text x="52" y="811" class="font-sans" font-size="11.5" fill="#FECACA">• Noisy what-if blind spots</text>
+
+  <rect x="52" y="832" width="260" height="66" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1" />
+  <text x="64" y="852" class="font-sans" font-size="10" font-weight="800" fill="#38BDF8" letter-spacing="0.6">MANDATORY GUARDRAILS</text>
+  <text x="64" y="871" class="font-mono" font-size="10.8" fill="#E2E8F0">bicep build · PSRule · AVM</text>
+  <text x="64" y="887" class="font-mono" font-size="10.8" fill="#E2E8F0">az deployment what-if · Stacks</text>
+
+  <!-- Card 2: Terraform & OpenTofu (x=345, w=292) -->
+  <rect x="345" y="526" width="292" height="388" rx="12" fill="#111827" stroke="#8B5CF6" stroke-width="1.5" />
+  <rect x="345" y="526" width="292" height="5" rx="2.5" fill="#8B5CF6" />
+  <rect x="361" y="544" width="142" height="22" rx="11" fill="#2E1065" />
+  <text x="432" y="555" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="10.5" font-weight="800" fill="#DDD6FE">MULTI-CLOUD HCL</text>
+  <text x="361" y="590" class="font-sans" font-size="18" font-weight="800" fill="#F8FAFC">Terraform &amp; OpenTofu</text>
+  <text x="361" y="610" class="font-mono" font-size="11" fill="#A78BFA">.tfstate · plan · test / check</text>
+  <line x1="361" y1="624" x2="621" y2="624" stroke="#1E293B" stroke-width="1" />
+
+  <text x="361" y="646" class="font-sans" font-size="10.5" font-weight="800" fill="#94A3B8" letter-spacing="0.6">STRENGTHS</text>
+  <text x="361" y="666" class="font-sans" font-size="11.5" fill="#E2E8F0">• Unified multi-cloud workflow</text>
+  <text x="361" y="685" class="font-sans" font-size="11.5" fill="#E2E8F0">• Deterministic saved .tfplan</text>
+  <text x="361" y="704" class="font-sans" font-size="11.5" fill="#E2E8F0">• Native test/moved/import</text>
+
+  <text x="361" y="734" class="font-sans" font-size="10.5" font-weight="800" fill="#F87171" letter-spacing="0.6">HIGH-RISK AI FAILURE MODES</text>
+  <text x="361" y="754" class="font-sans" font-size="11.5" fill="#FECACA">• Silent force-replacement diff</text>
+  <text x="361" y="773" class="font-sans" font-size="11.5" fill="#FECACA">• Refactor w/o moved {} block</text>
+  <text x="361" y="792" class="font-sans" font-size="11.5" fill="#FECACA">• Broad RBAC fix for 403 error</text>
+  <text x="361" y="811" class="font-sans" font-size="11.5" fill="#FECACA">• Mixed v3/v4 provider schemas</text>
+
+  <rect x="361" y="832" width="260" height="66" rx="8" fill="#0F172A" stroke="#8B5CF6" stroke-width="1" />
+  <text x="373" y="852" class="font-sans" font-size="10" font-weight="800" fill="#A78BFA" letter-spacing="0.6">MANDATORY GUARDRAILS</text>
+  <text x="373" y="871" class="font-mono" font-size="10.8" fill="#E2E8F0">validate · TFLint · tf test</text>
+  <text x="373" y="887" class="font-mono" font-size="10.8" fill="#E2E8F0">Checkov/Trivy · saved .tfplan</text>
+
+  <!-- Card 3: Pulumi & AWS CDK (x=654, w=292) -->
+  <rect x="654" y="526" width="292" height="388" rx="12" fill="#111827" stroke="#EC4899" stroke-width="1.5" />
+  <rect x="654" y="526" width="292" height="5" rx="2.5" fill="#EC4899" />
+  <rect x="670" y="544" width="152" height="22" rx="11" fill="#500724" />
+  <text x="746" y="555" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="10.5" font-weight="800" fill="#FBCFE8">TYPED LANGUAGES</text>
+  <text x="670" y="590" class="font-sans" font-size="18" font-weight="800" fill="#F8FAFC">Pulumi &amp; AWS CDK</text>
+  <text x="670" y="610" class="font-mono" font-size="11" fill="#F472B6">TS · Python · Go · C# · Tests</text>
+  <line x1="670" y1="624" x2="930" y2="624" stroke="#1E293B" stroke-width="1" />
+
+  <text x="670" y="646" class="font-sans" font-size="10.5" font-weight="800" fill="#94A3B8" letter-spacing="0.6">STRENGTHS</text>
+  <text x="670" y="666" class="font-sans" font-size="11.5" fill="#E2E8F0">• Strong IDE types &amp; refactors</text>
+  <text x="670" y="685" class="font-sans" font-size="11.5" fill="#E2E8F0">• Jest / pytest unit testing</text>
+  <text x="670" y="704" class="font-sans" font-size="11.5" fill="#E2E8F0">• Reusable Component/Constructs</text>
+
+  <text x="670" y="734" class="font-sans" font-size="10.5" font-weight="800" fill="#F87171" letter-spacing="0.6">HIGH-RISK AI FAILURE MODES</text>
+  <text x="670" y="754" class="font-sans" font-size="11.5" fill="#FECACA">• Over-abstracted OOP wrappers</text>
+  <text x="670" y="773" class="font-sans" font-size="11.5" fill="#FECACA">• Output&lt;T&gt; / async apply bugs</text>
+  <text x="670" y="792" class="font-sans" font-size="11.5" fill="#FECACA">• Non-deterministic synth loops</text>
+  <text x="670" y="811" class="font-sans" font-size="11.5" fill="#FECACA">• Hidden side effects at synth</text>
+
+  <rect x="670" y="832" width="260" height="66" rx="8" fill="#0F172A" stroke="#EC4899" stroke-width="1" />
+  <text x="682" y="852" class="font-sans" font-size="10" font-weight="800" fill="#F472B6" letter-spacing="0.6">MANDATORY GUARDRAILS</text>
+  <text x="682" y="871" class="font-mono" font-size="10.8" fill="#E2E8F0">preview / cdk diff · unit test</text>
+  <text x="682" y="887" class="font-mono" font-size="10.8" fill="#E2E8F0">CrossGuard / cdk-nag · types</text>
+
+  <!-- Card 4: Crossplane & Kro (x=963, w=292) -->
+  <rect x="963" y="526" width="292" height="388" rx="12" fill="#111827" stroke="#10B981" stroke-width="1.5" />
+  <rect x="963" y="526" width="292" height="5" rx="2.5" fill="#10B981" />
+  <rect x="979" y="544" width="166" height="22" rx="11" fill="#064E3B" />
+  <text x="1062" y="555" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="10.5" font-weight="800" fill="#A7F3D0">K8S RECONCILE LOOP</text>
+  <text x="979" y="590" class="font-sans" font-size="18" font-weight="800" fill="#F8FAFC">Crossplane &amp; Kro</text>
+  <text x="979" y="610" class="font-mono" font-size="11" fill="#34D399">ACK · ASO · 24/7 Drift Heal</text>
+  <line x1="979" y1="624" x2="1239" y2="624" stroke="#1E293B" stroke-width="1" />
+
+  <text x="979" y="646" class="font-sans" font-size="10.5" font-weight="800" fill="#94A3B8" letter-spacing="0.6">STRENGTHS</text>
+  <text x="979" y="666" class="font-sans" font-size="11.5" fill="#E2E8F0">• Continuous drift healing</text>
+  <text x="979" y="685" class="font-sans" font-size="11.5" fill="#E2E8F0">• Guardrailed XRD / Claim API</text>
+  <text x="979" y="704" class="font-sans" font-size="11.5" fill="#E2E8F0">• GitOps-native app self-svc</text>
+
+  <text x="979" y="734" class="font-sans" font-size="10.5" font-weight="800" fill="#F87171" letter-spacing="0.6">HIGH-RISK AI FAILURE MODES</text>
+  <text x="979" y="754" class="font-sans" font-size="11.5" fill="#FECACA">• Reconcile storm Compositions</text>
+  <text x="979" y="773" class="font-sans" font-size="11.5" fill="#FECACA">• deletionPolicy: Delete trap</text>
+  <text x="979" y="792" class="font-sans" font-size="11.5" fill="#FECACA">• Dual ownership w/ Terraform</text>
+  <text x="979" y="811" class="font-sans" font-size="11.5" fill="#FECACA">• Silent CEL patch mismatches</text>
+
+  <rect x="979" y="832" width="260" height="66" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1" />
+  <text x="991" y="852" class="font-sans" font-size="10" font-weight="800" fill="#34D399" letter-spacing="0.6">MANDATORY GUARDRAILS</text>
+  <text x="991" y="871" class="font-mono" font-size="10.8" fill="#E2E8F0">crossplane render · Kyverno</text>
+  <text x="991" y="887" class="font-mono" font-size="10.8" fill="#E2E8F0">K8s CEL · GitOps PR-only</text>
+
+  <!-- Card 5: AWS CloudFormation (x=1272, w=292) -->
+  <rect x="1272" y="526" width="292" height="388" rx="12" fill="#111827" stroke="#F59E0B" stroke-width="1.5" />
+  <rect x="1272" y="526" width="292" height="5" rx="2.5" fill="#F59E0B" />
+  <rect x="1288" y="544" width="150" height="22" rx="11" fill="#451A03" />
+  <text x="1363" y="555" text-anchor="middle" dominant-baseline="central" class="font-sans" font-size="10.5" font-weight="800" fill="#FDE68A">AWS YAML / JSON</text>
+  <text x="1288" y="590" class="font-sans" font-size="18" font-weight="800" fill="#F8FAFC">CloudFormation</text>
+  <text x="1288" y="610" class="font-mono" font-size="11" fill="#FBBF24">managed rollback · ChangeSets</text>
+  <line x1="1288" y1="624" x2="1548" y2="624" stroke="#1E293B" stroke-width="1" />
+
+  <text x="1288" y="646" class="font-sans" font-size="10.5" font-weight="800" fill="#94A3B8" letter-spacing="0.6">STRENGTHS</text>
+  <text x="1288" y="666" class="font-sans" font-size="11.5" fill="#E2E8F0">• Managed AWS state &amp; rollback</text>
+  <text x="1288" y="685" class="font-sans" font-size="11.5" fill="#E2E8F0">• Native StackSets multi-acct</text>
+  <text x="1288" y="704" class="font-sans" font-size="11.5" fill="#E2E8F0">• Zero external state backend</text>
+
+  <text x="1288" y="734" class="font-sans" font-size="10.5" font-weight="800" fill="#F87171" letter-spacing="0.6">HIGH-RISK AI FAILURE MODES</text>
+  <text x="1288" y="754" class="font-sans" font-size="11.5" fill="#FECACA">• Verbose context truncation</text>
+  <text x="1288" y="773" class="font-sans" font-size="11.5" fill="#FECACA">• Broken Fn::Sub / Ref nesting</text>
+  <text x="1288" y="792" class="font-sans" font-size="11.5" fill="#FECACA">• DeletionPolicy: Delete data</text>
+  <text x="1288" y="811" class="font-sans" font-size="11.5" fill="#FECACA">• Unnoticed manual stack drift</text>
+
+  <rect x="1288" y="832" width="260" height="66" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1" />
+  <text x="1300" y="852" class="font-sans" font-size="10" font-weight="800" fill="#FBBF24" letter-spacing="0.6">MANDATORY GUARDRAILS</text>
+  <text x="1300" y="871" class="font-mono" font-size="10.8" fill="#E2E8F0">cfn-lint · cfn-guard · OPA</text>
+  <text x="1300" y="887" class="font-mono" font-size="10.8" fill="#E2E8F0">Change Set diff · Drift check</text>
+
+  <!-- BAND 3: 5-STEP GOVERNED DELIVERY LOOP -->
+  <rect x="36" y="934" width="1528" height="122" rx="12" fill="#0B1324" stroke="#334155" stroke-width="1.5" />
+  <text x="56" y="956" class="font-sans" font-size="12" font-weight="800" fill="#F8FAFC" letter-spacing="0.8">3. GOVERNED AI-AUTHORED IAC DELIVERY LOOP — HUMANS OWN INTENT, CRITIQUE &amp; PRODUCTION APPROVAL</text>
+
+  <!-- Step 1 -->
+  <rect x="56" y="972" width="272" height="68" rx="10" fill="#1E293B" stroke="#8B5CF6" stroke-width="1.5" />
+  <text x="192" y="994" text-anchor="middle" class="font-sans" font-size="12.5" font-weight="800" fill="#DDD6FE">1. Human Intent &amp; Constraints</text>
+  <text x="192" y="1014" text-anchor="middle" class="font-sans" font-size="11" fill="#CBD5E1">Target topology, SLA, RBAC, FinOps</text>
+  <text x="192" y="1029" text-anchor="middle" class="font-sans" font-size="10.5" fill="#94A3B8">and approved AVM/org modules</text>
+
+  <line x1="328" y1="1006" x2="354" y2="1006" stroke="#A78BFA" stroke-width="2" marker-end="url(#arr-vi)" />
+
+  <!-- Step 2 -->
+  <rect x="360" y="972" width="272" height="68" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-width="1.5" />
+  <text x="496" y="994" text-anchor="middle" class="font-sans" font-size="12.5" font-weight="800" fill="#BAE6FD">2. AI Agent Drafts IaC + Tests</text>
+  <text x="496" y="1014" text-anchor="middle" class="font-sans" font-size="11" fill="#CBD5E1">Bicep / TF / Pulumi / XRD / CFN</text>
+  <text x="496" y="1029" text-anchor="middle" class="font-sans" font-size="10.5" fill="#94A3B8">with unit tests &amp; pinned versions</text>
+
+  <line x1="632" y1="1006" x2="658" y2="1006" stroke="#38BDF8" stroke-width="2" marker-end="url(#arr-sky)" />
+
+  <!-- Step 3 -->
+  <rect x="664" y="972" width="272" height="68" rx="10" fill="#1E293B" stroke="#EC4899" stroke-width="1.5" />
+  <text x="800" y="994" text-anchor="middle" class="font-sans" font-size="12.5" font-weight="800" fill="#FBCFE8">3. Human Critiques &amp; Simplifies</text>
+  <text x="800" y="1014" text-anchor="middle" class="font-sans" font-size="11" fill="#CBD5E1">Cut over-engineering &amp; verify scope</text>
+  <text x="800" y="1029" text-anchor="middle" class="font-sans" font-size="10.5" fill="#94A3B8">"Why this pattern? Simplify it."</text>
+
+  <line x1="936" y1="1006" x2="962" y2="1006" stroke="#10B981" stroke-width="2" marker-end="url(#arr-em)" />
+
+  <!-- Step 4 -->
+  <rect x="968" y="972" width="272" height="68" rx="10" fill="#1E293B" stroke="#10B981" stroke-width="1.5" />
+  <text x="1104" y="994" text-anchor="middle" class="font-sans" font-size="12.5" font-weight="800" fill="#A7F3D0">4. Deterministic CI Gates</text>
+  <text x="1104" y="1014" text-anchor="middle" class="font-sans" font-size="11" fill="#CBD5E1">Lint · Policy-as-Code · Tests</text>
+  <text x="1104" y="1029" text-anchor="middle" class="font-sans" font-size="10.5" fill="#94A3B8">what-if / .tfplan / preview / diff</text>
+
+  <line x1="1240" y1="1006" x2="1266" y2="1006" stroke="#F59E0B" stroke-width="2" marker-end="url(#arr-am)" />
+
+  <!-- Step 5 -->
+  <rect x="1272" y="972" width="272" height="68" rx="10" fill="#1E293B" stroke="#F59E0B" stroke-width="1.5" />
+  <text x="1408" y="994" text-anchor="middle" class="font-sans" font-size="12.5" font-weight="800" fill="#FDE68A">5. Sign-Off &amp; OIDC Apply</text>
+  <text x="1408" y="1014" text-anchor="middle" class="font-sans" font-size="11" fill="#CBD5E1">Named PR approval + exact artifact</text>
+  <text x="1408" y="1029" text-anchor="middle" class="font-sans" font-size="10.5" fill="#94A3B8">Least-privilege, secretless delivery</text>
+
+  <!-- Footer -->
+  <text x="40" y="1080" text-anchor="start" dominant-baseline="central" class="font-sans" font-size="11.5" font-weight="600" fill="#64748B">Nubenetes Visual Architecture Blueprint · AI-Assisted Infrastructure Governance (Bicep, Terraform/OpenTofu, Pulumi/CDK, Crossplane, CloudFormation)</text>
+  <text x="1560" y="1080" text-anchor="end" dominant-baseline="central" class="font-mono" font-size="11.5" font-weight="700" fill="#38BDF8">nubenetes.com/iac/</text>
+</svg>
