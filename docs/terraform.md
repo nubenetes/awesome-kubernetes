@@ -501,6 +501,7 @@ module "virtual_network" {
 
 - [medium.com/@mike_tyson_cloud: IT Automation: 10 Alternatives To Terraform](https://medium.com/@mike_tyson_cloud/it-automation-10-alternatives-to-terraform-286107def5ad)
 - [kvs-vishnu23.medium.com: Is AWS CDK better than Terraform?](https://kvs-vishnu23.medium.com/is-aws-cdk-better-than-terraform-85194e7a42cd)
+- **(2026)** [ops0-ai/oxid: Infrastructure as code engine for Terraform and OpenTofu configurations](https://github.com/ops0-ai/oxid) - Apache-2.0 Rust engine that runs existing Terraform and OpenTofu configurations by talking to providers directly over gRPC (tfplugin5/6, no terraform or tofu binary), with a versioned state row and lock per resource in SQLite or PostgreSQL so several pipelines or AI agents can apply concurrently, stale-plan refusal, run provenance (person, CI job or agent, plus `--reason`), read-only SQL over state and history, and OpenTelemetry traces over OTLP.
 
 ## Managing secrets in your Terraform code
   - **(2025)** [HashiCorp Terraform Language: Ephemeral Resources and Write-Only Arguments](https://developer.hashicorp.com/terraform/language/resources/ephemeral) 🌟 - Official specification for Terraform `ephemeral` blocks, ephemeral input/output variables, and provider `write-only` attributes (introduced in Terraform 1.10–1.11), guaranteeing that short-lived credentials, tokens, and secrets never persist in `.tfstate` or plan artifacts.
