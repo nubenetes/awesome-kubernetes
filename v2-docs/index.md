@@ -149,46 +149,53 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 <div class="trending-section">
 <div class="trending-lane">
-<div class="trending-section__title">🔥 Trending Now — Cloud Native Intelligence <span class="trending-section__updated">Updated Dec 15, 2026</span></div>
+<div class="trending-section__title">🔥 Trending Now — Cloud Native Intelligence <span class="trending-section__updated">Updated Dec 21, 2026</span></div>
 <input type="checkbox" id="trend-expand-now" class="trending-toggle">
 <div class="trending-grid">
 <div class="trending-card">
-  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL <span class="trending-card__new">🆕 NEW</span></div>
+  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
   <div class="trending-card__category"><a href="/kubernetes-backup-migrations/">Data, Messaging &amp; Storage →</a></div>
   <div class="trending-card__title"><a href="https://github.com/velero-io/velero/releases/tag/v1.19.0">Velero v1.19.0</a></div>
   <div class="trending-card__meta">2026-12-13 · 10.4k★</div>
   <div class="trending-card__why">Velero v1.19.0 introduces native CSI Changed Block Tracking (CBT) and block-level incremental backups while deprecating legacy Restic paths.</div>
 </div>
 <div class="trending-card">
-  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL <span class="trending-card__new">🆕 NEW</span></div>
+  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
   <div class="trending-card__category"><a href="/kubernetes-networking/">Networking &amp; Service Mesh →</a></div>
   <div class="trending-card__title"><a href="https://github.com/cilium/cilium/releases/tag/1.21.0-pre.5">Cilium v1.21.0-pre.5: ClusterNetworkPolicy Default, ENA Express & Alpha Network QoS CRDs</a></div>
   <div class="trending-card__meta">2026-12-13 · 26k★</div>
   <div class="trending-card__why">Cilium 1.21 pre-release introduces native ClusterNetworkPolicy by default and important networking QoS and AWS ENA enhancements.</div>
 </div>
 <div class="trending-card">
-  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL <span class="trending-card__new">🆕 NEW</span></div>
+  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
+  <div class="trending-card__category"><a href="/kubernetes-operators-controllers/">Kubernetes &amp; Orchestration →</a></div>
+  <div class="trending-card__title"><a href="https://github.com/clastix/kamaji">clastix/kamaji: Build and operate Kubernetes at scale with Control-Plane-as-Pods</a></div>
+  <div class="trending-card__meta">2026-12-13 · 2.1k★</div>
+  <div class="trending-card__why">Kamaji transforms management clusters into high-density KaaS control plane factories by running tenant control planes as pods.</div>
+</div>
+<div class="trending-card">
+  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
   <div class="trending-card__category"><a href="/developerportals/">Platform Engineering &amp; DevEx →</a></div>
   <div class="trending-card__title"><a href="https://github.com/backstage/backstage/releases/tag/v1.57.0">Backstage v1.57.0: New Frontend System 1.0 & Router-Independent Navigation</a></div>
   <div class="trending-card__meta">2026-12-13 · 35k★</div>
   <div class="trending-card__why">Promotes the New Frontend System APIs to GA, establishing a major milestone for enterprise internal developer portals.</div>
 </div>
 <div class="trending-card">
-  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL <span class="trending-card__new">🆕 NEW</span></div>
+  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
   <div class="trending-card__category"><a href="/kubernetes-security/">Security &amp; Compliance →</a></div>
   <div class="trending-card__title"><a href="https://github.com/kyverno/kyverno/releases/tag/v1.20.0">Kyverno v1.20.0</a></div>
   <div class="trending-card__meta">2026-12-13 · 8.4k★</div>
   <div class="trending-card__why">Kyverno v1.20.0 introduces a major milestone unified CEL-only policy architecture and critical CVE remediation.</div>
 </div>
 <div class="trending-card">
-  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL <span class="trending-card__new">🆕 NEW</span></div>
+  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
   <div class="trending-card__category"><a href="/finops/">FinOps &amp; Cloud Cost →</a></div>
   <div class="trending-card__title"><a href="https://github.com/opencost/opencost/releases/tag/v1.121.5">OpenCost v1.121.5</a></div>
   <div class="trending-card__meta">2026-12-13 · 6.9k★</div>
   <div class="trending-card__why">CNCF OpenCost v1.121.5 delivers critical security patching for Kubernetes cost monitoring pipelines.</div>
 </div>
 <div class="trending-card">
-  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL <span class="trending-card__new">🆕 NEW</span></div>
+  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
   <div class="trending-card__category">Spain</div>
   <div class="trending-card__title"><a href="https://www.youtube.com/shorts/f4t9I7E9PNg">When Kubernetes Actually Saves 30–55%: Karpenter Spot, KEDA & OpenCost</a></div>
   <div class="trending-card__meta">2026-12-09 · 🌟🌟🌟🌟🌟</div>
@@ -208,7 +215,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <div class="trending-card__meta">2026-12-06 · 🌟🌟🌟</div>
   <div class="trending-card__why">Demonstrates enterprise-scale migration from legacy VMware vSphere to KubeVirt across thousands of VMs, validating cloud-native virtualization at scale.</div>
 </div>
-<div class="trending-card">
+<div class="trending-card trending-card--extra">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
   <div class="trending-card__category"><a href="/cicd-kubernetes-plugins/">Europe →</a></div>
   <div class="trending-card__title"><a href="https://www.vshn.ch/en/blog/vshn-at-taloscon-2026-why-we-started-all-over">VSHN at TalosCon 2026: Why we started all over</a></div>
@@ -251,18 +258,11 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <div class="trending-card__why">SoftBank's deployment of Blackwell/GB200 AI factories and distributed AI-RAN compute nodes fundamentally reshapes sovereign telco-cloud infrastructure across Japan.</div>
 </div>
 <div class="trending-card trending-card--extra">
-  <div class="trending-card__impact trending-card__impact--high">🟡 HIGH <span class="trending-card__new">🆕 NEW</span></div>
+  <div class="trending-card__impact trending-card__impact--high">🟡 HIGH</div>
   <div class="trending-card__category"><a href="/cloud-arch-diagrams/">Architecture &amp; Microservices →</a></div>
   <div class="trending-card__title"><a href="https://github.com/Agents365-ai/drawio-skill">drawio-skill: AI Agent Skill for Editable and CI-Tested Architecture Diagrams</a></div>
   <div class="trending-card__meta">2026-12-13 · 11.3k★</div>
-  <div class="trending-card__why">Provides an AI agent skill and MCP server to automatically generate CI-tested architecture diagrams from code and IaC.</div>
-</div>
-<div class="trending-card trending-card--extra">
-  <div class="trending-card__impact trending-card__impact--high">🟡 HIGH <span class="trending-card__new">🆕 NEW</span></div>
-  <div class="trending-card__category"><a href="/kubernetes-operators-controllers/">Kubernetes &amp; Orchestration →</a></div>
-  <div class="trending-card__title"><a href="https://github.com/clastix/kamaji">clastix/kamaji: Build and operate Kubernetes at scale with Control-Plane-as-Pods</a></div>
-  <div class="trending-card__meta">2026-12-13 · 2.1k★</div>
-  <div class="trending-card__why">Kamaji redefines Kubernetes-as-a-Service density by running control planes as lightweight pods.</div>
+  <div class="trending-card__why">Enables AI agents to automatically convert source code, Terraform, and Kubernetes configs into layout-preserving, CI-tested architecture diagrams.</div>
 </div>
 </div>
 <label for="trend-expand-now" class="trending-showmore"><span class="trending-showmore__more">▼ Show 7 more</span><span class="trending-showmore__less">▲ Show less</span></label>
@@ -301,10 +301,10 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 <div class="trending-card">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
-  <div class="trending-card__category"><a href="/kubernetes-tools/">Kubernetes &amp; Orchestration →</a></div>
-  <div class="trending-card__title"><a href="https://github.com/karmada-io/karmada">Karmada</a></div>
-  <div class="trending-card__meta">2026-11-05 · 5.8k★</div>
-  <div class="trending-card__why">Karmada provides a powerful Kubernetes-native multi-cluster federation engine for cross-cloud orchestration.</div>
+  <div class="trending-card__category"><a href="/kubernetes-autoscaling/">Kubernetes &amp; Orchestration →</a></div>
+  <div class="trending-card__title"><a href="https://github.com/kubernetes/autoscaler/tree/master/cluster-autoscaler">kubernetes: Kubernetes Cluster Autoscaler</a></div>
+  <div class="trending-card__meta">2026-11-05 · 9k★</div>
+  <div class="trending-card__why">Cluster Autoscaler remains the vital core component for dynamically managing cloud infrastructure based on workloads.</div>
 </div>
 <div class="trending-card">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
@@ -339,21 +339,21 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <div class="trending-card__category"><a href="/linux/">Linux &amp; System Foundations →</a></div>
   <div class="trending-card__title"><a href="https://github.com/imthenachoman/How-To-Secure-A-Linux-Server">How-To Secure A Linux Server</a></div>
   <div class="trending-card__meta">2026-09-07 · 32k★</div>
-  <div class="trending-card__why">Essential comprehensive guide for hardening enterprise Linux server configurations and SSH daemons.</div>
+  <div class="trending-card__why">Provides essential, enterprise-grade hardening configurations for Linux servers underlying cloud-native infrastructure.</div>
 </div>
 <div class="trending-card trending-card--extra">
   <div class="trending-card__impact trending-card__impact--high">🟡 HIGH</div>
-  <div class="trending-card__category"><a href="/devsecops/">Security &amp; Compliance →</a></div>
-  <div class="trending-card__title"><a href="https://github.com/hashicorp/vault">hashicorp/vault</a></div>
-  <div class="trending-card__meta">2026-11-01 · 36.5k★</div>
-  <div class="trending-card__why">HashiCorp Vault remains the cornerstone of enterprise Zero Trust architectures and dynamic credential brokering.</div>
+  <div class="trending-card__category"><a href="/cloud-arch-diagrams/">Architecture &amp; Microservices →</a></div>
+  <div class="trending-card__title"><a href="https://github.com/mingrammer/diagrams">mingrammer/diagrams</a></div>
+  <div class="trending-card__meta">2026-11-02 · 42.8k★</div>
+  <div class="trending-card__why">Allows engineers to programmatically define multi-cloud infrastructure diagrams directly as Python code, improving architecture documentation.</div>
 </div>
 <div class="trending-card trending-card--extra">
   <div class="trending-card__impact trending-card__impact--high">🟡 HIGH</div>
-  <div class="trending-card__category"><a href="/openshift/">OpenShift / Red Hat →</a></div>
-  <div class="trending-card__title"><a href="https://github.com/llm-d/llm-d">llm-d (Kubernetes-Native Distributed LLM Inference)</a></div>
-  <div class="trending-card__meta">2026-11-05 · 5.2k★</div>
-  <div class="trending-card__why">Introduces a Kubernetes-native distributed LLM inference framework co-engineered by Red Hat and partners for efficient scaling.</div>
+  <div class="trending-card__category"><a href="/kubernetes-security/">Security &amp; Compliance →</a></div>
+  <div class="trending-card__title"><a href="https://github.com/kubescape/kubescape">kubescape</a></div>
+  <div class="trending-card__meta">2026-11-05 · 11.8k★</div>
+  <div class="trending-card__why">Kubescape provides continuous multi-framework configuration scanning and vulnerability management for Kubernetes.</div>
 </div>
 </div>
 <label for="trend-expand-rising" class="trending-showmore"><span class="trending-showmore__more">▼ Show 6 more</span><span class="trending-showmore__less">▲ Show less</span></label>
