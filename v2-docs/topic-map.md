@@ -19,7 +19,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <div class="topic-heatmap__cells">
 <a class="topic-heatcell th-6" href="/ai-agents-mcp/" title="AI Agents & MCP — 556 resources"><span class="topic-heatcell__name">AI Agents & MCP</span><span class="topic-heatcell__n">556</span></a>
 <a class="topic-heatcell th-5" href="/mlops/" title="MLOps — 153 resources"><span class="topic-heatcell__name">MLOps</span><span class="topic-heatcell__n">153</span></a>
-<a class="topic-heatcell th-5" href="/ai/" title="AI — 126 resources"><span class="topic-heatcell__name">AI</span><span class="topic-heatcell__n">126</span></a>
+<a class="topic-heatcell th-5" href="/ai/" title="AI — 127 resources"><span class="topic-heatcell__name">AI</span><span class="topic-heatcell__n">127</span></a>
 <a class="topic-heatcell th-4" href="/ai-rag-okf/" title="AI RAG & OKF — 63 resources"><span class="topic-heatcell__name">AI RAG & OKF</span><span class="topic-heatcell__n">63</span></a>
 <a class="topic-heatcell th-4" href="/ai-eng-infra-cloud/" title="AI Engineering: Cloud & Kubernetes — 54 resources"><span class="topic-heatcell__name">AI Engineering: Cloud & Kubernetes</span><span class="topic-heatcell__n">54</span></a>
 <a class="topic-heatcell th-3" href="/chatgpt/" title="ChatGPT — 34 resources"><span class="topic-heatcell__name">ChatGPT</span><span class="topic-heatcell__n">34</span></a>
@@ -271,7 +271,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 - **[AI Engineering: Evals & Observability](./ai-eng-prod-evals.md)** <span class="topic-count">32</span>
 - **[AI Engineering Roadmap](./ai-engineering.md)** <span class="topic-count">10</span>
 - **[AI RAG & OKF](./ai-rag-okf.md)** <span class="topic-count">63</span>
-- **[AI](./ai.md)** <span class="topic-count">126</span>
+- **[AI](./ai.md)** <span class="topic-count">127</span>
 - **[ChatGPT](./chatgpt.md)** <span class="topic-count">34</span>
 - **[Enterprise AI Platforms](./enterprise-ai-platforms.md)** <span class="topic-count">31</span>
 - **[MLOps](./mlops.md)** <span class="topic-count">153</span>

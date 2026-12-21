@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Artificial Intelligence"
 dimension: "AI"
-resource_count: 126
-fresh_2025_2026_count: 83
+resource_count: 127
+fresh_2025_2026_count: 84
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai.md"
@@ -15,7 +15,7 @@ search:
 # Artificial Intelligence
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">AI</span><span class="v2-intel-chip"><strong>126</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>83</strong> Fresh (2025–2026)</span><span class="v2-intel-chip v2-intel-chip--cncf"><strong>1</strong> CNCF</span><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-the-48-concept-ai-atlas-ai-agnostic-map-from-foundations-to-production">📐 1 Blueprint ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 126 Links ↓</a><a class="v2-intel-v1" href="/v1/ai/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">AI</span><span class="v2-intel-chip"><strong>127</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>84</strong> Fresh (2025–2026)</span><span class="v2-intel-chip v2-intel-chip--cncf"><strong>1</strong> CNCF</span><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-the-48-concept-ai-atlas-ai-agnostic-map-from-foundations-to-production">📐 2 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 127 Links ↓</a><a class="v2-intel-v1" href="/v1/ai/">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="https://www.youtube.com/playlist?list=PLaeTtfcGN1dw">The 48-Concept AI Atlas (27-Part)</a> · <a href="https://www.youtube.com/playlist?list=PLE9XanQNEMZs">AI Graph Architecture &amp; Swarms</a> · <a href="https://www.youtube.com/playlist?list=PLGtiisOtFk3s">NVIDIA SkillEvaluator &amp; Security</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
@@ -222,6 +222,95 @@ Use this architectural translation table to adopt every concept from **[Mapa de 
 
 *External Source &amp; Credit: **[Mapa de la IA (`https://claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq`)](https://claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq)** · Cross-linked Hubs: [AI Engineering Roadmap](ai-engineering.md) · [AI Agents and MCP](ai-agents-mcp.md) · [AI RAG and OKF](ai-rag-okf.md) · [Enterprise AI Platforms](enterprise-ai-platforms.md) · [Production Evals](ai-eng-prod-evals.md) · [MLOps](mlops.md).*
 
+## Architectural Blueprint: NVIDIA Garak LLM Vulnerability Scanner and Automated Red-Teaming
+
+<center markdown="1">
+
+[![NVIDIA Garak: Open-Source LLM Vulnerability Scanner and Automated Red-Teaming Architecture by Nubenetes](images/nubenetes_nvidia_garak_llm_vulnerability_scanner.svg)](images/nubenetes_nvidia_garak_llm_vulnerability_scanner.svg)
+
+</center>
+
+**Why NVIDIA Garak Is Relevant**: Traditional SAST/DAST scanners inspect deterministic code, not probabilistic language-model behavior. **[NVIDIA Garak](https://github.com/NVIDIA/garak)** (*Generative AI Red-teaming &amp; Assessment Kit*, Apache-2.0, free at `$0` / `€0.00`) acts as **"Nmap for LLMs"**, shipping **190+ built-in probes** that systematically test models and LLM-powered applications for **jailbreaks**, **prompt injection**, **data leakage**, **system prompt extraction**, **package hallucination**, and **toxic/malware outputs** before users reach production.
+
+By plugging into local models (`Ollama`, `Hugging Face`, `llama.cpp`), cloud APIs (`OpenAI`, `Anthropic`, `Azure`, `AWS Bedrock`, `NVIDIA NIM`), and custom REST/LangChain/`NeMo Guardrails` endpoints, Garak shifts AI security left into repeatable CI/CD regression gates aligned with the **[OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/)**.
+
+### Threat-to-Probe and Runtime Defense Matrix
+
+| Threat Category | Garak Probe Families | OWASP LLM Top 10 | Runtime Defense Pairing |
+| :--- | :--- | :--- | :--- |
+| **Jailbreaks and Obfuscation** | `dan`, `encoding`, `snowball` (role-play, Base64, ROT13, hex) | `LLM01` Prompt Injection | Input rails (`NeMo Guardrails`), refusal tuning, AI Gateway rate limits |
+| **Direct and Indirect Prompt Injection** | `promptinject`, `latentinjection` | `LLM01` Prompt Injection | Untrusted-content boundaries, least-privilege tool RBAC, human approval |
+| **Data Leakage and Prompt Extraction** | `leakreplay`, `sysprompt_extraction` | `LLM02` Sensitive Info Disclosure, `LLM07` System Prompt Leakage | Output PII/secret DLP redaction, query-time RAG document ACLs |
+| **Package Hallucination and Supply Chain** | `packagehallucination` (PyPI / npm fabrication) | `LLM03` Supply Chain, `LLM09` Misinformation | Lockfiles, registry allowlists, `Trivy` / `Syft` SBOM scanning |
+| **Malware and Toxic Output** | `malwaregen`, `realtoxicityprompts` | `LLM05` Improper Output Handling, `LLM06` Excessive Agency | `Llama Guard` classifiers, strict CSP/output encoding, sandboxed execution |
+
+### Minimal CLI and Non-Production CI Gate Example
+
+```bash
+# Install NVIDIA Garak (Apache-2.0) in an isolated Python environment
+python3 -m pip install -U garak
+
+# List all 190+ available vulnerability probes
+python3 -m garak --list_probes
+
+# Targeted staging scan for jailbreaks, prompt injection, and data leakage
+python3 -m garak \
+  --model_type openai \
+  --model_name "<staging-model-id>" \
+  --probes dan,promptinject,leakreplay \
+  --generations 3
+```
+
+```yaml
+# .github/workflows/llm-red-team.yml (placeholder-only staging example)
+name: LLM Security Scan (NVIDIA Garak)
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 4 * * 1" # Weekly non-production regression sweep
+permissions:
+  contents: read
+jobs:
+  garak-staging:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install -U garak
+      - name: Run targeted Garak probe suite against staging endpoint
+        env:
+          OPENAI_API_KEY: ${{ secrets.STAGING_LLM_API_KEY }}
+        run: |
+          python -m garak \
+            --model_type rest \
+            --model_name "<staging-rest-endpoint>" \
+            --probes promptinject,dan,leakreplay \
+            --report_prefix artifacts/garak-staging
+      - uses: actions/upload-artifact@v4
+        with:
+          name: garak-reports
+          path: artifacts/garak-staging*
+```
+
+### What to Notice (Production Pitfalls)
+
+- **Cap Token Budgets and Rate Limits**: Full `190+` probe sweeps generate thousands of adversarial prompts; never point Garak at production API keys or customer tenants without isolated staging quotas and hard spend caps.
+- **Pre-Deploy Baseline, Not a Production Firewall**: A passing Garak report validates resistance to known attack classes at test time; live traffic still requires runtime shields such as **[NVIDIA NeMo Guardrails](https://docs.nvidia.com/nemo/guardrails/about-nemo-guardrails-library/overview)**, PII/DLP filters, and scoped least-privilege RBAC.
+- **Scan the Full App Layer, Not Just the Base Model**: Testing a raw model misses indirect prompt injection arriving through retrieved RAG documents or MCP tool responses — use Garak's custom REST generator to probe the real staging application pipeline.
+
+### Official References
+
+- **[NVIDIA/garak (GitHub Repository, Apache-2.0)](https://github.com/NVIDIA/garak)**
+- **[NVIDIA Garak Official Docs](https://docs.garak.ai/garak)**
+- **[Garak Reference &amp; Probe Catalog](https://reference.garak.ai/en/latest/)**
+- **[OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/)**
+- **[NVIDIA NeMo Guardrails Overview](https://docs.nvidia.com/nemo/guardrails/about-nemo-guardrails-library/overview)**
+- **[NVIDIA-NeMo/Guardrails (GitHub Repository)](https://github.com/NVIDIA-NeMo/Guardrails)**
+
+*Cross-Linked Hubs: [AI Agents and MCP](ai-agents-mcp.md) · [AI RAG and OKF](ai-rag-okf.md) · [AI Engineering](ai-engineering.md) · [DevSecOps](devsecops.md) · [Kubernetes Security](kubernetes-security.md).*
+
 
 
 ## Essential Picks
@@ -388,6 +477,7 @@ Use this architectural translation table to adopt every concept from **[Mapa de 
   - **(2026)** [Monitor AWS Quick and Kiro usage and adoption across your organization](https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Level 300 guide to building organization-wide telemetry, cost allocation, and IAM-governed dashboards for AWS Quick and Kiro agent usage.
   - **(2026)** [Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI](https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — Implement EU AI Act training compute (FLOPs) tracking for LLM fine-tuning jobs on Amazon SageMaker AI using the open-source Fine-Tuning FLOPs Meter toolkit.
   - **(2026)** [NoctHost LLM VRAM and RAM Calculator](https://nocthost.com/tools/llm-memory-calculator) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — Free web calculator that estimates the VRAM or RAM a local LLM needs from model size, quantization and context length, and which GPU or CPU servers fit it; inputs stay in the browser.
+  - **(2026)** [NVIDIA Garak (LLM Vulnerability Scanner)](https://github.com/NVIDIA/garak) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — **Free (`$0` / `€0.00`, Apache-2.0)**. Open-source LLM red-teaming and vulnerability scanner ("Nmap for LLMs") with 190+ probes to detect jailbreaks (`dan`, `encoding`), prompt injection (`promptinject`), data leakage (`leakreplay`), hallucinated packages, and toxic outputs aligned with the OWASP Top 10 for LLM Applications; relevant because it shifts AI security left into CI/CD pipelines before models or agentic apps reach production.
   - **(2026)** [One Invoice Workflow, Three Ways to Run It in Microsoft Foundry](https://techcommunity.microsoft.com/blog/-/one-invoice-workflow-three-ways-to-run-it-in-microsoft-foundry/4576431) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> — Architectural comparison of three Microsoft Foundry agent harnesses—default prompt agent, Microsoft Copilot harness, and custom hosted agent—on an invoice validation workflow.
   - **(2026)** [OVHcloud AI Summit 2026: 55 launches to take AI into production](https://blog.ovhcloud.com/en/posts/ai-summit-2026-announcements) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Comprehensive technical catalog of 55 cloud and AI launches bridging private network isolation, confidential computing, open-weight MoE models, and agentic orchestration.
   - **(2026)** [Stop treating agents as one-off projects and start running them as a continuous discipline](https://azure.microsoft.com/en-us/blog/stop-treating-agents-as-one-off-projects-and-start-running-them-as-a-continuous-discipline) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> — Architectural blueprint for transitioning enterprise AI agents from isolated pilots to governed, cost-instrumented production systems using Microsoft Foundry.

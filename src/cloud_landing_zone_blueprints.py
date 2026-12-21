@@ -2595,6 +2595,95 @@ Use this architectural translation table to adopt every concept from **[Mapa de 
 | **Serverless and Managed Agent Runtime (`Srv`, `K8s`)** | Direct Anthropic API, [Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/what-is-bedrock.html), [Vertex AI](https://cloud.google.com/vertex-ai/docs) | [Azure AI Foundry](https://learn.microsoft.com/en-us/azure/ai-foundry/what-is-azure-ai-foundry) &amp; [ACA](https://learn.microsoft.com/en-us/azure/container-apps/overview); Vertex Agent Engine | [Google Cloud Run](https://cloud.google.com/run/docs), [AWS Fargate](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/AWS_Fargate.html), [AKS](https://learn.microsoft.com/en-us/azure/aks/what-is-aks) / [EKS](https://docs.aws.amazon.com/eks/latest/userguide/what-is-eks.html) / [GKE](https://cloud.google.com/kubernetes-engine/docs) / [OpenShift AI](https://www.redhat.com/en/technologies/cloud-computing/openshift/openshift-ai) |
 
 *External Source &amp; Credit: **[Mapa de la IA (`https://claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq`)](https://claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq)** · Cross-linked Hubs: [AI Engineering Roadmap](ai-engineering.md) · [AI Agents and MCP](ai-agents-mcp.md) · [AI RAG and OKF](ai-rag-okf.md) · [Enterprise AI Platforms](enterprise-ai-platforms.md) · [Production Evals](ai-eng-prod-evals.md) · [MLOps](mlops.md).*
+
+## Architectural Blueprint: NVIDIA Garak LLM Vulnerability Scanner and Automated Red-Teaming
+
+<center markdown="1">
+
+[![NVIDIA Garak: Open-Source LLM Vulnerability Scanner and Automated Red-Teaming Architecture by Nubenetes](images/nubenetes_nvidia_garak_llm_vulnerability_scanner.svg)](images/nubenetes_nvidia_garak_llm_vulnerability_scanner.svg)
+
+</center>
+
+**Why NVIDIA Garak Is Relevant**: Traditional SAST/DAST scanners inspect deterministic code, not probabilistic language-model behavior. **[NVIDIA Garak](https://github.com/NVIDIA/garak)** (*Generative AI Red-teaming &amp; Assessment Kit*, Apache-2.0, free at `$0` / `€0.00`) acts as **"Nmap for LLMs"**, shipping **190+ built-in probes** that systematically test models and LLM-powered applications for **jailbreaks**, **prompt injection**, **data leakage**, **system prompt extraction**, **package hallucination**, and **toxic/malware outputs** before users reach production.
+
+By plugging into local models (`Ollama`, `Hugging Face`, `llama.cpp`), cloud APIs (`OpenAI`, `Anthropic`, `Azure`, `AWS Bedrock`, `NVIDIA NIM`), and custom REST/LangChain/`NeMo Guardrails` endpoints, Garak shifts AI security left into repeatable CI/CD regression gates aligned with the **[OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/)**.
+
+### Threat-to-Probe and Runtime Defense Matrix
+
+| Threat Category | Garak Probe Families | OWASP LLM Top 10 | Runtime Defense Pairing |
+| :--- | :--- | :--- | :--- |
+| **Jailbreaks and Obfuscation** | `dan`, `encoding`, `snowball` (role-play, Base64, ROT13, hex) | `LLM01` Prompt Injection | Input rails (`NeMo Guardrails`), refusal tuning, AI Gateway rate limits |
+| **Direct and Indirect Prompt Injection** | `promptinject`, `latentinjection` | `LLM01` Prompt Injection | Untrusted-content boundaries, least-privilege tool RBAC, human approval |
+| **Data Leakage and Prompt Extraction** | `leakreplay`, `sysprompt_extraction` | `LLM02` Sensitive Info Disclosure, `LLM07` System Prompt Leakage | Output PII/secret DLP redaction, query-time RAG document ACLs |
+| **Package Hallucination and Supply Chain** | `packagehallucination` (PyPI / npm fabrication) | `LLM03` Supply Chain, `LLM09` Misinformation | Lockfiles, registry allowlists, `Trivy` / `Syft` SBOM scanning |
+| **Malware and Toxic Output** | `malwaregen`, `realtoxicityprompts` | `LLM05` Improper Output Handling, `LLM06` Excessive Agency | `Llama Guard` classifiers, strict CSP/output encoding, sandboxed execution |
+
+### Minimal CLI and Non-Production CI Gate Example
+
+```bash
+# Install NVIDIA Garak (Apache-2.0) in an isolated Python environment
+python3 -m pip install -U garak
+
+# List all 190+ available vulnerability probes
+python3 -m garak --list_probes
+
+# Targeted staging scan for jailbreaks, prompt injection, and data leakage
+python3 -m garak \\
+  --model_type openai \\
+  --model_name "<staging-model-id>" \\
+  --probes dan,promptinject,leakreplay \\
+  --generations 3
+```
+
+```yaml
+# .github/workflows/llm-red-team.yml (placeholder-only staging example)
+name: LLM Security Scan (NVIDIA Garak)
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 4 * * 1" # Weekly non-production regression sweep
+permissions:
+  contents: read
+jobs:
+  garak-staging:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install -U garak
+      - name: Run targeted Garak probe suite against staging endpoint
+        env:
+          OPENAI_API_KEY: ${{ secrets.STAGING_LLM_API_KEY }}
+        run: |
+          python -m garak \\
+            --model_type rest \\
+            --model_name "<staging-rest-endpoint>" \\
+            --probes promptinject,dan,leakreplay \\
+            --report_prefix artifacts/garak-staging
+      - uses: actions/upload-artifact@v4
+        with:
+          name: garak-reports
+          path: artifacts/garak-staging*
+```
+
+### What to Notice (Production Pitfalls)
+
+- **Cap Token Budgets and Rate Limits**: Full `190+` probe sweeps generate thousands of adversarial prompts; never point Garak at production API keys or customer tenants without isolated staging quotas and hard spend caps.
+- **Pre-Deploy Baseline, Not a Production Firewall**: A passing Garak report validates resistance to known attack classes at test time; live traffic still requires runtime shields such as **[NVIDIA NeMo Guardrails](https://docs.nvidia.com/nemo/guardrails/about-nemo-guardrails-library/overview)**, PII/DLP filters, and scoped least-privilege RBAC.
+- **Scan the Full App Layer, Not Just the Base Model**: Testing a raw model misses indirect prompt injection arriving through retrieved RAG documents or MCP tool responses — use Garak's custom REST generator to probe the real staging application pipeline.
+
+### Official References
+
+- **[NVIDIA/garak (GitHub Repository, Apache-2.0)](https://github.com/NVIDIA/garak)**
+- **[NVIDIA Garak Official Docs](https://docs.garak.ai/garak)**
+- **[Garak Reference &amp; Probe Catalog](https://reference.garak.ai/en/latest/)**
+- **[OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/)**
+- **[NVIDIA NeMo Guardrails Overview](https://docs.nvidia.com/nemo/guardrails/about-nemo-guardrails-library/overview)**
+- **[NVIDIA-NeMo/Guardrails (GitHub Repository)](https://github.com/NVIDIA-NeMo/Guardrails)**
+
+*Cross-Linked Hubs: [AI Agents and MCP](ai-agents-mcp.md) · [AI RAG and OKF](ai-rag-okf.md) · [AI Engineering](ai-engineering.md) · [DevSecOps](devsecops.md) · [Kubernetes Security](kubernetes-security.md).*
 """,
     "project-management-methodology.md": """## Architectural Blueprint: Post-Scrum Methodologies and Role Evolution for AI-Agent Teams
 
