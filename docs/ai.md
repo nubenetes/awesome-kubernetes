@@ -39,6 +39,14 @@
 - **AI-Agnostic &amp; Cloud-Neutral**: Read the complete 48-concept breakdown, 10-step learning path, and **Claude/Anthropic vs. OpenAI/Gemini/Open-Weight &amp; Kubernetes** translation matrix in the **[V2 AI Concept Atlas Guide](/ai/#architectural-blueprint-the-48-concept-ai-atlas-ai-agnostic-map-from-foundations-to-production)** or explore the interactive **[`Mapa de la IA` (`#orq`)](https://claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq)**.
 - **Companion Video Masterclass &amp; Podcast (`@nubenetes`)**: Watch the **[27-Part AI Concept Atlas Playlist (1 Podcast + 6 Deep Dives + 20 Shorts)](https://www.youtube.com/playlist?list=PLaeTtfcGN1dw)** or listen to the **[26-Min Deep Dive Podcast](https://www.youtube.com/watch?v=9O1hM2fqfvI&list=PLBMAtCXWYfZA)**.
 
+<center markdown="1">
+
+[![NVIDIA Garak: Open-Source LLM Vulnerability Scanner and Automated Red-Teaming Architecture by Nubenetes](images/nubenetes_nvidia_garak_llm_vulnerability_scanner.svg)](images/nubenetes_nvidia_garak_llm_vulnerability_scanner.svg)
+
+</center>
+
+> **Architectural Blueprint — NVIDIA Garak (Open-Source LLM Vulnerability Scanner, 190+ Probes)**: Test AI applications for **jailbreaks**, **prompt injection**, **data leakage**, **package hallucination**, and **toxicity** before launch using **[NVIDIA Garak](https://github.com/NVIDIA/garak)** (`Apache-2.0`, free `$0` / `€0.00`). Explore the **[V2 NVIDIA Garak Threat-to-Probe Matrix, CLI and CI Gate YAML](/ai/#architectural-blueprint-nvidia-garak-llm-vulnerability-scanner-and-automated-red-teaming)** and **[Official Garak Docs](https://docs.garak.ai/garak)**.
+
   - **(2026)** [==AI for All: From Basics to GenAI Practice (NVIDIA Academy)==](https://www.nvidia.com/en-us/training/academy/course-detail/?id=course:15139849) 🌟 - **Free (`$0` / `€0.00`)**, `3h 19m`, Certificate. Active self-paced NVIDIA Academy flagship introducing AI fundamentals, generative models, Agentic AI, Physical AI, and AI factory compute stacks (replaces retired infographics listings with verified live access).
   - **(2026)** [Agentic AI Explained (NVIDIA DLI)](https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-39+V1) 🌟 - **Free (`$0` / `€0.00`)**, `1h`. Active 2026 NVIDIA DLI course superseding the retired *Generative AI Explained* module, explaining how autonomous agents perceive, reason, invoke tools, and act reliably.
   - **(2026)** [==NVDLI: Fundamentals of Deep Learning (Open-Source)==](https://github.com/NVDLI/fundamentals-of-deep-learning) 🌟 - **Free (`$0` / `€0.00`)**, Apache-2.0 / CC BY 4.0. Open-source NVIDIA DLI Jupyter curriculum (`★289`, Brev-ready) covering neural networks, CNNs, transfer learning, and Transformers — the maintained open successor to *Building A Brain in 10 Minutes*.
@@ -74,6 +82,7 @@
 - [aman.ai: Primers • Generative Pre-trained Transformer (GPT)](https://aman.ai/primers/ai/gpt)
 
 ## LLMOps
+  - **(2026)** [NVIDIA Garak (LLM Vulnerability Scanner)](https://github.com/NVIDIA/garak) 🌟 - **Free (`$0` / `€0.00`, Apache-2.0)**. Open-source LLM red-teaming and vulnerability scanner ("Nmap for LLMs") with 190+ probes to detect jailbreaks (`dan`, `encoding`), prompt injection (`promptinject`), data leakage (`leakreplay`), hallucinated packages, and toxic outputs aligned with the OWASP Top 10 for LLM Applications; relevant because it shifts AI security left into CI/CD pipelines before models or agentic apps reach production.
   - **(2026)** [NVDLI: Building LLM Applications With Prompt Engineering (Open-Source)](https://github.com/NVDLI/llm-applications-with-prompt-engineering) 🌟 - **Free (`$0` / `€0.00`)**. Open-source NVIDIA DLI hands-on workshop teaching LangChain structured outputs, tool calling, agent loops, and OpenAI-compatible NIM API workflows.
   - **(2026)** [==Hugging Face LLM Course==](https://huggingface.co/learn/llm-course/chapter1/1) 🌟 - **Free (`$0` / `€0.00`)**. Leading open-source course covering Transformers, tokenizers, fine-tuning (PEFT/LoRA), model evaluation, and Hub deployment — a stronger free alternative to `$90` (`~€82.80`) intro LLM courses.
   - **(2026)** [The Art of Compressing LLMs: Pruning, Distillation, and Quantization Demystified (`S-FX-24`)](https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-24+V1) - **`$90` (~`€82.80`)**, `8h`. Hands-on NVIDIA DLI lab teaching structured pruning, knowledge distillation, quantization, and inference benchmarking for production cost reduction.

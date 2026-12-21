@@ -12,14 +12,14 @@
     "v1_archive": "https://nubenetes.com/v1/"
   },
   "stats": {
-    "v1_total_inventory": 21868,
-    "v2_total_resources": 17671,
-    "v2_verified_online": 13502,
-    "v2_fresh_2025_2026": 4759,
-    "v2_deep_ai_summaries": 12571,
+    "v1_total_inventory": 21869,
+    "v2_total_resources": 17672,
+    "v2_verified_online": 13503,
+    "v2_fresh_2025_2026": 4760,
+    "v2_deep_ai_summaries": 12572,
     "v2_cncf_projects": 64,
     "v2_categories": 164,
-    "v2_architecture_blueprints": 77
+    "v2_architecture_blueprints": 78
   },
   "dimensions": [
     "AI",
@@ -710,8 +710,8 @@
       "v1_url": "https://nubenetes.com/v1/ai/",
       "api_url": "https://nubenetes.com/api/categories/ai.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai.md",
-      "resource_count": 126,
-      "fresh_2025_2026_count": 83,
+      "resource_count": 127,
+      "fresh_2025_2026_count": 84,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -719,8 +719,8 @@
         "[LLM]",
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
         "[GPU]",
+        "[ENTERPRISE-STABLE]",
         "[GUIDE]"
       ],
       "top_resources": [
