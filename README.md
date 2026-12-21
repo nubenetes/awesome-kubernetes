@@ -231,14 +231,14 @@ Additionally, as of May 2026, Nubenetes has reached the **Platinum Operational T
 ## 2. Repository Metrics and Evolution
 
 ### 2.1. The "Heart" of Nubenetes
-(Stats as of 2026-12-20)
+(Stats as of 2026-12-21)
 
 <!-- HEART_STATS_START -->
 | Metric | Value |
 | :--- | :--- |
-| **Total Technical Resources (Links)** | **21867+** |
+| **Total Technical Resources (Links)** | **21868+** |
 | **Specialized MD Pages** | **193** |
-| **Total Commits** | **8021+** |
+| **Total Commits** | **8025+** |
 | **Primary AI Engine** | **Google Gemini (Agentic)** |
 <!-- HEART_STATS_END -->
 
@@ -250,7 +250,7 @@ Top 10 categories by link volume in the exhaustive V1 archive.
 | :--- | :---: |
 | [Kubernetes](docs/kubernetes.md) | 1322 |
 | [Kubernetes Tools](docs/kubernetes-tools.md) | 854 |
-| [Terraform](docs/terraform.md) | 795 |
+| [Terraform](docs/terraform.md) | 796 |
 | [Azure](docs/azure.md) | 679 |
 | [Demos](docs/demos.md) | 623 |
 | [Git](docs/git.md) | 605 |
@@ -276,7 +276,7 @@ The growth of Nubenetes reflects the acceleration of the Cloud Native ecosystem.
 | 6 | 2023 | 30 | 123 | Maintenance & Refinement |
 | 7 | 2024 | 53 | 218 | Curation Strategy Pivot |
 | 8 | 2025 | 5 | 20 | Stability & Research Phase |
-| 9 | 2026 | 4462 | 18,428 | **Agentic AI Surge** (May 2026 Inception) |
+| 9 | 2026 | 4466 | 18,444 | **Agentic AI Surge** (May 2026 Inception) |
 <!-- ANNUAL_GROWTH_END -->
 
 <!-- ANNUAL_CHART_START -->
@@ -292,8 +292,8 @@ xychart-beta
     title "Nubenetes Annual Growth Metrics (2018–2026)"
     x-axis ["2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"]
     y-axis "Volume (Commits / Estimated New Refs)" 0 --> 19000
-    bar [1445, 586, 8449, 2193, 1660, 123, 218, 20, 18428]
-    bar [350, 142, 2046, 531, 402, 30, 53, 5, 4462]
+    bar [1445, 586, 8449, 2193, 1660, 123, 218, 20, 18444]
+    bar [350, 142, 2046, 531, 402, 30, 53, 5, 4466]
 ```
 <!-- ANNUAL_CHART_END -->
 
@@ -304,7 +304,7 @@ xychart-beta
 | 2026-04 | 25 | 103 | Active Curation |
 | 2026-05 | 2101 | 8,677 | **Agentic Inception (Gemini Era)** |
 | 2026-06 | 853 | 3,522 | Active Curation |
-| 2026-12 | 400 | 1,652 | Active Curation |
+| 2026-12 | 404 | 1,668 | Active Curation |
 | 2026-11 | 394 | 1,627 | Active Curation |
 | 2026-07 | 382 | 1,577 | Active Curation |
 | 2026-10 | 170 | 702 | Active Curation |
@@ -329,8 +329,8 @@ pie title Nubenetes Major Ecosystem Pillars
     "SRE, Observability and Platform Eng" : 1824
     "Developer Ecosystem and APIs" : 1660
     "AI, Agents, MCP and MLOps" : 1288
-    "Infra as Code and Config Mgmt" : 1285
-    "Security and DevSecOps" : 1058
+    "Infra as Code and Config Mgmt" : 1287
+    "Security and DevSecOps" : 1059
     "Data, Messaging and Storage" : 915
     "Networking and Service Mesh" : 772
     "FinOps, Agile and Career" : 752
@@ -348,8 +348,8 @@ pie title Nubenetes Major Ecosystem Pillars
 | **SRE, Observability and Platform Eng** | 1,824 | 8.2% | 13 | Monitoring, Prometheus, Grafana, K8s observability, SRE, DevOps, Developer Portals, Chaos Engineering, QA and TestOps |
 | **Developer Ecosystem and APIs** | 1,660 | 7.5% | 25 | Python, Go, Java and JVM tuning, JavaScript, .NET, REST/gRPC/OpenAPI, Postman, VS Code, Chrome DevTools |
 | **AI, Agents, MCP and MLOps** | 1,288 | 5.8% | 11 | AI Agents and MCP, AI Engineering 2026 Roadmap, RAG and OKF, Enterprise AI Platforms, LLM Evals, AI Infra, MLOps |
-| **Infra as Code and Config Mgmt** | 1,285 | 5.8% | 8 | Terraform/OpenTofu, Ansible, Crossplane, Pulumi, IaC patterns, Liquibase database migrations |
-| **Security and DevSecOps** | 1,058 | 4.8% | 5 | DevSecOps, Kubernetes security, Policy as Code (OPA/Kyverno), container and supply-chain security |
+| **Infra as Code and Config Mgmt** | 1,287 | 5.8% | 8 | Terraform/OpenTofu, Ansible, Crossplane, Pulumi, IaC patterns, Liquibase database migrations |
+| **Security and DevSecOps** | 1,059 | 4.8% | 5 | DevSecOps, Kubernetes security, Policy as Code (OPA/Kyverno), container and supply-chain security |
 | **Data, Messaging and Storage** | 915 | 4.1% | 6 | Relational databases, Crunchy Data PostgreSQL Operator, NoSQL, Kafka/NATS/RabbitMQ messaging, YAML |
 | **Networking and Service Mesh** | 772 | 3.5% | 7 | K8s CNI/eBPF/Gateway API networking, Istio, Service Mesh, Cloudflare, caching, reverse proxies and web servers |
 | **FinOps, Agile and Career** | 752 | 3.4% | 13 | Cloud FinOps, Agile/PM tooling, e-learning, interview preparation, recruitment, freelancing, remote engineering |
@@ -362,7 +362,7 @@ Reflecting Nubenetes' mission of global access while maintaining technical Engli
 <!-- SUB_ECO_CHART_START -->
 ```mermaid
 pie title Linguistic Diversity (Global Access)
-    "English" : 19680
+    "English" : 19681
     "Spanish" : 1312
     "French" : 218
     "Others" : 656

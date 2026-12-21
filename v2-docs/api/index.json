@@ -12,11 +12,11 @@
     "v1_archive": "https://nubenetes.com/v1/"
   },
   "stats": {
-    "v1_total_inventory": 21867,
-    "v2_total_resources": 17670,
-    "v2_verified_online": 13501,
-    "v2_fresh_2025_2026": 4758,
-    "v2_deep_ai_summaries": 12570,
+    "v1_total_inventory": 21868,
+    "v2_total_resources": 17671,
+    "v2_verified_online": 13502,
+    "v2_fresh_2025_2026": 4759,
+    "v2_deep_ai_summaries": 12571,
     "v2_cncf_projects": 64,
     "v2_categories": 164,
     "v2_architecture_blueprints": 77
@@ -4775,8 +4775,8 @@
       "v1_url": "https://nubenetes.com/v1/terraform/",
       "api_url": "https://nubenetes.com/api/categories/terraform.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/terraform.md",
-      "resource_count": 436,
-      "fresh_2025_2026_count": 115,
+      "resource_count": 437,
+      "fresh_2025_2026_count": 116,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",

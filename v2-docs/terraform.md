@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Hashicorp Terraform and Packer. Kubernetes Boilerplates"
 dimension: "Hardened Infrastructure"
-resource_count: 436
-fresh_2025_2026_count: 115
+resource_count: 437
+fresh_2025_2026_count: 116
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/terraform.md"
@@ -15,7 +15,7 @@ search:
 # Hashicorp Terraform and Packer. Kubernetes Boilerplates
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Hardened Infrastructure</span><span class="v2-intel-chip"><strong>436</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>115</strong> Fresh (2025–2026)</span><span class="v2-intel-chip v2-intel-chip--cncf"><strong>2</strong> CNCF</span><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-avm-terraform-and-github-actions-for-azure">📐 3 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 436 Links ↓</a><a class="v2-intel-v1" href="/v1/terraform/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Hardened Infrastructure</span><span class="v2-intel-chip"><strong>437</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>116</strong> Fresh (2025–2026)</span><span class="v2-intel-chip v2-intel-chip--cncf"><strong>2</strong> CNCF</span><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-avm-terraform-and-github-actions-for-azure">📐 3 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 437 Links ↓</a><a class="v2-intel-v1" href="/v1/terraform/">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="https://www.youtube.com/playlist?list=PLVaF5eQPP4Uc">Terraform &amp; Azure DevOps (26-Part)</a> · <a href="https://www.youtube.com/playlist?list=PLNKD2Ya-t0zM">Azure Verified Modules (AVM) Labs</a> · <a href="https://www.youtube.com/playlist?list=PLC-ZWbf-4aBg">Azure Naming Tool v5 &amp; CAF</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
@@ -1055,6 +1055,9 @@ terraform {
 ### Terraform Providers (2)
 
   - **(2024)** [awscc](https://registry.terraform.io/providers/hashicorp/awscc/latest) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — The AWS Cloud Control (AWSCC) provider is co-engineered to interface directly with the AWS Cloud Control API, ensuring rapid updates for newly released services. By mapping directly to CloudFormation schemas, it eliminates typical developer waiting cycles associated with the standard legacy provider.
+## Alternatives To Terraform
+
+  - **(2026)** [ops0-ai/oxid: Infrastructure as code engine for Terraform and OpenTofu configurations](https://github.com/ops0-ai/oxid) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Apache-2.0 Rust engine that runs existing Terraform and OpenTofu configurations by talking to providers directly over gRPC (tfplugin5/6, no terraform or tofu binary), with a versioned state row and lock per resource in SQLite or PostgreSQL so several pipelines or AI agents can apply concurrently, stale-plan refusal, run provenance (person, CI job or agent, plus `--reason`), read-only SQL over state and history, and OpenTelemetry traces over OTLP.
 ## Gruntwork Terragrunt
 
   - **(2026)** [Terragrunt v1.2.4](https://github.com/gruntwork-io/terragrunt/releases/tag/v1.2.4) <span class='md-tag md-tag--info'>⭐ 10k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-12-12'>🟢 2026-12</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Latest Gruntwork Terragrunt release expanding configuration tips, validation, offline caching, Azure auth, and OpenTofu/Terraform compatibility.

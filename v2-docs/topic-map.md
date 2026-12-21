@@ -86,7 +86,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <div class="topic-heatmap__row">
 <div class="topic-heatmap__dim">Hardened Infrastructure</div>
 <div class="topic-heatmap__cells">
-<a class="topic-heatcell th-6" href="/terraform/" title="Terraform — 436 resources"><span class="topic-heatcell__name">Terraform</span><span class="topic-heatcell__n">436</span></a>
+<a class="topic-heatcell th-6" href="/terraform/" title="Terraform — 437 resources"><span class="topic-heatcell__name">Terraform</span><span class="topic-heatcell__n">437</span></a>
 <a class="topic-heatcell th-5" href="/devsecops/" title="DevSecOps — 365 resources"><span class="topic-heatcell__name">DevSecOps</span><span class="topic-heatcell__n">365</span></a>
 <a class="topic-heatcell th-5" href="/kubernetes-security/" title="Kubernetes Security — 209 resources"><span class="topic-heatcell__name">Kubernetes Security</span><span class="topic-heatcell__n">209</span></a>
 <a class="topic-heatcell th-5" href="/ansible/" title="Ansible — 193 resources"><span class="topic-heatcell__name">Ansible</span><span class="topic-heatcell__n">193</span></a>
@@ -348,7 +348,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 - **[Liquibase](./liquibase.md)** <span class="topic-count">11</span>
 - **[Pulumi](./pulumi.md)** <span class="topic-count">21</span>
 - **[Security as Code](./securityascode.md)** <span class="topic-count">70</span>
-- **[Terraform](./terraform.md)** <span class="topic-count">436</span>
+- **[Terraform](./terraform.md)** <span class="topic-count">437</span>
 
 </section>
 
