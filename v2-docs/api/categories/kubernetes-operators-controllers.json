@@ -425,19 +425,6 @@
       "summary": "Automates heavy performance testing (e.g., FIO, uperf) within active clusters. It deploys targets, isolates benchmark metrics, and exports execution data to visualization layers."
     },
     {
-      "title": "registry-creds",
-      "url": "https://github.com/alexellis/registry-creds",
-      "year": "2023",
-      "stars": 5,
-      "gh_stars": 350,
-      "gh_license": "MIT",
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Automatically syncs image pull credentials across diverse namespaces from registry platforms like ECR, GCR, and Docker Hub. It solves multi-tenant credential sharing securely without requiring manual duplications."
-    },
-    {
       "title": "K8Spin Operator 🌟",
       "url": "https://github.com/k8spin/k8spin-operator",
       "year": "2024",
@@ -540,6 +527,19 @@
         "[DE FACTO STANDARD]"
       ],
       "summary": "This controller coordinates database schema migration jobs relative to active deployment rollouts. By intercepting deployment events, it executes schema changes as blocking preparatory steps, ensuring application microservices only start up once target database structures align."
+    },
+    {
+      "title": "registry-creds",
+      "url": "https://github.com/alexellis/registry-creds",
+      "year": "2023",
+      "stars": 5,
+      "gh_stars": 350,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Automatically syncs image pull credentials across diverse namespaces from registry platforms like ECR, GCR, and Docker Hub. It solves multi-tenant credential sharing securely without requiring manual duplications."
     },
     {
       "title": "ckotzbauer/vulnerability-operator",

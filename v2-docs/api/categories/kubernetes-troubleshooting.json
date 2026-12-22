@@ -4,15 +4,15 @@
   "title": "Kubernetes Troubleshooting",
   "dimension": "The Container Stack",
   "url": "https://nubenetes.com/kubernetes-troubleshooting/",
-  "resource_count": 79,
-  "fresh_2025_2026_count": 9,
+  "resource_count": 80,
+  "fresh_2025_2026_count": 10,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[GUIDE]",
     "[DE FACTO STANDARD]",
     "[EBPF]",
-    "[ENTERPRISE-STABLE]",
     "[EMERGING]",
+    "[ENTERPRISE-STABLE]",
     "[LEGACY]",
     "[BATCH]"
   ],
@@ -145,6 +145,19 @@
         "[EMERGING]"
       ],
       "summary": "A specialized CLI tool for debugging running containers. Allows attaching ephemeral tooling environments into running, stripped-down containers (even without Kubernetes, working directly with Docker/containerd)."
+    },
+    {
+      "title": "labs.snowops.net: SnowOps Labs, practise Kubernetes troubleshooting on a local cluster",
+      "url": "https://labs.snowops.net",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "An open-source lab that injects reversible faults (CrashLoopBackOff, blocked DNS egress, OOMKilled, a Helm release stuck in pending-upgrade) into a local k3d cluster and checks your fix against the live cluster."
     },
     {
       "title": "github.com/replicatedhq/troubleshoot",
@@ -673,19 +686,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "An automated utility designed to capture and log state configuration, events, and logs instantly when a pod restarts, offering immediate post-mortem insights for ephemeral microservices."
-    },
-    {
-      "title": "komodor.com: Exit Codes In Containers & Kubernetes – The Complete Guide  🌟",
-      "url": "https://komodor.com/learn/exit-codes-in-containers-and-kubernetes-the-complete-guide",
-      "year": "2022",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "An industry-standard reference guide demystifying exit codes returned by failing containers, from common application errors (Exit Code 1) to system-level kills (Exit Code 137). It details how the container runtime and Linux kernel interact to generate these codes, providing a crucial diagnostic map for troubleshooting CrashLoopBackOffs. Understanding these codes is essential for automated root-cause analysis."
     }
   ]
 }

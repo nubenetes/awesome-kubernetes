@@ -169,7 +169,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <a class="topic-heatcell th-5" href="/kubernetes-operators-controllers/" title="Kubernetes Operators & Controllers — 139 resources"><span class="topic-heatcell__name">Kubernetes Operators & Controllers</span><span class="topic-heatcell__n">139</span></a>
 <a class="topic-heatcell th-4" href="/kubernetes-storage/" title="Kubernetes Storage — 85 resources"><span class="topic-heatcell__name">Kubernetes Storage</span><span class="topic-heatcell__n">85</span></a>
 <a class="topic-heatcell th-4" href="/kubernetes-based-devel/" title="Kubernetes Local Dev — 81 resources"><span class="topic-heatcell__name">Kubernetes Local Dev</span><span class="topic-heatcell__n">81</span></a>
-<a class="topic-heatcell th-4" href="/kubernetes-troubleshooting/" title="Kubernetes Troubleshooting — 79 resources"><span class="topic-heatcell__name">Kubernetes Troubleshooting</span><span class="topic-heatcell__n">79</span></a>
+<a class="topic-heatcell th-4" href="/kubernetes-troubleshooting/" title="Kubernetes Troubleshooting — 80 resources"><span class="topic-heatcell__name">Kubernetes Troubleshooting</span><span class="topic-heatcell__n">80</span></a>
 <a class="topic-heatcell th-4" href="/container-managers/" title="Container Managers — 78 resources"><span class="topic-heatcell__name">Container Managers</span><span class="topic-heatcell__n">78</span></a>
 <a class="topic-heatcell th-4" href="/kubernetes-monitoring/" title="Kubernetes Monitoring — 78 resources"><span class="topic-heatcell__name">Kubernetes Monitoring</span><span class="topic-heatcell__n">78</span></a>
 <a class="topic-heatcell th-4" href="/kubernetes-on-premise/" title="Kubernetes On Premise — 77 resources"><span class="topic-heatcell__name">Kubernetes On Premise</span><span class="topic-heatcell__n">77</span></a>
@@ -441,7 +441,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 - **[Kubernetes Operators & Controllers](./kubernetes-operators-controllers.md)** <span class="topic-count">139</span>
 - **[Kubernetes Releases](./kubernetes-releases.md)** <span class="topic-count">71</span>
 - **[Kubernetes Storage](./kubernetes-storage.md)** <span class="topic-count">85</span>
-- **[Kubernetes Troubleshooting](./kubernetes-troubleshooting.md)** <span class="topic-count">79</span>
+- **[Kubernetes Troubleshooting](./kubernetes-troubleshooting.md)** <span class="topic-count">80</span>
 - **[NoOps](./noops.md)** <span class="topic-count">7</span>
 - **[OCP 3](./ocp3.md)** <span class="topic-count">30</span>
 - **[OCP 4](./ocp4.md)** <span class="topic-count">194</span>

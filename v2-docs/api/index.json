@@ -12,11 +12,11 @@
     "v1_archive": "https://nubenetes.com/v1/"
   },
   "stats": {
-    "v1_total_inventory": 21869,
-    "v2_total_resources": 17672,
-    "v2_verified_online": 13503,
-    "v2_fresh_2025_2026": 4760,
-    "v2_deep_ai_summaries": 12572,
+    "v1_total_inventory": 21870,
+    "v2_total_resources": 17673,
+    "v2_verified_online": 13504,
+    "v2_fresh_2025_2026": 4761,
+    "v2_deep_ai_summaries": 12573,
     "v2_cncf_projects": 64,
     "v2_categories": 164,
     "v2_architecture_blueprints": 80
@@ -10242,16 +10242,16 @@
       "v1_url": "https://nubenetes.com/v1/kubernetes-troubleshooting/",
       "api_url": "https://nubenetes.com/api/categories/kubernetes-troubleshooting.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-troubleshooting.md",
-      "resource_count": 79,
-      "fresh_2025_2026_count": 9,
+      "resource_count": 80,
+      "fresh_2025_2026_count": 10,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[GUIDE]",
         "[DE FACTO STANDARD]",
         "[EBPF]",
-        "[ENTERPRISE-STABLE]",
         "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
         "[LEGACY]",
         "[BATCH]"
       ],

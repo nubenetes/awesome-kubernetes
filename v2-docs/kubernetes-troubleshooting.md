@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Kubernetes Troubleshooting"
 dimension: "The Container Stack"
-resource_count: 79
-fresh_2025_2026_count: 9
+resource_count: 80
+fresh_2025_2026_count: 10
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-troubleshooting.md"
@@ -15,7 +15,7 @@ search:
 # Kubernetes Troubleshooting
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">The Container Stack</span><span class="v2-intel-chip"><strong>79</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>9</strong> Fresh (2025–2026)</span><span class="v2-intel-chip v2-intel-chip--cncf"><strong>1</strong> CNCF</span><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-regulated-amazon-eks-aiops-troubleshooting-with-amazon-bedrock-agentcore">📐 2 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 79 Links ↓</a><a class="v2-intel-v1" href="/v1/kubernetes-troubleshooting/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">The Container Stack</span><span class="v2-intel-chip"><strong>80</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>10</strong> Fresh (2025–2026)</span><span class="v2-intel-chip v2-intel-chip--cncf"><strong>1</strong> CNCF</span><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-regulated-amazon-eks-aiops-troubleshooting-with-amazon-bedrock-agentcore">📐 2 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 80 Links ↓</a><a class="v2-intel-v1" href="/v1/kubernetes-troubleshooting/">📚 V1 Archive ↗</a></div>
 </div>
 
 ## Architectural Blueprint: Mapping Pod Failures Across the Kubernetes Pod Lifecycle
@@ -359,6 +359,7 @@ az aks mesh upgrade complete --resource-group rg-example --name aks-prod
 ## Introduction
 
   - [==itnext.io: Distroless Container Debugging on K8s/OpenShift==](https://itnext.io/distroless-container-debugging-on-k8s-openshift-e418fd66fdad) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — When people focusing more on the security of containers, distroless based images are frequently used to reduce the attack surface. In these images, the package manager, the non-dependent modules or libraries, even the shells are stripped off, only the app and its required dependencies are kept. For the statically linked executable, produced by golang for example, we can even use “scratch” as the base. The potential exploit of vulnerability is therefore greatly reduced. But, on the other hand, it is difficult to troubleshoot the application if even the shell is not available, leaving only the logs from the app. In this paper, we will explore different options to facilitate debugging by bringing back the shell.
+  - **(2026)** [labs.snowops.net: SnowOps Labs, practise Kubernetes troubleshooting on a local cluster](https://labs.snowops.net) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — An open-source lab that injects reversible faults (CrashLoopBackOff, blocked DNS egress, OOMKilled, a Helm release stuck in pending-upgrade) into a local k3d cluster and checks your fix against the live cluster.
   - [blog.devgenius.io: All You Need to Know about Debugging Kubernetes Cronjob](https://blog.devgenius.io/all-you-need-to-know-about-debugging-kubernetes-cronjob-61989a998513) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.devgenius.io: All You Need to Know about Debugging Kubernetes Cronjob covering Introduction in Kubernetes Troubleshooting (blog.devgenius.io).
   - [faun.pub: Troubleshooting Kubernetes nodes storage space shortage on Aliyun (Alibaba Cloud)](https://faun.pub/troubleshooting-kubernetes-nodes-storage-space-shortage-on-aliyun-alibaba-cloud-ac28230fe3d3) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for faun.pub: Troubleshooting Kubernetes nodes storage space shortage on Aliyun (Alibaba Cloud) covering Introduction in Kubernetes Troubleshooting (faun.pub).
   - [levelup.gitconnected.com: 5 tips for troubleshooting apps on Kubernetes](https://levelup.gitconnected.com/5-tips-for-troubleshooting-apps-on-kubernetes-835b6b539c24) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for levelup.gitconnected.com: 5 tips for troubleshooting apps on Kubernetes covering Introduction in Kubernetes Troubleshooting (levelup.gitconnected.com).

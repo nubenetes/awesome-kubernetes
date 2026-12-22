@@ -61,7 +61,7 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 <a class="v2-heat-tag v2-heat-2" href="#edge-ai" title="9 resources">Edge-Ai<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#edge-computing" title="5 resources">Edge-Computing<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#embeddings" title="4 resources">Embeddings<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-5" href="#emerging" title="953 resources">Emerging<span class="v2-heat-n">953</span></a>
+<a class="v2-heat-tag v2-heat-5" href="#emerging" title="955 resources">Emerging<span class="v2-heat-n">955</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#enterprise-ai" title="4 resources">Enterprise-Ai<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-5" href="#enterprise-stable" title="1369 resources">Enterprise-Stable<span class="v2-heat-n">1369</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#etcd" title="3 resources">Etcd<span class="v2-heat-n">3</span></a>
@@ -75,7 +75,7 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 <a class="v2-heat-tag v2-heat-1" href="#gitops" title="3 resources">GITOPS<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#governance" title="4 resources">Governance<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#gpt-6" title="7 resources">Gpt-6<span class="v2-heat-n">7</span></a>
-<a class="v2-heat-tag v2-heat-4" href="#gpu" title="411 resources">GPU<span class="v2-heat-n">411</span></a>
+<a class="v2-heat-tag v2-heat-4" href="#gpu" title="412 resources">GPU<span class="v2-heat-n">412</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#gpu-acceleration" title="4 resources">Gpu-Acceleration<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#gpu-optimization" title="3 resources">Gpu-Optimization<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#gpu-orchestration" title="3 resources">Gpu-Orchestration<span class="v2-heat-n">3</span></a>
@@ -92,7 +92,7 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 <a class="v2-heat-tag v2-heat-1" href="#knowledge-graph" title="3 resources">Knowledge-Graph<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-3" href="#kubernetes" title="36 resources">Kubernetes<span class="v2-heat-n">36</span></a>
 <a class="v2-heat-tag v2-heat-4" href="#legacy" title="676 resources">Legacy<span class="v2-heat-n">676</span></a>
-<a class="v2-heat-tag v2-heat-4" href="#llm" title="291 resources">LLM<span class="v2-heat-n">291</span></a>
+<a class="v2-heat-tag v2-heat-4" href="#llm" title="292 resources">LLM<span class="v2-heat-n">292</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#llm-ops" title="3 resources">Llm-Ops<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#llmops" title="6 resources">Llmops<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#lora" title="3 resources">Lora<span class="v2-heat-n">3</span></a>
@@ -166,7 +166,7 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 
 1. [De Facto Standard](#de-facto-standard) (1280 resources)
 1. [Enterprise-Stable](#enterprise-stable) (1369 resources)
-1. [Emerging](#emerging) (953 resources)
+1. [Emerging](#emerging) (955 resources)
 1. [Guide](#guide) (1254 resources)
 1. [Case Study](#case-study) (180 resources)
 1. [Community-Tool](#community-tool) (8224 resources)
@@ -175,7 +175,7 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 
 ### Technical Domains
 
-[GPU](#gpu) (411) · [MCP](#mcp) (314) · [LLM](#llm) (291) · [DRP-RESILIENCE](#drp-resilience) (267) · [SOVEREIGN-EU](#sovereign-eu) (205) · [Neocloud](#neocloud) (110) · [MLOPS](#mlops) (100) · [HYPERVISOR](#hypervisor) (95) · [CLOUD-AI](#cloud-ai) (94) · [EBPF](#ebpf) (84) · [Ai-Agents](#ai-agents) (83) · [AI](#ai) (58) · [IAC](#iac) (55) · [RAG](#rag) (49) · [Terraform](#terraform) (41) · [Kubernetes](#kubernetes) (36) · [Security](#security) (35) · [Azure](#azure) (27) · [Networking](#networking) (14) · [Robotics](#robotics) (13) · [Cuda](#cuda) (12) · [Moe](#moe) (12) · [Automation](#automation) (11) · [Finops](#finops) (11) · [SRE](#sre) (11) · [Ai-Platform](#ai-platform) (10) · [Evaluation](#evaluation) (10) · [Multimodal](#multimodal) (10) · [Edge-Ai](#edge-ai) (9) · [Hardware](#hardware) (9) · [Observability](#observability) (9) · [Serverless](#serverless) (9) · [Simulation](#simulation) (9) · [Storage](#storage) (9) · [Tensorrt](#tensorrt) (9) · [Architecture](#architecture) (8) · [Performance](#performance) (8) · [Ai-Infrastructure](#ai-infrastructure) (7) · [Gpt-6](#gpt-6) (7) · [OKF](#okf) (7) · [Pytorch](#pytorch) (7) · [Ai-Factory](#ai-factory) (6) · [Ai-Safety](#ai-safety) (6) · [AWS](#aws) (6) · [Ci-Cd](#ci-cd) (6) · [Data-Engineering](#data-engineering) (6) · [Hardware-Acceleration](#hardware-acceleration) (6) · [Llmops](#llmops) (6) · [Microservices](#microservices) (6) · [Tool-Calling](#tool-calling) (6) · [Benchmark](#benchmark) (5) · [Cicd](#cicd) (5) · [Computer-Vision](#computer-vision) (5) · [Digital-Twin](#digital-twin) (5) · [Edge-Computing](#edge-computing) (5) · [Fine-Tuning](#fine-tuning) (5) · [Foundation-Models](#foundation-models) (5) · [Open-Source](#open-source) (5) · [Open-Weights](#open-weights) (5) · [Optimization](#optimization) (5) · [Performance-Optimization](#performance-optimization) (5) · [Python](#python) (5) · [Resource-Management](#resource-management) (5) · [Rust](#rust) (5) · [Scheduling](#scheduling) (5) · [Aiops](#aiops) (4) · [API](#api) (4) · [Asr](#asr) (4) · [Autoscaling](#autoscaling) (4) · [Aws-Trainium](#aws-trainium) (4) · [Benchmarking](#benchmarking) (4) · [Case-Study](#case-study-2) (4) · [Cost-Optimization](#cost-optimization) (4) · [Data-Center](#data-center) (4) · [Devsecops](#devsecops) (4) · [Embeddings](#embeddings) (4) · [Enterprise-Ai](#enterprise-ai) (4) · [Git](#git) (4) · [Governance](#governance) (4) · [Gpu-Acceleration](#gpu-acceleration) (4) · [Headlamp](#headlamp) (4) · [Hpc](#hpc) (4) · [Infrastructure](#infrastructure) (4) · [Machine-Learning](#machine-learning) (4) · [Memory-Management](#memory-management) (4) · [Platform-Engineering](#platform-engineering) (4) · [Profiling](#profiling) (4) · [Reinforcement-Learning](#reinforcement-learning) (4) · [Tooling](#tooling) (4) · [Transformers](#transformers) (4) · [Ui](#ui) (4) · [Voice-Ai](#voice-ai) (4) · [Waf](#waf) (4) · [Workflow-Automation](#workflow-automation) (4) · [Ai-Driven-Defense](#ai-driven-defense) (3) · [Ai-Security](#ai-security) (3) · [Analytics](#analytics) (3) · [Code-Generation](#code-generation) (3) · [Compliance](#compliance) (3) · [Computer-Use](#computer-use) (3) · [Distributed-Training](#distributed-training) (3) · [Dra](#dra) (3) · [Etcd](#etcd) (3) · [Github-Actions](#github-actions) (3) · [GITOPS](#gitops) (3) · [Gpu-Optimization](#gpu-optimization) (3) · [Gpu-Orchestration](#gpu-orchestration) (3) · [Healthcare](#healthcare) (3) · [Inference-Optimization](#inference-optimization) (3) · [Knowledge-Graph](#knowledge-graph) (3) · [Llm-Ops](#llm-ops) (3) · [Lora](#lora) (3) · [Metrics](#metrics) (3) · [Multi-Cloud](#multi-cloud) (3) · [Nemotron](#nemotron) (3) · [Ocr](#ocr) (3) · [Open-Science](#open-science) (3) · [Openusd](#openusd) (3) · [Orchestration](#orchestration) (3) · [Quantization](#quantization) (3) · [Recommendation-Systems](#recommendation-systems) (3) · [Release](#release) (3) · [Research](#research) (3) · [Retail](#retail) (3) · [Service-Mesh](#service-mesh) (3) · [Slm](#slm) (3) · [Supply-Chain](#supply-chain) (3) · [Threat-Intelligence](#threat-intelligence) (3) · [Tts](#tts) (3) · [Vlm](#vlm) (3) · [Vulnerability-Management](#vulnerability-management) (3) · [Zero-Trust](#zero-trust) (3)
+[GPU](#gpu) (412) · [MCP](#mcp) (314) · [LLM](#llm) (292) · [DRP-RESILIENCE](#drp-resilience) (267) · [SOVEREIGN-EU](#sovereign-eu) (205) · [Neocloud](#neocloud) (110) · [MLOPS](#mlops) (100) · [HYPERVISOR](#hypervisor) (95) · [CLOUD-AI](#cloud-ai) (94) · [EBPF](#ebpf) (84) · [Ai-Agents](#ai-agents) (83) · [AI](#ai) (58) · [IAC](#iac) (55) · [RAG](#rag) (49) · [Terraform](#terraform) (41) · [Kubernetes](#kubernetes) (36) · [Security](#security) (35) · [Azure](#azure) (27) · [Networking](#networking) (14) · [Robotics](#robotics) (13) · [Cuda](#cuda) (12) · [Moe](#moe) (12) · [Automation](#automation) (11) · [Finops](#finops) (11) · [SRE](#sre) (11) · [Ai-Platform](#ai-platform) (10) · [Evaluation](#evaluation) (10) · [Multimodal](#multimodal) (10) · [Edge-Ai](#edge-ai) (9) · [Hardware](#hardware) (9) · [Observability](#observability) (9) · [Serverless](#serverless) (9) · [Simulation](#simulation) (9) · [Storage](#storage) (9) · [Tensorrt](#tensorrt) (9) · [Architecture](#architecture) (8) · [Performance](#performance) (8) · [Ai-Infrastructure](#ai-infrastructure) (7) · [Gpt-6](#gpt-6) (7) · [OKF](#okf) (7) · [Pytorch](#pytorch) (7) · [Ai-Factory](#ai-factory) (6) · [Ai-Safety](#ai-safety) (6) · [AWS](#aws) (6) · [Ci-Cd](#ci-cd) (6) · [Data-Engineering](#data-engineering) (6) · [Hardware-Acceleration](#hardware-acceleration) (6) · [Llmops](#llmops) (6) · [Microservices](#microservices) (6) · [Tool-Calling](#tool-calling) (6) · [Benchmark](#benchmark) (5) · [Cicd](#cicd) (5) · [Computer-Vision](#computer-vision) (5) · [Digital-Twin](#digital-twin) (5) · [Edge-Computing](#edge-computing) (5) · [Fine-Tuning](#fine-tuning) (5) · [Foundation-Models](#foundation-models) (5) · [Open-Source](#open-source) (5) · [Open-Weights](#open-weights) (5) · [Optimization](#optimization) (5) · [Performance-Optimization](#performance-optimization) (5) · [Python](#python) (5) · [Resource-Management](#resource-management) (5) · [Rust](#rust) (5) · [Scheduling](#scheduling) (5) · [Aiops](#aiops) (4) · [API](#api) (4) · [Asr](#asr) (4) · [Autoscaling](#autoscaling) (4) · [Aws-Trainium](#aws-trainium) (4) · [Benchmarking](#benchmarking) (4) · [Case-Study](#case-study-2) (4) · [Cost-Optimization](#cost-optimization) (4) · [Data-Center](#data-center) (4) · [Devsecops](#devsecops) (4) · [Embeddings](#embeddings) (4) · [Enterprise-Ai](#enterprise-ai) (4) · [Git](#git) (4) · [Governance](#governance) (4) · [Gpu-Acceleration](#gpu-acceleration) (4) · [Headlamp](#headlamp) (4) · [Hpc](#hpc) (4) · [Infrastructure](#infrastructure) (4) · [Machine-Learning](#machine-learning) (4) · [Memory-Management](#memory-management) (4) · [Platform-Engineering](#platform-engineering) (4) · [Profiling](#profiling) (4) · [Reinforcement-Learning](#reinforcement-learning) (4) · [Tooling](#tooling) (4) · [Transformers](#transformers) (4) · [Ui](#ui) (4) · [Voice-Ai](#voice-ai) (4) · [Waf](#waf) (4) · [Workflow-Automation](#workflow-automation) (4) · [Ai-Driven-Defense](#ai-driven-defense) (3) · [Ai-Security](#ai-security) (3) · [Analytics](#analytics) (3) · [Code-Generation](#code-generation) (3) · [Compliance](#compliance) (3) · [Computer-Use](#computer-use) (3) · [Distributed-Training](#distributed-training) (3) · [Dra](#dra) (3) · [Etcd](#etcd) (3) · [Github-Actions](#github-actions) (3) · [GITOPS](#gitops) (3) · [Gpu-Optimization](#gpu-optimization) (3) · [Gpu-Orchestration](#gpu-orchestration) (3) · [Healthcare](#healthcare) (3) · [Inference-Optimization](#inference-optimization) (3) · [Knowledge-Graph](#knowledge-graph) (3) · [Llm-Ops](#llm-ops) (3) · [Lora](#lora) (3) · [Metrics](#metrics) (3) · [Multi-Cloud](#multi-cloud) (3) · [Nemotron](#nemotron) (3) · [Ocr](#ocr) (3) · [Open-Science](#open-science) (3) · [Openusd](#openusd) (3) · [Orchestration](#orchestration) (3) · [Quantization](#quantization) (3) · [Recommendation-Systems](#recommendation-systems) (3) · [Release](#release) (3) · [Research](#research) (3) · [Retail](#retail) (3) · [Service-Mesh](#service-mesh) (3) · [Slm](#slm) (3) · [Supply-Chain](#supply-chain) (3) · [Threat-Intelligence](#threat-intelligence) (3) · [Tts](#tts) (3) · [Vlm](#vlm) (3) · [Vulnerability-Management](#vulnerability-management) (3) · [Zero-Trust](#zero-trust) (3)
 
 ### Language and Format
 
@@ -334,7 +334,7 @@ Resources indexed by their primary source language or document format.
 ## Emerging {#emerging}
 
 <details markdown="1">
-<summary>Click to view top 60 of 953 resources under Emerging</summary>
+<summary>Click to view top 60 of 955 resources under Emerging</summary>
 
   - **(2026)** [Perses v0.55.1 Release](https://github.com/perses/perses/releases/tag/v0.55.1) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./aws.md)*
   - **(2026)** [Proxmox VE Terraform Provider (bpg/proxmox)](https://github.com/bpg/terraform-provider-proxmox) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — *Go to [Section](./eu-cloud-iac-maturity.md)*
@@ -397,7 +397,7 @@ Resources indexed by their primary source language or document format.
   - **(2026)** [Gemini API Tool Retrieval for Efficient Agent Scaling](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [Harness Engineering Through Configuration: What VAKRA Taught CUGA](https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./ai-agents-mcp.md)*
 
-*... and 893 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
+*... and 895 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>
@@ -2025,7 +2025,7 @@ Resources indexed by their primary source language or document format.
 ## GPU {#gpu}
 
 <details markdown="1">
-<summary>Click to view top 60 of 411 resources under GPU</summary>
+<summary>Click to view top 60 of 412 resources under GPU</summary>
 
   - **(2026)** [==Securing Agents with NemoClaw and OpenShell (NVIDIA DLI S-FX-43)==](https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-43+V1) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [==AI for All: From Basics to GenAI Practice (NVIDIA Academy)==](https://www.nvidia.com/en-us/training/academy/course-detail/?id=course:15139849) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — *Go to [Section](./ai.md)*
@@ -2088,7 +2088,7 @@ Resources indexed by their primary source language or document format.
   - **(2026)** [**Why Specialization Is Inevitable**](https://huggingface.co/blog/Dharma-AI/why-specialization-is-inevitable) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-ARCHITECTURE]</span> <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--primary'>[DOMAIN-SPECIFIC-AI]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[SLM]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**Introducing the Ettin Reranker Family**](https://huggingface.co/blog/ettin-reranker) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-PLATFORM]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[MCP]</span> <span class='md-tag md-tag--primary'>[NLP]</span> <span class='md-tag md-tag--primary'>[RAG]</span> <span class='md-tag md-tag--primary'>[SEARCH]</span> — *Go to [Section](./ai-agents-mcp.md)*
 
-*... and 351 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
+*... and 352 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>
@@ -2451,7 +2451,7 @@ Resources indexed by their primary source language or document format.
 ## LLM {#llm}
 
 <details markdown="1">
-<summary>Click to view top 60 of 291 resources under LLM</summary>
+<summary>Click to view top 60 of 292 resources under LLM</summary>
 
   - **(2026)** [==Google Agent Development Kit (ADK)==](https://github.com/google/adk-python) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI]</span> <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./GoogleCloudPlatform.md)*
   - **(2025)** [==vLLM on Kubernetes==](https://github.com/vllm-project/vllm) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — *Go to [Section](./ai-agents-mcp.md)*
@@ -2514,7 +2514,7 @@ Resources indexed by their primary source language or document format.
   - **(2026)** [**Introducing GPT-6.1 Terra**](https://openai.com/index/introducing-gpt-6-1-terra) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[COMPUTER-USE]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[MULTIMODAL]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**A model guide for the GPT-6 family**](https://openai.com/index/practical-guide-building-gpt-6) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-AGENTS]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[GPT-6]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[REASONING]</span> — *Go to [Section](./ai-agents-mcp.md)*
 
-*... and 231 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
+*... and 232 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>
