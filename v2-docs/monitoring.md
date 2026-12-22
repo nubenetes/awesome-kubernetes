@@ -15,7 +15,7 @@ search:
 # Monitoring and Performance. Prometheus, Grafana, APMs and more
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Architectural Foundations</span><span class="v2-intel-chip"><strong>185</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>32</strong> Fresh (2025–2026)</span><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-7-pillars-of-observability-with-datadog-llm-observability-and-bits-ai">📐 4 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 185 Links ↓</a><a class="v2-intel-v1" href="/v1/monitoring/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Architectural Foundations</span><span class="v2-intel-chip"><strong>185</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>32</strong> Fresh (2025–2026)</span><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-7-pillars-of-observability-with-datadog-llm-observability-and-bits-ai">📐 6 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 185 Links ↓</a><a class="v2-intel-v1" href="/v1/monitoring/">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="/videos/#enterprise-ai-agents-agentic-sre">Azure SRE Agent (30-Part Masterclass)</a> · <a href="https://www.youtube.com/playlist?list=PLRTV86SuuRbk">OpenTelemetry eBPF (OBI)</a> · <a href="https://www.youtube.com/playlist?list=PLcUy0RRCT9fg">Enterprise Observability Platforms</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
@@ -162,6 +162,130 @@ az deployment group create   --resource-group rg-sre-ops-prod   --template-file 
 **Companion Video Masterclass &amp; Audio Deep Dives (`@nubenetes`)**: [⭐ **30-Part Azure SRE Agent Playlist (8 Deep Dives + 4 Podcasts EN/ES + 18 Shorts)**](https://www.youtube.com/playlist?list=PLRghby2v9o6Q) · [🎙️ **FinOps Podcast (EN)**](https://www.youtube.com/watch?v=fLuAhoLzc-U&list=PLBMAtCXWYfZA) · [🎙️ **FinOps Podcast (ES)**](https://www.youtube.com/watch?v=mVFWXW3cwlw&list=PLB-3xSV3dAoU) · [🎙️ **23-Min Podcast (EN)**](https://www.youtube.com/watch?v=p9GtEUdZAh8&list=PLBMAtCXWYfZA) · [🎙️ **19-Min Podcast (ES)**](https://www.youtube.com/watch?v=67CqvhXG0q4&list=PLB-3xSV3dAoU) · [🎥 **Nubenetes Video Hub (63 Tracks)**](/videos/#enterprise-ai-agents-agentic-sre)
 
 *Official References &amp; Cross-Linked Hubs: **[What is Azure SRE Agent](https://learn.microsoft.com/en-us/azure/sre-agent/overview)** · **[Run Modes](https://learn.microsoft.com/en-us/azure/sre-agent/run-modes)** · **[Tool Access Policies](https://learn.microsoft.com/en-us/azure/sre-agent/tool-access-policies)** · **[Skills, Subagents &amp; MCP](https://learn.microsoft.com/en-us/azure/sre-agent/mcp-server)** · **[Deploy via Bicep IaC](https://learn.microsoft.com/en-us/azure/sre-agent/deploy-iac)** · [Microsoft Azure](azure.md) · [Kubernetes Troubleshooting](kubernetes-troubleshooting.md) · [AI Agents and MCP](ai-agents-mcp.md) · [Chaos Engineering](chaos-engineering.md).*
+
+## Architectural Blueprint: AWS Ops Agent for Autonomous Cloud Operations and Governed Incident Response
+
+!!! info "Pay-As-You-Go Autonomous SRE Inside Isolated Agent Spaces — €0.00 Idle Billing and Multi-Layered AWS Security"
+    **[AWS Ops Agent](https://aws.amazon.com/ops-agent/)** (originally previewed as **AWS DevOps Agent**, GA March 31, 2026, and officially renamed and expanded at **AWS re:Invent 2026** on December 2, 2026) operates as an always-available autonomous SRE teammate inside isolated **[Agent Spaces](https://docs.aws.amazon.com/devopsagent/latest/userguide/about-aws-devops-agent-what-are-devops-agent-spaces.html)**. Existing APIs, CLI commands, and the `/devopsagent/` documentation path remain backward-compatible while expanding into networking, FinOps, AI workload operations, Well-Architected optimization, and GA **Code Change Risk Analysis**. Watch the companion **[30-Part Video Masterclass on `@nubenetes` (`PLBr9Mb1r_dWM`)](https://www.youtube.com/playlist?list=PLBr9Mb1r_dWM)**, listen to the **[26-Minute Overview Podcast (EN)](https://www.youtube.com/watch?v=GbLb1R9rtm0&list=PLBMAtCXWYfZA)** / **[20-Minute (ES)](https://www.youtube.com/watch?v=rWYxjoh3GaM&list=PLB-3xSV3dAoU)** or **[FinOps Podcast (EN)](https://www.youtube.com/watch?v=VgEfDt5SEsE&list=PLBMAtCXWYfZA)** / **[ES](https://www.youtube.com/watch?v=X66Ac85_NMM&list=PLB-3xSV3dAoU)**, or browse **[Nubenetes Video Hub](/videos/#enterprise-ai-agents-agentic-sre)**.
+
+### Four Capabilities, Five Extensibility Primitives and Multi-Layered Isolation
+
+1. **Four Core Operational Capabilities ([About AWS Ops Agent](https://docs.aws.amazon.com/devopsagent/latest/userguide/about-aws-devops-agent.html))**:
+    - **[Autonomous Incident Response](https://docs.aws.amazon.com/devopsagent/latest/userguide/production-operations-autonomous-incident-response.html)**: Triggers from CloudWatch alarms, Amazon EventBridge, webhooks, PagerDuty, or ServiceNow to correlate telemetry, deployments, and code into evidence-backed **Mitigation Plans** with rollback and **[safety auditing](https://docs.aws.amazon.com/devopsagent/latest/userguide/mitigation-plans-safety-and-auditing-for-mitigation-plans.html)**.
+    - **Proactive Evaluations &amp; GA Code Change Risk Analysis**: Surfaces recurring reliability gaps and reviews proposed code changes before release (with optional sandbox verification testing; free through February 2, 2027).
+    - **On-Demand Chat, Critical Paths Topology &amp; Persistent Memories**: Grounded investigation chat across web app, Slack code channels, Microsoft Teams, and remote MCP clients — backed by the **Critical Paths** topology view (Dec 18, 2026) and **Managed / Custom Memories**.
+2. **Five Composable Extensibility Primitives**:
+    - **[Ops Agent Skills](https://docs.aws.amazon.com/devopsagent/latest/userguide/about-aws-devops-agent-devops-agent-skills-index.html)**, **Managed Domain Specialists** (Networking, **[FinOps preview](https://docs.aws.amazon.com/devopsagent/latest/userguide/specialists-finops.html)**, Well-Architected, Amazon Bedrock ops), **Custom Agents**, **[Remote MCP Server](https://docs.aws.amazon.com/devopsagent/latest/userguide/connecting-to-devops-agent-remote-servers-connecting-to-the-devops-agent-mcp-server.html)** (`aws-ops-agent` Kiro power &amp; Claude Code), and **[Remote A2A Server](https://docs.aws.amazon.com/devopsagent/latest/userguide/connecting-to-devops-agent-remote-servers-integrating-with-the-devops-agent-a2a-server.html)**.
+3. **EUR (`€`) Pay-As-You-Go Economics (`1 USD ≈ €0.92`)**:
+    - Bills strictly per active agent-second with **`€0.00` billed while idle**: `$0.0083/agent-sec` (**`≈ €0.0076/s`**, `≈ €27.49/active hr`) for Investigations, Evaluations, and On-Demand SRE tasks; Code Change Risk Analysis is **free until Feb 2, 2027** (`$0.0036/s` or `$0.0042/s` with verification testing afterward).
+    - **2-Month Free Trial** (10 Agent Spaces, 20h investigations, 15h evaluations, 20h chat per month) plus monthly expiring **AWS Support credits** (**`100%`** Unified Operations, **`75%`** Enterprise Support, **`30%`** Business Support+).
+
+| Capability Layer | AWS Ops Agent | Azure SRE Agent and GCP Gemini Cloud Assist | Operational and Governance Impact |
+| :--- | :--- | :--- | :--- |
+| **Primary Isolation** | **[Agent Spaces](https://docs.aws.amazon.com/devopsagent/latest/userguide/about-aws-devops-agent-what-are-devops-agent-spaces.html)** &amp; Constellations per team/OU | Azure per-agent micro-VM + VNet · GCP End-User vs. Agent Identity SA | Strictly siloes IAM, bindings, chats, and investigations across teams |
+| **Network and Auth** | **[AWS PrivateLink](https://docs.aws.amazon.com/devopsagent/latest/userguide/aws-devops-agent-security-vpc-endpoints-aws-privatelink.html)** · Tag-based IAM · Identity Center / External IdP · Access Profiles | Azure VNet + Entra Agent ID · GCP VPC Service Controls + IAM | Keeps telemetry private with least-privilege blast radius |
+| **Extensibility** | **[Skills](https://docs.aws.amazon.com/devopsagent/latest/userguide/about-aws-devops-agent-devops-agent-skills-index.html)** · Specialists · Custom Agents · **[MCP](https://docs.aws.amazon.com/devopsagent/latest/userguide/connecting-to-devops-agent-remote-servers-connecting-to-the-devops-agent-mcp-server.html)** · **[A2A](https://docs.aws.amazon.com/devopsagent/latest/userguide/connecting-to-devops-agent-remote-servers-integrating-with-the-devops-agent-a2a-server.html)** | Azure Plugins/Hooks/Python/MCP · GCP MCP Agents-as-Tools | Plugs live incident context directly into Kiro, Claude Code, and orchestrators |
+| **IaC and Visibility** | **[Terraform (`aws_devopsagent_agent_space`)](https://docs.aws.amazon.com/devopsagent/latest/userguide/getting-started-with-aws-devops-agent-getting-started-with-aws-devops-agent-using-terraform.html)** · CDK · CFN · **[Cloud Intelligence Dashboards](https://docs.aws.amazon.com/devopsagent/latest/userguide/configuring-integrations-and-knowledge-integrating-aws-ops-agent-with-cloud-intelligence-dashboards.html)** | Azure Bicep + Monitor · GCP Application Design Center + Cloud Hub | Repeatable org-wide onboarding and FinOps adoption telemetry |
+| **Billing Model (`€`)** | **[Per active second (`€0.0076/s`)](https://aws.amazon.com/ops-agent/pricing/)**, **`€0.00` idle**, Support credits (`30%/75%/100%`) | Azure Always-On AAUs + Active tokens · GCP per-seat + Premium Support | Zero idle spend; ideal for bursty incident profiles and Support-credit holders |
+
+```hcl
+# Placeholder Terraform baseline for an isolated AWS Ops Agent Space
+resource "aws_devopsagent_agent_space" "platform_prod" {
+  name        = "prod-platform-example"
+  description = "Governed SRE Agent Space scoped to account 111122223333"
+}
+```
+
+```bash
+# Re-verify org-wide usage via AWS Cloud Intelligence Dashboards (OASIS)
+# Deploy the Ops Agent Spaces, Insights & Statistics Dashboard inside account 111122223333
+aws sts get-caller-identity --query Account --output text
+```
+
+### What to Notice (Safe Rollout Playbook and Operational Pitfalls) (1)
+
+- **Verify `aws:ResourceTag` support on tag-based IAM policies**: Not every AWS read API supports resource tag condition keys (e.g., AWS updated its docs example on Dec 9, 2026 to actions that support `aws:ResourceTag`) — test scoped policies before production cutover.
+- **Check the FinOps Specialist KMS encryption split**: During preview (`us-east-1` only, 1:1 mapping in the same account/Region), your Agent Space **CMK** encrypts AWS Ops Agent's *activity record*, while conversations stored inside AWS Ops Agent for FinOps use a **service-managed key**.
+- **Track AWS Support credit expiry monthly**: Monthly credits (`30%`/`75%`/`100%`) expire at the end of each month; deploy the **[Cloud Intelligence Dashboards integration](https://docs.aws.amazon.com/devopsagent/latest/userguide/configuring-integrations-and-knowledge-integrating-aws-ops-agent-with-cloud-intelligence-dashboards.html)** early to monitor utilization across Organizations and OUs.
+- **Keep Mitigation Plans human-reviewed until rollback is proven**: Use **[Safety and Auditing for Mitigation Plans](https://docs.aws.amazon.com/devopsagent/latest/userguide/mitigation-plans-safety-and-auditing-for-mitigation-plans.html)** and investigation replay before automating state-changing steps.
+
+<center markdown="1">
+
+[![AWS Ops Agent (AWS SRE Agent) Reference Architecture by Nubenetes showing 4 Core Capabilities, Agent Spaces, 5 Extensibility Primitives, Multi-Layered Security, Terraform IaC and EUR FinOps](/images/nubenetes_aws_ops_agent_aiops_architecture.svg)](/images/nubenetes_aws_ops_agent_aiops_architecture.svg)
+
+</center>
+
+<center markdown="1">
+
+[![AWS Ops Agent (AWS SRE Agent): Executive ROI, Agent Spaces, MCP and FinOps (€) — 26-Minute NotebookLM Deep Dive Podcast by Nubenetes](/images/nubenetes_aws_ops_agent_podcast_cover.webp){: .devops-stack-image .devops-stack-image--16x9 }](https://www.youtube.com/watch?v=GbLb1R9rtm0&list=PLBMAtCXWYfZA){: .devops-stack-link .devops-stack-link--video target="_blank" rel="noopener noreferrer" title="Listen to the 26-Min AWS Ops Agent Deep Dive Podcast on YouTube (@nubenetes)" }
+
+*Click the cover above to listen to the 26-minute NotebookLM Deep Dive Podcast on YouTube (`@nubenetes`).*
+
+</center>
+
+**Companion Video Masterclass &amp; Audio Deep Dives (`@nubenetes`)**: [⭐ **30-Part AWS Ops Agent Playlist (8 Deep Dives + 4 Podcasts EN/ES + 18 Shorts)**](https://www.youtube.com/playlist?list=PLBr9Mb1r_dWM) · [🎙️ **26-Min Podcast (EN)**](https://www.youtube.com/watch?v=GbLb1R9rtm0&list=PLBMAtCXWYfZA) · [🎙️ **20-Min Podcast (ES)**](https://www.youtube.com/watch?v=rWYxjoh3GaM&list=PLB-3xSV3dAoU) · [🎙️ **FinOps Podcast (EN)**](https://www.youtube.com/watch?v=VgEfDt5SEsE&list=PLBMAtCXWYfZA) · [🎙️ **FinOps Podcast (ES)**](https://www.youtube.com/watch?v=X66Ac85_NMM&list=PLB-3xSV3dAoU) · [🎥 **Nubenetes Video Hub (65 Tracks)**](/videos/#enterprise-ai-agents-agentic-sre)
+
+*Official References &amp; Cross-Linked Hubs: **[AWS Ops Agent Overview](https://aws.amazon.com/ops-agent/)** · **[AWS Ops Agent Pricing](https://aws.amazon.com/ops-agent/pricing/)** · **[Security Guide](https://docs.aws.amazon.com/devopsagent/latest/userguide/aws-devops-agent-security.html)** · **[AWS PrivateLink](https://docs.aws.amazon.com/devopsagent/latest/userguide/aws-devops-agent-security-vpc-endpoints-aws-privatelink.html)** · **[FinOps Specialist](https://docs.aws.amazon.com/devopsagent/latest/userguide/specialists-finops.html)** · **[Terraform Guide](https://docs.aws.amazon.com/devopsagent/latest/userguide/getting-started-with-aws-devops-agent-getting-started-with-aws-devops-agent-using-terraform.html)** · [Amazon Web Services](aws.md) · [Kubernetes Troubleshooting](kubernetes-troubleshooting.md) · [AI Agents and MCP](ai-agents-mcp.md).*
+
+## Architectural Blueprint: Google Cloud Gemini Cloud Assist for Multi-Agent SRE and Proactive Operations
+
+!!! info "Full-Lifecycle Multi-Agent SRE — Source-Linked Investigations, Two-Mode Identity, VPC-SC and Proactive FinOps"
+    **[Google Cloud Gemini Cloud Assist](https://cloud.google.com/products/gemini/cloud-assist)** (`geminicloudassist.googleapis.com` + `cloudaicompanion`) shifts cloud operations from reactive console-diving to proactive, multi-agent engineering spanning **Design → Deploy → Troubleshoot → Optimize**. It pairs live console page-context awareness and **[Application Design Center](https://docs.cloud.google.com/cloud-assist/design-application)** Terraform generation with ranked, source-linked **[Investigations](https://docs.cloud.google.com/cloud-assist/investigations)**, **[Proactive Alert and Cost Optimization Agents](https://docs.cloud.google.com/cloud-assist/proactive-cost-optimization)** (Private Preview for Premium Support), **[VPC Service Controls](https://docs.cloud.google.com/cloud-assist/release-notes)** (Aug 4, 2026), and **[MCP Agents-as-Tools](https://docs.cloud.google.com/cloud-assist/configure-mcp)**. Browse the **[Nubenetes Video Hub](/videos/#enterprise-ai-agents-agentic-sre)** for the companion `@nubenetes` 30-part masterclass.
+
+### Two-Mode Identity, MCP Agents-as-Tools and Proactive Cost Optimization
+
+1. **End-to-End SRE &amp; Lifecycle Capabilities ([Overview](https://docs.cloud.google.com/cloud-assist/overview))**:
+    - **[Investigations (RCA)](https://docs.cloud.google.com/cloud-assist/investigations)**: Correlates Cloud Logging, Cloud Monitoring, Cloud Trace, Cloud Asset Inventory, configurations, and runbooks into ranked, source-linked **Observations** for fact-checking plus context-complete Google Cloud Support handoffs.
+    - **Proactive Mode (Private Preview, Apr 22, 2026)**: Autonomous background **Alert Investigations** and **[Proactive Cost Optimization](https://docs.cloud.google.com/cloud-assist/proactive-cost-optimization)** (triggered by Cloud Billing anomalies, max once/day/project, surfaced in **Cloud Hub Optimization**, and automatable via **[Eventarc → Cloud Run functions](https://docs.cloud.google.com/cloud-assist/proactive-agents-tasks)**).
+    - **Intent-Driven IaC**: **[Application Design Center](https://docs.cloud.google.com/cloud-assist/design-application)** converts natural-language requirements into architecture diagrams and deployment-ready Terraform, `gcloud`, or `kubectl` blueprints.
+2. **Two-Mode Security Identity ([Agent Identity Concepts](https://docs.cloud.google.com/cloud-assist/proactive-agents-concepts))**:
+    - **End-User Identity**: Interactive chat inherits personal IAM (`roles/geminicloudassist.user` + `roles/cloudasset.viewer`), requires explicit human consent for resource mutations, and writes Cloud Audit Logs under the human user.
+    - **Agent Identity**: Autonomous background tasks run strictly under a **dedicated least-privilege service account**, isolated from personal credentials.
+3. **MCP Agents-as-Tools ([Configure MCP](https://docs.cloud.google.com/cloud-assist/configure-mcp), Private Preview)**:
+    - Publishes `ask_cloud_assist`, `design_infra`, and `investigate_issue` directly into **Antigravity**, **Gemini CLI**, and **Cursor** alongside **[Custom Instructions](https://docs.cloud.google.com/cloud-assist/custom-instructions)** and grounding governance.
+
+| Capability Layer | Google Cloud Gemini Cloud Assist | Azure SRE Agent and AWS Ops Agent | Operational and Governance Impact |
+| :--- | :--- | :--- | :--- |
+| **RCA and Evidence** | **[Investigations](https://docs.cloud.google.com/cloud-assist/investigations)** with ranked source-linked **Observations** + Support handoff | Azure single thread + Memory · AWS Mitigation Plans + Replay | Cuts hallucination risk via clickable log/metric provenance |
+| **Identity and Perimeter** | **[End-User vs. Agent Identity SA](https://docs.cloud.google.com/cloud-assist/proactive-agents-concepts)** · **[VPC-SC](https://docs.cloud.google.com/cloud-assist/release-notes)** · **[Audit Logs](https://docs.cloud.google.com/cloud-assist/audit-logging)** | Azure Entra Agent ID + VNet · AWS Agent Spaces + PrivateLink | Strict consent for mutations and clean audit attribution |
+| **Extensibility** | **[MCP Agents-as-Tools](https://docs.cloud.google.com/cloud-assist/configure-mcp)** (`ask_cloud_assist`, `design_infra`, `investigate_issue`) | Azure Plugins/Hooks/Python/MCP · AWS Skills/MCP/A2A | Brings full GCP reasoning inside Antigravity, Gemini CLI, and Cursor |
+| **FinOps Automation** | **[Proactive Cost Optimization](https://docs.cloud.google.com/cloud-assist/proactive-cost-optimization)** (`1×/day/project`) → Cloud Hub → **[Eventarc](https://docs.cloud.google.com/cloud-assist/proactive-agents-tasks)** | Azure FinOps Plugin · AWS FinOps Specialist + CID OASIS | Turns billing anomalies into automated Slack/ticket workflows |
+| **Licensing Model (`€`)** | **[Enterprise seat-based (`€41.40–€49.68/user/mo`)](https://cloud.google.com/products/gemini/pricing)** + **Premium Support** gating | Azure AAUs + tokens · AWS active-second (`€0.0076/s`) | Predictable per-seat budgets; verify Support tier for RCA/Proactive |
+
+```bash
+# Assign least-privilege End-User Identity roles for Gemini Cloud Assist (placeholder project)
+gcloud projects add-iam-policy-binding prod-platform-example   --member="user:sre-lead@example.com"   --role="roles/geminicloudassist.user"
+
+gcloud projects add-iam-policy-binding prod-platform-example   --member="user:sre-lead@example.com"   --role="roles/cloudasset.viewer"
+```
+
+```text
+# Cloud Audit Logs query in Logs Explorer for Gemini Cloud Assist governance
+protoPayload.serviceName="geminicloudassist.googleapis.com"
+```
+
+### What to Notice (Safe Rollout Playbook and Operational Pitfalls) (2)
+
+- **Confirm Premium Support gating upfront**: As of **April 10, 2026**, creating, running, and editing **Investigations** — and accessing **Proactive Alert / Cost Optimization Agents** (Private Preview) — requires a **Google Cloud Premium Support** contract or account-team preview access.
+- **Separate End-User IAM from Agent Identity service accounts**: Never over-privilege the dedicated autonomous service account used by **[Proactive Mode](https://docs.cloud.google.com/cloud-assist/proactive-agents-setup)**; audit both `geminicloudassist.googleapis.com` and `cloudaicompanion` API entries in Logs Explorer.
+- **Design Eventarc filters for the `1×/day/project` cost cadence**: Proactive cost investigations fire at most once daily per project — filter Eventarc payloads specifically for cost-investigation completion titles before routing to Cloud Run functions.
+- **Budget seats plus Support tier honestly**: At `1 USD ≈ €0.92`, **Gemini Code Assist Enterprise** runs `≈ €41.40/user/mo` annual (`10 users ≈ €414/mo`, `50 users ≈ €2,070/mo`) or `≈ €49.68/user/mo` monthly — separate from the organization's Premium Support contract.
+
+<center markdown="1">
+
+[![Google Cloud Gemini Cloud Assist Reference Architecture by Nubenetes showing Lifecycle SRE, Investigations, Proactive Agents, Two-Mode Identity, VPC Service Controls, MCP Agents-as-Tools and EUR Licensing](/images/nubenetes_gcp_gemini_cloud_assist_aiops_architecture.svg)](/images/nubenetes_gcp_gemini_cloud_assist_aiops_architecture.svg)
+
+</center>
+
+<center markdown="1">
+
+[![GCP Gemini Cloud Assist: Investigations, Security, MCP and FinOps (€) — NotebookLM Deep Dive Podcast Cover by Nubenetes](/images/nubenetes_gcp_gemini_cloud_assist_podcast_cover.webp){: .devops-stack-image .devops-stack-image--16x9 }](/videos/#enterprise-ai-agents-agentic-sre){: .devops-stack-link .devops-stack-link--video title="Browse @nubenetes Video Hub for GCP Gemini Cloud Assist Masterclass" }
+
+*Browse the companion `@nubenetes` 30-part video &amp; podcast masterclass in the [Nubenetes Video Hub](/videos/#enterprise-ai-agents-agentic-sre).*
+
+</center>
+
+*Official References &amp; Cross-Linked Hubs: **[Gemini Cloud Assist Overview](https://cloud.google.com/products/gemini/cloud-assist)** · **[Investigations](https://docs.cloud.google.com/cloud-assist/investigations)** · **[Agent Identity Concepts](https://docs.cloud.google.com/cloud-assist/proactive-agents-concepts)** · **[Proactive Cost Optimization](https://docs.cloud.google.com/cloud-assist/proactive-cost-optimization)** · **[MCP Integration](https://docs.cloud.google.com/cloud-assist/configure-mcp)** · **[Pricing](https://cloud.google.com/products/gemini/pricing)** · **[Audit Logging](https://docs.cloud.google.com/cloud-assist/audit-logging)** · [Google Cloud](google-cloud.md) · [Kubernetes Troubleshooting](kubernetes-troubleshooting.md) · [AI Agents and MCP](ai-agents-mcp.md).*
 
 ## Architectural Blueprint: OpenTelemetry Collector Architecture and Telemetry FinOps
 

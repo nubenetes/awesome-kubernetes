@@ -2,7 +2,7 @@
   "okf_version": "0.3",
   "portal": "Nubenetes V2 Visual Architecture Blueprints",
   "gallery_url": "https://nubenetes.com/blueprints/",
-  "count": 78,
+  "count": 80,
   "blueprints": [
     {
       "id": "bp-01",
@@ -1714,6 +1714,71 @@
     },
     {
       "id": "bp-62",
+      "title": "AIOps Blueprint: AWS Ops Agent for Autonomous Incident Response and Governed Cloud Operations",
+      "anchor": "aiops-blueprint-aws-ops-agent-for-autonomous-incident-response-and-governed-cloud-operations",
+      "home_url": "https://nubenetes.com/#aiops-blueprint-aws-ops-agent-for-autonomous-incident-response-and-governed-cloud-operations",
+      "track_number": 5,
+      "track_title": "Observability and AIOps",
+      "is_flagship_open": false,
+      "badge": "AWS Ops Agent · Agent Spaces · PrivateLink · MCP & A2A · Terraform · CID OASIS · €0.00 Idle",
+      "primary_svg": "/images/nubenetes_aws_ops_agent_aiops_architecture.svg",
+      "svg_urls": [
+        "/images/nubenetes_aws_ops_agent_aiops_architecture.svg"
+      ],
+      "svg_count": 1,
+      "deep_dive_url": "/monitoring/#architectural-blueprint-aws-ops-agent-for-autonomous-cloud-operations-and-governed-incident-response",
+      "repo_urls": [],
+      "video_urls": [
+        "/videos/#enterprise-ai-agents-agentic-sre",
+        "https://www.youtube.com/playlist?list=PLBr9Mb1r_dWM",
+        "https://www.youtube.com/watch?v=GbLb1R9rtm0&list=PLBMAtCXWYfZA",
+        "https://www.youtube.com/watch?v=VgEfDt5SEsE&list=PLBMAtCXWYfZA",
+        "https://www.youtube.com/watch?v=X66Ac85_NMM&list=PLB-3xSV3dAoU",
+        "https://www.youtube.com/watch?v=rWYxjoh3GaM&list=PLB-3xSV3dAoU"
+      ],
+      "clouds": [
+        "AWS"
+      ],
+      "roles": [
+        "Platform & IaC",
+        "Kubernetes & SRE",
+        "AI & MLOps"
+      ],
+      "summary": "AWS Ops Agent unifies CloudWatch, Datadog, Splunk, Grafana, GitHub, PagerDuty, ServiceNow, Slack, and Microsoft Teams inside isolated Agent Spaces — pairing GA Code Change Risk Analysis (free until Feb 2, 2027), Critical Paths topology, Remote MCP/A2A,..."
+    },
+    {
+      "id": "bp-63",
+      "title": "AIOps Blueprint: Google Cloud Gemini Cloud Assist for Multi-Agent Investigations and Proactive Operations",
+      "anchor": "aiops-blueprint-google-cloud-gemini-cloud-assist-for-multi-agent-investigations-and-proactive-operations",
+      "home_url": "https://nubenetes.com/#aiops-blueprint-google-cloud-gemini-cloud-assist-for-multi-agent-investigations-and-proactive-operations",
+      "track_number": 5,
+      "track_title": "Observability and AIOps",
+      "is_flagship_open": false,
+      "badge": "Gemini Cloud Assist · Investigations · Two-Mode Identity · VPC-SC · MCP · Eventarc FinOps · Seat-Based (€)",
+      "primary_svg": "/images/nubenetes_gcp_gemini_cloud_assist_aiops_architecture.svg",
+      "svg_urls": [
+        "/images/nubenetes_gcp_gemini_cloud_assist_aiops_architecture.svg"
+      ],
+      "svg_count": 1,
+      "deep_dive_url": "/monitoring/#architectural-blueprint-google-cloud-gemini-cloud-assist-for-multi-agent-sre-and-proactive-operations",
+      "repo_urls": [],
+      "video_urls": [
+        "/videos/#enterprise-ai-agents-agentic-sre"
+      ],
+      "clouds": [
+        "AWS",
+        "GCP"
+      ],
+      "roles": [
+        "Platform & IaC",
+        "Kubernetes & SRE",
+        "AI & MLOps",
+        "FinOps & Strategy"
+      ],
+      "summary": "Google Cloud Gemini Cloud Assist unifies Application Design Center (ADC → Terraform), live console page-context chat, ranked source-linked Investigations, Proactive Alert & Cost Optimization Agents (Private Preview), VPC Service Controls, and MCP..."
+    },
+    {
+      "id": "bp-64",
       "title": "Incident RCA Blueprint: AKS and Istio Upgrade 503 Outage (PDB Drain Deadlocks and Stale Sidecar Routing)",
       "anchor": "incident-rca-blueprint-aks-and-istio-upgrade-503-outage-pdb-drain-deadlocks-and-stale-sidecar-routing",
       "home_url": "https://nubenetes.com/#incident-rca-blueprint-aks-and-istio-upgrade-503-outage-pdb-drain-deadlocks-and-stale-sidecar-routing",
@@ -1741,7 +1806,7 @@
       "summary": "During an AKS cluster upgrade updating the Istio service mesh add-on from asm-1-27 to asm-1-29, restrictive PodDisruptionBudget (PDB) rules stalled node drains (disruptionsAllowed = 0) while namespaces and Kong gateway pods stayed on the old revision..."
     },
     {
-      "id": "bp-63",
+      "id": "bp-65",
       "title": "Cloud Native Chaos Engineering and Resilience Testing: LitmusChaos vs. Chaos Mesh vs. Cloud",
       "anchor": "cloud-native-chaos-engineering-and-resilience-testing-litmuschaos-vs-chaos-mesh-vs-cloud",
       "home_url": "https://nubenetes.com/#cloud-native-chaos-engineering-and-resilience-testing-litmuschaos-vs-chaos-mesh-vs-cloud",
@@ -1772,7 +1837,7 @@
       "summary": "Pair LitmusChaos (CNCF Incubating) (GitOps/CI workflows + ChaosCenter scorecards) and Chaos Mesh (CNCF Incubating) (kernel/FUSE Pod, network jitter/partition, DNS, and clock faults) with cloud-layer injectors (AWS Fault Injection Service & Azure Chaos..."
     },
     {
-      "id": "bp-64",
+      "id": "bp-66",
       "title": "Availability Zone Down Drills on Azure: Infrastructure Resiliency Manager, Fault Injection, Failover and Failback",
       "anchor": "availability-zone-down-drills-on-azure-infrastructure-resiliency-manager-fault-injection-failover-and-failback",
       "home_url": "https://nubenetes.com/#availability-zone-down-drills-on-azure-infrastructure-resiliency-manager-fault-injection-failover-and-failback",
@@ -1800,7 +1865,7 @@
       "summary": "Azure Infrastructure Resiliency Manager (IRM) brings managed Availability Zone Down Drills across a Service Group: fault injection → failover → reprotect → reverse failback → reverse reprotect, complete with built-in faults for VMs, VMSS, AKS node pools,..."
     },
     {
-      "id": "bp-65",
+      "id": "bp-67",
       "title": "System Design Blueprint: 8 Architecture Patterns Traced Through One Order",
       "anchor": "system-design-blueprint-8-architecture-patterns-traced-through-one-order",
       "home_url": "https://nubenetes.com/#system-design-blueprint-8-architecture-patterns-traced-through-one-order",
@@ -1825,7 +1890,7 @@
       "summary": "Trace the exact same customer order (Order #7311) across eight foundational patterns—Layered, Modular Monolith, Microservices, Event-Driven, Serverless, CQRS + Event Sourcing, Hexagonal (Ports & Adapters), and Microkernel—plus the Scale Ladder showing when..."
     },
     {
-      "id": "bp-66",
+      "id": "bp-68",
       "title": "Architecture Pattern: REST APIs vs. Event-Driven Architecture (Synchronous vs. Asynchronous)",
       "anchor": "architecture-pattern-rest-apis-vs-event-driven-architecture-synchronous-vs-asynchronous",
       "home_url": "https://nubenetes.com/#architecture-pattern-rest-apis-vs-event-driven-architecture-synchronous-vs-asynchronous",
@@ -1850,7 +1915,7 @@
       "summary": "Not every service needs to know about every other service, and not every operation needs an immediate response. REST APIs (OpenAPI) shine for immediate request/response, straightforward contracts, and predictable execution when a caller needs an answer..."
     },
     {
-      "id": "bp-67",
+      "id": "bp-69",
       "title": "API Design Blueprint: REST vs. RESTful (Richardson Maturity Model and HATEOAS)",
       "anchor": "api-design-blueprint-rest-vs-restful-richardson-maturity-model-and-hateoas",
       "home_url": "https://nubenetes.com/#api-design-blueprint-rest-vs-restful-richardson-maturity-model-and-hateoas",
@@ -1876,7 +1941,7 @@
       "summary": "Coined by Roy Fielding (2000) as 6 architectural constraints (not a protocol), true RESTful compliance culminates at Richardson Maturity Model Level 3 by embedding HATEOAS links in responses so servers can evolve URLs without breaking clients. In practice,..."
     },
     {
-      "id": "bp-68",
+      "id": "bp-70",
       "title": "API and Serverless Security Blueprint: Mutual TLS (mTLS) Authentication With Azure Functions",
       "anchor": "api-and-serverless-security-blueprint-mutual-tls-mtls-authentication-with-azure-functions",
       "home_url": "https://nubenetes.com/#api-and-serverless-security-blueprint-mutual-tls-mtls-authentication-with-azure-functions",
@@ -1901,7 +1966,7 @@
       "summary": "Standard HTTPS authenticates the server only, whereas Mutual TLS (mTLS, RFC 8446) verifies both client and server identities during the TLS handshake. With Azure Functions, you can enforce client certificates (clientCertMode: Required) (supporting..."
     },
     {
-      "id": "bp-69",
+      "id": "bp-71",
       "title": "Streaming Blueprint: Modern Apache Kafka 4.x on Kubernetes",
       "anchor": "streaming-blueprint-modern-apache-kafka-4x-on-kubernetes",
       "home_url": "https://nubenetes.com/#streaming-blueprint-modern-apache-kafka-4x-on-kubernetes",
@@ -1927,7 +1992,7 @@
       "summary": "Modern Apache Kafka 4.x eliminates ZooKeeper via KRaft, offloads cold segments to S3/GCS/Blob with Tiered Storage, adds queue-style Share Groups (KIP-932), and runs declaratively on Kubernetes via Strimzi alongside Cruise Control, Debezium CDC, Apicurio..."
     },
     {
-      "id": "bp-70",
+      "id": "bp-72",
       "title": "Architecture Comparison: Apache Kafka vs. Modern Streaming Alternatives",
       "anchor": "architecture-comparison-apache-kafka-vs-modern-streaming-alternatives",
       "home_url": "https://nubenetes.com/#architecture-comparison-apache-kafka-vs-modern-streaming-alternatives",
@@ -1954,7 +2019,7 @@
       "summary": "Compare Apache Kafka 4.x (partitioned replay log) vs. RabbitMQ (exchange-to-queue routing), Amazon SQS (zero-ops serverless queue), Apache Pulsar (split brokers + BookKeeper geo-replication), NATS JetStream (sub-ms Go messaging), Redis Streams (in-memory..."
     },
     {
-      "id": "bp-71",
+      "id": "bp-73",
       "title": "Enterprise Integration Blueprint: Modern TIBCO BWCE on Kubernetes/OpenShift vs. Kafka and Alternatives",
       "anchor": "enterprise-integration-blueprint-modern-tibco-bwce-on-kubernetesopenshift-vs-kafka-and-alternatives",
       "home_url": "https://nubenetes.com/#enterprise-integration-blueprint-modern-tibco-bwce-on-kubernetesopenshift-vs-kafka-and-alternatives",
@@ -1987,7 +2052,7 @@
       "summary": "TIBCO BusinessWorks Container Edition (BWCE) and unified TIBCO BusinessWorks 6.12 LTS / 6.13 now integrate natively with Kubernetes and Red Hat OpenShift via slimmer bwce-docker OCI images, OpenTelemetry OTLP traces, TIBCO Platform Data Planes & MCP Hub,..."
     },
     {
-      "id": "bp-72",
+      "id": "bp-74",
       "title": "System Design Blueprint: Notification System at Scale (Event-Driven Multi-Channel Delivery)",
       "anchor": "system-design-blueprint-notification-system-at-scale-event-driven-multi-channel-delivery",
       "home_url": "https://nubenetes.com/#system-design-blueprint-notification-system-at-scale-event-driven-multi-channel-delivery",
@@ -2015,7 +2080,7 @@
       "summary": "A production notification platform requires reliable event ingestion (User Actions, Business Events, Scheduled Jobs, CRM/ERP), Kafka / RabbitMQ / Azure Service Bus buffering, a Preferences Service (opt-in/out, frequency caps, categories), horizontally..."
     },
     {
-      "id": "bp-73",
+      "id": "bp-75",
       "title": "Messaging Pattern Blueprint: Handling Large Payloads With the Service Bus Claim-Check Pattern",
       "anchor": "messaging-pattern-blueprint-handling-large-payloads-with-the-service-bus-claim-check-pattern",
       "home_url": "https://nubenetes.com/#messaging-pattern-blueprint-handling-large-payloads-with-the-service-bus-claim-check-pattern",
@@ -2040,7 +2105,7 @@
       "summary": "Even when Azure Service Bus Premium permits messages up to 100 MB (256 KB on Standard), sending heavy JSON/XML files through queues inflates broker memory pressure, latency, and Dead-Letter Queue (DLQ) replay risk. Using the Claim-Check Pattern, producers..."
     },
     {
-      "id": "bp-74",
+      "id": "bp-76",
       "title": "Streaming Blueprint: Change Data Capture (CDC) — Database Logs as Real-Time Events",
       "anchor": "streaming-blueprint-change-data-capture-cdc-database-logs-as-real-time-events",
       "home_url": "https://nubenetes.com/#streaming-blueprint-change-data-capture-cdc-database-logs-as-real-time-events",
@@ -2066,7 +2131,7 @@
       "summary": "Instead of nightly batch jobs, full table reloads, or repetitive database polling, Change Data Capture (CDC) reads INSERT, UPDATE, and DELETE changes directly from ordered transaction logs (PostgreSQL WAL / MySQL binlog) via Debezium, AWS DMS, or Fivetran..."
     },
     {
-      "id": "bp-75",
+      "id": "bp-77",
       "title": "Databases on Kubernetes vs. Managed DBaaS: CloudNativePG (CNCF Incubating) vs. RDS, Cloud SQL and Azure Flexible Server",
       "anchor": "databases-on-kubernetes-vs-managed-dbaas-cloudnativepg-cncf-incubating-vs-rds-cloud-sql-and-azure-flexible-server",
       "home_url": "https://nubenetes.com/#databases-on-kubernetes-vs-managed-dbaas-cloudnativepg-cncf-incubating-vs-rds-cloud-sql-and-azure-flexible-server",
@@ -2095,7 +2160,7 @@
       "summary": "Compare CloudNativePG (CNCF Incubating) (docs) — running declarative Primary + Streaming Replicas on fast OpenEBS LocalPV NVMe with continuous Barman WAL archiving/PITR to object storage — against managed hyperscaler DBaaS (AWS RDS/Aurora, GCP Cloud..."
     },
     {
-      "id": "bp-76",
+      "id": "bp-78",
       "title": "Post-Scrum Methodologies and Role Evolution for AI-Agent Teams",
       "anchor": "post-scrum-methodologies-and-role-evolution-for-ai-agent-teams",
       "home_url": "https://nubenetes.com/#post-scrum-methodologies-and-role-evolution-for-ai-agent-teams",
@@ -2133,7 +2198,7 @@
       "summary": "As highlighted by Javier Garzás (@javiergarzas), autonomous AI coding agents shift the delivery bottleneck from typing code to Spec-Driven Development (SDD), Context Engineering, WIP-capped PR/.tfplan verification, and platform stability (DORA 2025)...."
     },
     {
-      "id": "bp-77",
+      "id": "bp-79",
       "title": "Career and Architecture Blueprint: Software Engineer vs. AI Engineer (Pay, Work, Evals, Guardrails and Stack)",
       "anchor": "career-and-architecture-blueprint-software-engineer-vs-ai-engineer-pay-work-evals-guardrails-and-stack",
       "home_url": "https://nubenetes.com/#career-and-architecture-blueprint-software-engineer-vs-ai-engineer-pay-work-evals-guardrails-and-stack",
@@ -2169,7 +2234,7 @@
       "summary": "Software Engineers and AI Engineers share roughly 70–80% of the same engineering core (Python/TypeScript, APIs, databases, Docker/Kubernetes, CI/CD, security, and system design). The true boundary is deterministic code vs. probabilistic systems: AI..."
     },
     {
-      "id": "bp-78",
+      "id": "bp-80",
       "title": "Career and Architecture Blueprint: AI Engineer vs. ML Engineer",
       "anchor": "career-and-architecture-blueprint-ai-engineer-vs-ml-engineer",
       "home_url": "https://nubenetes.com/#career-and-architecture-blueprint-ai-engineer-vs-ml-engineer",

@@ -4,15 +4,15 @@ okf_version: "0.3"
 name: "Nubenetes Visual Architecture Blueprints Gallery"
 trust: verified
 freshness: active
-description: "Interactive visual catalog of all 78 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints."
+description: "Interactive visual catalog of all 80 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints."
 search:
   boost: 3
 ---
 
 # Visual Architecture Blueprints Gallery
 
-!!! info "78 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks"
-    Browse and filter all **78 Nubenetes vector SVG blueprints** by cloud ecosystem, engineering role, or domain track. Every card links directly to its full **Category Deep Dive** (comparison matrix, YAML/CLI patterns, and HTTP-200 official references), full-resolution vector SVG, and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
+!!! info "80 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks"
+    Browse and filter all **80 Nubenetes vector SVG blueprints** by cloud ecosystem, engineering role, or domain track. Every card links directly to its full **Category Deep Dive** (comparison matrix, YAML/CLI patterns, and HTTP-200 official references), full-resolution vector SVG, and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
 
 <div class="nb-bp-gallery" markdown="0">
 <div class="nb-bp-gallery-controls">
@@ -30,29 +30,29 @@ search:
 <option value="2">2. Kubernetes Virtualization, Multi-Cluster, Storage and Resilience (9)</option>
 <option value="3">3. AI Engineering, Agentic Architectures and RAG (13)</option>
 <option value="4">4. Infrastructure as Code, GitOps and Platform Engineering (17)</option>
-<option value="5">5. Observability and AIOps (9)</option>
+<option value="5">5. Observability and AIOps (11)</option>
 <option value="6">6. APIs, Messaging, Streaming and Enterprise Integration (11)</option>
 <option value="7">7. AI-Era Delivery, Methodologies and Engineering Roles (3)</option>
 </select>
 </div>
 </div>
 <div class="nb-bp-pill-row" role="group" aria-label="Filter blueprints by Cloud, Role, or Companion Asset">
-<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">78</span></button>
+<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">80</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Azure" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Azure</span><span class="v2-pill-count">24</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="AWS" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">AWS</span><span class="v2-pill-count">15</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="GCP" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">GCP</span><span class="v2-pill-count">7</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="AWS" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">AWS</span><span class="v2-pill-count">17</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="GCP" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">GCP</span><span class="v2-pill-count">8</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; CNCF" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; CNCF</span><span class="v2-pill-count">66</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="EU Sovereign &amp; On-Prem" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">EU Sovereign &amp; On-Prem</span><span class="v2-pill-count">15</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Platform &amp; IaC" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Platform &amp; IaC</span><span class="v2-pill-count">35</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; SRE" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; SRE</span><span class="v2-pill-count">53</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">62</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Platform &amp; IaC" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Platform &amp; IaC</span><span class="v2-pill-count">37</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; SRE" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; SRE</span><span class="v2-pill-count">55</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">64</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">39</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="FinOps &amp; Strategy" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">FinOps &amp; Strategy</span><span class="v2-pill-count">9</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Has Companion Video" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">📺 Video Series</span><span class="v2-pill-count">7</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="FinOps &amp; Strategy" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">FinOps &amp; Strategy</span><span class="v2-pill-count">10</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Has Companion Video" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">📺 Video Series</span><span class="v2-pill-count">9</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Has GitHub Repo" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">🐙 GitHub Repo</span><span class="v2-pill-count">5</span></button>
 </div>
 <div class="v2-filter-stats">
-<span class="v2-stats-summary">Showing <strong id="nb-bp-visible">78</strong> of <strong>78</strong> blueprints</span>
+<span class="v2-stats-summary">Showing <strong id="nb-bp-visible">80</strong> of <strong>80</strong> blueprints</span>
 <button type="button" id="nb-bp-reset" class="v2-reset-btn" hidden>Reset filters</button>
 </div>
 </div>
@@ -938,6 +938,36 @@ search:
 <div class="nb-bp-card__actions">
 <a class="nb-bp-card__action" href="/monitoring/#architectural-blueprint-microsoft-azure-sre-agent-for-autonomous-cloud-operations-and-governed-incident-response">📖 Deep Dive</a>
 <a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_azure_sre_agent_aiops_architecture.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+<a class="nb-bp-card__action" href="/videos/#enterprise-ai-agents-agentic-sre">📺 Series</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="5" data-tags="AWS|Platform &amp; IaC|Kubernetes &amp; SRE|AI &amp; MLOps|Has Companion Video" data-svgs="/images/nubenetes_aws_ops_agent_aiops_architecture.svg" data-bp-title="AIOps Blueprint: AWS Ops Agent for Autonomous Incident Response and Governed Cloud Operations" data-deep-url="/monitoring/#architectural-blueprint-aws-ops-agent-for-autonomous-cloud-operations-and-governed-incident-response" data-search="AIOps Blueprint: AWS Ops Agent for Autonomous Incident Response and Governed Cloud Operations AWS Ops Agent · Agent Spaces · PrivateLink · MCP &amp; A2A · Terraform · CID OASIS · €0.00 Idle AWS Ops Agent unifies CloudWatch, Datadog, Splunk, Grafana, GitHub, PagerDuty, ServiceNow, Slack, and Microsoft Teams inside isolated Agent Spaces — pairing GA Code Change Risk Analysis (free until Feb 2, 2027), Critical Paths topology, Remote MCP/A2A,... Observability and AIOps AWS Platform &amp; IaC Kubernetes &amp; SRE AI &amp; MLOps Has Companion Video">
+<a class="nb-bp-card__visual" href="/images/nubenetes_aws_ops_agent_aiops_architecture.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: AIOps Blueprint: AWS Ops Agent for Autonomous Incident Response and Governed Cloud Operations"><img class="nb-bp-card__img" src="/images/nubenetes_aws_ops_agent_aiops_architecture.svg" alt="AIOps Blueprint: AWS Ops Agent for Autonomous Incident Response and Governed Cloud Operations" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">AWS Ops Agent · Agent Spaces · PrivateLink · MCP &amp; A2A · Terraform · CID OASIS · €0.00 Idle</span>
+</div>
+<h3 class="nb-bp-card__title">AIOps Blueprint: AWS Ops Agent for Autonomous Incident Response and Governed Cloud Operations</h3>
+<p class="nb-bp-card__summary">AWS Ops Agent unifies CloudWatch, Datadog, Splunk, Grafana, GitHub, PagerDuty, ServiceNow, Slack, and Microsoft Teams inside isolated Agent Spaces — pairing GA Code Change Risk Analysis (free until Feb 2, 2027), Critical Paths topology, Remote MCP/A2A,...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/monitoring/#architectural-blueprint-aws-ops-agent-for-autonomous-cloud-operations-and-governed-incident-response">📖 Deep Dive</a>
+<a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_aws_ops_agent_aiops_architecture.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+<a class="nb-bp-card__action" href="/videos/#enterprise-ai-agents-agentic-sre">📺 Series</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="5" data-tags="AWS|GCP|Platform &amp; IaC|Kubernetes &amp; SRE|AI &amp; MLOps|FinOps &amp; Strategy|Has Companion Video" data-svgs="/images/nubenetes_gcp_gemini_cloud_assist_aiops_architecture.svg" data-bp-title="AIOps Blueprint: Google Cloud Gemini Cloud Assist for Multi-Agent Investigations and Proactive Operations" data-deep-url="/monitoring/#architectural-blueprint-google-cloud-gemini-cloud-assist-for-multi-agent-sre-and-proactive-operations" data-search="AIOps Blueprint: Google Cloud Gemini Cloud Assist for Multi-Agent Investigations and Proactive Operations Gemini Cloud Assist · Investigations · Two-Mode Identity · VPC-SC · MCP · Eventarc FinOps · Seat-Based (€) Google Cloud Gemini Cloud Assist unifies Application Design Center (ADC → Terraform), live console page-context chat, ranked source-linked Investigations, Proactive Alert &amp; Cost Optimization Agents (Private Preview), VPC Service Controls, and MCP... Observability and AIOps AWS GCP Platform &amp; IaC Kubernetes &amp; SRE AI &amp; MLOps FinOps &amp; Strategy Has Companion Video">
+<a class="nb-bp-card__visual" href="/images/nubenetes_gcp_gemini_cloud_assist_aiops_architecture.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: AIOps Blueprint: Google Cloud Gemini Cloud Assist for Multi-Agent Investigations and Proactive Operations"><img class="nb-bp-card__img" src="/images/nubenetes_gcp_gemini_cloud_assist_aiops_architecture.svg" alt="AIOps Blueprint: Google Cloud Gemini Cloud Assist for Multi-Agent Investigations and Proactive Operations" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Gemini Cloud Assist · Investigations · Two-Mode Identity · VPC-SC · MCP · Eventarc FinOps · Seat-Based (€)</span>
+</div>
+<h3 class="nb-bp-card__title">AIOps Blueprint: Google Cloud Gemini Cloud Assist for Multi-Agent Investigations and Proactive Operations</h3>
+<p class="nb-bp-card__summary">Google Cloud Gemini Cloud Assist unifies Application Design Center (ADC → Terraform), live console page-context chat, ranked source-linked Investigations, Proactive Alert &amp; Cost Optimization Agents (Private Preview), VPC Service Controls, and MCP...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/monitoring/#architectural-blueprint-google-cloud-gemini-cloud-assist-for-multi-agent-sre-and-proactive-operations">📖 Deep Dive</a>
+<a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_gcp_gemini_cloud_assist_aiops_architecture.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
 <a class="nb-bp-card__action" href="/videos/#enterprise-ai-agents-agentic-sre">📺 Series</a>
 </div>
 </div>
