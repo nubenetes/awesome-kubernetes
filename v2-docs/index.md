@@ -98,7 +98,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <a href="/blueprints/" style="text-decoration: none; color: inherit; display: block;">
     <div class="hero-badge-card hero-badge-card--cyan">
       <div class="hero-badge-icon">📐</div>
-      <div class="hero-badge-title">78 Blueprints</div>
+      <div class="hero-badge-title">80 Blueprints</div>
       <div class="hero-badge-subtitle">Vector SVG Gallery</div>
     </div>
   </a>
@@ -135,12 +135,12 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
     2. **Baseline-Mapped Layer**: Verified links mapped into the taxonomy and progressively upgraded during scheduled weekly AI sweeps.
 
     **Verified Inventory & Trust Metrics:**
-    - **V1 Base Archive**: 21,868 total resources indexed since 2018.
-    - **V2 Elite Selection**: 17,671 curated references (80.8% density ratio).
-    - **Verified Online Links**: 13,502 / 17,671 (76.4%)
-    - **Fresh Ecosystem Signal (2025–2026)**: 4,759 recently published or actively maintained resources.
-    - **Deep AI Architectural Summaries**: 12,571 / 17,671 (71.1%) *(+5,100 baseline-mapped entries queued for progressive refresh)*
-    - **GitHub Metadata & SPDX Licenses**: 2,167 / 2,258 (96.0%) repositories tracked (1,681 with verified open-source licenses)
+    - **V1 Base Archive**: 21,869 total resources indexed since 2018.
+    - **V2 Elite Selection**: 17,672 curated references (80.8% density ratio).
+    - **Verified Online Links**: 13,503 / 17,672 (76.4%)
+    - **Fresh Ecosystem Signal (2025–2026)**: 4,760 recently published or actively maintained resources.
+    - **Deep AI Architectural Summaries**: 12,572 / 17,672 (71.1%) *(+5,100 baseline-mapped entries queued for progressive refresh)*
+    - **GitHub Metadata & SPDX Licenses**: 2,167 / 2,259 (95.9%) repositories tracked (1,681 with verified open-source licenses)
     - **CNCF Landscape Projects Tracked**: 64 projects (Graduated, Incubating, Sandbox)
     - **OKF v0.3 & AI Endpoints**: [`/llms.txt`](/llms.txt) · [`/llms-full.txt`](/llms-full.txt) · [`/api/index.json`](/api/index.json) · [`/api/blueprints.json`](/api/blueprints.json)
 
@@ -1344,13 +1344,13 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 ## Visual Architecture Blueprints: Start Here and Track Guide
 
-Nubenetes curates **78 original, vendor-neutral visual architecture blueprints** organized across **7 balanced domain tracks** (**5 flagship panoramas open by default**, **73 deep-dive diagrams folded on demand** to keep the homepage fast and scannable). Instead of marketing slideware, every SVG distills real production trade-offs — CNCF project maturity, FinOps unit economics, Zero-Trust security boundaries, failure modes, and HTTP-200 verified official documentation — and links straight into a full category hub with YAML/CLI manifests, decision matrices, and V1 historical archives. Prefer a visual filterable catalog? Open the **[📐 Visual Architecture Blueprints Gallery](/blueprints/)** to filter all `78` vector diagrams by Cloud, Role, or Track.
+Nubenetes curates **80 original, vendor-neutral visual architecture blueprints** organized across **7 balanced domain tracks** (**5 flagship panoramas open by default**, **75 deep-dive diagrams folded on demand** to keep the homepage fast and scannable). Instead of marketing slideware, every SVG distills real production trade-offs — CNCF project maturity, FinOps unit economics, Zero-Trust security boundaries, failure modes, and HTTP-200 verified official documentation — and links straight into a full category hub with YAML/CLI manifests, decision matrices, and V1 historical archives. Prefer a visual filterable catalog? Open the **[📐 Visual Architecture Blueprints Gallery](/blueprints/)** to filter all `80` vector diagrams by Cloud, Role, or Track.
 
 1. **[Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`16` blueprints) — Master the core DevOps-to-Kubernetes mental model: Docker + K8s container lifecycle, Kubernetes `1.38` (`KEP-4960` / `KEP-3541`), `HPA`/`VPA`/`CA`, **KEDA + Knative event-driven `0→N`**, and Karpenter scaling, VM-to-K8s FinOps thresholds, 9-layer K8s defense-in-depth, **Zero-Trust PKI (`cert-manager` &amp; `SPIFFE/SPIRE`)**, AWS/Azure/GCP 3-tier security isolation + **Azure PaaS/Private AKS Defense-in-Depth**, **CNI &amp; eBPF data planes (`Cilium`/`Calico`/`OVN-K8s`)**, and modern Gateway API + Istio Ambient networking.
 2. **[Kubernetes Virtualization, Multi-Cluster, Storage and Resilience](#kubernetes-virtualization-multi-cluster-storage-and-resilience)** (`9` blueprints) — Essential for hybrid, on-premises, EU sovereign, and VMware-exit architects: `KubeVirt` vs. `KubeSwift`, `OpenShift Virtualization 5` vs. `SUSE Harvester (RKE2)` vs. `Talos`, **Multi-Tenancy &amp; Hosted Control Planes (`Capsule` vs. `vCluster` vs. `Kamaji` &amp; `HyperShift`)**, Cluster API multi-cloud/hosted control planes, `Rook-Ceph` vs. `Longhorn`/`OpenEBS`, and `Velero`/`VolSync` EU DORA disaster recovery.
 3. **[AI Engineering, Agentic Architectures and RAG](#ai-engineering-agentic-architectures-and-rag)** (`13` blueprints) — Bridge 48 foundational AI concepts into production systems: 9-layer agentic design, Zero-Trust request paths, **`Agent = Model + Harness` (`Microsoft Agent Framework`, Foundry Hosted Agents GA &amp; AKS)**, permission-aware RAG (`Foundry IQ`), **AWS Production RAG (`62% → 88%` hybrid retrieval evals, inline Bedrock Guardrails, doc ACLs &amp; immutable S3 audit logs)**, Google Cloud and Microsoft Foundry stacks, Kubeflow MCP v0.2, self-hosted K8s GPU inference (`vLLM`/`KServe`/`DRA`/`Kueue`), **NVIDIA Garak (`190+` LLM red-teaming probes for jailbreaks, prompt injection &amp; data leakage)**, and LLM Gateways.
 4. **[Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`17` blueprints) — Build repeatable Internal Developer Platforms without Click-Ops: the live-validated GKE reference platform ([`jenkins-2026`](https://github.com/nubenetes/jenkins-2026)), `Terraform/OpenTofu` vs. `Crossplane`/`Kro`, **AI-Authored IaC Comprehension &amp; Critique (`Bicep`, `Terraform`/`OpenTofu`, `Pulumi`/`CDK`, `Crossplane` &amp; `CloudFormation`)**, **Terraform/OpenTofu State Disaster Recovery (`terrafound` vs. `Terraformer`/`aztfexport`)**, `AVM` + AI-generated IaC governance + private Managed DevOps Pools, multi-region Azure `Simulated Stacks` (`terraform-azure-devops` `v1.8.14` + `v2.5.0-agentic` CAF/WAF Dec 2026 & Day-0-to-Decommission SRE blueprint), **GitHub Copilot App + Azure DevOps Repos (`Agent Merge`, signed-in user attribution &amp; ADO branch policy guardrails)**, Ansible, Argo CD v3.6 multi-org `repo-creds`, GitOps Secrets (`ESO`/`Sealed Secrets`/`SOPS`/`CSI`), Progressive Delivery (`Argo Rollouts` vs. `Flux + Flagger`), **Multi-Agent Read-Only GitOps Operations** (`7` agents, zero prod writes), **Kubernetes Policy-as-Code (`CEL`/`Kyverno`/`Gatekeeper`)**, and **Cloud Native Software Supply Chain Security (`SLSA L3`, `Syft`, `Trivy`, `Cosign`)**.
-5. **[Observability and AIOps](#observability-and-aiops)** (`9` blueprints) — Own your telemetry economics and cut observability ingest bills by `40–70%`: 7-pillar stacks (`Grafana 13.3.2 OSS` and `Datadog + Bits AI`), VS Code Copilot Azure Observability Skills, **Microsoft Azure SRE Agent (`3` operating patterns, `5` extension points, `allow`/`ask`/`deny` tool policies, retained operational memory &amp; Bicep IaC)**, two-tier OpenTelemetry Collector pipelines (`Agent DaemonSet → Gateway` Tail Sampling &amp; `eBPF`), regulated multi-account **Amazon EKS AIOps (`Amazon Bedrock AgentCore`, `7` specialist agents, `44` read-only tools, Hub-and-Spoke `AWS STS` boundaries)**, **AKS + Istio Upgrade 503 Outage RCA** (`PDB drain deadlocks, revision skew &amp; stale sidecar xDS routing`), **Cloud Native Chaos Engineering (`LitmusChaos` vs. `Chaos Mesh` vs. `AWS FIS` &amp; `Azure Chaos Studio`)**, and **Azure Availability Zone Down Drills (`Infrastructure Resiliency Manager` — managed fault injection, failover/reprotect, reverse failback &amp; Usage Plan governance)**.
+5. **[Observability and AIOps](#observability-and-aiops)** (`11` blueprints) — Own your telemetry economics and cut observability ingest bills by `40–70%`: 7-pillar stacks (`Grafana 13.3.2 OSS` and `Datadog + Bits AI`), VS Code Copilot Azure Observability Skills, **Microsoft Azure SRE Agent (`3` operating patterns, `5` extension points, `allow`/`ask`/`deny` tool policies, retained operational memory &amp; Bicep IaC)**, **AWS Ops Agent (`Agent Spaces`, Mitigation Plans with rollback, Critical Paths, PrivateLink, Remote MCP/A2A, FinOps Specialist &amp; `€0.00` idle billing)**, **Google Cloud Gemini Cloud Assist (`Investigations`, Proactive Alert/Cost Agents, Two-Mode Identity, VPC-SC &amp; MCP Agents-as-Tools)**, two-tier OpenTelemetry Collector pipelines (`Agent DaemonSet → Gateway` Tail Sampling &amp; `eBPF`), regulated multi-account **Amazon EKS AIOps (`Amazon Bedrock AgentCore`, `7` specialist agents, `44` read-only tools, Hub-and-Spoke `AWS STS` boundaries)**, **AKS + Istio Upgrade 503 Outage RCA** (`PDB drain deadlocks, revision skew &amp; stale sidecar xDS routing`), **Cloud Native Chaos Engineering (`LitmusChaos` vs. `Chaos Mesh` vs. `AWS FIS` &amp; `Azure Chaos Studio`)**, and **Azure Availability Zone Down Drills (`Infrastructure Resiliency Manager` — managed fault injection, failover/reprotect, reverse failback &amp; Usage Plan governance)**.
 6. **[APIs, Messaging, Streaming and Enterprise Integration](#apis-messaging-streaming-and-enterprise-integration)** (`11` blueprints) — Engineer resilient data-in-motion and persistent backends: 8 software architecture patterns traced end-to-end, REST vs. Event-Driven &amp; Richardson HATEOAS, **`mTLS` Authentication With Azure Functions**, `Apache Kafka 4.x` vs. RabbitMQ/`Amazon SQS`/`Pulsar`/`NATS`/`Redis Streams` plus **Stateful `WebSocket`/`QUIC`/`MQTT` + In-Process Hash Tables &amp; `CSP` Coroutines**, TIBCO BWCE migration, Notification &amp; Service Bus Claim-Check patterns, CDC, and `CloudNativePG` vs. Managed Cloud DBaaS.
 7. **[AI-Era Delivery, Methodologies and Engineering Roles](#ai-era-delivery-methodologies-and-engineering-roles)** (`3` blueprints) — Adapt engineering operating models and careers for `2026–2027`: Post-Scrum / Kanban WIP / `AWS AI-DLC` / `AI Software Factories` + AI-PM 2027 capabilities, **Software Engineer vs. AI Engineer &amp; DevOps/SRE (AI Platform &amp; AgentOps)** (unfolded deep analysis: pay curve, evals, guardrails, stack and no-PhD reality), and AI Engineer vs. ML Engineer.
 
@@ -1362,7 +1362,7 @@ Nubenetes curates **78 original, vendor-neutral visual architecture blueprints**
 
     *3-Step Study Loop:* Scan the SVG topology (`30 sec`) → Check the trade-off matrix &amp; production pitfalls (`2 min`) → Adapt the placeholder YAML/CLI reference inside the linked V2 category hub (`5 min`).
 
-    *Navigation Tip:* Use the sticky **On this page** outline in the right sidebar to jump straight to any of the `78` individual blueprints without scrolling through a duplicate table of contents, expand any folded card inline, or click **Open Full-Page Diagram ↗** for full-resolution vector SVG inspection.
+    *Navigation Tip:* Use the sticky **On this page** outline in the right sidebar to jump straight to any of the `80` individual blueprints without scrolling through a duplicate table of contents, expand any folded card inline, or click **Open Full-Page Diagram ↗** for full-resolution vector SVG inspection.
 
 <div class="devops-stack-showcase" markdown="1">
   <div class="devops-stack-guide" markdown="1">
@@ -1372,7 +1372,7 @@ Nubenetes curates **78 original, vendor-neutral visual architecture blueprints**
 
 | Engineering Problem or Question | Start With These Blueprints | Core Architectural Takeaway |
 | :--- | :--- | :--- |
-| **Pod failures, OOMKills, or `Pending` loops** | **[Pod Lifecycle](#foundations-blueprint-the-complete-kubernetes-pod-lifecycle-manifest-to-termination)** · **[HPA/VPA/CA](#kubernetes-autoscaling-blueprint-hpa-vs-vpa-vs-cluster-autoscaler)** · **[KEDA 0→N](#event-driven-and-scale-to-zero-autoscaling-keda-vs-hpa-vs-vpa-vs-knative)** · **[Karpenter](#node-autoscaling-blueprint-how-karpenter-scales-kubernetes-nodes-6-step-lifecycle)** · **[Bedrock AgentCore EKS AIOps](#aiops-blueprint-regulated-amazon-eks-troubleshooting-with-amazon-bedrock-agentcore)** · **[Azure SRE Agent AIOps](#aiops-blueprint-microsoft-azure-sre-agent-for-autonomous-incident-triage-and-governed-cloud-operations)** · **[AKS + Istio 503 RCA](#incident-rca-blueprint-aks-and-istio-upgrade-503-outage-pdb-drain-deadlocks-and-stale-sidecar-routing)** | Pair HPA/KEDA (replicas) + Karpenter (nodes), isolate VPA off HPA CPU metrics, decode `Pending`/`CrashLoopBackOff` cascades, or cut multi-tool triage with governed Read/Review AgentCore &amp; Azure SRE Agent threads. |
+| **Pod failures, OOMKills, or `Pending` loops** | **[Pod Lifecycle](#foundations-blueprint-the-complete-kubernetes-pod-lifecycle-manifest-to-termination)** · **[HPA/VPA/CA](#kubernetes-autoscaling-blueprint-hpa-vs-vpa-vs-cluster-autoscaler)** · **[KEDA 0→N](#event-driven-and-scale-to-zero-autoscaling-keda-vs-hpa-vs-vpa-vs-knative)** · **[Karpenter](#node-autoscaling-blueprint-how-karpenter-scales-kubernetes-nodes-6-step-lifecycle)** · **[Bedrock AgentCore EKS AIOps](#aiops-blueprint-regulated-amazon-eks-troubleshooting-with-amazon-bedrock-agentcore)** · **[Azure SRE Agent AIOps](#aiops-blueprint-microsoft-azure-sre-agent-for-autonomous-incident-triage-and-governed-cloud-operations)** · **[AWS Ops Agent AIOps](#aiops-blueprint-aws-ops-agent-for-autonomous-incident-response-and-governed-cloud-operations)** · **[GCP Gemini Cloud Assist](#aiops-blueprint-google-cloud-gemini-cloud-assist-for-multi-agent-investigations-and-proactive-operations)** · **[AKS + Istio 503 RCA](#incident-rca-blueprint-aks-and-istio-upgrade-503-outage-pdb-drain-deadlocks-and-stale-sidecar-routing)** | Pair HPA/KEDA (replicas) + Karpenter (nodes), isolate VPA off HPA CPU metrics, decode `Pending`/`CrashLoopBackOff` cascades, or cut multi-tool triage with governed Read/Review AgentCore, Azure SRE Agent, AWS Ops Agent &amp; Gemini Cloud Assist threads. |
 | **Exiting VMware / running VMs on K8s** | **[KubeVirt vs. KubeSwift](#architecture-comparison-kubevirt-vs-kubeswift-for-enterprise-vms-kubernetes-on-kubernetes-and-ai-agent-sandboxes)** · **[OCP 5 / Harvester / Talos](#enterprise-kubernetes-virtualization-and-vmware-exit-platforms-openshift-virtualization-5-vs-suse-harvester-rke2-vs-talos-and-kubevirt)** | Standardize on **KubeVirt** (CNCF Graduated) via OCP 5, Harvester (RKE2), or Talos; track KubeSwift for zero-NIC AI microVMs. |
 | **Rising observability / SaaS ingest bills** | **[OpenTelemetry Collector FinOps](#opentelemetry-collector-architecture-and-telemetry-finops-agent-vs-gateway-ebpf-and-tail-sampling)** | Separate `Agent` DaemonSets (`traceID` hashing) from `Gateway` Tail Sampling &amp; cardinality drops to cut bills `40–70%`. |
 | **Storing &amp; rotating secrets in GitOps** | **[GitOps Secrets Management](#gitops-secrets-management-compared-external-secrets-operator-vs-sealed-secrets-vs-sops-vs-secrets-store-csi)** | Replace static keys with OIDC Workload Identity first, then pick **ESO** (enterprise default), SOPS (bootstrap), or CSI `tmpfs`. |
@@ -3908,6 +3908,110 @@ Capabilities often overlap—and some platforms cover more than one role—but s
   </div>
 </div>
 
+### AIOps Blueprint: AWS Ops Agent for Autonomous Incident Response and Governed Cloud Operations
+
+!!! info "Formerly AWS DevOps Agent (re:Invent 2026) — Isolated Agent Spaces, Mitigation Plans with Rollback &amp; €0.00 Idle Billing"
+    **[AWS Ops Agent](https://aws.amazon.com/ops-agent/)** unifies CloudWatch, Datadog, Splunk, Grafana, GitHub, PagerDuty, ServiceNow, Slack, and Microsoft Teams inside isolated **[Agent Spaces](https://docs.aws.amazon.com/devopsagent/latest/userguide/about-aws-devops-agent-what-are-devops-agent-spaces.html)** — pairing GA **Code Change Risk Analysis** (free until Feb 2, 2027), **Critical Paths topology**, **Remote MCP/A2A**, **PrivateLink + CMK + GovCloud**, and pay-as-you-go **`€0.0076/active sec`** billing (`€0.00` idle). Expand below or read the full comparison matrix and Terraform snippet in [Monitoring and Observability](monitoring.md#architectural-blueprint-aws-ops-agent-for-autonomous-cloud-operations-and-governed-incident-response), or watch the [30-Part Video Masterclass (PLBr9Mb1r_dWM)](https://www.youtube.com/playlist?list=PLBr9Mb1r_dWM), [26-Min Overview Podcast (EN)](https://www.youtube.com/watch?v=GbLb1R9rtm0&list=PLBMAtCXWYfZA), [20-Min (ES)](https://www.youtube.com/watch?v=rWYxjoh3GaM&list=PLB-3xSV3dAoU), [FinOps Podcast (EN)](https://www.youtube.com/watch?v=VgEfDt5SEsE&list=PLBMAtCXWYfZA), and [FinOps Podcast (ES)](https://www.youtube.com/watch?v=X66Ac85_NMM&list=PLB-3xSV3dAoU).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">AWS Ops Agent · Agent Spaces · PrivateLink · MCP &amp; A2A · Terraform · CID OASIS · €0.00 Idle</span>
+
+  <div class="devops-stack-actions" markdown="1">
+
+[🔍 Full-Page Diagram ↗](images/nubenetes_aws_ops_agent_aiops_architecture.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [📺 30-Video Playlist ↗](https://www.youtube.com/playlist?list=PLBr9Mb1r_dWM){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [🎙️ FinOps Podcast (EN) ↗](https://www.youtube.com/watch?v=VgEfDt5SEsE&list=PLBMAtCXWYfZA){: .devops-stack-fullscreen .devops-stack-fullscreen--podcast target="_blank" rel="noopener noreferrer" } [🎙️ FinOps Podcast (ES) ↗](https://www.youtube.com/watch?v=X66Ac85_NMM&list=PLB-3xSV3dAoU){: .devops-stack-fullscreen .devops-stack-fullscreen--podcast target="_blank" rel="noopener noreferrer" } [🎥 Video Hub Track →](/videos/#enterprise-ai-agents-agentic-sre){: .devops-stack-fullscreen }
+
+  </div>
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🟠 Expand AWS Ops Agent AIOps, Security &amp; FinOps Blueprint (30-Part Playlist &amp; EN/ES Podcasts)</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![AWS Ops Agent Reference Architecture by Nubenetes showing 4 Core Capabilities, Agent Spaces, 5 Extensibility Primitives, Multi-Layered Security, Terraform IaC and EUR FinOps](images/nubenetes_aws_ops_agent_aiops_architecture.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_aws_ops_agent_aiops_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: AWS Ops Agent" }
+
+</div>
+
+<div class="devops-stack-visual devops-stack-visual--media" markdown="1">
+
+[![AWS Ops Agent (AWS SRE Agent): Executive ROI, Agent Spaces, MCP and FinOps (€) — 26-Minute NotebookLM Deep Dive Podcast by Nubenetes](images/nubenetes_aws_ops_agent_podcast_cover.webp){: .devops-stack-image .devops-stack-image--16x9 loading="lazy" decoding="async" }](https://www.youtube.com/watch?v=GbLb1R9rtm0&list=PLBMAtCXWYfZA){: .devops-stack-link .devops-stack-link--video target="_blank" rel="noopener noreferrer" title="Listen to the 26-Min AWS Ops Agent Deep Dive Podcast on YouTube (@nubenetes)" }
+
+<p class="devops-stack-caption" markdown="1">
+
+🎙️ Click the cover to play the **26-Min Podcast (EN)** · [**FinOps Podcast (EN)** ↗](https://www.youtube.com/watch?v=VgEfDt5SEsE&list=PLBMAtCXWYfZA) · [**FinOps Podcast (ES)** ↗](https://www.youtube.com/watch?v=X66Ac85_NMM&list=PLB-3xSV3dAoU) · 📺 [**30-Part Video Masterclass** ↗](https://www.youtube.com/playlist?list=PLBr9Mb1r_dWM) · 🎥 [**Video Hub** →](/videos/#enterprise-ai-agents-agentic-sre)
+
+</p>
+
+</div>
+
+1. **Four Core Capabilities &amp; Persistent Memories ([Overview](https://docs.aws.amazon.com/devopsagent/latest/userguide/about-aws-devops-agent.html), [Incident Response](https://docs.aws.amazon.com/devopsagent/latest/userguide/production-operations-autonomous-incident-response.html))**
+    - Combines autonomous incident response with rollback-ready Mitigation Plans, proactive Evaluations, GA Code Change Risk Analysis (free until Feb 2, 2027), Critical Paths topology, and Managed/Custom Memories.
+2. **Five Extensibility Primitives &amp; Terraform IaC ([Skills](https://docs.aws.amazon.com/devopsagent/latest/userguide/about-aws-devops-agent-devops-agent-skills-index.html), [MCP](https://docs.aws.amazon.com/devopsagent/latest/userguide/connecting-to-devops-agent-remote-servers-connecting-to-the-devops-agent-mcp-server.html), [A2A](https://docs.aws.amazon.com/devopsagent/latest/userguide/connecting-to-devops-agent-remote-servers-integrating-with-the-devops-agent-a2a-server.html), [Terraform](https://docs.aws.amazon.com/devopsagent/latest/userguide/getting-started-with-aws-devops-agent-getting-started-with-aws-devops-agent-using-terraform.html))**
+    - Extends via Skills Catalog, Networking/FinOps/Well-Architected/Bedrock specialists, Custom Agents, Kiro/Claude Code Remote MCP, and A2A — provisioned declaratively with `aws_devopsagent_agent_space`, CDK, or CloudFormation.
+3. **Security &amp; FinOps Pitfalls ([Security](https://docs.aws.amazon.com/devopsagent/latest/userguide/aws-devops-agent-security.html), [FinOps Specialist](https://docs.aws.amazon.com/devopsagent/latest/userguide/specialists-finops.html), [Pricing](https://aws.amazon.com/ops-agent/pricing/))**: Validate `aws:ResourceTag` support on IAM actions, note the FinOps preview (`us-east-1`) encrypts activity records with your CMK while FinOps chat storage uses a service-managed key, and track monthly expiring AWS Support credits (`30%/75%/100%`) via Cloud Intelligence Dashboards.
+
+👉 [**Explore the full AWS Ops Agent blueprint, Terraform HCL &amp; multi-cloud table in Monitoring →**](monitoring.md#architectural-blueprint-aws-ops-agent-for-autonomous-cloud-operations-and-governed-incident-response) · [📺 **30-Part YouTube Masterclass (PLBr9Mb1r_dWM)** ↗](https://www.youtube.com/playlist?list=PLBr9Mb1r_dWM) · [🎥 **Nubenetes Video Hub** →](/videos/#enterprise-ai-agents-agentic-sre)
+
+</details>
+
+  </div>
+</div>
+
+### AIOps Blueprint: Google Cloud Gemini Cloud Assist for Multi-Agent Investigations and Proactive Operations
+
+!!! info "Lifecycle Multi-Agent SRE — Source-Linked Investigations, Two-Mode Identity, VPC-SC &amp; Proactive Cost Agents"
+    **[Google Cloud Gemini Cloud Assist](https://cloud.google.com/products/gemini/cloud-assist)** unifies Application Design Center (`ADC → Terraform`), live console page-context chat, ranked source-linked **[Investigations](https://docs.cloud.google.com/cloud-assist/investigations)**, **[Proactive Alert &amp; Cost Optimization Agents](https://docs.cloud.google.com/cloud-assist/proactive-cost-optimization)** (Private Preview), **[VPC Service Controls](https://docs.cloud.google.com/cloud-assist/release-notes)**, and **[MCP Agents-as-Tools](https://docs.cloud.google.com/cloud-assist/configure-mcp)** inside one platform. Expand below or read the complete IAM, Audit Logs, and EUR licensing guide in [Monitoring and Observability](monitoring.md#architectural-blueprint-google-cloud-gemini-cloud-assist-for-multi-agent-sre-and-proactive-operations), or browse the [Nubenetes Video Hub](/videos/#enterprise-ai-agents-agentic-sre).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Gemini Cloud Assist · Investigations · Two-Mode Identity · VPC-SC · MCP · Eventarc FinOps · Seat-Based (€)</span>
+
+  <div class="devops-stack-actions" markdown="1">
+
+[🔍 Full-Page Diagram ↗](images/nubenetes_gcp_gemini_cloud_assist_aiops_architecture.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [🎥 Video Hub Track →](/videos/#enterprise-ai-agents-agentic-sre){: .devops-stack-fullscreen }
+
+  </div>
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🔵 Expand Google Cloud Gemini Cloud Assist Multi-Agent SRE &amp; Proactive FinOps Blueprint</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Google Cloud Gemini Cloud Assist Reference Architecture by Nubenetes showing Lifecycle SRE, Investigations, Proactive Agents, Two-Mode Identity, VPC Service Controls, MCP Agents-as-Tools and EUR Licensing](images/nubenetes_gcp_gemini_cloud_assist_aiops_architecture.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_gcp_gemini_cloud_assist_aiops_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Google Cloud Gemini Cloud Assist" }
+
+</div>
+
+<div class="devops-stack-visual devops-stack-visual--media" markdown="1">
+
+[![GCP Gemini Cloud Assist: Investigations, Security, MCP and FinOps (€) — NotebookLM Deep Dive Podcast Cover by Nubenetes](images/nubenetes_gcp_gemini_cloud_assist_podcast_cover.webp){: .devops-stack-image .devops-stack-image--16x9 loading="lazy" decoding="async" }](/videos/#enterprise-ai-agents-agentic-sre){: .devops-stack-link .devops-stack-link--video title="Browse @nubenetes Video Hub for GCP Gemini Cloud Assist Masterclass" }
+
+<p class="devops-stack-caption" markdown="1">
+
+🎥 Browse the companion `@nubenetes` 30-part video &amp; podcast masterclass in the [**Nubenetes Video Hub** →](/videos/#enterprise-ai-agents-agentic-sre)
+
+</p>
+
+</div>
+
+1. **Source-Linked Investigations &amp; Proactive Agents ([Investigations](https://docs.cloud.google.com/cloud-assist/investigations), [Proactive Cost Optimization](https://docs.cloud.google.com/cloud-assist/proactive-cost-optimization))**
+    - Correlates Logging, Monitoring, Trace, and Cloud Asset Inventory into fact-checkable **Observations** with Support handoffs, while Proactive Mode watches alerts and Cloud Billing anomalies (`1×/day/project`) surfacing fixes in Cloud Hub Optimization.
+2. **Two-Mode Identity, VPC-SC &amp; MCP Agents-as-Tools ([Agent Identity](https://docs.cloud.google.com/cloud-assist/proactive-agents-concepts), [MCP](https://docs.cloud.google.com/cloud-assist/configure-mcp), [Audit Logs](https://docs.cloud.google.com/cloud-assist/audit-logging))**
+    - Separates interactive **End-User Identity** (personal IAM + explicit mutation consent) from dedicated **Agent Identity** service accounts, runs inside **VPC Service Controls** (Aug 4, 2026), and exposes `ask_cloud_assist`, `design_infra`, and `investigate_issue` to Antigravity, Gemini CLI, and Cursor.
+3. **Gating &amp; FinOps Pitfall ([Pricing](https://cloud.google.com/products/gemini/pricing), [Eventarc Tasks](https://docs.cloud.google.com/cloud-assist/proactive-agents-tasks))**: Confirm **Google Cloud Premium Support** eligibility before planning Investigations or Proactive Mode (gated since Apr 10, 2026), filter Eventarc triggers specifically on cost-investigation completions before calling Cloud Run functions, and budget Enterprise seats (`€41.40–€49.68/user/mo`) separately from Support.
+
+👉 [**Explore the full Gemini Cloud Assist blueprint, gcloud IAM &amp; multi-cloud table in Monitoring →**](monitoring.md#architectural-blueprint-google-cloud-gemini-cloud-assist-for-multi-agent-sre-and-proactive-operations) · [🎥 **Nubenetes Video Hub** →](/videos/#enterprise-ai-agents-agentic-sre)
+
+</details>
+
+  </div>
+</div>
+
 ### Incident RCA Blueprint: AKS and Istio Upgrade 503 Outage (PDB Drain Deadlocks and Stale Sidecar Routing)
 
 !!! info "How Restricted Pod Disruption Budgets + Istio Revision Skew (asm-1-27 → asm-1-29) Knocked Out 30+ Microservices"
@@ -4768,7 +4872,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-2" href="/tags/#edge-ai" title="9 resources">Edge-Ai<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#edge-computing" title="5 resources">Edge-Computing<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#embeddings" title="4 resources">Embeddings<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-5" href="/tags/#emerging" title="953 resources">Emerging<span class="v2-heat-n">953</span></a>
+<a class="v2-heat-tag v2-heat-5" href="/tags/#emerging" title="954 resources">Emerging<span class="v2-heat-n">954</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#enterprise-ai" title="4 resources">Enterprise-Ai<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-5" href="/tags/#enterprise-stable" title="1369 resources">Enterprise-Stable<span class="v2-heat-n">1369</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#etcd" title="3 resources">Etcd<span class="v2-heat-n">3</span></a>
@@ -4869,4 +4973,4 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 
 ---
 
-**Reference:** [📐 78 Architecture Blueprints](blueprints.md) · [🗺️ Full Topic Map](topic-map.md) · [📐 Methodology &amp; Maturity Taxonomy](methodology.md) · [🎥 Agentic Video Hub](videos/index.md) · [🤖 llms-full.txt](/llms-full.txt) · [📦 JSON Catalog](/api/index.json)
+**Reference:** [📐 80 Architecture Blueprints](blueprints.md) · [🗺️ Full Topic Map](topic-map.md) · [📐 Methodology &amp; Maturity Taxonomy](methodology.md) · [🎥 Agentic Video Hub](videos/index.md) · [🤖 llms-full.txt](/llms-full.txt) · [📦 JSON Catalog](/api/index.json)

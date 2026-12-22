@@ -100,6 +100,22 @@
 
 > **2026+ Nubenetes Architectural Blueprint — OpenTelemetry Collector &amp; Telemetry FinOps**: Separate per-node **`Agent` DaemonSets** (`k8sattributes` + zero-code `eBPF` **[Grafana Beyla](https://grafana.com/docs/beyla/latest/)** + `loadbalancing` by `TraceID`) from scalable **`Gateway` Deployments** running **Tail Sampling** (`100%` errors/slow, `5–10%` baseline), PII redaction, and cardinality drops — cutting observability spend by **40–70%**. Explore the full **[V2 OpenTelemetry FinOps Blueprint](/monitoring/#architectural-blueprint-opentelemetry-collector-architecture-and-telemetry-finops)**.
 
+<center markdown="1">
+
+[![AWS Ops Agent (AWS SRE Agent) Reference Architecture by Nubenetes](images/nubenetes_aws_ops_agent_aiops_architecture.svg)](images/nubenetes_aws_ops_agent_aiops_architecture.svg)
+
+</center>
+
+> **2026+ Nubenetes Architectural Blueprint — AWS Ops Agent (Formerly AWS DevOps Agent)**: Autonomous SRE operations inside isolated **[Agent Spaces](https://docs.aws.amazon.com/devopsagent/latest/userguide/about-aws-devops-agent-what-are-devops-agent-spaces.html)** with rollback-ready Mitigation Plans, Critical Paths topology, GA Code Change Risk Analysis (free until Feb 2, 2027), AWS PrivateLink, Tag-Based IAM, CMK, Remote MCP/A2A, FinOps Specialist (`us-east-1` preview), Cloud Intelligence Dashboards (OASIS), and pay-as-you-go **`€0.0076/active sec`** billing (`€0.00` idle). Explore the **[V2 AWS Ops Agent Blueprint](/monitoring/#architectural-blueprint-aws-ops-agent-for-autonomous-cloud-operations-and-governed-incident-response)** · **[30-Part Video Masterclass (`PLBr9Mb1r_dWM`)](https://www.youtube.com/playlist?list=PLBr9Mb1r_dWM)** · **[AWS Ops Agent Docs](https://aws.amazon.com/ops-agent/)**.
+
+<center markdown="1">
+
+[![Google Cloud Gemini Cloud Assist Reference Architecture by Nubenetes](images/nubenetes_gcp_gemini_cloud_assist_aiops_architecture.svg)](images/nubenetes_gcp_gemini_cloud_assist_aiops_architecture.svg)
+
+</center>
+
+> **2026+ Nubenetes Architectural Blueprint — Google Cloud Gemini Cloud Assist**: Multi-agent SRE lifecycle spanning Application Design Center (`ADC → Terraform`), ranked source-linked **[Investigations](https://docs.cloud.google.com/cloud-assist/investigations)**, **[Proactive Alert and Cost Optimization Agents](https://docs.cloud.google.com/cloud-assist/proactive-cost-optimization)** (Private Preview for Premium Support), Two-Mode Identity (**End-User IAM** vs. dedicated **Agent Identity** service account), **VPC Service Controls**, Cloud Audit Logs, and **MCP Agents-as-Tools** (`ask_cloud_assist`, `design_infra`, `investigate_issue`). Explore the **[V2 Gemini Cloud Assist Blueprint](/monitoring/#architectural-blueprint-google-cloud-gemini-cloud-assist-for-multi-agent-sre-and-proactive-operations)** · **[Official GCP Docs](https://cloud.google.com/products/gemini/cloud-assist)**.
+
   - [Monitoring Distributed Systems - Google SRE Book](https://sre.google/sre-book/monitoring-distributed-systems) 🌟 - This chapter from the Google SRE book provides fundamental principles and best practices for building robust monitoring and alerting systems within distributed environments. It outlines guidelines on what constitutes an actionable alert that should interrupt a human and strategies for handling less critical issues.
   - [Monitor your Azure cloud estate - Cloud Adoption Framework](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/manage/monitor) - *(Related to azure topic)*
 

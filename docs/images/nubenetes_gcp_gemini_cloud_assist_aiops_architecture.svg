@@ -1,0 +1,253 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">Google Cloud Gemini Cloud Assist — Multi-Agent SRE, Investigations and Proactive FinOps</title>
+  <desc id="desc">Google Cloud Gemini Cloud Assist reference architecture showing the end-to-end multi-agent SRE lifecycle (Application Design Center to Terraform, page-context console chat, Investigations with ranked source-linked Observations and Google Support handoffs, Proactive Alert and Cost Optimization Agents), Two-Mode Security Identity (End-User IAM with explicit mutation consent vs Agent Identity dedicated service account, VPC Service Controls, Cloud Audit Logs), MCP Agents-as-Tools extensibility (ask_cloud_assist, design_infra, investigate_issue for Antigravity, Gemini CLI, Cursor), and Proactive FinOps with Cloud Hub Optimization, Eventarc to Cloud Run functions, and seat-based EUR pricing.</desc>
+  <defs>
+    <style>
+      .font { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+      .mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, monospace; }
+      .h1 { font-size: 25px; font-weight: 800; fill: #F8FAFC; }
+      .sub { font-size: 13px; font-weight: 500; fill: #94A3B8; }
+      .sec-title { font-size: 14.5px; font-weight: 800; fill: #F1F5F9; letter-spacing: 0.4px; }
+      .box-title { font-size: 13px; font-weight: 700; fill: #F8FAFC; }
+      .body { font-size: 11.8px; font-weight: 500; fill: #CBD5E1; }
+      .muted { font-size: 10.8px; font-weight: 500; fill: #94A3B8; }
+      .pill { font-size: 10.5px; font-weight: 800; letter-spacing: 0.45px; }
+      .code { font-size: 11px; font-weight: 600; fill: #E2E8F0; }
+    </style>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#60A5FA"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#A78BFA"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1600" height="1120" fill="#090E1A" rx="16"/>
+
+  <!-- Header -->
+  <rect x="28" y="22" width="1544" height="84" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="38" width="92" height="52" rx="10" fill="#172554" stroke="#60A5FA" stroke-width="1.5"/>
+  <text x="90" y="70" text-anchor="middle" class="font" font-size="16" font-weight="900" fill="#93C5FD">GCP AI</text>
+  <text x="152" y="57" class="font h1">Google Cloud Gemini Cloud Assist — Multi-Agent SRE &amp; Proactive FinOps</text>
+  <text x="152" y="84" class="font sub">Investigations &amp; Observations · Proactive Alert / Cost Agents · Two-Mode Identity · VPC-SC · MCP Agents-as-Tools · ADC → Terraform</text>
+  <rect x="1186" y="42" width="368" height="44" rx="10" fill="#172554" stroke="#60A5FA" stroke-width="1.5"/>
+  <text x="1370" y="69" text-anchor="middle" class="font pill" fill="#93C5FD">GEMINI CLOUD ASSIST · MCP · VPC-SC · EVENTARC</text>
+
+  <!-- LEFT COLUMN: Lifecycle & SRE Patterns -->
+  <rect x="28" y="124" width="352" height="824" rx="12" fill="#0F172A" stroke="#60A5FA" stroke-width="1.5"/>
+  <rect x="44" y="140" width="320" height="32" rx="6" fill="#172554"/>
+  <text x="204" y="161" text-anchor="middle" class="font sec-title" fill="#BFDBFE">End-to-End Multi-Agent Lifecycle</text>
+
+  <rect x="44" y="186" width="320" height="148" rx="10" fill="#111C33" stroke="#60A5FA" stroke-width="1.4"/>
+  <rect x="58" y="198" width="108" height="20" rx="4" fill="#172554" stroke="#60A5FA"/>
+  <text x="112" y="212" text-anchor="middle" class="font pill" fill="#93C5FD">DESIGN &amp; DEPLOY</text>
+  <text x="58" y="236" class="font box-title">Application Design Center (ADC)</text>
+  <text x="58" y="256" class="font body">• Natural language → visual diagrams</text>
+  <text x="58" y="276" class="font body">• Exports Terraform, <tspan class="mono">gcloud</tspan>, <tspan class="mono">kubectl</tspan></text>
+  <text x="58" y="296" class="font body">• Built-in or CI/CD pipeline deploy</text>
+  <text x="58" y="316" class="font muted">Cuts IaC authoring cycle time</text>
+
+  <rect x="44" y="346" width="320" height="142" rx="10" fill="#111C33" stroke="#38BDF8" stroke-width="1.4"/>
+  <rect x="58" y="358" width="128" height="20" rx="4" fill="#0E2942" stroke="#38BDF8"/>
+  <text x="122" y="372" text-anchor="middle" class="font pill" fill="#7DD3FC">CONTEXTUAL CHAT</text>
+  <text x="58" y="396" class="font box-title">Console Page-Context Assistant</text>
+  <text x="58" y="416" class="font body">• Reads project/org ID &amp; active URL</text>
+  <text x="58" y="436" class="font body">• Plain-language log summarization</text>
+  <text x="58" y="456" class="font body">• SCC &amp; Org Policy remediation guidance</text>
+  <text x="58" y="474" class="font muted">Minimizes hallucinations with live context</text>
+
+  <rect x="44" y="500" width="320" height="196" rx="10" fill="#111C33" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="58" y="512" width="184" height="20" rx="4" fill="#2B1A0D" stroke="#F59E0B"/>
+  <text x="150" y="526" text-anchor="middle" class="font pill" fill="#FCD34D">PREMIUM SUPPORT · RCA</text>
+  <text x="58" y="550" class="font box-title">Investigations &amp; Observations</text>
+  <text x="58" y="570" class="font body">• Correlates Logging, Monitoring, Trace</text>
+  <text x="68" y="588" class="font muted">&amp; Cloud Asset Inventory topology</text>
+  <text x="58" y="610" class="font body">• Ranked, source-linked Observations</text>
+  <text x="58" y="630" class="font body">• Probable root causes &amp; fixes</text>
+  <text x="58" y="650" class="font body">• Full Support-case diagnostic handoff</text>
+  <text x="58" y="676" class="font muted">Required since April 10, 2026</text>
+
+  <rect x="44" y="708" width="320" height="224" rx="10" fill="#23123D" stroke="#A78BFA" stroke-width="1.7"/>
+  <rect x="58" y="720" width="210" height="20" rx="4" fill="#15132B" stroke="#A78BFA"/>
+  <text x="163" y="734" text-anchor="middle" class="font pill" fill="#DDD6FE">PRIVATE PREVIEW · APR 2026</text>
+  <text x="58" y="758" class="font box-title" fill="#DDD6FE">Proactive Background Agents</text>
+  <text x="58" y="782" class="font body">• <tspan font-weight="700" fill="#F8FAFC">Alert Investigations:</tspan> auto-runs RCA</text>
+  <text x="68" y="800" class="font muted">when Cloud Alerting policies fire</text>
+  <text x="58" y="824" class="font body">• <tspan font-weight="700" fill="#F8FAFC">Cost Optimization:</tspan> watches Cloud</text>
+  <text x="68" y="842" class="font muted">Billing anomalies (max 1×/day/project)</text>
+  <rect x="58" y="860" width="292" height="54" rx="6" fill="#15132B" stroke="#8B5CF6"/>
+  <text x="204" y="882" text-anchor="middle" class="font body" fill="#C4B5FD">Results surface in Cloud Hub Optimization</text>
+  <text x="204" y="902" text-anchor="middle" class="font muted">&amp; emit Eventarc triggers to Cloud Run</text>
+
+  <!-- Arrow Left -> Center -->
+  <line x1="380" y1="320" x2="408" y2="320" stroke="#60A5FA" stroke-width="2.2" marker-end="url(#arr-blue)"/>
+  <line x1="380" y1="790" x2="408" y2="790" stroke="#A78BFA" stroke-width="2.2" marker-end="url(#arr-purple)"/>
+
+  <!-- CENTER COLUMN: Multi-Agent Core & MCP Agents-as-Tools -->
+  <rect x="408" y="124" width="760" height="476" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-width="1.6"/>
+  <rect x="424" y="140" width="728" height="32" rx="6" fill="#0E2942"/>
+  <text x="788" y="161" text-anchor="middle" class="font sec-title" fill="#BAE6FD">Core APIs, Grounding &amp; MCP Agents-as-Tools Extensibility</text>
+
+  <!-- API Control Bar -->
+  <rect x="424" y="186" width="728" height="84" rx="10" fill="#132238" stroke="#0284C7" stroke-width="1.4"/>
+  <text x="444" y="212" class="font box-title" fill="#7DD3FC">Control &amp; Telemetry APIs (Project: prod-platform-example)</text>
+  <text x="444" y="234" class="mono code" fill="#93C5FD">geminicloudassist.googleapis.com  +  cloudaicompanion.googleapis.com</text>
+  <text x="444" y="256" class="font body">Iterative tool calls · Parallel hypothesis testing · Long-term task memory across console &amp; IDE</text>
+
+  <!-- MCP Agents-as-Tools Box -->
+  <rect x="424" y="286" width="728" height="170" rx="10" fill="#111C33" stroke="#A78BFA" stroke-width="1.4"/>
+  <text x="444" y="312" class="font pill" fill="#C4B5FD">MODEL CONTEXT PROTOCOL (MCP) · PRIVATE PREVIEW · AGENTS-AS-TOOLS PATTERN</text>
+  <text x="444" y="334" class="font body">Exposes internal multi-agent reasoning directly into third-party IDEs: <tspan font-weight="700" fill="#F8FAFC">Antigravity</tspan>, <tspan font-weight="700" fill="#F8FAFC">Gemini CLI</tspan> &amp; <tspan font-weight="700" fill="#F8FAFC">Cursor</tspan></text>
+
+  <rect x="444" y="352" width="214" height="86" rx="8" fill="#1E1B4B" stroke="#818CF8"/>
+  <text x="551" y="376" text-anchor="middle" class="mono code" fill="#C7D2FE">ask_cloud_assist</text>
+  <text x="551" y="398" text-anchor="middle" class="font body">Primary umbrella</text>
+  <text x="551" y="418" text-anchor="middle" class="font muted">Full GCP agent expertise</text>
+
+  <rect x="681" y="352" width="214" height="86" rx="8" fill="#1E1B4B" stroke="#38BDF8"/>
+  <text x="788" y="376" text-anchor="middle" class="mono code" fill="#7DD3FC">design_infra</text>
+  <text x="788" y="398" text-anchor="middle" class="font body">ADC IaC lifecycle</text>
+  <text x="788" y="418" text-anchor="middle" class="font muted">Deploy &amp; fix security findings</text>
+
+  <rect x="918" y="352" width="214" height="86" rx="8" fill="#1E1B4B" stroke="#F59E0B"/>
+  <text x="1025" y="376" text-anchor="middle" class="mono code" fill="#FCD34D">investigate_issue</text>
+  <text x="1025" y="398" text-anchor="middle" class="font body">Quick or deep RCA</text>
+  <text x="1025" y="418" text-anchor="middle" class="font muted">Backed by Investigations</text>
+
+  <!-- Grounding & Custom Instructions -->
+  <rect x="424" y="472" width="356" height="110" rx="9" fill="#131B2E" stroke="#34D399" stroke-width="1.3"/>
+  <text x="440" y="496" class="font pill" fill="#6EE7B7">CUSTOM INSTRUCTIONS</text>
+  <text x="440" y="518" class="font box-title">Org Standards &amp; Guardrails</text>
+  <text x="440" y="538" class="font body">Enforce naming, tagging, Terraform</text>
+  <text x="440" y="558" class="font body">conventions &amp; architecture defaults</text>
+
+  <rect x="796" y="472" width="356" height="110" rx="9" fill="#131B2E" stroke="#38BDF8" stroke-width="1.3"/>
+  <text x="812" y="496" class="font pill" fill="#7DD3FC">CONFIGURE GROUNDING</text>
+  <text x="812" y="518" class="font box-title">Admin &amp; Prompt Governance</text>
+  <text x="812" y="538" class="font body">Control internal grounding sources,</text>
+  <text x="812" y="558" class="font body">prompt/response sharing &amp; opt-out</text>
+
+  <!-- BOTTOM CENTER: Proactive FinOps, Eventarc & Licensing -->
+  <rect x="408" y="618" width="760" height="330" rx="12" fill="#0F172A" stroke="#10B981" stroke-width="1.5"/>
+  <rect x="424" y="634" width="728" height="32" rx="6" fill="#0B2922"/>
+  <text x="788" y="655" text-anchor="middle" class="font sec-title" fill="#6EE7B7">Proactive FinOps Pipeline, Eventarc Automation &amp; EUR (€) Licensing</text>
+
+  <!-- 4-step FinOps Flow -->
+  <rect x="424" y="682" width="166" height="92" rx="8" fill="#111C33" stroke="#F59E0B"/>
+  <text x="507" y="706" text-anchor="middle" class="font pill" fill="#FCD34D">1 · TRIGGER</text>
+  <text x="507" y="728" text-anchor="middle" class="font box-title">Cloud Billing</text>
+  <text x="507" y="748" text-anchor="middle" class="font muted">Cost anomaly fires</text>
+  <text x="507" y="764" text-anchor="middle" class="font muted">(max 1×/day/project)</text>
+
+  <line x1="590" y1="728" x2="611" y2="728" stroke="#34D399" stroke-width="2" marker-end="url(#arr-green)"/>
+
+  <rect x="611" y="682" width="166" height="92" rx="8" fill="#111C33" stroke="#38BDF8"/>
+  <text x="694" y="706" text-anchor="middle" class="font pill" fill="#7DD3FC">2 · CORRELATE</text>
+  <text x="694" y="728" text-anchor="middle" class="font box-title">RCA Agent</text>
+  <text x="694" y="748" text-anchor="middle" class="font muted">Spikes &amp; idle high-</text>
+  <text x="694" y="764" text-anchor="middle" class="font muted">spend asset drivers</text>
+
+  <line x1="777" y1="728" x2="798" y2="728" stroke="#34D399" stroke-width="2" marker-end="url(#arr-green)"/>
+
+  <rect x="798" y="682" width="166" height="92" rx="8" fill="#111C33" stroke="#10B981"/>
+  <text x="881" y="706" text-anchor="middle" class="font pill" fill="#6EE7B7">3 · SURFACE</text>
+  <text x="881" y="728" text-anchor="middle" class="font box-title">Cloud Hub</text>
+  <text x="881" y="748" text-anchor="middle" class="font muted">Optimization view</text>
+  <text x="881" y="764" text-anchor="middle" class="font muted">&amp; remediation tips</text>
+
+  <line x1="964" y1="728" x2="985" y2="728" stroke="#34D399" stroke-width="2" marker-end="url(#arr-green)"/>
+
+  <rect x="985" y="682" width="167" height="92" rx="8" fill="#111C33" stroke="#A78BFA"/>
+  <text x="1068" y="706" text-anchor="middle" class="font pill" fill="#C4B5FD">4 · AUTOMATE</text>
+  <text x="1068" y="728" text-anchor="middle" class="font box-title">Eventarc</text>
+  <text x="1068" y="748" text-anchor="middle" class="font muted">→ Cloud Run funcs</text>
+  <text x="1068" y="764" text-anchor="middle" class="font muted">(Slack / Tickets)</text>
+
+  <!-- Licensing Strip -->
+  <rect x="424" y="790" width="234" height="142" rx="8" fill="#131B2E" stroke="#10B981" stroke-width="1.3"/>
+  <text x="440" y="814" class="font pill" fill="#6EE7B7">ANNUAL ENTERPRISE</text>
+  <text x="440" y="844" class="font" font-size="22" font-weight="800" fill="#F8FAFC">€41.40 / user</text>
+  <text x="440" y="866" class="font muted">$45/user/mo (1 USD ≈ €0.92)</text>
+  <text x="440" y="892" class="font body">10 users ≈ <tspan font-weight="700">€414/mo</tspan></text>
+  <text x="440" y="914" class="font body">50 users ≈ <tspan font-weight="700">€2,070/mo</tspan></text>
+
+  <rect x="671" y="790" width="234" height="142" rx="8" fill="#131B2E" stroke="#38BDF8" stroke-width="1.3"/>
+  <text x="687" y="814" class="font pill" fill="#7DD3FC">MONTHLY FLEXIBLE</text>
+  <text x="687" y="844" class="font" font-size="22" font-weight="800" fill="#F8FAFC">€49.68 / user</text>
+  <text x="687" y="866" class="font muted">$54/user/mo (no annual lock)</text>
+  <text x="687" y="892" class="font body">Includes Gen AI indemnification</text>
+  <text x="687" y="914" class="font muted">Predictable seat-based budget</text>
+
+  <rect x="918" y="790" width="234" height="142" rx="8" fill="#131B2E" stroke="#F59E0B" stroke-width="1.3"/>
+  <text x="934" y="814" class="font pill" fill="#FCD34D">CONTRACT GATING</text>
+  <text x="934" y="840" class="font box-title">Premium Support</text>
+  <text x="934" y="864" class="font body">• Required for Investigations</text>
+  <text x="934" y="884" class="font body">• Required for Proactive Alert</text>
+  <text x="944" y="902" class="font body">&amp; Cost Agents (Preview)</text>
+  <text x="934" y="922" class="font muted">Verify SKUs in Cloud Billing</text>
+
+  <!-- Arrow Center -> Right -->
+  <line x1="1168" y1="340" x2="1196" y2="340" stroke="#60A5FA" stroke-width="2.2" marker-end="url(#arr-blue)"/>
+  <line x1="1168" y1="740" x2="1196" y2="740" stroke="#34D399" stroke-width="2.2" marker-end="url(#arr-green)"/>
+
+  <!-- RIGHT COLUMN: Two-Mode Identity, VPC-SC & Audit Logs -->
+  <rect x="1196" y="124" width="376" height="824" rx="12" fill="#0F172A" stroke="#EF4444" stroke-width="1.5"/>
+  <rect x="1212" y="140" width="344" height="32" rx="6" fill="#2A1215"/>
+  <text x="1384" y="161" text-anchor="middle" class="font sec-title" fill="#FCA5A5">Two-Mode Identity &amp; Security</text>
+
+  <rect x="1212" y="186" width="344" height="150" rx="9" fill="#111C33" stroke="#34D399" stroke-width="1.4"/>
+  <text x="1228" y="210" class="font pill" fill="#6EE7B7">MODE 1 · END-USER IDENTITY</text>
+  <text x="1228" y="232" class="font box-title">Interactive Chat &amp; Requests</text>
+  <text x="1228" y="252" class="font body">• Inherits caller's personal IAM ceiling</text>
+  <text x="1228" y="272" class="font body">• <tspan class="mono">roles/geminicloudassist.user</tspan></text>
+  <text x="1228" y="292" class="font body">• <tspan class="mono">roles/cloudasset.viewer</tspan> (topology)</text>
+  <text x="1228" y="314" class="font body" fill="#6EE7B7">Explicit human consent for mutations</text>
+
+  <rect x="1212" y="350" width="344" height="134" rx="9" fill="#111C33" stroke="#A78BFA" stroke-width="1.4"/>
+  <text x="1228" y="374" class="font pill" fill="#C4B5FD">MODE 2 · AGENT IDENTITY</text>
+  <text x="1228" y="396" class="font box-title">Autonomous Background Tasks</text>
+  <text x="1228" y="416" class="font body">• Uses dedicated service account</text>
+  <text x="1228" y="436" class="font body">• Isolated from personal user tokens</text>
+  <text x="1228" y="458" class="font muted">Scoped strictly to least-privilege IAM</text>
+
+  <rect x="1212" y="498" width="344" height="118" rx="9" fill="#111C33" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="1228" y="522" class="font pill" fill="#7DD3FC">PERIMETER · AUG 4, 2026</text>
+  <text x="1228" y="544" class="font box-title">VPC Service Controls (VPC-SC)</text>
+  <text x="1228" y="564" class="font body">• Enforces enterprise data boundaries</text>
+  <text x="1228" y="584" class="font body">• Blocks exfiltration outside perimeter</text>
+  <text x="1228" y="602" class="font muted">Supports regulated cloud estates</text>
+
+  <rect x="1212" y="630" width="344" height="140" rx="9" fill="#111C33" stroke="#F59E0B" stroke-width="1.4"/>
+  <text x="1228" y="654" class="font pill" fill="#FCD34D">CLOUD AUDIT LOGS</text>
+  <text x="1228" y="676" class="font box-title">Full Traceability in Logs Explorer</text>
+  <text x="1228" y="698" class="mono code" fill="#FDE68A">serviceName="geminicloudassist</text>
+  <text x="1228" y="714" class="mono code" fill="#FDE68A">.googleapis.com"</text>
+  <text x="1228" y="736" class="font body">• ADMIN_READ / WRITE · DATA_READ / WRITE</text>
+  <text x="1228" y="756" class="font muted">Plus cloudaicompanion API audit entries</text>
+
+  <rect x="1212" y="784" width="344" height="148" rx="9" fill="#1E1B4B" stroke="#818CF8" stroke-width="1.3"/>
+  <text x="1228" y="808" class="font pill" fill="#C7D2FE">3 DEPLOYMENT TOPOLOGIES</text>
+  <text x="1228" y="830" class="font body">• <tspan font-weight="700" fill="#F8FAFC">Standard Console:</tspan> End-user IAM + ADC</text>
+  <text x="1228" y="852" class="font body">• <tspan font-weight="700" fill="#F8FAFC">Enterprise VPC-SC:</tspan> Perimeter + dedicated</text>
+  <text x="1238" y="870" class="font muted">Agent Identity SA + Eventarc automation</text>
+  <text x="1228" y="892" class="font body">• <tspan font-weight="700" fill="#F8FAFC">IDE-Integrated (MCP):</tspan> Antigravity /</text>
+  <text x="1238" y="910" class="font muted">Gemini CLI / Cursor (Private Preview)</text>
+
+  <!-- Footer -->
+  <rect x="28" y="968" width="1544" height="124" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="48" y="998" class="font sec-title" fill="#93C5FD">30 / 60 / 90-Day Safe Rollout Roadmap</text>
+  <rect x="48" y="1012" width="484" height="62" rx="8" fill="#111C33" stroke="#60A5FA"/>
+  <text x="64" y="1036" class="font box-title" fill="#93C5FD">Days 1–30 · Foundation &amp; IAM Hygiene</text>
+  <text x="64" y="1056" class="font muted">Enable APIs + least-privilege User/Asset roles + Audit Logs + ADC Terraform pilot</text>
+  <rect x="556" y="1012" width="488" height="62" rx="8" fill="#111C33" stroke="#F59E0B"/>
+  <text x="572" y="1036" class="font box-title" fill="#FCD34D">Days 31–60 · Investigations &amp; Grounding</text>
+  <text x="572" y="1056" class="font muted">Confirm Premium Support + validate Observations &amp; Support handoffs + Custom Instructions</text>
+  <rect x="1068" y="1012" width="484" height="62" rx="8" fill="#111C33" stroke="#10B981"/>
+  <text x="1084" y="1036" class="font box-title" fill="#6EE7B7">Days 61–90 · Proactive SRE, FinOps &amp; VPC-SC</text>
+  <text x="1084" y="1056" class="font muted">VPC-SC perimeter + Agent Identity SA + Cloud Hub + Eventarc alerts + MCP preview</text>
+  <text x="1552" y="998" text-anchor="end" class="font muted">Nubenetes Architecture Blueprint · Dec 2026 · Official Google Cloud Docs Grounded</text>
+</svg>

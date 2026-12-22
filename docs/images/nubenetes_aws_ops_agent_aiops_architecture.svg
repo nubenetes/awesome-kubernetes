@@ -1,0 +1,235 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">AWS Ops Agent (AWS SRE Agent) — Autonomous Operations, Security and EUR FinOps</title>
+  <desc id="desc">AWS Ops Agent (formerly AWS DevOps Agent, renamed at AWS re:Invent 2026) reference architecture showing 4 core capabilities (autonomous incident response with mitigation plans and rollback, proactive evaluations, GA code change risk analysis, on-demand chat with Critical Paths topology and Managed/Custom Memories), 5 extensibility primitives (Skills Catalog, Domain Specialists, Custom Agents, Remote MCP, Remote A2A), multi-layered security (Agent Spaces, Tag-Based IAM, Identity Center, PrivateLink, CMK, Prompt Injection Protection, GovCloud), IaC and multi-cloud integrations (Terraform, CDK, CloudFormation, Organizations, EventBridge, Azure), and pay-as-you-go EUR FinOps pricing with Cloud Intelligence Dashboards.</desc>
+  <defs>
+    <style>
+      .font { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+      .mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, monospace; }
+      .h1 { font-size: 25px; font-weight: 800; fill: #F8FAFC; }
+      .sub { font-size: 13px; font-weight: 500; fill: #94A3B8; }
+      .sec-title { font-size: 14.5px; font-weight: 800; fill: #F1F5F9; letter-spacing: 0.4px; }
+      .box-title { font-size: 13px; font-weight: 700; fill: #F8FAFC; }
+      .body { font-size: 11.8px; font-weight: 500; fill: #CBD5E1; }
+      .muted { font-size: 10.8px; font-weight: 500; fill: #94A3B8; }
+      .pill { font-size: 10.5px; font-weight: 800; letter-spacing: 0.45px; }
+      .code { font-size: 11px; font-weight: 600; fill: #E2E8F0; }
+    </style>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F59E0B"/>
+    </marker>
+    <marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#A78BFA"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1600" height="1120" fill="#090E1A" rx="16"/>
+
+  <!-- Header -->
+  <rect x="28" y="22" width="1544" height="84" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="38" width="92" height="52" rx="10" fill="#2B1A0D" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="90" y="70" text-anchor="middle" class="font" font-size="16" font-weight="900" fill="#FCD34D">AWS OPS</text>
+  <text x="152" y="57" class="font h1">AWS Ops Agent (AWS SRE Agent) — Autonomous Ops, Security &amp; EUR FinOps</text>
+  <text x="152" y="84" class="font sub">Formerly AWS DevOps Agent (re:Invent 2026) · Agent Spaces · Mitigation Plans · PrivateLink · MCP / A2A · €0.00 Idle Billing</text>
+  <rect x="1186" y="42" width="368" height="44" rx="10" fill="#2B1A0D" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="1370" y="69" text-anchor="middle" class="font pill" fill="#FCD34D">AWS OPS AGENT · MCP · A2A · TERRAFORM · FINOPS (€)</text>
+
+  <!-- LEFT COLUMN: 4 Core Capabilities + Topology & Memories -->
+  <rect x="28" y="124" width="352" height="824" rx="12" fill="#0F172A" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="44" y="140" width="320" height="32" rx="6" fill="#2B1A0D"/>
+  <text x="204" y="161" text-anchor="middle" class="font sec-title" fill="#FDE68A">4 Core Operational Capabilities</text>
+
+  <rect x="44" y="186" width="320" height="140" rx="10" fill="#111C33" stroke="#F59E0B" stroke-width="1.4"/>
+  <rect x="58" y="198" width="96" height="20" rx="4" fill="#2B1A0D" stroke="#F59E0B"/>
+  <text x="106" y="212" text-anchor="middle" class="font pill" fill="#FCD34D">CAPABILITY 1</text>
+  <text x="58" y="236" class="font box-title">Autonomous Incident Response</text>
+  <text x="58" y="256" class="font body">• Alarms, EventBridge, Webhooks, PagerDuty</text>
+  <text x="58" y="276" class="font body">• Mitigation Plans with rollback &amp; audit</text>
+  <text x="58" y="296" class="font body">• Review &amp; replay past investigations</text>
+  <text x="58" y="314" class="font muted">Human-gated before destructive actions</text>
+
+  <rect x="44" y="338" width="320" height="114" rx="10" fill="#111C33" stroke="#38BDF8" stroke-width="1.4"/>
+  <rect x="58" y="350" width="96" height="20" rx="4" fill="#0E2942" stroke="#38BDF8"/>
+  <text x="106" y="364" text-anchor="middle" class="font pill" fill="#7DD3FC">CAPABILITY 2</text>
+  <text x="58" y="388" class="font box-title">Proactive Evaluations</text>
+  <text x="58" y="408" class="font body">• Spots systemic reliability gaps early</text>
+  <text x="58" y="428" class="font body">• Learns from historical incident patterns</text>
+  <text x="58" y="444" class="font muted">Prevents repeat P1/Sev1 outages</text>
+
+  <rect x="44" y="464" width="320" height="118" rx="10" fill="#111C33" stroke="#10B981" stroke-width="1.4"/>
+  <rect x="58" y="476" width="128" height="20" rx="4" fill="#0B2922" stroke="#10B981"/>
+  <text x="122" y="490" text-anchor="middle" class="font pill" fill="#6EE7B7">GA DEC 2026 · FREE *</text>
+  <text x="58" y="514" class="font box-title">Code Change Risk Analysis</text>
+  <text x="58" y="534" class="font body">• Pre-deploy static &amp; dependency review</text>
+  <text x="58" y="554" class="font body">• Optional sandbox verification testing</text>
+  <text x="58" y="572" class="font muted">* Free until Feb 2, 2027 (promo period)</text>
+
+  <rect x="44" y="594" width="320" height="110" rx="10" fill="#111C33" stroke="#818CF8" stroke-width="1.4"/>
+  <rect x="58" y="606" width="96" height="20" rx="4" fill="#1E1B4B" stroke="#818CF8"/>
+  <text x="106" y="620" text-anchor="middle" class="font pill" fill="#C7D2FE">CAPABILITY 4</text>
+  <text x="58" y="644" class="font box-title">On-Demand Chat &amp; Directed Actions</text>
+  <text x="58" y="664" class="font body">• Web app, Slack code channels, Teams</text>
+  <text x="58" y="684" class="font body">• Remote MCP clients (Kiro, Claude Code)</text>
+
+  <rect x="44" y="718" width="320" height="214" rx="10" fill="#23123D" stroke="#A78BFA" stroke-width="1.7"/>
+  <text x="204" y="746" text-anchor="middle" class="font box-title" fill="#DDD6FE">Topology &amp; Persistent Memories</text>
+  <text x="60" y="772" class="font body">• Critical Paths topology view (Dec 18, 2026)</text>
+  <text x="70" y="790" class="font muted">Maps key request paths from connected repos</text>
+  <text x="60" y="814" class="font body">• Managed Memories (auto-learned patterns)</text>
+  <text x="60" y="836" class="font body">• Custom Memories (team runbook facts)</text>
+  <text x="60" y="858" class="font body">• Agent Instructions (per-space guardrails)</text>
+  <rect x="60" y="876" width="288" height="40" rx="6" fill="#15132B" stroke="#8B5CF6"/>
+  <text x="204" y="901" text-anchor="middle" class="font muted" fill="#C4B5FD">Accelerates junior on-call triage from Day 1</text>
+
+  <!-- Arrow Left -> Center -->
+  <line x1="380" y1="300" x2="408" y2="300" stroke="#F59E0B" stroke-width="2.2" marker-end="url(#arr-amber)"/>
+  <line x1="380" y1="650" x2="408" y2="650" stroke="#A78BFA" stroke-width="2.2" marker-end="url(#arr-purple)"/>
+
+  <!-- CENTER COLUMN: Agent Space + 5 Extensibility Primitives + IaC & Multi-Cloud -->
+  <rect x="408" y="124" width="760" height="534" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-width="1.6"/>
+  <rect x="424" y="140" width="728" height="32" rx="6" fill="#0E2942"/>
+  <text x="788" y="161" text-anchor="middle" class="font sec-title" fill="#BAE6FD">Agent Space Boundary — Isolation, Reasoning &amp; 5 Extensibility Primitives</text>
+
+  <!-- Inner Reasoning Bar -->
+  <rect x="424" y="186" width="728" height="86" rx="10" fill="#132238" stroke="#0284C7" stroke-width="1.4"/>
+  <text x="444" y="212" class="font box-title" fill="#7DD3FC">Account / OU Isolation: aws_devopsagent_agent_space (Account 111122223333)</text>
+  <text x="444" y="234" class="font body">Independent configs, IAM role boundaries, third-party bindings, chats &amp; investigations per team or environment</text>
+  <text x="444" y="256" class="mono code" fill="#93C5FD">Agent Space Constellations → Share structured insights safely across isolated team spaces</text>
+
+  <!-- 5 Extensibility Cards (Row 1: 3, Row 2: 2 wide) -->
+  <rect x="424" y="288" width="234" height="114" rx="9" fill="#111C33" stroke="#34D399" stroke-width="1.3"/>
+  <text x="440" y="312" class="font pill" fill="#6EE7B7">1 · SKILLS CATALOG</text>
+  <text x="440" y="334" class="font box-title">Ops Agent Skills</text>
+  <text x="440" y="354" class="font body">Reusable decision-tree</text>
+  <text x="440" y="372" class="font body">runbooks (e.g., -73% MTTR</text>
+  <text x="440" y="390" class="font muted">on Aurora PostgreSQL)</text>
+
+  <rect x="671" y="288" width="234" height="114" rx="9" fill="#111C33" stroke="#F59E0B" stroke-width="1.3"/>
+  <text x="687" y="312" class="font pill" fill="#FCD34D">2 · MANAGED SPECIALISTS</text>
+  <text x="687" y="334" class="font box-title">Domain Specialists</text>
+  <text x="687" y="354" class="font body">• Networking (VPC/TGW)</text>
+  <text x="687" y="372" class="font body">• FinOps (Preview us-east-1)</text>
+  <text x="687" y="390" class="font muted">• Well-Architected &amp; Bedrock</text>
+
+  <rect x="918" y="288" width="234" height="114" rx="9" fill="#111C33" stroke="#A78BFA" stroke-width="1.3"/>
+  <text x="934" y="312" class="font pill" fill="#C4B5FD">3 · CUSTOM AGENTS</text>
+  <text x="934" y="334" class="font box-title">Team SRE Subagents</text>
+  <text x="934" y="354" class="font body">Recurring scheduled checks</text>
+  <text x="934" y="372" class="font body">with structured custom</text>
+  <text x="934" y="390" class="font muted">JSON / Markdown outputs</text>
+
+  <rect x="424" y="416" width="356" height="110" rx="9" fill="#111C33" stroke="#38BDF8" stroke-width="1.3"/>
+  <text x="440" y="440" class="font pill" fill="#7DD3FC">4 · REMOTE MCP SERVER</text>
+  <text x="440" y="462" class="font box-title">IDE &amp; Coding Agent Integration</text>
+  <text x="440" y="482" class="font body">• Kiro power: <tspan class="mono">aws-ops-agent</tspan> (OPS_AGENT_TOKEN)</text>
+  <text x="440" y="502" class="font body">• Claude Code: <tspan class="mono">/aws-agents-for-devsecops:setup-ops-agent</tspan></text>
+  <text x="440" y="518" class="font muted">Authenticated live incident context in flow</text>
+
+  <rect x="796" y="416" width="356" height="110" rx="9" fill="#111C33" stroke="#EC4899" stroke-width="1.3"/>
+  <text x="812" y="440" class="font pill" fill="#F9A8D4">5 · REMOTE A2A SERVER</text>
+  <text x="812" y="462" class="font box-title">Agent-to-Agent Orchestration</text>
+  <text x="812" y="482" class="font body">• Open A2A protocol for external agent handoffs</text>
+  <text x="812" y="502" class="font body">• Connects enterprise ITSM &amp; custom orchestrators</text>
+  <text x="812" y="518" class="font muted">Standardized cross-ecosystem interoperability</text>
+
+  <!-- IaC & Ecosystem Band inside Center -->
+  <rect x="424" y="542" width="728" height="100" rx="10" fill="#131B2E" stroke="#334155" stroke-width="1.3"/>
+  <text x="444" y="566" class="font sec-title" fill="#E2E8F0">Ecosystem Connectors &amp; Declarative IaC</text>
+  <text x="444" y="588" class="font body">• <tspan font-weight="700" fill="#F8FAFC">Telemetry:</tspan> CloudWatch, Vended Logs, Datadog, Dynatrace, Grafana, New Relic, Splunk</text>
+  <text x="444" y="608" class="font body">• <tspan font-weight="700" fill="#F8FAFC">Code, Chat &amp; Multi-Cloud:</tspan> GitHub, GitLab, Azure DevOps, Azure Resources, PagerDuty, ServiceNow, Slack, Teams</text>
+  <text x="444" y="628" class="font body">• <tspan font-weight="700" fill="#F8FAFC">Provisioning:</tspan> Terraform (<tspan class="mono">aws_devopsagent_agent_space</tspan>), AWS CDK, CloudFormation, CLI, Organizations/OUs</text>
+
+  <!-- BOTTOM CENTER: Cloud Intelligence Dashboards + EUR FinOps -->
+  <rect x="408" y="676" width="760" height="272" rx="12" fill="#0F172A" stroke="#10B981" stroke-width="1.5"/>
+  <rect x="424" y="692" width="728" height="32" rx="6" fill="#0B2922"/>
+  <text x="788" y="713" text-anchor="middle" class="font sec-title" fill="#6EE7B7">Pay-As-You-Go EUR (€) FinOps &amp; Cloud Intelligence Dashboards (1 USD ≈ €0.92)</text>
+
+  <rect x="424" y="738" width="234" height="114" rx="8" fill="#111C33" stroke="#10B981" stroke-width="1.2"/>
+  <text x="440" y="762" class="font pill" fill="#6EE7B7">ACTIVE COMPUTE ONLY</text>
+  <text x="440" y="790" class="font" font-size="22" font-weight="800" fill="#F8FAFC">€0.0076 / sec</text>
+  <text x="440" y="812" class="font muted">$0.0083/s ≈ €27.49/active hr</text>
+  <text x="440" y="832" class="font body" fill="#6EE7B7">€0.00 billed while idle</text>
+
+  <rect x="671" y="738" width="234" height="114" rx="8" fill="#111C33" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="687" y="762" class="font pill" fill="#7DD3FC">TRIAL &amp; PROMOS</text>
+  <text x="687" y="786" class="font box-title">2-Month Free Trial</text>
+  <text x="687" y="806" class="font muted">10 spaces · 20h inv · 15h eval · 20h chat</text>
+  <text x="687" y="828" class="font body">Code Reviews free until Feb 2, 2027</text>
+
+  <rect x="918" y="738" width="234" height="114" rx="8" fill="#111C33" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="934" y="762" class="font pill" fill="#FCD34D">AWS SUPPORT CREDITS</text>
+  <text x="934" y="786" class="font body">• <tspan font-weight="700">100%</tspan> Unified Operations</text>
+  <text x="934" y="806" class="font body">• <tspan font-weight="700">75%</tspan> Enterprise Support</text>
+  <text x="934" y="826" class="font body">• <tspan font-weight="700">30%</tspan> Business Support+ (mo. exp.)</text>
+
+  <rect x="424" y="866" width="728" height="66" rx="8" fill="#131B2E" stroke="#10B981" stroke-width="1.2"/>
+  <text x="442" y="892" class="font box-title" fill="#6EE7B7">Cloud Intelligence Dashboards (CID · Dec 17, 2026) &amp; FinOps Specialist Nuance</text>
+  <text x="442" y="914" class="font body">Deploy <tspan class="mono">Ops Agent Spaces, Insights &amp; Statistics</tspan> in your AWS account · FinOps preview (<tspan class="mono">us-east-1</tspan>) is read-only &amp; 1:1 mapped</text>
+
+  <!-- Arrow Center -> Right -->
+  <line x1="1168" y1="360" x2="1196" y2="360" stroke="#38BDF8" stroke-width="2.2" marker-end="url(#arr-cyan)"/>
+  <line x1="1168" y1="780" x2="1196" y2="780" stroke="#34D399" stroke-width="2.2" marker-end="url(#arr-green)"/>
+
+  <!-- RIGHT COLUMN: Multi-Layered Security -->
+  <rect x="1196" y="124" width="376" height="824" rx="12" fill="#0F172A" stroke="#EF4444" stroke-width="1.5"/>
+  <rect x="1212" y="140" width="344" height="32" rx="6" fill="#2A1215"/>
+  <text x="1384" y="161" text-anchor="middle" class="font sec-title" fill="#FCA5A5">Multi-Layered Defense-in-Depth</text>
+
+  <rect x="1212" y="186" width="344" height="126" rx="9" fill="#111C33" stroke="#F87171" stroke-width="1.3"/>
+  <text x="1228" y="210" class="font pill" fill="#FCA5A5">1 · IAM &amp; ACCESS PROFILES</text>
+  <text x="1228" y="232" class="font box-title">Least Privilege &amp; SSO</text>
+  <text x="1228" y="252" class="font body">• <tspan class="mono">AIDevOpsAgentAccessPolicy</tspan></text>
+  <text x="1228" y="272" class="font body">• Tag-based <tspan class="mono">aws:ResourceTag</tspan> guards</text>
+  <text x="1228" y="292" class="font body">• IAM Identity Center / External IdP</text>
+
+  <rect x="1212" y="326" width="344" height="126" rx="9" fill="#111C33" stroke="#38BDF8" stroke-width="1.3"/>
+  <text x="1228" y="350" class="font pill" fill="#7DD3FC">2 · NETWORK ISOLATION</text>
+  <text x="1228" y="372" class="font box-title">AWS PrivateLink &amp; Private Tools</text>
+  <text x="1228" y="392" class="font body">• VPC Endpoints keep traffic private</text>
+  <text x="1228" y="412" class="font body">• Connects internal observability &amp; Git</text>
+  <text x="1228" y="432" class="font body">• No public internet traversal required</text>
+
+  <rect x="1212" y="466" width="344" height="148" rx="9" fill="#111C33" stroke="#F59E0B" stroke-width="1.3"/>
+  <text x="1228" y="490" class="font pill" fill="#FCD34D">3 · ENCRYPTION &amp; RESIDENCY</text>
+  <text x="1228" y="512" class="font box-title">KMS CMK Split (Critical Pitfall)</text>
+  <text x="1228" y="532" class="font body">• Home-region storage + Bedrock routing</text>
+  <text x="1228" y="552" class="font body">• Ops Agent FinOps activity: <tspan font-weight="700" fill="#FDE68A">Your CMK</tspan></text>
+  <text x="1228" y="572" class="font body">• FinOps space chats: <tspan font-weight="700" fill="#FCA5A5">Service-managed key</tspan></text>
+  <text x="1228" y="594" class="font muted">Validate data policy before enabling preview</text>
+
+  <rect x="1212" y="628" width="344" height="140" rx="9" fill="#111C33" stroke="#34D399" stroke-width="1.3"/>
+  <text x="1228" y="652" class="font pill" fill="#6EE7B7">4 · AUDIT, SAFETY &amp; COMPLIANCE</text>
+  <text x="1228" y="674" class="font box-title">Journal &amp; Prompt Injection Guard</text>
+  <text x="1228" y="694" class="font body">• Agent Journal &amp; full audit logging</text>
+  <text x="1228" y="714" class="font body">• Built-in Prompt Injection Protection</text>
+  <text x="1228" y="734" class="font body">• Mitigation Plan rollback &amp; safety checks</text>
+  <text x="1228" y="754" class="font muted">AWS GovCloud (US-West) available</text>
+
+  <rect x="1212" y="782" width="344" height="150" rx="9" fill="#1E1B4B" stroke="#818CF8" stroke-width="1.3"/>
+  <text x="1228" y="806" class="font pill" fill="#C7D2FE">3 DEPLOYMENT TOPOLOGIES</text>
+  <text x="1228" y="828" class="font body">• <tspan font-weight="700" fill="#F8FAFC">Standard Multi-Account:</tspan> Fast PoC / OUs</text>
+  <text x="1228" y="850" class="font body">• <tspan font-weight="700" fill="#F8FAFC">Private / Regulated:</tspan> PrivateLink + CMK</text>
+  <text x="1228" y="870" class="font muted">  + Identity Center + GovCloud (US-West)</text>
+  <text x="1228" y="892" class="font body">• <tspan font-weight="700" fill="#F8FAFC">Hybrid / Multi-Cloud:</tspan> AWS + Azure + MCP</text>
+  <text x="1228" y="914" class="font muted">Control plane is AWS-managed (not air-gapped)</text>
+
+  <!-- Footer -->
+  <rect x="28" y="968" width="1544" height="124" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="48" y="998" class="font sec-title" fill="#FDE68A">30 / 60 / 90-Day Safe Rollout Roadmap</text>
+  <rect x="48" y="1012" width="484" height="62" rx="8" fill="#111C33" stroke="#38BDF8"/>
+  <text x="64" y="1036" class="font box-title" fill="#7DD3FC">Days 1–30 · Pilot &amp; Read-Only Safety</text>
+  <text x="64" y="1056" class="font muted">Terraform Agent Space + CloudWatch + Git repo (Critical Paths) + free Code Reviews</text>
+  <rect x="556" y="1012" width="488" height="62" rx="8" fill="#111C33" stroke="#F59E0B"/>
+  <text x="572" y="1036" class="font box-title" fill="#FCD34D">Days 31–60 · Skills, Memory &amp; Mitigations</text>
+  <text x="572" y="1056" class="font muted">PagerDuty/ServiceNow + EventBridge + Custom Memories + human-reviewed Mitigation Plans</text>
+  <rect x="1068" y="1012" width="484" height="62" rx="8" fill="#111C33" stroke="#10B981"/>
+  <text x="1084" y="1036" class="font box-title" fill="#6EE7B7">Days 61–90 · Org Scale &amp; FinOps Governance</text>
+  <text x="1084" y="1056" class="font muted">CID OASIS Dashboard + PrivateLink/CMK + Remote MCP/A2A + AWS Support Credit tracking</text>
+  <text x="1552" y="998" text-anchor="end" class="font muted">Nubenetes Architecture Blueprint · Dec 2026 · Official AWS Docs Grounded</text>
+</svg>
