@@ -54,6 +54,7 @@
 > **Architectural Blueprint ([V2 Troubleshooting Hub](/kubernetes-troubleshooting/#architectural-blueprint-incident-rca-aks-and-istio-mesh-upgrade-503-outage-pdb-drain-deadlocks-and-revision-skew) · [AKS Istio Upgrade Docs](https://learn.microsoft.com/en-us/azure/aks/istio-upgrade)):** Traces how a restrictive `PodDisruptionBudget` blocking AKS node drains combined with an Istio `asm-1-27` → `asm-1-29` revision skew disconnected Kong's Istio sidecar from `istiod`, causing cluster-wide `503 Service Unavailable` across 30+ microservices—and details the PDB math and canary mesh upgrade safeguards to prevent it.
 
 - [==learnk8s.io: A visual guide on troubleshooting Kubernetes deployments== 🌟](https://learnkube.com/troubleshooting-deployments)
+- [labs.snowops.net: SnowOps Labs, practise Kubernetes troubleshooting on a local cluster](https://labs.snowops.net) An open-source lab that injects reversible faults (CrashLoopBackOff, blocked DNS egress, OOMKilled, a Helm release stuck in pending-upgrade) into a local k3d cluster and checks your fix against the live cluster.
 - [medium: 5 tips for troubleshooting apps on Kubernetes](https://medium.com/@alexellisuk/5-tips-for-troubleshooting-apps-on-kubernetes-835b6b539c24)
 - [managedkube.com: Troubleshooting a Kubernetes ingress](https://managedkube.com/kubernetes/trace/ingress/service/port/not/matching/pod/k8sbot/2019/02/13/trace-ingress.html)
 - [veducate.co.uk: How to fix in Kubernetes – Deleting a PVC stuck in status “Terminating”](https://veducate.co.uk/kubernetes-pvc-terminating)
