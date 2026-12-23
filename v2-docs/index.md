@@ -3963,7 +3963,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 ### AIOps Blueprint: Google Cloud Gemini Cloud Assist for Multi-Agent Investigations and Proactive Operations
 
 !!! info "Lifecycle Multi-Agent SRE — Source-Linked Investigations, Two-Mode Identity, VPC-SC &amp; Proactive Cost Agents"
-    **[Google Cloud Gemini Cloud Assist](https://cloud.google.com/products/gemini/cloud-assist)** unifies Application Design Center (`ADC → Terraform`), live console page-context chat, ranked source-linked **[Investigations](https://docs.cloud.google.com/cloud-assist/investigations)**, **[Proactive Alert &amp; Cost Optimization Agents](https://docs.cloud.google.com/cloud-assist/proactive-cost-optimization)** (Private Preview), **[VPC Service Controls](https://docs.cloud.google.com/cloud-assist/release-notes)**, and **[MCP Agents-as-Tools](https://docs.cloud.google.com/cloud-assist/configure-mcp)** inside one platform. Expand below or read the complete IAM, Audit Logs, and EUR licensing guide in [Monitoring and Observability](monitoring.md#architectural-blueprint-google-cloud-gemini-cloud-assist-for-multi-agent-sre-and-proactive-operations), or browse the [Nubenetes Video Hub](/videos/#enterprise-ai-agents-agentic-sre).
+    **[Google Cloud Gemini Cloud Assist](https://cloud.google.com/products/gemini/cloud-assist)** unifies Application Design Center (`ADC → Terraform`), live console page-context chat, ranked source-linked **[Investigations](https://docs.cloud.google.com/cloud-assist/investigations)**, **[Proactive Alert &amp; Cost Optimization Agents](https://docs.cloud.google.com/cloud-assist/proactive-cost-optimization)** (Private Preview), **[VPC Service Controls](https://docs.cloud.google.com/cloud-assist/release-notes)**, and **[MCP Agents-as-Tools](https://docs.cloud.google.com/cloud-assist/configure-mcp)** inside one platform. Expand below or read the complete IAM, Audit Logs, and EUR licensing guide in [Monitoring and Observability](monitoring.md#architectural-blueprint-google-cloud-gemini-cloud-assist-for-multi-agent-sre-and-proactive-operations), or watch the [30-Part Video Masterclass (PLfkep3Pg5NfA)](https://www.youtube.com/playlist?list=PLfkep3Pg5NfA), [26-Min Overview Podcast (EN)](https://www.youtube.com/watch?v=xmUdNdx7shk&list=PLBMAtCXWYfZA), [16-Min (ES)](https://www.youtube.com/watch?v=IqyrUZ5N-xA&list=PLB-3xSV3dAoU), [FinOps Podcast (EN)](https://www.youtube.com/watch?v=ir9im99R2jo&list=PLBMAtCXWYfZA), and [FinOps Podcast (ES)](https://www.youtube.com/watch?v=xnz2VhkXTPg&list=PLB-3xSV3dAoU).
 
 <div class="devops-stack-showcase" markdown="1">
   <div class="devops-stack-toolbar" markdown="1">
@@ -3972,14 +3972,14 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
   <div class="devops-stack-actions" markdown="1">
 
-[🔍 Full-Page Diagram ↗](images/nubenetes_gcp_gemini_cloud_assist_aiops_architecture.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [🎥 Video Hub Track →](/videos/#enterprise-ai-agents-agentic-sre){: .devops-stack-fullscreen }
+[🔍 Full-Page Diagram ↗](images/nubenetes_gcp_gemini_cloud_assist_aiops_architecture.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [📺 30-Video Playlist ↗](https://www.youtube.com/playlist?list=PLfkep3Pg5NfA){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [🎙️ FinOps Podcast (EN) ↗](https://www.youtube.com/watch?v=ir9im99R2jo&list=PLBMAtCXWYfZA){: .devops-stack-fullscreen .devops-stack-fullscreen--podcast target="_blank" rel="noopener noreferrer" } [🎙️ FinOps Podcast (ES) ↗](https://www.youtube.com/watch?v=xnz2VhkXTPg&list=PLB-3xSV3dAoU){: .devops-stack-fullscreen .devops-stack-fullscreen--podcast target="_blank" rel="noopener noreferrer" } [🎥 Video Hub Track →](/videos/#enterprise-ai-agents-agentic-sre){: .devops-stack-fullscreen }
 
   </div>
   </div>
   <div class="devops-stack-guide" markdown="1">
 
 <details class="devops-stack-details" markdown="1">
-<summary class="devops-stack-summary">🔵 Expand Google Cloud Gemini Cloud Assist Multi-Agent SRE &amp; Proactive FinOps Blueprint</summary>
+<summary class="devops-stack-summary">🔵 Expand Google Cloud Gemini Cloud Assist Multi-Agent SRE &amp; Proactive FinOps Blueprint (30-Part Playlist &amp; EN/ES Podcasts)</summary>
 
 <div class="devops-stack-visual" markdown="1">
 
@@ -3989,11 +3989,11 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 <div class="devops-stack-visual devops-stack-visual--media" markdown="1">
 
-[![GCP Gemini Cloud Assist: Investigations, Security, MCP and FinOps (€) — NotebookLM Deep Dive Podcast Cover by Nubenetes](images/nubenetes_gcp_gemini_cloud_assist_podcast_cover.webp){: .devops-stack-image .devops-stack-image--16x9 loading="lazy" decoding="async" }](/videos/#enterprise-ai-agents-agentic-sre){: .devops-stack-link .devops-stack-link--video title="Browse @nubenetes Video Hub for GCP Gemini Cloud Assist Masterclass" }
+[![GCP Gemini Cloud Assist: Investigations, Security, MCP and FinOps (€) — NotebookLM Deep Dive Podcast Cover by Nubenetes](images/nubenetes_gcp_gemini_cloud_assist_podcast_cover.webp){: .devops-stack-image .devops-stack-image--16x9 loading="lazy" decoding="async" }](https://www.youtube.com/watch?v=xmUdNdx7shk&list=PLBMAtCXWYfZA){: .devops-stack-link .devops-stack-link--video target="_blank" rel="noopener noreferrer" title="Listen to the 26-Min GCP Gemini Cloud Assist Deep Dive Podcast on YouTube (@nubenetes)" }
 
 <p class="devops-stack-caption" markdown="1">
 
-🎥 Browse the companion `@nubenetes` 30-part video &amp; podcast masterclass in the [**Nubenetes Video Hub** →](/videos/#enterprise-ai-agents-agentic-sre)
+🎙️ Click the cover to play the **26-Min Podcast (EN)** · [**FinOps Podcast (EN)** ↗](https://www.youtube.com/watch?v=ir9im99R2jo&list=PLBMAtCXWYfZA) · [**FinOps Podcast (ES)** ↗](https://www.youtube.com/watch?v=xnz2VhkXTPg&list=PLB-3xSV3dAoU) · 📺 [**30-Part Video Masterclass** ↗](https://www.youtube.com/playlist?list=PLfkep3Pg5NfA) · 🎥 [**Video Hub** →](/videos/#enterprise-ai-agents-agentic-sre)
 
 </p>
 
@@ -4005,7 +4005,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
     - Separates interactive **End-User Identity** (personal IAM + explicit mutation consent) from dedicated **Agent Identity** service accounts, runs inside **VPC Service Controls** (Aug 4, 2026), and exposes `ask_cloud_assist`, `design_infra`, and `investigate_issue` to Antigravity, Gemini CLI, and Cursor.
 3. **Gating &amp; FinOps Pitfall ([Pricing](https://cloud.google.com/products/gemini/pricing), [Eventarc Tasks](https://docs.cloud.google.com/cloud-assist/proactive-agents-tasks))**: Confirm **Google Cloud Premium Support** eligibility before planning Investigations or Proactive Mode (gated since Apr 10, 2026), filter Eventarc triggers specifically on cost-investigation completions before calling Cloud Run functions, and budget Enterprise seats (`€41.40–€49.68/user/mo`) separately from Support.
 
-👉 [**Explore the full Gemini Cloud Assist blueprint, gcloud IAM &amp; multi-cloud table in Monitoring →**](monitoring.md#architectural-blueprint-google-cloud-gemini-cloud-assist-for-multi-agent-sre-and-proactive-operations) · [🎥 **Nubenetes Video Hub** →](/videos/#enterprise-ai-agents-agentic-sre)
+👉 [**Explore the full Gemini Cloud Assist blueprint, gcloud IAM &amp; multi-cloud table in Monitoring →**](monitoring.md#architectural-blueprint-google-cloud-gemini-cloud-assist-for-multi-agent-sre-and-proactive-operations) · [📺 **30-Part YouTube Masterclass (PLfkep3Pg5NfA)** ↗](https://www.youtube.com/playlist?list=PLfkep3Pg5NfA) · [🎥 **Nubenetes Video Hub** →](/videos/#enterprise-ai-agents-agentic-sre)
 
 </details>
 
