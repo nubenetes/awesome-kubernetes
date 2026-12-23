@@ -4932,3 +4932,23 @@ dialog.nb-yt-theatre.nb-yt-theatre--short .nb-yt-theatre__stage {
     border: 2px solid CanvasText;
   }
 }
+
+.video-radar-group + .video-radar-group {
+  margin-top: 1.15rem;
+  padding-top: 1rem;
+  border-top: 1px dashed rgba(14, 116, 144, 0.22);
+}
+[data-md-color-scheme="slate"] .video-radar-group + .video-radar-group {
+  border-top-color: rgba(34, 211, 238, 0.22);
+}
+.video-radar-subhead {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: #0e7490;
+  margin: 0 0 0.65rem;
+}
+[data-md-color-scheme="slate"] .video-radar-subhead {
+  color: #67e8f9;
+}

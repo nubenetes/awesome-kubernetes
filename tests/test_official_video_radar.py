@@ -1,3 +1,4 @@
+import json
 import re
 import unittest
 from datetime import date
@@ -11,6 +12,7 @@ from src.official_video_radar import (
     OFFICIAL_RADAR_START,
     clean_video_summary,
     is_excluded_noise,
+    load_pinned_video_ids,
     load_radar_config,
     select_monthly_radar,
 )
@@ -47,12 +49,13 @@ def _cand(
 
 
 class TestOfficialVideoRadar(unittest.TestCase):
-    def test_nubenetes_and_noise_are_strictly_excluded(self):
+    def test_nubenetes_pinned_and_noise_are_strictly_excluded(self):
         cfg, _ = load_radar_config(OFFICIAL_RADAR_CHANNELS_PATH)
         self.assertIn(NUBENETES_CHANNEL_ID, cfg["excluded_channel_ids"])
         ref = date(2026, 12, 23)
         cands = [
             _cand("nub12345678", NUBENETES_CHANNEL_ID, "nubenetes", "Kubernetes AI Agents Deep Dive", "2026-12-20", 999999),
+            _cand("pin12345678", "UC9", "returngis", "Software Factory con GitHub Copilot", "2026-12-20", 99999, lang="es"),
             _cand("shr12345678", "UC1", "aws", "Kubernetes Tips #shorts", "2026-12-20", 50000, dur=55),
             _cand("apc12345678", "UC2", "gcp", "Kubernetes Asia Pacific Summit Recap", "2026-12-20", 50000),
             _cand("mlb12345678", "UC3", "gcp", "MLB + Gemini on Google Cloud", "2026-12-20", 500000),
@@ -62,9 +65,9 @@ class TestOfficialVideoRadar(unittest.TestCase):
             _cand("toc12345678", "UC8", "cncf", "TOC Meeting 2026 12 08 - Sandbox Review", "2026-12-20", 5000),
             _cand("ok112345678", "UC4", "cncf", "Kubernetes Gateway API in Production", "2026-12-20", 12000),
         ]
-        selected = select_monthly_radar(cands, cfg, reference_date=ref)
-        ids = [v["video_id"] for v in selected]
-        self.assertEqual(ids, ["ok112345678"])
+        grouped = select_monthly_radar(cands, cfg, reference_date=ref, excluded_video_ids={"pin12345678"})
+        self.assertEqual([v["video_id"] for v in grouped["en"]], ["ok112345678"])
+        self.assertEqual(grouped["es"], [])
         self.assertTrue(is_excluded_noise("New Way Now: Asia Pacific Kubernetes"))
         self.assertTrue(is_excluded_noise("Demo #shorts", "", "https://www.youtube.com/shorts/abc12345678"))
         self.assertTrue(is_excluded_noise("TOC Meeting 2026 12 08 - Sandbox Review"))
@@ -76,50 +79,56 @@ class TestOfficialVideoRadar(unittest.TestCase):
             _cand("iac12345678", "UC1", "redhat", "What is an Ansible Playbook?", "2026-12-20", 40000),
             _cand("k8s_ai_1234", "UC2", "cncf", "Treating Kubernetes as a Lean Kernel for AI Agents on Bare-Metal", "2026-12-18", 2000),
         ]
-        selected = select_monthly_radar(cands, cfg, reference_date=ref)
-        self.assertEqual([v["video_id"] for v in selected], ["k8s_ai_1234", "iac12345678"])
+        grouped = select_monthly_radar(cands, cfg, reference_date=ref)
+        self.assertEqual([v["video_id"] for v in grouped["en"]], ["k8s_ai_1234", "iac12345678"])
 
-    def test_window_fallback_diversity_and_spanish_cap_with_en_backfill(self):
+    def test_separate_9_en_and_9_es_with_diversity_and_fallback(self):
         cfg, _ = load_radar_config(OFFICIAL_RADAR_CHANNELS_PATH)
         ref = date(2026, 12, 23)
-        cands = [
-            # 4 ES videos (only 3 should be chosen, max 1 per vendor_group)
-            _cand("es100000001", "UCes1", "es_a", "Agentes de IA en Kubernetes", "2026-12-18", 250000, lang="es"),
-            _cand("es200000002", "UCes2", "es_b", "Agent Harness en 15 minutos para producción", "2026-12-15", 120000, lang="es"),
-            _cand("es300000003", "UCes3", "es_c", "Observabilidad con OpenTelemetry en Kubernetes", "2026-12-12", 90000, lang="es"),
-            _cand("es400000004", "UCes4", "es_d", "Docker y Terraform desde cero", "2026-12-11", 80000, lang="es"),
-            # Duplicate vendor_group in EN (only 1 should win)
-            _cand("en100000001", "UCen1", "aws", "Amazon EKS Auto Mode Deep Dive", "2026-12-20", 80000),
-            _cand("en1dup00002", "UCen1b", "aws", "AWS ECS & Kubernetes Networking", "2026-12-19", 70000),
-            _cand("en200000002", "UCen2", "azure", "AKS Confidential Computing Architecture", "2026-12-18", 60000),
-            _cand("en300000003", "UCen3", "gcp", "GKE Inference with vLLM and TPUs", "2026-12-17", 50000),
-            _cand("en400000004", "UCen4", "cncf", "Cilium eBPF & OpenTelemetry at Scale", "2026-12-16", 40000),
-            _cand("en500000005", "UCen5", "github", "GitHub Copilot Coding Agent Harness", "2026-12-15", 35000),
-            # 6th EN falls into 45-day fallback window
-            _cand("en600000006", "UCen6", "nvidia", "NVIDIA Nemotron LLM Inference on K8s", "2026-11-15", 30000),
-            # Too old even for fallback (>45 days)
-            _cand("old00000007", "UCen7", "redhat", "OpenShift Virtualization Overview", "2026-10-01", 90000),
+        cands = []
+        en_topics = [
+            ("aws", "Amazon EKS Auto Mode for AI Agents"),
+            ("azure", "AKS Confidential Computing Architecture"),
+            ("gcp", "GKE Inference with vLLM and TPUs"),
+            ("cncf", "Cilium eBPF & OpenTelemetry at Scale"),
+            ("github", "GitHub Copilot Coding Agent Harness"),
+            ("nvidia", "NVIDIA Nemotron On-Prem AI Inference"),
+            ("docker", "Docker Hardened Images for Kubernetes"),
+            ("redhat", "OpenShift 5 and Lightspeed AI"),
+            ("grafana", "Grafana Agent Observability with MCP"),
+            ("datadog", "Datadog SRE Agent Insights"),
         ]
-        selected = select_monthly_radar(cands, cfg, reference_date=ref)
-        self.assertEqual(len(selected), 9)
-        self.assertEqual(sum(1 for v in selected if v["language"] == "es"), 3)
-        self.assertEqual(sum(1 for v in selected if v["language"] == "en"), 6)
-        vgs = [v["vendor_group"] for v in selected]
-        self.assertEqual(len(vgs), len(set(vgs)), "Must enforce max 1 video per vendor_group")
-        self.assertIn("en600000006", [v["video_id"] for v in selected])
-        self.assertNotIn("old00000007", [v["video_id"] for v in selected])
-        # Row 1 order: 2 EN + 1 ES
-        self.assertEqual([v["language"] for v in selected[:3]], ["en", "en", "es"])
-        # Explicit 30-day expiration stamp
-        self.assertTrue(all(v["expires_at"] == "2027-01-22" for v in selected))
+        for i, (vg, title) in enumerate(en_topics, 1):
+            pub = "2026-11-15" if i == 9 else "2026-12-18"
+            cands.append(_cand(f"en{i:09d}", f"UCen{i}", vg, title, pub, 10000 + i * 1000))
+        # Duplicate vendor_group in EN must not double-count
+        cands.append(_cand("endup000001", "UCen1b", "aws", "AWS EKS Networking Deep Dive", "2026-12-20", 90000))
 
-        # Backfill EN when fewer than 3 ES videos qualify
-        no_es = [c for c in cands if c["language"] == "en" and c["video_id"] != "en1dup00002"]
-        sel_no_es = select_monthly_radar(no_es, cfg, reference_date=ref)
-        self.assertEqual(len(sel_no_es), 6)
-        self.assertEqual(sum(1 for v in sel_no_es if v["language"] == "es"), 0)
+        es_topics = [
+            ("es1", "Agentes de IA en Kubernetes"),
+            ("es2", "Agent Harness en 15 minutos para producción"),
+            ("es3", "Observabilidad con OpenTelemetry en Kubernetes"),
+            ("es4", "Docker y Terraform desde cero"),
+            ("es5", "Aprende DevOps con Linux, Nginx y Bash"),
+            ("es6", "Prompt Injection en Agentes de IA"),
+            ("es7", "Context rot e ingeniería de contexto en agentes"),
+            ("es8", "Hosting y Postgres en AWS Amplify"),
+            ("es9", "Aprende MCP y servidores para agentes"),
+            ("es10", "Nix y Flakes reproducibles sin contenedores"),
+        ]
+        for i, (vg, title) in enumerate(es_topics, 1):
+            cands.append(_cand(f"es{i:09d}", f"UCes{i}", vg, title, "2026-12-15", 20000 + i * 1000, lang="es"))
+        cands.append(_cand("old00000007", "UCold", "suse", "OpenShift Virtualization Overview", "2026-10-01", 90000))
 
-    def test_clean_video_summary_strips_links_and_promo_boilerplate(self):
+        grouped = select_monthly_radar(cands, cfg, reference_date=ref)
+        self.assertEqual(len(grouped["en"]), 9)
+        self.assertEqual(len(grouped["es"]), 9)
+        self.assertEqual(len({v["vendor_group"] for v in grouped["en"]}), 9)
+        self.assertEqual(len({v["vendor_group"] for v in grouped["es"]}), 9)
+        self.assertNotIn("old00000007", [v["video_id"] for v in grouped["en"]])
+        self.assertTrue(all(v["expires_at"] == "2027-01-22" for v in grouped["en"] + grouped["es"]))
+
+    def test_clean_video_summary_strips_links_sponsors_and_cta_boilerplate(self):
         raw_google = (
             "Google Antigravity → https://g.dev/ai/antigravity-gcs\n"
             "How did AI coding change in 2026, and what comes next in 2027?\n"
@@ -131,21 +140,16 @@ class TestOfficialVideoRadar(unittest.TestCase):
             "bettatechyt@gmail.com\n"
         )
         self.assertEqual(clean_video_summary(raw_promo), "")
-        raw_short_intro = "That’s a wrap! 2026 has been a landmark year for AI research across reasoning and science."
-        self.assertIn("landmark year for AI research", clean_video_summary(raw_short_intro))
         raw_es_cta = (
             "Hablemos del supuesto crackeo al RSA.\n"
             "Checkeá VulnFox en https://vulnfox.example\n"
             "Comunicado de https://example.com\n"
         )
-        cleaned_es = clean_video_summary(raw_es_cta)
-        self.assertEqual(cleaned_es, "Hablemos del supuesto crackeo al RSA.")
-        self.assertNotIn("Checkeá", cleaned_es)
-        self.assertNotIn("Comunicado", cleaned_es)
+        self.assertEqual(clean_video_summary(raw_es_cta), "Hablemos del supuesto crackeo al RSA.")
+        raw_sponsor = "LiberNovo Omni Pro, la silla ergonómica dinámica que uso cada día.\n"
+        self.assertEqual(clean_video_summary(raw_sponsor), "")
 
-    def test_rendered_homepage_radar_and_workflow_wiring(self):
-        import json
-
+    def test_rendered_homepage_radar_9_en_and_9_es_and_workflow_wiring(self):
         idx_md = Path("v2-docs/index.md").read_text(encoding="utf-8")
         self.assertIn(OFFICIAL_RADAR_START, idx_md)
         self.assertIn(OFFICIAL_RADAR_END, idx_md)
@@ -153,26 +157,40 @@ class TestOfficialVideoRadar(unittest.TestCase):
         self.assertLess(idx_md.index(OFFICIAL_RADAR_END), idx_md.index("## Visual Architecture Blueprints: Start Here and Track Guide"))
 
         radar_block = idx_md[idx_md.index(OFFICIAL_RADAR_START):idx_md.index(OFFICIAL_RADAR_END)]
-        self.assertIn('id="official-radar-expand-more"', radar_block)
         self.assertNotIn("<iframe", radar_block.lower())
         self.assertNotIn(NUBENETES_CHANNEL_ID, radar_block)
 
-        cards = re.findall(r'<div class="(video-spotlight-card(?: [^"]*)?)">', radar_block)
-        self.assertEqual(len(cards), 9)
-        self.assertEqual(sum("--extra" not in c for c in cards), 3)
-        self.assertEqual(sum("--extra" in c for c in cards), 6)
+        # English group MUST appear clearly separated BEFORE Spanish group
+        en_marker = '<div class="video-radar-group video-radar-group--en">'
+        es_marker = '<div class="video-radar-group video-radar-group--es">'
+        self.assertIn(en_marker, radar_block)
+        self.assertIn(es_marker, radar_block)
+        self.assertLess(radar_block.index(en_marker), radar_block.index(es_marker))
+
+        en_block = radar_block[radar_block.index(en_marker):radar_block.index(es_marker)]
+        es_block = radar_block[radar_block.index(es_marker):]
+
+        for block, tid in ((en_block, "official-radar-en-expand-more"), (es_block, "official-radar-es-expand-more")):
+            self.assertIn(f'id="{tid}"', block)
+            cards = re.findall(r'<div class="(video-spotlight-card(?: [^"]*)?)">', block)
+            self.assertEqual(len(cards), 9)
+            self.assertEqual(sum("--extra" not in c for c in cards), 3)
+            self.assertEqual(sum("--extra" in c for c in cards), 6)
+
+        # Zero pinned video duplication inside Radar
+        for pid in load_pinned_video_ids():
+            if len(pid) == 11:
+                self.assertNotIn(pid, radar_block, f"Pinned video {pid} duplicated inside Official Radar")
 
         m_jsonld = re.search(r'<script type="application/ld\+json">(.*?)</script>', radar_block)
         self.assertIsNotNone(m_jsonld)
         payload = json.loads(m_jsonld.group(1))
         self.assertEqual(payload.get("@type"), "ItemList")
-        self.assertEqual(payload.get("numberOfItems"), 9)
+        self.assertEqual(payload.get("numberOfItems"), 18)
 
-        # Snapshot exists and has zero @nubenetes items
         snap_txt = Path(OFFICIAL_RADAR_SNAPSHOT_PATH).read_text(encoding="utf-8")
         self.assertNotIn(NUBENETES_CHANNEL_ID, snap_txt)
 
-        # Monthly + weekly workflow wired
         wf = Path(".github/workflows/03.3.agentic_v2_videos.yml").read_text(encoding="utf-8")
         self.assertIn("python src/official_video_radar.py", wf)
         self.assertIn("python src/official_video_radar.py --stats-only", wf)

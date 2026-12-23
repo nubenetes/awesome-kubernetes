@@ -4,26 +4,26 @@
 # Governance:
 # - Strictly isolated from data/pinned_videos.yaml (the 9 manual permanent cards)
 #   and from data/inventory.sql / data/inventory.yaml.
-# - Strictly excludes @nubenetes (UCnrc0CFnNJSG2Kt4Ohdr3UA).
+# - Strictly excludes @nubenetes (UCnrc0CFnNJSG2Kt4Ohdr3UA) and any pinned video ID.
 # - Focused on Kubernetes (cloud & on-prem), IaC, Observability, DevOps, and SRE,
 #   prioritizing Agentic AI Platforms on Kubernetes / cloud & on-prem infrastructure.
 # - Auto-rotates monthly on the 1st (30-day rolling window, 45-day fallback only
-#   if fewer than total_videos qualify) and refreshes YouTube stats every Sunday.
-# - Target mix: 9 total videos (3 visible + 6 expandable):
-#     * Up to 3 Spanish high-value tech channels (min 15k views + strict topic fit)
-#     * Remaining slots (6..9) filled by verified global/US/Anglo official vendor channels
+#   if a language falls short of 9 qualified videos) and refreshes stats weekly.
+# - Two clearly separated subsections (English FIRST, then Spanish):
+#     * 9 English Official Verified US/Global Corporate & CNCF channels (3 visible + 6 expandable)
+#     * 9 Spanish High-Value DevOps / K8s / Cloud / Agentic-AI channels (3 visible + 6 expandable)
 #     * Max 1 video per vendor_group per monthly cycle (anti-monopoly diversity cap)
 
 config:
-  total_videos: 9
-  visible_videos: 3
-  max_spanish: 3
+  en_total: 9
+  es_total: 9
+  visible_per_language: 3
   window_days: 30
   fallback_window_days: 45
   max_per_vendor_group: 1
   min_duration_seconds: 180
   default_min_views_en: 500
-  default_min_views_es: 15000
+  default_min_views_es: 2000
   excluded_channel_ids:
     - "UCnrc0CFnNJSG2Kt4Ohdr3UA"  # @nubenetes (never include in external radar)
 
@@ -227,7 +227,7 @@ channels:
     tier: "official_vendor"
     accent_profile: "us_anglo"
 
-  # --- Spanish High-Value Verified DevOps / K8s / Agentic Tech Channels (up to 3 slots, min 15k views) ---
+  # --- Spanish High-Value DevOps / K8s / Cloud / Agentic-AI Channels (9 picks) ---
   - channel_id: "UCrBzBOMcUVV8ryyAU_c6P5g"
     handle: "@PeladoNerd"
     name: "Pelado Nerd"
@@ -235,16 +235,14 @@ channels:
     vendor_group: "peladonerd"
     language: "es"
     tier: "spanish_tech"
-    min_views: 15000
 
-  - channel_id: "UC9IKtxn9AIGelnYmwYr0Lxw"
-    handle: "@CodelyTV"
-    name: "CodelyTV"
-    badge: "ES · CODELYTV"
-    vendor_group: "codelytv"
+  - channel_id: "UC8LeXCWOalN8SxlrPcG-PaQ"
+    handle: "@midudev"
+    name: "midudev"
+    badge: "ES · MIDUDEV"
+    vendor_group: "midudev"
     language: "es"
     tier: "spanish_tech"
-    min_views: 15000
 
   - channel_id: "UCxPD7bsocoAMq8Dj18kmGyQ"
     handle: "@mouredev"
@@ -253,4 +251,76 @@ channels:
     vendor_group: "mouredev"
     language: "es"
     tier: "spanish_tech"
-    min_views: 15000
+
+  - channel_id: "UC9IKtxn9AIGelnYmwYr0Lxw"
+    handle: "@CodelyTV"
+    name: "CodelyTV"
+    badge: "ES · CODELYTV"
+    vendor_group: "codelytv"
+    language: "es"
+    tier: "spanish_tech"
+
+  - channel_id: "UC4FHiPgS1KXkUMx3dxBUtPg"
+    handle: "@HolaMundoDev"
+    name: "HolaMundo"
+    badge: "ES · HOLAMUNDO"
+    vendor_group: "holamundo"
+    language: "es"
+    tier: "spanish_tech"
+
+  - channel_id: "UC140iBrEZbOtvxWsJ-Tb0lQ"
+    handle: "@ReturnGIS"
+    name: "return(GiS);"
+    badge: "ES · RETURN(GIS)"
+    vendor_group: "returngis"
+    language: "es"
+    tier: "spanish_tech"
+
+  - channel_id: "UCbx_d228PdYwgB4Jz202SIQ"
+    handle: "@GentlemanProgramming"
+    name: "Gentleman Programming"
+    badge: "ES · GENTLEMAN"
+    vendor_group: "gentleman"
+    language: "es"
+    tier: "spanish_tech"
+
+  - channel_id: "UCMn28O1sQGochG94HdlthbA"
+    handle: "@FaztCode"
+    name: "Fazt Code"
+    badge: "ES · FAZT CODE"
+    vendor_group: "fazt"
+    language: "es"
+    tier: "spanish_tech"
+
+  - channel_id: "UCDUdeFslCNoM29MAlZOfdWQ"
+    handle: "@hdeleonnet"
+    name: "hdeleon.net"
+    badge: "ES · HDELEON"
+    vendor_group: "hdeleon"
+    language: "es"
+    tier: "spanish_tech"
+
+  - channel_id: "UCJgGc8pQO1lv04VXrBxA_Hg"
+    handle: "@carlosazaustre"
+    name: "Carlos Azaustre"
+    badge: "ES · CARLOS AZAUSTRE"
+    vendor_group: "azaustre"
+    language: "es"
+    tier: "spanish_tech"
+
+  - channel_id: "UCjXAQ-cayM4mIZmUZKMFW_w"
+    handle: "@ProgramadorX"
+    name: "Programador X"
+    badge: "ES · PROGRAMADOR X"
+    vendor_group: "programadorx"
+    language: "es"
+    tier: "spanish_tech"
+
+  - channel_id: "UCa-FcaB75ZtqWd1YCWW6INQ"
+    handle: "@295devops"
+    name: "295DevOps"
+    badge: "ES · 295DEVOPS"
+    vendor_group: "295devops"
+    language: "es"
+    tier: "spanish_tech"
+    min_views: 300

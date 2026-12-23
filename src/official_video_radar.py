@@ -26,6 +26,7 @@ import yaml
 
 OFFICIAL_RADAR_CHANNELS_PATH = "data/official_radar_channels.yaml"
 OFFICIAL_RADAR_SNAPSHOT_PATH = "data/official_radar_videos.yaml"
+PINNED_VIDEOS_PATH = "data/pinned_videos.yaml"
 OFFICIAL_RADAR_START = "<!-- OFFICIAL_RADAR_START -->"
 OFFICIAL_RADAR_END = "<!-- OFFICIAL_RADAR_END -->"
 VIDEO_SPOTLIGHT_END = "<!-- VIDEO_SPOTLIGHT_END -->"
@@ -43,7 +44,9 @@ _NOISE_RE = re.compile(
     r"new way now|cyber motion|digital twins|smart warehouses|crackeo|rsa|estamos en peligro|"
     r"noticias programaci\w*|ofertas tech|no code|data expo|executive recap|highlights of kubecon|"
     r"ai-3025|on the pc|old security playbook|history of servers|workday without leaving|"
-    r"ai coding in 2026|copilot day live|copilot app walkthrough|copilot memory|picking ai models manually)"
+    r"ai coding in 2026|copilot day live|copilot app walkthrough|copilot memory|picking ai models manually|"
+    r"cuenta [eé]l solo|peaje a tus agentes|ya no lee el c[oó]digo|ya no copi[aá]s|"
+    r"te escucha y te avisa|dise[ñn]o feo|en cualquier pc|vibe coding|le instal[eé] linux|mini pc)"
     r")",
     re.I,
 )
@@ -55,7 +58,8 @@ _K8S_PLATFORM_RE = re.compile(
     r"bare[- ]metal|on[- ]prem(?:ises)?|hybrid cloud|cloud native|cncf|kubecon|"
     r"containers?|contenedores|docker|multi[- ]tenant|sovereign cloud|cloud run|"
     r"foundry agent service|developer platform|openchoreo|openriti|clusters?|"
-    r"spectro cloud|openshift virtualization|sles"
+    r"spectro cloud|openshift virtualization|sles|"
+    r"nube|servidor|kernel|linux|aws|azure|gcp|google cloud|amplify|postgres|nginx"
     r")\b",
     re.I,
 )
@@ -65,7 +69,9 @@ _IAC_DEVOPS_RE = re.compile(
     r"terraform|opentofu|bicep|pulumi|ansible|playbooks?|iac|infrastructure as code|"
     r"gitops|argo cd|argocd|gitsync|ci/cd|devops|devsecops|platform engineering|"
     r"software factory|codedeploy|sandboxes?|governance|deploy(?:ing|ment)?|"
-    r"orchestrat(?:or|ion|e)|orquestador"
+    r"orchestrat(?:or|ion|e)|orquestador|"
+    r"bash|ingenier[ií]a del caos|hackean|prompt injection|context rot|"
+    r"ingenier[ií]a de contexto|documentar|archify|self-host|tu propio servidor"
     r")\b",
     re.I,
 )
@@ -118,17 +124,38 @@ def load_radar_config(channels_path: str = OFFICIAL_RADAR_CHANNELS_PATH) -> tupl
     excluded = {str(x).strip() for x in (cfg.get("excluded_channel_ids") or []) if str(x).strip()}
     excluded.add(NUBENETES_CHANNEL_ID)
     cfg["excluded_channel_ids"] = sorted(excluded)
-    cfg.setdefault("total_videos", 9)
-    cfg.setdefault("visible_videos", 3)
-    cfg.setdefault("max_spanish", 3)
+    cfg.setdefault("en_total", 9)
+    cfg.setdefault("es_total", 9)
+    cfg.setdefault("visible_per_language", 3)
     cfg.setdefault("window_days", 30)
     cfg.setdefault("fallback_window_days", 45)
     cfg.setdefault("max_per_vendor_group", 1)
     cfg.setdefault("min_duration_seconds", 180)
-    cfg.setdefault("default_min_views_en", 1000)
-    cfg.setdefault("default_min_views_es", 15000)
+    cfg.setdefault("default_min_views_en", 500)
+    cfg.setdefault("default_min_views_es", 2000)
     channels = [c for c in (data.get("channels") or []) if isinstance(c, dict) and c.get("channel_id")]
     return cfg, channels
+
+
+def load_pinned_video_ids(pinned_path: str = PINNED_VIDEOS_PATH) -> set[str]:
+    """Return all video and thumbnail IDs pinned in data/pinned_videos.yaml so Radar never duplicates them."""
+    if not pinned_path or not os.path.exists(pinned_path):
+        return set()
+    try:
+        with open(pinned_path, "r", encoding="utf-8") as f:
+            payload = yaml.safe_load(f) or {}
+    except Exception:
+        return set()
+    ids: set[str] = set()
+    for section in ("pinned_videos", "pinned_shorts", "pinned_podcasts"):
+        for item in payload.get(section) or []:
+            if not isinstance(item, dict):
+                continue
+            for key in ("id", "thumb_video_id"):
+                val = str(item.get(key) or "").strip()
+                if val:
+                    ids.add(val)
+    return ids
 
 
 def parse_iso8601_duration_seconds(raw: str) -> int:
@@ -174,12 +201,14 @@ def clean_video_summary(raw_text: str, max_len: int = 155) -> str:
         if not raw_ln:
             continue
         # Drop link-pointer lines ("Topic → https://..."), promo blocks, emails, and social handles.
-        if re.search(r"[→►✉️📧📚]|@[a-z0-9.-]+\.[a-z]{2,}|amzn\.to|bit\.ly", raw_ln, re.I):
+        if re.search(r"[→►✉️📧📚👉🖥🚀🌐]|@[a-z0-9.-]+\.[a-z]{2,}|amzn\.to|bit\.ly|www\.", raw_ln, re.I):
             continue
         if re.search(
             r"\b(?:mi academia|s[ií]gueme|sigan a|contacto profesional|respuesta no garantizada|"
             r"design patterns|head first|cracking the coding interview|clean architecture|"
-            r"refactoring|clean code|introduction to algorithms|noticias semanales)\b|"
+            r"refactoring|clean code|introduction to algorithms|noticias semanales|"
+            r"silla ergon[oó]mica|libernovo|enlace afiliado|afiliado|hostinger|"
+            r"featured in this video|executive summary|c[oó]mprala aqu[ií]|aprende a crear software profesional)\b|"
             r"^(?:host|guest|producer|panelists?|moderator|presenters?)\s*:",
             raw_ln,
             re.I,
@@ -327,19 +356,21 @@ def select_monthly_radar(
     candidates: list[dict[str, Any]],
     config: dict[str, Any],
     reference_date: date | None = None,
-) -> list[dict[str, Any]]:
-    """Deterministically filter, score, diversify, and order up to 9 radar picks."""
+    excluded_video_ids: set[str] | None = None,
+) -> dict[str, list[dict[str, Any]]]:
+    """Deterministically filter, score, diversify, and split into {'en': [...], 'es': [...]}."""
     ref_date = reference_date or datetime.now(timezone.utc).date()
-    total_videos = int(config.get("total_videos", 9))
-    max_spanish = int(config.get("max_spanish", 3))
+    en_total = int(config.get("en_total", 9))
+    es_total = int(config.get("es_total", 9))
     window_days = int(config.get("window_days", 30))
     fallback_window_days = int(config.get("fallback_window_days", 45))
     max_per_vendor = int(config.get("max_per_vendor_group", 1))
     min_dur = int(config.get("min_duration_seconds", 180))
-    min_views_en = int(config.get("default_min_views_en", 1000))
-    min_views_es = int(config.get("default_min_views_es", 15000))
+    min_views_en = int(config.get("default_min_views_en", 500))
+    min_views_es = int(config.get("default_min_views_es", 2000))
     excluded_ids = {str(x).strip() for x in (config.get("excluded_channel_ids") or [])}
     excluded_ids.add(NUBENETES_CHANNEL_ID)
+    blocked_vids = {str(x).strip() for x in (excluded_video_ids or set()) if str(x).strip()}
 
     expires_at = (ref_date + timedelta(days=window_days)).isoformat()
 
@@ -349,7 +380,7 @@ def select_monthly_radar(
         for raw in candidates:
             vid = str(raw.get("video_id") or "").strip()
             cid = str(raw.get("channel_id") or "").strip()
-            if not vid or vid in seen_vids:
+            if not vid or vid in seen_vids or vid in blocked_vids:
                 continue
             if not cid or cid in excluded_ids:
                 continue
@@ -401,58 +432,45 @@ def select_monthly_radar(
         out.sort(key=lambda x: (-x["radar_score"], -int(x.get("views") or 0), x["published_at"], x["video_id"]))
         return out
 
+    def _fill_lang(
+        items: list[dict[str, Any]],
+        lang: str,
+        target: int,
+        picked: list[dict[str, Any]],
+        picked_vids: set[str],
+        vendor_counts: dict[str, int],
+    ) -> None:
+        for c in items:
+            if len(picked) >= target:
+                break
+            if c["language"] != lang or c["video_id"] in picked_vids:
+                continue
+            vg = str(c.get("vendor_group") or c.get("channel_id")).lower()
+            if vendor_counts.get(vg, 0) >= max_per_vendor:
+                continue
+            picked.append(c)
+            picked_vids.add(c["video_id"])
+            vendor_counts[vg] = vendor_counts.get(vg, 0) + 1
+
     pool = _eligible(window_days)
-    # Use fallback window ONLY if primary 30-day window cannot fill total_videos.
-    def _pick(items: list[dict[str, Any]], picked_vids: set[str], vendor_counts: dict[str, int], picked_es: list[dict[str, Any]], picked_en: list[dict[str, Any]]) -> None:
-        es_candidates = [x for x in items if x["language"] == "es"]
-        en_candidates = [x for x in items if x["language"] != "es"]
-        for c in es_candidates:
-            if len(picked_es) >= max_spanish or len(picked_es) + len(picked_en) >= total_videos:
-                break
-            vg = str(c.get("vendor_group") or c.get("channel_id")).lower()
-            if c["video_id"] in picked_vids or vendor_counts.get(vg, 0) >= max_per_vendor:
-                continue
-            picked_es.append(c)
-            picked_vids.add(c["video_id"])
-            vendor_counts[vg] = vendor_counts.get(vg, 0) + 1
-        for c in en_candidates:
-            if len(picked_es) + len(picked_en) >= total_videos:
-                break
-            vg = str(c.get("vendor_group") or c.get("channel_id")).lower()
-            if c["video_id"] in picked_vids or vendor_counts.get(vg, 0) >= max_per_vendor:
-                continue
-            picked_en.append(c)
-            picked_vids.add(c["video_id"])
-            vendor_counts[vg] = vendor_counts.get(vg, 0) + 1
+    en_picked: list[dict[str, Any]] = []
+    es_picked: list[dict[str, Any]] = []
+    en_vids: set[str] = set()
+    es_vids: set[str] = set()
+    en_vendors: dict[str, int] = {}
+    es_vendors: dict[str, int] = {}
 
-    picked_vids: set[str] = set()
-    vendor_counts: dict[str, int] = {}
-    picked_es: list[dict[str, Any]] = []
-    picked_en: list[dict[str, Any]] = []
-    _pick(pool, picked_vids, vendor_counts, picked_es, picked_en)
+    _fill_lang(pool, "en", en_total, en_picked, en_vids, en_vendors)
+    _fill_lang(pool, "es", es_total, es_picked, es_vids, es_vendors)
 
-    if len(picked_es) + len(picked_en) < total_videos and fallback_window_days > window_days:
+    if (len(en_picked) < en_total or len(es_picked) < es_total) and fallback_window_days > window_days:
         fallback_pool = _eligible(fallback_window_days)
-        _pick(fallback_pool, picked_vids, vendor_counts, picked_es, picked_en)
+        if len(en_picked) < en_total:
+            _fill_lang(fallback_pool, "en", en_total, en_picked, en_vids, en_vendors)
+        if len(es_picked) < es_total:
+            _fill_lang(fallback_pool, "es", es_total, es_picked, es_vids, es_vendors)
 
-    # Row 1 (3 visible cards): 2 top EN official + 1 top ES (if available)
-    row1: list[dict[str, Any]] = []
-    rest_en = list(picked_en)
-    rest_es = list(picked_es)
-    if rest_es:
-        row1.extend(rest_en[:2])
-        rest_en = rest_en[2:]
-        row1.append(rest_es.pop(0))
-    else:
-        row1.extend(rest_en[:3])
-        rest_en = rest_en[3:]
-
-    remaining = sorted(
-        rest_en + rest_es,
-        key=lambda x: (-x["radar_score"], -int(x.get("views") or 0), x["video_id"]),
-    )
-    final = (row1 + remaining)[:total_videos]
-    return final
+    return {"en": en_picked[:en_total], "es": es_picked[:es_total]}
 
 
 async def _fetch_channel_atom(
@@ -601,15 +619,16 @@ async def _discover_and_refresh_async(
         with open(snapshot_path, "r", encoding="utf-8") as f:
             existing = yaml.safe_load(f) or {}
         exp_d = _parse_pub_date(existing.get("expires_at", ""))
-        existing_videos = list(existing.get("videos") or [])
-        if exp_d and ref_date < exp_d and existing_videos:
+        existing_en = list(existing.get("english_videos") or [])
+        existing_es = list(existing.get("spanish_videos") or [])
+        existing_videos = existing_en + existing_es
+        if exp_d and ref_date < exp_d and existing_en and existing_es:
             async with httpx.AsyncClient(
                 headers=_HTTP_HEADERS, cookies=_HTTP_COOKIES, follow_redirects=True, timeout=15.0
             ) as client:
                 if api_key:
                     await _enrich_with_youtube_api(client, existing_videos, api_key)
                 else:
-                    # Refresh via Atom feeds of participating channels.
                     sem = asyncio.Semaphore(8)
                     by_vid = {v["video_id"]: v for v in existing_videos if v.get("video_id")}
                     ch_map = {c["channel_id"]: c for c in channels}
@@ -627,18 +646,18 @@ async def _discover_and_refresh_async(
 
     # Full monthly refresh (or auto-rotate on expiration).
     sem = asyncio.Semaphore(8)
+    pinned_ids = load_pinned_video_ids()
     async with httpx.AsyncClient(
         headers=_HTTP_HEADERS, cookies=_HTTP_COOKIES, follow_redirects=True, timeout=15.0
     ) as client:
         batches = await asyncio.gather(*(_fetch_channel_atom(client, sem, ch) for ch in channels))
         raw_candidates = [it for batch in batches for it in batch]
 
-        # Pre-filter quickly to keep API/duration fetches lean.
         excluded_ids = set(cfg.get("excluded_channel_ids") or [])
         max_age = int(cfg.get("fallback_window_days", 45))
         shortlist: list[dict[str, Any]] = []
         for it in raw_candidates:
-            if it["channel_id"] in excluded_ids:
+            if it["channel_id"] in excluded_ids or it["video_id"] in pinned_ids:
                 continue
             if is_excluded_noise(it["title"], it["description"], it["url"]):
                 continue
@@ -653,38 +672,39 @@ async def _discover_and_refresh_async(
         if api_key:
             await _enrich_with_youtube_api(client, shortlist, api_key)
         else:
-            # Fetch duration for shortlisted items so Shorts (<180s) are filtered accurately.
             shortlist.sort(key=lambda x: (-int(x.get("views") or 0), x["published_at"]))
             dur_sem = asyncio.Semaphore(8)
-            await asyncio.gather(*(_fetch_watch_duration_fallback(client, dur_sem, it) for it in shortlist[:45]))
+            await asyncio.gather(*(_fetch_watch_duration_fallback(client, dur_sem, it) for it in shortlist[:60]))
 
-    selected = select_monthly_radar(shortlist, cfg, reference_date=ref_date)
-    # Strip verbose raw descriptions from persisted snapshot.
-    cleaned_videos = []
-    for it in selected:
-        cleaned_videos.append({
-            "video_id": it["video_id"],
-            "url": it["url"],
-            "title": it["title"],
-            "channel_id": it["channel_id"],
-            "channel_handle": it.get("channel_handle", ""),
-            "channel_name": it.get("channel_name", ""),
-            "badge": it.get("badge", ""),
-            "vendor_group": it.get("vendor_group", ""),
-            "language": it["language"],
-            "published_at": it["published_at"],
-            "expires_at": it["expires_at"],
-            "views": int(it.get("views") or 0),
-            "likes": int(it.get("likes") or 0),
-            "comments": int(it.get("comments") or 0),
-            "duration_sec": int(it.get("duration_sec") or 0),
-            "relevance_score": float(it.get("relevance_score") or 0.0),
-            "radar_score": float(it.get("radar_score") or 0.0),
-            "summary": it["summary"],
-        })
+    grouped = select_monthly_radar(shortlist, cfg, reference_date=ref_date, excluded_video_ids=pinned_ids)
 
-    es_count = sum(1 for v in cleaned_videos if v["language"] == "es")
-    en_count = len(cleaned_videos) - es_count
+    def _serialize(items: list[dict[str, Any]]) -> list[dict[str, Any]]:
+        out = []
+        for it in items:
+            out.append({
+                "video_id": it["video_id"],
+                "url": it["url"],
+                "title": it["title"],
+                "channel_id": it["channel_id"],
+                "channel_handle": it.get("channel_handle", ""),
+                "channel_name": it.get("channel_name", ""),
+                "badge": it.get("badge", ""),
+                "vendor_group": it.get("vendor_group", ""),
+                "language": it["language"],
+                "published_at": it["published_at"],
+                "expires_at": it["expires_at"],
+                "views": int(it.get("views") or 0),
+                "likes": int(it.get("likes") or 0),
+                "comments": int(it.get("comments") or 0),
+                "duration_sec": int(it.get("duration_sec") or 0),
+                "relevance_score": float(it.get("relevance_score") or 0.0),
+                "radar_score": float(it.get("radar_score") or 0.0),
+                "summary": it["summary"],
+            })
+        return out
+
+    en_videos = _serialize(grouped["en"])
+    es_videos = _serialize(grouped["es"])
     window_days = int(cfg.get("window_days", 30))
     snapshot = {
         "cycle_month": ref_date.strftime("%Y-%m"),
@@ -692,11 +712,12 @@ async def _discover_and_refresh_async(
         "stats_refreshed_at": ref_date.isoformat(),
         "expires_at": (ref_date + timedelta(days=window_days)).isoformat(),
         "window_days": window_days,
-        "total_videos": len(cleaned_videos),
-        "visible_videos": int(cfg.get("visible_videos", 3)),
-        "english_count": en_count,
-        "spanish_count": es_count,
-        "videos": cleaned_videos,
+        "visible_per_language": int(cfg.get("visible_per_language", 3)),
+        "english_count": len(en_videos),
+        "spanish_count": len(es_videos),
+        "total_videos": len(en_videos) + len(es_videos),
+        "english_videos": en_videos,
+        "spanish_videos": es_videos,
     }
     Path(snapshot_path).parent.mkdir(parents=True, exist_ok=True)
     with open(snapshot_path, "w", encoding="utf-8") as f:
@@ -766,21 +787,95 @@ def _build_radar_jsonld(videos: list[dict[str, Any]]) -> str:
     return f'<script type="application/ld+json">{safe_json}</script>'
 
 
+def _render_radar_group(
+    group_key: str,
+    heading: str,
+    videos: list[dict[str, Any]],
+    visible: int,
+    toggle_id: str,
+    more_label: str,
+    less_label: str,
+) -> list[str]:
+    if not videos:
+        return []
+    extra_count = max(len(videos) - visible, 0)
+    out = [
+        f'<div class="video-radar-group video-radar-group--{group_key}">',
+        f'<div class="video-radar-subhead">{heading}</div>',
+        f'<input type="checkbox" id="{toggle_id}" class="video-spotlight-toggle">',
+        '<div class="video-spotlight-grid">',
+    ]
+    for idx, v in enumerate(videos):
+        vid = str(v["video_id"]).strip()
+        watch_url = f"https://www.youtube.com/watch?v={vid}"
+        title = str(v.get("title") or "YouTube Video").strip()
+        esc_title = html.escape(title, quote=True)
+        badge = html.escape(str(v.get("badge") or v.get("channel_name") or "OFFICIAL"), quote=True)
+        ch_name = html.escape(str(v.get("channel_name") or "Official Channel"), quote=True)
+        pub_at = html.escape(str(v.get("published_at") or ""), quote=True)
+        views_txt = format_compact_views(int(v.get("views") or 0))
+        dur_txt = format_duration_mmss(int(v.get("duration_sec") or 0))
+        summary = html.escape(str(v.get("summary") or "").strip(), quote=False)
+        is_es = str(v.get("language") or "en").lower() == "es"
+        card_cls = "video-spotlight-card video-spotlight-card--extra" if idx >= visible else "video-spotlight-card"
+
+        out.append(f'<div class="{card_cls}">')
+        out.append(
+            f'<a href="{watch_url}" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="{esc_title}">'
+        )
+        out.append(
+            f'  <img src="https://i.ytimg.com/vi/{vid}/hqdefault.jpg" alt="{esc_title}" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />'
+        )
+        out.append(f'  <span class="video-spotlight-card__badge">{badge}</span>')
+        if is_es:
+            out.append('  <span class="video-spotlight-card__lang">ES</span>')
+        if dur_txt:
+            out.append(f'  <span class="video-spotlight-card__duration">{dur_txt}</span>')
+        out.append('  <span class="video-spotlight-card__play" aria-hidden="true">▶</span>')
+        out.append("</a>")
+        out.append('<div class="video-spotlight-card__body">')
+        out.append(f'  <div class="video-spotlight-card__meta">{ch_name} · {pub_at} · {views_txt} views</div>')
+        out.append(
+            f'  <div class="video-spotlight-card__title"><a href="{watch_url}" target="_blank" rel="noopener noreferrer">{esc_title}</a></div>'
+        )
+        if summary:
+            out.append(f'  <p class="video-spotlight-card__summary">{summary}</p>')
+        out.append('  <div class="video-spotlight-card__actions">')
+        out.append(
+            f'    <a href="{watch_url}" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__cta">Watch on YouTube ↗</a>'
+        )
+        out.append("  </div>")
+        out.append("</div>")
+        out.append("</div>")
+
+    out.append("</div>")
+    if extra_count > 0:
+        out.append(f'<label for="{toggle_id}" class="video-shorts-showmore video-spotlight-showmore">')
+        out.append(f'  <span class="video-shorts-showmore__more">▼ {more_label}</span>')
+        out.append(f'  <span class="video-shorts-showmore__less">▲ {less_label}</span>')
+        out.append("</label>")
+    out.append("</div>")
+    return out
+
+
 def build_official_radar_md(snapshot_path: str = OFFICIAL_RADAR_SNAPSHOT_PATH) -> str:
     if not snapshot_path or not os.path.exists(snapshot_path):
         return ""
     with open(snapshot_path, "r", encoding="utf-8") as f:
         snap = yaml.safe_load(f) or {}
-    videos = [v for v in (snap.get("videos") or []) if isinstance(v, dict) and v.get("video_id")]
-    # Hard safety net against @nubenetes ever leaking into the rendered Radar.
-    videos = [v for v in videos if str(v.get("channel_id") or "").strip() != NUBENETES_CHANNEL_ID]
-    if not videos:
+
+    en_videos = [
+        v for v in (snap.get("english_videos") or [])
+        if isinstance(v, dict) and v.get("video_id") and str(v.get("channel_id") or "").strip() != NUBENETES_CHANNEL_ID
+    ]
+    es_videos = [
+        v for v in (snap.get("spanish_videos") or [])
+        if isinstance(v, dict) and v.get("video_id") and str(v.get("channel_id") or "").strip() != NUBENETES_CHANNEL_ID
+    ]
+    if not en_videos and not es_videos:
         return ""
 
-    visible = int(snap.get("visible_videos") or 3)
-    extra_count = max(len(videos) - visible, 0)
-    en_count = sum(1 for v in videos if str(v.get("language") or "en").lower() != "es")
-    es_count = len(videos) - en_count
+    visible = int(snap.get("visible_per_language") or 3)
     cycle_month = str(snap.get("cycle_month") or "").strip()
     expires_at = str(snap.get("expires_at") or "").strip()
     generated_at = str(snap.get("generated_at") or "").strip()
@@ -798,61 +893,38 @@ def build_official_radar_md(snapshot_path: str = OFFICIAL_RADAR_SNAPSHOT_PATH) -
         '<div class="video-spotlight-section video-spotlight-section--radar">',
         '<div class="video-radar-header">',
         '<span class="video-radar-header__title">📡 Monthly Auto-Refresh Radar · Kubernetes, Agentic AI Platforms (Cloud/On-Prem), IaC, Observability &amp; SRE</span>',
-        f'<span class="video-radar-header__meta">Cycle {html.escape(cycle_label)} · Updated {html.escape(generated_at)} · Auto-rotates {html.escape(expires_at)} · {en_count} EN Official + {es_count} ES</span>',
+        f'<span class="video-radar-header__meta">Cycle {html.escape(cycle_label)} · Updated {html.escape(generated_at)} · Auto-rotates {html.escape(expires_at)} · {len(en_videos)} EN Official + {len(es_videos)} ES</span>',
         "</div>",
-        '<input type="checkbox" id="official-radar-expand-more" class="video-spotlight-toggle">',
-        '<div class="video-spotlight-grid">',
     ]
 
-    for idx, v in enumerate(videos):
-        vid = str(v["video_id"]).strip()
-        watch_url = f"https://www.youtube.com/watch?v={vid}"
-        title = str(v.get("title") or "YouTube Video").strip()
-        esc_title = html.escape(title, quote=True)
-        badge = html.escape(str(v.get("badge") or v.get("channel_name") or "OFFICIAL"), quote=True)
-        ch_name = html.escape(str(v.get("channel_name") or "Official Channel"), quote=True)
-        pub_at = html.escape(str(v.get("published_at") or ""), quote=True)
-        views_txt = format_compact_views(int(v.get("views") or 0))
-        dur_txt = format_duration_mmss(int(v.get("duration_sec") or 0))
-        summary = html.escape(str(v.get("summary") or "").strip(), quote=False)
-        is_es = str(v.get("language") or "en").lower() == "es"
-        card_cls = "video-spotlight-card video-spotlight-card--extra" if idx >= visible else "video-spotlight-card"
+    # Block 1: English Official Channels FIRST
+    en_extra = max(len(en_videos) - visible, 0)
+    lines.extend(
+        _render_radar_group(
+            group_key="en",
+            heading=f"🌐 English Official Channels · {len(en_videos)} Picks (US / Global Verified)",
+            videos=en_videos,
+            visible=visible,
+            toggle_id="official-radar-en-expand-more",
+            more_label=f"Show {en_extra} more English Official Picks ({len(en_videos)} total)",
+            less_label="Collapse English Official Picks",
+        )
+    )
 
-        lines.append(f'<div class="{card_cls}">')
-        lines.append(
-            f'<a href="{watch_url}" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="{esc_title}">'
+    # Block 2: Spanish Ecosystem Picks SECOND
+    es_extra = max(len(es_videos) - visible, 0)
+    lines.extend(
+        _render_radar_group(
+            group_key="es",
+            heading=f"🇪🇸 Spanish Ecosystem Picks · {len(es_videos)} Picks (DevOps, K8s &amp; Agentic AI)",
+            videos=es_videos,
+            visible=visible,
+            toggle_id="official-radar-es-expand-more",
+            more_label=f"Show {es_extra} more Spanish Picks ({len(es_videos)} total)",
+            less_label="Collapse Spanish Picks",
         )
-        lines.append(
-            f'  <img src="https://i.ytimg.com/vi/{vid}/hqdefault.jpg" alt="{esc_title}" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />'
-        )
-        lines.append(f'  <span class="video-spotlight-card__badge">{badge}</span>')
-        if is_es:
-            lines.append('  <span class="video-spotlight-card__lang">ES</span>')
-        if dur_txt:
-            lines.append(f'  <span class="video-spotlight-card__duration">{dur_txt}</span>')
-        lines.append('  <span class="video-spotlight-card__play" aria-hidden="true">▶</span>')
-        lines.append("</a>")
-        lines.append('<div class="video-spotlight-card__body">')
-        lines.append(f'  <div class="video-spotlight-card__meta">{ch_name} · {pub_at} · {views_txt} views</div>')
-        lines.append(
-            f'  <div class="video-spotlight-card__title"><a href="{watch_url}" target="_blank" rel="noopener noreferrer">{esc_title}</a></div>'
-        )
-        if summary:
-            lines.append(f'  <p class="video-spotlight-card__summary">{summary}</p>')
-        lines.append('  <div class="video-spotlight-card__actions">')
-        lines.append(
-            f'    <a href="{watch_url}" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__cta">Watch on YouTube ↗</a>'
-        )
-        lines.append("  </div>")
-        lines.append("</div>")
-        lines.append("</div>")
+    )
 
-    lines.append("</div>")
-    if extra_count > 0:
-        lines.append('<label for="official-radar-expand-more" class="video-shorts-showmore video-spotlight-showmore">')
-        lines.append(f'  <span class="video-shorts-showmore__more">▼ Show {extra_count} more Radar Picks ({len(videos)} total)</span>')
-        lines.append('  <span class="video-shorts-showmore__less">▲ Collapse Radar Picks</span>')
-        lines.append("</label>")
     lines.append("</div>")
     lines.append("")
     lines.append('<div class="video-spotlight-footer">')
@@ -862,7 +934,7 @@ def build_official_radar_md(snapshot_path: str = OFFICIAL_RADAR_SNAPSHOT_PATH) -
     lines.append("</div>")
     lines.append("")
 
-    jsonld = _build_radar_jsonld(videos)
+    jsonld = _build_radar_jsonld(en_videos + es_videos)
     if jsonld:
         lines.append(jsonld)
         lines.append("")

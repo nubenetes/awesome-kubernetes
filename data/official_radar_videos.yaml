@@ -3,11 +3,11 @@ generated_at: '2026-12-23'
 stats_refreshed_at: '2026-12-23'
 expires_at: '2027-01-22'
 window_days: 30
-total_videos: 9
-visible_videos: 3
-english_count: 6
-spanish_count: 3
-videos:
+visible_per_language: 3
+english_count: 9
+spanish_count: 9
+total_videos: 18
+english_videos:
 - video_id: nrBZwPj3Rr0
   url: https://www.youtube.com/watch?v=nrBZwPj3Rr0
   title: 'OpenRiti (formerly OpenChoreo): Developer Platform for Humans & Agents -
@@ -28,6 +28,25 @@ videos:
   radar_score: 21.237
   summary: 'OpenRiti (formerly OpenChoreo): Developer Platform for Humans & Agents
     - Sameera Jayasoma, Choreo Labs AI agents are becoming active participants in…'
+- video_id: -Qmmi5t2E0A
+  url: https://www.youtube.com/watch?v=-Qmmi5t2E0A
+  title: 'Mastering AI Inference: Beyond vLLM serve'
+  channel_id: UCp6NUFV9mSEK6RxUiEVymVg
+  channel_handle: '@RedHat'
+  channel_name: Red Hat
+  badge: RED HAT ✓
+  vendor_group: redhat
+  language: en
+  published_at: '2026-12-16'
+  expires_at: '2027-01-22'
+  views: 1720
+  likes: 0
+  comments: 0
+  duration_sec: 0
+  relevance_score: 22.0
+  radar_score: 21.144
+  summary: Quantization and speculative decoding are the two fastest wins you can
+    get when deploying an large language models (LLMs), and in this session, Red Hat…
 - video_id: jlYxLhb-mAA
   url: https://www.youtube.com/watch?v=jlYxLhb-mAA
   title: Spectro Cloud Builds a Trusted Foundation for its Critical AI Infrastructure
@@ -48,25 +67,6 @@ videos:
   radar_score: 20.275
   summary: Docker Hardened Images give Spectro Cloud a trusted, long-term supported
     base for secure Kubernetes in healthcare, telecom, finance, and defense.
-- video_id: 0hsbPBLgMKQ
-  url: https://www.youtube.com/watch?v=0hsbPBLgMKQ
-  title: Crea tu propio equipo de Agentes de IA con Claude Code, OpenCode y Codex
-  channel_id: UCxPD7bsocoAMq8Dj18kmGyQ
-  channel_handle: '@mouredev'
-  channel_name: MoureDev
-  badge: ES · MOUREDEV
-  vendor_group: mouredev
-  language: es
-  published_at: '2026-12-10'
-  expires_at: '2027-01-22'
-  views: 196885
-  likes: 0
-  comments: 0
-  duration_sec: 0
-  relevance_score: 13.3
-  radar_score: 16.743
-  summary: Construye tu equipo de Agentes de IA desde cero. Aprende a crear agentes
-    personalizados, subagentes y un orquestador que reparte el trabajo en Claude…
 - video_id: DOfqYSqABMs
   url: https://www.youtube.com/watch?v=DOfqYSqABMs
   title: 'Foundry Agent Service: Build, Deploy, and Operate Enterprise Agents'
@@ -78,33 +78,14 @@ videos:
   language: en
   published_at: '2026-12-18'
   expires_at: '2027-01-22'
-  views: 1973
+  views: 1969
   likes: 0
   comments: 0
   duration_sec: 0
   relevance_score: 20.05
-  radar_score: 19.829
+  radar_score: 19.828
   summary: Keep pace with AI without rebuilding. Foundry Agent Service is where enterprise
     agents reach production and reach people.
-- video_id: Wno5lfn-qgU
-  url: https://www.youtube.com/watch?v=Wno5lfn-qgU
-  title: 'OpenShift 5 Is Here: Meet Lightspeed 2.0 ft. Cedric & Diego Alvarez Ponce'
-  channel_id: UCZKMj3YI0wP-kq4QYpaKdEA
-  channel_handle: '@OpenShift'
-  channel_name: Red Hat OpenShift
-  badge: OPENSHIFT ✓
-  vendor_group: redhat
-  language: en
-  published_at: '2026-12-02'
-  expires_at: '2027-01-22'
-  views: 656
-  likes: 0
-  comments: 0
-  duration_sec: 0
-  relevance_score: 20.75
-  radar_score: 19.169
-  summary: Cedric is in conversation with Diego Álvarez Ponce, Technical Marketing
-    Manager for Red Hat OpenShift, specializing in AI, edge computing, OpenShift…
 - video_id: jiMTU8y0sJ8
   url: https://www.youtube.com/watch?v=jiMTU8y0sJ8
   title: Build On-Prem AI With Multiverse Computing’s Comet 60B, Post-Trained on NVIDIA
@@ -117,7 +98,7 @@ videos:
   language: en
   published_at: '2026-12-16'
   expires_at: '2027-01-22'
-  views: 3096
+  views: 3097
   likes: 0
   comments: 0
   duration_sec: 0
@@ -126,6 +107,45 @@ videos:
   summary: Multiverse Computing built Comet 60B from NVIDIA Nemotron 3.5 Super VL,
     cutting it from 124.5B to 61.1B parameters while maintaining similar accuracy
     for…
+- video_id: B6IEKSHP0BU
+  url: https://www.youtube.com/watch?v=B6IEKSHP0BU
+  title: Leading teams in an agentic world
+  channel_id: UCdoadna9HFHsxXWhafhNvKw
+  channel_handle: '@AWSEventsChannel'
+  channel_name: AWS Events
+  badge: AWS EVENTS ✓
+  vendor_group: aws
+  language: en
+  published_at: '2026-12-16'
+  expires_at: '2027-01-22'
+  views: 2081
+  likes: 0
+  comments: 0
+  duration_sec: 0
+  relevance_score: 17.05
+  radar_score: 17.526
+  summary: 'Every organization deploying AI discovers the same thing: the technology
+    changes faster than the teams using it.'
+- video_id: CkHcZ-rwULw
+  url: https://www.youtube.com/watch?v=CkHcZ-rwULw
+  title: Inside the AI agents speeding up specialty insurance at Hiscox — and the
+    A2A protocol behind them
+  channel_id: UCTMRxtyHoE3LPcrl-kT4AQQ
+  channel_handle: '@googlecloud'
+  channel_name: Google Cloud
+  badge: GOOGLE CLOUD ✓
+  vendor_group: google_cloud
+  language: en
+  published_at: '2026-12-16'
+  expires_at: '2027-01-22'
+  views: 1555
+  likes: 0
+  comments: 0
+  duration_sec: 0
+  relevance_score: 17.05
+  radar_score: 17.381
+  summary: '*Challenge:* Historically, London insurance brokers and carriers relied
+    on fragmented, manual workflows to evaluate high-value specialty risks and…'
 - video_id: EUmRf34VCEc
   url: https://www.youtube.com/watch?v=EUmRf34VCEc
   title: AI Guard, Scout, network dependencies, AI-native SAST, and more | This Month
@@ -147,6 +167,83 @@ videos:
   summary: In November’s This Month in Datadog, get an introduction to Scout 1.0,
     Datadog’s new SRE model powering Bits AI with frontier performance, and see how
     AI…
+- video_id: TYL6oKhUDLY
+  url: https://www.youtube.com/watch?v=TYL6oKhUDLY
+  title: 'Human Review for AI Agents: Catch What LLM Judges Miss with Agent Observability'
+  channel_id: UCYCwgQAMm9sTJv0rgwQLCxw
+  channel_handle: '@Grafana'
+  channel_name: Grafana Labs
+  badge: GRAFANA ✓
+  vendor_group: grafana
+  language: en
+  published_at: '2026-12-09'
+  expires_at: '2027-01-22'
+  views: 771
+  likes: 0
+  comments: 0
+  duration_sec: 0
+  relevance_score: 11.35
+  radar_score: 12.479
+  summary: Learn how the human review feature in Agent Observability in Grafana Cloud
+    lets domain experts check real agent conversations next to LLM judge scores…
+spanish_videos:
+- video_id: j7Pm51TWzt4
+  url: https://www.youtube.com/watch?v=j7Pm51TWzt4
+  title: Hosting, Postgres y login gratis en AWS Amplify (lo probé con una app)
+  channel_id: UCMn28O1sQGochG94HdlthbA
+  channel_handle: '@FaztCode'
+  channel_name: Fazt Code
+  badge: ES · FAZT CODE
+  vendor_group: fazt
+  language: es
+  published_at: '2026-12-21'
+  expires_at: '2027-01-22'
+  views: 20976
+  likes: 0
+  comments: 0
+  duration_sec: 0
+  relevance_score: 22.0
+  radar_score: 22.59
+  summary: AWS relanzó Amplify y ahora tiene un plan gratis con hosting, base de datos
+    PostgreSQL, login y una API de datos en un solo servicio.
+- video_id: NwxJMG6nn8I
+  url: https://www.youtube.com/watch?v=NwxJMG6nn8I
+  title: El peligro real del Prompt Injection en Agentes de IA
+  channel_id: UC8LeXCWOalN8SxlrPcG-PaQ
+  channel_handle: '@midudev'
+  channel_name: midudev
+  badge: ES · MIDUDEV
+  vendor_group: midudev
+  language: es
+  published_at: '2026-12-18'
+  expires_at: '2027-01-22'
+  views: 92495
+  likes: 0
+  comments: 0
+  duration_sec: 0
+  relevance_score: 19.05
+  radar_score: 20.999
+  summary: 'Internet ya no lo leen solo las personas: ahora también lo leen los agentes
+    de IA, y eso ha abierto una nueva forma de atacarte.'
+- video_id: dQZQOSHqdCc
+  url: https://www.youtube.com/watch?v=dQZQOSHqdCc
+  title: Qué es el context rot y la ingeniería de contexto en agentes
+  channel_id: UCbx_d228PdYwgB4Jz202SIQ
+  channel_handle: '@GentlemanProgramming'
+  channel_name: Gentleman Programming
+  badge: ES · GENTLEMAN
+  vendor_group: gentleman
+  language: es
+  published_at: '2026-12-19'
+  expires_at: '2027-01-22'
+  views: 13099
+  likes: 0
+  comments: 0
+  duration_sec: 0
+  relevance_score: 18.1
+  radar_score: 19.35
+  summary: Qué es el context rot, cómo funciona la ingeniería de contexto en agentes
+    y por qué delegar en subagentes aunque tu agente tenga un millón de tokens de…
 - video_id: ca8Y1ur7C4c
   url: https://www.youtube.com/watch?v=ca8Y1ur7C4c
   title: Nos tenía que tocar a los de Kubernetes
@@ -162,9 +259,85 @@ videos:
   likes: 0
   comments: 0
   duration_sec: 0
-  relevance_score: 11.8
-  radar_score: 14.536
+  relevance_score: 16.8
+  radar_score: 18.286
   summary: Recent technical session from Pelado Nerd.
+- video_id: gEB7Tn5Rjvw
+  url: https://www.youtube.com/watch?v=gEB7Tn5Rjvw
+  title: 'Aprende DevOps desplegando un juego: Linux, Nginx, Bash e ingeniería del
+    caos'
+  channel_id: UCa-FcaB75ZtqWd1YCWW6INQ
+  channel_handle: '@295devops'
+  channel_name: 295DevOps
+  badge: ES · 295DEVOPS
+  vendor_group: 295devops
+  language: es
+  published_at: '2026-11-23'
+  expires_at: '2027-01-22'
+  views: 449
+  likes: 0
+  comments: 0
+  duration_sec: 0
+  relevance_score: 18.5
+  radar_score: 16.936
+  summary: ¿Ves este juego funcionando? 🎮 No apareció online por arte de magia.
+- video_id: 0hsbPBLgMKQ
+  url: https://www.youtube.com/watch?v=0hsbPBLgMKQ
+  title: Crea tu propio equipo de Agentes de IA con Claude Code, OpenCode y Codex
+  channel_id: UCxPD7bsocoAMq8Dj18kmGyQ
+  channel_handle: '@mouredev'
+  channel_name: MoureDev
+  badge: ES · MOUREDEV
+  vendor_group: mouredev
+  language: es
+  published_at: '2026-12-10'
+  expires_at: '2027-01-22'
+  views: 197004
+  likes: 0
+  comments: 0
+  duration_sec: 0
+  relevance_score: 13.3
+  radar_score: 16.744
+  summary: Construye tu equipo de Agentes de IA desde cero. Aprende a crear agentes
+    personalizados, subagentes y un orquestador que reparte el trabajo en Claude…
+- video_id: TnEy2v-HanE
+  url: https://www.youtube.com/watch?v=TnEy2v-HanE
+  title: n8n Cloud te limita. Tu propio servidor NO 🚀
+  channel_id: UCjXAQ-cayM4mIZmUZKMFW_w
+  channel_handle: '@ProgramadorX'
+  channel_name: Programador X
+  badge: ES · PROGRAMADOR X
+  vendor_group: programadorx
+  language: es
+  published_at: '2026-12-06'
+  expires_at: '2027-01-22'
+  views: 94113
+  likes: 0
+  comments: 0
+  duration_sec: 0
+  relevance_score: 11.8
+  radar_score: 15.09
+  summary: En este video aprenderás ✔ Administrar tu instancia de n8n desde el servidor
+    ✔ Conectar tu propio dominio y gestionar el DNS ✔ Configurar HTTPS para tu…
+- video_id: MYMNTd8mv90
+  url: https://www.youtube.com/watch?v=MYMNTd8mv90
+  title: 'Nix y Flakes: entornos reproducibles sin contenedores'
+  channel_id: UC140iBrEZbOtvxWsJ-Tb0lQ
+  channel_handle: '@ReturnGIS'
+  channel_name: return(GiS);
+  badge: ES · RETURN(GIS)
+  vendor_group: returngis
+  language: es
+  published_at: '2026-12-02'
+  expires_at: '2027-01-22'
+  views: 3276
+  likes: 0
+  comments: 0
+  duration_sec: 0
+  relevance_score: 12.5
+  radar_score: 13.779
+  summary: '¡Hola developer 👋🏻! En este vídeo te enseño Nix, un gestor de paquetes
+    que funciona en Mac y Linux (gratis y open source), y sobre todo sus Flakes: un…'
 - video_id: 3UPv1g7jLNk
   url: https://www.youtube.com/watch?v=3UPv1g7jLNk
   title: Agent Harness en 15 minutos
@@ -176,7 +349,7 @@ videos:
   language: es
   published_at: '2026-11-24'
   expires_at: '2027-01-22'
-  views: 24479
+  views: 24478
   likes: 0
   comments: 0
   duration_sec: 0
