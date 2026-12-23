@@ -511,19 +511,19 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 </div>
 <div class="video-spotlight-card video-spotlight-card--extra">
-<a href="/videos/cloud-native/#google-kubernetes-engine-gke-on-google-cloud" class="video-spotlight-card__media" title="Open GKE Essentials: Official Google Cloud Kubernetes Architecture Series (16 Episodes) in Video Hub">
-<img src="https://i.ytimg.com/vi/Qe1nS3H1nvo/hqdefault.jpg" alt="GKE Essentials: Official Google Cloud Kubernetes Architecture Series (16 Episodes)" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
-<span class="video-spotlight-card__badge">📌 OFFICIAL GCP · GKE ESSENTIALS</span>
+<a href="/videos/cloud-native/#google-kubernetes-engine-gke-on-google-cloud" class="video-spotlight-card__media" title="Open Sessions Google Cloud Next 2026: Official Google Cloud Sessions (47 Talks · Kubernetes, Cloud Run &amp; AI Platform) in Video Hub">
+<img src="https://i.ytimg.com/vi/yVvLjWDmb0Y/hqdefault.jpg" alt="Sessions Google Cloud Next 2026: Official Google Cloud Sessions (47 Talks · Kubernetes, Cloud Run &amp; AI Platform)" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
+<span class="video-spotlight-card__badge">📌 OFFICIAL GOOGLE CLOUD · 2026</span>
 <span class="video-spotlight-card__lang">EN</span>
-<span class="video-spotlight-card__play" aria-hidden="true">▶ Open Series</span>
+<span class="video-spotlight-card__play" aria-hidden="true">▶ Open Course</span>
 </a>
 <div class="video-spotlight-card__body">
-<div class="video-spotlight-card__meta" title="Cloud Native Core · 2023 · Google Cloud Tech · GKE Essentials (16 Eps)">Cloud Native Core · 2023 · Google Cloud Tech · GKE Essentials (16 Eps)</div>
-<div class="video-spotlight-card__title"><a href="/videos/cloud-native/#google-kubernetes-engine-gke-on-google-cloud">GKE Essentials: Official Google Cloud Kubernetes Architecture Series (16 Episodes)</a></div>
-<p class="video-spotlight-card__summary">Official 16-episode Google Cloud Tech GKE curriculum hosted predominantly by Google Cloud Developer Advocates Kaslin Fields and Anthony Bushong (US native…</p>
+<div class="video-spotlight-card__meta" title="Cloud Native Core · 2026 · Google Cloud Tech · Next 2026 Sessions (47 Talks)">Cloud Native Core · 2026 · Google Cloud Tech · Next 2026 Sessions (47 Talks)</div>
+<div class="video-spotlight-card__title"><a href="/videos/cloud-native/#google-kubernetes-engine-gke-on-google-cloud">Sessions Google Cloud Next 2026: Official Google Cloud Sessions (47 Talks · Kubernetes, Cloud Run &amp; AI Platform)</a></div>
+<p class="video-spotlight-card__summary">Official verified Google Cloud Tech YouTube playlist (47 technical sessions from Google Cloud Next 2026, Jun 2026): covers Engineering the future of Kubernetes for…</p>
 <div class="video-spotlight-card__actions">
-<a href="/videos/cloud-native/#google-kubernetes-engine-gke-on-google-cloud" class="video-spotlight-card__cta" title="Open GKE Essentials: Official Google Cloud Kubernetes Architecture Series (16 Episodes) in Video Hub">▶ Video Hub</a>
-<a href="https://www.youtube.com/playlist?list=PLIivdWyY5sqLQ3m7WJDfBdMMqO12Q0vqg" class="video-spotlight-card__yt" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+<a href="/videos/cloud-native/#google-kubernetes-engine-gke-on-google-cloud" class="video-spotlight-card__cta" title="Open Sessions Google Cloud Next 2026: Official Google Cloud Sessions (47 Talks · Kubernetes, Cloud Run &amp; AI Platform) in Video Hub">▶ Video Hub</a>
+<a href="https://www.youtube.com/playlist?list=PLIivdWyY5sqLZY4WH03ns4Pt2B8VzE1fq" class="video-spotlight-card__yt" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
 </div>
 </div>
 </div>

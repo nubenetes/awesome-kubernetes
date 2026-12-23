@@ -128,21 +128,21 @@ pinned_videos:
     language: "English"
     stars: 5
     ai_summary: "Official verified AWS Events YouTube channel playlist (38 sessions from re:Invent 2025, Dec 2025): covers stateful Amazon EKS backups (CNS209), MCP developer experiences on ECS and EKS, Amazon ECS Express Mode, multi-tenant isolation, and serverless-to-Kubernetes architecture patterns."
-  - id: PLIivdWyY5sqLQ3m7WJDfBdMMqO12Q0vqg
-    url: https://www.youtube.com/playlist?list=PLIivdWyY5sqLQ3m7WJDfBdMMqO12Q0vqg
-    thumb_video_id: Qe1nS3H1nvo
+  - id: PLIivdWyY5sqLZY4WH03ns4Pt2B8VzE1fq
+    url: https://www.youtube.com/playlist?list=PLIivdWyY5sqLZY4WH03ns4Pt2B8VzE1fq
+    thumb_video_id: yVvLjWDmb0Y
     hub_href: /videos/cloud-native/#google-kubernetes-engine-gke-on-google-cloud
     order: 9
-    spotlight_label: "Google Cloud Tech · GKE Essentials (16 Eps)"
-    badge: "OFFICIAL GCP · GKE ESSENTIALS"
+    spotlight_label: "Google Cloud Tech · Next 2026 Sessions (47 Talks)"
+    badge: "OFFICIAL GOOGLE CLOUD · 2026"
     company: "Google Cloud Tech"
     category: "Managed Kubernetes in Public Cloud"
     technology: "Google Kubernetes Engine GKE on Google Cloud"
-    title: "GKE Essentials: Official Google Cloud Kubernetes Architecture Series (16 Episodes)"
-    year: "2023"
+    title: "Sessions Google Cloud Next 2026: Official Google Cloud Sessions (47 Talks · Kubernetes, Cloud Run & AI Platform)"
+    year: "2026"
     language: "English"
     stars: 5
-    ai_summary: "Official 16-episode Google Cloud Tech GKE curriculum hosted predominantly by Google Cloud Developer Advocates Kaslin Fields and Anthony Bushong (US native English): covers cluster creation, Workload Identity, scaling large GKE clusters, optimization, Managed Service for Prometheus, GKE Security Posture, node pool upgrades, stateful workloads, batch, and TPUs."
+    ai_summary: "Official verified Google Cloud Tech YouTube playlist (47 technical sessions from Google Cloud Next 2026, Jun 2026): covers Engineering the future of Kubernetes for AI at scale, What's new in Cloud Run, Agent context engineering for production, building production agents with Google's MCP servers, and AI-native platform architecture."
 
 # Declarative pinned Shorts for the compact single-row Quick-Hit Shorts strip
 # directly below the 16:9 spotlight cards (remaining slots up to 5 auto-fill

@@ -59,19 +59,19 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
 ## Google Kubernetes Engine GKE on Google Cloud
 
-<div id="playlist-PLIivdWyY5sqLQ3m7WJDfBdMMqO12Q0vqg" class="v2-video-anchor"></div>
+<div id="playlist-PLIivdWyY5sqLZY4WH03ns4Pt2B8VzE1fq" class="v2-video-anchor"></div>
 
-??? note "🎬 🎓 Google Cloud Tech · GKE Essentials: Official Google Cloud Kubernetes Architecture Series (16 Episodes)"
+??? note "🎬 🎓 Google Cloud Tech · Sessions Google Cloud Next 2026: Official Google Cloud Sessions (47 Talks · Kubernetes, Cloud Run & AI Platform)"
     !!! info "Architectural Summary"
-        Official 16-episode Google Cloud Tech GKE curriculum hosted predominantly by Google Cloud Developer Advocates Kaslin Fields and Anthony Bushong (US native English): covers cluster creation, Workload Identity, scaling large GKE clusters, optimization, Managed Service for Prometheus, GKE Security Posture, node pool upgrades, stateful workloads, batch, and TPUs.
+        Official verified Google Cloud Tech YouTube playlist (47 technical sessions from Google Cloud Next 2026, Jun 2026): covers Engineering the future of Kubernetes for AI at scale, What's new in Cloud Run, Agent context engineering for production, building production agents with Google's MCP servers, and AI-native platform architecture.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLIivdWyY5sqLQ3m7WJDfBdMMqO12Q0vqg" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLIivdWyY5sqLQ3m7WJDfBdMMqO12Q0vqg" data-channel="vendor" data-format="playlist" data-duration-sec="-1" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/Qe1nS3H1nvo/hqdefault.jpg" alt="GKE Essentials: Official Google Cloud Kubernetes Architecture Series (16 Episodes)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-playlist-bg" />
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLIivdWyY5sqLZY4WH03ns4Pt2B8VzE1fq" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLIivdWyY5sqLZY4WH03ns4Pt2B8VzE1fq" data-channel="vendor" data-format="playlist" data-duration-sec="-1" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/yVvLjWDmb0Y/hqdefault.jpg" alt="Sessions Google Cloud Next 2026: Official Google Cloud Sessions (47 Talks · Kubernetes, Cloud Run &amp; AI Platform)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-playlist-bg" />
       <div class="video-lazy-playlist-poster">
         <span class="video-lazy-playlist-badge">Google Cloud Tech · Official Vendor Video Playlist</span>
-        <div class="video-lazy-playlist-title">GKE Essentials: Official Google Cloud Kubernetes Architecture Series (16 Episodes)</div>
+        <div class="video-lazy-playlist-title">Sessions Google Cloud Next 2026: Official Google Cloud Sessions (47 Talks · Kubernetes, Cloud Run & AI Platform)</div>
         <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
       </div>
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease; z-index: 2;">
@@ -81,7 +81,7 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     </center>
 
-    <div class="v2-video-card-actions"><a href="https://www.youtube.com/playlist?list=PLIivdWyY5sqLQ3m7WJDfBdMMqO12Q0vqg" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div>
+    <div class="v2-video-card-actions"><a href="https://www.youtube.com/playlist?list=PLIivdWyY5sqLZY4WH03ns4Pt2B8VzE1fq" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div>
 
 ## Kubernetes
 

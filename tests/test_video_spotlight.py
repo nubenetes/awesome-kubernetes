@@ -608,7 +608,7 @@ class TestVideoSpotlight(unittest.TestCase):
         comp_section = hub_md[hub_md.index(comp_heading):hub_md.index(nube_heading)]
         nube_section = hub_md[hub_md.index(nube_heading):]
 
-        for pid in ("PL2yQDdvlhXf-Gzj7psv0r9d1u9_yYAGus", "PLIivdWyY5sqLQ3m7WJDfBdMMqO12Q0vqg"):
+        for pid in ("PL2yQDdvlhXf-Gzj7psv0r9d1u9_yYAGus", "PLIivdWyY5sqLZY4WH03ns4Pt2B8VzE1fq"):
             self.assertIn(pid, primary_section)
             self.assertNotIn(pid, nube_section)
             self.assertIn(pid, idx_md)
@@ -617,18 +617,24 @@ class TestVideoSpotlight(unittest.TestCase):
                 rf'data-video-id="playlist-{pid}"[^>]*data-channel="vendor"[^>]*data-format="playlist"',
             )
 
+        # Retired 2023 GKE Essentials playlist must be completely removed
+        for doc in (hub_md, idx_md, cn_md):
+            self.assertNotIn("PLIivdWyY5sqLQ3m7WJDfBdMMqO12Q0vqg", doc)
+
         for comp_pid in (
             "PL2yQDdvlhXf9A21fHF45j_sciYhGuuWXb",
             "PLehXSATXjcQHdGTNwl0f_JZqQT_tkA0ca",
             "PLehXSATXjcQF7HOXqizHlrT8D9y0fY3V1",
+            "PLBgogxgQVM9tEGqcLF7DL_Q0sst5RvPLn",
+            "PLUtwsPnFtFfU",
             "PLIivdWyY5sqJ6sJ1CtBPjczMOae4TFQk3",
         ):
             self.assertIn(comp_pid, comp_section)
             self.assertNotIn(comp_pid, nube_section)
 
-        # Homepage Spotlight order at the end: AKS -> AWS EKS -> GCP GKE
+        # Homepage Spotlight order at the end: AKS -> AWS EKS -> GCP Next 2026
         self.assertLess(idx_md.index("U-0idLC4JKA"), idx_md.index("kgmgtiOYrS0"))
-        self.assertLess(idx_md.index("kgmgtiOYrS0"), idx_md.index("Qe1nS3H1nvo"))
+        self.assertLess(idx_md.index("kgmgtiOYrS0"), idx_md.index("yVvLjWDmb0Y"))
 
     def test_video_bugfixes_anchors_provenance_outliers_and_zero_iframes(self):
         import re as _re
