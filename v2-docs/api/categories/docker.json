@@ -4,8 +4,8 @@
   "title": "Docker",
   "dimension": "The Container Stack",
   "url": "https://nubenetes.com/docker/",
-  "resource_count": 180,
-  "fresh_2025_2026_count": 54,
+  "resource_count": 181,
+  "fresh_2025_2026_count": 55,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[GUIDE]",
@@ -505,6 +505,19 @@
       "summary": "Chainguard introduces Guarded Entrypoint for Custom Assembly, enabling declarative container startup secret injection, preflight checks, and Java truststore setup without derived Dockerfiles."
     },
     {
+      "title": "Depot: Remote Container Builds",
+      "url": "https://depot.dev/docs/container-builds/overview",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Hosted build service (commercial) that runs `docker build`, `docker buildx bake` and Compose builds on remote BuildKit builders. The layer cache persists on NVMe storage and is shared between developers and CI jobs, and multi-platform images build on native x86 and Arm machines instead of under QEMU emulation."
+    },
+    {
       "title": "blog.logrocket.com: Top Docker alternatives for 2022",
       "url": "https://blog.logrocket.com/docker-alternatives",
       "year": "2022",
@@ -660,20 +673,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Technical documentation and implementation reference for Portainer Community Edition covering Portainer in Docker (portainer.io)."
-    },
-    {
-      "title": "altoros.com: Streamlining the Creation of Docker Images with Cloud Native Buildpacks",
-      "url": "https://www.altoros.com/blog/streamlining-the-creation-of-docker-images-with-cloud-native-buildpacks",
-      "year": "2026",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]",
-        "[DRP-RESILIENCE]"
-      ],
-      "summary": "This article provides an analytical look at how Cloud Native Buildpacks optimize and automate container image creation within corporate CI/CD pipelines. It explains how decoupling the container packaging definition from standard Dockerfiles reduces security misconfigurations and ensures consistent base OS updates. This is highly useful for organizations scaling up microservice deployments."
     }
   ]
 }

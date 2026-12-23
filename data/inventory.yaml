@@ -797278,25 +797278,62 @@ https://github.com/rahulwagh/kubernetes-ip-calculator:
     Amazon EKS, Google GKE and Azure AKS: max pods per node (ENI formula, prefix delegation),
     VPC addresses per node, subnet size per zone, and pod and service ranges, each
     rule linked to the vendor documentation.'
+  year: '2026'
+  stars: 3
   ai_summary: 'Browser-based calculator for pod and node IP address planning on Amazon
     EKS, Google GKE and Azure AKS: max pods per node (ENI formula, prefix delegation),
     VPC addresses per node, subnet size per zone, and pod and service ranges, each
     rule linked to the vendor documentation.'
-  year: '2026'
-  stars: 3
-  status: online
   language: English
   resource_type: Tool
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-23T14:18:01.716151+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - Architectural Foundations
   - Kubernetes Tools
   - K8s Tools
+  tags:
+  - '[EMERGING]'
   v1_locations:
   - docs/kubernetes-tools.md
   v2_locations:
   - kubernetes-tools.md
+  youtube_mosaic: {}
+https://depot.dev/docs/container-builds/overview:
+  title: 'Depot: Remote Container Builds'
+  description: '- Hosted build service (commercial) that runs `docker build`, `docker
+    buildx bake` and Compose builds on remote BuildKit builders. The layer cache persists
+    on NVMe storage and is shared between developers and CI jobs, and multi-platform
+    images build on native x86 and Arm machines instead of under QEMU emulation.'
+  ai_summary: Hosted build service (commercial) that runs `docker build`, `docker
+    buildx bake` and Compose builds on remote BuildKit builders. The layer cache persists
+    on NVMe storage and is shared between developers and CI jobs, and multi-platform
+    images build on native x86 and Arm machines instead of under QEMU emulation.
+  year: '2026'
+  stars: 3
+  status: online
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  hierarchy:
+  - The Container Stack
+  - Docker
+  - Reducing Build Time
+  v1_locations:
+  - docs/docker.md
+  v2_locations:
+  - docker.md
   addition_method: manual
-  discovered_at: '2026-12-23T14:18:01.716151+01:00'
+  discovered_at: '2026-12-23T21:10:23.680907+01:00'
   tags:
   - '[EMERGING]'

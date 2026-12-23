@@ -165,7 +165,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <div class="topic-heatmap__dim">The Container Stack</div>
 <div class="topic-heatmap__cells">
 <a class="topic-heatcell th-5" href="/ocp4/" title="OCP 4 — 194 resources"><span class="topic-heatcell__name">OCP 4</span><span class="topic-heatcell__n">194</span></a>
-<a class="topic-heatcell th-5" href="/docker/" title="Docker — 180 resources"><span class="topic-heatcell__name">Docker</span><span class="topic-heatcell__n">180</span></a>
+<a class="topic-heatcell th-5" href="/docker/" title="Docker — 181 resources"><span class="topic-heatcell__name">Docker</span><span class="topic-heatcell__n">181</span></a>
 <a class="topic-heatcell th-5" href="/kubernetes-operators-controllers/" title="Kubernetes Operators & Controllers — 139 resources"><span class="topic-heatcell__name">Kubernetes Operators & Controllers</span><span class="topic-heatcell__n">139</span></a>
 <a class="topic-heatcell th-4" href="/kubernetes-storage/" title="Kubernetes Storage — 85 resources"><span class="topic-heatcell__name">Kubernetes Storage</span><span class="topic-heatcell__n">85</span></a>
 <a class="topic-heatcell th-4" href="/kubernetes-based-devel/" title="Kubernetes Local Dev — 81 resources"><span class="topic-heatcell__name">Kubernetes Local Dev</span><span class="topic-heatcell__n">81</span></a>
@@ -428,7 +428,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 ## The Container Stack
 
 - **[Container Managers](./container-managers.md)** <span class="topic-count">78</span>
-- **[Docker](./docker.md)** <span class="topic-count">180</span>
+- **[Docker](./docker.md)** <span class="topic-count">181</span>
 - **[kubectl Commands](./kubectl-commands.md)** <span class="topic-count">38</span>
 - **[Kubernetes Alternatives](./kubernetes-alternatives.md)** <span class="topic-count">39</span>
 - **[Kubernetes Autoscaling](./kubernetes-autoscaling.md)** <span class="topic-count">67</span>

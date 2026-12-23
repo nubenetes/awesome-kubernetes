@@ -12,11 +12,11 @@
     "v1_archive": "https://nubenetes.com/v1/"
   },
   "stats": {
-    "v1_total_inventory": 21871,
-    "v2_total_resources": 17674,
-    "v2_verified_online": 13505,
-    "v2_fresh_2025_2026": 4762,
-    "v2_deep_ai_summaries": 12574,
+    "v1_total_inventory": 21872,
+    "v2_total_resources": 17675,
+    "v2_verified_online": 13506,
+    "v2_fresh_2025_2026": 4763,
+    "v2_deep_ai_summaries": 12575,
     "v2_cncf_projects": 64,
     "v2_categories": 164,
     "v2_architecture_blueprints": 80
@@ -9053,8 +9053,8 @@
       "v1_url": "https://nubenetes.com/v1/docker/",
       "api_url": "https://nubenetes.com/api/categories/docker.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/docker.md",
-      "resource_count": 180,
-      "fresh_2025_2026_count": 54,
+      "resource_count": 181,
+      "fresh_2025_2026_count": 55,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",

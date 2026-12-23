@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Docker"
 dimension: "The Container Stack"
-resource_count: 180
-fresh_2025_2026_count: 54
+resource_count: 181
+fresh_2025_2026_count: 55
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/docker.md"
@@ -15,7 +15,7 @@ search:
 # Docker
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">The Container Stack</span><span class="v2-intel-chip"><strong>180</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>54</strong> Fresh (2025–2026)</span><span class="v2-intel-chip v2-intel-chip--cncf"><strong>1</strong> CNCF</span><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-docker-and-kubernetes-packaging-vs-orchestration">📐 1 Blueprint ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 180 Links ↓</a><a class="v2-intel-v1" href="/v1/docker/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">The Container Stack</span><span class="v2-intel-chip"><strong>181</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>55</strong> Fresh (2025–2026)</span><span class="v2-intel-chip v2-intel-chip--cncf"><strong>1</strong> CNCF</span><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-docker-and-kubernetes-packaging-vs-orchestration">📐 1 Blueprint ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 181 Links ↓</a><a class="v2-intel-v1" href="/v1/docker/">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="https://www.youtube.com/playlist?list=PLfL-UbeVCZqs">VMs &amp; Docker to K8s FinOps (28-Part)</a> · <a href="/videos/cloud-native/#azure-kubernetes-service-aks-for-it-admins">AKS for IT Admins (36 Eps · MS Learn)</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
@@ -429,6 +429,9 @@ search:
 ## Observability
 
   - **(2026)** [sematext: Monitor Docker Metrics & Logs 🌟](https://sematext.com/capabilities/container-monitoring)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Sematext's container monitoring solution provides deep-dive observability for Docker, Kubernetes, and containerized applications. It automatically gathers resource utilization metrics and log streams from daemon processes without requiring manual configuration of host-level forwarders. This platform is highly valuable for hybrid deployments, offering unified log searching and performance alerting to minimize container-level MTTD (Mean Time to Detection).
+## Reducing Build Time
+
+  - **(2026)** [Depot: Remote Container Builds](https://depot.dev/docs/container-builds/overview) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Hosted build service (commercial) that runs `docker build`, `docker buildx bake` and Compose builds on remote BuildKit builders. The layer cache persists on NVMe storage and is shared between developers and CI jobs, and multi-platform images build on native x86 and Arm machines instead of under QEMU emulation.
 ## Local Development
 
 ### Development Environments
