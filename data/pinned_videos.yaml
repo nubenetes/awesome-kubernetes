@@ -55,7 +55,6 @@ pinned_videos:
     thumb_video_id: jeUSgFSKvmc
     hub_href: /videos/#enterprise-ai-agents-agentic-sre
     order: 4
-    expires_at: "2027-01-19"
     spotlight_label: "Azure SRE Agent · 30-Part Masterclass"
     badge: "LAUNCH · AZURE SRE AGENT"
     company: "Nubenetes"
@@ -71,7 +70,6 @@ pinned_videos:
     thumb_video_id: GbLb1R9rtm0
     hub_href: /videos/#enterprise-ai-agents-agentic-sre
     order: 5
-    expires_at: "2027-01-23"
     spotlight_label: "AWS Ops Agent · 30-Part Masterclass"
     badge: "LAUNCH · AWS OPS AGENT"
     company: "Nubenetes"
@@ -87,7 +85,6 @@ pinned_videos:
     thumb_video_id: xmUdNdx7shk
     hub_href: /videos/#enterprise-ai-agents-agentic-sre
     order: 6
-    expires_at: "2027-01-23"
     spotlight_label: "GCP Gemini Cloud Assist · 30-Part Masterclass"
     badge: "LAUNCH · GCP CLOUD ASSIST"
     company: "Nubenetes"
@@ -215,7 +212,6 @@ pinned_podcasts:
   - id: p9GtEUdZAh8
     url: https://www.youtube.com/watch?v=p9GtEUdZAh8
     order: 2
-    expires_at: "2027-01-19"
     badge: "AZURE SRE AGENT"
     category: "AI and Future Operations"
     technology: "Microsoft Azure SRE Agent"
