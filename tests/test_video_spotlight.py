@@ -595,7 +595,7 @@ class TestVideoSpotlight(unittest.TestCase):
 
         vendor_heading = "## Official Cloud Vendor Video Courses and Learning Playlists"
         primary_heading = "### 🏆 Primary Recommended Tracks (Start Here — 1 per Cloud)"
-        comp_heading = "### 📚 Complementary Vendor Tracks (Day-0 Foundations, Labs & Conference)"
+        comp_heading = "### 📚 Complementary Vendor Tracks (Official Conference Sessions, Live Demos & Updates)"
         nube_heading = "## Official Nubenetes NotebookLM Video Playlists"
 
         self.assertIn(primary_heading, hub_md)
@@ -604,12 +604,12 @@ class TestVideoSpotlight(unittest.TestCase):
         self.assertLess(hub_md.index(primary_heading), hub_md.index(comp_heading))
         self.assertLess(hub_md.index(comp_heading), hub_md.index(nube_heading))
 
-        vendor_section = hub_md[hub_md.index(vendor_heading):hub_md.index(nube_heading)]
+        primary_section = hub_md[hub_md.index(primary_heading):hub_md.index(comp_heading)]
         comp_section = hub_md[hub_md.index(comp_heading):hub_md.index(nube_heading)]
         nube_section = hub_md[hub_md.index(nube_heading):]
 
-        for pid in ("PLehXSATXjcQF7HOXqizHlrT8D9y0fY3V1", "PLIivdWyY5sqJ6sJ1CtBPjczMOae4TFQk3"):
-            self.assertIn(pid, vendor_section)
+        for pid in ("PLehXSATXjcQHdGTNwl0f_JZqQT_tkA0ca", "PLIivdWyY5sqLQ3m7WJDfBdMMqO12Q0vqg"):
+            self.assertIn(pid, primary_section)
             self.assertNotIn(pid, nube_section)
             self.assertIn(pid, idx_md)
             self.assertRegex(
@@ -618,16 +618,17 @@ class TestVideoSpotlight(unittest.TestCase):
             )
 
         for comp_pid in (
-            "PLehXSATXjcQHdGTNwl0f_JZqQT_tkA0ca",
-            "PLehXSATXjcQGIctop3ok3xIMB1cUCPYEK",
+            "PL2yQDdvlhXf9A21fHF45j_sciYhGuuWXb",
             "PL2yQDdvlhXf-Gzj7psv0r9d1u9_yYAGus",
+            "PLehXSATXjcQF7HOXqizHlrT8D9y0fY3V1",
+            "PLIivdWyY5sqJ6sJ1CtBPjczMOae4TFQk3",
         ):
             self.assertIn(comp_pid, comp_section)
             self.assertNotIn(comp_pid, nube_section)
 
         # Homepage Spotlight order at the end: AKS -> AWS EKS -> GCP GKE
-        self.assertLess(idx_md.index("U-0idLC4JKA"), idx_md.index("7oAG4ztG5Eg"))
-        self.assertLess(idx_md.index("7oAG4ztG5Eg"), idx_md.index("neI5pn3rqf4"))
+        self.assertLess(idx_md.index("U-0idLC4JKA"), idx_md.index("IQjsFlkqWQY"))
+        self.assertLess(idx_md.index("IQjsFlkqWQY"), idx_md.index("Qe1nS3H1nvo"))
 
     def test_video_bugfixes_anchors_provenance_outliers_and_zero_iframes(self):
         import re as _re

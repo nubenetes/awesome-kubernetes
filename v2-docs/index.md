@@ -494,36 +494,36 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 </div>
 <div class="video-spotlight-card video-spotlight-card--extra">
-<a href="/videos/cloud-native/#amazon-eks-and-kubernetes-on-aws" class="video-spotlight-card__media" title="Open EKS/Kubernetes: Official AWS Deep Dives, Auto Mode, GitOps &amp; AI Demos (182-Video Series) in Video Hub">
-<img src="https://i.ytimg.com/vi/7oAG4ztG5Eg/hqdefault.jpg" alt="EKS/Kubernetes: Official AWS Deep Dives, Auto Mode, GitOps &amp; AI Demos (182-Video Series)" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
-<span class="video-spotlight-card__badge">📌 OFFICIAL SERIES · AWS EKS</span>
+<a href="/videos/cloud-native/#amazon-eks-and-kubernetes-on-aws" class="video-spotlight-card__media" title="Open Learn Kubernetes and Amazon EKS: Official AWS Lightboard Series (15 Episodes · EKS Auto Mode, Karpenter &amp; GitOps) in Video Hub">
+<img src="https://i.ytimg.com/vi/IQjsFlkqWQY/hqdefault.jpg" alt="Learn Kubernetes and Amazon EKS: Official AWS Lightboard Series (15 Episodes · EKS Auto Mode, Karpenter &amp; GitOps)" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
+<span class="video-spotlight-card__badge">📌 OFFICIAL AWS · LEARN EKS</span>
 <span class="video-spotlight-card__lang">EN</span>
 <span class="video-spotlight-card__play" aria-hidden="true">▶ Open Series</span>
 </a>
 <div class="video-spotlight-card__body">
-<div class="video-spotlight-card__meta" title="Cloud Native Core · 2026 · AWS Containers from the Couch · EKS (182 Vids)">Cloud Native Core · 2026 · AWS Containers from the Couch · EKS (182 Vids)</div>
-<div class="video-spotlight-card__title"><a href="/videos/cloud-native/#amazon-eks-and-kubernetes-on-aws">EKS/Kubernetes: Official AWS Deep Dives, Auto Mode, GitOps &amp; AI Demos (182-Video Series)</a></div>
-<p class="video-spotlight-card__summary">Official AWS Containers from the Couch 182-video deep-dive and live demo series (active through Feb 2026) covering Amazon EKS Auto Mode, EKS Capabilities (ACK +…</p>
+<div class="video-spotlight-card__meta" title="Cloud Native Core · 2024 · AWS Official · Learn Kubernetes and EKS (15 Eps)">Cloud Native Core · 2024 · AWS Official · Learn Kubernetes and EKS (15 Eps)</div>
+<div class="video-spotlight-card__title"><a href="/videos/cloud-native/#amazon-eks-and-kubernetes-on-aws">Learn Kubernetes and Amazon EKS: Official AWS Lightboard Series (15 Episodes · EKS Auto Mode, Karpenter &amp; GitOps)</a></div>
+<p class="video-spotlight-card__summary">Official 15-episode AWS structured lightboard series hosted by AWS Principal Developer Advocate Sai Vennam (US native English): progresses from containers…</p>
 <div class="video-spotlight-card__actions">
-<a href="/videos/cloud-native/#amazon-eks-and-kubernetes-on-aws" class="video-spotlight-card__cta" title="Open EKS/Kubernetes: Official AWS Deep Dives, Auto Mode, GitOps &amp; AI Demos (182-Video Series) in Video Hub">▶ Video Hub</a>
-<a href="https://www.youtube.com/playlist?list=PLehXSATXjcQF7HOXqizHlrT8D9y0fY3V1" class="video-spotlight-card__yt" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+<a href="/videos/cloud-native/#amazon-eks-and-kubernetes-on-aws" class="video-spotlight-card__cta" title="Open Learn Kubernetes and Amazon EKS: Official AWS Lightboard Series (15 Episodes · EKS Auto Mode, Karpenter &amp; GitOps) in Video Hub">▶ Video Hub</a>
+<a href="https://www.youtube.com/playlist?list=PLehXSATXjcQHdGTNwl0f_JZqQT_tkA0ca" class="video-spotlight-card__yt" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
 </div>
 </div>
 </div>
 <div class="video-spotlight-card video-spotlight-card--extra">
-<a href="/videos/cloud-native/#google-kubernetes-engine-gke-on-google-cloud" class="video-spotlight-card__media" title="Open Container Bytes: Modern GKE, Autopilot &amp; Cloud Native Series (19 Official Videos) in Video Hub">
-<img src="https://i.ytimg.com/vi/neI5pn3rqf4/hqdefault.jpg" alt="Container Bytes: Modern GKE, Autopilot &amp; Cloud Native Series (19 Official Videos)" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
-<span class="video-spotlight-card__badge">📌 OFFICIAL SERIES · GCP GKE</span>
+<a href="/videos/cloud-native/#google-kubernetes-engine-gke-on-google-cloud" class="video-spotlight-card__media" title="Open GKE Essentials: Official Google Cloud Kubernetes Architecture Series (16 Episodes) in Video Hub">
+<img src="https://i.ytimg.com/vi/Qe1nS3H1nvo/hqdefault.jpg" alt="GKE Essentials: Official Google Cloud Kubernetes Architecture Series (16 Episodes)" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
+<span class="video-spotlight-card__badge">📌 OFFICIAL GCP · GKE ESSENTIALS</span>
 <span class="video-spotlight-card__lang">EN</span>
 <span class="video-spotlight-card__play" aria-hidden="true">▶ Open Series</span>
 </a>
 <div class="video-spotlight-card__body">
-<div class="video-spotlight-card__meta" title="Cloud Native Core · 2025 · Google Cloud Tech · Container Bytes (GKE)">Cloud Native Core · 2025 · Google Cloud Tech · Container Bytes (GKE)</div>
-<div class="video-spotlight-card__title"><a href="/videos/cloud-native/#google-kubernetes-engine-gke-on-google-cloud">Container Bytes: Modern GKE, Autopilot &amp; Cloud Native Series (19 Official Videos)</a></div>
-<p class="video-spotlight-card__summary">Official Google Cloud Tech 19-video modern GKE series (Nov 2024–Oct 2025) covering GKE Autopilot, Container-Optimized Compute Platform, monthly GKE feature rollups…</p>
+<div class="video-spotlight-card__meta" title="Cloud Native Core · 2023 · Google Cloud Tech · GKE Essentials (16 Eps)">Cloud Native Core · 2023 · Google Cloud Tech · GKE Essentials (16 Eps)</div>
+<div class="video-spotlight-card__title"><a href="/videos/cloud-native/#google-kubernetes-engine-gke-on-google-cloud">GKE Essentials: Official Google Cloud Kubernetes Architecture Series (16 Episodes)</a></div>
+<p class="video-spotlight-card__summary">Official 16-episode Google Cloud Tech GKE curriculum hosted predominantly by Google Cloud Developer Advocates Kaslin Fields and Anthony Bushong (US native…</p>
 <div class="video-spotlight-card__actions">
-<a href="/videos/cloud-native/#google-kubernetes-engine-gke-on-google-cloud" class="video-spotlight-card__cta" title="Open Container Bytes: Modern GKE, Autopilot &amp; Cloud Native Series (19 Official Videos) in Video Hub">▶ Video Hub</a>
-<a href="https://www.youtube.com/playlist?list=PLIivdWyY5sqJ6sJ1CtBPjczMOae4TFQk3" class="video-spotlight-card__yt" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+<a href="/videos/cloud-native/#google-kubernetes-engine-gke-on-google-cloud" class="video-spotlight-card__cta" title="Open GKE Essentials: Official Google Cloud Kubernetes Architecture Series (16 Episodes) in Video Hub">▶ Video Hub</a>
+<a href="https://www.youtube.com/playlist?list=PLIivdWyY5sqLQ3m7WJDfBdMMqO12Q0vqg" class="video-spotlight-card__yt" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
 </div>
 </div>
 </div>
