@@ -74,6 +74,7 @@
 - [medium: State of Managed Kubernetes 2020](https://medium.com/swlh/state-of-managed-kubernetes-2020-4be006643360) EKS vs. AKS vs. GKE from a Developer’s Perspective
 - [medium: Managed Kubernetes Services Compared: GKE vs. EKS vs. AKS](https://medium.com/better-programming/managed-kubernetes-services-compared-gke-vs-eks-vs-aks-df1ecb22bba0) Comparing the three most popular managed Kubernetes platforms in features and overall experience.
 - [acloudguru.com: AKS vs EKS vs GKE: Managed Kubernetes services compared](https://www.pluralsight.com/resources/blog/cloud/aks-vs-eks-vs-gke-managed-kubernetes-services-compared)
+- [github.com/rahulwagh/kubernetes-ip-calculator: Kubernetes IP Calculator](https://github.com/rahulwagh/kubernetes-ip-calculator) - Browser-based calculator for pod and node IP address planning on Amazon EKS, Google GKE and Azure AKS: max pods per node (ENI formula, prefix delegation), VPC addresses per node, subnet size per zone, and pod and service ranges, each rule linked to the vendor documentation.
 
 ## Other Managed Kubernetes
 
