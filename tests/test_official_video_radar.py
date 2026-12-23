@@ -56,6 +56,10 @@ class TestOfficialVideoRadar(unittest.TestCase):
             _cand("shr12345678", "UC1", "aws", "Kubernetes Tips #shorts", "2026-12-20", 50000, dur=55),
             _cand("apc12345678", "UC2", "gcp", "Kubernetes Asia Pacific Summit Recap", "2026-12-20", 50000),
             _cand("mlb12345678", "UC3", "gcp", "MLB + Gemini on Google Cloud", "2026-12-20", 500000),
+            _cand("rsa12345678", "UC5", "es_a", "Todo lo que tenés que saber sobre el crackeo a RSA", "2026-12-20", 100000, lang="es"),
+            _cand("rst12345678", "UC6", "es_b", "Por qué TODO se está reescribiendo en Rust", "2026-12-20", 400000, lang="es"),
+            _cand("voy12345678", "UC7", "openai", "Introducing OpenAI Voyager", "2026-12-20", 1600000),
+            _cand("toc12345678", "UC8", "cncf", "TOC Meeting 2026 12 08 - Sandbox Review", "2026-12-20", 5000),
             _cand("ok112345678", "UC4", "cncf", "Kubernetes Gateway API in Production", "2026-12-20", 12000),
         ]
         selected = select_monthly_radar(cands, cfg, reference_date=ref)
@@ -63,6 +67,17 @@ class TestOfficialVideoRadar(unittest.TestCase):
         self.assertEqual(ids, ["ok112345678"])
         self.assertTrue(is_excluded_noise("New Way Now: Asia Pacific Kubernetes"))
         self.assertTrue(is_excluded_noise("Demo #shorts", "", "https://www.youtube.com/shorts/abc12345678"))
+        self.assertTrue(is_excluded_noise("TOC Meeting 2026 12 08 - Sandbox Review"))
+
+    def test_agentic_ai_on_kubernetes_outranks_generic_videos(self):
+        cfg, _ = load_radar_config(OFFICIAL_RADAR_CHANNELS_PATH)
+        ref = date(2026, 12, 23)
+        cands = [
+            _cand("iac12345678", "UC1", "redhat", "What is an Ansible Playbook?", "2026-12-20", 40000),
+            _cand("k8s_ai_1234", "UC2", "cncf", "Treating Kubernetes as a Lean Kernel for AI Agents on Bare-Metal", "2026-12-18", 2000),
+        ]
+        selected = select_monthly_radar(cands, cfg, reference_date=ref)
+        self.assertEqual([v["video_id"] for v in selected], ["k8s_ai_1234", "iac12345678"])
 
     def test_window_fallback_diversity_and_spanish_cap_with_en_backfill(self):
         cfg, _ = load_radar_config(OFFICIAL_RADAR_CHANNELS_PATH)
@@ -70,8 +85,8 @@ class TestOfficialVideoRadar(unittest.TestCase):
         cands = [
             # 4 ES videos (only 3 should be chosen, max 1 per vendor_group)
             _cand("es100000001", "UCes1", "es_a", "Agentes de IA en Kubernetes", "2026-12-18", 250000, lang="es"),
-            _cand("es200000002", "UCes2", "es_b", "Seguridad RSA y criptografía moderna", "2026-12-15", 120000, lang="es"),
-            _cand("es300000003", "UCes3", "es_c", "Arquitectura Rust e IA en producción", "2026-12-12", 90000, lang="es"),
+            _cand("es200000002", "UCes2", "es_b", "Agent Harness en 15 minutos para producción", "2026-12-15", 120000, lang="es"),
+            _cand("es300000003", "UCes3", "es_c", "Observabilidad con OpenTelemetry en Kubernetes", "2026-12-12", 90000, lang="es"),
             _cand("es400000004", "UCes4", "es_d", "Docker y Terraform desde cero", "2026-12-11", 80000, lang="es"),
             # Duplicate vendor_group in EN (only 1 should win)
             _cand("en100000001", "UCen1", "aws", "Amazon EKS Auto Mode Deep Dive", "2026-12-20", 80000),

@@ -1416,58 +1416,42 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 <div class="video-spotlight-section video-spotlight-section--radar">
 <div class="video-radar-header">
-<span class="video-radar-header__title">📡 Monthly Auto-Refresh Radar · Verified Official &amp; Top ES Tech Channels</span>
+<span class="video-radar-header__title">📡 Monthly Auto-Refresh Radar · Kubernetes, Agentic AI Platforms (Cloud/On-Prem), IaC, Observability &amp; SRE</span>
 <span class="video-radar-header__meta">Cycle Dec 2026 · Updated 2026-12-23 · Auto-rotates 2027-01-22 · 6 EN Official + 3 ES</span>
 </div>
 <input type="checkbox" id="official-radar-expand-more" class="video-spotlight-toggle">
 <div class="video-spotlight-grid">
 <div class="video-spotlight-card">
-<a href="https://www.youtube.com/watch?v=osjUnYNjDwE" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="AI coding in 2026 &amp; what&#x27;s next in 2027 (from Google engineers)">
-  <img src="https://i.ytimg.com/vi/osjUnYNjDwE/hqdefault.jpg" alt="AI coding in 2026 &amp; what&#x27;s next in 2027 (from Google engineers)" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
-  <span class="video-spotlight-card__badge">GOOGLE CLOUD ✓</span>
+<a href="https://www.youtube.com/watch?v=nrBZwPj3Rr0" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="OpenRiti (formerly OpenChoreo): Developer Platform for Humans &amp; Agents - Sameera Jayasoma, Choreo">
+  <img src="https://i.ytimg.com/vi/nrBZwPj3Rr0/hqdefault.jpg" alt="OpenRiti (formerly OpenChoreo): Developer Platform for Humans &amp; Agents - Sameera Jayasoma, Choreo" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
+  <span class="video-spotlight-card__badge">CNCF ✓</span>
   <span class="video-spotlight-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-spotlight-card__body">
-  <div class="video-spotlight-card__meta">Google Cloud Tech · 2026-12-21 · 29.6k views</div>
-  <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=osjUnYNjDwE" target="_blank" rel="noopener noreferrer">AI coding in 2026 &amp; what&#x27;s next in 2027 (from Google engineers)</a></div>
-  <p class="video-spotlight-card__summary">How did AI coding change in 2026, and what comes next in 2027?</p>
+  <div class="video-spotlight-card__meta">CNCF · 2026-12-16 · 2.1k views</div>
+  <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=nrBZwPj3Rr0" target="_blank" rel="noopener noreferrer">OpenRiti (formerly OpenChoreo): Developer Platform for Humans &amp; Agents - Sameera Jayasoma, Choreo</a></div>
+  <p class="video-spotlight-card__summary">OpenRiti (formerly OpenChoreo): Developer Platform for Humans &amp; Agents - Sameera Jayasoma, Choreo Labs AI agents are becoming active participants in…</p>
   <div class="video-spotlight-card__actions">
-    <a href="https://www.youtube.com/watch?v=osjUnYNjDwE" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__cta">Watch on YouTube ↗</a>
+    <a href="https://www.youtube.com/watch?v=nrBZwPj3Rr0" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__cta">Watch on YouTube ↗</a>
   </div>
 </div>
 </div>
 <div class="video-spotlight-card">
-<a href="https://www.youtube.com/watch?v=l3FJZzTTXl0" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="A look back at AI in 2026 with Hannah Fry">
-  <img src="https://i.ytimg.com/vi/l3FJZzTTXl0/hqdefault.jpg" alt="A look back at AI in 2026 with Hannah Fry" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
-  <span class="video-spotlight-card__badge">DEEPMIND ✓</span>
+<a href="https://www.youtube.com/watch?v=jlYxLhb-mAA" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="Spectro Cloud Builds a Trusted Foundation for its Critical AI Infrastructure Platform">
+  <img src="https://i.ytimg.com/vi/jlYxLhb-mAA/hqdefault.jpg" alt="Spectro Cloud Builds a Trusted Foundation for its Critical AI Infrastructure Platform" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
+  <span class="video-spotlight-card__badge">DOCKER ✓</span>
   <span class="video-spotlight-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-spotlight-card__body">
-  <div class="video-spotlight-card__meta">Google DeepMind · 2026-12-17 · 237k views</div>
-  <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=l3FJZzTTXl0" target="_blank" rel="noopener noreferrer">A look back at AI in 2026 with Hannah Fry</a></div>
-  <p class="video-spotlight-card__summary">That’s a wrap! 2026 has been a landmark year for AI research—from understanding the human brain and forecasting extreme weather to exploring how models…</p>
+  <div class="video-spotlight-card__meta">Docker · 2026-12-04 · 785 views</div>
+  <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=jlYxLhb-mAA" target="_blank" rel="noopener noreferrer">Spectro Cloud Builds a Trusted Foundation for its Critical AI Infrastructure Platform</a></div>
+  <p class="video-spotlight-card__summary">Docker Hardened Images give Spectro Cloud a trusted, long-term supported base for secure Kubernetes in healthcare, telecom, finance, and defense.</p>
   <div class="video-spotlight-card__actions">
-    <a href="https://www.youtube.com/watch?v=l3FJZzTTXl0" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__cta">Watch on YouTube ↗</a>
+    <a href="https://www.youtube.com/watch?v=jlYxLhb-mAA" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__cta">Watch on YouTube ↗</a>
   </div>
 </div>
 </div>
 <div class="video-spotlight-card">
-<a href="https://www.youtube.com/watch?v=Py19izduL9c" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="Todo lo que tenés que saber sobre el crackeo a RSA está en este video">
-  <img src="https://i.ytimg.com/vi/Py19izduL9c/hqdefault.jpg" alt="Todo lo que tenés que saber sobre el crackeo a RSA está en este video" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
-  <span class="video-spotlight-card__badge">ES · PELADO NERD</span>
-  <span class="video-spotlight-card__lang">ES</span>
-  <span class="video-spotlight-card__play" aria-hidden="true">▶</span>
-</a>
-<div class="video-spotlight-card__body">
-  <div class="video-spotlight-card__meta">Pelado Nerd · 2026-12-08 · 81.5k views</div>
-  <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=Py19izduL9c" target="_blank" rel="noopener noreferrer">Todo lo que tenés que saber sobre el crackeo a RSA está en este video</a></div>
-  <p class="video-spotlight-card__summary">Hablemos del supuesto crackeo al RSA.</p>
-  <div class="video-spotlight-card__actions">
-    <a href="https://www.youtube.com/watch?v=Py19izduL9c" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__cta">Watch on YouTube ↗</a>
-  </div>
-</div>
-</div>
-<div class="video-spotlight-card video-spotlight-card--extra">
 <a href="https://www.youtube.com/watch?v=0hsbPBLgMKQ" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="Crea tu propio equipo de Agentes de IA con Claude Code, OpenCode y Codex">
   <img src="https://i.ytimg.com/vi/0hsbPBLgMKQ/hqdefault.jpg" alt="Crea tu propio equipo de Agentes de IA con Claude Code, OpenCode y Codex" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
   <span class="video-spotlight-card__badge">ES · MOUREDEV</span>
@@ -1484,78 +1468,94 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 </div>
 <div class="video-spotlight-card video-spotlight-card--extra">
-<a href="https://www.youtube.com/watch?v=nqq3bwDmJNk" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="Por qué TODO se está reescribiendo en Rust (y la IA tiene la culpa)">
-  <img src="https://i.ytimg.com/vi/nqq3bwDmJNk/hqdefault.jpg" alt="Por qué TODO se está reescribiendo en Rust (y la IA tiene la culpa)" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
-  <span class="video-spotlight-card__badge">ES · BETTATECH</span>
-  <span class="video-spotlight-card__lang">ES</span>
-  <span class="video-spotlight-card__play" aria-hidden="true">▶</span>
-</a>
-<div class="video-spotlight-card__body">
-  <div class="video-spotlight-card__meta">BettaTech · 2026-12-13 · 432k views</div>
-  <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=nqq3bwDmJNk" target="_blank" rel="noopener noreferrer">Por qué TODO se está reescribiendo en Rust (y la IA tiene la culpa)</a></div>
-  <p class="video-spotlight-card__summary">Recent technical session from BettaTech.</p>
-  <div class="video-spotlight-card__actions">
-    <a href="https://www.youtube.com/watch?v=nqq3bwDmJNk" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__cta">Watch on YouTube ↗</a>
-  </div>
-</div>
-</div>
-<div class="video-spotlight-card video-spotlight-card--extra">
-<a href="https://www.youtube.com/watch?v=k6k-l4MAPCg" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="Introducing OpenAI Voyager">
-  <img src="https://i.ytimg.com/vi/k6k-l4MAPCg/hqdefault.jpg" alt="Introducing OpenAI Voyager" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
-  <span class="video-spotlight-card__badge">OPENAI ✓</span>
-  <span class="video-spotlight-card__play" aria-hidden="true">▶</span>
-</a>
-<div class="video-spotlight-card__body">
-  <div class="video-spotlight-card__meta">OpenAI · 2026-12-21 · 1.7M views</div>
-  <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=k6k-l4MAPCg" target="_blank" rel="noopener noreferrer">Introducing OpenAI Voyager</a></div>
-  <p class="video-spotlight-card__summary">OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and…</p>
-  <div class="video-spotlight-card__actions">
-    <a href="https://www.youtube.com/watch?v=k6k-l4MAPCg" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__cta">Watch on YouTube ↗</a>
-  </div>
-</div>
-</div>
-<div class="video-spotlight-card video-spotlight-card--extra">
-<a href="https://www.youtube.com/watch?v=I4CaPpsqtqA" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="Mark Russinovich and Intel on 10 Years of Confidential Computing and What&#x27;s Next">
-  <img src="https://i.ytimg.com/vi/I4CaPpsqtqA/hqdefault.jpg" alt="Mark Russinovich and Intel on 10 Years of Confidential Computing and What&#x27;s Next" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
+<a href="https://www.youtube.com/watch?v=DOfqYSqABMs" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="Foundry Agent Service: Build, Deploy, and Operate Enterprise Agents">
+  <img src="https://i.ytimg.com/vi/DOfqYSqABMs/hqdefault.jpg" alt="Foundry Agent Service: Build, Deploy, and Operate Enterprise Agents" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
   <span class="video-spotlight-card__badge">AZURE ✓</span>
   <span class="video-spotlight-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-spotlight-card__body">
-  <div class="video-spotlight-card__meta">Microsoft Azure · 2026-12-10 · 12.5k views</div>
-  <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=I4CaPpsqtqA" target="_blank" rel="noopener noreferrer">Mark Russinovich and Intel on 10 Years of Confidential Computing and What&#x27;s Next</a></div>
-  <p class="video-spotlight-card__summary">Nearly 10 years ago, customers asked a simple question: Can I trust my data in the public cloud?</p>
+  <div class="video-spotlight-card__meta">Microsoft Azure · 2026-12-18 · 2.0k views</div>
+  <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=DOfqYSqABMs" target="_blank" rel="noopener noreferrer">Foundry Agent Service: Build, Deploy, and Operate Enterprise Agents</a></div>
+  <p class="video-spotlight-card__summary">Keep pace with AI without rebuilding. Foundry Agent Service is where enterprise agents reach production and reach people.</p>
   <div class="video-spotlight-card__actions">
-    <a href="https://www.youtube.com/watch?v=I4CaPpsqtqA" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__cta">Watch on YouTube ↗</a>
+    <a href="https://www.youtube.com/watch?v=DOfqYSqABMs" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__cta">Watch on YouTube ↗</a>
   </div>
 </div>
 </div>
 <div class="video-spotlight-card video-spotlight-card--extra">
-<a href="https://www.youtube.com/watch?v=e3_-m9HbDVA" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="Stop picking AI models manually: how GitHub Copilot Fusion works">
-  <img src="https://i.ytimg.com/vi/e3_-m9HbDVA/hqdefault.jpg" alt="Stop picking AI models manually: how GitHub Copilot Fusion works" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
-  <span class="video-spotlight-card__badge">GITHUB ✓</span>
+<a href="https://www.youtube.com/watch?v=Wno5lfn-qgU" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="OpenShift 5 Is Here: Meet Lightspeed 2.0 ft. Cedric &amp; Diego Alvarez Ponce">
+  <img src="https://i.ytimg.com/vi/Wno5lfn-qgU/hqdefault.jpg" alt="OpenShift 5 Is Here: Meet Lightspeed 2.0 ft. Cedric &amp; Diego Alvarez Ponce" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
+  <span class="video-spotlight-card__badge">OPENSHIFT ✓</span>
   <span class="video-spotlight-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-spotlight-card__body">
-  <div class="video-spotlight-card__meta">GitHub · 2026-12-16 · 7.6k views</div>
-  <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=e3_-m9HbDVA" target="_blank" rel="noopener noreferrer">Stop picking AI models manually: how GitHub Copilot Fusion works</a></div>
-  <p class="video-spotlight-card__summary">Tired of manually switching between AI models or forgetting you left an expensive frontier model selected for everyday tasks?</p>
+  <div class="video-spotlight-card__meta">Red Hat OpenShift · 2026-12-02 · 656 views</div>
+  <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=Wno5lfn-qgU" target="_blank" rel="noopener noreferrer">OpenShift 5 Is Here: Meet Lightspeed 2.0 ft. Cedric &amp; Diego Alvarez Ponce</a></div>
+  <p class="video-spotlight-card__summary">Cedric is in conversation with Diego Álvarez Ponce, Technical Marketing Manager for Red Hat OpenShift, specializing in AI, edge computing, OpenShift…</p>
   <div class="video-spotlight-card__actions">
-    <a href="https://www.youtube.com/watch?v=e3_-m9HbDVA" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__cta">Watch on YouTube ↗</a>
+    <a href="https://www.youtube.com/watch?v=Wno5lfn-qgU" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__cta">Watch on YouTube ↗</a>
   </div>
 </div>
 </div>
 <div class="video-spotlight-card video-spotlight-card--extra">
-<a href="https://www.youtube.com/watch?v=nrBZwPj3Rr0" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="OpenRiti (formerly OpenChoreo): Developer Platform for Humans &amp; Agents - Sameera Jayasoma, Choreo">
-  <img src="https://i.ytimg.com/vi/nrBZwPj3Rr0/hqdefault.jpg" alt="OpenRiti (formerly OpenChoreo): Developer Platform for Humans &amp; Agents - Sameera Jayasoma, Choreo" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
-  <span class="video-spotlight-card__badge">CNCF ✓</span>
+<a href="https://www.youtube.com/watch?v=jiMTU8y0sJ8" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="Build On-Prem AI With Multiverse Computing’s Comet 60B, Post-Trained on NVIDIA Nemotron">
+  <img src="https://i.ytimg.com/vi/jiMTU8y0sJ8/hqdefault.jpg" alt="Build On-Prem AI With Multiverse Computing’s Comet 60B, Post-Trained on NVIDIA Nemotron" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
+  <span class="video-spotlight-card__badge">NVIDIA ✓</span>
   <span class="video-spotlight-card__play" aria-hidden="true">▶</span>
 </a>
 <div class="video-spotlight-card__body">
-  <div class="video-spotlight-card__meta">CNCF · 2026-12-16 · 2.1k views</div>
-  <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=nrBZwPj3Rr0" target="_blank" rel="noopener noreferrer">OpenRiti (formerly OpenChoreo): Developer Platform for Humans &amp; Agents - Sameera Jayasoma, Choreo</a></div>
-  <p class="video-spotlight-card__summary">OpenRiti (formerly OpenChoreo): Developer Platform for Humans &amp; Agents - Sameera Jayasoma, Choreo Labs AI agents are becoming active participants in…</p>
+  <div class="video-spotlight-card__meta">NVIDIA Developer · 2026-12-16 · 3.1k views</div>
+  <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=jiMTU8y0sJ8" target="_blank" rel="noopener noreferrer">Build On-Prem AI With Multiverse Computing’s Comet 60B, Post-Trained on NVIDIA Nemotron</a></div>
+  <p class="video-spotlight-card__summary">Multiverse Computing built Comet 60B from NVIDIA Nemotron 3.5 Super VL, cutting it from 124.5B to 61.1B parameters while maintaining similar accuracy for…</p>
   <div class="video-spotlight-card__actions">
-    <a href="https://www.youtube.com/watch?v=nrBZwPj3Rr0" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__cta">Watch on YouTube ↗</a>
+    <a href="https://www.youtube.com/watch?v=jiMTU8y0sJ8" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__cta">Watch on YouTube ↗</a>
+  </div>
+</div>
+</div>
+<div class="video-spotlight-card video-spotlight-card--extra">
+<a href="https://www.youtube.com/watch?v=EUmRf34VCEc" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="AI Guard, Scout, network dependencies, AI-native SAST, and more | This Month in Datadog">
+  <img src="https://i.ytimg.com/vi/EUmRf34VCEc/hqdefault.jpg" alt="AI Guard, Scout, network dependencies, AI-native SAST, and more | This Month in Datadog" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
+  <span class="video-spotlight-card__badge">DATADOG ✓</span>
+  <span class="video-spotlight-card__play" aria-hidden="true">▶</span>
+</a>
+<div class="video-spotlight-card__body">
+  <div class="video-spotlight-card__meta">Datadog · 2026-11-25 · 818 views</div>
+  <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=EUmRf34VCEc" target="_blank" rel="noopener noreferrer">AI Guard, Scout, network dependencies, AI-native SAST, and more | This Month in Datadog</a></div>
+  <p class="video-spotlight-card__summary">In November’s This Month in Datadog, get an introduction to Scout 1.0, Datadog’s new SRE model powering Bits AI with frontier performance, and see how AI…</p>
+  <div class="video-spotlight-card__actions">
+    <a href="https://www.youtube.com/watch?v=EUmRf34VCEc" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__cta">Watch on YouTube ↗</a>
+  </div>
+</div>
+</div>
+<div class="video-spotlight-card video-spotlight-card--extra">
+<a href="https://www.youtube.com/watch?v=ca8Y1ur7C4c" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="Nos tenía que tocar a los de Kubernetes">
+  <img src="https://i.ytimg.com/vi/ca8Y1ur7C4c/hqdefault.jpg" alt="Nos tenía que tocar a los de Kubernetes" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
+  <span class="video-spotlight-card__badge">ES · PELADO NERD</span>
+  <span class="video-spotlight-card__lang">ES</span>
+  <span class="video-spotlight-card__play" aria-hidden="true">▶</span>
+</a>
+<div class="video-spotlight-card__body">
+  <div class="video-spotlight-card__meta">Pelado Nerd · 2026-12-10 · 22.5k views</div>
+  <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=ca8Y1ur7C4c" target="_blank" rel="noopener noreferrer">Nos tenía que tocar a los de Kubernetes</a></div>
+  <p class="video-spotlight-card__summary">Recent technical session from Pelado Nerd.</p>
+  <div class="video-spotlight-card__actions">
+    <a href="https://www.youtube.com/watch?v=ca8Y1ur7C4c" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__cta">Watch on YouTube ↗</a>
+  </div>
+</div>
+</div>
+<div class="video-spotlight-card video-spotlight-card--extra">
+<a href="https://www.youtube.com/watch?v=3UPv1g7jLNk" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__media" aria-label="Agent Harness en 15 minutos">
+  <img src="https://i.ytimg.com/vi/3UPv1g7jLNk/hqdefault.jpg" alt="Agent Harness en 15 minutos" width="480" height="360" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
+  <span class="video-spotlight-card__badge">ES · CODELYTV</span>
+  <span class="video-spotlight-card__lang">ES</span>
+  <span class="video-spotlight-card__play" aria-hidden="true">▶</span>
+</a>
+<div class="video-spotlight-card__body">
+  <div class="video-spotlight-card__meta">CodelyTV · 2026-11-24 · 24.5k views</div>
+  <div class="video-spotlight-card__title"><a href="https://www.youtube.com/watch?v=3UPv1g7jLNk" target="_blank" rel="noopener noreferrer">Agent Harness en 15 minutos</a></div>
+  <p class="video-spotlight-card__summary">El Agent Harness es una de las piezas más importantes de nuestros agentes.</p>
+  <div class="video-spotlight-card__actions">
+    <a href="https://www.youtube.com/watch?v=3UPv1g7jLNk" target="_blank" rel="noopener noreferrer" class="video-spotlight-card__cta">Watch on YouTube ↗</a>
   </div>
 </div>
 </div>
@@ -1570,7 +1570,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <span class="video-spotlight-note">🔄 Auto-refreshes monthly (30-day rolling window) from <code>data/official_radar_channels.yaml</code> · Strictly excludes <code>@nubenetes</code> · 0 iframes</span>
 </div>
 
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Nubenetes Official Ecosystem Video Radar","numberOfItems":9,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"VideoObject","name":"AI coding in 2026 & what's next in 2027 (from Google engineers)","description":"How did AI coding change in 2026, and what comes next in 2027?","thumbnailUrl":["https://i.ytimg.com/vi/osjUnYNjDwE/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/osjUnYNjDwE","contentUrl":"https://www.youtube.com/watch?v=osjUnYNjDwE","uploadDate":"2026-12-21T00:00:00Z","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":29588}}},{"@type":"ListItem","position":2,"item":{"@type":"VideoObject","name":"A look back at AI in 2026 with Hannah Fry","description":"That’s a wrap! 2026 has been a landmark year for AI research—from understanding the human brain and forecasting extreme weather to exploring how models…","thumbnailUrl":["https://i.ytimg.com/vi/l3FJZzTTXl0/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/l3FJZzTTXl0","contentUrl":"https://www.youtube.com/watch?v=l3FJZzTTXl0","uploadDate":"2026-12-17T00:00:00Z","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":236626}}},{"@type":"ListItem","position":3,"item":{"@type":"VideoObject","name":"Todo lo que tenés que saber sobre el crackeo a RSA está en este video","description":"Hablemos del supuesto crackeo al RSA.","thumbnailUrl":["https://i.ytimg.com/vi/Py19izduL9c/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/Py19izduL9c","contentUrl":"https://www.youtube.com/watch?v=Py19izduL9c","uploadDate":"2026-12-08T00:00:00Z","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":81464}}},{"@type":"ListItem","position":4,"item":{"@type":"VideoObject","name":"Crea tu propio equipo de Agentes de IA con Claude Code, OpenCode y Codex","description":"Construye tu equipo de Agentes de IA desde cero. Aprende a crear agentes personalizados, subagentes y un orquestador que reparte el trabajo en Claude…","thumbnailUrl":["https://i.ytimg.com/vi/0hsbPBLgMKQ/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/0hsbPBLgMKQ","contentUrl":"https://www.youtube.com/watch?v=0hsbPBLgMKQ","uploadDate":"2026-12-10T00:00:00Z","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":196790}}},{"@type":"ListItem","position":5,"item":{"@type":"VideoObject","name":"Por qué TODO se está reescribiendo en Rust (y la IA tiene la culpa)","description":"Recent technical session from BettaTech.","thumbnailUrl":["https://i.ytimg.com/vi/nqq3bwDmJNk/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/nqq3bwDmJNk","contentUrl":"https://www.youtube.com/watch?v=nqq3bwDmJNk","uploadDate":"2026-12-13T00:00:00Z","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":432182}}},{"@type":"ListItem","position":6,"item":{"@type":"VideoObject","name":"Introducing OpenAI Voyager","description":"OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and…","thumbnailUrl":["https://i.ytimg.com/vi/k6k-l4MAPCg/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/k6k-l4MAPCg","contentUrl":"https://www.youtube.com/watch?v=k6k-l4MAPCg","uploadDate":"2026-12-21T00:00:00Z","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":1661367}}},{"@type":"ListItem","position":7,"item":{"@type":"VideoObject","name":"Mark Russinovich and Intel on 10 Years of Confidential Computing and What's Next","description":"Nearly 10 years ago, customers asked a simple question: Can I trust my data in the public cloud?","thumbnailUrl":["https://i.ytimg.com/vi/I4CaPpsqtqA/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/I4CaPpsqtqA","contentUrl":"https://www.youtube.com/watch?v=I4CaPpsqtqA","uploadDate":"2026-12-10T00:00:00Z","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":12542}}},{"@type":"ListItem","position":8,"item":{"@type":"VideoObject","name":"Stop picking AI models manually: how GitHub Copilot Fusion works","description":"Tired of manually switching between AI models or forgetting you left an expensive frontier model selected for everyday tasks?","thumbnailUrl":["https://i.ytimg.com/vi/e3_-m9HbDVA/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/e3_-m9HbDVA","contentUrl":"https://www.youtube.com/watch?v=e3_-m9HbDVA","uploadDate":"2026-12-16T00:00:00Z","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":7598}}},{"@type":"ListItem","position":9,"item":{"@type":"VideoObject","name":"OpenRiti (formerly OpenChoreo): Developer Platform for Humans & Agents - Sameera Jayasoma, Choreo","description":"OpenRiti (formerly OpenChoreo): Developer Platform for Humans & Agents - Sameera Jayasoma, Choreo Labs AI agents are becoming active participants in…","thumbnailUrl":["https://i.ytimg.com/vi/nrBZwPj3Rr0/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/nrBZwPj3Rr0","contentUrl":"https://www.youtube.com/watch?v=nrBZwPj3Rr0","uploadDate":"2026-12-16T00:00:00Z","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":2075}}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Nubenetes Official Ecosystem Video Radar","numberOfItems":9,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"VideoObject","name":"OpenRiti (formerly OpenChoreo): Developer Platform for Humans & Agents - Sameera Jayasoma, Choreo","description":"OpenRiti (formerly OpenChoreo): Developer Platform for Humans & Agents - Sameera Jayasoma, Choreo Labs AI agents are becoming active participants in…","thumbnailUrl":["https://i.ytimg.com/vi/nrBZwPj3Rr0/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/nrBZwPj3Rr0","contentUrl":"https://www.youtube.com/watch?v=nrBZwPj3Rr0","uploadDate":"2026-12-16T00:00:00Z","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":2075}}},{"@type":"ListItem","position":2,"item":{"@type":"VideoObject","name":"Spectro Cloud Builds a Trusted Foundation for its Critical AI Infrastructure Platform","description":"Docker Hardened Images give Spectro Cloud a trusted, long-term supported base for secure Kubernetes in healthcare, telecom, finance, and defense.","thumbnailUrl":["https://i.ytimg.com/vi/jlYxLhb-mAA/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/jlYxLhb-mAA","contentUrl":"https://www.youtube.com/watch?v=jlYxLhb-mAA","uploadDate":"2026-12-04T00:00:00Z","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":785}}},{"@type":"ListItem","position":3,"item":{"@type":"VideoObject","name":"Crea tu propio equipo de Agentes de IA con Claude Code, OpenCode y Codex","description":"Construye tu equipo de Agentes de IA desde cero. Aprende a crear agentes personalizados, subagentes y un orquestador que reparte el trabajo en Claude…","thumbnailUrl":["https://i.ytimg.com/vi/0hsbPBLgMKQ/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/0hsbPBLgMKQ","contentUrl":"https://www.youtube.com/watch?v=0hsbPBLgMKQ","uploadDate":"2026-12-10T00:00:00Z","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":196885}}},{"@type":"ListItem","position":4,"item":{"@type":"VideoObject","name":"Foundry Agent Service: Build, Deploy, and Operate Enterprise Agents","description":"Keep pace with AI without rebuilding. Foundry Agent Service is where enterprise agents reach production and reach people.","thumbnailUrl":["https://i.ytimg.com/vi/DOfqYSqABMs/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/DOfqYSqABMs","contentUrl":"https://www.youtube.com/watch?v=DOfqYSqABMs","uploadDate":"2026-12-18T00:00:00Z","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":1973}}},{"@type":"ListItem","position":5,"item":{"@type":"VideoObject","name":"OpenShift 5 Is Here: Meet Lightspeed 2.0 ft. Cedric & Diego Alvarez Ponce","description":"Cedric is in conversation with Diego Álvarez Ponce, Technical Marketing Manager for Red Hat OpenShift, specializing in AI, edge computing, OpenShift…","thumbnailUrl":["https://i.ytimg.com/vi/Wno5lfn-qgU/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/Wno5lfn-qgU","contentUrl":"https://www.youtube.com/watch?v=Wno5lfn-qgU","uploadDate":"2026-12-02T00:00:00Z","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":656}}},{"@type":"ListItem","position":6,"item":{"@type":"VideoObject","name":"Build On-Prem AI With Multiverse Computing’s Comet 60B, Post-Trained on NVIDIA Nemotron","description":"Multiverse Computing built Comet 60B from NVIDIA Nemotron 3.5 Super VL, cutting it from 124.5B to 61.1B parameters while maintaining similar accuracy for…","thumbnailUrl":["https://i.ytimg.com/vi/jiMTU8y0sJ8/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/jiMTU8y0sJ8","contentUrl":"https://www.youtube.com/watch?v=jiMTU8y0sJ8","uploadDate":"2026-12-16T00:00:00Z","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":3096}}},{"@type":"ListItem","position":7,"item":{"@type":"VideoObject","name":"AI Guard, Scout, network dependencies, AI-native SAST, and more | This Month in Datadog","description":"In November’s This Month in Datadog, get an introduction to Scout 1.0, Datadog’s new SRE model powering Bits AI with frontier performance, and see how AI…","thumbnailUrl":["https://i.ytimg.com/vi/EUmRf34VCEc/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/EUmRf34VCEc","contentUrl":"https://www.youtube.com/watch?v=EUmRf34VCEc","uploadDate":"2026-11-25T00:00:00Z","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":818}}},{"@type":"ListItem","position":8,"item":{"@type":"VideoObject","name":"Nos tenía que tocar a los de Kubernetes","description":"Recent technical session from Pelado Nerd.","thumbnailUrl":["https://i.ytimg.com/vi/ca8Y1ur7C4c/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/ca8Y1ur7C4c","contentUrl":"https://www.youtube.com/watch?v=ca8Y1ur7C4c","uploadDate":"2026-12-10T00:00:00Z","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":22518}}},{"@type":"ListItem","position":9,"item":{"@type":"VideoObject","name":"Agent Harness en 15 minutos","description":"El Agent Harness es una de las piezas más importantes de nuestros agentes.","thumbnailUrl":["https://i.ytimg.com/vi/3UPv1g7jLNk/hqdefault.jpg"],"embedUrl":"https://www.youtube.com/embed/3UPv1g7jLNk","contentUrl":"https://www.youtube.com/watch?v=3UPv1g7jLNk","uploadDate":"2026-11-24T00:00:00Z","interactionStatistic":{"@type":"InteractionCounter","interactionType":{"@type":"WatchAction"},"userInteractionCount":24479}}}]}</script>
 
 <!-- OFFICIAL_RADAR_END -->
 

@@ -37,28 +37,63 @@ _NOISE_RE = re.compile(
     r"\b(?:asia pacific|apac|india|hindi|tamil|telugu|bengali|marathi|portugu[eê]s|brasil|migrou|servidores virtuais)\b|"
     r"\b(?:mlb|team usa|halloween|square enix|customer story|in the field|behind the tech|trailer|teaser|giveaway|"
     r"renfe|dgt|hacienda|mi pc|unboxing|gaming|crypto scam|celebrating|partners?\s+interviews?|course preview|"
-    r"qdk chemistry|scf calculations)\b"
+    r"qdk chemistry|scf calculations|"
+    r"toc meeting|wg meeting|neurodiversity|deaf and hard of hearing|community call|ringing red hatters|"
+    r"smart inbox|gmail|word,\s*excel|powerpoint|soccer stats|rocket game|murder mystery|defiant jazz|"
+    r"new way now|cyber motion|digital twins|smart warehouses|crackeo|rsa|estamos en peligro|"
+    r"noticias programaci\w*|ofertas tech|no code|data expo|executive recap|highlights of kubecon|"
+    r"ai-3025|on the pc|old security playbook|history of servers|workday without leaving|"
+    r"ai coding in 2026|copilot day live|copilot app walkthrough|copilot memory|picking ai models manually)"
     r")",
     re.I,
 )
 
-_CORE_INFRA_RE = re.compile(
+_K8S_PLATFORM_RE = re.compile(
     r"\b(?:"
-    r"kubernetes|k8s|aks|eks|gke|openshift|cilium|ebpf|istio|gateway api|karpenter|keda|kubevirt|"
-    r"argo cd|argocd|gitops|terraform|opentofu|bicep|ansible|helm|docker|container|containers|"
-    r"cloud native|cncf|platform engineering|developer platform|sovereign cloud|sovereignty|"
-    r"cloud run|serverless|finops|opentelemetry|grafana|prometheus|datadog|observability|"
-    r"sre|devops|devsecops|zero trust|post-quantum|security|seguridad|arquitectura|"
-    r"microservicios|producci[oó]n|rust|linux|database|postgres|postgresql|distributed|rsa|cryptography|crackeo"
+    r"kubernetes|k8s|aks|eks|gke|openshift|rancher|rke2|k0s|k3s|talos|kubevirt|kueue|kyverno|"
+    r"cilium|tetragon|ebpf|istio|gateway api|karpenter|keda|helm|cluster api|"
+    r"bare[- ]metal|on[- ]prem(?:ises)?|hybrid cloud|cloud native|cncf|kubecon|"
+    r"containers?|contenedores|docker|multi[- ]tenant|sovereign cloud|cloud run|"
+    r"foundry agent service|developer platform|openchoreo|openriti|clusters?|"
+    r"spectro cloud|openshift virtualization|sles"
     r")\b",
     re.I,
 )
 
-_AI_ENG_RE = re.compile(
+_IAC_DEVOPS_RE = re.compile(
     r"\b(?:"
-    r"ai agents?|agentes de ia|agentic|agent harness|harness|mcp|model context protocol|"
-    r"claude|copilot|gemini|openai|nemotron|llm|llms|rag|vllm|inference|gpu|gpus|tpu|tpus|"
-    r"ai coding|coding agent|deepmind|ia"
+    r"terraform|opentofu|bicep|pulumi|ansible|playbooks?|iac|infrastructure as code|"
+    r"gitops|argo cd|argocd|gitsync|ci/cd|devops|devsecops|platform engineering|"
+    r"software factory|codedeploy|sandboxes?|governance|deploy(?:ing|ment)?|"
+    r"orchestrat(?:or|ion|e)|orquestador"
+    r")\b",
+    re.I,
+)
+
+_OBS_SRE_RE = re.compile(
+    r"\b(?:"
+    r"observability|observabilidad|opentelemetry|otel|prometheus|grafana|datadog|"
+    r"tempo|loki|alloy|monitoring|monitorizaci[oó]n|sre|site reliability|"
+    r"incident|disaster|resiliency|chaos|slo|finops|agent observability|"
+    r"network dependencies|waf|load balancer|intrusion detection"
+    r")\b",
+    re.I,
+)
+
+_AGENTIC_AI_RE = re.compile(
+    r"\b(?:"
+    r"ai agents?|agentes de ia|agentic|agent harness|harness engineering|agent substrate|"
+    r"lightspeed|mcp|model context protocol|foundry|vllm|nim|gpu operator|"
+    r"ai workloads?|ai infrastructure|inference|post[- ]trained|subagentes|claude code|agent skills?"
+    r")\b",
+    re.I,
+)
+
+_PROD_OPS_CONTEXT_RE = re.compile(
+    r"\b(?:"
+    r"production|producci[oó]n|architecture|arquitectura|platform|plataforma|"
+    r"harness|orchestrat(?:or|ion|e)|orquestador|mcp|sandbox(?:es)?|deploy(?:ing|ment)?|"
+    r"operate|operations|enterprise|cluster|kubernetes|k8s|on[- ]prem"
     r")\b",
     re.I,
 )
@@ -142,9 +177,10 @@ def clean_video_summary(raw_text: str, max_len: int = 155) -> str:
         if re.search(r"[→►✉️📧📚]|@[a-z0-9.-]+\.[a-z]{2,}|amzn\.to|bit\.ly", raw_ln, re.I):
             continue
         if re.search(
-            r"\b(?:mi academia|s[ií]gueme|contacto profesional|respuesta no garantizada|"
+            r"\b(?:mi academia|s[ií]gueme|sigan a|contacto profesional|respuesta no garantizada|"
             r"design patterns|head first|cracking the coding interview|clean architecture|"
-            r"refactoring|clean code|introduction to algorithms)\b",
+            r"refactoring|clean code|introduction to algorithms|noticias semanales)\b|"
+            r"^(?:host|guest|producer|panelists?|moderator|presenters?)\s*:",
             raw_ln,
             re.I,
         ):
@@ -200,20 +236,63 @@ def is_excluded_noise(title: str, description: str = "", url: str = "") -> bool:
 
 
 def compute_topic_relevance(title: str, description: str = "") -> tuple[float, int, int]:
-    """Return (weighted_score, title_match_count, total_distinct_matches)."""
+    """Return (weighted_score, title_match_count, total_distinct_matches).
+
+    Strictly aligned with Kubernetes (cloud & on-prem), IaC, Observability,
+    DevOps, and SRE — giving highest priority to Agentic AI Platforms on K8s.
+    """
     t = str(title or "")
     d = str(description or "")[:900]
-    t_core = {m.group(0).lower() for m in _CORE_INFRA_RE.finditer(t)}
-    t_ai = {m.group(0).lower() for m in _AI_ENG_RE.finditer(t)}
-    d_core = {m.group(0).lower() for m in _CORE_INFRA_RE.finditer(d)}
-    d_ai = {m.group(0).lower() for m in _AI_ENG_RE.finditer(d)}
+    td = f"{t} {d}"
 
-    all_core = t_core | d_core
-    all_ai = t_ai | d_ai
-    score = len(all_core) * 3.0 + len(all_ai) * 2.5
-    # Slight bonus for title matches so strongly titled technical talks outrank passing mentions.
-    score += len(t_core) * 1.0 + len(t_ai) * 0.75
-    return (round(score, 2), len(t_core | t_ai), len(all_core | all_ai))
+    t_k8s = {m.group(0).lower() for m in _K8S_PLATFORM_RE.finditer(t)}
+    t_iac = {m.group(0).lower() for m in _IAC_DEVOPS_RE.finditer(t)}
+    t_obs = {m.group(0).lower() for m in _OBS_SRE_RE.finditer(t)}
+    t_ai = {m.group(0).lower() for m in _AGENTIC_AI_RE.finditer(t)}
+
+    all_k8s = t_k8s | {m.group(0).lower() for m in _K8S_PLATFORM_RE.finditer(d)}
+    all_iac = t_iac | {m.group(0).lower() for m in _IAC_DEVOPS_RE.finditer(d)}
+    all_obs = t_obs | {m.group(0).lower() for m in _OBS_SRE_RE.finditer(d)}
+    all_ai = t_ai | {m.group(0).lower() for m in _AGENTIC_AI_RE.finditer(d)}
+
+    title_hits = len(t_k8s | t_iac | t_obs | t_ai)
+    total_hits = len(all_k8s | all_iac | all_obs | all_ai)
+    if title_hits < 1:
+        return (0.0, 0, total_hits)
+
+    has_k8s = bool(all_k8s)
+    has_iac = bool(all_iac)
+    has_obs = bool(all_obs)
+    has_ai = bool(all_ai)
+    has_prod_ctx = bool(_PROD_OPS_CONTEXT_RE.search(td))
+
+    # Strict domain gate: must touch K8s, IaC/DevOps, Observability/SRE,
+    # OR Agentic AI explicitly framed around production/platform/architecture/ops.
+    if not (has_k8s or has_iac or has_obs or (has_ai and has_prod_ctx)):
+        return (0.0, title_hits, total_hits)
+
+    # Priority tier bonus so Agentic AI + Kubernetes (cloud & on-prem) always ranks first.
+    if has_k8s and has_ai:
+        tier_bonus = 10.0
+    elif has_k8s and (has_iac or has_obs):
+        tier_bonus = 6.5
+    elif has_obs and has_ai:
+        tier_bonus = 5.0
+    elif has_k8s or (has_iac and has_ai):
+        tier_bonus = 4.0
+    else:
+        tier_bonus = 2.0
+
+    keyword_score = (
+        len(all_k8s) * 2.5
+        + len(all_iac) * 1.8
+        + len(all_obs) * 1.8
+        + len(all_ai) * 2.0
+        + len(t_k8s) * 1.0
+        + len(t_ai) * 0.75
+    )
+    score = tier_bonus + min(keyword_score, 12.0)
+    return (round(score, 2), title_hits, total_hits)
 
 
 def _parse_pub_date(raw_date: str) -> date | None:
@@ -236,8 +315,8 @@ def _score_candidate(item: dict[str, Any], window_days: int, ref_date: date) -> 
     recency_bonus = max(0.0, (window_days - age_days) / max(window_days, 1)) * 1.2
     engagement_bonus = min(math.log10(likes + comments * 2 + 1) * 0.35, 1.5)
     return round(
-        math.log10(views + 10) * 1.8
-        + min(rel_score, 12.0) * 0.55
+        math.log10(views + 10) * 1.15
+        + min(rel_score, 22.0) * 0.75
         + recency_bonus
         + engagement_bonus,
         3,
@@ -718,7 +797,7 @@ def build_official_radar_md(snapshot_path: str = OFFICIAL_RADAR_SNAPSHOT_PATH) -
         "",
         '<div class="video-spotlight-section video-spotlight-section--radar">',
         '<div class="video-radar-header">',
-        '<span class="video-radar-header__title">📡 Monthly Auto-Refresh Radar · Verified Official &amp; Top ES Tech Channels</span>',
+        '<span class="video-radar-header__title">📡 Monthly Auto-Refresh Radar · Kubernetes, Agentic AI Platforms (Cloud/On-Prem), IaC, Observability &amp; SRE</span>',
         f'<span class="video-radar-header__meta">Cycle {html.escape(cycle_label)} · Updated {html.escape(generated_at)} · Auto-rotates {html.escape(expires_at)} · {en_count} EN Official + {es_count} ES</span>',
         "</div>",
         '<input type="checkbox" id="official-radar-expand-more" class="video-spotlight-toggle">',

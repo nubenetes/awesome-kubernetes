@@ -8,156 +8,6 @@ visible_videos: 3
 english_count: 6
 spanish_count: 3
 videos:
-- video_id: osjUnYNjDwE
-  url: https://www.youtube.com/watch?v=osjUnYNjDwE
-  title: AI coding in 2026 & what's next in 2027 (from Google engineers)
-  channel_id: UCJS9pqu9BzkAMNTmzNMNhvg
-  channel_handle: '@googlecloudtech'
-  channel_name: Google Cloud Tech
-  badge: GOOGLE CLOUD ✓
-  vendor_group: google_cloud
-  language: en
-  published_at: '2026-12-21'
-  expires_at: '2027-01-22'
-  views: 29588
-  likes: 0
-  comments: 0
-  duration_sec: 0
-  relevance_score: 13.25
-  radar_score: 15.768
-  summary: How did AI coding change in 2026, and what comes next in 2027?
-- video_id: l3FJZzTTXl0
-  url: https://www.youtube.com/watch?v=l3FJZzTTXl0
-  title: A look back at AI in 2026 with Hannah Fry
-  channel_id: UCP7jMXSY2xbc3KCAE0MHQ-A
-  channel_handle: '@GoogleDeepMind'
-  channel_name: Google DeepMind
-  badge: DEEPMIND ✓
-  vendor_group: deepmind
-  language: en
-  published_at: '2026-12-17'
-  expires_at: '2027-01-22'
-  views: 236626
-  likes: 0
-  comments: 0
-  duration_sec: 0
-  relevance_score: 7.5
-  radar_score: 14.758
-  summary: That’s a wrap! 2026 has been a landmark year for AI research—from understanding
-    the human brain and forecasting extreme weather to exploring how models…
-- video_id: Py19izduL9c
-  url: https://www.youtube.com/watch?v=Py19izduL9c
-  title: Todo lo que tenés que saber sobre el crackeo a RSA está en este video
-  channel_id: UCrBzBOMcUVV8ryyAU_c6P5g
-  channel_handle: '@PeladoNerd'
-  channel_name: Pelado Nerd
-  badge: ES · PELADO NERD
-  vendor_group: peladonerd
-  language: es
-  published_at: '2026-12-08'
-  expires_at: '2027-01-22'
-  views: 81464
-  likes: 0
-  comments: 0
-  duration_sec: 0
-  relevance_score: 16.5
-  radar_score: 16.04
-  summary: Hablemos del supuesto crackeo al RSA.
-- video_id: 0hsbPBLgMKQ
-  url: https://www.youtube.com/watch?v=0hsbPBLgMKQ
-  title: Crea tu propio equipo de Agentes de IA con Claude Code, OpenCode y Codex
-  channel_id: UCxPD7bsocoAMq8Dj18kmGyQ
-  channel_handle: '@mouredev'
-  channel_name: MoureDev
-  badge: ES · MOUREDEV
-  vendor_group: mouredev
-  language: es
-  published_at: '2026-12-10'
-  expires_at: '2027-01-22'
-  views: 196790
-  likes: 0
-  comments: 0
-  duration_sec: 0
-  relevance_score: 9.0
-  radar_score: 15.159
-  summary: Construye tu equipo de Agentes de IA desde cero. Aprende a crear agentes
-    personalizados, subagentes y un orquestador que reparte el trabajo en Claude…
-- video_id: nqq3bwDmJNk
-  url: https://www.youtube.com/watch?v=nqq3bwDmJNk
-  title: Por qué TODO se está reescribiendo en Rust (y la IA tiene la culpa)
-  channel_id: UCSf6S_PAhXsqGMTPDiKgdRg
-  channel_handle: '@BettaTech'
-  channel_name: BettaTech
-  badge: ES · BETTATECH
-  vendor_group: bettatech
-  language: es
-  published_at: '2026-12-13'
-  expires_at: '2027-01-22'
-  views: 432182
-  likes: 0
-  comments: 0
-  duration_sec: 0
-  relevance_score: 7.25
-  radar_score: 14.932
-  summary: Recent technical session from BettaTech.
-- video_id: k6k-l4MAPCg
-  url: https://www.youtube.com/watch?v=k6k-l4MAPCg
-  title: Introducing OpenAI Voyager
-  channel_id: UCXZCJLdBC09xxGZ6gcdrc6A
-  channel_handle: '@OpenAI'
-  channel_name: OpenAI
-  badge: OPENAI ✓
-  vendor_group: openai
-  language: en
-  published_at: '2026-12-21'
-  expires_at: '2027-01-22'
-  views: 1661367
-  likes: 0
-  comments: 0
-  duration_sec: 0
-  relevance_score: 3.25
-  radar_score: 14.104
-  summary: OpenAI Voyager is a new program giving companies and researchers access
-    to the next major leaps in AI capabilities to solve longstanding problems and…
-- video_id: I4CaPpsqtqA
-  url: https://www.youtube.com/watch?v=I4CaPpsqtqA
-  title: Mark Russinovich and Intel on 10 Years of Confidential Computing and What's
-    Next
-  channel_id: UC0m-80FnNY2Qb7obvTL_2fA
-  channel_handle: '@MicrosoftAzure'
-  channel_name: Microsoft Azure
-  badge: AZURE ✓
-  vendor_group: microsoft
-  language: en
-  published_at: '2026-12-10'
-  expires_at: '2027-01-22'
-  views: 12542
-  likes: 0
-  comments: 0
-  duration_sec: 0
-  relevance_score: 10.5
-  radar_score: 13.833
-  summary: 'Nearly 10 years ago, customers asked a simple question: Can I trust my
-    data in the public cloud?'
-- video_id: e3_-m9HbDVA
-  url: https://www.youtube.com/watch?v=e3_-m9HbDVA
-  title: 'Stop picking AI models manually: how GitHub Copilot Fusion works'
-  channel_id: UC7c3Kb6jYCRj4JOHHZTxKsQ
-  channel_handle: '@GitHub'
-  channel_name: GitHub
-  badge: GITHUB ✓
-  vendor_group: github
-  language: en
-  published_at: '2026-12-16'
-  expires_at: '2027-01-22'
-  views: 7598
-  likes: 0
-  comments: 0
-  duration_sec: 0
-  relevance_score: 10.75
-  radar_score: 13.819
-  summary: Tired of manually switching between AI models or forgetting you left an
-    expensive frontier model selected for everyday tasks?
 - video_id: nrBZwPj3Rr0
   url: https://www.youtube.com/watch?v=nrBZwPj3Rr0
   title: 'OpenRiti (formerly OpenChoreo): Developer Platform for Humans & Agents -
@@ -174,7 +24,162 @@ videos:
   likes: 0
   comments: 0
   duration_sec: 0
-  relevance_score: 30.0
-  radar_score: 13.494
+  relevance_score: 22.0
+  radar_score: 21.237
   summary: 'OpenRiti (formerly OpenChoreo): Developer Platform for Humans & Agents
     - Sameera Jayasoma, Choreo Labs AI agents are becoming active participants in…'
+- video_id: jlYxLhb-mAA
+  url: https://www.youtube.com/watch?v=jlYxLhb-mAA
+  title: Spectro Cloud Builds a Trusted Foundation for its Critical AI Infrastructure
+    Platform
+  channel_id: UC76AVf2JkrwjxNKMuPpscHQ
+  channel_handle: '@DockerInc'
+  channel_name: Docker
+  badge: DOCKER ✓
+  vendor_group: docker
+  language: en
+  published_at: '2026-12-04'
+  expires_at: '2027-01-22'
+  views: 785
+  likes: 0
+  comments: 0
+  duration_sec: 0
+  relevance_score: 22.0
+  radar_score: 20.275
+  summary: Docker Hardened Images give Spectro Cloud a trusted, long-term supported
+    base for secure Kubernetes in healthcare, telecom, finance, and defense.
+- video_id: 0hsbPBLgMKQ
+  url: https://www.youtube.com/watch?v=0hsbPBLgMKQ
+  title: Crea tu propio equipo de Agentes de IA con Claude Code, OpenCode y Codex
+  channel_id: UCxPD7bsocoAMq8Dj18kmGyQ
+  channel_handle: '@mouredev'
+  channel_name: MoureDev
+  badge: ES · MOUREDEV
+  vendor_group: mouredev
+  language: es
+  published_at: '2026-12-10'
+  expires_at: '2027-01-22'
+  views: 196885
+  likes: 0
+  comments: 0
+  duration_sec: 0
+  relevance_score: 13.3
+  radar_score: 16.743
+  summary: Construye tu equipo de Agentes de IA desde cero. Aprende a crear agentes
+    personalizados, subagentes y un orquestador que reparte el trabajo en Claude…
+- video_id: DOfqYSqABMs
+  url: https://www.youtube.com/watch?v=DOfqYSqABMs
+  title: 'Foundry Agent Service: Build, Deploy, and Operate Enterprise Agents'
+  channel_id: UC0m-80FnNY2Qb7obvTL_2fA
+  channel_handle: '@MicrosoftAzure'
+  channel_name: Microsoft Azure
+  badge: AZURE ✓
+  vendor_group: microsoft
+  language: en
+  published_at: '2026-12-18'
+  expires_at: '2027-01-22'
+  views: 1973
+  likes: 0
+  comments: 0
+  duration_sec: 0
+  relevance_score: 20.05
+  radar_score: 19.829
+  summary: Keep pace with AI without rebuilding. Foundry Agent Service is where enterprise
+    agents reach production and reach people.
+- video_id: Wno5lfn-qgU
+  url: https://www.youtube.com/watch?v=Wno5lfn-qgU
+  title: 'OpenShift 5 Is Here: Meet Lightspeed 2.0 ft. Cedric & Diego Alvarez Ponce'
+  channel_id: UCZKMj3YI0wP-kq4QYpaKdEA
+  channel_handle: '@OpenShift'
+  channel_name: Red Hat OpenShift
+  badge: OPENSHIFT ✓
+  vendor_group: redhat
+  language: en
+  published_at: '2026-12-02'
+  expires_at: '2027-01-22'
+  views: 656
+  likes: 0
+  comments: 0
+  duration_sec: 0
+  relevance_score: 20.75
+  radar_score: 19.169
+  summary: Cedric is in conversation with Diego Álvarez Ponce, Technical Marketing
+    Manager for Red Hat OpenShift, specializing in AI, edge computing, OpenShift…
+- video_id: jiMTU8y0sJ8
+  url: https://www.youtube.com/watch?v=jiMTU8y0sJ8
+  title: Build On-Prem AI With Multiverse Computing’s Comet 60B, Post-Trained on NVIDIA
+    Nemotron
+  channel_id: UCBHcMCGaiJhv-ESTcWGJPcw
+  channel_handle: '@NVIDIADeveloper'
+  channel_name: NVIDIA Developer
+  badge: NVIDIA ✓
+  vendor_group: nvidia
+  language: en
+  published_at: '2026-12-16'
+  expires_at: '2027-01-22'
+  views: 3096
+  likes: 0
+  comments: 0
+  duration_sec: 0
+  relevance_score: 18.25
+  radar_score: 18.624
+  summary: Multiverse Computing built Comet 60B from NVIDIA Nemotron 3.5 Super VL,
+    cutting it from 124.5B to 61.1B parameters while maintaining similar accuracy
+    for…
+- video_id: EUmRf34VCEc
+  url: https://www.youtube.com/watch?v=EUmRf34VCEc
+  title: AI Guard, Scout, network dependencies, AI-native SAST, and more | This Month
+    in Datadog
+  channel_id: UCPO2QgTCReBAThZca6MB9jg
+  channel_handle: '@DatadogHQ'
+  channel_name: Datadog
+  badge: DATADOG ✓
+  vendor_group: datadog
+  language: en
+  published_at: '2026-11-25'
+  expires_at: '2027-01-22'
+  views: 818
+  likes: 0
+  comments: 0
+  duration_sec: 0
+  relevance_score: 16.0
+  radar_score: 15.436
+  summary: In November’s This Month in Datadog, get an introduction to Scout 1.0,
+    Datadog’s new SRE model powering Bits AI with frontier performance, and see how
+    AI…
+- video_id: ca8Y1ur7C4c
+  url: https://www.youtube.com/watch?v=ca8Y1ur7C4c
+  title: Nos tenía que tocar a los de Kubernetes
+  channel_id: UCrBzBOMcUVV8ryyAU_c6P5g
+  channel_handle: '@PeladoNerd'
+  channel_name: Pelado Nerd
+  badge: ES · PELADO NERD
+  vendor_group: peladonerd
+  language: es
+  published_at: '2026-12-10'
+  expires_at: '2027-01-22'
+  views: 22518
+  likes: 0
+  comments: 0
+  duration_sec: 0
+  relevance_score: 11.8
+  radar_score: 14.536
+  summary: Recent technical session from Pelado Nerd.
+- video_id: 3UPv1g7jLNk
+  url: https://www.youtube.com/watch?v=3UPv1g7jLNk
+  title: Agent Harness en 15 minutos
+  channel_id: UC9IKtxn9AIGelnYmwYr0Lxw
+  channel_handle: '@CodelyTV'
+  channel_name: CodelyTV
+  badge: ES · CODELYTV
+  vendor_group: codelytv
+  language: es
+  published_at: '2026-11-24'
+  expires_at: '2027-01-22'
+  views: 24479
+  likes: 0
+  comments: 0
+  duration_sec: 0
+  relevance_score: 4.75
+  radar_score: 8.65
+  summary: El Agent Harness es una de las piezas más importantes de nuestros agentes.
