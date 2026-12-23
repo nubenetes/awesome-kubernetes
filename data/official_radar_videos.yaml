@@ -37,7 +37,7 @@ videos:
   language: en
   published_at: '2026-12-17'
   expires_at: '2027-01-22'
-  views: 236454
+  views: 236626
   likes: 0
   comments: 0
   duration_sec: 0
@@ -62,8 +62,7 @@ videos:
   duration_sec: 0
   relevance_score: 16.5
   radar_score: 16.04
-  summary: Hablemos del supuesto crackeo al RSA. Checkeá VulnFox en Comunicado de
-    la NSA (2 dic) Comunicado conjunto de las empresas Filippo Valsorda, lectura del…
+  summary: Hablemos del supuesto crackeo al RSA.
 - video_id: 0hsbPBLgMKQ
   url: https://www.youtube.com/watch?v=0hsbPBLgMKQ
   title: Crea tu propio equipo de Agentes de IA con Claude Code, OpenCode y Codex
@@ -94,12 +93,12 @@ videos:
   language: es
   published_at: '2026-12-13'
   expires_at: '2027-01-22'
-  views: 431914
+  views: 432182
   likes: 0
   comments: 0
   duration_sec: 0
   relevance_score: 7.25
-  radar_score: 14.931
+  radar_score: 14.932
   summary: Recent technical session from BettaTech.
 - video_id: k6k-l4MAPCg
   url: https://www.youtube.com/watch?v=k6k-l4MAPCg

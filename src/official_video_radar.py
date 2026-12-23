@@ -149,16 +149,30 @@ def clean_video_summary(raw_text: str, max_len: int = 155) -> str:
             re.I,
         ):
             continue
+        had_url = bool(re.search(r"https?://\S+", raw_ln))
         s = re.sub(r"https?://\S+", " ", raw_ln)
         s = re.sub(r"\b\d{1,2}:\d{2}(?::\d{2})?\b", " ", s)
         s = re.sub(r"#[\w-]+", " ", s)
         s = re.sub(r"\s+", " ", s).strip(" -|•·:")
         if not s:
             continue
+        if had_url and (
+            len(s) < 55
+            or re.search(
+                r"\b(?:en|de|del|a|al|para|por|con|on|at|in|by|for|from|to|via|here|aqu[ií])\s*$",
+                s,
+                re.I,
+            )
+        ):
+            continue
         if re.search(
             r"^(?:subscribe|follow us|connect with|chapters|timestamps|links|resources|"
             r"learn more|read more|check out our|join us|social media|watch next|"
-            r"sign up|register|download|get started|copyright|©|speaker|libros|books)\b",
+            r"sign up|register|download|get started|copyright|©|speaker|libros|books|"
+            r"checke[aá]|mir[aá]|visit[aá]|descarg[aá]|entr[aá]|prob[aá]|us[aá]|"
+            r"comunicado|fuente|source|sponsor|patrocin|auspici|apoy[aá]|sumate|[uú]nete|"
+            r"seguime|s[ií]guenos|cup[oó]n|descuento|newsletter|discord|telegram|"
+            r"instagram|linkedin|twitter|curso)\b",
             s,
             re.I,
         ):

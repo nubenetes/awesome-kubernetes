@@ -118,6 +118,15 @@ class TestOfficialVideoRadar(unittest.TestCase):
         self.assertEqual(clean_video_summary(raw_promo), "")
         raw_short_intro = "That’s a wrap! 2026 has been a landmark year for AI research across reasoning and science."
         self.assertIn("landmark year for AI research", clean_video_summary(raw_short_intro))
+        raw_es_cta = (
+            "Hablemos del supuesto crackeo al RSA.\n"
+            "Checkeá VulnFox en https://vulnfox.example\n"
+            "Comunicado de https://example.com\n"
+        )
+        cleaned_es = clean_video_summary(raw_es_cta)
+        self.assertEqual(cleaned_es, "Hablemos del supuesto crackeo al RSA.")
+        self.assertNotIn("Checkeá", cleaned_es)
+        self.assertNotIn("Comunicado", cleaned_es)
 
     def test_rendered_homepage_radar_and_workflow_wiring(self):
         import json
