@@ -426,23 +426,6 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 </div>
 <div class="video-spotlight-card video-spotlight-card--extra">
-<a href="/videos/cloud-native/#azure-kubernetes-service-aks-for-it-admins" class="video-spotlight-card__media" title="Open AKS for IT Admins: Introduction to Containers, Kubernetes &amp; AKS (36-Episode Official Course) in Video Hub">
-<img src="https://i.ytimg.com/vi/U-0idLC4JKA/hqdefault.jpg" alt="AKS for IT Admins: Introduction to Containers, Kubernetes &amp; AKS (36-Episode Official Course)" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
-<span class="video-spotlight-card__badge">📌 OFFICIAL COURSE · MS LEARN</span>
-<span class="video-spotlight-card__lang">EN</span>
-<span class="video-spotlight-card__play" aria-hidden="true">▶ Open Course</span>
-</a>
-<div class="video-spotlight-card__body">
-<div class="video-spotlight-card__meta" title="Cloud Native Core · Microsoft Learn · AKS for IT Admins (36 Eps)">Cloud Native Core · Microsoft Learn · AKS for IT Admins (36 Eps)</div>
-<div class="video-spotlight-card__title"><a href="/videos/cloud-native/#azure-kubernetes-service-aks-for-it-admins">AKS for IT Admins: Introduction to Containers, Kubernetes &amp; AKS (36-Episode Official Course)</a></div>
-<p class="video-spotlight-card__summary">This official 36-episode Microsoft Learn video course serves as an architectural bridge for traditional IT/Ops and VM administrators transitioning to container…</p>
-<div class="video-spotlight-card__actions">
-<a href="/videos/cloud-native/#azure-kubernetes-service-aks-for-it-admins" class="video-spotlight-card__cta" title="Open AKS for IT Admins: Introduction to Containers, Kubernetes &amp; AKS (36-Episode Official Course) in Video Hub">▶ Video Hub</a>
-<a href="https://www.youtube.com/playlist?list=PLfdgU1_-HAx8" class="video-spotlight-card__yt" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
-</div>
-</div>
-</div>
-<div class="video-spotlight-card video-spotlight-card--extra">
 <a href="/videos/#enterprise-ai-agents-agentic-sre" class="video-spotlight-card__media" title="Open Azure SRE Agent: Enterprise Operations, Security, MCP &amp; FinOps (€) — 30-Part Masterclass in Video Hub">
 <img src="https://i.ytimg.com/vi/jeUSgFSKvmc/hqdefault.jpg" alt="Azure SRE Agent: Enterprise Operations, Security, MCP &amp; FinOps (€) — 30-Part Masterclass" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
 <span class="video-spotlight-card__badge">📌 LAUNCH · AZURE SRE AGENT</span>
@@ -490,6 +473,23 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <div class="video-spotlight-card__actions">
 <a href="/videos/#enterprise-ai-agents-agentic-sre" class="video-spotlight-card__cta" title="Open GCP Gemini Cloud Assist: Multi-Agent SRE, Security, MCP &amp; FinOps (€) — 30-Part Masterclass in Video Hub">▶ Video Hub</a>
 <a href="https://www.youtube.com/playlist?list=PLfkep3Pg5NfA" class="video-spotlight-card__yt" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+</div>
+</div>
+</div>
+<div class="video-spotlight-card video-spotlight-card--extra">
+<a href="/videos/cloud-native/#azure-kubernetes-service-aks-for-it-admins" class="video-spotlight-card__media" title="Open AKS for IT Admins: Introduction to Containers, Kubernetes &amp; AKS (36-Episode Official Course) in Video Hub">
+<img src="https://i.ytimg.com/vi/U-0idLC4JKA/hqdefault.jpg" alt="AKS for IT Admins: Introduction to Containers, Kubernetes &amp; AKS (36-Episode Official Course)" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
+<span class="video-spotlight-card__badge">📌 OFFICIAL COURSE · MS LEARN</span>
+<span class="video-spotlight-card__lang">EN</span>
+<span class="video-spotlight-card__play" aria-hidden="true">▶ Open Course</span>
+</a>
+<div class="video-spotlight-card__body">
+<div class="video-spotlight-card__meta" title="Cloud Native Core · Microsoft Learn · AKS for IT Admins (36 Eps)">Cloud Native Core · Microsoft Learn · AKS for IT Admins (36 Eps)</div>
+<div class="video-spotlight-card__title"><a href="/videos/cloud-native/#azure-kubernetes-service-aks-for-it-admins">AKS for IT Admins: Introduction to Containers, Kubernetes &amp; AKS (36-Episode Official Course)</a></div>
+<p class="video-spotlight-card__summary">This official 36-episode Microsoft Learn video course serves as an architectural bridge for traditional IT/Ops and VM administrators transitioning to container…</p>
+<div class="video-spotlight-card__actions">
+<a href="/videos/cloud-native/#azure-kubernetes-service-aks-for-it-admins" class="video-spotlight-card__cta" title="Open AKS for IT Admins: Introduction to Containers, Kubernetes &amp; AKS (36-Episode Official Course) in Video Hub">▶ Video Hub</a>
+<a href="https://www.youtube.com/playlist?list=PLfdgU1_-HAx8" class="video-spotlight-card__yt" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
 </div>
 </div>
 </div>
