@@ -205,7 +205,7 @@ class TestVideoSpotlight(unittest.TestCase):
         import re as _re
         self.assertIn('id="spotlight-expand-more"', index_md)
         self.assertIn('class="video-spotlight-card video-spotlight-card--extra"', index_md)
-        self.assertIn("Show 2 more Pinned", index_md)
+        self.assertIn(f"Show {len(pinned_specs) - 3} more Pinned", index_md)
         self.assertIn("https://i.ytimg.com/vi/OoNCZa84c_E/hqdefault.jpg", index_md)
         m_spot = _re.search(r'<div class="video-spotlight-grid">(.*?)<label for="spotlight-expand-more"', index_md, _re.S)
         self.assertIsNotNone(m_spot)

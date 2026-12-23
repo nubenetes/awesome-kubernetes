@@ -97,6 +97,58 @@ Welcome to the **AI Agents and MCP** section of the V2 Video Hub. Explore curate
 
     <div class="v2-video-card-actions"><a href="https://www.youtube.com/watch?v=OoNCZa84c_E&amp;list=PLelL9hvj6Tfo" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div>
 
+## AWS Ops Agent
+
+<div id="playlist-PLBr9Mb1r_dWM" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · AWS Ops Agent: Enterprise Operations, Security, MCP & FinOps (€) — 30-Part Masterclass"
+    !!! info "Architectural Summary"
+        30-part architectural masterclass (8 deep dives + 4 Deep Dive Podcasts EN/ES + 18 Technical Shorts) covering AWS Ops Agent (formerly AWS DevOps Agent, re:Invent 2026): isolated Agent Spaces, Mitigation Plans with rollback, Critical Paths topology, GA Code Change Risk Analysis, Tag-Based IAM, AWS PrivateLink, CMK, Remote MCP/A2A, FinOps Specialist, Cloud Intelligence Dashboards, and €0.00 idle pay-as-you-go EUR pricing.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLBr9Mb1r_dWM" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLBr9Mb1r_dWM" data-channel="nubenetes" data-format="playlist" data-duration-sec="-1" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/GbLb1R9rtm0/hqdefault.jpg" alt="AWS Ops Agent: Enterprise Operations, Security, MCP &amp; FinOps (€) — 30-Part Masterclass" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-playlist-bg" />
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">AWS Ops Agent: Enterprise Operations, Security, MCP & FinOps (€) — 30-Part Masterclass</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease; z-index: 2;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-actions"><a href="https://www.youtube.com/playlist?list=PLBr9Mb1r_dWM" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div>
+
+## Google Cloud Gemini Cloud Assist
+
+<div id="playlist-PLfkep3Pg5NfA" class="v2-video-anchor"></div>
+
+??? note "🎬 ⭐ @nubenetes · GCP Gemini Cloud Assist: Multi-Agent SRE, Security, MCP & FinOps (€) — 30-Part Masterclass"
+    !!! info "Architectural Summary"
+        30-part architectural masterclass (8 deep dives + 4 Deep Dive Podcasts EN/ES + 18 Technical Shorts) covering Google Cloud Gemini Cloud Assist: ranked source-linked Investigations with Support handoffs, Proactive Alert & Cost Optimization Agents, Two-Mode Identity (End-User IAM vs. Agent Identity SA), VPC Service Controls, Cloud Audit Logs, MCP Agents-as-Tools, Application Design Center (ADC → Terraform), Eventarc → Cloud Run FinOps, and EUR seat licensing.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLfkep3Pg5NfA" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLfkep3Pg5NfA" data-channel="nubenetes" data-format="playlist" data-duration-sec="-1" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/xmUdNdx7shk/hqdefault.jpg" alt="GCP Gemini Cloud Assist: Multi-Agent SRE, Security, MCP &amp; FinOps (€) — 30-Part Masterclass" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-playlist-bg" />
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">GCP Gemini Cloud Assist: Multi-Agent SRE, Security, MCP & FinOps (€) — 30-Part Masterclass</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease; z-index: 2;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-actions"><a href="https://www.youtube.com/playlist?list=PLfkep3Pg5NfA" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div>
+
 ## Microsoft Foundry Hosted Agents on AKS
 
 <div id="playlist-PLTnJqweOdjPU" class="v2-video-anchor"></div>

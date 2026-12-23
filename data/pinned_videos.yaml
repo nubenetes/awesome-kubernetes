@@ -81,6 +81,38 @@ pinned_videos:
     language: "English"
     stars: 5
     ai_summary: "Flagship introduction tracing 76 years of AI (Turing, AI Winters, AlexNet, AlphaGo, all 8 Transformer authors, DeepSeek R1, Agents) leading into the 18-part Blueprint #76 masterclass on Software Engineer vs. AI Engineer vs. DevOps/SRE (AI Platform & AgentOps), +6% → +19% pay curve (USD & €), CI evals, OWASP guardrails, and EN/ES Deep Dive Podcasts."
+  - id: PLBr9Mb1r_dWM
+    url: https://www.youtube.com/playlist?list=PLBr9Mb1r_dWM
+    thumb_video_id: GbLb1R9rtm0
+    hub_href: /videos/#enterprise-ai-agents-agentic-sre
+    order: 6
+    expires_at: "2027-01-23"
+    spotlight_label: "AWS Ops Agent · 30-Part Masterclass"
+    badge: "LAUNCH · AWS OPS AGENT"
+    company: "Nubenetes"
+    category: "AI and Future Operations"
+    technology: "AWS Ops Agent"
+    title: "AWS Ops Agent: Enterprise Operations, Security, MCP & FinOps (€) — 30-Part Masterclass"
+    year: "2026"
+    language: "English"
+    stars: 5
+    ai_summary: "30-part architectural masterclass (8 deep dives + 4 Deep Dive Podcasts EN/ES + 18 Technical Shorts) covering AWS Ops Agent (formerly AWS DevOps Agent, re:Invent 2026): isolated Agent Spaces, Mitigation Plans with rollback, Critical Paths topology, GA Code Change Risk Analysis, Tag-Based IAM, AWS PrivateLink, CMK, Remote MCP/A2A, FinOps Specialist, Cloud Intelligence Dashboards, and €0.00 idle pay-as-you-go EUR pricing."
+  - id: PLfkep3Pg5NfA
+    url: https://www.youtube.com/playlist?list=PLfkep3Pg5NfA
+    thumb_video_id: xmUdNdx7shk
+    hub_href: /videos/#enterprise-ai-agents-agentic-sre
+    order: 7
+    expires_at: "2027-01-23"
+    spotlight_label: "GCP Gemini Cloud Assist · 30-Part Masterclass"
+    badge: "LAUNCH · GCP CLOUD ASSIST"
+    company: "Nubenetes"
+    category: "AI and Future Operations"
+    technology: "Google Cloud Gemini Cloud Assist"
+    title: "GCP Gemini Cloud Assist: Multi-Agent SRE, Security, MCP & FinOps (€) — 30-Part Masterclass"
+    year: "2026"
+    language: "English"
+    stars: 5
+    ai_summary: "30-part architectural masterclass (8 deep dives + 4 Deep Dive Podcasts EN/ES + 18 Technical Shorts) covering Google Cloud Gemini Cloud Assist: ranked source-linked Investigations with Support handoffs, Proactive Alert & Cost Optimization Agents, Two-Mode Identity (End-User IAM vs. Agent Identity SA), VPC Service Controls, Cloud Audit Logs, MCP Agents-as-Tools, Application Design Center (ADC → Terraform), Eventarc → Cloud Run FinOps, and EUR seat licensing."
 
 # Declarative pinned Shorts for the compact single-row Quick-Hit Shorts strip
 # directly below the 16:9 spotlight cards (remaining slots up to 5 auto-fill
