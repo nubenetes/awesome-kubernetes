@@ -113,6 +113,36 @@ pinned_videos:
     language: "English"
     stars: 5
     ai_summary: "Official 36-episode (7-module, ~10.5-hour) Microsoft Learn hands-on video course by Principal Cloud Advocate Vinicius Apolinario translating VM, networking, storage, identity, monitoring, AKS Automatic, Azure SRE Agent, and security skills into production Azure Kubernetes Service (AKS) operations."
+  - id: PLehXSATXjcQF7HOXqizHlrT8D9y0fY3V1
+    url: https://www.youtube.com/playlist?list=PLehXSATXjcQF7HOXqizHlrT8D9y0fY3V1
+    thumb_video_id: 7oAG4ztG5Eg
+    hub_href: /videos/cloud-native/#amazon-eks-and-kubernetes-on-aws
+    order: 8
+    spotlight_label: "AWS Containers from the Couch · EKS (182 Vids)"
+    badge: "OFFICIAL SERIES · AWS EKS"
+    company: "AWS Containers from the Couch"
+    category: "Managed Kubernetes in Public Cloud"
+    technology: "Amazon EKS and Kubernetes on AWS"
+    title: "EKS/Kubernetes: Official AWS Deep Dives, Auto Mode, GitOps & AI Demos (182-Video Series)"
+    year: "2026"
+    language: "English"
+    stars: 5
+    ai_summary: "Official AWS Containers from the Couch 182-video deep-dive and live demo series (active through Feb 2026) covering Amazon EKS Auto Mode, EKS Capabilities (ACK + Argo CD GitOps), EKS MCP Server + Kiro IDE, Amazon FSx data-dense workloads, Karpenter, and running GenAI/GPU workloads on Kubernetes."
+  - id: PLIivdWyY5sqJ6sJ1CtBPjczMOae4TFQk3
+    url: https://www.youtube.com/playlist?list=PLIivdWyY5sqJ6sJ1CtBPjczMOae4TFQk3
+    thumb_video_id: neI5pn3rqf4
+    hub_href: /videos/cloud-native/#google-kubernetes-engine-gke-on-google-cloud
+    order: 9
+    spotlight_label: "Google Cloud Tech · Container Bytes (GKE)"
+    badge: "OFFICIAL SERIES · GCP GKE"
+    company: "Google Cloud Tech"
+    category: "Managed Kubernetes in Public Cloud"
+    technology: "Google Kubernetes Engine GKE on Google Cloud"
+    title: "Container Bytes: Modern GKE, Autopilot & Cloud Native Series (19 Official Videos)"
+    year: "2025"
+    language: "English"
+    stars: 5
+    ai_summary: "Official Google Cloud Tech 19-video modern GKE series (Nov 2024–Oct 2025) covering GKE Autopilot, Container-Optimized Compute Platform, monthly GKE feature rollups ('This Month in GKE'), and GenAI workloads on Google Kubernetes Engine."
 
 # Declarative pinned Shorts for the compact single-row Quick-Hit Shorts strip
 # directly below the 16:9 spotlight cards (remaining slots up to 5 auto-fill

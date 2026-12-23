@@ -140,7 +140,7 @@ class TestVideoSpotlight(unittest.TestCase):
         pinned = load_pinned_videos(PINNED_VIDEOS_PATH)
         self.assertGreaterEqual(len(pinned), 2, "data/pinned_videos.yaml must define pinned spotlight videos")
         # Even if inventory is completely empty (e.g., flags reset), all pinned YAML entries render in order
-        md = build_video_spotlight_md({}, max_items=8, pinned_videos_path=PINNED_VIDEOS_PATH)
+        md = build_video_spotlight_md({}, max_items=max(len(pinned), 17), pinned_videos_path=PINNED_VIDEOS_PATH)
         positions = []
         for spec in pinned:
             self.assertIn(spec["id"], md, f"Pinned video {spec['id']} missing from spotlight")
@@ -584,6 +584,50 @@ class TestVideoSpotlight(unittest.TestCase):
         # Learning Dimensions subpage keeps the collapsible embedded playlist player with accurate vendor badge
         self.assertIn("Microsoft Learn · Official Vendor Video Playlist", cn_md)
         self.assertIn('data-video-id="playlist-PLfdgU1_-HAx8"', cn_md)
+
+    def test_aws_and_gcp_official_vendor_playlists_integration(self):
+        with open("v2-docs/videos/index.md", "r", encoding="utf-8") as f:
+            hub_md = f.read()
+        with open("v2-docs/videos/cloud-native.md", "r", encoding="utf-8") as f:
+            cn_md = f.read()
+        with open("v2-docs/index.md", "r", encoding="utf-8") as f:
+            idx_md = f.read()
+
+        vendor_heading = "## Official Cloud Vendor Video Courses and Learning Playlists"
+        primary_heading = "### 🏆 Primary Recommended Tracks (Start Here — 1 per Cloud)"
+        comp_heading = "### 📚 Complementary Vendor Tracks (Day-0 Foundations, Labs & Conference)"
+        nube_heading = "## Official Nubenetes NotebookLM Video Playlists"
+
+        self.assertIn(primary_heading, hub_md)
+        self.assertIn(comp_heading, hub_md)
+        self.assertLess(hub_md.index(vendor_heading), hub_md.index(primary_heading))
+        self.assertLess(hub_md.index(primary_heading), hub_md.index(comp_heading))
+        self.assertLess(hub_md.index(comp_heading), hub_md.index(nube_heading))
+
+        vendor_section = hub_md[hub_md.index(vendor_heading):hub_md.index(nube_heading)]
+        comp_section = hub_md[hub_md.index(comp_heading):hub_md.index(nube_heading)]
+        nube_section = hub_md[hub_md.index(nube_heading):]
+
+        for pid in ("PLehXSATXjcQF7HOXqizHlrT8D9y0fY3V1", "PLIivdWyY5sqJ6sJ1CtBPjczMOae4TFQk3"):
+            self.assertIn(pid, vendor_section)
+            self.assertNotIn(pid, nube_section)
+            self.assertIn(pid, idx_md)
+            self.assertRegex(
+                cn_md,
+                rf'data-video-id="playlist-{pid}"[^>]*data-channel="vendor"[^>]*data-format="playlist"',
+            )
+
+        for comp_pid in (
+            "PLehXSATXjcQHdGTNwl0f_JZqQT_tkA0ca",
+            "PLehXSATXjcQGIctop3ok3xIMB1cUCPYEK",
+            "PL2yQDdvlhXf-Gzj7psv0r9d1u9_yYAGus",
+        ):
+            self.assertIn(comp_pid, comp_section)
+            self.assertNotIn(comp_pid, nube_section)
+
+        # Homepage Spotlight order at the end: AKS -> AWS EKS -> GCP GKE
+        self.assertLess(idx_md.index("U-0idLC4JKA"), idx_md.index("7oAG4ztG5Eg"))
+        self.assertLess(idx_md.index("7oAG4ztG5Eg"), idx_md.index("neI5pn3rqf4"))
 
     def test_video_bugfixes_anchors_provenance_outliers_and_zero_iframes(self):
         import re as _re

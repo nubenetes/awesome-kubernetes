@@ -31,6 +31,58 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     <div class="v2-video-card-actions"><a href="https://www.youtube.com/playlist?list=PLfdgU1_-HAx8" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div>
 
+## Amazon EKS and Kubernetes on AWS
+
+<div id="playlist-PLehXSATXjcQF7HOXqizHlrT8D9y0fY3V1" class="v2-video-anchor"></div>
+
+??? note "🎬 🎓 AWS Containers from the Couch · EKS/Kubernetes: Official AWS Deep Dives, Auto Mode, GitOps & AI Demos (182-Video Series)"
+    !!! info "Architectural Summary"
+        Official AWS Containers from the Couch 182-video deep-dive and live demo series (active through Feb 2026) covering Amazon EKS Auto Mode, EKS Capabilities (ACK + Argo CD GitOps), EKS MCP Server + Kiro IDE, Amazon FSx data-dense workloads, Karpenter, and running GenAI/GPU workloads on Kubernetes.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLehXSATXjcQF7HOXqizHlrT8D9y0fY3V1" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLehXSATXjcQF7HOXqizHlrT8D9y0fY3V1" data-channel="vendor" data-format="playlist" data-duration-sec="-1" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/7oAG4ztG5Eg/hqdefault.jpg" alt="EKS/Kubernetes: Official AWS Deep Dives, Auto Mode, GitOps &amp; AI Demos (182-Video Series)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-playlist-bg" />
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">AWS Containers from the Couch · Official Vendor Video Playlist</span>
+        <div class="video-lazy-playlist-title">EKS/Kubernetes: Official AWS Deep Dives, Auto Mode, GitOps & AI Demos (182-Video Series)</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease; z-index: 2;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-actions"><a href="https://www.youtube.com/playlist?list=PLehXSATXjcQF7HOXqizHlrT8D9y0fY3V1" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div>
+
+## Google Kubernetes Engine GKE on Google Cloud
+
+<div id="playlist-PLIivdWyY5sqJ6sJ1CtBPjczMOae4TFQk3" class="v2-video-anchor"></div>
+
+??? note "🎬 🎓 Google Cloud Tech · Container Bytes: Modern GKE, Autopilot & Cloud Native Series (19 Official Videos)"
+    !!! info "Architectural Summary"
+        Official Google Cloud Tech 19-video modern GKE series (Nov 2024–Oct 2025) covering GKE Autopilot, Container-Optimized Compute Platform, monthly GKE feature rollups ('This Month in GKE'), and GenAI workloads on Google Kubernetes Engine.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLIivdWyY5sqJ6sJ1CtBPjczMOae4TFQk3" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLIivdWyY5sqJ6sJ1CtBPjczMOae4TFQk3" data-channel="vendor" data-format="playlist" data-duration-sec="-1" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/neI5pn3rqf4/hqdefault.jpg" alt="Container Bytes: Modern GKE, Autopilot &amp; Cloud Native Series (19 Official Videos)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-playlist-bg" />
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">Google Cloud Tech · Official Vendor Video Playlist</span>
+        <div class="video-lazy-playlist-title">Container Bytes: Modern GKE, Autopilot & Cloud Native Series (19 Official Videos)</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease; z-index: 2;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-actions"><a href="https://www.youtube.com/playlist?list=PLIivdWyY5sqJ6sJ1CtBPjczMOae4TFQk3" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div>
+
 ## Kubernetes
 
 <div id="video-HlAXp0-M6SY" class="v2-video-anchor"></div>
