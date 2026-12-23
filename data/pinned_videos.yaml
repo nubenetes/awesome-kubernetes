@@ -11,9 +11,24 @@
 # - To pin or unpin a video, edit this file and run `PYTHONPATH=. python3 src/v2_video_portal.py`.
 # - Optional `expires_at: "YYYY-MM-DD"` automatically unpins a launch item after that date.
 pinned_videos:
+  - id: OoNCZa84c_E
+    url: https://www.youtube.com/watch?v=OoNCZa84c_E&list=PLelL9hvj6Tfo
+    thumb_video_id: OoNCZa84c_E
+    hub_href: /videos/#enterprise-ai-agents-agentic-sre
+    order: 1
+    spotlight_label: "History of Modern AI · SWE vs. AI Engineer"
+    badge: "INTRO · AI ENGINEERING"
+    company: "Nubenetes"
+    category: "AI and Future Operations"
+    technology: "AI Engineering and Career Architecture"
+    title: "[01/06] History of Modern AI: From Turing & Transformers to Production AI Engineering (18-Part Series)"
+    year: "2026"
+    language: "English"
+    stars: 5
+    ai_summary: "Flagship introduction tracing 76 years of AI (Turing, AI Winters, AlexNet, AlphaGo, all 8 Transformer authors, DeepSeek R1, Agents) leading into the 18-part Blueprint #76 masterclass on Software Engineer vs. AI Engineer vs. DevOps/SRE (AI Platform & AgentOps), +6% → +19% pay curve (USD & €), CI evals, OWASP guardrails, and EN/ES Deep Dive Podcasts."
   - id: Duvy6xS8R0k
     url: https://www.youtube.com/watch?v=Duvy6xS8R0k
-    order: 1
+    order: 2
     spotlight_label: "Manfred Tech Career Report 2026"
     badge: "PINNED · CAREER DATA"
     category: "Fundamentals"
@@ -25,7 +40,7 @@ pinned_videos:
     ai_summary: "Analysis of the Spanish tech job market based on Manfred's Tech Career Report 2026, examining salary trends, hiring dynamics, and career progression in software engineering. [SPANISH CONTENT]"
   - id: AtB588q1j2g
     url: https://www.youtube.com/watch?v=AtB588q1j2g
-    order: 2
+    order: 3
     spotlight_label: "GitHub Copilot Software Factory"
     badge: "PINNED · AI AGENTS"
     category: "AI and Future Operations"
@@ -39,7 +54,7 @@ pinned_videos:
     url: https://www.youtube.com/playlist?list=PLfdgU1_-HAx8
     thumb_video_id: U-0idLC4JKA
     hub_href: /videos/cloud-native/#azure-kubernetes-service-aks-for-it-admins
-    order: 3
+    order: 4
     spotlight_label: "Microsoft Learn · AKS for IT Admins (36 Eps)"
     badge: "OFFICIAL COURSE · MS LEARN"
     company: "Microsoft Learn"
@@ -54,7 +69,7 @@ pinned_videos:
     url: https://www.youtube.com/playlist?list=PLRghby2v9o6Q
     thumb_video_id: jeUSgFSKvmc
     hub_href: /videos/#enterprise-ai-agents-agentic-sre
-    order: 4
+    order: 5
     expires_at: "2027-01-19"
     spotlight_label: "Azure SRE Agent · 30-Part Masterclass"
     badge: "LAUNCH · AZURE SRE AGENT"
@@ -66,21 +81,6 @@ pinned_videos:
     language: "English"
     stars: 5
     ai_summary: "30-part architectural and business masterclass (8 deep dives + 4 Deep Dive Podcasts EN/ES + 18 Technical Shorts) covering Azure SRE Agent: executive ROI, 3 operating patterns, Review vs. Autonomous modes, Retained Operational Memory, micro-VM sandbox & VNet security, 5 extensibility primitives (Plugins, Subagents, Python, MCP, Hooks), Bicep IaC, Teams @mentions, AWS/GCP multicloud, the FinOps Plugin (18-section Dashboard, Decision Briefing, 7 slash commands, ARM MCP, read-only guardrails), and EUR AAU FinOps."
-  - id: OoNCZa84c_E
-    url: https://www.youtube.com/watch?v=OoNCZa84c_E&list=PLelL9hvj6Tfo
-    thumb_video_id: OoNCZa84c_E
-    hub_href: /videos/#enterprise-ai-agents-agentic-sre
-    order: 5
-    spotlight_label: "History of Modern AI · SWE vs. AI Engineer"
-    badge: "INTRO · AI ENGINEERING"
-    company: "Nubenetes"
-    category: "AI and Future Operations"
-    technology: "AI Engineering and Career Architecture"
-    title: "[01/06] History of Modern AI: From Turing & Transformers to Production AI Engineering (18-Part Series)"
-    year: "2026"
-    language: "English"
-    stars: 5
-    ai_summary: "Flagship introduction tracing 76 years of AI (Turing, AI Winters, AlexNet, AlphaGo, all 8 Transformer authors, DeepSeek R1, Agents) leading into the 18-part Blueprint #76 masterclass on Software Engineer vs. AI Engineer vs. DevOps/SRE (AI Platform & AgentOps), +6% → +19% pay curve (USD & €), CI evals, OWASP guardrails, and EN/ES Deep Dive Podcasts."
   - id: PLBr9Mb1r_dWM
     url: https://www.youtube.com/playlist?list=PLBr9Mb1r_dWM
     thumb_video_id: GbLb1R9rtm0

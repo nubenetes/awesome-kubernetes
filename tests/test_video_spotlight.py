@@ -231,7 +231,7 @@ class TestVideoSpotlight(unittest.TestCase):
             ai_md = f.read()
         self.assertIn('<div id="video-AtB588q1j2g" class="v2-video-anchor"></div>', ai_md)
         first_ai_h2 = [ln for ln in ai_md.splitlines() if ln.startswith("## ")][0]
-        self.assertEqual(first_ai_h2, "## GitHub Copilot and AI Agents")
+        self.assertEqual(first_ai_h2, "## AI Engineering and Career Architecture")
 
         with open("docs/static/v2_filter.js", "r", encoding="utf-8") as f:
             js = f.read()

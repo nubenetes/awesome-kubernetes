@@ -373,6 +373,23 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <input type="checkbox" id="spotlight-expand-more" class="video-spotlight-toggle" />
 <div class="video-spotlight-grid">
 <div class="video-spotlight-card">
+<a href="/videos/#enterprise-ai-agents-agentic-sre" class="video-spotlight-card__media" title="Open (01/06) History of Modern AI: From Turing &amp; Transformers to Production AI Engineering (18-Part Series) in Video Hub">
+<img src="https://i.ytimg.com/vi/OoNCZa84c_E/hqdefault.jpg" alt="(01/06) History of Modern AI: From Turing &amp; Transformers to Production AI Engineering (18-Part Series)" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
+<span class="video-spotlight-card__badge">📌 INTRO · AI ENGINEERING</span>
+<span class="video-spotlight-card__lang">EN</span>
+<span class="video-spotlight-card__play" aria-hidden="true">▶ Open Series</span>
+</a>
+<div class="video-spotlight-card__body">
+<div class="video-spotlight-card__meta" title="AI Agents and MCP · 2026 · History of Modern AI · SWE vs. AI Engineer">AI Agents and MCP · 2026 · History of Modern AI · SWE vs. AI Engineer</div>
+<div class="video-spotlight-card__title"><a href="/videos/#enterprise-ai-agents-agentic-sre">(01/06) History of Modern AI: From Turing &amp; Transformers to Production AI Engineering (18-Part Series)</a></div>
+<p class="video-spotlight-card__summary">Flagship introduction tracing 76 years of AI (Turing, AI Winters, AlexNet, AlphaGo, all 8 Transformer authors, DeepSeek R1, Agents) leading into the 18-part…</p>
+<div class="video-spotlight-card__actions">
+<a href="/videos/#enterprise-ai-agents-agentic-sre" class="video-spotlight-card__cta" title="Open (01/06) History of Modern AI: From Turing &amp; Transformers to Production AI Engineering (18-Part Series) in Video Hub">▶ Video Hub</a>
+<a href="https://www.youtube.com/watch?v=OoNCZa84c_E&list=PLelL9hvj6Tfo" class="video-spotlight-card__yt" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+</div>
+</div>
+</div>
+<div class="video-spotlight-card">
 <a href="/videos/fundamentals/#video-Duvy6xS8R0k" class="video-spotlight-card__media" title="Open El mercado tech en España no cuadra: el Tech Career Report 2026 de Manfred, explicado in Video Hub">
 <img src="https://i.ytimg.com/vi/Duvy6xS8R0k/hqdefault.jpg" alt="El mercado tech en España no cuadra: el Tech Career Report 2026 de Manfred, explicado" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
 <span class="video-spotlight-card__badge">📌 PINNED · CAREER DATA</span>
@@ -408,7 +425,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 </div>
 </div>
-<div class="video-spotlight-card">
+<div class="video-spotlight-card video-spotlight-card--extra">
 <a href="/videos/cloud-native/#azure-kubernetes-service-aks-for-it-admins" class="video-spotlight-card__media" title="Open AKS for IT Admins: Introduction to Containers, Kubernetes &amp; AKS (36-Episode Official Course) in Video Hub">
 <img src="https://i.ytimg.com/vi/U-0idLC4JKA/hqdefault.jpg" alt="AKS for IT Admins: Introduction to Containers, Kubernetes &amp; AKS (36-Episode Official Course)" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
 <span class="video-spotlight-card__badge">📌 OFFICIAL COURSE · MS LEARN</span>
@@ -439,23 +456,6 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <div class="video-spotlight-card__actions">
 <a href="/videos/#enterprise-ai-agents-agentic-sre" class="video-spotlight-card__cta" title="Open Azure SRE Agent: Enterprise Operations, Security, MCP &amp; FinOps (€) — 30-Part Masterclass in Video Hub">▶ Video Hub</a>
 <a href="https://www.youtube.com/playlist?list=PLRghby2v9o6Q" class="video-spotlight-card__yt" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
-</div>
-</div>
-</div>
-<div class="video-spotlight-card video-spotlight-card--extra">
-<a href="/videos/#enterprise-ai-agents-agentic-sre" class="video-spotlight-card__media" title="Open (01/06) History of Modern AI: From Turing &amp; Transformers to Production AI Engineering (18-Part Series) in Video Hub">
-<img src="https://i.ytimg.com/vi/OoNCZa84c_E/hqdefault.jpg" alt="(01/06) History of Modern AI: From Turing &amp; Transformers to Production AI Engineering (18-Part Series)" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
-<span class="video-spotlight-card__badge">📌 INTRO · AI ENGINEERING</span>
-<span class="video-spotlight-card__lang">EN</span>
-<span class="video-spotlight-card__play" aria-hidden="true">▶ Open Series</span>
-</a>
-<div class="video-spotlight-card__body">
-<div class="video-spotlight-card__meta" title="AI Agents and MCP · 2026 · History of Modern AI · SWE vs. AI Engineer">AI Agents and MCP · 2026 · History of Modern AI · SWE vs. AI Engineer</div>
-<div class="video-spotlight-card__title"><a href="/videos/#enterprise-ai-agents-agentic-sre">(01/06) History of Modern AI: From Turing &amp; Transformers to Production AI Engineering (18-Part Series)</a></div>
-<p class="video-spotlight-card__summary">Flagship introduction tracing 76 years of AI (Turing, AI Winters, AlexNet, AlphaGo, all 8 Transformer authors, DeepSeek R1, Agents) leading into the 18-part…</p>
-<div class="video-spotlight-card__actions">
-<a href="/videos/#enterprise-ai-agents-agentic-sre" class="video-spotlight-card__cta" title="Open (01/06) History of Modern AI: From Turing &amp; Transformers to Production AI Engineering (18-Part Series) in Video Hub">▶ Video Hub</a>
-<a href="https://www.youtube.com/watch?v=OoNCZa84c_E&list=PLelL9hvj6Tfo" class="video-spotlight-card__yt" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
 </div>
 </div>
 </div>
