@@ -299,6 +299,7 @@
     - ``BUILDKIT_INLINE_CACHE=1 build-arg`` is a neat flag that you could add to your docker build to reduce the build time upto 89%
 - [pythonspeed.com: Docker BuildKit: faster builds, new features, and now it’s stable](https://pythonspeed.com/articles/docker-buildkit) Building Docker images can be slow, and Docker’s build system is also missing some critical security features, in particular the ability to use build secrets without leaking them. So over the past few years the Docker developers have been working on a new backend for building images, BuildKit.
 - [pauldally.medium.com: Structuring Dockerfiles For Productivity](https://pauldally.medium.com/structuring-dockerfiles-for-productivity-2681de4815a4)
+- [Depot: Remote Container Builds](https://depot.dev/docs/container-builds/overview) - Hosted build service (commercial) that runs `docker build`, `docker buildx bake` and Compose builds on remote BuildKit builders. The layer cache persists on NVMe storage and is shared between developers and CI jobs, and multi-platform images build on native x86 and Arm machines instead of under QEMU emulation.
 
 ## Modify containers without rebuilding
 
