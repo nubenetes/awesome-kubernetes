@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Kubernetes Plugins, Tools, Extensions and Projects"
 dimension: "Architectural Foundations"
-resource_count: 649
-fresh_2025_2026_count: 343
+resource_count: 650
+fresh_2025_2026_count: 344
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-tools.md"
@@ -15,7 +15,7 @@ search:
 # Kubernetes Plugins, Tools, Extensions and Projects
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Architectural Foundations</span><span class="v2-intel-chip"><strong>649</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>343</strong> Fresh (2025–2026)</span><span class="v2-intel-chip v2-intel-chip--cncf"><strong>24</strong> CNCF</span><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 649 Links ↓</a><a class="v2-intel-v1" href="/v1/kubernetes-tools/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Architectural Foundations</span><span class="v2-intel-chip"><strong>650</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>344</strong> Fresh (2025–2026)</span><span class="v2-intel-chip v2-intel-chip--cncf"><strong>24</strong> CNCF</span><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 650 Links ↓</a><a class="v2-intel-v1" href="/v1/kubernetes-tools/">📚 V1 Archive ↗</a></div>
 </div>
 
 
@@ -1518,6 +1518,11 @@ search:
 ### Legacy Storage
 
   - **(2016)** [fstab/cifs](https://github.com/fstab/cifs) <span class='md-tag md-tag--info'>⭐ 215</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — A legacy FlexVolume plugin built to mount remote CIFS/SMB storage shares directly into pods. Although superseded by modern CSI standards, it serves as a valuable historical reference for older storage configuration engines.
+## Kubernetes Tools
+
+  - **(2026)** [FreeLens vs OpenLens vs Lens (2026): What They Are and Which to Use](https://alexandre-vazquez.com/freelens-vs-openlens-vs-lens-kubernetes-ide) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — How the Lens ecosystem forked (Lens, then OpenLens, then FreeLens), which projects are still maintained, extension and kubeconfig compatibility when switching, licensing considerations for company use, and what to migrate to now that OpenLens is abandoned.
+  - **(2026)** [Kubernetes Desktop Clients 2026: 6 GUIs Tested Beyond Lens](https://alexandre-vazquez.com/kubernetes-desktop-clients-2026) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — Hands-on comparison of Radar, PodSteer, Aptakube, Spinoza, KubeSpade and Seabird against the same Talos cluster with a read-only ServiceAccount. Covers stack, licence, price and MCP/AI support, and measures memory (PSS of the whole process tree): the Tauri, Wails and webview clients land around 300-350 MB, while Radar and FreeLens use about 600 MB.
+  - **(2026)** [Kubernetes IP Calculator](https://github.com/rahulwagh/kubernetes-ip-calculator) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Browser-based calculator for pod and node IP address planning on Amazon EKS, Google GKE and Azure AKS: max pods per node (ENI formula, prefix delegation), VPC addresses per node, subnet size per zone, and pod and service ranges, each rule linked to the vendor documentation.
 ## Network
 
 ### CNI and Overlay
@@ -1569,10 +1574,6 @@ search:
 ### Paas Frameworks
 
   - **(2020)** [theketchio/ketch 🌟](https://github.com/theketchio/ketch) <span class='md-tag md-tag--info'>⭐ 661</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2025-04-09'>🟢 2025-04</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An application-focused interface that delivers PaaS-like abstractions directly on top of raw Kubernetes API layers. Ketch handles networking, domain configurations, and ingress controls through unified application interfaces.
-## Kubernetes Tools
-
-  - **(2026)** [FreeLens vs OpenLens vs Lens (2026): What They Are and Which to Use](https://alexandre-vazquez.com/freelens-vs-openlens-vs-lens-kubernetes-ide) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — How the Lens ecosystem forked (Lens, then OpenLens, then FreeLens), which projects are still maintained, extension and kubeconfig compatibility when switching, licensing considerations for company use, and what to migrate to now that OpenLens is abandoned.
-  - **(2026)** [Kubernetes Desktop Clients 2026: 6 GUIs Tested Beyond Lens](https://alexandre-vazquez.com/kubernetes-desktop-clients-2026) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — Hands-on comparison of Radar, PodSteer, Aptakube, Spinoza, KubeSpade and Seabird against the same Talos cluster with a read-only ServiceAccount. Covers stack, licence, price and MCP/AI support, and measures memory (PSS of the whole process tree): the Tauri, Wails and webview clients land around 300-350 MB, while Radar and FreeLens use about 600 MB.
 ## Containers and Orchestration
 
   - **(2021)** [**technology.doximity.com: Buildpacks vs Dockerfiles 🌟**](https://technology.doximity.com/articles/buildpacks-vs-dockerfiles) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — Contrasts declarative Cloud Native Buildpacks (CNB) with manual imperative Dockerfile structures. Analyzes the security, consistency, and build speed tradeoffs, arguing that CNBs represent a superior approach to packaging corporate applications at scale.

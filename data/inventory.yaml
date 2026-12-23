@@ -797242,24 +797242,61 @@ https://labs.snowops.net:
   description: An open-source lab that injects reversible faults (CrashLoopBackOff,
     blocked DNS egress, OOMKilled, a Helm release stuck in pending-upgrade) into a
     local k3d cluster and checks your fix against the live cluster.
+  year: '2026'
+  stars: 3
   ai_summary: An open-source lab that injects reversible faults (CrashLoopBackOff,
     blocked DNS egress, OOMKilled, a Helm release stuck in pending-upgrade) into a
     local k3d cluster and checks your fix against the live cluster.
-  year: '2026'
-  stars: 3
-  status: online
   language: English
   resource_type: Reference
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-22T12:35:12.571295+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - The Container Stack
   - Kubernetes Troubleshooting
   - Introduction
+  tags:
+  - '[EMERGING]'
   v1_locations:
   - docs/kubernetes-troubleshooting.md
   v2_locations:
   - kubernetes-troubleshooting.md
+  youtube_mosaic: {}
+https://github.com/rahulwagh/kubernetes-ip-calculator:
+  title: Kubernetes IP Calculator
+  description: '- Browser-based calculator for pod and node IP address planning on
+    Amazon EKS, Google GKE and Azure AKS: max pods per node (ENI formula, prefix delegation),
+    VPC addresses per node, subnet size per zone, and pod and service ranges, each
+    rule linked to the vendor documentation.'
+  ai_summary: 'Browser-based calculator for pod and node IP address planning on Amazon
+    EKS, Google GKE and Azure AKS: max pods per node (ENI formula, prefix delegation),
+    VPC addresses per node, subnet size per zone, and pod and service ranges, each
+    rule linked to the vendor documentation.'
+  year: '2026'
+  stars: 3
+  status: online
+  language: English
+  resource_type: Tool
+  complexity: Intermediate
+  hierarchy:
+  - Architectural Foundations
+  - Kubernetes Tools
+  - K8s Tools
+  v1_locations:
+  - docs/kubernetes-tools.md
+  v2_locations:
+  - kubernetes-tools.md
   addition_method: manual
-  discovered_at: '2026-12-22T12:35:12.571295+01:00'
+  discovered_at: '2026-12-23T14:18:01.716151+01:00'
   tags:
   - '[EMERGING]'
