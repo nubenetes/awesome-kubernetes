@@ -113,21 +113,21 @@ pinned_videos:
     language: "English"
     stars: 5
     ai_summary: "Official 36-episode (7-module, ~10.5-hour) Microsoft Learn hands-on video course by Principal Cloud Advocate Vinicius Apolinario translating VM, networking, storage, identity, monitoring, AKS Automatic, Azure SRE Agent, and security skills into production Azure Kubernetes Service (AKS) operations."
-  - id: PLehXSATXjcQHdGTNwl0f_JZqQT_tkA0ca
-    url: https://www.youtube.com/playlist?list=PLehXSATXjcQHdGTNwl0f_JZqQT_tkA0ca
-    thumb_video_id: IQjsFlkqWQY
+  - id: PL2yQDdvlhXf-Gzj7psv0r9d1u9_yYAGus
+    url: https://www.youtube.com/playlist?list=PL2yQDdvlhXf-Gzj7psv0r9d1u9_yYAGus
+    thumb_video_id: kgmgtiOYrS0
     hub_href: /videos/cloud-native/#amazon-eks-and-kubernetes-on-aws
     order: 8
-    spotlight_label: "AWS Official · Learn Kubernetes and EKS (15 Eps)"
-    badge: "OFFICIAL AWS · LEARN EKS"
-    company: "AWS (Containers from the Couch)"
+    spotlight_label: "AWS Events · re:Invent 2025 Containers (38 Sessions)"
+    badge: "OFFICIAL AWS EVENTS · 2025"
+    company: "AWS Events"
     category: "Managed Kubernetes in Public Cloud"
     technology: "Amazon EKS and Kubernetes on AWS"
-    title: "Learn Kubernetes and Amazon EKS: Official AWS Lightboard Series (15 Episodes · EKS Auto Mode, Karpenter & GitOps)"
-    year: "2024"
+    title: "AWS re:Invent 2025 - Serverless & Containers: Official AWS Sessions (38 Talks · EKS, ECS, MCP & Serverless)"
+    year: "2025"
     language: "English"
     stars: 5
-    ai_summary: "Official 15-episode AWS structured lightboard series hosted by AWS Principal Developer Advocate Sai Vennam (US native English): progresses from containers, Kubernetes, Pods/Deployments, and Amazon EKS fundamentals through EKS Auto Mode, Karpenter, EKS Pod Identity vs. IRSA, Kro, GitOps, Terraform Blueprints, Crossplane, ACK, and ROSA."
+    ai_summary: "Official verified AWS Events YouTube channel playlist (38 sessions from re:Invent 2025, Dec 2025): covers stateful Amazon EKS backups (CNS209), MCP developer experiences on ECS and EKS, Amazon ECS Express Mode, multi-tenant isolation, and serverless-to-Kubernetes architecture patterns."
   - id: PLIivdWyY5sqLQ3m7WJDfBdMMqO12Q0vqg
     url: https://www.youtube.com/playlist?list=PLIivdWyY5sqLQ3m7WJDfBdMMqO12Q0vqg
     thumb_video_id: Qe1nS3H1nvo

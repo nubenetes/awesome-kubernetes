@@ -33,19 +33,19 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
 ## Amazon EKS and Kubernetes on AWS
 
-<div id="playlist-PLehXSATXjcQHdGTNwl0f_JZqQT_tkA0ca" class="v2-video-anchor"></div>
+<div id="playlist-PL2yQDdvlhXf-Gzj7psv0r9d1u9_yYAGus" class="v2-video-anchor"></div>
 
-??? note "🎬 🎓 AWS (Containers from the Couch) · Learn Kubernetes and Amazon EKS: Official AWS Lightboard Series (15 Episodes · EKS Auto Mode, Karpenter & GitOps)"
+??? note "🎬 🎓 AWS Events · AWS re:Invent 2025 - Serverless & Containers: Official AWS Sessions (38 Talks · EKS, ECS, MCP & Serverless)"
     !!! info "Architectural Summary"
-        Official 15-episode AWS structured lightboard series hosted by AWS Principal Developer Advocate Sai Vennam (US native English): progresses from containers, Kubernetes, Pods/Deployments, and Amazon EKS fundamentals through EKS Auto Mode, Karpenter, EKS Pod Identity vs. IRSA, Kro, GitOps, Terraform Blueprints, Crossplane, ACK, and ROSA.
+        Official verified AWS Events YouTube channel playlist (38 sessions from re:Invent 2025, Dec 2025): covers stateful Amazon EKS backups (CNS209), MCP developer experiences on ECS and EKS, Amazon ECS Express Mode, multi-tenant isolation, and serverless-to-Kubernetes architecture patterns.
 
     <center markdown="1">
 
-    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLehXSATXjcQHdGTNwl0f_JZqQT_tkA0ca" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLehXSATXjcQHdGTNwl0f_JZqQT_tkA0ca" data-channel="vendor" data-format="playlist" data-duration-sec="-1" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
-      <img src="https://img.youtube.com/vi/IQjsFlkqWQY/hqdefault.jpg" alt="Learn Kubernetes and Amazon EKS: Official AWS Lightboard Series (15 Episodes · EKS Auto Mode, Karpenter &amp; GitOps)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-playlist-bg" />
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PL2yQDdvlhXf-Gzj7psv0r9d1u9_yYAGus" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PL2yQDdvlhXf-Gzj7psv0r9d1u9_yYAGus" data-channel="vendor" data-format="playlist" data-duration-sec="-1" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/kgmgtiOYrS0/hqdefault.jpg" alt="AWS re:Invent 2025 - Serverless &amp; Containers: Official AWS Sessions (38 Talks · EKS, ECS, MCP &amp; Serverless)" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-playlist-bg" />
       <div class="video-lazy-playlist-poster">
-        <span class="video-lazy-playlist-badge">AWS (Containers from the Couch) · Official Vendor Video Playlist</span>
-        <div class="video-lazy-playlist-title">Learn Kubernetes and Amazon EKS: Official AWS Lightboard Series (15 Episodes · EKS Auto Mode, Karpenter & GitOps)</div>
+        <span class="video-lazy-playlist-badge">AWS Events · Official Vendor Video Playlist</span>
+        <div class="video-lazy-playlist-title">AWS re:Invent 2025 - Serverless & Containers: Official AWS Sessions (38 Talks · EKS, ECS, MCP & Serverless)</div>
         <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
       </div>
       <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease; z-index: 2;">
@@ -55,7 +55,7 @@ Welcome to the **Cloud Native Core** section of the V2 Video Hub. Explore curate
 
     </center>
 
-    <div class="v2-video-card-actions"><a href="https://www.youtube.com/playlist?list=PLehXSATXjcQHdGTNwl0f_JZqQT_tkA0ca" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div>
+    <div class="v2-video-card-actions"><a href="https://www.youtube.com/playlist?list=PL2yQDdvlhXf-Gzj7psv0r9d1u9_yYAGus" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div>
 
 ## Google Kubernetes Engine GKE on Google Cloud
 

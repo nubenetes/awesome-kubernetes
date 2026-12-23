@@ -494,19 +494,19 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 </div>
 <div class="video-spotlight-card video-spotlight-card--extra">
-<a href="/videos/cloud-native/#amazon-eks-and-kubernetes-on-aws" class="video-spotlight-card__media" title="Open Learn Kubernetes and Amazon EKS: Official AWS Lightboard Series (15 Episodes · EKS Auto Mode, Karpenter &amp; GitOps) in Video Hub">
-<img src="https://i.ytimg.com/vi/IQjsFlkqWQY/hqdefault.jpg" alt="Learn Kubernetes and Amazon EKS: Official AWS Lightboard Series (15 Episodes · EKS Auto Mode, Karpenter &amp; GitOps)" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
-<span class="video-spotlight-card__badge">📌 OFFICIAL AWS · LEARN EKS</span>
+<a href="/videos/cloud-native/#amazon-eks-and-kubernetes-on-aws" class="video-spotlight-card__media" title="Open AWS re:Invent 2025 - Serverless &amp; Containers: Official AWS Sessions (38 Talks · EKS, ECS, MCP &amp; Serverless) in Video Hub">
+<img src="https://i.ytimg.com/vi/kgmgtiOYrS0/hqdefault.jpg" alt="AWS re:Invent 2025 - Serverless &amp; Containers: Official AWS Sessions (38 Talks · EKS, ECS, MCP &amp; Serverless)" loading="lazy" decoding="async" class="video-spotlight-card__thumb" />
+<span class="video-spotlight-card__badge">📌 OFFICIAL AWS EVENTS · 2025</span>
 <span class="video-spotlight-card__lang">EN</span>
-<span class="video-spotlight-card__play" aria-hidden="true">▶ Open Series</span>
+<span class="video-spotlight-card__play" aria-hidden="true">▶ Open Course</span>
 </a>
 <div class="video-spotlight-card__body">
-<div class="video-spotlight-card__meta" title="Cloud Native Core · 2024 · AWS Official · Learn Kubernetes and EKS (15 Eps)">Cloud Native Core · 2024 · AWS Official · Learn Kubernetes and EKS (15 Eps)</div>
-<div class="video-spotlight-card__title"><a href="/videos/cloud-native/#amazon-eks-and-kubernetes-on-aws">Learn Kubernetes and Amazon EKS: Official AWS Lightboard Series (15 Episodes · EKS Auto Mode, Karpenter &amp; GitOps)</a></div>
-<p class="video-spotlight-card__summary">Official 15-episode AWS structured lightboard series hosted by AWS Principal Developer Advocate Sai Vennam (US native English): progresses from containers…</p>
+<div class="video-spotlight-card__meta" title="Cloud Native Core · 2025 · AWS Events · re:Invent 2025 Containers (38 Sessions)">Cloud Native Core · 2025 · AWS Events · re:Invent 2025 Containers (38 Sessions)</div>
+<div class="video-spotlight-card__title"><a href="/videos/cloud-native/#amazon-eks-and-kubernetes-on-aws">AWS re:Invent 2025 - Serverless &amp; Containers: Official AWS Sessions (38 Talks · EKS, ECS, MCP &amp; Serverless)</a></div>
+<p class="video-spotlight-card__summary">Official verified AWS Events YouTube channel playlist (38 sessions from re:Invent 2025, Dec 2025): covers stateful Amazon EKS backups (CNS209), MCP developer…</p>
 <div class="video-spotlight-card__actions">
-<a href="/videos/cloud-native/#amazon-eks-and-kubernetes-on-aws" class="video-spotlight-card__cta" title="Open Learn Kubernetes and Amazon EKS: Official AWS Lightboard Series (15 Episodes · EKS Auto Mode, Karpenter &amp; GitOps) in Video Hub">▶ Video Hub</a>
-<a href="https://www.youtube.com/playlist?list=PLehXSATXjcQHdGTNwl0f_JZqQT_tkA0ca" class="video-spotlight-card__yt" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+<a href="/videos/cloud-native/#amazon-eks-and-kubernetes-on-aws" class="video-spotlight-card__cta" title="Open AWS re:Invent 2025 - Serverless &amp; Containers: Official AWS Sessions (38 Talks · EKS, ECS, MCP &amp; Serverless) in Video Hub">▶ Video Hub</a>
+<a href="https://www.youtube.com/playlist?list=PL2yQDdvlhXf-Gzj7psv0r9d1u9_yYAGus" class="video-spotlight-card__yt" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
 </div>
 </div>
 </div>
