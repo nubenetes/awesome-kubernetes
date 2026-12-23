@@ -2466,6 +2466,9 @@ class V2VisionEngine:
         from src.v2_video_portal import build_video_spotlight_md
         video_spotlight_md = build_video_spotlight_md(self.inventory)
         video_spotlight_section = f"{video_spotlight_md}\n\n" if video_spotlight_md else ""
+        from src.official_video_radar import build_official_radar_md
+        official_radar_md = build_official_radar_md()
+        official_radar_section = f"{official_radar_md}\n\n" if official_radar_md else ""
         
         # Calculate honest trust & coverage metrics for the index
         total_v1 = len([u for u, m in self.inventory.items() if not u.startswith("INTRO:") and isinstance(m, dict)])
@@ -2653,6 +2656,7 @@ class V2VisionEngine:
             "## Trending Now\n\n"
             f"{pulse_md}\n\n"
             f"{video_spotlight_section}"
+            f"{official_radar_section}"
             "## Visual Architecture Blueprints: Start Here and Track Guide\n\n"
             "Nubenetes curates **{{BP_TOTAL}} original, vendor-neutral visual architecture blueprints** organized across **7 balanced domain tracks** "
             "(**{{BP_OPEN}} flagship panoramas open by default**, **{{BP_FOLDED}} deep-dive diagrams folded on demand** to keep the homepage fast and scannable). "

@@ -1,0 +1,254 @@
+# Declarative allowlist for the homepage Official Ecosystem Video Radar
+# ("## Official Ecosystem Video Radar").
+#
+# Governance:
+# - Strictly isolated from data/pinned_videos.yaml (the 9 manual permanent cards)
+#   and from data/inventory.sql / data/inventory.yaml.
+# - Strictly excludes @nubenetes (UCnrc0CFnNJSG2Kt4Ohdr3UA).
+# - Auto-rotates monthly on the 1st (30-day rolling window, 45-day fallback only
+#   if fewer than total_videos qualify) and refreshes YouTube stats every Sunday.
+# - Target mix: 9 total videos (3 visible + 6 expandable):
+#     * Up to 3 Spanish high-value tech channels (min 15k views + strict topic fit)
+#     * Remaining slots (6..9) filled by verified global/US/Anglo official vendor channels
+#     * Max 1 video per vendor_group per monthly cycle (anti-monopoly diversity cap)
+
+config:
+  total_videos: 9
+  visible_videos: 3
+  max_spanish: 3
+  window_days: 30
+  fallback_window_days: 45
+  max_per_vendor_group: 1
+  min_duration_seconds: 180
+  default_min_views_en: 1000
+  default_min_views_es: 15000
+  excluded_channel_ids:
+    - "UCnrc0CFnNJSG2Kt4Ohdr3UA"  # @nubenetes (never include in external radar)
+
+channels:
+  # --- English Official Verified US/Anglo Corporate Channels ---
+  - channel_id: "UCvqbFHwN-nwalWPjPUKpvTA"
+    handle: "@cncf"
+    name: "CNCF"
+    badge: "CNCF ✓"
+    vendor_group: "cncf"
+    language: "en"
+    tier: "official_vendor"
+    accent_profile: "us_anglo"
+
+  - channel_id: "UC0m-80FnNY2Qb7obvTL_2fA"
+    handle: "@MicrosoftAzure"
+    name: "Microsoft Azure"
+    badge: "AZURE ✓"
+    vendor_group: "microsoft"
+    language: "en"
+    tier: "official_vendor"
+    accent_profile: "us_anglo"
+
+  - channel_id: "UCFs5990vNpA2C2ijzgiJ59Q"
+    handle: "@MicrosoftLearn"
+    name: "Microsoft Learn"
+    badge: "MS LEARN ✓"
+    vendor_group: "microsoft"
+    language: "en"
+    tier: "official_vendor"
+    accent_profile: "us_anglo"
+
+  - channel_id: "UCsMica-v34Irf9KVTh6xx-g"
+    handle: "@MicrosoftDeveloper"
+    name: "Microsoft Developer"
+    badge: "MS DEV ✓"
+    vendor_group: "microsoft"
+    language: "en"
+    tier: "official_vendor"
+    accent_profile: "us_anglo"
+
+  - channel_id: "UCdoadna9HFHsxXWhafhNvKw"
+    handle: "@AWSEventsChannel"
+    name: "AWS Events"
+    badge: "AWS EVENTS ✓"
+    vendor_group: "aws"
+    language: "en"
+    tier: "official_vendor"
+    accent_profile: "us_anglo"
+
+  - channel_id: "UCd6MoB9NC6uYN2grvUNT-Zg"
+    handle: "@amazonwebservices"
+    name: "Amazon Web Services"
+    badge: "AWS ✓"
+    vendor_group: "aws"
+    language: "en"
+    tier: "official_vendor"
+    accent_profile: "us_anglo"
+
+  - channel_id: "UCJS9pqu9BzkAMNTmzNMNhvg"
+    handle: "@googlecloudtech"
+    name: "Google Cloud Tech"
+    badge: "GOOGLE CLOUD ✓"
+    vendor_group: "google_cloud"
+    language: "en"
+    tier: "official_vendor"
+    accent_profile: "us_anglo"
+
+  - channel_id: "UCTMRxtyHoE3LPcrl-kT4AQQ"
+    handle: "@googlecloud"
+    name: "Google Cloud"
+    badge: "GOOGLE CLOUD ✓"
+    vendor_group: "google_cloud"
+    language: "en"
+    tier: "official_vendor"
+    accent_profile: "us_anglo"
+
+  - channel_id: "UCP7jMXSY2xbc3KCAE0MHQ-A"
+    handle: "@GoogleDeepMind"
+    name: "Google DeepMind"
+    badge: "DEEPMIND ✓"
+    vendor_group: "deepmind"
+    language: "en"
+    tier: "official_vendor"
+    accent_profile: "us_anglo"
+
+  - channel_id: "UCp6NUFV9mSEK6RxUiEVymVg"
+    handle: "@RedHat"
+    name: "Red Hat"
+    badge: "RED HAT ✓"
+    vendor_group: "redhat"
+    language: "en"
+    tier: "official_vendor"
+    accent_profile: "us_anglo"
+
+  - channel_id: "UCZKMj3YI0wP-kq4QYpaKdEA"
+    handle: "@OpenShift"
+    name: "Red Hat OpenShift"
+    badge: "OPENSHIFT ✓"
+    vendor_group: "redhat"
+    language: "en"
+    tier: "official_vendor"
+    accent_profile: "us_anglo"
+
+  - channel_id: "UCBHcMCGaiJhv-ESTcWGJPcw"
+    handle: "@NVIDIADeveloper"
+    name: "NVIDIA Developer"
+    badge: "NVIDIA ✓"
+    vendor_group: "nvidia"
+    language: "en"
+    tier: "official_vendor"
+    accent_profile: "us_anglo"
+
+  - channel_id: "UC7c3Kb6jYCRj4JOHHZTxKsQ"
+    handle: "@GitHub"
+    name: "GitHub"
+    badge: "GITHUB ✓"
+    vendor_group: "github"
+    language: "en"
+    tier: "official_vendor"
+    accent_profile: "us_anglo"
+
+  - channel_id: "UC-AdvAxaagE9W2f0webyNUQ"
+    handle: "@HashiCorp"
+    name: "HashiCorp"
+    badge: "HASHICORP ✓"
+    vendor_group: "hashicorp"
+    language: "en"
+    tier: "official_vendor"
+    accent_profile: "us_anglo"
+
+  - channel_id: "UCYCwgQAMm9sTJv0rgwQLCxw"
+    handle: "@Grafana"
+    name: "Grafana Labs"
+    badge: "GRAFANA ✓"
+    vendor_group: "grafana"
+    language: "en"
+    tier: "official_vendor"
+    accent_profile: "us_anglo"
+
+  - channel_id: "UCgv3xMy6kECn0boYP9d2o-g"
+    handle: "@Cloudflare"
+    name: "Cloudflare"
+    badge: "CLOUDFLARE ✓"
+    vendor_group: "cloudflare"
+    language: "en"
+    tier: "official_vendor"
+    accent_profile: "us_anglo"
+
+  - channel_id: "UCPO2QgTCReBAThZca6MB9jg"
+    handle: "@DatadogHQ"
+    name: "Datadog"
+    badge: "DATADOG ✓"
+    vendor_group: "datadog"
+    language: "en"
+    tier: "official_vendor"
+    accent_profile: "us_anglo"
+
+  - channel_id: "UCrDwWp7EBBv4NwvScIpBDOA"
+    handle: "@anthropic-ai"
+    name: "Anthropic"
+    badge: "ANTHROPIC ✓"
+    vendor_group: "anthropic"
+    language: "en"
+    tier: "official_vendor"
+    accent_profile: "us_anglo"
+
+  - channel_id: "UCXZCJLdBC09xxGZ6gcdrc6A"
+    handle: "@OpenAI"
+    name: "OpenAI"
+    badge: "OPENAI ✓"
+    vendor_group: "openai"
+    language: "en"
+    tier: "official_vendor"
+    accent_profile: "us_anglo"
+
+  # --- Spanish High-Value Verified Tech Channels (up to 3 slots, min 15k views) ---
+  - channel_id: "UCrBzBOMcUVV8ryyAU_c6P5g"
+    handle: "@PeladoNerd"
+    name: "Pelado Nerd"
+    badge: "ES · PELADO NERD"
+    vendor_group: "peladonerd"
+    language: "es"
+    tier: "spanish_tech"
+    min_views: 15000
+
+  - channel_id: "UCxPD7bsocoAMq8Dj18kmGyQ"
+    handle: "@mouredev"
+    name: "MoureDev"
+    badge: "ES · MOUREDEV"
+    vendor_group: "mouredev"
+    language: "es"
+    tier: "spanish_tech"
+    min_views: 15000
+
+  - channel_id: "UC9IKtxn9AIGelnYmwYr0Lxw"
+    handle: "@CodelyTV"
+    name: "CodelyTV"
+    badge: "ES · CODELYTV"
+    vendor_group: "codelytv"
+    language: "es"
+    tier: "spanish_tech"
+    min_views: 15000
+
+  - channel_id: "UCy5znSnfMsDwaLlROnZ7Qbg"
+    handle: "@DotCSV"
+    name: "Dot CSV"
+    badge: "ES · DOT CSV"
+    vendor_group: "dotcsv"
+    language: "es"
+    tier: "spanish_tech"
+    min_views: 15000
+
+  - channel_id: "UCOTko-zmnQTcOxSRdg5_uOQ"
+    handle: "@DotCSVLab"
+    name: "Dot CSV Lab"
+    badge: "ES · DOT CSV LAB"
+    vendor_group: "dotcsv"
+    language: "es"
+    tier: "spanish_tech"
+    min_views: 15000
+
+  - channel_id: "UCSf6S_PAhXsqGMTPDiKgdRg"
+    handle: "@BettaTech"
+    name: "BettaTech"
+    badge: "ES · BETTATECH"
+    vendor_group: "bettatech"
+    language: "es"
+    tier: "spanish_tech"
+    min_views: 15000

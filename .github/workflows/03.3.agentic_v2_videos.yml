@@ -7,7 +7,10 @@ on:
     paths:
       - 'src/v2_video_portal.py'
       - 'src/enrich_videos.py'
+      - 'src/official_video_radar.py'
       - 'data/pinned_videos.yaml'
+      - 'data/official_radar_channels.yaml'
+      - 'data/official_radar_videos.yaml'
   schedule:
     - cron: '0 6 1 * *'  # Monthly full discovery + AI enrichment (1st of month, 06:00 UTC)
     - cron: '0 6 * * 0'  # Weekly YouTube stats/duration refresh (Sundays 06:00 UTC, 0 AI tokens)
@@ -158,6 +161,7 @@ jobs:
           elif [ $EXIT_CODE -ne 0 ]; then
             exit $EXIT_CODE
           fi
+          python src/official_video_radar.py
 
       - name: Execute Weekly YouTube Stats Sync (--stats-only, 0 AI tokens)
         if: needs.precheck.outputs.run_stats_only == 'true'
@@ -166,6 +170,7 @@ jobs:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: |
           python src/enrich_videos.py --stats-only
+          python src/official_video_radar.py --stats-only
 
       - name: Execute Video Portal Generator
         run: |
@@ -177,7 +182,7 @@ jobs:
         run: |
           git config --global user.name "Nubenetes Bot"
           git config --global user.email "bot@nubenetes.com"
-          git add data/inventory.yaml data/inventory.sql src/memory/ v2-docs/videos/ v2-docs/index.md
+          git add data/inventory.yaml data/inventory.sql data/official_radar_videos.yaml src/memory/ v2-docs/videos/ v2-docs/index.md
           if git diff --staged --quiet; then
             echo "No automated changes to commit."
             echo "pushed=false" >> "$GITHUB_OUTPUT"

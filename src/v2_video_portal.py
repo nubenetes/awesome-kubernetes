@@ -2346,6 +2346,8 @@ def generate_v2_videos():
     # Update MkDocs Nav
     update_mkdocs_nav()
     refresh_index_video_spotlight(inventory)
+    from src.official_video_radar import refresh_index_official_radar
+    refresh_index_official_radar()
 
 def update_mkdocs_nav():
     mkdocs_path = "v2-mkdocs.yml"

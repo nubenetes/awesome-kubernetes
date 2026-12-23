@@ -1,0 +1,181 @@
+cycle_month: 2026-12
+generated_at: '2026-12-23'
+stats_refreshed_at: '2026-12-23'
+expires_at: '2027-01-22'
+window_days: 30
+total_videos: 9
+visible_videos: 3
+english_count: 6
+spanish_count: 3
+videos:
+- video_id: osjUnYNjDwE
+  url: https://www.youtube.com/watch?v=osjUnYNjDwE
+  title: AI coding in 2026 & what's next in 2027 (from Google engineers)
+  channel_id: UCJS9pqu9BzkAMNTmzNMNhvg
+  channel_handle: '@googlecloudtech'
+  channel_name: Google Cloud Tech
+  badge: GOOGLE CLOUD ✓
+  vendor_group: google_cloud
+  language: en
+  published_at: '2026-12-21'
+  expires_at: '2027-01-22'
+  views: 29588
+  likes: 0
+  comments: 0
+  duration_sec: 0
+  relevance_score: 13.25
+  radar_score: 15.768
+  summary: How did AI coding change in 2026, and what comes next in 2027?
+- video_id: l3FJZzTTXl0
+  url: https://www.youtube.com/watch?v=l3FJZzTTXl0
+  title: A look back at AI in 2026 with Hannah Fry
+  channel_id: UCP7jMXSY2xbc3KCAE0MHQ-A
+  channel_handle: '@GoogleDeepMind'
+  channel_name: Google DeepMind
+  badge: DEEPMIND ✓
+  vendor_group: deepmind
+  language: en
+  published_at: '2026-12-17'
+  expires_at: '2027-01-22'
+  views: 236454
+  likes: 0
+  comments: 0
+  duration_sec: 0
+  relevance_score: 7.5
+  radar_score: 14.758
+  summary: That’s a wrap! 2026 has been a landmark year for AI research—from understanding
+    the human brain and forecasting extreme weather to exploring how models…
+- video_id: Py19izduL9c
+  url: https://www.youtube.com/watch?v=Py19izduL9c
+  title: Todo lo que tenés que saber sobre el crackeo a RSA está en este video
+  channel_id: UCrBzBOMcUVV8ryyAU_c6P5g
+  channel_handle: '@PeladoNerd'
+  channel_name: Pelado Nerd
+  badge: ES · PELADO NERD
+  vendor_group: peladonerd
+  language: es
+  published_at: '2026-12-08'
+  expires_at: '2027-01-22'
+  views: 81464
+  likes: 0
+  comments: 0
+  duration_sec: 0
+  relevance_score: 16.5
+  radar_score: 16.04
+  summary: Hablemos del supuesto crackeo al RSA. Checkeá VulnFox en Comunicado de
+    la NSA (2 dic) Comunicado conjunto de las empresas Filippo Valsorda, lectura del…
+- video_id: 0hsbPBLgMKQ
+  url: https://www.youtube.com/watch?v=0hsbPBLgMKQ
+  title: Crea tu propio equipo de Agentes de IA con Claude Code, OpenCode y Codex
+  channel_id: UCxPD7bsocoAMq8Dj18kmGyQ
+  channel_handle: '@mouredev'
+  channel_name: MoureDev
+  badge: ES · MOUREDEV
+  vendor_group: mouredev
+  language: es
+  published_at: '2026-12-10'
+  expires_at: '2027-01-22'
+  views: 196790
+  likes: 0
+  comments: 0
+  duration_sec: 0
+  relevance_score: 9.0
+  radar_score: 15.159
+  summary: Construye tu equipo de Agentes de IA desde cero. Aprende a crear agentes
+    personalizados, subagentes y un orquestador que reparte el trabajo en Claude…
+- video_id: nqq3bwDmJNk
+  url: https://www.youtube.com/watch?v=nqq3bwDmJNk
+  title: Por qué TODO se está reescribiendo en Rust (y la IA tiene la culpa)
+  channel_id: UCSf6S_PAhXsqGMTPDiKgdRg
+  channel_handle: '@BettaTech'
+  channel_name: BettaTech
+  badge: ES · BETTATECH
+  vendor_group: bettatech
+  language: es
+  published_at: '2026-12-13'
+  expires_at: '2027-01-22'
+  views: 431914
+  likes: 0
+  comments: 0
+  duration_sec: 0
+  relevance_score: 7.25
+  radar_score: 14.931
+  summary: Recent technical session from BettaTech.
+- video_id: k6k-l4MAPCg
+  url: https://www.youtube.com/watch?v=k6k-l4MAPCg
+  title: Introducing OpenAI Voyager
+  channel_id: UCXZCJLdBC09xxGZ6gcdrc6A
+  channel_handle: '@OpenAI'
+  channel_name: OpenAI
+  badge: OPENAI ✓
+  vendor_group: openai
+  language: en
+  published_at: '2026-12-21'
+  expires_at: '2027-01-22'
+  views: 1661367
+  likes: 0
+  comments: 0
+  duration_sec: 0
+  relevance_score: 3.25
+  radar_score: 14.104
+  summary: OpenAI Voyager is a new program giving companies and researchers access
+    to the next major leaps in AI capabilities to solve longstanding problems and…
+- video_id: I4CaPpsqtqA
+  url: https://www.youtube.com/watch?v=I4CaPpsqtqA
+  title: Mark Russinovich and Intel on 10 Years of Confidential Computing and What's
+    Next
+  channel_id: UC0m-80FnNY2Qb7obvTL_2fA
+  channel_handle: '@MicrosoftAzure'
+  channel_name: Microsoft Azure
+  badge: AZURE ✓
+  vendor_group: microsoft
+  language: en
+  published_at: '2026-12-10'
+  expires_at: '2027-01-22'
+  views: 12542
+  likes: 0
+  comments: 0
+  duration_sec: 0
+  relevance_score: 10.5
+  radar_score: 13.833
+  summary: 'Nearly 10 years ago, customers asked a simple question: Can I trust my
+    data in the public cloud?'
+- video_id: e3_-m9HbDVA
+  url: https://www.youtube.com/watch?v=e3_-m9HbDVA
+  title: 'Stop picking AI models manually: how GitHub Copilot Fusion works'
+  channel_id: UC7c3Kb6jYCRj4JOHHZTxKsQ
+  channel_handle: '@GitHub'
+  channel_name: GitHub
+  badge: GITHUB ✓
+  vendor_group: github
+  language: en
+  published_at: '2026-12-16'
+  expires_at: '2027-01-22'
+  views: 7598
+  likes: 0
+  comments: 0
+  duration_sec: 0
+  relevance_score: 10.75
+  radar_score: 13.819
+  summary: Tired of manually switching between AI models or forgetting you left an
+    expensive frontier model selected for everyday tasks?
+- video_id: nrBZwPj3Rr0
+  url: https://www.youtube.com/watch?v=nrBZwPj3Rr0
+  title: 'OpenRiti (formerly OpenChoreo): Developer Platform for Humans & Agents -
+    Sameera Jayasoma, Choreo'
+  channel_id: UCvqbFHwN-nwalWPjPUKpvTA
+  channel_handle: '@cncf'
+  channel_name: CNCF
+  badge: CNCF ✓
+  vendor_group: cncf
+  language: en
+  published_at: '2026-12-16'
+  expires_at: '2027-01-22'
+  views: 2075
+  likes: 0
+  comments: 0
+  duration_sec: 0
+  relevance_score: 30.0
+  radar_score: 13.494
+  summary: 'OpenRiti (formerly OpenChoreo): Developer Platform for Humans & Agents
+    - Sameera Jayasoma, Choreo Labs AI agents are becoming active participants in…'
