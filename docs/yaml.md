@@ -77,6 +77,7 @@
 - [==codebeautify.org/yaml-validator==](https://codebeautify.org/yaml-validator)
 - [==jsonformatter.org/yaml-validator==](https://jsonformatter.org/yaml-validator)
 - [==yamlvalidator.dev: YAML Validator==](https://yamlvalidator.dev), [(chrome extension)](https://chromewebstore.google.com/detail/empty-title/gjgbohnlhijomhfiflapnlnmcpckgigg) - Online YAML validator, formatter and viewer with built-in Kubernetes JSON Schema validation. The Chrome extension also adds YAML code folding on GitHub.
+- [flashjson.dev: Kubernetes YAML Validator](https://flashjson.dev/k8s-yaml-validator) - Browser-based checker for common manifest mistakes: outdated apiVersion, selectors that don't match pod labels, invalid resource quantities and unquoted env values, plus warnings for unpinned images, missing requests or memory limits, and missing probes. Handles multi-document files. It does not validate against the full Kubernetes schema.
 
 ### Other YAML Tools. How to create Kubernetes YAML files
 
