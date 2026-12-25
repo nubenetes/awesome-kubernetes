@@ -20,7 +20,7 @@ search:
 </div>
 
 !!! abstract "Deep-Dive Topic Pages"
-    [AI Engineering Roadmap](ai-engineering.md) · [AI Agents & MCP](ai-agents-mcp.md) · [RAG, OKF & Knowledge](ai-rag-okf.md) · [MLOps & GPU Scheduling](mlops.md) · [Microsoft Azure](azure.md) · [AWS](aws.md) · [Google Cloud](GoogleCloudPlatform.md) · [Red Hat OpenShift](openshift.md) · [EU Sovereign Cloud Alternatives](eu-sovereign-cloud.md) · [Neoclouds & GPU AI Clouds](neoclouds.md)
+    [AI Engineering Roadmap](ai-engineering.md) · [Forward Deployed Engineering (FDE)](forward-deployed-engineering.md) · [AI Agents & MCP](ai-agents-mcp.md) · [RAG, OKF & Knowledge](ai-rag-okf.md) · [MLOps & GPU Scheduling](mlops.md) · [Microsoft Azure](azure.md) · [AWS](aws.md) · [Google Cloud](GoogleCloudPlatform.md) · [Red Hat OpenShift](openshift.md) · [EU Sovereign Cloud Alternatives](eu-sovereign-cloud.md) · [Neoclouds & GPU AI Clouds](neoclouds.md)
 
 ## Executive Summary and Strategic Blueprint
 
@@ -202,7 +202,7 @@ search:
   - **(2026)** [==kubernetes-sigs/kueue: Kubernetes-native Job Queueing==](https://github.com/kubernetes-sigs/kueue) <span class='md-tag md-tag--info'>⭐ 3.1k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-11-05'>🟢 2026-11</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> — Kueue manages resource quotas across tenant namespaces, supporting complex machine learning and AI orchestration flows. It acts as a cloud-native batch scheduling engine, optimizing utilization within strict resource envelopes.
 
 ---
-💡 **Explore Related:** [AI Engineering Roadmap](./ai-engineering.md) | [AI Engineering: Core AI & Models](./ai-eng-core-stack.md) | [AI Engineering: App Frameworks](./ai-eng-app-frameworks.md)
+💡 **Explore Related:** [AI Engineering Roadmap](./ai-engineering.md) | [Forward Deployed Engineering (FDE)](./forward-deployed-engineering.md) | [AI Engineering: Core AI & Models](./ai-eng-core-stack.md)
 
 🔗 **See Also:** [AWS](./aws.md) | [Azure](./azure.md)
 

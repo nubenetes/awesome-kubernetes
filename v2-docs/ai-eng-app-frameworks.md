@@ -111,7 +111,7 @@ REST APIs (`16.7%`) and TypeScript (`16.6%`) form the application contract betwe
   - **(2026)** [Qdrant Vector Database Documentation](https://qdrant.tech/documentation) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[RAG]</span> — High-performance Rust vector search engine supporting hybrid dense/sparse queries and payload filtering.
 
 ---
-💡 **Explore Related:** [AI Engineering Roadmap](./ai-engineering.md) | [AI Engineering: Core AI & Models](./ai-eng-core-stack.md) | [AI Engineering: Cloud & Kubernetes](./ai-eng-infra-cloud.md)
+💡 **Explore Related:** [AI Engineering Roadmap](./ai-engineering.md) | [Forward Deployed Engineering (FDE)](./forward-deployed-engineering.md) | [AI Engineering: Core AI & Models](./ai-eng-core-stack.md)
 
 🔗 **See Also:** [E-Learning](./elearning.md) | [AWS New Features](./aws-newfeatures.md)
 

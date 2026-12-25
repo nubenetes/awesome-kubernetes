@@ -98,10 +98,10 @@ ECOSYSTEM_PILLARS = [
             "ai-agents-mcp", "mlops", "ai", "ai-rag-okf", "ai-eng-infra-cloud",
             "ai-eng-prod-evals", "chatgpt", "enterprise-ai-platforms",
             "ai-eng-core-stack", "ai-eng-app-frameworks", "ai-engineering",
-            "AI and Future Operations",
+            "forward-deployed-engineering", "AI and Future Operations",
         ),
         "prefixes": ("ai-", "mlops", "llm-"),
-        "scope": "AI Agents and MCP, AI Engineering 2026 Roadmap, RAG and OKF, Enterprise AI Platforms, LLM Evals, AI Infra, MLOps",
+        "scope": "AI Agents and MCP, AI Engineering 2026 Roadmap, Forward Deployed Engineering (FDE), RAG and OKF, Enterprise AI Platforms, LLM Evals, AI Infra, MLOps",
     },
     {
         "name": "Infra as Code and Config Mgmt",

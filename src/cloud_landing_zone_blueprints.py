@@ -297,7 +297,7 @@ az storage account blob-service-properties update \\
 
 </center>
 
-*Cross-Linked Hubs: [Azure 3-Tier Security Checklist (IaaS / VMSS)](azure.md#architectural-blueprint-azure-3-tier-architecture-security-checklist) · [Shared Multi-Tenant AKS Platform](azure.md#architectural-blueprint-enterprise-shared-kubernetes-platforms-on-azure-aks) · [Azure AGC on AKS (Managed Gateway API)](kubernetes-networking.md#architectural-blueprint-azure-application-gateway-for-containers-agc-on-aks-managed-gateway-api-data-plane-vs-agic-and-in-cluster-proxies) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth) · [Zero Trust Security](zero-trust-security.md) · [Multi-Region Azure Terraform (`terraform-azure-devops`)](terraform.md#architectural-blueprint-multi-region-azure-terraform-and-azure-devops-simulated-stacks-dual-repo-lineage-and-azurerm-v4-modernization).*
+*Cross-Linked Hubs: [Azure 3-Tier Security Checklist (IaaS / VMSS)](azure.md#architectural-blueprint-azure-3-tier-architecture-security-checklist) · [Shared Multi-Tenant AKS Platform](azure.md#architectural-blueprint-enterprise-shared-kubernetes-platforms-on-azure-aks) · [Azure AGC on AKS (Managed Gateway API)](kubernetes-networking.md#architectural-blueprint-azure-application-gateway-for-containers-agc-on-aks-managed-gateway-api-data-plane-vs-agic-and-in-cluster-proxies) · [Forward Deployed Engineering (FDE)](forward-deployed-engineering.md#architectural-blueprint-forward-deployed-engineering-fde-and-ai-assisted-field-architecture-workflows) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth) · [Zero Trust Security](zero-trust-security.md) · [Multi-Region Azure Terraform (`terraform-azure-devops`)](terraform.md#architectural-blueprint-multi-region-azure-terraform-and-azure-devops-simulated-stacks-dual-repo-lineage-and-azurerm-v4-modernization).*
 """,
     "aws.md": """## Architectural Blueprint: AWS Landing Zones (Core vs. Platform)
 
@@ -2998,7 +2998,7 @@ Grounded in **[Javier Garzás's 8-step synthesis](https://www.javiergarzas.com/)
 
 </center>
 
-*Cross-Linked Nubenetes Hubs: [AI Engineering](ai-engineering.md) · [AI Agents and MCP](ai-agents-mcp.md) · [Production Evals](ai-eng-prod-evals.md) · [Developer Portals](developerportals.md) · [Terraform and IaC](terraform.md) · [Argo GitOps](argo.md) · [FinOps](finops.md) · [DevOps](devops.md).*
+*Cross-Linked Nubenetes Hubs: [AI Engineering](ai-engineering.md) · [Forward Deployed Engineering (FDE)](forward-deployed-engineering.md#architectural-blueprint-forward-deployed-engineering-fde-and-ai-assisted-field-architecture-workflows) · [AI Agents and MCP](ai-agents-mcp.md) · [Production Evals](ai-eng-prod-evals.md) · [Developer Portals](developerportals.md) · [Terraform and IaC](terraform.md) · [Argo GitOps](argo.md) · [FinOps](finops.md) · [DevOps](devops.md).*
 """,
     "kubernetes-security.md": """## Architectural Blueprint: Kubernetes Security in 9 Layers (Defense-in-Depth)
 
@@ -5115,5 +5115,71 @@ kubectl get pdb -A
 </center>
 
 *Official References &amp; Cross-Linked Hubs: **[Azure Resiliency Overview](https://learn.microsoft.com/en-us/azure/resiliency/resiliency-overview)** · **[About AZ Down Drills](https://learn.microsoft.com/en-us/azure/resiliency/availability-zone-down-drills-about)** · **[Define Drill](https://learn.microsoft.com/en-us/azure/resiliency/availability-zone-down-drill-define)** · **[IRM Pricing &amp; Usage Plans](https://learn.microsoft.com/en-us/azure/resiliency/infrastructure-resiliency-manager-pricing)** · **[Azure Reliability Testing](https://learn.microsoft.com/en-us/azure/well-architected/reliability/reliability-test)** · [Microsoft Azure](azure.md) · [Kubernetes Backup &amp; DR](kubernetes-backup-migrations.md) · [EU Cloud Resilience &amp; DORA](eu-cloud-resilience-sla.md) · [Kubernetes Troubleshooting](kubernetes-troubleshooting.md).*
+""",
+    "forward-deployed-engineering.md": """## Architectural Blueprint: Forward Deployed Engineering (FDE) and AI-Assisted Field Architecture Workflows
+
+!!! info "Close the Deployment Gap Between Raw Platform Capabilities and Messy Production Reality — With an Upstream Productization Loop"
+    A **[forward deployed engineer (FDE)](https://en.wikipedia.org/wiki/Forward_deployed_engineer)** — also called a forward-deployed software engineer — is a customer-facing engineer who embeds directly with a client to scope, customize, integrate, and ship a product into production. Popularized by **Palantir** starting around **2009**, the title has surged across frontier AI labs, cloud providers, and enterprise software teams closing the gap between raw model/platform capabilities and messy real-world environments. Below we pair the **4-stage embedded-to-upstream FDE operating model** with an honest evaluation of the open-source **[`roie9876/azure-fde`](https://github.com/roie9876/azure-fde)** (`MIT`, early-stage pilot) AI-assisted Azure architecture workbench.
+
+### Role Comparison: FDE vs. Core Engineering vs. Solutions Architecture
+
+| Dimension | Forward Deployed Engineer (`FDE`) | Core SWE / AI Engineer | Solutions Architect / Consultant |
+| :--- | :--- | :--- | :--- |
+| **Primary Location** | **Embedded inside the client environment** (data, cloud, SecOps constraints) | Central product lab / core engineering team | Pre-sales advisory or fixed-scope services engagement |
+| **Production Ownership** | **Scopes, customizes, integrates, and ships production code and IaC** | Owns core platform APIs, SDKs, agent harness, and multi-tenant SLOs | Reference diagrams, PoCs, or bespoke handoff deliverables |
+| **Upstream Feedback Loop** | **Mandatory**: feeds field friction, connectors, and guardrails back into the core product | Consumes field evidence and PRs to harden platform primitives | Rarely modifies the upstream product codebase |
+| **Primary Failure Mode** | **“Spent context locally”**: one-off customer hacks never productized upstream | Shipping abstract features disconnected from real enterprise friction | Permanent vendor “rental dependency” without internal capability |
+| **Key Outcome Metric** | **Time-to-Production + Upstream Reuse Ratio** | Platform reliability, latency, and multi-tenant adoption | Deals influenced or billable milestones delivered |
+
+### Applied Open-Source Reference: `roie9876/azure-fde` (`MIT`, Early-Stage Pilot)
+
+| Architecture Layer | Public Edition (Anonymous, Metered) | Enterprise Pilot (`Entra ID` + `Foundry IQ`) |
+| :--- | :--- | :--- |
+| **Access and Data Boundary** | Public Azure/AWS questions only — **never submit private data or secrets** | **`Entra ID` sign-in** with per-library reader permission checks on the gateway |
+| **Knowledge and Retrieval** | **13 design skills** + **6 FDE MCP tools** + **2 Microsoft Learn MCP tools** | Persistent **[Foundry IQ](https://learn.microsoft.com/en-us/azure/search/search-what-is-azure-search)** libraries in Azure AI Search; reconstructed public brief isolates private files |
+| **Runtime and Grounding** | **[Microsoft Foundry Hosted Agent](https://learn.microsoft.com/en-us/azure/foundry/agents/overview)** + **[Azure Retail Prices API](https://learn.microsoft.com/en-us/rest/api/cost-management/retail-prices/azure-retail-prices)** + **[AWS comparisons](https://learn.microsoft.com/en-us/azure/architecture/aws-professional/)** | Combined authorized evidence + Microsoft Learn passages; agent holds **zero direct Search/Storage access** |
+| **Outputs and Caps** | Cited answers, HTML reports, **editable Draw.io diagrams (`136` Azure icons)**; 5 full reviews/day cap | Exported HTML/Draw.io leave library access controls; treat as **trusted pilot, not production SLA** |
+
+```json
+{
+  "mcpServers": {
+    "fde-public": {
+      "url": "https://fde-mcp.example.com/mcp",
+      "tools": [
+        "list_design_skills",
+        "load_design_skill",
+        "search_official_sources",
+        "read_official_source",
+        "find_azure_billing_meters",
+        "check_azure_retail_prices"
+      ]
+    },
+    "microsoft-learn": {
+      "url": "https://learn.microsoft.com/api/mcp",
+      "tools": [
+        "microsoft_docs_search",
+        "microsoft_docs_fetch"
+      ]
+    }
+  }
+}
+```
+
+*What to Notice:* First, **a retrieved citation confirms the passage existed — not that the architecture recommendation is right**; always run human design review, security threat modeling, and automated evals (**[Promptfoo](https://www.promptfoo.dev/docs/intro/)**, **[Arize Phoenix](https://arize.com/docs/phoenix)**, **[OpenTelemetry GenAI](https://opentelemetry.io/docs/specs/semconv/gen-ai/)**) before committing IaC or cloud spend. Second, evaluate **[`roie9876/azure-fde`](https://github.com/roie9876/azure-fde)** candidly as an **emerging MIT-licensed pilot** (low star count, created Dec 2026, active commits) — strong architectural blueprint for dual-MCP grounding and public/private isolation, but not yet a battle-tested enterprise SLA product. Third, guard against the classic FDE anti-pattern: if field deployments yield only local glue scripts and nothing improves upstream, you have consulting debt rather than platform leverage.
+
+### Official Documentation and Open-Source References
+
+- **[Wikipedia: Forward Deployed Engineer](https://en.wikipedia.org/wiki/Forward_deployed_engineer)**, **[DoiT: Forward Deployed Engineer](https://www.doit.com/blog/forward-deployed-engineer)**, and **[OpenAI FDE Role Specification](https://openai.com/careers/forward-deployed-engineer-(fde)-sf-san-francisco/)**.
+- **[`roie9876/azure-fde` (`MIT`)](https://github.com/roie9876/azure-fde)**, **[`rpraharaj/forward-deployed-engineer` (`MIT`)](https://github.com/rpraharaj/forward-deployed-engineer)**, **[`techmahato/forward-deployed-engineer-roadmap`](https://github.com/techmahato/forward-deployed-engineer-roadmap)**, **[`bryanyzhu/agentic-ai-system-course` (`MIT`)](https://github.com/bryanyzhu/agentic-ai-system-course)**, and **[`humanlayer/12-factor-agents`](https://github.com/humanlayer/12-factor-agents)**.
+- **[Microsoft MCP Catalog (`microsoft/mcp`)](https://github.com/microsoft/mcp)**, **[Microsoft Learn MCP Server](https://learn.microsoft.com/en-us/training/support/mcp)**, **[Azure MCP Server](https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/overview)**, **[Microsoft Foundry Agents](https://learn.microsoft.com/en-us/azure/foundry/agents/overview)**, and **[Azure Well-Architected Framework](https://learn.microsoft.com/en-us/azure/well-architected/)**.
+- **[Anthropic: Building Effective Agents](https://www.anthropic.com/research/building-effective-agents)**, **[Context Engineering](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)**, **[Agent Skills (`SKILL.md`)](https://agentskills.io/)**, **[Model Context Protocol](https://modelcontextprotocol.io/introduction)**, and **[DORA 2025](https://dora.dev/research/2025/)**.
+
+<center markdown="1">
+
+[![Forward Deployed Engineering (FDE) and AI-Assisted Field Workflows by Nubenetes](/images/nubenetes_forward_deployed_engineering_fde_ai_agents.svg)](/images/nubenetes_forward_deployed_engineering_fde_ai_agents.svg)
+
+</center>
+
+*Cross-Linked Hubs: [AI Engineering Roadmap](ai-engineering.md) · [Post-Scrum and 3 Converging Roles (`AI-PM`, `AI Engineer`, `FDE`)](project-management-methodology.md#architectural-blueprint-post-scrum-methodologies-and-role-evolution-for-ai-agent-teams) · [AI Agents and MCP](ai-agents-mcp.md) · [AI RAG and OKF](ai-rag-okf.md) · [Enterprise AI Platforms](enterprise-ai-platforms.md) · [Microsoft Azure](azure.md).*
 """,
 }

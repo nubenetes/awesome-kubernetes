@@ -308,6 +308,7 @@ nav:
       - Production Evals and Observability: ai-eng-prod-evals.md
       - Cloud AI, Containers and Kubernetes: ai-eng-infra-cloud.md
     - Enterprise AI Platforms: enterprise-ai-platforms.md
+    - Forward Deployed Engineering (FDE): forward-deployed-engineering.md
     - Model Context Protocol (MCP) & AI Agents: ai-agents-mcp.md
     - AI Knowledge & Retrieval (RAG, OKF, GraphRAG): ai-rag-okf.md
     - AI: ai.md

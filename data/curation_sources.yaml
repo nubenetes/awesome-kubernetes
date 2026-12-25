@@ -351,6 +351,30 @@ sources:
       - "https://github.blog/feed/"
       - "https://github.blog/category/engineering/feed/"
 
+  - topic: "Forward Deployed Engineering & Field AI"
+    accounts:
+      - "PalantirTech"     # Forward Deployed Engineering origins
+      - "OpenAI"           # OpenAI FDE & enterprise deployments
+      - "AnthropicAI"      # Anthropic applied AI & agentic engineering
+      - "lennysan"         # Product & FDE role analyses
+      - "GergelyOrosz"     # The Pragmatic Engineer
+      - "martinfowler"     # Software architecture & FDE critique
+      - "Azure"            # Microsoft Foundry & Azure FDE tooling
+      - "doitintl"         # Cloud-native engineering & FDE analyses
+    feeds:
+      - "https://martinfowler.com/feed.atom"
+      - "https://newsletter.pragmaticengineer.com/feed"
+      - "https://www.lennysnewsletter.com/feed"
+      - "https://www.doit.com/blog/feed.xml"
+    github_repos_watch:
+      - "roie9876/azure-fde"
+      - "rpraharaj/forward-deployed-engineer"
+      - "techmahato/forward-deployed-engineer-roadmap"
+      - "bryanyzhu/agentic-ai-system-course"
+      - "humanlayer/12-factor-agents"
+      - "microsoft/mcp"
+      - "modelcontextprotocol/servers"
+
   - topic: "Data & Big Data"
     accounts:
       - "Databricks"

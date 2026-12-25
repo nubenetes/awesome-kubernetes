@@ -58,7 +58,7 @@ NUBENETES_CATEGORIES = [
     'eu-cloud-france', 'eu-cloud-germany', 'eu-cloud-iac-maturity', 'eu-cloud-italy',
     'eu-cloud-nordics', 'eu-cloud-resilience-sla', 'eu-cloud-spain',
     'eu-cloud-switzerland-dach', 'eu-cloud-uk', 'eu-cloud-workloads-stack',
-    'eu-sovereign-cloud', 'faq', 'finops', 'flux', 
+    'eu-sovereign-cloud', 'faq', 'finops', 'flux', 'forward-deployed-engineering',
     'freelancing', 'git', 'gitops', 
     'golang', 'grafana', 'helm', 'hr', 'iac', 'ibm_cloud', 'index', 'interview-questions', 
     'introduction', 'istio', 'java-and-java-performance-optimization', 'java_app_servers', 

@@ -55,7 +55,7 @@ class NewsDigestEngine:
             "yaml", "kubernetes-storage", "kubernetes-backup-migrations",
         ],
         "AI & Agents": [
-            "ai-engineering", "ai-eng-core-stack", "ai-eng-app-frameworks",
+            "ai-engineering", "forward-deployed-engineering", "ai-eng-core-stack", "ai-eng-app-frameworks",
             "ai-eng-infra-cloud", "ai-eng-prod-evals",
             "enterprise-ai-platforms", "ai-agents-mcp", "ai-rag-okf", "ai", "chatgpt",
         ],

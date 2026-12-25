@@ -1,0 +1,290 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">Forward Deployed Engineering (FDE) and AI-Assisted Field Workflows</title>
+  <desc id="desc">Architecture diagram explaining Forward Deployed Engineering (FDE) from Palantir 2009 origins to 2026 AI labs and cloud providers, showing the 4-stage embedded-to-upstream productization loop, role boundaries vs core SWE/AI Engineer and Solutions Architect, and an applied reference of the open-source MIT-licensed roie9876/azure-fde AI Agent Workbench with 13 design skills, 8 MCP tools, Microsoft Foundry Hosted Agent, Foundry IQ, Azure Retail Prices, AWS comparisons, and editable Draw.io diagrams.</desc>
+  <defs>
+    <style>
+      .font { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .h1 { font-size: 25px; font-weight: 800; fill: #F8FAFC; }
+      .sub { font-size: 12.8px; font-weight: 500; fill: #94A3B8; }
+      .sec-title { font-size: 14.5px; font-weight: 800; fill: #F1F5F9; letter-spacing: 0.35px; }
+      .box-title { font-size: 13.2px; font-weight: 700; fill: #F8FAFC; }
+      .body { font-size: 11.6px; font-weight: 500; fill: #CBD5E1; }
+      .muted { font-size: 10.6px; font-weight: 500; fill: #94A3B8; }
+      .pill { font-size: 10.4px; font-weight: 800; letter-spacing: 0.45px; }
+      .edge-lbl { font-size: 10.2px; font-weight: 700; }
+      .code { font-size: 10.8px; font-weight: 600; fill: #E2E8F0; }
+    </style>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1E293B"/>
+    </pattern>
+    <marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F59E0B"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#A78BFA"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1600" height="1120" fill="#090E1A" rx="16"/>
+  <rect width="1600" height="1120" fill="url(#dots)" rx="16" opacity="0.65"/>
+
+  <!-- Header Banner -->
+  <rect x="28" y="22" width="1544" height="84" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="38" width="102" height="52" rx="10" fill="#0E2942" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="95" y="61" text-anchor="middle" class="font" font-size="14" font-weight="900" fill="#7DD3FC">FDE</text>
+  <text x="95" y="79" text-anchor="middle" class="font" font-size="11.5" font-weight="800" fill="#34D399">AI</text>
+  <text x="164" y="57" class="font h1">Forward Deployed Engineering (FDE) and AI-Assisted Field Workflows</text>
+  <text x="164" y="83" class="font sub">Embedded Production Delivery (Palantir 2009 → 2026 AI Labs/Cloud) · Upstream Productization Loop · Open-Source Azure FDE Reference</text>
+  <rect x="1166" y="42" width="388" height="44" rx="10" fill="#132238" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="1360" y="68" text-anchor="middle" class="font pill" fill="#7DD3FC">FDE DISCIPLINE · MCP &amp; SKILLS · UPSTREAM LOOP</text>
+
+  <!-- LEFT PANEL: FDE Operating Model & Role Boundaries -->
+  <rect x="28" y="124" width="758" height="790" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="138" width="726" height="30" rx="6" fill="#132238"/>
+  <text x="60" y="158" class="font sec-title" fill="#BAE6FD">The FDE Operating Model: Embedded Delivery to Upstream Productization</text>
+
+  <!-- Definition strip -->
+  <rect x="46" y="182" width="722" height="60" rx="9" fill="#111C33" stroke="#38BDF8" stroke-width="1.3"/>
+  <text x="62" y="204" class="font body" fill="#E0F2FE" font-weight="700">Customer-facing engineer embedded directly with a client to scope, customize, integrate, and ship</text>
+  <text x="62" y="224" class="font body" fill="#E0F2FE" font-weight="700">a product into production — popularized by Palantir (~2009) and surging across AI labs and clouds.</text>
+
+  <!-- 4-Stage Embedded-to-Upstream Loop (2x2 Grid with Clean Arrows) -->
+  <!-- Stage 1 -->
+  <rect x="46" y="264" width="336" height="128" rx="10" fill="#111C33" stroke="#38BDF8" stroke-width="1.6"/>
+  <rect x="62" y="278" width="132" height="22" rx="5" fill="#0B2239" stroke="#38BDF8"/>
+  <text x="128" y="293" text-anchor="middle" class="font pill" fill="#7DD3FC">1 · EMBED &amp; SCOPE</text>
+  <text x="62" y="322" class="font box-title">Close the Deployment Gap</text>
+  <text x="62" y="344" class="font muted">• Co-locate inside client cloud, data &amp; SecOps rules</text>
+  <text x="62" y="362" class="font muted">• Map legacy constraints &amp; compliance boundaries</text>
+  <text x="62" y="380" class="font muted">• Convert ambiguous pain into shippable specs</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="382" y1="328" x2="426" y2="328" stroke="#38BDF8" stroke-width="2.2" marker-end="url(#arr-cyan)"/>
+
+  <!-- Stage 2 -->
+  <rect x="432" y="264" width="336" height="128" rx="10" fill="#111C33" stroke="#34D399" stroke-width="1.6"/>
+  <rect x="448" y="278" width="174" height="22" rx="5" fill="#0B2922" stroke="#34D399"/>
+  <text x="535" y="293" text-anchor="middle" class="font pill" fill="#6EE7B7">2 · CUSTOMIZE &amp; INTEGRATE</text>
+  <text x="448" y="322" class="font box-title">Write Production Code &amp; IaC</text>
+  <text x="448" y="344" class="font muted">• Ship Bicep/Terraform, APIs &amp; MCP connectors</text>
+  <text x="448" y="362" class="font muted">• Build hybrid RAG, agent harnesses &amp; RBAC</text>
+  <text x="448" y="380" class="font muted">• Integrate real enterprise auth (Entra / OIDC)</text>
+
+  <!-- Arrow 2 -> 3 (down) -->
+  <line x1="600" y1="392" x2="600" y2="432" stroke="#34D399" stroke-width="2.2" marker-end="url(#arr-green)"/>
+
+  <!-- Stage 3 -->
+  <rect x="432" y="438" width="336" height="128" rx="10" fill="#111C33" stroke="#F59E0B" stroke-width="1.6"/>
+  <rect x="448" y="452" width="136" height="22" rx="5" fill="#2B1A0D" stroke="#F59E0B"/>
+  <text x="516" y="467" text-anchor="middle" class="font pill" fill="#FCD34D">3 · SHIP &amp; PROVE</text>
+  <text x="448" y="496" class="font box-title">Verify Reliability in Prod</text>
+  <text x="448" y="518" class="font muted">• Gate releases with Promptfoo / DeepEval suites</text>
+  <text x="448" y="536" class="font muted">• Attach OTel GenAI traces, FinOps &amp; guardrails</text>
+  <text x="448" y="554" class="font muted">• Hand over runbooks &amp; measurable SLO evidence</text>
+
+  <!-- Arrow 3 -> 4 (left) -->
+  <line x1="432" y1="502" x2="388" y2="502" stroke="#F59E0B" stroke-width="2.2" marker-end="url(#arr-amber)"/>
+
+  <!-- Stage 4 -->
+  <rect x="46" y="438" width="336" height="128" rx="10" fill="#23123D" stroke="#A78BFA" stroke-width="1.8"/>
+  <rect x="62" y="452" width="182" height="22" rx="5" fill="#15132B" stroke="#A78BFA"/>
+  <text x="153" y="467" text-anchor="middle" class="font pill" fill="#DDD6FE">4 · PRODUCTIZE UPSTREAM</text>
+  <text x="62" y="496" class="font box-title" fill="#EDE9FE">Feed Field Truth to Core</text>
+  <text x="62" y="518" class="font body" fill="#C4B5FD">• Extract reusable SDKs, templates &amp; skills</text>
+  <text x="62" y="536" class="font body" fill="#C4B5FD">• Upstream bug fixes, guardrails &amp; MCP tools</text>
+  <text x="62" y="554" class="font muted" fill="#DDD6FE">• Prevents “context spent locally” anti-pattern</text>
+
+  <!-- Return Arrow 4 -> 1 (up) -->
+  <line x1="214" y1="438" x2="214" y2="398" stroke="#A78BFA" stroke-width="2.2" marker-end="url(#arr-purple)"/>
+  <rect x="116" y="406" width="196" height="20" rx="10" fill="#15132B" stroke="#A78BFA" stroke-width="1"/>
+  <text x="214" y="420" text-anchor="middle" class="font edge-lbl" fill="#DDD6FE">Stronger core platform loop</text>
+
+  <!-- Core Platform Feedback Bar -->
+  <rect x="46" y="582" width="722" height="36" rx="8" fill="#15132B" stroke="#8B5CF6" stroke-width="1.2"/>
+  <text x="407" y="604" text-anchor="middle" class="font edge-lbl" fill="#DDD6FE">Core Test of a Real FDE: Did field deployments improve the upstream platform for the NEXT customer?</text>
+
+  <!-- Role Comparison Sub-header -->
+  <text x="48" y="646" class="font sec-title" fill="#BAE6FD">Role Boundaries: FDE vs. Core Engineering vs. Solutions Architecture</text>
+
+  <!-- Role Card 1: FDE -->
+  <rect x="46" y="660" width="230" height="234" rx="10" fill="#0B2239" stroke="#38BDF8" stroke-width="1.6"/>
+  <rect x="60" y="674" width="144" height="20" rx="5" fill="#132238" stroke="#38BDF8"/>
+  <text x="132" y="688" text-anchor="middle" class="font pill" fill="#7DD3FC">FDE (EMBEDDED)</text>
+  <text x="60" y="714" class="font box-title">Forward Deployed Eng</text>
+  <text x="60" y="736" class="font muted">• Embedded with client team</text>
+  <text x="60" y="756" class="font muted">• Writes prod code &amp; IaC</text>
+  <text x="60" y="776" class="font muted">• Owns live integration</text>
+  <text x="60" y="796" class="font muted">• Ships evals &amp; runbooks</text>
+  <text x="60" y="816" class="font body" fill="#6EE7B7">• Upstreams platform fixes</text>
+  <rect x="60" y="838" width="202" height="40" rx="6" fill="#0F172A" stroke="#1E3A5F"/>
+  <text x="161" y="855" text-anchor="middle" class="font muted" fill="#7DD3FC">Metric: Time-to-Prod +</text>
+  <text x="161" y="870" text-anchor="middle" class="font muted" fill="#7DD3FC">Upstream Reuse Ratio</text>
+
+  <!-- Role Card 2: Core SWE / AI Eng -->
+  <rect x="292" y="660" width="230" height="234" rx="10" fill="#111C33" stroke="#34D399" stroke-width="1.5"/>
+  <rect x="306" y="674" width="144" height="20" rx="5" fill="#0B2922" stroke="#34D399"/>
+  <text x="378" y="688" text-anchor="middle" class="font pill" fill="#6EE7B7">CORE PRODUCT</text>
+  <text x="306" y="714" class="font box-title">Core SWE / AI Engineer</text>
+  <text x="306" y="736" class="font muted">• Central product/lab team</text>
+  <text x="306" y="756" class="font muted">• Builds platform primitives</text>
+  <text x="306" y="776" class="font muted">• Owns APIs, SDKs, harness</text>
+  <text x="306" y="796" class="font muted">• Multi-tenant scale &amp; SLOs</text>
+  <text x="306" y="816" class="font body" fill="#CBD5E1">• Merges FDE PRs upstream</text>
+  <rect x="306" y="838" width="202" height="40" rx="6" fill="#0F172A" stroke="#065F46"/>
+  <text x="407" y="855" text-anchor="middle" class="font muted" fill="#6EE7B7">Metric: Platform Reliability</text>
+  <text x="407" y="870" text-anchor="middle" class="font muted" fill="#6EE7B7">&amp; Feature Adoption</text>
+
+  <!-- Role Card 3: SA / Consultant -->
+  <rect x="538" y="660" width="230" height="234" rx="10" fill="#111C33" stroke="#64748B" stroke-width="1.5"/>
+  <rect x="552" y="674" width="154" height="20" rx="5" fill="#1E293B" stroke="#94A3B8"/>
+  <text x="629" y="688" text-anchor="middle" class="font pill" fill="#CBD5E1">ADVISORY / SERVICES</text>
+  <text x="552" y="714" class="font box-title">Solutions Arch / Consult</text>
+  <text x="552" y="736" class="font muted">• Pre-sales or project-scoped</text>
+  <text x="552" y="756" class="font muted">• Reference diagrams &amp; PoCs</text>
+  <text x="552" y="776" class="font muted">• Bespoke client handoff</text>
+  <text x="552" y="796" class="font muted">• Limited prod ownership</text>
+  <text x="552" y="816" class="font body" fill="#FDE68A">• Rarely changes core product</text>
+  <rect x="552" y="838" width="202" height="40" rx="6" fill="#0F172A" stroke="#334155"/>
+  <text x="653" y="855" text-anchor="middle" class="font muted" fill="#CBD5E1">Metric: Deals Influenced /</text>
+  <text x="653" y="870" text-anchor="middle" class="font muted" fill="#CBD5E1">Billable Milestones</text>
+
+  <!-- RIGHT PANEL: Applied OSS Reference — roie9876/azure-fde -->
+  <rect x="806" y="124" width="766" height="790" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="822" y="138" width="734" height="30" rx="6" fill="#1E1B4B"/>
+  <text x="838" y="158" class="font sec-title" fill="#C7D2FE">Applied OSS Reference: Azure FDE AI Agent Workbench (roie9876/azure-fde)</text>
+
+  <!-- MVQ Honesty Banner -->
+  <rect x="824" y="182" width="730" height="42" rx="8" fill="#2B1A0D" stroke="#F59E0B" stroke-width="1.4"/>
+  <text x="1189" y="207" text-anchor="middle" class="font pill" fill="#FCD34D">EMERGING OSS REFERENCE (MIT · EARLY-STAGE PILOT) — CITATION != CORRECTNESS PROOF</text>
+
+  <!-- Left Column Inside Right Panel: Inputs & Tooling -->
+  <rect x="824" y="246" width="224" height="90" rx="9" fill="#111C33" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="840" y="272" class="font box-title" fill="#7DD3FC">13 Design Skills</text>
+  <text x="840" y="294" class="font muted">Structured Azure design</text>
+  <text x="840" y="312" class="font muted">patterns loaded on demand</text>
+
+  <rect x="824" y="356" width="224" height="106" rx="9" fill="#111C33" stroke="#34D399" stroke-width="1.5"/>
+  <text x="840" y="382" class="font box-title" fill="#6EE7B7">MCP &amp; 8 Tools</text>
+  <text x="840" y="404" class="font muted">• 6 FDE MCP tools (skills,</text>
+  <text x="848" y="421" class="font muted">official docs, billing/prices)</text>
+  <text x="840" y="440" class="font muted">• 2 Microsoft Learn MCP</text>
+
+  <rect x="824" y="482" width="224" height="90" rx="9" fill="#111C33" stroke="#818CF8" stroke-width="1.5"/>
+  <text x="840" y="508" class="font box-title" fill="#C7D2FE">Microsoft Foundry</text>
+  <text x="840" y="530" class="font muted">Hosted Agent runtime +</text>
+  <text x="840" y="548" class="font muted">Content Understanding PDF</text>
+
+  <!-- Center Node: FDE Agent Orchestrator -->
+  <rect x="1084" y="328" width="206" height="162" rx="12" fill="#132238" stroke="#38BDF8" stroke-width="2"/>
+  <text x="1187" y="362" text-anchor="middle" class="font pill" fill="#7DD3FC">ORCHESTRATOR</text>
+  <text x="1187" y="388" text-anchor="middle" class="font box-title">Azure FDE Agent</text>
+  <text x="1187" y="412" text-anchor="middle" class="font muted">Python 3.12 · Bicep IaC</text>
+  <text x="1187" y="432" text-anchor="middle" class="font muted">Adaptive depth (short /</text>
+  <text x="1187" y="449" text-anchor="middle" class="font muted">standard / full review)</text>
+  <text x="1187" y="472" text-anchor="middle" class="mono muted" font-size="9.6" fill="#34D399">Citation validation gate</text>
+
+  <!-- Arrows Inputs -> Center -->
+  <line x1="1048" y1="291" x2="1080" y2="365" stroke="#38BDF8" stroke-width="1.8" marker-end="url(#arr-cyan)"/>
+  <line x1="1048" y1="409" x2="1080" y2="409" stroke="#34D399" stroke-width="2" marker-end="url(#arr-green)"/>
+  <line x1="1048" y1="527" x2="1080" y2="452" stroke="#A78BFA" stroke-width="1.8" marker-end="url(#arr-purple)"/>
+
+  <!-- Right Column Inside Right Panel: Grounding & Outputs -->
+  <rect x="1328" y="246" width="226" height="74" rx="9" fill="#111C33" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="1344" y="272" class="font box-title" fill="#FDE68A">Microsoft Learn</text>
+  <text x="1344" y="294" class="font muted">Retrieved passage citations</text>
+  <text x="1344" y="310" class="font muted">only (no fabricated URLs)</text>
+
+  <rect x="1328" y="336" width="226" height="74" rx="9" fill="#111C33" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="1344" y="362" class="font box-title" fill="#FDE68A">Azure Retail Prices</text>
+  <text x="1344" y="384" class="font muted">Billing meter lookup &amp;</text>
+  <text x="1344" y="400" class="font muted">cost estimate grounding</text>
+
+  <rect x="1328" y="426" width="226" height="74" rx="9" fill="#111C33" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="1344" y="452" class="font box-title" fill="#FDE68A">AWS Comparisons</text>
+  <text x="1344" y="474" class="font muted">Official AWS doc cross-map</text>
+  <text x="1344" y="490" class="font muted">for migration assessments</text>
+
+  <rect x="1328" y="516" width="226" height="74" rx="9" fill="#0B2922" stroke="#34D399" stroke-width="1.5"/>
+  <text x="1344" y="542" class="font box-title" fill="#6EE7B7">Editable Diagrams</text>
+  <text x="1344" y="564" class="font muted">136 Azure icons · Draw.io</text>
+  <text x="1344" y="580" class="font muted">&amp; HTML report export</text>
+
+  <!-- Arrows Center -> Outputs -->
+  <line x1="1290" y1="365" x2="1324" y2="283" stroke="#F59E0B" stroke-width="1.8" marker-end="url(#arr-amber)"/>
+  <line x1="1290" y1="395" x2="1324" y2="373" stroke="#F59E0B" stroke-width="1.8" marker-end="url(#arr-amber)"/>
+  <line x1="1290" y1="425" x2="1324" y2="463" stroke="#F59E0B" stroke-width="1.8" marker-end="url(#arr-amber)"/>
+  <line x1="1290" y1="455" x2="1324" y2="553" stroke="#34D399" stroke-width="1.8" marker-end="url(#arr-green)"/>
+
+  <!-- Dual Isolation Boundary Box -->
+  <rect x="824" y="616" width="730" height="278" rx="11" fill="#0B1324" stroke="#64748B" stroke-width="1.5"/>
+  <rect x="840" y="605" width="276" height="22" rx="5" fill="#1E293B" stroke="#94A3B8"/>
+  <text x="978" y="620" text-anchor="middle" class="font pill" fill="#E2E8F0">DUAL DEPLOYMENT ISOLATION BOUNDARY</text>
+
+  <!-- Public Edition Card -->
+  <rect x="842" y="644" width="336" height="232" rx="10" fill="#111C33" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="858" y="658" width="166" height="22" rx="5" fill="#2B1A0D" stroke="#F59E0B"/>
+  <text x="941" y="673" text-anchor="middle" class="font pill" fill="#FCD34D">PUBLIC EDITION</text>
+  <text x="858" y="702" class="font box-title">Anonymous · Metered App</text>
+  <text x="858" y="726" class="font muted">• Public Azure &amp; AWS wording only</text>
+  <text x="858" y="746" class="font muted">• Temporary attachments (no library)</text>
+  <text x="858" y="766" class="font muted">• Public Learn + Retail Prices MCP</text>
+  <text x="858" y="786" class="font muted">• Full design reviews capped (5/day)</text>
+  <rect x="858" y="810" width="304" height="48" rx="6" fill="#3B1328" stroke="#F472B6"/>
+  <text x="1010" y="831" text-anchor="middle" class="font pill" fill="#F9A8D4">SECURITY GUARDRAIL</text>
+  <text x="1010" y="848" text-anchor="middle" class="font muted" fill="#FBCFE8">Never send private docs or secrets here</text>
+
+  <!-- Enterprise Pilot Card -->
+  <rect x="1200" y="644" width="336" height="232" rx="10" fill="#0B2922" stroke="#34D399" stroke-width="1.6"/>
+  <rect x="1216" y="658" width="174" height="22" rx="5" fill="#132238" stroke="#34D399"/>
+  <text x="1303" y="673" text-anchor="middle" class="font pill" fill="#6EE7B7">ENTERPRISE PILOT</text>
+  <text x="1216" y="702" class="font box-title">Entra ID RBAC + Foundry IQ</text>
+  <text x="1216" y="726" class="font muted">• Persistent Azure AI Search libraries</text>
+  <text x="1216" y="746" class="font muted">• Gateway checks reader permissions</text>
+  <text x="1216" y="766" class="font muted">• Reconstructs public brief before</text>
+  <text x="1224" y="784" class="font muted">invoking external research agent</text>
+  <rect x="1216" y="810" width="304" height="48" rx="6" fill="#0F172A" stroke="#10B981"/>
+  <text x="1368" y="831" text-anchor="middle" class="font pill" fill="#6EE7B7">PILOT ISOLATION MODEL</text>
+  <text x="1368" y="848" text-anchor="middle" class="font muted" fill="#A7F3D0">Agent has zero Search/Storage access</text>
+
+  <!-- BOTTOM 4-COLUMN GUARDRAILS STRIP -->
+  <rect x="28" y="932" width="1544" height="164" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
+
+  <rect x="46" y="948" width="360" height="132" rx="9" fill="#111C33" stroke="#10B981" stroke-width="1.4"/>
+  <text x="64" y="974" class="font pill" fill="#34D399">WHEN FDE WORKS BEST</text>
+  <text x="64" y="998" class="font body">• High-friction enterprise cloud/AI rollouts</text>
+  <text x="64" y="1019" class="font body">• Closing raw model-to-prod deployment gap</text>
+  <text x="64" y="1040" class="font body">• Fast discovery feeding core SDK roadmap</text>
+  <text x="64" y="1061" class="font muted">• Security-constrained or regulated domains</text>
+
+  <rect x="428" y="948" width="360" height="132" rx="9" fill="#111C33" stroke="#F472B6" stroke-width="1.4"/>
+  <text x="446" y="974" class="font pill" fill="#F9A8D4">ANTI-PATTERNS TO AVOID</text>
+  <text x="446" y="998" class="font body">• One-off local hacks never upstreamed</text>
+  <text x="446" y="1019" class="font body">• Permanent vendor “rental dependency”</text>
+  <text x="446" y="1040" class="font body">• Confusing citations with architectural truth</text>
+  <text x="446" y="1061" class="font muted">• Skipping human review on IaC/security</text>
+
+  <rect x="810" y="948" width="360" height="132" rx="9" fill="#111C33" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="828" y="974" class="font pill" fill="#7DD3FC">PRODUCTION FDE AI STACK</text>
+  <text x="828" y="998" class="font body">• MCP tool servers + reusable SKILL.md</text>
+  <text x="828" y="1019" class="font body">• Hybrid RAG / Foundry IQ + doc ACLs</text>
+  <text x="828" y="1040" class="font body">• Promptfoo / Arize Phoenix + OTel GenAI</text>
+  <text x="828" y="1061" class="font muted">• Bicep / Terraform / GitOps delivery</text>
+
+  <rect x="1192" y="948" width="362" height="132" rx="9" fill="#111C33" stroke="#F59E0B" stroke-width="1.4"/>
+  <text x="1210" y="974" class="font pill" fill="#FCD34D">ENTERPRISE GOVERNANCE</text>
+  <text x="1210" y="998" class="font body">• Enforce Entra / OIDC RBAC per library</text>
+  <text x="1210" y="1019" class="font body">• Isolate public research from private docs</text>
+  <text x="1210" y="1040" class="font body">• Require human sign-off on final designs</text>
+  <text x="1210" y="1061" class="font muted">• Treat azure-fde as trusted pilot, not prod SLA</text>
+
+  <!-- Footer -->
+  <text x="800" y="1111" text-anchor="middle" class="font muted" font-size="10.5">Nubenetes Visual Architecture Blueprint · Placeholder Endpoints Only (example.com) · Sources: Wikipedia, DoiT, OpenAI, Anthropic, Microsoft Learn, roie9876/azure-fde (MIT)</text>
+</svg>
