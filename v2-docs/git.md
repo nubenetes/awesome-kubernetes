@@ -15,8 +15,79 @@ search:
 # Git and Patterns for Managing Source Code Branches. Merge BOTs
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Architectural Foundations</span><span class="v2-intel-chip"><strong>364</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>28</strong> Fresh (2025–2026)</span><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 364 Links ↓</a><a class="v2-intel-v1" href="/v1/git/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Architectural Foundations</span><span class="v2-intel-chip"><strong>364</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>28</strong> Fresh (2025–2026)</span><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-human-in-the-loop-pr-review-with-github-copilot-cli-agents-review-first-humans-verify-last">📐 1 Blueprint ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 364 Links ↓</a><a class="v2-intel-v1" href="/v1/git/">📚 V1 Archive ↗</a></div>
 </div>
+
+## Architectural Blueprint: Human-in-the-Loop PR Review With GitHub Copilot CLI (Agents Review First, Humans Verify Last)
+
+!!! info "Clear Your PR Backlog Fast — Without Ever Outsourcing Final Runtime Verification"
+    When pull requests pile up (for example, a UI bug where the navigation menu keeps highlighting the same tab), **[GitHub Copilot CLI](https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-cli)** lets engineers run a rapid terminal-native first-pass review, mount the PR branch locally (`gh pr checkout`), inspect the live interactive behavior themselves, and merge straight from the terminal once GitHub control-plane checks pass. **Core rule: agents review first, but the final behavioral verification and merge approval always belong to the human.** To formalize how developers supervise SDLC agents end to end, complete Microsoft Learn's official ~40-minute module: **[Foundations of Agentic AI in GitHub (EN)](https://learn.microsoft.com/en-us/training/modules/foundations-agentic-ai/)** · **[Fundamentos de la IA Agéntica en GitHub (ES)](https://learn.microsoft.com/es-es/training/modules/foundations-agentic-ai/)**.
+
+### The 5-Stage Agent-First, Human-Last Terminal PR Loop
+
+| Stage | Owner | Action and Terminal Command | Why It Matters |
+| :--- | :--- | :--- | :--- |
+| **01. PR Triage and Diff** | Engineer + `gh` CLI | `gh pr list` · `gh pr diff 42` | Surfaces scope, touched files, and failing checks without switching browser tabs |
+| **02. Copilot CLI First Pass** | AI Agent (`Copilot CLI`) | Review diff against `.github/copilot-instructions.md` and `AGENTS.md` | Catches missing null checks, lint issues, security smells, and test gaps in seconds |
+| **03. Local Branch Checkout** | AI Agent + `gh` CLI | `gh pr checkout 42` + start local app &amp; unit tests | Removes repetitive setup friction so the reviewer lands straight on a running branch |
+| **04. Human Runtime Verify** | **Human (Mandatory)** | Click live UI (confirm active menu tab switches), check console &amp; edge cases | Static "LGTM" misses CSS/JS state regressions, focus traps, and subtle business intent |
+| **05. Gated Terminal Merge** | GitHub Control Plane | `gh pr merge 42 --squash --delete-branch` | Enforces **[Rulesets](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets)**, **[`CODEOWNERS`](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners)**, and required CI checks with full audit provenance |
+
+### Review Operating Models Compared
+
+| Operating Model | PR Lead Time | Regression Risk | Primary Failure Mode | Recommendation |
+| :--- | :--- | :--- | :--- | :--- |
+| **Manual-Only PR Queue** | Slow (queue buildup) | Low–Medium | Reviewer fatigue and context-switching drag across sprints | Baseline only for tiny teams |
+| **Blind Agent Auto-Merge** | Very fast | **High** | Approving syntactically clean diffs with broken UI/UX state or intent bugs | **Anti-pattern — avoid** |
+| **Agent-First + Human-Last** | **Fast &amp; consistent** | **Low** | Requires explicit repo instructions, local smoke discipline, and Rulesets | **Recommended production default** |
+
+### Practical Terminal Runbook (`bash` — Placeholders Only)
+
+```bash
+# 1. Triage open PRs and inspect the diff for PR #42 (e.g., active nav-tab highlight bug)
+gh pr list --repo org-example/web-app-example
+gh pr diff 42
+
+# 2. Ask GitHub Copilot CLI for a first-pass review grounded in repo rules
+copilot -p "Review PR #42 diff against .github/copilot-instructions.md and list risks, missing tests, and runtime checks."
+
+# 3. Mount the PR branch locally, run automated checks, and start the dev server
+gh pr checkout 42
+npm test && npm run dev
+
+# 4. Human verifies the live fix in the browser (active tab highlight changes cleanly)
+# 5. Merge from the terminal once CI checks and GitHub Rulesets are green
+gh pr merge 42 --squash --delete-branch
+```
+
+### Minimal `.github/copilot-instructions.md` Review Contract
+
+```markdown
+## Pull Request Review Checklist
+- Summarize changed files, user-facing impact, and any breaking API/UI behavior.
+- Flag security smells (unvalidated input, hardcoded secrets, overly broad permissions).
+- Check for missing unit or regression tests covering the reported bug.
+- For any UI, routing, CSS, or stateful change, explicitly list manual runtime verification
+  steps for the human reviewer before approving or merging.
+```
+
+*What to Notice (Agent Supervision Pitfalls and Guardrails):*
+
+1. **Never Trust a Static "LGTM" on UI or Stateful Behavior**: LLMs routinely approve clean-looking diffs that still leave an active menu tab stuck, break keyboard focus, or fail edge-case routing. Boot the checked-out PR branch locally (`gh pr checkout <N>`) or verify an ephemeral preview before merging.
+2. **Keep GitHub as the Non-Bypassable Control Plane**: Pair terminal-native reviews with **[Repository Rulesets](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets)**, **[`CODEOWNERS`](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners)**, required CI checks, and non-self-approval rules so neither humans nor agents bypass governance.
+3. **Codify Team Standards in Repo Instructions**: Without **[`.github/copilot-instructions.md`](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/add-custom-instructions/add-repository-instructions)** and `AGENTS.md`, Copilot CLI reviews against generic defaults instead of your actual architecture, test suite, and security rules.
+4. **Train Engineers to Supervise Agents (`~40 min`)**: Microsoft Learn's **[Foundations of Agentic AI in GitHub](https://learn.microsoft.com/en-us/training/modules/foundations-agentic-ai/)** ([ES](https://learn.microsoft.com/es-es/training/modules/foundations-agentic-ai/)) covers the shift from only writing code to guiding, reviewing, and validating autonomous SDLC agents with GitHub as the system of record.
+
+<center markdown="1">
+
+[![Agent-First, Human-Last PR Review With GitHub Copilot CLI and GitHub Control Plane by Nubenetes](/images/nubenetes_github_copilot_cli_pr_review_human_in_the_loop.svg)](/images/nubenetes_github_copilot_cli_pr_review_human_in_the_loop.svg)
+
+</center>
+
+*Official References (HTTP-200 Verified Training and Documentation):* **[Microsoft Learn (~40 min) — Foundations of Agentic AI in GitHub (EN)](https://learn.microsoft.com/en-us/training/modules/foundations-agentic-ai/)** · **[Fundamentos de la IA Agéntica en GitHub (ES)](https://learn.microsoft.com/es-es/training/modules/foundations-agentic-ai/)** · [GitHub Copilot CLI Concepts](https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-cli) · [Use GitHub Copilot CLI](https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/overview) · [Copilot Code Review](https://docs.github.com/en/copilot/how-tos/use-copilot-agents/use-code-review) · [Copilot on GitHub](https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github) · [Repository Custom Instructions](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/add-custom-instructions/add-repository-instructions) · [`gh pr checkout`](https://cli.github.com/manual/gh_pr_checkout) · [`gh pr diff`](https://cli.github.com/manual/gh_pr_diff) · [`gh pr merge`](https://cli.github.com/manual/gh_pr_merge) · [GitHub Rulesets](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets) · [`CODEOWNERS`](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners) · [GitHub Copilot](https://github.com/features/copilot).
+
+*Cross-Linked Hubs:* [Post-Scrum Methodologies and AI Software Factories (Human Verification Bottleneck)](project-management-methodology.md#architectural-blueprint-post-scrum-methodologies-and-role-evolution-for-ai-agent-teams) · [GitHub Copilot App With Azure DevOps Repos Governance](cicd.md#architectural-blueprint-github-copilot-app-with-azure-devops-repos-agent-merge-governance-and-branch-policy-guardrails) · [AI Agent Harness Architecture (Model Plus Harness)](ai-agents-mcp.md#architectural-blueprint-ai-agent-harness-architecture-model-plus-harness-on-microsoft-agent-framework-foundry-and-aks).
+
 
 
 ## Essential Picks

@@ -1,0 +1,269 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">Agent-First, Human-Last PR Review With GitHub Copilot CLI and GitHub Control Plane</title>
+  <desc id="desc">Original dark-slate Nubenetes reference architecture diagram illustrating the 5-stage terminal-native PR review loop with GitHub Copilot CLI (triage and diff, AI first-pass review, local branch checkout, mandatory human runtime verification, and gated terminal merge), why agents excel at first-pass review while humans must verify interactive behavior last, the 4-layer GitHub system-of-record supervision model (instructions, scoped CLI approvals, runtime verification, and Rulesets plus CODEOWNERS), operating models comparison, and the featured 40-minute Microsoft Learn module Foundations of Agentic AI in GitHub.</desc>
+  <defs>
+    <style>
+      .font { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .h1 { font-size: 20.6px; font-weight: 800; fill: #F8FAFC; }
+      .sub { font-size: 11.7px; font-weight: 500; fill: #94A3B8; }
+      .sec-title { font-size: 13.4px; font-weight: 800; fill: #F1F5F9; letter-spacing: 0.35px; }
+      .box-title { font-size: 12.6px; font-weight: 800; fill: #F8FAFC; }
+      .box-sub { font-size: 10.3px; font-weight: 700; }
+      .body { font-size: 10.6px; font-weight: 500; fill: #CBD5E1; }
+      .body-sm { font-size: 10.1px; font-weight: 500; fill: #CBD5E1; }
+      .muted { font-size: 9.8px; font-weight: 500; fill: #94A3B8; }
+      .pill { font-size: 9.7px; font-weight: 800; letter-spacing: 0.45px; }
+      .metric { font-size: 10.4px; font-weight: 700; }
+      .code { font-size: 9.8px; font-weight: 600; fill: #E2E8F0; }
+    </style>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1E293B"/>
+    </pattern>
+    <linearGradient id="hdr-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E1B4B"/>
+      <stop offset="55%" stop-color="#11192E"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arr-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#818CF8"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F59E0B"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1600" height="1120" fill="#090E1A" rx="16"/>
+  <rect width="1600" height="1120" fill="url(#dots)" rx="16" opacity="0.65"/>
+
+  <!-- Header Banner (y=18..94) -->
+  <rect x="28" y="18" width="1544" height="76" rx="12" fill="url(#hdr-bg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="30" width="106" height="52" rx="10" fill="#1E1B4B" stroke="#818CF8" stroke-width="1.5"/>
+  <text x="97" y="53" text-anchor="middle" class="font" font-size="13" font-weight="900" fill="#C7D2FE">COPILOT</text>
+  <text x="97" y="71" text-anchor="middle" class="font" font-size="11" font-weight="800" fill="#34D399">CLI · PR</text>
+  <text x="166" y="51" class="font h1">Agent-First, Human-Last PR Review With GitHub Copilot CLI &amp; GitHub Control Plane</text>
+  <text x="166" y="75" class="font sub">Terminal-Native Triage · Local Branch Verification · Rulesets &amp; CODEOWNERS · Microsoft Learn (~40 min): Foundations of Agentic AI in GitHub</text>
+  <rect x="1198" y="36" width="358" height="40" rx="10" fill="#132238" stroke="#F59E0B" stroke-width="1.4"/>
+  <text x="1377" y="60" text-anchor="middle" class="font pill" fill="#FDE68A">AGENTS REVIEW FIRST · HUMANS VERIFY LAST</text>
+
+  <!-- ==================== BAND 1: 5-STAGE TERMINAL PR LOOP (y=108..336) ==================== -->
+  <rect x="28" y="108" width="1544" height="228" rx="12" fill="#0F172A" fill-opacity="0.96" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="116" width="1512" height="26" rx="6" fill="#132238"/>
+  <text x="58" y="133" class="font sec-title" fill="#BAE6FD">1. The 5-Stage Terminal PR Loop (From Backlog Queue to Verified Merge)</text>
+  <text x="1542" y="133" text-anchor="end" class="mono muted" fill="#7DD3FC">Example: fixing stuck active navigation tab in PR #42</text>
+
+  <!-- Stage 01 -->
+  <rect x="44" y="150" width="284" height="136" rx="10" fill="#0B2235" stroke="#38BDF8" stroke-width="1.4"/>
+  <rect x="58" y="162" width="66" height="19" rx="5" fill="#0284C7"/>
+  <text x="91" y="175" text-anchor="middle" class="font pill" fill="#FFFFFF">STAGE 01</text>
+  <text x="58" y="200" class="font box-title" fill="#E0F2FE">PR Backlog &amp; Diff</text>
+  <text x="58" y="220" class="font body-sm">• Triage queued PRs from terminal</text>
+  <text x="58" y="237" class="font body-sm">• Inspect scope &amp; touched files</text>
+  <text x="58" y="254" class="font body-sm">• Example: menu tab always active</text>
+  <rect x="58" y="263" width="256" height="17" rx="4" fill="#0E2942"/>
+  <text x="65" y="275" class="mono code" fill="#7DD3FC">gh pr list · gh pr diff 42</text>
+
+  <line x1="330" y1="218" x2="348" y2="218" stroke="#38BDF8" stroke-width="2" marker-end="url(#arr-cyan)"/>
+
+  <!-- Stage 02 -->
+  <rect x="351" y="150" width="284" height="136" rx="10" fill="#181933" stroke="#818CF8" stroke-width="1.5"/>
+  <rect x="365" y="162" width="66" height="19" rx="5" fill="#4F46E5"/>
+  <text x="398" y="175" text-anchor="middle" class="font pill" fill="#FFFFFF">STAGE 02</text>
+  <text x="365" y="200" class="font box-title" fill="#E0E7FF">Copilot CLI First Pass</text>
+  <text x="365" y="220" class="font body-sm">• Agent reviews diff vs. repo rules</text>
+  <text x="365" y="237" class="font body-sm">• Checks logic, security &amp; tests</text>
+  <text x="365" y="254" class="font body-sm">• Flags gaps before human runtime</text>
+  <rect x="365" y="263" width="256" height="17" rx="4" fill="#23244D"/>
+  <text x="372" y="275" class="mono code" fill="#C7D2FE">copilot -p "Review PR #42 diff"</text>
+
+  <line x1="637" y1="218" x2="655" y2="218" stroke="#818CF8" stroke-width="2" marker-end="url(#arr-indigo)"/>
+
+  <!-- Stage 03 -->
+  <rect x="658" y="150" width="284" height="136" rx="10" fill="#0B2235" stroke="#38BDF8" stroke-width="1.5"/>
+  <rect x="672" y="162" width="66" height="19" rx="5" fill="#0369A1"/>
+  <text x="705" y="175" text-anchor="middle" class="font pill" fill="#FFFFFF">STAGE 03</text>
+  <text x="672" y="200" class="font box-title" fill="#E0F2FE">Local Branch Checkout</text>
+  <text x="672" y="220" class="font body-sm">• Mount PR branch locally in 1 cmd</text>
+  <text x="672" y="237" class="font body-sm">• Install deps &amp; boot local server</text>
+  <text x="672" y="254" class="font body-sm">• Run automated unit/e2e suites</text>
+  <rect x="672" y="263" width="256" height="17" rx="4" fill="#0E2942"/>
+  <text x="679" y="275" class="mono code" fill="#7DD3FC">gh pr checkout 42 &amp;&amp; npm test</text>
+
+  <line x1="944" y1="218" x2="962" y2="218" stroke="#F59E0B" stroke-width="2" marker-end="url(#arr-amber)"/>
+
+  <!-- Stage 04 (HIGHLIGHTED HUMAN GATE) -->
+  <rect x="965" y="150" width="284" height="136" rx="10" fill="#2B190C" stroke="#F59E0B" stroke-width="2.1"/>
+  <rect x="979" y="162" width="118" height="19" rx="5" fill="#D97706"/>
+  <text x="1038" y="175" text-anchor="middle" class="font pill" fill="#FFFFFF">STAGE 04 · MANDATORY</text>
+  <text x="979" y="200" class="font box-title" fill="#FEF3C7">Human Runtime Verify</text>
+  <text x="979" y="220" class="font body-sm" fill="#FDE68A">• <tspan font-weight="700">Never trust static "LGTM" alone</tspan></text>
+  <text x="979" y="237" class="font body-sm">• Click live UI: active tab switches!</text>
+  <text x="979" y="254" class="font body-sm">• Check console, focus &amp; edge cases</text>
+  <rect x="979" y="263" width="256" height="17" rx="4" fill="#3B270F"/>
+  <text x="986" y="275" class="mono code" fill="#FDE68A">Live smoke check → Human sign-off</text>
+
+  <line x1="1251" y1="218" x2="1269" y2="218" stroke="#34D399" stroke-width="2" marker-end="url(#arr-green)"/>
+
+  <!-- Stage 05 -->
+  <rect x="1272" y="150" width="284" height="136" rx="10" fill="#0B2620" stroke="#34D399" stroke-width="1.6"/>
+  <rect x="1286" y="162" width="66" height="19" rx="5" fill="#059669"/>
+  <text x="1319" y="175" text-anchor="middle" class="font pill" fill="#FFFFFF">STAGE 05</text>
+  <text x="1286" y="200" class="font box-title" fill="#D1FAE5">Gated Terminal Merge</text>
+  <text x="1286" y="220" class="font body-sm">• CI checks &amp; Rulesets green</text>
+  <text x="1286" y="237" class="font body-sm">• CODEOWNERS approval satisfied</text>
+  <text x="1286" y="254" class="font body-sm">• Clean squash + branch cleanup</text>
+  <rect x="1286" y="263" width="256" height="17" rx="4" fill="#0F3B31"/>
+  <text x="1293" y="275" class="mono code" fill="#A7F3D0">gh pr merge 42 --squash -d</text>
+
+  <!-- Golden Rule Strip -->
+  <rect x="44" y="296" width="1512" height="30" rx="7" fill="#172033" stroke="#F59E0B" stroke-width="1.2"/>
+  <rect x="54" y="302" width="136" height="18" rx="4" fill="#451A03"/>
+  <text x="122" y="314" text-anchor="middle" class="font pill" fill="#FDE68A">GOLDEN RULE</text>
+  <text x="204" y="315" class="font metric" fill="#F8FAFC">Let AI agents run the first-pass review and mount the local branch — the final behavioral check and merge decision remain 100% human.</text>
+
+  <!-- ==================== BAND 2: AGENTS VS HUMANS (y=350..618) ==================== -->
+  <rect x="28" y="350" width="1544" height="268" rx="12" fill="#0F172A" fill-opacity="0.96" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="358" width="1512" height="26" rx="6" fill="#132238"/>
+  <text x="58" y="375" class="font sec-title" fill="#BAE6FD">2. Why Agents Review First — and Why Humans Must Verify Last</text>
+  <text x="1542" y="375" text-anchor="end" class="font muted" fill="#94A3B8">Pair machine speed on static diffs with human judgment on live behavior</text>
+
+  <!-- Left Panel: AI Strengths -->
+  <rect x="44" y="394" width="746" height="212" rx="10" fill="#0B1E33" stroke="#38BDF8" stroke-width="1.5"/>
+  <rect x="60" y="406" width="146" height="20" rx="5" fill="#0284C7"/>
+  <text x="133" y="420" text-anchor="middle" class="font pill" fill="#FFFFFF">FIRST-PASS LEVERAGE</text>
+  <text x="218" y="421" class="font box-title" fill="#E0F2FE">What AI Agents Excel At</text>
+
+  <rect x="60" y="436" width="714" height="36" rx="7" fill="#0E2942"/>
+  <text x="76" y="458" class="font body">• <tspan font-weight="700" fill="#7DD3FC">Backlog Triage &amp; Summaries:</tspan> distill multi-file PR queues into clear risk notes in seconds</text>
+  <rect x="60" y="479" width="714" height="36" rx="7" fill="#0E2942"/>
+  <text x="76" y="501" class="font body">• <tspan font-weight="700" fill="#7DD3FC">Static Defect Detection:</tspan> flag null guards, lint errors, hardcoded secrets &amp; missing tests</text>
+  <rect x="60" y="522" width="714" height="36" rx="7" fill="#0E2942"/>
+  <text x="76" y="544" class="font body">• <tspan font-weight="700" fill="#7DD3FC">Policy &amp; Convention Checks:</tspan> enforce .github/copilot-instructions.md &amp; AGENTS.md checklists</text>
+  <rect x="60" y="565" width="714" height="31" rx="7" fill="#0E2942"/>
+  <text x="76" y="584" class="font body">• <tspan font-weight="700" fill="#7DD3FC">Terminal Chore Automation:</tspan> check out branches, spin up local dev servers &amp; triage CI logs</text>
+
+  <!-- Right Panel: Human Final Check -->
+  <rect x="810" y="394" width="746" height="212" rx="10" fill="#26131C" stroke="#F43F5E" stroke-width="1.5"/>
+  <rect x="826" y="406" width="154" height="20" rx="5" fill="#E11D48"/>
+  <text x="903" y="420" text-anchor="middle" class="font pill" fill="#FFFFFF">NON-NEGOTIABLE GATE</text>
+  <text x="992" y="421" class="font box-title" fill="#FFE4E6">What Agents Miss (Human Verify Last)</text>
+
+  <rect x="826" y="436" width="714" height="36" rx="7" fill="#3B1221"/>
+  <text x="842" y="458" class="font body">• <tspan font-weight="700" fill="#FDA4AF">Visual &amp; Interactive UI State:</tspan> stuck active tabs, CSS layout shifts, focus traps &amp; mobile bugs</text>
+  <rect x="826" y="479" width="714" height="36" rx="7" fill="#3B1221"/>
+  <text x="842" y="501" class="font body">• <tspan font-weight="700" fill="#FDA4AF">Sycophantic "LGTM" Bias:</tspan> clean-looking diffs approved despite failing real user flows</text>
+  <rect x="826" y="522" width="714" height="36" rx="7" fill="#3B1221"/>
+  <text x="842" y="544" class="font body">• <tspan font-weight="700" fill="#FDA4AF">Business Intent &amp; Subtle Risk:</tspan> authz boundaries, race conditions &amp; cross-service side effects</text>
+  <rect x="826" y="565" width="714" height="31" rx="7" fill="#3B1221"/>
+  <text x="842" y="584" class="font body">• <tspan font-weight="700" fill="#FDA4AF">Production Accountability:</tspan> agents cannot own an outage — human sign-off owns the merge</text>
+
+  <!-- ==================== BAND 3: 4-LAYER GITHUB CONTROL PLANE (y=632..872) ==================== -->
+  <rect x="28" y="632" width="1544" height="240" rx="12" fill="#0F172A" fill-opacity="0.96" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="640" width="1512" height="26" rx="6" fill="#132238"/>
+  <text x="58" y="657" class="font sec-title" fill="#BAE6FD">3. GitHub as System of Record &amp; Control Plane (4-Layer Agent Supervision Model)</text>
+  <text x="1542" y="657" text-anchor="end" class="font muted" fill="#94A3B8">Safe, traceable, auditable agentic SDLC workflows</text>
+
+  <!-- Layer 1 -->
+  <rect x="44" y="676" width="366" height="184" rx="10" fill="#111C2D" stroke="#818CF8" stroke-width="1.4"/>
+  <rect x="58" y="688" width="66" height="19" rx="5" fill="#4F46E5"/>
+  <text x="91" y="701" text-anchor="middle" class="font pill" fill="#FFFFFF">LAYER 01</text>
+  <text x="58" y="726" class="font box-title" fill="#E0E7FF">Repo Context &amp; Instructions</text>
+  <text x="58" y="742" class="font box-sub" fill="#A5B4FC">Persistent Agent Guardrails</text>
+  <text x="58" y="766" class="font body-sm">• <tspan class="mono" fill="#C7D2FE">.github/copilot-instructions.md</tspan></text>
+  <text x="58" y="784" class="font body-sm">• <tspan class="mono" fill="#C7D2FE">AGENTS.md</tspan> &amp; reusable <tspan class="mono" fill="#C7D2FE">SKILL.md</tspan></text>
+  <text x="58" y="802" class="font body-sm">• Codify review checklists &amp; forbidden ops</text>
+  <text x="58" y="820" class="font body-sm">• Declare exact build &amp; smoke commands</text>
+  <rect x="58" y="832" width="338" height="19" rx="4" fill="#23244D"/>
+  <text x="66" y="845" class="font muted" fill="#C7D2FE">Outcome: team-grade context on every PR</text>
+
+  <!-- Layer 2 -->
+  <rect x="426" y="676" width="366" height="184" rx="10" fill="#111C2D" stroke="#38BDF8" stroke-width="1.4"/>
+  <rect x="440" y="688" width="66" height="19" rx="5" fill="#0284C7"/>
+  <text x="473" y="701" text-anchor="middle" class="font pill" fill="#FFFFFF">LAYER 02</text>
+  <text x="440" y="726" class="font box-title" fill="#E0F2FE">Scoped CLI &amp; Tool Approvals</text>
+  <text x="440" y="742" class="font box-sub" fill="#7DD3FC">Least-Privilege Terminal Execution</text>
+  <text x="440" y="766" class="font body-sm">• Fine-grained, short-lived GitHub tokens</text>
+  <text x="440" y="784" class="font body-sm">• Explicit approval on shell / write actions</text>
+  <text x="440" y="802" class="font body-sm">• Isolated local dev environment / container</text>
+  <text x="440" y="820" class="font body-sm">• Zero direct pushes to protected main</text>
+  <rect x="440" y="832" width="338" height="19" rx="4" fill="#0E2942"/>
+  <text x="448" y="845" class="font muted" fill="#7DD3FC">Outcome: bounded blast radius in terminal</text>
+
+  <!-- Layer 3 -->
+  <rect x="808" y="676" width="366" height="184" rx="10" fill="#111C2D" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="822" y="688" width="66" height="19" rx="5" fill="#D97706"/>
+  <text x="855" y="701" text-anchor="middle" class="font pill" fill="#FFFFFF">LAYER 03</text>
+  <text x="822" y="726" class="font box-title" fill="#FEF3C7">Runtime Verify &amp; CI Evals</text>
+  <text x="822" y="742" class="font box-sub" fill="#FCD34D">Deterministic + Live Proof</text>
+  <text x="822" y="766" class="font body-sm">• Mount PR branch (<tspan class="mono" fill="#FDE68A">gh pr checkout</tspan>)</text>
+  <text x="822" y="784" class="font body-sm">• Manual UI walkthrough on changed flows</text>
+  <text x="822" y="802" class="font body-sm">• Unit, lint, Playwright &amp; security CI gates</text>
+  <text x="822" y="820" class="font body-sm">• Add regression tests for caught bugs</text>
+  <rect x="822" y="832" width="338" height="19" rx="4" fill="#3B270F"/>
+  <text x="830" y="845" class="font muted" fill="#FDE68A">Outcome: zero blind merges on static text</text>
+
+  <!-- Layer 4 -->
+  <rect x="1190" y="676" width="366" height="184" rx="10" fill="#0B2620" stroke="#34D399" stroke-width="1.5"/>
+  <rect x="1204" y="688" width="66" height="19" rx="5" fill="#059669"/>
+  <text x="1237" y="701" text-anchor="middle" class="font pill" fill="#FFFFFF">LAYER 04</text>
+  <text x="1204" y="726" class="font box-title" fill="#D1FAE5">GitHub Rulesets &amp; Audit Trail</text>
+  <text x="1204" y="742" class="font box-sub" fill="#6EE7B7">Non-Bypassable Merge Control Plane</text>
+  <text x="1204" y="766" class="font body-sm">• Branch Rulesets &amp; required status checks</text>
+  <text x="1204" y="784" class="font body-sm">• <tspan class="mono" fill="#A7F3D0">CODEOWNERS</tspan> + non-self-approval</text>
+  <text x="1204" y="802" class="font body-sm">• Signed commits &amp; linear squash history</text>
+  <text x="1204" y="820" class="font body-sm">• Full PR provenance (human vs. agent)</text>
+  <rect x="1204" y="832" width="338" height="19" rx="4" fill="#0F3B31"/>
+  <text x="1212" y="845" class="font muted" fill="#A7F3D0">Outcome: traceable enterprise compliance</text>
+
+  <!-- ==================== BAND 4: OPERATING MODELS & MS LEARN (y=886..1068) ==================== -->
+  <rect x="28" y="886" width="1544" height="182" rx="12" fill="#0F172A" fill-opacity="0.96" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="894" width="1512" height="26" rx="6" fill="#132238"/>
+  <text x="58" y="911" class="font sec-title" fill="#BAE6FD">4. Review Operating Models Compared &amp; Featured Microsoft Learn Training</text>
+  <text x="1542" y="911" text-anchor="end" class="font muted" fill="#34D399">Recommended path: Agent-First + Human-Last (~40 min official module)</text>
+
+  <!-- Left Panel: 3 Operating Models (x=44, w=960) -->
+  <rect x="44" y="930" width="960" height="126" rx="10" fill="#111827" stroke="#334155" stroke-width="1.3"/>
+
+  <!-- Model 1 -->
+  <rect x="58" y="944" width="302" height="98" rx="8" fill="#1E293B" stroke="#64748B" stroke-width="1.2"/>
+  <text x="72" y="966" class="font box-title" fill="#E2E8F0">Manual-Only PR Queue</text>
+  <text x="72" y="984" class="font body-sm">• Slow triage &amp; reviewer fatigue</text>
+  <text x="72" y="1001" class="font body-sm">• Backlog piles up across sprints</text>
+  <text x="72" y="1028" class="font metric" fill="#94A3B8">High safety · Slow lead time</text>
+
+  <!-- Model 2 -->
+  <rect x="375" y="944" width="302" height="98" rx="8" fill="#2A121C" stroke="#F43F5E" stroke-width="1.3"/>
+  <text x="389" y="966" class="font box-title" fill="#FFE4E6">Blind Agent Auto-Merge</text>
+  <text x="389" y="984" class="font body-sm">• Merges purely on static "LGTM"</text>
+  <text x="389" y="1001" class="font body-sm">• Ships UI, UX &amp; intent regressions</text>
+  <text x="389" y="1028" class="font metric" fill="#FDA4AF">ANTI-PATTERN · High blast radius</text>
+
+  <!-- Model 3 -->
+  <rect x="692" y="944" width="302" height="98" rx="8" fill="#0B2620" stroke="#34D399" stroke-width="1.6"/>
+  <text x="706" y="966" class="font box-title" fill="#D1FAE5">Agent-First + Human-Last</text>
+  <text x="706" y="984" class="font body-sm">• Copilot CLI triage + local checkout</text>
+  <text x="706" y="1001" class="font body-sm">• Live human verify + Rulesets gate</text>
+  <text x="706" y="1028" class="font metric" fill="#6EE7B7">RECOMMENDED · Fast &amp; accountable</text>
+
+  <!-- Right Panel: Featured Microsoft Learn Module (x=1020, w=536) -->
+  <rect x="1020" y="930" width="536" height="126" rx="10" fill="#0C2235" stroke="#38BDF8" stroke-width="1.7"/>
+  <rect x="1036" y="944" width="234" height="19" rx="5" fill="#0284C7"/>
+  <text x="1153" y="957" text-anchor="middle" class="font pill" fill="#FFFFFF">OFFICIAL MICROSOFT LEARN · ~40 MIN</text>
+  <text x="1036" y="985" class="font box-title" fill="#E0F2FE">Foundations of Agentic AI in GitHub</text>
+  <text x="1036" y="1005" class="font body-sm">Learn to shift from writing code to guiding, reviewing &amp; validating SDLC</text>
+  <text x="1036" y="1021" class="font body-sm">agents — with GitHub as your safe, traceable control plane (EN &amp; ES).</text>
+  <rect x="1036" y="1031" width="504" height="17" rx="4" fill="#0E2942"/>
+  <text x="1044" y="1043" class="mono code" fill="#7DD3FC">learn.microsoft.com/en-us/training/modules/foundations-agentic-ai/</text>
+
+  <!-- Footer Strip (y=1078..1106) -->
+  <rect x="28" y="1078" width="1544" height="28" rx="7" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="46" y="1096" class="font muted" fill="#94A3B8">Nubenetes Visual Architecture Blueprint · <tspan fill="#7DD3FC" font-weight="700">nubenetes.com/git/</tspan></text>
+  <text x="1554" y="1096" text-anchor="end" class="font muted" fill="#94A3B8">GitHub Copilot CLI &amp; Human-in-the-Loop PR Governance · Official GitHub &amp; Microsoft Learn Documentation</text>
+</svg>
