@@ -12,8 +12,8 @@ on:
     types:
       - completed
   schedule:
-    # Daily zero-PAT auto-merge finisher & brand-new contributor sweep (06:23 UTC, 0 AI tokens on pre-verified/idle runs)
-    - cron: '23 6 * * *'
+    # 6-hourly zero-PAT auto-merge finisher & brand-new contributor sweep (fast-exit ~3s / 0 AI tokens when idle)
+    - cron: '23 */6 * * *'
   workflow_dispatch:
     inputs:
       pr_number:
@@ -29,6 +29,7 @@ on:
 
 permissions:
   actions: write
+  checks: read
   contents: write
   pull-requests: write
   issues: write
@@ -115,7 +116,7 @@ jobs:
           PR_NUMBER: ${{ github.event.inputs.pr_number || (github.event_name == 'schedule' && 'all_open') || '' }}
           DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
           WORKFLOW_HEAD_SHA: ${{ github.event.workflow_run.head_sha || '' }}
-          LINTER_CONCLUSION: ${{ github.event.workflow_run.conclusion || 'success' }}
+          LINTER_CONCLUSION: ${{ github.event.workflow_run.conclusion || '' }}
           GATEKEEPER_OUTPUT_FILE: gatekeeper_result.json
           PYTHONPATH: ${{ github.workspace }}
           PYTHONUNBUFFERED: "1"

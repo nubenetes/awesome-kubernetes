@@ -64,6 +64,10 @@ BULLET_LINK_RE = re.compile(
     r"^\s*-\s+(?:\*\*\(\d{4}\)\*\*\s+)?(?:\*\*|==)?\[([^\]]+)\]\(([^\s\)]+)\)(?:\*\*|==)?(.*)$"
 )
 RAW_BRACKET_LINK_RE = re.compile(r"\[([^\]]+)\]\((https?://[^\s\)]+)\)")
+INLINE_CODE_SPAN_RE = re.compile(r"`[^`]*`")
+REVERSED_MD_LINK_RE = re.compile(r"\([^()\n]+\)\[https?://[^\]\s]+\]", re.IGNORECASE)
+EMPTY_IMAGE_ALT_RE = re.compile(r"!\[\s*\]\([^\)\s]+\)")
+DOUBLE_ASTERISK_DELIM_RE = re.compile(r"(?<!\*)\*\*(?!\*)")
 HUNK_HEADER_RE = re.compile(r"^@@\s+-(\d+)(?:,(\d+))?\s+\+(\d+)(?:,(\d+))?\s+@@")
 GITHUB_REPO_RE = re.compile(r"^https?://(?:www\.)?github\.com/([A-Za-z0-9_.-]+)/([A-Za-z0-9_.-]+)(?:/.*)?$")
 GITHUB_NON_REPO_OWNERS = {
@@ -641,6 +645,57 @@ def _extract_section_context(
     }
 
 
+def _check_markdown_inline_lint(added_line: str, filepath: str) -> List[str]:
+    """Lightweight Gate 1 parity checks for inline markdownlint rules (MD011, MD037, MD045)."""
+    issues: List[str] = []
+    cleaned = INLINE_CODE_SPAN_RE.sub("", added_line)
+    if REVERSED_MD_LINK_RE.search(cleaned):
+        issues.append(
+            f"Reversed Markdown link syntax `(text)[url]` in `{filepath}` (MD011 — use `[text](url)`)."
+        )
+    if EMPTY_IMAGE_ALT_RE.search(cleaned):
+        issues.append(
+            f"Image missing descriptive `alt` text in `{filepath}` (MD045 / Mandate 33)."
+        )
+    bold_positions = [m.start() for m in DOUBLE_ASTERISK_DELIM_RE.finditer(cleaned)]
+    for i in range(0, len(bold_positions) - 1, 2):
+        inner = cleaned[bold_positions[i] + 2 : bold_positions[i + 1]]
+        if inner and inner != inner.strip():
+            issues.append(
+                f"Spaces inside bold emphasis markers (`**...**`) in `{filepath}` (MD037 — remove inner padding)."
+            )
+            break
+    return issues
+
+
+def _inspect_stage1_linter_check_run(repo: Any, head_sha: str) -> Tuple[str, str]:
+    """
+    Query GitHub Check Runs API for Stage 1 (`lint`) on `head_sha`.
+    Returns (state, detail) where state is one of:
+      'success', 'failed', 'in_progress', 'unrun', 'missing', 'unknown'.
+    """
+    if not head_sha:
+        return "unknown", ""
+    try:
+        commit = repo.get_commit(head_sha)
+        runs = list(commit.get_check_runs(check_name="lint"))
+    except Exception as e:
+        log_event(f"[WARN] Could not inspect Stage 1 lint check runs for {head_sha[:8]}: {str(e)[:100]}")
+        return "unknown", ""
+    if not runs:
+        return "missing", ""
+    latest = max(runs, key=lambda r: getattr(r, "id", 0) or 0)
+    status = (getattr(latest, "status", "") or "").strip().lower()
+    concl = (getattr(latest, "conclusion", "") or "").strip().lower()
+    if status != "completed":
+        return "in_progress", status or "queued"
+    if concl == "success":
+        return "success", "success"
+    if concl in ("action_required", "skipped", "neutral"):
+        return "unrun", concl
+    return "failed", concl or "failure"
+
+
 def _clean_description_tail(tail: str) -> str:
     """Strip formatting separators, stars, and bold markers from bullet tail description."""
     if not tail:
@@ -808,6 +863,10 @@ def parse_and_validate_external_diff(
                     f"Contains raw HTML markup in `{filepath}` (`{added_line.strip()[:80]}`), blocked by SafetyGuard."
                 )
                 break
+            inline_lint_issues = _check_markdown_inline_lint(added_line, filepath)
+            if inline_lint_issues:
+                reasons.extend(inline_lint_issues)
+                continue
 
             bullet_m = BULLET_LINK_RE.match(added_line)
             if bullet_m:
@@ -1693,7 +1752,7 @@ def _extract_urls_from_markdown(text: str) -> Set[str]:
     return {normalize_url(m.group(2)) for m in RAW_BRACKET_LINK_RE.finditer(text or "")}
 
 
-async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "success", dry_run: bool = False) -> Dict[str, Any]:
+async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "", dry_run: bool = False) -> Dict[str, Any]:
     """Run the 4-Gate Safe PR Gatekeeper on one Pull Request and execute Hold or Approve+Merge."""
     result = {
         "pr_number": pr.number,
@@ -1747,18 +1806,63 @@ async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "succe
         result["decision"] = "HELD"
         return result
 
-    if linter_conclusion and linter_conclusion != "success":
-        _upsert_pr_comment(
-            pr,
-            f"### 🛡️ Nubenetes Safe PR Gatekeeper: ⏸️ Stage 1 Markdown Linter Failed (`{linter_conclusion}`)\n\n"
-            "Automated merge is paused because Stage 1 (`07.2. Markdown Linter`) did not pass cleanly. "
-            "Please inspect the check logs or wait for maintainer review.",
-            dry_run=dry_run,
-            head_sha=head_sha,
-        )
-        _sync_labels(repo, pr, HOLD_LABEL, (APPROVED_LABEL, RETRY_LABEL), dry_run=dry_run)
-        result["decision"] = "HELD"
-        return result
+    author_login = pr.user.login if pr.user else ""
+    head_repo_name = pr.head.repo.full_name if pr.head.repo else ""
+    head_ref = pr.head.ref or ""
+    actor_tier = classify_pr_actor(author_login, head_repo_name, head_ref)
+    explicit_single_pr = (os.getenv("PR_NUMBER") or "").strip().isdigit()
+
+    if linter_conclusion:
+        if linter_conclusion != "success":
+            _upsert_pr_comment(
+                pr,
+                f"### 🛡️ Nubenetes Safe PR Gatekeeper: ⏸️ Stage 1 Markdown Linter Failed (`{linter_conclusion}`)\n\n"
+                "Automated merge is paused because Stage 1 (`07.2. Markdown Linter`) did not pass cleanly. "
+                "Please inspect the check logs or wait for maintainer review.",
+                dry_run=dry_run,
+                head_sha=head_sha,
+            )
+            _sync_labels(repo, pr, HOLD_LABEL, (APPROVED_LABEL, RETRY_LABEL), dry_run=dry_run)
+            result["decision"] = "HELD"
+            return result
+    else:
+        lint_state, lint_detail = _inspect_stage1_linter_check_run(repo, head_sha)
+        if lint_state == "failed":
+            _upsert_pr_comment(
+                pr,
+                f"### 🛡️ Nubenetes Safe PR Gatekeeper: ⏸️ Stage 1 Markdown Linter Failed (`{lint_detail}`)\n\n"
+                "Automated merge is paused because Stage 1 (`07.2. Markdown Linter`) did not pass cleanly. "
+                "Please inspect the check logs or wait for maintainer review.",
+                dry_run=dry_run,
+                head_sha=head_sha,
+            )
+            _sync_labels(repo, pr, HOLD_LABEL, (APPROVED_LABEL, RETRY_LABEL), dry_run=dry_run)
+            result["decision"] = "HELD"
+            return result
+        if lint_state == "in_progress":
+            log_event(
+                f"[*] PR #{pr.number} Stage 1 lint check is still '{lint_detail}'; skipping until workflow_run finishes."
+            )
+            result["decision"] = "PENDING_LINTER"
+            return result
+        if lint_state in ("missing", "unrun"):
+            if actor_tier == "external":
+                log_event(
+                    f"[*] PR #{pr.number} ({actor_tier}) has no completed Stage 1 lint run "
+                    f"({lint_state}{': ' + lint_detail if lint_detail else ''}); continuing through Gates 1-4."
+                )
+            elif not explicit_single_pr:
+                log_event(
+                    f"[*] PR #{pr.number} ({actor_tier}) has no completed Stage 1 lint run "
+                    f"({lint_state}{': ' + lint_detail if lint_detail else ''}); waiting for Stage 1."
+                )
+                result["decision"] = "PENDING_LINTER"
+                return result
+            else:
+                log_event(
+                    f"[*] PR #{pr.number} ({actor_tier}) explicitly dispatched with Stage 1 lint "
+                    f"'{lint_state}'; continuing."
+                )
 
     try:
         current_labels = {lbl.name for lbl in pr.get_labels()}
@@ -1766,7 +1870,6 @@ async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "succe
         log_event(f"[WARN] Failed reading labels on PR #{pr.number}: {str(e)[:80]}")
         current_labels = set()
     evaluated_sha, has_sha_approval, existing_comment = _inspect_existing_pr_state(pr)
-    explicit_single_pr = (os.getenv("PR_NUMBER") or "").strip().isdigit()
 
     if HOLD_LABEL in current_labels and head_sha and evaluated_sha == head_sha and not explicit_single_pr:
         log_event(f"[*] PR #{pr.number} already held at SHA {head_sha[:8]}; skipping until new commits.")
@@ -1795,10 +1898,6 @@ async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "succe
     result["v1_docs_only"] = bool((has_docs or has_v2_source_data) and not has_v2_docs)
     result["site_files_touched"] = bool(has_v2_docs or has_site_cfg)
 
-    author_login = pr.user.login if pr.user else ""
-    head_repo_name = pr.head.repo.full_name if pr.head.repo else ""
-    head_ref = pr.head.ref or ""
-    actor_tier = classify_pr_actor(author_login, head_repo_name, head_ref)
     log_event(f"[*] Evaluating PR #{pr.number} by '{author_login}' (tier={actor_tier}, files={len(files_meta)})...")
 
     def fetch_head_file(filepath: str) -> Optional[str]:
@@ -2198,7 +2297,7 @@ async def async_main() -> None:
         return
 
     dry_run = (os.getenv("DRY_RUN") or "false").strip().lower() == "true"
-    linter_conclusion = (os.getenv("LINTER_CONCLUSION") or "success").strip().lower()
+    linter_conclusion = (os.getenv("LINTER_CONCLUSION") or "").strip().lower()
     output_file = (os.getenv("GATEKEEPER_OUTPUT_FILE") or "gatekeeper_result.json").strip()
 
     gh = Github(GH_TOKEN)

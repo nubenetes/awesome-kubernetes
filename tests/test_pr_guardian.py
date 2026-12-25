@@ -807,6 +807,10 @@ class TestPRGuardianGates(unittest.TestCase):
         self.assertIn("GITHUB_MODELS_TOKEN", wf_text)
         self.assertIn("GEMINI_FREE_PR_KEY", wf_text)
         self.assertIn('PR_GUARDIAN_ALLOW_PAID_FALLBACK: "false"', wf_text)
+        self.assertIn("checks: read", wf_text)
+        self.assertIn("cron: '23 */6 * * *'", wf_text)
+        self.assertIn("LINTER_CONCLUSION: ${{ github.event.workflow_run.conclusion || '' }}", wf_text)
+        self.assertNotIn("markdownlint-cli2", wf_text)
 
         sample_candidates = [
             {
@@ -1136,6 +1140,216 @@ class TestPRGuardianGates(unittest.TestCase):
             self.assertNotIn(RETRY_LABEL, pr_exhausted._labels)
 
         asyncio.run(run_flow())
+
+    def test_gate1_inline_markdown_lint_parity(self):
+        # 1. Reject reversed link (MD011), empty image alt (MD045), spaces inside bold (MD037)
+        bad_cases = [
+            (
+                "+- (FlashJSON)[https://flashjson.dev/k8s] - Reversed markdown link syntax for testing.\n",
+                "MD011",
+            ),
+            (
+                "+- [Tool](https://example.com/tool) - Overview ![](https://example.com/img.png) diagram.\n",
+                "MD045",
+            ),
+            (
+                "+- [Tool](https://example.com/tool) - Claims ** fast ** validation of Kubernetes manifests.\n",
+                "MD037",
+            ),
+        ]
+        for added, rule_tag in bad_cases:
+            files = [
+                {
+                    "filename": "docs/azure.md",
+                    "status": "modified",
+                    "patch": f"@@ -9,1 +9,2 @@\n - [Existing](https://learn.microsoft.com/en-us/azure/aks/manage-azure-rbac) - Existing.\n{added}",
+                }
+            ]
+            ok, reasons, _ = parse_and_validate_external_diff(
+                files,
+                get_head_file_fn=lambda _: SAMPLE_AZURE_DOC,
+                get_base_existing_urls_fn=lambda _: set(),
+            )
+            self.assertFalse(ok, f"Expected {rule_tag} case to fail Gate 1: {added}")
+            self.assertTrue(
+                any(rule_tag in r for r in reasons),
+                f"Expected reason containing {rule_tag}, got: {reasons}",
+            )
+
+        # 2. Allow valid multiple bold spans and inline code spans containing spaced asterisks
+        valid_head_doc = (
+            SAMPLE_AZURE_DOC
+            + "- **(2026)** [YAML Spec Tool](https://example.com/yaml-spec) - Uses **YAML** and **JSON** parsing, avoids `** foo **` typos.\n"
+        )
+        valid_patch = (
+            "@@ -11,2 +11,3 @@\n"
+            " - [Azure RBAC for Kubernetes Authorization](https://learn.microsoft.com/en-us/azure/aks/manage-azure-rbac) - Unified RBAC.\n"
+            " - **(2026)** [Managed Identity vs Service Principal Deep Dive](https://azure.github.io/identity-guide/managed-identities) - Architectural comparison.\n"
+            "+- **(2026)** [YAML Spec Tool](https://example.com/yaml-spec) - Uses **YAML** and **JSON** parsing, avoids `** foo **` typos.\n"
+        )
+        ok_valid, reasons_valid, cands = parse_and_validate_external_diff(
+            [{"filename": "docs/azure.md", "status": "modified", "patch": valid_patch}],
+            get_head_file_fn=lambda _: valid_head_doc,
+            get_base_existing_urls_fn=lambda _: {
+                "https://learn.microsoft.com/en-us/azure/aks/manage-azure-rbac",
+                "https://azure.github.io/identity-guide/managed-identities",
+            },
+        )
+        self.assertTrue(ok_valid, f"Valid bold/code spans should pass Gate 1, got: {reasons_valid}")
+        self.assertEqual(len(cands), 1)
+
+    def test_stage1_check_run_guard_on_schedule_and_dispatch(self):
+        import base64
+        from types import SimpleNamespace
+        from unittest.mock import AsyncMock
+        from src.pr_guardian import HOLD_LABEL, evaluate_single_pr
+
+        security_doc = (
+            "# Kubernetes Security\n\n"
+            "## Admission Control\n\n"
+            "- [Kyverno](https://kyverno.io) - Policy engine for Kubernetes.\n"
+            "- [Checkrun Tool](https://checkrun-tool.example/gate) - Kubernetes manifest validator for admission gates.\n"
+        )
+        patch_txt = (
+            "@@ -5,1 +5,2 @@\n"
+            " - [Kyverno](https://kyverno.io) - Policy engine for Kubernetes.\n"
+            "+- [Checkrun Tool](https://checkrun-tool.example/gate) - Kubernetes manifest validator for admission gates.\n"
+        )
+        head_sha = "c" * 40
+
+        class FakeComment:
+            def __init__(self, body):
+                self.body = body
+
+            def edit(self, body):
+                self.body = body
+
+        class FakePR:
+            def __init__(self, author="newcontrib", repo_name="newcontrib/awesome-kubernetes"):
+                self.number = 900
+                self.title = "Add checkrun-tool"
+                self.body = ""
+                self.state = "open"
+                self.draft = False
+                self.base = SimpleNamespace(ref="master")
+                self.head = SimpleNamespace(
+                    sha=head_sha,
+                    ref="patch-1",
+                    label=f"{author}:patch-1",
+                    repo=SimpleNamespace(full_name=repo_name),
+                )
+                self.user = SimpleNamespace(login=author, type="User")
+                self.mergeable = True
+                self._labels = []
+                self._comments = []
+
+            def get_labels(self):
+                return [SimpleNamespace(name=lbl) for lbl in self._labels]
+
+            def add_to_labels(self, lbl):
+                if lbl not in self._labels:
+                    self._labels.append(lbl)
+
+            def remove_from_labels(self, lbl):
+                if lbl in self._labels:
+                    self._labels.remove(lbl)
+
+            def get_issue_comments(self):
+                return list(self._comments)
+
+            def create_issue_comment(self, body):
+                self._comments.append(FakeComment(body))
+
+            def get_reviews(self):
+                return []
+
+            def get_files(self):
+                return [
+                    SimpleNamespace(
+                        filename="docs/kubernetes-security.md",
+                        status="modified",
+                        additions=1,
+                        deletions=0,
+                        patch=patch_txt,
+                    )
+                ]
+
+            def create_review(self, **kwargs):
+                return SimpleNamespace(id=1)
+
+            def merge(self, **kwargs):
+                return SimpleNamespace(merged=True, sha="deadbeef1234", message="Merged")
+
+        class FakeRepo:
+            def __init__(self, check_runs):
+                self._check_runs = check_runs
+
+            def get_labels(self):
+                return [SimpleNamespace(name=HOLD_LABEL)]
+
+            def get_contents(self, path, ref=None):
+                return SimpleNamespace(content=base64.b64encode(security_doc.encode("utf-8")).decode("utf-8"))
+
+            def get_pulls(self, **kwargs):
+                return []
+
+            def get_commit(self, sha):
+                return SimpleNamespace(get_check_runs=lambda check_name=None: list(self._check_runs))
+
+        async def run_cases():
+            # 1. Failed Stage 1 lint check run must HOLD (never bypass)
+            pr_fail = FakePR()
+            repo_fail = FakeRepo([SimpleNamespace(id=10, status="completed", conclusion="failure")])
+            with patch.dict("os.environ", {"PR_NUMBER": "all_open"}):
+                res_fail = await evaluate_single_pr(repo_fail, pr_fail, linter_conclusion="", dry_run=False)
+            self.assertEqual(res_fail["decision"], "HELD")
+            self.assertIn(HOLD_LABEL, pr_fail._labels)
+            self.assertIn("Stage 1 Markdown Linter Failed", pr_fail._comments[-1].body)
+
+            # 2. In-progress Stage 1 lint check run must return PENDING_LINTER without commenting/labeling
+            pr_prog = FakePR()
+            repo_prog = FakeRepo([SimpleNamespace(id=11, status="in_progress", conclusion=None)])
+            with patch.dict("os.environ", {"PR_NUMBER": "all_open"}):
+                res_prog = await evaluate_single_pr(repo_prog, pr_prog, linter_conclusion="", dry_run=False)
+            self.assertEqual(res_prog["decision"], "PENDING_LINTER")
+            self.assertEqual(pr_prog._labels, [])
+            self.assertEqual(pr_prog._comments, [])
+
+            # 3. Missing or action_required lint run on external PR continues through Gates 1-4
+            for runs in ([], [SimpleNamespace(id=12, status="completed", conclusion="action_required")]):
+                pr_ext = FakePR(author="newcontrib", repo_name="newcontrib/awesome-kubernetes")
+                repo_ext = FakeRepo(runs)
+                with (
+                    patch(
+                        "src.pr_guardian.verify_url_and_extract_ground_truth",
+                        new=AsyncMock(return_value=(True, "Verified HTTP 200 OK", {"http_status": 200})),
+                    ),
+                    patch(
+                        "src.pr_guardian.verify_semantic_placement",
+                        new=AsyncMock(
+                            return_value=(
+                                True,
+                                [],
+                                [{"passed": True, "confidence": 0.95}],
+                                "Gemini Free Tier (€0.00)",
+                            )
+                        ),
+                    ),
+                    patch.dict("os.environ", {"PR_NUMBER": "all_open"}),
+                ):
+                    res_ext = await evaluate_single_pr(repo_ext, pr_ext, linter_conclusion="", dry_run=False)
+                self.assertEqual(res_ext["decision"], "MERGED")
+                self.assertTrue(res_ext["merged"])
+
+            # 4. Missing lint run on maintainer PR during scheduled sweep waits (PENDING_LINTER)
+            pr_maint = FakePR(author="inafev", repo_name="nubenetes/awesome-kubernetes")
+            repo_maint = FakeRepo([])
+            with patch.dict("os.environ", {"PR_NUMBER": "all_open"}):
+                res_maint = await evaluate_single_pr(repo_maint, pr_maint, linter_conclusion="", dry_run=False)
+            self.assertEqual(res_maint["decision"], "PENDING_LINTER")
+            self.assertEqual(pr_maint._labels, [])
+
+        asyncio.run(run_cases())
 
 
 if __name__ == "__main__":
