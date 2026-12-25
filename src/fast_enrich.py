@@ -9,7 +9,7 @@ from src.gemini_utils import normalize_url
 
 # Dimensions mapping from v2_optimizer.py
 DIMENSIONS = {
-    "AI": ["ai-engineering", "ai-eng-core-stack", "ai-eng-app-frameworks", "ai-eng-infra-cloud", "ai-eng-prod-evals", "enterprise-ai-platforms", "ai-agents-mcp", "ai-rag-okf", "ai", "chatgpt", "mlops"],
+    "AI": ["ai-engineering", "forward-deployed-engineering", "ai-eng-core-stack", "ai-eng-app-frameworks", "ai-eng-infra-cloud", "ai-eng-prod-evals", "enterprise-ai-platforms", "ai-agents-mcp", "ai-rag-okf", "ai", "chatgpt", "mlops"],
     "Architectural Foundations": ["introduction", "faq", "kubernetes", "linux", "git", "cloud-arch-diagrams", "matrix-table", "other-awesome-lists", "about"],
     "Platform & Site Reliability": ["sre", "devops", "developerportals", "scaffolding", "finops", "chaos-engineering", "performance-testing-with-jenkins-and-jmeter", "project-management-methodology", "project-management-tools", "qa", "test-automation-frameworks", "testops"],
     "Hardened Infrastructure": ["iac", "terraform", "pulumi", "crossplane", "ansible", "securityascode", "kubernetes-security", "aws-security", "oauth", "devsecops", "kustomize", "liquibase", "chef"],
@@ -56,6 +56,7 @@ DISPLAY_NAMES = {
     "ai-engineering": "AI Engineering Roadmap",
     "ai-rag-okf": "AI RAG & OKF",
     "enterprise-ai-platforms": "Enterprise AI Platforms",
+    "forward-deployed-engineering": "Forward Deployed Engineering (FDE)",
     "chatgpt": "ChatGPT",
     "mlops": "MLOps",
     "api": "API",

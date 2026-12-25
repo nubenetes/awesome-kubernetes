@@ -232,7 +232,7 @@ class V2VisionEngine:
         
         # 100% Comprehensive 2026 Taxonomy
         self.dimensions = {
-            "AI": ["ai-engineering", "ai-eng-core-stack", "ai-eng-app-frameworks", "ai-eng-infra-cloud", "ai-eng-prod-evals", "enterprise-ai-platforms", "ai-agents-mcp", "ai-rag-okf", "ai", "chatgpt", "mlops"],
+            "AI": ["ai-engineering", "forward-deployed-engineering", "ai-eng-core-stack", "ai-eng-app-frameworks", "ai-eng-infra-cloud", "ai-eng-prod-evals", "enterprise-ai-platforms", "ai-agents-mcp", "ai-rag-okf", "ai", "chatgpt", "mlops"],
             "Architectural Foundations": ["introduction", "faq", "kubernetes", "linux", "git", "cloud-arch-diagrams", "matrix-table", "other-awesome-lists", "about"],
             "Platform & Site Reliability": ["sre", "devops", "developerportals", "scaffolding", "finops", "chaos-engineering", "performance-testing-with-jenkins-and-jmeter", "project-management-methodology", "project-management-tools", "qa", "test-automation-frameworks", "testops"],
             "Hardened Infrastructure": ["iac", "terraform", "pulumi", "crossplane", "ansible", "securityascode", "kubernetes-security", "aws-security", "devsecops", "kustomize", "liquibase"],
@@ -317,6 +317,7 @@ class V2VisionEngine:
         self.subpage_hubs = {
             "enterprise-ai-platforms": [
                 ("ai-engineering", "AI Engineering Roadmap"),
+                ("forward-deployed-engineering", "Forward Deployed Engineering (FDE)"),
                 ("ai-agents-mcp", "AI Agents & MCP"),
                 ("ai-rag-okf", "RAG, OKF & Knowledge"),
                 ("mlops", "MLOps & GPU Scheduling"),
@@ -607,6 +608,7 @@ class V2VisionEngine:
                 ("finops", "Cloud FinOps"),
             ],
             "ai-engineering": [
+                ("forward-deployed-engineering", "Forward Deployed Engineering (FDE)"),
                 ("ai-eng-core-stack", "1. Core AI & Models"),
                 ("ai-eng-app-frameworks", "2. App Frameworks"),
                 ("ai-eng-infra-cloud", "3. Cloud, Docker & K8s"),
@@ -652,6 +654,14 @@ class V2VisionEngine:
                 ("mlops", "MLOps & GPU Scheduling"),
                 ("neoclouds-architecture-stack", "GPU Fabrics, Slurm vs K8s & Storage"),
                 ("enterprise-ai-platforms", "Enterprise AI Platforms"),
+            ],
+            "forward-deployed-engineering": [
+                ("ai-engineering", "AI Engineering Roadmap"),
+                ("ai-agents-mcp", "AI Agents & MCP"),
+                ("ai-rag-okf", "RAG, OKF & Knowledge"),
+                ("enterprise-ai-platforms", "Enterprise AI Platforms"),
+                ("azure", "Microsoft Azure"),
+                ("project-management-methodology", "Post-Scrum & Converging Roles"),
             ],
         }
         
@@ -1394,6 +1404,8 @@ class V2VisionEngine:
             tags.add("[LEGACY]")
 
         # 3b. Fine-grained Cloud-Native AI & K8s stack tags
+        if any(k in combined_text for k in ("forward deployed", "forward-deployed", "azure-fde", "field engineering", "embedded engineer")):
+            tags.add("[FDE]")
         if any(k in combined_text for k in ("mcp", "model context protocol", "model-context-protocol")):
             tags.add("[MCP]")
         if any(k in combined_text for k in ("open knowledge format", "open-knowledge-format", "okf.md", " okf ")):
@@ -1558,7 +1570,7 @@ class V2VisionEngine:
         maturity_order = {"[LEGACY]": 0, "[DE FACTO STANDARD]": 1, "[ENTERPRISE-STABLE]": 2, "[EMERGING]": 3, "[COMMUNITY-TOOL]": 4}
         format_order = {"[GUIDE]": 10, "[CASE STUDY]": 11}
         eco_priority = {
-            "[MCP]": 20, "[RAG]": 21, "[OKF]": 22, "[EBPF]": 23,
+            "[MCP]": 20, "[RAG]": 21, "[OKF]": 22, "[FDE]": 22, "[EBPF]": 23,
             "[SOVEREIGN-EU]": 24, "[NEOCLOUD]": 25, "[CLOUD-AI]": 26,
             "[GPU]": 27, "[LLM]": 28, "[MLOPS]": 29,
         }
@@ -2668,7 +2680,7 @@ class V2VisionEngine:
             "4. **[Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`{{BP_TRACK_4}}` blueprints) — Build repeatable Internal Developer Platforms without Click-Ops: the live-validated GKE reference platform ([`jenkins-2026`](https://github.com/nubenetes/jenkins-2026)), `Terraform/OpenTofu` vs. `Crossplane`/`Kro`, **AI-Authored IaC Comprehension &amp; Critique (`Bicep`, `Terraform`/`OpenTofu`, `Pulumi`/`CDK`, `Crossplane` &amp; `CloudFormation`)**, **Terraform/OpenTofu State Disaster Recovery (`terrafound` vs. `Terraformer`/`aztfexport`)**, `AVM` + AI-generated IaC governance + private Managed DevOps Pools, multi-region Azure `Simulated Stacks` (`terraform-azure-devops` `v1.8.14` + `v2.5.0-agentic` CAF/WAF Dec 2026 & Day-0-to-Decommission SRE blueprint), **GitHub Copilot App + Azure DevOps Repos (`Agent Merge`, signed-in user attribution &amp; ADO branch policy guardrails)**, Ansible, Argo CD v3.6 multi-org `repo-creds`, GitOps Secrets (`ESO`/`Sealed Secrets`/`SOPS`/`CSI`), Progressive Delivery (`Argo Rollouts` vs. `Flux + Flagger`), **Multi-Agent Read-Only GitOps Operations** (`7` agents, zero prod writes), **Kubernetes Policy-as-Code (`CEL`/`Kyverno`/`Gatekeeper`)**, and **Cloud Native Software Supply Chain Security (`SLSA L3`, `Syft`, `Trivy`, `Cosign`)**.\n"
             "5. **[Observability and AIOps](#observability-and-aiops)** (`{{BP_TRACK_5}}` blueprints) — Own your telemetry economics and cut observability ingest bills by `40–70%`: 7-pillar stacks (`Grafana 13.3.2 OSS` and `Datadog + Bits AI`), VS Code Copilot Azure Observability Skills, **Microsoft Azure SRE Agent (`3` operating patterns, `5` extension points, `allow`/`ask`/`deny` tool policies, retained operational memory &amp; Bicep IaC)**, **AWS Ops Agent (`Agent Spaces`, Mitigation Plans with rollback, Critical Paths, PrivateLink, Remote MCP/A2A, FinOps Specialist &amp; `€0.00` idle billing)**, **Google Cloud Gemini Cloud Assist (`Investigations`, Proactive Alert/Cost Agents, Two-Mode Identity, VPC-SC &amp; MCP Agents-as-Tools)**, two-tier OpenTelemetry Collector pipelines (`Agent DaemonSet → Gateway` Tail Sampling &amp; `eBPF`), regulated multi-account **Amazon EKS AIOps (`Amazon Bedrock AgentCore`, `7` specialist agents, `44` read-only tools, Hub-and-Spoke `AWS STS` boundaries)**, **AKS + Istio Upgrade 503 Outage RCA** (`PDB drain deadlocks, revision skew &amp; stale sidecar xDS routing`), **Cloud Native Chaos Engineering (`LitmusChaos` vs. `Chaos Mesh` vs. `AWS FIS` &amp; `Azure Chaos Studio`)**, and **Azure Availability Zone Down Drills (`Infrastructure Resiliency Manager` — managed fault injection, failover/reprotect, reverse failback &amp; Usage Plan governance)**.\n"
             "6. **[APIs, Messaging, Streaming and Enterprise Integration](#apis-messaging-streaming-and-enterprise-integration)** (`{{BP_TRACK_6}}` blueprints) — Engineer resilient data-in-motion and persistent backends: 8 software architecture patterns traced end-to-end, REST vs. Event-Driven &amp; Richardson HATEOAS, **`mTLS` Authentication With Azure Functions**, `Apache Kafka 4.x` vs. RabbitMQ/`Amazon SQS`/`Pulsar`/`NATS`/`Redis Streams` plus **Stateful `WebSocket`/`QUIC`/`MQTT` + In-Process Hash Tables &amp; `CSP` Coroutines**, TIBCO BWCE migration, Notification &amp; Service Bus Claim-Check patterns, CDC, and `CloudNativePG` vs. Managed Cloud DBaaS.\n"
-            "7. **[AI-Era Delivery, Methodologies and Engineering Roles](#ai-era-delivery-methodologies-and-engineering-roles)** (`{{BP_TRACK_7}}` blueprints) — Adapt engineering operating models and careers for `2026–2027`: Post-Scrum / Kanban WIP / `AWS AI-DLC` / `AI Software Factories` + AI-PM 2027 capabilities, **Software Engineer vs. AI Engineer &amp; DevOps/SRE (AI Platform &amp; AgentOps)** (unfolded deep analysis: pay curve, evals, guardrails, stack and no-PhD reality), and AI Engineer vs. ML Engineer.\n\n"
+            "7. **[AI-Era Delivery, Methodologies and Engineering Roles](#ai-era-delivery-methodologies-and-engineering-roles)** (`{{BP_TRACK_7}}` blueprints) — Adapt engineering operating models and careers for `2026–2027`: Post-Scrum / Kanban WIP / `AWS AI-DLC` / `AI Software Factories` + AI-PM 2027 capabilities, **Software Engineer vs. AI Engineer &amp; DevOps/SRE (AI Platform &amp; AgentOps)** (unfolded deep analysis: pay curve, evals, guardrails, stack and no-PhD reality), AI Engineer vs. ML Engineer, and **Forward Deployed Engineering (`FDE`) &amp; AI-Assisted Field Workflows (`azure-fde`, `MCP`, upstream productization)**.\n\n"
             "!!! tip \"Where to Start — 4 Recommended Role-Based Learning Paths\"\n"
             "    1. **Cloud Native &amp; Kubernetes Foundations (New to Platform or Full-Stack Refresher):** Start with the open **[DevOps Big Picture](#the-devops-big-picture-from-ls-to-kubectl)** → **[Docker + Kubernetes](#foundations-blueprint-docker-and-kubernetes-packaging-vs-orchestration)** → **[Pod Lifecycle](#foundations-blueprint-the-complete-kubernetes-pod-lifecycle-manifest-to-termination)** → **[HPA / VPA / Cluster Autoscaler](#kubernetes-autoscaling-blueprint-hpa-vs-vpa-vs-cluster-autoscaler)** → **[Kubernetes Security in 9 Layers](#kubernetes-security-in-9-layers-defense-in-depth-architecture)**.\n"
             "    2. **Platform Engineering, IaC &amp; GitOps Architect:** Start with the open **[Nubenetes GKE Reference Platform (`jenkins-2026`)](#nubenetes-reference-platform-jenkins-2026-full-lifecycle-gke-github-actions-iac-and-4-engine-gitops)** → **[Terraform vs. Crossplane](#iac-provisioning-control-planes-compared-terraform-and-opentofu-vs-crossplane-vs-kro-ack-and-aso)** → **[GitOps Secrets (`ESO`/`SOPS`/`CSI`)](#gitops-secrets-management-compared-external-secrets-operator-vs-sealed-secrets-vs-sops-vs-secrets-store-csi)** → **[Argo Rollouts vs. Flagger](#progressive-delivery-and-gitops-engines-argo-cd-and-argo-rollouts-vs-flux-and-flagger)** → **[OpenTelemetry FinOps](#opentelemetry-collector-architecture-and-telemetry-finops-agent-vs-gateway-ebpf-and-tail-sampling)**.\n"
@@ -2679,7 +2691,7 @@ class V2VisionEngine:
             "<div class=\"devops-stack-showcase\" markdown=\"1\">\n"
             "  <div class=\"devops-stack-guide\" markdown=\"1\">\n\n"
             "<details class=\"devops-stack-details\" markdown=\"1\">\n"
-                        "<summary class=\"devops-stack-summary\">🧭 Expand Quick Decision Matrix: Which Blueprint Solves Your Architecture Problem? (15 Real Scenarios)</summary>\n\n"
+                        "<summary class=\"devops-stack-summary\">🧭 Expand Quick Decision Matrix: Which Blueprint Solves Your Architecture Problem? (16 Real Scenarios)</summary>\n\n"
             "| Engineering Problem or Question | Start With These Blueprints | Core Architectural Takeaway |\n"
             "| :--- | :--- | :--- |\n"
             "| **Pod failures, OOMKills, or `Pending` loops** | **[Pod Lifecycle](#foundations-blueprint-the-complete-kubernetes-pod-lifecycle-manifest-to-termination)** · **[HPA/VPA/CA](#kubernetes-autoscaling-blueprint-hpa-vs-vpa-vs-cluster-autoscaler)** · **[KEDA 0→N](#event-driven-and-scale-to-zero-autoscaling-keda-vs-hpa-vs-vpa-vs-knative)** · **[Karpenter](#node-autoscaling-blueprint-how-karpenter-scales-kubernetes-nodes-6-step-lifecycle)** · **[Bedrock AgentCore EKS AIOps](#aiops-blueprint-regulated-amazon-eks-troubleshooting-with-amazon-bedrock-agentcore)** · **[Azure SRE Agent AIOps](#aiops-blueprint-microsoft-azure-sre-agent-for-autonomous-incident-triage-and-governed-cloud-operations)** · **[AWS Ops Agent AIOps](#aiops-blueprint-aws-ops-agent-for-autonomous-incident-response-and-governed-cloud-operations)** · **[GCP Gemini Cloud Assist](#aiops-blueprint-google-cloud-gemini-cloud-assist-for-multi-agent-investigations-and-proactive-operations)** · **[AKS + Istio 503 RCA](#incident-rca-blueprint-aks-and-istio-upgrade-503-outage-pdb-drain-deadlocks-and-stale-sidecar-routing)** | Pair HPA/KEDA (replicas) + Karpenter (nodes), isolate VPA off HPA CPU metrics, decode `Pending`/`CrashLoopBackOff` cascades, or cut multi-tool triage with governed Read/Review AgentCore, Azure SRE Agent, AWS Ops Agent &amp; Gemini Cloud Assist threads. |\n"
@@ -2696,7 +2708,8 @@ class V2VisionEngine:
             "| **AKS / Kubernetes Ingress &amp; Gateway API (Managed vs. In-Cluster)** | **[Azure AGC on AKS (Managed Gateway API)](#azure-application-gateway-for-containers-agc-on-aks-managed-gateway-api-data-plane-vs-agic-and-in-cluster-proxies)** · **[OpenShift 4.20, Unified FQDN &amp; Gateway API](#cloud-native-networking-and-data-plane-modernization-openshift-420-unified-fqdn-and-gateway-api)** · **[CNI &amp; eBPF (`Cilium`)](#kubernetes-cni-and-ebpf-data-planes-compared-cilium-vs-calico-vs-ovn-kubernetes-vs-cloud-cnis)** | On AKS-first estates pick **Azure AGC** to offload proxy ops and replace slow AGIC ARM rewrites with `<id>.alb.azure.com` direct pushes; keep in-cluster **Envoy Gateway** or **Istio** for cloud-agnostic AKS/EKS/GKE portability. |\n"
             "| **Governing AI coding agents &amp; IaC PRs** | **[Post-Scrum &amp; AI Factories](#post-scrum-methodologies-and-role-evolution-for-ai-agent-teams)** · **[AI Agent Harness (`Model + Harness`)](#ai-agent-harness-architecture-model-plus-harness-on-microsoft-agent-framework-foundry-and-aks)** · **[AI-Authored IaC Comprehension (`Bicep`/`Terraform`/`Pulumi`)](#ai-agents-writing-iac-do-engineers-still-need-to-understand-bicep-terraform-and-multi-cloud-iac)** · **[GitHub Copilot + Azure DevOps Repos](#github-copilot-app-with-azure-devops-repos-agent-merge-identity-governance-and-branch-policy-guardrails)** · **[Multi-Agent Read-Only GitOps](#multi-agent-kubernetes-and-iac-operations-7-specialized-ai-agents-zero-direct-production-write)** · **[9-Layer Agentic AI](#production-agentic-ai-system-design-the-9-layer-blueprint)** · **[Enterprise IaC](#enterprise-iac-blueprint-avm-terraform-and-github-actions)** | Cap PR WIP, enforce harness loop limits, disable PR self-approval when Copilot acts under user identity in Azure DevOps, keep GitOps repos read-only (`Vault → ESO → Pod`), validate diffs with `--dry-run` + Checkov, and gate prod via human sign-off. |\n"
             "| **RAG demo fails security review or retrieval accuracy** | **[AWS Production RAG (`62% → 88%` Evals &amp; Guardrails)](#production-enterprise-rag-on-aws-retrieval-evals-62-to-88-inline-guardrails-document-acls-and-audit-logs)** · **[Permission-Aware RAG (`Foundry IQ`)](#zero-trust-rag-blueprint-permission-aware-enterprise-retrieval-foundry-iq)** · **[NVIDIA Garak LLM Red-Teaming (`190+` Probes)](#llm-security-blueprint-nvidia-garak-vulnerability-scanner-and-automated-red-teaming)** | Measure retrieval accuracy on a golden eval dataset (`62%` vector → `88%` hybrid), enforce inline PII/injection guardrails + query-time document ACLs, log every query/citation to S3 WORM, red-team staging endpoints with **NVIDIA Garak**, and require human review on Terraform plans. |\n"
-            "| **Transitioning from SWE / DevOps / SRE to AI Engineer (or hiring one)** | **[Software Engineer vs. AI Engineer](#career-and-architecture-blueprint-software-engineer-vs-ai-engineer-pay-work-evals-guardrails-and-stack)** · **[AI Engineer vs. ML Engineer](#career-and-architecture-blueprint-ai-engineer-vs-ml-engineer)** | Build on the shared `75%` SWE / `65–75%` DevOps/SRE core; add golden evals, AI/MCP gateways, OWASP/NIST guardrails and OTel GenAI FinOps (`€`) (skip PhD detours — Staff leverage drives the `+19%` pay premium). |\n\n"
+            "| **Transitioning from SWE / DevOps / SRE to AI Engineer (or hiring one)** | **[Software Engineer vs. AI Engineer](#career-and-architecture-blueprint-software-engineer-vs-ai-engineer-pay-work-evals-guardrails-and-stack)** · **[AI Engineer vs. ML Engineer](#career-and-architecture-blueprint-ai-engineer-vs-ml-engineer)** | Build on the shared `75%` SWE / `65–75%` DevOps/SRE core; add golden evals, AI/MCP gateways, OWASP/NIST guardrails and OTel GenAI FinOps (`€`) (skip PhD detours — Staff leverage drives the `+19%` pay premium). |\n"
+            "| **Embedding Forward Deployed Engineers (FDE) &amp; AI field workflows** | **[Forward Deployed Engineering (FDE) &amp; Azure FDE](#forward-deployed-engineering-fde-and-ai-assisted-field-workflows-embedded-delivery-upstream-productization-and-azure-fde)** · **[Post-Scrum &amp; AI Factories](#post-scrum-methodologies-and-role-evolution-for-ai-agent-teams)** | Embed engineers to ship into messy production environments **and feed learnings back upstream**; explore open-source `azure-fde` (`MIT` pilot) for dual-MCP grounded cloud design reviews without leaking private data. |\n\n"
             "</details>\n\n"
             "  </div>\n"
             "</div>\n\n"
@@ -4776,6 +4789,31 @@ class V2VisionEngine:
             "</details>\n\n"
             "  </div>\n"
             "</div>\n\n"
+            "### Forward Deployed Engineering (FDE) and AI-Assisted Field Workflows: Embedded Delivery, Upstream Productization and Azure FDE\n\n"
+            "!!! info \"Embedded Production Delivery (Palantir 2009 → 2026 AI Labs/Cloud) + Open-Source Azure FDE Workbench (MIT Pilot)\"\n"
+            "    A **[forward deployed engineer (FDE)](https://en.wikipedia.org/wiki/Forward_deployed_engineer)** embeds directly with a client to scope, customize, integrate, and ship a product into production — closing the gap between raw capabilities and messy enterprise environments while feeding lessons back upstream. "
+            "Pair the 4-stage FDE operating model with the open-source **[`roie9876/azure-fde`](https://github.com/roie9876/azure-fde)** (`MIT` pilot) AI agent workbench (`13` design skills, `8` MCP tools, Microsoft Foundry, Foundry IQ, Azure pricing, AWS comparisons, and editable Draw.io diagrams). "
+            "Expand below or explore the dedicated **[Forward Deployed Engineering (FDE) hub](forward-deployed-engineering.md#architectural-blueprint-forward-deployed-engineering-fde-and-ai-assisted-field-architecture-workflows)**.\n\n"
+            "<div class=\"devops-stack-showcase\" markdown=\"1\">\n"
+            "  <div class=\"devops-stack-toolbar\" markdown=\"1\">\n\n"
+            "<span class=\"devops-stack-badge\">Forward Deployed Engineering (FDE) · Embedded Delivery · Upstream Productization · Azure FDE (MIT) · 13 Design Skills · 8 MCP Tools · Microsoft Foundry &amp; RBAC</span>\n\n"
+            "[🚀 Open Full-Page Diagram ↗](images/nubenetes_forward_deployed_engineering_fde_ai_agents.svg){: .devops-stack-fullscreen target=\"_blank\" rel=\"noopener noreferrer\" }\n\n"
+            "  </div>\n"
+            "  <div class=\"devops-stack-guide\" markdown=\"1\">\n\n"
+            "<details class=\"devops-stack-details\" markdown=\"1\">\n"
+            "<summary class=\"devops-stack-summary\">🚀 Expand Forward Deployed Engineering (FDE) &amp; Azure FDE AI Agent Workbench Blueprint</summary>\n\n"
+            "<div class=\"devops-stack-visual\" markdown=\"1\">\n\n"
+            "[![Forward Deployed Engineering (FDE) and AI-Assisted Field Workflows by Nubenetes](images/nubenetes_forward_deployed_engineering_fde_ai_agents.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_forward_deployed_engineering_fde_ai_agents.svg){: .devops-stack-link target=\"_blank\" rel=\"noopener noreferrer\" title=\"Click to open full-page diagram: Forward Deployed Engineering (FDE) and Azure FDE\" }\n\n"
+            "</div>\n\n"
+            "1. **FDE Discipline &amp; Upstream Productization Loop ([Wikipedia](https://en.wikipedia.org/wiki/Forward_deployed_engineer), [DoiT](https://www.doit.com/blog/forward-deployed-engineer), [OpenAI FDE Spec](https://openai.com/careers/forward-deployed-engineer-(fde)-sf-san-francisco/))**\n"
+            "    - Unlike pre-sales SAs or one-off consultants, FDEs run a 4-stage loop (`Embed & Scope → Customize & Integrate → Ship & Prove → Productize Upstream`) so field friction strengthens the core platform for the next customer.\n"
+            "2. **Applied OSS Workbench — [`roie9876/azure-fde`](https://github.com/roie9876/azure-fde) (`MIT`, Active Dec 2026)**\n"
+            "    - Combines **13 design skills**, **8 MCP tools** (`6` FDE MCP + `2` **[Microsoft Learn MCP](https://learn.microsoft.com/en-us/training/support/mcp)**), **[Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry/agents/overview)**, **Azure Retail Prices**, AWS comparisons, and editable Draw.io diagrams, plus an `Entra ID` + **Foundry IQ** Enterprise pilot.\n"
+            "3. **Governance &amp; Anti-Pattern Pitfall**: Avoid one-off local hacks never upstreamed or permanent vendor “rental dependency”; treat `azure-fde` as an **early-stage MIT pilot**, never send private data to its anonymous public edition, and verify AI-cited designs with human review and evals (**[Promptfoo](https://www.promptfoo.dev/docs/intro/)**, **[Arize Phoenix](https://arize.com/docs/phoenix)**).\n\n"
+            "👉 [**Explore the dedicated Forward Deployed Engineering (FDE) hub &amp; MCP config →**](forward-deployed-engineering.md#architectural-blueprint-forward-deployed-engineering-fde-and-ai-assisted-field-architecture-workflows) · [**AI Engineering Roadmap →**](ai-engineering.md) · [**Post-Scrum &amp; Converging Roles →**](project-management-methodology.md#architectural-blueprint-post-scrum-methodologies-and-role-evolution-for-ai-agent-teams)\n\n"
+            "</details>\n\n"
+            "  </div>\n"
+            "</div>\n\n"
             "## The Cloud Native Universe We Track\n\n"
             f"<center markdown=\"1\">\n{mosaic_html}\n</center>\n\n"
             "<p class=\"v2-mosaic-bridge\">🎬 Want playable deep dives from these creators alongside <strong>@nubenetes</strong> masterclasses and podcasts? <a href=\"/videos/\"><strong>Explore the Agentic Video Hub &rarr;</strong></a></p>\n\n"
@@ -6019,6 +6057,8 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
             "[API-DESIGN]": "[API]",
             "[APIS]": "[API]",
             "[REST-API]": "[API]",
+            "[FORWARD-DEPLOYED]": "[FDE]",
+            "[FORWARD-DEPLOYED-ENGINEER]": "[FDE]",
             "[DEV-OPS]": "[DEVOPS]",
             "[TERRAFORM-IAC]": "[TERRAFORM]",
             "[CYBERSECURITY]": "[SECURITY]",
@@ -6074,7 +6114,7 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
             if d.upper() in [
                 "EBPF", "WASM", "GITOPS", "IAC", "SRE", "AI", "MCP", "DB",
                 "MLOPS", "GPU", "LLM", "K8S", "CLOUD-AI", "SOVEREIGN-EU",
-                "HYPERVISOR", "DRP-RESILIENCE", "RAG", "OKF", "YAML", "HCL",
+                "HYPERVISOR", "DRP-RESILIENCE", "RAG", "OKF", "FDE", "YAML", "HCL",
                 "SQL", "HTML", "JSON", "API", "CSI", "CNI", "CNCF", "OIDC",
                 "RBAC", "DNS", "TLS", "AWS", "GCP", "CLI", "SDK",
             ]:

@@ -25,6 +25,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <a class="topic-heatcell th-3" href="/chatgpt/" title="ChatGPT — 34 resources"><span class="topic-heatcell__name">ChatGPT</span><span class="topic-heatcell__n">34</span></a>
 <a class="topic-heatcell th-3" href="/ai-eng-prod-evals/" title="AI Engineering: Evals & Observability — 32 resources"><span class="topic-heatcell__name">AI Engineering: Evals & Observability</span><span class="topic-heatcell__n">32</span></a>
 <a class="topic-heatcell th-3" href="/enterprise-ai-platforms/" title="Enterprise AI Platforms — 31 resources"><span class="topic-heatcell__name">Enterprise AI Platforms</span><span class="topic-heatcell__n">31</span></a>
+<a class="topic-heatcell th-3" href="/forward-deployed-engineering/" title="Forward Deployed Engineering (FDE) — 20 resources"><span class="topic-heatcell__name">Forward Deployed Engineering (FDE)</span><span class="topic-heatcell__n">20</span></a>
 <a class="topic-heatcell th-3" href="/ai-eng-core-stack/" title="AI Engineering: Core AI & Models — 15 resources"><span class="topic-heatcell__name">AI Engineering: Core AI & Models</span><span class="topic-heatcell__n">15</span></a>
 <a class="topic-heatcell th-2" href="/ai-engineering/" title="AI Engineering Roadmap — 10 resources"><span class="topic-heatcell__name">AI Engineering Roadmap</span><span class="topic-heatcell__n">10</span></a>
 <a class="topic-heatcell th-2" href="/ai-eng-app-frameworks/" title="AI Engineering: App Frameworks — 8 resources"><span class="topic-heatcell__name">AI Engineering: App Frameworks</span><span class="topic-heatcell__n">8</span></a>
@@ -274,6 +275,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 - **[AI](./ai.md)** <span class="topic-count">127</span>
 - **[ChatGPT](./chatgpt.md)** <span class="topic-count">34</span>
 - **[Enterprise AI Platforms](./enterprise-ai-platforms.md)** <span class="topic-count">31</span>
+- **[Forward Deployed Engineering (FDE)](./forward-deployed-engineering.md)** <span class="topic-count">20</span>
 - **[MLOps](./mlops.md)** <span class="topic-count">153</span>
 
 </section>

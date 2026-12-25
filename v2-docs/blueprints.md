@@ -4,15 +4,15 @@ okf_version: "0.3"
 name: "Nubenetes Visual Architecture Blueprints Gallery"
 trust: verified
 freshness: active
-description: "Interactive visual catalog of all 81 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints."
+description: "Interactive visual catalog of all 82 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints."
 search:
   boost: 3
 ---
 
 # Visual Architecture Blueprints Gallery
 
-!!! info "81 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks"
-    Browse and filter all **81 Nubenetes vector SVG blueprints** by cloud ecosystem, engineering role, or domain track. Every card links directly to its full **Category Deep Dive** (comparison matrix, YAML/CLI patterns, and HTTP-200 official references), full-resolution vector SVG, and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
+!!! info "82 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks"
+    Browse and filter all **82 Nubenetes vector SVG blueprints** by cloud ecosystem, engineering role, or domain track. Every card links directly to its full **Category Deep Dive** (comparison matrix, YAML/CLI patterns, and HTTP-200 official references), full-resolution vector SVG, and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
 
 <div class="nb-bp-gallery" markdown="0">
 <div class="nb-bp-gallery-controls">
@@ -32,27 +32,27 @@ search:
 <option value="4">4. Infrastructure as Code, GitOps and Platform Engineering (17)</option>
 <option value="5">5. Observability and AIOps (11)</option>
 <option value="6">6. APIs, Messaging, Streaming and Enterprise Integration (11)</option>
-<option value="7">7. AI-Era Delivery, Methodologies and Engineering Roles (3)</option>
+<option value="7">7. AI-Era Delivery, Methodologies and Engineering Roles (4)</option>
 </select>
 </div>
 </div>
 <div class="nb-bp-pill-row" role="group" aria-label="Filter blueprints by Cloud, Role, or Companion Asset">
-<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">81</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Azure" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Azure</span><span class="v2-pill-count">25</span></button>
+<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">82</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Azure" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Azure</span><span class="v2-pill-count">26</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="AWS" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">AWS</span><span class="v2-pill-count">17</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="GCP" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">GCP</span><span class="v2-pill-count">8</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; CNCF" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; CNCF</span><span class="v2-pill-count">67</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="EU Sovereign &amp; On-Prem" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">EU Sovereign &amp; On-Prem</span><span class="v2-pill-count">15</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Platform &amp; IaC" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Platform &amp; IaC</span><span class="v2-pill-count">37</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; SRE" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; SRE</span><span class="v2-pill-count">56</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">65</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">40</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">66</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">41</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="FinOps &amp; Strategy" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">FinOps &amp; Strategy</span><span class="v2-pill-count">10</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Has Companion Video" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">📺 Video Series</span><span class="v2-pill-count">9</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Has GitHub Repo" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">🐙 GitHub Repo</span><span class="v2-pill-count">5</span></button>
 </div>
 <div class="v2-filter-stats">
-<span class="v2-stats-summary">Showing <strong id="nb-bp-visible">81</strong> of <strong>81</strong> blueprints</span>
+<span class="v2-stats-summary">Showing <strong id="nb-bp-visible">82</strong> of <strong>82</strong> blueprints</span>
 <button type="button" id="nb-bp-reset" class="v2-reset-btn" hidden>Reset filters</button>
 </div>
 </div>
@@ -1234,6 +1234,20 @@ search:
 <div class="nb-bp-card__actions">
 <a class="nb-bp-card__action" href="/ai-engineering/#architectural-blueprint-ai-engineer-vs-ml-engineer-model-layer-vs-product-layer">📖 Deep Dive</a>
 <a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_ai_engineer_vs_ml_engineer.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="7" data-tags="Azure|AI &amp; MLOps|Security &amp; Governance" data-svgs="/images/nubenetes_forward_deployed_engineering_fde_ai_agents.svg" data-bp-title="Forward Deployed Engineering (FDE) and AI-Assisted Field Workflows: Embedded Delivery, Upstream Productization and Azure FDE" data-deep-url="/forward-deployed-engineering/#architectural-blueprint-forward-deployed-engineering-fde-and-ai-assisted-field-architecture-workflows" data-search="Forward Deployed Engineering (FDE) and AI-Assisted Field Workflows: Embedded Delivery, Upstream Productization and Azure FDE Forward Deployed Engineering (FDE) · Embedded Delivery · Upstream Productization · Azure FDE (MIT) · 13 Design Skills · 8 MCP Tools · Microsoft Foundry &amp; RBAC A forward deployed engineer (FDE) embeds directly with a client to scope, customize, integrate, and ship a product into production — closing the gap between raw capabilities and messy enterprise environments while feeding lessons back upstream. Pair the... AI-Era Delivery, Methodologies and Engineering Roles Azure AI &amp; MLOps Security &amp; Governance">
+<a class="nb-bp-card__visual" href="/images/nubenetes_forward_deployed_engineering_fde_ai_agents.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: Forward Deployed Engineering (FDE) and AI-Assisted Field Workflows: Embedded Delivery, Upstream Productization and Azure FDE"><img class="nb-bp-card__img" src="/images/nubenetes_forward_deployed_engineering_fde_ai_agents.svg" alt="Forward Deployed Engineering (FDE) and AI-Assisted Field Workflows: Embedded Delivery, Upstream Productization and Azure FDE" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Forward Deployed Engineering (FDE) · Embedded Delivery · Upstream Productization · Azure FDE (MIT) · 13 Design Skills · 8 MCP Tools · Microsoft Foundry &amp; RBAC</span>
+</div>
+<h3 class="nb-bp-card__title">Forward Deployed Engineering (FDE) and AI-Assisted Field Workflows: Embedded Delivery, Upstream Productization and Azure FDE</h3>
+<p class="nb-bp-card__summary">A forward deployed engineer (FDE) embeds directly with a client to scope, customize, integrate, and ship a product into production — closing the gap between raw capabilities and messy enterprise environments while feeding lessons back upstream. Pair the...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/forward-deployed-engineering/#architectural-blueprint-forward-deployed-engineering-fde-and-ai-assisted-field-architecture-workflows">📖 Deep Dive</a>
+<a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_forward_deployed_engineering_fde_ai_agents.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
 </div>
 </div>
 </article>

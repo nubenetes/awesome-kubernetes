@@ -280,7 +280,7 @@ When unit economics, privacy, or sovereignty require self-hosted models on **Kub
   - **(2026)** [StepFun Step 5 API on Together AI: Pricing, Context Window & Code](https://www.together.ai/blog/step-5-api) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> — Serverless API guide and empirical caching/cost benchmark for StepFun Step 5 (`stepfun-ai/Step-5`, 1M context window) on Together AI.
 
 ---
-💡 **Explore Related:** [AI Engineering Roadmap](./ai-engineering.md) | [AI Engineering: Core AI & Models](./ai-eng-core-stack.md) | [AI Engineering: App Frameworks](./ai-eng-app-frameworks.md)
+💡 **Explore Related:** [AI Engineering Roadmap](./ai-engineering.md) | [Forward Deployed Engineering (FDE)](./forward-deployed-engineering.md) | [AI Engineering: Core AI & Models](./ai-eng-core-stack.md)
 
 🔗 **See Also:** [AWS](./aws.md) | [Azure](./azure.md)
 

@@ -18,7 +18,7 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 
 <div class="v2-tag-heatmap">
 <a class="v2-heat-tag v2-heat-3" href="#ai" title="58 resources">AI<span class="v2-heat-n">58</span></a>
-<a class="v2-heat-tag v2-heat-3" href="#ai-agents" title="83 resources">Ai-Agents<span class="v2-heat-n">83</span></a>
+<a class="v2-heat-tag v2-heat-3" href="#ai-agents" title="85 resources">Ai-Agents<span class="v2-heat-n">85</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#ai-driven-defense" title="3 resources">Ai-Driven-Defense<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#ai-factory" title="6 resources">Ai-Factory<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#ai-infrastructure" title="7 resources">Ai-Infrastructure<span class="v2-heat-n">7</span></a>
@@ -41,9 +41,9 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 <a class="v2-heat-tag v2-heat-1" href="#case-study-2" title="4 resources">Case-Study<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#ci-cd" title="6 resources">Ci-Cd<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#cicd" title="5 resources">Cicd<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-3" href="#cloud-ai" title="94 resources">CLOUD-AI<span class="v2-heat-n">94</span></a>
+<a class="v2-heat-tag v2-heat-3" href="#cloud-ai" title="96 resources">CLOUD-AI<span class="v2-heat-n">96</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#code-generation" title="3 resources">Code-Generation<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-6" href="#community-tool" title="8224 resources">Community-Tool<span class="v2-heat-n">8224</span></a>
+<a class="v2-heat-tag v2-heat-6" href="#community-tool" title="8225 resources">Community-Tool<span class="v2-heat-n">8225</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#compliance" title="3 resources">Compliance<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#computer-use" title="3 resources">Computer-Use<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#computer-vision" title="5 resources">Computer-Vision<span class="v2-heat-n">5</span></a>
@@ -51,7 +51,7 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 <a class="v2-heat-tag v2-heat-2" href="#cuda" title="12 resources">Cuda<span class="v2-heat-n">12</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#data-center" title="4 resources">Data-Center<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#data-engineering" title="6 resources">Data-Engineering<span class="v2-heat-n">6</span></a>
-<a class="v2-heat-tag v2-heat-5" href="#de-facto-standard" title="1280 resources">De Facto Standard<span class="v2-heat-n">1280</span></a>
+<a class="v2-heat-tag v2-heat-5" href="#de-facto-standard" title="1281 resources">De Facto Standard<span class="v2-heat-n">1281</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#devsecops" title="4 resources">Devsecops<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#digital-twin" title="5 resources">Digital-Twin<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#distributed-training" title="3 resources">Distributed-Training<span class="v2-heat-n">3</span></a>
@@ -61,11 +61,12 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 <a class="v2-heat-tag v2-heat-2" href="#edge-ai" title="9 resources">Edge-Ai<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#edge-computing" title="5 resources">Edge-Computing<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#embeddings" title="4 resources">Embeddings<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-5" href="#emerging" title="958 resources">Emerging<span class="v2-heat-n">958</span></a>
+<a class="v2-heat-tag v2-heat-5" href="#emerging" title="971 resources">Emerging<span class="v2-heat-n">971</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#enterprise-ai" title="4 resources">Enterprise-Ai<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-5" href="#enterprise-stable" title="1369 resources">Enterprise-Stable<span class="v2-heat-n">1369</span></a>
+<a class="v2-heat-tag v2-heat-5" href="#enterprise-stable" title="1373 resources">Enterprise-Stable<span class="v2-heat-n">1373</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#etcd" title="3 resources">Etcd<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#evaluation" title="10 resources">Evaluation<span class="v2-heat-n">10</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#fde" title="11 resources">FDE<span class="v2-heat-n">11</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#fine-tuning" title="5 resources">Fine-Tuning<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#finops" title="11 resources">Finops<span class="v2-heat-n">11</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#foundation-models" title="5 resources">Foundation-Models<span class="v2-heat-n">5</span></a>
@@ -79,7 +80,7 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 <a class="v2-heat-tag v2-heat-1" href="#gpu-acceleration" title="4 resources">Gpu-Acceleration<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#gpu-optimization" title="3 resources">Gpu-Optimization<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#gpu-orchestration" title="3 resources">Gpu-Orchestration<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-5" href="#guide" title="1254 resources">Guide<span class="v2-heat-n">1254</span></a>
+<a class="v2-heat-tag v2-heat-5" href="#guide" title="1261 resources">Guide<span class="v2-heat-n">1261</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#hardware" title="9 resources">Hardware<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#hardware-acceleration" title="6 resources">Hardware-Acceleration<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#headlamp" title="4 resources">Headlamp<span class="v2-heat-n">4</span></a>
@@ -92,12 +93,12 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 <a class="v2-heat-tag v2-heat-1" href="#knowledge-graph" title="3 resources">Knowledge-Graph<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-3" href="#kubernetes" title="36 resources">Kubernetes<span class="v2-heat-n">36</span></a>
 <a class="v2-heat-tag v2-heat-4" href="#legacy" title="676 resources">Legacy<span class="v2-heat-n">676</span></a>
-<a class="v2-heat-tag v2-heat-4" href="#llm" title="292 resources">LLM<span class="v2-heat-n">292</span></a>
+<a class="v2-heat-tag v2-heat-4" href="#llm" title="293 resources">LLM<span class="v2-heat-n">293</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#llm-ops" title="3 resources">Llm-Ops<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#llmops" title="6 resources">Llmops<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#lora" title="3 resources">Lora<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#machine-learning" title="4 resources">Machine-Learning<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-4" href="#mcp" title="314 resources">MCP<span class="v2-heat-n">314</span></a>
+<a class="v2-heat-tag v2-heat-4" href="#mcp" title="318 resources">MCP<span class="v2-heat-n">318</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#memory-management" title="4 resources">Memory-Management<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#metrics" title="3 resources">Metrics<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#microservices" title="6 resources">Microservices<span class="v2-heat-n">6</span></a>
@@ -140,7 +141,7 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 <a class="v2-heat-tag v2-heat-2" href="#simulation" title="9 resources">Simulation<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#slm" title="3 resources">Slm<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-4" href="#sovereign-eu" title="205 resources">SOVEREIGN-EU<span class="v2-heat-n">205</span></a>
-<a class="v2-heat-tag v2-heat-4" href="#spanish-content" title="213 resources">Spanish<span class="v2-heat-n">213</span></a>
+<a class="v2-heat-tag v2-heat-4" href="#spanish-content" title="214 resources">Spanish<span class="v2-heat-n">214</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#sre" title="11 resources">SRE<span class="v2-heat-n">11</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#storage" title="9 resources">Storage<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#supply-chain" title="3 resources">Supply-Chain<span class="v2-heat-n">3</span></a>
@@ -164,18 +165,18 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 
 ### Maturity and Quality
 
-1. [De Facto Standard](#de-facto-standard) (1280 resources)
-1. [Enterprise-Stable](#enterprise-stable) (1369 resources)
-1. [Emerging](#emerging) (958 resources)
-1. [Guide](#guide) (1254 resources)
+1. [De Facto Standard](#de-facto-standard) (1281 resources)
+1. [Enterprise-Stable](#enterprise-stable) (1373 resources)
+1. [Emerging](#emerging) (971 resources)
+1. [Guide](#guide) (1261 resources)
 1. [Case Study](#case-study) (180 resources)
-1. [Community-Tool](#community-tool) (8224 resources)
+1. [Community-Tool](#community-tool) (8225 resources)
 1. [Legacy](#legacy) (676 resources)
-1. [Spanish Content](#spanish-content) (213 resources)
+1. [Spanish Content](#spanish-content) (214 resources)
 
 ### Technical Domains
 
-[GPU](#gpu) (412) · [MCP](#mcp) (314) · [LLM](#llm) (292) · [DRP-RESILIENCE](#drp-resilience) (267) · [SOVEREIGN-EU](#sovereign-eu) (205) · [Neocloud](#neocloud) (110) · [MLOPS](#mlops) (100) · [HYPERVISOR](#hypervisor) (95) · [CLOUD-AI](#cloud-ai) (94) · [EBPF](#ebpf) (84) · [Ai-Agents](#ai-agents) (83) · [AI](#ai) (58) · [IAC](#iac) (55) · [RAG](#rag) (49) · [Terraform](#terraform) (41) · [Kubernetes](#kubernetes) (36) · [Security](#security) (35) · [Azure](#azure) (27) · [Networking](#networking) (14) · [Robotics](#robotics) (13) · [Cuda](#cuda) (12) · [Moe](#moe) (12) · [Automation](#automation) (11) · [Finops](#finops) (11) · [SRE](#sre) (11) · [Ai-Platform](#ai-platform) (10) · [Evaluation](#evaluation) (10) · [Multimodal](#multimodal) (10) · [Edge-Ai](#edge-ai) (9) · [Hardware](#hardware) (9) · [Observability](#observability) (9) · [Serverless](#serverless) (9) · [Simulation](#simulation) (9) · [Storage](#storage) (9) · [Tensorrt](#tensorrt) (9) · [Architecture](#architecture) (8) · [Performance](#performance) (8) · [Ai-Infrastructure](#ai-infrastructure) (7) · [Gpt-6](#gpt-6) (7) · [OKF](#okf) (7) · [Pytorch](#pytorch) (7) · [Ai-Factory](#ai-factory) (6) · [Ai-Safety](#ai-safety) (6) · [AWS](#aws) (6) · [Ci-Cd](#ci-cd) (6) · [Data-Engineering](#data-engineering) (6) · [Hardware-Acceleration](#hardware-acceleration) (6) · [Llmops](#llmops) (6) · [Microservices](#microservices) (6) · [Tool-Calling](#tool-calling) (6) · [Benchmark](#benchmark) (5) · [Cicd](#cicd) (5) · [Computer-Vision](#computer-vision) (5) · [Digital-Twin](#digital-twin) (5) · [Edge-Computing](#edge-computing) (5) · [Fine-Tuning](#fine-tuning) (5) · [Foundation-Models](#foundation-models) (5) · [Open-Source](#open-source) (5) · [Open-Weights](#open-weights) (5) · [Optimization](#optimization) (5) · [Performance-Optimization](#performance-optimization) (5) · [Python](#python) (5) · [Resource-Management](#resource-management) (5) · [Rust](#rust) (5) · [Scheduling](#scheduling) (5) · [Aiops](#aiops) (4) · [API](#api) (4) · [Asr](#asr) (4) · [Autoscaling](#autoscaling) (4) · [Aws-Trainium](#aws-trainium) (4) · [Benchmarking](#benchmarking) (4) · [Case-Study](#case-study-2) (4) · [Cost-Optimization](#cost-optimization) (4) · [Data-Center](#data-center) (4) · [Devsecops](#devsecops) (4) · [Embeddings](#embeddings) (4) · [Enterprise-Ai](#enterprise-ai) (4) · [Git](#git) (4) · [Governance](#governance) (4) · [Gpu-Acceleration](#gpu-acceleration) (4) · [Headlamp](#headlamp) (4) · [Hpc](#hpc) (4) · [Infrastructure](#infrastructure) (4) · [Machine-Learning](#machine-learning) (4) · [Memory-Management](#memory-management) (4) · [Platform-Engineering](#platform-engineering) (4) · [Profiling](#profiling) (4) · [Reinforcement-Learning](#reinforcement-learning) (4) · [Tooling](#tooling) (4) · [Transformers](#transformers) (4) · [Ui](#ui) (4) · [Voice-Ai](#voice-ai) (4) · [Waf](#waf) (4) · [Workflow-Automation](#workflow-automation) (4) · [Ai-Driven-Defense](#ai-driven-defense) (3) · [Ai-Security](#ai-security) (3) · [Analytics](#analytics) (3) · [Code-Generation](#code-generation) (3) · [Compliance](#compliance) (3) · [Computer-Use](#computer-use) (3) · [Distributed-Training](#distributed-training) (3) · [Dra](#dra) (3) · [Etcd](#etcd) (3) · [Github-Actions](#github-actions) (3) · [GITOPS](#gitops) (3) · [Gpu-Optimization](#gpu-optimization) (3) · [Gpu-Orchestration](#gpu-orchestration) (3) · [Healthcare](#healthcare) (3) · [Inference-Optimization](#inference-optimization) (3) · [Knowledge-Graph](#knowledge-graph) (3) · [Llm-Ops](#llm-ops) (3) · [Lora](#lora) (3) · [Metrics](#metrics) (3) · [Multi-Cloud](#multi-cloud) (3) · [Nemotron](#nemotron) (3) · [Ocr](#ocr) (3) · [Open-Science](#open-science) (3) · [Openusd](#openusd) (3) · [Orchestration](#orchestration) (3) · [Quantization](#quantization) (3) · [Recommendation-Systems](#recommendation-systems) (3) · [Release](#release) (3) · [Research](#research) (3) · [Retail](#retail) (3) · [Service-Mesh](#service-mesh) (3) · [Slm](#slm) (3) · [Supply-Chain](#supply-chain) (3) · [Threat-Intelligence](#threat-intelligence) (3) · [Tts](#tts) (3) · [Vlm](#vlm) (3) · [Vulnerability-Management](#vulnerability-management) (3) · [Zero-Trust](#zero-trust) (3)
+[GPU](#gpu) (412) · [MCP](#mcp) (318) · [LLM](#llm) (293) · [DRP-RESILIENCE](#drp-resilience) (267) · [SOVEREIGN-EU](#sovereign-eu) (205) · [Neocloud](#neocloud) (110) · [MLOPS](#mlops) (100) · [CLOUD-AI](#cloud-ai) (96) · [HYPERVISOR](#hypervisor) (95) · [Ai-Agents](#ai-agents) (85) · [EBPF](#ebpf) (84) · [AI](#ai) (58) · [IAC](#iac) (55) · [RAG](#rag) (49) · [Terraform](#terraform) (41) · [Kubernetes](#kubernetes) (36) · [Security](#security) (35) · [Azure](#azure) (27) · [Networking](#networking) (14) · [Robotics](#robotics) (13) · [Cuda](#cuda) (12) · [Moe](#moe) (12) · [Automation](#automation) (11) · [FDE](#fde) (11) · [Finops](#finops) (11) · [SRE](#sre) (11) · [Ai-Platform](#ai-platform) (10) · [Evaluation](#evaluation) (10) · [Multimodal](#multimodal) (10) · [Edge-Ai](#edge-ai) (9) · [Hardware](#hardware) (9) · [Observability](#observability) (9) · [Serverless](#serverless) (9) · [Simulation](#simulation) (9) · [Storage](#storage) (9) · [Tensorrt](#tensorrt) (9) · [Architecture](#architecture) (8) · [Performance](#performance) (8) · [Ai-Infrastructure](#ai-infrastructure) (7) · [Gpt-6](#gpt-6) (7) · [OKF](#okf) (7) · [Pytorch](#pytorch) (7) · [Ai-Factory](#ai-factory) (6) · [Ai-Safety](#ai-safety) (6) · [AWS](#aws) (6) · [Ci-Cd](#ci-cd) (6) · [Data-Engineering](#data-engineering) (6) · [Hardware-Acceleration](#hardware-acceleration) (6) · [Llmops](#llmops) (6) · [Microservices](#microservices) (6) · [Tool-Calling](#tool-calling) (6) · [Benchmark](#benchmark) (5) · [Cicd](#cicd) (5) · [Computer-Vision](#computer-vision) (5) · [Digital-Twin](#digital-twin) (5) · [Edge-Computing](#edge-computing) (5) · [Fine-Tuning](#fine-tuning) (5) · [Foundation-Models](#foundation-models) (5) · [Open-Source](#open-source) (5) · [Open-Weights](#open-weights) (5) · [Optimization](#optimization) (5) · [Performance-Optimization](#performance-optimization) (5) · [Python](#python) (5) · [Resource-Management](#resource-management) (5) · [Rust](#rust) (5) · [Scheduling](#scheduling) (5) · [Aiops](#aiops) (4) · [API](#api) (4) · [Asr](#asr) (4) · [Autoscaling](#autoscaling) (4) · [Aws-Trainium](#aws-trainium) (4) · [Benchmarking](#benchmarking) (4) · [Case-Study](#case-study-2) (4) · [Cost-Optimization](#cost-optimization) (4) · [Data-Center](#data-center) (4) · [Devsecops](#devsecops) (4) · [Embeddings](#embeddings) (4) · [Enterprise-Ai](#enterprise-ai) (4) · [Git](#git) (4) · [Governance](#governance) (4) · [Gpu-Acceleration](#gpu-acceleration) (4) · [Headlamp](#headlamp) (4) · [Hpc](#hpc) (4) · [Infrastructure](#infrastructure) (4) · [Machine-Learning](#machine-learning) (4) · [Memory-Management](#memory-management) (4) · [Platform-Engineering](#platform-engineering) (4) · [Profiling](#profiling) (4) · [Reinforcement-Learning](#reinforcement-learning) (4) · [Tooling](#tooling) (4) · [Transformers](#transformers) (4) · [Ui](#ui) (4) · [Voice-Ai](#voice-ai) (4) · [Waf](#waf) (4) · [Workflow-Automation](#workflow-automation) (4) · [Ai-Driven-Defense](#ai-driven-defense) (3) · [Ai-Security](#ai-security) (3) · [Analytics](#analytics) (3) · [Code-Generation](#code-generation) (3) · [Compliance](#compliance) (3) · [Computer-Use](#computer-use) (3) · [Distributed-Training](#distributed-training) (3) · [Dra](#dra) (3) · [Etcd](#etcd) (3) · [Github-Actions](#github-actions) (3) · [GITOPS](#gitops) (3) · [Gpu-Optimization](#gpu-optimization) (3) · [Gpu-Orchestration](#gpu-orchestration) (3) · [Healthcare](#healthcare) (3) · [Inference-Optimization](#inference-optimization) (3) · [Knowledge-Graph](#knowledge-graph) (3) · [Llm-Ops](#llm-ops) (3) · [Lora](#lora) (3) · [Metrics](#metrics) (3) · [Multi-Cloud](#multi-cloud) (3) · [Nemotron](#nemotron) (3) · [Ocr](#ocr) (3) · [Open-Science](#open-science) (3) · [Openusd](#openusd) (3) · [Orchestration](#orchestration) (3) · [Quantization](#quantization) (3) · [Recommendation-Systems](#recommendation-systems) (3) · [Release](#release) (3) · [Research](#research) (3) · [Retail](#retail) (3) · [Service-Mesh](#service-mesh) (3) · [Slm](#slm) (3) · [Supply-Chain](#supply-chain) (3) · [Threat-Intelligence](#threat-intelligence) (3) · [Tts](#tts) (3) · [Vlm](#vlm) (3) · [Vulnerability-Management](#vulnerability-management) (3) · [Zero-Trust](#zero-trust) (3)
 
 ### Language and Format
 
@@ -188,7 +189,7 @@ Resources indexed by their primary source language or document format.
 ## De Facto Standard {#de-facto-standard}
 
 <details markdown="1">
-<summary>Click to view top 60 of 1280 resources under De Facto Standard</summary>
+<summary>Click to view top 60 of 1281 resources under De Facto Standard</summary>
 
   - **(2026)** [==Google Agent Development Kit (ADK)==](https://github.com/google/adk-python) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI]</span> <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./GoogleCloudPlatform.md)*
   - **(2026)** [==github.com/backstage/backstage==](https://github.com/backstage/backstage) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — *Go to [Section](./devops.md)*
@@ -251,7 +252,7 @@ Resources indexed by their primary source language or document format.
   - **(2023)** [==Awesome Scalability==](https://github.com/binhnguyennus/awesome-scalability) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — *Go to [Section](./other-awesome-lists.md)*
   - **(2023)** [==The Book of Secret Knowledge 🌟==](https://github.com/trimstray/the-book-of-secret-knowledge) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — *Go to [Section](./other-awesome-lists.md)*
 
-*... and 1220 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
+*... and 1221 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>
@@ -261,7 +262,7 @@ Resources indexed by their primary source language or document format.
 ## Enterprise-Stable {#enterprise-stable}
 
 <details markdown="1">
-<summary>Click to view top 60 of 1369 resources under Enterprise-Stable</summary>
+<summary>Click to view top 60 of 1373 resources under Enterprise-Stable</summary>
 
   - **(2026)** [**oauth2-proxy/oauth2-proxy: OAuth2 Proxy 🌟**](https://github.com/oauth2-proxy/oauth2-proxy) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — *Go to [Section](./devsecops.md)*
   - **(2025)** [**Google Agents CLI**](https://github.com/google/agents-cli) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./GoogleCloudPlatform.md)*
@@ -324,7 +325,7 @@ Resources indexed by their primary source language or document format.
   - **(2026)** [**Keptn**](https://nubenetes.com/keptn) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span> — *Go to [Section](./devops-tools.md)*
   - **(2026)** [**The Home Repo: The effortless multi-repo agent setup**](https://www.youtube.com/watch?v=hWe-j78vNpc) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./ai-agents-mcp.md)*
 
-*... and 1309 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
+*... and 1313 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>
@@ -334,7 +335,7 @@ Resources indexed by their primary source language or document format.
 ## Emerging {#emerging}
 
 <details markdown="1">
-<summary>Click to view top 60 of 958 resources under Emerging</summary>
+<summary>Click to view top 60 of 971 resources under Emerging</summary>
 
   - **(2026)** [Perses v0.55.1 Release](https://github.com/perses/perses/releases/tag/v0.55.1) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./aws.md)*
   - **(2026)** [Proxmox VE Terraform Provider (bpg/proxmox)](https://github.com/bpg/terraform-provider-proxmox) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — *Go to [Section](./eu-cloud-iac-maturity.md)*
@@ -397,7 +398,7 @@ Resources indexed by their primary source language or document format.
   - **(2026)** [Gemini API Tool Retrieval for Efficient Agent Scaling](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [Harness Engineering Through Configuration: What VAKRA Taught CUGA](https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./ai-agents-mcp.md)*
 
-*... and 898 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
+*... and 911 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>
@@ -407,7 +408,7 @@ Resources indexed by their primary source language or document format.
 ## Guide {#guide}
 
 <details markdown="1">
-<summary>Click to view top 60 of 1254 resources under Guide</summary>
+<summary>Click to view top 60 of 1261 resources under Guide</summary>
 
   - **(2026)** [==AI Agents for Beginners (Microsoft)==](https://github.com/microsoft/ai-agents-for-beginners) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI]</span> <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [==bregman-arie/devops-exercises 🌟==](https://github.com/bregman-arie/devops-exercises) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — *Go to [Section](./demos.md)*
@@ -470,7 +471,7 @@ Resources indexed by their primary source language or document format.
   - **(2023)** [==redhat.com: An Architect's guide to APIs: SOAP, REST, GraphQL, and gRPC 🌟==](https://www.redhat.com/en/blog/apis-soap-rest-graphql-grpc) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> — *Go to [Section](./api.md)*
   - **(2023)** [==freecodecamp.org: REST API Design Best Practices Handbook – How to Build a REST API with JavaScript, Node.js, and Express.js==](https://www.freecodecamp.org/news/rest-api-design-best-practices-build-a-rest-api) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — *Go to [Section](./api.md)*
 
-*... and 1194 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
+*... and 1201 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>
@@ -553,7 +554,7 @@ Resources indexed by their primary source language or document format.
 ## Community-Tool {#community-tool}
 
 <details markdown="1">
-<summary>Click to view top 60 of 8224 resources under Community-Tool</summary>
+<summary>Click to view top 60 of 8225 resources under Community-Tool</summary>
 
   - **(2023)** [tensorchord/envd: Reproducible development environment for AI/ML 🌟](https://github.com/tensorchord/envd) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — *Go to [Section](./mlops.md)*
   - **(2024)** [github.com/idoavrah/terraform-tui: TFTUI - The Terraform textual UI](https://github.com/idoavrah/terraform-tui) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./terraform.md)*
@@ -616,7 +617,7 @@ Resources indexed by their primary source language or document format.
   - **(2024)** [azure.github.io/AppService: General availability of Diagnostics tools for App Service on Linux Node.js apps](https://azure.github.io/AppService/2024/01/05/Diagnose-Tools-for-NodeJs-Linux-apps.html) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./azure.md)*
   - **(2024)** [techcommunity.microsoft.com: Azure Pricing: How to navigate Azure pricing options and resources 🌟](https://techcommunity.microsoft.com/blog/azuregovernanceandmanagementblog/azure-pricing-how-to-navigate-azure-pricing-options-and-resources/4166276) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./finops.md)*
 
-*... and 8164 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
+*... and 8165 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>
@@ -699,7 +700,7 @@ Resources indexed by their primary source language or document format.
 ## Spanish Content {#spanish-content}
 
 <details markdown="1">
-<summary>Click to view top 60 of 213 resources under Spanish Content</summary>
+<summary>Click to view top 60 of 214 resources under Spanish Content</summary>
 
   - **(2024)** [==NodeJS Best Practices (Spanish Translation)==](https://github.com/goldbergyoni/nodebestpractices/blob/spanish-translation/README.spanish.md) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span> — *Go to [Section](./cheatsheets.md)*
   - **(2026)** [==IaC Infrastructure as Code==](https://nubenetes.com/iac) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span> — *Go to [Section](./devops.md)*
@@ -733,6 +734,7 @@ Resources indexed by their primary source language or document format.
   - **(2020)** [**scrum.org: Scrum no es una metodología, es un marco de trabajo**](https://www.scrum.org/resources/blog/scrum-no-es-una-metodologia-es-un-marco-de-trabajo) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span> — *Go to [Section](./project-management-methodology.md)*
   - **(2026)** [Cecabank API Market](https://apimarket.cecabank.es) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span> — *Go to [Section](./developerportals.md)*
   - **(2026)** [santalucia.es](https://api-market.santalucia.es) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span> — *Go to [Section](./developerportals.md)*
+  - **(2026)** [Soy Henry: Que es un Forward Deployed Engineer: rol, habilidades y por que exploto en un semestre](https://www.soyhenry.com/blog/que-es-un-forward-deployed-engineer-rol-habilidades-y-por-que-exploto-en-un-semestre) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[FDE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span> — *Go to [Section](./forward-deployed-engineering.md)*
   - **(2026)** [systemadmin.es](https://systemadmin.es) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span> — *Go to [Section](./linux.md)*
   - **(2026)** [linuxadictos.com](https://www.linuxadictos.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span> — *Go to [Section](./linux.md)*
   - **(2026)** [muylinux.com](https://www.muylinux.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span> — *Go to [Section](./linux.md)*
@@ -760,9 +762,8 @@ Resources indexed by their primary source language or document format.
   - **(2020)** [ituser.es: Las principales habilidades que un arquitecto cloud necesita para triunfar](https://www.ituser.es/opinion/2020/07/las-principales-habilidades-que-un-arquitecto-cloud-necesita-para-triunfar) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span> — *Go to [Section](./introduction.md)*
   - **(2020)** [lavanguardia.com: Por qué la transformación digital es mentira 🌟](https://www.lavanguardia.com/economia/20201014/484036217179/transformacion-digital-empresas-foncillas-pf-video-seo-lv.html) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span> — *Go to [Section](./introduction.md)*
   - **(2020)** [You Bet That APIs Power DevOps Tools](https://seguridad-informacion.blogspot.com/2020/07/you-bet-that-apis-power-devops-tools.html) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span> — *Go to [Section](./api.md)*
-  - **(2020)** [xataka.com: IBM se multiplica: la IBM de siempre mantiene el foco en la nube, pero crea una nueva empresa para los servicios de red gestionados 🌟](https://www.xataka.com/pro/ibm-se-parte-dos-109-anos-despues-nube-da-dinero-que-se-creara-empresa-centrada-ella) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span> — *Go to [Section](./ibm_cloud.md)*
 
-*... and 153 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
+*... and 154 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>
@@ -772,7 +773,7 @@ Resources indexed by their primary source language or document format.
 ## Ai-Agents {#ai-agents}
 
 <details markdown="1">
-<summary>Click to view top 60 of 83 resources under Ai-Agents</summary>
+<summary>Click to view top 60 of 85 resources under Ai-Agents</summary>
 
   - **(2026)** [**OpenSandbox**](https://github.com/opensandbox-group/OpenSandbox) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-AGENTS]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[DOCKER]</span> <span class='md-tag md-tag--primary'>[KUBERNETES]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[MCP]</span> <span class='md-tag md-tag--primary'>[SANDBOX]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**FastMCP**](https://github.com/PrefectHQ/fastmcp) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-AGENTS]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[FRAMEWORKS]</span> <span class='md-tag md-tag--primary'>[MCP]</span> <span class='md-tag md-tag--primary'>[PYTHON]</span> — *Go to [Section](./ai-agents-mcp.md)*
@@ -835,7 +836,7 @@ Resources indexed by their primary source language or document format.
   - **(2026)** [**How to Train a Cross-Embodiment Robot Navigation Policy with AI Agents**](https://developer.nvidia.com/blog/how-to-train-a-cross-embodiment-robot-navigation-policy-with-ai-agents) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AGENTIC-AI]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[REINFORCEMENT-LEARNING]</span> <span class='md-tag md-tag--primary'>[ROBOTICS]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**Solving Agentic AI Fleet Challenges with NVIDIA Vera CPU**](https://developer.nvidia.com/blog/solving-agentic-ai-fleet-challenges-with-nvidia-vera-cpu) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AGENTIC-AI]</span> <span class='md-tag md-tag--primary'>[ARM]</span> <span class='md-tag md-tag--primary'>[CPU]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[HARDWARE]</span> — *Go to [Section](./ai-agents-mcp.md)*
 
-*... and 23 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
+*... and 25 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>
@@ -1011,7 +1012,7 @@ Resources indexed by their primary source language or document format.
   - **(2026)** [**NVIDIA RTX Spark Powers Neural Rendering and AI Characters in Games**](https://developer.nvidia.com/blog/nvidia-rtx-spark-powers-neural-rendering-and-ai-characters-in-games) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI]</span> <span class='md-tag md-tag--primary'>[BLACKWELL]</span> <span class='md-tag md-tag--primary'>[DLSS]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[NEURAL-RENDERING]</span> <span class='md-tag md-tag--primary'>[NVIDIA-ACE]</span> <span class='md-tag md-tag--primary'>[RTX]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**Cross-request KV cache exposure in the GLM-5.3 Workers AI model, and our remediation with SGLang**](https://blog.cloudflare.com/kv-cache-exposure-remediation) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI]</span> <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--primary'>[EDGE]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag md-tag--primary'>[SGLANG]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**ChatGPT Work and the Expanding World of Enterprise Automation**](https://openai.com/index/chatgpt-expanding-world-of-work) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[MCP]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> — *Go to [Section](./ai-agents-mcp.md)*
-  - **(2026)** [**What forward deployed engineering means at OpenAI**](https://openai.com/index/forward-deployed-engineering-means) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-ADOPTION]</span> <span class='md-tag md-tag--primary'>[ENGINEERING-PRACTICES]</span> <span class='md-tag md-tag--primary'>[ENTERPRISE-INTEGRATION]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — *Go to [Section](./ai-agents-mcp.md)*
+  - **(2026)** [**What forward deployed engineering means at OpenAI**](https://openai.com/index/forward-deployed-engineering-means) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-ADOPTION]</span> <span class='md-tag md-tag--primary'>[ENGINEERING-PRACTICES]</span> <span class='md-tag md-tag--primary'>[ENTERPRISE-INTEGRATION]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[FDE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**Introducing OlmoEarth embeddings: Custom embedding exports from OlmoEarth Studio for downstream analysis**](https://huggingface.co/blog/allenai/olmoearth-embeddings) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI]</span> <span class='md-tag md-tag--primary'>[EMBEDDINGS]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GEOSPATIAL]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[VISION]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**Design Proteins with RFD4-Proteina Using Reward-Guided Inference-Time Search**](https://developer.nvidia.com/blog/design-proteins-with-rfd4-proteina-using-reward-guided-inference-time-search) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI]</span> <span class='md-tag md-tag--primary'>[BIONEMO]</span> <span class='md-tag md-tag--primary'>[DIGITAL-BIOLOGY]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[FOUNDATION-MODELS]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**Open source maintainership in the age of AI**](https://kubernetes.io/blog/2026/06/26/open-source-maintainership-in-the-age-of-ai) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI]</span> <span class='md-tag md-tag--primary'>[COMMUNITY-REFERENCE]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[MAINTAINERSHIP]</span> <span class='md-tag md-tag--primary'>[OPEN-SOURCE]</span> — *Go to [Section](./ai-agents-mcp.md)*
@@ -1301,7 +1302,7 @@ Resources indexed by their primary source language or document format.
 ## CLOUD-AI {#cloud-ai}
 
 <details markdown="1">
-<summary>Click to view top 60 of 94 resources under CLOUD-AI</summary>
+<summary>Click to view top 60 of 96 resources under CLOUD-AI</summary>
 
   - **(2026)** [==Google Agent Development Kit (ADK)==](https://github.com/google/adk-python) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI]</span> <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./GoogleCloudPlatform.md)*
   - **(2026)** [==AI Agents for Beginners (Microsoft)==](https://github.com/microsoft/ai-agents-for-beginners) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI]</span> <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./ai-agents-mcp.md)*
@@ -1364,7 +1365,7 @@ Resources indexed by their primary source language or document format.
   - **(2026)** [Stop treating agents as one-off projects and start running them as a continuous discipline](https://azure.microsoft.com/en-us/blog/stop-treating-agents-as-one-off-projects-and-start-running-them-as-a-continuous-discipline) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./ai.md)*
   - **(2026)** [What's new in Microsoft Foundry | Ignite 2026](https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./ai.md)*
 
-*... and 34 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
+*... and 36 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>
@@ -1816,6 +1817,29 @@ Resources indexed by their primary source language or document format.
   - **(2026)** [**BenchMIRT: What are LLM benchmarks actually measuring?**](https://huggingface.co/blog/allenai/benchmirt) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[EVALUATION]</span> <span class='md-tag md-tag--primary'>[IRT]</span> <span class='md-tag md-tag--primary'>[LLM-BENCHMARKS]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**Measuring benchmark optimization in speech recognition**](https://huggingface.co/blog/asr-benchmark-optimization) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[ASR]</span> <span class='md-tag md-tag--primary'>[BENCHMARK-OPTIMIZATION]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[EVALUATION]</span> <span class='md-tag md-tag--primary'>[SPEECH-RECOGNITION]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**Advancing Computer Use with Ironclad**](https://openai.com/index/advancing-computer-use-with-ironclad) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AGENTIC-AI]</span> <span class='md-tag md-tag--primary'>[COMPUTER-USE]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[EVALUATION]</span> <span class='md-tag md-tag--primary'>[WORKFLOW-AUTOMATION]</span> — *Go to [Section](./ai-agents-mcp.md)*
+
+</details>
+
+</div>
+
+<div class="v2-tag-section" markdown="1">
+
+## FDE {#fde}
+
+<details markdown="1">
+<summary>Click to view 11 resources under FDE</summary>
+
+  - **(2026)** [**Introducing OpenAI for Singapore**](https://openai.com/index/introducing-openai-for-singapore) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[FDE]</span> — *Go to [Section](./ai-agents-mcp.md)*
+  - **(2026)** [**What forward deployed engineering means at OpenAI**](https://openai.com/index/forward-deployed-engineering-means) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-ADOPTION]</span> <span class='md-tag md-tag--primary'>[ENGINEERING-PRACTICES]</span> <span class='md-tag md-tag--primary'>[ENTERPRISE-INTEGRATION]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[FDE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — *Go to [Section](./ai-agents-mcp.md)*
+  - **(2026)** [**DoiT: What Is a Forward Deployed Engineer?**](https://www.doit.com/blog/forward-deployed-engineer) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[FDE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — *Go to [Section](./forward-deployed-engineering.md)*
+  - **(2026)** [**Wikipedia: Forward Deployed Engineer**](https://en.wikipedia.org/wiki/Forward_deployed_engineer) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[FDE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — *Go to [Section](./forward-deployed-engineering.md)*
+  - **(2026)** [**Agentic AI System Course — Ch. 19 Operations and Forward-Deployed Agents**](https://github.com/bryanyzhu/agentic-ai-system-course) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-AGENTS]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[FDE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — *Go to [Section](./forward-deployed-engineering.md)*
+  - **(2026)** [**Forward Deployed Engineer Playbooks (rpraharaj/forward-deployed-engineer)**](https://github.com/rpraharaj/forward-deployed-engineer) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-AGENTS]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[FDE]</span> — *Go to [Section](./forward-deployed-engineering.md)*
+  - **(2026)** [Soy Henry: Que es un Forward Deployed Engineer: rol, habilidades y por que exploto en un semestre](https://www.soyhenry.com/blog/que-es-un-forward-deployed-engineer-rol-habilidades-y-por-que-exploto-en-un-semestre) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[FDE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span> — *Go to [Section](./forward-deployed-engineering.md)*
+  - **(2026)** [OpenAI Careers: Forward Deployed Engineer (FDE) Role Specification](https://openai.com/careers/forward-deployed-engineer-(fde) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[FDE]</span> — *Go to [Section](./forward-deployed-engineering.md)*
+  - **(2026)** [YouTube: What Is a Forward Deployed Engineer (FDE)?](https://www.youtube.com/watch?v=cgPCgLaVafE) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[FDE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — *Go to [Section](./forward-deployed-engineering.md)*
+  - **(2026)** [Forward Deployed Engineer Roadmap (techmahato/forward-deployed-engineer-roadmap)](https://github.com/techmahato/forward-deployed-engineer-roadmap) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[FDE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — *Go to [Section](./forward-deployed-engineering.md)*
+  - **(2026)** [Azure FDE — Open-Source Azure Architecture Agent (roie9876/azure-fde)](https://github.com/roie9876/azure-fde) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[FDE]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./forward-deployed-engineering.md)*
 
 </details>
 
@@ -2451,7 +2475,7 @@ Resources indexed by their primary source language or document format.
 ## LLM {#llm}
 
 <details markdown="1">
-<summary>Click to view top 60 of 292 resources under LLM</summary>
+<summary>Click to view top 60 of 293 resources under LLM</summary>
 
   - **(2026)** [==Google Agent Development Kit (ADK)==](https://github.com/google/adk-python) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI]</span> <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./GoogleCloudPlatform.md)*
   - **(2025)** [==vLLM on Kubernetes==](https://github.com/vllm-project/vllm) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — *Go to [Section](./ai-agents-mcp.md)*
@@ -2488,6 +2512,7 @@ Resources indexed by their primary source language or document format.
   - **(2026)** [**OpenSandbox**](https://github.com/opensandbox-group/OpenSandbox) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-AGENTS]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[DOCKER]</span> <span class='md-tag md-tag--primary'>[KUBERNETES]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[MCP]</span> <span class='md-tag md-tag--primary'>[SANDBOX]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**Langfuse**](https://github.com/langfuse/langfuse) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-AGENTS]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[EVALUATIONS]</span> <span class='md-tag md-tag--primary'>[LLMOPS]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[OBSERVABILITY]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2025)** [**LocalAI**](https://github.com/mudler/LocalAI) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — *Go to [Section](./ai-agents-mcp.md)*
+  - **(2025)** [**12-Factor Agents: Patterns of reliable LLM applications**](https://github.com/humanlayer/12-factor-agents) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — *Go to [Section](./forward-deployed-engineering.md)*
   - **(2025)** [**Google Agents CLI**](https://github.com/google/agents-cli) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./GoogleCloudPlatform.md)*
   - **(2026)** [**Terraform & OpenTofu Skill for AI Agents**](https://github.com/antonbabenko/terraform-skill) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./cicd.md)*
   - **(2026)** [**Building Agentic AI Applications with LLMs (NVIDIA DLI S-FX-41)**](https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-41+V1) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — *Go to [Section](./ai-agents-mcp.md)*
@@ -2512,9 +2537,8 @@ Resources indexed by their primary source language or document format.
   - **(2026)** [**Cutting our inference bill by 68% by being obsessive about optimization**](https://blog.cloudflare.com/obsessive-inference-optimization) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI]</span> <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[FINOPS]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[OPTIMIZATION]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**Co-Designing AI Models Using Speculative Decoding for Faster LLM Inference**](https://developer.nvidia.com/blog/co-designing-ai-models-using-speculative-decoding-for-faster-llm-inference) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[LLM-INFERENCE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[PERFORMANCE-OPTIMIZATION]</span> <span class='md-tag md-tag--primary'>[SPECULATIVE-DECODING]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**Introducing GPT-6.1 Terra**](https://openai.com/index/introducing-gpt-6-1-terra) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[COMPUTER-USE]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[MULTIMODAL]</span> — *Go to [Section](./ai-agents-mcp.md)*
-  - **(2026)** [**A model guide for the GPT-6 family**](https://openai.com/index/practical-guide-building-gpt-6) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-AGENTS]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[GPT-6]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[REASONING]</span> — *Go to [Section](./ai-agents-mcp.md)*
 
-*... and 232 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
+*... and 233 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>
@@ -2555,7 +2579,7 @@ Resources indexed by their primary source language or document format.
 ## MCP {#mcp}
 
 <details markdown="1">
-<summary>Click to view top 60 of 314 resources under MCP</summary>
+<summary>Click to view top 60 of 318 resources under MCP</summary>
 
   - **(2026)** [==Google Agent Development Kit (ADK)==](https://github.com/google/adk-python) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI]</span> <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./GoogleCloudPlatform.md)*
   - **(2026)** [==AI Agents for Beginners (Microsoft)==](https://github.com/microsoft/ai-agents-for-beginners) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI]</span> <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./ai-agents-mcp.md)*
@@ -2618,7 +2642,7 @@ Resources indexed by their primary source language or document format.
   - **(2026)** [Gemini API Tool Retrieval for Efficient Agent Scaling](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [Extending Azure VM Image Automation with an MCP Operations Layer](https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/extending-azure-vm-image-automation-with-an-mcp-operations-layer/ba-p/4570121) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./ai-agents-mcp.md)*
 
-*... and 254 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
+*... and 258 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>

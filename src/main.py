@@ -178,6 +178,7 @@ async def master_orchestrator():
         "AI Knowledge, RAG & OKF": os.getenv("INCLUDE_RAG_OKF", "true").lower() == "true",
         "AI Engineering, Evals & Career": os.getenv("INCLUDE_AI_ENGINEERING", "true").lower() == "true",
         "Developer Productivity & AI Agents": os.getenv("INCLUDE_DEV", "true").lower() == "true",
+        "Forward Deployed Engineering & Field AI": os.getenv("INCLUDE_FDE", "true").lower() == "true",
         "Data & Big Data": os.getenv("INCLUDE_DATA", "true").lower() == "true",
         "Infrastructure as Code & GitOps": os.getenv("INCLUDE_IAC", "true").lower() == "true"
     }

@@ -2,7 +2,7 @@
   "okf_version": "0.3",
   "portal": "Nubenetes V2 Visual Architecture Blueprints",
   "gallery_url": "https://nubenetes.com/blueprints/",
-  "count": 81,
+  "count": 82,
   "blueprints": [
     {
       "id": "bp-01",
@@ -2290,6 +2290,32 @@
         "AI & MLOps"
       ],
       "summary": "ML Engineers build and optimize the model and GPU compute layer (PyTorch, Hugging Face Transformers, PEFT, Kubeflow Trainer, KubeRay, vLLM, KServe), whereas AI Engineers build the product and agentic layer (LlamaIndex, Qdrant, LangGraph, Google ADK, MCP,..."
+    },
+    {
+      "id": "bp-82",
+      "title": "Forward Deployed Engineering (FDE) and AI-Assisted Field Workflows: Embedded Delivery, Upstream Productization and Azure FDE",
+      "anchor": "forward-deployed-engineering-fde-and-ai-assisted-field-workflows-embedded-delivery-upstream-productization-and-azure-fde",
+      "home_url": "https://nubenetes.com/#forward-deployed-engineering-fde-and-ai-assisted-field-workflows-embedded-delivery-upstream-productization-and-azure-fde",
+      "track_number": 7,
+      "track_title": "AI-Era Delivery, Methodologies and Engineering Roles",
+      "is_flagship_open": false,
+      "badge": "Forward Deployed Engineering (FDE) · Embedded Delivery · Upstream Productization · Azure FDE (MIT) · 13 Design Skills · 8 MCP Tools · Microsoft Foundry & RBAC",
+      "primary_svg": "/images/nubenetes_forward_deployed_engineering_fde_ai_agents.svg",
+      "svg_urls": [
+        "/images/nubenetes_forward_deployed_engineering_fde_ai_agents.svg"
+      ],
+      "svg_count": 1,
+      "deep_dive_url": "/forward-deployed-engineering/#architectural-blueprint-forward-deployed-engineering-fde-and-ai-assisted-field-architecture-workflows",
+      "repo_urls": [],
+      "video_urls": [],
+      "clouds": [
+        "Azure"
+      ],
+      "roles": [
+        "AI & MLOps",
+        "Security & Governance"
+      ],
+      "summary": "A forward deployed engineer (FDE) embeds directly with a client to scope, customize, integrate, and ship a product into production — closing the gap between raw capabilities and messy enterprise environments while feeding lessons back upstream. Pair the..."
     }
   ]
 }

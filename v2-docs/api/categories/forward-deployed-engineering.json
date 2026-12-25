@@ -1,0 +1,307 @@
+{
+  "okf_version": "0.3",
+  "slug": "forward-deployed-engineering",
+  "title": "Forward Deployed Engineering (FDE)",
+  "dimension": "AI",
+  "url": "https://nubenetes.com/forward-deployed-engineering/",
+  "resource_count": 20,
+  "fresh_2025_2026_count": 20,
+  "top_tags": [
+    "[EMERGING]",
+    "[FDE]",
+    "[GUIDE]",
+    "[ENTERPRISE-STABLE]",
+    "[MCP]",
+    "[AI-AGENTS]",
+    "[CLOUD-AI]",
+    "[LLM]"
+  ],
+  "resources": [
+    {
+      "title": "12-Factor Agents: Patterns of reliable LLM applications",
+      "url": "https://github.com/humanlayer/12-factor-agents",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": 26940,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GUIDE]",
+        "[LLM]"
+      ],
+      "summary": "A highly curated architectural manifest detailing twelve software engineering principles for building deterministic, production-grade LLM applications. The guide emphasizes robust prompt and context ownership, unified execution state, and standardizing human-in-the-loop interventions through tool calls. By framing AI agents as stateless reducers in a state-machine topology, the principles ensure enterprise reliability, scaling, and reproducible debugging."
+    },
+    {
+      "title": "DoiT: What Is a Forward Deployed Engineer?",
+      "url": "https://www.doit.com/blog/forward-deployed-engineer",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[FDE]",
+        "[GUIDE]"
+      ],
+      "summary": "Practical cloud-engineering breakdown explaining how Forward Deployed Engineers differ from solutions architects, consultants, and core product engineers when embedded inside customer production cloud and AI environments."
+    },
+    {
+      "title": "Wikipedia: Forward Deployed Engineer",
+      "url": "https://en.wikipedia.org/wiki/Forward_deployed_engineer",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[FDE]",
+        "[GUIDE]"
+      ],
+      "summary": "Encyclopedic overview defining the Forward Deployed Engineer (FDE) role — a customer-facing engineer embedded directly with clients to scope, customize, integrate, and ship products into production — tracing its origins at Palantir (~2009) and expansion across modern AI labs, defense, cloud, and enterprise software."
+    },
+    {
+      "title": "Agentic AI System Course — Ch. 19 Operations and Forward-Deployed Agents",
+      "url": "https://github.com/bryanyzhu/agentic-ai-system-course",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 804,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI-AGENTS]",
+        "[ENTERPRISE-STABLE]",
+        "[FDE]",
+        "[GUIDE]"
+      ],
+      "summary": "MIT-licensed open-source curriculum covering how to design, build, and operate production AI agents, including dedicated Chapter 19 coverage on operations, runbook automation, and forward-deployed agent skills."
+    },
+    {
+      "title": "Forward Deployed Engineer Playbooks (rpraharaj/forward-deployed-engineer)",
+      "url": "https://github.com/rpraharaj/forward-deployed-engineer",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 51,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI-AGENTS]",
+        "[ENTERPRISE-STABLE]",
+        "[FDE]"
+      ],
+      "summary": "MIT-licensed open-source agent playbooks focused on onboarding to unfamiliar enterprise codebases, designing production integrations, enforcing safe agent actions, and handing off deployments with verifiable evidence."
+    },
+    {
+      "title": "Agent Skills Specification (agentskills.io)",
+      "url": "https://agentskills.io",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Open standard for packaging portable, reusable `SKILL.md` domain workflows loaded progressively by coding and field-deployment agents."
+    },
+    {
+      "title": "Anthropic: Building Effective Agents",
+      "url": "https://www.anthropic.com/research/building-effective-agents",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Foundational architectural guide to composable agent workflows (chaining, routing, orchestrator-workers, evaluator-optimizer) that FDEs adapt for deterministic enterprise constraints."
+    },
+    {
+      "title": "Anthropic: Effective Context Engineering for AI Agents",
+      "url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Core guidance on curating bounded, high-signal context across long-running tool-using agents in messy production environments."
+    },
+    {
+      "title": "Arize Phoenix Documentation",
+      "url": "https://arize.com/docs/phoenix",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Open-source AI observability, OpenTelemetry tracing, and evaluation platform for debugging multi-step tool calls and retrieval drift in customer environments."
+    },
+    {
+      "title": "Azure MCP Server Overview",
+      "url": "https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/overview",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[MCP]"
+      ],
+      "summary": "Official Microsoft Learn guide to the Azure MCP Server enabling AI agents to interact with Azure resources under least-privilege identity controls."
+    },
+    {
+      "title": "Claude Code Best Practices",
+      "url": "https://code.claude.com/docs/en/best-practices",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Practical patterns for pairing coding agents with human verification loops, scoped instructions, and incremental PR validation in unfamiliar repositories."
+    },
+    {
+      "title": "Microsoft Foundry Agent Service Overview",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/overview",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CLOUD-AI]",
+        "[EMERGING]"
+      ],
+      "summary": "Managed control plane for deploying hosted, RBAC-governed enterprise agents integrated with Foundry IQ, tools, and telemetry."
+    },
+    {
+      "title": "Microsoft Learn MCP Server Documentation",
+      "url": "https://learn.microsoft.com/en-us/training/support/mcp",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[MCP]"
+      ],
+      "summary": "Official reference for connecting AI agents directly to live Microsoft Learn search and fetch endpoints to ground architectural recommendations in retrieved passages."
+    },
+    {
+      "title": "Microsoft MCP Server Catalog (microsoft/mcp)",
+      "url": "https://github.com/microsoft/mcp",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[MCP]"
+      ],
+      "summary": "Official MIT-licensed catalog of Microsoft Model Context Protocol (MCP) server implementations for secure enterprise data access, cloud ops, and tool integration."
+    },
+    {
+      "title": "OpenAI Careers: Forward Deployed Engineer (FDE) Role Specification",
+      "url": "https://openai.com/careers/forward-deployed-engineer-(fde",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[FDE]"
+      ],
+      "summary": "sf-san-francisco/) 🌟 - Primary-source industry job specification illustrating how frontier AI labs define embedded production delivery, customer architecture ownership, and upstream feedback loops."
+    },
+    {
+      "title": "Promptfoo Official Documentation",
+      "url": "https://www.promptfoo.dev/docs/intro",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[LLM]"
+      ],
+      "summary": "Open-source LLM evaluation and automated red-teaming harness built for CI/CD pipelines."
+    },
+    {
+      "title": "Soy Henry: Que es un Forward Deployed Engineer: rol, habilidades y por que exploto en un semestre",
+      "url": "https://www.soyhenry.com/blog/que-es-un-forward-deployed-engineer-rol-habilidades-y-por-que-exploto-en-un-semestre",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[FDE]",
+        "[GUIDE]"
+      ],
+      "summary": "Spanish-language guide explaining the Forward Deployed Engineer (FDE) role, required technical and customer-facing skills, and why hiring demand accelerated rapidly across enterprise AI teams."
+    },
+    {
+      "title": "YouTube: What Is a Forward Deployed Engineer (FDE)?",
+      "url": "https://www.youtube.com/watch?v=cgPCgLaVafE",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[FDE]",
+        "[GUIDE]"
+      ],
+      "summary": "Deep-dive video explainer covering why Forward Deployed Engineering surged across frontier AI companies, daily embedded workflows, and the tension between local customer customization and upstream productization."
+    },
+    {
+      "title": "Forward Deployed Engineer Roadmap (techmahato/forward-deployed-engineer-roadmap)",
+      "url": "https://github.com/techmahato/forward-deployed-engineer-roadmap",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 35,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[FDE]",
+        "[GUIDE]"
+      ],
+      "summary": "Structured open-source roadmap covering AI engineering, agentic systems, software engineering, cloud infrastructure, DevOps, SRE, system design, enterprise AI, and hands-on field projects for Forward Deployed Engineers."
+    },
+    {
+      "title": "Azure FDE — Open-Source Azure Architecture Agent (roie9876/azure-fde)",
+      "url": "https://github.com/roie9876/azure-fde",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 1,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CLOUD-AI]",
+        "[EMERGING]",
+        "[FDE]",
+        "[MCP]"
+      ],
+      "summary": "MIT-licensed early-stage open-source workbench bringing Forward Deployed Engineering workflows to Microsoft Azure using AI agents. Features 13 design skills, 8 MCP tools (6 FDE MCP + 2 Microsoft Learn MCP), Microsoft Foundry Hosted Agent, an Entra ID + Foundry IQ Enterprise pilot, Azure Retail Prices lookup, AWS comparisons, and editable Draw.io diagrams. Treat as an emerging pilot; never send private data to the anonymous public edition."
+    }
+  ]
+}

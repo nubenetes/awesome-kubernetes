@@ -202,7 +202,7 @@ Grounded in **[Javier Garzás's 8-step synthesis](https://www.javiergarzas.com/)
 
 </center>
 
-*Cross-Linked Nubenetes Hubs: [AI Engineering](ai-engineering.md) · [AI Agents and MCP](ai-agents-mcp.md) · [Production Evals](ai-eng-prod-evals.md) · [Developer Portals](developerportals.md) · [Terraform and IaC](terraform.md) · [Argo GitOps](argo.md) · [FinOps](finops.md) · [DevOps](devops.md).*
+*Cross-Linked Nubenetes Hubs: [AI Engineering](ai-engineering.md) · [Forward Deployed Engineering (FDE)](forward-deployed-engineering.md#architectural-blueprint-forward-deployed-engineering-fde-and-ai-assisted-field-architecture-workflows) · [AI Agents and MCP](ai-agents-mcp.md) · [Production Evals](ai-eng-prod-evals.md) · [Developer Portals](developerportals.md) · [Terraform and IaC](terraform.md) · [Argo GitOps](argo.md) · [FinOps](finops.md) · [DevOps](devops.md).*
 
 
 

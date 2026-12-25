@@ -219210,8 +219210,11 @@ https://github.com/humanlayer/12-factor-agents:
   tags:
   - '[DE FACTO STANDARD]'
   - '[GUIDE]'
-  v1_locations: []
-  v2_locations: []
+  - '[LLM]'
+  v1_locations:
+  - docs/forward-deployed-engineering.md
+  v2_locations:
+  - forward-deployed-engineering.md
   youtube_mosaic: {}
   category: ai-agents-mcp
   gh_license: NOASSERTION
@@ -391441,6 +391444,7 @@ https://openai.com/index/introducing-openai-for-singapore:
   - Public Infrastructure
   tags:
   - '[ENTERPRISE-STABLE]'
+  - '[FDE]'
   v1_locations:
   - docs/ai-agents-mcp.md
   v2_locations:
@@ -728894,6 +728898,7 @@ https://openai.com/index/forward-deployed-engineering-means:
   - '[ENGINEERING-PRACTICES]'
   - '[ENTERPRISE-INTEGRATION]'
   - '[ENTERPRISE-STABLE]'
+  - '[FDE]'
   - '[GUIDE]'
   v1_locations:
   - docs/ai-agents-mcp.md
@@ -765782,8 +765787,10 @@ https://www.promptfoo.dev/docs/intro:
   - '[LLM]'
   v1_locations:
   - docs/ai-eng-prod-evals.md
+  - docs/forward-deployed-engineering.md
   v2_locations:
   - ai-eng-prod-evals.md
+  - forward-deployed-engineering.md
   youtube_mosaic: {}
 https://docs.confident-ai.com:
   title: DeepEval Documentation
@@ -797353,11 +797360,376 @@ https://flashjson.dev/k8s-yaml-validator:
     env values, plus warnings for unpinned images, missing requests or memory limits,
     and missing probes. Handles multi-document files. It does not validate against
     the full Kubernetes schema.'
+  year: '2026'
+  stars: 3
   ai_summary: 'Browser-based checker for common manifest mistakes: outdated apiVersion,
     selectors that don''t match pod labels, invalid resource quantities and unquoted
     env values, plus warnings for unpinned images, missing requests or memory limits,
     and missing probes. Handles multi-document files. It does not validate against
     the full Kubernetes schema.'
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-25T13:34:36.136115+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
+  hierarchy:
+  - Data & Advanced Analytics
+  - YAML
+  - YAML Validators
+  tags:
+  - '[EMERGING]'
+  v1_locations:
+  - docs/yaml.md
+  v2_locations:
+  - yaml.md
+  youtube_mosaic: {}
+https://en.wikipedia.org/wiki/Forward_deployed_engineer:
+  title: 'Wikipedia: Forward Deployed Engineer'
+  description: null
+  year: '2026'
+  stars: 4
+  ai_summary: Encyclopedic overview defining the Forward Deployed Engineer (FDE) role
+    — a customer-facing engineer embedded directly with clients to scope, customize,
+    integrate, and ship products into production — tracing its origins at Palantir
+    (~2009) and expansion across modern AI labs, defense, cloud, and enterprise software.
+  language: English
+  resource_type: Reference
+  complexity: Fundamental
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: null
+  last_ai_eval: '2026-12-25T14:01:35.587085+01:00'
+  company: null
+  geo_region: null
+  hierarchy:
+  - AI
+  - Forward Deployed Engineering (FDE)
+  - Overview and Origins
+  tags:
+  - '[ENTERPRISE-STABLE]'
+  - '[FDE]'
+  - '[GUIDE]'
+  v1_locations:
+  - docs/forward-deployed-engineering.md
+  v2_locations:
+  - forward-deployed-engineering.md
+  youtube_mosaic: {}
+https://www.doit.com/blog/forward-deployed-engineer:
+  title: 'DoiT: What Is a Forward Deployed Engineer?'
+  description: null
+  year: '2026'
+  stars: 4
+  ai_summary: Practical cloud-engineering breakdown explaining how Forward Deployed
+    Engineers differ from solutions architects, consultants, and core product engineers
+    when embedded inside customer production cloud and AI environments.
+  language: English
+  resource_type: Article
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: null
+  last_ai_eval: '2026-12-25T14:01:35.587085+01:00'
+  company: null
+  geo_region: null
+  hierarchy:
+  - AI
+  - Forward Deployed Engineering (FDE)
+  - Overview and Origins
+  tags:
+  - '[ENTERPRISE-STABLE]'
+  - '[FDE]'
+  - '[GUIDE]'
+  v1_locations:
+  - docs/forward-deployed-engineering.md
+  v2_locations:
+  - forward-deployed-engineering.md
+  youtube_mosaic: {}
+https://www.soyhenry.com/blog/que-es-un-forward-deployed-engineer-rol-habilidades-y-por-que-exploto-en-un-semestre:
+  title: 'Soy Henry: Que es un Forward Deployed Engineer: rol, habilidades y por que
+    exploto en un semestre'
+  description: null
+  year: '2026'
+  stars: 3
+  ai_summary: Spanish-language guide explaining the Forward Deployed Engineer (FDE)
+    role, required technical and customer-facing skills, and why hiring demand accelerated
+    rapidly across enterprise AI teams.
+  language: Spanish
+  resource_type: Article
+  complexity: Fundamental
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: null
+  last_ai_eval: '2026-12-25T14:01:35.587085+01:00'
+  company: null
+  geo_region: null
+  hierarchy:
+  - AI
+  - Forward Deployed Engineering (FDE)
+  - Overview and Origins
+  tags:
+  - '[EMERGING]'
+  - '[FDE]'
+  - '[GUIDE]'
+  v1_locations:
+  - docs/forward-deployed-engineering.md
+  v2_locations:
+  - forward-deployed-engineering.md
+  youtube_mosaic: {}
+https://openai.com/careers/forward-deployed-engineer-(fde)-sf-san-francisco:
+  title: 'OpenAI Careers: Forward Deployed Engineer (FDE) Role Specification'
+  description: null
+  year: '2026'
+  stars: 4
+  ai_summary: Primary-source role specification from OpenAI illustrating how frontier
+    AI labs define embedded production delivery, enterprise integration ownership,
+    and upstream product feedback loops for Forward Deployed Engineers.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: null
+  last_ai_eval: '2026-12-25T14:01:35.587085+01:00'
+  company: null
+  geo_region: null
+  hierarchy:
+  - AI
+  - Forward Deployed Engineering (FDE)
+  - Role Model and Operating Playbooks
+  tags:
+  - '[AI]'
+  - '[CASE STUDY]'
+  - '[FDE]'
+  v1_locations:
+  - docs/forward-deployed-engineering.md
+  v2_locations:
+  - forward-deployed-engineering.md
+  youtube_mosaic: {}
+https://github.com/roie9876/azure-fde:
+  title: Azure FDE — Open-Source Azure Architecture Agent (roie9876/azure-fde)
+  description: null
+  year: '2026'
+  stars: 3
+  ai_summary: MIT-licensed early-stage open-source workbench bringing Forward Deployed
+    Engineering workflows to Microsoft Azure using AI agents. Features 13 design skills,
+    8 MCP tools (6 FDE MCP + 2 Microsoft Learn MCP), Microsoft Foundry Hosted Agent,
+    an Entra ID + Foundry IQ Enterprise pilot, Azure Retail Prices lookup, AWS comparisons,
+    and editable Draw.io diagrams. Treat as an emerging pilot; never send private
+    data to the anonymous public edition.
+  language: English
+  resource_type: Tool
+  complexity: Cutting Edge
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: null
+  last_ai_eval: '2026-12-25T14:01:35.587085+01:00'
+  company: null
+  geo_region: null
+  hierarchy:
+  - AI
+  - Forward Deployed Engineering (FDE)
+  - Open-Source FDE AI Agent Workbenches and Roadmaps
+  tags:
+  - '[CLOUD-AI]'
+  - '[EMERGING]'
+  - '[FDE]'
+  - '[MCP]'
+  v1_locations:
+  - docs/forward-deployed-engineering.md
+  v2_locations:
+  - forward-deployed-engineering.md
+  youtube_mosaic: {}
+  gh_stars: 1
+  gh_pushed: '2026-12-25'
+https://github.com/rpraharaj/forward-deployed-engineer:
+  title: Forward Deployed Engineer Playbooks (rpraharaj/forward-deployed-engineer)
+  description: null
+  year: '2026'
+  stars: 4
+  ai_summary: MIT-licensed open-source agent playbooks focused on onboarding to unfamiliar
+    enterprise codebases, designing production integrations, enforcing safe agent
+    actions, and handing off deployments with verifiable evidence.
+  language: English
+  resource_type: Tool
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: null
+  last_ai_eval: '2026-12-25T14:01:35.587085+01:00'
+  company: null
+  geo_region: null
+  hierarchy:
+  - AI
+  - Forward Deployed Engineering (FDE)
+  - Role Model and Operating Playbooks
+  tags:
+  - '[AI-AGENTS]'
+  - '[ENTERPRISE-STABLE]'
+  - '[FDE]'
+  v1_locations:
+  - docs/forward-deployed-engineering.md
+  v2_locations:
+  - forward-deployed-engineering.md
+  youtube_mosaic: {}
+  gh_stars: 51
+  gh_pushed: '2026-12-23'
+https://github.com/techmahato/forward-deployed-engineer-roadmap:
+  title: Forward Deployed Engineer Roadmap (techmahato/forward-deployed-engineer-roadmap)
+  description: null
+  year: '2026'
+  stars: 3
+  ai_summary: Structured open-source roadmap covering AI engineering, agentic systems,
+    software engineering, cloud infrastructure, DevOps, SRE, system design, enterprise
+    AI, and hands-on field projects for Forward Deployed Engineers.
+  language: English
+  resource_type: Guide
+  complexity: Fundamental
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: null
+  last_ai_eval: '2026-12-25T14:01:35.587085+01:00'
+  company: null
+  geo_region: null
+  hierarchy:
+  - AI
+  - Forward Deployed Engineering (FDE)
+  - Open-Source FDE AI Agent Workbenches and Roadmaps
+  tags:
+  - '[COMMUNITY-TOOL]'
+  - '[FDE]'
+  - '[GUIDE]'
+  v1_locations:
+  - docs/forward-deployed-engineering.md
+  v2_locations:
+  - forward-deployed-engineering.md
+  youtube_mosaic: {}
+  gh_stars: 35
+  gh_pushed: '2026-08-11'
+https://github.com/bryanyzhu/agentic-ai-system-course:
+  title: Agentic AI System Course — Ch. 19 Operations and Forward-Deployed Agents
+  description: null
+  year: '2026'
+  stars: 4
+  ai_summary: MIT-licensed open-source curriculum covering how to design, build, and
+    operate production AI agents, including dedicated Chapter 19 coverage on operations,
+    runbook automation, and forward-deployed agent skills.
+  language: English
+  resource_type: Course
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: null
+  last_ai_eval: '2026-12-25T14:01:35.587085+01:00'
+  company: null
+  geo_region: null
+  hierarchy:
+  - AI
+  - Forward Deployed Engineering (FDE)
+  - Open-Source FDE AI Agent Workbenches and Roadmaps
+  tags:
+  - '[AI-AGENTS]'
+  - '[ENTERPRISE-STABLE]'
+  - '[FDE]'
+  - '[GUIDE]'
+  v1_locations:
+  - docs/forward-deployed-engineering.md
+  v2_locations:
+  - forward-deployed-engineering.md
+  youtube_mosaic: {}
+  gh_stars: 804
+  gh_pushed: '2026-06-22'
+https://www.youtube.com/watch?v=cgPCgLaVafE:
+  title: 'YouTube: What Is a Forward Deployed Engineer (FDE)?'
+  description: null
+  year: '2026'
+  stars: 3
+  ai_summary: Deep-dive video explainer covering why Forward Deployed Engineering
+    surged across frontier AI companies, daily embedded workflows, and the tension
+    between local customer customization and upstream productization.
+  language: English
+  resource_type: Video
+  complexity: Fundamental
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: null
+  last_ai_eval: '2026-12-25T14:01:35.587085+01:00'
+  company: null
+  geo_region: null
+  hierarchy:
+  - AI
+  - Forward Deployed Engineering (FDE)
+  - Videos and Industry Commentary
+  tags:
+  - '[EMERGING]'
+  - '[FDE]'
+  - '[GUIDE]'
+  v1_locations:
+  - docs/forward-deployed-engineering.md
+  v2_locations:
+  - forward-deployed-engineering.md
+  youtube_mosaic: {}
+https://openai.com/careers/forward-deployed-engineer-(fde:
+  title: 'OpenAI Careers: Forward Deployed Engineer (FDE) Role Specification'
+  description: "-sf-san-francisco/) \U0001F31F - Primary-source industry job specification
+    illustrating how frontier AI labs define embedded production delivery, customer
+    architecture ownership, and upstream feedback loops."
+  ai_summary: "sf-san-francisco/) \U0001F31F - Primary-source industry job specification
+    illustrating how frontier AI labs define embedded production delivery, customer
+    architecture ownership, and upstream feedback loops."
   year: '2026'
   stars: 3
   status: online
@@ -797365,14 +797737,242 @@ https://flashjson.dev/k8s-yaml-validator:
   resource_type: Reference
   complexity: Intermediate
   hierarchy:
-  - Data & Advanced Analytics
-  - YAML
-  - YAML Validators
+  - AI
+  - Forward Deployed Engineering (FDE)
+  - Role Model and Operating Playbooks
   v1_locations:
-  - docs/yaml.md
+  - docs/forward-deployed-engineering.md
   v2_locations:
-  - yaml.md
+  - forward-deployed-engineering.md
   addition_method: manual
-  discovered_at: '2026-12-25T13:34:36.136115+01:00'
+  discovered_at: '2026-12-25T14:01:49.786045+01:00'
+  tags:
+  - '[EMERGING]'
+  - '[FDE]'
+https://www.anthropic.com/research/building-effective-agents:
+  title: 'Anthropic: Building Effective Agents'
+  description: "\U0001F31F - Foundational architectural guide to composable agent
+    workflows (chaining, routing, orchestrator-workers, evaluator-optimizer) that
+    FDEs adapt for deterministic enterprise constraints."
+  ai_summary: Foundational architectural guide to composable agent workflows (chaining,
+    routing, orchestrator-workers, evaluator-optimizer) that FDEs adapt for deterministic
+    enterprise constraints.
+  year: '2026'
+  stars: 3
+  status: online
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  hierarchy:
+  - AI
+  - Forward Deployed Engineering (FDE)
+  - Role Model and Operating Playbooks
+  v1_locations:
+  - docs/forward-deployed-engineering.md
+  v2_locations:
+  - forward-deployed-engineering.md
+  addition_method: manual
+  discovered_at: '2026-12-25T14:01:49.786124+01:00'
+  tags:
+  - '[EMERGING]'
+https://www.anthropic.com/research/effective-context-engineering-for-ai-agents:
+  title: 'Anthropic: Effective Context Engineering for AI Agents'
+  description: "\U0001F31F - Core guidance on curating bounded, high-signal context
+    across long-running tool-using agents in messy production environments."
+  ai_summary: Core guidance on curating bounded, high-signal context across long-running
+    tool-using agents in messy production environments.
+  year: '2026'
+  stars: 3
+  status: online
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  hierarchy:
+  - AI
+  - Forward Deployed Engineering (FDE)
+  - Role Model and Operating Playbooks
+  v1_locations:
+  - docs/forward-deployed-engineering.md
+  v2_locations:
+  - forward-deployed-engineering.md
+  addition_method: manual
+  discovered_at: '2026-12-25T14:01:49.786147+01:00'
+  tags:
+  - '[EMERGING]'
+https://code.claude.com/docs/en/best-practices:
+  title: Claude Code Best Practices
+  description: '- Practical patterns for pairing coding agents with human verification
+    loops, scoped instructions, and incremental PR validation in unfamiliar repositories.'
+  ai_summary: Practical patterns for pairing coding agents with human verification
+    loops, scoped instructions, and incremental PR validation in unfamiliar repositories.
+  year: '2026'
+  stars: 3
+  status: online
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  hierarchy:
+  - AI
+  - Forward Deployed Engineering (FDE)
+  - Role Model and Operating Playbooks
+  v1_locations:
+  - docs/forward-deployed-engineering.md
+  v2_locations:
+  - forward-deployed-engineering.md
+  addition_method: manual
+  discovered_at: '2026-12-25T14:01:49.786168+01:00'
+  tags:
+  - '[EMERGING]'
+https://github.com/microsoft/mcp:
+  title: Microsoft MCP Server Catalog (microsoft/mcp)
+  description: "\U0001F31F - Official MIT-licensed catalog of Microsoft Model Context
+    Protocol (MCP) server implementations for secure enterprise data access, cloud
+    ops, and tool integration."
+  ai_summary: Official MIT-licensed catalog of Microsoft Model Context Protocol (MCP)
+    server implementations for secure enterprise data access, cloud ops, and tool
+    integration.
+  year: '2026'
+  stars: 3
+  status: online
+  language: English
+  resource_type: Tool
+  complexity: Intermediate
+  hierarchy:
+  - AI
+  - Forward Deployed Engineering (FDE)
+  - MCP Agent Skills and Grounded Cloud Architecture Tooling
+  v1_locations:
+  - docs/forward-deployed-engineering.md
+  v2_locations:
+  - forward-deployed-engineering.md
+  addition_method: manual
+  discovered_at: '2026-12-25T14:01:49.786286+01:00'
+  tags:
+  - '[EMERGING]'
+  - '[MCP]'
+https://learn.microsoft.com/en-us/training/support/mcp:
+  title: Microsoft Learn MCP Server Documentation
+  description: "\U0001F31F - Official reference for connecting AI agents directly
+    to live Microsoft Learn search and fetch endpoints to ground architectural recommendations
+    in retrieved passages."
+  ai_summary: Official reference for connecting AI agents directly to live Microsoft
+    Learn search and fetch endpoints to ground architectural recommendations in retrieved
+    passages.
+  year: '2026'
+  stars: 3
+  status: online
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  hierarchy:
+  - AI
+  - Forward Deployed Engineering (FDE)
+  - MCP Agent Skills and Grounded Cloud Architecture Tooling
+  v1_locations:
+  - docs/forward-deployed-engineering.md
+  v2_locations:
+  - forward-deployed-engineering.md
+  addition_method: manual
+  discovered_at: '2026-12-25T14:01:49.786307+01:00'
+  tags:
+  - '[EMERGING]'
+  - '[MCP]'
+https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/overview:
+  title: Azure MCP Server Overview
+  description: '- Official Microsoft Learn guide to the Azure MCP Server enabling
+    AI agents to interact with Azure resources under least-privilege identity controls.'
+  ai_summary: Official Microsoft Learn guide to the Azure MCP Server enabling AI agents
+    to interact with Azure resources under least-privilege identity controls.
+  year: '2026'
+  stars: 3
+  status: online
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  hierarchy:
+  - AI
+  - Forward Deployed Engineering (FDE)
+  - MCP Agent Skills and Grounded Cloud Architecture Tooling
+  v1_locations:
+  - docs/forward-deployed-engineering.md
+  v2_locations:
+  - forward-deployed-engineering.md
+  addition_method: manual
+  discovered_at: '2026-12-25T14:01:49.786326+01:00'
+  tags:
+  - '[EMERGING]'
+  - '[MCP]'
+https://learn.microsoft.com/en-us/azure/foundry/agents/overview:
+  title: Microsoft Foundry Agent Service Overview
+  description: "\U0001F31F - Managed control plane for deploying hosted, RBAC-governed
+    enterprise agents integrated with Foundry IQ, tools, and telemetry."
+  ai_summary: Managed control plane for deploying hosted, RBAC-governed enterprise
+    agents integrated with Foundry IQ, tools, and telemetry.
+  year: '2026'
+  stars: 3
+  status: online
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  hierarchy:
+  - AI
+  - Forward Deployed Engineering (FDE)
+  - MCP Agent Skills and Grounded Cloud Architecture Tooling
+  v1_locations:
+  - docs/forward-deployed-engineering.md
+  v2_locations:
+  - forward-deployed-engineering.md
+  addition_method: manual
+  discovered_at: '2026-12-25T14:01:49.786383+01:00'
+  tags:
+  - '[CLOUD-AI]'
+  - '[EMERGING]'
+https://agentskills.io:
+  title: Agent Skills Specification (agentskills.io)
+  description: '- Open standard for packaging portable, reusable `SKILL.md` domain
+    workflows loaded progressively by coding and field-deployment agents.'
+  ai_summary: Open standard for packaging portable, reusable `SKILL.md` domain workflows
+    loaded progressively by coding and field-deployment agents.
+  year: '2026'
+  stars: 3
+  status: online
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  hierarchy:
+  - AI
+  - Forward Deployed Engineering (FDE)
+  - MCP Agent Skills and Grounded Cloud Architecture Tooling
+  v1_locations:
+  - docs/forward-deployed-engineering.md
+  v2_locations:
+  - forward-deployed-engineering.md
+  addition_method: manual
+  discovered_at: '2026-12-25T14:01:49.786419+01:00'
+  tags:
+  - '[EMERGING]'
+https://arize.com/docs/phoenix:
+  title: Arize Phoenix Documentation
+  description: "\U0001F31F - Open-source AI observability, OpenTelemetry tracing,
+    and evaluation platform for debugging multi-step tool calls and retrieval drift
+    in customer environments."
+  ai_summary: Open-source AI observability, OpenTelemetry tracing, and evaluation
+    platform for debugging multi-step tool calls and retrieval drift in customer environments.
+  year: '2026'
+  stars: 3
+  status: online
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  hierarchy:
+  - AI
+  - Forward Deployed Engineering (FDE)
+  - Production Evals Guardrails and Observability for Field Agents
+  v1_locations:
+  - docs/forward-deployed-engineering.md
+  v2_locations:
+  - forward-deployed-engineering.md
+  addition_method: manual
+  discovered_at: '2026-12-25T14:01:49.786461+01:00'
   tags:
   - '[EMERGING]'

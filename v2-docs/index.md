@@ -98,7 +98,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <a href="/blueprints/" style="text-decoration: none; color: inherit; display: block;">
     <div class="hero-badge-card hero-badge-card--cyan">
       <div class="hero-badge-icon">📐</div>
-      <div class="hero-badge-title">81 Blueprints</div>
+      <div class="hero-badge-title">82 Blueprints</div>
       <div class="hero-badge-subtitle">Vector SVG Gallery</div>
     </div>
   </a>
@@ -135,12 +135,12 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
     2. **Baseline-Mapped Layer**: Verified links mapped into the taxonomy and progressively upgraded during scheduled weekly AI sweeps.
 
     **Verified Inventory & Trust Metrics:**
-    - **V1 Base Archive**: 21,873 total resources indexed since 2018.
-    - **V2 Elite Selection**: 17,676 curated references (80.8% density ratio).
-    - **Verified Online Links**: 13,507 / 17,676 (76.4%)
-    - **Fresh Ecosystem Signal (2025–2026)**: 4,764 recently published or actively maintained resources.
-    - **Deep AI Architectural Summaries**: 12,576 / 17,676 (71.1%) *(+5,100 baseline-mapped entries queued for progressive refresh)*
-    - **GitHub Metadata & SPDX Licenses**: 2,167 / 2,260 (95.9%) repositories tracked (1,681 with verified open-source licenses)
+    - **V1 Base Archive**: 21,892 total resources indexed since 2018.
+    - **V2 Elite Selection**: 17,696 curated references (80.8% density ratio).
+    - **Verified Online Links**: 13,527 / 17,696 (76.4%)
+    - **Fresh Ecosystem Signal (2025–2026)**: 4,784 recently published or actively maintained resources.
+    - **Deep AI Architectural Summaries**: 12,596 / 17,696 (71.2%) *(+5,100 baseline-mapped entries queued for progressive refresh)*
+    - **GitHub Metadata & SPDX Licenses**: 2,172 / 2,266 (95.9%) repositories tracked (1,681 with verified open-source licenses)
     - **CNCF Landscape Projects Tracked**: 64 projects (Graduated, Incubating, Sandbox)
     - **OKF v0.3 & AI Endpoints**: [`/llms.txt`](/llms.txt) · [`/llms-full.txt`](/llms-full.txt) · [`/api/index.json`](/api/index.json) · [`/api/blueprints.json`](/api/blueprints.json)
 
@@ -1730,7 +1730,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 ## Visual Architecture Blueprints: Start Here and Track Guide
 
-Nubenetes curates **81 original, vendor-neutral visual architecture blueprints** organized across **7 balanced domain tracks** (**5 flagship panoramas open by default**, **76 deep-dive diagrams folded on demand** to keep the homepage fast and scannable). Instead of marketing slideware, every SVG distills real production trade-offs — CNCF project maturity, FinOps unit economics, Zero-Trust security boundaries, failure modes, and HTTP-200 verified official documentation — and links straight into a full category hub with YAML/CLI manifests, decision matrices, and V1 historical archives. Prefer a visual filterable catalog? Open the **[📐 Visual Architecture Blueprints Gallery](/blueprints/)** to filter all `81` vector diagrams by Cloud, Role, or Track.
+Nubenetes curates **82 original, vendor-neutral visual architecture blueprints** organized across **7 balanced domain tracks** (**5 flagship panoramas open by default**, **77 deep-dive diagrams folded on demand** to keep the homepage fast and scannable). Instead of marketing slideware, every SVG distills real production trade-offs — CNCF project maturity, FinOps unit economics, Zero-Trust security boundaries, failure modes, and HTTP-200 verified official documentation — and links straight into a full category hub with YAML/CLI manifests, decision matrices, and V1 historical archives. Prefer a visual filterable catalog? Open the **[📐 Visual Architecture Blueprints Gallery](/blueprints/)** to filter all `82` vector diagrams by Cloud, Role, or Track.
 
 1. **[Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`17` blueprints) — Master the core DevOps-to-Kubernetes mental model: Docker + K8s container lifecycle, Kubernetes `1.38` (`KEP-4960` / `KEP-3541`), `HPA`/`VPA`/`CA`, **KEDA + Knative event-driven `0→N`**, and Karpenter scaling, VM-to-K8s FinOps thresholds, 9-layer K8s defense-in-depth, **Zero-Trust PKI (`cert-manager` &amp; `SPIFFE/SPIRE`)**, AWS/Azure/GCP 3-tier security isolation + **Azure PaaS/Private AKS Defense-in-Depth**, **CNI &amp; eBPF data planes (`Cilium`/`Calico`/`OVN-K8s`)**, **Azure AGC managed Gateway API on AKS**, and modern Gateway API + Istio Ambient networking.
 2. **[Kubernetes Virtualization, Multi-Cluster, Storage and Resilience](#kubernetes-virtualization-multi-cluster-storage-and-resilience)** (`9` blueprints) — Essential for hybrid, on-premises, EU sovereign, and VMware-exit architects: `KubeVirt` vs. `KubeSwift`, `OpenShift Virtualization 5` vs. `SUSE Harvester (RKE2)` vs. `Talos`, **Multi-Tenancy &amp; Hosted Control Planes (`Capsule` vs. `vCluster` vs. `Kamaji` &amp; `HyperShift`)**, Cluster API multi-cloud/hosted control planes, `Rook-Ceph` vs. `Longhorn`/`OpenEBS`, and `Velero`/`VolSync` EU DORA disaster recovery.
@@ -1738,7 +1738,7 @@ Nubenetes curates **81 original, vendor-neutral visual architecture blueprints**
 4. **[Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`17` blueprints) — Build repeatable Internal Developer Platforms without Click-Ops: the live-validated GKE reference platform ([`jenkins-2026`](https://github.com/nubenetes/jenkins-2026)), `Terraform/OpenTofu` vs. `Crossplane`/`Kro`, **AI-Authored IaC Comprehension &amp; Critique (`Bicep`, `Terraform`/`OpenTofu`, `Pulumi`/`CDK`, `Crossplane` &amp; `CloudFormation`)**, **Terraform/OpenTofu State Disaster Recovery (`terrafound` vs. `Terraformer`/`aztfexport`)**, `AVM` + AI-generated IaC governance + private Managed DevOps Pools, multi-region Azure `Simulated Stacks` (`terraform-azure-devops` `v1.8.14` + `v2.5.0-agentic` CAF/WAF Dec 2026 & Day-0-to-Decommission SRE blueprint), **GitHub Copilot App + Azure DevOps Repos (`Agent Merge`, signed-in user attribution &amp; ADO branch policy guardrails)**, Ansible, Argo CD v3.6 multi-org `repo-creds`, GitOps Secrets (`ESO`/`Sealed Secrets`/`SOPS`/`CSI`), Progressive Delivery (`Argo Rollouts` vs. `Flux + Flagger`), **Multi-Agent Read-Only GitOps Operations** (`7` agents, zero prod writes), **Kubernetes Policy-as-Code (`CEL`/`Kyverno`/`Gatekeeper`)**, and **Cloud Native Software Supply Chain Security (`SLSA L3`, `Syft`, `Trivy`, `Cosign`)**.
 5. **[Observability and AIOps](#observability-and-aiops)** (`11` blueprints) — Own your telemetry economics and cut observability ingest bills by `40–70%`: 7-pillar stacks (`Grafana 13.3.2 OSS` and `Datadog + Bits AI`), VS Code Copilot Azure Observability Skills, **Microsoft Azure SRE Agent (`3` operating patterns, `5` extension points, `allow`/`ask`/`deny` tool policies, retained operational memory &amp; Bicep IaC)**, **AWS Ops Agent (`Agent Spaces`, Mitigation Plans with rollback, Critical Paths, PrivateLink, Remote MCP/A2A, FinOps Specialist &amp; `€0.00` idle billing)**, **Google Cloud Gemini Cloud Assist (`Investigations`, Proactive Alert/Cost Agents, Two-Mode Identity, VPC-SC &amp; MCP Agents-as-Tools)**, two-tier OpenTelemetry Collector pipelines (`Agent DaemonSet → Gateway` Tail Sampling &amp; `eBPF`), regulated multi-account **Amazon EKS AIOps (`Amazon Bedrock AgentCore`, `7` specialist agents, `44` read-only tools, Hub-and-Spoke `AWS STS` boundaries)**, **AKS + Istio Upgrade 503 Outage RCA** (`PDB drain deadlocks, revision skew &amp; stale sidecar xDS routing`), **Cloud Native Chaos Engineering (`LitmusChaos` vs. `Chaos Mesh` vs. `AWS FIS` &amp; `Azure Chaos Studio`)**, and **Azure Availability Zone Down Drills (`Infrastructure Resiliency Manager` — managed fault injection, failover/reprotect, reverse failback &amp; Usage Plan governance)**.
 6. **[APIs, Messaging, Streaming and Enterprise Integration](#apis-messaging-streaming-and-enterprise-integration)** (`11` blueprints) — Engineer resilient data-in-motion and persistent backends: 8 software architecture patterns traced end-to-end, REST vs. Event-Driven &amp; Richardson HATEOAS, **`mTLS` Authentication With Azure Functions**, `Apache Kafka 4.x` vs. RabbitMQ/`Amazon SQS`/`Pulsar`/`NATS`/`Redis Streams` plus **Stateful `WebSocket`/`QUIC`/`MQTT` + In-Process Hash Tables &amp; `CSP` Coroutines**, TIBCO BWCE migration, Notification &amp; Service Bus Claim-Check patterns, CDC, and `CloudNativePG` vs. Managed Cloud DBaaS.
-7. **[AI-Era Delivery, Methodologies and Engineering Roles](#ai-era-delivery-methodologies-and-engineering-roles)** (`3` blueprints) — Adapt engineering operating models and careers for `2026–2027`: Post-Scrum / Kanban WIP / `AWS AI-DLC` / `AI Software Factories` + AI-PM 2027 capabilities, **Software Engineer vs. AI Engineer &amp; DevOps/SRE (AI Platform &amp; AgentOps)** (unfolded deep analysis: pay curve, evals, guardrails, stack and no-PhD reality), and AI Engineer vs. ML Engineer.
+7. **[AI-Era Delivery, Methodologies and Engineering Roles](#ai-era-delivery-methodologies-and-engineering-roles)** (`4` blueprints) — Adapt engineering operating models and careers for `2026–2027`: Post-Scrum / Kanban WIP / `AWS AI-DLC` / `AI Software Factories` + AI-PM 2027 capabilities, **Software Engineer vs. AI Engineer &amp; DevOps/SRE (AI Platform &amp; AgentOps)** (unfolded deep analysis: pay curve, evals, guardrails, stack and no-PhD reality), AI Engineer vs. ML Engineer, and **Forward Deployed Engineering (`FDE`) &amp; AI-Assisted Field Workflows (`azure-fde`, `MCP`, upstream productization)**.
 
 !!! tip "Where to Start — 4 Recommended Role-Based Learning Paths"
     1. **Cloud Native &amp; Kubernetes Foundations (New to Platform or Full-Stack Refresher):** Start with the open **[DevOps Big Picture](#the-devops-big-picture-from-ls-to-kubectl)** → **[Docker + Kubernetes](#foundations-blueprint-docker-and-kubernetes-packaging-vs-orchestration)** → **[Pod Lifecycle](#foundations-blueprint-the-complete-kubernetes-pod-lifecycle-manifest-to-termination)** → **[HPA / VPA / Cluster Autoscaler](#kubernetes-autoscaling-blueprint-hpa-vs-vpa-vs-cluster-autoscaler)** → **[Kubernetes Security in 9 Layers](#kubernetes-security-in-9-layers-defense-in-depth-architecture)**.
@@ -1748,13 +1748,13 @@ Nubenetes curates **81 original, vendor-neutral visual architecture blueprints**
 
     *3-Step Study Loop:* Scan the SVG topology (`30 sec`) → Check the trade-off matrix &amp; production pitfalls (`2 min`) → Adapt the placeholder YAML/CLI reference inside the linked V2 category hub (`5 min`).
 
-    *Navigation Tip:* Use the sticky **On this page** outline in the right sidebar to jump straight to any of the `81` individual blueprints without scrolling through a duplicate table of contents, expand any folded card inline, or click **Open Full-Page Diagram ↗** for full-resolution vector SVG inspection.
+    *Navigation Tip:* Use the sticky **On this page** outline in the right sidebar to jump straight to any of the `82` individual blueprints without scrolling through a duplicate table of contents, expand any folded card inline, or click **Open Full-Page Diagram ↗** for full-resolution vector SVG inspection.
 
 <div class="devops-stack-showcase" markdown="1">
   <div class="devops-stack-guide" markdown="1">
 
 <details class="devops-stack-details" markdown="1">
-<summary class="devops-stack-summary">🧭 Expand Quick Decision Matrix: Which Blueprint Solves Your Architecture Problem? (15 Real Scenarios)</summary>
+<summary class="devops-stack-summary">🧭 Expand Quick Decision Matrix: Which Blueprint Solves Your Architecture Problem? (16 Real Scenarios)</summary>
 
 | Engineering Problem or Question | Start With These Blueprints | Core Architectural Takeaway |
 | :--- | :--- | :--- |
@@ -1773,6 +1773,7 @@ Nubenetes curates **81 original, vendor-neutral visual architecture blueprints**
 | **Governing AI coding agents &amp; IaC PRs** | **[Post-Scrum &amp; AI Factories](#post-scrum-methodologies-and-role-evolution-for-ai-agent-teams)** · **[AI Agent Harness (`Model + Harness`)](#ai-agent-harness-architecture-model-plus-harness-on-microsoft-agent-framework-foundry-and-aks)** · **[AI-Authored IaC Comprehension (`Bicep`/`Terraform`/`Pulumi`)](#ai-agents-writing-iac-do-engineers-still-need-to-understand-bicep-terraform-and-multi-cloud-iac)** · **[GitHub Copilot + Azure DevOps Repos](#github-copilot-app-with-azure-devops-repos-agent-merge-identity-governance-and-branch-policy-guardrails)** · **[Multi-Agent Read-Only GitOps](#multi-agent-kubernetes-and-iac-operations-7-specialized-ai-agents-zero-direct-production-write)** · **[9-Layer Agentic AI](#production-agentic-ai-system-design-the-9-layer-blueprint)** · **[Enterprise IaC](#enterprise-iac-blueprint-avm-terraform-and-github-actions)** | Cap PR WIP, enforce harness loop limits, disable PR self-approval when Copilot acts under user identity in Azure DevOps, keep GitOps repos read-only (`Vault → ESO → Pod`), validate diffs with `--dry-run` + Checkov, and gate prod via human sign-off. |
 | **RAG demo fails security review or retrieval accuracy** | **[AWS Production RAG (`62% → 88%` Evals &amp; Guardrails)](#production-enterprise-rag-on-aws-retrieval-evals-62-to-88-inline-guardrails-document-acls-and-audit-logs)** · **[Permission-Aware RAG (`Foundry IQ`)](#zero-trust-rag-blueprint-permission-aware-enterprise-retrieval-foundry-iq)** · **[NVIDIA Garak LLM Red-Teaming (`190+` Probes)](#llm-security-blueprint-nvidia-garak-vulnerability-scanner-and-automated-red-teaming)** | Measure retrieval accuracy on a golden eval dataset (`62%` vector → `88%` hybrid), enforce inline PII/injection guardrails + query-time document ACLs, log every query/citation to S3 WORM, red-team staging endpoints with **NVIDIA Garak**, and require human review on Terraform plans. |
 | **Transitioning from SWE / DevOps / SRE to AI Engineer (or hiring one)** | **[Software Engineer vs. AI Engineer](#career-and-architecture-blueprint-software-engineer-vs-ai-engineer-pay-work-evals-guardrails-and-stack)** · **[AI Engineer vs. ML Engineer](#career-and-architecture-blueprint-ai-engineer-vs-ml-engineer)** | Build on the shared `75%` SWE / `65–75%` DevOps/SRE core; add golden evals, AI/MCP gateways, OWASP/NIST guardrails and OTel GenAI FinOps (`€`) (skip PhD detours — Staff leverage drives the `+19%` pay premium). |
+| **Embedding Forward Deployed Engineers (FDE) &amp; AI field workflows** | **[Forward Deployed Engineering (FDE) &amp; Azure FDE](#forward-deployed-engineering-fde-and-ai-assisted-field-workflows-embedded-delivery-upstream-productization-and-azure-fde)** · **[Post-Scrum &amp; AI Factories](#post-scrum-methodologies-and-role-evolution-for-ai-agent-teams)** | Embed engineers to ship into messy production environments **and feed learnings back upstream**; explore open-source `azure-fde` (`MIT` pilot) for dual-MCP grounded cloud design reviews without leaking private data. |
 
 </details>
 
@@ -5185,6 +5186,43 @@ Capabilities often overlap—and some platforms cover more than one role—but s
   </div>
 </div>
 
+### Forward Deployed Engineering (FDE) and AI-Assisted Field Workflows: Embedded Delivery, Upstream Productization and Azure FDE
+
+!!! info "Embedded Production Delivery (Palantir 2009 → 2026 AI Labs/Cloud) + Open-Source Azure FDE Workbench (MIT Pilot)"
+    A **[forward deployed engineer (FDE)](https://en.wikipedia.org/wiki/Forward_deployed_engineer)** embeds directly with a client to scope, customize, integrate, and ship a product into production — closing the gap between raw capabilities and messy enterprise environments while feeding lessons back upstream. Pair the 4-stage FDE operating model with the open-source **[`roie9876/azure-fde`](https://github.com/roie9876/azure-fde)** (`MIT` pilot) AI agent workbench (`13` design skills, `8` MCP tools, Microsoft Foundry, Foundry IQ, Azure pricing, AWS comparisons, and editable Draw.io diagrams). Expand below or explore the dedicated **[Forward Deployed Engineering (FDE) hub](forward-deployed-engineering.md#architectural-blueprint-forward-deployed-engineering-fde-and-ai-assisted-field-architecture-workflows)**.
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">Forward Deployed Engineering (FDE) · Embedded Delivery · Upstream Productization · Azure FDE (MIT) · 13 Design Skills · 8 MCP Tools · Microsoft Foundry &amp; RBAC</span>
+
+[🚀 Open Full-Page Diagram ↗](images/nubenetes_forward_deployed_engineering_fde_ai_agents.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🚀 Expand Forward Deployed Engineering (FDE) &amp; Azure FDE AI Agent Workbench Blueprint</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Forward Deployed Engineering (FDE) and AI-Assisted Field Workflows by Nubenetes](images/nubenetes_forward_deployed_engineering_fde_ai_agents.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_forward_deployed_engineering_fde_ai_agents.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Forward Deployed Engineering (FDE) and Azure FDE" }
+
+</div>
+
+1. **FDE Discipline &amp; Upstream Productization Loop ([Wikipedia](https://en.wikipedia.org/wiki/Forward_deployed_engineer), [DoiT](https://www.doit.com/blog/forward-deployed-engineer), [OpenAI FDE Spec](https://openai.com/careers/forward-deployed-engineer-(fde)-sf-san-francisco/))**
+    - Unlike pre-sales SAs or one-off consultants, FDEs run a 4-stage loop (`Embed & Scope → Customize & Integrate → Ship & Prove → Productize Upstream`) so field friction strengthens the core platform for the next customer.
+2. **Applied OSS Workbench — [`roie9876/azure-fde`](https://github.com/roie9876/azure-fde) (`MIT`, Active Dec 2026)**
+    - Combines **13 design skills**, **8 MCP tools** (`6` FDE MCP + `2` **[Microsoft Learn MCP](https://learn.microsoft.com/en-us/training/support/mcp)**), **[Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry/agents/overview)**, **Azure Retail Prices**, AWS comparisons, and editable Draw.io diagrams, plus an `Entra ID` + **Foundry IQ** Enterprise pilot.
+3. **Governance &amp; Anti-Pattern Pitfall**: Avoid one-off local hacks never upstreamed or permanent vendor “rental dependency”; treat `azure-fde` as an **early-stage MIT pilot**, never send private data to its anonymous public edition, and verify AI-cited designs with human review and evals (**[Promptfoo](https://www.promptfoo.dev/docs/intro/)**, **[Arize Phoenix](https://arize.com/docs/phoenix)**).
+
+👉 [**Explore the dedicated Forward Deployed Engineering (FDE) hub &amp; MCP config →**](forward-deployed-engineering.md#architectural-blueprint-forward-deployed-engineering-fde-and-ai-assisted-field-architecture-workflows) · [**AI Engineering Roadmap →**](ai-engineering.md) · [**Post-Scrum &amp; Converging Roles →**](project-management-methodology.md#architectural-blueprint-post-scrum-methodologies-and-role-evolution-for-ai-agent-teams)
+
+</details>
+
+  </div>
+</div>
+
 ## The Cloud Native Universe We Track
 
 <center markdown="1">
@@ -5253,7 +5291,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 
 <div class="v2-tag-heatmap">
 <a class="v2-heat-tag v2-heat-3" href="/tags/#ai" title="58 resources">AI<span class="v2-heat-n">58</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#ai-agents" title="83 resources">Ai-Agents<span class="v2-heat-n">83</span></a>
+<a class="v2-heat-tag v2-heat-3" href="/tags/#ai-agents" title="85 resources">Ai-Agents<span class="v2-heat-n">85</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#ai-driven-defense" title="3 resources">Ai-Driven-Defense<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#ai-factory" title="6 resources">Ai-Factory<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#ai-infrastructure" title="7 resources">Ai-Infrastructure<span class="v2-heat-n">7</span></a>
@@ -5276,9 +5314,9 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-1" href="/tags/#case-study-2" title="4 resources">Case-Study<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#ci-cd" title="6 resources">Ci-Cd<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#cicd" title="5 resources">Cicd<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#cloud-ai" title="94 resources">CLOUD-AI<span class="v2-heat-n">94</span></a>
+<a class="v2-heat-tag v2-heat-3" href="/tags/#cloud-ai" title="96 resources">CLOUD-AI<span class="v2-heat-n">96</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#code-generation" title="3 resources">Code-Generation<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-6" href="/tags/#community-tool" title="8224 resources">Community-Tool<span class="v2-heat-n">8224</span></a>
+<a class="v2-heat-tag v2-heat-6" href="/tags/#community-tool" title="8225 resources">Community-Tool<span class="v2-heat-n">8225</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#compliance" title="3 resources">Compliance<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#computer-use" title="3 resources">Computer-Use<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#computer-vision" title="5 resources">Computer-Vision<span class="v2-heat-n">5</span></a>
@@ -5286,7 +5324,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-2" href="/tags/#cuda" title="12 resources">Cuda<span class="v2-heat-n">12</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#data-center" title="4 resources">Data-Center<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#data-engineering" title="6 resources">Data-Engineering<span class="v2-heat-n">6</span></a>
-<a class="v2-heat-tag v2-heat-5" href="/tags/#de-facto-standard" title="1280 resources">De Facto Standard<span class="v2-heat-n">1280</span></a>
+<a class="v2-heat-tag v2-heat-5" href="/tags/#de-facto-standard" title="1281 resources">De Facto Standard<span class="v2-heat-n">1281</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#devsecops" title="4 resources">Devsecops<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#digital-twin" title="5 resources">Digital-Twin<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#distributed-training" title="3 resources">Distributed-Training<span class="v2-heat-n">3</span></a>
@@ -5296,11 +5334,12 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-2" href="/tags/#edge-ai" title="9 resources">Edge-Ai<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#edge-computing" title="5 resources">Edge-Computing<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#embeddings" title="4 resources">Embeddings<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-5" href="/tags/#emerging" title="958 resources">Emerging<span class="v2-heat-n">958</span></a>
+<a class="v2-heat-tag v2-heat-5" href="/tags/#emerging" title="971 resources">Emerging<span class="v2-heat-n">971</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#enterprise-ai" title="4 resources">Enterprise-Ai<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-5" href="/tags/#enterprise-stable" title="1369 resources">Enterprise-Stable<span class="v2-heat-n">1369</span></a>
+<a class="v2-heat-tag v2-heat-5" href="/tags/#enterprise-stable" title="1373 resources">Enterprise-Stable<span class="v2-heat-n">1373</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#etcd" title="3 resources">Etcd<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#evaluation" title="10 resources">Evaluation<span class="v2-heat-n">10</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#fde" title="11 resources">FDE<span class="v2-heat-n">11</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#fine-tuning" title="5 resources">Fine-Tuning<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#finops" title="11 resources">Finops<span class="v2-heat-n">11</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#foundation-models" title="5 resources">Foundation-Models<span class="v2-heat-n">5</span></a>
@@ -5314,7 +5353,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-1" href="/tags/#gpu-acceleration" title="4 resources">Gpu-Acceleration<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#gpu-optimization" title="3 resources">Gpu-Optimization<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#gpu-orchestration" title="3 resources">Gpu-Orchestration<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-5" href="/tags/#guide" title="1254 resources">Guide<span class="v2-heat-n">1254</span></a>
+<a class="v2-heat-tag v2-heat-5" href="/tags/#guide" title="1261 resources">Guide<span class="v2-heat-n">1261</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#hardware" title="9 resources">Hardware<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#hardware-acceleration" title="6 resources">Hardware-Acceleration<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#headlamp" title="4 resources">Headlamp<span class="v2-heat-n">4</span></a>
@@ -5327,12 +5366,12 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-1" href="/tags/#knowledge-graph" title="3 resources">Knowledge-Graph<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#kubernetes" title="36 resources">Kubernetes<span class="v2-heat-n">36</span></a>
 <a class="v2-heat-tag v2-heat-4" href="/tags/#legacy" title="676 resources">Legacy<span class="v2-heat-n">676</span></a>
-<a class="v2-heat-tag v2-heat-4" href="/tags/#llm" title="292 resources">LLM<span class="v2-heat-n">292</span></a>
+<a class="v2-heat-tag v2-heat-4" href="/tags/#llm" title="293 resources">LLM<span class="v2-heat-n">293</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#llm-ops" title="3 resources">Llm-Ops<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#llmops" title="6 resources">Llmops<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#lora" title="3 resources">Lora<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#machine-learning" title="4 resources">Machine-Learning<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-4" href="/tags/#mcp" title="314 resources">MCP<span class="v2-heat-n">314</span></a>
+<a class="v2-heat-tag v2-heat-4" href="/tags/#mcp" title="318 resources">MCP<span class="v2-heat-n">318</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#memory-management" title="4 resources">Memory-Management<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#metrics" title="3 resources">Metrics<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#microservices" title="6 resources">Microservices<span class="v2-heat-n">6</span></a>
@@ -5375,7 +5414,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-2" href="/tags/#simulation" title="9 resources">Simulation<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#slm" title="3 resources">Slm<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-4" href="/tags/#sovereign-eu" title="205 resources">SOVEREIGN-EU<span class="v2-heat-n">205</span></a>
-<a class="v2-heat-tag v2-heat-4" href="/tags/#spanish-content" title="213 resources">Spanish<span class="v2-heat-n">213</span></a>
+<a class="v2-heat-tag v2-heat-4" href="/tags/#spanish-content" title="214 resources">Spanish<span class="v2-heat-n">214</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#sre" title="11 resources">SRE<span class="v2-heat-n">11</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#storage" title="9 resources">Storage<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#supply-chain" title="3 resources">Supply-Chain<span class="v2-heat-n">3</span></a>
@@ -5397,4 +5436,4 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 
 ---
 
-**Reference:** [📐 81 Architecture Blueprints](blueprints.md) · [🗺️ Full Topic Map](topic-map.md) · [📐 Methodology &amp; Maturity Taxonomy](methodology.md) · [🎥 Agentic Video Hub](videos/index.md) · [🤖 llms-full.txt](/llms-full.txt) · [📦 JSON Catalog](/api/index.json)
+**Reference:** [📐 82 Architecture Blueprints](blueprints.md) · [🗺️ Full Topic Map](topic-map.md) · [📐 Methodology &amp; Maturity Taxonomy](methodology.md) · [🎥 Agentic Video Hub](videos/index.md) · [🤖 llms-full.txt](/llms-full.txt) · [📦 JSON Catalog](/api/index.json)

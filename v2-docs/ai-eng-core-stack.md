@@ -172,7 +172,7 @@ While 80%+ of AI applications start with prompting and [RAG](/ai-rag-okf/), **[P
   - **(2026)** [FastAPI 🌟](https://fastapi.tiangolo.com) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Official technical specifications for FastAPI, Python's leading ASGI-compliant framework for building low-latency endpoints. Evaluates native async execution loops, automated Pydantic schema validation, and high-performance routing layouts.
 
 ---
-💡 **Explore Related:** [AI Engineering Roadmap](./ai-engineering.md) | [AI Engineering: App Frameworks](./ai-eng-app-frameworks.md) | [AI Engineering: Cloud & Kubernetes](./ai-eng-infra-cloud.md)
+💡 **Explore Related:** [AI Engineering Roadmap](./ai-engineering.md) | [Forward Deployed Engineering (FDE)](./forward-deployed-engineering.md) | [AI Engineering: App Frameworks](./ai-eng-app-frameworks.md)
 
 🔗 **See Also:** [API](./api.md) | [AWS New Features](./aws-newfeatures.md)
 

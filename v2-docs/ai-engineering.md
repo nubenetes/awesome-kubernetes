@@ -20,7 +20,7 @@ search:
 </div>
 
 !!! abstract "Deep-Dive Topic Pages"
-    [1. Core AI & Models](ai-eng-core-stack.md) · [2. App Frameworks](ai-eng-app-frameworks.md) · [3. Cloud, Docker & K8s](ai-eng-infra-cloud.md) · [4. Evals & Observability](ai-eng-prod-evals.md) · [RAG, OKF & Knowledge](ai-rag-okf.md) · [AI Agents & MCP](ai-agents-mcp.md) · [Enterprise AI Platforms](enterprise-ai-platforms.md) · [AI Courses Hub](elearning.md)
+    [Forward Deployed Engineering (FDE)](forward-deployed-engineering.md) · [1. Core AI & Models](ai-eng-core-stack.md) · [2. App Frameworks](ai-eng-app-frameworks.md) · [3. Cloud, Docker & K8s](ai-eng-infra-cloud.md) · [4. Evals & Observability](ai-eng-prod-evals.md) · [RAG, OKF & Knowledge](ai-rag-okf.md) · [AI Agents & MCP](ai-agents-mcp.md) · [Enterprise AI Platforms](enterprise-ai-platforms.md) · [AI Courses Hub](elearning.md)
 
 ## Architectural Blueprint: Software Engineer vs. AI Engineer — Deterministic Code vs. Probabilistic Systems
 
@@ -459,7 +459,7 @@ flowchart LR
   - **(2026)** [AI Courses, NVIDIA DLI/Academy and Alternatives Hub](https://nubenetes.com/elearning/#ai-courses) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — Full verified 2026 course matrix with EUR/USD pricing, retired course warnings, and comparisons against Hugging Face, Anthropic Academy, Microsoft, Google, and DeepLearning.AI.
 
 ---
-💡 **Explore Related:** [AI Engineering: Core AI & Models](./ai-eng-core-stack.md) | [AI Engineering: App Frameworks](./ai-eng-app-frameworks.md) | [AI Engineering: Cloud & Kubernetes](./ai-eng-infra-cloud.md)
+💡 **Explore Related:** [Forward Deployed Engineering (FDE)](./forward-deployed-engineering.md) | [AI Engineering: Core AI & Models](./ai-eng-core-stack.md) | [AI Engineering: App Frameworks](./ai-eng-app-frameworks.md)
 
 🔗 **See Also:** [AWS New Features](./aws-newfeatures.md) | [AWS](./aws.md)
 

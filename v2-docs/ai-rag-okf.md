@@ -330,7 +330,7 @@ jobs:
   - **(2026)** [How AI Chooses Between Caching (CAG) and Tree Search (PageIndex)](https://www.youtube.com/shorts/Zso_jecfmsY) 🎥 <button type='button' class='v2-inline-watch' data-yt-embed='https://www.youtube-nocookie.com/embed/Zso_jecfmsY' data-yt-raw='https://www.youtube.com/shorts/Zso_jecfmsY' data-yt-short='1' data-yt-title='How AI Chooses Between Caching (CAG) and Tree Search (PageIndex)'>▶ Short</button> <span class='md-tag md-tag--success'>[⭐ @NUBENETES]</span> 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[RAG]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag v2-tag-hidden' hidden>[DRP-RESILIENCE]</span> — This architectural decision guide compares Cache-Augmented Generation (CAG), which preloads bounded corpora into LLM KV caches for zero-error retrieval, against Vectorless Reasoning Tree Search (PageIndex) for hierarchical precision over dense financial and regulatory datasets. In a 2026 cloud-native context, balancing high-speed prompt caching with tree-based reasoning optimizes resource utilization and context-window constraints for high-throughput enterprise AI applications.
 
 ---
-💡 **Explore Related:** [AI Engineering Roadmap](./ai-engineering.md) | [AI Engineering: Core AI & Models](./ai-eng-core-stack.md) | [AI Engineering: App Frameworks](./ai-eng-app-frameworks.md)
+💡 **Explore Related:** [AI Engineering Roadmap](./ai-engineering.md) | [Forward Deployed Engineering (FDE)](./forward-deployed-engineering.md) | [AI Engineering: Core AI & Models](./ai-eng-core-stack.md)
 
 🔗 **See Also:** [AWS](./aws.md) | [AWS New Features](./aws-newfeatures.md)
 
