@@ -1,0 +1,303 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">Microsoft Azure Storage Architecture, Access Tiers, Redundancy and Zero-Trust Data Protection</title>
+  <desc id="desc">Original dark-slate Nubenetes reference architecture diagram for Microsoft Azure Storage covering core services and AKS CSI workloads (Blobs and ADLS Gen2, Azure Files SMB 3.1.1 and NFS 4.1, Queue Storage vs Service Bus, Table Storage vs Cosmos DB), Blob access tiers and lifecycle FinOps (Hot, Cool, Cold, Archive), ransomware data protection (Soft Delete, Versioning, PITR, WORM Immutability), redundancy and failover realities (LRS, ZRS, GRS/RA-GRS, GZRS/RA-GZRS from 11 to 16 nines), and zero-trust security (Entra ID RBAC, User Delegation SAS, CMK and double encryption, Private Link, NSP, and Defender for Storage).</desc>
+  <defs>
+    <style>
+      .font { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .h1 { font-size: 22.5px; font-weight: 800; fill: #F8FAFC; }
+      .sub { font-size: 12.2px; font-weight: 500; fill: #94A3B8; }
+      .sec-title { font-size: 13.5px; font-weight: 800; fill: #F1F5F9; letter-spacing: 0.35px; }
+      .box-title { font-size: 13px; font-weight: 800; fill: #F8FAFC; }
+      .box-sub { font-size: 10.6px; font-weight: 600; }
+      .body { font-size: 10.9px; font-weight: 500; fill: #CBD5E1; }
+      .muted { font-size: 10.1px; font-weight: 500; fill: #94A3B8; }
+      .pill { font-size: 10px; font-weight: 800; letter-spacing: 0.45px; }
+      .metric { font-size: 10.5px; font-weight: 700; }
+      .code { font-size: 10.2px; font-weight: 600; fill: #E2E8F0; }
+    </style>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1E293B"/>
+    </pattern>
+    <linearGradient id="hdr-accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0C2A4A"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#60A5FA"/>
+    </marker>
+    <marker id="arr-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#818CF8"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1600" height="1120" fill="#090E1A" rx="16"/>
+  <rect width="1600" height="1120" fill="url(#dots)" rx="16" opacity="0.65"/>
+
+  <!-- Header Banner (y=18..94) -->
+  <rect x="28" y="18" width="1544" height="76" rx="12" fill="url(#hdr-accent)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="30" width="106" height="52" rx="10" fill="#0E2942" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="97" y="53" text-anchor="middle" class="font" font-size="13.5" font-weight="900" fill="#7DD3FC">AZURE</text>
+  <text x="97" y="71" text-anchor="middle" class="font" font-size="11.5" font-weight="800" fill="#34D399">STORAGE</text>
+  <text x="168" y="51" class="font h1">Microsoft Azure Storage — Architecture, Tiers, Redundancy &amp; Zero-Trust Protection</text>
+  <text x="168" y="75" class="font sub">Core Services &amp; AKS CSI · Blob Lifecycle FinOps · Ransomware WORM &amp; PITR · 11–16 Nines Durability · Entra RBAC &amp; Private Link</text>
+  <rect x="1188" y="36" width="368" height="40" rx="10" fill="#132238" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="1372" y="60" text-anchor="middle" class="font pill" fill="#7DD3FC">4 SERVICES · 4 TIERS · 11–16 NINES · ZERO SHARED KEYS</text>
+
+  <!-- ==================== BAND 1: CORE SERVICES (y=108..292) ==================== -->
+  <rect x="28" y="108" width="1544" height="184" rx="12" fill="#0F172A" fill-opacity="0.96" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="116" width="1512" height="26" rx="6" fill="#132238"/>
+  <text x="58" y="133" class="font sec-title" fill="#BAE6FD">1. Core Services, Protocols &amp; AKS / Cloud-Native Workloads</text>
+  <text x="1542" y="133" text-anchor="end" class="mono muted" fill="#7DD3FC">stprodappexample01 · Azure Storage Account</text>
+
+  <!-- Card 1.1: Blobs & ADLS Gen2 -->
+  <rect x="44" y="150" width="366" height="132" rx="10" fill="#0B1F33" stroke="#38BDF8" stroke-width="1.5"/>
+  <rect x="58" y="162" width="28" height="26" rx="6" fill="#0E2942" stroke="#38BDF8" stroke-width="1.2"/>
+  <ellipse cx="72" cy="171" rx="8" ry="3.2" fill="none" stroke="#7DD3FC" stroke-width="1.3"/>
+  <path d="M 64 171 L 64 179 C 64 181 80 181 80 179 L 80 171" fill="none" stroke="#7DD3FC" stroke-width="1.3"/>
+  <text x="96" y="174" class="font box-title" fill="#E0F2FE">Blobs &amp; ADLS Gen2</text>
+  <text x="96" y="189" class="font box-sub" fill="#7DD3FC">Object Storage &amp; Analytics Lakehouse</text>
+  <text x="58" y="210" class="font body">• <tspan font-weight="700" fill="#E0F2FE">Block Blobs:</tspan> AI/RAG, media, backups (~190.7 TiB)</text>
+  <text x="58" y="228" class="font body">• <tspan font-weight="700" fill="#E0F2FE">Append / Page:</tspan> logs vs. 512B I/O (VMs → Disks)</text>
+  <text x="58" y="246" class="font body">• <tspan font-weight="700" fill="#FDE68A">ADLS Gen2 (HNS):</tspan> POSIX ACLs (no PITR)</text>
+  <rect x="58" y="255" width="338" height="19" rx="4" fill="#0E2942"/>
+  <text x="66" y="268" class="mono code" fill="#7DD3FC">AKS: Azure Blob CSI (BlobFuse2 / NFS 3.0)</text>
+
+  <!-- Card 1.2: Azure Files -->
+  <rect x="426" y="150" width="366" height="132" rx="10" fill="#181933" stroke="#818CF8" stroke-width="1.5"/>
+  <rect x="440" y="162" width="28" height="26" rx="6" fill="#23244D" stroke="#818CF8" stroke-width="1.2"/>
+  <path d="M 447 171 L 452 171 L 454 173 L 461 173 L 461 182 L 447 182 Z" fill="none" stroke="#C7D2FE" stroke-width="1.3"/>
+  <text x="478" y="174" class="font box-title" fill="#E0E7FF">Azure Files</text>
+  <text x="478" y="189" class="font box-sub" fill="#A5B4FC">Managed SMB 3.1.1 &amp; NFS 4.1 Shares</text>
+  <text x="440" y="210" class="font body">• <tspan font-weight="700" fill="#E0E7FF">SMB 3.1.1:</tspan> Entra DS / AD DS Kerberos auth</text>
+  <text x="440" y="228" class="font body">• <tspan font-weight="700" fill="#E0E7FF">NFS 4.1:</tspan> POSIX, Premium SSD + Private Link</text>
+  <text x="440" y="246" class="font body">• <tspan font-weight="700" fill="#E0E7FF">Azure File Sync:</tspan> hybrid cloud tiering cache</text>
+  <rect x="440" y="255" width="338" height="19" rx="4" fill="#23244D"/>
+  <text x="448" y="268" class="mono code" fill="#C7D2FE">AKS: Files CSI (RWX) · High IOPS → NetApp Files</text>
+
+  <!-- Card 1.3: Queue Storage -->
+  <rect x="808" y="150" width="366" height="132" rx="10" fill="#261B0E" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="822" y="162" width="28" height="26" rx="6" fill="#3B270F" stroke="#F59E0B" stroke-width="1.2"/>
+  <rect x="828" y="170" width="16" height="10" rx="1.5" fill="none" stroke="#FDE68A" stroke-width="1.3"/>
+  <path d="M 828 171 L 836 176 L 844 171" fill="none" stroke="#FDE68A" stroke-width="1.2"/>
+  <text x="860" y="174" class="font box-title" fill="#FEF3C7">Queue Storage</text>
+  <text x="860" y="189" class="font box-sub" fill="#FCD34D">High-Volume Async Messaging</text>
+  <text x="822" y="210" class="font body">• Up to <tspan font-weight="700" fill="#FEF3C7">64 KiB</tspan> msgs · millions queued (&lt;=500 TiB)</text>
+  <text x="822" y="228" class="font body">• Simple HTTP REST backlog + KEDA autoscaling</text>
+  <text x="822" y="246" class="font body">• <tspan font-weight="700" fill="#FBBF24">Trade-off:</tspan> no FIFO sessions, topics or DLQ</text>
+  <rect x="822" y="255" width="338" height="19" rx="4" fill="#3B270F"/>
+  <text x="830" y="268" class="mono code" fill="#FDE68A">Upgrade → Service Bus + Claim-Check (&gt;=256 KB)</text>
+
+  <!-- Card 1.4: Table Storage -->
+  <rect x="1190" y="150" width="366" height="132" rx="10" fill="#0B2620" stroke="#34D399" stroke-width="1.5"/>
+  <rect x="1204" y="162" width="28" height="26" rx="6" fill="#0F3B31" stroke="#34D399" stroke-width="1.2"/>
+  <rect x="1210" y="169" width="16" height="12" rx="1.5" fill="none" stroke="#A7F3D0" stroke-width="1.3"/>
+  <line x1="1210" y1="173" x2="1226" y2="173" stroke="#A7F3D0" stroke-width="1.1"/>
+  <line x1="1218" y1="169" x2="1218" y2="181" stroke="#A7F3D0" stroke-width="1.1"/>
+  <text x="1242" y="174" class="font box-title" fill="#D1FAE5">Table Storage</text>
+  <text x="1242" y="189" class="font box-sub" fill="#6EE7B7">Low-Cost Schema-Less NoSQL KV</text>
+  <text x="1204" y="210" class="font body">• <tspan font-weight="700" fill="#D1FAE5">PartitionKey + RowKey</tspan> indexed lookups</text>
+  <text x="1204" y="228" class="font body">• Lowest GB cost for flat telemetry &amp; config data</text>
+  <text x="1204" y="246" class="font body">• <tspan font-weight="700" fill="#6EE7B7">Trade-off:</tspan> single-region writes, no 2nd index</text>
+  <rect x="1204" y="255" width="338" height="19" rx="4" fill="#0F3B31"/>
+  <text x="1212" y="268" class="mono code" fill="#A7F3D0">Upgrade → Cosmos DB for Table (&lt;10 ms SLA)</text>
+
+  <!-- ==================== BAND 2: BLOB ACCESS TIERS & LIFECYCLE (y=306..478) ==================== -->
+  <rect x="28" y="306" width="1544" height="172" rx="12" fill="#0F172A" fill-opacity="0.96" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="314" width="1512" height="26" rx="6" fill="#132238"/>
+  <text x="58" y="331" class="font sec-title" fill="#BAE6FD">2. Blob Access Tiers, Early-Deletion FinOps &amp; Automated Lifecycle</text>
+  <text x="1542" y="331" text-anchor="end" class="font muted" fill="#94A3B8">Capacity cost decreases → · Access &amp; rehydration latency increases →</text>
+
+  <!-- Tier 1: Hot -->
+  <rect x="50" y="348" width="354" height="78" rx="10" fill="#2A121C" stroke="#F43F5E" stroke-width="1.6"/>
+  <rect x="64" y="358" width="54" height="20" rx="5" fill="#F43F5E"/>
+  <text x="91" y="372" text-anchor="middle" class="font pill" fill="#FFFFFF">HOT</text>
+  <text x="128" y="373" class="font box-title" fill="#FFE4E6">Frequent Read / Write</text>
+  <text x="64" y="395" class="font body">Lowest op/access fee · Highest GB/mo price</text>
+  <text x="64" y="414" class="font metric" fill="#FDA4AF">0 days min retention · Millisecond online SLA</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="406" y1="387" x2="429" y2="387" stroke="#38BDF8" stroke-width="2" marker-end="url(#arr-cyan)"/>
+
+  <!-- Tier 2: Cool -->
+  <rect x="432" y="348" width="354" height="78" rx="10" fill="#0B2235" stroke="#0EA5E9" stroke-width="1.6"/>
+  <rect x="446" y="358" width="58" height="20" rx="5" fill="#0EA5E9"/>
+  <text x="475" y="372" text-anchor="middle" class="font pill" fill="#062030">COOL</text>
+  <text x="514" y="373" class="font box-title" fill="#E0F2FE">Infrequent Online Access</text>
+  <text x="446" y="395" class="font body">Lower GB/mo · Higher R/W op charges</text>
+  <text x="446" y="414" class="font metric" fill="#7DD3FC">&gt;= 30 days min · Early-deletion fee if purged</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="788" y1="387" x2="811" y2="387" stroke="#60A5FA" stroke-width="2" marker-end="url(#arr-blue)"/>
+
+  <!-- Tier 3: Cold -->
+  <rect x="814" y="348" width="354" height="78" rx="10" fill="#0F1F3B" stroke="#3B82F6" stroke-width="1.6"/>
+  <rect x="828" y="358" width="58" height="20" rx="5" fill="#3B82F6"/>
+  <text x="857" y="372" text-anchor="middle" class="font pill" fill="#FFFFFF">COLD</text>
+  <text x="896" y="373" class="font box-title" fill="#DBEAFE">Rarely Accessed Online</text>
+  <text x="828" y="395" class="font body">Low GB/mo · Immediate millisecond reads</text>
+  <text x="828" y="414" class="font metric" fill="#93C5FD">&gt;= 90 days min · Early-deletion fee if purged</text>
+
+  <!-- Arrow 3 -> 4 -->
+  <line x1="1170" y1="387" x2="1193" y2="387" stroke="#818CF8" stroke-width="2" marker-end="url(#arr-indigo)"/>
+
+  <!-- Tier 4: Archive -->
+  <rect x="1196" y="348" width="354" height="78" rx="10" fill="#1B1938" stroke="#6366F1" stroke-width="1.6"/>
+  <rect x="1210" y="358" width="76" height="20" rx="5" fill="#6366F1"/>
+  <text x="1248" y="372" text-anchor="middle" class="font pill" fill="#FFFFFF">ARCHIVE</text>
+  <text x="1296" y="373" class="font box-title" fill="#E0E7FF">Offline Cold Storage</text>
+  <text x="1210" y="395" class="font body">Lowest GB/mo · Rehydrate before reading</text>
+  <text x="1210" y="414" class="font metric" fill="#A5B4FC">&gt;= 180d min · Std &lt;= 15h | High &lt; 1h (&lt; 10 GB)</text>
+
+  <!-- Automated Lifecycle Policy Strip -->
+  <rect x="50" y="436" width="1500" height="33" rx="7" fill="#111C2E" stroke="#334155" stroke-width="1.2"/>
+  <rect x="60" y="443" width="176" height="19" rx="4" fill="#1E3A5F"/>
+  <text x="148" y="456" text-anchor="middle" class="font pill" fill="#BAE6FD">LIFECYCLE JSON POLICY</text>
+  <text x="248" y="456" class="font body"><tspan font-weight="700" fill="#F1F5F9">Auto-tier:</tspan> <tspan class="mono" fill="#7DD3FC">daysAfterModification</tspan> / <tspan class="mono" fill="#7DD3FC">daysAfterLastAccess</tspan> + expire old versions &amp; snapshots</text>
+  <rect x="936" y="443" width="136" height="19" rx="4" fill="#451A03" stroke="#F59E0B" stroke-width="0.9"/>
+  <text x="1004" y="456" text-anchor="middle" class="font pill" fill="#FDE68A">FINOPS GUARDRAIL</text>
+  <text x="1082" y="456" class="font body" fill="#FDE68A">Skip auto-tiering &lt; 128 KB high-churn blobs (op fees &gt; GB savings)</text>
+
+  <!-- ==================== BAND 3: DATA PROTECTION & WORM (y=492..674) ==================== -->
+  <rect x="28" y="492" width="1544" height="182" rx="12" fill="#0F172A" fill-opacity="0.96" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="500" width="1512" height="26" rx="6" fill="#132238"/>
+  <text x="58" y="517" class="font sec-title" fill="#BAE6FD">3. Data Protection, Ransomware Defense &amp; Compliance</text>
+  <text x="1542" y="517" text-anchor="end" class="font muted" fill="#94A3B8">Accidental delete → Overwrite rollback → Immutable WORM governance</text>
+
+  <!-- Card 3.1: Soft Delete -->
+  <rect x="44" y="534" width="366" height="130" rx="10" fill="#111C2D" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="58" y="558" class="font box-title" fill="#E0F2FE">Soft Delete (Blobs &amp; Containers)</text>
+  <text x="58" y="574" class="font box-sub" fill="#7DD3FC">Accidental Deletion Recovery</text>
+  <text x="58" y="596" class="font body">• Retains deleted blobs &amp; containers <tspan font-weight="700" fill="#F8FAFC">1–365 days</tspan></text>
+  <text x="58" y="614" class="font body">• Instant self-service undelete without full restore</text>
+  <text x="58" y="632" class="font body">• <tspan font-weight="700" fill="#FBBF24">Cost note:</tspan> billed at active tier rate until purged</text>
+  <text x="58" y="651" class="mono muted" fill="#7DD3FC">Enable on both blob + container scopes</text>
+
+  <!-- Card 3.2: Blob Versioning & Change Feed -->
+  <rect x="426" y="534" width="366" height="130" rx="10" fill="#111C2D" stroke="#2DD4BF" stroke-width="1.4"/>
+  <text x="440" y="558" class="font box-title" fill="#CCFBF1">Blob Versioning &amp; Change Feed</text>
+  <text x="440" y="574" class="font box-sub" fill="#5EEAD4">Immutable Historical State Ledger</text>
+  <text x="440" y="596" class="font body">• Auto-saves read-only version on overwrite/delete</text>
+  <text x="440" y="614" class="font body">• Change Feed records ordered mutation log</text>
+  <text x="440" y="632" class="font body">• <tspan font-weight="700" fill="#FBBF24">Cost note:</tspan> pair with Lifecycle version expiry</text>
+  <text x="440" y="651" class="mono muted" fill="#5EEAD4">Prevents silent storage bill bloat</text>
+
+  <!-- Card 3.3: Point-in-Time Restore -->
+  <rect x="808" y="534" width="366" height="130" rx="10" fill="#111C2D" stroke="#F59E0B" stroke-width="1.4"/>
+  <text x="822" y="558" class="font box-title" fill="#FEF3C7">Point-in-Time Restore (PITR)</text>
+  <text x="822" y="574" class="font box-sub" fill="#FCD34D">Continuous Minute-Level Rollback</text>
+  <text x="822" y="596" class="font body">• Roll back containers/ranges (&lt;= <tspan font-weight="700" fill="#F8FAFC">365 days</tspan>)</text>
+  <text x="822" y="614" class="font body">• Requires Versioning + Change Feed + Soft Delete</text>
+  <text x="822" y="632" class="font body">• <tspan font-weight="700" fill="#FB7185">Incompatibility:</tspan> not supported on ADLS Gen2</text>
+  <text x="822" y="651" class="mono muted" fill="#FDE68A">Separate HNS lakehouse vs. PITR app accounts</text>
+
+  <!-- Card 3.4: Immutable Storage (WORM) -->
+  <rect x="1190" y="534" width="366" height="130" rx="10" fill="#1E152E" stroke="#A78BFA" stroke-width="1.5"/>
+  <text x="1204" y="558" class="font box-title" fill="#EDE9FE">Immutable Storage (WORM)</text>
+  <text x="1204" y="574" class="font box-sub" fill="#C4B5FD">Write Once, Read Many Compliance</text>
+  <text x="1204" y="596" class="font body">• Time-based retention &amp; Legal Holds (obj/ctr)</text>
+  <text x="1204" y="614" class="font body">• Locked policies block even Subscription Owners</text>
+  <text x="1204" y="632" class="font body">• Neutralizes ransomware &amp; insider tampering</text>
+  <text x="1204" y="651" class="mono muted" fill="#C4B5FD">EU DORA · SEC 17a-4 · FINRA · HIPAA</text>
+
+  <!-- ==================== BAND 4: REDUNDANCY & FAILOVER (y=688..872) ==================== -->
+  <rect x="28" y="688" width="1544" height="184" rx="12" fill="#0F172A" fill-opacity="0.96" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="696" width="1512" height="26" rx="6" fill="#132238"/>
+  <text x="58" y="713" class="font sec-title" fill="#BAE6FD">4. Redundancy, Replication Durability &amp; Failover Realities</text>
+  <text x="1542" y="713" text-anchor="end" class="font muted" fill="#94A3B8">Synchronous primary (RPO = 0) vs. asynchronous paired-region secondary (RPO &lt; 15m typical)</text>
+
+  <!-- Card 4.1: LRS -->
+  <rect x="44" y="730" width="366" height="132" rx="10" fill="#111827" stroke="#64748B" stroke-width="1.4"/>
+  <rect x="58" y="741" width="54" height="20" rx="5" fill="#334155"/>
+  <text x="85" y="755" text-anchor="middle" class="font pill" fill="#E2E8F0">LRS</text>
+  <text x="122" y="756" class="font box-title" fill="#F1F5F9">Locally Redundant</text>
+  <text x="58" y="781" class="font body">• <tspan font-weight="700" fill="#F8FAFC">3 sync copies</tspan> inside 1 datacenter / AZ</text>
+  <text x="58" y="799" class="font body">• <tspan font-weight="700" fill="#CBD5E1">11 nines</tspan> (99.999999999%) durability/yr</text>
+  <text x="58" y="817" class="font body">• Lowest cost; vulnerable to AZ/region failure</text>
+  <rect x="58" y="831" width="338" height="20" rx="4" fill="#1E293B"/>
+  <text x="66" y="845" class="font muted" fill="#CBD5E1">Use: Dev/test or app-replicated datasets only</text>
+
+  <!-- Card 4.2: ZRS -->
+  <rect x="426" y="730" width="366" height="132" rx="10" fill="#0B2235" stroke="#38BDF8" stroke-width="1.7"/>
+  <rect x="440" y="741" width="54" height="20" rx="5" fill="#0284C7"/>
+  <text x="467" y="755" text-anchor="middle" class="font pill" fill="#FFFFFF">ZRS</text>
+  <text x="504" y="756" class="font box-title" fill="#E0F2FE">Zone-Redundant (Default)</text>
+  <text x="440" y="781" class="font body">• <tspan font-weight="700" fill="#F8FAFC">3 sync copies</tspan> across <tspan font-weight="700" fill="#7DD3FC">3 Availability Zones</tspan></text>
+  <text x="440" y="799" class="font body">• <tspan font-weight="700" fill="#7DD3FC">12 nines</tspan> (99.9999999999%) durability/yr</text>
+  <text x="440" y="817" class="font body">• Zero data loss (<tspan font-weight="700" fill="#34D399">RPO = 0</tspan>) on single-AZ outage</text>
+  <rect x="440" y="831" width="338" height="20" rx="4" fill="#0E2942"/>
+  <text x="448" y="845" class="font muted" fill="#7DD3FC">Use: Prod baseline for AKS, apps &amp; Terraform state</text>
+
+  <!-- Card 4.3: GRS / RA-GRS -->
+  <rect x="808" y="730" width="366" height="132" rx="10" fill="#131E38" stroke="#60A5FA" stroke-width="1.5"/>
+  <rect x="822" y="741" width="102" height="20" rx="5" fill="#2563EB"/>
+  <text x="873" y="755" text-anchor="middle" class="font pill" fill="#FFFFFF">GRS / RA-GRS</text>
+  <text x="934" y="756" class="font box-title" fill="#DBEAFE">Geo-Redundant</text>
+  <text x="822" y="781" class="font body">• 3 sync primary (1 AZ) + <tspan font-weight="700" fill="#93C5FD">async 3</tspan> paired region</text>
+  <text x="822" y="799" class="font body">• <tspan font-weight="700" fill="#93C5FD">16 nines</tspan> durability (6 copies across 2 regions)</text>
+  <text x="822" y="817" class="font body">• RA-GRS adds read-only <tspan class="mono" fill="#BFDBFE">-secondary</tspan> endpoint</text>
+  <rect x="822" y="831" width="338" height="20" rx="4" fill="#1B2E54"/>
+  <text x="830" y="845" class="font muted" fill="#BFDBFE">Use: Regional DR where ZRS isn't required/avail</text>
+
+  <!-- Card 4.4: GZRS / RA-GZRS -->
+  <rect x="1190" y="730" width="366" height="132" rx="10" fill="#0B2620" stroke="#34D399" stroke-width="1.7"/>
+  <rect x="1204" y="741" width="112" height="20" rx="5" fill="#059669"/>
+  <text x="1260" y="755" text-anchor="middle" class="font pill" fill="#FFFFFF">GZRS / RA-GZRS</text>
+  <text x="1326" y="756" class="font box-title" fill="#D1FAE5">Geo-Zone-Redundant</text>
+  <text x="1204" y="781" class="font body">• <tspan font-weight="700" fill="#6EE7B7">3 AZs sync</tspan> primary + <tspan font-weight="700" fill="#FDE68A">async LRS</tspan> secondary</text>
+  <text x="1204" y="799" class="font body">• <tspan font-weight="700" fill="#6EE7B7">16 nines</tspan> · highest regional + AZ resiliency</text>
+  <text x="1204" y="817" class="font body">• <tspan font-weight="700" fill="#FBBF24">Async RPO &lt; 15m:</tspan> check Last Sync Time</text>
+  <rect x="1204" y="831" width="338" height="20" rx="4" fill="#0F3B31"/>
+  <text x="1212" y="845" class="font muted" fill="#A7F3D0">DR Drill: Planned Failover achieves RPO = 0</text>
+
+  <!-- ==================== BAND 5: ZERO-TRUST SECURITY (y=886..1068) ==================== -->
+  <rect x="28" y="886" width="1544" height="182" rx="12" fill="#0F172A" fill-opacity="0.96" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="894" width="1512" height="26" rx="6" fill="#132238"/>
+  <text x="58" y="911" class="font sec-title" fill="#BAE6FD">5. Zero-Trust Security, Encryption &amp; Network Isolation</text>
+  <text x="1542" y="911" text-anchor="end" class="font muted" fill="#34D399">Identity-first · Zero static keys · Private-only networking · Malware defense</text>
+
+  <!-- Card 5.1: Entra ID & RBAC -->
+  <rect x="44" y="928" width="366" height="130" rx="10" fill="#0B2235" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="58" y="952" class="font box-title" fill="#E0F2FE">Microsoft Entra ID &amp; RBAC</text>
+  <text x="58" y="968" class="font box-sub" fill="#7DD3FC">Keyless Data-Plane Authorization</text>
+  <text x="58" y="990" class="font body">• <tspan class="mono" fill="#6EE7B7">allowSharedKeyAccess: false</tspan></text>
+  <text x="58" y="1008" class="font body">• <tspan class="mono" fill="#7DD3FC">defaultToOAuthAuthentication: true</tspan></text>
+  <text x="58" y="1026" class="font body">• Managed Identity / AKS Workload Identity</text>
+  <text x="58" y="1045" class="mono muted" fill="#94A3B8">Roles: Storage Blob Data Reader / Contributor</text>
+
+  <!-- Card 5.2: User Delegation SAS -->
+  <rect x="426" y="928" width="366" height="130" rx="10" fill="#1C1A2F" stroke="#F59E0B" stroke-width="1.4"/>
+  <text x="440" y="952" class="font box-title" fill="#FEF3C7">User Delegation SAS</text>
+  <text x="440" y="968" class="font box-sub" fill="#FCD34D">Time-Boxed Delegated Access</text>
+  <text x="440" y="990" class="font body">• Signed with <tspan font-weight="700" fill="#F8FAFC">Entra ID credentials</tspan> (no acct key)</text>
+  <text x="440" y="1008" class="font body">• Max validity <tspan font-weight="700" fill="#FDE68A">&lt;= 7 days</tspan> · centrally revocable</text>
+  <text x="440" y="1026" class="font body">• Enforce HTTPS-only, IP range &amp; least perms</text>
+  <text x="440" y="1045" class="mono muted" fill="#FDE68A">Avoid long-lived Account / Service SAS tokens</text>
+
+  <!-- Card 5.3: Encryption (TLS, SSE, CMK, Double) -->
+  <rect x="808" y="928" width="366" height="130" rx="10" fill="#0E2622" stroke="#34D399" stroke-width="1.5"/>
+  <text x="822" y="952" class="font box-title" fill="#D1FAE5">Encryption (TLS, SSE &amp; CMK)</text>
+  <text x="822" y="968" class="font box-sub" fill="#6EE7B7">In-Transit &amp; At-Rest Protection</text>
+  <text x="822" y="990" class="font body">• Enforce <tspan font-weight="700" fill="#F8FAFC">TLS 1.2+</tspan> in transit (reject HTTP)</text>
+  <text x="822" y="1008" class="font body">• Default 256-bit AES SSE + <tspan font-weight="700" fill="#6EE7B7">CMK</tspan> (Key Vault)</text>
+  <text x="822" y="1026" class="font body">• Optional <tspan font-weight="700" fill="#A7F3D0">Infrastructure (Double)</tspan> encryption</text>
+  <text x="822" y="1045" class="mono muted" fill="#6EE7B7">Managed HSM for FIPS 140-3 / EU sovereign keys</text>
+
+  <!-- Card 5.4: Private Link, NSP & Defender -->
+  <rect x="1190" y="928" width="366" height="130" rx="10" fill="#2A1220" stroke="#F472B6" stroke-width="1.5"/>
+  <text x="1204" y="952" class="font box-title" fill="#FCE7F3">Private Link, NSP &amp; Defender</text>
+  <text x="1204" y="968" class="font box-sub" fill="#F9A8D4">Network Isolation &amp; Threat Defense</text>
+  <text x="1204" y="990" class="font body">• <tspan class="mono" fill="#F9A8D4">publicNetworkAccess: Disabled</tspan></text>
+  <text x="1204" y="1008" class="font body">• Private Endpoint + <tspan class="mono" fill="#CBD5E1">privatelink.*.core</tspan> DNS</text>
+  <text x="1204" y="1026" class="font body">• <tspan font-weight="700" fill="#FCE7F3">NSP</tspan> exfiltration guard + <tspan font-weight="700" fill="#FDE68A">Defender</tspan> scans</text>
+  <text x="1204" y="1045" class="mono muted" fill="#F9A8D4">Blocks public internet + malicious blob uploads</text>
+
+  <!-- Footer Strip (y=1078..1106) -->
+  <rect x="28" y="1078" width="1544" height="28" rx="7" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="46" y="1096" class="font muted" fill="#94A3B8">Nubenetes Visual Architecture Blueprint · <tspan fill="#7DD3FC" font-weight="700">nubenetes.com/azure/</tspan></text>
+  <text x="1554" y="1096" text-anchor="end" class="font muted" fill="#94A3B8">Vendor-Neutral Production Reference · Based on Official Microsoft Learn Documentation · Zero Static Keys</text>
+</svg>
