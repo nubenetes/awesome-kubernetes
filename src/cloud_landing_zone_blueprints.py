@@ -5180,6 +5180,24 @@ kubectl get pdb -A
 
 </center>
 
+<center markdown="1">
+
+[![Forward Deployed Engineering (FDE): Multi-Cloud, Kubernetes & AI Agents — 15-Minute NotebookLM Deep Dive Podcast (EN) by Nubenetes](/images/nubenetes_fde_podcast_cover.webp)](https://www.youtube.com/watch?v=X6NLI82gS9A&list=PLBMAtCXWYfZA)
+
+*🎙️ Click the cover to play the [15-Min Podcast (EN)](https://www.youtube.com/watch?v=X6NLI82gS9A&list=PLBMAtCXWYfZA) · 📺 Or watch the full [32-Part FDE Masterclass Playlist (`PLYLndwQDYq9I`)](https://www.youtube.com/playlist?list=PLYLndwQDYq9I).*
+
+</center>
+
+<center markdown="1">
+
+[![Ingeniería Forward Deployed (FDE): Multi-Cloud, Kubernetes y Agentes IA — Podcast NotebookLM (25 min, ES) por Nubenetes](/images/nubenetes_fde_podcast_cover_es.webp)](https://www.youtube.com/watch?v=qtbvS2NtQVQ&list=PLB-3xSV3dAoU)
+
+*🎙️ Haz clic en la portada para escuchar el [Podcast en Español (25 min)](https://www.youtube.com/watch?v=qtbvS2NtQVQ&list=PLB-3xSV3dAoU) dentro de [Cloud Native Podcasts (Español)](https://www.youtube.com/playlist?list=PLB-3xSV3dAoU).*
+
+</center>
+
+**Companion Video Masterclass &amp; Audio Debate (`@nubenetes`)**: [⭐ **32-Part FDE Masterclass Playlist (10 Deep Dives + 2 EN/ES Podcasts + 20 Shorts)**](https://www.youtube.com/playlist?list=PLYLndwQDYq9I) · [🎙️ **15-Min Podcast (EN)**](https://www.youtube.com/watch?v=X6NLI82gS9A&list=PLBMAtCXWYfZA) · [🎙️ **25-Min Podcast (ES)**](https://www.youtube.com/watch?v=qtbvS2NtQVQ&list=PLB-3xSV3dAoU) · [🎥 **Enterprise AI Video Tracks**](/videos/#enterprise-ai-agents-agentic-sre)
+
 *Cross-Linked Hubs: [AI Engineering Roadmap](ai-engineering.md) · [Post-Scrum and 3 Converging Roles (`AI-PM`, `AI Engineer`, `FDE`)](project-management-methodology.md#architectural-blueprint-post-scrum-methodologies-and-role-evolution-for-ai-agent-teams) · [AI Agents and MCP](ai-agents-mcp.md) · [AI RAG and OKF](ai-rag-okf.md) · [Enterprise AI Platforms](enterprise-ai-platforms.md) · [Microsoft Azure](azure.md).*
 """,
 }

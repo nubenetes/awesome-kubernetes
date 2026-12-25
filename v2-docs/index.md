@@ -731,8 +731,8 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <label for="media-tab-deepdives" class="video-media-tabs__pill video-media-tabs__pill--deepdives">🎬 Nubenetes Deep Dives <span class="video-media-tabs__count">20</span></label>
 </div>
 <div class="video-media-tabs__actions">
-<a href="https://www.youtube.com/playlist?list=PLBMAtCXWYfZA" target="_blank" rel="noopener noreferrer" class="video-media-tabs__action video-media-tabs__action--podcasts">🎧 EN Playlist (27) ↗</a>
-<a href="https://www.youtube.com/playlist?list=PLB-3xSV3dAoU" target="_blank" rel="noopener noreferrer" class="video-media-tabs__action video-media-tabs__action--podcasts">🇪🇸 ES Playlist (29) ↗</a>
+<a href="https://www.youtube.com/playlist?list=PLBMAtCXWYfZA" target="_blank" rel="noopener noreferrer" class="video-media-tabs__action video-media-tabs__action--podcasts">🎧 EN Playlist (28) ↗</a>
+<a href="https://www.youtube.com/playlist?list=PLB-3xSV3dAoU" target="_blank" rel="noopener noreferrer" class="video-media-tabs__action video-media-tabs__action--podcasts">🇪🇸 ES Playlist (30) ↗</a>
 <a href="/videos/" class="video-media-tabs__action video-media-tabs__action--deepdives">🎥 All Video Tracks →</a>
 </div>
 </div>
@@ -5202,11 +5202,35 @@ Capabilities often overlap—and some platforms cover more than one role—but s
   <div class="devops-stack-guide" markdown="1">
 
 <details class="devops-stack-details" markdown="1">
-<summary class="devops-stack-summary">🚀 Expand Forward Deployed Engineering (FDE) &amp; Azure FDE AI Agent Workbench Blueprint</summary>
+<summary class="devops-stack-summary">🚀 Expand Forward Deployed Engineering (FDE) &amp; Azure FDE Blueprint (32-Part Playlist incl. EN/ES Podcasts)</summary>
 
 <div class="devops-stack-visual" markdown="1">
 
 [![Forward Deployed Engineering (FDE) and AI-Assisted Field Workflows by Nubenetes](images/nubenetes_forward_deployed_engineering_fde_ai_agents.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_forward_deployed_engineering_fde_ai_agents.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Forward Deployed Engineering (FDE) and Azure FDE" }
+
+</div>
+
+<div class="devops-stack-visual devops-stack-visual--media" markdown="1">
+
+[![Forward Deployed Engineering (FDE): Multi-Cloud, Kubernetes & AI Agents — 15-Minute NotebookLM Deep Dive Podcast (EN) by Nubenetes](images/nubenetes_fde_podcast_cover.webp){: .devops-stack-image .devops-stack-image--16x9 loading="lazy" decoding="async" }](https://www.youtube.com/watch?v=X6NLI82gS9A&list=PLBMAtCXWYfZA){: .devops-stack-link .devops-stack-link--video target="_blank" rel="noopener noreferrer" title="Listen to the 15-Min Deep Dive Podcast (EN) on YouTube (@nubenetes)" }
+
+<p class="devops-stack-caption" markdown="1">
+
+🎙️ Click the cover to play the [**15-Min Podcast (EN)** ↗](https://www.youtube.com/watch?v=X6NLI82gS9A&list=PLBMAtCXWYfZA) · 📺 Or explore the full [**32-Part FDE Playlist (PLYLndwQDYq9I)** ↗](https://www.youtube.com/playlist?list=PLYLndwQDYq9I)
+
+</p>
+
+</div>
+
+<div class="devops-stack-visual devops-stack-visual--media" markdown="1">
+
+[![Ingeniería Forward Deployed (FDE): Multi-Cloud, Kubernetes y Agentes IA — Podcast NotebookLM (25 min, ES) por Nubenetes](images/nubenetes_fde_podcast_cover_es.webp){: .devops-stack-image .devops-stack-image--16x9 loading="lazy" decoding="async" }](https://www.youtube.com/watch?v=qtbvS2NtQVQ&list=PLB-3xSV3dAoU){: .devops-stack-link .devops-stack-link--video target="_blank" rel="noopener noreferrer" title="Escuchar el Podcast en Español (25 min) en YouTube (@nubenetes)" }
+
+<p class="devops-stack-caption" markdown="1">
+
+🎙️ Haz clic en la portada para escuchar el [**Podcast en Español (25 min)** ↗](https://www.youtube.com/watch?v=qtbvS2NtQVQ&list=PLB-3xSV3dAoU) dentro de [**Cloud Native Podcasts (Español)** ↗](https://www.youtube.com/playlist?list=PLB-3xSV3dAoU) `[SPANISH CONTENT]`
+
+</p>
 
 </div>
 

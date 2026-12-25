@@ -48,7 +48,7 @@ search:
 <button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">66</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">41</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="FinOps &amp; Strategy" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">FinOps &amp; Strategy</span><span class="v2-pill-count">10</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Has Companion Video" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">📺 Video Series</span><span class="v2-pill-count">9</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Has Companion Video" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">📺 Video Series</span><span class="v2-pill-count">10</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Has GitHub Repo" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">🐙 GitHub Repo</span><span class="v2-pill-count">5</span></button>
 </div>
 <div class="v2-filter-stats">
@@ -1237,7 +1237,7 @@ search:
 </div>
 </div>
 </article>
-<article class="nb-bp-card" data-track="7" data-tags="Azure|AI &amp; MLOps|Security &amp; Governance" data-svgs="/images/nubenetes_forward_deployed_engineering_fde_ai_agents.svg" data-bp-title="Forward Deployed Engineering (FDE) and AI-Assisted Field Workflows: Embedded Delivery, Upstream Productization and Azure FDE" data-deep-url="/forward-deployed-engineering/#architectural-blueprint-forward-deployed-engineering-fde-and-ai-assisted-field-architecture-workflows" data-search="Forward Deployed Engineering (FDE) and AI-Assisted Field Workflows: Embedded Delivery, Upstream Productization and Azure FDE Forward Deployed Engineering (FDE) · Embedded Delivery · Upstream Productization · Azure FDE (MIT) · 13 Design Skills · 8 MCP Tools · Microsoft Foundry &amp; RBAC A forward deployed engineer (FDE) embeds directly with a client to scope, customize, integrate, and ship a product into production — closing the gap between raw capabilities and messy enterprise environments while feeding lessons back upstream. Pair the... AI-Era Delivery, Methodologies and Engineering Roles Azure AI &amp; MLOps Security &amp; Governance">
+<article class="nb-bp-card" data-track="7" data-tags="Azure|AI &amp; MLOps|Security &amp; Governance|Has Companion Video" data-svgs="/images/nubenetes_forward_deployed_engineering_fde_ai_agents.svg" data-bp-title="Forward Deployed Engineering (FDE) and AI-Assisted Field Workflows: Embedded Delivery, Upstream Productization and Azure FDE" data-deep-url="/forward-deployed-engineering/#architectural-blueprint-forward-deployed-engineering-fde-and-ai-assisted-field-architecture-workflows" data-search="Forward Deployed Engineering (FDE) and AI-Assisted Field Workflows: Embedded Delivery, Upstream Productization and Azure FDE Forward Deployed Engineering (FDE) · Embedded Delivery · Upstream Productization · Azure FDE (MIT) · 13 Design Skills · 8 MCP Tools · Microsoft Foundry &amp; RBAC A forward deployed engineer (FDE) embeds directly with a client to scope, customize, integrate, and ship a product into production — closing the gap between raw capabilities and messy enterprise environments while feeding lessons back upstream. Pair the... AI-Era Delivery, Methodologies and Engineering Roles Azure AI &amp; MLOps Security &amp; Governance Has Companion Video">
 <a class="nb-bp-card__visual" href="/images/nubenetes_forward_deployed_engineering_fde_ai_agents.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: Forward Deployed Engineering (FDE) and AI-Assisted Field Workflows: Embedded Delivery, Upstream Productization and Azure FDE"><img class="nb-bp-card__img" src="/images/nubenetes_forward_deployed_engineering_fde_ai_agents.svg" alt="Forward Deployed Engineering (FDE) and AI-Assisted Field Workflows: Embedded Delivery, Upstream Productization and Azure FDE" loading="lazy" decoding="async" /></a>
 <div class="nb-bp-card__body">
 <div class="nb-bp-card__badges">
@@ -1248,6 +1248,7 @@ search:
 <div class="nb-bp-card__actions">
 <a class="nb-bp-card__action" href="/forward-deployed-engineering/#architectural-blueprint-forward-deployed-engineering-fde-and-ai-assisted-field-architecture-workflows">📖 Deep Dive</a>
 <a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_forward_deployed_engineering_fde_ai_agents.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+<a class="nb-bp-card__action" href="https://www.youtube.com/playlist?list=PLB-3xSV3dAoU" target="_blank" rel="noopener noreferrer">📺 Series ↗</a>
 </div>
 </div>
 </article>
