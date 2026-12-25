@@ -217769,10 +217769,13 @@ https://github.com/harvester/harvester:
   tags:
   - '[DE FACTO STANDARD]'
   - '[HYPERVISOR]'
+  - '[VIRTUALIZATION]'
   v1_locations:
   - docs/rancher.md
+  - docs/vmware-exit-virtualization.md
   v2_locations:
   - rancher.md
+  - vmware-exit-virtualization.md
   youtube_mosaic: {}
   gh_license: Apache-2.0
   gh_pushed: '2026-10-31'
@@ -225728,10 +225731,13 @@ https://github.com/k8snetworkplumbingwg/multus-cni:
   - Multi-Network
   tags:
   - '[ENTERPRISE-STABLE]'
+  - '[VIRTUALIZATION]'
   v1_locations:
   - docs/kubernetes-tools.md
+  - docs/vmware-exit-virtualization.md
   v2_locations:
   - kubernetes-tools.md
+  - vmware-exit-virtualization.md
   youtube_mosaic: {}
   gh_license: Apache-2.0
   gh_pushed: '2026-11-05'
@@ -233944,12 +233950,15 @@ https://github.com/kubevirt/kubevirt:
   tags:
   - '[HYPERVISOR]'
   - '[LEGACY]'
+  - '[VIRTUALIZATION]'
   v1_locations:
   - docs/kubernetes-tools.md
   - docs/ocp5.md
+  - docs/vmware-exit-virtualization.md
   v2_locations:
   - kubernetes-tools.md
   - ocp5.md
+  - vmware-exit-virtualization.md
   youtube_mosaic: {}
   gh_license: Apache-2.0
   gh_pushed: '2026-11-05'
@@ -316074,10 +316083,13 @@ https://kubevirt.io:
   tags:
   - '[COMMUNITY-TOOL]'
   - '[HYPERVISOR]'
+  - '[VIRTUALIZATION]'
   v1_locations:
   - docs/ocp4.md
+  - docs/vmware-exit-virtualization.md
   v2_locations:
   - ocp4.md
+  - vmware-exit-virtualization.md
   youtube_mosaic: {}
   category: ocp4
 https://kubezilla.com/tools:
@@ -586238,10 +586250,13 @@ https://www.redhat.com/en/blog/channel/hybrid-cloud-infrastructure:
   - Hybrid Cloud
   tags:
   - '[ENTERPRISE-STABLE]'
+  - '[VIRTUALIZATION]'
   v1_locations:
   - docs/openshift.md
+  - docs/vmware-exit-virtualization.md
   v2_locations:
   - openshift.md
+  - vmware-exit-virtualization.md
   youtube_mosaic: {}
   category: openshift
 https://www.redhat.com/en/blog/channel/hybrid-cloud-infrastructure/accessing-external-services-using-egress-router:
@@ -595826,10 +595841,13 @@ https://www.redhat.com/en/technologies/cloud-computing/openshift-data-foundation
   - OpenShift Data Foundation
   tags:
   - '[COMMUNITY-TOOL]'
+  - '[VIRTUALIZATION]'
   v1_locations:
   - docs/ocp4.md
+  - docs/vmware-exit-virtualization.md
   v2_locations:
   - ocp4.md
+  - vmware-exit-virtualization.md
   youtube_mosaic: {}
   category: ocp4
 https://www.redhat.com/en/technologies/cloud-computing/openshift/advanced-cluster-security-kubernetes:
@@ -596905,10 +596923,13 @@ https://www.redhat.com/en/technologies/management/advanced-cluster-management:
   - Fleet Management
   tags:
   - '[COMMUNITY-TOOL]'
+  - '[VIRTUALIZATION]'
   v1_locations:
   - docs/ocp4.md
+  - docs/vmware-exit-virtualization.md
   v2_locations:
   - ocp4.md
+  - vmware-exit-virtualization.md
   youtube_mosaic: {}
   category: ocp4
 https://www.redhat.com/en/technologies/management/ansible/ai-automation:
@@ -748671,10 +748692,13 @@ https://www.redhat.com/en/technologies/cloud-computing/openshift-5:
   - OpenShift Container Platform 5 Overview
   tags:
   - '[EMERGING]'
+  - '[VIRTUALIZATION]'
   v1_locations:
   - docs/ocp5.md
+  - docs/vmware-exit-virtualization.md
   v2_locations:
   - ocp5.md
+  - vmware-exit-virtualization.md
   youtube_mosaic: {}
 https://www.redhat.com/en/blog/announcing-red-hat-openshift-5:
   title: Announcing Red Hat OpenShift 5
@@ -749461,10 +749485,13 @@ https://www.redhat.com/en/blog/unlocking-next-generation-workloads-whats-new-red
   - OpenShift Virtualization 5 and Unified Workloads
   tags:
   - '[EMERGING]'
+  - '[VIRTUALIZATION]'
   v1_locations:
   - docs/ocp5.md
+  - docs/vmware-exit-virtualization.md
   v2_locations:
   - ocp5.md
+  - vmware-exit-virtualization.md
   youtube_mosaic: {}
 https://www.redhat.com/en/blog/how-red-hat-openshift-5-transforms-red-hat-openshift-service-aws-operations:
   title: How Red Hat OpenShift 5 Transforms ROSA Operations on AWS
@@ -754014,10 +754041,13 @@ https://www.proxmox.com/en/products/proxmox-virtual-environment/overview:
   tags:
   - '[EMERGING]'
   - '[HYPERVISOR]'
+  - '[VIRTUALIZATION]'
   v1_locations:
   - docs/eu-cloud-workloads-stack.md
+  - docs/vmware-exit-virtualization.md
   v2_locations:
   - eu-cloud-workloads-stack.md
+  - vmware-exit-virtualization.md
   youtube_mosaic: {}
 https://www.openstack.org:
   title: OpenStack Open Source Cloud Infrastructure
@@ -754123,10 +754153,13 @@ https://harvesterhci.io:
   tags:
   - '[HYPERVISOR]'
   - '[LEGACY]'
+  - '[VIRTUALIZATION]'
   v1_locations:
   - docs/eu-cloud-workloads-stack.md
+  - docs/vmware-exit-virtualization.md
   v2_locations:
   - eu-cloud-workloads-stack.md
+  - vmware-exit-virtualization.md
   youtube_mosaic: {}
 https://www.nutanix.com/products/ahv:
   title: Nutanix AHV Enterprise Hypervisor
@@ -754159,10 +754192,13 @@ https://www.nutanix.com/products/ahv:
   tags:
   - '[EMERGING]'
   - '[HYPERVISOR]'
+  - '[VIRTUALIZATION]'
   v1_locations:
   - docs/eu-cloud-workloads-stack.md
+  - docs/vmware-exit-virtualization.md
   v2_locations:
   - eu-cloud-workloads-stack.md
+  - vmware-exit-virtualization.md
   youtube_mosaic: {}
 https://www.talos.dev:
   title: Talos Linux by Sidero Labs
@@ -754196,10 +754232,13 @@ https://www.talos.dev:
   - '[EMERGING]'
   - '[HYPERVISOR]'
   - '[SOVEREIGN-EU]'
+  - '[VIRTUALIZATION]'
   v1_locations:
   - docs/eu-cloud-workloads-stack.md
+  - docs/vmware-exit-virtualization.md
   v2_locations:
   - eu-cloud-workloads-stack.md
+  - vmware-exit-virtualization.md
   youtube_mosaic: {}
 https://gardener.cloud:
   title: SAP Gardener Multi-Cloud Kubernetes Fleet Engine
@@ -798030,4 +798069,868 @@ https://openai.com/careers/forward-deployed-engineer-%28fde%29-sf-san-francisco:
   - docs/forward-deployed-engineering.md
   v2_locations:
   - forward-deployed-engineering.md
+  youtube_mosaic: {}
+https://interopmatrix.broadcom.com:
+  title: Broadcom VMware Product Interoperability and Lifecycle Matrix
+  description: "\U0001F31F - Official Broadcom/VMware compatibility matrix verifying
+    upgrade paths, component interoperability, and lifecycle alignments across vSphere,
+    vCenter, ESXi, vSAN, NSX, and VCF deployments."
+  year: '2026'
+  stars: 5
+  ai_summary: Official Broadcom/VMware compatibility matrix verifying upgrade paths,
+    component interoperability, and lifecycle alignments across vSphere, vCenter,
+    ESXi, vSAN, NSX, and VCF deployments.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: N/A
+  health_score: 100.0
+  last_checked: 1798214379
+  needs_ai_refresh: false
+  discovered_at: '2026-12-25T16:59:39.397325+01:00'
+  last_ai_eval: '2026-12-25T16:59:39.397325+01:00'
+  company: ''
+  geo_region: global
+  hierarchy:
+  - The Container Stack
+  - VMware Exit & Enterprise Virtualization
+  - vSphere 8 EOGS Timeline and Strategic Decision Framework
+  tags:
+  - '[DE FACTO STANDARD]'
+  - '[VIRTUALIZATION]'
+  v1_locations:
+  - docs/vmware-exit-virtualization.md
+  v2_locations:
+  - vmware-exit-virtualization.md
+  youtube_mosaic: {}
+https://techdocs.broadcom.com:
+  title: Broadcom TechDocs for vSphere, vSAN, NSX and VCF
+  description: "\U0001F31F - Official Broadcom technical documentation portal covering
+    vSphere 8 administration, vLCM desired-state lifecycle management, VCF architecture,
+    and upgrade procedures ahead of October 11, 2027 EOGS."
+  year: '2026'
+  stars: 4
+  ai_summary: Official Broadcom technical documentation portal covering vSphere 8
+    administration, vLCM desired-state lifecycle management, VCF architecture, and
+    upgrade procedures ahead of October 11, 2027 EOGS.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: N/A
+  health_score: 100.0
+  last_checked: 1798214379
+  needs_ai_refresh: false
+  discovered_at: '2026-12-25T16:59:39.397325+01:00'
+  last_ai_eval: '2026-12-25T16:59:39.397325+01:00'
+  company: ''
+  geo_region: global
+  hierarchy:
+  - The Container Stack
+  - VMware Exit & Enterprise Virtualization
+  - vSphere 8 EOGS Timeline and Strategic Decision Framework
+  tags:
+  - '[ENTERPRISE-STABLE]'
+  - '[VIRTUALIZATION]'
+  v1_locations:
+  - docs/vmware-exit-virtualization.md
+  v2_locations:
+  - vmware-exit-virtualization.md
+  youtube_mosaic: {}
+https://www.vmware.com/products/cloud-infrastructure/vmware-cloud-foundation:
+  title: VMware Cloud Foundation (VCF) Official Product Portal
+  description: "\U0001F31F - Official overview of Broadcom's full-stack private cloud
+    renewal path unifying vSphere, vSAN, NSX, and Aria operations for organizations
+    choosing in-ecosystem continuity."
+  year: '2026'
+  stars: 4
+  ai_summary: Official overview of Broadcom's full-stack private cloud renewal path
+    unifying vSphere, vSAN, NSX, and Aria operations for organizations choosing in-ecosystem
+    continuity.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: N/A
+  health_score: 100.0
+  last_checked: 1798214379
+  needs_ai_refresh: false
+  discovered_at: '2026-12-25T16:59:39.397325+01:00'
+  last_ai_eval: '2026-12-25T16:59:39.397325+01:00'
+  company: ''
+  geo_region: global
+  hierarchy:
+  - The Container Stack
+  - VMware Exit & Enterprise Virtualization
+  - vSphere 8 EOGS Timeline and Strategic Decision Framework
+  tags:
+  - '[ENTERPRISE-STABLE]'
+  - '[VIRTUALIZATION]'
+  v1_locations:
+  - docs/vmware-exit-virtualization.md
+  v2_locations:
+  - vmware-exit-virtualization.md
+  youtube_mosaic: {}
+https://www.redhat.com/en/solutions/virtualization:
+  title: Red Hat Virtualization Modernization and VMware Migration Solutions
+  description: "\U0001F31F - Official Red Hat strategy hub framing phased VMware workload
+    reassessment, vendor-dependency reduction, and separating VM migration from cloud-native
+    application modernization."
+  year: '2026'
+  stars: 4
+  ai_summary: Official Red Hat strategy hub framing phased VMware workload reassessment,
+    vendor-dependency reduction, and separating VM migration from cloud-native application
+    modernization.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: N/A
+  health_score: 100.0
+  last_checked: 1798214379
+  needs_ai_refresh: false
+  discovered_at: '2026-12-25T16:59:39.397325+01:00'
+  last_ai_eval: '2026-12-25T16:59:39.397325+01:00'
+  company: ''
+  geo_region: global
+  hierarchy:
+  - The Container Stack
+  - VMware Exit & Enterprise Virtualization
+  - vSphere 8 EOGS Timeline and Strategic Decision Framework
+  tags:
+  - '[ENTERPRISE-STABLE]'
+  - '[VIRTUALIZATION]'
+  v1_locations:
+  - docs/vmware-exit-virtualization.md
+  v2_locations:
+  - vmware-exit-virtualization.md
+  youtube_mosaic: {}
+https://www.redhat.com/en/technologies/cloud-computing/openshift/virtualization:
+  title: Red Hat OpenShift Virtualization Official Portal
+  description: "\U0001F31F - Official product hub for running Linux and Windows virtual
+    machines side-by-side with containers on a single Kubernetes platform backed by
+    CNCF Graduated KubeVirt, live migration, and unified RBAC."
+  year: '2026'
+  stars: 5
+  ai_summary: Official product hub for running Linux and Windows virtual machines
+    side-by-side with containers on a single Kubernetes platform backed by CNCF Graduated
+    KubeVirt, live migration, and unified RBAC.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: N/A
+  health_score: 100.0
+  last_checked: 1798214379
+  needs_ai_refresh: false
+  discovered_at: '2026-12-25T16:59:39.397325+01:00'
+  last_ai_eval: '2026-12-25T16:59:39.397325+01:00'
+  company: ''
+  geo_region: global
+  hierarchy:
+  - The Container Stack
+  - VMware Exit & Enterprise Virtualization
+  - Red Hat OpenShift Virtualization and KubeVirt Core Stack
+  tags:
+  - '[DE FACTO STANDARD]'
+  - '[HYPERVISOR]'
+  - '[VIRTUALIZATION]'
+  v1_locations:
+  - docs/vmware-exit-virtualization.md
+  v2_locations:
+  - vmware-exit-virtualization.md
+  youtube_mosaic: {}
+https://www.redhat.com/en/blog/channel/red-hat-openshift:
+  title: Red Hat OpenShift Official Blog Channel
+  description: "\U0001F31F - Continuously updated Red Hat OpenShift engineering blog
+    publishing OpenShift Virtualization architecture guides, release deep dives, and
+    enterprise migration patterns."
+  year: '2026'
+  stars: 4
+  ai_summary: Continuously updated Red Hat OpenShift engineering blog publishing OpenShift
+    Virtualization architecture guides, release deep dives, and enterprise migration
+    patterns.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: N/A
+  health_score: 100.0
+  last_checked: 1798214379
+  needs_ai_refresh: false
+  discovered_at: '2026-12-25T16:59:39.397325+01:00'
+  last_ai_eval: '2026-12-25T16:59:39.397325+01:00'
+  company: ''
+  geo_region: global
+  hierarchy:
+  - The Container Stack
+  - VMware Exit & Enterprise Virtualization
+  - Red Hat OpenShift Virtualization and KubeVirt Core Stack
+  tags:
+  - '[ENTERPRISE-STABLE]'
+  - '[VIRTUALIZATION]'
+  v1_locations:
+  - docs/vmware-exit-virtualization.md
+  v2_locations:
+  - vmware-exit-virtualization.md
+  youtube_mosaic: {}
+https://kubevirt.io/user-guide:
+  title: KubeVirt Official User Guide
+  description: "\U0001F31F - Authoritative upstream documentation covering `VirtualMachine`
+    / `VirtualMachineInstance` APIs, live migration, storage/network attachments,
+    hot-plug devices, and GPU passthrough."
+  year: '2026'
+  stars: 5
+  ai_summary: Authoritative upstream documentation covering `VirtualMachine` / `VirtualMachineInstance`
+    APIs, live migration, storage/network attachments, hot-plug devices, and GPU passthrough.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: N/A
+  health_score: 100.0
+  last_checked: 1798214379
+  needs_ai_refresh: false
+  discovered_at: '2026-12-25T16:59:39.397325+01:00'
+  last_ai_eval: '2026-12-25T16:59:39.397325+01:00'
+  company: ''
+  geo_region: global
+  hierarchy:
+  - The Container Stack
+  - VMware Exit & Enterprise Virtualization
+  - Red Hat OpenShift Virtualization and KubeVirt Core Stack
+  tags:
+  - '[DE FACTO STANDARD]'
+  - '[GPU]'
+  - '[HYPERVISOR]'
+  - '[VIRTUALIZATION]'
+  v1_locations:
+  - docs/vmware-exit-virtualization.md
+  v2_locations:
+  - vmware-exit-virtualization.md
+  youtube_mosaic: {}
+https://www.cncf.io/projects/kubevirt:
+  title: 'CNCF Graduated Project: KubeVirt'
+  description: "\U0001F31F - Official Cloud Native Computing Foundation project listing
+    documenting KubeVirt's Graduated maturity status, governance, and third-party
+    security audit posture."
+  year: '2026'
+  stars: 4
+  ai_summary: Official Cloud Native Computing Foundation project listing documenting
+    KubeVirt's Graduated maturity status, governance, and third-party security audit
+    posture.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: N/A
+  health_score: 100.0
+  last_checked: 1798214379
+  needs_ai_refresh: false
+  discovered_at: '2026-12-25T16:59:39.397325+01:00'
+  last_ai_eval: '2026-12-25T16:59:39.397325+01:00'
+  company: ''
+  geo_region: global
+  hierarchy:
+  - The Container Stack
+  - VMware Exit & Enterprise Virtualization
+  - Red Hat OpenShift Virtualization and KubeVirt Core Stack
+  tags:
+  - '[ENTERPRISE-STABLE]'
+  - '[HYPERVISOR]'
+  - '[VIRTUALIZATION]'
+  v1_locations:
+  - docs/vmware-exit-virtualization.md
+  v2_locations:
+  - vmware-exit-virtualization.md
+  youtube_mosaic: {}
+https://github.com/kubevirt/containerized-data-importer:
+  title: 'GitHub: kubevirt/containerized-data-importer (CDI)'
+  description: "\U0001F31F - Declarative persistent-storage import, clone, and upload
+    controller ingesting `VMDK`, `qcow2`, `raw`, and OCI containerDisk images directly
+    into Kubernetes PVCs."
+  year: '2026'
+  stars: 4
+  ai_summary: Declarative persistent-storage import, clone, and upload controller
+    ingesting `VMDK`, `qcow2`, `raw`, and OCI containerDisk images directly into Kubernetes
+    PVCs.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: N/A
+  health_score: 100.0
+  last_checked: 1798214379
+  needs_ai_refresh: false
+  discovered_at: '2026-12-25T16:59:39.397325+01:00'
+  last_ai_eval: '2026-12-25T16:59:39.397325+01:00'
+  company: ''
+  geo_region: global
+  hierarchy:
+  - The Container Stack
+  - VMware Exit & Enterprise Virtualization
+  - Red Hat OpenShift Virtualization and KubeVirt Core Stack
+  tags:
+  - '[ENTERPRISE-STABLE]'
+  - '[HYPERVISOR]'
+  - '[VIRTUALIZATION]'
+  v1_locations:
+  - docs/vmware-exit-virtualization.md
+  v2_locations:
+  - vmware-exit-virtualization.md
+  youtube_mosaic: {}
+https://github.com/kubevirt/hyperconverged-cluster-operator:
+  title: 'GitHub: kubevirt/hyperconverged-cluster-operator (HCO)'
+  description: "\U0001F31F - Umbrella operator simplifying single-CR installation,
+    upgrades, and lifecycle alignment across KubeVirt, CDI, networking, and SSP components."
+  year: '2026'
+  stars: 4
+  ai_summary: Umbrella operator simplifying single-CR installation, upgrades, and
+    lifecycle alignment across KubeVirt, CDI, networking, and SSP components.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: N/A
+  health_score: 100.0
+  last_checked: 1798214379
+  needs_ai_refresh: false
+  discovered_at: '2026-12-25T16:59:39.397325+01:00'
+  last_ai_eval: '2026-12-25T16:59:39.397325+01:00'
+  company: ''
+  geo_region: global
+  hierarchy:
+  - The Container Stack
+  - VMware Exit & Enterprise Virtualization
+  - Red Hat OpenShift Virtualization and KubeVirt Core Stack
+  tags:
+  - '[ENTERPRISE-STABLE]'
+  - '[HYPERVISOR]'
+  - '[VIRTUALIZATION]'
+  v1_locations:
+  - docs/vmware-exit-virtualization.md
+  v2_locations:
+  - vmware-exit-virtualization.md
+  youtube_mosaic: {}
+https://kubev2v.github.io/forklift-documentation:
+  title: Konveyor Forklift (Upstream MTV) Official Documentation
+  description: "\U0001F31F - Official documentation for the upstream Migration Toolkit
+    for Virtualization (MTV) covering `Provider`, `NetworkMap`, `StorageMap`, and
+    `Plan` CRDs plus cold and warm CBT/VDDK migration workflows."
+  year: '2026'
+  stars: 5
+  ai_summary: Official documentation for the upstream Migration Toolkit for Virtualization
+    (MTV) covering `Provider`, `NetworkMap`, `StorageMap`, and `Plan` CRDs plus cold
+    and warm CBT/VDDK migration workflows.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: N/A
+  health_score: 100.0
+  last_checked: 1798214379
+  needs_ai_refresh: false
+  discovered_at: '2026-12-25T16:59:39.397325+01:00'
+  last_ai_eval: '2026-12-25T16:59:39.397325+01:00'
+  company: ''
+  geo_region: global
+  hierarchy:
+  - The Container Stack
+  - VMware Exit & Enterprise Virtualization
+  - Assessment and Phased Migration Factory (MTV and Konveyor Forklift)
+  tags:
+  - '[DE FACTO STANDARD]'
+  - '[VIRTUALIZATION]'
+  v1_locations:
+  - docs/vmware-exit-virtualization.md
+  v2_locations:
+  - vmware-exit-virtualization.md
+  youtube_mosaic: {}
+https://github.com/kubev2v/forklift:
+  title: 'GitHub: kubev2v/forklift'
+  description: "\U0001F31F - Core Kubernetes operator controller orchestrating bulk
+    VMware vSphere, Hyper-V, OpenStack, and oVirt VM migrations into KubeVirt / OpenShift
+    Virtualization with parallel conversions and OPA preflight checks."
+  year: '2026'
+  stars: 5
+  ai_summary: Core Kubernetes operator controller orchestrating bulk VMware vSphere,
+    Hyper-V, OpenStack, and oVirt VM migrations into KubeVirt / OpenShift Virtualization
+    with parallel conversions and OPA preflight checks.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: N/A
+  health_score: 100.0
+  last_checked: 1798214379
+  needs_ai_refresh: false
+  discovered_at: '2026-12-25T16:59:39.397325+01:00'
+  last_ai_eval: '2026-12-25T16:59:39.397325+01:00'
+  company: ''
+  geo_region: global
+  hierarchy:
+  - The Container Stack
+  - VMware Exit & Enterprise Virtualization
+  - Assessment and Phased Migration Factory (MTV and Konveyor Forklift)
+  tags:
+  - '[DE FACTO STANDARD]'
+  - '[HYPERVISOR]'
+  - '[VIRTUALIZATION]'
+  v1_locations:
+  - docs/vmware-exit-virtualization.md
+  v2_locations:
+  - vmware-exit-virtualization.md
+  youtube_mosaic: {}
+https://github.com/kubev2v/forklift-console-plugin:
+  title: 'GitHub: kubev2v/forklift-console-plugin'
+  description: "\U0001F31F - OpenShift Web Console UI plugin enabling guided migration
+    planning, real-time VM disk-transfer telemetry, and wave cutover management."
+  year: '2026'
+  stars: 5
+  ai_summary: OpenShift Web Console UI plugin enabling guided migration planning,
+    real-time VM disk-transfer telemetry, and wave cutover management.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: N/A
+  health_score: 100.0
+  last_checked: 1798214379
+  needs_ai_refresh: false
+  discovered_at: '2026-12-25T16:59:39.397325+01:00'
+  last_ai_eval: '2026-12-25T16:59:39.397325+01:00'
+  company: ''
+  geo_region: global
+  hierarchy:
+  - The Container Stack
+  - VMware Exit & Enterprise Virtualization
+  - Assessment and Phased Migration Factory (MTV and Konveyor Forklift)
+  tags:
+  - '[DE FACTO STANDARD]'
+  - '[VIRTUALIZATION]'
+  v1_locations:
+  - docs/vmware-exit-virtualization.md
+  v2_locations:
+  - vmware-exit-virtualization.md
+  youtube_mosaic: {}
+https://github.com/kubev2v/migration-planner:
+  title: 'GitHub: kubev2v/migration-planner'
+  description: "\U0001F31F - Open-source assessment engine ingesting RVTools `.xlsx`
+    exports or lightweight OVA collector agents to produce compatibility findings
+    and migration-readiness reports (powering OpenShift Migration Advisor)."
+  year: '2026'
+  stars: 5
+  ai_summary: Open-source assessment engine ingesting RVTools `.xlsx` exports or lightweight
+    OVA collector agents to produce compatibility findings and migration-readiness
+    reports (powering OpenShift Migration Advisor).
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: N/A
+  health_score: 100.0
+  last_checked: 1798214379
+  needs_ai_refresh: false
+  discovered_at: '2026-12-25T16:59:39.397325+01:00'
+  last_ai_eval: '2026-12-25T16:59:39.397325+01:00'
+  company: ''
+  geo_region: global
+  hierarchy:
+  - The Container Stack
+  - VMware Exit & Enterprise Virtualization
+  - Assessment and Phased Migration Factory (MTV and Konveyor Forklift)
+  tags:
+  - '[DE FACTO STANDARD]'
+  - '[VIRTUALIZATION]'
+  v1_locations:
+  - docs/vmware-exit-virtualization.md
+  v2_locations:
+  - vmware-exit-virtualization.md
+  youtube_mosaic: {}
+https://www.redhat.com/en/technologies/management/ansible:
+  title: Red Hat Ansible Automation Platform
+  description: "\U0001F31F - Enterprise automation plane integrating pre/post migration
+    hooks (DNS, IPAM, CMDB, ServiceNow, firewall rules) and unified Day-2 lifecycle
+    management across VMs and containers."
+  year: '2026'
+  stars: 4
+  ai_summary: Enterprise automation plane integrating pre/post migration hooks (DNS,
+    IPAM, CMDB, ServiceNow, firewall rules) and unified Day-2 lifecycle management
+    across VMs and containers.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: N/A
+  health_score: 100.0
+  last_checked: 1798214379
+  needs_ai_refresh: false
+  discovered_at: '2026-12-25T16:59:39.397325+01:00'
+  last_ai_eval: '2026-12-25T16:59:39.397325+01:00'
+  company: ''
+  geo_region: global
+  hierarchy:
+  - The Container Stack
+  - VMware Exit & Enterprise Virtualization
+  - Day-2 Operations, Networking, Storage and Backup
+  tags:
+  - '[ENTERPRISE-STABLE]'
+  - '[VIRTUALIZATION]'
+  v1_locations:
+  - docs/vmware-exit-virtualization.md
+  v2_locations:
+  - vmware-exit-virtualization.md
+  youtube_mosaic: {}
+https://github.com/openshift/oadp-operator:
+  title: 'GitHub: openshift/oadp-operator (OADP)'
+  description: "\U0001F31F - OpenShift API for Data Protection operator built on Velero
+    providing enterprise backup, restore, and disaster recovery scheduling for OpenShift
+    workloads and persistent volumes."
+  year: '2026'
+  stars: 4
+  ai_summary: OpenShift API for Data Protection operator built on Velero providing
+    enterprise backup, restore, and disaster recovery scheduling for OpenShift workloads
+    and persistent volumes.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: N/A
+  health_score: 100.0
+  last_checked: 1798214379
+  needs_ai_refresh: false
+  discovered_at: '2026-12-25T16:59:39.397325+01:00'
+  last_ai_eval: '2026-12-25T16:59:39.397325+01:00'
+  company: ''
+  geo_region: global
+  hierarchy:
+  - The Container Stack
+  - VMware Exit & Enterprise Virtualization
+  - Day-2 Operations, Networking, Storage and Backup
+  tags:
+  - '[DRP-RESILIENCE]'
+  - '[ENTERPRISE-STABLE]'
+  - '[VIRTUALIZATION]'
+  v1_locations:
+  - docs/vmware-exit-virtualization.md
+  v2_locations:
+  - vmware-exit-virtualization.md
+  youtube_mosaic: {}
+https://github.com/kubevirt/kubevirt-velero-plugin:
+  title: 'GitHub: kubevirt/kubevirt-velero-plugin'
+  description: "\U0001F31F - Velero plugin enabling crash-consistent VM and PVC backup/restore
+    orchestration for KubeVirt and OpenShift Virtualization clusters."
+  year: '2026'
+  stars: 4
+  ai_summary: Velero plugin enabling crash-consistent VM and PVC backup/restore orchestration
+    for KubeVirt and OpenShift Virtualization clusters.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: N/A
+  health_score: 100.0
+  last_checked: 1798214379
+  needs_ai_refresh: false
+  discovered_at: '2026-12-25T16:59:39.397325+01:00'
+  last_ai_eval: '2026-12-25T16:59:39.397325+01:00'
+  company: ''
+  geo_region: global
+  hierarchy:
+  - The Container Stack
+  - VMware Exit & Enterprise Virtualization
+  - Day-2 Operations, Networking, Storage and Backup
+  tags:
+  - '[DRP-RESILIENCE]'
+  - '[ENTERPRISE-STABLE]'
+  - '[HYPERVISOR]'
+  - '[VIRTUALIZATION]'
+  v1_locations:
+  - docs/vmware-exit-virtualization.md
+  v2_locations:
+  - vmware-exit-virtualization.md
+  youtube_mosaic: {}
+https://github.com/nmstate/kubernetes-nmstate:
+  title: 'GitHub: nmstate/kubernetes-nmstate'
+  description: "\U0001F31F - Declarative Kubernetes operator configuring Linux host
+    bridges, NIC bonds, MTU, and L2 VLAN trunks across bare-metal worker nodes for
+    VM network continuity."
+  year: '2026'
+  stars: 4
+  ai_summary: Declarative Kubernetes operator configuring Linux host bridges, NIC
+    bonds, MTU, and L2 VLAN trunks across bare-metal worker nodes for VM network continuity.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: N/A
+  health_score: 100.0
+  last_checked: 1798214379
+  needs_ai_refresh: false
+  discovered_at: '2026-12-25T16:59:39.397325+01:00'
+  last_ai_eval: '2026-12-25T16:59:39.397325+01:00'
+  company: ''
+  geo_region: global
+  hierarchy:
+  - The Container Stack
+  - VMware Exit & Enterprise Virtualization
+  - Day-2 Operations, Networking, Storage and Backup
+  tags:
+  - '[ENTERPRISE-STABLE]'
+  - '[VIRTUALIZATION]'
+  v1_locations:
+  - docs/vmware-exit-virtualization.md
+  v2_locations:
+  - vmware-exit-virtualization.md
+  youtube_mosaic: {}
+https://github.com/openshift/cluster-kube-descheduler-operator:
+  title: 'GitHub: openshift/cluster-kube-descheduler-operator'
+  description: "\U0001F31F - Cluster rebalancing operator that triggers automated
+    KubeVirt live migrations across nodes to maintain balanced CPU, memory, and topology
+    utilization."
+  year: '2026'
+  stars: 4
+  ai_summary: Cluster rebalancing operator that triggers automated KubeVirt live migrations
+    across nodes to maintain balanced CPU, memory, and topology utilization.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: N/A
+  health_score: 100.0
+  last_checked: 1798214379
+  needs_ai_refresh: false
+  discovered_at: '2026-12-25T16:59:39.397325+01:00'
+  last_ai_eval: '2026-12-25T16:59:39.397325+01:00'
+  company: ''
+  geo_region: global
+  hierarchy:
+  - The Container Stack
+  - VMware Exit & Enterprise Virtualization
+  - Day-2 Operations, Networking, Storage and Backup
+  tags:
+  - '[ENTERPRISE-STABLE]'
+  - '[HYPERVISOR]'
+  - '[VIRTUALIZATION]'
+  v1_locations:
+  - docs/vmware-exit-virtualization.md
+  v2_locations:
+  - vmware-exit-virtualization.md
+  youtube_mosaic: {}
+https://docs.harvesterhci.io:
+  title: SUSE Harvester HCI Documentation
+  description: "\U0001F31F - Official installation, VLAN networking, Longhorn storage,
+    VM import, and Rancher integration documentation for Harvester HCI clusters."
+  year: '2026'
+  stars: 4
+  ai_summary: Official installation, VLAN networking, Longhorn storage, VM import,
+    and Rancher integration documentation for Harvester HCI clusters.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: N/A
+  health_score: 100.0
+  last_checked: 1798214379
+  needs_ai_refresh: false
+  discovered_at: '2026-12-25T16:59:39.397325+01:00'
+  last_ai_eval: '2026-12-25T16:59:39.397325+01:00'
+  company: ''
+  geo_region: global
+  hierarchy:
+  - The Container Stack
+  - VMware Exit & Enterprise Virtualization
+  - Balanced Platform Alternatives (VCF, Harvester, Proxmox, Nutanix and Cloud Bridges)
+  tags:
+  - '[ENTERPRISE-STABLE]'
+  - '[HYPERVISOR]'
+  - '[VIRTUALIZATION]'
+  v1_locations:
+  - docs/vmware-exit-virtualization.md
+  v2_locations:
+  - vmware-exit-virtualization.md
+  youtube_mosaic: {}
+https://pve.proxmox.com/wiki/Migrate_to_Proxmox_VE:
+  title: Proxmox VE Official Migrate to Proxmox VE Guide
+  description: "\U0001F31F - Official wiki documenting direct ESXi storage import
+    wizard, `ovftool`, Windows `virtio` driver steps, and cutover checklists for VMware
+    migrations."
+  year: '2026'
+  stars: 4
+  ai_summary: Official wiki documenting direct ESXi storage import wizard, `ovftool`,
+    Windows `virtio` driver steps, and cutover checklists for VMware migrations.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: N/A
+  health_score: 100.0
+  last_checked: 1798214379
+  needs_ai_refresh: false
+  discovered_at: '2026-12-25T16:59:39.397325+01:00'
+  last_ai_eval: '2026-12-25T16:59:39.397325+01:00'
+  company: ''
+  geo_region: global
+  hierarchy:
+  - The Container Stack
+  - VMware Exit & Enterprise Virtualization
+  - Balanced Platform Alternatives (VCF, Harvester, Proxmox, Nutanix and Cloud Bridges)
+  tags:
+  - '[ENTERPRISE-STABLE]'
+  - '[HYPERVISOR]'
+  - '[VIRTUALIZATION]'
+  v1_locations:
+  - docs/vmware-exit-virtualization.md
+  v2_locations:
+  - vmware-exit-virtualization.md
+  youtube_mosaic: {}
+https://cozystack.io:
+  title: Cozystack Open-Source Cloud and KubeVirt PaaS
+  description: "\U0001F31F - Open-source Kubernetes cloud platform combining Talos
+    Linux, KubeVirt, Rook-Ceph, and Kamaji hosted control planes for license-free
+    private cloud infrastructure."
+  year: '2026'
+  stars: 4
+  ai_summary: Open-source Kubernetes cloud platform combining Talos Linux, KubeVirt,
+    Rook-Ceph, and Kamaji hosted control planes for license-free private cloud infrastructure.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: N/A
+  health_score: 100.0
+  last_checked: 1798214379
+  needs_ai_refresh: false
+  discovered_at: '2026-12-25T16:59:39.397325+01:00'
+  last_ai_eval: '2026-12-25T16:59:39.397325+01:00'
+  company: ''
+  geo_region: global
+  hierarchy:
+  - The Container Stack
+  - VMware Exit & Enterprise Virtualization
+  - Balanced Platform Alternatives (VCF, Harvester, Proxmox, Nutanix and Cloud Bridges)
+  tags:
+  - '[ENTERPRISE-STABLE]'
+  - '[HYPERVISOR]'
+  - '[VIRTUALIZATION]'
+  v1_locations:
+  - docs/vmware-exit-virtualization.md
+  v2_locations:
+  - vmware-exit-virtualization.md
+  youtube_mosaic: {}
+https://learn.microsoft.com/en-us/azure/azure-vmware/introduction:
+  title: Microsoft Azure VMware Solution (AVS) Introduction
+  description: "\U0001F31F - Official documentation for running managed VMware SDDC
+    clusters natively on Azure bare metal as a rapid data-center exit or time-boxed
+    bridge."
+  year: '2026'
+  stars: 4
+  ai_summary: Official documentation for running managed VMware SDDC clusters natively
+    on Azure bare metal as a rapid data-center exit or time-boxed bridge.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: N/A
+  health_score: 100.0
+  last_checked: 1798214379
+  needs_ai_refresh: false
+  discovered_at: '2026-12-25T16:59:39.397325+01:00'
+  last_ai_eval: '2026-12-25T16:59:39.397325+01:00'
+  company: ''
+  geo_region: global
+  hierarchy:
+  - The Container Stack
+  - VMware Exit & Enterprise Virtualization
+  - Balanced Platform Alternatives (VCF, Harvester, Proxmox, Nutanix and Cloud Bridges)
+  tags:
+  - '[ENTERPRISE-STABLE]'
+  - '[VIRTUALIZATION]'
+  v1_locations:
+  - docs/vmware-exit-virtualization.md
+  v2_locations:
+  - vmware-exit-virtualization.md
+  youtube_mosaic: {}
+https://cloud.google.com/vmware-engine:
+  title: Google Cloud VMware Engine (GCVE)
+  description: "\U0001F31F - Official portal for fully managed VMware private clouds
+    on Google Cloud infrastructure for lifting and shifting existing vSphere estates
+    without immediate refactoring."
+  year: '2026'
+  stars: 4
+  ai_summary: Official portal for fully managed VMware private clouds on Google Cloud
+    infrastructure for lifting and shifting existing vSphere estates without immediate
+    refactoring.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: N/A
+  health_score: 100.0
+  last_checked: 1798214379
+  needs_ai_refresh: false
+  discovered_at: '2026-12-25T16:59:39.397325+01:00'
+  last_ai_eval: '2026-12-25T16:59:39.397325+01:00'
+  company: ''
+  geo_region: global
+  hierarchy:
+  - The Container Stack
+  - VMware Exit & Enterprise Virtualization
+  - Balanced Platform Alternatives (VCF, Harvester, Proxmox, Nutanix and Cloud Bridges)
+  tags:
+  - '[ENTERPRISE-STABLE]'
+  - '[VIRTUALIZATION]'
+  v1_locations:
+  - docs/vmware-exit-virtualization.md
+  v2_locations:
+  - vmware-exit-virtualization.md
   youtube_mosaic: {}

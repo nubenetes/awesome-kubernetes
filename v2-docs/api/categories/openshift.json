@@ -186,7 +186,8 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[ENTERPRISE-STABLE]"
+        "[ENTERPRISE-STABLE]",
+        "[VIRTUALIZATION]"
       ],
       "summary": "Official blog sharing product updates, strategies, and engineering insights on hybrid cloud infrastructures. It details native integrations, security baselines, and virtualization upgrades. Essential reading for platform architects designing multi-cluster, multi-cloud enterprise footprints in 2026."
     },

@@ -4,15 +4,15 @@ okf_version: "0.3"
 name: "Nubenetes Visual Architecture Blueprints Gallery"
 trust: verified
 freshness: active
-description: "Interactive visual catalog of all 82 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints."
+description: "Interactive visual catalog of all 83 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints."
 search:
   boost: 3
 ---
 
 # Visual Architecture Blueprints Gallery
 
-!!! info "82 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks"
-    Browse and filter all **82 Nubenetes vector SVG blueprints** by cloud ecosystem, engineering role, or domain track. Every card links directly to its full **Category Deep Dive** (comparison matrix, YAML/CLI patterns, and HTTP-200 official references), full-resolution vector SVG, and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
+!!! info "83 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks"
+    Browse and filter all **83 Nubenetes vector SVG blueprints** by cloud ecosystem, engineering role, or domain track. Every card links directly to its full **Category Deep Dive** (comparison matrix, YAML/CLI patterns, and HTTP-200 official references), full-resolution vector SVG, and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
 
 <div class="nb-bp-gallery" markdown="0">
 <div class="nb-bp-gallery-controls">
@@ -27,7 +27,7 @@ search:
 <select id="nb-bp-track" class="v2-sort-select">
 <option value="all" selected>All 7 Tracks</option>
 <option value="1">1. Foundations, Kubernetes and Multi-Cloud Security (17)</option>
-<option value="2">2. Kubernetes Virtualization, Multi-Cluster, Storage and Resilience (9)</option>
+<option value="2">2. Kubernetes Virtualization, Multi-Cluster, Storage and Resilience (10)</option>
 <option value="3">3. AI Engineering, Agentic Architectures and RAG (13)</option>
 <option value="4">4. Infrastructure as Code, GitOps and Platform Engineering (17)</option>
 <option value="5">5. Observability and AIOps (11)</option>
@@ -37,22 +37,22 @@ search:
 </div>
 </div>
 <div class="nb-bp-pill-row" role="group" aria-label="Filter blueprints by Cloud, Role, or Companion Asset">
-<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">82</span></button>
+<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">83</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Azure" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Azure</span><span class="v2-pill-count">26</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="AWS" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">AWS</span><span class="v2-pill-count">17</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="GCP" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">GCP</span><span class="v2-pill-count">8</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; CNCF" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; CNCF</span><span class="v2-pill-count">67</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="EU Sovereign &amp; On-Prem" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">EU Sovereign &amp; On-Prem</span><span class="v2-pill-count">15</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Platform &amp; IaC" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Platform &amp; IaC</span><span class="v2-pill-count">37</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; SRE" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; SRE</span><span class="v2-pill-count">56</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">66</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; CNCF" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; CNCF</span><span class="v2-pill-count">68</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="EU Sovereign &amp; On-Prem" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">EU Sovereign &amp; On-Prem</span><span class="v2-pill-count">16</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Platform &amp; IaC" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Platform &amp; IaC</span><span class="v2-pill-count">38</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; SRE" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; SRE</span><span class="v2-pill-count">57</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">67</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">41</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="FinOps &amp; Strategy" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">FinOps &amp; Strategy</span><span class="v2-pill-count">10</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Has Companion Video" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">📺 Video Series</span><span class="v2-pill-count">10</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Has GitHub Repo" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">🐙 GitHub Repo</span><span class="v2-pill-count">5</span></button>
 </div>
 <div class="v2-filter-stats">
-<span class="v2-stats-summary">Showing <strong id="nb-bp-visible">82</strong> of <strong>82</strong> blueprints</span>
+<span class="v2-stats-summary">Showing <strong id="nb-bp-visible">83</strong> of <strong>83</strong> blueprints</span>
 <button type="button" id="nb-bp-reset" class="v2-reset-btn" hidden>Reset filters</button>
 </div>
 </div>
@@ -344,6 +344,20 @@ search:
 <div class="nb-bp-card__actions">
 <a class="nb-bp-card__action" href="/kubernetes-on-premise/#architectural-blueprint-enterprise-kubernetes-virtualization-and-vmware-exit-platforms-openshift-5-suse-harvester-rke2-and-talos">📖 Deep Dive</a>
 <a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_enterprise_k8s_hci_vmware_exit_platforms.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="2" data-tags="EU Sovereign &amp; On-Prem|Kubernetes &amp; CNCF|Platform &amp; IaC|Kubernetes &amp; SRE|AI &amp; MLOps" data-svgs="/images/nubenetes_vmware_vsphere8_eogs_openshift_virtualization.svg" data-bp-title="VMware vSphere 8 EOGS (Oct 11, 2027) and Enterprise Virtualization Migration: OpenShift Virtualization vs. VCF and Phased MTV Factory" data-deep-url="/vmware-exit-virtualization/#architectural-blueprint-vmware-vsphere-8-eogs-october-11-2027-and-enterprise-virtualization-migration" data-search="VMware vSphere 8 EOGS (Oct 11, 2027) and Enterprise Virtualization Migration: OpenShift Virtualization vs. VCF and Phased MTV Factory vSphere 8 EOGS: Oct 11, 2027 · OpenShift Virtualization · VCF · Harvester / Proxmox / AVS · MTV / Forklift · ODF RWX VMware vSphere 8 (ESXi 8.x, vCenter 8.x, vSAN 8.x, NSX 4.x) reaches End of General Support on October 11, 2027. Compare 4 validated platform paths (Red Hat OpenShift Virtualization, VMware Cloud Foundation / VCF, Open-Source HCI/KVM — SUSE Harvester RKE2,... Kubernetes Virtualization, Multi-Cluster, Storage and Resilience EU Sovereign &amp; On-Prem Kubernetes &amp; CNCF Platform &amp; IaC Kubernetes &amp; SRE AI &amp; MLOps">
+<a class="nb-bp-card__visual" href="/images/nubenetes_vmware_vsphere8_eogs_openshift_virtualization.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: VMware vSphere 8 EOGS (Oct 11, 2027) and Enterprise Virtualization Migration: OpenShift Virtualization vs. VCF and Phased MTV Factory"><img class="nb-bp-card__img" src="/images/nubenetes_vmware_vsphere8_eogs_openshift_virtualization.svg" alt="VMware vSphere 8 EOGS (Oct 11, 2027) and Enterprise Virtualization Migration: OpenShift Virtualization vs. VCF and Phased MTV Factory" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">vSphere 8 EOGS: Oct 11, 2027 · OpenShift Virtualization · VCF · Harvester / Proxmox / AVS · MTV / Forklift · ODF RWX</span>
+</div>
+<h3 class="nb-bp-card__title">VMware vSphere 8 EOGS (Oct 11, 2027) and Enterprise Virtualization Migration: OpenShift Virtualization vs. VCF and Phased MTV Factory</h3>
+<p class="nb-bp-card__summary">VMware vSphere 8 (ESXi 8.x, vCenter 8.x, vSAN 8.x, NSX 4.x) reaches End of General Support on October 11, 2027. Compare 4 validated platform paths (Red Hat OpenShift Virtualization, VMware Cloud Foundation / VCF, Open-Source HCI/KVM — SUSE Harvester RKE2,...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/vmware-exit-virtualization/#architectural-blueprint-vmware-vsphere-8-eogs-october-11-2027-and-enterprise-virtualization-migration">📖 Deep Dive</a>
+<a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_vmware_vsphere8_eogs_openshift_virtualization.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
 </div>
 </div>
 </article>

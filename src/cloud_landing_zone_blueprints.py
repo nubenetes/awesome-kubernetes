@@ -5200,4 +5200,93 @@ kubectl get pdb -A
 
 *Cross-Linked Hubs: [AI Engineering Roadmap](ai-engineering.md) · [Post-Scrum and 3 Converging Roles (`AI-PM`, `AI Engineer`, `FDE`)](project-management-methodology.md#architectural-blueprint-post-scrum-methodologies-and-role-evolution-for-ai-agent-teams) · [AI Agents and MCP](ai-agents-mcp.md) · [AI RAG and OKF](ai-rag-okf.md) · [Enterprise AI Platforms](enterprise-ai-platforms.md) · [Microsoft Azure](azure.md).*
 """,
+    "vmware-exit-virtualization.md": """## Architectural Blueprint: VMware vSphere 8 EOGS (October 11, 2027) and Enterprise Virtualization Migration
+
+!!! info "The Two-Decision Strategy Ahead of October 11, 2027: Separate Hypervisor Exit From Application Modernization"
+    **VMware vSphere 8** (ESXi 8.x, vCenter Server 8.x, vSAN 8.x, and aligned NSX 4.x stacks) reaches **End of General Support (EOGS) on October 11, 2027** — after which standard security patches, maintenance fixes, and hardware enablement stop. Enterprise infrastructure transformations typically require **12–18 months** for assessments, PoCs, hardware/storage alignment, budget approvals, and phased waves. Adopting the **Two-Decision Strategy** — **(1) migrate VMs cleanly off vSphere first without rewriting applications**, and **(2) modernize selectively to containers/AI later on the same unified platform** — eliminates multi-year scope creep while giving teams full control over their 2027–2037 roadmap.
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">vSphere 8 EOGS: Oct 11, 2027 · OpenShift Virtualization vs. VCF vs. Harvester / Proxmox / AVS · 5-Stage MTV Migration Factory</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_vmware_vsphere8_eogs_openshift_virtualization.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-visual" markdown="1">
+
+[![VMware vSphere 8 EOGS (Oct 11, 2027) and Enterprise Virtualization Migration Blueprint by Nubenetes](images/nubenetes_vmware_vsphere8_eogs_openshift_virtualization.svg){: .devops-stack-image }](images/nubenetes_vmware_vsphere8_eogs_openshift_virtualization.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: VMware vSphere 8 EOGS and Enterprise Virtualization Migration" }
+
+  </div>
+</div>
+
+### Enterprise Platform Options Ahead of vSphere 8 EOGS (October 11, 2027)
+
+| Architectural Dimension | Red Hat OpenShift Virtualization (`OCP 4/5`) | VMware Cloud Foundation (`VCF`) | SUSE Harvester (`RKE2`) / Talos + KubeVirt | Proxmox VE + Ceph / `PBS` | Cloud Bridges (`AVS` / `GCVE`) &amp; Nutanix AHV |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Lifecycle and Support** | Commercial Red Hat SLA; `OCP 5` adds **24-mo standard + up to 5-yr ELC** | Broadcom full-stack subscription renewal (in-ecosystem continuity) | Apache 2.0 OSS (+ optional **Harvester Prime** / Sidero Omni SLA) | AGPLv3 OSS (+ low-cost per-socket Proxmox Enterprise support) | Hyperscaler-managed SDDC SLA (`AVS`/`GCVE`) or Nutanix commercial SLA |
+| **VMs and Containers Unified** | **Native single control plane** (`KubeVirt` CNCF Graduated + Pods + AI); optional *Virtualization Engine* SKU | Separate Tanzu/VKS layer atop vSphere/NSX/vSAN | **Native unified** (`RKE2` + `Longhorn` or `Talos` + `Rook-Ceph` + `Kamaji`) | Hypervisor-first KVM/LXC (`CAPMOX` adds K8s declaratively on VMs) | `AVS`/`GCVE`: classic vSphere; `AHV`: Prism + NKP Kubernetes option |
+| **Migration Tooling** | **[`MTV` / Konveyor Forklift](https://kubev2v.github.io/forklift-documentation/)** (cold + warm **CBT/VDDK**, `virt-v2v`, OPA preflight) + [`migration-planner`](https://github.com/kubev2v/migration-planner) | In-place vLCM / VCF upgrade (lowest migration effort) | `vm-import-controller` (Harvester) or upstream `Forklift` / `CDI` | Native Proxmox ESXi live import wizard + `ovftool` | HCX / vMotion (`AVS`/`GCVE`, near-zero downtime) or Nutanix Move |
+| **Storage and L2 Networking** | `ODF` / `Rook-Ceph` or SAN CSI (**`RWX` raw block** for live migration) + `OVN-K` / `Multus` / `NMState` | vSAN / existing FC &amp; iSCSI SAN + NSX-T | `Longhorn` / `Rook-Ceph` + `Kube-OVN` / `Multus` VLAN trunks | Native ZFS / Ceph / NFS + Linux Bridge / OVS / Proxmox SDN | Managed vSAN (`AVS`/`GCVE`) or Nutanix AOS distributed fabric |
+| **Day-2 Automation** | **Ansible Automation Platform**, **Red Hat ACM**, `OADP` + `kubevirt-velero-plugin`, Descheduler | vCenter, VCF Operations/Automation, existing backup ISVs | Rancher UI / Fleet GitOps or `Talos` gRPC API / Terraform | Web UI, `bpg/proxmox` Terraform, `CAPMOX`, native `PBS` backups | Azure/GCP control planes (`AVS`/`GCVE`) or Nutanix Prism Central |
+| **Best-Fit Enterprise Profile** | **Regulated enterprises &amp; hybrid estates** unifying VMs, containers, and AI while cutting Broadcom lock-in | Zero-retraining priority when full-stack VCF bundle TCO justifies renewal | Edge, mid-market, EU sovereign DCs &amp; API-first bare-metal teams | SMB / mid-market private DCs seeking maximum hypervisor TCO reduction | Time-boxed `12–36 mo` DC exit bridge or Nutanix-standardized HCI |
+
+### 5-Phase Migration Factory Runway (`12–18 Months` to October 11, 2027)
+
+| Phase | Core Objective | Primary Tooling | Exit Gate |
+| :--- | :--- | :--- | :--- |
+| **1. Assess and Wave Plan** (`Mo 1–3`) | Discover VM fleet, OS compatibility, vCPU/RAM/IOPS, VLANs, and app dependencies | `RVTools` `.xlsx`, **[`kubev2v/migration-planner`](https://github.com/kubev2v/migration-planner)** (OVA agent) | Signed TCO model, target platform choice, Wave 0/1/2 inventory |
+| **2. Target Landing Zone** (`Mo 3–5`) | Stand up bare-metal OpenShift + KubeVirt (`HCO`), storage, and VLAN trunks | `RHCOS`, **[`HCO`](https://github.com/kubevirt/hyperconverged-cluster-operator)**, `ODF` (`RWX`), **[`NMState`](https://github.com/nmstate/kubernetes-nmstate)**, **[`Multus`](https://github.com/k8snetworkplumbingwg/multus-cni)** | Successful live migration, failover, and L2 VLAN smoke tests |
+| **3. Pilot and Bulk Waves** (`Mo 5–12+`) | Execute phased cold and warm migrations with automated pre/post hooks | **[`MTV` / `Forklift`](https://github.com/kubev2v/forklift)** (`Provider`, `NetworkMap`, `StorageMap`, `Plan`), **Ansible** | Cutover rollback verified, DNS/IPAM/CMDB synced, app owner sign-off |
+| **4. Unified Day-2 Ops** (`Ongoing`) | Operationalize backup, DR, multi-cluster policy, and live-migration balance | **[`OADP`](https://github.com/openshift/oadp-operator)**, **[`kubevirt-velero-plugin`](https://github.com/kubevirt/kubevirt-velero-plugin)**, **ACM**, **[Descheduler](https://github.com/openshift/cluster-kube-descheduler-operator)** | Tested VM restore drill (RPO/RTO met) and fleet alerts live |
+| **5. Progressive Modernization** (`Post-Exit`) | Containerize high-change workloads selectively on the **same cluster** | OpenShift GitOps, Gateway API, `OVN-K`, OpenShift AI | Separate ROI business case approved per refactored service |
+
+### Minimal Placeholder Konveyor Forklift / MTV Warm Migration `Plan` Manifest
+
+```yaml
+apiVersion: forklift.konveyor.io/v1beta1
+kind: Plan
+metadata:
+  name: wave-1-billing-warm
+  namespace: openshift-mtv
+spec:
+  warm: true # CBT/VDDK incremental precopy minimizes cutover downtime
+  targetNamespace: app-billing-prod
+  provider:
+    source:
+      name: vsphere-dc-eu
+      namespace: openshift-mtv
+    destination:
+      name: host
+      namespace: openshift-mtv
+  map:
+    network:
+      name: prod-vlan-netmap
+      namespace: openshift-mtv
+    storage:
+      name: odf-rwx-storagemap
+      namespace: openshift-mtv
+  vms:
+    - name: app-billing-vm-01 # Placeholder VM inventory entry
+    - name: app-billing-vm-02
+```
+
+### What to Notice: Production Pitfalls
+
+- **Do Not Start in Q3 2027:** Enterprise assessments, bare-metal/SAN procurement, budget approvals, PoCs, and maintenance-window cutover waves routinely take **12–18 months**. Treat the next VMware renewal before **October 11, 2027** as the architectural decision gate.
+- **`RWX` Raw Block Storage Is Mandatory for Live Migration:** KubeVirt live migration across nodes requires `ReadWriteMany` (`RWX`) raw block CSI (`ODF` / `Rook-Ceph` or validated enterprise SAN CSI). Validate performance and failover behavior in Wave 0 before moving stateful databases or ERP VMs.
+- **Pre-Validate L2 VLANs, Windows `virtio`, and VM Backups:** Test `NMState`/`Multus` trunking, VDDK/CBT throughput, `virt-v2v` Windows `virtio` driver injection, and full `OADP` + `kubevirt-velero-plugin` restores **before** Wave 1 cutovers.
+- **Never Bundle Hypervisor Exit With Full App Rewrites:** Forcing legacy VM workloads into microservices simultaneously multiplies risk and delays EOGS compliance. Migrate VMs as-is first, then modernize selectively where business velocity justifies containerization.
+
+### Official Documentation and References
+
+- **[Broadcom VMware Product Interoperability and Lifecycle Matrix](https://interopmatrix.broadcom.com/)** · **[Broadcom TechDocs](https://techdocs.broadcom.com/)** · **[VMware Cloud Foundation (VCF)](https://www.vmware.com/products/cloud-infrastructure/vmware-cloud-foundation)** — Official Broadcom lifecycle alignments, vSphere 8 / VCF documentation, and continuity path.
+- **[Red Hat OpenShift Virtualization](https://www.redhat.com/en/technologies/cloud-computing/openshift/virtualization)** · **[Red Hat Virtualization Solutions](https://www.redhat.com/en/solutions/virtualization)** · **[OpenShift 5 Overview](https://www.redhat.com/en/technologies/cloud-computing/openshift-5)** · **[What is New in OpenShift Virtualization 5](https://www.redhat.com/en/blog/unlocking-next-generation-workloads-whats-new-red-hat-openshift-virtualization-5)** — Official Red Hat platform, Autopilot Day-1, lifecycle, and migration guides.
+- **[KubeVirt Official Website](https://kubevirt.io/)** · **[User Guide](https://kubevirt.io/user-guide/)** · **[CNCF Graduated Project](https://www.cncf.io/projects/kubevirt/)** · **[`kubevirt/kubevirt`](https://github.com/kubevirt/kubevirt)** · **[`CDI`](https://github.com/kubevirt/containerized-data-importer)** · **[`HCO`](https://github.com/kubevirt/hyperconverged-cluster-operator)** — Upstream CNCF Graduated virtualization runtime and operators.
+- **[Konveyor Forklift (`MTV`) Docs](https://kubev2v.github.io/forklift-documentation/)** · **[`kubev2v/forklift`](https://github.com/kubev2v/forklift)** · **[`forklift-console-plugin`](https://github.com/kubev2v/forklift-console-plugin)** · **[`migration-planner`](https://github.com/kubev2v/migration-planner)** — Open-source RVTools/OVA assessment and bulk migration factory.
+- **[Ansible Automation Platform](https://www.redhat.com/en/technologies/management/ansible)** · **[Red Hat ACM](https://www.redhat.com/en/technologies/management/advanced-cluster-management)** · **[OpenShift Data Foundation (`ODF`)](https://www.redhat.com/en/technologies/cloud-computing/openshift-data-foundation)** · **[`oadp-operator`](https://github.com/openshift/oadp-operator)** · **[`kubevirt-velero-plugin`](https://github.com/kubevirt/kubevirt-velero-plugin)** · **[`kubernetes-nmstate`](https://github.com/nmstate/kubernetes-nmstate)** · **[`multus-cni`](https://github.com/k8snetworkplumbingwg/multus-cni)** · **[`cluster-kube-descheduler-operator`](https://github.com/openshift/cluster-kube-descheduler-operator)** — Day-2 operations, `RWX` storage, L2 VLAN networking, live-migration rebalancing, and VM backup/DR.
+- **[SUSE Harvester HCI](https://harvesterhci.io/)** · **[Proxmox VE Migration Guide](https://pve.proxmox.com/wiki/Migrate_to_Proxmox_VE)** · **[Talos Linux](https://www.talos.dev/)** · **[Cozystack](https://cozystack.io/)** · **[Nutanix AHV](https://www.nutanix.com/products/ahv)** · **[Azure VMware Solution (`AVS`)](https://learn.microsoft.com/en-us/azure/azure-vmware/introduction)** · **[Google Cloud VMware Engine (`GCVE`)](https://cloud.google.com/vmware-engine)** — Balanced open-source HCI, KVM, and managed cloud bridge alternatives.
+
+*Cross-Linked Hubs: [Kubernetes On-Premise (`KubeVirt` and Enterprise HCI)](kubernetes-on-premise.md) · [OpenShift 5 Resource Hub](ocp5.md) · [OpenShift Overview](openshift.md) · [Kubernetes Storage (`Rook-Ceph` vs. `Longhorn`)](kubernetes-storage.md) · [Kubernetes Backup and Migrations (`Velero` and `VolSync`)](kubernetes-backup-migrations.md) · [EU Cloud Workloads Stack](eu-cloud-workloads-stack.md).*
+""",
 }

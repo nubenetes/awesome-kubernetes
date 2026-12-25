@@ -8,6 +8,7 @@
   "fresh_2025_2026_count": 26,
   "top_tags": [
     "[EMERGING]",
+    "[VIRTUALIZATION]",
     "[LEGACY]",
     "[CLOUD-AI]",
     "[DE FACTO STANDARD]",
@@ -39,7 +40,8 @@
       "cncf_status": "graduated",
       "tags": [
         "[HYPERVISOR]",
-        "[LEGACY]"
+        "[LEGACY]",
+        "[VIRTUALIZATION]"
       ],
       "summary": "KubeVirt is a graduated CNCF project that allows virtual machines to run natively alongside standard container workloads on Kubernetes. By utilizing KVM virtualization inside Pods, it helps enterprises transition legacy virtual machine applications to modern cloud-native platforms. It has become the de facto standard for hyperconverged infrastructure setups, allowing unified management of containers and VMs."
     },
@@ -183,7 +185,8 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]"
+        "[EMERGING]",
+        "[VIRTUALIZATION]"
       ],
       "summary": "Official Red Hat product portal for OpenShift 5 covering agentic operations, zero-trust post-quantum security, unified container/VM/AI workloads, and predictable multi-year lifecycles."
     },
@@ -249,7 +252,8 @@
       "gh_license": null,
       "cncf_status": null,
       "tags": [
-        "[EMERGING]"
+        "[EMERGING]",
+        "[VIRTUALIZATION]"
       ],
       "summary": "Official Red Hat deep dive into OpenShift Virtualization 5, introducing Virtualization Autopilot Day-1 baselines, native VM templates, natural-language VM provisioning via Lightspeed, and direct migration from Microsoft Hyper-V."
     },

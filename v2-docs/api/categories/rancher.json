@@ -66,7 +66,8 @@
       "cncf_status": null,
       "tags": [
         "[DE FACTO STANDARD]",
-        "[HYPERVISOR]"
+        "[HYPERVISOR]",
+        "[VIRTUALIZATION]"
       ],
       "summary": "Curator Insight showcases Harvester as a modern open-source HCI built on KubeVirt and Longhorn. Live grounding in 2026 confirms Harvester has fully matured into an enterprise-stable alternative to VMware ESXi, enabling seamless co-habitation of VM and container environments under unified Kubernetes control planes."
     },

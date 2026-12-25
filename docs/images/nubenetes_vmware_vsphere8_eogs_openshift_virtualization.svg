@@ -1,0 +1,233 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">VMware vSphere 8 EOGS (Oct 11, 2027) and Enterprise Virtualization Migration Blueprint</title>
+  <desc id="desc">Detailed dark-slate architectural blueprint for the VMware vSphere 8, vCenter 8, vSAN 8, and NSX 4.x End of General Support deadline on October 11, 2027. Compares four validated strategic platform paths (Red Hat OpenShift Virtualization, VMware Cloud Foundation VCF, Open-Source HCI/KVM with SUSE Harvester RKE2, Proxmox VE, and Talos + KubeVirt, and Cloud VMware Bridges AVS/GCVE or Nutanix AHV) alongside the 5-stage phased migration factory from RVTools/Migration Planner assessment through MTV/Konveyor Forklift warm CBT migration, unified Day-2 operations, and decoupled progressive modernization.</desc>
+  <defs>
+    <style>
+      .font { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .h1 { font-size: 24px; font-weight: 800; fill: #F8FAFC; }
+      .sub { font-size: 12.6px; font-weight: 500; fill: #94A3B8; }
+      .sec-title { font-size: 14.2px; font-weight: 800; fill: #F1F5F9; letter-spacing: 0.35px; }
+      .box-title { font-size: 13.0px; font-weight: 700; fill: #F8FAFC; }
+      .body { font-size: 11.4px; font-weight: 500; fill: #CBD5E1; }
+      .muted { font-size: 10.6px; font-weight: 500; fill: #94A3B8; }
+      .pill { font-size: 10.0px; font-weight: 800; letter-spacing: 0.45px; }
+      .code { font-size: 10.3px; font-weight: 600; fill: #E2E8F0; }
+      .warn-title { font-size: 12.2px; font-weight: 800; }
+    </style>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1E293B"/>
+    </pattern>
+    <marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F87171"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FBBF24"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#A78BFA"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1600" height="1120" fill="#090E1A" rx="16"/>
+  <rect width="1600" height="1120" fill="url(#dots)" rx="16" opacity="0.65"/>
+
+  <!-- Header Banner -->
+  <rect x="28" y="20" width="1544" height="86" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="34" width="108" height="58" rx="10" fill="#2A1215" stroke="#F87171" stroke-width="1.6"/>
+  <text x="98" y="57" text-anchor="middle" class="font" font-size="11.2" font-weight="900" fill="#FCA5A5">EOGS</text>
+  <text x="98" y="75" text-anchor="middle" class="font" font-size="12.5" font-weight="900" fill="#F8FAFC">11 OCT 27</text>
+  <text x="168" y="54" class="font h1">VMware vSphere 8 EOGS (Oct 11, 2027) and Enterprise Virtualization Migration</text>
+  <text x="168" y="80" class="font sub">vSphere 8 / vCenter 8 / vSAN 8 / NSX 4.x EOGS · Two-Decision Strategy (Migrate VMs First, Modernize Apps Later) · Phased Migration Factory</text>
+  <rect x="1188" y="39" width="366" height="48" rx="10" fill="#132238" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="1371" y="60" text-anchor="middle" class="font pill" fill="#7DD3FC">DECISION 1: HYPERVISOR EXIT  →  DECISION 2: APP MOD</text>
+  <text x="1371" y="77" text-anchor="middle" class="font muted" fill="#CBD5E1">KubeVirt (CNCF Graduated) · MTV / Forklift · VCF · HCI</text>
+
+  <!-- LEFT PANEL: Strategic Decision Fork (4 Validated Paths) -->
+  <rect x="28" y="122" width="714" height="786" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="136" width="682" height="30" rx="6" fill="#132238"/>
+  <text x="60" y="156" class="font sec-title" fill="#BAE6FD">Strategic Renewal and Target Platform Decision Fork (4 Validated Paths)</text>
+
+  <!-- Trigger Box: Legacy Source Estate -->
+  <rect x="46" y="180" width="678" height="86" rx="10" fill="#1C141A" stroke="#F87171" stroke-width="1.6"/>
+  <rect x="62" y="192" width="218" height="21" rx="5" fill="#3B1219" stroke="#F87171"/>
+  <text x="171" y="206" text-anchor="middle" class="font pill" fill="#FCA5A5">TRIGGER · vSPHERE 8 EOGS LIFECYCLE</text>
+  <text x="296" y="207" class="font mono code" fill="#FECACA">vcenter.corp.example.com · ESXi 8.x · vSAN 8.x · NSX 4.x</text>
+  <text x="62" y="232" class="font box-title">End of General Support: October 11, 2027 (No Standard Patches or Security Updates)</text>
+  <text x="62" y="252" class="font muted">VMs keep running post-EOGS, but compliance, CVE patching, and hardware enablement stop. Renewal window is the ideal reset point.</text>
+
+  <!-- Vertical Fork Spine -->
+  <line x1="82" y1="266" x2="82" y2="790" stroke="#475569" stroke-width="2" stroke-dasharray="5 4"/>
+  <line x1="82" y1="340" x2="108" y2="340" stroke="#F87171" stroke-width="2.2" marker-end="url(#arr-red)"/>
+  <line x1="82" y1="490" x2="108" y2="490" stroke="#38BDF8" stroke-width="2.0" marker-end="url(#arr-cyan)"/>
+  <line x1="82" y1="628" x2="108" y2="628" stroke="#34D399" stroke-width="2.0" marker-end="url(#arr-green)"/>
+  <line x1="82" y1="764" x2="108" y2="764" stroke="#A78BFA" stroke-width="2.0" marker-end="url(#arr-purple)"/>
+
+  <!-- Path A: Featured Converged Standard (OpenShift Virtualization) -->
+  <rect x="112" y="282" width="612" height="142" rx="10" fill="#171219" stroke="#EE0000" stroke-width="1.9"/>
+  <rect x="128" y="294" width="278" height="22" rx="5" fill="#3B1219" stroke="#F87171"/>
+  <text x="267" y="309" text-anchor="middle" class="font pill" fill="#FECACA">PATH A · FEATURED CONVERGED STANDARD</text>
+  <rect x="526" y="294" width="182" height="22" rx="5" fill="#0B2922" stroke="#34D399"/>
+  <text x="617" y="309" text-anchor="middle" class="font pill" fill="#6EE7B7">VMs + CONTAINERS + AI</text>
+  <text x="128" y="336" class="font box-title">Red Hat OpenShift Virtualization (OCP 4/5 + KubeVirt CNCF Graduated)</text>
+  <text x="128" y="357" class="font body">• Phased vSphere migration via <tspan fill="#FDE68A" font-weight="700">MTV / Konveyor Forklift</tspan> with minimal cutover disruption.</text>
+  <text x="128" y="376" class="font body">• Run existing Linux/Windows VMs <tspan fill="#7DD3FC" font-weight="700">without rewriting code</tspan>; unify with Pods on one K8s API.</text>
+  <text x="128" y="395" class="font body">• <tspan fill="#6EE7B7" font-weight="700">ODF / Rook-Ceph</tspan> RWX + <tspan fill="#6EE7B7" font-weight="700">OVN-K / Multus / NMState</tspan> + Ansible + ACM + up to <tspan fill="#FECACA" font-weight="700">5-yr ELC</tspan>.</text>
+  <text x="128" y="413" class="font muted">Optional SKU: OpenShift Virtualization Engine for VM-first estates before full container adoption.</text>
+
+  <!-- Path B: In-Ecosystem Continuity (VCF) -->
+  <rect x="112" y="438" width="612" height="114" rx="10" fill="#111C33" stroke="#38BDF8" stroke-width="1.5"/>
+  <rect x="128" y="450" width="248" height="21" rx="5" fill="#0B2239" stroke="#38BDF8"/>
+  <text x="252" y="464" text-anchor="middle" class="font pill" fill="#7DD3FC">PATH B · IN-ECOSYSTEM CONTINUITY</text>
+  <rect x="556" y="450" width="152" height="21" rx="5" fill="#1E293B" stroke="#64748B"/>
+  <text x="632" y="464" text-anchor="middle" class="font pill" fill="#CBD5E1">ZERO RETRAINING</text>
+  <text x="128" y="491" class="font box-title">VMware Cloud Foundation (VCF) — Broadcom Full-Stack Upgrade</text>
+  <text x="128" y="512" class="font muted">• Preserves vCenter, ESXi, vSAN, and NSX operating model and existing third-party backup integrations.</text>
+  <text x="128" y="531" class="font muted">• Best fit when full-stack bundle pricing, staff familiarity, and shortest migration risk outweigh lock-in.</text>
+
+  <!-- Path C: Open-Source HCI / Classic KVM -->
+  <rect x="112" y="566" width="612" height="122" rx="10" fill="#0E211E" stroke="#34D399" stroke-width="1.5"/>
+  <rect x="128" y="578" width="276" height="21" rx="5" fill="#0B2922" stroke="#34D399"/>
+  <text x="266" y="592" text-anchor="middle" class="font pill" fill="#6EE7B7">PATH C · OPEN-SOURCE HCI / CLASSIC KVM</text>
+  <rect x="530" y="578" width="178" height="21" rx="5" fill="#1E293B" stroke="#34D399"/>
+  <text x="619" y="592" text-anchor="middle" class="font pill" fill="#6EE7B7">LOW / ZERO LICENSE TAX</text>
+  <text x="128" y="619" class="font box-title">SUSE Harvester (RKE2) · Proxmox VE + Ceph/PBS · Talos + KubeVirt</text>
+  <text x="128" y="640" class="font muted">• <tspan fill="#E2E8F0" font-weight="700">Harvester (RKE2 + Longhorn):</tspan> Turnkey Apache 2.0 HCI + Rancher UI for edge and mid-market.</text>
+  <text x="128" y="658" class="font muted">• <tspan fill="#E2E8F0" font-weight="700">Proxmox VE (KVM + PBS):</tspan> Direct ESXi import wizard; ideal for SMB / private EU sovereign DCs.</text>
+  <text x="128" y="676" class="font muted">• <tspan fill="#E2E8F0" font-weight="700">Talos + KubeVirt (Cozystack):</tspan> Immutable zero-SSH bare metal + multi-tenant KaaS control planes.</text>
+
+  <!-- Path D: Time-Boxed Cloud / HCI Bridge -->
+  <rect x="112" y="702" width="612" height="114" rx="10" fill="#19162B" stroke="#A78BFA" stroke-width="1.5"/>
+  <rect x="128" y="714" width="268" height="21" rx="5" fill="#231942" stroke="#A78BFA"/>
+  <text x="262" y="728" text-anchor="middle" class="font pill" fill="#DDD6FE">PATH D · CLOUD / HCI BRIDGE (12–36 MO)</text>
+  <rect x="546" y="714" width="162" height="21" rx="5" fill="#1E293B" stroke="#A78BFA"/>
+  <text x="627" y="728" text-anchor="middle" class="font pill" fill="#DDD6FE">RAPID DC EXIT</text>
+  <text x="128" y="755" class="font box-title">Azure VMware Solution (AVS) · Google Cloud VMware Engine · Nutanix AHV</text>
+  <text x="128" y="776" class="font muted">• Managed cloud SDDCs buy time for physical data-center exits and legacy Oracle/ERP appliances.</text>
+  <text x="128" y="795" class="font muted">• Nutanix AHV offers mature enterprise HCI with prism governance outside Broadcom licensing.</text>
+
+  <!-- Decision Metric Bar -->
+  <rect x="46" y="830" width="678" height="62" rx="9" fill="#132238" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="62" y="852" class="font pill" fill="#7DD3FC">KEY ARCHITECTURAL PRINCIPLE · EVALUATE ON 5 OBJECTIVE AXES</text>
+  <text x="62" y="874" class="font body">1. 3–5 yr Renewal TCO   ·   2. Ops Skills &amp; Talent   ·   3. Storage / SAN Compatibility   ·   4. Container / AI Roadmap   ·   5. Vendor Lock-In</text>
+
+  <!-- RIGHT PANEL: 5-Stage Phased Migration Factory -->
+  <rect x="760" y="122" width="812" height="786" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="776" y="136" width="780" height="30" rx="6" fill="#2A1215"/>
+  <text x="792" y="156" class="font sec-title" fill="#FECACA">5-Stage Phased Migration Factory (vSphere 8 → Red Hat OpenShift Virtualization)</text>
+
+  <!-- Stage 1 -->
+  <rect x="780" y="182" width="772" height="106" rx="10" fill="#111C33" stroke="#38BDF8" stroke-width="1.5"/>
+  <rect x="796" y="194" width="184" height="21" rx="5" fill="#0B2239" stroke="#38BDF8"/>
+  <text x="888" y="208" text-anchor="middle" class="font pill" fill="#7DD3FC">STAGE 1 · ASSESS &amp; WAVE PLAN</text>
+  <text x="996" y="209" class="font mono code" fill="#BAE6FD">RVTools (.xlsx) + kubev2v/migration-planner (OVA)</text>
+  <text x="796" y="234" class="font box-title">Inventory Discovery, Compatibility Audit and Risk-Ordered Wave Plan</text>
+  <text x="796" y="255" class="font muted">• Score guest OS readiness, vCPU/RAM/IOPS sizing, RDM/snapshots, static IPs, VLANs, and app dependencies.</text>
+  <text x="796" y="274" class="font muted">• Output: <tspan fill="#E2E8F0" font-weight="700">Wave 0 (Pilot/Dev)</tspan> → <tspan fill="#E2E8F0" font-weight="700">Wave 1 (Tier-2 Apps)</tspan> → <tspan fill="#E2E8F0" font-weight="700">Wave 2 (Tier-1 Prod)</tspan> + TCO model &amp; exit criteria.</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="1166" y1="288" x2="1166" y2="314" stroke="#38BDF8" stroke-width="2.2" marker-end="url(#arr-cyan)"/>
+  <text x="1182" y="305" class="font muted" fill="#7DD3FC">Months 1–3 · Signed architecture &amp; BOM</text>
+
+  <!-- Stage 2 -->
+  <rect x="780" y="318" width="772" height="106" rx="10" fill="#111C33" stroke="#60A5FA" stroke-width="1.5"/>
+  <rect x="796" y="330" width="218" height="21" rx="5" fill="#132238" stroke="#60A5FA"/>
+  <text x="905" y="344" text-anchor="middle" class="font pill" fill="#93C5FD">STAGE 2 · TARGET LANDING ZONE</text>
+  <text x="1030" y="345" class="font mono code" fill="#DBEAFE">Bare-Metal RHCOS · HCO (KubeVirt) · ODF · OVN-K</text>
+  <text x="796" y="370" class="font box-title">Provision Hardened OpenShift Virtualization Bare-Metal Foundation</text>
+  <text x="796" y="391" class="font muted">• Deploy bare-metal workers (KVM HW accel) running <tspan fill="#E2E8F0" font-weight="700">KubeVirt HyperConverged Cluster Operator (HCO)</tspan> + CDI.</text>
+  <text x="796" y="410" class="font muted">• Configure <tspan fill="#6EE7B7" font-weight="700">RWX raw block CSI</tspan> (ODF / Rook-Ceph or SAN) for live migration + <tspan fill="#7DD3FC" font-weight="700">NMState / Multus</tspan> L2 VLAN trunks.</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="1166" y1="424" x2="1166" y2="450" stroke="#FBBF24" stroke-width="2.2" marker-end="url(#arr-amber)"/>
+  <text x="1182" y="441" class="font muted" fill="#FDE68A">Months 3–5 · Storage &amp; VLAN smoke test passed</text>
+
+  <!-- Stage 3 -->
+  <rect x="780" y="454" width="772" height="122" rx="10" fill="#1C1914" stroke="#FBBF24" stroke-width="1.6"/>
+  <rect x="796" y="466" width="234" height="21" rx="5" fill="#31240C" stroke="#FBBF24"/>
+  <text x="913" y="480" text-anchor="middle" class="font pill" fill="#FDE68A">STAGE 3 · PHASED EXECUTION (MTV)</text>
+  <text x="1046" y="481" class="font mono code" fill="#FEF3C7">Provider → NetworkMap + StorageMap → Plan</text>
+  <text x="796" y="506" class="font box-title">Bulk VM Migration via MTV / Konveyor Forklift (Cold and Warm Cutovers)</text>
+  <text x="796" y="527" class="font muted">• <tspan fill="#FDE68A" font-weight="700">Warm Migration (CBT/VDDK):</tspan> Incremental precopy while VMs stay online; final delta sync shrinks downtime to minutes.</text>
+  <text x="796" y="546" class="font muted">• <tspan fill="#E2E8F0" font-weight="700">virt-v2v + OPA Preflight:</tspan> Auto-injects <tspan fill="#E2E8F0">virtio</tspan> drivers (Linux/Windows), validates NICs/disks, flags unsupported RDM.</text>
+  <text x="796" y="564" class="font muted">• <tspan fill="#CBD5E1">Sample CIDR:</tspan> <tspan class="mono" fill="#E2E8F0">10.24.0.0/16</tspan> (migration VLAN) · Pre/post Ansible hooks update DNS, IPAM, CMDB &amp; backup tags.</text>
+
+  <!-- Arrow 3 -> 4 -->
+  <line x1="1166" y1="576" x2="1166" y2="602" stroke="#34D399" stroke-width="2.2" marker-end="url(#arr-green)"/>
+  <text x="1182" y="593" class="font muted" fill="#6EE7B7">Months 5–12+ · Repeatable factory waves &amp; rollback runbooks</text>
+
+  <!-- Stage 4 -->
+  <rect x="780" y="606" width="772" height="118" rx="10" fill="#0E211E" stroke="#34D399" stroke-width="1.5"/>
+  <rect x="796" y="618" width="224" height="21" rx="5" fill="#0B2922" stroke="#34D399"/>
+  <text x="908" y="632" text-anchor="middle" class="font pill" fill="#6EE7B7">STAGE 4 · UNIFIED DAY-2 OPS</text>
+  <text x="1036" y="633" class="font mono code" fill="#D1FAE5">Ansible · ACM · OADP/Velero · Descheduler</text>
+  <text x="796" y="658" class="font box-title">Operate VMs and Containers Under One Automated Control Plane</text>
+  <text x="796" y="679" class="font muted">• <tspan fill="#E2E8F0" font-weight="700">Backup &amp; DR:</tspan> OADP + <tspan fill="#E2E8F0">kubevirt-velero-plugin</tspan> + CSI VolumeSnapshots for crash-consistent VM restore &amp; DR drills.</text>
+  <text x="796" y="698" class="font muted">• <tspan fill="#E2E8F0" font-weight="700">Fleet &amp; Load Balancing:</tspan> Red Hat ACM multi-cluster policy/GitOps + Cluster Kube Descheduler live-migration rebalance.</text>
+  <text x="796" y="715" class="font muted">• <tspan fill="#E2E8F0" font-weight="700">Observability:</tspan> Unified Prometheus / Perses dashboards &amp; RBAC across VMs, bare-metal nodes, and Pods.</text>
+
+  <!-- Arrow 4 -> 5 -->
+  <line x1="1166" y1="724" x2="1166" y2="750" stroke="#A78BFA" stroke-width="2.2" marker-end="url(#arr-purple)"/>
+  <text x="1182" y="741" class="font muted" fill="#DDD6FE">Decoupled Decision #2 · Execute only when business case justifies</text>
+
+  <!-- Stage 5 -->
+  <rect x="780" y="754" width="772" height="138" rx="10" fill="#19162B" stroke="#A78BFA" stroke-width="1.6"/>
+  <rect x="796" y="766" width="266" height="21" rx="5" fill="#231942" stroke="#A78BFA"/>
+  <text x="929" y="780" text-anchor="middle" class="font pill" fill="#DDD6FE">STAGE 5 · PROGRESSIVE MODERNIZATION</text>
+  <text x="1078" y="781" class="font mono code" fill="#EDE9FE">Same Cluster · Same Network · Same GitOps</text>
+  <text x="796" y="806" class="font box-title">Decouple Hypervisor Exit From Application Re-Architecture</text>
+  <!-- 3 Mini Columns inside Stage 5 -->
+  <rect x="796" y="818" width="238" height="58" rx="7" fill="#0F172A" stroke="#475569"/>
+  <text x="810" y="838" class="font body" fill="#93C5FD" font-weight="700">Keep as VMs (Zero Rewrite)</text>
+  <text x="810" y="857" class="font muted">COTS, Oracle/ERP, legacy Windows</text>
+  <text x="810" y="870" class="font muted">low-change systems stay stable.</text>
+
+  <rect x="1047" y="818" width="238" height="58" rx="7" fill="#0F172A" stroke="#34D399"/>
+  <text x="1061" y="838" class="font body" fill="#6EE7B7" font-weight="700">Co-Locate Containers + VMs</text>
+  <text x="1061" y="857" class="font muted">Shared OVN-K, Gateway API, IAM,</text>
+  <text x="1061" y="870" class="font muted">secrets, and CI/CD pipelines.</text>
+
+  <rect x="1298" y="818" width="238" height="58" rx="7" fill="#0F172A" stroke="#A78BFA"/>
+  <text x="1312" y="838" class="font body" fill="#DDD6FE" font-weight="700">Selective AI / Cloud-Native</text>
+  <text x="1312" y="857" class="font muted">Refactor high-velocity apps &amp; add</text>
+  <text x="1312" y="870" class="font muted">GPU/AI serving on same platform.</text>
+
+  <!-- Connector from Path A to Migration Factory -->
+  <path d="M 724 353 L 751 353 L 751 235 L 778 235" fill="none" stroke="#F87171" stroke-width="2.4" marker-end="url(#arr-red)"/>
+
+  <!-- BOTTOM STRIP: 3 Production Pitfalls & Runway Guardrails -->
+  <rect x="28" y="924" width="1544" height="172" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="938" width="1512" height="26" rx="6" fill="#1E293B"/>
+  <text x="60" y="956" class="font sec-title" fill="#FDE68A">Critical Production Pitfalls and 2026–2027 Runway Guardrails</text>
+
+  <!-- Card 1 -->
+  <rect x="44" y="976" width="492" height="104" rx="9" fill="#1C141A" stroke="#F87171" stroke-width="1.4"/>
+  <text x="60" y="998" class="font warn-title" fill="#FCA5A5">1. 12–18 Month Enterprise Lead Time</text>
+  <text x="60" y="1019" class="font muted">• Discovery, PoC, SAN/bare-metal procurement, budget approvals,</text>
+  <text x="60" y="1036" class="font muted">  security sign-off, and change-window waves cannot start in Q3 2027.</text>
+  <text x="60" y="1055" class="font body" fill="#FECACA">Guardrail: Lock target decision 12+ months before renewal / EOGS.</text>
+
+  <!-- Card 2 -->
+  <rect x="554" y="976" width="492" height="104" rx="9" fill="#1C1914" stroke="#FBBF24" stroke-width="1.4"/>
+  <text x="570" y="998" class="font warn-title" fill="#FDE68A">2. Storage (RWX) and L2 VLAN Prerequisites</text>
+  <text x="570" y="1019" class="font muted">• Live VM migration requires <tspan fill="#E2E8F0" font-weight="700">RWX raw block CSI</tspan> (ODF or SAN).</text>
+  <text x="570" y="1036" class="font muted">• Validate <tspan fill="#E2E8F0">NMState/Multus</tspan> VLAN trunks, VDDK/CBT throughput,</text>
+  <text x="570" y="1055" class="font body" fill="#FEF3C7">  Windows <tspan class="mono">virtio</tspan> drivers, and OADP restores BEFORE Wave 1.</text>
+
+  <!-- Card 3 -->
+  <rect x="1064" y="976" width="492" height="104" rx="9" fill="#0E211E" stroke="#34D399" stroke-width="1.4"/>
+  <text x="1080" y="998" class="font warn-title" fill="#6EE7B7">3. Separate Migration From Refactoring</text>
+  <text x="1080" y="1019" class="font muted">• Bundling hypervisor exit with full microservice rewrites causes</text>
+  <text x="1080" y="1036" class="font muted">  multi-year scope creep, missed EOGS deadlines, and cutover risk.</text>
+  <text x="1080" y="1055" class="font body" fill="#D1FAE5">Guardrail: Exit vSphere cleanly first; containerize by ROI later.</text>
+
+  <!-- Footer -->
+  <text x="1556" y="1109" text-anchor="end" class="font muted" fill="#64748B">Nubenetes Visual Architecture Blueprint · nubenetes.com/vmware-exit-virtualization · Original Vector SVG (Placeholder Names Only)</text>
+</svg>

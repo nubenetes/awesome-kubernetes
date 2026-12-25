@@ -34,6 +34,10 @@ on:
         description: 'Include Red Hat OpenShift & OCP 5'
         type: boolean
         default: true
+      include_virtualization:
+        description: 'Include Enterprise Virtualization & VMware Exit'
+        type: boolean
+        default: true
       include_cloud:
         description: 'Include Cloud Providers (AWS/Azure/GCP)'
         type: boolean
@@ -204,6 +208,7 @@ jobs:
           INCLUDE_NETWORKING: ${{ github.event.inputs.include_networking || 'true' }}
           INCLUDE_SEC_OBS: ${{ github.event.inputs.include_sec_obs || 'true' }}
           INCLUDE_OPENSHIFT: ${{ github.event.inputs.include_openshift || 'true' }}
+          INCLUDE_VIRTUALIZATION: ${{ github.event.inputs.include_virtualization || 'true' }}
           INCLUDE_CLOUD: ${{ github.event.inputs.include_cloud || 'true' }}
           INCLUDE_EU_SOVEREIGN: ${{ github.event.inputs.include_eu_sovereign || 'true' }}
           INCLUDE_NEOCLOUDS: ${{ github.event.inputs.include_neoclouds || 'true' }}
