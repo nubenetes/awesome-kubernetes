@@ -2307,7 +2307,12 @@
       "svg_count": 1,
       "deep_dive_url": "/forward-deployed-engineering/#architectural-blueprint-forward-deployed-engineering-fde-and-ai-assisted-field-architecture-workflows",
       "repo_urls": [],
-      "video_urls": [],
+      "video_urls": [
+        "https://www.youtube.com/playlist?list=PLB-3xSV3dAoU",
+        "https://www.youtube.com/playlist?list=PLYLndwQDYq9I",
+        "https://www.youtube.com/watch?v=X6NLI82gS9A&list=PLBMAtCXWYfZA",
+        "https://www.youtube.com/watch?v=qtbvS2NtQVQ&list=PLB-3xSV3dAoU"
+      ],
       "clouds": [
         "Azure"
       ],

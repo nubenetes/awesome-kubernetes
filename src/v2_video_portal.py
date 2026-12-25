@@ -15,6 +15,7 @@ VIDEO_SPOTLIGHT_START = "<!-- VIDEO_SPOTLIGHT_START -->"
 VIDEO_SPOTLIGHT_END = "<!-- VIDEO_SPOTLIGHT_END -->"
 
 PLAYLIST_DATES = {
+    "PLYLndwQDYq9I": "Dec 2026",
     "PLfkep3Pg5NfA": "Dec 2026",
     "PLBr9Mb1r_dWM": "Dec 2026",
     "PLelL9hvj6Tfo": "Dec 2026",
@@ -1482,8 +1483,8 @@ def build_video_spotlight_md(
         lines.extend([
             '</div>',
             '<div class="video-media-tabs__actions">',
-            '<a href="https://www.youtube.com/playlist?list=PLBMAtCXWYfZA" target="_blank" rel="noopener noreferrer" class="video-media-tabs__action video-media-tabs__action--podcasts">🎧 EN Playlist (27) ↗</a>',
-            '<a href="https://www.youtube.com/playlist?list=PLB-3xSV3dAoU" target="_blank" rel="noopener noreferrer" class="video-media-tabs__action video-media-tabs__action--podcasts">🇪🇸 ES Playlist (29) ↗</a>',
+            '<a href="https://www.youtube.com/playlist?list=PLBMAtCXWYfZA" target="_blank" rel="noopener noreferrer" class="video-media-tabs__action video-media-tabs__action--podcasts">🎧 EN Playlist (28) ↗</a>',
+            '<a href="https://www.youtube.com/playlist?list=PLB-3xSV3dAoU" target="_blank" rel="noopener noreferrer" class="video-media-tabs__action video-media-tabs__action--podcasts">🇪🇸 ES Playlist (30) ↗</a>',
             '<a href="/videos/" class="video-media-tabs__action video-media-tabs__action--deepdives">🎥 All Video Tracks →</a>',
             '</div>',
             '</div>',
@@ -2153,13 +2154,14 @@ def generate_v2_videos():
         "",
         "## Official Nubenetes NotebookLM Video Playlists",
         "",
-        '!!! info "66 Curated Architectural Tracks · Verified through December 2026"',
+        '!!! info "67 Curated Architectural Tracks · Verified through December 2026"',
         '    Explore our modular, AI-synthesized architectural masterclasses and deep dives on the official [**@nubenetes YouTube Channel**](https://www.youtube.com/@nubenetes/playlists). Organized across nine focused engineering domains, each track is continuously updated to reflect 2026 enterprise standards.',
         "",
         "### 🤖 Enterprise AI, Agents & Agentic SRE",
         "",
         "| Dimension | Curated Playlist | Updated | Focus Area |",
         "| :--- | :--- | :---: | :--- |",
+        '| **Forward Deployed Engineering (FDE): Multi-Cloud, K8s & AI Agents** | [Nubenetes Forward Deployed Engineering (FDE): Multi-Cloud, Kubernetes & AI Agents](https://www.youtube.com/playlist?list=PLYLndwQDYq9I) | `Dec 2026` | 32-part progressive masterclass (10 Long Deep Dives + 2 Deep Dive Podcasts EN/ES + 20 Technical Shorts) companion to [Blueprint #82 — Forward Deployed Engineering (FDE)](/forward-deployed-engineering/#architectural-blueprint-forward-deployed-engineering-fde-and-ai-assisted-field-architecture-workflows): Palantir (~2009) origins to 2026 AI labs, the 4-stage embedded-to-upstream loop, FDE vs. Core SWE / AI Engineer / Solutions Architect, MCP + `SKILL.md` + Context Engineering + 12-Factor Agents, hyperscaler & Kubernetes deep dives across **Microsoft Azure & AKS** (Foundry, Foundry IQ, AGC & MIT pilot `roie9876/azure-fde`), **AWS & Amazon EKS** (Bedrock AgentCore, EKS Auto Mode & AI-DLC), **Google Cloud & GKE** (Vertex AI Agent Engine, ADK & VPC-SC), and **Red Hat OpenShift 5.x** (HyperShift, OVN-Kubernetes, OpenShift AI & Sovereign Air-Gapped K8s), plus zero-trust identity, Promptfoo evals, Arize Phoenix, OpenTelemetry GenAI, GitOps IaC handover, and EUR (`€`) FinOps. |',
         '| **AI Engineering, History, SWE vs. AI Engineer & DevOps/SRE** | [Nubenetes AI Engineering: History, SWE vs. AI Engineer, DevOps/SRE & Evals](https://www.youtube.com/playlist?list=PLelL9hvj6Tfo) | `Dec 2026` | 18-part masterclass (6 Classic deep dives + 2 Deep Dive Podcasts EN/ES + 10 Technical Shorts) companion to [Blueprint #76 — SWE vs. AI Engineer & DevOps/SRE](/ai-engineering/#architectural-blueprint-software-engineer-vs-ai-engineer-deterministic-code-vs-probabilistic-systems): 76 years from Turing & the 8 Transformer authors to Agentic AI, 75% shared SWE core, DevOps/SRE AI Platform & AgentOps, +6% Entry → +19% Staff pay (USD & €), Promptfoo/DeepEval golden evals, OWASP/NIST/NeMo guardrails, no PhD required, and when deterministic code beats LLMs. Companion historical watch: [Built From Nothing (16m)](https://www.youtube.com/watch?v=YovHdlRN7VM). |',
         '| **Azure SRE Agent: Enterprise Operations, Security & FinOps** | [Nubenetes Azure SRE Agent: Enterprise Operations, Security & FinOps](https://www.youtube.com/playlist?list=PLRghby2v9o6Q) | `Dec 2026` | 30-part masterclass (8 deep dives + 4 Deep Dive Podcasts EN/ES + 18 Technical Shorts) companion to [Azure SRE Agent Blueprint](/monitoring/#architectural-blueprint-microsoft-azure-sre-agent-for-autonomous-cloud-operations-and-governed-incident-response) & [`/ai-agents-mcp/`](/ai-agents-mcp/) covering Azure SRE Agent from executive ROI and junior on-call workflows to Staff/CISO architecture and EUR FinOps: 3 operational patterns, Review vs. Autonomous run modes, Retained Operational Memory, 4 defense-in-depth security pillars (per-agent micro-VM sandbox, Identity Sidecar, Entra Agent ID, VNet injection, Allow/Ask/Deny), 5 extensibility primitives (Private Plugins Marketplace, YAML subagents, Python Code Interpreter, MCP connectors with 60s self-healing heartbeats, Stop/PostToolUse hooks), Bicep IaC, GitHub Enterprise, Microsoft Teams `@mentions`, AWS/GCP preview connectors, A2A collaboration, the Azure SRE Agent FinOps Plugin (18-section live Dashboard, weekly Decision Briefing, 7 slash commands including `/finops-rightsizing-advisor`, ARM MCP connector, Managed/Subscription/Tenant scopes, read-only script guardrails, 5-step setup, Alpha limits), and AAU pricing in Euros (`€`). |',
         '| **AWS Ops Agent: Enterprise Operations, Security & FinOps** | [Nubenetes AWS Ops Agent: Enterprise Operations, Security & FinOps](https://www.youtube.com/playlist?list=PLBr9Mb1r_dWM) | `Dec 2026` | 30-part masterclass (8 deep dives + 4 Deep Dive Podcasts EN/ES + 18 Technical Shorts) companion to [AWS Ops Agent Blueprint](/monitoring/#architectural-blueprint-aws-ops-agent-for-autonomous-cloud-operations-and-governed-incident-response) & [`/ai-agents-mcp/`](/ai-agents-mcp/) covering **AWS Ops Agent** (formerly AWS DevOps Agent, GA Mar 31, 2026; renamed & expanded at AWS re:Invent 2026, Dec 2, 2026) from executive ROI and junior on-call workflows to Staff/CISO architecture and EUR FinOps: Agent Spaces & Constellations, Mitigation Plans with rollback, Critical Paths topology, Managed/Custom Memories, GA Code Change Risk Analysis (free until Feb 2, 2027), Tag-Based IAM, IAM Identity Center, AWS PrivateLink, CMK encryption, Prompt Injection Protection, GovCloud (US-West), Ops Agent Skills (`-73%` Aurora MTTR), Domain Specialists (Networking, FinOps preview in `us-east-1`, Well-Architected, AI Workload Ops), Custom Agents, Remote MCP (Kiro & Claude Code) & A2A servers, Terraform/CDK/CloudFormation IaC, Azure multi-cloud connectors, Cloud Intelligence Dashboards (OASIS), and pay-as-you-go EUR (`€`) pricing (`€0.0076/s` active, `€0.00` idle, `30%/75%/100%` AWS Support credits). |',
@@ -2260,8 +2262,8 @@ def generate_v2_videos():
         "",
         "| Dimension | Curated Playlist | Updated | Focus Area |",
         "| :--- | :--- | :---: | :--- |",
-        "| **Podcasts (English)** | [Cloud Native Podcasts (English)](https://www.youtube.com/playlist?list=PLBMAtCXWYfZA) | `Dec 2026` | Curated deep-dive audio/video masterclasses covering Software Engineer vs. AI Engineer & DevOps/SRE, Azure SRE Agent, AWS Ops Agent (AWS SRE Agent), GCP Gemini Cloud Assist, AI Software Factories, the 48-Concept AI Atlas, VMs & Docker to Kubernetes FinOps, AI SRE, NVIDIA NVKR, Apache Kafka 4.x, Microsoft Foundry, Kubernetes platforms, OpenShift 4.20/5, P99 latency, eBPF (OBI), Gateway API, and GKE. |",
-        "| **Podcasts (Español)** | [Podcasts (Español)](https://www.youtube.com/playlist?list=PLB-3xSV3dAoU) | `Dec 2026` | Masterclasses y análisis arquitectónicos en español: Ingeniero de Software vs. IA y DevOps/SRE, Azure SRE Agent, AWS Ops Agent (AWS SRE Agent), GCP Gemini Cloud Assist, Fábricas de Software con IA, Microsoft Foundry, observabilidad eBPF, OpenShift 4.20 y arquitecturas cloud native enterprise. [SPANISH CONTENT] |",
+        "| **Podcasts (English)** | [Cloud Native Podcasts (English)](https://www.youtube.com/playlist?list=PLBMAtCXWYfZA) | `Dec 2026` | Curated deep-dive audio/video masterclasses covering Forward Deployed Engineering (FDE), Software Engineer vs. AI Engineer & DevOps/SRE, Azure SRE Agent, AWS Ops Agent (AWS SRE Agent), GCP Gemini Cloud Assist, AI Software Factories, the 48-Concept AI Atlas, VMs & Docker to Kubernetes FinOps, AI SRE, NVIDIA NVKR, Apache Kafka 4.x, Microsoft Foundry, Kubernetes platforms, OpenShift 4.20/5, P99 latency, eBPF (OBI), Gateway API, and GKE. |",
+        "| **Podcasts (Español)** | [Podcasts (Español)](https://www.youtube.com/playlist?list=PLB-3xSV3dAoU) | `Dec 2026` | Masterclasses y análisis arquitectónicos en español: Ingeniería Forward Deployed (FDE), Ingeniero de Software vs. IA y DevOps/SRE, Azure SRE Agent, AWS Ops Agent (AWS SRE Agent), GCP Gemini Cloud Assist, Fábricas de Software con IA, Microsoft Foundry, observabilidad eBPF, OpenShift 4.20 y arquitecturas cloud native enterprise. [SPANISH CONTENT] |",
         "| **Awesome Kubernetes & Radar Guide** | [Nubenetes Awesome Kubernetes and Cloud Native Guide](https://www.youtube.com/playlist?list=PLH1sVn4CEfPY) | `Sep 2026` | Curated cloud-native architectural guides, 2026 Nubenetes V2 technology radars, Model Context Protocol (MCP) workflows, and production Kubernetes blueprints. |",
         "| **Cloud Native Tutorials** | [Nubenetes Cloud Native Architecture and Tutorials](https://www.youtube.com/playlist?list=PLQAXmE_Qq4bU) | `Sep 2026` | Foundational cloud-native architectures, split-brain DNS & FQDN routing, Jenkins/Traefik modernization tutorials, and platform engineering blueprints. |",
         "| **SRE Decision Architecture** | [Nubenetes JevOps and System 1 Decision Models](https://www.youtube.com/playlist?list=PLWwVdOapXzDc) | `Sep 2026` | Reflexive System 1 decision models for cloud-native infrastructure, submillisecond log filtering, John Rood's Law for safe AI failure modes, and production deployment patterns. |",
@@ -2270,6 +2272,7 @@ def generate_v2_videos():
 
     # Dynamically append any newly discovered @nubenetes playlists from inventory
     known_playlist_ids = {
+        "PLYLndwQDYq9I",
         "PLfkep3Pg5NfA",
         "PLBr9Mb1r_dWM",
         "PLelL9hvj6Tfo",
