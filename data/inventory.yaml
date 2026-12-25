@@ -797499,41 +797499,6 @@ https://www.soyhenry.com/blog/que-es-un-forward-deployed-engineer-rol-habilidade
   v2_locations:
   - forward-deployed-engineering.md
   youtube_mosaic: {}
-https://openai.com/careers/forward-deployed-engineer-(fde)-sf-san-francisco:
-  title: 'OpenAI Careers: Forward Deployed Engineer (FDE) Role Specification'
-  description: null
-  year: '2026'
-  stars: 4
-  ai_summary: Primary-source role specification from OpenAI illustrating how frontier
-    AI labs define embedded production delivery, enterprise integration ownership,
-    and upstream product feedback loops for Forward Deployed Engineers.
-  language: English
-  resource_type: Reference
-  complexity: Intermediate
-  is_microservice: false
-  status: online
-  addition_method: manual
-  content_hash: null
-  health_score: null
-  last_checked: null
-  needs_ai_refresh: false
-  discovered_at: null
-  last_ai_eval: '2026-12-25T14:01:35.587085+01:00'
-  company: null
-  geo_region: null
-  hierarchy:
-  - AI
-  - Forward Deployed Engineering (FDE)
-  - Role Model and Operating Playbooks
-  tags:
-  - '[AI]'
-  - '[CASE STUDY]'
-  - '[FDE]'
-  v1_locations:
-  - docs/forward-deployed-engineering.md
-  v2_locations:
-  - forward-deployed-engineering.md
-  youtube_mosaic: {}
 https://github.com/roie9876/azure-fde:
   title: Azure FDE — Open-Source Azure Architecture Agent (roie9876/azure-fde)
   description: null
@@ -797722,257 +797687,347 @@ https://www.youtube.com/watch?v=cgPCgLaVafE:
   v2_locations:
   - forward-deployed-engineering.md
   youtube_mosaic: {}
-https://openai.com/careers/forward-deployed-engineer-(fde:
-  title: 'OpenAI Careers: Forward Deployed Engineer (FDE) Role Specification'
-  description: "-sf-san-francisco/) \U0001F31F - Primary-source industry job specification
-    illustrating how frontier AI labs define embedded production delivery, customer
-    architecture ownership, and upstream feedback loops."
-  ai_summary: "sf-san-francisco/) \U0001F31F - Primary-source industry job specification
-    illustrating how frontier AI labs define embedded production delivery, customer
-    architecture ownership, and upstream feedback loops."
-  year: '2026'
-  stars: 3
-  status: online
-  language: English
-  resource_type: Reference
-  complexity: Intermediate
-  hierarchy:
-  - AI
-  - Forward Deployed Engineering (FDE)
-  - Role Model and Operating Playbooks
-  v1_locations:
-  - docs/forward-deployed-engineering.md
-  v2_locations:
-  - forward-deployed-engineering.md
-  addition_method: manual
-  discovered_at: '2026-12-25T14:01:49.786045+01:00'
-  tags:
-  - '[EMERGING]'
-  - '[FDE]'
 https://www.anthropic.com/research/building-effective-agents:
   title: 'Anthropic: Building Effective Agents'
   description: "\U0001F31F - Foundational architectural guide to composable agent
     workflows (chaining, routing, orchestrator-workers, evaluator-optimizer) that
     FDEs adapt for deterministic enterprise constraints."
+  year: '2026'
+  stars: 3
   ai_summary: Foundational architectural guide to composable agent workflows (chaining,
     routing, orchestrator-workers, evaluator-optimizer) that FDEs adapt for deterministic
     enterprise constraints.
-  year: '2026'
-  stars: 3
-  status: online
   language: English
   resource_type: Reference
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-25T14:01:49.786124+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - AI
   - Forward Deployed Engineering (FDE)
   - Role Model and Operating Playbooks
+  tags:
+  - '[EMERGING]'
   v1_locations:
   - docs/forward-deployed-engineering.md
   v2_locations:
   - forward-deployed-engineering.md
-  addition_method: manual
-  discovered_at: '2026-12-25T14:01:49.786124+01:00'
-  tags:
-  - '[EMERGING]'
+  youtube_mosaic: {}
 https://www.anthropic.com/research/effective-context-engineering-for-ai-agents:
   title: 'Anthropic: Effective Context Engineering for AI Agents'
   description: "\U0001F31F - Core guidance on curating bounded, high-signal context
     across long-running tool-using agents in messy production environments."
-  ai_summary: Core guidance on curating bounded, high-signal context across long-running
-    tool-using agents in messy production environments.
   year: '2026'
   stars: 3
-  status: online
+  ai_summary: Core guidance on curating bounded, high-signal context across long-running
+    tool-using agents in messy production environments.
   language: English
   resource_type: Reference
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-25T14:01:49.786147+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - AI
   - Forward Deployed Engineering (FDE)
   - Role Model and Operating Playbooks
+  tags:
+  - '[EMERGING]'
   v1_locations:
   - docs/forward-deployed-engineering.md
   v2_locations:
   - forward-deployed-engineering.md
-  addition_method: manual
-  discovered_at: '2026-12-25T14:01:49.786147+01:00'
-  tags:
-  - '[EMERGING]'
+  youtube_mosaic: {}
 https://code.claude.com/docs/en/best-practices:
   title: Claude Code Best Practices
   description: '- Practical patterns for pairing coding agents with human verification
     loops, scoped instructions, and incremental PR validation in unfamiliar repositories.'
-  ai_summary: Practical patterns for pairing coding agents with human verification
-    loops, scoped instructions, and incremental PR validation in unfamiliar repositories.
   year: '2026'
   stars: 3
-  status: online
+  ai_summary: Practical patterns for pairing coding agents with human verification
+    loops, scoped instructions, and incremental PR validation in unfamiliar repositories.
   language: English
   resource_type: Reference
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-25T14:01:49.786168+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - AI
   - Forward Deployed Engineering (FDE)
   - Role Model and Operating Playbooks
+  tags:
+  - '[EMERGING]'
   v1_locations:
   - docs/forward-deployed-engineering.md
   v2_locations:
   - forward-deployed-engineering.md
-  addition_method: manual
-  discovered_at: '2026-12-25T14:01:49.786168+01:00'
-  tags:
-  - '[EMERGING]'
+  youtube_mosaic: {}
 https://github.com/microsoft/mcp:
   title: Microsoft MCP Server Catalog (microsoft/mcp)
   description: "\U0001F31F - Official MIT-licensed catalog of Microsoft Model Context
     Protocol (MCP) server implementations for secure enterprise data access, cloud
     ops, and tool integration."
+  year: '2026'
+  stars: 3
   ai_summary: Official MIT-licensed catalog of Microsoft Model Context Protocol (MCP)
     server implementations for secure enterprise data access, cloud ops, and tool
     integration.
-  year: '2026'
-  stars: 3
-  status: online
   language: English
   resource_type: Tool
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-25T14:01:49.786286+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - AI
   - Forward Deployed Engineering (FDE)
   - MCP Agent Skills and Grounded Cloud Architecture Tooling
+  tags:
+  - '[EMERGING]'
+  - '[MCP]'
   v1_locations:
   - docs/forward-deployed-engineering.md
   v2_locations:
   - forward-deployed-engineering.md
-  addition_method: manual
-  discovered_at: '2026-12-25T14:01:49.786286+01:00'
-  tags:
-  - '[EMERGING]'
-  - '[MCP]'
+  youtube_mosaic: {}
 https://learn.microsoft.com/en-us/training/support/mcp:
   title: Microsoft Learn MCP Server Documentation
   description: "\U0001F31F - Official reference for connecting AI agents directly
     to live Microsoft Learn search and fetch endpoints to ground architectural recommendations
     in retrieved passages."
+  year: '2026'
+  stars: 3
   ai_summary: Official reference for connecting AI agents directly to live Microsoft
     Learn search and fetch endpoints to ground architectural recommendations in retrieved
     passages.
-  year: '2026'
-  stars: 3
-  status: online
   language: English
   resource_type: Reference
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-25T14:01:49.786307+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - AI
   - Forward Deployed Engineering (FDE)
   - MCP Agent Skills and Grounded Cloud Architecture Tooling
+  tags:
+  - '[EMERGING]'
+  - '[MCP]'
   v1_locations:
   - docs/forward-deployed-engineering.md
   v2_locations:
   - forward-deployed-engineering.md
-  addition_method: manual
-  discovered_at: '2026-12-25T14:01:49.786307+01:00'
-  tags:
-  - '[EMERGING]'
-  - '[MCP]'
+  youtube_mosaic: {}
 https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/overview:
   title: Azure MCP Server Overview
   description: '- Official Microsoft Learn guide to the Azure MCP Server enabling
     AI agents to interact with Azure resources under least-privilege identity controls.'
-  ai_summary: Official Microsoft Learn guide to the Azure MCP Server enabling AI agents
-    to interact with Azure resources under least-privilege identity controls.
   year: '2026'
   stars: 3
-  status: online
+  ai_summary: Official Microsoft Learn guide to the Azure MCP Server enabling AI agents
+    to interact with Azure resources under least-privilege identity controls.
   language: English
   resource_type: Reference
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-25T14:01:49.786326+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - AI
   - Forward Deployed Engineering (FDE)
   - MCP Agent Skills and Grounded Cloud Architecture Tooling
+  tags:
+  - '[EMERGING]'
+  - '[MCP]'
   v1_locations:
   - docs/forward-deployed-engineering.md
   v2_locations:
   - forward-deployed-engineering.md
-  addition_method: manual
-  discovered_at: '2026-12-25T14:01:49.786326+01:00'
-  tags:
-  - '[EMERGING]'
-  - '[MCP]'
+  youtube_mosaic: {}
 https://learn.microsoft.com/en-us/azure/foundry/agents/overview:
   title: Microsoft Foundry Agent Service Overview
   description: "\U0001F31F - Managed control plane for deploying hosted, RBAC-governed
     enterprise agents integrated with Foundry IQ, tools, and telemetry."
-  ai_summary: Managed control plane for deploying hosted, RBAC-governed enterprise
-    agents integrated with Foundry IQ, tools, and telemetry.
   year: '2026'
   stars: 3
-  status: online
+  ai_summary: Managed control plane for deploying hosted, RBAC-governed enterprise
+    agents integrated with Foundry IQ, tools, and telemetry.
   language: English
   resource_type: Reference
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-25T14:01:49.786383+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - AI
   - Forward Deployed Engineering (FDE)
   - MCP Agent Skills and Grounded Cloud Architecture Tooling
+  tags:
+  - '[CLOUD-AI]'
+  - '[EMERGING]'
   v1_locations:
   - docs/forward-deployed-engineering.md
   v2_locations:
   - forward-deployed-engineering.md
-  addition_method: manual
-  discovered_at: '2026-12-25T14:01:49.786383+01:00'
-  tags:
-  - '[CLOUD-AI]'
-  - '[EMERGING]'
+  youtube_mosaic: {}
 https://agentskills.io:
   title: Agent Skills Specification (agentskills.io)
   description: '- Open standard for packaging portable, reusable `SKILL.md` domain
     workflows loaded progressively by coding and field-deployment agents.'
-  ai_summary: Open standard for packaging portable, reusable `SKILL.md` domain workflows
-    loaded progressively by coding and field-deployment agents.
   year: '2026'
   stars: 3
-  status: online
+  ai_summary: Open standard for packaging portable, reusable `SKILL.md` domain workflows
+    loaded progressively by coding and field-deployment agents.
   language: English
   resource_type: Reference
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-25T14:01:49.786419+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - AI
   - Forward Deployed Engineering (FDE)
   - MCP Agent Skills and Grounded Cloud Architecture Tooling
+  tags:
+  - '[EMERGING]'
   v1_locations:
   - docs/forward-deployed-engineering.md
   v2_locations:
   - forward-deployed-engineering.md
-  addition_method: manual
-  discovered_at: '2026-12-25T14:01:49.786419+01:00'
-  tags:
-  - '[EMERGING]'
+  youtube_mosaic: {}
 https://arize.com/docs/phoenix:
   title: Arize Phoenix Documentation
   description: "\U0001F31F - Open-source AI observability, OpenTelemetry tracing,
     and evaluation platform for debugging multi-step tool calls and retrieval drift
     in customer environments."
-  ai_summary: Open-source AI observability, OpenTelemetry tracing, and evaluation
-    platform for debugging multi-step tool calls and retrieval drift in customer environments.
   year: '2026'
   stars: 3
-  status: online
+  ai_summary: Open-source AI observability, OpenTelemetry tracing, and evaluation
+    platform for debugging multi-step tool calls and retrieval drift in customer environments.
   language: English
   resource_type: Reference
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-25T14:01:49.786461+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - AI
   - Forward Deployed Engineering (FDE)
   - Production Evals Guardrails and Observability for Field Agents
+  tags:
+  - '[EMERGING]'
   v1_locations:
   - docs/forward-deployed-engineering.md
   v2_locations:
   - forward-deployed-engineering.md
+  youtube_mosaic: {}
+https://openai.com/careers/forward-deployed-engineer-%28fde%29-sf-san-francisco:
+  title: 'OpenAI Careers: Forward Deployed Engineer (FDE) Role Specification'
+  description: null
+  year: '2026'
+  stars: 4
+  ai_summary: Primary-source role specification from OpenAI illustrating how frontier
+    AI labs define embedded production delivery, enterprise integration ownership,
+    and upstream product feedback loops for Forward Deployed Engineers.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
   addition_method: manual
-  discovered_at: '2026-12-25T14:01:49.786461+01:00'
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: null
+  last_ai_eval: '2026-12-25T14:09:32.275444+01:00'
+  company: null
+  geo_region: null
+  hierarchy:
+  - AI
+  - Forward Deployed Engineering (FDE)
+  - Role Model and Operating Playbooks
   tags:
-  - '[EMERGING]'
+  - '[AI]'
+  - '[CASE STUDY]'
+  - '[ENTERPRISE-STABLE]'
+  - '[FDE]'
+  v1_locations:
+  - docs/forward-deployed-engineering.md
+  v2_locations:
+  - forward-deployed-engineering.md
+  youtube_mosaic: {}

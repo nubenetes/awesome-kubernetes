@@ -135,11 +135,11 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
     2. **Baseline-Mapped Layer**: Verified links mapped into the taxonomy and progressively upgraded during scheduled weekly AI sweeps.
 
     **Verified Inventory & Trust Metrics:**
-    - **V1 Base Archive**: 21,892 total resources indexed since 2018.
-    - **V2 Elite Selection**: 17,696 curated references (80.8% density ratio).
-    - **Verified Online Links**: 13,527 / 17,696 (76.4%)
-    - **Fresh Ecosystem Signal (2025–2026)**: 4,784 recently published or actively maintained resources.
-    - **Deep AI Architectural Summaries**: 12,596 / 17,696 (71.2%) *(+5,100 baseline-mapped entries queued for progressive refresh)*
+    - **V1 Base Archive**: 21,891 total resources indexed since 2018.
+    - **V2 Elite Selection**: 17,695 curated references (80.8% density ratio).
+    - **Verified Online Links**: 13,526 / 17,695 (76.4%)
+    - **Fresh Ecosystem Signal (2025–2026)**: 4,783 recently published or actively maintained resources.
+    - **Deep AI Architectural Summaries**: 12,595 / 17,695 (71.2%) *(+5,100 baseline-mapped entries queued for progressive refresh)*
     - **GitHub Metadata & SPDX Licenses**: 2,172 / 2,266 (95.9%) repositories tracked (1,681 with verified open-source licenses)
     - **CNCF Landscape Projects Tracked**: 64 projects (Graduated, Incubating, Sandbox)
     - **OKF v0.3 & AI Endpoints**: [`/llms.txt`](/llms.txt) · [`/llms-full.txt`](/llms-full.txt) · [`/api/index.json`](/api/index.json) · [`/api/blueprints.json`](/api/blueprints.json)
@@ -5210,7 +5210,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 </div>
 
-1. **FDE Discipline &amp; Upstream Productization Loop ([Wikipedia](https://en.wikipedia.org/wiki/Forward_deployed_engineer), [DoiT](https://www.doit.com/blog/forward-deployed-engineer), [OpenAI FDE Spec](https://openai.com/careers/forward-deployed-engineer-(fde)-sf-san-francisco/))**
+1. **FDE Discipline &amp; Upstream Productization Loop ([Wikipedia](https://en.wikipedia.org/wiki/Forward_deployed_engineer), [DoiT](https://www.doit.com/blog/forward-deployed-engineer), [OpenAI FDE Spec](https://openai.com/careers/forward-deployed-engineer-%28fde%29-sf-san-francisco/))**
     - Unlike pre-sales SAs or one-off consultants, FDEs run a 4-stage loop (`Embed & Scope → Customize & Integrate → Ship & Prove → Productize Upstream`) so field friction strengthens the core platform for the next customer.
 2. **Applied OSS Workbench — [`roie9876/azure-fde`](https://github.com/roie9876/azure-fde) (`MIT`, Active Dec 2026)**
     - Combines **13 design skills**, **8 MCP tools** (`6` FDE MCP + `2` **[Microsoft Learn MCP](https://learn.microsoft.com/en-us/training/support/mcp)**), **[Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry/agents/overview)**, **Azure Retail Prices**, AWS comparisons, and editable Draw.io diagrams, plus an `Entra ID` + **Foundry IQ** Enterprise pilot.
@@ -5290,7 +5290,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 Every technical label across Nubenetes, sized by how many resources carry it. Click any label to open it on the [Technical Tags](/tags/) page.
 
 <div class="v2-tag-heatmap">
-<a class="v2-heat-tag v2-heat-3" href="/tags/#ai" title="58 resources">AI<span class="v2-heat-n">58</span></a>
+<a class="v2-heat-tag v2-heat-3" href="/tags/#ai" title="59 resources">AI<span class="v2-heat-n">59</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#ai-agents" title="85 resources">Ai-Agents<span class="v2-heat-n">85</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#ai-driven-defense" title="3 resources">Ai-Driven-Defense<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#ai-factory" title="6 resources">Ai-Factory<span class="v2-heat-n">6</span></a>
@@ -5310,7 +5310,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-2" href="/tags/#azure" title="27 resources">Azure<span class="v2-heat-n">27</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#benchmark" title="5 resources">Benchmark<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#benchmarking" title="4 resources">Benchmarking<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-4" href="/tags/#case-study" title="180 resources">Case Study<span class="v2-heat-n">180</span></a>
+<a class="v2-heat-tag v2-heat-4" href="/tags/#case-study" title="181 resources">Case Study<span class="v2-heat-n">181</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#case-study-2" title="4 resources">Case-Study<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#ci-cd" title="6 resources">Ci-Cd<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#cicd" title="5 resources">Cicd<span class="v2-heat-n">5</span></a>
@@ -5334,9 +5334,9 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-2" href="/tags/#edge-ai" title="9 resources">Edge-Ai<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#edge-computing" title="5 resources">Edge-Computing<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#embeddings" title="4 resources">Embeddings<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-5" href="/tags/#emerging" title="971 resources">Emerging<span class="v2-heat-n">971</span></a>
+<a class="v2-heat-tag v2-heat-5" href="/tags/#emerging" title="970 resources">Emerging<span class="v2-heat-n">970</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#enterprise-ai" title="4 resources">Enterprise-Ai<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-5" href="/tags/#enterprise-stable" title="1373 resources">Enterprise-Stable<span class="v2-heat-n">1373</span></a>
+<a class="v2-heat-tag v2-heat-5" href="/tags/#enterprise-stable" title="1374 resources">Enterprise-Stable<span class="v2-heat-n">1374</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#etcd" title="3 resources">Etcd<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#evaluation" title="10 resources">Evaluation<span class="v2-heat-n">10</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#fde" title="11 resources">FDE<span class="v2-heat-n">11</span></a>

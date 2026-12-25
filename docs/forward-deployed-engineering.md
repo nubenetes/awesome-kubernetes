@@ -25,7 +25,7 @@ A **forward deployed engineer (FDE)** — also called a forward-deployed softwar
 
 ## Role Model and Operating Playbooks
 
-- **(2026)** [OpenAI Careers: Forward Deployed Engineer (FDE) Role Specification](https://openai.com/careers/forward-deployed-engineer-(fde)-sf-san-francisco/) 🌟 - Primary-source industry job specification illustrating how frontier AI labs define embedded production delivery, customer architecture ownership, and upstream feedback loops.
+- **(2026)** [OpenAI Careers: Forward Deployed Engineer (FDE) Role Specification](https://openai.com/careers/forward-deployed-engineer-%28fde%29-sf-san-francisco/) 🌟 - Primary-source industry job specification illustrating how frontier AI labs define embedded production delivery, customer architecture ownership, and upstream feedback loops.
 - **(2026)** [Forward Deployed Engineer Playbooks (rpraharaj/forward-deployed-engineer)](https://github.com/rpraharaj/forward-deployed-engineer) 🌟 - MIT-licensed open-source agent playbooks covering onboarding to unfamiliar enterprise codebases, designing production integrations, enforcing action safety, and handing off deployments with verifiable evidence.
 - **(2026)** [Anthropic: Building Effective Agents](https://www.anthropic.com/research/building-effective-agents) 🌟 - Foundational architectural guide to composable agent workflows (chaining, routing, orchestrator-workers, evaluator-optimizer) that FDEs adapt for deterministic enterprise constraints.
 - **(2026)** [Anthropic: Effective Context Engineering for AI Agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents) 🌟 - Core guidance on curating bounded, high-signal context across long-running tool-using agents in messy production environments.

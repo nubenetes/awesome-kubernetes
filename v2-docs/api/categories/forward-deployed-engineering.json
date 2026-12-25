@@ -48,6 +48,22 @@
       "summary": "Practical cloud-engineering breakdown explaining how Forward Deployed Engineers differ from solutions architects, consultants, and core product engineers when embedded inside customer production cloud and AI environments."
     },
     {
+      "title": "OpenAI Careers: Forward Deployed Engineer (FDE) Role Specification",
+      "url": "https://openai.com/careers/forward-deployed-engineer-%28fde%29-sf-san-francisco",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI]",
+        "[CASE STUDY]",
+        "[ENTERPRISE-STABLE]",
+        "[FDE]"
+      ],
+      "summary": "Primary-source role specification from OpenAI illustrating how frontier AI labs define embedded production delivery, enterprise integration ownership, and upstream product feedback loops for Forward Deployed Engineers."
+    },
+    {
       "title": "Wikipedia: Forward Deployed Engineer",
       "url": "https://en.wikipedia.org/wiki/Forward_deployed_engineer",
       "year": "2026",
@@ -213,20 +229,6 @@
         "[MCP]"
       ],
       "summary": "Official MIT-licensed catalog of Microsoft Model Context Protocol (MCP) server implementations for secure enterprise data access, cloud ops, and tool integration."
-    },
-    {
-      "title": "OpenAI Careers: Forward Deployed Engineer (FDE) Role Specification",
-      "url": "https://openai.com/careers/forward-deployed-engineer-(fde",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]",
-        "[FDE]"
-      ],
-      "summary": "sf-san-francisco/) 🌟 - Primary-source industry job specification illustrating how frontier AI labs define embedded production delivery, customer architecture ownership, and upstream feedback loops."
     },
     {
       "title": "Promptfoo Official Documentation",
