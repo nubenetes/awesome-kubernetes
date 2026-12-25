@@ -1,0 +1,271 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">Microsoft On-Premises Volume-Discount Removal (March 1, 2027) — FinOps and Cloud TCO Playbook</title>
+  <desc id="desc">Original dark-slate Nubenetes visual architecture blueprint illustrating Microsoft's December 4, 2026 announcement eliminating volume pricing tiers (Levels B-D) for on-premises software effective March 1, 2027 (Gartner estimate +18% to +61%), the 3-wave 2025-2027 pricing consolidation sequence, five strategic FinOps actions including CSP comparison and vendor lock-in reduction, the cloud lift-and-shift TCO reality check, and strategic FinOps governance with FOCUS and OpenCost.</desc>
+  <defs>
+    <style>
+      .font { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .h1 { font-size: 20.6px; font-weight: 800; fill: #F8FAFC; }
+      .sub { font-size: 11.8px; font-weight: 500; fill: #94A3B8; }
+      .sec-title { font-size: 13.4px; font-weight: 800; fill: #F1F5F9; letter-spacing: 0.35px; }
+      .box-title { font-size: 12.6px; font-weight: 800; fill: #F8FAFC; }
+      .box-sub { font-size: 10.4px; font-weight: 700; }
+      .body { font-size: 10.7px; font-weight: 500; fill: #CBD5E1; }
+      .body-sm { font-size: 10.3px; font-weight: 500; fill: #CBD5E1; }
+      .muted { font-size: 9.9px; font-weight: 500; fill: #94A3B8; }
+      .pill { font-size: 9.8px; font-weight: 800; letter-spacing: 0.45px; }
+      .metric { font-size: 10.6px; font-weight: 700; }
+      .code { font-size: 10px; font-weight: 600; fill: #E2E8F0; }
+    </style>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1E293B"/>
+    </pattern>
+    <linearGradient id="hdr-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#271429"/>
+      <stop offset="55%" stop-color="#11192E"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F59E0B"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1600" height="1120" fill="#090E1A" rx="16"/>
+  <rect width="1600" height="1120" fill="url(#dots)" rx="16" opacity="0.65"/>
+
+  <!-- Header Banner (y=18..94) -->
+  <rect x="28" y="18" width="1544" height="76" rx="12" fill="url(#hdr-bg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="30" width="106" height="52" rx="10" fill="#2E1122" stroke="#F43F5E" stroke-width="1.5"/>
+  <text x="97" y="53" text-anchor="middle" class="font" font-size="13" font-weight="900" fill="#FDA4AF">FINOPS</text>
+  <text x="97" y="71" text-anchor="middle" class="font" font-size="11" font-weight="800" fill="#FDE68A">MAR 2027</text>
+  <text x="166" y="51" class="font h1">Microsoft On-Premises Volume-Discount Removal (Mar 1, 2027) — FinOps &amp; Cloud TCO Playbook</text>
+  <text x="166" y="75" class="font sub">Dec 4, 2026 Announcement · Levels B–D Collapsed to Single List Price · Gartner Est. +18% to +61% · 5 FinOps Actions &amp; Cloud TCO Reality Check</text>
+  <rect x="1198" y="36" width="358" height="40" rx="10" fill="#132238" stroke="#34D399" stroke-width="1.4"/>
+  <text x="1377" y="60" text-anchor="middle" class="font pill" fill="#6EE7B7">EA · SCE · MPSA · OV/OVS · CSP EXEMPT · FINOPS</text>
+
+  <!-- ==================== BAND 1: 3-WAVE TIMELINE (y=108..276) ==================== -->
+  <rect x="28" y="108" width="1544" height="168" rx="12" fill="#0F172A" fill-opacity="0.96" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="116" width="1512" height="26" rx="6" fill="#132238"/>
+  <text x="58" y="133" class="font sec-title" fill="#BAE6FD">1. The 3-Wave Microsoft Pricing Consolidation Sequence (Nov 2025 → Mar 2027)</text>
+  <text x="1542" y="133" text-anchor="end" class="font muted" fill="#94A3B8">Systematic elimination of automatic volume tiers &amp; list-price baseline expansion</text>
+
+  <!-- Wave 1 -->
+  <rect x="44" y="150" width="360" height="116" rx="10" fill="#0B2235" stroke="#38BDF8" stroke-width="1.5"/>
+  <rect x="58" y="160" width="84" height="19" rx="5" fill="#0284C7"/>
+  <text x="100" y="173" text-anchor="middle" class="font pill" fill="#FFFFFF">WAVE 1</text>
+  <text x="152" y="174" class="font box-title" fill="#E0F2FE">Nov 1, 2025 · Online</text>
+  <text x="58" y="196" class="font body">Eliminated <tspan font-weight="700" fill="#F8FAFC">Levels B–D → Level A</tspan> discounts</text>
+  <text x="58" y="213" class="font body">on EA, MPSA &amp; OSPA Online Services</text>
+  <text x="58" y="230" class="font body">(M365, Dynamics 365, Power Platform)</text>
+  <text x="58" y="253" class="font metric" fill="#7DD3FC">Impact: ~6%–12% historical tier discount lost</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="406" y1="208" x2="425" y2="208" stroke="#38BDF8" stroke-width="2" marker-end="url(#arr-cyan)"/>
+
+  <!-- Wave 2 -->
+  <rect x="428" y="150" width="360" height="116" rx="10" fill="#261B0E" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="442" y="160" width="84" height="19" rx="5" fill="#D97706"/>
+  <text x="484" y="173" text-anchor="middle" class="font pill" fill="#FFFFFF">WAVE 2</text>
+  <text x="536" y="174" class="font box-title" fill="#FEF3C7">Jul 1, 2026 · M365</text>
+  <text x="442" y="196" class="font body">Global commercial M365 suite increases</text>
+  <text x="442" y="213" class="font body">E3: <tspan font-weight="700" fill="#FDE68A">$36→$39 (+8.3%)</tspan> · E5: <tspan font-weight="700" fill="#FDE68A">$57→$60 (+5.3%)</tspan></text>
+  <text x="442" y="230" class="font body">O365 E3: +13% · Frontline F1/F3: +25%–33%</text>
+  <text x="442" y="253" class="font metric" fill="#FCD34D">Compounds Wave 1: ~15%–23% cumulative jump</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="790" y1="208" x2="809" y2="208" stroke="#F59E0B" stroke-width="2" marker-end="url(#arr-amber)"/>
+
+  <!-- Wave 3 -->
+  <rect x="812" y="150" width="360" height="116" rx="10" fill="#2B111E" stroke="#F43F5E" stroke-width="1.8"/>
+  <rect x="826" y="160" width="84" height="19" rx="5" fill="#E11D48"/>
+  <text x="868" y="173" text-anchor="middle" class="font pill" fill="#FFFFFF">WAVE 3</text>
+  <text x="920" y="174" class="font box-title" fill="#FFE4E6">Mar 1, 2027 · On-Prem</text>
+  <text x="826" y="196" class="font body">Removes <tspan font-weight="700" fill="#F8FAFC">Levels B–D</tspan> for on-prem software</text>
+  <text x="826" y="213" class="font body"><tspan font-weight="700" fill="#FDA4AF">EA / SCE, MPSA, Select Plus, OV / OVS</tspan></text>
+  <text x="826" y="230" class="font body">Announced Dec 4, 2026 (single start price)</text>
+  <text x="826" y="253" class="font metric" fill="#FDA4AF">Gartner est.: +18% to +61% baseline increase</text>
+
+  <!-- Divider before Contract Shield -->
+  <line x1="1184" y1="158" x2="1184" y2="258" stroke="#334155" stroke-width="1.5" stroke-dasharray="4,4"/>
+
+  <!-- Contract Shield & CSP Card -->
+  <rect x="1196" y="150" width="360" height="116" rx="10" fill="#0B2620" stroke="#34D399" stroke-width="1.6"/>
+  <rect x="1210" y="160" width="128" height="19" rx="5" fill="#059669"/>
+  <text x="1274" y="173" text-anchor="middle" class="font pill" fill="#FFFFFF">CONTRACT SHIELD</text>
+  <text x="1348" y="174" class="font box-title" fill="#D1FAE5">&amp; CSP Scope</text>
+  <text x="1210" y="196" class="font body">• Active agreements keep agreed price sheet</text>
+  <text x="1210" y="213" class="font body">• Applies on <tspan font-weight="700" fill="#F8FAFC">renewals, new deals &amp; new SKUs</tspan></text>
+  <text x="1210" y="230" class="font body">• <tspan font-weight="700" fill="#6EE7B7">CSP excluded</tspan> from this volume-tier cut</text>
+  <text x="1210" y="253" class="font metric" fill="#6EE7B7">Window: plan 12–18 mo ahead of renewal date</text>
+
+  <!-- ==================== BAND 2: FIVE FINOPS ACTIONS (y=290..540) ==================== -->
+  <rect x="28" y="290" width="1544" height="250" rx="12" fill="#0F172A" fill-opacity="0.96" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="298" width="1512" height="26" rx="6" fill="#132238"/>
+  <text x="58" y="315" class="font sec-title" fill="#BAE6FD">2. Five Strategic FinOps Actions Ahead of March 1, 2027</text>
+  <text x="1542" y="315" text-anchor="end" class="font muted" fill="#94A3B8">Move from reactive renewals to proactive licensing, channel &amp; architecture governance</text>
+
+  <!-- Action 1 -->
+  <rect x="44" y="332" width="288" height="194" rx="10" fill="#111C2D" stroke="#38BDF8" stroke-width="1.4"/>
+  <rect x="58" y="344" width="60" height="20" rx="5" fill="#0284C7"/>
+  <text x="88" y="358" text-anchor="middle" class="font pill" fill="#FFFFFF">STEP 01</text>
+  <text x="58" y="384" class="font box-title" fill="#E0F2FE">Audit Contract &amp;</text>
+  <text x="58" y="401" class="font box-title" fill="#E0F2FE">Renewal Dates</text>
+  <text x="58" y="426" class="font body-sm">• Inventory every EA / SCE / MPSA</text>
+  <text x="58" y="443" class="font body-sm">  and OV/OVS expiration date</text>
+  <text x="58" y="462" class="font body-sm">• Flag True-Up &amp; SA renewal locks</text>
+  <text x="58" y="479" class="font body-sm">• Isolate SKUs not on price sheet</text>
+  <rect x="58" y="494" width="260" height="20" rx="4" fill="#0E2942"/>
+  <text x="66" y="508" class="mono code" fill="#7DD3FC">Runway: T-18 to T-6 mo pre-renewal</text>
+
+  <!-- Action 2 -->
+  <rect x="350" y="332" width="288" height="194" rx="10" fill="#111C2D" stroke="#818CF8" stroke-width="1.4"/>
+  <rect x="364" y="344" width="60" height="20" rx="5" fill="#4F46E5"/>
+  <text x="394" y="358" text-anchor="middle" class="font pill" fill="#FFFFFF">STEP 02</text>
+  <text x="364" y="384" class="font box-title" fill="#E0E7FF">Evaluate Pre-Mar 2027</text>
+  <text x="364" y="401" class="font box-title" fill="#E0E7FF">Validated Pre-Purchase</text>
+  <text x="364" y="426" class="font body-sm">• Lock existing tier pricing only for</text>
+  <text x="364" y="443" class="font body-sm">  confirmed multi-year capacity</text>
+  <text x="364" y="462" class="font body-sm">• Model NPV vs. Mar 2027 baseline</text>
+  <text x="364" y="479" class="font body-sm">• <tspan font-weight="700" fill="#FDA4AF">Never buy speculative shelfware</tspan></text>
+  <rect x="364" y="494" width="260" height="20" rx="4" fill="#23244D"/>
+  <text x="372" y="508" class="mono code" fill="#C7D2FE">Gate: 100% mapped workload owners</text>
+
+  <!-- Action 3 -->
+  <rect x="656" y="332" width="288" height="194" rx="10" fill="#111C2D" stroke="#34D399" stroke-width="1.4"/>
+  <rect x="670" y="344" width="60" height="20" rx="5" fill="#059669"/>
+  <text x="700" y="358" text-anchor="middle" class="font pill" fill="#FFFFFF">STEP 03</text>
+  <text x="670" y="384" class="font box-title" fill="#D1FAE5">Benchmark CSP &amp;</text>
+  <text x="670" y="401" class="font box-title" fill="#D1FAE5">Hybrid Channels</text>
+  <text x="670" y="426" class="font body-sm">• Compare <tspan font-weight="700" fill="#6EE7B7">CSP software</tspan> (exempt</text>
+  <text x="670" y="443" class="font body-sm">  from this EA/MPSA tier cut)</text>
+  <text x="670" y="462" class="font body-sm">• Check Azure Hybrid Benefit (AHB)</text>
+  <text x="670" y="479" class="font body-sm">• Weigh support SLAs &amp; price locks</text>
+  <rect x="670" y="494" width="260" height="20" rx="4" fill="#0F3B31"/>
+  <text x="678" y="508" class="mono code" fill="#A7F3D0">Channel: CSP vs. EA + SA + AHB</text>
+
+  <!-- Action 4 -->
+  <rect x="962" y="332" width="288" height="194" rx="10" fill="#111C2D" stroke="#F59E0B" stroke-width="1.4"/>
+  <rect x="976" y="344" width="60" height="20" rx="5" fill="#D97706"/>
+  <text x="1006" y="358" text-anchor="middle" class="font pill" fill="#FFFFFF">STEP 04</text>
+  <text x="976" y="384" class="font box-title" fill="#FEF3C7">Recalculate 3–5 Yr</text>
+  <text x="976" y="401" class="font box-title" fill="#FEF3C7">Full-Stack TCO (€)</text>
+  <text x="976" y="426" class="font body-sm">• Compare Status Quo vs. Cloud IaaS</text>
+  <text x="976" y="443" class="font body-sm">  vs. Cloud-Native Refactor</text>
+  <text x="976" y="462" class="font body-sm">• Include egress, disks, IOPS &amp; ops</text>
+  <text x="976" y="479" class="font body-sm">• Stress-test <tspan font-weight="700" fill="#FDE68A">+18% / +40% / +61%</tspan></text>
+  <rect x="976" y="494" width="260" height="20" rx="4" fill="#3B270F"/>
+  <text x="984" y="508" class="mono code" fill="#FDE68A">Metric: 36-mo NPV normalized in €</text>
+
+  <!-- Action 5 -->
+  <rect x="1268" y="332" width="288" height="194" rx="10" fill="#111C2D" stroke="#A78BFA" stroke-width="1.4"/>
+  <rect x="1282" y="344" width="60" height="20" rx="5" fill="#7C3AED"/>
+  <text x="1312" y="358" text-anchor="middle" class="font pill" fill="#FFFFFF">STEP 05</text>
+  <text x="1282" y="384" class="font box-title" fill="#EDE9FE">Reduce Single-Vendor</text>
+  <text x="1282" y="401" class="font box-title" fill="#EDE9FE">Architectural Lock-In</text>
+  <text x="1282" y="426" class="font body-sm">• Linux + Kubernetes (OpenShift,</text>
+  <text x="1282" y="443" class="font body-sm">  Harvester RKE2, or Talos)</text>
+  <text x="1282" y="462" class="font body-sm">• .NET 8/9+ on Linux containers</text>
+  <text x="1282" y="479" class="font body-sm">• SQL Server → <tspan font-weight="700" fill="#C4B5FD">PostgreSQL / CNPG</tspan></text>
+  <rect x="1282" y="494" width="260" height="20" rx="4" fill="#2A1C47"/>
+  <text x="1290" y="508" class="mono code" fill="#DDD6FE">Leverage: OIDC · CNCF · Open Source</text>
+
+  <!-- ==================== BAND 3: CLOUD TCO REALITY CHECK (y=554..844) ==================== -->
+  <rect x="28" y="554" width="1544" height="290" rx="12" fill="#0F172A" fill-opacity="0.96" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="562" width="1512" height="26" rx="6" fill="#132238"/>
+  <text x="58" y="579" class="font sec-title" fill="#BAE6FD">3. Cloud Migration TCO Reality Check: Why Lift-and-Shift Rarely Cuts Cost</text>
+  <text x="1542" y="579" text-anchor="end" class="font muted" fill="#94A3B8">A vendor price hike triggers a TCO review — not an automatic cloud migration</text>
+
+  <!-- Left Panel: Lift-and-Shift Cost Trap -->
+  <rect x="44" y="598" width="746" height="232" rx="10" fill="#26131C" stroke="#F43F5E" stroke-width="1.6"/>
+  <rect x="60" y="610" width="142" height="20" rx="5" fill="#E11D48"/>
+  <text x="131" y="624" text-anchor="middle" class="font pill" fill="#FFFFFF">COST TRAP WARNING</text>
+  <text x="214" y="625" class="font box-title" fill="#FFE4E6">The Blind Lift-and-Shift Cost Trap</text>
+
+  <text x="60" y="654" class="font body">Moving the <tspan font-weight="700" fill="#F8FAFC">same Windows/SQL apps, same 24/7 VM sizing &amp; same user count</tspan> straight</text>
+  <text x="60" y="672" class="font body">to public cloud IaaS frequently costs <tspan font-weight="700" fill="#FDA4AF">1.3x–2.0x MORE</tspan> than modernized on-premises:</text>
+
+  <!-- Visual Mini-Bars inside Left Panel -->
+  <rect x="60" y="688" width="714" height="84" rx="8" fill="#190E16" stroke="#4C1D32" stroke-width="1.1"/>
+  <text x="76" y="710" class="font body-sm" fill="#FDE68A">• <tspan font-weight="700">Unrightsized 24/7 Compute:</tspan> peak-sized on-prem VMs billed continuously at on-demand rates</text>
+  <text x="76" y="729" class="font body-sm" fill="#CBD5E1">• <tspan font-weight="700" fill="#F8FAFC">Hidden Cloud Taxes:</tspan> Premium SSD/IOPS, NAT Gateway, cross-AZ &amp; egress bandwidth, SaaS OTel ingest</text>
+  <text x="76" y="748" class="font body-sm" fill="#CBD5E1">• <tspan font-weight="700" fill="#F8FAFC">Lost Hybrid Benefit:</tspan> dropping Software Assurance cancels AHB — paying Windows/SQL twice</text>
+  <text x="76" y="764" class="font body-sm" fill="#FDA4AF">• <tspan font-weight="700">Double-Run Period:</tspan> 6–18 months of parallel datacenter + cloud migration bills</text>
+
+  <rect x="60" y="784" width="714" height="32" rx="6" fill="#3B1221" stroke="#F43F5E" stroke-width="1"/>
+  <text x="417" y="804" text-anchor="middle" class="font metric" fill="#FFE4E6">Rule: Validate every migration with real 36-mo economics — never react solely to a license headline</text>
+
+  <!-- Right Panel: Evidence-Based Decision Paths -->
+  <rect x="810" y="598" width="746" height="232" rx="10" fill="#0C2126" stroke="#34D399" stroke-width="1.6"/>
+  <rect x="826" y="610" width="152" height="20" rx="5" fill="#059669"/>
+  <text x="902" y="624" text-anchor="middle" class="font pill" fill="#FFFFFF">36-MONTH NPV PATHS</text>
+  <text x="990" y="625" class="font box-title" fill="#D1FAE5">Evidence-Based FinOps Decision Paths</text>
+
+  <!-- Path A -->
+  <rect x="826" y="642" width="714" height="52" rx="8" fill="#0F2C33" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="842" y="663" class="font box-title" fill="#7DD3FC">Path A · Optimize On-Prem + CSP / Validated Pre-Buy</text>
+  <text x="1524" y="663" text-anchor="end" class="font pill" fill="#BAE6FD">BEST: STABLE 24/7</text>
+  <text x="842" y="682" class="font body-sm">Lowest 3–5 yr TCO for dense, low-elasticity Windows/SQL estates with existing hardware &amp; power runway.</text>
+
+  <!-- Path B -->
+  <rect x="826" y="704" width="714" height="52" rx="8" fill="#1C2338" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="842" y="725" class="font box-title" fill="#FDE68A">Path B · Rightsize + Azure Hybrid Benefit + 3-Yr Commitments</text>
+  <text x="1524" y="725" text-anchor="end" class="font pill" fill="#FDE68A">BEST: ELASTIC APPS</text>
+  <text x="842" y="744" class="font body-sm">Viable only with &gt;=40% VM rightsizing / auto-shutdown, active SA for AHB &amp; 3-yr Savings Plans / RIs.</text>
+
+  <!-- Path C -->
+  <rect x="826" y="766" width="714" height="52" rx="8" fill="#0B2E24" stroke="#34D399" stroke-width="1.3"/>
+  <text x="842" y="787" class="font box-title" fill="#6EE7B7">Path C · Re-Platform to Linux, Kubernetes &amp; Open Source</text>
+  <text x="1524" y="787" text-anchor="end" class="font pill" fill="#6EE7B7">-30% TO -55% LICENSES</text>
+  <text x="842" y="806" class="font body-sm">Structural vendor-lock-in exit: .NET on Linux, PostgreSQL (CloudNativePG / Managed) &amp; CNCF stacks.</text>
+
+  <!-- ==================== BAND 4: STRATEGIC FINOPS MATURITY (y=858..1068) ==================== -->
+  <rect x="28" y="858" width="1544" height="210" rx="12" fill="#0F172A" fill-opacity="0.96" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="866" width="1512" height="26" rx="6" fill="#132238"/>
+  <text x="58" y="883" class="font sec-title" fill="#BAE6FD">4. Strategic FinOps Maturity: From Consumption Tuning to Licensing &amp; Billing Resilience</text>
+  <text x="1542" y="883" text-anchor="end" class="font muted" fill="#34D399">FinOps = Engineering unit economics + anticipating vendor licensing rules</text>
+
+  <!-- Card 4.1 -->
+  <rect x="44" y="902" width="366" height="154" rx="10" fill="#111C2D" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="58" y="928" class="font box-title" fill="#E0F2FE">Beyond Consumption FinOps</text>
+  <text x="58" y="945" class="font box-sub" fill="#7DD3FC">Rate Cards &amp; Licensing Governance</text>
+  <text x="58" y="970" class="font body-sm">• FinOps is not only HPA, Karpenter &amp; Spot</text>
+  <text x="58" y="989" class="font body-sm">• Track Licensing &amp; SaaS Capability formally</text>
+  <text x="58" y="1008" class="font body-sm">• Monitor vendor terms, SKUs &amp; price notices</text>
+  <text x="58" y="1038" class="mono code" fill="#7DD3FC">FinOps Foundation · Licensing &amp; SaaS</text>
+
+  <!-- Card 4.2 -->
+  <rect x="426" y="902" width="366" height="154" rx="10" fill="#111C2D" stroke="#34D399" stroke-width="1.4"/>
+  <text x="440" y="928" class="font box-title" fill="#D1FAE5">Open Billing &amp; Unit Cost</text>
+  <text x="440" y="945" class="font box-sub" fill="#6EE7B7">FOCUS Schema + CNCF OpenCost</text>
+  <text x="440" y="970" class="font body-sm">• Normalize cloud, SaaS &amp; on-prem licenses</text>
+  <text x="440" y="989" class="font body-sm">• Amortize EA / CSP / hardware into € / app</text>
+  <text x="440" y="1008" class="font body-sm">• Measure € / user, € / API call, € / core</text>
+  <text x="440" y="1038" class="mono code" fill="#6EE7B7">focus.finops.org · opencost.io</text>
+
+  <!-- Card 4.3 -->
+  <rect x="808" y="902" width="366" height="154" rx="10" fill="#1E152E" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="822" y="928" class="font box-title" fill="#FEF3C7">Dual 2027 Shock Roadmap</text>
+  <text x="822" y="945" class="font box-sub" fill="#FCD34D">Microsoft + VMware Convergence</text>
+  <text x="822" y="970" class="font body-sm">• <tspan font-weight="700" fill="#FDA4AF">Mar 1, 2027:</tspan> MS on-prem tier removal</text>
+  <text x="822" y="989" class="font body-sm">• <tspan font-weight="700" fill="#FDE68A">Oct 11, 2027:</tspan> VMware vSphere 8 EOGS</text>
+  <text x="822" y="1008" class="font body-sm">• Combine into one hypervisor + OS + DB plan</text>
+  <text x="822" y="1038" class="mono code" fill="#FDE68A">Unified 24-month exit &amp; renewal plan</text>
+
+  <!-- Card 4.4 -->
+  <rect x="1190" y="902" width="366" height="154" rx="10" fill="#111C2D" stroke="#A78BFA" stroke-width="1.4"/>
+  <text x="1204" y="928" class="font box-title" fill="#EDE9FE">Mandatory FinOps TCO Gate</text>
+  <text x="1204" y="945" class="font box-sub" fill="#C4B5FD">Architecture Review Board Control</text>
+  <text x="1204" y="970" class="font body-sm">• Require signed 36-mo NPV in EUR (€)</text>
+  <text x="1204" y="989" class="font body-sm">• Include +18% / +40% / +61% sensitivity</text>
+  <text x="1204" y="1008" class="font body-sm">• Update model once official 2027 SKUs ship</text>
+  <text x="1204" y="1038" class="mono code" fill="#C4B5FD">Zero unmodeled renewals or migrations</text>
+
+  <!-- Footer Strip (y=1078..1106) -->
+  <rect x="28" y="1078" width="1544" height="28" rx="7" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="46" y="1096" class="font muted" fill="#94A3B8">Nubenetes Visual Architecture Blueprint · <tspan fill="#6EE7B7" font-weight="700">nubenetes.com/finops/</tspan></text>
+  <text x="1554" y="1096" text-anchor="end" class="font muted" fill="#94A3B8">Vendor-Neutral Strategic FinOps &amp; Licensing Playbook · Official Microsoft &amp; FinOps Foundation Documentation · All Figures Noted When Estimated</text>
+</svg>
