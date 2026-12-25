@@ -2,7 +2,7 @@
   "okf_version": "0.3",
   "portal": "Nubenetes V2 Visual Architecture Blueprints",
   "gallery_url": "https://nubenetes.com/blueprints/",
-  "count": 85,
+  "count": 86,
   "blueprints": [
     {
       "id": "bp-01",
@@ -2407,6 +2407,31 @@
         "Security & Governance"
       ],
       "summary": "A forward deployed engineer (FDE) embeds directly with a client to scope, customize, integrate, and ship a product into production — closing the gap between raw capabilities and messy enterprise environments while feeding lessons back upstream. Pair the..."
+    },
+    {
+      "id": "bp-86",
+      "title": "Human-in-the-Loop PR Review With GitHub Copilot CLI: Agents Review First, Humans Verify Last",
+      "anchor": "human-in-the-loop-pr-review-with-github-copilot-cli-agents-review-first-humans-verify-last",
+      "home_url": "https://nubenetes.com/#human-in-the-loop-pr-review-with-github-copilot-cli-agents-review-first-humans-verify-last",
+      "track_number": 7,
+      "track_title": "AI-Era Delivery, Methodologies and Engineering Roles",
+      "is_flagship_open": false,
+      "badge": "GitHub Copilot CLI · Human-in-the-Loop PR Review · Local Checkout Verify · Rulesets & CODEOWNERS · Microsoft Learn (~40 min)",
+      "primary_svg": "/images/nubenetes_github_copilot_cli_pr_review_human_in_the_loop.svg",
+      "svg_urls": [
+        "/images/nubenetes_github_copilot_cli_pr_review_human_in_the_loop.svg"
+      ],
+      "svg_count": 1,
+      "deep_dive_url": "/git/#architectural-blueprint-human-in-the-loop-pr-review-with-github-copilot-cli-agents-review-first-humans-verify-last",
+      "repo_urls": [],
+      "video_urls": [],
+      "clouds": [
+        "Kubernetes & CNCF"
+      ],
+      "roles": [
+        "AI & MLOps"
+      ],
+      "summary": "Clear accumulating PR queues directly from the terminal with GitHub Copilot CLI: let the agent perform the first-pass diff review against .github/copilot-instructions.md and AGENTS.md, mount the PR branch locally (gh pr checkout <N>), verify the live..."
     }
   ]
 }
