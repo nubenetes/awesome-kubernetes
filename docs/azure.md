@@ -602,6 +602,15 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 - [azure.github.io/AppService: General availability of Diagnostics tools for App Service on Linux Node.js apps](https://azure.github.io/AppService/2024/01/05/Diagnose-Tools-for-NodeJs-Linux-apps.html)
 
 ## Azure Application Gateway
+
+<center markdown="1">
+
+[![Azure Application Gateway for Containers (AGC) on AKS: Managed Gateway API Data Plane vs. AGIC and In-Cluster Proxies by Nubenetes](/images/nubenetes_azure_agc_aks_gateway_api.svg)](/images/nubenetes_azure_agc_aks_gateway_api.svg)
+
+</center>
+
+> **Architectural Blueprint ([V2 Azure AGC on AKS Hub](/kubernetes-networking/#architectural-blueprint-azure-application-gateway-for-containers-agc-on-aks-managed-gateway-api-data-plane-vs-agic-and-in-cluster-proxies) · [Microsoft Learn AGC Overview](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/overview) · [BYO Deployment Quickstart](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/quickstart-create-application-gateway-for-containers-byo-deployment)):** Comparing **[Azure Application Gateway for Containers (AGC)](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/overview)** (fully managed external Gateway API data plane over a delegated subnet with near real-time `ALB Controller` → `<unique-id>.alb.azure.com` updates) against legacy **[AGIC](https://learn.microsoft.com/en-us/azure/application-gateway/ingress-controller-overview)** ARM rewrites and cloud-agnostic in-cluster proxies (**[Envoy Gateway](https://gateway.envoyproxy.io/docs/)**, **[Istio](https://istio.io/latest/docs/tasks/traffic-management/ingress/gateway-api/)**).
+
   - [Application Gateway for Containers: Istio Integration](https://blog.cloudtrooper.net/2025/11/21/application-gateway-for-containers-istio-integration) - *(Related to istio topic)*
   - [Application Gateway for Containers with AKS Overlay Networking and VNet Flow Logs](https://blog.cloudtrooper.net/2025/04/02/application-gateway-for-containers-a-not-so-gentle-intro-4) - *(Related to kubernetes-networking topic)*
   - [Introduction to Azure Application Gateway for Containers (AGC)](https://blog.cloudtrooper.net/2025/02/28/application-gateway-for-containers-a-not-so-gentle-intro-1) - A detailed introduction to Azure Application Gateway for Containers (AGC), a reverse proxy solution for Kubernetes workloads. This post covers its architecture, components, and how it differs from the previous Application Gateway Ingress Controller (AGIC), focusing on benefits like external deployment to conserve cluster resources and faster reconfiguration times.

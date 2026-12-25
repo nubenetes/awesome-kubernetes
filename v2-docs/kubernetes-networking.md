@@ -15,7 +15,7 @@ search:
 # Kubernetes Networking
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Networking &amp; Service Mesh</span><span class="v2-intel-chip"><strong>146</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>27</strong> Fresh (2025–2026)</span><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-kubernetes-cni-and-ebpf-data-planes-compared-cilium-vs-calico-vs-ovn-kubernetes-vs-cloud-cnis">📐 1 Blueprint ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 146 Links ↓</a><a class="v2-intel-v1" href="/v1/kubernetes-networking/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Networking &amp; Service Mesh</span><span class="v2-intel-chip"><strong>146</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>27</strong> Fresh (2025–2026)</span><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-kubernetes-cni-and-ebpf-data-planes-compared-cilium-vs-calico-vs-ovn-kubernetes-vs-cloud-cnis">📐 2 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 146 Links ↓</a><a class="v2-intel-v1" href="/v1/kubernetes-networking/">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="https://www.youtube.com/playlist?list=PLMgCx_Yg_x48">Gateway API &amp; Traefik Ingress Mesh</a> · <a href="https://www.youtube.com/playlist?list=PLWGYAgXdQh44">Istio Ambient Mesh &amp; Gateway API</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
@@ -104,7 +104,87 @@ spec:
 
 </center>
 
-*Cross-Linked Hubs: **Reference Repos [`nubenetes/traefik-fqdn-management-poc-openshift-aws`](https://github.com/nubenetes/traefik-fqdn-management-poc-openshift-aws) · [`jenkins-2026`](https://github.com/nubenetes/jenkins-2026)** · [Red Hat OpenShift 4.20 Data Plane Evolution](openshift.md#architectural-blueprint-red-hat-openshift-420-data-plane-evolution-ovn-kubernetes-gateway-api-and-istio-ambient-mesh) · [Unified FQDN and 6-Engine Ingress/Mesh Showdown](servicemesh.md#architectural-blueprint-unified-fqdn-the-dual-plane-boundary-trap-and-6-engine-ingress-and-service-mesh-showdown) · [Istio Service Mesh](istio.md) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth).*
+## Architectural Blueprint: Azure Application Gateway for Containers (AGC) on AKS: Managed Gateway API Data Plane vs. AGIC and In-Cluster Proxies
+
+!!! info "Move the Gateway API Data Plane Out of Your AKS Nodes — Fast Direct API Convergence Without ARM Rewrite Bottlenecks"
+    **[Microsoft Azure Application Gateway for Containers (AGC)](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/overview)** is Azure's **[Kubernetes Gateway API](https://gateway-api.sigs.k8s.io/)** implementation for AKS with a **fully managed external data plane**. Unlike in-cluster proxies (`ingress-nginx`, **[Envoy Gateway](https://gateway.envoyproxy.io/docs/)**, or **[Istio](https://istio.io/latest/docs/tasks/traffic-management/ingress/gateway-api/)**) that consume worker-node CPU/memory and require you to size, scale, and patch CVEs yourself, AGC runs managed proxies outside your cluster over a **delegated subnet** (`Microsoft.ServiceNetworking/trafficControllers`) forwarding directly to Pod IPs. Compared to legacy **[AGIC](https://learn.microsoft.com/en-us/azure/application-gateway/ingress-controller-overview)**, the **ALB Controller** pushes routing and `EndpointSlice` updates straight to the **AGC Configuration API** (`<unique-id>.alb.azure.com`) instead of rewriting ARM configurations—so traffic shifts to new pods almost immediately. If you need a cloud-agnostic setup across **AKS, EKS, and GKE**, stick with an in-cluster Gateway API implementation such as **Istio** or **Envoy Gateway**.
+
+| Evaluation Dimension | Azure AGC (Managed Data Plane) | Legacy Azure AGIC (App Gateway v2) | In-Cluster Gateway API (`Envoy Gateway` / `Istio` / `Traefik v3`) |
+| :--- | :--- | :--- | :--- |
+| **Data Plane Location and Lifecycle** | **External Azure-managed proxy fleet** in a delegated `/24` subnet; Azure handles scaling and CVE patching | External App Gateway v2 VM instances inside your VNet subnet | **Pods running on your AKS worker nodes**; you size, autoscale, upgrade, and patch them |
+| **Routing and Pod Scale Convergence** | **Near real-time delta push**: ALB Controller writes directly to `<unique-id>.alb.azure.com` | **Slow ARM rewrite loop** (`~30–90s` typical under pod autoscaling churn) | **Sub-second in-memory xDS / Go atomic swap** inside the cluster |
+| **API Standard** | **[Kubernetes Gateway API v1](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/api-specification-kubernetes)** (`GatewayClass`, `Gateway`, `HTTPRoute`) plus `Ingress` | Legacy `networking.k8s.io/v1` `Ingress` with Azure-specific annotations | Full **[Gateway API v1](https://gateway-api.sigs.k8s.io/docs/implementations/list/)** plus optional engine CRDs |
+| **Node Compute Overhead** | **Control plane only** (`ALB Controller` pod + Managed Identity) | Control plane only (AGIC pod) | **Shared worker CPU and RAM** (`Envoy` / `Traefik` replicas + PDBs) |
+| **Security, WAF and Identity** | Native **[Azure WAF for AGC](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/web-application-firewall)**, **[TLS offloading](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-ssl-offloading-gateway-api)**, and **[Entra Workload ID](https://learn.microsoft.com/en-us/azure/aks/workload-identity-overview)** | Azure WAF v2 attached to App Gateway v2 | Cert-manager / external WAF / in-cluster mTLS (`Ambient` or `BackendTLSPolicy`) |
+| **Multi-Cloud Portability (`AKS`/`EKS`/`GKE`)** | **AKS / Azure-specific** managed data plane | **Azure-only** | **High** — identical proxy data plane across AKS, EKS, GKE, and on-prem |
+
+```yaml
+# Bring-Your-Own (BYO) AGC Gateway + Canary HTTPRoute (Placeholders Only)
+apiVersion: gateway.networking.k8s.io/v1
+kind: Gateway
+metadata:
+  name: aks-edge-gateway
+  namespace: platform-ingress
+  annotations:
+    alb.networking.azure.io/alb-id: >-
+      /subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-aks-net/providers/Microsoft.ServiceNetworking/trafficControllers/alb-prod-example
+spec:
+  gatewayClassName: azure-alb-external
+  listeners:
+    - name: https-edge
+      protocol: HTTPS
+      port: 443
+      hostname: app.example.com
+      tls:
+        mode: Terminate
+        certificateRefs:
+          - kind: Secret
+            name: app-example-tls
+      allowedRoutes:
+        namespaces:
+          from: Same
+---
+apiVersion: gateway.networking.k8s.io/v1
+kind: HTTPRoute
+metadata:
+  name: checkout-canary
+  namespace: platform-ingress
+spec:
+  parentRefs:
+    - name: aks-edge-gateway
+  hostnames:
+    - app.example.com
+  rules:
+    - matches:
+        - path:
+            type: PathPrefix
+            value: /
+      backendRefs:
+        - name: checkout-stable
+          port: 8080
+          weight: 90
+        - name: checkout-canary
+          port: 8080
+          weight: 10
+```
+
+*What to Notice:* Reserve a **dedicated `/24` subnet** delegated exclusively to `Microsoft.ServiceNetworking/trafficControllers` (never share it with AKS nodes or Private Endpoints), prefer **[Bring-Your-Own (`BYO`) deployment](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/quickstart-create-application-gateway-for-containers-byo-deployment)** via Terraform/Bicep in production Landing Zones so IaC owns the Frontend FQDN and Association lifecycle (reserve **[Managed by ALB Controller](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/quickstart-create-application-gateway-for-containers-managed-by-alb-controller)** mode for rapid dev/ephemeral clusters), bind **[Microsoft Entra Workload ID](https://learn.microsoft.com/en-us/azure/aks/workload-identity-overview)** with least-privilege RBAC on the AGC resource and delegated subnet, validate Pod IP reachability across **[Azure CNI](https://learn.microsoft.com/en-us/azure/aks/concepts-network)** or **[Azure CNI Overlay](https://learn.microsoft.com/en-us/azure/aks/concepts-network-azure-cni-overlay)**, and keep **Envoy Gateway** or **Istio** when multi-cloud parity across AKS, EKS, and GKE outweighs managed proxy offload.
+
+### Official Documentation
+
+- **[Azure Application Gateway for Containers Overview](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/overview)** and **[AGC Components](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/application-gateway-for-containers-components)** — Architecture, delegated subnets, Frontends, Associations, and ALB Controller model.
+- **[AGC Kubernetes API Specification](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/api-specification-kubernetes)**, **[Traffic Splitting](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-traffic-splitting-gateway-api)**, and **[SSL Offloading](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-ssl-offloading-gateway-api)** — Gateway API v1 and Ingress support matrix.
+- **[Deploy ALB Controller Add-on](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/quickstart-deploy-application-gateway-for-containers-alb-controller-addon)**, **[BYO Deployment](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/quickstart-create-application-gateway-for-containers-byo-deployment)**, and **[Managed Mode Quickstart](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/quickstart-create-application-gateway-for-containers-managed-by-alb-controller)**.
+- **[Azure WAF for Application Gateway for Containers](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/web-application-firewall)** and **[Legacy AGIC Overview](https://learn.microsoft.com/en-us/azure/application-gateway/ingress-controller-overview)** — Security posture and predecessor comparison.
+- **[Kubernetes Gateway API](https://gateway-api.sigs.k8s.io/)**, **[Implementations List](https://gateway-api.sigs.k8s.io/docs/implementations/list/)**, **[Envoy Gateway](https://gateway.envoyproxy.io/docs/)**, and **[Istio Gateway API](https://istio.io/latest/docs/tasks/traffic-management/ingress/gateway-api/)** — Cloud-agnostic portable alternatives.
+
+<center markdown="1">
+
+[![Azure Application Gateway for Containers (AGC) on AKS: Managed Gateway API Data Plane vs. AGIC and In-Cluster Proxies by Nubenetes](/images/nubenetes_azure_agc_aks_gateway_api.svg)](/images/nubenetes_azure_agc_aks_gateway_api.svg)
+
+</center>
+
+*Cross-Linked Hubs: **Reference Repos [`nubenetes/traefik-fqdn-management-poc-openshift-aws`](https://github.com/nubenetes/traefik-fqdn-management-poc-openshift-aws) · [`jenkins-2026`](https://github.com/nubenetes/jenkins-2026)** · [Shared Multi-Tenant AKS Platform](azure.md#architectural-blueprint-enterprise-shared-kubernetes-platforms-on-azure-aks) · [Azure Defense-in-Depth Security Checklist](azure.md#architectural-blueprint-azure-defense-in-depth-security-checklist-app-service-private-aks-sql-storage-and-cosmos-db) · [Red Hat OpenShift 4.20 Data Plane Evolution](openshift.md#architectural-blueprint-red-hat-openshift-420-data-plane-evolution-ovn-kubernetes-gateway-api-and-istio-ambient-mesh) · [Unified FQDN and 6-Engine Ingress/Mesh Showdown](servicemesh.md#architectural-blueprint-unified-fqdn-the-dual-plane-boundary-trap-and-6-engine-ingress-and-service-mesh-showdown) · [Istio Service Mesh](istio.md) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth).*
 
 
 

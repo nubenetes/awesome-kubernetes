@@ -1,0 +1,268 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">Microsoft Azure Application Gateway for Containers (AGC) on AKS</title>
+  <desc id="desc">Architecture diagram comparing Azure Application Gateway for Containers (AGC) managed external Gateway API data plane over a delegated subnet with direct Pod IP forwarding and fast ALB Controller to AGC Configuration API updates against legacy AGIC ARM rewrites and cloud-agnostic in-cluster proxies such as Envoy Gateway and Istio.</desc>
+  <defs>
+    <style>
+      .font { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .h1 { font-size: 25px; font-weight: 800; fill: #F8FAFC; }
+      .sub { font-size: 13px; font-weight: 500; fill: #94A3B8; }
+      .sec-title { font-size: 14.5px; font-weight: 800; fill: #F1F5F9; letter-spacing: 0.35px; }
+      .box-title { font-size: 13.5px; font-weight: 700; fill: #F8FAFC; }
+      .body { font-size: 11.8px; font-weight: 500; fill: #CBD5E1; }
+      .muted { font-size: 10.8px; font-weight: 500; fill: #94A3B8; }
+      .pill { font-size: 10.5px; font-weight: 800; letter-spacing: 0.45px; }
+      .edge-lbl { font-size: 10.5px; font-weight: 700; }
+      .code { font-size: 11px; font-weight: 600; fill: #E2E8F0; }
+    </style>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1E293B"/>
+    </pattern>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+    <marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F59E0B"/>
+    </marker>
+    <marker id="arr-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#818CF8"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#94A3B8"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1600" height="1120" fill="#090E1A" rx="16"/>
+  <rect width="1600" height="1120" fill="url(#dots)" rx="16" opacity="0.65"/>
+
+  <!-- Header Banner -->
+  <rect x="28" y="22" width="1544" height="84" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="38" width="102" height="52" rx="10" fill="#0E2942" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="95" y="61" text-anchor="middle" class="font" font-size="14" font-weight="900" fill="#7DD3FC">AGC</text>
+  <text x="95" y="79" text-anchor="middle" class="font" font-size="11.5" font-weight="800" fill="#34D399">AKS</text>
+  <text x="164" y="57" class="font h1">Microsoft Azure Application Gateway for Containers (AGC) on AKS</text>
+  <text x="164" y="83" class="font sub">Managed External Gateway API Data Plane · Delegated Subnet · Direct Pod IP Forwarding · ALB Controller to AGC Config API</text>
+  <rect x="1156" y="42" width="398" height="44" rx="10" fill="#132238" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="1355" y="68" text-anchor="middle" class="font pill" fill="#7DD3FC">GATEWAY API v1 · MANAGED DATA PLANE · BYO / MANAGED</text>
+
+  <!-- LEFT/CENTER ARCHITECTURE TOPOLOGY PANEL -->
+  <rect x="28" y="124" width="1030" height="790" rx="12" fill="#0F172A" fill-opacity="0.96" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="138" width="998" height="30" rx="6" fill="#132238"/>
+  <text x="60" y="158" class="font sec-title" fill="#BAE6FD">Reference Topology: Traffic Data Plane, Control Plane and Deployment Modes</text>
+
+  <!-- 1. Client Box -->
+  <rect x="418" y="188" width="250" height="66" rx="10" fill="#0B2239" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="446" cy="221" r="11" fill="none" stroke="#38BDF8" stroke-width="1.6"/>
+  <ellipse cx="446" cy="221" rx="5" ry="11" fill="none" stroke="#38BDF8" stroke-width="1.2"/>
+  <line x1="435" y1="221" x2="457" y2="221" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="468" y="216" class="font box-title" fill="#E0F2FE">Client</text>
+  <text x="468" y="236" class="font muted" fill="#7DD3FC">Browser, mobile or API caller</text>
+
+  <!-- Arrow: Client -> Managed Proxies -->
+  <line x1="543" y1="254" x2="543" y2="322" stroke="#34D399" stroke-width="2.4" marker-end="url(#arr-green)"/>
+  <rect x="442" y="271" width="202" height="22" rx="11" fill="#0B2922" stroke="#34D399" stroke-width="1"/>
+  <text x="543" y="286" text-anchor="middle" class="font edge-lbl" fill="#6EE7B7">HTTPS to frontend FQDN</text>
+
+  <!-- 2. Delegated AGC Subnet (Dashed) -->
+  <rect x="334" y="304" width="420" height="122" rx="12" fill="#2A1220" fill-opacity="0.32" stroke="#F472B6" stroke-width="1.6" stroke-dasharray="6,5"/>
+  <rect x="348" y="294" width="240" height="20" rx="5" fill="#3B1328" stroke="#F472B6" stroke-width="1.2"/>
+  <text x="468" y="308" text-anchor="middle" class="font pill" fill="#F9A8D4">DELEGATED AGC SUBNET (/24)</text>
+  <text x="742" y="318" text-anchor="end" class="mono muted" font-size="9.5" fill="#F472B6">Microsoft.ServiceNetworking/trafficControllers</text>
+
+  <!-- Managed Proxies Box -->
+  <rect x="366" y="328" width="356" height="84" rx="10" fill="#2B1A0D" stroke="#F59E0B" stroke-width="1.9"/>
+  <rect x="382" y="346" width="28" height="22" rx="4" fill="none" stroke="#FBBF24" stroke-width="1.6"/>
+  <line x1="382" y1="357" x2="410" y2="357" stroke="#FBBF24" stroke-width="1.4"/>
+  <text x="422" y="357" class="font box-title" fill="#FEF3C7">Managed Proxies (Azure Data Plane)</text>
+  <text x="422" y="378" class="font body" fill="#FDE68A">Serve frontend · TLS/WAF · Match Gateway API routes</text>
+  <text x="422" y="397" class="font muted" fill="#FCD34D">Zero AKS node CPU/RAM · Azure scales &amp; patches CVEs</text>
+
+  <!-- 3. AKS Cluster Outer Container -->
+  <rect x="52" y="472" width="982" height="196" rx="12" fill="#0B1324" stroke="#D97706" stroke-width="1.5"/>
+  <rect x="68" y="461" width="150" height="22" rx="5" fill="#2B1A0D" stroke="#D97706" stroke-width="1.2"/>
+  <text x="143" y="476" text-anchor="middle" class="font pill" fill="#FCD34D">AKS CLUSTER</text>
+  <text x="1018" y="489" text-anchor="end" class="font muted">Azure CNI / Azure CNI Overlay · Entra Workload ID enabled</text>
+
+  <!-- Kubernetes API Server Box -->
+  <rect x="76" y="502" width="290" height="106" rx="10" fill="#0B2922" stroke="#10B981" stroke-width="1.7"/>
+  <text x="96" y="530" class="font box-title" fill="#D1FAE5">Kubernetes API Server</text>
+  <text x="96" y="553" class="mono code" fill="#6EE7B7">GatewayClass · Gateway</text>
+  <text x="96" y="573" class="mono code" fill="#6EE7B7">HTTPRoute · GRPCRoute</text>
+  <text x="96" y="593" class="mono code" fill="#A7F3D0">Ingress · EndpointSlice</text>
+
+  <!-- ALB Controller Box -->
+  <rect x="424" y="538" width="246" height="108" rx="10" fill="#0B2922" stroke="#10B981" stroke-width="1.8"/>
+  <text x="444" y="566" class="font box-title" fill="#D1FAE5">ALB Controller</text>
+  <text x="444" y="587" class="font body" fill="#A7F3D0">Managed Identity (OIDC)</text>
+  <text x="444" y="608" class="font muted" fill="#6EE7B7">Reconciles routes &amp; Pod IPs</text>
+  <text x="444" y="627" class="font muted" fill="#6EE7B7">Pushes straight to AGC API</text>
+
+  <!-- Application Pods Box -->
+  <rect x="752" y="538" width="258" height="108" rx="10" fill="#0B2922" stroke="#10B981" stroke-width="1.8"/>
+  <text x="772" y="566" class="font box-title" fill="#D1FAE5">Application Pods</text>
+  <text x="772" y="588" class="font body" fill="#A7F3D0">Reached directly by Pod IP</text>
+  <text x="772" y="609" class="font muted" fill="#6EE7B7">No kube-proxy or sidecar hop</text>
+  <text x="772" y="628" class="font muted" fill="#6EE7B7">Near real-time scale-up shift</text>
+
+  <!-- Arrow: K8s API -> ALB Controller -->
+  <path d="M 366 568 L 418 568" fill="none" stroke="#34D399" stroke-width="2" marker-end="url(#arr-green)"/>
+  <rect x="372" y="508" width="114" height="20" rx="10" fill="#132238" stroke="#34D399" stroke-width="1"/>
+  <text x="429" y="522" text-anchor="middle" class="font edge-lbl" fill="#6EE7B7">Watch resources</text>
+
+  <!-- Orthogonal Arrow: Managed Proxies -> Application Pods -->
+  <path d="M 722 370 L 881 370 L 881 534" fill="none" stroke="#34D399" stroke-width="2.5" marker-end="url(#arr-green)"/>
+  <rect x="794" y="424" width="174" height="22" rx="11" fill="#0B2922" stroke="#34D399" stroke-width="1.1"/>
+  <text x="881" y="439" text-anchor="middle" class="font edge-lbl" fill="#6EE7B7">Forward directly to Pod IP</text>
+
+  <!-- 4. Terraform / Bicep / CLI (BYO Mode) -->
+  <rect x="76" y="688" width="248" height="72" rx="10" fill="#171E36" stroke="#818CF8" stroke-width="1.6"/>
+  <text x="94" y="717" class="font box-title" fill="#E0E7FF">Terraform / Bicep / CLI</text>
+  <text x="94" y="739" class="font muted" fill="#A5B4FC">BYO mode · GitOps IaC</text>
+
+  <!-- 5. Azure-Managed Control Plane Outer Container -->
+  <rect x="52" y="782" width="982" height="108" rx="12" fill="#0B1324" stroke="#D97706" stroke-width="1.5"/>
+  <rect x="68" y="771" width="256" height="22" rx="5" fill="#2B1A0D" stroke="#D97706" stroke-width="1.2"/>
+  <text x="196" y="786" text-anchor="middle" class="font pill" fill="#FCD34D">AZURE-MANAGED CONTROL PLANE</text>
+
+  <!-- ARM Box -->
+  <rect x="76" y="806" width="388" height="68" rx="10" fill="#2B1A0D" stroke="#F59E0B" stroke-width="1.7"/>
+  <text x="98" y="833" class="font box-title" fill="#FEF3C7">Azure Resource Manager (ARM)</text>
+  <text x="98" y="855" class="mono code" fill="#FCD34D">management.azure.com</text>
+
+  <!-- AGC Config API Box -->
+  <rect x="546" y="806" width="464" height="68" rx="10" fill="#2B1A0D" stroke="#F59E0B" stroke-width="1.8"/>
+  <text x="568" y="833" class="font box-title" fill="#FEF3C7">AGC Configuration API (Fast Path)</text>
+  <text x="568" y="855" class="mono code" fill="#FCD34D">&lt;unique-id&gt;.alb.azure.com</text>
+
+  <!-- Dashed Arrow: Terraform/CLI -> ARM (BYO) -->
+  <line x1="200" y1="760" x2="200" y2="801" stroke="#818CF8" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#arr-indigo)"/>
+  <rect x="210" y="766" width="166" height="20" rx="10" fill="#171E36" stroke="#818CF8" stroke-width="1"/>
+  <text x="293" y="780" text-anchor="middle" class="font edge-lbl" fill="#C7D2FE">Create AGC &amp; Assoc (BYO)</text>
+
+  <!-- Arrow: ALB Controller -> ARM (Managed Mode) -->
+  <path d="M 442 646 L 442 801" fill="none" stroke="#94A3B8" stroke-width="1.9" marker-end="url(#arr-slate)"/>
+  <rect x="336" y="704" width="212" height="22" rx="11" fill="#132238" stroke="#64748B" stroke-width="1"/>
+  <text x="442" y="719" text-anchor="middle" class="font edge-lbl" fill="#E2E8F0">Managed: Create AGC, Frontends</text>
+
+  <!-- Arrow: ALB Controller -> AGC Config API (Routes and Pod IPs) -->
+  <path d="M 608 646 L 608 801" fill="none" stroke="#F59E0B" stroke-width="2.4" marker-end="url(#arr-amber)"/>
+  <rect x="526" y="734" width="164" height="22" rx="11" fill="#2B1A0D" stroke="#F59E0B" stroke-width="1.1"/>
+  <text x="608" y="749" text-anchor="middle" class="font edge-lbl" fill="#FDE68A">Push Routes &amp; Pod IPs</text>
+
+  <!-- Arrow: AGC Config API -> Managed Proxies (Distribute Config) -->
+  <path d="M 712 806 L 712 418" fill="none" stroke="#38BDF8" stroke-width="2.2" marker-end="url(#arr-cyan)"/>
+  <rect x="630" y="684" width="164" height="22" rx="11" fill="#0B2239" stroke="#38BDF8" stroke-width="1.1"/>
+  <text x="712" y="699" text-anchor="middle" class="font edge-lbl" fill="#7DD3FC">Distribute config (fast)</text>
+
+  <!-- Legend Strip inside Topology Panel -->
+  <g transform="translate(56, 895)">
+    <rect x="0" y="0" width="14" height="10" rx="2" fill="#0B2239" stroke="#38BDF8" stroke-width="1.4"/>
+    <text x="22" y="9" class="font muted" fill="#CBD5E1">Client</text>
+
+    <rect x="92" y="0" width="14" height="10" rx="2" fill="#0B2922" stroke="#10B981" stroke-width="1.4"/>
+    <text x="114" y="9" class="font muted" fill="#CBD5E1">Runs in your AKS cluster</text>
+
+    <rect x="292" y="0" width="14" height="10" rx="2" fill="#2B1A0D" stroke="#F59E0B" stroke-width="1.4"/>
+    <text x="314" y="9" class="font muted" fill="#CBD5E1">Run by Azure (Managed)</text>
+
+    <rect x="490" y="0" width="14" height="10" rx="2" fill="#2A1220" stroke="#F472B6" stroke-width="1.4" stroke-dasharray="3,2"/>
+    <text x="512" y="9" class="font muted" fill="#CBD5E1">Delegated AGC subnet (/24)</text>
+
+    <rect x="706" y="0" width="14" height="10" rx="2" fill="#171E36" stroke="#818CF8" stroke-width="1.4"/>
+    <text x="728" y="9" class="font muted" fill="#CBD5E1">Your IaC tooling (BYO)</text>
+  </g>
+
+  <!-- RIGHT DECISION COLUMN (3 Stacked Comparison Cards) -->
+  <rect x="1078" y="124" width="494" height="790" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="1094" y="138" width="462" height="30" rx="6" fill="#1E1B4B"/>
+  <text x="1325" y="158" text-anchor="middle" class="font sec-title" fill="#C7D2FE">Architectural Trade-Offs &amp; Decision Matrix</text>
+
+  <!-- Card 1: AGC vs Legacy AGIC -->
+  <rect x="1094" y="184" width="462" height="226" rx="10" fill="#111C33" stroke="#F59E0B" stroke-width="1.6"/>
+  <rect x="1110" y="198" width="166" height="22" rx="5" fill="#2B1A0D" stroke="#F59E0B"/>
+  <text x="1193" y="213" text-anchor="middle" class="font pill" fill="#FCD34D">1 · AGC VS. AGIC</text>
+  <text x="1110" y="242" class="font box-title">Near Real-Time API vs. ARM Rewrites</text>
+
+  <text x="1110" y="268" class="font body" fill="#FDE68A" font-weight="700">Legacy AGIC (App Gateway v2):</text>
+  <text x="1118" y="287" class="font muted">• Rewrites full ARM config on every pod scale event</text>
+  <text x="1118" y="305" class="font muted">• Slow convergence (~30–90s) during traffic bursts</text>
+  <text x="1118" y="323" class="font muted">• Ingress API only (heavy annotation sprawl)</text>
+
+  <text x="1110" y="350" class="font body" fill="#6EE7B7" font-weight="700">Modern AGC (ALB Controller):</text>
+  <text x="1118" y="369" class="font muted">• Pushes deltas straight to &lt;id&gt;.alb.azure.com API</text>
+  <text x="1118" y="387" class="font muted">• Traffic shifts to new pods almost immediately</text>
+  <text x="1118" y="401" class="font muted">• Native Gateway API v1 + Ingress compatibility</text>
+
+  <!-- Card 2: Managed Data Plane vs In-Cluster Proxies -->
+  <rect x="1094" y="426" width="462" height="232" rx="10" fill="#111C33" stroke="#38BDF8" stroke-width="1.6"/>
+  <rect x="1110" y="440" width="234" height="22" rx="5" fill="#0B2239" stroke="#38BDF8"/>
+  <text x="1227" y="455" text-anchor="middle" class="font pill" fill="#7DD3FC">2 · MANAGED VS. IN-CLUSTER</text>
+  <text x="1110" y="484" class="font box-title">Data Plane Ownership &amp; Portability</text>
+
+  <text x="1110" y="510" class="font body" fill="#7DD3FC" font-weight="700">Azure AGC (External Managed):</text>
+  <text x="1118" y="529" class="font muted">• Proxy fleet runs outside AKS worker nodes</text>
+  <text x="1118" y="547" class="font muted">• Zero HPA/VPA sizing, patching, or noisy-neighbor CPU</text>
+  <text x="1118" y="565" class="font muted">• Azure-specific managed data plane &amp; WAF integration</text>
+
+  <text x="1110" y="592" class="font body" fill="#C4B5FD" font-weight="700">Envoy Gateway / Istio / ingress-nginx:</text>
+  <text x="1118" y="611" class="font muted">• Data plane runs as Pods on your cluster nodes</text>
+  <text x="1118" y="629" class="font muted">• You own upgrades, CVE patching, CPU/RAM &amp; scaling</text>
+  <text x="1118" y="647" class="font muted">• Identical stack across AKS, EKS, GKE &amp; on-prem</text>
+
+  <!-- Card 3: BYO vs Managed Deployment Modes -->
+  <rect x="1094" y="674" width="462" height="222" rx="10" fill="#111C33" stroke="#818CF8" stroke-width="1.6"/>
+  <rect x="1110" y="688" width="218" height="22" rx="5" fill="#171E36" stroke="#818CF8"/>
+  <text x="1219" y="703" text-anchor="middle" class="font pill" fill="#C7D2FE">3 · BYO VS. MANAGED MODE</text>
+  <text x="1110" y="732" class="font box-title">Lifecycle Ownership (IaC vs. CRD)</text>
+
+  <text x="1110" y="758" class="font body" fill="#A5B4FC" font-weight="700">Bring-Your-Own (BYO) — Production Default:</text>
+  <text x="1118" y="777" class="font muted">• Terraform / Bicep owns AGC, Frontend &amp; Association</text>
+  <text x="1118" y="795" class="font muted">• Gateway YAML pins alb.networking.azure.io/alb-id</text>
+  <text x="1118" y="813" class="font muted">• Survives cluster rebuilds &amp; fits Landing Zones</text>
+
+  <text x="1110" y="840" class="font body" fill="#6EE7B7" font-weight="700">Managed by ALB Controller:</text>
+  <text x="1118" y="859" class="font muted">• ApplicationLoadBalancer CRD auto-creates Azure resources</text>
+  <text x="1118" y="877" class="font muted">• Fast for dev/ephemeral clusters with Contributor RBAC</text>
+
+  <!-- BOTTOM 4-COLUMN GUARDRAILS STRIP -->
+  <rect x="28" y="932" width="1544" height="164" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Col 1 -->
+  <rect x="46" y="948" width="360" height="132" rx="9" fill="#111C33" stroke="#10B981" stroke-width="1.4"/>
+  <text x="64" y="974" class="font pill" fill="#34D399">WHEN TO CHOOSE AGC</text>
+  <text x="64" y="998" class="font body">• AKS-first enterprises wanting zero proxy ops</text>
+  <text x="64" y="1019" class="font body">• High pod-churn workloads (KEDA / HPA)</text>
+  <text x="64" y="1040" class="font body">• Native Azure WAF &amp; TLS offload needed</text>
+  <text x="64" y="1061" class="font muted">• Replacing legacy AGIC Ingress bottlenecks</text>
+
+  <!-- Col 2 -->
+  <rect x="428" y="948" width="360" height="132" rx="9" fill="#111C33" stroke="#818CF8" stroke-width="1.4"/>
+  <text x="446" y="974" class="font pill" fill="#A5B4FC">WHEN TO USE ENVOY / ISTIO</text>
+  <text x="446" y="998" class="font body">• Multi-cloud parity across AKS, EKS &amp; GKE</text>
+  <text x="446" y="1019" class="font body">• Custom Envoy filters, Wasm or Ambient mTLS</text>
+  <text x="446" y="1040" class="font body">• Air-gapped or on-prem Kubernetes fleets</text>
+  <text x="446" y="1061" class="font muted">• Strict zero cloud-vendor ingress coupling</text>
+
+  <!-- Col 3 -->
+  <rect x="810" y="948" width="360" height="132" rx="9" fill="#111C33" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="828" y="974" class="font pill" fill="#7DD3FC">BYO VS. MANAGED RULE</text>
+  <text x="828" y="998" class="font body">• Prod: use BYO so IaC controls Frontend IPs</text>
+  <text x="828" y="1019" class="font body">• Grant ALB Controller least-privilege RBAC</text>
+  <text x="828" y="1040" class="font body">• Dev/Sandbox: Managed CRD speeds setup</text>
+  <text x="828" y="1061" class="font muted">• Never mix IaC edits with Managed-mode CRDs</text>
+
+  <!-- Col 4 -->
+  <rect x="1192" y="948" width="362" height="132" rx="9" fill="#111C33" stroke="#F59E0B" stroke-width="1.4"/>
+  <text x="1210" y="974" class="font pill" fill="#FCD34D">PRODUCTION PITFALLS &amp; SIZING</text>
+  <text x="1210" y="998" class="font body">• Reserve dedicated /24 delegated AGC subnet</text>
+  <text x="1210" y="1019" class="font body">• Wire Entra Workload ID + AppGw RBAC roles</text>
+  <text x="1210" y="1040" class="font body">• Verify Pod IP routing (Azure CNI / Overlay)</text>
+  <text x="1210" y="1061" class="font muted">• Test NSGs &amp; health probes before cutover</text>
+
+  <!-- Footer -->
+  <text x="800" y="1111" text-anchor="middle" class="font muted" font-size="10.5">Nubenetes Visual Architecture Blueprint · Placeholder Endpoints Only (&lt;unique-id&gt;.alb.azure.com, app.example.com) · Official Microsoft Learn &amp; Gateway API Docs</text>
+</svg>
