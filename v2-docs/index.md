@@ -98,7 +98,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <a href="/blueprints/" style="text-decoration: none; color: inherit; display: block;">
     <div class="hero-badge-card hero-badge-card--cyan">
       <div class="hero-badge-icon">📐</div>
-      <div class="hero-badge-title">84 Blueprints</div>
+      <div class="hero-badge-title">85 Blueprints</div>
       <div class="hero-badge-subtitle">Vector SVG Gallery</div>
     </div>
   </a>
@@ -1730,10 +1730,10 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 ## Visual Architecture Blueprints: Start Here and Track Guide
 
-Nubenetes curates **84 original, vendor-neutral visual architecture blueprints** organized across **7 balanced domain tracks** (**5 flagship panoramas open by default**, **79 deep-dive diagrams folded on demand** to keep the homepage fast and scannable). Instead of marketing slideware, every SVG distills real production trade-offs — CNCF project maturity, FinOps unit economics, Zero-Trust security boundaries, failure modes, and HTTP-200 verified official documentation — and links straight into a full category hub with YAML/CLI manifests, decision matrices, and V1 historical archives. Prefer a visual filterable catalog? Open the **[📐 Visual Architecture Blueprints Gallery](/blueprints/)** to filter all `84` vector diagrams by Cloud, Role, or Track.
+Nubenetes curates **85 original, vendor-neutral visual architecture blueprints** organized across **7 balanced domain tracks** (**5 flagship panoramas open by default**, **80 deep-dive diagrams folded on demand** to keep the homepage fast and scannable). Instead of marketing slideware, every SVG distills real production trade-offs — CNCF project maturity, FinOps unit economics, Zero-Trust security boundaries, failure modes, and HTTP-200 verified official documentation — and links straight into a full category hub with YAML/CLI manifests, decision matrices, and V1 historical archives. Prefer a visual filterable catalog? Open the **[📐 Visual Architecture Blueprints Gallery](/blueprints/)** to filter all `85` vector diagrams by Cloud, Role, or Track.
 
 1. **[Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`17` blueprints) — Master the core DevOps-to-Kubernetes mental model: Docker + K8s container lifecycle, Kubernetes `1.38` (`KEP-4960` / `KEP-3541`), `HPA`/`VPA`/`CA`, **KEDA + Knative event-driven `0→N`**, and Karpenter scaling, VM-to-K8s FinOps thresholds, 9-layer K8s defense-in-depth, **Zero-Trust PKI (`cert-manager` &amp; `SPIFFE/SPIRE`)**, AWS/Azure/GCP 3-tier security isolation + **Azure PaaS/Private AKS Defense-in-Depth**, **CNI &amp; eBPF data planes (`Cilium`/`Calico`/`OVN-K8s`)**, **Azure AGC managed Gateway API on AKS**, and modern Gateway API + Istio Ambient networking.
-2. **[Kubernetes Virtualization, Multi-Cluster, Storage and Resilience](#kubernetes-virtualization-multi-cluster-storage-and-resilience)** (`11` blueprints) — Essential for hybrid, on-premises, EU sovereign, and VMware-exit architects: **`VMware vSphere 8 EOGS (Oct 11, 2027) &amp; OpenShift Virtualization Phased Migration Factory`**, `KubeVirt` vs. `KubeSwift`, `OpenShift Virtualization 5` vs. `SUSE Harvester (RKE2)` vs. `Talos`, **Multi-Tenancy &amp; Hosted Control Planes (`Capsule` vs. `vCluster` vs. `Kamaji` &amp; `HyperShift`)**, Cluster API multi-cloud/hosted control planes, `Rook-Ceph` vs. `Longhorn`/`OpenEBS`, **Azure Storage Architecture (`Blobs`/`ADLS Gen2`/`Files`, `Hot→Archive` FinOps, `ZRS`/`GZRS` &amp; `WORM` Zero-Trust)**, and `Velero`/`VolSync` EU DORA disaster recovery.
+2. **[Kubernetes Virtualization, Multi-Cluster, Storage and Resilience](#kubernetes-virtualization-multi-cluster-storage-and-resilience)** (`12` blueprints) — Essential for hybrid, on-premises, EU sovereign, and VMware-exit architects: **`VMware vSphere 8 EOGS (Oct 11, 2027) &amp; OpenShift Virtualization Phased Migration Factory`**, **`Microsoft Mar 1, 2027 On-Prem Volume-Discount Removal &amp; FinOps TCO Playbook`**, `KubeVirt` vs. `KubeSwift`, `OpenShift Virtualization 5` vs. `SUSE Harvester (RKE2)` vs. `Talos`, **Multi-Tenancy &amp; Hosted Control Planes (`Capsule` vs. `vCluster` vs. `Kamaji` &amp; `HyperShift`)**, Cluster API multi-cloud/hosted control planes, `Rook-Ceph` vs. `Longhorn`/`OpenEBS`, **Azure Storage Architecture (`Blobs`/`ADLS Gen2`/`Files`, `Hot→Archive` FinOps, `ZRS`/`GZRS` &amp; `WORM` Zero-Trust)**, and `Velero`/`VolSync` EU DORA disaster recovery.
 3. **[AI Engineering, Agentic Architectures and RAG](#ai-engineering-agentic-architectures-and-rag)** (`13` blueprints) — Bridge 48 foundational AI concepts into production systems: 9-layer agentic design, Zero-Trust request paths, **`Agent = Model + Harness` (`Microsoft Agent Framework`, Foundry Hosted Agents GA &amp; AKS)**, permission-aware RAG (`Foundry IQ`), **AWS Production RAG (`62% → 88%` hybrid retrieval evals, inline Bedrock Guardrails, doc ACLs &amp; immutable S3 audit logs)**, Google Cloud and Microsoft Foundry stacks, Kubeflow MCP v0.2, self-hosted K8s GPU inference (`vLLM`/`KServe`/`DRA`/`Kueue`), **NVIDIA Garak (`190+` LLM red-teaming probes for jailbreaks, prompt injection &amp; data leakage)**, and LLM Gateways.
 4. **[Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`17` blueprints) — Build repeatable Internal Developer Platforms without Click-Ops: the live-validated GKE reference platform ([`jenkins-2026`](https://github.com/nubenetes/jenkins-2026)), `Terraform/OpenTofu` vs. `Crossplane`/`Kro`, **AI-Authored IaC Comprehension &amp; Critique (`Bicep`, `Terraform`/`OpenTofu`, `Pulumi`/`CDK`, `Crossplane` &amp; `CloudFormation`)**, **Terraform/OpenTofu State Disaster Recovery (`terrafound` vs. `Terraformer`/`aztfexport`)**, `AVM` + AI-generated IaC governance + private Managed DevOps Pools, multi-region Azure `Simulated Stacks` (`terraform-azure-devops` `v1.8.14` + `v2.5.0-agentic` CAF/WAF Dec 2026 & Day-0-to-Decommission SRE blueprint), **GitHub Copilot App + Azure DevOps Repos (`Agent Merge`, signed-in user attribution &amp; ADO branch policy guardrails)**, Ansible, Argo CD v3.6 multi-org `repo-creds`, GitOps Secrets (`ESO`/`Sealed Secrets`/`SOPS`/`CSI`), Progressive Delivery (`Argo Rollouts` vs. `Flux + Flagger`), **Multi-Agent Read-Only GitOps Operations** (`7` agents, zero prod writes), **Kubernetes Policy-as-Code (`CEL`/`Kyverno`/`Gatekeeper`)**, and **Cloud Native Software Supply Chain Security (`SLSA L3`, `Syft`, `Trivy`, `Cosign`)**.
 5. **[Observability and AIOps](#observability-and-aiops)** (`11` blueprints) — Own your telemetry economics and cut observability ingest bills by `40–70%`: 7-pillar stacks (`Grafana 13.3.2 OSS` and `Datadog + Bits AI`), VS Code Copilot Azure Observability Skills, **Microsoft Azure SRE Agent (`3` operating patterns, `5` extension points, `allow`/`ask`/`deny` tool policies, retained operational memory &amp; Bicep IaC)**, **AWS Ops Agent (`Agent Spaces`, Mitigation Plans with rollback, Critical Paths, PrivateLink, Remote MCP/A2A, FinOps Specialist &amp; `€0.00` idle billing)**, **Google Cloud Gemini Cloud Assist (`Investigations`, Proactive Alert/Cost Agents, Two-Mode Identity, VPC-SC &amp; MCP Agents-as-Tools)**, two-tier OpenTelemetry Collector pipelines (`Agent DaemonSet → Gateway` Tail Sampling &amp; `eBPF`), regulated multi-account **Amazon EKS AIOps (`Amazon Bedrock AgentCore`, `7` specialist agents, `44` read-only tools, Hub-and-Spoke `AWS STS` boundaries)**, **AKS + Istio Upgrade 503 Outage RCA** (`PDB drain deadlocks, revision skew &amp; stale sidecar xDS routing`), **Cloud Native Chaos Engineering (`LitmusChaos` vs. `Chaos Mesh` vs. `AWS FIS` &amp; `Azure Chaos Studio`)**, and **Azure Availability Zone Down Drills (`Infrastructure Resiliency Manager` — managed fault injection, failover/reprotect, reverse failback &amp; Usage Plan governance)**.
@@ -1748,13 +1748,13 @@ Nubenetes curates **84 original, vendor-neutral visual architecture blueprints**
 
     *3-Step Study Loop:* Scan the SVG topology (`30 sec`) → Check the trade-off matrix &amp; production pitfalls (`2 min`) → Adapt the placeholder YAML/CLI reference inside the linked V2 category hub (`5 min`).
 
-    *Navigation Tip:* Use the sticky **On this page** outline in the right sidebar to jump straight to any of the `84` individual blueprints without scrolling through a duplicate table of contents, expand any folded card inline, or click **Open Full-Page Diagram ↗** for full-resolution vector SVG inspection.
+    *Navigation Tip:* Use the sticky **On this page** outline in the right sidebar to jump straight to any of the `85` individual blueprints without scrolling through a duplicate table of contents, expand any folded card inline, or click **Open Full-Page Diagram ↗** for full-resolution vector SVG inspection.
 
 <div class="devops-stack-showcase" markdown="1">
   <div class="devops-stack-guide" markdown="1">
 
 <details class="devops-stack-details" markdown="1">
-<summary class="devops-stack-summary">🧭 Expand Quick Decision Matrix: Which Blueprint Solves Your Architecture Problem? (17 Real Scenarios)</summary>
+<summary class="devops-stack-summary">🧭 Expand Quick Decision Matrix: Which Blueprint Solves Your Architecture Problem? (18 Real Scenarios)</summary>
 
 | Engineering Problem or Question | Start With These Blueprints | Core Architectural Takeaway |
 | :--- | :--- | :--- |
@@ -1775,6 +1775,7 @@ Nubenetes curates **84 original, vendor-neutral visual architecture blueprints**
 | **Transitioning from SWE / DevOps / SRE to AI Engineer (or hiring one)** | **[Software Engineer vs. AI Engineer](#career-and-architecture-blueprint-software-engineer-vs-ai-engineer-pay-work-evals-guardrails-and-stack)** · **[AI Engineer vs. ML Engineer](#career-and-architecture-blueprint-ai-engineer-vs-ml-engineer)** | Build on the shared `75%` SWE / `65–75%` DevOps/SRE core; add golden evals, AI/MCP gateways, OWASP/NIST guardrails and OTel GenAI FinOps (`€`) (skip PhD detours — Staff leverage drives the `+19%` pay premium). |
 | **Embedding Forward Deployed Engineers (FDE) &amp; AI field workflows** | **[Forward Deployed Engineering (FDE) &amp; Azure FDE](#forward-deployed-engineering-fde-and-ai-assisted-field-workflows-embedded-delivery-upstream-productization-and-azure-fde)** · **[Post-Scrum &amp; AI Factories](#post-scrum-methodologies-and-role-evolution-for-ai-agent-teams)** | Embed engineers to ship into messy production environments **and feed learnings back upstream**; explore open-source `azure-fde` (`MIT` pilot) for dual-MCP grounded cloud design reviews without leaking private data. |
 | **Designing Azure Storage, Blob tiering FinOps &amp; WORM security** | **[Azure Storage Architecture](#microsoft-azure-storage-architecture-core-services-blob-tiering-redundancy-and-zero-trust-data-protection)** · **[Azure Defense-in-Depth](#azure-defense-in-depth-security-checklist-app-gateway-waf-app-service-private-aks-and-private-data-tier)** · **[Service Bus Claim-Check](#messaging-pattern-blueprint-handling-large-payloads-with-the-service-bus-claim-check-pattern)** | Standardize prod on `ZRS`/`GZRS`, lock `allowSharedKeyAccess: false` + Private Link + Defender for Storage, enforce WORM for DORA/ransomware, and avoid `&lt; 128 KB` early-deletion tiering traps or HNS/PITR mismatches. |
+| **Microsoft Mar 2027 licensing shock &amp; cloud TCO reality check** | **[Microsoft Mar 2027 FinOps &amp; Licensing Blueprint](#enterprise-finops-and-licensing-shock-microsoft-on-premises-volume-discount-removal-march-1-2027-and-cloud-tco-reality-check)** · **[vSphere 8 EOGS (Oct 2027) Migration Factory](#vmware-vsphere-8-eogs-oct-11-2027-and-enterprise-virtualization-migration-openshift-virtualization-vs-vcf-and-phased-mtv-factory)** · **[VMs/Docker vs. K8s FinOps](#migration-and-finops-blueprint-vms-and-docker-vs-serverless-containers-vs-kubernetes)** | Audit EA/MPSA renewal dates ahead of **March 1, 2027** (`+18%–61%` est.), compare CSP &amp; validated pre-buys, block unmodeled cloud lift-and-shift (`1.3x–2.0x` cost trap), and modernize selectively onto Linux, Kubernetes &amp; PostgreSQL. |
 
 </details>
 
@@ -2640,6 +2641,41 @@ Nubenetes curates **84 original, vendor-neutral visual architecture blueprints**
 3. **Production Pitfall &amp; Runway Guardrail**: Starting in Q3 2027 fails enterprise procurement and change-window lead times (`12–18 months`); validate `RWX` raw block storage, L2 VLAN trunks, Windows `virtio` drivers, and `OADP` restores **before** Wave 1.
 
 👉 [**Explore the dedicated VMware Exit &amp; Virtualization hub, MTV YAML &amp; official sources →**](vmware-exit-virtualization.md#architectural-blueprint-vmware-vsphere-8-eogs-october-11-2027-and-enterprise-virtualization-migration) · [**OpenShift 5 Hub →**](ocp5.md) · [**Kubernetes On-Premise →**](kubernetes-on-premise.md)
+
+</details>
+
+  </div>
+</div>
+
+### Enterprise FinOps and Licensing Shock: Microsoft On-Premises Volume-Discount Removal (March 1, 2027) and Cloud TCO Reality Check
+
+!!! info "Dec 4, 2026 Announcement → Effective Mar 1, 2027: FinOps Must Anticipate Licensing Rules, Not Just Tune Consumption"
+    Starting **March 1, 2027**, Microsoft eliminates volume-tier price levels (`Levels B–D`) for on-premises software across **EA / SCE, MPSA, Select Plus, and Open Value / OVS** — collapsing to a single starting price (`Gartner est.: +18% to +61%`, pending published SKUs). Follow the **3-wave `Nov 2025 → Jul 2026 → Mar 2027` consolidation timeline**, evaluate **CSP** (excluded from this cut) and validated pre-purchases, run full 36-month EUR (`€`) TCO models before moving workloads, and remember that **blind cloud lift-and-shift does not guarantee savings**. Expand below or read the full FinOps guide, YAML sensitivity gate, and official docs in [Cloud FinOps](finops.md#architectural-blueprint-microsoft-volume-licensing-removal-march-1-2027-strategic-finops-response-and-cloud-tco-reality-check).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">FinOps · Microsoft Mar 1, 2027 Licensing Shock · +18%–61% Gartner Est. · EA / MPSA vs. CSP · Cloud TCO &amp; Vendor Portability</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_microsoft_volume_licensing_removal_2027_finops_tco.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">💶 Expand Microsoft Volume-Licensing Removal (Mar 1, 2027), 5 FinOps Actions &amp; Cloud TCO Reality Blueprint</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Microsoft On-Premises Volume-Discount Removal (March 1, 2027), Strategic FinOps Response and Cloud TCO Reality Check by Nubenetes](images/nubenetes_microsoft_volume_licensing_removal_2027_finops_tco.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_microsoft_volume_licensing_removal_2027_finops_tco.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Microsoft Volume-Licensing Removal (Mar 1, 2027) and FinOps TCO" }
+
+</div>
+
+1. **3-Wave Pricing Consolidation (`Nov 2025 → Jul 2026 → Mar 2027`)**: Online Services volume-tier removal (Nov 2025) + M365 suite hikes (Jul 2026) + on-premises `Levels B–D` elimination (Mar 1, 2027 across EA/SCE, MPSA, Select Plus, OV/OVS; Gartner est. `+18%–61%`; active contracts protected until renewal; CSP excluded).
+2. **5 Strategic FinOps Actions &amp; Portable Modernization**: Audit renewal/SA dates, evaluate validated pre-March 2027 purchases (no shelfware), benchmark CSP vs. EA + Azure Hybrid Benefit, recalculate 3–5 yr EUR (`€`) TCO under `FOCUS`/`OpenCost`, and reduce lock-in with Linux, Kubernetes, `.NET` on Linux, and `PostgreSQL`.
+3. **Cloud Migration Reality Check (Pitfall to Avoid)**: Blind cloud lift-and-shift of identical Windows/SQL VMs and user counts often costs **`1.3x–2.0x` MORE** once 24/7 compute, egress, storage IOPS, and observability are priced in — FinOps is anticipating licensing and billing rules, not reacting blindly to vendor hikes.
+
+👉 [**Explore the full 3-Wave matrix, FinOps TCO YAML gate &amp; official references in Cloud FinOps →**](finops.md#architectural-blueprint-microsoft-volume-licensing-removal-march-1-2027-strategic-finops-response-and-cloud-tco-reality-check)
 
 </details>
 
@@ -5534,4 +5570,4 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 
 ---
 
-**Reference:** [📐 84 Architecture Blueprints](blueprints.md) · [🗺️ Full Topic Map](topic-map.md) · [📐 Methodology &amp; Maturity Taxonomy](methodology.md) · [🎥 Agentic Video Hub](videos/index.md) · [🤖 llms-full.txt](/llms-full.txt) · [📦 JSON Catalog](/api/index.json)
+**Reference:** [📐 85 Architecture Blueprints](blueprints.md) · [🗺️ Full Topic Map](topic-map.md) · [📐 Methodology &amp; Maturity Taxonomy](methodology.md) · [🎥 Agentic Video Hub](videos/index.md) · [🤖 llms-full.txt](/llms-full.txt) · [📦 JSON Catalog](/api/index.json)

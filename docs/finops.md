@@ -136,6 +136,14 @@ Ultimately, enterprise FinOps is not merely cost cutting—it is the executable 
 
 - [marketplace.atlassian.com:  License Manager - Easily track your software licenses](https://marketplace.atlassian.com/apps/1227641/license-manager-domain-and-ssl-cert-expiration-monitoring) Unified view of software usage, SaaS, cloud resources, domains, SSL certificates info across the enterprise from one place in Jira.
 
+<center markdown="1">
+
+[![Microsoft On-Premises Volume-Discount Removal (March 1, 2027), Strategic FinOps Response and Cloud TCO Reality Check by Nubenetes](/images/nubenetes_microsoft_volume_licensing_removal_2027_finops_tco.svg)](/images/nubenetes_microsoft_volume_licensing_removal_2027_finops_tco.svg)
+
+</center>
+
+> **Architectural Blueprint — Microsoft Volume-Licensing Removal (March 1, 2027) and Strategic FinOps Response ([V2 Deep Dive: 3-Wave Timeline, 5 Actions and Cloud TCO Reality Check](/finops/#architectural-blueprint-microsoft-volume-licensing-removal-march-1-2027-strategic-finops-response-and-cloud-tco-reality-check))**: Following the **Nov 1, 2025** Online Services volume-tier removal and **Jul 1, 2026** Microsoft 365 price updates, Microsoft announced on **Dec 4, 2026** that effective **March 1, 2027** it will eliminate `Levels B–D` volume pricing for on-premises software across **[EA / SCE](https://www.microsoft.com/en-us/licensing/licensing-programs/enterprise)**, MPSA, Select Plus, and **[Open Value / OVS](https://www.microsoft.com/en-us/licensing/licensing-programs/open-license)** (**Gartner est.: `+18% to +61%`**, active contracts protected until renewal, **[CSP](https://learn.microsoft.com/en-us/partner-center/enroll/csp-overview)** excluded). Audit renewal dates, evaluate validated pre-March 2027 purchases (no shelfware), benchmark `CSP` vs. `EA` + **[Azure Hybrid Benefit](https://azure.microsoft.com/en-us/pricing/hybrid-benefit/)**, recalculate 3–5 yr EUR (`€`) TCO under **[FOCUS](https://focus.finops.org/)** / **[FinOps Licensing and SaaS](https://www.finops.org/framework/capabilities/licensing-saas/)** (remembering blind cloud lift-and-shift rarely cuts cost), and reduce lock-in with Linux, Kubernetes, `.NET` on Linux, and **[PostgreSQL](https://www.postgresql.org/docs/)** / **[CloudNativePG](https://cloudnative-pg.io/documentation/current/)**. Monitor official updates at **[Microsoft Licensing News](https://www.microsoft.com/en-us/licensing/news)**.
+
 ## EKS
 
 - [dev.to: FinOps EKS: 10 tips to reduce the bill up to 90% on AWS managed Kubernetes clusters](https://dev.to/zenika/eks-10-tips-to-reduce-the-bill-up-to-90-on-aws-managed-kubernetes-clusters-epe)
