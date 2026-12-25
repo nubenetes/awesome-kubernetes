@@ -12,14 +12,14 @@
     "v1_archive": "https://nubenetes.com/v1/"
   },
   "stats": {
-    "v1_total_inventory": 21891,
-    "v2_total_resources": 17695,
-    "v2_verified_online": 13526,
-    "v2_fresh_2025_2026": 4783,
-    "v2_deep_ai_summaries": 12595,
+    "v1_total_inventory": 21915,
+    "v2_total_resources": 17719,
+    "v2_verified_online": 13550,
+    "v2_fresh_2025_2026": 4807,
+    "v2_deep_ai_summaries": 12619,
     "v2_cncf_projects": 64,
-    "v2_categories": 165,
-    "v2_architecture_blueprints": 82
+    "v2_categories": 166,
+    "v2_architecture_blueprints": 83
   },
   "dimensions": [
     "AI",
@@ -7457,6 +7457,7 @@
         "[SOVEREIGN-EU]",
         "[HYPERVISOR]",
         "[GPU]",
+        "[VIRTUALIZATION]",
         "[NEOCLOUD]",
         "[LEGACY]",
         "[LLM]"
@@ -10706,6 +10707,7 @@
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
+        "[VIRTUALIZATION]",
         "[LEGACY]",
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
@@ -10737,7 +10739,8 @@
           "cncf_status": "graduated",
           "tags": [
             "[HYPERVISOR]",
-            "[LEGACY]"
+            "[LEGACY]",
+            "[VIRTUALIZATION]"
           ],
           "summary": "KubeVirt is a graduated CNCF project that allows virtual machines to run natively alongside standard container workloads on Kubernetes. By utilizing KVM virtualization inside Pods, it helps enterprises transition..."
         },
@@ -10947,7 +10950,8 @@
           "cncf_status": null,
           "tags": [
             "[DE FACTO STANDARD]",
-            "[HYPERVISOR]"
+            "[HYPERVISOR]",
+            "[VIRTUALIZATION]"
           ],
           "summary": "Curator Insight showcases Harvester as a modern open-source HCI built on KubeVirt and Longhorn. Live grounding in 2026 confirms Harvester has fully matured into an enterprise-stable alternative to VMware ESXi,..."
         },
@@ -11053,6 +11057,102 @@
             "[DE FACTO STANDARD]"
           ],
           "summary": "The premier multi-provider IaC wrapper for packaging and deploying serverless applications. Standardizes function definitions, network triggers, and permission models."
+        }
+      ]
+    },
+    {
+      "slug": "vmware-exit-virtualization",
+      "title": "VMware Exit & Enterprise Virtualization",
+      "long_title": "VMware Exit and Enterprise Virtualization",
+      "dimension": "The Container Stack",
+      "url": "https://nubenetes.com/vmware-exit-virtualization/",
+      "v1_url": "https://nubenetes.com/v1/vmware-exit-virtualization/",
+      "api_url": "https://nubenetes.com/api/categories/vmware-exit-virtualization.json",
+      "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/vmware-exit-virtualization.md",
+      "resource_count": 37,
+      "fresh_2025_2026_count": 35,
+      "freshness": "active",
+      "top_tags": [
+        "[VIRTUALIZATION]",
+        "[ENTERPRISE-STABLE]",
+        "[HYPERVISOR]",
+        "[DE FACTO STANDARD]",
+        "[EMERGING]",
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]",
+        "[LEGACY]"
+      ],
+      "top_resources": [
+        {
+          "title": "Broadcom VMware Product Interoperability and Lifecycle Matrix",
+          "url": "https://interopmatrix.broadcom.com",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]",
+            "[VIRTUALIZATION]"
+          ],
+          "summary": "Official Broadcom/VMware compatibility matrix verifying upgrade paths, component interoperability, and lifecycle alignments across vSphere, vCenter, ESXi, vSAN, NSX, and VCF deployments."
+        },
+        {
+          "title": "GitHub: kubev2v/forklift",
+          "url": "https://github.com/kubev2v/forklift",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]",
+            "[HYPERVISOR]",
+            "[VIRTUALIZATION]"
+          ],
+          "summary": "Core Kubernetes operator controller orchestrating bulk VMware vSphere, Hyper-V, OpenStack, and oVirt VM migrations into KubeVirt / OpenShift Virtualization with parallel conversions and OPA preflight checks."
+        },
+        {
+          "title": "GitHub: kubev2v/forklift-console-plugin",
+          "url": "https://github.com/kubev2v/forklift-console-plugin",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]",
+            "[VIRTUALIZATION]"
+          ],
+          "summary": "OpenShift Web Console UI plugin enabling guided migration planning, real-time VM disk-transfer telemetry, and wave cutover management."
+        },
+        {
+          "title": "GitHub: kubev2v/migration-planner",
+          "url": "https://github.com/kubev2v/migration-planner",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]",
+            "[VIRTUALIZATION]"
+          ],
+          "summary": "Open-source assessment engine ingesting RVTools `.xlsx` exports or lightweight OVA collector agents to produce compatibility findings and migration-readiness reports (powering OpenShift Migration Advisor)."
+        },
+        {
+          "title": "Konveyor Forklift (Upstream MTV) Official Documentation",
+          "url": "https://kubev2v.github.io/forklift-documentation",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]",
+            "[VIRTUALIZATION]"
+          ],
+          "summary": "Official documentation for the upstream Migration Toolkit for Virtualization (MTV) covering `Provider`, `NetworkMap`, `StorageMap`, and `Plan` CRDs plus cold and warm CBT/VDDK migration workflows."
         }
       ]
     },

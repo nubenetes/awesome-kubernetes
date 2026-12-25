@@ -79,6 +79,34 @@ sources:
       - "perses/perses"                           # Perses Native OCP 5 Observability Dashboards
       - "redhat-developer/rhdh"                   # Red Hat Developer Hub (Backstage for OCP 5)
 
+  - topic: "Enterprise Virtualization & VMware Exit"
+    accounts:
+      - "kubevirt"         # CNCF Graduated KubeVirt
+      - "openshift"        # Red Hat OpenShift Virtualization & MTV
+      - "RedHat"           # Red Hat Enterprise Virtualization Strategy
+      - "vmware"           # Broadcom VMware Cloud Foundation & vSphere
+      - "proxmox"          # Proxmox VE & ESXi Migration
+      - "SUSE"             # SUSE Harvester HCI & Rancher Virtualization
+    feeds:
+      - "https://kubevirt.io/feed.xml"                                            # KubeVirt Official Blog
+      - "https://blogs.vmware.com/cloud-foundation/feed/"                         # VMware Cloud Foundation Official Blog
+      - "https://www.redhat.com/en/rss/blog/channel/red-hat-openshift"            # Red Hat OpenShift & Virtualization Blog
+      - "https://www.redhat.com/en/rss/blog/channel/hybrid-cloud-infrastructure"  # Red Hat Hybrid Cloud & Virtualization Blog
+      - "https://www.proxmox.com/en/about/company-details/press-releases?format=feed&type=rss" # Proxmox VE Official Releases
+    github_repos_watch:
+      - "kubevirt/kubevirt"
+      - "kubevirt/containerized-data-importer"
+      - "kubevirt/hyperconverged-cluster-operator"
+      - "kubevirt/kubevirt-velero-plugin"
+      - "kubev2v/forklift"
+      - "kubev2v/forklift-console-plugin"
+      - "kubev2v/migration-planner"
+      - "harvester/harvester"
+      - "openshift/oadp-operator"
+      - "nmstate/kubernetes-nmstate"
+      - "k8snetworkplumbingwg/multus-cni"
+      - "ionos-cloud/cluster-api-provider-proxmox"
+
   - topic: "Cloud Providers (AWS/Azure/GCP)"
     accounts:
       - "awscloud"

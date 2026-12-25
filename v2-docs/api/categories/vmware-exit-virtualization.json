@@ -1,0 +1,561 @@
+{
+  "okf_version": "0.3",
+  "slug": "vmware-exit-virtualization",
+  "title": "VMware Exit & Enterprise Virtualization",
+  "dimension": "The Container Stack",
+  "url": "https://nubenetes.com/vmware-exit-virtualization/",
+  "resource_count": 37,
+  "fresh_2025_2026_count": 35,
+  "top_tags": [
+    "[VIRTUALIZATION]",
+    "[ENTERPRISE-STABLE]",
+    "[HYPERVISOR]",
+    "[DE FACTO STANDARD]",
+    "[EMERGING]",
+    "[COMMUNITY-TOOL]",
+    "[DRP-RESILIENCE]",
+    "[LEGACY]"
+  ],
+  "resources": [
+    {
+      "title": "Broadcom VMware Product Interoperability and Lifecycle Matrix",
+      "url": "https://interopmatrix.broadcom.com",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "Official Broadcom/VMware compatibility matrix verifying upgrade paths, component interoperability, and lifecycle alignments across vSphere, vCenter, ESXi, vSAN, NSX, and VCF deployments."
+    },
+    {
+      "title": "GitHub: kubev2v/forklift",
+      "url": "https://github.com/kubev2v/forklift",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[HYPERVISOR]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "Core Kubernetes operator controller orchestrating bulk VMware vSphere, Hyper-V, OpenStack, and oVirt VM migrations into KubeVirt / OpenShift Virtualization with parallel conversions and OPA preflight checks."
+    },
+    {
+      "title": "GitHub: kubev2v/forklift-console-plugin",
+      "url": "https://github.com/kubev2v/forklift-console-plugin",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "OpenShift Web Console UI plugin enabling guided migration planning, real-time VM disk-transfer telemetry, and wave cutover management."
+    },
+    {
+      "title": "GitHub: kubev2v/migration-planner",
+      "url": "https://github.com/kubev2v/migration-planner",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "Open-source assessment engine ingesting RVTools `.xlsx` exports or lightweight OVA collector agents to produce compatibility findings and migration-readiness reports (powering OpenShift Migration Advisor)."
+    },
+    {
+      "title": "Konveyor Forklift (Upstream MTV) Official Documentation",
+      "url": "https://kubev2v.github.io/forklift-documentation",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "Official documentation for the upstream Migration Toolkit for Virtualization (MTV) covering `Provider`, `NetworkMap`, `StorageMap`, and `Plan` CRDs plus cold and warm CBT/VDDK migration workflows."
+    },
+    {
+      "title": "KubeVirt Official User Guide",
+      "url": "https://kubevirt.io/user-guide",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GPU]",
+        "[HYPERVISOR]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "Authoritative upstream documentation covering `VirtualMachine` / `VirtualMachineInstance` APIs, live migration, storage/network attachments, hot-plug devices, and GPU passthrough."
+    },
+    {
+      "title": "Red Hat OpenShift Virtualization Official Portal",
+      "url": "https://www.redhat.com/en/technologies/cloud-computing/openshift/virtualization",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[HYPERVISOR]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "Official product hub for running Linux and Windows virtual machines side-by-side with containers on a single Kubernetes platform backed by CNCF Graduated KubeVirt, live migration, and unified RBAC."
+    },
+    {
+      "title": "Harvester",
+      "url": "https://github.com/harvester/harvester",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 5232,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[HYPERVISOR]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "Curator Insight showcases Harvester as a modern open-source HCI built on KubeVirt and Longhorn. Live grounding in 2026 confirms Harvester has fully matured into an enterprise-stable alternative to VMware ESXi, enabling seamless co-habitation of VM and container environments under unified Kubernetes control planes."
+    },
+    {
+      "title": "kubevirt",
+      "url": "https://github.com/kubevirt/kubevirt",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 7166,
+      "gh_license": "Apache-2.0",
+      "cncf_status": "graduated",
+      "tags": [
+        "[HYPERVISOR]",
+        "[LEGACY]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "KubeVirt is a graduated CNCF project that allows virtual machines to run natively alongside standard container workloads on Kubernetes. By utilizing KVM virtualization inside Pods, it helps enterprises transition legacy virtual machine applications to modern cloud-native platforms. It has become the de facto standard for hyperconverged infrastructure setups, allowing unified management of containers and VMs."
+    },
+    {
+      "title": "Broadcom TechDocs for vSphere, vSAN, NSX and VCF",
+      "url": "https://techdocs.broadcom.com",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "Official Broadcom technical documentation portal covering vSphere 8 administration, vLCM desired-state lifecycle management, VCF architecture, and upgrade procedures ahead of October 11, 2027 EOGS."
+    },
+    {
+      "title": "CNCF Graduated Project: KubeVirt",
+      "url": "https://www.cncf.io/projects/kubevirt",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[HYPERVISOR]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "Official Cloud Native Computing Foundation project listing documenting KubeVirt's Graduated maturity status, governance, and third-party security audit posture."
+    },
+    {
+      "title": "Cozystack Open-Source Cloud and KubeVirt PaaS",
+      "url": "https://cozystack.io",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[HYPERVISOR]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "Open-source Kubernetes cloud platform combining Talos Linux, KubeVirt, Rook-Ceph, and Kamaji hosted control planes for license-free private cloud infrastructure."
+    },
+    {
+      "title": "GitHub: kubevirt/containerized-data-importer (CDI)",
+      "url": "https://github.com/kubevirt/containerized-data-importer",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[HYPERVISOR]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "Declarative persistent-storage import, clone, and upload controller ingesting `VMDK`, `qcow2`, `raw`, and OCI containerDisk images directly into Kubernetes PVCs."
+    },
+    {
+      "title": "GitHub: kubevirt/hyperconverged-cluster-operator (HCO)",
+      "url": "https://github.com/kubevirt/hyperconverged-cluster-operator",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[HYPERVISOR]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "Umbrella operator simplifying single-CR installation, upgrades, and lifecycle alignment across KubeVirt, CDI, networking, and SSP components."
+    },
+    {
+      "title": "GitHub: kubevirt/kubevirt-velero-plugin",
+      "url": "https://github.com/kubevirt/kubevirt-velero-plugin",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DRP-RESILIENCE]",
+        "[ENTERPRISE-STABLE]",
+        "[HYPERVISOR]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "Velero plugin enabling crash-consistent VM and PVC backup/restore orchestration for KubeVirt and OpenShift Virtualization clusters."
+    },
+    {
+      "title": "GitHub: nmstate/kubernetes-nmstate",
+      "url": "https://github.com/nmstate/kubernetes-nmstate",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "Declarative Kubernetes operator configuring Linux host bridges, NIC bonds, MTU, and L2 VLAN trunks across bare-metal worker nodes for VM network continuity."
+    },
+    {
+      "title": "GitHub: openshift/cluster-kube-descheduler-operator",
+      "url": "https://github.com/openshift/cluster-kube-descheduler-operator",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[HYPERVISOR]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "Cluster rebalancing operator that triggers automated KubeVirt live migrations across nodes to maintain balanced CPU, memory, and topology utilization."
+    },
+    {
+      "title": "GitHub: openshift/oadp-operator (OADP)",
+      "url": "https://github.com/openshift/oadp-operator",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DRP-RESILIENCE]",
+        "[ENTERPRISE-STABLE]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "OpenShift API for Data Protection operator built on Velero providing enterprise backup, restore, and disaster recovery scheduling for OpenShift workloads and persistent volumes."
+    },
+    {
+      "title": "Google Cloud VMware Engine (GCVE)",
+      "url": "https://cloud.google.com/vmware-engine",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "Official portal for fully managed VMware private clouds on Google Cloud infrastructure for lifting and shifting existing vSphere estates without immediate refactoring."
+    },
+    {
+      "title": "Microsoft Azure VMware Solution (AVS) Introduction",
+      "url": "https://learn.microsoft.com/en-us/azure/azure-vmware/introduction",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "Official documentation for running managed VMware SDDC clusters natively on Azure bare metal as a rapid data-center exit or time-boxed bridge."
+    },
+    {
+      "title": "OpenShift blog 🌟",
+      "url": "https://www.redhat.com/en/blog/channel/hybrid-cloud-infrastructure",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "Official blog sharing product updates, strategies, and engineering insights on hybrid cloud infrastructures. It details native integrations, security baselines, and virtualization upgrades. Essential reading for platform architects designing multi-cluster, multi-cloud enterprise footprints in 2026."
+    },
+    {
+      "title": "Proxmox VE Official Migrate to Proxmox VE Guide",
+      "url": "https://pve.proxmox.com/wiki/Migrate_to_Proxmox_VE",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[HYPERVISOR]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "Official wiki documenting direct ESXi storage import wizard, `ovftool`, Windows `virtio` driver steps, and cutover checklists for VMware migrations."
+    },
+    {
+      "title": "Red Hat Ansible Automation Platform",
+      "url": "https://www.redhat.com/en/technologies/management/ansible",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "Enterprise automation plane integrating pre/post migration hooks (DNS, IPAM, CMDB, ServiceNow, firewall rules) and unified Day-2 lifecycle management across VMs and containers."
+    },
+    {
+      "title": "Red Hat OpenShift Official Blog Channel",
+      "url": "https://www.redhat.com/en/blog/channel/red-hat-openshift",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "Continuously updated Red Hat OpenShift engineering blog publishing OpenShift Virtualization architecture guides, release deep dives, and enterprise migration patterns."
+    },
+    {
+      "title": "Red Hat Virtualization Modernization and VMware Migration Solutions",
+      "url": "https://www.redhat.com/en/solutions/virtualization",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "Official Red Hat strategy hub framing phased VMware workload reassessment, vendor-dependency reduction, and separating VM migration from cloud-native application modernization."
+    },
+    {
+      "title": "SUSE Harvester HCI Documentation",
+      "url": "https://docs.harvesterhci.io",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[HYPERVISOR]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "Official installation, VLAN networking, Longhorn storage, VM import, and Rancher integration documentation for Harvester HCI clusters."
+    },
+    {
+      "title": "VMware Cloud Foundation (VCF) Official Product Portal",
+      "url": "https://www.vmware.com/products/cloud-infrastructure/vmware-cloud-foundation",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "Official overview of Broadcom's full-stack private cloud renewal path unifying vSphere, vSAN, NSX, and Aria operations for organizations choosing in-ecosystem continuity."
+    },
+    {
+      "title": "multus-cni 🌟",
+      "url": "https://github.com/k8snetworkplumbingwg/multus-cni",
+      "year": "2025",
+      "stars": 4,
+      "gh_stars": 2969,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "A Container Network Interface (CNI) plugin that enables attaching multiple network interfaces to a single Kubernetes pod, delegating individual networks to auxiliary CNIs (such as Calico, Flannel, or SR-IOV). It remains the absolute standard in 2026 for high-performance networks, telecom applications, and dual-homed containers."
+    },
+    {
+      "title": "Nutanix AHV Enterprise Hypervisor",
+      "url": "https://www.nutanix.com/products/ahv",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[HYPERVISOR]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "Turnkey enterprise KVM-based hyperconverged platform providing Prism Central automation and VMware ESXi migration tooling for risk-averse enterprise private data centers."
+    },
+    {
+      "title": "Proxmox Virtual Environment (Proxmox VE)",
+      "url": "https://www.proxmox.com/en/products/proxmox-virtual-environment/overview",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[HYPERVISOR]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "Open-source European KVM and LXC enterprise virtualization platform (Vienna, Austria) featuring Ceph HCI storage, Software-Defined Networking, live migration, and zero per-core Broadcom lock-in."
+    },
+    {
+      "title": "Red Hat OpenShift 5 Product Overview",
+      "url": "https://www.redhat.com/en/technologies/cloud-computing/openshift-5",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "Official Red Hat product portal for OpenShift 5 covering agentic operations, zero-trust post-quantum security, unified container/VM/AI workloads, and predictable multi-year lifecycles."
+    },
+    {
+      "title": "SUSE Harvester Hyperconverged Infrastructure",
+      "url": "https://harvesterhci.io",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[HYPERVISOR]",
+        "[LEGACY]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "Kubernetes-native open-source HCI built on KubeVirt and Longhorn, running legacy VMs and modern containers side-by-side in Rancher-managed private data centers."
+    },
+    {
+      "title": "Talos Linux by Sidero Labs",
+      "url": "https://www.talos.dev",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[HYPERVISOR]",
+        "[SOVEREIGN-EU]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "Immutable, API-driven Kubernetes OS eliminating SSH and mutable Linux packages — the gold standard for running secure, declarative Kubernetes on Hetzner bare metal, OVH/Scaleway metal, Proxmox, or colocation."
+    },
+    {
+      "title": "What is New in Red Hat OpenShift Virtualization 5",
+      "url": "https://www.redhat.com/en/blog/unlocking-next-generation-workloads-whats-new-red-hat-openshift-virtualization-5",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "Official Red Hat deep dive into OpenShift Virtualization 5, introducing Virtualization Autopilot Day-1 baselines, native VM templates, natural-language VM provisioning via Lightspeed, and direct migration from Microsoft Hyper-V."
+    },
+    {
+      "title": "kubevirt.io 🌟",
+      "url": "https://kubevirt.io",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[HYPERVISOR]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "The home page of KubeVirt, a CNCF-graduating project that enables orchestration of VMs and containers within the same Kubernetes engine."
+    },
+    {
+      "title": "Red Hat Advanced Cluster Management for Kubernetes 🌟",
+      "url": "https://www.redhat.com/en/technologies/management/advanced-cluster-management",
+      "year": "2024",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "Red Hat Advanced Cluster Management (RHACM) for Kubernetes is the premier tool for multi-cluster fleet administration. Based on the open-source Open Cluster Management (OCM) project, it automates bare-metal or cloud provisioned cluster lifecycles, enforces strict declarative security policies (via GitOps), and simplifies cross-cluster networking. It is the enterprise benchmark for orchestrating massive edge, hybrid, or multi-cloud deployments."
+    },
+    {
+      "title": "Red Hat OpenShift Container Storage 4",
+      "url": "https://www.redhat.com/en/technologies/cloud-computing/openshift-data-foundation",
+      "year": "2023",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "Red Hat OpenShift Data Foundation (formerly OpenShift Container Storage 4) delivers software-defined persistent storage engineered for containerized environments. Built on Ceph, Rook, and NooBaa, ODF provides unified block, file, and object storage interfaces directly inside Kubernetes. This architecture simplifies lifecycle operations and enables dynamic provisioning, snapshotting, and disaster recovery across hybrid cloud footprints."
+    }
+  ]
+}

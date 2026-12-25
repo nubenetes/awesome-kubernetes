@@ -11,6 +11,7 @@
     "[SOVEREIGN-EU]",
     "[HYPERVISOR]",
     "[GPU]",
+    "[VIRTUALIZATION]",
     "[NEOCLOUD]",
     "[LEGACY]",
     "[LLM]"
@@ -100,7 +101,8 @@
       "cncf_status": null,
       "tags": [
         "[EMERGING]",
-        "[HYPERVISOR]"
+        "[HYPERVISOR]",
+        "[VIRTUALIZATION]"
       ],
       "summary": "Turnkey enterprise KVM-based hyperconverged platform providing Prism Central automation and VMware ESXi migration tooling for risk-averse enterprise private data centers."
     },
@@ -145,7 +147,8 @@
       "cncf_status": null,
       "tags": [
         "[EMERGING]",
-        "[HYPERVISOR]"
+        "[HYPERVISOR]",
+        "[VIRTUALIZATION]"
       ],
       "summary": "Open-source European KVM and LXC enterprise virtualization platform (Vienna, Austria) featuring Ceph HCI storage, Software-Defined Networking, live migration, and zero per-core Broadcom lock-in."
     },
@@ -188,7 +191,8 @@
       "cncf_status": null,
       "tags": [
         "[HYPERVISOR]",
-        "[LEGACY]"
+        "[LEGACY]",
+        "[VIRTUALIZATION]"
       ],
       "summary": "Kubernetes-native open-source HCI built on KubeVirt and Longhorn, running legacy VMs and modern containers side-by-side in Rancher-managed private data centers."
     },
@@ -218,7 +222,8 @@
       "tags": [
         "[EMERGING]",
         "[HYPERVISOR]",
-        "[SOVEREIGN-EU]"
+        "[SOVEREIGN-EU]",
+        "[VIRTUALIZATION]"
       ],
       "summary": "Immutable, API-driven Kubernetes OS eliminating SSH and mutable Linux packages — the gold standard for running secure, declarative Kubernetes on Hetzner bare metal, OVH/Scaleway metal, Proxmox, or colocation."
     }

@@ -182,6 +182,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <a class="topic-heatcell th-4" href="/kubernetes-backup-migrations/" title="Kubernetes Backup & Migrations — 41 resources"><span class="topic-heatcell__name">Kubernetes Backup & Migrations</span><span class="topic-heatcell__n">41</span></a>
 <a class="topic-heatcell th-4" href="/kubernetes-alternatives/" title="Kubernetes Alternatives — 39 resources"><span class="topic-heatcell__name">Kubernetes Alternatives</span><span class="topic-heatcell__n">39</span></a>
 <a class="topic-heatcell th-4" href="/kubectl-commands/" title="kubectl Commands — 38 resources"><span class="topic-heatcell__name">kubectl Commands</span><span class="topic-heatcell__n">38</span></a>
+<a class="topic-heatcell th-4" href="/vmware-exit-virtualization/" title="VMware Exit & Enterprise Virtualization — 37 resources"><span class="topic-heatcell__name">VMware Exit & Enterprise Virtualization</span><span class="topic-heatcell__n">37</span></a>
 <a class="topic-heatcell th-3" href="/kubernetes-client-libraries/" title="Kubernetes Client Libraries — 36 resources"><span class="topic-heatcell__name">Kubernetes Client Libraries</span><span class="topic-heatcell__n">36</span></a>
 <a class="topic-heatcell th-3" href="/ocp3/" title="OCP 3 — 30 resources"><span class="topic-heatcell__name">OCP 3</span><span class="topic-heatcell__n">30</span></a>
 <a class="topic-heatcell th-3" href="/ocp5/" title="OCP 5 — 26 resources"><span class="topic-heatcell__name">OCP 5</span><span class="topic-heatcell__n">26</span></a>
@@ -451,6 +452,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 - **[OpenShift](./openshift.md)** <span class="topic-count">75</span>
 - **[Rancher](./rancher.md)** <span class="topic-count">67</span>
 - **[Serverless](./serverless.md)** <span class="topic-count">64</span>
+- **[VMware Exit & Enterprise Virtualization](./vmware-exit-virtualization.md)** <span class="topic-count">37</span>
 
 </section>
 

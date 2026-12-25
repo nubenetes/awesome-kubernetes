@@ -142,7 +142,7 @@ class NewsDigestEngine:
         ],
         "Virtualization & Private Cloud": [
             "kubernetes-on-premise", "kubernetes-alternatives",
-            "private-cloud-solutions",
+            "private-cloud-solutions", "vmware-exit-virtualization",
         ],
         # --- INDUSTRY / GEO (4) – resolved via geo_region, not slugs ---
         "Americas": [],

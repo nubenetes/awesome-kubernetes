@@ -171,6 +171,7 @@ async def master_orchestrator():
         "Networking, eBPF & Service Mesh": os.getenv("INCLUDE_NETWORKING", "true").lower() == "true",
         "Observability, Security & FinOps": os.getenv("INCLUDE_SEC_OBS", "true").lower() == "true",
         "Red Hat OpenShift & OCP 5": os.getenv("INCLUDE_OPENSHIFT", "true").lower() == "true",
+        "Enterprise Virtualization & VMware Exit": os.getenv("INCLUDE_VIRTUALIZATION", "true").lower() == "true",
         "Cloud Providers (AWS/Azure/GCP)": os.getenv("INCLUDE_CLOUD", "true").lower() == "true",
         "European Sovereign Cloud & Private DCs": os.getenv("INCLUDE_EU_SOVEREIGN", "true").lower() == "true",
         "Neoclouds & GPU AI Clouds": os.getenv("INCLUDE_NEOCLOUDS", "true").lower() == "true",
