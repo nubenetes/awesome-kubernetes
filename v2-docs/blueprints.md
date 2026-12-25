@@ -4,15 +4,15 @@ okf_version: "0.3"
 name: "Nubenetes Visual Architecture Blueprints Gallery"
 trust: verified
 freshness: active
-description: "Interactive visual catalog of all 80 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints."
+description: "Interactive visual catalog of all 81 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints."
 search:
   boost: 3
 ---
 
 # Visual Architecture Blueprints Gallery
 
-!!! info "80 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks"
-    Browse and filter all **80 Nubenetes vector SVG blueprints** by cloud ecosystem, engineering role, or domain track. Every card links directly to its full **Category Deep Dive** (comparison matrix, YAML/CLI patterns, and HTTP-200 official references), full-resolution vector SVG, and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
+!!! info "81 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks"
+    Browse and filter all **81 Nubenetes vector SVG blueprints** by cloud ecosystem, engineering role, or domain track. Every card links directly to its full **Category Deep Dive** (comparison matrix, YAML/CLI patterns, and HTTP-200 official references), full-resolution vector SVG, and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
 
 <div class="nb-bp-gallery" markdown="0">
 <div class="nb-bp-gallery-controls">
@@ -26,7 +26,7 @@ search:
 <label for="nb-bp-track" class="v2-sort-label">Track</label>
 <select id="nb-bp-track" class="v2-sort-select">
 <option value="all" selected>All 7 Tracks</option>
-<option value="1">1. Foundations, Kubernetes and Multi-Cloud Security (16)</option>
+<option value="1">1. Foundations, Kubernetes and Multi-Cloud Security (17)</option>
 <option value="2">2. Kubernetes Virtualization, Multi-Cluster, Storage and Resilience (9)</option>
 <option value="3">3. AI Engineering, Agentic Architectures and RAG (13)</option>
 <option value="4">4. Infrastructure as Code, GitOps and Platform Engineering (17)</option>
@@ -37,22 +37,22 @@ search:
 </div>
 </div>
 <div class="nb-bp-pill-row" role="group" aria-label="Filter blueprints by Cloud, Role, or Companion Asset">
-<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">80</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Azure" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Azure</span><span class="v2-pill-count">24</span></button>
+<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">81</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Azure" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Azure</span><span class="v2-pill-count">25</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="AWS" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">AWS</span><span class="v2-pill-count">17</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="GCP" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">GCP</span><span class="v2-pill-count">8</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; CNCF" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; CNCF</span><span class="v2-pill-count">66</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; CNCF" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; CNCF</span><span class="v2-pill-count">67</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="EU Sovereign &amp; On-Prem" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">EU Sovereign &amp; On-Prem</span><span class="v2-pill-count">15</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Platform &amp; IaC" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Platform &amp; IaC</span><span class="v2-pill-count">37</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; SRE" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; SRE</span><span class="v2-pill-count">55</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">64</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">39</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; SRE" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; SRE</span><span class="v2-pill-count">56</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">65</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">40</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="FinOps &amp; Strategy" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">FinOps &amp; Strategy</span><span class="v2-pill-count">10</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Has Companion Video" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">📺 Video Series</span><span class="v2-pill-count">9</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Has GitHub Repo" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">🐙 GitHub Repo</span><span class="v2-pill-count">5</span></button>
 </div>
 <div class="v2-filter-stats">
-<span class="v2-stats-summary">Showing <strong id="nb-bp-visible">80</strong> of <strong>80</strong> blueprints</span>
+<span class="v2-stats-summary">Showing <strong id="nb-bp-visible">81</strong> of <strong>81</strong> blueprints</span>
 <button type="button" id="nb-bp-reset" class="v2-reset-btn" hidden>Reset filters</button>
 </div>
 </div>
@@ -283,6 +283,20 @@ search:
 <div class="nb-bp-card__actions">
 <a class="nb-bp-card__action" href="/kubernetes-networking/#architectural-blueprint-kubernetes-cni-and-ebpf-data-planes-compared-cilium-vs-calico-vs-ovn-kubernetes-vs-cloud-cnis">📖 Deep Dive</a>
 <a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_k8s_cni_ebpf_cilium_vs_calico_ovn.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="1" data-tags="Azure|Kubernetes &amp; CNCF|Kubernetes &amp; SRE|AI &amp; MLOps|Security &amp; Governance" data-svgs="/images/nubenetes_azure_agc_aks_gateway_api.svg" data-bp-title="Azure Application Gateway for Containers (AGC) on AKS: Managed Gateway API Data Plane vs. AGIC and In-Cluster Proxies" data-deep-url="/kubernetes-networking/#architectural-blueprint-azure-application-gateway-for-containers-agc-on-aks-managed-gateway-api-data-plane-vs-agic-and-in-cluster-proxies" data-search="Azure Application Gateway for Containers (AGC) on AKS: Managed Gateway API Data Plane vs. AGIC and In-Cluster Proxies Azure AGC · AKS · Gateway API v1 · Managed Data Plane · ALB Controller · Delegated Subnet · WAF · BYO vs. Managed Microsoft Azure Application Gateway for Containers (AGC) implements Kubernetes Gateway API (and Ingress) on AKS with a fully managed external data plane: Azure operates the proxy lifecycle in a dedicated delegated subnet forwarding straight to Pod IPs,... Foundations, Kubernetes and Multi-Cloud Security Azure Kubernetes &amp; CNCF Kubernetes &amp; SRE AI &amp; MLOps Security &amp; Governance">
+<a class="nb-bp-card__visual" href="/images/nubenetes_azure_agc_aks_gateway_api.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: Azure Application Gateway for Containers (AGC) on AKS: Managed Gateway API Data Plane vs. AGIC and In-Cluster Proxies"><img class="nb-bp-card__img" src="/images/nubenetes_azure_agc_aks_gateway_api.svg" alt="Azure Application Gateway for Containers (AGC) on AKS: Managed Gateway API Data Plane vs. AGIC and In-Cluster Proxies" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Azure AGC · AKS · Gateway API v1 · Managed Data Plane · ALB Controller · Delegated Subnet · WAF · BYO vs. Managed</span>
+</div>
+<h3 class="nb-bp-card__title">Azure Application Gateway for Containers (AGC) on AKS: Managed Gateway API Data Plane vs. AGIC and In-Cluster Proxies</h3>
+<p class="nb-bp-card__summary">Microsoft Azure Application Gateway for Containers (AGC) implements Kubernetes Gateway API (and Ingress) on AKS with a fully managed external data plane: Azure operates the proxy lifecycle in a dedicated delegated subnet forwarding straight to Pod IPs,...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/kubernetes-networking/#architectural-blueprint-azure-application-gateway-for-containers-agc-on-aks-managed-gateway-api-data-plane-vs-agic-and-in-cluster-proxies">📖 Deep Dive</a>
+<a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_azure_agc_aks_gateway_api.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
 </div>
 </div>
 </article>

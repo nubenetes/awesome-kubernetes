@@ -238,6 +238,15 @@
 - [trstringer.com: Kubernetes Ingress with Contour](https://trstringer.com/kubernetes-ingress-with-contour)
 
 ## Kubernetes Gateway API
+
+<center markdown="1">
+
+[![Azure Application Gateway for Containers (AGC) on AKS: Managed Gateway API Data Plane vs. AGIC and In-Cluster Proxies by Nubenetes](/images/nubenetes_azure_agc_aks_gateway_api.svg)](/images/nubenetes_azure_agc_aks_gateway_api.svg)
+
+</center>
+
+> **Architectural Blueprint ([V2 Azure AGC on AKS Hub](/kubernetes-networking/#architectural-blueprint-azure-application-gateway-for-containers-agc-on-aks-managed-gateway-api-data-plane-vs-agic-and-in-cluster-proxies) · [Microsoft Learn AGC Overview](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/overview) · [Gateway API Docs](https://gateway-api.sigs.k8s.io/)):** Comparing **[Azure Application Gateway for Containers (AGC)](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/overview)** (fully managed external Gateway API data plane over a delegated subnet with near real-time `ALB Controller` → `<unique-id>.alb.azure.com` updates) against legacy **[AGIC](https://learn.microsoft.com/en-us/azure/application-gateway/ingress-controller-overview)** ARM rewrites and cloud-agnostic in-cluster proxies (**[Envoy Gateway](https://gateway.envoyproxy.io/docs/)**, **[Istio](https://istio.io/latest/docs/tasks/traffic-management/ingress/gateway-api/)**).
+
   - [Kubernetes Gateway API](https://github.com/kubernetes-sigs/gateway-api) 🌟 - The Kubernetes Gateway API is a collection of APIs that model service networking in Kubernetes. It aims to provide a more expressive, role-oriented, and extensible successor to the Kubernetes Ingress API, enabling advanced traffic management, routing, and load balancing capabilities.
 
 - [==gateway-api.sigs.k8s.io== 🌟](https://gateway-api.sigs.k8s.io) Gateway API is an open source project managed by the SIG-NETWORK community. It's is a collection of resources that model service networking in Kubernetes. These resources - GatewayClass,Gateway, HTTPRoute, TCPRoute, Service, etc - aim to evolve Kubernetes service networking through expressive, extensible, and role-oriented interfaces that are implemented by many vendors and have broad industry support.

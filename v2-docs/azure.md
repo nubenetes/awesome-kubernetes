@@ -162,7 +162,7 @@ az storage account blob-service-properties update \
 
 </center>
 
-*Cross-Linked Hubs: [Azure 3-Tier Security Checklist (IaaS / VMSS)](azure.md#architectural-blueprint-azure-3-tier-architecture-security-checklist) · [Shared Multi-Tenant AKS Platform](azure.md#architectural-blueprint-enterprise-shared-kubernetes-platforms-on-azure-aks) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth) · [Zero Trust Security](zero-trust-security.md) · [Multi-Region Azure Terraform (`terraform-azure-devops`)](terraform.md#architectural-blueprint-multi-region-azure-terraform-and-azure-devops-simulated-stacks-dual-repo-lineage-and-azurerm-v4-modernization).*
+*Cross-Linked Hubs: [Azure 3-Tier Security Checklist (IaaS / VMSS)](azure.md#architectural-blueprint-azure-3-tier-architecture-security-checklist) · [Shared Multi-Tenant AKS Platform](azure.md#architectural-blueprint-enterprise-shared-kubernetes-platforms-on-azure-aks) · [Azure AGC on AKS (Managed Gateway API)](kubernetes-networking.md#architectural-blueprint-azure-application-gateway-for-containers-agc-on-aks-managed-gateway-api-data-plane-vs-agic-and-in-cluster-proxies) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth) · [Zero Trust Security](zero-trust-security.md) · [Multi-Region Azure Terraform (`terraform-azure-devops`)](terraform.md#architectural-blueprint-multi-region-azure-terraform-and-azure-devops-simulated-stacks-dual-repo-lineage-and-azurerm-v4-modernization).*
 
 
 
