@@ -236,7 +236,7 @@ Additionally, as of May 2026, Nubenetes has reached the **Platinum Operational T
 <!-- HEART_STATS_START -->
 | Metric | Value |
 | :--- | :--- |
-| **Total Technical Resources (Links)** | **21892+** |
+| **Total Technical Resources (Links)** | **21891+** |
 | **Specialized MD Pages** | **194** |
 | **Total Commits** | **8080+** |
 | **Primary AI Engine** | **Google Gemini (Agentic)** |
@@ -328,7 +328,7 @@ pie title Nubenetes Major Ecosystem Pillars
     "CI/CD, Git and GitOps" : 2056
     "SRE, Observability and Platform Eng" : 1824
     "Developer Ecosystem and APIs" : 1660
-    "AI, Agents, MCP and MLOps" : 1310
+    "AI, Agents, MCP and MLOps" : 1309
     "Infra as Code and Config Mgmt" : 1287
     "Security and DevSecOps" : 1059
     "Data, Messaging and Storage" : 916
@@ -347,7 +347,7 @@ pie title Nubenetes Major Ecosystem Pillars
 | **CI/CD, Git and GitOps** | 2,056 | 9.2% | 14 | Git workflows, Argo CD, Flux, Tekton, Jenkins and alternatives, OpenShift Pipelines, SonarQube, OCI registries |
 | **SRE, Observability and Platform Eng** | 1,824 | 8.2% | 13 | Monitoring, Prometheus, Grafana, K8s observability, SRE, DevOps, Developer Portals, Chaos Engineering, QA and TestOps |
 | **Developer Ecosystem and APIs** | 1,660 | 7.5% | 25 | Python, Go, Java and JVM tuning, JavaScript, .NET, REST/gRPC/OpenAPI, Postman, VS Code, Chrome DevTools |
-| **AI, Agents, MCP and MLOps** | 1,310 | 5.9% | 12 | AI Agents and MCP, AI Engineering 2026 Roadmap, Forward Deployed Engineering (FDE), RAG and OKF, Enterprise AI Platforms, LLM Evals, AI Infra, MLOps |
+| **AI, Agents, MCP and MLOps** | 1,309 | 5.9% | 12 | AI Agents and MCP, AI Engineering 2026 Roadmap, Forward Deployed Engineering (FDE), RAG and OKF, Enterprise AI Platforms, LLM Evals, AI Infra, MLOps |
 | **Infra as Code and Config Mgmt** | 1,287 | 5.8% | 8 | Terraform/OpenTofu, Ansible, Crossplane, Pulumi, IaC patterns, Liquibase database migrations |
 | **Security and DevSecOps** | 1,059 | 4.8% | 5 | DevSecOps, Kubernetes security, Policy as Code (OPA/Kyverno), container and supply-chain security |
 | **Data, Messaging and Storage** | 916 | 4.1% | 6 | Relational databases, Crunchy Data PostgreSQL Operator, NoSQL, Kafka/NATS/RabbitMQ messaging, YAML |
@@ -362,7 +362,7 @@ Reflecting Nubenetes' mission of global access while maintaining technical Engli
 <!-- SUB_ECO_CHART_START -->
 ```mermaid
 pie title Linguistic Diversity (Global Access)
-    "English" : 19702
+    "English" : 19701
     "Spanish" : 1313
     "French" : 218
     "Others" : 656

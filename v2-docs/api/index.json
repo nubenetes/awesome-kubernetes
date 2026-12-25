@@ -12,11 +12,11 @@
     "v1_archive": "https://nubenetes.com/v1/"
   },
   "stats": {
-    "v1_total_inventory": 21892,
-    "v2_total_resources": 17696,
-    "v2_verified_online": 13527,
-    "v2_fresh_2025_2026": 4784,
-    "v2_deep_ai_summaries": 12596,
+    "v1_total_inventory": 21891,
+    "v2_total_resources": 17695,
+    "v2_verified_online": 13526,
+    "v2_fresh_2025_2026": 4783,
+    "v2_deep_ai_summaries": 12595,
     "v2_cncf_projects": 64,
     "v2_categories": 165,
     "v2_architecture_blueprints": 82
@@ -1051,6 +1051,22 @@
           "summary": "Practical cloud-engineering breakdown explaining how Forward Deployed Engineers differ from solutions architects, consultants, and core product engineers when embedded inside customer production cloud and AI..."
         },
         {
+          "title": "OpenAI Careers: Forward Deployed Engineer (FDE) Role Specification",
+          "url": "https://openai.com/careers/forward-deployed-engineer-%28fde%29-sf-san-francisco",
+          "year": "2026",
+          "stars": 4,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[AI]",
+            "[CASE STUDY]",
+            "[ENTERPRISE-STABLE]",
+            "[FDE]"
+          ],
+          "summary": "Primary-source role specification from OpenAI illustrating how frontier AI labs define embedded production delivery, enterprise integration ownership, and upstream product feedback loops for Forward Deployed Engineers."
+        },
+        {
           "title": "Wikipedia: Forward Deployed Engineer",
           "url": "https://en.wikipedia.org/wiki/Forward_deployed_engineer",
           "year": "2026",
@@ -1080,21 +1096,6 @@
             "[GUIDE]"
           ],
           "summary": "MIT-licensed open-source curriculum covering how to design, build, and operate production AI agents, including dedicated Chapter 19 coverage on operations, runbook automation, and forward-deployed agent skills."
-        },
-        {
-          "title": "Forward Deployed Engineer Playbooks (rpraharaj/forward-deployed-engineer)",
-          "url": "https://github.com/rpraharaj/forward-deployed-engineer",
-          "year": "2026",
-          "stars": 4,
-          "gh_stars": 51,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[AI-AGENTS]",
-            "[ENTERPRISE-STABLE]",
-            "[FDE]"
-          ],
-          "summary": "MIT-licensed open-source agent playbooks focused on onboarding to unfamiliar enterprise codebases, designing production integrations, enforcing safe agent actions, and handing off deployments with verifiable evidence."
         }
       ]
     },
