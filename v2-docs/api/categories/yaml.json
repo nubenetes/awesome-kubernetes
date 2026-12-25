@@ -4,8 +4,8 @@
   "title": "YAML",
   "dimension": "Data & Advanced Analytics",
   "url": "https://nubenetes.com/yaml/",
-  "resource_count": 73,
-  "fresh_2025_2026_count": 15,
+  "resource_count": 74,
+  "fresh_2025_2026_count": 16,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[DE FACTO STANDARD]",
@@ -439,6 +439,19 @@
       "summary": "A specialized, terminal-based syntax highlighter designed explicitly for YAML configurations. Unlike generic highlighters, yh identifies YAML indentation rules and formats outputs from standard pipelines. It is highly useful for reviewing massive Kubernetes manifests directly in terminals."
     },
     {
+      "title": "flashjson.dev: Kubernetes YAML Validator",
+      "url": "https://flashjson.dev/k8s-yaml-validator",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Browser-based checker for common manifest mistakes: outdated apiVersion, selectors that don't match pod labels, invalid resource quantities and unquoted env values, plus warnings for unpinned images, missing requests or memory limits, and missing probes. Handles multi-document files. It does not validate against the full Kubernetes schema."
+    },
+    {
       "title": "kadet-hub",
       "url": "https://kadet-hub.org",
       "year": "2026",
@@ -661,19 +674,6 @@
         "[LEGACY]"
       ],
       "summary": "Technical documentation and implementation reference for 10 useful Git commands you wish existed – and their alternatives covering Git Distributed Version-Control System in Git (github.com)."
-    },
-    {
-      "title": "javascript.plainenglish.io: Everything You Need To Know About YAML Files",
-      "url": "https://javascript.plainenglish.io/everything-you-need-to-know-about-yaml-files-5423358cc5c9?gi=d99ca1ea538c",
-      "year": "N/A",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Technical documentation and implementation reference for javascript.plainenglish.io: Everything You Need To Know About YAML Files covering Introduction. Templating YAML Files in Yaml (javascript.plainenglish.io)."
     }
   ]
 }

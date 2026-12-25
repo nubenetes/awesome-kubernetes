@@ -797315,10 +797315,49 @@ https://depot.dev/docs/container-builds/overview:
     buildx bake` and Compose builds on remote BuildKit builders. The layer cache persists
     on NVMe storage and is shared between developers and CI jobs, and multi-platform
     images build on native x86 and Arm machines instead of under QEMU emulation.'
+  year: '2026'
+  stars: 3
   ai_summary: Hosted build service (commercial) that runs `docker build`, `docker
     buildx bake` and Compose builds on remote BuildKit builders. The layer cache persists
     on NVMe storage and is shared between developers and CI jobs, and multi-platform
     images build on native x86 and Arm machines instead of under QEMU emulation.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-23T21:10:23.680907+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
+  hierarchy:
+  - The Container Stack
+  - Docker
+  - Reducing Build Time
+  tags:
+  - '[EMERGING]'
+  v1_locations:
+  - docs/docker.md
+  v2_locations:
+  - docker.md
+  youtube_mosaic: {}
+https://flashjson.dev/k8s-yaml-validator:
+  title: 'flashjson.dev: Kubernetes YAML Validator'
+  description: '- Browser-based checker for common manifest mistakes: outdated apiVersion,
+    selectors that don''t match pod labels, invalid resource quantities and unquoted
+    env values, plus warnings for unpinned images, missing requests or memory limits,
+    and missing probes. Handles multi-document files. It does not validate against
+    the full Kubernetes schema.'
+  ai_summary: 'Browser-based checker for common manifest mistakes: outdated apiVersion,
+    selectors that don''t match pod labels, invalid resource quantities and unquoted
+    env values, plus warnings for unpinned images, missing requests or memory limits,
+    and missing probes. Handles multi-document files. It does not validate against
+    the full Kubernetes schema.'
   year: '2026'
   stars: 3
   status: online
@@ -797326,14 +797365,14 @@ https://depot.dev/docs/container-builds/overview:
   resource_type: Reference
   complexity: Intermediate
   hierarchy:
-  - The Container Stack
-  - Docker
-  - Reducing Build Time
+  - Data & Advanced Analytics
+  - YAML
+  - YAML Validators
   v1_locations:
-  - docs/docker.md
+  - docs/yaml.md
   v2_locations:
-  - docker.md
+  - yaml.md
   addition_method: manual
-  discovered_at: '2026-12-23T21:10:23.680907+01:00'
+  discovered_at: '2026-12-25T13:34:36.136115+01:00'
   tags:
   - '[EMERGING]'

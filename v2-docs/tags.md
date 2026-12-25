@@ -61,7 +61,7 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 <a class="v2-heat-tag v2-heat-2" href="#edge-ai" title="9 resources">Edge-Ai<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#edge-computing" title="5 resources">Edge-Computing<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#embeddings" title="4 resources">Embeddings<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-5" href="#emerging" title="957 resources">Emerging<span class="v2-heat-n">957</span></a>
+<a class="v2-heat-tag v2-heat-5" href="#emerging" title="958 resources">Emerging<span class="v2-heat-n">958</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#enterprise-ai" title="4 resources">Enterprise-Ai<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-5" href="#enterprise-stable" title="1369 resources">Enterprise-Stable<span class="v2-heat-n">1369</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#etcd" title="3 resources">Etcd<span class="v2-heat-n">3</span></a>
@@ -166,7 +166,7 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 
 1. [De Facto Standard](#de-facto-standard) (1280 resources)
 1. [Enterprise-Stable](#enterprise-stable) (1369 resources)
-1. [Emerging](#emerging) (957 resources)
+1. [Emerging](#emerging) (958 resources)
 1. [Guide](#guide) (1254 resources)
 1. [Case Study](#case-study) (180 resources)
 1. [Community-Tool](#community-tool) (8224 resources)
@@ -334,7 +334,7 @@ Resources indexed by their primary source language or document format.
 ## Emerging {#emerging}
 
 <details markdown="1">
-<summary>Click to view top 60 of 957 resources under Emerging</summary>
+<summary>Click to view top 60 of 958 resources under Emerging</summary>
 
   - **(2026)** [Perses v0.55.1 Release](https://github.com/perses/perses/releases/tag/v0.55.1) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./aws.md)*
   - **(2026)** [Proxmox VE Terraform Provider (bpg/proxmox)](https://github.com/bpg/terraform-provider-proxmox) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — *Go to [Section](./eu-cloud-iac-maturity.md)*
@@ -344,13 +344,13 @@ Resources indexed by their primary source language or document format.
   - **(2026)** [Terraform Best Practices](https://github.com/antonbabenko/terraform-best-practices) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — *Go to [Section](./gitops.md)*
   - **(2026)** [akuity/awesome-argo 🌟](https://github.com/akuity/awesome-argo) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./other-awesome-lists.md)*
   - **(2026)** [KAI Scheduler v0.14.13](https://github.com/kai-scheduler/KAI-Scheduler/releases/tag/v0.14.13) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> — *Go to [Section](./kubernetes-operators-controllers.md)*
-  - **(2026)** [GitHub: AnswerDotAI/llms-txt (/llms.txt Specification)](https://github.com/AnswerDotAI/llms-txt) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — *Go to [Section](./ai-rag-okf.md)*
   - **(2026)** [mlrun](https://github.com/mlrun/mlrun) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> — *Go to [Section](./kubernetes-tools.md)*
   - **(2026)** [github.com/openappsec/openappsec](https://github.com/openappsec/openappsec) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./devsecops.md)*
   - **(2026)** [Cluster API Provider Hetzner (CAPH by Syself)](https://github.com/syself/cluster-api-provider-hetzner) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — *Go to [Section](./eu-cloud-iac-maturity.md)*
   - **(2026)** [cncf/tag-security: CNCF Security Technical Advisory Group 🌟](https://github.com/cncf/tag-security) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./devsecops.md)*
   - **(2026)** [SquadcastHub/awesome-sre-tools](https://github.com/SquadcastHub/awesome-sre-tools) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./other-awesome-lists.md)*
   - **(2026)** [Kubernetes LeaderWorkerSet & DisaggregatedSet v1.1.0](https://github.com/kubernetes-sigs/lws/releases/tag/v1.1.0) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./kubernetes-operators-controllers.md)*
+  - **(2026)** [GitHub: AnswerDotAI/llms-txt (/llms.txt Specification)](https://github.com/AnswerDotAI/llms-txt) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — *Go to [Section](./ai-rag-okf.md)*
   - **(2026)** [OpenShift MicroShift 4.21.44-202612010846.p0](https://github.com/openshift/microshift/releases/tag/4.21.44-202612010846.p0) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./ocp4.md)*
   - **(2026)** [Gateway API Inference Extension (Kubernetes SIG Network)](https://github.com/kubernetes-sigs/gateway-api-inference-extension) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> — *Go to [Section](./neoclouds-iac-finops-sla.md)*
   - **(2025)** [Awesome CI/CD 🌟](https://github.com/cicdops/awesome-ciandcd) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./cicd.md)*
@@ -397,7 +397,7 @@ Resources indexed by their primary source language or document format.
   - **(2026)** [Gemini API Tool Retrieval for Efficient Agent Scaling](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [Harness Engineering Through Configuration: What VAKRA Taught CUGA](https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./ai-agents-mcp.md)*
 
-*... and 897 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
+*... and 898 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>
@@ -675,10 +675,10 @@ Resources indexed by their primary source language or document format.
   - **(2020)** [==Krane 🌟==](https://github.com/appvia/krane) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — *Go to [Section](./kubernetes-security.md)*
   - **(2024)** [==ODO: OpenShift Command line for Developers 🌟==](https://github.com/redhat-developer/odo) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — *Go to [Section](./openshift-pipelines.md)*
   - **(2020)** [==kubectl-debug==](https://github.com/aylei/kubectl-debug) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — *Go to [Section](./kubernetes-troubleshooting.md)*
-  - **(2026)** [==sherifabdlnaby/kubephp==](https://github.com/sherifabdlnaby/kubephp) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — *Go to [Section](./container-managers.md)*
   - **(2026)** [==KubeFed: Kubernetes Cluster Federation==](https://github.com/kubernetes-retired/kubefed) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — *Go to [Section](./kubernetes.md)*
   - **(2026)** [==Azure/azure-workload-identity==](https://github.com/Azure/azure-workload-identity) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — *Go to [Section](./kubernetes-tools.md)*
   - **(2020)** [==kubernetes-sigs/hierarchical-namespaces: The Hierarchical Namespace Controller (HNC)==](https://github.com/kubernetes-retired/hierarchical-namespaces) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — *Go to [Section](./kubernetes-tools.md)*
+  - **(2026)** [==sherifabdlnaby/kubephp==](https://github.com/sherifabdlnaby/kubephp) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — *Go to [Section](./container-managers.md)*
   - **(2021)** [==github: Flux==](https://github.com/fluxcd/flux) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — *Go to [Section](./flux.md)*
   - **(2022)** [==openpitrix 🌟==](https://github.com/openpitrix/openpitrix) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — *Go to [Section](./kubernetes-tools.md)*
   - **(2022)** [==loft-sh/kiosk==](https://github.com/loft-sh/kiosk) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — *Go to [Section](./kubernetes-tools.md)*

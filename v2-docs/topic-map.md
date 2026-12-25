@@ -193,7 +193,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <div class="topic-heatmap__cells">
 <a class="topic-heatcell th-5" href="/message-queue/" title="Message Queue — 226 resources"><span class="topic-heatcell__name">Message Queue</span><span class="topic-heatcell__n">226</span></a>
 <a class="topic-heatcell th-5" href="/databases/" title="Databases — 147 resources"><span class="topic-heatcell__name">Databases</span><span class="topic-heatcell__n">147</span></a>
-<a class="topic-heatcell th-4" href="/yaml/" title="YAML — 73 resources"><span class="topic-heatcell__name">YAML</span><span class="topic-heatcell__n">73</span></a>
+<a class="topic-heatcell th-4" href="/yaml/" title="YAML — 74 resources"><span class="topic-heatcell__name">YAML</span><span class="topic-heatcell__n">74</span></a>
 <a class="topic-heatcell th-4" href="/crunchydata/" title="Crunchy Data — 62 resources"><span class="topic-heatcell__name">Crunchy Data</span><span class="topic-heatcell__n">62</span></a>
 <a class="topic-heatcell th-3" href="/nosql/" title="NoSQL — 34 resources"><span class="topic-heatcell__name">NoSQL</span><span class="topic-heatcell__n">34</span></a>
 </div>
@@ -460,7 +460,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 - **[Databases](./databases.md)** <span class="topic-count">147</span>
 - **[Message Queue](./message-queue.md)** <span class="topic-count">226</span>
 - **[NoSQL](./nosql.md)** <span class="topic-count">34</span>
-- **[YAML](./yaml.md)** <span class="topic-count">73</span>
+- **[YAML](./yaml.md)** <span class="topic-count">74</span>
 
 </section>
 

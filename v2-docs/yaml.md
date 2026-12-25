@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "YAML and JSON. Templating YAML with YAML Processors. Static Checking of Kubernetes YAML Files"
 dimension: "Data & Advanced Analytics"
-resource_count: 73
-fresh_2025_2026_count: 15
+resource_count: 74
+fresh_2025_2026_count: 16
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/yaml.md"
@@ -13,7 +13,7 @@ description: "Top YAML resources for 2026, AI-ranked: Polaris, KubeLinter and mo
 # YAML and JSON. Templating YAML with YAML Processors. Static Checking of Kubernetes YAML Files
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Data &amp; Advanced Analytics</span><span class="v2-intel-chip"><strong>73</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>15</strong> Fresh (2025–2026)</span><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 73 Links ↓</a><a class="v2-intel-v1" href="/v1/yaml/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Data &amp; Advanced Analytics</span><span class="v2-intel-chip"><strong>74</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>16</strong> Fresh (2025–2026)</span><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 74 Links ↓</a><a class="v2-intel-v1" href="/v1/yaml/">📚 V1 Archive ↗</a></div>
 </div>
 
 
@@ -251,6 +251,9 @@ description: "Top YAML resources for 2026, AI-ranked: Polaris, KubeLinter and mo
 #### Developer Experience
 
   - **(2020)** [theketchio/ketch 🌟](https://github.com/theketchio/ketch) <span class='md-tag md-tag--info'>⭐ 661</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2025-04-09'>🟢 2025-04</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An application-focused interface that delivers PaaS-like abstractions directly on top of raw Kubernetes API layers. Ketch handles networking, domain configurations, and ingress controls through unified application interfaces.
+## YAML Validators (1)
+
+  - **(2026)** [flashjson.dev: Kubernetes YAML Validator](https://flashjson.dev/k8s-yaml-validator) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Browser-based checker for common manifest mistakes: outdated apiVersion, selectors that don't match pod labels, invalid resource quantities and unquoted env values, plus warnings for unpinned images, missing requests or memory limits, and missing probes. Handles multi-document files. It does not validate against the full Kubernetes schema.
 ## Architectural Foundations
 
 ### Git

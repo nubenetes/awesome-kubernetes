@@ -12,11 +12,11 @@
     "v1_archive": "https://nubenetes.com/v1/"
   },
   "stats": {
-    "v1_total_inventory": 21872,
-    "v2_total_resources": 17675,
-    "v2_verified_online": 13506,
-    "v2_fresh_2025_2026": 4763,
-    "v2_deep_ai_summaries": 12575,
+    "v1_total_inventory": 21873,
+    "v2_total_resources": 17676,
+    "v2_verified_online": 13507,
+    "v2_fresh_2025_2026": 4764,
+    "v2_deep_ai_summaries": 12576,
     "v2_cncf_projects": 64,
     "v2_categories": 164,
     "v2_architecture_blueprints": 80
@@ -11323,8 +11323,8 @@
       "v1_url": "https://nubenetes.com/v1/yaml/",
       "api_url": "https://nubenetes.com/api/categories/yaml.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/yaml.md",
-      "resource_count": 73,
-      "fresh_2025_2026_count": 15,
+      "resource_count": 74,
+      "fresh_2025_2026_count": 16,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
