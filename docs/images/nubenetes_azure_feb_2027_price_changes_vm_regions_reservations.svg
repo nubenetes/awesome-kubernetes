@@ -1,0 +1,284 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">Azure February 1, 2027 Price Changes — Legacy VMs, 7-Region Hikes, Reservation Exchange Rules and 6-Step FinOps Checklist</title>
+  <desc id="desc">Original dark-slate Nubenetes visual architecture blueprint summarizing the February 1, 2027 Microsoft Azure price and policy changes: ~25% reported worldwide increase on retiring legacy VM series (with DS3 v2 vs D4s v5 EUR/USD East US comparison and 28 GiB temp-disk warning), +8% to +17% regional increases across 7 regions (North Europe 17%, France Central and South 11%, West Europe 9%, Norway East and West 9%, Southeast Asia 8%), Reservation exchange cutoff (multiple through Jan 31, 1 final if bought before Feb 1, 0 from Feb 1, auto-renew trap), Agreement impact matrix (Reservation, Savings Plan, EA/MCA), and a 6-step pre-deadline FinOps audit checklist.</desc>
+  <defs>
+    <style>
+      .font { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .h1 { font-size: 20.5px; font-weight: 800; fill: #F8FAFC; }
+      .sub { font-size: 11.4px; font-weight: 500; fill: #94A3B8; }
+      .band-title { font-size: 11.2px; font-weight: 800; letter-spacing: 0.85px; }
+      .card-title { font-size: 12.6px; font-weight: 800; fill: #F8FAFC; }
+      .body { font-size: 10.3px; font-weight: 500; fill: #CBD5E1; }
+      .body-sm { font-size: 9.8px; font-weight: 500; fill: #CBD5E1; }
+      .muted { font-size: 9.5px; font-weight: 500; fill: #94A3B8; }
+      .pill { font-size: 9.5px; font-weight: 800; letter-spacing: 0.45px; }
+      .tag { font-size: 9.1px; font-weight: 700; letter-spacing: 0.25px; }
+      .num-badge { font-size: 9.8px; font-weight: 900; fill: #090E1A; }
+      .big-stat { font-size: 25px; font-weight: 900; }
+    </style>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1E293B"/>
+    </pattern>
+    <linearGradient id="hdr-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E1B4B"/>
+      <stop offset="50%" stop-color="#0F1B33"/>
+      <stop offset="100%" stop-color="#0C2A2A"/>
+    </linearGradient>
+    <linearGradient id="card-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#131D33"/>
+      <stop offset="100%" stop-color="#0E1729"/>
+    </linearGradient>
+    <linearGradient id="bar-indigo" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <linearGradient id="bar-sky" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="bar-emerald" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1600" height="1120" fill="#090E1A" rx="16"/>
+  <rect width="1600" height="1120" fill="url(#dots)" rx="16" opacity="0.65"/>
+
+  <!-- ==================== HEADER BANNER (y=18..94) ==================== -->
+  <rect x="28" y="18" width="1544" height="76" rx="12" fill="url(#hdr-bg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="30" width="114" height="52" rx="10" fill="#0B2545" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="101" y="52" text-anchor="middle" class="font" font-size="11.6" font-weight="900" fill="#7DD3FC">AZURE</text>
+  <text x="101" y="70" text-anchor="middle" class="font" font-size="10.4" font-weight="800" fill="#FDE68A">FEB 2027</text>
+  <text x="174" y="50" class="font h1">Azure February 1, 2027 Price Changes — Legacy VMs, 7-Region Hikes &amp; Reservation Rules</text>
+  <text x="174" y="74" class="font sub">Pre-Deadline FinOps Defense: ~25% Retiring VM Series · +8%–17% Regional Hikes (6 EU Regions) · 1 Final Reservation Exchange · 6-Step Audit</text>
+  <rect x="1166" y="36" width="390" height="40" rx="10" fill="#132238" stroke="#F59E0B" stroke-width="1.4"/>
+  <text x="1361" y="60" text-anchor="middle" class="font pill" fill="#FDE68A">DEADLINE: JAN 31 / FEB 1, 2027 · ADVISORY JGW1-KG0</text>
+
+  <!-- ==================== BAND 1: SHOCK 1 (LEFT) & SHOCK 2 (RIGHT) (y=108..438) ==================== -->
+  <!-- Left Card: ~25% Worldwide Retiring Legacy VM Series (x=28, w=764, y=108, h=330) -->
+  <rect x="28" y="108" width="764" height="330" rx="12" fill="#0D1526" stroke="#818CF8" stroke-opacity="0.6" stroke-width="1.4"/>
+  <rect x="44" y="120" width="466" height="22" rx="6" fill="#1E1B4B" stroke="#818CF8" stroke-width="1"/>
+  <text x="277" y="135" text-anchor="middle" class="font band-title" fill="#C7D2FE">1. ~25% WORLDWIDE INCREASE — RETIRING LEGACY VM SERIES</text>
+  <text x="776" y="135" text-anchor="end" class="font tag" fill="#A5B4FC">RETIRING MAY 2027 – NOV 2028</text>
+
+  <!-- Stat Box Left -->
+  <rect x="44" y="154" width="154" height="106" rx="10" fill="#1E1B4B" stroke="#6366F1" stroke-width="1.2"/>
+  <text x="121" y="190" text-anchor="middle" class="font big-stat" fill="#C7D2FE">~+25%</text>
+  <text x="121" y="211" text-anchor="middle" class="font body-sm" fill="#E0E7FF" font-weight="700">Reported increase</text>
+  <text x="121" y="227" text-anchor="middle" class="font muted">Select older VM series</text>
+  <text x="121" y="242" text-anchor="middle" class="font muted">worldwide (partners)</text>
+
+  <!-- Affected Series Table -->
+  <rect x="212" y="154" width="564" height="106" rx="10" fill="url(#card-dark)" stroke="#334155" stroke-width="1.1"/>
+  <text x="226" y="175" class="font tag" fill="#A5B4FC">AFFECTED LEGACY VM SERIES (CHECK YOUR INVENTORY)</text>
+  <text x="226" y="196" class="font body-sm"><tspan fill="#94A3B8" font-weight="700">General:</tspan>  <tspan class="mono" fill="#F8FAFC">Av2 · Amv2 · Bv1 · D · Ds · Dv2 · Dsv2</tspan></text>
+  <text x="226" y="214" class="font body-sm"><tspan fill="#94A3B8" font-weight="700">Compute:</tspan>  <tspan class="mono" fill="#F8FAFC">F · Fs · Fsv2</tspan>   <tspan fill="#94A3B8" font-weight="700">Memory:</tspan> <tspan class="mono" fill="#F8FAFC">G · Gs</tspan></text>
+  <text x="226" y="232" class="font body-sm"><tspan fill="#94A3B8" font-weight="700">Storage:</tspan>  <tspan class="mono" fill="#F8FAFC">Ls · Lsv2</tspan>        <tspan fill="#94A3B8" font-weight="700">Special:</tspan> <tspan class="mono" fill="#F8FAFC">NP · HC</tspan></text>
+  <text x="226" y="249" class="font muted">Linux East US, 730h/mo PAYG baseline · EUR approx. at 1 USD ≈ 0.92 EUR</text>
+
+  <!-- Cost Comparison Bars -->
+  <rect x="44" y="272" width="732" height="106" rx="10" fill="url(#card-dark)" stroke="#334155" stroke-width="1.1"/>
+  <text x="58" y="292" class="font tag" fill="#E2E8F0">MONTHLY RETAIL COMPARISON — DS3 v2 (4 vCPU, 28 GiB TEMP) VS. D4s v5 (4 vCPU)</text>
+  <!-- DS3 v2 bar -->
+  <text x="58" y="317" class="font body-sm" fill="#E2E8F0" font-weight="700">DS3 v2 (legacy)</text>
+  <rect x="196" y="303" width="320" height="20" rx="4" fill="#312E81" stroke="#6366F1" stroke-width="1"/>
+  <rect x="516" y="303" width="80" height="20" rx="4" fill="url(#bar-indigo)"/>
+  <text x="356" y="317" text-anchor="middle" class="font body-sm" fill="#E0E7FF" font-weight="700">Today ~€197 ($214)</text>
+  <text x="606" y="317" class="font body-sm" fill="#FDA4AF" font-weight="800">Est. ~€246 ($267) +25%</text>
+  <!-- D4s v5 bar -->
+  <text x="58" y="348" class="font body-sm" fill="#6EE7B7" font-weight="700">D4s v5 (modern)</text>
+  <rect x="196" y="334" width="209" height="20" rx="4" fill="url(#bar-emerald)"/>
+  <text x="415" y="348" class="font body-sm" fill="#6EE7B7" font-weight="800">~€129 ($140) — 34% cheaper today (~48% post-Feb 1)</text>
+  <text x="58" y="368" class="font muted">No regional or legacy increase listed for D4s v5 (East US reference); verify local EU SKU availability &amp; pricing.</text>
+
+  <!-- Temp-disk warning strip -->
+  <rect x="44" y="388" width="732" height="36" rx="7" fill="#21170B" stroke="#F59E0B" stroke-width="1.1"/>
+  <text x="58" y="410" class="font body-sm" fill="#FDE68A"><tspan font-weight="800">RESIZE TRAP:</tspan> DS3 v2 includes <tspan class="mono" fill="#F8FAFC">28 GiB</tspan> temp storage; <tspan class="mono" fill="#F8FAFC">D4s v5</tspan> has none — pick <tspan class="mono" fill="#6EE7B7">D4ds v5</tspan> if needed &amp; verify data-disk limits.</text>
+
+  <!-- Right Card: +8% to +17% Regional Hikes (x=808, w=764, y=108, h=330) -->
+  <rect x="808" y="108" width="764" height="330" rx="12" fill="#0D1526" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1.4"/>
+  <rect x="824" y="120" width="466" height="22" rx="6" fill="#0F2544" stroke="#38BDF8" stroke-width="1"/>
+  <text x="1057" y="135" text-anchor="middle" class="font band-title" fill="#7DD3FC">2. +8% TO +17% REGIONAL INCREASES — 7 REGIONS (6 IN EUROPE)</text>
+  <text x="1556" y="135" text-anchor="end" class="font tag" fill="#38BDF8">EFFECTIVE FEB 1, 2027</text>
+
+  <!-- Stat Box Right -->
+  <rect x="824" y="154" width="154" height="106" rx="10" fill="#0F2544" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="901" y="190" text-anchor="middle" class="font big-stat" fill="#7DD3FC">+8–17%</text>
+  <text x="901" y="211" text-anchor="middle" class="font body-sm" fill="#E0F2FE" font-weight="700">Regional uplift</text>
+  <text x="901" y="227" text-anchor="middle" class="font muted">Select VMs &amp; storage</text>
+  <text x="901" y="242" text-anchor="middle" class="font muted">6 EU + 1 APAC regions</text>
+
+  <!-- What to Check box -->
+  <rect x="992" y="154" width="564" height="106" rx="10" fill="url(#card-dark)" stroke="#334155" stroke-width="1.1"/>
+  <text x="1006" y="175" class="font tag" fill="#7DD3FC">AFFECTED SERVICES TO AUDIT IN THESE 7 REGIONS</text>
+  <text x="1006" y="197" class="font body-sm">• <tspan fill="#F8FAFC" font-weight="700">Compute VMs:</tspan> <tspan class="mono" fill="#7DD3FC">v3 – v6</tspan> series, plus AMD-based <tspan class="mono" fill="#FDE68A">Dasv7</tspan> and <tspan class="mono" fill="#FDE68A">Easv7</tspan></text>
+  <text x="1006" y="216" class="font body-sm">• <tspan fill="#F8FAFC" font-weight="700">Block Storage:</tspan> Azure <tspan class="mono" fill="#E2E8F0">Managed Disks</tspan> (OS &amp; attached data disks)</text>
+  <text x="1006" y="235" class="font body-sm">• <tspan fill="#F8FAFC" font-weight="700">Object / Lake Storage:</tspan> <tspan class="mono" fill="#E2E8F0">Blob Storage v2</tspan> &amp; <tspan class="mono" fill="#E2E8F0">ADLS Gen2</tspan></text>
+  <text x="1006" y="250" class="font muted">Impacts active AKS/VM node pools, persistent volumes, and analytics lakes in Europe.</text>
+
+  <!-- Regional Percentage Bars -->
+  <rect x="824" y="272" width="732" height="106" rx="10" fill="url(#card-dark)" stroke="#334155" stroke-width="1.1"/>
+  <text x="838" y="290" class="font tag" fill="#E2E8F0">REPORTED INCREASE BY REGION (7 AFFECTED REGIONS)</text>
+  <!-- North Europe 17% -->
+  <text x="838" y="309" class="font body-sm" fill="#F8FAFC">North Europe (IE)</text>
+  <rect x="1014" y="297" width="380" height="13" rx="3" fill="#0B192E"/>
+  <rect x="1014" y="297" width="380" height="13" rx="3" fill="url(#bar-sky)"/>
+  <text x="1404" y="309" class="font body-sm" fill="#FDA4AF" font-weight="800">+17%</text>
+  <!-- France Central, South 11% -->
+  <text x="838" y="326" class="font body-sm" fill="#CBD5E1">France Central &amp; South</text>
+  <rect x="1014" y="314" width="380" height="13" rx="3" fill="#0B192E"/>
+  <rect x="1014" y="314" width="246" height="13" rx="3" fill="url(#bar-sky)"/>
+  <text x="1270" y="326" class="font body-sm" fill="#FDE68A" font-weight="800">+11%</text>
+  <!-- West Europe 9% -->
+  <text x="838" y="343" class="font body-sm" fill="#CBD5E1">West Europe (NL)</text>
+  <rect x="1014" y="331" width="380" height="13" rx="3" fill="#0B192E"/>
+  <rect x="1014" y="331" width="201" height="13" rx="3" fill="url(#bar-sky)"/>
+  <text x="1225" y="343" class="font body-sm" fill="#7DD3FC" font-weight="800">+9%</text>
+  <!-- Norway East, West 9% -->
+  <text x="838" y="360" class="font body-sm" fill="#CBD5E1">Norway East &amp; West</text>
+  <rect x="1014" y="348" width="380" height="13" rx="3" fill="#0B192E"/>
+  <rect x="1014" y="348" width="201" height="13" rx="3" fill="url(#bar-sky)"/>
+  <text x="1225" y="360" class="font body-sm" fill="#7DD3FC" font-weight="800">+9%</text>
+  <!-- Southeast Asia 8% -->
+  <text x="838" y="374" class="font body-sm" fill="#CBD5E1">Southeast Asia (SG)</text>
+  <rect x="1014" y="363" width="380" height="12" rx="3" fill="#0B192E"/>
+  <rect x="1014" y="363" width="179" height="12" rx="3" fill="url(#bar-sky)"/>
+  <text x="1203" y="374" class="font body-sm" fill="#7DD3FC" font-weight="800">+8%</text>
+
+  <!-- Exclusions strip -->
+  <rect x="824" y="388" width="732" height="36" rx="7" fill="#0A1E1D" stroke="#059669" stroke-width="1.1"/>
+  <text x="838" y="410" class="font body-sm" fill="#6EE7B7"><tspan font-weight="800">EXCLUSIONS (NO DOUBLE-STACK):</tspan> Retiring series (e.g., <tspan class="mono" fill="#F8FAFC">DS3 v2</tspan> in North Europe) skip the +17% uplift · <tspan class="mono" fill="#F8FAFC">Dsv7 &amp; Esv7</tspan> excluded.</text>
+
+  <!-- ==================== BAND 2: RESERVATION EXCHANGES & AGREEMENT MATRIX (y=452..724) ==================== -->
+  <!-- Left Panel: Reservation Exchange Policy Changes (x=28, w=1016, y=452, h=272) -->
+  <rect x="28" y="452" width="1016" height="272" rx="12" fill="#0D1526" stroke="#2DD4BF" stroke-opacity="0.6" stroke-width="1.4"/>
+  <rect x="44" y="464" width="474" height="22" rx="6" fill="#0C2A25" stroke="#2DD4BF" stroke-width="1"/>
+  <text x="281" y="479" text-anchor="middle" class="font band-title" fill="#5EEAD4">3. RESERVATION EXCHANGE POLICY CHANGES (JAN 31 / FEB 1, 2027)</text>
+  <text x="1028" y="479" text-anchor="end" class="font tag" fill="#2DD4BF">1 FINAL EXCHANGE</text>
+
+  <!-- 3 Timeline Cards (y=498, h=148, w=318, gap=14 at x=44, 376, 708) -->
+  <rect x="44" y="498" width="318" height="148" rx="10" fill="url(#card-dark)" stroke="#34D399" stroke-width="1.2"/>
+  <rect x="58" y="510" width="194" height="22" rx="6" fill="#34D399"/>
+  <text x="155" y="525" text-anchor="middle" class="font num-badge">THROUGH JAN 31, 2027</text>
+  <text x="58" y="556" class="font card-title">Multiple Exchanges Open</text>
+  <text x="58" y="579" class="font body">Eligible Azure Reservations can still be</text>
+  <text x="58" y="595" class="font body">exchanged <tspan fill="#6EE7B7" font-weight="700">multiple times</tspan> before cutoff.</text>
+  <text x="58" y="621" class="font body-sm" fill="#94A3B8">Action: complete earlier steps of any</text>
+  <text x="58" y="635" class="font body-sm" fill="#94A3B8">multi-stage exchange by Jan 31, 2027.</text>
+
+  <rect x="376" y="498" width="318" height="148" rx="10" fill="url(#card-dark)" stroke="#F59E0B" stroke-width="1.2"/>
+  <rect x="390" y="510" width="214" height="22" rx="6" fill="#F59E0B"/>
+  <text x="497" y="525" text-anchor="middle" class="font num-badge">BOUGHT BEFORE FEB 1, 2027</text>
+  <text x="390" y="556" class="font card-title">1 Final Exchange Remains</text>
+  <text x="390" y="579" class="font body">Existing eligible Reservations purchased</text>
+  <text x="390" y="595" class="font body">pre-Feb 1 retain <tspan fill="#FDE68A" font-weight="700">one final exchange</tspan>.</text>
+  <text x="390" y="621" class="font body-sm" fill="#94A3B8">Action: save this single safety exchange</text>
+  <text x="390" y="635" class="font body-sm" fill="#94A3B8">for post-migration VM sizing shifts.</text>
+
+  <rect x="708" y="498" width="318" height="148" rx="10" fill="url(#card-dark)" stroke="#FB7185" stroke-width="1.2"/>
+  <rect x="722" y="510" width="214" height="22" rx="6" fill="#FB7185"/>
+  <text x="829" y="525" text-anchor="middle" class="font num-badge">BOUGHT FROM FEB 1, 2027</text>
+  <text x="722" y="556" class="font card-title">0 Exchanges Allowed</text>
+  <text x="722" y="579" class="font body">No exchanges for affected Reservations.</text>
+  <text x="722" y="595" class="font body">Eligible <tspan fill="#7DD3FC" font-weight="700">Savings Plan trade-ins</tspan> remain.</text>
+  <text x="722" y="621" class="font body-sm" fill="#94A3B8">Exempt: retiring products &amp; services /</text>
+  <text x="722" y="635" class="font body-sm" fill="#94A3B8">clouds without Savings Plans.</text>
+
+  <!-- Auto-renew warning strip -->
+  <rect x="44" y="658" width="982" height="52" rx="8" fill="#21170B" stroke="#F59E0B" stroke-width="1.3"/>
+  <text x="60" y="680" class="font body" fill="#FDE68A"><tspan font-weight="800">AUTO-RENEW TRAP (ON BY DEFAULT):</tspan> Azure treats an automatic Reservation renewal as a <tspan fill="#FCA5A5" font-weight="800">new purchase</tspan> (0 exchanges post-Feb 1),</text>
+  <text x="60" y="698" class="font body-sm" fill="#CBD5E1">even if you enabled auto-renew years ago. Audit every <tspan class="mono" fill="#F8FAFC">renew: true</tspan> order before its renewal date and decide deliberately.</text>
+
+  <!-- Right Panel: Agreement Impact Matrix (x=1060, w=512, y=452, h=272) -->
+  <rect x="1060" y="452" width="512" height="272" rx="12" fill="#0D1526" stroke="#F59E0B" stroke-opacity="0.6" stroke-width="1.4"/>
+  <rect x="1076" y="464" width="322" height="22" rx="6" fill="#2A1D0C" stroke="#F59E0B" stroke-width="1"/>
+  <text x="1237" y="479" text-anchor="middle" class="font band-title" fill="#FCD34D">4. HOW YOUR AGREEMENT AFFECTS PRICING</text>
+
+  <rect x="1076" y="498" width="480" height="62" rx="8" fill="url(#card-dark)" stroke="#34D399" stroke-opacity="0.6" stroke-width="1"/>
+  <text x="1090" y="519" class="font card-title" fill="#6EE7B7">Reservation (RI)</text>
+  <text x="1542" y="519" text-anchor="end" class="font tag" fill="#34D399">PRICE LOCKED</text>
+  <text x="1090" y="540" class="font body-sm">Keeps its locked hourly price until the active 1-yr or 3-yr term</text>
+  <text x="1090" y="553" class="font body-sm">ends. Reprices upon renewal (auto-renew = new purchase).</text>
+
+  <rect x="1076" y="570" width="480" height="62" rx="8" fill="url(#card-dark)" stroke="#F59E0B" stroke-opacity="0.6" stroke-width="1"/>
+  <text x="1090" y="591" class="font card-title" fill="#FDE68A">Compute Savings Plan</text>
+  <text x="1542" y="591" text-anchor="end" class="font tag" fill="#FBBF24">RATE FLOATS</text>
+  <text x="1090" y="612" class="font body-sm">Your hourly €/h commitment is fixed, <tspan fill="#FCA5A5" font-weight="700">but underlying rates</tspan></text>
+  <text x="1090" y="625" class="font body-sm"><tspan fill="#FCA5A5" font-weight="700">follow current PAYG pricing</tspan> (buys fewer vCPU-h after +9–17%).</text>
+
+  <rect x="1076" y="642" width="480" height="68" rx="8" fill="url(#card-dark)" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1"/>
+  <text x="1090" y="663" class="font card-title" fill="#7DD3FC">Enterprise Agreement (EA / MCA)</text>
+  <text x="1542" y="663" text-anchor="end" class="font tag" fill="#38BDF8">TERMS VARY</text>
+  <text x="1090" y="684" class="font body-sm">Protections depend on contract enrollment &amp; SKU price sheet.</text>
+  <text x="1090" y="698" class="font body-sm">Diff against <tspan class="mono" fill="#E2E8F0">Azure Retail Prices API</tspan> &amp; Service Health (<tspan class="mono" fill="#E2E8F0">JGW1-KG0</tspan>).</text>
+
+  <!-- ==================== BAND 3: 6-STEP PRE-FEB 1 FINOPS CHECKLIST (y=738..1052) ==================== -->
+  <rect x="28" y="738" width="1544" height="314" rx="12" fill="#0D1526" stroke="#334155" stroke-width="1.4"/>
+  <rect x="44" y="750" width="424" height="22" rx="6" fill="#0F2544" stroke="#38BDF8" stroke-width="1"/>
+  <text x="256" y="765" text-anchor="middle" class="font band-title" fill="#7DD3FC">5. 6-STEP PRE-FEBRUARY 1, 2027 AZURE FINOPS CHECKLIST</text>
+  <text x="1554" y="765" text-anchor="end" class="font tag" fill="#94A3B8">EXECUTE BEFORE JANUARY 31, 2027</text>
+
+  <!-- Row 1 (y=784, h=120, w=492, gap=18 at x=44, 554, 1064) -->
+  <rect x="44" y="784" width="492" height="120" rx="10" fill="url(#card-dark)" stroke="#818CF8" stroke-opacity="0.55" stroke-width="1.2"/>
+  <rect x="58" y="796" width="32" height="22" rx="6" fill="#818CF8"/>
+  <text x="74" y="811" text-anchor="middle" class="font num-badge">01</text>
+  <text x="100" y="812" class="font card-title">Audit Legacy VM Sizes</text>
+  <text x="58" y="836" class="font body">Query Azure Resource Graph for retiring series:</text>
+  <text x="58" y="853" class="font body"><tspan class="mono" fill="#C7D2FE">Av2 · Amv2 · Bv1 · D/Ds · Dv2 · Dsv2 · F/Fs/Fsv2</tspan></text>
+  <text x="58" y="870" class="font body"><tspan class="mono" fill="#C7D2FE">G/Gs · Ls/Lsv2 · NP · HC</tspan> — prioritize rightsize</text>
+  <text x="58" y="888" class="font muted">to v5 / v6 SKUs before ~+25% takes effect.</text>
+
+  <rect x="554" y="784" width="492" height="120" rx="10" fill="url(#card-dark)" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.2"/>
+  <rect x="568" y="796" width="32" height="22" rx="6" fill="#38BDF8"/>
+  <text x="584" y="811" text-anchor="middle" class="font num-badge">02</text>
+  <text x="610" y="812" class="font card-title">Map the 7 Affected Regions</text>
+  <text x="568" y="836" class="font body">Inventory VMs (<tspan class="mono" fill="#7DD3FC">v3–v6, Dasv7, Easv7</tspan>), Managed Disks,</text>
+  <text x="568" y="853" class="font body">Blob v2 &amp; ADLS Gen2 in <tspan fill="#F8FAFC" font-weight="700">North Europe, West Europe,</tspan></text>
+  <text x="568" y="870" class="font body"><tspan fill="#F8FAFC" font-weight="700">France, Norway</tspan> &amp; <tspan fill="#F8FAFC" font-weight="700">Southeast Asia</tspan>.</text>
+  <text x="568" y="888" class="font muted">Budget +8%–17% uplift or model alternate EU regions.</text>
+
+  <rect x="1064" y="784" width="492" height="120" rx="10" fill="url(#card-dark)" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1.2"/>
+  <rect x="1078" y="796" width="32" height="22" rx="6" fill="#F59E0B"/>
+  <text x="1094" y="811" text-anchor="middle" class="font num-badge">03</text>
+  <text x="1120" y="812" class="font card-title">Audit Reservation Renewals</text>
+  <text x="1078" y="836" class="font body">Export every Reservation renewal date and check</text>
+  <text x="1078" y="853" class="font body">whether <tspan class="mono" fill="#FDE68A">auto-renew</tspan> is enabled (<tspan fill="#FCA5A5" font-weight="700">ON by default</tspan>).</text>
+  <text x="1078" y="870" class="font body">Disable blind auto-renew where downsizing or</text>
+  <text x="1078" y="888" class="font muted">region/family migration is planned in 2027.</text>
+
+  <!-- Row 2 (y=916, h=120) -->
+  <rect x="44" y="916" width="492" height="120" rx="10" fill="url(#card-dark)" stroke="#2DD4BF" stroke-opacity="0.55" stroke-width="1.2"/>
+  <rect x="58" y="928" width="32" height="22" rx="6" fill="#2DD4BF"/>
+  <text x="74" y="943" text-anchor="middle" class="font num-badge">04</text>
+  <text x="100" y="944" class="font card-title">Finish Multi-Exchanges by Jan 31</text>
+  <text x="58" y="968" class="font body">If planning <tspan fill="#5EEAD4" font-weight="700">more than one exchange</tspan> on the same</text>
+  <text x="58" y="985" class="font body">Reservation, execute the earlier exchanges on or</text>
+  <text x="58" y="1002" class="font body">before <tspan fill="#FDE68A" font-weight="700">January 31, 2027</tspan>.</text>
+  <text x="58" y="1020" class="font muted">Preserves your 1 final safety exchange post-Feb 1.</text>
+
+  <rect x="554" y="916" width="492" height="120" rx="10" fill="url(#card-dark)" stroke="#34D399" stroke-opacity="0.55" stroke-width="1.2"/>
+  <rect x="568" y="928" width="32" height="22" rx="6" fill="#34D399"/>
+  <text x="584" y="943" text-anchor="middle" class="font num-badge">05</text>
+  <text x="610" y="944" class="font card-title">Pre-Resize Disk &amp; Temp Check</text>
+  <text x="568" y="968" class="font body">Before moving to <tspan class="mono" fill="#6EE7B7">v5 / v6</tspan>, check <tspan fill="#F8FAFC" font-weight="700">temporary disk</tspan></text>
+  <text x="568" y="985" class="font body">usage (<tspan class="mono" fill="#FDE68A">28 GiB</tspan> on DS3 v2 → use <tspan class="mono" fill="#6EE7B7">D4ds v5</tspan> if needed)</text>
+  <text x="568" y="1002" class="font body">and confirm <tspan fill="#F8FAFC" font-weight="700">attached data-disk count</tspan> limits.</text>
+  <text x="568" y="1020" class="font muted">Avoids failed resize operations during change windows.</text>
+
+  <rect x="1064" y="916" width="492" height="120" rx="10" fill="url(#card-dark)" stroke="#FB7185" stroke-opacity="0.55" stroke-width="1.2"/>
+  <rect x="1078" y="928" width="32" height="22" rx="6" fill="#FB7185"/>
+  <text x="1094" y="943" text-anchor="middle" class="font num-badge">06</text>
+  <text x="1120" y="944" class="font card-title">Diff EA Sheet &amp; Service Health</text>
+  <text x="1078" y="968" class="font body">Compare your negotiated EA/MCA price sheet against</text>
+  <text x="1078" y="985" class="font body">the <tspan class="mono" fill="#FDA4AF">Azure Retail Prices API</tspan>. Inspect <tspan fill="#F8FAFC" font-weight="700">Service Health</tspan></text>
+  <text x="1078" y="1002" class="font body">across all subscriptions for advisory <tspan class="mono" fill="#FDE68A">JGW1-KG0</tspan>.</text>
+  <text x="1078" y="1020" class="font muted">Coordinate with Mar 1 on-prem licensing &amp; Oct 11 vSphere 8 EOGS.</text>
+
+  <!-- ==================== FOOTER STRIP (y=1066..1104) ==================== -->
+  <rect x="28" y="1066" width="1544" height="36" rx="8" fill="#0B1120" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="48" y="1088" class="font muted"><tspan fill="#7DD3FC" font-weight="800">nubenetes.com/finops/</tspan> · Original Nubenetes Architecture Blueprint · Azure Feb 1, 2027 FinOps Playbook · EUR-First Economics · Official Docs Verified</text>
+  <text x="1552" y="1088" text-anchor="end" class="font muted">Sources: Microsoft Learn · Azure Retail Prices API · Service Health Advisory JGW1-KG0 · Dec 2026</text>
+</svg>
