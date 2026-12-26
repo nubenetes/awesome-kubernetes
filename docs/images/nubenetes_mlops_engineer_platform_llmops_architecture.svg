@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">The MLOps Engineer — Production ML and LLMOps Platform Architecture</title>
+  <desc id="desc">Original dark-slate Nubenetes visual architecture blueprint detailing the 6-layer enterprise MLOps and LLMOps platform stack (IaC and Secure Foundation, Model Registry and Feature Store, Reusable CI/CD/CT Pipelines, Batch and Real-Time Serving across Managed Endpoints / Container Apps / AKS, LLMOps and GenAI Governance, and Observability, Drift and FinOps), clean role boundaries separating MLOps from Data Science, AI Engineering, Data Engineering, AI Apps Platform Engineering, and AI Programs, 5 core operating principles, and a 12-month platform maturity scorecard.</desc>
+  <defs>
+    <style>
+      .font { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .h1 { font-size: 20.5px; font-weight: 800; fill: #F8FAFC; }
+      .sub { font-size: 11.4px; font-weight: 500; fill: #94A3B8; }
+      .band-title { font-size: 11.2px; font-weight: 800; letter-spacing: 0.85px; }
+      .card-title { font-size: 12.6px; font-weight: 800; fill: #F8FAFC; }
+      .body { font-size: 10.2px; font-weight: 500; fill: #CBD5E1; }
+      .body-sm { font-size: 9.7px; font-weight: 500; fill: #CBD5E1; }
+      .muted { font-size: 9.5px; font-weight: 500; fill: #94A3B8; }
+      .pill { font-size: 9.4px; font-weight: 800; letter-spacing: 0.45px; }
+      .tag { font-size: 9px; font-weight: 700; letter-spacing: 0.25px; }
+      .num-badge { font-size: 9.5px; font-weight: 900; fill: #090E1A; }
+    </style>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1E293B"/>
+    </pattern>
+    <linearGradient id="hdr-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B2447"/>
+      <stop offset="50%" stop-color="#11192E"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <linearGradient id="card-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#131D33"/>
+      <stop offset="100%" stop-color="#0E1729"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1600" height="1120" fill="#090E1A" rx="16"/>
+  <rect width="1600" height="1120" fill="url(#dots)" rx="16" opacity="0.65"/>
+
+  <!-- ==================== HEADER BANNER (y=18..94) ==================== -->
+  <rect x="28" y="18" width="1544" height="76" rx="12" fill="url(#hdr-bg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="30" width="114" height="52" rx="10" fill="#0F2544" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="101" y="52" text-anchor="middle" class="font" font-size="11.6" font-weight="900" fill="#7DD3FC">MLOPS</text>
+  <text x="101" y="70" text-anchor="middle" class="font" font-size="10.4" font-weight="800" fill="#C4B5FD">LLMOPS</text>
+  <text x="174" y="50" class="font h1">The MLOps Engineer — Production ML &amp; LLMOps Platform Architecture</text>
+  <text x="174" y="74" class="font sub">6-Layer Reproducible Platform Machinery (Notebook → Production) · Multi-Cloud Parity (Azure ML / SageMaker / Vertex / K8s) · Scope Boundaries &amp; 12-Month KPIs</text>
+  <rect x="1166" y="36" width="390" height="40" rx="10" fill="#132238" stroke="#34D399" stroke-width="1.4"/>
+  <text x="1361" y="60" text-anchor="middle" class="font pill" fill="#6EE7B7">IAC · MLFLOW · CI/CD/CT · SERVING · DRIFT &amp; FINOPS</text>
+
+  <!-- ==================== BAND 1: 6-LAYER MLOPS & LLMOPS STACK (y=108..480) ==================== -->
+  <rect x="28" y="108" width="1544" height="372" rx="12" fill="#0D1526" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.4"/>
+  <rect x="44" y="120" width="388" height="22" rx="6" fill="#0F2544" stroke="#38BDF8" stroke-width="1"/>
+  <text x="238" y="135" text-anchor="middle" class="font band-title" fill="#7DD3FC">1. THE 6-LAYER ENTERPRISE MLOPS &amp; LLMOPS PLATFORM</text>
+  <text x="446" y="135" class="font muted">Platform machinery turning experiments into reproducible, observable, secure, cost-aware production systems</text>
+  <text x="1554" y="135" text-anchor="end" class="font tag" fill="#38BDF8">BUILD → AUTOMATE → SERVE → GOVERN</text>
+
+  <!-- Row 1 (y=156, h=146, w=492, gap=18 at x=44, 554, 1064) -->
+  <!-- Layer 01 -->
+  <rect x="44" y="156" width="492" height="146" rx="10" fill="url(#card-dark)" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1.2"/>
+  <rect x="58" y="168" width="246" height="22" rx="6" fill="#38BDF8"/>
+  <text x="181" y="183" text-anchor="middle" class="font num-badge">01 · IAC &amp; SECURE FOUNDATION</text>
+  <text x="522" y="183" text-anchor="end" class="font tag" fill="#7DD3FC">DAY-0 PLATFORM</text>
+  <text x="58" y="211" class="font body">Workspaces, GPU/CPU compute clusters, container registries,</text>
+  <text x="58" y="227" class="font body">Private Link, RBAC &amp; secrets — provisioned strictly as code.</text>
+  <rect x="58" y="241" width="464" height="48" rx="6" fill="#0B192E" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="70" y="260" class="font body-sm"><tspan fill="#7DD3FC" font-weight="700">Stack:</tspan> <tspan class="mono" fill="#E2E8F0">Terraform / Bicep · Key Vault / KMS · ACR / ECR</tspan></text>
+  <text x="70" y="277" class="font body-sm"><tspan fill="#6EE7B7" font-weight="700">Controls:</tspan> Zero-trust network isolation · Managed Identity · FinOps budgets</text>
+
+  <!-- Layer 02 -->
+  <rect x="554" y="156" width="492" height="146" rx="10" fill="url(#card-dark)" stroke="#818CF8" stroke-opacity="0.65" stroke-width="1.2"/>
+  <rect x="568" y="168" width="256" height="22" rx="6" fill="#818CF8"/>
+  <text x="696" y="183" text-anchor="middle" class="font num-badge">02 · REGISTRY &amp; FEATURE STORE</text>
+  <text x="1032" y="183" text-anchor="end" class="font tag" fill="#A5B4FC">LINEAGE &amp; STATE</text>
+  <text x="568" y="211" class="font body">Pinned runtime environments, experiment tracking, artifact</text>
+  <text x="568" y="227" class="font body">lineage, model registry &amp; shared online/offline feature store.</text>
+  <rect x="568" y="241" width="464" height="48" rx="6" fill="#181734" stroke="#4338CA" stroke-width="1"/>
+  <text x="580" y="260" class="font body-sm"><tspan fill="#C7D2FE" font-weight="700">Stack:</tspan> <tspan class="mono" fill="#E2E8F0">MLflow · Azure ML Registry · Feast</tspan></text>
+  <text x="580" y="277" class="font body-sm"><tspan fill="#6EE7B7" font-weight="700">Outcome:</tspan> Reproducible runs · Zero training-serving feature skew</text>
+
+  <!-- Layer 03 -->
+  <rect x="1064" y="156" width="492" height="146" rx="10" fill="url(#card-dark)" stroke="#2DD4BF" stroke-opacity="0.65" stroke-width="1.2"/>
+  <rect x="1078" y="168" width="256" height="22" rx="6" fill="#2DD4BF"/>
+  <text x="1206" y="183" text-anchor="middle" class="font num-badge">03 · REUSABLE CI/CD/CT PIPELINES</text>
+  <text x="1542" y="183" text-anchor="end" class="font tag" fill="#5EEAD4">AUTOMATION</text>
+  <text x="1078" y="211" class="font body">Standardized training, validation, testing &amp; promotion DAGs</text>
+  <text x="1078" y="227" class="font body">moving models cleanly from notebook experiments to production.</text>
+  <rect x="1078" y="241" width="464" height="48" rx="6" fill="#0A1E1D" stroke="#0F766E" stroke-width="1"/>
+  <text x="1090" y="260" class="font body-sm"><tspan fill="#5EEAD4" font-weight="700">Stack:</tspan> <tspan class="mono" fill="#E2E8F0">GitHub Actions · Azure DevOps · Kubeflow Pipelines</tspan></text>
+  <text x="1090" y="277" class="font body-sm"><tspan fill="#6EE7B7" font-weight="700">Outcome:</tspan> Quality gates · Automated retraining (CT) · Instant rollback</text>
+
+  <!-- Row 2 (y=318, h=146) -->
+  <!-- Layer 04 -->
+  <rect x="44" y="318" width="492" height="146" rx="10" fill="url(#card-dark)" stroke="#34D399" stroke-opacity="0.65" stroke-width="1.2"/>
+  <rect x="58" y="330" width="248" height="22" rx="6" fill="#34D399"/>
+  <text x="182" y="345" text-anchor="middle" class="font num-badge">04 · BATCH &amp; REAL-TIME SERVING</text>
+  <text x="522" y="345" text-anchor="end" class="font tag" fill="#6EE7B7">INFERENCE</text>
+  <text x="58" y="373" class="font body">Right-size serving runtimes to balance latency, SLA &amp; cost:</text>
+  <text x="58" y="389" class="font body">turnkey managed, serverless burst, or full Kubernetes GPU control.</text>
+  <rect x="58" y="403" width="464" height="48" rx="6" fill="#0A211C" stroke="#059669" stroke-width="1"/>
+  <text x="70" y="422" class="font body-sm"><tspan fill="#6EE7B7" font-weight="700">Runtimes:</tspan> <tspan class="mono" fill="#E2E8F0">Managed Endpoints · Container Apps · AKS/KServe</tspan></text>
+  <text x="70" y="439" class="font body-sm"><tspan fill="#7DD3FC" font-weight="700">Patterns:</tspan> Canary / Blue-Green rollouts · Scale-to-zero · Batch scoring</text>
+
+  <!-- Layer 05 -->
+  <rect x="554" y="318" width="492" height="146" rx="10" fill="url(#card-dark)" stroke="#A78BFA" stroke-opacity="0.65" stroke-width="1.2"/>
+  <rect x="568" y="330" width="256" height="22" rx="6" fill="#A78BFA"/>
+  <text x="696" y="345" text-anchor="middle" class="font num-badge">05 · LLMOPS &amp; GENAI GOVERNANCE</text>
+  <text x="1032" y="345" text-anchor="end" class="font tag" fill="#C4B5FD">GENAI OPS</text>
+  <text x="568" y="373" class="font body">Enterprise model deployments, API quotas &amp; AI gateways, Git-</text>
+  <text x="568" y="389" class="font body">versioned prompts/configs, and automated GenAI eval CI gates.</text>
+  <rect x="568" y="403" width="464" height="48" rx="6" fill="#1E1733" stroke="#6D28D9" stroke-width="1"/>
+  <text x="580" y="422" class="font body-sm"><tspan fill="#C4B5FD" font-weight="700">Stack:</tspan> <tspan class="mono" fill="#E2E8F0">Foundry / OpenAI · Bedrock · Vertex · vLLM</tspan></text>
+  <text x="580" y="439" class="font body-sm"><tspan fill="#FDE68A" font-weight="700">Gate:</tspan> Every prompt or model bump runs golden evals before prod</text>
+
+  <!-- Layer 06 -->
+  <rect x="1064" y="318" width="492" height="146" rx="10" fill="url(#card-dark)" stroke="#F59E0B" stroke-opacity="0.65" stroke-width="1.2"/>
+  <rect x="1078" y="330" width="268" height="22" rx="6" fill="#F59E0B"/>
+  <text x="1212" y="345" text-anchor="middle" class="font num-badge">06 · OBSERVABILITY, DRIFT &amp; FINOPS</text>
+  <text x="1542" y="345" text-anchor="end" class="font tag" fill="#FDE68A">DAY-2 SRE</text>
+  <text x="1078" y="373" class="font body">Dashboards, alerts &amp; runbooks for prediction quality, data drift,</text>
+  <text x="1078" y="389" class="font body">latency, errors &amp; unit cost — fix root causes, not symptoms.</text>
+  <rect x="1078" y="403" width="464" height="48" rx="6" fill="#21170B" stroke="#92400E" stroke-width="1"/>
+  <text x="1090" y="422" class="font body-sm"><tspan fill="#FDE68A" font-weight="700">Signals:</tspan> <tspan class="mono" fill="#E2E8F0">PSI / Drift · p95 Latency · €/1k calls · €/1M tok</tspan></text>
+  <text x="1090" y="439" class="font body-sm"><tspan fill="#6EE7B7" font-weight="700">Stack:</tspan> Azure Monitor · OTel · Prometheus/Grafana · OpenCost</text>
+
+  <!-- ==================== BAND 2: CLEAN ROLE BOUNDARIES (y=494..774) ==================== -->
+  <!-- Left Panel: IN SCOPE (x=28, w=764, y=494, h=280) -->
+  <rect x="28" y="494" width="764" height="280" rx="12" fill="#0D1526" stroke="#34D399" stroke-opacity="0.6" stroke-width="1.4"/>
+  <rect x="44" y="506" width="356" height="22" rx="6" fill="#064E3B" stroke="#34D399" stroke-width="1"/>
+  <text x="222" y="521" text-anchor="middle" class="font band-title" fill="#6EE7B7">2. IN SCOPE — WHAT MLOPS OWNS</text>
+  <text x="776" y="521" text-anchor="end" class="font tag" fill="#34D399">PLATFORM &amp; RELIABILITY</text>
+
+  <text x="46" y="556" class="font body">✓  <tspan fill="#F8FAFC" font-weight="700">Platform as Code:</tspan> Workspaces, compute, registry, feature store, RBAC &amp; Private Link.</text>
+  <text x="46" y="582" class="font body">✓  <tspan fill="#F8FAFC" font-weight="700">CI/CD/CT Pipelines:</tspan> Reusable training, validation, testing &amp; automated promotion DAGs.</text>
+  <text x="46" y="608" class="font body">✓  <tspan fill="#F8FAFC" font-weight="700">Serving Runtimes:</tspan> Managed endpoints, serverless containers &amp; Kubernetes inference.</text>
+  <text x="46" y="634" class="font body">✓  <tspan fill="#F8FAFC" font-weight="700">LLMOps Infrastructure:</tspan> Model deployments, gateways, quotas &amp; automated eval pipelines.</text>
+  <text x="46" y="660" class="font body">✓  <tspan fill="#F8FAFC" font-weight="700">Day-2 Operations:</tspan> Drift, latency, error &amp; FinOps monitoring + root-cause incident fixes.</text>
+  <text x="46" y="686" class="font body">✓  <tspan fill="#F8FAFC" font-weight="700">Enablement:</tspan> Golden templates, docs &amp; self-service paths for Data Science &amp; AI teams.</text>
+
+  <!-- Core Stack Strip -->
+  <rect x="44" y="706" width="732" height="52" rx="8" fill="#0A1E1D" stroke="#059669" stroke-width="1"/>
+  <text x="58" y="726" class="font tag" fill="#6EE7B7">CORE TECHNICAL TOOLKIT</text>
+  <text x="58" y="746" class="font body-sm"><tspan class="mono" fill="#F8FAFC">Python · SQL · Docker · Kubernetes / ACA · Terraform / Bicep · GitHub Actions / ADO · MLflow · Azure ML / SageMaker / Vertex</tspan></text>
+
+  <!-- Right Panel: OUT OF SCOPE (x=808, w=764, y=494, h=280) -->
+  <rect x="808" y="494" width="764" height="280" rx="12" fill="#0D1526" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.4"/>
+  <rect x="824" y="506" width="408" height="22" rx="6" fill="#0F2544" stroke="#38BDF8" stroke-width="1"/>
+  <text x="1028" y="521" text-anchor="middle" class="font band-title" fill="#7DD3FC">3. OUT OF SCOPE — CLEAN INTERFACES</text>
+  <text x="1556" y="521" text-anchor="end" class="font tag" fill="#38BDF8">ADJACENT ROLES</text>
+
+  <!-- 5 Interface Rows -->
+  <rect x="824" y="542" width="732" height="38" rx="6" fill="url(#card-dark)" stroke="#334155" stroke-width="1"/>
+  <text x="838" y="565" class="font body-sm"><tspan fill="#A5B4FC" font-weight="800">Data Science / ML Research</tspan>   →   Model ideation, training experiments &amp; statistical use-case quality</text>
+
+  <rect x="824" y="587" width="732" height="38" rx="6" fill="url(#card-dark)" stroke="#334155" stroke-width="1"/>
+  <text x="838" y="610" class="font body-sm"><tspan fill="#C4B5FD" font-weight="800">AI Engineers</tspan>   →   Agent workflows, RAG orchestration, app prompts &amp; user-facing AI features</text>
+
+  <rect x="824" y="632" width="732" height="38" rx="6" fill="url(#card-dark)" stroke="#334155" stroke-width="1"/>
+  <text x="838" y="655" class="font body-sm"><tspan fill="#7DD3FC" font-weight="800">Data Engineering</tspan>   →   Upstream ingestion, ETL/ELT pipelines, lakehouse tables &amp; data warehouse</text>
+
+  <rect x="824" y="677" width="732" height="38" rx="6" fill="url(#card-dark)" stroke="#334155" stroke-width="1"/>
+  <text x="838" y="700" class="font body-sm"><tspan fill="#5EEAD4" font-weight="800">AI Apps Platform Engineer</tspan>   →   Hosting &amp; security of end-user AI web apps, APIs &amp; MCP servers</text>
+
+  <rect x="824" y="722" width="732" height="38" rx="6" fill="url(#card-dark)" stroke="#334155" stroke-width="1"/>
+  <text x="838" y="745" class="font body-sm"><tspan fill="#FDE68A" font-weight="800">AI Programs / Product</tspan>   →   Portfolio prioritization, ROI business cases &amp; stakeholder roadmap</text>
+
+  <!-- ==================== BAND 3: OPERATING PRINCIPLES & 12-MONTH KPIS (y=788..1052) ==================== -->
+  <!-- Left Panel: 5 Operating Principles (x=28, w=764, y=788, h=264) -->
+  <rect x="28" y="788" width="764" height="264" rx="12" fill="#0D1526" stroke="#818CF8" stroke-opacity="0.55" stroke-width="1.4"/>
+  <rect x="44" y="800" width="386" height="22" rx="6" fill="#1E1B4B" stroke="#818CF8" stroke-width="1"/>
+  <text x="237" y="815" text-anchor="middle" class="font band-title" fill="#C7D2FE">4. FIVE OPERATING PRINCIPLES OF GREAT MLOPS</text>
+
+  <rect x="44" y="834" width="732" height="36" rx="6" fill="url(#card-dark)" stroke="#334155" stroke-width="1"/>
+  <text x="58" y="856" class="font body-sm"><tspan fill="#7DD3FC" font-weight="800">01 · Automate by Default:</tspan>  Anything executed twice becomes a reusable pipeline or golden template.</text>
+
+  <rect x="44" y="876" width="732" height="36" rx="6" fill="url(#card-dark)" stroke="#334155" stroke-width="1"/>
+  <text x="58" y="898" class="font body-sm"><tspan fill="#6EE7B7" font-weight="800">02 · Reliability First:</tspan>  Nothing enters production without alerts, drift checks, dashboards &amp; runbook.</text>
+
+  <rect x="44" y="918" width="732" height="36" rx="6" fill="url(#card-dark)" stroke="#334155" stroke-width="1"/>
+  <text x="58" y="940" class="font body-sm"><tspan fill="#5EEAD4" font-weight="800">03 · Service Mindset:</tspan>  Enables Data Scientists &amp; AI Engineers to ship faster — never a ticket gatekeeper.</text>
+
+  <rect x="44" y="960" width="732" height="36" rx="6" fill="url(#card-dark)" stroke="#334155" stroke-width="1"/>
+  <text x="58" y="982" class="font body-sm"><tspan fill="#FDE68A" font-weight="800">04 · FinOps by Design:</tspan>  Every GPU pool, endpoint &amp; token budget tracks unit cost (€) and why it shifts.</text>
+
+  <rect x="44" y="1002" width="732" height="36" rx="6" fill="url(#card-dark)" stroke="#334155" stroke-width="1"/>
+  <text x="58" y="1024" class="font body-sm"><tspan fill="#C4B5FD" font-weight="800">05 · Continuous Curiosity:</tspan>  Evaluates emerging ML/LLMOps standards and upgrades the platform safely.</text>
+
+  <!-- Right Panel: 12-Month Maturity KPIs (x=808, w=764, y=788, h=264) -->
+  <rect x="808" y="788" width="764" height="264" rx="12" fill="#0D1526" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1.4"/>
+  <rect x="824" y="800" width="386" height="22" rx="6" fill="#2A1D0C" stroke="#F59E0B" stroke-width="1"/>
+  <text x="1017" y="815" text-anchor="middle" class="font band-title" fill="#FDE68A">5. 12-MONTH PLATFORM MATURITY SCORECARD</text>
+
+  <rect x="824" y="834" width="732" height="36" rx="6" fill="url(#card-dark)" stroke="#334155" stroke-width="1"/>
+  <text x="838" y="856" class="font body-sm"><tspan fill="#FDE68A" font-weight="800">KPI 1 · Standard Pipeline:</tspan>  100% of prod models versioned &amp; reproducible on the golden CI/CD/CT flow.</text>
+
+  <rect x="824" y="876" width="732" height="36" rx="6" fill="url(#card-dark)" stroke="#334155" stroke-width="1"/>
+  <text x="838" y="898" class="font body-sm"><tspan fill="#FDE68A" font-weight="800">KPI 2 · Live Observability:</tspan>  Drift, latency, error &amp; cost alerts live for every single production model.</text>
+
+  <rect x="824" y="918" width="732" height="36" rx="6" fill="url(#card-dark)" stroke="#334155" stroke-width="1"/>
+  <text x="838" y="940" class="font body-sm"><tspan fill="#FDE68A" font-weight="800">KPI 3 · Lead Time to Prod:</tspan>  Validated-model → production time instrumented and steadily cut.</text>
+
+  <rect x="824" y="960" width="732" height="36" rx="6" fill="url(#card-dark)" stroke="#334155" stroke-width="1"/>
+  <text x="838" y="982" class="font body-sm"><tspan fill="#FDE68A" font-weight="800">KPI 4 · GenAI Eval Gate:</tspan>  Automated GenAI evaluation pipeline executed by AI Engineers on every release.</text>
+
+  <rect x="824" y="1002" width="732" height="36" rx="6" fill="url(#card-dark)" stroke="#334155" stroke-width="1"/>
+  <text x="838" y="1024" class="font body-sm"><tspan fill="#FDE68A" font-weight="800">KPI 5 · Self-Service Pull:</tspan>  Data Scientists choose the platform as the fastest path — not an obstacle.</text>
+
+  <!-- ==================== FOOTER STRIP (y=1066..1104) ==================== -->
+  <rect x="28" y="1066" width="1544" height="36" rx="8" fill="#0B1120" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="48" y="1088" class="font muted"><tspan fill="#7DD3FC" font-weight="800">nubenetes.com/mlops/</tspan> · Original Nubenetes Architecture Blueprint · MLOps v2 &amp; LLMOps Platform · Multi-Cloud &amp; Kubernetes Parity</text>
+  <text x="1552" y="1088" text-anchor="end" class="font muted">Vendor-neutral discipline blueprint · Zero JD / recruitment copy · Official Docs Verified</text>
+</svg>
