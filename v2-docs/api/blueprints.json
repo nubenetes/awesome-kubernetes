@@ -2,7 +2,7 @@
   "okf_version": "0.3",
   "portal": "Nubenetes V2 Visual Architecture Blueprints",
   "gallery_url": "https://nubenetes.com/blueprints/",
-  "count": 92,
+  "count": 93,
   "blueprints": [
     {
       "id": "bp-01",
@@ -2593,6 +2593,33 @@
         "FinOps & Strategy"
       ],
       "summary": "Hiring someone just because they feel familiar breeds echo chambers — especially in IT consulting and enterprise engineering, where \"culture fit\" often quietly translates to \"don't challenge leadership or client SOWs.\" Grounded in Lauren Rivera's Kellogg..."
+    },
+    {
+      "id": "bp-93",
+      "title": "Engineering Leadership Blueprint: Silent Talent Attrition — Protecting Maker Flow, Autonomy and Authentic Recognition",
+      "anchor": "engineering-leadership-blueprint-silent-talent-attrition-protecting-maker-flow-autonomy-and-authentic-recognition",
+      "home_url": "https://nubenetes.com/#engineering-leadership-blueprint-silent-talent-attrition-protecting-maker-flow-autonomy-and-authentic-recognition",
+      "track_number": 7,
+      "track_title": "AI-Era Delivery, Methodologies and Engineering Roles",
+      "is_flagship_open": false,
+      "badge": "DevEx & Flow State · DORA Well-Being · Anti-Micromanagement · Performance Punishment · Engineering Role Evolution",
+      "primary_svg": "/images/nubenetes_silent_talent_attrition_devex_autonomy_retention.svg",
+      "svg_urls": [
+        "/images/nubenetes_silent_talent_attrition_devex_autonomy_retention.svg"
+      ],
+      "svg_count": 1,
+      "deep_dive_url": "/project-management-methodology/#architectural-blueprint-silent-engineering-attrition-eliminating-meeting-overload-micromanagement-and-performance-punishment",
+      "repo_urls": [],
+      "video_urls": [],
+      "clouds": [
+        "EU Sovereign & On-Prem"
+      ],
+      "roles": [
+        "AI & MLOps",
+        "Security & Governance",
+        "FinOps & Strategy"
+      ],
+      "summary": "Pay is usually the exit ramp, not the trigger. High performers disengage across four predictable stages (High Agency → Idea Withdrawal → Risk Silence → Resignation) when overloaded with unproductive meetings, micromanaged on trivia, and rewarded with..."
     }
   ]
 }

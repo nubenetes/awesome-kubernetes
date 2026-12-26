@@ -233,6 +233,14 @@
 - [euroresidentes.com: La intimidación verbal en la empresa](https://www.euroresidentes.com/empresa/exito-empresarial/la-intimidacin-verbal-en-la-empresa)
 - [isprox.com: 16 Estilos de liderazgo: ¿cuál es más efectivo?](https://isprox.com/es/16-estilos-liderazgo-cual-es-mas-efectivo)
 
+<center markdown="1">
+
+[![Silent Engineering Attrition — Why Top Talent Leaves Drop by Drop by Nubenetes](images/nubenetes_silent_talent_attrition_devex_autonomy_retention.svg)](https://dora.dev/capabilities/well-being/)
+
+</center>
+
+> **Engineering Leadership Blueprint ([V2 Project Management Hub](/project-management-methodology/#architectural-blueprint-silent-engineering-attrition-eliminating-meeting-overload-micromanagement-and-performance-punishment) · [DevEx Research](https://getdx.com/research/devex-what-actually-drives-productivity/) · [DORA Transformational Leadership](https://dora.dev/capabilities/transformational-leadership/)):** Debunks the *"sudden salary offer"* myth by mapping the 3 silent push-out vectors (meeting inflation, micromanagement, zero recognition and performance punishment), the 4-stage disengagement ladder ending in **Risk Silence** and exit, and a 4-pillar retention system with a reusable `team-operating-agreement.yaml`.
+
 ## Books
 
 - [swarmia.com/build: Build Elements of an Effective Software Organization](https://www.swarmia.com/build) By Rebecca Murphey and Otto Hilska
