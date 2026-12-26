@@ -121,6 +121,14 @@
 - Configuration: ConfigMaps, Secrets
 - Networking: Ingress, Service, Network Policy
 
+<center markdown="1">
+
+[![Breaking Down Kubernetes (v1.38 Stable) — The 12 Core Primitives, Modern Upgrades and When to Skip Kubernetes by Nubenetes](images/nubenetes_breaking_down_kubernetes_12_primitives_v138.svg)](https://kubernetes.io/docs/concepts/architecture/)
+
+</center>
+
+> **Architectural Blueprint ([V2 Kubernetes Hub](/kubernetes/#architectural-blueprint-breaking-down-kubernetes-v138-stable-the-12-core-primitives-modern-upgrades-and-when-to-skip-kubernetes) · [Kubernetes Releases](https://kubernetes.io/releases/) · [Gateway API](https://gateway-api.sigs.k8s.io/)):** Upgrades the 12 core Kubernetes primitives (`Cluster`, `Node`, `Pod`, `Deployment`, `Service`, `Ingress` → `Gateway API`, `Namespace`, `ConfigMap`, `Secret`, `Liveness`, `Readiness`, `HPA`) for **Kubernetes v1.38 Stable** (`1.38` / `1.37` / `1.36`), including modern GA replacements (`DRA`, In-Place Resize, Native Sidecars, CEL), beginner outage traps, placeholder YAML, and the FinOps rule on when to skip Kubernetes.
+
 ## Introduction
 
 <center markdown="1">

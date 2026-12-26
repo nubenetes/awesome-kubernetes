@@ -1,0 +1,328 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">Breaking Down Kubernetes (v1.38 Stable) — The 12 Core Primitives, Modern Upgrades and When to Skip Kubernetes</title>
+  <desc id="desc">Original dark-slate Nubenetes visual architecture blueprint mapping the 12 core Kubernetes primitives across 4 groups (Where It Runs: Cluster, Node, Pod; Run and Reach: Deployment, Service, Ingress to Gateway API; Organize and Configure: Namespace, ConfigMap, Secret; Health and Scale: Liveness Probe, Readiness Probe, HPA), upgraded for Kubernetes v1.38 Stable (active branches 1.38, 1.37, 1.36) with production pitfalls and a FinOps decision rule on when to skip Kubernetes.</desc>
+  <defs>
+    <style>
+      .font { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .h1 { font-size: 21px; font-weight: 800; fill: #F8FAFC; }
+      .sub { font-size: 11.7px; font-weight: 500; fill: #94A3B8; }
+      .band-title { font-size: 11.5px; font-weight: 800; letter-spacing: 0.9px; }
+      .card-title { font-size: 14.5px; font-weight: 800; fill: #F8FAFC; }
+      .num-badge { font-size: 10.5px; font-weight: 900; fill: #090E1A; }
+      .def { font-size: 11.2px; font-weight: 600; fill: #E2E8F0; }
+      .body { font-size: 10.3px; font-weight: 500; fill: #CBD5E1; }
+      .muted { font-size: 9.7px; font-weight: 500; fill: #94A3B8; }
+      .pill { font-size: 9.6px; font-weight: 800; letter-spacing: 0.45px; }
+      .tag { font-size: 9.2px; font-weight: 700; letter-spacing: 0.25px; }
+      .code { font-size: 9.6px; font-weight: 600; fill: #E2E8F0; }
+    </style>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1E293B"/>
+    </pattern>
+    <linearGradient id="hdr-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B2447"/>
+      <stop offset="50%" stop-color="#11192E"/>
+      <stop offset="100%" stop-color="#132A2E"/>
+    </linearGradient>
+    <linearGradient id="card-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#131D33"/>
+      <stop offset="100%" stop-color="#0E1729"/>
+    </linearGradient>
+    <linearGradient id="skip-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E1B3A"/>
+      <stop offset="100%" stop-color="#11182C"/>
+    </linearGradient>
+    <linearGradient id="adopt-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D2926"/>
+      <stop offset="100%" stop-color="#0F1B2E"/>
+    </linearGradient>
+    <marker id="arr-sky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arr-emerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1600" height="1120" fill="#090E1A" rx="16"/>
+  <rect width="1600" height="1120" fill="url(#dots)" rx="16" opacity="0.65"/>
+
+  <!-- ==================== HEADER BANNER (y=18..94) ==================== -->
+  <rect x="28" y="18" width="1544" height="76" rx="12" fill="url(#hdr-bg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="30" width="110" height="52" rx="10" fill="#0F2544" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="99" y="53" text-anchor="middle" class="font" font-size="12.2" font-weight="900" fill="#7DD3FC">K8S v1.38</text>
+  <text x="99" y="71" text-anchor="middle" class="font" font-size="10.8" font-weight="800" fill="#6EE7B7">12 CORES</text>
+  <text x="172" y="51" class="font h1">Breaking Down Kubernetes (v1.38 Stable) — The 12 Core Primitives</text>
+  <text x="172" y="75" class="font sub">Mental Model Upgraded for 2026 Production · Active Branches: 1.38 · 1.37 · 1.36 · Modern Upgrades &amp; When to Skip Kubernetes</text>
+  <rect x="1192" y="36" width="364" height="40" rx="10" fill="#132238" stroke="#34D399" stroke-width="1.4"/>
+  <text x="1374" y="60" text-anchor="middle" class="font pill" fill="#6EE7B7">GATEWAY API · DRA GA · IN-PLACE RESIZE · FINOPS</text>
+
+  <!-- ==================== BAND 1: WHERE IT RUNS (y=108..288) ==================== -->
+  <rect x="28" y="108" width="1544" height="180" rx="12" fill="#0D1526" stroke="#1D4ED8" stroke-opacity="0.55" stroke-width="1.4"/>
+  <rect x="44" y="118" width="234" height="22" rx="6" fill="#0F2544" stroke="#38BDF8" stroke-width="1"/>
+  <text x="161" y="133" text-anchor="middle" class="font band-title" fill="#7DD3FC">1. WHERE IT RUNS</text>
+  <text x="292" y="133" class="font muted">Control plane, compute machines, and the atomic scheduling unit</text>
+  <text x="1556" y="133" text-anchor="end" class="font tag" fill="#38BDF8">CLUSTER → NODE → POD</text>
+
+  <!-- Card 01: Cluster (x=44, y=148, w=492, h=126) -->
+  <rect x="44" y="148" width="492" height="126" rx="10" fill="url(#card-bg)" stroke="#334155" stroke-width="1.2"/>
+  <rect x="58" y="160" width="28" height="22" rx="6" fill="#38BDF8"/>
+  <text x="72" y="175" text-anchor="middle" class="font num-badge">01</text>
+  <text x="96" y="176" class="font card-title">Cluster</text>
+  <!-- Icon: 3 servers in dashed cluster box -->
+  <rect x="454" y="159" width="66" height="44" rx="6" fill="#0A1120" stroke="#38BDF8" stroke-width="1.3" stroke-dasharray="4,2.5"/>
+  <rect x="462" y="168" width="13" height="26" rx="2" fill="#1E3A5F" stroke="#7DD3FC" stroke-width="1"/>
+  <rect x="480" y="168" width="13" height="26" rx="2" fill="#1E3A5F" stroke="#7DD3FC" stroke-width="1"/>
+  <rect x="498" y="168" width="13" height="26" rx="2" fill="#1E3A5F" stroke="#7DD3FC" stroke-width="1"/>
+  <line x1="465" y1="175" x2="472" y2="175" stroke="#38BDF8" stroke-width="1.2"/>
+  <line x1="483" y1="175" x2="490" y2="175" stroke="#38BDF8" stroke-width="1.2"/>
+  <line x1="501" y1="175" x2="508" y2="175" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="58" y="200" class="font def">A group of machines managed as one API &amp; control plane.</text>
+  <rect x="58" y="212" width="464" height="48" rx="6" fill="#0A1324" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="70" y="230" class="font body"><tspan fill="#7DD3FC" font-weight="800">v1.38 Upgrade:</tspan> ValidatingAdmissionPolicy (CEL) GA replaces many</text>
+  <text x="70" y="247" class="font body">webhooks. Active supported branches: <tspan class="mono" fill="#6EE7B7">1.38 · 1.37 · 1.36</tspan> (Dec 2026).</text>
+
+  <!-- Card 02: Node (x=554, y=148, w=492, h=126) -->
+  <rect x="554" y="148" width="492" height="126" rx="10" fill="url(#card-bg)" stroke="#334155" stroke-width="1.2"/>
+  <rect x="568" y="160" width="28" height="22" rx="6" fill="#38BDF8"/>
+  <text x="582" y="175" text-anchor="middle" class="font num-badge">02</text>
+  <text x="606" y="176" class="font card-title">Node</text>
+  <!-- Icon: Highlighted center server -->
+  <rect x="968" y="166" width="14" height="30" rx="2.5" fill="#0F172A" stroke="#475569" stroke-width="1"/>
+  <rect x="987" y="160" width="20" height="40" rx="3" fill="#1E3A5F" stroke="#38BDF8" stroke-width="1.6"/>
+  <line x1="992" y1="168" x2="1002" y2="168" stroke="#7DD3FC" stroke-width="1.4"/>
+  <line x1="992" y1="175" x2="1002" y2="175" stroke="#7DD3FC" stroke-width="1.4"/>
+  <circle cx="997" cy="191" r="2.2" fill="#34D399"/>
+  <rect x="1012" y="166" width="14" height="30" rx="2.5" fill="#0F172A" stroke="#475569" stroke-width="1"/>
+  <text x="568" y="200" class="font def">One worker machine (VM or bare metal) running Pods.</text>
+  <rect x="568" y="212" width="464" height="48" rx="6" fill="#0A1324" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="580" y="230" class="font body"><tspan fill="#7DD3FC" font-weight="800">v1.38 Upgrade:</tspan> <tspan class="mono" fill="#FDE68A">DRA</tspan> Partitionable Devices GA (GPUs/FPGAs),</text>
+  <text x="580" y="247" class="font body"><tspan class="mono" fill="#E2E8F0">cgroup v2</tspan> runtime isolation &amp; CRI (<tspan class="mono" fill="#E2E8F0">containerd</tspan> / <tspan class="mono" fill="#E2E8F0">CRI-O</tspan>).</text>
+
+  <!-- Card 03: Pod (x=1064, y=148, w=492, h=126) -->
+  <rect x="1064" y="148" width="492" height="126" rx="10" fill="url(#card-bg)" stroke="#334155" stroke-width="1.2"/>
+  <rect x="1078" y="160" width="28" height="22" rx="6" fill="#38BDF8"/>
+  <text x="1092" y="175" text-anchor="middle" class="font num-badge">03</text>
+  <text x="1116" y="176" class="font card-title">Pod</text>
+  <!-- Icon: Capsule with two containers -->
+  <rect x="1474" y="161" width="66" height="38" rx="12" fill="#0F2544" stroke="#38BDF8" stroke-width="1.5"/>
+  <rect x="1485" y="170" width="18" height="20" rx="3" fill="#1D4ED8" stroke="#93C5FD" stroke-width="1.1"/>
+  <rect x="1511" y="170" width="18" height="20" rx="3" fill="#0D9488" stroke="#5EEAD4" stroke-width="1.1"/>
+  <line x1="1503" y1="180" x2="1511" y2="180" stroke="#7DD3FC" stroke-width="1.2" stroke-dasharray="2,1.5"/>
+  <text x="1078" y="200" class="font def">Smallest unit: 1+ containers sharing IP &amp; volumes.</text>
+  <rect x="1078" y="212" width="464" height="48" rx="6" fill="#0A1324" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="1090" y="230" class="font body"><tspan fill="#7DD3FC" font-weight="800">v1.38 Upgrade:</tspan> Native Sidecars GA · In-Place Resize GA ·</text>
+  <text x="1090" y="247" class="font body">User Namespaces GA · custom <tspan class="mono" fill="#6EE7B7">stopSignal</tspan> (<tspan class="mono" fill="#CBD5E1">KEP-4960</tspan>).</text>
+
+  <!-- ==================== BAND 2: RUN AND REACH (y=302..482) ==================== -->
+  <rect x="28" y="302" width="1544" height="180" rx="12" fill="#0D1526" stroke="#059669" stroke-opacity="0.55" stroke-width="1.4"/>
+  <rect x="44" y="312" width="234" height="22" rx="6" fill="#0C2A25" stroke="#34D399" stroke-width="1"/>
+  <text x="161" y="327" text-anchor="middle" class="font band-title" fill="#6EE7B7">2. RUN AND REACH</text>
+  <text x="292" y="327" class="font muted">Desired-state rollouts, stable virtual IPs, and north-south routing</text>
+  <text x="1556" y="327" text-anchor="end" class="font tag" fill="#34D399">GATEWAY API → SERVICE → DEPLOYMENT</text>
+
+  <!-- Card 04: Deployment -->
+  <rect x="44" y="342" width="492" height="126" rx="10" fill="url(#card-bg)" stroke="#334155" stroke-width="1.2"/>
+  <rect x="58" y="354" width="28" height="22" rx="6" fill="#34D399"/>
+  <text x="72" y="369" text-anchor="middle" class="font num-badge">04</text>
+  <text x="96" y="370" class="font card-title">Deployment</text>
+  <!-- Icon: Rolling v2, v2, v1 -->
+  <rect x="454" y="361" width="20" height="22" rx="4" fill="#059669" stroke="#6EE7B7" stroke-width="1.1"/>
+  <text x="464" y="376" text-anchor="middle" class="font" font-size="9" font-weight="800" fill="#ECFDF5">v2</text>
+  <rect x="478" y="361" width="20" height="22" rx="4" fill="#059669" stroke="#6EE7B7" stroke-width="1.1"/>
+  <text x="488" y="376" text-anchor="middle" class="font" font-size="9" font-weight="800" fill="#ECFDF5">v2</text>
+  <rect x="502" y="361" width="20" height="22" rx="4" fill="#0F172A" stroke="#64748B" stroke-width="1" stroke-dasharray="2,1.5"/>
+  <text x="512" y="376" text-anchor="middle" class="font" font-size="9" font-weight="700" fill="#94A3B8">v1</text>
+  <text x="58" y="394" class="font def">Keeps N Pods running &amp; rolls out updates cleanly.</text>
+  <rect x="58" y="406" width="464" height="48" rx="6" fill="#0A1A1A" stroke="#134E4A" stroke-width="1"/>
+  <text x="70" y="424" class="font body"><tspan fill="#6EE7B7" font-weight="800">v1.38 Upgrade:</tspan> Pair with <tspan class="mono" fill="#E2E8F0">PodDisruptionBudget</tspan> + topology spread.</text>
+  <text x="70" y="441" class="font body">Stateful workloads: <tspan class="mono" fill="#FDE68A">StatefulSet Recreate</tspan> (<tspan class="mono" fill="#CBD5E1">KEP-3541</tspan>) Beta in v1.38.</text>
+
+  <!-- Card 05: Service -->
+  <rect x="554" y="342" width="492" height="126" rx="10" fill="url(#card-bg)" stroke="#334155" stroke-width="1.2"/>
+  <rect x="568" y="354" width="28" height="22" rx="6" fill="#34D399"/>
+  <text x="582" y="369" text-anchor="middle" class="font num-badge">05</text>
+  <text x="606" y="370" class="font card-title">Service</text>
+  <!-- Icon: VIP fan-out to 3 pods -->
+  <circle cx="972" cy="373" r="9" fill="#0C2A25" stroke="#34D399" stroke-width="1.8"/>
+  <circle cx="972" cy="373" r="3" fill="#6EE7B7"/>
+  <line x1="981" y1="373" x2="1002" y2="360" stroke="#34D399" stroke-width="1.2"/>
+  <line x1="981" y1="373" x2="1002" y2="373" stroke="#34D399" stroke-width="1.2"/>
+  <line x1="981" y1="373" x2="1002" y2="386" stroke="#34D399" stroke-width="1.2"/>
+  <rect x="1002" y="354" width="22" height="11" rx="2.5" fill="#134E4A" stroke="#5EEAD4" stroke-width="1"/>
+  <rect x="1002" y="368" width="22" height="11" rx="2.5" fill="#134E4A" stroke="#5EEAD4" stroke-width="1"/>
+  <rect x="1002" y="382" width="22" height="11" rx="2.5" fill="#134E4A" stroke="#5EEAD4" stroke-width="1"/>
+  <text x="568" y="394" class="font def">Stable virtual IP &amp; DNS in front of ephemeral Pods.</text>
+  <rect x="568" y="406" width="464" height="48" rx="6" fill="#0A1A1A" stroke="#134E4A" stroke-width="1"/>
+  <text x="580" y="424" class="font body"><tspan fill="#6EE7B7" font-weight="800">v1.38 Upgrade:</tspan> <tspan class="mono" fill="#E2E8F0">EndpointSlice</tspan> default scaling; modern clusters</text>
+  <text x="580" y="441" class="font body">run <tspan class="mono" fill="#6EE7B7">Cilium eBPF</tspan> or <tspan class="mono" fill="#E2E8F0">nftables</tspan> instead of legacy <tspan class="mono" fill="#94A3B8">iptables</tspan>.</text>
+
+  <!-- Card 06: Ingress -> Gateway API -->
+  <rect x="1064" y="342" width="492" height="126" rx="10" fill="url(#card-bg)" stroke="#34D399" stroke-opacity="0.7" stroke-width="1.4"/>
+  <rect x="1078" y="354" width="28" height="22" rx="6" fill="#34D399"/>
+  <text x="1092" y="369" text-anchor="middle" class="font num-badge">06</text>
+  <text x="1116" y="370" class="font card-title">Ingress → <tspan fill="#6EE7B7">Gateway API</tspan></text>
+  <!-- Icon: Globe -> Gateway -> 2 routes -->
+  <circle cx="1484" cy="373" r="10" fill="#0C2A25" stroke="#5EEAD4" stroke-width="1.3"/>
+  <line x1="1474" y1="373" x2="1494" y2="373" stroke="#5EEAD4" stroke-width="0.9"/>
+  <ellipse cx="1484" cy="373" rx="4.5" ry="10" fill="none" stroke="#5EEAD4" stroke-width="0.9"/>
+  <line x1="1494" y1="373" x2="1505" y2="373" stroke="#34D399" stroke-width="1.3"/>
+  <rect x="1505" y="360" width="9" height="26" rx="2" fill="#34D399"/>
+  <line x1="1514" y1="368" x2="1526" y2="362" stroke="#34D399" stroke-width="1.2"/>
+  <line x1="1514" y1="378" x2="1526" y2="384" stroke="#34D399" stroke-width="1.2"/>
+  <circle cx="1532" cy="360" r="6" fill="#134E4A" stroke="#6EE7B7" stroke-width="1.2"/>
+  <circle cx="1532" cy="386" r="6" fill="#134E4A" stroke="#6EE7B7" stroke-width="1.2"/>
+  <text x="1078" y="394" class="font def">Routes external HTTP, TLS &amp; gRPC to the right Service.</text>
+  <rect x="1078" y="406" width="464" height="48" rx="6" fill="#0A1A1A" stroke="#059669" stroke-width="1"/>
+  <text x="1090" y="424" class="font body"><tspan fill="#6EE7B7" font-weight="800">v1.38 Standard:</tspan> Adopt <tspan class="mono" fill="#6EE7B7">GatewayClass / Gateway / HTTPRoute</tspan>.</text>
+  <text x="1090" y="441" class="font body">Classic <tspan class="mono" fill="#94A3B8">Ingress</tspan> API is feature-frozen — plan new apps on Gateway API.</text>
+
+  <!-- ==================== BAND 3: ORGANIZE AND CONFIGURE (y=496..676) ==================== -->
+  <rect x="28" y="496" width="1544" height="180" rx="12" fill="#0D1526" stroke="#D97706" stroke-opacity="0.55" stroke-width="1.4"/>
+  <rect x="44" y="506" width="234" height="22" rx="6" fill="#2A1D0C" stroke="#F59E0B" stroke-width="1"/>
+  <text x="161" y="521" text-anchor="middle" class="font band-title" fill="#FCD34D">3. ORGANIZE AND CONFIGURE</text>
+  <text x="292" y="521" class="font muted">Multi-team scoping, immutable settings, and hardened secret delivery</text>
+  <text x="1556" y="521" text-anchor="end" class="font tag" fill="#F59E0B">PSS RESTRICTED · IMMUTABLE · KMS + ESO</text>
+
+  <!-- Card 07: Namespace -->
+  <rect x="44" y="536" width="492" height="126" rx="10" fill="url(#card-bg)" stroke="#334155" stroke-width="1.2"/>
+  <rect x="58" y="548" width="28" height="22" rx="6" fill="#F59E0B"/>
+  <text x="72" y="563" text-anchor="middle" class="font num-badge">07</text>
+  <text x="96" y="564" class="font card-title">Namespace</text>
+  <!-- Icon: Folder with 3 mini resources -->
+  <path d="M460 554 h20 l5 6 h30 a4 4 0 0 1 4 4 v20 a4 4 0 0 1 -4 4 h-55 a4 4 0 0 1 -4 -4 v-26 a4 4 0 0 1 4 -4 z" fill="#2A1D0C" stroke="#F59E0B" stroke-width="1.4"/>
+  <rect x="466" y="568" width="11" height="12" rx="2" fill="#92400E" stroke="#FCD34D" stroke-width="0.9"/>
+  <rect x="481" y="568" width="11" height="12" rx="2" fill="#92400E" stroke="#FCD34D" stroke-width="0.9"/>
+  <rect x="496" y="568" width="11" height="12" rx="2" fill="#92400E" stroke="#FCD34D" stroke-width="0.9"/>
+  <text x="58" y="588" class="font def">Logical folder scoping resources per team, env, or app.</text>
+  <rect x="58" y="600" width="464" height="48" rx="6" fill="#1B150E" stroke="#78350F" stroke-width="1"/>
+  <text x="70" y="618" class="font body"><tspan fill="#FCD34D" font-weight="800">Hardening Trap:</tspan> Namespaces are <tspan fill="#FCA5A5" font-weight="700">NOT a firewall</tspan>. Enforce</text>
+  <text x="70" y="635" class="font body"><tspan class="mono" fill="#E2E8F0">PSS restricted</tspan> + <tspan class="mono" fill="#E2E8F0">NetworkPolicy</tspan> + <tspan class="mono" fill="#E2E8F0">ResourceQuota</tspan> together.</text>
+
+  <!-- Card 08: ConfigMap -->
+  <rect x="554" y="536" width="492" height="126" rx="10" fill="url(#card-bg)" stroke="#334155" stroke-width="1.2"/>
+  <rect x="568" y="548" width="28" height="22" rx="6" fill="#F59E0B"/>
+  <text x="582" y="563" text-anchor="middle" class="font num-badge">08</text>
+  <text x="606" y="564" class="font card-title">ConfigMap</text>
+  <!-- Icon: Sliders -> pod cube -->
+  <rect x="962" y="553" width="28" height="32" rx="4" fill="#2A1D0C" stroke="#F59E0B" stroke-width="1.3"/>
+  <line x1="967" y1="561" x2="985" y2="561" stroke="#FCD34D" stroke-width="1.3"/>
+  <circle cx="973" cy="561" r="2.2" fill="#F59E0B"/>
+  <line x1="967" y1="569" x2="985" y2="569" stroke="#FCD34D" stroke-width="1.3"/>
+  <circle cx="980" cy="569" r="2.2" fill="#F59E0B"/>
+  <line x1="967" y1="577" x2="985" y2="577" stroke="#FCD34D" stroke-width="1.3"/>
+  <circle cx="971" cy="577" r="2.2" fill="#F59E0B"/>
+  <line x1="990" y1="569" x2="1003" y2="569" stroke="#F59E0B" stroke-width="1.3" stroke-dasharray="2.5,2"/>
+  <polygon points="1015,557 1026,563 1026,576 1015,582 1004,576 1004,563" fill="#1E293B" stroke="#FCD34D" stroke-width="1.2"/>
+  <text x="568" y="588" class="font def">Non-sensitive settings mounted as files or env vars.</text>
+  <rect x="568" y="600" width="464" height="48" rx="6" fill="#1B150E" stroke="#78350F" stroke-width="1"/>
+  <text x="580" y="618" class="font body"><tspan fill="#FCD34D" font-weight="800">v1.38 Upgrade:</tspan> Mark versioned configs <tspan class="mono" fill="#6EE7B7">immutable: true</tspan> to</text>
+  <text x="580" y="635" class="font body">eliminate unnecessary <tspan class="mono" fill="#E2E8F0">kube-apiserver</tspan> &amp; <tspan class="mono" fill="#E2E8F0">etcd</tspan> watch traffic.</text>
+
+  <!-- Card 09: Secret -->
+  <rect x="1064" y="536" width="492" height="126" rx="10" fill="url(#card-bg)" stroke="#334155" stroke-width="1.2"/>
+  <rect x="1078" y="548" width="28" height="22" rx="6" fill="#F59E0B"/>
+  <text x="1092" y="563" text-anchor="middle" class="font num-badge">09</text>
+  <text x="1116" y="564" class="font card-title">Secret</text>
+  <!-- Icon: Padlock -> masked key -->
+  <path d="M1480 564 v-5 a8 8 0 0 1 16 0 v5" fill="none" stroke="#FCD34D" stroke-width="2"/>
+  <rect x="1475" y="564" width="26" height="21" rx="4" fill="#92400E" stroke="#F59E0B" stroke-width="1.4"/>
+  <circle cx="1488" cy="573" r="2.4" fill="#FEF3C7"/>
+  <line x1="1488" y1="575" x2="1488" y2="580" stroke="#FEF3C7" stroke-width="1.8"/>
+  <text x="1508" y="576" class="font mono" font-size="11" fill="#FCD34D">***</text>
+  <rect x="1528" y="564" width="16" height="19" rx="3" fill="#1E293B" stroke="#F59E0B" stroke-width="1.1"/>
+  <text x="1078" y="588" class="font def">Sensitive credentials, API tokens, and TLS keys.</text>
+  <rect x="1078" y="600" width="464" height="48" rx="6" fill="#1B150E" stroke="#78350F" stroke-width="1"/>
+  <text x="1090" y="618" class="font body"><tspan fill="#FCA5A5" font-weight="800">Base64 ≠ Encrypted:</tspan> Enable <tspan class="mono" fill="#E2E8F0">etcd</tspan> KMS v2 encryption-at-rest</text>
+  <text x="1090" y="635" class="font body">&amp; sync from Vault/Cloud KMS via <tspan class="mono" fill="#6EE7B7">ESO</tspan> or Secrets Store CSI.</text>
+
+  <!-- ==================== BAND 4: HEALTH AND SCALE (y=690..870) ==================== -->
+  <rect x="28" y="690" width="1544" height="180" rx="12" fill="#0D1526" stroke="#E11D48" stroke-opacity="0.55" stroke-width="1.4"/>
+  <rect x="44" y="700" width="234" height="22" rx="6" fill="#2D1221" stroke="#FB7185" stroke-width="1"/>
+  <text x="161" y="715" text-anchor="middle" class="font band-title" fill="#FDA4AF">4. HEALTH AND SCALE</text>
+  <text x="292" y="715" class="font muted">Self-healing checks, zero-downtime traffic gating, and elastic capacity</text>
+  <text x="1556" y="715" text-anchor="end" class="font tag" fill="#FB7185">PROBES + PDB + HPA / KEDA + KARPENTER</text>
+
+  <!-- Card 10: Liveness Probe -->
+  <rect x="44" y="730" width="492" height="126" rx="10" fill="url(#card-bg)" stroke="#334155" stroke-width="1.2"/>
+  <rect x="58" y="742" width="28" height="22" rx="6" fill="#FB7185"/>
+  <text x="72" y="757" text-anchor="middle" class="font num-badge">10</text>
+  <text x="96" y="758" class="font card-title">Liveness Probe</text>
+  <!-- Icon: Heartbeat line into restart ring -->
+  <polyline points="454,763 466,763 471,750 477,776 482,763 490,763" fill="none" stroke="#FB7185" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="505" cy="763" r="14" fill="none" stroke="#FDA4AF" stroke-width="1.7" stroke-dasharray="68,14"/>
+  <rect x="498" y="756" width="14" height="14" rx="2.5" fill="#4C0519" stroke="#FB7185" stroke-width="1"/>
+  <text x="58" y="782" class="font def">Restarts the container if the deadlock check fails.</text>
+  <rect x="58" y="794" width="464" height="48" rx="6" fill="#21101C" stroke="#881337" stroke-width="1"/>
+  <text x="70" y="812" class="font body"><tspan fill="#FDA4AF" font-weight="800">Outage Trap:</tspan> Never probe external DBs/APIs (causes cascading</text>
+  <text x="70" y="829" class="font body">restart storms). Pair slow boots with a <tspan class="mono" fill="#6EE7B7">startupProbe</tspan>.</text>
+
+  <!-- Card 11: Readiness Probe -->
+  <rect x="554" y="730" width="492" height="126" rx="10" fill="url(#card-bg)" stroke="#334155" stroke-width="1.2"/>
+  <rect x="568" y="742" width="28" height="22" rx="6" fill="#FB7185"/>
+  <text x="582" y="757" text-anchor="middle" class="font num-badge">11</text>
+  <text x="606" y="758" class="font card-title">Readiness Probe</text>
+  <!-- Icon: Traffic dots gated before green check pod -->
+  <circle cx="964" cy="763" r="2.2" fill="#FB7185"/>
+  <circle cx="973" cy="763" r="2.2" fill="#FB7185"/>
+  <circle cx="982" cy="763" r="2.2" fill="#FB7185"/>
+  <line x1="991" y1="749" x2="991" y2="777" stroke="#E2E8F0" stroke-width="2.5"/>
+  <rect x="999" y="751" width="24" height="24" rx="5" fill="#1E293B" stroke="#FB7185" stroke-width="1.3"/>
+  <circle cx="1021" cy="751" r="7" fill="#10B981"/>
+  <polyline points="1018,751 1020.5,753.5 1024.5,748.5" fill="none" stroke="#090E1A" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="568" y="782" class="font def">Blocks Service traffic until the Pod is ready to serve.</text>
+  <rect x="568" y="794" width="464" height="48" rx="6" fill="#21101C" stroke="#881337" stroke-width="1"/>
+  <text x="580" y="812" class="font body"><tspan fill="#FDA4AF" font-weight="800">Zero-502 Rollouts:</tspan> Combine with <tspan class="mono" fill="#E2E8F0">preStop</tspan> drain sleep + <tspan class="mono" fill="#E2E8F0">PDB</tspan></text>
+  <text x="580" y="829" class="font body">so <tspan class="mono" fill="#E2E8F0">EndpointSlice</tspan> updates finish before <tspan class="mono" fill="#6EE7B7">SIGTERM</tspan>.</text>
+
+  <!-- Card 12: HPA (+ Modern Scale) -->
+  <rect x="1064" y="730" width="492" height="126" rx="10" fill="url(#card-bg)" stroke="#334155" stroke-width="1.2"/>
+  <rect x="1078" y="742" width="28" height="22" rx="6" fill="#FB7185"/>
+  <text x="1092" y="757" text-anchor="middle" class="font num-badge">12</text>
+  <text x="1116" y="758" class="font card-title">HPA <tspan font-size="11.5" font-weight="700" fill="#FDA4AF">(+ KEDA &amp; Resize)</tspan></text>
+  <!-- Icon: Metric bar up + scaling pods -->
+  <rect x="1474" y="747" width="10" height="32" rx="3" fill="#0F172A" stroke="#FB7185" stroke-width="1.3"/>
+  <rect x="1476" y="761" width="6" height="16" rx="1.5" fill="#FB7185"/>
+  <path d="M1491 774 L1491 751 M1487 755 L1491 750 L1495 755" fill="none" stroke="#FDA4AF" stroke-width="1.7" stroke-linecap="round"/>
+  <rect x="1501" y="754" width="14" height="18" rx="3" fill="#FB7185"/>
+  <rect x="1518" y="754" width="14" height="18" rx="3" fill="#E11D48"/>
+  <rect x="1535" y="754" width="14" height="18" rx="3" fill="none" stroke="#FDA4AF" stroke-width="1.3" stroke-dasharray="2.5,2"/>
+  <text x="1078" y="782" class="font def">Adds/removes Pods when CPU, RAM, or custom metrics shift.</text>
+  <rect x="1078" y="794" width="464" height="48" rx="6" fill="#21101C" stroke="#881337" stroke-width="1"/>
+  <text x="1090" y="812" class="font body"><tspan fill="#FDA4AF" font-weight="800">v1.38 Stack:</tspan> <tspan class="mono" fill="#E2E8F0">HPA v2</tspan> (replicas) + <tspan class="mono" fill="#6EE7B7">KEDA (0→N)</tspan> (events) +</text>
+  <text x="1090" y="829" class="font body">In-Place Resize GA (CPU/RAM) + <tspan class="mono" fill="#E2E8F0">Karpenter</tspan> (nodes).</text>
+
+  <!-- ==================== BAND 5: THE CATCH & FINOPS DECISION RULE (y=884..1054) ==================== -->
+  <rect x="28" y="884" width="1544" height="170" rx="12" fill="#0D1526" stroke="#6366F1" stroke-opacity="0.6" stroke-width="1.5"/>
+  <text x="46" y="910" class="font band-title" fill="#A5B4FC">5. THE CATCH &amp; FINOPS DECISION RULE — "YOU CAN RUN A LOT OF SOFTWARE WITHOUT KUBERNETES."</text>
+  <text x="1554" y="910" text-anchor="end" class="font tag" fill="#818CF8">RIGHT-SIZE COMPLEXITY TO TEAM &amp; WORKLOAD</text>
+
+  <!-- Left: Skip Kubernetes -->
+  <rect x="44" y="924" width="746" height="114" rx="10" fill="url(#skip-bg)" stroke="#818CF8" stroke-width="1.3"/>
+  <rect x="60" y="936" width="214" height="22" rx="5" fill="#312E81" stroke="#818CF8" stroke-width="1"/>
+  <text x="167" y="951" text-anchor="middle" class="font pill" fill="#C7D2FE">SKIP KUBERNETES WHEN</text>
+  <text x="288" y="951" class="font def" fill="#E2E8F0">1–5 Services · Small Team · Rapid MVP</text>
+  <text x="60" y="976" class="font body">• Choose <tspan fill="#C7D2FE" font-weight="700">Docker Compose</tspan>, <tspan fill="#C7D2FE" font-weight="700">Google Cloud Run</tspan>, <tspan fill="#C7D2FE" font-weight="700">Azure Container Apps</tspan>, or <tspan fill="#C7D2FE" font-weight="700">AWS App Runner / ECS</tspan>.</text>
+  <text x="60" y="996" class="font body">• Typical FinOps baseline: <tspan class="mono" fill="#6EE7B7">~€40–€250/mo</tspan> vs. paying for idle control-plane nodes &amp; SRE toil.</text>
+  <text x="60" y="1016" class="font body">• Avoid premature upgrades, CNI/PKI maintenance, RBAC drift, and multi-file YAML sprawl.</text>
+
+  <!-- Center VS pill -->
+  <circle cx="800" cy="981" r="16" fill="#090E1A" stroke="#6366F1" stroke-width="1.5"/>
+  <text x="800" y="985" text-anchor="middle" class="font" font-size="9.5" font-weight="900" fill="#A5B4FC">VS</text>
+
+  <!-- Right: Adopt Kubernetes v1.38 -->
+  <rect x="810" y="924" width="746" height="114" rx="10" fill="url(#adopt-bg)" stroke="#34D399" stroke-width="1.3"/>
+  <rect x="826" y="936" width="238" height="22" rx="5" fill="#064E3B" stroke="#34D399" stroke-width="1"/>
+  <text x="945" y="951" text-anchor="middle" class="font pill" fill="#6EE7B7">ADOPT KUBERNETES v1.38 WHEN</text>
+  <text x="1078" y="951" class="font def" fill="#E2E8F0">Multi-Team · GPU/AI · Sovereign Fleet</text>
+  <text x="826" y="976" class="font body">• Multi-team isolation, custom operators/CRDs, strict <tspan fill="#6EE7B7" font-weight="700">EU DORA</tspan> / sovereign hybrid portability.</text>
+  <text x="826" y="996" class="font body">• Self-hosted AI/GPU inference (<tspan class="mono" fill="#E2E8F0">DRA</tspan>, <tspan class="mono" fill="#E2E8F0">Kueue</tspan>, <tspan class="mono" fill="#E2E8F0">vLLM</tspan>) or high-density GitOps microservices.</text>
+  <text x="826" y="1016" class="font body">• Default to managed <tspan fill="#6EE7B7" font-weight="700">EKS / AKS / GKE</tspan> first — self-host only when sovereignty/cost requires it.</text>
+
+  <!-- ==================== FOOTER STRIP (y=1066..1104) ==================== -->
+  <rect x="28" y="1066" width="1544" height="36" rx="8" fill="#0B1120" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="48" y="1088" class="font muted"><tspan fill="#7DD3FC" font-weight="800">nubenetes.com/kubernetes/</tspan> · Original Nubenetes Architecture Blueprint · Kubernetes v1.38 Stable (Active: 1.38 / 1.37 / 1.36)</text>
+  <text x="1552" y="1088" text-anchor="end" class="font muted">If you use Kubernetes, these 12 primitives cover most of your day · Zero Vendor Lock-In</text>
+</svg>
