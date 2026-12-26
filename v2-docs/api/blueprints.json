@@ -2,7 +2,7 @@
   "okf_version": "0.3",
   "portal": "Nubenetes V2 Visual Architecture Blueprints",
   "gallery_url": "https://nubenetes.com/blueprints/",
-  "count": 89,
+  "count": 90,
   "blueprints": [
     {
       "id": "bp-01",
@@ -2512,6 +2512,33 @@
         "AI & MLOps"
       ],
       "summary": "Clear accumulating PR queues directly from the terminal with GitHub Copilot CLI: let the agent perform the first-pass diff review against .github/copilot-instructions.md and AGENTS.md, mount the PR branch locally (gh pr checkout <N>), verify the live..."
+    },
+    {
+      "id": "bp-90",
+      "title": "Engineering Culture and Hiring Blueprint: Beyond Culture Fit — Avoiding Yes-Men Teams and the Dead Sea Effect",
+      "anchor": "engineering-culture-and-hiring-blueprint-beyond-culture-fit-avoiding-yes-men-teams-and-the-dead-sea-effect",
+      "home_url": "https://nubenetes.com/#engineering-culture-and-hiring-blueprint-beyond-culture-fit-avoiding-yes-men-teams-and-the-dead-sea-effect",
+      "track_number": 7,
+      "track_title": "AI-Era Delivery, Methodologies and Engineering Roles",
+      "is_flagship_open": false,
+      "badge": "Culture Add · Structured Interviews · DORA Westrum · Dead Sea Effect · IT Consulting & AI-Era Role Evolution",
+      "primary_svg": "/images/nubenetes_anti_echo_chamber_it_hiring_culture_add.svg",
+      "svg_urls": [
+        "/images/nubenetes_anti_echo_chamber_it_hiring_culture_add.svg"
+      ],
+      "svg_count": 1,
+      "deep_dive_url": "/interview-questions/#architectural-blueprint-beyond-culture-fit-anti-echo-chamber-hiring-generative-it-culture-and-the-dead-sea-effect",
+      "repo_urls": [],
+      "video_urls": [],
+      "clouds": [
+        "EU Sovereign & On-Prem"
+      ],
+      "roles": [
+        "AI & MLOps",
+        "Security & Governance",
+        "FinOps & Strategy"
+      ],
+      "summary": "Hiring someone just because they feel familiar breeds echo chambers — especially in IT consulting and enterprise engineering, where \"culture fit\" often quietly translates to \"don't challenge leadership or client SOWs.\" Grounded in Lauren Rivera's Kellogg..."
     }
   ]
 }
