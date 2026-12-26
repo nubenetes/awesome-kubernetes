@@ -1971,7 +1971,98 @@ governance_contract:
 
 *Cross-Linked Hubs:* [Permission-Aware Enterprise RAG (Foundry IQ)](ai-rag-okf.md#architectural-blueprint-permission-aware-enterprise-rag-foundry-iq) · [Microsoft Foundry Prompt Agents vs. Hosted Agents](ai-agents-mcp.md#architectural-blueprint-microsoft-foundry-prompt-agents-vs-hosted-agents-configure-vs-code-and-deploy-aks-preview-and-logic-apps) · [Microsoft Azure Storage Architecture and ADLS Gen2](azure.md#architectural-blueprint-microsoft-azure-storage-architecture-access-tiers-redundancy-and-zero-trust-data-protection) · [Production Enterprise RAG on AWS](ai-rag-okf.md#architectural-blueprint-production-enterprise-rag-on-aws-evals-inline-guardrails-document-acls-and-auditability).*
 """,
-    "mlops.md": """## Architectural Blueprint: Agentic MLOps with Kubeflow MCP Server v0.2
+    "mlops.md": """## Architectural Blueprint: The MLOps Engineer and Modern MLOps and LLMOps Platform Architecture
+
+!!! info "Build and Operate the Machinery That Turns ML and GenAI Experiments Into Reproducible, Observable, Cost-Aware Production"
+    An **MLOps Engineer** does not simply wrap notebooks in containers — they engineer and run the **6-layer cloud platform** that makes both classical machine learning and GenAI/LLMOps models **reproducible, deployable, observable, secure, and unit-cost transparent**. Aligned with **[Azure MLOps v2](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/machine-learning-operations-v2)**, the **[MLOps Maturity Model](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/mlops-maturity-model)**, **[Google Cloud MLOps CD/CT](https://docs.cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning)**, and CNCF open-source stacks (**[MLflow](https://mlflow.org/docs/latest/)**, **[Feast](https://docs.feast.dev/)**, **[Kubeflow](https://www.kubeflow.org/docs/)**, **[KServe](https://kserve.github.io/website/)**), this blueprint maps the full stack, serving trade-offs, crisp role boundaries, and 12-month maturity KPIs.
+
+### 1. The 6-Layer MLOps and LLMOps Platform Stack Across Clouds
+
+| Layer | Core Engineering Responsibility | Azure Reference | AWS | Google Cloud | Open-Source / Kubernetes |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| **01** | **IaC and Secure Foundation** (workspaces, compute, secrets, Private Link, RBAC, FinOps budgets) | `Terraform` / `Bicep` + Azure ML Workspace + Key Vault + ACR | `Terraform` / `CDK` + SageMaker Domain + KMS + ECR | `Terraform` + Vertex AI + Secret Manager + Artifact Registry | `OpenTofu` / `Crossplane` + Vault / ESO + Harbor + Cilium |
+| **02** | **Model Registry and Feature Store** (pinned envs, lineage, online/offline features) | **[Azure ML Registry](https://learn.microsoft.com/en-us/azure/machine-learning/concept-model-management-and-deployment)** + **[Managed Feature Store](https://learn.microsoft.com/en-us/azure/machine-learning/concept-what-is-managed-feature-store)** + **[MLflow](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-use-mlflow-cli-runs)** | SageMaker Model Registry + Feature Store | Vertex AI Model Registry + Feature Store | **[MLflow](https://mlflow.org/docs/latest/)** + **[Feast](https://docs.feast.dev/)** |
+| **03** | **Reusable CI/CD/CT Pipelines** (training, validation, quality gates, promotion DAGs) | **[Azure ML Pipelines](https://learn.microsoft.com/en-us/azure/machine-learning/concept-ml-pipelines)** + `GitHub Actions` / `Azure DevOps` | **[SageMaker Projects](https://docs.aws.amazon.com/sagemaker/latest/dg/sagemaker-projects.html)** / Pipelines | Vertex Pipelines + Cloud Build | **[Kubeflow Pipelines](https://www.kubeflow.org/docs/)** / Argo Workflows |
+| **04** | **Batch and Real-Time Serving** (latency, availability, scale-to-zero, GPU control) | **[Managed Endpoints](https://learn.microsoft.com/en-us/azure/machine-learning/concept-endpoints)**, **[Container Apps](https://learn.microsoft.com/en-us/azure/container-apps/overview)**, AKS | SageMaker Endpoints, ECS/Fargate, EKS | Vertex Endpoints, Cloud Run, GKE | **[KServe](https://kserve.github.io/website/)** + `vLLM` + `KEDA` |
+| **05** | **LLMOps and GenAI Governance** (model deployments, quotas, AI gateways, prompt versioning, CI evals) | **[Azure Foundry / OpenAI Models](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure)** + API Gateway + eval CI | Amazon Bedrock + Guardrails + eval CI | Vertex Model Garden + eval CI | AI Gateway + Git-versioned prompts + automated eval CI |
+| **06** | **Observability, Drift and FinOps** (data/concept drift, latency, errors, unit cost `€`, runbooks) | **[Azure ML Model Monitoring](https://learn.microsoft.com/en-us/azure/machine-learning/concept-model-monitoring)** + Azure Monitor | SageMaker Model Monitor + CloudWatch | Vertex Model Monitoring + Cloud Monitoring | OpenTelemetry + Prometheus / Grafana + OpenCost |
+
+### 2. Serving Runtime Decision Matrix
+
+| Runtime Option | Latency &amp; GPU Control | Scale-to-Zero | Ops Overhead | Best-Fit Workload &amp; FinOps Profile |
+| :--- | :--- | :--- | :--- | :--- |
+| **Managed Online / Batch Endpoints** | Low operational effort; managed autoscaling &amp; blue/green slots | Batch: yes · Online: usually min 1 | **Lowest** | Standard tabular/CV/NLP models, scheduled scoring, small platform teams |
+| **Serverless Containers** *(Azure Container Apps / Cloud Run)* | Good CPU &amp; light GPU burst; fast cold starts | **Yes (native `0→N`)** | **Low** | Spiky inference APIs, lightweight FastAPI wrappers, intermittent enterprise microservices |
+| **Kubernetes** *(AKS / EKS / GKE + `KServe` / `vLLM`)* | Full GPU scheduling (`DRA`/MIG/time-slicing), KV-cache routing, multi-model density | Via `KEDA` / `Knative` | **Highest** | High-volume LLM serving, multi-tenant GPU fleets, sovereign/on-prem portability |
+
+### 3. Clean Organizational Scope Boundaries (MLOps vs. 5 Adjacent Roles)
+
+| Role | Primary Ownership (Out of Scope for MLOps) | Clean Contract / Interface With MLOps |
+| :--- | :--- | :--- |
+| **Data Science / ML Research** | Hypothesis testing, feature discovery, statistical modeling &amp; use-case accuracy | Consumes golden CI/CD/CT templates, Feature Store &amp; MLflow tracking |
+| **AI Engineer** | Agentic workflows, RAG orchestration, application-level prompts &amp; AI features | Ships every release through the shared LLMOps evaluation pipeline &amp; AI gateway |
+| **Data Engineer** | Upstream ingestion, ETL/ELT pipelines, lakehouse tables &amp; enterprise data warehouse | Publishes versioned, schema-validated gold tables feeding training &amp; features |
+| **AI Apps Platform Engineer** | Hosting, ingress &amp; security of end-user AI web apps, APIs &amp; MCP server integrations | Calls MLOps-managed model endpoints &amp; gateways under RBAC &amp; quota limits |
+| **AI Programs / Product Lead** | Portfolio prioritization, ROI business cases, executive governance &amp; adoption | Tracks 12-month platform maturity KPIs &amp; per-workload EUR (`€`) FinOps reports |
+
+### 4. Minimal Declarative MLOps and LLMOps Release Contract (`mlops-release-pipeline.yaml`)
+
+```yaml
+# Placeholder golden-path release contract (classical ML + GenAI eval gate)
+apiVersion: mlops.example.com/v1
+kind: ModelReleasePipeline
+metadata:
+  name: churn-classifier-and-genai-eval
+spec:
+  foundation:
+    iac_engine: "terraform"
+    registry: "mlflow-registry.internal.example.com"
+    secret_store: "managed-kms-key-vault"
+    network_mode: "private-link-no-public-ingress"
+  training_and_validation:
+    trigger: "git-tag-or-drift-alert"
+    reproducible_env: "ghcr.io/example-org/ml-runtime@sha256:0000000000000000000000000000000000000000000000000000000000000000"
+    quality_gates:
+      min_auc_delta: 0.0
+      max_inference_p95_ms: 120
+      genai_eval_suite_required: true           # Blocks release on regression
+  serving:
+    strategy: "canary-10-to-100"
+    runtime: "managed-endpoint-or-aca-or-aks"
+    auto_rollback_on_error_rate_pct: 1.0
+  observability_and_finops:
+    drift_monitor: "daily-feature-and-prediction-psi"
+    cost_attribution_tags: ["team", "model_id", "env", "use_case"]
+    monthly_budget_alert_eur: 1500
+    runbook_url: "https://runbooks.example.com/mlops/model-rollback"
+```
+
+### 5. Twelve-Month Maturity Scorecard and 4 Classic MLOps Anti-Patterns
+
+1. **Standard Pipeline Adoption:** 100% of production models deployed via the versioned, reproducible CI/CD/CT pipeline.
+2. **Universal Production Monitoring:** Drift, latency, error, and EUR (`€`) cost alerts live on every production model.
+3. **Lead Time to Production:** Elapsed time from validated model to production measured and steadily reduced.
+4. **Mandatory GenAI Eval Gate:** Automated evaluation pipeline executed by AI Engineers on every LLM/prompt release.
+5. **Golden-Path Pull (Not Push):** Data Scientists choose the platform as the fastest way to ship — never a bureaucratic obstacle.
+
+*What to Notice (4 Classic MLOps Anti-Patterns):*
+
+1. **Becoming a Manual Deployment Desk:** Hand-packaging notebooks into containers via Jira tickets destroys velocity; automate repeatable steps into self-service templates.
+2. **Promoting Unpinned Notebooks:** Zero environment locks, missing MLflow lineage, and ad-hoc secrets guarantee irreproducible training runs and broken rollbacks.
+3. **Shipping GenAI Without Eval Gates or Quota Ceilings:** Prompt and model updates silently regress accuracy or spike token bills unless every release passes automated golden evals behind an AI Gateway.
+4. **Blurring Platform Boundaries:** Expecting MLOps to own upstream ETL warehouses, statistical modeling, and end-user web frontends stalls both delivery and reliability.
+
+<center markdown="1">
+
+[![The MLOps Engineer — Production ML and LLMOps Platform Architecture by Nubenetes](/images/nubenetes_mlops_engineer_platform_llmops_architecture.svg)](/images/nubenetes_mlops_engineer_platform_llmops_architecture.svg)
+
+</center>
+
+*Official References (HTTP-200 Verified Documentation):* **[Azure MLOps v2 Reference](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/machine-learning-operations-v2)** · **[MLOps Maturity Model](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/mlops-maturity-model)** · **[Azure ML Pipelines](https://learn.microsoft.com/en-us/azure/machine-learning/concept-ml-pipelines)** · **[Model Management &amp; Deployment](https://learn.microsoft.com/en-us/azure/machine-learning/concept-model-management-and-deployment)** · **[Managed Feature Store](https://learn.microsoft.com/en-us/azure/machine-learning/concept-what-is-managed-feature-store)** · **[Azure ML Endpoints](https://learn.microsoft.com/en-us/azure/machine-learning/concept-endpoints)** · **[Model Monitoring](https://learn.microsoft.com/en-us/azure/machine-learning/concept-model-monitoring)** · **[MLflow on Azure ML](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-use-mlflow-cli-runs)** · **[Azure Container Apps](https://learn.microsoft.com/en-us/azure/container-apps/overview)** · **[Azure Foundry Models](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure)** · **[MLflow Docs](https://mlflow.org/docs/latest/)** · **[Feast Feature Store](https://docs.feast.dev/)** · **[Kubeflow Docs](https://www.kubeflow.org/docs/)** · **[KServe](https://kserve.github.io/website/)** · **[Google Cloud MLOps CD/CT](https://docs.cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning)** · **[AWS SageMaker Projects](https://docs.aws.amazon.com/sagemaker/latest/dg/sagemaker-projects.html)**.
+
+*Cross-Linked Hubs:* [Agentic MLOps with Kubeflow MCP v0.2](mlops.md#architectural-blueprint-agentic-mlops-with-kubeflow-mcp-server-v02) · [AI Engineer vs. ML Engineer](ai-engineering.md#architectural-blueprint-ai-engineer-vs-ml-engineer-model-layer-vs-product-layer) · [AI Inference &amp; GPU Scheduling on K8s](ai-eng-infra-cloud.md#architectural-blueprint-ai-inference-serving-and-gpu-scheduling-on-kubernetes) · [Cloud FinOps (Core vs. Platform)](finops.md#architectural-blueprint-cloud-finops-core-vs-platform).
+
+## Architectural Blueprint: Agentic MLOps with Kubeflow MCP Server v0.2
 
 !!! info "One Conversational Control Plane Across the Kubernetes ML Lifecycle"
     **[Kubeflow MCP Server v0.2](https://blog.kubeflow.org/kubeflow-mcp-v0.2/)** ([`kubeflow/mcp-server`](https://github.com/kubeflow/mcp-server)) expands agentic Kubernetes operations far beyond isolated training jobs, exposing **59 standardized [Model Context Protocol (MCP)](https://modelcontextprotocol.io/introduction) tools** across [Kubeflow Trainer](https://www.kubeflow.org/docs/components/trainer/), [Kubeflow Pipelines](https://www.kubeflow.org/docs/components/pipelines/), [Kubeflow Spark Operator](https://www.kubeflow.org/docs/components/spark-operator/), [Katib](https://www.kubeflow.org/docs/components/katib/), and the [Agent Skills Catalog](https://agentskills.io/). Governed under the [Kubeflow Agents Working Group](https://github.com/kubeflow/community/tree/master/wg-agents) alongside the Linux Foundation's [Agentic AI Foundation (AAIF)](https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation), it brings reproducibility, policy enforcement, and token-efficient tool discovery to production MLOps on Kubernetes.

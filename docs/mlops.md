@@ -84,6 +84,14 @@
 
 - [==roadmap.sh: MLOps roadmap==](https://roadmap.sh/r?id=65a112f2b8633950ffcf38b6) Roadmap to learn about MLOps
 
+<center markdown="1">
+
+[![The MLOps Engineer — Production ML and LLMOps Platform Architecture by Nubenetes](images/nubenetes_mlops_engineer_platform_llmops_architecture.svg)](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/machine-learning-operations-v2)
+
+</center>
+
+> **Architectural Blueprint ([V2 MLOps Hub](/mlops/#architectural-blueprint-the-mlops-engineer-and-modern-mlops-and-llmops-platform-architecture) · [Azure MLOps Maturity Model](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/mlops-maturity-model) · [MLflow Docs](https://mlflow.org/docs/latest/)):** Vendor-neutral **6-layer MLOps and LLMOps platform architecture** (IaC foundation, Model Registry & Feature Store, CI/CD/CT pipelines, Managed/ACA/AKS serving matrix, LLMOps eval gates, and drift/FinOps observability), clean role boundaries vs. Data Science, AI Engineering, Data Engineering, and AI Apps Platform, plus a placeholder `mlops-release-pipeline.yaml` and 12-month maturity scorecard.
+
 ## Blogs
 
 - [Marvelous MLOps Substack](https://marvelousmlops.substack.com)
