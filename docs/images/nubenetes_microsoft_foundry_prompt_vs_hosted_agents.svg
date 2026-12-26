@@ -1,0 +1,228 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">Microsoft Foundry: Prompt Agents vs. Hosted Agents — Production Architecture Guide</title>
+  <desc id="desc">Original dark-slate Nubenetes visual architecture blueprint comparing Microsoft Foundry Prompt Agents (configure: declarative instructions, model, Foundry IQ tools, zero containers, tokens and tool calls billing only, platform-managed identity, CI/CD versioned updates) vs. Hosted Agents (code and deploy: custom containers with Microsoft Agent Framework, LangGraph, or OpenAI Agents SDK, isolated per-session sandbox, persistent files, dedicated Microsoft Entra Agent ID, vCPU and memory hours billing, and Customer-Managed AKS Public Preview Dec 7, 2026), plus the decision flow, Dec 1 legacy workflow designer retirement rule favoring Azure Logic Apps for deterministic orchestration, multi-cloud equivalents, and FinOps pitfalls.</desc>
+  <defs>
+    <style>
+      .font { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .h1 { font-size: 21px; font-weight: 800; fill: #F8FAFC; }
+      .sub { font-size: 11.7px; font-weight: 500; fill: #94A3B8; }
+      .sec-title { font-size: 13.4px; font-weight: 800; fill: #F1F5F9; letter-spacing: 0.35px; }
+      .box-title { font-size: 13px; font-weight: 800; fill: #F8FAFC; }
+      .row-lbl { font-size: 10.2px; font-weight: 800; letter-spacing: 0.4px; }
+      .body { font-size: 10.7px; font-weight: 500; fill: #CBD5E1; }
+      .body-sm { font-size: 10.2px; font-weight: 500; fill: #CBD5E1; }
+      .muted { font-size: 9.9px; font-weight: 500; fill: #94A3B8; }
+      .pill { font-size: 9.7px; font-weight: 800; letter-spacing: 0.45px; }
+      .metric { font-size: 10.5px; font-weight: 700; }
+      .code { font-size: 9.9px; font-weight: 600; fill: #E2E8F0; }
+    </style>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1E293B"/>
+    </pattern>
+    <linearGradient id="hdr-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B2A46"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0B2620"/>
+    </linearGradient>
+    <marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F59E0B"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1600" height="1120" fill="#090E1A" rx="16"/>
+  <rect width="1600" height="1120" fill="url(#dots)" rx="16" opacity="0.65"/>
+
+  <!-- Header Banner (y=18..94) -->
+  <rect x="28" y="18" width="1544" height="76" rx="12" fill="url(#hdr-bg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="30" width="106" height="52" rx="10" fill="#0E2942" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="97" y="53" text-anchor="middle" class="font" font-size="12.5" font-weight="900" fill="#7DD3FC">FOUNDRY</text>
+  <text x="97" y="71" text-anchor="middle" class="font" font-size="11.2" font-weight="800" fill="#34D399">AGENTS</text>
+  <text x="166" y="51" class="font h1">Microsoft Foundry: Prompt Agents vs. Hosted Agents — Production Architecture Guide</text>
+  <text x="166" y="75" class="font sub">Configure vs. Code &amp; Deploy · Dec 1 Portal Workflow Retirement · Dec 7 AKS Public Preview · Entra Agent ID &amp; Logic Apps Boundary</text>
+  <rect x="1188" y="36" width="368" height="40" rx="10" fill="#132238" stroke="#34D399" stroke-width="1.4"/>
+  <text x="1372" y="60" text-anchor="middle" class="font pill" fill="#6EE7B7">PROMPT FIRST · HOSTED WHEN NEEDED · LOGIC APPS</text>
+
+  <!-- ==================== BAND 1: SIDE-BY-SIDE COMPARISON (y=108..620) ==================== -->
+  <rect x="28" y="108" width="1544" height="512" rx="12" fill="#0F172A" fill-opacity="0.96" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="116" width="1512" height="26" rx="6" fill="#132238"/>
+  <text x="58" y="133" class="font sec-title" fill="#BAE6FD">1. Side-by-Side Architecture Comparison: Prompt Agents vs. Hosted Agents</text>
+  <text x="1542" y="133" text-anchor="end" class="font muted" fill="#94A3B8">Which Microsoft Foundry agent runtime should you actually pick in production?</text>
+
+  <!-- LEFT PANEL: PROMPT AGENTS (x=44, w=746, y=152..608) -->
+  <rect x="44" y="152" width="746" height="456" rx="11" fill="#0B1F33" stroke="#38BDF8" stroke-width="1.7"/>
+  <rect x="44" y="152" width="746" height="54" rx="11" fill="#0C3559"/>
+  <rect x="44" y="186" width="746" height="20" fill="#0C3559"/>
+  <line x1="44" y1="206" x2="790" y2="206" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="64" y="177" class="font" font-size="16" font-weight="800" fill="#E0F2FE">1. Prompt Agents (Configure)</text>
+  <text x="64" y="196" class="font body-sm" fill="#BAE6FD">Platform-Managed · Declarative · Fast Start</text>
+  <rect x="524" y="167" width="248" height="24" rx="6" fill="#0284C7"/>
+  <text x="648" y="183" text-anchor="middle" class="font pill" fill="#FFFFFF">NO CONTAINERS · PAY PER TOKEN</text>
+
+  <!-- Left Row 1 -->
+  <rect x="60" y="218" width="714" height="56" rx="8" fill="#0E2942" stroke="#1E4B72" stroke-width="1"/>
+  <text x="76" y="238" class="font row-lbl" fill="#7DD3FC">SETUP &amp; RUNTIME</text>
+  <text x="76" y="257" class="font body">Declarative instructions + model + tools (<tspan font-weight="700" fill="#F8FAFC">Foundry IQ / Azure AI Search, MCP</tspan>). Zero containers or cluster ops.</text>
+
+  <!-- Left Row 2 -->
+  <rect x="60" y="282" width="714" height="56" rx="8" fill="#0E2942" stroke="#1E4B72" stroke-width="1"/>
+  <text x="76" y="302" class="font row-lbl" fill="#7DD3FC">BILLING &amp; FINOPS</text>
+  <text x="76" y="321" class="font body"><tspan font-weight="700" fill="#6EE7B7">Tokens + tool calls only</tspan> — <tspan class="mono" fill="#BAE6FD">€0.00</tspan> idle compute hours. Pure consumption economics with zero scaling waste.</text>
+
+  <!-- Left Row 3 -->
+  <rect x="60" y="346" width="714" height="56" rx="8" fill="#0E2942" stroke="#1E4B72" stroke-width="1"/>
+  <text x="76" y="366" class="font row-lbl" fill="#7DD3FC">IDENTITY &amp; AUDIT</text>
+  <text x="76" y="385" class="font body">Managed by the <tspan font-weight="700" fill="#F8FAFC">Microsoft Foundry platform</tspan> (project-scoped managed identity and Azure RBAC controls).</text>
+
+  <!-- Left Row 4 -->
+  <rect x="60" y="410" width="714" height="56" rx="8" fill="#0E2942" stroke="#1E4B72" stroke-width="1"/>
+  <text x="76" y="430" class="font row-lbl" fill="#7DD3FC">ISOLATION &amp; STATE</text>
+  <text x="76" y="449" class="font body">Managed threads and conversation state; no custom container filesystem or arbitrary execution sandbox.</text>
+
+  <!-- Left Row 5 -->
+  <rect x="60" y="474" width="714" height="56" rx="8" fill="#0E2942" stroke="#1E4B72" stroke-width="1"/>
+  <text x="76" y="494" class="font row-lbl" fill="#7DD3FC">CI/CD &amp; VERSIONING</text>
+  <text x="76" y="513" class="font body">Ship versioned declarative definitions (<tspan class="mono" fill="#BAE6FD">YAML / JSON / Bicep</tspan>) via CI/CD pipelines + Foundry Evaluations.</text>
+
+  <!-- Left Row 6 -->
+  <rect x="60" y="538" width="714" height="56" rx="8" fill="#0B3354" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="76" y="558" class="font row-lbl" fill="#38BDF8">BEST-FIT WORKLOADS (~70–80% START HERE)</text>
+  <text x="76" y="577" class="font body"><tspan font-weight="700" fill="#E0F2FE">Fast triage, grounded Q&amp;A (Foundry IQ), support assistants &amp; single-loop tool tasks.</tspan></text>
+
+  <!-- RIGHT PANEL: HOSTED AGENTS (x=810, w=746, y=152..608) -->
+  <rect x="810" y="152" width="746" height="456" rx="11" fill="#0B2420" stroke="#34D399" stroke-width="1.7"/>
+  <rect x="810" y="152" width="746" height="54" rx="11" fill="#0C3F34"/>
+  <rect x="810" y="186" width="746" height="20" fill="#0C3F34"/>
+  <line x1="810" y1="206" x2="1556" y2="206" stroke="#34D399" stroke-width="1.2"/>
+  <text x="830" y="177" class="font" font-size="16" font-weight="800" fill="#D1FAE5">2. Hosted Agents (Code &amp; Deploy)</text>
+  <text x="830" y="196" class="font body-sm" fill="#A7F3D0">Custom Code &amp; Containers · Sandbox · AKS Preview</text>
+  <rect x="1222" y="167" width="316" height="24" rx="6" fill="#059669"/>
+  <text x="1380" y="183" text-anchor="middle" class="font pill" fill="#FFFFFF">CUSTOM HARNESS · ENTRA AGENT ID · AKS</text>
+
+  <!-- Right Row 1 -->
+  <rect x="826" y="218" width="714" height="56" rx="8" fill="#0F332B" stroke="#1F594C" stroke-width="1"/>
+  <text x="842" y="238" class="font row-lbl" fill="#6EE7B7">SETUP &amp; RUNTIME</text>
+  <text x="842" y="257" class="font body">Containerize your loop (<tspan font-weight="700" fill="#F8FAFC">MS Agent Framework, LangGraph, OpenAI Agents SDK</tspan>) on Foundry or <tspan font-weight="700" fill="#FDE68A">AKS</tspan>.</text>
+
+  <!-- Right Row 2 -->
+  <rect x="826" y="282" width="714" height="56" rx="8" fill="#0F332B" stroke="#1F594C" stroke-width="1"/>
+  <text x="842" y="302" class="font row-lbl" fill="#6EE7B7">BILLING &amp; FINOPS</text>
+  <text x="842" y="321" class="font body"><tspan font-weight="700" fill="#FDE68A">Tokens + tool calls + vCPU/memory hours</tspan> (+ AKS node &amp; networking baseline when customer-hosted).</text>
+
+  <!-- Right Row 3 -->
+  <rect x="826" y="346" width="714" height="56" rx="8" fill="#0F332B" stroke="#1F594C" stroke-width="1"/>
+  <text x="842" y="366" class="font row-lbl" fill="#6EE7B7">IDENTITY &amp; AUDIT</text>
+  <text x="842" y="385" class="font body">Dedicated <tspan font-weight="700" fill="#F8FAFC">Microsoft Entra Agent ID</tspan> per agent with per-session audit trail (<tspan class="mono" fill="#A7F3D0">Entra Workload ID</tspan> on AKS).</text>
+
+  <!-- Right Row 4 -->
+  <rect x="826" y="410" width="714" height="56" rx="8" fill="#0F332B" stroke="#1F594C" stroke-width="1"/>
+  <text x="842" y="430" class="font row-lbl" fill="#6EE7B7">ISOLATION &amp; STATE</text>
+  <text x="842" y="449" class="font body"><tspan font-weight="700" fill="#F8FAFC">Isolated per-session sandbox</tspan> + persistent session files + custom checkpoint stores (<tspan class="mono" fill="#A7F3D0">Redis / PostgreSQL</tspan>).</text>
+
+  <!-- Right Row 5 -->
+  <rect x="826" y="474" width="714" height="56" rx="8" fill="#0F332B" stroke="#1F594C" stroke-width="1"/>
+  <text x="842" y="494" class="font row-lbl" fill="#6EE7B7">CI/CD &amp; VERSIONING</text>
+  <text x="842" y="513" class="font body">Signed OCI container images (<tspan class="mono" fill="#A7F3D0">ACR @sha256</tspan>) + Helm/GitOps or Foundry Hosted deployment pipelines.</text>
+
+  <!-- Right Row 6 -->
+  <rect x="826" y="538" width="714" height="56" rx="8" fill="#0D4035" stroke="#34D399" stroke-width="1.2"/>
+  <text x="842" y="558" class="font row-lbl" fill="#34D399">BEST-FIT WORKLOADS (GRADUATE WHEN NEEDED)</text>
+  <text x="842" y="577" class="font body"><tspan font-weight="700" fill="#D1FAE5">Custom multi-agent loops, code/file sandboxes, private VNet &amp; AKS compliance (Dec 7 Preview).</tspan></text>
+
+  <!-- ==================== BAND 2: DECISION FLOW & LOGIC APPS BOUNDARY (y=634..840) ==================== -->
+  <rect x="28" y="634" width="1544" height="206" rx="12" fill="#0F172A" fill-opacity="0.96" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="642" width="1512" height="26" rx="6" fill="#132238"/>
+  <text x="58" y="659" class="font sec-title" fill="#BAE6FD">2. Production Decision Flow &amp; The Deterministic Orchestration Boundary</text>
+  <text x="1542" y="659" text-anchor="end" class="font muted" fill="#94A3B8">Simple rule of thumb: start simple, graduate on real requirements, keep control flows outside the LLM</text>
+
+  <!-- Node 1: Start with Prompt Agent -->
+  <rect x="44" y="680" width="322" height="76" rx="10" fill="#0B2235" stroke="#38BDF8" stroke-width="1.7"/>
+  <text x="62" y="706" class="font box-title" fill="#E0F2FE">1. Start With Prompt Agent</text>
+  <text x="62" y="726" class="font body-sm">Zero container overhead, CI/CD versioned,</text>
+  <text x="62" y="742" class="font body-sm">pay tokens + tool calls only.</text>
+
+  <line x1="368" y1="718" x2="404" y2="718" stroke="#38BDF8" stroke-width="2.2" marker-end="url(#arr-cyan)"/>
+
+  <!-- Node 2: Decision Gate -->
+  <rect x="408" y="680" width="376" height="76" rx="10" fill="#2B190C" stroke="#F59E0B" stroke-width="1.9"/>
+  <text x="596" y="704" text-anchor="middle" class="font pill" fill="#FDE68A">ARCHITECTURE DECISION GATE</text>
+  <text x="596" y="725" text-anchor="middle" class="font box-title" fill="#FEF3C7">Need Custom Loop, Sandbox, or AKS?</text>
+  <text x="596" y="743" text-anchor="middle" class="font body-sm" fill="#FDE68A">Persistent files · Entra Agent ID · Private VNet</text>
+
+  <!-- Arrow -> NO -->
+  <line x1="786" y1="718" x2="824" y2="718" stroke="#38BDF8" stroke-width="2" marker-end="url(#arr-cyan)"/>
+  <rect x="789" y="694" width="32" height="17" rx="4" fill="#0E2942"/>
+  <text x="805" y="706" text-anchor="middle" class="font pill" fill="#7DD3FC">NO</text>
+
+  <!-- Node 3: Stay on Prompt Agent -->
+  <rect x="828" y="680" width="332" height="76" rx="10" fill="#0D2233" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="846" y="706" class="font box-title" fill="#7DD3FC">Stay on Prompt Agent</text>
+  <text x="846" y="726" class="font body-sm">Promote via CI/CD, attach Foundry IQ + MCP,</text>
+  <text x="846" y="742" class="font body-sm">and enforce automated Foundry Evaluations.</text>
+
+  <!-- Arrow -> YES -->
+  <line x1="1162" y1="718" x2="1200" y2="718" stroke="#34D399" stroke-width="2.2" marker-end="url(#arr-green)"/>
+  <rect x="1163" y="694" width="36" height="17" rx="4" fill="#0F3B31"/>
+  <text x="1181" y="706" text-anchor="middle" class="font pill" fill="#6EE7B7">YES</text>
+
+  <!-- Node 4: Move to Hosted Agent -->
+  <rect x="1204" y="680" width="352" height="76" rx="10" fill="#0B2620" stroke="#34D399" stroke-width="1.8"/>
+  <text x="1222" y="706" class="font box-title" fill="#D1FAE5">Graduate to Hosted Agent</text>
+  <text x="1222" y="726" class="font body-sm">Containerize harness on Managed Foundry</text>
+  <text x="1222" y="742" class="font body-sm">or Customer-Managed AKS (Dec 7 Preview).</text>
+
+  <!-- Deterministic Boundary Strip -->
+  <rect x="44" y="768" width="1512" height="58" rx="9" fill="#172033" stroke="#F59E0B" stroke-width="1.4"/>
+  <rect x="60" y="781" width="224" height="32" rx="6" fill="#451A03" stroke="#F59E0B" stroke-width="1"/>
+  <text x="172" y="801" text-anchor="middle" class="font pill" fill="#FDE68A">DEC 1 RETIREMENT BOUNDARY</text>
+  <text x="302" y="793" class="font box-title" fill="#FEF3C7">Keep Deterministic Steps Outside the LLM — Use Azure Logic Apps (or Temporal)</text>
+  <text x="302" y="813" class="font body">Legacy portal workflow designer retired <tspan font-weight="700" fill="#FDA4AF">Dec 1, 2026</tspan>: run triggers, schedules, human approvals, retries &amp; ERP/SaaS connectors in <tspan font-weight="700" fill="#7DD3FC">Logic Apps</tspan>; keep agents probabilistic.</text>
+
+  <!-- ==================== BAND 3: DEC 2026 MILESTONES, MULTI-CLOUD & FINOPS (y=854..1068) ==================== -->
+  <rect x="28" y="854" width="1544" height="214" rx="12" fill="#0F172A" fill-opacity="0.96" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="862" width="1512" height="26" rx="6" fill="#132238"/>
+  <text x="58" y="879" class="font sec-title" fill="#BAE6FD">3. December 2026 Inflection Points, Multi-Cloud Parity &amp; FinOps Guardrails</text>
+  <text x="1542" y="879" text-anchor="end" class="font muted" fill="#34D399">Shared Responsibility · Multi-Cloud Equivalents · Cost Safety</text>
+
+  <!-- Card 3.1 -->
+  <rect x="44" y="898" width="492" height="156" rx="10" fill="#261B0E" stroke="#F59E0B" stroke-width="1.4"/>
+  <rect x="60" y="910" width="146" height="19" rx="5" fill="#D97706"/>
+  <text x="133" y="923" text-anchor="middle" class="font pill" fill="#FFFFFF">DEC 2026 MILESTONES</text>
+  <text x="60" y="950" class="font box-title" fill="#FEF3C7">Azure Agent Platform Inflection Points</text>
+  <text x="60" y="974" class="font body">• <tspan font-weight="700" fill="#FDA4AF">Dec 1, 2026:</tspan> Old portal visual workflow designer retired</text>
+  <text x="60" y="993" class="font body">  → move deterministic steps into <tspan font-weight="700" fill="#7DD3FC">Azure Logic Apps</tspan> or code.</text>
+  <text x="60" y="1015" class="font body">• <tspan font-weight="700" fill="#6EE7B7">Dec 7, 2026:</tspan> <tspan font-weight="700" fill="#F8FAFC">Hosted Agents on AKS</tspan> Public Preview</text>
+  <text x="60" y="1034" class="font body">  → private VNet, NetworkPolicies &amp; Entra Workload ID.</text>
+
+  <!-- Card 3.2 -->
+  <rect x="554" y="898" width="492" height="156" rx="10" fill="#181933" stroke="#818CF8" stroke-width="1.4"/>
+  <rect x="570" y="910" width="146" height="19" rx="5" fill="#4F46E5"/>
+  <text x="643" y="923" text-anchor="middle" class="font pill" fill="#FFFFFF">MULTI-CLOUD PARITY</text>
+  <text x="570" y="950" class="font box-title" fill="#E0E7FF">Equivalent Prompt / Hosted / Workflow Stacks</text>
+  <text x="570" y="974" class="font body">• <tspan font-weight="700" fill="#FDE68A">AWS:</tspan> Bedrock Agents · AgentCore / EKS · Step Functions</text>
+  <text x="570" y="996" class="font body">• <tspan font-weight="700" fill="#7DD3FC">GCP:</tspan> Vertex Builder · Agent Runtime / GKE · Workflows</text>
+  <text x="570" y="1018" class="font body">• <tspan font-weight="700" fill="#A5B4FC">OSS K8s:</tspan> LiteLLM + LangGraph/ADK + <tspan class="mono" fill="#C7D2FE">Temporal</tspan></text>
+  <text x="570" y="1038" class="mono muted" fill="#A5B4FC">Same 3-tier split across every hyperscaler</text>
+
+  <!-- Card 3.3 -->
+  <rect x="1064" y="898" width="492" height="156" rx="10" fill="#26131C" stroke="#F43F5E" stroke-width="1.4"/>
+  <rect x="1080" y="910" width="146" height="19" rx="5" fill="#E11D48"/>
+  <text x="1153" y="923" text-anchor="middle" class="font pill" fill="#FFFFFF">PITFALLS TO AVOID</text>
+  <text x="1080" y="950" class="font box-title" fill="#FFE4E6">FinOps &amp; Governance Anti-Patterns</text>
+  <text x="1080" y="974" class="font body">• <tspan font-weight="700" fill="#FDA4AF">Premature Containers:</tspan> paying idle vCPU/RAM for Q&amp;A</text>
+  <text x="1080" y="996" class="font body">• <tspan font-weight="700" fill="#FDA4AF">Prompted Approvals:</tspan> hiding gates/retries inside LLM</text>
+  <text x="1080" y="1018" class="font body">• <tspan font-weight="700" fill="#FDA4AF">Shared Agent Keys:</tspan> skipping Entra Agent ID audit trails</text>
+  <text x="1080" y="1038" class="mono muted" fill="#FDA4AF">Foundry runs lifecycle; you own AKS ops &amp; policies</text>
+
+  <!-- Footer Strip (y=1078..1106) -->
+  <rect x="28" y="1078" width="1544" height="28" rx="7" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="46" y="1096" class="font muted" fill="#94A3B8">Nubenetes Visual Architecture Blueprint · <tspan fill="#7DD3FC" font-weight="700">nubenetes.com/ai-agents-mcp/</tspan></text>
+  <text x="1554" y="1096" text-anchor="end" class="font muted" fill="#94A3B8">Microsoft Foundry Prompt Agents vs. Hosted Agents · Official Microsoft Learn Documentation · Zero Static Keys</text>
+</svg>

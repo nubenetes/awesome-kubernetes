@@ -1095,6 +1095,81 @@ harness:
 
 </center>
 
+## Architectural Blueprint: Microsoft Foundry Prompt Agents vs. Hosted Agents (Configure vs. Code and Deploy, AKS Preview and Logic Apps)
+
+!!! info "Start With a Prompt Agent — Graduate to Hosted Agents Only for Custom Loops, Sandboxes, or AKS"
+    With the legacy Microsoft Foundry portal visual workflow designer **retired on December 1, 2026** and **Hosted Agents on customer-managed AKS entering Public Preview on December 7, 2026**, teams must distinguish two fundamentally different runtimes inside **[Microsoft Foundry Agent Service](https://learn.microsoft.com/en-us/azure/foundry/agents/overview)**: **[Prompt Agents](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/prompt-agents)** (*Configure — zero containers, pay tokens and tool calls only*) vs. **[Hosted Agents](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/hosted-agents)** (*Code &amp; Deploy — custom containers, isolated per-session sandboxes, dedicated Microsoft Entra Agent ID, vCPU/memory billing, and optional AKS hosting*). **Keep deterministic steps (triggers, approvals, retries) outside the LLM in [Azure Logic Apps](https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-overview).**
+
+### Prompt Agents vs. Hosted Agents: 6-Dimension Architecture Comparison
+
+| Dimension | [Prompt Agents](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/prompt-agents) *(Configure · Platform-Managed)* | [Hosted Agents](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/hosted-agents) *(Code and Deploy · Containers and AKS)* |
+| :--- | :--- | :--- |
+| **Setup and Runtime** | Declarative instructions + model + attached tools (**Foundry IQ** / **[Azure AI Search](https://learn.microsoft.com/en-us/azure/search/search-what-is-azure-search)**, MCP); **no containers** and no scaling overhead | Package your own container (**[MS Agent Framework](https://learn.microsoft.com/en-us/agent-framework/overview/)**, **[LangGraph](https://langchain-ai.github.io/langgraph/)**, **[OpenAI Agents SDK](https://github.com/openai/openai-agents-python)**, or custom code) on managed Foundry or **[AKS](https://learn.microsoft.com/en-us/azure/aks/what-is-aks)** |
+| **Billing and FinOps** | **Tokens + tool calls only** (`€0.00` idle compute hours) | **Tokens + tool calls + vCPU/memory hours** (+ AKS node/network baseline when self-hosted) |
+| **Identity and Audit** | Managed by the **Microsoft Foundry platform** (project managed identity and Azure RBAC) | Dedicated **[Microsoft Entra Agent ID](https://learn.microsoft.com/en-us/entra/agent-id/what-is-microsoft-entra-agent-id)** per agent ([Foundry Agent Identity](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/agent-identity)) with per-session audit logs (`Entra Workload ID` on AKS) |
+| **Isolation and State** | Managed conversation threads; no custom container filesystem or arbitrary sandbox | **Isolated per-session container sandbox**, persistent session files, and custom checkpoint stores |
+| **CI/CD and Versioning** | Ship versioned declarative configs (`YAML`/`JSON`/Bicep) via CI/CD + **[Foundry Observability](https://learn.microsoft.com/en-us/azure/foundry/concepts/observability)** | Signed OCI images (`@sha256` digest pinning) + Helm/GitOps or Foundry Hosted deployment pipelines |
+| **Best-Fit Workloads** | Fast triage, grounded Q&amp;A, support assistants, and single-loop tool tasks (`~70–80%` start here) | Custom multi-agent orchestration, code/file sandboxes, and private VNet **AKS** compliance (**Dec 7, 2026** Public Preview) |
+
+### Deterministic Orchestration Boundary and Multi-Cloud Parity
+
+| Platform | Prompt / Configure Tier | Hosted / Custom Container Tier | Deterministic Workflow Tier *(Outside LLM)* |
+| :--- | :--- | :--- | :--- |
+| **Microsoft Azure** | **[Foundry Prompt Agents](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/prompt-agents)** | **[Foundry Hosted Agents](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/hosted-agents)** (Managed or **[AKS](https://learn.microsoft.com/en-us/azure/aks/what-is-aks)** Preview) | **[Azure Logic Apps](https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-overview)** ([Agent Workflows](https://learn.microsoft.com/en-us/azure/logic-apps/agent-workflows-concepts)) |
+| **Amazon Web Services** | Amazon Bedrock Agents (managed config) | Bedrock AgentCore Runtime / EKS containers | AWS Step Functions |
+| **Google Cloud** | Vertex AI Agent Builder | Vertex Agent Runtime / GKE containers | Google Cloud Workflows |
+| **Open-Source Kubernetes** | LLM Gateway + declarative prompt registry | Containerized **[LangGraph](https://langchain-ai.github.io/langgraph/)** / **[MS Agent Framework](https://learn.microsoft.com/en-us/agent-framework/concepts/harness)** | **[Temporal](https://docs.temporal.io/)** durable workflows |
+
+### Architecture Boundary Reference (`YAML` — Placeholders Only)
+
+```yaml
+# 1. Prompt Agent (Default starting point — zero containers, versioned via CI/CD)
+prompt_agent:
+  name: support-triage-prompt-v1
+  model: gpt-5-example
+  tools:
+    - type: azure_ai_search_foundry_iq
+      index: kb-support-public
+  billing_profile: tokens_and_tool_calls_only
+  containers_required: false
+
+# 2. Hosted Agent (Graduate only when custom harness, sandbox, or AKS is required)
+hosted_agent:
+  name: incident-remediation-hosted-v1
+  runtime: customer_aks_preview # Dec 7, 2026 Public Preview (or managed Foundry)
+  harness: microsoft_agent_framework # or langgraph / openai_agents_sdk
+  isolation: per_session_container_sandbox
+  identity: dedicated_microsoft_entra_agent_id
+  persistent_session_files: true
+  billing_profile: tokens_tools_plus_vcpu_memory_hours
+
+# 3. Deterministic Wrapper (Azure Logic Apps — retired portal designer replacement)
+deterministic_wrapper:
+  engine: azure_logic_apps
+  handles:
+    - event_triggers_and_schedules
+    - retry_and_compensation_policies
+    - mandatory_human_approval_gates
+    - erp_and_saas_connectors
+```
+
+*What to Notice (Production Pitfalls and FinOps Trade-Offs):*
+
+1. **Avoid the Premature Container Tax**: Packaging simple Q&amp;A or single-loop triage into a Hosted Agent adds idle `vCPU`/memory-hour charges and container lifecycle maintenance without improving reasoning quality. Always validate whether a CI/CD-versioned Prompt Agent solves the task first.
+2. **Keep Deterministic Control Flows Outside the LLM**: With the legacy portal visual workflow designer **retired on December 1, 2026**, never embed approval gates, retries, or scheduled triggers inside system prompts — implement them deterministically in **[Azure Logic Apps](https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-overview)** or **[Temporal](https://docs.temporal.io/)**.
+3. **Audit Every Action With Microsoft Entra Agent ID**: Assign a dedicated **[Microsoft Entra Agent ID](https://learn.microsoft.com/en-us/entra/agent-id/what-is-microsoft-entra-agent-id)** to each Hosted Agent (paired with Entra Workload ID on AKS) rather than sharing project keys so tool calls, file writes, and API actions stay cleanly traceable.
+4. **Shared Responsibility on Customer-Managed AKS (`Dec 7, 2026` Preview)**: Foundry manages the Hosted Agent lifecycle, while your platform team retains ownership of AKS upgrades, NetworkPolicies, Private Link, observability, and cost ceilings.
+
+<center markdown="1">
+
+[![Microsoft Foundry Prompt Agents vs. Hosted Agents: Configure vs. Code and Deploy, Entra Agent ID, AKS Preview and Logic Apps Boundary by Nubenetes](/images/nubenetes_microsoft_foundry_prompt_vs_hosted_agents.svg)](/images/nubenetes_microsoft_foundry_prompt_vs_hosted_agents.svg)
+
+</center>
+
+*Official References (HTTP-200 Verified Documentation):* [Foundry Agent Service Overview](https://learn.microsoft.com/en-us/azure/foundry/agents/overview) · [Prompt Agents](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/prompt-agents) · [Hosted Agents](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/hosted-agents) · [Foundry Agent Identity](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/agent-identity) · [Microsoft Entra Agent ID](https://learn.microsoft.com/en-us/entra/agent-id/what-is-microsoft-entra-agent-id) · [Azure Logic Apps Overview](https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-overview) · [Logic Apps Agent Workflows](https://learn.microsoft.com/en-us/azure/logic-apps/agent-workflows-concepts) · [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/overview/) · [Agent Framework Harness](https://learn.microsoft.com/en-us/agent-framework/concepts/harness) · [Azure Kubernetes Service (`AKS`)](https://learn.microsoft.com/en-us/azure/aks/what-is-aks) · [Azure AI Search](https://learn.microsoft.com/en-us/azure/search/search-what-is-azure-search) · [Foundry Observability](https://learn.microsoft.com/en-us/azure/foundry/concepts/observability) · [Ignite 2026 — Hosted Agents and AKS](https://devblogs.microsoft.com/foundry/hosted-agents-foundry-agent-service-ignite-2026/) · [LangGraph](https://langchain-ai.github.io/langgraph/) · [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) · [Temporal Docs](https://docs.temporal.io/).
+
+*Cross-Linked Hubs:* [AI Agent Harness Architecture (Model Plus Harness)](ai-agents-mcp.md#architectural-blueprint-ai-agent-harness-architecture-model-plus-harness-on-microsoft-agent-framework-foundry-and-aks) · [Managed Hosted LangGraph Agents and Customer AKS Governance](ai-agents-mcp.md#architectural-blueprint-managed-hosted-langgraph-agents-in-microsoft-foundry-agent-service) · [Permission-Aware Enterprise RAG (Foundry IQ)](ai-rag-okf.md#architectural-blueprint-permission-aware-enterprise-rag-foundry-iq) · [Enterprise Shared Kubernetes Platforms on Azure (AKS)](azure.md#architectural-blueprint-enterprise-shared-kubernetes-platforms-on-azure-aks).
+
 ## Architectural Blueprint: Managed Hosted LangGraph Agents in Microsoft Foundry Agent Service
 
 !!! info "From Laptop Prototype to Production Endpoint (6-Lab Reference Architecture)"

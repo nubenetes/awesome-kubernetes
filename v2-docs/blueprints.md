@@ -4,15 +4,15 @@ okf_version: "0.3"
 name: "Nubenetes Visual Architecture Blueprints Gallery"
 trust: verified
 freshness: active
-description: "Interactive visual catalog of all 86 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints."
+description: "Interactive visual catalog of all 87 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints."
 search:
   boost: 3
 ---
 
 # Visual Architecture Blueprints Gallery
 
-!!! info "86 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks"
-    Browse and filter all **86 Nubenetes vector SVG blueprints** by cloud ecosystem, engineering role, or domain track. Every card links directly to its full **Category Deep Dive** (comparison matrix, YAML/CLI patterns, and HTTP-200 official references), full-resolution vector SVG, and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
+!!! info "87 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks"
+    Browse and filter all **87 Nubenetes vector SVG blueprints** by cloud ecosystem, engineering role, or domain track. Every card links directly to its full **Category Deep Dive** (comparison matrix, YAML/CLI patterns, and HTTP-200 official references), full-resolution vector SVG, and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
 
 <div class="nb-bp-gallery" markdown="0">
 <div class="nb-bp-gallery-controls">
@@ -28,7 +28,7 @@ search:
 <option value="all" selected>All 7 Tracks</option>
 <option value="1">1. Foundations, Kubernetes and Multi-Cloud Security (17)</option>
 <option value="2">2. Kubernetes Virtualization, Multi-Cluster, Storage and Resilience (12)</option>
-<option value="3">3. AI Engineering, Agentic Architectures and RAG (13)</option>
+<option value="3">3. AI Engineering, Agentic Architectures and RAG (14)</option>
 <option value="4">4. Infrastructure as Code, GitOps and Platform Engineering (17)</option>
 <option value="5">5. Observability and AIOps (11)</option>
 <option value="6">6. APIs, Messaging, Streaming and Enterprise Integration (11)</option>
@@ -37,22 +37,22 @@ search:
 </div>
 </div>
 <div class="nb-bp-pill-row" role="group" aria-label="Filter blueprints by Cloud, Role, or Companion Asset">
-<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">86</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Azure" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Azure</span><span class="v2-pill-count">27</span></button>
+<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">87</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Azure" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Azure</span><span class="v2-pill-count">28</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="AWS" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">AWS</span><span class="v2-pill-count">17</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="GCP" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">GCP</span><span class="v2-pill-count">8</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; CNCF" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; CNCF</span><span class="v2-pill-count">71</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="EU Sovereign &amp; On-Prem" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">EU Sovereign &amp; On-Prem</span><span class="v2-pill-count">17</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Platform &amp; IaC" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Platform &amp; IaC</span><span class="v2-pill-count">39</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Platform &amp; IaC" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Platform &amp; IaC</span><span class="v2-pill-count">40</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; SRE" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; SRE</span><span class="v2-pill-count">59</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">70</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">42</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">71</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">43</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="FinOps &amp; Strategy" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">FinOps &amp; Strategy</span><span class="v2-pill-count">12</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Has Companion Video" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">📺 Video Series</span><span class="v2-pill-count">10</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Has GitHub Repo" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">🐙 GitHub Repo</span><span class="v2-pill-count">5</span></button>
 </div>
 <div class="v2-filter-stats">
-<span class="v2-stats-summary">Showing <strong id="nb-bp-visible">86</strong> of <strong>86</strong> blueprints</span>
+<span class="v2-stats-summary">Showing <strong id="nb-bp-visible">87</strong> of <strong>87</strong> blueprints</span>
 <button type="button" id="nb-bp-reset" class="v2-reset-btn" hidden>Reset filters</button>
 </div>
 </div>
@@ -546,6 +546,20 @@ search:
 <div class="nb-bp-card__actions">
 <a class="nb-bp-card__action" href="/ai-agents-mcp/#architectural-blueprint-ai-agent-harness-architecture-model-plus-harness-on-microsoft-agent-framework-foundry-and-aks">📖 Deep Dive</a>
 <a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_ai_agent_harness_architecture_foundry_aks.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="3" data-tags="Azure|Platform &amp; IaC|AI &amp; MLOps|Security &amp; Governance" data-svgs="/images/nubenetes_microsoft_foundry_prompt_vs_hosted_agents.svg" data-bp-title="Microsoft Foundry Agents Compared: Prompt Agents (Configure) vs. Hosted Agents (Code, Entra Agent ID, AKS and Logic Apps)" data-deep-url="/ai-agents-mcp/#architectural-blueprint-microsoft-foundry-prompt-agents-vs-hosted-agents-configure-vs-code-and-deploy-aks-preview-and-logic-apps" data-search="Microsoft Foundry Agents Compared: Prompt Agents (Configure) vs. Hosted Agents (Code, Entra Agent ID, AKS and Logic Apps) Microsoft Foundry · Prompt Agents (Configure) vs. Hosted Agents (Code &amp; Containers) · Entra Agent ID · AKS Preview · Logic Apps With the legacy Microsoft Foundry portal workflow designer retired on December 1, 2026 and Hosted Agents on AKS entering Public Preview on December 7, 2026, pick the right runtime cleanly: Prompt Agents (Configure: zero containers, CI/CD versioned, tokens... AI Engineering, Agentic Architectures and RAG Azure Platform &amp; IaC AI &amp; MLOps Security &amp; Governance">
+<a class="nb-bp-card__visual" href="/images/nubenetes_microsoft_foundry_prompt_vs_hosted_agents.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: Microsoft Foundry Agents Compared: Prompt Agents (Configure) vs. Hosted Agents (Code, Entra Agent ID, AKS and Logic Apps)"><img class="nb-bp-card__img" src="/images/nubenetes_microsoft_foundry_prompt_vs_hosted_agents.svg" alt="Microsoft Foundry Agents Compared: Prompt Agents (Configure) vs. Hosted Agents (Code, Entra Agent ID, AKS and Logic Apps)" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Microsoft Foundry · Prompt Agents (Configure) vs. Hosted Agents (Code &amp; Containers) · Entra Agent ID · AKS Preview · Logic Apps</span>
+</div>
+<h3 class="nb-bp-card__title">Microsoft Foundry Agents Compared: Prompt Agents (Configure) vs. Hosted Agents (Code, Entra Agent ID, AKS and Logic Apps)</h3>
+<p class="nb-bp-card__summary">With the legacy Microsoft Foundry portal workflow designer retired on December 1, 2026 and Hosted Agents on AKS entering Public Preview on December 7, 2026, pick the right runtime cleanly: Prompt Agents (Configure: zero containers, CI/CD versioned, tokens...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/ai-agents-mcp/#architectural-blueprint-microsoft-foundry-prompt-agents-vs-hosted-agents-configure-vs-code-and-deploy-aks-preview-and-logic-apps">📖 Deep Dive</a>
+<a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_microsoft_foundry_prompt_vs_hosted_agents.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
 </div>
 </div>
 </article>
