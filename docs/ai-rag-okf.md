@@ -201,3 +201,11 @@ Architectural analysis, decision framework, and curated 2026 reference hub for *
 [![Production Enterprise RAG Reference Architecture on AWS by Nubenetes showing Hybrid Search Evals 62 to 88 percent, Inline Bedrock Guardrails, Document ACLs, Immutable S3 Audit Logs and Human-Gated Terraform CI/CD](images/nubenetes_aws_production_rag_bedrock_evals_guardrails.svg)](images/nubenetes_aws_production_rag_bedrock_evals_guardrails.svg)
 
 </center>
+
+> **Architectural Blueprint — Shared Business Context for AI Agents ([V2 Deep Dive: Azure Databricks Unity Ontology, Metric Views, Fabric IQ and MCP](/ai-rag-okf/#architectural-blueprint-shared-business-context-for-ai-agents-on-azure-databricks-and-microsoft-fabric-mcp-unity-ontology-metric-views-and-fabric-iq))**: Stop AI agents from silently picking between conflicting Finance vs. Sales KPI definitions. Connect external/custom agents (`ChatGPT`, `Claude`, `Microsoft Foundry`) over **[MCP](https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro)** with delegated **[Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/fundamentals/what-is-entra)** identity to **[Azure Databricks Unity Ontology / Metric Views](https://learn.microsoft.com/en-us/azure/databricks/uc-semantics/metric-views/)** (published once to **[Power BI Semantic Models](https://learn.microsoft.com/en-us/power-bi/connect-data/service-datasets-understand)**) and **[Microsoft Fabric IQ Ontology](https://learn.microsoft.com/en-us/fabric/iq/ontology/overview)**; enforce **[Unity Catalog](https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/)** + **[Purview](https://learn.microsoft.com/en-us/purview/purview)** before reading authorized **[ADLS Gen2 / Delta](https://delta.io/)** and **[OneLake Shortcuts](https://learn.microsoft.com/en-us/fabric/onelake/onelake-shortcuts)** data. Start with your **Top 10 KPIs** (one owner, one written definition each).
+
+<center markdown="1">
+
+[![AI Agents Need Shared Business Context on Azure Databricks and Microsoft Fabric via MCP, Unity Ontology, Metric Views, Fabric IQ, Unity Catalog, Entra ID and Purview by Nubenetes](/images/nubenetes_ai_agents_shared_business_context_databricks_fabric_mcp.svg)](/images/nubenetes_ai_agents_shared_business_context_databricks_fabric_mcp.svg)
+
+</center>
