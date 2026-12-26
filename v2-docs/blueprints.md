@@ -4,15 +4,15 @@ okf_version: "0.3"
 name: "Nubenetes Visual Architecture Blueprints Gallery"
 trust: verified
 freshness: active
-description: "Interactive visual catalog of all 90 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints."
+description: "Interactive visual catalog of all 91 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints."
 search:
   boost: 3
 ---
 
 # Visual Architecture Blueprints Gallery
 
-!!! info "90 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks"
-    Browse and filter all **90 Nubenetes vector SVG blueprints** by cloud ecosystem, engineering role, or domain track. Every card links directly to its full **Category Deep Dive** (comparison matrix, YAML/CLI patterns, and HTTP-200 official references), full-resolution vector SVG, and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
+!!! info "91 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks"
+    Browse and filter all **91 Nubenetes vector SVG blueprints** by cloud ecosystem, engineering role, or domain track. Every card links directly to its full **Category Deep Dive** (comparison matrix, YAML/CLI patterns, and HTTP-200 official references), full-resolution vector SVG, and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
 
 <div class="nb-bp-gallery" markdown="0">
 <div class="nb-bp-gallery-controls">
@@ -28,7 +28,7 @@ search:
 <option value="all" selected>All 7 Tracks</option>
 <option value="1">1. Foundations, Kubernetes and Multi-Cloud Security (18)</option>
 <option value="2">2. Kubernetes Virtualization, Multi-Cluster, Storage and Resilience (12)</option>
-<option value="3">3. AI Engineering, Agentic Architectures and RAG (15)</option>
+<option value="3">3. AI Engineering, Agentic Architectures and RAG (16)</option>
 <option value="4">4. Infrastructure as Code, GitOps and Platform Engineering (17)</option>
 <option value="5">5. Observability and AIOps (11)</option>
 <option value="6">6. APIs, Messaging, Streaming and Enterprise Integration (11)</option>
@@ -37,22 +37,22 @@ search:
 </div>
 </div>
 <div class="nb-bp-pill-row" role="group" aria-label="Filter blueprints by Cloud, Role, or Companion Asset">
-<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">90</span></button>
+<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">91</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Azure" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Azure</span><span class="v2-pill-count">29</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="AWS" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">AWS</span><span class="v2-pill-count">17</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="GCP" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">GCP</span><span class="v2-pill-count">8</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; CNCF" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; CNCF</span><span class="v2-pill-count">72</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="EU Sovereign &amp; On-Prem" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">EU Sovereign &amp; On-Prem</span><span class="v2-pill-count">18</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="EU Sovereign &amp; On-Prem" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">EU Sovereign &amp; On-Prem</span><span class="v2-pill-count">19</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Platform &amp; IaC" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Platform &amp; IaC</span><span class="v2-pill-count">40</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; SRE" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; SRE</span><span class="v2-pill-count">60</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">73</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">46</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">74</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">47</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="FinOps &amp; Strategy" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">FinOps &amp; Strategy</span><span class="v2-pill-count">14</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Has Companion Video" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">📺 Video Series</span><span class="v2-pill-count">10</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Has GitHub Repo" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">🐙 GitHub Repo</span><span class="v2-pill-count">5</span></button>
 </div>
 <div class="v2-filter-stats">
-<span class="v2-stats-summary">Showing <strong id="nb-bp-visible">90</strong> of <strong>90</strong> blueprints</span>
+<span class="v2-stats-summary">Showing <strong id="nb-bp-visible">91</strong> of <strong>91</strong> blueprints</span>
 <button type="button" id="nb-bp-reset" class="v2-reset-btn" hidden>Reset filters</button>
 </div>
 </div>
@@ -700,6 +700,20 @@ search:
 <div class="nb-bp-card__actions">
 <a class="nb-bp-card__action" href="/api/#ai-gateways-compared-llm-gateway-vs-api-gateway-vs-ai-proxy">📖 Deep Dive</a>
 <a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_ai_gateways_comparison.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="3" data-tags="EU Sovereign &amp; On-Prem|AI &amp; MLOps|Security &amp; Governance" data-svgs="/images/nubenetes_european_ai_data_sovereignty_licensing_country_matrix.svg" data-bp-title="Sovereign AI Governance Blueprint: Where Your Data Goes in Europe — AI Licensing Tiers, Traffic-Light Classification and Country Compliance" data-deep-url="/eu-sovereign-cloud/#architectural-blueprint-european-enterprise-ai-data-sovereignty-where-your-data-goes-licensing-tiers-sovereign-ai-and-country-by-country-compliance" data-search="Sovereign AI Governance Blueprint: Where Your Data Goes in Europe — AI Licensing Tiers, Traffic-Light Classification and Country Compliance EU Sovereign AI · GDPR &amp; EU AI Act · ENS / BSI C5 / SecNumCloud / ACN · SAP Joule · Traffic-Light Governance Consumer AI plans (even paid personal tiers) often allow training by default; enterprise licenses (ChatGPT, Claude, Gemini/Vertex, Microsoft EUDB, and SAP Joule) exclude default training — yet no-training ≠ EU residency ≠ immunity from the US CLOUD Act.... AI Engineering, Agentic Architectures and RAG EU Sovereign &amp; On-Prem AI &amp; MLOps Security &amp; Governance">
+<a class="nb-bp-card__visual" href="/images/nubenetes_european_ai_data_sovereignty_licensing_country_matrix.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: Sovereign AI Governance Blueprint: Where Your Data Goes in Europe — AI Licensing Tiers, Traffic-Light Classification and Country Compliance"><img class="nb-bp-card__img" src="/images/nubenetes_european_ai_data_sovereignty_licensing_country_matrix.svg" alt="Sovereign AI Governance Blueprint: Where Your Data Goes in Europe — AI Licensing Tiers, Traffic-Light Classification and Country Compliance" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">EU Sovereign AI · GDPR &amp; EU AI Act · ENS / BSI C5 / SecNumCloud / ACN · SAP Joule · Traffic-Light Governance</span>
+</div>
+<h3 class="nb-bp-card__title">Sovereign AI Governance Blueprint: Where Your Data Goes in Europe — AI Licensing Tiers, Traffic-Light Classification and Country Compliance</h3>
+<p class="nb-bp-card__summary">Consumer AI plans (even paid personal tiers) often allow training by default; enterprise licenses (ChatGPT, Claude, Gemini/Vertex, Microsoft EUDB, and SAP Joule) exclude default training — yet no-training ≠ EU residency ≠ immunity from the US CLOUD Act....</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/eu-sovereign-cloud/#architectural-blueprint-european-enterprise-ai-data-sovereignty-where-your-data-goes-licensing-tiers-sovereign-ai-and-country-by-country-compliance">📖 Deep Dive</a>
+<a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_european_ai_data_sovereignty_licensing_country_matrix.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
 </div>
 </div>
 </article>

@@ -1,0 +1,297 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">European Enterprise AI Data Sovereignty — Where Does Your Data Actually Go?</title>
+  <desc id="desc">Original dark-slate Nubenetes visual architecture blueprint explaining AI data residency and legal sovereignty across licensing tiers (Personal/Pro vs. Enterprise ChatGPT, Claude, Gemini, SAP Joule, and Sovereign EU/Local AI), a Green/Amber/Red traffic-light classification model with an anti-ban Shadow AI rule, a country-by-country compliance matrix covering Spain, Germany, France, Italy, Benelux, Switzerland and DACH, Nordics, and the United Kingdom, and the 3 mandatory audit questions (storage, processing, governing law).</desc>
+  <defs>
+    <style>
+      .font { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .h1 { font-size: 20.5px; font-weight: 800; fill: #F8FAFC; }
+      .sub { font-size: 11.4px; font-weight: 500; fill: #94A3B8; }
+      .band-title { font-size: 11.2px; font-weight: 800; letter-spacing: 0.85px; }
+      .card-title { font-size: 12.2px; font-weight: 800; fill: #F8FAFC; }
+      .country-code { font-size: 10px; font-weight: 900; fill: #090E1A; letter-spacing: 0.4px; }
+      .body { font-size: 10.3px; font-weight: 500; fill: #CBD5E1; }
+      .body-sm { font-size: 9.8px; font-weight: 500; fill: #CBD5E1; }
+      .muted { font-size: 9.6px; font-weight: 500; fill: #94A3B8; }
+      .pill { font-size: 9.5px; font-weight: 800; letter-spacing: 0.45px; }
+      .tag { font-size: 9.1px; font-weight: 700; letter-spacing: 0.25px; }
+      .num-badge { font-size: 9.7px; font-weight: 900; fill: #090E1A; }
+    </style>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1E293B"/>
+    </pattern>
+    <linearGradient id="hdr-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B2447"/>
+      <stop offset="50%" stop-color="#11192E"/>
+      <stop offset="100%" stop-color="#1D1B4B"/>
+    </linearGradient>
+    <linearGradient id="card-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#131D33"/>
+      <stop offset="100%" stop-color="#0E1729"/>
+    </linearGradient>
+    <linearGradient id="eu-gold-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F2957"/>
+      <stop offset="100%" stop-color="#181F3A"/>
+    </linearGradient>
+    <marker id="arr-sky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F59E0B"/>
+    </marker>
+    <marker id="arr-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#818CF8"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1600" height="1120" fill="#090E1A" rx="16"/>
+  <rect width="1600" height="1120" fill="url(#dots)" rx="16" opacity="0.65"/>
+
+  <!-- ==================== HEADER BANNER (y=18..94) ==================== -->
+  <rect x="28" y="18" width="1544" height="76" rx="12" fill="url(#hdr-bg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="30" width="114" height="52" rx="10" fill="url(#eu-gold-bg)" stroke="#FBBF24" stroke-width="1.5"/>
+  <text x="101" y="52" text-anchor="middle" class="font" font-size="11.6" font-weight="900" fill="#FDE68A">EU AI</text>
+  <text x="101" y="70" text-anchor="middle" class="font" font-size="10.4" font-weight="800" fill="#93C5FD">SOVEREIGN</text>
+  <text x="174" y="50" class="font h1">European Enterprise AI Data Sovereignty — Where Does Your Data Actually Go?</text>
+  <text x="174" y="74" class="font sub">Shadow AI vs. License Tiers (ChatGPT · Claude · Gemini · SAP Joule) · Traffic-Light Classification · Extraterritorial Law &amp; 8 European Markets</text>
+  <rect x="1174" y="36" width="382" height="40" rx="10" fill="#132238" stroke="#34D399" stroke-width="1.4"/>
+  <text x="1365" y="60" text-anchor="middle" class="font pill" fill="#6EE7B7">GDPR · EU AI ACT · DORA · NIS2 · MODEL TO DATA</text>
+
+  <!-- ==================== BAND 1: LICENSE & JURISDICTION REALITY CHECK (y=108..342) ==================== -->
+  <rect x="28" y="108" width="1544" height="234" rx="12" fill="#0D1526" stroke="#334155" stroke-width="1.4"/>
+  <rect x="44" y="120" width="368" height="22" rx="6" fill="#0F2544" stroke="#38BDF8" stroke-width="1"/>
+  <text x="228" y="135" text-anchor="middle" class="font band-title" fill="#7DD3FC">1. LICENSE &amp; JURISDICTION REALITY CHECK</text>
+  <text x="426" y="135" class="font muted">Where your data ends up depends less on the AI brand than on your contract, tenant, and governing law</text>
+  <text x="1554" y="135" text-anchor="end" class="font tag" fill="#38BDF8">SHADOW AI → ENTERPRISE → SAP → EU LAW</text>
+
+  <!-- Card 01: Personal / Pro (x=44, w=364, y=154, h=172) -->
+  <rect x="44" y="154" width="364" height="172" rx="10" fill="url(#card-dark)" stroke="#FB7185" stroke-opacity="0.65" stroke-width="1.3"/>
+  <rect x="58" y="166" width="234" height="22" rx="6" fill="#FB7185"/>
+  <text x="175" y="181" text-anchor="middle" class="font num-badge">01 · PERSONAL / PRO ACCOUNTS</text>
+  <text x="58" y="208" class="font body">Consumer accounts — <tspan fill="#FCA5A5" font-weight="700">including paid Pro plans</tspan> —</text>
+  <text x="58" y="224" class="font body">often enable model training by default unless</text>
+  <text x="58" y="240" class="font body">manually opted out (e.g., consumer ChatGPT).</text>
+  <rect x="58" y="254" width="336" height="58" rx="6" fill="#21101C" stroke="#881337" stroke-width="1"/>
+  <text x="70" y="273" class="font body-sm" fill="#FDA4AF" font-weight="800">High Shadow-AI Risk</text>
+  <text x="70" y="289" class="font body-sm">No corporate DPA · No Zero Data Retention (ZDR)</text>
+  <text x="70" y="304" class="font body-sm">No audit logs · Pasted contracts leave company control</text>
+
+  <!-- Arrow 1->2 -->
+  <line x1="408" y1="240" x2="432" y2="240" stroke="#F59E0B" stroke-width="2" marker-end="url(#arr-amber)"/>
+
+  <!-- Card 02: Enterprise Licenses (x=436, w=364, y=154, h=172) -->
+  <rect x="436" y="154" width="364" height="172" rx="10" fill="url(#card-dark)" stroke="#F59E0B" stroke-opacity="0.65" stroke-width="1.3"/>
+  <rect x="450" y="166" width="218" height="22" rx="6" fill="#F59E0B"/>
+  <text x="559" y="181" text-anchor="middle" class="font num-badge">02 · ENTERPRISE LICENSES</text>
+  <text x="450" y="208" class="font body">ChatGPT Enterprise, Claude Enterprise/API &amp;</text>
+  <text x="450" y="224" class="font body">Google Vertex AI / Workspace do <tspan fill="#FDE68A" font-weight="700">not train</tspan></text>
+  <text x="450" y="240" class="font body">on customer prompts by default.</text>
+  <rect x="450" y="254" width="336" height="58" rx="6" fill="#1E170D" stroke="#78350F" stroke-width="1"/>
+  <text x="462" y="273" class="font body-sm" fill="#FCD34D" font-weight="800">No-Training ≠ EU Residency</text>
+  <text x="462" y="289" class="font body-sm">Explicitly pin <tspan class="mono" fill="#E2E8F0">EU Data Boundary</tspan> / Vertex EU</text>
+  <text x="462" y="304" class="font body-sm">Verify inference routing, abuse &amp; support logs</text>
+
+  <!-- Arrow 2->3 -->
+  <line x1="800" y1="240" x2="824" y2="240" stroke="#38BDF8" stroke-width="2" marker-end="url(#arr-sky)"/>
+
+  <!-- Card 03: SAP Joule & Business AI (x=828, w=364, y=154, h=172) -->
+  <rect x="828" y="154" width="364" height="172" rx="10" fill="url(#card-dark)" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1.3"/>
+  <rect x="842" y="166" width="234" height="22" rx="6" fill="#38BDF8"/>
+  <text x="959" y="181" text-anchor="middle" class="font num-badge">03 · SAP JOULE &amp; BUSINESS AI</text>
+  <text x="842" y="208" class="font body">SAP contractually commits customer data</text>
+  <text x="842" y="224" class="font body">does <tspan fill="#7DD3FC" font-weight="700">not train third-party models</tspan> across</text>
+  <text x="842" y="240" class="font body">Joule &amp; SAP Business AI services.</text>
+  <rect x="842" y="254" width="336" height="58" rx="6" fill="#0B1D33" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="854" y="273" class="font body-sm" fill="#7DD3FC" font-weight="800">Always Check Contract &amp; Region</text>
+  <text x="854" y="289" class="font body-sm">Processing region varies by SKU &amp; hyperscaler</text>
+  <text x="854" y="304" class="font body-sm">Audit <tspan class="mono" fill="#E2E8F0">SAP AI Core</tspan> sub-processors &amp; Delos option</text>
+
+  <!-- Arrow 3->4 -->
+  <line x1="1192" y1="240" x2="1216" y2="240" stroke="#818CF8" stroke-width="2" marker-end="url(#arr-indigo)"/>
+
+  <!-- Card 04: EU Server != EU-Only Law (x=1220, w=336, y=154, h=172) -->
+  <rect x="1220" y="154" width="336" height="172" rx="10" fill="url(#card-dark)" stroke="#818CF8" stroke-opacity="0.7" stroke-width="1.3"/>
+  <rect x="1234" y="166" width="234" height="22" rx="6" fill="#818CF8"/>
+  <text x="1351" y="181" text-anchor="middle" class="font num-badge">04 · EU SERVER ≠ EU-ONLY LAW</text>
+  <text x="1234" y="208" class="font body">GPUs hosted in Frankfurt, Paris, or Madrid</text>
+  <text x="1234" y="224" class="font body">still face <tspan fill="#C7D2FE" font-weight="700">US CLOUD Act / FISA 702</tspan> when</text>
+  <text x="1234" y="240" class="font body">operated by a US-headquartered parent.</text>
+  <rect x="1234" y="254" width="308" height="58" rx="6" fill="#181734" stroke="#4338CA" stroke-width="1"/>
+  <text x="1246" y="273" class="font body-sm" fill="#C7D2FE" font-weight="800">True Sovereignty Controls</text>
+  <text x="1246" y="289" class="font body-sm">EU legal entity + equity cap (SecNumCloud 3.2)</text>
+  <text x="1246" y="304" class="font body-sm">HYOK HSM keys + Confidential / Local AI</text>
+
+  <!-- ==================== BAND 2: TRAFFIC-LIGHT DATA CLASSIFICATION (y=356..592) ==================== -->
+  <rect x="28" y="356" width="1544" height="236" rx="12" fill="#0D1526" stroke="#334155" stroke-width="1.4"/>
+  <rect x="44" y="368" width="382" height="22" rx="6" fill="#0E2E2B" stroke="#2DD4BF" stroke-width="1"/>
+  <text x="235" y="383" text-anchor="middle" class="font band-title" fill="#5EEAD4">2. TRAFFIC-LIGHT AI DATA CLASSIFICATION MODEL</text>
+  <text x="440" y="383" class="font muted">Replace vague AI memos with three unambiguous tiers employees can apply in five seconds</text>
+  <text x="1554" y="383" text-anchor="end" class="font tag" fill="#2DD4BF">PUBLIC → CORPORATE EU → SOVEREIGN LOCAL</text>
+
+  <!-- GREEN (x=44, w=492, y=402, h=132) -->
+  <rect x="44" y="402" width="492" height="132" rx="10" fill="#0A211C" stroke="#10B981" stroke-width="1.4"/>
+  <circle cx="70" cy="424" r="9" fill="#10B981"/>
+  <text x="88" y="429" class="font card-title" fill="#6EE7B7">GREEN · PUBLIC DATA</text>
+  <text x="520" y="429" text-anchor="end" class="font tag" fill="#34D399">ANY APPROVED AI</text>
+  <text x="58" y="454" class="font body"><tspan fill="#6EE7B7" font-weight="700">Examples:</tspan> Public marketing copy, open-source docs, generic coding,</text>
+  <text x="58" y="470" class="font body">published RFP boilerplate, general research &amp; translation.</text>
+  <text x="58" y="494" class="font body"><tspan fill="#F8FAFC" font-weight="700">Allowed Runtime:</tspan> Any IT-approved enterprise AI assistant</text>
+  <text x="58" y="510" class="font body">(still steer staff onto SSO accounts — never personal logins).</text>
+
+  <!-- AMBER (x=554, w=492, y=402, h=132) -->
+  <rect x="554" y="402" width="492" height="132" rx="10" fill="#22190B" stroke="#F59E0B" stroke-width="1.4"/>
+  <circle cx="580" cy="424" r="9" fill="#F59E0B"/>
+  <text x="598" y="429" class="font card-title" fill="#FDE68A">AMBER · CORPORATE &amp; GDPR DATA</text>
+  <text x="1030" y="429" text-anchor="end" class="font tag" fill="#FBBF24">EU ENTERPRISE + ZDR</text>
+  <text x="568" y="454" class="font body"><tspan fill="#FDE68A" font-weight="700">Examples:</tspan> Internal contracts, RFCs, proprietary code, tickets,</text>
+  <text x="568" y="470" class="font body">customer correspondence, HR docs, NIS2 operational notes.</text>
+  <text x="568" y="494" class="font body"><tspan fill="#F8FAFC" font-weight="700">Required Controls:</tspan> Enterprise license + <tspan class="mono" fill="#FDE68A">EU Residency</tspan> + DPA + ZDR</text>
+  <text x="568" y="510" class="font body">+ SSO/RBAC + AI Gateway PII redaction &amp; immutable audit logs.</text>
+
+  <!-- RED (x=1064, w=492, y=402, h=132) -->
+  <rect x="1064" y="402" width="492" height="132" rx="10" fill="#251017" stroke="#EF4444" stroke-width="1.4"/>
+  <circle cx="1090" cy="424" r="9" fill="#EF4444"/>
+  <text x="1108" y="429" class="font card-title" fill="#FCA5A5">RED · CRITICAL / SOVEREIGN DATA</text>
+  <text x="1540" y="429" text-anchor="end" class="font tag" fill="#FB7185">LOCAL / EU SOVEREIGN</text>
+  <text x="1078" y="454" class="font body"><tspan fill="#FCA5A5" font-weight="700">Examples:</tspan> Healthcare/HDS, DORA banking cores, defense, M&amp;A,</text>
+  <text x="1078" y="470" class="font body">trade secrets, citizen registries, signing keys, litigation.</text>
+  <text x="1078" y="494" class="font body"><tspan fill="#F8FAFC" font-weight="700">Golden Rule:</tspan> <tspan fill="#FCA5A5" font-weight="800">"Bring the model to the data, never data to model."</tspan></text>
+  <text x="1078" y="510" class="font body">Self-hosted <tspan class="mono" fill="#E2E8F0">vLLM</tspan> (<tspan class="mono" fill="#E2E8F0">Mistral / ALIA</tspan>) on On-Prem K8s or EU GPU Cloud.</text>
+
+  <!-- Anti-Ban Strip -->
+  <rect x="44" y="544" width="1512" height="36" rx="8" fill="#18152C" stroke="#818CF8" stroke-width="1.2"/>
+  <text x="800" y="566" text-anchor="middle" class="font" font-size="11" font-weight="700" fill="#E0E7FF">ANTI-SHADOW-AI RULE: Banning AI pushes sensitive contracts onto personal phones. Ship an approved EU-pinned/sovereign alternative + clear Green/Amber/Red rules + AI Gateway DLP.</text>
+
+  <!-- ==================== BAND 3: 8 EUROPEAN COUNTRY MATRIX (y=606..900) ==================== -->
+  <rect x="28" y="606" width="1544" height="294" rx="12" fill="#0D1526" stroke="#FBBF24" stroke-opacity="0.55" stroke-width="1.4"/>
+  <rect x="44" y="618" width="444" height="22" rx="6" fill="#2A1D0C" stroke="#FBBF24" stroke-width="1"/>
+  <text x="266" y="633" text-anchor="middle" class="font band-title" fill="#FDE68A">3. EUROPEAN COUNTRY-BY-COUNTRY AI SOVEREIGNTY MATRIX</text>
+  <text x="502" y="633" class="font muted">National trust frameworks, data-protection authorities, sovereign cloud/AI operators &amp; EuroHPC factories</text>
+  <text x="1554" y="633" text-anchor="end" class="font tag" fill="#FBBF24">EU AI ACT · EU DATA ACT (JAN 2027)</text>
+
+  <!-- ROW 1 (y=650, h=112, w=366, gap=16 at x=44, 426, 808, 1190) -->
+  <!-- ES -->
+  <rect x="44" y="650" width="366" height="112" rx="9" fill="url(#card-dark)" stroke="#334155" stroke-width="1.2"/>
+  <rect x="56" y="661" width="34" height="19" rx="4" fill="#F59E0B"/>
+  <text x="73" y="674" text-anchor="middle" class="font country-code">ES</text>
+  <text x="98" y="675" class="font card-title">Spain</text>
+  <text x="396" y="674" text-anchor="end" class="font tag" fill="#FCD34D">ENS ALTO · AEPD</text>
+  <text x="56" y="698" class="font body-sm"><tspan fill="#94A3B8" font-weight="700">Rules:</tspan> CCN-CERT <tspan fill="#F8FAFC">ENS Alto</tspan> · AEPD GDPR enforcement</text>
+  <text x="56" y="716" class="font body-sm"><tspan fill="#94A3B8" font-weight="700">Providers:</tspan> Arsys, Gigas, Stackscale, Telefónica Tech</text>
+  <text x="56" y="734" class="font body-sm"><tspan fill="#94A3B8" font-weight="700">Sovereign AI:</tspan> <tspan fill="#6EE7B7" font-weight="700">MareNostrum 5 (BSC)</tspan> · ALIA / Salamandra</text>
+  <text x="56" y="751" class="font muted">Hub: nubenetes.com/eu-cloud-spain/</text>
+
+  <!-- DE -->
+  <rect x="426" y="650" width="366" height="112" rx="9" fill="url(#card-dark)" stroke="#334155" stroke-width="1.2"/>
+  <rect x="438" y="661" width="34" height="19" rx="4" fill="#38BDF8"/>
+  <text x="455" y="674" text-anchor="middle" class="font country-code">DE</text>
+  <text x="480" y="675" class="font card-title">Germany</text>
+  <text x="778" y="674" text-anchor="end" class="font tag" fill="#7DD3FC">BSI C5 · KRITIS</text>
+  <text x="438" y="698" class="font body-sm"><tspan fill="#94A3B8" font-weight="700">Rules:</tspan> <tspan fill="#F8FAFC">BSI C5 Type 2</tspan> · KRITIS · TISAX (auto)</text>
+  <text x="438" y="716" class="font body-sm"><tspan fill="#94A3B8" font-weight="700">Providers:</tspan> STACKIT, IONOS, OTC, SysEleven, PlusServer</text>
+  <text x="438" y="734" class="font body-sm"><tspan fill="#94A3B8" font-weight="700">Sovereign AI:</tspan> <tspan fill="#6EE7B7" font-weight="700">Delos Cloud (SAP)</tspan> · AWS EU Sov. (Brandenburg)</text>
+  <text x="438" y="751" class="font muted">Hub: nubenetes.com/eu-cloud-germany/</text>
+
+  <!-- FR -->
+  <rect x="808" y="650" width="366" height="112" rx="9" fill="url(#card-dark)" stroke="#334155" stroke-width="1.2"/>
+  <rect x="820" y="661" width="34" height="19" rx="4" fill="#818CF8"/>
+  <text x="837" y="674" text-anchor="middle" class="font country-code">FR</text>
+  <text x="862" y="675" class="font card-title">France</text>
+  <text x="1160" y="674" text-anchor="end" class="font tag" fill="#A5B4FC">SECNUMCLOUD 3.2</text>
+  <text x="820" y="698" class="font body-sm"><tspan fill="#94A3B8" font-weight="700">Rules:</tspan> ANSSI <tspan fill="#F8FAFC">SecNumCloud 3.2</tspan> · HDS (health) · CNIL</text>
+  <text x="820" y="716" class="font body-sm"><tspan fill="#94A3B8" font-weight="700">Providers:</tspan> OVHcloud, Scaleway, Cloud Temple, Bleu/S3NS</text>
+  <text x="820" y="734" class="font body-sm"><tspan fill="#94A3B8" font-weight="700">Sovereign AI:</tspan> <tspan fill="#6EE7B7" font-weight="700">Mistral AI</tspan> · Jean Zay AI Factory (GENCI)</text>
+  <text x="820" y="751" class="font muted">Hub: nubenetes.com/eu-cloud-france/</text>
+
+  <!-- IT -->
+  <rect x="1190" y="650" width="366" height="112" rx="9" fill="url(#card-dark)" stroke="#334155" stroke-width="1.2"/>
+  <rect x="1202" y="661" width="34" height="19" rx="4" fill="#34D399"/>
+  <text x="1219" y="674" text-anchor="middle" class="font country-code">IT</text>
+  <text x="1244" y="675" class="font card-title">Italy</text>
+  <text x="1542" y="674" text-anchor="end" class="font tag" fill="#6EE7B7">ACN QC3 / AI3</text>
+  <text x="1202" y="698" class="font body-sm"><tspan fill="#94A3B8" font-weight="700">Rules:</tspan> <tspan fill="#F8FAFC">ACN QC3 / AI3</tspan> · Garante Privacy enforcement</text>
+  <text x="1202" y="716" class="font body-sm"><tspan fill="#94A3B8" font-weight="700">Providers:</tspan> Aruba Cloud, Polo Strategico Nazionale (PSN)</text>
+  <text x="1202" y="734" class="font body-sm"><tspan fill="#94A3B8" font-weight="700">Sovereign AI:</tspan> <tspan fill="#6EE7B7" font-weight="700">Seeweb GPU Cloud</tspan> · Leonardo (Cineca)</text>
+  <text x="1202" y="751" class="font muted">Hub: nubenetes.com/eu-cloud-italy/</text>
+
+  <!-- ROW 2 (y=774, h=112) -->
+  <!-- Benelux -->
+  <rect x="44" y="774" width="366" height="112" rx="9" fill="url(#card-dark)" stroke="#334155" stroke-width="1.2"/>
+  <rect x="56" y="785" width="48" height="19" rx="4" fill="#2DD4BF"/>
+  <text x="80" y="798" text-anchor="middle" class="font country-code">BNL</text>
+  <text x="112" y="799" class="font card-title">Benelux</text>
+  <text x="396" y="798" text-anchor="end" class="font tag" fill="#5EEAD4">BIO · NEN 7510 · CSSF</text>
+  <text x="56" y="822" class="font body-sm"><tspan fill="#94A3B8" font-weight="700">Rules:</tspan> Dutch <tspan fill="#F8FAFC">BIO</tspan> · NEN 7510 · LU <tspan fill="#F8FAFC">CSSF (DORA)</tspan></text>
+  <text x="56" y="840" class="font body-sm"><tspan fill="#94A3B8" font-weight="700">Providers:</tspan> Leaseweb, Cyso, Proximus NXT, LuxConnect</text>
+  <text x="56" y="858" class="font body-sm"><tspan fill="#94A3B8" font-weight="700">Sovereign AI:</tspan> <tspan fill="#6EE7B7" font-weight="700">Nebius (NL HQ)</tspan> · Gcore Edge AI (LU)</text>
+  <text x="56" y="875" class="font muted">Hub: nubenetes.com/eu-cloud-benelux/</text>
+
+  <!-- Switzerland & DACH -->
+  <rect x="426" y="774" width="366" height="112" rx="9" fill="url(#card-dark)" stroke="#334155" stroke-width="1.2"/>
+  <rect x="438" y="785" width="48" height="19" rx="4" fill="#FB7185"/>
+  <text x="462" y="798" text-anchor="middle" class="font country-code">CH/AT</text>
+  <text x="494" y="799" class="font card-title">Switzerland &amp; DACH</text>
+  <text x="778" y="798" text-anchor="end" class="font tag" fill="#FDA4AF">REV. FADP · FINMA</text>
+  <text x="438" y="822" class="font body-sm"><tspan fill="#94A3B8" font-weight="700">Rules:</tspan> <tspan fill="#F8FAFC">Rev. FADP (revDSG)</tspan> · FINMA Circ. 2018/3</text>
+  <text x="438" y="840" class="font body-sm"><tspan fill="#94A3B8" font-weight="700">Providers:</tspan> Exoscale, Infomaniak, cloudscale.ch, Swisscom</text>
+  <text x="438" y="858" class="font body-sm"><tspan fill="#94A3B8" font-weight="700">Sovereign AI:</tspan> <tspan fill="#6EE7B7" font-weight="700">CSCS Alps (Lugano)</tspan> · EU Adequacy</text>
+  <text x="438" y="875" class="font muted">Hub: nubenetes.com/eu-cloud-switzerland-dach/</text>
+
+  <!-- Nordics -->
+  <rect x="808" y="774" width="366" height="112" rx="9" fill="url(#card-dark)" stroke="#334155" stroke-width="1.2"/>
+  <rect x="820" y="785" width="48" height="19" rx="4" fill="#60A5FA"/>
+  <text x="844" y="798" text-anchor="middle" class="font country-code">NORD</text>
+  <text x="876" y="799" class="font card-title">Nordics</text>
+  <text x="1160" y="798" text-anchor="end" class="font tag" fill="#93C5FD">DIGG · GREEN GPU</text>
+  <text x="820" y="822" class="font body-sm"><tspan fill="#94A3B8" font-weight="700">Rules:</tspan> SE <tspan fill="#F8FAFC">Digg</tspan> (Schrems II) · Hydro/Geothermal AI</text>
+  <text x="820" y="840" class="font body-sm"><tspan fill="#94A3B8" font-weight="700">Providers:</tspan> Elastx, Cleura, UpCloud, Green Mountain</text>
+  <text x="820" y="858" class="font body-sm"><tspan fill="#94A3B8" font-weight="700">Sovereign AI:</tspan> <tspan fill="#6EE7B7" font-weight="700">LUMI (CSC FI)</tspan> · Nebius FI · atNorth</text>
+  <text x="820" y="875" class="font muted">Hub: nubenetes.com/eu-cloud-nordics/</text>
+
+  <!-- UK -->
+  <rect x="1190" y="774" width="366" height="112" rx="9" fill="url(#card-dark)" stroke="#334155" stroke-width="1.2"/>
+  <rect x="1202" y="785" width="34" height="19" rx="4" fill="#A78BFA"/>
+  <text x="1219" y="798" text-anchor="middle" class="font country-code">UK</text>
+  <text x="1244" y="799" class="font card-title">United Kingdom</text>
+  <text x="1542" y="798" text-anchor="end" class="font tag" fill="#C4B5FD">UK GDPR · NCSC</text>
+  <text x="1202" y="822" class="font body-sm"><tspan fill="#94A3B8" font-weight="700">Rules:</tspan> <tspan fill="#F8FAFC">UK GDPR / IDTA</tspan> · NCSC Secure AI · FCA CTP</text>
+  <text x="1202" y="840" class="font body-sm"><tspan fill="#94A3B8" font-weight="700">Providers:</tspan> Crown Hosting (Gov JV), UK-region hyperscalers</text>
+  <text x="1202" y="858" class="font body-sm"><tspan fill="#94A3B8" font-weight="700">Sovereign AI:</tspan> <tspan fill="#6EE7B7" font-weight="700">Nscale (UK)</tspan> · EU–UK Adequacy watch</text>
+  <text x="1202" y="875" class="font muted">Hub: nubenetes.com/eu-cloud-uk/</text>
+
+  <!-- ==================== BAND 4: 3 MANDATORY AUDIT QUESTIONS (y=914..1052) ==================== -->
+  <rect x="28" y="914" width="1544" height="138" rx="12" fill="#0D1526" stroke="#34D399" stroke-opacity="0.6" stroke-width="1.4"/>
+  <rect x="44" y="925" width="398" height="22" rx="6" fill="#064E3B" stroke="#34D399" stroke-width="1"/>
+  <text x="243" y="940" text-anchor="middle" class="font band-title" fill="#6EE7B7">4. THREE MANDATORY QUESTIONS BEFORE APPROVING ANY AI TOOL</text>
+  <text x="1554" y="940" text-anchor="end" class="font tag" fill="#34D399">ASK BEFORE SIGNING THE DPA</text>
+
+  <!-- Q1 (x=44, w=492) -->
+  <rect x="44" y="956" width="492" height="82" rx="9" fill="#0A1E1D" stroke="#059669" stroke-width="1.1"/>
+  <rect x="58" y="968" width="36" height="24" rx="6" fill="#34D399"/>
+  <text x="76" y="984" text-anchor="middle" class="font num-badge">Q1</text>
+  <text x="104" y="985" class="font card-title">Where Is It Stored?</text>
+  <text x="58" y="1008" class="font body-sm">Prompts, uploaded contracts, RAG vectors, fine-tunes &amp; abuse logs.</text>
+  <text x="58" y="1024" class="font body-sm">Require <tspan fill="#6EE7B7" font-weight="700">EU region + Zero Data Retention (ZDR) + CMEK/HYOK keys</tspan>.</text>
+
+  <!-- Q2 (x=554, w=492) -->
+  <rect x="554" y="956" width="492" height="82" rx="9" fill="#0A1E1D" stroke="#059669" stroke-width="1.1"/>
+  <rect x="568" y="968" width="36" height="24" rx="6" fill="#34D399"/>
+  <text x="586" y="984" text-anchor="middle" class="font num-badge">Q2</text>
+  <text x="614" y="985" class="font card-title">Where Is It Processed?</text>
+  <text x="568" y="1008" class="font body-sm">Live GPU inference, cross-region failover, safety filters &amp; remote support.</text>
+  <text x="568" y="1024" class="font body-sm">Verify pinned <tspan fill="#6EE7B7" font-weight="700">EU Data Boundary / Vertex EU / SAP AI Core EU</tspan>.</text>
+
+  <!-- Q3 (x=1064, w=492) -->
+  <rect x="1064" y="956" width="492" height="82" rx="9" fill="#0A1E1D" stroke="#059669" stroke-width="1.1"/>
+  <rect x="1078" y="968" width="36" height="24" rx="6" fill="#34D399"/>
+  <text x="1096" y="984" text-anchor="middle" class="font num-badge">Q3</text>
+  <text x="1124" y="985" class="font card-title">Which Law Governs It?</text>
+  <text x="1078" y="1008" class="font body-sm">GDPR, EU AI Act, DORA, NIS2, EU Data Act + national (<tspan class="mono" fill="#E2E8F0">ENS/C5/SNC</tspan>)</text>
+  <text x="1078" y="1024" class="font body-sm">vs. extraterritorial reach (<tspan fill="#FCA5A5" font-weight="700">US CLOUD Act / FISA 702</tspan>).</text>
+
+  <!-- ==================== FOOTER STRIP (y=1066..1104) ==================== -->
+  <rect x="28" y="1066" width="1544" height="36" rx="8" fill="#0B1120" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="48" y="1088" class="font muted"><tspan fill="#FDE68A" font-weight="800">nubenetes.com/eu-sovereign-cloud/</tspan> · Original Nubenetes Architecture Blueprint · Pan-EU &amp; 8 European Markets · Verified Official Docs</text>
+  <text x="1552" y="1088" text-anchor="end" class="font muted">Bring the model to the data — never the data to the model · Zero Vendor Lock-In</text>
+</svg>

@@ -15,11 +15,118 @@ search:
 # European Sovereign Cloud and Private Data Centers
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">European Sovereign Cloud &amp; Private DCs</span><span class="v2-intel-chip"><strong>17</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>17</strong> Fresh (2025–2026)</span><a class="v2-intel-v1" href="/v1/eu-sovereign-cloud/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">European Sovereign Cloud &amp; Private DCs</span><span class="v2-intel-chip"><strong>17</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>17</strong> Fresh (2025–2026)</span><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-european-enterprise-ai-data-sovereignty-where-your-data-goes-licensing-tiers-sovereign-ai-and-country-by-country-compliance">📐 1 Blueprint ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 17 Links ↓</a><a class="v2-intel-v1" href="/v1/eu-sovereign-cloud/">📚 V1 Archive ↗</a></div>
 </div>
 
 !!! abstract "Deep-Dive Topic Pages"
     [Germany Sovereign Cloud & Private DCs](eu-cloud-germany.md) · [France Sovereign Cloud & Private DCs](eu-cloud-france.md) · [Spain Sovereign Cloud & Private DCs](eu-cloud-spain.md) · [Italy Sovereign Cloud & Private DCs](eu-cloud-italy.md) · [Netherlands & Benelux Cloud & DCs](eu-cloud-benelux.md) · [Switzerland & Austria (Alpine Sovereign)](eu-cloud-switzerland-dach.md) · [Nordics Green Cloud & AI Factories](eu-cloud-nordics.md) · [United Kingdom Sovereign Cloud & DCs](eu-cloud-uk.md) · [IaC Automation & Maturity vs Hyperscalers](eu-cloud-iac-maturity.md) · [Hypervisors, IaaS, K8s & Sovereign AI](eu-cloud-workloads-stack.md) · [RPO, RTO, SLAs, DRP & Replication](eu-cloud-resilience-sla.md) · [Neoclouds & GPU AI Clouds](neoclouds.md) · [European Neoclouds & AI Factories](neoclouds-europe.md) · [Public Cloud Comparisons](public-cloud-solutions.md)
+
+## Architectural Blueprint: European Enterprise AI Data Sovereignty — Where Your Data Goes, Licensing Tiers, Sovereign AI and Country-by-Country Compliance
+
+!!! info "Where Does Your Data Actually Go? License Tier, Processing Region and Governing Law Matter More Than the AI Brand"
+    When an employee pastes a customer contract into an AI assistant to save 30 minutes, the real compliance question is rarely *"Which LLM brand did they use?"* — it is **which license tier, which processing region, and which legal jurisdiction** handled the prompt. Consumer accounts (even paid personal plans) frequently allow model training by default unless manually opted out. Enterprise tiers eliminate default training, **but no-training does not automatically guarantee EU data residency or immunity from extraterritorial laws such as the US CLOUD Act / FISA 702**. This blueprint provides a practical, pan-European architecture covering **8 European markets**, **SAP Joule / Business AI**, a **Green / Amber / Red data-classification model**, an enforceable AI Gateway sovereignty policy, and the **3 mandatory audit questions** before approving any AI platform.
+
+### 1. AI Platform Licensing Tiers vs. Training, EU Residency and Legal Jurisdiction
+
+| AI Tier / Platform | Default Model Training on Customer Data | EU Data Residency / Processing | Governing Law &amp; Extraterritorial Risk | Enterprise Readiness Verdict |
+| :--- | :--- | :--- | :--- | :--- |
+| **Personal / Consumer Accounts** *(free or paid Pro/Plus)* | Often **enabled by default** (manual opt-out required, e.g., consumer ChatGPT) | Global / non-pinned; no corporate region guarantee | Consumer terms; no corporate DPA, ZDR, or audit trail | **Blocked for Amber/Red data** — major Shadow AI contract-leak vector |
+| **[ChatGPT Enterprise / API](https://openai.com/enterprise-privacy/)** | **No** (excluded from training by default) | Optional **[EU Data Residency](https://openai.com/index/introducing-data-residency-in-europe/)** must be explicitly enabled &amp; verified per workspace/API project | GDPR DPA available; **US-parent entity** (CLOUD Act / FISA 702 assessment required) | **Amber tier** when EU residency + ZDR + DPA are contractually pinned |
+| **[Claude Enterprise / API](https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training)** | **No** (commercial/enterprise excluded by default) | Configure **[regional inference / data residency](https://platform.claude.com/docs/en/manage-claude/data-residency)** (or deploy via EU cloud endpoints) | GDPR DPA available; **US-parent entity** (evaluate sub-processors &amp; Bedrock/Vertex options) | **Amber tier** with explicit regional pinning &amp; AI Gateway DLP |
+| **[Google Gemini / Vertex AI](https://docs.cloud.google.com/gemini/platform/resources/data-residency)** &amp; **[Microsoft EU Data Boundary](https://learn.microsoft.com/en-us/privacy/eudb/eu-data-boundary-learn)** | **No** under enterprise Cloud / **[DPA](https://cloud.google.com/terms/data-processing-addendum)** terms | Strong regional pinning (`Vertex EU`, Microsoft **`EU Data Boundary`**) for prompts, storage &amp; inference | GDPR DPA + **[Google Sovereign Cloud](https://cloud.google.com/sovereign-cloud)** / **[AWS EU Sovereign Cloud](https://aws.amazon.com/compliance/europe-digital-sovereignty/)** controls; still assess parent-company jurisdiction | **Amber tier** (upgrade to HYOK / Bleu / S3NS / Delos for stricter regulated mandates) |
+| **[SAP Joule and SAP Business AI](https://help.sap.com/docs/joule)** | **No third-party model training** (SAP contractual commitment) | Depends on **contract SKU, tenant region, and [`SAP AI Core`](https://help.sap.com/docs/sap-ai-core) backing provider** — verify per deployment | EU-headquartered parent (`SAP SE`), **but verify underlying hyperscaler sub-processors** (and **Delos Cloud** in Germany for public sector) | **Amber tier** (verify exact LLM region &amp; sub-processor list before uploading HR/finance records) |
+| **Local / EU Sovereign GPU AI** *([Mistral](https://mistral.ai/), ALIA, `vLLM`)* | **No** (weights run inside your isolated VPC / cluster) | **100% EU-only** or on-premises data center; zero external egress | Full EU/national jurisdiction (`ENS`, `BSI C5`, `SecNumCloud 3.2`, `ACN`) when operated by an EU legal entity with HYOK | **Red tier default** — *bring the model to the data, never the data to the model* |
+
+### 2. The 3-Tier Traffic-Light AI Data Classification Model
+
+| Tier | Data Classification | Example Enterprise Data | Approved AI Runtime &amp; Mandatory Controls |
+| :---: | :--- | :--- | :--- |
+| **GREEN** | **Public Data** | Marketing drafts, open-source documentation, public RFP boilerplate, generic coding exercises | Any IT-approved enterprise AI assistant (route via corporate SSO — steer employees away from personal logins) |
+| **AMBER** | **Corporate and GDPR Data** | Customer contracts, architecture RFCs, proprietary source code, internal tickets, HR notes, NIS2 operational docs | **Enterprise license + EU Data Residency / Boundary + DPA + Zero Data Retention (ZDR)** + SSO/RBAC + AI Gateway PII redaction &amp; audit logging |
+| **RED** | **Critical / Regulated / Sovereign Data** | Healthcare / HDS records, DORA banking cores, defense, M&amp;A deals, trade secrets, citizen registries, signing keys | **Local or EU Sovereign AI only** (*"Bring the model to the data"*) — self-hosted `vLLM` (`Mistral`, `ALIA` / `Salamandra`) on on-prem K8s or EU sovereign GPU cloud with HYOK HSM &amp; zero external egress |
+
+> **Anti-Shadow-AI Rule:** Prohibiting AI rarely works — employees simply open consumer apps on their personal smartphones. What actually reduces risk is **shipping a fast, approved corporate alternative**, publishing a one-page Green / Amber / Red guide, and enforcing routing transparently through an **AI Gateway with DLP**.
+
+### 3. European Country-by-Country AI Sovereignty and Compliance Matrix (8 Markets)
+
+| Market | National Trust &amp; AI Compliance Frameworks | Representative Sovereign Cloud / AI Operators | National AI Factory / Open Model Ecosystem | Nubenetes Country Hub |
+| :--- | :--- | :--- | :--- | :--- |
+| **Spain (ES)** | CCN-CERT **[ENS Alto](https://ens.ccn.cni.es/en/home/)** · **[AEPD](https://www.aepd.es/en)** GDPR supervision | Arsys, Gigas, Stackscale, Alhambra IT, Telefónica Tech | **[MareNostrum 5 (BSC Barcelona)](https://www.bsc.es/marenostrum/marenostrum-5)** · `ALIA` / `Salamandra` | [Spain Cloud Hub](eu-cloud-spain.md) |
+| **Germany (DE)** | **[BSI C5 Type 2](https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Empfehlungen-nach-Angriffszielen/Cloud-Computing/Kriterienkatalog-C5/kriterienkatalog-c5_node.html)** · `KRITIS` · `TISAX` (automotive) | STACKIT, IONOS, Open Telekom Cloud, SysEleven / secunet, PlusServer, **[AWS EU Sovereign Cloud](https://aws.amazon.com/compliance/europe-digital-sovereignty/)** (Brandenburg) | **Delos Cloud (SAP Sovereign Cloud)** · German EuroHPC AI centers | [Germany Cloud Hub](eu-cloud-germany.md) |
+| **France (FR)** | ANSSI **[SecNumCloud 3.2](https://cyber.gouv.fr/en/secnumcloud)** ([providers](https://cyber.gouv.fr/en/secnumcloud-for-cloud-service-providers)) · `HDS` (health) · `CNIL` | OVHcloud, Scaleway, Cloud Temple, Bleu (Capgemini/Orange), S3NS (Thales/Google) | **[Mistral AI](https://mistral.ai/)** · `Jean Zay` (GENCI) | [France Cloud Hub](eu-cloud-france.md) |
+| **Italy (IT)** | **[ACN](https://www.acn.gov.it/portale/en/home)** (`QC3` / `AI3`) · `Garante Privacy` | Aruba Cloud, Polo Strategico Nazionale (`PSN`), **Seeweb Sovereign GPU Cloud** | `Leonardo` (CINECA EuroHPC) | [Italy Cloud Hub](eu-cloud-italy.md) |
+| **Benelux (NL/BE/LU)** | Dutch `BIO` · `NEN 7510` (health) · Luxembourg `CSSF` (`DORA`) | **Nebius (Amsterdam HQ)**, Leaseweb, Cyso, Proximus NXT, LuxConnect Tier IV, Gcore Edge AI | European GPU hyperscale hubs &amp; `AMS-IX` interconnection | [Benelux Cloud Hub](eu-cloud-benelux.md) |
+| **Switzerland &amp; DACH (CH/AT)** | **[Revised FADP (`revDSG`)](https://www.fedlex.admin.ch/eli/cc/2022/491/en)** · **[FINMA](https://www.finma.ch/en/)** Circ. 2018/3 · **[EU Adequacy](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en)** | Exoscale, Infomaniak, `cloudscale.ch`, Swisscom, Proxmox ecosystem (AT) | `CSCS Alps` (`GH200` Lugano — Swiss AI Initiative) | [Switzerland &amp; DACH Hub](eu-cloud-switzerland-dach.md) |
+| **Nordics (SE/FI/NO)** | Swedish **[Digg](https://www.digg.se/en)** (`Schrems II` guidance) · hydro/geothermal energy | Elastx, Cleura, UpCloud, Green Mountain, atNorth, Bulk, Nebius FI | `LUMI` (`CSC` Kajaani, Finland) | [Nordics Cloud Hub](eu-cloud-nordics.md) |
+| **United Kingdom (UK)** | `UK GDPR` / `IDTA` · **[NCSC Secure AI Guidelines](https://www.ncsc.gov.uk/collection/guidelines-secure-ai-system-development)** · `FCA` CTP rules | Crown Hosting (Gov JV), UK-region hyperscalers, **Nscale** | UK sovereign GPU capacity &amp; **[EU–UK adequacy](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en)** watch | [UK Cloud Hub](eu-cloud-uk.md) |
+
+*Pan-EU Baseline Across All EU Member States:* **[EU AI Act](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)** (risk tiers, transparency &amp; synthetic-media disclosure), **[NIS2 Directive](https://digital-strategy.ec.europa.eu/en/policies/nis2-directive)** (supply-chain &amp; 24h incident reporting), **[EDPB GDPR Guidance](https://www.edpb.europa.eu/home_en)**, **DORA** (financial ICT third-party exit plans), and the **EU Data Act** (switching/egress fee elimination by **January 12, 2027**).
+
+### 4. Minimal Declarative AI Gateway Sovereignty Policy (`ai-sovereignty-policy.yaml`)
+
+```yaml
+# Placeholder AI Gateway routing policy enforcing Green / Amber / Red tiers
+apiVersion: ai-gateway.example.eu/v1
+kind: DataSovereigntyPolicy
+metadata:
+  name: eu-enterprise-ai-routing
+spec:
+  defaults:
+    block_consumer_ai_domains: true      # Steer away from personal accounts
+    log_metadata_only: true              # Never log raw Red/Amber prompt bodies
+    enforce_sso_identity: true
+  tiers:
+    - name: green-public
+      allowed_labels: ["public"]
+      routes:
+        - provider: enterprise-assistant-eu
+          zero_data_retention: true
+    - name: amber-corporate-eu
+      allowed_labels: ["internal", "confidential", "gdpr-pii"]
+      dlp:
+        redact_before_egress: ["IBAN", "DNI_NIE", "NATIONAL_ID", "EMAIL", "API_KEY"]
+      routes:
+        - provider: vertex-eu-or-azure-eudb-or-sap-ai-core-eu
+          region_pin: "EU"
+          zero_data_retention: true
+          training_opt_out_verified: true
+          dpa_signed: true
+    - name: red-sovereign-critical
+      allowed_labels: ["regulated-health", "dora-core", "defense", "m-and-a", "ip"]
+      egress: deny-external
+      encryption: hyok-eu-hsm
+      routes:
+        - provider: self-hosted-vllm-sovereign
+          endpoint: "https://llm.internal.example.eu/v1"
+          models: ["mistral-enterprise-eu", "alia-open-eu"]
+          audit_sink: "worm-s3-eu-immutable"
+```
+
+### 5. Three Mandatory Audit Questions and 4 Classic European AI Pitfalls
+
+Before signing any AI SaaS renewal or approving an agentic workflow, require written answers to **three questions**:
+
+1. **Where is it stored?** Check prompts, uploaded contracts, RAG vector stores, fine-tuning artifacts, *and* abuse-monitoring/telemetry logs — require EU storage, Zero Data Retention (`ZDR`), and customer-managed keys (`CMEK` / `HYOK`).
+2. **Where is it processed?** Verify live GPU inference endpoints, cross-region failover behavior, safety classifiers, and remote engineering support access (`EU Data Boundary`, `Vertex EU`, `SAP AI Core EU`).
+3. **Which law governs it?** Map pan-EU rules (`GDPR`, `EU AI Act`, `DORA`, `NIS2`, `EU Data Act`) plus national frameworks (`ENS`, `BSI C5`, `SecNumCloud 3.2`, `ACN`, `revDSG`) against extraterritorial statutes (`US CLOUD Act`, `FISA 702`).
+
+*What to Notice (4 Classic European AI Sovereignty Pitfalls):*
+
+1. **Banning AI Outright:** Hard bans rarely eliminate usage — they push staff onto unmanaged personal mobile accounts where zero DPA, audit log, or ZDR exists.
+2. **Confusing "No Training" With EU Residency:** Enterprise no-training pledges stop model weight memorization, *not* transatlantic routing or US-based prompt processing.
+3. **Confusing an EU Data Center With EU-Only Law:** A GPU rack physically located in Frankfurt, Paris, or Madrid still falls under US extraterritorial reach if controlled by a US parent without structural isolation and EU-held encryption keys.
+4. **Ignoring SaaS &amp; ERP Sub-Processors (Including AI Copilots):** Embedded AI features (`SAP Joule`, CRM/ITSM copilots) can route prompts to third-party foundation-model endpoints outside your primary ERP region unless explicitly pinned and audited.
+
+<center markdown="1">
+
+[![European Enterprise AI Data Sovereignty — Where Does Your Data Actually Go? Licensing Tiers, Traffic-Light Classification and 8-Market Compliance Matrix by Nubenetes](/images/nubenetes_european_ai_data_sovereignty_licensing_country_matrix.svg)](/images/nubenetes_european_ai_data_sovereignty_licensing_country_matrix.svg)
+
+</center>
+
+*Official European Regulatory and Vendor References (HTTP-200 Verified):* **[EU AI Act Policy Portal](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)** · **[EU NIS2 Directive](https://digital-strategy.ec.europa.eu/en/policies/nis2-directive)** · **[EDPB (GDPR)](https://www.edpb.europa.eu/home_en)** · **[EC Data Protection Adequacy Decisions](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en)** · **[OpenAI Enterprise Privacy](https://openai.com/enterprise-privacy/)** · **[OpenAI EU Data Residency](https://openai.com/index/introducing-data-residency-in-europe/)** · **[Anthropic Training Privacy](https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training)** · **[Anthropic Data Residency](https://platform.claude.com/docs/en/manage-claude/data-residency)** · **[Google Cloud Gemini/Vertex Data Residency](https://docs.cloud.google.com/gemini/platform/resources/data-residency)** · **[Google Cloud DPA](https://cloud.google.com/terms/data-processing-addendum)** · **[Google Sovereign Cloud](https://cloud.google.com/sovereign-cloud)** · **[Microsoft EU Data Boundary](https://learn.microsoft.com/en-us/privacy/eudb/eu-data-boundary-learn)** · **[AWS European Sovereign Cloud](https://aws.amazon.com/compliance/europe-digital-sovereignty/)** · **[SAP Joule Docs](https://help.sap.com/docs/joule)** · **[SAP AI Core Docs](https://help.sap.com/docs/sap-ai-core)** · **[Mistral AI](https://mistral.ai/)** · **[Spain ENS (CCN-CERT)](https://ens.ccn.cni.es/en/home/)** · **[Spain AEPD](https://www.aepd.es/en)** · **[BSC MareNostrum 5](https://www.bsc.es/marenostrum/marenostrum-5)** · **[Germany BSI C5](https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Empfehlungen-nach-Angriffszielen/Cloud-Computing/Kriterienkatalog-C5/kriterienkatalog-c5_node.html)** · **[France ANSSI SecNumCloud](https://cyber.gouv.fr/en/secnumcloud)** ([CSPs](https://cyber.gouv.fr/en/secnumcloud-for-cloud-service-providers)) · **[Italy ACN](https://www.acn.gov.it/portale/en/home)** · **[Swiss Revised FADP (`revDSG`)](https://www.fedlex.admin.ch/eli/cc/2022/491/en)** · **[FINMA](https://www.finma.ch/en/)** · **[Sweden Digg](https://www.digg.se/en)** · **[UK NCSC Secure AI Guidelines](https://www.ncsc.gov.uk/collection/guidelines-secure-ai-system-development)**.
+
+*Cross-Linked Hubs:* [Spain](eu-cloud-spain.md) · [Germany](eu-cloud-germany.md) · [France](eu-cloud-france.md) · [Italy](eu-cloud-italy.md) · [Benelux](eu-cloud-benelux.md) · [Switzerland &amp; DACH](eu-cloud-switzerland-dach.md) · [Nordics](eu-cloud-nordics.md) · [United Kingdom](eu-cloud-uk.md) · [EU Sovereign AI &amp; Workloads Stack](eu-cloud-workloads-stack.md) · [AI Inference &amp; GPU Scheduling on K8s (`vLLM`/`DRA`/`Kueue`)](ai-eng-infra-cloud.md#architectural-blueprint-ai-inference-serving-and-gpu-scheduling-on-kubernetes) · [NVIDIA Garak LLM Red-Teaming](ai.md#architectural-blueprint-nvidia-garak-llm-vulnerability-scanner-and-automated-red-teaming).
+
 
 ## Executive Architecture: European Sovereign Cloud vs US Hyperscalers (2026)
 
