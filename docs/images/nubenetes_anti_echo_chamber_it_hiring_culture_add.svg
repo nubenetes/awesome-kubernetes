@@ -1,0 +1,269 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">Beyond Culture Fit — Anti-Echo-Chamber Hiring, Generative IT Culture and the Dead Sea Effect</title>
+  <desc id="desc">Original dark-slate Nubenetes visual architecture blueprint illustrating the 4-stage echo-chamber and Dead Sea Effect cascade caused by affinity bias in IT and IT consulting interviews (citing Lauren Rivera, Northwestern Kellogg), contrasting Pathological/Bureaucratic Culture Fit against DORA Generative Culture Add systems, and outlining a 30-day anti-echo-chamber engineering leadership playbook.</desc>
+  <defs>
+    <style>
+      .font { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .h1 { font-size: 20.5px; font-weight: 800; fill: #F8FAFC; }
+      .sub { font-size: 11.4px; font-weight: 500; fill: #94A3B8; }
+      .band-title { font-size: 11.2px; font-weight: 800; letter-spacing: 0.85px; }
+      .card-title { font-size: 12.6px; font-weight: 800; fill: #F8FAFC; }
+      .col-title { font-size: 12.2px; font-weight: 800; letter-spacing: 0.45px; }
+      .body { font-size: 10.4px; font-weight: 500; fill: #CBD5E1; }
+      .body-sm { font-size: 10px; font-weight: 500; fill: #CBD5E1; }
+      .muted { font-size: 9.7px; font-weight: 500; fill: #94A3B8; }
+      .pill { font-size: 9.5px; font-weight: 800; letter-spacing: 0.45px; }
+      .tag { font-size: 9.2px; font-weight: 700; letter-spacing: 0.3px; }
+      .num-badge { font-size: 10px; font-weight: 900; fill: #090E1A; }
+      .row-label { font-size: 9.6px; font-weight: 800; letter-spacing: 0.4px; text-transform: uppercase; }
+    </style>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1E293B"/>
+    </pattern>
+    <linearGradient id="hdr-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2D1525"/>
+      <stop offset="50%" stop-color="#11192E"/>
+      <stop offset="100%" stop-color="#0C2A25"/>
+    </linearGradient>
+    <linearGradient id="card-warn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E1422"/>
+      <stop offset="100%" stop-color="#121424"/>
+    </linearGradient>
+    <linearGradient id="card-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#131D33"/>
+      <stop offset="100%" stop-color="#0E1729"/>
+    </linearGradient>
+    <linearGradient id="panel-bad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1F111A"/>
+      <stop offset="100%" stop-color="#111320"/>
+    </linearGradient>
+    <linearGradient id="panel-good" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0D2421"/>
+      <stop offset="100%" stop-color="#0D1626"/>
+    </linearGradient>
+    <marker id="arr-rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FB7185"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F59E0B"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1600" height="1120" fill="#090E1A" rx="16"/>
+  <rect width="1600" height="1120" fill="url(#dots)" rx="16" opacity="0.65"/>
+
+  <!-- ==================== HEADER BANNER (y=18..94) ==================== -->
+  <rect x="28" y="18" width="1544" height="76" rx="12" fill="url(#hdr-bg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="30" width="114" height="52" rx="10" fill="#2A1221" stroke="#FB7185" stroke-width="1.5"/>
+  <text x="101" y="52" text-anchor="middle" class="font" font-size="11.2" font-weight="900" fill="#FDA4AF">IT CULTURE</text>
+  <text x="101" y="70" text-anchor="middle" class="font" font-size="11" font-weight="800" fill="#6EE7B7">HIRING</text>
+  <text x="174" y="50" class="font h1">Beyond "Culture Fit" — Anti-Echo-Chamber Hiring &amp; Generative IT Culture</text>
+  <text x="174" y="74" class="font sub">Why Affinity Bias &amp; Unstructured Interviews Breed Yes-Men Teams, Trigger the Dead Sea Effect &amp; Blindside IT Consulting &amp; Engineering Orgs</text>
+  <rect x="1166" y="36" width="390" height="40" rx="10" fill="#132238" stroke="#34D399" stroke-width="1.4"/>
+  <text x="1361" y="60" text-anchor="middle" class="font pill" fill="#6EE7B7">CULTURE ADD · STRUCTURED RUBRICS · DORA GENERATIVE</text>
+
+  <!-- ==================== BAND 1: 4-STAGE ECHO-CHAMBER CASCADE (y=108..356) ==================== -->
+  <rect x="28" y="108" width="1544" height="248" rx="12" fill="#0D1526" stroke="#E11D48" stroke-opacity="0.55" stroke-width="1.4"/>
+  <rect x="44" y="120" width="356" height="22" rx="6" fill="#2D1221" stroke="#FB7185" stroke-width="1"/>
+  <text x="222" y="135" text-anchor="middle" class="font band-title" fill="#FDA4AF">1. THE 4-STAGE ECHO-CHAMBER &amp; DEAD SEA CASCADE</text>
+  <text x="414" y="135" class="font muted">How one comfortable shortcut compounds into systemic engineering fragility</text>
+  <text x="1554" y="135" text-anchor="end" class="font tag" fill="#FB7185">AFFINITY BIAS → ATTRITION → BLINDSIDE</text>
+
+  <!-- Card 01 (x=44, w=364, y=156, h=184) -->
+  <rect x="44" y="156" width="364" height="184" rx="10" fill="url(#card-warn)" stroke="#FB7185" stroke-opacity="0.5" stroke-width="1.2"/>
+  <rect x="58" y="168" width="234" height="22" rx="6" fill="#F59E0B"/>
+  <text x="175" y="183" text-anchor="middle" class="font num-badge">01 · AFFINITY HIRING ("VIBE CHECK")</text>
+  <text x="58" y="210" class="font body">Candidate shares alumni network, hobbies,</text>
+  <text x="58" y="226" class="font body">or consulting polish — decided in 20 minutes.</text>
+  <rect x="58" y="240" width="336" height="84" rx="7" fill="#18121E" stroke="#78350F" stroke-width="1"/>
+  <text x="70" y="259" class="font body-sm" fill="#FDE68A" font-weight="800">Kellogg / Northwestern Empirical Signal</text>
+  <text x="70" y="276" class="font body-sm">Prof. <tspan fill="#F8FAFC" font-weight="700">Lauren Rivera</tspan> interviewed 120 evaluators in</text>
+  <text x="70" y="292" class="font body-sm">elite consulting, banking &amp; law: <tspan fill="#FCA5A5" font-weight="700">&gt;50%</tspan> ranked</text>
+  <text x="70" y="308" class="font body-sm">cultural similarity ahead of raw competence.</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="408" y1="248" x2="432" y2="248" stroke="#FB7185" stroke-width="2" marker-end="url(#arr-rose)"/>
+
+  <!-- Card 02 (x=436, w=364, y=156, h=184) -->
+  <rect x="436" y="156" width="364" height="184" rx="10" fill="url(#card-warn)" stroke="#FB7185" stroke-opacity="0.5" stroke-width="1.2"/>
+  <rect x="450" y="168" width="248" height="22" rx="6" fill="#FB7185"/>
+  <text x="574" y="183" text-anchor="middle" class="font num-badge">02 · REJECTING PRODUCTIVE DISSENT</text>
+  <text x="450" y="210" class="font body">Architect asks: <tspan fill="#F8FAFC" font-style="italic">"Why did the last cloud</tspan></text>
+  <text x="450" y="226" class="font body"><tspan fill="#F8FAFC" font-style="italic">migration slip 4 months?"</tspan></text>
+  <rect x="450" y="240" width="336" height="84" rx="7" fill="#1E1019" stroke="#881337" stroke-width="1"/>
+  <text x="462" y="259" class="font body-sm" fill="#FDA4AF" font-weight="800">Hidden Translation of "Not a Fit"</text>
+  <text x="462" y="276" class="font body-sm">Feedback: <tspan fill="#F8FAFC" font-style="italic">"Strong technically, weak culture fit."</tspan></text>
+  <text x="462" y="292" class="font body-sm">In low-trust IT orgs, <tspan fill="#FCA5A5" font-weight="700">"fit" silently means</tspan></text>
+  <text x="462" y="308" class="font body-sm"><tspan fill="#FCA5A5" font-weight="700">"don't challenge leadership or client SOWs."</tspan></text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="800" y1="248" x2="824" y2="248" stroke="#FB7185" stroke-width="2" marker-end="url(#arr-rose)"/>
+
+  <!-- Card 03 (x=828, w=364, y=156, h=184) -->
+  <rect x="828" y="156" width="364" height="184" rx="10" fill="url(#card-warn)" stroke="#FB7185" stroke-opacity="0.5" stroke-width="1.2"/>
+  <rect x="842" y="168" width="234" height="22" rx="6" fill="#FB7185"/>
+  <text x="959" y="183" text-anchor="middle" class="font num-badge">03 · THE YES-MAN ECHO CHAMBER</text>
+  <text x="842" y="210" class="font body">Repeat 4–5× and ARBs &amp; steering committees</text>
+  <text x="842" y="226" class="font body">shrink to 20-min frictionless rubber stamps.</text>
+  <rect x="842" y="240" width="336" height="84" rx="7" fill="#1E1019" stroke="#881337" stroke-width="1"/>
+  <text x="854" y="259" class="font body-sm" fill="#FDA4AF" font-weight="800">2026 AI Compounding Failure Mode</text>
+  <text x="854" y="276" class="font body-sm">Leaders mistake quiet compliance for a</text>
+  <text x="854" y="292" class="font body-sm"><tspan fill="#F8FAFC" font-style="italic">"well-oiled team."</tspan> Paired with <tspan fill="#FCA5A5" font-weight="700">sycophantic AI</tspan></text>
+  <text x="854" y="308" class="font body-sm">tools, blind spots scale at machine speed.</text>
+
+  <!-- Arrow 3 -> 4 -->
+  <line x1="1192" y1="248" x2="1216" y2="248" stroke="#F59E0B" stroke-width="2" marker-end="url(#arr-amber)"/>
+
+  <!-- Card 04 (x=1220, w=336, y=156, h=184) -->
+  <rect x="1220" y="156" width="336" height="184" rx="10" fill="url(#card-warn)" stroke="#F59E0B" stroke-opacity="0.65" stroke-width="1.3"/>
+  <rect x="1234" y="168" width="256" height="22" rx="6" fill="#F59E0B"/>
+  <text x="1362" y="183" text-anchor="middle" class="font num-badge">04 · DEAD SEA EFFECT &amp; BLINDSIDE</text>
+  <text x="1234" y="210" class="font body">High-agency engineers exit for teams</text>
+  <text x="1234" y="226" class="font body">where candid critique is actually heard.</text>
+  <rect x="1234" y="240" width="308" height="84" rx="7" fill="#18121E" stroke="#92400E" stroke-width="1"/>
+  <text x="1246" y="259" class="font body-sm" fill="#FDE68A" font-weight="800">When the Market Turns</text>
+  <text x="1246" y="276" class="font body-sm">Passive low performers stay for lack of</text>
+  <text x="1246" y="292" class="font body-sm">options. When AI margins, licensing shocks,</text>
+  <text x="1246" y="308" class="font body-sm">or outages hit — <tspan fill="#FCA5A5" font-weight="700">no one saw it coming.</tspan></text>
+
+  <!-- ==================== BAND 2: CORE TRUTH CALLOUT STRIP (y=370..436) ==================== -->
+  <rect x="28" y="370" width="1544" height="66" rx="12" fill="#1A160B" stroke="#F59E0B" stroke-width="1.6"/>
+  <rect x="44" y="384" width="110" height="38" rx="8" fill="#422006" stroke="#F59E0B" stroke-width="1"/>
+  <text x="99" y="401" text-anchor="middle" class="font" font-size="9.5" font-weight="900" fill="#FCD34D">CORE</text>
+  <text x="99" y="414" text-anchor="middle" class="font" font-size="9.5" font-weight="900" fill="#FCD34D">PRINCIPLE</text>
+  <text x="840" y="399" text-anchor="middle" class="font" font-size="15.2" font-weight="800" fill="#FEF3C7">"Losing top engineering talent hurts — retaining passive mediocrity that stays only because it has nowhere else to go is far worse."</text>
+  <text x="840" y="421" text-anchor="middle" class="font" font-size="11" font-weight="500" fill="#FCD34D">In the AI era, boilerplate is cheap. Critical skepticism, system-level questioning, and early risk detection are your team's real competitive moat.</text>
+
+  <!-- ==================== BAND 3: CULTURE FIT VS CULTURE ADD (y=450..744) ==================== -->
+  <rect x="28" y="450" width="1544" height="294" rx="12" fill="#0D1526" stroke="#334155" stroke-width="1.4"/>
+  <text x="46" y="474" class="font band-title" fill="#E2E8F0">2. IT CONSULTING &amp; ENTERPRISE ENGINEERING: "CULTURE FIT" TRAP VS. DORA GENERATIVE "CULTURE ADD"</text>
+  <text x="1554" y="474" text-anchor="end" class="font tag" fill="#94A3B8">WESTRUM TYPOLOGY · GOOGLE RE:WORK · SRE</text>
+
+  <!-- Left Panel: Pathological / Bureaucratic Culture Fit (x=44..786, y=486..728) -->
+  <rect x="44" y="486" width="742" height="242" rx="10" fill="url(#panel-bad)" stroke="#FB7185" stroke-opacity="0.6" stroke-width="1.3"/>
+  <rect x="60" y="497" width="332" height="22" rx="5" fill="#4C0519" stroke="#FB7185" stroke-width="1"/>
+  <text x="226" y="512" text-anchor="middle" class="font pill" fill="#FDA4AF">✕  PATHOLOGICAL / BUREAUCRATIC "CULTURE FIT"</text>
+  <text x="770" y="512" text-anchor="end" class="font muted" fill="#FDA4AF">Compliance over truth</text>
+
+  <!-- 5 Rows Left (y=528, 568, 608, 648, 688) -->
+  <rect x="58" y="527" width="714" height="34" rx="6" fill="#1A1019" stroke="#881337" stroke-opacity="0.65" stroke-width="0.9"/>
+  <text x="70" y="548" class="font row-label" fill="#FDA4AF">INTERVIEW SIGNAL</text>
+  <text x="242" y="548" class="font body-sm">Shared background, casual banter, polished slideware &amp; unstructured "vibe checks"</text>
+
+  <rect x="58" y="567" width="714" height="34" rx="6" fill="#1A1019" stroke="#881337" stroke-opacity="0.65" stroke-width="0.9"/>
+  <text x="70" y="588" class="font row-label" fill="#FDA4AF">HARD QUESTIONS</text>
+  <text x="242" y="588" class="font body-sm">Penalized as "negative" or "not a culture fit"; inconvenient truths get sidelined early</text>
+
+  <rect x="58" y="607" width="714" height="34" rx="6" fill="#1A1019" stroke="#881337" stroke-opacity="0.65" stroke-width="0.9"/>
+  <text x="70" y="628" class="font row-label" fill="#FDA4AF">CLIENT &amp; SOW REALITY</text>
+  <text x="242" y="628" class="font body-sm">"Never push back on the client" — billable yes-men execute flawed architectures silently</text>
+
+  <rect x="58" y="647" width="714" height="34" rx="6" fill="#1A1019" stroke="#881337" stroke-opacity="0.65" stroke-width="0.9"/>
+  <text x="70" y="668" class="font row-label" fill="#FDA4AF">ARB &amp; INCIDENTS</text>
+  <text x="242" y="668" class="font body-sm">20-min rubber-stamp meetings; messengers of bad news ignored, scapegoated, or punished</text>
+
+  <rect x="58" y="687" width="714" height="34" rx="6" fill="#1A1019" stroke="#881337" stroke-opacity="0.65" stroke-width="0.9"/>
+  <text x="70" y="708" class="font row-label" fill="#FDA4AF">AI-ERA OUTCOME</text>
+  <text x="242" y="708" class="font body-sm">Sycophantic LLMs + compliant engineers = unverified hallucinations shipped at velocity</text>
+
+  <!-- Center VS badge -->
+  <circle cx="800" cy="607" r="16" fill="#090E1A" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="800" y="611" text-anchor="middle" class="font" font-size="9.5" font-weight="900" fill="#E2E8F0">VS</text>
+
+  <!-- Right Panel: DORA Generative Culture Add (x=814..1556, y=486..728) -->
+  <rect x="814" y="486" width="742" height="242" rx="10" fill="url(#panel-good)" stroke="#34D399" stroke-opacity="0.65" stroke-width="1.3"/>
+  <rect x="830" y="497" width="318" height="22" rx="5" fill="#064E3B" stroke="#34D399" stroke-width="1"/>
+  <text x="989" y="512" text-anchor="middle" class="font pill" fill="#6EE7B7">✓  DORA GENERATIVE "CULTURE ADD" SYSTEM</text>
+  <text x="1540" y="512" text-anchor="end" class="font muted" fill="#6EE7B7">Mission over comfort</text>
+
+  <!-- 5 Rows Right -->
+  <rect x="828" y="527" width="714" height="34" rx="6" fill="#0A1E1D" stroke="#059669" stroke-opacity="0.6" stroke-width="0.9"/>
+  <text x="840" y="548" class="font row-label" fill="#6EE7B7">INTERVIEW SIGNAL</text>
+  <text x="1012" y="548" class="font body-sm">Structured rubrics + realistic RFC, PR, debugging &amp; incident work samples (re:Work / OPM)</text>
+
+  <rect x="828" y="567" width="714" height="34" rx="6" fill="#0A1E1D" stroke="#059669" stroke-opacity="0.6" stroke-width="0.9"/>
+  <text x="840" y="588" class="font row-label" fill="#6EE7B7">HARD QUESTIONS</text>
+  <text x="1012" y="588" class="font body-sm">High-signal asset — candidates are rewarded for surfacing hidden SOW or reliability risks</text>
+
+  <rect x="828" y="607" width="714" height="34" rx="6" fill="#0A1E1D" stroke="#059669" stroke-opacity="0.6" stroke-width="0.9"/>
+  <text x="840" y="628" class="font row-label" fill="#6EE7B7">CLIENT &amp; SOW REALITY</text>
+  <text x="1012" y="628" class="font body-sm">Trusted technical advisor — challenges flawed designs before costly outages or rework hit</text>
+
+  <rect x="828" y="647" width="714" height="34" rx="6" fill="#0A1E1D" stroke="#059669" stroke-opacity="0.6" stroke-width="0.9"/>
+  <text x="840" y="668" class="font row-label" fill="#6EE7B7">ARB &amp; INCIDENTS</text>
+  <text x="1012" y="668" class="font body-sm">Rotating Designated Dissenter, pre-mortems &amp; blameless postmortems (Westrum / SRE)</text>
+
+  <rect x="828" y="687" width="714" height="34" rx="6" fill="#0A1E1D" stroke="#059669" stroke-opacity="0.6" stroke-width="0.9"/>
+  <text x="840" y="708" class="font row-label" fill="#6EE7B7">AI-ERA OUTCOME</text>
+  <text x="1012" y="708" class="font body-sm">Critical human verification + skeptical engineers = resilient systems &amp; durable velocity</text>
+
+  <!-- ==================== BAND 4: 30-DAY ANTI-ECHO-CHAMBER PLAYBOOK (y=758..1050) ==================== -->
+  <rect x="28" y="758" width="1544" height="292" rx="12" fill="#0D1526" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.4"/>
+  <rect x="44" y="770" width="358" height="22" rx="6" fill="#0F2544" stroke="#38BDF8" stroke-width="1"/>
+  <text x="223" y="785" text-anchor="middle" class="font band-title" fill="#7DD3FC">3. 30-DAY ANTI-ECHO-CHAMBER LEADERSHIP PLAYBOOK</text>
+  <text x="416" y="785" class="font muted">Concrete guardrails to move hiring and engineering reviews from comfort to candor</text>
+  <text x="1554" y="785" text-anchor="end" class="font tag" fill="#38BDF8">AUDIT → WORK SAMPLE → DISSENT → MEASURE</text>
+
+  <!-- Week 1 (x=44, w=364, y=806, h=226) -->
+  <rect x="44" y="806" width="364" height="226" rx="10" fill="url(#card-dark)" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1.2"/>
+  <rect x="58" y="818" width="194" height="22" rx="6" fill="#38BDF8"/>
+  <text x="155" y="833" text-anchor="middle" class="font num-badge">WEEK 1 · AUDIT HIRING BIAS</text>
+  <text x="58" y="862" class="font card-title">Break Unstructured Vetoes</text>
+  <text x="58" y="886" class="font body">• Review the last 10 <tspan fill="#FCA5A5">"culture fit" rejections</tspan></text>
+  <text x="68" y="902" class="font body">and 5 recent hires for affinity patterns.</text>
+  <text x="58" y="926" class="font body">• Require <tspan fill="#7DD3FC" font-weight="700">independent written scorecards</tspan></text>
+  <text x="68" y="942" class="font body">submitted before the group debrief begins.</text>
+  <text x="58" y="966" class="font body">• Ban vibe-only vetoes — every concern</text>
+  <text x="68" y="982" class="font body">must cite observable job-relevant evidence.</text>
+  <rect x="58" y="998" width="336" height="22" rx="5" fill="#0B223D"/>
+  <text x="70" y="1013" class="font tag" fill="#7DD3FC">GATE: ZERO UNSUBSTANTIATED "NO FIT" REJECTS</text>
+
+  <!-- Week 2 (x=430, w=364, y=806, h=226) -->
+  <rect x="430" y="806" width="364" height="226" rx="10" fill="url(#card-dark)" stroke="#818CF8" stroke-opacity="0.6" stroke-width="1.2"/>
+  <rect x="444" y="818" width="222" height="22" rx="6" fill="#818CF8"/>
+  <text x="555" y="833" text-anchor="middle" class="font num-badge">WEEK 2 · UPGRADE WORK SAMPLES</text>
+  <text x="444" y="862" class="font card-title">Test Real Judgment, Not Rapport</text>
+  <text x="444" y="886" class="font body">• Replace trivia &amp; small-talk loops with</text>
+  <text x="454" y="902" class="font body"><tspan fill="#C7D2FE" font-weight="700">realistic work samples</tspan> (OPM / re:Work).</text>
+  <text x="444" y="926" class="font body">• Score live RFC / architecture critique, PR</text>
+  <text x="454" y="942" class="font body">review, debugging, or incident triage.</text>
+  <text x="444" y="966" class="font body">• Explicitly prompt candidates to <tspan fill="#C7D2FE" font-weight="700">identify</tspan></text>
+  <text x="454" y="982" class="font body"><tspan fill="#C7D2FE" font-weight="700">missing assumptions &amp; trade-offs</tspan>.</text>
+  <rect x="444" y="998" width="336" height="22" rx="5" fill="#1E1B4B"/>
+  <text x="456" y="1013" class="font tag" fill="#C7D2FE">GATE: 1–5 ANCHORED RUBRIC PER COMPETENCY</text>
+
+  <!-- Week 3 (x=816, w=364, y=806, h=226) -->
+  <rect x="816" y="806" width="364" height="226" rx="10" fill="url(#card-dark)" stroke="#2DD4BF" stroke-opacity="0.6" stroke-width="1.2"/>
+  <rect x="830" y="818" width="234" height="22" rx="6" fill="#2DD4BF"/>
+  <text x="947" y="833" text-anchor="middle" class="font num-badge">WEEK 3 · INSTITUTIONALIZE DISSENT</text>
+  <text x="830" y="862" class="font card-title">Make Critique Safe &amp; Structural</text>
+  <text x="830" y="886" class="font body">• Rotate a <tspan fill="#5EEAD4" font-weight="700">Designated Dissenter</tspan> in ARBs,</text>
+  <text x="840" y="902" class="font body">cloud migrations &amp; client SOW scoping.</text>
+  <text x="830" y="926" class="font body">• Run a 30-min <tspan fill="#5EEAD4" font-weight="700">Pre-Mortem</tspan>: "Assume this</text>
+  <text x="840" y="942" class="font body">rollout failed in 6 months — why?"</text>
+  <text x="830" y="966" class="font body">• Hire specifically for <tspan fill="#5EEAD4" font-weight="700">Culture Add</tspan> —</text>
+  <text x="840" y="982" class="font body">missing perspectives, not clones.</text>
+  <rect x="830" y="998" width="336" height="22" rx="5" fill="#0E2E2B"/>
+  <text x="842" y="1013" class="font tag" fill="#5EEAD4">GATE: ≥1 DOCUMENTED RISK PER DESIGN REVIEW</text>
+
+  <!-- Week 4 (x=1202, w=354, y=806, h=226) -->
+  <rect x="1202" y="806" width="354" height="226" rx="10" fill="url(#card-dark)" stroke="#34D399" stroke-opacity="0.6" stroke-width="1.2"/>
+  <rect x="1216" y="818" width="242" height="22" rx="6" fill="#34D399"/>
+  <text x="1337" y="833" text-anchor="middle" class="font num-badge">WEEK 4 · MEASURE &amp; REWARD TRUTH</text>
+  <text x="1216" y="862" class="font card-title">Close the Feedback Loop</text>
+  <text x="1216" y="886" class="font body">• Run an anonymous <tspan fill="#6EE7B7" font-weight="700">DORA / Westrum pulse</tspan>:</text>
+  <text x="1226" y="902" class="font body">are messengers thanked or punished?</text>
+  <text x="1216" y="926" class="font body">• Enforce <tspan fill="#6EE7B7" font-weight="700">blameless postmortems</tspan> focused</text>
+  <text x="1226" y="942" class="font body">on systemic fixes, not scapegoating.</text>
+  <text x="1216" y="966" class="font body">• Publicly credit engineers who stop bad</text>
+  <text x="1226" y="982" class="font body">deploys, risky SOWs, or AI hallucinations.</text>
+  <rect x="1216" y="998" width="326" height="22" rx="5" fill="#064E3B"/>
+  <text x="1228" y="1013" class="font tag" fill="#6EE7B7">GATE: QUARTERLY TRUTH-TELLING &amp; EXIT CHECK</text>
+
+  <!-- ==================== FOOTER STRIP (y=1066..1104) ==================== -->
+  <rect x="28" y="1066" width="1544" height="36" rx="8" fill="#0B1120" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="48" y="1088" class="font muted"><tspan fill="#7DD3FC" font-weight="800">nubenetes.com/interview-questions/</tspan> · Original Nubenetes Architecture Blueprint · DORA Westrum Culture · Google re:Work · Kellogg Research</text>
+  <text x="1552" y="1088" text-anchor="end" class="font muted">Hire for critical thinking &amp; Culture Add · Reward messengers before incidents hit · Zero Vendor Lock-In</text>
+</svg>

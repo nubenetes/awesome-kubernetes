@@ -28,6 +28,14 @@
 - [grow.google: interview warmup](https://grow.google/grow-your-career/articles/interview-tips) A quick way to prepare for your next interview. Practice key questions, get insights about your answers, and get more comfortable interviewing.
 - [github.com/moabukar/tech-vault](https://github.com/moabukar/tech-vault) A list of many interview questions & real-world challenges in Tech! (Site below is WIP)
 
+<center markdown="1">
+
+[![Beyond Culture Fit — Anti-Echo-Chamber Hiring, Generative IT Culture and the Dead Sea Effect by Nubenetes](images/nubenetes_anti_echo_chamber_it_hiring_culture_add.svg)](https://dora.dev/capabilities/generative-organizational-culture/)
+
+</center>
+
+> **Engineering Culture Blueprint ([V2 Interview Questions Hub](/interview-questions/#architectural-blueprint-beyond-culture-fit-anti-echo-chamber-hiring-generative-it-culture-and-the-dead-sea-effect) · [Google re:Work Structured Interviewing](https://rework.withgoogle.com/intl/en/guides/hiring-use-structured-interviewing) · [DORA Generative Culture](https://dora.dev/capabilities/generative-organizational-culture/)):** Breaks down why affinity-bias *"culture fit"* hiring breeds yes-men teams and triggers the Dead Sea Effect in IT consulting and engineering, contrasts Pathological/Bureaucratic compliance against DORA Generative **Culture Add** systems, and provides a reusable `hiring-rubric.yaml` plus a 30-day leadership reset playbook.
+
 ## Ansible Interview Questions
 
 - [interviewbit.com: Ansible Interview Questions](https://www.interviewbit.com/ansible-interview-questions)
