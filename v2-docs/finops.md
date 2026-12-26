@@ -15,7 +15,7 @@ search:
 # Cloud FinOps. Collaborative, Real-Time Cloud Financial Management (CFM)
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Career &amp; Industry</span><span class="v2-intel-chip"><strong>73</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>33</strong> Fresh (2025–2026)</span><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-microsoft-volume-licensing-removal-march-1-2027-strategic-finops-response-and-cloud-tco-reality-check">📐 1 Blueprint ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 73 Links ↓</a><a class="v2-intel-v1" href="/v1/finops/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Career &amp; Industry</span><span class="v2-intel-chip"><strong>73</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>33</strong> Fresh (2025–2026)</span><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-microsoft-volume-licensing-removal-march-1-2027-strategic-finops-response-and-cloud-tco-reality-check">📐 2 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 73 Links ↓</a><a class="v2-intel-v1" href="/v1/finops/">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="https://www.youtube.com/playlist?list=PLLvKIaVqVF78">FinOps for Agentic AI Architectures</a> · <a href="https://www.youtube.com/playlist?list=PLaNxiRbEBYJ8">Azure Hybrid IaaS FinOps Framework</a> · <a href="https://www.youtube.com/playlist?list=PLZ-bpd1sEISs">Kubernetes Rightsizing &amp; FinOps</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
@@ -131,6 +131,82 @@ portfolio_review:
 *Official References (HTTP-200 Verified Documentation):* [Microsoft Licensing News](https://www.microsoft.com/en-us/licensing/news) · [Microsoft Product Terms](https://www.microsoft.com/licensing/terms/) · [Enterprise Agreement (`EA`)](https://www.microsoft.com/en-us/licensing/licensing-programs/enterprise) · [Open Value / Open License](https://www.microsoft.com/en-us/licensing/licensing-programs/open-license) · [Microsoft 365 Capabilities and Pricing Update (Dec 2025)](https://www.microsoft.com/en-us/copilot/blog/2025/12/04/advancing-microsoft-365-new-capabilities-and-pricing-update/) · [Cloud Solution Provider (`CSP`) Overview](https://learn.microsoft.com/en-us/partner-center/enroll/csp-overview) · [Azure Hybrid Benefit](https://azure.microsoft.com/en-us/pricing/hybrid-benefit/) · [Windows Server AHB Licensing](https://learn.microsoft.com/en-us/azure/virtual-machines/windows/hybrid-use-benefit-licensing) · [SQL Server AHB](https://learn.microsoft.com/en-us/azure/azure-sql/azure-hybrid-benefit?view=azuresql) · [Azure Migrate Overview](https://learn.microsoft.com/en-us/azure/migrate/migrate-services-overview) · [Microsoft FinOps Framework](https://learn.microsoft.com/en-us/cloud-computing/finops/framework/finops-framework) · [Microsoft FinOps Toolkit](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/finops-toolkit-overview) · [FinOps Foundation Framework](https://www.finops.org/framework/) · [FinOps Licensing and SaaS Capability](https://www.finops.org/framework/capabilities/licensing-saas/) · [FinOps Rate Optimization Capability](https://www.finops.org/framework/capabilities/rate-optimization/) · [FOCUS Billing Specification](https://focus.finops.org/) · [CNCF OpenCost](https://www.opencost.io/docs/) · [CloudNativePG Docs](https://cloudnative-pg.io/documentation/current/) · [PostgreSQL Docs](https://www.postgresql.org/docs/) · [`.NET` Cross-Platform Docs](https://learn.microsoft.com/en-us/dotnet/core/introduction).
 
 *Cross-Linked Hubs:* [VMware vSphere 8 EOGS (Oct 11, 2027) and Enterprise Virtualization Migration](vmware-exit-virtualization.md#architectural-blueprint-vmware-vsphere-8-eogs-october-11-2027-and-enterprise-virtualization-migration) · [Enterprise Kubernetes Virtualization Platforms (OCP 5 / Harvester / Talos)](kubernetes-on-premise.md#architectural-blueprint-enterprise-kubernetes-virtualization-and-vmware-exit-platforms-openshift-5-suse-harvester-rke2-and-talos) · [CloudNativePG vs. Managed DBaaS](databases.md#architectural-blueprint-databases-on-kubernetes-cloudnativepg-vs-managed-cloud-dbaas) · [Microsoft Azure Storage Architecture and FinOps](azure.md#architectural-blueprint-microsoft-azure-storage-architecture-access-tiers-redundancy-and-zero-trust-data-protection).
+
+## Architectural Blueprint: Azure February 1, 2027 Price Changes — Legacy VM Increases, 7-Region Hikes, Reservation Exchange Limits and 6-Step FinOps Checklist
+
+!!! info "Effective February 1, 2027 (Multi-Exchange Cutoff: January 31, 2027) — Service Health Advisory `JGW1-KG0`"
+    Three Microsoft Azure pricing and commitment changes converge on **February 1, 2027**: (1) an estimated **~+25% worldwide increase** on select retiring legacy VM series (retiring May 2027 – November 2028), (2) **+8% to +17% regional increases** across **7 regions** (6 of them in Europe) covering `v3–v6` VMs, AMD `Dasv7`/`Easv7`, Managed Disks, Blob v2, and ADLS Gen2, and (3) a strict tightening of **[Azure Reservation exchanges](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/exchange-and-refund-azure-reservations)** (1 final exchange for pre-Feb 1 purchases; **0 exchanges** for purchases or **automatic renewals** from Feb 1 onward). Cost equivalents below show **EUR (`€`) first** alongside USD (`$`) retail rates (`1 USD ≈ 0.92 EUR`).
+
+### 1. Three February 1, 2027 Cost and Policy Shifts Compared
+
+| Change | Scope &amp; Affected Services | Reported Rate / Rule Impact | Key Exclusions &amp; Practical Nuance |
+| :--- | :--- | :--- | :--- |
+| **1. Legacy Retiring VM Series** *(worldwide)* | General (`Av2`, `Amv2`, `Bv1`, `D`, `Ds`, `Dv2`, `Dsv2`), Compute (`F`, `Fs`, `Fsv2`), Memory (`G`, `Gs`), Storage (`Ls`, `Lsv2`), Special (`NP`, `HC`) — retiring May 2027 – Nov 2028 | **~+25% reported increase** (partner reports). East US Linux `DS3 v2` (4 vCPU, 28 GiB temp, 730h PAYG): `~€197/mo ($214)` → **est. `~€246/mo ($267)`** vs. **`D4s v5` `~€129/mo ($140)`** (`34%` cheaper today, `~48%` cheaper post-Feb 1) | Listed retiring series are **excluded from the regional uplift** (no double-stacking). Before resizing `DS3 v2 → D4s v5`, verify **28 GiB temp-disk usage** (pick **[`D4ds v5`](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/general-purpose/ddsv5-series)** if local temp disk is required) |
+| **2. Seven-Region Price Uplift** *(6 in Europe)* | **North Europe (`+17%`)**, **France Central &amp; South (`+11%`)**, **West Europe (`+9%`)**, **Norway East &amp; West (`+9%`)**, **Southeast Asia (`+8%`)** — covers `v3–v6` VMs, AMD `Dasv7`/`Easv7`, **[Managed Disks](https://learn.microsoft.com/en-us/azure/virtual-machines/managed-disks-overview)**, **[Blob v2 &amp; ADLS Gen2](https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction)** | **`+8% to +17%`** uplift on affected compute and storage meters effective Feb 1, 2027 | **`Dsv7` and `Esv7` are excluded** from the regional increase. Verify AKS node pools, persistent volumes, and lakehouse storage accounts in Europe |
+| **3. Reservation Exchange Rules** *(global policy)* | Eligible Azure Reservations (`Compute` / other services covered by Savings Plans) | **Through Jan 31:** multiple exchanges allowed. **Bought pre-Feb 1:** **1 final exchange** remains. **Bought from Feb 1:** **0 exchanges** (eligible **[Savings Plan trade-ins](https://learn.microsoft.com/en-us/azure/cost-management-billing/savings-plan/savings-plan-overview)** remain) | **Auto-renew trap:** Azure treats an **[automatic renewal](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/reservation-renew)** (`ON` by default) as a **new purchase**. Exempt: retiring products &amp; services/clouds without Savings Plans |
+
+### 2. Agreement Impact Matrix (What Stays Locked vs. What Reprices)
+
+| Purchasing Mechanism | Behavior on February 1, 2027 | Action Required Before January 31, 2027 |
+| :--- | :--- | :--- |
+| **[Azure Reservation (`RI`)](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/save-compute-costs-reservations)** | Keeps its locked hourly price until the active 1-yr or 3-yr term ends | Audit renewal dates &amp; disable blind `auto-renew` (default `ON`); finish multi-step exchanges by **Jan 31, 2027** |
+| **[Compute Savings Plan](https://learn.microsoft.com/en-us/azure/cost-management-billing/savings-plan/savings-plan-overview)** | Hourly `€/h` commitment stays fixed, **but underlying meter rates follow current PAYG pricing** | Model reduced vCPU-hour coverage in `+9%–17%` European regions before increasing Savings Plan commitments |
+| **Enterprise Agreement (`EA`) / MCA** | Price protection depends on enrollment terms and custom SKU price sheets | Diff your negotiated price sheet against **[Azure Retail Prices API](https://learn.microsoft.com/en-us/rest/api/cost-management/retail-prices/azure-retail-prices)** and review **[Service Health](https://learn.microsoft.com/en-us/azure/service-health/overview)** advisory `JGW1-KG0` |
+| **Pay-As-You-Go (`PAYG`)** | Reprices immediately on February 1, 2027 | Accelerate `v2 → v5/v6` VM rightsizing and evaluate target-region placement |
+
+### 3. Ready-to-Run Azure Resource Graph KQL and CLI Pre-Audit Script
+
+```bash
+# 1. List legacy retiring VM series across all accessible subscriptions
+az graph query -q "
+Resources
+| where type =~ 'microsoft.compute/virtualmachines'
+| extend vmSize = tostring(properties.hardwareProfile.vmSize)
+| where vmSize matches regex '_(A[0-9]+_v2|Am[0-9]+_v2|B[0-9]+[a-z]*$|D[0-9]+(_v2)?$|DS[0-9]+(_v2)?$|F[0-9]+s?(_v2)?$|G[0-9]+|GS[0-9]+|L[0-9]+s(_v2)?$|NP|HC)'
+| summarize vmCount = count() by subscriptionId, location, vmSize
+| order by vmCount desc" --output table
+
+# 2. Inventory VMs, Managed Disks, and Storage Accounts in the 7 affected regions
+az graph query -q "
+Resources
+| where type in~ (
+    'microsoft.compute/virtualmachines',
+    'microsoft.compute/disks',
+    'microsoft.storage/storageaccounts'
+  )
+| where location in~ ('northeurope','westeurope','francecentral','francesouth','norwayeast','norwaywest','southeastasia')
+| summarize resourceCount = count() by location, type
+| order by location asc, resourceCount desc" --output table
+
+# 3. Flag Azure Reservations with auto-renew enabled (default ON = new purchase post-Feb 1)
+az reservations reservation-order list --output json   | jq -r '.[] | select(.properties.renew == true) | [.name, .properties.displayName, .properties.expiryDateTime, .properties.term] | @tsv'
+```
+
+### 4. Six-Step Pre-February 1 Checklist and 4 Classic Azure FinOps Pitfalls
+
+1. **Audit VM Sizes:** Export all VMs via **[Azure Resource Graph](https://learn.microsoft.com/en-us/azure/governance/resource-graph/overview)** and flag retiring legacy series (`Av2`, `Amv2`, `Bv1`, `D/Ds`, `Dv2`, `Dsv2`, `F/Fs/Fsv2`, `G/Gs`, `Ls/Lsv2`, `NP`, `HC`).
+2. **Map the 7 Affected Regions:** Inventory VMs (`v3–v6`, `Dasv7`, `Easv7`), Managed Disks, Blob v2, and ADLS Gen2 in `northeurope`, `westeurope`, `francecentral`, `francesouth`, `norwayeast`, `norwaywest`, and `southeastasia`.
+3. **Check Reservation Renewals:** Review every expiry date and toggle off blind `auto-renew` (enabled by default at purchase) where workload resizing or region moves are planned.
+4. **Execute Multi-Exchanges by January 31:** If you need more than one exchange on the same Reservation, complete the earlier exchanges on or before **January 31, 2027** so you retain your single final safety exchange after February 1.
+5. **Pre-Resize Temp Disk &amp; Data-Disk Check:** Compare **[`Dsv5`](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/general-purpose/dsv5-series)** (no temp disk) vs. **[`Ddsv5`](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/general-purpose/ddsv5-series)** (with temp disk) and verify attached data-disk limits ([VMs without temp disk docs](https://learn.microsoft.com/en-us/azure/virtual-machines/azure-vms-no-temp-disk)).
+6. **Verify Agreement &amp; Service Health:** Diff your EA/MCA price sheet against the **[Azure Retail Prices API](https://learn.microsoft.com/en-us/rest/api/cost-management/retail-prices/azure-retail-prices)** and inspect **[Service Health](https://learn.microsoft.com/en-us/azure/service-health/overview)** advisory `JGW1-KG0` across every subscription.
+
+*What to Notice (4 Classic Azure FinOps Pitfalls):*
+
+1. **Silent Auto-Renew Lock-In:** Leaving `renew: true` enabled across February 1 converts a years-old Reservation into a **brand-new purchase with zero exchanges allowed**.
+2. **Blindly Resizing Off Temp-Disk VMs:** Moving a `DS3 v2` (`28 GiB` local temp disk) straight to a `D4s v5` (diskless) breaks pagefiles, local caches, or startup scripts — validate **[`D4ds v5`](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/general-purpose/ddsv5-series)** or ephemeral OS disk needs first.
+3. **Savings Plan Coverage Illusion:** A fixed `€/h` Savings Plan protects your commitment *spend*, not your compute *volume* — regional PAYG increases reduce how many vCPU-hours your plan covers.
+4. **Coordinate the Full 2027 Microsoft &amp; Virtualization Calendar:** Run this **February 1, 2027** Azure audit alongside **March 1, 2027** Microsoft on-premises volume-discount removal and **October 11, 2027** VMware vSphere 8 EOGS inside one unified FinOps roadmap.
+
+<center markdown="1">
+
+[![Azure February 1, 2027 Price Changes — Legacy VMs, 7-Region Hikes, Reservation Exchange Rules and 6-Step FinOps Checklist by Nubenetes](/images/nubenetes_azure_feb_2027_price_changes_vm_regions_reservations.svg)](/images/nubenetes_azure_feb_2027_price_changes_vm_regions_reservations.svg)
+
+</center>
+
+*Official References (HTTP-200 Verified Documentation):* **[Azure Reservations Exchange and Refund Policy](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/exchange-and-refund-azure-reservations)** · **[Reservation Auto-Renewal](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/reservation-renew)** · **[Save Compute Costs With Reservations](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/save-compute-costs-reservations)** · **[Azure Savings Plans Overview](https://learn.microsoft.com/en-us/azure/cost-management-billing/savings-plan/savings-plan-overview)** · **[Azure Retail Prices API](https://learn.microsoft.com/en-us/rest/api/cost-management/retail-prices/azure-retail-prices)** · **[Azure Service Health Overview](https://learn.microsoft.com/en-us/azure/service-health/overview)** · **[Azure Resource Graph Overview](https://learn.microsoft.com/en-us/azure/governance/resource-graph/overview)** · **[Azure VM Sizes Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/overview)** · **[VM Size Retirements and Capacity Restrictions](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/lifecycle/retirements-and-capacity-restrictions)** · **[Dv5 Series](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/general-purpose/dv5-series)** · **[Dsv5 Series](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/general-purpose/dsv5-series)** · **[Ddv5 Series](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/general-purpose/ddv5-series)** · **[Ddsv5 Series](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/general-purpose/ddsv5-series)** · **[Azure VMs Without Local Temp Disk](https://learn.microsoft.com/en-us/azure/virtual-machines/azure-vms-no-temp-disk)** · **[Managed Disks Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/managed-disks-overview)** · **[Azure Blob Storage Intro](https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction)**.
+
+*Cross-Linked Hubs:* [Microsoft Volume-Licensing Removal (Mar 1, 2027)](finops.md#architectural-blueprint-microsoft-volume-licensing-removal-march-1-2027-strategic-finops-response-and-cloud-tco-reality-check) · [Microsoft Azure Storage Architecture and FinOps](azure.md#architectural-blueprint-microsoft-azure-storage-architecture-access-tiers-redundancy-and-zero-trust-data-protection) · [European Enterprise AI Data Sovereignty (8 Markets)](eu-sovereign-cloud.md#architectural-blueprint-european-enterprise-ai-data-sovereignty-where-your-data-goes-licensing-tiers-sovereign-ai-and-country-by-country-compliance) · [VMware vSphere 8 EOGS (Oct 11, 2027)](vmware-exit-virtualization.md#architectural-blueprint-vmware-vsphere-8-eogs-october-11-2027-and-enterprise-virtualization-migration).
 
 
 
