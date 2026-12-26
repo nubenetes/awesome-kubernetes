@@ -98,7 +98,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <a href="/blueprints/" style="text-decoration: none; color: inherit; display: block;">
     <div class="hero-badge-card hero-badge-card--cyan">
       <div class="hero-badge-icon">📐</div>
-      <div class="hero-badge-title">92 Blueprints</div>
+      <div class="hero-badge-title">93 Blueprints</div>
       <div class="hero-badge-subtitle">Vector SVG Gallery</div>
     </div>
   </a>
@@ -1730,7 +1730,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 ## Visual Architecture Blueprints: Start Here and Track Guide
 
-Nubenetes curates **92 original, vendor-neutral visual architecture blueprints** organized across **7 balanced domain tracks** (**5 flagship panoramas open by default**, **87 deep-dive diagrams folded on demand** to keep the homepage fast and scannable). Instead of marketing slideware, every SVG distills real production trade-offs — CNCF project maturity, FinOps unit economics, Zero-Trust security boundaries, failure modes, and HTTP-200 verified official documentation — and links straight into a full category hub with YAML/CLI manifests, decision matrices, and V1 historical archives. Prefer a visual filterable catalog? Open the **[📐 Visual Architecture Blueprints Gallery](/blueprints/)** to filter all `92` vector diagrams by Cloud, Role, or Track.
+Nubenetes curates **93 original, vendor-neutral visual architecture blueprints** organized across **7 balanced domain tracks** (**5 flagship panoramas open by default**, **88 deep-dive diagrams folded on demand** to keep the homepage fast and scannable). Instead of marketing slideware, every SVG distills real production trade-offs — CNCF project maturity, FinOps unit economics, Zero-Trust security boundaries, failure modes, and HTTP-200 verified official documentation — and links straight into a full category hub with YAML/CLI manifests, decision matrices, and V1 historical archives. Prefer a visual filterable catalog? Open the **[📐 Visual Architecture Blueprints Gallery](/blueprints/)** to filter all `93` vector diagrams by Cloud, Role, or Track.
 
 1. **[Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`18` blueprints) — Master the core DevOps-to-Kubernetes mental model: Docker + K8s container lifecycle, **12 Core Primitives (v1.38 Stable)**, Kubernetes `1.38` (`KEP-4960` / `KEP-3541`), `HPA`/`VPA`/`CA`, **KEDA + Knative event-driven `0→N`**, and Karpenter scaling, VM-to-K8s FinOps thresholds, 9-layer K8s defense-in-depth, **Zero-Trust PKI (`cert-manager` &amp; `SPIFFE/SPIRE`)**, AWS/Azure/GCP 3-tier security isolation + **Azure PaaS/Private AKS Defense-in-Depth**, **CNI &amp; eBPF data planes (`Cilium`/`Calico`/`OVN-K8s`)**, **Azure AGC managed Gateway API on AKS**, and modern Gateway API + Istio Ambient networking.
 2. **[Kubernetes Virtualization, Multi-Cluster, Storage and Resilience](#kubernetes-virtualization-multi-cluster-storage-and-resilience)** (`13` blueprints) — Essential for hybrid, on-premises, EU sovereign, and VMware-exit architects: **`VMware vSphere 8 EOGS (Oct 11, 2027) &amp; OpenShift Virtualization Phased Migration Factory`**, **`Microsoft Mar 1, 2027 On-Prem Volume-Discount Removal &amp; FinOps TCO Playbook`**, **`Azure Feb 1, 2027 Price Changes (Legacy VMs ~+25%, 7-Region +8%–17% Hikes &amp; Reservation Exchange Limits)`**, `KubeVirt` vs. `KubeSwift`, `OpenShift Virtualization 5` vs. `SUSE Harvester (RKE2)` vs. `Talos`, **Multi-Tenancy &amp; Hosted Control Planes (`Capsule` vs. `vCluster` vs. `Kamaji` &amp; `HyperShift`)**, Cluster API multi-cloud/hosted control planes, `Rook-Ceph` vs. `Longhorn`/`OpenEBS`, **Azure Storage Architecture (`Blobs`/`ADLS Gen2`/`Files`, `Hot→Archive` FinOps, `ZRS`/`GZRS` &amp; `WORM` Zero-Trust)**, and `Velero`/`VolSync` EU DORA disaster recovery.
@@ -1738,7 +1738,7 @@ Nubenetes curates **92 original, vendor-neutral visual architecture blueprints**
 4. **[Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`17` blueprints) — Build repeatable Internal Developer Platforms without Click-Ops: the live-validated GKE reference platform ([`jenkins-2026`](https://github.com/nubenetes/jenkins-2026)), `Terraform/OpenTofu` vs. `Crossplane`/`Kro`, **AI-Authored IaC Comprehension &amp; Critique (`Bicep`, `Terraform`/`OpenTofu`, `Pulumi`/`CDK`, `Crossplane` &amp; `CloudFormation`)**, **Terraform/OpenTofu State Disaster Recovery (`terrafound` vs. `Terraformer`/`aztfexport`)**, `AVM` + AI-generated IaC governance + private Managed DevOps Pools, multi-region Azure `Simulated Stacks` (`terraform-azure-devops` `v1.8.14` + `v2.5.0-agentic` CAF/WAF Dec 2026 & Day-0-to-Decommission SRE blueprint), **GitHub Copilot App + Azure DevOps Repos (`Agent Merge`, signed-in user attribution &amp; ADO branch policy guardrails)**, Ansible, Argo CD v3.6 multi-org `repo-creds`, GitOps Secrets (`ESO`/`Sealed Secrets`/`SOPS`/`CSI`), Progressive Delivery (`Argo Rollouts` vs. `Flux + Flagger`), **Multi-Agent Read-Only GitOps Operations** (`7` agents, zero prod writes), **Kubernetes Policy-as-Code (`CEL`/`Kyverno`/`Gatekeeper`)**, and **Cloud Native Software Supply Chain Security (`SLSA L3`, `Syft`, `Trivy`, `Cosign`)**.
 5. **[Observability and AIOps](#observability-and-aiops)** (`11` blueprints) — Own your telemetry economics and cut observability ingest bills by `40–70%`: 7-pillar stacks (`Grafana 13.3.2 OSS` and `Datadog + Bits AI`), VS Code Copilot Azure Observability Skills, **Microsoft Azure SRE Agent (`3` operating patterns, `5` extension points, `allow`/`ask`/`deny` tool policies, retained operational memory &amp; Bicep IaC)**, **AWS Ops Agent (`Agent Spaces`, Mitigation Plans with rollback, Critical Paths, PrivateLink, Remote MCP/A2A, FinOps Specialist &amp; `€0.00` idle billing)**, **Google Cloud Gemini Cloud Assist (`Investigations`, Proactive Alert/Cost Agents, Two-Mode Identity, VPC-SC &amp; MCP Agents-as-Tools)**, two-tier OpenTelemetry Collector pipelines (`Agent DaemonSet → Gateway` Tail Sampling &amp; `eBPF`), regulated multi-account **Amazon EKS AIOps (`Amazon Bedrock AgentCore`, `7` specialist agents, `44` read-only tools, Hub-and-Spoke `AWS STS` boundaries)**, **AKS + Istio Upgrade 503 Outage RCA** (`PDB drain deadlocks, revision skew &amp; stale sidecar xDS routing`), **Cloud Native Chaos Engineering (`LitmusChaos` vs. `Chaos Mesh` vs. `AWS FIS` &amp; `Azure Chaos Studio`)**, and **Azure Availability Zone Down Drills (`Infrastructure Resiliency Manager` — managed fault injection, failover/reprotect, reverse failback &amp; Usage Plan governance)**.
 6. **[APIs, Messaging, Streaming and Enterprise Integration](#apis-messaging-streaming-and-enterprise-integration)** (`11` blueprints) — Engineer resilient data-in-motion and persistent backends: 8 software architecture patterns traced end-to-end, REST vs. Event-Driven &amp; Richardson HATEOAS, **`mTLS` Authentication With Azure Functions**, `Apache Kafka 4.x` vs. RabbitMQ/`Amazon SQS`/`Pulsar`/`NATS`/`Redis Streams` plus **Stateful `WebSocket`/`QUIC`/`MQTT` + In-Process Hash Tables &amp; `CSP` Coroutines**, TIBCO BWCE migration, Notification &amp; Service Bus Claim-Check patterns, CDC, and `CloudNativePG` vs. Managed Cloud DBaaS.
-7. **[AI-Era Delivery, Methodologies and Engineering Roles](#ai-era-delivery-methodologies-and-engineering-roles)** (`6` blueprints) — Adapt engineering operating models and careers for `2026–2027`: Post-Scrum / Kanban WIP / `AWS AI-DLC` / `AI Software Factories` + AI-PM 2027 capabilities, **Software Engineer vs. AI Engineer &amp; DevOps/SRE (AI Platform &amp; AgentOps)** (unfolded deep analysis: pay curve, evals, guardrails, stack and no-PhD reality), AI Engineer vs. ML Engineer, **Forward Deployed Engineering (`FDE`) &amp; AI-Assisted Field Workflows (`azure-fde`, `MCP`, upstream productization)**, **Human-in-the-Loop PR Review With GitHub Copilot CLI (`Agents Review First, Humans Verify Last` &amp; Microsoft Learn `Foundations of Agentic AI in GitHub`)**, and **Beyond Culture Fit &amp; Anti-Echo-Chamber IT Hiring (`Culture Add`, `Dead Sea Effect`, `DORA Westrum` &amp; `Structured Work Samples`)**.
+7. **[AI-Era Delivery, Methodologies and Engineering Roles](#ai-era-delivery-methodologies-and-engineering-roles)** (`7` blueprints) — Adapt engineering operating models and careers for `2026–2027`: Post-Scrum / Kanban WIP / `AWS AI-DLC` / `AI Software Factories` + AI-PM 2027 capabilities, **Software Engineer vs. AI Engineer &amp; DevOps/SRE (AI Platform &amp; AgentOps)** (unfolded deep analysis: pay curve, evals, guardrails, stack and no-PhD reality), AI Engineer vs. ML Engineer, **Forward Deployed Engineering (`FDE`) &amp; AI-Assisted Field Workflows (`azure-fde`, `MCP`, upstream productization)**, **Human-in-the-Loop PR Review With GitHub Copilot CLI (`Agents Review First, Humans Verify Last` &amp; Microsoft Learn `Foundations of Agentic AI in GitHub`)**, **Beyond Culture Fit &amp; Anti-Echo-Chamber IT Hiring (`Culture Add`, `Dead Sea Effect`, `DORA Westrum` &amp; `Structured Work Samples`)**, and **Silent Engineering Attrition &amp; DevEx Retention (`Maker Flow`, `Autonomy`, `Anti-Micromanagement` &amp; `Zero Performance Punishment`)**.
 
 !!! tip "Where to Start — 4 Recommended Role-Based Learning Paths"
     1. **Cloud Native &amp; Kubernetes Foundations (New to Platform or Full-Stack Refresher):** Start with the open **[DevOps Big Picture](#the-devops-big-picture-from-ls-to-kubectl)** → **[Docker + Kubernetes](#foundations-blueprint-docker-and-kubernetes-packaging-vs-orchestration)** → **[12 Core Primitives (v1.38)](#foundations-blueprint-breaking-down-kubernetes-v138-stable-the-12-core-primitives-and-modern-upgrades)** → **[Pod Lifecycle](#foundations-blueprint-the-complete-kubernetes-pod-lifecycle-manifest-to-termination)** → **[HPA / VPA / Cluster Autoscaler](#kubernetes-autoscaling-blueprint-hpa-vs-vpa-vs-cluster-autoscaler)** → **[Kubernetes Security in 9 Layers](#kubernetes-security-in-9-layers-defense-in-depth-architecture)**.
@@ -1748,13 +1748,13 @@ Nubenetes curates **92 original, vendor-neutral visual architecture blueprints**
 
     *3-Step Study Loop:* Scan the SVG topology (`30 sec`) → Check the trade-off matrix &amp; production pitfalls (`2 min`) → Adapt the placeholder YAML/CLI reference inside the linked V2 category hub (`5 min`).
 
-    *Navigation Tip:* Use the sticky **On this page** outline in the right sidebar to jump straight to any of the `92` individual blueprints without scrolling through a duplicate table of contents, expand any folded card inline, or click **Open Full-Page Diagram ↗** for full-resolution vector SVG inspection.
+    *Navigation Tip:* Use the sticky **On this page** outline in the right sidebar to jump straight to any of the `93` individual blueprints without scrolling through a duplicate table of contents, expand any folded card inline, or click **Open Full-Page Diagram ↗** for full-resolution vector SVG inspection.
 
 <div class="devops-stack-showcase" markdown="1">
   <div class="devops-stack-guide" markdown="1">
 
 <details class="devops-stack-details" markdown="1">
-<summary class="devops-stack-summary">🧭 Expand Quick Decision Matrix: Which Blueprint Solves Your Architecture Problem? (24 Real Scenarios)</summary>
+<summary class="devops-stack-summary">🧭 Expand Quick Decision Matrix: Which Blueprint Solves Your Architecture Problem? (25 Real Scenarios)</summary>
 
 | Engineering Problem or Question | Start With These Blueprints | Core Architectural Takeaway |
 | :--- | :--- | :--- |
@@ -1782,6 +1782,7 @@ Nubenetes curates **92 original, vendor-neutral visual architecture blueprints**
 | **Fixing "culture fit" hiring bias, yes-men teams &amp; top-talent attrition** | **[Beyond Culture Fit &amp; Anti-Echo-Chamber Hiring](#engineering-culture-and-hiring-blueprint-beyond-culture-fit-avoiding-yes-men-teams-and-the-dead-sea-effect)** · **[Post-Scrum &amp; AI Factories](#post-scrum-methodologies-and-role-evolution-for-ai-agent-teams)** · **[Forward Deployed Engineering (FDE)](#forward-deployed-engineering-fde-and-ai-assisted-field-workflows-embedded-delivery-upstream-productization-and-azure-fde)** | Replace vibe-check hiring with **structured rubrics &amp; work samples** (`re:Work`/OPM), reward **Culture Add** and productive dissent over compliance, prevent the **Dead Sea Effect**, and run a 30-day **DORA Generative** reset. |
 | **Controlling Shadow AI, EU data residency &amp; sovereign AI compliance** | **[European AI Data Sovereignty (8 EU Markets)](#sovereign-ai-governance-blueprint-where-your-data-goes-in-europe-ai-licensing-tiers-traffic-light-classification-and-country-compliance)** · **[Self-Hosted K8s GPU Inference (`vLLM`/`DRA`)](#ai-inference-serving-and-gpu-scheduling-on-kubernetes-vllm-kserve-dra-kueue-and-gateway-api)** · **[AI Gateways Compared](#ai-gateways-compared-llm-gateway-vs-api-gateway-vs-ai-proxy)** | Stop banning AI (which drives mobile Shadow AI); enforce **Green / Amber / Red** tiers (`Bring the Model to the Data` for Red), audit **Storage / Processing / Governing Law** across `ChatGPT`/`Claude`/`Gemini`/`SAP Joule`, and align with `ENS`, `BSI C5`, `SecNumCloud`, `ACN`, `FADP` &amp; `EU AI Act`. |
 | **Preparing Azure workloads for Feb 1, 2027 price &amp; reservation changes** | **[Azure Feb 1, 2027 FinOps Checklist](#azure-finops-blueprint-february-1-2027-price-changes-legacy-vms-7-region-hikes-and-reservation-exchange-rules)** · **[Microsoft Mar 2027 Licensing Shock](#enterprise-finops-and-licensing-shock-microsoft-on-premises-volume-discount-removal-march-1-2027-and-cloud-tco-reality-check)** · **[Azure Storage Architecture](#microsoft-azure-storage-architecture-core-services-blob-tiering-redundancy-and-zero-trust-data-protection)** | Audit retiring VMs (`Av2`/`Dv2`/`Dsv2`/`Fsv2`, ~`+25%`; check `28 GiB` temp disk before resizing `DS3 v2 → D4s/D4ds v5`), map `6` EU + `SEA` regions (`+8%–17%`), disable blind Reservation `auto-renew`, and finish multi-exchanges by **Jan 31, 2027**. |
+| **Preventing senior-engineer burnout, meeting overload &amp; silent attrition** | **[Silent Engineering Attrition &amp; DevEx Retention](#engineering-leadership-blueprint-silent-talent-attrition-protecting-maker-flow-autonomy-and-authentic-recognition)** · **[Beyond Culture Fit Hiring](#engineering-culture-and-hiring-blueprint-beyond-culture-fit-avoiding-yes-men-teams-and-the-dead-sea-effect)** · **[Post-Scrum &amp; AI Factories](#post-scrum-methodologies-and-role-evolution-for-ai-agent-teams)** | High performers rarely quit over pay alone — cap IC meetings (`&lt; 20%`), protect `2+` async maker blocks/wk, replace micromanagement with SLO/ADR autonomy (`DORA`/`DevEx`), and eliminate **performance punishment** before **Risk Silence** sets in. |
 
 </details>
 
@@ -5619,6 +5620,41 @@ Capabilities often overlap—and some platforms cover more than one role—but s
   </div>
 </div>
 
+### Engineering Leadership Blueprint: Silent Talent Attrition — Protecting Maker Flow, Autonomy and Authentic Recognition
+
+!!! info "Top Talent Leaves Drop by Drop Through Friction Debt — Not Suddenly Over a Competitor Salary Bump"
+    Pay is usually the *exit ramp*, not the trigger. High performers disengage across four predictable stages (**High Agency → Idea Withdrawal → Risk Silence → Resignation**) when overloaded with unproductive meetings, micromanaged on trivia, and rewarded with indifference or extra broken work (**performance punishment**). Grounded in **[DevEx](https://getdx.com/research/devex-what-actually-drives-productivity/)**, **[DORA Well-Being](https://dora.dev/capabilities/well-being/)**, **[Google Project Oxygen](https://rework.withgoogle.com/intl/en/guides/managers-research-behind-great-managers)**, and **[SRE Eliminating Toil](https://sre.google/sre-book/eliminating-toil/)**, this blueprint codifies a practical retention system. Expand below or adapt `team-operating-agreement.yaml` in **[Project Management Methodology](project-management-methodology.md#architectural-blueprint-silent-engineering-attrition-eliminating-meeting-overload-micromanagement-and-performance-punishment)**.
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">DevEx &amp; Flow State · DORA Well-Being · Anti-Micromanagement · Performance Punishment · Engineering Role Evolution</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_silent_talent_attrition_devex_autonomy_retention.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🧠 Expand Silent Engineering Attrition: 3 Push-Out Vectors, Disengagement Ladder &amp; 4-Pillar Retention System</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Silent Engineering Attrition — Why Top Talent Leaves Drop by Drop by Nubenetes](images/nubenetes_silent_talent_attrition_devex_autonomy_retention.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_silent_talent_attrition_devex_autonomy_retention.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Silent Engineering Attrition and DevEx Retention" }
+
+</div>
+
+1. **3 Silent Push-Out Drivers &amp; the 4-Stage Disengagement Ladder**: Unproductive meeting inflation, suffocating micromanagement, and zero recognition erode high performers from **High Agency → Idea Withdrawal → Risk Silence → "Sudden" Resignation**.
+2. **4-Pillar DevEx &amp; DORA Retention System ([DevEx](https://getdx.com/research/devex-what-actually-drives-productivity/), [GitLab Async](https://handbook.gitlab.com/handbook/company/culture/all-remote/meetings/), [SRE Toil](https://sre.google/sre-book/eliminating-toil/))**: Cap IC meetings (`< 20%`), protect `≥ 2` no-meeting maker blocks/week, lead via SLOs/ADRs/CI gates instead of surveillance, rotate toil equitably, and track quarterly `DevEx` + `DORA Well-Being` pulses.
+3. **2026 AI-Era Pitfall — Risk Silence &amp; Wasted Senior Leverage**: Never mistake a burnt-out architect's silence in design reviews for "alignment," and never punish reliable engineers by dumping broken legacy work on them — uninterrupted senior judgment is what keeps AI-accelerated delivery safe.
+
+👉 [**Explore the full 4-stage ladder, `team-operating-agreement.yaml` &amp; official research in Project Management Methodology →**](project-management-methodology.md#architectural-blueprint-silent-engineering-attrition-eliminating-meeting-overload-micromanagement-and-performance-punishment)
+
+</details>
+
+  </div>
+</div>
+
 ## The Cloud Native Universe We Track
 
 <center markdown="1">
@@ -5833,4 +5869,4 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 
 ---
 
-**Reference:** [📐 92 Architecture Blueprints](blueprints.md) · [🗺️ Full Topic Map](topic-map.md) · [📐 Methodology &amp; Maturity Taxonomy](methodology.md) · [🎥 Agentic Video Hub](videos/index.md) · [🤖 llms-full.txt](/llms-full.txt) · [📦 JSON Catalog](/api/index.json)
+**Reference:** [📐 93 Architecture Blueprints](blueprints.md) · [🗺️ Full Topic Map](topic-map.md) · [📐 Methodology &amp; Maturity Taxonomy](methodology.md) · [🎥 Agentic Video Hub](videos/index.md) · [🤖 llms-full.txt](/llms-full.txt) · [📦 JSON Catalog](/api/index.json)

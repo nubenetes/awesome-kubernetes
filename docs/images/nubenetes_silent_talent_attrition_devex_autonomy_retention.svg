@@ -1,0 +1,241 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">Silent Engineering Attrition — Why Top Talent Leaves Drop by Drop</title>
+  <desc id="desc">Original dark-slate Nubenetes visual architecture blueprint debunking the sudden salary-offer attrition myth, mapping the 3 silent push-out vectors (meeting inflation, micromanagement, zero recognition and performance punishment), the 4-stage silent disengagement ladder (High Agency, Idea Withdrawal, Risk Silence, Resignation), a core leadership maxim, and a 4-pillar DevEx and DORA retention system (Protect Maker Flow, Lead With Outcomes, Kill Performance Punishment, Measure Friction Early).</desc>
+  <defs>
+    <style>
+      .font { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .h1 { font-size: 20.5px; font-weight: 800; fill: #F8FAFC; }
+      .sub { font-size: 11.4px; font-weight: 500; fill: #94A3B8; }
+      .band-title { font-size: 11.2px; font-weight: 800; letter-spacing: 0.85px; }
+      .card-title { font-size: 12.6px; font-weight: 800; fill: #F8FAFC; }
+      .body { font-size: 10.2px; font-weight: 500; fill: #CBD5E1; }
+      .body-sm { font-size: 9.7px; font-weight: 500; fill: #CBD5E1; }
+      .muted { font-size: 9.5px; font-weight: 500; fill: #94A3B8; }
+      .pill { font-size: 9.4px; font-weight: 800; letter-spacing: 0.45px; }
+      .tag { font-size: 9px; font-weight: 700; letter-spacing: 0.25px; }
+      .num-badge { font-size: 9.5px; font-weight: 900; fill: #090E1A; }
+    </style>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1E293B"/>
+    </pattern>
+    <linearGradient id="hdr-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2D1525"/>
+      <stop offset="50%" stop-color="#11192E"/>
+      <stop offset="100%" stop-color="#0B2942"/>
+    </linearGradient>
+    <linearGradient id="card-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#131D33"/>
+      <stop offset="100%" stop-color="#0E1729"/>
+    </linearGradient>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F59E0B"/>
+    </marker>
+    <marker id="arr-rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FB7185"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1600" height="1120" fill="#090E1A" rx="16"/>
+  <rect width="1600" height="1120" fill="url(#dots)" rx="16" opacity="0.65"/>
+
+  <!-- ==================== HEADER BANNER (y=18..94) ==================== -->
+  <rect x="28" y="18" width="1544" height="76" rx="12" fill="url(#hdr-bg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="30" width="114" height="52" rx="10" fill="#2A1221" stroke="#FB7185" stroke-width="1.5"/>
+  <text x="101" y="52" text-anchor="middle" class="font" font-size="11.6" font-weight="900" fill="#FDA4AF">DEVEX</text>
+  <text x="101" y="70" text-anchor="middle" class="font" font-size="10" font-weight="800" fill="#7DD3FC">RETENTION</text>
+  <text x="174" y="50" class="font h1">Silent Engineering Attrition — Why Top Talent Leaves Drop by Drop</text>
+  <text x="174" y="74" class="font sub">Debunking the "Sudden Salary Offer" Myth · Eliminating Meeting Overload, Micromanagement &amp; Performance Punishment · DORA &amp; DevEx Playbook</text>
+  <rect x="1152" y="36" width="404" height="40" rx="10" fill="#132238" stroke="#34D399" stroke-width="1.4"/>
+  <text x="1354" y="60" text-anchor="middle" class="font pill" fill="#6EE7B7">FLOW STATE · AUTONOMY · ZERO PERFORMANCE PUNISHMENT</text>
+
+  <!-- ==================== BAND 1: MYTH VS REALITY STRIP (y=108..170) ==================== -->
+  <rect x="28" y="108" width="760" height="62" rx="11" fill="#21101C" stroke="#FB7185" stroke-opacity="0.7" stroke-width="1.3"/>
+  <rect x="44" y="121" width="166" height="20" rx="5" fill="#4C0519" stroke="#FB7185" stroke-width="1"/>
+  <text x="127" y="135" text-anchor="middle" class="font pill" fill="#FDA4AF">✕  THE EXECUTIVE MYTH</text>
+  <text x="224" y="136" class="font body" fill="#FCE7F3" font-style="italic">"They quit out of nowhere for a 20% competitor salary bump."</text>
+  <text x="44" y="157" class="font muted" fill="#FDA4AF">Blaming compensation alone hides months of avoidable organizational friction and broken leadership habits.</text>
+
+  <circle cx="800" cy="139" r="15" fill="#090E1A" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="800" y="143" text-anchor="middle" class="font" font-size="9.5" font-weight="900" fill="#E2E8F0">VS</text>
+
+  <rect x="812" y="108" width="760" height="62" rx="11" fill="#0A211C" stroke="#34D399" stroke-opacity="0.7" stroke-width="1.3"/>
+  <rect x="828" y="121" width="194" height="20" rx="5" fill="#064E3B" stroke="#34D399" stroke-width="1"/>
+  <text x="925" y="135" text-anchor="middle" class="font pill" fill="#6EE7B7">✓  THE ENGINEERING REALITY</text>
+  <text x="1036" y="136" class="font body" fill="#ECFDF5">Pay is usually the <tspan font-weight="800" fill="#6EE7B7">exit ramp</tspan>, not the root cause.</text>
+  <text x="828" y="157" class="font muted" fill="#A7F3D0">High performers exit after cumulative friction debt: endless meetings, micromanagement, and zero recognition.</text>
+
+  <!-- ==================== BAND 2: 3 SILENT PUSH-OUT VECTORS (y=184..398) ==================== -->
+  <rect x="28" y="184" width="1544" height="214" rx="12" fill="#0D1526" stroke="#334155" stroke-width="1.4"/>
+  <rect x="44" y="196" width="334" height="22" rx="6" fill="#2D1221" stroke="#FB7185" stroke-width="1"/>
+  <text x="211" y="211" text-anchor="middle" class="font band-title" fill="#FDA4AF">1. THE 3 SILENT PUSH-OUT VECTORS</text>
+  <text x="392" y="211" class="font muted">Why competent, high-agency engineers rarely leave abruptly — they erode day by day</text>
+  <text x="1554" y="211" text-anchor="end" class="font tag" fill="#FB7185">CUMULATIVE FRICTION DEBT</text>
+
+  <!-- Vector 01 (x=44, w=492, y=230, h=152) -->
+  <rect x="44" y="230" width="492" height="152" rx="10" fill="url(#card-dark)" stroke="#F59E0B" stroke-opacity="0.65" stroke-width="1.3"/>
+  <rect x="58" y="242" width="308" height="22" rx="6" fill="#F59E0B"/>
+  <text x="212" y="257" text-anchor="middle" class="font num-badge">01 · MEETING INFLATION &amp; FLOW FRAGMENTATION</text>
+  <text x="58" y="286" class="font body">Back-to-back status syncs &amp; ceremony theater shred calendars</text>
+  <text x="58" y="302" class="font body">into useless 30-min gaps — erasing <tspan fill="#FDE68A" font-weight="700">2–4h deep-work blocks</tspan>.</text>
+  <rect x="58" y="316" width="464" height="52" rx="6" fill="#1E170D" stroke="#78350F" stroke-width="1"/>
+  <text x="70" y="335" class="font body-sm" fill="#FCD34D" font-weight="800">DevEx Flow State Collapse (2026 AI Amplification)</text>
+  <text x="70" y="352" class="font body-sm">Zero maker time kills architecture design, security reviews &amp; rigorous</text>
+  <text x="70" y="364" class="font body-sm">verification of AI-generated code and Terraform plans.</text>
+
+  <!-- Vector 02 (x=554, w=492, y=230, h=152) -->
+  <rect x="554" y="230" width="492" height="152" rx="10" fill="url(#card-dark)" stroke="#FB7185" stroke-opacity="0.65" stroke-width="1.3"/>
+  <rect x="568" y="242" width="318" height="22" rx="6" fill="#FB7185"/>
+  <text x="727" y="257" text-anchor="middle" class="font num-badge">02 · MICROMANAGEMENT &amp; LOW AUTONOMY</text>
+  <text x="568" y="286" class="font body">Policing trivial PR style, ticket fields, and rigid approval chains</text>
+  <text x="568" y="302" class="font body">signals <tspan fill="#FCA5A5" font-weight="700">institutional distrust</tspan> to senior builders &amp; architects.</text>
+  <rect x="568" y="316" width="464" height="52" rx="6" fill="#21101C" stroke="#881337" stroke-width="1"/>
+  <text x="580" y="335" class="font body-sm" fill="#FDA4AF" font-weight="800">Google Project Oxygen #1 Anti-Pattern</text>
+  <text x="580" y="352" class="font body-sm">Great engineering managers empower outcomes &amp; guardrails — never</text>
+  <text x="580" y="364" class="font body-sm">hover over implementation details or hourly presence.</text>
+
+  <!-- Vector 03 (x=1064, w=492, y=230, h=152) -->
+  <rect x="1064" y="230" width="492" height="152" rx="10" fill="url(#card-dark)" stroke="#818CF8" stroke-opacity="0.65" stroke-width="1.3"/>
+  <rect x="1078" y="242" width="328" height="22" rx="6" fill="#818CF8"/>
+  <text x="1242" y="257" text-anchor="middle" class="font num-badge">03 · ZERO RECOGNITION &amp; WORK PUNISHMENT</text>
+  <text x="1078" y="286" class="font body">Shipping critical migrations or averting P1 outages meets silence —</text>
+  <text x="1078" y="302" class="font body">or gets "rewarded" with <tspan fill="#C7D2FE" font-weight="700">more broken legacy work</tspan>.</text>
+  <rect x="1078" y="316" width="464" height="52" rx="6" fill="#181734" stroke="#4338CA" stroke-width="1"/>
+  <text x="1090" y="335" class="font body-sm" fill="#C7D2FE" font-weight="800">Performance Punishment &amp; Toil Asymmetry</text>
+  <text x="1090" y="352" class="font body-sm">When high reliability only attracts extra uncredited SRE toil and</text>
+  <text x="1090" y="364" class="font body-sm">escalations, top performers stop carrying the team.</text>
+
+  <!-- ==================== BAND 3: 4-STAGE DISENGAGEMENT LADDER (y=412..624) ==================== -->
+  <rect x="28" y="412" width="1544" height="212" rx="12" fill="#0D1526" stroke="#F59E0B" stroke-opacity="0.5" stroke-width="1.4"/>
+  <rect x="44" y="424" width="376" height="22" rx="6" fill="#2A1D0C" stroke="#F59E0B" stroke-width="1"/>
+  <text x="232" y="439" text-anchor="middle" class="font band-title" fill="#FDE68A">2. THE 4-STAGE SILENT DISENGAGEMENT LADDER</text>
+  <text x="434" y="439" class="font muted">Spot the leading behavioral drop-offs months before a resignation letter hits your inbox</text>
+  <text x="1554" y="439" text-anchor="end" class="font tag" fill="#F59E0B">ENGAGED → QUIET → EXIT</text>
+
+  <!-- Stage 1 (x=44, w=364, y=458, h=150) -->
+  <rect x="44" y="458" width="364" height="150" rx="10" fill="url(#card-dark)" stroke="#34D399" stroke-opacity="0.65" stroke-width="1.2"/>
+  <rect x="58" y="470" width="178" height="22" rx="6" fill="#34D399"/>
+  <text x="147" y="485" text-anchor="middle" class="font num-badge">STAGE 1 · HIGH AGENCY</text>
+  <text x="58" y="514" class="font body">Proposes RFCs &amp; architecture upgrades,</text>
+  <text x="58" y="530" class="font body">flags reliability debt early, mentors peers,</text>
+  <text x="58" y="546" class="font body">and takes genuine end-to-end ownership.</text>
+  <rect x="58" y="562" width="336" height="32" rx="6" fill="#064E3B"/>
+  <text x="70" y="582" class="font body-sm" fill="#6EE7B7" font-weight="700">Signal: Active debate · Proactive PRs &amp; fixes</text>
+
+  <line x1="408" y1="533" x2="432" y2="533" stroke="#F59E0B" stroke-width="2" marker-end="url(#arr-amber)"/>
+
+  <!-- Stage 2 (x=436, w=364, y=458, h=150) -->
+  <rect x="436" y="458" width="364" height="150" rx="10" fill="url(#card-dark)" stroke="#F59E0B" stroke-opacity="0.65" stroke-width="1.2"/>
+  <rect x="450" y="470" width="196" height="22" rx="6" fill="#F59E0B"/>
+  <text x="548" y="485" text-anchor="middle" class="font num-badge">STAGE 2 · IDEA WITHDRAWAL</text>
+  <text x="450" y="514" class="font body">After repeated proposals die in committees</text>
+  <text x="450" y="530" class="font body">or indifference, stops pitching improvements</text>
+  <text x="450" y="546" class="font body">and sticks strictly to assigned Jira tickets.</text>
+  <rect x="450" y="562" width="336" height="32" rx="6" fill="#2A1D0C"/>
+  <text x="462" y="582" class="font body-sm" fill="#FDE68A" font-weight="700">Signal: Zero RFCs · Ticket-only execution</text>
+
+  <line x1="800" y1="533" x2="824" y2="533" stroke="#FB7185" stroke-width="2" marker-end="url(#arr-rose)"/>
+
+  <!-- Stage 3 (x=828, w=364, y=458, h=150) -->
+  <rect x="828" y="458" width="364" height="150" rx="10" fill="url(#card-dark)" stroke="#FB7185" stroke-opacity="0.8" stroke-width="1.4"/>
+  <rect x="842" y="470" width="234" height="22" rx="6" fill="#FB7185"/>
+  <text x="959" y="485" text-anchor="middle" class="font num-badge">STAGE 3 · RISK SILENCE (DANGER)</text>
+  <text x="842" y="514" class="font body">Stops flagging flawed architectures, security</text>
+  <text x="842" y="530" class="font body">smells, or doomed client SOW timelines.</text>
+  <text x="842" y="546" class="font body"><tspan fill="#FCA5A5" font-weight="700">Your early-warning radar goes completely dark.</tspan></text>
+  <rect x="842" y="562" width="336" height="32" rx="6" fill="#4C0519"/>
+  <text x="854" y="582" class="font body-sm" fill="#FDA4AF" font-weight="700">Trap: Leaders mistake silence for "alignment"</text>
+
+  <line x1="1192" y1="533" x2="1216" y2="533" stroke="#FB7185" stroke-width="2" marker-end="url(#arr-rose)"/>
+
+  <!-- Stage 4 (x=1220, w=336, y=458, h=150) -->
+  <rect x="1220" y="458" width="336" height="150" rx="10" fill="url(#card-dark)" stroke="#818CF8" stroke-opacity="0.7" stroke-width="1.2"/>
+  <rect x="1234" y="470" width="222" height="22" rx="6" fill="#818CF8"/>
+  <text x="1345" y="485" text-anchor="middle" class="font num-badge">STAGE 4 · "SUDDEN" RESIGNATION</text>
+  <text x="1234" y="514" class="font body">Interviews selectively with orgs that</text>
+  <text x="1234" y="530" class="font body">respect focus time, judgment, and fair</text>
+  <text x="1234" y="546" class="font body">credit — counter-offers now arrive too late.</text>
+  <rect x="1234" y="562" width="308" height="32" rx="6" fill="#1E1B4B"/>
+  <text x="1246" y="582" class="font body-sm" fill="#C7D2FE" font-weight="700">Result: Lost context &amp; costly backfill</text>
+
+  <!-- ==================== BAND 4: CORE PRINCIPLE BANNER (y=638..700) ==================== -->
+  <rect x="28" y="638" width="1544" height="62" rx="12" fill="#1A160B" stroke="#F59E0B" stroke-width="1.6"/>
+  <rect x="44" y="651" width="110" height="36" rx="8" fill="#422006" stroke="#F59E0B" stroke-width="1"/>
+  <text x="99" y="667" text-anchor="middle" class="font" font-size="9.2" font-weight="900" fill="#FCD34D">CORE</text>
+  <text x="99" y="680" text-anchor="middle" class="font" font-size="9.2" font-weight="900" fill="#FCD34D">PRINCIPLE</text>
+  <text x="848" y="665" text-anchor="middle" class="font" font-size="14.4" font-weight="800" fill="#FEF3C7">"Top engineers are rarely fired all at once — they are pushed out drop by drop through pointless meetings, micromanagement, and zero recognition."</text>
+  <text x="848" y="687" text-anchor="middle" class="font" font-size="10.8" font-weight="500" fill="#FCD34D">In the AI era, generating boilerplate is cheap. Uninterrupted senior judgment, system architecture, and honest risk detection keep production alive.</text>
+
+  <!-- ==================== BAND 5: 4-PILLAR RETENTION & DEVEX SYSTEM (y=714..1050) ==================== -->
+  <rect x="28" y="714" width="1544" height="336" rx="12" fill="#0D1526" stroke="#34D399" stroke-opacity="0.55" stroke-width="1.4"/>
+  <rect x="44" y="726" width="388" height="22" rx="6" fill="#064E3B" stroke="#34D399" stroke-width="1"/>
+  <text x="238" y="741" text-anchor="middle" class="font band-title" fill="#6EE7B7">3. 4-PILLAR DEVEX &amp; DORA RETENTION LEADERSHIP SYSTEM</text>
+  <text x="446" y="741" class="font muted">Replace burnout theater with measurable autonomy, flow protection, and equitable recognition</text>
+  <text x="1554" y="741" text-anchor="end" class="font tag" fill="#34D399">ASYNC · OUTCOMES · EQUITY · PULSE</text>
+
+  <!-- Pillar 1 (x=44, w=366, y=762, h=270) -->
+  <rect x="44" y="762" width="366" height="270" rx="10" fill="url(#card-dark)" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1.2"/>
+  <rect x="58" y="774" width="214" height="22" rx="6" fill="#38BDF8"/>
+  <text x="165" y="789" text-anchor="middle" class="font num-badge">PILLAR 1 · PROTECT MAKER FLOW</text>
+  <text x="58" y="818" class="font card-title">Async-First Engineering Time</text>
+  <text x="58" y="844" class="font body">• Default to written RFCs &amp; async updates</text>
+  <text x="68" y="860" class="font body">(GitLab Async Meetings standard).</text>
+  <text x="58" y="886" class="font body">• Cancel recurring syncs lacking a written</text>
+  <text x="68" y="902" class="font body">agenda, decision owner, or clear output.</text>
+  <text x="58" y="928" class="font body">• Protect <tspan fill="#7DD3FC" font-weight="700">≥ 2 no-meeting focus blocks/wk</tspan></text>
+  <text x="68" y="944" class="font body">for deep architecture &amp; PR verification.</text>
+  <text x="58" y="970" class="font body">• Cap individual contributor meeting load.</text>
+  <rect x="58" y="994" width="338" height="24" rx="5" fill="#0B223D"/>
+  <text x="70" y="1010" class="font tag" fill="#7DD3FC">TARGET: &lt; 20% IC CALENDAR IN MEETINGS</text>
+
+  <!-- Pillar 2 (x=426, w=366, y=762, h=270) -->
+  <rect x="426" y="762" width="366" height="270" rx="10" fill="url(#card-dark)" stroke="#2DD4BF" stroke-opacity="0.6" stroke-width="1.2"/>
+  <rect x="440" y="774" width="214" height="22" rx="6" fill="#2DD4BF"/>
+  <text x="547" y="789" text-anchor="middle" class="font num-badge">PILLAR 2 · LEAD WITH OUTCOMES</text>
+  <text x="440" y="818" class="font card-title">Autonomy Within Clear Guardrails</text>
+  <text x="440" y="844" class="font body">• Manage via <tspan fill="#5EEAD4" font-weight="700">SLOs, ADRs &amp; error budgets</tspan>,</text>
+  <text x="450" y="860" class="font body">never ticket-level surveillance.</text>
+  <text x="440" y="886" class="font body">• Automate style &amp; security checks in CI</text>
+  <text x="450" y="902" class="font body">so humans review design, not formatting.</text>
+  <text x="440" y="928" class="font body">• Run <tspan fill="#5EEAD4" font-weight="700">DORA Transformational Leadership</tspan>:</text>
+  <text x="450" y="944" class="font body">clear vision, removed blockers, real trust.</text>
+  <text x="440" y="970" class="font body">• Co-author Team Working Agreements.</text>
+  <rect x="440" y="994" width="338" height="24" rx="5" fill="#0E2E2B"/>
+  <text x="452" y="1010" class="font tag" fill="#5EEAD4">GATE: CI POLICY GATES OVER MANUAL NAGGING</text>
+
+  <!-- Pillar 3 (x=808, w=366, y=762, h=270) -->
+  <rect x="808" y="762" width="366" height="270" rx="10" fill="url(#card-dark)" stroke="#34D399" stroke-opacity="0.6" stroke-width="1.2"/>
+  <rect x="822" y="774" width="244" height="22" rx="6" fill="#34D399"/>
+  <text x="944" y="789" text-anchor="middle" class="font num-badge">PILLAR 3 · END WORK PUNISHMENT</text>
+  <text x="822" y="818" class="font card-title">Authentic Credit &amp; Fair Toil</text>
+  <text x="822" y="844" class="font body">• Cap WIP &amp; rotate on-call / support toil</text>
+  <text x="832" y="860" class="font body">fairly (<tspan fill="#6EE7B7" font-weight="700">Google SRE Eliminating Toil</tspan>).</text>
+  <text x="822" y="886" class="font body">• Never dump broken legacy projects on</text>
+  <text x="832" y="902" class="font body">top performers as an uncredited "reward."</text>
+  <text x="822" y="928" class="font body">• Celebrate <tspan fill="#6EE7B7" font-weight="700">prevented outages &amp; bad SOWs</tspan></text>
+  <text x="832" y="944" class="font body">— not only noisy last-minute heroics.</text>
+  <text x="822" y="970" class="font body">• Tie impact directly to scope &amp; pay equity.</text>
+  <rect x="822" y="994" width="338" height="24" rx="5" fill="#064E3B"/>
+  <text x="834" y="1010" class="font tag" fill="#6EE7B7">RULE: IMPACT EARNS SCOPE, CREDIT &amp; EQUITY</text>
+
+  <!-- Pillar 4 (x=1190, w=366, y=762, h=270) -->
+  <rect x="1190" y="762" width="366" height="270" rx="10" fill="url(#card-dark)" stroke="#818CF8" stroke-opacity="0.6" stroke-width="1.2"/>
+  <rect x="1204" y="774" width="234" height="22" rx="6" fill="#818CF8"/>
+  <text x="1321" y="789" text-anchor="middle" class="font num-badge">PILLAR 4 · MEASURE FRICTION</text>
+  <text x="1204" y="818" class="font card-title">Leading Signals Over Exit Interviews</text>
+  <text x="1204" y="844" class="font body">• Track quarterly <tspan fill="#C7D2FE" font-weight="700">DevEx pulse</tspan>: Flow State,</text>
+  <text x="1214" y="860" class="font body">Cognitive Load, Feedback Loops, Autonomy.</text>
+  <text x="1204" y="886" class="font body">• Monitor <tspan fill="#C7D2FE" font-weight="700">DORA Well-Being</tspan> &amp; Job</text>
+  <text x="1214" y="902" class="font body">Satisfaction alongside deployment metrics.</text>
+  <text x="1204" y="928" class="font body">• Audit meeting hours &amp; review wait times</text>
+  <text x="1214" y="944" class="font body">monthly — remove bottlenecks publicly.</text>
+  <text x="1204" y="970" class="font body">• Ask 1:1: <tspan font-style="italic" fill="#F8FAFC">"What drained your energy most?"</tspan></text>
+  <rect x="1204" y="994" width="338" height="24" rx="5" fill="#1E1B4B"/>
+  <text x="1216" y="1010" class="font tag" fill="#C7D2FE">CADENCE: QUARTERLY DEVEX + DORA PULSE</text>
+
+  <!-- ==================== FOOTER STRIP (y=1066..1104) ==================== -->
+  <rect x="28" y="1066" width="1544" height="36" rx="8" fill="#0B1120" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="48" y="1088" class="font muted"><tspan fill="#7DD3FC" font-weight="800">nubenetes.com/project-management-methodology/</tspan> · Original Nubenetes Architecture Blueprint · DORA · DevEx · Google re:Work · SRE Toil</text>
+  <text x="1552" y="1088" text-anchor="end" class="font muted">Protect focus time, reward critical ownership, eliminate friction · Zero Vendor Lock-In</text>
+</svg>
