@@ -2,7 +2,7 @@
   "okf_version": "0.3",
   "portal": "Nubenetes V2 Visual Architecture Blueprints",
   "gallery_url": "https://nubenetes.com/blueprints/",
-  "count": 94,
+  "count": 95,
   "blueprints": [
     {
       "id": "bp-01",
@@ -2598,6 +2598,33 @@
     },
     {
       "id": "bp-93",
+      "title": "AI-Era Delivery Blueprint: Microsoft Engineering Productivity Ecosystem Across 8 SDLC Workflows and MCP Governance",
+      "anchor": "ai-era-delivery-blueprint-microsoft-engineering-productivity-ecosystem-across-8-sdlc-workflows-and-mcp-governance",
+      "home_url": "https://nubenetes.com/#ai-era-delivery-blueprint-microsoft-engineering-productivity-ecosystem-across-8-sdlc-workflows-and-mcp-governance",
+      "track_number": 7,
+      "track_title": "AI-Era Delivery, Methodologies and Engineering Roles",
+      "is_flagship_open": false,
+      "badge": "Microsoft Dev Productivity · 25+ Tools · 8 SDLC Workflows · GitHub Copilot · Foundry · Azure SRE Agent · Entra MCP Firewall",
+      "primary_svg": "/images/nubenetes_microsoft_engineering_productivity_25_ai_tools_sdlc.svg",
+      "svg_urls": [
+        "/images/nubenetes_microsoft_engineering_productivity_25_ai_tools_sdlc.svg"
+      ],
+      "svg_count": 1,
+      "deep_dive_url": "/devops/#architectural-blueprint-microsoft-ai-engineering-productivity-ecosystem-8-sdlc-workflows-validation-gates-and-agent-governance",
+      "repo_urls": [],
+      "video_urls": [],
+      "clouds": [
+        "Azure"
+      ],
+      "roles": [
+        "Kubernetes & SRE",
+        "AI & MLOps",
+        "Security & Governance"
+      ],
+      "summary": "Cut through Microsoft's overlapping AI developer tooling by mapping 25+ capabilities across 8 workflows: GitHub Copilot (App, CLI, Code Review, SDK), Coding Agents (Cloud Agent, Jira, Linear), IDEs (VS Code, Visual Studio 2026, Codespaces), Code Security..."
+    },
+    {
+      "id": "bp-94",
       "title": "Engineering Culture and Hiring Blueprint: Beyond Culture Fit — Avoiding Yes-Men Teams and the Dead Sea Effect",
       "anchor": "engineering-culture-and-hiring-blueprint-beyond-culture-fit-avoiding-yes-men-teams-and-the-dead-sea-effect",
       "home_url": "https://nubenetes.com/#engineering-culture-and-hiring-blueprint-beyond-culture-fit-avoiding-yes-men-teams-and-the-dead-sea-effect",
@@ -2624,7 +2651,7 @@
       "summary": "Hiring someone just because they feel familiar breeds echo chambers — especially in IT consulting and enterprise engineering, where \"culture fit\" often quietly translates to \"don't challenge leadership or client SOWs.\" Grounded in Lauren Rivera's Kellogg..."
     },
     {
-      "id": "bp-94",
+      "id": "bp-95",
       "title": "Engineering Leadership Blueprint: Silent Talent Attrition — Protecting Maker Flow, Autonomy and Authentic Recognition",
       "anchor": "engineering-leadership-blueprint-silent-talent-attrition-protecting-maker-flow-autonomy-and-authentic-recognition",
       "home_url": "https://nubenetes.com/#engineering-leadership-blueprint-silent-talent-attrition-protecting-maker-flow-autonomy-and-authentic-recognition",

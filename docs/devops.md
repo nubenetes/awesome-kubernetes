@@ -366,6 +366,14 @@
 
 - [Azure DevOps 🌟](https://azure.microsoft.com/en-us/products/devops)
 
+<center markdown="1">
+
+[![Microsoft Tools for Engineering Productivity — 8 AI-Era SDLC Workflows by Nubenetes](images/nubenetes_microsoft_engineering_productivity_25_ai_tools_sdlc.svg)](https://github.com/features/copilot)
+
+</center>
+
+> **Architectural Blueprint ([V2 DevOps Hub](/devops/#architectural-blueprint-microsoft-ai-engineering-productivity-ecosystem-8-sdlc-workflows-validation-gates-and-agent-governance) · [Foundry Agent Service](https://learn.microsoft.com/en-us/azure/foundry/agents/overview) · [Azure SRE Agent](https://learn.microsoft.com/en-us/azure/sre-agent/overview)):** Maps **25+ Microsoft and GitHub AI engineering productivity tools** across **8 SDLC workflows** (`GitHub Copilot`, `Coding Agents`, `IDEs`, `Code Quality and Security`, `Microsoft Foundry`, `DevOps`, `Operations`, and `Platform and MCP Guardrails`), paired with a declarative `microsoft-agentic-sdlc-guardrails.yaml` contract enforcing the golden rule: *Code faster. Check everything. Govern the agents.*
+
 ### Google Cloud Platform
 
 - [cloud.google.com: DevOps](https://cloud.google.com/devops)

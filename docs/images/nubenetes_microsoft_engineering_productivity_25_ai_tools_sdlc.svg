@@ -1,0 +1,363 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">Microsoft Tools for Engineering Productivity — 8 AI-Era SDLC Workflows</title>
+  <desc id="desc">Original dark-slate Nubenetes visual architecture blueprint mapping 25+ Microsoft and GitHub AI engineering productivity tools across 8 SDLC workflows (GitHub Copilot, Coding Agents, IDEs and Cloud Dev, Code Quality and Security, Microsoft Foundry, DevOps and CI/CD, Operations and AIOps, and Platform and MCP Guardrails) with GA and Preview indicators, anchored by the governance principle: Code faster, check everything, govern the agents.</desc>
+  <defs>
+    <style>
+      .font { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .h1 { font-size: 20.5px; font-weight: 800; fill: #F8FAFC; }
+      .sub { font-size: 11.2px; font-weight: 500; fill: #94A3B8; }
+      .band-title { font-size: 11px; font-weight: 800; letter-spacing: 0.75px; }
+      .item-title { font-size: 11.5px; font-weight: 800; fill: #F8FAFC; }
+      .item-desc { font-size: 9.7px; font-weight: 500; fill: #CBD5E1; }
+      .pill { font-size: 9.4px; font-weight: 800; letter-spacing: 0.45px; }
+      .badge-ga { font-size: 8.2px; font-weight: 900; fill: #052E16; letter-spacing: 0.3px; }
+      .badge-pre { font-size: 8.2px; font-weight: 900; fill: #422006; letter-spacing: 0.3px; }
+      .tag { font-size: 9px; font-weight: 700; letter-spacing: 0.25px; }
+      .muted { font-size: 9.5px; font-weight: 500; fill: #94A3B8; }
+      .body-sm { font-size: 9.9px; font-weight: 500; fill: #CBD5E1; }
+    </style>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1E293B"/>
+    </pattern>
+    <linearGradient id="hdr-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E1B4B"/>
+      <stop offset="50%" stop-color="#0F1B33"/>
+      <stop offset="100%" stop-color="#0C2A25"/>
+    </linearGradient>
+    <linearGradient id="card-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#131D33"/>
+      <stop offset="100%" stop-color="#0E1729"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1600" height="1120" fill="#090E1A" rx="16"/>
+  <rect width="1600" height="1120" fill="url(#dots)" rx="16" opacity="0.65"/>
+
+  <!-- ==================== HEADER BANNER (y=18..94) ==================== -->
+  <rect x="28" y="18" width="1544" height="76" rx="12" fill="url(#hdr-bg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="30" width="114" height="52" rx="10" fill="#1E1B4B" stroke="#818CF8" stroke-width="1.5"/>
+  <text x="101" y="52" text-anchor="middle" class="font" font-size="11.4" font-weight="900" fill="#C7D2FE">MSFT AI</text>
+  <text x="101" y="70" text-anchor="middle" class="font" font-size="10.2" font-weight="800" fill="#6EE7B7">25+ TOOLS</text>
+  <text x="174" y="50" class="font h1">Microsoft Tools for Engineering Productivity — 8 AI-Era SDLC Workflows</text>
+  <text x="174" y="74" class="font sub">Code to Production: GitHub Copilot · Coding Agents · IDEs · Security · Foundry · DevOps · Operations · Platform &amp; MCP Guardrails</text>
+  <rect x="1156" y="36" width="400" height="40" rx="10" fill="#132238" stroke="#34D399" stroke-width="1.4"/>
+  <text x="1356" y="60" text-anchor="middle" class="font pill" fill="#6EE7B7">CODE FASTER · CHECK EVERYTHING · GOVERN AGENTS</text>
+
+  <!-- ==================== ROW 1 (y=108..304, h=196) ==================== -->
+  <!-- 01 GITHUB COPILOT (x=28, w=764) -->
+  <rect x="28" y="108" width="764" height="196" rx="12" fill="#0D1526" stroke="#818CF8" stroke-opacity="0.65" stroke-width="1.4"/>
+  <rect x="44" y="120" width="234" height="22" rx="6" fill="#1E1B4B" stroke="#818CF8" stroke-width="1"/>
+  <text x="161" y="135" text-anchor="middle" class="font band-title" fill="#C7D2FE">01 · GITHUB COPILOT</text>
+  <text x="776" y="135" text-anchor="end" class="font tag" fill="#A5B4FC">4 CORE SURFACES</text>
+
+  <!-- 2x2 subcards (w=360, h=64, gap=12) -->
+  <rect x="44" y="152" width="360" height="64" rx="8" fill="url(#card-dark)" stroke="#334155" stroke-width="1"/>
+  <text x="58" y="173" class="font item-title">Copilot App</text>
+  <rect x="358" y="160" width="32" height="15" rx="4" fill="#34D399"/>
+  <text x="374" y="171" text-anchor="middle" class="font badge-ga">GA</text>
+  <text x="58" y="191" class="font item-desc">Agent-first desktop app for parallel agent sessions</text>
+  <text x="58" y="205" class="font muted">Orchestrate multiple repo tasks from one workspace</text>
+
+  <rect x="416" y="152" width="360" height="64" rx="8" fill="url(#card-dark)" stroke="#334155" stroke-width="1"/>
+  <text x="430" y="173" class="font item-title">Copilot CLI</text>
+  <rect x="730" y="160" width="32" height="15" rx="4" fill="#34D399"/>
+  <text x="746" y="171" text-anchor="middle" class="font badge-ga">GA</text>
+  <text x="430" y="191" class="font item-desc">Agentic coding, plan, edit &amp; test in the terminal</text>
+  <text x="430" y="205" class="font muted">Human-verified PR checkout &amp; command workflows</text>
+
+  <rect x="44" y="226" width="360" height="64" rx="8" fill="url(#card-dark)" stroke="#334155" stroke-width="1"/>
+  <text x="58" y="247" class="font item-title">Copilot Code Review</text>
+  <rect x="358" y="234" width="32" height="15" rx="4" fill="#34D399"/>
+  <text x="374" y="245" text-anchor="middle" class="font badge-ga">GA</text>
+  <text x="58" y="265" class="font item-desc">Automated AI first-pass review on every PR</text>
+  <text x="58" y="279" class="font muted">Flags bugs, smells &amp; missing tests pre-merge</text>
+
+  <rect x="416" y="226" width="360" height="64" rx="8" fill="url(#card-dark)" stroke="#334155" stroke-width="1"/>
+  <text x="430" y="247" class="font item-title">Copilot SDK</text>
+  <rect x="730" y="234" width="32" height="15" rx="4" fill="#34D399"/>
+  <text x="746" y="245" text-anchor="middle" class="font badge-ga">GA</text>
+  <text x="430" y="265" class="font item-desc">Build custom developer agents &amp; embed Copilot</text>
+  <text x="430" y="279" class="font muted">Extend internal engineering platforms with agents</text>
+
+  <!-- 02 CODING AGENTS (x=808, w=764) -->
+  <rect x="808" y="108" width="764" height="196" rx="12" fill="#0D1526" stroke="#FB923C" stroke-opacity="0.65" stroke-width="1.4"/>
+  <rect x="824" y="120" width="234" height="22" rx="6" fill="#3B1D0A" stroke="#FB923C" stroke-width="1"/>
+  <text x="941" y="135" text-anchor="middle" class="font band-title" fill="#FDBA74">02 · CODING AGENTS</text>
+  <text x="1556" y="135" text-anchor="end" class="font tag" fill="#FB923C">ASYNC ISSUE → PR</text>
+
+  <!-- 3 equal subcards (w=236, h=138, gap=12 at x=824, 1072, 1320) -->
+  <rect x="824" y="152" width="236" height="138" rx="8" fill="url(#card-dark)" stroke="#334155" stroke-width="1"/>
+  <text x="838" y="176" class="font item-title">Cloud Coding Agent</text>
+  <rect x="1014" y="163" width="32" height="15" rx="4" fill="#34D399"/>
+  <text x="1030" y="174" text-anchor="middle" class="font badge-ga">GA</text>
+  <text x="838" y="203" class="font item-desc">Assign a GitHub issue, get</text>
+  <text x="838" y="218" class="font item-desc">a draft Pull Request back.</text>
+  <text x="838" y="244" class="font muted">• Isolated sandbox runtime</text>
+  <text x="838" y="260" class="font muted">• Runs tests before handoff</text>
+  <text x="838" y="276" class="font muted">• Human review required</text>
+
+  <rect x="1072" y="152" width="236" height="138" rx="8" fill="url(#card-dark)" stroke="#334155" stroke-width="1"/>
+  <text x="1086" y="176" class="font item-title">Copilot for Jira</text>
+  <rect x="1262" y="163" width="32" height="15" rx="4" fill="#34D399"/>
+  <text x="1278" y="174" text-anchor="middle" class="font badge-ga">GA</text>
+  <text x="1086" y="203" class="font item-desc">Delegate Jira tickets straight</text>
+  <text x="1086" y="218" class="font item-desc">to autonomous coding runs.</text>
+  <text x="1086" y="244" class="font muted">• PR links back to ticket</text>
+  <text x="1086" y="260" class="font muted">• Traceable enterprise audit</text>
+  <text x="1086" y="276" class="font muted">• Respects repo rulesets</text>
+
+  <rect x="1320" y="152" width="236" height="138" rx="8" fill="url(#card-dark)" stroke="#334155" stroke-width="1"/>
+  <text x="1334" y="176" class="font item-title">Copilot for Linear</text>
+  <rect x="1510" y="163" width="32" height="15" rx="4" fill="#34D399"/>
+  <text x="1526" y="174" text-anchor="middle" class="font badge-ga">GA</text>
+  <text x="1334" y="203" class="font item-desc">Assign Linear issues directly</text>
+  <text x="1334" y="218" class="font item-desc">to trigger branch + PR flow.</text>
+  <text x="1334" y="244" class="font muted">• Bi-directional status sync</text>
+  <text x="1334" y="260" class="font muted">• Fast backlog clearance</text>
+  <text x="1334" y="276" class="font muted">• Scoped task permissions</text>
+
+  <!-- ==================== ROW 2 (y=316..512, h=196) ==================== -->
+  <!-- 03 IDES & CLOUD DEV (x=28, w=764) -->
+  <rect x="28" y="316" width="764" height="196" rx="12" fill="#0D1526" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1.4"/>
+  <rect x="44" y="328" width="256" height="22" rx="6" fill="#0F2544" stroke="#38BDF8" stroke-width="1"/>
+  <text x="172" y="343" text-anchor="middle" class="font band-title" fill="#7DD3FC">03 · IDES &amp; CLOUD DEV</text>
+  <text x="776" y="343" text-anchor="end" class="font tag" fill="#38BDF8">INTERACTIVE CODING</text>
+
+  <rect x="44" y="360" width="236" height="138" rx="8" fill="url(#card-dark)" stroke="#334155" stroke-width="1"/>
+  <text x="58" y="384" class="font item-title">VS Code</text>
+  <rect x="234" y="371" width="32" height="15" rx="4" fill="#34D399"/>
+  <text x="250" y="382" text-anchor="middle" class="font badge-ga">GA</text>
+  <text x="58" y="411" class="font item-desc">Agent mode + native MCP</text>
+  <text x="58" y="426" class="font item-desc">tool ecosystem &amp; extensions.</text>
+  <text x="58" y="452" class="font muted">• Cross-platform &amp; free tier</text>
+  <text x="58" y="468" class="font muted">• Multi-file workspace edits</text>
+  <text x="58" y="484" class="font muted">• Custom instructions &amp; skills</text>
+
+  <rect x="292" y="360" width="236" height="138" rx="8" fill="url(#card-dark)" stroke="#334155" stroke-width="1"/>
+  <text x="306" y="384" class="font item-title">Visual Studio 2026</text>
+  <rect x="482" y="371" width="32" height="15" rx="4" fill="#34D399"/>
+  <text x="498" y="382" text-anchor="middle" class="font badge-ga">GA</text>
+  <text x="306" y="411" class="font item-desc">AI-native enterprise IDE for</text>
+  <text x="306" y="426" class="font item-desc">.NET, C++ &amp; full-stack teams.</text>
+  <text x="306" y="452" class="font muted">• Copilot debug + profiling</text>
+  <text x="306" y="468" class="font muted">• Deep solution diagnostics</text>
+  <text x="306" y="484" class="font muted">• Enterprise refactor flows</text>
+
+  <rect x="540" y="360" width="236" height="138" rx="8" fill="url(#card-dark)" stroke="#334155" stroke-width="1"/>
+  <text x="554" y="384" class="font item-title">GitHub Codespaces</text>
+  <rect x="730" y="371" width="32" height="15" rx="4" fill="#34D399"/>
+  <text x="746" y="382" text-anchor="middle" class="font badge-ga">GA</text>
+  <text x="554" y="411" class="font item-desc">Ephemeral cloud dev boxes</text>
+  <text x="554" y="426" class="font item-desc">launched from any browser.</text>
+  <text x="554" y="452" class="font muted">• Reproducible devcontainers</text>
+  <text x="554" y="468" class="font muted">• Zero local drift / onboarding</text>
+  <text x="554" y="484" class="font muted">• Instant PR preview sandboxes</text>
+
+  <!-- 04 CODE QUALITY & SECURITY (x=808, w=764) -->
+  <rect x="808" y="316" width="764" height="196" rx="12" fill="#0D1526" stroke="#FB7185" stroke-opacity="0.65" stroke-width="1.4"/>
+  <rect x="824" y="328" width="292" height="22" rx="6" fill="#2D1221" stroke="#FB7185" stroke-width="1"/>
+  <text x="970" y="343" text-anchor="middle" class="font band-title" fill="#FDA4AF">04 · CODE QUALITY &amp; SECURITY</text>
+  <text x="1556" y="343" text-anchor="end" class="font tag" fill="#FB7185">CHECK EVERYTHING</text>
+
+  <rect x="824" y="360" width="236" height="138" rx="8" fill="url(#card-dark)" stroke="#334155" stroke-width="1"/>
+  <text x="838" y="384" class="font item-title">Copilot Autofix</text>
+  <rect x="1014" y="371" width="32" height="15" rx="4" fill="#34D399"/>
+  <text x="1030" y="382" text-anchor="middle" class="font badge-ga">GA</text>
+  <text x="838" y="411" class="font item-desc">Remediates code-scanning</text>
+  <text x="838" y="426" class="font item-desc">alerts with secure patches.</text>
+  <text x="838" y="452" class="font muted">• Catches SQLi, XSS, auth bugs</text>
+  <text x="838" y="468" class="font muted">• Inline PR fix suggestions</text>
+  <text x="838" y="484" class="font muted">• Validates AI-written diffs</text>
+
+  <rect x="1072" y="360" width="236" height="138" rx="8" fill="url(#card-dark)" stroke="#334155" stroke-width="1"/>
+  <text x="1086" y="384" class="font item-title">Secret Protection</text>
+  <rect x="1262" y="371" width="32" height="15" rx="4" fill="#34D399"/>
+  <text x="1278" y="382" text-anchor="middle" class="font badge-ga">GA</text>
+  <text x="1086" y="411" class="font item-desc">Blocks leaked API keys &amp;</text>
+  <text x="1086" y="426" class="font item-desc">tokens on git push.</text>
+  <text x="1086" y="452" class="font muted">• Full git history scanning</text>
+  <text x="1086" y="468" class="font muted">• Partner validity alerts</text>
+  <text x="1086" y="484" class="font muted">• Zero-credential repo hygiene</text>
+
+  <rect x="1320" y="360" width="236" height="138" rx="8" fill="url(#card-dark)" stroke="#334155" stroke-width="1"/>
+  <text x="1334" y="384" class="font item-title">Dependabot</text>
+  <rect x="1510" y="371" width="32" height="15" rx="4" fill="#34D399"/>
+  <text x="1526" y="382" text-anchor="middle" class="font badge-ga">GA</text>
+  <text x="1334" y="411" class="font item-desc">Automated dependency</text>
+  <text x="1334" y="426" class="font item-desc">updates &amp; CVE patching.</text>
+  <text x="1334" y="452" class="font muted">• Auto-opens version PRs</text>
+  <text x="1334" y="468" class="font muted">• Supply-chain SBOM alerts</text>
+  <text x="1334" y="484" class="font muted">• Pairs with CI gate rulesets</text>
+
+  <!-- ==================== ROW 3 (y=524..720, h=196) ==================== -->
+  <!-- 05 MICROSOFT FOUNDRY (x=28, w=764) -->
+  <rect x="28" y="524" width="764" height="196" rx="12" fill="#0D1526" stroke="#34D399" stroke-opacity="0.65" stroke-width="1.4"/>
+  <rect x="44" y="536" width="256" height="22" rx="6" fill="#064E3B" stroke="#34D399" stroke-width="1"/>
+  <text x="172" y="551" text-anchor="middle" class="font band-title" fill="#6EE7B7">05 · MICROSOFT FOUNDRY</text>
+  <text x="776" y="551" text-anchor="end" class="font tag" fill="#34D399">BUILD &amp; EVAL AGENTS</text>
+
+  <rect x="44" y="568" width="236" height="138" rx="8" fill="url(#card-dark)" stroke="#334155" stroke-width="1"/>
+  <text x="58" y="592" class="font item-title">Agent Service</text>
+  <rect x="234" y="579" width="32" height="15" rx="4" fill="#34D399"/>
+  <text x="250" y="590" text-anchor="middle" class="font badge-ga">GA</text>
+  <text x="58" y="619" class="font item-desc">Build, host &amp; scale Prompt</text>
+  <text x="58" y="634" class="font item-desc">and Hosted AI agents.</text>
+  <text x="58" y="660" class="font muted">• Tools, memory &amp; tracing</text>
+  <text x="58" y="676" class="font muted">• Entra agent identities</text>
+  <text x="58" y="692" class="font muted">• Optional AKS hosting</text>
+
+  <rect x="292" y="568" width="236" height="138" rx="8" fill="url(#card-dark)" stroke="#334155" stroke-width="1"/>
+  <text x="306" y="592" class="font item-title">Evaluations</text>
+  <rect x="482" y="579" width="32" height="15" rx="4" fill="#34D399"/>
+  <text x="498" y="590" text-anchor="middle" class="font badge-ga">GA</text>
+  <text x="306" y="619" class="font item-desc">Multi-turn quality, groundedness</text>
+  <text x="306" y="634" class="font item-desc">&amp; safety agent benchmarks.</text>
+  <text x="306" y="660" class="font muted">• Test before every release</text>
+  <text x="306" y="676" class="font muted">• Catch hallucination drift</text>
+  <text x="306" y="692" class="font muted">• CI-automatable scorecards</text>
+
+  <rect x="540" y="568" width="236" height="138" rx="8" fill="url(#card-dark)" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="554" y="592" class="font item-title">Agent Optimizer</text>
+  <rect x="708" y="579" width="54" height="15" rx="4" fill="#FBBF24"/>
+  <text x="735" y="590" text-anchor="middle" class="font badge-pre">PREVIEW</text>
+  <text x="554" y="619" class="font item-desc">Tunes prompts &amp; configs</text>
+  <text x="554" y="634" class="font item-desc">from evaluation results.</text>
+  <text x="554" y="660" class="font muted">• Closed-loop improvement</text>
+  <text x="554" y="676" class="font muted">• Announced Ignite 2026</text>
+  <text x="554" y="692" class="font muted">• Requires golden eval sets</text>
+
+  <!-- 06 DEVOPS & CI/CD (x=808, w=764) -->
+  <rect x="808" y="524" width="764" height="196" rx="12" fill="#0D1526" stroke="#F59E0B" stroke-opacity="0.65" stroke-width="1.4"/>
+  <rect x="824" y="536" width="234" height="22" rx="6" fill="#2A1D0C" stroke="#F59E0B" stroke-width="1"/>
+  <text x="941" y="551" text-anchor="middle" class="font band-title" fill="#FDE68A">06 · DEVOPS &amp; CI/CD</text>
+  <text x="1556" y="551" text-anchor="end" class="font tag" fill="#F59E0B">SHIP TO CLOUD</text>
+
+  <rect x="824" y="568" width="236" height="138" rx="8" fill="url(#card-dark)" stroke="#334155" stroke-width="1"/>
+  <text x="838" y="592" class="font item-title">GitHub Actions</text>
+  <rect x="1014" y="579" width="32" height="15" rx="4" fill="#34D399"/>
+  <text x="1030" y="590" text-anchor="middle" class="font badge-ga">GA</text>
+  <text x="838" y="619" class="font item-desc">CI/CD automation directly</text>
+  <text x="838" y="634" class="font item-desc">inside GitHub repositories.</text>
+  <text x="838" y="660" class="font muted">• Hosted or ARC runners</text>
+  <text x="838" y="676" class="font muted">• OIDC keyless cloud auth</text>
+  <text x="838" y="692" class="font muted">• Environment approval gates</text>
+
+  <rect x="1072" y="568" width="236" height="138" rx="8" fill="url(#card-dark)" stroke="#334155" stroke-width="1"/>
+  <text x="1086" y="592" class="font item-title">Azure Pipelines</text>
+  <rect x="1262" y="579" width="32" height="15" rx="4" fill="#34D399"/>
+  <text x="1278" y="590" text-anchor="middle" class="font badge-ga">GA</text>
+  <text x="1086" y="619" class="font item-desc">Enterprise YAML build, test</text>
+  <text x="1086" y="634" class="font item-desc">&amp; multi-cloud deployments.</text>
+  <text x="1086" y="660" class="font muted">• Any language, any cloud</text>
+  <text x="1086" y="676" class="font muted">• Managed DevOps Pools</text>
+  <text x="1086" y="692" class="font muted">• ADO branch policy gates</text>
+
+  <rect x="1320" y="568" width="236" height="138" rx="8" fill="url(#card-dark)" stroke="#334155" stroke-width="1"/>
+  <text x="1334" y="592" class="font item-title">Azure Developer CLI</text>
+  <rect x="1510" y="579" width="32" height="15" rx="4" fill="#34D399"/>
+  <text x="1526" y="590" text-anchor="middle" class="font badge-ga">GA</text>
+  <text x="1334" y="619" class="font item-desc">Code-to-cloud blueprint tool</text>
+  <text x="1334" y="634" class="font item-desc">powered by <tspan class="mono" fill="#FDE68A">azd up</tspan>.</text>
+  <text x="1334" y="660" class="font muted">• Bicep / Terraform templates</text>
+  <text x="1334" y="676" class="font muted">• Repeatable app onboarding</text>
+  <text x="1334" y="692" class="font muted">• Built-in CI/CD scaffolding</text>
+
+  <!-- ==================== ROW 4 (y=732..928, h=196) ==================== -->
+  <!-- 07 OPERATIONS & AIOPS (x=28, w=764) -->
+  <rect x="28" y="732" width="764" height="196" rx="12" fill="#0D1526" stroke="#2DD4BF" stroke-opacity="0.65" stroke-width="1.4"/>
+  <rect x="44" y="744" width="268" height="22" rx="6" fill="#0C2A25" stroke="#2DD4BF" stroke-width="1"/>
+  <text x="178" y="759" text-anchor="middle" class="font band-title" fill="#5EEAD4">07 · OPERATIONS &amp; AIOPS</text>
+  <text x="776" y="759" text-anchor="end" class="font tag" fill="#2DD4BF">RUN &amp; REMEDIATE</text>
+
+  <rect x="44" y="776" width="236" height="138" rx="8" fill="url(#card-dark)" stroke="#334155" stroke-width="1"/>
+  <text x="58" y="800" class="font item-title">Azure SRE Agent</text>
+  <rect x="234" y="787" width="32" height="15" rx="4" fill="#34D399"/>
+  <text x="250" y="798" text-anchor="middle" class="font badge-ga">GA</text>
+  <text x="58" y="827" class="font item-desc">24/7 incident investigation</text>
+  <text x="58" y="842" class="font item-desc">&amp; human-approved fixes.</text>
+  <text x="58" y="868" class="font muted">• allow / ask / deny policies</text>
+  <text x="58" y="884" class="font muted">• Retained operational memory</text>
+  <text x="58" y="900" class="font muted">• Cuts MTTR without blind writes</text>
+
+  <rect x="292" y="776" width="236" height="138" rx="8" fill="url(#card-dark)" stroke="#334155" stroke-width="1"/>
+  <text x="306" y="800" class="font item-title">Health Models</text>
+  <rect x="482" y="787" width="32" height="15" rx="4" fill="#34D399"/>
+  <text x="498" y="798" text-anchor="middle" class="font badge-ga">GA</text>
+  <text x="306" y="827" class="font item-desc">Azure Monitor workload</text>
+  <text x="306" y="842" class="font item-desc">topology &amp; health graphs.</text>
+  <text x="306" y="868" class="font muted">• Dependency-aware alerts</text>
+  <text x="306" y="884" class="font muted">• Spot degradation pre-outage</text>
+  <text x="306" y="900" class="font muted">• Shared SRE blast-radius view</text>
+
+  <rect x="540" y="776" width="236" height="138" rx="8" fill="url(#card-dark)" stroke="#334155" stroke-width="1"/>
+  <text x="554" y="800" class="font item-title">Application Insights</text>
+  <rect x="730" y="787" width="32" height="15" rx="4" fill="#34D399"/>
+  <text x="746" y="798" text-anchor="middle" class="font badge-ga">GA</text>
+  <text x="554" y="827" class="font item-desc">Distributed traces, logs &amp;</text>
+  <text x="554" y="842" class="font item-desc">metrics across cloud apps.</text>
+  <text x="554" y="868" class="font muted">• OpenTelemetry-native SDKs</text>
+  <text x="554" y="884" class="font muted">• Live metrics &amp; failure maps</text>
+  <text x="554" y="900" class="font muted">• Feeds SRE Agent context</text>
+
+  <!-- 08 PLATFORM & MCP GUARDRAILS (x=808, w=764) -->
+  <rect x="808" y="732" width="764" height="196" rx="12" fill="#0D1526" stroke="#A78BFA" stroke-opacity="0.65" stroke-width="1.4"/>
+  <rect x="824" y="744" width="318" height="22" rx="6" fill="#1E1733" stroke="#A78BFA" stroke-width="1"/>
+  <text x="983" y="759" text-anchor="middle" class="font band-title" fill="#C4B5FD">08 · PLATFORM &amp; MCP GUARDRAILS</text>
+  <text x="1556" y="759" text-anchor="end" class="font tag" fill="#C4B5FD">GOVERN THE AGENTS</text>
+
+  <!-- 2x2 subcards -->
+  <rect x="824" y="776" width="360" height="64" rx="8" fill="url(#card-dark)" stroke="#334155" stroke-width="1"/>
+  <text x="838" y="797" class="font item-title">Azure DevOps MCP Server</text>
+  <rect x="1138" y="784" width="32" height="15" rx="4" fill="#34D399"/>
+  <text x="1154" y="795" text-anchor="middle" class="font badge-ga">GA</text>
+  <text x="838" y="815" class="font item-desc">Governed MCP access to Boards, Repos &amp; Pipelines</text>
+  <text x="838" y="829" class="font muted">Standardizes agent queries against enterprise ADO</text>
+
+  <rect x="1196" y="776" width="360" height="64" rx="8" fill="url(#card-dark)" stroke="#334155" stroke-width="1"/>
+  <text x="1210" y="797" class="font item-title">Microsoft Dev Box</text>
+  <rect x="1510" y="784" width="32" height="15" rx="4" fill="#34D399"/>
+  <text x="1526" y="795" text-anchor="middle" class="font badge-ga">GA</text>
+  <text x="1210" y="815" class="font item-desc">Self-service, ready-to-code managed cloud PCs</text>
+  <text x="1210" y="829" class="font muted">Pre-configured images with zero-trust endpoint policies</text>
+
+  <rect x="824" y="850" width="360" height="64" rx="8" fill="url(#card-dark)" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="838" y="871" class="font item-title">Entra MCP Firewall</text>
+  <rect x="1116" y="858" width="54" height="15" rx="4" fill="#FBBF24"/>
+  <text x="1143" y="869" text-anchor="middle" class="font badge-pre">PREVIEW</text>
+  <text x="838" y="889" class="font item-desc">Policy &amp; inspection boundary for MCP tool calls</text>
+  <text x="838" y="903" class="font muted">Blocks unauthorized tool invocation &amp; data exfiltration</text>
+
+  <rect x="1196" y="850" width="360" height="64" rx="8" fill="url(#card-dark)" stroke="#334155" stroke-width="1"/>
+  <text x="1210" y="871" class="font item-title">Enterprise MCP Server</text>
+  <rect x="1510" y="858" width="32" height="15" rx="4" fill="#34D399"/>
+  <text x="1526" y="869" text-anchor="middle" class="font badge-ga">GA</text>
+  <text x="1210" y="889" class="font item-desc">Natural-language access to Microsoft Graph data</text>
+  <text x="1210" y="903" class="font muted">Enforces delegated Microsoft Entra user permissions</text>
+
+  <!-- ==================== ROW 5: GOLDEN GOVERNANCE BALANCE RULE (y=942..1052) ==================== -->
+  <rect x="28" y="942" width="1544" height="110" rx="12" fill="#0D1526" stroke="#34D399" stroke-opacity="0.65" stroke-width="1.5"/>
+  <text x="46" y="965" class="font band-title" fill="#6EE7B7">THE GOLDEN BALANCE RULE — "CODE FASTER. CHECK EVERYTHING. GOVERN THE AGENTS."</text>
+  <text x="1554" y="965" text-anchor="end" class="font tag" fill="#FDE68A">NEVER SCALE GENERATION WITHOUT VALIDATION &amp; GOVERNANCE</text>
+
+  <rect x="44" y="978" width="492" height="60" rx="8" fill="#181734" stroke="#818CF8" stroke-width="1.1"/>
+  <text x="58" y="998" class="font item-title" fill="#C7D2FE">1. Code Faster (Generation Velocity)</text>
+  <text x="58" y="1017" class="font body-sm">Copilot App · CLI · Cloud Agents · Jira/Linear · VS Code · VS 2026</text>
+  <text x="58" y="1031" class="font muted">Speed without verification creates PR queues &amp; hidden regressions</text>
+
+  <rect x="554" y="978" width="492" height="60" rx="8" fill="#21101C" stroke="#FB7185" stroke-width="1.1"/>
+  <text x="568" y="998" class="font item-title" fill="#FDA4AF">2. Check Everything (Validation &amp; Security)</text>
+  <text x="568" y="1017" class="font body-sm">Code Review · Autofix · Secret Protection · Dependabot · Foundry Evals</text>
+  <text x="568" y="1031" class="font muted">Mandatory CI gates &amp; human runtime checks before merge/prod</text>
+
+  <rect x="1064" y="978" width="492" height="60" rx="8" fill="#0A1E1D" stroke="#34D399" stroke-width="1.1"/>
+  <text x="1078" y="998" class="font item-title" fill="#6EE7B7">3. Govern the Agents (Runtime Control)</text>
+  <text x="1078" y="1017" class="font body-sm">Entra Agent ID · Entra MCP Firewall · SRE Approval · Health Models</text>
+  <text x="1078" y="1031" class="font muted">Scoped tool permissions, policy inspection &amp; audited remediation</text>
+
+  <!-- ==================== FOOTER STRIP (y=1066..1104) ==================== -->
+  <rect x="28" y="1066" width="1544" height="36" rx="8" fill="#0B1120" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="48" y="1088" class="font muted"><tspan fill="#7DD3FC" font-weight="800">nubenetes.com/devops/</tspan> · Original Nubenetes Architecture Blueprint · 25+ Microsoft Engineering Productivity Tools Across 8 Workflows · Dec 2026</text>
+  <text x="1552" y="1088" text-anchor="end" class="font muted">Official GitHub &amp; Microsoft Learn Docs Verified · Zero Vendor Lock-In</text>
+</svg>
