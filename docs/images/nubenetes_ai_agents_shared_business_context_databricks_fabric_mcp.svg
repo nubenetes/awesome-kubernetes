@@ -1,0 +1,294 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">AI Agents Need Shared Business Context — Azure Databricks, Microsoft Fabric and MCP</title>
+  <desc id="desc">Original dark-slate Nubenetes reference architecture diagram illustrating the 4-step governed business context flow for AI agents (ChatGPT, Claude, Microsoft Foundry, custom agents) connecting over Model Context Protocol (MCP) with delegated user identity to Azure Databricks (Unity Ontology and Unity Catalog Metric Views) and Microsoft Fabric (Fabric IQ Ontology and Power BI Semantic Model), publishing KPI formulas once from Databricks to Power BI, enforcing access checks via Unity Catalog, Microsoft Entra ID, and Microsoft Purview, and reading only authorized data from ADLS Gen2 Delta tables and OneLake Shortcuts.</desc>
+  <defs>
+    <style>
+      .font { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .h1 { font-size: 21px; font-weight: 800; fill: #F8FAFC; }
+      .sub { font-size: 11.7px; font-weight: 500; fill: #94A3B8; }
+      .sec-title { font-size: 13.2px; font-weight: 800; fill: #F1F5F9; letter-spacing: 0.35px; }
+      .box-title { font-size: 13px; font-weight: 800; fill: #F8FAFC; }
+      .card-title { font-size: 12.2px; font-weight: 800; fill: #F8FAFC; }
+      .body { font-size: 10.6px; font-weight: 500; fill: #CBD5E1; }
+      .body-sm { font-size: 10.1px; font-weight: 500; fill: #CBD5E1; }
+      .muted { font-size: 9.8px; font-weight: 500; fill: #94A3B8; }
+      .pill { font-size: 9.7px; font-weight: 800; letter-spacing: 0.45px; }
+      .metric { font-size: 10.6px; font-weight: 700; }
+      .step-num { font-size: 11px; font-weight: 900; fill: #0F172A; }
+      .code { font-size: 9.9px; font-weight: 600; fill: #E2E8F0; }
+    </style>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1E293B"/>
+    </pattern>
+    <linearGradient id="hdr-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2D1525"/>
+      <stop offset="50%" stop-color="#11192E"/>
+      <stop offset="100%" stop-color="#0B2942"/>
+    </linearGradient>
+    <marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arr-rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FB7185"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F59E0B"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+    <marker id="arr-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#818CF8"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1600" height="1120" fill="#090E1A" rx="16"/>
+  <rect width="1600" height="1120" fill="url(#dots)" rx="16" opacity="0.65"/>
+
+  <!-- Header Banner (y=18..94) -->
+  <rect x="28" y="18" width="1544" height="76" rx="12" fill="url(#hdr-bg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="30" width="106" height="52" rx="10" fill="#1E1B4B" stroke="#FB7185" stroke-width="1.5"/>
+  <text x="97" y="53" text-anchor="middle" class="font" font-size="11.8" font-weight="900" fill="#FDA4AF">SEMANTIC</text>
+  <text x="97" y="71" text-anchor="middle" class="font" font-size="11" font-weight="800" fill="#7DD3FC">MCP · IQ</text>
+  <text x="166" y="51" class="font h1">AI Agents Need Shared Business Context — Azure Databricks, Microsoft Fabric &amp; MCP</text>
+  <text x="166" y="75" class="font sub">Unity Ontology &amp; Metric Views · Fabric IQ &amp; Power BI Semantic Models · Unity Catalog + Entra ID + Purview · Zero Metric Drift</text>
+  <rect x="1194" y="36" width="362" height="40" rx="10" fill="#132238" stroke="#34D399" stroke-width="1.4"/>
+  <text x="1375" y="60" text-anchor="middle" class="font pill" fill="#6EE7B7">1 FORMULA PER KPI · MCP USER AUTH · ZERO COPY</text>
+
+  <!-- ==================== LEFT MAIN TOPOLOGY PANEL (x=28..1058, y=108..1068) ==================== -->
+  <rect x="28" y="108" width="1030" height="960" rx="12" fill="#0F172A" fill-opacity="0.96" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="118" width="998" height="26" rx="6" fill="#132238"/>
+  <text x="58" y="135" class="font sec-title" fill="#BAE6FD">4-Step Governed Architecture Flow (Follow 1 → 2 → 3 → 4)</text>
+  <text x="1028" y="135" text-anchor="end" class="font muted" fill="#94A3B8">Write KPI once · Enforce caller permissions everywhere</text>
+
+  <!-- LAYER 1: AI AGENTS (y=156..260) -->
+  <rect x="44" y="156" width="998" height="104" rx="10" fill="#111C2D" stroke="#475569" stroke-width="1.5"/>
+  <rect x="60" y="146" width="234" height="20" rx="5" fill="#1E293B" stroke="#64748B" stroke-width="1.1"/>
+  <text x="177" y="160" text-anchor="middle" class="font pill" fill="#E2E8F0">AI AGENTS (EXTERNAL &amp; CUSTOM)</text>
+
+  <rect x="60" y="176" width="230" height="70" rx="8" fill="#1A2438" stroke="#64748B" stroke-width="1.2"/>
+  <text x="175" y="206" text-anchor="middle" class="font box-title" fill="#F8FAFC">ChatGPT</text>
+  <text x="175" y="226" text-anchor="middle" class="font body-sm" fill="#94A3B8">External MCP client</text>
+
+  <rect x="304" y="176" width="230" height="70" rx="8" fill="#1A2438" stroke="#64748B" stroke-width="1.2"/>
+  <text x="419" y="206" text-anchor="middle" class="font box-title" fill="#F8FAFC">Claude</text>
+  <text x="419" y="226" text-anchor="middle" class="font body-sm" fill="#94A3B8">External MCP client</text>
+
+  <rect x="548" y="176" width="230" height="70" rx="8" fill="#0E2942" stroke="#38BDF8" stroke-width="1.3"/>
+  <text x="663" y="206" text-anchor="middle" class="font box-title" fill="#E0F2FE">Microsoft Foundry</text>
+  <text x="663" y="226" text-anchor="middle" class="font body-sm" fill="#7DD3FC">Prompt &amp; Hosted Agents</text>
+
+  <rect x="792" y="176" width="230" height="70" rx="8" fill="#1B223D" stroke="#818CF8" stroke-width="1.3"/>
+  <text x="907" y="206" text-anchor="middle" class="font box-title" fill="#E0E7FF">Your Own Agent</text>
+  <text x="907" y="226" text-anchor="middle" class="font body-sm" fill="#A5B4FC">LangGraph / ADK / Custom</text>
+
+  <!-- CONNECTOR 1 (y=260..326) -->
+  <line x1="277" y1="260" x2="277" y2="322" stroke="#38BDF8" stroke-width="2.2" marker-end="url(#arr-cyan)"/>
+  <line x1="809" y1="260" x2="809" y2="322" stroke="#38BDF8" stroke-width="2.2" marker-end="url(#arr-cyan)"/>
+  <rect x="330" y="276" width="426" height="34" rx="17" fill="#0E2942" stroke="#38BDF8" stroke-width="1.3"/>
+  <circle cx="354" cy="293" r="11" fill="#38BDF8"/>
+  <text x="354" y="297" text-anchor="middle" class="font step-num">1</text>
+  <text x="556" y="297" text-anchor="middle" class="font metric" fill="#E0F2FE">MCP + Delegated User Identity (Caller Permissions)</text>
+
+  <!-- LAYER 2: SHARED BUSINESS CONTEXT & SEMANTIC LAYER (y=326..602) -->
+  <!-- Azure Databricks Box -->
+  <rect x="44" y="326" width="466" height="276" rx="11" fill="#26131C" stroke="#FB7185" stroke-width="1.8"/>
+  <rect x="44" y="326" width="466" height="44" rx="11" fill="#3B1524"/>
+  <rect x="44" y="354" width="466" height="16" fill="#3B1524"/>
+  <line x1="44" y1="370" x2="510" y2="370" stroke="#FB7185" stroke-width="1.2"/>
+  <text x="64" y="354" class="font" font-size="14.5" font-weight="800" fill="#FFE4E6">Azure Databricks</text>
+  <rect x="348" y="338" width="146" height="20" rx="5" fill="#BE123C"/>
+  <text x="421" y="352" text-anchor="middle" class="font pill" fill="#FFFFFF">UNITY SEMANTICS</text>
+
+  <!-- Inner A: Unity Ontology -->
+  <rect x="60" y="384" width="434" height="94" rx="9" fill="#1E0F17" stroke="#FB7185" stroke-width="1.2"/>
+  <text x="78" y="410" class="font box-title" fill="#FFE4E6">Unity Ontology</text>
+  <text x="78" y="430" class="font body" fill="#FECDD3">Canonical business terms, definitions &amp; glossary</text>
+  <text x="78" y="449" class="font body-sm" fill="#94A3B8">Readable by external agents over MCP with</text>
+  <text x="78" y="465" class="font body-sm" fill="#94A3B8">the caller's exact Unity Catalog permissions</text>
+
+  <!-- Inner B: Metric Views -->
+  <rect x="60" y="492" width="434" height="94" rx="9" fill="#1E0F17" stroke="#FDA4AF" stroke-width="1.4"/>
+  <text x="78" y="518" class="font box-title" fill="#FFE4E6">Unity Catalog Metric Views</text>
+  <text x="78" y="538" class="font body" fill="#FDE68A">One canonical KPI formula — authored once</text>
+  <text x="78" y="557" class="font body-sm" fill="#94A3B8">SQL / YAML metric specs eliminating duplicate</text>
+  <text x="78" y="573" class="font body-sm" fill="#94A3B8">calculations across dashboards &amp; AI agents</text>
+
+  <!-- CONNECTOR 2: PUBLISH ARROW (horizontal between Metric Views & Semantic Model) -->
+  <line x1="494" y1="539" x2="588" y2="539" stroke="#F59E0B" stroke-width="2.6" marker-end="url(#arr-amber)"/>
+  <rect x="513" y="497" width="60" height="36" rx="8" fill="#3B270F" stroke="#F59E0B" stroke-width="1.3"/>
+  <circle cx="543" cy="509" r="9.5" fill="#F59E0B"/>
+  <text x="543" y="513" text-anchor="middle" class="font step-num" font-size="10">2</text>
+  <text x="543" y="528" text-anchor="middle" class="font pill" fill="#FDE68A" font-size="8.6">PUBLISH</text>
+
+  <!-- Microsoft Fabric Box -->
+  <rect x="576" y="326" width="466" height="276" rx="11" fill="#0B2235" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="576" y="326" width="466" height="44" rx="11" fill="#0E3454"/>
+  <rect x="576" y="354" width="466" height="16" fill="#0E3454"/>
+  <line x1="576" y1="370" x2="1042" y2="370" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="596" y="354" class="font" font-size="14.5" font-weight="800" fill="#E0F2FE">Microsoft Fabric</text>
+  <rect x="880" y="338" width="146" height="20" rx="5" fill="#0284C7"/>
+  <text x="953" y="352" text-anchor="middle" class="font pill" fill="#FFFFFF">FABRIC IQ &amp; BI</text>
+
+  <!-- Inner A: Fabric IQ Ontology -->
+  <rect x="592" y="384" width="434" height="94" rx="9" fill="#0B1929" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="610" y="410" class="font box-title" fill="#E0F2FE">Fabric IQ Ontology</text>
+  <text x="610" y="430" class="font body" fill="#BAE6FD">Business entities, relationships &amp; operating rules</text>
+  <text x="610" y="449" class="font body-sm" fill="#94A3B8">Shared semantic vocabulary mirroring your</text>
+  <text x="610" y="465" class="font body-sm" fill="#94A3B8">domain model for Microsoft &amp; custom agents</text>
+
+  <!-- Inner B: Semantic Model (Power BI) -->
+  <rect x="592" y="492" width="434" height="94" rx="9" fill="#0B1929" stroke="#7DD3FC" stroke-width="1.4"/>
+  <text x="610" y="518" class="font box-title" fill="#E0F2FE">Semantic Model (Power BI)</text>
+  <text x="610" y="538" class="font body" fill="#6EE7B7">Published from Unity Metric Views / Direct Lake</text>
+  <text x="610" y="557" class="font body-sm" fill="#94A3B8">One governed KPI truth consumed identically</text>
+  <text x="610" y="573" class="font body-sm" fill="#94A3B8">by executive Power BI reports &amp; AI agents</text>
+
+  <!-- CONNECTOR 3 (y=602..668) -->
+  <line x1="277" y1="602" x2="277" y2="664" stroke="#34D399" stroke-width="2.2" marker-end="url(#arr-green)"/>
+  <line x1="809" y1="602" x2="809" y2="664" stroke="#34D399" stroke-width="2.2" marker-end="url(#arr-green)"/>
+  <rect x="298" y="618" width="490" height="34" rx="17" fill="#0B2922" stroke="#34D399" stroke-width="1.3"/>
+  <circle cx="322" cy="635" r="11" fill="#34D399"/>
+  <text x="322" y="639" text-anchor="middle" class="font step-num">3</text>
+  <text x="556" y="639" text-anchor="middle" class="font metric" fill="#D1FAE5">Access Check (RBAC · Row Filters · Column Masks · Sensitivity Labels)</text>
+
+  <!-- LAYER 3: UNIFIED GOVERNANCE (y=668..832) -->
+  <rect x="44" y="668" width="998" height="164" rx="10" fill="#0B2420" stroke="#34D399" stroke-width="1.7"/>
+  <rect x="60" y="658" width="256" height="20" rx="5" fill="#064E3B" stroke="#34D399" stroke-width="1.1"/>
+  <text x="188" y="672" text-anchor="middle" class="font pill" fill="#D1FAE5">UNIFIED GOVERNANCE CONTROL PLANE</text>
+
+  <rect x="60" y="688" width="312" height="128" rx="9" fill="#0F332B" stroke="#FB7185" stroke-width="1.3"/>
+  <text x="76" y="716" class="font box-title" fill="#FFE4E6">Unity Catalog</text>
+  <text x="76" y="736" class="font body-sm">• SQL &amp; catalog-level RBAC grants</text>
+  <text x="76" y="754" class="font body-sm">• Row filters &amp; dynamic column masks</text>
+  <text x="76" y="772" class="font body-sm">• End-to-end column lineage &amp; audit</text>
+  <rect x="76" y="786" width="280" height="19" rx="4" fill="#2A121C"/>
+  <text x="84" y="799" class="mono code" fill="#FECDD3">Enforced before Delta table read</text>
+
+  <rect x="387" y="688" width="312" height="128" rx="9" fill="#0F332B" stroke="#38BDF8" stroke-width="1.3"/>
+  <text x="403" y="716" class="font box-title" fill="#E0F2FE">Microsoft Entra ID</text>
+  <text x="403" y="736" class="font body-sm">• Delegated user identity (OAuth2 OBO)</text>
+  <text x="403" y="754" class="font body-sm">• SSO &amp; group claims across MCP tools</text>
+  <text x="403" y="772" class="font body-sm">• Eliminates shared superuser keys</text>
+  <rect x="403" y="786" width="280" height="19" rx="4" fill="#0E2942"/>
+  <text x="411" y="799" class="mono code" fill="#BAE6FD">Same user sees Finance vs. Sales</text>
+
+  <rect x="714" y="688" width="312" height="128" rx="9" fill="#0F332B" stroke="#818CF8" stroke-width="1.3"/>
+  <text x="730" y="716" class="font box-title" fill="#E0E7FF">Microsoft Purview</text>
+  <text x="730" y="736" class="font body-sm">• Sensitivity labels &amp; PII classification</text>
+  <text x="730" y="754" class="font body-sm">• Data loss prevention (DLP) policies</text>
+  <text x="730" y="772" class="font body-sm">• Unified compliance &amp; estate catalog</text>
+  <rect x="730" y="786" width="280" height="19" rx="4" fill="#23244D"/>
+  <text x="738" y="799" class="mono code" fill="#C7D2FE">Consistent labels across Fabric &amp; BI</text>
+
+  <!-- CONNECTOR 4 (y=832..898) -->
+  <line x1="277" y1="832" x2="277" y2="894" stroke="#818CF8" stroke-width="2.2" marker-end="url(#arr-indigo)"/>
+  <line x1="809" y1="832" x2="809" y2="894" stroke="#818CF8" stroke-width="2.2" marker-end="url(#arr-indigo)"/>
+  <rect x="330" y="848" width="426" height="34" rx="17" fill="#1E1B4B" stroke="#818CF8" stroke-width="1.3"/>
+  <circle cx="354" cy="865" r="11" fill="#818CF8"/>
+  <text x="354" y="869" text-anchor="middle" class="font step-num">4</text>
+  <text x="556" y="869" text-anchor="middle" class="font metric" fill="#E0E7FF">Authorized Data Only (Zero-Copy Shortcuts)</text>
+
+  <!-- LAYER 4: DATA / LAKEHOUSE (y=898..1050) -->
+  <rect x="44" y="898" width="998" height="152" rx="10" fill="#111C2D" stroke="#475569" stroke-width="1.5"/>
+  <rect x="60" y="888" width="224" height="20" rx="5" fill="#1E293B" stroke="#64748B" stroke-width="1.1"/>
+  <text x="172" y="902" text-anchor="middle" class="font pill" fill="#E2E8F0">GOVERNED DATA &amp; LAKEHOUSE</text>
+
+  <rect x="60" y="918" width="454" height="114" rx="9" fill="#0E2942" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="80" y="948" class="font box-title" fill="#E0F2FE">ADLS Gen2 · Delta Lake Tables</text>
+  <text x="80" y="970" class="font body">Open Parquet + Delta transaction log (ACID)</text>
+  <text x="80" y="990" class="font body-sm" fill="#94A3B8">Azure Data Lake Storage Gen2 (Hierarchical Namespace)</text>
+  <text x="80" y="1012" class="mono code" fill="#7DD3FC">Gold / Silver curated tables · Private Endpoints</text>
+
+  <!-- Zero-copy Shortcut Bridge -->
+  <line x1="516" y1="975" x2="570" y2="975" stroke="#818CF8" stroke-width="2.2" marker-start="url(#arr-indigo)" marker-end="url(#arr-indigo)"/>
+  <text x="543" y="964" text-anchor="middle" class="font pill" fill="#C7D2FE" font-size="8.2">SHORTCUT</text>
+  <text x="543" y="992" text-anchor="middle" class="font muted" fill="#A5B4FC" font-size="8.2">0-copy</text>
+
+  <rect x="572" y="918" width="454" height="114" rx="9" fill="#0B2A38" stroke="#2DD4BF" stroke-width="1.4"/>
+  <text x="592" y="948" class="font box-title" fill="#CCFBF1">Microsoft Fabric OneLake</text>
+  <text x="592" y="970" class="font body">Unified SaaS lake + OneLake Shortcuts (zero ETL copy)</text>
+  <text x="592" y="990" class="font body-sm" fill="#94A3B8">Direct Lake reads Delta/Parquet without import refresh</text>
+  <text x="592" y="1012" class="mono code" fill="#5EEAD4">Single physical copy · No double-storage bill</text>
+
+  <!-- ==================== RIGHT COMPANION PANEL (x=1074..1572, y=108..1068) ==================== -->
+  <rect x="1074" y="108" width="498" height="960" rx="12" fill="#0F172A" fill-opacity="0.96" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="1090" y="118" width="466" height="26" rx="6" fill="#132238"/>
+  <text x="1104" y="135" class="font sec-title" fill="#BAE6FD">Why It Matters &amp; Day-1 Playbook</text>
+
+  <!-- Card A: The Metric Drift Problem -->
+  <rect x="1090" y="156" width="466" height="256" rx="10" fill="#26131C" stroke="#F43F5E" stroke-width="1.5"/>
+  <rect x="1106" y="170" width="152" height="19" rx="5" fill="#E11D48"/>
+  <text x="1182" y="183" text-anchor="middle" class="font pill" fill="#FFFFFF">THE METRIC DRIFT TRAP</text>
+  <text x="1106" y="210" class="font box-title" fill="#FFE4E6">"How many active customers?"</text>
+
+  <rect x="1106" y="226" width="434" height="44" rx="7" fill="#3B1221" stroke="#FB7185" stroke-width="1"/>
+  <text x="1120" y="245" class="font card-title" fill="#FDE68A">Finance Table</text>
+  <text x="1526" y="245" text-anchor="end" class="mono metric" fill="#FDA4AF">14,210</text>
+  <text x="1120" y="262" class="font body-sm">Billed &gt; €0 in last 30 days (paid invoice)</text>
+
+  <rect x="1106" y="278" width="434" height="44" rx="7" fill="#3B1221" stroke="#FB7185" stroke-width="1"/>
+  <text x="1120" y="297" class="font card-title" fill="#7DD3FC">Sales CRM Table</text>
+  <text x="1526" y="297" text-anchor="end" class="mono metric" fill="#7DD3FC">18,940</text>
+  <text x="1120" y="314" class="font body-sm">Any login or open trial in last 90 days</text>
+
+  <rect x="1106" y="334" width="434" height="62" rx="7" fill="#190E16" stroke="#F43F5E" stroke-width="1.2"/>
+  <text x="1120" y="355" class="font metric" fill="#FFE4E6">Without a Governed Semantic Layer:</text>
+  <text x="1120" y="373" class="font body-sm">AI agents connected to both tables silently pick</text>
+  <text x="1120" y="388" class="font body-sm">one formula — without telling you which one.</text>
+
+  <!-- Card B: Day-1 Top 10 KPI Playbook -->
+  <rect x="1090" y="428" width="466" height="328" rx="10" fill="#0B2420" stroke="#34D399" stroke-width="1.6"/>
+  <rect x="1106" y="442" width="166" height="19" rx="5" fill="#059669"/>
+  <text x="1189" y="455" text-anchor="middle" class="font pill" fill="#FFFFFF">DAY-1 RECOMMENDATION</text>
+  <text x="1106" y="482" class="font box-title" fill="#D1FAE5">Start With Your Top 10 KPIs</text>
+  <text x="1106" y="500" class="font body-sm" fill="#A7F3D0">Before connecting a single AI agent to production data:</text>
+
+  <rect x="1106" y="514" width="434" height="40" rx="7" fill="#0F332B"/>
+  <text x="1120" y="531" class="font card-title" fill="#6EE7B7">1. Pick the 10 Most Used KPIs</text>
+  <text x="1120" y="546" class="font body-sm">ARR, active customers, churn, gross margin, SLA…</text>
+
+  <rect x="1106" y="560" width="434" height="40" rx="7" fill="#0F332B"/>
+  <text x="1120" y="577" class="font card-title" fill="#6EE7B7">2. Assign 1 Named Owner per KPI</text>
+  <text x="1120" y="592" class="font body-sm">One accountable leader (Finance, RevOps, Product)</text>
+
+  <rect x="1106" y="606" width="434" height="40" rx="7" fill="#0F332B"/>
+  <text x="1120" y="623" class="font card-title" fill="#6EE7B7">3. Write 1 Canonical Definition</text>
+  <text x="1120" y="638" class="font body-sm">SQL/YAML formula versioned in Git + Unity / Fabric IQ</text>
+
+  <rect x="1106" y="652" width="434" height="40" rx="7" fill="#0F332B"/>
+  <text x="1120" y="669" class="font card-title" fill="#6EE7B7">4. CI-Test &amp; Publish Once</text>
+  <text x="1120" y="684" class="font body-sm">Validate golden periods; publish to Power BI + MCP</text>
+
+  <rect x="1106" y="698" width="434" height="44" rx="7" fill="#0C3F34" stroke="#34D399" stroke-width="1"/>
+  <text x="1120" y="717" class="font card-title" fill="#FDE68A">5. Enforce Delegated User Identity</text>
+  <text x="1120" y="733" class="font body-sm">Never place a shared superuser SPN behind MCP</text>
+
+  <!-- Card C: Multi-Cloud & Open-Source Parity -->
+  <rect x="1090" y="772" width="466" height="278" rx="10" fill="#181933" stroke="#818CF8" stroke-width="1.5"/>
+  <rect x="1106" y="786" width="166" height="19" rx="5" fill="#4F46E5"/>
+  <text x="1189" y="799" text-anchor="middle" class="font pill" fill="#FFFFFF">OPEN-SOURCE PARITY</text>
+  <text x="1106" y="826" class="font box-title" fill="#E0E7FF">Multi-Cloud &amp; Git-Native Equivalents</text>
+
+  <rect x="1106" y="842" width="434" height="58" rx="7" fill="#23244D"/>
+  <text x="1120" y="862" class="font card-title" fill="#7DD3FC">Azure Stack (Featured)</text>
+  <text x="1120" y="880" class="font body-sm">Databricks Unity Ontology + Metric Views · Fabric IQ</text>
+  <text x="1120" y="894" class="font body-sm">Power BI Semantic Model · Purview · Entra ID</text>
+
+  <rect x="1106" y="908" width="434" height="58" rx="7" fill="#23244D"/>
+  <text x="1120" y="928" class="font card-title" fill="#FDE68A">Vendor-Neutral Semantic Layer</text>
+  <text x="1120" y="946" class="font body-sm">dbt Semantic Layer (MetricFlow) + Iceberg / Delta</text>
+  <text x="1120" y="960" class="font body-sm">Exposed via OAuth2-authenticated MCP servers</text>
+
+  <rect x="1106" y="974" width="434" height="58" rx="7" fill="#23244D"/>
+  <text x="1120" y="994" class="font card-title" fill="#6EE7B7">Git-Native Knowledge Format (OKF)</text>
+  <text x="1120" y="1012" class="font body-sm">Markdown + YAML frontmatter KPI specs &amp; trust</text>
+  <text x="1120" y="1026" class="font body-sm">metadata (owner, provenance, freshness) in Git</text>
+
+  <!-- Footer Strip (y=1078..1106) -->
+  <rect x="28" y="1078" width="1544" height="28" rx="7" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="46" y="1096" class="font muted" fill="#94A3B8">Nubenetes Visual Architecture Blueprint · <tspan fill="#7DD3FC" font-weight="700">nubenetes.com/ai-rag-okf/</tspan></text>
+  <text x="1554" y="1096" text-anchor="end" class="font muted" fill="#94A3B8">Governed Semantic Layer &amp; MCP Business Context · Official Microsoft &amp; Databricks Documentation · Zero Static Keys</text>
+</svg>

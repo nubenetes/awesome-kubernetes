@@ -15,7 +15,7 @@ search:
 # AI Knowledge and Retrieval: RAG, OKF, GraphRAG and Agent Memory
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">AI</span><span class="v2-intel-chip"><strong>63</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>63</strong> Fresh (2025–2026)</span><span class="v2-intel-chip v2-intel-chip--cncf"><strong>1</strong> CNCF</span><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-permission-aware-enterprise-rag-foundry-iq">📐 2 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 63 Links ↓</a><a class="v2-intel-v1" href="/v1/ai-rag-okf/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">AI</span><span class="v2-intel-chip"><strong>63</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>63</strong> Fresh (2025–2026)</span><span class="v2-intel-chip v2-intel-chip--cncf"><strong>1</strong> CNCF</span><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-permission-aware-enterprise-rag-foundry-iq">📐 3 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 63 Links ↓</a><a class="v2-intel-v1" href="/v1/ai-rag-okf/">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="https://www.youtube.com/playlist?list=PLb6TCKk2t0DE">2026 AI Knowledge Stack: RAG &amp; OKF</a> · <a href="https://www.youtube.com/playlist?list=PLE9XanQNEMZs">AI Graph Architecture &amp; GraphRAG</a> · <a href="https://www.youtube.com/playlist?list=PLIHPlQVunY48">Microsoft Foundry Architecture</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
@@ -153,6 +153,75 @@ jobs:
 </center>
 
 *Official References &amp; Cross-Linked Hubs: **[Amazon Bedrock Knowledge Bases](https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base.html)** · **[Bedrock Guardrails](https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails.html)** · **[Knowledge Base Evaluations](https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base-eval.html)** · **[OpenSearch Serverless Vector Engine](https://docs.aws.amazon.com/opensearch-service/latest/developerguide/serverless-vector-search.html)** · **[GitHub Reviewing Deployments](https://docs.github.com/en/actions/managing-workflow-runs-and-deployments/managing-deployments/reviewing-deployments)** · [Amazon Web Services](aws.md) · [AI Agents and MCP](ai-agents-mcp.md) · [Terraform and IaC](terraform.md) · [Zero Trust Security](zero-trust-security.md).*
+
+## Architectural Blueprint: Shared Business Context for AI Agents on Azure Databricks and Microsoft Fabric (MCP, Unity Ontology, Metric Views and Fabric IQ)
+
+!!! info "Stop AI Agents From Guessing KPIs: One Written Definition, One Formula, Delegated User Permissions"
+    Ask *"How many active customers do we have?"* — Finance has one definition (`paid invoice in last 30 days`) and Sales has another (`active login or trial in last 90 days`). Connect an AI agent directly to both tables without a governed semantic layer and **the agent silently picks one without telling you**. Two Azure capabilities solve this end to end: **[Azure Databricks Unity Ontology and Metric Views](https://learn.microsoft.com/en-us/azure/databricks/uc-semantics/metric-views/)** (readable by external agents over **[MCP](https://learn.microsoft.com/en-us/azure/databricks/agents/mcp-tools/)** with caller permissions, and publishable straight into **[Power BI Semantic Models](https://learn.microsoft.com/en-us/power-bi/connect-data/service-datasets-understand)**) alongside **[Microsoft Fabric IQ Ontology](https://learn.microsoft.com/en-us/fabric/iq/ontology/overview)** for business entities and rules. **Start with your 10 most used KPIs — one named owner and one written definition each — before connecting any agent.**
+
+### The 4-Step Governed Business Context Flow (`1 → 2 → 3 → 4`)
+
+| Step | Architectural Boundary | Components and Protocols | Risk Eliminated |
+| :--- | :--- | :--- | :--- |
+| **1. Connect via MCP** | External &amp; custom agents (`ChatGPT`, `Claude`, `Microsoft Foundry`, custom) → semantic layer | **[Model Context Protocol (`MCP`)](https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro)** + **[Databricks MCP Tools](https://learn.microsoft.com/en-us/azure/databricks/agents/mcp-tools/)** carrying delegated **[Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/fundamentals/what-is-entra)** user identity | Eliminates ad-hoc raw SQL scraping and shared over-privileged service keys |
+| **2. Publish Once** | Write KPI formula once in **Unity Catalog Metric Views** → publish to **Power BI Semantic Model** | **[Unity Catalog Metric Views](https://learn.microsoft.com/en-us/azure/databricks/uc-semantics/metric-views/)** + **[Fabric IQ Ontology](https://learn.microsoft.com/en-us/fabric/iq/ontology/overview)** + **[Power BI Semantic Models](https://learn.microsoft.com/en-us/power-bi/connect-data/service-datasets-understand)** | Prevents divergent SQL vs. DAX KPI definitions across dashboards and AI agents |
+| **3. Access Check** | Unified identity, RBAC, row/column policies, and sensitivity classification | **[Unity Catalog](https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/)** ([row filters and masks](https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/filters-and-masks/)) + **[Entra ID](https://learn.microsoft.com/en-us/entra/fundamentals/what-is-entra)** + **[Microsoft Purview](https://learn.microsoft.com/en-us/purview/purview)** | Blocks unauthorized Finance/HR/region rows **before** any token reaches the LLM |
+| **4. Authorized Data Only** | Zero-copy physical lakehouse storage | **[ADLS Gen2](https://learn.microsoft.com/en-us/azure/storage/blobs/data-lake-storage-introduction)** + **[Delta Lake](https://delta.io/)** tables bridged to **[Microsoft Fabric OneLake](https://learn.microsoft.com/en-us/fabric/onelake/onelake-overview)** via **[OneLake Shortcuts](https://learn.microsoft.com/en-us/fabric/onelake/onelake-shortcuts)** &amp; **[Direct Lake](https://learn.microsoft.com/en-us/fabric/fundamentals/direct-lake-overview)** | Removes brittle ETL copies, stale snapshots, and double-storage FinOps waste |
+
+### Multi-Cloud and Open-Source Semantic Layer Parity
+
+| Ecosystem | Semantic Terms and Ontology | Single-Formula KPI Layer | Governance and Zero-Copy Storage |
+| :--- | :--- | :--- | :--- |
+| **Azure (Featured)** | **Unity Ontology** + **[Fabric IQ Ontology](https://learn.microsoft.com/en-us/fabric/iq/ontology/overview)** | **[Unity Catalog Metric Views](https://learn.microsoft.com/en-us/azure/databricks/uc-semantics/metric-views/)** published to **[Power BI Semantic Models](https://learn.microsoft.com/en-us/power-bi/connect-data/service-datasets-understand)** | **Unity Catalog** + **Entra ID** + **Purview** over **ADLS Gen2 Delta** &amp; **OneLake Shortcuts** |
+| **Vendor-Neutral Multi-Cloud** | Domain glossary + OpenAPI / MCP metadata | **[dbt Semantic Layer (MetricFlow)](https://docs.getdbt.com/docs/use-dbt-semantic-layer/dbt-sl)** | OAuth2-authenticated MCP + SQL RBAC over **Delta Lake** / Apache Iceberg |
+| **Git-Native OKF** | Open Knowledge Format (`OKF`) Markdown + YAML trust headers | Versioned KPI specs in Git with CI tests against golden periods | Git PR approvals + `CODEOWNERS` + provenance &amp; freshness metadata |
+
+### Canonical KPI Metric View and Governance Contract (`YAML` — Placeholders Only)
+
+```yaml
+# 1. Single Canonical Formula — Unity Catalog Metric View (authored once, published to Power BI + MCP)
+version: 1.0
+metric_view: analytics.gold.kpi_active_customers
+source: analytics.gold.customer_billing_daily
+owner: "revops-kpi-owner@example.com"
+canonical_definition: "Distinct customers with >= 1 paid invoice (> 0 EUR) in the trailing 30 days."
+measures:
+  - name: active_customers
+    expr: "COUNT(DISTINCT CASE WHEN invoice_status = 'PAID' AND billing_age_days <= 30 THEN customer_id END)"
+dimensions:
+  - name: region
+    expr: "customer_region"
+  - name: segment
+    expr: "account_segment"
+
+# 2. Top-10 KPI Governance Contract (Before Connecting Any AI Agent)
+governance_contract:
+  phase_1_kpi_scope: top_10_executive_kpis_only
+  one_named_owner_per_kpi: true
+  written_definition_in_git: true
+  mcp_auth_mode: delegated_entra_user_identity # Never shared superuser SPN
+  block_direct_raw_table_agent_access: true
+  publish_targets:
+    - power_bi_semantic_model_direct_lake
+    - mcp_readonly_tool_endpoint
+```
+
+*What to Notice (Production Pitfalls and Day-1 Rules):*
+
+1. **Define Your Top 10 KPIs Before Connecting Any Agent**: Assign **one named owner** and **one written canonical definition** per KPI first. Connecting ChatGPT, Claude, or Microsoft Foundry directly to raw tables simply automates conflicting answers faster.
+2. **Never Put a Shared Superuser Service Principal Behind MCP**: Always propagate the caller's delegated **[Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/fundamentals/what-is-entra)** identity through **[MCP](https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro)** so **[Unity Catalog row filters and column masks](https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/filters-and-masks/)** and **[Microsoft Purview](https://learn.microsoft.com/en-us/purview/purview)** sensitivity labels apply identically to humans and agents.
+3. **Write KPI Formulas Once, Publish Everywhere**: Maintain formulas in **[Unity Catalog Metric Views](https://learn.microsoft.com/en-us/azure/databricks/uc-semantics/metric-views/)** and publish straight into **[Power BI Semantic Models](https://learn.microsoft.com/en-us/power-bi/connect-data/service-datasets-understand)** alongside **[Fabric IQ Ontology](https://learn.microsoft.com/en-us/fabric/iq/ontology/overview)** so executive reports and AI agents never drift apart.
+4. **Keep Storage Zero-Copy**: Connect **[Delta Lake](https://delta.io/)** tables on **[ADLS Gen2](https://learn.microsoft.com/en-us/azure/storage/blobs/data-lake-storage-introduction)** to **[OneLake](https://learn.microsoft.com/en-us/fabric/onelake/onelake-overview)** using **[OneLake Shortcuts](https://learn.microsoft.com/en-us/fabric/onelake/onelake-shortcuts)** and **[Direct Lake](https://learn.microsoft.com/en-us/fabric/fundamentals/direct-lake-overview)** to avoid brittle ETL duplication and double-storage FinOps bills.
+
+<center markdown="1">
+
+[![AI Agents Need Shared Business Context on Azure Databricks and Microsoft Fabric via MCP, Unity Ontology, Metric Views, Fabric IQ, Unity Catalog, Entra ID and Purview by Nubenetes](/images/nubenetes_ai_agents_shared_business_context_databricks_fabric_mcp.svg)](/images/nubenetes_ai_agents_shared_business_context_databricks_fabric_mcp.svg)
+
+</center>
+
+*Official References (HTTP-200 Verified Documentation):* [Azure Databricks Unity Catalog](https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/) · [Unity Catalog Metric Views](https://learn.microsoft.com/en-us/azure/databricks/uc-semantics/metric-views/) · [Databricks MCP Tools](https://learn.microsoft.com/en-us/azure/databricks/agents/mcp-tools/) · [Unity Catalog Row Filters and Column Masks](https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/filters-and-masks/) · [Microsoft Fabric Overview](https://learn.microsoft.com/en-us/fabric/fundamentals/microsoft-fabric-overview) · [Fabric IQ Overview](https://learn.microsoft.com/en-us/fabric/iq/overview) · [Fabric IQ Ontology](https://learn.microsoft.com/en-us/fabric/iq/ontology/overview) · [Direct Lake Overview](https://learn.microsoft.com/en-us/fabric/fundamentals/direct-lake-overview) · [Power BI Semantic Models](https://learn.microsoft.com/en-us/power-bi/connect-data/service-datasets-understand) · [OneLake Overview](https://learn.microsoft.com/en-us/fabric/onelake/onelake-overview) · [OneLake Shortcuts](https://learn.microsoft.com/en-us/fabric/onelake/onelake-shortcuts) · [Microsoft Purview](https://learn.microsoft.com/en-us/purview/purview) · [Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/fundamentals/what-is-entra) · [ADLS Gen2](https://learn.microsoft.com/en-us/azure/storage/blobs/data-lake-storage-introduction) · [Delta Lake](https://delta.io/) · [Model Context Protocol (`MCP`)](https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro) · [dbt Semantic Layer (`MetricFlow`)](https://docs.getdbt.com/docs/use-dbt-semantic-layer/dbt-sl).
+
+*Cross-Linked Hubs:* [Permission-Aware Enterprise RAG (Foundry IQ)](ai-rag-okf.md#architectural-blueprint-permission-aware-enterprise-rag-foundry-iq) · [Microsoft Foundry Prompt Agents vs. Hosted Agents](ai-agents-mcp.md#architectural-blueprint-microsoft-foundry-prompt-agents-vs-hosted-agents-configure-vs-code-and-deploy-aks-preview-and-logic-apps) · [Microsoft Azure Storage Architecture and ADLS Gen2](azure.md#architectural-blueprint-microsoft-azure-storage-architecture-access-tiers-redundancy-and-zero-trust-data-protection) · [Production Enterprise RAG on AWS](ai-rag-okf.md#architectural-blueprint-production-enterprise-rag-on-aws-evals-inline-guardrails-document-acls-and-auditability).*
 
 
 
