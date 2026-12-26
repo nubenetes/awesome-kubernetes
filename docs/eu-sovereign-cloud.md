@@ -25,6 +25,14 @@ Curated architectural and pre-sales reference hub for European Sovereign Cloud p
 - **(2026)** [European Commission Data Protection Adequacy Decisions](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en) 🌟 - Authoritative registry governing personal data transfers between the EU/EEA and non-EU third countries including Switzerland and the post-Brexit United Kingdom.
 - **(2026)** [Spain Esquema Nacional de Seguridad (ENS) Portal](https://ens.ccn.cni.es/en) 🌟 - Official Spanish National Cryptologic Center (CCN-CERT) compliance framework governing Basico, Medio, and Alto security certifications mandatory for Spanish public-sector and regulated critical workloads.
 
+<center markdown="1">
+
+[![European Enterprise AI Data Sovereignty — Where Does Your Data Actually Go? Licensing Tiers, Traffic-Light Classification and 8-Market Compliance Matrix by Nubenetes](images/nubenetes_european_ai_data_sovereignty_licensing_country_matrix.svg)](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)
+
+</center>
+
+> **Sovereign AI Governance Blueprint ([V2 EU Sovereign Cloud Hub](/eu-sovereign-cloud/#architectural-blueprint-european-enterprise-ai-data-sovereignty-where-your-data-goes-licensing-tiers-sovereign-ai-and-country-by-country-compliance) · [EU AI Act](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai) · [EDPB](https://www.edpb.europa.eu/home_en)):** Compares AI licensing tiers (`ChatGPT`, `Claude`, `Gemini`/`Vertex`, `Microsoft EUDB`, `SAP Joule`, and local/sovereign EU GPU AI), defines the **Green / Amber / Red** traffic-light data classification model (*"Bring the model to the data"*), maps compliance across **8 European markets** (`ES`, `DE`, `FR`, `IT`, `Benelux`, `CH/AT`, `Nordics`, `UK`), and provides a placeholder `ai-sovereignty-policy.yaml` plus the 3 mandatory audit questions (storage, processing, governing law).
+
 ## US Hyperscaler Sovereign Cloud Programs (Comparison Baseline)
 
 - **(2026)** [AWS European Sovereign Cloud](https://aws.amazon.com/compliance/europe-digital-sovereignty) 🌟 - Physically and logically isolated AWS cloud region launched in Brandenburg (Germany) with EU-only control plane, local billing, and EU-resident operational personnel, benchmarked against native European-headquartered providers.
