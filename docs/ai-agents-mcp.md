@@ -281,6 +281,14 @@ While pairing **[FastAPI](https://fastapi.tiangolo.com/)** with **[LangGraph](ht
 
 <center markdown="1">
 
+[![Microsoft Foundry Prompt Agents vs. Hosted Agents: Configure vs. Code and Deploy, Entra Agent ID, AKS Preview and Logic Apps Boundary by Nubenetes](/images/nubenetes_microsoft_foundry_prompt_vs_hosted_agents.svg)](/images/nubenetes_microsoft_foundry_prompt_vs_hosted_agents.svg)
+
+</center>
+
+> **Architectural Blueprint — Microsoft Foundry Prompt Agents vs. Hosted Agents ([V2 Deep Dive: Comparison, YAML Boundary and Multi-Cloud Parity](/ai-agents-mcp/#architectural-blueprint-microsoft-foundry-prompt-agents-vs-hosted-agents-configure-vs-code-and-deploy-aks-preview-and-logic-apps))**: Start with **[Prompt Agents](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/prompt-agents)** (*Configure*: instructions + model + `Foundry IQ` / MCP tools, zero containers, CI/CD versioned, tokens + tool calls only); graduate to **[Hosted Agents](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/hosted-agents)** (*Code &amp; Deploy*: custom container loops via MS Agent Framework / LangGraph / OpenAI Agents SDK, per-session sandbox, dedicated **[Microsoft Entra Agent ID](https://learn.microsoft.com/en-us/entra/agent-id/what-is-microsoft-entra-agent-id)**, `vCPU`/RAM hours, optional **[AKS](https://learn.microsoft.com/en-us/azure/aks/what-is-aks)** Public Preview Dec 7, 2026) only when needed — and keep deterministic triggers, approvals, and retries outside the LLM in **[Azure Logic Apps](https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-overview)** (legacy portal designer retired Dec 1, 2026).
+
+<center markdown="1">
+
 [![Managed Hosted LangGraph Agents in Microsoft Foundry Agent Service by Nubenetes](images/nubenetes_foundry_langgraph_agent_architecture.svg)](https://microsoft-foundry.github.io/foundry-agent-service-workshop/)
 
 </center>
