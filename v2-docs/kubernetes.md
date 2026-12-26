@@ -15,12 +15,163 @@ search:
 # Kubernetes
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Architectural Foundations</span><span class="v2-intel-chip"><strong>668</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>92</strong> Fresh (2025–2026)</span><span class="v2-intel-chip v2-intel-chip--cncf"><strong>5</strong> CNCF</span><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-the-complete-kubernetes-pod-lifecycle-manifest-to-termination">📐 1 Blueprint ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 668 Links ↓</a><a class="v2-intel-v1" href="/v1/kubernetes/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Architectural Foundations</span><span class="v2-intel-chip"><strong>668</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>92</strong> Fresh (2025–2026)</span><span class="v2-intel-chip v2-intel-chip--cncf"><strong>5</strong> CNCF</span><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-breaking-down-kubernetes-v138-stable-the-12-core-primitives-modern-upgrades-and-when-to-skip-kubernetes">📐 2 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 668 Links ↓</a><a class="v2-intel-v1" href="/v1/kubernetes/">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="/videos/cloud-native/#azure-kubernetes-service-aks-for-it-admins">AKS for IT Admins (36 Eps · MS Learn)</a> · <a href="https://www.youtube.com/playlist?list=PLfL-UbeVCZqs">VMs &amp; Docker to K8s FinOps (28-Part)</a> · <a href="https://www.youtube.com/playlist?list=PLcgcGU_pGpv8">Multi-Distro Kubernetes &amp; Ingress</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
 !!! abstract "Deep-Dive Topic Pages"
     [Enterprise AI Platforms](enterprise-ai-platforms.md) · [EU Sovereign Cloud Alternatives](eu-sovereign-cloud.md) · [Neoclouds & GPU AI Clouds](neoclouds.md) · [Tools](kubernetes-tools.md) · [Networking](kubernetes-networking.md) · [Security](kubernetes-security.md) · [Monitoring](kubernetes-monitoring.md) · [Storage](kubernetes-storage.md) · [Autoscaling](kubernetes-autoscaling.md) · [Operators](kubernetes-operators-controllers.md) · [AI Agents & MCP](ai-agents-mcp.md) · [AI & GPU Workloads](mlops.md) · [Alternatives](kubernetes-alternatives.md) · [Big Data](kubernetes-bigdata.md) · [Tutorials](kubernetes-tutorials.md) · [Backup & Migrations](kubernetes-backup-migrations.md) · [Client Libraries](kubernetes-client-libraries.md) · [Local Dev](kubernetes-based-devel.md) · [On-Premise](kubernetes-on-premise.md)
+
+## Architectural Blueprint: Breaking Down Kubernetes (v1.38 Stable) — The 12 Core Primitives, Modern Upgrades and When to Skip Kubernetes
+
+!!! info "Active Supported Releases: Kubernetes 1.38, 1.37 and 1.36 — Most Day-to-Day Work Reduces to 12 Primitives"
+    **[Kubernetes](https://kubernetes.io/docs/concepts/architecture/)** feels intimidating until you group its moving parts into four mental buckets: **Where It Runs** (`Cluster`, `Node`, `Pod`), **Run and Reach** (`Deployment`, `Service`, `Ingress` → **[Gateway API](https://gateway-api.sigs.k8s.io/)**), **Organize and Configure** (`Namespace`, `ConfigMap`, `Secret`), and **Health and Scale** (`Liveness`, `Readiness`, `HPA`). This blueprint upgrades the classic beginner cheat sheet to **Kubernetes v1.38 Stable** (*December 2026*; active supported branches **[`1.38`, `1.37`, `1.36`](https://kubernetes.io/releases/)**), highlighting modern GA replacements, production pitfalls, and a FinOps reality check on **when not to use Kubernetes**.
+
+### 1. The 12 Core Primitives: Classic Mental Model vs. Kubernetes v1.38 Upgrade
+
+| # | Group | Primitive | Classic Mental Model | Kubernetes v1.38 Production Upgrade and Pitfall | Official Docs |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| **01** | Where It Runs | **Cluster** | Group of machines managed as one API | Use **[ValidatingAdmissionPolicy (CEL)](https://kubernetes.io/docs/reference/access-authn-authz/validating-admission-policy/)** (GA) instead of custom webhook servers where possible. Track supported branches (`1.38`, `1.37`, `1.36`). | [Architecture](https://kubernetes.io/docs/concepts/architecture/) · [Releases](https://kubernetes.io/releases/) |
+| **02** | Where It Runs | **Node** | One worker machine (VM or bare metal) | **[Dynamic Resource Allocation (DRA)](https://kubernetes.io/docs/concepts/resource-management/dynamic-resource-allocation/)** partitionable devices (GA in v1.38) streamlines GPU/accelerator sharing on `cgroup v2` + `containerd`/`CRI-O`. | [DRA Docs](https://kubernetes.io/docs/concepts/resource-management/dynamic-resource-allocation/) |
+| **03** | Where It Runs | **Pod** | Smallest unit: 1+ containers sharing IP and volumes | Adopt **[Native Sidecars](https://kubernetes.io/docs/concepts/workloads/pods/sidecar-containers/)** (GA), **[User Namespaces](https://kubernetes.io/docs/concepts/workloads/pods/user-namespaces/)** (GA), **[In-Place Pod Vertical Scaling](https://kubernetes.io/docs/tasks/configure-pod-container/resize-container-resources/)** (GA), and custom `stopSignal` (`KEP-4960`). | [Pods](https://kubernetes.io/docs/concepts/workloads/pods/) |
+| **04** | Run and Reach | **Deployment** | Keeps `N` Pods running and rolls out updates | Always pair with a **[PodDisruptionBudget](https://kubernetes.io/docs/concepts/workloads/pods/disruptions/)** (`PDB`) and topology spread constraints. For stateful apps, **[StatefulSet](https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/)** adds `Recreate` (`KEP-3541`, Beta in v1.38). | [Deployment](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/) |
+| **05** | Run and Reach | **Service** | Stable virtual IP and DNS for ephemeral Pods | Scales via `EndpointSlice`; modern data planes favor eBPF (`Cilium`) or `nftables` over legacy `iptables` at high Pod churn. | [Service](https://kubernetes.io/docs/concepts/services-networking/service/) |
+| **06** | Run and Reach | **Ingress → Gateway API** | Routes external traffic to internal Services | Classic **[Ingress](https://kubernetes.io/docs/concepts/services-networking/ingress/)** is feature-frozen — build new HTTP, TLS, and gRPC routing on **[Gateway API](https://gateway-api.sigs.k8s.io/)** (`GatewayClass`, `Gateway`, `HTTPRoute`). | [Gateway API](https://gateway-api.sigs.k8s.io/) |
+| **07** | Organize and Configure | **Namespace** | Logical folder per team, environment, or app | **Pitfall:** A Namespace is *not* a security boundary by itself. Combine with **[Pod Security Standards](https://kubernetes.io/docs/concepts/security/pod-security-standards/)** (`restricted`), **[NetworkPolicies](https://kubernetes.io/docs/concepts/services-networking/network-policies/)**, and `ResourceQuota`. | [Namespaces](https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/) |
+| **08** | Organize and Configure | **ConfigMap** | Non-sensitive settings injected as files or env vars | Set `immutable: true` on versioned configs to eliminate unnecessary `kube-apiserver` and `etcd` watch fan-out at scale. | [ConfigMap](https://kubernetes.io/docs/concepts/configuration/configmap/) |
+| **09** | Organize and Configure | **Secret** | Sensitive settings (passwords, API tokens, TLS keys) | **Pitfall:** Default Kubernetes Secrets are Base64-encoded, *not* encrypted. Enforce `etcd` KMS v2 encryption-at-rest and sync externally via ESO or Secrets Store CSI. | [Secrets](https://kubernetes.io/docs/concepts/configuration/secret/) · [Good Practices](https://kubernetes.io/docs/concepts/security/secrets-good-practices/) |
+| **10** | Health and Scale | **Liveness Probe** | Restarts container if the check fails | **Pitfall:** Never probe external databases or downstream APIs (triggers cascading restart storms). Pair slow-starting apps with a `startupProbe`. | [Probes](https://kubernetes.io/docs/concepts/workloads/pods/probes/) |
+| **11** | Health and Scale | **Readiness Probe** | Blocks Service traffic until the check passes | Combine with a `preStop` drain sleep and `PDB` so `EndpointSlice` removal propagates before `SIGTERM` closes active sockets (prevents rollout `502`s). | [Probes](https://kubernetes.io/docs/concepts/workloads/pods/probes/) |
+| **12** | Health and Scale | **HPA (+ Modern Scale)** | Adds/removes Pods when CPU or custom metrics climb | Pair **[HPA `autoscaling/v2`](https://kubernetes.io/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale/)** (replicas) with **[KEDA](https://keda.sh/docs/2.21/)** (`0→N` event scaling), **[In-Place Resize](https://kubernetes.io/docs/tasks/configure-pod-container/resize-container-resources/)** (GA), and Karpenter (nodes). | [HPA Docs](https://kubernetes.io/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale/) · [KEDA](https://keda.sh/docs/2.21/) |
+
+### 2. The Catch: When to Skip Kubernetes vs. Adopt Kubernetes v1.38
+
+| Decision Axis | Skip Kubernetes (`1–5` Services · Small Team) | Adopt Managed Kubernetes v1.38 (`EKS` / `AKS` / `GKE`) | Self-Hosted / Sovereign Kubernetes |
+| :--- | :--- | :--- | :--- |
+| **Recommended Runtime** | Docker Compose, Google Cloud Run, Azure Container Apps, AWS App Runner / ECS | Managed control plane + GitOps (`Argo CD` / `Flux`) + `Cilium` / `Gateway API` | `Talos`, `OpenShift`, `RKE2`, or `Cluster API` (`Kamaji`) |
+| **Typical Baseline FinOps (`€`)** | `~€40–€250/mo` (pay-per-request / single VM) | `~€300–€2,000+/mo` (control plane + multi-AZ workers + NAT/LB) | Hardware/capex + dedicated platform SRE staffing |
+| **Sweet Spot** | MVPs, CRUD APIs, cron jobs, teams without dedicated platform engineers | Multi-team isolation, high-density microservices, GPU/AI (`DRA`/`Kueue`), standard GitOps | Air-gapped, EU DORA / sovereign data residency, VMware exits |
+| **Primary Risk to Watch** | Outgrowing single-host Compose or vendor-specific PaaS limits | Paying for idle multi-AZ nodes and upgrade toil before you need orchestration | `etcd` backup/DR, PKI rotation, CNI upgrades, and on-call burden |
+
+### 3. Minimal Production-Grade Kubernetes v1.38 Reference Manifest
+
+```yaml
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: web-api-config-v1
+  namespace: app-prod
+immutable: true
+data:
+  LOG_LEVEL: "info"
+  OTEL_EXPORTER_OTLP_ENDPOINT: "http://otel-collector.observability:4317"
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: web-api
+  namespace: app-prod
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: web-api
+  template:
+    metadata:
+      labels:
+        app: web-api
+    spec:
+      terminationGracePeriodSeconds: 30
+      containers:
+        - name: api
+          image: ghcr.io/example-org/web-api@sha256:0000000000000000000000000000000000000000000000000000000000000000
+          ports:
+            - containerPort: 8080
+          envFrom:
+            - configMapRef:
+                name: web-api-config-v1
+          startupProbe:
+            httpGet: { path: /healthz, port: 8080 }
+            periodSeconds: 5
+            failureThreshold: 12
+          readinessProbe:
+            httpGet: { path: /readyz, port: 8080 }
+            periodSeconds: 5
+          livenessProbe:
+            httpGet: { path: /healthz, port: 8080 }
+            periodSeconds: 15
+          lifecycle:
+            preStop:
+              sleep: { seconds: 5 }
+          resources:
+            requests: { cpu: 100m, memory: 128Mi }
+            limits: { memory: 256Mi }
+---
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: web-api-pdb
+  namespace: app-prod
+spec:
+  minAvailable: 1
+  selector:
+    matchLabels:
+      app: web-api
+---
+apiVersion: gateway.networking.k8s.io/v1
+kind: HTTPRoute
+metadata:
+  name: web-api-route
+  namespace: app-prod
+spec:
+  parentRefs:
+    - name: shared-gateway
+      namespace: gateway-system
+  hostnames:
+    - api.example.com
+  rules:
+    - backendRefs:
+        - name: web-api
+          port: 80
+---
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: web-api-hpa
+  namespace: app-prod
+spec:
+  scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: web-api
+  minReplicas: 2
+  maxReplicas: 10
+  metrics:
+    - type: Resource
+      resource:
+        name: cpu
+        target:
+          type: Utilization
+          averageUtilization: 70
+```
+
+### 4. What to Notice: 4 Classic Beginner Traps in Production
+
+1. **Treating `Namespace` as a security wall:** By default, Pods in different Namespaces can still reach one another over the cluster network. Enforce `default-deny` **[NetworkPolicies](https://kubernetes.io/docs/concepts/services-networking/network-policies/)** and **[Pod Security Standards](https://kubernetes.io/docs/concepts/security/pod-security-standards/)** (`restricted`) on every tenant Namespace.
+2. **Assuming `Secret` encrypts data:** Kubernetes stores `Secret` payloads as plain Base64 in `etcd` unless KMS v2 encryption-at-rest is explicitly configured — follow **[Secrets Good Practices](https://kubernetes.io/docs/concepts/security/secrets-good-practices/)** and pull runtime values from Vault/Cloud KMS via External Secrets Operator or CSI.
+3. **Connecting `livenessProbe` to downstream databases:** A brief DB blip fails liveness across every replica simultaneously, turning a minor latency spike into a full cluster restart storm. Keep liveness strictly local and put dependency checks on `readinessProbe` (if at all).
+4. **Adopting Kubernetes before you need it:** Running 3 small web apps on multi-AZ Kubernetes wastes both monthly cloud spend and engineering hours. Earn Kubernetes complexity through multi-team governance, GPU/AI workloads, or portable GitOps scale.
+
+<center markdown="1">
+
+[![Breaking Down Kubernetes (v1.38 Stable) — The 12 Core Primitives, Modern Upgrades and When to Skip Kubernetes by Nubenetes](/images/nubenetes_breaking_down_kubernetes_12_primitives_v138.svg)](/images/nubenetes_breaking_down_kubernetes_12_primitives_v138.svg)
+
+</center>
+
+**Official Documentation References:**
+[Kubernetes Releases (1.38 / 1.37 / 1.36)](https://kubernetes.io/releases/) · [Kubernetes Architecture](https://kubernetes.io/docs/concepts/architecture/) · [Pods](https://kubernetes.io/docs/concepts/workloads/pods/) · [Sidecar Containers](https://kubernetes.io/docs/concepts/workloads/pods/sidecar-containers/) · [User Namespaces](https://kubernetes.io/docs/concepts/workloads/pods/user-namespaces/) · [Liveness, Readiness and Startup Probes](https://kubernetes.io/docs/concepts/workloads/pods/probes/) · [Disruptions and PDB](https://kubernetes.io/docs/concepts/workloads/pods/disruptions/) · [Deployments](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/) · [StatefulSets](https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/) · [Services](https://kubernetes.io/docs/concepts/services-networking/service/) · [Ingress](https://kubernetes.io/docs/concepts/services-networking/ingress/) · [Gateway API](https://gateway-api.sigs.k8s.io/) · [Network Policies](https://kubernetes.io/docs/concepts/services-networking/network-policies/) · [Namespaces](https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/) · [Pod Security Standards](https://kubernetes.io/docs/concepts/security/pod-security-standards/) · [ValidatingAdmissionPolicy (CEL)](https://kubernetes.io/docs/reference/access-authn-authz/validating-admission-policy/) · [ConfigMaps](https://kubernetes.io/docs/concepts/configuration/configmap/) · [Secrets](https://kubernetes.io/docs/concepts/configuration/secret/) · [Secrets Good Practices](https://kubernetes.io/docs/concepts/security/secrets-good-practices/) · [Horizontal Pod Autoscaling](https://kubernetes.io/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale/) · [Resize Container Resources](https://kubernetes.io/docs/tasks/configure-pod-container/resize-container-resources/) · [Dynamic Resource Allocation (DRA)](https://kubernetes.io/docs/concepts/resource-management/dynamic-resource-allocation/) · [KEDA 2.21 Docs](https://keda.sh/docs/2.21/)
+
+*Cross-Linked Hubs: [Kubernetes Pod Lifecycle](kubernetes.md#architectural-blueprint-the-complete-kubernetes-pod-lifecycle-manifest-to-termination) · [Kubernetes Releases (1.38)](kubernetes-releases.md) · [Docker and Kubernetes Packaging vs. Orchestration](docker.md#architectural-blueprint-docker-and-kubernetes-packaging-vs-orchestration) · [Kubernetes Autoscaling (HPA / VPA / CA)](kubernetes-autoscaling.md#architectural-blueprint-kubernetes-autoscaling-hpa-vs-vpa-vs-cluster-autoscaler) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth).*
 
 ## Architectural Blueprint: The Complete Kubernetes Pod Lifecycle (Manifest to Termination)
 
