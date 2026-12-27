@@ -12,9 +12,107 @@ import html
 import re
 from typing import Dict, List
 
+try:
+    from src.fast_enrich import get_readable_category
+except Exception:
+    def get_readable_category(slug: str) -> str:
+        return slug.replace("-", " ").title()
+
 
 _BLUEPRINTS_START = "## Foundations, Kubernetes and Multi-Cloud Security"
 _BLUEPRINTS_END = "## The Cloud Native Universe We Track"
+
+_CROSS_REF_RE = re.compile(
+    r"(?:Explore every layer across the Nubenetes V2 hubs|see how this substrate powers|"
+    r"jump directly to the \[[^\]]+\]\([^)]+\)|Read the full lane comparison)[^.]*\.",
+    re.IGNORECASE,
+)
+
+# Word-boundary ecosystem classifiers (eliminates substring leaks such as
+# "aks" in "jailbreaks", "entra" in "centralized", "vpc" in GCP "VPC Service Controls",
+# and Google DORA engineering metrics vs. EU DORA regulation).
+_AZURE_RE = re.compile(
+    r"\b(azure|aks|entra(?:\s+id|\s+agent|\s+mcp|\s+joined)?|bicep|avm|managed\s+devops\s+pools|"
+    r"microsoft\s+foundry|foundry\s+iq|foundry\s+agent|fabric\s+iq|microsoft\s+fabric|onelake|adls|"
+    r"app\s+gateway|agic|aztfexport|azurerm|service\s+bus)\b",
+    re.IGNORECASE,
+)
+_AWS_RE = re.compile(
+    r"\b(aws|amazon\s+eks|eks|bedrock|sagemaker|aws\s+vpc|vpc\s+endpoints|karpenter|aws\s+ops\s+agent|"
+    r"devops\s+agent|aws\s+fis|fault\s+injection\s+service|cloudformation|aws\s+cdk|aws\s+sts|"
+    r"amazon\s+rds|rds|s3\s+tables|redshift|amazon\s+sqs)\b",
+    re.IGNORECASE,
+)
+_GCP_RE = re.compile(
+    r"\b(gcp|gke|google\s+cloud|vertex\s+ai|cloud\s+armor|cloud\s+run|gemini\s+cloud\s+assist|"
+    r"bigquery|cloud\s+sql|cloud\s+composer|eventarc|vpc\s+service\s+controls|vpc-sc)\b",
+    re.IGNORECASE,
+)
+_EU_ONPREM_RE = re.compile(
+    r"\b(sovereign|eu\s+dora|dora\s+tiers|dora\s+compliance|dora\s+failover|dora\s+resilience|"
+    r"nis2|eu\s+ai\s+act|secnumcloud|bsi\s+c5|ens|on-prem|on-premises|bare-metal|bare\s+metal|"
+    r"air-gapped|air\s+gapped|openshift|harvester|talos|vmware|vsphere|kubevirt|kubeswift|"
+    r"neocloud|neoclouds|metal3|active\s+directory|ad\s+ds)\b",
+    re.IGNORECASE,
+)
+_K8S_CNCF_RE = re.compile(
+    r"\b(kubernetes|k8s|kubectl|docker|podman|oci\s+image|oci\s+images|oci\s+runtimes|containerd|cri-o|"
+    r"cncf|gitops|argo\s*cd|argo\s+rollouts|argo\s+workflows|flux|flagger|helm|kustomize|ebpf|"
+    r"opentelemetry|otel|istio|cilium|calico|ovn-kubernetes|gateway\s+api|cloudnativepg|"
+    r"kafka\s+4|strimzi|crossplane|kro|velero|volsync|rook-ceph|longhorn|openebs|vcluster|"
+    r"kamaji|hypershift|cluster\s+api|capi|kubeflow|kserve|kueue|kyverno|gatekeeper|"
+    r"spiffe|spire|cert-manager|litmuschaos|chaos\s+mesh|spcs|statefulset|poddisruptionbudget|pdb|"
+    r"hpa|vpa|keda|knative|backstage|dapr)\b",
+    re.IGNORECASE,
+)
+
+_ROLE_PLATFORM_RE = re.compile(
+    r"\b(platform\s+engineering|platform\s+layer|internal\s+developer\s+platform|idp|idps|backstage|"
+    r"golden\s+path|golden\s+paths|terraform|opentofu|iac|bicep|avm|crossplane|kro|ansible|gitops|"
+    r"argo\s*cd|argo\s+rollouts|flux|flagger|ci/cd|ci\s+and\s+cd|pipeline|pipelines|jenkins|"
+    r"github\s+actions|azure\s+pipelines|azure\s+devops|simulated\s+stacks|terrafound|terraformer|"
+    r"aztfexport|dagger|dab|dabs)\b",
+    re.IGNORECASE,
+)
+_ROLE_K8S_SRE_RE = re.compile(
+    r"\b(kubernetes|k8s|kubectl|sre|site\s+reliability|day\s+2\s+operations|observability|"
+    r"opentelemetry|otel|grafana|datadog|prometheus|ebpf|beyla|autoscal\w*|hpa|vpa|keda|karpenter|"
+    r"backup|disaster\s+recovery|failover|failback|resiliency|resilience|chaos\s+engineering|"
+    r"litmuschaos|chaos\s+mesh|stop\s+signal\w*|pod\s+lifecycle|statefulset|outage|rca|"
+    r"troubleshooting|incident|service\s+mesh|istio|cilium|gateway\s+api|rook-ceph|longhorn|"
+    r"cloudnativepg|multi-tenancy|vcluster|kamaji|cluster\s+api|kubevirt)\b",
+    re.IGNORECASE,
+)
+_ROLE_DEVOPS_SRE_RE = re.compile(r"\b(sre|site\s+reliability)\b", re.IGNORECASE)
+_ROLE_AI_MLOPS_RE = re.compile(
+    r"\b(ai|ai-native|ai-era|aiops|genai|gen-ai|llm|llms|llmops|mlops|rag|mcp|"
+    r"model\s+context\s+protocol|ai\s+agent\w*|agentic|coding\s+agent\w*|sre\s+agent|ops\s+agent|"
+    r"agentcore|bedrock|foundry|vertex\s+ai|gemini\s+cloud\s+assist|bits\s+ai|copilot|"
+    r"langgraph|langchain|llamaindex|adk|inference|vllm|kserve|gpu|gpus|kubeflow|mlflow|feast|"
+    r"garak|promptfoo|deepeval|ragas|neocloud\w*|cortex\s+ai|mosaic\s+ai|fabric\s+iq|"
+    r"ai-dlc|software\s+factories|ai-pm|ai\s+engineer\w*|ml\s+engineer\w*)\b",
+    re.IGNORECASE,
+)
+_ROLE_SECURITY_RE = re.compile(
+    r"\b(security|security-as-code|devsecops|zero-trust|zero\s+trust|waf|policy-as-code|"
+    r"policy\s+as\s+code|validatingadmissionpolicy|cel|kyverno|gatekeeper|opa|rbac|secret|secrets|"
+    r"kms|cmk|entra\s+id|entra\s+agent\s+id|active\s+directory|identity|pki|spiffe|spire|"
+    r"cert-manager|mtls|mutual\s+tls|slsa|sbom|syft|trivy|cosign|sigstore|guardrails|garak|"
+    r"red-teaming|vulnerability|worm|vpc\s+service\s+controls|privatelink|private\s+link|"
+    r"permissions\s+boundary|compliance|eu\s+dora|nis2|eu\s+ai\s+act|sovereignty|codeowners|"
+    r"rulesets|autofix|secret\s+protection)\b",
+    re.IGNORECASE,
+)
+_ROLE_DEVOPS_SEC_RE = re.compile(r"\b(security-as-code|opa|kyverno)\b", re.IGNORECASE)
+_ROLE_FINOPS_STRATEGY_RE = re.compile(
+    r"\b(finops|tco|unit\s+economics|cost\s+optimization|cost\s+monitoring|opencost|price\s+changes|"
+    r"pricing|licensing|volume-discount|reservation|savings|tail\s+sampling|tiering|"
+    r"post-scrum|scrum|kanban|methodology|methodologies|role\s+evolution|specialization\s+lanes|"
+    r"devops\s+2030|career|pay\s+leverage|salary|compensation|hiring|culture\s+fit|culture\s+add|"
+    r"dead\s+sea\s+effect|attrition|retention|leadership|team\s+topologies|forward\s+deployed|"
+    r"fde|ai-pm|product\s+manager)\b",
+    re.IGNORECASE,
+)
 
 
 def _slugify_heading(text: str) -> str:
@@ -28,41 +126,80 @@ def _slugify_heading(text: str) -> str:
 def _strip_markdown(text: str) -> str:
     txt = html.unescape(text)
     txt = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", txt)
+    txt = re.sub(r"<[^>]+>", " ", txt)
     txt = re.sub(r"[`*_]{1,3}", "", txt)
     txt = re.sub(r"\s+", " ", txt).strip()
     return txt
 
 
-def _classify_clouds(blob: str, track_title: str) -> List[str]:
-    low = f"{blob} {track_title}".lower()
+def _classify_clouds(primary_text: str, full_card_text: str, category_slug: str) -> List[str]:
     clouds: List[str] = []
-    if any(k in low for k in ("azure", "aks", "entra", "bicep", "avm", "managed devops pools")):
+    is_lakehouse = category_slug in ("databricks", "snowflake", "lakehouse-data-platforms")
+    if category_slug == "azure" or is_lakehouse or _AZURE_RE.search(primary_text):
         clouds.append("Azure")
-    if any(k in low for k in ("aws", "eks", "bedrock", "sagemaker", "vpc", "karpenter")):
+    if category_slug.startswith("aws") or is_lakehouse or _AWS_RE.search(primary_text):
         clouds.append("AWS")
-    if any(k in low for k in ("gcp", "gke", "google cloud", "vertex ai", "cloud armor", "cloud run")):
+    if category_slug == "GoogleCloudPlatform" or is_lakehouse or _GCP_RE.search(primary_text):
         clouds.append("GCP")
-    if any(k in low for k in ("sovereign", "eu ", "dora", "on-prem", "bare-metal", "bare metal", "openshift", "harvester", "talos", "vmware", "neocloud")):
+    if (
+        category_slug.startswith("eu-")
+        or category_slug in ("kubernetes-on-premise", "vmware-exit-virtualization", "openshift", "ocp5", "ocp4", "rancher")
+        or _EU_ONPREM_RE.search(primary_text)
+    ):
         clouds.append("EU Sovereign & On-Prem")
-    if any(k in low for k in ("kubernetes", "k8s", "docker", "cncf", "gitops", "argo", "flux", "helm", "ebpf", "opentelemetry", "istio", "cilium", "gateway api", "cloudnativepg", "kafka", "crossplane")):
+    if (
+        category_slug.startswith("kubernetes")
+        or category_slug in (
+            "docker", "helm", "argo", "flux", "gitops", "istio", "servicemesh",
+            "crossplane", "grafana", "prometheus", "openshift", "ocp5", "rancher",
+        )
+        or _K8S_CNCF_RE.search(primary_text)
+    ):
         clouds.append("Kubernetes & CNCF")
     if not clouds:
-        clouds.append("Kubernetes & CNCF")
+        if _K8S_CNCF_RE.search(full_card_text):
+            clouds.append("Kubernetes & CNCF")
+        else:
+            clouds.append("Multi-Cloud & Agnostic")
     return clouds
 
 
-def _classify_roles(blob: str, track_title: str) -> List[str]:
-    low = f"{blob} {track_title}".lower()
+def _classify_roles(primary_text: str, full_card_text: str, category_slug: str) -> List[str]:
     roles: List[str] = []
-    if any(k in low for k in ("terraform", "iac", "opentofu", "crossplane", "ansible", "gitops", "argo", "flux", "ci/cd", "pipeline", "jenkins", "simulated stacks", "avm", "platform")):
+    if (
+        category_slug in (
+            "iac", "terraform", "ansible", "crossplane", "argo", "flux", "gitops",
+            "cicd", "jenkins", "developerportals", "devops", "scaffolding", "pulumi",
+        )
+        or _ROLE_PLATFORM_RE.search(full_card_text)
+    ):
         roles.append("Platform & IaC")
-    if any(k in low for k in ("kubernetes", "sre", "observability", "opentelemetry", "grafana", "datadog", "ebpf", "autoscal", "backup", "disaster recovery", "stop signal", "pod lifecycle", "kafka", "service mesh")):
+    if (
+        category_slug.startswith("kubernetes")
+        or category_slug in ("sre", "monitoring", "grafana", "prometheus", "chaos-engineering")
+        or _ROLE_K8S_SRE_RE.search(primary_text)
+        or (category_slug == "devops" and _ROLE_DEVOPS_SRE_RE.search(full_card_text))
+    ):
         roles.append("Kubernetes & SRE")
-    if any(k in low for k in ("ai", "agent", "rag", "mcp", "mlops", "llm", "inference", "gpu", "kubeflow", "foundry", "bedrock", "vertex", "neocloud")):
+    if (
+        category_slug in (
+            "ai", "ai-agents-mcp", "ai-engineering", "ai-eng-core-stack", "ai-eng-app-frameworks",
+            "ai-eng-infra-cloud", "ai-eng-prod-evals", "ai-rag-okf", "agentic-ai-stack",
+            "enterprise-ai-platforms", "mlops", "chatgpt",
+        )
+        or _ROLE_AI_MLOPS_RE.search(primary_text)
+    ):
         roles.append("AI & MLOps")
-    if any(k in low for k in ("security", "zero-trust", "zero trust", "waf", "policy", "rbac", "secret", "kms", "entra", "compliance", "dora", "nis2")):
+    if (
+        category_slug in ("kubernetes-security", "securityascode", "devsecops", "aws-security")
+        or _ROLE_SECURITY_RE.search(primary_text)
+        or (category_slug == "devops" and _ROLE_DEVOPS_SEC_RE.search(full_card_text))
+    ):
         roles.append("Security & Governance")
-    if any(k in low for k in ("finops", "cost", "tco", "budget", "post-scrum", "scrum", "kanban", "ai-dlc", "software factor", "pm ", "role evolution")):
+    if (
+        category_slug in ("finops", "project-management-methodology", "interview-questions", "forward-deployed-engineering")
+        or _ROLE_FINOPS_STRATEGY_RE.search(full_card_text)
+    ):
         roles.append("FinOps & Strategy")
     if not roles:
         roles.append("Platform & IaC")
@@ -77,7 +214,6 @@ def extract_blueprints_catalog(index_md: str) -> List[Dict]:
     end_idx = index_md.index(_BLUEPRINTS_END, start_idx) if _BLUEPRINTS_END in index_md[start_idx:] else len(index_md)
     region = index_md[start_idx:end_idx]
 
-    # Split into track sections on top-level `## <Track>` headings.
     track_matches = list(re.finditer(r"(?m)^## ([^\n]+)$", region))
     catalog: List[Dict] = []
 
@@ -110,14 +246,16 @@ def extract_blueprints_catalog(index_md: str) -> List[Dict]:
             badge = html.unescape(badge_m.group(1).strip()) if badge_m else track_title
 
             info_m = re.search(r'!!! [a-z]+ "([^"]+)"\n((?:\s{4}.*\n)+)', block)
+            info_hdr = ""
             summary_raw = ""
             if info_m:
+                info_hdr = html.unescape(info_m.group(1).strip())
                 summary_raw = " ".join(line.strip() for line in info_m.group(2).splitlines())
-            summary = _strip_markdown(summary_raw)
+            info_body_full = _strip_markdown(summary_raw)
+            summary = info_body_full
             if len(summary) > 260:
                 summary = summary[:257].rsplit(" ", 1)[0] + "..."
 
-            # Primary category deep-dive link (prefer the explicit 👉 Explore link, else first category .md link).
             deep_url = f"/#{anchor}"
             explore_m = re.search(r"👉\s*\[\*\*[^\]]+\*\*\]\(([a-zA-Z0-9_-]+)\.md(#[^)]+)?\)", block)
             if explore_m:
@@ -127,6 +265,9 @@ def extract_blueprints_catalog(index_md: str) -> List[Dict]:
                 if any_md:
                     deep_url = f"/{any_md.group(1)}/{any_md.group(2) or ''}"
 
+            cat_slug = deep_url.partition("#")[0].strip("/") or "devops"
+            cat_title = get_readable_category(cat_slug)
+
             repos = sorted(set(re.findall(r"https://github\.com/nubenetes/[A-Za-z0-9_.-]+", block)))
             videos_found = set(
                 v.replace("&amp;", "&")
@@ -135,7 +276,6 @@ def extract_blueprints_catalog(index_md: str) -> List[Dict]:
                     block,
                 )
             )
-            # Also detect internal Video Hub companion links (e.g., videos/index.md#anchor or /videos/#anchor)
             for vm in re.finditer(
                 r"\]\(((?:https://nubenetes\.com)?/?videos(?:/[a-zA-Z0-9_-]+)?(?:\.md)?/?(?:#[A-Za-z0-9_-]+)?)\)",
                 block,
@@ -152,12 +292,15 @@ def extract_blueprints_catalog(index_md: str) -> List[Dict]:
                 videos_found.add(norm_v)
             videos = sorted(videos_found)
 
-            is_open = (
-                "devops-stack-showcase--open" in block
-                or '<details class="devops-stack-details"' not in block
-            )
+            has_open_attr = any(re.search(r"\bopen\b", tag) for tag in re.findall(r"<details\b[^>]*>", block))
+            outside_details = re.sub(r"<details\b.*?</details>", "", block, flags=re.DOTALL)
+            has_outside_img = bool(re.search(r"<img\b|!\[", outside_details))
+            is_open = "devops-stack-showcase--open" in block or has_open_attr or has_outside_img
 
-            blob = f"{title} {badge} {summary}"
+            cleaned_info_body = _CROSS_REF_RE.sub("", info_body_full)
+            primary_text = f"{title} {badge} {info_hdr} {cleaned_info_body}"
+            full_card_text = f"{primary_text} {_CROSS_REF_RE.sub('', _strip_markdown(block))}"
+
             catalog.append({
                 "id": f"bp-{len(catalog) + 1:02d}",
                 "title": title,
@@ -167,14 +310,16 @@ def extract_blueprints_catalog(index_md: str) -> List[Dict]:
                 "track_title": track_title,
                 "is_flagship_open": is_open,
                 "badge": badge,
+                "category_slug": cat_slug,
+                "category_title": cat_title,
                 "primary_svg": svg_urls[0],
                 "svg_urls": svg_urls,
                 "svg_count": len(svg_urls),
                 "deep_dive_url": deep_url,
                 "repo_urls": repos,
                 "video_urls": videos,
-                "clouds": _classify_clouds(blob, track_title),
-                "roles": _classify_roles(blob, track_title),
+                "clouds": _classify_clouds(primary_text, full_card_text, cat_slug),
+                "roles": _classify_roles(primary_text, full_card_text, cat_slug),
                 "summary": summary,
             })
 
@@ -187,13 +332,35 @@ def render_blueprints_gallery_md(catalog: List[Dict]) -> str:
     """Render v2-docs/blueprints.md as a filterable visual gallery of all blueprints."""
     total = len(catalog)
     tracks: Dict[int, Dict] = {}
+    cat_meta: Dict[str, Dict] = {}
     for item in catalog:
         tnum = item["track_number"]
         tracks.setdefault(tnum, {"title": item["track_title"], "items": []})["items"].append(item)
+        cslug = item.get("category_slug") or item["deep_dive_url"].partition("#")[0].strip("/") or "devops"
+        ctitle = item.get("category_title") or get_readable_category(cslug)
+        entry = cat_meta.setdefault(cslug, {"title": ctitle, "count": 0})
+        entry["count"] += 1
 
-    cloud_filters = ["Azure", "AWS", "GCP", "Kubernetes & CNCF", "EU Sovereign & On-Prem"]
-    role_filters = ["Platform & IaC", "Kubernetes & SRE", "AI & MLOps", "Security & Governance", "FinOps & Strategy"]
+    cat_options = sorted(cat_meta.items(), key=lambda kv: (-kv[1]["count"], kv[1]["title"].lower()))
+
+    cloud_filters = [
+        "Kubernetes & CNCF",
+        "Azure",
+        "AWS",
+        "EU Sovereign & On-Prem",
+        "GCP",
+        "Multi-Cloud & Agnostic",
+    ]
+    role_filters = [
+        "Kubernetes & SRE",
+        "Platform & IaC",
+        "Security & Governance",
+        "AI & MLOps",
+        "FinOps & Strategy",
+    ]
     asset_defs = [
+        ("Flagship Open", "⭐ Open Flagships", lambda it: bool(it.get("is_flagship_open"))),
+        ("Multi-Diagram", "🖼️ Multi-SVG", lambda it: int(it.get("svg_count", 1)) > 1),
         ("Has Companion Video", "📺 Video Series", lambda it: bool(it.get("video_urls"))),
         ("Has GitHub Repo", "🐙 GitHub Repo", lambda it: bool(it.get("repo_urls"))),
     ]
@@ -208,28 +375,29 @@ def render_blueprints_gallery_md(catalog: List[Dict]) -> str:
         'name: "Nubenetes Visual Architecture Blueprints Gallery"',
         "trust: verified",
         "freshness: active",
-        f'description: "Interactive visual catalog of all {total} original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints."',
+        f'description: "Interactive visual catalog of all {total} original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints across {len(cat_options)} Category Hubs."',
         "search:",
         "  boost: 3",
         "---",
         "",
         "# Visual Architecture Blueprints Gallery",
         "",
-        f'!!! info "{total} Original Dark-Slate Vector Architecture Blueprints Across {len(tracks)} Balanced Domain Tracks"',
-        f"    Browse and filter all **{total} Nubenetes vector SVG blueprints** by cloud ecosystem, engineering role, or domain track. Every card links directly to its full **Category Deep Dive** (comparison matrix, YAML/CLI patterns, and HTTP-200 official references), full-resolution vector SVG, and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.",
+        f'!!! info "{total} Original Dark-Slate Vector Architecture Blueprints Across {len(tracks)} Balanced Domain Tracks and {len(cat_options)} Category Hubs"',
+        f"    Browse and filter all **{total} Nubenetes vector SVG blueprints** by **Cloud**, **Engineering Role**, **Category Hub**, or **Track** — switch between the visual **Grid** and **Compact** index, or click any diagram to zoom, pan, and step through filtered blueprints with `← / →`. Every card links straight to its full **Category Deep Dive** and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.",
         "",
         '<div class="nb-bp-gallery" markdown="0">',
         '<div class="nb-bp-gallery-controls">',
         '<div class="nb-bp-controls-top">',
         '<div class="v2-search-wrapper">',
         '<label for="nb-bp-search" class="visually-hidden">Filter architecture blueprints</label>',
-        '<input id="nb-bp-search" type="search" class="v2-search-input" placeholder="Search blueprints (e.g. CAF, WAF, eBPF, RAG, Karpenter, DORA)..." autocomplete="off" />',
+        '<input id="nb-bp-search" type="search" class="v2-search-input" placeholder="Search blueprints, tech, or hubs (e.g. CAF, eBPF, RAG, Karpenter, 2030)..." autocomplete="off" />',
+        '<button type="button" id="nb-bp-search-clear" class="v2-search-clear" aria-label="Clear blueprint search" hidden>&times;</button>',
         '<kbd class="v2-shortcut-hint" aria-hidden="true">/</kbd>',
         '</div>',
         '<div class="v2-sort-group">',
         '<label for="nb-bp-track" class="v2-sort-label">Track</label>',
         '<select id="nb-bp-track" class="v2-sort-select">',
-        '<option value="all" selected>All 7 Tracks</option>',
+        f'<option value="all" selected>All {len(tracks)} Tracks</option>',
     ]
     for tnum in sorted(tracks.keys()):
         ttitle = html.escape(tracks[tnum]["title"])
@@ -238,46 +406,98 @@ def render_blueprints_gallery_md(catalog: List[Dict]) -> str:
     lines.extend([
         '</select>',
         '</div>',
+        '<div class="v2-sort-group">',
+        '<label for="nb-bp-category" class="v2-sort-label">Category</label>',
+        '<select id="nb-bp-category" class="v2-sort-select">',
+        f'<option value="all" selected>All {len(cat_options)} Category Hubs</option>',
+    ])
+    for cslug, cinfo in cat_options:
+        lines.append(
+            f'<option value="{html.escape(cslug, quote=True)}">{html.escape(cinfo["title"])} ({cinfo["count"]})</option>'
+        )
+    lines.extend([
+        '</select>',
         '</div>',
-        '<div class="nb-bp-pill-row" role="group" aria-label="Filter blueprints by Cloud, Role, or Companion Asset">',
+        '<div class="v2-segmented nb-bp-view-switch" role="group" aria-label="Gallery view density">',
+        '<button type="button" class="v2-seg-btn nb-bp-view-btn" data-bp-view="grid" aria-pressed="true" title="Visual card grid">▦ Grid</button>',
+        '<button type="button" class="v2-seg-btn nb-bp-view-btn" data-bp-view="compact" aria-pressed="false" title="Compact high-density index">☰ Compact</button>',
+        '</div>',
+        '</div>',
+        '<div class="nb-bp-pill-toolbar" role="toolbar" focusgroup="toolbar wrap" aria-label="Filter blueprints by Cloud, Role, or Format">',
+        '<div class="nb-bp-facet-group" role="group" aria-label="All and Cloud Ecosystems">',
         f'<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">{total}</span></button>',
+        '<span class="nb-bp-facet-label" aria-hidden="true">Cloud:</span>',
     ])
     for cf in cloud_filters:
-        cf_esc = html.escape(cf, quote=True)
-        lines.append(f'<button type="button" class="nb-bp-pill" data-bp-filter="{cf_esc}" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">{cf_esc}</span><span class="v2-pill-count">{cloud_counts[cf]}</span></button>')
+        if cloud_counts[cf] > 0:
+            cf_esc = html.escape(cf, quote=True)
+            lines.append(
+                f'<button type="button" class="nb-bp-pill" data-bp-filter="{cf_esc}" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">{cf_esc}</span><span class="v2-pill-count">{cloud_counts[cf]}</span></button>'
+            )
+    lines.extend([
+        '</div>',
+        '<div class="nb-bp-facet-group" role="group" aria-label="Engineering Roles">',
+        '<span class="nb-bp-facet-label" aria-hidden="true">Role:</span>',
+    ])
     for rf in role_filters:
-        rf_esc = html.escape(rf, quote=True)
-        lines.append(f'<button type="button" class="nb-bp-pill" data-bp-filter="{rf_esc}" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">{rf_esc}</span><span class="v2-pill-count">{role_counts[rf]}</span></button>')
+        if role_counts[rf] > 0:
+            rf_esc = html.escape(rf, quote=True)
+            lines.append(
+                f'<button type="button" class="nb-bp-pill" data-bp-filter="{rf_esc}" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">{rf_esc}</span><span class="v2-pill-count">{role_counts[rf]}</span></button>'
+            )
+    lines.extend([
+        '</div>',
+        '<div class="nb-bp-facet-group" role="group" aria-label="Highlights and Companion Assets">',
+        '<span class="nb-bp-facet-label" aria-hidden="true">Highlights:</span>',
+    ])
     for akey, albl, _pred in asset_defs:
         if asset_counts[akey] > 0:
             ak_esc = html.escape(akey, quote=True)
             al_esc = html.escape(albl)
-            lines.append(f'<button type="button" class="nb-bp-pill" data-bp-filter="{ak_esc}" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">{al_esc}</span><span class="v2-pill-count">{asset_counts[akey]}</span></button>')
+            lines.append(
+                f'<button type="button" class="nb-bp-pill" data-bp-filter="{ak_esc}" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">{al_esc}</span><span class="v2-pill-count">{asset_counts[akey]}</span></button>'
+            )
     lines.extend([
         '</div>',
+        '</div>',
         '<div class="v2-filter-stats">',
-        f'<span class="v2-stats-summary">Showing <strong id="nb-bp-visible">{total}</strong> of <strong>{total}</strong> blueprints</span>',
+        f'<span class="v2-stats-summary" role="status" aria-live="polite">Showing <strong id="nb-bp-visible">{total}</strong> of <strong>{total}</strong> blueprints</span>',
         '<button type="button" id="nb-bp-reset" class="v2-reset-btn" hidden>Reset filters</button>',
         '</div>',
+        '</div>',
+        '<div id="nb-bp-empty" class="nb-bp-empty" hidden>',
+        '<p class="nb-bp-empty__title">No architecture blueprints match your current filter combination.</p>',
+        '<p class="nb-bp-empty__sub">Try clearing a facet pill, switching Category Hub or Track to All, or broadening your search term.</p>',
+        '<button type="button" id="nb-bp-empty-reset" class="nb-bp-empty__btn">Reset all filters</button>',
         '</div>',
     ])
 
     card_idx = 0
     for tnum in sorted(tracks.keys()):
         ttitle = html.escape(tracks[tnum]["title"])
+        titems = tracks[tnum]["items"]
         lines.append(f'<section class="nb-bp-track-section" data-track-section="{tnum}">')
-        lines.append(f'<h2>Track {tnum}: {ttitle}</h2>')
+        lines.append(f'<h2>Track {tnum}: {ttitle} <span class="nb-bp-track-count">{len(titems)}</span></h2>')
         lines.append('<div class="nb-bp-grid">')
-        for item in tracks[tnum]["items"]:
+        for item in titems:
             card_idx += 1
+            cslug = item.get("category_slug") or item["deep_dive_url"].partition("#")[0].strip("/") or "devops"
+            ctitle = item.get("category_title") or get_readable_category(cslug)
             card_tags = list(item["clouds"]) + list(item["roles"])
+            if item.get("is_flagship_open"):
+                card_tags.append("Flagship Open")
+            if int(item.get("svg_count", 1)) > 1:
+                card_tags.append("Multi-Diagram")
             if item.get("video_urls"):
                 card_tags.append("Has Companion Video")
             if item.get("repo_urls"):
                 card_tags.append("Has GitHub Repo")
             tags_joined = "|".join(card_tags)
             svgs_joined = "|".join(item["svg_urls"])
-            search_blob = f"{item['title']} {item['badge']} {item['summary']} {item['track_title']} {' '.join(card_tags)}"
+            search_blob = (
+                f"{item['title']} {item['badge']} {item['summary']} {item['track_title']} "
+                f"{ctitle} {cslug} {' '.join(card_tags)}"
+            )
             lazy_attrs = "" if card_idx <= 2 else ' loading="lazy" decoding="async"'
             title_esc = html.escape(item["title"])
             title_attr = html.escape(item["title"], quote=True)
@@ -285,13 +505,19 @@ def render_blueprints_gallery_md(catalog: List[Dict]) -> str:
             summary_esc = html.escape(item["summary"])
             svg_esc = html.escape(item["primary_svg"], quote=True)
             deep_esc = html.escape(item["deep_dive_url"], quote=True)
+            cslug_esc = html.escape(cslug, quote=True)
+            ctitle_esc = html.escape(ctitle)
+            ctitle_attr = html.escape(ctitle, quote=True)
+            anchor_esc = html.escape(item["anchor"], quote=True)
 
             lines.append(
                 f'<article class="nb-bp-card" data-track="{tnum}" '
+                f'data-cat="{cslug_esc}" '
                 f'data-tags="{html.escape(tags_joined, quote=True)}" '
                 f'data-svgs="{html.escape(svgs_joined, quote=True)}" '
                 f'data-bp-title="{title_attr}" '
                 f'data-deep-url="{deep_esc}" '
+                f'data-home-url="/#{anchor_esc}" '
                 f'data-search="{html.escape(search_blob, quote=True)}">'
             )
             lines.append(
@@ -302,16 +528,34 @@ def render_blueprints_gallery_md(catalog: List[Dict]) -> str:
             )
             lines.append('<div class="nb-bp-card__body">')
             lines.append('<div class="nb-bp-card__badges">')
+            lines.append(
+                f'<button type="button" class="nb-bp-card__cat-chip" data-bp-cat-jump="{cslug_esc}" '
+                f'title="Filter blueprints in {ctitle_attr}">📂 {ctitle_esc}</button>'
+            )
+            if item.get("is_flagship_open"):
+                lines.append('<span class="nb-bp-card__flagship">⭐ Flagship</span>')
             lines.append(f'<span class="nb-bp-card__badge">{badge_esc}</span>')
             lines.append('</div>')
             lines.append(f'<h3 class="nb-bp-card__title">{title_esc}</h3>')
             if summary_esc:
                 lines.append(f'<p class="nb-bp-card__summary">{summary_esc}</p>')
+            lines.append('<div class="nb-bp-card__tags">')
+            for tg in list(item["clouds"]) + list(item["roles"]):
+                tg_esc = html.escape(tg, quote=True)
+                lines.append(
+                    f'<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="{tg_esc}" '
+                    f'title="Toggle filter: {tg_esc}">{html.escape(tg)}</button>'
+                )
+            lines.append('</div>')
             lines.append('<div class="nb-bp-card__actions">')
             lines.append(f'<a class="nb-bp-card__action" href="{deep_esc}">📖 Deep Dive</a>')
             lines.append(
                 f'<a class="nb-bp-card__action nb-bp-card__action--svg" href="{svg_esc}" target="_blank" rel="noopener noreferrer">'
                 f'🔍 SVG{" (" + str(item["svg_count"]) + ")" if item["svg_count"] > 1 else ""} ↗</a>'
+            )
+            lines.append(
+                f'<a class="nb-bp-card__action nb-bp-card__action--home" href="/#{anchor_esc}" '
+                f'title="View in Homepage Track {tnum}">🏠 Track {tnum}</a>'
             )
             if item["repo_urls"]:
                 repo_esc = html.escape(item["repo_urls"][0], quote=True)
