@@ -6643,15 +6643,40 @@ If you already understand Docker, Kubernetes, and PostgreSQL, you already unders
 
 > **FinOps Rule (`€`):** Avoid paying `~€250–€600+/mo` in fixed always-on control-plane fees for managed `MWAA` / `Cloud Composer` environments when your pipeline stays inside a single lakehouse (`DABs` or Snowflake Dynamic Tables cost `€0.00` extra); invest in **Apache Airflow 3** or **Dagster** once orchestration spans multiple clouds, warehouses, CDC streams, and Kubernetes/OpenShift workloads.
 
+### 6. Multi-IaC Tooling and Multi-CI/CD Pipeline Matrix (GitHub Actions, Azure DevOps, GitLab CI, Jenkins, Argo CD and Flux)
+
+#### Multi-IaC Comparison Across Cloud Data Platforms
+
+| IaC Tool | Best-Fit Lakehouse Layer | Keyless Auth &amp; State Strategy | Enterprise Sweet Spot |
+| :--- | :--- | :--- | :--- |
+| **[Terraform](terraform.md) &amp; [OpenTofu](https://opentofu.org/docs/intro/)** | Stage-1 Cloud VPC/Storage/Workspaces + Stage-2 Unity Catalog / Snowflake RBAC / Warehouses | Remote encrypted state (`OpenTofu` native state/plan encryption) + short-lived **OIDC** | Universal multi-cloud standard (`databricks/databricks`, `snowflakedb/snowflake`, AWS/Azure/GCP) |
+| **Azure Bicep &amp; AVM** | Stage-1 Azure Landing Zone (`Microsoft.Databricks/workspaces`, Private Link, ADLS Gen2, Fabric) | Zero state file (ARM resource graph) + Entra **Workload Identity Federation** | Azure-native teams pairing Bicep Stage-1 with Terraform/DABs Stage-2 |
+| **[AWS CDK &amp; CloudFormation](aws-iac.md)** | AWS S3 Tables, Glue, Redshift Serverless, PrivateLink, IAM &amp; KMS | CloudFormation stacks + IAM OIDC roles | AWS-first platform engineering shops using TypeScript/Python CDK |
+| **[Pulumi](pulumi.md)** | Databricks, Snowflake &amp; cloud resources in Python, TypeScript, Go, or .NET | Encrypted state backend + OIDC + native unit tests | Data/ML teams preferring full programming languages over HCL |
+| **[Crossplane](crossplane.md) + GitOps** | Kubernetes-native CRDs reconciling cloud buckets, IAM, and DBs continuously | Cluster identity (Pod/Workload Identity) reconciled via Argo CD / Flux CD | Platform teams offering self-service Kubernetes `Claim` catalogs |
+| **Helm + Operator CRDs** | ClickHouse Operator, Trino, StarRocks, Spark Operator, Airflow 3 on K8s / OpenShift 5 | Git-versioned `values.yaml` + sealed/external secrets | On-premises, air-gapped, and EU sovereign Kubernetes lakehouses |
+
+*IaC PR Runners &amp; Policy Gates:* Pair Terraform/OpenTofu with **[Atlantis](https://www.runatlantis.io/docs/)** (self-hosted PR `plan`/`apply`), `HCP Terraform`, `Spacelift`, or `env0` for locked concurrent state, OPA/Rego policy checks, and drift detection.
+
+#### Five-Platform CI/CD Pipeline Comparison
+
+| CI/CD Platform | Keyless OIDC / Identity Mechanism | PR Preview &amp; Data Diff Gate | Production Approval &amp; Rollback | Primary Enterprise Fit |
+| :--- | :--- | :--- | :--- | :--- |
+| **[GitHub Actions](cicd.md)** | `permissions: id-token: write` → AWS/Azure/GCP/Databricks/Snowflake OIDC | `tofu/terraform plan` + **[dbt Slim CI](https://docs.getdbt.com/docs/deploy/continuous-integration)** (`state:modified+ --defer`) / `SQLMesh` virtual PR / Zero-Copy Clone | GitHub Environments required reviewers + immutable release tags | Cloud-native &amp; OSS repos; fastest ecosystem for Databricks/Snowflake/dbt actions |
+| **Azure DevOps Pipelines** | `AzureCLI@2` w/ **Entra Workload Identity Federation** service connection | Multi-stage YAML PR build validating Bicep/TF + `databricks bundle validate` + `dbt` Slim CI | Environment Approval gates + Branch Policies | Microsoft/Entra enterprises running Azure Databricks, Fabric &amp; AKS |
+| **GitLab CI/CD** | `id_tokens:` OIDC JWT federation (zero static cloud keys) | Review Apps / ephemeral PR clone schemas + built-in Terraform state &amp; SAST scanning | Protected Environments + manual/timed promotion jobs | Regulated EU banks &amp; self-hosted/air-gapped GitLab installations |
+| **[Jenkins](jenkins.md) on K8s** | Ephemeral pod agents (`kubernetes` plugin) + OAuth M2M / Workload Identity | Declarative `Jenkinsfile` running containerized `tofu`, `databricks` CLI, `snow` CLI &amp; `dbt` | `input` approval stage + artifact pinning in Harbor/Artifactory | Enterprises modernizing existing Jenkins estates onto Kubernetes / OpenShift 5 |
+| **[Argo CD](argo.md) &amp; [Flux CD](flux.md)** | Cluster-scoped OIDC / Workload Identity (zero push credentials!) | Automated drift detection + PR preview appsets (`ApplicationSet` / `Kustomization`) | Declarative Git revert rollback for Helm/Operators/Crossplane/Spark CRDs | Continuous pull-based GitOps for K8s/OpenShift OLAP, Airflow 3 &amp; sovereign stacks |
+
 <center markdown="1">
 
 [![Cloud Data Platforms and Open Lakehouse Ecosystem Architecture by Nubenetes](/images/nubenetes_cloud_data_lakehouse_platforms_ecosystem.svg)](/images/nubenetes_cloud_data_lakehouse_platforms_ecosystem.svg)
 
 </center>
 
-*Official References (HTTP-200 Verified):* **[Apache Iceberg](https://iceberg.apache.org/docs/latest/)** · **[Delta Lake &amp; UniForm](https://docs.delta.io/index.html)** · **[Apache Hudi](https://hudi.apache.org/docs/overview/)** · **[Unity Catalog OSS](https://github.com/unitycatalog/unitycatalog)** · **[Apache Polaris](https://polaris.apache.org/)** · **[Databricks Docs](https://docs.databricks.com/aws/en/)** · **[Snowflake Docs](https://docs.snowflake.com/en/user-guide/intro-key-concepts)** · **[Microsoft Fabric](https://learn.microsoft.com/en-us/fabric/fundamentals/microsoft-fabric-overview)** · **[Google BigQuery](https://docs.cloud.google.com/bigquery/docs/introduction)** · **[AWS Redshift](https://docs.aws.amazon.com/redshift/latest/mgmt/welcome.html)** · **[Amazon S3 Tables](https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-tables.html)** · **[ClickHouse](https://clickhouse.com/docs)** · **[Trino](https://trino.io/docs/current/)** · **[DuckDB](https://duckdb.org/docs/)** · **[dbt](https://docs.getdbt.com/)** · **[Apache Airflow 3 Docs](https://airflow.apache.org/docs/apache-airflow/stable/index.html)** · **[Airflow Helm Chart](https://airflow.apache.org/docs/helm-chart/stable/index.html)** · **[AWS MWAA](https://docs.aws.amazon.com/mwaa/latest/userguide/what-is-mwaa.html)** · **[GCP Cloud Composer](https://cloud.google.com/composer/docs/concepts/overview)** · **[Microsoft Fabric Airflow Jobs](https://learn.microsoft.com/en-us/fabric/data-factory/apache-airflow-jobs-concepts)** · **[Red Hat OpenShift 5](https://www.redhat.com/en/technologies/cloud-computing/openshift-5)**.
+*Official References (HTTP-200 Verified):* **[Apache Iceberg](https://iceberg.apache.org/docs/latest/)** · **[Delta Lake &amp; UniForm](https://docs.delta.io/index.html)** · **[Apache Hudi](https://hudi.apache.org/docs/overview/)** · **[Unity Catalog OSS](https://github.com/unitycatalog/unitycatalog)** · **[Apache Polaris](https://polaris.apache.org/)** · **[Databricks Docs](https://docs.databricks.com/aws/en/)** · **[Snowflake Docs](https://docs.snowflake.com/en/user-guide/intro-key-concepts)** · **[Microsoft Fabric](https://learn.microsoft.com/en-us/fabric/fundamentals/microsoft-fabric-overview)** · **[Google BigQuery](https://docs.cloud.google.com/bigquery/docs/introduction)** · **[AWS Redshift](https://docs.aws.amazon.com/redshift/latest/mgmt/welcome.html)** · **[Amazon S3 Tables](https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-tables.html)** · **[ClickHouse](https://clickhouse.com/docs)** · **[Trino](https://trino.io/docs/current/)** · **[DuckDB](https://duckdb.org/docs/)** · **[dbt](https://docs.getdbt.com/)** · **[dbt Continuous Integration](https://docs.getdbt.com/docs/deploy/continuous-integration)** · **[Apache Airflow 3 Docs](https://airflow.apache.org/docs/apache-airflow/stable/index.html)** · **[Airflow Helm Chart](https://airflow.apache.org/docs/helm-chart/stable/index.html)** · **[AWS MWAA](https://docs.aws.amazon.com/mwaa/latest/userguide/what-is-mwaa.html)** · **[GCP Cloud Composer](https://cloud.google.com/composer/docs/concepts/overview)** · **[Microsoft Fabric Airflow Jobs](https://learn.microsoft.com/en-us/fabric/data-factory/apache-airflow-jobs-concepts)** · **[OpenTofu](https://opentofu.org/docs/intro/)** · **[Crossplane](https://docs.crossplane.io/latest/)** · **[Atlantis](https://www.runatlantis.io/docs/)** · **[GitHub Actions OIDC](https://docs.github.com/en/actions/security-for-github-actions/security-hardening-your-deployments/about-security-hardening-with-openid-connect)** · **[Azure DevOps Workload Identity](https://learn.microsoft.com/en-us/azure/devops/pipelines/library/connect-to-azure)** · **[GitLab OIDC](https://docs.gitlab.com/ci/cloud_services/)** · **[Jenkins Kubernetes Plugin](https://plugins.jenkins.io/kubernetes/)** · **[Argo CD](https://argo-cd.readthedocs.io/en/stable/)** · **[Flux CD](https://fluxcd.io/flux/)** · **[Red Hat OpenShift 5](https://www.redhat.com/en/technologies/cloud-computing/openshift-5)**.
 
-*Cross-Linked Hubs:* [Databricks and Lakehouse Platform](databricks.md) · [Snowflake AI Data Cloud](snowflake.md) · [Kubernetes Big Data](kubernetes-bigdata.md) · [Databases and CDC](databases.md) · [Message Queue and Kafka](message-queue.md) · [AI Agents and MCP](ai-agents-mcp.md) · [AI RAG and OKF](ai-rag-okf.md) · [Terraform / OpenTofu](terraform.md) · [Cloud FinOps](finops.md) · [EU Sovereign Cloud](eu-sovereign-cloud.md).
+*Cross-Linked Hubs:* [Databricks and Lakehouse Platform](databricks.md) · [Snowflake AI Data Cloud](snowflake.md) · [Kubernetes Big Data](kubernetes-bigdata.md) · [Databases and CDC](databases.md) · [Message Queue and Kafka](message-queue.md) · [AI Agents and MCP](ai-agents-mcp.md) · [AI RAG and OKF](ai-rag-okf.md) · [Infrastructure as Code](iac.md) · [Terraform / OpenTofu](terraform.md) · [Pulumi](pulumi.md) · [Crossplane](crossplane.md) · [AWS IaC](aws-iac.md) · [CI/CD Pipelines](cicd.md) · [Git &amp; PR Governance](git.md) · [GitOps](gitops.md) · [Argo CD](argo.md) · [Flux CD](flux.md) · [Jenkins](jenkins.md) · [Cloud FinOps](finops.md) · [EU Sovereign Cloud](eu-sovereign-cloud.md).
 """,
     "databricks.md": """## Architectural Blueprint: Databricks Enterprise Reference Architecture — Control vs. Compute Planes, Unity Catalog, Terraform, DABs and Mosaic AI
 
@@ -6668,9 +6693,9 @@ If you already understand Docker, Kubernetes, and PostgreSQL, you already unders
 | **Serverless Jobs / Lakeflow (DLT)** | Databricks-managed isolated pool | **`&lt; 15 sec`** | Low-Medium *(zero idle VMs)* | Bursting pipelines without VPC subnet IP exhaustion |
 | **Mosaic AI Serving &amp; Vector Search** | Managed GPU/CPU serverless endpoints | Scale-to-zero / warm | Token or GPU-hr | Governed LLM endpoints, RAG indexes inheriting **Unity Catalog ACLs** |
 
-### 2. Minimal 2-Stage IaC and GitOps Snippets (`Terraform` + `DABs`, Placeholders Only)
+### 2. Multi-IaC (2-Stage Terraform/OpenTofu, Azure Bicep, Pulumi) and Multi-CI/CD Pipelines (GitHub Actions, Azure DevOps, GitLab CI, Jenkins)
 
-Always split Databricks IaC into **Stage 1** (`VPC/VNet`, `CMK`, `PrivateLink`, `Workspace`) and **Stage 2** (`Unity Catalog`, `Grants`, `SQL Warehouses`, `Cluster Policies`) to avoid chicken-and-egg provider authentication failures:
+Always split Databricks IaC into **Stage 1** (`VPC/VNet`, `CMK`, `PrivateLink`, `Workspace` via **Terraform/OpenTofu**, **Azure Bicep/AVM**, **AWS CDK**, or **Pulumi**) and **Stage 2** (`Unity Catalog`, `Grants`, `SQL Warehouses`, `Cluster Policies` via **`databricks/databricks`** TF/OpenTofu or **`pulumi/databricks`**) to avoid chicken-and-egg provider authentication failures:
 
 ```hcl
 # Stage 2: Workspace & Unity Catalog governance via databricks/databricks (placeholders only)
@@ -6726,6 +6751,50 @@ resources:
             autoscale: { min_workers: 1, max_workers: 4 }
 ```
 
+```yaml
+# .github/workflows/databricks-cicd.yml — Keyless OIDC GitHub Actions (placeholders only)
+permissions:
+  id-token: write
+  contents: read
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: prod
+    steps:
+      - uses: actions/checkout@v4
+      - uses: azure/login@v2  # Replace with aws-actions/configure-aws-credentials or google-github-actions/auth
+        with:
+          client-id: "00000000-0000-0000-0000-000000000000"
+          tenant-id: "00000000-0000-0000-0000-000000000000"
+          subscription-id: "00000000-0000-0000-0000-000000000000"
+      - run: |
+          tofu -chdir=infra/stage2 init && tofu -chdir=infra/stage2 plan -out=tfplan
+          databricks bundle validate -t prod
+          databricks bundle deploy -t prod
+```
+
+```yaml
+# azure-pipelines.yml — Azure DevOps Pipelines w/ Entra Workload Identity Federation (placeholders only)
+trigger: [main]
+stages:
+  - stage: DeployProd
+    jobs:
+      - job: BundleAndIaC
+        pool: { vmImage: ubuntu-latest }
+        steps:
+          - task: AzureCLI@2
+            inputs:
+              azureSubscription: 'sc-databricks-prod-wif'
+              scriptType: bash
+              scriptLocation: inlineScript
+              inlineScript: |
+                databricks bundle validate -t prod
+                databricks bundle deploy -t prod
+```
+
+- **GitLab CI (`id_tokens` OIDC JWT)**: Issue a short-lived JWT (`aud: https://example.com`) exchanged for cloud/Databricks OAuth M2M tokens inside protected `prod` environments — zero PATs stored in CI/CD variables.
+- **Jenkins on Kubernetes (`kubernetes` Plugin)**: Run ephemeral agent pods containing pinned `tofu`, `databricks` Go CLI, and `pytest`, authenticating via Workload Identity / OAuth M2M credentials with an explicit `input` promotion gate before `bundle deploy -t prod`.
+
 ### 3. Production Pitfalls, Kubernetes Tie-In and DBU FinOps
 
 1. **All-Purpose Jobs Penalty (`2–3×` DBUs):** Never schedule recurring production ETL onto shared interactive clusters — enforce ephemeral **Jobs Compute** or **Serverless Jobs** via DABs and cap interactive auto-termination at `<= 30 min` using **Cluster Policies**.
@@ -6740,9 +6809,9 @@ resources:
 
 </center>
 
-*Official References (HTTP-200 Verified):* **[Databricks Documentation](https://docs.databricks.com/aws/en/)** · **[Azure Databricks Intro](https://learn.microsoft.com/en-us/azure/databricks/introduction/)** · **[Unity Catalog Docs](https://docs.databricks.com/aws/en/data-governance/unity-catalog/)** · **[Unity Catalog OSS](https://github.com/unitycatalog/unitycatalog)** · **[Delta Lake &amp; UniForm](https://docs.delta.io/index.html)** · **[Terraform Provider Docs](https://registry.terraform.io/providers/databricks/databricks/latest/docs)** · **[Asset Bundles (DABs)](https://docs.databricks.com/aws/en/dev-tools/bundles/)** · **[Databricks CLI](https://github.com/databricks/cli)** · **[Mosaic AI &amp; ML](https://docs.databricks.com/aws/en/machine-learning)** · **[MLflow 3](https://github.com/mlflow/mlflow)**.
+*Official References (HTTP-200 Verified):* **[Databricks Documentation](https://docs.databricks.com/aws/en/)** · **[Azure Databricks Intro](https://learn.microsoft.com/en-us/azure/databricks/introduction/)** · **[Unity Catalog Docs](https://docs.databricks.com/aws/en/data-governance/unity-catalog/)** · **[Unity Catalog OSS](https://github.com/unitycatalog/unitycatalog)** · **[Delta Lake &amp; UniForm](https://docs.delta.io/index.html)** · **[Terraform Provider Docs](https://registry.terraform.io/providers/databricks/databricks/latest/docs)** · **[Asset Bundles (DABs)](https://docs.databricks.com/aws/en/dev-tools/bundles/)** · **[Databricks CI/CD Guide](https://docs.databricks.com/aws/en/dev-tools/ci-cd/)** · **[Databricks GitHub Actions](https://docs.databricks.com/aws/en/dev-tools/ci-cd/github)** · **[Azure Databricks Azure DevOps CI/CD](https://learn.microsoft.com/en-us/azure/databricks/dev-tools/ci-cd/azure-devops)** · **[Azure Databricks Bicep Reference](https://learn.microsoft.com/en-us/azure/templates/microsoft.databricks/workspaces)** · **[Pulumi Databricks](https://www.pulumi.com/registry/packages/databricks/)** · **[Databricks CLI](https://github.com/databricks/cli)** · **[Mosaic AI &amp; ML](https://docs.databricks.com/aws/en/machine-learning)** · **[MLflow 3](https://github.com/mlflow/mlflow)**.
 
-*Cross-Linked Hubs:* [Cloud Data Platforms and Open Lakehouse](lakehouse-data-platforms.md) · [Snowflake AI Data Cloud](snowflake.md) · [Azure Storage &amp; ADLS Gen2](azure.md#architectural-blueprint-microsoft-azure-storage-architecture-core-services-blob-tiering-redundancy-and-zero-trust-data-protection) · [Terraform / OpenTofu](terraform.md) · [MLOps Platform Architecture](mlops.md) · [AI Agents and MCP](ai-agents-mcp.md).
+*Cross-Linked Hubs:* [Cloud Data Platforms and Open Lakehouse](lakehouse-data-platforms.md) · [Snowflake AI Data Cloud](snowflake.md) · [Azure Storage &amp; ADLS Gen2](azure.md#architectural-blueprint-microsoft-azure-storage-architecture-core-services-blob-tiering-redundancy-and-zero-trust-data-protection) · [Terraform / OpenTofu](terraform.md) · [Pulumi](pulumi.md) · [CI/CD Pipelines](cicd.md) · [Jenkins](jenkins.md) · [MLOps Platform Architecture](mlops.md) · [AI Agents and MCP](ai-agents-mcp.md).
 """,
     "snowflake.md": """## Architectural Blueprint: Snowflake Enterprise Reference Architecture — Shared-Data Warehouses, Iceberg, Snowpark Container Services, Terraform and Cortex AI
 
@@ -6760,7 +6829,7 @@ Think of **SPCS** as a governed, single-tenant managed Kubernetes runtime sittin
 | **`Pod` / `Deployment` YAML** | **SPCS Service Spec YAML** | Standard OCI image, probes, mounts, secret injection, public/internal endpoints |
 | **Default-Deny `NetworkPolicy`** | **External Access Integrations** | All outbound egress blocked unless domains/APIs are explicitly allow-listed |
 
-### 2. Minimal IaC and SPCS Manifests (`Terraform` + `Service Spec`, Placeholders Only)
+### 2. Multi-IaC (Terraform/OpenTofu, Pulumi), SPCS and Zero-Copy Clone CI/CD Pipelines (GitHub Actions, Azure DevOps, GitLab CI, Jenkins)
 
 ```hcl
 # Platform layer via snowflakedb/snowflake (key-pair/OIDC auth — zero ACCOUNTADMIN in CI)
@@ -6804,6 +6873,35 @@ spec:
       public: false
 ```
 
+```yaml
+# .github/workflows/snowflake-pr-ci.yml — Zero-Copy Clone + dbt Slim CI + snow CLI (placeholders only)
+on:
+  pull_request:
+    types: [opened, synchronize, closed]
+permissions:
+  id-token: write
+  contents: read
+jobs:
+  pr_preview:
+    if: github.event.action != 'closed'
+    runs-on: ubuntu-latest
+    env:
+      PR_DB: PR_${{ github.event.pull_request.number }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          snow sql -q "CREATE OR REPLACE TRANSIENT DATABASE ${PR_DB} CLONE PROD_ANALYTICS;"
+          dbt build --select state:modified+ --defer --state ./prod-manifest --vars "{target_db: '${PR_DB}'}"
+  pr_cleanup:
+    if: github.event.action == 'closed'
+    runs-on: ubuntu-latest
+    steps:
+      - run: snow sql -q "DROP DATABASE IF EXISTS PR_${{ github.event.pull_request.number }};"
+```
+
+- **Azure DevOps Pipelines, GitLab CI (`id_tokens`) &amp; Jenkins K8s Agents**: Reuse the exact same keyless OIDC / RSA key-pair auth (`snow` CLI + `tofu`/`pulumi` + `schemachange` / `dbt` Slim CI) — zero `ACCOUNTADMIN` or static passwords in any CI variable store.
+- **Snowflake Native Git Integration**: Mirror GitHub, Azure DevOps, or GitLab repos directly inside Snowflake and invoke declarative SQL/Python/SPCS deployments via `EXECUTE IMMEDIATE FROM @repo/branches/main/deploy.sql`.
+
 ### 3. Credit FinOps Traps and Zero-Trust Guardrails
 
 1. **60-Second Minimum Billing &amp; Chatty Polling:** Every warehouse wake-up bills a minimum of **60 seconds** even for a `0.2s` query. Health probes, Grafana panels, or BI auto-refresh hitting every 2 minutes keep warehouses billed continuously — route health checks elsewhere and enforce `auto_suspend = 60` + `initially_suspended = true`.
@@ -6817,8 +6915,8 @@ spec:
 
 </center>
 
-*Official References (HTTP-200 Verified):* **[Snowflake Key Concepts](https://docs.snowflake.com/en/user-guide/intro-key-concepts)** · **[Native Apache Iceberg Tables](https://docs.snowflake.com/en/user-guide/tables-iceberg)** · **[Apache Polaris Docs](https://polaris.apache.org/)** · **[Snowpark Container Services (SPCS)](https://docs.snowflake.com/en/developer-guide/snowpark-container-services/overview)** · **[Terraform Provider Docs](https://registry.terraform.io/providers/snowflakedb/snowflake/latest/docs)** · **[Snowflake CLI (`snow`)](https://github.com/snowflakedb/snowflake-cli)** · **[Schemachange](https://github.com/Snowflake-Labs/schemachange)** · **[dbt Docs](https://docs.getdbt.com/)** · **[Cortex AISQL &amp; Analyst](https://docs.snowflake.com/en/user-guide/snowflake-cortex/aisql)** · **[Snowflake Labs MCP Server](https://github.com/Snowflake-Labs/mcp)**.
+*Official References (HTTP-200 Verified):* **[Snowflake Key Concepts](https://docs.snowflake.com/en/user-guide/intro-key-concepts)** · **[Native Apache Iceberg Tables](https://docs.snowflake.com/en/user-guide/tables-iceberg)** · **[Apache Polaris Docs](https://polaris.apache.org/)** · **[Snowpark Container Services (SPCS)](https://docs.snowflake.com/en/developer-guide/snowpark-container-services/overview)** · **[Terraform Provider Docs](https://registry.terraform.io/providers/snowflakedb/snowflake/latest/docs)** · **[Snowflake CLI Docs](https://docs.snowflake.com/en/developer-guide/snowflake-cli/index)** · **[Snowflake Git Integration](https://docs.snowflake.com/en/developer-guide/git/git-overview)** · **[Pulumi Snowflake](https://www.pulumi.com/registry/packages/snowflake/)** · **[Snowflake CLI (`snow`)](https://github.com/snowflakedb/snowflake-cli)** · **[Schemachange](https://github.com/Snowflake-Labs/schemachange)** · **[dbt Docs](https://docs.getdbt.com/)** · **[dbt Continuous Integration](https://docs.getdbt.com/docs/deploy/continuous-integration)** · **[Cortex AISQL &amp; Analyst](https://docs.snowflake.com/en/user-guide/snowflake-cortex/aisql)** · **[Snowflake Labs MCP Server](https://github.com/Snowflake-Labs/mcp)**.
 
-*Cross-Linked Hubs:* [Cloud Data Platforms and Open Lakehouse](lakehouse-data-platforms.md) · [Databricks and Lakehouse Platform](databricks.md) · [Databases and Liquibase/CDC](databases.md) · [Terraform / OpenTofu](terraform.md) · [Cloud FinOps](finops.md) · [AI Agents and MCP](ai-agents-mcp.md).
+*Cross-Linked Hubs:* [Cloud Data Platforms and Open Lakehouse](lakehouse-data-platforms.md) · [Databricks and Lakehouse Platform](databricks.md) · [Databases and Liquibase/CDC](databases.md) · [Terraform / OpenTofu](terraform.md) · [Pulumi](pulumi.md) · [CI/CD Pipelines](cicd.md) · [GitOps](gitops.md) · [Cloud FinOps](finops.md) · [AI Agents and MCP](ai-agents-mcp.md).
 """,
 }

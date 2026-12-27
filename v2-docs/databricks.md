@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Databricks and Lakehouse Platform: Unity Catalog, IaC, Kubernetes and Mosaic AI"
 dimension: "Data & Advanced Analytics"
-resource_count: 12
-fresh_2025_2026_count: 12
+resource_count: 15
+fresh_2025_2026_count: 15
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/databricks.md"
@@ -15,7 +15,7 @@ search:
 # Databricks and Lakehouse Platform: Unity Catalog, IaC, Kubernetes and Mosaic AI
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Data &amp; Advanced Analytics</span><span class="v2-intel-chip"><strong>12</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>12</strong> Fresh (2025–2026)</span><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-databricks-enterprise-reference-architecture-control-vs-compute-planes-unity-catalog-terraform-dabs-and-mosaic-ai">📐 1 Blueprint ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 12 Links ↓</a><a class="v2-intel-v1" href="/v1/databricks/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Data &amp; Advanced Analytics</span><span class="v2-intel-chip"><strong>15</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>15</strong> Fresh (2025–2026)</span><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-databricks-enterprise-reference-architecture-control-vs-compute-planes-unity-catalog-terraform-dabs-and-mosaic-ai">📐 1 Blueprint ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 15 Links ↓</a><a class="v2-intel-v1" href="/v1/databricks/">📚 V1 Archive ↗</a></div>
 </div>
 
 !!! abstract "Deep-Dive Topic Pages"
@@ -36,9 +36,9 @@ search:
 | **Serverless Jobs / Lakeflow (DLT)** | Databricks-managed isolated pool | **`&lt; 15 sec`** | Low-Medium *(zero idle VMs)* | Bursting pipelines without VPC subnet IP exhaustion |
 | **Mosaic AI Serving &amp; Vector Search** | Managed GPU/CPU serverless endpoints | Scale-to-zero / warm | Token or GPU-hr | Governed LLM endpoints, RAG indexes inheriting **Unity Catalog ACLs** |
 
-### 2. Minimal 2-Stage IaC and GitOps Snippets (`Terraform` + `DABs`, Placeholders Only)
+### 2. Multi-IaC (2-Stage Terraform/OpenTofu, Azure Bicep, Pulumi) and Multi-CI/CD Pipelines (GitHub Actions, Azure DevOps, GitLab CI, Jenkins)
 
-Always split Databricks IaC into **Stage 1** (`VPC/VNet`, `CMK`, `PrivateLink`, `Workspace`) and **Stage 2** (`Unity Catalog`, `Grants`, `SQL Warehouses`, `Cluster Policies`) to avoid chicken-and-egg provider authentication failures:
+Always split Databricks IaC into **Stage 1** (`VPC/VNet`, `CMK`, `PrivateLink`, `Workspace` via **Terraform/OpenTofu**, **Azure Bicep/AVM**, **AWS CDK**, or **Pulumi**) and **Stage 2** (`Unity Catalog`, `Grants`, `SQL Warehouses`, `Cluster Policies` via **`databricks/databricks`** TF/OpenTofu or **`pulumi/databricks`**) to avoid chicken-and-egg provider authentication failures:
 
 ```hcl
 # Stage 2: Workspace & Unity Catalog governance via databricks/databricks (placeholders only)
@@ -94,6 +94,50 @@ resources:
             autoscale: { min_workers: 1, max_workers: 4 }
 ```
 
+```yaml
+# .github/workflows/databricks-cicd.yml — Keyless OIDC GitHub Actions (placeholders only)
+permissions:
+  id-token: write
+  contents: read
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: prod
+    steps:
+      - uses: actions/checkout@v4
+      - uses: azure/login@v2  # Replace with aws-actions/configure-aws-credentials or google-github-actions/auth
+        with:
+          client-id: "00000000-0000-0000-0000-000000000000"
+          tenant-id: "00000000-0000-0000-0000-000000000000"
+          subscription-id: "00000000-0000-0000-0000-000000000000"
+      - run: |
+          tofu -chdir=infra/stage2 init && tofu -chdir=infra/stage2 plan -out=tfplan
+          databricks bundle validate -t prod
+          databricks bundle deploy -t prod
+```
+
+```yaml
+# azure-pipelines.yml — Azure DevOps Pipelines w/ Entra Workload Identity Federation (placeholders only)
+trigger: [main]
+stages:
+  - stage: DeployProd
+    jobs:
+      - job: BundleAndIaC
+        pool: { vmImage: ubuntu-latest }
+        steps:
+          - task: AzureCLI@2
+            inputs:
+              azureSubscription: 'sc-databricks-prod-wif'
+              scriptType: bash
+              scriptLocation: inlineScript
+              inlineScript: |
+                databricks bundle validate -t prod
+                databricks bundle deploy -t prod
+```
+
+- **GitLab CI (`id_tokens` OIDC JWT)**: Issue a short-lived JWT (`aud: https://example.com`) exchanged for cloud/Databricks OAuth M2M tokens inside protected `prod` environments — zero PATs stored in CI/CD variables.
+- **Jenkins on Kubernetes (`kubernetes` Plugin)**: Run ephemeral agent pods containing pinned `tofu`, `databricks` Go CLI, and `pytest`, authenticating via Workload Identity / OAuth M2M credentials with an explicit `input` promotion gate before `bundle deploy -t prod`.
+
 ### 3. Production Pitfalls, Kubernetes Tie-In and DBU FinOps
 
 1. **All-Purpose Jobs Penalty (`2–3×` DBUs):** Never schedule recurring production ETL onto shared interactive clusters — enforce ephemeral **Jobs Compute** or **Serverless Jobs** via DABs and cap interactive auto-termination at `<= 30 min` using **Cluster Policies**.
@@ -108,16 +152,16 @@ resources:
 
 </center>
 
-*Official References (HTTP-200 Verified):* **[Databricks Documentation](https://docs.databricks.com/aws/en/)** · **[Azure Databricks Intro](https://learn.microsoft.com/en-us/azure/databricks/introduction/)** · **[Unity Catalog Docs](https://docs.databricks.com/aws/en/data-governance/unity-catalog/)** · **[Unity Catalog OSS](https://github.com/unitycatalog/unitycatalog)** · **[Delta Lake &amp; UniForm](https://docs.delta.io/index.html)** · **[Terraform Provider Docs](https://registry.terraform.io/providers/databricks/databricks/latest/docs)** · **[Asset Bundles (DABs)](https://docs.databricks.com/aws/en/dev-tools/bundles/)** · **[Databricks CLI](https://github.com/databricks/cli)** · **[Mosaic AI &amp; ML](https://docs.databricks.com/aws/en/machine-learning)** · **[MLflow 3](https://github.com/mlflow/mlflow)**.
+*Official References (HTTP-200 Verified):* **[Databricks Documentation](https://docs.databricks.com/aws/en/)** · **[Azure Databricks Intro](https://learn.microsoft.com/en-us/azure/databricks/introduction/)** · **[Unity Catalog Docs](https://docs.databricks.com/aws/en/data-governance/unity-catalog/)** · **[Unity Catalog OSS](https://github.com/unitycatalog/unitycatalog)** · **[Delta Lake &amp; UniForm](https://docs.delta.io/index.html)** · **[Terraform Provider Docs](https://registry.terraform.io/providers/databricks/databricks/latest/docs)** · **[Asset Bundles (DABs)](https://docs.databricks.com/aws/en/dev-tools/bundles/)** · **[Databricks CI/CD Guide](https://docs.databricks.com/aws/en/dev-tools/ci-cd/)** · **[Databricks GitHub Actions](https://docs.databricks.com/aws/en/dev-tools/ci-cd/github)** · **[Azure Databricks Azure DevOps CI/CD](https://learn.microsoft.com/en-us/azure/databricks/dev-tools/ci-cd/azure-devops)** · **[Azure Databricks Bicep Reference](https://learn.microsoft.com/en-us/azure/templates/microsoft.databricks/workspaces)** · **[Pulumi Databricks](https://www.pulumi.com/registry/packages/databricks/)** · **[Databricks CLI](https://github.com/databricks/cli)** · **[Mosaic AI &amp; ML](https://docs.databricks.com/aws/en/machine-learning)** · **[MLflow 3](https://github.com/mlflow/mlflow)**.
 
-*Cross-Linked Hubs:* [Cloud Data Platforms and Open Lakehouse](lakehouse-data-platforms.md) · [Snowflake AI Data Cloud](snowflake.md) · [Azure Storage &amp; ADLS Gen2](azure.md#architectural-blueprint-microsoft-azure-storage-architecture-core-services-blob-tiering-redundancy-and-zero-trust-data-protection) · [Terraform / OpenTofu](terraform.md) · [MLOps Platform Architecture](mlops.md) · [AI Agents and MCP](ai-agents-mcp.md).
+*Cross-Linked Hubs:* [Cloud Data Platforms and Open Lakehouse](lakehouse-data-platforms.md) · [Snowflake AI Data Cloud](snowflake.md) · [Azure Storage &amp; ADLS Gen2](azure.md#architectural-blueprint-microsoft-azure-storage-architecture-core-services-blob-tiering-redundancy-and-zero-trust-data-protection) · [Terraform / OpenTofu](terraform.md) · [Pulumi](pulumi.md) · [CI/CD Pipelines](cicd.md) · [Jenkins](jenkins.md) · [MLOps Platform Architecture](mlops.md) · [AI Agents and MCP](ai-agents-mcp.md).
 
 
 
 ### Quick-Comparison Matrix and Automated Living Index
 
 !!! tip "Bounded-Slot Multi-Source Living Index (Monthly Automated Refresh)"
-    Every repository and official documentation reference below was live-verified on **2026-12-27** and is refreshed monthly by `01.4.lakehouse_stack_sync.yml` (up to `8` active slots per pillar, max `2` net additions per month across **GitHub Search**, **Hacker News**, **Official MCP Registry**, **vendor Labs repos**, and **engineering RSS**). Superseded or archived entries move automatically to the folded **Alumni** drawer rather than vanishing.
+    Every repository and official documentation reference below was live-verified on **2026-12-27** and is refreshed monthly by `01.4.lakehouse_stack_sync.yml` (up to `10` active slots per pillar, max `2` net additions per month across **GitHub Search**, **Hacker News**, **Official MCP Registry**, **vendor Labs repos**, and **engineering RSS**). Superseded or archived entries move automatically to the folded **Alumni** drawer rather than vanishing.
 
 === "1. Platform & Delta (3)"
 
@@ -134,7 +178,7 @@ resources:
     | [**Databricks Unity Catalog Documentation**](https://docs.databricks.com/aws/en/data-governance/unity-catalog/) | `Official Docs` | Docs | `Official` | Verified (`HTTP 200`) | 3-level namespace, ABAC, lineage, Federation & Metric Views |
     | [**unitycatalog/unitycatalog**](https://github.com/unitycatalog/unitycatalog) | `4.5k` | Java | `Apache-2.0` | Active (`2026-12`) | Vendor-neutral multimodal catalog for tables, volumes, ML & AI tools |
 
-=== "3. Terraform & DABs (5)"
+=== "3. IaC, DABs & CI/CD (8)"
 
     | Resource / Repository | Stars / Type | Stack | License | Status | Best-Fit DevOps / SRE / AI Role |
     | :--- | ---: | :--- | :--- | :--- | :--- |
@@ -143,6 +187,9 @@ resources:
     | [**Databricks Asset Bundles (DABs) Documentation**](https://docs.databricks.com/aws/en/dev-tools/bundles/) | `Official Docs` | Docs | `Official` | Verified (`HTTP 200`) | GitOps databricks.yml packaging for Jobs, DLT & Model Serving |
     | [**databricks/cli**](https://github.com/databricks/cli) | `444` | Go | `Databricks` | Active (`2026-12`) | Unified Go CLI (bundle validate/deploy/run) & OAuth M2M CI/CD |
     | [**databricks/databricks-sdk-py**](https://github.com/databricks/databricks-sdk-py) | `581` | Python | `Apache-2.0` | Active (`2026-12`) | Typed Python SDK for platform & workspace automation |
+    | [**Databricks Official CI/CD Pipelines Guide**](https://docs.databricks.com/aws/en/dev-tools/ci-cd/) | `Official Docs` | Docs | `Official` | Verified (`HTTP 200`) | End-to-end DABs & IaC CI/CD across GitHub Actions, ADO, GitLab & Jenkins |
+    | [**Azure Databricks Bicep and ARM Template Reference**](https://learn.microsoft.com/en-us/azure/templates/microsoft.databricks/workspaces) | `Official Docs` | Docs | `Official` | Verified (`HTTP 200`) | Stage-1 Azure Landing Zone Bicep/AVM workspace & VNet injection |
+    | [**Pulumi Databricks Provider (Python, TypeScript, Go and .NET)**](https://www.pulumi.com/registry/packages/databricks/) | `Official Docs` | Docs | `Official` | Verified (`HTTP 200`) | Code-first Python/TS IaC for data & platform teams automating Databricks |
 
 === "4. Mosaic AI & MLflow (2)"
 
@@ -155,6 +202,11 @@ resources:
 ## Essential Picks
 
 <div class="v2-top-picks" markdown="0">
+<article class="v2-pick-card">
+  <div class="v2-pick-card__head"><span class="v2-pick-card__badge">DE FACTO STANDARD</span><span class="v2-pick-card__meta">🌟🌟🌟🌟🌟 · 2026</span></div>
+  <div class="v2-pick-card__title"><a href="https://learn.microsoft.com/en-us/azure/templates/microsoft.databricks/workspaces" target="_blank" rel="noopener noreferrer">Azure Databricks Bicep and ARM Template Reference</a></div>
+  <p class="v2-pick-card__desc">Official Microsoft Learn schema reference for Microsoft.Databricks/workspaces powering Stage-1 Azure Landing Zone provisioning in Bicep, Azure...</p>
+</article>
 <article class="v2-pick-card">
   <div class="v2-pick-card__head"><span class="v2-pick-card__badge">DE FACTO STANDARD</span><span class="v2-pick-card__meta">🌟🌟🌟🌟🌟 · 2026</span></div>
   <div class="v2-pick-card__title"><a href="https://learn.microsoft.com/en-us/azure/databricks/introduction" target="_blank" rel="noopener noreferrer">Azure Databricks First-Party Architecture</a></div>
@@ -180,11 +232,6 @@ resources:
   <div class="v2-pick-card__title"><a href="https://github.com/databricks/terraform-provider-databricks" target="_blank" rel="noopener noreferrer">Databricks Terraform Provider GitHub</a></div>
   <p class="v2-pick-card__desc">Source repository (Apache-2.0/official) for the Databricks Terraform provider featuring account-level vs. workspace-level authentication patterns,...</p>
 </article>
-<article class="v2-pick-card">
-  <div class="v2-pick-card__head"><span class="v2-pick-card__badge">DE FACTO STANDARD</span><span class="v2-pick-card__meta">⭐ 9.1k · 2026</span></div>
-  <div class="v2-pick-card__title"><a href="https://github.com/delta-io/delta" target="_blank" rel="noopener noreferrer">Delta Lake GitHub Repository</a></div>
-  <p class="v2-pick-card__desc">Open-source ACID storage layer (Apache-2.0) powering Databricks Bronze/Silver/Gold Medallion tables with optimistic concurrency, deletion vectors,...</p>
-</article>
 </div>
 
 ??? abstract "Top Tools and Open Source Projects Matrix"
@@ -199,11 +246,14 @@ resources:
 
 <div id="curated-resources" class="v2-resources-start"></div>
 
-## 3. Infrastructure As Code Terraform Provider And Asset Bundles
+## CICD
 
+  - **(2026)** [==Azure Databricks Bicep and ARM Template Reference==](https://learn.microsoft.com/en-us/azure/templates/microsoft.databricks/workspaces) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — Official Microsoft Learn schema reference for `Microsoft.Databricks/workspaces` powering Stage-1 Azure Landing Zone provisioning in Bicep, Azure Verified Modules (AVM), and ARM—configuring VNet injection, No Public IPs, Private Link, CMK encryption, and Entra ID RBAC ahead of Stage-2 Unity Catalog automation.
   - **(2026)** [==Databricks Asset Bundles (DABs) Documentation==](https://docs.databricks.com/aws/en/dev-tools/bundles) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — Official GitOps packaging standard (`databricks.yml`) for defining, validating, and deploying Lakeflow/Jobs pipelines, DLT workflows, SQL dashboards, Model Serving endpoints, and permissions across `dev`/`staging`/`prod` via GitHub Actions or Azure DevOps.
+  - **(2026)** [==Databricks Official CI/CD Pipelines Guide==](https://docs.databricks.com/aws/en/dev-tools/ci-cd) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> <span class='md-tag v2-tag-hidden' hidden>[LAKEHOUSE]</span> — Official Databricks CI/CD documentation covering GitOps promotion of notebooks, DLT/Lakeflow pipelines, Jobs, SQL assets, and Mosaic AI models across `dev`/`staging`/`prod` using Databricks Asset Bundles (`DABs`), OAuth M2M/OIDC service principals, GitHub Actions, Azure DevOps Pipelines, GitLab CI, and Jenkins.
   - **(2026)** [==Databricks Terraform Provider Documentation==](https://registry.terraform.io/providers/databricks/databricks/latest/docs) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — Official Terraform and OpenTofu provider registry docs for automating workspaces, Unity Catalog metastores/catalogs/grants, cluster policies, Serverless SQL Warehouses, secret scopes, SCIM groups, and Budget Policies with zero Click-Ops.
   - **(2026)** [==Databricks Terraform Provider GitHub==](https://github.com/databricks/terraform-provider-databricks) <span class='md-tag md-tag--info'>⭐ 626</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-12-25'>🟢 2026-12</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Databricks</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[DATA]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — Source repository (`Apache-2.0`/official) for the Databricks Terraform provider featuring account-level vs. workspace-level authentication patterns, OIDC service principals, and upgrade guides for 2-stage Landing Zone deployments.
+  - **(2026)** [**Pulumi Databricks Provider (Python, TypeScript, Go and .NET)**](https://www.pulumi.com/registry/packages/databricks) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — Official Pulumi registry documentation enabling platform and data engineering teams to define Databricks workspaces, Unity Catalog grants, clusters, SQL warehouses, and Asset Bundles directly in strongly typed Python, TypeScript, Go, or .NET with unit tests and CI/CD state locking.
   - **(2026)** [**Databricks Python SDK**](https://github.com/databricks/databricks-sdk-py) <span class='md-tag md-tag--info'>⭐ 581</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-12-23'>🟢 2026-12</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[DATA]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — Official strongly typed Python SDK (`Apache-2.0`) for automating workspace administration, job orchestration, cluster lifecycle, and custom platform engineering tooling with unified cloud authentication across AWS, Azure, and GCP.
   - **(2026)** [**Databricks CLI Repository**](https://github.com/databricks/cli) <span class='md-tag md-tag--info'>⭐ 444</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-12-27'>🟢 2026-12</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Databricks</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> <span class='md-tag md-tag--primary'>[DATA]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — Unified Go-based CLI (`databricks bundle validate/deploy/run`) replacing legacy Python CLIs, built for CI/CD runners, OAuth M2M authentication, and interactive SRE diagnostics against workspaces and Unity Catalog.
 ## 1. Platform Architecture Azure First-party Integration And Delta Engine

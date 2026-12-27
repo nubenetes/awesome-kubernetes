@@ -39,6 +39,18 @@ class TestLakehouseStackUpdater(unittest.TestCase):
         self.assertGreaterEqual(len(sources["rss_feeds"]), 5)
         self.assertLessEqual(self.policy["max_additions_per_run"], 2)
         self.assertLessEqual(self.policy["max_additions_per_page_per_run"], 1)
+        self.assertEqual(self.policy["max_active_per_pillar"], 10)
+        lh_urls = {i["url"] for p in pages["lakehouse-data-platforms"]["pillars"] for i in p["items"]}
+        db_urls = {i["url"] for p in pages["databricks"]["pillars"] for i in p["items"]}
+        sf_urls = {i["url"] for p in pages["snowflake"]["pillars"] for i in p["items"]}
+        self.assertIn("https://opentofu.org/docs/intro/", lh_urls)
+        self.assertIn("https://docs.getdbt.com/docs/deploy/continuous-integration", lh_urls)
+        self.assertIn("https://docs.databricks.com/aws/en/dev-tools/ci-cd/", db_urls)
+        self.assertIn("https://learn.microsoft.com/en-us/azure/templates/microsoft.databricks/workspaces", db_urls)
+        self.assertIn("https://www.pulumi.com/registry/packages/databricks/", db_urls)
+        self.assertIn("https://docs.snowflake.com/en/developer-guide/git/git-overview", sf_urls)
+        self.assertIn("https://docs.snowflake.com/en/developer-guide/snowflake-cli/index", sf_urls)
+        self.assertIn("https://www.pulumi.com/registry/packages/snowflake/", sf_urls)
 
     def test_render_v2_matrix_and_alumni_drawer(self):
         reg = copy.deepcopy(self.registry)

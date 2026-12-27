@@ -80,13 +80,13 @@ LAKEHOUSE_FILTER_KEYWORDS = (
 PAGE_PILLAR_ROUTING: Dict[str, List[Tuple[str, Tuple[str, ...]]]] = {
     "databricks": [
         ("governance", ("unity catalog", "unitycatalog", "lineage", "federation", "abac")),
-        ("iac", ("terraform", "bundle", "dab", "databricks-sdk", "databricks/cli")),
+        ("iac", ("terraform", "opentofu", "bicep", "pulumi", "bundle", "dab", "databricks-sdk", "databricks/cli", "ci/cd", "cicd")),
         ("ai", ("mosaic ai", "mlflow", "vector search", "genie", "mcp")),
         ("platform", ("databricks", "delta lake", "delta-io", "uniform", "photon", "lakeflow")),
     ],
     "snowflake": [
         ("spcs", ("spcs", "snowpark container", "container services", "compute pool")),
-        ("iac", ("terraform", "snowflake-cli", "schemachange", "dbt", "liquibase", "gitops")),
+        ("iac", ("terraform", "opentofu", "pulumi", "snowflake-cli", "schemachange", "dbt", "liquibase", "gitops", "ci/cd", "cicd")),
         ("ai", ("cortex", "snowflake-labs/mcp", "semantic model", "mcp")),
         ("architecture", ("snowflake", "polaris", "iceberg", "snowpark", "virtual warehouse")),
     ],

@@ -5,7 +5,7 @@
 version: '1.0'
 last_verified_date: '2026-12-27'
 policy:
-  max_active_per_pillar: 8
+  max_active_per_pillar: 10
   min_active_per_pillar: 3
   max_additions_per_run: 2
   max_additions_per_page_per_run: 1
@@ -555,6 +555,38 @@ pages:
         - '[LAKEHOUSE]'
         best_fit: Production Helm deployment on AKS/EKS/GKE/OpenShift with KEDA & GitSync
         summary: Official production Helm chart guide for running Apache Airflow on AKS, EKS, GKE, and Red Hat OpenShift (`restricted-v2` non-root SCC compatible), featuring `CeleryKubernetesExecutor` with KEDA autoscaling, GitSync/OCI DAG bundles, OIDC Workload Identity, and parity with managed cloud offerings (`AWS MWAA`, `Google Cloud Composer`, and `Microsoft Fabric Apache Airflow Jobs`).
+      - kind: doc
+        url: https://docs.getdbt.com/docs/deploy/continuous-integration
+        title: dbt Slim CI and Lakehouse PR Continuous Integration Docs
+        http_status: 200
+        language: Docs
+        license: Official
+        pinned: true
+        v2_stars: 5
+        complexity: Intermediate
+        status: active
+        tags:
+        - '[DE FACTO STANDARD]'
+        - '[DOCUMENTATION]'
+        - '[LAKEHOUSE]'
+        best_fit: state:modified+ --defer Slim CI & PR schema gates across CI platforms
+        summary: Official dbt continuous integration guide implementing `state:modified+ --defer` Slim CI builds, ephemeral PR schemas or zero-copy clones, automated schema/data-quality tests, and production manifest comparison across GitHub Actions, Azure DevOps Pipelines, GitLab CI, and Jenkins.
+      - kind: doc
+        url: https://opentofu.org/docs/intro/
+        title: OpenTofu Open-Source IaC Engine and Multi-CI/CD Docs
+        http_status: 200
+        language: Docs
+        license: Official
+        pinned: true
+        v2_stars: 5
+        complexity: Intermediate
+        status: active
+        tags:
+        - '[DE FACTO STANDARD]'
+        - '[DOCUMENTATION]'
+        - '[LAKEHOUSE]'
+        best_fit: MPL-2.0 Terraform drop-in w/ encrypted state & OIDC CI/CD runners
+        summary: Official documentation for OpenTofu (`MPL-2.0`, Linux Foundation), the open-source drop-in alternative to Terraform offering native state and plan encryption, provider compatibility across Databricks/Snowflake/AWS/Azure/GCP, keyless OIDC execution in GitHub Actions, Azure DevOps, GitLab CI, and Jenkins, and Atlantis/Spacelift/Argo CD GitOps workflows.
     alumni: []
   databricks:
     title: 'Databricks and Lakehouse Platform: Unity Catalog, IaC, Kubernetes and Mosaic AI'
@@ -666,8 +698,8 @@ pages:
         summary: Vendor-neutral open-source implementation (`Apache-2.0`) of the Unity Catalog REST API governing tables, unstructured files, functions, and ML/AI assets across multi-engine data platforms.
         preserve_inventory_hierarchy: true
     - id: iac
-      heading: 3. Infrastructure as Code Terraform Provider and Asset Bundles
-      tab_title: 3. Terraform & DABs
+      heading: 3. Multi-IaC Terraform Bicep Pulumi Asset Bundles and CI/CD Pipelines
+      tab_title: 3. IaC, DABs & CI/CD
       items:
       - kind: doc
         url: https://registry.terraform.io/providers/databricks/databricks/latest/docs
@@ -764,6 +796,54 @@ pages:
         - '[DATA]'
         best_fit: Typed Python SDK for platform & workspace automation
         summary: Official strongly typed Python SDK (`Apache-2.0`) for automating workspace administration, job orchestration, cluster lifecycle, and custom platform engineering tooling with unified cloud authentication across AWS, Azure, and GCP.
+      - kind: doc
+        url: https://docs.databricks.com/aws/en/dev-tools/ci-cd/
+        title: Databricks Official CI/CD Pipelines Guide
+        http_status: 200
+        language: Docs
+        license: Official
+        pinned: true
+        v2_stars: 5
+        complexity: Intermediate
+        status: active
+        tags:
+        - '[DE FACTO STANDARD]'
+        - '[DOCUMENTATION]'
+        - '[LAKEHOUSE]'
+        best_fit: End-to-end DABs & IaC CI/CD across GitHub Actions, ADO, GitLab & Jenkins
+        summary: Official Databricks CI/CD documentation covering GitOps promotion of notebooks, DLT/Lakeflow pipelines, Jobs, SQL assets, and Mosaic AI models across `dev`/`staging`/`prod` using Databricks Asset Bundles (`DABs`), OAuth M2M/OIDC service principals, GitHub Actions, Azure DevOps Pipelines, GitLab CI, and Jenkins.
+      - kind: doc
+        url: https://learn.microsoft.com/en-us/azure/templates/microsoft.databricks/workspaces
+        title: Azure Databricks Bicep and ARM Template Reference
+        http_status: 200
+        language: Docs
+        license: Official
+        pinned: true
+        v2_stars: 5
+        complexity: Intermediate
+        status: active
+        tags:
+        - '[DE FACTO STANDARD]'
+        - '[DOCUMENTATION]'
+        - '[LAKEHOUSE]'
+        best_fit: Stage-1 Azure Landing Zone Bicep/AVM workspace & VNet injection
+        summary: Official Microsoft Learn schema reference for `Microsoft.Databricks/workspaces` powering Stage-1 Azure Landing Zone provisioning in Bicep, Azure Verified Modules (AVM), and ARM—configuring VNet injection, No Public IPs, Private Link, CMK encryption, and Entra ID RBAC ahead of Stage-2 Unity Catalog automation.
+      - kind: doc
+        url: https://www.pulumi.com/registry/packages/databricks/
+        title: Pulumi Databricks Provider (Python, TypeScript, Go and .NET)
+        http_status: 200
+        language: Docs
+        license: Official
+        pinned: true
+        v2_stars: 4
+        complexity: Intermediate
+        status: active
+        tags:
+        - '[ENTERPRISE-STABLE]'
+        - '[DOCUMENTATION]'
+        - '[LAKEHOUSE]'
+        best_fit: Code-first Python/TS IaC for data & platform teams automating Databricks
+        summary: Official Pulumi registry documentation enabling platform and data engineering teams to define Databricks workspaces, Unity Catalog grants, clusters, SQL warehouses, and Asset Bundles directly in strongly typed Python, TypeScript, Go, or .NET with unit tests and CI/CD state locking.
     - id: ai
       heading: 4. Mosaic AI MLflow and Agentic MCP Integration
       tab_title: 4. Mosaic AI & MLflow
@@ -912,8 +992,8 @@ pages:
         best_fit: Managed K8s OCI Docker/GPU runtime next to governed data
         summary: Official guide to Snowflake's fully managed Kubernetes container runtime enabling teams to push standard OCI Docker images into a governed registry and run FastAPI backends, Ray/ML training jobs, vLLM inference, and AI agents on CPU or NVIDIA GPU compute pools directly beside enterprise data with default-deny egress.
     - id: iac
-      heading: 3. Infrastructure as Code Terraform CLI and Declarative Schema GitOps
-      tab_title: 3. Terraform & GitOps
+      heading: 3. Multi-IaC Terraform Pulumi CLI and Multi-CI/CD Schema GitOps
+      tab_title: 3. IaC & CI/CD GitOps
       items:
       - kind: doc
         url: https://registry.terraform.io/providers/snowflakedb/snowflake/latest/docs
@@ -1010,6 +1090,54 @@ pages:
         - '[LAKEHOUSE]'
         best_fit: dbt transformation, testing & semantic docs on Snowflake
         summary: Authoritative reference for implementing modular SQL analytics models, automated data-quality tests, CI slim-builds, and semantic documentation on top of Snowflake Virtual Warehouses and Dynamic Tables.
+      - kind: doc
+        url: https://docs.snowflake.com/en/developer-guide/git/git-overview
+        title: Snowflake Native Git Integration and Declarative CI/CD
+        http_status: 200
+        language: Docs
+        license: Official
+        pinned: true
+        v2_stars: 5
+        complexity: Intermediate
+        status: active
+        tags:
+        - '[DE FACTO STANDARD]'
+        - '[DOCUMENTATION]'
+        - '[LAKEHOUSE]'
+        best_fit: Native Git repo sync & EXECUTE IMMEDIATE FROM declarative CI/CD
+        summary: Official guide to connecting GitHub, Azure DevOps, GitLab, and Bitbucket repositories directly inside Snowflake to version SQL, Python, Streamlit, and SPCS specs, execute declarative scripts via `EXECUTE IMMEDIATE FROM`, and coordinate PR/release promotions across environments.
+      - kind: doc
+        url: https://docs.snowflake.com/en/developer-guide/snowflake-cli/index
+        title: Snowflake CLI (`snow`) CI/CD, Git and SPCS Automation Guide
+        http_status: 200
+        language: Docs
+        license: Official
+        pinned: true
+        v2_stars: 5
+        complexity: Intermediate
+        status: active
+        tags:
+        - '[DE FACTO STANDARD]'
+        - '[DOCUMENTATION]'
+        - '[LAKEHOUSE]'
+        best_fit: Official snow CLI runner docs for GitHub Actions, ADO, GitLab & Jenkins
+        summary: Official documentation for the `snow` CLI covering headless CI/CD authentication (RSA key-pair/OIDC), SPCS container image builds and service deployments, Snowflake Native Apps, Snowpark functions, and automated Zero-Copy Clone PR previews.
+      - kind: doc
+        url: https://www.pulumi.com/registry/packages/snowflake/
+        title: Pulumi Snowflake Provider (Python, TypeScript, Go and .NET)
+        http_status: 200
+        language: Docs
+        license: Official
+        pinned: true
+        v2_stars: 4
+        complexity: Intermediate
+        status: active
+        tags:
+        - '[ENTERPRISE-STABLE]'
+        - '[DOCUMENTATION]'
+        - '[LAKEHOUSE]'
+        best_fit: Code-first Python/TS IaC for Warehouses, RBAC, Monitors & policies
+        summary: Official Pulumi registry documentation for managing Snowflake databases, Virtual Warehouses, Resource Monitors, masking policies, and functional RBAC roles in Python, TypeScript, Go, or .NET with automated PR previews and policy-as-code checks.
     - id: ai
       heading: 4. Cortex AI Semantic Models and Managed MCP Agents
       tab_title: 4. Cortex AI & MCP

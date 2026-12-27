@@ -135,11 +135,11 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
     2. **Baseline-Mapped Layer**: Verified links mapped into the taxonomy and progressively upgraded during scheduled weekly AI sweeps.
 
     **Verified Inventory & Trust Metrics:**
-    - **V1 Base Archive**: 21,981 total resources indexed since 2018.
-    - **V2 Elite Selection**: 17,787 curated references (80.9% density ratio).
-    - **Verified Online Links**: 13,614 / 17,787 (76.5%)
-    - **Fresh Ecosystem Signal (2025–2026)**: 4,875 recently published or actively maintained resources.
-    - **Deep AI Architectural Summaries**: 12,687 / 17,787 (71.3%) *(+5,100 baseline-mapped entries queued for progressive refresh)*
+    - **V1 Base Archive**: 21,989 total resources indexed since 2018.
+    - **V2 Elite Selection**: 17,795 curated references (80.9% density ratio).
+    - **Verified Online Links**: 13,622 / 17,795 (76.5%)
+    - **Fresh Ecosystem Signal (2025–2026)**: 4,883 recently published or actively maintained resources.
+    - **Deep AI Architectural Summaries**: 12,695 / 17,795 (71.3%) *(+5,100 baseline-mapped entries queued for progressive refresh)*
     - **GitHub Metadata & SPDX Licenses**: 2,232 / 2,322 (96.1%) repositories tracked (1,741 with verified open-source licenses)
     - **CNCF Landscape Projects Tracked**: 64 projects (Graduated, Incubating, Sandbox)
     - **OKF v0.3 & AI Endpoints**: [`/llms.txt`](/llms.txt) · [`/llms-full.txt`](/llms-full.txt) · [`/api/index.json`](/api/index.json) · [`/api/blueprints.json`](/api/blueprints.json)
@@ -5403,7 +5403,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 1. **DevOps Mental Model (`OLTP → Iceberg/Delta → Catalog → Stateless Compute`)**: Object storage replaces proprietary disk silos, **Apache Iceberg / Delta UniForm** brings ACID + Time Travel to Parquet, **Unity Catalog / Apache Polaris** acts as `etcd`/RBAC, and ephemeral compute suspends to `€0.00`.
 2. **Cloud SaaS vs. On-Premises Sovereign K8s &amp; OpenShift 5**: Databricks and Snowflake control planes are public-cloud SaaS only; for air-gapped/EU sovereign clusters, run **MinIO/Ceph S3 + Iceberg + Apache Polaris + Trino / ClickHouse Operator / Kubeflow Spark Operator + dbt + Apache Airflow 3 / Dagster** on Kubernetes or **Red Hat OpenShift 5**.
-3. **Production Pitfall &amp; IaC Rule**: Lock compute + storage in the same region via VPC/PrivateLink endpoints (avoid cross-region egress), manage infrastructure via Terraform/OpenTofu, and standardize on open Iceberg/UniForm tables to prevent vendor lock-in.
+3. **Production Pitfall &amp; Multi-IaC / CI/CD Rule**: Lock compute + storage in the same region via PrivateLink, standardize on open Iceberg/UniForm tables, and automate across **Terraform/OpenTofu, Bicep/AVM, Pulumi, or Crossplane** via keyless OIDC pipelines (**GitHub Actions, Azure DevOps, GitLab CI, Jenkins, Argo CD/Flux**).
 
 👉 [**Explore the full 8-platform comparison matrix in Cloud Data Platforms and Open Lakehouse →**](lakehouse-data-platforms.md#architectural-blueprint-cloud-data-platforms-and-open-lakehouse-for-devops-sre-kubernetes-and-ai-architects)
 
@@ -5437,7 +5437,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 </div>
 
 1. **Split-Plane + Unity Catalog (`catalog.schema.table`)**: Keep `No Public IPs` + PrivateLink + CMK in your VPC/VNet, replace legacy `hive_metastore` with **Unity Catalog** (`ABAC`, lineage, Unity Ontology MCP), and turn on **Delta UniForm** for zero-copy Iceberg reads.
-2. **2-Stage Terraform + DABs + K8s OIDC**: Separate Stage-1 cloud VPC/Workspace TF from Stage-2 Unity Catalog grants; promote Jobs/DLT/Serving via **Databricks Asset Bundles (`databricks.yml`)** and call SQL/AI endpoints from AKS/EKS via OIDC Workload Identity.
+2. **Multi-IaC + DABs + Multi-CI/CD OIDC**: Separate Stage-1 cloud VPC/Workspace (**Terraform/OpenTofu, Azure Bicep/AVM, or Pulumi**) from Stage-2 Unity Catalog grants; promote Jobs/DLT/Serving via **DABs (`databricks.yml`)** using keyless OIDC across **GitHub Actions, Azure DevOps, GitLab CI, or Jenkins**.
 3. **DBU FinOps Pitfall (`2–3×` Penalty)**: Never run scheduled prod ETL on All-Purpose interactive clusters — enforce ephemeral **Jobs Compute / Serverless Jobs** (`50–65%` cheaper DBUs), `Liquid Clustering`, and `<= 30 min` auto-terminate policies.
 
 👉 [**Explore the full Databricks architecture, Terraform &amp; DABs manifests →**](databricks.md#architectural-blueprint-databricks-enterprise-reference-architecture-control-vs-compute-planes-unity-catalog-terraform-dabs-and-mosaic-ai)
@@ -5472,7 +5472,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 </div>
 
 1. **3-Layer Decoupled SaaS + SPCS Managed K8s**: Isolate ETL, BI, Snowpark, and Cortex compute pools against a single data copy; push OCI images (`FastAPI`, `vLLM`, agents) to **SPCS Compute Pools** with default-deny egress directly beside governed tables.
-2. **IaC &amp; Governed AI Agents**: Manage Warehouses, Resource Monitors, RBAC, and policies via **`snowflakedb/snowflake` Terraform** (OIDC/key-pair auth, zero `ACCOUNTADMIN` in CI), schemas via `dbt`/`SQLMesh`/`Schemachange`/`snow` CLI, and expose **`Snowflake-Labs/mcp`** to external agents.
+2. **Multi-IaC &amp; Zero-Copy PR CI/CD**: Manage Warehouses, Resource Monitors, and RBAC via **`snowflakedb/snowflake` Terraform/OpenTofu or Pulumi** (OIDC/key-pair auth, zero `ACCOUNTADMIN` in CI), run **Zero-Copy Clone + `dbt` Slim CI + `snow` CLI** in **GitHub Actions, Azure DevOps, GitLab CI, or Jenkins**, and expose **`Snowflake-Labs/mcp`**.
 3. **Credit FinOps Pitfalls**: Every wake-up bills a **60-second minimum** (stop chatty BI polling!), enforce **`auto_suspend = 60` + Resource Monitor hard caps**, and declare high-churn staging schemas **`TRANSIENT`** to eliminate 7-day Fail-Safe bloat.
 
 👉 [**Explore the full Snowflake architecture, Terraform &amp; SPCS manifests →**](snowflake.md#architectural-blueprint-snowflake-enterprise-reference-architecture-shared-data-warehouses-iceberg-snowpark-container-services-terraform-and-cortex-ai)
@@ -6005,7 +6005,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-1" href="/tags/#case-study-2" title="4 resources">Case-Study<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#ci-cd" title="6 resources">Ci-Cd<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#cicd" title="5 resources">Cicd<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#cloud-ai" title="100 resources">CLOUD-AI<span class="v2-heat-n">100</span></a>
+<a class="v2-heat-tag v2-heat-3" href="/tags/#cloud-ai" title="101 resources">CLOUD-AI<span class="v2-heat-n">101</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#code-generation" title="3 resources">Code-Generation<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-6" href="/tags/#community-tool" title="8225 resources">Community-Tool<span class="v2-heat-n">8225</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#compliance" title="3 resources">Compliance<span class="v2-heat-n">3</span></a>
@@ -6018,11 +6018,11 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-1" href="/tags/#data-engineering" title="6 resources">Data-Engineering<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#data-platform" title="5 resources">Data-Platform<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#databricks" title="3 resources">Databricks<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-5" href="/tags/#de-facto-standard" title="1345 resources">De Facto Standard<span class="v2-heat-n">1345</span></a>
+<a class="v2-heat-tag v2-heat-5" href="/tags/#de-facto-standard" title="1351 resources">De Facto Standard<span class="v2-heat-n">1351</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#devsecops" title="5 resources">Devsecops<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#digital-twin" title="5 resources">Digital-Twin<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#distributed-training" title="3 resources">Distributed-Training<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#documentation" title="20 resources">Documentation<span class="v2-heat-n">20</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#documentation" title="28 resources">Documentation<span class="v2-heat-n">28</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#dra" title="3 resources">Dra<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-4" href="/tags/#drp-resilience" title="269 resources">DRP-RESILIENCE<span class="v2-heat-n">269</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#ebpf" title="84 resources">EBPF<span class="v2-heat-n">84</span></a>
@@ -6031,7 +6031,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-1" href="/tags/#embeddings" title="4 resources">Embeddings<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-5" href="/tags/#emerging" title="967 resources">Emerging<span class="v2-heat-n">967</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#enterprise-ai" title="4 resources">Enterprise-Ai<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-5" href="/tags/#enterprise-stable" title="1399 resources">Enterprise-Stable<span class="v2-heat-n">1399</span></a>
+<a class="v2-heat-tag v2-heat-5" href="/tags/#enterprise-stable" title="1401 resources">Enterprise-Stable<span class="v2-heat-n">1401</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#etcd" title="3 resources">Etcd<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#evaluation" title="10 resources">Evaluation<span class="v2-heat-n">10</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#fde" title="11 resources">FDE<span class="v2-heat-n">11</span></a>
@@ -6061,7 +6061,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-1" href="/tags/#infrastructure" title="4 resources">Infrastructure<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#knowledge-graph" title="5 resources">Knowledge-Graph<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#kubernetes" title="37 resources">Kubernetes<span class="v2-heat-n">37</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#lakehouse" title="44 resources">Lakehouse<span class="v2-heat-n">44</span></a>
+<a class="v2-heat-tag v2-heat-3" href="/tags/#lakehouse" title="52 resources">Lakehouse<span class="v2-heat-n">52</span></a>
 <a class="v2-heat-tag v2-heat-4" href="/tags/#legacy" title="678 resources">Legacy<span class="v2-heat-n">678</span></a>
 <a class="v2-heat-tag v2-heat-4" href="/tags/#llm" title="300 resources">LLM<span class="v2-heat-n">300</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#llm-ops" title="3 resources">Llm-Ops<span class="v2-heat-n">3</span></a>

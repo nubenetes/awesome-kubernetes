@@ -800055,10 +800055,10 @@ https://iceberg.apache.org/docs/latest:
   addition_method: manual
   content_hash: 09f949e737ab71169144f86aaa791b011abb80a766d9bcc45e1efcaa548fe849
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:03:45.864676+01:00'
-  last_ai_eval: '2026-12-27T12:28:13.658392+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -800096,10 +800096,10 @@ https://github.com/apache/iceberg:
   addition_method: manual
   content_hash: 40fadb9b81e1cc3f30ef76205782136a3466d6b6062bd120e05453a909f3ed32
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:03:45.864676+01:00'
-  last_ai_eval: '2026-12-27T12:28:13.658392+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -800143,7 +800143,7 @@ https://docs.delta.io/index.html:
   addition_method: manual
   content_hash: f6348363186808262e07981845f56e2bc9945d7a78fb69bcedb1baa2809a608a
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:03:45.864676+01:00'
   last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
@@ -800185,10 +800185,10 @@ https://github.com/apache/hudi:
   addition_method: manual
   content_hash: d0a5529a378515878c81eb24658276dd325a715e76b34c5a4d3583a1ae31cc67
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:03:45.864676+01:00'
-  last_ai_eval: '2026-12-27T12:28:13.658392+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -800232,7 +800232,7 @@ https://github.com/unitycatalog/unitycatalog:
   addition_method: manual
   content_hash: 373c796aba9b81cf4ee0bdeda395a04235fb41c634292494aaa2f245155dd3d5
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:03:45.864676+01:00'
   last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
@@ -800280,7 +800280,7 @@ https://github.com/apache/polaris:
   addition_method: manual
   content_hash: 15cedff423edb88b64347c69e5f0425d819882a6ff2bf46367004f112293ac1d
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:03:45.864676+01:00'
   last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
@@ -800325,10 +800325,10 @@ https://docs.databricks.com/aws/en:
   addition_method: manual
   content_hash: 34c191411247c5a06178fdc2ea36c23100921b5c8fced22bfa19e96d6c609be4
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:03:45.864676+01:00'
-  last_ai_eval: '2026-12-27T12:28:13.658392+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -800370,7 +800370,7 @@ https://docs.snowflake.com/en/user-guide/intro-key-concepts:
   addition_method: manual
   content_hash: 78fb39a952c8cd1cd5e77cc669c48d145a1446e6fb4f9785a3b9630edbab4081
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:03:45.864676+01:00'
   last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
@@ -800412,10 +800412,10 @@ https://learn.microsoft.com/en-us/fabric/fundamentals/microsoft-fabric-overview:
   addition_method: manual
   content_hash: c7c28ee40f41d2a5bef25420f194ed9262492495fe2bd7da3523dd687180d968
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:03:45.864676+01:00'
-  last_ai_eval: '2026-12-27T12:28:13.658392+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -800453,10 +800453,10 @@ https://docs.cloud.google.com/bigquery/docs/introduction:
   addition_method: manual
   content_hash: d866ad9476aacb6ead041476e83efb15aee46f331af2ebc6867feb9c88ae94d7
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:03:45.864676+01:00'
-  last_ai_eval: '2026-12-27T12:28:13.658392+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -800494,10 +800494,10 @@ https://docs.aws.amazon.com/redshift/latest/mgmt/welcome.html:
   addition_method: manual
   content_hash: d0b6e81d55de44a08fc97d233408f8ba795b56fd149372ea8cedd09eabca0309
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:03:45.864676+01:00'
-  last_ai_eval: '2026-12-27T12:28:13.658392+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -800535,10 +800535,10 @@ https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-tables.html:
   addition_method: manual
   content_hash: 7cf41a5e439a26a9d18a124333ae00e793e4322939b9f11d6faeb855d42035b5
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:03:45.864676+01:00'
-  last_ai_eval: '2026-12-27T12:28:13.658392+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -800576,10 +800576,10 @@ https://github.com/ClickHouse/ClickHouse:
   addition_method: manual
   content_hash: 617061e1f186a0bf71e51717ddeb3ed2982f07c0836ce4cf130fb6e9067beb7d
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:03:45.864676+01:00'
-  last_ai_eval: '2026-12-27T12:28:13.658392+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -800620,10 +800620,10 @@ https://github.com/ClickHouse/clickhouse-operator:
   addition_method: manual
   content_hash: 91cce494c6cad4d71f1797b313db049d6f54999a94dbf6bc5df913e1ab2e1ee3
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:03:45.864676+01:00'
-  last_ai_eval: '2026-12-27T12:28:13.658392+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -800664,10 +800664,10 @@ https://github.com/trinodb/trino:
   addition_method: manual
   content_hash: 234da6d71edab793a435b8b14730f7e9e03c75da06daa549a696c15c389f5937
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:03:45.864676+01:00'
-  last_ai_eval: '2026-12-27T12:28:13.658392+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -800707,10 +800707,10 @@ https://github.com/StarRocks/starrocks:
   addition_method: manual
   content_hash: 14ff5e72532c6f30c07b715ea2f2b24bfc73fccab81acf56d0945fedb932f16e
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:03:45.864676+01:00'
-  last_ai_eval: '2026-12-27T12:28:13.658392+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -800751,10 +800751,10 @@ https://github.com/apache/doris:
   addition_method: manual
   content_hash: d86c145a5fa3571cdab5f40a818cf988ea86883a985d9bdc472f6f7cb178abe6
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:03:45.864676+01:00'
-  last_ai_eval: '2026-12-27T12:28:13.658392+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -800795,10 +800795,10 @@ https://github.com/kubeflow/spark-operator:
   addition_method: manual
   content_hash: 3fe72b67feedfef0dae0e0742eeb4f29a16fb6f7ccb4a2c26be0eac6c1b3f68b
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:03:45.864676+01:00'
-  last_ai_eval: '2026-12-27T12:28:13.658392+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -800840,10 +800840,10 @@ https://github.com/duckdb/duckdb:
   addition_method: manual
   content_hash: b5fac6afdcc8c2f08a2ed9cb8b9907ceaf259d427b86fa6340822960227c3b14
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:03:45.864676+01:00'
-  last_ai_eval: '2026-12-27T12:28:13.658392+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -800884,10 +800884,10 @@ https://github.com/dbt-labs/dbt:
   addition_method: manual
   content_hash: ce5e0d89ecb51571913bd03834cb64e5e383c258f703ff031087e042b42c70b2
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:03:45.864676+01:00'
-  last_ai_eval: '2026-12-27T12:28:13.658392+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -800928,10 +800928,10 @@ https://github.com/SQLMesh/sqlmesh:
   addition_method: manual
   content_hash: 2a4a47bd6a11ad1776344f215ece44ef1a6833f5896cb239f8342dae4f1ef1c5
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:03:45.864676+01:00'
-  last_ai_eval: '2026-12-27T12:28:13.658392+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -800972,10 +800972,10 @@ https://github.com/dagster-io/dagster:
   addition_method: manual
   content_hash: 7f2c6ddd5c6d0fb73d388a4b4e37f48dbeac6b6884bd8137cd99c993708094d4
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:03:45.864676+01:00'
-  last_ai_eval: '2026-12-27T12:28:13.658392+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -801016,10 +801016,10 @@ https://learn.microsoft.com/en-us/azure/databricks/introduction:
   addition_method: manual
   content_hash: 9fec01bdcf73e7a8a1c42ab90b7d2c63bbb06cb99be1b20b3531c3dc8c75aac5
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:03:45.864676+01:00'
-  last_ai_eval: '2026-12-27T12:28:13.658392+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -801057,10 +801057,10 @@ https://github.com/delta-io/delta:
   addition_method: manual
   content_hash: 8d8e54271bc947ad51d56c39a75a8b5832f952b11ea2b37a20600ed515908e0c
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:03:45.864676+01:00'
-  last_ai_eval: '2026-12-27T12:28:13.658392+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -801102,10 +801102,10 @@ https://docs.databricks.com/aws/en/data-governance/unity-catalog:
   addition_method: manual
   content_hash: 12bcd030ea664807e1f64d89ac19265b8a899109384b698d80462b95ba4e8ed7
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:03:45.864676+01:00'
-  last_ai_eval: '2026-12-27T12:28:13.658392+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -801143,10 +801143,10 @@ https://registry.terraform.io/providers/databricks/databricks/latest/docs:
   addition_method: manual
   content_hash: 0b9ca6bc73797f6d7581c911ee4ec0699bdf20fe849d1598a369a28ea37740f9
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:03:45.864676+01:00'
-  last_ai_eval: '2026-12-27T12:28:13.658392+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -801183,10 +801183,10 @@ https://github.com/databricks/terraform-provider-databricks:
   addition_method: manual
   content_hash: 6c653ce227ce293d7b7f57253b73b5c920a22916af65fb9d104913cd2811814e
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:03:45.864676+01:00'
-  last_ai_eval: '2026-12-27T12:28:13.658392+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -801227,10 +801227,10 @@ https://docs.databricks.com/aws/en/dev-tools/bundles:
   addition_method: manual
   content_hash: 2fd0eed3379a1f43de38fcb4d6f099de1cff83f9fa384a3d041a13d9db4e4bed
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:03:45.864676+01:00'
-  last_ai_eval: '2026-12-27T12:28:13.658392+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -801267,10 +801267,10 @@ https://github.com/databricks/cli:
   addition_method: manual
   content_hash: c0d4539ea1700d57e127d932d86cca8cea23d4e30d8a280d75f4b832e01c4146
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:03:45.864676+01:00'
-  last_ai_eval: '2026-12-27T12:28:13.658392+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -801310,10 +801310,10 @@ https://github.com/databricks/databricks-sdk-py:
   addition_method: manual
   content_hash: d57e68c1655102f4885096cd9684fd3737daa4d7a295c8a9d6e42232249f1366
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:03:45.864676+01:00'
-  last_ai_eval: '2026-12-27T12:28:13.658392+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -801354,10 +801354,10 @@ https://docs.databricks.com/aws/en/machine-learning:
   addition_method: manual
   content_hash: 4c6287f3acf86014ab6be63a4b47f5b05bd9515aa72524cfdf2f215ea683f925
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:03:45.864676+01:00'
-  last_ai_eval: '2026-12-27T12:28:13.658392+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -801400,7 +801400,7 @@ https://github.com/mlflow/mlflow:
   addition_method: manual
   content_hash: 36cbe31aa78156d857eb339761b92306d82982df1ab6837f5c36d3b5d07d6c1c
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:03:45.864676+01:00'
   last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
@@ -801445,10 +801445,10 @@ https://docs.snowflake.com/en/user-guide/tables-iceberg:
   addition_method: manual
   content_hash: d748ffe2662640660965da638bf6a844dc0ed8dcb2dd202c2d01d8a004936acc
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:03:45.864676+01:00'
-  last_ai_eval: '2026-12-27T12:28:13.658392+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -801485,10 +801485,10 @@ https://polaris.apache.org:
   addition_method: manual
   content_hash: e8a49523f54f58c1811b66e6a2c5f209ec8ec2c17a897d37c8e3240a4a47bd88
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:03:45.864676+01:00'
-  last_ai_eval: '2026-12-27T12:28:13.658392+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -801527,10 +801527,10 @@ https://docs.snowflake.com/en/developer-guide/snowpark-container-services/overvi
   addition_method: manual
   content_hash: 641f6c767ffb9b0d489bfb15adb49a7be9a8300e81c0b8e4cf62d9a79d1210ec
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:03:45.864676+01:00'
-  last_ai_eval: '2026-12-27T12:28:13.658392+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -801570,10 +801570,10 @@ https://registry.terraform.io/providers/snowflakedb/snowflake/latest/docs:
   addition_method: manual
   content_hash: 56e2eb90ac7afd1f30870eb2c9eb2fcd53a9fd720456c6bdff0d30fab565b0d8
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:03:45.864676+01:00'
-  last_ai_eval: '2026-12-27T12:28:13.658392+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -801611,10 +801611,10 @@ https://github.com/snowflakedb/terraform-provider-snowflake:
   addition_method: manual
   content_hash: 3a4f0821421d37d734bc91526795e85ca23119c751906c0c43f02c685bcf3f2e
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:03:45.864676+01:00'
-  last_ai_eval: '2026-12-27T12:28:13.658392+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -801655,10 +801655,10 @@ https://github.com/snowflakedb/snowflake-cli:
   addition_method: manual
   content_hash: 42437fcc13401fa5beda36abd3fe41297f91a866109c3a9c47bca2b07d06443f
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:03:45.864676+01:00'
-  last_ai_eval: '2026-12-27T12:28:13.658392+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -801698,10 +801698,10 @@ https://github.com/Snowflake-Labs/schemachange:
   addition_method: manual
   content_hash: 4ab2f7d58cd46b8ebfadd2f7a27bca9e131b6f76a2be0f3320f26b178413e2a5
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:03:45.864676+01:00'
-  last_ai_eval: '2026-12-27T12:28:13.658392+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -801741,10 +801741,10 @@ https://docs.getdbt.com:
   addition_method: manual
   content_hash: cf79b04d4994571a3383d7289af9fb610b96a297460c75b3084a2c095870a8e6
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:03:45.864676+01:00'
-  last_ai_eval: '2026-12-27T12:28:13.658392+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -801782,10 +801782,10 @@ https://docs.snowflake.com/en/user-guide/snowflake-cortex/aisql:
   addition_method: manual
   content_hash: a6676f981effc3e1ca0c096b76c69ea3d132b6b5fa79dab70efcea4f4004378c
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:03:45.864676+01:00'
-  last_ai_eval: '2026-12-27T12:28:13.658392+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -801824,10 +801824,10 @@ https://github.com/Snowflake-Labs/mcp:
   addition_method: manual
   content_hash: f5df8e1db056ca6dc802a56318f2bd1449bc948eb597c21a53241cc612408232
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:03:45.864676+01:00'
-  last_ai_eval: '2026-12-27T12:28:13.658392+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -801873,10 +801873,10 @@ https://github.com/apache/airflow:
   addition_method: manual
   content_hash: null
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:28:13.658392+01:00'
-  last_ai_eval: '2026-12-27T12:28:13.658392+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -801916,10 +801916,10 @@ https://airflow.apache.org/docs/helm-chart/stable/index.html:
   addition_method: manual
   content_hash: null
   health_score: null
-  last_checked: 1798370893
+  last_checked: 1798373580
   needs_ai_refresh: false
   discovered_at: '2026-12-27T12:28:13.658392+01:00'
-  last_ai_eval: '2026-12-27T12:28:13.658392+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -801936,5 +801936,324 @@ https://airflow.apache.org/docs/helm-chart/stable/index.html:
   - lakehouse-data-platforms.md
   youtube_mosaic: {}
   category: lakehouse-data-platforms
+  reputation_status: Vetted
+  source_provenance: Lakehouse Living Index Registry
+https://docs.getdbt.com/docs/deploy/continuous-integration:
+  title: dbt Slim CI and Lakehouse PR Continuous Integration Docs
+  description: state:modified+ --defer Slim CI & PR schema gates across CI platforms
+  year: '2026'
+  stars: 5
+  ai_summary: Official dbt continuous integration guide implementing `state:modified+
+    --defer` Slim CI builds, ephemeral PR schemas or zero-copy clones, automated schema/data-quality
+    tests, and production manifest comparison across GitHub Actions, Azure DevOps
+    Pipelines, GitLab CI, and Jenkins.
+  language: en
+  resource_type: Documentation
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: 1798373580
+  needs_ai_refresh: false
+  discovered_at: '2026-12-27T13:13:00.802237+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
+  company: null
+  geo_region: null
+  hierarchy:
+  - Data & Advanced Analytics
+  - 'Cloud Data Platforms and Open Lakehouse: Architecture, Engines and IaC'
+  - 4. Embedded Analytics Transformation and Data Orchestration
+  tags:
+  - '[DE FACTO STANDARD]'
+  - '[DOCUMENTATION]'
+  - '[LAKEHOUSE]'
+  v1_locations:
+  - docs/lakehouse-data-platforms.md
+  v2_locations:
+  - lakehouse-data-platforms.md
+  youtube_mosaic: {}
+  category: lakehouse-data-platforms
+  reputation_status: Vetted
+  source_provenance: Lakehouse Living Index Registry
+https://opentofu.org/docs/intro:
+  title: OpenTofu Open-Source IaC Engine and Multi-CI/CD Docs
+  description: MPL-2.0 Terraform drop-in w/ encrypted state & OIDC CI/CD runners
+  year: '2026'
+  stars: 5
+  ai_summary: Official documentation for OpenTofu (`MPL-2.0`, Linux Foundation), the
+    open-source drop-in alternative to Terraform offering native state and plan encryption,
+    provider compatibility across Databricks/Snowflake/AWS/Azure/GCP, keyless OIDC
+    execution in GitHub Actions, Azure DevOps, GitLab CI, and Jenkins, and Atlantis/Spacelift/Argo
+    CD GitOps workflows.
+  language: en
+  resource_type: Documentation
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: 1798373580
+  needs_ai_refresh: false
+  discovered_at: '2026-12-27T13:13:00.802237+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
+  company: null
+  geo_region: null
+  hierarchy:
+  - Data & Advanced Analytics
+  - 'Cloud Data Platforms and Open Lakehouse: Architecture, Engines and IaC'
+  - 4. Embedded Analytics Transformation and Data Orchestration
+  tags:
+  - '[DE FACTO STANDARD]'
+  - '[DOCUMENTATION]'
+  - '[LAKEHOUSE]'
+  v1_locations:
+  - docs/lakehouse-data-platforms.md
+  v2_locations:
+  - lakehouse-data-platforms.md
+  youtube_mosaic: {}
+  category: lakehouse-data-platforms
+  reputation_status: Vetted
+  source_provenance: Lakehouse Living Index Registry
+https://docs.databricks.com/aws/en/dev-tools/ci-cd:
+  title: Databricks Official CI/CD Pipelines Guide
+  description: End-to-end DABs & IaC CI/CD across GitHub Actions, ADO, GitLab & Jenkins
+  year: '2026'
+  stars: 5
+  ai_summary: Official Databricks CI/CD documentation covering GitOps promotion of
+    notebooks, DLT/Lakeflow pipelines, Jobs, SQL assets, and Mosaic AI models across
+    `dev`/`staging`/`prod` using Databricks Asset Bundles (`DABs`), OAuth M2M/OIDC
+    service principals, GitHub Actions, Azure DevOps Pipelines, GitLab CI, and Jenkins.
+  language: en
+  resource_type: Documentation
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: 1798373580
+  needs_ai_refresh: false
+  discovered_at: '2026-12-27T13:13:00.802237+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
+  company: null
+  geo_region: null
+  hierarchy:
+  - Data & Advanced Analytics
+  - 'Databricks and Lakehouse Platform: Unity Catalog, IaC, Kubernetes and Mosaic
+    AI'
+  - 3. Multi-IaC Terraform Bicep Pulumi Asset Bundles and CI/CD Pipelines
+  tags:
+  - '[CLOUD-AI]'
+  - '[DE FACTO STANDARD]'
+  - '[DOCUMENTATION]'
+  - '[LAKEHOUSE]'
+  v1_locations:
+  - docs/databricks.md
+  v2_locations:
+  - databricks.md
+  youtube_mosaic: {}
+  category: databricks
+  reputation_status: Vetted
+  source_provenance: Lakehouse Living Index Registry
+https://learn.microsoft.com/en-us/azure/templates/microsoft.databricks/workspaces:
+  title: Azure Databricks Bicep and ARM Template Reference
+  description: Stage-1 Azure Landing Zone Bicep/AVM workspace & VNet injection
+  year: '2026'
+  stars: 5
+  ai_summary: Official Microsoft Learn schema reference for `Microsoft.Databricks/workspaces`
+    powering Stage-1 Azure Landing Zone provisioning in Bicep, Azure Verified Modules
+    (AVM), and ARM—configuring VNet injection, No Public IPs, Private Link, CMK encryption,
+    and Entra ID RBAC ahead of Stage-2 Unity Catalog automation.
+  language: en
+  resource_type: Documentation
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: 1798373580
+  needs_ai_refresh: false
+  discovered_at: '2026-12-27T13:13:00.802237+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
+  company: null
+  geo_region: null
+  hierarchy:
+  - Data & Advanced Analytics
+  - 'Databricks and Lakehouse Platform: Unity Catalog, IaC, Kubernetes and Mosaic
+    AI'
+  - 3. Multi-IaC Terraform Bicep Pulumi Asset Bundles and CI/CD Pipelines
+  tags:
+  - '[DE FACTO STANDARD]'
+  - '[DOCUMENTATION]'
+  - '[LAKEHOUSE]'
+  v1_locations:
+  - docs/databricks.md
+  v2_locations:
+  - databricks.md
+  youtube_mosaic: {}
+  category: databricks
+  reputation_status: Vetted
+  source_provenance: Lakehouse Living Index Registry
+https://www.pulumi.com/registry/packages/databricks:
+  title: Pulumi Databricks Provider (Python, TypeScript, Go and .NET)
+  description: Code-first Python/TS IaC for data & platform teams automating Databricks
+  year: '2026'
+  stars: 4
+  ai_summary: Official Pulumi registry documentation enabling platform and data engineering
+    teams to define Databricks workspaces, Unity Catalog grants, clusters, SQL warehouses,
+    and Asset Bundles directly in strongly typed Python, TypeScript, Go, or .NET with
+    unit tests and CI/CD state locking.
+  language: en
+  resource_type: Documentation
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: 1798373580
+  needs_ai_refresh: false
+  discovered_at: '2026-12-27T13:13:00.802237+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
+  company: null
+  geo_region: null
+  hierarchy:
+  - Data & Advanced Analytics
+  - 'Databricks and Lakehouse Platform: Unity Catalog, IaC, Kubernetes and Mosaic
+    AI'
+  - 3. Multi-IaC Terraform Bicep Pulumi Asset Bundles and CI/CD Pipelines
+  tags:
+  - '[DOCUMENTATION]'
+  - '[ENTERPRISE-STABLE]'
+  - '[LAKEHOUSE]'
+  v1_locations:
+  - docs/databricks.md
+  v2_locations:
+  - databricks.md
+  youtube_mosaic: {}
+  category: databricks
+  reputation_status: Vetted
+  source_provenance: Lakehouse Living Index Registry
+https://docs.snowflake.com/en/developer-guide/git/git-overview:
+  title: Snowflake Native Git Integration and Declarative CI/CD
+  description: Native Git repo sync & EXECUTE IMMEDIATE FROM declarative CI/CD
+  year: '2026'
+  stars: 5
+  ai_summary: Official guide to connecting GitHub, Azure DevOps, GitLab, and Bitbucket
+    repositories directly inside Snowflake to version SQL, Python, Streamlit, and
+    SPCS specs, execute declarative scripts via `EXECUTE IMMEDIATE FROM`, and coordinate
+    PR/release promotions across environments.
+  language: en
+  resource_type: Documentation
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: 1798373580
+  needs_ai_refresh: false
+  discovered_at: '2026-12-27T13:13:00.802237+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
+  company: null
+  geo_region: null
+  hierarchy:
+  - Data & Advanced Analytics
+  - 'Snowflake AI Data Cloud: Virtual Warehouses, Iceberg, Containers, IaC and Cortex
+    AI'
+  - 3. Multi-IaC Terraform Pulumi CLI and Multi-CI/CD Schema GitOps
+  tags:
+  - '[DE FACTO STANDARD]'
+  - '[DOCUMENTATION]'
+  - '[LAKEHOUSE]'
+  v1_locations:
+  - docs/snowflake.md
+  v2_locations:
+  - snowflake.md
+  youtube_mosaic: {}
+  category: snowflake
+  reputation_status: Vetted
+  source_provenance: Lakehouse Living Index Registry
+https://docs.snowflake.com/en/developer-guide/snowflake-cli/index:
+  title: Snowflake CLI (`snow`) CI/CD, Git and SPCS Automation Guide
+  description: Official snow CLI runner docs for GitHub Actions, ADO, GitLab & Jenkins
+  year: '2026'
+  stars: 5
+  ai_summary: Official documentation for the `snow` CLI covering headless CI/CD authentication
+    (RSA key-pair/OIDC), SPCS container image builds and service deployments, Snowflake
+    Native Apps, Snowpark functions, and automated Zero-Copy Clone PR previews.
+  language: en
+  resource_type: Documentation
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: 1798373580
+  needs_ai_refresh: false
+  discovered_at: '2026-12-27T13:13:00.802237+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
+  company: null
+  geo_region: null
+  hierarchy:
+  - Data & Advanced Analytics
+  - 'Snowflake AI Data Cloud: Virtual Warehouses, Iceberg, Containers, IaC and Cortex
+    AI'
+  - 3. Multi-IaC Terraform Pulumi CLI and Multi-CI/CD Schema GitOps
+  tags:
+  - '[DE FACTO STANDARD]'
+  - '[DOCUMENTATION]'
+  - '[LAKEHOUSE]'
+  v1_locations:
+  - docs/snowflake.md
+  v2_locations:
+  - snowflake.md
+  youtube_mosaic: {}
+  category: snowflake
+  reputation_status: Vetted
+  source_provenance: Lakehouse Living Index Registry
+https://www.pulumi.com/registry/packages/snowflake:
+  title: Pulumi Snowflake Provider (Python, TypeScript, Go and .NET)
+  description: Code-first Python/TS IaC for Warehouses, RBAC, Monitors & policies
+  year: '2026'
+  stars: 4
+  ai_summary: Official Pulumi registry documentation for managing Snowflake databases,
+    Virtual Warehouses, Resource Monitors, masking policies, and functional RBAC roles
+    in Python, TypeScript, Go, or .NET with automated PR previews and policy-as-code
+    checks.
+  language: en
+  resource_type: Documentation
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: 1798373580
+  needs_ai_refresh: false
+  discovered_at: '2026-12-27T13:13:00.802237+01:00'
+  last_ai_eval: '2026-12-27T13:13:00.802237+01:00'
+  company: null
+  geo_region: null
+  hierarchy:
+  - Data & Advanced Analytics
+  - 'Snowflake AI Data Cloud: Virtual Warehouses, Iceberg, Containers, IaC and Cortex
+    AI'
+  - 3. Multi-IaC Terraform Pulumi CLI and Multi-CI/CD Schema GitOps
+  tags:
+  - '[DOCUMENTATION]'
+  - '[ENTERPRISE-STABLE]'
+  - '[LAKEHOUSE]'
+  v1_locations:
+  - docs/snowflake.md
+  v2_locations:
+  - snowflake.md
+  youtube_mosaic: {}
+  category: snowflake
   reputation_status: Vetted
   source_provenance: Lakehouse Living Index Registry

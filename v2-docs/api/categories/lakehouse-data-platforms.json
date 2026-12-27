@@ -4,8 +4,8 @@
   "title": "Cloud Data Platforms & Open Lakehouse",
   "dimension": "Data & Advanced Analytics",
   "url": "https://nubenetes.com/lakehouse-data-platforms/",
-  "resource_count": 24,
-  "fresh_2025_2026_count": 24,
+  "resource_count": 26,
+  "fresh_2025_2026_count": 26,
   "top_tags": [
     "[LAKEHOUSE]",
     "[DE FACTO STANDARD]",
@@ -184,6 +184,21 @@
       "summary": "Official platform documentation covering the Data Intelligence Platform across AWS, Azure (first-party), and GCP, including Unity Catalog, Delta Lake, Photon, Lakeflow ETL, Serverless SQL Warehouses, Asset Bundles, and Mosaic AI. See the dedicated [Databricks hub](databricks.md) for IaC and FinOps blueprints."
     },
     {
+      "title": "dbt Slim CI and Lakehouse PR Continuous Integration Docs",
+      "url": "https://docs.getdbt.com/docs/deploy/continuous-integration",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[DOCUMENTATION]",
+        "[LAKEHOUSE]"
+      ],
+      "summary": "Official dbt continuous integration guide implementing `state:modified+ --defer` Slim CI builds, ephemeral PR schemas or zero-copy clones, automated schema/data-quality tests, and production manifest comparison across GitHub Actions, Azure DevOps Pipelines, GitLab CI, and Jenkins."
+    },
+    {
       "title": "Google BigQuery and BigLake Documentation",
       "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
       "year": "2026",
@@ -213,6 +228,21 @@
         "[LAKEHOUSE]"
       ],
       "summary": "Official Microsoft Learn overview of Fabric SaaS unified analytics uniting OneLake (Delta/Iceberg shortcuts), Spark data engineering, SQL data warehousing, Real-Time Intelligence, Power BI Direct Lake, and Fabric IQ semantic ontologies under Azure/Entra governance."
+    },
+    {
+      "title": "OpenTofu Open-Source IaC Engine and Multi-CI/CD Docs",
+      "url": "https://opentofu.org/docs/intro",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[DOCUMENTATION]",
+        "[LAKEHOUSE]"
+      ],
+      "summary": "Official documentation for OpenTofu (`MPL-2.0`, Linux Foundation), the open-source drop-in alternative to Terraform offering native state and plan encryption, provider compatibility across Databricks/Snowflake/AWS/Azure/GCP, keyless OIDC execution in GitHub Actions, Azure DevOps, GitLab CI, and Jenkins, and Atlantis/Spacelift/Argo CD GitOps workflows."
     },
     {
       "title": "Kubeflow Spark Operator for Kubernetes",
