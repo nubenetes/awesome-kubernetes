@@ -311,6 +311,7 @@ nav:
     - Enterprise AI Platforms: enterprise-ai-platforms.md
     - Forward Deployed Engineering (FDE): forward-deployed-engineering.md
     - Model Context Protocol (MCP) & AI Agents: ai-agents-mcp.md
+    - Open-Source Agentic AI Stack (Harnesses, Skills, Memory and Tools): agentic-ai-stack.md
     - AI Knowledge & Retrieval (RAG, OKF, GraphRAG): ai-rag-okf.md
     - AI: ai.md
     - MLOps: mlops.md

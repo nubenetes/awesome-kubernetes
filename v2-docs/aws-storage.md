@@ -84,5 +84,5 @@ description: "Top AWS Storage resources for 2026, AI-ranked: S3 FAQ, EFS Elastic
 ---
 💡 **Explore Related:** [AWS](./aws.md) | [Azure](./azure.md) | [Google Cloud Platform (GCP)](./GoogleCloudPlatform.md)
 
-🔗 **See Also:** [MLOps](./mlops.md) | [AI Agents & MCP](./ai-agents-mcp.md)
+🔗 **See Also:** [MLOps](./mlops.md) | [Open-Source Agentic AI Stack](./agentic-ai-stack.md)
 

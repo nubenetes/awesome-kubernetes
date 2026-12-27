@@ -140,5 +140,5 @@ description: "Top Developer Sites resources for 2026, AI-ranked: Build Your Own 
 ---
 💡 **Explore Related:** [Visual Studio](./visual-studio.md) | [JavaScript](./javascript.md) | [Golang](./golang.md)
 
-🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI Engineering: Core AI & Models](./ai-eng-core-stack.md)
+🔗 **See Also:** [Open-Source Agentic AI Stack](./agentic-ai-stack.md) | [AI Agents & MCP](./ai-agents-mcp.md)
 

@@ -19,7 +19,7 @@ search:
 </div>
 
 !!! abstract "Deep-Dive Topic Pages"
-    [AI Engineering Roadmap](ai-engineering.md) · [AI Agents & MCP](ai-agents-mcp.md) · [RAG, OKF & Knowledge](ai-rag-okf.md) · [Enterprise AI Platforms](enterprise-ai-platforms.md) · [Microsoft Azure](azure.md) · [Post-Scrum & Converging Roles](project-management-methodology.md)
+    [AI Engineering Roadmap](ai-engineering.md) · [AI Agents & MCP](ai-agents-mcp.md) · [Open-Source Agentic AI Stack](agentic-ai-stack.md) · [RAG, OKF & Knowledge](ai-rag-okf.md) · [Enterprise AI Platforms](enterprise-ai-platforms.md) · [Microsoft Azure](azure.md) · [Post-Scrum & Converging Roles](project-management-methodology.md)
 
 ## Architectural Blueprint: Forward Deployed Engineering (FDE) and AI-Assisted Field Architecture Workflows
 

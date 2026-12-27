@@ -198,6 +198,7 @@ nav:
     - "Enterprise AI Platforms": enterprise-ai-platforms.md
     - "Forward Deployed Engineering (FDE)": forward-deployed-engineering.md
     - "AI Agents & MCP": ai-agents-mcp.md
+    - "Open-Source Agentic AI Stack": agentic-ai-stack.md
     - "AI RAG & OKF": ai-rag-okf.md
     - "AI": ai.md
     - "ChatGPT": chatgpt.md

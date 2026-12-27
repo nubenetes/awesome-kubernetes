@@ -148,5 +148,5 @@ description: "Top JavaScript resources for 2026, AI-ranked: dev.to: JavaScript O
 ---
 💡 **Explore Related:** [Visual Studio](./visual-studio.md) | [Golang](./golang.md) | [Python](./python.md)
 
-🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [Caching](./caching.md)
+🔗 **See Also:** [Open-Source Agentic AI Stack](./agentic-ai-stack.md) | [AI Agents & MCP](./ai-agents-mcp.md)
 
