@@ -13,10 +13,26 @@
     "[GPU]",
     "[VIRTUALIZATION]",
     "[NEOCLOUD]",
-    "[LEGACY]",
-    "[LLM]"
+    "[DE FACTO STANDARD]",
+    "[LEGACY]"
   ],
   "resources": [
+    {
+      "title": "Nutanix AHV Enterprise Hypervisor",
+      "url": "https://www.nutanix.com/products/ahv",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[HYPERVISOR]",
+        "[NUTANIX]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "Commercial KVM-based enterprise HCI hypervisor (Gartner DHI Leader) included with Nutanix Cloud Infrastructure, offering live migration, HA/DRS, VM-centric security, and 24x7 support outside Broadcom VCF licensing."
+    },
     {
       "title": "Apache CloudStack",
       "url": "https://cloudstack.apache.org",
@@ -90,21 +106,6 @@
         "[SOVEREIGN-EU]"
       ],
       "summary": "European-headquartered AI hyperscaler operating massive InfiniBand-interconnected NVIDIA H100, H200, and Blackwell B200 superclusters in Finland and France with Kubernetes (MK8s), Slurm, and Sovereign S3 storage."
-    },
-    {
-      "title": "Nutanix AHV Enterprise Hypervisor",
-      "url": "https://www.nutanix.com/products/ahv",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]",
-        "[HYPERVISOR]",
-        "[VIRTUALIZATION]"
-      ],
-      "summary": "Turnkey enterprise KVM-based hyperconverged platform providing Prism Central automation and VMware ESXi migration tooling for risk-averse enterprise private data centers."
     },
     {
       "title": "OpenStack Open Source Cloud Infrastructure",

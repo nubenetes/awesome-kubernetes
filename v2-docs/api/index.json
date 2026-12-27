@@ -12,14 +12,14 @@
     "v1_archive": "https://nubenetes.com/v1/"
   },
   "stats": {
-    "v1_total_inventory": 21991,
-    "v2_total_resources": 17797,
-    "v2_verified_online": 13624,
-    "v2_fresh_2025_2026": 4885,
-    "v2_deep_ai_summaries": 12696,
+    "v1_total_inventory": 22017,
+    "v2_total_resources": 17823,
+    "v2_verified_online": 13650,
+    "v2_fresh_2025_2026": 4911,
+    "v2_deep_ai_summaries": 12722,
     "v2_cncf_projects": 64,
-    "v2_categories": 170,
-    "v2_architecture_blueprints": 102
+    "v2_categories": 171,
+    "v2_architecture_blueprints": 103
   },
   "dimensions": [
     "AI",
@@ -6565,22 +6565,28 @@
         "[SOVEREIGN-EU]",
         "[HYPERVISOR]",
         "[GPU]",
-        "[NEOCLOUD]"
+        "[DE FACTO STANDARD]",
+        "[IAC]",
+        "[NEOCLOUD]",
+        "[TERRAFORM]"
       ],
       "top_resources": [
         {
-          "title": "Proxmox VE Terraform Provider (bpg/proxmox)",
+          "title": "GitHub: bpg/terraform-provider-proxmox",
           "url": "https://github.com/bpg/terraform-provider-proxmox",
           "year": "2026",
-          "stars": 3,
+          "stars": 5,
           "gh_stars": 2333,
           "gh_license": "MPL-2.0",
           "cncf_status": null,
           "tags": [
-            "[EMERGING]",
-            "[HYPERVISOR]"
+            "[DE FACTO STANDARD]",
+            "[HYPERVISOR]",
+            "[IAC]",
+            "[TERRAFORM]",
+            "[VIRTUALIZATION]"
           ],
-          "summary": "Actively maintained declarative provider enabling hyperscaler-grade VM, LXC, SDN, cloud-init, and Ceph/ZFS automation inside private Proxmox data centers."
+          "summary": "Actively maintained Terraform and OpenTofu provider automating Proxmox VE VMs, LXC containers, storage pools, SDN bridges, and cluster resources via declarative IaC."
         },
         {
           "title": "Cluster API Provider Hetzner (CAPH by Syself)",
@@ -6835,13 +6841,32 @@
       "fresh_2025_2026_count": 6,
       "freshness": "active",
       "top_tags": [
-        "[EMERGING]",
         "[DRP-RESILIENCE]",
+        "[EMERGING]",
+        "[BACKUP]",
+        "[DE FACTO STANDARD]",
         "[ENTERPRISE-STABLE]",
         "[HYPERVISOR]",
-        "[SOVEREIGN-EU]"
+        "[SOVEREIGN-EU]",
+        "[VIRTUALIZATION]"
       ],
       "top_resources": [
+        {
+          "title": "Proxmox Backup Server (PBS) Official Overview",
+          "url": "https://www.proxmox.com/en/products/proxmox-backup-server/overview",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[BACKUP]",
+            "[DE FACTO STANDARD]",
+            "[HYPERVISOR]",
+            "[VIRTUALIZATION]"
+          ],
+          "summary": "Enterprise open-source client-server backup solution delivering incremental deduplicated VM/LXC backups, client-side encryption, and live-restore verification for Proxmox VE clusters."
+        },
         {
           "title": "Rook Ceph Cloud-Native Storage Operator",
           "url": "https://github.com/rook/rook",
@@ -6868,20 +6893,6 @@
             "[EMERGING]"
           ],
           "summary": "CNCF PostgreSQL operator enabling synchronous quorum HA across European availability zones, continuous WAL archiving (Barman Cloud), and sub-minute cross-region replica cluster recovery in S3 sovereign buckets."
-        },
-        {
-          "title": "Proxmox Backup Server (PBS)",
-          "url": "https://www.proxmox.com/en/products/proxmox-backup-server/overview",
-          "year": "2026",
-          "stars": 3,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[EMERGING]",
-            "[HYPERVISOR]"
-          ],
-          "summary": "Enterprise deduplicating backup server with client-side encryption, Zstandard compression, and offsite pull/sync replication for zero-license sovereign Proxmox VE estates."
         },
         {
           "title": "Veeam Data Platform and CDP Replication",
@@ -7207,10 +7218,26 @@
         "[GPU]",
         "[VIRTUALIZATION]",
         "[NEOCLOUD]",
-        "[LEGACY]",
-        "[LLM]"
+        "[DE FACTO STANDARD]",
+        "[LEGACY]"
       ],
       "top_resources": [
+        {
+          "title": "Nutanix AHV Enterprise Hypervisor",
+          "url": "https://www.nutanix.com/products/ahv",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]",
+            "[HYPERVISOR]",
+            "[NUTANIX]",
+            "[VIRTUALIZATION]"
+          ],
+          "summary": "Commercial KVM-based enterprise HCI hypervisor (Gartner DHI Leader) included with Nutanix Cloud Infrastructure, offering live migration, HA/DRS, VM-centric security, and 24x7 support outside Broadcom VCF licensing."
+        },
         {
           "title": "Apache CloudStack",
           "url": "https://cloudstack.apache.org",
@@ -7268,22 +7295,6 @@
             "[SOVEREIGN-EU]"
           ],
           "summary": "Paris-based European AI champion delivering open-weight (Mistral/Mixtral/Codestral) and enterprise models optimized for self-hosted Kubernetes vLLM and European sovereign cloud AI endpoints."
-        },
-        {
-          "title": "Nebius Sovereign AI Cloud (Amsterdam HQ)",
-          "url": "https://nebius.com",
-          "year": "2026",
-          "stars": 3,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[EMERGING]",
-            "[GPU]",
-            "[NEOCLOUD]",
-            "[SOVEREIGN-EU]"
-          ],
-          "summary": "European-headquartered AI hyperscaler operating massive InfiniBand-interconnected NVIDIA H100, H200, and Blackwell B200 superclusters in Finland and France with Kubernetes (MK8s), Slurm, and Sovereign S3 storage."
         }
       ]
     },
@@ -10534,6 +10545,114 @@
       ]
     },
     {
+      "slug": "nutanix",
+      "title": "Nutanix Cloud Platform, AHV & NKP",
+      "long_title": "Nutanix Cloud Platform, AHV and Kubernetes (NKP)",
+      "dimension": "The Container Stack",
+      "url": "https://nubenetes.com/nutanix/",
+      "v1_url": "https://nubenetes.com/v1/nutanix/",
+      "api_url": "https://nubenetes.com/api/categories/nutanix.json",
+      "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/nutanix.md",
+      "resource_count": 24,
+      "fresh_2025_2026_count": 24,
+      "freshness": "active",
+      "top_tags": [
+        "[HYPERVISOR]",
+        "[DE FACTO STANDARD]",
+        "[NUTANIX]",
+        "[VIRTUALIZATION]",
+        "[IAC]",
+        "[KUBERNETES]",
+        "[EMERGING]",
+        "[AI]"
+      ],
+      "top_resources": [
+        {
+          "title": "GitHub: nutanix-cloud-native/cloud-provider-nutanix",
+          "url": "https://github.com/nutanix-cloud-native/cloud-provider-nutanix",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]",
+            "[HYPERVISOR]",
+            "[KUBERNETES]",
+            "[NUTANIX]"
+          ],
+          "summary": "Official Kubernetes Cloud Controller Manager (CCM) integrating AHV node metadata, topology labels, failure-domain zones, and lifecycle sync with upstream Kubernetes."
+        },
+        {
+          "title": "GitHub: nutanix-cloud-native/cluster-api-provider-nutanix (CAPX)",
+          "url": "https://github.com/nutanix-cloud-native/cluster-api-provider-nutanix",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[CAPI]",
+            "[DE FACTO STANDARD]",
+            "[HYPERVISOR]",
+            "[KUBERNETES]",
+            "[NUTANIX]"
+          ],
+          "summary": "Upstream declarative Kubernetes Cluster API infrastructure provider automating AHV tenant cluster provisioning, machine rollouts, scaling, and lifecycle management."
+        },
+        {
+          "title": "GitHub: nutanix-cloud-native/cluster-api-runtime-extensions-nutanix (CAREN)",
+          "url": "https://github.com/nutanix-cloud-native/cluster-api-runtime-extensions-nutanix",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[CAPI]",
+            "[DE FACTO STANDARD]",
+            "[HYPERVISOR]",
+            "[KUBERNETES]",
+            "[NUTANIX]"
+          ],
+          "summary": "Runtime extension framework powering composable CAPI addons, CNI/CSI bindings, registry mirrors, and automated day-1 cluster bootstrap policies for Nutanix Kubernetes clusters."
+        },
+        {
+          "title": "GitHub: nutanix-cloud-native/packer-plugin-nutanix",
+          "url": "https://github.com/nutanix-cloud-native/packer-plugin-nutanix",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]",
+            "[HYPERVISOR]",
+            "[IAC]",
+            "[NUTANIX]"
+          ],
+          "summary": "Official HashiCorp Packer builder plugin for automating hardened, golden Linux and Windows VM image pipelines directly on Nutanix AHV clusters."
+        },
+        {
+          "title": "GitHub: nutanix/calm-dsl",
+          "url": "https://github.com/nutanix/calm-dsl",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]",
+            "[GITOPS]",
+            "[HYPERVISOR]",
+            "[IAC]",
+            "[NUTANIX]"
+          ],
+          "summary": "Official Python DSL enabling teams to author, version-control, test, and publish Nutanix Self-Service (Calm) application blueprints through GitOps CI/CD pipelines."
+        }
+      ]
+    },
+    {
       "slug": "ocp3",
       "title": "OCP 3",
       "long_title": "OCP 3",
@@ -11089,18 +11208,18 @@
       "v1_url": "https://nubenetes.com/v1/vmware-exit-virtualization/",
       "api_url": "https://nubenetes.com/api/categories/vmware-exit-virtualization.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/vmware-exit-virtualization.md",
-      "resource_count": 37,
-      "fresh_2025_2026_count": 35,
+      "resource_count": 42,
+      "fresh_2025_2026_count": 40,
       "freshness": "active",
       "top_tags": [
         "[VIRTUALIZATION]",
-        "[ENTERPRISE-STABLE]",
         "[HYPERVISOR]",
+        "[ENTERPRISE-STABLE]",
         "[DE FACTO STANDARD]",
         "[EMERGING]",
+        "[NUTANIX]",
         "[COMMUNITY-TOOL]",
-        "[DRP-RESILIENCE]",
-        "[LEGACY]"
+        "[DRP-RESILIENCE]"
       ],
       "top_resources": [
         {
@@ -11116,6 +11235,23 @@
             "[VIRTUALIZATION]"
           ],
           "summary": "Official Broadcom/VMware compatibility matrix verifying upgrade paths, component interoperability, and lifecycle alignments across vSphere, vCenter, ESXi, vSAN, NSX, and VCF deployments."
+        },
+        {
+          "title": "GitHub: nutanix-cloud-native/cluster-api-provider-nutanix (CAPX)",
+          "url": "https://github.com/nutanix-cloud-native/cluster-api-provider-nutanix",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[CAPI]",
+            "[DE FACTO STANDARD]",
+            "[HYPERVISOR]",
+            "[KUBERNETES]",
+            "[NUTANIX]"
+          ],
+          "summary": "Upstream declarative Kubernetes Cluster API infrastructure provider automating AHV tenant cluster provisioning, machine rollouts, scaling, and lifecycle management."
         },
         {
           "title": "Konveyor Forklift (Upstream MTV) Official Documentation",
@@ -11148,8 +11284,8 @@
           "summary": "Authoritative upstream documentation covering `VirtualMachine` / `VirtualMachineInstance` APIs, live migration, storage/network attachments, hot-plug devices, and GPU passthrough."
         },
         {
-          "title": "Red Hat OpenShift Virtualization Official Portal",
-          "url": "https://www.redhat.com/en/technologies/cloud-computing/openshift/virtualization",
+          "title": "Nutanix AHV Enterprise Hypervisor",
+          "url": "https://www.nutanix.com/products/ahv",
           "year": "2026",
           "stars": 5,
           "gh_stars": null,
@@ -11158,24 +11294,10 @@
           "tags": [
             "[DE FACTO STANDARD]",
             "[HYPERVISOR]",
+            "[NUTANIX]",
             "[VIRTUALIZATION]"
           ],
-          "summary": "Official product hub for running Linux and Windows virtual machines side-by-side with containers on a single Kubernetes platform backed by CNCF Graduated KubeVirt, live migration, and unified RBAC."
-        },
-        {
-          "title": "Harvester",
-          "url": "https://github.com/harvester/harvester",
-          "year": "2025",
-          "stars": 5,
-          "gh_stars": 5232,
-          "gh_license": "Apache-2.0",
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]",
-            "[HYPERVISOR]",
-            "[VIRTUALIZATION]"
-          ],
-          "summary": "Curator Insight showcases Harvester as a modern open-source HCI built on KubeVirt and Longhorn. Live grounding in 2026 confirms Harvester has fully matured into an enterprise-stable alternative to VMware ESXi,..."
+          "summary": "Commercial KVM-based enterprise HCI hypervisor (Gartner DHI Leader) included with Nutanix Cloud Infrastructure, offering live migration, HA/DRS, VM-centric security, and 24x7 support outside Broadcom VCF licensing."
         }
       ]
     },

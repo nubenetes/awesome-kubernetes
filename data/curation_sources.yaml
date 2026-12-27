@@ -85,11 +85,14 @@ sources:
       - "openshift"        # Red Hat OpenShift Virtualization & MTV
       - "RedHat"           # Red Hat Enterprise Virtualization Strategy
       - "vmware"           # Broadcom VMware Cloud Foundation & vSphere
+      - "nutanix"          # Nutanix AHV, AOS, NKP, NC2 & Prism v4 MCP
       - "proxmox"          # Proxmox VE & ESXi Migration
       - "SUSE"             # SUSE Harvester HCI & Rancher Virtualization
     feeds:
       - "https://kubevirt.io/feed.xml"                                            # KubeVirt Official Blog
       - "https://blogs.vmware.com/cloud-foundation/feed/"                         # VMware Cloud Foundation Official Blog
+      - "https://www.nutanix.dev/feed/"                                           # Nutanix Developer Portal Official RSS (v4 APIs, IaC, NKP, MCP)
+      - "https://www.youtube.com/feeds/videos.xml?channel_id=UCWpj3JNtbBxs-7dFZk19dWA" # Official @nutanix YouTube Channel RSS
       - "https://www.redhat.com/en/rss/blog/channel/red-hat-openshift"            # Red Hat OpenShift & Virtualization Blog
       - "https://www.redhat.com/en/rss/blog/channel/hybrid-cloud-infrastructure"  # Red Hat Hybrid Cloud & Virtualization Blog
       - "https://www.proxmox.com/en/about/company-details/press-releases?format=feed&type=rss" # Proxmox VE Official Releases
@@ -106,6 +109,17 @@ sources:
       - "nmstate/kubernetes-nmstate"
       - "k8snetworkplumbingwg/multus-cni"
       - "ionos-cloud/cluster-api-provider-proxmox"
+      - "bpg/terraform-provider-proxmox"
+      - "nutanix-cloud-native/cluster-api-provider-nutanix"
+      - "nutanix-cloud-native/cluster-api-runtime-extensions-nutanix"
+      - "nutanix/csi-plugin"
+      - "nutanix-cloud-native/cloud-provider-nutanix"
+      - "nutanix/terraform-provider-nutanix"
+      - "nutanix/nutanix.ansible"
+      - "nutanix-cloud-native/packer-plugin-nutanix"
+      - "nutanix/ntnx-api-mcp-server"
+      - "nutanix/calm-dsl"
+      - "nutanix/libvfio-user"
 
   - topic: "Cloud Providers (AWS/Azure/GCP)"
     accounts:

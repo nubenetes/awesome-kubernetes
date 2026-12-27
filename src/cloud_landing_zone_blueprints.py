@@ -6345,14 +6345,16 @@ kubectl get pdb -A
 
 ### Enterprise Platform Options Ahead of vSphere 8 EOGS (October 11, 2027)
 
-| Architectural Dimension | Red Hat OpenShift Virtualization (`OCP 4/5`) | VMware Cloud Foundation (`VCF`) | SUSE Harvester (`RKE2`) / Talos + KubeVirt | Proxmox VE + Ceph / `PBS` | Cloud Bridges (`AVS` / `GCVE`) &amp; Nutanix AHV |
+| Architectural Dimension | Red Hat OpenShift Virtualization (`OCP 4/5`) | VMware Cloud Foundation (`VCF 9.x`) | Nutanix Cloud Platform (`AHV + AOS + NKP`) | Proxmox VE + Ceph / `PBS` | Cloud Bridges (`AVS` / `GCVE`) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Lifecycle and Support** | Commercial Red Hat SLA; `OCP 5` adds **24-mo standard + up to 5-yr ELC** | Broadcom full-stack subscription renewal (in-ecosystem continuity) | Apache 2.0 OSS (+ optional **Harvester Prime** / Sidero Omni SLA) | AGPLv3 OSS (+ low-cost per-socket Proxmox Enterprise support) | Hyperscaler-managed SDDC SLA (`AVS`/`GCVE`) or Nutanix commercial SLA |
-| **VMs and Containers Unified** | **Native single control plane** (`KubeVirt` CNCF Graduated + Pods + AI); optional *Virtualization Engine* SKU | Separate Tanzu/VKS layer atop vSphere/NSX/vSAN | **Native unified** (`RKE2` + `Longhorn` or `Talos` + `Rook-Ceph` + `Kamaji`) | Hypervisor-first KVM/LXC (`CAPMOX` adds K8s declaratively on VMs) | `AVS`/`GCVE`: classic vSphere; `AHV`: Prism + NKP Kubernetes option |
-| **Migration Tooling** | **[`MTV` / Konveyor Forklift](https://kubev2v.github.io/forklift-documentation/)** (cold + warm **CBT/VDDK**, `virt-v2v`, OPA preflight) + [`migration-planner`](https://github.com/kubev2v/migration-planner) | In-place vLCM / VCF upgrade (lowest migration effort) | `vm-import-controller` (Harvester) or upstream `Forklift` / `CDI` | Native Proxmox ESXi live import wizard + `ovftool` | HCX / vMotion (`AVS`/`GCVE`, near-zero downtime) or Nutanix Move |
-| **Storage and L2 Networking** | `ODF` / `Rook-Ceph` or SAN CSI (**`RWX` raw block** for live migration) + `OVN-K` / `Multus` / `NMState` | vSAN / existing FC &amp; iSCSI SAN + NSX-T | `Longhorn` / `Rook-Ceph` + `Kube-OVN` / `Multus` VLAN trunks | Native ZFS / Ceph / NFS + Linux Bridge / OVS / Proxmox SDN | Managed vSAN (`AVS`/`GCVE`) or Nutanix AOS distributed fabric |
-| **Day-2 Automation** | **Ansible Automation Platform**, **Red Hat ACM**, `OADP` + `kubevirt-velero-plugin`, Descheduler | vCenter, VCF Operations/Automation, existing backup ISVs | Rancher UI / Fleet GitOps or `Talos` gRPC API / Terraform | Web UI, `bpg/proxmox` Terraform, `CAPMOX`, native `PBS` backups | Azure/GCP control planes (`AVS`/`GCVE`) or Nutanix Prism Central |
-| **Best-Fit Enterprise Profile** | **Regulated enterprises &amp; hybrid estates** unifying VMs, containers, and AI while cutting Broadcom lock-in | Zero-retraining priority when full-stack VCF bundle TCO justifies renewal | Edge, mid-market, EU sovereign DCs &amp; API-first bare-metal teams | SMB / mid-market private DCs seeking maximum hypervisor TCO reduction | Time-boxed `12–36 mo` DC exit bridge or Nutanix-standardized HCI |
+| **Gartner DHI / Market Standing** | Converged K8s Leader; commercial Red Hat SLA + **up to 5-yr ELC** (`OCP 5`) | **Gartner DHI Leader** · full private cloud, bundled per-core renewal | **Gartner DHI Leader** · unified HCI, top-rated customer satisfaction | **Top Open-Source Challenger** (`AGPLv3`) + low per-socket support | Hyperscaler-managed SDDC SLA (`12–36 mo` exit bridge) |
+| **Core Architecture** | `KubeVirt` CNCF Graduated + Pods + AI on one control plane; optional *Virt Engine* SKU | `ESXi 9 + vSAN ESA + NSX + NVMe Memory Tiering` + `vCenter 9` | **`AHV` (KVM) + `AOS` CVM Storage (RF2/RF3) + `Prism Central` + `Flow` SDN** | Debian Linux **KVM + LXC** + native **Ceph / ZFS** + EVPN/VXLAN SDN | Managed `vSphere + vSAN + NSX` on cloud bare metal |
+| **Storage and SAN Reuse** | `ODF` / `Rook-Ceph` or **external FC/iSCSI SAN CSI (`RWX`)** | `vSAN ESA` or **existing FC/iSCSI SAN** investments | Distributed NVMe HCI (`AOS` / `Volumes` / `Files`); plan FC SAN refresh | Native ZFS / Ceph / NFS / iSCSI + Linux Bridge / OVS | Managed cloud `vSAN` + cloud block attachments |
+| **Upgrade and Migration Tooling** | **[`MTV` / Konveyor Forklift](https://kubev2v.github.io/forklift-documentation/)** (cold + warm **CBT/VDDK**, `virt-v2v`) + [`migration-planner`](https://github.com/kubev2v/migration-planner) | **In-place upgrade from `vSphere 8.0 U3`** (`vLCM` / VCF Installer, zero guest changes) | **[Nutanix Move](https://www.nutanix.com/products/move)** (agentless CBT precopy, auto `VirtIO`, IP/MAC retention) | **Built-in native ESXi Import Wizard** + `ovftool` + [`PBS`](https://www.proxmox.com/en/products/proxmox-backup-server/overview) | `HCX` / `vMotion` (near-zero downtime) |
+| **Kubernetes and IaC Stack** | Native `OCP 5` (`HyperShift`, `Ansible`, `ACM`, `OADP` + `kubevirt-velero-plugin`) | `VKS` (Tanzu), `CAPV`, `vcf`/`vsphere` Terraform, Private AI Foundation | **[`NKP`](https://www.nutanix.com/products/kubernetes-management-platform)**, **[`CAPX`](https://github.com/nutanix-cloud-native/cluster-api-provider-nutanix)**, `CSI`/`CCM`, Terraform/Ansible, **`Prism v4 MCP`** | `bpg/proxmox` Terraform/OpenTofu, `CAPMOX`, Talos / RKE2 guests | Azure/GCP control planes & classic VMware tooling |
+| **Best-Fit Enterprise Profile** | **Regulated hybrid estates** unifying VMs, containers & AI without Broadcom lock-in | Zero-disruption continuity, deep `NSX` SDN & legacy ISV appliance parity | **1-click turnkey HCI + hybrid `NC2`** on AWS/Azure outside Broadcom | **SMB, EU sovereign DCs & DevOps labs** optimizing hypervisor TCO | Time-boxed physical DC exit buying refactoring runway |
+
+> **No One-Size-Fits-All Choice — Compare `VCF 9.x` vs. `Nutanix AHV` vs. `Proxmox VE` Across Storage, SDN and Skill Sets:** Dive deeper into the dedicated **[Nutanix Cloud Platform, AHV and NKP hub](nutanix.md#architectural-blueprint-vsphere-80-end-of-support-october-2027-vmware-vcf-9x-vs-nutanix-ahv-vs-proxmox-ve-and-nutanix-cloud-platform)** and its companion **[vSphere 8.0 Oct 2027 DHI Platform Comparison SVG](images/nubenetes_vsphere8_eogs_vcf9_nutanix_ahv_proxmox_dhi.svg)** (*also covers `SUSE Harvester RKE2` and `Talos + KubeVirt` in [Kubernetes On-Premise](kubernetes-on-premise.md)*).
 
 ### 5-Phase Migration Factory Runway (`12–18 Months` to October 11, 2027)
 
@@ -6410,7 +6412,106 @@ spec:
 - **[Ansible Automation Platform](https://www.redhat.com/en/technologies/management/ansible)** · **[Red Hat ACM](https://www.redhat.com/en/technologies/management/advanced-cluster-management)** · **[OpenShift Data Foundation (`ODF`)](https://www.redhat.com/en/technologies/cloud-computing/openshift-data-foundation)** · **[`oadp-operator`](https://github.com/openshift/oadp-operator)** · **[`kubevirt-velero-plugin`](https://github.com/kubevirt/kubevirt-velero-plugin)** · **[`kubernetes-nmstate`](https://github.com/nmstate/kubernetes-nmstate)** · **[`multus-cni`](https://github.com/k8snetworkplumbingwg/multus-cni)** · **[`cluster-kube-descheduler-operator`](https://github.com/openshift/cluster-kube-descheduler-operator)** — Day-2 operations, `RWX` storage, L2 VLAN networking, live-migration rebalancing, and VM backup/DR.
 - **[SUSE Harvester HCI](https://harvesterhci.io/)** · **[Proxmox VE Migration Guide](https://pve.proxmox.com/wiki/Migrate_to_Proxmox_VE)** · **[Talos Linux](https://www.talos.dev/)** · **[Cozystack](https://cozystack.io/)** · **[Nutanix AHV](https://www.nutanix.com/products/ahv)** · **[Azure VMware Solution (`AVS`)](https://learn.microsoft.com/en-us/azure/azure-vmware/introduction)** · **[Google Cloud VMware Engine (`GCVE`)](https://cloud.google.com/vmware-engine)** — Balanced open-source HCI, KVM, and managed cloud bridge alternatives.
 
-*Cross-Linked Hubs: [Kubernetes On-Premise (`KubeVirt` and Enterprise HCI)](kubernetes-on-premise.md) · [OpenShift 5 Resource Hub](ocp5.md) · [OpenShift Overview](openshift.md) · [Kubernetes Storage (`Rook-Ceph` vs. `Longhorn`)](kubernetes-storage.md) · [Kubernetes Backup and Migrations (`Velero` and `VolSync`)](kubernetes-backup-migrations.md) · [EU Cloud Workloads Stack](eu-cloud-workloads-stack.md).*
+*Cross-Linked Hubs: [Nutanix Cloud Platform, AHV and NKP (`VCF 9.x` vs. `AHV` vs. `Proxmox VE` DHI Blueprint)](nutanix.md) · [Kubernetes On-Premise (`KubeVirt` and Enterprise HCI)](kubernetes-on-premise.md) · [OpenShift 5 Resource Hub](ocp5.md) · [OpenShift Overview](openshift.md) · [Kubernetes Storage (`Rook-Ceph` vs. `Longhorn`)](kubernetes-storage.md) · [Kubernetes Backup and Migrations (`Velero` and `VolSync`)](kubernetes-backup-migrations.md) · [EU Cloud Workloads Stack](eu-cloud-workloads-stack.md).*
+""",
+    "nutanix.md": """## Architectural Blueprint: vSphere 8.0 End of Support (October 2027) — VMware VCF 9.x vs. Nutanix AHV vs. Proxmox VE and Nutanix Cloud Platform
+
+!!! info "No One-Size-Fits-All Answer Ahead of October 2027: Match Platform to Storage, SDN and Operational Skills"
+    **VMware vSphere 8.0** reaches **End of General Support on October 11, 2027**. Based on **Gartner Distributed Hybrid Infrastructure (DHI)** positioning and core technical capabilities, the top three non-disruptive/mainstream paths are **VMware Cloud Foundation (`VCF 9.x`)**, **Nutanix Cloud Platform (`AHV + AOS + Prism + NKP`)**, and **Proxmox Virtual Environment (`KVM + LXC + Ceph/ZFS`)** — complemented by Kubernetes-converged **Red Hat OpenShift Virtualization 5 (`KubeVirt`)**. Your best choice depends on **existing storage architecture**, **SDN/microsegmentation needs**, **Kubernetes/AI roadmap**, and **operational skill sets**.
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">vSphere 8.0 EOGS: Oct 11, 2027 · Gartner DHI: VCF 9.x vs. Nutanix AHV vs. Proxmox VE · Move / NKP / CAPX / Prism MCP</span>
+
+[🔍 Open Full-Page Diagram ↗](images/nubenetes_vsphere8_eogs_vcf9_nutanix_ahv_proxmox_dhi.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-visual" markdown="1">
+
+[![vSphere 8.0 End of General Support (Oct 2027): VMware VCF 9.x vs Nutanix AHV vs Proxmox VE by Nubenetes](images/nubenetes_vsphere8_eogs_vcf9_nutanix_ahv_proxmox_dhi.svg){: .devops-stack-image }](images/nubenetes_vsphere8_eogs_vcf9_nutanix_ahv_proxmox_dhi.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: vSphere 8.0 EOGS Next-Gen DHI Platform Comparison" }
+
+  </div>
+</div>
+
+### Gartner DHI and Next-Gen Technical Architecture Matrix (October 2027 Roadmap)
+
+| Criterion | VMware Cloud Foundation (`VCF 9.x`) | Nutanix Cloud Platform (`AHV + AOS + NKP`) | Proxmox VE (`KVM + LXC + Ceph`) | Red Hat OpenShift Virtualization 5 (`KubeVirt`) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Market Standing** | **Gartner DHI Leader** · Full Private Cloud; deep enterprise footprint &amp; Private AI | **Gartner DHI Leader** · Unified Enterprise HCI; top-rated customer satisfaction | **Top Open-Source Challenger** (`AGPLv3`) · Strong Peer Insights &amp; community | Converged K8s-native virtualization leader (`CNCF Graduated KubeVirt`) |
+| **Core Architecture** | `ESXi 9 + vSAN ESA + NSX + NVMe Memory Tiering` + `vCenter 9` | **`AHV` (KVM) + `AOS` CVM Storage (RF2/RF3) + `Prism Central` + `Flow` SDN** | Debian Linux **KVM + LXC + Native Ceph / ZFS** + EVPN/VXLAN SDN | `RHCOS 10` + `KubeVirt` + `ODF` (`Rook-Ceph`) + `OVN-Kubernetes` |
+| **Storage and FC SAN Reuse** | `vSAN ESA` **and** existing 3-tier FC/iSCSI SAN arrays | Greenfield NVMe HCI (`AOS`, `Volumes`, `Files`); plan external SAN transition | Ceph/ZFS HCI, NFS, and iSCSI (*verify HA multipath for FC SAN*) | `ODF` / `Rook-Ceph` **or** enterprise FC/iSCSI SAN CSI (`RWX`) |
+| **SDN and Security** | Mature **NSX** L2–L7 overlay SDN, microsegmentation &amp; gateways | **[Nutanix Flow](https://www.nutanix.com/products/flow)** overlay VPCs &amp; distributed microsegmentation | Native Proxmox **SDN** (VLAN, VXLAN, BGP EVPN) &amp; datacenter firewall | `OVN-Kubernetes`, `Multus`, `NMState`, NetworkPolicies |
+| **Upgrade and Migration** | **In-place upgrade from `vSphere 8.0 U3`** (`vLCM` / VCF Installer) | **Automated [Nutanix Move](https://www.nutanix.com/products/move)** (CBT precopy, auto `VirtIO`, IP retention) | **Built-in native ESXi Import Wizard** + `ovftool` + [`PBS`](https://www.proxmox.com/en/products/proxmox-backup-server/overview) | **[`MTV` / Konveyor Forklift](https://kubev2v.github.io/forklift-documentation/)** (warm CBT/VDDK) |
+| **Kubernetes, IaC and AI** | `VKS` (Tanzu), `CAPV`, `vcf`/`vsphere` Terraform, Private AI Foundation | **[`NKP`](https://www.nutanix.com/products/kubernetes-management-platform)**, **[`CAPX`](https://github.com/nutanix-cloud-native/cluster-api-provider-nutanix)**, `CSI`/`CCM`, Terraform/Ansible, **`ntnx-api-mcp-server`**, `NAI` | `bpg/proxmox` Terraform/OpenTofu, `CAPMOX`, Talos/RKE2 guest clusters | Single K8s API for VMs + Pods + OpenShift AI + up to `5-yr ELC` |
+| **Best Technical Fit** | Zero-disruption continuity, deep `NSX` SDN &amp; Private AI estates | **1-click turnkey HCI + hybrid `NC2`** (AWS/Azure) without Broadcom lock-in | Lightweight Linux/Windows fleets, EU sovereign DCs &amp; DevOps labs | Regulated enterprises consolidating VMs, containers &amp; AI onto one K8s plane |
+
+### 4-Filter Architecture Decision Matrix (Why There Is No One-Size-Fits-All Answer)
+
+| Decision Filter | Choose `VCF 9.x` When | Choose `Nutanix AHV` When | Choose `Proxmox VE` When | Choose `OpenShift Virt 5` When |
+| :--- | :--- | :--- | :--- | :--- |
+| **1. Storage Architecture** | Retaining large amortized 3-tier FC/iSCSI SAN arrays with zero hardware refresh | Refreshing onto greenfield NVMe HCI nodes with self-healing RF2/RF3 locality | Running flexible ZFS/Ceph/NFS clusters where hardware cost efficiency dominates | Unifying `RWX` SAN CSI or `ODF` (`Rook-Ceph`) across both VMs and Pods |
+| **2. SDN Requirements** | Dependent on advanced NSX L4–L7 routing, federation, and audited rule parity | Needing turnkey overlay VPCs and microsegmentation via **Flow** inside Prism | Team prefers open Linux bridges, VXLAN, or BGP EVPN SDN | Running Kubernetes-native `OVN-K` + `Multus` L2 VLAN trunks |
+| **3. Operational Skill Sets** | Deep VMware/NSX specialists; zero appetite for retraining before Oct 2027 | Generalist infra ops valuing **1-click Prism** lifecycle upgrades + 24x7 SLA | Strong Debian Linux, KVM, Ceph, and OpenTofu/Terraform automation skills | Platform/GitOps engineers already operating OpenShift / Kubernetes |
+| **4. Hybrid and AI Trajectory** | Existing VMware Private AI Foundation and multi-site VCF automation | Hybrid bare-metal **`NC2` on AWS/Azure**, `NKP` (`CAPX`), and `NDB`/`NAI` | Sovereign private DCs, lab/dev fleets, and lightweight guest Kubernetes | Single-API convergence of legacy VMs, microservices, and GPU AI workloads |
+
+### Minimal Placeholder Nutanix IaC (`Terraform` + Cluster API `CAPX`)
+
+```hcl
+# Placeholder Terraform reference — nutanix/nutanix provider (v4 API ready)
+terraform {
+  required_providers {
+    nutanix = {
+      source  = "nutanix/nutanix"
+      version = "~> 2.0"
+    }
+  }
+}
+
+resource "nutanix_virtual_machine" "app_node_01" {
+  name                 = "app-worker-01"
+  cluster_uuid         = "00000000-0000-0000-0000-000000000001" # Placeholder cluster UUID
+  num_vcpus_per_socket = 4
+  num_sockets          = 1
+  memory_size_mib      = 16384
+  nic_list {
+    subnet_uuid = "00000000-0000-0000-0000-000000000002" # Placeholder VLAN / Flow VPC UUID
+  }
+}
+```
+
+```yaml
+# Placeholder Cluster API Provider Nutanix (CAPX) cluster identity
+apiVersion: infrastructure.cluster.x-k8s.io/v1beta1
+kind: NutanixCluster
+metadata:
+  name: prod-nkp-eu-01
+  namespace: default
+spec:
+  prismCentral:
+    address: "10.240.0.10" # Placeholder Prism Central VIP
+    port: 9440
+    credentialRef:
+      kind: Secret
+      name: nutanix-prism-creds
+```
+
+### What to Notice: Production Pitfalls
+
+- **Do Not Buy Nutanix Assuming Full 3-Tier FC SAN Reuse:** Nutanix shines when **compute and `AOS` distributed storage** scale together as turnkey HCI. If you must keep multi-million-euro Fibre Channel arrays for `3–5` more years, benchmark `VCF 9.x` or `OpenShift Virtualization 5` (`SAN CSI RWX`) instead.
+- **Pre-Test `Nutanix Move` Drivers, UEFI Secure Boot and Static IPs:** Validate guest `VirtIO` drivers, Windows BitLocker/Secure Boot handling, and CBT throughput inside a Wave 0 pilot cluster before cutting over ERP or domain-controller VMs.
+- **Plan `Prism Central`, `Flow` and `Nutanix CSI` Access Modes Early:** Size `Prism Central` HA ahead of `NKP`/`NCM`/`Flow` adoption, and pair **Nutanix Volumes** (`RWO` block for databases) with **Nutanix Files** (`RWX` shared storage) where Kubernetes pods need concurrent mounts.
+- **Keep AI Operations Read-Only First:** When connecting AI SRE assistants to Prism Central via **[`nutanix/ntnx-api-mcp-server`](https://github.com/nutanix/ntnx-api-mcp-server)**, keep the default read-only mode enabled with audit logging and RBAC scoping before allowing any mutating automation.
+
+### Official Documentation and References
+
+- **[Nutanix AHV](https://www.nutanix.com/products/ahv)** · **[AOS Distributed Storage](https://www.nutanix.com/products/acropolis)** · **[Prism &amp; Prism Central](https://www.nutanix.com/products/prism)** · **[Nutanix Cloud Manager (`NCM`)](https://www.nutanix.com/products/cloud-manager)** · **[Flow SDN &amp; Microsegmentation](https://www.nutanix.com/products/flow)** · **[The Nutanix Bible](https://www.nutanixbible.com/)** · **[Support &amp; Docs Portal](https://portal.nutanix.com/)** — Core AHV/AOS/Prism architecture and internals.
+- **[Nutanix Move](https://www.nutanix.com/products/move)** · **[Nutanix Cloud Clusters (`NC2`)](https://www.nutanix.com/products/nutanix-cloud-clusters)** · **[Nutanix Database Service (`NDB`)](https://www.nutanix.com/products/database-service)** · **[Nutanix Enterprise AI (`NAI`)](https://www.nutanix.com/enterprise-ai)** — VMware migration, hybrid AWS/Azure bare metal, DBaaS, and private GenAI inference.
+- **[Nutanix Kubernetes Platform (`NKP`)](https://www.nutanix.com/products/kubernetes-management-platform)** · **[`CAPX`](https://github.com/nutanix-cloud-native/cluster-api-provider-nutanix)** · **[`CAREN`](https://github.com/nutanix-cloud-native/cluster-api-runtime-extensions-nutanix)** · **[`csi-plugin`](https://github.com/nutanix/csi-plugin)** · **[`cloud-provider-nutanix`](https://github.com/nutanix-cloud-native/cloud-provider-nutanix)** — Declarative Kubernetes lifecycle, storage, and cloud controller repos.
+- **[Terraform Registry (`nutanix/nutanix`)](https://registry.terraform.io/providers/nutanix/nutanix/latest/docs)** · **[`terraform-provider-nutanix`](https://github.com/nutanix/terraform-provider-nutanix)** · **[`nutanix.ansible`](https://github.com/nutanix/nutanix.ansible)** · **[`packer-plugin-nutanix`](https://github.com/nutanix-cloud-native/packer-plugin-nutanix)** · **[`calm-dsl`](https://github.com/nutanix/calm-dsl)** · **[`ntnx-api-mcp-server`](https://github.com/nutanix/ntnx-api-mcp-server)** · **[Nutanix Developer Portal](https://www.nutanix.dev/)** — Multi-IaC, golden image pipelines, and Prism Central v4 MCP Server.
+- **[VMware Cloud Foundation (`VCF`)](https://www.vmware.com/products/cloud-infrastructure/vmware-cloud-foundation)** · **[Broadcom TechDocs](https://techdocs.broadcom.com/)** · **[Broadcom Lifecycle Matrix](https://interopmatrix.broadcom.com/)** · **[Proxmox VE Overview](https://www.proxmox.com/en/products/proxmox-virtual-environment/overview)** · **[Proxmox Backup Server (`PBS`)](https://www.proxmox.com/en/products/proxmox-backup-server/overview)** · **[Proxmox ESXi Migration Guide](https://pve.proxmox.com/wiki/Migrate_to_Proxmox_VE)** · **[`bpg/terraform-provider-proxmox`](https://github.com/bpg/terraform-provider-proxmox)** — Direct VCF 9.x and Proxmox VE peer references.
+
+*Cross-Linked Hubs: [VMware Exit and Enterprise Virtualization](vmware-exit-virtualization.md) · [Kubernetes On-Premise (`KubeVirt` and Enterprise HCI)](kubernetes-on-premise.md) · [OpenShift 5 Resource Hub](ocp5.md) · [Rancher](rancher.md) · [Terraform / OpenTofu](terraform.md) · [EU Cloud Workloads Stack](eu-cloud-workloads-stack.md).*
 """,
     "git.md": """## Architectural Blueprint: Human-in-the-Loop PR Review With GitHub Copilot CLI (Agents Review First, Humans Verify Last)
 

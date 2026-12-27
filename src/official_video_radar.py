@@ -54,6 +54,7 @@ _NOISE_RE = re.compile(
 _K8S_PLATFORM_RE = re.compile(
     r"\b(?:"
     r"kubernetes|k8s|aks|eks|gke|openshift|rancher|rke2|k0s|k3s|talos|kubevirt|kueue|kyverno|"
+    r"nutanix|ahv|nkp|prism|proxmox|harvester|vsphere|vcf|"
     r"cilium|tetragon|ebpf|istio|gateway api|karpenter|keda|helm|cluster api|"
     r"bare[- ]metal|on[- ]prem(?:ises)?|hybrid cloud|cloud native|cncf|kubecon|"
     r"containers?|contenedores|docker|multi[- ]tenant|sovereign cloud|cloud run|"

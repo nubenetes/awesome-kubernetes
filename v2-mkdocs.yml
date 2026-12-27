@@ -315,6 +315,7 @@ nav:
     - "Kubernetes Monitoring": kubernetes-monitoring.md
     - "Kubernetes On Premise": kubernetes-on-premise.md
     - "VMware Exit & Enterprise Virtualization": vmware-exit-virtualization.md
+    - "Nutanix Cloud, AHV & NKP": nutanix.md
     - "Kubernetes Operators & Controllers": kubernetes-operators-controllers.md
     - "Kubernetes Releases": kubernetes-releases.md
     - "Kubernetes Storage": kubernetes-storage.md

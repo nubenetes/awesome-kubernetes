@@ -1166,6 +1166,60 @@ class TestPipelineInvariants(unittest.TestCase):
         for slug in slugs:
             self.assertIn(f"'{slug}'", curator_txt)
 
+    def test_nutanix_hub_dhi_blueprint_and_curation_sources_registered(self):
+        import xml.etree.ElementTree as ET
+        from src.config import NUBENETES_CATEGORIES
+        from src.fast_enrich import DIMENSIONS as FAST_DIMS, DISPLAY_NAMES
+        from src.news_digest import NewsDigestEngine
+        from src.cloud_landing_zone_blueprints import CLOUD_LANDING_ZONE_BLUEPRINTS
+
+        svg_path = os.path.join(
+            REPO_ROOT, "docs/images/nubenetes_vsphere8_eogs_vcf9_nutanix_ahv_proxmox_dhi.svg"
+        )
+        self.assertTrue(os.path.isfile(svg_path), f"Missing SVG {svg_path}")
+        ET.parse(svg_path)
+        svg_txt = open(svg_path, encoding="utf-8").read().lower()
+        self.assertNotIn("linkedin.com", svg_txt)
+        self.assertNotIn("licdn.com", svg_txt)
+
+        for cfg in ("mkdocs.yml", "v2-mkdocs.yml"):
+            cfg_txt = open(os.path.join(REPO_ROOT, cfg), encoding="utf-8").read()
+            self.assertIn("nutanix.md", cfg_txt, f"{cfg} missing nutanix.md")
+
+        overrides_txt = open(os.path.join(REPO_ROOT, "docs/overrides/main.html"), encoding="utf-8").read()
+        self.assertIn('href="/nutanix/"', overrides_txt)
+
+        self.assertIn("nutanix", NUBENETES_CATEGORIES)
+        self.assertIn("nutanix", DISPLAY_NAMES)
+        self.assertIn("nutanix", FAST_DIMS["The Container Stack"])
+        self.assertIn("nutanix", NewsDigestEngine.DIGEST_CATEGORIES["Virtualization & Private Cloud"])
+        self.assertIn("nutanix.md", CLOUD_LANDING_ZONE_BLUEPRINTS)
+
+        curator_txt = open(os.path.join(REPO_ROOT, "src/agentic_curator.py"), encoding="utf-8").read()
+        self.assertIn("'nutanix'", curator_txt)
+
+        sources_txt = open(os.path.join(REPO_ROOT, "data/curation_sources.yaml"), encoding="utf-8").read()
+        for expected in (
+            '"nutanix"',
+            "https://www.nutanix.dev/feed/",
+            "UCWpj3JNtbBxs-7dFZk19dWA",
+            "nutanix-cloud-native/cluster-api-provider-nutanix",
+            "nutanix/terraform-provider-nutanix",
+            "nutanix/ntnx-api-mcp-server",
+        ):
+            self.assertIn(expected, sources_txt)
+
+        radar_txt = open(os.path.join(REPO_ROOT, "data/official_radar_channels.yaml"), encoding="utf-8").read()
+        self.assertIn("UCWpj3JNtbBxs-7dFZk19dWA", radar_txt)
+
+        v1_txt = open(os.path.join(REPO_ROOT, "docs/nutanix.md"), encoding="utf-8").read()
+        v2_txt = open(os.path.join(REPO_ROOT, "v2-docs/nutanix.md"), encoding="utf-8").read()
+        self.assertIn("nubenetes_vsphere8_eogs_vcf9_nutanix_ahv_proxmox_dhi.svg", v1_txt)
+        self.assertIn('class="v2-cat-intel"', v2_txt)
+        self.assertIn('id="curated-resources"', v2_txt)
+        for token in ("VCF 9.x", "Nutanix", "Proxmox VE"):
+            self.assertIn(token, v2_txt)
+
     def test_quicknav_closed_popovers_hidden_and_all_v2_internal_anchors_valid(self):
         import glob
         import markdown

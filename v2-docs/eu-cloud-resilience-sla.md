@@ -80,19 +80,19 @@ A common trap in cloud migrations is assuming every European provider has 3 phys
 
 <div id="curated-resources" class="v2-resources-start"></div>
 
+## Virtual Machine Backup CDP And Multi-dc Draas
+
+  - **(2026)** [==Proxmox Backup Server (PBS) Official Overview==](https://www.proxmox.com/en/products/proxmox-backup-server/overview) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[BACKUP]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> <span class='md-tag v2-tag-hidden' hidden>[VIRTUALIZATION]</span> — Enterprise open-source client-server backup solution delivering incremental deduplicated VM/LXC backups, client-side encryption, and live-restore verification for Proxmox VE clusters.
+  - **(2026)** [Veeam Data Platform and CDP Replication](https://www.veeam.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — De facto enterprise standard across Spanish and European Sovereign Cloud MSPs for near-zero RPO Continuous Data Protection (CDP), immutable Hardened Linux Repositories, and S3 Object Lock cross-cloud DR.
+  - **(2026)** [Zerto Continuous Data Protection and DRaaS](https://www.zerto.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — Journal-based continuous VM replication achieving 5–15 second RPO and minutes-level orchestrated RTO failover across VMware Cloud Director, private data centers, and sovereign MSPs.
 ## Cloud-native Kubernetes Disaster Recovery And Storage Replication
 
   - **(2026)** [Rook Ceph Cloud-Native Storage Operator](https://github.com/rook/rook) <span class='md-tag md-tag--info'>⭐ 14k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-11-27'>🟢 2026-11</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Production CNCF storage operator orchestrating Ceph block, file, and S3 object clusters with RBD asynchronous mirroring across European private data centers.
   - **(2026)** [CloudNativePG PostgreSQL Operator](https://cloudnative-pg.io) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — CNCF PostgreSQL operator enabling synchronous quorum HA across European availability zones, continuous WAL archiving (Barman Cloud), and sub-minute cross-region replica cluster recovery in S3 sovereign buckets.
   - **(2026)** [Velero Kubernetes Backup and DR](https://velero.io) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — Standard Kubernetes cluster state and persistent volume snapshot tool supporting multi-cloud migration and scheduled cross-region DR into European S3-compatible object stores.
-## Virtual Machine Backup CDP And Multi-dc Draas
-
-  - **(2026)** [Proxmox Backup Server (PBS)](https://www.proxmox.com/en/products/proxmox-backup-server/overview) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — Enterprise deduplicating backup server with client-side encryption, Zstandard compression, and offsite pull/sync replication for zero-license sovereign Proxmox VE estates.
-  - **(2026)** [Veeam Data Platform and CDP Replication](https://www.veeam.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — De facto enterprise standard across Spanish and European Sovereign Cloud MSPs for near-zero RPO Continuous Data Protection (CDP), immutable Hardened Linux Repositories, and S3 Object Lock cross-cloud DR.
-  - **(2026)** [Zerto Continuous Data Protection and DRaaS](https://www.zerto.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — Journal-based continuous VM replication achieving 5–15 second RPO and minutes-level orchestrated RTO failover across VMware Cloud Director, private data centers, and sovereign MSPs.
 
 ---
 💡 **Explore Related:** [EU Sovereign Cloud Overview & TCO](./eu-sovereign-cloud.md) | [Spain Sovereign Cloud & Private DCs](./eu-cloud-spain.md) | [Germany Sovereign Cloud & Private DCs](./eu-cloud-germany.md)
 
-🔗 **See Also:** [Ansible](./ansible.md) | [CI/CD Kubernetes Plugins](./cicd-kubernetes-plugins.md)
+🔗 **See Also:** [VMware Exit & Enterprise Virtualization](./vmware-exit-virtualization.md) | [Kubernetes Tools](./kubernetes-tools.md)
 

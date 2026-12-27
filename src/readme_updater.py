@@ -31,9 +31,10 @@ ECOSYSTEM_PILLARS = [
             "container-managers", "openshift", "ocp5", "ocp4", "ocp3", "rancher",
             "serverless", "noops", "matrix-table", "private-cloud-solutions",
             "vmware-exit-virtualization",
+            "nutanix",
         ),
         "prefixes": ("kubernetes-", "ocp"),
-        "scope": "Core K8s, tools, operators, autoscaling, storage, Helm, Kustomize, Docker, OpenShift (OCP 3/4/5), VMware Exit and Virtualization, Rancher, Managed K8s, Serverless",
+        "scope": "Core K8s, tools, operators, autoscaling, storage, Helm, Kustomize, Docker, OpenShift (OCP 3/4/5), VMware Exit and Virtualization, Nutanix AHV/NKP, Rancher, Managed K8s, Serverless",
     },
     {
         "name": "Hyperscalers and Public Cloud",

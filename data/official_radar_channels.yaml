@@ -227,6 +227,15 @@ channels:
     tier: "official_vendor"
     accent_profile: "us_anglo"
 
+  - channel_id: "UCWpj3JNtbBxs-7dFZk19dWA"
+    handle: "@nutanix"
+    name: "Nutanix"
+    badge: "NUTANIX ✓"
+    vendor_group: "nutanix"
+    language: "en"
+    tier: "official_vendor"
+    accent_profile: "us_anglo"
+
   # --- Spanish High-Value DevOps / K8s / Cloud / Agentic-AI Channels (9 picks) ---
   - channel_id: "UCrBzBOMcUVV8ryyAU_c6P5g"
     handle: "@PeladoNerd"

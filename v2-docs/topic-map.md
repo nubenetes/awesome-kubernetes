@@ -12,15 +12,15 @@ search:
   <div class="nb-hub-controls__top">
     <div class="v2-search-wrapper">
       <label for="nb-tm-search" class="visually-hidden">Search categories and dimensions</label>
-      <input type="search" id="nb-tm-search" class="v2-search-input" placeholder="Search 181 categories across 13 dimensions (e.g. kubernetes, sovereign, lakehouse, mcp)..." autocomplete="off" />
+      <input type="search" id="nb-tm-search" class="v2-search-input" placeholder="Search 182 categories across 13 dimensions (e.g. kubernetes, sovereign, lakehouse, mcp)..." autocomplete="off" />
       <kbd class="v2-shortcut-hint" aria-hidden="true">/</kbd>
       <button type="button" id="nb-tm-clear" class="v2-search-clear" hidden aria-label="Clear search">&times;</button>
     </div>
-    <span class="nb-hub-status" role="status" aria-live="polite">Showing <strong id="nb-tm-visible">181</strong> of <strong id="nb-tm-total">181</strong> categories</span>
+    <span class="nb-hub-status" role="status" aria-live="polite">Showing <strong id="nb-tm-visible">182</strong> of <strong id="nb-tm-total">182</strong> categories</span>
     <button type="button" id="nb-tm-reset" class="v2-reset-btn" hidden>Reset</button>
   </div>
   <div class="nb-tm-pills" role="toolbar" focusgroup="toolbar wrap" aria-label="Filter categories by strategic dimension">
-    <button type="button" class="v2-pill active" data-tm-dim="all" aria-pressed="true"><span class="v2-pill-label">All Dimensions</span><span class="v2-pill-count">181</span></button>
+    <button type="button" class="v2-pill active" data-tm-dim="all" aria-pressed="true"><span class="v2-pill-label">All Dimensions</span><span class="v2-pill-count">182</span></button>
     <button type="button" class="v2-pill" data-tm-dim="AI" aria-pressed="false"><span class="v2-pill-label">AI</span><span class="v2-pill-count">13</span></button>
     <button type="button" class="v2-pill" data-tm-dim="Architectural Foundations" aria-pressed="false"><span class="v2-pill-label">Architectural Foundations</span><span class="v2-pill-count">12</span></button>
     <button type="button" class="v2-pill" data-tm-dim="Platform &amp; Site Reliability" aria-pressed="false"><span class="v2-pill-label">Platform &amp; Site Reliability</span><span class="v2-pill-count">15</span></button>
@@ -29,7 +29,7 @@ search:
     <button type="button" class="v2-pill" data-tm-dim="European Sovereign Cloud &amp; Private DCs" aria-pressed="false"><span class="v2-pill-label">European Sovereign Cloud &amp; Private DCs</span><span class="v2-pill-count">12</span></button>
     <button type="button" class="v2-pill" data-tm-dim="Neoclouds &amp; GPU AI Clouds" aria-pressed="false"><span class="v2-pill-label">Neoclouds &amp; GPU AI Clouds</span><span class="v2-pill-count">8</span></button>
     <button type="button" class="v2-pill" data-tm-dim="Networking &amp; Service Mesh" aria-pressed="false"><span class="v2-pill-label">Networking &amp; Service Mesh</span><span class="v2-pill-count">7</span></button>
-    <button type="button" class="v2-pill" data-tm-dim="The Container Stack" aria-pressed="false"><span class="v2-pill-label">The Container Stack</span><span class="v2-pill-count">26</span></button>
+    <button type="button" class="v2-pill" data-tm-dim="The Container Stack" aria-pressed="false"><span class="v2-pill-label">The Container Stack</span><span class="v2-pill-count">27</span></button>
     <button type="button" class="v2-pill" data-tm-dim="Data &amp; Advanced Analytics" aria-pressed="false"><span class="v2-pill-label">Data &amp; Advanced Analytics</span><span class="v2-pill-count">8</span></button>
     <button type="button" class="v2-pill" data-tm-dim="Engineering Pipeline" aria-pressed="false"><span class="v2-pill-label">Engineering Pipeline</span><span class="v2-pill-count">12</span></button>
     <button type="button" class="v2-pill" data-tm-dim="Developer Ecosystem" aria-pressed="false"><span class="v2-pill-label">Developer Ecosystem</span><span class="v2-pill-count">20</span></button>
@@ -213,13 +213,14 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <a class="topic-heatcell th-4" href="/kubernetes-autoscaling/" data-dim="The Container Stack" title="Kubernetes Autoscaling — 67 resources"><span class="topic-heatcell__name">Kubernetes Autoscaling</span><span class="topic-heatcell__n">67</span></a>
 <a class="topic-heatcell th-4" href="/serverless/" data-dim="The Container Stack" title="Serverless — 64 resources"><span class="topic-heatcell__name">Serverless</span><span class="topic-heatcell__n">64</span></a>
 <a class="topic-heatcell th-4" href="/kubernetes-tutorials/" data-dim="The Container Stack" title="Kubernetes Tutorials — 49 resources"><span class="topic-heatcell__name">Kubernetes Tutorials</span><span class="topic-heatcell__n">49</span></a>
+<a class="topic-heatcell th-4" href="/vmware-exit-virtualization/" data-dim="The Container Stack" title="VMware Exit & Enterprise Virtualization — 42 resources"><span class="topic-heatcell__name">VMware Exit & Enterprise Virtualization</span><span class="topic-heatcell__n">42</span></a>
 <a class="topic-heatcell th-4" href="/kubernetes-backup-migrations/" data-dim="The Container Stack" title="Kubernetes Backup & Migrations — 41 resources"><span class="topic-heatcell__name">Kubernetes Backup & Migrations</span><span class="topic-heatcell__n">41</span></a>
 <a class="topic-heatcell th-4" href="/kubernetes-alternatives/" data-dim="The Container Stack" title="Kubernetes Alternatives — 39 resources"><span class="topic-heatcell__name">Kubernetes Alternatives</span><span class="topic-heatcell__n">39</span></a>
 <a class="topic-heatcell th-4" href="/kubectl-commands/" data-dim="The Container Stack" title="kubectl Commands — 38 resources"><span class="topic-heatcell__name">kubectl Commands</span><span class="topic-heatcell__n">38</span></a>
-<a class="topic-heatcell th-4" href="/vmware-exit-virtualization/" data-dim="The Container Stack" title="VMware Exit & Enterprise Virtualization — 37 resources"><span class="topic-heatcell__name">VMware Exit & Enterprise Virtualization</span><span class="topic-heatcell__n">37</span></a>
 <a class="topic-heatcell th-3" href="/kubernetes-client-libraries/" data-dim="The Container Stack" title="Kubernetes Client Libraries — 36 resources"><span class="topic-heatcell__name">Kubernetes Client Libraries</span><span class="topic-heatcell__n">36</span></a>
 <a class="topic-heatcell th-3" href="/ocp3/" data-dim="The Container Stack" title="OCP 3 — 30 resources"><span class="topic-heatcell__name">OCP 3</span><span class="topic-heatcell__n">30</span></a>
 <a class="topic-heatcell th-3" href="/ocp5/" data-dim="The Container Stack" title="OCP 5 — 26 resources"><span class="topic-heatcell__name">OCP 5</span><span class="topic-heatcell__n">26</span></a>
+<a class="topic-heatcell th-3" href="/nutanix/" data-dim="The Container Stack" title="Nutanix Cloud Platform, AHV & NKP — 24 resources"><span class="topic-heatcell__name">Nutanix Cloud Platform, AHV & NKP</span><span class="topic-heatcell__n">24</span></a>
 <a class="topic-heatcell th-2" href="/kubernetes-bigdata/" data-dim="The Container Stack" title="Kubernetes Big Data — 11 resources"><span class="topic-heatcell__name">Kubernetes Big Data</span><span class="topic-heatcell__n">11</span></a>
 <a class="topic-heatcell th-2" href="/noops/" data-dim="The Container Stack" title="NoOps — 7 resources"><span class="topic-heatcell__name">NoOps</span><span class="topic-heatcell__n">7</span></a>
 </div>
@@ -484,13 +485,14 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 - **[Kubernetes Troubleshooting](./kubernetes-troubleshooting.md)** <span class="topic-count">80</span>
 - **[Kubernetes Tutorials](./kubernetes-tutorials.md)** <span class="topic-count">49</span>
 - **[NoOps](./noops.md)** <span class="topic-count">7</span>
+- **[Nutanix Cloud Platform, AHV & NKP](./nutanix.md)** <span class="topic-count">24</span>
 - **[OCP 3](./ocp3.md)** <span class="topic-count">30</span>
 - **[OCP 4](./ocp4.md)** <span class="topic-count">194</span>
 - **[OCP 5](./ocp5.md)** <span class="topic-count">26</span>
 - **[OpenShift](./openshift.md)** <span class="topic-count">75</span>
 - **[Rancher](./rancher.md)** <span class="topic-count">67</span>
 - **[Serverless](./serverless.md)** <span class="topic-count">64</span>
-- **[VMware Exit & Enterprise Virtualization](./vmware-exit-virtualization.md)** <span class="topic-count">37</span>
+- **[VMware Exit & Enterprise Virtualization](./vmware-exit-virtualization.md)** <span class="topic-count">42</span>
 
 </section>
 
