@@ -19,7 +19,7 @@ search:
 </div>
 
 !!! abstract "Deep-Dive Topic Pages"
-    [AI Agents & MCP](ai-agents-mcp.md) · [RAG, OKF & Knowledge](ai-rag-okf.md) · [AI Engineering: App Frameworks](ai-eng-app-frameworks.md) · [Forward Deployed Engineering (FDE)](forward-deployed-engineering.md) · [Enterprise AI Platforms](enterprise-ai-platforms.md) · [Kubernetes Troubleshooting](kubernetes-troubleshooting.md)
+    [Cloud Data & Open Lakehouse](lakehouse-data-platforms.md) · [AI Agents & MCP](ai-agents-mcp.md) · [RAG, OKF & Knowledge](ai-rag-okf.md) · [AI Engineering: App Frameworks](ai-eng-app-frameworks.md) · [Forward Deployed Engineering (FDE)](forward-deployed-engineering.md) · [Enterprise AI Platforms](enterprise-ai-platforms.md) · [Kubernetes Troubleshooting](kubernetes-troubleshooting.md)
 
 
 ## The 4-Pillar Open-Source Agentic AI Stack (24 Verified Repositories)

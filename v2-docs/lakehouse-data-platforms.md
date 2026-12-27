@@ -19,7 +19,7 @@ search:
 </div>
 
 !!! abstract "Deep-Dive Topic Pages"
-    [Databricks & Lakehouse Platform](databricks.md) · [Snowflake AI Data Cloud](snowflake.md) · [Kubernetes Big Data](kubernetes-bigdata.md) · [Databases & CDC](databases.md) · [Message Queue & Kafka](message-queue.md) · [AI Agents & MCP](ai-agents-mcp.md) · [AI RAG & OKF](ai-rag-okf.md) · [MLOps & MLflow](mlops.md) · [Terraform / OpenTofu](terraform.md) · [Cloud FinOps](finops.md) · [EU Sovereign Cloud](eu-sovereign-cloud.md)
+    [Databricks & Lakehouse Platform](databricks.md) · [Snowflake AI Data Cloud](snowflake.md) · [Open-Source Agentic AI Stack](agentic-ai-stack.md) · [Kubernetes Big Data](kubernetes-bigdata.md) · [Databases & CDC](databases.md) · [Message Queue & Kafka](message-queue.md) · [AI Agents & MCP](ai-agents-mcp.md) · [AI RAG & OKF](ai-rag-okf.md) · [MLOps & MLflow](mlops.md) · [Terraform / OpenTofu](terraform.md) · [Cloud FinOps](finops.md) · [EU Sovereign Cloud](eu-sovereign-cloud.md)
 
 ## Architectural Blueprint: Cloud Data Platforms and Open Lakehouse — For DevOps, SRE, Kubernetes and AI Architects
 
@@ -73,6 +73,54 @@ If you already understand Docker, Kubernetes, and PostgreSQL, you already unders
 
 *Cross-Linked Hubs:* [Databricks and Lakehouse Platform](databricks.md) · [Snowflake AI Data Cloud](snowflake.md) · [Kubernetes Big Data](kubernetes-bigdata.md) · [Databases and CDC](databases.md) · [Message Queue and Kafka](message-queue.md) · [AI Agents and MCP](ai-agents-mcp.md) · [AI RAG and OKF](ai-rag-okf.md) · [Terraform / OpenTofu](terraform.md) · [Cloud FinOps](finops.md) · [EU Sovereign Cloud](eu-sovereign-cloud.md).
 
+
+
+### Quick-Comparison Matrix and Automated Living Index
+
+!!! tip "Bounded-Slot Multi-Source Living Index (Monthly Automated Refresh)"
+    Every repository and official documentation reference below was live-verified on **2026-12-27** and is refreshed monthly by `01.4.lakehouse_stack_sync.yml` (up to `8` active slots per pillar, max `2` net additions per month across **GitHub Search**, **Hacker News**, **Official MCP Registry**, **vendor Labs repos**, and **engineering RSS**). Superseded or archived entries move automatically to the folded **Alumni** drawer rather than vanishing.
+
+=== "1. Formats & Catalogs (6)"
+
+    | Resource / Repository | Stars / Type | Stack | License | Status | Best-Fit DevOps / SRE / AI Role |
+    | :--- | ---: | :--- | :--- | :--- | :--- |
+    | [**Apache Iceberg Documentation**](https://iceberg.apache.org/docs/latest/) | `Official Docs` | Docs | `Official` | Verified (`HTTP 200`) | ACID open table format spec & engine docs for multi-engine portability |
+    | [**apache/iceberg**](https://github.com/apache/iceberg) | `9.5k` | Java | `Apache-2.0` | Active (`2026-12`) | Open Iceberg Java/Python libs, REST catalog clients & v3 row lineage |
+    | [**Delta Lake and UniForm Documentation**](https://docs.delta.io/index.html) | `Official Docs` | Docs | `Official` | Verified (`HTTP 200`) | Delta Lake transaction log, Liquid Clustering & UniForm Iceberg interop |
+    | [**apache/hudi**](https://github.com/apache/hudi) | `6.4k` | Java | `Apache-2.0` | Active (`2026-12`) | High-frequency CDC streaming upserts & record-level lakehouse indexing |
+    | [**unitycatalog/unitycatalog**](https://github.com/unitycatalog/unitycatalog) | `4.5k` | Java | `Apache-2.0` | Active (`2026-12`) | Vendor-neutral multimodal catalog for tables, volumes, ML & AI tools |
+    | [**apache/polaris**](https://github.com/apache/polaris) | `2.2k` | Java | `Apache-2.0` | Active (`2026-12`) | Open-source Iceberg REST Catalog with centralized RBAC & cred vending |
+
+=== "2. Cloud Platforms (6)"
+
+    | Resource / Repository | Stars / Type | Stack | License | Status | Best-Fit DevOps / SRE / AI Role |
+    | :--- | ---: | :--- | :--- | :--- | :--- |
+    | [**Databricks Documentation**](https://docs.databricks.com/aws/en/) | `Official Docs` | Docs | `Official` | Verified (`HTTP 200`) | Databricks Data Intelligence Platform docs (AWS, Azure, GCP) |
+    | [**Snowflake Key Concepts and Architecture**](https://docs.snowflake.com/en/user-guide/intro-key-concepts) | `Official Docs` | Docs | `Official` | Verified (`HTTP 200`) | 3-layer decoupled storage, Virtual Warehouses & Time Travel docs |
+    | [**Microsoft Fabric and OneLake Overview**](https://learn.microsoft.com/en-us/fabric/fundamentals/microsoft-fabric-overview) | `Official Docs` | Docs | `Official` | Verified (`HTTP 200`) | SaaS OneLake shortcuts, Spark, Warehouse, Power BI & Fabric IQ |
+    | [**Google BigQuery and BigLake Documentation**](https://docs.cloud.google.com/bigquery/docs/introduction) | `Official Docs` | Docs | `Official` | Verified (`HTTP 200`) | Serverless warehouse, BigLake Iceberg & Vertex AI ML integration |
+    | [**Amazon Redshift Serverless Documentation**](https://docs.aws.amazon.com/redshift/latest/mgmt/welcome.html) | `Official Docs` | Docs | `Official` | Verified (`HTTP 200`) | AWS SQL analytics, Spectrum over S3 & Aurora/DynamoDB zero-ETL |
+    | [**Amazon S3 Tables (Managed Iceberg)**](https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-tables.html) | `Official Docs` | Docs | `Official` | Verified (`HTTP 200`) | Managed S3 Iceberg buckets with auto-compaction & snapshot lifecycle |
+
+=== "3. K8s & On-Prem OLAP (6)"
+
+    | Resource / Repository | Stars / Type | Stack | License | Status | Best-Fit DevOps / SRE / AI Role |
+    | :--- | ---: | :--- | :--- | :--- | :--- |
+    | [**ClickHouse/ClickHouse**](https://github.com/ClickHouse/ClickHouse) | `52k` | C++ | `Apache-2.0` | Active (`2026-12`) | Sub-second columnar OLAP for BI, logs, metrics & OTel traces |
+    | [**ClickHouse/clickhouse-operator**](https://github.com/ClickHouse/clickhouse-operator) | `334` | Go | `Apache-2.0` | Active (`2026-12`) | Altinity K8s Operator for sharded ClickHouse + Keeper lifecycle |
+    | [**trinodb/trino**](https://github.com/trinodb/trino) | `14k` | Java | `Apache-2.0` | Active (`2026-12`) | Federated ANSI SQL over Iceberg/Delta/MinIO for sovereign K8s |
+    | [**StarRocks/starrocks**](https://github.com/StarRocks/starrocks) | `12k` | Java | `Apache-2.0` | Active (`2026-12`) | Vectorized MPP engine for real-time upserts & customer dashboards |
+    | [**apache/doris**](https://github.com/apache/doris) | `16k` | Java | `Apache-2.0` | Active (`2026-12`) | MPP real-time warehouse with inverted indexes & K8s Operator |
+    | [**kubeflow/spark-operator**](https://github.com/kubeflow/spark-operator) | `3.2k` | Python | `Apache-2.0` | Active (`2026-12`) | Declarative SparkApplication CRDs & GitOps Spark on Kubernetes |
+
+=== "4. DuckDB, dbt & Ops (4)"
+
+    | Resource / Repository | Stars / Type | Stack | License | Status | Best-Fit DevOps / SRE / AI Role |
+    | :--- | ---: | :--- | :--- | :--- | :--- |
+    | [**duckdb/duckdb**](https://github.com/duckdb/duckdb) | `44k` | C++ | `MIT` | Active (`2026-12`) | Zero-dependency in-process OLAP for CI, sidecars & <500 GB data |
+    | [**dbt-labs/dbt**](https://github.com/dbt-labs/dbt) | `14k` | Rust | `Apache-2.0` | Active (`2026-12`) | Modular SQL transformations, data tests & CI/CD across warehouses |
+    | [**SQLMesh/sqlmesh**](https://github.com/SQLMesh/sqlmesh) | `3.4k` | Python | `Apache-2.0` | Active (`2026-12`) | Column-level lineage, incremental plans & zero-copy PR previews |
+    | [**dagster-io/dagster**](https://github.com/dagster-io/dagster) | `17k` | Python | `Apache-2.0` | Active (`2026-12`) | Asset-centric Python orchestrator with K8s launchers & SLAs |
 
 
 ## Essential Picks

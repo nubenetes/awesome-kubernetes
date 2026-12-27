@@ -19,7 +19,7 @@ search:
 </div>
 
 !!! abstract "Deep-Dive Topic Pages"
-    [Cloud Data Platforms & Open Lakehouse](lakehouse-data-platforms.md) · [Snowflake AI Data Cloud](snowflake.md) · [Microsoft Azure](azure.md) · [AWS](aws.md) · [Terraform / OpenTofu](terraform.md) · [MLOps & MLflow](mlops.md) · [AI Agents & MCP](ai-agents-mcp.md) · [Cloud FinOps](finops.md)
+    [Cloud Data Platforms & Open Lakehouse](lakehouse-data-platforms.md) · [Snowflake AI Data Cloud](snowflake.md) · [Open-Source Agentic AI Stack](agentic-ai-stack.md) · [Microsoft Azure](azure.md) · [AWS](aws.md) · [Terraform / OpenTofu](terraform.md) · [MLOps & MLflow](mlops.md) · [AI Agents & MCP](ai-agents-mcp.md) · [Cloud FinOps](finops.md)
 
 ## Architectural Blueprint: Databricks Enterprise Reference Architecture — Control vs. Compute Planes, Unity Catalog, Terraform, DABs and Mosaic AI
 
@@ -112,6 +112,44 @@ resources:
 
 *Cross-Linked Hubs:* [Cloud Data Platforms and Open Lakehouse](lakehouse-data-platforms.md) · [Snowflake AI Data Cloud](snowflake.md) · [Azure Storage &amp; ADLS Gen2](azure.md#architectural-blueprint-microsoft-azure-storage-architecture-core-services-blob-tiering-redundancy-and-zero-trust-data-protection) · [Terraform / OpenTofu](terraform.md) · [MLOps Platform Architecture](mlops.md) · [AI Agents and MCP](ai-agents-mcp.md).
 
+
+
+### Quick-Comparison Matrix and Automated Living Index
+
+!!! tip "Bounded-Slot Multi-Source Living Index (Monthly Automated Refresh)"
+    Every repository and official documentation reference below was live-verified on **2026-12-27** and is refreshed monthly by `01.4.lakehouse_stack_sync.yml` (up to `8` active slots per pillar, max `2` net additions per month across **GitHub Search**, **Hacker News**, **Official MCP Registry**, **vendor Labs repos**, and **engineering RSS**). Superseded or archived entries move automatically to the folded **Alumni** drawer rather than vanishing.
+
+=== "1. Platform & Delta (3)"
+
+    | Resource / Repository | Stars / Type | Stack | License | Status | Best-Fit DevOps / SRE / AI Role |
+    | :--- | ---: | :--- | :--- | :--- | :--- |
+    | [**Azure Databricks First-Party Architecture**](https://learn.microsoft.com/en-us/azure/databricks/introduction/) | `Official Docs` | Docs | `Official` | Verified (`HTTP 200`) | First-party Azure service with Entra ID SSO/SCIM & VNet injection |
+    | [**delta-io/delta**](https://github.com/delta-io/delta) | `9.1k` | Scala | `Apache-2.0` | Active (`2026-12`) | Open ACID storage with deletion vectors & Liquid Clustering |
+    | [**Delta Lake UniForm Documentation**](https://docs.delta.io/index.html) | `Official Docs` | Docs | `Official` | Verified (`HTTP 200`) | Delta Lake transaction log, Liquid Clustering & UniForm Iceberg interop |
+
+=== "2. Unity Catalog (2)"
+
+    | Resource / Repository | Stars / Type | Stack | License | Status | Best-Fit DevOps / SRE / AI Role |
+    | :--- | ---: | :--- | :--- | :--- | :--- |
+    | [**Databricks Unity Catalog Documentation**](https://docs.databricks.com/aws/en/data-governance/unity-catalog/) | `Official Docs` | Docs | `Official` | Verified (`HTTP 200`) | 3-level namespace, ABAC, lineage, Federation & Metric Views |
+    | [**unitycatalog/unitycatalog**](https://github.com/unitycatalog/unitycatalog) | `4.5k` | Java | `Apache-2.0` | Active (`2026-12`) | Vendor-neutral multimodal catalog for tables, volumes, ML & AI tools |
+
+=== "3. Terraform & DABs (5)"
+
+    | Resource / Repository | Stars / Type | Stack | License | Status | Best-Fit DevOps / SRE / AI Role |
+    | :--- | ---: | :--- | :--- | :--- | :--- |
+    | [**Databricks Terraform Provider Documentation**](https://registry.terraform.io/providers/databricks/databricks/latest/docs) | `Official Docs` | Docs | `Official` | Verified (`HTTP 200`) | Official TF/OpenTofu docs for workspaces, UC & SQL Warehouses |
+    | [**databricks/terraform-provider-databricks**](https://github.com/databricks/terraform-provider-databricks) | `626` | Go | `Databricks` | Active (`2026-12`) | Source & 2-stage Landing Zone auth patterns for Databricks TF |
+    | [**Databricks Asset Bundles (DABs) Documentation**](https://docs.databricks.com/aws/en/dev-tools/bundles/) | `Official Docs` | Docs | `Official` | Verified (`HTTP 200`) | GitOps databricks.yml packaging for Jobs, DLT & Model Serving |
+    | [**databricks/cli**](https://github.com/databricks/cli) | `444` | Go | `Databricks` | Active (`2026-12`) | Unified Go CLI (bundle validate/deploy/run) & OAuth M2M CI/CD |
+    | [**databricks/databricks-sdk-py**](https://github.com/databricks/databricks-sdk-py) | `581` | Python | `Apache-2.0` | Active (`2026-12`) | Typed Python SDK for platform & workspace automation |
+
+=== "4. Mosaic AI & MLflow (2)"
+
+    | Resource / Repository | Stars / Type | Stack | License | Status | Best-Fit DevOps / SRE / AI Role |
+    | :--- | ---: | :--- | :--- | :--- | :--- |
+    | [**Databricks Machine Learning and Mosaic AI Docs**](https://docs.databricks.com/aws/en/machine-learning) | `Official Docs` | Docs | `Official` | Verified (`HTTP 200`) | Mosaic AI Model Serving, Vector Search, AI Gateway & MCP |
+    | [**mlflow/mlflow**](https://github.com/mlflow/mlflow) | `31k` | Python | `Apache-2.0` | Active (`2026-12`) | MLflow 3 GenAI tracing, prompt registry, evals & model serving |
 
 
 ## Essential Picks

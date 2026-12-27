@@ -1,0 +1,135 @@
+name: 01.4. Lakehouse Data Platforms Monthly Sync
+
+on:
+  schedule:
+    - cron: '0 6 8 * *'  # Monthly: 8th day of each month at 06:00 UTC (staggered after 01.1 on 1st & 01.3 on 5th)
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Run mode (full_curation or stats_only)'
+        required: true
+        default: 'full_curation'
+        type: choice
+        options:
+          - full_curation
+          - stats_only
+      dry_run:
+        description: 'Dry run (report shortlist without opening a PR)'
+        required: false
+        default: false
+        type: boolean
+      auto_merge_roster:
+        description: 'Allow automatic merge even when roster changes (default: hold for 1-click review)'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  actions: write
+  contents: write
+  pull-requests: write
+  models: read
+
+concurrency:
+  group: lakehouse-stack-sync-master
+  cancel-in-progress: false
+
+jobs:
+  lakehouse-stack-sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Repository Synchronization
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: master
+
+      - name: Python 3.11 Environment Provisioning
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install Dependencies
+        run: |
+          pip install --no-cache-dir pydantic PyGithub httpx feedparser fake-useragent pytz python-dotenv pyyaml tenacity
+
+      - name: Run Multi-Source Bounded-Slot Updater
+        env:
+          PYTHONPATH: ${{ github.workspace }}
+          PYTHONUNBUFFERED: "1"
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_MODELS_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GEMINI_FREE_PR_KEY: ${{ secrets.GEMINI_FREE_PR_KEY }}
+          GEMINI_API_KEY_1: ${{ secrets.GEMINI_API_KEY_1 }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_FREE_FIRST: 'true'
+          GEMINI_LITE_MODEL: 'gemini-2.5-flash-lite'
+          GEMINI_MAX_COST_EUR: '0.05'
+        run: |
+          MODE="${{ github.event.inputs.mode || 'full_curation' }}"
+          DRY_FLAG=""
+          if [[ "${{ github.event.inputs.dry_run || 'false' }}" == "true" ]]; then
+            DRY_FLAG="--dry-run"
+          fi
+          python -u -m src.lakehouse_stack_updater \
+            --mode "$MODE" \
+            $DRY_FLAG \
+            --report-file lakehouse_stack_report.md \
+            --summary-json lakehouse_stack_summary.json
+          cat lakehouse_stack_report.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Regenerate V2 Portal and Run Safety Checks
+        if: ${{ github.event.inputs.dry_run != 'true' }}
+        env:
+          PYTHONPATH: ${{ github.workspace }}
+          PYTHONUNBUFFERED: "1"
+        run: |
+          if git diff --quiet -- data/lakehouse_platforms_stack.yaml docs/lakehouse-data-platforms.md docs/databricks.md docs/snowflake.md data/inventory.sql data/inventory.yaml; then
+            echo "No registry changes detected; skipping V2 render."
+            exit 0
+          fi
+          python -u -m src.v2_optimizer --render-only
+          python -m unittest tests/test_pipeline_invariants.py tests/test_lakehouse_stack_updater.py
+
+      - name: Open Governed Pull Request
+        if: ${{ github.event.inputs.dry_run != 'true' }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          AUTO_MERGE_ROSTER: ${{ github.event.inputs.auto_merge_roster || 'false' }}
+        run: |
+          if git diff --quiet -- data/lakehouse_platforms_stack.yaml docs/lakehouse-data-platforms.md docs/databricks.md docs/snowflake.md v2-docs/lakehouse-data-platforms.md v2-docs/databricks.md v2-docs/snowflake.md data/inventory.sql data/inventory.yaml; then
+            echo "[OK] No changes to propose."
+            exit 0
+          fi
+
+          ROSTER_CHANGED=$(python3 -c "import json; print('true' if json.load(open('lakehouse_stack_summary.json')).get('roster_changed') else 'false')")
+          if [[ "$ROSTER_CHANGED" == "true" && "$AUTO_MERGE_ROSTER" != "true" ]]; then
+            BRANCH="bot/lakehouse-stack-monthly-${GITHUB_RUN_ID}"
+            TITLE="chore(lakehouse): monthly curated roster update ($(date -u +'%b %Y'))"
+            {
+              echo "<!-- HOLD_FOR_MAINTAINER_REVIEW -->"
+              echo ""
+              cat lakehouse_stack_report.md
+            } > pr_body.md
+            LABEL_ARGS=(--label needs-maintainer-review)
+          else
+            BRANCH="bot/lakehouse-stack-refresh-${GITHUB_RUN_ID}"
+            TITLE="chore(lakehouse): monthly stats and freshness sync ($(date -u +'%b %Y'))"
+            cp lakehouse_stack_report.md pr_body.md
+            LABEL_ARGS=()
+          fi
+
+          git config --global user.name "Nubenetes Bot"
+          git config --global user.email "bot@nubenetes.com"
+          git checkout -b "$BRANCH"
+          git add data/lakehouse_platforms_stack.yaml docs/lakehouse-data-platforms.md docs/databricks.md docs/snowflake.md v2-docs/lakehouse-data-platforms.md v2-docs/databricks.md v2-docs/snowflake.md v2-docs/api/categories/lakehouse-data-platforms.json v2-docs/api/categories/databricks.json v2-docs/api/categories/snowflake.json v2-docs/api/index.json data/inventory.sql data/inventory.yaml
+          git commit -m "$TITLE"
+          git push origin "$BRANCH"
+
+          PR_URL=$(gh pr create --base master --head "$BRANCH" --title "$TITLE" --body-file pr_body.md "${LABEL_ARGS[@]}")
+          echo "Opened PR: $PR_URL"
+          if [[ "$PR_URL" =~ /pull/([0-9]+)$ ]]; then
+            PR_NUM="${BASH_REMATCH[1]}"
+            gh workflow run 07.1.pr_guardian.yml --ref master -f pr_number="$PR_NUM"
+          fi

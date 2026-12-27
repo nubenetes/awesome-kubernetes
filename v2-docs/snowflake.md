@@ -19,7 +19,7 @@ search:
 </div>
 
 !!! abstract "Deep-Dive Topic Pages"
-    [Cloud Data Platforms & Open Lakehouse](lakehouse-data-platforms.md) · [Databricks & Lakehouse Platform](databricks.md) · [Databases & Liquibase/CDC](databases.md) · [Terraform / OpenTofu](terraform.md) · [AI Agents & MCP](ai-agents-mcp.md) · [Cloud FinOps](finops.md) · [Kubernetes Big Data](kubernetes-bigdata.md)
+    [Cloud Data Platforms & Open Lakehouse](lakehouse-data-platforms.md) · [Databricks & Lakehouse Platform](databricks.md) · [Open-Source Agentic AI Stack](agentic-ai-stack.md) · [Databases & Liquibase/CDC](databases.md) · [Terraform / OpenTofu](terraform.md) · [AI Agents & MCP](ai-agents-mcp.md) · [Cloud FinOps](finops.md) · [Kubernetes Big Data](kubernetes-bigdata.md)
 
 ## Architectural Blueprint: Snowflake Enterprise Reference Architecture — Shared-Data Warehouses, Iceberg, Snowpark Container Services, Terraform and Cortex AI
 
@@ -98,6 +98,44 @@ spec:
 
 *Cross-Linked Hubs:* [Cloud Data Platforms and Open Lakehouse](lakehouse-data-platforms.md) · [Databricks and Lakehouse Platform](databricks.md) · [Databases and Liquibase/CDC](databases.md) · [Terraform / OpenTofu](terraform.md) · [Cloud FinOps](finops.md) · [AI Agents and MCP](ai-agents-mcp.md).
 
+
+
+### Quick-Comparison Matrix and Automated Living Index
+
+!!! tip "Bounded-Slot Multi-Source Living Index (Monthly Automated Refresh)"
+    Every repository and official documentation reference below was live-verified on **2026-12-27** and is refreshed monthly by `01.4.lakehouse_stack_sync.yml` (up to `8` active slots per pillar, max `2` net additions per month across **GitHub Search**, **Hacker News**, **Official MCP Registry**, **vendor Labs repos**, and **engineering RSS**). Superseded or archived entries move automatically to the folded **Alumni** drawer rather than vanishing.
+
+=== "1. Core & Iceberg (4)"
+
+    | Resource / Repository | Stars / Type | Stack | License | Status | Best-Fit DevOps / SRE / AI Role |
+    | :--- | ---: | :--- | :--- | :--- | :--- |
+    | [**Snowflake Key Concepts and Architecture**](https://docs.snowflake.com/en/user-guide/intro-key-concepts) | `Official Docs` | Docs | `Official` | Verified (`HTTP 200`) | 3-layer decoupled storage, Virtual Warehouses & Time Travel docs |
+    | [**Snowflake Native Apache Iceberg Tables**](https://docs.snowflake.com/en/user-guide/tables-iceberg) | `Official Docs` | Docs | `Official` | Verified (`HTTP 200`) | Customer-bucket Parquet/Iceberg with Snowflake governance |
+    | [**Apache Polaris Documentation**](https://polaris.apache.org/) | `Official Docs` | Docs | `Official` | Verified (`HTTP 200`) | Apache Polaris Iceberg REST Catalog official documentation |
+    | [**apache/polaris**](https://github.com/apache/polaris) | `2.2k` | Java | `Apache-2.0` | Active (`2026-12`) | Open-source Iceberg REST Catalog with centralized RBAC & cred vending |
+
+=== "2. SPCS (K8s) (1)"
+
+    | Resource / Repository | Stars / Type | Stack | License | Status | Best-Fit DevOps / SRE / AI Role |
+    | :--- | ---: | :--- | :--- | :--- | :--- |
+    | [**Snowpark Container Services (SPCS) Overview**](https://docs.snowflake.com/en/developer-guide/snowpark-container-services/overview) | `Official Docs` | Docs | `Official` | Verified (`HTTP 200`) | Managed K8s OCI Docker/GPU runtime next to governed data |
+
+=== "3. Terraform & GitOps (5)"
+
+    | Resource / Repository | Stars / Type | Stack | License | Status | Best-Fit DevOps / SRE / AI Role |
+    | :--- | ---: | :--- | :--- | :--- | :--- |
+    | [**Snowflake Terraform Provider Documentation**](https://registry.terraform.io/providers/snowflakedb/snowflake/latest/docs) | `Official Docs` | Docs | `Official` | Verified (`HTTP 200`) | Official TF/OpenTofu docs for Warehouses, Monitors & RBAC |
+    | [**snowflakedb/terraform-provider-snowflake**](https://github.com/snowflakedb/terraform-provider-snowflake) | `704` | Go | `MIT` | Active (`2026-12`) | Snowflake TF provider source, v1/v2 migration & OIDC auth |
+    | [**snowflakedb/snowflake-cli**](https://github.com/snowflakedb/snowflake-cli) | `275` | Python | `Apache-2.0` | Active (`2026-12`) | Official snow CLI for SPCS containers, Native Apps & CI/CD |
+    | [**Snowflake-Labs/schemachange**](https://github.com/Snowflake-Labs/schemachange) | `683` | Python | `Apache-2.0` | Active (`2026-12`) | Versioned & repeatable SQL migrations with Jinja for CI/CD |
+    | [**dbt Documentation for Snowflake**](https://docs.getdbt.com/) | `Official Docs` | Docs | `Official` | Verified (`HTTP 200`) | dbt transformation, testing & semantic docs on Snowflake |
+
+=== "4. Cortex AI & MCP (2)"
+
+    | Resource / Repository | Stars / Type | Stack | License | Status | Best-Fit DevOps / SRE / AI Role |
+    | :--- | ---: | :--- | :--- | :--- | :--- |
+    | [**Snowflake Cortex AISQL Search and Analyst**](https://docs.snowflake.com/en/user-guide/snowflake-cortex/aisql) | `Official Docs` | Docs | `Official` | Verified (`HTTP 200`) | Serverless AISQL, Cortex Search, Analyst & Cortex Agents |
+    | [**Snowflake-Labs/mcp**](https://github.com/Snowflake-Labs/mcp) | `302` | Python | `Apache-2.0` | Active (`2026-05`) | Official MCP server exposing Cortex Search/Analyst & RBAC SQL |
 
 
 ## Essential Picks
