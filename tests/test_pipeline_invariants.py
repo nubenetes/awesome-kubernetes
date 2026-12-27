@@ -1091,6 +1091,54 @@ class TestPipelineInvariants(unittest.TestCase):
         self.assertIn('class="v2-cat-intel"', v2_txt)
         self.assertIn("The 4-Pillar Open-Source Agentic AI Stack", v2_txt)
 
+    def test_lakehouse_databricks_snowflake_pillar_registered_and_rendered(self):
+        from src.config import NUBENETES_CATEGORIES
+        from src.fast_enrich import DIMENSIONS as FAST_DIMS, DISPLAY_NAMES
+        from src.news_digest import NewsDigestEngine
+        from src.cloud_landing_zone_blueprints import CLOUD_LANDING_ZONE_BLUEPRINTS
+
+        slugs = ["lakehouse-data-platforms", "databricks", "snowflake"]
+        svgs = [
+            "docs/images/nubenetes_cloud_data_lakehouse_platforms_ecosystem.svg",
+            "docs/images/nubenetes_databricks_lakehouse_architecture_iac_ai.svg",
+            "docs/images/nubenetes_snowflake_architecture_spcs_iac_cortex.svg",
+        ]
+        for svg in svgs:
+            self.assertTrue(os.path.exists(os.path.join(REPO_ROOT, svg)), f"Missing SVG {svg}")
+
+        for cfg in ("mkdocs.yml", "v2-mkdocs.yml"):
+            with open(os.path.join(REPO_ROOT, cfg), "r", encoding="utf-8") as f:
+                cfg_txt = f.read()
+            for slug in slugs:
+                self.assertIn(f"{slug}.md", cfg_txt, f"{cfg} missing {slug}.md")
+
+        with open(os.path.join(REPO_ROOT, "docs/overrides/main.html"), "r", encoding="utf-8") as f:
+            overrides_txt = f.read()
+        self.assertIn('popovertarget="nb-pop-lakehouse"', overrides_txt)
+
+        for slug in slugs:
+            fname = f"{slug}.md"
+            self.assertIn(slug, NUBENETES_CATEGORIES)
+            self.assertIn(slug, DISPLAY_NAMES)
+            self.assertIn(slug, FAST_DIMS["Data & Advanced Analytics"])
+            self.assertIn(slug, NewsDigestEngine.DIGEST_CATEGORIES["Data, Messaging & Storage"])
+            self.assertIn(fname, CLOUD_LANDING_ZONE_BLUEPRINTS)
+            self.assertIn(f"/{slug}/", overrides_txt)
+            v1_path = os.path.join(REPO_ROOT, "docs", fname)
+            v2_path = os.path.join(REPO_ROOT, "v2-docs", fname)
+            self.assertTrue(os.path.exists(v1_path), f"Missing V1 {v1_path}")
+            self.assertTrue(os.path.exists(v2_path), f"Missing V2 {v2_path}")
+            with open(v2_path, "r", encoding="utf-8") as f:
+                v2_txt = f.read()
+            self.assertIn('class="v2-cat-intel"', v2_txt, f"{v2_path} missing Category Intelligence Bar")
+            self.assertIn('id="curated-resources"', v2_txt, f"{v2_path} missing #curated-resources marker")
+            self.assertIn(CLOUD_LANDING_ZONE_BLUEPRINTS[fname].splitlines()[0], v2_txt)
+
+        with open(os.path.join(REPO_ROOT, "src/agentic_curator.py"), "r", encoding="utf-8") as f:
+            curator_txt = f.read()
+        for slug in slugs:
+            self.assertIn(f"'{slug}'", curator_txt)
+
 
 if __name__ == "__main__":
     unittest.main()

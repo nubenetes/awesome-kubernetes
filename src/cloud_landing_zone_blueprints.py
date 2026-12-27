@@ -6589,4 +6589,224 @@ spec:
 
 *Cross-Linked Hubs:* [Human-in-the-Loop PR Review With GitHub Copilot CLI](git.md#architectural-blueprint-human-in-the-loop-pr-review-with-github-copilot-cli-agents-review-first-humans-verify-last) · [Microsoft Foundry Prompt vs. Hosted Agents](ai-agents-mcp.md#architectural-blueprint-microsoft-foundry-prompt-agents-vs-hosted-agents-configure-vs-code-aks-and-logic-apps) · [Azure SRE Agent AIOps](monitoring.md#architectural-blueprint-microsoft-azure-sre-agent-for-autonomous-incident-triage-and-governed-cloud-operations) · [GitHub Copilot App With Azure DevOps Repos](cicd.md#architectural-blueprint-github-copilot-app-with-azure-devops-repos-agent-merge-governance-and-branch-policy-guardrails) · [Post-Scrum Methodologies and AI-Agent Teams](project-management-methodology.md#architectural-blueprint-post-scrum-methodologies-and-role-evolution-for-ai-agent-teams).
 """,
+    "lakehouse-data-platforms.md": """## Architectural Blueprint: Cloud Data Platforms and Open Lakehouse — For DevOps, SRE, Kubernetes and AI Architects
+
+!!! info "Why Cloud Data Platforms (Databricks, Snowflake, Iceberg, ClickHouse, Trino) Belong Inside Nubenetes"
+    For years, data warehouses lived in a silo separate from Kubernetes and Platform Engineering. In 2026–2027, that boundary is gone: **modern Cloud Data Platforms are frequently the #1 or #2 cloud invoice** alongside compute and GPUs, rely on the exact same **Terraform/OpenTofu Landing Zones, PrivateLink/VPC networking, Customer-Managed Keys (CMK), and Entra/Okta SCIM/OIDC** that Platform teams operate, and expose the **governed semantic KPIs and MCP servers** that stop enterprise AI agents from hallucinating conflicting numbers.
+
+### 1. Beginner Bridge: Translating Lakehouse Concepts for DevOps and SRE Engineers
+
+If you already understand Docker, Kubernetes, and PostgreSQL, you already understand 80% of modern data architecture — only the vocabulary differs:
+
+| DevOps / Cloud Native Concept | Modern Data &amp; Lakehouse Equivalent | Plain-English Explanation |
+| :--- | :--- | :--- |
+| **Live API State (`PostgreSQL` row-store)** | **OLTP Database** | Optimized for millions of tiny reads/writes per second (`INSERT`/`UPDATE` one customer order). Slow for scanning 10 billion rows. |
+| **Immutable `OCI Image` in Registry** | **Open Table Format (`Apache Iceberg`, `Delta Lake`)** | Stores compressed columnar **Parquet** files + JSON/metadata snapshots in cheap object storage (`S3`/`ADLS`/`GCS`/`MinIO`) with ACID transactions and Time Travel. |
+| **Stateless `Deployment` / `Pod`** | **Virtual Warehouse / Spark Executors** | Ephemeral compute nodes that spin up in seconds, scan columnar files, and auto-suspend to `€0.00` when idle. Compute never "owns" the data. |
+| **`etcd` / Service Registry** | **Open Catalog (`Unity Catalog`, `Apache Polaris`, `Horizon`)** | Central control plane tracking which Parquet files form each table, who has `SELECT`/column-masking RBAC, and full lineage. |
+| **`Ingress` / `Envoy` Gateway** | **Federated SQL (`Trino`) &amp; Managed `MCP` Server** | Single query/tool entrypoint letting BI tools, microservices, and AI agents query multiple engines without duplicating raw data. |
+
+### 2. Evolution: Data Warehouse vs. Data Lake vs. Open Lakehouse
+
+1. **Classic Data Warehouse *(Tightly Coupled)***: Fast structured SQL, great for Finance BI, weak for unstructured PDFs/logs/ML, high storage/compute lock-in.
+2. **Classic Data Lake *(Cheap S3/ADLS Files Only)***: Great for raw data and Spark ML, weak ACID guarantees, "data swamp" reliability issues, poor BI concurrency.
+3. **Modern Open Lakehouse *(2026–2027 Standard)***: Combines **Data Lake economics** (object storage + Parquet) with **Data Warehouse reliability &amp; governance** (ACID, Time Travel, RBAC, fast SQL) using open formats (**[Apache Iceberg](https://iceberg.apache.org/docs/latest/)**, **[Delta Lake + UniForm](https://docs.delta.io/index.html)**) so multiple engines read **one copy of the data**.
+
+### 3. Eight-Platform Side-by-Side Comparison Matrix
+
+| Platform / Engine | Core Sweet Spot | Cloud vs. On-Prem / K8s | Native Open Format | Kubernetes Tie-In | IaC &amp; GitOps Stack | Agentic AI &amp; MCP |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **[Databricks](databricks.md)** | Spark ETL, ML/LLMOps, streaming, Azure-first lakehouse | Public Cloud SaaS (AWS, Azure 1st-party, GCP); data in your VPC | Delta Lake + Liquid Clustering + **UniForm (Iceberg)** | AKS/EKS OIDC Workload ID; Spark-on-K8s parity | `databricks/databricks` TF + **DABs** | Mosaic AI, Vector Search, Unity Ontology &amp; **Managed MCP** |
+| **[Snowflake](snowflake.md)** | SQL-first BI, SaaS simplicity, data sharing, cross-cloud DR | Pure Public Cloud SaaS (AWS, Azure, GCP) | Native Micro-Partitions + **Apache Iceberg** | **SPCS** runs Docker/GPU apps on managed K8s inside Snowflake | `snowflakedb/snowflake` TF + `snow` CLI + `dbt` | Cortex AISQL, Search, Analyst &amp; **Managed MCP Server** |
+| **[Microsoft Fabric](https://learn.microsoft.com/en-us/fabric/fundamentals/microsoft-fabric-overview)** | M365/Power BI-centric unified SaaS analytics | Azure SaaS (`OneLake` shortcuts) | Delta Parquet + Iceberg interoperability | Minimal; connects to AKS apps via REST/OneLake | Fabric REST API, Git integration, Terraform | **Fabric IQ** semantic ontology + Copilot |
+| **[Google BigQuery](https://docs.cloud.google.com/bigquery/docs/introduction)** | Serverless zero-ops SQL, GCP/Vertex AI workloads | GCP SaaS (+ BigLake multi-cloud) | Capacitor + **BigLake Iceberg** | GKE Workload Identity &amp; Spark serverless | `hashicorp/google` TF + `dbt` | BigQuery ML + Vertex AI grounding |
+| **[AWS Redshift &amp; S3 Tables](https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-tables.html)** | AWS-native IAM/VPC warehouses + managed Iceberg buckets | AWS SaaS / Serverless | **S3 Tables (Managed Iceberg)** | EKS Pod Identity + EMR on EKS | `hashicorp/aws` TF + CDK + `dbt` | Bedrock integration + Zero-ETL |
+| **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** | Sub-second OLAP, logs, metrics, OTel &amp; real-time BI | Managed Cloud **AND** On-Prem / K8s | MergeTree + Iceberg/Parquet reads | **[Altinity Operator](https://github.com/ClickHouse/clickhouse-operator)** (Helm/Argo CD) | Terraform + Helm + Kubernetes CRDs | Fast RAG/telemetry backend + MCP connectors |
+| **[Trino](https://github.com/trinodb/trino)** | Zero-copy federated ANSI SQL across Iceberg, PG &amp; S3 | **100% On-Prem / Sovereign K8s** or Cloud | Iceberg, Delta, Hudi, Hive | Native Helm charts + HPA/KEDA | Helm + Argo CD + Terraform | Read-only SQL MCP layer over sovereign data |
+| **[DuckDB](https://github.com/duckdb/duckdb)** | Embedded zero-ops SQL (`&lt; 500 GB`), CI tests, local dev | Laptop, CI runner, Pod sidecar, Lambda | Parquet, Iceberg, Delta, CSV | Lightweight sidecar / batch Job | Python/CLI inside CI/CD | Fast local eval &amp; agent sandbox analytics |
+
+### 4. Public Cloud SaaS vs. On-Premises and EU Sovereign Reality
+
+- **Databricks and Snowflake control planes are 100% public-cloud SaaS** (`AWS`, `Azure`, `GCP`) — you **cannot** install the proprietary Databricks or Snowflake control plane inside an air-gapped on-premises VMware/OpenShift rack.
+- **Hybrid Pattern (Most Enterprises)**: Keep transactional OLTP databases (`PostgreSQL`, `Oracle`, `SQL Server`) on-premises or in private VPCs, replicate incrementally via **log-based CDC** (**[Debezium](https://debezium.io/documentation/reference/stable/architecture.html)** + **Apache Kafka**), traverse **Direct Connect / ExpressRoute + PrivateLink**, and land into cloud Bronze/Silver/Gold lakehouse tables.
+- **100% On-Premises, Air-Gapped or EU Sovereign Kubernetes Pattern**: Deploy **MinIO / Ceph RGW (S3-compatible)** → **Apache Iceberg** → **[Apache Polaris](https://github.com/apache/polaris)** (or open-source **[Unity Catalog](https://github.com/unitycatalog/unitycatalog)**) → **[Trino](https://github.com/trinodb/trino)** / **[ClickHouse Operator](https://github.com/ClickHouse/clickhouse-operator)** / **[StarRocks](https://github.com/StarRocks/starrocks)** / **[Kubeflow Spark Operator](https://github.com/kubeflow/spark-operator)** → **[dbt](https://github.com/dbt-labs/dbt)** or **[SQLMesh](https://github.com/SQLMesh/sqlmesh)** + **[Dagster](https://github.com/dagster-io/dagster)** managed entirely via Helm and Argo CD.
+
+<center markdown="1">
+
+[![Cloud Data Platforms and Open Lakehouse Ecosystem Architecture by Nubenetes](/images/nubenetes_cloud_data_lakehouse_platforms_ecosystem.svg)](/images/nubenetes_cloud_data_lakehouse_platforms_ecosystem.svg)
+
+</center>
+
+*Official References (HTTP-200 Verified):* **[Apache Iceberg](https://iceberg.apache.org/docs/latest/)** · **[Delta Lake &amp; UniForm](https://docs.delta.io/index.html)** · **[Apache Hudi](https://hudi.apache.org/docs/overview/)** · **[Unity Catalog OSS](https://github.com/unitycatalog/unitycatalog)** · **[Apache Polaris](https://polaris.apache.org/)** · **[Databricks Docs](https://docs.databricks.com/aws/en/)** · **[Snowflake Docs](https://docs.snowflake.com/en/user-guide/intro-key-concepts)** · **[Microsoft Fabric](https://learn.microsoft.com/en-us/fabric/fundamentals/microsoft-fabric-overview)** · **[Google BigQuery](https://docs.cloud.google.com/bigquery/docs/introduction)** · **[AWS Redshift](https://docs.aws.amazon.com/redshift/latest/mgmt/welcome.html)** · **[Amazon S3 Tables](https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-tables.html)** · **[ClickHouse](https://clickhouse.com/docs)** · **[Trino](https://trino.io/docs/current/)** · **[DuckDB](https://duckdb.org/docs/)** · **[dbt](https://docs.getdbt.com/)**.
+
+*Cross-Linked Hubs:* [Databricks and Lakehouse Platform](databricks.md) · [Snowflake AI Data Cloud](snowflake.md) · [Kubernetes Big Data](kubernetes-bigdata.md) · [Databases and CDC](databases.md) · [Message Queue and Kafka](message-queue.md) · [AI Agents and MCP](ai-agents-mcp.md) · [AI RAG and OKF](ai-rag-okf.md) · [Terraform / OpenTofu](terraform.md) · [Cloud FinOps](finops.md) · [EU Sovereign Cloud](eu-sovereign-cloud.md).
+""",
+    "databricks.md": """## Architectural Blueprint: Databricks Enterprise Reference Architecture — Control vs. Compute Planes, Unity Catalog, Terraform, DABs and Mosaic AI
+
+!!! info "Split-Plane Security Model: Your Data Never Leaves Your Cloud Storage Account"
+    Unlike pure black-box SaaS warehouses, **[Databricks](https://docs.databricks.com/aws/en/)** separates its managed **Control Plane** (UI, REST APIs, Unity Catalog metadata, Job scheduler, AI Gateway) from your data and optional **Classic Compute Plane** inside your own AWS VPC, Azure VNet, or GCP VPC. On Azure, **[Azure Databricks](https://learn.microsoft.com/en-us/azure/databricks/introduction/)** deploys as a native first-party Azure service (`Microsoft.Databricks/workspaces`) wired seamlessly into Microsoft Entra ID, ADLS Gen2, Private Link, and Power BI / Fabric.
+
+### 1. Compute Engine and Plane Comparison Matrix
+
+| Databricks Plane / Compute | Where It Runs | Cold Start | Relative DBU Cost | Ideal Production Workload |
+| :--- | :--- | :---: | :---: | :--- |
+| **Jobs Compute *(Classic)*** | Customer VPC/VNet private subnets (`NPIP`) | `2–4 min` | **Lowest** (`1.0×` baseline, Spot/Graviton) | Scheduled batch ETL, ML training, heavy Spark jobs |
+| **All-Purpose Compute *(Interactive)*** | Customer VPC/VNet private subnets | `2–4 min` | **Highest (`~2–3×` Jobs)** | Interactive notebooks, debugging, ad-hoc exploration (never scheduled prod jobs!) |
+| **Serverless SQL Warehouse** | Databricks-managed isolated pool | **`&lt; 10 sec`** | Medium-High *(pay-per-second)* | Power BI / Tableau dashboards, ad-hoc SQL, **MCP query tools** |
+| **Serverless Jobs / Lakeflow (DLT)** | Databricks-managed isolated pool | **`&lt; 15 sec`** | Low-Medium *(zero idle VMs)* | Bursting pipelines without VPC subnet IP exhaustion |
+| **Mosaic AI Serving &amp; Vector Search** | Managed GPU/CPU serverless endpoints | Scale-to-zero / warm | Token or GPU-hr | Governed LLM endpoints, RAG indexes inheriting **Unity Catalog ACLs** |
+
+### 2. Minimal 2-Stage IaC and GitOps Snippets (`Terraform` + `DABs`, Placeholders Only)
+
+Always split Databricks IaC into **Stage 1** (`VPC/VNet`, `CMK`, `PrivateLink`, `Workspace`) and **Stage 2** (`Unity Catalog`, `Grants`, `SQL Warehouses`, `Cluster Policies`) to avoid chicken-and-egg provider authentication failures:
+
+```hcl
+# Stage 2: Workspace & Unity Catalog governance via databricks/databricks (placeholders only)
+resource "databricks_catalog" "analytics" {
+  name    = "prod_analytics"
+  comment = "Governed Gold/Silver lakehouse catalog managed via Terraform"
+  owner   = "platform-data-admins"
+}
+
+resource "databricks_grants" "analytics_readers" {
+  catalog = databricks_catalog.analytics.name
+  grant {
+    principal  = "bi-analysts-group"
+    privileges = ["USE_CATALOG"]
+  }
+}
+
+resource "databricks_sql_endpoint" "bi_serverless" {
+  name                      = "prod-bi-serverless"
+  cluster_size              = "Small"
+  enable_serverless_compute = true
+  auto_stop_mins            = 10
+  spot_instance_policy      = "COST_OPTIMIZED"
+}
+```
+
+```yaml
+# databricks.yml — Databricks Asset Bundle (DABs) for dev/prod GitOps promotion
+bundle:
+  name: orders_lakehouse_etl
+
+targets:
+  dev:
+    mode: development
+    default: true
+    workspace:
+      host: "https://adb-0000000000000000.0.azuredatabricks.net"
+  prod:
+    mode: production
+    workspace:
+      host: "https://adb-1111111111111111.1.azuredatabricks.net"
+      root_path: "/Shared/.bundle/${bundle.name}/${bundle.target}"
+
+resources:
+  jobs:
+    daily_silver_gold:
+      name: "daily-silver-gold-${bundle.target}"
+      job_clusters:
+        - job_cluster_key: "etl_ephemeral"
+          new_cluster:
+            spark_version: "16.4.x-scala2.12"
+            node_type_id: "Standard_D4ds_v5"
+            autoscale: { min_workers: 1, max_workers: 4 }
+```
+
+### 3. Production Pitfalls, Kubernetes Tie-In and DBU FinOps
+
+1. **All-Purpose Jobs Penalty (`2–3×` DBUs):** Never schedule recurring production ETL onto shared interactive clusters — enforce ephemeral **Jobs Compute** or **Serverless Jobs** via DABs and cap interactive auto-termination at `<= 30 min` using **Cluster Policies**.
+2. **Legacy `hive_metastore` Sprawl:** Bypassing **[Unity Catalog](https://docs.databricks.com/aws/en/data-governance/unity-catalog/)** traps tables inside a single workspace, breaks automated column lineage, and blocks end-user RBAC passthrough for external **MCP AI agents** (Unity Ontology + Metric Views).
+3. **Mixing Account &amp; Workspace Terraform State:** Separate Stage 1 cloud infra from Stage 2 Unity Catalog resources using short-lived OIDC service principals (`ARM_USE_OIDC` / AWS IAM Role).
+4. **Small-File Compaction &amp; Legacy Z-ORDER:** Replace rigid manual partitioning with **Liquid Clustering** + Predictive Optimization (`OPTIMIZE`/`VACUUM`) and enable **UniForm** so Snowflake, Trino, and DuckDB read a single Parquet copy zero-copy.
+5. **Kubernetes &amp; AI Convergence:** AKS/EKS/GKE microservices invoke Databricks SQL Statements, Vector Search, or Mosaic AI Serving using **OIDC Workload Identity** — zero static PAT tokens stored in Kubernetes `Secret`s — while **[MLflow 3](https://github.com/mlflow/mlflow)** provides vendor-neutral tracing across both Databricks and self-hosted K8s (`vLLM`/`KServe`).
+
+<center markdown="1">
+
+[![Databricks Enterprise Reference Architecture — Control vs Compute Planes, Unity Catalog, Terraform DABs and Mosaic AI by Nubenetes](/images/nubenetes_databricks_lakehouse_architecture_iac_ai.svg)](/images/nubenetes_databricks_lakehouse_architecture_iac_ai.svg)
+
+</center>
+
+*Official References (HTTP-200 Verified):* **[Databricks Documentation](https://docs.databricks.com/aws/en/)** · **[Azure Databricks Intro](https://learn.microsoft.com/en-us/azure/databricks/introduction/)** · **[Unity Catalog Docs](https://docs.databricks.com/aws/en/data-governance/unity-catalog/)** · **[Unity Catalog OSS](https://github.com/unitycatalog/unitycatalog)** · **[Delta Lake &amp; UniForm](https://docs.delta.io/index.html)** · **[Terraform Provider Docs](https://registry.terraform.io/providers/databricks/databricks/latest/docs)** · **[Asset Bundles (DABs)](https://docs.databricks.com/aws/en/dev-tools/bundles/)** · **[Databricks CLI](https://github.com/databricks/cli)** · **[Mosaic AI &amp; ML](https://docs.databricks.com/aws/en/machine-learning)** · **[MLflow 3](https://github.com/mlflow/mlflow)**.
+
+*Cross-Linked Hubs:* [Cloud Data Platforms and Open Lakehouse](lakehouse-data-platforms.md) · [Snowflake AI Data Cloud](snowflake.md) · [Azure Storage &amp; ADLS Gen2](azure.md#architectural-blueprint-microsoft-azure-storage-architecture-core-services-blob-tiering-redundancy-and-zero-trust-data-protection) · [Terraform / OpenTofu](terraform.md) · [MLOps Platform Architecture](mlops.md) · [AI Agents and MCP](ai-agents-mcp.md).
+""",
+    "snowflake.md": """## Architectural Blueprint: Snowflake Enterprise Reference Architecture — Shared-Data Warehouses, Iceberg, Snowpark Container Services, Terraform and Cortex AI
+
+!!! info "Pure SaaS 3-Layer Simplicity — Now With Managed Kubernetes (SPCS) and Open Apache Iceberg"
+    **[Snowflake](https://docs.snowflake.com/en/user-guide/intro-key-concepts)** eliminates VM patching, VPC subnet sizing, and Spark cluster tuning by separating **centralized compressed storage** (native micro-partitions or open **[Apache Iceberg](https://docs.snowflake.com/en/user-guide/tables-iceberg)** tables in your bucket), **isolated T-shirt Virtual Warehouses** (`XS=1`, `S=2`, `M=4`, `L=8`, `XL=16` credits/hr), and an always-on **Cloud Services and Horizon Catalog** brain. With **[Snowpark Container Services (`SPCS`)](https://docs.snowflake.com/en/developer-guide/snowpark-container-services/overview)**, Kubernetes engineers can deploy standard OCI Docker containers and GPU workloads directly inside Snowflake with zero data egress.
+
+### 1. Snowpark Container Services (`SPCS`) for Kubernetes Engineers
+
+Think of **SPCS** as a governed, single-tenant managed Kubernetes runtime sitting next to your data warehouse tables:
+
+| Kubernetes Concept | Snowflake SPCS Equivalent | Operational Benefit |
+| :--- | :--- | :--- |
+| **Container Registry (`ACR`/`ECR`/`Harbor`)** | **Snowflake Image Repository** | Governed by the same Snowflake RBAC roles as SQL tables |
+| **Node Pool (`AKS`/`EKS`/`Karpenter`)** | **Compute Pool (`CPU_X64_*` / `GPU_NV_*`)** | Elastic auto-suspend pools with per-second credit billing |
+| **`Pod` / `Deployment` YAML** | **SPCS Service Spec YAML** | Standard OCI image, probes, mounts, secret injection, public/internal endpoints |
+| **Default-Deny `NetworkPolicy`** | **External Access Integrations** | All outbound egress blocked unless domains/APIs are explicitly allow-listed |
+
+### 2. Minimal IaC and SPCS Manifests (`Terraform` + `Service Spec`, Placeholders Only)
+
+```hcl
+# Platform layer via snowflakedb/snowflake (key-pair/OIDC auth — zero ACCOUNTADMIN in CI)
+resource "snowflake_resource_monitor" "etl_cap" {
+  name         = "RM_ETL_MONTHLY"
+  credit_quota = 250
+  frequency    = "MONTHLY"
+  notify_triggers            = [75]
+  suspend_triggers           = [95]
+  suspend_immediate_triggers = [100]
+}
+
+resource "snowflake_warehouse" "etl_wh" {
+  name                         = "PROD_ETL_WH"
+  warehouse_size               = "SMALL"
+  auto_suspend                 = 60
+  auto_resume                  = true
+  initially_suspended          = true
+  statement_timeout_in_seconds = 1800
+  resource_monitor             = snowflake_resource_monitor.etl_cap.name
+}
+```
+
+```yaml
+# spcs-api-service.yaml — Deploy an OCI container inside Snowflake with zero data egress
+spec:
+  containers:
+    - name: analytics-api
+      image: /prod_db/apps/image_repo/analytics-api:1.0.0
+      env:
+        SNOWFLAKE_WAREHOUSE: PROD_BI_WH
+      readinessProbe:
+        port: 8000
+        path: /healthz
+      resources:
+        requests: { memory: 2Gi, cpu: 1 }
+        limits: { memory: 4Gi, cpu: 2 }
+  endpoints:
+    - name: api
+      port: 8000
+      public: false
+```
+
+### 3. Credit FinOps Traps and Zero-Trust Guardrails
+
+1. **60-Second Minimum Billing &amp; Chatty Polling:** Every warehouse wake-up bills a minimum of **60 seconds** even for a `0.2s` query. Health probes, Grafana panels, or BI auto-refresh hitting every 2 minutes keep warehouses billed continuously — route health checks elsewhere and enforce `auto_suspend = 60` + `initially_suspended = true`.
+2. **Missing Resource Monitors &amp; Statement Timeouts:** Always attach a **`snowflake_resource_monitor`** (`notify` at `75%`, `suspend` at `95%`, `suspend_immediate` at `100%`) and `statement_timeout_in_seconds <= 1800` to block runaway Cartesian joins.
+3. **Permanent Staging Table Fail-Safe Bloat:** Hourly truncated/reloaded staging tables created as permanent retain **Time Travel + 7-day Fail-Safe** storage silently. Declare staging/scratch schemas as **`TRANSIENT`** (0-day Fail-Safe) and save `90-day` Time Travel exclusively for Gold tables.
+4. **`ACCOUNTADMIN` Daily-Use Anti-Pattern:** Never run Terraform, `dbt`, CI pipelines, or analysts as `ACCOUNTADMIN`. Adopt functional RBAC roles (`SYSADMIN`/`SECURITYADMIN` separation, scoped service users with **RSA key-pair or OIDC Workload Identity** auth) and store shared Gold tables in **[Apache Iceberg](https://docs.snowflake.com/en/user-guide/tables-iceberg)** + **[Apache Polaris](https://polaris.apache.org/)** to eliminate lock-in.
+
+<center markdown="1">
+
+[![Snowflake AI Data Cloud Reference Architecture — 3-Layer Warehouses, Iceberg, SPCS Managed Kubernetes, Cortex AI and FinOps by Nubenetes](/images/nubenetes_snowflake_architecture_spcs_iac_cortex.svg)](/images/nubenetes_snowflake_architecture_spcs_iac_cortex.svg)
+
+</center>
+
+*Official References (HTTP-200 Verified):* **[Snowflake Key Concepts](https://docs.snowflake.com/en/user-guide/intro-key-concepts)** · **[Native Apache Iceberg Tables](https://docs.snowflake.com/en/user-guide/tables-iceberg)** · **[Apache Polaris Docs](https://polaris.apache.org/)** · **[Snowpark Container Services (SPCS)](https://docs.snowflake.com/en/developer-guide/snowpark-container-services/overview)** · **[Terraform Provider Docs](https://registry.terraform.io/providers/snowflakedb/snowflake/latest/docs)** · **[Snowflake CLI (`snow`)](https://github.com/snowflakedb/snowflake-cli)** · **[Schemachange](https://github.com/Snowflake-Labs/schemachange)** · **[dbt Docs](https://docs.getdbt.com/)** · **[Cortex AISQL &amp; Analyst](https://docs.snowflake.com/en/user-guide/snowflake-cortex/aisql)** · **[Snowflake Labs MCP Server](https://github.com/Snowflake-Labs/mcp)**.
+
+*Cross-Linked Hubs:* [Cloud Data Platforms and Open Lakehouse](lakehouse-data-platforms.md) · [Databricks and Lakehouse Platform](databricks.md) · [Databases and Liquibase/CDC](databases.md) · [Terraform / OpenTofu](terraform.md) · [Cloud FinOps](finops.md) · [AI Agents and MCP](ai-agents-mcp.md).
+""",
 }

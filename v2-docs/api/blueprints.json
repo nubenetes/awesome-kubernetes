@@ -2,7 +2,7 @@
   "okf_version": "0.3",
   "portal": "Nubenetes V2 Visual Architecture Blueprints",
   "gallery_url": "https://nubenetes.com/blueprints/",
-  "count": 97,
+  "count": 100,
   "blueprints": [
     {
       "id": "bp-01",
@@ -2473,6 +2473,90 @@
     },
     {
       "id": "bp-89",
+      "title": "Cloud Data Platforms and Open Lakehouse Ecosystem: For DevOps, SRE, Kubernetes and AI Architects",
+      "anchor": "cloud-data-platforms-and-open-lakehouse-ecosystem-for-devops-sre-kubernetes-and-ai-architects",
+      "home_url": "https://nubenetes.com/#cloud-data-platforms-and-open-lakehouse-ecosystem-for-devops-sre-kubernetes-and-ai-architects",
+      "track_number": 6,
+      "track_title": "APIs, Messaging, Streaming and Enterprise Integration",
+      "is_flagship_open": false,
+      "badge": "Open Lakehouse · Iceberg & Delta UniForm · Unity & Polaris · Databricks · Snowflake · Fabric · BigQuery · ClickHouse & Trino",
+      "primary_svg": "/images/nubenetes_cloud_data_lakehouse_platforms_ecosystem.svg",
+      "svg_urls": [
+        "/images/nubenetes_cloud_data_lakehouse_platforms_ecosystem.svg"
+      ],
+      "svg_count": 1,
+      "deep_dive_url": "/lakehouse-data-platforms/#architectural-blueprint-cloud-data-platforms-and-open-lakehouse-for-devops-sre-kubernetes-and-ai-architects",
+      "repo_urls": [],
+      "video_urls": [],
+      "clouds": [
+        "Kubernetes & CNCF"
+      ],
+      "roles": [
+        "Platform & IaC",
+        "Kubernetes & SRE",
+        "AI & MLOps"
+      ],
+      "summary": "Modern data platforms (Databricks, Snowflake, Microsoft Fabric, BigQuery, Redshift/S3 Tables) often sit at #1 or #2 on the cloud bill, depend on Platform-owned Terraform, PrivateLink, CMK & SCIM, and power governed MCP semantic layers for AI agents. Expand..."
+    },
+    {
+      "id": "bp-90",
+      "title": "Databricks Enterprise Reference Architecture: Control vs. Compute Planes, Unity Catalog, Terraform, DABs and Mosaic AI",
+      "anchor": "databricks-enterprise-reference-architecture-control-vs-compute-planes-unity-catalog-terraform-dabs-and-mosaic-ai",
+      "home_url": "https://nubenetes.com/#databricks-enterprise-reference-architecture-control-vs-compute-planes-unity-catalog-terraform-dabs-and-mosaic-ai",
+      "track_number": 6,
+      "track_title": "APIs, Messaging, Streaming and Enterprise Integration",
+      "is_flagship_open": false,
+      "badge": "Databricks · Unity Catalog · Delta UniForm · 2-Stage Terraform · DABs · AKS/EKS OIDC · Mosaic AI & MLflow 3",
+      "primary_svg": "/images/nubenetes_databricks_lakehouse_architecture_iac_ai.svg",
+      "svg_urls": [
+        "/images/nubenetes_databricks_lakehouse_architecture_iac_ai.svg"
+      ],
+      "svg_count": 1,
+      "deep_dive_url": "/databricks/#architectural-blueprint-databricks-enterprise-reference-architecture-control-vs-compute-planes-unity-catalog-terraform-dabs-and-mosaic-ai",
+      "repo_urls": [],
+      "video_urls": [],
+      "clouds": [
+        "Azure",
+        "AWS",
+        "GCP"
+      ],
+      "roles": [
+        "Platform & IaC",
+        "AI & MLOps"
+      ],
+      "summary": "Databricks runs its managed Control Plane (UI, Unity Catalog, Lakeflow, AI Gateway) while keeping your raw storage and optional Classic Compute inside your AWS VPC, Azure VNet (first-party Azure Databricks), or GCP VPC — plus instant-start Serverless SQL &..."
+    },
+    {
+      "id": "bp-91",
+      "title": "Snowflake AI Data Cloud Reference Architecture: 3-Layer Warehouses, Iceberg, SPCS Managed Kubernetes and Cortex AI",
+      "anchor": "snowflake-ai-data-cloud-reference-architecture-3-layer-warehouses-iceberg-spcs-managed-kubernetes-and-cortex-ai",
+      "home_url": "https://nubenetes.com/#snowflake-ai-data-cloud-reference-architecture-3-layer-warehouses-iceberg-spcs-managed-kubernetes-and-cortex-ai",
+      "track_number": 6,
+      "track_title": "APIs, Messaging, Streaming and Enterprise Integration",
+      "is_flagship_open": false,
+      "badge": "Snowflake · Virtual Warehouses · Iceberg & Polaris · SPCS (Managed K8s) · Cortex AI & MCP · Terraform & snow CLI",
+      "primary_svg": "/images/nubenetes_snowflake_architecture_spcs_iac_cortex.svg",
+      "svg_urls": [
+        "/images/nubenetes_snowflake_architecture_spcs_iac_cortex.svg"
+      ],
+      "svg_count": 1,
+      "deep_dive_url": "/snowflake/#architectural-blueprint-snowflake-enterprise-reference-architecture-shared-data-warehouses-iceberg-snowpark-container-services-terraform-and-cortex-ai",
+      "repo_urls": [],
+      "video_urls": [],
+      "clouds": [
+        "Azure",
+        "Kubernetes & CNCF"
+      ],
+      "roles": [
+        "Platform & IaC",
+        "Kubernetes & SRE",
+        "AI & MLOps",
+        "Security & Governance"
+      ],
+      "summary": "Snowflake decouples centralized storage (native micro-partitions or open Apache Iceberg + Apache Polaris) from elastic T-shirt Virtual Warehouses (XS–6XL) and Cloud Services / Horizon Catalog — and adds Snowpark Container Services (SPCS) to run OCI Docker..."
+    },
+    {
+      "id": "bp-92",
       "title": "Post-Scrum Methodologies and Role Evolution for AI-Agent Teams",
       "anchor": "post-scrum-methodologies-and-role-evolution-for-ai-agent-teams",
       "home_url": "https://nubenetes.com/#post-scrum-methodologies-and-role-evolution-for-ai-agent-teams",
@@ -2510,7 +2594,7 @@
       "summary": "As highlighted by Javier Garzás (@javiergarzas), autonomous AI coding agents shift the delivery bottleneck from typing code to Spec-Driven Development (SDD), Context Engineering, WIP-capped PR/.tfplan verification, and platform stability (DORA 2025)...."
     },
     {
-      "id": "bp-90",
+      "id": "bp-93",
       "title": "Career and Architecture Blueprint: Software Engineer vs. AI Engineer (Pay, Work, Evals, Guardrails and Stack)",
       "anchor": "career-and-architecture-blueprint-software-engineer-vs-ai-engineer-pay-work-evals-guardrails-and-stack",
       "home_url": "https://nubenetes.com/#career-and-architecture-blueprint-software-engineer-vs-ai-engineer-pay-work-evals-guardrails-and-stack",
@@ -2546,7 +2630,7 @@
       "summary": "Software Engineers and AI Engineers share roughly 70–80% of the same engineering core (Python/TypeScript, APIs, databases, Docker/Kubernetes, CI/CD, security, and system design). The true boundary is deterministic code vs. probabilistic systems: AI..."
     },
     {
-      "id": "bp-91",
+      "id": "bp-94",
       "title": "Career and Architecture Blueprint: AI Engineer vs. ML Engineer",
       "anchor": "career-and-architecture-blueprint-ai-engineer-vs-ml-engineer",
       "home_url": "https://nubenetes.com/#career-and-architecture-blueprint-ai-engineer-vs-ml-engineer",
@@ -2571,7 +2655,7 @@
       "summary": "ML Engineers build and optimize the model and GPU compute layer (PyTorch, Hugging Face Transformers, PEFT, Kubeflow Trainer, KubeRay, vLLM, KServe), whereas AI Engineers build the product and agentic layer (LlamaIndex, Qdrant, LangGraph, Google ADK, MCP,..."
     },
     {
-      "id": "bp-92",
+      "id": "bp-95",
       "title": "Role and Architecture Blueprint: The MLOps Engineer and Production MLOps and LLMOps Platform",
       "anchor": "role-and-architecture-blueprint-the-mlops-engineer-and-production-mlops-and-llmops-platform",
       "home_url": "https://nubenetes.com/#role-and-architecture-blueprint-the-mlops-engineer-and-production-mlops-and-llmops-platform",
@@ -2600,7 +2684,7 @@
       "summary": "The MLOps Engineer builds and operates the cloud platform that turns ML and GenAI experiments into reproducible, deployable, observable, secure, and cost-aware production systems. Aligned with Azure MLOps v2, Google Cloud MLOps CD/CT, AWS SageMaker..."
     },
     {
-      "id": "bp-93",
+      "id": "bp-96",
       "title": "Forward Deployed Engineering (FDE) and AI-Assisted Field Workflows: Embedded Delivery, Upstream Productization and Azure FDE",
       "anchor": "forward-deployed-engineering-fde-and-ai-assisted-field-workflows-embedded-delivery-upstream-productization-and-azure-fde",
       "home_url": "https://nubenetes.com/#forward-deployed-engineering-fde-and-ai-assisted-field-workflows-embedded-delivery-upstream-productization-and-azure-fde",
@@ -2631,7 +2715,7 @@
       "summary": "A forward deployed engineer (FDE) embeds directly with a client to scope, customize, integrate, and ship a product into production — closing the gap between raw capabilities and messy enterprise environments while feeding lessons back upstream. Pair the..."
     },
     {
-      "id": "bp-94",
+      "id": "bp-97",
       "title": "Human-in-the-Loop PR Review With GitHub Copilot CLI: Agents Review First, Humans Verify Last",
       "anchor": "human-in-the-loop-pr-review-with-github-copilot-cli-agents-review-first-humans-verify-last",
       "home_url": "https://nubenetes.com/#human-in-the-loop-pr-review-with-github-copilot-cli-agents-review-first-humans-verify-last",
@@ -2656,7 +2740,7 @@
       "summary": "Clear accumulating PR queues directly from the terminal with GitHub Copilot CLI: let the agent perform the first-pass diff review against .github/copilot-instructions.md and AGENTS.md, mount the PR branch locally (gh pr checkout <N>), verify the live..."
     },
     {
-      "id": "bp-95",
+      "id": "bp-98",
       "title": "AI-Era Delivery Blueprint: Microsoft Engineering Productivity Ecosystem Across 8 SDLC Workflows and MCP Governance",
       "anchor": "ai-era-delivery-blueprint-microsoft-engineering-productivity-ecosystem-across-8-sdlc-workflows-and-mcp-governance",
       "home_url": "https://nubenetes.com/#ai-era-delivery-blueprint-microsoft-engineering-productivity-ecosystem-across-8-sdlc-workflows-and-mcp-governance",
@@ -2683,7 +2767,7 @@
       "summary": "Cut through Microsoft's overlapping AI developer tooling by mapping 25+ capabilities across 8 workflows: GitHub Copilot (App, CLI, Code Review, SDK), Coding Agents (Cloud Agent, Jira, Linear), IDEs (VS Code, Visual Studio 2026, Codespaces), Code Security..."
     },
     {
-      "id": "bp-96",
+      "id": "bp-99",
       "title": "Engineering Culture and Hiring Blueprint: Beyond Culture Fit — Avoiding Yes-Men Teams and the Dead Sea Effect",
       "anchor": "engineering-culture-and-hiring-blueprint-beyond-culture-fit-avoiding-yes-men-teams-and-the-dead-sea-effect",
       "home_url": "https://nubenetes.com/#engineering-culture-and-hiring-blueprint-beyond-culture-fit-avoiding-yes-men-teams-and-the-dead-sea-effect",
@@ -2710,7 +2794,7 @@
       "summary": "Hiring someone just because they feel familiar breeds echo chambers — especially in IT consulting and enterprise engineering, where \"culture fit\" often quietly translates to \"don't challenge leadership or client SOWs.\" Grounded in Lauren Rivera's Kellogg..."
     },
     {
-      "id": "bp-97",
+      "id": "bp-100",
       "title": "Engineering Leadership Blueprint: Silent Talent Attrition — Protecting Maker Flow, Autonomy and Authentic Recognition",
       "anchor": "engineering-leadership-blueprint-silent-talent-attrition-protecting-maker-flow-autonomy-and-authentic-recognition",
       "home_url": "https://nubenetes.com/#engineering-leadership-blueprint-silent-talent-attrition-protecting-maker-flow-autonomy-and-authentic-recognition",

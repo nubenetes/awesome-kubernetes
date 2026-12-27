@@ -19,7 +19,7 @@ search:
 </div>
 
 !!! abstract "Deep-Dive Topic Pages"
-    [Enterprise AI Platforms](enterprise-ai-platforms.md) · [RAG, OKF & Knowledge](ai-rag-okf.md) · [Core AI & LLMs](ai.md) · [AI Agents & MCP](ai-agents-mcp.md) · [AI Courses & E-Learning](elearning.md) · [Neoclouds & GPU AI Clouds](neoclouds.md) · [GPU Fabrics, Slurm vs K8s & Storage](neoclouds-architecture-stack.md) · [K8s Autoscaling](kubernetes-autoscaling.md) · [K8s Operators](kubernetes-operators-controllers.md)
+    [Enterprise AI Platforms](enterprise-ai-platforms.md) · [Cloud Data Platforms & Open Lakehouse](lakehouse-data-platforms.md) · [Databricks & Lakehouse Platform](databricks.md) · [Snowflake AI Data Cloud](snowflake.md) · [RAG, OKF & Knowledge](ai-rag-okf.md) · [Core AI & LLMs](ai.md) · [AI Agents & MCP](ai-agents-mcp.md) · [AI Courses & E-Learning](elearning.md) · [Neoclouds & GPU AI Clouds](neoclouds.md) · [GPU Fabrics, Slurm vs K8s & Storage](neoclouds-architecture-stack.md) · [K8s Autoscaling](kubernetes-autoscaling.md) · [K8s Operators](kubernetes-operators-controllers.md)
 
 ## Architectural Blueprint: The MLOps Engineer and Modern MLOps and LLMOps Platform Architecture
 

@@ -1,0 +1,222 @@
+{
+  "okf_version": "0.3",
+  "slug": "databricks",
+  "title": "Databricks & Lakehouse Platform",
+  "dimension": "Data & Advanced Analytics",
+  "url": "https://nubenetes.com/databricks/",
+  "resource_count": 12,
+  "fresh_2025_2026_count": 12,
+  "top_tags": [
+    "[DATA-PLATFORM]",
+    "[DATABRICKS]",
+    "[LAKEHOUSE]",
+    "[DE FACTO STANDARD]",
+    "[IAC]",
+    "[MCP]",
+    "[CLOUD-AI]",
+    "[ENTERPRISE-STABLE]"
+  ],
+  "resources": [
+    {
+      "title": "MLflow 3 Open-Source AI and LLM Platform",
+      "url": "https://github.com/mlflow/mlflow",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": 30576,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DATA-PLATFORM]",
+        "[DATABRICKS]",
+        "[DE FACTO STANDARD]",
+        "[LAKEHOUSE]",
+        "[LLM]",
+        "[MLOPS]"
+      ],
+      "summary": "Leading open-source ML and GenAI lifecycle platform (`Apache-2.0`) created at Databricks and deeply integrated with Unity Catalog, providing experiment tracking, OpenTelemetry-compatible GenAI tracing, prompt registries, LLM evaluation harnesses, and container-ready model packaging for Kubernetes/AKS/EKS."
+    },
+    {
+      "title": "Delta Lake GitHub Repository",
+      "url": "https://github.com/delta-io/delta",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": 9117,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DATA-PLATFORM]",
+        "[DATABRICKS]",
+        "[ENTERPRISE-STABLE]",
+        "[LAKEHOUSE]"
+      ],
+      "summary": "Open-source ACID storage layer (`Apache-2.0`) powering Databricks Bronze/Silver/Gold Medallion tables with optimistic concurrency, deletion vectors, Liquid Clustering (replacing brittle manual partitioning and Z-ORDER), and Change Data Feed for incremental downstream processing."
+    },
+    {
+      "title": "Unity Catalog Open Source",
+      "url": "https://github.com/unitycatalog/unitycatalog",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": 4462,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DATA-PLATFORM]",
+        "[DATABRICKS]",
+        "[DE FACTO STANDARD]",
+        "[LAKEHOUSE]"
+      ],
+      "summary": "Open-source multimodal catalog (`Apache-2.0`) unifying governance, fine-grained access control, and discovery across relational tables (Delta, Iceberg), unstructured volumes, ML models, and AI tools/functions. Lets platform teams standardize open metadata governance across Databricks, Spark, Trino, and DuckDB."
+    },
+    {
+      "title": "Databricks Terraform Provider GitHub",
+      "url": "https://github.com/databricks/terraform-provider-databricks",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": 626,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DATA-PLATFORM]",
+        "[DATABRICKS]",
+        "[DE FACTO STANDARD]",
+        "[IAC]",
+        "[LAKEHOUSE]"
+      ],
+      "summary": "Source repository (`Apache-2.0`/official) for the Databricks Terraform provider featuring account-level vs. workspace-level authentication patterns, OIDC service principals, and upgrade guides for 2-stage Landing Zone deployments."
+    },
+    {
+      "title": "Databricks Python SDK",
+      "url": "https://github.com/databricks/databricks-sdk-py",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": 581,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DATA-PLATFORM]",
+        "[DATABRICKS]",
+        "[DE FACTO STANDARD]",
+        "[LAKEHOUSE]"
+      ],
+      "summary": "Official strongly typed Python SDK (`Apache-2.0`) for automating workspace administration, job orchestration, cluster lifecycle, and custom platform engineering tooling with unified cloud authentication across AWS, Azure, and GCP."
+    },
+    {
+      "title": "Databricks CLI Repository",
+      "url": "https://github.com/databricks/cli",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": 444,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DATA-PLATFORM]",
+        "[DATABRICKS]",
+        "[IAC]",
+        "[LAKEHOUSE]",
+        "[LEGACY]"
+      ],
+      "summary": "Unified Go-based CLI (`databricks bundle validate/deploy/run`) replacing legacy Python CLIs, built for CI/CD runners, OAuth M2M authentication, and interactive SRE diagnostics against workspaces and Unity Catalog."
+    },
+    {
+      "title": "Azure Databricks First-Party Architecture",
+      "url": "https://learn.microsoft.com/en-us/azure/databricks/introduction",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DATA-PLATFORM]",
+        "[DATABRICKS]",
+        "[DE FACTO STANDARD]",
+        "[LAKEHOUSE]"
+      ],
+      "summary": "Official Microsoft Learn guide to Azure Databricks, deployed as a native first-party Azure Resource Manager service (`Microsoft.Databricks/workspaces`) with Microsoft Entra ID SSO/SCIM, VNet injection, Private Link, Unity Catalog over ADLS Gen2, and direct Power BI / Fabric interoperability."
+    },
+    {
+      "title": "Databricks Asset Bundles (DABs) Documentation",
+      "url": "https://docs.databricks.com/aws/en/dev-tools/bundles",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DATA-PLATFORM]",
+        "[DATABRICKS]",
+        "[DE FACTO STANDARD]",
+        "[IAC]",
+        "[LAKEHOUSE]"
+      ],
+      "summary": "Official GitOps packaging standard (`databricks.yml`) for defining, validating, and deploying Lakeflow/Jobs pipelines, DLT workflows, SQL dashboards, Model Serving endpoints, and permissions across `dev`/`staging`/`prod` via GitHub Actions or Azure DevOps."
+    },
+    {
+      "title": "Databricks Machine Learning and Mosaic AI Docs",
+      "url": "https://docs.databricks.com/aws/en/machine-learning",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CLOUD-AI]",
+        "[DATA-PLATFORM]",
+        "[DATABRICKS]",
+        "[DE FACTO STANDARD]",
+        "[LAKEHOUSE]",
+        "[MCP]"
+      ],
+      "summary": "Official guide to Mosaic AI covering governed Model Serving, Vector Search (auto-synced to Delta tables inheriting Unity Catalog ACLs), AI Gateway rate limiting/guardrails, Agent Framework evaluations, and Managed MCP Server endpoints for enterprise AI agents."
+    },
+    {
+      "title": "Databricks Terraform Provider Documentation",
+      "url": "https://registry.terraform.io/providers/databricks/databricks/latest/docs",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DATA-PLATFORM]",
+        "[DATABRICKS]",
+        "[DE FACTO STANDARD]",
+        "[IAC]",
+        "[LAKEHOUSE]"
+      ],
+      "summary": "Official Terraform and OpenTofu provider registry docs for automating workspaces, Unity Catalog metastores/catalogs/grants, cluster policies, Serverless SQL Warehouses, secret scopes, SCIM groups, and Budget Policies with zero Click-Ops."
+    },
+    {
+      "title": "Databricks Unity Catalog Documentation",
+      "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DATA-PLATFORM]",
+        "[DATABRICKS]",
+        "[DE FACTO STANDARD]",
+        "[LAKEHOUSE]",
+        "[MCP]"
+      ],
+      "summary": "Canonical guide to Databricks' three-level namespace (`catalog.schema.table`), centralized RBAC/ABAC, row/column masking, automated column-level lineage, audit logs, External Locations, Lakehouse Federation (querying Snowflake, PostgreSQL, BigQuery, SQL Server in place), and governed Unity Ontology / Metric Views for MCP AI agents."
+    },
+    {
+      "title": "Delta Lake and UniForm Documentation",
+      "url": "https://docs.delta.io/index.html",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DATA-PLATFORM]",
+        "[DATABRICKS]",
+        "[DE FACTO STANDARD]",
+        "[LAKEHOUSE]"
+      ],
+      "summary": "Official docs for Delta Lake, featuring transaction logs, Liquid Clustering, deletion vectors, and Universal Format (UniForm) for zero-copy Iceberg metadata projection from a single set of Parquet files. Core storage layer behind Databricks Lakehouse and Microsoft Fabric OneLake."
+    }
+  ]
+}

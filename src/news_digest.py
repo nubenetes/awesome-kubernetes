@@ -51,6 +51,7 @@ class NewsDigestEngine:
             "other-awesome-lists", "about",
         ],
         "Data, Messaging & Storage": [
+            "lakehouse-data-platforms", "databricks", "snowflake",
             "databases", "nosql", "newsql", "message-queue", "crunchydata",
             "yaml", "kubernetes-storage", "kubernetes-backup-migrations",
         ],

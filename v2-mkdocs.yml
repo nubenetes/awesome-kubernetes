@@ -329,6 +329,9 @@ nav:
     - "Rancher": rancher.md
     - "Serverless": serverless.md
   - "Data & Advanced Analytics":
+    - "Cloud Data Platforms & Open Lakehouse": lakehouse-data-platforms.md
+    - "Databricks & Lakehouse Platform": databricks.md
+    - "Snowflake AI Data Cloud": snowflake.md
     - "Crunchy Data": crunchydata.md
     - "Databases": databases.md
     - "Message Queue": message-queue.md

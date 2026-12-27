@@ -607,7 +607,7 @@ spec:
   - [sixfold.medium.com: Reducing database queries to a minimum with DataLoaders](https://transporeon-visibility-hub.medium.com/reducing-database-queries-to-a-minimum-with-dataloaders-cc98c25e54ce) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for sixfold.medium.com: Reducing database queries to a minimum with DataLoaders covering Stateful and Stateless Applications in Databases (transporeon-visibility-hub.medium.com).
 
 ---
-💡 **Explore Related:** [NoSQL](./nosql.md) | [Message Queue](./message-queue.md) | [Crunchy Data](./crunchydata.md)
+💡 **Explore Related:** [Cloud Data Platforms & Open Lakehouse](./lakehouse-data-platforms.md) | [Databricks & Lakehouse Platform](./databricks.md) | [Snowflake AI Data Cloud](./snowflake.md)
 
 🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI Engineering: Cloud & Kubernetes](./ai-eng-infra-cloud.md)
 

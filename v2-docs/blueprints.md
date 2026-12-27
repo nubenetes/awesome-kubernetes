@@ -4,15 +4,15 @@ okf_version: "0.3"
 name: "Nubenetes Visual Architecture Blueprints Gallery"
 trust: verified
 freshness: active
-description: "Interactive visual catalog of all 97 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints."
+description: "Interactive visual catalog of all 100 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints."
 search:
   boost: 3
 ---
 
 # Visual Architecture Blueprints Gallery
 
-!!! info "97 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks"
-    Browse and filter all **97 Nubenetes vector SVG blueprints** by cloud ecosystem, engineering role, or domain track. Every card links directly to its full **Category Deep Dive** (comparison matrix, YAML/CLI patterns, and HTTP-200 official references), full-resolution vector SVG, and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
+!!! info "100 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks"
+    Browse and filter all **100 Nubenetes vector SVG blueprints** by cloud ecosystem, engineering role, or domain track. Every card links directly to its full **Category Deep Dive** (comparison matrix, YAML/CLI patterns, and HTTP-200 official references), full-resolution vector SVG, and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
 
 <div class="nb-bp-gallery" markdown="0">
 <div class="nb-bp-gallery-controls">
@@ -31,28 +31,28 @@ search:
 <option value="3">3. AI Engineering, Agentic Architectures and RAG (16)</option>
 <option value="4">4. Infrastructure as Code, GitOps and Platform Engineering (17)</option>
 <option value="5">5. Observability and AIOps (11)</option>
-<option value="6">6. APIs, Messaging, Streaming and Enterprise Integration (11)</option>
+<option value="6">6. APIs, Messaging, Streaming and Enterprise Integration (14)</option>
 <option value="7">7. AI-Era Delivery, Methodologies and Engineering Roles (9)</option>
 </select>
 </div>
 </div>
 <div class="nb-bp-pill-row" role="group" aria-label="Filter blueprints by Cloud, Role, or Companion Asset">
-<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">97</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Azure" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Azure</span><span class="v2-pill-count">33</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="AWS" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">AWS</span><span class="v2-pill-count">19</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="GCP" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">GCP</span><span class="v2-pill-count">9</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; CNCF" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; CNCF</span><span class="v2-pill-count">75</span></button>
+<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">100</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Azure" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Azure</span><span class="v2-pill-count">35</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="AWS" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">AWS</span><span class="v2-pill-count">20</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="GCP" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">GCP</span><span class="v2-pill-count">10</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; CNCF" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; CNCF</span><span class="v2-pill-count">77</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="EU Sovereign &amp; On-Prem" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">EU Sovereign &amp; On-Prem</span><span class="v2-pill-count">21</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Platform &amp; IaC" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Platform &amp; IaC</span><span class="v2-pill-count">42</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; SRE" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; SRE</span><span class="v2-pill-count">64</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">80</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">51</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Platform &amp; IaC" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Platform &amp; IaC</span><span class="v2-pill-count">45</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; SRE" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; SRE</span><span class="v2-pill-count">66</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">83</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">52</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="FinOps &amp; Strategy" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">FinOps &amp; Strategy</span><span class="v2-pill-count">17</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Has Companion Video" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">📺 Video Series</span><span class="v2-pill-count">10</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Has GitHub Repo" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">🐙 GitHub Repo</span><span class="v2-pill-count">5</span></button>
 </div>
 <div class="v2-filter-stats">
-<span class="v2-stats-summary">Showing <strong id="nb-bp-visible">97</strong> of <strong>97</strong> blueprints</span>
+<span class="v2-stats-summary">Showing <strong id="nb-bp-visible">100</strong> of <strong>100</strong> blueprints</span>
 <button type="button" id="nb-bp-reset" class="v2-reset-btn" hidden>Reset filters</button>
 </div>
 </div>
@@ -1325,6 +1325,48 @@ search:
 <div class="nb-bp-card__actions">
 <a class="nb-bp-card__action" href="/databases/#architectural-blueprint-databases-on-kubernetes-cloudnativepg-vs-managed-cloud-dbaas">📖 Deep Dive</a>
 <a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_cloudnativepg_vs_managed_dbaas.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="6" data-tags="Kubernetes &amp; CNCF|Platform &amp; IaC|Kubernetes &amp; SRE|AI &amp; MLOps" data-svgs="/images/nubenetes_cloud_data_lakehouse_platforms_ecosystem.svg" data-bp-title="Cloud Data Platforms and Open Lakehouse Ecosystem: For DevOps, SRE, Kubernetes and AI Architects" data-deep-url="/lakehouse-data-platforms/#architectural-blueprint-cloud-data-platforms-and-open-lakehouse-for-devops-sre-kubernetes-and-ai-architects" data-search="Cloud Data Platforms and Open Lakehouse Ecosystem: For DevOps, SRE, Kubernetes and AI Architects Open Lakehouse · Iceberg &amp; Delta UniForm · Unity &amp; Polaris · Databricks · Snowflake · Fabric · BigQuery · ClickHouse &amp; Trino Modern data platforms (Databricks, Snowflake, Microsoft Fabric, BigQuery, Redshift/S3 Tables) often sit at #1 or #2 on the cloud bill, depend on Platform-owned Terraform, PrivateLink, CMK &amp; SCIM, and power governed MCP semantic layers for AI agents. Expand... APIs, Messaging, Streaming and Enterprise Integration Kubernetes &amp; CNCF Platform &amp; IaC Kubernetes &amp; SRE AI &amp; MLOps">
+<a class="nb-bp-card__visual" href="/images/nubenetes_cloud_data_lakehouse_platforms_ecosystem.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: Cloud Data Platforms and Open Lakehouse Ecosystem: For DevOps, SRE, Kubernetes and AI Architects"><img class="nb-bp-card__img" src="/images/nubenetes_cloud_data_lakehouse_platforms_ecosystem.svg" alt="Cloud Data Platforms and Open Lakehouse Ecosystem: For DevOps, SRE, Kubernetes and AI Architects" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Open Lakehouse · Iceberg &amp; Delta UniForm · Unity &amp; Polaris · Databricks · Snowflake · Fabric · BigQuery · ClickHouse &amp; Trino</span>
+</div>
+<h3 class="nb-bp-card__title">Cloud Data Platforms and Open Lakehouse Ecosystem: For DevOps, SRE, Kubernetes and AI Architects</h3>
+<p class="nb-bp-card__summary">Modern data platforms (Databricks, Snowflake, Microsoft Fabric, BigQuery, Redshift/S3 Tables) often sit at #1 or #2 on the cloud bill, depend on Platform-owned Terraform, PrivateLink, CMK &amp; SCIM, and power governed MCP semantic layers for AI agents. Expand...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/lakehouse-data-platforms/#architectural-blueprint-cloud-data-platforms-and-open-lakehouse-for-devops-sre-kubernetes-and-ai-architects">📖 Deep Dive</a>
+<a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_cloud_data_lakehouse_platforms_ecosystem.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="6" data-tags="Azure|AWS|GCP|Platform &amp; IaC|AI &amp; MLOps" data-svgs="/images/nubenetes_databricks_lakehouse_architecture_iac_ai.svg" data-bp-title="Databricks Enterprise Reference Architecture: Control vs. Compute Planes, Unity Catalog, Terraform, DABs and Mosaic AI" data-deep-url="/databricks/#architectural-blueprint-databricks-enterprise-reference-architecture-control-vs-compute-planes-unity-catalog-terraform-dabs-and-mosaic-ai" data-search="Databricks Enterprise Reference Architecture: Control vs. Compute Planes, Unity Catalog, Terraform, DABs and Mosaic AI Databricks · Unity Catalog · Delta UniForm · 2-Stage Terraform · DABs · AKS/EKS OIDC · Mosaic AI &amp; MLflow 3 Databricks runs its managed Control Plane (UI, Unity Catalog, Lakeflow, AI Gateway) while keeping your raw storage and optional Classic Compute inside your AWS VPC, Azure VNet (first-party Azure Databricks), or GCP VPC — plus instant-start Serverless SQL &amp;... APIs, Messaging, Streaming and Enterprise Integration Azure AWS GCP Platform &amp; IaC AI &amp; MLOps">
+<a class="nb-bp-card__visual" href="/images/nubenetes_databricks_lakehouse_architecture_iac_ai.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: Databricks Enterprise Reference Architecture: Control vs. Compute Planes, Unity Catalog, Terraform, DABs and Mosaic AI"><img class="nb-bp-card__img" src="/images/nubenetes_databricks_lakehouse_architecture_iac_ai.svg" alt="Databricks Enterprise Reference Architecture: Control vs. Compute Planes, Unity Catalog, Terraform, DABs and Mosaic AI" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Databricks · Unity Catalog · Delta UniForm · 2-Stage Terraform · DABs · AKS/EKS OIDC · Mosaic AI &amp; MLflow 3</span>
+</div>
+<h3 class="nb-bp-card__title">Databricks Enterprise Reference Architecture: Control vs. Compute Planes, Unity Catalog, Terraform, DABs and Mosaic AI</h3>
+<p class="nb-bp-card__summary">Databricks runs its managed Control Plane (UI, Unity Catalog, Lakeflow, AI Gateway) while keeping your raw storage and optional Classic Compute inside your AWS VPC, Azure VNet (first-party Azure Databricks), or GCP VPC — plus instant-start Serverless SQL &amp;...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/databricks/#architectural-blueprint-databricks-enterprise-reference-architecture-control-vs-compute-planes-unity-catalog-terraform-dabs-and-mosaic-ai">📖 Deep Dive</a>
+<a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_databricks_lakehouse_architecture_iac_ai.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="6" data-tags="Azure|Kubernetes &amp; CNCF|Platform &amp; IaC|Kubernetes &amp; SRE|AI &amp; MLOps|Security &amp; Governance" data-svgs="/images/nubenetes_snowflake_architecture_spcs_iac_cortex.svg" data-bp-title="Snowflake AI Data Cloud Reference Architecture: 3-Layer Warehouses, Iceberg, SPCS Managed Kubernetes and Cortex AI" data-deep-url="/snowflake/#architectural-blueprint-snowflake-enterprise-reference-architecture-shared-data-warehouses-iceberg-snowpark-container-services-terraform-and-cortex-ai" data-search="Snowflake AI Data Cloud Reference Architecture: 3-Layer Warehouses, Iceberg, SPCS Managed Kubernetes and Cortex AI Snowflake · Virtual Warehouses · Iceberg &amp; Polaris · SPCS (Managed K8s) · Cortex AI &amp; MCP · Terraform &amp; snow CLI Snowflake decouples centralized storage (native micro-partitions or open Apache Iceberg + Apache Polaris) from elastic T-shirt Virtual Warehouses (XS–6XL) and Cloud Services / Horizon Catalog — and adds Snowpark Container Services (SPCS) to run OCI Docker... APIs, Messaging, Streaming and Enterprise Integration Azure Kubernetes &amp; CNCF Platform &amp; IaC Kubernetes &amp; SRE AI &amp; MLOps Security &amp; Governance">
+<a class="nb-bp-card__visual" href="/images/nubenetes_snowflake_architecture_spcs_iac_cortex.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: Snowflake AI Data Cloud Reference Architecture: 3-Layer Warehouses, Iceberg, SPCS Managed Kubernetes and Cortex AI"><img class="nb-bp-card__img" src="/images/nubenetes_snowflake_architecture_spcs_iac_cortex.svg" alt="Snowflake AI Data Cloud Reference Architecture: 3-Layer Warehouses, Iceberg, SPCS Managed Kubernetes and Cortex AI" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Snowflake · Virtual Warehouses · Iceberg &amp; Polaris · SPCS (Managed K8s) · Cortex AI &amp; MCP · Terraform &amp; snow CLI</span>
+</div>
+<h3 class="nb-bp-card__title">Snowflake AI Data Cloud Reference Architecture: 3-Layer Warehouses, Iceberg, SPCS Managed Kubernetes and Cortex AI</h3>
+<p class="nb-bp-card__summary">Snowflake decouples centralized storage (native micro-partitions or open Apache Iceberg + Apache Polaris) from elastic T-shirt Virtual Warehouses (XS–6XL) and Cloud Services / Horizon Catalog — and adds Snowpark Container Services (SPCS) to run OCI Docker...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/snowflake/#architectural-blueprint-snowflake-enterprise-reference-architecture-shared-data-warehouses-iceberg-snowpark-container-services-terraform-and-cortex-ai">📖 Deep Dive</a>
+<a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_snowflake_architecture_spcs_iac_cortex.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
 </div>
 </div>
 </article>

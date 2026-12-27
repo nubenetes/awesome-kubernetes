@@ -270,7 +270,7 @@ description: "Top YAML resources for 2026, AI-ranked: Polaris, KubeLinter and mo
   - **(2023)** [ruudvanasseldonk.com: The yaml document from hell](https://ruuda.nl/2023/the-yaml-document-from-hell)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An analysis detailing edge cases, confusing specifications, and common syntactical pitfalls inherent to the YAML standard. It highlights issues such as Norway country-code confusion (`NO` parsed as boolean `false`), string coercion, and massive object graph vulnerabilities, promoting defensive configuration practices.
 
 ---
-💡 **Explore Related:** [Databases](./databases.md) | [NoSQL](./nosql.md) | [Message Queue](./message-queue.md)
+💡 **Explore Related:** [Cloud Data Platforms & Open Lakehouse](./lakehouse-data-platforms.md) | [Databricks & Lakehouse Platform](./databricks.md) | [Snowflake AI Data Cloud](./snowflake.md)
 
 🔗 **See Also:** [Kubernetes Tools](./kubernetes-tools.md) | [AI Agents & MCP](./ai-agents-mcp.md)
 
