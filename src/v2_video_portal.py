@@ -87,12 +87,13 @@ PLAYLIST_DATES = {
 def to_embed_url(url):
     if not url:
         return ""
+    url = html.unescape(str(url).strip())
     # If playlist
-    if "playlist?list=" in url:
+    if "playlist?list=" in url or "/embed/videoseries" in url:
         match = re.search(r"[?&]list=([^&#]+)", url)
         if match:
             return f"https://www.youtube-nocookie.com/embed/videoseries?list={match.group(1)}"
-        return url
+        return url.replace("https://www.youtube.com/embed/", "https://www.youtube-nocookie.com/embed/")
     
     video_id = None
     if "youtu.be/" in url:
@@ -141,7 +142,8 @@ def to_embed_url(url):
 def extract_playlist_id(url):
     if not url:
         return None
-    m = re.search(r"[?&]list=([^&#]+)", url)
+    u = html.unescape(str(url).strip())
+    m = re.search(r"[?&]list=([^&#]+)", u)
     return m.group(1) if m else None
 
 def extract_youtube_id(url):
@@ -167,6 +169,422 @@ def extract_youtube_id(url):
         if match:
             video_id = match.group(1)
     return video_id
+
+
+def normalize_watch_url(
+    raw_url: str,
+    video_id: str | None = None,
+    plist_id: str | None = None,
+    is_short: bool = False,
+) -> str:
+    """Return a clean canonical YouTube watch/shorts/playlist URL without /embed/ or double-escaped entities."""
+    u = html.unescape(str(raw_url or "").strip())
+    if plist_id and not video_id:
+        return f"https://www.youtube.com/playlist?list={plist_id}"
+    if video_id:
+        if is_short or "/shorts/" in u.lower():
+            return f"https://www.youtube.com/shorts/{video_id}"
+        from urllib.parse import parse_qs, urlencode, urlsplit
+        keep_params = []
+        try:
+            qs = parse_qs(urlsplit(u).query, keep_blank_values=False)
+            for key in ("list", "clip", "clipt", "t", "start"):
+                vals = qs.get(key)
+                if vals and vals[0]:
+                    out_k = "t" if key == "start" else key
+                    keep_params.append((out_k, vals[0]))
+        except Exception as e:
+            log_event(f"[WARN] normalize_watch_url query parse: {str(e)[:80]}")
+        query = urlencode([("v", video_id), *keep_params])
+        return f"https://www.youtube.com/watch?{query}"
+    return u
+
+
+HUB_PLAYLIST_SUPPLEMENT: list[dict] = [
+    {
+        "raw_url": "https://www.youtube.com/playlist?list=PLYLndwQDYq9I",
+        "title": "Nubenetes Forward Deployed Engineering (FDE): Multi-Cloud, Kubernetes & AI Agents",
+        "category": "AI and Future Operations",
+        "technology": "AI Engineering and Career Architecture",
+        "summary": (
+            "32-part progressive masterclass (10 Long Deep Dives + 2 Deep Dive Podcasts EN/ES + 20 Technical Shorts) "
+            "companion to Blueprint #82 — Forward Deployed Engineering (FDE): Palantir (~2009) origins to 2026 AI labs, "
+            "4-stage embedded-to-upstream loop, MCP + SKILL.md + Context Engineering + 12-Factor Agents, hyperscaler "
+            "and Kubernetes deep dives across Azure/AKS, AWS/EKS, GCP/GKE, and Red Hat OpenShift 5.x, zero-trust "
+            "identity, Promptfoo evals, Arize Phoenix, OpenTelemetry GenAI, GitOps IaC handover, and EUR FinOps."
+        ),
+        "video_order": 3,
+        "year": "2026",
+        "company": "Nubenetes",
+        "source_provenance": "Official @nubenetes YouTube Channel",
+        "is_nubenetes": True,
+        "stars": 5,
+    },
+    {
+        "raw_url": "https://www.youtube.com/playlist?list=PLdo13p7J73n4",
+        "title": "Nubenetes AI Software Factories: GitHub, Azure DevOps, FinOps & Air-Gapped",
+        "category": "AI and Future Operations",
+        "technology": "AI Engineering and Career Architecture",
+        "summary": (
+            "25-part architectural masterclass (8 deep dives + 1 Deep Dive Podcast + 16 Technical Shorts) "
+            "covering the 5-level maturity ladder to Lights-Off Dark Factories, Post-Scrum SWE/DevOps/SRE/IaC loops, "
+            "GitHub Actions and Copilot Coding Agent, Azure DevOps Pipelines + Microsoft Foundry/AKS, GitLab Duo, "
+            "AWS AI-DLC, OpenGitOps/Argo CD, Promptfoo/Langfuse evals, gVisor/OIDC Zero-Trust security, air-gapped "
+            "sovereign vLLM topologies, and Euro FinOps."
+        ),
+        "video_order": 5,
+        "year": "2026",
+        "company": "Nubenetes",
+        "source_provenance": "Official @nubenetes YouTube Channel",
+        "is_nubenetes": True,
+        "stars": 5,
+    },
+    {
+        "raw_url": "https://www.youtube.com/playlist?list=PLUtwsPnFtFfU",
+        "title": "AI Builder Essentials",
+        "category": "AI and Future Operations",
+        "technology": "AI Engineering and Career Architecture",
+        "summary": (
+            "Official Google Cloud Tech studio-produced 2026 engineering series (21 videos) covering security skills "
+            "for AI agents from Google security engineers, agentic system design, custom evaluations, and AI harness "
+            "architecture."
+        ),
+        "video_order": 12,
+        "year": "2026",
+        "company": "Google Cloud Tech",
+        "source_provenance": "Official Google Cloud Tech Channel",
+        "is_nubenetes": False,
+        "stars": 5,
+    },
+    {
+        "raw_url": "https://www.youtube.com/playlist?list=PLehXSATXjcQHdGTNwl0f_JZqQT_tkA0ca",
+        "title": "Learn Kubernetes and EKS",
+        "category": "Cloud Native",
+        "technology": "Amazon EKS and Kubernetes on AWS",
+        "summary": (
+            "Structured 15-episode AWS DevRel lightboard ramp hosted by Sai Vennam: containers, Pods and Deployments, "
+            "EKS Auto Mode, Karpenter, Pod Identity vs. IRSA, Kro, GitOps, Terraform Blueprints, Crossplane, ACK, and ROSA."
+        ),
+        "video_order": 15,
+        "year": "2025",
+        "company": "AWS",
+        "source_provenance": "Official AWS Containers from the Couch",
+        "is_nubenetes": False,
+        "stars": 5,
+    },
+    {
+        "raw_url": "https://www.youtube.com/playlist?list=PL2yQDdvlhXf9A21fHF45j_sciYhGuuWXb",
+        "title": "AWS re:Invent 2024 - Kubernetes",
+        "category": "Cloud Native",
+        "technology": "Amazon EKS and Kubernetes on AWS",
+        "summary": (
+            "13 official AWS re:Invent 2024 stage sessions dedicated 100% to Amazon EKS: Future of Kubernetes on AWS "
+            "(KUB201), EKS Auto Mode (KUB204), Karpenter (KUB312), Networking (KUB406), Security (KUB315), "
+            "Observability (KUB323), and Hybrid Nodes."
+        ),
+        "video_order": 16,
+        "year": "2025",
+        "company": "AWS Events",
+        "source_provenance": "Official AWS Events Channel",
+        "is_nubenetes": False,
+        "stars": 5,
+    },
+    {
+        "raw_url": "https://www.youtube.com/playlist?list=PLehXSATXjcQF7HOXqizHlrT8D9y0fY3V1",
+        "title": "EKS/Kubernetes — Rolling Live Demos",
+        "category": "Cloud Native",
+        "technology": "Amazon EKS and Kubernetes on AWS",
+        "summary": (
+            "Ongoing AWS Containers from the Couch live demo stream (182 videos, active through Feb 2026) covering "
+            "EKS Capabilities (ACK + Argo CD), EKS MCP Server + Kiro, Amazon FSx, and GenAI/GPU workloads on Kubernetes."
+        ),
+        "video_order": 17,
+        "year": "2026",
+        "company": "AWS",
+        "source_provenance": "Official AWS Containers from the Couch",
+        "is_nubenetes": False,
+        "stars": 4,
+    },
+    {
+        "raw_url": "https://www.youtube.com/playlist?list=PLBgogxgQVM9tEGqcLF7DL_Q0sst5RvPLn",
+        "title": "Google Cloud Security Showcase",
+        "category": "Cloud Native",
+        "technology": "Google Kubernetes Engine GKE on Google Cloud",
+        "summary": (
+            "79 official Google Cloud security and cluster hardening videos (active through Jun 2026), including "
+            "Kubernetes security with CIS GKE Benchmark, VPC Service Controls, and Privileged Access Management."
+        ),
+        "video_order": 15,
+        "year": "2026",
+        "company": "Google Cloud",
+        "source_provenance": "Official Google Cloud Channel",
+        "is_nubenetes": False,
+        "stars": 5,
+    },
+    {
+        "raw_url": "https://www.youtube.com/playlist?list=PLIivdWyY5sqJ6sJ1CtBPjczMOae4TFQk3",
+        "title": "Container Bytes — Monthly GKE Updates",
+        "category": "Cloud Native",
+        "technology": "Google Kubernetes Engine GKE on Google Cloud",
+        "summary": (
+            "19 short monthly Google Cloud Tech release recaps (This Month in GKE, Autopilot Compute Platform, "
+            "GKE Inference Reference Architecture, and GenAI workloads on GKE)."
+        ),
+        "video_order": 16,
+        "year": "2025",
+        "company": "Google Cloud Tech",
+        "source_provenance": "Official Google Cloud Tech Channel",
+        "is_nubenetes": False,
+        "stars": 4,
+    },
+]
+
+
+DIMENSION_CHAPTER_ORDER: dict[str, list[str]] = {
+    "ai-agents.md": [
+        "AI Engineering and Career Architecture",
+        "Model Context Protocol and Agentic Security",
+        "AI SRE and Autonomous Cloud Operations",
+        "Microsoft Foundry and Azure AI Gateway",
+        "RAG Open Knowledge Format and Graph Architectures",
+        "Agentic AI FinOps and Cost Engineering",
+        "Enterprise AI Platforms and Kubernetes MLOps",
+        "Applied Clinical and Healthcare AI",
+        "LLM Foundations Browser AI and Developer Workflows",
+    ],
+    "devops-iac.md": [
+        "Terraform Azure Verified Modules and Azure DevOps",
+        "Cloud Architecture Landing Zones and Local Emulators",
+        "OpenTelemetry and eBPF Observability",
+        "Grafana Prometheus SLOs and Monitoring Platforms",
+        "GitOps Argo CD and CI CD Pipelines",
+        "Zero-Trust IAM Entra ID and Compliance",
+        "Software Supply Chain SBOM and DevSecOps",
+        "FinOps and Cloud Cost Governance",
+        "Platform Engineering Backstage and SRE",
+    ],
+    "cloud-native.md": [
+        "Azure Kubernetes Service AKS for IT Admins",
+        "Amazon EKS and Kubernetes on AWS",
+        "Google Kubernetes Engine GKE on Google Cloud",
+        "Enterprise Kubernetes Migration and Autoscaling",
+        "Azure Containers AKS ACA and ARO HCP",
+        "Red Hat OpenShift and Virtualization",
+        "Bare-Metal GPU Clouds and NVIDIA NVKE",
+        "Service Mesh Istio Ambient and Gateway API",
+        "Apache Kafka 4 x and Event Streaming",
+        "Containers Serverless Web Platform and Systems",
+    ],
+    "fundamentals.md": [
+        "Tech Career and Industry",
+        "Bilingual Cloud Native Podcasts",
+        "Cloud Native Foundations and Tutorials",
+        "Engineering Documentaries and Open Source History",
+        "Engineering Leadership and Global Teams",
+        "Kubernetes Contributor Onboarding and CNCF",
+    ],
+}
+
+
+def normalize_dimension_chapter(filename: str, v: dict) -> str:
+    """Consolidate fragmented technology labels into crisp ordered chapters per Learning Dimension."""
+    raw_tech = clean_header(v.get("technology", "Cloud Native")) or "Cloud Native"
+    title = str(v.get("title") or "")
+    summary = str(v.get("summary") or "")
+    tech_low = raw_tech.lower()
+    head_low = f"{raw_tech} {title}".lower()
+    plist_id = extract_playlist_id(v.get("url", "")) or extract_playlist_id(v.get("raw_url", "")) or ""
+
+    if filename == "ai-agents.md":
+        if plist_id in {"PLelL9hvj6Tfo", "PLYLndwQDYq9I", "PLdo13p7J73n4", "PLaeTtfcGN1dw", "PLUtwsPnFtFfU"}:
+            return "AI Engineering and Career Architecture"
+        if any(k in head_low for k in ("career", "forward deployed", "software factor", "48-concept", "swe vs", "ai engineering")):
+            return "AI Engineering and Career Architecture"
+        if any(k in head_low for k in ("medical", "clinical", "imagen médica", "healthcare", "radiology")):
+            return "Applied Clinical and Healthcare AI"
+        if any(k in head_low for k in ("finops", "cost", "pricing", "tco", "token budget")) and not ("gateway" in tech_low and "finops" not in tech_low):
+            return "Agentic AI FinOps and Cost Engineering"
+        if any(k in head_low for k in ("rag", "okf", "open knowledge", "graphrag", "lightrag", "graph architecture", "karpathy", "pageindex", "mem0", "graphiti")):
+            return "RAG Open Knowledge Format and Graph Architectures"
+        if any(k in head_low for k in ("skillevaluator", "ghostjacking", "mcp sre", "agent security", "skill evaluator")):
+            return "Model Context Protocol and Agentic Security"
+        if any(k in head_low for k in ("sre agent", "ops agent", "gemini cloud assist", "ai sre", "agentic operations", "self-healing", "incident response", "observability")):
+            return "AI SRE and Autonomous Cloud Operations"
+        if any(k in head_low for k in ("foundry", "ai gateway", "aigateway")):
+            return "Microsoft Foundry and Azure AI Gateway"
+        if any(k in head_low for k in ("mcp", "model context protocol")):
+            return "Model Context Protocol and Agentic Security"
+        if any(k in head_low for k in ("claude code", "copilot", "built-in ai", "webgpu", "web standards", "stanford", "neural network", "llm", "reasoning", "langchain", "langgraph", "genkit", "android", "mobile", "post-training")):
+            return "LLM Foundations Browser AI and Developer Workflows"
+        return "Enterprise AI Platforms and Kubernetes MLOps"
+
+    if filename == "devops-iac.md":
+        if any(k in head_low for k in ("supply chain", "sbom", "cosign", "sigstore", "nvkr", "spiffe", "spire", "confidential container", "devsecops")):
+            return "Software Supply Chain SBOM and DevSecOps"
+        if any(k in head_low for k in ("entra", "zero-trust", "zero trust", "oidc", "oauth", "keycloak", "rhbk", "worm", "verifactu", "webauthn", "passkey", "iam", "rego")):
+            return "Zero-Trust IAM Entra ID and Compliance"
+        if any(k in head_low for k in ("aws emulator", "naming tool", "landing zone", "caf ", "alz ", "private link", "bastion", "hashicorp stack", "netbox")):
+            return "Cloud Architecture Landing Zones and Local Emulators"
+        if any(k in head_low for k in ("grafana", "prometheus", "alloy", "datadog", "slo", "sli", "p99", "monitoring platform", "dynatrace")):
+            return "Grafana Prometheus SLOs and Monitoring Platforms"
+        if any(k in head_low for k in ("opentelemetry", "otel", "ebpf", "obi")):
+            return "OpenTelemetry and eBPF Observability"
+        if any(k in head_low for k in ("finops", "cost", "rightsizing", "opencost", "kubecost", "ahub", "hybrid iaas")):
+            return "FinOps and Cloud Cost Governance"
+        if any(k in head_low for k in ("gitops", "argo", "jenkins", "github actions", "azure devops", "bitbucket", "ci/cd", "cicd", "tibco", "bwce")) and "terraform" not in tech_low:
+            return "GitOps Argo CD and CI CD Pipelines"
+        if any(k in head_low for k in ("terraform", "avm", "bicep", "azapi", "azurerm", "iac", "infrastructure as code")):
+            return "Terraform Azure Verified Modules and Azure DevOps"
+        if any(k in head_low for k in ("backstage", "platform engineering", "sre", "jevops", "decision architecture", "observability")):
+            return "Platform Engineering Backstage and SRE"
+        return "Terraform Azure Verified Modules and Azure DevOps"
+
+    if filename == "cloud-native.md":
+        if plist_id == "PLfdgU1_-HAx8" or raw_tech == "Azure Kubernetes Service AKS for IT Admins":
+            return "Azure Kubernetes Service AKS for IT Admins"
+        if plist_id in {"PL2yQDdvlhXf-Gzj7psv0r9d1u9_yYAGus", "PLehXSATXjcQHdGTNwl0f_JZqQT_tkA0ca", "PL2yQDdvlhXf9A21fHF45j_sciYhGuuWXb", "PLehXSATXjcQF7HOXqizHlrT8D9y0fY3V1"} or raw_tech == "Amazon EKS and Kubernetes on AWS":
+            return "Amazon EKS and Kubernetes on AWS"
+        if plist_id in {"PLIivdWyY5sqLZY4WH03ns4Pt2B8VzE1fq", "PLBgogxgQVM9tEGqcLF7DL_Q0sst5RvPLn", "PLIivdWyY5sqJ6sJ1CtBPjczMOae4TFQk3"} or raw_tech == "Google Kubernetes Engine GKE on Google Cloud":
+            return "Google Kubernetes Engine GKE on Google Cloud"
+        if any(k in head_low for k in ("nvke", "dsx os", "bare-metal gpu", "bare metal gpu")):
+            return "Bare-Metal GPU Clouds and NVIDIA NVKE"
+        if any(k in head_low for k in ("kafka", "kraft", "strimzi", "debezium", "pulsar", "rabbitmq", "nats", "event broker", "event streaming")):
+            return "Apache Kafka 4 x and Event Streaming"
+        if any(k in head_low for k in ("istio", "ambient", "service mesh", "gateway api", "traefik", "ebpf and service mesh", "ingress")):
+            return "Service Mesh Istio Ambient and Gateway API"
+        if any(k in head_low for k in ("aro ", "hcp", "hosted control plane", "container apps", "aca ", "aci ", "azure container", "azure naming", "azure verified", "azure architecture", "azure caf", "sql server iaas")):
+            return "Azure Containers AKS ACA and ARO HCP"
+        if any(k in head_low for k in ("openshift", "ocp", "telco edge", "portworx")):
+            return "Red Hat OpenShift and Virtualization"
+        if any(k in head_low for k in ("aws cli", "aws emulator", "rails", "hotwire", "rust", "git ", "vs code", "web performance", "modern web", "webauthn", "modular monolith", "distributed systems", "knative", "serverless container", "docker", "postgresql")):
+            return "Containers Serverless Web Platform and Systems"
+        if any(k in head_low for k in ("kubernetes", "k8s", "gke", "eks", "aks", "autoscal", "karpenter", "keda", "vm", "multi-distro", "cilium", "platform engineering")):
+            return "Enterprise Kubernetes Migration and Autoscaling"
+        if "podcast" in summary.lower():
+            return "Enterprise Kubernetes Migration and Autoscaling"
+        return "Containers Serverless Web Platform and Systems"
+
+    if filename == "fundamentals.md":
+        if "tech career" in tech_low or "manfred" in head_low:
+            return "Tech Career and Industry"
+        if plist_id in {"PLBMAtCXWYfZA", "PLB-3xSV3dAoU"} or "podcast" in head_low:
+            return "Bilingual Cloud Native Podcasts"
+        if "contributor orientation" in head_low:
+            return "Kubernetes Contributor Onboarding and CNCF"
+        if "documentary" in head_low:
+            return "Engineering Documentaries and Open Source History"
+        if any(k in head_low for k in ("employer of record", "eor", "leadership", "global teams", "native teams")):
+            return "Engineering Leadership and Global Teams"
+        return "Cloud Native Foundations and Tutorials"
+
+    return raw_tech
+
+
+def compute_video_tags_and_hub(
+    v: dict,
+    prov_key: str,
+    fmt_key: str,
+    is_sp: bool,
+) -> tuple[list[tuple[str, str]], tuple[str, str]]:
+    """Return deterministic (facet_key, display_label) tags and closest V2 category hub link."""
+    tags: list[tuple[str, str]] = []
+    seen_keys: set[str] = set()
+
+    def _add(key: str, label: str) -> None:
+        if key not in seen_keys:
+            seen_keys.add(key)
+            tags.append((key, label))
+
+    if prov_key == "nubenetes":
+        _add("NUBENETES", "@NUBENETES")
+    elif prov_key == "vendor":
+        _add("VENDOR", "OFFICIAL VENDOR")
+    else:
+        _add("EXTERNAL", "COMMUNITY")
+
+    fmt_labels = {
+        "playlist": ("PLAYLIST", "PLAYLIST"),
+        "podcast": ("PODCAST", "PODCAST"),
+        "short": ("SHORT", "SHORT"),
+        "deep-dive": ("DEEP-DIVE", "DEEP DIVE"),
+    }
+    fk, fl = fmt_labels.get(fmt_key, ("DEEP-DIVE", "DEEP DIVE"))
+    _add(fk, fl)
+
+    haystack = f"{v.get('title') or ''} {v.get('technology') or ''} {v.get('category') or ''} {v.get('summary') or ''}".lower()
+    domain_rules = [
+        ("AZURE", "AZURE", r"\b(azure|aks|avm|bicep|entra|foundry|aro)\b"),
+        ("AWS", "AWS", r"\b(aws|eks|fargate|bedrock|karpenter|cloudformation)\b"),
+        ("GCP", "GCP", r"\b(gcp|google cloud|gke|vertex ai|cloud run|gemini cloud assist)\b"),
+        ("OPENSHIFT", "OPENSHIFT", r"\b(openshift|aro|ocp|hypershift|red hat|rhbk|ossm)\b"),
+        ("KUBERNETES", "KUBERNETES", r"\b(kubernetes|k8s|aks|eks|gke|helm|kubectl|kubecon|cncf|k3s|talos|rke2|nvke)\b"),
+        ("AI-MCP", "AI & MCP", r"\b(mcp|model context protocol|agentic|ai agent|ai agents|sre agent|ops agent|llm|vllm|copilot|claude code|mlops|foundry|genai)\b"),
+        ("RAG-OKF", "RAG & OKF", r"\b(rag|okf|open knowledge format|graphrag|lightrag|pageindex|cag|mem0|graphiti|letta)\b"),
+        ("TERRAFORM-IAC", "TERRAFORM & IAC", r"\b(terraform|opentofu|bicep|avm|pulumi|crossplane|ansible|iac|infrastructure as code|azapi)\b"),
+        ("GITOPS-CICD", "GITOPS & CI/CD", r"\b(gitops|argocd|argo cd|flux|jenkins|github actions|tekton|ci/cd|cicd|bitbucket pipelines)\b"),
+        ("EBPF-OTEL", "EBPF & OTEL", r"\b(ebpf|opentelemetry|otel|obi|cilium|grafana|alloy|prometheus|observability|datadog|slo|sli)\b"),
+        ("FINOPS", "FINOPS", r"\b(finops|kubecost|opencost|tco|rightsizing|cost optimization|pricing)\b"),
+        ("SECURITY", "SECURITY & IAM", r"\b(zero-trust|zero trust|oidc|oauth2|entra id|keycloak|sbom|cosign|sigstore|spiffe|spire|devsecops|kyverno|opa|rego|worm|passkeys|webauthn|confidential containers)\b"),
+        ("KAFKA-DATA", "KAFKA & DATA", r"\b(kafka|kraft|strimzi|debezium|pulsar|rabbitmq|nats|event streaming|postgresql)\b"),
+        ("SOVEREIGN-EU", "SOVEREIGN-EU", r"\b(sovereign|air-gapped|ens alto|eu ai act|verifactu|spain central|secnumcloud)\b"),
+    ]
+    added_domain = 0
+    for key, label, pat in domain_rules:
+        if re.search(pat, haystack):
+            _add(key, label)
+            added_domain += 1
+            if added_domain >= 4:
+                break
+
+    if is_sp:
+        _add("SPANISH", "SPANISH CONTENT")
+
+    # Closest companion V2 category hub
+    hub = ("/kubernetes/", "Kubernetes Hub")
+    if "RAG-OKF" in seen_keys:
+        hub = ("/ai-rag-okf/", "RAG & OKF Hub")
+    elif "forward deployed" in haystack:
+        hub = ("/forward-deployed-engineering/", "FDE Hub")
+    elif "software factor" in haystack:
+        hub = ("/project-management-methodology/", "Delivery Hub")
+    elif "foundry" in haystack or "enterprise ai platform" in haystack:
+        hub = ("/enterprise-ai-platforms/", "Enterprise AI Hub")
+    elif "sre agent" in haystack or "ops agent" in haystack or "gemini cloud assist" in haystack:
+        hub = ("/monitoring/", "Observability Hub")
+    elif "AI-MCP" in seen_keys and any(w in haystack for w in ("mcp", "agent", "copilot", "claude")):
+        hub = ("/ai-agents-mcp/", "AI Agents & MCP Hub")
+    elif "AI-MCP" in seen_keys:
+        hub = ("/ai-engineering/", "AI Engineering Hub")
+    elif "TERRAFORM-IAC" in seen_keys:
+        hub = ("/terraform/", "Terraform Hub")
+    elif "jenkins" in haystack:
+        hub = ("/jenkins/", "Jenkins Hub")
+    elif "GITOPS-CICD" in seen_keys:
+        hub = ("/gitops/", "GitOps Hub")
+    elif "EBPF-OTEL" in seen_keys:
+        hub = ("/monitoring/", "Observability Hub")
+    elif "FINOPS" in seen_keys:
+        hub = ("/finops/", "FinOps Hub")
+    elif "SECURITY" in seen_keys and "KUBERNETES" in seen_keys:
+        hub = ("/kubernetes-security/", "K8s Security Hub")
+    elif "SECURITY" in seen_keys:
+        hub = ("/securityascode/", "Security as Code Hub")
+    elif "KAFKA-DATA" in seen_keys:
+        hub = ("/message-queue/", "Messaging & Kafka Hub")
+    elif "istio" in haystack or "service mesh" in haystack or "gateway api" in haystack:
+        hub = ("/istio/", "Service Mesh Hub")
+    elif "OPENSHIFT" in seen_keys:
+        hub = ("/ocp5/", "OpenShift 5 Hub")
+    elif "AZURE" in seen_keys:
+        hub = ("/azure/", "Azure Hub")
+    elif "AWS" in seen_keys:
+        hub = ("/aws/", "AWS Hub")
+    elif "GCP" in seen_keys:
+        hub = ("/GoogleCloudPlatform/", "Google Cloud Hub")
+    elif "devops" in haystack or "leadership" in haystack or "career" in haystack:
+        hub = ("/devops/", "DevOps Hub")
+
+    return tags, hub
 
 def get_target_file(category, technology):
     cat_lower = category.lower()
@@ -1917,6 +2335,42 @@ def generate_v2_videos():
         print("No featured videos found in inventory.")
         return
 
+    # Supplement missing /videos/ hub playlists so all 76 tracks exist in Learning Dimensions
+    # without mutating data/inventory.yaml.
+    existing_plist_ids = set()
+    for fv in featured_videos:
+        pid = extract_playlist_id(fv["url"]) or extract_playlist_id(fv["raw_url"])
+        if pid:
+            existing_plist_ids.add(pid)
+    for sup in HUB_PLAYLIST_SUPPLEMENT:
+        sup_pid = extract_playlist_id(sup["raw_url"])
+        if sup_pid and sup_pid in existing_plist_ids:
+            continue
+        featured_videos.append({
+            "url": to_embed_url(sup["raw_url"]),
+            "raw_url": sup["raw_url"],
+            "title": sup["title"],
+            "category": sup["category"],
+            "technology": sup["technology"],
+            "summary": sup["summary"],
+            "video_order": sup.get("video_order", 20),
+            "year": sup.get("year", "2026"),
+            "highlight_on_index": False,
+            "discovered_at": "",
+            "stars": sup.get("stars", 5),
+            "language": sup.get("language", "English"),
+            "company": sup.get("company", ""),
+            "source_provenance": sup.get("source_provenance", ""),
+            "is_nubenetes": bool(sup.get("is_nubenetes")),
+            "thumb_video_id": sup.get("thumb_video_id", ""),
+            "yt_duration": "",
+            "is_short": False,
+            "is_podcast": False,
+            "podcast_playlist_id": "",
+        })
+        if sup_pid:
+            existing_plist_ids.add(sup_pid)
+
     # Delete old videos.md if it exists
     old_videos_file = "v2-docs/videos.md"
     if os.path.exists(old_videos_file):
@@ -1925,54 +2379,151 @@ def generate_v2_videos():
 
     os.makedirs(VIDEOS_DIR, exist_ok=True)
 
-    # Group videos by target file
-    themed_videos = {}
+    # Group videos by target Learning Dimension file and track playlist -> dimension mapping
+    dim_meta = [
+        ("ai-agents.md", "ai-agents", "AI Agents and MCP", "AI Agents & MCP", "🤖", "purple", "Agentic architectures, AI SRE & autonomous ops, GraphRAG, and MCP security."),
+        ("devops-iac.md", "devops-iac", "DevOps, IaC, and SRE", "DevOps, IaC & SRE", "🛠️", "cyan", "Terraform & Bicep IaC, GitOps CI/CD, supply chain security, FinOps, and eBPF observability."),
+        ("cloud-native.md", "cloud-native", "Cloud Native Core", "Cloud Native Core", "☁️", "teal", "AKS, EKS, GKE, OpenShift 5, bare-metal GPU clouds, Service Mesh, and Kafka 4.x."),
+        ("fundamentals.md", "fundamentals", "Fundamentals", "Fundamentals", "🏁", "pink", "Bilingual podcasts, tech career strategy, cloud-native foundations, and leadership."),
+    ]
+    themed_videos: dict[str, dict] = {}
+    playlist_to_dim: dict[str, tuple[str, str]] = {}
     for v in featured_videos:
         filename, title = get_target_file(v["category"], v["technology"])
         if filename not in themed_videos:
             themed_videos[filename] = {"title": title, "videos": []}
         themed_videos[filename]["videos"].append(v)
+        vid = extract_youtube_id(v["url"])
+        pid = extract_playlist_id(v["url"]) if not vid else None
+        if pid and pid not in playlist_to_dim:
+            dim_slug = filename[:-3] if filename.endswith(".md") else filename
+            dim_short = next((dm[3] for dm in dim_meta if dm[0] == filename), title)
+            playlist_to_dim[pid] = (dim_slug, dim_short)
+
+    # Pre-compute stats and normalized chapters per dimension for cross-dimension nav & cards
+    dim_stats: dict[str, dict] = {}
+    dim_chapters: dict[str, dict[str, list[dict]]] = {}
+    for filename, theme_info in themed_videos.items():
+        st = {
+            "total": len(theme_info["videos"]),
+            "nubenetes": 0,
+            "vendor": 0,
+            "community": 0,
+            "playlist": 0,
+            "podcast": 0,
+            "deep-dive": 0,
+            "short": 0,
+            "spanish": 0,
+            "chapters": [],
+        }
+        grouped: dict[str, list[dict]] = {}
+        for v in theme_info["videos"]:
+            raw_sum = str(v.get("summary") or "")
+            is_sp = is_spanish(v["title"], raw_sum, v.get("language", ""))
+            video_id = extract_youtube_id(v["url"])
+            plist_id = extract_playlist_id(v["url"]) if not video_id else None
+            prov_key, _ = classify_video_provenance(v["raw_url"], v)
+            if not video_id and plist_id:
+                fmt_key = "playlist"
+            elif is_podcast_video(v["raw_url"], v):
+                fmt_key = "podcast"
+            elif is_short_video(v["raw_url"], v):
+                fmt_key = "short"
+            else:
+                fmt_key = "deep-dive"
+            st[prov_key] = st.get(prov_key, 0) + 1
+            st[fmt_key] = st.get(fmt_key, 0) + 1
+            if is_sp:
+                st["spanish"] += 1
+            chapter = normalize_dimension_chapter(filename, v)
+            grouped.setdefault(chapter, []).append(v)
+
+        # Canonical chapter ordering preserving required first H2s
+        preferred = DIMENSION_CHAPTER_ORDER.get(filename, [])
+        ordered_chapters = sorted(
+            grouped.keys(),
+            key=lambda ch: (preferred.index(ch) if ch in preferred else 999, ch),
+        )
+        fmt_rank = {"playlist": 0, "podcast": 1, "deep-dive": 2, "short": 3}
+        for ch in ordered_chapters:
+            grouped[ch].sort(
+                key=lambda x: (
+                    0 if x.get("highlight_on_index") else 1,
+                    fmt_rank.get(
+                        "playlist" if (not extract_youtube_id(x["url"]) and extract_playlist_id(x["url"]))
+                        else ("podcast" if is_podcast_video(x["raw_url"], x)
+                              else ("short" if is_short_video(x["raw_url"], x) else "deep-dive")),
+                        2,
+                    ),
+                    x.get("video_order", 999),
+                    -_parse_year_int(x.get("year")),
+                    -_parse_discovered_ts(x.get("discovered_at")),
+                    -(_duration_to_seconds(_format_video_duration(x))),
+                    -(x.get("stars") or 0),
+                    x.get("url", ""),
+                )
+            )
+        st["chapters"] = ordered_chapters
+        st["chapter_counts"] = [(ch, len(grouped[ch])) for ch in ordered_chapters]
+        dim_stats[filename] = st
+        dim_chapters[filename] = grouped
 
     # Generate each themed MD file
     for filename, theme_info in themed_videos.items():
         theme_title = theme_info["title"]
         videos = theme_info["videos"]
-        videos.sort(
-            key=lambda x: (
-                0 if x.get("highlight_on_index") else 1,
-                x.get("video_order", 999),
-                -_parse_year_int(x.get("year")),
-                -_parse_discovered_ts(x.get("discovered_at")),
-                -(x.get("stars") or 0),
-                x.get("url", ""),
+        cur_st = dim_stats[filename]
+
+        # Build cross-dimension navigation tabs & clickable intelligence stats bar
+        nav_tabs = ['    <a class="nb-viddim-tab" href="/videos/">🎥 Video Hub</a>']
+        for d_file, d_slug, _, d_short, d_icon, _, _ in dim_meta:
+            d_cnt = dim_stats.get(d_file, {}).get("total", 0)
+            active_cls = " nb-viddim-tab--active" if d_file == filename else ""
+            aria_cur = ' aria-current="page"' if d_file == filename else ""
+            nav_tabs.append(
+                f'    <a class="nb-viddim-tab{active_cls}" href="/videos/{d_slug}/"{aria_cur}>{d_icon} {html.escape(d_short)} <span class="nb-viddim-tab__n">{d_cnt}</span></a>'
             )
+
+        stat_chips = [
+            f'    <a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>{cur_st["total"]}</strong> Total</a>',
+        ]
+        for f_key, label, cls_mod, cnt in (
+            ("NUBENETES", "@nubenetes", "v2-intel-chip--dim", cur_st["nubenetes"]),
+            ("VENDOR", "Vendor", "", cur_st["vendor"]),
+            ("PLAYLIST", "Playlists", "v2-intel-chip--fresh", cur_st["playlist"]),
+            ("PODCAST", "Podcasts", "", cur_st["podcast"]),
+            ("DEEP-DIVE", "Deep Dives", "", cur_st["deep-dive"]),
+            ("SHORT", "Shorts", "", cur_st["short"]),
+            ("SPANISH", "Spanish", "v2-intel-chip--cncf", cur_st["spanish"]),
+        ):
+            if cnt > 0:
+                extra_cls = f" {cls_mod}" if cls_mod else ""
+                stat_chips.append(
+                    f'    <a class="v2-intel-chip{extra_cls}" href="?f={f_key}#curated-resources" data-intel-filter="{f_key}"><strong>{cnt}</strong> {label}</a>'
+                )
+        stat_chips.append(
+            f'    <a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Search &amp; Filter {cur_st["total"]} ↓</a>'
         )
+        stat_chips.append('    <a class="v2-intel-v1" href="/blueprints/">📐 Blueprints →</a>')
 
         content = [
             f"# 🎥 {theme_title}",
             "",
-            "!!! tip \"Nubenetes V2 Elite Portal\"",
-            "    You are browsing the AI-Curated V2 Elite Edition. Looking for the exhaustive list of references? Check out the [**V1 Historical Archive**](/v1/).",
+            '<div class="v2-cat-intel nb-viddim-intel" markdown="0">',
+            '  <nav class="nb-viddim-tabs" aria-label="Video Learning Dimensions">',
+            *nav_tabs,
+            '  </nav>',
+            '  <div class="v2-cat-intel__stats">',
+            *stat_chips,
+            '  </div>',
+            '</div>',
             "",
-            f"Welcome to the **{theme_title}** section of the V2 Video Hub. Explore curated high-density videos with architectural summaries.",
-            ""
+            '<div id="curated-resources" class="v2-resources-start"></div>',
+            "",
         ]
 
-        # In-page Markdown Table of Contents intentionally omitted: it duplicates
-        # Material's native right-column "On this page" TOC (toc.follow). We still
-        # build the ordered technology list below because it drives the rendering
-        # order of the grouped video sections.
-        techs = []
-        grouped_by_tech = {}
-        for v in videos:
-            raw_tech = v.get("technology", "Cloud Native")
-            clean_tech = clean_header(raw_tech) or "Cloud Native"
-            if clean_tech not in techs:
-                techs.append(clean_tech)
-                grouped_by_tech[clean_tech] = []
-            grouped_by_tech[clean_tech].append(v)
-
-        for clean_tech in techs:
+        grouped_by_tech = dim_chapters[filename]
+        for clean_tech in cur_st["chapters"]:
             content.append(f"## {clean_tech}")
             content.append("")
 
@@ -2010,8 +2561,46 @@ def generate_v2_videos():
                     prov_prefix = f"🎓 {prov_label} · "
                 else:
                     prov_prefix = ""
+
+                clean_watch_url = normalize_watch_url(
+                    v["raw_url"],
+                    video_id=video_id,
+                    plist_id=plist_id,
+                    is_short=(fmt_key == "short"),
+                )
                 esc_title = html.escape(v["title"], quote=True)
-                esc_raw_url = html.escape(v["raw_url"], quote=True)
+                esc_raw_url = html.escape(clean_watch_url, quote=True)
+                year_val = str(_parse_year_int(v.get("year")) or "")
+                takeaway = _one_line_takeaway(summary, max_len=165)
+                esc_takeaway = html.escape(takeaway, quote=True)
+                tags, (hub_url, hub_label) = compute_video_tags_and_hub(v, prov_key, fmt_key, is_sp)
+                tag_keys_attr = "|".join(k for k, _ in tags)
+                esc_hub_label = html.escape(hub_label, quote=True)
+                tags_html = "".join(
+                    f'<span class="md-tag" data-vtag="{html.escape(k, quote=True)}">[{html.escape(lbl)}]</span>'
+                    for k, lbl in tags
+                )
+
+                if video_id:
+                    anchor_id = f"video-{video_id}"
+                    embed_url = f"https://www.youtube-nocookie.com/embed/{video_id}"
+                    thumb_url = f"https://i.ytimg.com/vi/{video_id}/mqdefault.jpg"
+                else:
+                    anchor_id = f"playlist-{plist_id}" if plist_id else "embed-lazy"
+                    embed_url = (
+                        f"https://www.youtube-nocookie.com/embed/videoseries?list={plist_id}"
+                        if plist_id
+                        else v["url"].replace("https://www.youtube.com/embed/", "https://www.youtube-nocookie.com/embed/")
+                    )
+                    thumb_url = _resolve_playlist_thumbnail(plist_id, v, featured_videos)
+                esc_thumb = html.escape(thumb_url, quote=True)
+                esc_embed = html.escape(embed_url, quote=True)
+
+                watch_cta = (
+                    "▶ Play Playlist" if fmt_key == "playlist"
+                    else ("🎙️ Play Podcast" if fmt_key == "podcast"
+                          else ("▶ Watch Short" if fmt_key == "short" else "▶ Watch in Theatre"))
+                )
 
                 if video_id:
                     content.append(f'<div id="video-{video_id}" class="v2-video-anchor"></div>')
@@ -2020,31 +2609,30 @@ def generate_v2_videos():
                     content.append(f'<div id="playlist-{plist_id}" class="v2-video-anchor"></div>')
                     content.append("")
 
-                content.append(f"??? note \"🎬 {prov_prefix}{v['title']}{dur_suffix}{lang_suffix}\"")
-                content.append(f"    !!! info \"Architectural Summary\"")
+                safe_summary_title = v["title"].replace('"', "'")
+                content.append(f'??? note "🎬 {prov_prefix}{safe_summary_title}{dur_suffix}{lang_suffix}"')
+                content.append('    !!! info "Architectural Summary"')
                 content.append(f"        {indented_summary}")
                 content.append("")
                 content.append('    <center markdown="1">')
                 content.append('')
                 if video_id:
-                    content.append(f'    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="{video_id}" data-video-url="https://www.youtube-nocookie.com/embed/{video_id}" data-channel="{prov_key}" data-format="{fmt_key}" data-duration-sec="{dur_sec}" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">')
+                    content.append(f'    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="{video_id}" data-video-url="{esc_embed}" data-watch-url="{esc_raw_url}" data-thumb="{esc_thumb}" data-channel="{prov_key}" data-format="{fmt_key}" data-duration-sec="{dur_sec}" data-year="{year_val}" data-tags="{tag_keys_attr}" data-hub-url="{hub_url}" data-hub-label="{esc_hub_label}" data-takeaway="{esc_takeaway}" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">')
                     content.append(f'      <img src="https://img.youtube.com/vi/{video_id}/hqdefault.jpg" alt="{esc_title}" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-thumbnail" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.3s, transform 0.3s;">')
                     content.append('      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.7); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">')
                     content.append('        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>')
                     content.append('      </div>')
                     content.append('    </div>')
                 else:
-                    embed_url = f"https://www.youtube-nocookie.com/embed/videoseries?list={plist_id}" if plist_id else v["url"].replace("https://www.youtube.com/embed/", "https://www.youtube-nocookie.com/embed/")
                     poster_id = f"playlist-{plist_id}" if plist_id else "embed-lazy"
                     is_nub = prov_key == "nubenetes"
                     playlist_badge = "@nubenetes · Curated Architectural Playlist" if is_nub else f"{v.get('company') or 'Official Vendor'} · Official Vendor Video Playlist"
-                    pl_thumb = _resolve_playlist_thumbnail(plist_id, v, featured_videos)
-                    content.append(f'    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="{poster_id}" data-video-url="{embed_url}" data-channel="{prov_key}" data-format="{fmt_key}" data-duration-sec="{dur_sec}" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">')
-                    if pl_thumb:
-                        content.append(f'      <img src="{pl_thumb}" alt="{esc_title}" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-playlist-bg" />')
+                    content.append(f'    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="{poster_id}" data-video-url="{esc_embed}" data-watch-url="{esc_raw_url}" data-thumb="{esc_thumb}" data-channel="{prov_key}" data-format="{fmt_key}" data-duration-sec="{dur_sec}" data-year="{year_val}" data-tags="{tag_keys_attr}" data-hub-url="{hub_url}" data-hub-label="{esc_hub_label}" data-takeaway="{esc_takeaway}" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">')
+                    if thumb_url:
+                        content.append(f'      <img src="{esc_thumb}" alt="{esc_title}" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-playlist-bg" />')
                     content.append('      <div class="video-lazy-playlist-poster">')
-                    content.append(f'        <span class="video-lazy-playlist-badge">{playlist_badge}</span>')
-                    content.append(f'        <div class="video-lazy-playlist-title">{v["title"]}</div>')
+                    content.append(f'        <span class="video-lazy-playlist-badge">{html.escape(playlist_badge)}</span>')
+                    content.append(f'        <div class="video-lazy-playlist-title">{html.escape(v["title"])}</div>')
                     content.append('        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>')
                     content.append('      </div>')
                     content.append('      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease; z-index: 2;">')
@@ -2054,7 +2642,18 @@ def generate_v2_videos():
                 content.append('')
                 content.append('    </center>')
                 content.append('')
-                content.append(f'    <div class="v2-video-card-actions"><a href="{esc_raw_url}" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div>')
+                copy_btn = f'<button type="button" class="v2-video-copy-btn" data-copy-anchor="#{anchor_id}">🔗 Copy Link</button>' if anchor_id != "embed-lazy" else ""
+                short_flag = "1" if fmt_key == "short" else "0"
+                content.append(
+                    f'    <div class="v2-video-card-footer">'
+                    f'<div class="v2-video-card-tags">{tags_html}</div>'
+                    f'<div class="v2-video-card-actions">'
+                    f'<button type="button" class="v2-inline-watch" data-yt-embed="{esc_embed}" data-yt-raw="{esc_raw_url}" data-yt-title="{esc_title}" data-yt-short="{short_flag}">{watch_cta}</button>'
+                    f'{copy_btn}'
+                    f'<a href="{hub_url}" class="v2-video-hub-link">📂 {esc_hub_label} →</a>'
+                    f'<a href="{esc_raw_url}" target="_blank" rel="noopener noreferrer">YouTube ↗</a>'
+                    f'</div></div>'
+                )
                 content.append("")
 
         filepath = os.path.join(VIDEOS_DIR, filename)
@@ -2062,47 +2661,51 @@ def generate_v2_videos():
             f.write("\n".join(content))
         print(f"Generated {filepath} with {len(videos)} videos.")
 
+    # Build upgraded 4-card Learning Dimensions grid with live stats & format quick-links
+    total_all_videos = sum(dim_stats.get(d[0], {}).get("total", 0) for d in dim_meta)
+    dim_cards_html = ['<div class="nb-vid-dim-grid" markdown="0">']
+    for d_file, d_slug, d_full, _, d_icon, d_accent, d_desc in dim_meta:
+        st = dim_stats.get(d_file, {"total": 0, "playlist": 0, "deep-dive": 0, "podcast": 0, "short": 0, "spanish": 0, "chapter_counts": []})
+        quick_links = []
+        for f_key, q_lbl, q_cnt in (
+            ("PLAYLIST", "Playlists", st["playlist"]),
+            ("DEEP-DIVE", "Deep Dives", st["deep-dive"]),
+            ("PODCAST", "Podcasts", st["podcast"]),
+            ("SHORT", "Shorts", st["short"]),
+            ("SPANISH", "ES", st["spanish"]),
+        ):
+            if q_cnt > 0:
+                quick_links.append(
+                    f'<a class="nb-vid-dim-card__chip" href="./{d_slug}/?f={f_key}">{q_lbl} <span>{q_cnt}</span></a>'
+                )
+        top_ch = [ch for ch, _ in st.get("chapter_counts", [])[:2]]
+        ch_line = " · ".join(html.escape(c) for c in top_ch)
+        dim_cards_html.extend([
+            f'  <article class="nb-vid-dim-card hero-badge-card hero-badge-card--{d_accent}">',
+            '    <div class="nb-vid-dim-card__head">',
+            f'      <span class="nb-vid-dim-card__icon" aria-hidden="true">{d_icon}</span>',
+            f'      <span class="nb-vid-dim-card__total">{st["total"]} items</span>',
+            '    </div>',
+            f'    <h3 class="nb-vid-dim-card__title"><a class="nb-vid-dim-card__link" href="./{d_slug}/">{html.escape(d_full)}</a></h3>',
+            f'    <p class="nb-vid-dim-card__desc">{html.escape(d_desc)}</p>',
+            f'    <p class="nb-vid-dim-card__chapters">{ch_line}</p>',
+            f'    <div class="nb-vid-dim-card__chips">{"".join(quick_links)}</div>',
+            '  </article>',
+        ])
+    dim_cards_html.append('</div>')
+
     # Generate Overview page
     overview_content = [
         "# Agentic Video Hub",
         "",
         "!!! tip \"Nubenetes V2 Elite Portal\"",
-        "    You are browsing the AI-Curated V2 Elite Edition. Looking for the exhaustive list of references? Check out the [**V1 Historical Archive**](/v1/).",
+        f"    You are browsing the AI-Curated V2 Elite Edition (**{total_all_videos}** videos and playlists across **4** Learning Dimensions & **76** curated playlist tracks). Looking for the exhaustive list of references? Check out the [**V1 Historical Archive**](/v1/).",
         "",
         "Welcome to the **Nubenetes Elite Video Hub**. Discover highly-curated architectural video resources organized into logical learning paths:",
         "",
         "## Learning Dimensions",
         "",
-        '<div style="display: flex; justify-content: center; gap: 24px; margin: 24px 0; flex-wrap: wrap;">',
-        '  <a href="./ai-agents/" style="text-decoration: none; color: inherit; display: block; flex: 1; min-width: 250px; max-width: 270px;">',
-        '    <div class="hero-badge-card hero-badge-card--purple" style="min-height: 240px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 24px 16px;">',
-        '      <span style="font-size: 3.5rem; margin-bottom: 12px; display: block;">🤖</span>',
-        '      <div class="hero-badge-title" style="font-size: 1.05rem; font-weight: bold;">AI Agents and MCP</div>',
-        '      <div class="hero-badge-subtitle" style="font-size: 0.78rem; margin-top: 8px; line-height: 1.4; color: var(--md-primary-fg-color--dark);">Dive into agentic architectures, AI SRE & autonomous operations, GraphRAG, and Model Context Protocol (MCP) security.</div>',
-        '    </div>',
-        '  </a>',
-        '  <a href="./devops-iac/" style="text-decoration: none; color: inherit; display: block; flex: 1; min-width: 250px; max-width: 270px;">',
-        '    <div class="hero-badge-card hero-badge-card--cyan" style="min-height: 240px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 24px 16px;">',
-        '      <span style="font-size: 3.5rem; margin-bottom: 12px; display: block;">🛠️</span>',
-        '      <div class="hero-badge-title" style="font-size: 1.05rem; font-weight: bold;">DevOps, IaC, and SRE</div>',
-        '      <div class="hero-badge-subtitle" style="font-size: 0.78rem; margin-top: 8px; line-height: 1.4; color: var(--md-primary-fg-color--dark);">Platform engineering, Terraform & Bicep IaC, GitOps CI/CD, supply chain security, FinOps, and SRE observability.</div>',
-        '    </div>',
-        '  </a>',
-        '  <a href="./cloud-native/" style="text-decoration: none; color: inherit; display: block; flex: 1; min-width: 250px; max-width: 270px;">',
-        '    <div class="hero-badge-card hero-badge-card--teal" style="min-height: 240px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 24px 16px;">',
-        '      <span style="font-size: 3.5rem; margin-bottom: 12px; display: block;">☁️</span>',
-        '      <div class="hero-badge-title" style="font-size: 1.05rem; font-weight: bold;">Cloud Native Core</div>',
-        '      <div class="hero-badge-subtitle" style="font-size: 0.78rem; margin-top: 8px; line-height: 1.4; color: var(--md-primary-fg-color--dark);">Kubernetes platforms, bare-metal GPU clouds, Service Mesh, Gateway API ingress, and Kafka 4.x event streaming.</div>',
-        '    </div>',
-        '  </a>',
-        '  <a href="./fundamentals/" style="text-decoration: none; color: inherit; display: block; flex: 1; min-width: 250px; max-width: 270px;">',
-        '    <div class="hero-badge-card hero-badge-card--pink" style="min-height: 240px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 24px 16px;">',
-        '      <span style="font-size: 3.5rem; margin-bottom: 12px; display: block;">🏁</span>',
-        '      <div class="hero-badge-title" style="font-size: 1.05rem; font-weight: bold;">Fundamentals</div>',
-        '      <div class="hero-badge-subtitle" style="font-size: 0.78rem; margin-top: 8px; line-height: 1.4; color: var(--md-primary-fg-color--dark);">Bilingual podcasts, cloud-native foundations, radar guides, and engineering leadership.</div>',
-        '    </div>',
-        '  </a>',
-        '</div>',
+        *dim_cards_html,
         "",
         "## Top Ranked Videos by Format and Language",
         "",
@@ -2116,20 +2719,34 @@ def generate_v2_videos():
         '  <div class="nb-vidhub-controls__top">',
         '    <div class="v2-search-wrapper">',
         '      <label for="nb-vidhub-search" class="visually-hidden">Search playlists and video courses</label>',
-        '      <input type="search" id="nb-vidhub-search" class="nb-vidhub-search v2-search-input" placeholder="Search 75 playlists &amp; courses (AKS, EKS, GKE, SRE Agent, MCP, Kafka, eBPF, FinOps, OpenShift)..." aria-label="Search playlists and video courses" autocomplete="off" />',
+        '      <input type="search" id="nb-vidhub-search" class="nb-vidhub-search v2-search-input" placeholder="Search 76 playlists &amp; courses (AKS, EKS, GKE, SRE Agent, MCP, Kafka, eBPF, FinOps, OpenShift)..." aria-label="Search playlists and video courses" autocomplete="off" />',
         '      <kbd class="v2-shortcut-hint" aria-hidden="true">/</kbd>',
         '      <button type="button" id="nb-vidhub-clear" class="v2-search-clear" hidden aria-label="Clear search">&times;</button>',
         '    </div>',
-        '    <span class="nb-vidhub-status" role="status" aria-live="polite">Showing <strong id="nb-vidhub-visible">75</strong> of <strong id="nb-vidhub-total">75</strong> playlist tracks</span>',
+        '    <label for="nb-vidhub-domain" class="visually-hidden">Filter by engineering domain</label>',
+        '    <select id="nb-vidhub-domain" class="nb-bp-select nb-vidhub-select" aria-label="Filter playlists by engineering domain">',
+        '      <option value="all">All Engineering Domains (76)</option>',
+        '    </select>',
+        '    <span class="nb-vidhub-status" role="status" aria-live="polite">Showing <strong id="nb-vidhub-visible">76</strong> of <strong id="nb-vidhub-total">76</strong> playlist tracks</span>',
         '    <button type="button" id="nb-vidhub-reset" class="v2-reset-btn" hidden>Reset</button>',
         '  </div>',
         '  <div class="nb-vidhub-pill-row" role="toolbar" focusgroup="toolbar wrap" aria-label="Filter playlist tracks">',
-        '    <button type="button" class="nb-vidhub-pill active" data-vh-filter="all" aria-pressed="true"><span class="v2-pill-label">All Tracks</span><span class="v2-pill-count">75</span></button>',
+        '    <button type="button" class="nb-vidhub-pill active" data-vh-filter="all" aria-pressed="true"><span class="v2-pill-label">All Tracks</span><span class="v2-pill-count">76</span></button>',
         '    <button type="button" class="nb-vidhub-pill" data-vh-filter="nubenetes" aria-pressed="false"><span class="v2-pill-label">⭐ @nubenetes</span><span class="v2-pill-count">0</span></button>',
         '    <button type="button" class="nb-vidhub-pill" data-vh-filter="vendor" aria-pressed="false"><span class="v2-pill-label">🎓 Official Vendor</span><span class="v2-pill-count">0</span></button>',
         '    <button type="button" class="nb-vidhub-pill" data-vh-filter="podcast" aria-pressed="false"><span class="v2-pill-label">🎙️ Podcasts</span><span class="v2-pill-count">0</span></button>',
         '    <button type="button" class="nb-vidhub-pill" data-vh-filter="spanish" aria-pressed="false"><span class="v2-pill-label">🇪🇸 Spanish</span><span class="v2-pill-count">0</span></button>',
         '    <button type="button" class="nb-vidhub-pill" data-vh-filter="blueprint" aria-pressed="false"><span class="v2-pill-label">📐 With Blueprint</span><span class="v2-pill-count">0</span></button>',
+        '  </div>',
+        '  <div class="nb-vidhub-pill-row nb-vidhub-cloud-row" role="toolbar" focusgroup="toolbar wrap" aria-label="Filter playlists by cloud or technology">',
+        '    <button type="button" class="nb-vidhub-pill nb-vidhub-cloud active" data-vh-cloud="all" aria-pressed="true"><span class="v2-pill-label">All Clouds &amp; Stacks</span><span class="v2-pill-count">76</span></button>',
+        '    <button type="button" class="nb-vidhub-pill nb-vidhub-cloud" data-vh-cloud="azure" aria-pressed="false"><span class="v2-pill-label">☁️ Azure</span><span class="v2-pill-count">0</span></button>',
+        '    <button type="button" class="nb-vidhub-pill nb-vidhub-cloud" data-vh-cloud="aws" aria-pressed="false"><span class="v2-pill-label">🟧 AWS</span><span class="v2-pill-count">0</span></button>',
+        '    <button type="button" class="nb-vidhub-pill nb-vidhub-cloud" data-vh-cloud="gcp" aria-pressed="false"><span class="v2-pill-label">🟦 Google Cloud</span><span class="v2-pill-count">0</span></button>',
+        '    <button type="button" class="nb-vidhub-pill nb-vidhub-cloud" data-vh-cloud="openshift" aria-pressed="false"><span class="v2-pill-label">🎩 OpenShift</span><span class="v2-pill-count">0</span></button>',
+        '    <button type="button" class="nb-vidhub-pill nb-vidhub-cloud" data-vh-cloud="kubernetes" aria-pressed="false"><span class="v2-pill-label">☸️ Kubernetes</span><span class="v2-pill-count">0</span></button>',
+        '    <button type="button" class="nb-vidhub-pill nb-vidhub-cloud" data-vh-cloud="ai-mcp" aria-pressed="false"><span class="v2-pill-label">🤖 AI &amp; MCP</span><span class="v2-pill-count">0</span></button>',
+        '    <button type="button" class="nb-vidhub-pill nb-vidhub-cloud" data-vh-cloud="ebpf-otel" aria-pressed="false"><span class="v2-pill-label">📡 eBPF &amp; OTel</span><span class="v2-pill-count">0</span></button>',
         '  </div>',
         '</div>',
         '',
@@ -2351,9 +2968,26 @@ def generate_v2_videos():
         overview_content.append(hub_jsonld_tag)
         overview_content.append("")
 
-    overview_content.append("")
+    # Enrich playlist table rows on /videos/ with direct Learning Dimension deep links (#playlist-<PID>)
+    enriched_overview = []
+    for ln in overview_content:
+        if ln.startswith("| ") and "youtube.com/playlist?list=" in ln and "/videos/" not in ln and ln.endswith("|"):
+            m_pid = re.search(r"youtube\.com/playlist\?list=([A-Za-z0-9_-]+)", ln)
+            if m_pid:
+                pid = m_pid.group(1)
+                dim_info = playlist_to_dim.get(pid)
+                if dim_info:
+                    dim_slug, dim_short = dim_info
+                    dim_link = f"[Play in {dim_short}](/videos/{dim_slug}/#playlist-{pid})"
+                    if ln.endswith(" [SPANISH CONTENT] |"):
+                        ln = ln[: -len(" [SPANISH CONTENT] |")] + f" · {dim_link} [SPANISH CONTENT] |"
+                    else:
+                        ln = ln[: -len(" |")] + f" · {dim_link} |"
+        enriched_overview.append(ln)
+
+    enriched_overview.append("")
     with open(os.path.join(VIDEOS_DIR, "index.md"), "w") as f:
-        f.write("\n".join(overview_content))
+        f.write("\n".join(enriched_overview))
     print(f"Generated {VIDEOS_DIR}/index.md")
 
     # Update MkDocs Nav

@@ -285,19 +285,98 @@
             const isShort = dataFormat ? dataFormat === "short" : (/\bshort\b|\[s\d{2}\//i.test(summaryText) || (durationSec > 0 && durationSec <= 180));
             const isDeepDive = dataFormat ? dataFormat === "deep-dive" : (!isPlaylist && !isPodcast && !isShort);
             const sectionTitle = getSectionHeadingText(anchorEl || detail);
+            const dataThumb = lazyEl ? (lazyEl.getAttribute("data-thumb") || "") : "";
+            const thumbUrl = dataThumb || ((!isPlaylist && videoId && !videoId.startsWith("playlist-") && videoId !== "embed-lazy") ? `https://i.ytimg.com/vi/${videoId}/mqdefault.jpg` : "");
+            const dataEmbedUrl = lazyEl ? (lazyEl.getAttribute("data-video-url") || "") : "";
+            const dataWatchUrl = lazyEl ? (lazyEl.getAttribute("data-watch-url") || "") : "";
+            const dataHubUrl = lazyEl ? (lazyEl.getAttribute("data-hub-url") || "") : "";
+            const dataHubLabel = lazyEl ? (lazyEl.getAttribute("data-hub-label") || "") : "";
+            const dataTakeaway = lazyEl ? (lazyEl.getAttribute("data-takeaway") || "") : "";
+            const dataYear = lazyEl ? parseInt(lazyEl.getAttribute("data-year") || "0", 10) : 0;
+            const resolvedYear = (Number.isFinite(dataYear) && dataYear > 0) ? dataYear : year;
+            const tagKeys = new Set();
+            if (lazyEl) {
+                (lazyEl.getAttribute("data-tags") || "").split("|").forEach(k => {
+                    const clean = k.trim().toUpperCase();
+                    if (clean) tagKeys.add(clean);
+                });
+            }
+            const mdTagEls = Array.from(detail.querySelectorAll(".md-tag"));
+            mdTagEls.forEach(t => {
+                const dk = (t.getAttribute("data-vtag") || "").trim().toUpperCase();
+                if (dk) tagKeys.add(dk);
+            });
+            const tagPairs = mdTagEls.map(t => ({
+                key: (t.getAttribute("data-vtag") || "").trim().toUpperCase(),
+                label: (t.textContent || "").trim()
+            })).filter(x => x.label);
+            const anchorId = anchorEl ? (anchorEl.id || "") : "";
+            const cleanSummaryTitle = summaryText.replace(/^🎬\s*/, "").trim();
+
+            // Progressively enhance <summary> with compact 16:9 poster thumb + 1-click Theatre button.
+            if (isVideoPage && summary && summary.dataset && summary.dataset.v2Enhanced !== "1" && (thumbUrl || dataEmbedUrl)) {
+                summary.dataset.v2Enhanced = "1";
+                summary.classList.add("v2-vid-summary-enhanced");
+                if (thumbUrl && typeof summary.insertBefore === "function") {
+                    const thumbImg = document.createElement("img");
+                    thumbImg.className = "v2-vid-row-thumb";
+                    thumbImg.setAttribute("src", thumbUrl);
+                    thumbImg.setAttribute("alt", "");
+                    thumbImg.setAttribute("loading", "lazy");
+                    thumbImg.setAttribute("decoding", "async");
+                    thumbImg.setAttribute("aria-hidden", "true");
+                    summary.insertBefore(thumbImg, summary.firstChild);
+                }
+                if (dataEmbedUrl && typeof summary.appendChild === "function") {
+                    const swBtn = document.createElement("button");
+                    swBtn.type = "button";
+                    swBtn.className = "v2-inline-watch v2-summary-watch";
+                    swBtn.setAttribute("data-yt-embed", dataEmbedUrl);
+                    swBtn.setAttribute("data-yt-raw", dataWatchUrl || dataEmbedUrl);
+                    swBtn.setAttribute("data-yt-title", cleanSummaryTitle || "YouTube Video");
+                    swBtn.setAttribute("data-yt-short", isShort ? "1" : "0");
+                    swBtn.setAttribute("aria-label", `Play ${cleanSummaryTitle || "video"} in theatre modal`);
+                    swBtn.textContent = isPlaylist ? "▶ Playlist" : (isPodcast ? "🎙️ Play" : (isShort ? "▶ Short" : "▶ Play"));
+                    swBtn.addEventListener("click", (ev) => {
+                        ev.preventDefault();
+                        if (typeof ev.stopPropagation === "function") ev.stopPropagation();
+                        const dlg = ensureVideoTheatreModal();
+                        if (dlg && typeof dlg.__openVideo === "function") {
+                            dlg.__openVideo({
+                                embedUrl: dataEmbedUrl,
+                                rawUrl: dataWatchUrl || dataEmbedUrl,
+                                title: cleanSummaryTitle || "YouTube Video",
+                                isShort,
+                                hubUrl: ""
+                            });
+                        }
+                    });
+                    summary.appendChild(swBtn);
+                }
+            }
 
             const meta = {
                 element: detail,
                 anchorEl,
+                anchorId,
                 type: "details",
-                text: textLower,
-                href: "",
-                tags: summaryText ? [summaryText.toUpperCase()] : [],
+                text: `${textLower} ${Array.from(tagKeys).join(" ").toLowerCase()}`,
+                href: dataWatchUrl,
+                tags: summaryText ? [summaryText.toUpperCase(), ...Array.from(tagKeys)] : Array.from(tagKeys),
+                tagKeys,
+                tagPairs,
+                thumbUrl,
+                embedUrl: dataEmbedUrl,
+                watchUrl: dataWatchUrl || dataEmbedUrl,
+                hubUrl: dataHubUrl,
+                hubLabel: dataHubLabel,
+                takeaway: dataTakeaway,
+                displayTitle: cleanSummaryTitle,
                 isGitHub: textLower.includes("github.com"),
-                year,
+                year: resolvedYear,
                 ghStars: -1,
                 impactStars: extractImpactStars(summaryText),
-                isLegacy: year > 0 && year <= legacyMaxYear,
+                isLegacy: resolvedYear > 0 && resolvedYear <= legacyMaxYear,
                 isPlaylist,
                 isNubenetes,
                 isVendor,
@@ -362,10 +441,22 @@
             { key: "DEEP-DIVE", group: "format", tier: "primary", label: "Deep Dive" },
             { key: "SHORT", group: "format", tier: "primary", label: "Short" },
             { key: "SPANISH", group: "lang", tier: "primary", label: "Spanish" },
-            { key: "ENGLISH", group: "lang", tier: "secondary", label: "English" },
+            { key: "AZURE", group: "cloud", tier: "secondary", label: "Azure" },
+            { key: "AWS", group: "cloud", tier: "secondary", label: "AWS" },
+            { key: "GCP", group: "cloud", tier: "secondary", label: "Google Cloud" },
+            { key: "OPENSHIFT", group: "cloud", tier: "secondary", label: "OpenShift" },
+            { key: "KUBERNETES", group: "cloud", tier: "secondary", label: "Kubernetes" },
             { key: "AI-MCP", group: "topic", tier: "secondary", label: "AI & MCP" },
+            { key: "RAG-OKF", group: "topic", tier: "secondary", label: "RAG & OKF" },
+            { key: "TERRAFORM-IAC", group: "topic", tier: "secondary", label: "Terraform & IaC" },
+            { key: "GITOPS-CICD", group: "topic", tier: "secondary", label: "GitOps & CI/CD" },
+            { key: "EBPF-OTEL", group: "topic", tier: "secondary", label: "eBPF & OTel" },
+            { key: "FINOPS", group: "topic", tier: "secondary", label: "FinOps" },
+            { key: "SECURITY", group: "topic", tier: "secondary", label: "Security & IAM" },
+            { key: "KAFKA-DATA", group: "topic", tier: "secondary", label: "Kafka & Data" },
             { key: "CNCF", group: "topic", tier: "secondary", label: "CNCF" },
-            { key: "SOVEREIGN-EU", group: "topic", tier: "secondary", label: "Sovereign EU" }
+            { key: "SOVEREIGN-EU", group: "topic", tier: "secondary", label: "Sovereign EU" },
+            { key: "ENGLISH", group: "lang", tier: "secondary", label: "English" }
         ];
 
         const ALL_FACETS = isVideoPage ? VIDEO_FACETS : RESOURCE_FACETS;
@@ -387,6 +478,18 @@
                 if (filterKey === "SHORT") return Boolean(item.isShort);
                 if (filterKey === "SPANISH") return Boolean(item.isSpanish);
                 if (filterKey === "ENGLISH") return !item.isSpanish;
+                if (item.tagKeys && item.tagKeys.has(filterKey)) return true;
+                if (filterKey === "AZURE") return /\b(azure|aks|avm|bicep|entra|foundry|aro)\b/.test(item.text);
+                if (filterKey === "AWS") return /\b(aws|eks|fargate|bedrock|karpenter|cloudformation)\b/.test(item.text);
+                if (filterKey === "GCP") return /\b(gcp|google cloud|gke|vertex ai|cloud run|gemini cloud assist)\b/.test(item.text);
+                if (filterKey === "OPENSHIFT") return /\b(openshift|aro|ocp|hypershift|red hat|rhbk|ossm)\b/.test(item.text);
+                if (filterKey === "KUBERNETES") return /\b(kubernetes|k8s|aks|eks|gke|helm|kubectl|kubecon|cncf|k3s|talos|rke2|nvke)\b/.test(item.text);
+                if (filterKey === "TERRAFORM-IAC") return /\b(terraform|opentofu|bicep|avm|pulumi|crossplane|ansible|iac|infrastructure as code|azapi)\b/.test(item.text);
+                if (filterKey === "GITOPS-CICD") return /\b(gitops|argocd|argo cd|flux|jenkins|github actions|tekton|ci\/cd|cicd|bitbucket pipelines)\b/.test(item.text);
+                if (filterKey === "EBPF-OTEL") return /\b(ebpf|opentelemetry|otel|obi|cilium|grafana|alloy|prometheus|observability|datadog|slo|sli)\b/.test(item.text);
+                if (filterKey === "FINOPS") return /\b(finops|kubecost|opencost|tco|rightsizing|cost optimization|pricing)\b/.test(item.text);
+                if (filterKey === "SECURITY") return /\b(zero-trust|zero trust|oidc|oauth2|entra id|keycloak|sbom|cosign|sigstore|spiffe|spire|devsecops|kyverno|opa|rego|worm|passkeys|webauthn|confidential containers)\b/.test(item.text);
+                if (filterKey === "KAFKA-DATA") return /\b(kafka|kraft|strimzi|debezium|pulsar|rabbitmq|nats|event streaming|postgresql)\b/.test(item.text);
             }
             if (filterKey === "SPANISH") {
                 return item.tags.some(tag => tag.includes("SPANISH"));
@@ -511,6 +614,43 @@
             ? `<button type="button" class="v2-flat-toggle" aria-pressed="false" hidden>Flatten sections</button>`
             : "";
 
+        // Video-only chapter selector, Cards/List switcher, and Expand All button.
+        // Strictly omitted on resource pages so resource filter UX and tests stay select-free.
+        const chapterOrder = [];
+        const chapterCounts = new Map();
+        if (isVideoPage) {
+            targets.forEach(t => {
+                const sec = t.sectionTitle || "";
+                if (!sec) return;
+                if (!chapterCounts.has(sec)) {
+                    chapterOrder.push(sec);
+                    chapterCounts.set(sec, 0);
+                }
+                chapterCounts.set(sec, chapterCounts.get(sec) + 1);
+            });
+        }
+        const chapterSlug = (s) => String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+        const chapterSlugToTitle = new Map();
+        chapterOrder.forEach(ch => chapterSlugToTitle.set(chapterSlug(ch), ch));
+
+        const subtopicSelectHtml = (isVideoPage && chapterOrder.length >= 2)
+            ? `<select class="v2-subtopic-select" aria-label="Filter by chapter">
+                    <option value="all">All ${chapterOrder.length} Chapters (${targets.length})</option>
+                    ${chapterOrder.map(ch => `<option value="${escapeHtml(chapterSlug(ch))}">${escapeHtml(ch)} (${chapterCounts.get(ch)})</option>`).join("")}
+                </select>`
+            : "";
+
+        const videoViewGroupHtml = isVideoPage
+            ? `<div class="v2-view-group" role="group" aria-label="Video display mode">
+                    <button type="button" class="v2-view-btn" data-video-view="list" aria-pressed="true">List</button>
+                    <button type="button" class="v2-view-btn" data-video-view="cards" aria-pressed="false">Cards</button>
+                </div>`
+            : "";
+
+        const expandToggleHtml = isVideoPage
+            ? `<button type="button" class="v2-expand-toggle" aria-pressed="false">Expand all</button>`
+            : "";
+
         const filterContainer = document.createElement("section");
         filterContainer.className = "v2-filter-container";
         filterContainer.setAttribute("aria-label", isVideoPage ? "Video filters" : "Resource filters");
@@ -518,11 +658,13 @@
             <div class="v2-filter-top">
                 <div class="v2-search-wrapper">
                     <label for="v2-search-input" class="visually-hidden">${isVideoPage ? "Search videos on this page" : "Search resources on this page"}</label>
-                    <input id="v2-search-input" name="q" type="search" class="v2-search-input" placeholder="${isVideoPage ? "Search videos (e.g. azure mcp)..." : "Search resources (e.g. kubernetes rbac)..."}" autocomplete="off" />
+                    <input id="v2-search-input" name="q" type="search" class="v2-search-input" placeholder="${isVideoPage ? "Search videos (e.g. azure mcp, kafka, sre)..." : "Search resources (e.g. kubernetes rbac)..."}" autocomplete="off" />
                     <kbd class="v2-shortcut-hint" aria-hidden="true">/</kbd>
                     <button type="button" class="v2-search-clear" hidden aria-label="Clear search">&times;</button>
                 </div>
+                ${subtopicSelectHtml}
                 ${sortGroupHtml}
+                ${videoViewGroupHtml}
             </div>
             <div class="v2-tag-pills" role="toolbar" focusgroup="toolbar wrap" aria-label="${isVideoPage ? "Filter by channel, format, or language" : "Filter by maturity, source, or freshness"}">
                 <button type="button" class="v2-pill active" data-filter="all" data-group="all" data-tier="primary" aria-pressed="true"><span class="v2-pill-label">All</span><span class="v2-pill-count">${targets.length}</span></button>
@@ -536,6 +678,7 @@
                 </span>
                 <span class="v2-no-results" hidden>No ${isVideoPage ? "videos" : "resources"} match your active filters.</span>
                 <div class="v2-stats-actions">
+                    ${expandToggleHtml}
                     ${flatToggleHtml}
                     <button type="button" class="v2-reset-btn" hidden>Reset filters</button>
                 </div>
@@ -553,9 +696,12 @@
 
         const searchInput = filterContainer.querySelector(".v2-search-input");
         const searchClear = filterContainer.querySelector(".v2-search-clear");
+        const subtopicSelect = filterContainer.querySelector(".v2-subtopic-select");
         const sortToolbar = filterContainer.querySelector(".v2-segmented");
         const pillToolbar = filterContainer.querySelector(".v2-tag-pills");
         const sortButtons = Array.from(filterContainer.querySelectorAll(".v2-seg-btn"));
+        const viewButtons = Array.from(filterContainer.querySelectorAll(".v2-view-btn"));
+        const expandToggle = filterContainer.querySelector(".v2-expand-toggle");
         const pills = Array.from(filterContainer.querySelectorAll(".v2-pill"));
         const allPill = pills.find(p => p.getAttribute("data-filter") === "all");
         const moreBtn = filterContainer.querySelector(".v2-more-btn");
@@ -572,9 +718,13 @@
 
         const activeFilters = new Set();
         let searchText = "";
+        let activeChapter = "all";
         let activeSort = "default";
+        let videoView = "list";
+        let allExpanded = false;
         let flatView = false;
         let flatWrapEl = null;
+        let cardsWrapEl = null;
         let liveDebounceTimer = null;
 
         function buildActiveGroupMap() {
@@ -668,9 +818,11 @@
         }
 
         function updatePillCounts(groupMap) {
+            const chapterTitle = activeChapter !== "all" ? (chapterSlugToTitle.get(activeChapter) || "") : "";
+            const inChapter = (item) => !chapterTitle || item.sectionTitle === chapterTitle;
             let searchMatchCount = 0;
             targets.forEach(item => {
-                if (matchesSearchTokens(item.text, searchText)) searchMatchCount++;
+                if (inChapter(item) && matchesSearchTokens(item.text, searchText)) searchMatchCount++;
             });
             if (allPill) {
                 const cntEl = allPill.querySelector(".v2-pill-count");
@@ -683,6 +835,7 @@
                 const group = pill.getAttribute("data-group");
                 let count = 0;
                 targets.forEach(item => {
+                    if (!inChapter(item)) return;
                     if (!matchesSearchTokens(item.text, searchText)) return;
                     if (!matchesGroupedFilters(item, groupMap, group)) return;
                     if (matchesSingleFilter(item, key)) count++;
@@ -691,6 +844,17 @@
                 if (cntEl) cntEl.textContent = String(count);
                 pill.classList.toggle("v2-pill--zero", count === 0 && !activeFilters.has(key));
             });
+        }
+
+        function syncVideoViewButtons() {
+            viewButtons.forEach(btn => {
+                btn.setAttribute("aria-pressed", String(btn.getAttribute("data-video-view") === videoView));
+            });
+            if (expandToggle) {
+                expandToggle.hidden = videoView === "cards";
+                expandToggle.setAttribute("aria-pressed", String(allExpanded));
+                expandToggle.textContent = allExpanded ? "Collapse all" : "Expand all";
+            }
         }
 
         function syncUrlState() {
@@ -711,6 +875,16 @@
                 } else {
                     url.searchParams.delete("sort");
                 }
+                if (isVideoPage && activeChapter !== "all") {
+                    url.searchParams.set("sec", activeChapter);
+                } else {
+                    url.searchParams.delete("sec");
+                }
+                if (isVideoPage && videoView === "cards") {
+                    url.searchParams.set("view", "cards");
+                } else {
+                    url.searchParams.delete("view");
+                }
                 if (flatView && activeSort !== "default" && canFlatten) {
                     url.searchParams.set("flat", "1");
                 } else {
@@ -720,6 +894,160 @@
             } catch (_) {
                 // Ignore history restrictions in sandboxed/file contexts.
             }
+        }
+
+        function clearVideoCardsView() {
+            if (cardsWrapEl && cardsWrapEl.parentNode) {
+                cardsWrapEl.parentNode.removeChild(cardsWrapEl);
+            }
+            cardsWrapEl = null;
+            contentArea.querySelectorAll(".v2-cards-origin-hidden").forEach(el => {
+                el.classList.remove("v2-cards-origin-hidden");
+            });
+        }
+
+        function renderVideoCardsView(matchedItems) {
+            clearVideoCardsView();
+            if (!isVideoPage || videoView !== "cards") return;
+
+            let sib = filterContainer.nextElementSibling;
+            while (sib) {
+                sib.classList.add("v2-cards-origin-hidden");
+                sib = sib.nextElementSibling;
+            }
+
+            const wrap = document.createElement("div");
+            wrap.className = "v2-video-cards-wrap";
+
+            const ordered = activeSort === "default"
+                ? matchedItems.slice()
+                : matchedItems.slice().sort(compareVideos);
+
+            const groups = new Map();
+            ordered.forEach(item => {
+                const key = activeSort === "default" ? (item.sectionTitle || "Videos") : "Sorted Results";
+                if (!groups.has(key)) groups.set(key, []);
+                groups.get(key).push(item);
+            });
+
+            groups.forEach((items, chTitle) => {
+                const chHeading = document.createElement("h2");
+                chHeading.className = "nb-vid-card-chapter";
+                chHeading.textContent = `${chTitle} (${items.length})`;
+                wrap.appendChild(chHeading);
+
+                const grid = document.createElement("div");
+                grid.className = "nb-vid-card-grid";
+
+                items.forEach(item => {
+                    const card = document.createElement("article");
+                    card.className = "nb-vid-card";
+
+                    const mediaBtn = document.createElement("button");
+                    mediaBtn.type = "button";
+                    mediaBtn.className = "nb-vid-card__media v2-inline-watch";
+                    mediaBtn.setAttribute("data-yt-embed", item.embedUrl || "");
+                    mediaBtn.setAttribute("data-yt-raw", item.watchUrl || item.embedUrl || "");
+                    mediaBtn.setAttribute("data-yt-title", item.displayTitle || "YouTube Video");
+                    mediaBtn.setAttribute("data-yt-short", item.isShort ? "1" : "0");
+                    mediaBtn.setAttribute("aria-label", `Play ${item.displayTitle || "video"}`);
+
+                    if (item.thumbUrl) {
+                        const img = document.createElement("img");
+                        img.className = "nb-vid-card__thumb";
+                        img.setAttribute("src", item.thumbUrl);
+                        img.setAttribute("alt", item.displayTitle || "Video thumbnail");
+                        img.setAttribute("loading", "lazy");
+                        img.setAttribute("decoding", "async");
+                        mediaBtn.appendChild(img);
+                    }
+                    const badge = document.createElement("span");
+                    badge.className = "nb-vid-card__badge";
+                    badge.textContent = item.isPlaylist ? "📚 PLAYLIST" : (item.isPodcast ? "🎙️ PODCAST" : (item.isShort ? "⚡ SHORT" : "🎬 DEEP DIVE"));
+                    mediaBtn.appendChild(badge);
+                    const play = document.createElement("span");
+                    play.className = "nb-vid-card__play";
+                    play.setAttribute("aria-hidden", "true");
+                    play.textContent = "▶";
+                    mediaBtn.appendChild(play);
+                    card.appendChild(mediaBtn);
+
+                    const titleEl = document.createElement("h3");
+                    titleEl.className = "nb-vid-card__title";
+                    titleEl.textContent = item.displayTitle || "Curated Video";
+                    card.appendChild(titleEl);
+
+                    if (item.takeaway) {
+                        const descEl = document.createElement("p");
+                        descEl.className = "nb-vid-card__desc";
+                        descEl.textContent = item.takeaway;
+                        card.appendChild(descEl);
+                    }
+
+                    if (item.tagPairs && item.tagPairs.length > 0) {
+                        const tagRow = document.createElement("div");
+                        tagRow.className = "nb-vid-card__tags";
+                        item.tagPairs.slice(0, 5).forEach(tp => {
+                            const sp = document.createElement("span");
+                            sp.className = "md-tag";
+                            if (tp.key) sp.setAttribute("data-vtag", tp.key);
+                            sp.textContent = tp.label;
+                            tagRow.appendChild(sp);
+                        });
+                        card.appendChild(tagRow);
+                    }
+
+                    const foot = document.createElement("footer");
+                    foot.className = "nb-vid-card__footer";
+
+                    if (item.anchorId) {
+                        const sumBtn = document.createElement("button");
+                        sumBtn.type = "button";
+                        sumBtn.className = "nb-vid-card__btn";
+                        sumBtn.textContent = "📖 Details";
+                        sumBtn.addEventListener("click", () => {
+                            videoView = "list";
+                            clearVideoCardsView();
+                            syncVideoViewButtons();
+                            updateFilters(true);
+                            item.element.open = true;
+                            if (typeof item.element.scrollIntoView === "function") {
+                                item.element.scrollIntoView({ behavior: "smooth", block: "center" });
+                            }
+                        });
+                        foot.appendChild(sumBtn);
+                    }
+
+                    if (item.hubUrl) {
+                        const hubA = document.createElement("a");
+                        hubA.className = "nb-vid-card__btn";
+                        hubA.setAttribute("href", item.hubUrl);
+                        hubA.textContent = `📂 ${item.hubLabel || "Hub"} →`;
+                        foot.appendChild(hubA);
+                    }
+
+                    if (item.watchUrl) {
+                        const ytA = document.createElement("a");
+                        ytA.className = "nb-vid-card__btn";
+                        ytA.setAttribute("href", item.watchUrl);
+                        ytA.setAttribute("target", "_blank");
+                        ytA.setAttribute("rel", "noopener noreferrer");
+                        ytA.textContent = "YouTube ↗";
+                        foot.appendChild(ytA);
+                    }
+
+                    card.appendChild(foot);
+                    grid.appendChild(card);
+                });
+                wrap.appendChild(grid);
+            });
+
+            if (filterContainer.nextSibling) {
+                filterContainer.parentNode.insertBefore(wrap, filterContainer.nextSibling);
+            } else {
+                filterContainer.parentNode.appendChild(wrap);
+            }
+            cardsWrapEl = wrap;
         }
 
         function clearFlatView() {
@@ -814,13 +1142,15 @@
 
         function updateFilters(pushUrl = true) {
             const groupMap = buildActiveGroupMap();
+            const chapterTitle = activeChapter !== "all" ? (chapterSlugToTitle.get(activeChapter) || "") : "";
             const matchedItems = [];
 
             targets.forEach(item => {
                 const matchesSearch = matchesSearchTokens(item.text, searchText);
                 const matchesAllGroups = matchesGroupedFilters(item, groupMap, null);
+                const matchesChapter = !chapterTitle || item.sectionTitle === chapterTitle;
 
-                if (matchesSearch && matchesAllGroups) {
+                if (matchesSearch && matchesAllGroups && matchesChapter) {
                     item.element.classList.remove("v2-filtered-hidden");
                     if (item.anchorEl) item.anchorEl.classList.remove("v2-filtered-hidden");
                     matchedItems.push(item);
@@ -834,7 +1164,7 @@
             updatePillCounts(groupMap);
 
             // Auto-expand archive blocks when search matches inside them, or hide empty archive blocks.
-            const hasActiveQuery = Boolean(searchText) || activeFilters.size > 0;
+            const hasActiveQuery = Boolean(searchText) || activeFilters.size > 0 || activeChapter !== "all";
             const scopedArchives = [];
             if (resourcesStart) {
                 let asib = filterContainer.nextElementSibling;
@@ -923,9 +1253,10 @@
             });
 
             renderFlatView(matchedItems);
+            renderVideoCardsView(matchedItems);
 
             if (resetBtn) {
-                resetBtn.hidden = !(activeFilters.size > 0 || Boolean(searchText) || activeSort !== "default" || flatView);
+                resetBtn.hidden = !(activeFilters.size > 0 || Boolean(searchText) || activeChapter !== "all" || activeSort !== "default" || flatView || videoView === "cards");
             }
 
             // Debounce live-region count announcements to avoid screen-reader spam while typing.
@@ -946,11 +1277,21 @@
         const initF = (initialParams.get("f") || "").trim();
         const initSort = (initialParams.get("sort") || "").trim();
         const initFlat = initialParams.get("flat") === "1";
+        const initSec = (initialParams.get("sec") || "").trim();
+        const initView = (initialParams.get("view") || "").trim();
 
         if (initQ) {
             searchInput.value = initQ;
             searchText = initQ.toLowerCase();
             searchClear.hidden = false;
+        }
+        if (isVideoPage && initSec && chapterSlugToTitle.has(initSec)) {
+            activeChapter = initSec;
+            if (subtopicSelect) subtopicSelect.value = initSec;
+        }
+        if (isVideoPage && initView === "cards") {
+            videoView = "cards";
+            syncVideoViewButtons();
         }
         let openSecondaryOnInit = false;
         if (initF) {
@@ -975,9 +1316,48 @@
             syncSortButtons();
             applySort();
         }
-        if (initQ || activeFilters.size > 0 || flatView) {
+        if (initQ || activeFilters.size > 0 || activeChapter !== "all" || flatView || videoView === "cards") {
             updateFilters(false);
         }
+
+        if (subtopicSelect) {
+            subtopicSelect.addEventListener("change", function () {
+                activeChapter = this.value || "all";
+                updateFilters();
+            });
+        }
+
+        viewButtons.forEach(btn => {
+            btn.addEventListener("click", function () {
+                const nextView = this.getAttribute("data-video-view") || "list";
+                if (nextView === videoView) return;
+                videoView = nextView;
+                if (videoView !== "cards") clearVideoCardsView();
+                syncVideoViewButtons();
+                updateFilters();
+            });
+        });
+
+        if (expandToggle) {
+            expandToggle.addEventListener("click", function () {
+                allExpanded = !allExpanded;
+                targets.forEach(item => {
+                    if (item.type === "details" && !item.element.classList.contains("v2-filtered-hidden")) {
+                        item.element.open = allExpanded;
+                    }
+                });
+                syncVideoViewButtons();
+            });
+        }
+
+        filterContainer.__exitCardsView = function () {
+            if (videoView === "cards") {
+                videoView = "list";
+                clearVideoCardsView();
+                syncVideoViewButtons();
+                updateFilters(false);
+            }
+        };
 
         searchInput.addEventListener("input", function (e) {
             searchText = e.target.value.toLowerCase().trim();
@@ -1034,13 +1414,24 @@
         if (resetBtn) {
             resetBtn.addEventListener("click", function () {
                 activeFilters.clear();
+                activeChapter = "all";
+                if (subtopicSelect) subtopicSelect.value = "all";
                 searchInput.value = "";
                 searchText = "";
                 searchClear.hidden = true;
                 activeSort = "default";
+                videoView = "list";
+                allExpanded = false;
                 flatView = false;
                 clearFlatView();
+                clearVideoCardsView();
+                if (isVideoPage) {
+                    targets.forEach(item => {
+                        if (item.type === "details") item.element.open = false;
+                    });
+                }
                 syncSortButtons();
+                syncVideoViewButtons();
                 applySort();
                 syncPillStates();
                 syncMoreDrawer(false);
@@ -1169,9 +1560,68 @@
             const filterContainer = document.querySelector(".v2-filter-container");
             if (!filterContainer || typeof filterContainer.__resetAndFilter !== "function") return;
 
-            let tagText = tagSpan.textContent.trim().replace(/[\[\]]/g, "").toUpperCase();
-            if (tagText.includes("CONTENT")) tagText = tagText.replace(" CONTENT", "");
+            const directKey = (tagSpan.getAttribute("data-vtag") || "").trim().toUpperCase();
+            let tagText = directKey || tagSpan.textContent.trim().replace(/[\[\]]/g, "").toUpperCase();
+            if (!directKey && tagText.includes("CONTENT")) tagText = tagText.replace(" CONTENT", "");
             filterContainer.__resetAndFilter(tagText, tagSpan.textContent.trim());
+        });
+    }
+
+    // One-click shareable anchor copy inside Learning Dimension video cards.
+    function bindVideoCopyOnce() {
+        if (window.__v2VideoCopyBound) return;
+        window.__v2VideoCopyBound = true;
+        document.addEventListener("click", function (e) {
+            const target = e.target && e.target.closest ? e.target : null;
+            if (!target) return;
+            const btn = target.closest(".v2-video-copy-btn");
+            if (!btn) return;
+            const anchor = btn.getAttribute("data-copy-anchor") || "";
+            if (!anchor) return;
+            const fullUrl = `${window.location.origin}${window.location.pathname}${anchor}`;
+            if (typeof navigator !== "undefined" && navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(fullUrl).then(() => {
+                    btn.textContent = "✓ Copied";
+                    setTimeout(() => { btn.textContent = "🔗 Copy Link"; }, 1600);
+                }).catch(() => {});
+            } else {
+                btn.textContent = "✓ Copied";
+                setTimeout(() => { btn.textContent = "🔗 Copy Link"; }, 1600);
+            }
+        });
+    }
+
+    // Inject inline ▶ Watch / ▶ Short / 🎙️ Play buttons into ranked Top-15 drawers on / and /videos/.
+    function initRankedDrawerWatchButtons() {
+        document.querySelectorAll(".video-ranked-drawers details").forEach(details => {
+            const drawerKey = details.getAttribute("data-video-drawer") || "";
+            const isShort = drawerKey.endsWith("-shorts");
+            const isPod = drawerKey === "nubenetes-podcasts";
+            details.querySelectorAll("li").forEach(li => {
+                if (li.querySelector(".v2-drawer-watch")) return;
+                const anchors = Array.from(li.querySelectorAll("a[href]"));
+                const ytLink = anchors.find(a => {
+                    const h = a.getAttribute("href") || "";
+                    return h.includes("youtube.com/watch") || h.includes("youtube.com/shorts");
+                });
+                if (!ytLink) return;
+                const ytHref = ytLink.getAttribute("href") || "";
+                const m = ytHref.match(/(?:[?&]v=|\/shorts\/)([A-Za-z0-9_-]{11})/);
+                if (!m) return;
+                const vid = m[1];
+                const titleLink = anchors[0];
+                const titleTxt = titleLink ? (titleLink.textContent || "YouTube Video").trim() : "YouTube Video";
+                const btn = document.createElement("button");
+                btn.type = "button";
+                btn.className = "v2-inline-watch v2-drawer-watch";
+                btn.setAttribute("data-yt-embed", `https://www.youtube-nocookie.com/embed/${vid}`);
+                btn.setAttribute("data-yt-raw", ytHref);
+                btn.setAttribute("data-yt-short", isShort ? "1" : "0");
+                btn.setAttribute("data-yt-title", titleTxt);
+                btn.textContent = isShort ? "▶ Short" : (isPod ? "🎙️ Play" : "▶ Watch");
+                ytLink.parentNode.insertBefore(btn, ytLink);
+                ytLink.parentNode.insertBefore(document.createTextNode(" "), ytLink);
+            });
         });
     }
 
@@ -1839,8 +2289,11 @@
 
         const searchInput = controls.querySelector("#nb-vidhub-search");
         const searchClear = controls.querySelector("#nb-vidhub-clear");
+        const domainSelect = controls.querySelector("#nb-vidhub-domain");
         const pillRow = controls.querySelector(".nb-vidhub-pill-row");
-        const pills = Array.from(controls.querySelectorAll(".nb-vidhub-pill"));
+        const pills = Array.from(controls.querySelectorAll("[data-vh-filter]"));
+        const cloudToolbar = controls.querySelector(".nb-vidhub-cloud-row");
+        const cloudPills = Array.from(controls.querySelectorAll("[data-vh-cloud]"));
         const resetBtn = controls.querySelector("#nb-vidhub-reset");
         const visibleEl = controls.querySelector("#nb-vidhub-visible");
         const totalEl = controls.querySelector("#nb-vidhub-total");
@@ -1848,9 +2301,22 @@
         const emptyResetBtn = emptyEl ? emptyEl.querySelector("#nb-vidhub-empty-reset") : null;
 
         setupToolbarRovingTabindex(pillRow);
+        setupToolbarRovingTabindex(cloudToolbar);
+
+        const toSlug = (s) => String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+        const CLOUD_PATTERNS = {
+            azure: /\b(azure|aks|avm|bicep|entra|foundry|aro)\b/,
+            aws: /\b(aws|eks|fargate|bedrock|karpenter|re:invent|cloudformation)\b/,
+            gcp: /\b(gcp|google cloud|gke|vertex ai|cloud run|gemini cloud assist)\b/,
+            openshift: /\b(openshift|aro|ocp|hypershift|red hat|rhbk|ossm)\b/,
+            kubernetes: /\b(kubernetes|k8s|aks|eks|gke|kubecon|k3s|talos|rke2|nvke)\b/,
+            "ai-mcp": /\b(mcp|agentic|ai agent|ai agents|sre agent|ops agent|llm|vllm|foundry|rag|okf|graphrag|skillevaluator)\b/,
+            "ebpf-otel": /\b(ebpf|opentelemetry|otel|obi|cilium|grafana|alloy|prometheus|observability|datadog|slo|sli)\b/
+        };
 
         const tables = Array.from(contentArea.querySelectorAll("table"));
         const rowsMeta = [];
+        const domainMap = new Map();
 
         tables.forEach(table => {
             let prev = table.previousElementSibling;
@@ -1877,6 +2343,10 @@
                 }
             }
             const isVendorSection = sectionH2.includes("Official Cloud Vendor");
+            const rawDomainLabel = isVendorSection
+                ? "Official Cloud Vendor Courses"
+                : (sectionH3 ? (sectionH3.textContent || "").trim() : sectionH2);
+            const domainKey = toSlug(rawDomainLabel || "other");
             const tableRows = Array.from(table.querySelectorAll("tr"));
 
             tableRows.forEach(row => {
@@ -1920,14 +2390,27 @@
                     }
                 }
 
-                const rowText = (row.textContent || "").toLowerCase();
+                const cellEls = Array.from(row.querySelectorAll("td"));
+                const rowText = (cellEls.length > 0 ? cellEls.map(c => c.textContent || "").join(" ") : (row.textContent || "")).toLowerCase();
+                const fullText = `${rowText} ${(rawDomainLabel || "").toLowerCase()}`;
+                const clouds = new Set();
+                Object.keys(CLOUD_PATTERNS).forEach(ck => {
+                    if (CLOUD_PATTERNS[ck].test(fullText)) clouds.add(ck);
+                });
+                if (!domainMap.has(domainKey)) {
+                    domainMap.set(domainKey, { label: rawDomainLabel, count: 0 });
+                }
+                domainMap.get(domainKey).count++;
+
                 rowsMeta.push({
                     row,
                     table,
                     sectionH2El,
                     h2Admonitions,
                     sectionH3,
-                    text: rowText,
+                    domainKey,
+                    clouds,
+                    text: fullText,
                     isVendor: isVendorSection,
                     isNubenetes: !isVendorSection,
                     isPodcast: plistId === "PLBMAtCXWYfZA" || plistId === "PLB-3xSV3dAoU" || rowText.includes("podcast"),
@@ -1937,9 +2420,26 @@
             });
         });
 
+        if (domainSelect && domainMap.size > 0) {
+            const firstOpt = document.createElement("option");
+            firstOpt.value = "all";
+            firstOpt.textContent = `All ${domainMap.size} Engineering Domains (${rowsMeta.length})`;
+            const opts = [firstOpt];
+            domainMap.forEach((info, key) => {
+                const o = document.createElement("option");
+                o.value = key;
+                o.textContent = `${info.label} (${info.count})`;
+                opts.push(o);
+            });
+            domainSelect.replaceChildren(...opts);
+        }
+
         if (totalEl) totalEl.textContent = String(rowsMeta.length);
         const validFilters = new Set(["all", "nubenetes", "vendor", "podcast", "spanish", "blueprint"]);
+        const validClouds = new Set(["all", ...Object.keys(CLOUD_PATTERNS)]);
         let activeFilter = "all";
+        let activeCloud = "all";
+        let activeDomain = "all";
 
         const matchesFilterKey = (item, key) => {
             if (key === "nubenetes") return item.isNubenetes;
@@ -1950,6 +2450,9 @@
             return true;
         };
 
+        const matchesCloudKey = (item, key) => key === "all" || (item.clouds && item.clouds.has(key));
+        const matchesDomainKey = (item, key) => key === "all" || item.domainKey === key;
+
         const syncUrl = (q) => {
             try {
                 const url = new URL(window.location.href);
@@ -1957,6 +2460,10 @@
                 else url.searchParams.delete("q");
                 if (activeFilter !== "all") url.searchParams.set("filter", activeFilter);
                 else url.searchParams.delete("filter");
+                if (activeCloud !== "all") url.searchParams.set("cloud", activeCloud);
+                else url.searchParams.delete("cloud");
+                if (activeDomain !== "all") url.searchParams.set("domain", activeDomain);
+                else url.searchParams.delete("domain");
                 window.history.replaceState(null, "", url.pathname + url.search + url.hash);
             } catch (_) {
                 // Ignore sandboxed history errors.
@@ -1967,16 +2474,27 @@
             const q = (searchInput ? searchInput.value : "").trim().toLowerCase();
             if (searchClear) searchClear.hidden = !q;
 
-            // Update per-pill counts scoped to active search query.
+            // Update per-pill counts scoped to active search + domain + other group.
             pills.forEach(p => {
                 const key = p.getAttribute("data-vh-filter") || "all";
                 const cntEl = p.querySelector(".v2-pill-count");
                 let cnt = 0;
                 rowsMeta.forEach(item => {
-                    if (matchesSearchTokens(item.text, q) && matchesFilterKey(item, key)) cnt++;
+                    if (matchesSearchTokens(item.text, q) && matchesDomainKey(item, activeDomain) && matchesCloudKey(item, activeCloud) && matchesFilterKey(item, key)) cnt++;
                 });
                 if (cntEl) cntEl.textContent = String(cnt);
                 p.classList.toggle("v2-pill--zero", cnt === 0 && key !== activeFilter);
+            });
+
+            cloudPills.forEach(p => {
+                const key = p.getAttribute("data-vh-cloud") || "all";
+                const cntEl = p.querySelector(".v2-pill-count");
+                let cnt = 0;
+                rowsMeta.forEach(item => {
+                    if (matchesSearchTokens(item.text, q) && matchesDomainKey(item, activeDomain) && matchesFilterKey(item, activeFilter) && matchesCloudKey(item, key)) cnt++;
+                });
+                if (cntEl) cntEl.textContent = String(cnt);
+                p.classList.toggle("v2-pill--zero", cnt === 0 && key !== activeCloud);
             });
 
             let visibleCount = 0;
@@ -1988,7 +2506,9 @@
             rowsMeta.forEach(item => {
                 const okQ = matchesSearchTokens(item.text, q);
                 const okF = matchesFilterKey(item, activeFilter);
-                const show = okQ && okF;
+                const okC = matchesCloudKey(item, activeCloud);
+                const okD = matchesDomainKey(item, activeDomain);
+                const show = okQ && okF && okC && okD;
                 item.row.classList.toggle("v2-filtered-hidden", !show);
                 if (show) {
                     visibleCount++;
@@ -2023,7 +2543,7 @@
             });
 
             if (visibleEl) visibleEl.textContent = String(visibleCount);
-            if (resetBtn) resetBtn.hidden = !(q || activeFilter !== "all");
+            if (resetBtn) resetBtn.hidden = !(q || activeFilter !== "all" || activeCloud !== "all" || activeDomain !== "all");
             if (emptyEl) emptyEl.hidden = visibleCount !== 0;
             if (pushUrl) syncUrl(q);
         };
@@ -2035,10 +2555,19 @@
                 p.classList.toggle("active", isAct);
                 p.setAttribute("aria-pressed", String(isAct));
             });
+            cloudPills.forEach(p => {
+                const key = p.getAttribute("data-vh-cloud") || "all";
+                const isAct = key === activeCloud;
+                p.classList.toggle("active", isAct);
+                p.setAttribute("aria-pressed", String(isAct));
+            });
         };
 
         const resetAll = () => {
             activeFilter = "all";
+            activeCloud = "all";
+            activeDomain = "all";
+            if (domainSelect) domainSelect.value = "all";
             if (searchInput) {
                 searchInput.value = "";
                 searchInput.focus();
@@ -2047,13 +2576,20 @@
             applyCatalogFilter(true);
         };
 
-        // Restore shareable URL state (?q=&filter=).
+        // Restore shareable URL state (?q=&filter=&cloud=&domain=).
         try {
             const params = new URLSearchParams(window.location.search);
             const initQ = (params.get("q") || "").trim();
             const initF = (params.get("filter") || "").trim().toLowerCase();
+            const initC = (params.get("cloud") || "").trim().toLowerCase();
+            const initD = (params.get("domain") || "").trim().toLowerCase();
             if (initQ && searchInput) searchInput.value = initQ;
             if (initF && validFilters.has(initF)) activeFilter = initF;
+            if (initC && validClouds.has(initC)) activeCloud = initC;
+            if (initD && domainMap.has(initD)) {
+                activeDomain = initD;
+                if (domainSelect) domainSelect.value = initD;
+            }
         } catch (_) {
             // Ignore URL parsing errors.
         }
@@ -2078,9 +2614,22 @@
                 applyCatalogFilter(true);
             });
         }
+        if (domainSelect) {
+            domainSelect.addEventListener("change", () => {
+                activeDomain = domainSelect.value || "all";
+                applyCatalogFilter(true);
+            });
+        }
         pills.forEach(p => {
             p.addEventListener("click", () => {
                 activeFilter = p.getAttribute("data-vh-filter") || "all";
+                syncPills();
+                applyCatalogFilter(true);
+            });
+        });
+        cloudPills.forEach(p => {
+            p.addEventListener("click", () => {
+                activeCloud = p.getAttribute("data-vh-cloud") || "all";
                 syncPills();
                 applyCatalogFilter(true);
             });
@@ -2900,6 +3449,11 @@
         const anchor = document.getElementById(anchorId);
         if (!anchor) return;
 
+        const filterContainer = document.querySelector(".v2-filter-container");
+        if (filterContainer && typeof filterContainer.__exitCardsView === "function") {
+            filterContainer.__exitCardsView();
+        }
+
         let details = anchor.nextElementSibling;
         while (details && details.tagName !== "DETAILS") {
             details = details.nextElementSibling;
@@ -2922,6 +3476,7 @@
         initFilterWidget();
         initBlueprintGallery();
         initVideoHubCatalogFilter();
+        initRankedDrawerWatchButtons();
         initTopicMapFilter();
         initDigestFilter();
         initTagsIndexFilter();
@@ -2932,6 +3487,7 @@
 
     bindTagClicksOnce();
     bindCatIntelActionsOnce();
+    bindVideoCopyOnce();
     bindVideoHashOnce();
     bindSlashShortcutOnce();
     bindBlueprintLightboxOnce();

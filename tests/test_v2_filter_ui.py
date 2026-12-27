@@ -1314,6 +1314,169 @@ console.log(JSON.stringify(result));
         self.assertTrue(res["stayedOpenAfterBounce"])
         self.assertFalse(res["iframeAfterClose"])
 
+    def test_video_dimension_chapters_cards_expand_tags_drawers_and_vidhub_cloud_domain(self):
+        # 1. Learning Dimension page: chapter select, Cards/List switcher, Expand all, tag click, summary watch btn
+        sub_html = """
+        <h1>AI Agents and MCP</h1>
+        <div id="curated-resources" class="v2-resources-start"></div>
+        <h2>AI Engineering</h2>
+        <div id="video-ai1" class="v2-video-anchor"></div>
+        <details class="note">
+          <summary>🎬 ⭐ @nubenetes · Agent Architecture (12:00)</summary>
+          <div class="video-lazy-container" data-video-id="ai1" data-video-url="https://www.youtube-nocookie.com/embed/ai1" data-watch-url="https://www.youtube.com/watch?v=ai1" data-thumb="https://i.ytimg.com/vi/ai1/mqdefault.jpg" data-channel="nubenetes" data-format="deep-dive" data-duration-sec="720" data-year="2026" data-tags="NUBENETES|DEEP-DIVE|AZURE|AI-MCP" data-hub-url="/azure/" data-hub-label="Azure Hub" data-takeaway="Agentic Azure architecture summary."></div>
+          <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="AZURE">[AZURE]</span><span class="md-tag" data-vtag="AI-MCP">[AI &amp; MCP]</span></div></div>
+        </details>
+        <h2>Security and IAM</h2>
+        <div id="video-sec1" class="v2-video-anchor"></div>
+        <details class="note">
+          <summary>🎬 ⭐ @nubenetes · Zero Trust MCP (8:30)</summary>
+          <div class="video-lazy-container" data-video-id="sec1" data-video-url="https://www.youtube-nocookie.com/embed/sec1" data-watch-url="https://www.youtube.com/watch?v=sec1" data-thumb="https://i.ytimg.com/vi/sec1/mqdefault.jpg" data-channel="nubenetes" data-format="deep-dive" data-duration-sec="510" data-year="2026" data-tags="NUBENETES|DEEP-DIVE|SECURITY|AI-MCP" data-hub-url="/kubernetes-security/" data-hub-label="K8s Security Hub" data-takeaway="MCP Zero Trust defense in depth."></div>
+          <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="SECURITY">[SECURITY &amp; IAM]</span></div></div>
+        </details>
+        """
+        res1 = self._run_node_harness(
+            """
+            const { doc, history, content } = createEnv(
+              "https://nubenetes.com/videos/ai-agents/",
+              """ + json.dumps(sub_html) + """
+            );
+            const hasSubSelect = Boolean(content.querySelector(".v2-subtopic-select"));
+            const hasSummaryThumb = content.querySelectorAll(".v2-vid-row-thumb").length;
+            const hasSummaryWatch = content.querySelectorAll(".v2-summary-watch").length;
+
+            // Chapter filter select narrows to 1 video
+            const sel = content.querySelector(".v2-subtopic-select");
+            sel.value = "security-and-iam";
+            sel.dispatchEvent({ type: "change" });
+            const chapVis = content.querySelectorAll("details.note").filter(d => !d.classList.contains("v2-filtered-hidden")).length;
+            const chapUrl = history.lastUrl;
+
+            // Reset & Expand all
+            content.querySelector(".v2-reset-btn").click();
+            const expBtn = content.querySelector(".v2-expand-toggle");
+            expBtn.click();
+            const allOpen = content.querySelectorAll("details.note").every(d => d.open);
+            expBtn.click();
+            const allClosed = content.querySelectorAll("details.note").every(d => !d.open);
+
+            // Switch to Cards view
+            content.querySelector('.v2-view-btn[data-video-view="cards"]').click();
+            const cardsCount = content.querySelectorAll(".nb-vid-card").length;
+            const viewUrl = history.lastUrl;
+            const originHidden = content.querySelector("#video-ai1").classList.contains("v2-cards-origin-hidden");
+
+            // Clicking #video-ai1 via Reset restores list view cleanly
+            content.querySelector(".v2-reset-btn").click();
+            const cardsRemoved = !content.querySelector(".v2-video-cards-wrap");
+
+            // Click AZURE md-tag[data-vtag] badge to filter
+            const azTag = content.querySelector('.md-tag[data-vtag="AZURE"]');
+            doc.dispatchEvent({ type: "click", target: azTag });
+            const tagVis = content.querySelectorAll("details.note").filter(d => !d.classList.contains("v2-filtered-hidden")).length;
+
+            return { hasSubSelect, hasSummaryThumb, hasSummaryWatch, chapVis, chapUrl, allOpen, allClosed, cardsCount, viewUrl, originHidden, cardsRemoved, tagVis };
+            """
+        )
+        self.assertTrue(res1["hasSubSelect"])
+        self.assertEqual(res1["hasSummaryThumb"], 2)
+        self.assertEqual(res1["hasSummaryWatch"], 2)
+        self.assertEqual(res1["chapVis"], 1)
+        self.assertIn("sec=security-and-iam", res1["chapUrl"])
+        self.assertTrue(res1["allOpen"])
+        self.assertTrue(res1["allClosed"])
+        self.assertEqual(res1["cardsCount"], 2)
+        self.assertIn("view=cards", res1["viewUrl"])
+        self.assertTrue(res1["originHidden"])
+        self.assertTrue(res1["cardsRemoved"])
+        self.assertEqual(res1["tagVis"], 1)
+
+        # 2. Ranked drawer ▶ Watch / ▶ Short injection + /videos/ Domain & Cloud filter
+        hub_html = """
+        <h1>Agentic Video Hub</h1>
+        <div class="video-ranked-drawers">
+          <details data-video-drawer="nubenetes-en-shorts">
+            <summary>Top Shorts</summary>
+            <ol>
+              <li><a href="/videos/ai-agents/#video-abcdefghijk">Short Title</a> · <a href="https://www.youtube.com/shorts/abcdefghijk">YouTube</a></li>
+            </ol>
+          </details>
+          <details data-video-drawer="nubenetes-en-long">
+            <summary>Top Deep Dives</summary>
+            <ol>
+              <li><a href="/videos/cloud-native/#video-12345678901">Long Talk</a> · <a href="https://www.youtube.com/watch?v=12345678901">YouTube</a></li>
+            </ol>
+          </details>
+        </div>
+        <div class="nb-vidhub-controls">
+          <input type="search" id="nb-vidhub-search" />
+          <button type="button" id="nb-vidhub-clear" hidden>&times;</button>
+          <select id="nb-vidhub-domain"><option value="all">All</option></select>
+          <span id="nb-vidhub-visible">0</span>
+          <span id="nb-vidhub-total">0</span>
+          <button type="button" id="nb-vidhub-reset" hidden>Reset</button>
+          <div class="nb-vidhub-pill-row" role="toolbar" focusgroup="toolbar wrap">
+            <button type="button" class="nb-vidhub-pill active" data-vh-filter="all" aria-pressed="true"><span class="v2-pill-count">0</span></button>
+            <button type="button" class="nb-vidhub-pill" data-vh-filter="vendor" aria-pressed="false"><span class="v2-pill-count">0</span></button>
+            <button type="button" class="nb-vidhub-pill" data-vh-filter="nubenetes" aria-pressed="false"><span class="v2-pill-count">0</span></button>
+          </div>
+          <div class="nb-vidhub-pill-row nb-vidhub-cloud-row" role="toolbar" focusgroup="toolbar wrap">
+            <button type="button" class="nb-vidhub-pill nb-vidhub-cloud active" data-vh-cloud="all" aria-pressed="true"><span class="v2-pill-count">0</span></button>
+            <button type="button" class="nb-vidhub-pill nb-vidhub-cloud" data-vh-cloud="azure" aria-pressed="false"><span class="v2-pill-count">0</span></button>
+            <button type="button" class="nb-vidhub-pill nb-vidhub-cloud" data-vh-cloud="aws" aria-pressed="false"><span class="v2-pill-count">0</span></button>
+          </div>
+        </div>
+        <div id="nb-vidhub-empty" hidden><button type="button" id="nb-vidhub-empty-reset">Reset</button></div>
+        <h2>Official Cloud Vendor Video Courses and Learning Playlists</h2>
+        <table>
+          <tr><th>Provider</th><th>Playlist</th></tr>
+          <tr><td>Microsoft Azure</td><td><a href="https://www.youtube.com/playlist?list=PLfdgU1_-HAx8">AKS Course</a></td></tr>
+          <tr><td>AWS Events</td><td><a href="https://www.youtube.com/playlist?list=PL2yQDdvlhXf-Gzj7psv0r9d1u9_yYAGus">AWS re:Invent EKS</a></td></tr>
+        </table>
+        <h2>Official Nubenetes NotebookLM Video Playlists</h2>
+        <h3>AI Agents</h3>
+        <table>
+          <tr><th>Dimension</th><th>Playlist</th></tr>
+          <tr><td>Azure SRE Agent</td><td><a href="https://www.youtube.com/playlist?list=PLRghby2v9o6Q">SRE Agent on Azure</a></td></tr>
+        </table>
+        """
+        res2 = self._run_node_harness(
+            """
+            const { content, history } = createEnv(
+              "https://nubenetes.com/videos/",
+              """ + json.dumps(hub_html) + """
+            );
+            const drawerWatchBtns = content.querySelectorAll(".v2-drawer-watch");
+            const shortBtnText = drawerWatchBtns[0] ? drawerWatchBtns[0].textContent : "";
+            const longBtnText = drawerWatchBtns[1] ? drawerWatchBtns[1].textContent : "";
+
+            // Azure cloud filter -> 2 (AKS Course + SRE Agent on Azure)
+            content.querySelector('[data-vh-cloud="azure"]').click();
+            const azureVis = content.querySelector("#nb-vidhub-visible").textContent;
+            // Combine with vendor pill -> 1 (AKS Course)
+            content.querySelector('[data-vh-filter="vendor"]').click();
+            const azureVendorVis = content.querySelector("#nb-vidhub-visible").textContent;
+            const comboUrl = history.lastUrl;
+
+            // Reset & filter by Domain select -> AI Agents (1)
+            content.querySelector("#nb-vidhub-reset").click();
+            const domSel = content.querySelector("#nb-vidhub-domain");
+            const domOpts = domSel.children.map(o => o.value);
+            domSel.value = "ai-agents";
+            domSel.dispatchEvent({ type: "change" });
+            const domVis = content.querySelector("#nb-vidhub-visible").textContent;
+            return { drawerWatchCount: drawerWatchBtns.length, shortBtnText, longBtnText, azureVis, azureVendorVis, comboUrl, domOpts, domVis };
+            """
+        )
+        self.assertEqual(res2["drawerWatchCount"], 2)
+        self.assertEqual(res2["shortBtnText"], "▶ Short")
+        self.assertEqual(res2["longBtnText"], "▶ Watch")
+        self.assertEqual(res2["azureVis"], "2")
+        self.assertEqual(res2["azureVendorVis"], "1")
+        self.assertIn("cloud=azure", res2["comboUrl"])
+        self.assertIn("filter=vendor", res2["comboUrl"])
+        self.assertIn("ai-agents", res2["domOpts"])
+        self.assertEqual(res2["domVis"], "1")
+
     def test_css_and_js_compatibility_guards(self):
         css = ELITE_CSS.read_text(encoding="utf-8")
         for token in (
@@ -1329,6 +1492,10 @@ console.log(JSON.stringify(result));
             "dialog.nb-yt-theatre:modal",
             ".v2-inline-watch",
             ".nb-vidhub-controls",
+            ".nb-vid-dim-grid",
+            ".nb-viddim-intel",
+            ".v2-vid-row-thumb",
+            ".nb-vid-card-grid",
             ".nb-tm-controls",
             ".nb-digest-controls",
             ".nb-tags-controls",
@@ -1349,6 +1516,7 @@ console.log(JSON.stringify(result));
             "ensureBlueprintLightbox",
             "ensureVideoTheatreModal",
             "initVideoHubCatalogFilter",
+            "initRankedDrawerWatchButtons",
             "initTopicMapFilter",
             "initDigestFilter",
             "initTagsIndexFilter",
