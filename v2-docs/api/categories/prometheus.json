@@ -4,15 +4,15 @@
   "title": "Prometheus",
   "dimension": "Architectural Foundations",
   "url": "https://nubenetes.com/prometheus/",
-  "resource_count": 139,
-  "fresh_2025_2026_count": 39,
+  "resource_count": 140,
+  "fresh_2025_2026_count": 40,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[DE FACTO STANDARD]",
     "[LEGACY]",
+    "[EMERGING]",
     "[ENTERPRISE-STABLE]",
     "[CASE STUDY]",
-    "[EMERGING]",
     "[GPU]",
     "[GUIDE]"
   ],
@@ -396,6 +396,19 @@
       "summary": "Official architectural overview of PROM-116 and Distributed Prometheus.rs, exploring modular Rust crates and Apache Arrow/DataFusion/Parquet columnar storage for horizontally scalable metrics."
     },
     {
+      "title": "Managed Prometheus in AWS",
+      "url": "https://nubenetes.com/aws-monitoring/#aws-managed-services-for-prometheus-and-grafana",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Managed Prometheus in AWS: Curated technical resource in Prometheus."
+    },
+    {
       "title": "Apache ActiveMQ Artemis Metrics",
       "url": "https://artemis.apache.org/components/artemis/documentation/latest/metrics.html",
       "year": "2024",
@@ -654,19 +667,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Official operational guidelines for ActiveMQ Classic. Walks developers through configuring JMX performance statistics, thread monitoring, and telemetry collection with tools like Telegraf."
-    },
-    {
-      "title": "Amazon Managed Service for Prometheus",
-      "url": "https://aws.amazon.com/prometheus",
-      "year": "2026",
-      "stars": 0,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "AWS fully-managed metric service designed around open-source Cortex core architecture. Automatically scales telemetry storage, ingestion, and query resources in secure enterprise environments."
     }
   ]
 }

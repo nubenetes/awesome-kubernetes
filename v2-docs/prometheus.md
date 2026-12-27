@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Prometheus"
 dimension: "Architectural Foundations"
-resource_count: 139
-fresh_2025_2026_count: 39
+resource_count: 140
+fresh_2025_2026_count: 40
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/prometheus.md"
@@ -15,7 +15,7 @@ search:
 # Prometheus
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Architectural Foundations</span><span class="v2-intel-chip"><strong>139</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>39</strong> Fresh (2025–2026)</span><span class="v2-intel-chip v2-intel-chip--cncf"><strong>2</strong> CNCF</span><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 139 Links ↓</a><a class="v2-intel-v1" href="/v1/prometheus/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Architectural Foundations</span><span class="v2-intel-chip"><strong>140</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>40</strong> Fresh (2025–2026)</span><span class="v2-intel-chip v2-intel-chip--cncf"><strong>2</strong> CNCF</span><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 140 Links ↓</a><a class="v2-intel-v1" href="/v1/prometheus/">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="https://www.youtube.com/playlist?list=PLZhOsH66dFmw">eBPF Kernel Telemetry &amp; Prometheus</a> · <a href="https://www.youtube.com/playlist?list=PLBUzSeBwfM7M">SLAs, SLOs &amp; Error Budgets</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
@@ -305,6 +305,9 @@ search:
 
   - [influxdb-templates](https://github.com/influxdata/community-templates) <span class='md-tag md-tag--info'>⭐ 377</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-11-02'>🟢 2026-11</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for influxdb-templates covering InfluxDB and InfluxDB Templates in Prometheus (github.com).
   - [dzone: Flux queries](https://dzone.com/articles/flux-windowing-and-aggregation)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: Flux queries covering InfluxDB and InfluxDB Templates in Prometheus (dzone.com).
+## Managed Prometheus In AWS
+
+  - **(2026)** [Managed Prometheus in AWS](https://nubenetes.com/aws-monitoring/#aws-managed-services-for-prometheus-and-grafana) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Managed Prometheus in AWS: Curated technical resource in Prometheus.
 ## Scalability High Availability HA And Long-term Storage
 
   - **(2026)** [Exploring Distributed Prometheus.rs: Horizontally Scalable Metrics in Rust](https://prometheus.io/blog/2026/11/26/exploring-horizontally-scalable-prometheus-in-rust) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Official architectural overview of PROM-116 and Distributed Prometheus.rs, exploring modular Rust crates and Apache Arrow/DataFusion/Parquet columnar storage for horizontally scalable metrics.

@@ -43,7 +43,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <a class="topic-heatcell th-5" href="/linux/" title="Linux — 202 resources"><span class="topic-heatcell__name">Linux</span><span class="topic-heatcell__n">202</span></a>
 <a class="topic-heatcell th-5" href="/cheatsheets/" title="Cheatsheets — 190 resources"><span class="topic-heatcell__name">Cheatsheets</span><span class="topic-heatcell__n">190</span></a>
 <a class="topic-heatcell th-5" href="/monitoring/" title="Monitoring — 185 resources"><span class="topic-heatcell__name">Monitoring</span><span class="topic-heatcell__n">185</span></a>
-<a class="topic-heatcell th-5" href="/prometheus/" title="Prometheus — 139 resources"><span class="topic-heatcell__name">Prometheus</span><span class="topic-heatcell__n">139</span></a>
+<a class="topic-heatcell th-5" href="/prometheus/" title="Prometheus — 140 resources"><span class="topic-heatcell__name">Prometheus</span><span class="topic-heatcell__n">140</span></a>
 <a class="topic-heatcell th-5" href="/other-awesome-lists/" title="Other Awesome Lists — 122 resources"><span class="topic-heatcell__name">Other Awesome Lists</span><span class="topic-heatcell__n">122</span></a>
 <a class="topic-heatcell th-4" href="/helm/" title="Helm — 99 resources"><span class="topic-heatcell__name">Helm</span><span class="topic-heatcell__n">99</span></a>
 <a class="topic-heatcell th-4" href="/aws-miscellaneous/" title="AWS Miscellaneous — 50 resources"><span class="topic-heatcell__name">AWS Miscellaneous</span><span class="topic-heatcell__n">50</span></a>
@@ -321,7 +321,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 - **[MkDocs](./mkdocs.md)** <span class="topic-count">26</span>
 - **[Monitoring](./monitoring.md)** <span class="topic-count">185</span>
 - **[Other Awesome Lists](./other-awesome-lists.md)** <span class="topic-count">122</span>
-- **[Prometheus](./prometheus.md)** <span class="topic-count">139</span>
+- **[Prometheus](./prometheus.md)** <span class="topic-count">140</span>
 
 </section>
 

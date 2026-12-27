@@ -43,7 +43,7 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 <a class="v2-heat-tag v2-heat-1" href="#cicd" title="5 resources">Cicd<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-3" href="#cloud-ai" title="101 resources">CLOUD-AI<span class="v2-heat-n">101</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#code-generation" title="3 resources">Code-Generation<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-6" href="#community-tool" title="8225 resources">Community-Tool<span class="v2-heat-n">8225</span></a>
+<a class="v2-heat-tag v2-heat-6" href="#community-tool" title="8224 resources">Community-Tool<span class="v2-heat-n">8224</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#compliance" title="3 resources">Compliance<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#computer-use" title="3 resources">Computer-Use<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#computer-vision" title="5 resources">Computer-Vision<span class="v2-heat-n">5</span></a>
@@ -65,7 +65,7 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 <a class="v2-heat-tag v2-heat-2" href="#edge-ai" title="9 resources">Edge-Ai<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#edge-computing" title="5 resources">Edge-Computing<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#embeddings" title="4 resources">Embeddings<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-5" href="#emerging" title="967 resources">Emerging<span class="v2-heat-n">967</span></a>
+<a class="v2-heat-tag v2-heat-5" href="#emerging" title="969 resources">Emerging<span class="v2-heat-n">969</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#enterprise-ai" title="4 resources">Enterprise-Ai<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-5" href="#enterprise-stable" title="1401 resources">Enterprise-Stable<span class="v2-heat-n">1401</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#etcd" title="3 resources">Etcd<span class="v2-heat-n">3</span></a>
@@ -177,10 +177,10 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 
 1. [De Facto Standard](#de-facto-standard) (1351 resources)
 1. [Enterprise-Stable](#enterprise-stable) (1401 resources)
-1. [Emerging](#emerging) (967 resources)
+1. [Emerging](#emerging) (969 resources)
 1. [Guide](#guide) (1262 resources)
 1. [Case Study](#case-study) (181 resources)
-1. [Community-Tool](#community-tool) (8225 resources)
+1. [Community-Tool](#community-tool) (8224 resources)
 1. [Legacy](#legacy) (678 resources)
 1. [Spanish Content](#spanish-content) (214 resources)
 
@@ -345,7 +345,7 @@ Resources indexed by their primary source language or document format.
 ## Emerging {#emerging}
 
 <details markdown="1">
-<summary>Click to view top 60 of 967 resources under Emerging</summary>
+<summary>Click to view top 60 of 969 resources under Emerging</summary>
 
   - **(2026)** [Perses v0.55.1 Release](https://github.com/perses/perses/releases/tag/v0.55.1) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./aws.md)*
   - **(2026)** [TinyFish Cookbook](https://github.com/tinyfish-io/tinyfish-cookbook) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-AGENTS]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[TOOLS]</span> — *Go to [Section](./agentic-ai-stack.md)*
@@ -401,14 +401,14 @@ Resources indexed by their primary source language or document format.
   - **(2026)** [Discord Presence Theme](https://marketplace.visualstudio.com/items?itemName=icrawl.discord-vscode) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./visual-studio.md)*
   - **(2026)** [harness.io: AutoStopping Rules For Kubernetes Clusters](https://www.harness.io/blog/cloud-autostopping-complements-kubernetes-cluster-autoscaling-cost-savings) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./jenkins-alternatives.md)*
   - **(2026)** [Zipline](https://zipline.fast) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./jenkins-alternatives.md)*
+  - **(2026)** [ArgoCD](https://nubenetes.com/argo) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./jenkins-alternatives.md)*
   - **(2026)** [Agent Substrate: Advancing Kubernetes for Agents at Scale](https://developer.nvidia.com/blog/agent-substrate-advancing-kubernetes-for-agents-at-scale) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [Build Tool-Calling Parsers in Rust with AI Agents](https://developer.nvidia.com/blog/build-tool-calling-parsers-in-rust-with-ai-agents) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [Building the Agent Host Protocol for sessions that continue across devices](https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)](https://simonwillison.net/2026/Dec/5/datasette-agent) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI — Latent Space](https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./ai-agents-mcp.md)*
-  - **(2026)** [Dispatches from O'Reilly: Inside a software factory](https://stackoverflow.blog/2026/11/20/dispatches-from-o-reilly-inside-a-software-factory) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./ai-agents-mcp.md)*
 
-*... and 907 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
+*... and 909 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>
@@ -564,7 +564,7 @@ Resources indexed by their primary source language or document format.
 ## Community-Tool {#community-tool}
 
 <details markdown="1">
-<summary>Click to view top 60 of 8225 resources under Community-Tool</summary>
+<summary>Click to view top 60 of 8224 resources under Community-Tool</summary>
 
   - **(2023)** [tensorchord/envd: Reproducible development environment for AI/ML 🌟](https://github.com/tensorchord/envd) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — *Go to [Section](./mlops.md)*
   - **(2024)** [github.com/idoavrah/terraform-tui: TFTUI - The Terraform textual UI](https://github.com/idoavrah/terraform-tui) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./terraform.md)*
@@ -627,7 +627,7 @@ Resources indexed by their primary source language or document format.
   - **(2024)** [azure.github.io/AppService: General availability of Diagnostics tools for App Service on Linux Node.js apps](https://azure.github.io/AppService/2024/01/05/Diagnose-Tools-for-NodeJs-Linux-apps.html) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./azure.md)*
   - **(2024)** [techcommunity.microsoft.com: Azure Pricing: How to navigate Azure pricing options and resources 🌟](https://techcommunity.microsoft.com/blog/azuregovernanceandmanagementblog/azure-pricing-how-to-navigate-azure-pricing-options-and-resources/4166276) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./finops.md)*
 
-*... and 8165 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
+*... and 8164 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>
