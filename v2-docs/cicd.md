@@ -51,7 +51,7 @@ Combining **[Node Auto-Provisioning (NAP)](https://cloud.google.com/kubernetes-e
 
 <center markdown="1">
 
-[![Next-Generation Cloud-Native Platform Architecture by Nubenetes showing Day 0 to Decommission Lifecycle, Rebuild-Safety, Extreme FinOps and Multi-Engine Two-Repo GitOps](/images/nubenetes_nextgen_platform_lifecycle_finops_multiengine_gitops.svg)](/images/nubenetes_nextgen_platform_lifecycle_finops_multiengine_gitops.svg)
+[![Next-Generation Cloud-Native Platform Architecture by Nubenetes showing Day 0 to Decommission Lifecycle, Rebuild-Safety, Extreme FinOps and Multi-Engine Two-Repo GitOps](/images/nubenetes_nextgen_platform_lifecycle_finops_multiengine_gitops.svg){: width="1600" height="1120" }](/images/nubenetes_nextgen_platform_lifecycle_finops_multiengine_gitops.svg)
 
 </center>
 
@@ -59,7 +59,7 @@ Combining **[Node Auto-Provisioning (NAP)](https://cloud.google.com/kubernetes-e
 
 <center markdown="1">
 
-[![Full-Lifecycle GKE Platform: Google Cloud Architecture Framework (CAF), Keyless GitHub Actions IaC Lifecycle and Objective GKE vs. EKS vs. AKS Comparison by Nubenetes](/images/nubenetes_gke_caf_iac_lifecycle_vs_eks_aks.svg)](/images/nubenetes_gke_caf_iac_lifecycle_vs_eks_aks.svg)
+[![Full-Lifecycle GKE Platform: Google Cloud Architecture Framework (CAF), Keyless GitHub Actions IaC Lifecycle and Objective GKE vs. EKS vs. AKS Comparison by Nubenetes](/images/nubenetes_gke_caf_iac_lifecycle_vs_eks_aks.svg){: width="1600" height="1180" }](/images/nubenetes_gke_caf_iac_lifecycle_vs_eks_aks.svg)
 
 </center>
 
@@ -71,7 +71,7 @@ Combining **[Node Auto-Provisioning (NAP)](https://cloud.google.com/kubernetes-e
 
 <center markdown="1">
 
-[![Azure Pipelines YAML — Anatomy of a CI Pipeline (Trigger, Pool, Stages, Jobs, Steps, Task, Variables) and DevSecOps Foundation by Nubenetes](/images/nubenetes_azure_pipelines_yaml_ci_anatomy.svg)](/images/nubenetes_azure_pipelines_yaml_ci_anatomy.svg)
+[![Azure Pipelines YAML — Anatomy of a CI Pipeline (Trigger, Pool, Stages, Jobs, Steps, Task, Variables) and DevSecOps Foundation by Nubenetes](/images/nubenetes_azure_pipelines_yaml_ci_anatomy.svg){: width="1600" height="1120" }](/images/nubenetes_azure_pipelines_yaml_ci_anatomy.svg)
 
 </center>
 
@@ -162,7 +162,7 @@ az repos policy build create   --organization "https://dev.azure.com/example-org
 
 <center markdown="1">
 
-[![GitHub Copilot App With Azure DevOps Repos Reference Architecture by Nubenetes showing Opt-In Settings Experimental, 5-Step Agentic PR and Agent Merge Flow, Preview Governance Gaps, Signed-In User Attribution and Mandatory Branch Policy Guardrails](/images/nubenetes_github_copilot_azure_devops_repos_governance.svg)](/images/nubenetes_github_copilot_azure_devops_repos_governance.svg)
+[![GitHub Copilot App With Azure DevOps Repos Reference Architecture by Nubenetes showing Opt-In Settings Experimental, 5-Step Agentic PR and Agent Merge Flow, Preview Governance Gaps, Signed-In User Attribution and Mandatory Branch Policy Guardrails](/images/nubenetes_github_copilot_azure_devops_repos_governance.svg){: width="1600" height="1120" }](/images/nubenetes_github_copilot_azure_devops_repos_governance.svg)
 
 </center>
 
@@ -175,7 +175,7 @@ az repos policy build create   --organization "https://dev.azure.com/example-org
 
 <center markdown="1">
 
-[![Azure DevOps Dual-Pipeline CI/CD: Decoupled Terraform Infrastructure and NGINX VM Delivery by Nubenetes](/images/nubenetes_azure_devops_dual_pipeline_terraform_nginx_vm.svg)](/images/nubenetes_azure_devops_dual_pipeline_terraform_nginx_vm.svg)
+[![Azure DevOps Dual-Pipeline CI/CD: Decoupled Terraform Infrastructure and NGINX VM Delivery by Nubenetes](/images/nubenetes_azure_devops_dual_pipeline_terraform_nginx_vm.svg){: width="1600" height="1120" }](/images/nubenetes_azure_devops_dual_pipeline_terraform_nginx_vm.svg)
 
 </center>
 
@@ -316,8 +316,6 @@ stages:
 - **NGINX:** **[NGINX Beginner's Guide](https://nginx.org/en/docs/beginners_guide.html)** — Request routing, configuration validation (`nginx -t`), and graceful reloads.
 
 *Cross-Linked Hubs: [Azure Pipelines YAML Anatomy](cicd.md#architectural-blueprint-azure-pipelines-anatomy-of-yaml-based-ci-pipelines) · [AVM, Terraform and Managed DevOps Pools](terraform.md#architectural-blueprint-avm-terraform-and-github-actions-for-azure) · [Self-Service Azure Platform Engineering Lab](iac.md#architectural-blueprint-self-service-azure-platform-engineering-lab-github-oidc-terraform-golden-paths-and-two-pass-verified-teardown) · [Multi-Region Azure Terraform and Simulated Stacks](terraform.md#architectural-blueprint-multi-region-azure-terraform-and-azure-devops-simulated-stacks-dual-repo-lineage-and-azurerm-v4-modernization) · [Microsoft Azure](azure.md).*
-
-
 
 ## Essential Picks
 

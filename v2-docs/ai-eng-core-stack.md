@@ -106,8 +106,6 @@ Python appears in **68.4%** of 2026 AI Engineer job postings, but production tea
 
 While 80%+ of AI applications start with prompting and [RAG](/ai-rag-okf/), **[PyTorch](https://pytorch.org/tutorials/) (`18.6%`)** remains critical for embeddings and domain adaptation via **PEFT / LoRA / QLoRA** ([Hugging Face LLM Course](https://huggingface.co/learn/llm-course/chapter1/1), [LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch), [OpenAI Cookbook](https://github.com/openai/openai-cookbook)).
 
-
-
 ## Essential Picks
 
 <div class="v2-top-picks" markdown="0">

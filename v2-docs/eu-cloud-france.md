@@ -69,7 +69,6 @@ France has built Europe's most stringent legal and architectural sovereignty eco
     4. **European GenAI with Confidentiality (`Mistral + B200/H100`):** Run [**Mistral AI**](https://mistral.ai) / Codestral / Llama inside [**Scaleway**](https://www.scaleway.com/en) GPU/AI Endpoints, [**OVHcloud**](https://www.ovhcloud.com/en-ie) AI, or dedicated [**DATA4 Paris-Saclay**](https://www.data4group.com/en/european-data-centers-data4-campus) GPU cages via `vLLM` + `llm-d` without touching US LLM endpoints.
     5. **CAC-40 Hybrid M365 + Sovereign Kubernetes Split:** Retain sovereign collaboration/legacy Azure/GCP inside [**Bleu**](https://www.bleucloud.fr/en) / [**S3NS**](https://www.s3ns.io/en), while running stateless high-egress microservices and DORA warm-standby vaults on [**OVHcloud**](https://www.ovhcloud.com/en-ie) / [**Scaleway**](https://www.scaleway.com/en) / [**Clever Cloud**](https://www.clever.cloud).
 
-
 <div id="curated-resources" class="v2-resources-start"></div>
 
 ## French Sovereign Cloud Providers Secnumcloud And AI Factories

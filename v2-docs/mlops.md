@@ -104,7 +104,7 @@ spec:
 
 <center markdown="1">
 
-[![The MLOps Engineer — Production ML and LLMOps Platform Architecture by Nubenetes](/images/nubenetes_mlops_engineer_platform_llmops_architecture.svg)](/images/nubenetes_mlops_engineer_platform_llmops_architecture.svg)
+[![The MLOps Engineer — Production ML and LLMOps Platform Architecture by Nubenetes](/images/nubenetes_mlops_engineer_platform_llmops_architecture.svg){: width="1600" height="1120" }](/images/nubenetes_mlops_engineer_platform_llmops_architecture.svg)
 
 </center>
 
@@ -140,13 +140,11 @@ spec:
 
 <center markdown="1">
 
-[![Kubeflow MCP Server v0.2 Architecture by Nubenetes showing Unified Agentic MLOps across Trainer, Pipelines, Spark Operator, Katib, and Agent Skills](/images/nubenetes_kubeflow_mcp_v02.svg)](https://blog.kubeflow.org/kubeflow-mcp-v0.2/)
+[![Kubeflow MCP Server v0.2 Architecture by Nubenetes showing Unified Agentic MLOps across Trainer, Pipelines, Spark Operator, Katib, and Agent Skills](/images/nubenetes_kubeflow_mcp_v02.svg){: width="1600" height="1020" }](https://blog.kubeflow.org/kubeflow-mcp-v0.2/)
 
 </center>
 
 *Official References &amp; Cross-Linked Hubs: **[Kubeflow MCP Server v0.2](https://blog.kubeflow.org/kubeflow-mcp-v0.2/)** · **[`kubeflow/mcp-server`](https://github.com/kubeflow/mcp-server)** · **[MCP Streamable HTTP Spec](https://modelcontextprotocol.io/specification/2025-03-26/basic/transports)** · **[Agent Skills (`SKILL.md`)](https://agentskills.io/)** · [AI Agents and MCP](ai-agents-mcp.md) · [AI Engineering](ai-engineering.md) · [Kubernetes Operators and Controllers](kubernetes-operators-controllers.md).*
-
-
 
 ## Essential Picks
 

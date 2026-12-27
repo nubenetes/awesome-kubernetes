@@ -63,7 +63,7 @@ module "virtual_network" {
 
 <center markdown="1">
 
-[![AVM + Terraform + GitHub Actions End-to-End Azure Infrastructure Delivery Architecture by Nubenetes](/images/nubenetes_avm_terraform_github_actions.svg)](https://azure.github.io/Azure-Verified-Modules/)
+[![AVM + Terraform + GitHub Actions End-to-End Azure Infrastructure Delivery Architecture by Nubenetes](/images/nubenetes_avm_terraform_github_actions.svg){: width="1600" height="1020" }](https://azure.github.io/Azure-Verified-Modules/)
 
 </center>
 
@@ -85,7 +85,7 @@ module "virtual_network" {
 
 <center markdown="1">
 
-[![The Hidden Risk of AI-Generated Infrastructure in Azure DevSecOps by Nubenetes showing Azure Key Vault 403 Over-Permissive RBAC Trap and 5 Mandatory Governance Controls](/images/nubenetes_ai_generated_iac_hidden_risk_azure_devsecops.svg)](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-devops-introduction)
+[![The Hidden Risk of AI-Generated Infrastructure in Azure DevSecOps by Nubenetes showing Azure Key Vault 403 Over-Permissive RBAC Trap and 5 Mandatory Governance Controls](/images/nubenetes_ai_generated_iac_hidden_risk_azure_devsecops.svg){: width="1600" height="1080" }](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-devops-introduction)
 
 </center>
 
@@ -114,7 +114,7 @@ module "virtual_network" {
 
 <center markdown="1">
 
-[![From Microsoft-Hosted Agents to Azure Managed DevOps Pools by Nubenetes showing Agent Evaluation Journey, VNet Subnet Delegation, Private Endpoint, Private DNS, Workload Identity Federation and Private Terraform Storage State](/images/nubenetes_azure_managed_devops_pools_terraform_private_state.svg)](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/overview)
+[![From Microsoft-Hosted Agents to Azure Managed DevOps Pools by Nubenetes showing Agent Evaluation Journey, VNet Subnet Delegation, Private Endpoint, Private DNS, Workload Identity Federation and Private Terraform Storage State](/images/nubenetes_azure_managed_devops_pools_terraform_private_state.svg){: width="1600" height="1080" }](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/overview)
 
 </center>
 
@@ -127,7 +127,7 @@ module "virtual_network" {
 
 <center markdown="1">
 
-[![Multi-Region Azure Terraform and Azure DevOps — CAF/WAF Dec 2026, Simulated Stacks, Dual-Repo Lineage and Full Lifecycle Pipelines by Nubenetes](/images/nubenetes_azure_terraform_simulated_stacks_modernization.svg)](/images/nubenetes_azure_terraform_simulated_stacks_modernization.svg)
+[![Multi-Region Azure Terraform and Azure DevOps — CAF/WAF Dec 2026, Simulated Stacks, Dual-Repo Lineage and Full Lifecycle Pipelines by Nubenetes](/images/nubenetes_azure_terraform_simulated_stacks_modernization.svg){: width="1600" height="1210" }](/images/nubenetes_azure_terraform_simulated_stacks_modernization.svg)
 
 </center>
 
@@ -194,7 +194,7 @@ stages:
 
 <center markdown="1">
 
-[![Terraform and OpenTofu State Disaster Recovery and HCP Migration: terrafound vs. Terraformer vs. aztfexport by Nubenetes](/images/nubenetes_terraform_state_recovery_terrafound_vs_terraformer.svg)](/images/nubenetes_terraform_state_recovery_terrafound_vs_terraformer.svg)
+[![Terraform and OpenTofu State Disaster Recovery and HCP Migration: terrafound vs. Terraformer vs. aztfexport by Nubenetes](/images/nubenetes_terraform_state_recovery_terrafound_vs_terraformer.svg){: width="1600" height="1120" }](/images/nubenetes_terraform_state_recovery_terrafound_vs_terraformer.svg)
 
 </center>
 
@@ -251,8 +251,6 @@ terraform {
 
 *Cross-Linked Hubs: [AVM, Terraform and Managed DevOps Pools](terraform.md#architectural-blueprint-avm-terraform-and-github-actions-for-azure) · [AWS IaC Hub](aws-iac.md) · [Multi-Region Azure Simulated Stacks](terraform.md#architectural-blueprint-multi-region-azure-terraform-and-azure-devops-simulated-stacks-dual-repo-lineage-and-azurerm-v4-modernization) · [IaC Control Planes](iac.md).*
 
-
-
 ## Essential Picks
 
 <div class="v2-top-picks" markdown="0">
@@ -307,7 +305,6 @@ terraform {
 ### Terraform
 
 #### Azure Verified Modules AVM
-
 
 ??? abstract "Architect's Technical Comparison Table"
     | Solution | Maturity | Stars / Pulse | Focus |
@@ -1132,7 +1129,6 @@ terraform {
   - [faun.pub: The Lifecycle of a Terraform Resource — Lifecycle Meta-Argument](https://faun.pub/the-lifecycle-of-a-terraform-resource-lifecycle-meta-argument-3cc4555ec976) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for faun.pub: The Lifecycle of a Terraform Resource — Lifecycle Meta-Argument in the Terraform ecosystem (faun.pub).
   - [itnext.io: How to use Terraform to create a small-scale Cloud Infrastructure 🌟](https://itnext.io/how-to-use-terraform-to-create-a-small-scale-cloud-infrastructure-abf54fabc9dd) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for itnext.io: How to use Terraform to create a small-scale Cloud Infrastructure 🌟 in the Terraform ecosystem (itnext.io).
   - [dzone: Terraform Explained in Five Minutes](https://dzone.com/articles/terraform-explained-in-5-minutes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for dzone: Terraform Explained in Five Minutes in the Terraform ecosystem (dzone.com).
-
 
 ---
 💡 **Explore Related:** [IaC](./iac.md) | [Pulumi](./pulumi.md) | [Crossplane](./crossplane.md)

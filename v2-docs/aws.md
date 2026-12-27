@@ -83,7 +83,7 @@ Ultimately, an AWS landing zone is not merely a multi-account layout—it is the
 
 <center markdown="1">
 
-[![3-Tier Architecture: AWS Security Checklist by Nubenetes showing Public Subnet External ALB with WAF and ACM, Private Subnets Internal ALB and EC2 with IAM Role and SSM, and Zero-Internet DynamoDB Data Tier via VPC Gateway Endpoint and KMS](/images/nubenetes_aws_3tier_security_checklist.svg)](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-security-groups.html)
+[![3-Tier Architecture: AWS Security Checklist by Nubenetes showing Public Subnet External ALB with WAF and ACM, Private Subnets Internal ALB and EC2 with IAM Role and SSM, and Zero-Internet DynamoDB Data Tier via VPC Gateway Endpoint and KMS](/images/nubenetes_aws_3tier_security_checklist.svg){: width="1600" height="1080" }](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-security-groups.html)
 
 </center>
 
@@ -217,22 +217,19 @@ spec:
 
 <center markdown="1">
 
-[![Gold-Standard Production Kubernetes on AWS — EKS Auto Mode Reference Architecture by Nubenetes](/images/nubenetes_aws_eks_auto_mode_gold_standard_architecture.svg)](/images/nubenetes_aws_eks_auto_mode_gold_standard_architecture.svg)
+[![Gold-Standard Production Kubernetes on AWS — EKS Auto Mode Reference Architecture by Nubenetes](/images/nubenetes_aws_eks_auto_mode_gold_standard_architecture.svg){: width="1600" height="1120" }](/images/nubenetes_aws_eks_auto_mode_gold_standard_architecture.svg)
 
 </center>
 
 <center markdown="1">
 
-[![AWS EKS Auto Mode Gold Standard — Why Each Component, Dec 2026 Upgrades and 2027 Roadmap by Nubenetes](/images/nubenetes_aws_eks_auto_mode_2026_2027_evolution_finops.svg)](/images/nubenetes_aws_eks_auto_mode_2026_2027_evolution_finops.svg)
+[![AWS EKS Auto Mode Gold Standard — Why Each Component, Dec 2026 Upgrades and 2027 Roadmap by Nubenetes](/images/nubenetes_aws_eks_auto_mode_2026_2027_evolution_finops.svg){: width="1600" height="1120" }](/images/nubenetes_aws_eks_auto_mode_2026_2027_evolution_finops.svg)
 
 </center>
 
 *Official References (HTTP-200 Verified Documentation):* **[Amazon EKS Auto Mode](https://docs.aws.amazon.com/eks/latest/userguide/automode.html)** · **[EKS Auto Mode Networking](https://docs.aws.amazon.com/eks/latest/userguide/auto-networking.html)** · **[EKS Pod Identity](https://docs.aws.amazon.com/eks/latest/userguide/pod-identities.html)** · **[AWS Karpenter Best Practices](https://docs.aws.amazon.com/eks/latest/best-practices/karpenter.html)** · **[Karpenter Docs](https://karpenter.sh/docs/)** · **[AWS WAF Developer Guide](https://docs.aws.amazon.com/waf/latest/developerguide/waf-chapter.html)** · **[AWS Global Accelerator](https://docs.aws.amazon.com/global-accelerator/latest/dg/what-is-global-accelerator.html)** · **[Amazon RDS Proxy](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/rds-proxy.html)** · **[VPC Gateway Endpoints](https://docs.aws.amazon.com/vpc/latest/privatelink/gateway-endpoints.html)** · **[Grafana Alloy](https://grafana.com/docs/alloy/latest/)** · **[Grafana Loki](https://grafana.com/docs/loki/latest/)** · **[Grafana Tempo](https://grafana.com/docs/tempo/latest/)** · **[Grafana Mimir](https://grafana.com/docs/mimir/latest/)** · **[Argo CD App of Apps](https://argo-cd.readthedocs.io/en/stable/operator-manual/cluster-bootstrapping/)** · **[Argo CD ApplicationSets](https://argo-cd.readthedocs.io/en/stable/operator-manual/applicationset/)** · **[Kyverno Docs](https://kyverno.io/docs/introduction/)** · **[KEDA 2.21 Docs](https://keda.sh/docs/2.21/)** · **[Kubernetes Gateway API](https://gateway-api.sigs.k8s.io/)**.
 
 *Cross-Linked Hubs:* [How Karpenter Scales Kubernetes Nodes](kubernetes-autoscaling.md#architectural-blueprint-how-karpenter-scales-kubernetes-nodes-6-step-lifecycle-and-finops-consolidation) · [Event-Driven Autoscaling: KEDA vs. HPA vs. VPA vs. Knative](kubernetes-autoscaling.md#architectural-blueprint-event-driven-and-scale-to-zero-autoscaling-keda-vs-hpa-vs-vpa-vs-knative) · [Enterprise GitOps with Argo CD v3.6](argo.md#architectural-blueprint-enterprise-gitops-with-argo-cd-v36) · [7 Pillars of Observability with Grafana 13.3.2 OSS](grafana.md#architectural-blueprint-7-pillars-of-observability-with-grafana-1332-oss-and-grafana-cloud) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth).
-
-
-
 
 ## Essential Picks
 

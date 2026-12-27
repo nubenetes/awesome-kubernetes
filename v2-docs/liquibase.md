@@ -46,7 +46,6 @@ description: "Curated, AI-ranked Liquibase resources for the 2026 Cloud Native a
   - [dzone: Introduction to Liquibase and Managing Your Database Source Code](https://dzone.com/articles/introduction-to-liquibase-and-managing-your-databa)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for dzone: Introduction to Liquibase and Managing Your Database Source Code in the Liquibase ecosystem (dzone.com).
   - [dzone: Managing Your Database With Liquibase and Gradle](https://dzone.com/articles/managing-your-database-with-liquibase-and-gradle)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for dzone: Managing Your Database With Liquibase and Gradle in the Liquibase ecosystem (dzone.com).
 
-
 ---
 💡 **Explore Related:** [IaC](./iac.md) | [Terraform](./terraform.md) | [Pulumi](./pulumi.md)
 

@@ -17,7 +17,6 @@ description: "Top Security as Code resources for 2026, AI-ranked: Cloud Custodia
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="https://www.youtube.com/playlist?list=PLIft90MRSSsI">Entra Resource Policy &amp; Terraform</a> · <a href="https://www.youtube.com/playlist?list=PLcCUAwooFb6s">OAuth2, OIDC &amp; Entra ID Zero-Trust</a> · <a href="https://www.youtube.com/playlist?list=PLUt4PJvFTysY">Keycloak &amp; RHBK Enterprise IAM</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
-
 ## Essential Picks
 
 <div class="v2-top-picks" markdown="0">

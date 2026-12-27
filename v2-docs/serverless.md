@@ -57,7 +57,7 @@ Ultimately, an enterprise serverless architecture is not merely a collection of 
 
 <center markdown="1">
 
-[![Enterprise Serverless Architecture by Nubenetes comparing Core Governance Plane, Platform Enablement Plane, and Workload Functions](/images/nubenetes_serverless_core_vs_platform.svg)](https://cloudevents.io/)
+[![Enterprise Serverless Architecture by Nubenetes comparing Core Governance Plane, Platform Enablement Plane, and Workload Functions](/images/nubenetes_serverless_core_vs_platform.svg){: width="1600" height="900" }](https://cloudevents.io/)
 
 </center>
 
@@ -111,13 +111,11 @@ public static bool IsAuthorizedClientCert(string? base64Header, IReadOnlySet<str
 
 <center markdown="1">
 
-[![mTLS (Mutual TLS) Authentication With Azure Functions by Nubenetes](/images/nubenetes_mtls_authentication_azure_functions.svg)](/images/nubenetes_mtls_authentication_azure_functions.svg)
+[![mTLS (Mutual TLS) Authentication With Azure Functions by Nubenetes](/images/nubenetes_mtls_authentication_azure_functions.svg){: width="1600" height="1120" }](/images/nubenetes_mtls_authentication_azure_functions.svg)
 
 </center>
 
 *Cross-Linked Hubs: [Azure Defense-in-Depth Security Checklist](azure.md#architectural-blueprint-azure-defense-in-depth-security-checklist-app-service-private-aks-sql-storage-and-cosmos-db) · [Zero-Trust Workload Identity &amp; PKI](kubernetes-security.md#architectural-blueprint-zero-trust-workload-identity-and-pki-cert-manager-trust-manager-and-spiffe-spire) · [REST APIs vs. Event-Driven Architecture](api.md#architectural-blueprint-rest-apis-vs-event-driven-architecture-synchronous-vs-asynchronous).*
-
-
 
 ## Essential Picks
 

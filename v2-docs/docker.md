@@ -45,11 +45,9 @@ search:
 
 <center markdown="1">
 
-[![Docker + Kubernetes Architecture by Nubenetes showing Packaging Containers vs Orchestrating Clusters](/images/nubenetes_docker_plus_kubernetes_architecture.svg)](/images/nubenetes_docker_plus_kubernetes_architecture.svg)
+[![Docker + Kubernetes Architecture by Nubenetes showing Packaging Containers vs Orchestrating Clusters](/images/nubenetes_docker_plus_kubernetes_architecture.svg){: width="1600" height="1020" }](/images/nubenetes_docker_plus_kubernetes_architecture.svg)
 
 </center>
-
-
 
 ## Essential Picks
 

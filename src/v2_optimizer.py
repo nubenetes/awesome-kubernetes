@@ -55,7 +55,9 @@ from src.k8s_stop_signals_generator import (
 )
 from src.blueprints_gallery import (
     build_curated_homepage_markdown,
+    collapse_excess_blank_lines,
     extract_blueprints_catalog,
+    inject_svg_intrinsic_dimensions,
     render_blueprints_gallery_md,
 )
 from src.v2_video_portal import (
@@ -5685,6 +5687,7 @@ class V2VisionEngine:
             index_md,
             flags=re.DOTALL,
         )
+        index_md = collapse_excess_blank_lines(inject_svg_intrinsic_dimensions(index_md))
 
         # Group by dimension (shared by the Topic Map directory page below).
         # Skip non-nav redirect stubs and uncategorized so /topic-map/ stays clean.
@@ -6870,6 +6873,10 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
                 if not _resolved_bp_href:
                     _resolved_bp_href = "#curated-resources"
                 md = md.replace("{{__BP_FIRST_ANCHOR__}}", html.escape(_resolved_bp_href, quote=True))
+
+            # Normalize SVG intrinsic width/height (prevents CSS aspect-ratio letterboxing)
+            # and collapse excessive multi-blank-line runs outside fenced code blocks.
+            md = collapse_excess_blank_lines(inject_svg_intrinsic_dimensions(md))
 
             # Smart Write: Only update disk if content changed
             target_path = os.path.join(V2_DIR, f_name)

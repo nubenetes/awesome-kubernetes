@@ -86,8 +86,6 @@ Training a 70B–405B+ model emits **terabyte-scale optimizer checkpoints every 
 2. **Tier 1 — Parallel AI Filesystem ([`WEKA`](https://docs.weka.io) / [`VAST Data`](https://www.vastdata.com) / [`DDN`](https://www.ddn.com) [`Lustre`](https://www.lustre.org)):** **Sub-millisecond POSIX + [GPUDirect Storage](https://developer.nvidia.com/gpudirect) RDMA** scaling to hundreds of GB/s–TB/s aggregate, finishing full cluster checkpoints in **&lt; 60 seconds**. Mandatory on every serious pre-training Neocloud engagement ([CoreWeave](https://coreweave.com), [Nebius](https://nebius.com), [Nscale](https://nscale.com), [EuroHPC](https://eurohpc-ju.europa.eu/ai-factories_en)).
 3. **Tier 2 — Sovereign Object Storage (`S3` / [Ceph](https://ceph.io/en)):** Durable model weight artifact registry, raw curated corpus buckets, and [**CoreWeave Tensorizer**](https://github.com/coreweave/tensorizer) / [**Model Streamer**](https://github.com/dsx-ai-factory/model-streamer) fast cold-boot streaming into inference containers.
 
-
-
 ## Essential Picks
 
 <div class="v2-top-picks" markdown="0">

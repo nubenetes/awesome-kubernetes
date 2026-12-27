@@ -44,7 +44,7 @@ search:
 
 <center markdown="1">
 
-[![Modern Apache Kafka 4.x on Kubernetes Architecture by Nubenetes](/images/nubenetes_kafka_4x_kubernetes_architecture.svg)](/images/nubenetes_kafka_4x_kubernetes_architecture.svg)
+[![Modern Apache Kafka 4.x on Kubernetes Architecture by Nubenetes](/images/nubenetes_kafka_4x_kubernetes_architecture.svg){: width="1600" height="1020" }](/images/nubenetes_kafka_4x_kubernetes_architecture.svg)
 
 </center>
 
@@ -93,13 +93,13 @@ Both **[Apache Kafka](https://kafka.apache.org/documentation/#intro_concepts_and
 
 <center markdown="1">
 
-[![Kafka vs. RabbitMQ — Event Streams (Distributed Log) vs. Message Delivery (Smart Queue) Message Lifecycles by Nubenetes](/images/nubenetes_kafka_vs_rabbitmq_queue_vs_log.svg)](/images/nubenetes_kafka_vs_rabbitmq_queue_vs_log.svg)
+[![Kafka vs. RabbitMQ — Event Streams (Distributed Log) vs. Message Delivery (Smart Queue) Message Lifecycles by Nubenetes](/images/nubenetes_kafka_vs_rabbitmq_queue_vs_log.svg){: width="1600" height="1120" }](/images/nubenetes_kafka_vs_rabbitmq_queue_vs_log.svg)
 
 </center>
 
 <center markdown="1">
 
-[![Apache Kafka vs. Modern Event Streaming and Messaging Alternatives by Nubenetes](/images/nubenetes_kafka_vs_alternatives_matrix.svg)](/images/nubenetes_kafka_vs_alternatives_matrix.svg)
+[![Apache Kafka vs. Modern Event Streaming and Messaging Alternatives by Nubenetes](/images/nubenetes_kafka_vs_alternatives_matrix.svg){: width="1600" height="1020" }](/images/nubenetes_kafka_vs_alternatives_matrix.svg)
 
 </center>
 
@@ -137,7 +137,7 @@ For interactive, ultra-low-latency systems (real-time trading, multiplayer coord
 
 <center markdown="1">
 
-[![Kafka Isn't Always the Right Answer — 6 Message Brokers by Delivery Pattern and Stateful Event-Pushing CSP Coroutines by Nubenetes](/images/nubenetes_six_message_brokers_and_stateful_csp_push.svg)](/images/nubenetes_six_message_brokers_and_stateful_csp_push.svg)
+[![Kafka Isn't Always the Right Answer — 6 Message Brokers by Delivery Pattern and Stateful Event-Pushing CSP Coroutines by Nubenetes](/images/nubenetes_six_message_brokers_and_stateful_csp_push.svg){: width="1600" height="1120" }](/images/nubenetes_six_message_brokers_and_stateful_csp_push.svg)
 
 </center>
 
@@ -178,7 +178,7 @@ For interactive, ultra-low-latency systems (real-time trading, multiplayer coord
 
 <center markdown="1">
 
-[![Modern TIBCO BWCE on Kubernetes and OpenShift vs. Apache Kafka 4.x Architecture and Decision Guide by Nubenetes](/images/nubenetes_tibco_bwce_vs_kafka_kubernetes_openshift.svg)](/images/nubenetes_tibco_bwce_vs_kafka_kubernetes_openshift.svg)
+[![Modern TIBCO BWCE on Kubernetes and OpenShift vs. Apache Kafka 4.x Architecture and Decision Guide by Nubenetes](/images/nubenetes_tibco_bwce_vs_kafka_kubernetes_openshift.svg){: width="1600" height="1080" }](/images/nubenetes_tibco_bwce_vs_kafka_kubernetes_openshift.svg)
 
 </center>
 
@@ -208,7 +208,7 @@ To avoid category errors, architects must evaluate BWCE across **two orthogonal 
 
 <center markdown="1">
 
-[![TIBCO BWCE vs. Streaming Alternatives and Cloud-Native Integration Peers Two-Axis Decision Matrix by Nubenetes](/images/nubenetes_tibco_bwce_vs_messaging_and_integration_alternatives.svg)](/images/nubenetes_tibco_bwce_vs_messaging_and_integration_alternatives.svg)
+[![TIBCO BWCE vs. Streaming Alternatives and Cloud-Native Integration Peers Two-Axis Decision Matrix by Nubenetes](/images/nubenetes_tibco_bwce_vs_messaging_and_integration_alternatives.svg){: width="1600" height="1080" }](/images/nubenetes_tibco_bwce_vs_messaging_and_integration_alternatives.svg)
 
 </center>
 
@@ -221,7 +221,7 @@ To avoid category errors, architects must evaluate BWCE across **two orthogonal 
 
 <center markdown="1">
 
-[![REST APIs vs. Event-Driven Architecture — Synchronous vs. Asynchronous and Hybrid Order Flow by Nubenetes](/images/nubenetes_rest_vs_event_driven_architecture.svg)](/images/nubenetes_rest_vs_event_driven_architecture.svg)
+[![REST APIs vs. Event-Driven Architecture — Synchronous vs. Asynchronous and Hybrid Order Flow by Nubenetes](/images/nubenetes_rest_vs_event_driven_architecture.svg){: width="1600" height="1100" }](/images/nubenetes_rest_vs_event_driven_architecture.svg)
 
 </center>
 
@@ -250,7 +250,7 @@ To avoid category errors, architects must evaluate BWCE across **two orthogonal 
 
 <center markdown="1">
 
-[![Notification System at Scale — Event-Driven Multi-Channel Delivery Architecture by Nubenetes](/images/nubenetes_notification_system_at_scale.svg)](/images/nubenetes_notification_system_at_scale.svg)
+[![Notification System at Scale — Event-Driven Multi-Channel Delivery Architecture by Nubenetes](/images/nubenetes_notification_system_at_scale.svg){: width="1600" height="1120" }](/images/nubenetes_notification_system_at_scale.svg)
 
 </center>
 
@@ -271,7 +271,7 @@ To avoid category errors, architects must evaluate BWCE across **two orthogonal 
   </div>
   <div class="devops-stack-visual" markdown="1">
 
-[![Azure Service Bus Claim-Check Pattern — Decoupling Large Payloads From the Messaging Broker by Nubenetes](images/nubenetes_azure_service_bus_claim_check_pattern.svg){: .devops-stack-image }](images/nubenetes_azure_service_bus_claim_check_pattern.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Azure Service Bus Claim-Check Pattern" }
+[![Azure Service Bus Claim-Check Pattern — Decoupling Large Payloads From the Messaging Broker by Nubenetes](images/nubenetes_azure_service_bus_claim_check_pattern.svg){: .devops-stack-image width="1600" height="1100" }](images/nubenetes_azure_service_bus_claim_check_pattern.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Azure Service Bus Claim-Check Pattern" }
 
   </div>
 </div>
@@ -314,8 +314,6 @@ To avoid category errors, architects must evaluate BWCE across **two orthogonal 
 - **[Azure Functions Service Bus Bindings](https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-service-bus)** · **[Azure Logic Apps](https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-overview)** · **[AWS SQS Large Messages (`S3`)](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-s3-messages.html)** · **[Google Cloud Pub/Sub](https://cloud.google.com/pubsub/docs/overview)** — Consumer integrations and multi-cloud Claim-Check equivalents.
 
 *Cross-Linked Hubs: [Modern Apache Kafka 4.x &amp; RabbitMQ](#architectural-blueprint-modern-apache-kafka-4x-on-kubernetes) · [Notification System at Scale](#architectural-blueprint-notification-system-at-scale-event-driven-multi-channel-delivery) · [Azure Landing Zones](azure.md).*
-
-
 
 ## Essential Picks
 

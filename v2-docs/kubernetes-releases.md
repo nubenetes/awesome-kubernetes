@@ -26,7 +26,7 @@ search:
 <div class="devops-stack-showcase" markdown="1">
   <div class="devops-stack-visual" markdown="1">
 
-[![Kubernetes 1.38 (KEP-4960): Container Stop Signals — Manifest-Level Graceful Shutdown](images/nubenetes_k8s_stop_signals_kep4960.svg){: .devops-stack-image .devops-stack-image--k8s-stop-signals }](images/nubenetes_k8s_stop_signals_kep4960.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+[![Kubernetes 1.38 (KEP-4960): Container Stop Signals — Manifest-Level Graceful Shutdown](images/nubenetes_k8s_stop_signals_kep4960.svg){: .devops-stack-image .devops-stack-image--k8s-stop-signals width="1320" height="960" }](images/nubenetes_k8s_stop_signals_kep4960.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
 
 </div>
   <div class="devops-stack-toolbar" markdown="1">
@@ -59,7 +59,6 @@ search:
   </div>
 </div>
 
-
 ## Architectural Blueprint: Kubernetes 1.38 (KEP-3541) — StatefulSet Recreate Update Strategy
 
 !!! info "KEP-3541 Graduates to Beta in Kubernetes 1.38 (`StatefulSetRecreateStrategy` Enabled by Default)"
@@ -75,7 +74,7 @@ search:
   </div>
   <div class="devops-stack-visual" markdown="1">
 
-[![Kubernetes 1.38 KEP-3541 StatefulSet Recreate Update Strategy Architecture by Nubenetes](images/nubenetes_k8s_statefulset_recreate_kep3541.svg){: .devops-stack-image }](images/nubenetes_k8s_statefulset_recreate_kep3541.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Kubernetes 1.38 KEP-3541 StatefulSet Recreate Update Strategy" }
+[![Kubernetes 1.38 KEP-3541 StatefulSet Recreate Update Strategy Architecture by Nubenetes](images/nubenetes_k8s_statefulset_recreate_kep3541.svg){: .devops-stack-image width="1600" height="1160" }](images/nubenetes_k8s_statefulset_recreate_kep3541.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Kubernetes 1.38 KEP-3541 StatefulSet Recreate Update Strategy" }
 
   </div>
 </div>
@@ -155,8 +154,6 @@ spec:
 - **[LeaderWorkerSet (LWS) Documentation](https://lws.sigs.k8s.io/docs/overview/)** &amp; **[`kubernetes-sigs/lws` Repository](https://github.com/kubernetes-sigs/lws)** — Coupled multi-pod AI inference group orchestration that benefits from atomic `Recreate` cutovers.
 
 *Cross-Linked Hubs: [KEP-4960 Container Stop Signals (`kubernetes-releases.md`)](kubernetes-releases.md#kubernetes-138-kep-4960-container-stop-signals) · [Kubernetes Pod Lifecycle](kubernetes.md#architectural-blueprint-the-complete-kubernetes-pod-lifecycle-manifest-to-termination) · [Kubernetes Troubleshooting](kubernetes-troubleshooting.md#architectural-blueprint-mapping-pod-failures-across-the-kubernetes-pod-lifecycle).*
-
-
 
 ## Essential Picks
 

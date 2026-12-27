@@ -77,8 +77,6 @@ search:
         - **Google Cloud**: Agents engineered with **Google ADK** deploy with a single command to either **Vertex AI Agent Engine** or **GKE**, while **`llm-d`** brings disaggregated vLLM inference natively to GKE.
         - **Red Hat OpenShift**: **Red Hat OpenShift AI (RHOAI)** and **`llm-d`** unify the entire open-source AI stack into an enterprise-supported platform across any on-premises or hybrid OpenShift Kubernetes cluster.
 
-
-
 ## Essential Picks
 
 <div class="v2-top-picks" markdown="0">
@@ -133,7 +131,6 @@ search:
 ### Cloud AI Platforms
 
 #### Azure AI Foundry
-
 
 ??? abstract "Architect's Technical Comparison Table"
     | Solution | Maturity | Stars / Pulse | Focus |

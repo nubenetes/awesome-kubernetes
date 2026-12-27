@@ -17,7 +17,6 @@ description: "Top Istio resources for 2026, AI-ranked: Envoy Gateway, AKS Labs -
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="https://www.youtube.com/playlist?list=PLWGYAgXdQh44">Istio Ambient Mesh &amp; Gateway API</a> · <a href="https://www.youtube.com/playlist?list=PLI0K_-6LrXgM">Service Mesh vs Kernel eBPF (OBI)</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
-
 ## Essential Picks
 
 <div class="v2-top-picks" markdown="0">

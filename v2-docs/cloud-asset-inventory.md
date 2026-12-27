@@ -39,7 +39,6 @@ Invoke-ARI -TenantID <Tenant-ID> -SubscriptionID <Sub-ID> -DiagramFullEnvironmen
 Invoke-ARI -TenantID <Tenant-ID> -AppId <App-ID> -Secret <Secret> -Automation -StorageAccount <SA> -StorageContainer <Container>
 ```
 
-
 <div id="curated-resources" class="v2-resources-start"></div>
 
 ## Cloud Infrastructure and Orchestration

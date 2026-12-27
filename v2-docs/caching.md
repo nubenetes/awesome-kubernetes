@@ -16,7 +16,6 @@ description: "Top Caching resources for 2026, AI-ranked: HAProxy, Varnish Cache 
 <div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Networking%20%26%20Service%20Mesh" title="Explore all Networking &amp; Service Mesh categories">Networking &amp; Service Mesh</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>35</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>7</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 35 Links ↓</a><a class="v2-intel-v1" href="/v1/caching/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
-
 ## Essential Picks
 
 <div class="v2-top-picks" markdown="0">

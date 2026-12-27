@@ -1413,6 +1413,48 @@ class TestPipelineInvariants(unittest.TestCase):
         self.assertIn("Platform & IaC", bp["roles"])
         self.assertNotIn("AI & MLOps", bp["roles"])
 
+    def test_blueprint_svg_intrinsic_dimensions_and_no_excess_whitespace(self):
+        import markdown
+
+        css_path = os.path.join(REPO_ROOT, "docs", "static", "v2_elite.css")
+        with open(css_path, "r", encoding="utf-8") as f:
+            css_txt = f.read()
+
+        # Global .devops-stack-image must not force portrait 1164/1216 letterboxing onto landscape SVGs.
+        base_m = re.search(r"\.devops-stack-image\s*\{([^}]+)\}", css_txt)
+        self.assertIsNotNone(base_m)
+        self.assertIn("aspect-ratio: auto;", base_m.group(1))
+        self.assertNotIn("1164 / 1216", base_m.group(1))
+        self.assertIn('.devops-stack-image[src$="devops-big-picture.svg"]', css_txt)
+
+        # Verify VMware exit blueprint embeds explicit intrinsic dimensions and compiles cleanly.
+        vmware_path = os.path.join(REPO_ROOT, "v2-docs", "vmware-exit-virtualization.md")
+        with open(vmware_path, "r", encoding="utf-8") as f:
+            vm_md = f.read()
+        self.assertIn(
+            'nubenetes_vmware_vsphere8_eogs_openshift_virtualization.svg){: .devops-stack-image width="1600" height="1120" }',
+            vm_md,
+        )
+        rendered_html = markdown.markdown(vm_md[:4500], extensions=["extra", "admonition", "toc"])
+        self.assertIn('width="1600"', rendered_html)
+        self.assertIn('height="1120"', rendered_html)
+
+        # Ensure zero 3+ consecutive newline runs outside fenced code blocks across all V2 category hubs.
+        fence_re = re.compile(r"```[\s\S]*?```")
+        bad_pages = []
+        v2_root = os.path.join(REPO_ROOT, "v2-docs")
+        skip_non_category = {"index.md", "industry-digest.md", "tech-digest.md"}
+        for name in sorted(os.listdir(v2_root)):
+            if not name.endswith(".md") or name in skip_non_category:
+                continue
+            with open(os.path.join(v2_root, name), "r", encoding="utf-8") as f:
+                txt = f.read()
+            # Use a non-empty sentinel so adjacent \n\n around a removed code fence do not merge falsely.
+            stripped = fence_re.sub("FENCED_CODE_BLOCK", txt)
+            if re.search(r"\n{3,}", stripped):
+                bad_pages.append(name)
+        self.assertEqual(bad_pages, [], f"V2 pages with excessive blank lines: {bad_pages}")
+
 
 if __name__ == "__main__":
     unittest.main()

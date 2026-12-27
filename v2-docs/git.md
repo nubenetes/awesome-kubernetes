@@ -80,15 +80,13 @@ gh pr merge 42 --squash --delete-branch
 
 <center markdown="1">
 
-[![Agent-First, Human-Last PR Review With GitHub Copilot CLI and GitHub Control Plane by Nubenetes](/images/nubenetes_github_copilot_cli_pr_review_human_in_the_loop.svg)](/images/nubenetes_github_copilot_cli_pr_review_human_in_the_loop.svg)
+[![Agent-First, Human-Last PR Review With GitHub Copilot CLI and GitHub Control Plane by Nubenetes](/images/nubenetes_github_copilot_cli_pr_review_human_in_the_loop.svg){: width="1600" height="1120" }](/images/nubenetes_github_copilot_cli_pr_review_human_in_the_loop.svg)
 
 </center>
 
 *Official References (HTTP-200 Verified Training and Documentation):* **[Microsoft Learn (~40 min) — Foundations of Agentic AI in GitHub (EN)](https://learn.microsoft.com/en-us/training/modules/foundations-agentic-ai/)** · **[Fundamentos de la IA Agéntica en GitHub (ES)](https://learn.microsoft.com/es-es/training/modules/foundations-agentic-ai/)** · [GitHub Copilot CLI Concepts](https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-cli) · [Use GitHub Copilot CLI](https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/overview) · [Copilot Code Review](https://docs.github.com/en/copilot/how-tos/use-copilot-agents/use-code-review) · [Copilot on GitHub](https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github) · [Repository Custom Instructions](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/add-custom-instructions/add-repository-instructions) · [`gh pr checkout`](https://cli.github.com/manual/gh_pr_checkout) · [`gh pr diff`](https://cli.github.com/manual/gh_pr_diff) · [`gh pr merge`](https://cli.github.com/manual/gh_pr_merge) · [GitHub Rulesets](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets) · [`CODEOWNERS`](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners) · [GitHub Copilot](https://github.com/features/copilot).
 
 *Cross-Linked Hubs:* [Post-Scrum Methodologies and AI Software Factories (Human Verification Bottleneck)](project-management-methodology.md#architectural-blueprint-post-scrum-methodologies-and-role-evolution-for-ai-agent-teams) · [GitHub Copilot App With Azure DevOps Repos Governance](cicd.md#architectural-blueprint-github-copilot-app-with-azure-devops-repos-agent-merge-governance-and-branch-policy-guardrails) · [AI Agent Harness Architecture (Model Plus Harness)](ai-agents-mcp.md#architectural-blueprint-ai-agent-harness-architecture-model-plus-harness-on-microsoft-agent-framework-foundry-and-aks).
-
-
 
 ## Essential Picks
 

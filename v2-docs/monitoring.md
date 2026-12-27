@@ -49,7 +49,7 @@ search:
 
 <center markdown="1">
 
-[![7 Pillars of Observability with Datadog, LLM Observability, GPU Monitoring and Bits AI by Nubenetes](/images/nubenetes_observability_7_pillars_datadog.svg)](https://docs.datadoghq.com/llm_observability/)
+[![7 Pillars of Observability with Datadog, LLM Observability, GPU Monitoring and Bits AI by Nubenetes](/images/nubenetes_observability_7_pillars_datadog.svg){: width="1600" height="1020" }](https://docs.datadoghq.com/llm_observability/)
 
 </center>
 
@@ -77,7 +77,7 @@ search:
 
 <center markdown="1">
 
-[![Azure Observability Skills Plugin in VS Code and GitHub Copilot by Nubenetes showing Before vs After Assembly Shift, Detect-Investigate-Remediate-Validate Loop, Azure Monitor and Microsoft Foundry Foundation, and 5-Step Quick Start](/images/nubenetes_azure_observability_skills_plugin_vscode_copilot.svg)](https://github.com/microsoft/GitHub-Copilot-for-Azure)
+[![Azure Observability Skills Plugin in VS Code and GitHub Copilot by Nubenetes showing Before vs After Assembly Shift, Detect-Investigate-Remediate-Validate Loop, Azure Monitor and Microsoft Foundry Foundation, and 5-Step Quick Start](/images/nubenetes_azure_observability_skills_plugin_vscode_copilot.svg){: width="1600" height="1080" }](https://github.com/microsoft/GitHub-Copilot-for-Azure)
 
 </center>
 
@@ -147,7 +147,7 @@ az deployment group create   --resource-group rg-sre-ops-prod   --template-file 
 
 <center markdown="1">
 
-[![Microsoft Azure SRE Agent Reference Architecture by Nubenetes showing Single Investigation Thread, 3 Operating Patterns, 5 Extension Points, Enterprise Security Allow/Ask/Deny Policies and Retained Operational Memory](/images/nubenetes_azure_sre_agent_aiops_architecture.svg)](/images/nubenetes_azure_sre_agent_aiops_architecture.svg)
+[![Microsoft Azure SRE Agent Reference Architecture by Nubenetes showing Single Investigation Thread, 3 Operating Patterns, 5 Extension Points, Enterprise Security Allow/Ask/Deny Policies and Retained Operational Memory](/images/nubenetes_azure_sre_agent_aiops_architecture.svg){: width="1600" height="1120" }](/images/nubenetes_azure_sre_agent_aiops_architecture.svg)
 
 </center>
 
@@ -211,7 +211,7 @@ aws sts get-caller-identity --query Account --output text
 
 <center markdown="1">
 
-[![AWS Ops Agent (AWS SRE Agent) Reference Architecture by Nubenetes showing 4 Core Capabilities, Agent Spaces, 5 Extensibility Primitives, Multi-Layered Security, Terraform IaC and EUR FinOps](/images/nubenetes_aws_ops_agent_aiops_architecture.svg)](/images/nubenetes_aws_ops_agent_aiops_architecture.svg)
+[![AWS Ops Agent (AWS SRE Agent) Reference Architecture by Nubenetes showing 4 Core Capabilities, Agent Spaces, 5 Extensibility Primitives, Multi-Layered Security, Terraform IaC and EUR FinOps](/images/nubenetes_aws_ops_agent_aiops_architecture.svg){: width="1600" height="1120" }](/images/nubenetes_aws_ops_agent_aiops_architecture.svg)
 
 </center>
 
@@ -273,7 +273,7 @@ protoPayload.serviceName="geminicloudassist.googleapis.com"
 
 <center markdown="1">
 
-[![Google Cloud Gemini Cloud Assist Reference Architecture by Nubenetes showing Lifecycle SRE, Investigations, Proactive Agents, Two-Mode Identity, VPC Service Controls, MCP Agents-as-Tools and EUR Licensing](/images/nubenetes_gcp_gemini_cloud_assist_aiops_architecture.svg)](/images/nubenetes_gcp_gemini_cloud_assist_aiops_architecture.svg)
+[![Google Cloud Gemini Cloud Assist Reference Architecture by Nubenetes showing Lifecycle SRE, Investigations, Proactive Agents, Two-Mode Identity, VPC Service Controls, MCP Agents-as-Tools and EUR Licensing](/images/nubenetes_gcp_gemini_cloud_assist_aiops_architecture.svg){: width="1600" height="1120" }](/images/nubenetes_gcp_gemini_cloud_assist_aiops_architecture.svg)
 
 </center>
 
@@ -296,7 +296,7 @@ protoPayload.serviceName="geminicloudassist.googleapis.com"
 
 <center markdown="1">
 
-[![OpenTelemetry Collector Architecture and Telemetry FinOps by Nubenetes showing Agent DaemonSet, TraceID Load Balancing, Gateway Tail Sampling, eBPF Beyla, and Multi-Backend Exporters](/images/nubenetes_opentelemetry_collector_finops_pipeline.svg)](/images/nubenetes_opentelemetry_collector_finops_pipeline.svg)
+[![OpenTelemetry Collector Architecture and Telemetry FinOps by Nubenetes showing Agent DaemonSet, TraceID Load Balancing, Gateway Tail Sampling, eBPF Beyla, and Multi-Backend Exporters](/images/nubenetes_opentelemetry_collector_finops_pipeline.svg){: width="1600" height="1120" }](/images/nubenetes_opentelemetry_collector_finops_pipeline.svg)
 
 </center>
 
@@ -336,8 +336,6 @@ processors:
 - **[Grafana Beyla eBPF Auto-Instrumentation](https://grafana.com/docs/beyla/latest/)** — Zero-code `eBPF` HTTP/gRPC span and RED metric generation natively exported via OpenTelemetry `OTLP`.
 
 *Cross-Linked Hubs: [7 Pillars with Grafana 13.3.2 OSS](grafana.md#architectural-blueprint-7-pillars-of-observability-with-grafana-1332-oss-and-grafana-cloud) · [Datadog and Bits AI](monitoring.md#architectural-blueprint-7-pillars-of-observability-with-datadog-llm-observability-and-bits-ai) · [FinOps Architecture](finops.md).*
-
-
 
 ## Essential Picks
 

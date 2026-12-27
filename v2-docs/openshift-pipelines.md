@@ -16,7 +16,6 @@ description: "Top OpenShift Pipelines resources for 2026, AI-ranked: JKube, GitH
 <div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Engineering%20Pipeline" title="Explore all Engineering Pipeline categories">Engineering Pipeline</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>45</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>12</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 45 Links ↓</a><a class="v2-intel-v1" href="/v1/openshift-pipelines/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
-
 ## Essential Picks
 
 <div class="v2-top-picks" markdown="0">

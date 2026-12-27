@@ -25,7 +25,7 @@ search:
 
 <center markdown="1">
 
-[![Kubernetes Backup, Disaster Recovery and Multi-Region Resilience by Nubenetes showing GitOps Stateless Recovery, Velero + CSI Snapshots + VolSync, ExternalDNS GSLB and EU DORA RPO/RTO Tiers](/images/nubenetes_k8s_backup_dr_multi_region.svg)](/images/nubenetes_k8s_backup_dr_multi_region.svg)
+[![Kubernetes Backup, Disaster Recovery and Multi-Region Resilience by Nubenetes showing GitOps Stateless Recovery, Velero + CSI Snapshots + VolSync, ExternalDNS GSLB and EU DORA RPO/RTO Tiers](/images/nubenetes_k8s_backup_dr_multi_region.svg){: width="1600" height="1120" }](/images/nubenetes_k8s_backup_dr_multi_region.svg)
 
 </center>
 
@@ -86,8 +86,6 @@ spec:
 - **[Kubernetes ExternalDNS Documentation](https://kubernetes-sigs.github.io/external-dns/latest/)** — Automated multi-region DNS and traffic endpoint synchronization.
 
 *Cross-Linked Hubs: [Container Storage: Rook-Ceph vs. Longhorn](kubernetes-storage.md#architectural-blueprint-container-storage-on-kubernetes-rook-ceph-cncf-graduated-and-longhorn-cncf-incubating) · [CloudNativePG vs. Managed DBaaS](databases.md#architectural-blueprint-databases-on-kubernetes-cloudnativepg-vs-managed-cloud-dbaas) · [Cluster API Infrastructure Providers](kubernetes-operators-controllers.md).*
-
-
 
 ## Essential Picks
 

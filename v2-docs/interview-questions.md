@@ -93,15 +93,13 @@ dimensions:
 
 <center markdown="1">
 
-[![Beyond Culture Fit — Anti-Echo-Chamber Hiring, Generative IT Culture and the Dead Sea Effect by Nubenetes](/images/nubenetes_anti_echo_chamber_it_hiring_culture_add.svg)](/images/nubenetes_anti_echo_chamber_it_hiring_culture_add.svg)
+[![Beyond Culture Fit — Anti-Echo-Chamber Hiring, Generative IT Culture and the Dead Sea Effect by Nubenetes](/images/nubenetes_anti_echo_chamber_it_hiring_culture_add.svg){: width="1600" height="1120" }](/images/nubenetes_anti_echo_chamber_it_hiring_culture_add.svg)
 
 </center>
 
 *Official and Academic References (HTTP-200 Verified):* **[Lauren Rivera — Northwestern Kellogg Faculty Profile](https://www.kellogg.northwestern.edu/academics-research/faculty/rivera_lauren/)** · **[DORA — Generative Organizational Culture (Westrum)](https://dora.dev/capabilities/generative-organizational-culture/)** · **[DORA — Learning Culture](https://dora.dev/capabilities/learning-culture/)** · **[DORA — Transformational Leadership](https://dora.dev/capabilities/transformational-leadership/)** · **[DORA — Team Experimentation](https://dora.dev/capabilities/team-experimentation/)** · **[DORA — Well-Being](https://dora.dev/capabilities/well-being/)** · **[DORA Research](https://dora.dev/research/)** · **[Google re:Work — Structured Interviewing](https://rework.withgoogle.com/intl/en/guides/hiring-use-structured-interviewing)** · **[Google re:Work — Understanding Team Effectiveness](https://rework.withgoogle.com/intl/en/guides/understanding-team-effectiveness)** · **[Google SRE Book — Postmortem Culture](https://sre.google/sre-book/postmortem-culture/)** · **[U.S. OPM — Structured Interviews](https://www.opm.gov/policy-data-oversight/assessment-and-selection/structured-interviews/)** · **[U.S. OPM — Work Samples and Simulations](https://www.opm.gov/policy-data-oversight/assessment-and-selection/other-assessment-methods/work-samples-and-simulations/)** · **[Atlassian Team Playbook — Pre-Mortem](https://www.atlassian.com/team-playbook/plays/pre-mortem)**.
 
 *Cross-Linked Hubs:* [Post-Scrum Methodologies and Role Evolution for AI-Agent Teams](project-management-methodology.md#architectural-blueprint-post-scrum-methodologies-and-role-evolution-for-ai-agent-teams) · [Software Engineer vs. AI Engineer](ai-engineering.md#architectural-blueprint-software-engineer-vs-ai-engineer-deterministic-code-vs-probabilistic-systems) · [Forward Deployed Engineering (FDE) and AI-Assisted Field Workflows](forward-deployed-engineering.md#architectural-blueprint-forward-deployed-engineering-fde-and-ai-assisted-field-architecture-workflows) · [Human-in-the-Loop PR Review With GitHub Copilot CLI](git.md#architectural-blueprint-human-in-the-loop-pr-review-with-github-copilot-cli-agents-review-first-humans-verify-last).
-
-
 
 ## Essential Picks
 

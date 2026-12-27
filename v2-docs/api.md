@@ -26,7 +26,7 @@ search:
 <div class="devops-stack-showcase" markdown="1">
   <div class="devops-stack-visual" markdown="1">
 
-[![LLM Gateway vs API Gateway vs AI Proxy — Where Each One Sits in Your AI Stack](images/nubenetes_ai_gateways_comparison.svg){: .devops-stack-image .devops-stack-image--ai-gateways }](images/nubenetes_ai_gateways_comparison.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+[![LLM Gateway vs API Gateway vs AI Proxy — Where Each One Sits in Your AI Stack](images/nubenetes_ai_gateways_comparison.svg){: .devops-stack-image .devops-stack-image--ai-gateways width="1320" height="1360" }](images/nubenetes_ai_gateways_comparison.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
 
   </div>
   <div class="devops-stack-toolbar" markdown="1">
@@ -60,7 +60,6 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
   </div>
 </div>
-
 
 ## Architectural Blueprint: REST APIs vs. Event-Driven Architecture (Synchronous vs. Asynchronous)
 
@@ -96,7 +95,7 @@ Before decoupling workflows across message brokers or event buses, engineer thes
 
 <center markdown="1">
 
-[![REST APIs vs. Event-Driven Architecture — Synchronous vs. Asynchronous and Hybrid Order Flow by Nubenetes](/images/nubenetes_rest_vs_event_driven_architecture.svg)](/images/nubenetes_rest_vs_event_driven_architecture.svg)
+[![REST APIs vs. Event-Driven Architecture — Synchronous vs. Asynchronous and Hybrid Order Flow by Nubenetes](/images/nubenetes_rest_vs_event_driven_architecture.svg){: width="1600" height="1100" }](/images/nubenetes_rest_vs_event_driven_architecture.svg)
 
 </center>
 
@@ -108,7 +107,7 @@ Before decoupling workflows across message brokers or event buses, engineer thes
 
 <center markdown="1">
 
-[![REST vs. RESTful — Fielding's 6 Constraints, Richardson Maturity Model (Levels 0–3), HATEOAS Pros and Cons, and When to Use Each by Nubenetes](/images/nubenetes_rest_vs_restful_richardson_maturity_model.svg)](/images/nubenetes_rest_vs_restful_richardson_maturity_model.svg)
+[![REST vs. RESTful — Fielding's 6 Constraints, Richardson Maturity Model (Levels 0–3), HATEOAS Pros and Cons, and When to Use Each by Nubenetes](/images/nubenetes_rest_vs_restful_richardson_maturity_model.svg){: width="1600" height="1160" }](/images/nubenetes_rest_vs_restful_richardson_maturity_model.svg)
 
 </center>
 
@@ -163,8 +162,6 @@ Before decoupling workflows across message brokers or event buses, engineer thes
     **REST is the architectural style; RESTful is an API that truly implements it.** In day-to-day software engineering, teams often treat *"REST"* and *"RESTful"* as synonyms — the practical distinction is simply how many of Fielding's constraints your API actually honors.
 
 *Official Documentation &amp; Cross-Linked Hubs: **[Roy Fielding Dissertation (REST Architectural Style)](https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm)** · **[Martin Fowler — Richardson Maturity Model](https://martinfowler.com/articles/richardsonMaturityModel.html)** · **[RFC 9110 — HTTP Semantics](https://www.rfc-editor.org/rfc/rfc9110.html)** · **[MDN HTTP Methods](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Methods)** · **[MDN HTTP Status Codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status)** · **[OpenAPI Specification](https://spec.openapis.org/oas/latest.html)** · **[JSON:API](https://jsonapi.org/)** · [REST vs. Event-Driven Architecture](#architectural-blueprint-rest-apis-vs-event-driven-architecture-synchronous-vs-asynchronous) · [Message Queue and Streaming](message-queue.md) · [8 Architecture Patterns Traced Through One Order](introduction.md).*
-
-
 
 ## Essential Picks
 

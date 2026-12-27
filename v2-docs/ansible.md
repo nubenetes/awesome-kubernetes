@@ -55,13 +55,11 @@ acme.platform_ops/                 # Collection (Distribute across teams &amp; S
 
 <center markdown="1">
 
-[![Ansible Playbook vs. Role vs. Collection — Execute, Reuse and Distribute Automation by Nubenetes](/images/nubenetes_ansible_playbook_role_collection.svg)](/images/nubenetes_ansible_playbook_role_collection.svg)
+[![Ansible Playbook vs. Role vs. Collection — Execute, Reuse and Distribute Automation by Nubenetes](/images/nubenetes_ansible_playbook_role_collection.svg){: width="1600" height="1080" }](/images/nubenetes_ansible_playbook_role_collection.svg)
 
 </center>
 
 *Official References &amp; Cross-Linked Hubs: **[Ansible Playbook Guide](https://docs.ansible.com/projects/ansible/latest/playbook_guide/)** · **[Ansible Roles Reuse Guide](https://docs.ansible.com/projects/ansible/latest/playbook_guide/playbooks_reuse_roles.html)** · **[Ansible Collections Guide](https://docs.ansible.com/projects/ansible/latest/collections_guide/)** · **[Using Ansible Galaxy](https://docs.ansible.com/projects/ansible/latest/galaxy/user_guide.html)** · **[Collection Directory Structure](https://docs.ansible.com/projects/ansible/latest/dev_guide/developing_collections_structure.html)** · [IaC](iac.md) · [Terraform](terraform.md) · [Kubernetes Security](kubernetes-security.md) · [Red Hat OpenShift](openshift.md).*
-
-
 
 ## Essential Picks
 

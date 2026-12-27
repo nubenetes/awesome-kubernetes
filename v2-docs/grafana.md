@@ -49,11 +49,9 @@ search:
 
 <center markdown="1">
 
-[![7 Pillars of Observability with Grafana 13.3.2 OSS and Grafana Cloud AI Observability by Nubenetes](/images/nubenetes_observability_7_pillars_grafana_13.svg)](https://grafana.com/docs/grafana-cloud/observe-and-act/monitor-applications/ai-observability/)
+[![7 Pillars of Observability with Grafana 13.3.2 OSS and Grafana Cloud AI Observability by Nubenetes](/images/nubenetes_observability_7_pillars_grafana_13.svg){: width="1600" height="1020" }](https://grafana.com/docs/grafana-cloud/observe-and-act/monitor-applications/ai-observability/)
 
 </center>
-
-
 
 ## Essential Picks
 

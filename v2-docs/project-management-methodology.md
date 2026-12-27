@@ -164,25 +164,25 @@ Grounded in **[Javier Garzás's 8-step synthesis](https://www.javiergarzas.com/)
 
 <center markdown="1">
 
-[![Post-Scrum Methodologies and Role Evolution for AI-Agent Teams by Nubenetes covering AWS AI-DLC, Spec-Driven Development, E2AD and DORA](/images/nubenetes_post_scrum_agentic_sdlc_blueprint.svg)](/images/nubenetes_post_scrum_agentic_sdlc_blueprint.svg)
+[![Post-Scrum Methodologies and Role Evolution for AI-Agent Teams by Nubenetes covering AWS AI-DLC, Spec-Driven Development, E2AD and DORA](/images/nubenetes_post_scrum_agentic_sdlc_blueprint.svg){: width="1600" height="1080" }](/images/nubenetes_post_scrum_agentic_sdlc_blueprint.svg)
 
 </center>
 
 <center markdown="1">
 
-[![Kanban vs. Scrum vs. Post-Scrum Across Software, DevOps, SRE and IaC by Nubenetes showing WIP Limits, Agentic Kanban Board and Cross-Discipline Playbook](/images/nubenetes_kanban_vs_scrum_vs_post_scrum_devops_sre_iac.svg)](/images/nubenetes_kanban_vs_scrum_vs_post_scrum_devops_sre_iac.svg)
+[![Kanban vs. Scrum vs. Post-Scrum Across Software, DevOps, SRE and IaC by Nubenetes showing WIP Limits, Agentic Kanban Board and Cross-Discipline Playbook](/images/nubenetes_kanban_vs_scrum_vs_post_scrum_devops_sre_iac.svg){: width="1600" height="1080" }](/images/nubenetes_kanban_vs_scrum_vs_post_scrum_devops_sre_iac.svg)
 
 </center>
 
 <center markdown="1">
 
-[![The 2027 AI Product Manager: 9 Core Capabilities, 6-Pillar Competency Radar and 3 Converging Roles by Nubenetes](/images/nubenetes_ai_pm_2027_nine_capabilities.svg)](/images/nubenetes_ai_pm_2027_nine_capabilities.svg)
+[![The 2027 AI Product Manager: 9 Core Capabilities, 6-Pillar Competency Radar and 3 Converging Roles by Nubenetes](/images/nubenetes_ai_pm_2027_nine_capabilities.svg){: width="1600" height="1080" }](/images/nubenetes_ai_pm_2027_nine_capabilities.svg)
 
 </center>
 
 <center markdown="1">
 
-[![AI Software Factories: The 8-Step Autonomous Loop and the Human Verification Bottleneck by Nubenetes adapted from Javier Garzás, Addy Osmani and Dex Horthy](/images/nubenetes_ai_software_factory_8_steps.svg)](/images/nubenetes_ai_software_factory_8_steps.svg)
+[![AI Software Factories: The 8-Step Autonomous Loop and the Human Verification Bottleneck by Nubenetes adapted from Javier Garzás, Addy Osmani and Dex Horthy](/images/nubenetes_ai_software_factory_8_steps.svg){: width="1600" height="1080" }](/images/nubenetes_ai_software_factory_8_steps.svg)
 
 </center>
 
@@ -275,15 +275,13 @@ spec:
 
 <center markdown="1">
 
-[![Silent Engineering Attrition — Why Top Talent Leaves Drop by Drop by Nubenetes](/images/nubenetes_silent_talent_attrition_devex_autonomy_retention.svg)](/images/nubenetes_silent_talent_attrition_devex_autonomy_retention.svg)
+[![Silent Engineering Attrition — Why Top Talent Leaves Drop by Drop by Nubenetes](/images/nubenetes_silent_talent_attrition_devex_autonomy_retention.svg){: width="1600" height="1120" }](/images/nubenetes_silent_talent_attrition_devex_autonomy_retention.svg)
 
 </center>
 
 *Official and Research References (HTTP-200 Verified):* **[DX — DevEx: What Actually Drives Productivity](https://getdx.com/research/devex-what-actually-drives-productivity/)** · **[Martin Fowler — Developer Effectiveness](https://martinfowler.com/articles/developer-effectiveness.html)** · **[DORA — Well-Being](https://dora.dev/capabilities/well-being/)** · **[DORA — Job Satisfaction](https://dora.dev/capabilities/job-satisfaction/)** · **[DORA — Transformational Leadership](https://dora.dev/capabilities/transformational-leadership/)** · **[DORA — Learning Culture](https://dora.dev/capabilities/learning-culture/)** · **[DORA — Generative Organizational Culture](https://dora.dev/capabilities/generative-organizational-culture/)** · **[DORA — Team Experimentation](https://dora.dev/capabilities/team-experimentation/)** · **[DORA Research](https://dora.dev/research/)** · **[Google SRE Book — Eliminating Toil](https://sre.google/sre-book/eliminating-toil/)** · **[Google re:Work — Research Behind Great Managers](https://rework.withgoogle.com/intl/en/guides/managers-research-behind-great-managers)** · **[Google re:Work — Understanding Team Effectiveness](https://rework.withgoogle.com/intl/en/guides/understanding-team-effectiveness)** · **[GitLab Handbook — All-Remote Meetings](https://handbook.gitlab.com/handbook/company/culture/all-remote/meetings/)** · **[Atlassian Team Playbook — Working Agreements](https://www.atlassian.com/team-playbook/plays/working-agreements)**.
 
 *Cross-Linked Hubs:* [Beyond Culture Fit — Anti-Echo-Chamber Hiring](interview-questions.md#architectural-blueprint-beyond-culture-fit-anti-echo-chamber-hiring-generative-it-culture-and-the-dead-sea-effect) · [Post-Scrum Methodologies and AI-Agent Teams](project-management-methodology.md#architectural-blueprint-post-scrum-methodologies-and-role-evolution-for-ai-agent-teams) · [Human-in-the-Loop PR Review With GitHub Copilot CLI](git.md#architectural-blueprint-human-in-the-loop-pr-review-with-github-copilot-cli-agents-review-first-humans-verify-last) · [Software Engineer vs. AI Engineer](ai-engineering.md#architectural-blueprint-software-engineer-vs-ai-engineer-deterministic-code-vs-probabilistic-systems).
-
-
 
 ## Essential Picks
 
@@ -533,7 +531,6 @@ spec:
   - [dzone: A Complete Guide to the Project Management Lifecycle](https://dzone.com/articles/a-complete-guide-to-project-management-life-cycle)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for dzone: A Complete Guide to the Project Management Lifecycle in the Project Management Methodology ecosystem (dzone.com).
   - [dzone: Project Management Methodology: A Beginner's Guide](https://dzone.com/articles/best-emerging-project-management-methodologies-in)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for dzone: Project Management Methodology: A Beginner's Guide in the Project Management Methodology ecosystem (dzone.com).
   - [dzone: Top 40 Project Management Terms and Concepts of 2019](https://dzone.com/articles/top-40-project-management-terms-and-concepts-of-20)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for dzone: Top 40 Project Management Terms and Concepts of 2019 in the Project Management Methodology ecosystem (dzone.com).
-
 
 ---
 💡 **Explore Related:** [SRE](./sre.md) | [DevOps](./devops.md) | [Monitoring](./monitoring.md)

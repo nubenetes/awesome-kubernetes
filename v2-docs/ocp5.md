@@ -22,7 +22,6 @@ search:
 !!! abstract "Deep-Dive Topic Pages"
     [OpenShift Overview](openshift.md) · [OCP 4](ocp4.md) · [OpenShift Pipelines](openshift-pipelines.md) · [VMware Exit & Virtualization](vmware-exit-virtualization.md) · [OpenShift AI (RHOAI)](enterprise-ai-platforms.md) · [AI Agents & MCP](ai-agents-mcp.md)
 
-
 ## Generational Shift: OCP 4 vs OCP 5 (2026)
 
 !!! info "Red Hat OpenShift Container Platform 5 (OCP 5)"

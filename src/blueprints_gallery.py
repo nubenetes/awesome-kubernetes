@@ -9,8 +9,11 @@ domain tracks) so Nubenetes can power:
 """
 
 import html
+import os
 import re
-from typing import Dict, List
+import xml.etree.ElementTree as ET
+from functools import lru_cache
+from typing import Dict, List, Tuple
 
 try:
     from src.fast_enrich import get_readable_category
@@ -21,6 +24,69 @@ except Exception:
 
 _BLUEPRINTS_START = "## Foundations, Kubernetes and Multi-Cloud Security"
 _BLUEPRINTS_END = "## The Cloud Native Universe We Track"
+
+_SVG_MD_IMG_RE = re.compile(
+    r"(!\[[^\]]*\]\((?:/?images/)([A-Za-z0-9_.-]+\.svg)\))(?:\{:\s*([^}]*?)\s*\})?"
+)
+_FENCE_SPLIT_RE = re.compile(r"(```[\s\S]*?```)")
+
+
+@lru_cache(maxsize=4)
+def get_svg_intrinsic_dimensions(images_dir: str = "docs/images") -> Dict[str, Tuple[int, int]]:
+    """Return cached ``filename -> (width, height)`` parsed from SVG ``viewBox``/attributes."""
+    dims: Dict[str, Tuple[int, int]] = {}
+    if not os.path.isdir(images_dir):
+        return dims
+    for name in os.listdir(images_dir):
+        if not name.endswith(".svg"):
+            continue
+        path = os.path.join(images_dir, name)
+        try:
+            root = ET.parse(path).getroot()
+        except Exception:
+            continue
+        vb = (root.attrib.get("viewBox") or "").strip()
+        parts = [float(p) for p in re.split(r"[\s,]+", vb) if p] if vb else []
+        if len(parts) == 4 and parts[2] > 0 and parts[3] > 0:
+            dims[name] = (int(round(parts[2])), int(round(parts[3])))
+            continue
+        raw_w = re.match(r"^\s*(\d+(?:\.\d+)?)\s*(?:px)?\s*$", root.attrib.get("width") or "")
+        raw_h = re.match(r"^\s*(\d+(?:\.\d+)?)\s*(?:px)?\s*$", root.attrib.get("height") or "")
+        if raw_w and raw_h:
+            w, h = int(round(float(raw_w.group(1)))), int(round(float(raw_h.group(1))))
+            if w > 0 and h > 0:
+                dims[name] = (w, h)
+    return dims
+
+
+def inject_svg_intrinsic_dimensions(markdown_text: str, images_dir: str = "docs/images") -> str:
+    """Attach exact ``width="W" height="H"`` attributes to diagram SVG Markdown embeds (>=400px)."""
+    dims = get_svg_intrinsic_dimensions(images_dir)
+    if not dims or ".svg)" not in markdown_text:
+        return markdown_text
+
+    def _replace(m: re.Match) -> str:
+        img_md, fname, raw_attrs = m.group(1), m.group(2), m.group(3)
+        wh = dims.get(fname)
+        if not wh or wh[0] < 400:
+            return m.group(0)
+        w, h = wh
+        if raw_attrs is not None:
+            if re.search(r"\bwidth\s*=", raw_attrs):
+                return m.group(0)
+            attrs = f'{raw_attrs} width="{w}" height="{h}"'.strip()
+            return f"{img_md}{{: {attrs} }}"
+        return f'{img_md}{{: width="{w}" height="{h}" }}'
+
+    return _SVG_MD_IMG_RE.sub(_replace, markdown_text)
+
+
+def collapse_excess_blank_lines(markdown_text: str) -> str:
+    """Collapse 3+ consecutive newlines outside fenced code blocks down to a single blank line."""
+    parts = _FENCE_SPLIT_RE.split(markdown_text)
+    for idx in range(0, len(parts), 2):
+        parts[idx] = re.sub(r"\n{3,}", "\n\n", parts[idx])
+    return "".join(parts)
 
 # Curated foundational folded blueprint anchors shown inline on v2-docs/index.md
 # alongside all open flagship panoramas (keeps homepage fast & TOC clean while
@@ -602,6 +668,7 @@ def render_blueprints_gallery_md(catalog: List[Dict]) -> str:
         '</div>',
     ])
 
+    svg_dims = get_svg_intrinsic_dimensions()
     card_idx = 0
     for tnum in sorted(tracks.keys()):
         ttitle = html.escape(tracks[tnum]["title"])
@@ -654,10 +721,13 @@ def render_blueprints_gallery_md(catalog: List[Dict]) -> str:
                 f'data-home-url="{home_href}" '
                 f'data-search="{html.escape(search_blob, quote=True)}">'
             )
+            svg_fname = item["primary_svg"].rsplit("/", 1)[-1]
+            wh = svg_dims.get(svg_fname)
+            wh_attrs = f' width="{wh[0]}" height="{wh[1]}"' if wh else ""
             lines.append(
                 f'<a class="nb-bp-card__visual" href="{svg_esc}" target="_blank" rel="noopener noreferrer" '
                 f'title="Inspect diagram: {title_attr}">'
-                f'<img class="nb-bp-card__img" src="{svg_esc}" alt="{title_attr}"{lazy_attrs} />'
+                f'<img class="nb-bp-card__img" src="{svg_esc}" alt="{title_attr}"{wh_attrs}{lazy_attrs} />'
                 f'</a>'
             )
             lines.append('<div class="nb-bp-card__body">')

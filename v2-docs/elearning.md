@@ -63,8 +63,6 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
     - **Canonical Hub (`/elearning/`)**: Consolidates full pricing, syllabi, retired-course warnings, and competitor comparisons in one place rather than splitting across disconnected micro-pages.
     - **Top Announcement Banner Preserved**: Vendor courses remain out of the permanent site-wide announcement strip (reserved for core architectural pillars: EU Sovereign Cloud, Neoclouds, OpenShift 5, RAG & OKF, Digest, and Video Hub) and are surfaced directly in Quick-Nav dropdowns plus domain pages ([AI](ai.md), [AI Agents & MCP](ai-agents-mcp.md), [RAG & OKF](ai-rag-okf.md), [MLOps](mlops.md), and [Neoclouds Architecture Stack](neoclouds-architecture-stack.md)).
 
-
-
 ## Essential Picks
 
 <div class="v2-top-picks" markdown="0">

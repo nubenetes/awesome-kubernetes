@@ -37,7 +37,7 @@ search:
   </div>
   <div class="devops-stack-visual" markdown="1">
 
-[![KubeVirt Architecture — Enterprise VM Orchestration on Kubernetes (CNCF Graduated) by Nubenetes](images/nubenetes_kubevirt_architecture.svg){: .devops-stack-image }](images/nubenetes_kubevirt_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: KubeVirt CNCF Graduated Architecture" }
+[![KubeVirt Architecture — Enterprise VM Orchestration on Kubernetes (CNCF Graduated) by Nubenetes](images/nubenetes_kubevirt_architecture.svg){: .devops-stack-image width="1600" height="1120" }](images/nubenetes_kubevirt_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: KubeVirt CNCF Graduated Architecture" }
 
   </div>
 </div>
@@ -61,7 +61,7 @@ search:
   </div>
   <div class="devops-stack-visual" markdown="1">
 
-[![KubeSwift Architecture — Cloud Hypervisor MicroVMs, Zero-Trust AI Agent Sandboxes and Lean VMs by Nubenetes](images/nubenetes_kubeswift_architecture.svg){: .devops-stack-image }](images/nubenetes_kubeswift_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: KubeSwift Cloud Hypervisor Architecture" }
+[![KubeSwift Architecture — Cloud Hypervisor MicroVMs, Zero-Trust AI Agent Sandboxes and Lean VMs by Nubenetes](images/nubenetes_kubeswift_architecture.svg){: .devops-stack-image width="1600" height="1120" }](images/nubenetes_kubeswift_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: KubeSwift Cloud Hypervisor Architecture" }
 
   </div>
 </div>
@@ -109,7 +109,7 @@ spec:
   </div>
   <div class="devops-stack-visual" markdown="1">
 
-[![VM Orchestration on Kubernetes — KubeVirt (CNCF Graduated) vs. KubeSwift (Cloud Hypervisor) Comparison by Nubenetes](images/nubenetes_kubevirt_vs_kubeswift_comparison.svg){: .devops-stack-image }](images/nubenetes_kubevirt_vs_kubeswift_comparison.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page comparison diagram: KubeVirt vs. KubeSwift" }
+[![VM Orchestration on Kubernetes — KubeVirt (CNCF Graduated) vs. KubeSwift (Cloud Hypervisor) Comparison by Nubenetes](images/nubenetes_kubevirt_vs_kubeswift_comparison.svg){: .devops-stack-image width="1600" height="1120" }](images/nubenetes_kubevirt_vs_kubeswift_comparison.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page comparison diagram: KubeVirt vs. KubeSwift" }
 
   </div>
 </div>
@@ -157,7 +157,7 @@ spec:
   </div>
   <div class="devops-stack-visual" markdown="1">
 
-[![Enterprise Kubernetes Virtualization and VMware Exit Platforms — OpenShift Virtualization 5 vs. SUSE Harvester RKE2 vs. Talos and KubeVirt by Nubenetes](images/nubenetes_enterprise_k8s_hci_vmware_exit_platforms.svg){: .devops-stack-image }](images/nubenetes_enterprise_k8s_hci_vmware_exit_platforms.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page comparison diagram: Enterprise Kubernetes Virtualization Platforms" }
+[![Enterprise Kubernetes Virtualization and VMware Exit Platforms — OpenShift Virtualization 5 vs. SUSE Harvester RKE2 vs. Talos and KubeVirt by Nubenetes](images/nubenetes_enterprise_k8s_hci_vmware_exit_platforms.svg){: .devops-stack-image width="1600" height="1120" }](images/nubenetes_enterprise_k8s_hci_vmware_exit_platforms.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page comparison diagram: Enterprise Kubernetes Virtualization Platforms" }
 
   </div>
 </div>
@@ -189,8 +189,6 @@ spec:
 - **[Cluster API Provider Proxmox (`CAPMOX`)](https://github.com/ionos-cloud/cluster-api-provider-proxmox)** — Declarative Kubernetes cluster orchestration atop Proxmox VE.
 
 *Cross-Linked Hubs: [OpenShift 5 Resource Hub](ocp5.md) · [VMware Exit and Virtualization](vmware-exit-virtualization.md) · [Kubernetes Storage (`Rook-Ceph` vs. `Longhorn`)](kubernetes-storage.md#architectural-blueprint-kubernetes-storage-comparison-rook-ceph-vs-longhorn-openebs-and-cloud-csi-drivers) · [Cluster API Infrastructure Providers](kubernetes-operators-controllers.md#architectural-blueprint-cluster-api-provider-comparison-dedicated-multi-cloud-and-bare-metal-vs-hosted-kaas).*
-
-
 
 ## Essential Picks
 

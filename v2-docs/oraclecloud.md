@@ -59,7 +59,6 @@ Ultimately, an OCI landing zone is not merely a compartment tree—it is the exe
 
 </center>
 
-
 <div id="curated-resources" class="v2-resources-start"></div>
 
 ## Cloud Integrations

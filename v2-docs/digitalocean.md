@@ -59,7 +59,6 @@ Ultimately, a DigitalOcean cloud foundation is not merely a collection of Drople
 
 </center>
 
-
 <div id="curated-resources" class="v2-resources-start"></div>
 
 ## Cloud Providers

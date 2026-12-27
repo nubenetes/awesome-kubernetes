@@ -28,7 +28,7 @@ search:
 
 <center markdown="1">
 
-[![AI Inference Serving and GPU Scheduling on Kubernetes by Nubenetes showing Gateway API Inference Extension, vLLM, KServe, llm-d, LeaderWorkerSet, Kueue and DRA](/images/nubenetes_k8s_ai_inference_gpu_serving.svg)](/images/nubenetes_k8s_ai_inference_gpu_serving.svg)
+[![AI Inference Serving and GPU Scheduling on Kubernetes by Nubenetes showing Gateway API Inference Extension, vLLM, KServe, llm-d, LeaderWorkerSet, Kueue and DRA](/images/nubenetes_k8s_ai_inference_gpu_serving.svg){: width="1600" height="1120" }](/images/nubenetes_k8s_ai_inference_gpu_serving.svg)
 
 </center>
 
@@ -86,7 +86,6 @@ spec:
 - **[Kueue Overview](https://kueue.sigs.k8s.io/docs/overview/)** &amp; **[Kubernetes Dynamic Resource Allocation (`DRA`)](https://kubernetes.io/docs/concepts/scheduling-eviction/dynamic-resource-allocation/)** — Job queueing, GPU borrowing, and next-generation structured hardware allocation.
 
 *Cross-Linked Hubs: [Enterprise AI Platforms](enterprise-ai-platforms.md) · [AI Agents and MCP (AI Gateway and Zero-Trust)](ai-agents-mcp.md#architectural-blueprint-zero-trust-agentic-request-path-finops-and-autonomy-spectrum) · [Neoclouds and GPU AI Clouds](neoclouds.md) · [Agentic MLOps](mlops.md).*
-
 
 ## Cloud AI, Containers and Kubernetes Deployment (Pillar 3)
 
@@ -161,8 +160,6 @@ Containerizing AI services (`11.5%`, [Docker for AI](https://www.docker.com/solu
 ### Kubernetes Inference Serving and Gateway Routing
 
 When unit economics, privacy, or sovereignty require self-hosted models on **Kubernetes (`14.9%`)**, AI Engineers deploy **[vLLM](https://docs.vllm.ai)**, **[SGLang](https://github.com/sgl-project/sglang)**, **[llm-d](https://github.com/llm-d/llm-d)**, **[KServe](https://github.com/kserve/kserve)**, **[KAITO](https://github.com/kaito-project/kaito)**, **[AI on EKS](https://github.com/awslabs/ai-on-eks)**, **[Kubernetes Gateway API Inference Extension](https://gateway-api-inference-extension.sigs.k8s.io)**, and **[LiteLLM](https://docs.litellm.ai)** unified model gateways.
-
-
 
 ## Essential Picks
 

@@ -104,15 +104,13 @@ If you already understand Docker, Kubernetes, and PostgreSQL, you already unders
 
 <center markdown="1">
 
-[![Cloud Data Platforms and Open Lakehouse Ecosystem Architecture by Nubenetes](/images/nubenetes_cloud_data_lakehouse_platforms_ecosystem.svg)](/images/nubenetes_cloud_data_lakehouse_platforms_ecosystem.svg)
+[![Cloud Data Platforms and Open Lakehouse Ecosystem Architecture by Nubenetes](/images/nubenetes_cloud_data_lakehouse_platforms_ecosystem.svg){: width="1600" height="1120" }](/images/nubenetes_cloud_data_lakehouse_platforms_ecosystem.svg)
 
 </center>
 
 *Official References (HTTP-200 Verified):* **[Apache Iceberg](https://iceberg.apache.org/docs/latest/)** · **[Delta Lake &amp; UniForm](https://docs.delta.io/index.html)** · **[Apache Hudi](https://hudi.apache.org/docs/overview/)** · **[Unity Catalog OSS](https://github.com/unitycatalog/unitycatalog)** · **[Apache Polaris](https://polaris.apache.org/)** · **[Databricks Docs](https://docs.databricks.com/aws/en/)** · **[Snowflake Docs](https://docs.snowflake.com/en/user-guide/intro-key-concepts)** · **[Microsoft Fabric](https://learn.microsoft.com/en-us/fabric/fundamentals/microsoft-fabric-overview)** · **[Google BigQuery](https://docs.cloud.google.com/bigquery/docs/introduction)** · **[AWS Redshift](https://docs.aws.amazon.com/redshift/latest/mgmt/welcome.html)** · **[Amazon S3 Tables](https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-tables.html)** · **[ClickHouse](https://clickhouse.com/docs)** · **[Trino](https://trino.io/docs/current/)** · **[DuckDB](https://duckdb.org/docs/)** · **[dbt](https://docs.getdbt.com/)** · **[dbt Continuous Integration](https://docs.getdbt.com/docs/deploy/continuous-integration)** · **[Apache Airflow 3 Docs](https://airflow.apache.org/docs/apache-airflow/stable/index.html)** · **[Airflow Helm Chart](https://airflow.apache.org/docs/helm-chart/stable/index.html)** · **[AWS MWAA](https://docs.aws.amazon.com/mwaa/latest/userguide/what-is-mwaa.html)** · **[GCP Cloud Composer](https://cloud.google.com/composer/docs/concepts/overview)** · **[Microsoft Fabric Airflow Jobs](https://learn.microsoft.com/en-us/fabric/data-factory/apache-airflow-jobs-concepts)** · **[OpenTofu](https://opentofu.org/docs/intro/)** · **[Crossplane](https://docs.crossplane.io/latest/)** · **[Atlantis](https://www.runatlantis.io/docs/)** · **[GitHub Actions OIDC](https://docs.github.com/en/actions/security-for-github-actions/security-hardening-your-deployments/about-security-hardening-with-openid-connect)** · **[Azure DevOps Workload Identity](https://learn.microsoft.com/en-us/azure/devops/pipelines/library/connect-to-azure)** · **[GitLab OIDC](https://docs.gitlab.com/ci/cloud_services/)** · **[Jenkins Kubernetes Plugin](https://plugins.jenkins.io/kubernetes/)** · **[Argo CD](https://argo-cd.readthedocs.io/en/stable/)** · **[Flux CD](https://fluxcd.io/flux/)** · **[Red Hat OpenShift 5](https://www.redhat.com/en/technologies/cloud-computing/openshift-5)**.
 
 *Cross-Linked Hubs:* [Databricks and Lakehouse Platform](databricks.md) · [Snowflake AI Data Cloud](snowflake.md) · [Kubernetes Big Data](kubernetes-bigdata.md) · [Databases and CDC](databases.md) · [Message Queue and Kafka](message-queue.md) · [AI Agents and MCP](ai-agents-mcp.md) · [AI RAG and OKF](ai-rag-okf.md) · [Infrastructure as Code](iac.md) · [Terraform / OpenTofu](terraform.md) · [Pulumi](pulumi.md) · [Crossplane](crossplane.md) · [AWS IaC](aws-iac.md) · [CI/CD Pipelines](cicd.md) · [Git &amp; PR Governance](git.md) · [GitOps](gitops.md) · [Argo CD](argo.md) · [Flux CD](flux.md) · [Jenkins](jenkins.md) · [Cloud FinOps](finops.md) · [EU Sovereign Cloud](eu-sovereign-cloud.md).
-
-
 
 ### Quick-Comparison Matrix and Automated Living Index
 
@@ -164,7 +162,6 @@ If you already understand Docker, Kubernetes, and PostgreSQL, you already unders
     | [**Apache Airflow Official Kubernetes Helm Chart and 3.x Docs**](https://airflow.apache.org/docs/helm-chart/stable/index.html) | `Official Docs` | Docs | `Official` | Verified (`HTTP 200`) | Production Helm deployment on AKS/EKS/GKE/OpenShift with KEDA & GitSync |
     | [**dbt Slim CI and Lakehouse PR Continuous Integration Docs**](https://docs.getdbt.com/docs/deploy/continuous-integration) | `Official Docs` | Docs | `Official` | Verified (`HTTP 200`) | state:modified+ --defer Slim CI & PR schema gates across CI platforms |
     | [**OpenTofu Open-Source IaC Engine and Multi-CI/CD Docs**](https://opentofu.org/docs/intro/) | `Official Docs` | Docs | `Official` | Verified (`HTTP 200`) | MPL-2.0 Terraform drop-in w/ encrypted state & OIDC CI/CD runners |
-
 
 ## Essential Picks
 

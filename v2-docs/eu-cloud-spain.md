@@ -71,7 +71,6 @@ Spain has become one of Europe's top-tier digital sovereignty and interconnectio
     4. **High-Egress Spanish B2B SaaS / MarTech / Streaming:** Benchmark their current AWS/GCP Data Transfer line item. Migrating static APIs, Kubernetes workers, and object storage onto [**Stackscale**](https://www.stackscale.com) / [**OVHcloud**](https://www.ovhcloud.com/en-ie) / [**UpCloud (`es-mad1`)**](https://upcloud.com/docs) / [**Scaleway**](https://www.scaleway.com/en) commonly slashes monthly OPEX by **45–65%**.
     5. **Spanish Enterprise GenAI with Confidential IP:** Host [**Mistral AI**](https://mistral.ai) / Llama / Salamandra open-weight inference via `vLLM` + `llm-d` on dedicated liquid-cooled GPU nodes at [**Merlin-Edged**](https://www.merlinproperties.com/en/data-centers) or [**Seeweb**](https://www.seeweb.it/en)/[**Scaleway**](https://www.scaleway.com/en)/[**Nebius**](https://nebius.com), feeding [**Red Hat OpenShift AI**](https://www.redhat.com/en/products/ai/openshift-ai) or RAG pipelines without leaving EU boundaries.
 
-
 <div id="curated-resources" class="v2-resources-start"></div>
 
 ## Spanish Sovereign Cloud And Managed Iaas Providers

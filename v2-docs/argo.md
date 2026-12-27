@@ -49,7 +49,7 @@ search:
 
 <center markdown="1">
 
-[![Argo CD v3.6 Enterprise GitOps Architecture by Nubenetes](/images/nubenetes_argocd_36_architecture.svg)](https://github.com/argoproj/argo-cd/releases/tag/v3.6.0)
+[![Argo CD v3.6 Enterprise GitOps Architecture by Nubenetes](/images/nubenetes_argocd_36_architecture.svg){: width="1600" height="1020" }](https://github.com/argoproj/argo-cd/releases/tag/v3.6.0)
 
 </center>
 
@@ -70,7 +70,7 @@ search:
   </div>
   <div class="devops-stack-visual" markdown="1">
 
-[![One Argo CD Instance, Two GitHub Organizations — Multi-Org GitHub App Auth (repo-creds) and Longest URL Prefix Matching by Nubenetes](images/nubenetes_argocd_multi_org_github_app_repocreds.svg){: .devops-stack-image }](images/nubenetes_argocd_multi_org_github_app_repocreds.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Argo CD Multi-Org GitHub App repo-creds" }
+[![One Argo CD Instance, Two GitHub Organizations — Multi-Org GitHub App Auth (repo-creds) and Longest URL Prefix Matching by Nubenetes](images/nubenetes_argocd_multi_org_github_app_repocreds.svg){: .devops-stack-image width="1600" height="1100" }](images/nubenetes_argocd_multi_org_github_app_repocreds.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Argo CD Multi-Org GitHub App repo-creds" }
 
   </div>
 </div>
@@ -137,8 +137,6 @@ stringData:
 - **[About GitHub Enterprise Managed Users (`EMU`)](https://docs.github.com/en/enterprise-cloud@latest/admin/identity-and-access-management/understanding-iam-for-enterprises/about-enterprise-managed-users)** — Enterprise identity isolation model driving staged multi-organization repository migrations.
 
 *Cross-Linked Hubs: [Argo CD v3.6 Blueprint](#architectural-blueprint-enterprise-gitops-with-argo-cd-v36) · [Zero-Click-Ops GitOps (`gitops.md`)](gitops.md#architectural-blueprint-zero-click-ops-ci-and-cd-gitops-backstage-jenkins-job-dsl-and-argo-cd) · [Jenkins &amp; Backstage Patterns](jenkins.md#architectural-blueprint-harmonizing-backstage-jenkins-job-dsl-jcasc-and-gitops-without-click-ops).*
-
-
 
 ## Essential Picks
 

@@ -37,7 +37,7 @@ search:
   </div>
   <div class="devops-stack-visual" markdown="1">
 
-[![Rook-Ceph Architecture — Unified Cloud-Native Storage on Kubernetes (CNCF Graduated) by Nubenetes](images/nubenetes_rook_ceph_storage_architecture.svg){: .devops-stack-image }](images/nubenetes_rook_ceph_storage_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Rook-Ceph Architecture" }
+[![Rook-Ceph Architecture — Unified Cloud-Native Storage on Kubernetes (CNCF Graduated) by Nubenetes](images/nubenetes_rook_ceph_storage_architecture.svg){: .devops-stack-image width="1600" height="1120" }](images/nubenetes_rook_ceph_storage_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Rook-Ceph Architecture" }
 
   </div>
 </div>
@@ -59,7 +59,7 @@ search:
   </div>
   <div class="devops-stack-visual" markdown="1">
 
-[![Longhorn Architecture — Lightweight Distributed Block Storage (CNCF Incubating) by Nubenetes](images/nubenetes_longhorn_storage_architecture.svg){: .devops-stack-image }](images/nubenetes_longhorn_storage_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Longhorn Architecture" }
+[![Longhorn Architecture — Lightweight Distributed Block Storage (CNCF Incubating) by Nubenetes](images/nubenetes_longhorn_storage_architecture.svg){: .devops-stack-image width="1600" height="1120" }](images/nubenetes_longhorn_storage_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Longhorn Architecture" }
 
   </div>
 </div>
@@ -97,7 +97,7 @@ volumeBindingMode: WaitForFirstConsumer
   </div>
   <div class="devops-stack-visual" markdown="1">
 
-[![Container Storage Comparison — Rook-Ceph vs. Longhorn, OpenEBS and Cloud CSI by Nubenetes](images/nubenetes_k8s_storage_rook_vs_longhorn_comparison.svg){: .devops-stack-image }](images/nubenetes_k8s_storage_rook_vs_longhorn_comparison.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page comparison diagram: Rook-Ceph vs. Longhorn" }
+[![Container Storage Comparison — Rook-Ceph vs. Longhorn, OpenEBS and Cloud CSI by Nubenetes](images/nubenetes_k8s_storage_rook_vs_longhorn_comparison.svg){: .devops-stack-image width="1600" height="1120" }](images/nubenetes_k8s_storage_rook_vs_longhorn_comparison.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page comparison diagram: Rook-Ceph vs. Longhorn" }
 
   </div>
 </div>
@@ -124,8 +124,6 @@ volumeBindingMode: WaitForFirstConsumer
 - **[OpenEBS Website](https://openebs.io/)** &amp; **[`openebs/openebs` Repository](https://github.com/openebs/openebs)** — CNCF Sandbox Container Attached Storage (`LocalPV`, `ZFS`, `Mayastor`).
 
 *Cross-Linked Hubs: [VM Orchestration on Kubernetes (KubeVirt vs. KubeSwift)](kubernetes-on-premise.md#architectural-blueprint-vm-orchestration-on-kubernetes-kubevirt-cncf-graduated-and-kubeswift-cloud-hypervisor) · [Cluster API Infrastructure Providers](kubernetes-operators-controllers.md#architectural-blueprint-cluster-api-infrastructure-providers-dedicated-cloud-and-bare-metal-vs-hosted-control-planes) · [OpenShift 4.20 Data Plane Evolution](openshift.md#architectural-blueprint-red-hat-openshift-420-data-plane-evolution-ovn-kubernetes-gateway-api-and-istio-ambient-mesh).*
-
-
 
 ## Essential Picks
 

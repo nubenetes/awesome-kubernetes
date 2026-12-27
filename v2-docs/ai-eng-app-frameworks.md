@@ -96,7 +96,6 @@ Enterprise AI applications combine dense semantic embeddings, sparse keyword sco
 
 REST APIs (`16.7%`) and TypeScript (`16.6%`) form the application contract between LLM inference and end users: Server-Sent Events (SSE) token streaming, exponential backoff, multi-provider fallbacks ([LiteLLM](https://docs.litellm.ai)), and durable job queues.
 
-
 <div id="curated-resources" class="v2-resources-start"></div>
 
 ## Curated References And Frameworks

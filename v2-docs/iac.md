@@ -37,7 +37,7 @@ search:
 
 <center markdown="1">
 
-[![Imperative vs. Declarative Cloud Infrastructure Automation by Nubenetes comparing Sequential CLI/Bash Steps against Terraform Plan/Apply and State Drift Reconciliation](/images/nubenetes_imperative_vs_declarative_iac_automation.svg)](https://developer.hashicorp.com/terraform/language/state)
+[![Imperative vs. Declarative Cloud Infrastructure Automation by Nubenetes comparing Sequential CLI/Bash Steps against Terraform Plan/Apply and State Drift Reconciliation](/images/nubenetes_imperative_vs_declarative_iac_automation.svg){: width="1600" height="1080" }](https://developer.hashicorp.com/terraform/language/state)
 
 </center>
 
@@ -50,7 +50,7 @@ search:
 
 <center markdown="1">
 
-[![IaC Control Planes Compared — Terraform and OpenTofu vs. Crossplane vs. Kro, ACK and ASO by Nubenetes](/images/nubenetes_terraform_vs_crossplane_control_planes.svg)](/images/nubenetes_terraform_vs_crossplane_control_planes.svg)
+[![IaC Control Planes Compared — Terraform and OpenTofu vs. Crossplane vs. Kro, ACK and ASO by Nubenetes](/images/nubenetes_terraform_vs_crossplane_control_planes.svg){: width="1600" height="1120" }](/images/nubenetes_terraform_vs_crossplane_control_planes.svg)
 
 </center>
 
@@ -121,7 +121,7 @@ spec:
 
 <center markdown="1">
 
-[![AI Agents Writing IaC: Do Engineers Still Need to Understand Bicep, Terraform and Multi-Cloud IaC? by Nubenetes](/images/nubenetes_ai_agents_writing_iac_comprehension_bicep_terraform.svg)](/images/nubenetes_ai_agents_writing_iac_comprehension_bicep_terraform.svg)
+[![AI Agents Writing IaC: Do Engineers Still Need to Understand Bicep, Terraform and Multi-Cloud IaC? by Nubenetes](/images/nubenetes_ai_agents_writing_iac_comprehension_bicep_terraform.svg){: width="1600" height="1120" }](/images/nubenetes_ai_agents_writing_iac_comprehension_bicep_terraform.svg)
 
 </center>
 
@@ -188,7 +188,7 @@ jobs:
 
 <center markdown="1">
 
-[![Self-Service Azure Platform Engineering Lab: GitHub OIDC, 3 Golden Paths and Verified Teardown by Nubenetes](/images/nubenetes_azure_platform_engineering_lab_golden_paths.svg)](/images/nubenetes_azure_platform_engineering_lab_golden_paths.svg)
+[![Self-Service Azure Platform Engineering Lab: GitHub OIDC, 3 Golden Paths and Verified Teardown by Nubenetes](/images/nubenetes_azure_platform_engineering_lab_golden_paths.svg){: width="1600" height="1120" }](/images/nubenetes_azure_platform_engineering_lab_golden_paths.svg)
 
 </center>
 
@@ -274,8 +274,6 @@ jobs:
 - **Official Cloud and GitHub Docs:** **[Microsoft Entra Workload Identity Federation](https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation-create-trust)** · **[GitHub Actions OIDC in Azure](https://docs.github.com/en/actions/security-for-github-actions/security-hardening-your-deployments/configuring-openid-connect-in-azure)** · **[Azure App Service](https://learn.microsoft.com/en-us/azure/app-service/overview)** · **[Azure Container Apps](https://learn.microsoft.com/en-us/azure/container-apps/overview)** · **[Azure Kubernetes Service (`AKS`)](https://learn.microsoft.com/en-us/azure/aks/what-is-aks)** · **[Azure Deployment Environments (`ADE`)](https://learn.microsoft.com/en-us/azure/deployment-environments/overview-what-is-azure-deployment-environments)** · **[Azure Resource Graph](https://learn.microsoft.com/en-us/azure/governance/resource-graph/overview)**.
 
 *Cross-Linked Hubs: [AVM, Terraform and Managed DevOps Pools](terraform.md#architectural-blueprint-avm-terraform-and-github-actions-for-azure) · [Multi-Region Azure Terraform and Simulated Stacks](terraform.md#architectural-blueprint-multi-region-azure-terraform-and-azure-devops-simulated-stacks-dual-repo-lineage-and-azurerm-v4-modernization) · [IaC Control Planes (`Terraform` vs. `Crossplane`)](#architectural-blueprint-iac-provisioning-control-planes-terraform-and-opentofu-vs-crossplane-vs-kro-ack-and-aso) · [Microsoft Azure](azure.md) · [Azure Defense-in-Depth Security Checklist](azure.md#architectural-blueprint-azure-defense-in-depth-security-checklist-app-service-private-aks-sql-storage-and-cosmos-db) · [Developer Portals](developerportals.md).*
-
-
 
 ## Essential Picks
 

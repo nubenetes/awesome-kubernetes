@@ -2475,8 +2475,8 @@ input[type="text"] {
 .devops-stack-showcase {
   display: block;
   width: 100%;
-  padding: 1.25rem;
-  margin: 1.25rem 0 2rem;
+  padding: 1rem 1.25rem;
+  margin: 1rem 0 1.35rem;
   border-radius: 16px;
   border: 1px solid rgba(38, 50, 56, 0.14);
   background: rgba(38, 50, 56, 0.025);
@@ -2488,7 +2488,7 @@ input[type="text"] {
 }
 @media (min-width: 980px) {
   .devops-stack-showcase {
-    padding: 1.5rem 1.75rem;
+    padding: 1.15rem 1.4rem;
   }
 }
 .devops-stack-visual,
@@ -2520,15 +2520,22 @@ input[type="text"] {
   width: 100% !important;
   max-width: 100% !important;
   height: auto !important;
-  aspect-ratio: 1164 / 1216;
+  aspect-ratio: auto;
   display: block;
   margin: 0 auto;
   border-radius: 12px;
+}
+.devops-stack-image[src$="devops-big-picture.svg"] {
+  aspect-ratio: 1164 / 1216;
 }
 .devops-stack-image--ai {
   aspect-ratio: 1164 / 1428;
 }
 .devops-stack-image--agentic-9l {
+  aspect-ratio: auto;
+}
+.devops-stack-image--agentic-9l[src$="nubenetes_agentic_system_design_9_layers.svg"],
+.devops-stack-image--agentic-9l[src$="nubenetes_observability_7_pillars_grafana_13.svg"] {
   aspect-ratio: 1600 / 1020;
 }
 .devops-stack-image--1600x1120 {
@@ -2542,6 +2549,20 @@ input[type="text"] {
 }
 .devops-stack-image--16x9 {
   aspect-ratio: 16 / 9;
+}
+.md-typeset center {
+  display: block;
+  margin: 1rem 0;
+}
+.md-typeset center > p {
+  margin: 0;
+}
+.md-typeset center img[src$=".svg"] {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 12px;
 }
 .devops-stack-visual--media {
   margin-top: 1rem;
@@ -2558,8 +2579,8 @@ input[type="text"] {
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 0.75rem;
-  padding: 0.85rem 0 1rem;
-  margin-bottom: 1.15rem;
+  padding: 0 0 0.75rem;
+  margin-bottom: 0.85rem;
   border-bottom: 1px solid rgba(148, 163, 184, 0.22);
 }
 .devops-stack-toolbar > p {

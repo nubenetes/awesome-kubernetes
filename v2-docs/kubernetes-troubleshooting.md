@@ -35,7 +35,7 @@ search:
 
 <center markdown="1">
 
-[![The Lifecycle of a Kubernetes Pod by Nubenetes mapping Pending, ImagePullBackOff, ContainerCreating, CrashLoopBackOff and Terminating to exact lifecycle stages](/images/nubenetes_kubernetes_pod_lifecycle.svg)](/images/nubenetes_kubernetes_pod_lifecycle.svg)
+[![The Lifecycle of a Kubernetes Pod by Nubenetes mapping Pending, ImagePullBackOff, ContainerCreating, CrashLoopBackOff and Terminating to exact lifecycle stages](/images/nubenetes_kubernetes_pod_lifecycle.svg){: width="1600" height="1120" }](/images/nubenetes_kubernetes_pod_lifecycle.svg)
 
 </center>
 
@@ -48,7 +48,7 @@ search:
 
 <center markdown="1">
 
-[![Regulated Amazon EKS AIOps Troubleshooting with Amazon Bedrock AgentCore by Nubenetes](/images/nubenetes_aws_bedrock_agentcore_eks_aiops_troubleshooting.svg)](/images/nubenetes_aws_bedrock_agentcore_eks_aiops_troubleshooting.svg)
+[![Regulated Amazon EKS AIOps Troubleshooting with Amazon Bedrock AgentCore by Nubenetes](/images/nubenetes_aws_bedrock_agentcore_eks_aiops_troubleshooting.svg){: width="1600" height="1120" }](/images/nubenetes_aws_bedrock_agentcore_eks_aiops_troubleshooting.svg)
 
 </center>
 
@@ -140,7 +140,7 @@ Instead of exposing one monolithic "god agent" with unrestricted `kubectl` privi
 
 <center markdown="1">
 
-[![Incident RCA: How an AKS and Istio Mesh Upgrade Led to a 503 Outage by Nubenetes](/images/nubenetes_aks_istio_upgrade_pdb_503_outage_rca.svg)](/images/nubenetes_aks_istio_upgrade_pdb_503_outage_rca.svg)
+[![Incident RCA: How an AKS and Istio Mesh Upgrade Led to a 503 Outage by Nubenetes](/images/nubenetes_aks_istio_upgrade_pdb_503_outage_rca.svg){: width="1600" height="1120" }](/images/nubenetes_aks_istio_upgrade_pdb_503_outage_rca.svg)
 
 </center>
 
@@ -205,8 +205,6 @@ az aks mesh upgrade complete --resource-group rg-example --name aks-prod
 - **[Istio Common Network Issues](https://istio.io/latest/docs/ops/common-problems/network-issues/)** &amp; **[Kong Ingress Controller Docs](https://docs.konghq.com/kubernetes-ingress-controller/latest/)** — Debugging `503` upstream resets and sidecar connectivity.
 
 *Cross-Linked Hubs: [Pod Failure Triage Blueprint](kubernetes-troubleshooting.md#architectural-blueprint-mapping-pod-failures-across-the-kubernetes-pod-lifecycle) · [Regulated Amazon EKS AIOps Troubleshooting](kubernetes-troubleshooting.md#architectural-blueprint-regulated-amazon-eks-aiops-troubleshooting-with-amazon-bedrock-agentcore) · [Service Mesh and Gateway API](servicemesh.md) · [Shared Enterprise AKS Platform](azure.md).*
-
-
 
 ## Essential Picks
 

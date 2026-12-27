@@ -59,8 +59,6 @@ Ultimately, an IBM Cloud landing zone is not merely a VPC topology—it is the e
 
 </center>
 
-
-
 ## Essential Picks
 
 <div class="v2-top-picks" markdown="0">

@@ -29,7 +29,7 @@ search:
 
 <center markdown="1">
 
-[![Software Engineer vs. AI Engineer: Deterministic Code vs. Probabilistic Systems by Nubenetes](/images/nubenetes_software_engineer_vs_ai_engineer.svg)](/images/nubenetes_software_engineer_vs_ai_engineer.svg)
+[![Software Engineer vs. AI Engineer: Deterministic Code vs. Probabilistic Systems by Nubenetes](/images/nubenetes_software_engineer_vs_ai_engineer.svg){: width="1600" height="1120" }](/images/nubenetes_software_engineer_vs_ai_engineer.svg)
 
 </center>
 
@@ -156,12 +156,11 @@ tests:
 
 <center markdown="1">
 
-[![AI Engineer vs. ML Engineer: Model Layer vs. Product Layer by Nubenetes](/images/nubenetes_ai_engineer_vs_ml_engineer.svg)](/images/nubenetes_ai_engineer_vs_ml_engineer.svg)
+[![AI Engineer vs. ML Engineer: Model Layer vs. Product Layer by Nubenetes](/images/nubenetes_ai_engineer_vs_ml_engineer.svg){: width="1600" height="1020" }](/images/nubenetes_ai_engineer_vs_ml_engineer.svg)
 
 </center>
 
 *Official References &amp; Cross-Linked Hubs: **[Context Engineering](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)** · **[HF PEFT](https://huggingface.co/docs/peft/index)** · **[Promptfoo](https://www.promptfoo.dev/docs/intro/)** · **[DeepEval](https://docs.confident-ai.com/)** · **[Langfuse](https://langfuse.com/docs)** · **[OpenTelemetry GenAI](https://opentelemetry.io/docs/specs/semconv/gen-ai/)** · [AI Agents and MCP](ai-agents-mcp.md) · [Production Evals](ai-eng-prod-evals.md) · [MLOps](mlops.md).*
-
 
 ## Executive Summary: Why Python Alone Is Not Enough in 2026
 
@@ -285,7 +284,7 @@ Explore each of the four focused **AI Engineering Pillar Guides** and cross-doma
 <div class="devops-stack-showcase" markdown="1">
   <div class="devops-stack-visual" markdown="1">
 
-[![From Prompts to MCP Agents: The AI Engineering Big Picture — click to view full-page diagram](images/ai-big-picture.svg){: .devops-stack-image .devops-stack-image--ai }](images/ai-big-picture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+[![From Prompts to MCP Agents: The AI Engineering Big Picture — click to view full-page diagram](images/ai-big-picture.svg){: .devops-stack-image .devops-stack-image--ai width="1164" height="1428" }](images/ai-big-picture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
 
   </div>
   <div class="devops-stack-toolbar" markdown="1">
@@ -348,7 +347,7 @@ Explore each of the four focused **AI Engineering Pillar Guides** and cross-doma
 
 Based on 2026 AI Engineer job-posting skill frequency analysis (*"Top Skills Mentioned in AI Engineer Job Postings — 2026: Skills powering production AI applications"*, credited to [Artificial Intelligence](https://www.linkedin.com/company/artificial-intelligence2026/) and [Claude AI](https://www.linkedin.com/company/claude-ai1/)), employer demand spans programming, foundation models, retrieval, cloud infrastructure, and Day-2 operations. Both the chart and table below are generated dynamically from [`data/ai_engineering_skills.yaml`](https://github.com/nubenetes/awesome-kubernetes/blob/master/data/ai_engineering_skills.yaml):
 
-![Top Skills Mentioned in AI Engineer Job Postings - 2026](images/ai-engineering-skills-2026.svg)
+![Top Skills Mentioned in AI Engineer Job Postings - 2026](images/ai-engineering-skills-2026.svg){: width="980" height="900" }
 
 | Rank | Skill | Job Posting Share (%) | Primary Stack Pillar | Deep-Dive Hub |
 | :--- | :--- | :--- | :--- | :--- |
@@ -437,7 +436,6 @@ flowchart LR
 | **RAG and Vector Databases** | [Qdrant](https://github.com/qdrant/qdrant), [Weaviate](https://github.com/weaviate/weaviate), [pgvector](https://github.com/pgvector/pgvector), [LlamaIndex](https://github.com/run-llama/llama_index), [Haystack](https://github.com/deepset-ai/haystack) |
 | **Evals and AI Observability** | [Arize Phoenix](https://github.com/Arize-ai/phoenix), [Promptfoo](https://github.com/promptfoo/promptfoo), [DeepEval](https://github.com/confident-ai/deepeval), [Ragas](https://github.com/explodinggradients/ragas), [LangSmith](https://www.langchain.com/langsmith), [OpenTelemetry](https://opentelemetry.io) |
 | **Cloud AI and Kubernetes Runtime** | [Azure AI Foundry](https://ai.azure.com), [Amazon Bedrock](https://aws.amazon.com/bedrock), [Google Vertex AI](https://cloud.google.com/vertex-ai), [Red Hat OpenShift AI](https://www.redhat.com/en/products/ai/openshift-ai), [KServe](https://github.com/kserve/kserve), [KAITO](https://github.com/kaito-project/kaito) |
-
 
 <div id="curated-resources" class="v2-resources-start"></div>
 

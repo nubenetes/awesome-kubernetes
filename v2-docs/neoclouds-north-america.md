@@ -65,7 +65,6 @@ North America concentrates the largest commercial multi-thousand-GPU [**NVIDIA B
     - **US CLOUD Act Exposure:** Every US-headquartered Neocloud ([CoreWeave](https://coreweave.com), [Lambda](https://lambda.ai), [Crusoe](https://crusoe.ai), [Together](https://www.together.ai), [Fireworks](https://fireworks.ai), [Baseten](https://www.baseten.co), [Modal](https://modal.com), [RunPod](https://www.runpod.io), [Vultr](https://docs.vultr.com/products/compute/instances/cloud-gpu)) falls under **US federal jurisdiction**, even when hosting servers inside Canada, Iceland, or London. Regulated EU financial/healthcare clients MUST restrict those deployments strictly to **anonymized/public training datasets or Level-1 workloads** (see [European Sovereign Cloud](/eu-sovereign-cloud/)).
     - **Quebec &amp; Canadian Sovereignty ([`PIPEDA`](https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda) / `Quebec Law 25`):** Canadian public bodies, banks, and AI startups sensitive to US subpoenas should prioritize Canadian-owned hydro campuses ([**QScale Quebec**](https://qscale.com)) and Canadian model stacks ([**Cohere**](https://cohere.com)) rather than defaulting to `AWS us-east-1`.
 
-
 <div id="curated-resources" class="v2-resources-start"></div>
 
 ## Serverless Inference Elastic GPU And Canadian Green AI Hubs

@@ -30,7 +30,7 @@ search:
 <div class="devops-stack-showcase" markdown="1">
   <div class="devops-stack-visual" markdown="1">
 
-[![From Prompts to MCP Agents: The AI Engineering Big Picture — click to view full-page diagram](images/ai-big-picture.svg){: .devops-stack-image .devops-stack-image--ai }](images/ai-big-picture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+[![From Prompts to MCP Agents: The AI Engineering Big Picture — click to view full-page diagram](images/ai-big-picture.svg){: .devops-stack-image .devops-stack-image--ai width="1164" height="1428" }](images/ai-big-picture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
 
   </div>
   <div class="devops-stack-toolbar" markdown="1">
@@ -89,7 +89,6 @@ search:
   </div>
 </div>
 
-
 ## Architectural Blueprint: The 48-Concept AI Atlas (AI-Agnostic Map from Foundations to Production)
 
 !!! info "Interactive Source and Vendor-Neutral Expansion (Inspired by Mapa de la IA)"
@@ -98,7 +97,7 @@ search:
 <div class="ai-atlas-app" data-atlas-default="orq" data-svg-href="/images/nubenetes_ai_concept_atlas_48_hexagons.svg" markdown="1">
   <div class="ai-atlas-fallback" markdown="1">
 
-[![The 48-Concept AI Atlas — AI-Agnostic Map from Foundations to Production by Nubenetes](/images/nubenetes_ai_concept_atlas_48_hexagons.svg)](/images/nubenetes_ai_concept_atlas_48_hexagons.svg)
+[![The 48-Concept AI Atlas — AI-Agnostic Map from Foundations to Production by Nubenetes](/images/nubenetes_ai_concept_atlas_48_hexagons.svg){: width="1600" height="1020" }](/images/nubenetes_ai_concept_atlas_48_hexagons.svg)
 
 *Interactive Inspiration: [Mapa de la IA (`#orq` Multi-Agent Orchestration)](https://claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq) · Expanded AI-Agnostic &amp; Cloud Native Synthesis by Nubenetes.*
 
@@ -107,7 +106,7 @@ search:
 
 <center markdown="1">
 
-[![Hardening Enterprise AI Beyond the Demo — 26-Minute NotebookLM Deep Dive Podcast covering The 48-Concept AI Atlas by Nubenetes](/images/nubenetes_ai_atlas_podcast_cover.svg){: .devops-stack-image .devops-stack-image--16x9 }](https://www.youtube.com/watch?v=9O1hM2fqfvI&list=PLBMAtCXWYfZA){: .devops-stack-link .devops-stack-link--video target="_blank" rel="noopener noreferrer" title="Listen to the 26-Min Deep Dive Podcast on YouTube (@nubenetes)" }
+[![Hardening Enterprise AI Beyond the Demo — 26-Minute NotebookLM Deep Dive Podcast covering The 48-Concept AI Atlas by Nubenetes](/images/nubenetes_ai_atlas_podcast_cover.svg){: .devops-stack-image .devops-stack-image--16x9 width="1280" height="720" }](https://www.youtube.com/watch?v=9O1hM2fqfvI&list=PLBMAtCXWYfZA){: .devops-stack-link .devops-stack-link--video target="_blank" rel="noopener noreferrer" title="Listen to the 26-Min Deep Dive Podcast on YouTube (@nubenetes)" }
 
 *Click the cover above to listen to the 26-minute NotebookLM Deep Dive Podcast on YouTube (`@nubenetes`).*
 
@@ -226,7 +225,7 @@ Use this architectural translation table to adopt every concept from **[Mapa de 
 
 <center markdown="1">
 
-[![NVIDIA Garak: Open-Source LLM Vulnerability Scanner and Automated Red-Teaming Architecture by Nubenetes](images/nubenetes_nvidia_garak_llm_vulnerability_scanner.svg)](images/nubenetes_nvidia_garak_llm_vulnerability_scanner.svg)
+[![NVIDIA Garak: Open-Source LLM Vulnerability Scanner and Automated Red-Teaming Architecture by Nubenetes](images/nubenetes_nvidia_garak_llm_vulnerability_scanner.svg){: width="1600" height="1120" }](images/nubenetes_nvidia_garak_llm_vulnerability_scanner.svg)
 
 </center>
 
@@ -310,8 +309,6 @@ jobs:
 - **[NVIDIA-NeMo/Guardrails (GitHub Repository)](https://github.com/NVIDIA-NeMo/Guardrails)**
 
 *Cross-Linked Hubs: [AI Agents and MCP](ai-agents-mcp.md) · [AI RAG and OKF](ai-rag-okf.md) · [AI Engineering](ai-engineering.md) · [DevSecOps](devsecops.md) · [Kubernetes Security](kubernetes-security.md).*
-
-
 
 ## Essential Picks
 

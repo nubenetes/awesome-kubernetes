@@ -63,7 +63,7 @@ Building all nine layers simultaneously overwhelms small platform teams. Treat K
 
 <center markdown="1">
 
-[![Kubernetes Security in 9 Layers: Defense-in-Depth Architecture by Nubenetes covering Trivy, Cosign, Kyverno, RBAC, Cilium, Istio mTLS, Vault, Falco and CIS kube-bench](/images/nubenetes_kubernetes_security_9_layers.svg)](/images/nubenetes_kubernetes_security_9_layers.svg)
+[![Kubernetes Security in 9 Layers: Defense-in-Depth Architecture by Nubenetes covering Trivy, Cosign, Kyverno, RBAC, Cilium, Istio mTLS, Vault, Falco and CIS kube-bench](/images/nubenetes_kubernetes_security_9_layers.svg){: width="1600" height="1080" }](/images/nubenetes_kubernetes_security_9_layers.svg)
 
 </center>
 
@@ -100,7 +100,7 @@ spec:
 
 <center markdown="1">
 
-[![Zero-Trust Workload Identity and PKI: cert-manager, trust-manager, SPIFFE/SPIRE and Cloud OIDC Federation by Nubenetes](/images/nubenetes_zero_trust_workload_identity_spiffe_spire_cert_manager.svg)](/images/nubenetes_zero_trust_workload_identity_spiffe_spire_cert_manager.svg)
+[![Zero-Trust Workload Identity and PKI: cert-manager, trust-manager, SPIFFE/SPIRE and Cloud OIDC Federation by Nubenetes](/images/nubenetes_zero_trust_workload_identity_spiffe_spire_cert_manager.svg){: width="1600" height="1120" }](/images/nubenetes_zero_trust_workload_identity_spiffe_spire_cert_manager.svg)
 
 </center>
 
@@ -145,13 +145,11 @@ spec:
 
 <center markdown="1">
 
-[![Kubernetes Policy-as-Code and Admission Control: Native CEL vs. Kyverno vs. OPA Gatekeeper by Nubenetes](/images/nubenetes_k8s_policy_as_code_cel_vs_kyverno_vs_gatekeeper.svg)](/images/nubenetes_k8s_policy_as_code_cel_vs_kyverno_vs_gatekeeper.svg)
+[![Kubernetes Policy-as-Code and Admission Control: Native CEL vs. Kyverno vs. OPA Gatekeeper by Nubenetes](/images/nubenetes_k8s_policy_as_code_cel_vs_kyverno_vs_gatekeeper.svg){: width="1600" height="1120" }](/images/nubenetes_k8s_policy_as_code_cel_vs_kyverno_vs_gatekeeper.svg)
 
 </center>
 
 *Cross-Linked Nubenetes Hubs: [DevSecOps](devsecops.md) · [Security as Code](securityascode.md) · [Zero-Trust Agentic Request Path](ai-agents-mcp.md#architectural-blueprint-zero-trust-agentic-request-path-finops-and-autonomy-spectrum) · [Managed Kubernetes](managed-kubernetes-in-public-cloud.md) · [Argo GitOps](argo.md).*
-
-
 
 ## Essential Picks
 

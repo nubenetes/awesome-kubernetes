@@ -100,7 +100,6 @@ AI Observability (`13.3%`) captures semantic spans via **[OpenTelemetry GenAI Se
 
 Integrating AI into **CI/CD (`16.7%`)** means running automated golden-dataset evals on every PR touching prompts, chunking logic, or model versions, while tracking **cost per task** and prompt-cache hit rates.
 
-
 <div id="curated-resources" class="v2-resources-start"></div>
 
 ## Curated References And Evals Tooling

@@ -25,7 +25,6 @@ search:
 
 ### Ecosystem Map
 
-
 ```mermaid
 %%{init: {'themeVariables': {'fontSize': '14px'}, 'flowchart': {'htmlLabels': false, 'padding': 14}}}%%
 graph TD
@@ -36,7 +35,6 @@ graph TD
     D --> F["Nubenetes Portal"]
     E --> F
 ```
-
 
 ## Architectural Blueprint: 8 Software Architecture Patterns Traced Through One Order
 
@@ -63,12 +61,11 @@ graph TD
 
 <center markdown="1">
 
-[![8 Architecture Patterns Traced Through One Customer Order — Layered, Modular Monolith, Microservices, Event-Driven, Serverless, CQRS, Hexagonal and Microkernel by Nubenetes](/images/nubenetes_eight_architecture_patterns_one_order.svg)](/images/nubenetes_eight_architecture_patterns_one_order.svg)
+[![8 Architecture Patterns Traced Through One Customer Order — Layered, Modular Monolith, Microservices, Event-Driven, Serverless, CQRS, Hexagonal and Microkernel by Nubenetes](/images/nubenetes_eight_architecture_patterns_one_order.svg){: width="1600" height="1320" }](/images/nubenetes_eight_architecture_patterns_one_order.svg)
 
 </center>
 
 *Official References &amp; Cross-Linked Hubs: **[Martin Fowler: MonolithFirst](https://martinfowler.com/bliki/MonolithFirst.html)** · **[Microservices Resource Guide](https://martinfowler.com/articles/microservices.html)** · **[CQRS](https://martinfowler.com/bliki/CQRS.html)** · **[Event Sourcing](https://martinfowler.com/eaaDev/EventSourcing.html)** · **[Alistair Cockburn: Hexagonal Architecture](https://alistair.cockburn.us/hexagonal-architecture/)** · **[Azure Architecture Styles](https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/)** · **[Azure CQRS Pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/cqrs)** · [APIs with SOAP, REST and gRPC](api.md#architectural-blueprint-rest-apis-vs-event-driven-architecture-synchronous-vs-asynchronous) · [Message Queue and Streaming](message-queue.md) · [Serverless Computing](serverless.md).*
-
 
 <div id="curated-resources" class="v2-resources-start"></div>
 
@@ -1335,7 +1332,6 @@ graph TD
   - [dzone: Top 6 Time Wastes as a Software Engineer](https://dzone.com/articles/top-time-wastes-as-a-software-engineer)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for dzone: Top 6 Time Wastes as a Software Engineer in the Introduction ecosystem (dzone.com).
   - [dzone: Transitioning from Monolith to Microservices (with python django' example)](https://dzone.com/articles/transitioning-from-monolith-to-microservices)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for dzone: Transitioning from Monolith to Microservices (with python django' example) in the Introduction ecosystem (dzone.com).
   - [How Your Application Architecture Has Evolved 🌟](https://dzone.com/articles/how-your-application-architecture-evolved)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for How Your Application Architecture Has Evolved 🌟 in the Introduction ecosystem (dzone.com).
-
 
 ---
 💡 **Explore Related:** [FAQ](./faq.md) | [Kubernetes](./kubernetes.md) | [Linux](./linux.md)

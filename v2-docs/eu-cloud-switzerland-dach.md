@@ -68,7 +68,6 @@ Switzerland (*non-EU / non-EEA sovereign neutrality* with [**EU Adequacy**](http
     4. **Austrian Mittelstand &amp; CEE Gateway (`Vienna EU`):** Lead with [**Anexia**](https://anexia.com/en) ([`anexia-it/anxcloud`](https://github.com/anexia-it/terraform-provider-anxcloud) Terraform) or [**Exoscale**](https://www.exoscale.com) Vienna peered at [**VIX**](https://www.vix.at/en), keeping operations strictly inside Austrian/EU legal borders.
     5. **Confidential Swiss Pharma / Legal RAG:** Run open-weight [**Mistral AI**](https://mistral.ai) / Llama / Swiss Apertus models on dedicated [**Red Hat OpenShift AI**](https://www.redhat.com/en/products/ai/openshift-ai) clusters in [**Green Datacenter**](https://www.green.ch/en) Lupfig / [**Equinix ZH**](https://www.equinix.com/data-centers/europe-colocation/switzerland-colocation) — zero prompt telemetry ever leaves Switzerland.
 
-
 <div id="curated-resources" class="v2-resources-start"></div>
 
 ## Alpine Private Colocation Interconnection And Supercomputing

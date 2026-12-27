@@ -57,7 +57,6 @@ Asia-Pacific exhibits the strongest **public-private Sovereign AI industrial pol
 2. **India FinTech &amp; Sovereign Indic LLMs:** Leverage [**IndiaAI Mission**](https://indiaai.gov.in) empanelment via [**Yotta Shakti Cloud**](https://shakticloud.ai), [**E2E Networks**](https://www.e2enetworks.com), [**Neysa**](https://neysa.ai), or [**Sify**](https://www.sifytechnologies.com) for transparent INR economics and **RBI / [MeitY](https://www.meity.gov.in) DPDP Act** data localization.
 3. **Singapore-to-Australia Green AI Arbitrage:** Place latency-sensitive inference &amp; [**MAS TRM**](https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines)-regulated RAG inside [**Singtel RE:AI**](https://re-ai.ai) (Singapore) or [**NEXTDC**](https://www.nextdc.com)/[**Macquarie**](https://macquariedatacentres.com) (Sydney/Canberra [IRAP](https://www.cyber.gov.au/ism)) while batch-training checkpoints over submarine links in Tasmanian 100% hydro [**Firmus**](https://firmus.co)/[**SMC**](https://smc.co) immersion pods.
 
-
 <div id="curated-resources" class="v2-resources-start"></div>
 
 ## Singapore Australia And ASEAN Immersion AI Factories

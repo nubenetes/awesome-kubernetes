@@ -82,7 +82,7 @@ Ultimately, a GCP landing zone is not merely a folder and project tree—it is t
 
 <center markdown="1">
 
-[![3-Tier Architecture: GCP Security Checklist by Nubenetes showing Global External LB with Cloud Armor and Certificate Manager, Private VPC Compute with Service Account Firewalls and IAP Tunnel, and Firestore behind Private Service Connect and VPC Service Controls](/images/nubenetes_gcp_3tier_security_checklist.svg)](https://cloud.google.com/vpc-service-controls/docs/overview)
+[![3-Tier Architecture: GCP Security Checklist by Nubenetes showing Global External LB with Cloud Armor and Certificate Manager, Private VPC Compute with Service Account Firewalls and IAP Tunnel, and Firestore behind Private Service Connect and VPC Service Controls](/images/nubenetes_gcp_3tier_security_checklist.svg){: width="1600" height="1080" }](https://cloud.google.com/vpc-service-controls/docs/overview)
 
 </center>
 
@@ -94,7 +94,7 @@ Ultimately, a GCP landing zone is not merely a folder and project tree—it is t
 
 <center markdown="1">
 
-[![Full-Lifecycle GKE Platform: Google Cloud Architecture Framework (CAF), Keyless GitHub Actions IaC Lifecycle and Objective GKE vs. EKS vs. AKS Comparison by Nubenetes](/images/nubenetes_gke_caf_iac_lifecycle_vs_eks_aks.svg)](/images/nubenetes_gke_caf_iac_lifecycle_vs_eks_aks.svg)
+[![Full-Lifecycle GKE Platform: Google Cloud Architecture Framework (CAF), Keyless GitHub Actions IaC Lifecycle and Objective GKE vs. EKS vs. AKS Comparison by Nubenetes](/images/nubenetes_gke_caf_iac_lifecycle_vs_eks_aks.svg){: width="1600" height="1180" }](/images/nubenetes_gke_caf_iac_lifecycle_vs_eks_aks.svg)
 
 </center>
 
@@ -117,8 +117,6 @@ Ultimately, a GCP landing zone is not merely a folder and project tree—it is t
 | **When Each Cloud Wins** | **Ideal** for fully automated GitHub Actions + Terraform IDPs, multi-engine CI/CD labs, ephemeral clusters, and minimal platform glue code | **Ideal** when anchored in AWS IAM, VPC, RDS, Bedrock/SageMaker, and massive Karpenter EC2 Spot fleets | **Ideal** for Microsoft Entra ID organizations, Azure DevOps, Defender/Azure Policy, and Azure Arc hybrid estates |
 
 *Provenance &amp; Official References: **[`nubenetes/jenkins-2026`](https://github.com/nubenetes/jenkins-2026)** · **[`nubenetes/jenkins-2026-gitops-config`](https://github.com/nubenetes/jenkins-2026-gitops-config)** · **[Google Cloud Architecture Framework (`CAF`)](https://cloud.google.com/architecture/framework)** · **[GKE Dataplane V2](https://cloud.google.com/kubernetes-engine/docs/concepts/dataplane-v2)** · **[GKE Gateway API](https://cloud.google.com/kubernetes-engine/docs/concepts/gateway-api)** · **[GKE Node Auto-Provisioning](https://cloud.google.com/kubernetes-engine/docs/how-to/node-auto-provisioning)** · **[Google IAP Overview](https://cloud.google.com/iap/docs/concepts-overview)** · **[Binary Authorization](https://cloud.google.com/binary-authorization/docs/overview)** · **[AWS EKS Auto Mode](https://docs.aws.amazon.com/eks/latest/userguide/automode.html)** · **[Azure AKS Node Autoprovisioning](https://learn.microsoft.com/en-us/azure/aks/node-autoprovision)** · [CI/CD Platform Lifecycle Blueprint](cicd.md#architectural-blueprint-next-generation-cloud-native-platform-lifecycle-extreme-finops-and-multi-engine-gitops).*
-
-
 
 ## Essential Picks
 

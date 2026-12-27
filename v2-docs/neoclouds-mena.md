@@ -59,7 +59,6 @@ Backed by sovereign wealth capital and abundant utility-scale energy (**solar + 
 2. **UAE Government, Healthcare &amp; High-Speed Arabic Inference:** Pair [**Core42**](https://www.core42.ai) Compass APIs ([**Jais**](https://huggingface.co/inceptionai) / [**TII Falcon**](https://github.com/tiiuae) on [**Cerebras**](https://www.cerebras.ai) &amp; NVIDIA pods) with dedicated sovereign cages in [**Khazna**](https://khaznadatacenters.com) or 100% solar [**Moro Hub**](https://www.morohub.com).
 3. **Multi-Country Gulf Telecom &amp; Financial Footprint (`Qatar / Oman / Kuwait`):** Standardize portable Kubernetes + [**OpenTofu**](https://opentofu.org) + [**LiteLLM**](https://github.com/BerriAI/litellm) deployments across [**Ooredoo NCP**](https://www.ooredoo.com) and [**MEEZA**](https://www.meeza.net) Doha (`M-VAULT`), keeping each subsidiary's customer PII strictly inside its national regulator's perimeter.
 
-
 <div id="curated-resources" class="v2-resources-start"></div>
 
 ## Saudi Arabia And Qatar National AI Cloud Factories

@@ -88,7 +88,6 @@ Pre-sales architects MUST replace generic VM uptime clauses with **Goodput &amp;
 2. **Preemptible Spot vs Reserved Bare Metal:** Use **Spot / On-Demand Preemptible (`30–50% cheaper`)** via [**SkyPilot**](https://github.com/skypilot-org/skypilot) exclusively for stateless evals, synthetic data generation, embeddings, and LoRA sweeps (`&lt; 4h` jobs). Lock **3-to-12-month Reserved Bare-Metal Clusters** ONLY once training architectures stabilize above 60% schedule fill.
 3. **Eliminate 'Zombie Notebooks &amp; Idle H100s':** Enforce [**NVIDIA KAI Scheduler**](https://github.com/NVIDIA/KAI-Scheduler) / [**Kueue**](https://github.com/kubernetes-sigs/kueue) / [**Volcano**](https://volcano.sh) time-slicing or MIG (`1g.10gb` / `3g.40gb`) for developer notebooks and automated idle-reaper policies (`scale-to-zero` after 15 min idle VRAM) so **EUR 2.00+/hr GPUs** never sit burning budget overnight.
 
-
 <div id="curated-resources" class="v2-resources-start"></div>
 
 ## Infrastructure Optimization
