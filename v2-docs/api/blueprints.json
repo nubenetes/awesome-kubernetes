@@ -11,8 +11,10 @@
       "home_url": "https://nubenetes.com/#the-devops-big-picture-from-ls-to-kubectl",
       "track_number": 1,
       "track_title": "Foundations, Kubernetes and Multi-Cloud Security",
-      "is_flagship_open": false,
+      "is_flagship_open": true,
       "badge": "Provider-Agnostic · 5 Production Layers",
+      "category_slug": "devops",
+      "category_title": "DevOps",
       "primary_svg": "/images/devops-big-picture.svg",
       "svg_urls": [
         "/images/devops-big-picture.svg"
@@ -25,9 +27,10 @@
         "Kubernetes & CNCF"
       ],
       "roles": [
+        "Platform & IaC",
         "Kubernetes & SRE",
-        "AI & MLOps",
-        "Security & Governance"
+        "Security & Governance",
+        "FinOps & Strategy"
       ],
       "summary": "Every DevOps journey starts with ls — and before you know it, you are debugging pod events with kubectl at scale. Most engineers jump straight into Kubernetes without mastering the layers underneath, yet in production every layer builds on the one before..."
     },
@@ -40,6 +43,8 @@
       "track_title": "Foundations, Kubernetes and Multi-Cloud Security",
       "is_flagship_open": false,
       "badge": "Docker + K8s · OCI Images · containerd & CRI-O · Control Plane · HPA & Self-Healing",
+      "category_slug": "docker",
+      "category_title": "Docker",
       "primary_svg": "/images/nubenetes_docker_plus_kubernetes_architecture.svg",
       "svg_urls": [
         "/images/nubenetes_docker_plus_kubernetes_architecture.svg"
@@ -53,9 +58,7 @@
       ],
       "roles": [
         "Platform & IaC",
-        "Kubernetes & SRE",
-        "AI & MLOps",
-        "Security & Governance"
+        "Kubernetes & SRE"
       ],
       "summary": "Docker (the shipping container) packages application code and dependencies into deterministic OCI images on a single host (dockerd → containerd → runc), whereas Kubernetes (the cargo ship and port authority) pulls those images through the CRI (containerd /..."
     },
@@ -68,6 +71,8 @@
       "track_title": "Foundations, Kubernetes and Multi-Cloud Security",
       "is_flagship_open": false,
       "badge": "K8s v1.38 · 12 Core Primitives · Gateway API · DRA GA · In-Place Resize · FinOps Skip Rule",
+      "category_slug": "kubernetes",
+      "category_title": "Kubernetes",
       "primary_svg": "/images/nubenetes_breaking_down_kubernetes_12_primitives_v138.svg",
       "svg_urls": [
         "/images/nubenetes_breaking_down_kubernetes_12_primitives_v138.svg"
@@ -95,6 +100,8 @@
       "track_title": "Foundations, Kubernetes and Multi-Cloud Security",
       "is_flagship_open": false,
       "badge": "7 Lifecycle Stages · API Server & etcd · Scheduler · Kubelet CRI/CNI · 5 Pod Phases · Graceful Cleanup",
+      "category_slug": "kubernetes",
+      "category_title": "Kubernetes",
       "primary_svg": "/images/nubenetes_kubernetes_pod_lifecycle.svg",
       "svg_urls": [
         "/images/nubenetes_kubernetes_pod_lifecycle.svg"
@@ -107,9 +114,7 @@
         "Kubernetes & CNCF"
       ],
       "roles": [
-        "Kubernetes & SRE",
-        "AI & MLOps",
-        "Security & Governance"
+        "Kubernetes & SRE"
       ],
       "summary": "Trace every step of a Kubernetes Pod: YAML validation via kube-apiserver and etcd, constraint scoring in kube-scheduler, CRI / CNI Pod sandbox & volume setup under kubelet, container image pull and probe-checked execution across the 5 Pod Phases (Pending,..."
     },
@@ -122,6 +127,8 @@
       "track_title": "Foundations, Kubernetes and Multi-Cloud Security",
       "is_flagship_open": false,
       "badge": "Kubernetes 1.38 · KEP-4960 Beta · lifecycle.stopSignal · Zero-Downtime Shutdown",
+      "category_slug": "kubernetes-releases",
+      "category_title": "Kubernetes Releases",
       "primary_svg": "/images/nubenetes_k8s_stop_signals_kep4960.svg",
       "svg_urls": [
         "/images/nubenetes_k8s_stop_signals_kep4960.svg"
@@ -134,9 +141,7 @@
         "Kubernetes & CNCF"
       ],
       "roles": [
-        "Kubernetes & SRE",
-        "AI & MLOps",
-        "Security & Governance"
+        "Kubernetes & SRE"
       ],
       "summary": "Many workloads such as NGINX treat SIGTERM as a fast shutdown and expect SIGQUIT to drain in-flight requests cleanly. KEP-4960 (Container Stop Signals)—alpha in Kubernetes 1.33 and graduating to beta in 1.38—lets you set lifecycle.stopSignal directly in..."
     },
@@ -149,6 +154,8 @@
       "track_title": "Foundations, Kubernetes and Multi-Cloud Security",
       "is_flagship_open": false,
       "badge": "Kubernetes 1.38 Beta · KEP-3541 · StatefulSet Recreate · Zero Version Overlap · PVCs Preserved · LWS",
+      "category_slug": "kubernetes-releases",
+      "category_title": "Kubernetes Releases",
       "primary_svg": "/images/nubenetes_k8s_statefulset_recreate_kep3541.svg",
       "svg_urls": [
         "/images/nubenetes_k8s_statefulset_recreate_kep3541.svg"
@@ -161,8 +168,7 @@
         "Kubernetes & CNCF"
       ],
       "roles": [
-        "Kubernetes & SRE",
-        "Security & Governance"
+        "Kubernetes & SRE"
       ],
       "summary": "KEP-3541 (StatefulSetRecreateStrategy) graduates from Alpha to Beta in Kubernetes 1.38 (enabled by default), adding spec.updateStrategy.type: Recreate to StatefulSet. Unlike RollingUpdate or manual OnDelete, Recreate deletes every old-revision pod..."
     },
@@ -175,6 +181,8 @@
       "track_title": "Foundations, Kubernetes and Multi-Cloud Security",
       "is_flagship_open": false,
       "badge": "Kubernetes Autoscaling · HPA (More Pods) · VPA (Bigger Pods) · Cluster Autoscaler (More Nodes) · KEDA & Karpenter",
+      "category_slug": "kubernetes-autoscaling",
+      "category_title": "Kubernetes Autoscaling",
       "primary_svg": "/images/nubenetes_kubernetes_hpa_vpa_cluster_autoscaler.svg",
       "svg_urls": [
         "/images/nubenetes_kubernetes_hpa_vpa_cluster_autoscaler.svg"
@@ -188,8 +196,7 @@
         "Kubernetes & CNCF"
       ],
       "roles": [
-        "Kubernetes & SRE",
-        "Security & Governance"
+        "Kubernetes & SRE"
       ],
       "summary": "All three Kubernetes autoscalers scale differently: HPA adds pod replicas for spiky stateless traffic (ceil(2 × 90 ÷ 60) = 3), VPA right-sizes pod CPU/memory requests (Recommender → Updater → Admission Controller, complemented by In-Place Pod Resize), and..."
     },
@@ -202,6 +209,8 @@
       "track_title": "Foundations, Kubernetes and Multi-Cloud Security",
       "is_flagship_open": false,
       "badge": "Karpenter · 6-Step Node Lifecycle · NodePool & NodeClaim · Consolidation · EKS & AKS NAP",
+      "category_slug": "kubernetes-autoscaling",
+      "category_title": "Kubernetes Autoscaling",
       "primary_svg": "/images/nubenetes_karpenter_node_autoscaling_lifecycle.svg",
       "svg_urls": [
         "/images/nubenetes_karpenter_node_autoscaling_lifecycle.svg"
@@ -217,8 +226,7 @@
       ],
       "roles": [
         "Kubernetes & SRE",
-        "AI & MLOps",
-        "Security & Governance"
+        "FinOps & Strategy"
       ],
       "summary": "Karpenter (AWS EKS Best Practices, Azure AKS NAP) executes a continuous 6-step loop — Steady State → Workload Surge (Pending) → Provision (evaluating NodePools and Scheduling Constraints) → Schedule → Scale Down → Consolidate — replacing oversized or empty..."
     },
@@ -231,6 +239,8 @@
       "track_title": "Foundations, Kubernetes and Multi-Cloud Security",
       "is_flagship_open": false,
       "badge": "KEDA (CNCF Graduated) · HPA v2 · VPA (Off Mode) · Knative Serving · Scale-to-Zero · ScaledJob",
+      "category_slug": "kubernetes-autoscaling",
+      "category_title": "Kubernetes Autoscaling",
       "primary_svg": "/images/nubenetes_keda_event_driven_autoscaling_vs_hpa_knative.svg",
       "svg_urls": [
         "/images/nubenetes_keda_event_driven_autoscaling_vs_hpa_knative.svg"
@@ -243,8 +253,7 @@
         "Kubernetes & CNCF"
       ],
       "roles": [
-        "Kubernetes & SRE",
-        "Security & Governance"
+        "Kubernetes & SRE"
       ],
       "summary": "Native HPA keeps stateless APIs warm (>= 1 Pod), while KEDA (CNCF Graduated) triggers 0 → N scaling from 65+ queue/stream/PromQL/cron sources (ScaledObject & batch ScaledJob), and Knative Serving (CNCF Incubating) scales synchronous HTTP/gRPC workloads 0 →..."
     },
@@ -257,6 +266,8 @@
       "track_title": "Foundations, Kubernetes and Multi-Cloud Security",
       "is_flagship_open": false,
       "badge": "AWS EKS Auto Mode · Built-in Karpenter · KEDA · Argo CD v3.6 · Self-Managed LGTM + Alloy · RDS Proxy · 2026–2027",
+      "category_slug": "aws",
+      "category_title": "AWS",
       "primary_svg": "/images/nubenetes_aws_eks_auto_mode_gold_standard_architecture.svg",
       "svg_urls": [
         "/images/nubenetes_aws_eks_auto_mode_gold_standard_architecture.svg",
@@ -273,8 +284,8 @@
       "roles": [
         "Platform & IaC",
         "Kubernetes & SRE",
-        "AI & MLOps",
-        "Security & Governance"
+        "Security & Governance",
+        "FinOps & Strategy"
       ],
       "summary": "Pair AWS Global Accelerator + AWS WAF + EKS Auto Mode (built-in Karpenter, Bottlerocket OS, Gateway API, Pod Identity) with KEDA RPS/latency scaling, Argo CD v3.6, Kyverno, RDS Proxy, and an isolated self-managed LGTM stack fed by Grafana Alloy onto S3 via..."
     },
@@ -287,6 +298,8 @@
       "track_title": "Foundations, Kubernetes and Multi-Cloud Security",
       "is_flagship_open": false,
       "badge": "FinOps · 1–2 VMs + Docker/Podman · Serverless Containers · AKS / EKS / GKE / OpenShift",
+      "category_slug": "managed-kubernetes-in-public-cloud",
+      "category_title": "Managed Kubernetes (Public Cloud)",
       "primary_svg": "/images/nubenetes_vm_docker_to_kubernetes_migration.svg",
       "svg_urls": [
         "/images/nubenetes_vm_docker_to_kubernetes_migration.svg",
@@ -311,7 +324,6 @@
         "Platform & IaC",
         "Kubernetes & SRE",
         "AI & MLOps",
-        "Security & Governance",
         "FinOps & Strategy"
       ],
       "summary": "Running Nginx + App + AI Engine + Kafka + DB on 1–2 VMs via Docker Compose / Podman and Bitbucket Pipelines minimizes early cost (~€40–€250/mo), whereas jumping directly to Kubernetes incurs a fixed control-plane, NAT, and multi-AZ baseline tax..."
@@ -325,6 +337,8 @@
       "track_title": "Foundations, Kubernetes and Multi-Cloud Security",
       "is_flagship_open": false,
       "badge": "Shared AKS · IDP & Backstage · Multi-Tenancy · Flux / Argo CD · Entra ID & Policy · FinOps",
+      "category_slug": "azure",
+      "category_title": "Azure",
       "primary_svg": "/images/nubenetes_azure_shared_aks_platform.svg",
       "svg_urls": [
         "/images/nubenetes_azure_shared_aks_platform.svg"
@@ -357,6 +371,8 @@
       "track_title": "Foundations, Kubernetes and Multi-Cloud Security",
       "is_flagship_open": false,
       "badge": "9 Layers · Trivy & Cosign · Kyverno / OPA · RBAC · Cilium · Istio mTLS · Vault · Falco · CIS kube-bench",
+      "category_slug": "kubernetes-security",
+      "category_title": "Kubernetes Security",
       "primary_svg": "/images/nubenetes_kubernetes_security_9_layers.svg",
       "svg_urls": [
         "/images/nubenetes_kubernetes_security_9_layers.svg"
@@ -369,8 +385,8 @@
         "Kubernetes & CNCF"
       ],
       "roles": [
+        "Platform & IaC",
         "Kubernetes & SRE",
-        "AI & MLOps",
         "Security & Governance"
       ],
       "summary": "Operating production Kubernetes proves no single control is enough. Chain 9 defense-in-depth layers: Trivy scanning in Harbor, Sigstore Cosign immutable digest signing, Kyverno / OPA Gatekeeper admission, least-privilege RBAC, default-deny Cilium policies,..."
@@ -384,6 +400,8 @@
       "track_title": "Foundations, Kubernetes and Multi-Cloud Security",
       "is_flagship_open": false,
       "badge": "cert-manager · trust-manager · SPIFFE / SPIRE · X.509-SVID & JWT-SVID · OIDC Workload Identity",
+      "category_slug": "kubernetes-security",
+      "category_title": "Kubernetes Security",
       "primary_svg": "/images/nubenetes_zero_trust_workload_identity_spiffe_spire_cert_manager.svg",
       "svg_urls": [
         "/images/nubenetes_zero_trust_workload_identity_spiffe_spire_cert_manager.svg"
@@ -397,7 +415,6 @@
       ],
       "roles": [
         "Kubernetes & SRE",
-        "AI & MLOps",
         "Security & Governance"
       ],
       "summary": "Pair cert-manager (CNCF Graduated) + trust-manager (automated Gateway TLS, webhook cainjector, and namespace CA distribution) with SPIFFE / SPIRE (CNCF Graduated) (SPIRE Docs) attested spiffe:// SVIDs and cloud OIDC Workload Identity so no workload ever..."
@@ -411,6 +428,8 @@
       "track_title": "Foundations, Kubernetes and Multi-Cloud Security",
       "is_flagship_open": false,
       "badge": "AD DS → Entra ID · Administrative Units · Intune & Conditional Access · Cloud Auth · Graph API · Autopilot · PIM & Workload ID",
+      "category_slug": "azure",
+      "category_title": "Azure",
       "primary_svg": "/images/nubenetes_ad_vs_entra_id_hybrid_identity_migration.svg",
       "svg_urls": [
         "/images/nubenetes_ad_vs_entra_id_hybrid_identity_migration.svg"
@@ -421,12 +440,10 @@
       "video_urls": [],
       "clouds": [
         "Azure",
-        "EU Sovereign & On-Prem",
-        "Kubernetes & CNCF"
+        "EU Sovereign & On-Prem"
       ],
       "roles": [
-        "Kubernetes & SRE",
-        "AI & MLOps",
+        "Platform & IaC",
         "Security & Governance"
       ],
       "summary": "Map on-premises AD DS directly to cloud-native Zero-Trust primitives before migrating: Domain Controller → Entra ID Tenant, OUs → Administrative Units & RMAUs, GPO → Intune + Conditional Access, Kerberos/NTLM → OAuth 2.0/OIDC/SAML + Passkeys, LDAP →..."
@@ -440,6 +457,8 @@
       "track_title": "Foundations, Kubernetes and Multi-Cloud Security",
       "is_flagship_open": false,
       "badge": "Multi-Cloud 3-Tier Security · AWS (SG-to-SG) · Azure (NSG/ASG + Private Link) · GCP (SA Firewalls + PSC + VPC-SC)",
+      "category_slug": "aws",
+      "category_title": "AWS",
       "primary_svg": "/images/nubenetes_aws_3tier_security_checklist.svg",
       "svg_urls": [
         "/images/nubenetes_aws_3tier_security_checklist.svg",
@@ -453,11 +472,9 @@
       "clouds": [
         "Azure",
         "AWS",
-        "GCP",
-        "Kubernetes & CNCF"
+        "GCP"
       ],
       "roles": [
-        "Kubernetes & SRE",
         "Security & Governance"
       ],
       "summary": "Across every public cloud, 3-tier defense-in-depth isolates your public entrypoint, keeps application compute off the internet, and seals the database behind private backbone endpoints — yet how each cloud implements tier trust boundaries differs..."
@@ -471,6 +488,8 @@
       "track_title": "Foundations, Kubernetes and Multi-Cloud Security",
       "is_flagship_open": false,
       "badge": "Azure Security Checklist · App GW WAF + DDoS + Front Door · VNet App Service / Private AKS · SQL/Storage/Cosmos Private Link · Zero Trust",
+      "category_slug": "azure",
+      "category_title": "Azure",
       "primary_svg": "/images/nubenetes_azure_defense_in_depth_security_checklist.svg",
       "svg_urls": [
         "/images/nubenetes_azure_defense_in_depth_security_checklist.svg"
@@ -480,13 +499,11 @@
       "repo_urls": [],
       "video_urls": [],
       "clouds": [
-        "Azure",
-        "Kubernetes & CNCF"
+        "Azure"
       ],
       "roles": [
-        "Kubernetes & SRE",
-        "AI & MLOps",
-        "Security & Governance"
+        "Security & Governance",
+        "FinOps & Strategy"
       ],
       "summary": "Secure Microsoft Azure applications across all tiers from Day 1—combining Application Gateway WAF v2, DDoS Protection, and optional Azure Front Door at the edge; App Service (VNet Integration) or Private AKS + Key Vault + ACR/Defender scanning in private..."
     },
@@ -499,6 +516,8 @@
       "track_title": "Foundations, Kubernetes and Multi-Cloud Security",
       "is_flagship_open": false,
       "badge": "OpenShift 4.20 · OVN-K8s · Istio Ambient · Unified FQDN · Cilium eBPF · Traefik v3 · Gateway API v1",
+      "category_slug": "openshift",
+      "category_title": "OpenShift",
       "primary_svg": "/images/nubenetes_openshift_420_data_plane_evolution.svg",
       "svg_urls": [
         "/images/nubenetes_openshift_420_data_plane_evolution.svg",
@@ -515,10 +534,12 @@
       ],
       "video_urls": [],
       "clouds": [
+        "AWS",
         "EU Sovereign & On-Prem",
         "Kubernetes & CNCF"
       ],
       "roles": [
+        "Platform & IaC",
         "Kubernetes & SRE",
         "Security & Governance"
       ],
@@ -533,6 +554,8 @@
       "track_title": "Foundations, Kubernetes and Multi-Cloud Security",
       "is_flagship_open": false,
       "badge": "Cilium eBPF (CNCF Graduated) · Calico BGP/eBPF · OVN-Kubernetes · Cloud VPC CNIs · IPAM & MTU",
+      "category_slug": "kubernetes-networking",
+      "category_title": "Kubernetes Networking",
       "primary_svg": "/images/nubenetes_k8s_cni_ebpf_cilium_vs_calico_ovn.svg",
       "svg_urls": [
         "/images/nubenetes_k8s_cni_ebpf_cilium_vs_calico_ovn.svg"
@@ -542,14 +565,14 @@
       "repo_urls": [],
       "video_urls": [],
       "clouds": [
+        "Azure",
         "AWS",
+        "GCP",
         "EU Sovereign & On-Prem",
         "Kubernetes & CNCF"
       ],
       "roles": [
-        "Kubernetes & SRE",
-        "AI & MLOps",
-        "Security & Governance"
+        "Kubernetes & SRE"
       ],
       "summary": "Compare Cilium (CNCF Graduated) (kernel eBPF O(1) kube-proxy replacement, L7/DNS policies, Hubble & Tetragon), Project Calico (unencapsulated BGP + iptables/eBPF + Windows), OVN-Kubernetes (OpenShift UDN, BGP EVPN & hardware DPU offload), and native Cloud..."
     },
@@ -562,6 +585,8 @@
       "track_title": "Foundations, Kubernetes and Multi-Cloud Security",
       "is_flagship_open": false,
       "badge": "Azure AGC · AKS · Gateway API v1 · Managed Data Plane · ALB Controller · Delegated Subnet · WAF · BYO vs. Managed",
+      "category_slug": "kubernetes-networking",
+      "category_title": "Kubernetes Networking",
       "primary_svg": "/images/nubenetes_azure_agc_aks_gateway_api.svg",
       "svg_urls": [
         "/images/nubenetes_azure_agc_aks_gateway_api.svg"
@@ -572,11 +597,13 @@
       "video_urls": [],
       "clouds": [
         "Azure",
+        "AWS",
+        "GCP",
         "Kubernetes & CNCF"
       ],
       "roles": [
+        "Platform & IaC",
         "Kubernetes & SRE",
-        "AI & MLOps",
         "Security & Governance"
       ],
       "summary": "Microsoft Azure Application Gateway for Containers (AGC) implements Kubernetes Gateway API (and Ingress) on AKS with a fully managed external data plane: Azure operates the proxy lifecycle in a dedicated delegated subnet forwarding straight to Pod IPs,..."
@@ -590,6 +617,8 @@
       "track_title": "Kubernetes Virtualization, Multi-Cluster, Storage and Resilience",
       "is_flagship_open": false,
       "badge": "KubeVirt (CNCF Graduated Preferred) · KubeSwift (Cloud Hypervisor v0.34) · MicroVM Pods · Zero-NIC vsock · Tenant CSI",
+      "category_slug": "kubernetes-on-premise",
+      "category_title": "Kubernetes On Premise",
       "primary_svg": "/images/nubenetes_kubevirt_architecture.svg",
       "svg_urls": [
         "/images/nubenetes_kubevirt_architecture.svg",
@@ -600,6 +629,7 @@
       "repo_urls": [],
       "video_urls": [],
       "clouds": [
+        "EU Sovereign & On-Prem",
         "Kubernetes & CNCF"
       ],
       "roles": [
@@ -617,6 +647,8 @@
       "track_title": "Kubernetes Virtualization, Multi-Cluster, Storage and Resilience",
       "is_flagship_open": false,
       "badge": "Comparison · KubeVirt (CNCF Graduated) vs. KubeSwift (Pre-1.0) · 9 Architectural Dimensions",
+      "category_slug": "kubernetes-on-premise",
+      "category_title": "Kubernetes On Premise",
       "primary_svg": "/images/nubenetes_kubevirt_vs_kubeswift_comparison.svg",
       "svg_urls": [
         "/images/nubenetes_kubevirt_vs_kubeswift_comparison.svg"
@@ -644,6 +676,8 @@
       "track_title": "Kubernetes Virtualization, Multi-Cluster, Storage and Resilience",
       "is_flagship_open": false,
       "badge": "OpenShift Virtualization 5 · SUSE Harvester (RKE2 + Longhorn) · Talos + KubeVirt · Proxmox CAPMOX",
+      "category_slug": "kubernetes-on-premise",
+      "category_title": "Kubernetes On Premise",
       "primary_svg": "/images/nubenetes_enterprise_k8s_hci_vmware_exit_platforms.svg",
       "svg_urls": [
         "/images/nubenetes_enterprise_k8s_hci_vmware_exit_platforms.svg"
@@ -657,9 +691,7 @@
         "Kubernetes & CNCF"
       ],
       "roles": [
-        "Platform & IaC",
-        "Kubernetes & SRE",
-        "AI & MLOps"
+        "Kubernetes & SRE"
       ],
       "summary": "Enterprise teams rarely run upstream KubeVirt (CNCF Graduated) bare—compare Red Hat OpenShift Virtualization 5 (RHCOS 10 + ODF Rook-Ceph + MTV/Forklift for vSphere & Hyper-V + HyperShift + 5-yr ELC), SUSE Harvester HCI (RKE2) (active FIPS RKE2 replacing..."
     },
@@ -672,6 +704,8 @@
       "track_title": "Kubernetes Virtualization, Multi-Cluster, Storage and Resilience",
       "is_flagship_open": false,
       "badge": "vSphere 8 EOGS: Oct 11, 2027 · OpenShift Virtualization · VCF · Harvester / Proxmox / AVS · MTV / Forklift · ODF RWX",
+      "category_slug": "vmware-exit-virtualization",
+      "category_title": "VMware Exit & Enterprise Virtualization",
       "primary_svg": "/images/nubenetes_vmware_vsphere8_eogs_openshift_virtualization.svg",
       "svg_urls": [
         "/images/nubenetes_vmware_vsphere8_eogs_openshift_virtualization.svg"
@@ -681,13 +715,11 @@
       "repo_urls": [],
       "video_urls": [],
       "clouds": [
-        "EU Sovereign & On-Prem",
-        "Kubernetes & CNCF"
+        "EU Sovereign & On-Prem"
       ],
       "roles": [
         "Platform & IaC",
-        "Kubernetes & SRE",
-        "AI & MLOps"
+        "Kubernetes & SRE"
       ],
       "summary": "VMware vSphere 8 (ESXi 8.x, vCenter 8.x, vSAN 8.x, NSX 4.x) reaches End of General Support on October 11, 2027. Compare 4 validated platform paths (Red Hat OpenShift Virtualization, VMware Cloud Foundation / VCF, Open-Source HCI/KVM — SUSE Harvester RKE2,..."
     },
@@ -700,6 +732,8 @@
       "track_title": "Kubernetes Virtualization, Multi-Cluster, Storage and Resilience",
       "is_flagship_open": false,
       "badge": "FinOps · Microsoft Mar 1, 2027 Licensing Shock · +18%–61% Gartner Est. · EA / MPSA vs. CSP · Cloud TCO & Vendor Portability",
+      "category_slug": "finops",
+      "category_title": "FinOps",
       "primary_svg": "/images/nubenetes_microsoft_volume_licensing_removal_2027_finops_tco.svg",
       "svg_urls": [
         "/images/nubenetes_microsoft_volume_licensing_removal_2027_finops_tco.svg"
@@ -709,12 +743,9 @@
       "repo_urls": [],
       "video_urls": [],
       "clouds": [
-        "EU Sovereign & On-Prem",
-        "Kubernetes & CNCF"
+        "EU Sovereign & On-Prem"
       ],
       "roles": [
-        "Kubernetes & SRE",
-        "AI & MLOps",
         "FinOps & Strategy"
       ],
       "summary": "Starting March 1, 2027, Microsoft eliminates volume-tier price levels (Levels B–D) for on-premises software across EA / SCE, MPSA, Select Plus, and Open Value / OVS — collapsing to a single starting price (Gartner est.: +18% to +61%, pending published..."
@@ -728,6 +759,8 @@
       "track_title": "Kubernetes Virtualization, Multi-Cluster, Storage and Resilience",
       "is_flagship_open": false,
       "badge": "Azure FinOps · Feb 1, 2027 Price Changes · Legacy VMs ~+25% · 7 Regions +8%–17% · Reservation Exchange & Auto-Renew",
+      "category_slug": "finops",
+      "category_title": "FinOps",
       "primary_svg": "/images/nubenetes_azure_feb_2027_price_changes_vm_regions_reservations.svg",
       "svg_urls": [
         "/images/nubenetes_azure_feb_2027_price_changes_vm_regions_reservations.svg"
@@ -737,12 +770,9 @@
       "repo_urls": [],
       "video_urls": [],
       "clouds": [
-        "Azure",
-        "Kubernetes & CNCF"
+        "Azure"
       ],
       "roles": [
-        "Kubernetes & SRE",
-        "AI & MLOps",
         "FinOps & Strategy"
       ],
       "summary": "Audit your Azure subscriptions before February 1, 2027 (Service Health JGW1-KG0): retiring legacy VMs (Av2/Dv2/Dsv2/Fsv2/Bv1/Ls/Lsv2) face an estimated ~+25% worldwide uplift, 7 regions (6 in Europe) rise +8%–17% across v3–v6 VMs, AMD Dasv7/Easv7, Managed..."
@@ -756,6 +786,8 @@
       "track_title": "Kubernetes Virtualization, Multi-Cluster, Storage and Resilience",
       "is_flagship_open": false,
       "badge": "CAPI v1beta2 · CAPA / CAPZ / CAPG · Metal3 (CNCF Incubating) · Kamaji Hosted CPs · CAPK & KubeSwift",
+      "category_slug": "kubernetes-operators-controllers",
+      "category_title": "Kubernetes Operators & Controllers",
       "primary_svg": "/images/nubenetes_capi_dedicated_providers.svg",
       "svg_urls": [
         "/images/nubenetes_capi_dedicated_providers.svg",
@@ -770,8 +802,7 @@
         "Kubernetes & CNCF"
       ],
       "roles": [
-        "Kubernetes & SRE",
-        "AI & MLOps"
+        "Kubernetes & SRE"
       ],
       "summary": "Kubernetes Cluster API (CAPI) automates multi-cluster provisioning, rolling upgrades, and MachineHealthCheck self-healing declaratively: choose Dedicated Infrastructure Providers (CAPA, CAPZ, CAPG, Metal3 (CAPM3, CNCF Incubating), CAPV) as the preferred..."
     },
@@ -784,6 +815,8 @@
       "track_title": "Kubernetes Virtualization, Multi-Cluster, Storage and Resilience",
       "is_flagship_open": false,
       "badge": "Comparison · Dedicated SIG CAPI vs. Hosted Control Planes (Kamaji + CAPK / KubeSwift) · 9 Dimensions",
+      "category_slug": "kubernetes-operators-controllers",
+      "category_title": "Kubernetes Operators & Controllers",
       "primary_svg": "/images/nubenetes_capi_providers_comparison.svg",
       "svg_urls": [
         "/images/nubenetes_capi_providers_comparison.svg"
@@ -793,11 +826,11 @@
       "repo_urls": [],
       "video_urls": [],
       "clouds": [
+        "EU Sovereign & On-Prem",
         "Kubernetes & CNCF"
       ],
       "roles": [
-        "Kubernetes & SRE",
-        "AI & MLOps"
+        "Kubernetes & SRE"
       ],
       "summary": "Standardize on Dedicated SIG CAPI (CAPA, CAPZ, CAPG, Metal3) for production clusters demanding strict fault isolation and direct hardware access; choose Kamaji + CAPK / KubeSwift when building high-density multi-tenant KaaS portals where eliminating 3..."
     },
@@ -810,6 +843,8 @@
       "track_title": "Kubernetes Virtualization, Multi-Cluster, Storage and Resilience",
       "is_flagship_open": false,
       "badge": "Capsule (CNCF Sandbox) · vCluster · Kamaji (Control-Plane-as-Pods) · HyperShift · KaaS Isolation",
+      "category_slug": "kubernetes-operators-controllers",
+      "category_title": "Kubernetes Operators & Controllers",
       "primary_svg": "/images/nubenetes_k8s_multitenancy_kamaji_vcluster_capsule.svg",
       "svg_urls": [
         "/images/nubenetes_k8s_multitenancy_kamaji_vcluster_capsule.svg"
@@ -822,8 +857,7 @@
         "Kubernetes & CNCF"
       ],
       "roles": [
-        "Kubernetes & SRE",
-        "AI & MLOps"
+        "Kubernetes & SRE"
       ],
       "summary": "Compare Capsule (CNCF Sandbox) (shared-cluster namespace tenant groups with zero extra control planes), vCluster (isolated virtual API + SQLite/etcd inside host namespaces for custom CRDs & fast CI), and Hosted Control Planes via Kamaji (clastix/kamaji)..."
     },
@@ -836,6 +870,8 @@
       "track_title": "Kubernetes Virtualization, Multi-Cluster, Storage and Resilience",
       "is_flagship_open": false,
       "badge": "Rook-Ceph (CNCF Graduated Preferred) · Longhorn (CNCF Incubating) · OpenEBS LocalPV/Mayastor · K8s CSI",
+      "category_slug": "kubernetes-storage",
+      "category_title": "Kubernetes Storage",
       "primary_svg": "/images/nubenetes_rook_ceph_storage_architecture.svg",
       "svg_urls": [
         "/images/nubenetes_rook_ceph_storage_architecture.svg",
@@ -849,8 +885,7 @@
         "Kubernetes & CNCF"
       ],
       "roles": [
-        "Kubernetes & SRE",
-        "AI & MLOps"
+        "Kubernetes & SRE"
       ],
       "summary": "Rook-Ceph (CNCF Graduated) is the preferred enterprise unified storage standard, delivering distributed RBD block (RWO/RWX), native POSIX CephFS (RWX), and erasure-coded S3 object (RGW/COSI) on raw NVMe/SSD drives. Longhorn (CNCF Incubating) runs..."
     },
@@ -863,6 +898,8 @@
       "track_title": "Kubernetes Virtualization, Multi-Cluster, Storage and Resilience",
       "is_flagship_open": false,
       "badge": "Comparison · Rook-Ceph (Graduated) vs. Longhorn (Incubating) · OpenEBS LocalPV & Cloud CSI",
+      "category_slug": "kubernetes-storage",
+      "category_title": "Kubernetes Storage",
       "primary_svg": "/images/nubenetes_k8s_storage_rook_vs_longhorn_comparison.svg",
       "svg_urls": [
         "/images/nubenetes_k8s_storage_rook_vs_longhorn_comparison.svg"
@@ -872,12 +909,13 @@
       "repo_urls": [],
       "video_urls": [],
       "clouds": [
+        "Azure",
+        "GCP",
         "EU Sovereign & On-Prem",
         "Kubernetes & CNCF"
       ],
       "roles": [
-        "Kubernetes & SRE",
-        "AI & MLOps"
+        "Kubernetes & SRE"
       ],
       "summary": "Adopt Rook-Ceph (CNCF Graduated) as the default enterprise CSI backbone for multi-tenant on-premise, OpenShift, and KubeVirt clusters needing Block + RWX File + S3; use Longhorn for edge/SMB/Harvester HCI clusters without raw disks, OpenEBS LocalPV for..."
     },
@@ -890,6 +928,8 @@
       "track_title": "Kubernetes Virtualization, Multi-Cluster, Storage and Resilience",
       "is_flagship_open": false,
       "badge": "Azure Storage · Blobs & ADLS Gen2 · Files SMB/NFS & AKS CSI · Hot→Archive FinOps · ZRS/GZRS (11–16 Nines) · WORM & Entra RBAC",
+      "category_slug": "azure",
+      "category_title": "Azure",
       "primary_svg": "/images/nubenetes_azure_storage_architecture_redundancy_security.svg",
       "svg_urls": [
         "/images/nubenetes_azure_storage_architecture_redundancy_security.svg"
@@ -899,12 +939,10 @@
       "repo_urls": [],
       "video_urls": [],
       "clouds": [
-        "Azure",
-        "Kubernetes & CNCF"
+        "Azure"
       ],
       "roles": [
         "Platform & IaC",
-        "Kubernetes & SRE",
         "AI & MLOps",
         "Security & Governance",
         "FinOps & Strategy"
@@ -920,6 +958,8 @@
       "track_title": "Kubernetes Virtualization, Multi-Cluster, Storage and Resilience",
       "is_flagship_open": false,
       "badge": "Velero · CSI Snapshots · VolSync · WORM Object Lock · ExternalDNS GSLB · EU DORA RPO/RTO",
+      "category_slug": "kubernetes-backup-migrations",
+      "category_title": "Kubernetes Backup & Migrations",
       "primary_svg": "/images/nubenetes_k8s_backup_dr_multi_region.svg",
       "svg_urls": [
         "/images/nubenetes_k8s_backup_dr_multi_region.svg"
@@ -935,7 +975,6 @@
       "roles": [
         "Platform & IaC",
         "Kubernetes & SRE",
-        "AI & MLOps",
         "Security & Governance"
       ],
       "summary": "Raw etcd snapshots alone never recover cross-cloud clusters cleanly. Pair GitOps (Argo CD / Flux) for declarative manifests with Velero (CSI VolumeSnapshots + Kopia data mover to cross-account Object Lock WORM buckets), VolSync asynchronous PVC..."
@@ -947,8 +986,10 @@
       "home_url": "https://nubenetes.com/#the-ai-engineering-big-picture-from-prompts-to-mcp-agents",
       "track_number": 3,
       "track_title": "AI Engineering, Agentic Architectures and RAG",
-      "is_flagship_open": false,
+      "is_flagship_open": true,
       "badge": "Serverless · Managed Cloud · Hybrid Cloud+K8s · Sovereign K8s · 5 Layers",
+      "category_slug": "ai-engineering",
+      "category_title": "AI Engineering Roadmap",
       "primary_svg": "/images/ai-big-picture.svg",
       "svg_urls": [
         "/images/ai-big-picture.svg"
@@ -958,13 +999,18 @@
       "repo_urls": [],
       "video_urls": [],
       "clouds": [
+        "Azure",
+        "AWS",
+        "GCP",
         "EU Sovereign & On-Prem",
         "Kubernetes & CNCF"
       ],
       "roles": [
         "Platform & IaC",
+        "Kubernetes & SRE",
         "AI & MLOps",
-        "Security & Governance"
+        "Security & Governance",
+        "FinOps & Strategy"
       ],
       "summary": "Every AI Engineering journey starts with a single prompt — and before you know it, you are operating stateful MCP and A2A agent fleets with hybrid RAG, zero-trust guardrails, and evaluation gates. Crucially, Ring 4 (AI Platform Layer) is a 4-mode..."
     },
@@ -977,6 +1023,8 @@
       "track_title": "AI Engineering, Agentic Architectures and RAG",
       "is_flagship_open": false,
       "badge": "48 Concepts · 8 Regions · 10-Step Route · #orq Multi-Agent · AI-Agnostic",
+      "category_slug": "ai",
+      "category_title": "AI",
       "primary_svg": "/images/nubenetes_ai_concept_atlas_48_hexagons.svg",
       "svg_urls": [
         "/images/nubenetes_ai_concept_atlas_48_hexagons.svg",
@@ -990,10 +1038,15 @@
         "https://www.youtube.com/watch?v=9O1hM2fqfvI&list=PLBMAtCXWYfZA"
       ],
       "clouds": [
+        "Azure",
+        "AWS",
+        "GCP",
         "Kubernetes & CNCF"
       ],
       "roles": [
-        "AI & MLOps"
+        "Kubernetes & SRE",
+        "AI & MLOps",
+        "Security & Governance"
       ],
       "summary": "Built upon the 48-concept, 8-region hexagonal continent in Mapa de la IA (claude.ai/artifact/1NNKkLX4aoLFEdoDVH41V1#orq), this AI-agnostic atlas covers Foundations (6), Models (6), Interaction (5), Knowledge and RAG (5), Agents (9), Evaluation (4),..."
     },
@@ -1006,6 +1059,8 @@
       "track_title": "AI Engineering, Agentic Architectures and RAG",
       "is_flagship_open": false,
       "badge": "9 Layers · AI Gateway · Multi-Agent · MCP · Async K8s · Trust Layer · Eval CI/CD",
+      "category_slug": "ai-agents-mcp",
+      "category_title": "AI Agents & MCP",
       "primary_svg": "/images/nubenetes_agentic_system_design_9_layers.svg",
       "svg_urls": [
         "/images/nubenetes_agentic_system_design_9_layers.svg"
@@ -1019,6 +1074,7 @@
       ],
       "roles": [
         "Platform & IaC",
+        "Kubernetes & SRE",
         "AI & MLOps"
       ],
       "summary": "A demo agent only needs an LLM and a few tools — a production agentic system is a 9-layer distributed system spanning an AI Gateway, durable multi-agent Orchestration, tiered Models, standardized MCP Tools with human approval, hybrid RAG/GraphRAG Memory,..."
@@ -1032,6 +1088,8 @@
       "track_title": "AI Engineering, Agentic Architectures and RAG",
       "is_flagship_open": false,
       "badge": "Zero-Trust · Guardrails · FastAPI & LangGraph · Sandboxed MCP · FinOps · Autonomy Spectrum",
+      "category_slug": "ai-agents-mcp",
+      "category_title": "AI Agents & MCP",
       "primary_svg": "/images/nubenetes_agentic_request_path_and_autonomy.svg",
       "svg_urls": [
         "/images/nubenetes_agentic_request_path_and_autonomy.svg"
@@ -1060,6 +1118,8 @@
       "track_title": "AI Engineering, Agentic Architectures and RAG",
       "is_flagship_open": false,
       "badge": "Agent = Model + Harness · Loop · Compaction · Tool Approvals · MS Agent Framework · Foundry GA · Ignite 2026 AKS",
+      "category_slug": "ai-agents-mcp",
+      "category_title": "AI Agents & MCP",
       "primary_svg": "/images/nubenetes_ai_agent_harness_architecture_foundry_aks.svg",
       "svg_urls": [
         "/images/nubenetes_ai_agent_harness_architecture_foundry_aks.svg"
@@ -1073,7 +1133,9 @@
       ],
       "roles": [
         "Kubernetes & SRE",
-        "AI & MLOps"
+        "AI & MLOps",
+        "Security & Governance",
+        "FinOps & Strategy"
       ],
       "summary": "The foundation model is only half of a production agent: the surrounding agent harness handles 1. The Loop (tool call → result → repeat), 2. Memory (retention & context compaction), 3. Guardrails (tool approvals & iteration caps), and 4. Observability..."
     },
@@ -1086,6 +1148,8 @@
       "track_title": "AI Engineering, Agentic Architectures and RAG",
       "is_flagship_open": false,
       "badge": "Microsoft Foundry · Prompt Agents (Configure) vs. Hosted Agents (Code & Containers) · Entra Agent ID · AKS Preview · Logic Apps",
+      "category_slug": "ai-agents-mcp",
+      "category_title": "AI Agents & MCP",
       "primary_svg": "/images/nubenetes_microsoft_foundry_prompt_vs_hosted_agents.svg",
       "svg_urls": [
         "/images/nubenetes_microsoft_foundry_prompt_vs_hosted_agents.svg"
@@ -1113,6 +1177,8 @@
       "track_title": "AI Engineering, Agentic Architectures and RAG",
       "is_flagship_open": false,
       "badge": "LangGraph · Foundry Agent Service · Customer-Managed AKS · Azure Pipelines · Entra Workload ID · HITL Approval",
+      "category_slug": "ai-agents-mcp",
+      "category_title": "AI Agents & MCP",
       "primary_svg": "/images/nubenetes_foundry_langgraph_agent_architecture.svg",
       "svg_urls": [
         "/images/nubenetes_foundry_langgraph_agent_architecture.svg",
@@ -1123,10 +1189,12 @@
       "repo_urls": [],
       "video_urls": [],
       "clouds": [
-        "Azure"
+        "Azure",
+        "Kubernetes & CNCF"
       ],
       "roles": [
         "Platform & IaC",
+        "Kubernetes & SRE",
         "AI & MLOps",
         "Security & Governance"
       ],
@@ -1141,6 +1209,8 @@
       "track_title": "AI Engineering, Agentic Architectures and RAG",
       "is_flagship_open": false,
       "badge": "Gemini 4 (Carbon/Argon/Hydrogen) · 3.8 Flash · ADK 2.0 · MCP · A2A · Apigee · AlloyDB · Model Armor · Agent Runtime · Cloud Run / GKE",
+      "category_slug": "ai-agents-mcp",
+      "category_title": "AI Agents & MCP",
       "primary_svg": "/images/nubenetes_gcp_production_ai_agent_architecture_stack.svg",
       "svg_urls": [
         "/images/nubenetes_gcp_production_ai_agent_architecture_stack.svg"
@@ -1150,12 +1220,12 @@
       "repo_urls": [],
       "video_urls": [],
       "clouds": [
-        "GCP",
-        "Kubernetes & CNCF"
+        "GCP"
       ],
       "roles": [
-        "Platform & IaC",
-        "AI & MLOps"
+        "Kubernetes & SRE",
+        "AI & MLOps",
+        "Security & Governance"
       ],
       "summary": "Picking a model and shipping a pilot demo is the easy part; surviving real enterprise users requires all 8 production layers from the Business Goal: Brain (Gemini 4 Carbon / Argon / Neon, Gemini 4 Hydrogen & 3.8 Flash, Model Garden 200+), Planning (ReAct,..."
     },
@@ -1168,6 +1238,8 @@
       "track_title": "AI Engineering, Agentic Architectures and RAG",
       "is_flagship_open": false,
       "badge": "Zero-Trust RAG · Foundry IQ · Entra OBO · ADLS ACLs · Blob RBAC · SharePoint",
+      "category_slug": "ai-rag-okf",
+      "category_title": "AI RAG & OKF",
       "primary_svg": "/images/nubenetes_permission_aware_rag_foundry_iq.svg",
       "svg_urls": [
         "/images/nubenetes_permission_aware_rag_foundry_iq.svg"
@@ -1181,7 +1253,8 @@
       ],
       "roles": [
         "AI & MLOps",
-        "Security & Governance"
+        "Security & Governance",
+        "FinOps & Strategy"
       ],
       "summary": "Enterprise RAG cannot rely on an all-seeing service account (OWASP LLM Top 10). Microsoft Foundry IQ with Azure AI Search Security Trimming indexes ACLs and RBAC scopes alongside content chunks and filters results at query time using the caller's delegated..."
     },
@@ -1194,6 +1267,8 @@
       "track_title": "AI Engineering, Agentic Architectures and RAG",
       "is_flagship_open": false,
       "badge": "Shared Business Context · Databricks Unity Ontology & Metric Views · Fabric IQ · MCP User Auth · Unity Catalog · Entra ID · Purview",
+      "category_slug": "ai-rag-okf",
+      "category_title": "AI RAG & OKF",
       "primary_svg": "/images/nubenetes_ai_agents_shared_business_context_databricks_fabric_mcp.svg",
       "svg_urls": [
         "/images/nubenetes_ai_agents_shared_business_context_databricks_fabric_mcp.svg"
@@ -1220,6 +1295,8 @@
       "track_title": "AI Engineering, Agentic Architectures and RAG",
       "is_flagship_open": false,
       "badge": "Production RAG · AWS Bedrock · Hybrid Search (62%→88%) · Inline Guardrails · Doc ACLs · S3 Audit · Human-Gated Terraform",
+      "category_slug": "ai-rag-okf",
+      "category_title": "AI RAG & OKF",
       "primary_svg": "/images/nubenetes_aws_production_rag_bedrock_evals_guardrails.svg",
       "svg_urls": [
         "/images/nubenetes_aws_production_rag_bedrock_evals_guardrails.svg"
@@ -1247,6 +1324,8 @@
       "track_title": "AI Engineering, Agentic Architectures and RAG",
       "is_flagship_open": false,
       "badge": "Kubeflow MCP v0.2 · 59 Tools · Progressive/Semantic Modes · kagent · OpenShift/EKS/GKE",
+      "category_slug": "mlops",
+      "category_title": "MLOps",
       "primary_svg": "/images/nubenetes_kubeflow_mcp_v02.svg",
       "svg_urls": [
         "/images/nubenetes_kubeflow_mcp_v02.svg"
@@ -1263,6 +1342,7 @@
       ],
       "roles": [
         "Platform & IaC",
+        "Kubernetes & SRE",
         "AI & MLOps",
         "Security & Governance"
       ],
@@ -1277,6 +1357,8 @@
       "track_title": "AI Engineering, Agentic Architectures and RAG",
       "is_flagship_open": false,
       "badge": "vLLM · KServe · llm-d · Gateway API Inference Extension · Kueue · K8s DRA · LeaderWorkerSet",
+      "category_slug": "ai-eng-infra-cloud",
+      "category_title": "AI Engineering: Cloud & Kubernetes",
       "primary_svg": "/images/nubenetes_k8s_ai_inference_gpu_serving.svg",
       "svg_urls": [
         "/images/nubenetes_k8s_ai_inference_gpu_serving.svg"
@@ -1290,7 +1372,8 @@
       ],
       "roles": [
         "Kubernetes & SRE",
-        "AI & MLOps"
+        "AI & MLOps",
+        "FinOps & Strategy"
       ],
       "summary": "Self-hosting open-weight LLMs efficiently on Kubernetes connects four cloud-native control planes: Gateway API Inference Extension (InferencePool KV-cache & LoRA prefix routing), vLLM / KServe / llm-d with LeaderWorkerSet multi-node serving, Kueue..."
     },
@@ -1303,6 +1386,8 @@
       "track_title": "AI Engineering, Agentic Architectures and RAG",
       "is_flagship_open": false,
       "badge": "Apache-2.0 · 190+ Probes · Jailbreaks · Prompt Injection · Data Leakage · OWASP LLM Top 10",
+      "category_slug": "ai",
+      "category_title": "AI",
       "primary_svg": "/images/nubenetes_nvidia_garak_llm_vulnerability_scanner.svg",
       "svg_urls": [
         "/images/nubenetes_nvidia_garak_llm_vulnerability_scanner.svg"
@@ -1312,9 +1397,10 @@
       "repo_urls": [],
       "video_urls": [],
       "clouds": [
-        "Azure"
+        "Multi-Cloud & Agnostic"
       ],
       "roles": [
+        "Platform & IaC",
         "AI & MLOps",
         "Security & Governance"
       ],
@@ -1329,6 +1415,8 @@
       "track_title": "AI Engineering, Agentic Architectures and RAG",
       "is_flagship_open": false,
       "badge": "LLM Gateway · API Gateway · AI Proxy · AI Architecture",
+      "category_slug": "api",
+      "category_title": "API",
       "primary_svg": "/images/nubenetes_ai_gateways_comparison.svg",
       "svg_urls": [
         "/images/nubenetes_ai_gateways_comparison.svg"
@@ -1354,6 +1442,8 @@
       "track_title": "AI Engineering, Agentic Architectures and RAG",
       "is_flagship_open": false,
       "badge": "EU Sovereign AI · GDPR & EU AI Act · ENS / BSI C5 / SecNumCloud / ACN · SAP Joule · Traffic-Light Governance",
+      "category_slug": "eu-sovereign-cloud",
+      "category_title": "EU Sovereign Cloud Overview & TCO",
       "primary_svg": "/images/nubenetes_european_ai_data_sovereignty_licensing_country_matrix.svg",
       "svg_urls": [
         "/images/nubenetes_european_ai_data_sovereignty_licensing_country_matrix.svg"
@@ -1367,7 +1457,8 @@
       ],
       "roles": [
         "AI & MLOps",
-        "Security & Governance"
+        "Security & Governance",
+        "FinOps & Strategy"
       ],
       "summary": "Consumer AI plans (even paid personal tiers) often allow training by default; enterprise licenses (ChatGPT, Claude, Gemini/Vertex, Microsoft EUDB, and SAP Joule) exclude default training — yet no-training ≠ EU residency ≠ immunity from the US CLOUD Act...."
     },
@@ -1380,6 +1471,8 @@
       "track_title": "Infrastructure as Code, GitOps and Platform Engineering",
       "is_flagship_open": true,
       "badge": "Live-Tested on GCP · 34 GHA IaC Workflows · 4 CI Engines · Argo CD · Backstage IDP · 4 Grafanas · k6 & FinOps",
+      "category_slug": "GoogleCloudPlatform",
+      "category_title": "Google Cloud Platform (GCP)",
       "primary_svg": "/images/nubenetes_nextgen_platform_lifecycle_finops_multiengine_gitops.svg",
       "svg_urls": [
         "/images/nubenetes_nextgen_platform_lifecycle_finops_multiengine_gitops.svg",
@@ -1393,6 +1486,8 @@
       ],
       "video_urls": [],
       "clouds": [
+        "Azure",
+        "AWS",
         "GCP",
         "Kubernetes & CNCF"
       ],
@@ -1413,6 +1508,8 @@
       "track_title": "Infrastructure as Code, GitOps and Platform Engineering",
       "is_flagship_open": false,
       "badge": "AVM · Terraform · GitHub Actions · Managed DevOps Pools · Private Link · AI-Generated IaC Governance · Imperative vs. Declarative",
+      "category_slug": "terraform",
+      "category_title": "Terraform",
       "primary_svg": "/images/nubenetes_avm_terraform_github_actions.svg",
       "svg_urls": [
         "/images/nubenetes_avm_terraform_github_actions.svg",
@@ -1425,8 +1522,7 @@
       "repo_urls": [],
       "video_urls": [],
       "clouds": [
-        "Azure",
-        "Kubernetes & CNCF"
+        "Azure"
       ],
       "roles": [
         "Platform & IaC",
@@ -1444,6 +1540,8 @@
       "track_title": "Infrastructure as Code, GitOps and Platform Engineering",
       "is_flagship_open": true,
       "badge": "Live Base (v1.8.14) · Agentic v2.5.0 · CAF & WAF Dec 2026 · Zero AVM · 5 Lifecycle Pipelines (Day 0→SRE→Destroy) · 6 terraform test Suites",
+      "category_slug": "terraform",
+      "category_title": "Terraform",
       "primary_svg": "/images/nubenetes_azure_terraform_simulated_stacks_modernization.svg",
       "svg_urls": [
         "/images/nubenetes_azure_terraform_simulated_stacks_modernization.svg"
@@ -1458,14 +1556,14 @@
         "https://www.youtube.com/playlist?list=PLVaF5eQPP4Uc"
       ],
       "clouds": [
-        "Azure",
-        "Kubernetes & CNCF"
+        "Azure"
       ],
       "roles": [
         "Platform & IaC",
         "Kubernetes & SRE",
         "AI & MLOps",
-        "Security & Governance"
+        "Security & Governance",
+        "FinOps & Strategy"
       ],
       "summary": "Pair nubenetes/terraform-azure-devops (v1.8.14 live-tested human baseline across 8 Azure roots with d-prefix lab isolation, DRY locals.tf, and manual Day-2 state scripts) with nubenetes/terraform-azure-devops-agentic (v2.5.0-agentic — offline-validated..."
     },
@@ -1478,6 +1576,8 @@
       "track_title": "Infrastructure as Code, GitOps and Platform Engineering",
       "is_flagship_open": false,
       "badge": "Terraform & OpenTofu · Crossplane (CNCF Graduated) · Kro · ACK & ASO · Drift Healing",
+      "category_slug": "iac",
+      "category_title": "IaC",
       "primary_svg": "/images/nubenetes_terraform_vs_crossplane_control_planes.svg",
       "svg_urls": [
         "/images/nubenetes_terraform_vs_crossplane_control_planes.svg"
@@ -1507,6 +1607,8 @@
       "track_title": "Infrastructure as Code, GitOps and Platform Engineering",
       "is_flagship_open": false,
       "badge": "Azure Bicep · Terraform & OpenTofu · Pulumi & AWS CDK · Crossplane & Kro · CloudFormation · Critique & CI Gates",
+      "category_slug": "iac",
+      "category_title": "IaC",
       "primary_svg": "/images/nubenetes_ai_agents_writing_iac_comprehension_bicep_terraform.svg",
       "svg_urls": [
         "/images/nubenetes_ai_agents_writing_iac_comprehension_bicep_terraform.svg"
@@ -1522,7 +1624,8 @@
       ],
       "roles": [
         "Platform & IaC",
-        "AI & MLOps"
+        "AI & MLOps",
+        "Security & Governance"
       ],
       "summary": "As cloud architects increasingly go six months or longer without hand-writing Azure Bicep or Terraform because AI agents draft the templates, syntax memorization becomes commoditized—yet deep understanding remains mandatory to challenge over-engineered AI..."
     },
@@ -1535,6 +1638,8 @@
       "track_title": "Infrastructure as Code, GitOps and Platform Engineering",
       "is_flagship_open": false,
       "badge": "Ansible · Playbook (Execute) · Role (Reuse) · Collection (Distribute) · RHEL & DevOps",
+      "category_slug": "ansible",
+      "category_title": "Ansible",
       "primary_svg": "/images/nubenetes_ansible_playbook_role_collection.svg",
       "svg_urls": [
         "/images/nubenetes_ansible_playbook_role_collection.svg"
@@ -1548,8 +1653,7 @@
       ],
       "roles": [
         "Platform & IaC",
-        "Kubernetes & SRE",
-        "AI & MLOps"
+        "Kubernetes & SRE"
       ],
       "summary": "Scale configuration management across RHEL, Linux fleets, and Kubernetes infrastructure by separating three layers: Playbooks define and execute workflows against managed hosts; Roles (tasks/, handlers/, templates/, defaults/, files/) package standardized..."
     },
@@ -1562,6 +1666,8 @@
       "track_title": "Infrastructure as Code, GitOps and Platform Engineering",
       "is_flagship_open": false,
       "badge": "Argo CD v3.6 · Server-Side Diff · ~70% Less RAM · KServe/CNPG Health · SLSA Level 3",
+      "category_slug": "argo",
+      "category_title": "Argo",
       "primary_svg": "/images/nubenetes_argocd_36_architecture.svg",
       "svg_urls": [
         "/images/nubenetes_argocd_36_architecture.svg"
@@ -1575,7 +1681,10 @@
         "Kubernetes & CNCF"
       ],
       "roles": [
-        "Platform & IaC"
+        "Platform & IaC",
+        "Kubernetes & SRE",
+        "AI & MLOps",
+        "Security & Governance"
       ],
       "summary": "Argo CD v3.6.0 (docs) removes legacy Structured-Merge Diff in favor of webhook-safe Server-Side Diff, cuts controller RAM by up to ~70%, adds native CRD health checks for KServe, CloudNativePG, Velero, Kyverno, Gateway API, AWS ACK, Tekton, and Kro, and..."
     },
@@ -1588,6 +1697,8 @@
       "track_title": "Infrastructure as Code, GitOps and Platform Engineering",
       "is_flagship_open": false,
       "badge": "Argo CD · Multi-Org GitHub Apps · repo-creds Secrets · Longest Prefix Matching · GitHub EMU",
+      "category_slug": "argo",
+      "category_title": "Argo",
       "primary_svg": "/images/nubenetes_argocd_multi_org_github_app_repocreds.svg",
       "svg_urls": [
         "/images/nubenetes_argocd_multi_org_github_app_repocreds.svg"
@@ -1615,6 +1726,8 @@
       "track_title": "Infrastructure as Code, GitOps and Platform Engineering",
       "is_flagship_open": false,
       "badge": "Backstage Scaffolder · Jenkins JCasC & Job DSL · Pattern A vs B · SLSA L3 · Argo CD Bridge",
+      "category_slug": "jenkins",
+      "category_title": "Jenkins",
       "primary_svg": "/images/nubenetes_backstage_jenkins_jobdsl_gitops_patterns.svg",
       "svg_urls": [
         "/images/nubenetes_backstage_jenkins_jobdsl_gitops_patterns.svg"
@@ -1629,7 +1742,8 @@
         "Kubernetes & CNCF"
       ],
       "roles": [
-        "Platform & IaC"
+        "Platform & IaC",
+        "Security & Governance"
       ],
       "summary": "Harmonize Backstage Software Templates, Jenkins JCasC + Job DSL, SLSA v1.0 rootless builds (Kaniko, Syft CycloneDX, Sigstore Cosign), and Argo CD Sync Options (ServerSideApply=true, PruneLast=true). Contrast Pattern A (Multibranch Jenkinsfile) vs. Pattern..."
     },
@@ -1642,6 +1756,8 @@
       "track_title": "Infrastructure as Code, GitOps and Platform Engineering",
       "is_flagship_open": false,
       "badge": "Azure DevOps · YAML CI · Trigger · Pool · Stages · Jobs · Steps · Variables & DevSecOps",
+      "category_slug": "cicd",
+      "category_title": "CI/CD",
       "primary_svg": "/images/nubenetes_azure_pipelines_yaml_ci_anatomy.svg",
       "svg_urls": [
         "/images/nubenetes_azure_pipelines_yaml_ci_anatomy.svg"
@@ -1651,8 +1767,7 @@
       "repo_urls": [],
       "video_urls": [],
       "clouds": [
-        "Azure",
-        "Kubernetes & CNCF"
+        "Azure"
       ],
       "roles": [
         "Platform & IaC",
@@ -1669,6 +1784,8 @@
       "track_title": "Infrastructure as Code, GitOps and Platform Engineering",
       "is_flagship_open": false,
       "badge": "Copilot App (Preview) · Azure Repos · Agent Merge · Signed-In User Identity · ADO Branch Policies · ADO MCP Server",
+      "category_slug": "cicd",
+      "category_title": "CI/CD",
       "primary_svg": "/images/nubenetes_github_copilot_azure_devops_repos_governance.svg",
       "svg_urls": [
         "/images/nubenetes_github_copilot_azure_devops_repos_governance.svg"
@@ -1678,8 +1795,7 @@
       "repo_urls": [],
       "video_urls": [],
       "clouds": [
-        "Azure",
-        "Kubernetes & CNCF"
+        "Azure"
       ],
       "roles": [
         "Platform & IaC",
@@ -1697,6 +1813,8 @@
       "track_title": "Infrastructure as Code, GitOps and Platform Engineering",
       "is_flagship_open": false,
       "badge": "OIDC Workload ID · External Secrets Operator · Sealed Secrets · SOPS · Secrets Store CSI (tmpfs)",
+      "category_slug": "gitops",
+      "category_title": "GitOps",
       "primary_svg": "/images/nubenetes_gitops_secrets_management_compared.svg",
       "svg_urls": [
         "/images/nubenetes_gitops_secrets_management_compared.svg"
@@ -1706,11 +1824,11 @@
       "repo_urls": [],
       "video_urls": [],
       "clouds": [
+        "EU Sovereign & On-Prem",
         "Kubernetes & CNCF"
       ],
       "roles": [
         "Platform & IaC",
-        "AI & MLOps",
         "Security & Governance"
       ],
       "summary": "Zero plaintext secrets belong in Git. Compare External Secrets Operator (ESO) (CNCF Incubating enterprise default with automatic polling & dynamic generators), Bitnami Sealed Secrets (air-gapped kubeseal cluster keys), Mozilla SOPS (KMS / Age Git-native..."
@@ -1724,6 +1842,8 @@
       "track_title": "Infrastructure as Code, GitOps and Platform Engineering",
       "is_flagship_open": false,
       "badge": "Argo CD + Argo Rollouts · Flux + Flagger · Gateway API Canary · Blue/Green · Auto-Rollback",
+      "category_slug": "gitops",
+      "category_title": "GitOps",
       "primary_svg": "/images/nubenetes_progressive_delivery_argo_rollouts_vs_flagger.svg",
       "svg_urls": [
         "/images/nubenetes_progressive_delivery_argo_rollouts_vs_flagger.svg"
@@ -1737,8 +1857,7 @@
       ],
       "roles": [
         "Platform & IaC",
-        "Kubernetes & SRE",
-        "AI & MLOps"
+        "Kubernetes & SRE"
       ],
       "summary": "Pair Argo CD with Argo Rollouts (CNCF Graduated), or Flux CD (CNCF Graduated) with Flagger (CNCF Graduated) to shift traffic progressively (5% → 25% → 50% → 100%) over Kubernetes Gateway API HTTPRoute and roll back automatically on Prometheus / Datadog /..."
     },
@@ -1751,6 +1870,8 @@
       "track_title": "Infrastructure as Code, GitOps and Platform Engineering",
       "is_flagship_open": false,
       "badge": "7 AI Agents · 12 Skills · 200+ Git Lessons · RKE2 + Argo CD · ESO + Vault · Zero Prod Write · --dry-run",
+      "category_slug": "gitops",
+      "category_title": "GitOps",
       "primary_svg": "/images/nubenetes_multi_agent_gitops_rke2_zero_prod_write.svg",
       "svg_urls": [
         "/images/nubenetes_multi_agent_gitops_rke2_zero_prod_write.svg"
@@ -1780,6 +1901,8 @@
       "track_title": "Infrastructure as Code, GitOps and Platform Engineering",
       "is_flagship_open": false,
       "badge": "indent-com/terrafound · Read-Only AWS Recovery · HCP → S3 Exit · random_password Rescue · SKILL.md · Terraformer & aztfexport",
+      "category_slug": "terraform",
+      "category_title": "Terraform",
       "primary_svg": "/images/nubenetes_terraform_state_recovery_terrafound_vs_terraformer.svg",
       "svg_urls": [
         "/images/nubenetes_terraform_state_recovery_terrafound_vs_terraformer.svg"
@@ -1789,11 +1912,12 @@
       "repo_urls": [],
       "video_urls": [],
       "clouds": [
-        "AWS",
-        "Kubernetes & CNCF"
+        "Azure",
+        "AWS"
       ],
       "roles": [
-        "Platform & IaC"
+        "Platform & IaC",
+        "Security & Governance"
       ],
       "summary": "indent-com/terrafound (Apache-2.0, PyPI) reconstructs lost .tfstate directly from existing .tf code, --from CI plan logs/old state files, 90+ config rules, and read-only AWS API lookups without running apply or editing HCL — even recovering state-only..."
     },
@@ -1806,6 +1930,8 @@
       "track_title": "Infrastructure as Code, GitOps and Platform Engineering",
       "is_flagship_open": false,
       "badge": "Native K8s CEL · Kyverno (CNCF Incubating) · OPA Gatekeeper (CNCF Graduated) · Shift-Left CI",
+      "category_slug": "kubernetes-security",
+      "category_title": "Kubernetes Security",
       "primary_svg": "/images/nubenetes_k8s_policy_as_code_cel_vs_kyverno_vs_gatekeeper.svg",
       "svg_urls": [
         "/images/nubenetes_k8s_policy_as_code_cel_vs_kyverno_vs_gatekeeper.svg"
@@ -1820,7 +1946,6 @@
       "roles": [
         "Platform & IaC",
         "Kubernetes & SRE",
-        "AI & MLOps",
         "Security & Governance"
       ],
       "summary": "Pair Pod Security Standards and built-in Kubernetes ValidatingAdmissionPolicy (CEL) (<1ms, zero external webhooks) with Kyverno (CNCF Incubating) (declarative YAML validate/mutate/generate + Cosign supply-chain checks) or OPA Gatekeeper (CNCF Graduated)..."
@@ -1834,6 +1959,8 @@
       "track_title": "Infrastructure as Code, GitOps and Platform Engineering",
       "is_flagship_open": false,
       "badge": "SLSA Level 3 · OIDC Keyless · Syft SBOM · Trivy VEX · Sigstore Cosign + Rekor · Kyverno Digest Pin",
+      "category_slug": "devsecops",
+      "category_title": "DevSecOps",
       "primary_svg": "/images/nubenetes_cloud_native_supply_chain_slsa_cosign_syft_trivy.svg",
       "svg_urls": [
         "/images/nubenetes_cloud_native_supply_chain_slsa_cosign_syft_trivy.svg"
@@ -1846,8 +1973,6 @@
         "Kubernetes & CNCF"
       ],
       "roles": [
-        "Platform & IaC",
-        "AI & MLOps",
         "Security & Governance"
       ],
       "summary": "Chain SLSA Level 3 hermetic OIDC builds (zero static registry keys), Syft (anchore/syft) SPDX/CycloneDX SBOMs, Trivy CVE/VEX gates, Sigstore Cosign keyless Fulcio + Rekor signing, and Kyverno cluster admission rejecting mutable :latest tags. Expand below..."
@@ -1861,6 +1986,8 @@
       "track_title": "Observability and AIOps",
       "is_flagship_open": false,
       "badge": "7 Pillars · Grafana 13.3.2 OSS · Grafana Cloud · OTel GenAI · OpenLIT · AI for Obs",
+      "category_slug": "grafana",
+      "category_title": "Grafana",
       "primary_svg": "/images/nubenetes_observability_7_pillars_grafana_13.svg",
       "svg_urls": [
         "/images/nubenetes_observability_7_pillars_grafana_13.svg"
@@ -1887,6 +2014,8 @@
       "track_title": "Observability and AIOps",
       "is_flagship_open": false,
       "badge": "7 Pillars · Datadog · eBPF USM/CWS · LLM & GPU Obs · Bits AI · Datadog MCP",
+      "category_slug": "monitoring",
+      "category_title": "Monitoring",
       "primary_svg": "/images/nubenetes_observability_7_pillars_datadog.svg",
       "svg_urls": [
         "/images/nubenetes_observability_7_pillars_datadog.svg"
@@ -1902,7 +2031,7 @@
         "Platform & IaC",
         "Kubernetes & SRE",
         "AI & MLOps",
-        "FinOps & Strategy"
+        "Security & Governance"
       ],
       "summary": "Datadog unifies all 7 Cloud Native observability pillars via a single DaemonSet Agent and native OpenTelemetry OTLP pipeline: Metrics, Logs, APM Traces, Continuous Profiling, RUM & Synthetics, eBPF USM/NPM/CWS, and full-stack LLM Observability + GPU..."
     },
@@ -1915,6 +2044,8 @@
       "track_title": "Observability and AIOps",
       "is_flagship_open": false,
       "badge": "VS Code · GitHub Copilot · Azure Skills Marketplace · Azure Monitor · Microsoft Foundry · AKS · Azure MCP",
+      "category_slug": "monitoring",
+      "category_title": "Monitoring",
       "primary_svg": "/images/nubenetes_azure_observability_skills_plugin_vscode_copilot.svg",
       "svg_urls": [
         "/images/nubenetes_azure_observability_skills_plugin_vscode_copilot.svg"
@@ -1941,6 +2072,8 @@
       "track_title": "Observability and AIOps",
       "is_flagship_open": false,
       "badge": "OTLP · Agent DaemonSet · TraceID Load-Balance · Gateway Tail Sampling · eBPF Beyla · 40–70% FinOps Savings",
+      "category_slug": "monitoring",
+      "category_title": "Monitoring",
       "primary_svg": "/images/nubenetes_opentelemetry_collector_finops_pipeline.svg",
       "svg_urls": [
         "/images/nubenetes_opentelemetry_collector_finops_pipeline.svg"
@@ -1953,8 +2086,8 @@
         "Kubernetes & CNCF"
       ],
       "roles": [
+        "Platform & IaC",
         "Kubernetes & SRE",
-        "AI & MLOps",
         "FinOps & Strategy"
       ],
       "summary": "Pair OpenTelemetry Collector (OTLP) SDKs and zero-code kernel eBPF (Grafana Beyla) with a decoupled two-tier deployment: lightweight node Agents (k8sattributes + loadbalancing hashed by traceID) feeding scalable Gateway pools performing Tail Sampling (100%..."
@@ -1968,6 +2101,8 @@
       "track_title": "Observability and AIOps",
       "is_flagship_open": false,
       "badge": "Amazon Bedrock AgentCore · 7 EKS Specialists · 44 Read-Only Tools · AWS AppConfig · STS AssumeRole Boundary",
+      "category_slug": "kubernetes-troubleshooting",
+      "category_title": "Kubernetes Troubleshooting",
       "primary_svg": "/images/nubenetes_aws_bedrock_agentcore_eks_aiops_troubleshooting.svg",
       "svg_urls": [
         "/images/nubenetes_aws_bedrock_agentcore_eks_aiops_troubleshooting.svg"
@@ -1977,12 +2112,13 @@
       "repo_urls": [],
       "video_urls": [],
       "clouds": [
-        "AWS"
+        "AWS",
+        "Kubernetes & CNCF"
       ],
       "roles": [
         "Kubernetes & SRE",
         "AI & MLOps",
-        "FinOps & Strategy"
+        "Security & Governance"
       ],
       "summary": "Built on Amazon Bedrock AgentCore (featured in the Invesco AWS FinServ case study), a Coordinator + 7 specialist multi-agent swarm backed by 44 custom read-only Python tools compresses multi-cluster Amazon EKS troubleshooting from ~30 minutes to <15s (p90)..."
     },
@@ -1995,6 +2131,8 @@
       "track_title": "Observability and AIOps",
       "is_flagship_open": false,
       "badge": "Azure SRE Agent · 3 Patterns · 5 Extensions (Skills / Subagents / Python / MCP / Hooks) · Allow/Ask/Deny · Retained Memory · Bicep",
+      "category_slug": "monitoring",
+      "category_title": "Monitoring",
       "primary_svg": "/images/nubenetes_azure_sre_agent_aiops_architecture.svg",
       "svg_urls": [
         "/images/nubenetes_azure_sre_agent_aiops_architecture.svg"
@@ -2014,8 +2152,11 @@
         "Azure"
       ],
       "roles": [
+        "Platform & IaC",
         "Kubernetes & SRE",
-        "AI & MLOps"
+        "AI & MLOps",
+        "Security & Governance",
+        "FinOps & Strategy"
       ],
       "summary": "Microsoft Azure SRE Agent unifies telemetry querying, deployment correlation, root-cause synthesis, and mitigation inside one investigation thread — spanning 3 operating patterns, 5 zero-code extension points, retained operational memory, and VNet /..."
     },
@@ -2028,6 +2169,8 @@
       "track_title": "Observability and AIOps",
       "is_flagship_open": false,
       "badge": "AWS Ops Agent · Agent Spaces · PrivateLink · MCP & A2A · Terraform · CID OASIS · €0.00 Idle",
+      "category_slug": "monitoring",
+      "category_title": "Monitoring",
       "primary_svg": "/images/nubenetes_aws_ops_agent_aiops_architecture.svg",
       "svg_urls": [
         "/images/nubenetes_aws_ops_agent_aiops_architecture.svg"
@@ -2049,7 +2192,9 @@
       "roles": [
         "Platform & IaC",
         "Kubernetes & SRE",
-        "AI & MLOps"
+        "AI & MLOps",
+        "Security & Governance",
+        "FinOps & Strategy"
       ],
       "summary": "AWS Ops Agent unifies CloudWatch, Datadog, Splunk, Grafana, GitHub, PagerDuty, ServiceNow, Slack, and Microsoft Teams inside isolated Agent Spaces — pairing GA Code Change Risk Analysis (free until Feb 2, 2027), Critical Paths topology, Remote MCP/A2A,..."
     },
@@ -2062,6 +2207,8 @@
       "track_title": "Observability and AIOps",
       "is_flagship_open": false,
       "badge": "Gemini Cloud Assist · Investigations · Two-Mode Identity · VPC-SC · MCP · Eventarc FinOps · Seat-Based (€)",
+      "category_slug": "monitoring",
+      "category_title": "Monitoring",
       "primary_svg": "/images/nubenetes_gcp_gemini_cloud_assist_aiops_architecture.svg",
       "svg_urls": [
         "/images/nubenetes_gcp_gemini_cloud_assist_aiops_architecture.svg"
@@ -2078,13 +2225,13 @@
         "https://www.youtube.com/watch?v=xnz2VhkXTPg&list=PLB-3xSV3dAoU"
       ],
       "clouds": [
-        "AWS",
         "GCP"
       ],
       "roles": [
         "Platform & IaC",
         "Kubernetes & SRE",
         "AI & MLOps",
+        "Security & Governance",
         "FinOps & Strategy"
       ],
       "summary": "Google Cloud Gemini Cloud Assist unifies Application Design Center (ADC → Terraform), live console page-context chat, ranked source-linked Investigations, Proactive Alert & Cost Optimization Agents (Private Preview), VPC Service Controls, and MCP..."
@@ -2098,6 +2245,8 @@
       "track_title": "Observability and AIOps",
       "is_flagship_open": false,
       "badge": "AKS Upgrade RCA · Istio asm-1-27 → asm-1-29 · PDB Drain Block · Kong Sidecar xDS · Canary Rollback Guard",
+      "category_slug": "kubernetes-troubleshooting",
+      "category_title": "Kubernetes Troubleshooting",
       "primary_svg": "/images/nubenetes_aks_istio_upgrade_pdb_503_outage_rca.svg",
       "svg_urls": [
         "/images/nubenetes_aks_istio_upgrade_pdb_503_outage_rca.svg"
@@ -2111,9 +2260,7 @@
         "Kubernetes & CNCF"
       ],
       "roles": [
-        "Kubernetes & SRE",
-        "AI & MLOps",
-        "FinOps & Strategy"
+        "Kubernetes & SRE"
       ],
       "summary": "During an AKS cluster upgrade updating the Istio service mesh add-on from asm-1-27 to asm-1-29, restrictive PodDisruptionBudget (PDB) rules stalled node drains (disruptionsAllowed = 0) while namespaces and Kong gateway pods stayed on the old revision..."
     },
@@ -2126,6 +2273,8 @@
       "track_title": "Observability and AIOps",
       "is_flagship_open": false,
       "badge": "LitmusChaos (CNCF) · Chaos Mesh (CNCF) · AWS FIS · Azure Chaos Studio · Auto-Abort Probes · EU DORA",
+      "category_slug": "chaos-engineering",
+      "category_title": "Chaos Engineering",
       "primary_svg": "/images/nubenetes_k8s_chaos_engineering_litmus_vs_chaos_mesh_vs_cloud.svg",
       "svg_urls": [
         "/images/nubenetes_k8s_chaos_engineering_litmus_vs_chaos_mesh_vs_cloud.svg"
@@ -2143,7 +2292,6 @@
       "roles": [
         "Platform & IaC",
         "Kubernetes & SRE",
-        "AI & MLOps",
         "Security & Governance"
       ],
       "summary": "Pair LitmusChaos (CNCF Incubating) (GitOps/CI workflows + ChaosCenter scorecards) and Chaos Mesh (CNCF Incubating) (kernel/FUSE Pod, network jitter/partition, DNS, and clock faults) with cloud-layer injectors (AWS Fault Injection Service & Azure Chaos..."
@@ -2157,6 +2305,8 @@
       "track_title": "Observability and AIOps",
       "is_flagship_open": false,
       "badge": "Azure IRM (GA) · Zone Down Drills · Chaos Studio · VM / VMSS / AKS / SQL / PG / MySQL · Usage Plan · EU DORA",
+      "category_slug": "chaos-engineering",
+      "category_title": "Chaos Engineering",
       "primary_svg": "/images/nubenetes_azure_az_down_drill_resiliency_manager.svg",
       "svg_urls": [
         "/images/nubenetes_azure_az_down_drill_resiliency_manager.svg"
@@ -2170,9 +2320,10 @@
         "EU Sovereign & On-Prem"
       ],
       "roles": [
+        "Platform & IaC",
         "Kubernetes & SRE",
-        "AI & MLOps",
-        "Security & Governance"
+        "Security & Governance",
+        "FinOps & Strategy"
       ],
       "summary": "Azure Infrastructure Resiliency Manager (IRM) brings managed Availability Zone Down Drills across a Service Group: fault injection → failover → reprotect → reverse failback → reverse reprotect, complete with built-in faults for VMs, VMSS, AKS node pools,..."
     },
@@ -2185,6 +2336,8 @@
       "track_title": "APIs, Messaging, Streaming and Enterprise Integration",
       "is_flagship_open": false,
       "badge": "8 Architecture Patterns · Modular Monolith · Microservices · Event-Driven · Serverless · CQRS · Hexagonal · Microkernel",
+      "category_slug": "introduction",
+      "category_title": "Introduction",
       "primary_svg": "/images/nubenetes_eight_architecture_patterns_one_order.svg",
       "svg_urls": [
         "/images/nubenetes_eight_architecture_patterns_one_order.svg"
@@ -2194,7 +2347,7 @@
       "repo_urls": [],
       "video_urls": [],
       "clouds": [
-        "Kubernetes & CNCF"
+        "Multi-Cloud & Agnostic"
       ],
       "roles": [
         "Platform & IaC"
@@ -2210,6 +2363,8 @@
       "track_title": "APIs, Messaging, Streaming and Enterprise Integration",
       "is_flagship_open": false,
       "badge": "REST APIs · Event-Driven Architecture · Sync vs. Async · OpenAPI · AsyncAPI · CloudEvents",
+      "category_slug": "api",
+      "category_title": "API",
       "primary_svg": "/images/nubenetes_rest_vs_event_driven_architecture.svg",
       "svg_urls": [
         "/images/nubenetes_rest_vs_event_driven_architecture.svg"
@@ -2222,7 +2377,7 @@
         "Kubernetes & CNCF"
       ],
       "roles": [
-        "AI & MLOps"
+        "Kubernetes & SRE"
       ],
       "summary": "Not every service needs to know about every other service, and not every operation needs an immediate response. REST APIs (OpenAPI) shine for immediate request/response, straightforward contracts, and predictable execution when a caller needs an answer..."
     },
@@ -2235,6 +2390,8 @@
       "track_title": "APIs, Messaging, Streaming and Enterprise Integration",
       "is_flagship_open": false,
       "badge": "API Design · Fielding 6 Constraints · Richardson Levels 0–3 · Level 2 vs. Level 3 HATEOAS",
+      "category_slug": "api",
+      "category_title": "API",
       "primary_svg": "/images/nubenetes_rest_vs_restful_richardson_maturity_model.svg",
       "svg_urls": [
         "/images/nubenetes_rest_vs_restful_richardson_maturity_model.svg"
@@ -2244,10 +2401,9 @@
       "repo_urls": [],
       "video_urls": [],
       "clouds": [
-        "Kubernetes & CNCF"
+        "Multi-Cloud & Agnostic"
       ],
       "roles": [
-        "AI & MLOps",
         "Security & Governance"
       ],
       "summary": "Coined by Roy Fielding (2000) as 6 architectural constraints (not a protocol), true RESTful compliance culminates at Richardson Maturity Model Level 3 by embedding HATEOAS links in responses so servers can evolve URLs without breaking clients. In practice,..."
@@ -2261,6 +2417,8 @@
       "track_title": "APIs, Messaging, Streaming and Enterprise Integration",
       "is_flagship_open": false,
       "badge": "Mutual TLS (mTLS) · Azure Functions · X-ARR-ClientCert · .NET X509Certificate2 · Self-Signed & Key Vault Rotation",
+      "category_slug": "serverless",
+      "category_title": "Serverless",
       "primary_svg": "/images/nubenetes_mtls_authentication_azure_functions.svg",
       "svg_urls": [
         "/images/nubenetes_mtls_authentication_azure_functions.svg"
@@ -2286,6 +2444,8 @@
       "track_title": "APIs, Messaging, Streaming and Enterprise Integration",
       "is_flagship_open": false,
       "badge": "Kafka 4.x · KRaft · Tiered Storage · Strimzi · Debezium & Flink · AI Backbone",
+      "category_slug": "message-queue",
+      "category_title": "Message Queue",
       "primary_svg": "/images/nubenetes_kafka_4x_kubernetes_architecture.svg",
       "svg_urls": [
         "/images/nubenetes_kafka_4x_kubernetes_architecture.svg"
@@ -2298,6 +2458,7 @@
         "Kubernetes & CNCF"
       ],
       "roles": [
+        "Platform & IaC",
         "Kubernetes & SRE",
         "AI & MLOps"
       ],
@@ -2312,6 +2473,8 @@
       "track_title": "APIs, Messaging, Streaming and Enterprise Integration",
       "is_flagship_open": false,
       "badge": "6 Brokers by Delivery Pattern (Kafka · RabbitMQ · SQS · Pulsar · NATS · Redis Streams) · Stateful WS/QUIC/MQTT + CSP Coroutines",
+      "category_slug": "message-queue",
+      "category_title": "Message Queue",
       "primary_svg": "/images/nubenetes_kafka_vs_rabbitmq_queue_vs_log.svg",
       "svg_urls": [
         "/images/nubenetes_kafka_vs_rabbitmq_queue_vs_log.svg",
@@ -2323,10 +2486,11 @@
       "repo_urls": [],
       "video_urls": [],
       "clouds": [
+        "AWS",
         "Kubernetes & CNCF"
       ],
       "roles": [
-        "Kubernetes & SRE"
+        "Platform & IaC"
       ],
       "summary": "Compare Apache Kafka 4.x (partitioned replay log) vs. RabbitMQ (exchange-to-queue routing), Amazon SQS (zero-ops serverless queue), Apache Pulsar (split brokers + BookKeeper geo-replication), NATS JetStream (sub-ms Go messaging), Redis Streams (in-memory..."
     },
@@ -2339,6 +2503,8 @@
       "track_title": "APIs, Messaging, Streaming and Enterprise Integration",
       "is_flagship_open": false,
       "badge": "TIBCO BWCE 6.12/6.13 · OpenShift GitOps · BWCE vs. Kafka · Camel Quarkus · Temporal · MCP Hub",
+      "category_slug": "message-queue",
+      "category_title": "Message Queue",
       "primary_svg": "/images/nubenetes_tibco_bwce_vs_kafka_kubernetes_openshift.svg",
       "svg_urls": [
         "/images/nubenetes_tibco_bwce_vs_kafka_kubernetes_openshift.svg",
@@ -2353,6 +2519,7 @@
       ],
       "video_urls": [],
       "clouds": [
+        "Azure",
         "EU Sovereign & On-Prem",
         "Kubernetes & CNCF"
       ],
@@ -2372,6 +2539,8 @@
       "track_title": "APIs, Messaging, Streaming and Enterprise Integration",
       "is_flagship_open": false,
       "badge": "System Design · Kafka / RabbitMQ / Service Bus · Preferences · KEDA Workers · Email / SMS / Push · Retries & DLQ",
+      "category_slug": "message-queue",
+      "category_title": "Message Queue",
       "primary_svg": "/images/nubenetes_notification_system_at_scale.svg",
       "svg_urls": [
         "/images/nubenetes_notification_system_at_scale.svg"
@@ -2385,9 +2554,7 @@
         "Kubernetes & CNCF"
       ],
       "roles": [
-        "Platform & IaC",
-        "Kubernetes & SRE",
-        "AI & MLOps"
+        "Kubernetes & SRE"
       ],
       "summary": "A production notification platform requires reliable event ingestion (User Actions, Business Events, Scheduled Jobs, CRM/ERP), Kafka / RabbitMQ / Azure Service Bus buffering, a Preferences Service (opt-in/out, frequency caps, categories), horizontally..."
     },
@@ -2400,6 +2567,8 @@
       "track_title": "APIs, Messaging, Streaming and Enterprise Integration",
       "is_flagship_open": false,
       "badge": "Azure Service Bus · Claim-Check Pattern · Blob Private Endpoint · < 5 KB Pointer · Lifecycle TTL · Multi-Cloud",
+      "category_slug": "message-queue",
+      "category_title": "Message Queue",
       "primary_svg": "/images/nubenetes_azure_service_bus_claim_check_pattern.svg",
       "svg_urls": [
         "/images/nubenetes_azure_service_bus_claim_check_pattern.svg"
@@ -2412,7 +2581,7 @@
         "Azure"
       ],
       "roles": [
-        "AI & MLOps"
+        "Platform & IaC"
       ],
       "summary": "Even when Azure Service Bus Premium permits messages up to 100 MB (256 KB on Standard), sending heavy JSON/XML files through queues inflates broker memory pressure, latency, and Dead-Letter Queue (DLQ) replay risk. Using the Claim-Check Pattern, producers..."
     },
@@ -2425,6 +2594,8 @@
       "track_title": "APIs, Messaging, Streaming and Enterprise Integration",
       "is_flagship_open": false,
       "badge": "CDC · Source WAL / Binlog · Debezium / DMS / Fivetran · Kafka Transport · Search / Redis / Outbox / Iceberg",
+      "category_slug": "databases",
+      "category_title": "Databases",
       "primary_svg": "/images/nubenetes_change_data_capture_cdc_architecture.svg",
       "svg_urls": [
         "/images/nubenetes_change_data_capture_cdc_architecture.svg"
@@ -2438,6 +2609,7 @@
         "Kubernetes & CNCF"
       ],
       "roles": [
+        "Platform & IaC",
         "Kubernetes & SRE"
       ],
       "summary": "Instead of nightly batch jobs, full table reloads, or repetitive database polling, Change Data Capture (CDC) reads INSERT, UPDATE, and DELETE changes directly from ordered transaction logs (PostgreSQL WAL / MySQL binlog) via Debezium, AWS DMS, or Fivetran..."
@@ -2451,6 +2623,8 @@
       "track_title": "APIs, Messaging, Streaming and Enterprise Integration",
       "is_flagship_open": false,
       "badge": "CloudNativePG (CNCF Incubating) · LocalPV NVMe · WAL/PITR · RDS / Cloud SQL / Azure Flexible",
+      "category_slug": "databases",
+      "category_title": "Databases",
       "primary_svg": "/images/nubenetes_cloudnativepg_vs_managed_dbaas.svg",
       "svg_urls": [
         "/images/nubenetes_cloudnativepg_vs_managed_dbaas.svg"
@@ -2466,8 +2640,10 @@
         "Kubernetes & CNCF"
       ],
       "roles": [
+        "Platform & IaC",
         "Kubernetes & SRE",
-        "AI & MLOps"
+        "Security & Governance",
+        "FinOps & Strategy"
       ],
       "summary": "Compare CloudNativePG (CNCF Incubating) (docs) — running declarative Primary + Streaming Replicas on fast OpenEBS LocalPV NVMe with continuous Barman WAL archiving/PITR to object storage — against managed hyperscaler DBaaS (AWS RDS/Aurora, GCP Cloud..."
     },
@@ -2480,6 +2656,8 @@
       "track_title": "APIs, Messaging, Streaming and Enterprise Integration",
       "is_flagship_open": false,
       "badge": "Open Lakehouse · Iceberg & Delta UniForm · Unity & Polaris · Databricks · Snowflake · Fabric · BigQuery · ClickHouse, Trino & Airflow 3",
+      "category_slug": "lakehouse-data-platforms",
+      "category_title": "Cloud Data Platforms & Open Lakehouse",
       "primary_svg": "/images/nubenetes_cloud_data_lakehouse_platforms_ecosystem.svg",
       "svg_urls": [
         "/images/nubenetes_cloud_data_lakehouse_platforms_ecosystem.svg"
@@ -2489,12 +2667,17 @@
       "repo_urls": [],
       "video_urls": [],
       "clouds": [
+        "Azure",
+        "AWS",
+        "GCP",
+        "EU Sovereign & On-Prem",
         "Kubernetes & CNCF"
       ],
       "roles": [
         "Platform & IaC",
         "Kubernetes & SRE",
-        "AI & MLOps"
+        "AI & MLOps",
+        "Security & Governance"
       ],
       "summary": "Modern data platforms (Databricks, Snowflake, Microsoft Fabric, BigQuery, Redshift/S3 Tables) often sit at #1 or #2 on the cloud bill, depend on Platform-owned Terraform, PrivateLink, CMK & SCIM, and power governed MCP semantic layers for AI agents. Expand..."
     },
@@ -2507,6 +2690,8 @@
       "track_title": "APIs, Messaging, Streaming and Enterprise Integration",
       "is_flagship_open": false,
       "badge": "Databricks · Unity Catalog · Delta UniForm · 2-Stage Terraform · DABs · AKS/EKS OIDC · Mosaic AI & MLflow 3",
+      "category_slug": "databricks",
+      "category_title": "Databricks & Lakehouse Platform",
       "primary_svg": "/images/nubenetes_databricks_lakehouse_architecture_iac_ai.svg",
       "svg_urls": [
         "/images/nubenetes_databricks_lakehouse_architecture_iac_ai.svg"
@@ -2522,7 +2707,8 @@
       ],
       "roles": [
         "Platform & IaC",
-        "AI & MLOps"
+        "AI & MLOps",
+        "FinOps & Strategy"
       ],
       "summary": "Databricks runs its managed Control Plane (UI, Unity Catalog, Lakeflow, AI Gateway) while keeping your raw storage and optional Classic Compute inside your AWS VPC, Azure VNet (first-party Azure Databricks), or GCP VPC — plus instant-start Serverless SQL &..."
     },
@@ -2535,6 +2721,8 @@
       "track_title": "APIs, Messaging, Streaming and Enterprise Integration",
       "is_flagship_open": false,
       "badge": "Snowflake · Virtual Warehouses · Iceberg & Polaris · SPCS (Managed K8s) · Cortex AI & MCP · Terraform & snow CLI",
+      "category_slug": "snowflake",
+      "category_title": "Snowflake AI Data Cloud",
       "primary_svg": "/images/nubenetes_snowflake_architecture_spcs_iac_cortex.svg",
       "svg_urls": [
         "/images/nubenetes_snowflake_architecture_spcs_iac_cortex.svg"
@@ -2545,13 +2733,15 @@
       "video_urls": [],
       "clouds": [
         "Azure",
+        "AWS",
+        "GCP",
         "Kubernetes & CNCF"
       ],
       "roles": [
         "Platform & IaC",
         "Kubernetes & SRE",
         "AI & MLOps",
-        "Security & Governance"
+        "FinOps & Strategy"
       ],
       "summary": "Snowflake decouples centralized storage (native micro-partitions or open Apache Iceberg + Apache Polaris) from elastic T-shirt Virtual Warehouses (XS–6XL) and Cloud Services / Horizon Catalog — and adds Snowpark Container Services (SPCS) to run OCI Docker..."
     },
@@ -2564,6 +2754,8 @@
       "track_title": "AI-Era Delivery, Methodologies and Engineering Roles",
       "is_flagship_open": true,
       "badge": "Unfolded 2030 Premise · 4 Specialization Lanes · Two-Lane Mastery Rule · Zero Ticket-Ops",
+      "category_slug": "devops",
+      "category_title": "DevOps",
       "primary_svg": "/images/nubenetes_devops_2030_four_lanes_architecture.svg",
       "svg_urls": [
         "/images/nubenetes_devops_2030_four_lanes_architecture.svg"
@@ -2576,8 +2768,11 @@
         "Kubernetes & CNCF"
       ],
       "roles": [
+        "Platform & IaC",
+        "Kubernetes & SRE",
         "AI & MLOps",
-        "Security & Governance"
+        "Security & Governance",
+        "FinOps & Strategy"
       ],
       "summary": "The generalist era of hand-scripting CI Bash, copy-pasting Helm YAML, and chasing ticket queues is ending. Between 2027 and 2030, autonomous agents, declarative control planes, and policy-as-code split Cloud-Native operations into four specialized..."
     },
@@ -2590,6 +2785,8 @@
       "track_title": "AI-Era Delivery, Methodologies and Engineering Roles",
       "is_flagship_open": false,
       "badge": "Kanban WIP · Post-Scrum · AI-DLC · SDD · Software / DevOps / SRE / IaC · DORA",
+      "category_slug": "project-management-methodology",
+      "category_title": "Project Management Methodology",
       "primary_svg": "/images/nubenetes_post_scrum_agentic_sdlc_blueprint.svg",
       "svg_urls": [
         "/images/nubenetes_post_scrum_agentic_sdlc_blueprint.svg",
@@ -2608,13 +2805,12 @@
         "https://www.youtube.com/watch?v=zjzAWrvq2qw&list=PLB-3xSV3dAoU"
       ],
       "clouds": [
-        "EU Sovereign & On-Prem"
+        "AWS"
       ],
       "roles": [
         "Platform & IaC",
         "Kubernetes & SRE",
         "AI & MLOps",
-        "Security & Governance",
         "FinOps & Strategy"
       ],
       "summary": "As highlighted by Javier Garzás (@javiergarzas), autonomous AI coding agents shift the delivery bottleneck from typing code to Spec-Driven Development (SDD), Context Engineering, WIP-capped PR/.tfplan verification, and platform stability (DORA 2025)...."
@@ -2628,6 +2824,8 @@
       "track_title": "AI-Era Delivery, Methodologies and Engineering Roles",
       "is_flagship_open": true,
       "badge": "Unfolded Analysis · 75% Shared Core · DevOps/SRE AI Platform · +6% Entry → +19% Staff Pay · Evals & OWASP Guardrails · No PhD",
+      "category_slug": "ai-engineering",
+      "category_title": "AI Engineering Roadmap",
       "primary_svg": "/images/nubenetes_software_engineer_vs_ai_engineer.svg",
       "svg_urls": [
         "/images/nubenetes_software_engineer_vs_ai_engineer.svg"
@@ -2651,7 +2849,8 @@
         "Platform & IaC",
         "Kubernetes & SRE",
         "AI & MLOps",
-        "Security & Governance"
+        "Security & Governance",
+        "FinOps & Strategy"
       ],
       "summary": "Software Engineers and AI Engineers share roughly 70–80% of the same engineering core (Python/TypeScript, APIs, databases, Docker/Kubernetes, CI/CD, security, and system design). The true boundary is deterministic code vs. probabilistic systems: AI..."
     },
@@ -2664,6 +2863,8 @@
       "track_title": "AI-Era Delivery, Methodologies and Engineering Roles",
       "is_flagship_open": false,
       "badge": "Model Layer · Product Layer · Shared Bridge · RAG & MCP · vLLM & KServe · Career On-Ramp",
+      "category_slug": "ai-engineering",
+      "category_title": "AI Engineering Roadmap",
       "primary_svg": "/images/nubenetes_ai_engineer_vs_ml_engineer.svg",
       "svg_urls": [
         "/images/nubenetes_ai_engineer_vs_ml_engineer.svg"
@@ -2676,7 +2877,11 @@
         "Kubernetes & CNCF"
       ],
       "roles": [
-        "AI & MLOps"
+        "Platform & IaC",
+        "Kubernetes & SRE",
+        "AI & MLOps",
+        "Security & Governance",
+        "FinOps & Strategy"
       ],
       "summary": "ML Engineers build and optimize the model and GPU compute layer (PyTorch, Hugging Face Transformers, PEFT, Kubeflow Trainer, KubeRay, vLLM, KServe), whereas AI Engineers build the product and agentic layer (LlamaIndex, Qdrant, LangGraph, Google ADK, MCP,..."
     },
@@ -2689,6 +2894,8 @@
       "track_title": "AI-Era Delivery, Methodologies and Engineering Roles",
       "is_flagship_open": false,
       "badge": "MLOps Engineer · 6-Layer Platform · MLflow & Feature Store · LLMOps Eval Gates · Serving & FinOps · Role Evolution",
+      "category_slug": "mlops",
+      "category_title": "MLOps",
       "primary_svg": "/images/nubenetes_mlops_engineer_platform_llmops_architecture.svg",
       "svg_urls": [
         "/images/nubenetes_mlops_engineer_platform_llmops_architecture.svg"
@@ -2700,7 +2907,8 @@
       "clouds": [
         "Azure",
         "AWS",
-        "GCP"
+        "GCP",
+        "Kubernetes & CNCF"
       ],
       "roles": [
         "Platform & IaC",
@@ -2718,6 +2926,8 @@
       "track_title": "AI-Era Delivery, Methodologies and Engineering Roles",
       "is_flagship_open": false,
       "badge": "Forward Deployed Engineering (FDE) · Embedded Delivery · Upstream Productization · Azure FDE (MIT) · 13 Design Skills · 8 MCP Tools · Microsoft Foundry & RBAC",
+      "category_slug": "forward-deployed-engineering",
+      "category_title": "Forward Deployed Engineering (FDE)",
       "primary_svg": "/images/nubenetes_forward_deployed_engineering_fde_ai_agents.svg",
       "svg_urls": [
         "/images/nubenetes_forward_deployed_engineering_fde_ai_agents.svg"
@@ -2732,11 +2942,13 @@
         "https://www.youtube.com/watch?v=qtbvS2NtQVQ&list=PLB-3xSV3dAoU"
       ],
       "clouds": [
-        "Azure"
+        "Azure",
+        "AWS"
       ],
       "roles": [
         "AI & MLOps",
-        "Security & Governance"
+        "Security & Governance",
+        "FinOps & Strategy"
       ],
       "summary": "A forward deployed engineer (FDE) embeds directly with a client to scope, customize, integrate, and ship a product into production — closing the gap between raw capabilities and messy enterprise environments while feeding lessons back upstream. Pair the..."
     },
@@ -2749,6 +2961,8 @@
       "track_title": "AI-Era Delivery, Methodologies and Engineering Roles",
       "is_flagship_open": false,
       "badge": "GitHub Copilot CLI · Human-in-the-Loop PR Review · Local Checkout Verify · Rulesets & CODEOWNERS · Microsoft Learn (~40 min)",
+      "category_slug": "git",
+      "category_title": "Git",
       "primary_svg": "/images/nubenetes_github_copilot_cli_pr_review_human_in_the_loop.svg",
       "svg_urls": [
         "/images/nubenetes_github_copilot_cli_pr_review_human_in_the_loop.svg"
@@ -2758,12 +2972,13 @@
       "repo_urls": [],
       "video_urls": [],
       "clouds": [
-        "Kubernetes & CNCF"
+        "Multi-Cloud & Agnostic"
       ],
       "roles": [
-        "AI & MLOps"
+        "AI & MLOps",
+        "Security & Governance"
       ],
-      "summary": "Clear accumulating PR queues directly from the terminal with GitHub Copilot CLI: let the agent perform the first-pass diff review against .github/copilot-instructions.md and AGENTS.md, mount the PR branch locally (gh pr checkout <N>), verify the live..."
+      "summary": "Clear accumulating PR queues directly from the terminal with GitHub Copilot CLI: let the agent perform the first-pass diff review against .github/copilot-instructions.md and AGENTS.md, mount the PR branch locally (gh pr checkout ), verify the live..."
     },
     {
       "id": "bp-99",
@@ -2774,6 +2989,8 @@
       "track_title": "AI-Era Delivery, Methodologies and Engineering Roles",
       "is_flagship_open": false,
       "badge": "Microsoft Dev Productivity · 25+ Tools · 8 SDLC Workflows · GitHub Copilot · Foundry · Azure SRE Agent · Entra MCP Firewall",
+      "category_slug": "devops",
+      "category_title": "DevOps",
       "primary_svg": "/images/nubenetes_microsoft_engineering_productivity_25_ai_tools_sdlc.svg",
       "svg_urls": [
         "/images/nubenetes_microsoft_engineering_productivity_25_ai_tools_sdlc.svg"
@@ -2786,6 +3003,7 @@
         "Azure"
       ],
       "roles": [
+        "Platform & IaC",
         "Kubernetes & SRE",
         "AI & MLOps",
         "Security & Governance"
@@ -2801,6 +3019,8 @@
       "track_title": "AI-Era Delivery, Methodologies and Engineering Roles",
       "is_flagship_open": false,
       "badge": "Culture Add · Structured Interviews · DORA Westrum · Dead Sea Effect · IT Consulting & AI-Era Role Evolution",
+      "category_slug": "interview-questions",
+      "category_title": "Interview Questions",
       "primary_svg": "/images/nubenetes_anti_echo_chamber_it_hiring_culture_add.svg",
       "svg_urls": [
         "/images/nubenetes_anti_echo_chamber_it_hiring_culture_add.svg"
@@ -2810,11 +3030,10 @@
       "repo_urls": [],
       "video_urls": [],
       "clouds": [
-        "EU Sovereign & On-Prem"
+        "Multi-Cloud & Agnostic"
       ],
       "roles": [
         "AI & MLOps",
-        "Security & Governance",
         "FinOps & Strategy"
       ],
       "summary": "Hiring someone just because they feel familiar breeds echo chambers — especially in IT consulting and enterprise engineering, where \"culture fit\" often quietly translates to \"don't challenge leadership or client SOWs.\" Grounded in Lauren Rivera's Kellogg..."
@@ -2828,6 +3047,8 @@
       "track_title": "AI-Era Delivery, Methodologies and Engineering Roles",
       "is_flagship_open": false,
       "badge": "DevEx & Flow State · DORA Well-Being · Anti-Micromanagement · Performance Punishment · Engineering Role Evolution",
+      "category_slug": "project-management-methodology",
+      "category_title": "Project Management Methodology",
       "primary_svg": "/images/nubenetes_silent_talent_attrition_devex_autonomy_retention.svg",
       "svg_urls": [
         "/images/nubenetes_silent_talent_attrition_devex_autonomy_retention.svg"
@@ -2837,11 +3058,10 @@
       "repo_urls": [],
       "video_urls": [],
       "clouds": [
-        "EU Sovereign & On-Prem"
+        "Multi-Cloud & Agnostic"
       ],
       "roles": [
-        "AI & MLOps",
-        "Security & Governance",
+        "Kubernetes & SRE",
         "FinOps & Strategy"
       ],
       "summary": "Pay is usually the exit ramp, not the trigger. High performers disengage across four predictable stages (High Agency → Idea Withdrawal → Risk Silence → Resignation) when overloaded with unproductive meetings, micromanaged on trivia, and rewarded with..."

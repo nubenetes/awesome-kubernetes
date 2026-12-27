@@ -167,6 +167,54 @@ class TestBlueprintsPortalSync(unittest.TestCase):
                         page_slugs_cache[md_path] = _extract_heading_slugs(f.read())
                 self.assertIn(frag, page_slugs_cache[md_path], f"Broken deep-dive anchor #{frag} in {slug}.md for {bp['id']}")
 
+    def test_blueprint_classifier_precision_and_category_metadata(self) -> None:
+        """Word-boundary classifier eliminates substring leaks and provides category metadata & open parity."""
+        blueprints = self.blueprints_json["blueprints"]
+        by_title_sub = {bp["title"]: bp for bp in blueprints}
+
+        def find_bp(substr: str) -> dict:
+            for title, bp in by_title_sub.items():
+                if substr.lower() in title.lower():
+                    return bp
+            raise AssertionError(f"Blueprint matching {substr!r} not found")
+
+        for bp in blueprints:
+            self.assertTrue(bp.get("category_slug"), f"Missing category_slug on {bp['id']}")
+            self.assertTrue(bp.get("category_title"), f"Missing category_title on {bp['id']}")
+
+        m_open = re.search(r"\*\*(\d+)\s+flagship panoramas open by default\*\*", self.index_md)
+        self.assertIsNotNone(m_open)
+        self.assertEqual(sum(1 for bp in blueprints if bp["is_flagship_open"]), int(m_open.group(1)))
+
+        ai_count = sum(1 for bp in blueprints if "AI & MLOps" in bp["roles"])
+        self.assertGreaterEqual(ai_count, 35)
+        self.assertLessEqual(ai_count, 60)
+
+        # Pure Kubernetes / Docker / Observability blueprints must not receive false-positive AI & MLOps tags
+        for substr in (
+            "Docker and Kubernetes",
+            "Complete Kubernetes Pod Lifecycle",
+            "Container Stop Signals",
+            "OpenTelemetry Collector Architecture",
+        ):
+            self.assertNotIn("AI & MLOps", find_bp(substr)["roles"], f"False AI & MLOps tag on {substr}")
+
+        # Substring cloud/sovereignty leak guards
+        self.assertNotIn("Azure", find_bp("NVIDIA Garak")["clouds"])
+        self.assertNotIn("AWS", find_bp("Gemini Cloud Assist")["clouds"])
+        for substr in ("Post-Scrum", "Beyond Culture Fit", "Silent Talent Attrition"):
+            self.assertNotIn("EU Sovereign & On-Prem", find_bp(substr)["clouds"], f"False EU DORA tag on {substr}")
+
+        sf_clouds = find_bp("Snowflake AI Data Cloud")["clouds"]
+        for c in ("AWS", "Azure", "GCP"):
+            self.assertIn(c, sf_clouds)
+
+        devops_2030_roles = set(find_bp("DevOps 2030 Strategic Blueprint")["roles"])
+        self.assertEqual(
+            devops_2030_roles,
+            {"Platform & IaC", "Kubernetes & SRE", "AI & MLOps", "Security & Governance", "FinOps & Strategy"},
+        )
+
 
 if __name__ == "__main__":
     unittest.main()

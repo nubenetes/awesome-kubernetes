@@ -1167,13 +1167,23 @@
         gallery.dataset.bound = "1";
 
         const searchInput = gallery.querySelector("#nb-bp-search");
+        const clearBtn = gallery.querySelector("#nb-bp-search-clear");
+        const shortcutHint = gallery.querySelector(".v2-shortcut-hint");
         const trackSelect = gallery.querySelector("#nb-bp-track");
+        const catSelect = gallery.querySelector("#nb-bp-category");
+        const viewBtns = Array.from(gallery.querySelectorAll(".nb-bp-view-btn"));
+        const pillToolbar = gallery.querySelector(".nb-bp-pill-toolbar");
         const pills = Array.from(gallery.querySelectorAll(".nb-bp-pill"));
         const resetBtn = gallery.querySelector("#nb-bp-reset");
+        const emptyEl = gallery.querySelector("#nb-bp-empty");
+        const emptyResetBtn = gallery.querySelector("#nb-bp-empty-reset");
         const visibleEl = gallery.querySelector("#nb-bp-visible");
         const cards = Array.from(gallery.querySelectorAll(".nb-bp-card"));
         const trackSections = Array.from(gallery.querySelectorAll(".nb-bp-track-section"));
 
+        if (pillToolbar) setupToolbarRovingTabindex(pillToolbar);
+
+        let currentView = "grid";
         const activeTags = new Set();
         const tagGroupMap = new Map();
         pills.forEach(p => {
@@ -1201,7 +1211,7 @@
             return true;
         };
 
-        const updateBpPillCounts = (q, track, groupMap) => {
+        const updateBpPillCounts = (q, track, cat, groupMap) => {
             const allPill = pills.find(p => (p.getAttribute("data-bp-filter") || "") === "all");
             if (allPill) {
                 const cntEl = allPill.querySelector(".v2-pill-count");
@@ -1210,7 +1220,10 @@
                     cards.forEach(card => {
                         const haystack = (card.dataset.search || "").toLowerCase();
                         const cardTrack = card.dataset.track || "";
-                        if (matchesSearchTokens(haystack, q) && (track === "all" || cardTrack === track)) baseCount++;
+                        const cardCat = card.dataset.cat || "";
+                        if (matchesSearchTokens(haystack, q) && (track === "all" || cardTrack === track) && (cat === "all" || cardCat === cat)) {
+                            baseCount++;
+                        }
                     });
                     cntEl.textContent = String(baseCount);
                 }
@@ -1223,9 +1236,11 @@
                 cards.forEach(card => {
                     const haystack = (card.dataset.search || "").toLowerCase();
                     const cardTrack = card.dataset.track || "";
+                    const cardCat = card.dataset.cat || "";
                     const cardTags = (card.dataset.tags || "").split("|");
                     if (!matchesSearchTokens(haystack, q)) return;
                     if (track !== "all" && cardTrack !== track) return;
+                    if (cat !== "all" && cardCat !== cat) return;
                     if (!matchesBpGroups(cardTags, groupMap, grp)) return;
                     if (cardTags.includes(key)) cnt++;
                 });
@@ -1235,42 +1250,64 @@
             });
         };
 
+        const syncView = () => {
+            gallery.classList.toggle("nb-bp-gallery--compact", currentView === "compact");
+            viewBtns.forEach(b => {
+                const active = (b.getAttribute("data-bp-view") || "grid") === currentView;
+                b.setAttribute("aria-pressed", String(active));
+            });
+        };
+
         const applyGalleryFilters = (pushUrl = true) => {
-            const q = (searchInput ? searchInput.value : "").trim().toLowerCase();
+            const rawQ = searchInput ? searchInput.value : "";
+            const q = rawQ.trim().toLowerCase();
             const track = (trackSelect && trackSelect.value) ? trackSelect.value : "all";
+            const cat = (catSelect && catSelect.value) ? catSelect.value : "all";
             const groupMap = buildBpGroupMap();
             let visibleCount = 0;
+
+            if (clearBtn) clearBtn.hidden = !rawQ;
+            if (shortcutHint) shortcutHint.hidden = Boolean(rawQ);
 
             cards.forEach(card => {
                 const haystack = (card.dataset.search || "").toLowerCase();
                 const cardTrack = card.dataset.track || "";
+                const cardCat = card.dataset.cat || "";
                 const cardTags = (card.dataset.tags || "").split("|");
 
                 const okQ = matchesSearchTokens(haystack, q);
                 const okTrack = track === "all" || cardTrack === track;
+                const okCat = cat === "all" || cardCat === cat;
                 const okTag = activeTags.size === 0 || matchesBpGroups(cardTags, groupMap, null);
-                const match = okQ && okTrack && okTag;
+                const match = okQ && okTrack && okCat && okTag;
 
                 card.classList.toggle("nb-bp-hidden", !match);
                 if (match) visibleCount++;
             });
 
             trackSections.forEach(sec => {
-                const anyVisible = sec.querySelector(".nb-bp-card:not(.nb-bp-hidden)") !== null;
-                sec.classList.toggle("nb-bp-hidden", !anyVisible);
+                const secCards = Array.from(sec.querySelectorAll(".nb-bp-card"));
+                const visInSec = secCards.filter(c => !c.classList.contains("nb-bp-hidden")).length;
+                sec.classList.toggle("nb-bp-hidden", visInSec === 0);
+                const secCountEl = sec.querySelector(".nb-bp-track-count");
+                if (secCountEl) secCountEl.textContent = String(visInSec);
             });
 
-            updateBpPillCounts(q, track, groupMap);
+            updateBpPillCounts(q, track, cat, groupMap);
 
             if (visibleEl) visibleEl.textContent = String(visibleCount);
-            if (resetBtn) resetBtn.hidden = !(q || track !== "all" || activeTags.size > 0);
+            const hasActiveFilter = Boolean(q || track !== "all" || cat !== "all" || activeTags.size > 0);
+            if (resetBtn) resetBtn.hidden = !hasActiveFilter;
+            if (emptyEl) emptyEl.hidden = visibleCount > 0;
 
             if (pushUrl) {
                 try {
                     const url = new URL(window.location.href);
                     q ? url.searchParams.set("q", q) : url.searchParams.delete("q");
                     track !== "all" ? url.searchParams.set("track", track) : url.searchParams.delete("track");
+                    cat !== "all" ? url.searchParams.set("cat", cat) : url.searchParams.delete("cat");
                     activeTags.size > 0 ? url.searchParams.set("tag", Array.from(activeTags).join(",")) : url.searchParams.delete("tag");
+                    currentView === "compact" ? url.searchParams.set("view", "compact") : url.searchParams.delete("view");
                     window.history.replaceState(null, "", url.pathname + url.search + url.hash);
                 } catch (_) {}
             }
@@ -1286,8 +1323,43 @@
             });
         };
 
-        if (searchInput) searchInput.addEventListener("input", () => applyGalleryFilters(true));
+        const resetAllFilters = () => {
+            if (searchInput) searchInput.value = "";
+            if (trackSelect) trackSelect.value = "all";
+            if (catSelect) catSelect.value = "all";
+            activeTags.clear();
+            syncPills();
+            applyGalleryFilters(true);
+        };
+
+        if (searchInput) {
+            searchInput.addEventListener("input", () => applyGalleryFilters(true));
+            searchInput.addEventListener("keydown", (e) => {
+                if (e.key === "Escape" && searchInput.value) {
+                    e.preventDefault();
+                    searchInput.value = "";
+                    applyGalleryFilters(true);
+                }
+            });
+        }
+        if (clearBtn) {
+            clearBtn.addEventListener("click", () => {
+                if (searchInput) {
+                    searchInput.value = "";
+                    searchInput.focus();
+                }
+                applyGalleryFilters(true);
+            });
+        }
         if (trackSelect) trackSelect.addEventListener("change", () => applyGalleryFilters(true));
+        if (catSelect) catSelect.addEventListener("change", () => applyGalleryFilters(true));
+        viewBtns.forEach(b => {
+            b.addEventListener("click", () => {
+                currentView = b.getAttribute("data-bp-view") || "grid";
+                syncView();
+                applyGalleryFilters(true);
+            });
+        });
         pills.forEach(p => {
             p.addEventListener("click", () => {
                 const nextTag = p.getAttribute("data-bp-filter") || "all";
@@ -1302,32 +1374,50 @@
                 applyGalleryFilters(true);
             });
         });
-        if (resetBtn) {
-            resetBtn.addEventListener("click", () => {
-                if (searchInput) searchInput.value = "";
-                if (trackSelect) trackSelect.value = "all";
-                activeTags.clear();
-                syncPills();
+        gallery.addEventListener("click", (e) => {
+            const catChip = e.target && e.target.closest ? e.target.closest("[data-bp-cat-jump]") : null;
+            if (catChip && catSelect) {
+                const slug = catChip.getAttribute("data-bp-cat-jump") || "all";
+                catSelect.value = catSelect.value === slug ? "all" : slug;
                 applyGalleryFilters(true);
-            });
-        }
+                return;
+            }
+            const tagChip = e.target && e.target.closest ? e.target.closest("[data-bp-tag-jump]") : null;
+            if (tagChip) {
+                const tg = tagChip.getAttribute("data-bp-tag-jump") || "";
+                if (tg && tagGroupMap.has(tg)) {
+                    if (activeTags.has(tg)) activeTags.delete(tg);
+                    else activeTags.add(tg);
+                    syncPills();
+                    applyGalleryFilters(true);
+                }
+            }
+        });
+        if (resetBtn) resetBtn.addEventListener("click", resetAllFilters);
+        if (emptyResetBtn) emptyResetBtn.addEventListener("click", resetAllFilters);
 
         const params = new URLSearchParams(window.location.search);
         if (params.get("q") && searchInput) searchInput.value = params.get("q");
         if (params.get("track") && trackSelect) trackSelect.value = params.get("track");
+        if (params.get("cat") && catSelect) catSelect.value = params.get("cat");
+        if (params.get("view") === "compact") currentView = "compact";
         if (params.get("tag")) {
             params.get("tag").split(",").forEach(t => {
                 const clean = t.trim();
                 if (clean && clean !== "all" && tagGroupMap.has(clean)) activeTags.add(clean);
             });
         }
+        syncView();
         syncPills();
-        if (params.get("q") || params.get("track") || activeTags.size > 0) applyGalleryFilters(false);
+        if (params.get("q") || params.get("track") || params.get("cat") || activeTags.size > 0 || currentView === "compact") {
+            applyGalleryFilters(false);
+        }
     }
 
     // Native <dialog> full-viewport SVG Blueprint Viewer (pan, zoom, multi-SVG switcher,
-    // deep-dive CTA, copy anchor). Follows Modern Web Guidance for native modals:
-    // closedby="any" + Safari pointer fallback, no role="dialog"/aria-modal, CSS scroll containment.
+    // prev/next stepping across filtered cards, deep-dive CTA, copy anchor).
+    // Follows Modern Web Guidance for native modals: closedby="any" + Safari pointer fallback,
+    // no role="dialog"/aria-modal, CSS scroll containment.
     function ensureBlueprintLightbox() {
         let dialog = document.getElementById("nb-bp-lightbox");
         if (dialog) return dialog;
@@ -1341,6 +1431,9 @@
                 <h2 id="nb-bp-lightbox-title" class="nb-bp-lightbox__title">Architecture Blueprint</h2>
                 <div class="nb-bp-lightbox__tabs" hidden></div>
                 <div class="nb-bp-lightbox__controls">
+                    <button type="button" class="nb-bp-lb-btn nb-bp-lb-nav" data-lb-action="prev" aria-label="Previous blueprint" hidden>&larr; Prev</button>
+                    <span class="nb-bp-lb-counter" hidden></span>
+                    <button type="button" class="nb-bp-lb-btn nb-bp-lb-nav" data-lb-action="next" aria-label="Next blueprint" hidden>Next &rarr;</button>
                     <button type="button" class="nb-bp-lb-btn" data-lb-action="zoom-out" aria-label="Zoom out">&minus;</button>
                     <button type="button" class="nb-bp-lb-btn nb-bp-lb-zoom" data-lb-action="zoom-reset" aria-label="Reset zoom">100%</button>
                     <button type="button" class="nb-bp-lb-btn" data-lb-action="zoom-in" aria-label="Zoom in">+</button>
@@ -1361,6 +1454,9 @@
         const imgEl = dialog.querySelector(".nb-bp-lightbox__img");
         const stageEl = dialog.querySelector(".nb-bp-lightbox__stage");
         const zoomLabel = dialog.querySelector(".nb-bp-lb-zoom");
+        const prevBtn = dialog.querySelector('[data-lb-action="prev"]');
+        const nextBtn = dialog.querySelector('[data-lb-action="next"]');
+        const counterEl = dialog.querySelector(".nb-bp-lb-counter");
         const tabsEl = dialog.querySelector(".nb-bp-lightbox__tabs");
         const deepEl = dialog.querySelector(".nb-bp-lb-deep");
         const rawEl = dialog.querySelector(".nb-bp-lb-raw");
@@ -1376,6 +1472,8 @@
         let currentSvgs = [];
         let currentIdx = 0;
         let currentCopyUrl = "";
+        let peerItems = [];
+        let peerIdx = -1;
 
         const applyTransform = () => {
             if (imgEl) {
@@ -1415,7 +1513,17 @@
             resetView();
         };
 
-        dialog.__openBlueprint = (opts) => {
+        const syncPeerNav = () => {
+            const hasPeers = peerItems.length > 1 && peerIdx >= 0;
+            if (prevBtn) prevBtn.hidden = !hasPeers;
+            if (nextBtn) nextBtn.hidden = !hasPeers;
+            if (counterEl) {
+                counterEl.hidden = !hasPeers;
+                if (hasPeers) counterEl.textContent = `${peerIdx + 1} / ${peerItems.length}`;
+            }
+        };
+
+        const renderBlueprintOpts = (opts) => {
             const svgs = Array.isArray(opts.svgs) && opts.svgs.length ? opts.svgs : [];
             if (!svgs.length) return;
             currentSvgs = svgs;
@@ -1448,7 +1556,20 @@
                     tabsEl.hidden = true;
                 }
             }
+            syncPeerNav();
             showSvgAt(0);
+        };
+
+        const stepPeer = (delta) => {
+            if (peerItems.length <= 1 || peerIdx < 0) return;
+            peerIdx = (peerIdx + delta + peerItems.length) % peerItems.length;
+            renderBlueprintOpts(peerItems[peerIdx]);
+        };
+
+        dialog.__openBlueprint = (opts) => {
+            peerItems = Array.isArray(opts.peerItems) ? opts.peerItems : [];
+            peerIdx = typeof opts.peerIndex === "number" ? opts.peerIndex : -1;
+            renderBlueprintOpts(opts);
             if (typeof dialog.showModal === "function") {
                 dialog.showModal();
             } else {
@@ -1456,11 +1577,26 @@
             }
         };
 
+        dialog.addEventListener("keydown", (e) => {
+            if (!dialog.open || peerItems.length <= 1 || scale > 1.02) return;
+            if (e.key === "ArrowLeft") {
+                e.preventDefault();
+                stepPeer(-1);
+            } else if (e.key === "ArrowRight") {
+                e.preventDefault();
+                stepPeer(1);
+            }
+        });
+
         dialog.addEventListener("click", (e) => {
             const btn = e.target && e.target.closest ? e.target.closest("[data-lb-action]") : null;
             if (!btn) return;
             const act = btn.getAttribute("data-lb-action");
-            if (act === "zoom-in") {
+            if (act === "prev") {
+                stepPeer(-1);
+            } else if (act === "next") {
+                stepPeer(1);
+            } else if (act === "zoom-in") {
                 scale = Math.min(4, +(scale + 0.35).toFixed(2));
                 applyTransform();
             } else if (act === "zoom-out") {
@@ -1532,6 +1668,19 @@
         return dialog;
     }
 
+    function readBlueprintCardData(card) {
+        const rawSvgs = (card.getAttribute("data-svgs") || "").split("|").filter(Boolean);
+        const titleEl = card.querySelector(".nb-bp-card__title");
+        const title = card.getAttribute("data-bp-title") || (titleEl ? titleEl.textContent.trim() : "Architecture Blueprint");
+        const deepUrl = card.getAttribute("data-deep-url") || "";
+        return {
+            svgs: rawSvgs,
+            title,
+            deepUrl,
+            copyUrl: deepUrl || rawSvgs[0] || "",
+        };
+    }
+
     function bindBlueprintLightboxOnce() {
         if (window.__nbBpLightboxBound) return;
         window.__nbBpLightboxBound = true;
@@ -1551,13 +1700,22 @@
             let title = "Architecture Blueprint";
             let deepUrl = "";
             let copyUrl = window.location.href;
+            let peerItems = [];
+            let peerIndex = -1;
 
             if (card) {
-                const rawSvgs = (card.getAttribute("data-svgs") || "").split("|").filter(Boolean);
-                if (rawSvgs.length) svgs = rawSvgs;
-                title = card.getAttribute("data-bp-title") || (card.querySelector(".nb-bp-card__title") ? card.querySelector(".nb-bp-card__title").textContent.trim() : title);
-                deepUrl = card.getAttribute("data-deep-url") || "";
-                copyUrl = deepUrl || href;
+                const cd = readBlueprintCardData(card);
+                if (cd.svgs.length) svgs = cd.svgs;
+                title = cd.title;
+                deepUrl = cd.deepUrl;
+                copyUrl = cd.copyUrl || href;
+                const gallery = card.closest(".nb-bp-gallery");
+                if (gallery) {
+                    const visibleCards = Array.from(gallery.querySelectorAll(".nb-bp-card"))
+                        .filter(c => !c.classList.contains("nb-bp-hidden"));
+                    peerIndex = visibleCards.indexOf(card);
+                    peerItems = visibleCards.map(readBlueprintCardData);
+                }
             } else if (showcase) {
                 const found = [];
                 showcase.querySelectorAll("a[href*='.svg'], img[src*='.svg']").forEach(el => {
@@ -1580,7 +1738,7 @@
 
             const dialog = ensureBlueprintLightbox();
             if (dialog && typeof dialog.__openBlueprint === "function") {
-                dialog.__openBlueprint({ svgs, title, deepUrl, copyUrl });
+                dialog.__openBlueprint({ svgs, title, deepUrl, copyUrl, peerItems, peerIndex });
             }
         });
     }

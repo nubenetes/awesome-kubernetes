@@ -199,6 +199,9 @@ class MockElement {
     if (evt.type === "keydown" && evt.bubbles !== false && this.parentElement) {
       this.parentElement.dispatchEvent(evt);
     }
+    if (evt.type === "click" && evt.bubbles !== false && this.parentElement) {
+      this.parentElement.dispatchEvent(evt);
+    }
   }
   click() {
     this.dispatchEvent({ type: "click", target: this });
@@ -721,6 +724,119 @@ console.log(JSON.stringify(result));
         self.assertTrue(res["lbOpened"])
         self.assertEqual(res["lbTabsCount"], 2)
         self.assertEqual(res["lbTitle"], "Azure Sec")
+
+    def test_blueprint_gallery_v2_category_view_empty_and_lightbox_stepping(self):
+        html = """
+        <h1>Visual Architecture Blueprints Gallery</h1>
+        <div class="nb-bp-gallery">
+          <div class="nb-bp-gallery-controls">
+            <input id="nb-bp-search" type="search" />
+            <button type="button" id="nb-bp-search-clear" hidden>&times;</button>
+            <select id="nb-bp-track"><option value="all" selected>All</option></select>
+            <select id="nb-bp-category">
+              <option value="all" selected>All Cats</option>
+              <option value="azure">Azure (2)</option>
+              <option value="aws">AWS (1)</option>
+            </select>
+            <button type="button" class="nb-bp-view-btn" data-bp-view="grid" aria-pressed="true">Grid</button>
+            <button type="button" class="nb-bp-view-btn" data-bp-view="compact" aria-pressed="false">Compact</button>
+            <div class="nb-bp-pill-toolbar" role="toolbar">
+              <button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All</span><span class="v2-pill-count">3</span></button>
+              <button type="button" class="nb-bp-pill" data-bp-filter="Azure" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Azure</span><span class="v2-pill-count">2</span></button>
+              <button type="button" class="nb-bp-pill" data-bp-filter="AWS" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">AWS</span><span class="v2-pill-count">1</span></button>
+            </div>
+            <strong id="nb-bp-visible">3</strong>
+            <button type="button" id="nb-bp-reset" hidden>Reset</button>
+          </div>
+          <div id="nb-bp-empty" hidden>
+            <button type="button" id="nb-bp-empty-reset">Reset all</button>
+          </div>
+          <section class="nb-bp-track-section" data-track-section="1">
+            <h2>Track 1 <span class="nb-bp-track-count">3</span></h2>
+            <article class="nb-bp-card" data-track="1" data-cat="azure" data-tags="Azure" data-svgs="/images/a.svg" data-bp-title="Alpha Azure" data-deep-url="/azure/#alpha" data-search="alpha azure">
+              <a class="nb-bp-card__visual" href="/images/a.svg"><img src="/images/a.svg" alt="Alpha Azure" /></a>
+              <button type="button" class="nb-bp-card__cat-chip" data-bp-cat-jump="azure">Azure</button>
+              <button type="button" class="nb-bp-card__tag" data-bp-tag-jump="AWS">AWS</button>
+              <h3 class="nb-bp-card__title">Alpha Azure</h3>
+            </article>
+            <article class="nb-bp-card" data-track="1" data-cat="azure" data-tags="Azure" data-svgs="/images/b.svg" data-bp-title="Beta Azure" data-deep-url="/azure/#beta" data-search="beta azure">
+              <a class="nb-bp-card__visual" href="/images/b.svg"><img src="/images/b.svg" alt="Beta Azure" /></a>
+              <h3 class="nb-bp-card__title">Beta Azure</h3>
+            </article>
+            <article class="nb-bp-card" data-track="1" data-cat="aws" data-tags="AWS" data-svgs="/images/c.svg" data-bp-title="Gamma AWS" data-deep-url="/aws/#gamma" data-search="gamma aws">
+              <a class="nb-bp-card__visual" href="/images/c.svg"><img src="/images/c.svg" alt="Gamma AWS" /></a>
+              <h3 class="nb-bp-card__title">Gamma AWS</h3>
+            </article>
+          </section>
+        </div>
+        """
+        res = self._run_node_harness(
+            """
+            const { doc, history, content } = createEnv(
+              "https://nubenetes.com/blueprints/",
+              """ + json.dumps(html) + """
+            );
+            const gallery = content.querySelector(".nb-bp-gallery");
+            const catSel = content.querySelector("#nb-bp-category");
+            const searchEl = content.querySelector("#nb-bp-search");
+            const clearEl = content.querySelector("#nb-bp-search-clear");
+            const emptyEl = content.querySelector("#nb-bp-empty");
+
+            // Category hub filter
+            catSel.value = "azure";
+            catSel.dispatchEvent({ type: "change" });
+            const catVisible = content.querySelector("#nb-bp-visible").textContent;
+            const catUrl = history.lastUrl;
+
+            // Clicking active category chip toggles back to all
+            content.querySelector(".nb-bp-card__cat-chip").click();
+            const toggledCatVisible = content.querySelector("#nb-bp-visible").textContent;
+
+            // Card tag chip toggles AWS pill filter
+            content.querySelector(".nb-bp-card__tag").click();
+            const tagVisible = content.querySelector("#nb-bp-visible").textContent;
+
+            // Reset & compact view toggle
+            content.querySelector("#nb-bp-reset").click();
+            content.querySelector('.nb-bp-view-btn[data-bp-view="compact"]').click();
+            const isCompact = gallery.classList.contains("nb-bp-gallery--compact");
+            const compactUrl = history.lastUrl;
+
+            // Zero-results empty state + reset
+            searchEl.value = "zzznomatch";
+            searchEl.dispatchEvent({ type: "input" });
+            const emptyShown = emptyEl.hidden === false;
+            const clearShown = clearEl.hidden === false;
+            content.querySelector("#nb-bp-empty-reset").click();
+            const restoredVisible = content.querySelector("#nb-bp-visible").textContent;
+
+            // Lightbox Prev / Next stepping across visible cards
+            doc.dispatchEvent({ type: "click", button: 0, target: content.querySelector(".nb-bp-card__visual") });
+            const lb = doc.getElementById("nb-bp-lightbox");
+            const firstCounter = lb.querySelector(".nb-bp-lb-counter").textContent;
+            lb.querySelector('[data-lb-action="next"]').click();
+            const secondTitle = lb.querySelector("#nb-bp-lightbox-title").textContent;
+            const secondCounter = lb.querySelector(".nb-bp-lb-counter").textContent;
+
+            return {
+              catVisible, catUrl, toggledCatVisible, tagVisible,
+              isCompact, compactUrl, emptyShown, clearShown, restoredVisible,
+              firstCounter, secondTitle, secondCounter
+            };
+            """
+        )
+        self.assertEqual(res["catVisible"], "2")
+        self.assertIn("cat=azure", res["catUrl"])
+        self.assertEqual(res["toggledCatVisible"], "3")
+        self.assertEqual(res["tagVisible"], "1")
+        self.assertTrue(res["isCompact"])
+        self.assertIn("view=compact", res["compactUrl"])
+        self.assertTrue(res["emptyShown"])
+        self.assertTrue(res["clearShown"])
+        self.assertEqual(res["restoredVisible"], "3")
+        self.assertEqual(res["firstCounter"], "1 / 3")
+        self.assertEqual(res["secondTitle"], "Beta Azure")
+        self.assertEqual(res["secondCounter"], "2 / 3")
 
     def test_video_provenance_facets_playlist_hash_vidhub_and_theatre_modal(self):
         # 1. Deterministic 3-tier provenance filtering + #playlist- hash expansion
