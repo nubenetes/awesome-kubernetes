@@ -1089,6 +1089,71 @@
             if (allPill) syncPillStates();
             filterContainer.scrollIntoView({ behavior: "smooth", block: "nearest" });
         };
+
+        // Allow .v2-cat-intel stat chips and jump link to filter/scroll and optionally focus search.
+        filterContainer.__applyIntelAction = function (filterKey, shouldFocusSearch) {
+            if (filterKey === "all") {
+                activeFilters.clear();
+                searchInput.value = "";
+                searchText = "";
+                searchClear.hidden = true;
+                syncPillStates();
+                updateFilters();
+            } else if (filterKey) {
+                const normalizedKey = urlKeyAliases.get(filterKey) || filterKey;
+                const matchingPill = pills.find(p => p.getAttribute("data-filter") === normalizedKey);
+                activeFilters.clear();
+                searchInput.value = "";
+                searchText = "";
+                searchClear.hidden = true;
+                if (matchingPill && normalizedKey !== "all") {
+                    activeFilters.add(normalizedKey);
+                    if (matchingPill.getAttribute("data-tier") === "secondary") {
+                        syncMoreDrawer(true);
+                    }
+                }
+                syncPillStates();
+                updateFilters();
+            }
+            if (typeof filterContainer.scrollIntoView === "function") {
+                filterContainer.scrollIntoView({ behavior: "smooth", block: "start" });
+            }
+            if (shouldFocusSearch && searchInput) {
+                try {
+                    searchInput.focus({ preventScroll: true });
+                } catch (_) {
+                    searchInput.focus();
+                }
+            }
+        };
+    }
+
+    // Route Category Intelligence Bar chips (Curated / Fresh / CNCF / Filter Links) cleanly
+    // through initFilterWidget so clicking "Filter N Links ↓" focuses search immediately.
+    function bindCatIntelActionsOnce() {
+        if (window.__v2CatIntelBound) return;
+        window.__v2CatIntelBound = true;
+
+        document.addEventListener("click", function (e) {
+            if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+            const target = e.target && e.target.closest ? e.target : null;
+            if (!target) return;
+            const actionLink = target.closest("a[data-intel-filter], a.v2-intel-chip--jump");
+            if (!actionLink || !actionLink.closest(".v2-cat-intel")) return;
+            const filterContainer = document.querySelector(".v2-filter-container");
+            if (!filterContainer || typeof filterContainer.__applyIntelAction !== "function") return;
+            e.preventDefault();
+            const isJump = actionLink.classList.contains("v2-intel-chip--jump");
+            const filterKey = isJump ? null : actionLink.getAttribute("data-intel-filter");
+            filterContainer.__applyIntelAction(filterKey, isJump);
+            try {
+                const url = new URL(window.location.href);
+                url.hash = "curated-resources";
+                window.history.replaceState(null, "", url.pathname + url.search + url.hash);
+            } catch (_) {
+                // Ignore sandboxed history restrictions.
+            }
+        });
     }
 
     // Make tag badges anywhere in the content act as filter triggers.
@@ -2647,9 +2712,7 @@
                 <div class="nb-yt-theatre__controls">
                     <a class="nb-bp-lb-btn nb-yt-theatre__hub" href="#" hidden>📂 Video Hub</a>
                     <a class="nb-bp-lb-btn nb-yt-theatre__ext" href="#" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
-                    <form method="dialog" class="nb-bp-lb-close-form">
-                        <button type="submit" class="nb-bp-lb-btn nb-yt-theatre__close" autofocus aria-label="Close video player">&times;</button>
-                    </form>
+                    <button type="button" class="nb-bp-lb-btn nb-yt-theatre__close" aria-label="Close video player">&times;</button>
                 </div>
             </div>
             <div class="nb-yt-theatre__stage"></div>
@@ -2659,11 +2722,22 @@
         const titleEl = dialog.querySelector("#nb-yt-theatre-title");
         const hubEl = dialog.querySelector(".nb-yt-theatre__hub");
         const extEl = dialog.querySelector(".nb-yt-theatre__ext");
+        const closeBtn = dialog.querySelector(".nb-yt-theatre__close");
         const stageEl = dialog.querySelector(".nb-yt-theatre__stage");
+        let openedAt = 0;
 
         dialog.addEventListener("close", () => {
             if (stageEl) stageEl.replaceChildren();
         });
+
+        if (closeBtn) {
+            closeBtn.addEventListener("click", () => {
+                // Guard against synthetic Enter key click bounce immediately after showModal().
+                if (Date.now() - openedAt < 120) return;
+                if (typeof dialog.close === "function") dialog.close();
+                else dialog.open = false;
+            });
+        }
 
         if (hubEl) {
             hubEl.addEventListener("click", () => {
@@ -2673,6 +2747,7 @@
 
         dialog.__openVideo = (opts) => {
             if (!opts || !opts.embedUrl) return;
+            openedAt = Date.now();
             const normUrl = String(opts.embedUrl).replace("https://www.youtube.com/embed/", "https://www.youtube-nocookie.com/embed/");
             const sep = normUrl.includes("?") ? "&" : "?";
             const src = normUrl.includes("autoplay=") ? normUrl : `${normUrl}${sep}autoplay=1&rel=0`;
@@ -2701,6 +2776,13 @@
                 dialog.showModal();
             } else {
                 dialog.open = true;
+            }
+            if (closeBtn) {
+                setTimeout(() => {
+                    if (dialog.open && typeof closeBtn.focus === "function") {
+                        closeBtn.focus();
+                    }
+                }, 0);
             }
         };
 
@@ -2790,7 +2872,8 @@
             }
 
             // 4. Category Intelligence Bar companion playlist links
-            const intelLink = target.closest(".v2-cat-intel__media a");
+            const _aLink = target.closest("a");
+            const intelLink = (_aLink && _aLink.closest(".v2-cat-intel__media")) ? _aLink : null;
             if (intelLink) {
                 const href = intelLink.getAttribute("href") || "";
                 const lm = href.includes("youtube.com/playlist") ? href.match(/[?&]list=([^&#]+)/) : null;
@@ -2848,6 +2931,7 @@
     }
 
     bindTagClicksOnce();
+    bindCatIntelActionsOnce();
     bindVideoHashOnce();
     bindSlashShortcutOnce();
     bindBlueprintLightboxOnce();

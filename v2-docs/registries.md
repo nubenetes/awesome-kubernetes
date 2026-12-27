@@ -13,7 +13,7 @@ description: "Top Registries resources for 2026, AI-ranked: GitHub: Nexus-CLI, H
 # Docker Registries. Quay, Nexus, JFrog Artifactory, Harbor and more
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Engineering Pipeline</span><span class="v2-intel-chip"><strong>42</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>11</strong> Fresh (2025–2026)</span><span class="v2-intel-chip v2-intel-chip--cncf"><strong>1</strong> CNCF</span><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 42 Links ↓</a><a class="v2-intel-v1" href="/v1/registries/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Engineering%20Pipeline" title="Explore all Engineering Pipeline categories">Engineering Pipeline</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>42</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>11</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>1</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 42 Links ↓</a><a class="v2-intel-v1" href="/v1/registries/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 

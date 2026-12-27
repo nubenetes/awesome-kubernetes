@@ -13,7 +13,7 @@ description: "Curated, AI-ranked Cloud Asset Inventory resources for the 2026 Cl
 # Cloud Asset Inventory
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Cloud Providers (Hyperscalers)</span><span class="v2-intel-chip"><strong>11</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>6</strong> Fresh (2025–2026)</span><a class="v2-intel-v1" href="/v1/cloud-asset-inventory/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Cloud%20Providers%20%28Hyperscalers%29" title="Explore all Cloud Providers (Hyperscalers) categories">Cloud Providers (Hyperscalers)</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>11</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>6</strong> Fresh (2025–2026)</a><a class="v2-intel-v1" href="/v1/cloud-asset-inventory/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 ## High-Value Spotlight: Microsoft Azure Resource Inventory (ARI)

@@ -13,7 +13,7 @@ description: "Top Scaffolding resources for 2026, AI-ranked: Skaffold, Google Cl
 # Scaffolding Tools
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Platform &amp; Site Reliability</span><span class="v2-intel-chip"><strong>9</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>4</strong> Fresh (2025–2026)</span><a class="v2-intel-v1" href="/v1/scaffolding/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Platform%20%26%20Site%20Reliability" title="Explore all Platform &amp; Site Reliability categories">Platform &amp; Site Reliability</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>9</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>4</strong> Fresh (2025–2026)</a><a class="v2-intel-v1" href="/v1/scaffolding/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 <div id="curated-resources" class="v2-resources-start"></div>

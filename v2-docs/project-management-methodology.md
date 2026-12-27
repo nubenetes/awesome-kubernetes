@@ -15,7 +15,7 @@ search:
 # Project Management
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Platform &amp; Site Reliability</span><span class="v2-intel-chip"><strong>91</strong> Curated</span><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-post-scrum-methodologies-and-role-evolution-for-ai-agent-teams">📐 2 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 91 Links ↓</a><a class="v2-intel-v1" href="/v1/project-management-methodology/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Platform%20%26%20Site%20Reliability" title="Explore all Platform &amp; Site Reliability categories">Platform &amp; Site Reliability</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>91</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-post-scrum-methodologies-and-role-evolution-for-ai-agent-teams">📐 2 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 91 Links ↓</a><a class="v2-intel-v1" href="/v1/project-management-methodology/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="https://www.youtube.com/playlist?list=PLdo13p7J73n4">AI Software Factories (25-Part)</a> · <a href="https://www.youtube.com/playlist?list=PLY9afYE9hx70">Employer of Record (EOR) &amp; Global Teams</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 

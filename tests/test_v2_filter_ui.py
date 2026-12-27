@@ -1238,6 +1238,82 @@ console.log(JSON.stringify(result));
         self.assertTrue(v2_res["vendorAdmoHidden"])
         self.assertIn("filter=nubenetes", v2_res["url"])
 
+    def test_cat_intel_chips_and_theatre_modal_close_guard(self):
+        cat_intel_html = """
+        <h1>Jenkins and CloudBees</h1>
+        <div class="v2-cat-intel">
+          <div class="v2-cat-intel__stats">
+            <a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Engineering%20Pipeline">Engineering Pipeline</a>
+            <a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>3</strong> Curated</a>
+            <a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>1</strong> Fresh</a>
+            <a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>1</strong> CNCF</a>
+            <a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 3 Links ↓</a>
+            <a class="v2-intel-v1" href="/v1/jenkins/" target="_blank" rel="noopener">📚 V1 Archive ↗</a>
+          </div>
+          <div class="v2-cat-intel__media">
+            <a href="https://www.youtube.com/playlist?list=PLPVp_aWNumcM">GitOps CI/CD</a>
+          </div>
+        </div>
+        <div id="curated-resources" class="v2-resources-start"></div>
+        <h2>Tools</h2>
+        <ul>
+          <li><strong>(2026)</strong> <a href="https://example.com/fresh-tool">Fresh Tool</a> <span class="md-tag">[DE FACTO STANDARD]</span></li>
+          <li><strong>(2022)</strong> <a href="https://example.com/cncf-tool">CNCF Tool</a> <span class="md-tag">[CNCF GRADUATED]</span></li>
+          <li><strong>(2021)</strong> <a href="https://example.com/old-tool">Old Tool</a> <span class="md-tag">[LEGACY]</span></li>
+        </ul>
+        """
+        res = self._run_node_harness(
+            """
+            const { doc, content } = createEnv(
+              "https://nubenetes.com/jenkins/",
+              """ + json.dumps(cat_intel_html) + """
+            );
+            // 1. Clicking Fresh chip activates FRESH facet
+            const freshChip = content.querySelector('[data-intel-filter="FRESH"]');
+            doc.dispatchEvent({ type: "click", button: 0, target: freshChip });
+            const freshVis = content.querySelectorAll("li").filter(li => !li.classList.contains("v2-filtered-hidden")).map(li => li.querySelector("a").textContent);
+
+            // 2. Clicking CNCF chip activates CNCF facet (secondary drawer)
+            const cncfChip = content.querySelector('[data-intel-filter="CNCF"]');
+            doc.dispatchEvent({ type: "click", button: 0, target: cncfChip });
+            const cncfVis = content.querySelectorAll("li").filter(li => !li.classList.contains("v2-filtered-hidden")).map(li => li.querySelector("a").textContent);
+
+            // 3. Clicking Curated chip resets filters to all 3
+            const allChip = content.querySelector('[data-intel-filter="all"]');
+            doc.dispatchEvent({ type: "click", button: 0, target: allChip });
+            const allVisCount = content.querySelectorAll("li").filter(li => !li.classList.contains("v2-filtered-hidden")).length;
+
+            // 4. Clicking Filter jump link focuses #v2-search-input
+            const jumpChip = content.querySelector(".v2-intel-chip--jump");
+            doc.dispatchEvent({ type: "click", button: 0, target: jumpChip });
+            const searchFocused = doc.activeElement && doc.activeElement.id === "v2-search-input";
+
+            // 5. Companion playlist link opens #nb-yt-theatre with type="button" close (no autofocus submit race)
+            const ytLink = content.querySelector(".v2-cat-intel__media a");
+            doc.dispatchEvent({ type: "click", button: 0, target: ytLink });
+            const dlg = doc.getElementById("nb-yt-theatre");
+            const closeBtn = dlg ? dlg.querySelector(".nb-yt-theatre__close") : null;
+            const closeType = closeBtn ? closeBtn.getAttribute("type") : null;
+            const hasAutofocus = closeBtn ? closeBtn.getAttribute("autofocus") !== null : true;
+            // Immediate synthetic bounce click (<120ms) must NOT close the dialog
+            if (closeBtn) closeBtn.click();
+            const stayedOpenAfterBounce = Boolean(dlg && dlg.open);
+            // Explicit close() tears down the iframe cleanly
+            if (dlg) dlg.close();
+            const iframeAfterClose = Boolean(dlg && dlg.querySelector("iframe"));
+
+            return { freshVis, cncfVis, allVisCount, searchFocused, closeType, hasAutofocus, stayedOpenAfterBounce, iframeAfterClose };
+            """
+        )
+        self.assertEqual(res["freshVis"], ["Fresh Tool"])
+        self.assertEqual(res["cncfVis"], ["CNCF Tool"])
+        self.assertEqual(res["allVisCount"], 3)
+        self.assertTrue(res["searchFocused"])
+        self.assertEqual(res["closeType"], "button")
+        self.assertFalse(res["hasAutofocus"])
+        self.assertTrue(res["stayedOpenAfterBounce"])
+        self.assertFalse(res["iframeAfterClose"])
+
     def test_css_and_js_compatibility_guards(self):
         css = ELITE_CSS.read_text(encoding="utf-8")
         for token in (

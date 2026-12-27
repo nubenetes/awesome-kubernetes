@@ -13,7 +13,7 @@ description: "Curated, AI-ranked Kubernetes Big Data resources for the 2026 Clou
 # Big Data and Kubernetes Big Data
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">The Container Stack</span><span class="v2-intel-chip"><strong>11</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>1</strong> Fresh (2025–2026)</span><a class="v2-intel-v1" href="/v1/kubernetes-bigdata/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=The%20Container%20Stack" title="Explore all The Container Stack categories">The Container Stack</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>11</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>1</strong> Fresh (2025–2026)</a><a class="v2-intel-v1" href="/v1/kubernetes-bigdata/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 <div id="curated-resources" class="v2-resources-start"></div>

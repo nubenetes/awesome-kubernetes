@@ -7,7 +7,7 @@ import math
 import hashlib
 import asyncio
 import yaml
-from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
+from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode, quote
 try:
     from yaml import CSafeLoader as Loader
 except ImportError:
@@ -1587,6 +1587,12 @@ class V2VisionEngine:
     def _clean_display_url(url: str) -> str:
         """Strip residual RSS/social tracking query params for rendered display links only."""
         raw = (url or "").strip()
+        # Normalize known stale V1 anchor fragments to their canonical V2 section IDs.
+        stale_fragments = {
+            "https://nubenetes.com/aws-monitoring/#aws-managed-services-for-prometheus-and-grafana": "https://nubenetes.com/aws-monitoring/#managed-services",
+        }
+        if raw in stale_fragments:
+            raw = stale_fragments[raw]
         if not raw or "?" not in raw:
             return raw
         try:
@@ -5929,21 +5935,28 @@ class V2VisionEngine:
             if _hub_slug in self.subpage_hubs or _page_bps or _total_page_count >= 100:
                 _search_boost_yaml = "search:\n  boost: 2\n"
 
-            # Build compact Category Intelligence Bar (replaces two generic boilerplate admonitions)
+            # Build compact Category Intelligence Bar (every stat chip is an actionable link)
+            _dim_href = f"/topic-map/?dim={quote(info['dim'])}"
             _intel_chips = [
-                f'<span class="v2-intel-chip v2-intel-chip--dim">{html.escape(info["dim"])}</span>',
-                f'<span class="v2-intel-chip"><strong>{_total_page_count}</strong> Curated</span>',
+                f'<a class="v2-intel-chip v2-intel-chip--dim" href="{html.escape(_dim_href, quote=True)}" title="Explore all {html.escape(info["dim"], quote=True)} categories">{html.escape(info["dim"])}</a>',
             ]
+            if _total_page_count > 0:
+                _intel_chips.append(
+                    f'<a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>{_total_page_count}</strong> Curated</a>'
+                )
+            else:
+                _intel_chips.append(f'<span class="v2-intel-chip"><strong>0</strong> Curated</span>')
             if _fresh_page_count > 0:
-                _intel_chips.append(f'<span class="v2-intel-chip v2-intel-chip--fresh"><strong>{_fresh_page_count}</strong> Fresh (2025–2026)</span>')
+                _intel_chips.append(
+                    f'<a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>{_fresh_page_count}</strong> Fresh (2025–2026)</a>'
+                )
             if _cncf_page_count > 0:
-                _intel_chips.append(f'<span class="v2-intel-chip v2-intel-chip--cncf"><strong>{_cncf_page_count}</strong> CNCF</span>')
+                _intel_chips.append(
+                    f'<a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>{_cncf_page_count}</strong> CNCF</a>'
+                )
             if _page_bps:
-                _first_bp_url = str(_page_bps[0].get("deep_dive_url") or "")
-                _bp_frag = _first_bp_url.partition("#")[2]
-                _bp_href = f"#{_bp_frag}" if _bp_frag else "#top"
                 _bp_word = "Blueprint" if len(_page_bps) == 1 else "Blueprints"
-                _intel_chips.append(f'<a class="v2-intel-chip v2-intel-chip--bp" href="{html.escape(_bp_href, quote=True)}">📐 {len(_page_bps)} {_bp_word} ↓</a>')
+                _intel_chips.append(f'<a class="v2-intel-chip v2-intel-chip--bp" href="{{{{__BP_FIRST_ANCHOR__}}}}">📐 {len(_page_bps)} {_bp_word} ↓</a>')
             if (_page_bps or _total_page_count >= 20) and _total_page_count > 0:
                 _intel_chips.append(f'<a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter {_total_page_count} Links ↓</a>')
 
@@ -5964,7 +5977,7 @@ class V2VisionEngine:
                 f'<div class="v2-cat-intel" markdown="0">\n'
                 f'<div class="v2-cat-intel__stats">'
                 f'{"".join(_intel_chips)}'
-                f'<a class="v2-intel-v1" href="{html.escape(v1_link, quote=True)}">📚 V1 Archive ↗</a>'
+                f'<a class="v2-intel-v1" href="{html.escape(v1_link, quote=True)}" target="_blank" rel="noopener">📚 V1 Archive ↗</a>'
                 f'</div>'
                 f'{_media_row_html}\n'
                 f'</div>\n\n'
@@ -6705,6 +6718,42 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
                     md += f"🔗 **See Also:** {' | '.join(cross)}\n\n"
             
             md = deduplicate_markdown_headings(md)
+
+            if "{{__BP_FIRST_ANCHOR__}}" in md:
+                from markdown.extensions.toc import slugify as _md_slugify
+                _body_for_ids = md.split("\n---\n", 1)[1] if md.startswith("---\n") and "\n---\n" in md else md
+                _in_fence = False
+                _heading_ids = []
+                for _ln in _body_for_ids.splitlines():
+                    _st = _ln.strip()
+                    if _st.startswith("```") or _st.startswith("~~~"):
+                        _in_fence = not _in_fence
+                        continue
+                    if _in_fence:
+                        continue
+                    _hm = re.match(r"^(#{2,3})\s+(.+?)\s*$", _ln)
+                    if not _hm:
+                        continue
+                    _htxt = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", _hm.group(2))
+                    _htxt = re.sub(r"[`*_~]", "", _htxt).strip()
+                    _slug = _md_slugify(_htxt, "-")
+                    if _slug:
+                        _heading_ids.append(_slug)
+                _id_set = set(_heading_ids)
+                _resolved_bp_href = ""
+                for _bp in _page_bps:
+                    _frag = str(_bp.get("deep_dive_url") or "").partition("#")[2]
+                    if _frag and _frag in _id_set:
+                        _resolved_bp_href = f"#{_frag}"
+                        break
+                if not _resolved_bp_href:
+                    for _hid in _heading_ids:
+                        if _hid not in ("essential-picks", "curated-resources"):
+                            _resolved_bp_href = f"#{_hid}"
+                            break
+                if not _resolved_bp_href:
+                    _resolved_bp_href = "#curated-resources"
+                md = md.replace("{{__BP_FIRST_ANCHOR__}}", html.escape(_resolved_bp_href, quote=True))
 
             # Smart Write: Only update disk if content changed
             target_path = os.path.join(V2_DIR, f_name)
