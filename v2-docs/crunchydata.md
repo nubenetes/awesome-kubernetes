@@ -13,7 +13,7 @@ description: "Top Crunchy Data resources for 2026, AI-ranked: crunchy-pgadmin4, 
 # Crunchy Data PostgreSQL Operator
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Data &amp; Advanced Analytics</span><span class="v2-intel-chip"><strong>62</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>5</strong> Fresh (2025–2026)</span><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 62 Links ↓</a><a class="v2-intel-v1" href="/v1/crunchydata/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Data%20%26%20Advanced%20Analytics" title="Explore all Data &amp; Advanced Analytics categories">Data &amp; Advanced Analytics</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>62</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>5</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 62 Links ↓</a><a class="v2-intel-v1" href="/v1/crunchydata/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 <div id="curated-resources" class="v2-resources-start"></div>

@@ -15,7 +15,7 @@ search:
 # AI Engineering: 2026 Skill Stack, Market Analysis and Career Roadmap
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">AI</span><span class="v2-intel-chip"><strong>10</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>10</strong> Fresh (2025–2026)</span><a class="v2-intel-chip v2-intel-chip--bp" href="#top">📐 3 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 10 Links ↓</a><a class="v2-intel-v1" href="/v1/ai-engineering/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=AI" title="Explore all AI categories">AI</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>10</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>10</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-software-engineer-vs-ai-engineer-deterministic-code-vs-probabilistic-systems">📐 3 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 10 Links ↓</a><a class="v2-intel-v1" href="/v1/ai-engineering/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="https://www.youtube.com/playlist?list=PLaeTtfcGN1dw">The 48-Concept AI Atlas (27-Part)</a> · <a href="https://www.youtube.com/playlist?list=PLdo13p7J73n4">AI Software Factories (25-Part)</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 

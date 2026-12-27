@@ -13,7 +13,7 @@ description: "Top IBM Cloud resources for 2026, AI-ranked: IBM Cloud, Download W
 # IBM
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Cloud Providers (Hyperscalers)</span><span class="v2-intel-chip"><strong>15</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>4</strong> Fresh (2025–2026)</span><a class="v2-intel-v1" href="/v1/ibm_cloud/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Cloud%20Providers%20%28Hyperscalers%29" title="Explore all Cloud Providers (Hyperscalers) categories">Cloud Providers (Hyperscalers)</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>15</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>4</strong> Fresh (2025–2026)</a><a class="v2-intel-v1" href="/v1/ibm_cloud/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 ## Architectural Blueprint: IBM Cloud Landing Zones (Core vs. Platform)

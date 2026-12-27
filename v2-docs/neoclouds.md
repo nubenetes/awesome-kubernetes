@@ -15,7 +15,7 @@ search:
 # Neoclouds Overview, Sovereign Overlap and Global GPU AI Clouds
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Neoclouds &amp; GPU AI Clouds</span><span class="v2-intel-chip"><strong>24</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>24</strong> Fresh (2025–2026)</span><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 24 Links ↓</a><a class="v2-intel-v1" href="/v1/neoclouds/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Neoclouds%20%26%20GPU%20AI%20Clouds" title="Explore all Neoclouds &amp; GPU AI Clouds categories">Neoclouds &amp; GPU AI Clouds</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>24</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>24</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 24 Links ↓</a><a class="v2-intel-v1" href="/v1/neoclouds/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 !!! abstract "Deep-Dive Topic Pages"

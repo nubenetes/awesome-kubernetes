@@ -1166,6 +1166,113 @@ class TestPipelineInvariants(unittest.TestCase):
         for slug in slugs:
             self.assertIn(f"'{slug}'", curator_txt)
 
+    def test_quicknav_closed_popovers_hidden_and_all_v2_internal_anchors_valid(self):
+        import glob
+        import markdown
+        import material.extensions.emoji
+
+        css = open(os.path.join(REPO_ROOT, "docs/static/v2_elite.css"), encoding="utf-8").read()
+        self.assertIn(".nb-quicknav__menu:not(:popover-open)", css)
+        self.assertIn("display: none !important;", css)
+        self.assertIn(".nb-quicknav__menu--cols:popover-open", css)
+        base_menu_m = re.search(r"\.nb-quicknav__menu\s*\{([^}]*)\}", css)
+        self.assertIsNotNone(base_menu_m)
+        self.assertNotIn("display: flex", base_menu_m.group(1))
+        cols_menu_m = re.search(r"\.nb-quicknav__menu--cols\s*\{([^}]*)\}", css)
+        self.assertIsNotNone(cols_menu_m)
+        self.assertNotIn("display: grid", cols_menu_m.group(1))
+
+        cache = {}
+        def render_ids(rel):
+            if rel in cache:
+                return cache[rel]
+            full = os.path.join(REPO_ROOT, "v2-docs", rel)
+            if not os.path.exists(full):
+                cache[rel] = None
+                return None
+            txt = open(full, encoding="utf-8").read()
+            if txt.startswith("---\n"):
+                parts = txt.split("\n---\n", 1)
+                if len(parts) == 2:
+                    txt = parts[1]
+            md_inst = markdown.Markdown(
+                extensions=[
+                    "admonition", "pymdownx.details", "pymdownx.superfences",
+                    "pymdownx.emoji", "attr_list", "md_in_html", "toc",
+                    "pymdownx.tabbed", "pymdownx.mark", "tables",
+                ],
+                extension_configs={
+                    "pymdownx.emoji": {
+                        "emoji_index": material.extensions.emoji.twemoji,
+                        "emoji_generator": material.extensions.emoji.to_svg,
+                    },
+                    "toc": {"permalink": True},
+                },
+            )
+            html_out = md_inst.convert(txt)
+            ids = set(re.findall(r'\bid=["\']([^"\']+)["\']', html_out))
+            ids.update(re.findall(r'\bid=["\']([^"\']+)["\']', txt))
+            cache[rel] = ids
+            return ids
+
+        asset_exts = (".svg", ".png", ".webp", ".jpg", ".jpeg", ".gif", ".ico", ".pdf", ".json", ".txt", ".xml", ".css", ".js", ".woff2")
+        broken = []
+        v2_root = os.path.join(REPO_ROOT, "v2-docs")
+        for path in sorted(glob.glob(os.path.join(v2_root, "**/*.md"), recursive=True)):
+            rel = os.path.relpath(path, v2_root)
+            txt = open(path, encoding="utf-8").read()
+            self.assertNotIn("{{__BP_FIRST_ANCHOR__}}", txt, f"Unresolved blueprint placeholder in {rel}")
+            hrefs = re.findall(r'href=["\']([^"\']+)["\']', txt)
+            md_links = re.findall(r'(?<!!)\[[^\]]+\]\(([^)\s]+)\)', txt)
+            for raw in hrefs + md_links:
+                u = raw.strip()
+                if not u or u.startswith(("mailto:", "javascript:", "tel:")):
+                    continue
+                if u.startswith(("http://", "https://")):
+                    if u.startswith("https://nubenetes.com"):
+                        u = u[len("https://nubenetes.com"):] or "/"
+                    else:
+                        continue
+                path_no_q = u.partition("#")[0].partition("?")[0]
+                if path_no_q.lower().endswith(asset_exts) or u.startswith(("/api/", "/images/", "images/")):
+                    continue
+                if u.startswith("/v1/"):
+                    v1_sub = path_no_q[len("/v1/"):].strip("/")
+                    v1_cands = ["docs/index.md"] if not v1_sub else [f"docs/{v1_sub}.md", f"docs/{v1_sub}/index.md"]
+                    if not any(os.path.exists(os.path.join(REPO_ROOT, c)) for c in v1_cands):
+                        broken.append((rel, raw, "MISSING_V1_PAGE"))
+                    continue
+                if u.startswith("#"):
+                    frag = u[1:]
+                    if not frag:
+                        continue
+                    ids = render_ids(rel)
+                    if ids is not None and frag not in ids:
+                        broken.append((rel, raw, "MISSING_SAME_PAGE_ANCHOR"))
+                    continue
+                _, _, frag = u.partition("#")
+                if not path_no_q:
+                    if frag:
+                        ids = render_ids(rel)
+                        if ids is not None and frag not in ids:
+                            broken.append((rel, raw, "MISSING_QUERY_ANCHOR"))
+                    continue
+                if path_no_q.startswith("/"):
+                    clean_p = path_no_q.strip("/")
+                    cands = ["index.md"] if not clean_p else [f"{clean_p}.md", os.path.join(clean_p, "index.md")]
+                else:
+                    norm_p = os.path.normpath(os.path.join(os.path.dirname(rel), path_no_q))
+                    cands = [norm_p] if norm_p.endswith(".md") else [f"{norm_p}.md", os.path.join(norm_p, "index.md")]
+                target_rel = next((c for c in cands if os.path.exists(os.path.join(v2_root, c))), None)
+                if not target_rel:
+                    broken.append((rel, raw, f"MISSING_V2_PAGE cands={cands}"))
+                elif frag:
+                    t_ids = render_ids(target_rel)
+                    if t_ids is not None and frag not in t_ids:
+                        broken.append((rel, raw, f"MISSING_ANCHOR_IN_{target_rel}"))
+
+        self.assertEqual(broken, [], f"Broken V2 internal links/anchors: {broken}")
+
 
 if __name__ == "__main__":
     unittest.main()

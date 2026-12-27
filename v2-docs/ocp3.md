@@ -13,7 +13,7 @@ description: "Top OCP 3 resources for 2026, AI-ranked: Gradle Cheat Sheets, **Ku
 # OCP 3
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">The Container Stack</span><span class="v2-intel-chip"><strong>30</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>2</strong> Fresh (2025–2026)</span><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 30 Links ↓</a><a class="v2-intel-v1" href="/v1/ocp3/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=The%20Container%20Stack" title="Explore all The Container Stack categories">The Container Stack</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>30</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>2</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 30 Links ↓</a><a class="v2-intel-v1" href="/v1/ocp3/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 

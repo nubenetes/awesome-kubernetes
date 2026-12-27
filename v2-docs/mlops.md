@@ -15,7 +15,7 @@ search:
 # Machine Learning Ops (MLOps) and Data Science
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">AI</span><span class="v2-intel-chip"><strong>153</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>81</strong> Fresh (2025–2026)</span><span class="v2-intel-chip v2-intel-chip--cncf"><strong>1</strong> CNCF</span><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-agentic-mlops-with-kubeflow-mcp-server-v02">📐 2 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 153 Links ↓</a><a class="v2-intel-v1" href="/v1/mlops/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=AI" title="Explore all AI categories">AI</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>153</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>81</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>1</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-agentic-mlops-with-kubeflow-mcp-server-v02">📐 2 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 153 Links ↓</a><a class="v2-intel-v1" href="/v1/mlops/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 !!! abstract "Deep-Dive Topic Pages"

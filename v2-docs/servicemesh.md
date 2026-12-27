@@ -13,7 +13,7 @@ description: "Top Service Mesh resources for 2026, AI-ranked: Linkerd, Kubernete
 # Service Mesh
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Networking &amp; Service Mesh</span><span class="v2-intel-chip"><strong>69</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>11</strong> Fresh (2025–2026)</span><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 69 Links ↓</a><a class="v2-intel-v1" href="/v1/servicemesh/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Networking%20%26%20Service%20Mesh" title="Explore all Networking &amp; Service Mesh categories">Networking &amp; Service Mesh</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>69</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>11</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 69 Links ↓</a><a class="v2-intel-v1" href="/v1/servicemesh/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="https://www.youtube.com/playlist?list=PLWGYAgXdQh44">Istio Ambient Mesh &amp; Gateway API</a> · <a href="https://www.youtube.com/playlist?list=PLI0K_-6LrXgM">Service Mesh vs Kernel eBPF (OBI)</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 

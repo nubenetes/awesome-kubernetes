@@ -13,7 +13,7 @@ description: "Curated, AI-ranked Embedded Servlet Containers resources for the 2
 # Embedded Servlet Containers in SpringBoot: Jetty, Tomcat, Undertow and more
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Developer Ecosystem</span><span class="v2-intel-chip"><strong>2</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>2</strong> Fresh (2025–2026)</span><a class="v2-intel-v1" href="/v1/embedded-servlet-containers/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Developer%20Ecosystem" title="Explore all Developer Ecosystem categories">Developer Ecosystem</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>2</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>2</strong> Fresh (2025–2026)</a><a class="v2-intel-v1" href="/v1/embedded-servlet-containers/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 <div id="curated-resources" class="v2-resources-start"></div>

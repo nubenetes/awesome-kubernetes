@@ -13,7 +13,7 @@ description: "Top Cloud Architecture Diagrams resources for 2026, AI-ranked: Pla
 # Cloud Architecture Diagram Tools
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Architectural Foundations</span><span class="v2-intel-chip"><strong>46</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>22</strong> Fresh (2025–2026)</span><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 46 Links ↓</a><a class="v2-intel-v1" href="/v1/cloud-arch-diagrams/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Architectural%20Foundations" title="Explore all Architectural Foundations categories">Architectural Foundations</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>46</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>22</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 46 Links ↓</a><a class="v2-intel-v1" href="/v1/cloud-arch-diagrams/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 

@@ -13,7 +13,7 @@ description: "Top DevOps Tools resources for 2026, AI-ranked: ASDF, Awesome Sysa
 # DevOps Tools aka Toolchain
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Platform &amp; Site Reliability</span><span class="v2-intel-chip"><strong>37</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>22</strong> Fresh (2025–2026)</span><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 37 Links ↓</a><a class="v2-intel-v1" href="/v1/devops-tools/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Platform%20%26%20Site%20Reliability" title="Explore all Platform &amp; Site Reliability categories">Platform &amp; Site Reliability</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>37</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>22</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 37 Links ↓</a><a class="v2-intel-v1" href="/v1/devops-tools/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 
