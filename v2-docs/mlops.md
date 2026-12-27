@@ -144,7 +144,7 @@ spec:
 
 </center>
 
-*Official References &amp; Cross-Linked Hubs: **[Kubeflow MCP Server v0.2](https://blog.kubeflow.org/kubeflow-mcp-v0.2/)** · **[`kubeflow/mcp-server`](https://github.com/kubeflow/mcp-server)** · **[MCP Streamable HTTP Spec](https://modelcontextprotocol.io/specification/2025-03-26/basic/transports)** · **[Agent Skills (`SKILL.md`)](https://agentskills.io/)** · [AI Agents and MCP](ai-agents-mcp.md) · [AI Engineering](ai-engineering.md) · [Kubeflow](kubeflow.md).*
+*Official References &amp; Cross-Linked Hubs: **[Kubeflow MCP Server v0.2](https://blog.kubeflow.org/kubeflow-mcp-v0.2/)** · **[`kubeflow/mcp-server`](https://github.com/kubeflow/mcp-server)** · **[MCP Streamable HTTP Spec](https://modelcontextprotocol.io/specification/2025-03-26/basic/transports)** · **[Agent Skills (`SKILL.md`)](https://agentskills.io/)** · [AI Agents and MCP](ai-agents-mcp.md) · [AI Engineering](ai-engineering.md) · [Kubernetes Operators and Controllers](kubernetes-operators-controllers.md).*
 
 
 

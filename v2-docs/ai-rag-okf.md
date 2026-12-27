@@ -50,7 +50,7 @@ search:
 
 </center>
 
-*Official References &amp; Cross-Linked Hubs: **[Azure AI Search Security Trimming](https://learn.microsoft.com/en-us/azure/search/search-security-trimming-for-azure-search)** · **[OWASP LLM Top 10](https://genai.owasp.org/llm-top-10/)** · **[OpenFGA](https://openfga.dev/docs/fga)** · **[OPA](https://www.openpolicyagent.org/docs/latest/)** · **[Qdrant](https://qdrant.tech/documentation/)** · [AI Agents and MCP](ai-agents-mcp.md) · [Microsoft Azure](azure.md) · [Zero Trust Security](zero-trust-security.md).*
+*Official References &amp; Cross-Linked Hubs: **[Azure AI Search Security Trimming](https://learn.microsoft.com/en-us/azure/search/search-security-trimming-for-azure-search)** · **[OWASP LLM Top 10](https://genai.owasp.org/llm-top-10/)** · **[OpenFGA](https://openfga.dev/docs/fga)** · **[OPA](https://www.openpolicyagent.org/docs/latest/)** · **[Qdrant](https://qdrant.tech/documentation/)** · [AI Agents and MCP](ai-agents-mcp.md) · [Microsoft Azure](azure.md) · [Zero-Trust Security (Kubernetes and PKI)](kubernetes-security.md#architectural-blueprint-zero-trust-workload-identity-and-pki-cert-manager-trust-manager-and-spiffe-spire).*
 
 ## Architectural Blueprint: Production Enterprise RAG on AWS (Evals, Inline Guardrails, Document ACLs and Auditability)
 
@@ -152,7 +152,7 @@ jobs:
 
 </center>
 
-*Official References &amp; Cross-Linked Hubs: **[Amazon Bedrock Knowledge Bases](https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base.html)** · **[Bedrock Guardrails](https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails.html)** · **[Knowledge Base Evaluations](https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base-eval.html)** · **[OpenSearch Serverless Vector Engine](https://docs.aws.amazon.com/opensearch-service/latest/developerguide/serverless-vector-search.html)** · **[GitHub Reviewing Deployments](https://docs.github.com/en/actions/managing-workflow-runs-and-deployments/managing-deployments/reviewing-deployments)** · [Amazon Web Services](aws.md) · [AI Agents and MCP](ai-agents-mcp.md) · [Terraform and IaC](terraform.md) · [Zero Trust Security](zero-trust-security.md).*
+*Official References &amp; Cross-Linked Hubs: **[Amazon Bedrock Knowledge Bases](https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base.html)** · **[Bedrock Guardrails](https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails.html)** · **[Knowledge Base Evaluations](https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base-eval.html)** · **[OpenSearch Serverless Vector Engine](https://docs.aws.amazon.com/opensearch-service/latest/developerguide/serverless-vector-search.html)** · **[GitHub Reviewing Deployments](https://docs.github.com/en/actions/managing-workflow-runs-and-deployments/managing-deployments/reviewing-deployments)** · [Amazon Web Services](aws.md) · [AI Agents and MCP](ai-agents-mcp.md) · [Terraform and IaC](terraform.md) · [Zero-Trust Security (Kubernetes and PKI)](kubernetes-security.md#architectural-blueprint-zero-trust-workload-identity-and-pki-cert-manager-trust-manager-and-spiffe-spire).*
 
 ## Architectural Blueprint: Shared Business Context for AI Agents on Azure Databricks and Microsoft Fabric (MCP, Unity Ontology, Metric Views and Fabric IQ)
 

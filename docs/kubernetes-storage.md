@@ -24,7 +24,7 @@
     13. [MinIO](#minio)
     14. [NetApp Data Store](#netapp-data-store)
     15. [Stork Storage Operator](#stork-storage-operator)
-    16. [Curve - OpenCurve](#curve---opencurve)
+    16. [Curve - OpenCurve](#curve-opencurve)
     17. [simplyblock](#simplyblock)
 9. [OpenShift Container Storage Operator (OCS)](#openshift-container-storage-operator-ocs)
     1. [OCS 3 (OpenShift 3)](#ocs-3-openshift-3)

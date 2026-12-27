@@ -85,7 +85,7 @@ spec:
 - **[Gateway API Inference Extension](https://gateway-api-inference-extension.sigs.k8s.io/)** — Model-aware Kubernetes Gateway routing (`InferencePool` &amp; `InferenceObjective`).
 - **[Kueue Overview](https://kueue.sigs.k8s.io/docs/overview/)** &amp; **[Kubernetes Dynamic Resource Allocation (`DRA`)](https://kubernetes.io/docs/concepts/scheduling-eviction/dynamic-resource-allocation/)** — Job queueing, GPU borrowing, and next-generation structured hardware allocation.
 
-*Cross-Linked Hubs: [Enterprise AI Platforms](enterprise-ai-platforms.md) · [AI Gateways Compared](ai-gateways.md) · [Neoclouds and GPU AI Clouds](neoclouds.md) · [Agentic MLOps](mlops.md).*
+*Cross-Linked Hubs: [Enterprise AI Platforms](enterprise-ai-platforms.md) · [AI Agents and MCP (AI Gateway and Zero-Trust)](ai-agents-mcp.md#architectural-blueprint-zero-trust-agentic-request-path-finops-and-autonomy-spectrum) · [Neoclouds and GPU AI Clouds](neoclouds.md) · [Agentic MLOps](mlops.md).*
 
 
 ## Cloud AI, Containers and Kubernetes Deployment (Pillar 3)

@@ -4,7 +4,7 @@
 2. [API Access Control](#api-access-control)
 3. [Maistra Istio](#maistra-istio)
 4. [Admiral](#admiral)
-5. [Ambient Mesh - Istio Data Plane](#ambient-mesh---istio-data-plane)
+5. [Ambient Mesh - Istio Data Plane](#ambient-mesh-istio-data-plane)
 6. [Kiali project, observability for the Istio service mesh](#kiali-project-observability-for-the-istio-service-mesh)
 7. [Jaeger tracing. Open source, end-to-end distributed tracing](#jaeger-tracing-open-source-end-to-end-distributed-tracing)
 8. [Envoy micro proxy](#envoy-micro-proxy)

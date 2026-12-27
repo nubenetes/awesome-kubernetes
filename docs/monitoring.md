@@ -17,7 +17,7 @@
 6. [Grafana](#grafana)
 7. [Kibana](#kibana)
 8. [Prometheus and Grafana Interactive Learning](#prometheus-and-grafana-interactive-learning)
-9. [Logging \& Centralized Log Management](#logging--centralized-log-management)
+9. [Logging and Centralized Log Management](#logging-and-centralized-log-management)
     1. [ElasticSearch](#elasticsearch)
         1. [Elastic Cloud on Kubernetes (ECK)](#elastic-cloud-on-kubernetes-eck)
     2. [OpenSearch](#opensearch)

@@ -27,7 +27,7 @@
      3. [Static HTTP Bearer Tokens](#static-http-bearer-tokens)
      4. [OpenID Connect](#openid-connect)
      5. [Implementing a custom Kubernetes authentication method](#implementing-a-custom-kubernetes-authentication-method)
-20. [Pod Security Policies (SCCs - Security Context Constraints in OpenShift)](#pod-security-policies-sccs---security-context-constraints-in-openshift)
+20. [Pod Security Policies (SCCs - Security Context Constraints in OpenShift)](#pod-security-policies-sccs-security-context-constraints-in-openshift)
 21. [Security Profiles Operator](#security-profiles-operator)
 22. [EKS Security](#eks-security)
 23. [External Secrets Operator](#external-secrets-operator)

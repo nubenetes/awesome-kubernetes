@@ -149,7 +149,7 @@ spec:
 
 </center>
 
-*Cross-Linked Nubenetes Hubs: [DevSecOps](devsecops.md) · [Security as Code](securityascode.md) · [Zero Trust Security](zero-trust-security.md) · [Managed Kubernetes](managed-kubernetes-in-public-cloud.md) · [Argo GitOps](argo.md).*
+*Cross-Linked Nubenetes Hubs: [DevSecOps](devsecops.md) · [Security as Code](securityascode.md) · [Zero-Trust Agentic Request Path](ai-agents-mcp.md#architectural-blueprint-zero-trust-agentic-request-path-finops-and-autonomy-spectrum) · [Managed Kubernetes](managed-kubernetes-in-public-cloud.md) · [Argo GitOps](argo.md).*
 
 
 

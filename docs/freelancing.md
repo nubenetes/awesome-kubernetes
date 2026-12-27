@@ -2,9 +2,9 @@
 
 1. [Introduction](#introduction)
 2. [Freelancing in Spain](#freelancing-in-spain)
-    1. [Advisory. Asesorías](#advisory-asesorías)
+    1. [Advisory. Asesorías](#advisory-asesorias)
 3. [Top Freelancing Platforms](#top-freelancing-platforms)
-4. [Alternatives. Contractor Management / Umbrella Company solutions](#alternatives-contractor-management--umbrella-company-solutions)
+4. [Alternatives. Contractor Management / Umbrella Company solutions](#alternatives-contractor-management-umbrella-company-solutions)
     1. [Umbrella Companies](#umbrella-companies)
 5. [Videos](#videos)
 6. [Tweets](#tweets)

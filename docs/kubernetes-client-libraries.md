@@ -7,7 +7,7 @@
     1. [Official Java client library for kubernetes](#official-java-client-library-for-kubernetes)
     2. [Fabric8 Java Client for Kubernetes](#fabric8-java-client-for-kubernetes)
 5. [CDK8s](#cdk8s)
-6. [Eclipse Jkube Java Client for Kubernetes (formerly known as Fabric8). Kubernetes \& OpenShift Maven Plugins](#eclipse-jkube-java-client-for-kubernetes-formerly-known-as-fabric8-kubernetes--openshift-maven-plugins)
+6. [Eclipse Jkube Java Client for Kubernetes (formerly known as Fabric8). Kubernetes and OpenShift Maven Plugins](#eclipse-jkube-java-client-for-kubernetes-formerly-known-as-fabric8-kubernetes-and-openshift-maven-plugins)
 7. [Java Operator SDK](#java-operator-sdk)
 
 ## Kubernetes Client Libraries
