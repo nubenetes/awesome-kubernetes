@@ -98,7 +98,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <a href="/blueprints/" style="text-decoration: none; color: inherit; display: block;">
     <div class="hero-badge-card hero-badge-card--cyan">
       <div class="hero-badge-icon">📐</div>
-      <div class="hero-badge-title">96 Blueprints</div>
+      <div class="hero-badge-title">97 Blueprints</div>
       <div class="hero-badge-subtitle">Vector SVG Gallery</div>
     </div>
   </a>
@@ -1730,9 +1730,9 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 ## Visual Architecture Blueprints: Start Here and Track Guide
 
-Nubenetes curates **96 original, vendor-neutral visual architecture blueprints** organized across **7 balanced domain tracks** (**5 flagship panoramas open by default**, **91 deep-dive diagrams folded on demand** to keep the homepage fast and scannable). Instead of marketing slideware, every SVG distills real production trade-offs — CNCF project maturity, FinOps unit economics, Zero-Trust security boundaries, failure modes, and HTTP-200 verified official documentation — and links straight into a full category hub with YAML/CLI manifests, decision matrices, and V1 historical archives. Prefer a visual filterable catalog? Open the **[📐 Visual Architecture Blueprints Gallery](/blueprints/)** to filter all `96` vector diagrams by Cloud, Role, or Track.
+Nubenetes curates **97 original, vendor-neutral visual architecture blueprints** organized across **7 balanced domain tracks** (**5 flagship panoramas open by default**, **92 deep-dive diagrams folded on demand** to keep the homepage fast and scannable). Instead of marketing slideware, every SVG distills real production trade-offs — CNCF project maturity, FinOps unit economics, Zero-Trust security boundaries, failure modes, and HTTP-200 verified official documentation — and links straight into a full category hub with YAML/CLI manifests, decision matrices, and V1 historical archives. Prefer a visual filterable catalog? Open the **[📐 Visual Architecture Blueprints Gallery](/blueprints/)** to filter all `97` vector diagrams by Cloud, Role, or Track.
 
-1. **[Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`19` blueprints) — Master the core DevOps-to-Kubernetes mental model: Docker + K8s container lifecycle, **12 Core Primitives (v1.38 Stable)**, Kubernetes `1.38` (`KEP-4960` / `KEP-3541`), `HPA`/`VPA`/`CA`, **KEDA + Knative event-driven `0→N`**, **Gold-Standard AWS EKS Auto Mode (`Karpenter`, `KEDA`, `Argo CD`, `LGTM/Alloy`, `RDS Proxy` &amp; `2027 Roadmap`)**, and Karpenter scaling, VM-to-K8s FinOps thresholds, 9-layer K8s defense-in-depth, **Zero-Trust PKI (`cert-manager` &amp; `SPIFFE/SPIRE`)**, AWS/Azure/GCP 3-tier security isolation + **Azure PaaS/Private AKS Defense-in-Depth**, **CNI &amp; eBPF data planes (`Cilium`/`Calico`/`OVN-K8s`)**, **Azure AGC managed Gateway API on AKS**, and modern Gateway API + Istio Ambient networking.
+1. **[Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`20` blueprints) — Master the core DevOps-to-Kubernetes mental model: Docker + K8s container lifecycle, **12 Core Primitives (v1.38 Stable)**, Kubernetes `1.38` (`KEP-4960` / `KEP-3541`), `HPA`/`VPA`/`CA`, **KEDA + Knative event-driven `0→N`**, **Gold-Standard AWS EKS Auto Mode (`Karpenter`, `KEDA`, `Argo CD`, `LGTM/Alloy`, `RDS Proxy` &amp; `2027 Roadmap`)**, and Karpenter scaling, VM-to-K8s FinOps thresholds, 9-layer K8s defense-in-depth, **Zero-Trust PKI (`cert-manager` &amp; `SPIFFE/SPIRE`)**, **Active Directory vs. Microsoft Entra ID (`AD DS → Entra ID`, `Intune`/`Conditional Access`, `Cloud Auth` &amp; `Entra Joined`)**, AWS/Azure/GCP 3-tier security isolation + **Azure PaaS/Private AKS Defense-in-Depth**, **CNI &amp; eBPF data planes (`Cilium`/`Calico`/`OVN-K8s`)**, **Azure AGC managed Gateway API on AKS**, and modern Gateway API + Istio Ambient networking.
 2. **[Kubernetes Virtualization, Multi-Cluster, Storage and Resilience](#kubernetes-virtualization-multi-cluster-storage-and-resilience)** (`13` blueprints) — Essential for hybrid, on-premises, EU sovereign, and VMware-exit architects: **`VMware vSphere 8 EOGS (Oct 11, 2027) &amp; OpenShift Virtualization Phased Migration Factory`**, **`Microsoft Mar 1, 2027 On-Prem Volume-Discount Removal &amp; FinOps TCO Playbook`**, **`Azure Feb 1, 2027 Price Changes (Legacy VMs ~+25%, 7-Region +8%–17% Hikes &amp; Reservation Exchange Limits)`**, `KubeVirt` vs. `KubeSwift`, `OpenShift Virtualization 5` vs. `SUSE Harvester (RKE2)` vs. `Talos`, **Multi-Tenancy &amp; Hosted Control Planes (`Capsule` vs. `vCluster` vs. `Kamaji` &amp; `HyperShift`)**, Cluster API multi-cloud/hosted control planes, `Rook-Ceph` vs. `Longhorn`/`OpenEBS`, **Azure Storage Architecture (`Blobs`/`ADLS Gen2`/`Files`, `Hot→Archive` FinOps, `ZRS`/`GZRS` &amp; `WORM` Zero-Trust)**, and `Velero`/`VolSync` EU DORA disaster recovery.
 3. **[AI Engineering, Agentic Architectures and RAG](#ai-engineering-agentic-architectures-and-rag)** (`16` blueprints) — Bridge 48 foundational AI concepts into production systems: 9-layer agentic design, Zero-Trust request paths, **`Agent = Model + Harness` (`Microsoft Agent Framework`, Foundry Hosted Agents GA &amp; AKS)**, **Microsoft Foundry Prompt vs. Hosted Agents (`Configure` vs. `Containers/AKS`, `Entra Agent ID` &amp; `Logic Apps` boundary)**, **Shared Business Context (`Azure Databricks Unity Ontology &amp; Metric Views`, `Fabric IQ`, `MCP` &amp; `Purview`)**, permission-aware RAG (`Foundry IQ`), **AWS Production RAG (`62% → 88%` hybrid retrieval evals, inline Bedrock Guardrails, doc ACLs &amp; immutable S3 audit logs)**, Google Cloud and Microsoft Foundry stacks, Kubeflow MCP v0.2, self-hosted K8s GPU inference (`vLLM`/`KServe`/`DRA`/`Kueue`), **NVIDIA Garak (`190+` LLM red-teaming probes for jailbreaks, prompt injection &amp; data leakage)**, **European Enterprise AI Data Sovereignty (`Licensing Tiers`, `SAP Joule`, `Traffic-Light Classification`, `CLOUD Act` &amp; `8 EU Country Compliance Frameworks`)**, and LLM Gateways.
 4. **[Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`17` blueprints) — Build repeatable Internal Developer Platforms without Click-Ops: the live-validated GKE reference platform ([`jenkins-2026`](https://github.com/nubenetes/jenkins-2026)), `Terraform/OpenTofu` vs. `Crossplane`/`Kro`, **AI-Authored IaC Comprehension &amp; Critique (`Bicep`, `Terraform`/`OpenTofu`, `Pulumi`/`CDK`, `Crossplane` &amp; `CloudFormation`)**, **Terraform/OpenTofu State Disaster Recovery (`terrafound` vs. `Terraformer`/`aztfexport`)**, `AVM` + AI-generated IaC governance + private Managed DevOps Pools, multi-region Azure `Simulated Stacks` (`terraform-azure-devops` `v1.8.14` + `v2.5.0-agentic` CAF/WAF Dec 2026 & Day-0-to-Decommission SRE blueprint), **GitHub Copilot App + Azure DevOps Repos (`Agent Merge`, signed-in user attribution &amp; ADO branch policy guardrails)**, Ansible, Argo CD v3.6 multi-org `repo-creds`, GitOps Secrets (`ESO`/`Sealed Secrets`/`SOPS`/`CSI`), Progressive Delivery (`Argo Rollouts` vs. `Flux + Flagger`), **Multi-Agent Read-Only GitOps Operations** (`7` agents, zero prod writes), **Kubernetes Policy-as-Code (`CEL`/`Kyverno`/`Gatekeeper`)**, and **Cloud Native Software Supply Chain Security (`SLSA L3`, `Syft`, `Trivy`, `Cosign`)**.
@@ -1748,13 +1748,13 @@ Nubenetes curates **96 original, vendor-neutral visual architecture blueprints**
 
     *3-Step Study Loop:* Scan the SVG topology (`30 sec`) → Check the trade-off matrix &amp; production pitfalls (`2 min`) → Adapt the placeholder YAML/CLI reference inside the linked V2 category hub (`5 min`).
 
-    *Navigation Tip:* Use the sticky **On this page** outline in the right sidebar to jump straight to any of the `96` individual blueprints without scrolling through a duplicate table of contents, expand any folded card inline, or click **Open Full-Page Diagram ↗** for full-resolution vector SVG inspection.
+    *Navigation Tip:* Use the sticky **On this page** outline in the right sidebar to jump straight to any of the `97` individual blueprints without scrolling through a duplicate table of contents, expand any folded card inline, or click **Open Full-Page Diagram ↗** for full-resolution vector SVG inspection.
 
 <div class="devops-stack-showcase" markdown="1">
   <div class="devops-stack-guide" markdown="1">
 
 <details class="devops-stack-details" markdown="1">
-<summary class="devops-stack-summary">🧭 Expand Quick Decision Matrix: Which Blueprint Solves Your Architecture Problem? (28 Real Scenarios)</summary>
+<summary class="devops-stack-summary">🧭 Expand Quick Decision Matrix: Which Blueprint Solves Your Architecture Problem? (29 Real Scenarios)</summary>
 
 | Engineering Problem or Question | Start With These Blueprints | Core Architectural Takeaway |
 | :--- | :--- | :--- |
@@ -1786,6 +1786,7 @@ Nubenetes curates **96 original, vendor-neutral visual architecture blueprints**
 | **Designing an MLOps Engineer role &amp; production ML/LLMOps platform** | **[The MLOps Engineer &amp; Platform Architecture](#role-and-architecture-blueprint-the-mlops-engineer-and-production-mlops-and-llmops-platform)** · **[AI Engineer vs. ML Engineer](#career-and-architecture-blueprint-ai-engineer-vs-ml-engineer)** · **[Kubeflow MCP v0.2](#agentic-mlops-blueprint-kubeflow-mcp-server-v02)** | Build a **6-layer IaC platform** (`MLflow`/Registry, Feature Store, CI/CD/CT, Managed/ACA/AKS serving, LLMOps eval gates, drift &amp; FinOps), keep crisp boundaries vs. Data Science/Data Eng/AI Apps, and track **5 12-month maturity KPIs**. |
 | **Mapping 25+ Microsoft &amp; GitHub AI dev tools across the SDLC** | **[Microsoft Engineering Productivity (8 Workflows)](#ai-era-delivery-blueprint-microsoft-engineering-productivity-ecosystem-across-8-sdlc-workflows-and-mcp-governance)** · **[Copilot CLI PR Review](#human-in-the-loop-pr-review-with-github-copilot-cli-agents-review-first-humans-verify-last)** · **[Foundry Prompt vs. Hosted Agents](#microsoft-foundry-agents-compared-prompt-agents-configure-vs-hosted-agents-code-entra-agent-id-aks-and-logic-apps)** | Group `25+` tools into **8 workflows** (`Copilot`, `Coding Agents`, `IDEs`, `Code Security`, `Foundry`, `DevOps`, `Operations`, `Platform/MCP`) and match code speed 1:1 with `Autofix`, `Secret Protection`, `Foundry Evals`, and `Entra MCP Firewall`. |
 | **Designing a lean, gold-standard production AWS EKS architecture (2026–2027)** | **[Gold-Standard AWS EKS Auto Mode (Dual Diagrams)](#aws-production-blueprint-gold-standard-eks-auto-mode-architecture-karpenter-keda-argo-cd-lgtm-and-2027-roadmap)** · **[How Karpenter Scales Nodes](#node-autoscaling-blueprint-how-karpenter-scales-kubernetes-nodes-6-step-lifecycle)** · **[KEDA 0→N Scaling](#event-driven-and-scale-to-zero-autoscaling-keda-vs-hpa-vs-vpa-vs-knative)** | Pair **EKS Auto Mode** (`Karpenter` Spot+Graviton4, `Gateway API`, `Pod Identity`, Bottlerocket) with **KEDA** RPS/latency scaling, **Argo CD v3.6**, **Kyverno**, **RDS Proxy**, and **self-managed LGTM + Alloy + S3 VPC Endpoints** (`€0.00` NAT tax). |
+| **Migrating Active Directory (AD DS) to Microsoft Entra ID &amp; Hybrid Identity** | **[Active Directory vs. Microsoft Entra ID](#hybrid-and-cloud-identity-blueprint-active-directory-vs-microsoft-entra-id-concept-mapping-phased-migration-and-zero-trust-controls)** · **[Azure Defense-in-Depth](#azure-defense-in-depth-security-checklist-app-gateway-waf-app-service-private-aks-and-private-data-tier)** · **[Zero-Trust PKI (`cert-manager`/`SPIFFE`)](#zero-trust-workload-identity-and-pki-cert-manager-trust-manager-and-spiffe-spire)** | Map **9 AD DS → Entra ID** primitives (`AU/RMAU`, `Intune + CA`, `OAuth/OIDC`, `Graph API`, `Cloud Auth`), run the **4-phase cutover** (Break-Glass FIDO2 → retire AD FS → Autopilot Entra Join → Group SoA), and avoid Hybrid Join defaults or `1:1` GPO lift-and-shift. |
 
 </details>
 
@@ -2355,6 +2356,41 @@ Nubenetes curates **96 original, vendor-neutral visual architecture blueprints**
 3. **Production Pitfall to Avoid**: Use `DNS-01` or private Vault PKI in internal/air-gapped clusters where public `HTTP-01` fails, and align `spiffe://` Trust Domains cleanly before cross-cluster federation.
 
 👉 [**Explore the full Zero-Trust PKI &amp; SPIFFE/SPIRE blueprint in Kubernetes Security →**](kubernetes-security.md#architectural-blueprint-zero-trust-workload-identity-and-pki-cert-manager-trust-manager-and-spiffe-spire)
+
+</details>
+
+  </div>
+</div>
+
+### Hybrid and Cloud Identity Blueprint: Active Directory vs. Microsoft Entra ID (Concept Mapping, Phased Migration and Zero-Trust Controls)
+
+!!! info "Active Directory Concepts Do Not Disappear in Microsoft Entra ID — They Change Shape"
+    Map on-premises **AD DS** directly to cloud-native Zero-Trust primitives before migrating: **Domain Controller → Entra ID Tenant**, **OUs → Administrative Units &amp; RMAUs**, **GPO → Intune + Conditional Access**, **Kerberos/NTLM → OAuth 2.0/OIDC/SAML + Passkeys**, **LDAP → Microsoft Graph API**, **Domain-Joined PC → Entra Joined Device**, and **AD FS → Cloud Authentication (`PHS`/`PTA`) + SSO**. Expand below or read the complete 10-row matrix, 4-phase migration playbook, and placeholder JSON/Graph snippets in [Microsoft Azure](azure.md#architectural-blueprint-active-directory-vs-microsoft-entra-id-cloud-and-hybrid-identity-mapping-phased-migration-and-zero-trust-controls).
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">AD DS → Entra ID · Administrative Units · Intune &amp; Conditional Access · Cloud Auth · Graph API · Autopilot · PIM &amp; Workload ID</span>
+
+[🔐 Open Full-Page Diagram ↗](images/nubenetes_ad_vs_entra_id_hybrid_identity_migration.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">🔐 Expand Active Directory vs. Microsoft Entra ID Blueprint (9-Row Map, 4-Phase Migration &amp; Zero-Trust Controls)</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Active Directory (AD DS) vs. Microsoft Entra ID — Cloud and Hybrid Identity Mapping, 4-Phase Migration Path and Zero-Trust Controls by Nubenetes](images/nubenetes_ad_vs_entra_id_hybrid_identity_migration.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_ad_vs_entra_id_hybrid_identity_migration.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Active Directory vs. Microsoft Entra ID" }
+
+</div>
+
+1. **Core 7+2 Concept Mapping ([Compare AD DS &amp; Entra](https://learn.microsoft.com/en-us/entra/fundamentals/compare), [Graph API](https://learn.microsoft.com/en-us/graph/overview))**: Replace patched DCs, nested OUs, GPOs, Kerberos/NTLM, LDAP, Domain-Joined PCs, and AD FS with an **Entra ID Tenant**, **AUs/RMAUs**, **Intune + Conditional Access**, **OAuth/OIDC/SAML + Passkeys**, **Microsoft Graph REST**, **Entra Joined devices**, and **Cloud Auth (`PHS`/`PTA`)** — plus **PIM + Break-Glass FIDO2** and **Cloud Sync + Workload ID**.
+2. **4-Phase Hybrid-to-Cloud Cutover ([Staged Rollout](https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-staged-rollout), [Group SoA](https://learn.microsoft.com/en-us/entra/identity/hybrid/how-to-group-source-of-authority-configure))**: Clean UPNs + deploy **Entra Cloud Sync** &amp; `PHS` + `2` Break-Glass FIDO2 accounts → retire **AD FS** via Staged Rollout &amp; Report-Only CA → rebuild active GPOs in **Settings Catalog** &amp; ship **Autopilot Entra Joined** PCs (+ Cloud Kerberos Trust) → transfer **Group SoA**, adopt **Entra Private Access (ZTNA)**, and retire NTLM.
+3. **Production Pitfalls &amp; Kubernetes/AI Tie-In ([AKS Entra RBAC](https://learn.microsoft.com/en-us/azure/aks/entra-id-authorization), [Workload ID](https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation))**: Never default greenfield PCs to Hybrid Entra Join, never lift-and-shift `100%` of legacy GPOs `1:1`, and treat **Entra Domain Services** strictly as a legacy VM bridge — while converging AKS (`kubelogin`), CI/CD OIDC federation, and AI agents (**Entra Agent ID**) on the same Zero-Trust tenant.
+
+👉 [**Explore the full 10-row mapping matrix, migration playbook &amp; JSON/Graph snippets in Microsoft Azure →**](azure.md#architectural-blueprint-active-directory-vs-microsoft-entra-id-cloud-and-hybrid-identity-mapping-phased-migration-and-zero-trust-controls)
 
 </details>
 
@@ -5990,4 +6026,4 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 
 ---
 
-**Reference:** [📐 96 Architecture Blueprints](blueprints.md) · [🗺️ Full Topic Map](topic-map.md) · [📐 Methodology &amp; Maturity Taxonomy](methodology.md) · [🎥 Agentic Video Hub](videos/index.md) · [🤖 llms-full.txt](/llms-full.txt) · [📦 JSON Catalog](/api/index.json)
+**Reference:** [📐 97 Architecture Blueprints](blueprints.md) · [🗺️ Full Topic Map](topic-map.md) · [📐 Methodology &amp; Maturity Taxonomy](methodology.md) · [🎥 Agentic Video Hub](videos/index.md) · [🤖 llms-full.txt](/llms-full.txt) · [📦 JSON Catalog](/api/index.json)
