@@ -659393,7 +659393,7 @@ https://www.redhat.com/en/blog/now-available-red-hat-ansible-automation-platform
   resource_type: Release Notes
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -659415,6 +659415,7 @@ https://www.redhat.com/en/blog/now-available-red-hat-ansible-automation-platform
   - ansible.md
   youtube_mosaic: {}
   category: ansible
+  duplicate_of: https://www.redhat.com/en/technologies/management/ansible
 https://www.redhat.com/en/blog/announcing-the-red-hat-enterprise-linux-certified-ansible-collection:
   title: "ansible.com: Announcing the Red Hat Enterprise Linux Certified Ansible Collection
     \U0001F31F"
@@ -765886,7 +765887,7 @@ https://docs.arize.com/phoenix:
   resource_type: Reference
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -765907,6 +765908,7 @@ https://docs.arize.com/phoenix:
   v2_locations:
   - ai-eng-prod-evals.md
   youtube_mosaic: {}
+  duplicate_of: https://arize.com/docs/phoenix
 https://opentelemetry.io/docs/specs/semconv/gen-ai:
   title: OpenTelemetry GenAI Semantic Conventions
   description: "\U0001F31F - Vendor-neutral telemetry standard for LLM spans, token
@@ -797749,7 +797751,7 @@ https://www.anthropic.com/research/building-effective-agents:
   resource_type: Reference
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -797770,6 +797772,7 @@ https://www.anthropic.com/research/building-effective-agents:
   v2_locations:
   - forward-deployed-engineering.md
   youtube_mosaic: {}
+  duplicate_of: https://www.anthropic.com/engineering/building-effective-agents
 https://www.anthropic.com/research/effective-context-engineering-for-ai-agents:
   title: 'Anthropic: Effective Context Engineering for AI Agents'
   description: "\U0001F31F - Core guidance on curating bounded, high-signal context
@@ -797815,7 +797818,7 @@ https://code.claude.com/docs/en/best-practices:
   resource_type: Reference
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -797836,6 +797839,7 @@ https://code.claude.com/docs/en/best-practices:
   v2_locations:
   - forward-deployed-engineering.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/shanraisshan/claude-code-best-practice
 https://github.com/microsoft/mcp:
   title: Microsoft MCP Server Catalog (microsoft/mcp)
   description: "\U0001F31F - Official MIT-licensed catalog of Microsoft Model Context
@@ -799953,3 +799957,35 @@ https://github.com/tinyfish-io/tinyfish-cookbook:
   reputation_summary: Maintained MIT cookbook with sample apps for TinyFish web-agent
     search and fetch workflows.
   source_provenance: Manual Curation (Verified GitHub API 2026-12-27)
+https://zipline.fast:
+  title: Zipline
+  description: '- Managed Linux x86-64 runners for GitHub Actions (commercial). Each
+    job gets a new virtual machine with its own kernel, deleted when the job ends,
+    and the `runs-on` label sets its size from 2 to 64 vCPU. `actions/cache`, service
+    containers, container jobs and OIDC tokens work without changes to the workflow.
+    Billed by the millisecond of job time at $0.001 per vCPU-minute, so a job costs
+    about 1/5 of what it does on GitHub-hosted runners.'
+  ai_summary: Managed Linux x86-64 runners for GitHub Actions (commercial). Each job
+    gets a new virtual machine with its own kernel, deleted when the job ends, and
+    the `runs-on` label sets its size from 2 to 64 vCPU. `actions/cache`, service
+    containers, container jobs and OIDC tokens work without changes to the workflow.
+    Billed by the millisecond of job time at $0.001 per vCPU-minute, so a job costs
+    about 1/5 of what it does on GitHub-hosted runners.
+  year: '2026'
+  stars: 3
+  status: online
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  hierarchy:
+  - Engineering Pipeline
+  - Jenkins Alternatives
+  - GitHub Actions
+  v1_locations:
+  - docs/jenkins-alternatives.md
+  v2_locations:
+  - jenkins-alternatives.md
+  addition_method: manual
+  discovered_at: '2026-12-27T11:57:29.765273+01:00'
+  tags:
+  - '[EMERGING]'

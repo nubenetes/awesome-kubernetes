@@ -12,11 +12,11 @@
     "v1_archive": "https://nubenetes.com/v1/"
   },
   "stats": {
-    "v1_total_inventory": 21936,
-    "v2_total_resources": 17742,
-    "v2_verified_online": 13573,
-    "v2_fresh_2025_2026": 4830,
-    "v2_deep_ai_summaries": 12642,
+    "v1_total_inventory": 21937,
+    "v2_total_resources": 17743,
+    "v2_verified_online": 13570,
+    "v2_fresh_2025_2026": 4831,
+    "v2_deep_ai_summaries": 12643,
     "v2_cncf_projects": 64,
     "v2_categories": 167,
     "v2_architecture_blueprints": 97
@@ -535,8 +535,8 @@
       "v1_url": "https://nubenetes.com/v1/ai-eng-prod-evals/",
       "api_url": "https://nubenetes.com/api/categories/ai-eng-prod-evals.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai-eng-prod-evals.md",
-      "resource_count": 32,
-      "fresh_2025_2026_count": 32,
+      "resource_count": 31,
+      "fresh_2025_2026_count": 31,
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
@@ -1113,8 +1113,8 @@
       "v1_url": "https://nubenetes.com/v1/forward-deployed-engineering/",
       "api_url": "https://nubenetes.com/api/categories/forward-deployed-engineering.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/forward-deployed-engineering.md",
-      "resource_count": 20,
-      "fresh_2025_2026_count": 20,
+      "resource_count": 18,
+      "fresh_2025_2026_count": 18,
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
@@ -4171,7 +4171,7 @@
       "v1_url": "https://nubenetes.com/v1/ansible/",
       "api_url": "https://nubenetes.com/api/categories/ansible.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ansible.md",
-      "resource_count": 193,
+      "resource_count": 192,
       "fresh_2025_2026_count": 22,
       "freshness": "active",
       "top_tags": [
@@ -12176,8 +12176,8 @@
       "v1_url": "https://nubenetes.com/v1/jenkins-alternatives/",
       "api_url": "https://nubenetes.com/api/categories/jenkins-alternatives.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/jenkins-alternatives.md",
-      "resource_count": 86,
-      "fresh_2025_2026_count": 47,
+      "resource_count": 87,
+      "fresh_2025_2026_count": 48,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -12186,8 +12186,8 @@
         "[LEGACY]",
         "[CASE STUDY]",
         "[DRP-RESILIENCE]",
-        "[ENTERPRISE-STABLE]",
-        "[EMERGING]"
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]"
       ],
       "top_resources": [
         {

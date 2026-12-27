@@ -23,10 +23,10 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <a class="topic-heatcell th-4" href="/ai-rag-okf/" title="AI RAG & OKF — 63 resources"><span class="topic-heatcell__name">AI RAG & OKF</span><span class="topic-heatcell__n">63</span></a>
 <a class="topic-heatcell th-4" href="/ai-eng-infra-cloud/" title="AI Engineering: Cloud & Kubernetes — 54 resources"><span class="topic-heatcell__name">AI Engineering: Cloud & Kubernetes</span><span class="topic-heatcell__n">54</span></a>
 <a class="topic-heatcell th-3" href="/chatgpt/" title="ChatGPT — 34 resources"><span class="topic-heatcell__name">ChatGPT</span><span class="topic-heatcell__n">34</span></a>
-<a class="topic-heatcell th-3" href="/ai-eng-prod-evals/" title="AI Engineering: Evals & Observability — 32 resources"><span class="topic-heatcell__name">AI Engineering: Evals & Observability</span><span class="topic-heatcell__n">32</span></a>
 <a class="topic-heatcell th-3" href="/enterprise-ai-platforms/" title="Enterprise AI Platforms — 31 resources"><span class="topic-heatcell__name">Enterprise AI Platforms</span><span class="topic-heatcell__n">31</span></a>
+<a class="topic-heatcell th-3" href="/ai-eng-prod-evals/" title="AI Engineering: Evals & Observability — 31 resources"><span class="topic-heatcell__name">AI Engineering: Evals & Observability</span><span class="topic-heatcell__n">31</span></a>
 <a class="topic-heatcell th-3" href="/agentic-ai-stack/" title="Open-Source Agentic AI Stack — 24 resources"><span class="topic-heatcell__name">Open-Source Agentic AI Stack</span><span class="topic-heatcell__n">24</span></a>
-<a class="topic-heatcell th-3" href="/forward-deployed-engineering/" title="Forward Deployed Engineering (FDE) — 20 resources"><span class="topic-heatcell__name">Forward Deployed Engineering (FDE)</span><span class="topic-heatcell__n">20</span></a>
+<a class="topic-heatcell th-3" href="/forward-deployed-engineering/" title="Forward Deployed Engineering (FDE) — 18 resources"><span class="topic-heatcell__name">Forward Deployed Engineering (FDE)</span><span class="topic-heatcell__n">18</span></a>
 <a class="topic-heatcell th-3" href="/ai-eng-core-stack/" title="AI Engineering: Core AI & Models — 15 resources"><span class="topic-heatcell__name">AI Engineering: Core AI & Models</span><span class="topic-heatcell__n">15</span></a>
 <a class="topic-heatcell th-2" href="/ai-engineering/" title="AI Engineering Roadmap — 10 resources"><span class="topic-heatcell__name">AI Engineering Roadmap</span><span class="topic-heatcell__n">10</span></a>
 <a class="topic-heatcell th-2" href="/ai-eng-app-frameworks/" title="AI Engineering: App Frameworks — 8 resources"><span class="topic-heatcell__name">AI Engineering: App Frameworks</span><span class="topic-heatcell__n">8</span></a>
@@ -91,7 +91,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <a class="topic-heatcell th-6" href="/terraform/" title="Terraform — 437 resources"><span class="topic-heatcell__name">Terraform</span><span class="topic-heatcell__n">437</span></a>
 <a class="topic-heatcell th-5" href="/devsecops/" title="DevSecOps — 365 resources"><span class="topic-heatcell__name">DevSecOps</span><span class="topic-heatcell__n">365</span></a>
 <a class="topic-heatcell th-5" href="/kubernetes-security/" title="Kubernetes Security — 209 resources"><span class="topic-heatcell__name">Kubernetes Security</span><span class="topic-heatcell__n">209</span></a>
-<a class="topic-heatcell th-5" href="/ansible/" title="Ansible — 193 resources"><span class="topic-heatcell__name">Ansible</span><span class="topic-heatcell__n">193</span></a>
+<a class="topic-heatcell th-5" href="/ansible/" title="Ansible — 192 resources"><span class="topic-heatcell__name">Ansible</span><span class="topic-heatcell__n">192</span></a>
 <a class="topic-heatcell th-4" href="/iac/" title="IaC — 81 resources"><span class="topic-heatcell__name">IaC</span><span class="topic-heatcell__n">81</span></a>
 <a class="topic-heatcell th-4" href="/securityascode/" title="Security as Code — 70 resources"><span class="topic-heatcell__name">Security as Code</span><span class="topic-heatcell__n">70</span></a>
 <a class="topic-heatcell th-3" href="/kustomize/" title="Kustomize — 22 resources"><span class="topic-heatcell__name">Kustomize</span><span class="topic-heatcell__n">22</span></a>
@@ -207,7 +207,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <a class="topic-heatcell th-5" href="/jenkins/" title="Jenkins — 312 resources"><span class="topic-heatcell__name">Jenkins</span><span class="topic-heatcell__n">312</span></a>
 <a class="topic-heatcell th-5" href="/gitops/" title="GitOps — 123 resources"><span class="topic-heatcell__name">GitOps</span><span class="topic-heatcell__n">123</span></a>
 <a class="topic-heatcell th-5" href="/cicd/" title="CI/CD — 117 resources"><span class="topic-heatcell__name">CI/CD</span><span class="topic-heatcell__n">117</span></a>
-<a class="topic-heatcell th-4" href="/jenkins-alternatives/" title="Jenkins Alternatives — 86 resources"><span class="topic-heatcell__name">Jenkins Alternatives</span><span class="topic-heatcell__n">86</span></a>
+<a class="topic-heatcell th-4" href="/jenkins-alternatives/" title="Jenkins Alternatives — 87 resources"><span class="topic-heatcell__name">Jenkins Alternatives</span><span class="topic-heatcell__n">87</span></a>
 <a class="topic-heatcell th-4" href="/argo/" title="Argo — 62 resources"><span class="topic-heatcell__name">Argo</span><span class="topic-heatcell__n">62</span></a>
 <a class="topic-heatcell th-4" href="/openshift-pipelines/" title="OpenShift Pipelines — 45 resources"><span class="topic-heatcell__name">OpenShift Pipelines</span><span class="topic-heatcell__n">45</span></a>
 <a class="topic-heatcell th-4" href="/registries/" title="Registries — 42 resources"><span class="topic-heatcell__name">Registries</span><span class="topic-heatcell__n">42</span></a>
@@ -272,13 +272,13 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 - **[AI Engineering: App Frameworks](./ai-eng-app-frameworks.md)** <span class="topic-count">8</span>
 - **[AI Engineering: Core AI & Models](./ai-eng-core-stack.md)** <span class="topic-count">15</span>
 - **[AI Engineering: Cloud & Kubernetes](./ai-eng-infra-cloud.md)** <span class="topic-count">54</span>
-- **[AI Engineering: Evals & Observability](./ai-eng-prod-evals.md)** <span class="topic-count">32</span>
+- **[AI Engineering: Evals & Observability](./ai-eng-prod-evals.md)** <span class="topic-count">31</span>
 - **[AI Engineering Roadmap](./ai-engineering.md)** <span class="topic-count">10</span>
 - **[AI RAG & OKF](./ai-rag-okf.md)** <span class="topic-count">63</span>
 - **[AI](./ai.md)** <span class="topic-count">127</span>
 - **[ChatGPT](./chatgpt.md)** <span class="topic-count">34</span>
 - **[Enterprise AI Platforms](./enterprise-ai-platforms.md)** <span class="topic-count">31</span>
-- **[Forward Deployed Engineering (FDE)](./forward-deployed-engineering.md)** <span class="topic-count">20</span>
+- **[Forward Deployed Engineering (FDE)](./forward-deployed-engineering.md)** <span class="topic-count">18</span>
 - **[MLOps](./mlops.md)** <span class="topic-count">153</span>
 
 </section>
@@ -344,7 +344,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 
 ## Hardened Infrastructure
 
-- **[Ansible](./ansible.md)** <span class="topic-count">193</span>
+- **[Ansible](./ansible.md)** <span class="topic-count">192</span>
 - **[Crossplane](./crossplane.md)** <span class="topic-count">11</span>
 - **[DevSecOps](./devsecops.md)** <span class="topic-count">365</span>
 - **[IaC](./iac.md)** <span class="topic-count">81</span>
@@ -479,7 +479,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 - **[CI/CD](./cicd.md)** <span class="topic-count">117</span>
 - **[Flux](./flux.md)** <span class="topic-count">27</span>
 - **[GitOps](./gitops.md)** <span class="topic-count">123</span>
-- **[Jenkins Alternatives](./jenkins-alternatives.md)** <span class="topic-count">86</span>
+- **[Jenkins Alternatives](./jenkins-alternatives.md)** <span class="topic-count">87</span>
 - **[Jenkins](./jenkins.md)** <span class="topic-count">312</span>
 - **[Keptn](./keptn.md)** <span class="topic-count">9</span>
 - **[OpenShift Pipelines](./openshift-pipelines.md)** <span class="topic-count">45</span>

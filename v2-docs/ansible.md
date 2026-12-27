@@ -3,7 +3,7 @@ type: curation-hub
 okf_version: "0.3"
 name: "Configuration Management. Ansible"
 dimension: "Hardened Infrastructure"
-resource_count: 193
+resource_count: 192
 fresh_2025_2026_count: 22
 trust: verified
 freshness: active
@@ -15,7 +15,7 @@ search:
 # Configuration Management. Ansible
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Hardened Infrastructure</span><span class="v2-intel-chip"><strong>193</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>22</strong> Fresh (2025–2026)</span><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-ansible-playbook-vs-role-vs-collection">📐 1 Blueprint ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 193 Links ↓</a><a class="v2-intel-v1" href="/v1/ansible/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Hardened Infrastructure</span><span class="v2-intel-chip"><strong>192</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>22</strong> Fresh (2025–2026)</span><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-ansible-playbook-vs-role-vs-collection">📐 1 Blueprint ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 192 Links ↓</a><a class="v2-intel-v1" href="/v1/ansible/">📚 V1 Archive ↗</a></div>
 </div>
 
 ## Architectural Blueprint: Ansible Playbook vs. Role vs. Collection
@@ -431,18 +431,15 @@ acme.platform_ops/                 # Collection (Distribute across teams &amp; S
 
   - **(2021)** [ansible.com: Automating Red Hat Satellite with Ansible](https://www.redhat.com/en/blog/automating-red-hat-satellite-with-ansible)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — This technical resource details integrating Ansible with Red Hat Satellite to manage enterprise OS life cycles. It explains using Satellite Collections to provision instances, register hosts to subscription channels, and configure patch schedules automatically across large-scale physical and cloud environments.
   - **(2020)** [ansible.com: Announcing the Red Hat Enterprise Linux Certified Ansible Collection 🌟](https://www.redhat.com/en/blog/announcing-the-red-hat-enterprise-linux-certified-ansible-collection)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Announcement of the Red Hat Enterprise Linux (RHEL) System Roles as certified Ansible collections. This allows sysadmins to manage core operating system configuration parameters (network interfaces, SELinux, firewall rules, and storage pools) using vendor-supported, stable, and declarative code modules.
-### Platform
-
-#### Ansible AAP
-
-  - **(2021)** [ansible.com: Introducing Ansible Automation Platform 2](https://www.redhat.com/en/blog/introducing-ansible-automation-platform-2) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — This article introduces Ansible Automation Platform 2, showcasing its containerized architecture shift. By replacing standard python virtualenvs with execution environments (isolated containers containing all Python/Ansible dependencies), AAP 2 solves scalability limitations and drift issues across enterprise deployment nodes.
-  - **(2020)** [ansible.com: Red Hat Ansible Automation Platform 1.2](https://www.redhat.com/en/blog/now-available-red-hat-ansible-automation-platform-1.2)  <span class='md-tag md-tag--critical'>[LEGACY]</span> — Overview of the legacy Red Hat Ansible Automation Platform v1.2 release. It highlights the convergence of Ansible Tower, Engine, and Network Engine, alongside introducing private automation hubs to store and control internal automation content within secure environments.
 ### Advanced Orchestration
 
   - **(2020)** [opensource.com: Integrate your calendar with Ansible to avoid schedule conflicts 🌟](https://opensource.com/article/20/10/calendar-ansible)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A creative approach to scheduling production changes using Ansible playbooks hooked to digital calendars. It highlights API communication and conditional logic execution inside custom Ansible integrations. Ideal for teams seeking to automate maintenance windows safely.
 ### API Integration
 
   - **(2021)** [ansible.com: Automating your business application's REST API with Ansible](https://www.redhat.com/en/technologies/management/ansible/application-delivery)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — This guide demonstrates orchestrating custom application workflows and RESTful APIs using Ansible's `uri` module. It details credential authentication, payload handling, and status code verification within a continuous integration or system-provisioning pipeline, eliminating the need for ad-hoc scripting.
+### Platform
+
+  - **(2021)** [ansible.com: Introducing Ansible Automation Platform 2](https://www.redhat.com/en/blog/introducing-ansible-automation-platform-2) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — This article introduces Ansible Automation Platform 2, showcasing its containerized architecture shift. By replacing standard python virtualenvs with execution environments (isolated containers containing all Python/Ansible dependencies), AAP 2 solves scalability limitations and drift issues across enterprise deployment nodes.
 ## Continuous Integration
 
   - **(2026)** [Jenkins](https://www.jenkins.io) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Jenkins remains the foundational open-source automation server supporting highly extensible CI/CD pipelines. Its exhaustive plugin ecosystem allows seamless orchestration of Ansible runs, Git operations, and target-system provisioning as part of delivery loops.

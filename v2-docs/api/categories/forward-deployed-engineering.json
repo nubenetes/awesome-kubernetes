@@ -4,8 +4,8 @@
   "title": "Forward Deployed Engineering (FDE)",
   "dimension": "AI",
   "url": "https://nubenetes.com/forward-deployed-engineering/",
-  "resource_count": 20,
-  "fresh_2025_2026_count": 20,
+  "resource_count": 18,
+  "fresh_2025_2026_count": 18,
   "top_tags": [
     "[EMERGING]",
     "[FDE]",
@@ -123,19 +123,6 @@
       "summary": "Open standard for packaging portable, reusable `SKILL.md` domain workflows loaded progressively by coding and field-deployment agents."
     },
     {
-      "title": "Anthropic: Building Effective Agents",
-      "url": "https://www.anthropic.com/research/building-effective-agents",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]"
-      ],
-      "summary": "Foundational architectural guide to composable agent workflows (chaining, routing, orchestrator-workers, evaluator-optimizer) that FDEs adapt for deterministic enterprise constraints."
-    },
-    {
       "title": "Anthropic: Effective Context Engineering for AI Agents",
       "url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
       "year": "2026",
@@ -174,19 +161,6 @@
         "[MCP]"
       ],
       "summary": "Official Microsoft Learn guide to the Azure MCP Server enabling AI agents to interact with Azure resources under least-privilege identity controls."
-    },
-    {
-      "title": "Claude Code Best Practices",
-      "url": "https://code.claude.com/docs/en/best-practices",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]"
-      ],
-      "summary": "Practical patterns for pairing coding agents with human verification loops, scoped instructions, and incremental PR validation in unfamiliar repositories."
     },
     {
       "title": "Microsoft Foundry Agent Service Overview",
