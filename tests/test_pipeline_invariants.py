@@ -1169,7 +1169,6 @@ class TestPipelineInvariants(unittest.TestCase):
     def test_quicknav_closed_popovers_hidden_and_all_v2_internal_anchors_valid(self):
         import glob
         import markdown
-        import material.extensions.emoji
 
         css = open(os.path.join(REPO_ROOT, "docs/static/v2_elite.css"), encoding="utf-8").read()
         self.assertIn(".nb-quicknav__menu:not(:popover-open)", css)
@@ -1195,21 +1194,24 @@ class TestPipelineInvariants(unittest.TestCase):
                 parts = txt.split("\n---\n", 1)
                 if len(parts) == 2:
                     txt = parts[1]
+            # Strip :prefix-icon: shortcodes on heading lines to match MkDocs Material's
+            # toc slug output without importing mkdocs-material in lightweight CI.
+            cleaned = re.sub(
+                r"(?m)^(#{1,6}\s+.*)$",
+                lambda m: re.sub(r":[a-z0-9]+-[a-z0-9_-]+:", "", m.group(1)),
+                txt,
+            )
             md_inst = markdown.Markdown(
                 extensions=[
                     "admonition", "pymdownx.details", "pymdownx.superfences",
-                    "pymdownx.emoji", "attr_list", "md_in_html", "toc",
+                    "attr_list", "md_in_html", "toc",
                     "pymdownx.tabbed", "pymdownx.mark", "tables",
                 ],
                 extension_configs={
-                    "pymdownx.emoji": {
-                        "emoji_index": material.extensions.emoji.twemoji,
-                        "emoji_generator": material.extensions.emoji.to_svg,
-                    },
                     "toc": {"permalink": True},
                 },
             )
-            html_out = md_inst.convert(txt)
+            html_out = md_inst.convert(cleaned)
             ids = set(re.findall(r'\bid=["\']([^"\']+)["\']', html_out))
             ids.update(re.findall(r'\bid=["\']([^"\']+)["\']', txt))
             cache[rel] = ids

@@ -485,12 +485,12 @@ az storage account blob-service-properties update \\
 ```bash
 # Replace legacy LDAP queries (TCP 389/636) with OAuth-scoped Microsoft Graph REST calls (placeholders only)
 az rest --method GET \
-  --url "https://graph.microsoft.com/v1.0/users?\$filter=department eq 'Platform'&\$select=id,displayName,userPrincipalName,accountEnabled"
+  --url "https://graph.microsoft.com/v1.0/users?\\$filter=department eq 'Platform'&\\$select=id,displayName,userPrincipalName,accountEnabled"
 
 # List members scoped to a delegated Administrative Unit (replacement for OU-scoped queries)
 AU_ID="00000000-0000-0000-0000-000000000010"
 az rest --method GET \
-  --url "https://graph.microsoft.com/v1.0/directory/administrativeUnits/${AU_ID}/members?\$select=id,displayName"
+  --url "https://graph.microsoft.com/v1.0/directory/administrativeUnits/${AU_ID}/members?\\$select=id,displayName"
 ```
 
 *What to Notice (Production Pitfalls and Trade-Offs):*
