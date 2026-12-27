@@ -25,6 +25,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <a class="topic-heatcell th-3" href="/chatgpt/" title="ChatGPT — 34 resources"><span class="topic-heatcell__name">ChatGPT</span><span class="topic-heatcell__n">34</span></a>
 <a class="topic-heatcell th-3" href="/ai-eng-prod-evals/" title="AI Engineering: Evals & Observability — 32 resources"><span class="topic-heatcell__name">AI Engineering: Evals & Observability</span><span class="topic-heatcell__n">32</span></a>
 <a class="topic-heatcell th-3" href="/enterprise-ai-platforms/" title="Enterprise AI Platforms — 31 resources"><span class="topic-heatcell__name">Enterprise AI Platforms</span><span class="topic-heatcell__n">31</span></a>
+<a class="topic-heatcell th-3" href="/agentic-ai-stack/" title="Open-Source Agentic AI Stack — 24 resources"><span class="topic-heatcell__name">Open-Source Agentic AI Stack</span><span class="topic-heatcell__n">24</span></a>
 <a class="topic-heatcell th-3" href="/forward-deployed-engineering/" title="Forward Deployed Engineering (FDE) — 20 resources"><span class="topic-heatcell__name">Forward Deployed Engineering (FDE)</span><span class="topic-heatcell__n">20</span></a>
 <a class="topic-heatcell th-3" href="/ai-eng-core-stack/" title="AI Engineering: Core AI & Models — 15 resources"><span class="topic-heatcell__name">AI Engineering: Core AI & Models</span><span class="topic-heatcell__n">15</span></a>
 <a class="topic-heatcell th-2" href="/ai-engineering/" title="AI Engineering Roadmap — 10 resources"><span class="topic-heatcell__name">AI Engineering Roadmap</span><span class="topic-heatcell__n">10</span></a>
@@ -266,6 +267,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 
 ## AI
 
+- **[Open-Source Agentic AI Stack](./agentic-ai-stack.md)** <span class="topic-count">24</span>
 - **[AI Agents & MCP](./ai-agents-mcp.md)** <span class="topic-count">556</span>
 - **[AI Engineering: App Frameworks](./ai-eng-app-frameworks.md)** <span class="topic-count">8</span>
 - **[AI Engineering: Core AI & Models](./ai-eng-core-stack.md)** <span class="topic-count">15</span>

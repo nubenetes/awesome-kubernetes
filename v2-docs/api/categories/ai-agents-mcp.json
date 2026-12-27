@@ -92,6 +92,26 @@
       "summary": "Curator Insight: Curated collection of best practices, system prompts, and architecture layouts for Claude Code. Live Grounding: Explores advanced CLI-driven agent workflows, highlighting configuration optimizations, shell integration strategies, and secure execution configurations in local and remote environments."
     },
     {
+      "title": "Codebase Memory MCP",
+      "url": "https://github.com/DeusData/codebase-memory-mcp",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 50402,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[AI-AGENTS]",
+        "[DE FACTO STANDARD]",
+        "[GRAPHRAG]",
+        "[KNOWLEDGE-GRAPH]",
+        "[MCP]",
+        "[MEMORY]",
+        "[SQLITE]",
+        "[TREE-SITTER]"
+      ],
+      "summary": "Codebase Memory MCP is an advanced code intelligence server that indexes entire repositories into a highly queryable, SQLite-backed knowledge graph utilizing tree-sitter. Curator Insight: It drastically reduces context window consumption for coding agents by enabling structural, semantic, and Cypher-based queries instead of flat file-system grepping. Live Grounding highlights its exceptional performance and privacy, operating entirely locally as a standalone binary while providing critical tooling for multi-agent codebases."
+    },
+    {
       "title": "Google Agent Development Kit (ADK)",
       "url": "https://github.com/google/adk-python",
       "year": "2026",
@@ -254,25 +274,6 @@
         "[GUIDE]"
       ],
       "summary": "Apache-2.0 open-source repository for NVIDIA DLI S-FX-43 enabling developers to build, coordinate, and sandbox autonomous AI agents using OpenClaw/Hermes harnesses and Brev launchables."
-    },
-    {
-      "title": "Codebase Memory MCP",
-      "url": "https://github.com/DeusData/codebase-memory-mcp",
-      "year": "2026",
-      "stars": 4,
-      "gh_stars": 48684,
-      "gh_license": "MIT",
-      "cncf_status": null,
-      "tags": [
-        "[AI-AGENTS]",
-        "[DE FACTO STANDARD]",
-        "[GRAPHRAG]",
-        "[KNOWLEDGE-GRAPH]",
-        "[MCP]",
-        "[SQLITE]",
-        "[TREE-SITTER]"
-      ],
-      "summary": "Codebase Memory MCP is an advanced code intelligence server that indexes entire repositories into a highly queryable, SQLite-backed knowledge graph utilizing tree-sitter. Curator Insight: It drastically reduces context window consumption for coding agents by enabling structural, semantic, and Cypher-based queries instead of flat file-system grepping. Live Grounding highlights its exceptional performance and privacy, operating entirely locally as a standalone binary while providing critical tooling for multi-agent codebases."
     },
     {
       "title": "LocalAI",

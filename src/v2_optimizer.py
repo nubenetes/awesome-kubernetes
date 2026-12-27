@@ -232,7 +232,7 @@ class V2VisionEngine:
         
         # 100% Comprehensive 2026 Taxonomy
         self.dimensions = {
-            "AI": ["ai-engineering", "forward-deployed-engineering", "ai-eng-core-stack", "ai-eng-app-frameworks", "ai-eng-infra-cloud", "ai-eng-prod-evals", "enterprise-ai-platforms", "ai-agents-mcp", "ai-rag-okf", "ai", "chatgpt", "mlops"],
+            "AI": ["ai-engineering", "forward-deployed-engineering", "ai-eng-core-stack", "ai-eng-app-frameworks", "ai-eng-infra-cloud", "ai-eng-prod-evals", "enterprise-ai-platforms", "ai-agents-mcp", "agentic-ai-stack", "ai-rag-okf", "ai", "chatgpt", "mlops"],
             "Architectural Foundations": ["introduction", "faq", "kubernetes", "linux", "git", "cloud-arch-diagrams", "matrix-table", "other-awesome-lists", "about"],
             "Platform & Site Reliability": ["sre", "devops", "developerportals", "scaffolding", "finops", "chaos-engineering", "performance-testing-with-jenkins-and-jmeter", "project-management-methodology", "project-management-tools", "qa", "test-automation-frameworks", "testops"],
             "Hardened Infrastructure": ["iac", "terraform", "pulumi", "crossplane", "ansible", "securityascode", "kubernetes-security", "aws-security", "devsecops", "kustomize", "liquibase"],
@@ -384,6 +384,7 @@ class V2VisionEngine:
                 ("kubernetes-operators-controllers", "K8s Operators"),
             ],
             "ai-agents-mcp": [
+                ("agentic-ai-stack", "Open-Source Agentic AI Stack"),
                 ("enterprise-ai-platforms", "Enterprise AI Platforms"),
                 ("ai-rag-okf", "RAG, OKF & Knowledge"),
                 ("ai", "Core AI & LLMs"),
@@ -391,7 +392,16 @@ class V2VisionEngine:
                 ("elearning", "AI Courses & E-Learning"),
                 ("chatgpt", "LLMs & Assistants"),
             ],
+            "agentic-ai-stack": [
+                ("ai-agents-mcp", "AI Agents & MCP"),
+                ("ai-rag-okf", "RAG, OKF & Knowledge"),
+                ("ai-eng-app-frameworks", "AI Engineering: App Frameworks"),
+                ("forward-deployed-engineering", "Forward Deployed Engineering (FDE)"),
+                ("enterprise-ai-platforms", "Enterprise AI Platforms"),
+                ("kubernetes-troubleshooting", "Kubernetes Troubleshooting"),
+            ],
             "ai-rag-okf": [
+                ("agentic-ai-stack", "Open-Source Agentic AI Stack"),
                 ("enterprise-ai-platforms", "Enterprise AI Platforms"),
                 ("ai-agents-mcp", "AI Agents & MCP"),
                 ("ai", "Core AI & LLMs"),
@@ -625,6 +635,7 @@ class V2VisionEngine:
                 ("ai-eng-prod-evals", "4. Evals & Observability"),
                 ("ai-rag-okf", "RAG, OKF & Knowledge"),
                 ("ai-agents-mcp", "AI Agents & MCP"),
+                ("agentic-ai-stack", "Open-Source Agentic AI Stack"),
                 ("enterprise-ai-platforms", "Enterprise AI Platforms"),
                 ("elearning", "AI Courses Hub"),
             ],
@@ -642,6 +653,7 @@ class V2VisionEngine:
                 ("ai-eng-prod-evals", "4. Evals & Observability"),
                 ("ai-rag-okf", "RAG, OKF & Knowledge"),
                 ("ai-agents-mcp", "AI Agents & MCP"),
+                ("agentic-ai-stack", "Open-Source Agentic AI Stack"),
             ],
             "ai-eng-infra-cloud": [
                 ("ai-engineering", "AI Engineering Roadmap"),
@@ -668,6 +680,7 @@ class V2VisionEngine:
             "forward-deployed-engineering": [
                 ("ai-engineering", "AI Engineering Roadmap"),
                 ("ai-agents-mcp", "AI Agents & MCP"),
+                ("agentic-ai-stack", "Open-Source Agentic AI Stack"),
                 ("ai-rag-okf", "RAG, OKF & Knowledge"),
                 ("enterprise-ai-platforms", "Enterprise AI Platforms"),
                 ("azure", "Microsoft Azure"),
@@ -1794,8 +1807,18 @@ class V2VisionEngine:
                     self.maturity_audit.append(audit_entry)
                 
                 hierarchy = list(item.get("hierarchy", []))
+                # Keep multi-hub items cleanly grouped on the 4-pillar agentic-ai-stack page
+                if orig_file == "agentic-ai-stack.md":
+                    if norm_url == "https://github.com/DeusData/codebase-memory-mcp":
+                        hierarchy = ["3. Agent Memory and Knowledge Graphs"]
+                    else:
+                        leaf_h = str(hierarchy[-1]).strip() if hierarchy else ""
+                        if not re.match(r"^[1-4]\.\s+", leaf_h):
+                            hierarchy = [item.get("v1_section") or "General Reference"]
+                        else:
+                            hierarchy = [leaf_h]
                 # Repair bogus fast_enrich fallback hierarchy when page is not kubernetes-tools.md
-                if (
+                elif (
                     orig_file != "kubernetes-tools.md"
                     and len(hierarchy) >= 2
                     and hierarchy[1] == "Kubernetes Tools"
@@ -5421,7 +5444,7 @@ class V2VisionEngine:
         with open(os.path.join(V2_DIR, "methodology.md"), "w") as f: f.write(methodology_md)
 
         special_file_set = {sa["file"] for sa in self.special_assets_rules.get("special_assets", [])}
-        archive_exempt_pages = special_file_set | {"introduction.md", "about.md", "ocp3.md"}
+        archive_exempt_pages = special_file_set | {"introduction.md", "about.md", "ocp3.md", "agentic-ai-stack.md"}
 
         async def _render_link_group(links_list: List[Dict], is_intro: bool, allow_archive: bool) -> str:
             if not allow_archive:
@@ -5523,8 +5546,8 @@ class V2VisionEngine:
                     md += "\n"
             return md
 
-        compact_exempt_files = special_file_set | {"jenkins.md", "introduction.md", "about.md", "other-awesome-lists.md"}
-        alpha_order_files = {"other-awesome-lists.md", "introduction.md", "about.md", "jenkins.md"}
+        compact_exempt_files = special_file_set | {"jenkins.md", "introduction.md", "about.md", "other-awesome-lists.md", "agentic-ai-stack.md"}
+        alpha_order_files = {"other-awesome-lists.md", "introduction.md", "about.md", "jenkins.md", "agentic-ai-stack.md"}
 
         for f_name, info in data.items():
             _slug_check = f_name[:-3] if f_name.endswith(".md") else f_name
@@ -6105,6 +6128,97 @@ class V2VisionEngine:
 
 """
                 _body = rag_okf_blueprint + _body
+
+            if f_name == "agentic-ai-stack.md":
+                agentic_stack_overview = """
+## The 4-Pillar Open-Source Agentic AI Stack (24 Verified Repositories)
+
+!!! info "Decomposing Production Agentic AI for DevOps, Cloud and Platform Engineers"
+    Every repository below was live-verified (`HTTP 200 OK`) against the GitHub REST API on **2026-12-27** and mapped into the four composable layers of modern open-source Agentic AI: **Harnesses** (execution loops & sandboxes), **Skills** (portable `SKILL.md` capabilities), **Memory** (persistent code & decision graphs), and **Tools** (gateways, context compression & external connectors).
+
+    - **Spelling fix applied:** `tt-ali/archify` returns `HTTP 404`; the canonical live repository is [**`tt-a1i/archify`**](https://github.com/tt-a1i/archify) (`Apache-2.0`).
+    - **Canonical org transfers resolved:** `Hmbown/Codewhale` → [**`codewhale-hq/Codewhale`**](https://github.com/codewhale-hq/Codewhale) · `Egonex-AI/Understand-Anything` → [**`KnowifyLab/Understand-Anything`**](https://github.com/KnowifyLab/Understand-Anything) · `diegosouzapw/OmniRoute` → [**`cheaper-inference/OmniRoute`**](https://github.com/cheaper-inference/OmniRoute).
+    - **Maintenance & license advisories:** [**`esengine/DeepSeek-Reasonix`**](https://github.com/esengine/DeepSeek-Reasonix) is **archived as of 2026-11-12** (final release `v2.61.0`, `MIT`, tagged `[LEGACY]`). Three repositories (`CodexPlusPlus`, `OpenViking`, `World Monitor`) use **`AGPL-3.0`** — review strong-copyleft terms before commercial SaaS redistribution.
+
+```mermaid
+flowchart LR
+    OP["Operator / ChatOps<br/>CLI, Slack, Web"] --> H["1. Agent Harness<br/>Loop, Rules, Sandbox"]
+    H --> S["2. Agent Skills<br/>SKILL.md Workflows"]
+    H --> M["3. Agent Memory<br/>Code Graphs & Docs"]
+    H --> T["4. Tools & Gateways<br/>Compression, Routing, MCP"]
+    T --> K["Kubernetes Cluster<br/>& Git Repositories"]
+```
+
+### Quick-Comparison Matrix by Pillar
+
+=== "1. Harnesses (6)"
+
+    | Repository | Stars | Language | License | Status | Best-Fit DevOps / Platform Use Case |
+    | :--- | ---: | :--- | :--- | :--- | :--- |
+    | [**affaan-m/ECC**](https://github.com/affaan-m/ECC) | `330k` | JavaScript | `MIT` | Active (`2026-12`) | Harness performance optimization, skills, memory & AgentShield scanning |
+    | [**DietrichGebert/ponytail**](https://github.com/DietrichGebert/ponytail) | `220k` | JavaScript | `MIT` | Active (`2026-12`) | Minimalist senior-dev ruleset preventing over-engineered diffs & IaC bloat |
+    | [**codewhale-hq/Codewhale**](https://github.com/codewhale-hq/Codewhale) | `41k` | Rust | `MIT` | Active (`2026-12`) | Model-agnostic Rust agent (terminal/web/desktop) with ACP & multi-agent split |
+    | [**BigPizzaV3/CodexPlusPlus**](https://github.com/BigPizzaV3/CodexPlusPlus) | `34k` | Rust | `AGPL-3.0` | Active (`2026-12`) | Unified extension host & local gateway for 50+ coding agents |
+    | [**nanocoai/nanoclaw**](https://github.com/nanocoai/nanoclaw) | `31k` | TypeScript | `MIT` | Active (`2026-12`) | Container-isolated always-on assistants with Slack/ChatOps integration |
+    | [**esengine/DeepSeek-Reasonix**](https://github.com/esengine/DeepSeek-Reasonix) | `36k` | Go | `MIT` | **Archived (`2026-11`)** | Reference Go coding-agent architecture (final `v2.61.0`; forkable only) |
+
+=== "2. Skills (6)"
+
+    | Repository | Stars | Language | License | Status | Best-Fit DevOps / Platform Use Case |
+    | :--- | ---: | :--- | :--- | :--- | :--- |
+    | [**tt-a1i/archify**](https://github.com/tt-a1i/archify) | `114k` | JavaScript | `Apache-2.0` | Active (`2026-12`) | Turn codebases & plans into 10 interactive diagram types & PR walkthroughs |
+    | [**mvanhorn/last30days-skill**](https://github.com/mvanhorn/last30days-skill) | `88k` | Python | `MIT` | Active (`2026-12`) | Recency-aware research across Reddit, X, HN, YouTube & 15+ sources |
+    | [**emilkowalski/skills**](https://github.com/emilkowalski/skills) | `69k` | Markdown | `MIT` | Active (`2026-12`) | UI, motion & design-engineering skills for IDPs and platform dashboards |
+    | [**ayghri/i-have-adhd**](https://github.com/ayghri/i-have-adhd) | `68k` | Python | `MIT` | Active (`2026-12`) | Action-first, concise output formatting ideal for on-call incident triage |
+    | [**alibaba/open-code-review**](https://github.com/alibaba/open-code-review) | `62k` | Go | `Apache-2.0` | Active (`2026-12`) | Hybrid deterministic + LLM code review catching NPE, XSS, SQLi & concurrency |
+    | [**virgiliojr94/book-to-skill**](https://github.com/virgiliojr94/book-to-skill) | `41k` | Python | `MIT` | Active (`2026-12`) | Convert runbooks, PDFs & books into progressive-disclosure `SKILL.md` packs |
+
+=== "3. Memory (6)"
+
+    | Repository | Stars | Language | License | Status | Best-Fit DevOps / Platform Use Case |
+    | :--- | ---: | :--- | :--- | :--- | :--- |
+    | [**KnowifyLab/Understand-Anything**](https://github.com/KnowifyLab/Understand-Anything) | `98k` | TypeScript | `MIT` | Active (`2026-12`) | Interactive teaching knowledge graphs for rapid repo onboarding & triage |
+    | [**colbymchenry/codegraph**](https://github.com/colbymchenry/codegraph) | `81k` | TypeScript | `MIT` | Active (`2026-12`) | Local Tree-sitter pre-indexed symbol graph cutting agent calls & tokens |
+    | [**DeusData/codebase-memory-mcp**](https://github.com/DeusData/codebase-memory-mcp) | `50k` | C | `MIT` | Active (`2026-12`) | Standalone C/SQLite persistent AST+infra graph via MCP & CBM Lens |
+    | [**volcengine/OpenViking**](https://github.com/volcengine/OpenViking) | `44k` | Python | `AGPL-3.0` | Active (`2026-12`) | Self-evolving context database unifying memory, RAG & reusable skills |
+    | [**garrytan/gbrain**](https://github.com/garrytan/gbrain) | `35k` | TypeScript | `MIT` | Active (`2026-12`) | Shared, cited Markdown memory across agents over MCP or CLI |
+    | [**rohitg00/agentmemory**](https://github.com/rohitg00/agentmemory) | `31k` | TypeScript | `Apache-2.0` | Active (`2026-12`) | Local-first cross-agent persistent memory with compact 400-token recall |
+
+=== "4. Tools (6)"
+
+    | Repository | Stars | Language | License | Status | Best-Fit DevOps / Platform Use Case |
+    | :--- | ---: | :--- | :--- | :--- | :--- |
+    | [**Panniantong/Agent-Reach**](https://github.com/Panniantong/Agent-Reach) | `126k` | Python | `MIT` | Active (`2026-12`) | Unified zero-API-fee web & social search CLI for coding agents |
+    | [**heygen-com/hyperframes**](https://github.com/heygen-com/hyperframes) | `115k` | TypeScript | `Apache-2.0` | Active (`2026-12`) | Agent-editable HTML-to-MP4 video framework for release & postmortem media |
+    | [**cheaper-inference/OmniRoute**](https://github.com/cheaper-inference/OmniRoute) | `97k` | TypeScript | `MIT` | Active (`2026-12`) | Unified `/v1` AI gateway: 541 providers, quota fallback, cache & compression |
+    | [**koala73/worldmonitor**](https://github.com/koala73/worldmonitor) | `96k` | TypeScript | `AGPL-3.0` | Active (`2026-12`) | Real-time OSINT intelligence dashboard, REST API & MCP server |
+    | [**headroomlabs-ai/headroom**](https://github.com/headroomlabs-ai/headroom) | `83k` | Python | `Apache-2.0` | Active (`2026-12`) | Compresses logs, JSON & RAG chunks (60–95% fewer tokens) as proxy or MCP |
+    | [**tinyfish-io/tinyfish-cookbook**](https://github.com/tinyfish-io/tinyfish-cookbook) | `2.4k` | TypeScript | `MIT` | Active (`2026-12`) | Practical starter recipes for web search, fetch & browser-agent flows |
+
+??? tip "Weekend Challenge Blueprint: Build a Safe Kubernetes Failure-Investigation Agent"
+    Compose the four pillars into a strictly **read-only** cluster troubleshooting agent (zero destructive verbs, zero Secret access):
+
+    1. **Harness ([`NanoClaw`](https://github.com/nanocoai/nanoclaw) or [`Codewhale`](https://github.com/codewhale-hq/Codewhale) / [`ECC`](https://github.com/affaan-m/ECC))** — Isolate every investigation session inside its own container with bounded loop iterations and Slack/CLI escalation gates.
+    2. **Skills ([`Archify`](https://github.com/tt-a1i/archify) + [`book-to-skill`](https://github.com/virgiliojr94/book-to-skill) + read-only `k8s-skills`)** — Turn internal SRE runbooks into on-demand skills, render blast-radius architecture diagrams, and enforce allow-listed `kubectl` triage commands (see [AI Agents and MCP](ai-agents-mcp.md)).
+    3. **Memory ([`Codebase Memory MCP`](https://github.com/DeusData/codebase-memory-mcp) + [`CodeGraph`](https://github.com/colbymchenry/codegraph) + [`GBrain`](https://github.com/garrytan/gbrain))** — Correlate failing Pods with recent Helm/Terraform/GitOps changes and cite prior postmortem decisions stored in Markdown.
+    4. **Tools ([`Headroom`](https://github.com/headroomlabs-ai/headroom) + [`OmniRoute`](https://github.com/cheaper-inference/OmniRoute) + read-only `kubernetes-mcp-server`)** — Compress noisy `kubectl logs` and JSON event dumps (`60–95%` fewer tokens), route LLM calls with quota-aware fallback, and verify findings against [Kubernetes Troubleshooting](kubernetes-troubleshooting.md).
+
+    ```yaml
+    # Minimal Read-Only Kubernetes RBAC for an Investigation Agent (Placeholders Only)
+    apiVersion: rbac.authorization.k8s.io/v1
+    kind: ClusterRole
+    metadata:
+      name: agentic-triage-readonly
+    rules:
+      - apiGroups: ["", "apps", "batch", "networking.k8s.io"]
+        resources: ["pods", "pods/log", "events", "services", "deployments", "replicasets", "statefulsets", "jobs", "ingresses"]
+        verbs: ["get", "list", "watch"]
+    # Never grant secrets, exec, port-forward, or mutating verbs (create/patch/delete).
+    ```
+
+"""
+                _body = agentic_stack_overview + _body
+                assert "The 4-Pillar Open-Source Agentic AI Stack" in _body, "Safety assertion failed: Agentic AI Stack overview skipped in V2 agentic-ai-stack.md!"
 
             if f_name == "ocp5.md":
                 ocp5_blueprint = """
