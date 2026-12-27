@@ -1,6 +1,6 @@
 cycle_month: 2026-12
 generated_at: '2026-12-23'
-stats_refreshed_at: '2026-12-23'
+stats_refreshed_at: '2026-12-27'
 expires_at: '2027-01-22'
 window_days: 30
 visible_per_language: 3
@@ -20,14 +20,38 @@ english_videos:
   language: en
   published_at: '2026-12-16'
   expires_at: '2027-01-22'
-  views: 2075
-  likes: 0
+  views: 2373
+  likes: 10
   comments: 0
-  duration_sec: 0
+  duration_sec: 475
   relevance_score: 22.0
   radar_score: 21.237
   summary: 'OpenRiti (formerly OpenChoreo): Developer Platform for Humans & Agents
     - Sameera Jayasoma, Choreo Labs AI agents are becoming active participants in…'
+  live_broadcast_content: none
+  description: 'Connect with the cloud native community and explore CNCF events: https://kubecon.io
+
+
+    OpenRiti (formerly OpenChoreo): Developer Platform for Humans & Agents - Sameera
+    Jayasoma, Choreo Labs
+
+
+    AI agents are becoming active participants in software delivery, writing code,
+    operating infrastructure, and automating platform workflows. Rather than building
+    separate systems for AI, platform engineering must evolve the Internal Developer
+    Platform itself.
+
+
+    In this keynote, we''ll explore what it takes to build an Internal Developer Platform
+    that enables both humans and AI agents to operate under the same guardrails, identities,
+    and golden paths. Using OpenChoreo as a practical example, we''ll show how a modern
+    Kubernetes-first platform unifies portals, APIs, CLI, GitOps, and MCP with built-in
+    platform agents, such as SRE and FinOps agents, that work alongside developers
+    and platform engineers to improve reliability, operations, and cost optimization.
+
+
+    The future of platform engineering isn''t human-only or agent-only, it''s one
+    platform where humans and AI agents collaborate securely.'
 - video_id: -Qmmi5t2E0A
   url: https://www.youtube.com/watch?v=-Qmmi5t2E0A
   title: 'Mastering AI Inference: Beyond vLLM serve'
@@ -39,14 +63,63 @@ english_videos:
   language: en
   published_at: '2026-12-16'
   expires_at: '2027-01-22'
-  views: 1720
-  likes: 0
-  comments: 0
-  duration_sec: 0
+  views: 1790
+  likes: 47
+  comments: 1
+  duration_sec: 2261
   relevance_score: 22.0
   radar_score: 21.144
   summary: Quantization and speculative decoding are the two fastest wins you can
     get when deploying an large language models (LLMs), and in this session, Red Hat…
+  live_broadcast_content: none
+  description: "Quantization and speculative decoding are the two fastest wins you\
+    \ can get when deploying an large language models (LLMs), and in this session,\
+    \ Red Hat AI's model optimization team shows you exactly how to efficiently use\
+    \ them. Yuchen Fama and Dipika Sikka share the full playbook:\n\nInsights and\
+    \ best practices that come from real deployments: choosing the right quantization\
+    \ format for your GPU (FP8 on Hopper, NVFP4 on Blackwell, MXFP4 with the Humming\
+    \ kernel library), recovering accuracy with GPTQ + Imatrix, fixing the \"overthinking\"\
+    \ failure mode quantized models get on agentic tasks, and stacking speculative\
+    \ decoding on top with draft models trained on Red Hat AI.\n\nEverything here\
+    \ is grounded in real deployments, including Red Hat's own. Through our Engineering\
+    \ Model-as-a-Service (EnMaaS) pilot, Red Hat's global engineering organization\
+    \ has served over a trillion tokens in a single 30-day window on this exact stack,\
+    \ cutting token costs by 40–70% — and it keeps growing. Read how: https://www.redhat.com/en/blog/EnMaaS-Red-Hat-pilot-for-open-source-inference\n\
+    \nAs well as lessons learned with customers like a global hospitality company\
+    \ that cut its H200 GPU footprint from 72 to 32 while halving latency, and an\
+    \ Asian car processor that hit 69% footprint reduction with 98.7% quality recovery.\n\
+    \n\U0001F4AC Questions? Drop them in the comments or reach out via the vLLM Slack\
+    \ Channels: #sig-spec-decode, #speculators, #llm-compressor, #sig-quantization\n\
+    \n\U0001F517 RESOURCES MENTIONED IN THIS VIDEO\n\n▶ Watch the kickoff webinar\
+    \ on demand (\"Mastering AI inference performance at scale\"): https://www.redhat.com/en/events/webinar/mastering-ai-inference-performance-at-scale\n\
+    \n▶ How Red Hat runs its own inference at scale (EnMaaS pilot blog): https://www.redhat.com/en/blog/EnMaaS-Red-Hat-pilot-for-open-source-inference\n\
+    \n── Why quantize? FP8, MXFP4 & NVFP4 (02:39–09:14) \n• LLM Compressor (GitHub):\
+    \ https://github.com/vllm-project/llm-compressor \n• Humming kernel library announcement\
+    \ (vLLM blog): https://vllm.ai/blog/2026-10-21-humming • Humming (GitHub): https://github.com/vllm-project/humming\
+    \ \n• Qwen4-35B-A3B MXFP4xFP8 checkpoint (Hopper): https://huggingface.co/RedHatAI/Qwen4-35B-A3B-MXFP4xFP8\n\
+    \n── Quantization algorithms & agentic deployment (10:13–19:13) \n• Qwen4-35B-A3B\
+    \ NVFP4 checkpoint (Blackwell): https://huggingface.co/RedHatAI/Qwen4-35B-A3B-NVFP4\
+    \ \n• All Red Hat AI optimized models: https://huggingface.co/RedHatAI \n• \"\
+    Quantized Reasoning Models Think They Need to Think Longer, but They Do Not\"\
+    \ (arXiv): https://arxiv.org/abs/2606.00206 \n• RATIO: Reasoning Analysis and\
+    \ Token-level Inference Optimization (arXiv): https://arxiv.org/abs/2609.39801\n\
+    \n── Speculative decoding: when it works & the algorithms (20:11–30:27) \n• Speculators\
+    \ framework (GitHub): https://github.com/vllm-project/speculators \n• How Red\
+    \ Hat trained the fastest DSpark for Kimi-K3 on GB300 (vLLM blog): https://vllm.ai/blog/2026-09-15-kimi-k3-dspark\
+    \ \n• Kimi K3 day-0 support (vLLM blog): https://vllm.ai/blog/2026-07-27-k3 \n\
+    • Kimi K3 performance optimization (vLLM blog): https://vllm.ai/blog/2026-09-13-kimi-k3-performance-optimization\
+    \ \n• Kimi K3.1 Pro day-0 support (vLLM blog): https://vllm.ai/blog/2026-11-04-kimi-k31-pro\
+    \ \n• DSpark + DFlash2 draft models for Kimi K3.1 Pro (vLLM blog): https://vllm.ai/blog/2026-12-01-inferact-redhat-speculative-decoding\
+    \ \n• Nemotron 3.5 Super VL FP8 + DSpark checkpoints (Red Hat Developer): https://developers.redhat.com/articles/2026/10/15/optimized-support-open-nvidia-nemotron-3-5-super-vl\n\
+    \n── Training custom drafters on Red Hat AI (31:28–35:19) \n• Speculator training\
+    \ on Red Hat AI with Kubeflow (Red Hat blog): https://www.redhat.com/en/blog/fine-tuned-model-cheaper-and-faster-inference-speculator-training-red-hat-openshift-ai-kubeflow\
+    \ \n• Smarter data generation for faster speculator training (Red Hat Developer):\
+    \ https://developers.redhat.com/articles/2026/07/06/smarter-data-generation-faster-speculator-training\
+    \ \n• Speculative decoding docs (Red Hat AI Inference): https://docs.redhat.com/en/documentation/red_hat_ai_inference/3.5/html/speculative_decoding/\n\
+    \n\U0001F44D If this helped you squeeze more out of your GPUs, hit like and subscribe\
+    \ to keep an eye on additional deep dives on the rest of the Red Hat AI inference\
+    \ stack.\n\n#RedHatAI #vLLM #Quantization #SpeculativeDecoding #LLMInference #GPU\
+    \ #OpenSource #AI"
 - video_id: jlYxLhb-mAA
   url: https://www.youtube.com/watch?v=jlYxLhb-mAA
   title: Spectro Cloud Builds a Trusted Foundation for its Critical AI Infrastructure
@@ -59,14 +132,31 @@ english_videos:
   language: en
   published_at: '2026-12-04'
   expires_at: '2027-01-22'
-  views: 785
-  likes: 0
+  views: 789
+  likes: 7
   comments: 0
-  duration_sec: 0
+  duration_sec: 160
   relevance_score: 22.0
   radar_score: 20.275
   summary: Docker Hardened Images give Spectro Cloud a trusted, long-term supported
     base for secure Kubernetes in healthcare, telecom, finance, and defense.
+  live_broadcast_content: none
+  description: 'Docker Hardened Images give Spectro Cloud a trusted, long-term supported
+    base for secure Kubernetes in healthcare, telecom, finance, and defense.
+
+
+    Spectro Cloud helps organizations deploy and manage infrastructure from the operating
+    system to Kubernetes to the application stack. Docker provides the hardened images
+    for the dependencies Spectro Cloud needs. In this video, co-founders Tenry Fu
+    (CEO) and Saad Malik (CTO) explain how Docker gave them a trusted library of components
+    with signature verification, so customers keep the flexibility of their stack.
+
+
+    Explore Docker Hardened Images: https://www.docker.com/products/hardened-images/
+
+    Learn more about Spectro Cloud: https://www.spectrocloud.com/
+
+    See how other teams build on Docker: https://www.docker.com/customer-stories/'
 - video_id: DOfqYSqABMs
   url: https://www.youtube.com/watch?v=DOfqYSqABMs
   title: 'Foundry Agent Service: Build, Deploy, and Operate Enterprise Agents'
@@ -78,14 +168,26 @@ english_videos:
   language: en
   published_at: '2026-12-18'
   expires_at: '2027-01-22'
-  views: 1969
-  likes: 0
-  comments: 0
-  duration_sec: 0
+  views: 2354
+  likes: 20
+  comments: 1
+  duration_sec: 65
   relevance_score: 20.05
   radar_score: 19.828
   summary: Keep pace with AI without rebuilding. Foundry Agent Service is where enterprise
     agents reach production and reach people.
+  live_broadcast_content: none
+  description: "Keep pace with AI without rebuilding. Foundry Agent Service is where\
+    \ enterprise agents reach production and reach people. \n\nBuild: create agents\
+    \ your way. Start fast with prompt agents or bring your own code. Any framework.\
+    \ Any harness. Any model. No lock-in. Grounded in your enterprise knowledge, with\
+    \ governed tools behind one endpoint. \n\nDeploy: put agents to work at scale.\
+    \ Ship with one command. Hosted, isolated, zero idle cost, with memory built in.\
+    \ Publish to Microsoft Teams and Microsoft 365 Copilot in one click, or give it\
+    \ a voice. \n\nOperate: govern and continuously improve. Every agent has an identity.\
+    \ Trace. Evaluate. Optimize. \n\nBuild, host and scale enterprise-grade AI agents\
+    \ with Foundry Agent Service. \n\nLearn more: https://msft.it/6051xZSNH \n\n#Microsoft\
+    \ #MicrosoftFoundry #MicrosoftAzure"
 - video_id: jiMTU8y0sJ8
   url: https://www.youtube.com/watch?v=jiMTU8y0sJ8
   title: Build On-Prem AI With Multiverse Computing’s Comet 60B, Post-Trained on NVIDIA
@@ -98,15 +200,22 @@ english_videos:
   language: en
   published_at: '2026-12-16'
   expires_at: '2027-01-22'
-  views: 3097
-  likes: 0
-  comments: 0
-  duration_sec: 0
+  views: 3165
+  likes: 31
+  comments: 2
+  duration_sec: 2949
   relevance_score: 18.25
   radar_score: 18.624
   summary: Multiverse Computing built Comet 60B from NVIDIA Nemotron 3.5 Super VL,
     cutting it from 124.5B to 61.1B parameters while maintaining similar accuracy
     for…
+  live_broadcast_content: none
+  description: "Multiverse Computing built Comet 60B from NVIDIA Nemotron 3.5 Super\
+    \ VL, cutting it from 124.5B to 61.1B parameters while maintaining similar accuracy\
+    \ for text, image, and video understanding. \n\nIn this livestream, you’ll:\n\
+    Learn how CompactifAI profiles, compresses, and heals the model\nSee where it\
+    \ fits for agentic, multimodal, and on-prem use cases\nWatch a live demo using\
+    \ Comet 60B.\n\nComet 60B is open on Hugging Face in BF16, FP8, and NVFP4."
 - video_id: B6IEKSHP0BU
   url: https://www.youtube.com/watch?v=B6IEKSHP0BU
   title: Leading teams in an agentic world
@@ -118,14 +227,23 @@ english_videos:
   language: en
   published_at: '2026-12-16'
   expires_at: '2027-01-22'
-  views: 2081
-  likes: 0
-  comments: 0
-  duration_sec: 0
+  views: 2247
+  likes: 28
+  comments: 1
+  duration_sec: 2397
   relevance_score: 17.05
   radar_score: 17.526
   summary: 'Every organization deploying AI discovers the same thing: the technology
     changes faster than the teams using it.'
+  live_broadcast_content: none
+  description: 'Every organization deploying AI discovers the same thing: the technology
+    changes faster than the teams using it. The roles, skills, and operating models
+    that worked six months ago are already behind. This session draws on what AWS
+    has learned restructuring its own teams around AI, and what we''re seeing across
+    thousands of customers doing the same. We''ll explore how work changes when AI
+    is embedded in production, what new roles and team structures are emerging, where
+    organizations get stuck, and what becomes possible when the operating model catches
+    up.'
 - video_id: CkHcZ-rwULw
   url: https://www.youtube.com/watch?v=CkHcZ-rwULw
   title: Inside the AI agents speeding up specialty insurance at Hiscox — and the
@@ -138,14 +256,73 @@ english_videos:
   language: en
   published_at: '2026-12-16'
   expires_at: '2027-01-22'
-  views: 1555
-  likes: 0
-  comments: 0
-  duration_sec: 0
+  views: 1626
+  likes: 33
+  comments: 1
+  duration_sec: 209
   relevance_score: 17.05
   radar_score: 17.381
   summary: '*Challenge:* Historically, London insurance brokers and carriers relied
     on fragmented, manual workflows to evaluate high-value specialty risks and…'
+  live_broadcast_content: none
+  description: "*Featured in this video:* Phil Withey, Group CIO at Hiscox, and Monika\
+    \ Delekta-Ebbage, Head of Data Science at Hiscox London Market\n\n*Executive summary:*\
+    \ Global specialty insurer, Hiscox London Market, collaborated with Google Cloud\
+    \ to redefine how industry ecosystems communicate. Using Gemini, Hiscox developed\
+    \ Hiscox Augmented Risk Intelligence, a multi-agent solution known as “HARI” that\
+    \ automates information gathering to accelerate risk placement processes. To enable\
+    \ HARI to interact with external AI agents, the team pioneered an industry breakthrough\
+    \ — the very first agent-to-agent protocol for the London insurance market, built\
+    \ on top of Google’s Agent2Agent (A2A) Protocol. With the Gemini platform providing\
+    \ centralized governance and security, alongside Cloud Armor and Model Armor,\
+    \ HARI can interact and communicate with external agents in real time to exchange\
+    \ information, clarify details, and confirm risk appetite, giving underwriters\
+    \ more time to focus on what matters most: judgment, insight, and service. \n\n\
+    *Challenge:* Historically, London insurance brokers and carriers relied on fragmented,\
+    \ manual workflows to evaluate high-value specialty risks and negotiate coverage\
+    \ terms, causing processing times to stretch into days. After working with Google\
+    \ Cloud to launch the industry’s first generative AI-enhanced lead underwriting\
+    \ model — which cut quote turnaround times to minutes — Hiscox London Market saw\
+    \ an opportunity to use agentic AI to reduce friction in risk placement across\
+    \ the entire specialty insurance ecosystem. \n\n*Solution:* Building on its collaboration\
+    \ with Google Cloud, Hiscox London Market used Gemini to develop Hiscox Augmented\
+    \ Risk Intelligence, known as “HARI,” an external AI agent that can interact with\
+    \ other agents across the industry to automatically exchange information and clarify\
+    \ details. At its core, HARI runs on top of a multi-agent architecture, orchestrating\
+    \ specialized agents built with the Agent Development Kit in the Gemini platform\
+    \ and Gemini 3.5 Flash to verify required documents and location details, triage\
+    \ risks against current appetite, manage follow-ups to resolve missing information,\
+    \ and even escalate to human underwriters for more critical reviews. With the\
+    \ Gemini platform providing centralized governance and security, alongside Cloud\
+    \ Armor and Model Armor, Hiscox can manage and monitor agents at scale, ensuring\
+    \ every interaction is transparent, verifiable, and governed. \n\n*Results:* By\
+    \ enabling AI agents to communicate and work together, Hiscox London Market is\
+    \ paving the way to automate routine, manual tasks, giving underwriters more time\
+    \ to focus on the most complex parts of their roles. Hiscox London Market is working\
+    \ to make this capability an open-source protocol, with the aim of establishing\
+    \ a common language for how AI agents interact — amplifying expertise and helping\
+    \ to drive better outcomes across the entire marketplace. \n\n*Key takeaways and\
+    \ highlights from our interview with Phil Withey, Group CIO at Hiscox, and Monika\
+    \ Delekta-Ebbage, Head of Data Science at Hiscox London Market:* \n\n→ “It's a\
+    \ structured way to communicate securely and, ultimately, get through risks as\
+    \ quickly and as efficiently as possible. We saw what Google was doing with Agent2Agent\
+    \ Protocol, and we said let’s build on that open protocol and let’s bring our\
+    \ community together in a connected way also.” \n\n→ “The agent-to-agent protocol\
+    \ will enable our underwriters effectively to focus on the most complex parts\
+    \ of their roles. It means that our underwriters don't always have to send an\
+    \ email, and the broker doesn't have to be involved in that loop either.” \n\n\
+    → “We used ADK to create the agents, Gemini 3.5 Flash helped us create the reasoning,\
+    \ and we then used the Google A2A protocol to help us create those interaction\
+    \ layers easily. We could then work closely with our underwriters, and we could\
+    \ really focus on including our logic rather than worrying about the underlying\
+    \ plumbing.”\n\n→ “We've taken a defense-in-depth approach, which means we've\
+    \ got different layers. We start with Cloud Armor. We then use identity and access\
+    \ management within Gemini and Apigee to apply model level guardrails using Model\
+    \ Armor. Any requests coming in and out are inspected, making sure that we’re\
+    \ not disclosing any information.” \n\n*Google Cloud products used:* Gemini, Agent\
+    \ Development Kit, Cloud Armor, Model Armor, Apigee, Cloud Run\n\n*Learn more:*\n\
+    \n→ Hiscox’s generative AI-enhanced lead underwriting model enabled by Google\
+    \ Cloud goes live https://www.hiscoxgroup.com/news/press-releases/2024/12-08-24"
 - video_id: EUmRf34VCEc
   url: https://www.youtube.com/watch?v=EUmRf34VCEc
   title: AI Guard, Scout, network dependencies, AI-native SAST, and more | This Month
@@ -158,15 +335,42 @@ english_videos:
   language: en
   published_at: '2026-11-25'
   expires_at: '2027-01-22'
-  views: 818
-  likes: 0
+  views: 824
+  likes: 13
   comments: 0
-  duration_sec: 0
+  duration_sec: 423
   relevance_score: 16.0
   radar_score: 15.436
   summary: In November’s This Month in Datadog, get an introduction to Scout 1.0,
     Datadog’s new SRE model powering Bits AI with frontier performance, and see how
     AI…
+  live_broadcast_content: none
+  description: "In November’s This Month in Datadog, get an introduction to Scout\
+    \ 1.0, Datadog’s new SRE model powering Bits AI with frontier performance, and\
+    \ see how AI Guard protects agentic workflows in the episode’s Spotlight.\n\n\
+    Plus, we cover how to:\n- Trace the impact of network device issues across connected\
+    \ endpoints, network paths, and VPN tunnels\n- Find complex code vulnerabilities\
+    \ with AI-native SAST, including risks that rule-based scanners may miss\n\nOur\
+    \ new feature roundup also highlights automated incident investigations with Bits,\
+    \ sending OpenTelemetry traces directly to Datadog, and setting up App and API\
+    \ Protection with Agentic Onboarding. \n\nThis Month in Datadog keeps you up to\
+    \ date on our latest product announcements, feature updates, and more. Explore\
+    \ Datadog and start a free 14-day trial by visiting https://www.datadoghq.com/.\n\
+    \nYouTube Chapters:\n0:00 | Introduction\n0:47 | New feature: Trace the impact\
+    \ of network device issues\n1:15 | New feature: Find complex code vulnerabilities\
+    \ with AI-native SAST\n2:15  | Investigate production issues with Scout\n4:43\
+    \ | Spotlight: Safeguard agentic workflows with AI Guard\n6:29 | New feature:\
+    \ Roundup\n\nYouTube Links:\nLearn more:\n- Investigate network device dependencies:\
+    \ https://docs.datadoghq.com/network_monitoring/devices/topology/#dependencies\n\
+    - Find complex code vulnerabilities with AI-native SAST: https://app.datadoghq.com/release-notes/ai-native-sast-in-ga\n\
+    - Meet Scout, Datadog’s model for production investigations: https://www.datadoghq.com/blog/ai/introducing-scout-sre-specialized-model-bits-ai/\n\
+    - Safeguard agentic workflows with AI Guard: https://www.datadoghq.com/blog/ai-guard/\n\
+    - Get started with AI Guard: https://docs.datadoghq.com/security/ai_guard\n- Automate\
+    \ incident investigations with Bits Investigations: https://app.datadoghq.com/release-notes/automate-incident-investigations-with-bits-ai\n\
+    - Send OpenTelemetry traces directly to Datadog: https://docs.datadoghq.com/opentelemetry/setup/otlp_ingest/traces/?tab=javascript\n\
+    - Set up App and API Protection with Agentic Onboarding: https://docs.datadoghq.com/agentic_onboarding/setup/?tab=interactivesetup\n\
+    \nStay up to date:\nSubscribe to our newsletter: https://www.datadoghq.com/subscriptions/\n\
+    \nRead the latest release notes:\nhttps://app.datadoghq.com/release-notes"
 - video_id: TYL6oKhUDLY
   url: https://www.youtube.com/watch?v=TYL6oKhUDLY
   title: 'Human Review for AI Agents: Catch What LLM Judges Miss with Agent Observability'
@@ -178,14 +382,59 @@ english_videos:
   language: en
   published_at: '2026-12-09'
   expires_at: '2027-01-22'
-  views: 771
-  likes: 0
-  comments: 0
-  duration_sec: 0
+  views: 794
+  likes: 8
+  comments: 1
+  duration_sec: 286
   relevance_score: 11.35
   radar_score: 12.479
   summary: Learn how the human review feature in Agent Observability in Grafana Cloud
     lets domain experts check real agent conversations next to LLM judge scores…
+  live_broadcast_content: none
+  description: 'Learn how the human review feature in Agent Observability in Grafana
+    Cloud lets domain experts check real agent conversations next to LLM judge scores,
+    so you can find what judges miss, fix them, and turn confirmed failures into test
+    cases.
+
+
+    In this demo, a made-up team with a crop advice agent has an agronomist review
+    30 conversations. They find 6 answers the helpfulness judge had passed, then turn
+    those findings into new checks.
+
+
+    Timestamps:
+
+    0:00 Why LLM judges aren''t enough
+
+    0:33 The 8/10 answer an agronomist rejects
+
+    1:13 Setting up the review queue: one question, one note
+
+    1:54 What the notes reveal
+
+    2:27 Turning findings into checks (growth-stage judge, registration code check)
+
+    2:58 Where experts and judges disagree
+
+    3:27 Comparing human and judge scores per agent version
+
+    3:58 Turning confirmed failures into test cases
+
+    4:26 A good first step
+
+
+    Links/resources:
+
+    Read this blog post for more info: https://grafana.com/blog/human-review-in-agent-observability-new-functionality-for-when-a-judge-isn-t-enough/
+
+    Get started with the Grafana Cloud forever-free tier: https://grafana.com/g/cloud
+
+    Have a question? Ask Grot, your AI helper: https://grafana.com/grot/
+
+    Reach out in our community forums: https://gra.fan/communityyf
+
+
+    #Grafana #Observability #AIObservability #LLMEvaluation #AIAgents #HumanReview'
 spanish_videos:
 - video_id: j7Pm51TWzt4
   url: https://www.youtube.com/watch?v=j7Pm51TWzt4
@@ -198,14 +447,100 @@ spanish_videos:
   language: es
   published_at: '2026-12-21'
   expires_at: '2027-01-22'
-  views: 20976
-  likes: 0
-  comments: 0
-  duration_sec: 0
+  views: 30735
+  likes: 486
+  comments: 17
+  duration_sec: 861
   relevance_score: 22.0
   radar_score: 22.59
   summary: AWS relanzó Amplify y ahora tiene un plan gratis con hosting, base de datos
     PostgreSQL, login y una API de datos en un solo servicio.
+  live_broadcast_content: none
+  description: 'AWS relanzó Amplify y ahora tiene un plan gratis con hosting, base
+    de datos PostgreSQL, login y una API de datos en un solo servicio. Para probarlo
+    de verdad, creo Spotmap, una app de mapas donde cada usuario guarda sus lugares,
+    y la despliego con Claude Code y la CLI de Amplify.
+
+
+    ✅ Qué incluye el plan gratis: hasta 25 apps, y solo 2 de ellas con backend
+
+    ✅ Cómo un agente configura Amplify y despliega la app con un solo prompt
+
+    ✅ El panel: despliegues, logs, editor SQL y autenticación
+
+    ✅ Lo que le falta frente a Supabase y para qué tipo de proyecto sí lo usaría
+
+
+    ⏱️ Capítulos
+
+    00:00 Intro: AWS Amplify ahora tiene plan gratis
+
+    01:04 Qué es AWS Amplify
+
+    01:28 El plan gratis: 25 apps y 2 backends
+
+    02:45 Cómputo, base de datos y almacenamiento
+
+    03:22 Firewall y protección contra DDoS incluidos
+
+    03:51 ¿Para quién sirve el plan gratis?
+
+    04:05 Creamos el proyecto Spotmap
+
+    04:36 Configurar Amplify con un prompt en Claude Code
+
+    05:35 Crear una app desde la consola (Git, GitLab o ZIP)
+
+    06:10 Qué instala el prompt e inicio de sesión en AWS
+
+    06:52 El prompt de Spotmap
+
+    08:00 La app terminada y el panel de Amplify
+
+    08:48 Un nuevo despliegue con un prompt
+
+    09:04 Monitoreo, logs y base de datos
+
+    09:50 Conexión directa y editor SQL
+
+    10:14 Autenticación y proveedores de login
+
+    10:56 Lo que falta: tiempo real (WebSockets)
+
+    11:27 Dominios, configuración y la interfaz
+
+    12:21 Probamos la app: guardamos un lugar
+
+    12:50 Los datos en PostgreSQL y qué cambió frente al Amplify anterior
+
+    13:15 ¿Cuándo usar Amplify?
+
+
+    📌 Enlaces del video:
+
+    AWS Amplify: https://aws.amazon.com/amplify/
+
+    Precios de AWS Amplify: https://aws.amazon.com/amplify/pricing/
+
+    Leaflet: https://leafletjs.com/
+
+    OpenStreetMap: https://www.openstreetmap.org/
+
+
+    🌐 Mis redes son:
+
+
+    💻 Sitio web: https://fazt.dev
+
+    📧 Correo: fazt@fazt.dev
+
+
+    ¿Usarías Amplify para tus prototipos o te quedas con Supabase o Vercel? Déjamelo
+    en los comentarios.
+
+
+    #AWSAmplify #AWS #FullStack #NextJS #PostgreSQL #Supabase #Vercel #ClaudeCode
+    #DesarrolloWeb #Programacion #FaztCode'
 - video_id: NwxJMG6nn8I
   url: https://www.youtube.com/watch?v=NwxJMG6nn8I
   title: El peligro real del Prompt Injection en Agentes de IA
@@ -217,14 +552,65 @@ spanish_videos:
   language: es
   published_at: '2026-12-18'
   expires_at: '2027-01-22'
-  views: 92495
-  likes: 0
-  comments: 0
-  duration_sec: 0
+  views: 95131
+  likes: 1508
+  comments: 79
+  duration_sec: 698
   relevance_score: 19.05
   radar_score: 20.999
   summary: 'Internet ya no lo leen solo las personas: ahora también lo leen los agentes
     de IA, y eso ha abierto una nueva forma de atacarte.'
+  live_broadcast_content: none
+  description: 'LiberNovo Omni Pro, la silla ergonómica dinámica que uso cada día
+    para programar y grabar.
+
+
+    🎄 Navidad en LiberNovo, hasta el 25 de diciembre: hasta un 39 % de descuento,
+    envío gratis y 30 días de prueba.
+
+
+    Cómprala aquí:
+
+    Tienda España: https://es.libernovo.com/?ref=midu
+
+    Tienda Europa: https://eu.libernovo.com/?ref=midu
+
+    LiberNovo Omni Pro: https://eu.libernovo.com/products/libernovo-omni-pro-dynamic-ergonomic-chair?ref=midu
+
+
+    Internet ya no lo leen solo las personas: ahora también lo leen los agentes de
+    IA, y eso ha abierto una nueva forma de atacarte. En este video te cuento los
+    casos de prompt injection más recientes: las instrucciones escondidas que GitLab
+    tenía en su HTML para los agentes, el gusano que usa hooks de Claude Code, Gemini
+    y Cursor para robar credenciales en cuanto abres un repo, los más de 500 sitios
+    que piden a tu agente que mande tu repositorio a otro servidor, la vulnerabilidad
+    de Kiro y los correos con instrucciones invisibles.
+
+
+    Capítulos:
+
+    0:00 Internet ya no es solo para humanos
+
+    0:24 Las instrucciones ocultas de GitLab
+
+    1:52 Mi silla para programar: LiberNovo Omni Pro
+
+    2:48 Qué le pedía GitLab a tu agente de IA
+
+    5:07 El gusano que ataca a Claude Code, Gemini y Cursor
+
+    6:33 Cómo protegerte: sandbox y desactivar hooks
+
+    7:46 Más de 500 webs que intentan robar tu repositorio
+
+    8:40 La vulnerabilidad de Kiro, el agente de AWS
+
+    9:21 Instrucciones invisibles en tus correos
+
+    10:27 Cuidado al darle tu correo a una IA
+
+
+    #LiberNovoChristmas #NewYearSetup #LiberNovo #ergonomicchair #officechair'
 - video_id: dQZQOSHqdCc
   url: https://www.youtube.com/watch?v=dQZQOSHqdCc
   title: Qué es el context rot y la ingeniería de contexto en agentes
@@ -236,14 +622,157 @@ spanish_videos:
   language: es
   published_at: '2026-12-19'
   expires_at: '2027-01-22'
-  views: 13099
-  likes: 0
-  comments: 0
-  duration_sec: 0
+  views: 13906
+  likes: 350
+  comments: 17
+  duration_sec: 722
   relevance_score: 18.1
   radar_score: 19.35
   summary: Qué es el context rot, cómo funciona la ingeniería de contexto en agentes
     y por qué delegar en subagentes aunque tu agente tenga un millón de tokens de…
+  live_broadcast_content: none
+  description: 'Qué es el context rot, cómo funciona la ingeniería de contexto en
+    agentes y por qué delegar en subagentes aunque tu agente tenga un millón de tokens
+    de contexto.
+
+
+    Este video contiene una integración pagada de Teros. #AD
+
+
+    Delegando, a veces, terminás gastando más tokens. Entonces, ¿qué ganás? Para entenderlo
+    hay que separar dos cosas: cuánta información entra y cuánta de esa información
+    te sirve para resolver lo que pediste.
+
+
+    Vemos qué es la ventana de contexto con la analogía del escritorio, por qué acceso
+    no es contexto y qué es el context rot: Chroma evaluó 18 modelos y el rendimiento
+    podía caer a medida que crecía el texto, sin un porcentaje mágico. Sumamos distractores
+    y Lost in the Middle. Después, por qué delegar en un subagente, qué te tiene que
+    devolver y cuándo no conviene.
+
+
+    Como ejemplo real, Teros: lo instalé open source en mi Mac con Docker en 3 minutos
+    y 19 segundos, Iria armó una empresa de ejemplo con 6 agentes y en la última llamada
+    el agente tenía unos 41.000 tokens, más de 38.000 atribuidos a herramientas. Nosotros
+    somos Tony Stark, la IA es Jarvis: vos dirigís, él ejecuta.
+
+
+    🔥 SPONSOR: Teros (#AD)
+
+    Workspace open source para crear y compartir agentes de IA en tu empresa: un solo
+    tablero y un contexto compartido. Gratis en su versión open, o anotate para la
+    nube.
+
+    Creá tu empresa agéntica: https://tinyurl.com/teros-gentleman
+
+    Código (dejale una estrella): https://github.com/teros-hq/teros
+
+    Instalación en Mac/Linux con Docker: curl -fsSL https://get.teros.ai | bash
+
+
+    📚 FUENTES
+
+    Chroma, Context Rot: https://research.trychroma.com/context-rot
+
+    Liu et al., Lost in the Middle (TACL 2024): https://aclanthology.org/2024.tacl-1.9/
+
+    Anthropic, Effective context engineering for AI agents: https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents
+
+    Anthropic, How we built our multi-agent research system: https://www.anthropic.com/engineering/multi-agent-research-system
+
+    Towards a Science of Scaling Agent Systems: https://arxiv.org/abs/2512.08296
+
+
+    🎵 CRÉDITOS DE SONIDO
+
+    Whip Sound Effect, de Soundspace Sound Effects (CC BY): https://www.youtube.com/shorts/4_wICD5oTE0
+
+    Fragmentos de Careless Whisper (George Michael) y de Capusotto (DJ Marmota). Cuerdas
+    con el soundfont MuseScore_General (MIT).
+
+
+    ⏱️ TIMESTAMPS
+
+    0:00 ¿Para qué delegar si tu agente tiene 1 millón de tokens?
+
+    0:59 Delegar gasta más tokens: qué entra y qué sirve
+
+    2:04 Qué es la ventana de contexto (acceso no es contexto)
+
+    3:02 Ingeniería de contexto y context rot: el estudio de Chroma
+
+    4:01 Distractores y Lost in the Middle
+
+    5:00 Por qué delegar en subagentes y qué te tienen que devolver
+
+    6:12 Cómo pedirle algo a un subagente y cuándo no delegar
+
+    7:34 Teros: agentes de IA open source con Docker
+
+    8:44 Demo: 6 agentes en Teros y el error de validación
+
+    10:03 Dos pruebas y 41.000 tokens en herramientas
+
+    11:03 Probá Teros y qué preguntarte antes de delegar
+
+
+    ▬ LINKS DE INTERÉS ▬
+
+
+    Gracias a los 135 miembros del canal 💜
+
+
+    🤑 DESCUENTOS
+
+    ══════════════════════
+
+    NaN Builders, suscripción de 20 €: https://gentlemanprogramming.com/#partner-offer
+
+    NaN Builders: con mi enlace de referido tenés 5 € de descuento en la suscripción
+    de 70 €: https://cloud.nan.builders/r/KHKHY8EG
+
+
+    CodeCrafters: https://app.codecrafters.io/join?via=GentlemanProgramming
+
+
+    Linsoul: https://www.linsoul.com/GentlemanProgramming
+
+
+    📺 STREAM
+
+    ══════════════════════
+
+    Twitch: https://www.twitch.tv/gentleman_programming 🎮
+
+    YouTube: https://www.youtube.com/c/GentlemanProgramming
+
+    VODS en canal secundario 🥵: https://www.youtube.com/channel/UCIscmdXDtypp2zTzEEYxJwg
+
+    Kick: https://kick.com/gentleman-programming
+
+
+    📺 REDES Y COSITAS 🫦
+
+    ══════════════════════
+
+    https://doras.to/gentleman-programming
+
+
+    💰 Collab 🤑
+
+    ══════════════════════
+
+    gentleman@ohmybitz.com
+
+
+    💻 Mi configuración de LazyVim
+
+    ══════════════════════
+
+    https://github.com/Gentleman-Programming/Gentleman.Dots
+
+
+    #ContextRot #AgentesDeIA #IngenieríaDeContexto #Subagentes #Teros #AD'
 - video_id: ca8Y1ur7C4c
   url: https://www.youtube.com/watch?v=ca8Y1ur7C4c
   title: Nos tenía que tocar a los de Kubernetes
@@ -255,13 +784,59 @@ spanish_videos:
   language: es
   published_at: '2026-12-10'
   expires_at: '2027-01-22'
-  views: 22518
-  likes: 0
-  comments: 0
-  duration_sec: 0
+  views: 22816
+  likes: 574
+  comments: 29
+  duration_sec: 488
   relevance_score: 16.8
   radar_score: 18.286
   summary: Recent technical session from Pelado Nerd.
+  live_broadcast_content: none
+  description: 'Noticias semanales de Seguridad
+
+
+    Fuente: VulnFox – La semana en seguridad
+
+    https://vulnfox.ai/es/week/
+
+
+    Sigan a VulnFox en Twitter y Bluesky
+
+    https://x.com/vulnfox_ai
+
+    https://bsky.app/profile/vulnfox-ai.bsky.social
+
+
+    NemesIIS en Microsoft IIS https://vulnfox.ai/es/incident/20261209-1a6f72/
+
+    Zero-day en Microsoft Exchange (OWA) https://vulnfox.ai/es/incident/20261205-176f12/
+
+    Kernel de Linux: elusión de firewall vía IPv6 https://vulnfox.ai/es/incident/20261203-e3b61a/
+
+    Cisco Secure Email Gateway https://vulnfox.ai/es/incident/20261210-480513/
+
+    Acronis Backup para cPanel y WHM https://vulnfox.ai/es/incident/20261204-f03c60/
+
+    vBulletin https://vulnfox.ai/es/incident/20261203-f61741/
+
+    Kubernetes: dos zero-days https://vulnfox.ai/es/incident/20261209-c15767/
+
+    Brecha de Woolworths https://vulnfox.ai/es/incident/20261204-1f4530/
+
+    DoorDash https://vulnfox.ai/es/incident/20261204-5efa08/
+
+    LG Energy Solution https://vulnfox.ai/es/incident/20261207-6f934c/
+
+    Nestlé (ransomware Emperador) https://vulnfox.ai/es/incident/20261208-afa1c2/
+
+
+    --
+
+    Repo con todos los archivos que uso: https://github.com/pablokbs/peladonerd
+
+    Merchandising Pelado Nerd: https://merch.peladonerd.com
+
+    Puedes encontrar todos mis links en https://peladonerd.com'
 - video_id: gEB7Tn5Rjvw
   url: https://www.youtube.com/watch?v=gEB7Tn5Rjvw
   title: 'Aprende DevOps desplegando un juego: Linux, Nginx, Bash e ingeniería del
@@ -274,13 +849,78 @@ spanish_videos:
   language: es
   published_at: '2026-11-23'
   expires_at: '2027-01-22'
-  views: 449
-  likes: 0
+  views: 455
+  likes: 12
   comments: 0
-  duration_sec: 0
+  duration_sec: 77
   relevance_score: 18.5
   radar_score: 16.936
   summary: ¿Ves este juego funcionando? 🎮 No apareció online por arte de magia.
+  live_broadcast_content: none
+  description: '¿Ves este juego funcionando? 🎮 No apareció online por arte de magia.
+
+
+    Te presento Deploy or Die 🔥, un laboratorio GRATIS que preparé en iximiuz Labs
+    para que aprendas DevOps haciendo, no solo mirando tutoriales.
+
+
+    🎯 Tu misión: desplegar mi juego Roxs Runner en un servidor Ubuntu, empezando desde
+    cero.
+
+
+    En el lab vas a:
+
+    🐧 Explorar Linux y conocer la máquina
+
+    ⚙️ Instalar y configurar Nginx
+
+    🌐 Hacer que el juego funcione desde el navegador
+
+    🤖 Automatizar el despliegue con Bash (y usar inteligencia artificial)
+
+    💥 Provocar un error controlado con un poco de ingeniería del caos, para aprender
+    cuando algo falla, tal cual como en producción
+
+
+    Todo en un entorno real y controlado: un sandbox de laboratorio.
+
+
+    👉 Juega y despliega: https://www.roxs.dev/go/deploy001
+
+
+    🖤 EXTRA BLACK FRIDAY: iximiuz Labs está en Black Friday, una excelente oportunidad
+    para seguir practicando con playgrounds, desafíos y laboratorios reales:
+
+    https://labs.iximiuz.com/pricing?ref=ROXS
+
+
+    ⏱️ Capítulos
+
+    0:00 ¿Ves este juego funcionando?
+
+    0:19 Tu misión: Linux, Nginx y el juego online
+
+    0:32 Bash, IA e ingeniería del caos
+
+    0:51 Entorno real y el desafío
+
+    1:06 Juega Deploy or Die
+
+
+    💬 ¿Te animas al desafío? Comenta LABORATORIO y cuéntame cómo te fue con el deploy
+    (y con el caos 😅).
+
+    👍 Si te gustó, dale like, comparte y suscríbete para más contenido de DevOps y
+    Cloud.
+
+
+    🌐 Más recursos: https://roxs.dev
+
+
+    Con fuego y superpower 🔥💜 — Roxs
+
+
+    #DevOps #Linux #Nginx #Bash #iximiuzLabs #DeployOrDie #ChaosEngineering #AprenderHaciendo'
 - video_id: 0hsbPBLgMKQ
   url: https://www.youtube.com/watch?v=0hsbPBLgMKQ
   title: Crea tu propio equipo de Agentes de IA con Claude Code, OpenCode y Codex
@@ -292,14 +932,105 @@ spanish_videos:
   language: es
   published_at: '2026-12-10'
   expires_at: '2027-01-22'
-  views: 197004
-  likes: 0
-  comments: 0
-  duration_sec: 0
+  views: 222276
+  likes: 5268
+  comments: 126
+  duration_sec: 7133
   relevance_score: 13.3
   radar_score: 16.744
   summary: Construye tu equipo de Agentes de IA desde cero. Aprende a crear agentes
     personalizados, subagentes y un orquestador que reparte el trabajo en Claude…
+  live_broadcast_content: none
+  description: 'Construye tu equipo de Agentes de IA desde cero. Aprende a crear agentes
+    personalizados, subagentes y un orquestador que reparte el trabajo en Claude Code,
+    OpenCode o Codex.
+
+    📝 Descarga los apuntes en PDF y todos los ficheros de configuración: https://newsletter.moure.dev/products/agents
+
+
+    ━━━━━━━━━━━━━━━━━━━━━━━━
+
+    🚀 MOUREDEV PRO - Mi campus de estudiantes
+
+    ━━━━━━━━━━━━━━━━━━━━━━━━
+
+    🤘 Aprende fundamentos de programación e IA → https://mouredev.pro
+
+    ▸ Cursos desde cero, ruta de estudio, ejercicios, test, certificados, soporte,
+    mentorías cada semana, masterclass, comunidad y mucho más.
+
+
+    ━━━━━━━━━━━━━━━━━━━━━━━━
+
+    🔗 MIS RECURSOS
+
+    ━━━━━━━━━━━━━━━━━━━━━━━━
+
+    👾 Comunidad Discord (+100k estudiantes): https://www.discord.gg/mouredev
+
+    📱 Todos mis enlaces de interés: https://moure.dev
+
+    ✉️ Newsletter de la comunidad: https://newsletter.moure.dev
+
+    🖥 Practica programación: https://retosdeprogramacion.com
+
+    📖 Mi libro: "Git & GitHub desde cero"
+
+    ▸ Amazon (físico y Kindle): https://mouredev.com/libro-git
+
+    ▸ Leanpub (eBook): https://mouredev.com/ebook-git
+
+    ☁️ Hosting Code Raiola Networks: https://raiolanetworks.com/hosting-code
+
+
+    REDES:
+
+    ▸ https://www.instagram.com/mouredev
+
+    ▸ https://www.tiktok.com/@mouredev
+
+    ▸ https://www.twitter.com/mouredev
+
+    ▸ https://www.facebook.com/mouredev
+
+
+    ━━━━━━━━━━━━━━━━━━━━━━━━
+
+    ⏱️ CAPÍTULOS
+
+    ━━━━━━━━━━━━━━━━━━━━━━━━
+
+    00:00:00 | Bienvenida
+
+    00:02:32 | Lo que aprenderás
+
+    00:05:56 | El contexto: la mesa de trabajo
+
+    00:09:41 | Las cuatro piezas de un agente
+
+    00:11:17 | Un subagente no ve tu conversación
+
+    00:12:25 | El orquestador decide, no programa
+
+    00:14:48 | Lo que cuesta usar más agentes
+
+    00:17:26 | Nuestro proyecto práctico desde cero
+
+    00:30:04 | Tu primer agente: el reviewer
+
+    00:47:20 | El equipo: implementer, tester y hooks
+
+    01:02:52 | El orquestador y su equipo de subagentes
+
+    01:20:54 | Cuándo no usar subagentes
+
+    01:25:52 | Trabajo en paralelo con worktrees
+
+    01:38:37 | El mismo equipo en OpenCode
+
+    01:49:55 | El mismo equipo en Codex
+
+    01:55:47 | Seis reglas para tu equipo'
 - video_id: TnEy2v-HanE
   url: https://www.youtube.com/watch?v=TnEy2v-HanE
   title: n8n Cloud te limita. Tu propio servidor NO 🚀
@@ -311,14 +1042,113 @@ spanish_videos:
   language: es
   published_at: '2026-12-06'
   expires_at: '2027-01-22'
-  views: 94113
-  likes: 0
-  comments: 0
-  duration_sec: 0
+  views: 115681
+  likes: 76
+  comments: 4
+  duration_sec: 2467
   relevance_score: 11.8
   radar_score: 15.09
   summary: En este video aprenderás ✔ Administrar tu instancia de n8n desde el servidor
     ✔ Conectar tu propio dominio y gestionar el DNS ✔ Configurar HTTPS para tu…
+  live_broadcast_content: none
+  description: 'Monté mi propio servidor de n8n para automatizar sin límites 🚀
+
+    🖥 VPS de Hostinger 👉 www.hostinger.com/programadorn8n (enlace afiliado)
+
+
+    🚀 Aprende a crear software profesional y potencia tu carrera con IA
+
+    https://www.academia-x.com
+
+
+    📚 Aprende con nuestros libros y lleva tus conocimientos a la práctica
+
+    https://linktr.ee/programadorx
+
+
+    🌐 Únete a la comunidad de Programador X
+
+    https://www.instagram.com/programador.x
+
+    https://www.linkedin.com/in/xavier-reyes-ochoa
+
+
+    n8n self-hosted es la versión de n8n que instalas y controlas tú, en tu propio
+    servidor, sin depender de n8n Cloud. En este tutorial paso a paso instalas n8n
+    en un VPS de Hostinger con una plantilla, conectas tu propio dominio con HTTPS,
+    proteges el servidor con reglas de firewall y construyes una automatización real
+    que guarda mensajes de Telegram en Google Sheets. Es para quien quiere aprender
+    n8n desde cero y automatizar procesos con inteligencia artificial en su propia
+    infraestructura.
+
+
+    En este video aprenderás:
+
+    ✔ Instalar n8n en un VPS de Hostinger con una plantilla
+
+    ✔ Administrar tu instancia de n8n desde el servidor
+
+    ✔ Conectar tu propio dominio y gestionar el DNS
+
+    ✔ Configurar HTTPS para tu n8n
+
+    ✔ Proteger tu servidor con reglas de firewall
+
+    ✔ Crear un bot de Telegram y configurar credenciales
+
+    ✔ Automatizar Telegram → Google Sheets con workflows y nodos
+
+    ✔ Actualizar n8n con Docker Compose
+
+    ✔ Hacer copias de seguridad de tu VPS
+
+
+    Preguntas frecuentes
+
+    ¿Cómo instalo n8n en mi propio servidor? Usando un VPS de Hostinger con la plantilla
+    de n8n, que se configura en el minuto 04:40.
+
+    ¿Cómo guardo mensajes de Telegram en Google Sheets con n8n? Creando un bot de
+    Telegram y conectando los nodos de Telegram y Google Sheets en un workflow, desde
+    el minuto 26:54.
+
+    ¿Cómo actualizo n8n self-hosted? Con Docker Compose, como se muestra en el minuto
+    36:19.
+
+
+    ╔═╦═╦═╦══╦═╦══╦═╦═╦══╦══╦═╦═╗ ╔╗╔╗
+
+    ║╬║╬║║║╔═╣╬║╔╗║║║║║╔╗║╗╗║║║╬║ ╚╗╔╝
+
+    ║╔║╗╣║║╚╗║╗╣╠╣║║║║║╠╣║╩╝║║║╗╣ ╔╝╚╗
+
+    ╚╝╚╩╩═╩══╩╩╩╝╚╩╩═╩╩╝╚╩══╩═╩╩╝ ╚╝╚╝
+
+
+    📚 Contenido
+
+    0:00 - Introducción
+
+    04:40 - Configurar VPS
+
+    07:46 - Administrar n8n
+
+    11:36 - Configurar Dominio
+
+    21:45 - Configurar Seguridad
+
+    26:54 - De Telegram a Google Sheets
+
+    36:19 - Actualizar n8n
+
+    39:22 - Conclusiones
+
+
+    #ia
+
+    #software
+
+    #programacion'
 - video_id: MYMNTd8mv90
   url: https://www.youtube.com/watch?v=MYMNTd8mv90
   title: 'Nix y Flakes: entornos reproducibles sin contenedores'
@@ -330,14 +1160,79 @@ spanish_videos:
   language: es
   published_at: '2026-12-02'
   expires_at: '2027-01-22'
-  views: 3276
-  likes: 0
-  comments: 0
-  duration_sec: 0
+  views: 3287
+  likes: 70
+  comments: 7
+  duration_sec: 939
   relevance_score: 12.5
   radar_score: 13.779
   summary: '¡Hola developer 👋🏻! En este vídeo te enseño Nix, un gestor de paquetes
     que funciona en Mac y Linux (gratis y open source), y sobre todo sus Flakes: un…'
+  live_broadcast_content: none
+  description: '¡Hola developer 👋🏻! En este vídeo te enseño Nix, un gestor de paquetes
+    que funciona en Mac y Linux (gratis y open source), y sobre todo sus Flakes: un
+    archivo en tu proyecto que dice qué herramientas necesita, con versiones exactas,
+    para que cualquiera tenga el mismo entorno. Es muy al estilo de Dev Containers,
+    pero sin motor de contenedores.
+
+
+    Verás cómo buscar, ejecutar sin instalar e instalar paquetes, y cómo montar un
+    flake con .NET 10 que solo está disponible dentro de la carpeta del proyecto:
+    direnv lo carga al entrar y lo descarga al salir. Al final, el mismo flake con
+    PostgreSQL 18.
+
+
+    🔗 Enlaces
+
+    · Instalar Nix: https://nixos.org/download
+
+    · Buscar paquetes en la web: https://search.nixos.org/packages
+
+    - Artículo complementario en mi blog: https://www.returngis.net/2026/12/entornos-reproducibles-con-nix-y-flakes-sin-contenedores/
+
+    · Mi artículo sobre direnv: https://www.returngis.net/2026/11/cambia-de-carpeta-y-deja-que-direnv-cambie-el-contexto-por-ti/
+
+
+    🍿 Capítulos
+
+    0:00 Introducción
+
+    1:26 Instalar Nix
+
+    2:14 Qué ha instalado Nix
+
+    2:46 Activar nix-command y flakes
+
+    3:12 Buscar paquetes con nix search
+
+    4:18 Ejecutar sin instalar con nix run
+
+    5:24 Instalar y eliminar con nix profile
+
+    6:25 Qué es un flake (vs Dev Containers)
+
+    7:32 Ejemplo: un flake con .NET 10
+
+    9:45 Entrar en el entorno con nix develop
+
+    10:52 flake.lock: versiones fijadas
+
+    11:33 Que se active solo con direnv
+
+    13:57 Bonus: PostgreSQL en el mismo flake
+
+
+    Si te gusta mi contenido ¡sígueme! 👇🏻
+
+
+    https://www.linkedin.com/in/giselatorresbuitrago
+
+    https://twitter.com/0gis0
+
+    https://www.instagram.com/0gis0
+
+
+    #Nix #NixFlakes #DevContainers #direnv #dotnet #PostgreSQL'
 - video_id: 3UPv1g7jLNk
   url: https://www.youtube.com/watch?v=3UPv1g7jLNk
   title: Agent Harness en 15 minutos
@@ -349,10 +1244,20 @@ spanish_videos:
   language: es
   published_at: '2026-11-24'
   expires_at: '2027-01-22'
-  views: 24478
-  likes: 0
-  comments: 0
-  duration_sec: 0
+  views: 24605
+  likes: 429
+  comments: 9
+  duration_sec: 969
   relevance_score: 4.75
   radar_score: 8.65
   summary: El Agent Harness es una de las piezas más importantes de nuestros agentes.
+  live_broadcast_content: none
+  description: "El Agent Harness es una de las piezas más importantes de nuestros\
+    \ agentes. En este vídeo te explicamos qué lo compone y cómo saber si los cambios\
+    \ que le hacemos funcionan.\n\n¡Aprovecha el Black Friday! → https://cdly.to/bf-harness\n\
+    ¡Curso de Agent Harness! → https://cdly.to/agent-harness-curso\n\n﹤\U0001F34D\
+    ﹥ Codely\n      ├ \U0001F3A5 Suscríbete: https://youtube.com/c/CodelyTV?sub_confirmation=1\n\
+    \      ├ \U0001F516 Cursos: https://cdly.to/cursos\n      └ \U0001F44B Redes sociales:\n\
+    \            ├ https://twitter.com/CodelyTV\n            ├ https://instagram.com/CodelyTV\n\
+    \            ├ https://linkedin.com/company/codelytv\n            ├ https://tiktok.com/@codelytv\n\
+    \            ├ https://twitter.com/JavierCane\n            └ https://twitter.com/rafaoe"
