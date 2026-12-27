@@ -268,7 +268,12 @@ def extract_blueprints_catalog(index_md: str) -> List[Dict]:
             cat_slug = deep_url.partition("#")[0].strip("/") or "devops"
             cat_title = get_readable_category(cat_slug)
 
-            repos = sorted(set(re.findall(r"https://github\.com/nubenetes/[A-Za-z0-9_.-]+", block)))
+            nubenetes_repos = sorted(set(re.findall(r"https://github\.com/nubenetes/[A-Za-z0-9_.-]+", block)))
+            tagged_repos = re.findall(
+                r"\[[^\]]*🐙[^\]]*\]\((https://github\.com/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+)\)",
+                block,
+            )
+            repos = list(dict.fromkeys(nubenetes_repos + tagged_repos))
             videos_found = set(
                 v.replace("&amp;", "&")
                 for v in re.findall(

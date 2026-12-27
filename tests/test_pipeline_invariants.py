@@ -1329,6 +1329,47 @@ class TestPipelineInvariants(unittest.TestCase):
 
         self.assertEqual(broken, [], f"Broken V2 internal links/anchors: {broken}")
 
+    def test_azure_platform_engineering_lab_blueprint_invariants(self):
+        import xml.etree.ElementTree as ET
+
+        svg_path = os.path.join(
+            REPO_ROOT,
+            "docs",
+            "images",
+            "nubenetes_azure_platform_engineering_lab_golden_paths.svg",
+        )
+        self.assertTrue(os.path.isfile(svg_path), "Missing Azure Platform Engineering Lab SVG")
+        ET.parse(svg_path)
+
+        v2_iac_path = os.path.join(REPO_ROOT, "v2-docs", "iac.md")
+        with open(v2_iac_path, "r", encoding="utf-8") as f:
+            iac_md = f.read()
+        for token in (
+            "## Architectural Blueprint: Self-Service Azure Platform Engineering Lab",
+            "web-app-v1",
+            "container-app-v1",
+            "aks-workload-v1",
+            "AZURE_ABSENT",
+            "https://github.com/Jamonygr/azure-platform-engineering-lab",
+            "https://github.com/Jamonygr/azure-platform-engineering-lab/blob/main/wiki/README.md",
+        ):
+            self.assertIn(token, iac_md)
+        self.assertNotIn("lnkd.in", iac_md)
+        self.assertNotIn("linkedin.com", iac_md)
+
+        bp_json_path = os.path.join(REPO_ROOT, "v2-docs", "api", "blueprints.json")
+        with open(bp_json_path, "r", encoding="utf-8") as f:
+            bp_data = json.load(f)
+        self.assertGreaterEqual(bp_data["count"], 104)
+        matches = [
+            bp for bp in bp_data["blueprints"]
+            if "azure platform engineering lab" in bp["title"].lower()
+        ]
+        self.assertEqual(len(matches), 1, f"Expected 1 Azure Platform Engineering Lab blueprint, found {len(matches)}")
+        bp = matches[0]
+        self.assertIn("https://github.com/Jamonygr/azure-platform-engineering-lab", bp["repo_urls"])
+        self.assertNotIn("AI & MLOps", bp["roles"])
+
 
 if __name__ == "__main__":
     unittest.main()
