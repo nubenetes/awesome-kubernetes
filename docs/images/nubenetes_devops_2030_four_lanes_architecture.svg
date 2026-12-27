@@ -1,0 +1,258 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">DevOps 2030 Strategic Premise — The Four High-Leverage Specialization Lanes</title>
+  <desc id="desc">Original dark-slate Nubenetes visual architecture blueprint illustrating the bifurcation of generalist DevOps into four specialized Cloud-Native lanes by 2030 (AI-Native DevOps, Platform Engineering, SRE and Security-as-Code, and Architect and Leadership) plus the Two-Lane Mastery Rule showing the four winning Pi-shaped pairings versus the 0-lane and 4-lane noise trap.</desc>
+  <defs>
+    <style>
+      .font { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .h1 { font-size: 20.5px; font-weight: 800; fill: #F8FAFC; }
+      .sub { font-size: 11.4px; font-weight: 500; fill: #94A3B8; }
+      .band-title { font-size: 11.2px; font-weight: 800; letter-spacing: 0.8px; }
+      .card-title { font-size: 13.5px; font-weight: 800; fill: #F8FAFC; }
+      .card-sub { font-size: 10.6px; font-weight: 700; }
+      .body { font-size: 10.4px; font-weight: 500; fill: #CBD5E1; }
+      .body-sm { font-size: 9.7px; font-weight: 500; fill: #CBD5E1; }
+      .muted { font-size: 9.5px; font-weight: 500; fill: #94A3B8; }
+      .pill { font-size: 9.4px; font-weight: 800; letter-spacing: 0.45px; }
+      .tag { font-size: 9px; font-weight: 700; letter-spacing: 0.25px; }
+      .num-badge { font-size: 9.5px; font-weight: 900; fill: #090E1A; }
+    </style>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1E293B"/>
+    </pattern>
+    <linearGradient id="hdr-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B2942"/>
+      <stop offset="50%" stop-color="#11192E"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <linearGradient id="card-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#131D33"/>
+      <stop offset="100%" stop-color="#0E1729"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1600" height="1120" fill="#090E1A" rx="16"/>
+  <rect width="1600" height="1120" fill="url(#dots)" rx="16" opacity="0.65"/>
+
+  <!-- ==================== HEADER BANNER (y=18..94) ==================== -->
+  <rect x="28" y="18" width="1544" height="76" rx="12" fill="url(#hdr-bg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="30" width="120" height="52" rx="10" fill="#0B223D" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="104" y="52" text-anchor="middle" class="font" font-size="11.2" font-weight="900" fill="#7DD3FC">NUBENETES</text>
+  <text x="104" y="70" text-anchor="middle" class="font" font-size="9.6" font-weight="800" fill="#A5B4FC">2030 THESIS</text>
+  <text x="180" y="50" class="font h1">DevOps 2030 Strategic Premise — The Four High-Leverage Specialization Lanes</text>
+  <text x="180" y="74" class="font sub">From Generalist YAML &amp; Script Glue (2015–2025) to Focused Architectural Mastery (2027–2030) · Pick 1–2 Lanes Max or Fade Into Noise</text>
+  <rect x="1144" y="36" width="412" height="40" rx="10" fill="#132238" stroke="#34D399" stroke-width="1.4"/>
+  <text x="1350" y="60" text-anchor="middle" class="font pill" fill="#6EE7B7">4 LANES · PI-SHAPED 2-LANE CAP · ZERO TICKET-OPS</text>
+
+  <!-- ==================== BAND 1: BIFURCATION PREMISE STRIP (y=108..174) ==================== -->
+  <rect x="28" y="108" width="758" height="66" rx="11" fill="#21101C" stroke="#FB7185" stroke-opacity="0.72" stroke-width="1.3"/>
+  <rect x="44" y="121" width="248" height="20" rx="5" fill="#4C0519" stroke="#FB7185" stroke-width="1"/>
+  <text x="168" y="135" text-anchor="middle" class="font pill" fill="#FDA4AF">✕  FADING GENERALIST ERA (2015–2025)</text>
+  <text x="306" y="135" class="font body" fill="#FCE7F3" font-style="italic">Commoditized by coding and operations agents.</text>
+  <text x="44" y="160" class="font muted" fill="#FDA4AF">One "DevOps" generalist hand-scripting CI Bash, copy-pasting Helm YAML, and chasing manual ticket queues.</text>
+
+  <circle cx="800" cy="141" r="19" fill="#090E1A" stroke="#38BDF8" stroke-width="1.8"/>
+  <text x="800" y="145" text-anchor="middle" class="font" font-size="9.2" font-weight="900" fill="#7DD3FC">2030</text>
+
+  <rect x="814" y="108" width="758" height="66" rx="11" fill="#0A211C" stroke="#34D399" stroke-opacity="0.72" stroke-width="1.3"/>
+  <rect x="830" y="121" width="298" height="20" rx="5" fill="#064E3B" stroke="#34D399" stroke-width="1"/>
+  <text x="979" y="135" text-anchor="middle" class="font pill" fill="#6EE7B7">✓  NUBENETES 2030 PREMISE (4 LANES)</text>
+  <text x="1142" y="135" class="font body" fill="#ECFDF5" font-weight="700">Everything else is tool-sprawl noise.</text>
+  <text x="830" y="160" class="font muted" fill="#A7F3D0">Cloud-Native operations splits into 4 specialized lanes. Elite profiles anchor deeply in 1 primary + 1 adjacent lane (2 max).</text>
+
+  <!-- ==================== BAND 2: THE FOUR 2030 SPECIALIZATION LANES (y=188..692) ==================== -->
+  <rect x="28" y="188" width="1544" height="504" rx="12" fill="#0D1526" stroke="#334155" stroke-width="1.4"/>
+  <rect x="44" y="200" width="444" height="22" rx="6" fill="#0B223D" stroke="#38BDF8" stroke-width="1"/>
+  <text x="266" y="215" text-anchor="middle" class="font band-title" fill="#7DD3FC">1. THE FOUR HIGH-LEVERAGE CLOUD-NATIVE LANES BY 2030</text>
+  <text x="502" y="215" class="font muted">Choose intentional architectural ownership — the generalist "do-everything YAML glue" role does not survive automation</text>
+  <text x="1554" y="215" text-anchor="end" class="font tag" fill="#7DD3FC">SPECIALIZE OR COMMODITIZE</text>
+
+  <!-- LANE 01: AI-NATIVE DEVOPS (x=44, y=234, w=366, h=442) -->
+  <rect x="44" y="234" width="366" height="442" rx="11" fill="url(#card-dark)" stroke="#38BDF8" stroke-opacity="0.72" stroke-width="1.5"/>
+  <rect x="44" y="234" width="366" height="6" rx="3" fill="#38BDF8"/>
+  <rect x="60" y="252" width="196" height="22" rx="6" fill="#38BDF8"/>
+  <text x="158" y="267" text-anchor="middle" class="font num-badge">LANE 01 · AI-NATIVE DEVOPS</text>
+  <text x="60" y="298" class="font card-title">Agentic CI/CD &amp; Autonomous</text>
+  <text x="60" y="316" class="font card-title">Delivery Pipelines</text>
+  <text x="60" y="338" class="font card-sub" fill="#7DD3FC">From hand-scripted YAML → governed agents</text>
+  <line x1="60" y1="350" x2="394" y2="350" stroke="#1E293B" stroke-width="1"/>
+
+  <text x="60" y="372" class="font tag" fill="#94A3B8">LEGACY GLUE REPLACED</text>
+  <text x="60" y="388" class="font body">Manually writing Jenkinsfiles, Bash deploy</text>
+  <text x="60" y="404" class="font body">scripts, and repetitive PR triage checklists.</text>
+
+  <text x="60" y="432" class="font tag" fill="#7DD3FC">2027–2030 CORE OWNERSHIP</text>
+  <text x="60" y="448" class="font body">• Agent harnesses, sandboxes &amp; MCP servers</text>
+  <text x="60" y="466" class="font body">• Eval-gated CI/CD &amp; deterministic tests</text>
+  <text x="60" y="484" class="font body">• Keyless OIDC &amp; blast-radius guardrails</text>
+  <text x="60" y="502" class="font body">• Autonomous rollback &amp; progressive delivery</text>
+  <text x="60" y="520" class="font body">• Human-in-the-loop PR / .tfplan sign-off</text>
+
+  <rect x="60" y="542" width="334" height="58" rx="7" fill="#0B223D" stroke="#0284C7" stroke-width="1"/>
+  <text x="72" y="560" class="font tag" fill="#7DD3FC">REFERENCE STACK (2026–2030)</text>
+  <text x="72" y="578" class="font mono" font-size="9.4" fill="#E0F2FE">GitHub Actions · MCP · Argo Rollouts</text>
+  <text x="72" y="592" class="font mono" font-size="9.4" fill="#E0F2FE">Dagger · Promptfoo / DeepEval · Rulesets</text>
+
+  <rect x="60" y="614" width="334" height="46" rx="7" fill="#0A1426" stroke="#334155" stroke-width="1"/>
+  <text x="72" y="632" class="font tag" fill="#94A3B8">PRIMARY NUBENETES HUBS</text>
+  <text x="72" y="649" class="font body-sm" fill="#7DD3FC" font-weight="700">/cicd/ · /ai-agents-mcp/ · /gitops/</text>
+
+  <!-- LANE 02: PLATFORM ENGINEERING (x=426, y=234, w=366, h=442) -->
+  <rect x="426" y="234" width="366" height="442" rx="11" fill="url(#card-dark)" stroke="#2DD4BF" stroke-opacity="0.72" stroke-width="1.5"/>
+  <rect x="426" y="234" width="366" height="6" rx="3" fill="#2DD4BF"/>
+  <rect x="442" y="252" width="218" height="22" rx="6" fill="#2DD4BF"/>
+  <text x="551" y="267" text-anchor="middle" class="font num-badge">LANE 02 · PLATFORM ENGINEERING</text>
+  <text x="442" y="298" class="font card-title">Internal Developer Platforms</text>
+  <text x="442" y="316" class="font card-title">&amp; Self-Service Golden Paths</text>
+  <text x="442" y="338" class="font card-sub" fill="#5EEAD4">From ticket queues → infra as a product API</text>
+  <line x1="442" y1="350" x2="776" y2="350" stroke="#1E293B" stroke-width="1"/>
+
+  <text x="442" y="372" class="font tag" fill="#94A3B8">LEGACY GLUE REPLACED</text>
+  <text x="442" y="388" class="font body">Every squad reinventing Terraform modules,</text>
+  <text x="442" y="404" class="font body">Helm charts, IAM roles, and cluster wiring.</text>
+
+  <text x="442" y="432" class="font tag" fill="#5EEAD4">2027–2030 CORE OWNERSHIP</text>
+  <text x="442" y="448" class="font body">• Self-service Golden Paths &amp; API contracts</text>
+  <text x="442" y="466" class="font body">• Control-plane abstractions (CRDs / Claims)</text>
+  <text x="442" y="484" class="font body">• Multi-tenant K8s, GPU &amp; VM virtualization</text>
+  <text x="442" y="502" class="font body">• Declarative GitOps fleet reconciliation</text>
+  <text x="442" y="520" class="font body">• DevEx adoption metrics &amp; zero click-ops</text>
+
+  <rect x="442" y="542" width="334" height="58" rx="7" fill="#0E2E2B" stroke="#0D9488" stroke-width="1"/>
+  <text x="454" y="560" class="font tag" fill="#5EEAD4">REFERENCE STACK (2026–2030)</text>
+  <text x="454" y="578" class="font mono" font-size="9.4" fill="#CCFBF1">Backstage · Crossplane / Kro · OpenTofu</text>
+  <text x="454" y="592" class="font mono" font-size="9.4" fill="#CCFBF1">Argo CD · Flux · Kamaji · vCluster</text>
+
+  <rect x="442" y="614" width="334" height="46" rx="7" fill="#0A1426" stroke="#334155" stroke-width="1"/>
+  <text x="454" y="632" class="font tag" fill="#94A3B8">PRIMARY NUBENETES HUBS</text>
+  <text x="454" y="649" class="font body-sm" fill="#5EEAD4" font-weight="700">/developerportals/ · /crossplane/ · /iac/</text>
+
+  <!-- LANE 03: SRE & SECURITY-AS-CODE (x=808, y=234, w=366, h=442) -->
+  <rect x="808" y="234" width="366" height="442" rx="11" fill="url(#card-dark)" stroke="#F59E0B" stroke-opacity="0.72" stroke-width="1.5"/>
+  <rect x="808" y="234" width="366" height="6" rx="3" fill="#F59E0B"/>
+  <rect x="824" y="252" width="234" height="22" rx="6" fill="#F59E0B"/>
+  <text x="941" y="267" text-anchor="middle" class="font num-badge">LANE 03 · SRE &amp; SECURITY-AS-CODE</text>
+  <text x="824" y="298" class="font card-title">Converged Reliability &amp;</text>
+  <text x="824" y="316" class="font card-title">Zero-Trust Policy-as-Code</text>
+  <text x="824" y="338" class="font card-sub" fill="#FCD34D">Reliability and security merge into one job</text>
+  <line x1="824" y1="350" x2="1158" y2="350" stroke="#1E293B" stroke-width="1"/>
+
+  <text x="824" y="372" class="font tag" fill="#94A3B8">LEGACY GLUE REPLACED</text>
+  <text x="824" y="388" class="font body">Late PDF security checklists, noisy alerts,</text>
+  <text x="824" y="404" class="font body">and siloed post-incident firefighting teams.</text>
+
+  <text x="824" y="432" class="font tag" fill="#FCD34D">2027–2030 CORE OWNERSHIP</text>
+  <text x="824" y="448" class="font body">• SLO error budgets &amp; governed AIOps SRE</text>
+  <text x="824" y="466" class="font body">• Automated admission policy (CEL / Rego)</text>
+  <text x="824" y="484" class="font body">• Kernel eBPF networking &amp; OTel FinOps</text>
+  <text x="824" y="502" class="font body">• Workload identity (SPIFFE) &amp; SLSA L3</text>
+  <text x="824" y="520" class="font body">• Continuous Chaos drills &amp; EU DORA DR</text>
+
+  <rect x="824" y="542" width="334" height="58" rx="7" fill="#2A1D0C" stroke="#B45309" stroke-width="1"/>
+  <text x="836" y="560" class="font tag" fill="#FCD34D">REFERENCE STACK (2026–2030)</text>
+  <text x="836" y="578" class="font mono" font-size="9.4" fill="#FEF3C7">Cilium eBPF · Kyverno · OPA · Native CEL</text>
+  <text x="836" y="592" class="font mono" font-size="9.4" fill="#FEF3C7">OTel · SPIFFE · Cosign · Velero · Chaos</text>
+
+  <rect x="824" y="614" width="334" height="46" rx="7" fill="#0A1426" stroke="#334155" stroke-width="1"/>
+  <text x="836" y="632" class="font tag" fill="#94A3B8">PRIMARY NUBENETES HUBS</text>
+  <text x="836" y="649" class="font body-sm" fill="#FCD34D" font-weight="700">/sre/ · /securityascode/ · /monitoring/</text>
+
+  <!-- LANE 04: ARCHITECT & LEADERSHIP (x=1190, y=234, w=366, h=442) -->
+  <rect x="1190" y="234" width="366" height="442" rx="11" fill="url(#card-dark)" stroke="#818CF8" stroke-opacity="0.72" stroke-width="1.5"/>
+  <rect x="1190" y="234" width="366" height="6" rx="3" fill="#818CF8"/>
+  <rect x="1206" y="252" width="246" height="22" rx="6" fill="#818CF8"/>
+  <text x="1329" y="267" text-anchor="middle" class="font num-badge">LANE 04 · ARCHITECT &amp; LEADERSHIP</text>
+  <text x="1206" y="298" class="font card-title">Cross-Cloud Strategy, FinOps</text>
+  <text x="1206" y="316" class="font card-title">&amp; Engineering Leadership</text>
+  <text x="1206" y="338" class="font card-sub" fill="#C7D2FE">Step above YAML → own systems &amp; people</text>
+  <line x1="1206" y1="350" x2="1540" y2="350" stroke="#1E293B" stroke-width="1"/>
+
+  <text x="1206" y="372" class="font tag" fill="#94A3B8">LEGACY GLUE REPLACED</text>
+  <text x="1206" y="388" class="font body">Tuning individual YAML keys in silos without</text>
+  <text x="1206" y="404" class="font body">connecting architecture to business P&amp;L.</text>
+
+  <text x="1206" y="432" class="font tag" fill="#C7D2FE">2027–2030 CORE OWNERSHIP</text>
+  <text x="1206" y="448" class="font body">• Multi-cloud, Sovereign &amp; Neocloud topology</text>
+  <text x="1206" y="466" class="font body">• Euro (€) unit economics &amp; GPU/Lakehouse TCO</text>
+  <text x="1206" y="484" class="font body">• AI Act / DORA / NIS2 executive risk trade-offs</text>
+  <text x="1206" y="502" class="font body">• Team Topologies, Culture Add &amp; DevEx flow</text>
+  <text x="1206" y="520" class="font body">• Architecture Decision Records (ADRs)</text>
+
+  <rect x="1206" y="542" width="334" height="58" rx="7" fill="#1E1B4B" stroke="#6366F1" stroke-width="1"/>
+  <text x="1218" y="560" class="font tag" fill="#C7D2FE">REFERENCE FRAMEWORKS (2026–2030)</text>
+  <text x="1218" y="578" class="font mono" font-size="9.4" fill="#E0E7FF">CAF / WAF · EU Sovereign · FinOps (€)</text>
+  <text x="1218" y="592" class="font mono" font-size="9.4" fill="#E0E7FF">Team Topologies · DORA · ADRs · Build/Buy</text>
+
+  <rect x="1206" y="614" width="334" height="46" rx="7" fill="#0A1426" stroke="#334155" stroke-width="1"/>
+  <text x="1218" y="632" class="font tag" fill="#94A3B8">PRIMARY NUBENETES HUBS</text>
+  <text x="1218" y="649" class="font body-sm" fill="#C7D2FE" font-weight="700">/finops/ · /eu-sovereign-cloud/ · /ai-eng/</text>
+
+  <!-- ==================== BAND 3: THE TWO-LANE MASTERY RULE (y=706..1048) ==================== -->
+  <rect x="28" y="706" width="1544" height="342" rx="12" fill="#0D1526" stroke="#34D399" stroke-opacity="0.58" stroke-width="1.4"/>
+  <rect x="44" y="718" width="602" height="22" rx="6" fill="#064E3B" stroke="#34D399" stroke-width="1"/>
+  <text x="345" y="733" text-anchor="middle" class="font band-title" fill="#6EE7B7">2. THE NUBENETES TWO-LANE RULE — ANCHOR IN 1 PRIMARY + 1 ADJACENT LANE (2 MAX)</text>
+  <text x="660" y="733" class="font muted">Pi-shaped depth creates Staff/Principal leverage</text>
+  <text x="1554" y="733" text-anchor="end" class="font tag" fill="#34D399">THE REST IS NOISE</text>
+
+  <!-- Pairing A (x=44, y=754, w=514, h=130) -->
+  <rect x="44" y="754" width="514" height="130" rx="10" fill="url(#card-dark)" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1.3"/>
+  <rect x="60" y="768" width="222" height="20" rx="5" fill="#0B223D" stroke="#38BDF8" stroke-width="1"/>
+  <text x="171" y="782" text-anchor="middle" class="font pill" fill="#7DD3FC">PAIRING A · LANES 01 + 02</text>
+  <text x="60" y="812" class="font card-title">Agentic Platform Engineer</text>
+  <text x="60" y="834" class="font body">Embeds MCP servers, isolated agent sandboxes, and eval-gated CI/CD</text>
+  <text x="60" y="850" class="font body">directly into self-service IDP Golden Paths so every squad ships AI safely.</text>
+  <text x="60" y="871" class="font tag" fill="#5EEAD4">HIGHEST DEMAND: MULTI-TEAM AI &amp; KUBERNETES DELIVERY</text>
+
+  <!-- Pairing B (x=574, y=754, w=514, h=130) -->
+  <rect x="574" y="754" width="514" height="130" rx="10" fill="url(#card-dark)" stroke="#2DD4BF" stroke-opacity="0.65" stroke-width="1.3"/>
+  <rect x="590" y="768" width="222" height="20" rx="5" fill="#0E2E2B" stroke="#2DD4BF" stroke-width="1"/>
+  <text x="701" y="782" text-anchor="middle" class="font pill" fill="#5EEAD4">PAIRING B · LANES 02 + 03</text>
+  <text x="590" y="812" class="font card-title">Zero-Trust IDP &amp; Resilience Engineer</text>
+  <text x="590" y="834" class="font body">Bakes Native CEL/Kyverno, Cilium eBPF, SLSA L3 signing, and SLO</text>
+  <text x="590" y="850" class="font body">auto-rollbacks directly into platform templates — compliance by default.</text>
+  <text x="590" y="871" class="font tag" fill="#FCD34D">HIGHEST DEMAND: REGULATED FINANCE, TELCO &amp; EU DORA</text>
+
+  <!-- Pairing C (x=44, y=898, w=514, h=130) -->
+  <rect x="44" y="898" width="514" height="130" rx="10" fill="url(#card-dark)" stroke="#F59E0B" stroke-opacity="0.65" stroke-width="1.3"/>
+  <rect x="60" y="912" width="222" height="20" rx="5" fill="#2A1D0C" stroke="#F59E0B" stroke-width="1"/>
+  <text x="171" y="926" text-anchor="middle" class="font pill" fill="#FCD34D">PAIRING C · LANES 01 + 03</text>
+  <text x="60" y="956" class="font card-title">Autonomous AgentOps &amp; SecOps SRE</text>
+  <text x="60" y="978" class="font body">Operates governed allow/ask/deny SRE agents (Azure/AWS/GCP),</text>
+  <text x="60" y="994" class="font body">OTel GenAI token FinOps, and continuous Chaos &amp; policy verification.</text>
+  <text x="60" y="1015" class="font tag" fill="#7DD3FC">HIGHEST DEMAND: 24/7 PRODUCTION AI &amp; CLOUD OPERATIONS</text>
+
+  <!-- Pairing D (x=574, y=898, w=514, h=130) -->
+  <rect x="574" y="898" width="514" height="130" rx="10" fill="url(#card-dark)" stroke="#818CF8" stroke-opacity="0.65" stroke-width="1.3"/>
+  <rect x="590" y="912" width="242" height="20" rx="5" fill="#1E1B4B" stroke="#818CF8" stroke-width="1"/>
+  <text x="711" y="926" text-anchor="middle" class="font pill" fill="#C7D2FE">PAIRING D · LANES 02/03 + 04</text>
+  <text x="590" y="956" class="font card-title">Principal Platform &amp; Sovereign Architect</text>
+  <text x="590" y="978" class="font body">Grounds multi-cloud, EU Sovereign, Lakehouse &amp; € FinOps strategy in</text>
+  <text x="590" y="994" class="font body">real production physics — never slides detached from operational reality.</text>
+  <text x="590" y="1015" class="font tag" fill="#C7D2FE">HIGHEST DEMAND: PRINCIPAL, DISTINGUISHED &amp; VP INFRA</text>
+
+  <!-- Right Warning Card: THE NOISE TRAP (x=1104, y=754, w=452, h=274) -->
+  <rect x="1104" y="754" width="452" height="274" rx="10" fill="#21101C" stroke="#FB7185" stroke-width="1.5"/>
+  <rect x="1122" y="770" width="290" height="22" rx="6" fill="#4C0519" stroke="#FB7185" stroke-width="1"/>
+  <text x="1267" y="785" text-anchor="middle" class="font pill" fill="#FDA4AF">✕  THE NOISE TRAP: 0 LANES OR 4 LANES</text>
+
+  <text x="1122" y="818" class="font card-title" fill="#FFE4E6">0 Lanes — Manual YAML &amp; Ticket-Ops</text>
+  <text x="1122" y="838" class="font body" fill="#FECDD3">Hand-copying manifests, clicking cloud consoles, and</text>
+  <text x="1122" y="854" class="font body" fill="#FECDD3">patching drift by hand gets automated first.</text>
+
+  <line x1="1122" y1="872" x2="1538" y2="872" stroke="#881337" stroke-width="1"/>
+
+  <text x="1122" y="896" class="font card-title" fill="#FFE4E6">3–4 Lanes — Shallow Resume Sprawl</text>
+  <text x="1122" y="916" class="font body" fill="#FECDD3">Chasing every new AI wrapper, IaC DSL, scanner, and</text>
+  <text x="1122" y="932" class="font body" fill="#FECDD3">status meeting produces surface-level mediocrity.</text>
+
+  <rect x="1122" y="952" width="416" height="60" rx="7" fill="#0A211C" stroke="#34D399" stroke-width="1.2"/>
+  <text x="1136" y="974" class="font tag" fill="#6EE7B7">✓  NUBENETES DECISION FILTER</text>
+  <text x="1136" y="993" class="font body-sm" fill="#ECFDF5" font-weight="700">1 Primary Lane (deep mastery) + 1 Adjacent Lane</text>
+  <text x="1136" y="1006" class="font body-sm" fill="#A7F3D0">(force multiplier). Ignore everything outside your pair.</text>
+
+  <!-- ==================== FOOTER STRIP (y=1064..1102) ==================== -->
+  <rect x="28" y="1064" width="1544" height="38" rx="8" fill="#0B1120" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="48" y="1087" class="font muted"><tspan fill="#7DD3FC" font-weight="800">nubenetes.com/devops/</tspan> · Original Nubenetes 2030 Strategic Blueprint · CNCF · DORA · Platform Engineering · Google SRE · FinOps</text>
+  <text x="1552" y="1087" text-anchor="end" class="font muted">Master 1 Primary + 1 Adjacent Lane (2 Max) · Depth Beats Tool-Sprawl Noise · Zero Vendor Lock-In</text>
+</svg>
