@@ -199,9 +199,9 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <a class="topic-heatcell th-4" href="/yaml/" title="YAML — 74 resources"><span class="topic-heatcell__name">YAML</span><span class="topic-heatcell__n">74</span></a>
 <a class="topic-heatcell th-4" href="/crunchydata/" title="Crunchy Data — 62 resources"><span class="topic-heatcell__name">Crunchy Data</span><span class="topic-heatcell__n">62</span></a>
 <a class="topic-heatcell th-3" href="/nosql/" title="NoSQL — 34 resources"><span class="topic-heatcell__name">NoSQL</span><span class="topic-heatcell__n">34</span></a>
-<a class="topic-heatcell th-3" href="/lakehouse-data-platforms/" title="Cloud Data Platforms & Open Lakehouse — 24 resources"><span class="topic-heatcell__name">Cloud Data Platforms & Open Lakehouse</span><span class="topic-heatcell__n">24</span></a>
-<a class="topic-heatcell th-3" href="/databricks/" title="Databricks & Lakehouse Platform — 12 resources"><span class="topic-heatcell__name">Databricks & Lakehouse Platform</span><span class="topic-heatcell__n">12</span></a>
-<a class="topic-heatcell th-3" href="/snowflake/" title="Snowflake AI Data Cloud — 12 resources"><span class="topic-heatcell__name">Snowflake AI Data Cloud</span><span class="topic-heatcell__n">12</span></a>
+<a class="topic-heatcell th-3" href="/lakehouse-data-platforms/" title="Cloud Data Platforms & Open Lakehouse — 26 resources"><span class="topic-heatcell__name">Cloud Data Platforms & Open Lakehouse</span><span class="topic-heatcell__n">26</span></a>
+<a class="topic-heatcell th-3" href="/databricks/" title="Databricks & Lakehouse Platform — 15 resources"><span class="topic-heatcell__name">Databricks & Lakehouse Platform</span><span class="topic-heatcell__n">15</span></a>
+<a class="topic-heatcell th-3" href="/snowflake/" title="Snowflake AI Data Cloud — 15 resources"><span class="topic-heatcell__name">Snowflake AI Data Cloud</span><span class="topic-heatcell__n">15</span></a>
 </div>
 </div>
 <div class="topic-heatmap__row">
@@ -467,11 +467,11 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 
 - **[Crunchy Data](./crunchydata.md)** <span class="topic-count">62</span>
 - **[Databases](./databases.md)** <span class="topic-count">147</span>
-- **[Databricks & Lakehouse Platform](./databricks.md)** <span class="topic-count">12</span>
-- **[Cloud Data Platforms & Open Lakehouse](./lakehouse-data-platforms.md)** <span class="topic-count">24</span>
+- **[Databricks & Lakehouse Platform](./databricks.md)** <span class="topic-count">15</span>
+- **[Cloud Data Platforms & Open Lakehouse](./lakehouse-data-platforms.md)** <span class="topic-count">26</span>
 - **[Message Queue](./message-queue.md)** <span class="topic-count">226</span>
 - **[NoSQL](./nosql.md)** <span class="topic-count">34</span>
-- **[Snowflake AI Data Cloud](./snowflake.md)** <span class="topic-count">12</span>
+- **[Snowflake AI Data Cloud](./snowflake.md)** <span class="topic-count">15</span>
 - **[YAML](./yaml.md)** <span class="topic-count">74</span>
 
 </section>

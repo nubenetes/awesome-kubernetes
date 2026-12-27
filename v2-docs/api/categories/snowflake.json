@@ -4,17 +4,17 @@
   "title": "Snowflake AI Data Cloud",
   "dimension": "Data & Advanced Analytics",
   "url": "https://nubenetes.com/snowflake/",
-  "resource_count": 12,
-  "fresh_2025_2026_count": 12,
+  "resource_count": 15,
+  "fresh_2025_2026_count": 15,
   "top_tags": [
     "[LAKEHOUSE]",
     "[DE FACTO STANDARD]",
     "[DOCUMENTATION]",
     "[DATA]",
     "[DATA-PLATFORM]",
+    "[ENTERPRISE-STABLE]",
     "[LLM]",
-    "[SNOWFLAKE]",
-    "[CLOUD-AI]"
+    "[SNOWFLAKE]"
   ],
   "resources": [
     {
@@ -48,6 +48,21 @@
       "summary": "Authoritative reference for implementing modular SQL analytics models, automated data-quality tests, CI slim-builds, and semantic documentation on top of Snowflake Virtual Warehouses and Dynamic Tables."
     },
     {
+      "title": "Snowflake CLI (`snow`) CI/CD, Git and SPCS Automation Guide",
+      "url": "https://docs.snowflake.com/en/developer-guide/snowflake-cli/index",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[DOCUMENTATION]",
+        "[LAKEHOUSE]"
+      ],
+      "summary": "Official documentation for the `snow` CLI covering headless CI/CD authentication (RSA key-pair/OIDC), SPCS container image builds and service deployments, Snowflake Native Apps, Snowpark functions, and automated Zero-Copy Clone PR previews."
+    },
+    {
       "title": "Snowflake Cortex AISQL Search and Analyst",
       "url": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/aisql",
       "year": "2026",
@@ -77,6 +92,21 @@
         "[LAKEHOUSE]"
       ],
       "summary": "Official guide to storing Parquet data and Iceberg metadata inside customer-owned AWS S3, Azure ADLS Gen2, or Google Cloud Storage buckets while retaining Snowflake performance, governance, and bi-directional interoperability with Databricks, Trino, Spark, and DuckDB."
+    },
+    {
+      "title": "Snowflake Native Git Integration and Declarative CI/CD",
+      "url": "https://docs.snowflake.com/en/developer-guide/git/git-overview",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[DOCUMENTATION]",
+        "[LAKEHOUSE]"
+      ],
+      "summary": "Official guide to connecting GitHub, Azure DevOps, GitLab, and Bitbucket repositories directly inside Snowflake to version SQL, Python, Streamlit, and SPCS specs, execute declarative scripts via `EXECUTE IMMEDIATE FROM`, and coordinate PR/release promotions across environments."
     },
     {
       "title": "Snowflake Terraform Provider Documentation",
@@ -156,6 +186,21 @@
         "[MCP]"
       ],
       "summary": "Official open-source Model Context Protocol (MCP) server (`Apache-2.0`) exposing Snowflake Cortex Search, Cortex Analyst semantic models, and governed SQL execution to external AI agents (Claude, Microsoft Foundry, custom apps) under strict least-privilege RBAC and audit logging."
+    },
+    {
+      "title": "Pulumi Snowflake Provider (Python, TypeScript, Go and .NET)",
+      "url": "https://www.pulumi.com/registry/packages/snowflake",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DOCUMENTATION]",
+        "[ENTERPRISE-STABLE]",
+        "[LAKEHOUSE]"
+      ],
+      "summary": "Official Pulumi registry documentation for managing Snowflake databases, Virtual Warehouses, Resource Monitors, masking policies, and functional RBAC roles in Python, TypeScript, Go, or .NET with automated PR previews and policy-as-code checks."
     },
     {
       "title": "Schemachange Database Change Management",
