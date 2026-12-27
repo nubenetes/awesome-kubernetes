@@ -2,18 +2,18 @@
 type: curation-hub
 okf_version: "0.3"
 name: "Cloud Asset Inventory"
-dimension: "Architectural Foundations"
+dimension: "Cloud Providers (Hyperscalers)"
 resource_count: 11
 fresh_2025_2026_count: 6
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/cloud-asset-inventory.md"
-description: "Curated, AI-ranked Cloud Asset Inventory resources for the 2026 Cloud Native architect: top-tier tools, guides and references (Architectural Foundations)."
+description: "Curated, AI-ranked Cloud Asset Inventory resources for the 2026 Cloud Native architect: top-tier tools, guides and references (Cloud Providers (Hyperscalers))."
 ---
 # Cloud Asset Inventory
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Architectural Foundations</span><span class="v2-intel-chip"><strong>11</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>6</strong> Fresh (2025–2026)</span><a class="v2-intel-v1" href="/v1/cloud-asset-inventory/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Cloud Providers (Hyperscalers)</span><span class="v2-intel-chip"><strong>11</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>6</strong> Fresh (2025–2026)</span><a class="v2-intel-v1" href="/v1/cloud-asset-inventory/">📚 V1 Archive ↗</a></div>
 </div>
 
 ## High-Value Spotlight: Microsoft Azure Resource Inventory (ARI)
@@ -73,7 +73,7 @@ Invoke-ARI -TenantID <Tenant-ID> -AppId <App-ID> -Secret <Secret> -Automation -S
   - **(2024)** [CloudCanvas - Diagramming for Cloud Infrastructure](https://cloudcanvas.co)  <span class='md-tag md-tag--warning'>[EMERGING]</span> — CloudCanvas is an emerging interactive workspace tool tailored for designing cloud topologies and auto-generating infrastructure-as-code manifests. By linking architectural nodes directly to API-driven configurations, it helps bridge the gap between architectural diagramming and operational execution.
 
 ---
-💡 **Explore Related:** [Introduction](./introduction.md) | [FAQ](./faq.md) | [Kubernetes](./kubernetes.md)
+💡 **Explore Related:** [AWS](./aws.md) | [Azure](./azure.md) | [Google Cloud Platform (GCP)](./GoogleCloudPlatform.md)
 
 🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI Engineering: Cloud & Kubernetes](./ai-eng-infra-cloud.md)
 

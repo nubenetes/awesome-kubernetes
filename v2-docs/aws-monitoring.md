@@ -2,7 +2,7 @@
 type: curation-hub
 okf_version: "0.3"
 name: "AWS Monitoring and Logging"
-dimension: "Architectural Foundations"
+dimension: "Cloud Providers (Hyperscalers)"
 resource_count: 20
 fresh_2025_2026_count: 7
 trust: verified
@@ -13,29 +13,29 @@ description: "Top AWS Monitoring resources for 2026, AI-ranked: github: Electric
 # AWS Monitoring and Logging
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Architectural Foundations</span><span class="v2-intel-chip"><strong>20</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>7</strong> Fresh (2025–2026)</span><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 20 Links ↓</a><a class="v2-intel-v1" href="/v1/aws-monitoring/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Cloud Providers (Hyperscalers)</span><span class="v2-intel-chip"><strong>20</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>7</strong> Fresh (2025–2026)</span><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 20 Links ↓</a><a class="v2-intel-v1" href="/v1/aws-monitoring/">📚 V1 Archive ↗</a></div>
 </div>
 
 <div id="curated-resources" class="v2-resources-start"></div>
 
-## Cloud Providers hyperscalers
+## AWS
 
-### AWS
+### Error Tracking And Performance Monitoring
 
-#### AWS Cloudwatch
+  - **(2026)** [Sentry](https://github.com/getsentry/sentry) <span class='md-tag md-tag--info'>⭐ 46k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-11-02'>🟢 2026-11</span> 🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Technical documentation and implementation reference for Sentry covering Error Tracking and Performance Monitoring in AWS (github.com).
+### AWS Cloudwatch
 
   - **(2026)** [Introducing Amazon CloudWatch Omni: AI-powered observability for generative AI and agentic workloads](https://aws.amazon.com/blogs/aws/introducing-amazon-cloudwatch-omni-ai-powered-observability-for-generative-ai-and-agentic-workloads) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Introducing Amazon CloudWatch Omni: AI-powered observability for generative AI and agentic workloads covering AWS Cloudwatch in AWS (aws.amazon.com).
   - **(2026)** [Now on Amazon CloudWatch Omni: collaborative AI-powered observability for your applications](https://aws.amazon.com/blogs/aws/introducing-amazon-cloudwatch-omni-collaborative-ai-powered-observability-for-your-applications) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Now on Amazon CloudWatch Omni: collaborative AI-powered observability for your applications covering AWS Cloudwatch in AWS (aws.amazon.com).
   - [dzone: Optimize AWS Costs With CloudWatch's Advanced Metrics, Dashboards,' and Alerts](https://dzone.com/articles/optimize-aws-costs-with-cloudwatchs-advanced-metri)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: Optimize AWS Costs With CloudWatch's Advanced Metrics, Dashboards,' and Alerts covering AWS Cloudwatch in AWS (dzone.com).
-#### Service Topology And Dependency Mapping
+### Service Topology And Dependency Mapping
 
   - **(2026)** [Introducing Radar Researcher: An AI tool for exploring Internet data in plain language](https://blog.cloudflare.com/introducing-radar-researcher) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Introducing Radar Researcher: An AI tool for exploring Internet data in plain language covering Service Topology and Dependency Mapping in AWS (blog.cloudflare.com).
   - **(2026)** [Is your domain using post-quantum encryption? Now you can see for yourself](https://blog.cloudflare.com/post-quantum-visibility) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Is your domain using post-quantum encryption? Now you can see for yourself covering Service Topology and Dependency Mapping in AWS (blog.cloudflare.com).
-#### Metrics
+### Metrics
 
   - [logz.io: A Guide to Monitoring AWS Lambda Metrics with Prometheus & Logz.io](https://logz.io/blog/aws-lambda-metrics-monitoring-guide)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for logz.io: A Guide to Monitoring AWS Lambda Metrics with Prometheus & Logz.io covering Metrics in AWS (logz.io).
   - [logz.io: What are AWS EC2 Instances? A Tutorial for EC2 Metrics Shipping' with Logz.io](https://logz.io/blog/aws-ec2-metrics)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for logz.io: What are AWS EC2 Instances? A Tutorial for EC2 Metrics Shipping' with Logz.io covering Metrics in AWS (logz.io).
-  - **(2026)** [Sentry](https://github.com/getsentry/sentry) <span class='md-tag md-tag--info'>⭐ 46k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-11-02'>🟢 2026-11</span> 🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Technical documentation and implementation reference for Sentry covering Error Tracking and Performance Monitoring in AWS (github.com).
 ## Observability and Monitoring
 
 ### Legacy Systems
@@ -72,7 +72,7 @@ description: "Top AWS Monitoring resources for 2026, AI-ranked: github: Electric
   - **(2022)** [Custom Health Check: HealthCheckCustomConfig](https://docs.aws.amazon.com/cloud-map/latest/api/API_HealthCheckCustomConfig.html) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Official reference guide for Cloud Map API's custom health checks. Explains dynamic service discovery patterns for serverless workloads where traditional load balancer health checks are inapplicable.
 
 ---
-💡 **Explore Related:** [Introduction](./introduction.md) | [FAQ](./faq.md) | [Kubernetes](./kubernetes.md)
+💡 **Explore Related:** [AWS](./aws.md) | [Azure](./azure.md) | [Google Cloud Platform (GCP)](./GoogleCloudPlatform.md)
 
 🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI](./ai.md)
 

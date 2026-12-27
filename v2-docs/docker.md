@@ -499,7 +499,7 @@ search:
   - [Portainer Community Edition](https://www.portainer.io/get-started) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Portainer Community Edition covering Portainer in Docker (portainer.io).
 
 ---
-💡 **Explore Related:** [Container Managers](./container-managers.md) | [Serverless](./serverless.md) | [Kubernetes Autoscaling](./kubernetes-autoscaling.md)
+💡 **Explore Related:** [Container Managers](./container-managers.md) | [Serverless](./serverless.md) | [Helm](./helm.md)
 
 🔗 **See Also:** [Demos](./demos.md) | [DevOps](./devops.md)
 

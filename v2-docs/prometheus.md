@@ -2,7 +2,7 @@
 type: curation-hub
 okf_version: "0.3"
 name: "Prometheus"
-dimension: "Architectural Foundations"
+dimension: "Platform & Site Reliability"
 resource_count: 140
 fresh_2025_2026_count: 40
 trust: verified
@@ -15,7 +15,7 @@ search:
 # Prometheus
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Architectural Foundations</span><span class="v2-intel-chip"><strong>140</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>40</strong> Fresh (2025–2026)</span><span class="v2-intel-chip v2-intel-chip--cncf"><strong>2</strong> CNCF</span><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 140 Links ↓</a><a class="v2-intel-v1" href="/v1/prometheus/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Platform &amp; Site Reliability</span><span class="v2-intel-chip"><strong>140</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>40</strong> Fresh (2025–2026)</span><span class="v2-intel-chip v2-intel-chip--cncf"><strong>2</strong> CNCF</span><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 140 Links ↓</a><a class="v2-intel-v1" href="/v1/prometheus/">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="https://www.youtube.com/playlist?list=PLZhOsH66dFmw">eBPF Kernel Telemetry &amp; Prometheus</a> · <a href="https://www.youtube.com/playlist?list=PLBUzSeBwfM7M">SLAs, SLOs &amp; Error Budgets</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
@@ -278,15 +278,11 @@ search:
 ## Build Systems
 
   - **(2026)** [==maven.apache.org==](https://maven.apache.org) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — The official documentation gateway to Apache Maven, the foundational software project management and comprehension tool. Standardizes Java project build lifecycles through declarative Project Object Model (POM) XML configurations.
-## Infrastructure
+## Architectural Foundations
 
-### Cloud Native Integration
+### Prometheus (4)
 
-  - **(2026)** [**Apache ActiveMQ Artemis broker**](https://artemis.apache.org/components/artemis) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Apache ActiveMQ Artemis is the next-generation messaging broker featuring a high-performance, asynchronous non-blocking execution model. Supporting AMQP, MQTT, STOMP, and JMS, it represents the primary engine under Red Hat AMQ deployments.
-### Message Brokers
-
-  - **(2023)** [ActiveMQ 5.x "classic"](https://activemq.apache.org/components/classic) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Reference page for the classic Apache ActiveMQ 5.x architecture. While stable and widely deployed across global enterprises, it is gradually being superseded by the non-blocking ActiveMQ Artemis engine.
-## Introduction
+#### Introduction
 
   - [blog.devops.dev: Deploying Prometheus and Grafana in a Multi-Node Kubernetes Cluster and Auto-Scaling with KEDA](https://blog.devops.dev/deploying-prometheus-and-grafana-in-a-multi-node-kubernetes-cluster-and-auto-scaling-with-keda-eccecfbd8950) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.devops.dev: Deploying Prometheus and Grafana in a Multi-Node Kubernetes Cluster and Auto-Scaling with KEDA covering Introduction in Prometheus (blog.devops.dev).
   - [blog.devops.dev: Observability Concept in Prometheus](https://blog.devops.dev/observability-concept-in-prometheus-9f0093fa7495) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.devops.dev: Observability Concept in Prometheus covering Introduction in Prometheus (blog.devops.dev).
@@ -301,51 +297,43 @@ search:
   - [Ensure High Availability and Uptime With Kubernetes Horizontal Pod Autoscaler (HPA) and Prometheus](https://dzone.com/articles/ensure-high-availability-and-uptime-with-kubernete)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Ensure High Availability and Uptime With Kubernetes Horizontal Pod Autoscaler (HPA) and Prometheus covering Introduction in Prometheus (dzone.com).
   - [Monitoring Self-Destructing Apps Using Prometheus](https://dzone.com/articles/prometheus-collectors)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Monitoring Self-Destructing Apps Using Prometheus covering Introduction in Prometheus (dzone.com).
   - [Set Up and Integrate Prometheus With Grafana for Monitoring.](https://dzone.com/articles/monitoring-using-spring-boot-20-prometheus-and-gra)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Set Up and Integrate Prometheus With Grafana for Monitoring. covering Introduction in Prometheus (dzone.com).
-## Influxdb And Influxdb Templates
+#### Influxdb And Influxdb Templates
 
   - [influxdb-templates](https://github.com/influxdata/community-templates) <span class='md-tag md-tag--info'>⭐ 377</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-11-02'>🟢 2026-11</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for influxdb-templates covering InfluxDB and InfluxDB Templates in Prometheus (github.com).
   - [dzone: Flux queries](https://dzone.com/articles/flux-windowing-and-aggregation)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: Flux queries covering InfluxDB and InfluxDB Templates in Prometheus (dzone.com).
-## Managed Prometheus In AWS
-
-  - **(2026)** [Managed Prometheus in AWS](https://nubenetes.com/aws-monitoring/#aws-managed-services-for-prometheus-and-grafana) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Managed Prometheus in AWS: Curated technical resource in Prometheus.
-## Scalability High Availability HA And Long-term Storage
-
-  - **(2026)** [Exploring Distributed Prometheus.rs: Horizontally Scalable Metrics in Rust](https://prometheus.io/blog/2026/11/26/exploring-horizontally-scalable-prometheus-in-rust) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Official architectural overview of PROM-116 and Distributed Prometheus.rs, exploring modular Rust crates and Apache Arrow/DataFusion/Parquet columnar storage for horizontally scalable metrics.
-## Prometheus Exporters. Plug-in Architecture And Extensibility With Prometheus Exporters Collectors
+#### Prometheus Exporters. Plug-in Architecture And Extensibility With Prometheus Exporters Collectors
 
   - [blog.devops.dev: Monitoring MySQL using Prometheus, Grafana and mysqld_exporter in Kubernetes](https://blog.devops.dev/monitoring-mysql-using-prometheus-and-grafana-in-kubernetes-16e7ae3de5dd) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.devops.dev: Monitoring MySQL using Prometheus, Grafana and mysqld_exporter in Kubernetes covering Prometheus Exporters. Plug-in architecture and extensibility with Prometheus Exporters collectors in Prometheus (blog.devops.dev).
   - [exporterhub.io 🌟](https://zedible.io) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for exporterhub.io 🌟 covering Prometheus Exporters. Plug-in architecture and extensibility with Prometheus Exporters collectors in Prometheus (zedible.io).
   - [Example: How to Use Prometheus Monitoring With Java to Gather Data. Gathering' Java Metrics with Prometheus Monitoring (ActiveMQ)](https://www.openlogic.com/blog/prometheus-java-monitoring-and-gathering-data)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Example: How to Use Prometheus Monitoring With Java to Gather Data. Gathering' Java Metrics with Prometheus Monitoring (ActiveMQ) covering Prometheus Exporters. Plug-in architecture and extensibility with Prometheus Exporters collectors in Prometheus (openlogic.com).
-## Alertmanager
-
-  - [tech.loveholidays.com: Dynamic alert routing with Prometheus and Alertmanager](https://tech.loveholidays.com/dynamic-alert-routing-with-prometheus-and-alertmanager-f6a919edb5f8) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for tech.loveholidays.com: Dynamic alert routing with Prometheus and Alertmanager covering AlertManager in Prometheus (tech.loveholidays.com).
-## Ansible Roles
-
+  - **(2026)** [Exploring Distributed Prometheus.rs: Horizontally Scalable Metrics in Rust](https://prometheus.io/blog/2026/11/26/exploring-horizontally-scalable-prometheus-in-rust) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Official architectural overview of PROM-116 and Distributed Prometheus.rs, exploring modular Rust crates and Apache Arrow/DataFusion/Parquet columnar storage for horizontally scalable metrics.
+  - **(2026)** [Managed Prometheus in AWS](https://nubenetes.com/aws-monitoring/#aws-managed-services-for-prometheus-and-grafana) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Managed Prometheus in AWS: Curated technical resource in Prometheus.
   - [itnext.io/prometheus-with-grafana-using-ansible-549e575c9dfa](https://itnext.io/prometheus-with-grafana-using-ansible-549e575c9dfa) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — [github.com/MiteshSharma/PrometheusWithGrafana](https://github.com/MiteshSharma/PrometheusWithGrafana)
+  - [itnext.io: SLOs should be easy, say hi to Sloth 🌟](https://itnext.io/slos-should-be-easy-say-hi-to-sloth-9c8a225df0d4) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: SLOs should be easy, say hi to Sloth 🌟 covering Prometheus SLO Service Level Objectives in Prometheus (itnext.io).
+  - [tech.loveholidays.com: Dynamic alert routing with Prometheus and Alertmanager](https://tech.loveholidays.com/dynamic-alert-routing-with-prometheus-and-alertmanager-f6a919edb5f8) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for tech.loveholidays.com: Dynamic alert routing with Prometheus and Alertmanager covering AlertManager in Prometheus (tech.loveholidays.com).
+  - **(2021)** [cncf.io: From distributed tracing to APM: Taking OpenTelemetry and Jaeger up a level](https://www.cncf.io/blog/2021/04/29/from-distributed-tracing-to-apm-taking-opentelemetry-and-jaeger-up-a-level)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for cncf.io: From distributed tracing to APM: Taking OpenTelemetry and Jaeger up a level covering OpenTelemetry Collector in Prometheus (cncf.io).
+  - [cncf.io: Prometheus announces an Agent to address a new range of use cases](https://www.cncf.io/blog/2021/11/16/prometheus-announces-an-agent-to-address-a-new-range-of-use-cases)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for cncf.io: Prometheus announces an Agent to address a new range of use cases covering Prometheus Agent in Prometheus (cncf.io).
+  - [logz.io](https://logz.io)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — [logz.io: Logz.io’s Prometheus-as-a-Service is Generally Available 🌟](https://logz.io/blog/prometheus-as-a-service-launch)
+## Infrastructure
+
+### Cloud Native Integration
+
+  - **(2026)** [**Apache ActiveMQ Artemis broker**](https://artemis.apache.org/components/artemis) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Apache ActiveMQ Artemis is the next-generation messaging broker featuring a high-performance, asynchronous non-blocking execution model. Supporting AMQP, MQTT, STOMP, and JMS, it represents the primary engine under Red Hat AMQ deployments.
+### Message Brokers
+
+  - **(2023)** [ActiveMQ 5.x "classic"](https://activemq.apache.org/components/classic) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Reference page for the classic Apache ActiveMQ 5.x architecture. While stable and widely deployed across global enterprises, it is gradually being superseded by the non-blocking ActiveMQ Artemis engine.
 ## Cloud Providers hyperscalers
 
   - [logz.io: A Guide to Monitoring AWS Lambda Metrics with Prometheus & Logz.io](https://logz.io/blog/aws-lambda-metrics-monitoring-guide)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for logz.io: A Guide to Monitoring AWS Lambda Metrics with Prometheus & Logz.io covering Metrics in AWS (logz.io).
 ## Messaging
 
   - **(2024)** [Apache ActiveMQ Artemis Metrics](https://artemis.apache.org/components/artemis/documentation/latest/metrics.html) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Official documentation detailing the metrics exposure mechanisms for Apache ActiveMQ Artemis brokers. It outlines telemetry integration points compatible with Prometheus and JMX endpoints for queue depth and throughput tracking. Architects use this reference to enforce robust messaging SLOs in high-concurrency event-driven systems.
-## Opentelemetry Collector
-
-  - **(2021)** [cncf.io: From distributed tracing to APM: Taking OpenTelemetry and Jaeger up a level](https://www.cncf.io/blog/2021/04/29/from-distributed-tracing-to-apm-taking-opentelemetry-and-jaeger-up-a-level)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for cncf.io: From distributed tracing to APM: Taking OpenTelemetry and Jaeger up a level covering OpenTelemetry Collector in Prometheus (cncf.io).
-## Prometheus Agent
-
-  - [cncf.io: Prometheus announces an Agent to address a new range of use cases](https://www.cncf.io/blog/2021/11/16/prometheus-announces-an-agent-to-address-a-new-range-of-use-cases)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for cncf.io: Prometheus announces an Agent to address a new range of use cases covering Prometheus Agent in Prometheus (cncf.io).
-## Prometheus Saas Solutions
-
-  - [logz.io](https://logz.io)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — [logz.io: Logz.io’s Prometheus-as-a-Service is Generally Available 🌟](https://logz.io/blog/prometheus-as-a-service-launch)
-## Prometheus SLO Service Level Objectives
-
-  - [itnext.io: SLOs should be easy, say hi to Sloth 🌟](https://itnext.io/slos-should-be-easy-say-hi-to-sloth-9c8a225df0d4) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: SLOs should be easy, say hi to Sloth 🌟 covering Prometheus SLO Service Level Objectives in Prometheus (itnext.io).
 ## Systems Design
 
   - **(2022)** [learnsteps.com: Monitoring Infrastructure System Design](https://www.learnsteps.com/monitoring-infrastructure-system-design) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Architectural breakdown of designing an end-to-end monitoring infrastructure from scratch. Examines the selection of pull vs. push telemetry models, buffer queues (like Kafka), and time-series databases (TSDBs). Curator Insight: High-level overview of system design for monitoring platforms. Live Grounding: Serves as a great architectural primer for platform engineering teams building internal metrics systems.
 
 ---
-💡 **Explore Related:** [Introduction](./introduction.md) | [FAQ](./faq.md) | [Kubernetes](./kubernetes.md)
+💡 **Explore Related:** [SRE](./sre.md) | [DevOps](./devops.md) | [Monitoring](./monitoring.md)
 
 🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [CI/CD Kubernetes Plugins](./cicd-kubernetes-plugins.md)
 

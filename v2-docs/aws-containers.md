@@ -2,7 +2,7 @@
 type: curation-hub
 okf_version: "0.3"
 name: "AWS Containers"
-dimension: "Architectural Foundations"
+dimension: "Cloud Providers (Hyperscalers)"
 resource_count: 16
 fresh_2025_2026_count: 1
 trust: verified
@@ -13,7 +13,7 @@ description: "Top AWS Containers resources for 2026, AI-ranked: Amazon ECS-optim
 # AWS Containers
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Architectural Foundations</span><span class="v2-intel-chip"><strong>16</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>1</strong> Fresh (2025–2026)</span><a class="v2-intel-v1" href="/v1/aws-containers/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Cloud Providers (Hyperscalers)</span><span class="v2-intel-chip"><strong>16</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>1</strong> Fresh (2025–2026)</span><a class="v2-intel-v1" href="/v1/aws-containers/">📚 V1 Archive ↗</a></div>
 </div>
 
 <div id="curated-resources" class="v2-resources-start"></div>
@@ -38,16 +38,14 @@ description: "Top AWS Containers resources for 2026, AI-ranked: Amazon ECS-optim
   - **(2024)** [Amazon ECS-optimized AMI](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/ecs-optimized_AMI.html)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Reference manual for the AWS-engineered Amazon Machine Image (AMI) preconfigured with the ECS agent, Docker runtime, and optimal container configurations. Utilizing this specialized OS image ensures maximum orchestration performance, reliable telemetry, and security compliance out of the box.
   - **(2021)** [Automate rollbacks for Amazon ECS rolling deployments with CloudWatch alarms](https://aws.amazon.com/blogs/containers/automate-rollbacks-for-amazon-ecs-rolling-deployments-with-cloudwatch-alarms)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An architectural guide outlining automated deployment rollback capabilities within ECS rolling deployments. It illustrates how CloudWatch alarms can monitor application health (e.g., HTTP 5xx rates) during active deployments and automatically trigger rollbacks to a previously stable revision to maintain high availability.
   - **(2020)** [ecrcp](https://github.com/bit-cloner/ecrcp)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A lightweight utility designed to copy Docker images directly between different Amazon ECR registries without requiring local download-and-reupload bandwidth. Useful for cross-account deployments and regional migration tasks in complex enterprise AWS landing zones.
-## Cloud Providers hyperscalers
+## AWS (1)
 
-### AWS (1)
-
-#### AWS EC2 Container Registry ECR Docker
+### AWS EC2 Container Registry ECR Docker
 
   - [Amazon EC2 Container Registry Documentation](https://docs.aws.amazon.com/es_es/AmazonECR/latest/userguide) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Amazon EC2 Container Registry Documentation covering AWS EC2 Container Registry ECR Docker in AWS (docs.aws.amazon.com).
   - [aws.plainenglish.io: How to Push a Docker Image to the AWS ECR](https://aws.plainenglish.io/how-to-push-an-image-to-aws-ecr-b2be848c2ef) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for aws.plainenglish.io: How to Push a Docker Image to the AWS ECR covering AWS EC2 Container Registry ECR Docker in AWS (aws.plainenglish.io).
   - [Get started with Amazon EC2 Container Registry (Amazon ECR)](https://docs.aws.amazon.com/AmazonECR/latest/userguide)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Get started with Amazon EC2 Container Registry (Amazon ECR) covering AWS EC2 Container Registry ECR Docker in AWS (docs.aws.amazon.com).
-#### AWS ECS
+### AWS ECS
 
   - [aws.plainenglish.io: Choosing the Right AWS Container Service: ECS vs. EKS](https://aws.plainenglish.io/choosing-the-right-aws-container-service-ecs-vs-eks-3b11dd078c99) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for aws.plainenglish.io: Choosing the Right AWS Container Service: ECS vs. EKS covering AWS ECS in AWS (aws.plainenglish.io).
   - [faun.pub: Why We Moved From Lambda to ECS](https://faun.pub/why-we-moved-from-lambda-to-ecs-b84674f31869) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for faun.pub: Why We Moved From Lambda to ECS covering AWS ECS in AWS (faun.pub).
@@ -56,7 +54,7 @@ description: "Top AWS Containers resources for 2026, AI-ranked: Amazon ECS-optim
   - **(2022)** [aws-quickstart.github.io: Rancher on the AWS Cloud. Quick Start Reference Deployment](https://aws-quickstart.github.io/quickstart-eks-rancher) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Official AWS Quick Start reference guide for standing up Rancher on AWS. This architecture installs Rancher on an Amazon EKS cluster, giving enterprise operations teams a unified interface to govern multiple downstream clusters, enforce unified RBAC models, and manage complex multi-tenant environments.
 
 ---
-💡 **Explore Related:** [Introduction](./introduction.md) | [FAQ](./faq.md) | [Kubernetes](./kubernetes.md)
+💡 **Explore Related:** [AWS](./aws.md) | [Azure](./azure.md) | [Google Cloud Platform (GCP)](./GoogleCloudPlatform.md)
 
 🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI](./ai.md)
 

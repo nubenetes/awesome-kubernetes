@@ -94,5 +94,5 @@ search:
 ---
 💡 **Explore Related:** [Docker](./docker.md) | [Container Managers](./container-managers.md) | [Serverless](./serverless.md)
 
-🔗 **See Also:** [Kubernetes Tools](./kubernetes-tools.md) | [Kubernetes](./kubernetes.md)
+🔗 **See Also:** [Kubernetes](./kubernetes.md) | [AI Agents & MCP](./ai-agents-mcp.md)
 

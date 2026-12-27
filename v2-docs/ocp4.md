@@ -589,5 +589,5 @@ search:
 ---
 💡 **Explore Related:** [Docker](./docker.md) | [Container Managers](./container-managers.md) | [Serverless](./serverless.md)
 
-🔗 **See Also:** [Kubernetes Tools](./kubernetes-tools.md) | [Demos](./demos.md)
+🔗 **See Also:** [Demos](./demos.md) | [Kubernetes](./kubernetes.md)
 

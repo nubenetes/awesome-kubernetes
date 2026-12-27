@@ -2,7 +2,7 @@
 type: curation-hub
 okf_version: "0.3"
 name: "AWS Architecture and Best Practices"
-dimension: "Architectural Foundations"
+dimension: "Cloud Providers (Hyperscalers)"
 resource_count: 27
 fresh_2025_2026_count: 3
 trust: verified
@@ -13,7 +13,7 @@ description: "Top AWS Architecture resources for 2026, AI-ranked: AWS Official B
 # AWS Architecture and Best Practices
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Architectural Foundations</span><span class="v2-intel-chip"><strong>27</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>3</strong> Fresh (2025–2026)</span><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 27 Links ↓</a><a class="v2-intel-v1" href="/v1/aws-architecture/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Cloud Providers (Hyperscalers)</span><span class="v2-intel-chip"><strong>27</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>3</strong> Fresh (2025–2026)</span><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 27 Links ↓</a><a class="v2-intel-v1" href="/v1/aws-architecture/">📚 V1 Archive ↗</a></div>
 </div>
 
 <div id="curated-resources" class="v2-resources-start"></div>
@@ -80,18 +80,18 @@ description: "Top AWS Architecture resources for 2026, AI-ranked: AWS Official B
 
   - **(2023)** [AWS App2Container: Migrate your Applications to Containers at Scale](https://aws.amazon.com/blogs/architecture/migrate-your-applications-to-containers-at-scale) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--critical'>[LEGACY]</span> — Introduces AWS App2Container, a tool that automates the migration of legacy .NET and Java web applications into containerized structures ready for deployment on Amazon ECS or EKS.
   - **(2023)** [Let’s Architect! Architecting microservices with containers](https://aws.amazon.com/blogs/architecture/lets-architect-architecting-microservices-with-containers)  <span class='md-tag md-tag--critical'>[LEGACY]</span> — A foundational guide for decoupling large legacy applications. Explores container hosting options on ECS and EKS, microservice discovery patterns, and inter-service security standards.
+## AWS (1)
+
+  - [AWS Official Blog](https://aws.amazon.com/blogs/aws) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for AWS Official Blog covering AWS Architecture Blog Official Blog AWS Labs AWS Quick Start in AWS (aws.amazon.com).
 ## Cloud Native
 
   - **(2024)** [AWS Organizations: The Key to Managing Your Cloud Infrastructure Effectively](https://awsfundamentals.com/blog/aws-organizations-the-key-to-managing-your-cloud-infrastructure-effectively)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Explores core configuration benefits of AWS Organizations for multi-account governance. Highlights service control policies (SCPs), unified billing, and secure programmatic account instantiation using IaC.
-## Cloud Providers hyperscalers
-
-  - [AWS Official Blog](https://aws.amazon.com/blogs/aws) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for AWS Official Blog covering AWS Architecture Blog Official Blog AWS Labs AWS Quick Start in AWS (aws.amazon.com).
 ## Data Architecture
 
   - **(2015)** [InfoWorld Review – Amazon Aurora Rocks MySQL](https://aws.amazon.com/blogs/aws/infoworld-review-amazon-aurora-rocks-mysql)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Historical analysis validating Amazon Aurora's decoupled compute and storage architecture. In production contexts, it remains a de facto standard for high-throughput, low-latency relational engines.
 
 ---
-💡 **Explore Related:** [Introduction](./introduction.md) | [FAQ](./faq.md) | [Kubernetes](./kubernetes.md)
+💡 **Explore Related:** [AWS](./aws.md) | [Azure](./azure.md) | [Google Cloud Platform (GCP)](./GoogleCloudPlatform.md)
 
 🔗 **See Also:** [AI Engineering: Cloud & Kubernetes](./ai-eng-infra-cloud.md) | [Ansible](./ansible.md)
 

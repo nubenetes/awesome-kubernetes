@@ -172,18 +172,28 @@ Welcome to the **Nubenetes Elite Video Hub**. Discover highly-curated architectu
 
 <div class="nb-vidhub-controls" markdown="0">
   <div class="nb-vidhub-controls__top">
-    <input type="search" id="nb-vidhub-search" class="nb-vidhub-search" placeholder="Search 75 playlists &amp; courses (AKS, EKS, GKE, SRE Agent, MCP, Kafka, eBPF, FinOps, OpenShift)..." aria-label="Search playlists and video courses" />
-    <span class="nb-vidhub-status">Showing <strong id="nb-vidhub-visible">75</strong> of <strong id="nb-vidhub-total">75</strong> playlist tracks</span>
+    <div class="v2-search-wrapper">
+      <label for="nb-vidhub-search" class="visually-hidden">Search playlists and video courses</label>
+      <input type="search" id="nb-vidhub-search" class="nb-vidhub-search v2-search-input" placeholder="Search 75 playlists &amp; courses (AKS, EKS, GKE, SRE Agent, MCP, Kafka, eBPF, FinOps, OpenShift)..." aria-label="Search playlists and video courses" autocomplete="off" />
+      <kbd class="v2-shortcut-hint" aria-hidden="true">/</kbd>
+      <button type="button" id="nb-vidhub-clear" class="v2-search-clear" hidden aria-label="Clear search">&times;</button>
+    </div>
+    <span class="nb-vidhub-status" role="status" aria-live="polite">Showing <strong id="nb-vidhub-visible">75</strong> of <strong id="nb-vidhub-total">75</strong> playlist tracks</span>
     <button type="button" id="nb-vidhub-reset" class="v2-reset-btn" hidden>Reset</button>
   </div>
-  <div class="nb-vidhub-pill-row" role="group" aria-label="Filter playlist tracks">
-    <button type="button" class="nb-vidhub-pill active" data-vh-filter="all" aria-pressed="true">All Tracks</button>
-    <button type="button" class="nb-vidhub-pill" data-vh-filter="nubenetes" aria-pressed="false">⭐ @nubenetes</button>
-    <button type="button" class="nb-vidhub-pill" data-vh-filter="vendor" aria-pressed="false">🎓 Official Vendor</button>
-    <button type="button" class="nb-vidhub-pill" data-vh-filter="podcast" aria-pressed="false">🎙️ Podcasts</button>
-    <button type="button" class="nb-vidhub-pill" data-vh-filter="spanish" aria-pressed="false">🇪🇸 Spanish</button>
-    <button type="button" class="nb-vidhub-pill" data-vh-filter="blueprint" aria-pressed="false">📐 With Blueprint</button>
+  <div class="nb-vidhub-pill-row" role="toolbar" focusgroup="toolbar wrap" aria-label="Filter playlist tracks">
+    <button type="button" class="nb-vidhub-pill active" data-vh-filter="all" aria-pressed="true"><span class="v2-pill-label">All Tracks</span><span class="v2-pill-count">75</span></button>
+    <button type="button" class="nb-vidhub-pill" data-vh-filter="nubenetes" aria-pressed="false"><span class="v2-pill-label">⭐ @nubenetes</span><span class="v2-pill-count">0</span></button>
+    <button type="button" class="nb-vidhub-pill" data-vh-filter="vendor" aria-pressed="false"><span class="v2-pill-label">🎓 Official Vendor</span><span class="v2-pill-count">0</span></button>
+    <button type="button" class="nb-vidhub-pill" data-vh-filter="podcast" aria-pressed="false"><span class="v2-pill-label">🎙️ Podcasts</span><span class="v2-pill-count">0</span></button>
+    <button type="button" class="nb-vidhub-pill" data-vh-filter="spanish" aria-pressed="false"><span class="v2-pill-label">🇪🇸 Spanish</span><span class="v2-pill-count">0</span></button>
+    <button type="button" class="nb-vidhub-pill" data-vh-filter="blueprint" aria-pressed="false"><span class="v2-pill-label">📐 With Blueprint</span><span class="v2-pill-count">0</span></button>
   </div>
+</div>
+
+<div id="nb-vidhub-empty" class="nb-hub-empty" hidden markdown="0">
+  <p>No video playlists or courses match the active search or filter.</p>
+  <button type="button" id="nb-vidhub-empty-reset" class="v2-reset-btn">Reset filters</button>
 </div>
 
 ## Official Cloud Vendor Video Courses and Learning Playlists

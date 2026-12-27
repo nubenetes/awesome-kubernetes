@@ -233,10 +233,10 @@ class V2VisionEngine:
         # 100% Comprehensive 2026 Taxonomy
         self.dimensions = {
             "AI": ["ai-engineering", "forward-deployed-engineering", "ai-eng-core-stack", "ai-eng-app-frameworks", "ai-eng-infra-cloud", "ai-eng-prod-evals", "enterprise-ai-platforms", "ai-agents-mcp", "agentic-ai-stack", "ai-rag-okf", "ai", "chatgpt", "mlops"],
-            "Architectural Foundations": ["introduction", "faq", "kubernetes", "linux", "git", "cloud-arch-diagrams", "matrix-table", "other-awesome-lists", "about"],
-            "Platform & Site Reliability": ["sre", "devops", "developerportals", "scaffolding", "finops", "chaos-engineering", "performance-testing-with-jenkins-and-jmeter", "project-management-methodology", "project-management-tools", "qa", "test-automation-frameworks", "testops"],
+            "Architectural Foundations": ["introduction", "faq", "kubernetes", "linux", "git", "cloud-arch-diagrams", "matrix-table", "cheatsheets", "demos", "customer", "other-awesome-lists", "about"],
+            "Platform & Site Reliability": ["sre", "devops", "monitoring", "prometheus", "grafana", "devops-tools", "developerportals", "scaffolding", "finops", "chaos-engineering", "performance-testing-with-jenkins-and-jmeter", "project-management-methodology", "project-management-tools", "qa", "test-automation-frameworks", "testops"],
             "Hardened Infrastructure": ["iac", "terraform", "pulumi", "crossplane", "ansible", "securityascode", "kubernetes-security", "aws-security", "devsecops", "kustomize", "liquibase"],
-            "Cloud Providers (Hyperscalers)": ["aws", "azure", "GoogleCloudPlatform", "ibm_cloud", "oraclecloud", "digitalocean", "cloudflare", "managed-kubernetes-in-public-cloud", "public-cloud-solutions", "edge-computing", "aws-security", "aws-networking", "aws-storage", "aws-iac", "aws-serverless", "aws-backup", "aws-newfeatures"],
+            "Cloud Providers (Hyperscalers)": ["aws", "azure", "GoogleCloudPlatform", "ibm_cloud", "oraclecloud", "digitalocean", "cloudflare", "managed-kubernetes-in-public-cloud", "public-cloud-solutions", "edge-computing", "cloud-asset-inventory", "aws-architecture", "aws-containers", "aws-data", "aws-databases", "aws-devops", "aws-security", "aws-networking", "aws-storage", "aws-monitoring", "aws-iac", "aws-messaging", "aws-pricing", "aws-serverless", "aws-backup", "aws-tools-scripts", "aws-training", "aws-newfeatures", "aws-miscellaneous"],
             "European Sovereign Cloud & Private DCs": [
                 "eu-sovereign-cloud", "eu-cloud-spain", "eu-cloud-germany",
                 "eu-cloud-france", "eu-cloud-italy", "eu-cloud-benelux",
@@ -250,10 +250,10 @@ class V2VisionEngine:
                 "neoclouds-architecture-stack", "neoclouds-iac-finops-sla",
             ],
             "Networking & Service Mesh": ["networking", "kubernetes-networking", "servicemesh", "istio", "caching", "web-servers", "cloudflare"],
-            "The Container Stack": ["docker", "container-managers", "serverless", "kubernetes-autoscaling", "kubernetes-operators-controllers", "kubernetes-storage", "kubernetes-monitoring", "kubernetes-troubleshooting", "kubernetes-backup-migrations", "kubernetes-on-premise", "vmware-exit-virtualization", "kubernetes-bigdata", "kubernetes-client-libraries", "kubernetes-releases", "kubernetes-based-devel", "kubernetes-alternatives", "kubectl-commands", "rancher", "openshift", "ocp5", "ocp4", "ocp3", "noops"],
+            "The Container Stack": ["docker", "container-managers", "serverless", "helm", "kubernetes-tools", "kubernetes-tutorials", "kubernetes-autoscaling", "kubernetes-operators-controllers", "kubernetes-storage", "kubernetes-monitoring", "kubernetes-troubleshooting", "kubernetes-backup-migrations", "kubernetes-on-premise", "vmware-exit-virtualization", "kubernetes-bigdata", "kubernetes-client-libraries", "kubernetes-releases", "kubernetes-based-devel", "kubernetes-alternatives", "kubectl-commands", "rancher", "openshift", "ocp5", "ocp4", "ocp3", "noops"],
             "Data & Advanced Analytics": ["lakehouse-data-platforms", "databricks", "snowflake", "databases", "nosql", "message-queue", "crunchydata", "yaml", "bigdata"],
             "Engineering Pipeline": ["cicd", "gitops", "argo", "flux", "tekton", "jenkins", "jenkins-alternatives", "openshift-pipelines", "sonarqube", "registries", "keptn", "cicd-kubernetes-plugins"],
-            "Developer Ecosystem": ["visual-studio", "javascript", "golang", "python", "java_frameworks", "java_app_servers", "java-and-java-performance-optimization", "dotnet", "angular", "web3", "api", "swagger-code-generator-for-rest-apis", "postman", "lowcode-nocode", "devel-sites", "linux-dev-env", "ChromeDevTools", "maven-gradle", "embedded-servlet-containers"],
+            "Developer Ecosystem": ["visual-studio", "javascript", "golang", "python", "java_frameworks", "java_app_servers", "java-and-java-performance-optimization", "dotnet", "angular", "web3", "api", "swagger-code-generator-for-rest-apis", "postman", "lowcode-nocode", "devel-sites", "linux-dev-env", "ChromeDevTools", "maven-gradle", "embedded-servlet-containers", "mkdocs"],
             "Career & Industry": ["recruitment", "hr", "finops", "freelancing", "remote-tech-jobs", "workfromhome", "interview-questions", "elearning", "appointment-scheduling", "newsfeeds"]
         }
 
@@ -2278,6 +2278,30 @@ class V2VisionEngine:
             md += f"# {title}\n\n"
             md += "!!! tip \"Nubenetes Intelligence Digest\"\n"
             md += "    AI-curated ranking of the most impactful resources, updated monthly.\n\n"
+            md += (
+                '<div class="nb-digest-controls" markdown="0">\n'
+                '  <div class="nb-hub-controls__top">\n'
+                '    <div class="v2-search-wrapper">\n'
+                '      <label for="nb-digest-search" class="visually-hidden">Search intelligence digest picks</label>\n'
+                '      <input type="search" id="nb-digest-search" class="v2-search-input" placeholder="Search ranked picks, tools, categories, or architectural rationale..." autocomplete="off" />\n'
+                '      <kbd class="v2-shortcut-hint" aria-hidden="true">/</kbd>\n'
+                '      <button type="button" id="nb-digest-clear" class="v2-search-clear" hidden aria-label="Clear search">&times;</button>\n'
+                '    </div>\n'
+                '    <span class="nb-hub-status" role="status" aria-live="polite">Showing <strong id="nb-digest-visible">0</strong> of <strong id="nb-digest-total">0</strong> ranked picks</span>\n'
+                '    <button type="button" id="nb-digest-reset" class="v2-reset-btn" hidden>Reset</button>\n'
+                '  </div>\n'
+                '  <div class="nb-digest-pills" role="toolbar" focusgroup="toolbar wrap" aria-label="Filter digest picks by impact tier">\n'
+                '    <button type="button" class="v2-pill active" data-digest-impact="all" aria-pressed="true"><span class="v2-pill-label">All Tiers</span><span class="v2-pill-count">0</span></button>\n'
+                '    <button type="button" class="v2-pill" data-digest-impact="critical" aria-pressed="false"><span class="v2-pill-label">🔴 Critical</span><span class="v2-pill-count">0</span></button>\n'
+                '    <button type="button" class="v2-pill" data-digest-impact="high" aria-pressed="false"><span class="v2-pill-label">🟡 High</span><span class="v2-pill-count">0</span></button>\n'
+                '    <button type="button" class="v2-pill" data-digest-impact="medium" aria-pressed="false"><span class="v2-pill-label">🔵 Medium</span><span class="v2-pill-count">0</span></button>\n'
+                '  </div>\n'
+                '</div>\n\n'
+                '<div id="nb-digest-empty" class="nb-hub-empty" hidden markdown="0">\n'
+                '  <p>No ranked digest picks match the active search or impact tier.</p>\n'
+                '  <button type="button" id="nb-digest-empty-reset" class="v2-reset-btn">Reset filters</button>\n'
+                '</div>\n\n'
+            )
             # Category-first layout: each category is a real H2 heading (at column 0)
             # so it appears exactly once in the MkDocs Material right-hand "On this page"
             # TOC, with the three time-windows as content tabs *inside* the category.
@@ -5577,6 +5601,9 @@ class V2VisionEngine:
                 return 3
             return 1 + round((math.log(count) - _hmin) / (_hmax - _hmin) * 5)  # 1..6
 
+        active_dims = [dim for dim in self.dimensions.keys() if dim in dim_groups]
+        total_cats = sum(len(dim_groups[dim]) for dim in active_dims)
+
         heatmap_md = (
             "## Resource Density Heatmap\n\n"
             "Each tile is a category; the warmer the colour, the more AI-curated "
@@ -5594,10 +5621,9 @@ class V2VisionEngine:
             "<span class=\"topic-heatmap__cap\">More</span>"
             "</div>\n"
         )
-        for dim in self.dimensions.keys():
-            if dim not in dim_groups:
-                continue
-            heatmap_md += "<div class=\"topic-heatmap__row\">\n"
+        for dim in active_dims:
+            esc_dim = html.escape(dim, quote=True)
+            heatmap_md += f"<div class=\"topic-heatmap__row\" data-dim=\"{esc_dim}\">\n"
             heatmap_md += f"<div class=\"topic-heatmap__dim\">{dim}</div>\n"
             heatmap_md += "<div class=\"topic-heatmap__cells\">\n"
             for f in sorted(dim_groups[dim], key=lambda x: cat_counts[x], reverse=True):
@@ -5606,12 +5632,42 @@ class V2VisionEngine:
                 slug = f[:-3] if f.endswith(".md") else f
                 heatmap_md += (
                     f"<a class=\"topic-heatcell th-{lvl}\" href=\"/{slug}/\" "
+                    f"data-dim=\"{esc_dim}\" "
                     f"title=\"{data[f]['title']} — {count} resources\">"
                     f"<span class=\"topic-heatcell__name\">{data[f]['title']}</span>"
                     f"<span class=\"topic-heatcell__n\">{count}</span></a>\n"
                 )
             heatmap_md += "</div>\n</div>\n"
         heatmap_md += "</div>\n\n"
+
+        tm_dim_pills = "".join(
+            f'    <button type="button" class="v2-pill" data-tm-dim="{html.escape(dim, quote=True)}" aria-pressed="false">'
+            f'<span class="v2-pill-label">{html.escape(dim)}</span>'
+            f'<span class="v2-pill-count">{len(dim_groups[dim])}</span></button>\n'
+            for dim in active_dims
+        )
+        tm_controls_md = (
+            '<div class="nb-tm-controls" markdown="0">\n'
+            '  <div class="nb-hub-controls__top">\n'
+            '    <div class="v2-search-wrapper">\n'
+            '      <label for="nb-tm-search" class="visually-hidden">Search categories and dimensions</label>\n'
+            f'      <input type="search" id="nb-tm-search" class="v2-search-input" placeholder="Search {total_cats} categories across {len(active_dims)} dimensions (e.g. kubernetes, sovereign, lakehouse, mcp)..." autocomplete="off" />\n'
+            '      <kbd class="v2-shortcut-hint" aria-hidden="true">/</kbd>\n'
+            '      <button type="button" id="nb-tm-clear" class="v2-search-clear" hidden aria-label="Clear search">&times;</button>\n'
+            '    </div>\n'
+            f'    <span class="nb-hub-status" role="status" aria-live="polite">Showing <strong id="nb-tm-visible">{total_cats}</strong> of <strong id="nb-tm-total">{total_cats}</strong> categories</span>\n'
+            '    <button type="button" id="nb-tm-reset" class="v2-reset-btn" hidden>Reset</button>\n'
+            '  </div>\n'
+            '  <div class="nb-tm-pills" role="toolbar" focusgroup="toolbar wrap" aria-label="Filter categories by strategic dimension">\n'
+            f'    <button type="button" class="v2-pill active" data-tm-dim="all" aria-pressed="true"><span class="v2-pill-label">All Dimensions</span><span class="v2-pill-count">{total_cats}</span></button>\n'
+            + tm_dim_pills +
+            '  </div>\n'
+            '</div>\n\n'
+            '<div id="nb-tm-empty" class="nb-hub-empty" hidden markdown="0">\n'
+            '  <p>No categories match the active search or dimension filter.</p>\n'
+            '  <button type="button" id="nb-tm-empty-reset" class="v2-reset-btn">Reset filters</button>\n'
+            '</div>\n\n'
+        )
 
         topic_md = (
             "---\n"
@@ -5625,21 +5681,22 @@ class V2VisionEngine:
             "    Every curated category across all strategic dimensions, with the number of "
             "AI-selected resources in each. Looking for the landing page? Back to the "
             "[**2026 Vision**](/).\n\n"
-            + heatmap_md +
+            + tm_controls_md +
+            heatmap_md +
             "## Full Category Directory\n\n"
             "<div class=\"topic-map-grid\" markdown=\"1\">\n\n"
         )
-        for dim in self.dimensions.keys():
-            if dim in dim_groups:
-                topic_md += "<section class=\"topic-map-dim\" markdown=\"1\">\n\n"
-                # h2 (not h3): the page H1 is "Topic Map", so dimensions must
-                # increment by one level (markdownlint MD001). Also gives the
-                # right-hand TOC a clean per-dimension index.
-                topic_md += f"## {dim}\n\n"
-                for f in sorted(dim_groups[dim]):
-                    count = _count_links(data[f]["content"])
-                    topic_md += f"- **[{data[f]['title']}](./{f})** <span class=\"topic-count\">{count}</span>\n"
-                topic_md += "\n</section>\n\n"
+        for dim in active_dims:
+            esc_dim = html.escape(dim, quote=True)
+            topic_md += f"<section class=\"topic-map-dim\" data-dim=\"{esc_dim}\" markdown=\"1\">\n\n"
+            # h2 (not h3): the page H1 is "Topic Map", so dimensions must
+            # increment by one level (markdownlint MD001). Also gives the
+            # right-hand TOC a clean per-dimension index.
+            topic_md += f"## {dim}\n\n"
+            for f in sorted(dim_groups[dim]):
+                count = _count_links(data[f]["content"])
+                topic_md += f"- **[{data[f]['title']}](./{f})** <span class=\"topic-count\">{count}</span>\n"
+            topic_md += "\n</section>\n\n"
         topic_md += "</div>\n"
         with open(os.path.join(V2_DIR, "topic-map.md"), "w") as f:
             f.write(topic_md)
@@ -6714,9 +6771,21 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
             "[VMWARE-EXIT]": "[VIRTUALIZATION]",
             "[KUBEVIRT]": "[VIRTUALIZATION]",
             "[DEV-OPS]": "[DEVOPS]",
+            "[DEV-SEC-OPS]": "[DEVSECOPS]",
+            "[GIT-OPS]": "[GITOPS]",
             "[TERRAFORM-IAC]": "[TERRAFORM]",
             "[CYBERSECURITY]": "[SECURITY]",
             "[INFOSEC]": "[SECURITY]",
+            "[CASE-STUDY]": "[CASE STUDY]",
+            "[CASE-STUDIES]": "[CASE STUDY]",
+            "[DE-FACTO-STANDARD]": "[DE FACTO STANDARD]",
+            "[CICD]": "[CI-CD]",
+            "[CI/CD]": "[CI-CD]",
+            "[BENCHMARK]": "[BENCHMARKING]",
+            "[BENCHMARKS]": "[BENCHMARKING]",
+            "[FIN-OPS]": "[FINOPS]",
+            "[COST-OPTIMIZATION]": "[FINOPS]",
+            "[ENTERPRISE-AI]": "[CLOUD-AI]",
         }
 
         # Group by tags
@@ -6837,9 +6906,14 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
             m = tag_meta[t]
             disp = m["display"].replace(" Content", "")
             lvl = _heat_level(m["count"])
+            tag_attrs = (
+                f' data-tag-kind="{m["kind"]}" data-tag-slug="{m["slug"]}"'
+                if href_base == ""
+                else ""
+            )
             md += (
-                f'<a class="v2-heat-tag v2-heat-{lvl}" href="{href_base}#{m["slug"]}" '
-                f'title="{m["count"]} resources">{disp}'
+                f'<a class="v2-heat-tag v2-heat-{lvl}" href="{href_base}#{m["slug"]}"'
+                f'{tag_attrs} title="{m["count"]} resources">{disp}'
                 f'<span class="v2-heat-n">{m["count"]}</span></a>\n'
             )
         md += "</div>\n\n"
@@ -6876,6 +6950,33 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
             key=lambda t: -tag_meta[t]["count"],
         )
 
+        # Instant tag filter controls (before Label Heatmap).
+        total_tags = len(sorted_tags)
+        md += (
+            '<div class="nb-tags-controls" markdown="0">\n'
+            '  <div class="nb-hub-controls__top">\n'
+            '    <div class="v2-search-wrapper">\n'
+            '      <label for="nb-tags-search" class="visually-hidden">Filter technical tags</label>\n'
+            f'      <input type="search" id="nb-tags-search" class="v2-search-input" placeholder="Filter {total_tags} technical tags (e.g. ebpf, mcp, rag, sovereign, gpu, spanish)..." autocomplete="off" />\n'
+            '      <kbd class="v2-shortcut-hint" aria-hidden="true">/</kbd>\n'
+            '      <button type="button" id="nb-tags-clear" class="v2-search-clear" hidden aria-label="Clear search">&times;</button>\n'
+            '    </div>\n'
+            f'    <span class="nb-hub-status" role="status" aria-live="polite">Showing <strong id="nb-tags-visible">{total_tags}</strong> of <strong id="nb-tags-total">{total_tags}</strong> tags</span>\n'
+            '    <button type="button" id="nb-tags-reset" class="v2-reset-btn" hidden>Reset</button>\n'
+            '  </div>\n'
+            '  <div class="nb-tags-pills" role="toolbar" focusgroup="toolbar wrap" aria-label="Filter tags by taxonomy group">\n'
+            f'    <button type="button" class="v2-pill active" data-tag-filter="all" aria-pressed="true"><span class="v2-pill-label">All Tags</span><span class="v2-pill-count">{total_tags}</span></button>\n'
+            f'    <button type="button" class="v2-pill" data-tag-filter="maturity" aria-pressed="false"><span class="v2-pill-label">Maturity &amp; Quality</span><span class="v2-pill-count">{len(maturity_tags)}</span></button>\n'
+            f'    <button type="button" class="v2-pill" data-tag-filter="domain" aria-pressed="false"><span class="v2-pill-label">Technical Domains</span><span class="v2-pill-count">{len(other_tags)}</span></button>\n'
+            f'    <button type="button" class="v2-pill" data-tag-filter="language" aria-pressed="false"><span class="v2-pill-label">Languages</span><span class="v2-pill-count">{len(lang_tags)}</span></button>\n'
+            '  </div>\n'
+            '</div>\n\n'
+            '<div id="nb-tags-empty" class="nb-hub-empty" hidden markdown="0">\n'
+            '  <p>No tags match the active search or taxonomy filter.</p>\n'
+            '  <button type="button" id="nb-tags-empty-reset" class="v2-reset-btn">Reset filters</button>\n'
+            '</div>\n\n'
+        )
+
         # Label Heatmap at the top of the Tags page (same-page anchors).
         md += self._render_tag_heatmap(sorted_tags, tag_meta, href_base="")
 
@@ -6907,7 +7008,11 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
             tag_display = m["display"]
             # Wrap section inside a .v2-tag-section div and details block for performance.
             # Explicit {#slug} keeps the heading anchor unique and TOC-matching.
-            md += f"<div class=\"v2-tag-section\" markdown=\"1\">\n\n"
+            esc_tag_name = html.escape(tag_display.lower(), quote=True)
+            md += (
+                f'<div class="v2-tag-section" data-tag-kind="{m["kind"]}" '
+                f'data-tag-slug="{m["slug"]}" data-tag-name="{esc_tag_name}" markdown="1">\n\n'
+            )
             md += f"## {tag_display} {{#{m['slug']}}}\n\n"
             total_count = len(by_tag[tag])
             if total_count > 60:

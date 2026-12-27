@@ -1953,5 +1953,5 @@ spec:
 ---
 💡 **Explore Related:** [Introduction](./introduction.md) | [FAQ](./faq.md) | [Linux](./linux.md)
 
-🔗 **See Also:** [Azure](./azure.md) | [AI Agents & MCP](./ai-agents-mcp.md)
+🔗 **See Also:** [Kubernetes Tools](./kubernetes-tools.md) | [Azure](./azure.md)
 

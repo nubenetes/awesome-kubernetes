@@ -2,7 +2,7 @@
 type: curation-hub
 okf_version: "0.3"
 name: "MkDocs, Mardkown and GitHub Pages"
-dimension: "Architectural Foundations"
+dimension: "Developer Ecosystem"
 resource_count: 26
 fresh_2025_2026_count: 12
 trust: verified
@@ -13,7 +13,7 @@ description: "Top MkDocs resources for 2026, AI-ranked: Markdown Cheat Sheet 4, 
 # MkDocs, Mardkown and GitHub Pages
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Architectural Foundations</span><span class="v2-intel-chip"><strong>26</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>12</strong> Fresh (2025–2026)</span><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 26 Links ↓</a><a class="v2-intel-v1" href="/v1/mkdocs/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Developer Ecosystem</span><span class="v2-intel-chip"><strong>26</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>12</strong> Fresh (2025–2026)</span><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 26 Links ↓</a><a class="v2-intel-v1" href="/v1/mkdocs/">📚 V1 Archive ↗</a></div>
 </div>
 
 <div id="curated-resources" class="v2-resources-start"></div>
@@ -82,7 +82,7 @@ description: "Top MkDocs resources for 2026, AI-ranked: Markdown Cheat Sheet 4, 
   - **(2020)** [Using Third Party Network Operators with OpenShift](https://app.gitbook.com/o/-LbOdudvkdYwKCQYAHS8/s/RrlyoCHlF8LNFTvw74mT) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An analytical guide reviewing the integration of third-party network operators inside the OpenShift ecosystem. It details the interaction boundaries between the cluster-network-operator and custom CNI plugins. Architectural considerations focus on ensuring compatibility with OpenShift's default SDN parameters, identity controls, and DNS routing setups to prevent operational regression during cluster upgrades.
 
 ---
-💡 **Explore Related:** [Introduction](./introduction.md) | [FAQ](./faq.md) | [Kubernetes](./kubernetes.md)
+💡 **Explore Related:** [Visual Studio](./visual-studio.md) | [JavaScript](./javascript.md) | [Golang](./golang.md)
 
 🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI Engineering: Cloud & Kubernetes](./ai-eng-infra-cloud.md)
 

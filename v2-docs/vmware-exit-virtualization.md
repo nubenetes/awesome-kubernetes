@@ -240,5 +240,5 @@ spec:
 ---
 💡 **Explore Related:** [Docker](./docker.md) | [Container Managers](./container-managers.md) | [Serverless](./serverless.md)
 
-🔗 **See Also:** [Kubernetes Tools](./kubernetes-tools.md) | [CI/CD Kubernetes Plugins](./cicd-kubernetes-plugins.md)
+🔗 **See Also:** [CI/CD Kubernetes Plugins](./cicd-kubernetes-plugins.md) | [Demos](./demos.md)
 

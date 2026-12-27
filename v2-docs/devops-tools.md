@@ -2,7 +2,7 @@
 type: curation-hub
 okf_version: "0.3"
 name: "DevOps Tools aka Toolchain"
-dimension: "Architectural Foundations"
+dimension: "Platform & Site Reliability"
 resource_count: 37
 fresh_2025_2026_count: 22
 trust: verified
@@ -13,7 +13,7 @@ description: "Top DevOps Tools resources for 2026, AI-ranked: ASDF, Awesome Sysa
 # DevOps Tools aka Toolchain
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Architectural Foundations</span><span class="v2-intel-chip"><strong>37</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>22</strong> Fresh (2025–2026)</span><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 37 Links ↓</a><a class="v2-intel-v1" href="/v1/devops-tools/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Platform &amp; Site Reliability</span><span class="v2-intel-chip"><strong>37</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>22</strong> Fresh (2025–2026)</span><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 37 Links ↓</a><a class="v2-intel-v1" href="/v1/devops-tools/">📚 V1 Archive ↗</a></div>
 </div>
 
 
@@ -128,6 +128,18 @@ description: "Top DevOps Tools resources for 2026, AI-ranked: ASDF, Awesome Sysa
 ### Event-driven Automation
 
   - **(2020)** [zdnet.com: Puppet introduces beta of cloud-native, event-driven DevOps program: Relay](https://www.zdnet.com/article/puppet-introduces-beta-of-cloud-native-event-driven-devops-program-relay) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — Historically documents Puppet's launch of Relay, an event-driven automation engine designed to bridge third-party API events with containerized remediation workflows. Note: Relay was subsequently archived as Puppet's focus shifted post-acquisition, making this of historical interest for cloud-native workflow design.
+## Architectural Foundations
+
+### DevOps Tools
+
+#### Introduction
+
+  - [faun.pub: Top 10 uncommon DevOps tools you should know](https://faun.pub/top-10-uncommon-devops-tools-you-should-know-f4f4464ec7f3) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for faun.pub: Top 10 uncommon DevOps tools you should know covering Introduction in DevOps Tools (faun.pub).
+  - [dzone.com: DevOps Toolchain for Beginners 🌟](https://dzone.com/articles/devops-toolchain-for-beginners)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone.com: DevOps Toolchain for Beginners 🌟 covering Introduction in DevOps Tools (dzone.com).
+  - [guru99.com: 30 Best DevOps Tools & Technologies](https://www.guru99.com/devops-tools.html)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for guru99.com: 30 Best DevOps Tools & Technologies covering Introduction in DevOps Tools (guru99.com).
+  - **(2026)** [Extending LLDB to Debug Applications That Span CPUs and GPUs](https://engineering.fb.com/2026/11/09/developer-tools/extending-lldb-to-debug-applications-that-span-cpus-and-gpus) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — Meta upstreamed a vendor-neutral accelerator plugin architecture in LLVM's lldb-server to debug heterogeneous CPU and GPU AI workloads within a unified debugging session.
+  - **(2026)** [1Password increases engineering productivity 21% with Codex](https://openai.com/index/1password) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for 1Password increases engineering productivity 21% with Codex covering OpenAI Codex in DevOps Tools (openai.com).
+  - [blog.searce.com: Devtron: One-stop shop for all Kubernetes deployments](https://blog.searce.com/devtron-one-stop-shop-for-all-kubernetes-deployments-6f1c111a7ba1) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.searce.com: Devtron: One-stop shop for all Kubernetes deployments covering Devtron. Tool integration platform for kubernetes in DevOps Tools (blog.searce.com).
 ## Orchestration and Packaging
 
   - **(2026)** [**Keptn**](https://nubenetes.com/keptn) <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Nubenetes architectural reference on Keptn, a CNCF enterprise-grade control plane for cloud-native application lifecycle orchestration. Integrates SLO-based evaluations, automated canary promotions, and zero-touch application remediation out of the box.
@@ -144,32 +156,18 @@ description: "Top DevOps Tools resources for 2026, AI-ranked: ASDF, Awesome Sysa
 ## Cluster Management
 
   - **(2025)** [Kubeterm: Graphical Management Tool for Kubernetes](https://github.com/kbterm/kubeterm) <span class='md-tag md-tag--info'>⭐ 231</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-19'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An open-source desktop client designed to simplify Kubernetes administration and performance monitoring. By rendering graphical resource mappings, it significantly lowers the cognitive load required to debug deployments, services, and complex namespaces.
-## LLDB
-
-  - **(2026)** [Extending LLDB to Debug Applications That Span CPUs and GPUs](https://engineering.fb.com/2026/11/09/developer-tools/extending-lldb-to-debug-applications-that-span-cpus-and-gpus) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — Meta upstreamed a vendor-neutral accelerator plugin architecture in LLVM's lldb-server to debug heterogeneous CPU and GPU AI workloads within a unified debugging session.
 ## Observability
 
   - **(2024)** [KubeUI: A Desktop Kubernetes Client](https://github.com/IvanJosipovic/KubeUI) <span class='md-tag md-tag--info'>⭐ 325</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-31'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A high-performance, desktop-optimized UI designed to stream, monitor, and interact with live cluster metrics and objects. It enhances developer agility through dynamic views of multi-cluster namespaces and active workload metrics.
-## Openai Codex
-
-  - **(2026)** [1Password increases engineering productivity 21% with Codex](https://openai.com/index/1password) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for 1Password increases engineering productivity 21% with Codex covering OpenAI Codex in DevOps Tools (openai.com).
-## Introduction
-
-  - [faun.pub: Top 10 uncommon DevOps tools you should know](https://faun.pub/top-10-uncommon-devops-tools-you-should-know-f4f4464ec7f3) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for faun.pub: Top 10 uncommon DevOps tools you should know covering Introduction in DevOps Tools (faun.pub).
-  - [dzone.com: DevOps Toolchain for Beginners 🌟](https://dzone.com/articles/devops-toolchain-for-beginners)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone.com: DevOps Toolchain for Beginners 🌟 covering Introduction in DevOps Tools (dzone.com).
-  - [guru99.com: 30 Best DevOps Tools & Technologies](https://www.guru99.com/devops-tools.html)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for guru99.com: 30 Best DevOps Tools & Technologies covering Introduction in DevOps Tools (guru99.com).
 ## Cloud Providers
 
   - **(2019)** [cloudtweaks.com: DevOps - Secure and Scalable CI/CD Pipeline with AWS](https://cloudtweaks.com/2019/05/devops-secure-and-scalable-ci-cd-pipeline-with-aws) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An architectural guide detailing how to build highly secure, scalable CI/CD pipelines natively on AWS using CodePipeline, CodeBuild, and IAM roles. Discusses security integrations such as static analysis and automated vulnerability scanning at the ingest phase.
-## Devtron. Tool Integration Platform For Kubernetes
-
-  - [blog.searce.com: Devtron: One-stop shop for all Kubernetes deployments](https://blog.searce.com/devtron-one-stop-shop-for-all-kubernetes-deployments-6f1c111a7ba1) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.searce.com: Devtron: One-stop shop for all Kubernetes deployments covering Devtron. Tool integration platform for kubernetes in DevOps Tools (blog.searce.com).
 ## Infrastructure As Code
 
   - **(2023)** [devopscube.com: Vagrant Tutorial For Beginners: Getting Started Guide 🌟](https://devopscube.com/vagrant-tutorial-beginners)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — An introductory guide to Vagrant for configuring local virtual machine environments. It explains how to write Vagrantfiles, configure local networks, and run provisioning engines like Ansible to ensure consistent local developer environments.
 
 ---
-💡 **Explore Related:** [Introduction](./introduction.md) | [FAQ](./faq.md) | [Kubernetes](./kubernetes.md)
+💡 **Explore Related:** [SRE](./sre.md) | [DevOps](./devops.md) | [Monitoring](./monitoring.md)
 
 🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI RAG & OKF](./ai-rag-okf.md)
 

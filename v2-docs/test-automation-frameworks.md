@@ -147,7 +147,7 @@ description: "Top Test Automation Frameworks resources for 2026, AI-ranked: Robo
   - [dzone: API Testing With Cucumber](https://dzone.com/articles/api-testing-with-cucumber)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: API Testing With Cucumber covering Cucumber and Appium. Behavior Driven Development in Test Automation Frameworks (dzone.com).
 
 ---
-💡 **Explore Related:** [SRE](./sre.md) | [DevOps](./devops.md) | [Developer Portals](./developerportals.md)
+💡 **Explore Related:** [SRE](./sre.md) | [DevOps](./devops.md) | [Monitoring](./monitoring.md)
 
 🔗 **See Also:** [Ansible](./ansible.md) | [AWS Backup](./aws-backup.md)
 

@@ -2,18 +2,18 @@
 type: curation-hub
 okf_version: "0.3"
 name: "AWS Training and Certification"
-dimension: "Architectural Foundations"
+dimension: "Cloud Providers (Hyperscalers)"
 resource_count: 17
 fresh_2025_2026_count: 0
 trust: verified
 freshness: historical
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/aws-training.md"
-description: "Curated, AI-ranked AWS Training resources for the 2026 Cloud Native architect: top-tier tools, guides and references (Architectural Foundations)."
+description: "Curated, AI-ranked AWS Training resources for the 2026 Cloud Native architect: top-tier tools, guides and references (Cloud Providers (Hyperscalers))."
 ---
 # AWS Training and Certification
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Architectural Foundations</span><span class="v2-intel-chip"><strong>17</strong> Curated</span><a class="v2-intel-v1" href="/v1/aws-training/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Cloud Providers (Hyperscalers)</span><span class="v2-intel-chip"><strong>17</strong> Curated</span><a class="v2-intel-v1" href="/v1/aws-training/">📚 V1 Archive ↗</a></div>
 </div>
 
 <div id="curated-resources" class="v2-resources-start"></div>
@@ -42,18 +42,18 @@ description: "Curated, AI-ranked AWS Training resources for the 2026 Cloud Nativ
 
   - **(2023)** [acloudguru.com](https://www.pluralsight.com/cloud-guru)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A premier e-learning platform (now part of Pluralsight) specializing in cloud computing, DevOps, and container certifications (AWS, Azure, GCP, Kubernetes). Provides hands-on sandbox environments and deep technical pathways designed to train enterprise-grade engineering organizations.
   - **(2022)** [twitch.tv/acloudguruofficial](https://www.twitch.tv/acloudguruofficial)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Interactive live streaming channel by A Cloud Guru. Features technical walkthroughs, Q&A sessions, real-time live-labs, and exam prep discussions, serving as a live community resource for DevOps engineers and cloud architects.
+## AWS (1)
+
+  - [analyticsindiamag.com: Free Online Resources To Get Started On Cloud Computing](https://analyticsindiamag.com/ai-trends/free-online-resources-to-get-started-on-cloud-computing) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for analyticsindiamag.com: Free Online Resources To Get Started On Cloud Computing covering Introduction in AWS (analyticsindiamag.com).
 ## Cloud Infrastructure
 
   - **(2021)** [acloudguru.com: 10 fun hands-on projects to learn AWS](https://www.pluralsight.com/resources/blog/cloud/10-fun-hands-on-projects-to-learn-aws)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Suggests 10 hands-on AWS training projects designed for cloud engineers. Covers deploying static architectures under HTTPS, building simple serverless APIs, and setting up automated backup pipelines.
 ## Cloud Infrastructure and Orchestration
 
   - **(2023)** [AWS Cloud Practitioner - Curso Completo 2023](https://www.youtube.com/watch?v=zQyrhjEAqLs) 🎥 <button type='button' class='v2-inline-watch' data-yt-embed='https://www.youtube-nocookie.com/embed/zQyrhjEAqLs' data-yt-raw='https://www.youtube.com/watch?v=zQyrhjEAqLs' data-yt-short='0' data-yt-title='AWS Cloud Practitioner - Curso Completo 2023'>▶ Watch</button> <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Comprehensive Spanish instructional syllabus targeting the AWS Certified Cloud Practitioner domain. Details key global infrastructure components, core services (EC2, S3, RDS, VPC), billing architectures, and foundational security frameworks.
-## Cloud Providers hyperscalers
-
-  - [analyticsindiamag.com: Free Online Resources To Get Started On Cloud Computing](https://analyticsindiamag.com/ai-trends/free-online-resources-to-get-started-on-cloud-computing) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for analyticsindiamag.com: Free Online Resources To Get Started On Cloud Computing covering Introduction in AWS (analyticsindiamag.com).
 
 ---
-💡 **Explore Related:** [Introduction](./introduction.md) | [FAQ](./faq.md) | [Kubernetes](./kubernetes.md)
+💡 **Explore Related:** [AWS](./aws.md) | [Azure](./azure.md) | [Google Cloud Platform (GCP)](./GoogleCloudPlatform.md)
 
 🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI Engineering: Core AI & Models](./ai-eng-core-stack.md)
 

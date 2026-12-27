@@ -92,7 +92,13 @@
         const items = Array.from(toolbarEl.querySelectorAll("button"));
         if (items.length === 0) return;
 
-        const activeBtn = items.find(b => b.getAttribute("aria-pressed") === "true") || items[0];
+        const isVisibleItem = (b) => {
+            if (!b || b.hidden) return false;
+            if (typeof b.closest === "function" && b.closest("[hidden]")) return false;
+            return true;
+        };
+
+        const activeBtn = items.find(b => b.getAttribute("aria-pressed") === "true" && isVisibleItem(b)) || items.find(isVisibleItem) || items[0];
         items.forEach(b => {
             b.tabIndex = b === activeBtn ? 0 : -1;
         });
@@ -107,7 +113,8 @@
         });
 
         toolbarEl.addEventListener("keydown", function (e) {
-            const currentIdx = items.indexOf(document.activeElement);
+            const visibleItems = items.filter(isVisibleItem);
+            const currentIdx = visibleItems.indexOf(document.activeElement);
             if (currentIdx === -1) return;
 
             const vertical = toolbarEl.getAttribute("aria-orientation") === "vertical";
@@ -123,17 +130,17 @@
 
             let nextIdx = -1;
             if (Object.prototype.hasOwnProperty.call(steps, e.key)) {
-                nextIdx = (currentIdx + steps[e.key] + items.length) % items.length;
+                nextIdx = (currentIdx + steps[e.key] + visibleItems.length) % visibleItems.length;
             } else if (e.key === "Home") {
                 nextIdx = 0;
             } else if (e.key === "End") {
-                nextIdx = items.length - 1;
+                nextIdx = visibleItems.length - 1;
             } else {
                 return;
             }
 
             e.preventDefault();
-            const nextBtn = items[nextIdx];
+            const nextBtn = visibleItems[nextIdx];
             items.forEach(b => {
                 b.tabIndex = b === nextBtn ? 0 : -1;
             });
@@ -395,7 +402,7 @@
                 ) || /\b(rag|okf|open knowledge format|graphrag|pageindex|vectorless|mem0|graphiti|letta)\b/.test(item.text);
             }
             if (filterKey === "SOVEREIGN-EU") {
-                return item.tags.some(tag => tag.includes("[SOVEREIGN-EU]")) || /\b(sovereign|ens alto|secnumcloud|bsi c5|dora|eu data act|gaia-x|arsys|gigas|alhambra|telefonica|stackscale|ovhcloud|scaleway|outscale|hetzner|ionos|stackit|exoscale|upcloud|aruba|seeweb|civo|cleura|elastx|nebius)\b/.test(item.text);
+                return item.tags.some(tag => tag.includes("[SOVEREIGN-EU]")) || /\b(sovereign|ens alto|secnumcloud|bsi c5|eu dora|dora compliance|dora regulation|dora resilience|dora financial|digital operational resilience|eu data act|gaia-x|arsys|gigas|alhambra|telefonica|stackscale|ovhcloud|scaleway|outscale|hetzner|ionos|stackit|exoscale|upcloud|aruba|seeweb|civo|cleura|elastx|nebius)\b/.test(item.text);
             }
             if (filterKey === "FRESH" || filterKey === "FRESH-2025-2026") {
                 return item.year >= freshMinYear;
@@ -410,7 +417,7 @@
                 return Boolean(item.isVideo);
             }
             if (filterKey === "CNCF") {
-                return item.tags.some(tag => tag.includes("CNCF")) || /\b(cncf|graduated|incubating)\b/.test(item.text);
+                return item.tags.some(tag => tag.includes("CNCF")) || /\b(cncf|cloud native computing foundation)\b/.test(item.text);
             }
             if (filterKey === "OFFICIAL-DOCS") {
                 const href = item.href || "";
@@ -486,7 +493,7 @@
             ? `<button type="button" class="v2-more-btn" aria-expanded="false" aria-controls="v2-more-pills">More filters <span class="v2-more-badge" hidden>0</span><span class="v2-more-chevron" aria-hidden="true">▾</span></button>`
             : "";
         const moreDrawerHtml = secondaryFacets.length > 0
-            ? `<div id="v2-more-pills" class="v2-more-pills" role="group" aria-label="Additional filters" hidden>${secondaryPillsHtml}</div>`
+            ? `<div id="v2-more-pills" class="v2-more-pills" role="toolbar" focusgroup="toolbar wrap" aria-label="Additional filters" hidden>${secondaryPillsHtml}</div>`
             : "";
 
         const sortGroupHtml = sortOptions.length > 1
@@ -517,7 +524,7 @@
                 </div>
                 ${sortGroupHtml}
             </div>
-            <div class="v2-tag-pills" role="group" aria-label="${isVideoPage ? "Filter by channel, format, or language" : "Filter by maturity, source, or freshness"}">
+            <div class="v2-tag-pills" role="toolbar" focusgroup="toolbar wrap" aria-label="${isVideoPage ? "Filter by channel, format, or language" : "Filter by maturity, source, or freshness"}">
                 <button type="button" class="v2-pill active" data-filter="all" data-group="all" data-tier="primary" aria-pressed="true"><span class="v2-pill-label">All</span><span class="v2-pill-count">${targets.length}</span></button>
                 ${primaryPillsHtml}
                 ${moreToggleHtml}
@@ -547,6 +554,7 @@
         const searchInput = filterContainer.querySelector(".v2-search-input");
         const searchClear = filterContainer.querySelector(".v2-search-clear");
         const sortToolbar = filterContainer.querySelector(".v2-segmented");
+        const pillToolbar = filterContainer.querySelector(".v2-tag-pills");
         const sortButtons = Array.from(filterContainer.querySelectorAll(".v2-seg-btn"));
         const pills = Array.from(filterContainer.querySelectorAll(".v2-pill"));
         const allPill = pills.find(p => p.getAttribute("data-filter") === "all");
@@ -559,6 +567,8 @@
         const resetBtn = filterContainer.querySelector(".v2-reset-btn");
 
         setupToolbarRovingTabindex(sortToolbar);
+        setupToolbarRovingTabindex(pillToolbar);
+        setupToolbarRovingTabindex(moreDrawer);
 
         const activeFilters = new Set();
         let searchText = "";
@@ -975,6 +985,16 @@
             updateFilters();
         });
 
+        searchInput.addEventListener("keydown", function (e) {
+            if (e.key === "Escape" && searchInput.value) {
+                e.preventDefault();
+                searchInput.value = "";
+                searchText = "";
+                searchClear.hidden = true;
+                updateFilters();
+            }
+        });
+
         searchClear.addEventListener("click", function () {
             searchInput.value = "";
             searchText = "";
@@ -1152,7 +1172,7 @@
             if (active && (["INPUT", "TEXTAREA", "SELECT"].includes(active.tagName) || active.isContentEditable)) return;
             const searchModalToggle = document.getElementById("__search");
             if (searchModalToggle && searchModalToggle.checked) return;
-            const targetInput = document.getElementById("nb-bp-search") || document.getElementById("nb-vidhub-search") || document.getElementById("v2-search-input");
+            const targetInput = document.getElementById("nb-bp-search") || document.getElementById("nb-vidhub-search") || document.getElementById("nb-tm-search") || document.getElementById("nb-digest-search") || document.getElementById("nb-tags-search") || document.getElementById("v2-search-input");
             if (!targetInput) return;
             e.preventDefault();
             targetInput.focus();
@@ -1753,10 +1773,16 @@
         if (!contentArea) return;
 
         const searchInput = controls.querySelector("#nb-vidhub-search");
+        const searchClear = controls.querySelector("#nb-vidhub-clear");
+        const pillRow = controls.querySelector(".nb-vidhub-pill-row");
         const pills = Array.from(controls.querySelectorAll(".nb-vidhub-pill"));
         const resetBtn = controls.querySelector("#nb-vidhub-reset");
         const visibleEl = controls.querySelector("#nb-vidhub-visible");
         const totalEl = controls.querySelector("#nb-vidhub-total");
+        const emptyEl = contentArea.querySelector("#nb-vidhub-empty");
+        const emptyResetBtn = emptyEl ? emptyEl.querySelector("#nb-vidhub-empty-reset") : null;
+
+        setupToolbarRovingTabindex(pillRow);
 
         const tables = Array.from(contentArea.querySelectorAll("table"));
         const rowsMeta = [];
@@ -1764,14 +1790,26 @@
         tables.forEach(table => {
             let prev = table.previousElementSibling;
             let sectionH2 = "";
+            let sectionH2El = null;
             let sectionH3 = null;
             while (prev) {
                 if (!sectionH3 && prev.tagName === "H3") sectionH3 = prev;
                 if (prev.tagName === "H2") {
+                    sectionH2El = prev;
                     sectionH2 = (prev.textContent || "").trim();
                     break;
                 }
                 prev = prev.previousElementSibling;
+            }
+            const h2Admonitions = [];
+            if (sectionH2El) {
+                let sib = sectionH2El.nextElementSibling;
+                while (sib && sib.tagName !== "H2" && sib.tagName !== "H3" && sib.tagName !== "TABLE") {
+                    if (sib.classList && sib.classList.contains("admonition")) {
+                        h2Admonitions.push(sib);
+                    }
+                    sib = sib.nextElementSibling;
+                }
             }
             const isVendorSection = sectionH2.includes("Official Cloud Vendor");
             const tableRows = Array.from(table.querySelectorAll("tr"));
@@ -1821,6 +1859,8 @@
                 rowsMeta.push({
                     row,
                     table,
+                    sectionH2El,
+                    h2Admonitions,
                     sectionH3,
                     text: rowText,
                     isVendor: isVendorSection,
@@ -1833,22 +1873,56 @@
         });
 
         if (totalEl) totalEl.textContent = String(rowsMeta.length);
+        const validFilters = new Set(["all", "nubenetes", "vendor", "podcast", "spanish", "blueprint"]);
         let activeFilter = "all";
 
-        const applyCatalogFilter = () => {
+        const matchesFilterKey = (item, key) => {
+            if (key === "nubenetes") return item.isNubenetes;
+            if (key === "vendor") return item.isVendor;
+            if (key === "podcast") return item.isPodcast;
+            if (key === "spanish") return item.isSpanish;
+            if (key === "blueprint") return item.hasBlueprint;
+            return true;
+        };
+
+        const syncUrl = (q) => {
+            try {
+                const url = new URL(window.location.href);
+                if (q) url.searchParams.set("q", q);
+                else url.searchParams.delete("q");
+                if (activeFilter !== "all") url.searchParams.set("filter", activeFilter);
+                else url.searchParams.delete("filter");
+                window.history.replaceState(null, "", url.pathname + url.search + url.hash);
+            } catch (_) {
+                // Ignore sandboxed history errors.
+            }
+        };
+
+        const applyCatalogFilter = (pushUrl = true) => {
             const q = (searchInput ? searchInput.value : "").trim().toLowerCase();
+            if (searchClear) searchClear.hidden = !q;
+
+            // Update per-pill counts scoped to active search query.
+            pills.forEach(p => {
+                const key = p.getAttribute("data-vh-filter") || "all";
+                const cntEl = p.querySelector(".v2-pill-count");
+                let cnt = 0;
+                rowsMeta.forEach(item => {
+                    if (matchesSearchTokens(item.text, q) && matchesFilterKey(item, key)) cnt++;
+                });
+                if (cntEl) cntEl.textContent = String(cnt);
+                p.classList.toggle("v2-pill--zero", cnt === 0 && key !== activeFilter);
+            });
+
             let visibleCount = 0;
             const tableVisible = new Map();
             const headingTables = new Map();
+            const h2Tables = new Map();
+            const h2Admos = new Map();
 
             rowsMeta.forEach(item => {
                 const okQ = matchesSearchTokens(item.text, q);
-                let okF = true;
-                if (activeFilter === "nubenetes") okF = item.isNubenetes;
-                else if (activeFilter === "vendor") okF = item.isVendor;
-                else if (activeFilter === "podcast") okF = item.isPodcast;
-                else if (activeFilter === "spanish") okF = item.isSpanish;
-                else if (activeFilter === "blueprint") okF = item.hasBlueprint;
+                const okF = matchesFilterKey(item, activeFilter);
                 const show = okQ && okF;
                 item.row.classList.toggle("v2-filtered-hidden", !show);
                 if (show) {
@@ -1861,6 +1935,11 @@
                     if (!headingTables.has(item.sectionH3)) headingTables.set(item.sectionH3, new Set());
                     headingTables.get(item.sectionH3).add(item.table);
                 }
+                if (item.sectionH2El) {
+                    if (!h2Tables.has(item.sectionH2El)) h2Tables.set(item.sectionH2El, new Set());
+                    h2Tables.get(item.sectionH2El).add(item.table);
+                    if (!h2Admos.has(item.sectionH2El)) h2Admos.set(item.sectionH2El, item.h2Admonitions || []);
+                }
             });
 
             tableVisible.forEach((cnt, table) => {
@@ -1870,9 +1949,18 @@
                 const anyVis = Array.from(tblSet).some(t => (tableVisible.get(t) || 0) > 0);
                 h3.classList.toggle("v2-filtered-hidden", !anyVis);
             });
+            h2Tables.forEach((tblSet, h2) => {
+                const anyVis = Array.from(tblSet).some(t => (tableVisible.get(t) || 0) > 0);
+                h2.classList.toggle("v2-filtered-hidden", !anyVis);
+                (h2Admos.get(h2) || []).forEach(adm => {
+                    adm.classList.toggle("v2-filtered-hidden", !anyVis);
+                });
+            });
 
             if (visibleEl) visibleEl.textContent = String(visibleCount);
             if (resetBtn) resetBtn.hidden = !(q || activeFilter !== "all");
+            if (emptyEl) emptyEl.hidden = visibleCount !== 0;
+            if (pushUrl) syncUrl(q);
         };
 
         const syncPills = () => {
@@ -1884,23 +1972,662 @@
             });
         };
 
-        if (searchInput) searchInput.addEventListener("input", applyCatalogFilter);
+        const resetAll = () => {
+            activeFilter = "all";
+            if (searchInput) {
+                searchInput.value = "";
+                searchInput.focus();
+            }
+            syncPills();
+            applyCatalogFilter(true);
+        };
+
+        // Restore shareable URL state (?q=&filter=).
+        try {
+            const params = new URLSearchParams(window.location.search);
+            const initQ = (params.get("q") || "").trim();
+            const initF = (params.get("filter") || "").trim().toLowerCase();
+            if (initQ && searchInput) searchInput.value = initQ;
+            if (initF && validFilters.has(initF)) activeFilter = initF;
+        } catch (_) {
+            // Ignore URL parsing errors.
+        }
+        syncPills();
+
+        if (searchInput) {
+            searchInput.addEventListener("input", () => applyCatalogFilter(true));
+            searchInput.addEventListener("keydown", (e) => {
+                if (e.key === "Escape" && searchInput.value) {
+                    e.preventDefault();
+                    searchInput.value = "";
+                    applyCatalogFilter(true);
+                }
+            });
+        }
+        if (searchClear) {
+            searchClear.addEventListener("click", () => {
+                if (searchInput) {
+                    searchInput.value = "";
+                    searchInput.focus();
+                }
+                applyCatalogFilter(true);
+            });
+        }
         pills.forEach(p => {
             p.addEventListener("click", () => {
                 activeFilter = p.getAttribute("data-vh-filter") || "all";
                 syncPills();
-                applyCatalogFilter();
+                applyCatalogFilter(true);
             });
         });
-        if (resetBtn) {
-            resetBtn.addEventListener("click", () => {
-                activeFilter = "all";
-                if (searchInput) searchInput.value = "";
-                syncPills();
-                applyCatalogFilter();
+        if (resetBtn) resetBtn.addEventListener("click", resetAll);
+        if (emptyResetBtn) emptyResetBtn.addEventListener("click", resetAll);
+        applyCatalogFilter(false);
+    }
+
+    // Instant search & dimension filter across both heatmap tiles and directory cards on /topic-map/.
+    function initTopicMapFilter() {
+        const controls = document.querySelector(".nb-tm-controls");
+        if (!controls || controls.dataset.bound === "1") return;
+        controls.dataset.bound = "1";
+
+        const contentArea = document.querySelector(".md-content__inner");
+        if (!contentArea) return;
+
+        const searchInput = controls.querySelector("#nb-tm-search");
+        const searchClear = controls.querySelector("#nb-tm-clear");
+        const pillToolbar = controls.querySelector(".nb-tm-pills");
+        const pills = Array.from(controls.querySelectorAll("[data-tm-dim]"));
+        const visibleEl = controls.querySelector("#nb-tm-visible");
+        const totalEl = controls.querySelector("#nb-tm-total");
+        const resetBtn = controls.querySelector("#nb-tm-reset");
+        const emptyEl = contentArea.querySelector("#nb-tm-empty");
+        const emptyResetBtn = emptyEl ? emptyEl.querySelector("#nb-tm-empty-reset") : null;
+
+        setupToolbarRovingTabindex(pillToolbar);
+
+        const heatContainer = contentArea.querySelector(".topic-heatmap");
+        const heatRows = Array.from(contentArea.querySelectorAll(".topic-heatmap__row"));
+        const dirGrid = contentArea.querySelector(".topic-map-grid");
+        const dirSections = Array.from(contentArea.querySelectorAll(".topic-map-dim"));
+
+        let heatHeading = null;
+        let heatIntro = null;
+        if (heatContainer) {
+            let p = heatContainer.previousElementSibling;
+            while (p) {
+                if (!heatIntro && p.tagName === "P") heatIntro = p;
+                if (p.tagName === "H2") { heatHeading = p; break; }
+                p = p.previousElementSibling;
+            }
+        }
+        let dirHeading = null;
+        if (dirGrid) {
+            let p = dirGrid.previousElementSibling;
+            while (p) {
+                if (p.tagName === "H2") { dirHeading = p; break; }
+                p = p.previousElementSibling;
+            }
+        }
+
+        const heatItems = [];
+        heatRows.forEach(row => {
+            const dim = row.getAttribute("data-dim") || (row.querySelector(".topic-heatmap__dim") ? (row.querySelector(".topic-heatmap__dim").textContent || "").trim() : "");
+            const cells = Array.from(row.querySelectorAll(".topic-heatcell"));
+            cells.forEach(cell => {
+                const href = cell.getAttribute("href") || "";
+                const slug = href.replace(/^\/|\/$/g, "");
+                const title = (cell.textContent || "").trim();
+                heatItems.push({ el: cell, row, dim, text: `${title} ${slug} ${dim}`.toLowerCase() });
+            });
+        });
+
+        const dirItems = [];
+        dirSections.forEach(sec => {
+            const dim = sec.getAttribute("data-dim") || (sec.querySelector("h2") ? (sec.querySelector("h2").textContent || "").trim() : "");
+            const lis = Array.from(sec.querySelectorAll("li"));
+            lis.forEach(li => {
+                const link = li.querySelector("a[href]");
+                const href = link ? (link.getAttribute("href") || "") : "";
+                const slug = href.replace(/^\.\/|\.md$/g, "");
+                const title = (li.textContent || "").trim();
+                dirItems.push({ el: li, section: sec, dim, text: `${title} ${slug} ${dim}`.toLowerCase() });
+            });
+        });
+
+        const totalCount = dirItems.length > 0 ? dirItems.length : heatItems.length;
+        if (totalEl) totalEl.textContent = String(totalCount);
+
+        const validDims = new Set(pills.map(p => p.getAttribute("data-tm-dim") || "all"));
+        let activeDim = "all";
+
+        const syncUrl = (q) => {
+            try {
+                const url = new URL(window.location.href);
+                if (q) url.searchParams.set("q", q);
+                else url.searchParams.delete("q");
+                if (activeDim !== "all") url.searchParams.set("dim", activeDim);
+                else url.searchParams.delete("dim");
+                window.history.replaceState(null, "", url.pathname + url.search + url.hash);
+            } catch (_) {
+                // Ignore sandboxed history errors.
+            }
+        };
+
+        const syncPills = () => {
+            pills.forEach(p => {
+                const key = p.getAttribute("data-tm-dim") || "all";
+                const isAct = key === activeDim;
+                p.classList.toggle("active", isAct);
+                p.setAttribute("aria-pressed", String(isAct));
+            });
+        };
+
+        const applyFilter = (pushUrl = true) => {
+            const q = (searchInput ? searchInput.value : "").trim().toLowerCase();
+            if (searchClear) searchClear.hidden = !q;
+
+            // Update per-dimension counts based on current search query.
+            const countPool = dirItems.length > 0 ? dirItems : heatItems;
+            pills.forEach(p => {
+                const key = p.getAttribute("data-tm-dim") || "all";
+                const cntEl = p.querySelector(".v2-pill-count");
+                let cnt = 0;
+                countPool.forEach(it => {
+                    if ((key === "all" || it.dim === key) && matchesSearchTokens(it.text, q)) cnt++;
+                });
+                if (cntEl) cntEl.textContent = String(cnt);
+                p.classList.toggle("v2-pill--zero", cnt === 0 && key !== activeDim);
+            });
+
+            // Filter heatmap tiles & hide empty rows.
+            const rowVis = new Map();
+            let totalHeatVis = 0;
+            heatItems.forEach(it => {
+                const show = (activeDim === "all" || it.dim === activeDim) && matchesSearchTokens(it.text, q);
+                it.el.classList.toggle("v2-filtered-hidden", !show);
+                if (show) {
+                    totalHeatVis++;
+                    rowVis.set(it.row, (rowVis.get(it.row) || 0) + 1);
+                } else if (!rowVis.has(it.row)) {
+                    rowVis.set(it.row, 0);
+                }
+            });
+            heatRows.forEach(row => {
+                row.classList.toggle("v2-filtered-hidden", (rowVis.get(row) || 0) === 0);
+            });
+            if (heatContainer) heatContainer.classList.toggle("v2-filtered-hidden", totalHeatVis === 0);
+            if (heatHeading) heatHeading.classList.toggle("v2-filtered-hidden", totalHeatVis === 0);
+            if (heatIntro) heatIntro.classList.toggle("v2-filtered-hidden", totalHeatVis === 0);
+
+            // Filter directory items & hide empty sections.
+            const secVis = new Map();
+            let totalDirVis = 0;
+            dirItems.forEach(it => {
+                const show = (activeDim === "all" || it.dim === activeDim) && matchesSearchTokens(it.text, q);
+                it.el.classList.toggle("v2-filtered-hidden", !show);
+                if (show) {
+                    totalDirVis++;
+                    secVis.set(it.section, (secVis.get(it.section) || 0) + 1);
+                } else if (!secVis.has(it.section)) {
+                    secVis.set(it.section, 0);
+                }
+            });
+            dirSections.forEach(sec => {
+                sec.classList.toggle("v2-filtered-hidden", (secVis.get(sec) || 0) === 0);
+            });
+            const visibleCount = dirItems.length > 0 ? totalDirVis : totalHeatVis;
+            if (dirGrid) dirGrid.classList.toggle("v2-filtered-hidden", totalDirVis === 0);
+            if (dirHeading) dirHeading.classList.toggle("v2-filtered-hidden", totalDirVis === 0);
+
+            if (visibleEl) visibleEl.textContent = String(visibleCount);
+            if (resetBtn) resetBtn.hidden = !(q || activeDim !== "all");
+            if (emptyEl) emptyEl.hidden = visibleCount !== 0;
+            if (pushUrl) syncUrl(q);
+        };
+
+        const resetAll = () => {
+            activeDim = "all";
+            if (searchInput) {
+                searchInput.value = "";
+                searchInput.focus();
+            }
+            syncPills();
+            applyFilter(true);
+        };
+
+        try {
+            const params = new URLSearchParams(window.location.search);
+            const initQ = (params.get("q") || "").trim();
+            const initDim = (params.get("dim") || "").trim();
+            if (initQ && searchInput) searchInput.value = initQ;
+            if (initDim && validDims.has(initDim)) activeDim = initDim;
+        } catch (_) {
+            // Ignore URL errors.
+        }
+        syncPills();
+
+        if (searchInput) {
+            searchInput.addEventListener("input", () => applyFilter(true));
+            searchInput.addEventListener("keydown", (e) => {
+                if (e.key === "Escape" && searchInput.value) {
+                    e.preventDefault();
+                    searchInput.value = "";
+                    applyFilter(true);
+                }
             });
         }
-        applyCatalogFilter();
+        if (searchClear) {
+            searchClear.addEventListener("click", () => {
+                if (searchInput) {
+                    searchInput.value = "";
+                    searchInput.focus();
+                }
+                applyFilter(true);
+            });
+        }
+        pills.forEach(p => {
+            p.addEventListener("click", () => {
+                activeDim = p.getAttribute("data-tm-dim") || "all";
+                syncPills();
+                applyFilter(true);
+            });
+        });
+        if (resetBtn) resetBtn.addEventListener("click", resetAll);
+        if (emptyResetBtn) emptyResetBtn.addEventListener("click", resetAll);
+        applyFilter(false);
+    }
+
+    // Instant keyword & impact-tier filter for /tech-digest/ and /industry-digest/.
+    function initDigestFilter() {
+        const controls = document.querySelector(".nb-digest-controls");
+        if (!controls || controls.dataset.bound === "1") return;
+        controls.dataset.bound = "1";
+
+        const contentArea = document.querySelector(".md-content__inner");
+        if (!contentArea) return;
+
+        const searchInput = controls.querySelector("#nb-digest-search");
+        const searchClear = controls.querySelector("#nb-digest-clear");
+        const pillToolbar = controls.querySelector(".nb-digest-pills");
+        const pills = Array.from(controls.querySelectorAll("[data-digest-impact]"));
+        const visibleEl = controls.querySelector("#nb-digest-visible");
+        const totalEl = controls.querySelector("#nb-digest-total");
+        const resetBtn = controls.querySelector("#nb-digest-reset");
+        const emptyEl = contentArea.querySelector("#nb-digest-empty");
+        const emptyResetBtn = emptyEl ? emptyEl.querySelector("#nb-digest-empty-reset") : null;
+
+        setupToolbarRovingTabindex(pillToolbar);
+
+        const tables = Array.from(contentArea.querySelectorAll("table"));
+        const rowsMeta = [];
+
+        tables.forEach(table => {
+            const tabbedSet = typeof table.closest === "function" ? table.closest(".tabbed-set") : null;
+            let anchor = tabbedSet || table;
+            let sectionH2El = null;
+            let sectionTitle = "";
+            while (anchor && anchor !== contentArea) {
+                let prev = anchor.previousElementSibling;
+                while (prev) {
+                    if (prev.tagName === "H2") {
+                        sectionH2El = prev;
+                        sectionTitle = (prev.textContent || "").trim();
+                        break;
+                    }
+                    prev = prev.previousElementSibling;
+                }
+                if (sectionH2El) break;
+                anchor = anchor.parentElement;
+            }
+
+            Array.from(table.querySelectorAll("tr")).forEach(tr => {
+                if (tr.querySelector("th")) return;
+                const rowText = (tr.textContent || "").toLowerCase();
+                let impact = "medium";
+                if (rowText.includes("🔴") || /\bcritical\b/.test(rowText)) impact = "critical";
+                else if (rowText.includes("🟡") || /\bhigh\b/.test(rowText)) impact = "high";
+                rowsMeta.push({
+                    row: tr,
+                    table,
+                    tabbedSet,
+                    sectionH2El,
+                    impact,
+                    text: `${rowText} ${sectionTitle.toLowerCase()}`
+                });
+            });
+        });
+
+        if (totalEl) totalEl.textContent = String(rowsMeta.length);
+        const validImpacts = new Set(["all", "critical", "high", "medium"]);
+        let activeImpact = "all";
+
+        const syncUrl = (q) => {
+            try {
+                const url = new URL(window.location.href);
+                if (q) url.searchParams.set("q", q);
+                else url.searchParams.delete("q");
+                if (activeImpact !== "all") url.searchParams.set("impact", activeImpact);
+                else url.searchParams.delete("impact");
+                window.history.replaceState(null, "", url.pathname + url.search + url.hash);
+            } catch (_) {
+                // Ignore sandboxed history errors.
+            }
+        };
+
+        const syncPills = () => {
+            pills.forEach(p => {
+                const key = p.getAttribute("data-digest-impact") || "all";
+                const isAct = key === activeImpact;
+                p.classList.toggle("active", isAct);
+                p.setAttribute("aria-pressed", String(isAct));
+            });
+        };
+
+        const applyFilter = (pushUrl = true) => {
+            const q = (searchInput ? searchInput.value : "").trim().toLowerCase();
+            if (searchClear) searchClear.hidden = !q;
+
+            pills.forEach(p => {
+                const key = p.getAttribute("data-digest-impact") || "all";
+                const cntEl = p.querySelector(".v2-pill-count");
+                let cnt = 0;
+                rowsMeta.forEach(it => {
+                    if ((key === "all" || it.impact === key) && matchesSearchTokens(it.text, q)) cnt++;
+                });
+                if (cntEl) cntEl.textContent = String(cnt);
+                p.classList.toggle("v2-pill--zero", cnt === 0 && key !== activeImpact);
+            });
+
+            let visibleCount = 0;
+            const tableVis = new Map();
+            const h2Tables = new Map();
+            const h2Tabbed = new Map();
+
+            rowsMeta.forEach(it => {
+                const okQ = matchesSearchTokens(it.text, q);
+                const okI = activeImpact === "all" || it.impact === activeImpact;
+                const show = okQ && okI;
+                it.row.classList.toggle("v2-filtered-hidden", !show);
+                if (show) {
+                    visibleCount++;
+                    tableVis.set(it.table, (tableVis.get(it.table) || 0) + 1);
+                } else if (!tableVis.has(it.table)) {
+                    tableVis.set(it.table, 0);
+                }
+                if (it.sectionH2El) {
+                    if (!h2Tables.has(it.sectionH2El)) h2Tables.set(it.sectionH2El, new Set());
+                    h2Tables.get(it.sectionH2El).add(it.table);
+                    if (it.tabbedSet) h2Tabbed.set(it.sectionH2El, it.tabbedSet);
+                }
+            });
+
+            tableVis.forEach((cnt, table) => {
+                table.classList.toggle("v2-filtered-hidden", cnt === 0);
+            });
+            h2Tables.forEach((tblSet, h2) => {
+                const anyVis = Array.from(tblSet).some(t => (tableVis.get(t) || 0) > 0);
+                h2.classList.toggle("v2-filtered-hidden", !anyVis);
+                const ts = h2Tabbed.get(h2);
+                if (ts) ts.classList.toggle("v2-filtered-hidden", !anyVis);
+            });
+
+            if (visibleEl) visibleEl.textContent = String(visibleCount);
+            if (resetBtn) resetBtn.hidden = !(q || activeImpact !== "all");
+            if (emptyEl) emptyEl.hidden = visibleCount !== 0;
+            if (pushUrl) syncUrl(q);
+        };
+
+        const resetAll = () => {
+            activeImpact = "all";
+            if (searchInput) {
+                searchInput.value = "";
+                searchInput.focus();
+            }
+            syncPills();
+            applyFilter(true);
+        };
+
+        try {
+            const params = new URLSearchParams(window.location.search);
+            const initQ = (params.get("q") || "").trim();
+            const initImpact = (params.get("impact") || "").trim().toLowerCase();
+            if (initQ && searchInput) searchInput.value = initQ;
+            if (initImpact && validImpacts.has(initImpact)) activeImpact = initImpact;
+        } catch (_) {
+            // Ignore URL errors.
+        }
+        syncPills();
+
+        if (searchInput) {
+            searchInput.addEventListener("input", () => applyFilter(true));
+            searchInput.addEventListener("keydown", (e) => {
+                if (e.key === "Escape" && searchInput.value) {
+                    e.preventDefault();
+                    searchInput.value = "";
+                    applyFilter(true);
+                }
+            });
+        }
+        if (searchClear) {
+            searchClear.addEventListener("click", () => {
+                if (searchInput) {
+                    searchInput.value = "";
+                    searchInput.focus();
+                }
+                applyFilter(true);
+            });
+        }
+        pills.forEach(p => {
+            p.addEventListener("click", () => {
+                activeImpact = p.getAttribute("data-digest-impact") || "all";
+                syncPills();
+                applyFilter(true);
+            });
+        });
+        if (resetBtn) resetBtn.addEventListener("click", resetAll);
+        if (emptyResetBtn) emptyResetBtn.addEventListener("click", resetAll);
+        applyFilter(false);
+    }
+
+    // Instant tag-name search & taxonomy-kind filter for /tags/ (v2-docs/tags.md).
+    function initTagsIndexFilter() {
+        const controls = document.querySelector(".nb-tags-controls");
+        if (!controls || controls.dataset.bound === "1") return;
+        controls.dataset.bound = "1";
+
+        const contentArea = document.querySelector(".md-content__inner");
+        if (!contentArea) return;
+
+        const searchInput = controls.querySelector("#nb-tags-search");
+        const searchClear = controls.querySelector("#nb-tags-clear");
+        const pillToolbar = controls.querySelector(".nb-tags-pills");
+        const pills = Array.from(controls.querySelectorAll("[data-tag-filter]"));
+        const visibleEl = controls.querySelector("#nb-tags-visible");
+        const totalEl = controls.querySelector("#nb-tags-total");
+        const resetBtn = controls.querySelector("#nb-tags-reset");
+        const emptyEl = contentArea.querySelector("#nb-tags-empty");
+        const emptyResetBtn = emptyEl ? emptyEl.querySelector("#nb-tags-empty-reset") : null;
+
+        setupToolbarRovingTabindex(pillToolbar);
+
+        const heatContainer = contentArea.querySelector(".v2-tag-heatmap");
+        const heatTags = Array.from(contentArea.querySelectorAll(".v2-heat-tag"));
+        const sections = Array.from(contentArea.querySelectorAll(".v2-tag-section"));
+
+        // Capture intermediate TOC nodes between the heatmap and the first .v2-tag-section
+        // so active filters jump results right below the heatmap.
+        const tocNodes = [];
+        if (heatContainer) {
+            let sib = heatContainer.nextElementSibling;
+            while (sib && !(sib.classList && sib.classList.contains("v2-tag-section"))) {
+                tocNodes.push(sib);
+                sib = sib.nextElementSibling;
+            }
+        }
+        let heatHeading = null;
+        let heatIntro = null;
+        if (heatContainer) {
+            let p = heatContainer.previousElementSibling;
+            while (p && !(p.classList && p.classList.contains("nb-tags-controls"))) {
+                if (!heatIntro && p.tagName === "P") heatIntro = p;
+                if (p.tagName === "H2") { heatHeading = p; break; }
+                p = p.previousElementSibling;
+            }
+        }
+
+        const sectionMeta = sections.map(sec => {
+            const slug = sec.getAttribute("data-tag-slug") || "";
+            const kind = sec.getAttribute("data-tag-kind") || "domain";
+            const name = sec.getAttribute("data-tag-name") || (sec.querySelector("h2") ? (sec.querySelector("h2").textContent || "").trim().toLowerCase() : slug);
+            return {
+                el: sec,
+                slug,
+                kind,
+                details: sec.querySelector("details"),
+                text: `${name} ${slug.replace(/-/g, " ")} ${kind}`.toLowerCase()
+            };
+        });
+
+        const heatMeta = heatTags.map(a => {
+            const href = a.getAttribute("href") || "";
+            const slug = a.getAttribute("data-tag-slug") || href.replace(/^#/, "");
+            const kind = a.getAttribute("data-tag-kind") || "domain";
+            const name = (a.textContent || "").replace(/\d+$/, "").trim().toLowerCase();
+            return {
+                el: a,
+                slug,
+                kind,
+                text: `${name} ${slug.replace(/-/g, " ")} ${kind}`.toLowerCase()
+            };
+        });
+
+        if (totalEl) totalEl.textContent = String(sectionMeta.length);
+        const validKinds = new Set(["all", "maturity", "domain", "language"]);
+        let activeKind = "all";
+
+        const syncUrl = (q) => {
+            try {
+                const url = new URL(window.location.href);
+                if (q) url.searchParams.set("q", q);
+                else url.searchParams.delete("q");
+                if (activeKind !== "all") url.searchParams.set("kind", activeKind);
+                else url.searchParams.delete("kind");
+                window.history.replaceState(null, "", url.pathname + url.search + url.hash);
+            } catch (_) {
+                // Ignore sandboxed history errors.
+            }
+        };
+
+        const syncPills = () => {
+            pills.forEach(p => {
+                const key = p.getAttribute("data-tag-filter") || "all";
+                const isAct = key === activeKind;
+                p.classList.toggle("active", isAct);
+                p.setAttribute("aria-pressed", String(isAct));
+            });
+        };
+
+        const applyFilter = (pushUrl = true) => {
+            const q = (searchInput ? searchInput.value : "").trim().toLowerCase();
+            if (searchClear) searchClear.hidden = !q;
+
+            pills.forEach(p => {
+                const key = p.getAttribute("data-tag-filter") || "all";
+                const cntEl = p.querySelector(".v2-pill-count");
+                let cnt = 0;
+                sectionMeta.forEach(it => {
+                    if ((key === "all" || it.kind === key) && matchesSearchTokens(it.text, q)) cnt++;
+                });
+                if (cntEl) cntEl.textContent = String(cnt);
+                p.classList.toggle("v2-pill--zero", cnt === 0 && key !== activeKind);
+            });
+
+            const isFiltering = Boolean(q) || activeKind !== "all";
+            let visibleCount = 0;
+            const matchedSections = [];
+
+            sectionMeta.forEach(it => {
+                const show = (activeKind === "all" || it.kind === activeKind) && matchesSearchTokens(it.text, q);
+                it.el.classList.toggle("v2-filtered-hidden", !show);
+                if (show) {
+                    visibleCount++;
+                    matchedSections.push(it);
+                }
+            });
+
+            heatMeta.forEach(it => {
+                const show = (activeKind === "all" || it.kind === activeKind) && matchesSearchTokens(it.text, q);
+                it.el.classList.toggle("v2-filtered-hidden", !show);
+            });
+
+            if (q && matchedSections.length >= 1 && matchedSections.length <= 3) {
+                matchedSections.forEach(it => {
+                    if (it.details) it.details.open = true;
+                });
+            }
+
+            if (heatContainer) heatContainer.classList.toggle("v2-filtered-hidden", visibleCount === 0);
+            if (heatHeading) heatHeading.classList.toggle("v2-filtered-hidden", visibleCount === 0);
+            if (heatIntro) heatIntro.classList.toggle("v2-filtered-hidden", visibleCount === 0);
+            tocNodes.forEach(node => node.classList.toggle("v2-filtered-hidden", isFiltering));
+
+            if (visibleEl) visibleEl.textContent = String(visibleCount);
+            if (resetBtn) resetBtn.hidden = !isFiltering;
+            if (emptyEl) emptyEl.hidden = visibleCount !== 0;
+            if (pushUrl) syncUrl(q);
+        };
+
+        const resetAll = () => {
+            activeKind = "all";
+            if (searchInput) {
+                searchInput.value = "";
+                searchInput.focus();
+            }
+            syncPills();
+            applyFilter(true);
+        };
+
+        try {
+            const params = new URLSearchParams(window.location.search);
+            const initQ = (params.get("q") || "").trim();
+            const initKind = (params.get("kind") || "").trim().toLowerCase();
+            if (initQ && searchInput) searchInput.value = initQ;
+            if (initKind && validKinds.has(initKind)) activeKind = initKind;
+        } catch (_) {
+            // Ignore URL errors.
+        }
+        syncPills();
+
+        if (searchInput) {
+            searchInput.addEventListener("input", () => applyFilter(true));
+            searchInput.addEventListener("keydown", (e) => {
+                if (e.key === "Escape" && searchInput.value) {
+                    e.preventDefault();
+                    searchInput.value = "";
+                    applyFilter(true);
+                }
+            });
+        }
+        if (searchClear) {
+            searchClear.addEventListener("click", () => {
+                if (searchInput) {
+                    searchInput.value = "";
+                    searchInput.focus();
+                }
+                applyFilter(true);
+            });
+        }
+        pills.forEach(p => {
+            p.addEventListener("click", () => {
+                activeKind = p.getAttribute("data-tag-filter") || "all";
+                syncPills();
+                applyFilter(true);
+            });
+        });
+        if (resetBtn) resetBtn.addEventListener("click", resetAll);
+        if (emptyResetBtn) emptyResetBtn.addEventListener("click", resetAll);
+        applyFilter(false);
     }
 
     // Native <dialog> Video & Playlist Theatre Modal (privacy-enhanced youtube-nocookie.com).
@@ -2112,6 +2839,9 @@
         initFilterWidget();
         initBlueprintGallery();
         initVideoHubCatalogFilter();
+        initTopicMapFilter();
+        initDigestFilter();
+        initTagsIndexFilter();
         initLazyVideos();
         openTargetVideoFromHash();
         ensureAiAtlasLoaded();
