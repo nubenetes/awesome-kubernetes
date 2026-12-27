@@ -39,7 +39,7 @@
 22. [Jenkins Plugins](#jenkins-plugins)
      1. [Selection of Jenkins Plugins](#selection-of-jenkins-plugins)
      2. [Plugin Development. Jenkins Plugin Parent POM 4.0](#plugin-development-jenkins-plugin-parent-pom-40)
-     3. [Jenkins Blue Ocean](#jenkins-pipeline-graph-view-blue-ocean-successor)
+     3. [Jenkins Pipeline Graph View (Blue Ocean Successor)](#jenkins-pipeline-graph-view-blue-ocean-successor)
      4. [Cloudbees Flow](#cloudbees-flow)
 23. [Monitoring jenkins](#monitoring-jenkins)
 24. [Externalizing Fingerprint Storage for Jenkins](#externalizing-fingerprint-storage-for-jenkins)

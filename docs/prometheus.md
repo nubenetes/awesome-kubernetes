@@ -776,7 +776,7 @@ JMeter|Artemis Grafana|Artemis Dashboard
 
 ## Managed Prometheus in AWS
 
-- [Managed Prometheus in AWS](prometheus.md#managed-prometheus-in-aws)
+- [Managed Prometheus in AWS](aws-monitoring.md#aws-managed-services-for-prometheus-and-grafana)
 
 ## Managed Prometheus in GCP
 

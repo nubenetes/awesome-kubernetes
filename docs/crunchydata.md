@@ -2,7 +2,7 @@
 
 1. [Introduction](#introduction)
 2. [Crunchy Data Developer Portal](#crunchy-data-developer-portal)
-3. [Crunchy Data Postgres Operator in OpenShift 4. Overview & Proof of Concept](#crunchy-data-postgres-operator-in-openshift-4-overview-and-proof-of-concept)
+3. [Crunchy Data Postgres Operator in OpenShift 4. Overview and Proof of Concept](#crunchy-data-postgres-operator-in-openshift-4-overview-and-proof-of-concept)
     1. [Crunchydata Postgres Operator 3.5](#crunchydata-postgres-operator-35)
     2. [Crunchydata Postgres Operator 4.0.1](#crunchydata-postgres-operator-401)
     3. [Crunchydata Postgres Operator 4.0.1 Community Edition](#crunchydata-postgres-operator-401-community-edition)
