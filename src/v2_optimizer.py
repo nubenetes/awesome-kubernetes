@@ -1857,11 +1857,29 @@ class V2VisionEngine:
                         else:
                             hierarchy = [leaf_h]
                 elif orig_file in ("lakehouse-data-platforms.md", "databricks.md", "snowflake.md"):
-                    leaf_h = str(hierarchy[-1]).strip() if hierarchy else ""
-                    if not re.match(r"^[1-4]\.\s+", leaf_h):
-                        hierarchy = [item.get("v1_section") or "1. Core Reference"]
+                    if not hasattr(self, "_lakehouse_sec_map"):
+                        self._lakehouse_sec_map = {}
+                    if orig_file not in self._lakehouse_sec_map:
+                        sec_lookup = {}
+                        cur_sec = "1. Core Reference"
+                        v1_p = os.path.join("docs", orig_file)
+                        if os.path.exists(v1_p):
+                            with open(v1_p, "r", encoding="utf-8") as _lf:
+                                for _ln in _lf:
+                                    _s = _ln.strip()
+                                    if _s.startswith("## "):
+                                        cur_sec = _s[3:].strip()
+                                    elif _s.startswith("- ") and "](" in _s:
+                                        _m = re.search(r"\]\((https?://[^)]+)\)", _s)
+                                        if _m and re.match(r"^[1-4]\.\s+", cur_sec):
+                                            sec_lookup[normalize_url(_m.group(1))] = cur_sec
+                        self._lakehouse_sec_map[orig_file] = sec_lookup
+                    mapped_sec = self._lakehouse_sec_map[orig_file].get(norm_url)
+                    if mapped_sec:
+                        hierarchy = [mapped_sec]
                     else:
-                        hierarchy = [leaf_h]
+                        leaf_h = str(hierarchy[-1]).strip() if hierarchy else ""
+                        hierarchy = [leaf_h if re.match(r"^[1-4]\.\s+", leaf_h) else (item.get("v1_section") or "1. Core Reference")]
                 # Repair bogus fast_enrich fallback hierarchy when page is not kubernetes-tools.md
                 elif (
                     orig_file != "kubernetes-tools.md"
