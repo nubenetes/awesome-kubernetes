@@ -1,0 +1,398 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">Azure DevOps Dual-Pipeline CI/CD: Decoupled Terraform Infrastructure and NGINX VM Delivery</title>
+  <desc id="desc">Original dark-slate Nubenetes vector architecture blueprint showing a clean, path-filtered Azure DevOps repository structure feeding two independent YAML pipelines: Pipeline 1 provisions Azure infrastructure with Terraform init, validate, plan, saved tfplan artifact, Azure Storage remote state backend locking, Entra OIDC federation, and a protected prod-infra manual approval gate before terraform apply; Pipeline 2 builds a Node/NPM application with npm ci, publishes an immutable Pipeline Artifact, verifies NGINX configuration over private SSH, deploys atomically via BuildId release symlink swap and systemctl reload nginx to an Azure Linux VM, and runs HTTPS health checks. Includes end-to-end decoupled cadence comparison and evolution path to VMSS, App Service, Container Apps, and AKS.</desc>
+  <defs>
+    <style>
+      .font { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .h1 { font-size: 22.5px; font-weight: 800; fill: #F8FAFC; }
+      .sub { font-size: 12.1px; font-weight: 500; fill: #94A3B8; }
+      .sec-title { font-size: 12.8px; font-weight: 800; letter-spacing: 0.45px; }
+      .stage-title { font-size: 10.6px; font-weight: 800; fill: #F8FAFC; }
+      .stage-sub { font-size: 9.2px; font-weight: 500; fill: #CBD5E1; }
+      .body { font-size: 10.8px; font-weight: 500; fill: #CBD5E1; }
+      .body-b { font-size: 10.8px; font-weight: 700; fill: #E2E8F0; }
+      .muted { font-size: 10.0px; font-weight: 500; fill: #94A3B8; }
+      .pill { font-size: 9.3px; font-weight: 800; letter-spacing: 0.4px; }
+      .code { font-size: 9.9px; font-weight: 600; fill: #E2E8F0; }
+      .tree { font-size: 10.3px; font-weight: 600; fill: #CBD5E1; }
+      .tree-dir { font-size: 10.4px; font-weight: 800; fill: #7DD3FC; }
+      .tree-mod { font-size: 10.4px; font-weight: 800; fill: #C4B5FD; }
+      .tree-app { font-size: 10.4px; font-weight: 800; fill: #6EE7B7; }
+      .tree-pip { font-size: 10.4px; font-weight: 800; fill: #FDE68A; }
+    </style>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1E293B"/>
+    </pattern>
+    <linearGradient id="hdr-bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#132238"/>
+    </linearGradient>
+    <linearGradient id="p1-hdr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0369A1"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <linearGradient id="p2-hdr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#047857"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <marker id="arr-sky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arr-vio" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#A78BFA"/>
+    </marker>
+    <marker id="arr-em" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+    <marker id="arr-amb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FBBF24"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1600" height="1120" fill="#090E1A" rx="16"/>
+  <rect width="1600" height="1120" fill="url(#dots)" rx="16" opacity="0.6"/>
+
+  <!-- HEADER BAND -->
+  <rect x="28" y="18" width="1544" height="86" rx="12" fill="url(#hdr-bg)" stroke="#1E3A5F" stroke-width="1.5"/>
+  <rect x="44" y="31" width="122" height="60" rx="10" fill="#0C2A47" stroke="#38BDF8" stroke-width="1.6"/>
+  <text x="105" y="55" text-anchor="middle" class="font" font-size="10.0" font-weight="900" fill="#7DD3FC">AZURE DEVOPS</text>
+  <text x="105" y="74" text-anchor="middle" class="font" font-size="11.6" font-weight="900" fill="#F8FAFC">DUAL CI/CD</text>
+
+  <text x="182" y="50" class="font h1">Azure DevOps Dual-Pipeline CI/CD: Decoupled Terraform Infrastructure &amp; NGINX VM Delivery</text>
+  <text x="182" y="72" class="font sub">Separate infrastructure state mutations from daily application releases to isolate blast radius, enforce approval gates, and speed deployments</text>
+
+  <g transform="translate(182, 81)">
+    <rect x="0" y="0" width="126" height="16" rx="4" fill="#132238" stroke="#38BDF8" stroke-width="0.9"/>
+    <text x="63" y="11" text-anchor="middle" class="font" font-size="8.3" font-weight="800" fill="#BAE6FD">AZURE DEVOPS YAML</text>
+    <rect x="134" y="0" width="194" height="16" rx="4" fill="#1E1B4B" stroke="#8B5CF6" stroke-width="0.9"/>
+    <text x="231" y="11" text-anchor="middle" class="font" font-size="8.3" font-weight="800" fill="#C4B5FD">TERRAFORM + AZURE STORAGE STATE</text>
+    <rect x="336" y="0" width="136" height="16" rx="4" fill="#2A1F0A" stroke="#F59E0B" stroke-width="0.9"/>
+    <text x="404" y="11" text-anchor="middle" class="font" font-size="8.3" font-weight="800" fill="#FDE68A">MANUAL APPROVAL GATE</text>
+    <rect x="480" y="0" width="150" height="16" rx="4" fill="#062C22" stroke="#10B981" stroke-width="0.9"/>
+    <text x="555" y="11" text-anchor="middle" class="font" font-size="8.3" font-weight="800" fill="#6EE7B7">NPM + PIPELINE ARTIFACTS</text>
+    <rect x="638" y="0" width="156" height="16" rx="4" fill="#062C22" stroke="#34D399" stroke-width="0.9"/>
+    <text x="716" y="11" text-anchor="middle" class="font" font-size="8.3" font-weight="800" fill="#A7F3D0">SSH + NGINX ATOMIC RELOAD</text>
+    <rect x="802" y="0" width="176" height="16" rx="4" fill="#132238" stroke="#60A5FA" stroke-width="0.9"/>
+    <text x="890" y="11" text-anchor="middle" class="font" font-size="8.3" font-weight="800" fill="#BFDBFE">OIDC &amp; PRIVATE POOL HARDENED</text>
+  </g>
+
+  <rect x="1238" y="34" width="318" height="52" rx="10" fill="#132238" stroke="#38BDF8" stroke-width="1.3"/>
+  <text x="1397" y="54" text-anchor="middle" class="font pill" fill="#7DD3FC">DECOUPLED RELEASE CADENCE</text>
+  <text x="1397" y="73" text-anchor="middle" class="font muted" fill="#E2E8F0">INFRA: PR + PLAN SIGN-OFF  ·  APP: ON DEMAND / CI</text>
+
+  <!-- LEFT COLUMN: STRUCTURED REPOSITORY -->
+  <rect x="28" y="120" width="340" height="716" rx="14" fill="#0F172A" stroke="#1E3A5F" stroke-width="1.5"/>
+  <rect x="28" y="120" width="340" height="44" rx="14" fill="#132238"/>
+  <rect x="28" y="150" width="340" height="14" fill="#132238"/>
+  <text x="198" y="147" text-anchor="middle" class="font sec-title" fill="#F8FAFC">REPOSITORY STRUCTURE</text>
+
+  <text x="48" y="188" class="mono tree" fill="#F8FAFC">ado-terraform-nginx-platform/</text>
+
+  <!-- environments/ -->
+  <line x1="56" y1="196" x2="56" y2="338" stroke="#334155" stroke-width="1.2"/>
+  <text x="66" y="213" class="mono tree-dir">├─ environments/</text>
+  <text x="84" y="233" class="mono tree">├─ dev/   <tspan fill="#94A3B8">main.tf, backend.hcl</tspan></text>
+  <text x="84" y="253" class="mono tree">├─ qa/    <tspan fill="#94A3B8">main.tf, terraform.tfvars</tspan></text>
+  <text x="84" y="273" class="mono tree">└─ prod/  <tspan fill="#94A3B8">main.tf, backend.hcl,</tspan></text>
+  <text x="148" y="289" class="mono muted">terraform.tfvars</text>
+
+  <!-- modules/ -->
+  <text x="66" y="317" class="mono tree-mod">├─ modules/</text>
+  <text x="84" y="337" class="mono tree">├─ azurerm_resource_group/</text>
+  <text x="84" y="357" class="mono tree">├─ azurerm_virtual_network/</text>
+  <text x="84" y="377" class="mono tree">├─ azurerm_subnet/</text>
+  <text x="84" y="397" class="mono tree">└─ azurerm_linux_virtual_machine/</text>
+
+  <!-- app/ & nginx/ -->
+  <text x="66" y="427" class="mono tree-app">├─ app/</text>
+  <text x="84" y="447" class="mono tree">├─ package.json &amp; package-lock.json</text>
+  <text x="84" y="467" class="mono tree">└─ src/  <tspan fill="#94A3B8">Node / SPA build output</tspan></text>
+
+  <text x="66" y="497" class="mono tree-app">├─ nginx/</text>
+  <text x="84" y="517" class="mono tree">└─ site.conf  <tspan fill="#94A3B8">reverse proxy / static</tspan></text>
+
+  <!-- pipelines/ -->
+  <text x="66" y="547" class="mono tree-pip">├─ pipelines/</text>
+  <text x="84" y="567" class="mono tree">├─ azure-pipelines-infra.yml</text>
+  <text x="84" y="587" class="mono tree">└─ azure-pipelines-app.yml</text>
+  <text x="66" y="613" class="mono tree">└─ README.md</text>
+
+  <!-- Path Filter Box -->
+  <rect x="44" y="636" width="308" height="106" rx="9" fill="#0B1426" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="58" y="656" class="font pill" fill="#7DD3FC">PATH-FILTERED TRIGGER ISOLATION</text>
+  <text x="58" y="676" class="font body">• <tspan class="mono" fill="#7DD3FC">environments/**</tspan> + <tspan class="mono" fill="#C4B5FD">modules/**</tspan></text>
+  <text x="70" y="692" class="font muted">→ Fires Pipeline 1 (Infrastructure)</text>
+  <text x="58" y="712" class="font body">• <tspan class="mono" fill="#6EE7B7">app/**</tspan> + <tspan class="mono" fill="#6EE7B7">nginx/**</tspan> (or manual run)</text>
+  <text x="70" y="728" class="font muted">→ Fires Pipeline 2 (Application)</text>
+
+  <!-- Repo Hygiene Callout -->
+  <rect x="44" y="754" width="308" height="68" rx="9" fill="#1E1B4B" stroke="#8B5CF6" stroke-width="1.1"/>
+  <text x="58" y="773" class="font pill" fill="#C4B5FD">PRODUCTION LAYOUT CLEANUP</text>
+  <text x="58" y="791" class="font muted">• Consistent snake_case modules/ directory</text>
+  <text x="58" y="807" class="font muted">• Per-env backend.hcl &amp; .tfvars (never root)</text>
+
+  <!-- Connector arrows from Repo to Pipeline 1 and Pipeline 2 -->
+  <path d="M 368 296 L 392 296" fill="none" stroke="#38BDF8" stroke-width="2.2" marker-end="url(#arr-sky)"/>
+  <path d="M 368 650 L 392 650" fill="none" stroke="#34D399" stroke-width="2.2" marker-end="url(#arr-em)"/>
+
+  <!-- RIGHT UPPER BAND: 1. INFRASTRUCTURE PIPELINE (TERRAFORM) -->
+  <rect x="394" y="120" width="1178" height="346" rx="14" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5"/>
+  <rect x="394" y="120" width="1178" height="44" rx="14" fill="url(#p1-hdr)"/>
+  <rect x="394" y="150" width="1178" height="14" fill="#0284C7"/>
+  <text x="414" y="148" class="font sec-title" fill="#041321">1. INFRASTRUCTURE PIPELINE — TERRAFORM</text>
+  <text x="1552" y="147" text-anchor="end" class="mono code" fill="#E0F2FE">pipelines/azure-pipelines-infra.yml</text>
+
+  <!-- 7 Horizontal Stage Boxes (x starts 412, step ~164) -->
+  <!-- Stage 1 -->
+  <rect x="412" y="182" width="144" height="92" rx="9" fill="#111C33" stroke="#38BDF8" stroke-width="1.3"/>
+  <circle cx="484" cy="204" r="11" fill="#0C2A47" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="484" y="208" text-anchor="middle" class="mono" font-size="10" font-weight="800" fill="#7DD3FC">1</text>
+  <text x="484" y="232" text-anchor="middle" class="font stage-title">Push / PR to main</text>
+  <text x="484" y="248" text-anchor="middle" class="font stage-sub">Path filter:</text>
+  <text x="484" y="261" text-anchor="middle" class="mono" font-size="8.4" fill="#7DD3FC">environments/**</text>
+  <line x1="556" y1="228" x2="574" y2="228" stroke="#38BDF8" stroke-width="1.7" marker-end="url(#arr-sky)"/>
+
+  <!-- Stage 2 -->
+  <rect x="578" y="182" width="144" height="92" rx="9" fill="#111C33" stroke="#8B5CF6" stroke-width="1.3"/>
+  <circle cx="650" cy="204" r="11" fill="#1E1B4B" stroke="#A78BFA" stroke-width="1.2"/>
+  <text x="650" y="208" text-anchor="middle" class="mono" font-size="10" font-weight="800" fill="#C4B5FD">2</text>
+  <text x="650" y="232" text-anchor="middle" class="font stage-title">Terraform Init</text>
+  <text x="650" y="248" text-anchor="middle" class="font stage-sub">azurerm backend +</text>
+  <text x="650" y="261" text-anchor="middle" class="font stage-sub">Blob lease + OIDC</text>
+  <line x1="722" y1="228" x2="740" y2="228" stroke="#A78BFA" stroke-width="1.7" marker-end="url(#arr-vio)"/>
+
+  <!-- Stage 3 -->
+  <rect x="744" y="182" width="144" height="92" rx="9" fill="#111C33" stroke="#8B5CF6" stroke-width="1.3"/>
+  <circle cx="816" cy="204" r="11" fill="#1E1B4B" stroke="#A78BFA" stroke-width="1.2"/>
+  <text x="816" y="208" text-anchor="middle" class="mono" font-size="10" font-weight="800" fill="#C4B5FD">3</text>
+  <text x="816" y="232" text-anchor="middle" class="font stage-title">Validate &amp; Scan</text>
+  <text x="816" y="248" text-anchor="middle" class="mono" font-size="8.4" fill="#C4B5FD">fmt -check · validate</text>
+  <text x="816" y="261" text-anchor="middle" class="font stage-sub">TFLint / Checkov</text>
+  <line x1="888" y1="228" x2="906" y2="228" stroke="#A78BFA" stroke-width="1.7" marker-end="url(#arr-vio)"/>
+
+  <!-- Stage 4 -->
+  <rect x="910" y="182" width="144" height="92" rx="9" fill="#111C33" stroke="#38BDF8" stroke-width="1.3"/>
+  <circle cx="982" cy="204" r="11" fill="#0C2A47" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="982" y="208" text-anchor="middle" class="mono" font-size="10" font-weight="800" fill="#7DD3FC">4</text>
+  <text x="982" y="232" text-anchor="middle" class="font stage-title">Terraform Plan</text>
+  <text x="982" y="248" text-anchor="middle" class="mono" font-size="8.4" fill="#7DD3FC">-out=tfplan</text>
+  <text x="982" y="261" text-anchor="middle" class="font stage-sub">Publish plan artifact</text>
+  <line x1="1054" y1="228" x2="1072" y2="228" stroke="#FBBF24" stroke-width="1.7" marker-end="url(#arr-amb)"/>
+
+  <!-- Stage 5: Manual Approval Gate -->
+  <rect x="1076" y="178" width="148" height="100" rx="9" fill="#2A1F0A" stroke="#F59E0B" stroke-width="2"/>
+  <circle cx="1150" cy="201" r="11" fill="#451A03" stroke="#FBBF24" stroke-width="1.3"/>
+  <text x="1150" y="205" text-anchor="middle" class="mono" font-size="10" font-weight="800" fill="#FDE68A">5</text>
+  <text x="1150" y="230" text-anchor="middle" class="font stage-title" fill="#FDE68A">Manual Approval</text>
+  <text x="1150" y="246" text-anchor="middle" class="font stage-sub" fill="#FEF3C7">ADO Environment:</text>
+  <text x="1150" y="260" text-anchor="middle" class="mono" font-size="8.6" fill="#FBBF24">prod-infra gate</text>
+  <line x1="1224" y1="228" x2="1242" y2="228" stroke="#34D399" stroke-width="1.7" marker-end="url(#arr-em)"/>
+
+  <!-- Stage 6 -->
+  <rect x="1246" y="182" width="144" height="92" rx="9" fill="#111C33" stroke="#10B981" stroke-width="1.3"/>
+  <circle cx="1318" cy="204" r="11" fill="#062C22" stroke="#34D399" stroke-width="1.2"/>
+  <text x="1318" y="208" text-anchor="middle" class="mono" font-size="10" font-weight="800" fill="#6EE7B7">6</text>
+  <text x="1318" y="232" text-anchor="middle" class="font stage-title">Terraform Apply</text>
+  <text x="1318" y="248" text-anchor="middle" class="font stage-sub">Applies EXACT</text>
+  <text x="1318" y="261" text-anchor="middle" class="mono" font-size="8.4" fill="#6EE7B7">saved tfplan</text>
+  <line x1="1390" y1="228" x2="1408" y2="228" stroke="#34D399" stroke-width="1.7" marker-end="url(#arr-em)"/>
+
+  <!-- Stage 7 -->
+  <rect x="1412" y="182" width="142" height="92" rx="9" fill="#062C22" stroke="#10B981" stroke-width="1.6"/>
+  <circle cx="1483" cy="204" r="11" fill="#047857" stroke="#A7F3D0" stroke-width="1.2"/>
+  <text x="1483" y="208" text-anchor="middle" class="mono" font-size="10" font-weight="800" fill="#ECFDF5">7</text>
+  <text x="1483" y="232" text-anchor="middle" class="font stage-title" fill="#6EE7B7">Azure Resources</text>
+  <text x="1483" y="248" text-anchor="middle" class="font stage-sub">RG · VNet · NSG</text>
+  <text x="1483" y="261" text-anchor="middle" class="font stage-sub">Linux VM + Bastion</text>
+
+  <!-- Remote State Backing Strip -->
+  <rect x="412" y="294" width="560" height="84" rx="9" fill="#0B1426" stroke="#1E3A5F" stroke-width="1.2"/>
+  <text x="428" y="314" class="font pill" fill="#7DD3FC">KEY HIGHLIGHTS · INFRASTRUCTURE PIPELINE</text>
+  <text x="428" y="335" class="font body">• <tspan class="body-b">Remote State:</tspan> Azure Storage <tspan class="mono">sttfstateprod01/tfstate</tspan> + Blob lease locking</text>
+  <text x="428" y="353" class="font body">• <tspan class="body-b">Auth:</tspan> Entra <tspan class="mono" fill="#6EE7B7">Workload Identity Federation (OIDC)</tspan> — zero SPN secrets</text>
+  <text x="428" y="370" class="font body">• <tspan class="body-b">Controlled Apply:</tspan> Separate <tspan class="mono">plan</tspan> and <tspan class="mono">apply</tspan> stages gated by approver sign-off</text>
+
+  <rect x="990" y="294" width="564" height="84" rx="9" fill="#0B1426" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="1006" y="314" class="font pill" fill="#FDE68A">GUARDRAIL · ZERO BLIND TERRAFORM APPLY</text>
+  <text x="1006" y="335" class="font body">• Never run <tspan class="mono" fill="#FCA5A5">terraform apply -auto-approve</tspan> on a freshly computed plan</text>
+  <text x="1006" y="353" class="font body">• Pass the exact binary <tspan class="mono" fill="#FDE68A">tfplan</tspan> artifact across the approval boundary</text>
+  <text x="1006" y="370" class="font body">• Isolate <tspan class="mono">dev.tfstate</tspan>, <tspan class="mono">qa.tfstate</tspan> and <tspan class="mono">prod.tfstate</tspan> by container/key</text>
+
+  <!-- Remote state link callout -->
+  <rect x="412" y="394" width="1142" height="54" rx="8" fill="#111C33" stroke="#334155" stroke-width="1.1"/>
+  <text x="428" y="416" class="font body-b" fill="#7DD3FC">Backend Config (example.com placeholder):</text>
+  <text x="428" y="434" class="mono code" fill="#CBD5E1">storage_account_name = "sttfstateprod01"  ·  container_name = "tfstate"  ·  key = "prod/nginx-vm.tfstate"  ·  use_oidc = true</text>
+
+  <!-- RIGHT MIDDLE BAND: 2. APPLICATION PIPELINE (NPM + SSH + NGINX) -->
+  <rect x="394" y="490" width="1178" height="346" rx="14" fill="#0F172A" stroke="#10B981" stroke-width="1.5"/>
+  <rect x="394" y="490" width="1178" height="44" rx="14" fill="url(#p2-hdr)"/>
+  <rect x="394" y="520" width="1178" height="14" fill="#059669"/>
+  <text x="414" y="518" class="font sec-title" fill="#022C22">2. APPLICATION PIPELINE — NODE / NPM &amp; NGINX ON LINUX VM</text>
+  <text x="1552" y="517" text-anchor="end" class="mono code" fill="#ECFDF5">pipelines/azure-pipelines-app.yml</text>
+
+  <!-- 8 Horizontal Stage Boxes (width 127, gap 18 -> 8*127 + 7*18 = 1142) -->
+  <!-- App Stage 1 -->
+  <rect x="412" y="552" width="127" height="92" rx="9" fill="#111C33" stroke="#34D399" stroke-width="1.3"/>
+  <circle cx="475" cy="574" r="11" fill="#062C22" stroke="#34D399" stroke-width="1.2"/>
+  <text x="475" y="578" text-anchor="middle" class="mono" font-size="10" font-weight="800" fill="#6EE7B7">1</text>
+  <text x="475" y="601" text-anchor="middle" class="font stage-title">Trigger</text>
+  <text x="475" y="617" text-anchor="middle" class="font stage-sub">app/** CI push</text>
+  <text x="475" y="630" text-anchor="middle" class="font stage-sub">or Manual Run</text>
+  <line x1="539" y1="598" x2="555" y2="598" stroke="#34D399" stroke-width="1.6" marker-end="url(#arr-em)"/>
+
+  <!-- App Stage 2 -->
+  <rect x="557" y="552" width="127" height="92" rx="9" fill="#111C33" stroke="#34D399" stroke-width="1.3"/>
+  <circle cx="620" cy="574" r="11" fill="#062C22" stroke="#34D399" stroke-width="1.2"/>
+  <text x="620" y="578" text-anchor="middle" class="mono" font-size="10" font-weight="800" fill="#6EE7B7">2</text>
+  <text x="620" y="601" text-anchor="middle" class="font stage-title">NPM Install</text>
+  <text x="620" y="617" text-anchor="middle" class="mono" font-size="8.6" fill="#6EE7B7">npm ci</text>
+  <text x="620" y="630" text-anchor="middle" class="font stage-sub">Lockfile pinned</text>
+  <line x1="684" y1="598" x2="700" y2="598" stroke="#34D399" stroke-width="1.6" marker-end="url(#arr-em)"/>
+
+  <!-- App Stage 3 -->
+  <rect x="702" y="552" width="127" height="92" rx="9" fill="#111C33" stroke="#34D399" stroke-width="1.3"/>
+  <circle cx="765" cy="574" r="11" fill="#062C22" stroke="#34D399" stroke-width="1.2"/>
+  <text x="765" y="578" text-anchor="middle" class="mono" font-size="10" font-weight="800" fill="#6EE7B7">3</text>
+  <text x="765" y="601" text-anchor="middle" class="font stage-title">NPM Build</text>
+  <text x="765" y="617" text-anchor="middle" class="mono" font-size="8.3" fill="#6EE7B7">test &amp; build</text>
+  <text x="765" y="630" text-anchor="middle" class="font stage-sub">dist/ + site.conf</text>
+  <line x1="829" y1="598" x2="845" y2="598" stroke="#38BDF8" stroke-width="1.6" marker-end="url(#arr-sky)"/>
+
+  <!-- App Stage 4 -->
+  <rect x="847" y="552" width="127" height="92" rx="9" fill="#111C33" stroke="#38BDF8" stroke-width="1.3"/>
+  <circle cx="910" cy="574" r="11" fill="#0C2A47" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="910" y="578" text-anchor="middle" class="mono" font-size="10" font-weight="800" fill="#7DD3FC">4</text>
+  <text x="910" y="601" text-anchor="middle" class="font stage-title">Publish Artifact</text>
+  <text x="910" y="617" text-anchor="middle" class="mono" font-size="8.0" fill="#7DD3FC">PublishPipeline</text>
+  <text x="910" y="630" text-anchor="middle" class="mono" font-size="8.0" fill="#7DD3FC">Artifact@1</text>
+  <line x1="974" y1="598" x2="990" y2="598" stroke="#38BDF8" stroke-width="1.6" marker-end="url(#arr-sky)"/>
+
+  <!-- App Stage 5 -->
+  <rect x="992" y="552" width="127" height="92" rx="9" fill="#111C33" stroke="#38BDF8" stroke-width="1.3"/>
+  <circle cx="1055" cy="574" r="11" fill="#0C2A47" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="1055" y="578" text-anchor="middle" class="mono" font-size="10" font-weight="800" fill="#7DD3FC">5</text>
+  <text x="1055" y="601" text-anchor="middle" class="font stage-title">Download</text>
+  <text x="1055" y="617" text-anchor="middle" class="font stage-sub">ADO deploy job</text>
+  <text x="1055" y="630" text-anchor="middle" class="mono" font-size="8.3" fill="#7DD3FC">prod-app env</text>
+  <line x1="1119" y1="598" x2="1135" y2="598" stroke="#FBBF24" stroke-width="1.6" marker-end="url(#arr-amb)"/>
+
+  <!-- App Stage 6 -->
+  <rect x="1137" y="552" width="127" height="92" rx="9" fill="#2A1F0A" stroke="#F59E0B" stroke-width="1.4"/>
+  <circle cx="1200" cy="574" r="11" fill="#451A03" stroke="#FBBF24" stroke-width="1.2"/>
+  <text x="1200" y="578" text-anchor="middle" class="mono" font-size="10" font-weight="800" fill="#FDE68A">6</text>
+  <text x="1200" y="601" text-anchor="middle" class="font stage-title" fill="#FDE68A">Copy Over SSH</text>
+  <text x="1200" y="617" text-anchor="middle" class="mono" font-size="7.9" fill="#FEF3C7">CopyFilesOverSSH</text>
+  <text x="1200" y="630" text-anchor="middle" class="font stage-sub">releases/&lt;BuildId&gt;</text>
+  <line x1="1264" y1="598" x2="1280" y2="598" stroke="#FBBF24" stroke-width="1.6" marker-end="url(#arr-amb)"/>
+
+  <!-- App Stage 7 -->
+  <rect x="1282" y="552" width="127" height="92" rx="9" fill="#111C33" stroke="#A78BFA" stroke-width="1.4"/>
+  <circle cx="1345" cy="574" r="11" fill="#1E1B4B" stroke="#A78BFA" stroke-width="1.2"/>
+  <text x="1345" y="578" text-anchor="middle" class="mono" font-size="10" font-weight="800" fill="#C4B5FD">7</text>
+  <text x="1345" y="601" text-anchor="middle" class="font stage-title">SSH + NGINX</text>
+  <text x="1345" y="617" text-anchor="middle" class="mono" font-size="8.0" fill="#C4B5FD">ln -sfn current</text>
+  <text x="1345" y="630" text-anchor="middle" class="mono" font-size="7.8" fill="#C4B5FD">nginx -t &amp;&amp; reload</text>
+  <line x1="1409" y1="598" x2="1425" y2="598" stroke="#34D399" stroke-width="1.6" marker-end="url(#arr-em)"/>
+
+  <!-- App Stage 8 -->
+  <rect x="1427" y="552" width="127" height="92" rx="9" fill="#062C22" stroke="#10B981" stroke-width="1.6"/>
+  <circle cx="1490" cy="574" r="11" fill="#047857" stroke="#A7F3D0" stroke-width="1.2"/>
+  <text x="1490" y="578" text-anchor="middle" class="mono" font-size="10" font-weight="800" fill="#ECFDF5">8</text>
+  <text x="1490" y="601" text-anchor="middle" class="font stage-title" fill="#6EE7B7">Live App</text>
+  <text x="1490" y="617" text-anchor="middle" class="font stage-sub">HTTPS /healthz</text>
+  <text x="1490" y="630" text-anchor="middle" class="font stage-sub">200 OK smoke</text>
+
+  <!-- Key Highlights + Security Guardrail -->
+  <rect x="412" y="664" width="560" height="84" rx="9" fill="#0B1426" stroke="#10B981" stroke-width="1.2"/>
+  <text x="428" y="684" class="font pill" fill="#6EE7B7">KEY HIGHLIGHTS · APPLICATION PIPELINE</text>
+  <text x="428" y="705" class="font body">• <tspan class="body-b">Immutable Build Once:</tspan> Compile with <tspan class="mono">npm ci</tspan> once; promote same artifact</text>
+  <text x="428" y="723" class="font body">• <tspan class="body-b">Decoupled Velocity:</tspan> Ship app/NGINX updates without touching <tspan class="mono">.tfstate</tspan></text>
+  <text x="428" y="740" class="font body">• <tspan class="body-b">Service Connection:</tspan> Key-based ADO SSH service connection (no password)</text>
+
+  <rect x="990" y="664" width="564" height="84" rx="9" fill="#0B1426" stroke="#F87171" stroke-width="1.2"/>
+  <text x="1006" y="684" class="font pill" fill="#FCA5A5">HARDENING · PRIVATE SSH &amp; ZERO-DOWNTIME SWAP</text>
+  <text x="1006" y="705" class="font body">• Never expose <tspan class="mono" fill="#FCA5A5">0.0.0.0/0:22</tspan> — use VNet <tspan class="body-b">Managed DevOps Pools</tspan> / Bastion</text>
+  <text x="1006" y="723" class="font body">• Stage into <tspan class="mono">/var/www/app/releases/$(Build.BuildId)</tspan>, never overwrite live</text>
+  <text x="1006" y="740" class="font body">• Instant rollback: repoint <tspan class="mono">current</tspan> symlink to previous BuildId + reload</text>
+
+  <!-- Atomic symlink strip -->
+  <rect x="412" y="764" width="1142" height="54" rx="8" fill="#111C33" stroke="#334155" stroke-width="1.1"/>
+  <text x="428" y="786" class="font body-b" fill="#6EE7B7">Atomic Release &amp; Safe NGINX Reload Command (SSH@0):</text>
+  <text x="428" y="804" class="mono code" fill="#CBD5E1">ln -sfn /var/www/app/releases/$(Build.BuildId) /var/www/app/current &amp;&amp; sudo nginx -t &amp;&amp; sudo systemctl reload nginx</text>
+
+  <!-- BOTTOM BAND: END-TO-END FLOW + TECH STACK & EVOLUTION -->
+  <rect x="28" y="856" width="1028" height="206" rx="14" fill="#0F172A" stroke="#1E3A5F" stroke-width="1.5"/>
+  <rect x="44" y="868" width="386" height="22" rx="6" fill="#0C2A47" stroke="#38BDF8" stroke-width="1"/>
+  <text x="237" y="883" text-anchor="middle" class="font sec-title" fill="#7DD3FC">END-TO-END DECOUPLED DELIVERY FLOW</text>
+
+  <!-- Flow Nodes -->
+  <rect x="44" y="904" width="144" height="58" rx="8" fill="#111C33" stroke="#38BDF8" stroke-width="1.3"/>
+  <text x="116" y="929" text-anchor="middle" class="font stage-title">Developer Push</text>
+  <text x="116" y="946" text-anchor="middle" class="font stage-sub">Infra or App PR</text>
+  <line x1="188" y1="933" x2="208" y2="933" stroke="#38BDF8" stroke-width="1.7" marker-end="url(#arr-sky)"/>
+
+  <rect x="212" y="904" width="144" height="58" rx="8" fill="#111C33" stroke="#38BDF8" stroke-width="1.3"/>
+  <text x="284" y="929" text-anchor="middle" class="font stage-title">Azure DevOps</text>
+  <text x="284" y="946" text-anchor="middle" class="font stage-sub">Path-Filtered YAML</text>
+  <line x1="356" y1="933" x2="376" y2="933" stroke="#A78BFA" stroke-width="1.7" marker-end="url(#arr-vio)"/>
+
+  <rect x="380" y="904" width="146" height="58" rx="8" fill="#1E1B4B" stroke="#8B5CF6" stroke-width="1.3"/>
+  <text x="453" y="929" text-anchor="middle" class="font stage-title" fill="#C4B5FD">Terraform Infra</text>
+  <text x="453" y="946" text-anchor="middle" class="font stage-sub">Plan → Approve → Apply</text>
+  <line x1="526" y1="933" x2="546" y2="933" stroke="#34D399" stroke-width="1.7" marker-end="url(#arr-em)"/>
+
+  <rect x="550" y="904" width="128" height="58" rx="8" fill="#062C22" stroke="#10B981" stroke-width="1.3"/>
+  <text x="614" y="929" text-anchor="middle" class="font stage-title" fill="#6EE7B7">Infra Ready</text>
+  <text x="614" y="946" text-anchor="middle" class="font stage-sub">Locked .tfstate</text>
+  <line x1="678" y1="933" x2="698" y2="933" stroke="#34D399" stroke-width="1.7" marker-end="url(#arr-em)"/>
+
+  <rect x="702" y="904" width="154" height="58" rx="8" fill="#111C33" stroke="#34D399" stroke-width="1.3"/>
+  <text x="779" y="929" text-anchor="middle" class="font stage-title">NPM Build &amp; SSH</text>
+  <text x="779" y="946" text-anchor="middle" class="font stage-sub">Artifact → Atomic Swap</text>
+  <line x1="856" y1="933" x2="876" y2="933" stroke="#34D399" stroke-width="1.7" marker-end="url(#arr-em)"/>
+
+  <rect x="880" y="904" width="160" height="58" rx="8" fill="#062C22" stroke="#34D399" stroke-width="1.6"/>
+  <text x="960" y="929" text-anchor="middle" class="font stage-title" fill="#6EE7B7">App Live on NGINX</text>
+  <text x="960" y="946" text-anchor="middle" class="font stage-sub">Azure Linux VM</text>
+
+  <!-- Cadence comparison bar -->
+  <rect x="44" y="980" width="996" height="66" rx="9" fill="#0B1426" stroke="#1E3A5F" stroke-width="1.1"/>
+  <text x="62" y="1003" class="font body"><tspan class="body-b" fill="#7DD3FC">Why Decouple Both Pipelines?</tspan>  Infrastructure changes carry high blast radius (<tspan class="mono">Weekly / PR + Manual Approval</tspan> touching <tspan class="mono">.tfstate</tspan>);</text>
+  <text x="62" y="1021" class="font body">Application changes ship fast (<tspan class="mono">Multiple× / Day</tspan> using immutable build artifacts &amp; symlink swaps) with zero risk of unintended VM destruction.</text>
+  <text x="62" y="1038" class="font muted">Note: Pipeline 1 provisions the VM once; Pipeline 2 redeploys code continuously until OS/network/SKU changes require a Terraform update.</text>
+
+  <!-- RIGHT BOTTOM BOX: TECH STACK & SCALE LADDER -->
+  <rect x="1076" y="856" width="496" height="206" rx="14" fill="#0F172A" stroke="#1E3A5F" stroke-width="1.5"/>
+  <rect x="1092" y="868" width="234" height="22" rx="6" fill="#062C22" stroke="#10B981" stroke-width="1"/>
+  <text x="1209" y="883" text-anchor="middle" class="font sec-title" fill="#6EE7B7">TECH STACK &amp; SCALE PATH</text>
+
+  <g transform="translate(1092, 902)">
+    <rect x="0" y="0" width="110" height="24" rx="5" fill="#111C33" stroke="#38BDF8" stroke-width="1"/>
+    <text x="55" y="15" text-anchor="middle" class="font" font-size="9.5" font-weight="700" fill="#BAE6FD">Azure DevOps</text>
+    <rect x="118" y="0" width="96" height="24" rx="5" fill="#111C33" stroke="#A78BFA" stroke-width="1"/>
+    <text x="166" y="15" text-anchor="middle" class="font" font-size="9.5" font-weight="700" fill="#C4B5FD">Terraform</text>
+    <rect x="222" y="0" width="116" height="24" rx="5" fill="#111C33" stroke="#38BDF8" stroke-width="1"/>
+    <text x="280" y="15" text-anchor="middle" class="font" font-size="9.5" font-weight="700" fill="#BAE6FD">Azure Storage</text>
+    <rect x="346" y="0" width="118" height="24" rx="5" fill="#111C33" stroke="#60A5FA" stroke-width="1"/>
+    <text x="405" y="15" text-anchor="middle" class="font" font-size="9.5" font-weight="700" fill="#BFDBFE">Azure Linux VM</text>
+
+    <rect x="0" y="34" width="110" height="24" rx="5" fill="#111C33" stroke="#34D399" stroke-width="1"/>
+    <text x="55" y="49" text-anchor="middle" class="font" font-size="9.5" font-weight="700" fill="#6EE7B7">Node / NPM</text>
+    <rect x="118" y="34" width="96" height="24" rx="5" fill="#111C33" stroke="#F59E0B" stroke-width="1"/>
+    <text x="166" y="49" text-anchor="middle" class="font" font-size="9.5" font-weight="700" fill="#FDE68A">SSH@0</text>
+    <rect x="222" y="34" width="116" height="24" rx="5" fill="#111C33" stroke="#34D399" stroke-width="1"/>
+    <text x="280" y="49" text-anchor="middle" class="font" font-size="9.5" font-weight="700" fill="#6EE7B7">NGINX</text>
+    <rect x="346" y="34" width="118" height="24" rx="5" fill="#111C33" stroke="#8B5CF6" stroke-width="1"/>
+    <text x="405" y="49" text-anchor="middle" class="font" font-size="9.5" font-weight="700" fill="#C4B5FD">Entra OIDC</text>
+  </g>
+
+  <rect x="1092" y="976" width="464" height="70" rx="9" fill="#0B1426" stroke="#334155" stroke-width="1.1"/>
+  <text x="1108" y="996" class="font pill" fill="#FDE68A">EVOLUTION BEYOND SINGLE SSH-MANAGED VM</text>
+  <text x="1108" y="1016" class="font body">1. <tspan class="body-b">Today:</tspan> Single Linux VM + SSH + NGINX symlink deploys</text>
+  <text x="1108" y="1034" class="font body">2. <tspan class="body-b">Scale:</tspan> Packer + VMSS  →  App Service / Container Apps / AKS</text>
+
+  <!-- Footer -->
+  <text x="800" y="1092" text-anchor="middle" class="font muted" font-size="10.4">Nubenetes Visual Architecture Blueprint · Placeholder Endpoints Only (example.com, sttfstateprod01) · Sources: Microsoft Learn (Azure Pipelines, Environments, Approvals, Pipeline Artifacts, SSH@0, CopyFilesOverSSH@0, Entra OIDC, Bastion, Terraform Backend), HashiCorp Terraform &amp; NGINX Docs</text>
+</svg>

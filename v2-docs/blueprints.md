@@ -4,15 +4,15 @@ okf_version: "0.3"
 name: "Nubenetes Visual Architecture Blueprints Gallery"
 trust: verified
 freshness: active
-description: "Interactive visual catalog of all 104 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints across 50 Category Hubs."
+description: "Interactive visual catalog of all 105 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints across 50 Category Hubs."
 search:
   boost: 3
 ---
 
 # Visual Architecture Blueprints Gallery
 
-!!! info "104 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks and 50 Category Hubs"
-    Browse and filter all **104 Nubenetes vector SVG blueprints** by **Cloud**, **Engineering Role**, **Category Hub**, or **Track** — switch between the visual **Grid** and **Compact** index, or click any diagram to zoom, pan, and step through filtered blueprints with `← / →`. Every card links straight to its full **Category Deep Dive** and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
+!!! info "105 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks and 50 Category Hubs"
+    Browse and filter all **105 Nubenetes vector SVG blueprints** by **Cloud**, **Engineering Role**, **Category Hub**, or **Track** — switch between the visual **Grid** and **Compact** index, or click any diagram to zoom, pan, and step through filtered blueprints with `← / →`. Every card links straight to its full **Category Deep Dive** and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
 
 <div class="nb-bp-gallery" markdown="0">
 <div class="nb-bp-gallery-controls">
@@ -30,7 +30,7 @@ search:
 <option value="1">1. Foundations, Kubernetes and Multi-Cloud Security (21)</option>
 <option value="2">2. Kubernetes Virtualization, Multi-Cluster, Storage and Resilience (14)</option>
 <option value="3">3. AI Engineering, Agentic Architectures and RAG (16)</option>
-<option value="4">4. Infrastructure as Code, GitOps and Platform Engineering (18)</option>
+<option value="4">4. Infrastructure as Code, GitOps and Platform Engineering (19)</option>
 <option value="5">5. Observability and AIOps (11)</option>
 <option value="6">6. APIs, Messaging, Streaming and Enterprise Integration (14)</option>
 <option value="7">7. AI-Era Delivery, Methodologies and Engineering Roles (10)</option>
@@ -47,6 +47,7 @@ search:
 <option value="ai-engineering">AI Engineering Roadmap (3)</option>
 <option value="ai-rag-okf">AI RAG &amp; OKF (3)</option>
 <option value="api">API (3)</option>
+<option value="cicd">CI/CD (3)</option>
 <option value="devops">DevOps (3)</option>
 <option value="gitops">GitOps (3)</option>
 <option value="iac">IaC (3)</option>
@@ -59,7 +60,6 @@ search:
 <option value="argo">Argo (2)</option>
 <option value="aws">AWS (2)</option>
 <option value="chaos-engineering">Chaos Engineering (2)</option>
-<option value="cicd">CI/CD (2)</option>
 <option value="databases">Databases (2)</option>
 <option value="finops">FinOps (2)</option>
 <option value="kubernetes">Kubernetes (2)</option>
@@ -99,10 +99,10 @@ search:
 </div>
 <div class="nb-bp-pill-toolbar" role="toolbar" focusgroup="toolbar wrap" aria-label="Filter blueprints by Cloud, Role, or Format">
 <div class="nb-bp-facet-group" role="group" aria-label="All and Cloud Ecosystems">
-<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">104</span></button>
+<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">105</span></button>
 <span class="nb-bp-facet-label" aria-hidden="true">Cloud:</span>
 <button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; CNCF" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; CNCF</span><span class="v2-pill-count">65</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Azure" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Azure</span><span class="v2-pill-count">44</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Azure" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Azure</span><span class="v2-pill-count">45</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="AWS" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">AWS</span><span class="v2-pill-count">29</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="EU Sovereign &amp; On-Prem" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">EU Sovereign &amp; On-Prem</span><span class="v2-pill-count">23</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="GCP" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">GCP</span><span class="v2-pill-count">17</span></button>
@@ -111,7 +111,7 @@ search:
 <div class="nb-bp-facet-group" role="group" aria-label="Engineering Roles">
 <span class="nb-bp-facet-label" aria-hidden="true">Role:</span>
 <button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; SRE" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; SRE</span><span class="v2-pill-count">70</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Platform &amp; IaC" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Platform &amp; IaC</span><span class="v2-pill-count">60</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Platform &amp; IaC" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Platform &amp; IaC</span><span class="v2-pill-count">61</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">57</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">48</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="FinOps &amp; Strategy" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">FinOps &amp; Strategy</span><span class="v2-pill-count">36</span></button>
@@ -125,7 +125,7 @@ search:
 </div>
 </div>
 <div class="v2-filter-stats">
-<span class="v2-stats-summary" role="status" aria-live="polite">Showing <strong id="nb-bp-visible">104</strong> of <strong>104</strong> blueprints</span>
+<span class="v2-stats-summary" role="status" aria-live="polite">Showing <strong id="nb-bp-visible">105</strong> of <strong>105</strong> blueprints</span>
 <button type="button" id="nb-bp-reset" class="v2-reset-btn" hidden>Reset filters</button>
 </div>
 </div>
@@ -1287,7 +1287,7 @@ search:
 </div>
 </section>
 <section class="nb-bp-track-section" data-track-section="4">
-<h2>Track 4: Infrastructure as Code, GitOps and Platform Engineering <span class="nb-bp-track-count">18</span></h2>
+<h2>Track 4: Infrastructure as Code, GitOps and Platform Engineering <span class="nb-bp-track-count">19</span></h2>
 <div class="nb-bp-grid">
 <article class="nb-bp-card" data-track="4" data-cat="GoogleCloudPlatform" data-tags="Azure|AWS|GCP|Kubernetes &amp; CNCF|Platform &amp; IaC|Kubernetes &amp; SRE|AI &amp; MLOps|FinOps &amp; Strategy|Flagship Open|Multi-Diagram|Has GitHub Repo" data-svgs="/images/nubenetes_nextgen_platform_lifecycle_finops_multiengine_gitops.svg|/images/nubenetes_gke_caf_iac_lifecycle_vs_eks_aks.svg" data-bp-title="Nubenetes Reference Platform (jenkins-2026): Full-Lifecycle GKE, GitHub Actions IaC and 4-Engine GitOps" data-deep-url="/GoogleCloudPlatform/#architectural-blueprint-full-lifecycle-gke-reference-platform-caf-github-actions-iac-and-gke-vs-eks-vs-aks" data-home-url="/#nubenetes-reference-platform-jenkins-2026-full-lifecycle-gke-github-actions-iac-and-4-engine-gitops" data-search="Nubenetes Reference Platform (jenkins-2026): Full-Lifecycle GKE, GitHub Actions IaC and 4-Engine GitOps Live-Tested on GCP · 34 GHA IaC Workflows · 4 CI Engines · Argo CD · Backstage IDP · 4 Grafanas · k6 &amp; FinOps Built and battle-tested over a full month of live provisioning and load testing with Claude Code Opus 4.8 (plus Gemini Google AI Ultra contributions), where real Google Cloud infrastructure and compute was the primary engineering investment (backed by 28... Infrastructure as Code, GitOps and Platform Engineering Google Cloud Platform (GCP) GoogleCloudPlatform Azure AWS GCP Kubernetes &amp; CNCF Platform &amp; IaC Kubernetes &amp; SRE AI &amp; MLOps FinOps &amp; Strategy Flagship Open Multi-Diagram Has GitHub Repo">
 <a class="nb-bp-card__visual" href="/images/nubenetes_nextgen_platform_lifecycle_finops_multiengine_gitops.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: Nubenetes Reference Platform (jenkins-2026): Full-Lifecycle GKE, GitHub Actions IaC and 4-Engine GitOps"><img class="nb-bp-card__img" src="/images/nubenetes_nextgen_platform_lifecycle_finops_multiengine_gitops.svg" alt="Nubenetes Reference Platform (jenkins-2026): Full-Lifecycle GKE, GitHub Actions IaC and 4-Engine GitOps" loading="lazy" decoding="async" /></a>
@@ -1542,6 +1542,26 @@ search:
 <a class="nb-bp-card__action" href="/cicd/#architectural-blueprint-azure-pipelines-anatomy-of-yaml-based-ci-pipelines">📖 Deep Dive</a>
 <a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_azure_pipelines_yaml_ci_anatomy.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
 <a class="nb-bp-card__action nb-bp-card__action--home" href="/#azure-devops-ci-blueprint-understanding-yaml-based-azure-pipelines" title="View in Homepage Track 4">🏠 Track 4</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="4" data-cat="cicd" data-tags="Azure|Platform &amp; IaC" data-svgs="/images/nubenetes_azure_devops_dual_pipeline_terraform_nginx_vm.svg" data-bp-title="Azure DevOps Dual-Pipeline CI and CD: Decoupled Terraform Infrastructure vs. NPM and NGINX Linux VM Delivery" data-deep-url="/cicd/#architectural-blueprint-decoupled-dual-pipeline-azure-devops-ci-and-cd-terraform-infrastructure-vs-node-and-nginx-linux-vm-delivery" data-home-url="/#azure-devops-dual-pipeline-ci-and-cd-decoupled-terraform-infrastructure-vs-npm-and-nginx-linux-vm-delivery" data-search="Azure DevOps Dual-Pipeline CI and CD: Decoupled Terraform Infrastructure vs. NPM and NGINX Linux VM Delivery Azure DevOps · Terraform · Azure Storage State · Manual Approval · NPM Artifacts · SSH &amp; NGINX VM Run two independent path-filtered pipelines from one clean repository: Pipeline 1 (azure-pipelines-infra.yml) executes Terraform (init, validate, plan, Azure Storage remote state, Entra OIDC, and manual approval before applying the exact saved tfplan);... Infrastructure as Code, GitOps and Platform Engineering CI/CD cicd Azure Platform &amp; IaC">
+<a class="nb-bp-card__visual" href="/images/nubenetes_azure_devops_dual_pipeline_terraform_nginx_vm.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: Azure DevOps Dual-Pipeline CI and CD: Decoupled Terraform Infrastructure vs. NPM and NGINX Linux VM Delivery"><img class="nb-bp-card__img" src="/images/nubenetes_azure_devops_dual_pipeline_terraform_nginx_vm.svg" alt="Azure DevOps Dual-Pipeline CI and CD: Decoupled Terraform Infrastructure vs. NPM and NGINX Linux VM Delivery" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<button type="button" class="nb-bp-card__cat-chip" data-bp-cat-jump="cicd" title="Filter blueprints in CI/CD">📂 CI/CD</button>
+<span class="nb-bp-card__badge">Azure DevOps · Terraform · Azure Storage State · Manual Approval · NPM Artifacts · SSH &amp; NGINX VM</span>
+</div>
+<h3 class="nb-bp-card__title">Azure DevOps Dual-Pipeline CI and CD: Decoupled Terraform Infrastructure vs. NPM and NGINX Linux VM Delivery</h3>
+<p class="nb-bp-card__summary">Run two independent path-filtered pipelines from one clean repository: Pipeline 1 (azure-pipelines-infra.yml) executes Terraform (init, validate, plan, Azure Storage remote state, Entra OIDC, and manual approval before applying the exact saved tfplan);...</p>
+<div class="nb-bp-card__tags">
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Azure" title="Toggle filter: Azure">Azure</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Platform &amp; IaC" title="Toggle filter: Platform &amp; IaC">Platform &amp; IaC</button>
+</div>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/cicd/#architectural-blueprint-decoupled-dual-pipeline-azure-devops-ci-and-cd-terraform-infrastructure-vs-node-and-nginx-linux-vm-delivery">📖 Deep Dive</a>
+<a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_azure_devops_dual_pipeline_terraform_nginx_vm.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+<a class="nb-bp-card__action nb-bp-card__action--home" href="/#azure-devops-dual-pipeline-ci-and-cd-decoupled-terraform-infrastructure-vs-npm-and-nginx-linux-vm-delivery" title="View in Homepage Track 4">🏠 Track 4</a>
 </div>
 </div>
 </article>

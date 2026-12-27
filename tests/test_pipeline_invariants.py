@@ -1370,6 +1370,49 @@ class TestPipelineInvariants(unittest.TestCase):
         self.assertIn("https://github.com/Jamonygr/azure-platform-engineering-lab", bp["repo_urls"])
         self.assertNotIn("AI & MLOps", bp["roles"])
 
+    def test_azure_devops_dual_pipeline_terraform_nginx_blueprint_invariants(self):
+        import xml.etree.ElementTree as ET
+
+        svg_path = os.path.join(
+            REPO_ROOT,
+            "docs",
+            "images",
+            "nubenetes_azure_devops_dual_pipeline_terraform_nginx_vm.svg",
+        )
+        self.assertTrue(os.path.isfile(svg_path), "Missing Azure DevOps dual-pipeline SVG")
+        ET.parse(svg_path)
+        with open(svg_path, "r", encoding="utf-8") as f:
+            svg_text = f.read()
+        self.assertNotIn("genric_template", svg_text)
+        self.assertNotIn("linkedin.com", svg_text)
+
+        v2_cicd_path = os.path.join(REPO_ROOT, "v2-docs", "cicd.md")
+        with open(v2_cicd_path, "r", encoding="utf-8") as f:
+            cicd_md = f.read()
+        for token in (
+            "## Architectural Blueprint: Decoupled Dual-Pipeline Azure DevOps CI and CD",
+            "azure-pipelines-infra.yml",
+            "azure-pipelines-app.yml",
+            "PublishPipelineArtifact@1",
+            "CopyFilesOverSSH@0",
+            "nginx -t",
+        ):
+            self.assertIn(token, cicd_md)
+
+        bp_json_path = os.path.join(REPO_ROOT, "v2-docs", "api", "blueprints.json")
+        with open(bp_json_path, "r", encoding="utf-8") as f:
+            bp_data = json.load(f)
+        self.assertGreaterEqual(bp_data["count"], 105)
+        matches = [
+            bp for bp in bp_data["blueprints"]
+            if "dual-pipeline" in bp["title"].lower() and "nginx" in bp["title"].lower()
+        ]
+        self.assertEqual(len(matches), 1, f"Expected 1 Azure DevOps dual-pipeline blueprint, found {len(matches)}")
+        bp = matches[0]
+        self.assertIn("Azure", bp["clouds"])
+        self.assertIn("Platform & IaC", bp["roles"])
+        self.assertNotIn("AI & MLOps", bp["roles"])
+
 
 if __name__ == "__main__":
     unittest.main()
