@@ -236,9 +236,9 @@ Additionally, as of May 2026, Nubenetes has reached the **Platinum Operational T
 <!-- HEART_STATS_START -->
 | Metric | Value |
 | :--- | :--- |
-| **Total Technical Resources (Links)** | **21979+** |
+| **Total Technical Resources (Links)** | **21989+** |
 | **Specialized MD Pages** | **199** |
-| **Total Commits** | **8124+** |
+| **Total Commits** | **8132+** |
 | **Primary AI Engine** | **Google Gemini (Agentic)** |
 <!-- HEART_STATS_END -->
 
@@ -276,7 +276,7 @@ The growth of Nubenetes reflects the acceleration of the Cloud Native ecosystem.
 | 6 | 2023 | 30 | 123 | Maintenance & Refinement |
 | 7 | 2024 | 53 | 218 | Curation Strategy Pivot |
 | 8 | 2025 | 5 | 20 | Stability & Research Phase |
-| 9 | 2026 | 4565 | 18,853 | **Agentic AI Surge** (May 2026 Inception) |
+| 9 | 2026 | 4573 | 18,886 | **Agentic AI Surge** (May 2026 Inception) |
 <!-- ANNUAL_GROWTH_END -->
 
 <!-- ANNUAL_CHART_START -->
@@ -292,8 +292,8 @@ xychart-beta
     title "Nubenetes Annual Growth Metrics (2018–2026)"
     x-axis ["2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"]
     y-axis "Volume (Commits / Estimated New Refs)" 0 --> 19000
-    bar [1445, 586, 8449, 2193, 1660, 123, 218, 20, 18853]
-    bar [350, 142, 2046, 531, 402, 30, 53, 5, 4565]
+    bar [1445, 586, 8449, 2193, 1660, 123, 218, 20, 18886]
+    bar [350, 142, 2046, 531, 402, 30, 53, 5, 4573]
 ```
 <!-- ANNUAL_CHART_END -->
 
@@ -304,7 +304,7 @@ xychart-beta
 | 2026-04 | 25 | 103 | Active Curation |
 | 2026-05 | 2101 | 8,677 | **Agentic Inception (Gemini Era)** |
 | 2026-06 | 853 | 3,522 | Active Curation |
-| 2026-12 | 503 | 2,077 | Active Curation |
+| 2026-12 | 511 | 2,110 | Active Curation |
 | 2026-11 | 394 | 1,627 | Active Curation |
 | 2026-07 | 382 | 1,577 | Active Curation |
 | 2026-10 | 170 | 702 | Active Curation |
@@ -331,7 +331,7 @@ pie title Nubenetes Major Ecosystem Pillars
     "AI, Agents, MCP and MLOps" : 1333
     "Infra as Code and Config Mgmt" : 1287
     "Security and DevSecOps" : 1059
-    "Data, Messaging and Storage" : 962
+    "Data, Messaging and Storage" : 972
     "Networking and Service Mesh" : 772
     "FinOps, Agile and Career" : 752
     "Sovereign Cloud and AI Neoclouds" : 373
@@ -350,7 +350,7 @@ pie title Nubenetes Major Ecosystem Pillars
 | **AI, Agents, MCP and MLOps** | 1,333 | 6.0% | 13 | AI Agents and MCP, AI Engineering 2026 Roadmap, Forward Deployed Engineering (FDE), RAG and OKF, Enterprise AI Platforms, LLM Evals, AI Infra, MLOps |
 | **Infra as Code and Config Mgmt** | 1,287 | 5.7% | 8 | Terraform/OpenTofu, Ansible, Crossplane, Pulumi, IaC patterns, Liquibase database migrations |
 | **Security and DevSecOps** | 1,059 | 4.7% | 5 | DevSecOps, Kubernetes security, Policy as Code (OPA/Kyverno), container and supply-chain security |
-| **Data, Messaging and Storage** | 962 | 4.3% | 9 | Cloud Data Platforms (Databricks, Snowflake, Open Lakehouse, Iceberg, ClickHouse, Trino), Relational databases, Crunchy Data, NoSQL, Kafka/NATS/RabbitMQ messaging, YAML |
+| **Data, Messaging and Storage** | 972 | 4.3% | 9 | Cloud Data Platforms (Databricks, Snowflake, Open Lakehouse, Iceberg, ClickHouse, Trino), Relational databases, Crunchy Data, NoSQL, Kafka/NATS/RabbitMQ messaging, YAML |
 | **Networking and Service Mesh** | 772 | 3.4% | 7 | K8s CNI/eBPF/Gateway API networking, Istio, Service Mesh, Cloudflare, caching, reverse proxies and web servers |
 | **FinOps, Agile and Career** | 752 | 3.4% | 13 | Cloud FinOps, Agile/PM tooling, e-learning, interview preparation, recruitment, freelancing, remote engineering |
 | **Sovereign Cloud and AI Neoclouds** | 373 | 1.7% | 20 | European Sovereign Cloud and Private DCs (12 EU/country guides) and Global GPU AI Neoclouds (8 regional/stack guides) |
@@ -362,8 +362,8 @@ Reflecting Nubenetes' mission of global access while maintaining technical Engli
 <!-- SUB_ECO_CHART_START -->
 ```mermaid
 pie title Linguistic Diversity (Global Access)
-    "English" : 19781
-    "Spanish" : 1318
+    "English" : 19790
+    "Spanish" : 1319
     "French" : 219
     "Others" : 659
 ```
