@@ -20,10 +20,85 @@ from collections import Counter
 
 from markdown.extensions.toc import slugify
 
+from src.blueprints_gallery import get_svg_intrinsic_dimensions
+
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 V2_DIR = os.path.join(REPO_ROOT, "v2-docs")
 IMAGES_DIR = os.path.join(REPO_ROOT, "docs", "images")
+
+
+def _measure_svg_vertical_padding(svg_path: str) -> tuple[float, float, float, float] | None:
+    """Measure ``(vb_w, vb_h, top_pad, bot_pad)`` of drawn geometry inside an SVG viewBox."""
+    root = ET.parse(svg_path).getroot()
+    vb = [float(p) for p in re.split(r"[\s,]+", (root.attrib.get("viewBox") or "").strip()) if p]
+    if len(vb) != 4:
+        return None
+    _vb_x, vb_y, vb_w, vb_h = vb
+    min_y, max_y = float("inf"), float("-inf")
+    skip_tags = {
+        "defs", "style", "title", "desc", "metadata", "clipPath", "mask",
+        "linearGradient", "radialGradient", "filter", "marker", "pattern",
+    }
+
+    def parse_translate_y(tr: str) -> float:
+        dy = 0.0
+        for m in re.finditer(r"translate\(\s*([-+0-9.eE]+)(?:[\s,]+([-+0-9.eE]+))?\s*\)", tr or ""):
+            if m.group(2) is not None:
+                dy += float(m.group(2))
+        return dy
+
+    def walk(el: ET.Element, ty: float) -> None:
+        nonlocal min_y, max_y
+        tag = el.tag.rsplit("}", 1)[-1]
+        if tag in skip_tags:
+            return
+        cur_ty = ty + parse_translate_y(el.attrib.get("transform", ""))
+        if tag == "rect":
+            y = float(el.attrib.get("y", 0) or 0) + cur_ty
+            h_raw = el.attrib.get("height", "0")
+            h = vb_h if "%" in h_raw else float(re.sub(r"[a-zA-Z]+$", "", h_raw) or 0)
+            if 0 < h < vb_h * 0.92:
+                min_y = min(min_y, y)
+                max_y = max(max_y, y + h)
+        elif tag in ("text", "image", "use", "foreignObject"):
+            if "y" in el.attrib:
+                y = float(re.sub(r"[a-zA-Z%]+$", "", el.attrib["y"]) or 0) + cur_ty
+                h = float(re.sub(r"[a-zA-Z%]+$", "", el.attrib.get("height", "0")) or 0)
+                min_y = min(min_y, y - 16.0)
+                max_y = max(max_y, y + max(h, 6.0))
+        elif tag in ("circle", "ellipse"):
+            cy = float(el.attrib.get("cy", 0) or 0) + cur_ty
+            ry = float(el.attrib.get("ry", el.attrib.get("r", 0)) or 0)
+            if 0 < ry < vb_h * 0.46:
+                min_y = min(min_y, cy - ry)
+                max_y = max(max_y, cy + ry)
+        elif tag == "line":
+            if "y1" in el.attrib and "y2" in el.attrib:
+                y1 = float(el.attrib["y1"]) + cur_ty
+                y2 = float(el.attrib["y2"]) + cur_ty
+                if abs(y2 - y1) < vb_h * 0.92:
+                    min_y = min(min_y, y1, y2)
+                    max_y = max(max_y, y1, y2)
+        elif tag in ("polyline", "polygon"):
+            nums = [float(n) for n in re.findall(r"[-+]?\d*\.?\d+(?:[eE][-+]?\d+)?", el.attrib.get("points", ""))]
+            ys = [nums[i] + cur_ty for i in range(1, len(nums), 2)]
+            if ys and (max(ys) - min(ys)) < vb_h * 0.92:
+                min_y = min(min_y, min(ys))
+                max_y = max(max_y, max(ys))
+        elif tag == "path":
+            for m in re.finditer(r"[ML]\s*[-+]?\d*\.?\d+[\s,]+([-+]?\d*\.?\d+)", el.attrib.get("d", "")):
+                y = float(m.group(1)) + cur_ty
+                if vb_y < y < vb_y + vb_h:
+                    min_y = min(min_y, y)
+                    max_y = max(max_y, y)
+        for child in el:
+            walk(child, cur_ty)
+
+    walk(root, 0.0)
+    top_pad = max(0.0, min_y - vb_y)
+    bot_pad = max(0.0, (vb_y + vb_h) - max_y)
+    return vb_w, vb_h, top_pad, bot_pad
 
 
 def _extract_heading_slugs(markdown_text: str) -> set[str]:
@@ -251,6 +326,68 @@ class TestBlueprintsPortalSync(unittest.TestCase):
             devops_2030_roles,
             {"Platform & IaC", "Kubernetes & SRE", "AI & MLOps", "Security & Governance", "FinOps & Strategy"},
         )
+
+    def test_all_blueprint_svgs_have_tight_vertical_bounds_and_zero_letterbox_css(self) -> None:
+        """All catalog SVGs keep tight vertical padding, CSS uses aspect-ratio: auto, and embeds match viewBox 1:1."""
+        # 1. CSS anti-letterboxing invariant on shared image classes.
+        css_path = os.path.join(REPO_ROOT, "docs", "static", "v2_elite.css")
+        with open(css_path, "r", encoding="utf-8") as f:
+            css_txt = f.read()
+        for sel in (r"\.devops-stack-image\s*\{([^}]+)\}", r"\.devops-stack-image--agentic-9l\s*\{([^}]+)\}"):
+            m = re.search(sel, css_txt)
+            self.assertIsNotNone(m, f"Missing CSS rule matching {sel}")
+            block = m.group(1)
+            self.assertIn("aspect-ratio: auto;", block, f"CSS rule {sel} must preserve aspect-ratio: auto;")
+            self.assertNotIn("1164 / 1216", block, f"CSS rule {sel} must not hardcode portrait 1164 / 1216")
+            self.assertNotIn("1600 / 1020", block, f"CSS rule {sel} must not hardcode mismatched 1600 / 1020")
+
+        # 2. Tight vertical canvas bounds across all catalog SVGs.
+        all_svgs = sorted({
+            u.rsplit("/", 1)[-1]
+            for bp in self.blueprints_json["blueprints"]
+            for u in bp["svg_urls"]
+        })
+        self.assertGreaterEqual(len(all_svgs), 120)
+        padded_svgs: list[tuple[str, float, float]] = []
+        for fname in all_svgs:
+            svg_path = os.path.join(IMAGES_DIR, fname)
+            bounds = _measure_svg_vertical_padding(svg_path)
+            self.assertIsNotNone(bounds, f"SVG missing valid 4-value viewBox: {fname}")
+            _vb_w, _vb_h, top_pad, bot_pad = bounds
+            if top_pad > 65.0 or bot_pad > 80.0:
+                padded_svgs.append((fname, round(top_pad, 1), round(bot_pad, 1)))
+        self.assertEqual(padded_svgs, [], f"SVGs with excessive empty vertical canvas padding: {padded_svgs}")
+
+        # 3. 1:1 viewBox intrinsic width/height attributes across gallery and Markdown diagram embeds.
+        dims = get_svg_intrinsic_dimensions(IMAGES_DIR)
+        missing_gallery_wh: list[str] = []
+        for m in re.finditer(r'<img\b[^>]*src="/images/([^"]+\.svg)"[^>]*>', self.blueprints_md):
+            tag, fname = m.group(0), m.group(1)
+            wh = dims.get(fname)
+            self.assertIsNotNone(wh, f"Missing intrinsic dimensions for gallery SVG {fname}")
+            w, h = wh
+            if f'width="{w}"' not in tag or f'height="{h}"' not in tag:
+                missing_gallery_wh.append(fname)
+        self.assertEqual(missing_gallery_wh, [], f"Gallery SVG <img> tags missing viewBox width/height: {missing_gallery_wh}")
+
+        md_img_re = re.compile(r"!\[[^\]]*\]\((?:/?images/)([A-Za-z0-9_.-]+\.svg)\)(?:\{:\s*([^}]*?)\s*\})?")
+        pages = {"index.md"} | {
+            bp["deep_dive_url"].partition("#")[0].strip("/") + ".md"
+            for bp in self.blueprints_json["blueprints"]
+        }
+        missing_md_wh: list[tuple[str, str, str]] = []
+        for rel_page in sorted(pages):
+            with open(os.path.join(V2_DIR, rel_page), "r", encoding="utf-8") as f:
+                page_txt = f.read()
+            for m in md_img_re.finditer(page_txt):
+                fname, attrs = m.group(1), m.group(2) or ""
+                wh = dims.get(fname)
+                if not wh or wh[0] < 400:
+                    continue
+                w, h = wh
+                if f'width="{w}"' not in attrs or f'height="{h}"' not in attrs:
+                    missing_md_wh.append((rel_page, fname, attrs))
+        self.assertEqual(missing_md_wh, [], f"Markdown diagram SVG embeds missing viewBox width/height: {missing_md_wh}")
 
 
 if __name__ == "__main__":
