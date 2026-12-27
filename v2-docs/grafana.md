@@ -2,7 +2,7 @@
 type: curation-hub
 okf_version: "0.3"
 name: "Grafana"
-dimension: "Architectural Foundations"
+dimension: "Platform & Site Reliability"
 resource_count: 48
 fresh_2025_2026_count: 8
 trust: verified
@@ -15,7 +15,7 @@ search:
 # Grafana
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Architectural Foundations</span><span class="v2-intel-chip"><strong>48</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>8</strong> Fresh (2025–2026)</span><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-7-pillars-of-observability-with-grafana-1332-oss-and-grafana-cloud">📐 1 Blueprint ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 48 Links ↓</a><a class="v2-intel-v1" href="/v1/grafana/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Platform &amp; Site Reliability</span><span class="v2-intel-chip"><strong>48</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>8</strong> Fresh (2025–2026)</span><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-7-pillars-of-observability-with-grafana-1332-oss-and-grafana-cloud">📐 1 Blueprint ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 48 Links ↓</a><a class="v2-intel-v1" href="/v1/grafana/">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="https://www.youtube.com/playlist?list=PLKhyB4rhIIjw">Grafana &amp; Alloy on OpenShift</a> · <a href="https://www.youtube.com/playlist?list=PLRTV86SuuRbk">OpenTelemetry eBPF (OBI)</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
@@ -177,11 +177,21 @@ search:
 ### Metrics
 
   - **(2021)** [openshift.com: Metrics-Driven Pod Constraints](https://www.redhat.com/en/blog/metrics-driven-pod-constraints)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An architectural review detailing how OpenShift uses metrics-driven constraints to dynamically schedule workloads. By consuming Prometheus data points, the scheduler alters pod distribution thresholds based on actual node resource consumption.
-## Grafana Dashboards
+## Architectural Foundations
+
+### Grafana (1)
+
+#### Grafana Dashboards
 
   - [github.com/Fractal-Techware/grafana-dashboards](https://github.com/Fractal-Techware/grafana-dashboards) <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-09'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for github.com/Fractal-Techware/grafana-dashboards covering Grafana Dashboards in Grafana (github.com).
   - [openlogic.com: How to develop Grafana Dashboards 🌟](https://www.openlogic.com/blog/how-visualize-prometheus-data-grafana)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for openlogic.com: How to develop Grafana Dashboards 🌟 covering Grafana Dashboards in Grafana (openlogic.com).
   - [Prometheus Monitoring With Grafana. Prometheus Stats Dashboard and Prometheus Benchmark Dashboard](https://dzone.com/articles/prometheus-monitoring-with-grafana)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Prometheus Monitoring With Grafana. Prometheus Stats Dashboard and Prometheus Benchmark Dashboard covering Grafana Dashboards in Grafana (dzone.com).
+#### Grafana Loki (1)
+
+  - [faun.pub: Grafana, Prometheus, and Loki: Exploring Metrics and Logs](https://faun.pub/grafana-prometheus-and-loki-exploring-metrics-and-logs-f198637784fc) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for faun.pub: Grafana, Prometheus, and Loki: Exploring Metrics and Logs covering Grafana Loki in Grafana (faun.pub).
+  - [itnext.io: Logging in Kubernetes with Loki and the PLG Stack](https://itnext.io/logging-in-kubernetes-with-loki-and-the-plg-stack-93b27c90ec34) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Logging in Kubernetes with Loki and the PLG Stack covering Grafana Loki in Grafana (itnext.io).
+  - [itnext.io: Monitoring Kubernetes workloads with Prometheus and Thanos](https://itnext.io/monitoring-kubernetes-workloads-with-prometheus-and-thanos-4ddb394b32c) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Monitoring Kubernetes workloads with Prometheus and Thanos covering Introduction in Grafana (itnext.io).
+  - [levelup.gitconnected.com: Grafana Agent Flow: Simplifying Monitoring and Telemetry Collection for Kubernetes Clusters](https://levelup.gitconnected.com/exploring-grafana-agent-flow-simplifying-monitoring-for-kubernetes-2a06a92614) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for levelup.gitconnected.com: Grafana Agent Flow: Simplifying Monitoring and Telemetry Collection for Kubernetes Clusters covering Grafana Agent in Grafana (levelup.gitconnected.com).
 ## Observability and Delivery
 
 ### Visualization (1)
@@ -200,22 +210,12 @@ search:
 ### Synthetic Monitoring
 
   - **(2021)** [grafana.com: Top 5 user-requested synthetic monitoring alerts in Grafana Cloud](https://grafana.com/blog/top-5-user-requested-synthetic-monitoring-alerts-in-grafana-cloud)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Shares actionable configurations for the most prominent user-requested synthetic monitoring alerts in Grafana Cloud, including DNS failures, HTTP latency spikes, SSL certificate expirations, and global availability drops. Facilitates preemptive identification of microservice edge-network connectivity failures before user impact occurs.
-## Grafana Loki (1)
-
-  - [faun.pub: Grafana, Prometheus, and Loki: Exploring Metrics and Logs](https://faun.pub/grafana-prometheus-and-loki-exploring-metrics-and-logs-f198637784fc) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for faun.pub: Grafana, Prometheus, and Loki: Exploring Metrics and Logs covering Grafana Loki in Grafana (faun.pub).
-  - [itnext.io: Logging in Kubernetes with Loki and the PLG Stack](https://itnext.io/logging-in-kubernetes-with-loki-and-the-plg-stack-93b27c90ec34) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Logging in Kubernetes with Loki and the PLG Stack covering Grafana Loki in Grafana (itnext.io).
-## Grafana Agent
-
-  - [levelup.gitconnected.com: Grafana Agent Flow: Simplifying Monitoring and Telemetry Collection for Kubernetes Clusters](https://levelup.gitconnected.com/exploring-grafana-agent-flow-simplifying-monitoring-for-kubernetes-2a06a92614) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for levelup.gitconnected.com: Grafana Agent Flow: Simplifying Monitoring and Telemetry Collection for Kubernetes Clusters covering Grafana Agent in Grafana (levelup.gitconnected.com).
 ## Infrastructure As Code (1)
 
   - **(2020)** [grafana-6.7.2-1.x86_64.rpm](https://grafana.com)  <span class='md-tag md-tag--critical'>[LEGACY]</span> — A legacy RPM binary package of Grafana 6.7.2. Kept as a reference point for historical dashboards and older enterprise network configurations.
-## Introduction
-
-  - [itnext.io: Monitoring Kubernetes workloads with Prometheus and Thanos](https://itnext.io/monitoring-kubernetes-workloads-with-prometheus-and-thanos-4ddb394b32c) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Monitoring Kubernetes workloads with Prometheus and Thanos covering Introduction in Grafana (itnext.io).
 
 ---
-💡 **Explore Related:** [Introduction](./introduction.md) | [FAQ](./faq.md) | [Kubernetes](./kubernetes.md)
+💡 **Explore Related:** [SRE](./sre.md) | [DevOps](./devops.md) | [Monitoring](./monitoring.md)
 
 🔗 **See Also:** [Ansible](./ansible.md) | [AWS Backup](./aws-backup.md)
 

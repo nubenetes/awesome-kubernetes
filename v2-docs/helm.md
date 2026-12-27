@@ -2,7 +2,7 @@
 type: curation-hub
 okf_version: "0.3"
 name: "Helm Kubernetes Tool"
-dimension: "Architectural Foundations"
+dimension: "The Container Stack"
 resource_count: 99
 fresh_2025_2026_count: 27
 trust: verified
@@ -13,7 +13,7 @@ description: "Top Helm resources for 2026, AI-ranked: Artifact Hub, Helm and mor
 # Helm Kubernetes Tool
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Architectural Foundations</span><span class="v2-intel-chip"><strong>99</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>27</strong> Fresh (2025–2026)</span><span class="v2-intel-chip v2-intel-chip--cncf"><strong>1</strong> CNCF</span><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 99 Links ↓</a><a class="v2-intel-v1" href="/v1/helm/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">The Container Stack</span><span class="v2-intel-chip"><strong>99</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>27</strong> Fresh (2025–2026)</span><span class="v2-intel-chip v2-intel-chip--cncf"><strong>1</strong> CNCF</span><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 99 Links ↓</a><a class="v2-intel-v1" href="/v1/helm/">📚 V1 Archive ↗</a></div>
 </div>
 
 
@@ -209,10 +209,30 @@ description: "Top Helm resources for 2026, AI-ranked: Artifact Hub, Helm and mor
 ## Observability (1)
 
   - **(2023)** [==sstarcher/helm-exporter==](https://github.com/sstarcher/helm-exporter) <span class='md-tag md-tag--info'>⭐ 307</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-19'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A Prometheus exporter designed to surface real-time metrics for deployed Helm releases. It monitors charts metadata, tracking status, revisions, and health states across namespaces to empower advanced alert rules.
-## Helm Charts
+## Architectural Foundations
+
+### Helm
+
+#### Helm Charts
 
   - [GenieACS](https://github.com/GeiserX/genieacs-container) <span class='md-tag md-tag--info'>⭐ 136</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-11-01'>🟢 2026-11</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ GPL-3.0</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for GenieACS covering Helm Charts in Helm (github.com).
   - [Doubleword Control Layer](https://github.com/doublewordai/control-layer-chart) <span class='md-tag md-tag--success' title='Last GitHub push: 2026-11-02'>🟢 2026-11</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Doubleword Control Layer covering Helm Charts in Helm (github.com).
+  - [blog.devops.dev: Hosting Your Own Helm Chart on GitHub with Chart Releaser](https://blog.devops.dev/hosting-your-own-helm-chart-on-github-with-chart-releaser-a356ac10ce5c) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for blog.devops.dev: Hosting Your Own Helm Chart on GitHub with Chart Releaser in the Helm ecosystem (blog.devops.dev).
+  - [blog.searce.com: Transform Kubernetes Manifests into Helm Chart](https://blog.searce.com/transform-kubernetes-manifests-into-helm-chart-f3d100688423) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for blog.searce.com: Transform Kubernetes Manifests into Helm Chart in the Helm ecosystem (blog.searce.com).
+  - [faun.pub: Helm — Template Actions, Functions, and Pipelines 🌟](https://faun.pub/helm-template-actions-functions-and-pipelines-16ed23ed336f) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for faun.pub: Helm — Template Actions, Functions, and Pipelines 🌟 in the Helm ecosystem (faun.pub).
+  - [faun.pub: Package and Deploy Your Application Using Helm Chart](https://faun.pub/package-and-deploy-your-application-using-helm-chart-21f0c568e65c) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for faun.pub: Package and Deploy Your Application Using Helm Chart in the Helm ecosystem (faun.pub).
+  - [itnext.io: Database migrations on Kubernetes using Helm hooks](https://itnext.io/database-migrations-on-kubernetes-using-helm-hooks-fb80c0d97805) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Database migrations on Kubernetes using Helm hooks covering Database Migrations in Helm (itnext.io).
+  - [itnext.io: Helm 3 Umbrella Charts & Standalone Chart Image Tags — An Alternative Approach](https://itnext.io/helm-3-umbrella-charts-standalone-chart-image-tags-an-alternative-approach-78a218d74e2d) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for itnext.io: Helm 3 Umbrella Charts & Standalone Chart Image Tags — An Alternative Approach in the Helm ecosystem (itnext.io).
+  - [itnext.io: Helm: reusable chart — named templates, and a generic chart for multiple applications](https://itnext.io/helm-reusable-chart-named-templates-and-a-generic-chart-for-multiple-applications-13d9b26e9244) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Helm: reusable chart — named templates, and a generic chart for multiple applications covering Helm Chart Documentation in Helm (itnext.io).
+  - [levelup.gitconnected.com: Helm 101 for Developers](https://levelup.gitconnected.com/helm-101-for-developers-1c28e734937e) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for levelup.gitconnected.com: Helm 101 for Developers in the Helm ecosystem (levelup.gitconnected.com).
+  - [levelup.gitconnected.com: Helm — Data Sharing Between Parent and Child Chart](https://levelup.gitconnected.com/helm-data-sharing-between-parent-and-child-chart-c4487a452d4e) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for levelup.gitconnected.com: Helm — Data Sharing Between Parent and Child Chart in the Helm ecosystem (levelup.gitconnected.com).
+  - [levelup.gitconnected.com: Helm—Named Templates](https://levelup.gitconnected.com/helm-named-templates-de2efc3875d0) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for levelup.gitconnected.com: Helm—Named Templates in the Helm ecosystem (levelup.gitconnected.com).
+  - [levelup.gitconnected.com: Introduction to Helm Dashboard](https://levelup.gitconnected.com/introduction-to-helm-dashboard-dddf43e38cc2) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for levelup.gitconnected.com: Introduction to Helm Dashboard covering Helm Dashboard in Helm (levelup.gitconnected.com).
+  - [cncf.io: Add Java Agents to Existing Kubernetes and Helm Applications Instantly](https://www.cncf.io/blog/2021/03/24/add-java-agents-to-existing-kubernetes-and-helm-applications-instantly)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for cncf.io: Add Java Agents to Existing Kubernetes and Helm Applications Instantly in the Helm ecosystem (cncf.io).
+  - [dzone: 15 useful helm chart tools](https://dzone.com/articles/15-useful-helm-charts-tools)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for dzone: 15 useful helm chart tools in the Helm ecosystem (dzone.com).
+  - [dzone: cicd with kubernetes and helm](https://dzone.com/articles/cicd-with-kubernetes-and-helm)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for dzone: cicd with kubernetes and helm in the Helm ecosystem (dzone.com).
+  - [dzone: create install upgrade and rollback a helm chart - part 1](https://dzone.com/articles/create-install-upgrade-and-rollback-a-helm-chart-p)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for dzone: create install upgrade and rollback a helm chart - part 1 in the Helm ecosystem (dzone.com).
+  - [dzone: managing helm releases the gitops way](https://dzone.com/articles/managing-helm-releases-the-gitops-way)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for dzone: managing helm releases the gitops way in the Helm ecosystem (dzone.com).
 ## Multi-cluster Management
 
   - **(2025)** [github.com/projectsveltos: sveltosctl](https://github.com/projectsveltos/sveltosctl) <span class='md-tag md-tag--info'>⭐ 37</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-19'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — The CLI dashboard for Project Sveltos. It specializes in executing dry-runs and drift validations on declarative ClusterProfiles to ensure configuration validity prior to propagating resources to remote edge clusters.
@@ -228,43 +248,18 @@ description: "Top Helm resources for 2026, AI-ranked: Artifact Hub, Helm and mor
 ## Cloud Native Architecture
 
   - **(2021)** [opensource.com: What Kubernetes taught me about development](https://opensource.com/article/21/12/kubernetes-developer)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An architectural reflection detailing key developer-centric shifts encountered when adapting to Kubernetes environments. It explores paradigms like declarative APIs, container-first test loops, and how platform engineers must redefine application boundaries in microservice environments.
-## Database Migrations
-
-  - [itnext.io: Database migrations on Kubernetes using Helm hooks](https://itnext.io/database-migrations-on-kubernetes-using-helm-hooks-fb80c0d97805) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Database migrations on Kubernetes using Helm hooks covering Database Migrations in Helm (itnext.io).
 ## Engineering Pipeline
 
   - [Automating Kubernetes Deployments with Helm Charts](https://blog.devops.dev/automating-kubernetes-deployments-with-helm-charts-baaec0e6fbc5) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Automating Kubernetes Deployments with Helm Charts covering CICD Pipelines With Kubernetes in CI/CD (blog.devops.dev).
-## Helm Chart Documentation
-
-  - [itnext.io: Helm: reusable chart — named templates, and a generic chart for multiple applications](https://itnext.io/helm-reusable-chart-named-templates-and-a-generic-chart-for-multiple-applications-13d9b26e9244) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Helm: reusable chart — named templates, and a generic chart for multiple applications covering Helm Chart Documentation in Helm (itnext.io).
-## Helm Dashboard
-
-  - [levelup.gitconnected.com: Introduction to Helm Dashboard](https://levelup.gitconnected.com/introduction-to-helm-dashboard-dddf43e38cc2) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for levelup.gitconnected.com: Introduction to Helm Dashboard covering Helm Dashboard in Helm (levelup.gitconnected.com).
 ## Infrastructure As Code
 
   - **(2023)** [Setup Prometheus Using Helm Chart on Kubernetes](https://devopscube.com/setup-prometheus-helm-chart)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical guide on installing a production-ready Prometheus instance into Kubernetes using Helm. Explains configuring persistent storage claims, setting retention policies, and overriding default ingress objects.
 ## Security and Compliance
 
   - **(2022)** [aws.amazon.com: Preventing Kubernetes misconfigurations using Datree](https://aws.amazon.com/blogs/containers/preventing-kubernetes-misconfigurations-using-datree)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An AWS technical write-up detailing the configuration of Datree policies inside Amazon EKS clusters to catch security and configuration drift. It details automated testing strategies to block misconfigured resource manifests at pre-commit and pipeline execution gates.
-## Standard Reference
-
-  - [blog.devops.dev: Hosting Your Own Helm Chart on GitHub with Chart Releaser](https://blog.devops.dev/hosting-your-own-helm-chart-on-github-with-chart-releaser-a356ac10ce5c) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for blog.devops.dev: Hosting Your Own Helm Chart on GitHub with Chart Releaser in the Helm ecosystem (blog.devops.dev).
-  - [blog.searce.com: Transform Kubernetes Manifests into Helm Chart](https://blog.searce.com/transform-kubernetes-manifests-into-helm-chart-f3d100688423) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for blog.searce.com: Transform Kubernetes Manifests into Helm Chart in the Helm ecosystem (blog.searce.com).
-  - [faun.pub: Helm — Template Actions, Functions, and Pipelines 🌟](https://faun.pub/helm-template-actions-functions-and-pipelines-16ed23ed336f) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for faun.pub: Helm — Template Actions, Functions, and Pipelines 🌟 in the Helm ecosystem (faun.pub).
-  - [faun.pub: Package and Deploy Your Application Using Helm Chart](https://faun.pub/package-and-deploy-your-application-using-helm-chart-21f0c568e65c) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for faun.pub: Package and Deploy Your Application Using Helm Chart in the Helm ecosystem (faun.pub).
-  - [itnext.io: Helm 3 Umbrella Charts & Standalone Chart Image Tags — An Alternative Approach](https://itnext.io/helm-3-umbrella-charts-standalone-chart-image-tags-an-alternative-approach-78a218d74e2d) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for itnext.io: Helm 3 Umbrella Charts & Standalone Chart Image Tags — An Alternative Approach in the Helm ecosystem (itnext.io).
-  - [levelup.gitconnected.com: Helm 101 for Developers](https://levelup.gitconnected.com/helm-101-for-developers-1c28e734937e) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for levelup.gitconnected.com: Helm 101 for Developers in the Helm ecosystem (levelup.gitconnected.com).
-  - [levelup.gitconnected.com: Helm — Data Sharing Between Parent and Child Chart](https://levelup.gitconnected.com/helm-data-sharing-between-parent-and-child-chart-c4487a452d4e) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for levelup.gitconnected.com: Helm — Data Sharing Between Parent and Child Chart in the Helm ecosystem (levelup.gitconnected.com).
-  - [levelup.gitconnected.com: Helm—Named Templates](https://levelup.gitconnected.com/helm-named-templates-de2efc3875d0) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for levelup.gitconnected.com: Helm—Named Templates in the Helm ecosystem (levelup.gitconnected.com).
-  - [cncf.io: Add Java Agents to Existing Kubernetes and Helm Applications Instantly](https://www.cncf.io/blog/2021/03/24/add-java-agents-to-existing-kubernetes-and-helm-applications-instantly)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for cncf.io: Add Java Agents to Existing Kubernetes and Helm Applications Instantly in the Helm ecosystem (cncf.io).
-  - [dzone: 15 useful helm chart tools](https://dzone.com/articles/15-useful-helm-charts-tools)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for dzone: 15 useful helm chart tools in the Helm ecosystem (dzone.com).
-  - [dzone: cicd with kubernetes and helm](https://dzone.com/articles/cicd-with-kubernetes-and-helm)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for dzone: cicd with kubernetes and helm in the Helm ecosystem (dzone.com).
-  - [dzone: create install upgrade and rollback a helm chart - part 1](https://dzone.com/articles/create-install-upgrade-and-rollback-a-helm-chart-p)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for dzone: create install upgrade and rollback a helm chart - part 1 in the Helm ecosystem (dzone.com).
-  - [dzone: managing helm releases the gitops way](https://dzone.com/articles/managing-helm-releases-the-gitops-way)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for dzone: managing helm releases the gitops way in the Helm ecosystem (dzone.com).
-
 
 ---
-💡 **Explore Related:** [Introduction](./introduction.md) | [FAQ](./faq.md) | [Kubernetes](./kubernetes.md)
+💡 **Explore Related:** [Docker](./docker.md) | [Container Managers](./container-managers.md) | [Serverless](./serverless.md)
 
 🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI](./ai.md)
 

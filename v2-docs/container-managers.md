@@ -235,7 +235,7 @@ description: "Top Container Managers resources for 2026, AI-ranked: buildah, pod
   - **(2021)** [developers.redhat.com: Using Podman Compose with Microcks: A cloud-native API mocking and testing tool](https://developers.redhat.com/blog/2021/04/22/using-podman-compose-with-microcks-a-cloud-native-api-mocking-and-testing-tool) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Demonstrates executing Microcks, a cloud-native API mocking and testing tool, with Podman Compose in unprivileged host environments. This integration enables developers to simulate OpenAPI, gRPC, and AsyncAPI services locally without the overhead or security risks of managing a complex virtualized Docker daemon.
 
 ---
-💡 **Explore Related:** [Docker](./docker.md) | [Serverless](./serverless.md) | [Kubernetes Autoscaling](./kubernetes-autoscaling.md)
+💡 **Explore Related:** [Docker](./docker.md) | [Serverless](./serverless.md) | [Helm](./helm.md)
 
 🔗 **See Also:** [Ansible](./ansible.md) | [CI/CD Kubernetes Plugins](./cicd-kubernetes-plugins.md)
 

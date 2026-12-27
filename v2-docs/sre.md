@@ -192,7 +192,7 @@ description: "Top SRE resources for 2026, AI-ranked: Skills for Real Engineers, 
 
 
 ---
-💡 **Explore Related:** [DevOps](./devops.md) | [Developer Portals](./developerportals.md) | [Scaffolding](./scaffolding.md)
+💡 **Explore Related:** [DevOps](./devops.md) | [Monitoring](./monitoring.md) | [Prometheus](./prometheus.md)
 
 🔗 **See Also:** [MLOps](./mlops.md) | [AWS](./aws.md)
 

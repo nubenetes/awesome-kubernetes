@@ -988,6 +988,33 @@ class TestPipelineInvariants(unittest.TestCase):
 
         with open(os.path.join(REPO_ROOT, "v2-docs/topic-map.md"), "r", encoding="utf-8") as f:
             topic_map = f.read()
+        self.assertIn("nb-tm-controls", topic_map)
+        self.assertIn('data-dim="Cloud Providers (Hyperscalers)"', topic_map)
+        self.assertIn('data-dim="Platform &amp; Site Reliability"', topic_map)
+        tm_cloud_match = re.search(
+            r'<section class="topic-map-dim" data-dim="Cloud Providers \(Hyperscalers\)"[^>]*>.*?</section>',
+            topic_map,
+            re.DOTALL,
+        )
+        self.assertIsNotNone(tm_cloud_match, "Cloud Providers section missing from topic-map.md")
+        self.assertIn("aws-databases.md", tm_cloud_match.group(0))
+        tm_plat_match = re.search(
+            r'<section class="topic-map-dim" data-dim="Platform &amp; Site Reliability"[^>]*>.*?</section>',
+            topic_map,
+            re.DOTALL,
+        )
+        self.assertIsNotNone(tm_plat_match, "Platform & Site Reliability section missing from topic-map.md")
+        self.assertIn("monitoring.md", tm_plat_match.group(0))
+
+        with open(os.path.join(REPO_ROOT, "v2-docs/tags.md"), "r", encoding="utf-8") as f:
+            tags_txt = f.read()
+        self.assertIn("nb-tags-controls", tags_txt)
+        self.assertNotIn("{#case-study-2}", tags_txt)
+        self.assertNotIn("{#cicd}", tags_txt)
+
+        for digest_rel in ("v2-docs/tech-digest.md", "v2-docs/industry-digest.md"):
+            with open(os.path.join(REPO_ROOT, digest_rel), "r", encoding="utf-8") as f:
+                self.assertIn("nb-digest-controls", f.read(), f"{digest_rel} missing nb-digest-controls")
         for bad_slug in (
             "/Infrastructure as Code/",
             "/Security and Compliance/",

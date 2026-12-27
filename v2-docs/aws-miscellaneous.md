@@ -2,7 +2,7 @@
 type: curation-hub
 okf_version: "0.3"
 name: "AWS Miscellaneous"
-dimension: "Architectural Foundations"
+dimension: "Cloud Providers (Hyperscalers)"
 resource_count: 50
 fresh_2025_2026_count: 13
 trust: verified
@@ -13,7 +13,7 @@ description: "Top AWS Miscellaneous resources for 2026, AI-ranked: Amazon EC2 Me
 # AWS Miscellaneous
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Architectural Foundations</span><span class="v2-intel-chip"><strong>50</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>13</strong> Fresh (2025–2026)</span><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 50 Links ↓</a><a class="v2-intel-v1" href="/v1/aws-miscellaneous/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Cloud Providers (Hyperscalers)</span><span class="v2-intel-chip"><strong>50</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>13</strong> Fresh (2025–2026)</span><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 50 Links ↓</a><a class="v2-intel-v1" href="/v1/aws-miscellaneous/">📚 V1 Archive ↗</a></div>
 </div>
 
 <div id="curated-resources" class="v2-resources-start"></div>
@@ -110,17 +110,21 @@ description: "Top AWS Miscellaneous resources for 2026, AI-ranked: Amazon EC2 Me
 ### Alternative IaC
 
   - **(2024)** [sst.dev: Moving away from CDK: CDK doesn’t create the infrastructure you define](https://sst.dev/blog/moving-away-from-cdk) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Curator Insight captures the SST team's pivotal decision to transition from AWS CDK to Pulumi/Terraform engines (SST Ion) due to performance bottlenecks and CloudFormation limits. Live Grounding in 2026 highlights this article as a milestone in the serverless community, validating the growing adoption of highly optimized, engine-agnostic IaC tools.
-## Cloud Providers hyperscalers
+## AWS (1)
 
-### AWS (1)
-
-#### AWS Elastic Beanstalk
+### AWS Elastic Beanstalk
 
   - [AWS Elastic Beanstalk Documentation](https://docs.aws.amazon.com/elastic-beanstalk) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for AWS Elastic Beanstalk Documentation covering AWS Elastic Beanstalk in AWS (docs.aws.amazon.com).
   - [Configuring an Application Load Balancer](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Configuring an Application Load Balancer covering AWS Elastic Beanstalk in AWS (docs.aws.amazon.com).
-  - [faun.pub: Using AWS Session Manager For Port Forwarding To Remote Hosts](https://faun.pub/using-aws-session-manager-for-port-forwarding-to-remote-hosts-8168589ba579) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for faun.pub: Using AWS Session Manager For Port Forwarding To Remote Hosts covering AWS Session Manager in AWS (faun.pub).
-  - [itnext.io: AWS CDK for EKS — Handling Helm Charts](https://itnext.io/aws-cdk-for-eks-handling-helm-charts-aa002afedde4) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: AWS CDK for EKS — Handling Helm Charts covering Cloud Development Kit CDK in AWS (itnext.io).
+### AWS Clients
+
   - **(2016)** [Trainline.com dumps Oracle and Microsoft, gulps AWS Kool-Aid](https://www.theregister.com/software/2016/07/13/trainlinecom-dumps-oracle-and-microsoft-gulps-aws-kool-aid/1097117) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Trainline.com dumps Oracle and Microsoft, gulps AWS Kool-Aid covering AWS Clients in AWS (theregister.com).
+### AWS Session Manager
+
+  - [faun.pub: Using AWS Session Manager For Port Forwarding To Remote Hosts](https://faun.pub/using-aws-session-manager-for-port-forwarding-to-remote-hosts-8168589ba579) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for faun.pub: Using AWS Session Manager For Port Forwarding To Remote Hosts covering AWS Session Manager in AWS (faun.pub).
+### Cloud Development Kit CDK
+
+  - [itnext.io: AWS CDK for EKS — Handling Helm Charts](https://itnext.io/aws-cdk-for-eks-handling-helm-charts-aa002afedde4) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: AWS CDK for EKS — Handling Helm Charts covering Cloud Development Kit CDK in AWS (itnext.io).
 ## Networking and Security
 
 ### Identity and Access
@@ -146,7 +150,7 @@ description: "Top AWS Miscellaneous resources for 2026, AI-ranked: Amazon EC2 Me
   - **(2016)** [London DevOps - Trainline, A DevOps Journey - Chris Turvil](https://www.youtube.com/watch?v=IUvUmqu1MBQ) 🎥 <button type='button' class='v2-inline-watch' data-yt-embed='https://www.youtube-nocookie.com/embed/IUvUmqu1MBQ' data-yt-raw='https://www.youtube.com/watch?v=IUvUmqu1MBQ' data-yt-short='0' data-yt-title='London DevOps - Trainline, A DevOps Journey - Chris Turvil'>▶ Watch</button>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Curator Insight tracks the cultural and technical journey of Trainline’s DevOps transition during their full AWS migration. Live Grounding points to this talk as a textbook cultural reference, showing that microservices and infrastructure modernization fail without a parallel shift in organizational communication and delivery practices.
 
 ---
-💡 **Explore Related:** [Introduction](./introduction.md) | [FAQ](./faq.md) | [Kubernetes](./kubernetes.md)
+💡 **Explore Related:** [AWS](./aws.md) | [Azure](./azure.md) | [Google Cloud Platform (GCP)](./GoogleCloudPlatform.md)
 
 🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI](./ai.md)
 

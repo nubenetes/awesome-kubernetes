@@ -889,7 +889,7 @@ spec:
   - **(2020)** [github.blog: How to make DevOps your competitive advantage](https://github.blog/enterprise-software/devops/how-to-make-devops-your-competitive-advantage) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Highlights strategic advantages realized by organizations building automated code assembly and validation workflows. Demonstrates how inner-source code bases accelerate release schedules.
 
 ---
-💡 **Explore Related:** [SRE](./sre.md) | [Developer Portals](./developerportals.md) | [Scaffolding](./scaffolding.md)
+💡 **Explore Related:** [SRE](./sre.md) | [Monitoring](./monitoring.md) | [Prometheus](./prometheus.md)
 
 🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [MLOps](./mlops.md)
 

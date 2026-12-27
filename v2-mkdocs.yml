@@ -206,30 +206,26 @@ nav:
   - "Architectural Foundations":
     - "Cheatsheets": cheatsheets.md
     - "Cloud Architecture Diagrams": cloud-arch-diagrams.md
-    - "Cloud Asset Inventory": cloud-asset-inventory.md
     - "Customer": customer.md
     - "Demos": demos.md
     - "DevOps Tools": devops-tools.md
     - "FAQ": faq.md
     - "Git": git.md
-    - "Grafana": grafana.md
-    - "Helm": helm.md
     - "Introduction": introduction.md
-    - "Kubernetes Tools": kubernetes-tools.md
-    - "Kubernetes Tutorials": kubernetes-tutorials.md
     - "Kubernetes": kubernetes.md
     - "Linux": linux.md
     - "Matrix Table": matrix-table.md
-    - "MkDocs": mkdocs.md
-    - "Monitoring": monitoring.md
-    - "Prometheus": prometheus.md
   - "Platform & Site Reliability":
     - "Chaos Engineering": chaos-engineering.md
     - "Developer Portals": developerportals.md
     - "DevOps": devops.md
+    - "DevOps Tools": devops-tools.md
+    - "Grafana": grafana.md
+    - "Monitoring": monitoring.md
     - "Performance Testing (Jenkins & JMeter)": performance-testing-with-jenkins-and-jmeter.md
     - "Project Management Methodology": project-management-methodology.md
     - "Project Management Tools": project-management-tools.md
+    - "Prometheus": prometheus.md
     - "QA": qa.md
     - "Scaffolding": scaffolding.md
     - "SRE": sre.md
@@ -268,6 +264,7 @@ nav:
     - "AWS Training": aws-training.md
     - "AWS": aws.md
     - "Azure": azure.md
+    - "Cloud Asset Inventory": cloud-asset-inventory.md
     - "DigitalOcean": digitalocean.md
     - "Edge Computing": edge-computing.md
     - "IBM Cloud": ibm_cloud.md
@@ -307,6 +304,7 @@ nav:
   - "The Container Stack":
     - "Container Managers": container-managers.md
     - "Docker": docker.md
+    - "Helm": helm.md
     - "kubectl Commands": kubectl-commands.md
     - "Kubernetes Alternatives": kubernetes-alternatives.md
     - "Kubernetes Autoscaling": kubernetes-autoscaling.md
@@ -320,7 +318,9 @@ nav:
     - "Kubernetes Operators & Controllers": kubernetes-operators-controllers.md
     - "Kubernetes Releases": kubernetes-releases.md
     - "Kubernetes Storage": kubernetes-storage.md
+    - "Kubernetes Tools": kubernetes-tools.md
     - "Kubernetes Troubleshooting": kubernetes-troubleshooting.md
+    - "Kubernetes Tutorials": kubernetes-tutorials.md
     - "NoOps": noops.md
     - "OCP 5": ocp5.md
     - "OCP 4": ocp4.md
@@ -365,6 +365,7 @@ nav:
     - "Linux Dev Environment": linux-dev-env.md
     - "Low-Code & No-Code": lowcode-nocode.md
     - "Maven & Gradle": maven-gradle.md
+    - "MkDocs": mkdocs.md
     - "Postman": postman.md
     - "Python": python.md
     - "Swagger / OpenAPI Codegen": swagger-code-generator-for-rest-apis.md

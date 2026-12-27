@@ -2,7 +2,7 @@
 type: curation-hub
 okf_version: "0.3"
 name: "AWS DevOps. AWS CodePipeline"
-dimension: "Architectural Foundations"
+dimension: "Cloud Providers (Hyperscalers)"
 resource_count: 18
 fresh_2025_2026_count: 7
 trust: verified
@@ -13,7 +13,7 @@ description: "Top AWS DevOps resources for 2026, AI-ranked: Amazon DevOps Guru, 
 # AWS DevOps. AWS CodePipeline
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Architectural Foundations</span><span class="v2-intel-chip"><strong>18</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>7</strong> Fresh (2025–2026)</span><a class="v2-intel-v1" href="/v1/aws-devops/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Cloud Providers (Hyperscalers)</span><span class="v2-intel-chip"><strong>18</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>7</strong> Fresh (2025–2026)</span><a class="v2-intel-v1" href="/v1/aws-devops/">📚 V1 Archive ↗</a></div>
 </div>
 
 <div id="curated-resources" class="v2-resources-start"></div>
@@ -45,16 +45,18 @@ description: "Top AWS DevOps resources for 2026, AI-ranked: Amazon DevOps Guru, 
 ### AWS Ecosystem
 
   - **(2026)** [AWS DevOps 🌟](https://aws.amazon.com/devops) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — AWS’s primary DevOps portal, presenting their native continuous delivery and infrastructure management stack, including CodePipeline, CodeBuild, and CloudFormation. While curator listings highlight frictionless integration with EC2 and ECS, live architectural patterns in 2026 showcase teams frequently combining AWS-native compute with cloud-agnostic deployment runtimes to avoid platform lock-in.
-## Cloud Providers hyperscalers
+## AWS
 
-### AWS
-
-#### AWS Transform
+### AWS Transform
 
   - **(2026)** [Proactively reduce tech debt autonomously with AWS Transform – continuous modernization (preview)](https://aws.amazon.com/blogs/aws/proactively-reduce-tech-debt-autonomously-with-aws-transform-continuous-modernization-preview) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Proactively reduce tech debt autonomously with AWS Transform – continuous modernization (preview) covering AWS Transform in AWS (aws.amazon.com).
   - **(2026)** [The cost of saying yes has changed](https://github.blog/engineering/the-cost-of-saying-yes-has-changed) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for The cost of saying yes has changed covering AWS Transform in AWS (github.blog).
-  - [aws.plainenglish.io: AWS CodePipeline for Amazon ECS](https://aws.plainenglish.io/aws-codepipeline-for-amazon-ecs-part-2-a-blue-green-deployment-type-c162fd73be91) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for aws.plainenglish.io: AWS CodePipeline for Amazon ECS covering Introduction in AWS (aws.plainenglish.io).
+### AWS Codedeploy
+
   - [AWS CodeDeploy: Deploying from a Development Account to a Production Account](https://aws.amazon.com/blogs/devops/aws-codedeploy-deploying-from-a-development-account-to-a-production-account)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for AWS CodeDeploy: Deploying from a Development Account to a Production Account covering AWS CodeDeploy in AWS (aws.amazon.com).
+### Introduction
+
+  - [aws.plainenglish.io: AWS CodePipeline for Amazon ECS](https://aws.plainenglish.io/aws-codepipeline-for-amazon-ecs-part-2-a-blue-green-deployment-type-c162fd73be91) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for aws.plainenglish.io: AWS CodePipeline for Amazon ECS covering Introduction in AWS (aws.plainenglish.io).
 ## Multi-cluster and Edge
 
 ### Cluster Federation
@@ -66,7 +68,7 @@ description: "Top AWS DevOps resources for 2026, AI-ranked: Amazon DevOps Guru, 
   - **(2026)** [admiralty.io](https://admiralty.io) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Official platform of Admiralty, an advanced multi-cluster proxy scheduler designed to programmatically dispatch workloads across physical, virtual, or serverless Kubernetes namespaces.
 
 ---
-💡 **Explore Related:** [Introduction](./introduction.md) | [FAQ](./faq.md) | [Kubernetes](./kubernetes.md)
+💡 **Explore Related:** [AWS](./aws.md) | [Azure](./azure.md) | [Google Cloud Platform (GCP)](./GoogleCloudPlatform.md)
 
-🔗 **See Also:** [AWS](./aws.md) | [MLOps](./mlops.md)
+🔗 **See Also:** [MLOps](./mlops.md) | [AI Agents & MCP](./ai-agents-mcp.md)
 

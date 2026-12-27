@@ -1575,95 +1575,6 @@
       ]
     },
     {
-      "slug": "cloud-asset-inventory",
-      "title": "Cloud Asset Inventory",
-      "long_title": "Cloud Asset Inventory",
-      "dimension": "Architectural Foundations",
-      "url": "https://nubenetes.com/cloud-asset-inventory/",
-      "v1_url": "https://nubenetes.com/v1/cloud-asset-inventory/",
-      "api_url": "https://nubenetes.com/api/categories/cloud-asset-inventory.json",
-      "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/cloud-asset-inventory.md",
-      "resource_count": 11,
-      "fresh_2025_2026_count": 6,
-      "freshness": "active",
-      "top_tags": [
-        "[COMMUNITY-TOOL]",
-        "[DE FACTO STANDARD]",
-        "[DRP-RESILIENCE]",
-        "[EMERGING]",
-        "[GUIDE]",
-        "[LEGACY]"
-      ],
-      "top_resources": [
-        {
-          "title": "Ceph: A Distributed Object, Block, and File Storage Platform",
-          "url": "https://github.com/ceph/ceph",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": 16707,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "An enterprise-grade, highly scalable distributed storage ecosystem providing object, block, and file system storage on a single unified cluster. Widely adopted as the primary storage layer backing cloud platforms and..."
-        },
-        {
-          "title": "github.com/microsoft/ARI: Azure Resource Inventory 🌟🌟🌟",
-          "url": "https://github.com/microsoft/ARI",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": 1749,
-          "gh_license": "MIT",
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "High-value MIT-licensed PowerShell 7.0+ engine from Microsoft (1,749 stars) for read-only, zero-agent discovery across Azure Tenants, Management Groups, Subscriptions, and Resource Groups. Generates multi-tab..."
-        },
-        {
-          "title": "cloudquery.io: Cloud Query: The open-source cloud asset inventory powered by SQL",
-          "url": "https://www.cloudquery.io",
-          "year": "2026",
-          "stars": 0,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[COMMUNITY-TOOL]"
-          ],
-          "summary": "An open-source high-performance security and asset discovery tool that parses cloud configuration APIs into standard SQL databases. Enables infrastructure teams to perform complex auditing, compliance mapping, and..."
-        },
-        {
-          "title": "steampipe",
-          "url": "https://steampipe.io",
-          "year": "2026",
-          "stars": 0,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[COMMUNITY-TOOL]"
-          ],
-          "summary": "An extensible open-source command-line framework that translates APIs and cloud inventories into virtual SQL tables. Enables DevOps engineers to construct real-time dashboards and audit configuration profiles on..."
-        },
-        {
-          "title": "Subscription Vending Implementation Guidance",
-          "url": "https://learn.microsoft.com/en-us/azure/architecture/landing-zones/subscription-vending",
-          "year": "2025",
-          "stars": 0,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[COMMUNITY-TOOL]",
-            "[DRP-RESILIENCE]"
-          ],
-          "summary": "Automated governance framework detailing Azure Subscription Vending models. Outlines how to programmatically create subscription structures incorporating secure routing, virtual network configurations, policies, and..."
-        }
-      ]
-    },
-    {
       "slug": "customer",
       "title": "Customer",
       "long_title": "Customer Success Stories. Cloud Native Projects",
@@ -1849,97 +1760,6 @@
       ]
     },
     {
-      "slug": "devops-tools",
-      "title": "DevOps Tools",
-      "long_title": "DevOps Tools aka Toolchain",
-      "dimension": "Architectural Foundations",
-      "url": "https://nubenetes.com/devops-tools/",
-      "v1_url": "https://nubenetes.com/v1/devops-tools/",
-      "api_url": "https://nubenetes.com/api/categories/devops-tools.json",
-      "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/devops-tools.md",
-      "resource_count": 37,
-      "fresh_2025_2026_count": 22,
-      "freshness": "active",
-      "top_tags": [
-        "[COMMUNITY-TOOL]",
-        "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
-        "[EMERGING]",
-        "[GUIDE]",
-        "[LEGACY]",
-        "[DRP-RESILIENCE]",
-        "[GPU]"
-      ],
-      "top_resources": [
-        {
-          "title": "Awesome Sysadmin",
-          "url": "https://github.com/awesome-foss/awesome-sysadmin",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": 34277,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "An exhaustive curation of open-source sysadmin resources, listing production-ready system monitors, configuration management tools, security suites, and virtualization frameworks used globally by SREs."
-        },
-        {
-          "title": "Claude Code Templates",
-          "url": "https://github.com/davila7/claude-code-templates",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": 33028,
-          "gh_license": "MIT",
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "Claude Code Templates is an extensive community library containing structured system designs, context guidelines, and prompt schemas optimized for Anthropic's Claude Code and CLI. It helps teams configure..."
-        },
-        {
-          "title": "ASDF 🌟",
-          "url": "https://asdf-vm.com",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "An extensible CLI runtime version manager that unifies environment configurations (Node.js, Ruby, Python, Elixir, Go, and more) under a single .tool-versions file. Successfully eliminates environment drift across..."
-        },
-        {
-          "title": "Devtron",
-          "url": "https://github.com/devtron-labs/devtron",
-          "year": "2025",
-          "stars": 5,
-          "gh_stars": 5631,
-          "gh_license": "Apache-2.0",
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "A comprehensive, open-source AppOps platform for Kubernetes designed to consolidate CI/CD pipelines, GitOps, observability, and cost optimization. Provides self-service deployment interfaces, security checks, and..."
-        },
-        {
-          "title": "Azure DevOps MCP Server",
-          "url": "https://github.com/microsoft/azure-devops-mcp",
-          "year": "2025",
-          "stars": 5,
-          "gh_stars": 2081,
-          "gh_license": "MIT",
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]",
-            "[MCP]"
-          ],
-          "summary": "An official Microsoft MCP server repository enabling AI Agents (like Claude or GitHub Copilot) to interact seamlessly with Azure DevOps. Allows agents to manage work items, query repositories, and orchestrate..."
-        }
-      ]
-    },
-    {
       "slug": "faq",
       "title": "FAQ",
       "long_title": "Microservices FAQ",
@@ -2116,181 +1936,6 @@
       ]
     },
     {
-      "slug": "grafana",
-      "title": "Grafana",
-      "long_title": "Grafana",
-      "dimension": "Architectural Foundations",
-      "url": "https://nubenetes.com/grafana/",
-      "v1_url": "https://nubenetes.com/v1/grafana/",
-      "api_url": "https://nubenetes.com/api/categories/grafana.json",
-      "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/grafana.md",
-      "resource_count": 48,
-      "fresh_2025_2026_count": 8,
-      "freshness": "active",
-      "top_tags": [
-        "[COMMUNITY-TOOL]",
-        "[DE FACTO STANDARD]",
-        "[GUIDE]",
-        "[LEGACY]",
-        "[HYPERVISOR]"
-      ],
-      "top_resources": [
-        {
-          "title": "Grafana Loki",
-          "url": "https://grafana.com/oss/loki",
-          "year": "2024",
-          "stars": 5,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "Grafana Loki is a highly available, multi-tenant log aggregation engine designed to index metadata labels instead of log contents. Minimizes overhead and simplifies Kubernetes-native log parsing."
-        },
-        {
-          "title": "Grafana Faro 🌟",
-          "url": "https://grafana.com/oss/faro",
-          "year": "2023",
-          "stars": 5,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "Introduction to Grafana Faro, an open-source web SDK designed for Frontend Application Observability. Collects real-time core web vitals, user logs, console errors, and session metrics."
-        },
-        {
-          "title": "github.com/grafana/mimir",
-          "url": "https://github.com/grafana/mimir",
-          "year": "2022",
-          "stars": 5,
-          "gh_stars": 5270,
-          "gh_license": "AGPL-3.0",
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "Grafana Mimir is a highly scalable, multi-tenant database for long-term Prometheus metrics storage. Engineered to easily process billions of active series with fast query performance and operational isolation."
-        },
-        {
-          "title": "github.com/dotdc/grafana-dashboards-kubernetes 🌟",
-          "url": "https://github.com/dotdc/grafana-dashboards-kubernetes",
-          "year": "2024",
-          "stars": 5,
-          "gh_stars": 3830,
-          "gh_license": "Apache-2.0",
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "Production-grade, community-approved Kubernetes dashboards. Delivers deep, clean observability of APIServer, node memory, CPU scheduling, storage, and pod ingress configurations."
-        },
-        {
-          "title": "Percona Grafana dashboards for MySQL and MongoDB monitoring using Prometheus 🌟",
-          "url": "https://github.com/percona/grafana-dashboards",
-          "year": "2023",
-          "stars": 5,
-          "gh_stars": 2902,
-          "gh_license": "AGPL-3.0",
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "Enterprise-grade dashboards by Percona designed for MySQL, PostgreSQL, and MongoDB monitoring. Delivers deep, low-level metrics on query throughput, memory pool utilization, and thread contention."
-        }
-      ]
-    },
-    {
-      "slug": "helm",
-      "title": "Helm",
-      "long_title": "Helm Kubernetes Tool",
-      "dimension": "Architectural Foundations",
-      "url": "https://nubenetes.com/helm/",
-      "v1_url": "https://nubenetes.com/v1/helm/",
-      "api_url": "https://nubenetes.com/api/categories/helm.json",
-      "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/helm.md",
-      "resource_count": 99,
-      "fresh_2025_2026_count": 27,
-      "freshness": "active",
-      "top_tags": [
-        "[COMMUNITY-TOOL]",
-        "[LEGACY]",
-        "[DE FACTO STANDARD]",
-        "[EMERGING]",
-        "[ENTERPRISE-STABLE]",
-        "[GUIDE]"
-      ],
-      "top_resources": [
-        {
-          "title": "Helm",
-          "url": "https://github.com/helm/helm",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": 30385,
-          "gh_license": "Apache-2.0",
-          "cncf_status": "graduated",
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "Official Go implementation of the Helm client, acting as the package manager for Kubernetes. Helm manages complex application definitions through charts, providing repeatable deployments, in-place upgrades, and..."
-        },
-        {
-          "title": "Artifact Hub 🌟",
-          "url": "https://artifacthub.io",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "The authoritative, CNCF-hosted decentralized web hub designed for discovering, installing, and monitoring cloud-native packages. It aggregates active Helm charts, Kubernetes operators, Tekton tasks, and OCI artifacts..."
-        },
-        {
-          "title": "kubeapps.dev 🌟",
-          "url": "https://kubeapps.dev",
-          "year": "2025",
-          "stars": 5,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "A web-based control plane for deploying and managing packaged cloud-native applications on Kubernetes. Provides visual tooling to interact with Helm charts, Operators, and Carvel packages with integrated RBAC and..."
-        },
-        {
-          "title": "blog.devops.dev: Stop cloning helm charts! Enough! 🌟",
-          "url": "https://blog.devops.dev/stop-cloning-helm-charts-enough-b40fb5d67ac7?gi=c2cad1327eb5",
-          "year": "2023",
-          "stars": 5,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "This article critiques the anti-pattern of cloning and modifying third-party Helm charts, advocating instead for proper dependency management and umbrella chart patterns. It demonstrates how to leverage chart..."
-        },
-        {
-          "title": "itnext.io: Reference Other Values in Helm Chart Values File",
-          "url": "https://itnext.io/reference-other-values-in-helm-chart-values-file-19d44d9276c7?gi=3ff4d2dab194",
-          "year": "2023",
-          "stars": 5,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "This technical note addresses the challenge of referencing other values within Helm chart `values.yaml` files, a known limitation of standard Helm templating engines. It outlines workaround patterns utilizing helper..."
-        }
-      ]
-    },
-    {
       "slug": "introduction",
       "title": "Introduction",
       "long_title": "Introduction. Microservice Architecture. From Java EE To Cloud Native. Openshift VS Kubernetes",
@@ -2379,190 +2024,6 @@
             "[DE FACTO STANDARD]"
           ],
           "summary": "A real-world architectural dissection of how monday.com implemented a highly resilient, multi-regional cloud strategy to improve latency and adhere to strict regional data regulations. Explains state replication..."
-        }
-      ]
-    },
-    {
-      "slug": "kubernetes-tools",
-      "title": "Kubernetes Tools",
-      "long_title": "Kubernetes Plugins, Tools, Extensions and Projects",
-      "dimension": "Architectural Foundations",
-      "url": "https://nubenetes.com/kubernetes-tools/",
-      "v1_url": "https://nubenetes.com/v1/kubernetes-tools/",
-      "api_url": "https://nubenetes.com/api/categories/kubernetes-tools.json",
-      "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-tools.md",
-      "resource_count": 650,
-      "fresh_2025_2026_count": 344,
-      "freshness": "active",
-      "top_tags": [
-        "[COMMUNITY-TOOL]",
-        "[DE FACTO STANDARD]",
-        "[LEGACY]",
-        "[ENTERPRISE-STABLE]",
-        "[EMERGING]",
-        "[GUIDE]",
-        "[DRP-RESILIENCE]",
-        "[EBPF]"
-      ],
-      "top_resources": [
-        {
-          "title": "github.com/portainer/portainer",
-          "url": "https://github.com/portainer/portainer",
-          "year": "2017",
-          "stars": 5,
-          "gh_stars": 38714,
-          "gh_license": "Zlib",
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "Portainer is a container management application that simplifies configuration and monitoring of multi-engine container environments, including Kubernetes. Featuring an intuitive web interface, it lowers the..."
-        },
-        {
-          "title": "K9s - Kubernetes CLI To Manage Your Clusters In Style!",
-          "url": "https://github.com/derailed/k9s",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": 34901,
-          "gh_license": "Apache-2.0",
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "K9s is a widely adopted terminal UI that provides live metrics, log streams, and interactive Shell access inside Kubernetes workloads. It transforms long debugging processes into rapid, keyboard-driven navigation,..."
-        },
-        {
-          "title": "Authelia 🌟",
-          "url": "https://github.com/authelia/authelia",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": 28049,
-          "gh_license": "Apache-2.0",
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "Authelia is an open-source authentication and authorization server providing single sign-on (SSO) for applications behind reverse proxies. It supports multi-factor authentication (MFA), dynamic security policies, and..."
-        },
-        {
-          "title": "Floci - An AWS Local Emulator Alternative",
-          "url": "https://github.com/floci-io/floci",
-          "year": "2024",
-          "stars": 5,
-          "gh_stars": 27472,
-          "gh_license": "MIT",
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "An active and highly performant local alternative to localstack. Emulates AWS cloud service behavior locally using specialized lightweight container footprints."
-        },
-        {
-          "title": "SigNoz: Open source Application Performance Monitoring (APM) & Observability' tool 🌟",
-          "url": "https://github.com/SigNoz/signoz",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": 27334,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "A massive open-source APM and observability platform natively integrated with OpenTelemetry. Tracks telemetry, trace spans, metrics, and application logs in a unified, high-performance UI backed by ClickHouse. Widely..."
-        }
-      ]
-    },
-    {
-      "slug": "kubernetes-tutorials",
-      "title": "Kubernetes Tutorials",
-      "long_title": "Kubernetes Tutorials",
-      "dimension": "Architectural Foundations",
-      "url": "https://nubenetes.com/kubernetes-tutorials/",
-      "v1_url": "https://nubenetes.com/v1/kubernetes-tutorials/",
-      "api_url": "https://nubenetes.com/api/categories/kubernetes-tutorials.json",
-      "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-tutorials.md",
-      "resource_count": 49,
-      "fresh_2025_2026_count": 21,
-      "freshness": "active",
-      "top_tags": [
-        "[COMMUNITY-TOOL]",
-        "[GUIDE]",
-        "[DE FACTO STANDARD]",
-        "[ENTERPRISE-STABLE]",
-        "[DRP-RESILIENCE]",
-        "[EBPF]",
-        "[EMERGING]",
-        "[HYPERVISOR]"
-      ],
-      "top_resources": [
-        {
-          "title": "100 Days Of Kubernetes: 100daysofkubernetes.io",
-          "url": "https://100daysofkubernetes.io",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]",
-            "[GUIDE]"
-          ],
-          "summary": "A highly progressive community learning roadmap tracing advanced modern platform architectures. Chronicles continuous topics ranging from standard containers to advanced Envoy proxying, service meshes, and GitOps..."
-        },
-        {
-          "title": "devopscube.com: How to Learn Kubernetes (Complete Roadmap) 🌟🌟🌟",
-          "url": "https://devopscube.com/learn-kubernetes-complete-roadmap",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]",
-            "[GUIDE]"
-          ],
-          "summary": "An exhaustive, highly detailed learning path outlining the essential cloud-native concepts, tooling, and architectures. Serves as a primary reference for designing comprehensive platform engineering training regimens."
-        },
-        {
-          "title": "kubernetes.io: Kubernetes Tutorials",
-          "url": "https://kubernetes.io/docs/tutorials",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "The definitive, authoritative reference portal for Kubernetes concepts. Integrates fundamental conceptual walk-throughs with direct command-line execution, showing how to create Services, scale Deployments, and..."
-        },
-        {
-          "title": "youtube playlist: Tech World with Nana - Complete Kubernetes Tutorial for Beginners 🌟🌟🌟",
-          "url": "https://www.youtube.com/playlist?list=PLy7NrYWoggjziYQIDorlXjTvvwweTYoNC",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]",
-            "[GUIDE]"
-          ],
-          "summary": "A highly granular masterclass detailing Helm templates, complex StatefulSets, dynamic storage provisioning, and ingress configuration. Highly recommended for platform engineers tasked with standardizing real-world..."
-        },
-        {
-          "title": "youtube playlist: Tech World with Nana - Docker and Kubernetes Tutorial for Beginners 🌟🌟",
-          "url": "https://www.youtube.com/playlist?list=PLy7NrYWoggjwPggqtFsI_zMAwvG0SqYCb",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]",
-            "[GUIDE]"
-          ],
-          "summary": "An industry-defining video guide pairing OCI engine theory with localized container orchestration operations. Illustrates packaging programs, managing dependencies, configuring networks, and running resilient..."
         }
       ]
     },
@@ -2823,183 +2284,6 @@
       ]
     },
     {
-      "slug": "mkdocs",
-      "title": "MkDocs",
-      "long_title": "MkDocs, Mardkown and GitHub Pages",
-      "dimension": "Architectural Foundations",
-      "url": "https://nubenetes.com/mkdocs/",
-      "v1_url": "https://nubenetes.com/v1/mkdocs/",
-      "api_url": "https://nubenetes.com/api/categories/mkdocs.json",
-      "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/mkdocs.md",
-      "resource_count": 26,
-      "fresh_2025_2026_count": 12,
-      "freshness": "active",
-      "top_tags": [
-        "[COMMUNITY-TOOL]",
-        "[GUIDE]",
-        "[DRP-RESILIENCE]",
-        "[DE FACTO STANDARD]",
-        "[LEGACY]"
-      ],
-      "top_resources": [
-        {
-          "title": "Markdown Cheat Sheet 4",
-          "url": "https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": 60214,
-          "gh_license": "MIT",
-          "cncf_status": null,
-          "tags": [
-            "[LEGACY]"
-          ],
-          "summary": "One of the most starred and utilized Markdown references on GitHub. Curator Insight emphasizes its extreme offline utility. Live Grounding validates its legacy status as the primary standard for formatting across..."
-        },
-        {
-          "title": "github.com/Ileriayo/markdown-badges: Markdown Badges",
-          "url": "https://github.com/Ileriayo/markdown-badges",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": 17167,
-          "gh_license": "MIT",
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "A massive curated catalog of dynamic, consistent, and beautiful SVG shields and badges for GitHub repositories. It supports a wide array of languages, frameworks, cloud providers, and developer tools. Live grounding..."
-        },
-        {
-          "title": "docs.traefik.io",
-          "url": "https://doc.traefik.io/traefik",
-          "year": "2026",
-          "stars": 0,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[COMMUNITY-TOOL]"
-          ],
-          "summary": "The production documentation portal of Traefik Proxy, itself a prime real-world showcase of dynamic MkDocs engineering. Details configuration of ingress routing, TLS terminations, and middleware inside Kubernetes. In..."
-        },
-        {
-          "title": "FastAPI 🌟",
-          "url": "https://fastapi.tiangolo.com",
-          "year": "2026",
-          "stars": 0,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[COMMUNITY-TOOL]"
-          ],
-          "summary": "Official technical specifications for FastAPI, Python's leading ASGI-compliant framework for building low-latency endpoints. Evaluates native async execution loops, automated Pydantic schema validation, and..."
-        },
-        {
-          "title": "gitbook.com",
-          "url": "https://www.gitbook.com",
-          "year": "2026",
-          "stars": 0,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[COMMUNITY-TOOL]"
-          ],
-          "summary": "The main portal for GitBook, a cloud SaaS platform designed for high-performance team knowledge bases and collaborative API hubs. Bridges the gap between git-based developers and non-technical document writers with..."
-        }
-      ]
-    },
-    {
-      "slug": "monitoring",
-      "title": "Monitoring",
-      "long_title": "Monitoring and Performance. Prometheus, Grafana, APMs and more",
-      "dimension": "Architectural Foundations",
-      "url": "https://nubenetes.com/monitoring/",
-      "v1_url": "https://nubenetes.com/v1/monitoring/",
-      "api_url": "https://nubenetes.com/api/categories/monitoring.json",
-      "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/monitoring.md",
-      "resource_count": 185,
-      "fresh_2025_2026_count": 32,
-      "freshness": "active",
-      "top_tags": [
-        "[COMMUNITY-TOOL]",
-        "[DE FACTO STANDARD]",
-        "[LEGACY]",
-        "[GUIDE]",
-        "[ENTERPRISE-STABLE]",
-        "[EBPF]",
-        "[EMERGING]",
-        "[LLM]"
-      ],
-      "top_resources": [
-        {
-          "title": "louislam/uptime-kuma",
-          "url": "https://github.com/louislam/uptime-kuma",
-          "year": "2021",
-          "stars": 5,
-          "gh_stars": 93286,
-          "gh_license": "MIT",
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "A highly popular self-hosted synthetic monitoring tool written in Node.js. It features multi-protocol ping, HTTP/TCP checks, certificate monitoring, integration with multi-channel alert providers, and highly..."
-        },
-        {
-          "title": "Netdata",
-          "url": "https://github.com/netdata/netdata",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": 79146,
-          "gh_license": "GPL-3.0",
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "An ultra-high-performance, zero-configuration system monitoring agent boasting over 79k stars on GitHub. Netdata provides real-time, per-second metrics directly from physical hosts, virtual machines, and container..."
-        },
-        {
-          "title": "Huginn",
-          "url": "https://github.com/huginn/huginn",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": 50249,
-          "gh_license": "MIT",
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "A highly versatile open-source system designed for orchestrating automated web-scraping, webhook handling, and event-driven tasks. In 2026, Huginn serves as a vital tool for engineers seeking a self-hosted,..."
-        },
-        {
-          "title": "PM2",
-          "url": "https://github.com/Unitech/pm2",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": 43210,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "An industry-standard production process manager for Node.js workloads. Despite the rise of Kubernetes-native process management, PM2 remains the preferred daemon for bare-metal Node.js apps, VM-based services, and..."
-        },
-        {
-          "title": "Awesome Sysadmin",
-          "url": "https://github.com/awesome-foss/awesome-sysadmin",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": 34277,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "An exhaustive curation of open-source sysadmin resources, listing production-ready system monitors, configuration management tools, security suites, and virtualization frameworks used globally by SREs."
-        }
-      ]
-    },
-    {
       "slug": "other-awesome-lists",
       "title": "Other Awesome Lists",
       "long_title": "Awesome Lists",
@@ -3086,97 +2370,6 @@
             "[DE FACTO STANDARD]"
           ],
           "summary": "The definitive prep suite for engineering roles, focusing on algorithms, practical system design topologies, behavioral matrices, and resume optimizations. Provides actionable code structures and design templates..."
-        }
-      ]
-    },
-    {
-      "slug": "prometheus",
-      "title": "Prometheus",
-      "long_title": "Prometheus",
-      "dimension": "Architectural Foundations",
-      "url": "https://nubenetes.com/prometheus/",
-      "v1_url": "https://nubenetes.com/v1/prometheus/",
-      "api_url": "https://nubenetes.com/api/categories/prometheus.json",
-      "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/prometheus.md",
-      "resource_count": 140,
-      "fresh_2025_2026_count": 40,
-      "freshness": "active",
-      "top_tags": [
-        "[COMMUNITY-TOOL]",
-        "[DE FACTO STANDARD]",
-        "[LEGACY]",
-        "[EMERGING]",
-        "[ENTERPRISE-STABLE]",
-        "[CASE STUDY]",
-        "[GPU]",
-        "[GUIDE]"
-      ],
-      "top_resources": [
-        {
-          "title": "github.com/prometheus/prometheus",
-          "url": "https://github.com/prometheus/prometheus",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": 66763,
-          "gh_license": "Apache-2.0",
-          "cncf_status": "graduated",
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "Source codebase for Prometheus, the benchmark cloud-native telemetry engine. Employs active scraping mechanics over HTTP alongside a custom-built local TSDB to deliver sub-second querying speeds and powerful alerting..."
-        },
-        {
-          "title": "maven.apache.org",
-          "url": "https://maven.apache.org",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "The official documentation gateway to Apache Maven, the foundational software project management and comprehension tool. Standardizes Java project build lifecycles through declarative Project Object Model (POM) XML..."
-        },
-        {
-          "title": "OpenTelemetry Collector",
-          "url": "https://github.com/open-telemetry/opentelemetry-collector",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": 7132,
-          "gh_license": "Apache-2.0",
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "A high-performance processing engine capable of receiving, parsing, filtering, and routing traces, metrics, and logs across vendor-agnostic infrastructure. Serves as the central data pipeline component in modern..."
-        },
-        {
-          "title": "blog.devops.dev: How to Monitor your Application using Prometheus 🌟",
-          "url": "https://blog.devops.dev/deploying-and-monitoring-an-application-using-prometheus-on-kubernetes-cluster-483773f789f?gi=a9a7640cade4",
-          "year": "2023",
-          "stars": 5,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]"
-          ],
-          "summary": "A comprehensive guide on establishing application observability pipelines via Prometheus operators on Kubernetes. It covers scrape interval tuning, pod annotation strategies, and alert rule configuration. The article..."
-        },
-        {
-          "title": "blog.devops.dev: Monitoring a Spring Boot application in Kubernetes with Prometheus 🌟",
-          "url": "https://blog.devops.dev/monitoring-a-spring-boot-application-in-kubernetes-with-prometheus-a2d4ec7f9922?gi=0c35e998b679",
-          "year": "2023",
-          "stars": 5,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]",
-            "[MICROSERVICES]"
-          ],
-          "summary": "An implementation reference for scraping Micrometer metrics exposed by Spring Boot applications deployed inside Kubernetes clusters using Prometheus. It demonstrates Custom Resource configurations and ServiceMonitor..."
         }
       ]
     },
@@ -3357,6 +2550,97 @@
       ]
     },
     {
+      "slug": "devops-tools",
+      "title": "DevOps Tools",
+      "long_title": "DevOps Tools aka Toolchain",
+      "dimension": "Platform & Site Reliability",
+      "url": "https://nubenetes.com/devops-tools/",
+      "v1_url": "https://nubenetes.com/v1/devops-tools/",
+      "api_url": "https://nubenetes.com/api/categories/devops-tools.json",
+      "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/devops-tools.md",
+      "resource_count": 37,
+      "fresh_2025_2026_count": 22,
+      "freshness": "active",
+      "top_tags": [
+        "[COMMUNITY-TOOL]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[EMERGING]",
+        "[GUIDE]",
+        "[LEGACY]",
+        "[DRP-RESILIENCE]",
+        "[GPU]"
+      ],
+      "top_resources": [
+        {
+          "title": "Awesome Sysadmin",
+          "url": "https://github.com/awesome-foss/awesome-sysadmin",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": 34277,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "An exhaustive curation of open-source sysadmin resources, listing production-ready system monitors, configuration management tools, security suites, and virtualization frameworks used globally by SREs."
+        },
+        {
+          "title": "Claude Code Templates",
+          "url": "https://github.com/davila7/claude-code-templates",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": 33028,
+          "gh_license": "MIT",
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "Claude Code Templates is an extensive community library containing structured system designs, context guidelines, and prompt schemas optimized for Anthropic's Claude Code and CLI. It helps teams configure..."
+        },
+        {
+          "title": "ASDF 🌟",
+          "url": "https://asdf-vm.com",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "An extensible CLI runtime version manager that unifies environment configurations (Node.js, Ruby, Python, Elixir, Go, and more) under a single .tool-versions file. Successfully eliminates environment drift across..."
+        },
+        {
+          "title": "Devtron",
+          "url": "https://github.com/devtron-labs/devtron",
+          "year": "2025",
+          "stars": 5,
+          "gh_stars": 5631,
+          "gh_license": "Apache-2.0",
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "A comprehensive, open-source AppOps platform for Kubernetes designed to consolidate CI/CD pipelines, GitOps, observability, and cost optimization. Provides self-service deployment interfaces, security checks, and..."
+        },
+        {
+          "title": "Azure DevOps MCP Server",
+          "url": "https://github.com/microsoft/azure-devops-mcp",
+          "year": "2025",
+          "stars": 5,
+          "gh_stars": 2081,
+          "gh_license": "MIT",
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]",
+            "[MCP]"
+          ],
+          "summary": "An official Microsoft MCP server repository enabling AI Agents (like Claude or GitHub Copilot) to interact seamlessly with Azure DevOps. Allows agents to manage work items, query repositories, and orchestrate..."
+        }
+      ]
+    },
+    {
       "slug": "devops",
       "title": "DevOps",
       "long_title": "DevOps",
@@ -3443,6 +2727,183 @@
             "[LEGACY]"
           ],
           "summary": "This architectural overview examines the comprehensive DevOps landscape within traditional on-premises enterprise data centers, spanning legacy virtualization, bare-metal orchestration, and tooling chains. It..."
+        }
+      ]
+    },
+    {
+      "slug": "grafana",
+      "title": "Grafana",
+      "long_title": "Grafana",
+      "dimension": "Platform & Site Reliability",
+      "url": "https://nubenetes.com/grafana/",
+      "v1_url": "https://nubenetes.com/v1/grafana/",
+      "api_url": "https://nubenetes.com/api/categories/grafana.json",
+      "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/grafana.md",
+      "resource_count": 48,
+      "fresh_2025_2026_count": 8,
+      "freshness": "active",
+      "top_tags": [
+        "[COMMUNITY-TOOL]",
+        "[DE FACTO STANDARD]",
+        "[GUIDE]",
+        "[LEGACY]",
+        "[HYPERVISOR]"
+      ],
+      "top_resources": [
+        {
+          "title": "Grafana Loki",
+          "url": "https://grafana.com/oss/loki",
+          "year": "2024",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "Grafana Loki is a highly available, multi-tenant log aggregation engine designed to index metadata labels instead of log contents. Minimizes overhead and simplifies Kubernetes-native log parsing."
+        },
+        {
+          "title": "Grafana Faro 🌟",
+          "url": "https://grafana.com/oss/faro",
+          "year": "2023",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "Introduction to Grafana Faro, an open-source web SDK designed for Frontend Application Observability. Collects real-time core web vitals, user logs, console errors, and session metrics."
+        },
+        {
+          "title": "github.com/grafana/mimir",
+          "url": "https://github.com/grafana/mimir",
+          "year": "2022",
+          "stars": 5,
+          "gh_stars": 5270,
+          "gh_license": "AGPL-3.0",
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "Grafana Mimir is a highly scalable, multi-tenant database for long-term Prometheus metrics storage. Engineered to easily process billions of active series with fast query performance and operational isolation."
+        },
+        {
+          "title": "github.com/dotdc/grafana-dashboards-kubernetes 🌟",
+          "url": "https://github.com/dotdc/grafana-dashboards-kubernetes",
+          "year": "2024",
+          "stars": 5,
+          "gh_stars": 3830,
+          "gh_license": "Apache-2.0",
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "Production-grade, community-approved Kubernetes dashboards. Delivers deep, clean observability of APIServer, node memory, CPU scheduling, storage, and pod ingress configurations."
+        },
+        {
+          "title": "Percona Grafana dashboards for MySQL and MongoDB monitoring using Prometheus 🌟",
+          "url": "https://github.com/percona/grafana-dashboards",
+          "year": "2023",
+          "stars": 5,
+          "gh_stars": 2902,
+          "gh_license": "AGPL-3.0",
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "Enterprise-grade dashboards by Percona designed for MySQL, PostgreSQL, and MongoDB monitoring. Delivers deep, low-level metrics on query throughput, memory pool utilization, and thread contention."
+        }
+      ]
+    },
+    {
+      "slug": "monitoring",
+      "title": "Monitoring",
+      "long_title": "Monitoring and Performance. Prometheus, Grafana, APMs and more",
+      "dimension": "Platform & Site Reliability",
+      "url": "https://nubenetes.com/monitoring/",
+      "v1_url": "https://nubenetes.com/v1/monitoring/",
+      "api_url": "https://nubenetes.com/api/categories/monitoring.json",
+      "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/monitoring.md",
+      "resource_count": 185,
+      "fresh_2025_2026_count": 32,
+      "freshness": "active",
+      "top_tags": [
+        "[COMMUNITY-TOOL]",
+        "[DE FACTO STANDARD]",
+        "[LEGACY]",
+        "[GUIDE]",
+        "[ENTERPRISE-STABLE]",
+        "[EBPF]",
+        "[EMERGING]",
+        "[LLM]"
+      ],
+      "top_resources": [
+        {
+          "title": "louislam/uptime-kuma",
+          "url": "https://github.com/louislam/uptime-kuma",
+          "year": "2021",
+          "stars": 5,
+          "gh_stars": 93286,
+          "gh_license": "MIT",
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "A highly popular self-hosted synthetic monitoring tool written in Node.js. It features multi-protocol ping, HTTP/TCP checks, certificate monitoring, integration with multi-channel alert providers, and highly..."
+        },
+        {
+          "title": "Netdata",
+          "url": "https://github.com/netdata/netdata",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": 79146,
+          "gh_license": "GPL-3.0",
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "An ultra-high-performance, zero-configuration system monitoring agent boasting over 79k stars on GitHub. Netdata provides real-time, per-second metrics directly from physical hosts, virtual machines, and container..."
+        },
+        {
+          "title": "Huginn",
+          "url": "https://github.com/huginn/huginn",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": 50249,
+          "gh_license": "MIT",
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "A highly versatile open-source system designed for orchestrating automated web-scraping, webhook handling, and event-driven tasks. In 2026, Huginn serves as a vital tool for engineers seeking a self-hosted,..."
+        },
+        {
+          "title": "PM2",
+          "url": "https://github.com/Unitech/pm2",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": 43210,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "An industry-standard production process manager for Node.js workloads. Despite the rise of Kubernetes-native process management, PM2 remains the preferred daemon for bare-metal Node.js apps, VM-based services, and..."
+        },
+        {
+          "title": "Awesome Sysadmin",
+          "url": "https://github.com/awesome-foss/awesome-sysadmin",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": 34277,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "An exhaustive curation of open-source sysadmin resources, listing production-ready system monitors, configuration management tools, security suites, and virtualization frameworks used globally by SREs."
         }
       ]
     },
@@ -3707,6 +3168,97 @@
             "[COMMUNITY-TOOL]"
           ],
           "summary": "An efficiency shortcut (`gist.new`) that directs users to GitHub's Gist creation environment. Allows developers to rapidly save, share, and audit isolated code configurations, terminal scripts, or stack traces..."
+        }
+      ]
+    },
+    {
+      "slug": "prometheus",
+      "title": "Prometheus",
+      "long_title": "Prometheus",
+      "dimension": "Platform & Site Reliability",
+      "url": "https://nubenetes.com/prometheus/",
+      "v1_url": "https://nubenetes.com/v1/prometheus/",
+      "api_url": "https://nubenetes.com/api/categories/prometheus.json",
+      "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/prometheus.md",
+      "resource_count": 140,
+      "fresh_2025_2026_count": 40,
+      "freshness": "active",
+      "top_tags": [
+        "[COMMUNITY-TOOL]",
+        "[DE FACTO STANDARD]",
+        "[LEGACY]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[CASE STUDY]",
+        "[GPU]",
+        "[GUIDE]"
+      ],
+      "top_resources": [
+        {
+          "title": "github.com/prometheus/prometheus",
+          "url": "https://github.com/prometheus/prometheus",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": 66763,
+          "gh_license": "Apache-2.0",
+          "cncf_status": "graduated",
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "Source codebase for Prometheus, the benchmark cloud-native telemetry engine. Employs active scraping mechanics over HTTP alongside a custom-built local TSDB to deliver sub-second querying speeds and powerful alerting..."
+        },
+        {
+          "title": "maven.apache.org",
+          "url": "https://maven.apache.org",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "The official documentation gateway to Apache Maven, the foundational software project management and comprehension tool. Standardizes Java project build lifecycles through declarative Project Object Model (POM) XML..."
+        },
+        {
+          "title": "OpenTelemetry Collector",
+          "url": "https://github.com/open-telemetry/opentelemetry-collector",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": 7132,
+          "gh_license": "Apache-2.0",
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "A high-performance processing engine capable of receiving, parsing, filtering, and routing traces, metrics, and logs across vendor-agnostic infrastructure. Serves as the central data pipeline component in modern..."
+        },
+        {
+          "title": "blog.devops.dev: How to Monitor your Application using Prometheus 🌟",
+          "url": "https://blog.devops.dev/deploying-and-monitoring-an-application-using-prometheus-on-kubernetes-cluster-483773f789f?gi=a9a7640cade4",
+          "year": "2023",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "A comprehensive guide on establishing application observability pipelines via Prometheus operators on Kubernetes. It covers scrape interval tuning, pod annotation strategies, and alert rule configuration. The article..."
+        },
+        {
+          "title": "blog.devops.dev: Monitoring a Spring Boot application in Kubernetes with Prometheus 🌟",
+          "url": "https://blog.devops.dev/monitoring-a-spring-boot-application-in-kubernetes-with-prometheus-a2d4ec7f9922?gi=0c35e998b679",
+          "year": "2023",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]",
+            "[MICROSERVICES]"
+          ],
+          "summary": "An implementation reference for scraping Micrometer metrics exposed by Spring Boot applications deployed inside Kubernetes clusters using Prometheus. It demonstrates Custom Resource configurations and ServiceMonitor..."
         }
       ]
     },
@@ -6059,6 +5611,95 @@
             "[TERRAFORM]"
           ],
           "summary": "Microsofts unified initiative consolidating official, Microsoft-maintained Bicep and Terraform modules built to Well-Architected Framework (WAF) and Cloud Adoption Framework (CAF) standards. Provides standardized..."
+        }
+      ]
+    },
+    {
+      "slug": "cloud-asset-inventory",
+      "title": "Cloud Asset Inventory",
+      "long_title": "Cloud Asset Inventory",
+      "dimension": "Cloud Providers (Hyperscalers)",
+      "url": "https://nubenetes.com/cloud-asset-inventory/",
+      "v1_url": "https://nubenetes.com/v1/cloud-asset-inventory/",
+      "api_url": "https://nubenetes.com/api/categories/cloud-asset-inventory.json",
+      "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/cloud-asset-inventory.md",
+      "resource_count": 11,
+      "fresh_2025_2026_count": 6,
+      "freshness": "active",
+      "top_tags": [
+        "[COMMUNITY-TOOL]",
+        "[DE FACTO STANDARD]",
+        "[DRP-RESILIENCE]",
+        "[EMERGING]",
+        "[GUIDE]",
+        "[LEGACY]"
+      ],
+      "top_resources": [
+        {
+          "title": "Ceph: A Distributed Object, Block, and File Storage Platform",
+          "url": "https://github.com/ceph/ceph",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": 16707,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "An enterprise-grade, highly scalable distributed storage ecosystem providing object, block, and file system storage on a single unified cluster. Widely adopted as the primary storage layer backing cloud platforms and..."
+        },
+        {
+          "title": "github.com/microsoft/ARI: Azure Resource Inventory 🌟🌟🌟",
+          "url": "https://github.com/microsoft/ARI",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": 1749,
+          "gh_license": "MIT",
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "High-value MIT-licensed PowerShell 7.0+ engine from Microsoft (1,749 stars) for read-only, zero-agent discovery across Azure Tenants, Management Groups, Subscriptions, and Resource Groups. Generates multi-tab..."
+        },
+        {
+          "title": "cloudquery.io: Cloud Query: The open-source cloud asset inventory powered by SQL",
+          "url": "https://www.cloudquery.io",
+          "year": "2026",
+          "stars": 0,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[COMMUNITY-TOOL]"
+          ],
+          "summary": "An open-source high-performance security and asset discovery tool that parses cloud configuration APIs into standard SQL databases. Enables infrastructure teams to perform complex auditing, compliance mapping, and..."
+        },
+        {
+          "title": "steampipe",
+          "url": "https://steampipe.io",
+          "year": "2026",
+          "stars": 0,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[COMMUNITY-TOOL]"
+          ],
+          "summary": "An extensible open-source command-line framework that translates APIs and cloud inventories into virtual SQL tables. Enables DevOps engineers to construct real-time dashboards and audit configuration profiles on..."
+        },
+        {
+          "title": "Subscription Vending Implementation Guidance",
+          "url": "https://learn.microsoft.com/en-us/azure/architecture/landing-zones/subscription-vending",
+          "year": "2025",
+          "stars": 0,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[COMMUNITY-TOOL]",
+            "[DRP-RESILIENCE]"
+          ],
+          "summary": "Automated governance framework detailing Azure Subscription Vending models. Outlines how to programmatically create subscription structures incorporating secure routing, virtual network configurations, policies, and..."
         }
       ]
     },
@@ -9345,6 +8986,94 @@
       ]
     },
     {
+      "slug": "helm",
+      "title": "Helm",
+      "long_title": "Helm Kubernetes Tool",
+      "dimension": "The Container Stack",
+      "url": "https://nubenetes.com/helm/",
+      "v1_url": "https://nubenetes.com/v1/helm/",
+      "api_url": "https://nubenetes.com/api/categories/helm.json",
+      "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/helm.md",
+      "resource_count": 99,
+      "fresh_2025_2026_count": 27,
+      "freshness": "active",
+      "top_tags": [
+        "[COMMUNITY-TOOL]",
+        "[LEGACY]",
+        "[DE FACTO STANDARD]",
+        "[EMERGING]",
+        "[ENTERPRISE-STABLE]",
+        "[GUIDE]"
+      ],
+      "top_resources": [
+        {
+          "title": "Helm",
+          "url": "https://github.com/helm/helm",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": 30385,
+          "gh_license": "Apache-2.0",
+          "cncf_status": "graduated",
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "Official Go implementation of the Helm client, acting as the package manager for Kubernetes. Helm manages complex application definitions through charts, providing repeatable deployments, in-place upgrades, and..."
+        },
+        {
+          "title": "Artifact Hub 🌟",
+          "url": "https://artifacthub.io",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "The authoritative, CNCF-hosted decentralized web hub designed for discovering, installing, and monitoring cloud-native packages. It aggregates active Helm charts, Kubernetes operators, Tekton tasks, and OCI artifacts..."
+        },
+        {
+          "title": "kubeapps.dev 🌟",
+          "url": "https://kubeapps.dev",
+          "year": "2025",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "A web-based control plane for deploying and managing packaged cloud-native applications on Kubernetes. Provides visual tooling to interact with Helm charts, Operators, and Carvel packages with integrated RBAC and..."
+        },
+        {
+          "title": "blog.devops.dev: Stop cloning helm charts! Enough! 🌟",
+          "url": "https://blog.devops.dev/stop-cloning-helm-charts-enough-b40fb5d67ac7?gi=c2cad1327eb5",
+          "year": "2023",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "This article critiques the anti-pattern of cloning and modifying third-party Helm charts, advocating instead for proper dependency management and umbrella chart patterns. It demonstrates how to leverage chart..."
+        },
+        {
+          "title": "itnext.io: Reference Other Values in Helm Chart Values File",
+          "url": "https://itnext.io/reference-other-values-in-helm-chart-values-file-19d44d9276c7?gi=3ff4d2dab194",
+          "year": "2023",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "This technical note addresses the challenge of referencing other values within Helm chart `values.yaml` files, a known limitation of standard Helm templating engines. It outlines workaround patterns utilizing helper..."
+        }
+      ]
+    },
+    {
       "slug": "kubectl-commands",
       "title": "kubectl Commands",
       "long_title": "Kubectl commands",
@@ -10444,6 +10173,96 @@
       ]
     },
     {
+      "slug": "kubernetes-tools",
+      "title": "Kubernetes Tools",
+      "long_title": "Kubernetes Plugins, Tools, Extensions and Projects",
+      "dimension": "The Container Stack",
+      "url": "https://nubenetes.com/kubernetes-tools/",
+      "v1_url": "https://nubenetes.com/v1/kubernetes-tools/",
+      "api_url": "https://nubenetes.com/api/categories/kubernetes-tools.json",
+      "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-tools.md",
+      "resource_count": 650,
+      "fresh_2025_2026_count": 344,
+      "freshness": "active",
+      "top_tags": [
+        "[COMMUNITY-TOOL]",
+        "[DE FACTO STANDARD]",
+        "[LEGACY]",
+        "[ENTERPRISE-STABLE]",
+        "[EMERGING]",
+        "[GUIDE]",
+        "[DRP-RESILIENCE]",
+        "[EBPF]"
+      ],
+      "top_resources": [
+        {
+          "title": "github.com/portainer/portainer",
+          "url": "https://github.com/portainer/portainer",
+          "year": "2017",
+          "stars": 5,
+          "gh_stars": 38714,
+          "gh_license": "Zlib",
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "Portainer is a container management application that simplifies configuration and monitoring of multi-engine container environments, including Kubernetes. Featuring an intuitive web interface, it lowers the..."
+        },
+        {
+          "title": "K9s - Kubernetes CLI To Manage Your Clusters In Style!",
+          "url": "https://github.com/derailed/k9s",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": 34901,
+          "gh_license": "Apache-2.0",
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "K9s is a widely adopted terminal UI that provides live metrics, log streams, and interactive Shell access inside Kubernetes workloads. It transforms long debugging processes into rapid, keyboard-driven navigation,..."
+        },
+        {
+          "title": "Authelia 🌟",
+          "url": "https://github.com/authelia/authelia",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": 28049,
+          "gh_license": "Apache-2.0",
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "Authelia is an open-source authentication and authorization server providing single sign-on (SSO) for applications behind reverse proxies. It supports multi-factor authentication (MFA), dynamic security policies, and..."
+        },
+        {
+          "title": "Floci - An AWS Local Emulator Alternative",
+          "url": "https://github.com/floci-io/floci",
+          "year": "2024",
+          "stars": 5,
+          "gh_stars": 27472,
+          "gh_license": "MIT",
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "An active and highly performant local alternative to localstack. Emulates AWS cloud service behavior locally using specialized lightweight container footprints."
+        },
+        {
+          "title": "SigNoz: Open source Application Performance Monitoring (APM) & Observability' tool 🌟",
+          "url": "https://github.com/SigNoz/signoz",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": 27334,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "A massive open-source APM and observability platform natively integrated with OpenTelemetry. Tracks telemetry, trace spans, metrics, and application logs in a unified, high-performance UI backed by ClickHouse. Widely..."
+        }
+      ]
+    },
+    {
       "slug": "kubernetes-troubleshooting",
       "title": "Kubernetes Troubleshooting",
       "long_title": "Kubernetes Troubleshooting",
@@ -10532,6 +10351,100 @@
             "[DE FACTO STANDARD]"
           ],
           "summary": "An exhaustive community-driven reference PDF that serves as a diagnostic field manual for complex Kubernetes cluster issues. It covers everything from low-level CNI networking issues to control plane degradation and..."
+        }
+      ]
+    },
+    {
+      "slug": "kubernetes-tutorials",
+      "title": "Kubernetes Tutorials",
+      "long_title": "Kubernetes Tutorials",
+      "dimension": "The Container Stack",
+      "url": "https://nubenetes.com/kubernetes-tutorials/",
+      "v1_url": "https://nubenetes.com/v1/kubernetes-tutorials/",
+      "api_url": "https://nubenetes.com/api/categories/kubernetes-tutorials.json",
+      "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-tutorials.md",
+      "resource_count": 49,
+      "fresh_2025_2026_count": 21,
+      "freshness": "active",
+      "top_tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]",
+        "[DE FACTO STANDARD]",
+        "[ENTERPRISE-STABLE]",
+        "[DRP-RESILIENCE]",
+        "[EBPF]",
+        "[EMERGING]",
+        "[HYPERVISOR]"
+      ],
+      "top_resources": [
+        {
+          "title": "100 Days Of Kubernetes: 100daysofkubernetes.io",
+          "url": "https://100daysofkubernetes.io",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]",
+            "[GUIDE]"
+          ],
+          "summary": "A highly progressive community learning roadmap tracing advanced modern platform architectures. Chronicles continuous topics ranging from standard containers to advanced Envoy proxying, service meshes, and GitOps..."
+        },
+        {
+          "title": "devopscube.com: How to Learn Kubernetes (Complete Roadmap) 🌟🌟🌟",
+          "url": "https://devopscube.com/learn-kubernetes-complete-roadmap",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]",
+            "[GUIDE]"
+          ],
+          "summary": "An exhaustive, highly detailed learning path outlining the essential cloud-native concepts, tooling, and architectures. Serves as a primary reference for designing comprehensive platform engineering training regimens."
+        },
+        {
+          "title": "kubernetes.io: Kubernetes Tutorials",
+          "url": "https://kubernetes.io/docs/tutorials",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "The definitive, authoritative reference portal for Kubernetes concepts. Integrates fundamental conceptual walk-throughs with direct command-line execution, showing how to create Services, scale Deployments, and..."
+        },
+        {
+          "title": "youtube playlist: Tech World with Nana - Complete Kubernetes Tutorial for Beginners 🌟🌟🌟",
+          "url": "https://www.youtube.com/playlist?list=PLy7NrYWoggjziYQIDorlXjTvvwweTYoNC",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]",
+            "[GUIDE]"
+          ],
+          "summary": "A highly granular masterclass detailing Helm templates, complex StatefulSets, dynamic storage provisioning, and ingress configuration. Highly recommended for platform engineers tasked with standardizing real-world..."
+        },
+        {
+          "title": "youtube playlist: Tech World with Nana - Docker and Kubernetes Tutorial for Beginners 🌟🌟",
+          "url": "https://www.youtube.com/playlist?list=PLy7NrYWoggjwPggqtFsI_zMAwvG0SqYCb",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]",
+            "[GUIDE]"
+          ],
+          "summary": "An industry-defining video guide pairing OCI engine theory with localized container orchestration operations. Illustrates packaging programs, managing dependencies, configuring networks, and running resilient..."
         }
       ]
     },
@@ -14271,6 +14184,93 @@
             "[DE FACTO STANDARD]"
           ],
           "summary": "The primary landing portal for Gradle, a high-performance, open-source build automation system. Live Grounding confirms Gradle's position as a dominant enterprise build engine, optimizing multi-project build caching,..."
+        }
+      ]
+    },
+    {
+      "slug": "mkdocs",
+      "title": "MkDocs",
+      "long_title": "MkDocs, Mardkown and GitHub Pages",
+      "dimension": "Developer Ecosystem",
+      "url": "https://nubenetes.com/mkdocs/",
+      "v1_url": "https://nubenetes.com/v1/mkdocs/",
+      "api_url": "https://nubenetes.com/api/categories/mkdocs.json",
+      "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/mkdocs.md",
+      "resource_count": 26,
+      "fresh_2025_2026_count": 12,
+      "freshness": "active",
+      "top_tags": [
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]",
+        "[DRP-RESILIENCE]",
+        "[DE FACTO STANDARD]",
+        "[LEGACY]"
+      ],
+      "top_resources": [
+        {
+          "title": "Markdown Cheat Sheet 4",
+          "url": "https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": 60214,
+          "gh_license": "MIT",
+          "cncf_status": null,
+          "tags": [
+            "[LEGACY]"
+          ],
+          "summary": "One of the most starred and utilized Markdown references on GitHub. Curator Insight emphasizes its extreme offline utility. Live Grounding validates its legacy status as the primary standard for formatting across..."
+        },
+        {
+          "title": "github.com/Ileriayo/markdown-badges: Markdown Badges",
+          "url": "https://github.com/Ileriayo/markdown-badges",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": 17167,
+          "gh_license": "MIT",
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]"
+          ],
+          "summary": "A massive curated catalog of dynamic, consistent, and beautiful SVG shields and badges for GitHub repositories. It supports a wide array of languages, frameworks, cloud providers, and developer tools. Live grounding..."
+        },
+        {
+          "title": "docs.traefik.io",
+          "url": "https://doc.traefik.io/traefik",
+          "year": "2026",
+          "stars": 0,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[COMMUNITY-TOOL]"
+          ],
+          "summary": "The production documentation portal of Traefik Proxy, itself a prime real-world showcase of dynamic MkDocs engineering. Details configuration of ingress routing, TLS terminations, and middleware inside Kubernetes. In..."
+        },
+        {
+          "title": "FastAPI 🌟",
+          "url": "https://fastapi.tiangolo.com",
+          "year": "2026",
+          "stars": 0,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[COMMUNITY-TOOL]"
+          ],
+          "summary": "Official technical specifications for FastAPI, Python's leading ASGI-compliant framework for building low-latency endpoints. Evaluates native async execution loops, automated Pydantic schema validation, and..."
+        },
+        {
+          "title": "gitbook.com",
+          "url": "https://www.gitbook.com",
+          "year": "2026",
+          "stars": 0,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[COMMUNITY-TOOL]"
+          ],
+          "summary": "The main portal for GitBook, a cloud SaaS platform designed for high-performance team knowledge bases and collaborative API hubs. Bridges the gap between git-based developers and non-technical document writers with..."
         }
       ]
     },

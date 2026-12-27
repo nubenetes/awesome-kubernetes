@@ -2,7 +2,7 @@
 type: curation-hub
 okf_version: "0.3"
 name: "AWS Tools and Scripts"
-dimension: "Architectural Foundations"
+dimension: "Cloud Providers (Hyperscalers)"
 resource_count: 45
 fresh_2025_2026_count: 21
 trust: verified
@@ -13,7 +13,7 @@ description: "Top AWS Tools & Scripts resources for 2026, AI-ranked: Metabadger,
 # AWS Tools and Scripts
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Architectural Foundations</span><span class="v2-intel-chip"><strong>45</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>21</strong> Fresh (2025–2026)</span><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 45 Links ↓</a><a class="v2-intel-v1" href="/v1/aws-tools-scripts/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Cloud Providers (Hyperscalers)</span><span class="v2-intel-chip"><strong>45</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>21</strong> Fresh (2025–2026)</span><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 45 Links ↓</a><a class="v2-intel-v1" href="/v1/aws-tools-scripts/">📚 V1 Archive ↗</a></div>
 </div>
 
 
@@ -138,11 +138,9 @@ description: "Top AWS Tools & Scripts resources for 2026, AI-ranked: Metabadger,
 ## Artificial Intelligence
 
   - **(2026)** [Amazon CodeWhisperer](https://aws.amazon.com/q/developer) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Amazon Q Developer (formerly CodeWhisperer) is AWS's flagship generative AI-assisted programming agent. It generates real-time, context-aware code suggestions while performing security scanning and structural code upgrades. Live grounding demonstrates its evolution into a highly secure, enterprise-compliant workspace tool with advanced reference tracking mechanisms.
-## Cloud Providers hyperscalers
+## AWS
 
-### AWS
-
-#### AWS CLI And AWS SDK
+### AWS CLI And AWS SDK
 
   - [AWS CLI Command Reference](https://docs.aws.amazon.com/cli/latest/reference) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for AWS CLI Command Reference covering AWS CLI and AWS SDK in AWS (docs.aws.amazon.com).
   - [aws.plainenglish.io: Lessons Learned From Switching to AWS SDK v3](https://aws.plainenglish.io/lessons-learned-from-switching-to-aws-sdk-v3-6babe1530a59) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for aws.plainenglish.io: Lessons Learned From Switching to AWS SDK v3 covering AWS CLI and AWS SDK in AWS (aws.plainenglish.io).
@@ -155,7 +153,7 @@ description: "Top AWS Tools & Scripts resources for 2026, AI-ranked: Metabadger,
   - **(2024)** [AWS Samples (Boilerplates)](https://nubenetes.com/demos/#aws-samples-boilerplates)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A consolidated hub of official and community AWS deployment samples. Houses structured patterns and CloudFormation/Terraform codebases to fast-track prototype development in compliance with AWS architecture standards.
 
 ---
-💡 **Explore Related:** [Introduction](./introduction.md) | [FAQ](./faq.md) | [Kubernetes](./kubernetes.md)
+💡 **Explore Related:** [AWS](./aws.md) | [Azure](./azure.md) | [Google Cloud Platform (GCP)](./GoogleCloudPlatform.md)
 
 🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI](./ai.md)
 

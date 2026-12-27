@@ -970,6 +970,274 @@ console.log(JSON.stringify(result));
         self.assertTrue(res3["shortCls"])
         self.assertIn("youtube-nocookie.com/embed/MO4MDktKsXI", res3["src"])
 
+    def test_sovereign_eu_dora_precision_and_toolbar_a11y(self):
+        cat_html = """
+        <h1>DevOps Resources</h1>
+        <h2>Delivery and Culture</h2>
+        <ul>
+          <li><a href="https://dora.dev/capabilities/generative-organizational-culture/">DORA Generative Culture</a> — Google DORA metrics and Four Keys research.</li>
+          <li><a href="https://example.eu/dora-compliance">EU DORA Compliance Guide</a> — Digital Operational Resilience Act and ENS Alto controls.</li>
+          <li><a href="https://example.com/graduated-program">Bootcamp Graduated Cohort</a> — Engineering team graduated from internal training.</li>
+        </ul>
+        """
+        res = self._run_node_harness(
+            """
+            const { doc, content } = createEnv(
+              "https://nubenetes.com/devops/",
+              """ + json.dumps(cat_html) + """
+            );
+            const pillToolbar = content.querySelector(".v2-tag-pills");
+            const roleAttr = pillToolbar ? pillToolbar.getAttribute("role") : "";
+            const fgAttr = pillToolbar ? pillToolbar.getAttribute("focusgroup") : "";
+
+            // Open More Filters drawer and toggle Sovereign EU.
+            const moreBtn = content.querySelector(".v2-more-btn");
+            if (moreBtn) moreBtn.click();
+            const sovPill = content.querySelector('.v2-pill[data-filter="SOVEREIGN-EU"]');
+            const cncfPill = content.querySelector('.v2-pill[data-filter="CNCF"]');
+            let sovVisible = [];
+            if (sovPill) {
+              sovPill.click();
+              sovVisible = content.querySelectorAll("li")
+                .filter(li => !li.classList.contains("v2-filtered-hidden"))
+                .map(li => li.querySelector("a").textContent);
+              sovPill.click();
+            }
+
+            // Verify Escape clears search input.
+            const input = content.querySelector("#v2-search-input");
+            input.value = "dora";
+            input.dispatchEvent({ type: "input", target: input });
+            const clearBeforeEsc = content.querySelector(".v2-search-clear").hidden;
+            input.dispatchEvent({ type: "keydown", key: "Escape", target: input });
+            const valAfterEsc = input.value;
+
+            // Verify roving tabindex ArrowRight on .v2-tag-pills.
+            const barBtns = Array.from(pillToolbar.querySelectorAll("button"));
+            barBtns[0].focus();
+            pillToolbar.dispatchEvent({ type: "keydown", key: "ArrowRight", target: barBtns[0] });
+            const activeAfterRight = doc.activeElement === barBtns[1];
+
+            return {
+              roleAttr,
+              fgAttr,
+              hasCncfPill: Boolean(cncfPill),
+              sovVisible,
+              clearBeforeEsc,
+              valAfterEsc,
+              activeAfterRight,
+            };
+            """
+        )
+        self.assertEqual(res["roleAttr"], "toolbar")
+        self.assertEqual(res["fgAttr"], "toolbar wrap")
+        self.assertFalse(res["hasCncfPill"])
+        self.assertEqual(res["sovVisible"], ["EU DORA Compliance Guide"])
+        self.assertFalse(res["clearBeforeEsc"])
+        self.assertEqual(res["valAfterEsc"], "")
+        self.assertTrue(res["activeAfterRight"])
+
+    def test_topic_map_digest_tags_and_video_hub_v2_filters(self):
+        # 1. /topic-map/ instant filter across heatmap tiles + directory cards
+        tm_html = """
+        <h1>Topic Map</h1>
+        <div class="nb-tm-controls">
+          <input type="search" id="nb-tm-search" />
+          <button type="button" id="nb-tm-clear" hidden>&times;</button>
+          <span id="nb-tm-visible">0</span>
+          <span id="nb-tm-total">0</span>
+          <button type="button" id="nb-tm-reset" hidden>Reset</button>
+          <div class="nb-tm-pills" role="toolbar" focusgroup="toolbar wrap">
+            <button type="button" class="v2-pill active" data-tm-dim="all" aria-pressed="true"><span class="v2-pill-label">All</span><span class="v2-pill-count">0</span></button>
+            <button type="button" class="v2-pill" data-tm-dim="AI" aria-pressed="false"><span class="v2-pill-label">AI</span><span class="v2-pill-count">0</span></button>
+            <button type="button" class="v2-pill" data-tm-dim="Cloud" aria-pressed="false"><span class="v2-pill-label">Cloud</span><span class="v2-pill-count">0</span></button>
+          </div>
+        </div>
+        <div id="nb-tm-empty" hidden><button type="button" id="nb-tm-empty-reset">Reset</button></div>
+        <h2>Resource Density Heatmap</h2>
+        <div class="topic-heatmap">
+          <div class="topic-heatmap__row" data-dim="AI"><a class="topic-heatcell" href="/ai-rag-okf/" data-dim="AI">RAG &amp; OKF</a></div>
+          <div class="topic-heatmap__row" data-dim="Cloud"><a class="topic-heatcell" href="/aws-databases/" data-dim="Cloud">AWS Databases</a></div>
+        </div>
+        <h2>Full Category Directory</h2>
+        <div class="topic-map-grid">
+          <section class="topic-map-dim" data-dim="AI"><h2>AI</h2><ul><li><a href="./ai-rag-okf.md">RAG &amp; OKF</a></li></ul></section>
+          <section class="topic-map-dim" data-dim="Cloud"><h2>Cloud</h2><ul><li><a href="./aws-databases.md">AWS Databases</a></li></ul></section>
+        </div>
+        """
+        tm_res = self._run_node_harness(
+            """
+            const { content, history } = createEnv(
+              "https://nubenetes.com/topic-map/",
+              """ + json.dumps(tm_html) + """
+            );
+            const total = content.querySelector("#nb-tm-total").textContent;
+            content.querySelector('[data-tm-dim="Cloud"]').click();
+            const visCloud = content.querySelector("#nb-tm-visible").textContent;
+            const aiRowHidden = content.querySelector('.topic-heatmap__row[data-dim="AI"]').classList.contains("v2-filtered-hidden");
+            const aiSecHidden = content.querySelector('.topic-map-dim[data-dim="AI"]').classList.contains("v2-filtered-hidden");
+            const urlDim = history.lastUrl;
+            const input = content.querySelector("#nb-tm-search");
+            input.value = "nomatchxyz";
+            input.dispatchEvent({ type: "input", target: input });
+            const emptyShown = !content.querySelector("#nb-tm-empty").hidden;
+            content.querySelector("#nb-tm-empty-reset").click();
+            const visAfterReset = content.querySelector("#nb-tm-visible").textContent;
+            return { total, visCloud, aiRowHidden, aiSecHidden, urlDim, emptyShown, visAfterReset };
+            """
+        )
+        self.assertEqual(tm_res["total"], "2")
+        self.assertEqual(tm_res["visCloud"], "1")
+        self.assertTrue(tm_res["aiRowHidden"])
+        self.assertTrue(tm_res["aiSecHidden"])
+        self.assertIn("dim=Cloud", tm_res["urlDim"])
+        self.assertTrue(tm_res["emptyShown"])
+        self.assertEqual(tm_res["visAfterReset"], "2")
+
+        # 2. /tech-digest/ search + impact filter + empty H2 hiding
+        digest_html = """
+        <h1>Nubenetes Tech &amp; Cloud Intelligence Digest</h1>
+        <div class="nb-digest-controls">
+          <input type="search" id="nb-digest-search" />
+          <button type="button" id="nb-digest-clear" hidden>&times;</button>
+          <span id="nb-digest-visible">0</span>
+          <span id="nb-digest-total">0</span>
+          <button type="button" id="nb-digest-reset" hidden>Reset</button>
+          <div class="nb-digest-pills" role="toolbar" focusgroup="toolbar wrap">
+            <button type="button" class="v2-pill active" data-digest-impact="all" aria-pressed="true"><span class="v2-pill-count">0</span></button>
+            <button type="button" class="v2-pill" data-digest-impact="critical" aria-pressed="false"><span class="v2-pill-count">0</span></button>
+            <button type="button" class="v2-pill" data-digest-impact="high" aria-pressed="false"><span class="v2-pill-count">0</span></button>
+            <button type="button" class="v2-pill" data-digest-impact="medium" aria-pressed="false"><span class="v2-pill-count">0</span></button>
+          </div>
+        </div>
+        <div id="nb-digest-empty" hidden><button type="button" id="nb-digest-empty-reset">Reset</button></div>
+        <h2 id="h2-k8s">Kubernetes</h2>
+        <table>
+          <tr><th>Date</th><th>Resource</th><th>Impact</th><th>Why</th></tr>
+          <tr><td>2026-12-01</td><td>Kamaji</td><td>🔴 critical</td><td>Control planes as pods</td></tr>
+        </table>
+        <h2 id="h2-net">Networking</h2>
+        <table>
+          <tr><th>Date</th><th>Resource</th><th>Impact</th><th>Why</th></tr>
+          <tr><td>2026-11-01</td><td>Traefik</td><td>🟡 high</td><td>Edge routing</td></tr>
+        </table>
+        """
+        dg_res = self._run_node_harness(
+            """
+            const { content, history } = createEnv(
+              "https://nubenetes.com/tech-digest/",
+              """ + json.dumps(digest_html) + """
+            );
+            const total = content.querySelector("#nb-digest-total").textContent;
+            content.querySelector('[data-digest-impact="critical"]').click();
+            const visCrit = content.querySelector("#nb-digest-visible").textContent;
+            const netH2Hidden = content.querySelector("#h2-net").classList.contains("v2-filtered-hidden");
+            const critCount = content.querySelector('[data-digest-impact="critical"] .v2-pill-count').textContent;
+            return { total, visCrit, netH2Hidden, critCount, url: history.lastUrl };
+            """
+        )
+        self.assertEqual(dg_res["total"], "2")
+        self.assertEqual(dg_res["visCrit"], "1")
+        self.assertTrue(dg_res["netH2Hidden"])
+        self.assertEqual(dg_res["critCount"], "1")
+        self.assertIn("impact=critical", dg_res["url"])
+
+        # 3. /tags/ search + kind filter + TOC hiding + auto-open <details>
+        tags_html = """
+        <h1>Technical Tags Index</h1>
+        <div class="nb-tags-controls">
+          <input type="search" id="nb-tags-search" />
+          <button type="button" id="nb-tags-clear" hidden>&times;</button>
+          <span id="nb-tags-visible">0</span>
+          <span id="nb-tags-total">0</span>
+          <button type="button" id="nb-tags-reset" hidden>Reset</button>
+          <div class="nb-tags-pills" role="toolbar" focusgroup="toolbar wrap">
+            <button type="button" class="v2-pill active" data-tag-filter="all" aria-pressed="true"><span class="v2-pill-count">0</span></button>
+            <button type="button" class="v2-pill" data-tag-filter="maturity" aria-pressed="false"><span class="v2-pill-count">0</span></button>
+            <button type="button" class="v2-pill" data-tag-filter="domain" aria-pressed="false"><span class="v2-pill-count">0</span></button>
+            <button type="button" class="v2-pill" data-tag-filter="language" aria-pressed="false"><span class="v2-pill-count">0</span></button>
+          </div>
+        </div>
+        <div id="nb-tags-empty" hidden><button type="button" id="nb-tags-empty-reset">Reset</button></div>
+        <h2>Label Heatmap</h2>
+        <div class="v2-tag-heatmap">
+          <a class="v2-heat-tag" href="#ebpf" data-tag-kind="domain" data-tag-slug="ebpf">EBPF<span class="v2-heat-n">84</span></a>
+          <a class="v2-heat-tag" href="#spanish-content" data-tag-kind="language" data-tag-slug="spanish-content">Spanish<span class="v2-heat-n">20</span></a>
+        </div>
+        <h2 id="toc-h2">Table of Contents</h2>
+        <div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="ebpf" data-tag-name="ebpf"><h2>EBPF</h2><details><summary>Open</summary><ul><li>Item</li></ul></details></div>
+        <div class="v2-tag-section" data-tag-kind="language" data-tag-slug="spanish-content" data-tag-name="spanish content"><h2>Spanish</h2><details><summary>Open</summary><ul><li>Item</li></ul></details></div>
+        """
+        tg_res = self._run_node_harness(
+            """
+            const { content, history } = createEnv(
+              "https://nubenetes.com/tags/",
+              """ + json.dumps(tags_html) + """
+            );
+            const input = content.querySelector("#nb-tags-search");
+            input.value = "ebpf";
+            input.dispatchEvent({ type: "input", target: input });
+            const vis = content.querySelector("#nb-tags-visible").textContent;
+            const tocHidden = content.querySelector("#toc-h2").classList.contains("v2-filtered-hidden");
+            const ebpfOpen = content.querySelector('.v2-tag-section[data-tag-slug="ebpf"] details').open;
+            const spHidden = content.querySelector('.v2-tag-section[data-tag-slug="spanish-content"]').classList.contains("v2-filtered-hidden");
+            return { vis, tocHidden, ebpfOpen, spHidden, url: history.lastUrl };
+            """
+        )
+        self.assertEqual(tg_res["vis"], "1")
+        self.assertTrue(tg_res["tocHidden"])
+        self.assertTrue(tg_res["ebpfOpen"])
+        self.assertTrue(tg_res["spHidden"])
+        self.assertIn("q=ebpf", tg_res["url"])
+
+        # 4. /videos/ v2: per-pill counts + parent H2 hiding + URL persistence
+        vid_v2_html = """
+        <h1>Agentic Video Hub</h1>
+        <div class="nb-vidhub-controls">
+          <input type="search" id="nb-vidhub-search" />
+          <button type="button" id="nb-vidhub-clear" hidden>&times;</button>
+          <span id="nb-vidhub-visible">0</span>
+          <span id="nb-vidhub-total">0</span>
+          <button type="button" id="nb-vidhub-reset" hidden>Reset</button>
+          <div class="nb-vidhub-pill-row" role="toolbar" focusgroup="toolbar wrap">
+            <button type="button" class="nb-vidhub-pill active" data-vh-filter="all" aria-pressed="true"><span class="v2-pill-count">0</span></button>
+            <button type="button" class="nb-vidhub-pill" data-vh-filter="vendor" aria-pressed="false"><span class="v2-pill-count">0</span></button>
+            <button type="button" class="nb-vidhub-pill" data-vh-filter="nubenetes" aria-pressed="false"><span class="v2-pill-count">0</span></button>
+          </div>
+        </div>
+        <div id="nb-vidhub-empty" hidden><button type="button" id="nb-vidhub-empty-reset">Reset</button></div>
+        <h2 id="h2-vendor">Official Cloud Vendor Video Courses and Learning Playlists</h2>
+        <div class="admonition info" id="admo-vendor">Info</div>
+        <table>
+          <tr><th>Provider</th><th>Playlist</th></tr>
+          <tr><td>Microsoft Learn</td><td><a href="https://www.youtube.com/playlist?list=PLfdgU1_-HAx8">AKS Course</a></td></tr>
+        </table>
+        <h2 id="h2-nb">Official Nubenetes NotebookLM Video Playlists</h2>
+        <h3>AI Agents</h3>
+        <table>
+          <tr><th>Dimension</th><th>Playlist</th></tr>
+          <tr><td>Azure SRE</td><td><a href="https://www.youtube.com/playlist?list=PLRghby2v9o6Q">SRE Agent</a></td></tr>
+        </table>
+        """
+        v2_res = self._run_node_harness(
+            """
+            const { content, history } = createEnv(
+              "https://nubenetes.com/videos/",
+              """ + json.dumps(vid_v2_html) + """
+            );
+            const vendorCnt = content.querySelector('.nb-vidhub-pill[data-vh-filter="vendor"] .v2-pill-count').textContent;
+            content.querySelector('.nb-vidhub-pill[data-vh-filter="nubenetes"]').click();
+            const vendorH2Hidden = content.querySelector("#h2-vendor").classList.contains("v2-filtered-hidden");
+            const vendorAdmoHidden = content.querySelector("#admo-vendor").classList.contains("v2-filtered-hidden");
+            const url = history.lastUrl;
+            return { vendorCnt, vendorH2Hidden, vendorAdmoHidden, url };
+            """
+        )
+        self.assertEqual(v2_res["vendorCnt"], "1")
+        self.assertTrue(v2_res["vendorH2Hidden"])
+        self.assertTrue(v2_res["vendorAdmoHidden"])
+        self.assertIn("filter=nubenetes", v2_res["url"])
+
     def test_css_and_js_compatibility_guards(self):
         css = ELITE_CSS.read_text(encoding="utf-8")
         for token in (
@@ -985,6 +1253,10 @@ console.log(JSON.stringify(result));
             "dialog.nb-yt-theatre:modal",
             ".v2-inline-watch",
             ".nb-vidhub-controls",
+            ".nb-tm-controls",
+            ".nb-digest-controls",
+            ".nb-tags-controls",
+            ".nb-hub-empty",
             ".video-lazy-playlist-bg",
             "overscroll-behavior: contain",
             "@media (pointer: coarse)",
@@ -1001,6 +1273,9 @@ console.log(JSON.stringify(result));
             "ensureBlueprintLightbox",
             "ensureVideoTheatreModal",
             "initVideoHubCatalogFilter",
+            "initTopicMapFilter",
+            "initDigestFilter",
+            "initTagsIndexFilter",
             ".v2-resources-start",
             "focusgroup=\"toolbar wrap\"",
         ):

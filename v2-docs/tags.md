@@ -12,163 +12,182 @@ search:
 !!! info "Normalized Tag Index (>= 3 resources per technical domain)"
     Fragmented aliases are normalized into canonical domains and singleton tags are archived in the [**V1 Historical Archive**](/v1/) to keep this index fast and crisp.
 
+<div class="nb-tags-controls" markdown="0">
+  <div class="nb-hub-controls__top">
+    <div class="v2-search-wrapper">
+      <label for="nb-tags-search" class="visually-hidden">Filter technical tags</label>
+      <input type="search" id="nb-tags-search" class="v2-search-input" placeholder="Filter 147 technical tags (e.g. ebpf, mcp, rag, sovereign, gpu, spanish)..." autocomplete="off" />
+      <kbd class="v2-shortcut-hint" aria-hidden="true">/</kbd>
+      <button type="button" id="nb-tags-clear" class="v2-search-clear" hidden aria-label="Clear search">&times;</button>
+    </div>
+    <span class="nb-hub-status" role="status" aria-live="polite">Showing <strong id="nb-tags-visible">147</strong> of <strong id="nb-tags-total">147</strong> tags</span>
+    <button type="button" id="nb-tags-reset" class="v2-reset-btn" hidden>Reset</button>
+  </div>
+  <div class="nb-tags-pills" role="toolbar" focusgroup="toolbar wrap" aria-label="Filter tags by taxonomy group">
+    <button type="button" class="v2-pill active" data-tag-filter="all" aria-pressed="true"><span class="v2-pill-label">All Tags</span><span class="v2-pill-count">147</span></button>
+    <button type="button" class="v2-pill" data-tag-filter="maturity" aria-pressed="false"><span class="v2-pill-label">Maturity &amp; Quality</span><span class="v2-pill-count">8</span></button>
+    <button type="button" class="v2-pill" data-tag-filter="domain" aria-pressed="false"><span class="v2-pill-label">Technical Domains</span><span class="v2-pill-count">138</span></button>
+    <button type="button" class="v2-pill" data-tag-filter="language" aria-pressed="false"><span class="v2-pill-label">Languages</span><span class="v2-pill-count">1</span></button>
+  </div>
+</div>
+
+<div id="nb-tags-empty" class="nb-hub-empty" hidden markdown="0">
+  <p>No tags match the active search or taxonomy filter.</p>
+  <button type="button" id="nb-tags-empty-reset" class="v2-reset-btn">Reset filters</button>
+</div>
+
 ## Label Heatmap
 
 Bigger, warmer labels cover more resources. Click any label to jump to its section below.
 
 <div class="v2-tag-heatmap">
-<a class="v2-heat-tag v2-heat-3" href="#ai" title="59 resources">AI<span class="v2-heat-n">59</span></a>
-<a class="v2-heat-tag v2-heat-3" href="#ai-agents" title="103 resources">Ai-Agents<span class="v2-heat-n">103</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#ai-driven-defense" title="3 resources">Ai-Driven-Defense<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#ai-factory" title="6 resources">Ai-Factory<span class="v2-heat-n">6</span></a>
-<a class="v2-heat-tag v2-heat-2" href="#ai-infrastructure" title="7 resources">Ai-Infrastructure<span class="v2-heat-n">7</span></a>
-<a class="v2-heat-tag v2-heat-2" href="#ai-platform" title="10 resources">Ai-Platform<span class="v2-heat-n">10</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#ai-safety" title="6 resources">Ai-Safety<span class="v2-heat-n">6</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#ai-security" title="3 resources">Ai-Security<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#aiops" title="4 resources">Aiops<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#analytics" title="3 resources">Analytics<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#api" title="4 resources">API<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-2" href="#architecture" title="9 resources">Architecture<span class="v2-heat-n">9</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#asr" title="4 resources">Asr<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-2" href="#automation" title="11 resources">Automation<span class="v2-heat-n">11</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#autoscaling" title="4 resources">Autoscaling<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#aws" title="6 resources">AWS<span class="v2-heat-n">6</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#aws-trainium" title="4 resources">Aws-Trainium<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-2" href="#azure" title="27 resources">Azure<span class="v2-heat-n">27</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#benchmark" title="5 resources">Benchmark<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#benchmarking" title="4 resources">Benchmarking<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-4" href="#case-study" title="181 resources">Case Study<span class="v2-heat-n">181</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#case-study-2" title="4 resources">Case-Study<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#ci-cd" title="6 resources">Ci-Cd<span class="v2-heat-n">6</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#cicd" title="5 resources">Cicd<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-3" href="#cloud-ai" title="101 resources">CLOUD-AI<span class="v2-heat-n">101</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#code-generation" title="3 resources">Code-Generation<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-6" href="#community-tool" title="8224 resources">Community-Tool<span class="v2-heat-n">8224</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#compliance" title="3 resources">Compliance<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#computer-use" title="3 resources">Computer-Use<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#computer-vision" title="5 resources">Computer-Vision<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#cost-optimization" title="4 resources">Cost-Optimization<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-2" href="#cuda" title="12 resources">Cuda<span class="v2-heat-n">12</span></a>
-<a class="v2-heat-tag v2-heat-2" href="#data" title="21 resources">Data<span class="v2-heat-n">21</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#data-center" title="4 resources">Data-Center<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#data-engineering" title="6 resources">Data-Engineering<span class="v2-heat-n">6</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#data-platform" title="5 resources">Data-Platform<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#databricks" title="3 resources">Databricks<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-5" href="#de-facto-standard" title="1351 resources">De Facto Standard<span class="v2-heat-n">1351</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#devsecops" title="5 resources">Devsecops<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#digital-twin" title="5 resources">Digital-Twin<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#distributed-training" title="3 resources">Distributed-Training<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-2" href="#documentation" title="28 resources">Documentation<span class="v2-heat-n">28</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#dra" title="3 resources">Dra<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-4" href="#drp-resilience" title="269 resources">DRP-RESILIENCE<span class="v2-heat-n">269</span></a>
-<a class="v2-heat-tag v2-heat-3" href="#ebpf" title="84 resources">EBPF<span class="v2-heat-n">84</span></a>
-<a class="v2-heat-tag v2-heat-2" href="#edge-ai" title="9 resources">Edge-Ai<span class="v2-heat-n">9</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#edge-computing" title="5 resources">Edge-Computing<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#embeddings" title="4 resources">Embeddings<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-5" href="#emerging" title="969 resources">Emerging<span class="v2-heat-n">969</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#enterprise-ai" title="4 resources">Enterprise-Ai<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-5" href="#enterprise-stable" title="1401 resources">Enterprise-Stable<span class="v2-heat-n">1401</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#etcd" title="3 resources">Etcd<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-2" href="#evaluation" title="10 resources">Evaluation<span class="v2-heat-n">10</span></a>
-<a class="v2-heat-tag v2-heat-2" href="#fde" title="11 resources">FDE<span class="v2-heat-n">11</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#fine-tuning" title="5 resources">Fine-Tuning<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-2" href="#finops" title="13 resources">Finops<span class="v2-heat-n">13</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#foundation-models" title="5 resources">Foundation-Models<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#french-content" title="3 resources">French<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#git" title="4 resources">Git<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#github-actions" title="3 resources">Github-Actions<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#gitops" title="3 resources">GITOPS<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#governance" title="4 resources">Governance<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-2" href="#gpt-6" title="7 resources">Gpt-6<span class="v2-heat-n">7</span></a>
-<a class="v2-heat-tag v2-heat-4" href="#gpu" title="414 resources">GPU<span class="v2-heat-n">414</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#gpu-acceleration" title="4 resources">Gpu-Acceleration<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#gpu-optimization" title="3 resources">Gpu-Optimization<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#gpu-orchestration" title="3 resources">Gpu-Orchestration<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-5" href="#guide" title="1262 resources">Guide<span class="v2-heat-n">1262</span></a>
-<a class="v2-heat-tag v2-heat-2" href="#hardware" title="9 resources">Hardware<span class="v2-heat-n">9</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#hardware-acceleration" title="6 resources">Hardware-Acceleration<span class="v2-heat-n">6</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#harness" title="6 resources">Harness<span class="v2-heat-n">6</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#headlamp" title="4 resources">Headlamp<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#healthcare" title="3 resources">Healthcare<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#hpc" title="4 resources">Hpc<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-3" href="#hypervisor" title="106 resources">HYPERVISOR<span class="v2-heat-n">106</span></a>
-<a class="v2-heat-tag v2-heat-3" href="#iac" title="55 resources">IAC<span class="v2-heat-n">55</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#inference-optimization" title="3 resources">Inference-Optimization<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#infrastructure" title="4 resources">Infrastructure<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#knowledge-graph" title="5 resources">Knowledge-Graph<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-3" href="#kubernetes" title="37 resources">Kubernetes<span class="v2-heat-n">37</span></a>
-<a class="v2-heat-tag v2-heat-3" href="#lakehouse" title="52 resources">Lakehouse<span class="v2-heat-n">52</span></a>
-<a class="v2-heat-tag v2-heat-4" href="#legacy" title="678 resources">Legacy<span class="v2-heat-n">678</span></a>
-<a class="v2-heat-tag v2-heat-4" href="#llm" title="300 resources">LLM<span class="v2-heat-n">300</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#llm-ops" title="3 resources">Llm-Ops<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#llmops" title="6 resources">Llmops<span class="v2-heat-n">6</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#lora" title="3 resources">Lora<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#machine-learning" title="4 resources">Machine-Learning<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-4" href="#mcp" title="325 resources">MCP<span class="v2-heat-n">325</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#memory" title="6 resources">Memory<span class="v2-heat-n">6</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#memory-management" title="4 resources">Memory-Management<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#metrics" title="3 resources">Metrics<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#microservices" title="6 resources">Microservices<span class="v2-heat-n">6</span></a>
-<a class="v2-heat-tag v2-heat-3" href="#mlops" title="102 resources">MLOPS<span class="v2-heat-n">102</span></a>
-<a class="v2-heat-tag v2-heat-2" href="#moe" title="12 resources">Moe<span class="v2-heat-n">12</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#multi-cloud" title="3 resources">Multi-Cloud<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-2" href="#multimodal" title="11 resources">Multimodal<span class="v2-heat-n">11</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#nemotron" title="3 resources">Nemotron<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-3" href="#neocloud" title="110 resources">Neocloud<span class="v2-heat-n">110</span></a>
-<a class="v2-heat-tag v2-heat-2" href="#networking" title="14 resources">Networking<span class="v2-heat-n">14</span></a>
-<a class="v2-heat-tag v2-heat-2" href="#observability" title="10 resources">Observability<span class="v2-heat-n">10</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#ocr" title="3 resources">Ocr<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-2" href="#okf" title="8 resources">OKF<span class="v2-heat-n">8</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#open-science" title="3 resources">Open-Science<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#open-source" title="5 resources">Open-Source<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#open-weights" title="5 resources">Open-Weights<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#openusd" title="3 resources">Openusd<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#optimization" title="5 resources">Optimization<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#orchestration" title="3 resources">Orchestration<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-2" href="#performance" title="8 resources">Performance<span class="v2-heat-n">8</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#performance-optimization" title="5 resources">Performance-Optimization<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#platform-engineering" title="4 resources">Platform-Engineering<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#profiling" title="4 resources">Profiling<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#python" title="5 resources">Python<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-2" href="#pytorch" title="7 resources">Pytorch<span class="v2-heat-n">7</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#quantization" title="3 resources">Quantization<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-3" href="#rag" title="51 resources">RAG<span class="v2-heat-n">51</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#recommendation-systems" title="3 resources">Recommendation-Systems<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#reinforcement-learning" title="4 resources">Reinforcement-Learning<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#release" title="3 resources">Release<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#research" title="4 resources">Research<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#resource-management" title="5 resources">Resource-Management<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#retail" title="3 resources">Retail<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-2" href="#robotics" title="13 resources">Robotics<span class="v2-heat-n">13</span></a>
-<a class="v2-heat-tag v2-heat-2" href="#rust" title="7 resources">Rust<span class="v2-heat-n">7</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#scheduling" title="5 resources">Scheduling<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-3" href="#security" title="36 resources">Security<span class="v2-heat-n">36</span></a>
-<a class="v2-heat-tag v2-heat-2" href="#serverless" title="9 resources">Serverless<span class="v2-heat-n">9</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#service-mesh" title="3 resources">Service-Mesh<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-2" href="#simulation" title="9 resources">Simulation<span class="v2-heat-n">9</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#skills" title="6 resources">Skills<span class="v2-heat-n">6</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#slm" title="3 resources">Slm<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-4" href="#sovereign-eu" title="205 resources">SOVEREIGN-EU<span class="v2-heat-n">205</span></a>
-<a class="v2-heat-tag v2-heat-4" href="#spanish-content" title="214 resources">Spanish<span class="v2-heat-n">214</span></a>
-<a class="v2-heat-tag v2-heat-2" href="#sre" title="11 resources">SRE<span class="v2-heat-n">11</span></a>
-<a class="v2-heat-tag v2-heat-2" href="#storage" title="9 resources">Storage<span class="v2-heat-n">9</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#supply-chain" title="3 resources">Supply-Chain<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-2" href="#tensorrt" title="9 resources">Tensorrt<span class="v2-heat-n">9</span></a>
-<a class="v2-heat-tag v2-heat-3" href="#terraform" title="41 resources">Terraform<span class="v2-heat-n">41</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#threat-intelligence" title="3 resources">Threat-Intelligence<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#tool-calling" title="6 resources">Tool-Calling<span class="v2-heat-n">6</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#tooling" title="4 resources">Tooling<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#tools" title="6 resources">Tools<span class="v2-heat-n">6</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#transformers" title="4 resources">Transformers<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#tts" title="3 resources">Tts<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#ui" title="4 resources">Ui<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-3" href="#virtualization" title="37 resources">Virtualization<span class="v2-heat-n">37</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#vlm" title="3 resources">Vlm<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#voice-ai" title="4 resources">Voice-Ai<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#vulnerability-management" title="3 resources">Vulnerability-Management<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#waf" title="4 resources">Waf<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#workflow-automation" title="4 resources">Workflow-Automation<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#zero-trust" title="3 resources">Zero-Trust<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-3" href="#ai" data-tag-kind="domain" data-tag-slug="ai" title="59 resources">AI<span class="v2-heat-n">59</span></a>
+<a class="v2-heat-tag v2-heat-3" href="#ai-agents" data-tag-kind="domain" data-tag-slug="ai-agents" title="103 resources">Ai-Agents<span class="v2-heat-n">103</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#ai-driven-defense" data-tag-kind="domain" data-tag-slug="ai-driven-defense" title="3 resources">Ai-Driven-Defense<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#ai-factory" data-tag-kind="domain" data-tag-slug="ai-factory" title="6 resources">Ai-Factory<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#ai-infrastructure" data-tag-kind="domain" data-tag-slug="ai-infrastructure" title="7 resources">Ai-Infrastructure<span class="v2-heat-n">7</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#ai-platform" data-tag-kind="domain" data-tag-slug="ai-platform" title="10 resources">Ai-Platform<span class="v2-heat-n">10</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#ai-safety" data-tag-kind="domain" data-tag-slug="ai-safety" title="6 resources">Ai-Safety<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#ai-security" data-tag-kind="domain" data-tag-slug="ai-security" title="3 resources">Ai-Security<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#aiops" data-tag-kind="domain" data-tag-slug="aiops" title="4 resources">Aiops<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#analytics" data-tag-kind="domain" data-tag-slug="analytics" title="3 resources">Analytics<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#api" data-tag-kind="domain" data-tag-slug="api" title="4 resources">API<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#architecture" data-tag-kind="domain" data-tag-slug="architecture" title="9 resources">Architecture<span class="v2-heat-n">9</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#asr" data-tag-kind="domain" data-tag-slug="asr" title="4 resources">Asr<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#automation" data-tag-kind="domain" data-tag-slug="automation" title="11 resources">Automation<span class="v2-heat-n">11</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#autoscaling" data-tag-kind="domain" data-tag-slug="autoscaling" title="4 resources">Autoscaling<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#aws" data-tag-kind="domain" data-tag-slug="aws" title="6 resources">AWS<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#aws-trainium" data-tag-kind="domain" data-tag-slug="aws-trainium" title="4 resources">Aws-Trainium<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#azure" data-tag-kind="domain" data-tag-slug="azure" title="27 resources">Azure<span class="v2-heat-n">27</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#benchmarking" data-tag-kind="domain" data-tag-slug="benchmarking" title="9 resources">Benchmarking<span class="v2-heat-n">9</span></a>
+<a class="v2-heat-tag v2-heat-4" href="#case-study" data-tag-kind="maturity" data-tag-slug="case-study" title="185 resources">Case Study<span class="v2-heat-n">185</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#ci-cd" data-tag-kind="domain" data-tag-slug="ci-cd" title="11 resources">Ci-Cd<span class="v2-heat-n">11</span></a>
+<a class="v2-heat-tag v2-heat-3" href="#cloud-ai" data-tag-kind="domain" data-tag-slug="cloud-ai" title="105 resources">CLOUD-AI<span class="v2-heat-n">105</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#code-generation" data-tag-kind="domain" data-tag-slug="code-generation" title="3 resources">Code-Generation<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-6" href="#community-tool" data-tag-kind="maturity" data-tag-slug="community-tool" title="8224 resources">Community-Tool<span class="v2-heat-n">8224</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#compliance" data-tag-kind="domain" data-tag-slug="compliance" title="3 resources">Compliance<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#computer-use" data-tag-kind="domain" data-tag-slug="computer-use" title="3 resources">Computer-Use<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#computer-vision" data-tag-kind="domain" data-tag-slug="computer-vision" title="5 resources">Computer-Vision<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#cuda" data-tag-kind="domain" data-tag-slug="cuda" title="12 resources">Cuda<span class="v2-heat-n">12</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#data" data-tag-kind="domain" data-tag-slug="data" title="21 resources">Data<span class="v2-heat-n">21</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#data-center" data-tag-kind="domain" data-tag-slug="data-center" title="4 resources">Data-Center<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#data-engineering" data-tag-kind="domain" data-tag-slug="data-engineering" title="6 resources">Data-Engineering<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#data-platform" data-tag-kind="domain" data-tag-slug="data-platform" title="5 resources">Data-Platform<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#databricks" data-tag-kind="domain" data-tag-slug="databricks" title="3 resources">Databricks<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-5" href="#de-facto-standard" data-tag-kind="maturity" data-tag-slug="de-facto-standard" title="1351 resources">De Facto Standard<span class="v2-heat-n">1351</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#devsecops" data-tag-kind="domain" data-tag-slug="devsecops" title="5 resources">Devsecops<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#digital-twin" data-tag-kind="domain" data-tag-slug="digital-twin" title="5 resources">Digital-Twin<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#distributed-training" data-tag-kind="domain" data-tag-slug="distributed-training" title="3 resources">Distributed-Training<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#documentation" data-tag-kind="domain" data-tag-slug="documentation" title="28 resources">Documentation<span class="v2-heat-n">28</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#dra" data-tag-kind="domain" data-tag-slug="dra" title="3 resources">Dra<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-4" href="#drp-resilience" data-tag-kind="domain" data-tag-slug="drp-resilience" title="269 resources">DRP-RESILIENCE<span class="v2-heat-n">269</span></a>
+<a class="v2-heat-tag v2-heat-3" href="#ebpf" data-tag-kind="domain" data-tag-slug="ebpf" title="84 resources">EBPF<span class="v2-heat-n">84</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#edge-ai" data-tag-kind="domain" data-tag-slug="edge-ai" title="9 resources">Edge-Ai<span class="v2-heat-n">9</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#edge-computing" data-tag-kind="domain" data-tag-slug="edge-computing" title="5 resources">Edge-Computing<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#embeddings" data-tag-kind="domain" data-tag-slug="embeddings" title="4 resources">Embeddings<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-5" href="#emerging" data-tag-kind="maturity" data-tag-slug="emerging" title="969 resources">Emerging<span class="v2-heat-n">969</span></a>
+<a class="v2-heat-tag v2-heat-5" href="#enterprise-stable" data-tag-kind="maturity" data-tag-slug="enterprise-stable" title="1401 resources">Enterprise-Stable<span class="v2-heat-n">1401</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#etcd" data-tag-kind="domain" data-tag-slug="etcd" title="3 resources">Etcd<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#evaluation" data-tag-kind="domain" data-tag-slug="evaluation" title="10 resources">Evaluation<span class="v2-heat-n">10</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#fde" data-tag-kind="domain" data-tag-slug="fde" title="11 resources">FDE<span class="v2-heat-n">11</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#fine-tuning" data-tag-kind="domain" data-tag-slug="fine-tuning" title="5 resources">Fine-Tuning<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#finops" data-tag-kind="domain" data-tag-slug="finops" title="16 resources">Finops<span class="v2-heat-n">16</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#foundation-models" data-tag-kind="domain" data-tag-slug="foundation-models" title="5 resources">Foundation-Models<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#french-content" data-tag-kind="language" data-tag-slug="french-content" title="3 resources">French<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#git" data-tag-kind="domain" data-tag-slug="git" title="4 resources">Git<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#github-actions" data-tag-kind="domain" data-tag-slug="github-actions" title="3 resources">Github-Actions<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#gitops" data-tag-kind="domain" data-tag-slug="gitops" title="3 resources">GITOPS<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#governance" data-tag-kind="domain" data-tag-slug="governance" title="4 resources">Governance<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#gpt-6" data-tag-kind="domain" data-tag-slug="gpt-6" title="7 resources">Gpt-6<span class="v2-heat-n">7</span></a>
+<a class="v2-heat-tag v2-heat-4" href="#gpu" data-tag-kind="domain" data-tag-slug="gpu" title="414 resources">GPU<span class="v2-heat-n">414</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#gpu-acceleration" data-tag-kind="domain" data-tag-slug="gpu-acceleration" title="4 resources">Gpu-Acceleration<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#gpu-optimization" data-tag-kind="domain" data-tag-slug="gpu-optimization" title="3 resources">Gpu-Optimization<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#gpu-orchestration" data-tag-kind="domain" data-tag-slug="gpu-orchestration" title="3 resources">Gpu-Orchestration<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-5" href="#guide" data-tag-kind="maturity" data-tag-slug="guide" title="1262 resources">Guide<span class="v2-heat-n">1262</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#hardware" data-tag-kind="domain" data-tag-slug="hardware" title="9 resources">Hardware<span class="v2-heat-n">9</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#hardware-acceleration" data-tag-kind="domain" data-tag-slug="hardware-acceleration" title="6 resources">Hardware-Acceleration<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#harness" data-tag-kind="domain" data-tag-slug="harness" title="6 resources">Harness<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#headlamp" data-tag-kind="domain" data-tag-slug="headlamp" title="4 resources">Headlamp<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#healthcare" data-tag-kind="domain" data-tag-slug="healthcare" title="3 resources">Healthcare<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#hpc" data-tag-kind="domain" data-tag-slug="hpc" title="4 resources">Hpc<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-3" href="#hypervisor" data-tag-kind="domain" data-tag-slug="hypervisor" title="106 resources">HYPERVISOR<span class="v2-heat-n">106</span></a>
+<a class="v2-heat-tag v2-heat-3" href="#iac" data-tag-kind="domain" data-tag-slug="iac" title="55 resources">IAC<span class="v2-heat-n">55</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#inference-optimization" data-tag-kind="domain" data-tag-slug="inference-optimization" title="3 resources">Inference-Optimization<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#infrastructure" data-tag-kind="domain" data-tag-slug="infrastructure" title="4 resources">Infrastructure<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#knowledge-graph" data-tag-kind="domain" data-tag-slug="knowledge-graph" title="5 resources">Knowledge-Graph<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-3" href="#kubernetes" data-tag-kind="domain" data-tag-slug="kubernetes" title="37 resources">Kubernetes<span class="v2-heat-n">37</span></a>
+<a class="v2-heat-tag v2-heat-3" href="#lakehouse" data-tag-kind="domain" data-tag-slug="lakehouse" title="52 resources">Lakehouse<span class="v2-heat-n">52</span></a>
+<a class="v2-heat-tag v2-heat-4" href="#legacy" data-tag-kind="maturity" data-tag-slug="legacy" title="678 resources">Legacy<span class="v2-heat-n">678</span></a>
+<a class="v2-heat-tag v2-heat-4" href="#llm" data-tag-kind="domain" data-tag-slug="llm" title="300 resources">LLM<span class="v2-heat-n">300</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#llm-ops" data-tag-kind="domain" data-tag-slug="llm-ops" title="3 resources">Llm-Ops<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#llmops" data-tag-kind="domain" data-tag-slug="llmops" title="6 resources">Llmops<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#lora" data-tag-kind="domain" data-tag-slug="lora" title="3 resources">Lora<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#machine-learning" data-tag-kind="domain" data-tag-slug="machine-learning" title="4 resources">Machine-Learning<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-4" href="#mcp" data-tag-kind="domain" data-tag-slug="mcp" title="325 resources">MCP<span class="v2-heat-n">325</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#memory" data-tag-kind="domain" data-tag-slug="memory" title="6 resources">Memory<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#memory-management" data-tag-kind="domain" data-tag-slug="memory-management" title="4 resources">Memory-Management<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#metrics" data-tag-kind="domain" data-tag-slug="metrics" title="3 resources">Metrics<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#microservices" data-tag-kind="domain" data-tag-slug="microservices" title="6 resources">Microservices<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-3" href="#mlops" data-tag-kind="domain" data-tag-slug="mlops" title="102 resources">MLOPS<span class="v2-heat-n">102</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#moe" data-tag-kind="domain" data-tag-slug="moe" title="12 resources">Moe<span class="v2-heat-n">12</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#multi-cloud" data-tag-kind="domain" data-tag-slug="multi-cloud" title="3 resources">Multi-Cloud<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#multimodal" data-tag-kind="domain" data-tag-slug="multimodal" title="11 resources">Multimodal<span class="v2-heat-n">11</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#nemotron" data-tag-kind="domain" data-tag-slug="nemotron" title="3 resources">Nemotron<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-3" href="#neocloud" data-tag-kind="domain" data-tag-slug="neocloud" title="110 resources">Neocloud<span class="v2-heat-n">110</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#networking" data-tag-kind="domain" data-tag-slug="networking" title="14 resources">Networking<span class="v2-heat-n">14</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#observability" data-tag-kind="domain" data-tag-slug="observability" title="10 resources">Observability<span class="v2-heat-n">10</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#ocr" data-tag-kind="domain" data-tag-slug="ocr" title="3 resources">Ocr<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#okf" data-tag-kind="domain" data-tag-slug="okf" title="8 resources">OKF<span class="v2-heat-n">8</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#open-science" data-tag-kind="domain" data-tag-slug="open-science" title="3 resources">Open-Science<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#open-source" data-tag-kind="domain" data-tag-slug="open-source" title="5 resources">Open-Source<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#open-weights" data-tag-kind="domain" data-tag-slug="open-weights" title="5 resources">Open-Weights<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#openusd" data-tag-kind="domain" data-tag-slug="openusd" title="3 resources">Openusd<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#optimization" data-tag-kind="domain" data-tag-slug="optimization" title="5 resources">Optimization<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#orchestration" data-tag-kind="domain" data-tag-slug="orchestration" title="3 resources">Orchestration<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#performance" data-tag-kind="domain" data-tag-slug="performance" title="8 resources">Performance<span class="v2-heat-n">8</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#performance-optimization" data-tag-kind="domain" data-tag-slug="performance-optimization" title="5 resources">Performance-Optimization<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#platform-engineering" data-tag-kind="domain" data-tag-slug="platform-engineering" title="4 resources">Platform-Engineering<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#profiling" data-tag-kind="domain" data-tag-slug="profiling" title="4 resources">Profiling<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#python" data-tag-kind="domain" data-tag-slug="python" title="5 resources">Python<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#pytorch" data-tag-kind="domain" data-tag-slug="pytorch" title="7 resources">Pytorch<span class="v2-heat-n">7</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#quantization" data-tag-kind="domain" data-tag-slug="quantization" title="3 resources">Quantization<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-3" href="#rag" data-tag-kind="domain" data-tag-slug="rag" title="51 resources">RAG<span class="v2-heat-n">51</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#recommendation-systems" data-tag-kind="domain" data-tag-slug="recommendation-systems" title="3 resources">Recommendation-Systems<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#reinforcement-learning" data-tag-kind="domain" data-tag-slug="reinforcement-learning" title="4 resources">Reinforcement-Learning<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#release" data-tag-kind="domain" data-tag-slug="release" title="3 resources">Release<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#research" data-tag-kind="domain" data-tag-slug="research" title="4 resources">Research<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#resource-management" data-tag-kind="domain" data-tag-slug="resource-management" title="5 resources">Resource-Management<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#retail" data-tag-kind="domain" data-tag-slug="retail" title="3 resources">Retail<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#robotics" data-tag-kind="domain" data-tag-slug="robotics" title="13 resources">Robotics<span class="v2-heat-n">13</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#rust" data-tag-kind="domain" data-tag-slug="rust" title="7 resources">Rust<span class="v2-heat-n">7</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#scheduling" data-tag-kind="domain" data-tag-slug="scheduling" title="5 resources">Scheduling<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-3" href="#security" data-tag-kind="domain" data-tag-slug="security" title="36 resources">Security<span class="v2-heat-n">36</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#serverless" data-tag-kind="domain" data-tag-slug="serverless" title="9 resources">Serverless<span class="v2-heat-n">9</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#service-mesh" data-tag-kind="domain" data-tag-slug="service-mesh" title="3 resources">Service-Mesh<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#simulation" data-tag-kind="domain" data-tag-slug="simulation" title="9 resources">Simulation<span class="v2-heat-n">9</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#skills" data-tag-kind="domain" data-tag-slug="skills" title="6 resources">Skills<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#slm" data-tag-kind="domain" data-tag-slug="slm" title="3 resources">Slm<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-4" href="#sovereign-eu" data-tag-kind="domain" data-tag-slug="sovereign-eu" title="205 resources">SOVEREIGN-EU<span class="v2-heat-n">205</span></a>
+<a class="v2-heat-tag v2-heat-4" href="#spanish-content" data-tag-kind="maturity" data-tag-slug="spanish-content" title="214 resources">Spanish<span class="v2-heat-n">214</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#sre" data-tag-kind="domain" data-tag-slug="sre" title="11 resources">SRE<span class="v2-heat-n">11</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#storage" data-tag-kind="domain" data-tag-slug="storage" title="9 resources">Storage<span class="v2-heat-n">9</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#supply-chain" data-tag-kind="domain" data-tag-slug="supply-chain" title="3 resources">Supply-Chain<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#tensorrt" data-tag-kind="domain" data-tag-slug="tensorrt" title="9 resources">Tensorrt<span class="v2-heat-n">9</span></a>
+<a class="v2-heat-tag v2-heat-3" href="#terraform" data-tag-kind="domain" data-tag-slug="terraform" title="41 resources">Terraform<span class="v2-heat-n">41</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#threat-intelligence" data-tag-kind="domain" data-tag-slug="threat-intelligence" title="3 resources">Threat-Intelligence<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#tool-calling" data-tag-kind="domain" data-tag-slug="tool-calling" title="6 resources">Tool-Calling<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#tooling" data-tag-kind="domain" data-tag-slug="tooling" title="4 resources">Tooling<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#tools" data-tag-kind="domain" data-tag-slug="tools" title="6 resources">Tools<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#transformers" data-tag-kind="domain" data-tag-slug="transformers" title="4 resources">Transformers<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#tts" data-tag-kind="domain" data-tag-slug="tts" title="3 resources">Tts<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#ui" data-tag-kind="domain" data-tag-slug="ui" title="4 resources">Ui<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-3" href="#virtualization" data-tag-kind="domain" data-tag-slug="virtualization" title="37 resources">Virtualization<span class="v2-heat-n">37</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#vlm" data-tag-kind="domain" data-tag-slug="vlm" title="3 resources">Vlm<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#voice-ai" data-tag-kind="domain" data-tag-slug="voice-ai" title="4 resources">Voice-Ai<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#vulnerability-management" data-tag-kind="domain" data-tag-slug="vulnerability-management" title="3 resources">Vulnerability-Management<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#waf" data-tag-kind="domain" data-tag-slug="waf" title="4 resources">Waf<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#workflow-automation" data-tag-kind="domain" data-tag-slug="workflow-automation" title="4 resources">Workflow-Automation<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#zero-trust" data-tag-kind="domain" data-tag-slug="zero-trust" title="3 resources">Zero-Trust<span class="v2-heat-n">3</span></a>
 </div>
 
 ## Table of Contents
@@ -179,14 +198,14 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 1. [Enterprise-Stable](#enterprise-stable) (1401 resources)
 1. [Emerging](#emerging) (969 resources)
 1. [Guide](#guide) (1262 resources)
-1. [Case Study](#case-study) (181 resources)
+1. [Case Study](#case-study) (185 resources)
 1. [Community-Tool](#community-tool) (8224 resources)
 1. [Legacy](#legacy) (678 resources)
 1. [Spanish Content](#spanish-content) (214 resources)
 
 ### Technical Domains
 
-[GPU](#gpu) (414) · [MCP](#mcp) (325) · [LLM](#llm) (300) · [DRP-RESILIENCE](#drp-resilience) (269) · [SOVEREIGN-EU](#sovereign-eu) (205) · [Neocloud](#neocloud) (110) · [HYPERVISOR](#hypervisor) (106) · [Ai-Agents](#ai-agents) (103) · [MLOPS](#mlops) (102) · [CLOUD-AI](#cloud-ai) (101) · [EBPF](#ebpf) (84) · [AI](#ai) (59) · [IAC](#iac) (55) · [Lakehouse](#lakehouse) (52) · [RAG](#rag) (51) · [Terraform](#terraform) (41) · [Kubernetes](#kubernetes) (37) · [Virtualization](#virtualization) (37) · [Security](#security) (36) · [Documentation](#documentation) (28) · [Azure](#azure) (27) · [Data](#data) (21) · [Networking](#networking) (14) · [Finops](#finops) (13) · [Robotics](#robotics) (13) · [Cuda](#cuda) (12) · [Moe](#moe) (12) · [Automation](#automation) (11) · [FDE](#fde) (11) · [Multimodal](#multimodal) (11) · [SRE](#sre) (11) · [Ai-Platform](#ai-platform) (10) · [Evaluation](#evaluation) (10) · [Observability](#observability) (10) · [Architecture](#architecture) (9) · [Edge-Ai](#edge-ai) (9) · [Hardware](#hardware) (9) · [Serverless](#serverless) (9) · [Simulation](#simulation) (9) · [Storage](#storage) (9) · [Tensorrt](#tensorrt) (9) · [OKF](#okf) (8) · [Performance](#performance) (8) · [Ai-Infrastructure](#ai-infrastructure) (7) · [Gpt-6](#gpt-6) (7) · [Pytorch](#pytorch) (7) · [Rust](#rust) (7) · [Ai-Factory](#ai-factory) (6) · [Ai-Safety](#ai-safety) (6) · [AWS](#aws) (6) · [Ci-Cd](#ci-cd) (6) · [Data-Engineering](#data-engineering) (6) · [Hardware-Acceleration](#hardware-acceleration) (6) · [Harness](#harness) (6) · [Llmops](#llmops) (6) · [Memory](#memory) (6) · [Microservices](#microservices) (6) · [Skills](#skills) (6) · [Tool-Calling](#tool-calling) (6) · [Tools](#tools) (6) · [Benchmark](#benchmark) (5) · [Cicd](#cicd) (5) · [Computer-Vision](#computer-vision) (5) · [Data-Platform](#data-platform) (5) · [Devsecops](#devsecops) (5) · [Digital-Twin](#digital-twin) (5) · [Edge-Computing](#edge-computing) (5) · [Fine-Tuning](#fine-tuning) (5) · [Foundation-Models](#foundation-models) (5) · [Knowledge-Graph](#knowledge-graph) (5) · [Open-Source](#open-source) (5) · [Open-Weights](#open-weights) (5) · [Optimization](#optimization) (5) · [Performance-Optimization](#performance-optimization) (5) · [Python](#python) (5) · [Resource-Management](#resource-management) (5) · [Scheduling](#scheduling) (5) · [Aiops](#aiops) (4) · [API](#api) (4) · [Asr](#asr) (4) · [Autoscaling](#autoscaling) (4) · [Aws-Trainium](#aws-trainium) (4) · [Benchmarking](#benchmarking) (4) · [Case-Study](#case-study-2) (4) · [Cost-Optimization](#cost-optimization) (4) · [Data-Center](#data-center) (4) · [Embeddings](#embeddings) (4) · [Enterprise-Ai](#enterprise-ai) (4) · [Git](#git) (4) · [Governance](#governance) (4) · [Gpu-Acceleration](#gpu-acceleration) (4) · [Headlamp](#headlamp) (4) · [Hpc](#hpc) (4) · [Infrastructure](#infrastructure) (4) · [Machine-Learning](#machine-learning) (4) · [Memory-Management](#memory-management) (4) · [Platform-Engineering](#platform-engineering) (4) · [Profiling](#profiling) (4) · [Reinforcement-Learning](#reinforcement-learning) (4) · [Research](#research) (4) · [Tooling](#tooling) (4) · [Transformers](#transformers) (4) · [Ui](#ui) (4) · [Voice-Ai](#voice-ai) (4) · [Waf](#waf) (4) · [Workflow-Automation](#workflow-automation) (4) · [Ai-Driven-Defense](#ai-driven-defense) (3) · [Ai-Security](#ai-security) (3) · [Analytics](#analytics) (3) · [Code-Generation](#code-generation) (3) · [Compliance](#compliance) (3) · [Computer-Use](#computer-use) (3) · [Databricks](#databricks) (3) · [Distributed-Training](#distributed-training) (3) · [Dra](#dra) (3) · [Etcd](#etcd) (3) · [Github-Actions](#github-actions) (3) · [GITOPS](#gitops) (3) · [Gpu-Optimization](#gpu-optimization) (3) · [Gpu-Orchestration](#gpu-orchestration) (3) · [Healthcare](#healthcare) (3) · [Inference-Optimization](#inference-optimization) (3) · [Llm-Ops](#llm-ops) (3) · [Lora](#lora) (3) · [Metrics](#metrics) (3) · [Multi-Cloud](#multi-cloud) (3) · [Nemotron](#nemotron) (3) · [Ocr](#ocr) (3) · [Open-Science](#open-science) (3) · [Openusd](#openusd) (3) · [Orchestration](#orchestration) (3) · [Quantization](#quantization) (3) · [Recommendation-Systems](#recommendation-systems) (3) · [Release](#release) (3) · [Retail](#retail) (3) · [Service-Mesh](#service-mesh) (3) · [Slm](#slm) (3) · [Supply-Chain](#supply-chain) (3) · [Threat-Intelligence](#threat-intelligence) (3) · [Tts](#tts) (3) · [Vlm](#vlm) (3) · [Vulnerability-Management](#vulnerability-management) (3) · [Zero-Trust](#zero-trust) (3)
+[GPU](#gpu) (414) · [MCP](#mcp) (325) · [LLM](#llm) (300) · [DRP-RESILIENCE](#drp-resilience) (269) · [SOVEREIGN-EU](#sovereign-eu) (205) · [Neocloud](#neocloud) (110) · [HYPERVISOR](#hypervisor) (106) · [CLOUD-AI](#cloud-ai) (105) · [Ai-Agents](#ai-agents) (103) · [MLOPS](#mlops) (102) · [EBPF](#ebpf) (84) · [AI](#ai) (59) · [IAC](#iac) (55) · [Lakehouse](#lakehouse) (52) · [RAG](#rag) (51) · [Terraform](#terraform) (41) · [Kubernetes](#kubernetes) (37) · [Virtualization](#virtualization) (37) · [Security](#security) (36) · [Documentation](#documentation) (28) · [Azure](#azure) (27) · [Data](#data) (21) · [Finops](#finops) (16) · [Networking](#networking) (14) · [Robotics](#robotics) (13) · [Cuda](#cuda) (12) · [Moe](#moe) (12) · [Automation](#automation) (11) · [Ci-Cd](#ci-cd) (11) · [FDE](#fde) (11) · [Multimodal](#multimodal) (11) · [SRE](#sre) (11) · [Ai-Platform](#ai-platform) (10) · [Evaluation](#evaluation) (10) · [Observability](#observability) (10) · [Architecture](#architecture) (9) · [Benchmarking](#benchmarking) (9) · [Edge-Ai](#edge-ai) (9) · [Hardware](#hardware) (9) · [Serverless](#serverless) (9) · [Simulation](#simulation) (9) · [Storage](#storage) (9) · [Tensorrt](#tensorrt) (9) · [OKF](#okf) (8) · [Performance](#performance) (8) · [Ai-Infrastructure](#ai-infrastructure) (7) · [Gpt-6](#gpt-6) (7) · [Pytorch](#pytorch) (7) · [Rust](#rust) (7) · [Ai-Factory](#ai-factory) (6) · [Ai-Safety](#ai-safety) (6) · [AWS](#aws) (6) · [Data-Engineering](#data-engineering) (6) · [Hardware-Acceleration](#hardware-acceleration) (6) · [Harness](#harness) (6) · [Llmops](#llmops) (6) · [Memory](#memory) (6) · [Microservices](#microservices) (6) · [Skills](#skills) (6) · [Tool-Calling](#tool-calling) (6) · [Tools](#tools) (6) · [Computer-Vision](#computer-vision) (5) · [Data-Platform](#data-platform) (5) · [Devsecops](#devsecops) (5) · [Digital-Twin](#digital-twin) (5) · [Edge-Computing](#edge-computing) (5) · [Fine-Tuning](#fine-tuning) (5) · [Foundation-Models](#foundation-models) (5) · [Knowledge-Graph](#knowledge-graph) (5) · [Open-Source](#open-source) (5) · [Open-Weights](#open-weights) (5) · [Optimization](#optimization) (5) · [Performance-Optimization](#performance-optimization) (5) · [Python](#python) (5) · [Resource-Management](#resource-management) (5) · [Scheduling](#scheduling) (5) · [Aiops](#aiops) (4) · [API](#api) (4) · [Asr](#asr) (4) · [Autoscaling](#autoscaling) (4) · [Aws-Trainium](#aws-trainium) (4) · [Data-Center](#data-center) (4) · [Embeddings](#embeddings) (4) · [Git](#git) (4) · [Governance](#governance) (4) · [Gpu-Acceleration](#gpu-acceleration) (4) · [Headlamp](#headlamp) (4) · [Hpc](#hpc) (4) · [Infrastructure](#infrastructure) (4) · [Machine-Learning](#machine-learning) (4) · [Memory-Management](#memory-management) (4) · [Platform-Engineering](#platform-engineering) (4) · [Profiling](#profiling) (4) · [Reinforcement-Learning](#reinforcement-learning) (4) · [Research](#research) (4) · [Tooling](#tooling) (4) · [Transformers](#transformers) (4) · [Ui](#ui) (4) · [Voice-Ai](#voice-ai) (4) · [Waf](#waf) (4) · [Workflow-Automation](#workflow-automation) (4) · [Ai-Driven-Defense](#ai-driven-defense) (3) · [Ai-Security](#ai-security) (3) · [Analytics](#analytics) (3) · [Code-Generation](#code-generation) (3) · [Compliance](#compliance) (3) · [Computer-Use](#computer-use) (3) · [Databricks](#databricks) (3) · [Distributed-Training](#distributed-training) (3) · [Dra](#dra) (3) · [Etcd](#etcd) (3) · [Github-Actions](#github-actions) (3) · [GITOPS](#gitops) (3) · [Gpu-Optimization](#gpu-optimization) (3) · [Gpu-Orchestration](#gpu-orchestration) (3) · [Healthcare](#healthcare) (3) · [Inference-Optimization](#inference-optimization) (3) · [Llm-Ops](#llm-ops) (3) · [Lora](#lora) (3) · [Metrics](#metrics) (3) · [Multi-Cloud](#multi-cloud) (3) · [Nemotron](#nemotron) (3) · [Ocr](#ocr) (3) · [Open-Science](#open-science) (3) · [Openusd](#openusd) (3) · [Orchestration](#orchestration) (3) · [Quantization](#quantization) (3) · [Recommendation-Systems](#recommendation-systems) (3) · [Release](#release) (3) · [Retail](#retail) (3) · [Service-Mesh](#service-mesh) (3) · [Slm](#slm) (3) · [Supply-Chain](#supply-chain) (3) · [Threat-Intelligence](#threat-intelligence) (3) · [Tts](#tts) (3) · [Vlm](#vlm) (3) · [Vulnerability-Management](#vulnerability-management) (3) · [Zero-Trust](#zero-trust) (3)
 
 ### Language and Format
 
@@ -194,7 +213,7 @@ Resources indexed by their primary source language or document format.
 
 [French](#french-content) (3)
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="maturity" data-tag-slug="de-facto-standard" data-tag-name="de facto standard" markdown="1">
 
 ## De Facto Standard {#de-facto-standard}
 
@@ -267,7 +286,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="maturity" data-tag-slug="enterprise-stable" data-tag-name="enterprise-stable" markdown="1">
 
 ## Enterprise-Stable {#enterprise-stable}
 
@@ -340,7 +359,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="maturity" data-tag-slug="emerging" data-tag-name="emerging" markdown="1">
 
 ## Emerging {#emerging}
 
@@ -413,7 +432,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="maturity" data-tag-slug="guide" data-tag-name="guide" markdown="1">
 
 ## Guide {#guide}
 
@@ -486,12 +505,12 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="maturity" data-tag-slug="case-study" data-tag-name="case study" markdown="1">
 
 ## Case Study {#case-study}
 
 <details markdown="1">
-<summary>Click to view top 60 of 181 resources under Case Study</summary>
+<summary>Click to view top 60 of 185 resources under Case Study</summary>
 
   - **(2023)** [==engineering.monday.com: monday.com’s Multi-Regional Architecture: A Deep Dive==](https://engineering.monday.com/monday-coms-multi-regional-architecture-a-deep-dive) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — *Go to [Section](./introduction.md)*
   - **(2023)** [==quarkus.io: VCStream: a new messaging platform for DECATHLON’s Value Chain, built on Quarkus==](https://quarkus.io/blog/decathlon-user-story) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — *Go to [Section](./customer.md)*
@@ -515,6 +534,7 @@ Resources indexed by their primary source language or document format.
   - **(2026)** [**AI Native by Design: Lessons Learned from Building NVIDIA TensorRT Model Connect**](https://developer.nvidia.com/blog/ai-native-by-design-lessons-learned-from-building-nvidia-tensorrt-model-connect) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-AGENTS]</span> <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> <span class='md-tag md-tag--primary'>[SOFTWARE-ENGINEERING]</span> <span class='md-tag md-tag--primary'>[TENSORRT]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**How Full-Stack NIM Optimizations Deliver 2.5X More Users on Nemotron-3 Ultra**](https://developer.nvidia.com/blog/how-full-stack-nim-optimizations-deliver-2-5x-more-users-on-nemotron-3-ultra) 🌟🌟🌟🌟 <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[INFERENCE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[MICROSERVICES]</span> <span class='md-tag md-tag--primary'>[NIM]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**Cutting our inference bill by 68% by being obsessive about optimization**](https://blog.cloudflare.com/obsessive-inference-optimization) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI]</span> <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[FINOPS]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[OPTIMIZATION]</span> — *Go to [Section](./ai-agents-mcp.md)*
+  - **(2026)** [**Fine-Tuning NVIDIA Nemotron for Saudi Arabic Dialects, with a Path to Other Languages**](https://developer.nvidia.com/blog/fine-tuning-nvidia-nemotron-for-saudi-arabic-dialects-with-a-path-to-other-languages) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[CASE-STUDY]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[LLM-OPS]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> <span class='md-tag md-tag--primary'>[NLP]</span> <span class='md-tag md-tag--primary'>[NVIDIA-NEMO]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-AI]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**How Itaú is building generative AI for its entire customer base**](https://openai.com/index/itau-generative-ai) 🌟🌟🌟🌟 <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[FINANCE]</span> <span class='md-tag md-tag--primary'>[GENAI]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**Why Specialization Is Inevitable**](https://huggingface.co/blog/Dharma-AI/why-specialization-is-inevitable) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-ARCHITECTURE]</span> <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--primary'>[DOMAIN-SPECIFIC-AI]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[SLM]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**Newer Models, Same Advantage**](https://huggingface.co/blog/Dharma-AI/newer-models-same-advantages) 🌟🌟🌟🌟 <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[FINE-TUNING]</span> <span class='md-tag md-tag--primary'>[OCR]</span> <span class='md-tag md-tag--primary'>[SLM]</span> <span class='md-tag md-tag--primary'>[SPECIALIZATION]</span> — *Go to [Section](./ai-agents-mcp.md)*
@@ -524,6 +544,7 @@ Resources indexed by their primary source language or document format.
   - **(2026)** [**How Ropes & Gray is developing AI for transactional diligence**](https://openai.com/index/ropes-gray-ai-diligence) 🌟🌟🌟🌟 <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPT-6]</span> <span class='md-tag md-tag--primary'>[LEGAL-TECH]</span> <span class='md-tag md-tag--primary'>[WORKFLOW-AUTOMATION]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**Credit Saison achieves 954% ROI in a ChatGPT Enterprise pilot**](https://openai.com/index/credit-saison) 🌟🌟🌟🌟 <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag md-tag--primary'>[ENTERPRISE-AI]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[FINTECH]</span> <span class='md-tag md-tag--primary'>[ROI]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**Run NVIDIA BioNeMo NIM Microservices for Protein Structure Prediction in Claude Science**](https://developer.nvidia.com/blog/run-nvidia-bionemo-nim-microservices-for-protein-structure-prediction-in-claude-science) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-SCIENTIST]</span> <span class='md-tag md-tag--primary'>[BIONEMO]</span> <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--primary'>[COMPUTATIONAL-BIOLOGY]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[MICROSERVICES]</span> — *Go to [Section](./ai-agents-mcp.md)*
+  - **(2026)** [**Turn Your Latest Observations Into Timely Weather Decisions With NVIDIA Earth-2**](https://developer.nvidia.com/blog/turn-your-latest-observations-into-timely-weather-decisions-with-nvidia-earth-2) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-PLATFORM]</span> <span class='md-tag md-tag--primary'>[CASE-STUDY]</span> <span class='md-tag md-tag--primary'>[DIFFUSION-MODELS]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU-ORCHESTRATION]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[SIMULATION]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**State of Open Models: Summer 2026 Observations**](https://huggingface.co/blog/state-of-open-models-summer-2026) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI]</span> <span class='md-tag md-tag--primary'>[ANALYTICS]</span> <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[ECOSYSTEM]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[SUPPLY-CHAIN]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**The Machines that Make the Machines**](https://developer.nvidia.com/blog/the-machines-that-make-the-machines) 🌟🌟🌟🌟 <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[MANUFACTURING]</span> <span class='md-tag md-tag--primary'>[REINFORCEMENT-LEARNING]</span> <span class='md-tag md-tag--primary'>[ROBOTICS]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**Sullivan & Cromwell brings legal expertise into agreement review**](https://openai.com/index/sullivan-cromwell) 🌟🌟🌟🌟 <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[LEGAL]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — *Go to [Section](./ai-agents-mcp.md)*
@@ -543,6 +564,7 @@ Resources indexed by their primary source language or document format.
   - **(2026)** [**Cisco and OpenAI redefine enterprise engineering with Codex**](https://openai.com/index/cisco) 🌟🌟🌟🌟 <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**Databricks brings GPT-5.5 to enterprise agent workflows - OpenAI**](https://openai.com/index/databricks) 🌟🌟🌟🌟 <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**How we used Gemini to build Google I/O 2026**](https://blog.google/innovation-and-ai/technology/ai/io-2026-google-ai) 🌟🌟🌟🌟 <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — *Go to [Section](./ai-agents-mcp.md)*
+  - **(2026)** [**From Wafer-Out to First Token: Codifying Supply Chain Expertise with Nemotron and Palantir Foundry**](https://developer.nvidia.com/blog/from-wafer-out-to-first-token-codifying-supply-chain-expertise-with-nemotron-and-palantir-foundry) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AGENTIC-AI]</span> <span class='md-tag md-tag--primary'>[CASE-STUDY]</span> <span class='md-tag md-tag--primary'>[ENTERPRISE-AI]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[PALANTIR]</span> <span class='md-tag md-tag--primary'>[SUPPLY-CHAIN]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**Uber and OpenAI bring ChatGPT Work to all employees**](https://openai.com/index/uber-chatgpt-work-rollout) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-AGENTS]</span> <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--primary'>[CHATGPT-WORK]</span> <span class='md-tag md-tag--primary'>[ENTERPRISE-ADOPTION]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**Using thousands of AI agents to uncover new leads in biological data**](https://openai.com/index/scaling-ai-research-for-complex-biological-data) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[BIOINFORMATICS]</span> <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPT-ROSALIND]</span> <span class='md-tag md-tag--primary'>[MULTI-AGENT]</span> <span class='md-tag md-tag--primary'>[RESEARCH]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**How Third Moment Research runs 10,000 agents for 36+ hours**](https://openai.com/index/third-moment-research) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-AGENTS]</span> <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[MULTI-AGENT-SYSTEMS]</span> <span class='md-tag md-tag--primary'>[QUANTITATIVE-RESEARCH]</span> — *Go to [Section](./ai-agents-mcp.md)*
@@ -550,16 +572,13 @@ Resources indexed by their primary source language or document format.
   - **(2026)** [**LegalOn Halves Codex Costs via Task Routing**](https://openai.com/index/legalon-halves-codex-costs) 🌟🌟🌟🌟 <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--primary'>[CODEX]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[FINOPS]</span> <span class='md-tag md-tag--primary'>[LLM-ROUTING]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**Radisson Hotel Group and Accenture Redefine Travel Discovery**](https://openai.com/index/radisson) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AGENTIC-COMMERCE]</span> <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--primary'>[CONVERSATIONAL-AI]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[PLUGINS]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**How Hugging Face Inference Endpoints, Jobs, and Buckets Power Search on Papers with Code**](https://huggingface.co/blog/pwc-search) 🌟🌟🌟🌟 <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[HYBRID-SEARCH]</span> <span class='md-tag md-tag--primary'>[PGVECTOR]</span> <span class='md-tag md-tag--primary'>[POSTGRESQL]</span> <span class='md-tag md-tag--primary'>[RAG]</span> — *Go to [Section](./ai-agents-mcp.md)*
-  - **(2026)** [**Multi-Ratio Video Resizing for Mobile Feed and Marketing**](https://netflixtechblog.com/multi-ratio-video-resizing-for-mobile-feed-and-marketing-2e6b42810f49) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AUTOMATION]</span> <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--primary'>[COMPUTER-VISION]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — *Go to [Section](./ai-agents-mcp.md)*
-  - **(2026)** [**Anima helps clinics cut call waits by 75% with GPT-6 and GPT-Live**](https://openai.com/index/anima) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-AGENTS]</span> <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPT-6]</span> <span class='md-tag md-tag--primary'>[GPT-LIVE]</span> <span class='md-tag md-tag--primary'>[HEALTHCARE]</span> — *Go to [Section](./ai-agents-mcp.md)*
-  - **(2026)** [**How AT&T is rethinking in-house legal work with OpenAI**](https://openai.com/index/att-legal) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-ADOPTION]</span> <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[KNOWLEDGE-GRAPH]</span> <span class='md-tag md-tag--primary'>[LEGAL-TECH]</span> — *Go to [Section](./ai-agents-mcp.md)*
 
-*... and 121 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
+*... and 125 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="maturity" data-tag-slug="community-tool" data-tag-name="community-tool" markdown="1">
 
 ## Community-Tool {#community-tool}
 
@@ -632,7 +651,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="maturity" data-tag-slug="legacy" data-tag-name="legacy" markdown="1">
 
 ## Legacy {#legacy}
 
@@ -705,7 +724,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="maturity" data-tag-slug="spanish-content" data-tag-name="spanish content" markdown="1">
 
 ## Spanish Content {#spanish-content}
 
@@ -778,7 +797,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="ai-agents" data-tag-name="ai-agents" markdown="1">
 
 ## Ai-Agents {#ai-agents}
 
@@ -851,7 +870,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="ai-driven-defense" data-tag-name="ai-driven-defense" markdown="1">
 
 ## Ai-Driven-Defense {#ai-driven-defense}
 
@@ -866,7 +885,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="ai-factory" data-tag-name="ai-factory" markdown="1">
 
 ## Ai-Factory {#ai-factory}
 
@@ -884,7 +903,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="ai-infrastructure" data-tag-name="ai-infrastructure" markdown="1">
 
 ## Ai-Infrastructure {#ai-infrastructure}
 
@@ -903,7 +922,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="ai-platform" data-tag-name="ai-platform" markdown="1">
 
 ## Ai-Platform {#ai-platform}
 
@@ -925,7 +944,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="ai-safety" data-tag-name="ai-safety" markdown="1">
 
 ## Ai-Safety {#ai-safety}
 
@@ -943,7 +962,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="ai-security" data-tag-name="ai-security" markdown="1">
 
 ## Ai-Security {#ai-security}
 
@@ -958,7 +977,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="aiops" data-tag-name="aiops" markdown="1">
 
 ## Aiops {#aiops}
 
@@ -974,7 +993,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="ai" data-tag-name="ai" markdown="1">
 
 ## AI {#ai}
 
@@ -1045,7 +1064,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="analytics" data-tag-name="analytics" markdown="1">
 
 ## Analytics {#analytics}
 
@@ -1060,7 +1079,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="api" data-tag-name="api" markdown="1">
 
 ## API {#api}
 
@@ -1076,7 +1095,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="architecture" data-tag-name="architecture" markdown="1">
 
 ## Architecture {#architecture}
 
@@ -1097,7 +1116,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="asr" data-tag-name="asr" markdown="1">
 
 ## Asr {#asr}
 
@@ -1113,7 +1132,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="automation" data-tag-name="automation" markdown="1">
 
 ## Automation {#automation}
 
@@ -1136,7 +1155,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="autoscaling" data-tag-name="autoscaling" markdown="1">
 
 ## Autoscaling {#autoscaling}
 
@@ -1152,7 +1171,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="aws-trainium" data-tag-name="aws-trainium" markdown="1">
 
 ## Aws-Trainium {#aws-trainium}
 
@@ -1168,7 +1187,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="aws" data-tag-name="aws" markdown="1">
 
 ## AWS {#aws}
 
@@ -1186,7 +1205,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="azure" data-tag-name="azure" markdown="1">
 
 ## Azure {#azure}
 
@@ -1225,64 +1244,41 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="benchmarking" data-tag-name="benchmarking" markdown="1">
 
 ## Benchmarking {#benchmarking}
 
 <details markdown="1">
-<summary>Click to view 4 resources under Benchmarking</summary>
+<summary>Click to view 9 resources under Benchmarking</summary>
 
   - **(2026)** [**Featuring Every Eval Ever Results on Hugging Face Model Pages**](https://huggingface.co/blog/eee-community-evals) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[BENCHMARKING]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[EVALS]</span> <span class='md-tag md-tag--primary'>[OPEN-SCIENCE]</span> — *Go to [Section](./ai-agents-mcp.md)*
+  - **(2026)** [**Introducing Real World VoiceEQ: Measuring the human quality of voice AI**](https://huggingface.co/blog/real-world-voiceeq) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[BENCHMARK]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[EVALUATION]</span> <span class='md-tag md-tag--primary'>[TTS]</span> <span class='md-tag md-tag--primary'>[VOICE-AI]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**Introducing the FFASR Leaderboard: Benchmarking ASR in the Real World**](https://huggingface.co/blog/ffasr-leaderboard) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[ASR]</span> <span class='md-tag md-tag--primary'>[BENCHMARKING]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[VOICE-AI]</span> — *Go to [Section](./ai-agents-mcp.md)*
+  - **(2026)** [**Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox**](https://huggingface.co/blog/microsoft/thinkingbox-training) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-AGENTS]</span> <span class='md-tag md-tag--primary'>[BENCHMARK]</span> <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[POST-TRAINING]</span> <span class='md-tag md-tag--primary'>[REINFORCEMENT-LEARNING]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**Is it agentic enough? Benchmarking open models on your own tooling**](https://huggingface.co/blog/is-it-agentic-enough) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-AGENTS]</span> <span class='md-tag md-tag--primary'>[BENCHMARKING]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[EVALUATION]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[TOOLING]</span> — *Go to [Section](./ai-agents-mcp.md)*
+  - **(2026)** [**How SWE-Serve Exposes the Gap Between Local Tests and Live Serving**](https://developer.nvidia.com/blog/how-swe-serve-exposes-the-gap-between-local-tests-and-live-serving) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-AGENTS]</span> <span class='md-tag md-tag--primary'>[BENCHMARK]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[SWE-SERVE]</span> — *Go to [Section](./ai-agents-mcp.md)*
+  - **(2026)** [**ScarfBench: Benchmarking AI Agents for Enterprise Java Framework Migration**](https://huggingface.co/blog/ibm-research/scarfbench) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-AGENTS]</span> <span class='md-tag md-tag--primary'>[BENCHMARK]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[JAVA]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> — *Go to [Section](./ai-agents-mcp.md)*
+  - **(2026)** [**NVIDIA Vera Rubin and Blackwell Set a New Standard for Agentic AI Performance per Watt**](https://developer.nvidia.com/blog/nvidia-vera-rubin-and-blackwell-set-a-new-standard-for-agentic-ai-performance-per-watt) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AGENTIC-AI]</span> <span class='md-tag md-tag--primary'>[BENCHMARK]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[ENERGY-EFFICIENCY]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[HARDWARE]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**Benchmarking LLM Inference at Scale with AIPerf**](https://developer.nvidia.com/blog/benchmarking-llm-inference-at-scale-with-aiperf) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AIPERF]</span> <span class='md-tag md-tag--primary'>[BENCHMARKING]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[LLMOPS]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — *Go to [Section](./mlops.md)*
 
 </details>
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
-
-## Benchmark {#benchmark}
-
-<details markdown="1">
-<summary>Click to view 5 resources under Benchmark</summary>
-
-  - **(2026)** [**Introducing Real World VoiceEQ: Measuring the human quality of voice AI**](https://huggingface.co/blog/real-world-voiceeq) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[BENCHMARK]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[EVALUATION]</span> <span class='md-tag md-tag--primary'>[TTS]</span> <span class='md-tag md-tag--primary'>[VOICE-AI]</span> — *Go to [Section](./ai-agents-mcp.md)*
-  - **(2026)** [**Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox**](https://huggingface.co/blog/microsoft/thinkingbox-training) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-AGENTS]</span> <span class='md-tag md-tag--primary'>[BENCHMARK]</span> <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[POST-TRAINING]</span> <span class='md-tag md-tag--primary'>[REINFORCEMENT-LEARNING]</span> — *Go to [Section](./ai-agents-mcp.md)*
-  - **(2026)** [**How SWE-Serve Exposes the Gap Between Local Tests and Live Serving**](https://developer.nvidia.com/blog/how-swe-serve-exposes-the-gap-between-local-tests-and-live-serving) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-AGENTS]</span> <span class='md-tag md-tag--primary'>[BENCHMARK]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[SWE-SERVE]</span> — *Go to [Section](./ai-agents-mcp.md)*
-  - **(2026)** [**ScarfBench: Benchmarking AI Agents for Enterprise Java Framework Migration**](https://huggingface.co/blog/ibm-research/scarfbench) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-AGENTS]</span> <span class='md-tag md-tag--primary'>[BENCHMARK]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[JAVA]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> — *Go to [Section](./ai-agents-mcp.md)*
-  - **(2026)** [**NVIDIA Vera Rubin and Blackwell Set a New Standard for Agentic AI Performance per Watt**](https://developer.nvidia.com/blog/nvidia-vera-rubin-and-blackwell-set-a-new-standard-for-agentic-ai-performance-per-watt) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AGENTIC-AI]</span> <span class='md-tag md-tag--primary'>[BENCHMARK]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[ENERGY-EFFICIENCY]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[HARDWARE]</span> — *Go to [Section](./ai-agents-mcp.md)*
-
-</details>
-
-</div>
-
-<div class="v2-tag-section" markdown="1">
-
-## Case-Study {#case-study-2}
-
-<details markdown="1">
-<summary>Click to view 4 resources under Case-Study</summary>
-
-  - **(2026)** [**Fine-Tuning NVIDIA Nemotron for Saudi Arabic Dialects, with a Path to Other Languages**](https://developer.nvidia.com/blog/fine-tuning-nvidia-nemotron-for-saudi-arabic-dialects-with-a-path-to-other-languages) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[CASE-STUDY]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[LLM-OPS]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> <span class='md-tag md-tag--primary'>[NLP]</span> <span class='md-tag md-tag--primary'>[NVIDIA-NEMO]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-AI]</span> — *Go to [Section](./ai-agents-mcp.md)*
-  - **(2026)** [**Turn Your Latest Observations Into Timely Weather Decisions With NVIDIA Earth-2**](https://developer.nvidia.com/blog/turn-your-latest-observations-into-timely-weather-decisions-with-nvidia-earth-2) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-PLATFORM]</span> <span class='md-tag md-tag--primary'>[CASE-STUDY]</span> <span class='md-tag md-tag--primary'>[DIFFUSION-MODELS]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU-ORCHESTRATION]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[SIMULATION]</span> — *Go to [Section](./ai-agents-mcp.md)*
-  - **(2026)** [**From Wafer-Out to First Token: Codifying Supply Chain Expertise with Nemotron and Palantir Foundry**](https://developer.nvidia.com/blog/from-wafer-out-to-first-token-codifying-supply-chain-expertise-with-nemotron-and-palantir-foundry) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AGENTIC-AI]</span> <span class='md-tag md-tag--primary'>[CASE-STUDY]</span> <span class='md-tag md-tag--primary'>[ENTERPRISE-AI]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[PALANTIR]</span> <span class='md-tag md-tag--primary'>[SUPPLY-CHAIN]</span> — *Go to [Section](./ai-agents-mcp.md)*
-  - **(2026)** [**Measuring the Impact of Personalized Recommendations**](https://netflixtechblog.com/measuring-the-impact-of-personalized-recommendations-4c26be3a4d96) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[CASE-STUDY]</span> <span class='md-tag md-tag--primary'>[CAUSAL-INFERENCE]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> <span class='md-tag md-tag--primary'>[RECOMMENDATION-SYSTEMS]</span> — *Go to [Section](./mlops.md)*
-
-</details>
-
-</div>
-
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="ci-cd" data-tag-name="ci-cd" markdown="1">
 
 ## Ci-Cd {#ci-cd}
 
 <details markdown="1">
-<summary>Click to view 6 resources under Ci-Cd</summary>
+<summary>Click to view 11 resources under Ci-Cd</summary>
 
+  - **(2026)** [==Azure Landing Zones 2026: Automated Framework and Zero-Secret CI/CD==](https://www.youtube.com/watch?v=mZ944GFanYc) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[CICD]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[TERRAFORM]</span> — *Go to [Section](./iac.md)*
+  - **(2026)** [==Day 0 to Day 2: Zero-Secret CI/CD Pipelines with GitHub Actions and OIDC==](https://www.youtube.com/watch?v=IcH7LalL5cc) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[CICD]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[TERRAFORM]</span> — *Go to [Section](./terraform.md)*
+  - **(2026)** [==hashicorp/setup-terraform: Official GitHub Action for Terraform CLI==](https://github.com/hashicorp/setup-terraform) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[CICD]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[TERRAFORM]</span> — *Go to [Section](./terraform.md)*
+  - **(2026)** [==Azure/avm-terraform-governance: AVM Terraform CI/CD Linting and Governance Engine==](https://github.com/Azure/avm-terraform-governance) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AZURE]</span> <span class='md-tag md-tag--primary'>[CICD]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> <span class='md-tag md-tag--primary'>[TERRAFORM]</span> — *Go to [Section](./terraform.md)*
   - **(2026)** [**GitHub Universe 2026: Evolving Every Layer of the Stack**](https://github.blog/news-insights/company-news/github-universe-2026-evolving-every-layer-of-the-stack) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-AGENTS]</span> <span class='md-tag md-tag--primary'>[CI-CD]</span> <span class='md-tag md-tag--primary'>[DEVOPS]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[PLATFORM-ENGINEERING]</span> — *Go to [Section](./aws.md)*
   - **(2026)** [**AWS Continuum for code vulnerabilities is now generally available**](https://aws.amazon.com/blogs/aws/aws-continuum-for-code-vulnerabilities-is-now-generally-available) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[CI-CD]</span> <span class='md-tag md-tag--primary'>[DEVSECOPS]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[SECURITY-SCANNING]</span> <span class='md-tag md-tag--primary'>[VULNERABILITY-MANAGEMENT]</span> — *Go to [Section](./aws-security.md)*
+  - **(2026)** [**Migrating Your GitHub CI to Hugging Face Jobs**](https://huggingface.co/blog/github-ci-hf-jobs) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[CICD]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GITHUB-ACTIONS]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> — *Go to [Section](./cicd-kubernetes-plugins.md)*
   - **(2026)** [**CodeRabbit leverages GPT-6.1 Sol to scale deep code security analysis**](https://openai.com/index/gpt-6-1-sol-coderabbit-code-security) 🌟🌟🌟🌟 <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--primary'>[CI-CD]</span> <span class='md-tag md-tag--primary'>[CODE-SECURITY]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — *Go to [Section](./devsecops.md)*
   - **(2022)** [**trstringer.com: Deploy to AKS Using a Managed Identity from a GitHub Actions' Self-Hosted Runner 🌟**](https://trstringer.com/deploy-to-aks-from-github-actions-self-hosted) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AKS]</span> <span class='md-tag md-tag--primary'>[CI-CD]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GITHUB-ACTIONS]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[IAM]</span> <span class='md-tag md-tag--primary'>[KUBERNETES]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> — *Go to [Section](./demos.md)*
   - **(2017)** [**Auto-merge between release branches**](https://gitlab.com/gitlab-org/gitlab/-/issues/2785) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AUTOMATION]</span> <span class='md-tag md-tag--primary'>[CI-CD]</span> <span class='md-tag md-tag--primary'>[DEV-DX]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GIT]</span> <span class='md-tag md-tag--primary'>[RELEASE-ENGINEERING]</span> — *Go to [Section](./git.md)*
@@ -1292,29 +1288,12 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
-
-## Cicd {#cicd}
-
-<details markdown="1">
-<summary>Click to view 5 resources under Cicd</summary>
-
-  - **(2026)** [==Azure Landing Zones 2026: Automated Framework and Zero-Secret CI/CD==](https://www.youtube.com/watch?v=mZ944GFanYc) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[CICD]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[TERRAFORM]</span> — *Go to [Section](./iac.md)*
-  - **(2026)** [==Day 0 to Day 2: Zero-Secret CI/CD Pipelines with GitHub Actions and OIDC==](https://www.youtube.com/watch?v=IcH7LalL5cc) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[CICD]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[TERRAFORM]</span> — *Go to [Section](./terraform.md)*
-  - **(2026)** [==hashicorp/setup-terraform: Official GitHub Action for Terraform CLI==](https://github.com/hashicorp/setup-terraform) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[CICD]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[TERRAFORM]</span> — *Go to [Section](./terraform.md)*
-  - **(2026)** [==Azure/avm-terraform-governance: AVM Terraform CI/CD Linting and Governance Engine==](https://github.com/Azure/avm-terraform-governance) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AZURE]</span> <span class='md-tag md-tag--primary'>[CICD]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> <span class='md-tag md-tag--primary'>[TERRAFORM]</span> — *Go to [Section](./terraform.md)*
-  - **(2026)** [**Migrating Your GitHub CI to Hugging Face Jobs**](https://huggingface.co/blog/github-ci-hf-jobs) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[CICD]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GITHUB-ACTIONS]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> — *Go to [Section](./cicd-kubernetes-plugins.md)*
-
-</details>
-
-</div>
-
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="cloud-ai" data-tag-name="cloud-ai" markdown="1">
 
 ## CLOUD-AI {#cloud-ai}
 
 <details markdown="1">
-<summary>Click to view top 60 of 101 resources under CLOUD-AI</summary>
+<summary>Click to view top 60 of 105 resources under CLOUD-AI</summary>
 
   - **(2026)** [==Google Agent Development Kit (ADK)==](https://github.com/google/adk-python) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI]</span> <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./GoogleCloudPlatform.md)*
   - **(2026)** [==AI Agents for Beginners (Microsoft)==](https://github.com/microsoft/ai-agents-for-beginners) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI]</span> <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./ai-agents-mcp.md)*
@@ -1351,6 +1330,10 @@ Resources indexed by their primary source language or document format.
   - **(2026)** [==Snowflake Labs MCP Server==](https://github.com/Snowflake-Labs/mcp) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--primary'>[DATA]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./snowflake.md)*
   - **(2026)** [==AI on EKS (AWS Labs)==](https://github.com/awslabs/ai-on-eks) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> — *Go to [Section](./ai-eng-infra-cloud.md)*
   - **(2023)** [==OpenShift AI Examples==](https://github.com/CastawayEGR/openshift-ai-examples) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — *Go to [Section](./demos.md)*
+  - **(2026)** [**Building a Memory-Driven Agent with NVIDIA NemoClaw**](https://developer.nvidia.com/blog/building-a-memory-driven-agent-with-nvidia-nemoclaw) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-AGENTS]</span> <span class='md-tag md-tag--primary'>[ENTERPRISE-AI]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[MEMORY-ARCHITECTURE]</span> <span class='md-tag md-tag--primary'>[NEMOCLAW]</span> — *Go to [Section](./ai-agents-mcp.md)*
+  - **(2026)** [**Credit Saison achieves 954% ROI in a ChatGPT Enterprise pilot**](https://openai.com/index/credit-saison) 🌟🌟🌟🌟 <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag md-tag--primary'>[ENTERPRISE-AI]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[FINTECH]</span> <span class='md-tag md-tag--primary'>[ROI]</span> — *Go to [Section](./ai-agents-mcp.md)*
+  - **(2026)** [**OpenAI expands partnership with Oracle to bring its apps to ChatGPT**](https://openai.com/index/oracle-apps-in-chatgpt) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[ENTERPRISE-AI]</span> <span class='md-tag md-tag--primary'>[LLM-INTEGRATION]</span> <span class='md-tag md-tag--primary'>[ORACLE]</span> — *Go to [Section](./ai-agents-mcp.md)*
+  - **(2026)** [**From Wafer-Out to First Token: Codifying Supply Chain Expertise with Nemotron and Palantir Foundry**](https://developer.nvidia.com/blog/from-wafer-out-to-first-token-codifying-supply-chain-expertise-with-nemotron-and-palantir-foundry) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AGENTIC-AI]</span> <span class='md-tag md-tag--primary'>[CASE-STUDY]</span> <span class='md-tag md-tag--primary'>[ENTERPRISE-AI]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[PALANTIR]</span> <span class='md-tag md-tag--primary'>[SUPPLY-CHAIN]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**Hugging Face Models on Foundry Managed Compute**](https://huggingface.co/blog/microsoft/foundry-managed-compute) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AZURE]</span> <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--primary'>[DEPLOYMENT]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[FOUNDRY]</span> — *Go to [Section](./azure.md)*
   - **(2026)** [**From Hugging Face to Amazon SageMaker Studio in one click**](https://huggingface.co/blog/amazon/one-click-to-sagemaker-studio) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AWS]</span> <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> <span class='md-tag md-tag--primary'>[SAGEMAKER]</span> — *Go to [Section](./mlops.md)*
   - **(2026)** [**OpenAI frontier models and Codex are now available on AWS**](https://openai.com/index/openai-frontier-models-and-codex-are-now-available-on-aws) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — *Go to [Section](./aws-newfeatures.md)*
@@ -1372,17 +1355,13 @@ Resources indexed by their primary source language or document format.
   - **(2026)** [Build trusted autonomous agents for your team with Microsoft Foundry](https://devblogs.microsoft.com/foundry/build-trusted-autonomous-agents-for-your-team-with-microsoft-foundry) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./ai.md)*
   - **(2026)** [Continuous improvement comes to Microsoft Foundry](https://azure.microsoft.com/en-us/blog/continuous-improvement-comes-to-microsoft-foundry) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./ai.md)*
   - **(2026)** [External agents in Microsoft Foundry are now generally available](https://techcommunity.microsoft.com/blog/-/external-agents-in-microsoft-foundry-are-now-generally-available/4572630) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./ai.md)*
-  - **(2026)** [FinOps in Microsoft Foundry: see your token spend, hit your quality bar for less, and set limits](https://techcommunity.microsoft.com/blog/-/finops-in-microsoft-foundry-see-your-token-spend-hit-your/4570010) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./ai.md)*
-  - **(2026)** [Gulf Air's Continuous Improvement Journey with Microsoft Foundry](https://techcommunity.microsoft.com/blog/-/gulf-air-s-continuous-improvement-journey-with-microsoft-foundry/4574913) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--primary'>[EBPF]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./ai.md)*
-  - **(2026)** [Hosted agents in your own virtual network: five checks when the Agents page times out](https://devblogs.microsoft.com/foundry/hosted-agents-private-network-setup) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./ai.md)*
-  - **(2026)** [Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models](https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./ai.md)*
 
-*... and 41 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
+*... and 45 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="code-generation" data-tag-name="code-generation" markdown="1">
 
 ## Code-Generation {#code-generation}
 
@@ -1397,7 +1376,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="compliance" data-tag-name="compliance" markdown="1">
 
 ## Compliance {#compliance}
 
@@ -1412,7 +1391,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="computer-use" data-tag-name="computer-use" markdown="1">
 
 ## Computer-Use {#computer-use}
 
@@ -1427,7 +1406,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="computer-vision" data-tag-name="computer-vision" markdown="1">
 
 ## Computer-Vision {#computer-vision}
 
@@ -1444,23 +1423,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
-
-## Cost-Optimization {#cost-optimization}
-
-<details markdown="1">
-<summary>Click to view 4 resources under Cost-Optimization</summary>
-
-  - **(2026)** [**Asana cuts model costs 76x in browser tests with GPT-6.1 Sol**](https://openai.com/index/asana-browser-agent) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AUTOMATION]</span> <span class='md-tag md-tag--primary'>[BROWSER-AGENTS]</span> <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--primary'>[COST-OPTIMIZATION]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — *Go to [Section](./ai-agents-mcp.md)*
-  - **(2026)** [**Making Knowledge Distillation Cheap Enough to Run at Scale**](https://huggingface.co/blog/MultiverseComputingCAI/efficient-knowledge-distillation) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[COST-OPTIMIZATION]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[DISTILLATION]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> — *Go to [Section](./mlops.md)*
-  - **(2026)** [**Kubernetes v1.37: Tracking When a PersistentVolumeClaim Was Last Used (Beta)**](https://kubernetes.io/blog/2026/09/21/kubernetes-v1-37-pvc-last-used-time) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[COST-OPTIMIZATION]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[FINOPS]</span> <span class='md-tag md-tag--primary'>[PVC]</span> <span class='md-tag md-tag--primary'>[STORAGE]</span> — *Go to [Section](./kubernetes-storage.md)*
-  - **(2026)** [**Scaling Kubernetes Workloads with Node Swap**](https://kubernetes.io/blog/2026/10/05/scaling-kubernetes-workloads-with-node-swap) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[COST-OPTIMIZATION]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> <span class='md-tag md-tag--primary'>[MEMORY-MANAGEMENT]</span> <span class='md-tag md-tag--primary'>[SCHEDULING]</span> — *Go to [Section](./cicd-kubernetes-plugins.md)*
-
-</details>
-
-</div>
-
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="cuda" data-tag-name="cuda" markdown="1">
 
 ## Cuda {#cuda}
 
@@ -1484,7 +1447,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="data-center" data-tag-name="data-center" markdown="1">
 
 ## Data-Center {#data-center}
 
@@ -1500,7 +1463,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="data-engineering" data-tag-name="data-engineering" markdown="1">
 
 ## Data-Engineering {#data-engineering}
 
@@ -1518,7 +1481,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="data-platform" data-tag-name="data-platform" markdown="1">
 
 ## Data-Platform {#data-platform}
 
@@ -1535,7 +1498,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="databricks" data-tag-name="databricks" markdown="1">
 
 ## Databricks {#databricks}
 
@@ -1550,7 +1513,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="data" data-tag-name="data" markdown="1">
 
 ## Data {#data}
 
@@ -1583,7 +1546,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="devsecops" data-tag-name="devsecops" markdown="1">
 
 ## Devsecops {#devsecops}
 
@@ -1600,7 +1563,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="digital-twin" data-tag-name="digital-twin" markdown="1">
 
 ## Digital-Twin {#digital-twin}
 
@@ -1617,7 +1580,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="distributed-training" data-tag-name="distributed-training" markdown="1">
 
 ## Distributed-Training {#distributed-training}
 
@@ -1632,7 +1595,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="documentation" data-tag-name="documentation" markdown="1">
 
 ## Documentation {#documentation}
 
@@ -1672,7 +1635,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="dra" data-tag-name="dra" markdown="1">
 
 ## Dra {#dra}
 
@@ -1687,7 +1650,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="drp-resilience" data-tag-name="drp-resilience" markdown="1">
 
 ## DRP-RESILIENCE {#drp-resilience}
 
@@ -1760,7 +1723,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="ebpf" data-tag-name="ebpf" markdown="1">
 
 ## EBPF {#ebpf}
 
@@ -1833,7 +1796,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="edge-ai" data-tag-name="edge-ai" markdown="1">
 
 ## Edge-Ai {#edge-ai}
 
@@ -1854,7 +1817,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="edge-computing" data-tag-name="edge-computing" markdown="1">
 
 ## Edge-Computing {#edge-computing}
 
@@ -1871,7 +1834,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="embeddings" data-tag-name="embeddings" markdown="1">
 
 ## Embeddings {#embeddings}
 
@@ -1887,23 +1850,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
-
-## Enterprise-Ai {#enterprise-ai}
-
-<details markdown="1">
-<summary>Click to view 4 resources under Enterprise-Ai</summary>
-
-  - **(2026)** [**Building a Memory-Driven Agent with NVIDIA NemoClaw**](https://developer.nvidia.com/blog/building-a-memory-driven-agent-with-nvidia-nemoclaw) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-AGENTS]</span> <span class='md-tag md-tag--primary'>[ENTERPRISE-AI]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[MEMORY-ARCHITECTURE]</span> <span class='md-tag md-tag--primary'>[NEMOCLAW]</span> — *Go to [Section](./ai-agents-mcp.md)*
-  - **(2026)** [**Credit Saison achieves 954% ROI in a ChatGPT Enterprise pilot**](https://openai.com/index/credit-saison) 🌟🌟🌟🌟 <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag md-tag--primary'>[ENTERPRISE-AI]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[FINTECH]</span> <span class='md-tag md-tag--primary'>[ROI]</span> — *Go to [Section](./ai-agents-mcp.md)*
-  - **(2026)** [**OpenAI expands partnership with Oracle to bring its apps to ChatGPT**](https://openai.com/index/oracle-apps-in-chatgpt) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[ENTERPRISE-AI]</span> <span class='md-tag md-tag--primary'>[LLM-INTEGRATION]</span> <span class='md-tag md-tag--primary'>[ORACLE]</span> — *Go to [Section](./ai-agents-mcp.md)*
-  - **(2026)** [**From Wafer-Out to First Token: Codifying Supply Chain Expertise with Nemotron and Palantir Foundry**](https://developer.nvidia.com/blog/from-wafer-out-to-first-token-codifying-supply-chain-expertise-with-nemotron-and-palantir-foundry) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AGENTIC-AI]</span> <span class='md-tag md-tag--primary'>[CASE-STUDY]</span> <span class='md-tag md-tag--primary'>[ENTERPRISE-AI]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[PALANTIR]</span> <span class='md-tag md-tag--primary'>[SUPPLY-CHAIN]</span> — *Go to [Section](./ai-agents-mcp.md)*
-
-</details>
-
-</div>
-
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="etcd" data-tag-name="etcd" markdown="1">
 
 ## Etcd {#etcd}
 
@@ -1918,7 +1865,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="evaluation" data-tag-name="evaluation" markdown="1">
 
 ## Evaluation {#evaluation}
 
@@ -1940,7 +1887,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="fde" data-tag-name="fde" markdown="1">
 
 ## FDE {#fde}
 
@@ -1963,7 +1910,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="fine-tuning" data-tag-name="fine-tuning" markdown="1">
 
 ## Fine-Tuning {#fine-tuning}
 
@@ -1980,12 +1927,12 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="finops" data-tag-name="finops" markdown="1">
 
 ## Finops {#finops}
 
 <details markdown="1">
-<summary>Click to view 13 resources under Finops</summary>
+<summary>Click to view 16 resources under Finops</summary>
 
   - **(2026)** [==Headroom==](https://github.com/headroomlabs-ai/headroom) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[CONTEXT-ENGINEERING]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[FINOPS]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[MCP]</span> <span class='md-tag md-tag--primary'>[TOOLS]</span> — *Go to [Section](./agentic-ai-stack.md)*
   - **(2026)** [==OmniRoute==](https://github.com/cheaper-inference/OmniRoute) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-GATEWAY]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[FINOPS]</span> <span class='md-tag md-tag--primary'>[TOOLS]</span> — *Go to [Section](./agentic-ai-stack.md)*
@@ -1993,19 +1940,22 @@ Resources indexed by their primary source language or document format.
   - **(2026)** [**Model Routing Is Simple. Until It Isn't.**](https://huggingface.co/blog/ibm-research/model-routing-is-simple-until-it-isnt) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AGENTIC-SYSTEMS]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[FINOPS]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[LLMOPS]</span> <span class='md-tag md-tag--primary'>[MODEL-ROUTING]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**Cutting our inference bill by 68% by being obsessive about optimization**](https://blog.cloudflare.com/obsessive-inference-optimization) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI]</span> <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[FINOPS]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[OPTIMIZATION]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**Thinking of ACE? We Can Do It with Fewer Tokens**](https://huggingface.co/blog/ibm-research/altk-evolve-sldd) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-AGENTS]</span> <span class='md-tag md-tag--primary'>[COST-REDUCTION]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[FINOPS]</span> <span class='md-tag md-tag--primary'>[LLM-OPTIMIZATION]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — *Go to [Section](./ai-agents-mcp.md)*
+  - **(2026)** [**Asana cuts model costs 76x in browser tests with GPT-6.1 Sol**](https://openai.com/index/asana-browser-agent) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AUTOMATION]</span> <span class='md-tag md-tag--primary'>[BROWSER-AGENTS]</span> <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--primary'>[COST-OPTIMIZATION]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**LegalOn Halves Codex Costs via Task Routing**](https://openai.com/index/legalon-halves-codex-costs) 🌟🌟🌟🌟 <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--primary'>[CODEX]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[FINOPS]</span> <span class='md-tag md-tag--primary'>[LLM-ROUTING]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**Announcing AWS Well-Architected Agent, an AI-powered intelligence to optimize your cloud environment (preview)**](https://aws.amazon.com/blogs/aws/announcing-aws-well-architected-agent-an-ai-powered-intelligence-to-optimize-your-cloud-environment-preview) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-AGENTS]</span> <span class='md-tag md-tag--primary'>[CLOUD-POSTURE]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[FINOPS]</span> <span class='md-tag md-tag--primary'>[WELL-ARCHITECTED]</span> — *Go to [Section](./aws.md)*
+  - **(2026)** [**Making Knowledge Distillation Cheap Enough to Run at Scale**](https://huggingface.co/blog/MultiverseComputingCAI/efficient-knowledge-distillation) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[COST-OPTIMIZATION]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[DISTILLATION]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> — *Go to [Section](./mlops.md)*
   - **(2026)** [**GPU Price Index: observed GPU cloud prices across providers**](https://gpu-cloud-prices.pages.dev) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[FINOPS]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — *Go to [Section](./finops.md)*
   - **(2026)** [**GPU Management: Why Idle GPUs Are the New Grounded Aircraft**](https://huggingface.co/blog/Dharma-AI/gpu-management) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-INFRASTRUCTURE]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[FINOPS]</span> <span class='md-tag md-tag--primary'>[GPU-MANAGEMENT]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[ORCHESTRATION]</span> — *Go to [Section](./finops.md)*
   - **(2026)** [**How to Size GPUs for AI Inference and TCO Without Overspending**](https://developer.nvidia.com/blog/how-to-size-gpus-for-ai-inference-and-tco-without-overspending) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-INFERENCE]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[FINOPS]</span> <span class='md-tag md-tag--primary'>[GPU-PROVISIONING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[TCO-OPTIMIZATION]</span> — *Go to [Section](./finops.md)*
   - **(2026)** [**Kubernetes v1.37: Tracking When a PersistentVolumeClaim Was Last Used (Beta)**](https://kubernetes.io/blog/2026/09/21/kubernetes-v1-37-pvc-last-used-time) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[COST-OPTIMIZATION]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[FINOPS]</span> <span class='md-tag md-tag--primary'>[PVC]</span> <span class='md-tag md-tag--primary'>[STORAGE]</span> — *Go to [Section](./kubernetes-storage.md)*
   - **(2026)** [**Kubernetes v1.37: Scale Workloads to Zero with HorizontalPodAutoscaler**](https://kubernetes.io/blog/2026/09/02/kubernetes-v1-37-hpa-scale-to-zero-beta) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AUTOSCALING]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[FINOPS]</span> <span class='md-tag md-tag--primary'>[KUBERNETES]</span> <span class='md-tag md-tag--primary'>[SERVERLESS]</span> — *Go to [Section](./kubernetes-autoscaling.md)*
+  - **(2026)** [**Scaling Kubernetes Workloads with Node Swap**](https://kubernetes.io/blog/2026/10/05/scaling-kubernetes-workloads-with-node-swap) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[COST-OPTIMIZATION]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> <span class='md-tag md-tag--primary'>[MEMORY-MANAGEMENT]</span> <span class='md-tag md-tag--primary'>[SCHEDULING]</span> — *Go to [Section](./cicd-kubernetes-plugins.md)*
 
 </details>
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="foundation-models" data-tag-name="foundation-models" markdown="1">
 
 ## Foundation-Models {#foundation-models}
 
@@ -2022,7 +1972,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="language" data-tag-slug="french-content" data-tag-name="french content" markdown="1">
 
 ## French Content {#french-content}
 
@@ -2037,7 +1987,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="github-actions" data-tag-name="github-actions" markdown="1">
 
 ## Github-Actions {#github-actions}
 
@@ -2052,7 +2002,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="gitops" data-tag-name="gitops" markdown="1">
 
 ## GITOPS {#gitops}
 
@@ -2067,7 +2017,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="git" data-tag-name="git" markdown="1">
 
 ## Git {#git}
 
@@ -2083,7 +2033,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="governance" data-tag-name="governance" markdown="1">
 
 ## Governance {#governance}
 
@@ -2099,7 +2049,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="gpt-6" data-tag-name="gpt-6" markdown="1">
 
 ## Gpt-6 {#gpt-6}
 
@@ -2118,7 +2068,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="gpu-acceleration" data-tag-name="gpu-acceleration" markdown="1">
 
 ## Gpu-Acceleration {#gpu-acceleration}
 
@@ -2134,7 +2084,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="gpu-optimization" data-tag-name="gpu-optimization" markdown="1">
 
 ## Gpu-Optimization {#gpu-optimization}
 
@@ -2149,7 +2099,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="gpu-orchestration" data-tag-name="gpu-orchestration" markdown="1">
 
 ## Gpu-Orchestration {#gpu-orchestration}
 
@@ -2164,7 +2114,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="gpu" data-tag-name="gpu" markdown="1">
 
 ## GPU {#gpu}
 
@@ -2237,7 +2187,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="hardware-acceleration" data-tag-name="hardware-acceleration" markdown="1">
 
 ## Hardware-Acceleration {#hardware-acceleration}
 
@@ -2255,7 +2205,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="hardware" data-tag-name="hardware" markdown="1">
 
 ## Hardware {#hardware}
 
@@ -2276,7 +2226,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="harness" data-tag-name="harness" markdown="1">
 
 ## Harness {#harness}
 
@@ -2294,7 +2244,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="headlamp" data-tag-name="headlamp" markdown="1">
 
 ## Headlamp {#headlamp}
 
@@ -2310,7 +2260,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="healthcare" data-tag-name="healthcare" markdown="1">
 
 ## Healthcare {#healthcare}
 
@@ -2325,7 +2275,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="hpc" data-tag-name="hpc" markdown="1">
 
 ## Hpc {#hpc}
 
@@ -2341,7 +2291,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="hypervisor" data-tag-name="hypervisor" markdown="1">
 
 ## HYPERVISOR {#hypervisor}
 
@@ -2414,7 +2364,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="iac" data-tag-name="iac" markdown="1">
 
 ## IAC {#iac}
 
@@ -2481,7 +2431,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="inference-optimization" data-tag-name="inference-optimization" markdown="1">
 
 ## Inference-Optimization {#inference-optimization}
 
@@ -2496,7 +2446,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="infrastructure" data-tag-name="infrastructure" markdown="1">
 
 ## Infrastructure {#infrastructure}
 
@@ -2512,7 +2462,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="knowledge-graph" data-tag-name="knowledge-graph" markdown="1">
 
 ## Knowledge-Graph {#knowledge-graph}
 
@@ -2529,7 +2479,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="kubernetes" data-tag-name="kubernetes" markdown="1">
 
 ## Kubernetes {#kubernetes}
 
@@ -2578,7 +2528,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="lakehouse" data-tag-name="lakehouse" markdown="1">
 
 ## Lakehouse {#lakehouse}
 
@@ -2642,7 +2592,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="llm-ops" data-tag-name="llm-ops" markdown="1">
 
 ## Llm-Ops {#llm-ops}
 
@@ -2657,7 +2607,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="llmops" data-tag-name="llmops" markdown="1">
 
 ## Llmops {#llmops}
 
@@ -2675,7 +2625,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="llm" data-tag-name="llm" markdown="1">
 
 ## LLM {#llm}
 
@@ -2748,7 +2698,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="lora" data-tag-name="lora" markdown="1">
 
 ## Lora {#lora}
 
@@ -2763,7 +2713,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="machine-learning" data-tag-name="machine-learning" markdown="1">
 
 ## Machine-Learning {#machine-learning}
 
@@ -2779,7 +2729,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="mcp" data-tag-name="mcp" markdown="1">
 
 ## MCP {#mcp}
 
@@ -2852,7 +2802,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="memory-management" data-tag-name="memory-management" markdown="1">
 
 ## Memory-Management {#memory-management}
 
@@ -2868,7 +2818,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="memory" data-tag-name="memory" markdown="1">
 
 ## Memory {#memory}
 
@@ -2886,7 +2836,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="metrics" data-tag-name="metrics" markdown="1">
 
 ## Metrics {#metrics}
 
@@ -2901,7 +2851,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="microservices" data-tag-name="microservices" markdown="1">
 
 ## Microservices {#microservices}
 
@@ -2919,7 +2869,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="mlops" data-tag-name="mlops" markdown="1">
 
 ## MLOPS {#mlops}
 
@@ -2992,7 +2942,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="moe" data-tag-name="moe" markdown="1">
 
 ## Moe {#moe}
 
@@ -3016,7 +2966,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="multi-cloud" data-tag-name="multi-cloud" markdown="1">
 
 ## Multi-Cloud {#multi-cloud}
 
@@ -3031,7 +2981,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="multimodal" data-tag-name="multimodal" markdown="1">
 
 ## Multimodal {#multimodal}
 
@@ -3054,7 +3004,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="nemotron" data-tag-name="nemotron" markdown="1">
 
 ## Nemotron {#nemotron}
 
@@ -3069,7 +3019,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="neocloud" data-tag-name="neocloud" markdown="1">
 
 ## Neocloud {#neocloud}
 
@@ -3142,7 +3092,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="networking" data-tag-name="networking" markdown="1">
 
 ## Networking {#networking}
 
@@ -3168,7 +3118,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="observability" data-tag-name="observability" markdown="1">
 
 ## Observability {#observability}
 
@@ -3190,7 +3140,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="ocr" data-tag-name="ocr" markdown="1">
 
 ## Ocr {#ocr}
 
@@ -3205,7 +3155,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="okf" data-tag-name="okf" markdown="1">
 
 ## OKF {#okf}
 
@@ -3225,7 +3175,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="open-science" data-tag-name="open-science" markdown="1">
 
 ## Open-Science {#open-science}
 
@@ -3240,7 +3190,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="open-source" data-tag-name="open-source" markdown="1">
 
 ## Open-Source {#open-source}
 
@@ -3257,7 +3207,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="open-weights" data-tag-name="open-weights" markdown="1">
 
 ## Open-Weights {#open-weights}
 
@@ -3274,7 +3224,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="openusd" data-tag-name="openusd" markdown="1">
 
 ## Openusd {#openusd}
 
@@ -3289,7 +3239,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="optimization" data-tag-name="optimization" markdown="1">
 
 ## Optimization {#optimization}
 
@@ -3306,7 +3256,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="orchestration" data-tag-name="orchestration" markdown="1">
 
 ## Orchestration {#orchestration}
 
@@ -3321,7 +3271,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="performance-optimization" data-tag-name="performance-optimization" markdown="1">
 
 ## Performance-Optimization {#performance-optimization}
 
@@ -3338,7 +3288,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="performance" data-tag-name="performance" markdown="1">
 
 ## Performance {#performance}
 
@@ -3358,7 +3308,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="platform-engineering" data-tag-name="platform-engineering" markdown="1">
 
 ## Platform-Engineering {#platform-engineering}
 
@@ -3374,7 +3324,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="profiling" data-tag-name="profiling" markdown="1">
 
 ## Profiling {#profiling}
 
@@ -3390,7 +3340,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="python" data-tag-name="python" markdown="1">
 
 ## Python {#python}
 
@@ -3407,7 +3357,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="pytorch" data-tag-name="pytorch" markdown="1">
 
 ## Pytorch {#pytorch}
 
@@ -3426,7 +3376,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="quantization" data-tag-name="quantization" markdown="1">
 
 ## Quantization {#quantization}
 
@@ -3441,7 +3391,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="rag" data-tag-name="rag" markdown="1">
 
 ## RAG {#rag}
 
@@ -3504,7 +3454,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="recommendation-systems" data-tag-name="recommendation-systems" markdown="1">
 
 ## Recommendation-Systems {#recommendation-systems}
 
@@ -3519,7 +3469,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="reinforcement-learning" data-tag-name="reinforcement-learning" markdown="1">
 
 ## Reinforcement-Learning {#reinforcement-learning}
 
@@ -3535,7 +3485,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="release" data-tag-name="release" markdown="1">
 
 ## Release {#release}
 
@@ -3550,7 +3500,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="research" data-tag-name="research" markdown="1">
 
 ## Research {#research}
 
@@ -3566,7 +3516,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="resource-management" data-tag-name="resource-management" markdown="1">
 
 ## Resource-Management {#resource-management}
 
@@ -3583,7 +3533,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="retail" data-tag-name="retail" markdown="1">
 
 ## Retail {#retail}
 
@@ -3598,7 +3548,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="robotics" data-tag-name="robotics" markdown="1">
 
 ## Robotics {#robotics}
 
@@ -3623,7 +3573,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="rust" data-tag-name="rust" markdown="1">
 
 ## Rust {#rust}
 
@@ -3642,7 +3592,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="scheduling" data-tag-name="scheduling" markdown="1">
 
 ## Scheduling {#scheduling}
 
@@ -3659,7 +3609,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="security" data-tag-name="security" markdown="1">
 
 ## Security {#security}
 
@@ -3707,7 +3657,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="serverless" data-tag-name="serverless" markdown="1">
 
 ## Serverless {#serverless}
 
@@ -3728,7 +3678,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="service-mesh" data-tag-name="service-mesh" markdown="1">
 
 ## Service-Mesh {#service-mesh}
 
@@ -3743,7 +3693,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="simulation" data-tag-name="simulation" markdown="1">
 
 ## Simulation {#simulation}
 
@@ -3764,7 +3714,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="skills" data-tag-name="skills" markdown="1">
 
 ## Skills {#skills}
 
@@ -3782,7 +3732,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="slm" data-tag-name="slm" markdown="1">
 
 ## Slm {#slm}
 
@@ -3797,7 +3747,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="sovereign-eu" data-tag-name="sovereign-eu" markdown="1">
 
 ## SOVEREIGN-EU {#sovereign-eu}
 
@@ -3870,7 +3820,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="sre" data-tag-name="sre" markdown="1">
 
 ## SRE {#sre}
 
@@ -3893,7 +3843,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="storage" data-tag-name="storage" markdown="1">
 
 ## Storage {#storage}
 
@@ -3914,7 +3864,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="supply-chain" data-tag-name="supply-chain" markdown="1">
 
 ## Supply-Chain {#supply-chain}
 
@@ -3929,7 +3879,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="tensorrt" data-tag-name="tensorrt" markdown="1">
 
 ## Tensorrt {#tensorrt}
 
@@ -3950,7 +3900,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="terraform" data-tag-name="terraform" markdown="1">
 
 ## Terraform {#terraform}
 
@@ -4003,7 +3953,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="threat-intelligence" data-tag-name="threat-intelligence" markdown="1">
 
 ## Threat-Intelligence {#threat-intelligence}
 
@@ -4018,7 +3968,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="tool-calling" data-tag-name="tool-calling" markdown="1">
 
 ## Tool-Calling {#tool-calling}
 
@@ -4036,7 +3986,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="tooling" data-tag-name="tooling" markdown="1">
 
 ## Tooling {#tooling}
 
@@ -4052,7 +4002,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="tools" data-tag-name="tools" markdown="1">
 
 ## Tools {#tools}
 
@@ -4070,7 +4020,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="transformers" data-tag-name="transformers" markdown="1">
 
 ## Transformers {#transformers}
 
@@ -4086,7 +4036,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="tts" data-tag-name="tts" markdown="1">
 
 ## Tts {#tts}
 
@@ -4101,7 +4051,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="ui" data-tag-name="ui" markdown="1">
 
 ## Ui {#ui}
 
@@ -4117,7 +4067,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="virtualization" data-tag-name="virtualization" markdown="1">
 
 ## Virtualization {#virtualization}
 
@@ -4166,7 +4116,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="vlm" data-tag-name="vlm" markdown="1">
 
 ## Vlm {#vlm}
 
@@ -4181,7 +4131,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="voice-ai" data-tag-name="voice-ai" markdown="1">
 
 ## Voice-Ai {#voice-ai}
 
@@ -4197,7 +4147,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="vulnerability-management" data-tag-name="vulnerability-management" markdown="1">
 
 ## Vulnerability-Management {#vulnerability-management}
 
@@ -4212,7 +4162,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="waf" data-tag-name="waf" markdown="1">
 
 ## Waf {#waf}
 
@@ -4228,7 +4178,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="workflow-automation" data-tag-name="workflow-automation" markdown="1">
 
 ## Workflow-Automation {#workflow-automation}
 
@@ -4244,7 +4194,7 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
-<div class="v2-tag-section" markdown="1">
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="zero-trust" data-tag-name="zero-trust" markdown="1">
 
 ## Zero-Trust {#zero-trust}
 

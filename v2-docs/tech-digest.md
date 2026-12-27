@@ -8,6 +8,30 @@ search:
 !!! tip "Nubenetes Intelligence Digest"
     AI-curated ranking of the most impactful resources, updated monthly.
 
+<div class="nb-digest-controls" markdown="0">
+  <div class="nb-hub-controls__top">
+    <div class="v2-search-wrapper">
+      <label for="nb-digest-search" class="visually-hidden">Search intelligence digest picks</label>
+      <input type="search" id="nb-digest-search" class="v2-search-input" placeholder="Search ranked picks, tools, categories, or architectural rationale..." autocomplete="off" />
+      <kbd class="v2-shortcut-hint" aria-hidden="true">/</kbd>
+      <button type="button" id="nb-digest-clear" class="v2-search-clear" hidden aria-label="Clear search">&times;</button>
+    </div>
+    <span class="nb-hub-status" role="status" aria-live="polite">Showing <strong id="nb-digest-visible">0</strong> of <strong id="nb-digest-total">0</strong> ranked picks</span>
+    <button type="button" id="nb-digest-reset" class="v2-reset-btn" hidden>Reset</button>
+  </div>
+  <div class="nb-digest-pills" role="toolbar" focusgroup="toolbar wrap" aria-label="Filter digest picks by impact tier">
+    <button type="button" class="v2-pill active" data-digest-impact="all" aria-pressed="true"><span class="v2-pill-label">All Tiers</span><span class="v2-pill-count">0</span></button>
+    <button type="button" class="v2-pill" data-digest-impact="critical" aria-pressed="false"><span class="v2-pill-label">🔴 Critical</span><span class="v2-pill-count">0</span></button>
+    <button type="button" class="v2-pill" data-digest-impact="high" aria-pressed="false"><span class="v2-pill-label">🟡 High</span><span class="v2-pill-count">0</span></button>
+    <button type="button" class="v2-pill" data-digest-impact="medium" aria-pressed="false"><span class="v2-pill-label">🔵 Medium</span><span class="v2-pill-count">0</span></button>
+  </div>
+</div>
+
+<div id="nb-digest-empty" class="nb-hub-empty" hidden markdown="0">
+  <p>No ranked digest picks match the active search or impact tier.</p>
+  <button type="button" id="nb-digest-empty-reset" class="v2-reset-btn">Reset filters</button>
+</div>
+
 ## Kubernetes & Orchestration
 
 === "Last 3 Months"

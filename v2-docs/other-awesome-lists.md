@@ -747,5 +747,5 @@ search:
 ---
 💡 **Explore Related:** [Introduction](./introduction.md) | [FAQ](./faq.md) | [Kubernetes](./kubernetes.md)
 
-🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI](./ai.md)
+🔗 **See Also:** [Kubernetes Tools](./kubernetes-tools.md) | [AI Agents & MCP](./ai-agents-mcp.md)
 
