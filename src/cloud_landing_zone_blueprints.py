@@ -6658,6 +6658,8 @@ If you already understand Docker, Kubernetes, and PostgreSQL, you already unders
 
 *IaC PR Runners &amp; Policy Gates:* Pair Terraform/OpenTofu with **[Atlantis](https://www.runatlantis.io/docs/)** (self-hosted PR `plan`/`apply`), `HCP Terraform`, `Spacelift`, or `env0` for locked concurrent state, OPA/Rego policy checks, and drift detection.
 
+> **IaC Anti-Patterns to Discard (2026–2027):** Avoid **imperative PowerShell (`Az.Databricks`) or Bash REST scripts** (no declarative state, drift detection, or safe `plan`/`what-if` preview — effectively *"scripted Click-Ops"*) and avoid **procedural Ansible playbooks** for managing SaaS data warehouses/catalogs (`Databricks`, `Snowflake`) or Kubernetes engines (use Terraform/OpenTofu/Pulumi + `DABs`/`dbt`/`Schemachange` for SaaS, and pull-based **Helm + Operators + Argo CD/Flux** on Kubernetes/OpenShift 5; reserve Ansible strictly for Day-0 bare-metal Linux OS/NVMe host preparation when not running Kubernetes).
+
 #### Five-Platform CI/CD Pipeline Comparison
 
 | CI/CD Platform | Keyless OIDC / Identity Mechanism | PR Preview &amp; Data Diff Gate | Production Approval &amp; Rollback | Primary Enterprise Fit |
