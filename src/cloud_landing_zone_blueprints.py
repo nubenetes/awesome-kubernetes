@@ -510,6 +510,163 @@ az rest --method GET \
 *Official References (HTTP-200 Verified Microsoft Learn Documentation):* [Compare AD DS and Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/fundamentals/compare) · [What Is Hybrid Identity](https://learn.microsoft.com/en-us/entra/identity/hybrid/whatis-hybrid-identity) · [Entra Cloud Sync](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/what-is-cloud-sync) · [Administrative Units](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/administrative-units) · [Restricted Management AUs](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/admin-units-restricted-management) · [Conditional Access Overview](https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview) · [Intune GPO Analytics](https://learn.microsoft.com/en-us/intune/device-configuration/import-group-policy-analytics) · [Entra Joined Devices](https://learn.microsoft.com/en-us/entra/identity/devices/concept-directory-join) · [Hybrid Entra Join](https://learn.microsoft.com/en-us/entra/identity/devices/concept-hybrid-join) · [Windows Autopilot](https://learn.microsoft.com/en-us/autopilot/overview) · [Cloud Kerberos Trust (FIDO2 On-Prem)](https://learn.microsoft.com/en-us/entra/identity/authentication/howto-authentication-passwordless-security-key-on-premises) · [Authentication Methods Overview](https://learn.microsoft.com/en-us/entra/identity/authentication/overview-authentication) · [Federation With AD FS](https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-fed-whatis) · [Migrate Federation to Cloud Auth](https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/migrate-from-federation-to-cloud-authentication) · [Staged Rollout to Cloud Auth](https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-staged-rollout) · [Microsoft Graph Overview](https://learn.microsoft.com/en-us/graph/overview) · [Entra PIM Configuration](https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-configure) · [Emergency Access Accounts](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access) · [Entra Domain Services Overview](https://learn.microsoft.com/en-us/entra/identity/domain-services/overview) · [Entra Private Access (ZTNA)](https://learn.microsoft.com/en-us/entra/global-secure-access/concept-private-access) · [Group Source of Authority](https://learn.microsoft.com/en-us/entra/identity/hybrid/how-to-group-source-of-authority-configure) · [Workload Identity Federation](https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation) · [AKS Entra ID Authorization](https://learn.microsoft.com/en-us/azure/aks/entra-id-authorization) · [Windows Deprecated Features (NTLM)](https://learn.microsoft.com/en-us/windows/whats-new/deprecated-features).
 
 *Cross-Linked Hubs:* [Azure Defense-in-Depth Security Checklist](azure.md#architectural-blueprint-azure-defense-in-depth-security-checklist-app-service-private-aks-sql-storage-and-cosmos-db) · [Azure Storage Architecture](azure.md#architectural-blueprint-microsoft-azure-storage-architecture-access-tiers-redundancy-and-zero-trust-data-protection) · [Shared Multi-Tenant AKS Platform](azure.md#architectural-blueprint-enterprise-shared-kubernetes-platforms-on-azure-aks) · [Zero-Trust Workload Identity and PKI (cert-manager and SPIFFE/SPIRE)](kubernetes-security.md#architectural-blueprint-zero-trust-workload-identity-and-pki-cert-manager-trust-manager-and-spiffe-spire) · [Microsoft Foundry Prompt vs. Hosted Agents](ai-agents-mcp.md#architectural-blueprint-microsoft-foundry-prompt-agents-vs-hosted-agents-configure-vs-code-and-deploy-aks-preview-and-logic-apps).
+
+## Architectural Blueprint: Secretless Cross-Tenant Authentication on Azure — Managed Identities, Multitenant App Registrations, Workload Identity Federation and Azure Container Apps
+
+!!! info "Zero Client Secrets, Zero PFX Certificates, €0.00 Extra Token Exchange — Native Cross-Tenant Trust in Microsoft Entra ID"
+    With **[Microsoft Entra Workload Identity Federation for Managed Identities](https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation-config-app-trust-managed-identity)**, Azure workloads in **Tenant A** (**[Azure Container Apps](https://learn.microsoft.com/en-us/azure/container-apps/managed-identity)**, **[Azure Functions](https://learn.microsoft.com/en-us/azure/app-service/overview-managed-identity)**, **[Automation Accounts](https://learn.microsoft.com/en-us/azure/automation/enable-managed-identity-for-automation)**, and **[AKS](https://learn.microsoft.com/en-us/azure/aks/workload-identity-overview)**) can authenticate securely to resources inside **Tenant B** with **zero stored client secrets or certificates**. A **User-Assigned Managed Identity (UAMI)** in Tenant A issues a short-lived signed JWT (`aud = api://AzureADTokenExchange`) trusted via a **Federated Identity Credential (FIC)** on a **multitenant App Registration (`AzureADMultipleOrgs`)**, which Tenant B consents into a local **Enterprise Application (Service Principal)** governed by least-privilege RBAC.
+
+### 1. Executive Summary and Motivations
+
+Historically, **[Managed Identities](https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/overview)** could only authenticate inside their home Entra ID tenant, forcing cross-tenant integrations onto **static client secrets** or **X.509 PFX certificates**. Those patterns created:
+
+- **Leak and replay exposure:** Static secrets copied into CI/CD variables, `.env` files, or config stores can be exfiltrated and used from anywhere.
+- **Rotation outages:** Expiring secrets (`6–24 months`) and certificates trigger unexpected cross-tenant downtime across customer integrations.
+- **The Key Vault bootstrap paradox:** Even when stored in Tenant A's Key Vault, cross-tenant secrets still require manual creation, rotation, and synchronization per Tenant B customer.
+- **Operational cost:** Replacing static credentials with Entra's native asymmetric token exchange costs **`€0.00`** per token exchange and avoids **`~€2,500–€12,000+/year`** of rotation toil and expiry-incident risk across multi-tenant estates. *(Optional advanced governance via Microsoft Entra Workload ID Premium carries a per-identity add-on fee — ~`€2.75/mo` ≈ `$3/mo` list reference; verify regional EA/CSP pricing.)*
+
+### 2. The 6-Step Cryptographic Flow and 4 Critical Identifiers
+
+1. Workload in **Tenant A** calls the local Managed Identity endpoint for scope `api://AzureADTokenExchange/.default`.
+2. **Tenant A Entra ID** returns a signed short-lived JWT (`iss = https://login.microsoftonline.com/<TENANT_A_ID>/v2.0`, `sub = <UAMI_PRINCIPAL_OBJECT_ID>`, `aud = api://AzureADTokenExchange`).
+3. Workload presents that JWT as `client_assertion` to `https://login.microsoftonline.com/<TENANT_B_ID>/oauth2/v2.0/token` for `<MULTITENANT_APP_CLIENT_ID>`.
+4. **Tenant B Entra ID** validates the signature against Tenant A's FIC (`iss + sub + aud`) and checks that the local **Enterprise Application Service Principal** is active.
+5. **Tenant B Entra ID** returns a standard short-lived OAuth 2.0 access token for the target resource (`storage.azure.com`, `vault.azure.net`, `management.azure.com`, or `graph.microsoft.com`).
+6. Workload calls the Tenant B resource under least-privilege RBAC with full Tenant B sign-in audit logging.
+
+| Identifier | Tenant | Where It Is Used | Common Mistake to Avoid |
+| :--- | :---: | :--- | :--- |
+| **UAMI Client ID** | Tenant A | Passed into `ManagedIdentityCredential(client_id=...)` | Pasting into FIC `subject` (triggers `AADSTS700213`) |
+| **UAMI Principal (Object) ID** | Tenant A | Set as the FIC **`subject`** claim | Using a System-Assigned MI Object ID that dies on app recreate |
+| **Multitenant App Client ID** | Tenant A (global) | `ClientAssertionCredential`, Admin Consent URL, `az ad sp create` | Leaving app as `AzureADMyOrg` (triggers `AADSTS50194`) |
+| **Enterprise App SP Object ID** | Tenant B | `az role assignment create --assignee-object-id` | Trying to assign Tenant A's UAMI Object ID directly in Tenant B |
+
+### 3. Comprehensive Hands-On Tutorial (Azure Container Apps Example)
+
+Based on the **[Cloudtips Azure Container Apps walkthrough](https://cloudtips.nl/cross-tenant-authentication-with-azure-container-apps-managed-identity-and-federated-credentials-361f02cf17a2)** and official **[Microsoft Learn guidance](https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation-config-app-trust-managed-identity)**:
+
+```bash
+# STEP 1 (Tenant A): Create User-Assigned Managed Identity & attach to Azure Container App
+TENANT_A_ID="<TENANT_A_GUID>"
+TENANT_B_ID="<TENANT_B_GUID>"
+RG="rg-crosstenant-demo"
+
+az identity create --name uami-aca-crosstenant --resource-group "$RG" --location westeurope
+UAMI_CLIENT_ID=$(az identity show -n uami-aca-crosstenant -g "$RG" --query clientId -o tsv)
+UAMI_PRINCIPAL_ID=$(az identity show -n uami-aca-crosstenant -g "$RG" --query principalId -o tsv)
+UAMI_ID=$(az identity show -n uami-aca-crosstenant -g "$RG" --query id -o tsv)
+
+az containerapp create \
+  --name aca-cross-tenant-worker \
+  --resource-group "$RG" \
+  --environment cae-prod-weu \
+  --image acr.example.azurecr.io/worker:1.0.0 \
+  --user-assigned "$UAMI_ID" \
+  --env-vars "UAMI_CLIENT_ID=$UAMI_CLIENT_ID" "TARGET_TENANT_ID=$TENANT_B_ID"
+
+# STEP 2 (Tenant A): Create Multitenant App Registration & Federated Identity Credential
+APP_JSON=$(az ad app create --display-name "app-crosstenant-aca-worker" --sign-in-audience "AzureADMultipleOrgs")
+APP_OBJECT_ID=$(echo "$APP_JSON" | jq -r '.id')
+APP_CLIENT_ID=$(echo "$APP_JSON" | jq -r '.appId')
+
+az ad app federated-credential create --id "$APP_OBJECT_ID" --parameters "{
+  \"name\": \"fic-uami-aca-worker\",
+  \"issuer\": \"https://login.microsoftonline.com/${TENANT_A_ID}/v2.0\",
+  \"subject\": \"${UAMI_PRINCIPAL_ID}\",
+  \"audiences\": [\"api://AzureADTokenExchange\"]
+}"
+
+# STEP 3 (Tenant B): Admin Consent (or az ad sp create) + Least-Privilege Azure RBAC
+# Browser consent URL: https://login.microsoftonline.com/<TENANT_B_ID>/adminConsent?client_id=<APP_CLIENT_ID>
+az login --tenant "$TENANT_B_ID"
+SP_OBJECT_ID=$(az ad sp create --id "$APP_CLIENT_ID" --query id -o tsv)
+
+az role assignment create \
+  --assignee-object-id "$SP_OBJECT_ID" \
+  --assignee-principal-type ServicePrincipal \
+  --role "Storage Blob Data Reader" \
+  --scope "/subscriptions/<TENANT_B_SUB_ID>/resourceGroups/<TARGET_RG>/providers/Microsoft.Storage/storageAccounts/<TARGET_STORAGE>"
+```
+
+**Step 4 (Tenant A Workload Code) — Auto-Refreshing `ClientAssertionCredential` Pattern:**
+
+```python
+# Python (azure-identity) — zero secrets, automatic assertion & token refresh
+import os
+from azure.identity import ClientAssertionCredential, ManagedIdentityCredential
+from azure.storage.blob import BlobServiceClient
+
+uami = ManagedIdentityCredential(client_id=os.environ["UAMI_CLIENT_ID"])
+credential = ClientAssertionCredential(
+    tenant_id=os.environ["TARGET_TENANT_ID"],
+    client_id=os.environ["MULTITENANT_APP_CLIENT_ID"],
+    func=lambda: uami.get_token("api://AzureADTokenExchange/.default").token,
+)
+blob_client = BlobServiceClient(
+    account_url="https://<TARGET_STORAGE>.blob.core.windows.net",
+    credential=credential,
+)
+```
+
+```csharp
+// .NET / C# (Azure.Identity) — zero secrets, automatic assertion & token refresh
+var uami = new ManagedIdentityCredential(Environment.GetEnvironmentVariable("UAMI_CLIENT_ID"));
+var credential = new ClientAssertionCredential(
+    tenantId: Environment.GetEnvironmentVariable("TARGET_TENANT_ID"),
+    clientId: Environment.GetEnvironmentVariable("MULTITENANT_APP_CLIENT_ID"),
+    assertionCallback: async cancellationToken =>
+    {
+        var assertion = await uami.GetTokenAsync(
+            new TokenRequestContext(new[] { "api://AzureADTokenExchange/.default" }),
+            cancellationToken);
+        return assertion.Token;
+    });
+```
+
+**Step 5 — Fast `AADSTS` Troubleshooting Matrix:**
+
+| Error Code | Root Cause | Exact Fix |
+| :--- | :--- | :--- |
+| **`AADSTS700211`** | `issuer` URL mismatch (missing `/v2.0` or extra slash) | Set `issuer` strictly to `https://login.microsoftonline.com/<TENANT_A_ID>/v2.0` |
+| **`AADSTS700213`** | `subject` set to UAMI **Client ID** instead of **Principal (Object) ID** | Replace `subject` with `az identity show --query principalId` |
+| **`AADSTS7000229`** | Local Enterprise App Service Principal missing in Tenant B | Run Tenant B Admin Consent URL or `az ad sp create --id <APP_CLIENT_ID>` |
+| **`AADSTS50194`** | Home App Registration is still single-tenant (`AzureADMyOrg`) | Switch `signInAudience` to `AzureADMultipleOrgs` |
+
+### 4. Top 5 Enterprise Scenarios and Use Cases
+
+1. **ISV / SaaS Control Planes:** Container Apps or AKS workloads in the vendor tenant safely manage customer Azure resources across dozens of customer tenants without holding customer secrets.
+2. **Post-M&A Multi-Tenant Subsidiaries:** Corporate automation pulls compliance, billing, and telemetry data during `12–24 month` tenant-coexistence phases.
+3. **Central SOC, SIEM and FinOps Collectors:** Scheduled Functions or Automation Accounts gather Graph, Defender, and Cost Management data across regional tenants.
+4. **Cross-Tenant Serverless Integration:** Event-driven microservices exchange data across partner Storage, Service Bus, or protected APIs.
+5. **Governed Multi-Tenant AI Agents and MCP Servers:** Central AI agent runtimes call scoped subsidiary APIs or Microsoft Graph endpoints with per-workload auditability and instant Tenant B kill-switch revocation.
+
+### 5. Decision Matrix: When to Implement vs. When NOT to Implement
+
+| Pattern | Best For | When NOT to Pick It |
+| :--- | :--- | :--- |
+| **Cross-Tenant MI Federation *(This Blueprint)*** | Headless app-to-resource access across two Entra tenants (`Container Apps`, `Functions`, `Automation`, `AKS`) | Overkill for same-tenant apps or broad MSP subscription ops |
+| **Same-Tenant Managed Identity RBAC** | Workloads and resources inside **one** Entra tenant | Cannot cross tenant boundaries directly |
+| **[Azure Lighthouse](https://learn.microsoft.com/en-us/azure/lighthouse/overview) + PIM** | MSP/Platform teams managing **entire subscriptions/RGs** across customer tenants (human + ARM) | Does not cover Microsoft Graph app auth or fine-grained app APIs |
+| **[Entra B2B / Cross-Tenant Access](https://learn.microsoft.com/en-us/entra/external-id/cross-tenant-access-overview)** | **Human** users collaborating across tenants | Not for headless daemon containers |
+| **External OIDC Federation** | Non-Azure compute (**GitHub Actions, AWS EKS, GCP GKE**) calling Azure | Azure compute should use its own UAMI |
+
+*5 Production Recommendations:*
+
+1. **Always bind to a User-Assigned MI (UAMI)** — never a System-Assigned MI whose Object ID changes if the app is recreated.
+2. **One Multitenant App per workload / blast-radius boundary** — never share one mega-app across unrelated services (and mind the default `20` FICs/app limit).
+3. **Use `ClientAssertionCredential` callbacks** so both the Tenant A assertion JWT and Tenant B token cache and refresh automatically.
+4. **Enforce least privilege + Conditional Access in Tenant B** — grant scoped Resource Group/resource roles to Tenant B's Enterprise App SP, stream sign-in logs to Sentinel, and test instant revocation by disabling the SP in staging.
+5. **Know the on-premises boundary:** Native Entra MI Federation relies on Azure IMDS across public cloud tenants; for air-gapped or on-premises Kubernetes clusters, use **SPIFFE/SPIRE** or an internal OIDC provider.
+
+<center markdown="1">
+
+[![Secretless Cross-Tenant Authentication on Azure — Managed Identities, Multitenant Apps and Entra Workload Identity Federation by Nubenetes](/images/nubenetes_azure_cross_tenant_managed_identity_federation.svg)](/images/nubenetes_azure_cross_tenant_managed_identity_federation.svg)
+
+</center>
+
+*References (Community Walkthrough + HTTP-200 Verified Official Microsoft Learn Documentation):* **[Cloudtips: Cross-Tenant Authentication With Azure Container Apps, Managed Identity and Federated Credentials](https://cloudtips.nl/cross-tenant-authentication-with-azure-container-apps-managed-identity-and-federated-credentials-361f02cf17a2)** · **[Configure an App to Trust a Managed Identity](https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation-config-app-trust-managed-identity)** · **[Entra Workload Identity Federation](https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation)** · **[Managed Identities Overview](https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/overview)** · **[Azure Container Apps Managed Identity](https://learn.microsoft.com/en-us/azure/container-apps/managed-identity)** · **[Convert App to Multitenant](https://learn.microsoft.com/en-us/entra/identity-platform/howto-convert-app-to-be-multi-tenant)** · **[Apps and Service Principals](https://learn.microsoft.com/en-us/entra/identity-platform/app-objects-and-service-principals)** · **[OAuth 2.0 Client Credentials Flow](https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-client-creds-grant-flow)** · **[Python `ClientAssertionCredential`](https://learn.microsoft.com/en-us/python/api/azure-identity/azure.identity.clientassertioncredential?view=azure-python)** · **[.NET `ClientAssertionCredential`](https://learn.microsoft.com/en-us/dotnet/api/azure.identity.clientassertioncredential?view=azure-dotnet)** · **[AKS Workload Identity](https://learn.microsoft.com/en-us/azure/aks/workload-identity-overview)** · **[App Service Managed Identity](https://learn.microsoft.com/en-us/azure/app-service/overview-managed-identity)** · **[Automation Account Managed Identity](https://learn.microsoft.com/en-us/azure/automation/enable-managed-identity-for-automation)** · **[Azure RBAC Role Assignments](https://learn.microsoft.com/en-us/azure/role-based-access-control/role-assignments-steps)** · **[Azure Lighthouse Overview](https://learn.microsoft.com/en-us/azure/lighthouse/overview)** · **[Entra Cross-Tenant Access Overview](https://learn.microsoft.com/en-us/entra/external-id/cross-tenant-access-overview)**.
+
+*Cross-Linked Hubs:* [Active Directory vs. Microsoft Entra ID](azure.md#architectural-blueprint-active-directory-vs-microsoft-entra-id-cloud-and-hybrid-identity-mapping-phased-migration-and-zero-trust-controls) · [Azure Defense-in-Depth Security Checklist](azure.md#architectural-blueprint-azure-defense-in-depth-security-checklist-app-service-private-aks-sql-storage-and-cosmos-db) · [Azure Storage Architecture](azure.md#architectural-blueprint-microsoft-azure-storage-architecture-access-tiers-redundancy-and-zero-trust-data-protection) · [Zero-Trust Workload Identity and PKI (cert-manager and SPIFFE/SPIRE)](kubernetes-security.md#architectural-blueprint-zero-trust-workload-identity-and-pki-cert-manager-trust-manager-and-spiffe-spire) · [Microsoft Foundry Prompt vs. Hosted Agents](ai-agents-mcp.md#architectural-blueprint-microsoft-foundry-prompt-agents-vs-hosted-agents-configure-vs-code-and-deploy-aks-preview-and-logic-apps).
 """,
     "aws.md": """## Architectural Blueprint: AWS Landing Zones (Core vs. Platform)
 

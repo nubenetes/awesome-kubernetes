@@ -1,0 +1,267 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg102" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090E1A"/>
+      <stop offset="52%" stop-color="#0C172B"/>
+      <stop offset="100%" stop-color="#07111F"/>
+    </linearGradient>
+    <linearGradient id="hdr102" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#082442"/>
+      <stop offset="55%" stop-color="#0D2B4E"/>
+      <stop offset="100%" stop-color="#0D3A45"/>
+    </linearGradient>
+    <radialGradient id="gl102a" cx="14%" cy="18%" r="42%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#090E1A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gl102b" cx="86%" cy="80%" r="42%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#090E1A" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arw102b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arw102t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2DD4BF"/>
+    </marker>
+    <marker id="arw102p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#C084FC"/>
+    </marker>
+    <pattern id="dot102" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.8" fill="#334155" fill-opacity="0.28"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1600" height="1120" fill="url(#bg102)"/>
+  <rect width="1600" height="1120" fill="url(#dot102)"/>
+  <rect width="1600" height="1120" fill="url(#gl102a)"/>
+  <rect width="1600" height="1120" fill="url(#gl102b)"/>
+
+  <!-- Header Banner (y=18..106) -->
+  <rect x="28" y="18" width="1544" height="88" rx="14" fill="url(#hdr102)" stroke="#1E4B73" stroke-width="1.5"/>
+  <rect x="28" y="18" width="8" height="88" rx="4" fill="#38BDF8"/>
+  <text x="54" y="57" fill="#F8FAFC" font-size="25.5" font-weight="800" letter-spacing="0.3">SECRETLESS CROSS-TENANT AUTHENTICATION ON AZURE</text>
+  <text x="54" y="85" fill="#93C5FD" font-size="14" font-weight="500">User-Assigned Managed Identity + Multitenant App + Entra Workload Identity Federation · Zero Client Secrets or PFX Certs</text>
+  <rect x="1220" y="40" width="328" height="44" rx="22" fill="#0F172A" stroke="#2DD4BF" stroke-width="1.4"/>
+  <circle cx="1244" cy="62" r="5" fill="#2DD4BF"/>
+  <text x="1259" y="67" fill="#E0F2FE" font-size="12" font-weight="700" letter-spacing="0.7">NUBENETES · ZERO-TRUST AZURE</text>
+
+  <!-- LEFT BOX: TENANT A (x=28..490, y=128..748) -->
+  <rect x="28" y="128" width="462" height="620" rx="14" fill="#0B1324" stroke="#38BDF8" stroke-width="1.6"/>
+  <rect x="28" y="128" width="462" height="38" rx="14" fill="#0C4A6E"/>
+  <rect x="28" y="154" width="462" height="12" fill="#0C4A6E"/>
+  <text x="259" y="152" fill="#F0F9FF" font-size="12.5" font-weight="800" text-anchor="middle" letter-spacing="0.8">TENANT A · SOURCE / WORKLOAD / ISV TENANT</text>
+
+  <!-- Azure Workloads -->
+  <rect x="48" y="182" width="422" height="148" rx="10" fill="#101E36" stroke="#0284C7" stroke-width="1.2"/>
+  <text x="68" y="206" fill="#7DD3FC" font-size="12" font-weight="800" letter-spacing="0.6">SUPPORTED AZURE COMPUTE WORKLOADS</text>
+
+  <rect x="68" y="218" width="212" height="46" rx="7" fill="#0E3454" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="174" y="238" fill="#F0F9FF" font-size="12" font-weight="800" text-anchor="middle">Azure Container Apps</text>
+  <text x="174" y="255" fill="#7DD3FC" font-size="9.8" text-anchor="middle">Featured Walkthrough Example</text>
+
+  <rect x="292" y="218" width="160" height="46" rx="7" fill="#132238" stroke="#475569"/>
+  <text x="372" y="238" fill="#E2E8F0" font-size="11.5" font-weight="700" text-anchor="middle">Azure Functions</text>
+  <text x="372" y="255" fill="#94A3B8" font-size="9.6" text-anchor="middle">Flex / Consumption</text>
+
+  <rect x="68" y="272" width="124" height="44" rx="7" fill="#132238" stroke="#475569"/>
+  <text x="130" y="292" fill="#E2E8F0" font-size="11" font-weight="700" text-anchor="middle">Automation</text>
+  <text x="130" y="307" fill="#94A3B8" font-size="9.3" text-anchor="middle">Runbooks</text>
+
+  <rect x="200" y="272" width="122" height="44" rx="7" fill="#132238" stroke="#475569"/>
+  <text x="261" y="292" fill="#E2E8F0" font-size="11" font-weight="700" text-anchor="middle">AKS Pods</text>
+  <text x="261" y="307" fill="#94A3B8" font-size="9.3" text-anchor="middle">Workload ID</text>
+
+  <rect x="330" y="272" width="122" height="44" rx="7" fill="#132238" stroke="#475569"/>
+  <text x="391" y="292" fill="#E2E8F0" font-size="11" font-weight="700" text-anchor="middle">App Service</text>
+  <text x="391" y="307" fill="#94A3B8" font-size="9.3" text-anchor="middle">&amp; Logic Apps</text>
+
+  <!-- UAMI -->
+  <rect x="48" y="346" width="422" height="106" rx="10" fill="#0F262C" stroke="#2DD4BF" stroke-width="1.4"/>
+  <text x="68" y="370" fill="#5EEAD4" font-size="12" font-weight="800" letter-spacing="0.6">USER-ASSIGNED MANAGED IDENTITY (UAMI)</text>
+  <text x="68" y="391" fill="#F0FDFA" font-size="11.2">• Lifecycle decoupled from Container App / Function</text>
+  <text x="68" y="411" fill="#CBD5E1" font-size="11"><tspan font-weight="700" fill="#99F6E4">Client ID</tspan> → SDK: ManagedIdentityCredential(client_id)</text>
+  <text x="68" y="431" fill="#CBD5E1" font-size="11"><tspan font-weight="700" fill="#FDE68A">Principal (Object) ID</tspan> → FIC subject claim (immutable)</text>
+
+  <!-- Multitenant App Registration + FIC -->
+  <rect x="48" y="468" width="422" height="184" rx="10" fill="#1B1636" stroke="#A78BFA" stroke-width="1.4"/>
+  <text x="68" y="492" fill="#DDD6FE" font-size="12" font-weight="800" letter-spacing="0.6">MULTITENANT APP REGISTRATION (AZURE)</text>
+  <rect x="68" y="502" width="382" height="28" rx="6" fill="#2B1C54" stroke="#8B5CF6"/>
+  <text x="259" y="520" fill="#F5F3FF" font-size="11" font-weight="700" text-anchor="middle">signInAudience = "AzureADMultipleOrgs" (Zero Secrets / Certs)</text>
+
+  <rect x="68" y="540" width="382" height="98" rx="7" fill="#111022" stroke="#C084FC" stroke-width="1"/>
+  <text x="82" y="560" fill="#E9D5FF" font-size="11" font-weight="800">Federated Identity Credential (FIC)</text>
+  <text x="82" y="580" fill="#CBD5E1" font-size="10.2" font-family="monospace">issuer:    https://login.microsoftonline.com/&lt;TENANT_A&gt;/v2.0</text>
+  <text x="82" y="598" fill="#FDE68A" font-size="10.2" font-family="monospace">subject:   &lt;UAMI_PRINCIPAL_OBJECT_ID&gt;</text>
+  <text x="82" y="616" fill="#5EEAD4" font-size="10.2" font-family="monospace">audiences: ["api://AzureADTokenExchange"]</text>
+
+  <!-- Tenant A Entra ID Badge -->
+  <rect x="48" y="668" width="422" height="60" rx="8" fill="#0F1F38" stroke="#38BDF8" stroke-width="1"/>
+  <text x="259" y="693" fill="#7DD3FC" font-size="12" font-weight="800" text-anchor="middle">Tenant A Microsoft Entra ID</text>
+  <text x="259" y="712" fill="#94A3B8" font-size="10.6" text-anchor="middle">Issues signed assertion JWT (short-lived · asymmetric RSA)</text>
+
+  <!-- CENTER: 6-STEP TOKEN EXCHANGE FLOW (x=512..1088, y=128..748) -->
+  <rect x="512" y="128" width="576" height="620" rx="14" fill="#0B1220" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="800" y="154" fill="#2DD4BF" font-size="12" font-weight="800" text-anchor="middle" letter-spacing="1.0">6-STEP CRYPTOGRAPHIC TOKEN EXCHANGE FLOW</text>
+  <text x="800" y="173" fill="#94A3B8" font-size="10.8" text-anchor="middle">ClientAssertionCredential auto-refreshes both tokens — €0.00 extra exchange cost</text>
+
+  <!-- Step 1 -->
+  <rect x="534" y="190" width="532" height="72" rx="9" fill="#0F1D32" stroke="#38BDF8" stroke-width="1.2"/>
+  <circle cx="564" cy="226" r="16" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="564" y="231" fill="#F0F9FF" font-size="12.5" font-weight="800" text-anchor="middle">1</text>
+  <text x="594" y="216" fill="#7DD3FC" font-size="12.8" font-weight="800">Local Managed Identity Assertion Request</text>
+  <text x="594" y="236" fill="#CBD5E1" font-size="11">Container App calls Azure IMDS / identity endpoint via</text>
+  <text x="594" y="252" fill="#5EEAD4" font-size="10.5" font-family="monospace">scope = "api://AzureADTokenExchange/.default"</text>
+  <line x1="490" y1="226" x2="528" y2="226" stroke="#38BDF8" stroke-width="2.2" marker-end="url(#arw102b)"/>
+
+  <!-- Step 2 -->
+  <rect x="534" y="274" width="532" height="72" rx="9" fill="#0F1D32" stroke="#38BDF8" stroke-width="1.2"/>
+  <circle cx="564" cy="310" r="16" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="564" y="315" fill="#F0F9FF" font-size="12.5" font-weight="800" text-anchor="middle">2</text>
+  <text x="594" y="300" fill="#7DD3FC" font-size="12.8" font-weight="800">Tenant A Issues Signed JWT Client Assertion</text>
+  <text x="594" y="320" fill="#CBD5E1" font-size="11">Contains <tspan font-weight="700" fill="#F8FAFC">iss</tspan> = Tenant A v2.0, <tspan font-weight="700" fill="#FDE68A">sub</tspan> = UAMI Object ID,</text>
+  <text x="594" y="336" fill="#CBD5E1" font-size="11">and <tspan font-weight="700" fill="#5EEAD4">aud</tspan> = api://AzureADTokenExchange (no secret used)</text>
+
+  <!-- Step 3 -->
+  <rect x="534" y="358" width="532" height="76" rx="9" fill="#171430" stroke="#A78BFA" stroke-width="1.2"/>
+  <circle cx="564" cy="396" r="16" fill="#3B0764" stroke="#C084FC" stroke-width="1.4"/>
+  <text x="564" y="401" fill="#FAF5FF" font-size="12.5" font-weight="800" text-anchor="middle">3</text>
+  <text x="594" y="384" fill="#DDD6FE" font-size="12.8" font-weight="800">Present Assertion to Tenant B Token Endpoint</text>
+  <text x="594" y="404" fill="#CBD5E1" font-size="10.6" font-family="monospace">POST login.microsoftonline.com/&lt;TENANT_B&gt;/oauth2/v2.0/token</text>
+  <text x="594" y="422" fill="#E9D5FF" font-size="10.6">grant_type=client_credentials + client_id=&lt;APP_CLIENT_ID&gt; + JWT</text>
+  <line x1="490" y1="540" x2="528" y2="412" stroke="#C084FC" stroke-width="1.8" stroke-dasharray="5,3" marker-end="url(#arw102p)"/>
+
+  <!-- Step 4 -->
+  <rect x="534" y="446" width="532" height="76" rx="9" fill="#171430" stroke="#A78BFA" stroke-width="1.2"/>
+  <circle cx="564" cy="484" r="16" fill="#3B0764" stroke="#C084FC" stroke-width="1.4"/>
+  <text x="564" y="489" fill="#FAF5FF" font-size="12.5" font-weight="800" text-anchor="middle">4</text>
+  <text x="594" y="472" fill="#DDD6FE" font-size="12.8" font-weight="800">Cross-Tenant Trust &amp; FIC Verification</text>
+  <text x="594" y="492" fill="#CBD5E1" font-size="11">Tenant B checks signature, matches <tspan font-weight="700" fill="#F8FAFC">iss + sub + aud</tspan> against</text>
+  <text x="594" y="509" fill="#CBD5E1" font-size="11">Tenant A FIC, and verifies Tenant B Enterprise App is enabled</text>
+  <line x1="1066" y1="484" x2="1104" y2="484" stroke="#C084FC" stroke-width="2.2" marker-end="url(#arw102p)"/>
+
+  <!-- Step 5 -->
+  <rect x="534" y="534" width="532" height="72" rx="9" fill="#0F262C" stroke="#2DD4BF" stroke-width="1.2"/>
+  <circle cx="564" cy="570" r="16" fill="#134E4A" stroke="#2DD4BF" stroke-width="1.4"/>
+  <text x="564" y="575" fill="#F0FDFA" font-size="12.5" font-weight="800" text-anchor="middle">5</text>
+  <text x="594" y="560" fill="#5EEAD4" font-size="12.8" font-weight="800">Tenant B Issues Resource Access Token</text>
+  <text x="594" y="580" fill="#CBD5E1" font-size="11">Standard short-lived OAuth 2.0 bearer token scoped to</text>
+  <text x="594" y="596" fill="#99F6E4" font-size="10.4" font-family="monospace">storage.azure.com | vault.azure.net | graph.microsoft.com</text>
+
+  <!-- Step 6 -->
+  <rect x="534" y="618" width="532" height="74" rx="9" fill="#0F262C" stroke="#2DD4BF" stroke-width="1.4"/>
+  <circle cx="564" cy="655" r="16" fill="#134E4A" stroke="#2DD4BF" stroke-width="1.4"/>
+  <text x="564" y="660" fill="#F0FDFA" font-size="12.5" font-weight="800" text-anchor="middle">6</text>
+  <text x="594" y="644" fill="#5EEAD4" font-size="12.8" font-weight="800">Authorized Cross-Tenant API Call + Audit Trail</text>
+  <text x="594" y="664" fill="#CBD5E1" font-size="11">Reads/writes Tenant B resources via least-privilege RBAC.</text>
+  <text x="594" y="681" fill="#FDE68A" font-size="10.6" font-weight="700">0 Secrets · 0 PFX Certs · Instant Revocation in Tenant B</text>
+  <line x1="1066" y1="655" x2="1104" y2="655" stroke="#2DD4BF" stroke-width="2.4" marker-end="url(#arw102t)"/>
+
+  <!-- Bottom note inside center -->
+  <rect x="534" y="702" width="532" height="32" rx="6" fill="#101828" stroke="#334155"/>
+  <text x="800" y="722" fill="#93C5FD" font-size="10.4" font-weight="600" text-anchor="middle">AADSTS Traps: 700211 (missing /v2.0) · 700213 (Client ID != Object ID) · 7000229 (no Tenant B SP)</text>
+
+  <!-- RIGHT BOX: TENANT B (x=1110..1572, y=128..748) -->
+  <rect x="1110" y="128" width="462" height="620" rx="14" fill="#0B1324" stroke="#2DD4BF" stroke-width="1.6"/>
+  <rect x="1110" y="128" width="462" height="38" rx="14" fill="#115E59"/>
+  <rect x="1110" y="154" width="462" height="12" fill="#115E59"/>
+  <text x="1341" y="152" fill="#F0FDFA" font-size="12.5" font-weight="800" text-anchor="middle" letter-spacing="0.8">TENANT B · TARGET / CUSTOMER / RESOURCE</text>
+
+  <!-- Admin Consent & Enterprise App -->
+  <rect x="1130" y="182" width="422" height="134" rx="10" fill="#0F262C" stroke="#2DD4BF" stroke-width="1.3"/>
+  <text x="1150" y="206" fill="#5EEAD4" font-size="12" font-weight="800" letter-spacing="0.6">ADMIN CONSENT &amp; ENTERPRISE APP</text>
+  <text x="1150" y="229" fill="#F0FDFA" font-size="11.2">1. Tenant B admin visits Admin Consent URL</text>
+  <text x="1150" y="248" fill="#CBD5E1" font-size="10.2" font-family="monospace">/&lt;TENANT_B&gt;/adminConsent?client_id=&lt;APP_ID&gt;</text>
+  <text x="1150" y="272" fill="#F0FDFA" font-size="11.2">2. Creates local <tspan font-weight="700" fill="#99F6E4">Enterprise Application (SP)</tspan></text>
+  <text x="1150" y="294" fill="#FDE68A" font-size="10.6" font-weight="700">Disable / delete SP = instant kill-switch!</text>
+
+  <!-- RBAC & Resources -->
+  <rect x="1130" y="332" width="422" height="218" rx="10" fill="#101E36" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="1150" y="356" fill="#7DD3FC" font-size="12" font-weight="800" letter-spacing="0.6">LEAST-PRIVILEGE RBAC &amp; RESOURCES</text>
+  <text x="1150" y="376" fill="#94A3B8" font-size="10.5">Assigned to Tenant B SP Object ID (never Tenant A UAMI)</text>
+
+  <rect x="1150" y="390" width="184" height="58" rx="7" fill="#132238" stroke="#0284C7"/>
+  <text x="1242" y="414" fill="#E0F2FE" font-size="11.6" font-weight="700" text-anchor="middle">Storage / ADLS Gen2</text>
+  <text x="1242" y="433" fill="#7DD3FC" font-size="9.6" text-anchor="middle">Storage Blob Data Reader</text>
+
+  <rect x="1348" y="390" width="184" height="58" rx="7" fill="#132238" stroke="#0284C7"/>
+  <text x="1440" y="414" fill="#E0F2FE" font-size="11.6" font-weight="700" text-anchor="middle">Azure Key Vault</text>
+  <text x="1440" y="433" fill="#7DD3FC" font-size="9.6" text-anchor="middle">Key Vault Secrets User</text>
+
+  <rect x="1150" y="460" width="184" height="58" rx="7" fill="#132238" stroke="#0284C7"/>
+  <text x="1242" y="484" fill="#E0F2FE" font-size="11.6" font-weight="700" text-anchor="middle">Microsoft Graph</text>
+  <text x="1242" y="503" fill="#7DD3FC" font-size="9.6" text-anchor="middle">Scoped Application Roles</text>
+
+  <rect x="1348" y="460" width="184" height="58" rx="7" fill="#132238" stroke="#0284C7"/>
+  <text x="1440" y="484" fill="#E0F2FE" font-size="11.6" font-weight="700" text-anchor="middle">ARM / Subscriptions</text>
+  <text x="1440" y="503" fill="#7DD3FC" font-size="9.6" text-anchor="middle">Reader / Custom Role</text>
+
+  <text x="1341" y="538" fill="#99F6E4" font-size="10.2" font-weight="700" text-anchor="middle">Prefer Private Endpoints + Scoped Resource Group RBAC</text>
+
+  <!-- Zero-Trust Governance -->
+  <rect x="1130" y="566" width="422" height="162" rx="10" fill="#1B1636" stroke="#A78BFA" stroke-width="1.2"/>
+  <text x="1150" y="590" fill="#DDD6FE" font-size="12" font-weight="800" letter-spacing="0.6">TENANT B ZERO-TRUST &amp; AUDIT</text>
+  <text x="1150" y="616" fill="#CBD5E1" font-size="11.2">• Workload Identity Conditional Access (IP / risk)</text>
+  <text x="1150" y="638" fill="#CBD5E1" font-size="11.2">• Entra Service Principal Sign-In Logs → Sentinel</text>
+  <text x="1150" y="660" fill="#CBD5E1" font-size="11.2">• Tenant B owns consent, RBAC &amp; revocation</text>
+  <text x="1150" y="684" fill="#FDE68A" font-size="10.8" font-weight="700">Note: 20 FICs/app default limit — 1 app per workload</text>
+  <text x="1150" y="707" fill="#C4B5FD" font-size="10.3">Workload ID Premium optional (~€2.75/mo per identity)</text>
+
+  <!-- BOTTOM STRIP: 4 ARCHITECT DECISION CARDS (y=770..1072) -->
+  <rect x="28" y="770" width="1544" height="302" rx="14" fill="#0B1220" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="48" y="798" fill="#38BDF8" font-size="12" font-weight="800" letter-spacing="1.2">ARCHITECT DECISION GUIDE: MOTIVATIONS, USE CASES, GOLDEN RULES &amp; WHEN NOT TO USE</text>
+  <text x="1552" y="798" fill="#94A3B8" font-size="11.5" font-weight="600" text-anchor="end">Zero Secrets · Zero Cert Rotation · €0.00 Extra Token Exchange</text>
+
+  <!-- Card 1 -->
+  <rect x="48" y="816" width="364" height="236" rx="10" fill="#111C30" stroke="#38BDF8" stroke-width="1.2"/>
+  <rect x="48" y="816" width="364" height="5" rx="2.5" fill="#38BDF8"/>
+  <text x="68" y="846" fill="#7DD3FC" font-size="11" font-weight="800">01 · MOTIVATIONS</text>
+  <text x="68" y="872" fill="#F8FAFC" font-size="14.5" font-weight="700">Kill Client Secrets Forever</text>
+  <text x="68" y="900" fill="#CBD5E1" font-size="11.7">• Eliminates leaked secrets &amp; static PFX certs</text>
+  <text x="68" y="920" fill="#CBD5E1" font-size="11.7">• Ends Friday-night secret-expiry outages</text>
+  <text x="68" y="940" fill="#CBD5E1" font-size="11.7">• Solves the Key Vault bootstrap paradox</text>
+  <text x="68" y="960" fill="#CBD5E1" font-size="11.7">• Saves ~€2.5k–€12k+/yr in rotation toil</text>
+  <rect x="68" y="986" width="324" height="44" rx="6" fill="#0C2438" stroke="#0284C7"/>
+  <text x="230" y="1013" fill="#BAE6FD" font-size="11" font-weight="700" text-anchor="middle">Native Entra Asymmetric JWT Exchange (€0.00)</text>
+
+  <!-- Card 2 -->
+  <rect x="428" y="816" width="364" height="236" rx="10" fill="#111C30" stroke="#2DD4BF" stroke-width="1.2"/>
+  <rect x="428" y="816" width="364" height="5" rx="2.5" fill="#2DD4BF"/>
+  <text x="448" y="846" fill="#5EEAD4" font-size="11" font-weight="800">02 · COMMON USE CASES</text>
+  <text x="448" y="872" fill="#F8FAFC" font-size="14.5" font-weight="700">Top 5 Enterprise Scenarios</text>
+  <text x="448" y="900" fill="#CBD5E1" font-size="11.7">• ISV / SaaS control planes → customer tenants</text>
+  <text x="448" y="920" fill="#CBD5E1" font-size="11.7">• Post-M&amp;A subsidiary reporting &amp; sync</text>
+  <text x="448" y="940" fill="#CBD5E1" font-size="11.7">• Central SOC / SIEM / FinOps collectors</text>
+  <text x="448" y="960" fill="#CBD5E1" font-size="11.7">• Cross-tenant AI agents &amp; MCP servers</text>
+  <rect x="448" y="986" width="324" height="44" rx="6" fill="#0B2A2B" stroke="#0D9488"/>
+  <text x="610" y="1013" fill="#CCFBF1" font-size="11" font-weight="700" text-anchor="middle">Container Apps · Functions · Automation · AKS</text>
+
+  <!-- Card 3 -->
+  <rect x="808" y="816" width="364" height="236" rx="10" fill="#111C30" stroke="#A78BFA" stroke-width="1.2"/>
+  <rect x="808" y="816" width="364" height="5" rx="2.5" fill="#A78BFA"/>
+  <text x="828" y="846" fill="#DDD6FE" font-size="11" font-weight="800">03 · GOLDEN RULES</text>
+  <text x="828" y="872" fill="#F8FAFC" font-size="14.5" font-weight="700">Design for Safety &amp; Refresh</text>
+  <text x="828" y="900" fill="#CBD5E1" font-size="11.7">• Always use UAMI (never System-Assigned)</text>
+  <text x="828" y="920" fill="#CBD5E1" font-size="11.7">• FIC subject = UAMI Principal (Object) ID</text>
+  <text x="828" y="940" fill="#CBD5E1" font-size="11.7">• Wrap in ClientAssertionCredential callback</text>
+  <text x="828" y="960" fill="#CBD5E1" font-size="11.7">• 1 multitenant app per workload boundary</text>
+  <rect x="828" y="986" width="324" height="44" rx="6" fill="#1E1436" stroke="#7C3AED"/>
+  <text x="990" y="1013" fill="#EDE9FE" font-size="11" font-weight="700" text-anchor="middle">Automate FICs + RBAC via Bicep / Terraform</text>
+
+  <!-- Card 4 -->
+  <rect x="1188" y="816" width="364" height="236" rx="10" fill="#111C30" stroke="#F59E0B" stroke-width="1.2"/>
+  <rect x="1188" y="816" width="364" height="5" rx="2.5" fill="#F59E0B"/>
+  <text x="1208" y="846" fill="#FCD34D" font-size="11" font-weight="800">04 · WHEN NOT TO USE</text>
+  <text x="1208" y="872" fill="#F8FAFC" font-size="14.5" font-weight="700">Pick the Simpler Native Tool</text>
+  <text x="1208" y="900" fill="#CBD5E1" font-size="11.7">• Same tenant → direct Managed Identity RBAC</text>
+  <text x="1208" y="920" fill="#CBD5E1" font-size="11.7">• Broad MSP subs → Azure Lighthouse + PIM</text>
+  <text x="1208" y="940" fill="#CBD5E1" font-size="11.7">• Human users → Entra B2B / Cross-Tenant Sync</text>
+  <text x="1208" y="960" fill="#CBD5E1" font-size="11.7">• Air-gapped / on-prem K8s → SPIFFE/SPIRE</text>
+  <rect x="1208" y="986" width="324" height="44" rx="6" fill="#2A1F10" stroke="#D97706"/>
+  <text x="1370" y="1013" fill="#FDE68A" font-size="11" font-weight="700" text-anchor="middle">Non-Azure CI/K8s → External OIDC Federation</text>
+
+  <!-- Footer -->
+  <text x="32" y="1098" fill="#64748B" font-size="11.5" font-weight="600">Nubenetes Visual Architecture Blueprint #102 · Secretless Cross-Tenant Authentication on Azure · Microsoft Learn &amp; Cloudtips Referenced</text>
+  <text x="1568" y="1098" fill="#38BDF8" font-size="11.5" font-weight="700" text-anchor="end">nubenetes.com/azure/</text>
+</svg>

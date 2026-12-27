@@ -897,6 +897,14 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 - [denniszielke.medium.com: Using Azure Container Apps at scale instead of your building your own NaaS on top of K8s?](https://denniszielke.medium.com/using-azure-container-apps-at-scale-instead-of-your-building-your-own-naas-on-top-of-k8s-7c4760c2511f)
   - **(2026)** [Deploying an AI Application on Azure Container Apps](https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/deploying-an-ai-application-on-azure-container-apps/ba-p/4572612) 🌟 - Incremental production-readiness blueprint for packaging and securing AI applications such as Streamlit prototypes on Azure Container Apps.
 
+<center markdown="1">
+
+[![Secretless Cross-Tenant Authentication on Azure — Managed Identities, Multitenant Apps and Entra Workload Identity Federation by Nubenetes](/images/nubenetes_azure_cross_tenant_managed_identity_federation.svg)](https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation-config-app-trust-managed-identity)
+
+</center>
+
+> **Architectural Blueprint ([V2 Azure Hub — Complete Tutorial, CLI, Python/.NET & Decision Matrix](/azure/#architectural-blueprint-secretless-cross-tenant-authentication-on-azure-managed-identities-multitenant-app-registrations-workload-identity-federation-and-azure-container-apps) · [Microsoft Learn: App Trust Managed Identity](https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation-config-app-trust-managed-identity) · [Cloudtips Container Apps Guide](https://cloudtips.nl/cross-tenant-authentication-with-azure-container-apps-managed-identity-and-federated-credentials-361f02cf17a2)):** Secretless cross-tenant authentication combining a **Tenant A User-Assigned Managed Identity**, a **multitenant App Registration (`AzureADMultipleOrgs`)**, a **Federated Identity Credential (`api://AzureADTokenExchange`)**, and a **Tenant B Enterprise Application** with least-privilege RBAC — zero client secrets, zero PFX certificates, `AADSTS` troubleshooting, top 5 enterprise scenarios, and when to prefer direct MI RBAC, Azure Lighthouse, or Entra B2B.
+
 ## Azure Container Instances
 
 - [azure.microsoft.com: Azure Container Instances](https://azure.microsoft.com/en-us/products/container-instances) Launch containers with hypervisor isolation
