@@ -12,8 +12,8 @@
     "[LLM]",
     "[CLOUD-AI]",
     "[DE FACTO STANDARD]",
-    "[GPU]",
     "[ENTERPRISE-STABLE]",
+    "[GPU]",
     "[GUIDE]"
   ],
   "resources": [
@@ -450,6 +450,21 @@
       "summary": "Free ($0 / €0.00) open-source NVIDIA DLI workshop teaching LangChain structured-output pipelines, custom tool calling, agent scaffolding, and OpenAI-compatible NVIDIA API workflows."
     },
     {
+      "title": "NVIDIA Garak (LLM Vulnerability Scanner)",
+      "url": "https://github.com/NVIDIA/garak",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 13420,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[ENTERPRISE-STABLE]",
+        "[GPU]",
+        "[LLM]"
+      ],
+      "summary": "**Free (`$0` / `€0.00`, Apache-2.0)**. Open-source LLM red-teaming and vulnerability scanner (\"Nmap for LLMs\") with 190+ probes to detect jailbreaks (`dan`, `encoding`), prompt injection (`promptinject`), data leakage (`leakreplay`), hallucinated packages, and toxic outputs aligned with the OWASP Top 10 for LLM Applications; relevant because it shifts AI security left into CI/CD pipelines before models or agentic apps reach production."
+    },
+    {
       "title": "github.com/tensorchord/Awesome-LLMOps: Awesome LLMOps",
       "url": "https://github.com/tensorchord/Awesome-LLMOps",
       "year": "2023",
@@ -716,19 +731,6 @@
         "[EMERGING]"
       ],
       "summary": "Enterprise case study detailing how Gulf Air scaled voice and chat AI agents for its Falcon Eye application using ~10,000 evaluation scenarios in Microsoft Foundry."
-    },
-    {
-      "title": "Hosted agents in Foundry Agent Service at Ignite 2026: from pilot to production inside your enterprise boundaries",
-      "url": "https://devblogs.microsoft.com/foundry/hosted-agents-foundry-agent-service-ignite-2026",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]"
-      ],
-      "summary": "Production-grade runtime enhancements for Foundry Hosted Agents including shared subnet IPs, egress controls, private CA trust, BYO-AKS deployment, resilient execution, and memory snapshots."
     }
   ]
 }

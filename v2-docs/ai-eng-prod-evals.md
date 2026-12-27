@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Production Evals, LLMOps and Observability (AI Engineering Pillar 4)"
 dimension: "AI"
-resource_count: 32
-fresh_2025_2026_count: 32
+resource_count: 31
+fresh_2025_2026_count: 31
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai-eng-prod-evals.md"
@@ -15,7 +15,7 @@ search:
 # Production Evals, LLMOps and Observability (AI Engineering Pillar 4)
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">AI</span><span class="v2-intel-chip"><strong>32</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>32</strong> Fresh (2025–2026)</span><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 32 Links ↓</a><a class="v2-intel-v1" href="/v1/ai-eng-prod-evals/">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">AI</span><span class="v2-intel-chip"><strong>31</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>31</strong> Fresh (2025–2026)</span><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 31 Links ↓</a><a class="v2-intel-v1" href="/v1/ai-eng-prod-evals/">📚 V1 Archive ↗</a></div>
 </div>
 
 !!! abstract "Deep-Dive Topic Pages"
@@ -109,7 +109,6 @@ Integrating AI into **CI/CD (`16.7%`)** means running automated golden-dataset e
   - **(2026)** [Promptfoo v0.127.0 (LLM Evaluation and Red Teaming CLI)](https://github.com/promptfoo/promptfoo/releases/tag/0.127.0) <span class='md-tag md-tag--info'>⭐ 28k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-12-13'>🟢 2026-12</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — Maintenance and security-hardening release for Promptfoo updating proxy-agent behavior and enforcing modern Node.js runtime baselines.
   - **(2026)** [Agent Optimizer in Microsoft Foundry: From Evaluation to a Better Agent](https://techcommunity.microsoft.com/blog/-/agent-optimizer-in-microsoft-foundry-from-evaluation-to-a-better/4576836) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> — Walkthrough of Microsoft Foundry Agent Optimizer for automated evaluation-driven tuning of agent instructions, tool descriptions, and model selection.
   - **(2026)** [Anthropic: Demystifying Evals for AI Agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Engineering patterns for designing deterministic graders, model-based judges, and agent test suites.
-  - **(2026)** [Arize Phoenix Documentation](https://docs.arize.com/phoenix) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Open-source AI observability, OpenTelemetry tracing, and evaluation platform.
   - **(2026)** [AutoFA: Towards Targeted AI Improvement](https://huggingface.co/blog/nvidia/autofa) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — NVIDIA's open-source evaluation diagnostic toolkit pairing a fixed taxonomy judge with an agentic coding loop that generates reusable Python detectors to uncover root-cause model and benchmark failures.
   - **(2026)** [Catch AI brand safety risks](https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Production engineering blueprint from Google Cloud FDE detailing layered AI guardrails, embedding-based outlier detection, and multi-tier stratified sampling.
   - **(2026)** [CWE-bench v2: More Coverage, Quality, and Transparency](https://huggingface.co/blog/cwe-bench) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Collinear AI open-sources 100 deterministic, Docker-sandboxed audit-and-patch cybersecurity tasks spanning 91 CWEs for evaluating AI coding agents.

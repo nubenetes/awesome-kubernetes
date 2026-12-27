@@ -659393,7 +659393,7 @@ https://www.redhat.com/en/blog/now-available-red-hat-ansible-automation-platform
   resource_type: Release Notes
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -659415,6 +659415,7 @@ https://www.redhat.com/en/blog/now-available-red-hat-ansible-automation-platform
   - ansible.md
   youtube_mosaic: {}
   category: ansible
+  duplicate_of: https://www.redhat.com/en/technologies/management/ansible
 https://www.redhat.com/en/blog/announcing-the-red-hat-enterprise-linux-certified-ansible-collection:
   title: "ansible.com: Announcing the Red Hat Enterprise Linux Certified Ansible Collection
     \U0001F31F"
@@ -765886,7 +765887,7 @@ https://docs.arize.com/phoenix:
   resource_type: Reference
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -765907,6 +765908,7 @@ https://docs.arize.com/phoenix:
   v2_locations:
   - ai-eng-prod-evals.md
   youtube_mosaic: {}
+  duplicate_of: https://arize.com/docs/phoenix
 https://opentelemetry.io/docs/specs/semconv/gen-ai:
   title: OpenTelemetry GenAI Semantic Conventions
   description: "\U0001F31F - Vendor-neutral telemetry standard for LLM spans, token
@@ -797248,6 +797250,9 @@ https://github.com/ops0-ai/oxid:
   v2_locations:
   - terraform.md
   youtube_mosaic: {}
+  gh_stars: 90
+  gh_pushed: '2026-12-27T10:15:18Z'
+  gh_license: Apache-2.0
 https://github.com/NVIDIA/garak:
   title: NVIDIA Garak (LLM Vulnerability Scanner)
   description: "\U0001F31F - **Free (`$0` / `€0.00`, Apache-2.0)**. Open-source LLM
@@ -797283,7 +797288,7 @@ https://github.com/NVIDIA/garak:
   - AI
   - LLMOps
   tags:
-  - '[EMERGING]'
+  - '[ENTERPRISE-STABLE]'
   - '[GPU]'
   - '[LLM]'
   v1_locations:
@@ -797291,6 +797296,9 @@ https://github.com/NVIDIA/garak:
   v2_locations:
   - ai.md
   youtube_mosaic: {}
+  gh_stars: 13420
+  gh_pushed: '2026-12-22T20:49:28Z'
+  gh_license: Apache-2.0
 https://labs.snowops.net:
   title: 'labs.snowops.net: SnowOps Labs, practise Kubernetes troubleshooting on a
     local cluster'
@@ -797364,6 +797372,9 @@ https://github.com/rahulwagh/kubernetes-ip-calculator:
   v2_locations:
   - kubernetes-tools.md
   youtube_mosaic: {}
+  gh_stars: 1
+  gh_pushed: '2026-12-14T08:32:25Z'
+  gh_license: MIT
 https://depot.dev/docs/container-builds/overview:
   title: 'Depot: Remote Container Builds'
   description: '- Hosted build service (commercial) that runs `docker build`, `docker
@@ -797749,7 +797760,7 @@ https://www.anthropic.com/research/building-effective-agents:
   resource_type: Reference
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -797770,6 +797781,7 @@ https://www.anthropic.com/research/building-effective-agents:
   v2_locations:
   - forward-deployed-engineering.md
   youtube_mosaic: {}
+  duplicate_of: https://www.anthropic.com/engineering/building-effective-agents
 https://www.anthropic.com/research/effective-context-engineering-for-ai-agents:
   title: 'Anthropic: Effective Context Engineering for AI Agents'
   description: "\U0001F31F - Core guidance on curating bounded, high-signal context
@@ -797815,7 +797827,7 @@ https://code.claude.com/docs/en/best-practices:
   resource_type: Reference
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -797836,6 +797848,7 @@ https://code.claude.com/docs/en/best-practices:
   v2_locations:
   - forward-deployed-engineering.md
   youtube_mosaic: {}
+  duplicate_of: https://github.com/shanraisshan/claude-code-best-practice
 https://github.com/microsoft/mcp:
   title: Microsoft MCP Server Catalog (microsoft/mcp)
   description: "\U0001F31F - Official MIT-licensed catalog of Microsoft Model Context
@@ -797865,13 +797878,16 @@ https://github.com/microsoft/mcp:
   - Forward Deployed Engineering (FDE)
   - MCP Agent Skills and Grounded Cloud Architecture Tooling
   tags:
-  - '[EMERGING]'
+  - '[ENTERPRISE-STABLE]'
   - '[MCP]'
   v1_locations:
   - docs/forward-deployed-engineering.md
   v2_locations:
   - forward-deployed-engineering.md
   youtube_mosaic: {}
+  gh_stars: 3956
+  gh_pushed: '2026-12-25T06:30:19Z'
+  gh_license: MIT
 https://learn.microsoft.com/en-us/training/support/mcp:
   title: Microsoft Learn MCP Server Documentation
   description: "\U0001F31F - Official reference for connecting AI agents directly
@@ -798407,6 +798423,9 @@ https://github.com/kubevirt/containerized-data-importer:
   v2_locations:
   - vmware-exit-virtualization.md
   youtube_mosaic: {}
+  gh_stars: 545
+  gh_pushed: '2026-12-22T18:56:14Z'
+  gh_license: Apache-2.0
 https://github.com/kubevirt/hyperconverged-cluster-operator:
   title: 'GitHub: kubevirt/hyperconverged-cluster-operator (HCO)'
   description: "\U0001F31F - Umbrella operator simplifying single-CR installation,
@@ -798442,6 +798461,9 @@ https://github.com/kubevirt/hyperconverged-cluster-operator:
   v2_locations:
   - vmware-exit-virtualization.md
   youtube_mosaic: {}
+  gh_stars: 193
+  gh_pushed: '2026-12-25T06:16:40Z'
+  gh_license: Apache-2.0
 https://kubev2v.github.io/forklift-documentation:
   title: Konveyor Forklift (Upstream MTV) Official Documentation
   description: "\U0001F31F - Official documentation for the upstream Migration Toolkit
@@ -798515,6 +798537,9 @@ https://github.com/kubev2v/forklift:
   v2_locations:
   - vmware-exit-virtualization.md
   youtube_mosaic: {}
+  gh_stars: 220
+  gh_pushed: '2026-12-27T09:23:27Z'
+  gh_license: Apache-2.0
 https://github.com/kubev2v/forklift-console-plugin:
   title: 'GitHub: kubev2v/forklift-console-plugin'
   description: "\U0001F31F - OpenShift Web Console UI plugin enabling guided migration
@@ -798549,6 +798574,9 @@ https://github.com/kubev2v/forklift-console-plugin:
   v2_locations:
   - vmware-exit-virtualization.md
   youtube_mosaic: {}
+  gh_stars: 11
+  gh_pushed: '2026-12-27T09:13:50Z'
+  gh_license: Apache-2.0
 https://github.com/kubev2v/migration-planner:
   title: 'GitHub: kubev2v/migration-planner'
   description: "\U0001F31F - Open-source assessment engine ingesting RVTools `.xlsx`
@@ -798585,6 +798613,9 @@ https://github.com/kubev2v/migration-planner:
   v2_locations:
   - vmware-exit-virtualization.md
   youtube_mosaic: {}
+  gh_stars: 12
+  gh_pushed: '2026-12-27T07:21:23Z'
+  gh_license: Apache-2.0
 https://www.redhat.com/en/technologies/management/ansible:
   title: Red Hat Ansible Automation Platform
   description: "\U0001F31F - Enterprise automation plane integrating pre/post migration
@@ -798658,6 +798689,9 @@ https://github.com/openshift/oadp-operator:
   v2_locations:
   - vmware-exit-virtualization.md
   youtube_mosaic: {}
+  gh_stars: 95
+  gh_pushed: '2026-12-23T03:23:07Z'
+  gh_license: Apache-2.0
 https://github.com/kubevirt/kubevirt-velero-plugin:
   title: 'GitHub: kubevirt/kubevirt-velero-plugin'
   description: "\U0001F31F - Velero plugin enabling crash-consistent VM and PVC backup/restore
@@ -798694,6 +798728,9 @@ https://github.com/kubevirt/kubevirt-velero-plugin:
   v2_locations:
   - vmware-exit-virtualization.md
   youtube_mosaic: {}
+  gh_stars: 50
+  gh_pushed: '2026-12-21T10:38:23Z'
+  gh_license: Apache-2.0
 https://github.com/nmstate/kubernetes-nmstate:
   title: 'GitHub: nmstate/kubernetes-nmstate'
   description: "\U0001F31F - Declarative Kubernetes operator configuring Linux host
@@ -798729,6 +798766,9 @@ https://github.com/nmstate/kubernetes-nmstate:
   v2_locations:
   - vmware-exit-virtualization.md
   youtube_mosaic: {}
+  gh_stars: 294
+  gh_pushed: '2026-12-02T13:20:35Z'
+  gh_license: Apache-2.0
 https://github.com/openshift/cluster-kube-descheduler-operator:
   title: 'GitHub: openshift/cluster-kube-descheduler-operator'
   description: "\U0001F31F - Cluster rebalancing operator that triggers automated
@@ -798765,6 +798805,9 @@ https://github.com/openshift/cluster-kube-descheduler-operator:
   v2_locations:
   - vmware-exit-virtualization.md
   youtube_mosaic: {}
+  gh_stars: 84
+  gh_pushed: '2026-12-27T08:28:29Z'
+  gh_license: Apache-2.0
 https://docs.harvesterhci.io:
   title: SUSE Harvester HCI Documentation
   description: "\U0001F31F - Official installation, VLAN networking, Longhorn storage,
@@ -799953,6 +799996,47 @@ https://github.com/tinyfish-io/tinyfish-cookbook:
   reputation_summary: Maintained MIT cookbook with sample apps for TinyFish web-agent
     search and fetch workflows.
   source_provenance: Manual Curation (Verified GitHub API 2026-12-27)
+https://zipline.fast:
+  title: Zipline
+  description: '- Managed Linux x86-64 runners for GitHub Actions (commercial). Each
+    job gets a new virtual machine with its own kernel, deleted when the job ends,
+    and the `runs-on` label sets its size from 2 to 64 vCPU. `actions/cache`, service
+    containers, container jobs and OIDC tokens work without changes to the workflow.
+    Billed by the millisecond of job time at $0.001 per vCPU-minute, so a job costs
+    about 1/5 of what it does on GitHub-hosted runners.'
+  year: '2026'
+  stars: 3
+  ai_summary: Managed Linux x86-64 runners for GitHub Actions (commercial). Each job
+    gets a new virtual machine with its own kernel, deleted when the job ends, and
+    the `runs-on` label sets its size from 2 to 64 vCPU. `actions/cache`, service
+    containers, container jobs and OIDC tokens work without changes to the workflow.
+    Billed by the millisecond of job time at $0.001 per vCPU-minute, so a job costs
+    about 1/5 of what it does on GitHub-hosted runners.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-27T11:57:29.765273+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
+  hierarchy:
+  - Engineering Pipeline
+  - Jenkins Alternatives
+  - GitHub Actions
+  tags:
+  - '[EMERGING]'
+  v1_locations:
+  - docs/jenkins-alternatives.md
+  v2_locations:
+  - jenkins-alternatives.md
+  youtube_mosaic: {}
 https://iceberg.apache.org/docs/latest:
   title: Apache Iceberg Documentation
   description: Official specification and engine integration guide for Apache Iceberg,
@@ -799975,10 +800059,10 @@ https://iceberg.apache.org/docs/latest:
   addition_method: manual
   content_hash: 09f949e737ab71169144f86aaa791b011abb80a766d9bcc45e1efcaa548fe849
   health_score: null
-  last_checked: 1798369010
+  last_checked: 1798369425
   needs_ai_refresh: false
-  discovered_at: '2026-12-27T11:56:50.612847+01:00'
-  last_ai_eval: '2026-12-27T11:56:50.612847+01:00'
+  discovered_at: '2026-12-27T12:03:45.864676+01:00'
+  last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -800017,10 +800101,10 @@ https://github.com/apache/iceberg:
   addition_method: manual
   content_hash: 40fadb9b81e1cc3f30ef76205782136a3466d6b6062bd120e05453a909f3ed32
   health_score: null
-  last_checked: 1798369010
+  last_checked: 1798369425
   needs_ai_refresh: false
-  discovered_at: '2026-12-27T11:56:50.612847+01:00'
-  last_ai_eval: '2026-12-27T11:56:50.612847+01:00'
+  discovered_at: '2026-12-27T12:03:45.864676+01:00'
+  last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -800062,10 +800146,10 @@ https://docs.delta.io/index.html:
   addition_method: manual
   content_hash: f6348363186808262e07981845f56e2bc9945d7a78fb69bcedb1baa2809a608a
   health_score: null
-  last_checked: 1798369010
+  last_checked: 1798369425
   needs_ai_refresh: false
-  discovered_at: '2026-12-27T11:56:50.612847+01:00'
-  last_ai_eval: '2026-12-27T11:56:50.612847+01:00'
+  discovered_at: '2026-12-27T12:03:45.864676+01:00'
+  last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -800107,10 +800191,10 @@ https://github.com/apache/hudi:
   addition_method: manual
   content_hash: d0a5529a378515878c81eb24658276dd325a715e76b34c5a4d3583a1ae31cc67
   health_score: null
-  last_checked: 1798369010
+  last_checked: 1798369425
   needs_ai_refresh: false
-  discovered_at: '2026-12-27T11:56:50.612847+01:00'
-  last_ai_eval: '2026-12-27T11:56:50.612847+01:00'
+  discovered_at: '2026-12-27T12:03:45.864676+01:00'
+  last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -800152,10 +800236,10 @@ https://github.com/unitycatalog/unitycatalog:
   addition_method: manual
   content_hash: 373c796aba9b81cf4ee0bdeda395a04235fb41c634292494aaa2f245155dd3d5
   health_score: null
-  last_checked: 1798369010
+  last_checked: 1798369425
   needs_ai_refresh: false
-  discovered_at: '2026-12-27T11:56:50.612847+01:00'
-  last_ai_eval: '2026-12-27T11:56:50.612847+01:00'
+  discovered_at: '2026-12-27T12:03:45.864676+01:00'
+  last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -800200,10 +800284,10 @@ https://github.com/apache/polaris:
   addition_method: manual
   content_hash: 15cedff423edb88b64347c69e5f0425d819882a6ff2bf46367004f112293ac1d
   health_score: null
-  last_checked: 1798369010
+  last_checked: 1798369425
   needs_ai_refresh: false
-  discovered_at: '2026-12-27T11:56:50.612847+01:00'
-  last_ai_eval: '2026-12-27T11:56:50.612847+01:00'
+  discovered_at: '2026-12-27T12:03:45.864676+01:00'
+  last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -800248,10 +800332,10 @@ https://docs.databricks.com/aws/en:
   addition_method: manual
   content_hash: 34c191411247c5a06178fdc2ea36c23100921b5c8fced22bfa19e96d6c609be4
   health_score: null
-  last_checked: 1798369010
+  last_checked: 1798369425
   needs_ai_refresh: false
-  discovered_at: '2026-12-27T11:56:50.612847+01:00'
-  last_ai_eval: '2026-12-27T11:56:50.612847+01:00'
+  discovered_at: '2026-12-27T12:03:45.864676+01:00'
+  last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -800291,10 +800375,10 @@ https://docs.snowflake.com/en/user-guide/intro-key-concepts:
   addition_method: manual
   content_hash: 78fb39a952c8cd1cd5e77cc669c48d145a1446e6fb4f9785a3b9630edbab4081
   health_score: null
-  last_checked: 1798369010
+  last_checked: 1798369425
   needs_ai_refresh: false
-  discovered_at: '2026-12-27T11:56:50.612847+01:00'
-  last_ai_eval: '2026-12-27T11:56:50.612847+01:00'
+  discovered_at: '2026-12-27T12:03:45.864676+01:00'
+  last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -800336,10 +800420,10 @@ https://learn.microsoft.com/en-us/fabric/fundamentals/microsoft-fabric-overview:
   addition_method: manual
   content_hash: c7c28ee40f41d2a5bef25420f194ed9262492495fe2bd7da3523dd687180d968
   health_score: null
-  last_checked: 1798369010
+  last_checked: 1798369425
   needs_ai_refresh: false
-  discovered_at: '2026-12-27T11:56:50.612847+01:00'
-  last_ai_eval: '2026-12-27T11:56:50.612847+01:00'
+  discovered_at: '2026-12-27T12:03:45.864676+01:00'
+  last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -800378,10 +800462,10 @@ https://docs.cloud.google.com/bigquery/docs/introduction:
   addition_method: manual
   content_hash: d866ad9476aacb6ead041476e83efb15aee46f331af2ebc6867feb9c88ae94d7
   health_score: null
-  last_checked: 1798369010
+  last_checked: 1798369425
   needs_ai_refresh: false
-  discovered_at: '2026-12-27T11:56:50.612847+01:00'
-  last_ai_eval: '2026-12-27T11:56:50.612847+01:00'
+  discovered_at: '2026-12-27T12:03:45.864676+01:00'
+  last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -800419,10 +800503,10 @@ https://docs.aws.amazon.com/redshift/latest/mgmt/welcome.html:
   addition_method: manual
   content_hash: d0b6e81d55de44a08fc97d233408f8ba795b56fd149372ea8cedd09eabca0309
   health_score: null
-  last_checked: 1798369010
+  last_checked: 1798369425
   needs_ai_refresh: false
-  discovered_at: '2026-12-27T11:56:50.612847+01:00'
-  last_ai_eval: '2026-12-27T11:56:50.612847+01:00'
+  discovered_at: '2026-12-27T12:03:45.864676+01:00'
+  last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -800461,10 +800545,10 @@ https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-tables.html:
   addition_method: manual
   content_hash: 7cf41a5e439a26a9d18a124333ae00e793e4322939b9f11d6faeb855d42035b5
   health_score: null
-  last_checked: 1798369010
+  last_checked: 1798369425
   needs_ai_refresh: false
-  discovered_at: '2026-12-27T11:56:50.612847+01:00'
-  last_ai_eval: '2026-12-27T11:56:50.612847+01:00'
+  discovered_at: '2026-12-27T12:03:45.864676+01:00'
+  last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -800503,10 +800587,10 @@ https://github.com/ClickHouse/ClickHouse:
   addition_method: manual
   content_hash: 617061e1f186a0bf71e51717ddeb3ed2982f07c0836ce4cf130fb6e9067beb7d
   health_score: null
-  last_checked: 1798369010
+  last_checked: 1798369425
   needs_ai_refresh: false
-  discovered_at: '2026-12-27T11:56:50.612847+01:00'
-  last_ai_eval: '2026-12-27T11:56:50.612847+01:00'
+  discovered_at: '2026-12-27T12:03:45.864676+01:00'
+  last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -800527,7 +800611,7 @@ https://github.com/ClickHouse/ClickHouse:
   v1_section: 3. Kubernetes and On-Premises Distributed OLAP Engines
   impact_score: 90
   gh_stars: 51791
-  gh_pushed: '2026-12-27T10:52:31Z'
+  gh_pushed: '2026-12-27T11:03:16Z'
   gh_license: Apache-2.0
 https://github.com/ClickHouse/clickhouse-operator:
   title: ClickHouse Operator for Kubernetes
@@ -800549,10 +800633,10 @@ https://github.com/ClickHouse/clickhouse-operator:
   addition_method: manual
   content_hash: 91cce494c6cad4d71f1797b313db049d6f54999a94dbf6bc5df913e1ab2e1ee3
   health_score: null
-  last_checked: 1798369010
+  last_checked: 1798369425
   needs_ai_refresh: false
-  discovered_at: '2026-12-27T11:56:50.612847+01:00'
-  last_ai_eval: '2026-12-27T11:56:50.612847+01:00'
+  discovered_at: '2026-12-27T12:03:45.864676+01:00'
+  last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -800595,10 +800679,10 @@ https://github.com/trinodb/trino:
   addition_method: manual
   content_hash: 234da6d71edab793a435b8b14730f7e9e03c75da06daa549a696c15c389f5937
   health_score: null
-  last_checked: 1798369010
+  last_checked: 1798369425
   needs_ai_refresh: false
-  discovered_at: '2026-12-27T11:56:50.612847+01:00'
-  last_ai_eval: '2026-12-27T11:56:50.612847+01:00'
+  discovered_at: '2026-12-27T12:03:45.864676+01:00'
+  last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -800639,10 +800723,10 @@ https://github.com/StarRocks/starrocks:
   addition_method: manual
   content_hash: 14ff5e72532c6f30c07b715ea2f2b24bfc73fccab81acf56d0945fedb932f16e
   health_score: null
-  last_checked: 1798369010
+  last_checked: 1798369425
   needs_ai_refresh: false
-  discovered_at: '2026-12-27T11:56:50.612847+01:00'
-  last_ai_eval: '2026-12-27T11:56:50.612847+01:00'
+  discovered_at: '2026-12-27T12:03:45.864676+01:00'
+  last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -800684,10 +800768,10 @@ https://github.com/apache/doris:
   addition_method: manual
   content_hash: d86c145a5fa3571cdab5f40a818cf988ea86883a985d9bdc472f6f7cb178abe6
   health_score: null
-  last_checked: 1798369010
+  last_checked: 1798369425
   needs_ai_refresh: false
-  discovered_at: '2026-12-27T11:56:50.612847+01:00'
-  last_ai_eval: '2026-12-27T11:56:50.612847+01:00'
+  discovered_at: '2026-12-27T12:03:45.864676+01:00'
+  last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -800729,10 +800813,10 @@ https://github.com/kubeflow/spark-operator:
   addition_method: manual
   content_hash: 3fe72b67feedfef0dae0e0742eeb4f29a16fb6f7ccb4a2c26be0eac6c1b3f68b
   health_score: null
-  last_checked: 1798369010
+  last_checked: 1798369425
   needs_ai_refresh: false
-  discovered_at: '2026-12-27T11:56:50.612847+01:00'
-  last_ai_eval: '2026-12-27T11:56:50.612847+01:00'
+  discovered_at: '2026-12-27T12:03:45.864676+01:00'
+  last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -800775,10 +800859,10 @@ https://github.com/duckdb/duckdb:
   addition_method: manual
   content_hash: b5fac6afdcc8c2f08a2ed9cb8b9907ceaf259d427b86fa6340822960227c3b14
   health_score: null
-  last_checked: 1798369010
+  last_checked: 1798369425
   needs_ai_refresh: false
-  discovered_at: '2026-12-27T11:56:50.612847+01:00'
-  last_ai_eval: '2026-12-27T11:56:50.612847+01:00'
+  discovered_at: '2026-12-27T12:03:45.864676+01:00'
+  last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -800820,10 +800904,10 @@ https://github.com/dbt-labs/dbt:
   addition_method: manual
   content_hash: ce5e0d89ecb51571913bd03834cb64e5e383c258f703ff031087e042b42c70b2
   health_score: null
-  last_checked: 1798369010
+  last_checked: 1798369425
   needs_ai_refresh: false
-  discovered_at: '2026-12-27T11:56:50.612847+01:00'
-  last_ai_eval: '2026-12-27T11:56:50.612847+01:00'
+  discovered_at: '2026-12-27T12:03:45.864676+01:00'
+  last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -800866,10 +800950,10 @@ https://github.com/SQLMesh/sqlmesh:
   addition_method: manual
   content_hash: 2a4a47bd6a11ad1776344f215ece44ef1a6833f5896cb239f8342dae4f1ef1c5
   health_score: null
-  last_checked: 1798369010
+  last_checked: 1798369425
   needs_ai_refresh: false
-  discovered_at: '2026-12-27T11:56:50.612847+01:00'
-  last_ai_eval: '2026-12-27T11:56:50.612847+01:00'
+  discovered_at: '2026-12-27T12:03:45.864676+01:00'
+  last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -800912,10 +800996,10 @@ https://github.com/dagster-io/dagster:
   addition_method: manual
   content_hash: 7f2c6ddd5c6d0fb73d388a4b4e37f48dbeac6b6884bd8137cd99c993708094d4
   health_score: null
-  last_checked: 1798369010
+  last_checked: 1798369425
   needs_ai_refresh: false
-  discovered_at: '2026-12-27T11:56:50.612847+01:00'
-  last_ai_eval: '2026-12-27T11:56:50.612847+01:00'
+  discovered_at: '2026-12-27T12:03:45.864676+01:00'
+  last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -800957,10 +801041,10 @@ https://learn.microsoft.com/en-us/azure/databricks/introduction:
   addition_method: manual
   content_hash: 9fec01bdcf73e7a8a1c42ab90b7d2c63bbb06cb99be1b20b3531c3dc8c75aac5
   health_score: null
-  last_checked: 1798369010
+  last_checked: 1798369425
   needs_ai_refresh: false
-  discovered_at: '2026-12-27T11:56:50.612847+01:00'
-  last_ai_eval: '2026-12-27T11:56:50.612847+01:00'
+  discovered_at: '2026-12-27T12:03:45.864676+01:00'
+  last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -801000,10 +801084,10 @@ https://github.com/delta-io/delta:
   addition_method: manual
   content_hash: 8d8e54271bc947ad51d56c39a75a8b5832f952b11ea2b37a20600ed515908e0c
   health_score: null
-  last_checked: 1798369010
+  last_checked: 1798369425
   needs_ai_refresh: false
-  discovered_at: '2026-12-27T11:56:50.612847+01:00'
-  last_ai_eval: '2026-12-27T11:56:50.612847+01:00'
+  discovered_at: '2026-12-27T12:03:45.864676+01:00'
+  last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -801048,10 +801132,10 @@ https://docs.databricks.com/aws/en/data-governance/unity-catalog:
   addition_method: manual
   content_hash: 12bcd030ea664807e1f64d89ac19265b8a899109384b698d80462b95ba4e8ed7
   health_score: null
-  last_checked: 1798369010
+  last_checked: 1798369425
   needs_ai_refresh: false
-  discovered_at: '2026-12-27T11:56:50.612847+01:00'
-  last_ai_eval: '2026-12-27T11:56:50.612847+01:00'
+  discovered_at: '2026-12-27T12:03:45.864676+01:00'
+  last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -801090,10 +801174,10 @@ https://registry.terraform.io/providers/databricks/databricks/latest/docs:
   addition_method: manual
   content_hash: 0b9ca6bc73797f6d7581c911ee4ec0699bdf20fe849d1598a369a28ea37740f9
   health_score: null
-  last_checked: 1798369010
+  last_checked: 1798369425
   needs_ai_refresh: false
-  discovered_at: '2026-12-27T11:56:50.612847+01:00'
-  last_ai_eval: '2026-12-27T11:56:50.612847+01:00'
+  discovered_at: '2026-12-27T12:03:45.864676+01:00'
+  last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -801132,10 +801216,10 @@ https://github.com/databricks/terraform-provider-databricks:
   addition_method: manual
   content_hash: 6c653ce227ce293d7b7f57253b73b5c920a22916af65fb9d104913cd2811814e
   health_score: null
-  last_checked: 1798369010
+  last_checked: 1798369425
   needs_ai_refresh: false
-  discovered_at: '2026-12-27T11:56:50.612847+01:00'
-  last_ai_eval: '2026-12-27T11:56:50.612847+01:00'
+  discovered_at: '2026-12-27T12:03:45.864676+01:00'
+  last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -801179,10 +801263,10 @@ https://docs.databricks.com/aws/en/dev-tools/bundles:
   addition_method: manual
   content_hash: 2fd0eed3379a1f43de38fcb4d6f099de1cff83f9fa384a3d041a13d9db4e4bed
   health_score: null
-  last_checked: 1798369010
+  last_checked: 1798369425
   needs_ai_refresh: false
-  discovered_at: '2026-12-27T11:56:50.612847+01:00'
-  last_ai_eval: '2026-12-27T11:56:50.612847+01:00'
+  discovered_at: '2026-12-27T12:03:45.864676+01:00'
+  last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -801221,10 +801305,10 @@ https://github.com/databricks/cli:
   addition_method: manual
   content_hash: c0d4539ea1700d57e127d932d86cca8cea23d4e30d8a280d75f4b832e01c4146
   health_score: null
-  last_checked: 1798369010
+  last_checked: 1798369425
   needs_ai_refresh: false
-  discovered_at: '2026-12-27T11:56:50.612847+01:00'
-  last_ai_eval: '2026-12-27T11:56:50.612847+01:00'
+  discovered_at: '2026-12-27T12:03:45.864676+01:00'
+  last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -801246,7 +801330,7 @@ https://github.com/databricks/cli:
   v1_section: 3. Infrastructure as Code Terraform Provider and Asset Bundles
   impact_score: 90
   gh_stars: 444
-  gh_pushed: '2026-12-27T10:34:34Z'
+  gh_pushed: '2026-12-27T10:57:58Z'
   gh_license: NOASSERTION
 https://github.com/databricks/databricks-sdk-py:
   title: Databricks Python SDK
@@ -801266,10 +801350,10 @@ https://github.com/databricks/databricks-sdk-py:
   addition_method: manual
   content_hash: d57e68c1655102f4885096cd9684fd3737daa4d7a295c8a9d6e42232249f1366
   health_score: null
-  last_checked: 1798369010
+  last_checked: 1798369425
   needs_ai_refresh: false
-  discovered_at: '2026-12-27T11:56:50.612847+01:00'
-  last_ai_eval: '2026-12-27T11:56:50.612847+01:00'
+  discovered_at: '2026-12-27T12:03:45.864676+01:00'
+  last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -801312,10 +801396,10 @@ https://docs.databricks.com/aws/en/machine-learning:
   addition_method: manual
   content_hash: 4c6287f3acf86014ab6be63a4b47f5b05bd9515aa72524cfdf2f215ea683f925
   health_score: null
-  last_checked: 1798369010
+  last_checked: 1798369425
   needs_ai_refresh: false
-  discovered_at: '2026-12-27T11:56:50.612847+01:00'
-  last_ai_eval: '2026-12-27T11:56:50.612847+01:00'
+  discovered_at: '2026-12-27T12:03:45.864676+01:00'
+  last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -801357,10 +801441,10 @@ https://github.com/mlflow/mlflow:
   addition_method: manual
   content_hash: 36cbe31aa78156d857eb339761b92306d82982df1ab6837f5c36d3b5d07d6c1c
   health_score: null
-  last_checked: 1798369010
+  last_checked: 1798369425
   needs_ai_refresh: false
-  discovered_at: '2026-12-27T11:56:50.612847+01:00'
-  last_ai_eval: '2026-12-27T11:56:50.612847+01:00'
+  discovered_at: '2026-12-27T12:03:45.864676+01:00'
+  last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -801405,10 +801489,10 @@ https://docs.snowflake.com/en/user-guide/tables-iceberg:
   addition_method: manual
   content_hash: d748ffe2662640660965da638bf6a844dc0ed8dcb2dd202c2d01d8a004936acc
   health_score: null
-  last_checked: 1798369010
+  last_checked: 1798369425
   needs_ai_refresh: false
-  discovered_at: '2026-12-27T11:56:50.612847+01:00'
-  last_ai_eval: '2026-12-27T11:56:50.612847+01:00'
+  discovered_at: '2026-12-27T12:03:45.864676+01:00'
+  last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -801446,10 +801530,10 @@ https://polaris.apache.org:
   addition_method: manual
   content_hash: e8a49523f54f58c1811b66e6a2c5f209ec8ec2c17a897d37c8e3240a4a47bd88
   health_score: null
-  last_checked: 1798369010
+  last_checked: 1798369425
   needs_ai_refresh: false
-  discovered_at: '2026-12-27T11:56:50.612847+01:00'
-  last_ai_eval: '2026-12-27T11:56:50.612847+01:00'
+  discovered_at: '2026-12-27T12:03:45.864676+01:00'
+  last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -801491,10 +801575,10 @@ https://docs.snowflake.com/en/developer-guide/snowpark-container-services/overvi
   addition_method: manual
   content_hash: 641f6c767ffb9b0d489bfb15adb49a7be9a8300e81c0b8e4cf62d9a79d1210ec
   health_score: null
-  last_checked: 1798369010
+  last_checked: 1798369425
   needs_ai_refresh: false
-  discovered_at: '2026-12-27T11:56:50.612847+01:00'
-  last_ai_eval: '2026-12-27T11:56:50.612847+01:00'
+  discovered_at: '2026-12-27T12:03:45.864676+01:00'
+  last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -801536,10 +801620,10 @@ https://registry.terraform.io/providers/snowflakedb/snowflake/latest/docs:
   addition_method: manual
   content_hash: 56e2eb90ac7afd1f30870eb2c9eb2fcd53a9fd720456c6bdff0d30fab565b0d8
   health_score: null
-  last_checked: 1798369010
+  last_checked: 1798369425
   needs_ai_refresh: false
-  discovered_at: '2026-12-27T11:56:50.612847+01:00'
-  last_ai_eval: '2026-12-27T11:56:50.612847+01:00'
+  discovered_at: '2026-12-27T12:03:45.864676+01:00'
+  last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -801580,10 +801664,10 @@ https://github.com/snowflakedb/terraform-provider-snowflake:
   addition_method: manual
   content_hash: 3a4f0821421d37d734bc91526795e85ca23119c751906c0c43f02c685bcf3f2e
   health_score: null
-  last_checked: 1798369010
+  last_checked: 1798369425
   needs_ai_refresh: false
-  discovered_at: '2026-12-27T11:56:50.612847+01:00'
-  last_ai_eval: '2026-12-27T11:56:50.612847+01:00'
+  discovered_at: '2026-12-27T12:03:45.864676+01:00'
+  last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -801627,10 +801711,10 @@ https://github.com/snowflakedb/snowflake-cli:
   addition_method: manual
   content_hash: 42437fcc13401fa5beda36abd3fe41297f91a866109c3a9c47bca2b07d06443f
   health_score: null
-  last_checked: 1798369010
+  last_checked: 1798369425
   needs_ai_refresh: false
-  discovered_at: '2026-12-27T11:56:50.612847+01:00'
-  last_ai_eval: '2026-12-27T11:56:50.612847+01:00'
+  discovered_at: '2026-12-27T12:03:45.864676+01:00'
+  last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -801672,10 +801756,10 @@ https://github.com/Snowflake-Labs/schemachange:
   addition_method: manual
   content_hash: 4ab2f7d58cd46b8ebfadd2f7a27bca9e131b6f76a2be0f3320f26b178413e2a5
   health_score: null
-  last_checked: 1798369010
+  last_checked: 1798369425
   needs_ai_refresh: false
-  discovered_at: '2026-12-27T11:56:50.612847+01:00'
-  last_ai_eval: '2026-12-27T11:56:50.612847+01:00'
+  discovered_at: '2026-12-27T12:03:45.864676+01:00'
+  last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -801717,10 +801801,10 @@ https://docs.getdbt.com:
   addition_method: manual
   content_hash: cf79b04d4994571a3383d7289af9fb610b96a297460c75b3084a2c095870a8e6
   health_score: null
-  last_checked: 1798369010
+  last_checked: 1798369425
   needs_ai_refresh: false
-  discovered_at: '2026-12-27T11:56:50.612847+01:00'
-  last_ai_eval: '2026-12-27T11:56:50.612847+01:00'
+  discovered_at: '2026-12-27T12:03:45.864676+01:00'
+  last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -801761,10 +801845,10 @@ https://docs.snowflake.com/en/user-guide/snowflake-cortex/aisql:
   addition_method: manual
   content_hash: a6676f981effc3e1ca0c096b76c69ea3d132b6b5fa79dab70efcea4f4004378c
   health_score: null
-  last_checked: 1798369010
+  last_checked: 1798369425
   needs_ai_refresh: false
-  discovered_at: '2026-12-27T11:56:50.612847+01:00'
-  last_ai_eval: '2026-12-27T11:56:50.612847+01:00'
+  discovered_at: '2026-12-27T12:03:45.864676+01:00'
+  last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
   company: null
   geo_region: null
   hierarchy:
@@ -801805,10 +801889,10 @@ https://github.com/Snowflake-Labs/mcp:
   addition_method: manual
   content_hash: f5df8e1db056ca6dc802a56318f2bd1449bc948eb597c21a53241cc612408232
   health_score: null
-  last_checked: 1798369010
+  last_checked: 1798369425
   needs_ai_refresh: false
-  discovered_at: '2026-12-27T11:56:50.612847+01:00'
-  last_ai_eval: '2026-12-27T11:56:50.612847+01:00'
+  discovered_at: '2026-12-27T12:03:45.864676+01:00'
+  last_ai_eval: '2026-12-27T12:03:45.864676+01:00'
   company: null
   geo_region: null
   hierarchy:
