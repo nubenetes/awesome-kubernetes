@@ -197,7 +197,6 @@ Europe leads globally in combining **high-density liquid-cooled NVIDIA AI Factor
 !!! tip "Pre-Sales Playbook: Combining Commercial EU Neoclouds with EuroHPC AI Factories"
     Under the [**European Union's AI Factories Initiative**](https://eurohpc-ju.europa.eu/ai-factories_en) ([MareNostrum 5](https://www.bsc.es/research-and-development/ai-factory) Barcelona, [JUPITER](https://www.fz-juelich.de/en/jsc/systems/supercomputers/jupiter) Juelich, [DAMA / IT4LIA](https://damatecnopolo.it) Bologna, [LUMI](https://lumi-supercomputer.eu) Finland, [Jean Zay](https://www.genci.fr/en) France, [MeluXina](https://www.luxprovide.lu) Luxembourg), qualifying European AI startups, universities, and SMEs can apply for **non-dilutive compute grants** to train sovereign open-weight models (`EuroLLM, Salamandra, Teuken`, [Mistral](https://mistral.ai)), then seamlessly graduate production 24x7 Kubernetes serving and commercial fine-tuning onto [**Nebius**](https://nebius.com), [**Scaleway**](https://www.scaleway.com/en/gpu-instances), [**Verda**](https://verda.com), [**OVHcloud**](https://www.ovhcloud.com/en/public-cloud/ai-training), [**IONOS**](https://www.ionos.com/servers/gpu-server), [**Seeweb**](https://www.seeweb.it/en), or [**Nscale**](https://nscale.com) under [**EU AI Act**](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai) lineage traceability.
 
-
 <div id="curated-resources" class="v2-resources-start"></div>
 
 ## European Sovereign Cloud and Private Dcs

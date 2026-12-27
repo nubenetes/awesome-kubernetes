@@ -24,7 +24,7 @@ search:
 
 <center markdown="1">
 
-[![Change Data Capture (CDC) — 4-Part Architecture, Capture Mechanisms, and 6 High-ROI Use Cases by Nubenetes](/images/nubenetes_change_data_capture_cdc_architecture.svg)](/images/nubenetes_change_data_capture_cdc_architecture.svg)
+[![Change Data Capture (CDC) — 4-Part Architecture, Capture Mechanisms, and 6 High-ROI Use Cases by Nubenetes](/images/nubenetes_change_data_capture_cdc_architecture.svg){: width="1600" height="1140" }](/images/nubenetes_change_data_capture_cdc_architecture.svg)
 
 </center>
 
@@ -85,7 +85,7 @@ search:
 
 <center markdown="1">
 
-[![Databases on Kubernetes (CloudNativePG) vs. Managed Cloud DBaaS by Nubenetes](/images/nubenetes_cloudnativepg_vs_managed_dbaas.svg)](/images/nubenetes_cloudnativepg_vs_managed_dbaas.svg)
+[![Databases on Kubernetes (CloudNativePG) vs. Managed Cloud DBaaS by Nubenetes](/images/nubenetes_cloudnativepg_vs_managed_dbaas.svg){: width="1600" height="1120" }](/images/nubenetes_cloudnativepg_vs_managed_dbaas.svg)
 
 </center>
 
@@ -132,8 +132,6 @@ spec:
 - **[CloudNativePG Official Documentation](https://cloudnative-pg.io/documentation/current/)** &amp; **[CNCF CloudNativePG Project](https://www.cncf.io/projects/cloudnativepg/)** — Declarative PostgreSQL operator architecture, WAL archiving, Barman Cloud, and Kubernetes-native HA.
 
 *Cross-Linked Hubs: [Container Storage: Rook-Ceph vs. Longhorn and OpenEBS](kubernetes-storage.md#architectural-blueprint-container-storage-on-kubernetes-rook-ceph-cncf-graduated-and-longhorn-cncf-incubating) · [Kubernetes Backup and DR](kubernetes-backup-migrations.md#architectural-blueprint-kubernetes-backup-disaster-recovery-and-multi-region-resilience) · [Change Data Capture (`CDC`)](databases.md#architectural-blueprint-change-data-capture-cdc-from-database-log-to-real-time-event-stream).*
-
-
 
 ## Essential Picks
 

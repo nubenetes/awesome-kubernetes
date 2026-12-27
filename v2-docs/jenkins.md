@@ -63,13 +63,11 @@ search:
 
 <center markdown="1">
 
-[![Harmonizing Backstage, Jenkins Job DSL, JCasC and GitOps Architecture by Nubenetes contrasting Pattern A vs Pattern B, 4 JSL Fixes and 6 Enterprise Extensions](/images/nubenetes_backstage_jenkins_jobdsl_gitops_patterns.svg)](/images/nubenetes_backstage_jenkins_jobdsl_gitops_patterns.svg)
+[![Harmonizing Backstage, Jenkins Job DSL, JCasC and GitOps Architecture by Nubenetes contrasting Pattern A vs Pattern B, 4 JSL Fixes and 6 Enterprise Extensions](/images/nubenetes_backstage_jenkins_jobdsl_gitops_patterns.svg){: width="1600" height="1120" }](/images/nubenetes_backstage_jenkins_jobdsl_gitops_patterns.svg)
 
 </center>
 
 *Cross-Linked Hubs: **Reference Repo [`nubenetes/jenkins-backstage-gitops-patterns`](https://github.com/nubenetes/jenkins-backstage-gitops-patterns)** · [Zero-Click-Ops GitOps Blueprint](gitops.md#architectural-blueprint-zero-click-ops-ci-and-cd-gitops-backstage-jenkins-job-dsl-and-argo-cd) · [Enterprise GitOps with Argo CD v3.6](argo.md#architectural-blueprint-enterprise-gitops-with-argo-cd-v36) · [Red Hat OpenShift 4.20 Data Plane](openshift.md#architectural-blueprint-red-hat-openshift-420-data-plane-evolution-ovn-kubernetes-gateway-api-and-istio-ambient-mesh) · [CI/CD Pipelines](cicd.md).*
-
-
 
 ## Essential Picks
 
@@ -141,7 +139,6 @@ search:
     *   **Do Not Treat Shared Libraries as General Programming Projects**: Pipelines should only orchestrate CI tasks, not run complex business logic. Heavy computations or scripting inside a Shared Library execute on the Jenkins controller (master) rather than the build agents, causing severe memory leaks and performance bottlenecks.
     *   **Scripted Syntax Fallback**: Only resort to Scripted syntax when a task cannot be achieved using a combination of Declarative syntax and a custom Shared Library step.
     *   **Declarative inside Shared Libraries**: **Shared-libraries with scripted pipeline syntax are not recommended** since more custom coding involves more maintenance issues. Use **Declarative Pipeline Syntax** as much as possible inside your libraries.
-
 
 !!! info "[Building Declarative Pipelines with OpenShift: Jenkinsfile as Code and Syntax Structures](https://www.redhat.com/en/blog/building-declarative-pipelines-openshift-dsl-plugin)"
     As detailed in Red Hat's engineering guide: [Building Declarative Pipelines with OpenShift DSL Plugin](https://www.redhat.com/en/blog/building-declarative-pipelines-openshift-dsl-plugin):
@@ -1238,7 +1235,6 @@ search:
   - [dzone: jenkins in a nutshell](https://dzone.com/articles/jenkins-in-a-nutshell)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for dzone: jenkins in a nutshell in the Jenkins ecosystem (dzone.com).
   - [dzone: Parameterize Jenkinsfile in MultiBranch Jobs 🌟](https://dzone.com/articles/parameterize-jenkinsfile-in-multibranch-jobs)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for dzone: Parameterize Jenkinsfile in MultiBranch Jobs 🌟 in the Jenkins ecosystem (dzone.com).
   - [reddit.com/r/jenkinsci](https://www.reddit.com/r/jenkinsci)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for reddit.com/r/jenkinsci in the Jenkins ecosystem (reddit.com).
-
 
 ## Curated Slides and Videos
 

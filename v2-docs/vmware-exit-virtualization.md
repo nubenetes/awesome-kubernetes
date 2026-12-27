@@ -36,7 +36,7 @@ search:
   </div>
   <div class="devops-stack-visual" markdown="1">
 
-[![VMware vSphere 8 EOGS (Oct 11, 2027) and Enterprise Virtualization Migration Blueprint by Nubenetes](images/nubenetes_vmware_vsphere8_eogs_openshift_virtualization.svg){: .devops-stack-image }](images/nubenetes_vmware_vsphere8_eogs_openshift_virtualization.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: VMware vSphere 8 EOGS and Enterprise Virtualization Migration" }
+[![VMware vSphere 8 EOGS (Oct 11, 2027) and Enterprise Virtualization Migration Blueprint by Nubenetes](images/nubenetes_vmware_vsphere8_eogs_openshift_virtualization.svg){: .devops-stack-image width="1600" height="1120" }](images/nubenetes_vmware_vsphere8_eogs_openshift_virtualization.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: VMware vSphere 8 EOGS and Enterprise Virtualization Migration" }
 
   </div>
 </div>
@@ -111,8 +111,6 @@ spec:
 - **[SUSE Harvester HCI](https://harvesterhci.io/)** · **[Proxmox VE Migration Guide](https://pve.proxmox.com/wiki/Migrate_to_Proxmox_VE)** · **[Talos Linux](https://www.talos.dev/)** · **[Cozystack](https://cozystack.io/)** · **[Nutanix AHV](https://www.nutanix.com/products/ahv)** · **[Azure VMware Solution (`AVS`)](https://learn.microsoft.com/en-us/azure/azure-vmware/introduction)** · **[Google Cloud VMware Engine (`GCVE`)](https://cloud.google.com/vmware-engine)** — Balanced open-source HCI, KVM, and managed cloud bridge alternatives.
 
 *Cross-Linked Hubs: [Nutanix Cloud Platform, AHV and NKP (`VCF 9.x` vs. `AHV` vs. `Proxmox VE` DHI Blueprint)](nutanix.md) · [Kubernetes On-Premise (`KubeVirt` and Enterprise HCI)](kubernetes-on-premise.md) · [OpenShift 5 Resource Hub](ocp5.md) · [OpenShift Overview](openshift.md) · [Kubernetes Storage (`Rook-Ceph` vs. `Longhorn`)](kubernetes-storage.md) · [Kubernetes Backup and Migrations (`Velero` and `VolSync`)](kubernetes-backup-migrations.md) · [EU Cloud Workloads Stack](eu-cloud-workloads-stack.md).*
-
-
 
 ## Essential Picks
 

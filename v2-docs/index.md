@@ -165,7 +165,6 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </section>
 
-
 ??? info "Knowledge Architecture, Trust Signals and AI Coverage Status"
     The Nubenetes Elite Portal operates on a transparent, verifiable dual-layer architecture:
     1. **Deep AI-Synthesized Layer**: Resources with bespoke architectural summaries, trade-offs, and hierarchical indexing.
@@ -180,7 +179,6 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
     - **GitHub Metadata & SPDX Licenses**: 2,234 / 2,334 (95.7%) repositories tracked (1,743 with verified open-source licenses)
     - **CNCF Landscape Projects Tracked**: 64 projects (Graduated, Incubating, Sandbox)
     - **OKF v0.3 & AI Endpoints**: [`/llms.txt`](/llms.txt) · [`/llms-full.txt`](/llms-full.txt) · [`/api/index.json`](/api/index.json) · [`/api/blueprints.json`](/api/blueprints.json)
-
 
 ## Trending Now
 
@@ -1864,7 +1862,7 @@ Nubenetes curates **105 original, vendor-neutral visual architecture blueprints*
 <div class="devops-stack-showcase" markdown="1">
   <div class="devops-stack-visual" markdown="1">
 
-[![From ls to kubectl: The DevOps Big Picture — click to view full-page diagram](images/devops-big-picture.svg){: .devops-stack-image }](images/devops-big-picture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+[![From ls to kubectl: The DevOps Big Picture — click to view full-page diagram](images/devops-big-picture.svg){: .devops-stack-image width="1164" height="1216" }](images/devops-big-picture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
 
   </div>
   <div class="devops-stack-toolbar" markdown="1">
@@ -1910,7 +1908,7 @@ Nubenetes curates **105 original, vendor-neutral visual architecture blueprints*
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Breaking Down Kubernetes (v1.38 Stable) — The 12 Core Primitives, Modern Upgrades and When to Skip Kubernetes by Nubenetes](images/nubenetes_breaking_down_kubernetes_12_primitives_v138.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_breaking_down_kubernetes_12_primitives_v138.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+[![Breaking Down Kubernetes (v1.38 Stable) — The 12 Core Primitives, Modern Upgrades and When to Skip Kubernetes by Nubenetes](images/nubenetes_breaking_down_kubernetes_12_primitives_v138.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" width="1600" height="1120" }](images/nubenetes_breaking_down_kubernetes_12_primitives_v138.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
 
 </div>
 
@@ -1948,7 +1946,7 @@ Nubenetes curates **105 original, vendor-neutral visual architecture blueprints*
 
 <div class="devops-stack-visual" markdown="1">
 
-[![HPA vs. VPA vs. Cluster Autoscaler in Kubernetes — More Pods vs. Bigger Pods vs. More Nodes by Nubenetes](images/nubenetes_kubernetes_hpa_vpa_cluster_autoscaler.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_kubernetes_hpa_vpa_cluster_autoscaler.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: HPA vs. VPA vs. Cluster Autoscaler" }
+[![HPA vs. VPA vs. Cluster Autoscaler in Kubernetes — More Pods vs. Bigger Pods vs. More Nodes by Nubenetes](images/nubenetes_kubernetes_hpa_vpa_cluster_autoscaler.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" width="1600" height="1130" }](images/nubenetes_kubernetes_hpa_vpa_cluster_autoscaler.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: HPA vs. VPA vs. Cluster Autoscaler" }
 
 </div>
 
@@ -1986,7 +1984,7 @@ Nubenetes curates **105 original, vendor-neutral visual architecture blueprints*
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Kubernetes Security in 9 Layers: Defense-in-Depth Architecture by Nubenetes](images/nubenetes_kubernetes_security_9_layers.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_kubernetes_security_9_layers.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page 9-layer Kubernetes Security diagram" }
+[![Kubernetes Security in 9 Layers: Defense-in-Depth Architecture by Nubenetes](images/nubenetes_kubernetes_security_9_layers.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" width="1600" height="1080" }](images/nubenetes_kubernetes_security_9_layers.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page 9-layer Kubernetes Security diagram" }
 
 </div>
 
@@ -2030,7 +2028,7 @@ Nubenetes curates **105 original, vendor-neutral visual architecture blueprints*
 
 <div class="devops-stack-visual" markdown="1">
 
-[![VMware vSphere 8 EOGS (Oct 11, 2027) and Enterprise Virtualization Migration Blueprint by Nubenetes](images/nubenetes_vmware_vsphere8_eogs_openshift_virtualization.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_vmware_vsphere8_eogs_openshift_virtualization.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: VMware vSphere 8 EOGS and Enterprise Virtualization Migration" }
+[![VMware vSphere 8 EOGS (Oct 11, 2027) and Enterprise Virtualization Migration Blueprint by Nubenetes](images/nubenetes_vmware_vsphere8_eogs_openshift_virtualization.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" width="1600" height="1120" }](images/nubenetes_vmware_vsphere8_eogs_openshift_virtualization.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: VMware vSphere 8 EOGS and Enterprise Virtualization Migration" }
 
 </div>
 
@@ -2067,7 +2065,7 @@ Nubenetes curates **105 original, vendor-neutral visual architecture blueprints*
 
 <div class="devops-stack-visual" markdown="1">
 
-[![vSphere 8.0 End of General Support (Oct 2027): VMware VCF 9.x vs Nutanix AHV vs Proxmox VE by Nubenetes](images/nubenetes_vsphere8_eogs_vcf9_nutanix_ahv_proxmox_dhi.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_vsphere8_eogs_vcf9_nutanix_ahv_proxmox_dhi.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: vSphere 8.0 EOGS DHI Platform Comparison" }
+[![vSphere 8.0 End of General Support (Oct 2027): VMware VCF 9.x vs Nutanix AHV vs Proxmox VE by Nubenetes](images/nubenetes_vsphere8_eogs_vcf9_nutanix_ahv_proxmox_dhi.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" width="1600" height="1120" }](images/nubenetes_vsphere8_eogs_vcf9_nutanix_ahv_proxmox_dhi.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: vSphere 8.0 EOGS DHI Platform Comparison" }
 
 </div>
 
@@ -2104,7 +2102,7 @@ Nubenetes curates **105 original, vendor-neutral visual architecture blueprints*
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Kubernetes Multi-Tenancy and Hosted Control Planes: Capsule vs. vCluster vs. Kamaji and HyperShift by Nubenetes](images/nubenetes_k8s_multitenancy_kamaji_vcluster_capsule.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_k8s_multitenancy_kamaji_vcluster_capsule.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Kubernetes Multi-Tenancy & Hosted Control Planes" }
+[![Kubernetes Multi-Tenancy and Hosted Control Planes: Capsule vs. vCluster vs. Kamaji and HyperShift by Nubenetes](images/nubenetes_k8s_multitenancy_kamaji_vcluster_capsule.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" width="1600" height="1120" }](images/nubenetes_k8s_multitenancy_kamaji_vcluster_capsule.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Kubernetes Multi-Tenancy & Hosted Control Planes" }
 
 </div>
 
@@ -2134,7 +2132,7 @@ Nubenetes curates **105 original, vendor-neutral visual architecture blueprints*
 <div class="devops-stack-showcase" markdown="1">
   <div class="devops-stack-visual" markdown="1">
 
-[![From Prompts to MCP Agents: The AI Engineering Big Picture — click to view full-page diagram](images/ai-big-picture.svg){: .devops-stack-image .devops-stack-image--ai }](images/ai-big-picture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+[![From Prompts to MCP Agents: The AI Engineering Big Picture — click to view full-page diagram](images/ai-big-picture.svg){: .devops-stack-image .devops-stack-image--ai width="1164" height="1428" }](images/ai-big-picture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
 
   </div>
   <div class="devops-stack-toolbar" markdown="1">
@@ -2213,7 +2211,7 @@ Nubenetes curates **105 original, vendor-neutral visual architecture blueprints*
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Production Agentic AI System Design — The 9 Architectural Layers Beyond the LLM](images/nubenetes_agentic_system_design_9_layers.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_agentic_system_design_9_layers.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+[![Production Agentic AI System Design — The 9 Architectural Layers Beyond the LLM](images/nubenetes_agentic_system_design_9_layers.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" width="1600" height="1020" }](images/nubenetes_agentic_system_design_9_layers.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
 
 </div>
 
@@ -2261,7 +2259,7 @@ Nubenetes curates **105 original, vendor-neutral visual architecture blueprints*
 
 <div class="devops-stack-visual" markdown="1">
 
-[![AI Inference Serving and GPU Scheduling on Kubernetes by Nubenetes](images/nubenetes_k8s_ai_inference_gpu_serving.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_k8s_ai_inference_gpu_serving.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: AI Inference Serving & GPU Scheduling" }
+[![AI Inference Serving and GPU Scheduling on Kubernetes by Nubenetes](images/nubenetes_k8s_ai_inference_gpu_serving.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" width="1600" height="1120" }](images/nubenetes_k8s_ai_inference_gpu_serving.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: AI Inference Serving & GPU Scheduling" }
 
 </div>
 
@@ -2297,7 +2295,7 @@ Nubenetes curates **105 original, vendor-neutral visual architecture blueprints*
 
 <div class="devops-stack-visual" markdown="1">
 
-[![LLM Gateway vs API Gateway vs AI Proxy — Where Each One Sits in Your AI Stack](images/nubenetes_ai_gateways_comparison.svg){: .devops-stack-image .devops-stack-image--ai-gateways loading="lazy" decoding="async" }](images/nubenetes_ai_gateways_comparison.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+[![LLM Gateway vs API Gateway vs AI Proxy — Where Each One Sits in Your AI Stack](images/nubenetes_ai_gateways_comparison.svg){: .devops-stack-image .devops-stack-image--ai-gateways loading="lazy" decoding="async" width="1320" height="1360" }](images/nubenetes_ai_gateways_comparison.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
 
 </div>
 
@@ -2351,7 +2349,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
   </div>
   <div class="devops-stack-visual" markdown="1">
 
-[![Nubenetes Reference Platform (jenkins-2026) — Full-Lifecycle GKE, GitHub Actions IaC, Rebuild-Safety, Extreme FinOps and Multi-Engine GitOps by Nubenetes](images/nubenetes_nextgen_platform_lifecycle_finops_multiengine_gitops.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_nextgen_platform_lifecycle_finops_multiengine_gitops.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Nubenetes GKE Reference Platform Lifecycle (jenkins-2026)" }
+[![Nubenetes Reference Platform (jenkins-2026) — Full-Lifecycle GKE, GitHub Actions IaC, Rebuild-Safety, Extreme FinOps and Multi-Engine GitOps by Nubenetes](images/nubenetes_nextgen_platform_lifecycle_finops_multiengine_gitops.svg){: .devops-stack-image .devops-stack-image--agentic-9l width="1600" height="1120" }](images/nubenetes_nextgen_platform_lifecycle_finops_multiengine_gitops.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Nubenetes GKE Reference Platform Lifecycle (jenkins-2026)" }
 
   </div>
   <div class="devops-stack-guide" markdown="1">
@@ -2361,7 +2359,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Full-Lifecycle GKE Platform: Google Cloud Architecture Framework (CAF), Keyless GitHub Actions IaC Lifecycle and Objective GKE vs. EKS vs. AKS Comparison by Nubenetes](images/nubenetes_gke_caf_iac_lifecycle_vs_eks_aks.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_gke_caf_iac_lifecycle_vs_eks_aks.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: GCP CAF, GitHub Actions IaC &amp; GKE vs. EKS vs. AKS" }
+[![Full-Lifecycle GKE Platform: Google Cloud Architecture Framework (CAF), Keyless GitHub Actions IaC Lifecycle and Objective GKE vs. EKS vs. AKS Comparison by Nubenetes](images/nubenetes_gke_caf_iac_lifecycle_vs_eks_aks.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" width="1600" height="1180" }](images/nubenetes_gke_caf_iac_lifecycle_vs_eks_aks.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: GCP CAF, GitHub Actions IaC &amp; GKE vs. EKS vs. AKS" }
 
 </div>
 
@@ -2399,7 +2397,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
   </div>
   <div class="devops-stack-visual" markdown="1">
 
-[![Multi-Region Azure Terraform and Azure DevOps — CAF/WAF Dec 2026, Simulated Stacks, Dual-Repo Lineage and Full Lifecycle Pipelines by Nubenetes](images/nubenetes_azure_terraform_simulated_stacks_modernization.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_azure_terraform_simulated_stacks_modernization.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Multi-Region Azure Terraform, CAF/WAF 2026 & Simulated Stacks" }
+[![Multi-Region Azure Terraform and Azure DevOps — CAF/WAF Dec 2026, Simulated Stacks, Dual-Repo Lineage and Full Lifecycle Pipelines by Nubenetes](images/nubenetes_azure_terraform_simulated_stacks_modernization.svg){: .devops-stack-image .devops-stack-image--agentic-9l width="1600" height="1210" }](images/nubenetes_azure_terraform_simulated_stacks_modernization.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Multi-Region Azure Terraform, CAF/WAF 2026 & Simulated Stacks" }
 
   </div>
   <div class="devops-stack-guide" markdown="1">
@@ -2438,7 +2436,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 <div class="devops-stack-visual" markdown="1">
 
-[![IaC Control Planes Compared by Nubenetes](images/nubenetes_terraform_vs_crossplane_control_planes.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_terraform_vs_crossplane_control_planes.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: IaC Control Planes Compared" }
+[![IaC Control Planes Compared by Nubenetes](images/nubenetes_terraform_vs_crossplane_control_planes.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" width="1600" height="1120" }](images/nubenetes_terraform_vs_crossplane_control_planes.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: IaC Control Planes Compared" }
 
 </div>
 
@@ -2473,7 +2471,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Progressive Delivery and GitOps Engines — Argo CD and Argo Rollouts vs. Flux and Flagger by Nubenetes](images/nubenetes_progressive_delivery_argo_rollouts_vs_flagger.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_progressive_delivery_argo_rollouts_vs_flagger.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Progressive Delivery Argo Rollouts vs Flagger" }
+[![Progressive Delivery and GitOps Engines — Argo CD and Argo Rollouts vs. Flux and Flagger by Nubenetes](images/nubenetes_progressive_delivery_argo_rollouts_vs_flagger.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" width="1600" height="1120" }](images/nubenetes_progressive_delivery_argo_rollouts_vs_flagger.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Progressive Delivery Argo Rollouts vs Flagger" }
 
 </div>
 
@@ -2512,7 +2510,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 <div class="devops-stack-visual" markdown="1">
 
-[![7 Pillars of Observability with Grafana 13.3.2 OSS and Grafana Cloud AI Observability by Nubenetes](images/nubenetes_observability_7_pillars_grafana_13.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_observability_7_pillars_grafana_13.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+[![7 Pillars of Observability with Grafana 13.3.2 OSS and Grafana Cloud AI Observability by Nubenetes](images/nubenetes_observability_7_pillars_grafana_13.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" width="1600" height="1020" }](images/nubenetes_observability_7_pillars_grafana_13.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
 
 </div>
 
@@ -2550,7 +2548,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 <div class="devops-stack-visual" markdown="1">
 
-[![OpenTelemetry Collector Architecture and Telemetry FinOps by Nubenetes](images/nubenetes_opentelemetry_collector_finops_pipeline.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_opentelemetry_collector_finops_pipeline.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: OpenTelemetry Collector & Telemetry FinOps" }
+[![OpenTelemetry Collector Architecture and Telemetry FinOps by Nubenetes](images/nubenetes_opentelemetry_collector_finops_pipeline.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" width="1600" height="1120" }](images/nubenetes_opentelemetry_collector_finops_pipeline.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: OpenTelemetry Collector & Telemetry FinOps" }
 
 </div>
 
@@ -2589,7 +2587,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 <div class="devops-stack-visual" markdown="1">
 
-[![8 Architecture Patterns Traced Through One Customer Order — Layered, Modular Monolith, Microservices, Event-Driven, Serverless, CQRS, Hexagonal and Microkernel by Nubenetes](images/nubenetes_eight_architecture_patterns_one_order.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_eight_architecture_patterns_one_order.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: 8 Architecture Patterns, One Customer Order" }
+[![8 Architecture Patterns Traced Through One Customer Order — Layered, Modular Monolith, Microservices, Event-Driven, Serverless, CQRS, Hexagonal and Microkernel by Nubenetes](images/nubenetes_eight_architecture_patterns_one_order.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" width="1600" height="1320" }](images/nubenetes_eight_architecture_patterns_one_order.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: 8 Architecture Patterns, One Customer Order" }
 
 </div>
 
@@ -2627,7 +2625,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Cloud Data Platforms and Open Lakehouse Ecosystem Architecture by Nubenetes](images/nubenetes_cloud_data_lakehouse_platforms_ecosystem.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_cloud_data_lakehouse_platforms_ecosystem.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Cloud Data Platforms and Open Lakehouse" }
+[![Cloud Data Platforms and Open Lakehouse Ecosystem Architecture by Nubenetes](images/nubenetes_cloud_data_lakehouse_platforms_ecosystem.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" width="1600" height="1120" }](images/nubenetes_cloud_data_lakehouse_platforms_ecosystem.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Cloud Data Platforms and Open Lakehouse" }
 
 </div>
 
@@ -2664,7 +2662,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
   </div>
   <div class="devops-stack-visual" markdown="1">
 
-[![DevOps 2030 Strategic Premise — The Four High-Leverage Specialization Lanes by Nubenetes](images/nubenetes_devops_2030_four_lanes_architecture.svg){: .devops-stack-image .devops-stack-image--1600x1120 }](images/nubenetes_devops_2030_four_lanes_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: DevOps 2030 Four Specialization Lanes" }
+[![DevOps 2030 Strategic Premise — The Four High-Leverage Specialization Lanes by Nubenetes](images/nubenetes_devops_2030_four_lanes_architecture.svg){: .devops-stack-image .devops-stack-image--1600x1120 width="1600" height="1120" }](images/nubenetes_devops_2030_four_lanes_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: DevOps 2030 Four Specialization Lanes" }
 
   </div>
   <div class="devops-stack-guide" markdown="1">
@@ -2706,25 +2704,25 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Post-Scrum Methodologies and Role Evolution for AI-Agent Teams by Nubenetes](images/nubenetes_post_scrum_agentic_sdlc_blueprint.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_post_scrum_agentic_sdlc_blueprint.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram 1: Post-Scrum & Roles" }
+[![Post-Scrum Methodologies and Role Evolution for AI-Agent Teams by Nubenetes](images/nubenetes_post_scrum_agentic_sdlc_blueprint.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" width="1600" height="1080" }](images/nubenetes_post_scrum_agentic_sdlc_blueprint.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram 1: Post-Scrum & Roles" }
 
 </div>
 
 <div class="devops-stack-visual" markdown="1">
 
-[![Kanban vs. Scrum vs. Post-Scrum Across Software, DevOps, SRE and IaC by Nubenetes](images/nubenetes_kanban_vs_scrum_vs_post_scrum_devops_sre_iac.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_kanban_vs_scrum_vs_post_scrum_devops_sre_iac.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram 2: Kanban vs. Scrum vs. Post-Scrum across Software, DevOps, SRE & IaC" }
+[![Kanban vs. Scrum vs. Post-Scrum Across Software, DevOps, SRE and IaC by Nubenetes](images/nubenetes_kanban_vs_scrum_vs_post_scrum_devops_sre_iac.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" width="1600" height="1080" }](images/nubenetes_kanban_vs_scrum_vs_post_scrum_devops_sre_iac.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram 2: Kanban vs. Scrum vs. Post-Scrum across Software, DevOps, SRE & IaC" }
 
 </div>
 
 <div class="devops-stack-visual" markdown="1">
 
-[![The 2027 AI Product Manager: 9 Core Capabilities and 3 Converging Roles by Nubenetes](images/nubenetes_ai_pm_2027_nine_capabilities.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_ai_pm_2027_nine_capabilities.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram 3: The 2027 AI Product Manager — 9 Capabilities & 3 Converging Roles" }
+[![The 2027 AI Product Manager: 9 Core Capabilities and 3 Converging Roles by Nubenetes](images/nubenetes_ai_pm_2027_nine_capabilities.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" width="1600" height="1080" }](images/nubenetes_ai_pm_2027_nine_capabilities.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram 3: The 2027 AI Product Manager — 9 Capabilities & 3 Converging Roles" }
 
 </div>
 
 <div class="devops-stack-visual" markdown="1">
 
-[![AI Software Factories: The 8-Step Autonomous Loop and the Human Verification Bottleneck by Nubenetes](images/nubenetes_ai_software_factory_8_steps.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_ai_software_factory_8_steps.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram 4: AI Software Factories — 8-Step Loop & Human Verification Bottleneck" }
+[![AI Software Factories: The 8-Step Autonomous Loop and the Human Verification Bottleneck by Nubenetes](images/nubenetes_ai_software_factory_8_steps.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" width="1600" height="1080" }](images/nubenetes_ai_software_factory_8_steps.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram 4: AI Software Factories — 8-Step Loop & Human Verification Bottleneck" }
 
 </div>
 
@@ -2791,7 +2789,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
   </div>
   <div class="devops-stack-visual" markdown="1">
 
-[![Software Engineer vs. AI Engineer: Deterministic Code vs. Probabilistic Systems by Nubenetes](images/nubenetes_software_engineer_vs_ai_engineer.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_software_engineer_vs_ai_engineer.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Software Engineer vs. AI Engineer" }
+[![Software Engineer vs. AI Engineer: Deterministic Code vs. Probabilistic Systems by Nubenetes](images/nubenetes_software_engineer_vs_ai_engineer.svg){: .devops-stack-image .devops-stack-image--agentic-9l width="1600" height="1120" }](images/nubenetes_software_engineer_vs_ai_engineer.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Software Engineer vs. AI Engineer" }
 
   </div>
 <div class="devops-stack-visual devops-stack-visual--media" markdown="1">

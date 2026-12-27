@@ -35,7 +35,7 @@ search:
 
 <center markdown="1">
 
-[![Zero-Click-Ops CI and CD GitOps Architecture harmonizing Backstage, Jenkins Job DSL, JCasC and Argo CD by Nubenetes](/images/nubenetes_backstage_jenkins_jobdsl_gitops_patterns.svg)](/images/nubenetes_backstage_jenkins_jobdsl_gitops_patterns.svg)
+[![Zero-Click-Ops CI and CD GitOps Architecture harmonizing Backstage, Jenkins Job DSL, JCasC and Argo CD by Nubenetes](/images/nubenetes_backstage_jenkins_jobdsl_gitops_patterns.svg){: width="1600" height="1120" }](/images/nubenetes_backstage_jenkins_jobdsl_gitops_patterns.svg)
 
 </center>
 
@@ -48,7 +48,7 @@ search:
 
 <center markdown="1">
 
-[![GitOps Secrets Management on Kubernetes Compared — External Secrets Operator vs. Sealed Secrets vs. SOPS vs. Secrets Store CSI Driver by Nubenetes](/images/nubenetes_gitops_secrets_management_compared.svg)](/images/nubenetes_gitops_secrets_management_compared.svg)
+[![GitOps Secrets Management on Kubernetes Compared — External Secrets Operator vs. Sealed Secrets vs. SOPS vs. Secrets Store CSI Driver by Nubenetes](/images/nubenetes_gitops_secrets_management_compared.svg){: width="1600" height="1120" }](/images/nubenetes_gitops_secrets_management_compared.svg)
 
 </center>
 
@@ -89,7 +89,7 @@ spec:
 
 <center markdown="1">
 
-[![Progressive Delivery and GitOps Engines — Argo CD and Argo Rollouts vs. Flux and Flagger by Nubenetes](/images/nubenetes_progressive_delivery_argo_rollouts_vs_flagger.svg)](/images/nubenetes_progressive_delivery_argo_rollouts_vs_flagger.svg)
+[![Progressive Delivery and GitOps Engines — Argo CD and Argo Rollouts vs. Flux and Flagger by Nubenetes](/images/nubenetes_progressive_delivery_argo_rollouts_vs_flagger.svg){: width="1600" height="1120" }](/images/nubenetes_progressive_delivery_argo_rollouts_vs_flagger.svg)
 
 </center>
 
@@ -166,7 +166,7 @@ spec:
 
 <center markdown="1">
 
-[![Multi-Agent Kubernetes and IaC Operations: 7 AI Agents, Zero Direct Production Write Under GitOps by Nubenetes](/images/nubenetes_multi_agent_gitops_rke2_zero_prod_write.svg)](/images/nubenetes_multi_agent_gitops_rke2_zero_prod_write.svg)
+[![Multi-Agent Kubernetes and IaC Operations: 7 AI Agents, Zero Direct Production Write Under GitOps by Nubenetes](/images/nubenetes_multi_agent_gitops_rke2_zero_prod_write.svg){: width="1600" height="1120" }](/images/nubenetes_multi_agent_gitops_rke2_zero_prod_write.svg)
 
 </center>
 
@@ -234,8 +234,6 @@ spec:
 - **[HashiCorp Vault](https://developer.hashicorp.com/vault/docs)** · **[External Secrets Operator](https://external-secrets.io/latest/)** · **[Gitleaks](https://github.com/gitleaks/gitleaks)** · **[Zabbix Manual](https://www.zabbix.com/documentation/current/en/manual)** · **[Velero](https://velero.io/docs/)** — Secretless runtime injection, Git leak scanning, monitoring, and backup protection.
 
 *Cross-Linked Hubs: [Argo CD v3.6 and Multi-Org Auth](argo.md#architectural-blueprint-multi-organization-github-app-authentication-in-argo-cd-repo-creds-and-emu-migrations) · [GitOps Secrets Management (`ESO`/`SOPS`/`CSI`)](gitops.md#architectural-blueprint-gitops-secrets-management-compared-eso-vs-sealed-secrets-vs-sops-vs-secrets-store-csi) · [Kubernetes Backup and DR](kubernetes-backup-migrations.md#architectural-blueprint-kubernetes-backup-disaster-recovery-and-multi-region-resilience) · [AI Agents and MCP](ai-agents-mcp.md).*
-
-
 
 ## Essential Picks
 

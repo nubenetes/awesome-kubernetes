@@ -70,13 +70,11 @@ spec:
 
 <center markdown="1">
 
-[![Cloud Native Software Supply Chain Security: SLSA L3, Syft SBOM, Trivy, Sigstore Cosign and Kyverno by Nubenetes](/images/nubenetes_cloud_native_supply_chain_slsa_cosign_syft_trivy.svg)](/images/nubenetes_cloud_native_supply_chain_slsa_cosign_syft_trivy.svg)
+[![Cloud Native Software Supply Chain Security: SLSA L3, Syft SBOM, Trivy, Sigstore Cosign and Kyverno by Nubenetes](/images/nubenetes_cloud_native_supply_chain_slsa_cosign_syft_trivy.svg){: width="1600" height="1120" }](/images/nubenetes_cloud_native_supply_chain_slsa_cosign_syft_trivy.svg)
 
 </center>
 
 *Cross-Linked Hubs: [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth) · [Policy-as-Code &amp; Admission Control](kubernetes-security.md#architectural-blueprint-kubernetes-policy-as-code-and-admission-control-native-cel-vs-kyverno-vs-opa-gatekeeper) · [GitOps Engines](gitops.md).*
-
-
 
 ## Essential Picks
 

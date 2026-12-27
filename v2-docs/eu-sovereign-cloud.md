@@ -119,14 +119,13 @@ Before signing any AI SaaS renewal or approving an agentic workflow, require wri
 
 <center markdown="1">
 
-[![European Enterprise AI Data Sovereignty — Where Does Your Data Actually Go? Licensing Tiers, Traffic-Light Classification and 8-Market Compliance Matrix by Nubenetes](/images/nubenetes_european_ai_data_sovereignty_licensing_country_matrix.svg)](/images/nubenetes_european_ai_data_sovereignty_licensing_country_matrix.svg)
+[![European Enterprise AI Data Sovereignty — Where Does Your Data Actually Go? Licensing Tiers, Traffic-Light Classification and 8-Market Compliance Matrix by Nubenetes](/images/nubenetes_european_ai_data_sovereignty_licensing_country_matrix.svg){: width="1600" height="1120" }](/images/nubenetes_european_ai_data_sovereignty_licensing_country_matrix.svg)
 
 </center>
 
 *Official European Regulatory and Vendor References (HTTP-200 Verified):* **[EU AI Act Policy Portal](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)** · **[EU NIS2 Directive](https://digital-strategy.ec.europa.eu/en/policies/nis2-directive)** · **[EDPB (GDPR)](https://www.edpb.europa.eu/home_en)** · **[EC Data Protection Adequacy Decisions](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en)** · **[OpenAI Enterprise Privacy](https://openai.com/enterprise-privacy/)** · **[OpenAI EU Data Residency](https://openai.com/index/introducing-data-residency-in-europe/)** · **[Anthropic Training Privacy](https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training)** · **[Anthropic Data Residency](https://platform.claude.com/docs/en/manage-claude/data-residency)** · **[Google Cloud Gemini/Vertex Data Residency](https://docs.cloud.google.com/gemini/platform/resources/data-residency)** · **[Google Cloud DPA](https://cloud.google.com/terms/data-processing-addendum)** · **[Google Sovereign Cloud](https://cloud.google.com/sovereign-cloud)** · **[Microsoft EU Data Boundary](https://learn.microsoft.com/en-us/privacy/eudb/eu-data-boundary-learn)** · **[AWS European Sovereign Cloud](https://aws.amazon.com/compliance/europe-digital-sovereignty/)** · **[SAP Joule Docs](https://help.sap.com/docs/joule)** · **[SAP AI Core Docs](https://help.sap.com/docs/sap-ai-core)** · **[Mistral AI](https://mistral.ai/)** · **[Spain ENS (CCN-CERT)](https://ens.ccn.cni.es/en/home/)** · **[Spain AEPD](https://www.aepd.es/en)** · **[BSC MareNostrum 5](https://www.bsc.es/marenostrum/marenostrum-5)** · **[Germany BSI C5](https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Empfehlungen-nach-Angriffszielen/Cloud-Computing/Kriterienkatalog-C5/kriterienkatalog-c5_node.html)** · **[France ANSSI SecNumCloud](https://cyber.gouv.fr/en/secnumcloud)** ([CSPs](https://cyber.gouv.fr/en/secnumcloud-for-cloud-service-providers)) · **[Italy ACN](https://www.acn.gov.it/portale/en/home)** · **[Swiss Revised FADP (`revDSG`)](https://www.fedlex.admin.ch/eli/cc/2022/491/en)** · **[FINMA](https://www.finma.ch/en/)** · **[Sweden Digg](https://www.digg.se/en)** · **[UK NCSC Secure AI Guidelines](https://www.ncsc.gov.uk/collection/guidelines-secure-ai-system-development)**.
 
 *Cross-Linked Hubs:* [Spain](eu-cloud-spain.md) · [Germany](eu-cloud-germany.md) · [France](eu-cloud-france.md) · [Italy](eu-cloud-italy.md) · [Benelux](eu-cloud-benelux.md) · [Switzerland &amp; DACH](eu-cloud-switzerland-dach.md) · [Nordics](eu-cloud-nordics.md) · [United Kingdom](eu-cloud-uk.md) · [EU Sovereign AI &amp; Workloads Stack](eu-cloud-workloads-stack.md) · [AI Inference &amp; GPU Scheduling on K8s (`vLLM`/`DRA`/`Kueue`)](ai-eng-infra-cloud.md#architectural-blueprint-ai-inference-serving-and-gpu-scheduling-on-kubernetes) · [NVIDIA Garak LLM Red-Teaming](ai.md#architectural-blueprint-nvidia-garak-llm-vulnerability-scanner-and-automated-red-teaming).
-
 
 ## Executive Architecture: European Sovereign Cloud vs US Hyperscalers (2026)
 
@@ -372,7 +371,6 @@ flowchart LR
 
 !!! tip "Looking for GPU-First AI Neoclouds and Global Sovereign AI Factories?"
     Explore Nubenetes V2's dedicated **[Neoclouds &amp; GPU AI Clouds](/neoclouds/)** pillar and **[European Neoclouds &amp; Country AI Factories](/neoclouds-europe/)** field guide for global InfiniBand H200/GB200 NVL72 comparisons, **Neocloud vs Sovereign Cloud (`CLOUD Act`)** overlap analysis, and pan-continental AI infrastructure across Europe, North America, APAC, MENA, LatAm, and Africa.
-
 
 <div id="curated-resources" class="v2-resources-start"></div>
 

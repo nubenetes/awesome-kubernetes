@@ -50,13 +50,13 @@ search:
 
 <center markdown="1">
 
-[![When to Switch from VMs and Docker/Podman to Serverless Containers or Kubernetes FinOps Blueprint by Nubenetes](/images/nubenetes_vm_docker_to_kubernetes_migration.svg)](/images/nubenetes_vm_docker_to_kubernetes_migration.svg)
+[![When to Switch from VMs and Docker/Podman to Serverless Containers or Kubernetes FinOps Blueprint by Nubenetes](/images/nubenetes_vm_docker_to_kubernetes_migration.svg){: width="1600" height="1020" }](/images/nubenetes_vm_docker_to_kubernetes_migration.svg)
 
 </center>
 
 <center markdown="1">
 
-[![Scaling from 1–2 VMs and Docker to Serverless Containers and Kubernetes — 26-Minute NotebookLM Deep Dive Podcast by Nubenetes](/images/nubenetes_vm_docker_to_kubernetes_podcast_cover.svg){: .devops-stack-image .devops-stack-image--16x9 }](https://www.youtube.com/watch?v=yDesSwJUtwM&list=PLBMAtCXWYfZA){: .devops-stack-link .devops-stack-link--video target="_blank" rel="noopener noreferrer" title="Listen to the 26-Min Deep Dive Podcast on YouTube (@nubenetes)" }
+[![Scaling from 1–2 VMs and Docker to Serverless Containers and Kubernetes — 26-Minute NotebookLM Deep Dive Podcast by Nubenetes](/images/nubenetes_vm_docker_to_kubernetes_podcast_cover.svg){: .devops-stack-image .devops-stack-image--16x9 width="1280" height="720" }](https://www.youtube.com/watch?v=yDesSwJUtwM&list=PLBMAtCXWYfZA){: .devops-stack-link .devops-stack-link--video target="_blank" rel="noopener noreferrer" title="Listen to the 26-Min Deep Dive Podcast on YouTube (@nubenetes)" }
 
 *Click the cover above to listen to the 26-minute NotebookLM Deep Dive Podcast on YouTube (`@nubenetes`).*
 
@@ -65,8 +65,6 @@ search:
 **Companion Video Masterclass & Audio Debate (`@nubenetes`)**: [⭐ **28-Part VMs & Docker to Kubernetes FinOps Playlist (1 Podcast + 6 Deep Dives + 21 Shorts)**](https://www.youtube.com/playlist?list=PLfL-UbeVCZqs) · [🎙️ **26-Min Deep Dive Podcast**](https://www.youtube.com/watch?v=yDesSwJUtwM&list=PLBMAtCXWYfZA) · [🎥 **All Nubenetes Tracks**](/videos/)
 
 **Official Vendor Hands-On Course (Microsoft Learn)**: [🎓 **AKS for IT Admins — 36-Episode Series by Vinicius Apolinario (Starts with Ep 1.1: Why Containers? A VM Admin's Perspective)**](https://www.youtube.com/playlist?list=PLfdgU1_-HAx8) · [🎥 **Watch in Video Hub (Cloud Native Core)**](/videos/cloud-native/#azure-kubernetes-service-aks-for-it-admins)
-
-
 
 ## Essential Picks
 

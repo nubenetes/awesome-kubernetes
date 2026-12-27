@@ -79,7 +79,6 @@ Do **not** blindly put every workload on virtualized cloud instances. Pitch **De
 
 *Deep-dive companion guide: [European Neoclouds &amp; Country AI Factories](/neoclouds-europe/) · [GPU Fabrics, InfiniBand, Slurm vs K8s &amp; AI Storage](/neoclouds-architecture-stack/).*
 
-
 <div id="curated-resources" class="v2-resources-start"></div>
 
 ## Traditional Hypervisors And Post-vmware Modernization

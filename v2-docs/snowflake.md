@@ -119,15 +119,13 @@ jobs:
 
 <center markdown="1">
 
-[![Snowflake AI Data Cloud Reference Architecture — 3-Layer Warehouses, Iceberg, SPCS Managed Kubernetes, Cortex AI and FinOps by Nubenetes](/images/nubenetes_snowflake_architecture_spcs_iac_cortex.svg)](/images/nubenetes_snowflake_architecture_spcs_iac_cortex.svg)
+[![Snowflake AI Data Cloud Reference Architecture — 3-Layer Warehouses, Iceberg, SPCS Managed Kubernetes, Cortex AI and FinOps by Nubenetes](/images/nubenetes_snowflake_architecture_spcs_iac_cortex.svg){: width="1600" height="1120" }](/images/nubenetes_snowflake_architecture_spcs_iac_cortex.svg)
 
 </center>
 
 *Official References (HTTP-200 Verified):* **[Snowflake Key Concepts](https://docs.snowflake.com/en/user-guide/intro-key-concepts)** · **[Native Apache Iceberg Tables](https://docs.snowflake.com/en/user-guide/tables-iceberg)** · **[Apache Polaris Docs](https://polaris.apache.org/)** · **[Snowpark Container Services (SPCS)](https://docs.snowflake.com/en/developer-guide/snowpark-container-services/overview)** · **[Terraform Provider Docs](https://registry.terraform.io/providers/snowflakedb/snowflake/latest/docs)** · **[Snowflake CLI Docs](https://docs.snowflake.com/en/developer-guide/snowflake-cli/index)** · **[Snowflake Git Integration](https://docs.snowflake.com/en/developer-guide/git/git-overview)** · **[Pulumi Snowflake](https://www.pulumi.com/registry/packages/snowflake/)** · **[Snowflake CLI (`snow`)](https://github.com/snowflakedb/snowflake-cli)** · **[Schemachange](https://github.com/Snowflake-Labs/schemachange)** · **[dbt Docs](https://docs.getdbt.com/)** · **[dbt Continuous Integration](https://docs.getdbt.com/docs/deploy/continuous-integration)** · **[Cortex AISQL &amp; Analyst](https://docs.snowflake.com/en/user-guide/snowflake-cortex/aisql)** · **[Snowflake Labs MCP Server](https://github.com/Snowflake-Labs/mcp)**.
 
 *Cross-Linked Hubs:* [Cloud Data Platforms and Open Lakehouse](lakehouse-data-platforms.md) · [Databricks and Lakehouse Platform](databricks.md) · [Databases and Liquibase/CDC](databases.md) · [Terraform / OpenTofu](terraform.md) · [Pulumi](pulumi.md) · [CI/CD Pipelines](cicd.md) · [GitOps](gitops.md) · [Cloud FinOps](finops.md) · [AI Agents and MCP](ai-agents-mcp.md).
-
-
 
 ### Quick-Comparison Matrix and Automated Living Index
 
@@ -168,7 +166,6 @@ jobs:
     | :--- | ---: | :--- | :--- | :--- | :--- |
     | [**Snowflake Cortex AISQL Search and Analyst**](https://docs.snowflake.com/en/user-guide/snowflake-cortex/aisql) | `Official Docs` | Docs | `Official` | Verified (`HTTP 200`) | Serverless AISQL, Cortex Search, Analyst & Cortex Agents |
     | [**Snowflake-Labs/mcp**](https://github.com/Snowflake-Labs/mcp) | `302` | Python | `Apache-2.0` | Active (`2026-05`) | Official MCP server exposing Cortex Search/Analyst & RBAC SQL |
-
 
 ## Essential Picks
 

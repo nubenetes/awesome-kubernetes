@@ -16,7 +16,6 @@ description: "Top AWS Tools & Scripts resources for 2026, AI-ranked: Metabadger,
 <div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Cloud%20Providers%20%28Hyperscalers%29" title="Explore all Cloud Providers (Hyperscalers) categories">Cloud Providers (Hyperscalers)</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>45</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>21</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 45 Links ↓</a><a class="v2-intel-v1" href="/v1/aws-tools-scripts/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
-
 ## Essential Picks
 
 <div class="v2-top-picks" markdown="0">

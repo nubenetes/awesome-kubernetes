@@ -74,7 +74,6 @@ description: "Top Newsfeeds resources for 2026, AI-ranked: September 2026 AI Upd
 
   - **(2026)** [Your guide to GitHub Universe 2026 is here: The schedule just launched!](https://github.blog/news-insights/company-news/your-guide-to-github-universe-2026-is-here-the-schedule-just-launched) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — The official session catalog and schedule release for GitHub Universe 2026.
 
-
 ---
 💡 **Explore Related:** [Recruitment](./recruitment.md) | [HR](./hr.md) | [FinOps](./finops.md)
 

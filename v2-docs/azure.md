@@ -92,7 +92,7 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 
 <center markdown="1">
 
-[![Enterprise Kubernetes Platform on Azure by Nubenetes showing Shared Multi-Tenant AKS Architecture, IDP, GitOps, Governance and FinOps Operations](/images/nubenetes_azure_shared_aks_platform.svg)](/images/nubenetes_azure_shared_aks_platform.svg)
+[![Enterprise Kubernetes Platform on Azure by Nubenetes showing Shared Multi-Tenant AKS Architecture, IDP, GitOps, Governance and FinOps Operations](/images/nubenetes_azure_shared_aks_platform.svg){: width="1600" height="1040" }](/images/nubenetes_azure_shared_aks_platform.svg)
 
 </center>
 
@@ -120,7 +120,7 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 
 <center markdown="1">
 
-[![3-Tier Architecture: Azure Security Checklist by Nubenetes showing App Gateway WAF v2 Edge, Private VMs/VMSS with ASGs, Managed Identity and Bastion, and Zero-Internet Cosmos DB via Private Endpoint and CMK](/images/nubenetes_azure_3tier_security_checklist.svg)](https://learn.microsoft.com/en-us/azure/private-link/private-endpoint-overview)
+[![3-Tier Architecture: Azure Security Checklist by Nubenetes showing App Gateway WAF v2 Edge, Private VMs/VMSS with ASGs, Managed Identity and Bastion, and Zero-Internet Cosmos DB via Private Endpoint and CMK](/images/nubenetes_azure_3tier_security_checklist.svg){: width="1600" height="1080" }](https://learn.microsoft.com/en-us/azure/private-link/private-endpoint-overview)
 
 </center>
 
@@ -158,7 +158,7 @@ az storage account blob-service-properties update \
 
 <center markdown="1">
 
-[![Azure Defense-in-Depth Security Checklist: Presentation, Application and Data Tiers by Nubenetes](/images/nubenetes_azure_defense_in_depth_security_checklist.svg)](/images/nubenetes_azure_defense_in_depth_security_checklist.svg)
+[![Azure Defense-in-Depth Security Checklist: Presentation, Application and Data Tiers by Nubenetes](/images/nubenetes_azure_defense_in_depth_security_checklist.svg){: width="1600" height="1120" }](/images/nubenetes_azure_defense_in_depth_security_checklist.svg)
 
 </center>
 
@@ -267,7 +267,7 @@ az storage account blob-service-properties update \
 
 <center markdown="1">
 
-[![Microsoft Azure Storage Architecture: Core Services, Access Tiers, Redundancy, Data Protection and Zero-Trust Security by Nubenetes](/images/nubenetes_azure_storage_architecture_redundancy_security.svg)](/images/nubenetes_azure_storage_architecture_redundancy_security.svg)
+[![Microsoft Azure Storage Architecture: Core Services, Access Tiers, Redundancy, Data Protection and Zero-Trust Security by Nubenetes](/images/nubenetes_azure_storage_architecture_redundancy_security.svg){: width="1600" height="1120" }](/images/nubenetes_azure_storage_architecture_redundancy_security.svg)
 
 </center>
 
@@ -366,7 +366,7 @@ az rest --method GET   --url "https://graph.microsoft.com/v1.0/directory/adminis
 
 <center markdown="1">
 
-[![Active Directory (AD DS) vs. Microsoft Entra ID — Cloud and Hybrid Identity Mapping, 4-Phase Migration Path and Zero-Trust Controls by Nubenetes](/images/nubenetes_ad_vs_entra_id_hybrid_identity_migration.svg)](/images/nubenetes_ad_vs_entra_id_hybrid_identity_migration.svg)
+[![Active Directory (AD DS) vs. Microsoft Entra ID — Cloud and Hybrid Identity Mapping, 4-Phase Migration Path and Zero-Trust Controls by Nubenetes](/images/nubenetes_ad_vs_entra_id_hybrid_identity_migration.svg){: width="1600" height="1120" }](/images/nubenetes_ad_vs_entra_id_hybrid_identity_migration.svg)
 
 </center>
 
@@ -513,15 +513,13 @@ var credential = new ClientAssertionCredential(
 
 <center markdown="1">
 
-[![Secretless Cross-Tenant Authentication on Azure — Managed Identities, Multitenant Apps and Entra Workload Identity Federation by Nubenetes](/images/nubenetes_azure_cross_tenant_managed_identity_federation.svg)](/images/nubenetes_azure_cross_tenant_managed_identity_federation.svg)
+[![Secretless Cross-Tenant Authentication on Azure — Managed Identities, Multitenant Apps and Entra Workload Identity Federation by Nubenetes](/images/nubenetes_azure_cross_tenant_managed_identity_federation.svg){: width="1600" height="1120" }](/images/nubenetes_azure_cross_tenant_managed_identity_federation.svg)
 
 </center>
 
 *References (Community Walkthrough + HTTP-200 Verified Official Microsoft Learn Documentation):* **[Cloudtips: Cross-Tenant Authentication With Azure Container Apps, Managed Identity and Federated Credentials](https://cloudtips.nl/cross-tenant-authentication-with-azure-container-apps-managed-identity-and-federated-credentials-361f02cf17a2)** · **[Configure an App to Trust a Managed Identity](https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation-config-app-trust-managed-identity)** · **[Entra Workload Identity Federation](https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation)** · **[Managed Identities Overview](https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/overview)** · **[Azure Container Apps Managed Identity](https://learn.microsoft.com/en-us/azure/container-apps/managed-identity)** · **[Convert App to Multitenant](https://learn.microsoft.com/en-us/entra/identity-platform/howto-convert-app-to-be-multi-tenant)** · **[Apps and Service Principals](https://learn.microsoft.com/en-us/entra/identity-platform/app-objects-and-service-principals)** · **[OAuth 2.0 Client Credentials Flow](https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-client-creds-grant-flow)** · **[Python `ClientAssertionCredential`](https://learn.microsoft.com/en-us/python/api/azure-identity/azure.identity.clientassertioncredential?view=azure-python)** · **[.NET `ClientAssertionCredential`](https://learn.microsoft.com/en-us/dotnet/api/azure.identity.clientassertioncredential?view=azure-dotnet)** · **[AKS Workload Identity](https://learn.microsoft.com/en-us/azure/aks/workload-identity-overview)** · **[App Service Managed Identity](https://learn.microsoft.com/en-us/azure/app-service/overview-managed-identity)** · **[Automation Account Managed Identity](https://learn.microsoft.com/en-us/azure/automation/enable-managed-identity-for-automation)** · **[Azure RBAC Role Assignments](https://learn.microsoft.com/en-us/azure/role-based-access-control/role-assignments-steps)** · **[Azure Lighthouse Overview](https://learn.microsoft.com/en-us/azure/lighthouse/overview)** · **[Entra Cross-Tenant Access Overview](https://learn.microsoft.com/en-us/entra/external-id/cross-tenant-access-overview)**.
 
 *Cross-Linked Hubs:* [Active Directory vs. Microsoft Entra ID](azure.md#architectural-blueprint-active-directory-vs-microsoft-entra-id-cloud-and-hybrid-identity-mapping-phased-migration-and-zero-trust-controls) · [Azure Defense-in-Depth Security Checklist](azure.md#architectural-blueprint-azure-defense-in-depth-security-checklist-app-service-private-aks-sql-storage-and-cosmos-db) · [Azure Storage Architecture](azure.md#architectural-blueprint-microsoft-azure-storage-architecture-access-tiers-redundancy-and-zero-trust-data-protection) · [Zero-Trust Workload Identity and PKI (cert-manager and SPIFFE/SPIRE)](kubernetes-security.md#architectural-blueprint-zero-trust-workload-identity-and-pki-cert-manager-trust-manager-and-spiffe-spire) · [Microsoft Foundry Prompt vs. Hosted Agents](ai-agents-mcp.md#architectural-blueprint-microsoft-foundry-prompt-agents-vs-hosted-agents-configure-vs-code-and-deploy-aks-preview-and-logic-apps).
-
-
 
 ## Essential Picks
 
@@ -1575,7 +1573,6 @@ var credential = new ClientAssertionCredential(
   - [Azure Updates 🌟](https://azure.microsoft.com/en-us/updates)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for Azure Updates 🌟 in the Azure ecosystem (azure.microsoft.com).
   - [azure.microsoft.com: Choose the best global distribution solution for' your applications with Azure](https://azure.microsoft.com/en-us/blog/choose-the-best-global-distribution-solution-for-your-applications-with-azure)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for azure.microsoft.com: Choose the best global distribution solution for' your applications with Azure in the Azure ecosystem (azure.microsoft.com).
   - [docs.microsoft.com: Overview: Cross-tenant access with Azure AD External Identities (Preview)](https://learn.microsoft.com/en-us/entra/external-id/cross-tenant-access-overview)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for docs.microsoft.com: Overview: Cross-tenant access with Azure AD External Identities (Preview) in the Azure ecosystem (learn.microsoft.com).
-
 
 ---
 💡 **Explore Related:** [AWS](./aws.md) | [Google Cloud Platform (GCP)](./GoogleCloudPlatform.md) | [IBM Cloud](./ibm_cloud.md)

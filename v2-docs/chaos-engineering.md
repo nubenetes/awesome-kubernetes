@@ -71,7 +71,7 @@ spec:
 
 <center markdown="1">
 
-[![Cloud Native Chaos Engineering and Resilience Testing: LitmusChaos vs. Chaos Mesh vs. AWS FIS and Azure Chaos Studio by Nubenetes](/images/nubenetes_k8s_chaos_engineering_litmus_vs_chaos_mesh_vs_cloud.svg)](/images/nubenetes_k8s_chaos_engineering_litmus_vs_chaos_mesh_vs_cloud.svg)
+[![Cloud Native Chaos Engineering and Resilience Testing: LitmusChaos vs. Chaos Mesh vs. AWS FIS and Azure Chaos Studio by Nubenetes](/images/nubenetes_k8s_chaos_engineering_litmus_vs_chaos_mesh_vs_cloud.svg){: width="1600" height="1120" }](/images/nubenetes_k8s_chaos_engineering_litmus_vs_chaos_mesh_vs_cloud.svg)
 
 </center>
 
@@ -122,13 +122,11 @@ kubectl get pdb -A
 
 <center markdown="1">
 
-[![Azure Availability Zone Down Drills Architecture Using Infrastructure Resiliency Manager by Nubenetes](/images/nubenetes_azure_az_down_drill_resiliency_manager.svg)](/images/nubenetes_azure_az_down_drill_resiliency_manager.svg)
+[![Azure Availability Zone Down Drills Architecture Using Infrastructure Resiliency Manager by Nubenetes](/images/nubenetes_azure_az_down_drill_resiliency_manager.svg){: width="1600" height="1120" }](/images/nubenetes_azure_az_down_drill_resiliency_manager.svg)
 
 </center>
 
 *Official References &amp; Cross-Linked Hubs: **[Azure Resiliency Overview](https://learn.microsoft.com/en-us/azure/resiliency/resiliency-overview)** · **[About AZ Down Drills](https://learn.microsoft.com/en-us/azure/resiliency/availability-zone-down-drills-about)** · **[Define Drill](https://learn.microsoft.com/en-us/azure/resiliency/availability-zone-down-drill-define)** · **[IRM Pricing &amp; Usage Plans](https://learn.microsoft.com/en-us/azure/resiliency/infrastructure-resiliency-manager-pricing)** · **[Azure Reliability Testing](https://learn.microsoft.com/en-us/azure/well-architected/reliability/reliability-test)** · [Microsoft Azure](azure.md) · [Kubernetes Backup &amp; DR](kubernetes-backup-migrations.md) · [EU Cloud Resilience &amp; DORA](eu-cloud-resilience-sla.md) · [Kubernetes Troubleshooting](kubernetes-troubleshooting.md).*
-
-
 
 ## Essential Picks
 

@@ -52,7 +52,6 @@ Enterprise AI deployments across **Latin America** and **Africa** historically e
 2. **Use Iberia–Brazil Direct Fiber for Ibero-American Sovereignty:** Spanish/Portuguese multinationals serving Brazil and Southern Cone markets can run **zero-US-transit AI pipelines** linking **Madrid** ([/eu-cloud-spain/](/eu-cloud-spain/) — [Merlin-Edged](https://edged.es) / [Stackscale](https://www.stackscale.com)) directly to **Sao Paulo** (`LGPD` + [EU Adequacy](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en) corridors via [**IX.br**](https://ix.br)).
 3. **Budget for Generator/Battery Autonomy in Developing Grids:** Outside top-tier Brazilian/Chilean/South African financial DCs ([**Scala**](https://scaladatacenters.com), [**Ascenty**](https://ascenty.com), [**Teraco**](https://www.teraco.co.za)), always verify Tier III+ **N+1 / 2N diesel + BESS autonomy and grid stability SLAs** before placing stateful 24x7 inference endpoints locally.
 
-
 <div id="curated-resources" class="v2-resources-start"></div>
 
 ## Latin America Renewable AI Data Centers And Subsea Hubs

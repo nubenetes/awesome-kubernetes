@@ -26,7 +26,7 @@ search:
 <div class="devops-stack-showcase" markdown="1">
   <div class="devops-stack-visual" markdown="1">
 
-[![From ls to kubectl: The DevOps Big Picture — click to view full-page diagram](images/devops-big-picture.svg){: .devops-stack-image }](images/devops-big-picture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+[![From ls to kubectl: The DevOps Big Picture — click to view full-page diagram](images/devops-big-picture.svg){: .devops-stack-image width="1164" height="1216" }](images/devops-big-picture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
 
   </div>
   <div class="devops-stack-toolbar" markdown="1">
@@ -51,7 +51,6 @@ search:
 
   </div>
 </div>
-
 
 ## Architectural Blueprint: DevOps 2030 — The Four Specialization Lanes and the Two-Lane Mastery Rule
 
@@ -117,7 +116,7 @@ spec:
 
 <center markdown="1">
 
-[![DevOps 2030 Strategic Premise — The Four High-Leverage Specialization Lanes by Nubenetes](/images/nubenetes_devops_2030_four_lanes_architecture.svg)](/images/nubenetes_devops_2030_four_lanes_architecture.svg)
+[![DevOps 2030 Strategic Premise — The Four High-Leverage Specialization Lanes by Nubenetes](/images/nubenetes_devops_2030_four_lanes_architecture.svg){: width="1600" height="1120" }](/images/nubenetes_devops_2030_four_lanes_architecture.svg)
 
 </center>
 
@@ -192,15 +191,13 @@ spec:
 
 <center markdown="1">
 
-[![Microsoft Tools for Engineering Productivity — 8 AI-Era SDLC Workflows by Nubenetes](/images/nubenetes_microsoft_engineering_productivity_25_ai_tools_sdlc.svg)](/images/nubenetes_microsoft_engineering_productivity_25_ai_tools_sdlc.svg)
+[![Microsoft Tools for Engineering Productivity — 8 AI-Era SDLC Workflows by Nubenetes](/images/nubenetes_microsoft_engineering_productivity_25_ai_tools_sdlc.svg){: width="1600" height="1120" }](/images/nubenetes_microsoft_engineering_productivity_25_ai_tools_sdlc.svg)
 
 </center>
 
 *Official Microsoft and GitHub References (HTTP-200 Verified):* **[GitHub Copilot](https://github.com/features/copilot)** · **[Copilot CLI](https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-cli)** · **[Copilot Code Review](https://docs.github.com/en/copilot/how-tos/use-copilot-agents/use-code-review)** · **[Copilot on GitHub](https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github)** · **[VS Code Agents Overview](https://code.visualstudio.com/docs/agents/overview)** · **[Visual Studio Copilot](https://learn.microsoft.com/en-us/visualstudio/ide/visual-studio-github-copilot-chat?view=visualstudio)** · **[GitHub Codespaces](https://docs.github.com/en/codespaces/about-codespaces/what-are-codespaces)** · **[Copilot Autofix &amp; AI Security](https://docs.github.com/en/code-security/responsible-use/security-and-quality-ai-features)** · **[Secret Protection](https://docs.github.com/en/code-security/concepts/secret-security/secret-scanning)** · **[Dependabot / Supply Chain](https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain)** · **[Foundry Agent Service](https://learn.microsoft.com/en-us/azure/foundry/agents/overview)** · **[Foundry Evaluations SDK](https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/develop/evaluate-sdk)** · **[GitHub Actions](https://docs.github.com/en/actions)** · **[Azure Pipelines](https://learn.microsoft.com/en-us/azure/devops/pipelines/get-started/what-is-azure-pipelines?view=azure-devops)** · **[Azure Developer CLI (`azd`)](https://learn.microsoft.com/en-us/azure/developer/azure-developer-cli/overview)** · **[Azure SRE Agent](https://learn.microsoft.com/en-us/azure/sre-agent/overview)** · **[Azure Monitor Health Models](https://learn.microsoft.com/en-us/azure/azure-monitor/health-models/overview)** · **[Application Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview)** · **[Azure DevOps MCP Server](https://learn.microsoft.com/en-us/azure/devops/mcp-server/mcp-server-overview?view=azure-devops)** · **[Microsoft Dev Box](https://learn.microsoft.com/en-us/azure/dev-box/overview-what-is-microsoft-dev-box)** · **[Microsoft Entra Agent ID](https://learn.microsoft.com/en-us/entra/agent-id/)**.
 
 *Cross-Linked Hubs:* [Human-in-the-Loop PR Review With GitHub Copilot CLI](git.md#architectural-blueprint-human-in-the-loop-pr-review-with-github-copilot-cli-agents-review-first-humans-verify-last) · [Microsoft Foundry Prompt vs. Hosted Agents](ai-agents-mcp.md#architectural-blueprint-microsoft-foundry-prompt-agents-vs-hosted-agents-configure-vs-code-and-deploy-aks-preview-and-logic-apps) · [Azure SRE Agent AIOps](monitoring.md#architectural-blueprint-microsoft-azure-sre-agent-for-autonomous-cloud-operations-and-governed-incident-response) · [GitHub Copilot App With Azure DevOps Repos](cicd.md#architectural-blueprint-github-copilot-app-with-azure-devops-repos-agent-merge-governance-and-branch-policy-guardrails) · [Post-Scrum Methodologies and AI-Agent Teams](project-management-methodology.md#architectural-blueprint-post-scrum-methodologies-and-role-evolution-for-ai-agent-teams).
-
-
 
 ## Essential Picks
 

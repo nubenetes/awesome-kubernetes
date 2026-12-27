@@ -49,7 +49,7 @@ search:
 
 <center markdown="1">
 
-[![Traefik Proxy v3 vs. Kubernetes Gateway API on OpenShift and Multi-Cloud by Nubenetes comparing IngressRoutes, Gateway API, Mesh-Less mTLS and Feature-Flag Security](/images/nubenetes_traefik_v3_vs_gateway_api_openshift_multicloud.svg)](/images/nubenetes_traefik_v3_vs_gateway_api_openshift_multicloud.svg)
+[![Traefik Proxy v3 vs. Kubernetes Gateway API on OpenShift and Multi-Cloud by Nubenetes comparing IngressRoutes, Gateway API, Mesh-Less mTLS and Feature-Flag Security](/images/nubenetes_traefik_v3_vs_gateway_api_openshift_multicloud.svg){: width="1600" height="1120" }](/images/nubenetes_traefik_v3_vs_gateway_api_openshift_multicloud.svg)
 
 </center>
 
@@ -100,7 +100,7 @@ spec:
 
 <center markdown="1">
 
-[![Kubernetes CNI and eBPF Data Planes Compared: Cilium vs. Calico vs. OVN-Kubernetes vs. Cloud VPC CNIs by Nubenetes](/images/nubenetes_k8s_cni_ebpf_cilium_vs_calico_ovn.svg)](/images/nubenetes_k8s_cni_ebpf_cilium_vs_calico_ovn.svg)
+[![Kubernetes CNI and eBPF Data Planes Compared: Cilium vs. Calico vs. OVN-Kubernetes vs. Cloud VPC CNIs by Nubenetes](/images/nubenetes_k8s_cni_ebpf_cilium_vs_calico_ovn.svg){: width="1600" height="1120" }](/images/nubenetes_k8s_cni_ebpf_cilium_vs_calico_ovn.svg)
 
 </center>
 
@@ -180,13 +180,11 @@ spec:
 
 <center markdown="1">
 
-[![Azure Application Gateway for Containers (AGC) on AKS: Managed Gateway API Data Plane vs. AGIC and In-Cluster Proxies by Nubenetes](/images/nubenetes_azure_agc_aks_gateway_api.svg)](/images/nubenetes_azure_agc_aks_gateway_api.svg)
+[![Azure Application Gateway for Containers (AGC) on AKS: Managed Gateway API Data Plane vs. AGIC and In-Cluster Proxies by Nubenetes](/images/nubenetes_azure_agc_aks_gateway_api.svg){: width="1600" height="1120" }](/images/nubenetes_azure_agc_aks_gateway_api.svg)
 
 </center>
 
 *Cross-Linked Hubs: **Reference Repos [`nubenetes/traefik-fqdn-management-poc-openshift-aws`](https://github.com/nubenetes/traefik-fqdn-management-poc-openshift-aws) · [`jenkins-2026`](https://github.com/nubenetes/jenkins-2026)** · [Shared Multi-Tenant AKS Platform](azure.md#architectural-blueprint-enterprise-shared-kubernetes-platforms-on-azure-aks) · [Azure Defense-in-Depth Security Checklist](azure.md#architectural-blueprint-azure-defense-in-depth-security-checklist-app-service-private-aks-sql-storage-and-cosmos-db) · [Red Hat OpenShift 4.20 Data Plane Evolution](openshift.md#architectural-blueprint-red-hat-openshift-420-data-plane-evolution-ovn-kubernetes-gateway-api-and-istio-ambient-mesh) · [Unified FQDN and 6-Engine Ingress/Mesh Showdown](servicemesh.md#architectural-blueprint-unified-fqdn-the-dual-plane-boundary-trap-and-6-engine-ingress-and-service-mesh-showdown) · [Istio Service Mesh](istio.md) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth).*
-
-
 
 ## Essential Picks
 
@@ -242,7 +240,6 @@ spec:
 ### Networking
 
 #### Ingress
-
 
 ??? abstract "Architect's Technical Comparison Table"
     | Solution | Maturity | Stars / Pulse | Focus |

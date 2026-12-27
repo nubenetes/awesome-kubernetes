@@ -81,7 +81,7 @@ search:
 
 <center markdown="1">
 
-[![Forward Deployed Engineering (FDE) and AI-Assisted Field Workflows by Nubenetes](/images/nubenetes_forward_deployed_engineering_fde_ai_agents.svg)](/images/nubenetes_forward_deployed_engineering_fde_ai_agents.svg)
+[![Forward Deployed Engineering (FDE) and AI-Assisted Field Workflows by Nubenetes](/images/nubenetes_forward_deployed_engineering_fde_ai_agents.svg){: width="1600" height="1120" }](/images/nubenetes_forward_deployed_engineering_fde_ai_agents.svg)
 
 </center>
 
@@ -104,8 +104,6 @@ search:
 **Companion Video Masterclass &amp; Audio Debate (`@nubenetes`)**: [⭐ **32-Part FDE Masterclass Playlist (10 Deep Dives + 2 EN/ES Podcasts + 20 Shorts)**](https://www.youtube.com/playlist?list=PLYLndwQDYq9I) · [🎙️ **15-Min Podcast (EN)**](https://www.youtube.com/watch?v=X6NLI82gS9A&list=PLBMAtCXWYfZA) · [🎙️ **25-Min Podcast (ES)**](https://www.youtube.com/watch?v=qtbvS2NtQVQ&list=PLB-3xSV3dAoU) · [🎥 **Enterprise AI Video Tracks**](/videos/#enterprise-ai-agents-agentic-sre)
 
 *Cross-Linked Hubs: [AI Engineering Roadmap](ai-engineering.md) · [Post-Scrum and 3 Converging Roles (`AI-PM`, `AI Engineer`, `FDE`)](project-management-methodology.md#architectural-blueprint-post-scrum-methodologies-and-role-evolution-for-ai-agent-teams) · [AI Agents and MCP](ai-agents-mcp.md) · [AI RAG and OKF](ai-rag-okf.md) · [Enterprise AI Platforms](enterprise-ai-platforms.md) · [Microsoft Azure](azure.md).*
-
-
 
 ## Essential Picks
 

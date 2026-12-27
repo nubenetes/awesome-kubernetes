@@ -58,7 +58,7 @@ Ultimately, enterprise FinOps is not merely cost cutting—it is the executable 
 
 <center markdown="1">
 
-[![Enterprise Cloud FinOps Architecture by Nubenetes comparing Core FinOps Governance, FinOps Platform Enablement, and Product Workloads](/images/nubenetes_finops_core_vs_platform.svg)](https://www.finops.org/framework/)
+[![Enterprise Cloud FinOps Architecture by Nubenetes comparing Core FinOps Governance, FinOps Platform Enablement, and Product Workloads](/images/nubenetes_finops_core_vs_platform.svg){: width="1600" height="900" }](https://www.finops.org/framework/)
 
 </center>
 
@@ -124,7 +124,7 @@ portfolio_review:
 
 <center markdown="1">
 
-[![Microsoft On-Premises Volume-Discount Removal (March 1, 2027), Strategic FinOps Response and Cloud TCO Reality Check by Nubenetes](/images/nubenetes_microsoft_volume_licensing_removal_2027_finops_tco.svg)](/images/nubenetes_microsoft_volume_licensing_removal_2027_finops_tco.svg)
+[![Microsoft On-Premises Volume-Discount Removal (March 1, 2027), Strategic FinOps Response and Cloud TCO Reality Check by Nubenetes](/images/nubenetes_microsoft_volume_licensing_removal_2027_finops_tco.svg){: width="1600" height="1120" }](/images/nubenetes_microsoft_volume_licensing_removal_2027_finops_tco.svg)
 
 </center>
 
@@ -200,15 +200,13 @@ az reservations reservation-order list --output json   | jq -r '.[] | select(.pr
 
 <center markdown="1">
 
-[![Azure February 1, 2027 Price Changes — Legacy VMs, 7-Region Hikes, Reservation Exchange Rules and 6-Step FinOps Checklist by Nubenetes](/images/nubenetes_azure_feb_2027_price_changes_vm_regions_reservations.svg)](/images/nubenetes_azure_feb_2027_price_changes_vm_regions_reservations.svg)
+[![Azure February 1, 2027 Price Changes — Legacy VMs, 7-Region Hikes, Reservation Exchange Rules and 6-Step FinOps Checklist by Nubenetes](/images/nubenetes_azure_feb_2027_price_changes_vm_regions_reservations.svg){: width="1600" height="1120" }](/images/nubenetes_azure_feb_2027_price_changes_vm_regions_reservations.svg)
 
 </center>
 
 *Official References (HTTP-200 Verified Documentation):* **[Azure Reservations Exchange and Refund Policy](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/exchange-and-refund-azure-reservations)** · **[Reservation Auto-Renewal](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/reservation-renew)** · **[Save Compute Costs With Reservations](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/save-compute-costs-reservations)** · **[Azure Savings Plans Overview](https://learn.microsoft.com/en-us/azure/cost-management-billing/savings-plan/savings-plan-overview)** · **[Azure Retail Prices API](https://learn.microsoft.com/en-us/rest/api/cost-management/retail-prices/azure-retail-prices)** · **[Azure Service Health Overview](https://learn.microsoft.com/en-us/azure/service-health/overview)** · **[Azure Resource Graph Overview](https://learn.microsoft.com/en-us/azure/governance/resource-graph/overview)** · **[Azure VM Sizes Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/overview)** · **[VM Size Retirements and Capacity Restrictions](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/lifecycle/retirements-and-capacity-restrictions)** · **[Dv5 Series](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/general-purpose/dv5-series)** · **[Dsv5 Series](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/general-purpose/dsv5-series)** · **[Ddv5 Series](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/general-purpose/ddv5-series)** · **[Ddsv5 Series](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/general-purpose/ddsv5-series)** · **[Azure VMs Without Local Temp Disk](https://learn.microsoft.com/en-us/azure/virtual-machines/azure-vms-no-temp-disk)** · **[Managed Disks Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/managed-disks-overview)** · **[Azure Blob Storage Intro](https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction)**.
 
 *Cross-Linked Hubs:* [Microsoft Volume-Licensing Removal (Mar 1, 2027)](finops.md#architectural-blueprint-microsoft-volume-licensing-removal-march-1-2027-strategic-finops-response-and-cloud-tco-reality-check) · [Microsoft Azure Storage Architecture and FinOps](azure.md#architectural-blueprint-microsoft-azure-storage-architecture-access-tiers-redundancy-and-zero-trust-data-protection) · [European Enterprise AI Data Sovereignty (8 Markets)](eu-sovereign-cloud.md#architectural-blueprint-european-enterprise-ai-data-sovereignty-where-your-data-goes-licensing-tiers-sovereign-ai-and-country-by-country-compliance) · [VMware vSphere 8 EOGS (Oct 11, 2027)](vmware-exit-virtualization.md#architectural-blueprint-vmware-vsphere-8-eogs-october-11-2027-and-enterprise-virtualization-migration).
-
-
 
 ## Essential Picks
 

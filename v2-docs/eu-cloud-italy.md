@@ -66,7 +66,6 @@ Italy enforces one of Europe's clearest regulatory classification models via the
     4. **Northern Italy VMware Broadcom Consolidation:** Repatriate costly hyperscaler or Broadcom VMs to [**Aruba Enterprise VCSP**](https://www.arubacloud.com) (pooled licensing stability) or bare-metal [**Proxmox VE**](https://www.proxmox.com/en/products/proxmox-virtual-environment/overview)/[**OpenStack**](https://www.openstack.org) in [**Aruba IT3**](https://www.datacenter.it) / [**Equinix ML5**](https://www.equinix.com/data-centers/europe-colocation/italy-colocation/milan-data-centers).
     5. **Mediterranean Cross-Border Resilience (`Milan + Madrid`):** Pair [**Aruba IT3 Milan**](https://www.datacenter.it) / [**Seeweb**](https://www.seeweb.it/en) with [**Stackscale**](https://www.stackscale.com) / [**Arsys**](https://www.arsys.es/cloud) / [**DATA4 Madrid**](https://www.data4group.com/en) (~25 ms RTT) for true multi-country Southern European disaster recovery free of US hyperscalers.
 
-
 <div id="curated-resources" class="v2-resources-start"></div>
 
 ## Private Colocation Interconnection And Eurohpc AI In Italy

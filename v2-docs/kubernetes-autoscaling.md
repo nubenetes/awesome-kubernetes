@@ -43,7 +43,7 @@ search:
 
 <center markdown="1">
 
-[![HPA vs. VPA vs. Cluster Autoscaler in Kubernetes — More Pods vs. Bigger Pods vs. More Nodes by Nubenetes](/images/nubenetes_kubernetes_hpa_vpa_cluster_autoscaler.svg)](/images/nubenetes_kubernetes_hpa_vpa_cluster_autoscaler.svg)
+[![HPA vs. VPA vs. Cluster Autoscaler in Kubernetes — More Pods vs. Bigger Pods vs. More Nodes by Nubenetes](/images/nubenetes_kubernetes_hpa_vpa_cluster_autoscaler.svg){: width="1600" height="1130" }](/images/nubenetes_kubernetes_hpa_vpa_cluster_autoscaler.svg)
 
 </center>
 
@@ -55,7 +55,7 @@ search:
 
 <center markdown="1">
 
-[![How Karpenter Scales Kubernetes Nodes — 6-Step Lifecycle (Steady, Surge, Provision, Schedule, Scale Down, Consolidate) and FinOps Consolidation by Nubenetes](/images/nubenetes_karpenter_node_autoscaling_lifecycle.svg)](/images/nubenetes_karpenter_node_autoscaling_lifecycle.svg)
+[![How Karpenter Scales Kubernetes Nodes — 6-Step Lifecycle (Steady, Surge, Provision, Schedule, Scale Down, Consolidate) and FinOps Consolidation by Nubenetes](/images/nubenetes_karpenter_node_autoscaling_lifecycle.svg){: width="1600" height="1180" }](/images/nubenetes_karpenter_node_autoscaling_lifecycle.svg)
 
 </center>
 
@@ -138,13 +138,11 @@ spec:
 
 <center markdown="1">
 
-[![Event-Driven and Scale-to-Zero Autoscaling on Kubernetes: KEDA vs. HPA vs. VPA vs. Knative by Nubenetes](/images/nubenetes_keda_event_driven_autoscaling_vs_hpa_knative.svg)](/images/nubenetes_keda_event_driven_autoscaling_vs_hpa_knative.svg)
+[![Event-Driven and Scale-to-Zero Autoscaling on Kubernetes: KEDA vs. HPA vs. VPA vs. Knative by Nubenetes](/images/nubenetes_keda_event_driven_autoscaling_vs_hpa_knative.svg){: width="1600" height="1120" }](/images/nubenetes_keda_event_driven_autoscaling_vs_hpa_knative.svg)
 
 </center>
 
 *Cross-Linked Hubs: [Cloud FinOps](finops.md) · [Kubernetes Pod Lifecycle](kubernetes.md#architectural-blueprint-the-complete-kubernetes-pod-lifecycle-manifest-to-termination) · [AWS Landing Zones &amp; EKS](aws.md) · [Azure Landing Zones &amp; AKS](azure.md).*
-
-
 
 ## Essential Picks
 

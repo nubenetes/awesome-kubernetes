@@ -30,7 +30,7 @@ search:
 <div class="devops-stack-showcase" markdown="1">
   <div class="devops-stack-visual" markdown="1">
 
-[![From Prompts to MCP Agents: The AI Engineering Big Picture — click to view full-page diagram](images/ai-big-picture.svg){: .devops-stack-image .devops-stack-image--ai }](images/ai-big-picture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
+[![From Prompts to MCP Agents: The AI Engineering Big Picture — click to view full-page diagram](images/ai-big-picture.svg){: .devops-stack-image .devops-stack-image--ai width="1164" height="1428" }](images/ai-big-picture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram" }
 
   </div>
   <div class="devops-stack-toolbar" markdown="1">
@@ -89,7 +89,6 @@ search:
   </div>
 </div>
 
-
 ## Architectural Blueprint: Production Agentic AI System Design
 
 !!! info "Beyond the Demo: Why the LLM Is Only One Component"
@@ -125,7 +124,7 @@ search:
 
 <center markdown="1">
 
-[![Production Agentic AI System Design by Nubenetes showing the 9 Architectural Layers Beyond the LLM](/images/nubenetes_agentic_system_design_9_layers.svg)](https://modelcontextprotocol.io/introduction)
+[![Production Agentic AI System Design by Nubenetes showing the 9 Architectural Layers Beyond the LLM](/images/nubenetes_agentic_system_design_9_layers.svg){: width="1600" height="1020" }](https://modelcontextprotocol.io/introduction)
 
 </center>
 
@@ -157,7 +156,7 @@ search:
 
 <center markdown="1">
 
-[![Production Agentic AI Zero-Trust Request Path and Autonomy Spectrum by Nubenetes](/images/nubenetes_agentic_request_path_and_autonomy.svg)](/images/nubenetes_agentic_request_path_and_autonomy.svg)
+[![Production Agentic AI Zero-Trust Request Path and Autonomy Spectrum by Nubenetes](/images/nubenetes_agentic_request_path_and_autonomy.svg){: width="1600" height="1020" }](/images/nubenetes_agentic_request_path_and_autonomy.svg)
 
 </center>
 
@@ -221,7 +220,7 @@ harness:
 
 <center markdown="1">
 
-[![AI Agent Harness Architecture: Model Plus Harness on Microsoft Agent Framework, Foundry and AKS by Nubenetes](/images/nubenetes_ai_agent_harness_architecture_foundry_aks.svg)](/images/nubenetes_ai_agent_harness_architecture_foundry_aks.svg)
+[![AI Agent Harness Architecture: Model Plus Harness on Microsoft Agent Framework, Foundry and AKS by Nubenetes](/images/nubenetes_ai_agent_harness_architecture_foundry_aks.svg){: width="1600" height="1120" }](/images/nubenetes_ai_agent_harness_architecture_foundry_aks.svg)
 
 </center>
 
@@ -292,7 +291,7 @@ deterministic_wrapper:
 
 <center markdown="1">
 
-[![Microsoft Foundry Prompt Agents vs. Hosted Agents: Configure vs. Code and Deploy, Entra Agent ID, AKS Preview and Logic Apps Boundary by Nubenetes](/images/nubenetes_microsoft_foundry_prompt_vs_hosted_agents.svg)](/images/nubenetes_microsoft_foundry_prompt_vs_hosted_agents.svg)
+[![Microsoft Foundry Prompt Agents vs. Hosted Agents: Configure vs. Code and Deploy, Entra Agent ID, AKS Preview and Logic Apps Boundary by Nubenetes](/images/nubenetes_microsoft_foundry_prompt_vs_hosted_agents.svg){: width="1600" height="1120" }](/images/nubenetes_microsoft_foundry_prompt_vs_hosted_agents.svg)
 
 </center>
 
@@ -331,7 +330,7 @@ deterministic_wrapper:
 
 <center markdown="1">
 
-[![Managed Hosted LangGraph Agents in Microsoft Foundry Agent Service by Nubenetes showing Users, Foundry Agent Service Labs 01-06, Foundry IQ, Inventory API/MCP, Entra ID and Application Insights](/images/nubenetes_foundry_langgraph_agent_architecture.svg)](https://microsoft-foundry.github.io/foundry-agent-service-workshop/)
+[![Managed Hosted LangGraph Agents in Microsoft Foundry Agent Service by Nubenetes showing Users, Foundry Agent Service Labs 01-06, Foundry IQ, Inventory API/MCP, Entra ID and Application Insights](/images/nubenetes_foundry_langgraph_agent_architecture.svg){: width="1600" height="940" }](https://microsoft-foundry.github.io/foundry-agent-service-workshop/)
 
 </center>
 
@@ -365,7 +364,7 @@ Imagine an AI agent triggered to investigate failed **[Azure Pipelines](https://
 
 <center markdown="1">
 
-[![AI Agents in Azure DevOps and Microsoft Foundry on Customer-Managed AKS by Nubenetes showing Shared Responsibility, 5-Step Pipeline Failure to Safe Deploy Flow, 5 Production Controls and Mandatory Human Approval Gate](/images/nubenetes_ai_agents_azure_devops_aks_foundry.svg)](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview)
+[![AI Agents in Azure DevOps and Microsoft Foundry on Customer-Managed AKS by Nubenetes showing Shared Responsibility, 5-Step Pipeline Failure to Safe Deploy Flow, 5 Production Controls and Mandatory Human Approval Gate](/images/nubenetes_ai_agents_azure_devops_aks_foundry.svg){: width="1600" height="1080" }](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview)
 
 </center>
 
@@ -392,13 +391,11 @@ Imagine an AI agent triggered to investigate failed **[Azure Pipelines](https://
 
 <center markdown="1">
 
-[![Enterprise AI Agent Architecture on Google Cloud by Nubenetes showing the 8 Production Layers from Business Goal through Gemini, Planning, ADK, MCP/A2A, Memory, RAG, Model Armor/Evals/Trace and Cloud Run/GKE Deployment](/images/nubenetes_gcp_production_ai_agent_architecture_stack.svg)](https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/overview)
+[![Enterprise AI Agent Architecture on Google Cloud by Nubenetes showing the 8 Production Layers from Business Goal through Gemini, Planning, ADK, MCP/A2A, Memory, RAG, Model Armor/Evals/Trace and Cloud Run/GKE Deployment](/images/nubenetes_gcp_production_ai_agent_architecture_stack.svg){: width="1600" height="1160" }](https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/overview)
 
 </center>
 
 *Cross-Linked Hubs: **[Google Cloud Platform](GoogleCloudPlatform.md)** · [Microsoft Foundry Hosted Agents](#architectural-blueprint-managed-hosted-langgraph-agents-in-microsoft-foundry-agent-service) · [AI RAG and OKF](ai-rag-okf.md) · [Production Evals and Observability](ai-eng-prod-evals.md) · [Enterprise AI Platforms](enterprise-ai-platforms.md).*
-
-
 
 ## Essential Picks
 

@@ -77,7 +77,6 @@ A common trap in cloud migrations is assuming every European provider has 3 phys
     3. **1 Immutable Air-Gapped Cross-Vendor Copy (`WORM` S3 Object Lock — Compliance Mode):** Push [**Veeam**](https://www.veeam.com) / [**PBS**](https://www.proxmox.com/en/products/proxmox-backup-server/overview) / [**CloudNativePG**](https://cloudnative-pg.io) WAL backups via separate **scoped write-only credentials** to a **different EU corporate entity in another EU country** (e.g., primary in **Spain** [[Stackscale](https://www.stackscale.com)/[Alhambra](https://alhambrait.com/en)/[Arsys](https://www.arsys.es/cloud)] -&gt; immutable WORM Vault in **France** [[OVHcloud](https://www.ovhcloud.com/en-ie)/[Scaleway](https://www.scaleway.com/en)] or **Germany** [[IONOS](https://cloud.ionos.com)/[Hetzner](https://www.hetzner.com/cloud)/[STACKIT](https://stackit.com/en)]).
     4. **0 Recovery Errors Verified:** Automate weekly Ephemeral Sandbox restore drills checking backup integrity (`CNPG recovery`, `Veeam SureBackup`, `PBS verify`), producing signed audit PDFs for [**DORA**](https://eur-lex.europa.eu/eli/reg/2022/2554/oj) / [**ENS Alto**](https://ens.ccn.cni.es/en) / [**NIS2**](https://digital-strategy.ec.europa.eu/en/policies/nis2-directive) inspectors.
 
-
 <div id="curated-resources" class="v2-resources-start"></div>
 
 ## Virtual Machine Backup CDP And Multi-dc Draas

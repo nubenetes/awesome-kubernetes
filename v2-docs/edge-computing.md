@@ -58,8 +58,6 @@ Ultimately, an enterprise edge architecture is not merely distributed hardwareâ€
 
 </center>
 
-
-
 ## Essential Picks
 
 <div class="v2-top-picks" markdown="0">

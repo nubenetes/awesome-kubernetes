@@ -164,7 +164,7 @@ spec:
 
 <center markdown="1">
 
-[![Breaking Down Kubernetes (v1.38 Stable) — The 12 Core Primitives, Modern Upgrades and When to Skip Kubernetes by Nubenetes](/images/nubenetes_breaking_down_kubernetes_12_primitives_v138.svg)](/images/nubenetes_breaking_down_kubernetes_12_primitives_v138.svg)
+[![Breaking Down Kubernetes (v1.38 Stable) — The 12 Core Primitives, Modern Upgrades and When to Skip Kubernetes by Nubenetes](/images/nubenetes_breaking_down_kubernetes_12_primitives_v138.svg){: width="1600" height="1120" }](/images/nubenetes_breaking_down_kubernetes_12_primitives_v138.svg)
 
 </center>
 
@@ -202,13 +202,11 @@ spec:
 
 <center markdown="1">
 
-[![The Lifecycle of a Kubernetes Pod by Nubenetes showing Stages 1 to 7 from kubectl apply to Graceful Termination and Troubleshooting Diagnostics](/images/nubenetes_kubernetes_pod_lifecycle.svg)](/images/nubenetes_kubernetes_pod_lifecycle.svg)
+[![The Lifecycle of a Kubernetes Pod by Nubenetes showing Stages 1 to 7 from kubectl apply to Graceful Termination and Troubleshooting Diagnostics](/images/nubenetes_kubernetes_pod_lifecycle.svg){: width="1600" height="1120" }](/images/nubenetes_kubernetes_pod_lifecycle.svg)
 
 </center>
 
 *Cross-Linked Hubs: [Pod Failure Triage Blueprint](kubernetes-troubleshooting.md#architectural-blueprint-mapping-pod-failures-across-the-kubernetes-pod-lifecycle) · [Kubernetes 1.38 Container Stop Signals (KEP-4960)](kubernetes-releases.md) · [Docker and Kubernetes Packaging vs. Orchestration](docker.md#architectural-blueprint-docker-and-kubernetes-packaging-vs-orchestration) · [Kubernetes Networking and Gateway API](kubernetes-networking.md#architectural-blueprint-traefik-proxy-v3-vs-kubernetes-gateway-api-on-red-hat-openshift-and-multi-cloud) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth).*
-
-
 
 ## Essential Picks
 

@@ -68,7 +68,6 @@ The Benelux triangle anchors both **Europe's highest-capacity Internet peering**
     4. **Luxembourg Fund / Bank Under DORA ([`CSSF`](https://www.cssf.lu/en) Exit Strategy):** Deploy dual-site infrastructure across [**LuxConnect**](https://www.luxconnect.lu) Bettembourg &amp; Bissen (or [**Proximus NXT**](https://www.proximusnxt.be/en) + [**OVHcloud**](https://www.ovhcloud.com/en-ie)/[**STACKIT**](https://stackit.com/en) cross-border standby) using [OpenTofu](https://opentofu.org) + [Velero](https://velero.io)/[CloudNativePG](https://cloudnative-pg.io).
     5. **Dual-Country Iberia + Amsterdam Active-Active:** Combine **Madrid ([Stackscale](https://www.stackscale.com))** and **Amsterdam ([Stackscale](https://www.stackscale.com) / [Leaseweb](https://www.leaseweb.com) / [Scaleway](https://www.scaleway.com/en))** on unified OpenStack APIs for ~25 ms EU North–South active replication.
 
-
 <div id="curated-resources" class="v2-resources-start"></div>
 
 ## FLAP-D Colocation AMS-IX Interconnection And Luxembourg Tier IV Data Centers

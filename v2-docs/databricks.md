@@ -148,15 +148,13 @@ stages:
 
 <center markdown="1">
 
-[![Databricks Enterprise Reference Architecture — Control vs Compute Planes, Unity Catalog, Terraform DABs and Mosaic AI by Nubenetes](/images/nubenetes_databricks_lakehouse_architecture_iac_ai.svg)](/images/nubenetes_databricks_lakehouse_architecture_iac_ai.svg)
+[![Databricks Enterprise Reference Architecture — Control vs Compute Planes, Unity Catalog, Terraform DABs and Mosaic AI by Nubenetes](/images/nubenetes_databricks_lakehouse_architecture_iac_ai.svg){: width="1600" height="1120" }](/images/nubenetes_databricks_lakehouse_architecture_iac_ai.svg)
 
 </center>
 
 *Official References (HTTP-200 Verified):* **[Databricks Documentation](https://docs.databricks.com/aws/en/)** · **[Azure Databricks Intro](https://learn.microsoft.com/en-us/azure/databricks/introduction/)** · **[Unity Catalog Docs](https://docs.databricks.com/aws/en/data-governance/unity-catalog/)** · **[Unity Catalog OSS](https://github.com/unitycatalog/unitycatalog)** · **[Delta Lake &amp; UniForm](https://docs.delta.io/index.html)** · **[Terraform Provider Docs](https://registry.terraform.io/providers/databricks/databricks/latest/docs)** · **[Asset Bundles (DABs)](https://docs.databricks.com/aws/en/dev-tools/bundles/)** · **[Databricks CI/CD Guide](https://docs.databricks.com/aws/en/dev-tools/ci-cd/)** · **[Databricks GitHub Actions](https://docs.databricks.com/aws/en/dev-tools/ci-cd/github)** · **[Azure Databricks Azure DevOps CI/CD](https://learn.microsoft.com/en-us/azure/databricks/dev-tools/ci-cd/azure-devops)** · **[Azure Databricks Bicep Reference](https://learn.microsoft.com/en-us/azure/templates/microsoft.databricks/workspaces)** · **[Pulumi Databricks](https://www.pulumi.com/registry/packages/databricks/)** · **[Databricks CLI](https://github.com/databricks/cli)** · **[Mosaic AI &amp; ML](https://docs.databricks.com/aws/en/machine-learning)** · **[MLflow 3](https://github.com/mlflow/mlflow)**.
 
 *Cross-Linked Hubs:* [Cloud Data Platforms and Open Lakehouse](lakehouse-data-platforms.md) · [Snowflake AI Data Cloud](snowflake.md) · [Azure Storage &amp; ADLS Gen2](azure.md#architectural-blueprint-microsoft-azure-storage-architecture-access-tiers-redundancy-and-zero-trust-data-protection) · [Terraform / OpenTofu](terraform.md) · [Pulumi](pulumi.md) · [CI/CD Pipelines](cicd.md) · [Jenkins](jenkins.md) · [MLOps Platform Architecture](mlops.md) · [AI Agents and MCP](ai-agents-mcp.md).
-
-
 
 ### Quick-Comparison Matrix and Automated Living Index
 
@@ -197,7 +195,6 @@ stages:
     | :--- | ---: | :--- | :--- | :--- | :--- |
     | [**Databricks Machine Learning and Mosaic AI Docs**](https://docs.databricks.com/aws/en/machine-learning) | `Official Docs` | Docs | `Official` | Verified (`HTTP 200`) | Mosaic AI Model Serving, Vector Search, AI Gateway & MCP |
     | [**mlflow/mlflow**](https://github.com/mlflow/mlflow) | `31k` | Python | `Apache-2.0` | Active (`2026-12`) | MLflow 3 GenAI tracing, prompt registry, evals & model serving |
-
 
 ## Essential Picks
 

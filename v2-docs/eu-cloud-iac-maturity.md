@@ -95,7 +95,6 @@ terraform {
 | **5. Golden Image Pipelines** | Fewer cloud-native AMIs/Marketplace images pre-hardened to CIS/[ENS Alto](https://ens.ccn.cni.es/en) on smaller MSPs. | Run [**Packer**](https://developer.hashicorp.com/packer) + [**Ansible**](https://docs.ansible.com) CIS/ENS Lockdown (or [**Talos Linux**](https://www.talos.dev) Image Factory) exporting immutable QCOW2/OVA/Raw images. |
 | **6. Granular FinOps / Showback Tagging APIs** | Billing APIs rarely match AWS Cost &amp; Usage Reports (CUR) granularity at sub-resource tag level. | Install [**OpenCost**](https://www.opencost.io) + Prometheus inside every Kubernetes cluster and scrape provider billing APIs into Grafana. |
 
-
 <div id="curated-resources" class="v2-resources-start"></div>
 
 ## Official Terraform And Opentofu Providers For European Clouds

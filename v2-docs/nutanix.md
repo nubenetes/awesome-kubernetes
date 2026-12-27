@@ -36,7 +36,7 @@ search:
   </div>
   <div class="devops-stack-visual" markdown="1">
 
-[![vSphere 8.0 End of General Support (Oct 2027): VMware VCF 9.x vs Nutanix AHV vs Proxmox VE by Nubenetes](images/nubenetes_vsphere8_eogs_vcf9_nutanix_ahv_proxmox_dhi.svg){: .devops-stack-image }](images/nubenetes_vsphere8_eogs_vcf9_nutanix_ahv_proxmox_dhi.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: vSphere 8.0 EOGS Next-Gen DHI Platform Comparison" }
+[![vSphere 8.0 End of General Support (Oct 2027): VMware VCF 9.x vs Nutanix AHV vs Proxmox VE by Nubenetes](images/nubenetes_vsphere8_eogs_vcf9_nutanix_ahv_proxmox_dhi.svg){: .devops-stack-image width="1600" height="1120" }](images/nubenetes_vsphere8_eogs_vcf9_nutanix_ahv_proxmox_dhi.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: vSphere 8.0 EOGS Next-Gen DHI Platform Comparison" }
 
   </div>
 </div>
@@ -119,8 +119,6 @@ spec:
 - **[VMware Cloud Foundation (`VCF`)](https://www.vmware.com/products/cloud-infrastructure/vmware-cloud-foundation)** · **[Broadcom TechDocs](https://techdocs.broadcom.com/)** · **[Broadcom Lifecycle Matrix](https://interopmatrix.broadcom.com/)** · **[Proxmox VE Overview](https://www.proxmox.com/en/products/proxmox-virtual-environment/overview)** · **[Proxmox Backup Server (`PBS`)](https://www.proxmox.com/en/products/proxmox-backup-server/overview)** · **[Proxmox ESXi Migration Guide](https://pve.proxmox.com/wiki/Migrate_to_Proxmox_VE)** · **[`bpg/terraform-provider-proxmox`](https://github.com/bpg/terraform-provider-proxmox)** — Direct VCF 9.x and Proxmox VE peer references.
 
 *Cross-Linked Hubs: [VMware Exit and Enterprise Virtualization](vmware-exit-virtualization.md) · [Kubernetes On-Premise (`KubeVirt` and Enterprise HCI)](kubernetes-on-premise.md) · [OpenShift 5 Resource Hub](ocp5.md) · [Rancher](rancher.md) · [Terraform / OpenTofu](terraform.md) · [EU Cloud Workloads Stack](eu-cloud-workloads-stack.md).*
-
-
 
 ## Essential Picks
 

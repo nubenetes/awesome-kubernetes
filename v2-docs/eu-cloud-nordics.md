@@ -67,7 +67,6 @@ Sweden and Finland (*EU Member States*) together with Norway and Iceland (*EEA G
     4. **AI Model Training Factory (`&gt;1 MW or Multi-Node H200/B200`):** Host latency-insensitive training/fine-tuning in [**Nebius**](https://nebius.com) Finland, [**atNorth**](https://www.atnorth.com), [**Green Mountain**](https://greenmountain.no), or [**Verne**](https://www.verne.co), streaming LoRA weights south to Paris/Madrid/Milan inference nodes.
     5. **Nordic Municipality / University Research Cloud (`eSam + Schrems II`):** Deploy [**Safespring**](https://www.safespring.com), [**Bahnhof**](https://bahnhof.se), or [**GleSYS**](https://glesys.com) on standardized OpenStack + [OpenTofu](https://opentofu.org) templates, meeting strict public procurement law cleanly.
 
-
 <div id="curated-resources" class="v2-resources-start"></div>
 
 ## Hydro And Geothermal AI Data Centers And Eurohpc Supercomputing

@@ -17,7 +17,6 @@ description: "Top SRE resources for 2026, AI-ranked: Skills for Real Engineers, 
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="/videos/#enterprise-ai-agents-agentic-sre">Azure SRE Agent (30-Part Masterclass)</a> · <a href="https://www.youtube.com/playlist?list=PLckcDbnSNdbE">AI SRE &amp; Agentic Operations</a> · <a href="https://www.youtube.com/playlist?list=PLBUzSeBwfM7M">SLAs, SLOs &amp; Error Budgets</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
-
 ## Essential Picks
 
 <div class="v2-top-picks" markdown="0">
@@ -189,7 +188,6 @@ description: "Top SRE resources for 2026, AI-ranked: Skills for Real Engineers, 
   - [cncf.io: DevOps vs. SRE vs. Platform Engineering? The gaps might be smaller' than you think](https://www.cncf.io/blog/2022/07/01/devops-vs-sre-vs-platform-engineering-the-gaps-might-be-smaller-than-you-think)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for cncf.io: DevOps vs. SRE vs. Platform Engineering? The gaps might be smaller' than you think in the SRE ecosystem (cncf.io).
   - [dzone.com: DevOps vs. SRE vs. Platform Engineer vs. Cloud Engineer](https://dzone.com/articles/devops-vs-sre-vs-platform-engineer-vs-cloud-engine)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for dzone.com: DevOps vs. SRE vs. Platform Engineer vs. Cloud Engineer in the SRE ecosystem (dzone.com).
   - [dzone: SRE vs. DevOps: SRE Is to DevOps What Scrum Is to Agile](https://dzone.com/articles/sre-vs-devopssre-is-to-devops-what-scrum-is-to-agi)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for dzone: SRE vs. DevOps: SRE Is to DevOps What Scrum Is to Agile in the SRE ecosystem (dzone.com).
-
 
 ---
 💡 **Explore Related:** [DevOps](./devops.md) | [Monitoring](./monitoring.md) | [Prometheus](./prometheus.md)

@@ -67,7 +67,6 @@ Although **outside the EU-27 / EEA legal bloc** post-Brexit, the **United Kingdo
     4. **UK Sovereign Enterprise AI (`UK + Green Nordic Compute`):** Use [**Nscale**](https://www.nscale.com) or [**Civo**](https://www.civo.com) Sovereign AI (H100/B200) to train/fine-tune regulated models under UK corporate governance without queueing for scarce `eu-west-2` GPUs.
     5. **Post-Brexit Dual EU + UK Compliance Split:** Use portable [**OpenTofu**](https://opentofu.org) + Kubernetes stacks deploying UK-citizen data to [**Civo London**](https://www.civo.com) / [**Brightbox**](https://www.brightbox.com) and EU-citizen data simultaneously to **Amsterdam** ([**Cyso**](https://cyso.com)/[**Scaleway**](https://www.scaleway.com/en)) or **Paris** ([**OVHcloud**](https://www.ovhcloud.com/en-ie)).
 
-
 <div id="curated-resources" class="v2-resources-start"></div>
 
 ## London Docklands Slough And Regional UK Colocation And AI Data Centers

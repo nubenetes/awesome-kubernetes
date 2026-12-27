@@ -46,7 +46,7 @@ search:
 
 <center markdown="1">
 
-[![Permission-Aware Enterprise RAG Architecture by Nubenetes using Microsoft Foundry IQ and Azure AI Search](/images/nubenetes_permission_aware_rag_foundry_iq.svg)](https://learn.microsoft.com/en-us/azure/search/search-security-trimming-for-azure-search)
+[![Permission-Aware Enterprise RAG Architecture by Nubenetes using Microsoft Foundry IQ and Azure AI Search](/images/nubenetes_permission_aware_rag_foundry_iq.svg){: width="1600" height="1020" }](https://learn.microsoft.com/en-us/azure/search/search-security-trimming-for-azure-search)
 
 </center>
 
@@ -148,7 +148,7 @@ jobs:
 
 <center markdown="1">
 
-[![Production Enterprise RAG Reference Architecture on AWS by Nubenetes showing Hybrid Search Evals 62 to 88 percent, Inline Bedrock Guardrails, Document ACLs, Immutable S3 Audit Logs and Human-Gated Terraform CI/CD](/images/nubenetes_aws_production_rag_bedrock_evals_guardrails.svg)](/images/nubenetes_aws_production_rag_bedrock_evals_guardrails.svg)
+[![Production Enterprise RAG Reference Architecture on AWS by Nubenetes showing Hybrid Search Evals 62 to 88 percent, Inline Bedrock Guardrails, Document ACLs, Immutable S3 Audit Logs and Human-Gated Terraform CI/CD](/images/nubenetes_aws_production_rag_bedrock_evals_guardrails.svg){: width="1600" height="1120" }](/images/nubenetes_aws_production_rag_bedrock_evals_guardrails.svg)
 
 </center>
 
@@ -215,15 +215,13 @@ governance_contract:
 
 <center markdown="1">
 
-[![AI Agents Need Shared Business Context on Azure Databricks and Microsoft Fabric via MCP, Unity Ontology, Metric Views, Fabric IQ, Unity Catalog, Entra ID and Purview by Nubenetes](/images/nubenetes_ai_agents_shared_business_context_databricks_fabric_mcp.svg)](/images/nubenetes_ai_agents_shared_business_context_databricks_fabric_mcp.svg)
+[![AI Agents Need Shared Business Context on Azure Databricks and Microsoft Fabric via MCP, Unity Ontology, Metric Views, Fabric IQ, Unity Catalog, Entra ID and Purview by Nubenetes](/images/nubenetes_ai_agents_shared_business_context_databricks_fabric_mcp.svg){: width="1600" height="1120" }](/images/nubenetes_ai_agents_shared_business_context_databricks_fabric_mcp.svg)
 
 </center>
 
 *Official References (HTTP-200 Verified Documentation):* [Azure Databricks Unity Catalog](https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/) · [Unity Catalog Metric Views](https://learn.microsoft.com/en-us/azure/databricks/uc-semantics/metric-views/) · [Databricks MCP Tools](https://learn.microsoft.com/en-us/azure/databricks/agents/mcp-tools/) · [Unity Catalog Row Filters and Column Masks](https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/filters-and-masks/) · [Microsoft Fabric Overview](https://learn.microsoft.com/en-us/fabric/fundamentals/microsoft-fabric-overview) · [Fabric IQ Overview](https://learn.microsoft.com/en-us/fabric/iq/overview) · [Fabric IQ Ontology](https://learn.microsoft.com/en-us/fabric/iq/ontology/overview) · [Direct Lake Overview](https://learn.microsoft.com/en-us/fabric/fundamentals/direct-lake-overview) · [Power BI Semantic Models](https://learn.microsoft.com/en-us/power-bi/connect-data/service-datasets-understand) · [OneLake Overview](https://learn.microsoft.com/en-us/fabric/onelake/onelake-overview) · [OneLake Shortcuts](https://learn.microsoft.com/en-us/fabric/onelake/onelake-shortcuts) · [Microsoft Purview](https://learn.microsoft.com/en-us/purview/purview) · [Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/fundamentals/what-is-entra) · [ADLS Gen2](https://learn.microsoft.com/en-us/azure/storage/blobs/data-lake-storage-introduction) · [Delta Lake](https://delta.io/) · [Model Context Protocol (`MCP`)](https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro) · [dbt Semantic Layer (`MetricFlow`)](https://docs.getdbt.com/docs/use-dbt-semantic-layer/dbt-sl).
 
 *Cross-Linked Hubs:* [Permission-Aware Enterprise RAG (Foundry IQ)](ai-rag-okf.md#architectural-blueprint-permission-aware-enterprise-rag-foundry-iq) · [Microsoft Foundry Prompt Agents vs. Hosted Agents](ai-agents-mcp.md#architectural-blueprint-microsoft-foundry-prompt-agents-vs-hosted-agents-configure-vs-code-and-deploy-aks-preview-and-logic-apps) · [Microsoft Azure Storage Architecture and ADLS Gen2](azure.md#architectural-blueprint-microsoft-azure-storage-architecture-access-tiers-redundancy-and-zero-trust-data-protection) · [Production Enterprise RAG on AWS](ai-rag-okf.md#architectural-blueprint-production-enterprise-rag-on-aws-evals-inline-guardrails-document-acls-and-auditability).*
-
-
 
 ## Architectural Comparison Matrix: RAG vs OKF vs GraphRAG vs Vectorless vs CAG vs Agent Memory
 
@@ -247,7 +245,6 @@ governance_contract:
     3. **Layer 3 — Long-Tail Unstructured Search (Contextual Hybrid RAG / PageIndex):** Use **Contextual Retrieval** (dense + BM25 + reranker) for high-volume archives, or **PageIndex** for exact hierarchical precision over dense PDFs.
     4. **Layer 4 — Multi-Hop and Temporal State (GraphRAG + Agent Memory):** Layer **LightRAG / GraphRAG** for relational synthesis and **Graphiti / Mem0 / Letta** for time-aware agent memory across sessions.
     5. **Layer 5 — Live Operational Truth (MCP Tool Retrieval):** Never embed volatile operational state; fetch live ground truth on demand via **Model Context Protocol (MCP)** servers.
-
 
 ## Essential Picks
 

@@ -70,7 +70,6 @@ Germany represents continental Europe's largest enterprise cloud market, combini
     4. **Unified German + Spanish Corporate Group:** Leverage the [**IONOS Cloud (DE)**](https://cloud.ionos.com) + [**Arsys (ES)**](https://www.arsys.es/cloud) corporate umbrella so CTOs gain **BSI C5 Type 2 in Frankfurt/Berlin** alongside **ENS Alto in Madrid/Logrono** under consistent CloudAPIv6 Terraform governance.
     5. **German Public Health / Federal Agency (`BSI C5 + KRITIS`):** Position [**secunet Cloud**](https://www.secunet.cloud/en) ([**MetaKube**](https://documentation.syseleven.de)), [**STACKIT**](https://stackit.com/en), or [**Delos Cloud**](https://www.deloscloud.de) (for mandatory Microsoft M365/Azure workloads) alongside verified air-gapped [**Veeam**](https://www.veeam.com)/S3 Object Lock vaults.
 
-
 <div id="curated-resources" class="v2-resources-start"></div>
 
 ## German Sovereign Cloud Providers BSI C5 And High-efficiency Bare Metal
