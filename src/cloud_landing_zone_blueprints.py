@@ -409,6 +409,107 @@ az storage account blob-service-properties update \\
 *Official References (HTTP-200 Verified Microsoft Learn Documentation):* [Azure Storage Introduction](https://learn.microsoft.com/en-us/azure/storage/common/storage-introduction) · [Blob Storage](https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction) · [ADLS Gen2](https://learn.microsoft.com/en-us/azure/storage/blobs/data-lake-storage-introduction) · [Azure Files](https://learn.microsoft.com/en-us/azure/storage/files/storage-files-introduction) · [Azure File Sync](https://learn.microsoft.com/en-us/azure/storage/file-sync/file-sync-introduction) · [Queue Storage](https://learn.microsoft.com/en-us/azure/storage/queues/storage-queues-introduction) · [Table Storage](https://learn.microsoft.com/en-us/azure/storage/tables/table-storage-overview) · [Access Tiers](https://learn.microsoft.com/en-us/azure/storage/blobs/access-tiers-overview) · [Archive Rehydration](https://learn.microsoft.com/en-us/azure/storage/blobs/archive-rehydrate-overview) · [Lifecycle Management](https://learn.microsoft.com/en-us/azure/storage/blobs/lifecycle-management-overview) · [Data Protection Overview](https://learn.microsoft.com/en-us/azure/storage/blobs/data-protection-overview) · [Soft Delete](https://learn.microsoft.com/en-us/azure/storage/blobs/soft-delete-blob-overview) · [Blob Versioning](https://learn.microsoft.com/en-us/azure/storage/blobs/versioning-overview) · [Point-in-Time Restore](https://learn.microsoft.com/en-us/azure/storage/blobs/point-in-time-restore-overview) · [Immutable Storage (WORM)](https://learn.microsoft.com/en-us/azure/storage/blobs/immutable-storage-overview) · [Storage Redundancy](https://learn.microsoft.com/en-us/azure/storage/common/storage-redundancy) · [DR and Failover Guidance](https://learn.microsoft.com/en-us/azure/storage/common/storage-disaster-recovery-guidance) · [Entra ID Authorization](https://learn.microsoft.com/en-us/azure/storage/blobs/authorize-access-azure-active-directory) · [SAS Overview](https://learn.microsoft.com/en-us/azure/storage/common/storage-sas-overview) · [Prevent Shared Key Auth](https://learn.microsoft.com/en-us/azure/storage/common/shared-key-authorization-prevent) · [Storage Service Encryption](https://learn.microsoft.com/en-us/azure/storage/common/storage-service-encryption) · [Customer-Managed Keys](https://learn.microsoft.com/en-us/azure/storage/common/customer-managed-keys-overview) · [Infrastructure Encryption](https://learn.microsoft.com/en-us/azure/storage/common/infrastructure-encryption-enable) · [Private Endpoints](https://learn.microsoft.com/en-us/azure/storage/common/storage-private-endpoints) · [Network Security](https://learn.microsoft.com/en-us/azure/storage/common/storage-network-security) · [Network Security Perimeter](https://learn.microsoft.com/en-us/azure/private-link/network-security-perimeter-concepts) · [Defender for Storage](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-storage-introduction) · [AKS Azure Files CSI](https://learn.microsoft.com/en-us/azure/aks/azure-csi-files-storage-provision) · [AKS Blob CSI](https://learn.microsoft.com/en-us/azure/aks/azure-blob-csi) · [Azure Container Storage](https://learn.microsoft.com/en-us/azure/storage/container-storage/container-storage-introduction).
 
 *Cross-Linked Hubs:* [Azure Defense-in-Depth Security Checklist](azure.md#architectural-blueprint-azure-defense-in-depth-security-checklist-app-service-private-aks-sql-storage-and-cosmos-db) · [Shared Multi-Tenant AKS Platform](azure.md#architectural-blueprint-enterprise-shared-kubernetes-platforms-on-azure-aks) · [Kubernetes Storage: Rook-Ceph vs. Longhorn, OpenEBS and Cloud CSI](kubernetes-storage.md#architectural-blueprint-kubernetes-storage-comparison-rook-ceph-vs-longhorn-openebs-and-cloud-csi-drivers) · [Kubernetes Backup, DR and DORA WORM Tiers](kubernetes-backup-migrations.md#architectural-blueprint-kubernetes-backup-disaster-recovery-and-multi-region-resilience) · [Azure Service Bus Claim-Check Pattern](message-queue.md#architectural-blueprint-handling-large-payloads-with-the-service-bus-claim-check-pattern).
+
+## Architectural Blueprint: Active Directory vs. Microsoft Entra ID — Cloud and Hybrid Identity Mapping, Phased Migration and Zero-Trust Controls
+
+!!! info "Active Directory Concepts Do Not Disappear in the Cloud — They Change Shape"
+    Moving identity from on-premises **[Active Directory Domain Services (AD DS)](https://learn.microsoft.com/en-us/entra/fundamentals/compare)** to **[Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/fundamentals/compare)** is not a server lift-and-shift. Perimeter-bound servers, nested OUs, SYSVOL GPOs, and legacy challenge protocols (`NTLM`, `LDAP`) give way to a globally distributed, flat, token-first **Zero-Trust identity control plane**. Because most enterprises operate in **[hybrid identity](https://learn.microsoft.com/en-us/entra/identity/hybrid/whatis-hybrid-identity)** for years, architects must map both worlds deliberately before cutting over authentication, endpoints, or group authority.
+
+### Complete 10-Row AD DS to Microsoft Entra ID Mapping Matrix (2026–2027)
+
+| On-Premises AD DS | Microsoft Entra ID Equivalent | Architectural Shift | Hybrid Bridge | 2026–2027 Target State |
+| :--- | :--- | :--- | :--- | :--- |
+| **Domain Controller (AD DS)** | **Entra ID Tenant** | Identity moves from patched Windows Server FSMO VMs to a global SaaS control plane | Dual presence via sync agent during transition | Cloud-primary tenant; minimal isolated Tier-0 AD DS only where legacy apps remain |
+| **Organizational Units (OUs)** | **[Administrative Units (AUs) and RMAUs](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/administrative-units)** | Flat cloud directory replaces nested OU inheritance with scoped RBAC delegation | Map delegated OU admins to dynamic/static AUs | **[Restricted Management AUs](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/admin-units-restricted-management)** protecting executives and Tier-0 identities from tenant-wide admins |
+| **Group Policy (GPO)** | **Microsoft Intune + [Conditional Access](https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview)** | Policy decouples from corp LAN and follows both device posture and real-time user risk | **[Intune GPO Analytics](https://learn.microsoft.com/en-us/intune/device-configuration/import-group-policy-analytics)** migration assessment | Settings Catalog + Security Baselines + risk-based Conditional Access |
+| **Kerberos / NTLM** | **OAuth 2.0 / OIDC / SAML SSO** | Modern signed bearer/ID tokens over HTTPS replace ticket-granting and hash-challenge auth | **[Cloud Kerberos Trust](https://learn.microsoft.com/en-us/entra/identity/authentication/howto-authentication-passwordless-security-key-on-premises)** for on-prem SMB/print | Phishing-resistant MFA (`FIDO2` / Passkeys); **[NTLM deprecated and disabled](https://learn.microsoft.com/en-us/windows/whats-new/deprecated-features)** |
+| **LDAP / LDAPS Queries** | **[Microsoft Graph API](https://learn.microsoft.com/en-us/graph/overview)** | OAuth-scoped HTTPS REST/OData JSON replaces TCP 389/636 directory binds | **[Microsoft Entra Domain Services](https://learn.microsoft.com/en-us/entra/identity/domain-services/overview)** solely for legacy Azure VMs | Refactor apps and scripts to Graph API with least-privilege permissions |
+| **Domain-Joined PC** | **[Microsoft Entra Joined Device](https://learn.microsoft.com/en-us/entra/identity/devices/concept-directory-join)** | Eliminates VPN/corporate line-of-sight dependency to a Domain Controller | **[Hybrid Entra Join](https://learn.microsoft.com/en-us/entra/identity/devices/concept-hybrid-join)** only for legacy brownfield PCs | Zero-touch **[Windows Autopilot](https://learn.microsoft.com/en-us/autopilot/overview)** provisioning directly to Entra Join |
+| **AD FS Federation** | **[Cloud Authentication](https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/migrate-from-federation-to-cloud-authentication) + SSO** | Removes on-prem AD FS farms, WAP proxies, and signing-certificate outage risk | **[Staged Rollout](https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-staged-rollout)** to `PHS` or `PTA` per group | `Password Hash Sync (PHS)` default + native Entra Enterprise App SSO |
+| **Domain Admins / Tier-0** | **[Entra PIM](https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-configure) + Break-Glass FIDO2** | Standing admin membership shifts to Just-in-Time (JIT), approval-gated elevation | Separate on-prem PAWs from cloud PIM roles | Zero standing `Global Admin`; 2 cloud-only **[emergency access accounts](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access)** |
+| **AD PKI / Smart Cards** | **[Passkeys / FIDO2 &amp; Cloud Auth Methods](https://learn.microsoft.com/en-us/entra/identity/authentication/overview-authentication)** | Device-bound cryptographic credentials replace brittle legacy smart-card middleware | Certificate-based auth (CBA) during cutover | Tenant-wide phishing-resistant `authenticationStrength` policies |
+| **AD Connect &amp; Static SPNs** | **[Entra Cloud Sync](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/what-is-cloud-sync) + [Workload ID](https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation)** | Lightweight multi-agent sync and short-lived OIDC federation replace single sync VMs and secrets | Migrate eligible sync scopes alongside Connect | **[Group Source of Authority](https://learn.microsoft.com/en-us/entra/identity/hybrid/how-to-group-source-of-authority-configure)** in cloud + secretless OIDC across AKS &amp; CI/CD |
+
+### 4-Phase Hybrid-to-Cloud Identity Migration Playbook
+
+1. **Phase 1 — Assess, Clean and Sync**:
+    - Inventory AD DS forests, UPN suffixes, privileged groups, and orphaned accounts before syncing; align UPNs to verified routable custom domains.
+    - Deploy **[Microsoft Entra Cloud Sync](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/what-is-cloud-sync)** (lightweight, high-availability provisioning agents) or Entra Connect HA, and enable `Password Hash Sync (PHS)` immediately — even while federated — for resilient cloud fallback and leaked-credential detection.
+    - Create **two cloud-only [emergency access (break-glass) accounts](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access)** secured with hardware FIDO2 keys, monitored via sign-in alerts, and excluded from Conditional Access lockout paths.
+2. **Phase 2 — Retire AD FS and Modernize Authentication**:
+    - Inventory every SAML, WS-Fed, and OIDC relying party on AD FS and re-point applications directly to Microsoft Entra ID Enterprise Applications.
+    - Use **[Staged Rollout](https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-staged-rollout)** to migrate pilot cohorts from federation to **[cloud authentication](https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/migrate-from-federation-to-cloud-authentication)** (`PHS` recommended; `PTA` only where strict compliance demands live on-prem validation) before decommissioning AD FS/WAP servers.
+    - Roll out **[Conditional Access](https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview)** policies in **Report-Only** mode first, validating sign-in logs before enforcing phishing-resistant MFA and compliant-device gates.
+3. **Phase 3 — Shift Endpoints and Policy to Cloud-Native**:
+    - Import active GPOs into **[Intune Group Policy Analytics](https://learn.microsoft.com/en-us/intune/device-configuration/import-group-policy-analytics)** and prune obsolete, duplicate, or legacy-OS settings instead of migrating them 1:1.
+    - Rebuild active outcomes inside Intune **Settings Catalog** and Microsoft Security Baselines.
+    - Provision all new endpoints as **cloud-native [Microsoft Entra Joined devices](https://learn.microsoft.com/en-us/entra/identity/devices/concept-directory-join)** via **[Windows Autopilot](https://learn.microsoft.com/en-us/autopilot/overview)**, pairing them with **[Cloud Kerberos Trust](https://learn.microsoft.com/en-us/entra/identity/authentication/howto-authentication-passwordless-security-key-on-premises)** for seamless access to remaining on-premises SMB file shares and printers.
+4. **Phase 4 — Move Source of Authority (SoA) and Lock Down Legacy**:
+    - Transfer **[Group Source of Authority (SoA)](https://learn.microsoft.com/en-us/entra/identity/hybrid/how-to-group-source-of-authority-configure)** from AD DS to Microsoft Entra ID so lifecycle, access reviews, and dynamic membership happen natively in the cloud.
+    - Replace hairpinned corporate VPNs with **[Microsoft Entra Private Access](https://learn.microsoft.com/en-us/entra/global-secure-access/concept-private-access)** (Zero-Trust Network Access) for private app delivery.
+    - Audit NTLM usage continuously to support Windows **[deprecated feature](https://learn.microsoft.com/en-us/windows/whats-new/deprecated-features)** retirement, and isolate any remaining Tier-0 AD DS workload behind dedicated hardened boundaries.
+
+### Cloud-Native, Kubernetes and AI Agent Convergence
+
+- **AKS Access Control**: Replace static `kubeconfig` cluster-admin certs with **[AKS Entra ID authorization (`kubelogin` + Azure RBAC)](https://learn.microsoft.com/en-us/azure/aks/entra-id-authorization)** bound to Entra groups managed inside Administrative Units and PIM.
+- **Secretless Workloads &amp; CI/CD**: Eliminate long-lived Service Principal client secrets by binding AKS Pods, GitHub Actions, and Azure DevOps pipelines via **[Entra Workload Identity Federation (OIDC)](https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation)**.
+- **AI Agent Identities**: Give autonomous production agents dedicated, auditable identities and least-privilege Conditional Access / Graph scopes rather than sharing human credentials or broad tenant-wide keys.
+
+### Minimal Placeholder-Only Snippets (Conditional Access JSON and Graph API vs. LDAP)
+
+```json
+{
+  "displayName": "ZT-Admins-PhishingResistant-MFA-CompliantDevice",
+  "state": "enabledForReportingButNotEnforced",
+  "conditions": {
+    "users": {
+      "includeRoles": ["62e90394-69f5-4237-9190-012177145e10"],
+      "excludeUsers": [
+        "00000000-0000-0000-0000-000000000001",
+        "00000000-0000-0000-0000-000000000002"
+      ]
+    },
+    "applications": { "includeApplications": ["All"] },
+    "clientAppTypes": ["all"]
+  },
+  "grantControls": {
+    "operator": "AND",
+    "builtInControls": ["compliantDevice"],
+    "authenticationStrength": {
+      "id": "00000000-0000-0000-0000-000000000004"
+    }
+  }
+}
+```
+
+```bash
+# Replace legacy LDAP queries (TCP 389/636) with OAuth-scoped Microsoft Graph REST calls (placeholders only)
+az rest --method GET \
+  --url "https://graph.microsoft.com/v1.0/users?\$filter=department eq 'Platform'&\$select=id,displayName,userPrincipalName,accountEnabled"
+
+# List members scoped to a delegated Administrative Unit (replacement for OU-scoped queries)
+AU_ID="00000000-0000-0000-0000-000000000010"
+az rest --method GET \
+  --url "https://graph.microsoft.com/v1.0/directory/administrativeUnits/${AU_ID}/members?\$select=id,displayName"
+```
+
+*What to Notice (Production Pitfalls and Trade-Offs):*
+
+1. **Do Not Default to Hybrid Entra Join for New PCs**: **[Hybrid Entra Join](https://learn.microsoft.com/en-us/entra/identity/devices/concept-hybrid-join)** preserves hard dependencies on on-premises DC connectivity and brittle VPN pre-logon flows — use **cloud-native Entra Joined + Windows Autopilot + Cloud Kerberos Trust** for every greenfield device refresh.
+2. **Protect Break-Glass Accounts Before Enforcing Conditional Access**: Never switch a Conditional Access policy directly to `enabled` without a Report-Only bake window and **two cloud-only FIDO2 emergency access accounts** explicitly excluded from lockout policies.
+3. **Audit GPOs — Never Lift-and-Shift 1:1**: Roughly `60–70%` of decade-old GPOs conflict, target retired OS/browser builds, or duplicate modern defaults. Run **[Intune GPO Analytics](https://learn.microsoft.com/en-us/intune/device-configuration/import-group-policy-analytics)** and rebuild only verified security outcomes in Settings Catalog.
+4. **Entra Domain Services Is Not AD Modernization**: **[Microsoft Entra Domain Services](https://learn.microsoft.com/en-us/entra/identity/domain-services/overview)** provides managed LDAP/NTLM/Kerberos for legacy Azure VMs, without Domain Admin rights or modern identity benefits — treat it strictly as a transitional bridge while refactoring apps to OIDC/Graph API.
+5. **Lingering AD FS and NTLM Blast Radius**: Leaving AD FS farms online solely for one or two unmigrated apps extends on-premises compromise directly into cloud tokens. Prioritize final app cutover, enforce `PHS`, and continuously monitor NTLM retirement plans.
+
+<center markdown="1">
+
+[![Active Directory (AD DS) vs. Microsoft Entra ID — Cloud and Hybrid Identity Mapping, 4-Phase Migration Path and Zero-Trust Controls by Nubenetes](/images/nubenetes_ad_vs_entra_id_hybrid_identity_migration.svg)](/images/nubenetes_ad_vs_entra_id_hybrid_identity_migration.svg)
+
+</center>
+
+*Official References (HTTP-200 Verified Microsoft Learn Documentation):* [Compare AD DS and Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/fundamentals/compare) · [What Is Hybrid Identity](https://learn.microsoft.com/en-us/entra/identity/hybrid/whatis-hybrid-identity) · [Entra Cloud Sync](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/what-is-cloud-sync) · [Administrative Units](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/administrative-units) · [Restricted Management AUs](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/admin-units-restricted-management) · [Conditional Access Overview](https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview) · [Intune GPO Analytics](https://learn.microsoft.com/en-us/intune/device-configuration/import-group-policy-analytics) · [Entra Joined Devices](https://learn.microsoft.com/en-us/entra/identity/devices/concept-directory-join) · [Hybrid Entra Join](https://learn.microsoft.com/en-us/entra/identity/devices/concept-hybrid-join) · [Windows Autopilot](https://learn.microsoft.com/en-us/autopilot/overview) · [Cloud Kerberos Trust (FIDO2 On-Prem)](https://learn.microsoft.com/en-us/entra/identity/authentication/howto-authentication-passwordless-security-key-on-premises) · [Authentication Methods Overview](https://learn.microsoft.com/en-us/entra/identity/authentication/overview-authentication) · [Federation With AD FS](https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-fed-whatis) · [Migrate Federation to Cloud Auth](https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/migrate-from-federation-to-cloud-authentication) · [Staged Rollout to Cloud Auth](https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-staged-rollout) · [Microsoft Graph Overview](https://learn.microsoft.com/en-us/graph/overview) · [Entra PIM Configuration](https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-configure) · [Emergency Access Accounts](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access) · [Entra Domain Services Overview](https://learn.microsoft.com/en-us/entra/identity/domain-services/overview) · [Entra Private Access (ZTNA)](https://learn.microsoft.com/en-us/entra/global-secure-access/concept-private-access) · [Group Source of Authority](https://learn.microsoft.com/en-us/entra/identity/hybrid/how-to-group-source-of-authority-configure) · [Workload Identity Federation](https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation) · [AKS Entra ID Authorization](https://learn.microsoft.com/en-us/azure/aks/entra-id-authorization) · [Windows Deprecated Features (NTLM)](https://learn.microsoft.com/en-us/windows/whats-new/deprecated-features).
+
+*Cross-Linked Hubs:* [Azure Defense-in-Depth Security Checklist](azure.md#architectural-blueprint-azure-defense-in-depth-security-checklist-app-service-private-aks-sql-storage-and-cosmos-db) · [Azure Storage Architecture](azure.md#architectural-blueprint-microsoft-azure-storage-architecture-core-services-blob-tiering-redundancy-and-zero-trust-data-protection) · [Shared Multi-Tenant AKS Platform](azure.md#architectural-blueprint-enterprise-shared-kubernetes-platforms-on-azure-aks) · [Zero-Trust Workload Identity and PKI (cert-manager and SPIFFE/SPIRE)](kubernetes-security.md#architectural-blueprint-zero-trust-workload-identity-and-pki-cert-manager-trust-manager-and-spiffe-spire) · [Microsoft Foundry Prompt vs. Hosted Agents](ai-agents-mcp.md#architectural-blueprint-microsoft-foundry-prompt-agents-vs-hosted-agents-configure-vs-code-and-deploy-aks-preview-and-logic-apps).
 """,
     "aws.md": """## Architectural Blueprint: AWS Landing Zones (Core vs. Platform)
 

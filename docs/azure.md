@@ -557,6 +557,14 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 - [mattias.engineer: Azure Federated Identity Credentials for GitHub](https://mattias.engineer/blog/2024/azure-federated-credentials-github)
 - [devtoolhub.com: Azure Managed Identity vs Service Principal: Which to Use](https://devtoolhub.com/azure-managed-identity-vs-service-principal/) A managed identity is a service principal that Azure manages. Compares secret handling, role assignment and CLI setup for each, covers the default Contributor role that `az webapp identity assign` grants, and GitHub OIDC federated credentials for CI.
 
+<center markdown="1">
+
+[![Active Directory vs. Microsoft Entra ID — Cloud and Hybrid Identity Mapping Blueprint by Nubenetes](images/nubenetes_ad_vs_entra_id_hybrid_identity_migration.svg)](https://learn.microsoft.com/en-us/entra/fundamentals/compare)
+
+</center>
+
+> **Architectural Blueprint ([V2 Azure Hub — 10-Row Matrix, 4-Phase Playbook & JSON/Graph Snippets](/azure/#architectural-blueprint-active-directory-vs-microsoft-entra-id-cloud-and-hybrid-identity-mapping-phased-migration-and-zero-trust-controls) · [Entra ID Compare](https://learn.microsoft.com/en-us/entra/fundamentals/compare) · [Hybrid Identity Docs](https://learn.microsoft.com/en-us/entra/identity/hybrid/whatis-hybrid-identity)):** Maps on-premises **AD DS** concepts directly to **Microsoft Entra ID** (`Domain Controller → Tenant`, `OUs → AUs/RMAUs`, `GPO → Intune + Conditional Access`, `Kerberos/NTLM → OAuth/OIDC/SAML + Passkeys`, `LDAP → Microsoft Graph API`, `Domain-Joined PC → Entra Joined`, `AD FS → Cloud Auth`), plus **PIM + Break-Glass FIDO2**, **Entra Cloud Sync + Workload Identity Federation**, a **4-phase hybrid-to-cloud cutover**, and key migration pitfalls.
+
 ### Register applications in Azure AD. Authenticate apps and services
 
 - [==agrenpoint.com: Azure AD & Microsoft Graph permission scopes, with Azure CLI==](https://www.agrenpoint.com/azcli-adscope) In this small post, we will look at a scenario where we want to register an Azure AD Application using specific scopes. When adding scopes for service principals using the Azure CLI we need to use the internal Ids. And one way would be to manually create one registration, get that app and then print out the scopes and then copy and paste.

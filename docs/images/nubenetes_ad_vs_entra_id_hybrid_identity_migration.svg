@@ -1,0 +1,380 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090E1A"/>
+      <stop offset="55%" stop-color="#0D1526"/>
+      <stop offset="100%" stop-color="#08111F"/>
+    </linearGradient>
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F1F3D"/>
+      <stop offset="60%" stop-color="#0B2545"/>
+      <stop offset="100%" stop-color="#0E2F44"/>
+    </linearGradient>
+    <linearGradient id="adColGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#273449"/>
+    </linearGradient>
+    <linearGradient id="entraColGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0C4A6E"/>
+      <stop offset="100%" stop-color="#0369A1"/>
+    </linearGradient>
+    <linearGradient id="shiftColGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#11324D"/>
+      <stop offset="100%" stop-color="#0F3A47"/>
+    </linearGradient>
+    <linearGradient id="arrowAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <radialGradient id="glowTopRight" cx="85%" cy="10%" r="45%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#090E1A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBottomLeft" cx="15%" cy="90%" r="40%">
+      <stop offset="0%" stop-color="#0D9488" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#090E1A" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="tealArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2DD4BF"/>
+    </marker>
+    <marker id="blueArrowDown" viewBox="0 0 10 10" refX="5" refY="8" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1.5 0 L 5 9 L 8.5 0 z" fill="#38BDF8"/>
+    </marker>
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.8" fill="#334155" fill-opacity="0.32"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1600" height="1120" fill="url(#bgGrad)"/>
+  <rect width="1600" height="1120" fill="url(#dotGrid)"/>
+  <rect width="1600" height="1120" fill="url(#glowTopRight)"/>
+  <rect width="1600" height="1120" fill="url(#glowBottomLeft)"/>
+
+  <!-- Header Banner (y=18..106) -->
+  <rect x="28" y="18" width="1544" height="88" rx="14" fill="url(#headerGrad)" stroke="#1E3A5F" stroke-width="1.5"/>
+  <rect x="28" y="18" width="8" height="88" rx="4" fill="#38BDF8"/>
+  <text x="54" y="57" fill="#F8FAFC" font-size="27" font-weight="800" letter-spacing="0.4">ACTIVE DIRECTORY (AD DS) vs. MICROSOFT ENTRA ID</text>
+  <text x="54" y="85" fill="#93C5FD" font-size="14.5" font-weight="500">Enterprise Cloud &amp; Hybrid Identity Concept Mapping, 4-Phase Migration Path &amp; Zero-Trust Controls (2026–2027)</text>
+  <rect x="1240" y="40" width="308" height="44" rx="22" fill="#0F172A" stroke="#38BDF8" stroke-width="1.4"/>
+  <circle cx="1264" cy="62" r="5" fill="#2DD4BF"/>
+  <text x="1279" y="67" fill="#E0F2FE" font-size="12.5" font-weight="700" letter-spacing="0.8">NUBENETES · ZERO-TRUST IDENTITY</text>
+
+  <!-- LEFT MAIN MATRIX (x=28..1020, y=124..770) -->
+  <rect x="28" y="124" width="992" height="646" rx="14" fill="#0B1220" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Matrix Section Label -->
+  <text x="48" y="150" fill="#38BDF8" font-size="11.5" font-weight="700" letter-spacing="1.2">9-ROW IDENTITY CONCEPT MAPPING MATRIX (ON-PREMISES TO CLOUD-NATIVE)</text>
+  <text x="998" y="150" fill="#64748B" font-size="11" font-weight="600" text-anchor="end">Plan mapping &amp; coexistence before cutover</text>
+
+  <!-- Matrix Column Headers (y=162..192) -->
+  <rect x="44" y="162" width="276" height="30" rx="7" fill="url(#adColGrad)" stroke="#475569" stroke-width="1"/>
+  <text x="182" y="182" fill="#E2E8F0" font-size="11.5" font-weight="700" text-anchor="middle" letter-spacing="0.7">ON-PREMISES AD DS</text>
+
+  <rect x="358" y="162" width="304" height="30" rx="7" fill="url(#entraColGrad)" stroke="#38BDF8" stroke-width="1"/>
+  <text x="510" y="182" fill="#F0F9FF" font-size="11.5" font-weight="700" text-anchor="middle" letter-spacing="0.7">MICROSOFT ENTRA ID</text>
+
+  <rect x="676" y="162" width="328" height="30" rx="7" fill="url(#shiftColGrad)" stroke="#2DD4BF" stroke-width="1"/>
+  <text x="840" y="182" fill="#CCFBF1" font-size="11.5" font-weight="700" text-anchor="middle" letter-spacing="0.7">ARCHITECTURAL SHIFT / BRIDGE</text>
+
+  <!-- ROW 1: Domain Controller -> Entra ID Tenant (y=200..254) -->
+  <g transform="translate(0, 200)">
+    <rect x="44" y="0" width="276" height="54" rx="8" fill="#131C2E" stroke="#334155" stroke-width="1"/>
+    <rect x="54" y="12" width="30" height="30" rx="6" fill="#1E293B" stroke="#64748B" stroke-width="1"/>
+    <rect x="61" y="18" width="16" height="5" rx="1" fill="#CBD5E1"/>
+    <rect x="61" y="25" width="16" height="5" rx="1" fill="#94A3B8"/>
+    <rect x="61" y="32" width="16" height="5" rx="1" fill="#64748B"/>
+    <text x="94" y="24" fill="#F1F5F9" font-size="13" font-weight="700">Domain Controller (AD DS)</text>
+    <text x="94" y="42" fill="#94A3B8" font-size="11">FSMO roles, sites, Kerberos KDC</text>
+    <line x1="322" y1="27" x2="352" y2="27" stroke="url(#arrowAccent)" stroke-width="2.2" marker-end="url(#tealArrow)"/>
+    <rect x="358" y="0" width="304" height="54" rx="8" fill="#0B2239" stroke="#0284C7" stroke-width="1"/>
+    <circle cx="383" cy="27" r="14" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1"/>
+    <path d="M376 30 c0-4 3-7 7-7 3 0 6 2 6.5 5 2 0.5 3.5 2 3.5 4 0 2-1.8 4-4 4 h-11 c-2 0-3.5-1.5-3.5-3.2 0-1.6 1-2.8 1.5-2.8z" fill="#7DD3FC" opacity="0.9"/>
+    <text x="408" y="24" fill="#F0F9FF" font-size="13" font-weight="700">Entra ID Tenant</text>
+    <text x="408" y="42" fill="#7DD3FC" font-size="11">Global multi-tenant SaaS directory</text>
+    <rect x="676" y="0" width="328" height="54" rx="8" fill="#0D1F2D" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="690" y="24" fill="#5EEAD4" font-size="12" font-weight="700">Cloud control plane</text>
+    <text x="690" y="42" fill="#CBD5E1" font-size="11">Zero DC / FSMO OS patching or backups</text>
+  </g>
+
+  <!-- ROW 2: OUs -> Administrative Units & RMAUs (y=262..316) -->
+  <g transform="translate(0, 262)">
+    <rect x="44" y="0" width="276" height="54" rx="8" fill="#131C2E" stroke="#334155" stroke-width="1"/>
+    <rect x="54" y="12" width="30" height="30" rx="6" fill="#1E293B" stroke="#64748B" stroke-width="1"/>
+    <path d="M60 21 h7 l2 3 h9 v11 h-18 z" fill="none" stroke="#CBD5E1" stroke-width="1.6"/>
+    <text x="94" y="24" fill="#F1F5F9" font-size="13" font-weight="700">Organizational Units (OUs)</text>
+    <text x="94" y="42" fill="#94A3B8" font-size="11">Nested tree containers &amp; ACLs</text>
+    <line x1="322" y1="27" x2="352" y2="27" stroke="url(#arrowAccent)" stroke-width="2.2" marker-end="url(#tealArrow)"/>
+    <rect x="358" y="0" width="304" height="54" rx="8" fill="#0B2239" stroke="#0284C7" stroke-width="1"/>
+    <circle cx="383" cy="27" r="14" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1"/>
+    <rect x="376" y="20" width="6" height="6" rx="1" fill="#7DD3FC"/>
+    <rect x="384" y="20" width="6" height="6" rx="1" fill="#38BDF8"/>
+    <rect x="376" y="28" width="14" height="6" rx="1" fill="#2DD4BF"/>
+    <text x="408" y="24" fill="#F0F9FF" font-size="13" font-weight="700">Administrative Units &amp; RMAUs</text>
+    <text x="408" y="42" fill="#7DD3FC" font-size="11">Dynamic rules &amp; restricted mgmt</text>
+    <rect x="676" y="0" width="328" height="54" rx="8" fill="#0D1F2D" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="690" y="24" fill="#5EEAD4" font-size="12" font-weight="700">Flat directory + scoped RBAC</text>
+    <text x="690" y="42" fill="#CBD5E1" font-size="11">Delegate helpdesk; block tenant admins (RMAU)</text>
+  </g>
+
+  <!-- ROW 3: Group Policy (GPO) -> Intune + Conditional Access (y=324..378) -->
+  <g transform="translate(0, 324)">
+    <rect x="44" y="0" width="276" height="54" rx="8" fill="#131C2E" stroke="#334155" stroke-width="1"/>
+    <rect x="54" y="12" width="30" height="30" rx="6" fill="#1E293B" stroke="#64748B" stroke-width="1"/>
+    <path d="M69 18 l9 4 v6 c0 5-4 8-9 10 -5-2-9-5-9-10 v-6 z" fill="none" stroke="#CBD5E1" stroke-width="1.6"/>
+    <text x="94" y="24" fill="#F1F5F9" font-size="13" font-weight="700">Group Policy (GPO)</text>
+    <text x="94" y="42" fill="#94A3B8" font-size="11">SYSVOL, OU links, WMI filters</text>
+    <line x1="322" y1="27" x2="352" y2="27" stroke="url(#arrowAccent)" stroke-width="2.2" marker-end="url(#tealArrow)"/>
+    <rect x="358" y="0" width="304" height="54" rx="8" fill="#0B2239" stroke="#0284C7" stroke-width="1"/>
+    <circle cx="383" cy="27" r="14" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1"/>
+    <path d="M383 18 l8 3.5 v5.5 c0 4.5-3.5 7.5-8 9.2 -4.5-1.7-8-4.7-8-9.2 v-5.5 z" fill="none" stroke="#2DD4BF" stroke-width="1.7"/>
+    <path d="M379.5 27 l2.5 2.5 5-5" fill="none" stroke="#7DD3FC" stroke-width="1.8" stroke-linecap="round"/>
+    <text x="408" y="24" fill="#F0F9FF" font-size="13" font-weight="700">Intune + Conditional Access</text>
+    <text x="408" y="42" fill="#7DD3FC" font-size="11">Settings Catalog + Zero-Trust CA</text>
+    <rect x="676" y="0" width="328" height="54" rx="8" fill="#0D1F2D" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="690" y="24" fill="#5EEAD4" font-size="12" font-weight="700">MDM + real-time risk policy</text>
+    <text x="690" y="42" fill="#CBD5E1" font-size="11">Policy follows device &amp; user anywhere</text>
+  </g>
+
+  <!-- ROW 4: Kerberos / NTLM -> OAuth 2.0 / OIDC / SAML + Passkeys (y=386..440) -->
+  <g transform="translate(0, 386)">
+    <rect x="44" y="0" width="276" height="54" rx="8" fill="#131C2E" stroke="#334155" stroke-width="1"/>
+    <rect x="54" y="12" width="30" height="30" rx="6" fill="#1E293B" stroke="#64748B" stroke-width="1"/>
+    <circle cx="65" cy="27" r="4.5" fill="none" stroke="#CBD5E1" stroke-width="1.6"/>
+    <path d="M69.5 27 h9 m-3 0 v3 m3 -3 v3" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="94" y="24" fill="#F1F5F9" font-size="13" font-weight="700">Kerberos / NTLM</text>
+    <text x="94" y="42" fill="#94A3B8" font-size="11">TGT tickets &amp; legacy challenge auth</text>
+    <line x1="322" y1="27" x2="352" y2="27" stroke="url(#arrowAccent)" stroke-width="2.2" marker-end="url(#tealArrow)"/>
+    <rect x="358" y="0" width="304" height="54" rx="8" fill="#0B2239" stroke="#0284C7" stroke-width="1"/>
+    <circle cx="383" cy="27" r="14" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1"/>
+    <rect x="376" y="22" width="14" height="10" rx="2" fill="none" stroke="#7DD3FC" stroke-width="1.6"/>
+    <circle cx="383" cy="27" r="1.8" fill="#2DD4BF"/>
+    <text x="408" y="24" fill="#F0F9FF" font-size="13" font-weight="700">OAuth 2.0 / OIDC / SAML</text>
+    <text x="408" y="42" fill="#7DD3FC" font-size="11">+ FIDO2 Passkeys &amp; Cloud Kerberos</text>
+    <rect x="676" y="0" width="328" height="54" rx="8" fill="#0D1F2D" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="690" y="24" fill="#5EEAD4" font-size="12" font-weight="700">Token SSO &amp; phishing-resistant MFA</text>
+    <text x="690" y="42" fill="#CBD5E1" font-size="11">Retire NTLM; bridge SMB with Cloud Kerberos</text>
+  </g>
+
+  <!-- ROW 5: LDAP / LDAPS Queries -> Microsoft Graph API (y=448..502) -->
+  <g transform="translate(0, 448)">
+    <rect x="44" y="0" width="276" height="54" rx="8" fill="#131C2E" stroke="#334155" stroke-width="1"/>
+    <rect x="54" y="12" width="30" height="30" rx="6" fill="#1E293B" stroke="#64748B" stroke-width="1"/>
+    <text x="69" y="31" fill="#CBD5E1" font-size="11.5" font-weight="800" text-anchor="middle">&lt;/&gt;</text>
+    <text x="94" y="24" fill="#F1F5F9" font-size="13" font-weight="700">LDAP / LDAPS Queries</text>
+    <text x="94" y="42" fill="#94A3B8" font-size="11">TCP 389 / 636 directory bind &amp; DNs</text>
+    <line x1="322" y1="27" x2="352" y2="27" stroke="url(#arrowAccent)" stroke-width="2.2" marker-end="url(#tealArrow)"/>
+    <rect x="358" y="0" width="304" height="54" rx="8" fill="#0B2239" stroke="#0284C7" stroke-width="1"/>
+    <circle cx="383" cy="27" r="14" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1"/>
+    <text x="383" y="31" fill="#2DD4BF" font-size="10.5" font-weight="800" text-anchor="middle">{ }</text>
+    <text x="408" y="24" fill="#F0F9FF" font-size="13" font-weight="700">Microsoft Graph API (REST)</text>
+    <text x="408" y="42" fill="#7DD3FC" font-size="11">OData JSON over HTTPS 443</text>
+    <rect x="676" y="0" width="328" height="54" rx="8" fill="#0D1F2D" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="690" y="24" fill="#5EEAD4" font-size="12" font-weight="700">OAuth-scoped REST API</text>
+    <text x="690" y="42" fill="#CBD5E1" font-size="11">Use Entra DS only as legacy LDAP VM bridge</text>
+  </g>
+
+  <!-- ROW 6: Domain-Joined PC -> Entra Joined Device (y=510..564) -->
+  <g transform="translate(0, 510)">
+    <rect x="44" y="0" width="276" height="54" rx="8" fill="#131C2E" stroke="#334155" stroke-width="1"/>
+    <rect x="54" y="12" width="30" height="30" rx="6" fill="#1E293B" stroke="#64748B" stroke-width="1"/>
+    <rect x="60" y="19" width="18" height="12" rx="1.5" fill="none" stroke="#CBD5E1" stroke-width="1.5"/>
+    <line x1="65" y1="34" x2="73" y2="34" stroke="#CBD5E1" stroke-width="1.6"/>
+    <text x="94" y="24" fill="#F1F5F9" font-size="13" font-weight="700">Domain-Joined PC</text>
+    <text x="94" y="42" fill="#94A3B8" font-size="11">Requires VPN / corp LAN to DC</text>
+    <line x1="322" y1="27" x2="352" y2="27" stroke="url(#arrowAccent)" stroke-width="2.2" marker-end="url(#tealArrow)"/>
+    <rect x="358" y="0" width="304" height="54" rx="8" fill="#0B2239" stroke="#0284C7" stroke-width="1"/>
+    <circle cx="383" cy="27" r="14" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1"/>
+    <rect x="375" y="20" width="16" height="11" rx="1.5" fill="none" stroke="#7DD3FC" stroke-width="1.5"/>
+    <line x1="378" y1="34" x2="388" y2="34" stroke="#2DD4BF" stroke-width="1.8"/>
+    <text x="408" y="24" fill="#F0F9FF" font-size="13" font-weight="700">Microsoft Entra Joined Device</text>
+    <text x="408" y="42" fill="#7DD3FC" font-size="11">Zero-touch Windows Autopilot</text>
+    <rect x="676" y="0" width="328" height="54" rx="8" fill="#0D1F2D" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="690" y="24" fill="#5EEAD4" font-size="12" font-weight="700">No DC line-of-sight needed</text>
+    <text x="690" y="42" fill="#CBD5E1" font-size="11">Prefer Entra Joined over Hybrid Join for new PCs</text>
+  </g>
+
+  <!-- ROW 7: AD FS Federation -> Cloud Auth + SSO (y=572..626) -->
+  <g transform="translate(0, 572)">
+    <rect x="44" y="0" width="276" height="54" rx="8" fill="#131C2E" stroke="#334155" stroke-width="1"/>
+    <rect x="54" y="12" width="30" height="30" rx="6" fill="#1E293B" stroke="#64748B" stroke-width="1"/>
+    <path d="M62 27 h4 m8 0 h4 M66 23 l-4 4 4 4 M72 23 l4 4 -4 4" fill="none" stroke="#CBD5E1" stroke-width="1.4" stroke-linecap="round"/>
+    <text x="94" y="24" fill="#F1F5F9" font-size="13" font-weight="700">AD FS Federation</text>
+    <text x="94" y="42" fill="#94A3B8" font-size="11">On-prem farms, WAP proxies &amp; certs</text>
+    <line x1="322" y1="27" x2="352" y2="27" stroke="url(#arrowAccent)" stroke-width="2.2" marker-end="url(#tealArrow)"/>
+    <rect x="358" y="0" width="304" height="54" rx="8" fill="#0B2239" stroke="#0284C7" stroke-width="1"/>
+    <circle cx="383" cy="27" r="14" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1"/>
+    <path d="M376 27 h14 M383 20 v14" stroke="#2DD4BF" stroke-width="1.8" stroke-linecap="round" opacity="0.5"/>
+    <circle cx="383" cy="27" r="4.5" fill="#7DD3FC"/>
+    <text x="408" y="24" fill="#F0F9FF" font-size="13" font-weight="700">Cloud Authentication + SSO</text>
+    <text x="408" y="42" fill="#7DD3FC" font-size="11">PHS (default) or PTA + Seamless SSO</text>
+    <rect x="676" y="0" width="328" height="54" rx="8" fill="#0D1F2D" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="690" y="24" fill="#5EEAD4" font-size="12" font-weight="700">Retire AD FS farms cleanly</text>
+    <text x="690" y="42" fill="#CBD5E1" font-size="11">Migrate via Staged Rollout; less on-prem blast radius</text>
+  </g>
+
+  <!-- ROW 8: Domain Admins / Tier-0 -> Entra PIM + Break-Glass (y=634..688) -->
+  <g transform="translate(0, 634)">
+    <rect x="44" y="0" width="276" height="54" rx="8" fill="#131C2E" stroke="#475569" stroke-width="1"/>
+    <rect x="54" y="12" width="30" height="30" rx="6" fill="#2A1F2D" stroke="#F59E0B" stroke-width="1"/>
+    <path d="M69 19 l3 5 5 1 -3.8 3.5 1 5 -5.2 -2.6 -5.2 2.6 1-5 -3.8-3.5 5-1z" fill="none" stroke="#FCD34D" stroke-width="1.4"/>
+    <text x="94" y="24" fill="#F1F5F9" font-size="13" font-weight="700">Domain Admins / Tier-0</text>
+    <text x="94" y="42" fill="#94A3B8" font-size="11">Standing privileged memberships</text>
+    <line x1="322" y1="27" x2="352" y2="27" stroke="url(#arrowAccent)" stroke-width="2.2" marker-end="url(#tealArrow)"/>
+    <rect x="358" y="0" width="304" height="54" rx="8" fill="#0B2239" stroke="#F59E0B" stroke-width="1"/>
+    <circle cx="383" cy="27" r="14" fill="#2A2111" stroke="#F59E0B" stroke-width="1"/>
+    <circle cx="383" cy="27" r="7" fill="none" stroke="#FCD34D" stroke-width="1.5"/>
+    <path d="M383 23 v4 l3 2" fill="none" stroke="#FCD34D" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="408" y="24" fill="#F0F9FF" font-size="13" font-weight="700">Entra PIM + Break-Glass FIDO2</text>
+    <text x="408" y="42" fill="#FDE68A" font-size="11">Time-bound JIT + approval + audit</text>
+    <rect x="676" y="0" width="328" height="54" rx="8" fill="#0D1F2D" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="690" y="24" fill="#FCD34D" font-size="12" font-weight="700">Zero standing privilege</text>
+    <text x="690" y="42" fill="#CBD5E1" font-size="11">2 cloud-only FIDO2 emergency accounts</text>
+  </g>
+
+  <!-- ROW 9: AD Connect & Static SPNs -> Cloud Sync + Workload ID (y=696..750) -->
+  <g transform="translate(0, 696)">
+    <rect x="44" y="0" width="276" height="54" rx="8" fill="#131C2E" stroke="#475569" stroke-width="1"/>
+    <rect x="54" y="12" width="30" height="30" rx="6" fill="#1E293B" stroke="#8B5CF6" stroke-width="1"/>
+    <circle cx="63" cy="27" r="3" fill="#C4B5FD"/>
+    <circle cx="75" cy="27" r="3" fill="#C4B5FD"/>
+    <line x1="66" y1="27" x2="72" y2="27" stroke="#C4B5FD" stroke-width="1.6"/>
+    <text x="94" y="24" fill="#F1F5F9" font-size="13" font-weight="700">AD Connect &amp; Static SPNs</text>
+    <text x="94" y="42" fill="#94A3B8" font-size="11">Heavy sync VM &amp; long-lived secrets</text>
+    <line x1="322" y1="27" x2="352" y2="27" stroke="url(#arrowAccent)" stroke-width="2.2" marker-end="url(#tealArrow)"/>
+    <rect x="358" y="0" width="304" height="54" rx="8" fill="#0B2239" stroke="#8B5CF6" stroke-width="1"/>
+    <circle cx="383" cy="27" r="14" fill="#21183D" stroke="#A78BFA" stroke-width="1"/>
+    <path d="M377 27 a6 6 0 0 1 11 -3 m1 3 a6 6 0 0 1 -11 3" fill="none" stroke="#C4B5FD" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="408" y="24" fill="#F0F9FF" font-size="13" font-weight="700">Entra Cloud Sync + Workload ID</text>
+    <text x="408" y="42" fill="#DDD6FE" font-size="11">Lightweight HA agent + OIDC federation</text>
+    <rect x="676" y="0" width="328" height="54" rx="8" fill="#0D1F2D" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="690" y="24" fill="#C4B5FD" font-size="12" font-weight="700">Group SoA &amp; secretless workloads</text>
+    <text x="690" y="42" fill="#CBD5E1" font-size="11">Short-lived OIDC tokens for AKS, CI &amp; AI agents</text>
+  </g>
+
+  <!-- RIGHT PANEL: 4-PHASE MIGRATION PATH & K8S IDENTITY (x=1044..1572, y=124..770) -->
+  <rect x="1044" y="124" width="528" height="646" rx="14" fill="#0B1220" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="1064" y="150" fill="#2DD4BF" font-size="11.5" font-weight="700" letter-spacing="1.2">4-PHASE HYBRID IDENTITY MIGRATION PATH</text>
+
+  <!-- Phase 1 (y=164..268) -->
+  <rect x="1064" y="164" width="488" height="104" rx="10" fill="#0F1C31" stroke="#38BDF8" stroke-width="1.2"/>
+  <rect x="1064" y="164" width="6" height="104" rx="3" fill="#38BDF8"/>
+  <rect x="1084" y="176" width="84" height="22" rx="11" fill="#0C4A6E"/>
+  <text x="1126" y="191" fill="#7DD3FC" font-size="10.5" font-weight="800" text-anchor="middle">PHASE 1</text>
+  <text x="1180" y="192" fill="#F8FAFC" font-size="14" font-weight="700">Assess, Clean &amp; Sync</text>
+  <text x="1084" y="216" fill="#CBD5E1" font-size="11.5">• Align UPN suffixes with verified custom domains; run IdFix</text>
+  <text x="1084" y="235" fill="#CBD5E1" font-size="11.5">• Deploy Entra Cloud Sync (or Connect HA) + enable PHS backup</text>
+  <text x="1084" y="254" fill="#93C5FD" font-size="11.5">• Create 2 cloud-only Break-Glass accounts with FIDO2 keys</text>
+
+  <line x1="1308" y1="268" x2="1308" y2="286" stroke="#38BDF8" stroke-width="2" marker-end="url(#blueArrowDown)"/>
+
+  <!-- Phase 2 (y=288..392) -->
+  <rect x="1064" y="288" width="488" height="104" rx="10" fill="#0F1C31" stroke="#2DD4BF" stroke-width="1.2"/>
+  <rect x="1064" y="288" width="6" height="104" rx="3" fill="#2DD4BF"/>
+  <rect x="1084" y="300" width="84" height="22" rx="11" fill="#134E4A"/>
+  <text x="1126" y="315" fill="#5EEAD4" font-size="10.5" font-weight="800" text-anchor="middle">PHASE 2</text>
+  <text x="1180" y="316" fill="#F8FAFC" font-size="14" font-weight="700">Retire AD FS &amp; Modernize Auth</text>
+  <text x="1084" y="340" fill="#CBD5E1" font-size="11.5">• Move SAML / OIDC apps to Entra Enterprise Applications</text>
+  <text x="1084" y="359" fill="#CBD5E1" font-size="11.5">• Pilot Staged Rollout from AD FS to Cloud Auth (PHS / PTA)</text>
+  <text x="1084" y="378" fill="#5EEAD4" font-size="11.5">• Enforce Conditional Access (Report-Only → Enforce) + MFA</text>
+
+  <line x1="1308" y1="392" x2="1308" y2="410" stroke="#38BDF8" stroke-width="2" marker-end="url(#blueArrowDown)"/>
+
+  <!-- Phase 3 (y=412..516) -->
+  <rect x="1064" y="412" width="488" height="104" rx="10" fill="#0F1C31" stroke="#A78BFA" stroke-width="1.2"/>
+  <rect x="1064" y="412" width="6" height="104" rx="3" fill="#A78BFA"/>
+  <rect x="1084" y="424" width="84" height="22" rx="11" fill="#3B0764"/>
+  <text x="1126" y="439" fill="#DDD6FE" font-size="10.5" font-weight="800" text-anchor="middle">PHASE 3</text>
+  <text x="1180" y="440" fill="#F8FAFC" font-size="14" font-weight="700">Endpoints &amp; Policy Shift</text>
+  <text x="1084" y="464" fill="#CBD5E1" font-size="11.5">• Run Intune GPO Analytics; prune obsolete legacy GPOs</text>
+  <text x="1084" y="483" fill="#CBD5E1" font-size="11.5">• Rebuild active policies in Intune Settings Catalog &amp; baselines</text>
+  <text x="1084" y="502" fill="#DDD6FE" font-size="11.5">• Ship Entra Joined PCs via Autopilot + Cloud Kerberos Trust</text>
+
+  <line x1="1308" y1="516" x2="1308" y2="534" stroke="#38BDF8" stroke-width="2" marker-end="url(#blueArrowDown)"/>
+
+  <!-- Phase 4 (y=536..640) -->
+  <rect x="1064" y="536" width="488" height="104" rx="10" fill="#0F1C31" stroke="#F59E0B" stroke-width="1.2"/>
+  <rect x="1064" y="536" width="6" height="104" rx="3" fill="#F59E0B"/>
+  <rect x="1084" y="548" width="84" height="22" rx="11" fill="#451A03"/>
+  <text x="1126" y="563" fill="#FCD34D" font-size="10.5" font-weight="800" text-anchor="middle">PHASE 4</text>
+  <text x="1180" y="564" fill="#F8FAFC" font-size="14" font-weight="700">Cloud Source of Authority (SoA)</text>
+  <text x="1084" y="588" fill="#CBD5E1" font-size="11.5">• Transfer Group (and User) SoA from AD DS to Entra ID</text>
+  <text x="1084" y="607" fill="#CBD5E1" font-size="11.5">• Replace legacy VPNs with Entra Private Access (ZTNA)</text>
+  <text x="1084" y="626" fill="#FCD34D" font-size="11.5">• Audit &amp; disable NTLM; isolate any remaining Tier-0 AD DS</text>
+
+  <!-- Cloud-Native & Kubernetes Identity Box (y=654..754) -->
+  <rect x="1064" y="654" width="488" height="100" rx="10" fill="#0E1B2E" stroke="#0EA5E9" stroke-width="1.4" stroke-dasharray="5,3"/>
+  <text x="1084" y="678" fill="#38BDF8" font-size="11.5" font-weight="800" letter-spacing="0.9">CLOUD-NATIVE, KUBERNETES &amp; AI AGENT IDENTITY</text>
+  <rect x="1080" y="692" width="148" height="48" rx="7" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1"/>
+  <text x="1154" y="713" fill="#F0F9FF" font-size="11.5" font-weight="700" text-anchor="middle">AKS Entra RBAC</text>
+  <text x="1154" y="729" fill="#BAE6FD" font-size="10" text-anchor="middle">kubelogin + Admin Units</text>
+
+  <rect x="1236" y="692" width="148" height="48" rx="7" fill="#134E4A" stroke="#2DD4BF" stroke-width="1"/>
+  <text x="1310" y="713" fill="#F0FDFA" font-size="11.5" font-weight="700" text-anchor="middle">Workload Identity</text>
+  <text x="1310" y="729" fill="#99F6E4" font-size="10" text-anchor="middle">OIDC for Pods &amp; CI/CD</text>
+
+  <rect x="1392" y="692" width="144" height="48" rx="7" fill="#2E1065" stroke="#A78BFA" stroke-width="1"/>
+  <text x="1464" y="713" fill="#FAF5FF" font-size="11.5" font-weight="700" text-anchor="middle">Entra Agent ID</text>
+  <text x="1464" y="729" fill="#DDD6FE" font-size="10" text-anchor="middle">Audited AI Agent Auth</text>
+
+  <!-- BOTTOM STRIP: 4 PRODUCTION PITFALLS & DECISION RULES (y=792..1068) -->
+  <rect x="28" y="792" width="1544" height="276" rx="14" fill="#0B1220" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="48" y="820" fill="#F59E0B" font-size="12" font-weight="800" letter-spacing="1.2">PRODUCTION PITFALLS &amp; ARCHITECTURAL DECISION RULES (2026–2027)</text>
+  <text x="1552" y="820" fill="#94A3B8" font-size="11.5" font-weight="600" text-anchor="end">Avoid lift-and-shift traps — modernize identity boundaries</text>
+
+  <!-- Card 1 (x=48, w=364) -->
+  <rect x="48" y="838" width="364" height="210" rx="10" fill="#111C30" stroke="#38BDF8" stroke-width="1.2"/>
+  <rect x="48" y="838" width="364" height="5" rx="2.5" fill="#38BDF8"/>
+  <text x="68" y="870" fill="#7DD3FC" font-size="11" font-weight="800" letter-spacing="0.8">RULE 01 · ENDPOINT JOIN</text>
+  <text x="68" y="896" fill="#F8FAFC" font-size="14.5" font-weight="700">Don't Default to Hybrid Entra Join</text>
+  <text x="68" y="924" fill="#CBD5E1" font-size="12">Hybrid Entra Join still ties PC provisioning to</text>
+  <text x="68" y="943" fill="#CBD5E1" font-size="12">on-prem AD DC line-of-sight and legacy VPN</text>
+  <text x="68" y="962" fill="#CBD5E1" font-size="12">pre-logon steps.</text>
+  <rect x="68" y="982" width="324" height="48" rx="6" fill="#0C2438" stroke="#0284C7" stroke-width="1"/>
+  <text x="82" y="1003" fill="#5EEAD4" font-size="11.5" font-weight="700">Target:</text>
+  <text x="128" y="1003" fill="#E0F2FE" font-size="11.5">Cloud-Native Entra Joined + Autopilot</text>
+  <text x="82" y="1021" fill="#BAE6FD" font-size="11">+ Cloud Kerberos Trust for on-prem SMB shares.</text>
+
+  <!-- Card 2 (x=428, w=364) -->
+  <rect x="428" y="838" width="364" height="210" rx="10" fill="#111C30" stroke="#F59E0B" stroke-width="1.2"/>
+  <rect x="428" y="838" width="364" height="5" rx="2.5" fill="#F59E0B"/>
+  <text x="448" y="870" fill="#FCD34D" font-size="11" font-weight="800" letter-spacing="0.8">RULE 02 · LOCKOUT PREVENTION</text>
+  <text x="448" y="896" fill="#F8FAFC" font-size="14.5" font-weight="700">Protect Break-Glass Before CA</text>
+  <text x="448" y="924" fill="#CBD5E1" font-size="12">Enforcing Conditional Access without tested</text>
+  <text x="448" y="943" fill="#CBD5E1" font-size="12">exclusions or staged Report-Only logs can lock</text>
+  <text x="448" y="962" fill="#CBD5E1" font-size="12">every admin out during policy or MFA outages.</text>
+  <rect x="448" y="982" width="324" height="48" rx="6" fill="#2A1F10" stroke="#D97706" stroke-width="1"/>
+  <text x="462" y="1003" fill="#FCD34D" font-size="11.5" font-weight="700">Target:</text>
+  <text x="508" y="1003" fill="#FEF3C7" font-size="11.5">2 cloud-only FIDO2 emergency accounts</text>
+  <text x="462" y="1021" fill="#FDE68A" font-size="11">Excluded from CA + alerted via Azure Monitor.</text>
+
+  <!-- Card 3 (x=808, w=364) -->
+  <rect x="808" y="838" width="364" height="210" rx="10" fill="#111C30" stroke="#2DD4BF" stroke-width="1.2"/>
+  <rect x="808" y="838" width="364" height="5" rx="2.5" fill="#2DD4BF"/>
+  <text x="828" y="870" fill="#5EEAD4" font-size="11" font-weight="800" letter-spacing="0.8">RULE 03 · POLICY HYGIENE</text>
+  <text x="828" y="896" fill="#F8FAFC" font-size="14.5" font-weight="700">Audit GPOs — Don't Lift-and-Shift</text>
+  <text x="828" y="924" fill="#CBD5E1" font-size="12">Roughly 60–70% of decade-old GPOs conflict,</text>
+  <text x="828" y="943" fill="#CBD5E1" font-size="12">target retired browsers/OS builds, or duplicate</text>
+  <text x="828" y="962" fill="#CBD5E1" font-size="12">security baseline defaults.</text>
+  <rect x="828" y="982" width="324" height="48" rx="6" fill="#0B2A2B" stroke="#0D9488" stroke-width="1"/>
+  <text x="842" y="1003" fill="#5EEAD4" font-size="11.5" font-weight="700">Target:</text>
+  <text x="888" y="1003" fill="#CCFBF1" font-size="11.5">Intune GPO Analytics + Settings Catalog</text>
+  <text x="842" y="1021" fill="#99F6E4" font-size="11">Rebuild only active outcomes &amp; security baselines.</text>
+
+  <!-- Card 4 (x=1188, w=364) -->
+  <rect x="1188" y="838" width="364" height="210" rx="10" fill="#111C30" stroke="#A78BFA" stroke-width="1.2"/>
+  <rect x="1188" y="838" width="364" height="5" rx="2.5" fill="#A78BFA"/>
+  <text x="1208" y="870" fill="#DDD6FE" font-size="11" font-weight="800" letter-spacing="0.8">RULE 04 · LEGACY BRIDGE</text>
+  <text x="1208" y="896" fill="#F8FAFC" font-size="14.5" font-weight="700">Entra DS != AD Modernization</text>
+  <text x="1208" y="924" fill="#CBD5E1" font-size="12">Microsoft Entra Domain Services offers managed</text>
+  <text x="1208" y="943" fill="#CBD5E1" font-size="12">LDAP / NTLM / Kerberos — it does not give you</text>
+  <text x="1208" y="962" fill="#CBD5E1" font-size="12">Domain Admin or modernize legacy apps.</text>
+  <rect x="1208" y="982" width="324" height="48" rx="6" fill="#1E1436" stroke="#7C3AED" stroke-width="1"/>
+  <text x="1222" y="1003" fill="#DDD6FE" font-size="11.5" font-weight="700">Target:</text>
+  <text x="1268" y="1003" fill="#F5F3FF" font-size="11.5">Transitional bridge for legacy Azure VMs</text>
+  <text x="1222" y="1021" fill="#C4B5FD" font-size="11">Refactor apps to OIDC / Graph API before retiring.</text>
+
+  <!-- Footer (y=1086..1106) -->
+  <text x="32" y="1098" fill="#64748B" font-size="11.5" font-weight="600">Nubenetes Visual Architecture Blueprint #97 · Active Directory (AD DS) vs. Microsoft Entra ID · Microsoft Learn Verified</text>
+  <text x="1568" y="1098" fill="#38BDF8" font-size="11.5" font-weight="700" text-anchor="end">nubenetes.com/azure/</text>
+</svg>
