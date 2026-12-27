@@ -142,7 +142,7 @@ description: "Top Crunchy Data resources for 2026, AI-ranked: crunchy-pgadmin4, 
   - [ref3](https://dzone.com/articles/understanding-openshift-security-context-constrain)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for ref3 covering Security Context Constraints in Openshift (dzone.com).
 
 ---
-💡 **Explore Related:** [Databases](./databases.md) | [NoSQL](./nosql.md) | [Message Queue](./message-queue.md)
+💡 **Explore Related:** [Cloud Data Platforms & Open Lakehouse](./lakehouse-data-platforms.md) | [Databricks & Lakehouse Platform](./databricks.md) | [Snowflake AI Data Cloud](./snowflake.md)
 
 🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI Engineering: Cloud & Kubernetes](./ai-eng-infra-cloud.md)
 

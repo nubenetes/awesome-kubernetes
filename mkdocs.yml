@@ -207,6 +207,9 @@ nav:
     - Database Version Control. Liquibase, Flyway and PlanetScale: liquibase.md
     - YAML and JSON: yaml.md
   - DB:
+    - Cloud Data Platforms and Open Lakehouse: lakehouse-data-platforms.md
+    - Databricks and Lakehouse Platform: databricks.md
+    - Snowflake AI Data Cloud: snowflake.md
     - Relational Databases and Database DevOps: databases.md
     - Crunchy Data PostgreSQL Operator: crunchydata.md
     - NoSQL Databases: nosql.md

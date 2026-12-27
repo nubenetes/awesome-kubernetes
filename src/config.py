@@ -51,7 +51,7 @@ NUBENETES_CATEGORIES = [
     'aws-security', 'aws-serverless', 'aws-spain', 'aws-storage', 'aws-tools-scripts', 
     'aws-training', 'aws', 'azure', 'caching', 'chaos-engineering', 'chatgpt', 'cheatsheets', 
     'chef', 'cicd-kubernetes-plugins', 'cicd', 'cloud-arch-diagrams', 'cloud-asset-inventory', 
-    'cloudflare', 'container-managers', 'crossplane', 'crunchydata', 'customer', 'databases', 
+    'cloudflare', 'container-managers', 'crossplane', 'crunchydata', 'customer', 'databases', 'databricks', 
     'demos', 'devel-sites', 'developerportals', 'devops-tools', 'devops', 'devsecops', 
     'digital-money', 'digitalocean', 'docker', 'dom', 'dotnet', 'edge-computing', 'elearning', 
     'embedded-servlet-containers', 'enterprise-ai-platforms', 'eu-cloud-benelux',
@@ -69,7 +69,7 @@ NUBENETES_CATEGORIES = [
     'kubernetes-networking', 'kubernetes-newsletters', 'kubernetes-on-premise', 
     'kubernetes-operators-controllers', 'kubernetes-releases', 'kubernetes-security', 
     'kubernetes-storage', 'kubernetes-tools', 'kubernetes-troubleshooting', 
-    'kubernetes-tutorials', 'kubernetes', 'kustomize', 'linux-dev-env', 'linux', 
+    'kubernetes-tutorials', 'kubernetes', 'kustomize', 'lakehouse-data-platforms', 'linux-dev-env', 'linux', 
     'liquibase', 'lowcode-nocode', 'managed-kubernetes-in-public-cloud', 'matrix-table', 
     'maven-gradle', 'message-queue', 'mkdocs', 'mlops', 'monitoring',
     'neoclouds', 'neoclouds-apac', 'neoclouds-architecture-stack', 'neoclouds-europe',
@@ -80,7 +80,7 @@ NUBENETES_CATEGORIES = [
     'postman', 'private-cloud-solutions', 'project-management-methodology', 
     'project-management-tools', 'prometheus', 'public-cloud-solutions', 'pulumi', 'python', 
     'qa', 'rancher', 'react', 'recruitment', 'registries', 'remote-tech-jobs', 'scaffolding', 
-    'scaleway', 'securityascode', 'serverless', 'servicemesh', 'sonarqube', 'sre', 'stackstorm', 
+    'scaleway', 'securityascode', 'serverless', 'servicemesh', 'snowflake', 'sonarqube', 'sre', 'stackstorm', 
     'swagger-code-generator-for-rest-apis', 'tekton', 'terraform', 'test-automation-frameworks', 
     'testops', 'uncategorized', 'visual-studio', 'vmware-exit-virtualization', 'web-servers', 'web3', 'workfromhome', 'xamarin', 'yaml'
 ]

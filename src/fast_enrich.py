@@ -27,7 +27,7 @@ DIMENSIONS = {
     ],
     "Networking & Service Mesh": ["networking", "kubernetes-networking", "servicemesh", "istio", "caching", "web-servers", "cloudflare"],
     "The Container Stack": ["docker", "container-managers", "serverless", "kubernetes-autoscaling", "kubernetes-operators-controllers", "kubernetes-storage", "kubernetes-monitoring", "kubernetes-troubleshooting", "kubernetes-backup-migrations", "kubernetes-on-premise", "vmware-exit-virtualization", "kubernetes-bigdata", "kubernetes-client-libraries", "kubernetes-releases", "kubernetes-based-devel", "kubernetes-alternatives", "kubectl-commands", "rancher", "openshift", "ocp5", "ocp4", "ocp3", "noops"],
-    "Data & Advanced Analytics": ["databases", "nosql", "newsql", "message-queue", "crunchydata", "yaml", "bigdata"],
+    "Data & Advanced Analytics": ["lakehouse-data-platforms", "databricks", "snowflake", "databases", "nosql", "newsql", "message-queue", "crunchydata", "yaml", "bigdata"],
     "Engineering Pipeline": ["cicd", "gitops", "argo", "flux", "tekton", "jenkins", "jenkins-alternatives", "openshift-pipelines", "sonarqube", "registries", "keptn", "stackstorm", "cicd-kubernetes-plugins"],
     "Developer Ecosystem": ["visual-studio", "javascript", "golang", "python", "java_frameworks", "java_app_servers", "java-and-java-performance-optimization", "dotnet", "angular", "react", "web3", "api", "swagger-code-generator-for-rest-apis", "postman", "lowcode-nocode", "devel-sites", "dom", "linux-dev-env", "ChromeDevTools", "xamarin", "jvm-parameters-matrix-table", "maven-gradle", "embedded-servlet-containers"],
     "Career & Industry": ["recruitment", "hr", "finops", "freelancing", "remote-tech-jobs", "workfromhome", "interview-questions", "elearning", "digital-money", "appointment-scheduling", "newsfeeds"]
@@ -71,6 +71,9 @@ DISPLAY_NAMES = {
     "cicd-kubernetes-plugins": "CI/CD Kubernetes Plugins",
     "cloud-arch-diagrams": "Cloud Architecture Diagrams",
     "crunchydata": "Crunchy Data",
+    "databricks": "Databricks & Lakehouse Platform",
+    "lakehouse-data-platforms": "Cloud Data Platforms & Open Lakehouse",
+    "snowflake": "Snowflake AI Data Cloud",
     "devel-sites": "Developer Sites",
     "developerportals": "Developer Portals",
     "devops": "DevOps",

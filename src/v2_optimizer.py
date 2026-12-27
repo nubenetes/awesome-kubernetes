@@ -251,7 +251,7 @@ class V2VisionEngine:
             ],
             "Networking & Service Mesh": ["networking", "kubernetes-networking", "servicemesh", "istio", "caching", "web-servers", "cloudflare"],
             "The Container Stack": ["docker", "container-managers", "serverless", "kubernetes-autoscaling", "kubernetes-operators-controllers", "kubernetes-storage", "kubernetes-monitoring", "kubernetes-troubleshooting", "kubernetes-backup-migrations", "kubernetes-on-premise", "vmware-exit-virtualization", "kubernetes-bigdata", "kubernetes-client-libraries", "kubernetes-releases", "kubernetes-based-devel", "kubernetes-alternatives", "kubectl-commands", "rancher", "openshift", "ocp5", "ocp4", "ocp3", "noops"],
-            "Data & Advanced Analytics": ["databases", "nosql", "message-queue", "crunchydata", "yaml", "bigdata"],
+            "Data & Advanced Analytics": ["lakehouse-data-platforms", "databricks", "snowflake", "databases", "nosql", "message-queue", "crunchydata", "yaml", "bigdata"],
             "Engineering Pipeline": ["cicd", "gitops", "argo", "flux", "tekton", "jenkins", "jenkins-alternatives", "openshift-pipelines", "sonarqube", "registries", "keptn", "cicd-kubernetes-plugins"],
             "Developer Ecosystem": ["visual-studio", "javascript", "golang", "python", "java_frameworks", "java_app_servers", "java-and-java-performance-optimization", "dotnet", "angular", "web3", "api", "swagger-code-generator-for-rest-apis", "postman", "lowcode-nocode", "devel-sites", "linux-dev-env", "ChromeDevTools", "maven-gradle", "embedded-servlet-containers"],
             "Career & Industry": ["recruitment", "hr", "finops", "freelancing", "remote-tech-jobs", "workfromhome", "interview-questions", "elearning", "appointment-scheduling", "newsfeeds"]
@@ -374,6 +374,9 @@ class V2VisionEngine:
             ],
             "mlops": [
                 ("enterprise-ai-platforms", "Enterprise AI Platforms"),
+                ("lakehouse-data-platforms", "Cloud Data Platforms & Open Lakehouse"),
+                ("databricks", "Databricks & Lakehouse Platform"),
+                ("snowflake", "Snowflake AI Data Cloud"),
                 ("ai-rag-okf", "RAG, OKF & Knowledge"),
                 ("ai", "Core AI & LLMs"),
                 ("ai-agents-mcp", "AI Agents & MCP"),
@@ -385,6 +388,9 @@ class V2VisionEngine:
             ],
             "ai-agents-mcp": [
                 ("agentic-ai-stack", "Open-Source Agentic AI Stack"),
+                ("lakehouse-data-platforms", "Cloud Data Platforms & Open Lakehouse"),
+                ("databricks", "Databricks & Lakehouse Platform"),
+                ("snowflake", "Snowflake AI Data Cloud"),
                 ("enterprise-ai-platforms", "Enterprise AI Platforms"),
                 ("ai-rag-okf", "RAG, OKF & Knowledge"),
                 ("ai", "Core AI & LLMs"),
@@ -408,6 +414,39 @@ class V2VisionEngine:
                 ("mlops", "MLOps & GPU Scheduling"),
                 ("elearning", "AI Courses & E-Learning"),
                 ("databases", "Databases"),
+                ("lakehouse-data-platforms", "Cloud Data Platforms & Open Lakehouse"),
+            ],
+            "lakehouse-data-platforms": [
+                ("databricks", "Databricks & Lakehouse Platform"),
+                ("snowflake", "Snowflake AI Data Cloud"),
+                ("kubernetes-bigdata", "Kubernetes Big Data"),
+                ("databases", "Databases & CDC"),
+                ("message-queue", "Message Queue & Kafka"),
+                ("ai-agents-mcp", "AI Agents & MCP"),
+                ("ai-rag-okf", "AI RAG & OKF"),
+                ("mlops", "MLOps & MLflow"),
+                ("terraform", "Terraform / OpenTofu"),
+                ("finops", "Cloud FinOps"),
+                ("eu-sovereign-cloud", "EU Sovereign Cloud"),
+            ],
+            "databricks": [
+                ("lakehouse-data-platforms", "Cloud Data Platforms & Open Lakehouse"),
+                ("snowflake", "Snowflake AI Data Cloud"),
+                ("azure", "Microsoft Azure"),
+                ("aws", "AWS"),
+                ("terraform", "Terraform / OpenTofu"),
+                ("mlops", "MLOps & MLflow"),
+                ("ai-agents-mcp", "AI Agents & MCP"),
+                ("finops", "Cloud FinOps"),
+            ],
+            "snowflake": [
+                ("lakehouse-data-platforms", "Cloud Data Platforms & Open Lakehouse"),
+                ("databricks", "Databricks & Lakehouse Platform"),
+                ("databases", "Databases & Liquibase/CDC"),
+                ("terraform", "Terraform / OpenTofu"),
+                ("ai-agents-mcp", "AI Agents & MCP"),
+                ("finops", "Cloud FinOps"),
+                ("kubernetes-bigdata", "Kubernetes Big Data"),
             ],
             "openshift": [
                 ("ocp5", "OCP 5 (Latest)"),
@@ -1817,6 +1856,12 @@ class V2VisionEngine:
                             hierarchy = [item.get("v1_section") or "General Reference"]
                         else:
                             hierarchy = [leaf_h]
+                elif orig_file in ("lakehouse-data-platforms.md", "databricks.md", "snowflake.md"):
+                    leaf_h = str(hierarchy[-1]).strip() if hierarchy else ""
+                    if not re.match(r"^[1-4]\.\s+", leaf_h):
+                        hierarchy = [item.get("v1_section") or "1. Core Reference"]
+                    else:
+                        hierarchy = [leaf_h]
                 # Repair bogus fast_enrich fallback hierarchy when page is not kubernetes-tools.md
                 elif (
                     orig_file != "kubernetes-tools.md"
@@ -2712,7 +2757,7 @@ class V2VisionEngine:
             "3. **[AI Engineering, Agentic Architectures and RAG](#ai-engineering-agentic-architectures-and-rag)** (`{{BP_TRACK_3}}` blueprints) — Bridge 48 foundational AI concepts into production systems: 9-layer agentic design, Zero-Trust request paths, **`Agent = Model + Harness` (`Microsoft Agent Framework`, Foundry Hosted Agents GA &amp; AKS)**, **Microsoft Foundry Prompt vs. Hosted Agents (`Configure` vs. `Containers/AKS`, `Entra Agent ID` &amp; `Logic Apps` boundary)**, **Shared Business Context (`Azure Databricks Unity Ontology &amp; Metric Views`, `Fabric IQ`, `MCP` &amp; `Purview`)**, permission-aware RAG (`Foundry IQ`), **AWS Production RAG (`62% → 88%` hybrid retrieval evals, inline Bedrock Guardrails, doc ACLs &amp; immutable S3 audit logs)**, Google Cloud and Microsoft Foundry stacks, Kubeflow MCP v0.2, self-hosted K8s GPU inference (`vLLM`/`KServe`/`DRA`/`Kueue`), **NVIDIA Garak (`190+` LLM red-teaming probes for jailbreaks, prompt injection &amp; data leakage)**, **European Enterprise AI Data Sovereignty (`Licensing Tiers`, `SAP Joule`, `Traffic-Light Classification`, `CLOUD Act` &amp; `8 EU Country Compliance Frameworks`)**, and LLM Gateways.\n"
             "4. **[Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`{{BP_TRACK_4}}` blueprints) — Build repeatable Internal Developer Platforms without Click-Ops: the live-validated GKE reference platform ([`jenkins-2026`](https://github.com/nubenetes/jenkins-2026)), `Terraform/OpenTofu` vs. `Crossplane`/`Kro`, **AI-Authored IaC Comprehension &amp; Critique (`Bicep`, `Terraform`/`OpenTofu`, `Pulumi`/`CDK`, `Crossplane` &amp; `CloudFormation`)**, **Terraform/OpenTofu State Disaster Recovery (`terrafound` vs. `Terraformer`/`aztfexport`)**, `AVM` + AI-generated IaC governance + private Managed DevOps Pools, multi-region Azure `Simulated Stacks` (`terraform-azure-devops` `v1.8.14` + `v2.5.0-agentic` CAF/WAF Dec 2026 & Day-0-to-Decommission SRE blueprint), **GitHub Copilot App + Azure DevOps Repos (`Agent Merge`, signed-in user attribution &amp; ADO branch policy guardrails)**, Ansible, Argo CD v3.6 multi-org `repo-creds`, GitOps Secrets (`ESO`/`Sealed Secrets`/`SOPS`/`CSI`), Progressive Delivery (`Argo Rollouts` vs. `Flux + Flagger`), **Multi-Agent Read-Only GitOps Operations** (`7` agents, zero prod writes), **Kubernetes Policy-as-Code (`CEL`/`Kyverno`/`Gatekeeper`)**, and **Cloud Native Software Supply Chain Security (`SLSA L3`, `Syft`, `Trivy`, `Cosign`)**.\n"
             "5. **[Observability and AIOps](#observability-and-aiops)** (`{{BP_TRACK_5}}` blueprints) — Own your telemetry economics and cut observability ingest bills by `40–70%`: 7-pillar stacks (`Grafana 13.3.2 OSS` and `Datadog + Bits AI`), VS Code Copilot Azure Observability Skills, **Microsoft Azure SRE Agent (`3` operating patterns, `5` extension points, `allow`/`ask`/`deny` tool policies, retained operational memory &amp; Bicep IaC)**, **AWS Ops Agent (`Agent Spaces`, Mitigation Plans with rollback, Critical Paths, PrivateLink, Remote MCP/A2A, FinOps Specialist &amp; `€0.00` idle billing)**, **Google Cloud Gemini Cloud Assist (`Investigations`, Proactive Alert/Cost Agents, Two-Mode Identity, VPC-SC &amp; MCP Agents-as-Tools)**, two-tier OpenTelemetry Collector pipelines (`Agent DaemonSet → Gateway` Tail Sampling &amp; `eBPF`), regulated multi-account **Amazon EKS AIOps (`Amazon Bedrock AgentCore`, `7` specialist agents, `44` read-only tools, Hub-and-Spoke `AWS STS` boundaries)**, **AKS + Istio Upgrade 503 Outage RCA** (`PDB drain deadlocks, revision skew &amp; stale sidecar xDS routing`), **Cloud Native Chaos Engineering (`LitmusChaos` vs. `Chaos Mesh` vs. `AWS FIS` &amp; `Azure Chaos Studio`)**, and **Azure Availability Zone Down Drills (`Infrastructure Resiliency Manager` — managed fault injection, failover/reprotect, reverse failback &amp; Usage Plan governance)**.\n"
-            "6. **[APIs, Messaging, Streaming and Enterprise Integration](#apis-messaging-streaming-and-enterprise-integration)** (`{{BP_TRACK_6}}` blueprints) — Engineer resilient data-in-motion and persistent backends: 8 software architecture patterns traced end-to-end, REST vs. Event-Driven &amp; Richardson HATEOAS, **`mTLS` Authentication With Azure Functions**, `Apache Kafka 4.x` vs. RabbitMQ/`Amazon SQS`/`Pulsar`/`NATS`/`Redis Streams` plus **Stateful `WebSocket`/`QUIC`/`MQTT` + In-Process Hash Tables &amp; `CSP` Coroutines**, TIBCO BWCE migration, Notification &amp; Service Bus Claim-Check patterns, CDC, and `CloudNativePG` vs. Managed Cloud DBaaS.\n"
+            "6. **[APIs, Messaging, Streaming and Enterprise Integration](#apis-messaging-streaming-and-enterprise-integration)** (`{{BP_TRACK_6}}` blueprints) — Engineer resilient data-in-motion and persistent backends: 8 software architecture patterns traced end-to-end, REST vs. Event-Driven &amp; Richardson HATEOAS, **`mTLS` Authentication With Azure Functions**, `Apache Kafka 4.x` vs. RabbitMQ/`Amazon SQS`/`Pulsar`/`NATS`/`Redis Streams` plus **Stateful `WebSocket`/`QUIC`/`MQTT` + In-Process Hash Tables &amp; `CSP` Coroutines**, TIBCO BWCE migration, Notification &amp; Service Bus Claim-Check patterns, CDC, `CloudNativePG` vs. Managed Cloud DBaaS, and **Cloud Data Platforms &amp; Open Lakehouse (`Databricks`, `Snowflake`, `Iceberg`/`Delta`/`Polaris`, `Fabric`/`BigQuery`/`Redshift` &amp; K8s `ClickHouse`/`Trino`/`DuckDB`)**.\n"
             "7. **[AI-Era Delivery, Methodologies and Engineering Roles](#ai-era-delivery-methodologies-and-engineering-roles)** (`{{BP_TRACK_7}}` blueprints) — Adapt engineering operating models and careers for `2026–2027`: Post-Scrum / Kanban WIP / `AWS AI-DLC` / `AI Software Factories` + AI-PM 2027 capabilities, **Software Engineer vs. AI Engineer &amp; DevOps/SRE (AI Platform &amp; AgentOps)** (unfolded deep analysis: pay curve, evals, guardrails, stack and no-PhD reality), AI Engineer vs. ML Engineer, **The MLOps Engineer &amp; Production MLOps/LLMOps Platform (`6-Layer Stack`, `Serving Matrix`, `Role Boundaries` &amp; `12-Month KPIs`)**, **Forward Deployed Engineering (`FDE`) &amp; AI-Assisted Field Workflows (`azure-fde`, `MCP`, upstream productization)**, **Human-in-the-Loop PR Review With GitHub Copilot CLI (`Agents Review First, Humans Verify Last` &amp; Microsoft Learn `Foundations of Agentic AI in GitHub`)**, **Microsoft Engineering Productivity Ecosystem (`25+` Tools Across `8` SDLC Workflows, `Foundry`, `Azure SRE Agent` &amp; `Entra MCP Firewall`)**, **Beyond Culture Fit &amp; Anti-Echo-Chamber IT Hiring (`Culture Add`, `Dead Sea Effect`, `DORA Westrum` &amp; `Structured Work Samples`)**, and **Silent Engineering Attrition &amp; DevEx Retention (`Maker Flow`, `Autonomy`, `Anti-Micromanagement` &amp; `Zero Performance Punishment`)**.\n\n"
             "!!! tip \"Where to Start — 4 Recommended Role-Based Learning Paths\"\n"
             "    1. **Cloud Native &amp; Kubernetes Foundations (New to Platform or Full-Stack Refresher):** Start with the open **[DevOps Big Picture](#the-devops-big-picture-from-ls-to-kubectl)** → **[Docker + Kubernetes](#foundations-blueprint-docker-and-kubernetes-packaging-vs-orchestration)** → **[12 Core Primitives (v1.38)](#foundations-blueprint-breaking-down-kubernetes-v138-stable-the-12-core-primitives-and-modern-upgrades)** → **[Pod Lifecycle](#foundations-blueprint-the-complete-kubernetes-pod-lifecycle-manifest-to-termination)** → **[HPA / VPA / Cluster Autoscaler](#kubernetes-autoscaling-blueprint-hpa-vs-vpa-vs-cluster-autoscaler)** → **[Kubernetes Security in 9 Layers](#kubernetes-security-in-9-layers-defense-in-depth-architecture)**.\n"
@@ -2724,7 +2769,7 @@ class V2VisionEngine:
             "<div class=\"devops-stack-showcase\" markdown=\"1\">\n"
             "  <div class=\"devops-stack-guide\" markdown=\"1\">\n\n"
             "<details class=\"devops-stack-details\" markdown=\"1\">\n"
-                        "<summary class=\"devops-stack-summary\">🧭 Expand Quick Decision Matrix: Which Blueprint Solves Your Architecture Problem? (29 Real Scenarios)</summary>\n\n"
+                        "<summary class=\"devops-stack-summary\">🧭 Expand Quick Decision Matrix: Which Blueprint Solves Your Architecture Problem? (30 Real Scenarios)</summary>\n\n"
             "| Engineering Problem or Question | Start With These Blueprints | Core Architectural Takeaway |\n"
             "| :--- | :--- | :--- |\n"
             "| **Pod failures, OOMKills, or `Pending` loops** | **[Pod Lifecycle](#foundations-blueprint-the-complete-kubernetes-pod-lifecycle-manifest-to-termination)** · **[HPA/VPA/CA](#kubernetes-autoscaling-blueprint-hpa-vs-vpa-vs-cluster-autoscaler)** · **[KEDA 0→N](#event-driven-and-scale-to-zero-autoscaling-keda-vs-hpa-vs-vpa-vs-knative)** · **[Karpenter](#node-autoscaling-blueprint-how-karpenter-scales-kubernetes-nodes-6-step-lifecycle)** · **[Bedrock AgentCore EKS AIOps](#aiops-blueprint-regulated-amazon-eks-troubleshooting-with-amazon-bedrock-agentcore)** · **[Azure SRE Agent AIOps](#aiops-blueprint-microsoft-azure-sre-agent-for-autonomous-incident-triage-and-governed-cloud-operations)** · **[AWS Ops Agent AIOps](#aiops-blueprint-aws-ops-agent-for-autonomous-incident-response-and-governed-cloud-operations)** · **[GCP Gemini Cloud Assist](#aiops-blueprint-google-cloud-gemini-cloud-assist-for-multi-agent-investigations-and-proactive-operations)** · **[AKS + Istio 503 RCA](#incident-rca-blueprint-aks-and-istio-upgrade-503-outage-pdb-drain-deadlocks-and-stale-sidecar-routing)** | Pair HPA/KEDA (replicas) + Karpenter (nodes), isolate VPA off HPA CPU metrics, decode `Pending`/`CrashLoopBackOff` cascades, or cut multi-tool triage with governed Read/Review AgentCore, Azure SRE Agent, AWS Ops Agent &amp; Gemini Cloud Assist threads. |\n"
@@ -2755,7 +2800,8 @@ class V2VisionEngine:
             "| **Designing an MLOps Engineer role &amp; production ML/LLMOps platform** | **[The MLOps Engineer &amp; Platform Architecture](#role-and-architecture-blueprint-the-mlops-engineer-and-production-mlops-and-llmops-platform)** · **[AI Engineer vs. ML Engineer](#career-and-architecture-blueprint-ai-engineer-vs-ml-engineer)** · **[Kubeflow MCP v0.2](#agentic-mlops-blueprint-kubeflow-mcp-server-v02)** | Build a **6-layer IaC platform** (`MLflow`/Registry, Feature Store, CI/CD/CT, Managed/ACA/AKS serving, LLMOps eval gates, drift &amp; FinOps), keep crisp boundaries vs. Data Science/Data Eng/AI Apps, and track **5 12-month maturity KPIs**. |\n"
             "| **Mapping 25+ Microsoft &amp; GitHub AI dev tools across the SDLC** | **[Microsoft Engineering Productivity (8 Workflows)](#ai-era-delivery-blueprint-microsoft-engineering-productivity-ecosystem-across-8-sdlc-workflows-and-mcp-governance)** · **[Copilot CLI PR Review](#human-in-the-loop-pr-review-with-github-copilot-cli-agents-review-first-humans-verify-last)** · **[Foundry Prompt vs. Hosted Agents](#microsoft-foundry-agents-compared-prompt-agents-configure-vs-hosted-agents-code-entra-agent-id-aks-and-logic-apps)** | Group `25+` tools into **8 workflows** (`Copilot`, `Coding Agents`, `IDEs`, `Code Security`, `Foundry`, `DevOps`, `Operations`, `Platform/MCP`) and match code speed 1:1 with `Autofix`, `Secret Protection`, `Foundry Evals`, and `Entra MCP Firewall`. |\n"
             "| **Designing a lean, gold-standard production AWS EKS architecture (2026–2027)** | **[Gold-Standard AWS EKS Auto Mode (Dual Diagrams)](#aws-production-blueprint-gold-standard-eks-auto-mode-architecture-karpenter-keda-argo-cd-lgtm-and-2027-roadmap)** · **[How Karpenter Scales Nodes](#node-autoscaling-blueprint-how-karpenter-scales-kubernetes-nodes-6-step-lifecycle)** · **[KEDA 0→N Scaling](#event-driven-and-scale-to-zero-autoscaling-keda-vs-hpa-vs-vpa-vs-knative)** | Pair **EKS Auto Mode** (`Karpenter` Spot+Graviton4, `Gateway API`, `Pod Identity`, Bottlerocket) with **KEDA** RPS/latency scaling, **Argo CD v3.6**, **Kyverno**, **RDS Proxy**, and **self-managed LGTM + Alloy + S3 VPC Endpoints** (`€0.00` NAT tax). |\n"
-            "| **Migrating Active Directory (AD DS) to Microsoft Entra ID &amp; Hybrid Identity** | **[Active Directory vs. Microsoft Entra ID](#hybrid-and-cloud-identity-blueprint-active-directory-vs-microsoft-entra-id-concept-mapping-phased-migration-and-zero-trust-controls)** · **[Azure Defense-in-Depth](#azure-defense-in-depth-security-checklist-app-gateway-waf-app-service-private-aks-and-private-data-tier)** · **[Zero-Trust PKI (`cert-manager`/`SPIFFE`)](#zero-trust-workload-identity-and-pki-cert-manager-trust-manager-and-spiffe-spire)** | Map **9 AD DS → Entra ID** primitives (`AU/RMAU`, `Intune + CA`, `OAuth/OIDC`, `Graph API`, `Cloud Auth`), run the **4-phase cutover** (Break-Glass FIDO2 → retire AD FS → Autopilot Entra Join → Group SoA), and avoid Hybrid Join defaults or `1:1` GPO lift-and-shift. |\n\n"
+            "| **Migrating Active Directory (AD DS) to Microsoft Entra ID &amp; Hybrid Identity** | **[Active Directory vs. Microsoft Entra ID](#hybrid-and-cloud-identity-blueprint-active-directory-vs-microsoft-entra-id-concept-mapping-phased-migration-and-zero-trust-controls)** · **[Azure Defense-in-Depth](#azure-defense-in-depth-security-checklist-app-gateway-waf-app-service-private-aks-and-private-data-tier)** · **[Zero-Trust PKI (`cert-manager`/`SPIFFE`)](#zero-trust-workload-identity-and-pki-cert-manager-trust-manager-and-spiffe-spire)** | Map **9 AD DS → Entra ID** primitives (`AU/RMAU`, `Intune + CA`, `OAuth/OIDC`, `Graph API`, `Cloud Auth`), run the **4-phase cutover** (Break-Glass FIDO2 → retire AD FS → Autopilot Entra Join → Group SoA), and avoid Hybrid Join defaults or `1:1` GPO lift-and-shift. |\n"
+            "| **Choosing and operating Databricks vs. Snowflake vs. Open Lakehouse (IaC, K8s, On-Prem &amp; MCP)** | **[Open Lakehouse Ecosystem](#cloud-data-platforms-and-open-lakehouse-ecosystem-for-devops-sre-kubernetes-and-ai-architects)** · **[Databricks Reference Architecture](#databricks-enterprise-reference-architecture-control-vs-compute-planes-unity-catalog-terraform-dabs-and-mosaic-ai)** · **[Snowflake AI Data Cloud](#snowflake-ai-data-cloud-reference-architecture-3-layer-warehouses-iceberg-spcs-managed-kubernetes-and-cortex-ai)** | Standardize on **Apache Iceberg / Delta UniForm**, split IaC into Terraform + DABs/`snow` CLI/`dbt`, pair **Databricks Jobs Compute** or **Snowflake `AUTO_SUSPEND=60` + Resource Monitors**, and run **Iceberg + Polaris + Trino/ClickHouse** for sovereign on-prem K8s. |\n\n"
             "</details>\n\n"
             "  </div>\n"
             "</div>\n\n"
@@ -4949,6 +4995,72 @@ class V2VisionEngine:
             "2. **Managed Cloud DBaaS &amp; Hybrid Rule**: Keep Tier-0 ledgers on RDS/Cloud SQL/Azure Flexible behind Private Endpoints when SLA offload beats portability, while consolidating dev, RAG (`pgvector`), and internal app DBs on **[CloudNativePG](https://cloudnative-pg.io/documentation/current/)**.\n"
             "3. **Production Pitfall to Avoid**: Never skip quarterly WAL/PITR restore drills or pair CloudNativePG with `PodDisruptionBudget`-unaware node drains—verify both failover timing and `LocalPV` backup object locks before production cutover.\n\n"
             "👉 [**Explore the full CloudNativePG vs. Managed DBaaS matrix in Databases →**](databases.md#architectural-blueprint-databases-on-kubernetes-cloudnativepg-vs-managed-cloud-dbaas)\n\n"
+            "</details>\n\n"
+            "  </div>\n"
+            "</div>\n\n"
+            "### Cloud Data Platforms and Open Lakehouse Ecosystem: For DevOps, SRE, Kubernetes and AI Architects\n\n"
+            "!!! info \"From OLTP Postgres and CDC to Open Table Formats, Managed SaaS Lakehouses and Sovereign Kubernetes OLAP\"\n"
+            "    Modern data platforms (**[Databricks](databricks.md)**, **[Snowflake](snowflake.md)**, **[Microsoft Fabric](https://learn.microsoft.com/en-us/fabric/fundamentals/microsoft-fabric-overview)**, **[BigQuery](https://docs.cloud.google.com/bigquery/docs/introduction)**, **[Redshift/S3 Tables](https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-tables.html)**) often sit at **#1 or #2 on the cloud bill**, depend on Platform-owned **Terraform, PrivateLink, CMK &amp; SCIM**, and power **governed MCP semantic layers** for AI agents. "
+            "Expand below or read the DevOps/SRE analogy bridge, 8-platform matrix, and air-gapped K8s stack in [Cloud Data Platforms and Open Lakehouse](lakehouse-data-platforms.md#architectural-blueprint-cloud-data-platforms-and-open-lakehouse-for-devops-sre-kubernetes-and-ai-architects).\n\n"
+            "<div class=\"devops-stack-showcase\" markdown=\"1\">\n"
+            "  <div class=\"devops-stack-toolbar\" markdown=\"1\">\n\n"
+            "<span class=\"devops-stack-badge\">Open Lakehouse · Iceberg &amp; Delta UniForm · Unity &amp; Polaris · Databricks · Snowflake · Fabric · BigQuery · ClickHouse &amp; Trino</span>\n\n"
+            "[🏛️ Open Full-Page Diagram ↗](images/nubenetes_cloud_data_lakehouse_platforms_ecosystem.svg){: .devops-stack-fullscreen target=\"_blank\" rel=\"noopener noreferrer\" }\n\n"
+            "  </div>\n"
+            "  <div class=\"devops-stack-guide\" markdown=\"1\">\n\n"
+            "<details class=\"devops-stack-details\" markdown=\"1\">\n"
+            "<summary class=\"devops-stack-summary\">🏛️ Expand Cloud Data Platforms &amp; Open Lakehouse Ecosystem Blueprint (8 Platforms + Sovereign K8s)</summary>\n\n"
+            "<div class=\"devops-stack-visual\" markdown=\"1\">\n\n"
+            "[![Cloud Data Platforms and Open Lakehouse Ecosystem Architecture by Nubenetes](images/nubenetes_cloud_data_lakehouse_platforms_ecosystem.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_cloud_data_lakehouse_platforms_ecosystem.svg){: .devops-stack-link target=\"_blank\" rel=\"noopener noreferrer\" title=\"Click to open full-page diagram: Cloud Data Platforms and Open Lakehouse\" }\n\n"
+            "</div>\n\n"
+            "1. **DevOps Mental Model (`OLTP → Iceberg/Delta → Catalog → Stateless Compute`)**: Object storage replaces proprietary disk silos, **Apache Iceberg / Delta UniForm** brings ACID + Time Travel to Parquet, **Unity Catalog / Apache Polaris** acts as `etcd`/RBAC, and ephemeral compute suspends to `€0.00`.\n"
+            "2. **Cloud SaaS vs. On-Premises Sovereign K8s**: Databricks and Snowflake control planes are public-cloud SaaS only; for air-gapped/EU sovereign clusters, run **MinIO/Ceph S3 + Iceberg + Apache Polaris + Trino / ClickHouse Operator / Kubeflow Spark Operator + dbt + Dagster** on Kubernetes.\n"
+            "3. **Production Pitfall &amp; IaC Rule**: Lock compute + storage in the same region via VPC/PrivateLink endpoints (avoid cross-region egress), manage infrastructure via Terraform/OpenTofu, and standardize on open Iceberg/UniForm tables to prevent vendor lock-in.\n\n"
+            "👉 [**Explore the full 8-platform comparison matrix in Cloud Data Platforms and Open Lakehouse →**](lakehouse-data-platforms.md#architectural-blueprint-cloud-data-platforms-and-open-lakehouse-for-devops-sre-kubernetes-and-ai-architects)\n\n"
+            "</details>\n\n"
+            "  </div>\n"
+            "</div>\n\n"
+            "### Databricks Enterprise Reference Architecture: Control vs. Compute Planes, Unity Catalog, Terraform, DABs and Mosaic AI\n\n"
+            "!!! info \"Split-Plane Lakehouse: Your Parquet, Delta and Iceberg Data Stays Inside Your Cloud Subscription\"\n"
+            "    **[Databricks](https://docs.databricks.com/aws/en/)** runs its managed Control Plane (`UI`, `Unity Catalog`, `Lakeflow`, `AI Gateway`) while keeping your raw storage and optional **Classic Compute** inside your AWS VPC, Azure VNet (**first-party [Azure Databricks](https://learn.microsoft.com/en-us/azure/databricks/introduction/)**), or GCP VPC — plus instant-start **Serverless SQL &amp; Jobs**. "
+            "Expand below or inspect the 2-stage Terraform + `databricks.yml` Asset Bundles snippets in [Databricks and Lakehouse Platform](databricks.md#architectural-blueprint-databricks-enterprise-reference-architecture-control-vs-compute-planes-unity-catalog-terraform-dabs-and-mosaic-ai).\n\n"
+            "<div class=\"devops-stack-showcase\" markdown=\"1\">\n"
+            "  <div class=\"devops-stack-toolbar\" markdown=\"1\">\n\n"
+            "<span class=\"devops-stack-badge\">Databricks · Unity Catalog · Delta UniForm · 2-Stage Terraform · DABs · AKS/EKS OIDC · Mosaic AI &amp; MLflow 3</span>\n\n"
+            "[🧱 Open Full-Page Diagram ↗](images/nubenetes_databricks_lakehouse_architecture_iac_ai.svg){: .devops-stack-fullscreen target=\"_blank\" rel=\"noopener noreferrer\" }\n\n"
+            "  </div>\n"
+            "  <div class=\"devops-stack-guide\" markdown=\"1\">\n\n"
+            "<details class=\"devops-stack-details\" markdown=\"1\">\n"
+            "<summary class=\"devops-stack-summary\">🧱 Expand Databricks Enterprise Reference Architecture Blueprint (Planes, IaC, K8s OIDC &amp; DBU FinOps)</summary>\n\n"
+            "<div class=\"devops-stack-visual\" markdown=\"1\">\n\n"
+            "[![Databricks Enterprise Reference Architecture — Control vs Compute Planes, Unity Catalog, Terraform DABs and Mosaic AI by Nubenetes](images/nubenetes_databricks_lakehouse_architecture_iac_ai.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_databricks_lakehouse_architecture_iac_ai.svg){: .devops-stack-link target=\"_blank\" rel=\"noopener noreferrer\" title=\"Click to open full-page diagram: Databricks Enterprise Reference Architecture\" }\n\n"
+            "</div>\n\n"
+            "1. **Split-Plane + Unity Catalog (`catalog.schema.table`)**: Keep `No Public IPs` + PrivateLink + CMK in your VPC/VNet, replace legacy `hive_metastore` with **Unity Catalog** (`ABAC`, lineage, Unity Ontology MCP), and turn on **Delta UniForm** for zero-copy Iceberg reads.\n"
+            "2. **2-Stage Terraform + DABs + K8s OIDC**: Separate Stage-1 cloud VPC/Workspace TF from Stage-2 Unity Catalog grants; promote Jobs/DLT/Serving via **Databricks Asset Bundles (`databricks.yml`)** and call SQL/AI endpoints from AKS/EKS via OIDC Workload Identity.\n"
+            "3. **DBU FinOps Pitfall (`2–3×` Penalty)**: Never run scheduled prod ETL on All-Purpose interactive clusters — enforce ephemeral **Jobs Compute / Serverless Jobs** (`50–65%` cheaper DBUs), `Liquid Clustering`, and `<= 30 min` auto-terminate policies.\n\n"
+            "👉 [**Explore the full Databricks architecture, Terraform &amp; DABs manifests →**](databricks.md#architectural-blueprint-databricks-enterprise-reference-architecture-control-vs-compute-planes-unity-catalog-terraform-dabs-and-mosaic-ai)\n\n"
+            "</details>\n\n"
+            "  </div>\n"
+            "</div>\n\n"
+            "### Snowflake AI Data Cloud Reference Architecture: 3-Layer Warehouses, Iceberg, SPCS Managed Kubernetes and Cortex AI\n\n"
+            "!!! info \"Pure SaaS 3-Layer Simplicity With Open Apache Iceberg, Managed Kubernetes (SPCS) and Governed Cortex AI MCP\"\n"
+            "    **[Snowflake](https://docs.snowflake.com/en/user-guide/intro-key-concepts)** decouples centralized storage (native micro-partitions or open **[Apache Iceberg](https://docs.snowflake.com/en/user-guide/tables-iceberg)** + **[Apache Polaris](https://polaris.apache.org/)**) from elastic T-shirt **Virtual Warehouses** (`XS–6XL`) and **Cloud Services / Horizon Catalog** — and adds **[Snowpark Container Services (`SPCS`)](https://docs.snowflake.com/en/developer-guide/snowpark-container-services/overview)** to run OCI Docker &amp; GPU workloads inside Snowflake with zero data egress. "
+            "Expand below or inspect the Terraform Resource Monitor + SPCS YAML snippets in [Snowflake AI Data Cloud](snowflake.md#architectural-blueprint-snowflake-enterprise-reference-architecture-shared-data-warehouses-iceberg-snowpark-container-services-terraform-and-cortex-ai).\n\n"
+            "<div class=\"devops-stack-showcase\" markdown=\"1\">\n"
+            "  <div class=\"devops-stack-toolbar\" markdown=\"1\">\n\n"
+            "<span class=\"devops-stack-badge\">Snowflake · Virtual Warehouses · Iceberg &amp; Polaris · SPCS (Managed K8s) · Cortex AI &amp; MCP · Terraform &amp; snow CLI</span>\n\n"
+            "[❄️ Open Full-Page Diagram ↗](images/nubenetes_snowflake_architecture_spcs_iac_cortex.svg){: .devops-stack-fullscreen target=\"_blank\" rel=\"noopener noreferrer\" }\n\n"
+            "  </div>\n"
+            "  <div class=\"devops-stack-guide\" markdown=\"1\">\n\n"
+            "<details class=\"devops-stack-details\" markdown=\"1\">\n"
+            "<summary class=\"devops-stack-summary\">❄️ Expand Snowflake AI Data Cloud Blueprint (3-Layer, SPCS K8s, Cortex MCP &amp; Credit FinOps)</summary>\n\n"
+            "<div class=\"devops-stack-visual\" markdown=\"1\">\n\n"
+            "[![Snowflake AI Data Cloud Reference Architecture — 3-Layer Warehouses, Iceberg, SPCS Managed Kubernetes, Cortex AI and FinOps by Nubenetes](images/nubenetes_snowflake_architecture_spcs_iac_cortex.svg){: .devops-stack-image .devops-stack-image--agentic-9l }](images/nubenetes_snowflake_architecture_spcs_iac_cortex.svg){: .devops-stack-link target=\"_blank\" rel=\"noopener noreferrer\" title=\"Click to open full-page diagram: Snowflake AI Data Cloud Reference Architecture\" }\n\n"
+            "</div>\n\n"
+            "1. **3-Layer Decoupled SaaS + SPCS Managed K8s**: Isolate ETL, BI, Snowpark, and Cortex compute pools against a single data copy; push OCI images (`FastAPI`, `vLLM`, agents) to **SPCS Compute Pools** with default-deny egress directly beside governed tables.\n"
+            "2. **IaC &amp; Governed AI Agents**: Manage Warehouses, Resource Monitors, RBAC, and policies via **`snowflakedb/snowflake` Terraform** (OIDC/key-pair auth, zero `ACCOUNTADMIN` in CI), schemas via `dbt`/`SQLMesh`/`Schemachange`/`snow` CLI, and expose **`Snowflake-Labs/mcp`** to external agents.\n"
+            "3. **Credit FinOps Pitfalls**: Every wake-up bills a **60-second minimum** (stop chatty BI polling!), enforce **`auto_suspend = 60` + Resource Monitor hard caps**, and declare high-churn staging schemas **`TRANSIENT`** to eliminate 7-day Fail-Safe bloat.\n\n"
+            "👉 [**Explore the full Snowflake architecture, Terraform &amp; SPCS manifests →**](snowflake.md#architectural-blueprint-snowflake-enterprise-reference-architecture-shared-data-warehouses-iceberg-snowpark-container-services-terraform-and-cortex-ai)\n\n"
             "</details>\n\n"
             "  </div>\n"
             "</div>\n\n"

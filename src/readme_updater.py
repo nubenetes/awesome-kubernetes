@@ -125,10 +125,11 @@ ECOSYSTEM_PILLARS = [
     {
         "name": "Data, Messaging and Storage",
         "categories": (
+            "lakehouse-data-platforms", "databricks", "snowflake",
             "message-queue", "databases", "crunchydata", "yaml", "nosql", "newsql", "bigdata",
         ),
         "prefixes": (),
-        "scope": "Relational databases, Crunchy Data PostgreSQL Operator, NoSQL, Kafka/NATS/RabbitMQ messaging, YAML",
+        "scope": "Cloud Data Platforms (Databricks, Snowflake, Open Lakehouse, Iceberg, ClickHouse, Trino), Relational databases, Crunchy Data, NoSQL, Kafka/NATS/RabbitMQ messaging, YAML",
     },
     {
         "name": "Networking and Service Mesh",

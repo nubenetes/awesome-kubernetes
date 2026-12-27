@@ -1,0 +1,252 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg99" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090E1A"/>
+      <stop offset="55%" stop-color="#111526"/>
+      <stop offset="100%" stop-color="#0A101E"/>
+    </linearGradient>
+    <linearGradient id="hdr99" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#221218"/>
+      <stop offset="55%" stop-color="#1A1D35"/>
+      <stop offset="100%" stop-color="#0F263A"/>
+    </linearGradient>
+    <radialGradient id="g99a" cx="15%" cy="18%" r="42%">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#090E1A" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arw99o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#F97316"/>
+    </marker>
+    <marker id="arw99b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arw99t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2DD4BF"/>
+    </marker>
+    <pattern id="grid99" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.8" fill="#334155" fill-opacity="0.28"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1600" height="1120" fill="url(#bg99)"/>
+  <rect width="1600" height="1120" fill="url(#grid99)"/>
+  <rect width="1600" height="1120" fill="url(#g99a)"/>
+
+  <!-- Header -->
+  <rect x="28" y="18" width="1544" height="88" rx="14" fill="url(#hdr99)" stroke="#47333C" stroke-width="1.5"/>
+  <rect x="28" y="18" width="8" height="88" rx="4" fill="#F97316"/>
+  <text x="54" y="57" fill="#F8FAFC" font-size="26" font-weight="800" letter-spacing="0.3">DATABRICKS ENTERPRISE REFERENCE ARCHITECTURE</text>
+  <text x="54" y="85" fill="#FED7AA" font-size="14" font-weight="500">Control vs. Compute Planes, Unity Catalog, Delta UniForm, 2-Stage Terraform &amp; DABs, Kubernetes OIDC &amp; Mosaic AI MCP (2026–2027)</text>
+  <rect x="1222" y="40" width="326" height="44" rx="22" fill="#0F172A" stroke="#F97316" stroke-width="1.4"/>
+  <circle cx="1246" cy="62" r="5" fill="#F97316"/>
+  <text x="1261" y="67" fill="#FFEDD5" font-size="12" font-weight="700" letter-spacing="0.7">NUBENETES · DATABRICKS HUB</text>
+
+  <!-- TOP BAND: CONTROL PLANE vs. SERVERLESS COMPUTE PLANE (y=124..346) -->
+  <!-- Databricks Managed Control Plane (x=28, w=950) -->
+  <rect x="28" y="124" width="950" height="222" rx="14" fill="#171219" stroke="#F97316" stroke-width="1.5"/>
+  <rect x="28" y="124" width="950" height="36" rx="14" fill="#7C2D12"/>
+  <rect x="28" y="148" width="950" height="12" fill="#7C2D12"/>
+  <text x="50" y="147" fill="#FFF7ED" font-size="12" font-weight="800" letter-spacing="0.9">DATABRICKS CONTROL PLANE (MANAGED BY DATABRICKS — AWS / AZURE 1ST-PARTY / GCP)</text>
+
+  <rect x="48" y="176" width="212" height="84" rx="8" fill="#1F161B" stroke="#FB923C" stroke-width="1.1"/>
+  <text x="154" y="201" fill="#FDBA74" font-size="12.5" font-weight="700" text-anchor="middle">Workspace &amp; Auth</text>
+  <text x="154" y="220" fill="#CBD5E1" font-size="10.6" text-anchor="middle">Web UI · REST API · SCIM</text>
+  <text x="154" y="237" fill="#94A3B8" font-size="10.2" text-anchor="middle">Entra ID / Okta SSO</text>
+  <text x="154" y="252" fill="#FED7AA" font-size="9.6" text-anchor="middle">Zero customer data stored here</text>
+
+  <rect x="274" y="176" width="222" height="84" rx="8" fill="#1F161B" stroke="#38BDF8" stroke-width="1.1"/>
+  <text x="385" y="201" fill="#7DD3FC" font-size="12.5" font-weight="700" text-anchor="middle">Unity Catalog (3-Level)</text>
+  <text x="385" y="220" fill="#E0F2FE" font-size="10.6" text-anchor="middle">catalog.schema.table</text>
+  <text x="385" y="237" fill="#94A3B8" font-size="10.2" text-anchor="middle">RBAC / ABAC · Lineage · Audits</text>
+  <text x="385" y="252" fill="#7DD3FC" font-size="9.6" text-anchor="middle">Unity Ontology &amp; Metric Views</text>
+
+  <rect x="510" y="176" width="218" height="84" rx="8" fill="#1F161B" stroke="#2DD4BF" stroke-width="1.1"/>
+  <text x="619" y="201" fill="#5EEAD4" font-size="12.5" font-weight="700" text-anchor="middle">Lakeflow &amp; Orchestration</text>
+  <text x="619" y="220" fill="#CBD5E1" font-size="10.6" text-anchor="middle">Jobs · DLT Pipelines · Connect</text>
+  <text x="619" y="237" fill="#94A3B8" font-size="10.2" text-anchor="middle">Cluster Policies &amp; Budgets</text>
+  <text x="619" y="252" fill="#99F6E4" font-size="9.6" text-anchor="middle">Declarative ETL expectations</text>
+
+  <rect x="742" y="176" width="216" height="84" rx="8" fill="#1F161B" stroke="#A78BFA" stroke-width="1.1"/>
+  <text x="850" y="201" fill="#DDD6FE" font-size="12.5" font-weight="700" text-anchor="middle">Mosaic AI &amp; MLflow 3</text>
+  <text x="850" y="220" fill="#CBD5E1" font-size="10.6" text-anchor="middle">Agent Framework · AI Gateway</text>
+  <text x="850" y="237" fill="#94A3B8" font-size="10.2" text-anchor="middle">Eval Harness · Model Registry</text>
+  <text x="850" y="252" fill="#C4B5FD" font-size="9.6" text-anchor="middle">Managed MCP Server Endpoints</text>
+
+  <!-- Control plane security bar -->
+  <rect x="48" y="274" width="910" height="54" rx="8" fill="#121826" stroke="#475569"/>
+  <text x="503" y="297" fill="#FDE68A" font-size="11.5" font-weight="700" text-anchor="middle">Secure Cluster Connectivity (SCC) + PrivateLink / Private Endpoint (Front-End &amp; Back-End)</text>
+  <text x="503" y="316" fill="#94A3B8" font-size="10.5" text-anchor="middle">Customer-Managed Keys (CMK) for managed services &amp; notebooks · IP Access Lists · Lakehouse Federation (Snowflake / Postgres / BigQuery)</text>
+
+  <!-- Serverless Compute Plane (x=1002, w=570) -->
+  <rect x="1002" y="124" width="570" height="222" rx="14" fill="#0B1928" stroke="#38BDF8" stroke-width="1.5"/>
+  <rect x="1002" y="124" width="570" height="36" rx="14" fill="#0C4A6E"/>
+  <rect x="1002" y="148" width="570" height="12" fill="#0C4A6E"/>
+  <text x="1287" y="147" fill="#F0F9FF" font-size="12" font-weight="800" text-anchor="middle" letter-spacing="0.9">SERVERLESS COMPUTE PLANE (ZERO VM OPS)</text>
+
+  <rect x="1022" y="176" width="256" height="68" rx="8" fill="#0E2238" stroke="#38BDF8"/>
+  <text x="1150" y="200" fill="#7DD3FC" font-size="12.2" font-weight="700" text-anchor="middle">Serverless SQL Warehouses</text>
+  <text x="1150" y="219" fill="#CBD5E1" font-size="10.5" text-anchor="middle">Photon C++ · Instant &lt; 10s start</text>
+  <text x="1150" y="234" fill="#94A3B8" font-size="9.8" text-anchor="middle">Auto-stop in 10 min · BI / Power BI</text>
+
+  <rect x="1294" y="176" width="258" height="68" rx="8" fill="#0E2238" stroke="#2DD4BF"/>
+  <text x="1423" y="200" fill="#5EEAD4" font-size="12.2" font-weight="700" text-anchor="middle">Serverless Jobs &amp; DLT</text>
+  <text x="1423" y="219" fill="#CBD5E1" font-size="10.5" text-anchor="middle">Managed autoscaling compute</text>
+  <text x="1423" y="234" fill="#94A3B8" font-size="9.8" text-anchor="middle">No VPC subnet exhaustion</text>
+
+  <rect x="1022" y="256" width="256" height="72" rx="8" fill="#1E1638" stroke="#A78BFA"/>
+  <text x="1150" y="280" fill="#DDD6FE" font-size="12.2" font-weight="700" text-anchor="middle">Model &amp; Agent Serving</text>
+  <text x="1150" y="299" fill="#CBD5E1" font-size="10.5" text-anchor="middle">Scale-to-zero REST &amp; GPU endpoints</text>
+  <text x="1150" y="316" fill="#94A3B8" font-size="9.8" text-anchor="middle">Rate limits, guardrails &amp; tracing</text>
+
+  <rect x="1294" y="256" width="258" height="72" rx="8" fill="#1E1638" stroke="#C084FC"/>
+  <text x="1423" y="280" fill="#E9D5FF" font-size="12.2" font-weight="700" text-anchor="middle">Vector Search &amp; Online Store</text>
+  <text x="1423" y="299" fill="#CBD5E1" font-size="10.5" text-anchor="middle">Auto-synced Delta table indexes</text>
+  <text x="1423" y="316" fill="#94A3B8" font-size="9.8" text-anchor="middle">Unity Catalog ACL inheritance</text>
+
+  <!-- Vertical Connectors -->
+  <line x1="400" y1="346" x2="400" y2="380" stroke="#F97316" stroke-width="2.5" marker-end="url(#arw99o)"/>
+  <text x="412" y="368" fill="#FDBA74" font-size="10.5" font-weight="700">HTTPS PrivateLink (SCC Relay)</text>
+  <line x1="1287" y1="346" x2="1287" y2="380" stroke="#38BDF8" stroke-width="2.5" marker-end="url(#arw99b)"/>
+  <text x="1299" y="368" fill="#7DD3FC" font-size="10.5" font-weight="700">NCC Private Endpoint to Customer Storage</text>
+
+  <!-- MIDDLE BAND: CUSTOMER CLOUD SUBSCRIPTION / VPC / VNET (y=386..732) -->
+  <rect x="28" y="386" width="1544" height="346" rx="14" fill="#0B1220" stroke="#2DD4BF" stroke-width="1.6"/>
+  <rect x="28" y="386" width="1544" height="36" rx="14" fill="#115E59"/>
+  <rect x="28" y="410" width="1544" height="12" fill="#115E59"/>
+  <text x="50" y="409" fill="#F0FDFA" font-size="12" font-weight="800" letter-spacing="0.9">CUSTOMER CLOUD SUBSCRIPTION / ACCOUNT (AWS VPC · AZURE VNET · GCP VPC) — YOU OWN THE DATA &amp; NETWORK</text>
+
+  <!-- Classic Compute Sub-box (x=48, w=478) -->
+  <rect x="48" y="440" width="478" height="272" rx="10" fill="#111C30" stroke="#F97316" stroke-width="1.2"/>
+  <text x="68" y="466" fill="#FDBA74" font-size="13" font-weight="800">Classic Compute Plane (Private Subnets)</text>
+  <text x="68" y="485" fill="#94A3B8" font-size="10.6">No Public IPs (NPIP) · Dedicated host/container subnets</text>
+
+  <rect x="68" y="502" width="212" height="86" rx="7" fill="#1A1419" stroke="#F97316"/>
+  <text x="174" y="526" fill="#FED7AA" font-size="12" font-weight="700" text-anchor="middle">Jobs Compute (Batch)</text>
+  <text x="174" y="545" fill="#CBD5E1" font-size="10.3" text-anchor="middle">Ephemeral Spot / Graviton</text>
+  <text x="174" y="562" fill="#5EEAD4" font-size="10.3" font-weight="700" text-anchor="middle">50–65% cheaper DBUs</text>
+  <text x="174" y="578" fill="#94A3B8" font-size="9.6" text-anchor="middle">Production ETL &amp; ML runs</text>
+
+  <rect x="294" y="502" width="212" height="86" rx="7" fill="#1A1419" stroke="#F59E0B"/>
+  <text x="400" y="526" fill="#FDE68A" font-size="12" font-weight="700" text-anchor="middle">All-Purpose (Interactive)</text>
+  <text x="400" y="545" fill="#CBD5E1" font-size="10.3" text-anchor="middle">Dev notebooks &amp; ad-hoc</text>
+  <text x="400" y="562" fill="#FCA5A5" font-size="10.3" font-weight="700" text-anchor="middle">2–3x higher DBU rate</text>
+  <text x="400" y="578" fill="#94A3B8" font-size="9.6" text-anchor="middle">Strict auto-terminate policy</text>
+
+  <rect x="68" y="602" width="438" height="92" rx="7" fill="#0E1E2E" stroke="#38BDF8"/>
+  <text x="84" y="626" fill="#7DD3FC" font-size="11.8" font-weight="700">Customer Networking &amp; Security Controls</text>
+  <text x="84" y="646" fill="#CBD5E1" font-size="10.6">• VPC/VNet Injection (size /22–/24 subnets for Spark bursts)</text>
+  <text x="84" y="664" fill="#CBD5E1" font-size="10.6">• Azure VNet Access Connector / AWS IAM Instance Profiles / CMK</text>
+  <text x="84" y="682" fill="#99F6E4" font-size="10.6">• S3 / ADLS VPC Gateway Endpoints = €0.00 NAT transfer tax</text>
+
+  <!-- Data Lakehouse Storage Sub-box (x=548, w=496) -->
+  <rect x="548" y="440" width="496" height="272" rx="10" fill="#10222A" stroke="#2DD4BF" stroke-width="1.2"/>
+  <text x="568" y="466" fill="#5EEAD4" font-size="13" font-weight="800">Open Lakehouse Storage (Customer-Owned)</text>
+  <text x="568" y="485" fill="#94A3B8" font-size="10.6">S3 · ADLS Gen2 · GCS — Delta Lake + Apache Iceberg UniForm</text>
+
+  <!-- Medallion Flow -->
+  <rect x="568" y="504" width="140" height="96" rx="7" fill="#2A1D12" stroke="#D97706"/>
+  <text x="638" y="530" fill="#FCD34D" font-size="12.5" font-weight="800" text-anchor="middle">BRONZE</text>
+  <text x="638" y="550" fill="#FEF3C7" font-size="10.4" text-anchor="middle">Raw Append-Only</text>
+  <text x="638" y="568" fill="#CBD5E1" font-size="9.8" text-anchor="middle">CDC / Kafka / JSON</text>
+  <text x="638" y="584" fill="#94A3B8" font-size="9.6" text-anchor="middle">Full replay history</text>
+
+  <line x1="708" y1="552" x2="724" y2="552" stroke="#2DD4BF" stroke-width="2" marker-end="url(#arw99t)"/>
+
+  <rect x="728" y="504" width="140" height="96" rx="7" fill="#1B2432" stroke="#94A3B8"/>
+  <text x="798" y="530" fill="#E2E8F0" font-size="12.5" font-weight="800" text-anchor="middle">SILVER</text>
+  <text x="798" y="550" fill="#F1F5F9" font-size="10.4" text-anchor="middle">Cleaned &amp; Joined</text>
+  <text x="798" y="568" fill="#CBD5E1" font-size="9.8" text-anchor="middle">Schema contracts</text>
+  <text x="798" y="584" fill="#94A3B8" font-size="9.6" text-anchor="middle">Liquid Clustering</text>
+
+  <line x1="868" y1="552" x2="884" y2="552" stroke="#2DD4BF" stroke-width="2" marker-end="url(#arw99t)"/>
+
+  <rect x="888" y="504" width="136" height="96" rx="7" fill="#2A240E" stroke="#FACC15"/>
+  <text x="956" y="530" fill="#FEF08A" font-size="12.5" font-weight="800" text-anchor="middle">GOLD</text>
+  <text x="956" y="550" fill="#FEF9C3" font-size="10.4" text-anchor="middle">Business KPIs</text>
+  <text x="956" y="568" fill="#CBD5E1" font-size="9.8" text-anchor="middle">Metric Views + BI</text>
+  <text x="956" y="584" fill="#94A3B8" font-size="9.6" text-anchor="middle">AI / RAG / MCP</text>
+
+  <rect x="568" y="616" width="456" height="78" rx="7" fill="#0B1920" stroke="#2DD4BF"/>
+  <text x="584" y="640" fill="#5EEAD4" font-size="11.5" font-weight="700">Open Format Interoperability &amp; Zero Lock-In</text>
+  <text x="584" y="659" fill="#CBD5E1" font-size="10.5">• Delta UniForm writes Iceberg metadata automatically over single Parquet files</text>
+  <text x="584" y="677" fill="#CBD5E1" font-size="10.5">• External Engines (Snowflake, Trino, DuckDB, ClickHouse) read zero-copy</text>
+
+  <!-- Kubernetes, On-Prem & External Ecosystem Sub-box (x=1066, w=486) -->
+  <rect x="1066" y="440" width="486" height="272" rx="10" fill="#14132C" stroke="#A78BFA" stroke-width="1.2"/>
+  <text x="1086" y="466" fill="#DDD6FE" font-size="13" font-weight="800">Kubernetes, IaC &amp; Agentic AI Integration</text>
+  <text x="1086" y="485" fill="#94A3B8" font-size="10.6">How Databricks plugs directly into Nubenetes Cloud Native stacks</text>
+
+  <rect x="1086" y="502" width="446" height="58" rx="7" fill="#0E1B2E" stroke="#38BDF8"/>
+  <text x="1102" y="524" fill="#7DD3FC" font-size="11.5" font-weight="700">AKS / EKS / GKE + OIDC Workload Identity</text>
+  <text x="1102" y="544" fill="#CBD5E1" font-size="10.3">Pods call Databricks SQL / Model Serving / MCP using short-lived OIDC tokens</text>
+
+  <rect x="1086" y="570" width="446" height="58" rx="7" fill="#1D1638" stroke="#A78BFA"/>
+  <text x="1102" y="592" fill="#DDD6FE" font-size="11.5" font-weight="700">2-Stage IaC + GitOps (Zero Click-Ops)</text>
+  <text x="1102" y="612" fill="#CBD5E1" font-size="10.3">Stage 1: Terraform Account/VPC · Stage 2: Unity Catalog · DABs (databricks.yml)</text>
+
+  <rect x="1086" y="638" width="446" height="58" rx="7" fill="#0F262C" stroke="#2DD4BF"/>
+  <text x="1102" y="660" fill="#5EEAD4" font-size="11.5" font-weight="700">External AI Agents (Foundry / Claude / ChatGPT)</text>
+  <text x="1102" y="680" fill="#CBD5E1" font-size="10.3">Unity Ontology via MCP with end-user RBAC passthrough + audit logs</text>
+
+  <!-- BOTTOM STRIP: 4 DBU FINOPS & PRODUCTION PITFALLS (y=754..1072) -->
+  <rect x="28" y="754" width="1544" height="318" rx="14" fill="#0B1220" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="48" y="782" fill="#F97316" font-size="12" font-weight="800" letter-spacing="1.2">DATABRICKS DBU FINOPS &amp; PRODUCTION PITFALLS CHECKLIST (2026–2027)</text>
+  <text x="1552" y="782" fill="#94A3B8" font-size="11.5" font-weight="600" text-anchor="end">Cost = Cloud Infra (VM/Storage) + Databricks Units (DBU)</text>
+
+  <!-- Pitfall 1 -->
+  <rect x="48" y="800" width="364" height="250" rx="10" fill="#111C30" stroke="#F97316" stroke-width="1.2"/>
+  <rect x="48" y="800" width="364" height="5" rx="2.5" fill="#F97316"/>
+  <text x="68" y="832" fill="#FDBA74" font-size="11" font-weight="800">PITFALL 01 · DBU MULTIPLIER</text>
+  <text x="68" y="858" fill="#F8FAFC" font-size="14.5" font-weight="700">All-Purpose Jobs Penalty (2–3x)</text>
+  <text x="68" y="886" fill="#CBD5E1" font-size="11.8">Scheduling production pipelines on shared</text>
+  <text x="68" y="905" fill="#CBD5E1" font-size="11.8">All-Purpose clusters burns 2–3x more DBUs</text>
+  <text x="68" y="924" fill="#CBD5E1" font-size="11.8">and keeps idle VMs alive overnight.</text>
+  <rect x="68" y="948" width="324" height="78" rx="6" fill="#231410" stroke="#EA580C"/>
+  <text x="82" y="972" fill="#FDBA74" font-size="11.2" font-weight="700">Fix via Terraform / DABs:</text>
+  <text x="82" y="992" fill="#E2E8F0" font-size="10.8">• Ephemeral Jobs Compute or Serverless Jobs</text>
+  <text x="82" y="1010" fill="#E2E8F0" font-size="10.8">• Cluster Policies cap interactive idle ≤ 30 min</text>
+
+  <!-- Pitfall 2 -->
+  <rect x="428" y="800" width="364" height="250" rx="10" fill="#111C30" stroke="#38BDF8" stroke-width="1.2"/>
+  <rect x="428" y="800" width="364" height="5" rx="2.5" fill="#38BDF8"/>
+  <text x="448" y="832" fill="#7DD3FC" font-size="11" font-weight="800">PITFALL 02 · GOVERNANCE</text>
+  <text x="448" y="858" fill="#F8FAFC" font-size="14.5" font-weight="700">Legacy hive_metastore Sprawl</text>
+  <text x="448" y="886" fill="#CBD5E1" font-size="11.8">Bypassing Unity Catalog locks tables inside</text>
+  <text x="448" y="905" fill="#CBD5E1" font-size="11.8">single workspaces, breaks lineage, and kills</text>
+  <text x="448" y="924" fill="#CBD5E1" font-size="11.8">MCP / AI agent ACL enforcement.</text>
+  <rect x="448" y="948" width="324" height="78" rx="6" fill="#0C2438" stroke="#0284C7"/>
+  <text x="462" y="972" fill="#7DD3FC" font-size="11.2" font-weight="700">Fix via Unity Catalog:</text>
+  <text x="462" y="992" fill="#E2E8F0" font-size="10.8">• Enforce 3-level catalog.schema.table</text>
+  <text x="462" y="1010" fill="#E2E8F0" font-size="10.8">• Managed External Locations + RBAC groups</text>
+
+  <!-- Pitfall 3 -->
+  <rect x="808" y="800" width="364" height="250" rx="10" fill="#111C30" stroke="#2DD4BF" stroke-width="1.2"/>
+  <rect x="808" y="800" width="364" height="5" rx="2.5" fill="#2DD4BF"/>
+  <text x="828" y="832" fill="#5EEAD4" font-size="11" font-weight="800">PITFALL 03 · TERRAFORM STATE</text>
+  <text x="828" y="858" fill="#F8FAFC" font-size="14.5" font-weight="700">Mixing Account &amp; Workspace TF</text>
+  <text x="828" y="886" fill="#CBD5E1" font-size="11.8">Putting VPCs, workspace creation, and SQL</text>
+  <text x="828" y="905" fill="#CBD5E1" font-size="11.8">grants in one Terraform root causes chicken-</text>
+  <text x="828" y="924" fill="#CBD5E1" font-size="11.8">and-egg provider auth failures.</text>
+  <rect x="828" y="948" width="324" height="78" rx="6" fill="#0B2A2B" stroke="#0D9488"/>
+  <text x="842" y="972" fill="#5EEAD4" font-size="11.2" font-weight="700">Fix via 2-Stage Split:</text>
+  <text x="842" y="992" fill="#E2E8F0" font-size="10.8">• Stage 1: VPC, IAM, CMK, Workspace (Azure/AWS)</text>
+  <text x="842" y="1010" fill="#E2E8F0" font-size="10.8">• Stage 2: Unity Catalog, Grants, Warehouses + DABs</text>
+
+  <!-- Pitfall 4 -->
+  <rect x="1188" y="800" width="364" height="250" rx="10" fill="#111C30" stroke="#A78BFA" stroke-width="1.2"/>
+  <rect x="1188" y="800" width="364" height="5" rx="2.5" fill="#A78BFA"/>
+  <text x="1208" y="832" fill="#DDD6FE" font-size="11" font-weight="800">PITFALL 04 · TABLE HYGIENE</text>
+  <text x="1208" y="858" fill="#F8FAFC" font-size="14.5" font-weight="700">Small Files &amp; Legacy Z-ORDER</text>
+  <text x="1208" y="886" fill="#CBD5E1" font-size="11.8">High-frequency CDC without compaction fills</text>
+  <text x="1208" y="905" fill="#CBD5E1" font-size="11.8">S3/ADLS with tiny Parquet files, stalling</text>
+  <text x="1208" y="924" fill="#CBD5E1" font-size="11.8">Photon scans and ballooning storage IOPS.</text>
+  <rect x="1208" y="948" width="324" height="78" rx="6" fill="#1E1436" stroke="#7C3AED"/>
+  <text x="1222" y="972" fill="#DDD6FE" font-size="11.2" font-weight="700">Fix via Predictive Optimization:</text>
+  <text x="1222" y="992" fill="#E2E8F0" font-size="10.8">• Use Liquid Clustering over manual partitions</text>
+  <text x="1222" y="1010" fill="#E2E8F0" font-size="10.8">• Auto OPTIMIZE/VACUUM + UniForm Iceberg</text>
+
+  <!-- Footer -->
+  <text x="32" y="1098" fill="#64748B" font-size="11.5" font-weight="600">Nubenetes Visual Architecture Blueprint #99 · Databricks Enterprise Reference Architecture · Official HTTP-200 Verified Sources</text>
+  <text x="1568" y="1098" fill="#F97316" font-size="11.5" font-weight="700" text-anchor="end">nubenetes.com/databricks/</text>
+</svg>

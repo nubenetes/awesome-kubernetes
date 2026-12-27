@@ -1915,6 +1915,8 @@ input[type="text"] {
 #nb-pop-neoclouds { position-anchor: --nb-a-neoclouds; }
 [popovertarget="nb-pop-ai-eng"] { anchor-name: --nb-a-ai-eng; }
 #nb-pop-ai-eng { position-anchor: --nb-a-ai-eng; }
+[popovertarget="nb-pop-lakehouse"] { anchor-name: --nb-a-lakehouse; }
+#nb-pop-lakehouse { position-anchor: --nb-a-lakehouse; }
 .nb-quicknav__menu {
   inset: auto; /* reset the UA-centered popover defaults */
   margin: 0;

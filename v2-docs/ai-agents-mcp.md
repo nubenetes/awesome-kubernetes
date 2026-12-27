@@ -20,7 +20,7 @@ search:
 </div>
 
 !!! abstract "Deep-Dive Topic Pages"
-    [Open-Source Agentic AI Stack](agentic-ai-stack.md) · [Enterprise AI Platforms](enterprise-ai-platforms.md) · [RAG, OKF & Knowledge](ai-rag-okf.md) · [Core AI & LLMs](ai.md) · [MLOps & GPU Scheduling](mlops.md) · [AI Courses & E-Learning](elearning.md) · [LLMs & Assistants](chatgpt.md)
+    [Open-Source Agentic AI Stack](agentic-ai-stack.md) · [Cloud Data Platforms & Open Lakehouse](lakehouse-data-platforms.md) · [Databricks & Lakehouse Platform](databricks.md) · [Snowflake AI Data Cloud](snowflake.md) · [Enterprise AI Platforms](enterprise-ai-platforms.md) · [RAG, OKF & Knowledge](ai-rag-okf.md) · [Core AI & LLMs](ai.md) · [MLOps & GPU Scheduling](mlops.md) · [AI Courses & E-Learning](elearning.md) · [LLMs & Assistants](chatgpt.md)
 
 ## The AI Engineering Big Picture: From Prompts to MCP Agents
 

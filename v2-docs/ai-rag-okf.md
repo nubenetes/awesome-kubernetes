@@ -20,7 +20,7 @@ search:
 </div>
 
 !!! abstract "Deep-Dive Topic Pages"
-    [Open-Source Agentic AI Stack](agentic-ai-stack.md) · [Enterprise AI Platforms](enterprise-ai-platforms.md) · [AI Agents & MCP](ai-agents-mcp.md) · [Core AI & LLMs](ai.md) · [MLOps & GPU Scheduling](mlops.md) · [AI Courses & E-Learning](elearning.md) · [Databases](databases.md)
+    [Open-Source Agentic AI Stack](agentic-ai-stack.md) · [Enterprise AI Platforms](enterprise-ai-platforms.md) · [AI Agents & MCP](ai-agents-mcp.md) · [Core AI & LLMs](ai.md) · [MLOps & GPU Scheduling](mlops.md) · [AI Courses & E-Learning](elearning.md) · [Databases](databases.md) · [Cloud Data Platforms & Open Lakehouse](lakehouse-data-platforms.md)
 
 ## Architectural Blueprint: Permission-Aware Enterprise RAG (Foundry IQ)
 

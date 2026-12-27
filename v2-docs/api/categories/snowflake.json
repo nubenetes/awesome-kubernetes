@@ -1,0 +1,223 @@
+{
+  "okf_version": "0.3",
+  "slug": "snowflake",
+  "title": "Snowflake AI Data Cloud",
+  "dimension": "Data & Advanced Analytics",
+  "url": "https://nubenetes.com/snowflake/",
+  "resource_count": 12,
+  "fresh_2025_2026_count": 12,
+  "top_tags": [
+    "[DATA-PLATFORM]",
+    "[LAKEHOUSE]",
+    "[SNOWFLAKE]",
+    "[DE FACTO STANDARD]",
+    "[IAC]",
+    "[LLM]",
+    "[CLOUD-AI]",
+    "[GPU]"
+  ],
+  "resources": [
+    {
+      "title": "Apache Polaris (Incubating)",
+      "url": "https://github.com/apache/polaris",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": 2158,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DATA-PLATFORM]",
+        "[DE FACTO STANDARD]",
+        "[LAKEHOUSE]",
+        "[SNOWFLAKE]"
+      ],
+      "summary": "Open-source Apache Iceberg REST Catalog (`Apache-2.0`) enabling multi-engine interoperability with centralized RBAC, credential vending, and cross-cloud governance. Supported closely by Snowflake Open Catalog to eliminate single-engine lock-in over shared Iceberg datasets."
+    },
+    {
+      "title": "Snowflake Terraform Provider GitHub",
+      "url": "https://github.com/snowflakedb/terraform-provider-snowflake",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": 704,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DATA-PLATFORM]",
+        "[DE FACTO STANDARD]",
+        "[IAC]",
+        "[LAKEHOUSE]",
+        "[SNOWFLAKE]"
+      ],
+      "summary": "Official repository (`Apache-2.0`) containing provider source code, v1/v2 resource migration guides, key-pair/OIDC Workload Identity authentication setups, and Terraform best practices for separating platform RBAC from schema objects."
+    },
+    {
+      "title": "Schemachange Database Change Management",
+      "url": "https://github.com/Snowflake-Labs/schemachange",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": 683,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DATA-PLATFORM]",
+        "[DE FACTO STANDARD]",
+        "[IAC]",
+        "[LAKEHOUSE]",
+        "[SNOWFLAKE]"
+      ],
+      "summary": "Lightweight Python-based Database DevOps tool (`Apache-2.0`) implementing versioned and repeatable SQL migrations (`V1.1__*.sql`, `R__*.sql`) with Jinja templating for Snowflake CI/CD pipelines alongside Liquibase and Flyway."
+    },
+    {
+      "title": "Snowflake CLI (`snow`) Repository",
+      "url": "https://github.com/snowflakedb/snowflake-cli",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": 275,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DATA-PLATFORM]",
+        "[IAC]",
+        "[LAKEHOUSE]",
+        "[LEGACY]",
+        "[SNOWFLAKE]"
+      ],
+      "summary": "Official open-source CLI (`Apache-2.0`) replacing legacy SnowSQL for developer and CI/CD workflows—managing SPCS container builds/deploys, Snowflake Native Apps, Snowpark Python functions, Streamlit in Snowflake, and declarative Git deployments."
+    },
+    {
+      "title": "Snowflake Labs MCP Server",
+      "url": "https://github.com/Snowflake-Labs/mcp",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": 302,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[CLOUD-AI]",
+        "[DATA-PLATFORM]",
+        "[DE FACTO STANDARD]",
+        "[LAKEHOUSE]",
+        "[MCP]",
+        "[SNOWFLAKE]"
+      ],
+      "summary": "Official open-source Model Context Protocol (MCP) server (`Apache-2.0`) exposing Snowflake Cortex Search, Cortex Analyst semantic models, and governed SQL execution to external AI agents (Claude, Microsoft Foundry, custom apps) under strict least-privilege RBAC and audit logging."
+    },
+    {
+      "title": "Apache Polaris Documentation",
+      "url": "https://polaris.apache.org",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DATA-PLATFORM]",
+        "[DE FACTO STANDARD]",
+        "[LAKEHOUSE]",
+        "[SNOWFLAKE]"
+      ],
+      "summary": "Official docs for Apache Polaris, the open-source Iceberg REST Catalog donated by Snowflake to standardize cross-engine table discovery, RBAC, and short-lived credential vending across Snowflake Open Catalog, Spark, Trino, Flink, and PyIceberg."
+    },
+    {
+      "title": "dbt Documentation for Snowflake",
+      "url": "https://docs.getdbt.com",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DATA-PLATFORM]",
+        "[DE FACTO STANDARD]",
+        "[IAC]",
+        "[LAKEHOUSE]",
+        "[SNOWFLAKE]"
+      ],
+      "summary": "Authoritative reference for implementing modular SQL analytics models, automated data-quality tests, CI slim-builds, and semantic documentation on top of Snowflake Virtual Warehouses and Dynamic Tables."
+    },
+    {
+      "title": "Snowflake Cortex AISQL Search and Analyst",
+      "url": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/aisql",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DATA-PLATFORM]",
+        "[DE FACTO STANDARD]",
+        "[LAKEHOUSE]",
+        "[LLM]",
+        "[SNOWFLAKE]"
+      ],
+      "summary": "Official guide to Snowflake's serverless in-platform GenAI suite covering SQL-native LLM inference (`AISQL`), hybrid vector/keyword RAG (`Cortex Search`), verified YAML semantic models for accurate Text-to-SQL (`Cortex Analyst`), and RBAC-scoped `Cortex Agents`."
+    },
+    {
+      "title": "Snowflake Key Concepts and Architecture",
+      "url": "https://docs.snowflake.com/en/user-guide/intro-key-concepts",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DATA-PLATFORM]",
+        "[DE FACTO STANDARD]",
+        "[LAKEHOUSE]",
+        "[SNOWFLAKE]"
+      ],
+      "summary": "Canonical reference for Snowflake's decoupled three-layer architecture (centralized columnar storage, isolated Virtual Warehouses, and Cloud Services layer), RBAC, zero-copy cloning, and Time Travel. See the dedicated Snowflake hub for SPCS containers, Terraform, and Cortex AI."
+    },
+    {
+      "title": "Snowflake Native Apache Iceberg Tables",
+      "url": "https://docs.snowflake.com/en/user-guide/tables-iceberg",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DATA-PLATFORM]",
+        "[DE FACTO STANDARD]",
+        "[LAKEHOUSE]",
+        "[SNOWFLAKE]"
+      ],
+      "summary": "Official guide to storing Parquet data and Iceberg metadata inside customer-owned AWS S3, Azure ADLS Gen2, or Google Cloud Storage buckets while retaining Snowflake performance, governance, and bi-directional interoperability with Databricks, Trino, Spark, and DuckDB."
+    },
+    {
+      "title": "Snowflake Terraform Provider Documentation",
+      "url": "https://registry.terraform.io/providers/snowflakedb/snowflake/latest/docs",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DATA-PLATFORM]",
+        "[DE FACTO STANDARD]",
+        "[IAC]",
+        "[LAKEHOUSE]",
+        "[SNOWFLAKE]"
+      ],
+      "summary": "Official Terraform and OpenTofu provider registry docs for managing databases, schemas, Virtual Warehouses (`AUTO_SUSPEND`, multi-cluster limits), Resource Monitors, functional RBAC roles, network policies, masking policies, and service users via GitOps."
+    },
+    {
+      "title": "Snowpark Container Services (SPCS) Overview",
+      "url": "https://docs.snowflake.com/en/developer-guide/snowpark-container-services/overview",
+      "year": "2026",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DATA-PLATFORM]",
+        "[DE FACTO STANDARD]",
+        "[GPU]",
+        "[LAKEHOUSE]",
+        "[LLM]",
+        "[SNOWFLAKE]"
+      ],
+      "summary": "Official guide to Snowflake's fully managed Kubernetes container runtime enabling teams to push standard OCI Docker images into a governed registry and run FastAPI backends, Ray/ML training jobs, vLLM inference, and AI agents on CPU or NVIDIA GPU compute pools directly beside enterprise data with default-deny egress."
+    }
+  ]
+}

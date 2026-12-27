@@ -41,9 +41,9 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 <a class="v2-heat-tag v2-heat-1" href="#case-study-2" title="4 resources">Case-Study<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#ci-cd" title="6 resources">Ci-Cd<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#cicd" title="5 resources">Cicd<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-3" href="#cloud-ai" title="96 resources">CLOUD-AI<span class="v2-heat-n">96</span></a>
+<a class="v2-heat-tag v2-heat-3" href="#cloud-ai" title="100 resources">CLOUD-AI<span class="v2-heat-n">100</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#code-generation" title="3 resources">Code-Generation<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-6" href="#community-tool" title="8225 resources">Community-Tool<span class="v2-heat-n">8225</span></a>
+<a class="v2-heat-tag v2-heat-6" href="#community-tool" title="8227 resources">Community-Tool<span class="v2-heat-n">8227</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#compliance" title="3 resources">Compliance<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#computer-use" title="3 resources">Computer-Use<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#computer-vision" title="5 resources">Computer-Vision<span class="v2-heat-n">5</span></a>
@@ -51,7 +51,9 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 <a class="v2-heat-tag v2-heat-2" href="#cuda" title="12 resources">Cuda<span class="v2-heat-n">12</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#data-center" title="4 resources">Data-Center<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#data-engineering" title="6 resources">Data-Engineering<span class="v2-heat-n">6</span></a>
-<a class="v2-heat-tag v2-heat-5" href="#de-facto-standard" title="1309 resources">De Facto Standard<span class="v2-heat-n">1309</span></a>
+<a class="v2-heat-tag v2-heat-3" href="#data-platform" title="42 resources">Data-Platform<span class="v2-heat-n">42</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#databricks" title="12 resources">Databricks<span class="v2-heat-n">12</span></a>
+<a class="v2-heat-tag v2-heat-5" href="#de-facto-standard" title="1342 resources">De Facto Standard<span class="v2-heat-n">1342</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#devsecops" title="5 resources">Devsecops<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#digital-twin" title="5 resources">Digital-Twin<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#distributed-training" title="3 resources">Distributed-Training<span class="v2-heat-n">3</span></a>
@@ -63,7 +65,7 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 <a class="v2-heat-tag v2-heat-1" href="#embeddings" title="4 resources">Embeddings<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-5" href="#emerging" title="971 resources">Emerging<span class="v2-heat-n">971</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#enterprise-ai" title="4 resources">Enterprise-Ai<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-5" href="#enterprise-stable" title="1391 resources">Enterprise-Stable<span class="v2-heat-n">1391</span></a>
+<a class="v2-heat-tag v2-heat-5" href="#enterprise-stable" title="1396 resources">Enterprise-Stable<span class="v2-heat-n">1396</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#etcd" title="3 resources">Etcd<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#evaluation" title="10 resources">Evaluation<span class="v2-heat-n">10</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#fde" title="11 resources">FDE<span class="v2-heat-n">11</span></a>
@@ -76,7 +78,7 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 <a class="v2-heat-tag v2-heat-1" href="#gitops" title="3 resources">GITOPS<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#governance" title="4 resources">Governance<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#gpt-6" title="7 resources">Gpt-6<span class="v2-heat-n">7</span></a>
-<a class="v2-heat-tag v2-heat-4" href="#gpu" title="413 resources">GPU<span class="v2-heat-n">413</span></a>
+<a class="v2-heat-tag v2-heat-4" href="#gpu" title="414 resources">GPU<span class="v2-heat-n">414</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#gpu-acceleration" title="4 resources">Gpu-Acceleration<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#gpu-optimization" title="3 resources">Gpu-Optimization<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#gpu-orchestration" title="3 resources">Gpu-Orchestration<span class="v2-heat-n">3</span></a>
@@ -88,23 +90,24 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 <a class="v2-heat-tag v2-heat-1" href="#healthcare" title="3 resources">Healthcare<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#hpc" title="4 resources">Hpc<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-3" href="#hypervisor" title="106 resources">HYPERVISOR<span class="v2-heat-n">106</span></a>
-<a class="v2-heat-tag v2-heat-3" href="#iac" title="55 resources">IAC<span class="v2-heat-n">55</span></a>
+<a class="v2-heat-tag v2-heat-3" href="#iac" title="68 resources">IAC<span class="v2-heat-n">68</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#inference-optimization" title="3 resources">Inference-Optimization<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#infrastructure" title="4 resources">Infrastructure<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#knowledge-graph" title="5 resources">Knowledge-Graph<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-3" href="#kubernetes" title="37 resources">Kubernetes<span class="v2-heat-n">37</span></a>
-<a class="v2-heat-tag v2-heat-4" href="#legacy" title="677 resources">Legacy<span class="v2-heat-n">677</span></a>
-<a class="v2-heat-tag v2-heat-4" href="#llm" title="297 resources">LLM<span class="v2-heat-n">297</span></a>
+<a class="v2-heat-tag v2-heat-3" href="#lakehouse" title="42 resources">Lakehouse<span class="v2-heat-n">42</span></a>
+<a class="v2-heat-tag v2-heat-4" href="#legacy" title="679 resources">Legacy<span class="v2-heat-n">679</span></a>
+<a class="v2-heat-tag v2-heat-4" href="#llm" title="300 resources">LLM<span class="v2-heat-n">300</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#llm-ops" title="3 resources">Llm-Ops<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#llmops" title="6 resources">Llmops<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#lora" title="3 resources">Lora<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#machine-learning" title="4 resources">Machine-Learning<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-4" href="#mcp" title="322 resources">MCP<span class="v2-heat-n">322</span></a>
+<a class="v2-heat-tag v2-heat-4" href="#mcp" title="325 resources">MCP<span class="v2-heat-n">325</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#memory" title="6 resources">Memory<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#memory-management" title="4 resources">Memory-Management<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#metrics" title="3 resources">Metrics<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#microservices" title="6 resources">Microservices<span class="v2-heat-n">6</span></a>
-<a class="v2-heat-tag v2-heat-3" href="#mlops" title="100 resources">MLOPS<span class="v2-heat-n">100</span></a>
+<a class="v2-heat-tag v2-heat-3" href="#mlops" title="102 resources">MLOPS<span class="v2-heat-n">102</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#moe" title="12 resources">Moe<span class="v2-heat-n">12</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#multi-cloud" title="3 resources">Multi-Cloud<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#multimodal" title="11 resources">Multimodal<span class="v2-heat-n">11</span></a>
@@ -143,6 +146,7 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 <a class="v2-heat-tag v2-heat-2" href="#simulation" title="9 resources">Simulation<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#skills" title="6 resources">Skills<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#slm" title="3 resources">Slm<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#snowflake" title="12 resources">Snowflake<span class="v2-heat-n">12</span></a>
 <a class="v2-heat-tag v2-heat-4" href="#sovereign-eu" title="205 resources">SOVEREIGN-EU<span class="v2-heat-n">205</span></a>
 <a class="v2-heat-tag v2-heat-4" href="#spanish-content" title="214 resources">Spanish<span class="v2-heat-n">214</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#sre" title="11 resources">SRE<span class="v2-heat-n">11</span></a>
@@ -170,18 +174,18 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 
 ### Maturity and Quality
 
-1. [De Facto Standard](#de-facto-standard) (1309 resources)
-1. [Enterprise-Stable](#enterprise-stable) (1391 resources)
+1. [De Facto Standard](#de-facto-standard) (1342 resources)
+1. [Enterprise-Stable](#enterprise-stable) (1396 resources)
 1. [Emerging](#emerging) (971 resources)
 1. [Guide](#guide) (1262 resources)
 1. [Case Study](#case-study) (181 resources)
-1. [Community-Tool](#community-tool) (8225 resources)
-1. [Legacy](#legacy) (677 resources)
+1. [Community-Tool](#community-tool) (8227 resources)
+1. [Legacy](#legacy) (679 resources)
 1. [Spanish Content](#spanish-content) (214 resources)
 
 ### Technical Domains
 
-[GPU](#gpu) (413) · [MCP](#mcp) (322) · [LLM](#llm) (297) · [DRP-RESILIENCE](#drp-resilience) (269) · [SOVEREIGN-EU](#sovereign-eu) (205) · [Neocloud](#neocloud) (110) · [HYPERVISOR](#hypervisor) (106) · [Ai-Agents](#ai-agents) (103) · [MLOPS](#mlops) (100) · [CLOUD-AI](#cloud-ai) (96) · [EBPF](#ebpf) (84) · [AI](#ai) (59) · [IAC](#iac) (55) · [RAG](#rag) (51) · [Terraform](#terraform) (41) · [Kubernetes](#kubernetes) (37) · [Virtualization](#virtualization) (37) · [Security](#security) (36) · [Azure](#azure) (27) · [Networking](#networking) (14) · [Finops](#finops) (13) · [Robotics](#robotics) (13) · [Cuda](#cuda) (12) · [Moe](#moe) (12) · [Automation](#automation) (11) · [FDE](#fde) (11) · [Multimodal](#multimodal) (11) · [SRE](#sre) (11) · [Ai-Platform](#ai-platform) (10) · [Evaluation](#evaluation) (10) · [Observability](#observability) (10) · [Architecture](#architecture) (9) · [Edge-Ai](#edge-ai) (9) · [Hardware](#hardware) (9) · [Serverless](#serverless) (9) · [Simulation](#simulation) (9) · [Storage](#storage) (9) · [Tensorrt](#tensorrt) (9) · [OKF](#okf) (8) · [Performance](#performance) (8) · [Ai-Infrastructure](#ai-infrastructure) (7) · [Gpt-6](#gpt-6) (7) · [Pytorch](#pytorch) (7) · [Rust](#rust) (7) · [Ai-Factory](#ai-factory) (6) · [Ai-Safety](#ai-safety) (6) · [AWS](#aws) (6) · [Ci-Cd](#ci-cd) (6) · [Data-Engineering](#data-engineering) (6) · [Hardware-Acceleration](#hardware-acceleration) (6) · [Harness](#harness) (6) · [Llmops](#llmops) (6) · [Memory](#memory) (6) · [Microservices](#microservices) (6) · [Skills](#skills) (6) · [Tool-Calling](#tool-calling) (6) · [Tools](#tools) (6) · [Benchmark](#benchmark) (5) · [Cicd](#cicd) (5) · [Computer-Vision](#computer-vision) (5) · [Devsecops](#devsecops) (5) · [Digital-Twin](#digital-twin) (5) · [Edge-Computing](#edge-computing) (5) · [Fine-Tuning](#fine-tuning) (5) · [Foundation-Models](#foundation-models) (5) · [Knowledge-Graph](#knowledge-graph) (5) · [Open-Source](#open-source) (5) · [Open-Weights](#open-weights) (5) · [Optimization](#optimization) (5) · [Performance-Optimization](#performance-optimization) (5) · [Python](#python) (5) · [Resource-Management](#resource-management) (5) · [Scheduling](#scheduling) (5) · [Aiops](#aiops) (4) · [API](#api) (4) · [Asr](#asr) (4) · [Autoscaling](#autoscaling) (4) · [Aws-Trainium](#aws-trainium) (4) · [Benchmarking](#benchmarking) (4) · [Case-Study](#case-study-2) (4) · [Cost-Optimization](#cost-optimization) (4) · [Data-Center](#data-center) (4) · [Embeddings](#embeddings) (4) · [Enterprise-Ai](#enterprise-ai) (4) · [Git](#git) (4) · [Governance](#governance) (4) · [Gpu-Acceleration](#gpu-acceleration) (4) · [Headlamp](#headlamp) (4) · [Hpc](#hpc) (4) · [Infrastructure](#infrastructure) (4) · [Machine-Learning](#machine-learning) (4) · [Memory-Management](#memory-management) (4) · [Platform-Engineering](#platform-engineering) (4) · [Profiling](#profiling) (4) · [Reinforcement-Learning](#reinforcement-learning) (4) · [Research](#research) (4) · [Tooling](#tooling) (4) · [Transformers](#transformers) (4) · [Ui](#ui) (4) · [Voice-Ai](#voice-ai) (4) · [Waf](#waf) (4) · [Workflow-Automation](#workflow-automation) (4) · [Ai-Driven-Defense](#ai-driven-defense) (3) · [Ai-Security](#ai-security) (3) · [Analytics](#analytics) (3) · [Code-Generation](#code-generation) (3) · [Compliance](#compliance) (3) · [Computer-Use](#computer-use) (3) · [Distributed-Training](#distributed-training) (3) · [Dra](#dra) (3) · [Etcd](#etcd) (3) · [Github-Actions](#github-actions) (3) · [GITOPS](#gitops) (3) · [Gpu-Optimization](#gpu-optimization) (3) · [Gpu-Orchestration](#gpu-orchestration) (3) · [Healthcare](#healthcare) (3) · [Inference-Optimization](#inference-optimization) (3) · [Llm-Ops](#llm-ops) (3) · [Lora](#lora) (3) · [Metrics](#metrics) (3) · [Multi-Cloud](#multi-cloud) (3) · [Nemotron](#nemotron) (3) · [Ocr](#ocr) (3) · [Open-Science](#open-science) (3) · [Openusd](#openusd) (3) · [Orchestration](#orchestration) (3) · [Quantization](#quantization) (3) · [Recommendation-Systems](#recommendation-systems) (3) · [Release](#release) (3) · [Retail](#retail) (3) · [Service-Mesh](#service-mesh) (3) · [Slm](#slm) (3) · [Supply-Chain](#supply-chain) (3) · [Threat-Intelligence](#threat-intelligence) (3) · [Tts](#tts) (3) · [Vlm](#vlm) (3) · [Vulnerability-Management](#vulnerability-management) (3) · [Zero-Trust](#zero-trust) (3)
+[GPU](#gpu) (414) · [MCP](#mcp) (325) · [LLM](#llm) (300) · [DRP-RESILIENCE](#drp-resilience) (269) · [SOVEREIGN-EU](#sovereign-eu) (205) · [Neocloud](#neocloud) (110) · [HYPERVISOR](#hypervisor) (106) · [Ai-Agents](#ai-agents) (103) · [MLOPS](#mlops) (102) · [CLOUD-AI](#cloud-ai) (100) · [EBPF](#ebpf) (84) · [IAC](#iac) (68) · [AI](#ai) (59) · [RAG](#rag) (51) · [Data-Platform](#data-platform) (42) · [Lakehouse](#lakehouse) (42) · [Terraform](#terraform) (41) · [Kubernetes](#kubernetes) (37) · [Virtualization](#virtualization) (37) · [Security](#security) (36) · [Azure](#azure) (27) · [Networking](#networking) (14) · [Finops](#finops) (13) · [Robotics](#robotics) (13) · [Cuda](#cuda) (12) · [Databricks](#databricks) (12) · [Moe](#moe) (12) · [Snowflake](#snowflake) (12) · [Automation](#automation) (11) · [FDE](#fde) (11) · [Multimodal](#multimodal) (11) · [SRE](#sre) (11) · [Ai-Platform](#ai-platform) (10) · [Evaluation](#evaluation) (10) · [Observability](#observability) (10) · [Architecture](#architecture) (9) · [Edge-Ai](#edge-ai) (9) · [Hardware](#hardware) (9) · [Serverless](#serverless) (9) · [Simulation](#simulation) (9) · [Storage](#storage) (9) · [Tensorrt](#tensorrt) (9) · [OKF](#okf) (8) · [Performance](#performance) (8) · [Ai-Infrastructure](#ai-infrastructure) (7) · [Gpt-6](#gpt-6) (7) · [Pytorch](#pytorch) (7) · [Rust](#rust) (7) · [Ai-Factory](#ai-factory) (6) · [Ai-Safety](#ai-safety) (6) · [AWS](#aws) (6) · [Ci-Cd](#ci-cd) (6) · [Data-Engineering](#data-engineering) (6) · [Hardware-Acceleration](#hardware-acceleration) (6) · [Harness](#harness) (6) · [Llmops](#llmops) (6) · [Memory](#memory) (6) · [Microservices](#microservices) (6) · [Skills](#skills) (6) · [Tool-Calling](#tool-calling) (6) · [Tools](#tools) (6) · [Benchmark](#benchmark) (5) · [Cicd](#cicd) (5) · [Computer-Vision](#computer-vision) (5) · [Devsecops](#devsecops) (5) · [Digital-Twin](#digital-twin) (5) · [Edge-Computing](#edge-computing) (5) · [Fine-Tuning](#fine-tuning) (5) · [Foundation-Models](#foundation-models) (5) · [Knowledge-Graph](#knowledge-graph) (5) · [Open-Source](#open-source) (5) · [Open-Weights](#open-weights) (5) · [Optimization](#optimization) (5) · [Performance-Optimization](#performance-optimization) (5) · [Python](#python) (5) · [Resource-Management](#resource-management) (5) · [Scheduling](#scheduling) (5) · [Aiops](#aiops) (4) · [API](#api) (4) · [Asr](#asr) (4) · [Autoscaling](#autoscaling) (4) · [Aws-Trainium](#aws-trainium) (4) · [Benchmarking](#benchmarking) (4) · [Case-Study](#case-study-2) (4) · [Cost-Optimization](#cost-optimization) (4) · [Data-Center](#data-center) (4) · [Embeddings](#embeddings) (4) · [Enterprise-Ai](#enterprise-ai) (4) · [Git](#git) (4) · [Governance](#governance) (4) · [Gpu-Acceleration](#gpu-acceleration) (4) · [Headlamp](#headlamp) (4) · [Hpc](#hpc) (4) · [Infrastructure](#infrastructure) (4) · [Machine-Learning](#machine-learning) (4) · [Memory-Management](#memory-management) (4) · [Platform-Engineering](#platform-engineering) (4) · [Profiling](#profiling) (4) · [Reinforcement-Learning](#reinforcement-learning) (4) · [Research](#research) (4) · [Tooling](#tooling) (4) · [Transformers](#transformers) (4) · [Ui](#ui) (4) · [Voice-Ai](#voice-ai) (4) · [Waf](#waf) (4) · [Workflow-Automation](#workflow-automation) (4) · [Ai-Driven-Defense](#ai-driven-defense) (3) · [Ai-Security](#ai-security) (3) · [Analytics](#analytics) (3) · [Code-Generation](#code-generation) (3) · [Compliance](#compliance) (3) · [Computer-Use](#computer-use) (3) · [Distributed-Training](#distributed-training) (3) · [Dra](#dra) (3) · [Etcd](#etcd) (3) · [Github-Actions](#github-actions) (3) · [GITOPS](#gitops) (3) · [Gpu-Optimization](#gpu-optimization) (3) · [Gpu-Orchestration](#gpu-orchestration) (3) · [Healthcare](#healthcare) (3) · [Inference-Optimization](#inference-optimization) (3) · [Llm-Ops](#llm-ops) (3) · [Lora](#lora) (3) · [Metrics](#metrics) (3) · [Multi-Cloud](#multi-cloud) (3) · [Nemotron](#nemotron) (3) · [Ocr](#ocr) (3) · [Open-Science](#open-science) (3) · [Openusd](#openusd) (3) · [Orchestration](#orchestration) (3) · [Quantization](#quantization) (3) · [Recommendation-Systems](#recommendation-systems) (3) · [Release](#release) (3) · [Retail](#retail) (3) · [Service-Mesh](#service-mesh) (3) · [Slm](#slm) (3) · [Supply-Chain](#supply-chain) (3) · [Threat-Intelligence](#threat-intelligence) (3) · [Tts](#tts) (3) · [Vlm](#vlm) (3) · [Vulnerability-Management](#vulnerability-management) (3) · [Zero-Trust](#zero-trust) (3)
 
 ### Language and Format
 
@@ -194,7 +198,7 @@ Resources indexed by their primary source language or document format.
 ## De Facto Standard {#de-facto-standard}
 
 <details markdown="1">
-<summary>Click to view top 60 of 1309 resources under De Facto Standard</summary>
+<summary>Click to view top 60 of 1342 resources under De Facto Standard</summary>
 
   - **(2026)** [==Google Agent Development Kit (ADK)==](https://github.com/google/adk-python) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI]</span> <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./GoogleCloudPlatform.md)*
   - **(2026)** [==github.com/backstage/backstage==](https://github.com/backstage/backstage) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — *Go to [Section](./devops.md)*
@@ -257,7 +261,7 @@ Resources indexed by their primary source language or document format.
   - **(2024)** [==LeCoupa/awesome-cheatsheets==](https://github.com/LeCoupa/awesome-cheatsheets) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — *Go to [Section](./cheatsheets.md)*
   - **(2024)** [==NodeJS Best Practices (Spanish Translation)==](https://github.com/goldbergyoni/nodebestpractices/blob/spanish-translation/README.spanish.md) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span> — *Go to [Section](./cheatsheets.md)*
 
-*... and 1249 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
+*... and 1282 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>
@@ -267,7 +271,7 @@ Resources indexed by their primary source language or document format.
 ## Enterprise-Stable {#enterprise-stable}
 
 <details markdown="1">
-<summary>Click to view top 60 of 1391 resources under Enterprise-Stable</summary>
+<summary>Click to view top 60 of 1396 resources under Enterprise-Stable</summary>
 
   - **(2026)** [**oauth2-proxy/oauth2-proxy: OAuth2 Proxy 🌟**](https://github.com/oauth2-proxy/oauth2-proxy) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — *Go to [Section](./devsecops.md)*
   - **(2025)** [**Google Agents CLI**](https://github.com/google/agents-cli) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./GoogleCloudPlatform.md)*
@@ -330,7 +334,7 @@ Resources indexed by their primary source language or document format.
   - **(2026)** [**Keptn**](https://nubenetes.com/keptn) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span> — *Go to [Section](./devops-tools.md)*
   - **(2026)** [**The Home Repo: The effortless multi-repo agent setup**](https://www.youtube.com/watch?v=hWe-j78vNpc) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./ai-agents-mcp.md)*
 
-*... and 1331 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
+*... and 1336 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>
@@ -559,7 +563,7 @@ Resources indexed by their primary source language or document format.
 ## Community-Tool {#community-tool}
 
 <details markdown="1">
-<summary>Click to view top 60 of 8225 resources under Community-Tool</summary>
+<summary>Click to view top 60 of 8227 resources under Community-Tool</summary>
 
   - **(2023)** [tensorchord/envd: Reproducible development environment for AI/ML 🌟](https://github.com/tensorchord/envd) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — *Go to [Section](./mlops.md)*
   - **(2024)** [github.com/idoavrah/terraform-tui: TFTUI - The Terraform textual UI](https://github.com/idoavrah/terraform-tui) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./terraform.md)*
@@ -622,7 +626,7 @@ Resources indexed by their primary source language or document format.
   - **(2024)** [azure.github.io/AppService: General availability of Diagnostics tools for App Service on Linux Node.js apps](https://azure.github.io/AppService/2024/01/05/Diagnose-Tools-for-NodeJs-Linux-apps.html) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./azure.md)*
   - **(2024)** [techcommunity.microsoft.com: Azure Pricing: How to navigate Azure pricing options and resources 🌟](https://techcommunity.microsoft.com/blog/azuregovernanceandmanagementblog/azure-pricing-how-to-navigate-azure-pricing-options-and-resources/4166276) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — *Go to [Section](./finops.md)*
 
-*... and 8165 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
+*... and 8167 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>
@@ -632,7 +636,7 @@ Resources indexed by their primary source language or document format.
 ## Legacy {#legacy}
 
 <details markdown="1">
-<summary>Click to view top 60 of 677 resources under Legacy</summary>
+<summary>Click to view top 60 of 679 resources under Legacy</summary>
 
   - **(2026)** [==Markdown Cheat Sheet 4==](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — *Go to [Section](./cheatsheets.md)*
   - **(2026)** [==github.com/localstack/localstack==](https://github.com/localstack/localstack) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — *Go to [Section](./aws.md)*
@@ -695,7 +699,7 @@ Resources indexed by their primary source language or document format.
   - **(2021)** [==yahoo/check-log4j==](https://github.com/yahoo/check-log4j) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — *Go to [Section](./devsecops.md)*
   - **(2026)** [==github.com/GoogleCloudPlatform/awesome-google-cloud: Awesome GCP==](https://github.com/GoogleCloudPlatform/awesome-google-cloud) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — *Go to [Section](./other-awesome-lists.md)*
 
-*... and 617 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
+*... and 619 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>
@@ -1309,7 +1313,7 @@ Resources indexed by their primary source language or document format.
 ## CLOUD-AI {#cloud-ai}
 
 <details markdown="1">
-<summary>Click to view top 60 of 96 resources under CLOUD-AI</summary>
+<summary>Click to view top 60 of 100 resources under CLOUD-AI</summary>
 
   - **(2026)** [==Google Agent Development Kit (ADK)==](https://github.com/google/adk-python) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI]</span> <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./GoogleCloudPlatform.md)*
   - **(2026)** [==AI Agents for Beginners (Microsoft)==](https://github.com/microsoft/ai-agents-for-beginners) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI]</span> <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./ai-agents-mcp.md)*
@@ -1372,7 +1376,7 @@ Resources indexed by their primary source language or document format.
   - **(2026)** [Stop treating agents as one-off projects and start running them as a continuous discipline](https://azure.microsoft.com/en-us/blog/stop-treating-agents-as-one-off-projects-and-start-running-them-as-a-continuous-discipline) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./ai.md)*
   - **(2026)** [What's new in Microsoft Foundry | Ignite 2026](https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026) 🌟🌟🌟 <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--warning'>[EMERGING]</span> — *Go to [Section](./ai.md)*
 
-*... and 36 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
+*... and 40 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>
@@ -1508,6 +1512,84 @@ Resources indexed by their primary source language or document format.
   - **(2026)** [**How to Read Data Into GPU Memory in Python with NVIDIA GPUDirect Storage**](https://developer.nvidia.com/blog/how-to-read-data-into-gpu-memory-in-python-with-nvidia-gpudirect-storage) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[DATA-ENGINEERING]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPUDIRECT-STORAGE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[MEMORY-MANAGEMENT]</span> <span class='md-tag md-tag--primary'>[PYTHON]</span> — *Go to [Section](./python.md)*
   - **(2026)** [**GPU-Accelerated Clustering for Financial Instruments at Scale**](https://developer.nvidia.com/blog/gpu-accelerated-clustering-for-financial-instruments-at-scale) 🌟🌟🌟🌟 <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--primary'>[CUDA]</span> <span class='md-tag md-tag--primary'>[DATA-ENGINEERING]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[FINANCE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[MACHINE-LEARNING]</span> — *Go to [Section](./mlops.md)*
   - **(2026)** [**Record, train, and deploy from one place with Strands Agents, LeRobot, and Hugging Face Storage Buckets**](https://huggingface.co/blog/amazon/strands-lerobot-streaming-data-loop) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[DATA-ENGINEERING]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> <span class='md-tag md-tag--primary'>[ROBOTICS]</span> <span class='md-tag md-tag--primary'>[STORAGE]</span> — *Go to [Section](./mlops.md)*
+
+</details>
+
+</div>
+
+<div class="v2-tag-section" markdown="1">
+
+## Data-Platform {#data-platform}
+
+<details markdown="1">
+<summary>Click to view 42 resources under Data-Platform</summary>
+
+  - **(2026)** [Delta Lake GitHub Repository](https://github.com/delta-io/delta) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[DATABRICKS]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./databricks.md)*
+  - **(2026)** [MLflow 3 Open-Source AI and LLM Platform](https://github.com/mlflow/mlflow) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[DATABRICKS]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> — *Go to [Section](./databricks.md)*
+  - **(2026)** [Apache Iceberg GitHub](https://github.com/apache/iceberg) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [Apache Doris Real-Time Analytical DB](https://github.com/apache/doris) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [ClickHouse Real-Time OLAP](https://github.com/ClickHouse/ClickHouse) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [StarRocks MPP Lakehouse Engine](https://github.com/StarRocks/starrocks) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [Trino Federated SQL Engine](https://github.com/trinodb/trino) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [Dagster Asset-Centric Data Orchestrator](https://github.com/dagster-io/dagster) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [dbt (Data Build Tool)](https://github.com/dbt-labs/dbt) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [DuckDB In-Process Analytical SQL Engine](https://github.com/duckdb/duckdb) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [Apache Hudi GitHub](https://github.com/apache/hudi) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [Unity Catalog Open Source](https://github.com/unitycatalog/unitycatalog) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[DATABRICKS]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./databricks.md)*
+  - **(2026)** [SQLMesh Data Transformation Framework](https://github.com/SQLMesh/sqlmesh) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [Kubeflow Spark Operator for Kubernetes](https://github.com/kubeflow/spark-operator) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [Apache Polaris (Incubating)](https://github.com/apache/polaris) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[SNOWFLAKE]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [Snowflake Terraform Provider GitHub](https://github.com/snowflakedb/terraform-provider-snowflake) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[SNOWFLAKE]</span> — *Go to [Section](./snowflake.md)*
+  - **(2026)** [Schemachange Database Change Management](https://github.com/Snowflake-Labs/schemachange) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[SNOWFLAKE]</span> — *Go to [Section](./snowflake.md)*
+  - **(2026)** [Databricks Terraform Provider GitHub](https://github.com/databricks/terraform-provider-databricks) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[DATABRICKS]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./databricks.md)*
+  - **(2026)** [Databricks Python SDK](https://github.com/databricks/databricks-sdk-py) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[DATABRICKS]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./databricks.md)*
+  - **(2026)** [Databricks CLI Repository](https://github.com/databricks/cli) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[DATABRICKS]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> — *Go to [Section](./databricks.md)*
+  - **(2026)** [ClickHouse Operator for Kubernetes](https://github.com/ClickHouse/clickhouse-operator) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [Snowflake CLI (`snow`) Repository](https://github.com/snowflakedb/snowflake-cli) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> <span class='md-tag md-tag--primary'>[SNOWFLAKE]</span> — *Go to [Section](./snowflake.md)*
+  - **(2026)** [Snowflake Labs MCP Server](https://github.com/Snowflake-Labs/mcp) 🌟 <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[MCP]</span> <span class='md-tag md-tag--primary'>[SNOWFLAKE]</span> — *Go to [Section](./snowflake.md)*
+  - **(2026)** [Azure Databricks First-Party Architecture](https://learn.microsoft.com/en-us/azure/databricks/introduction) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[DATABRICKS]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./databricks.md)*
+  - **(2026)** [Delta Lake and UniForm Documentation](https://docs.delta.io/index.html) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[DATABRICKS]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./databricks.md)*
+  - **(2026)** [Databricks Unity Catalog Documentation](https://docs.databricks.com/aws/en/data-governance/unity-catalog) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[DATABRICKS]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./databricks.md)*
+  - **(2026)** [Databricks Asset Bundles (DABs) Documentation](https://docs.databricks.com/aws/en/dev-tools/bundles) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[DATABRICKS]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./databricks.md)*
+  - **(2026)** [Databricks Terraform Provider Documentation](https://registry.terraform.io/providers/databricks/databricks/latest/docs) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[DATABRICKS]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./databricks.md)*
+  - **(2026)** [Databricks Machine Learning and Mosaic AI Docs](https://docs.databricks.com/aws/en/machine-learning) 🌟 <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[DATABRICKS]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./databricks.md)*
+  - **(2026)** [Apache Iceberg Documentation](https://iceberg.apache.org/docs/latest) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [Amazon Redshift Serverless Documentation](https://docs.aws.amazon.com/redshift/latest/mgmt/welcome.html) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [Amazon S3 Tables (Managed Iceberg)](https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-tables.html) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [Databricks Documentation](https://docs.databricks.com/aws/en) 🌟 <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [Google BigQuery and BigLake Documentation](https://docs.cloud.google.com/bigquery/docs/introduction) 🌟 <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [Microsoft Fabric and OneLake Overview](https://learn.microsoft.com/en-us/fabric/fundamentals/microsoft-fabric-overview) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [Snowflake Key Concepts and Architecture](https://docs.snowflake.com/en/user-guide/intro-key-concepts) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[SNOWFLAKE]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [Apache Polaris Documentation](https://polaris.apache.org) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[SNOWFLAKE]</span> — *Go to [Section](./snowflake.md)*
+  - **(2026)** [Snowflake Native Apache Iceberg Tables](https://docs.snowflake.com/en/user-guide/tables-iceberg) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[SNOWFLAKE]</span> — *Go to [Section](./snowflake.md)*
+  - **(2026)** [Snowpark Container Services (SPCS) Overview](https://docs.snowflake.com/en/developer-guide/snowpark-container-services/overview) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[SNOWFLAKE]</span> — *Go to [Section](./snowflake.md)*
+  - **(2026)** [dbt Documentation for Snowflake](https://docs.getdbt.com) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[SNOWFLAKE]</span> — *Go to [Section](./snowflake.md)*
+  - **(2026)** [Snowflake Terraform Provider Documentation](https://registry.terraform.io/providers/snowflakedb/snowflake/latest/docs) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[SNOWFLAKE]</span> — *Go to [Section](./snowflake.md)*
+  - **(2026)** [Snowflake Cortex AISQL Search and Analyst](https://docs.snowflake.com/en/user-guide/snowflake-cortex/aisql) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[SNOWFLAKE]</span> — *Go to [Section](./snowflake.md)*
+
+</details>
+
+</div>
+
+<div class="v2-tag-section" markdown="1">
+
+## Databricks {#databricks}
+
+<details markdown="1">
+<summary>Click to view 12 resources under Databricks</summary>
+
+  - **(2026)** [Delta Lake GitHub Repository](https://github.com/delta-io/delta) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[DATABRICKS]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./databricks.md)*
+  - **(2026)** [MLflow 3 Open-Source AI and LLM Platform](https://github.com/mlflow/mlflow) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[DATABRICKS]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> — *Go to [Section](./databricks.md)*
+  - **(2026)** [Unity Catalog Open Source](https://github.com/unitycatalog/unitycatalog) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[DATABRICKS]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./databricks.md)*
+  - **(2026)** [Databricks Terraform Provider GitHub](https://github.com/databricks/terraform-provider-databricks) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[DATABRICKS]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./databricks.md)*
+  - **(2026)** [Databricks Python SDK](https://github.com/databricks/databricks-sdk-py) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[DATABRICKS]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./databricks.md)*
+  - **(2026)** [Databricks CLI Repository](https://github.com/databricks/cli) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[DATABRICKS]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> — *Go to [Section](./databricks.md)*
+  - **(2026)** [Azure Databricks First-Party Architecture](https://learn.microsoft.com/en-us/azure/databricks/introduction) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[DATABRICKS]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./databricks.md)*
+  - **(2026)** [Delta Lake and UniForm Documentation](https://docs.delta.io/index.html) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[DATABRICKS]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./databricks.md)*
+  - **(2026)** [Databricks Unity Catalog Documentation](https://docs.databricks.com/aws/en/data-governance/unity-catalog) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[DATABRICKS]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./databricks.md)*
+  - **(2026)** [Databricks Asset Bundles (DABs) Documentation](https://docs.databricks.com/aws/en/dev-tools/bundles) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[DATABRICKS]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./databricks.md)*
+  - **(2026)** [Databricks Terraform Provider Documentation](https://registry.terraform.io/providers/databricks/databricks/latest/docs) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[DATABRICKS]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./databricks.md)*
+  - **(2026)** [Databricks Machine Learning and Mosaic AI Docs](https://docs.databricks.com/aws/en/machine-learning) 🌟 <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[DATABRICKS]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./databricks.md)*
 
 </details>
 
@@ -2059,7 +2141,7 @@ Resources indexed by their primary source language or document format.
 ## GPU {#gpu}
 
 <details markdown="1">
-<summary>Click to view top 60 of 413 resources under GPU</summary>
+<summary>Click to view top 60 of 414 resources under GPU</summary>
 
   - **(2026)** [==Securing Agents with NemoClaw and OpenShell (NVIDIA DLI S-FX-43)==](https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-43+V1) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [==AI for All: From Basics to GenAI Practice (NVIDIA Academy)==](https://www.nvidia.com/en-us/training/academy/course-detail/?id=course:15139849) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — *Go to [Section](./ai.md)*
@@ -2122,7 +2204,7 @@ Resources indexed by their primary source language or document format.
   - **(2026)** [**Dense vs. MoE Models: Active Parameters, Throughput, and When to Choose Each**](https://developer.nvidia.com/blog/dense-vs-moe-models-active-parameters-throughput-and-when-to-choose-each) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[INFERENCE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[MOE]</span> <span class='md-tag md-tag--primary'>[NEMOTRON]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**Why Specialization Is Inevitable**](https://huggingface.co/blog/Dharma-AI/why-specialization-is-inevitable) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-ARCHITECTURE]</span> <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--primary'>[DOMAIN-SPECIFIC-AI]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[SLM]</span> — *Go to [Section](./ai-agents-mcp.md)*
 
-*... and 353 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
+*... and 354 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>
@@ -2309,7 +2391,7 @@ Resources indexed by their primary source language or document format.
 ## IAC {#iac}
 
 <details markdown="1">
-<summary>Click to view 55 resources under IAC</summary>
+<summary>Click to view top 60 of 68 resources under IAC</summary>
 
   - **(2026)** [==OpenTofu Official GitHub Repository==](https://github.com/opentofu/opentofu) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[TERRAFORM]</span> — *Go to [Section](./iac.md)*
   - **(2026)** [==bridgecrewio/checkov: Policy-as-Code Static Analysis for Terraform==](https://github.com/bridgecrewio/checkov) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag md-tag--primary'>[TERRAFORM]</span> — *Go to [Section](./kubernetes-tools.md)*
@@ -2366,7 +2448,13 @@ Resources indexed by their primary source language or document format.
   - **(2026)** [**indent-com/terrafound**](https://github.com/indent-com/terrafound) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AGENT-SKILLS]</span> <span class='md-tag md-tag--primary'>[AWS]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[TERRAFORM]</span> — *Go to [Section](./aws-iac.md)*
   - **(2026)** [kadet-hub](https://kadet-hub.org) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[KUBERNETES]</span> <span class='md-tag md-tag--primary'>[YAML]</span> — *Go to [Section](./yaml.md)*
   - **(2021)** [ansible.com: What's new in Ansible Automation Platform 2: automation content navigator](https://www.redhat.com/en/blog/whats-new-in-ansible-automation-platform-2-automation-content-navigator) 🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[IAC]</span> — *Go to [Section](./ansible.md)*
+  - **(2026)** [ClickHouse Real-Time OLAP](https://github.com/ClickHouse/ClickHouse) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [dbt (Data Build Tool)](https://github.com/dbt-labs/dbt) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [SQLMesh Data Transformation Framework](https://github.com/SQLMesh/sqlmesh) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [Snowflake Terraform Provider GitHub](https://github.com/snowflakedb/terraform-provider-snowflake) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[SNOWFLAKE]</span> — *Go to [Section](./snowflake.md)*
+  - **(2026)** [Schemachange Database Change Management](https://github.com/Snowflake-Labs/schemachange) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[SNOWFLAKE]</span> — *Go to [Section](./snowflake.md)*
 
+*... and 8 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>
@@ -2470,6 +2558,60 @@ Resources indexed by their primary source language or document format.
 
 <div class="v2-tag-section" markdown="1">
 
+## Lakehouse {#lakehouse}
+
+<details markdown="1">
+<summary>Click to view 42 resources under Lakehouse</summary>
+
+  - **(2026)** [Delta Lake GitHub Repository](https://github.com/delta-io/delta) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[DATABRICKS]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./databricks.md)*
+  - **(2026)** [MLflow 3 Open-Source AI and LLM Platform](https://github.com/mlflow/mlflow) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[DATABRICKS]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> — *Go to [Section](./databricks.md)*
+  - **(2026)** [Apache Iceberg GitHub](https://github.com/apache/iceberg) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [Apache Doris Real-Time Analytical DB](https://github.com/apache/doris) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [ClickHouse Real-Time OLAP](https://github.com/ClickHouse/ClickHouse) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [StarRocks MPP Lakehouse Engine](https://github.com/StarRocks/starrocks) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [Trino Federated SQL Engine](https://github.com/trinodb/trino) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [Dagster Asset-Centric Data Orchestrator](https://github.com/dagster-io/dagster) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [dbt (Data Build Tool)](https://github.com/dbt-labs/dbt) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [DuckDB In-Process Analytical SQL Engine](https://github.com/duckdb/duckdb) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [Apache Hudi GitHub](https://github.com/apache/hudi) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [Unity Catalog Open Source](https://github.com/unitycatalog/unitycatalog) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[DATABRICKS]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./databricks.md)*
+  - **(2026)** [SQLMesh Data Transformation Framework](https://github.com/SQLMesh/sqlmesh) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [Kubeflow Spark Operator for Kubernetes](https://github.com/kubeflow/spark-operator) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [Apache Polaris (Incubating)](https://github.com/apache/polaris) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[SNOWFLAKE]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [Snowflake Terraform Provider GitHub](https://github.com/snowflakedb/terraform-provider-snowflake) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[SNOWFLAKE]</span> — *Go to [Section](./snowflake.md)*
+  - **(2026)** [Schemachange Database Change Management](https://github.com/Snowflake-Labs/schemachange) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[SNOWFLAKE]</span> — *Go to [Section](./snowflake.md)*
+  - **(2026)** [Databricks Terraform Provider GitHub](https://github.com/databricks/terraform-provider-databricks) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[DATABRICKS]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./databricks.md)*
+  - **(2026)** [Databricks Python SDK](https://github.com/databricks/databricks-sdk-py) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[DATABRICKS]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./databricks.md)*
+  - **(2026)** [Databricks CLI Repository](https://github.com/databricks/cli) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[DATABRICKS]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> — *Go to [Section](./databricks.md)*
+  - **(2026)** [ClickHouse Operator for Kubernetes](https://github.com/ClickHouse/clickhouse-operator) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [Snowflake CLI (`snow`) Repository](https://github.com/snowflakedb/snowflake-cli) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> <span class='md-tag md-tag--primary'>[SNOWFLAKE]</span> — *Go to [Section](./snowflake.md)*
+  - **(2026)** [Snowflake Labs MCP Server](https://github.com/Snowflake-Labs/mcp) 🌟 <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[MCP]</span> <span class='md-tag md-tag--primary'>[SNOWFLAKE]</span> — *Go to [Section](./snowflake.md)*
+  - **(2026)** [Azure Databricks First-Party Architecture](https://learn.microsoft.com/en-us/azure/databricks/introduction) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[DATABRICKS]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./databricks.md)*
+  - **(2026)** [Delta Lake and UniForm Documentation](https://docs.delta.io/index.html) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[DATABRICKS]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./databricks.md)*
+  - **(2026)** [Databricks Unity Catalog Documentation](https://docs.databricks.com/aws/en/data-governance/unity-catalog) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[DATABRICKS]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./databricks.md)*
+  - **(2026)** [Databricks Asset Bundles (DABs) Documentation](https://docs.databricks.com/aws/en/dev-tools/bundles) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[DATABRICKS]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./databricks.md)*
+  - **(2026)** [Databricks Terraform Provider Documentation](https://registry.terraform.io/providers/databricks/databricks/latest/docs) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[DATABRICKS]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./databricks.md)*
+  - **(2026)** [Databricks Machine Learning and Mosaic AI Docs](https://docs.databricks.com/aws/en/machine-learning) 🌟 <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[DATABRICKS]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./databricks.md)*
+  - **(2026)** [Apache Iceberg Documentation](https://iceberg.apache.org/docs/latest) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [Amazon Redshift Serverless Documentation](https://docs.aws.amazon.com/redshift/latest/mgmt/welcome.html) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [Amazon S3 Tables (Managed Iceberg)](https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-tables.html) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [Databricks Documentation](https://docs.databricks.com/aws/en) 🌟 <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [Google BigQuery and BigLake Documentation](https://docs.cloud.google.com/bigquery/docs/introduction) 🌟 <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [Microsoft Fabric and OneLake Overview](https://learn.microsoft.com/en-us/fabric/fundamentals/microsoft-fabric-overview) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [Snowflake Key Concepts and Architecture](https://docs.snowflake.com/en/user-guide/intro-key-concepts) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[SNOWFLAKE]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [Apache Polaris Documentation](https://polaris.apache.org) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[SNOWFLAKE]</span> — *Go to [Section](./snowflake.md)*
+  - **(2026)** [Snowflake Native Apache Iceberg Tables](https://docs.snowflake.com/en/user-guide/tables-iceberg) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[SNOWFLAKE]</span> — *Go to [Section](./snowflake.md)*
+  - **(2026)** [Snowpark Container Services (SPCS) Overview](https://docs.snowflake.com/en/developer-guide/snowpark-container-services/overview) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[SNOWFLAKE]</span> — *Go to [Section](./snowflake.md)*
+  - **(2026)** [dbt Documentation for Snowflake](https://docs.getdbt.com) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[SNOWFLAKE]</span> — *Go to [Section](./snowflake.md)*
+  - **(2026)** [Snowflake Terraform Provider Documentation](https://registry.terraform.io/providers/snowflakedb/snowflake/latest/docs) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[SNOWFLAKE]</span> — *Go to [Section](./snowflake.md)*
+  - **(2026)** [Snowflake Cortex AISQL Search and Analyst](https://docs.snowflake.com/en/user-guide/snowflake-cortex/aisql) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[SNOWFLAKE]</span> — *Go to [Section](./snowflake.md)*
+
+</details>
+
+</div>
+
+<div class="v2-tag-section" markdown="1">
+
 ## Llm-Ops {#llm-ops}
 
 <details markdown="1">
@@ -2506,7 +2648,7 @@ Resources indexed by their primary source language or document format.
 ## LLM {#llm}
 
 <details markdown="1">
-<summary>Click to view top 60 of 297 resources under LLM</summary>
+<summary>Click to view top 60 of 300 resources under LLM</summary>
 
   - **(2026)** [==Google Agent Development Kit (ADK)==](https://github.com/google/adk-python) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI]</span> <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./GoogleCloudPlatform.md)*
   - **(2026)** [==Alibaba Open Code Review==](https://github.com/alibaba/open-code-review) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[CODE-REVIEW]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[DEVSECOPS]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[SKILLS]</span> — *Go to [Section](./agentic-ai-stack.md)*
@@ -2569,7 +2711,7 @@ Resources indexed by their primary source language or document format.
   - **(2026)** [**How Full-Stack NIM Optimizations Deliver 2.5X More Users on Nemotron-3 Ultra**](https://developer.nvidia.com/blog/how-full-stack-nim-optimizations-deliver-2-5x-more-users-on-nemotron-3-ultra) 🌟🌟🌟🌟 <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[INFERENCE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[MICROSERVICES]</span> <span class='md-tag md-tag--primary'>[NIM]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**When to Use Encode-Prefill-Decode Disaggregation to Accelerate Multimodal Model Serving**](https://developer.nvidia.com/blog/when-to-use-encode-prefill-decode-disaggregation-to-accelerate-multimodal-model-serving) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[DISAGGREGATION]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[INFERENCE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[MULTIMODAL]</span> — *Go to [Section](./ai-agents-mcp.md)*
 
-*... and 237 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
+*... and 240 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>
@@ -2610,7 +2752,7 @@ Resources indexed by their primary source language or document format.
 ## MCP {#mcp}
 
 <details markdown="1">
-<summary>Click to view top 60 of 322 resources under MCP</summary>
+<summary>Click to view top 60 of 325 resources under MCP</summary>
 
   - **(2026)** [==Google Agent Development Kit (ADK)==](https://github.com/google/adk-python) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI]</span> <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./GoogleCloudPlatform.md)*
   - **(2026)** [==AI Agents for Beginners (Microsoft)==](https://github.com/microsoft/ai-agents-for-beginners) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI]</span> <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./ai-agents-mcp.md)*
@@ -2673,7 +2815,7 @@ Resources indexed by their primary source language or document format.
   - **(2026)** [Graphiti Core v0.32.0 - Bi-Temporal Knowledge Graph Engine](https://github.com/getzep/graphiti/releases/tag/v0.32.0) 🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[GRAPHRAG]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./ai-rag-okf.md)*
   - **(2026)** [drawio-skill: AI Agent Skill for Editable and CI-Tested Architecture Diagrams](https://github.com/Agents365-ai/drawio-skill) 🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./cloud-arch-diagrams.md)*
 
-*... and 262 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
+*... and 265 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>
@@ -2750,7 +2892,7 @@ Resources indexed by their primary source language or document format.
 ## MLOPS {#mlops}
 
 <details markdown="1">
-<summary>Click to view top 60 of 100 resources under MLOPS</summary>
+<summary>Click to view top 60 of 102 resources under MLOPS</summary>
 
   - **(2026)** [==kubeflow==](https://www.kubeflow.org) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> — *Go to [Section](./jenkins-alternatives.md)*
   - **(2026)** [==Red Hat OpenShift AI (RHOAI)==](https://www.redhat.com/en/products/ai/openshift-ai) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — *Go to [Section](./enterprise-ai-platforms.md)*
@@ -2813,7 +2955,7 @@ Resources indexed by their primary source language or document format.
   - **(2026)** [4 MLOps Best Practices for Building AI Training Clusters](https://wf.coreweave.com/blog/mlops-best-practices-for-ai-training-clusters) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> — *Go to [Section](./mlops.md)*
   - **(2026)** [E2E Networks: Listed Indian TIR AI Cloud Platform](https://www.e2enetworks.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — *Go to [Section](./neoclouds-apac.md)*
 
-*... and 40 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
+*... and 42 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>
@@ -3618,6 +3760,30 @@ Resources indexed by their primary source language or document format.
   - **(2026)** [**Why Specialization Is Inevitable**](https://huggingface.co/blog/Dharma-AI/why-specialization-is-inevitable) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-ARCHITECTURE]</span> <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--primary'>[DOMAIN-SPECIFIC-AI]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[SLM]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**Newer Models, Same Advantage**](https://huggingface.co/blog/Dharma-AI/newer-models-same-advantages) 🌟🌟🌟🌟 <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[FINE-TUNING]</span> <span class='md-tag md-tag--primary'>[OCR]</span> <span class='md-tag md-tag--primary'>[SLM]</span> <span class='md-tag md-tag--primary'>[SPECIALIZATION]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**How Specializing the Vocabulary of SLMs Can Cut Inference Cost by 77% in Real Applications**](https://huggingface.co/blog/Dharma-AI/vocabx-vocabulary-specialization) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[FINETUNING]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[INFERENCE]</span> <span class='md-tag md-tag--primary'>[MODEL-OPTIMIZATION]</span> <span class='md-tag md-tag--primary'>[SLM]</span> — *Go to [Section](./ai-agents-mcp.md)*
+
+</details>
+
+</div>
+
+<div class="v2-tag-section" markdown="1">
+
+## Snowflake {#snowflake}
+
+<details markdown="1">
+<summary>Click to view 12 resources under Snowflake</summary>
+
+  - **(2026)** [Apache Polaris (Incubating)](https://github.com/apache/polaris) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[SNOWFLAKE]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [Snowflake Terraform Provider GitHub](https://github.com/snowflakedb/terraform-provider-snowflake) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[SNOWFLAKE]</span> — *Go to [Section](./snowflake.md)*
+  - **(2026)** [Schemachange Database Change Management](https://github.com/Snowflake-Labs/schemachange) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[SNOWFLAKE]</span> — *Go to [Section](./snowflake.md)*
+  - **(2026)** [Snowflake CLI (`snow`) Repository](https://github.com/snowflakedb/snowflake-cli) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--critical'>[LEGACY]</span> <span class='md-tag md-tag--primary'>[SNOWFLAKE]</span> — *Go to [Section](./snowflake.md)*
+  - **(2026)** [Snowflake Labs MCP Server](https://github.com/Snowflake-Labs/mcp) 🌟 <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[MCP]</span> <span class='md-tag md-tag--primary'>[SNOWFLAKE]</span> — *Go to [Section](./snowflake.md)*
+  - **(2026)** [Snowflake Key Concepts and Architecture](https://docs.snowflake.com/en/user-guide/intro-key-concepts) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[SNOWFLAKE]</span> — *Go to [Section](./lakehouse-data-platforms.md)*
+  - **(2026)** [Apache Polaris Documentation](https://polaris.apache.org) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[SNOWFLAKE]</span> — *Go to [Section](./snowflake.md)*
+  - **(2026)** [Snowflake Native Apache Iceberg Tables](https://docs.snowflake.com/en/user-guide/tables-iceberg) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[SNOWFLAKE]</span> — *Go to [Section](./snowflake.md)*
+  - **(2026)** [Snowpark Container Services (SPCS) Overview](https://docs.snowflake.com/en/developer-guide/snowpark-container-services/overview) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[SNOWFLAKE]</span> — *Go to [Section](./snowflake.md)*
+  - **(2026)** [dbt Documentation for Snowflake](https://docs.getdbt.com) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[SNOWFLAKE]</span> — *Go to [Section](./snowflake.md)*
+  - **(2026)** [Snowflake Terraform Provider Documentation](https://registry.terraform.io/providers/snowflakedb/snowflake/latest/docs) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[SNOWFLAKE]</span> — *Go to [Section](./snowflake.md)*
+  - **(2026)** [Snowflake Cortex AISQL Search and Analyst](https://docs.snowflake.com/en/user-guide/snowflake-cortex/aisql) 🌟 <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[SNOWFLAKE]</span> — *Go to [Section](./snowflake.md)*
 
 </details>
 

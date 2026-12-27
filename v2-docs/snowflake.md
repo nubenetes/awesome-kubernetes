@@ -1,0 +1,169 @@
+---
+type: curation-hub
+okf_version: "0.3"
+name: "Snowflake AI Data Cloud: Virtual Warehouses, Iceberg, Containers, IaC and Cortex AI"
+dimension: "Data & Advanced Analytics"
+resource_count: 12
+fresh_2025_2026_count: 12
+trust: verified
+freshness: active
+provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/snowflake.md"
+description: "Curated, AI-ranked Snowflake AI Data Cloud resources for the 2026 Cloud Native architect: top-tier tools, guides and references (Data & Advanced Analytics)."
+search:
+  boost: 2
+---
+# Snowflake AI Data Cloud: Virtual Warehouses, Iceberg, Containers, IaC and Cortex AI
+
+<div class="v2-cat-intel" markdown="0">
+<div class="v2-cat-intel__stats"><span class="v2-intel-chip v2-intel-chip--dim">Data &amp; Advanced Analytics</span><span class="v2-intel-chip"><strong>12</strong> Curated</span><span class="v2-intel-chip v2-intel-chip--fresh"><strong>12</strong> Fresh (2025–2026)</span><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-snowflake-enterprise-reference-architecture-shared-data-warehouses-iceberg-snowpark-container-services-terraform-and-cortex-ai">📐 1 Blueprint ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 12 Links ↓</a><a class="v2-intel-v1" href="/v1/snowflake/">📚 V1 Archive ↗</a></div>
+</div>
+
+!!! abstract "Deep-Dive Topic Pages"
+    [Cloud Data Platforms & Open Lakehouse](lakehouse-data-platforms.md) · [Databricks & Lakehouse Platform](databricks.md) · [Databases & Liquibase/CDC](databases.md) · [Terraform / OpenTofu](terraform.md) · [AI Agents & MCP](ai-agents-mcp.md) · [Cloud FinOps](finops.md) · [Kubernetes Big Data](kubernetes-bigdata.md)
+
+## Architectural Blueprint: Snowflake Enterprise Reference Architecture — Shared-Data Warehouses, Iceberg, Snowpark Container Services, Terraform and Cortex AI
+
+!!! info "Pure SaaS 3-Layer Simplicity — Now With Managed Kubernetes (SPCS) and Open Apache Iceberg"
+    **[Snowflake](https://docs.snowflake.com/en/user-guide/intro-key-concepts)** eliminates VM patching, VPC subnet sizing, and Spark cluster tuning by separating **centralized compressed storage** (native micro-partitions or open **[Apache Iceberg](https://docs.snowflake.com/en/user-guide/tables-iceberg)** tables in your bucket), **isolated T-shirt Virtual Warehouses** (`XS=1`, `S=2`, `M=4`, `L=8`, `XL=16` credits/hr), and an always-on **Cloud Services and Horizon Catalog** brain. With **[Snowpark Container Services (`SPCS`)](https://docs.snowflake.com/en/developer-guide/snowpark-container-services/overview)**, Kubernetes engineers can deploy standard OCI Docker containers and GPU workloads directly inside Snowflake with zero data egress.
+
+### 1. Snowpark Container Services (`SPCS`) for Kubernetes Engineers
+
+Think of **SPCS** as a governed, single-tenant managed Kubernetes runtime sitting next to your data warehouse tables:
+
+| Kubernetes Concept | Snowflake SPCS Equivalent | Operational Benefit |
+| :--- | :--- | :--- |
+| **Container Registry (`ACR`/`ECR`/`Harbor`)** | **Snowflake Image Repository** | Governed by the same Snowflake RBAC roles as SQL tables |
+| **Node Pool (`AKS`/`EKS`/`Karpenter`)** | **Compute Pool (`CPU_X64_*` / `GPU_NV_*`)** | Elastic auto-suspend pools with per-second credit billing |
+| **`Pod` / `Deployment` YAML** | **SPCS Service Spec YAML** | Standard OCI image, probes, mounts, secret injection, public/internal endpoints |
+| **Default-Deny `NetworkPolicy`** | **External Access Integrations** | All outbound egress blocked unless domains/APIs are explicitly allow-listed |
+
+### 2. Minimal IaC and SPCS Manifests (`Terraform` + `Service Spec`, Placeholders Only)
+
+```hcl
+# Platform layer via snowflakedb/snowflake (key-pair/OIDC auth — zero ACCOUNTADMIN in CI)
+resource "snowflake_resource_monitor" "etl_cap" {
+  name         = "RM_ETL_MONTHLY"
+  credit_quota = 250
+  frequency    = "MONTHLY"
+  notify_triggers            = [75]
+  suspend_triggers           = [95]
+  suspend_immediate_triggers = [100]
+}
+
+resource "snowflake_warehouse" "etl_wh" {
+  name                         = "PROD_ETL_WH"
+  warehouse_size               = "SMALL"
+  auto_suspend                 = 60
+  auto_resume                  = true
+  initially_suspended          = true
+  statement_timeout_in_seconds = 1800
+  resource_monitor             = snowflake_resource_monitor.etl_cap.name
+}
+```
+
+```yaml
+# spcs-api-service.yaml — Deploy an OCI container inside Snowflake with zero data egress
+spec:
+  containers:
+    - name: analytics-api
+      image: /prod_db/apps/image_repo/analytics-api:1.0.0
+      env:
+        SNOWFLAKE_WAREHOUSE: PROD_BI_WH
+      readinessProbe:
+        port: 8000
+        path: /healthz
+      resources:
+        requests: { memory: 2Gi, cpu: 1 }
+        limits: { memory: 4Gi, cpu: 2 }
+  endpoints:
+    - name: api
+      port: 8000
+      public: false
+```
+
+### 3. Credit FinOps Traps and Zero-Trust Guardrails
+
+1. **60-Second Minimum Billing &amp; Chatty Polling:** Every warehouse wake-up bills a minimum of **60 seconds** even for a `0.2s` query. Health probes, Grafana panels, or BI auto-refresh hitting every 2 minutes keep warehouses billed continuously — route health checks elsewhere and enforce `auto_suspend = 60` + `initially_suspended = true`.
+2. **Missing Resource Monitors &amp; Statement Timeouts:** Always attach a **`snowflake_resource_monitor`** (`notify` at `75%`, `suspend` at `95%`, `suspend_immediate` at `100%`) and `statement_timeout_in_seconds <= 1800` to block runaway Cartesian joins.
+3. **Permanent Staging Table Fail-Safe Bloat:** Hourly truncated/reloaded staging tables created as permanent retain **Time Travel + 7-day Fail-Safe** storage silently. Declare staging/scratch schemas as **`TRANSIENT`** (0-day Fail-Safe) and save `90-day` Time Travel exclusively for Gold tables.
+4. **`ACCOUNTADMIN` Daily-Use Anti-Pattern:** Never run Terraform, `dbt`, CI pipelines, or analysts as `ACCOUNTADMIN`. Adopt functional RBAC roles (`SYSADMIN`/`SECURITYADMIN` separation, scoped service users with **RSA key-pair or OIDC Workload Identity** auth) and store shared Gold tables in **[Apache Iceberg](https://docs.snowflake.com/en/user-guide/tables-iceberg)** + **[Apache Polaris](https://polaris.apache.org/)** to eliminate lock-in.
+
+<center markdown="1">
+
+[![Snowflake AI Data Cloud Reference Architecture — 3-Layer Warehouses, Iceberg, SPCS Managed Kubernetes, Cortex AI and FinOps by Nubenetes](/images/nubenetes_snowflake_architecture_spcs_iac_cortex.svg)](/images/nubenetes_snowflake_architecture_spcs_iac_cortex.svg)
+
+</center>
+
+*Official References (HTTP-200 Verified):* **[Snowflake Key Concepts](https://docs.snowflake.com/en/user-guide/intro-key-concepts)** · **[Native Apache Iceberg Tables](https://docs.snowflake.com/en/user-guide/tables-iceberg)** · **[Apache Polaris Docs](https://polaris.apache.org/)** · **[Snowpark Container Services (SPCS)](https://docs.snowflake.com/en/developer-guide/snowpark-container-services/overview)** · **[Terraform Provider Docs](https://registry.terraform.io/providers/snowflakedb/snowflake/latest/docs)** · **[Snowflake CLI (`snow`)](https://github.com/snowflakedb/snowflake-cli)** · **[Schemachange](https://github.com/Snowflake-Labs/schemachange)** · **[dbt Docs](https://docs.getdbt.com/)** · **[Cortex AISQL &amp; Analyst](https://docs.snowflake.com/en/user-guide/snowflake-cortex/aisql)** · **[Snowflake Labs MCP Server](https://github.com/Snowflake-Labs/mcp)**.
+
+*Cross-Linked Hubs:* [Cloud Data Platforms and Open Lakehouse](lakehouse-data-platforms.md) · [Databricks and Lakehouse Platform](databricks.md) · [Databases and Liquibase/CDC](databases.md) · [Terraform / OpenTofu](terraform.md) · [Cloud FinOps](finops.md) · [AI Agents and MCP](ai-agents-mcp.md).
+
+
+
+## Essential Picks
+
+<div class="v2-top-picks" markdown="0">
+<article class="v2-pick-card">
+  <div class="v2-pick-card__head"><span class="v2-pick-card__badge">DE FACTO STANDARD</span><span class="v2-pick-card__meta">⭐ 2.2k · 2026</span></div>
+  <div class="v2-pick-card__title"><a href="https://github.com/apache/polaris" target="_blank" rel="noopener noreferrer">Apache Polaris (Incubating)</a></div>
+  <p class="v2-pick-card__desc">Open-source Apache Iceberg REST Catalog (Apache-2.0) enabling multi-engine interoperability with centralized RBAC, credential vending, and...</p>
+</article>
+<article class="v2-pick-card">
+  <div class="v2-pick-card__head"><span class="v2-pick-card__badge">DE FACTO STANDARD</span><span class="v2-pick-card__meta">🌟 · 2026</span></div>
+  <div class="v2-pick-card__title"><a href="https://polaris.apache.org" target="_blank" rel="noopener noreferrer">Apache Polaris Documentation</a></div>
+  <p class="v2-pick-card__desc">Official docs for Apache Polaris, the open-source Iceberg REST Catalog donated by Snowflake to standardize cross-engine table discovery, RBAC, and...</p>
+</article>
+<article class="v2-pick-card">
+  <div class="v2-pick-card__head"><span class="v2-pick-card__badge">DE FACTO STANDARD</span><span class="v2-pick-card__meta">🌟 · 2026</span></div>
+  <div class="v2-pick-card__title"><a href="https://docs.getdbt.com" target="_blank" rel="noopener noreferrer">dbt Documentation for Snowflake</a></div>
+  <p class="v2-pick-card__desc">Authoritative reference for implementing modular SQL analytics models, automated data-quality tests, CI slim-builds, and semantic documentation on...</p>
+</article>
+<article class="v2-pick-card">
+  <div class="v2-pick-card__head"><span class="v2-pick-card__badge">DE FACTO STANDARD</span><span class="v2-pick-card__meta">⭐ 683 · 2026</span></div>
+  <div class="v2-pick-card__title"><a href="https://github.com/Snowflake-Labs/schemachange" target="_blank" rel="noopener noreferrer">Schemachange Database Change Management</a></div>
+  <p class="v2-pick-card__desc">Lightweight Python-based Database DevOps tool (Apache-2.0) implementing versioned and repeatable SQL migrations (V1.1.sql, R.sql) with Jinja...</p>
+</article>
+<article class="v2-pick-card">
+  <div class="v2-pick-card__head"><span class="v2-pick-card__badge">DE FACTO STANDARD</span><span class="v2-pick-card__meta">🌟 · 2026</span></div>
+  <div class="v2-pick-card__title"><a href="https://docs.snowflake.com/en/user-guide/snowflake-cortex/aisql" target="_blank" rel="noopener noreferrer">Snowflake Cortex AISQL Search and Analyst</a></div>
+  <p class="v2-pick-card__desc">Official guide to Snowflake&#x27;s serverless in-platform GenAI suite covering SQL-native LLM inference (AISQL), hybrid vector/keyword RAG (Cortex...</p>
+</article>
+<article class="v2-pick-card">
+  <div class="v2-pick-card__head"><span class="v2-pick-card__badge">DE FACTO STANDARD</span><span class="v2-pick-card__meta">🌟 · 2026</span></div>
+  <div class="v2-pick-card__title"><a href="https://docs.snowflake.com/en/user-guide/intro-key-concepts" target="_blank" rel="noopener noreferrer">Snowflake Key Concepts and Architecture</a></div>
+  <p class="v2-pick-card__desc">Canonical reference for Snowflake&#x27;s decoupled three-layer architecture (centralized columnar storage, isolated Virtual Warehouses, and Cloud...</p>
+</article>
+</div>
+
+<div id="curated-resources" class="v2-resources-start"></div>
+
+## 3. Infrastructure As Code Terraform CLI And Declarative Schema Gitops
+
+  - **(2026)** [Snowflake Terraform Provider GitHub](https://github.com/snowflakedb/terraform-provider-snowflake) <span class='md-tag md-tag--info'>⭐ 704</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-12-23'>🟢 2026-12</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag v2-tag-hidden' hidden>[LAKEHOUSE]</span> <span class='md-tag v2-tag-hidden' hidden>[SNOWFLAKE]</span> — Official repository (`Apache-2.0`) containing provider source code, v1/v2 resource migration guides, key-pair/OIDC Workload Identity authentication setups, and Terraform best practices for separating platform RBAC from schema objects.
+  - **(2026)** [Schemachange Database Change Management](https://github.com/Snowflake-Labs/schemachange) <span class='md-tag md-tag--info'>⭐ 683</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-12-26'>🟢 2026-12</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag v2-tag-hidden' hidden>[LAKEHOUSE]</span> <span class='md-tag v2-tag-hidden' hidden>[SNOWFLAKE]</span> — Lightweight Python-based Database DevOps tool (`Apache-2.0`) implementing versioned and repeatable SQL migrations (`V1.1__*.sql`, `R__*.sql`) with Jinja templating for Snowflake CI/CD pipelines alongside Liquibase and Flyway.
+  - **(2026)** [Snowflake CLI (`snow`) Repository](https://github.com/snowflakedb/snowflake-cli) <span class='md-tag md-tag--info'>⭐ 275</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-12-23'>🟢 2026-12</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag v2-tag-hidden' hidden>[LAKEHOUSE]</span> <span class='md-tag v2-tag-hidden' hidden>[SNOWFLAKE]</span> — Official open-source CLI (`Apache-2.0`) replacing legacy SnowSQL for developer and CI/CD workflows—managing SPCS container builds/deploys, Snowflake Native Apps, Snowpark Python functions, Streamlit in Snowflake, and declarative Git deployments.
+  - **(2026)** [dbt Documentation for Snowflake](https://docs.getdbt.com) 🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag v2-tag-hidden' hidden>[LAKEHOUSE]</span> <span class='md-tag v2-tag-hidden' hidden>[SNOWFLAKE]</span> — Authoritative reference for implementing modular SQL analytics models, automated data-quality tests, CI slim-builds, and semantic documentation on top of Snowflake Virtual Warehouses and Dynamic Tables.
+  - **(2026)** [Snowflake Terraform Provider Documentation](https://registry.terraform.io/providers/snowflakedb/snowflake/latest/docs) 🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag v2-tag-hidden' hidden>[LAKEHOUSE]</span> <span class='md-tag v2-tag-hidden' hidden>[SNOWFLAKE]</span> — Official Terraform and OpenTofu provider registry docs for managing databases, schemas, Virtual Warehouses (`AUTO_SUSPEND`, multi-cluster limits), Resource Monitors, functional RBAC roles, network policies, masking policies, and service users via GitOps.
+## 1. Multi-cluster Shared-data Architecture And Open Iceberg Tables
+
+  - **(2026)** [Apache Polaris Documentation](https://polaris.apache.org) 🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag v2-tag-hidden' hidden>[SNOWFLAKE]</span> — Official docs for Apache Polaris, the open-source Iceberg REST Catalog donated by Snowflake to standardize cross-engine table discovery, RBAC, and short-lived credential vending across Snowflake Open Catalog, Spark, Trino, Flink, and PyIceberg.
+  - **(2026)** [Snowflake Native Apache Iceberg Tables](https://docs.snowflake.com/en/user-guide/tables-iceberg) 🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag v2-tag-hidden' hidden>[SNOWFLAKE]</span> — Official guide to storing Parquet data and Iceberg metadata inside customer-owned AWS S3, Azure ADLS Gen2, or Google Cloud Storage buckets while retaining Snowflake performance, governance, and bi-directional interoperability with Databricks, Trino, Spark, and DuckDB.
+## 4. Cortex AI Semantic Models And Managed MCP Agents
+
+  - **(2026)** [Snowflake Labs MCP Server](https://github.com/Snowflake-Labs/mcp) <span class='md-tag md-tag--info'>⭐ 302</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-05-15'>🟢 2026-05</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[MCP]</span> <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag v2-tag-hidden' hidden>[DATA-PLATFORM]</span> <span class='md-tag v2-tag-hidden' hidden>[LAKEHOUSE]</span> <span class='md-tag v2-tag-hidden' hidden>[SNOWFLAKE]</span> — Official open-source Model Context Protocol (MCP) server (`Apache-2.0`) exposing Snowflake Cortex Search, Cortex Analyst semantic models, and governed SQL execution to external AI agents (Claude, Microsoft Foundry, custom apps) under strict least-privilege RBAC and audit logging.
+  - **(2026)** [Snowflake Cortex AISQL Search and Analyst](https://docs.snowflake.com/en/user-guide/snowflake-cortex/aisql) 🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag v2-tag-hidden' hidden>[LAKEHOUSE]</span> <span class='md-tag v2-tag-hidden' hidden>[SNOWFLAKE]</span> — Official guide to Snowflake's serverless in-platform GenAI suite covering SQL-native LLM inference (`AISQL`), hybrid vector/keyword RAG (`Cortex Search`), verified YAML semantic models for accurate Text-to-SQL (`Cortex Analyst`), and RBAC-scoped `Cortex Agents`.
+## 1. Open Table Formats And Metadata Catalogs
+
+  - **(2026)** [Apache Polaris (Incubating)](https://github.com/apache/polaris) <span class='md-tag md-tag--info'>⭐ 2.2k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-12-27'>🟢 2026-12</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag v2-tag-hidden' hidden>[SNOWFLAKE]</span> — Open-source Apache Iceberg REST Catalog (`Apache-2.0`) enabling multi-engine interoperability with centralized RBAC, credential vending, and cross-cloud governance. Supported closely by Snowflake Open Catalog to eliminate single-engine lock-in over shared Iceberg datasets.
+## 2. Managed Cloud Lakehouse And Warehouse Platforms
+
+  - **(2026)** [Snowflake Key Concepts and Architecture](https://docs.snowflake.com/en/user-guide/intro-key-concepts) 🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[DATA-PLATFORM]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> <span class='md-tag v2-tag-hidden' hidden>[SNOWFLAKE]</span> — Canonical reference for Snowflake's decoupled three-layer architecture (centralized columnar storage, isolated Virtual Warehouses, and Cloud Services layer), RBAC, zero-copy cloning, and Time Travel. See the dedicated Snowflake hub for SPCS containers, Terraform, and Cortex AI.
+## 2. Snowpark Container Services Managed Kubernetes Runtime
+
+  - **(2026)** [Snowpark Container Services (SPCS) Overview](https://docs.snowflake.com/en/developer-guide/snowpark-container-services/overview) 🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag v2-tag-hidden' hidden>[DATA-PLATFORM]</span> <span class='md-tag v2-tag-hidden' hidden>[LAKEHOUSE]</span> <span class='md-tag v2-tag-hidden' hidden>[SNOWFLAKE]</span> — Official guide to Snowflake's fully managed Kubernetes container runtime enabling teams to push standard OCI Docker images into a governed registry and run FastAPI backends, Ray/ML training jobs, vLLM inference, and AI agents on CPU or NVIDIA GPU compute pools directly beside enterprise data with default-deny egress.
+
+---
+💡 **Explore Related:** [Cloud Data Platforms & Open Lakehouse](./lakehouse-data-platforms.md) | [Databricks & Lakehouse Platform](./databricks.md) | [Databases](./databases.md)
+
+🔗 **See Also:** [AWS](./aws.md) | [Azure](./azure.md)
+
