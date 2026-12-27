@@ -30,6 +30,7 @@ discovery_sources:
     - topic:duckdb stars:>800
     - topic:trino stars:>500
     - topic:dbt stars:>800
+    - topic:airflow stars:>500
     databricks:
     - topic:databricks stars:>300
     - topic:delta-lake stars:>500
@@ -52,6 +53,7 @@ discovery_sources:
   - github.com duckdb
   - github.com trino
   - github.com dbt
+  - github.com apache airflow
   mcp_registry_url: https://registry.modelcontextprotocol.io/v0/servers?limit=100
   ecosystem_repos:
   - Snowflake-Labs/mcp
@@ -67,7 +69,7 @@ discovery_sources:
 pages:
   lakehouse-data-platforms:
     title: 'Cloud Data Platforms and Open Lakehouse: Architecture, Engines and IaC'
-    lead: Curated, live-verified pillar for **Cloud Data Platforms and Open Lakehouse architectures** — bridging **DevOps, SRE, Kubernetes, Platform Engineering, Infrastructure as Code (Terraform/OpenTofu), FinOps, and Agentic AI (RAG and MCP)**. Covers open table formats (`Apache Iceberg`, `Delta Lake`, `Apache Hudi`), open catalogs (`Unity Catalog`, `Apache Polaris`), managed SaaS lakehouses (`Databricks`, `Snowflake`, `Microsoft Fabric`, `BigQuery`, `Redshift/S3 Tables`), and Kubernetes/on-premises engines (`ClickHouse`, `Trino`, `StarRocks`, `Apache Doris`, `DuckDB`, `Kubeflow Spark Operator`).
+    lead: Curated, live-verified pillar for **Cloud Data Platforms and Open Lakehouse architectures** — bridging **DevOps, SRE, Kubernetes, Platform Engineering, Infrastructure as Code (Terraform/OpenTofu), FinOps, and Agentic AI (RAG and MCP)**. Covers open table formats (`Apache Iceberg`, `Delta Lake`, `Apache Hudi`), open catalogs (`Unity Catalog`, `Apache Polaris`), managed SaaS lakehouses (`Databricks`, `Snowflake`, `Microsoft Fabric`, `BigQuery`, `Redshift/S3 Tables`), and Kubernetes/on-premises engines and orchestrators (`ClickHouse`, `Trino`, `StarRocks`, `Apache Doris`, `DuckDB`, `Kubeflow Spark Operator`, `Apache Airflow`, `Dagster`, `dbt`).
     overview_body: 'Modern analytical platforms decouple **cheap durable object storage** (`S3`, `ADLS Gen2`, `GCS`, or on-premises `MinIO`/`Ceph`) from **elastic stateless compute** (`Databricks`, `Snowflake`, `BigQuery`, `Trino`, `ClickHouse`, `Spark`) using open ACID table formats (`Apache Iceberg`, `Delta Lake`) and shared governance catalogs (`Unity Catalog`, `Apache Polaris`, `Horizon`). For Cloud Native and SRE teams, these platforms often represent the **#1 or #2 cloud bill**, require the exact same **VPC/VNet PrivateLink, CMK, SCIM, and Terraform Landing Zone guardrails** as Kubernetes, and provide the governed semantic/MCP layer that prevents enterprise AI agents from hallucinating KPIs.'
     mermaid: "```mermaid\nflowchart LR\n    OLTP[\"OLTP & CDC<br/>Postgres, Debezium, Kafka\"] --> STORE[\"Object Storage<br/>S3, ADLS, GCS, MinIO\"]\n    STORE --> FMT[\"Open Table Format<br/>Iceberg, Delta, Hudi\"]\n    FMT --> CAT[\"Governance Catalog<br/>Unity, Polaris, Horizon\"]\n    CAT --> ENG[\"Elastic Compute<br/>Databricks, Snowflake,<br/>Trino, ClickHouse\"]\n    ENG --> OUT[\"Consumers<br/>dbt, BI, RAG, MCP Agents\"]\n```"
     svg_alt: Cloud Data Platforms and Open Lakehouse Ecosystem Architecture by Nubenetes
@@ -516,6 +518,43 @@ pages:
         - '[DATA]'
         best_fit: Asset-centric Python orchestrator with K8s launchers & SLAs
         summary: Declarative Python orchestrator (`Apache-2.0`) modeling pipelines as typed software-defined data assets with built-in lineage, partitions, freshness SLAs, Kubernetes run launchers, and native integrations for dbt, Databricks, Snowflake, Spark, and Iceberg.
+      - kind: repo
+        full_name: apache/airflow
+        url: https://github.com/apache/airflow
+        title: Apache Airflow 3 Workflow and Data Orchestrator
+        stars: 48095
+        prev_stars: 48095
+        delta_30d: 0
+        pushed_at: '2026-12-27'
+        language: Python
+        license: Apache-2.0
+        archived: false
+        pinned: true
+        v2_stars: 5
+        complexity: Intermediate
+        status: active
+        tags:
+        - '[DE FACTO STANDARD]'
+        - '[LAKEHOUSE]'
+        - '[DATA]'
+        best_fit: De facto DAG & event-driven asset orchestrator across K8s, OpenShift & clouds
+        summary: Industry-standard open-source workflow orchestrator (`Apache-2.0`) powering heterogeneous cross-system data and AI pipelines. Airflow 3.x introduces event-driven `@asset` scheduling, an isolated Task Execution API decoupling workers from direct Metadata DB access, `KubernetesExecutor` / `@task.kubernetes`, OpenLineage metadata emission, and 1,500+ providers spanning Databricks, Snowflake, Spark, dbt, AWS, Azure, and GCP.
+      - kind: doc
+        url: https://airflow.apache.org/docs/helm-chart/stable/index.html
+        title: Apache Airflow Official Kubernetes Helm Chart and 3.x Docs
+        http_status: 200
+        language: Docs
+        license: Official
+        pinned: true
+        v2_stars: 5
+        complexity: Intermediate
+        status: active
+        tags:
+        - '[DE FACTO STANDARD]'
+        - '[DOCUMENTATION]'
+        - '[LAKEHOUSE]'
+        best_fit: Production Helm deployment on AKS/EKS/GKE/OpenShift with KEDA & GitSync
+        summary: Official production Helm chart guide for running Apache Airflow on AKS, EKS, GKE, and Red Hat OpenShift (`restricted-v2` non-root SCC compatible), featuring `CeleryKubernetesExecutor` with KEDA autoscaling, GitSync/OCI DAG bundles, OIDC Workload Identity, and parity with managed cloud offerings (`AWS MWAA`, `Google Cloud Composer`, and `Microsoft Fabric Apache Airflow Jobs`).
     alumni: []
   databricks:
     title: 'Databricks and Lakehouse Platform: Unity Catalog, IaC, Kubernetes and Mosaic AI'

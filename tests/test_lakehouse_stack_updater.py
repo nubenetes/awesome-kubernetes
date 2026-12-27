@@ -87,6 +87,12 @@ class TestLakehouseStackUpdater(unittest.TestCase):
             classify_lakehouse_target({"full_name": "acme/lakekeeper", "description": "Apache Iceberg REST catalog written in Rust", "topics": ["apache-iceberg"]}),
             ("lakehouse-data-platforms", "formats"),
         )
+        self.assertEqual(
+            classify_lakehouse_target({"full_name": "apache/airflow", "description": "Workflow orchestrator for Databricks, Snowflake, and Kubernetes", "topics": ["airflow", "workflow"]}),
+            ("lakehouse-data-platforms", "transform"),
+        )
+        transform_pillar = next(p for p in self.registry["pages"]["lakehouse-data-platforms"]["pillars"] if p["id"] == "transform")
+        self.assertIn("apache/airflow", [item.get("full_name") for item in transform_pillar["items"]])
 
     def test_slot_cap_rotates_lowest_unpinned_to_alumni(self):
         reg = copy.deepcopy(self.registry)
