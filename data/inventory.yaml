@@ -803226,79 +803226,205 @@ https://www.nutanixbible.com:
   description: "\U0001F31F - Canonical technical reference detailing AHV internals,
     AOS write/read paths, Curator/Stargate/Medusa services, RF2/RF3 resiliency, Flow
     networking, Prism Central, and hybrid cloud NC2 designs."
+  year: '2026'
+  stars: 3
   ai_summary: Canonical technical reference detailing AHV internals, AOS write/read
     paths, Curator/Stargate/Medusa services, RF2/RF3 resiliency, Flow networking,
     Prism Central, and hybrid cloud NC2 designs.
-  year: '2026'
-  stars: 3
-  status: online
   language: English
   resource_type: Reference
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-27T19:45:47.931460+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - The Container Stack
   - Nutanix Cloud Platform, AHV & NKP
   - vSphere 8.0 EOGS October 2027 and Nutanix Architecture Overview
+  tags:
+  - '[EMERGING]'
+  - '[HYPERVISOR]'
   v1_locations:
   - docs/nutanix.md
   v2_locations:
   - nutanix.md
-  addition_method: manual
-  discovered_at: '2026-12-27T19:45:47.931460+01:00'
-  tags:
-  - '[EMERGING]'
-  - '[HYPERVISOR]'
+  youtube_mosaic: {}
 https://portal.nutanix.com:
   title: Nutanix Support and Documentation Portal
   description: "\U0001F31F - Official Broadcom-independent Nutanix documentation hub
     containing compatibility matrices, AOS/AHV release notes, security advisories,
     upgrade paths, and validated hardware reference architectures."
+  year: '2026'
+  stars: 3
   ai_summary: Official Broadcom-independent Nutanix documentation hub containing compatibility
     matrices, AOS/AHV release notes, security advisories, upgrade paths, and validated
     hardware reference architectures.
-  year: '2026'
-  stars: 3
-  status: online
   language: English
   resource_type: Reference
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-27T19:45:47.931510+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - The Container Stack
   - Nutanix Cloud Platform, AHV & NKP
   - vSphere 8.0 EOGS October 2027 and Nutanix Architecture Overview
+  tags:
+  - '[EMERGING]'
+  - '[HYPERVISOR]'
   v1_locations:
   - docs/nutanix.md
   v2_locations:
   - nutanix.md
-  addition_method: manual
-  discovered_at: '2026-12-27T19:45:47.931510+01:00'
-  tags:
-  - '[EMERGING]'
-  - '[HYPERVISOR]'
+  youtube_mosaic: {}
 https://www.nutanix.dev:
   title: Nutanix Developer Portal (v4 APIs and SDKs)
   description: "\U0001F31F - Official engineering portal featuring Nutanix v4 REST
     API references, Python/Go SDK guides, Terraform/Ansible labs, and automation tutorials
     updated continuously."
+  year: '2026'
+  stars: 3
   ai_summary: Official engineering portal featuring Nutanix v4 REST API references,
     Python/Go SDK guides, Terraform/Ansible labs, and automation tutorials updated
     continuously.
-  year: '2026'
-  stars: 3
-  status: online
   language: English
   resource_type: Reference
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-27T19:45:47.931795+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - The Container Stack
   - Nutanix Cloud Platform, AHV & NKP
   - Infrastructure as Code Prism MCP Server NDB and Enterprise AI
+  tags:
+  - '[EMERGING]'
+  - '[HYPERVISOR]'
   v1_locations:
   - docs/nutanix.md
   v2_locations:
   - nutanix.md
+  youtube_mosaic: {}
+https://github.com/Jamonygr/azure-platform-engineering-lab:
+  title: 'Jamonygr/azure-platform-engineering-lab: Self-Service Azure Platform Engineering
+    Lab (GitHub Actions, OIDC, Terraform and 3 Golden Paths)'
+  description: null
+  year: '2026'
+  stars: 20
+  ai_summary: MIT-licensed open-source reference platform demonstrating the complete
+    self-service environment lifecycle on Microsoft Azure. A validated GitHub Actions
+    dispatch allocates a UUIDv7 inventory row, generates an application repository
+    bound to immutable numeric and GraphQL node IDs, provisions Terraform 1.15.8 (azurerm
+    4.80.0) across three golden paths (web-app-v1, container-app-v1, and approval-gated
+    aks-workload-v1) using secretless Microsoft Entra OIDC federated credentials,
+    and enforces a 9-state TTL expiry machine requiring two independent Azure absence
+    checks before GitHub repository deletion.
+  language: en
+  resource_type: github
+  complexity: null
+  is_microservice: false
+  status: alive
   addition_method: manual
-  discovered_at: '2026-12-27T19:45:47.931795+01:00'
+  content_hash: null
+  health_score: 100.0
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: null
+  last_ai_eval: null
+  company: null
+  geo_region: null
+  hierarchy:
+  - Platform Engineering and Self-Service
+  - Azure Golden Paths and Lifecycle Governance
   tags:
-  - '[EMERGING]'
-  - '[HYPERVISOR]'
+  - Azure
+  - Platform Engineering
+  - Terraform
+  - GitHub Actions
+  - OIDC
+  - AKS
+  - Golden Paths
+  v1_locations:
+  - iac.md
+  v2_locations:
+  - iac.md
+  youtube_mosaic: {}
+  quality_score: 94
+  impact_score: 94
+  source_provenance: manual
+  license: MIT
+  category: iac
+  gh_license: MIT
+  gh_stars: 20
+https://github.com/Jamonygr/azure-platform-engineering-lab/blob/main/wiki/README.md:
+  title: Azure Platform Engineering Lab Wiki and Hands-On Guides
+  description: null
+  year: '2026'
+  stars: 20
+  ai_summary: Step-by-step practitioner lab guides accompanying Jamonygr/azure-platform-engineering-lab
+    (MIT). Walks engineers through platform bootstrap, secretless GitHub OIDC trust
+    configuration (PLATFORM_READY gate), requesting and operating Web App, Container
+    Apps, and approval-gated AKS golden paths, checking health/readiness probes (/healthz,
+    /readyz, /metadata), reviewing Azure Policy, budgets, and monitoring signals,
+    extending TTLs, and validating fail-closed two-pass teardown.
+  language: en
+  resource_type: docs
+  complexity: null
+  is_microservice: false
+  status: alive
+  addition_method: manual
+  content_hash: null
+  health_score: 100.0
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: null
+  last_ai_eval: null
+  company: null
+  geo_region: null
+  hierarchy:
+  - Platform Engineering and Self-Service
+  - Azure Golden Paths and Lifecycle Governance
+  tags:
+  - Azure
+  - Platform Engineering
+  - Terraform
+  - GitHub Actions
+  - OIDC
+  - AKS
+  - Golden Paths
+  v1_locations:
+  - iac.md
+  v2_locations:
+  - iac.md
+  youtube_mosaic: {}
+  quality_score: 92
+  impact_score: 92
+  source_provenance: manual
+  license: MIT
+  category: iac
+  gh_license: MIT
+  gh_stars: 20

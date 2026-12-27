@@ -15,7 +15,7 @@ search:
 # Infrastructure Provisioning. Infra Management Tools. IaC Infrastructure as Code
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Hardened%20Infrastructure" title="Explore all Hardened Infrastructure categories">Hardened Infrastructure</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>81</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>40</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>1</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-iac-provisioning-control-planes-terraform-and-opentofu-vs-crossplane-vs-kro-ack-and-aso">📐 2 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 81 Links ↓</a><a class="v2-intel-v1" href="/v1/iac/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Hardened%20Infrastructure" title="Explore all Hardened Infrastructure categories">Hardened Infrastructure</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>81</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>40</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>1</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-iac-provisioning-control-planes-terraform-and-opentofu-vs-crossplane-vs-kro-ack-and-aso">📐 3 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 81 Links ↓</a><a class="v2-intel-v1" href="/v1/iac/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="https://www.youtube.com/playlist?list=PLVaF5eQPP4Uc">Terraform &amp; Azure DevOps (26-Part)</a> · <a href="https://www.youtube.com/playlist?list=PLNKD2Ya-t0zM">Azure Verified Modules (AVM) Labs</a> · <a href="https://www.youtube.com/playlist?list=PLIft90MRSSsI">Entra Resource Policy &amp; Terraform</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
@@ -180,6 +180,100 @@ jobs:
 - **[Checkov](https://www.checkov.io/)** · **[Trivy Misconfiguration Scanner](https://trivy.dev/docs/latest/scanner/misconfiguration/)** · **[Open Policy Agent (`OPA`)](https://www.openpolicyagent.org/docs)** — Static IaC security and cross-stack Policy-as-Code enforcement.
 
 *Cross-Linked Hubs: [AVM, Terraform and AI-Generated IaC Governance](terraform.md#architectural-blueprint-avm-terraform-and-github-actions-for-azure) · [Multi-Region Azure Terraform and Simulated Stacks](terraform.md#architectural-blueprint-multi-region-azure-terraform-and-azure-devops-simulated-stacks-dual-repo-lineage-and-azurerm-v4-modernization) · [Pulumi](pulumi.md) · [Microsoft Azure](azure.md) · [Multi-Agent Read-Only GitOps](gitops.md#architectural-blueprint-multi-agent-kubernetes-and-iac-operations-zero-direct-production-write-under-gitops) · [Software Engineer vs. AI Engineer](ai-engineering.md#architectural-blueprint-software-engineer-vs-ai-engineer-deterministic-code-vs-probabilistic-systems).*
+
+## Architectural Blueprint: Self-Service Azure Platform Engineering Lab — GitHub OIDC, Terraform Golden Paths and Two-Pass Verified Teardown
+
+!!! info "End-to-End Environment Lifecycle Engineering: Request, Golden Path, Observe and Verified Teardown"
+    Most platform engineering demos stop at `terraform apply`. The open-source, **MIT-licensed [`Jamonygr/azure-platform-engineering-lab`](https://github.com/Jamonygr/azure-platform-engineering-lab)** (paired with its step-by-step **[Hands-On Lab Wiki and Guides](https://github.com/Jamonygr/azure-platform-engineering-lab/blob/main/wiki/README.md)**) models the **entire disposable environment lifecycle** from a developer's GitHub Actions request through application repository generation, secretless **[Microsoft Entra Workload Identity Federation (OIDC)](https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation-create-trust)**, policy-checked **Terraform `1.15.8`** (`azurerm 4.80.0`) provisioning across **three golden paths**, bounded TTL expiry, and **two-pass verified Azure teardown before GitHub repository deletion**. One central invariant ties everything together: *the controller never deletes a generated GitHub repository until Azure state, tracked resources, resource groups (including AKS node RG), and Azure Resource Graph tag queries prove absence twice.*
+
+<center markdown="1">
+
+[![Self-Service Azure Platform Engineering Lab: GitHub OIDC, 3 Golden Paths and Verified Teardown by Nubenetes](/images/nubenetes_azure_platform_engineering_lab_golden_paths.svg)](/images/nubenetes_azure_platform_engineering_lab_golden_paths.svg)
+
+</center>
+
+### Three Golden Paths Architecture and Governance Matrix
+
+All three versioned Terraform roots share one common contract: validated EU regions (`westeurope`, `northeurope`, `germanywestcentral`), a `UUIDv7` environment ID, bounded TTL (`4`, `8`, `24` default, `48`, or `72` hours), immutable ownership/expiry tags, isolated workload resource groups referencing shared platform services (ACR, regional Log Analytics, Action Group, Policy Definitions) without owning them, four standard HTTPS probes (`/`, `/healthz`, `/readyz`, `/metadata`), and optional **[Azure Deployment Environments (`ADE`)](https://learn.microsoft.com/en-us/azure/deployment-environments/overview-what-is-azure-deployment-environments)** catalog parity (`ade/catalog/*-v1`) without cross-adoption.
+
+| Golden Path | Approval and Preflight Gate | Compute and Network Profile | Identity and Delivery Contract | Built-In Governance and Telemetry | Ideal Workload Fit |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **`web-app-v1`** ([Azure App Service](https://learn.microsoft.com/en-us/azure/app-service/overview)) | **Automatic** · Verifies provider registration, 1 free regional core &amp; Linux `B1` capacity | Linux App Service Plan (`B1` default), Web App, native managed HTTPS `*.azurewebsites.net` | System-assigned Managed Identity · Node.js tests → GitHub OIDC → ZIP deploy gated on `PLATFORM_READY=true` | Workspace-based Application Insights, diagnostics, health alerts, RG budget &amp; Azure Policy | First platform review, simplest vertical slice, lowest-cost managed PaaS runtime |
+| **`container-app-v1`** ([Azure Container Apps](https://learn.microsoft.com/en-us/azure/container-apps/overview)) | **Automatic** · Reads regional `ManagedEnvironmentCount` via `Microsoft.Quota` | Workload-profiles-v2 environment, **Consumption (`0–3` replicas)** scale-to-zero, native HTTPS FQDN (`port 80 → 3000`) | Runtime Managed Identity · Build identity writes only `apps/&lt;repo-id&gt;` (ACR ABAC); deploys immutable **`@sha256` digest** | Diagnostics, revision/health alerts, cross-repo pull/push denial contract test, RG budget &amp; Policy | Containerized microservices wanting revision rollouts and scale-to-zero without Kubernetes ops |
+| **`aks-workload-v1`** ([Azure Kubernetes Service](https://learn.microsoft.com/en-us/azure/aks/what-is-aks)) | **Manual Approval** · Requires `acknowledge_aks_cost` + protected `aks-approval` reviewers + `Standard_B2s`/BS-vCPU &amp; `AppRoutingIstioGatewayAPIPreview` preflight | Free control-plane tier, `Standard_B2s` (`1–2` autoscale), **Azure CNI Overlay + Cilium**, managed app-routing HTTPS | Azure RBAC (local accounts disabled), **Workload Identity**, `kubelogin`, Helm deploy into **1 pre-created namespace** (no cluster-admin) | Container Insights, **5 deny-mode K8s Azure Policy assignments**, budgets/policies on **both** workload &amp; AKS node RG, explicit node-RG tagging | Teams needing a Kubernetes platform contract, human approval step, workload identity, and Helm delivery |
+
+### Nine-State Environment Lifecycle and the Two-Pass Deletion Invariant
+
+Provisioning failures never execute ad-hoc untracked rollbacks — every failure, TTL expiry, owner destroy, or early repository deletion converges into the same 9-state controller state machine (Node.js `24 LTS` TypeScript reconciler running every `15` minutes):
+
+| Phase | Entry Condition | Permitted Side Effects | Exit Evidence |
+| :--- | :--- | :--- | :--- |
+| **`REQUESTED`** | Valid authorized `github.actor` request; inventory written first | Allocate `UUIDv7`, state key &amp; reserve names | Authoritative `PlatformEnvironments` row + checkpoint |
+| **`REPO_READY`** | App repository created &amp; immutable IDs persisted | Render overlay; keep repo workflows **inert** | Numeric ID, GraphQL node ID, owner, commit &amp; manifest hash |
+| **`AZURE_CREATING`** | Saved `terraform plan` passes `TFLint`, `Checkov`, `Conftest`, `Gitleaks` | Apply Terraform; inventory outputs; create exact OIDC trust &amp; flip `PLATFORM_READY=true` | Outputs, tracked resource IDs &amp; federated credential |
+| **`ACTIVE`** | Initial deployment &amp; HTTPS smoke checks pass | Reconcile health/expiry; accept `+4`/`+8`/`+24h` extension (`72h` cap) | Live endpoint &amp; activation evidence |
+| **`QUIESCING`** | TTL expired, owner destroy, failed apply, or missing repo | Disable Actions, cancel runs, archive repo | Quiesce checkpoint |
+| **`AZURE_DELETING`** | Workload is quiesced | Revoke OIDC/RBAC, run `terraform destroy`, delete `apps/&lt;repo-id&gt;` ACR repo | Empty state &amp; tracked resource checks |
+| **`AZURE_ABSENT`** | **Two separated absence verification passes succeed** | Resolve &amp; revalidate immutable repository identity only | Evidence hash &amp; identity match |
+| **`REPO_DELETING`** | `AZURE_ABSENT` + node ID, numeric ID &amp; owner match | Issue GitHub `DELETE` &amp; confirm absence | GitHub absence result |
+| **`DELETED`** | Azure &amp; GitHub repository both proven absent | Upload SHA-256 sanitized `final.json` tombstone (90-day retention; 7d restricted state backup) | Tombstone blob name/hash + terminal operation record |
+
+**4-Layer Serialization and Fencing:** Concurrent scheduled/manual runs are serialized by (1) GitHub Actions concurrency groups keyed by environment ID, (2) an Azure Blob lease, (3) optimistic Azure Table ETags, and (4) a monotonically increasing fencing generation that rejects delayed workers before irreversible external calls.
+
+**10-Condition Non-Negotiable GitHub `DELETE` Contract:** Before calling GitHub `DELETE`, the controller must confirm all ten conditions: (1) inventory phase is `AZURE_ABSENT`; (2) Terraform state has zero managed resources; (3) every ID in `PlatformResources` is absent; (4) every tracked resource group — including the AKS managed node RG — is absent; (5) **[Azure Resource Graph](https://learn.microsoft.com/en-us/azure/governance/resource-graph/overview)** finds zero resources carrying the immutable environment tag; (6) checks 2–5 succeed **twice** across a reconciliation delay boundary; (7) the repository resolves from its stored GraphQL node ID; (8) current numeric ID equals the stored numeric ID; (9) current owner equals the configured allowed owner; and (10) the worker still holds the active lease and fencing generation.
+
+### Minimal Self-Service Environment Contract and Verification Flow
+
+```yaml
+# Conceptual developer request & inert-until-ready OIDC deploy contract (placeholder IDs only)
+# Platform workflow: .github/workflows/request-environment.yml
+on:
+  workflow_dispatch:
+    inputs:
+      golden_path:
+        type: choice
+        options: [web-app, container-app, aks]
+      location:
+        type: choice
+        default: westeurope
+        options: [westeurope, northeurope, germanywestcentral]
+      ttl_hours:
+        type: choice
+        default: "24"
+        options: ["4", "8", "24", "48", "72"]
+      acknowledge_aks_cost:
+        type: boolean
+        default: false
+---
+# Generated app repo deploy job: stays inert until controller provisions exact OIDC trust
+jobs:
+  deploy:
+    if: vars.PLATFORM_READY == 'true'
+    environment: deployment
+    permissions:
+      id-token: write
+      contents: read
+    steps:
+      - uses: azure/login@v2
+        with:
+          client-id: ${{ vars.AZURE_CLIENT_ID }} # App-scoped federated identity (0 client secrets)
+          tenant-id: ${{ vars.AZURE_TENANT_ID }} # 00000000-0000-0000-0000-000000000000
+          subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }} # example.com lab subscription
+```
+
+*What to Notice:* Four real-world failure modes explain why this architecture goes far beyond a naive `terraform apply` wrapper:
+1. **OIDC Bootstrap Race Conditions:** Generated app repos must stay inert until `PLATFORM_READY=true` is set *after* the exact repository/environment federated credential and scoped RBAC exist — otherwise first runs fail with opaque token exchange errors or tempt teams into storing static client secrets.
+2. **State Blind Spots Outside `terraform destroy`:** Shared ACR repositories (`apps/<repo-id>`) and AKS-generated node resource groups routinely escape naive state teardown. Tracking them explicitly in `PlatformResources` plus running an **Azure Resource Graph** tag sweep guarantees zero orphaned spend.
+3. **Name-Only Repository Deletion Hazard:** Deleting by `owner/repo` string risks wiping the wrong repository after a rename or transfer. Binding `DELETE` to the immutable **GraphQL node ID + numeric ID + allowed owner** fails closed and raises a `platform-alert` on any drift; an `ACTIVE` repo rename immediately triggers quiesce and OIDC revocation.
+4. **Graduating From Lab Scope to Enterprise Landing Zones:** This v1 lab intentionally uses single-subscription, public managed HTTPS endpoints and direct GitHub-hosted runners so reviewers can inspect end-to-end behavior cleanly. For production enterprise adoption, layer on multi-subscription CAF vending, **Private Endpoints / Private DNS**, WAF + custom TLS, egress control, and VNet-delegated **Azure Managed DevOps Pools**.
+
+### Official Documentation and Reference Implementation
+
+- **[`Jamonygr/azure-platform-engineering-lab` (`MIT`)](https://github.com/Jamonygr/azure-platform-engineering-lab)** · **[Hands-On Lab Wiki and Guides](https://github.com/Jamonygr/azure-platform-engineering-lab/blob/main/wiki/README.md)** — Complete open-source reference repository, TypeScript lifecycle controller, golden-path Terraform roots, and step-by-step practitioner guides.
+- **Repository Design Specs:** **[Architecture](https://github.com/Jamonygr/azure-platform-engineering-lab/blob/main/docs/architecture.md)** · **[Lifecycle and Destructive Safety](https://github.com/Jamonygr/azure-platform-engineering-lab/blob/main/docs/lifecycle.md)** · **[Golden Paths](https://github.com/Jamonygr/azure-platform-engineering-lab/blob/main/docs/golden-paths.md)** · **[Governance](https://github.com/Jamonygr/azure-platform-engineering-lab/blob/main/docs/governance.md)** · **[ADE Compatibility](https://github.com/Jamonygr/azure-platform-engineering-lab/blob/main/docs/ade-compatibility.md)**.
+- **Official Cloud and GitHub Docs:** **[Microsoft Entra Workload Identity Federation](https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation-create-trust)** · **[GitHub Actions OIDC in Azure](https://docs.github.com/en/actions/security-for-github-actions/security-hardening-your-deployments/configuring-openid-connect-in-azure)** · **[Azure App Service](https://learn.microsoft.com/en-us/azure/app-service/overview)** · **[Azure Container Apps](https://learn.microsoft.com/en-us/azure/container-apps/overview)** · **[Azure Kubernetes Service (`AKS`)](https://learn.microsoft.com/en-us/azure/aks/what-is-aks)** · **[Azure Deployment Environments (`ADE`)](https://learn.microsoft.com/en-us/azure/deployment-environments/overview-what-is-azure-deployment-environments)** · **[Azure Resource Graph](https://learn.microsoft.com/en-us/azure/governance/resource-graph/overview)**.
+
+*Cross-Linked Hubs: [AVM, Terraform and Managed DevOps Pools](terraform.md#architectural-blueprint-avm-terraform-and-github-actions-for-azure) · [Multi-Region Azure Terraform and Simulated Stacks](terraform.md#architectural-blueprint-multi-region-azure-terraform-and-azure-devops-simulated-stacks-dual-repo-lineage-and-azurerm-v4-modernization) · [IaC Control Planes (`Terraform` vs. `Crossplane`)](#architectural-blueprint-iac-provisioning-control-planes-terraform-and-opentofu-vs-crossplane-vs-kro-ack-and-aso) · [Microsoft Azure](azure.md) · [Azure Defense-in-Depth Security Checklist](azure.md#architectural-blueprint-azure-defense-in-depth-security-checklist-app-service-private-aks-sql-storage-and-cosmos-db) · [Developer Portals](developerportals.md).*
 
 
 

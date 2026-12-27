@@ -1,0 +1,346 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">Self-Service Azure Platform Engineering Lab: GitHub OIDC, 3 Golden Paths and Verified Teardown</title>
+  <desc id="desc">Original dark-slate Nubenetes vector architectural blueprint illustrating the MIT-licensed Jamonygr/azure-platform-engineering-lab reference platform: GitHub Actions self-service request with regional quota preflight, Node.js 24 TypeScript lifecycle controller with 4-layer fencing, inert-until-ready PLATFORM_READY GitHub OIDC federated trust, Terraform 1.15.8 (azurerm 4.80.0) provisioning with Conftest/Checkov/TFLint/Gitleaks gates across three golden paths (Azure Web App / App Service, Azure Container Apps, and approval-gated AKS with Cilium and Azure Policy), standard HTTPS probe contract (/ /healthz /readyz /metadata), optional ADE catalog parity, and a 9-state TTL expiry state machine enforcing two independent Azure resource-absence checks plus immutable GitHub numeric and GraphQL node ID verification prior to repository deletion.</desc>
+  <defs>
+    <style>
+      .font { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .h1 { font-size: 22.5px; font-weight: 800; fill: #F8FAFC; }
+      .sub { font-size: 12.2px; font-weight: 500; fill: #94A3B8; }
+      .sec-title { font-size: 12.5px; font-weight: 800; letter-spacing: 0.5px; }
+      .card-title { font-size: 13.6px; font-weight: 800; fill: #F8FAFC; }
+      .card-sub { font-size: 10.6px; font-weight: 700; letter-spacing: 0.35px; }
+      .body { font-size: 10.9px; font-weight: 500; fill: #CBD5E1; }
+      .body-b { font-size: 10.9px; font-weight: 700; fill: #E2E8F0; }
+      .muted { font-size: 10.1px; font-weight: 500; fill: #94A3B8; }
+      .pill { font-size: 9.6px; font-weight: 800; letter-spacing: 0.4px; }
+      .code { font-size: 9.8px; font-weight: 600; fill: #E2E8F0; }
+      .state-lbl { font-size: 10.4px; font-weight: 800; letter-spacing: 0.25px; }
+      .state-sub { font-size: 9.1px; font-weight: 500; fill: #CBD5E1; }
+    </style>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1E293B"/>
+    </pattern>
+    <linearGradient id="hdr-band" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#132238"/>
+    </linearGradient>
+    <linearGradient id="gp-web" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="gp-aca" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="gp-aks" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+    <linearGradient id="safe-hdr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#991B1B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <marker id="arr-sky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arr-em" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+    <marker id="arr-amb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FBBF24"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F87171"/>
+    </marker>
+    <marker id="arr-vio" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#A78BFA"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1600" height="1120" fill="#090E1A" rx="16"/>
+  <rect width="1600" height="1120" fill="url(#dots)" rx="16" opacity="0.6"/>
+
+  <!-- HEADER BAND -->
+  <rect x="28" y="18" width="1544" height="84" rx="12" fill="url(#hdr-band)" stroke="#1E3A5F" stroke-width="1.5"/>
+  <rect x="44" y="31" width="124" height="58" rx="10" fill="#0C2A47" stroke="#38BDF8" stroke-width="1.6"/>
+  <text x="106" y="54" text-anchor="middle" class="font" font-size="10.2" font-weight="900" fill="#7DD3FC">PLATFORM LAB</text>
+  <text x="106" y="73" text-anchor="middle" class="font" font-size="11.8" font-weight="900" fill="#F8FAFC">MIT · AZURE</text>
+
+  <text x="184" y="50" class="font h1">Self-Service Azure Platform Engineering Lab: GitHub OIDC, 3 Golden Paths &amp; Verified Teardown</text>
+  <text x="184" y="72" class="font sub">Developer request to HTTPS endpoint through expiry: secretless Entra OIDC, Terraform 1.15.8 (azurerm 4.80.0), and two-pass Azure absence verification</text>
+
+  <!-- Header Badges -->
+  <g transform="translate(184, 80)">
+    <rect x="0" y="0" width="152" height="16" rx="4" fill="#132238" stroke="#38BDF8" stroke-width="0.9"/>
+    <text x="76" y="11" text-anchor="middle" class="font" font-size="8.4" font-weight="800" fill="#BAE6FD">GITHUB ACTIONS SELF-SERVICE</text>
+    <rect x="160" y="0" width="134" height="16" rx="4" fill="#062C22" stroke="#10B981" stroke-width="0.9"/>
+    <text x="227" y="11" text-anchor="middle" class="font" font-size="8.4" font-weight="800" fill="#6EE7B7">SECRETLESS ENTRA OIDC</text>
+    <rect x="302" y="0" width="166" height="16" rx="4" fill="#1E1B4B" stroke="#8B5CF6" stroke-width="0.9"/>
+    <text x="385" y="11" text-anchor="middle" class="font" font-size="8.4" font-weight="800" fill="#C4B5FD">TERRAFORM 1.15 + AZURERM 4.80</text>
+    <rect x="476" y="0" width="110" height="16" rx="4" fill="#1C2438" stroke="#60A5FA" stroke-width="0.9"/>
+    <text x="531" y="11" text-anchor="middle" class="font" font-size="8.4" font-weight="800" fill="#BFDBFE">3 GOLDEN PATHS</text>
+    <rect x="594" y="0" width="142" height="16" rx="4" fill="#2A1215" stroke="#F87171" stroke-width="0.9"/>
+    <text x="665" y="11" text-anchor="middle" class="font" font-size="8.4" font-weight="800" fill="#FCA5A5">2-PASS ABSENCE GUARD</text>
+    <rect x="744" y="0" width="110" height="16" rx="4" fill="#2A1F0A" stroke="#F59E0B" stroke-width="0.9"/>
+    <text x="799" y="11" text-anchor="middle" class="font" font-size="8.4" font-weight="800" fill="#FDE68A">ADE COMPATIBLE</text>
+  </g>
+
+  <rect x="1220" y="34" width="336" height="52" rx="10" fill="#132238" stroke="#38BDF8" stroke-width="1.3"/>
+  <text x="1388" y="54" text-anchor="middle" class="font pill" fill="#7DD3FC">REFERENCE IMPLEMENTATION (MIT)</text>
+  <text x="1388" y="73" text-anchor="middle" class="mono code" fill="#E2E8F0">Jamonygr/azure-platform-engineering-lab</text>
+
+  <!-- BAND 1: DEVELOPER REQUEST & PLATFORM CONTROL PLANE -->
+  <rect x="28" y="118" width="1544" height="252" rx="14" fill="#0F172A" stroke="#1E3A5F" stroke-width="1.5"/>
+  <rect x="44" y="130" width="440" height="22" rx="6" fill="#0C2A47" stroke="#38BDF8" stroke-width="1"/>
+  <text x="264" y="145" text-anchor="middle" class="font sec-title" fill="#7DD3FC">BAND 1 · DEVELOPER REQUEST &amp; PLATFORM CONTROL PLANE</text>
+  <text x="502" y="145" class="font muted">Experience Plane (GitHub Workflows)  vs.  Control Plane (Bootstrap, Shared Services, GitHub App &amp; Lifecycle Controller)</text>
+
+  <!-- Box 1A: Self-Service Request -->
+  <rect x="44" y="164" width="430" height="190" rx="10" fill="#111C33" stroke="#38BDF8" stroke-width="1.4"/>
+  <rect x="58" y="175" width="212" height="18" rx="4" fill="#0C2A47"/>
+  <text x="164" y="187" text-anchor="middle" class="font pill" fill="#7DD3FC">1. SELF-SERVICE REQUEST</text>
+  <text x="282" y="187" class="mono code" fill="#94A3B8">request-environment.yml</text>
+  <text x="58" y="210" class="font body-b">• Requester Identity: <tspan class="mono" fill="#7DD3FC">github.actor</tspan> (never user input)</text>
+  <text x="58" y="229" class="font body">• <tspan class="mono" fill="#E2E8F0">golden_path</tspan>: web-app | container-app | aks</text>
+  <text x="58" y="248" class="font body">• <tspan class="mono" fill="#E2E8F0">environment_name</tspan> (3–20 chars) · <tspan class="mono" fill="#E2E8F0">repository_name</tspan> (3–50)</text>
+  <text x="58" y="267" class="font body">• EU Region &amp; Quota Preflight: <tspan class="mono" fill="#6EE7B7">westeurope</tspan> | northeurope |</text>
+  <text x="70" y="283" class="font body"><tspan class="mono" fill="#6EE7B7">germanywestcentral</tspan> (provider, SKU, vCPU &amp; feature flags)</text>
+  <text x="58" y="302" class="font body">• Bounded <tspan class="mono" fill="#FDE68A">ttl_hours</tspan>: 4 | 8 | 24 (default) | 48 | 72</text>
+  <text x="58" y="321" class="font body">• <tspan class="mono" fill="#C4B5FD">acknowledge_aks_cost</tspan>: required gate for AKS path</text>
+  <rect x="58" y="330" width="402" height="16" rx="4" fill="#0B1426" stroke="#1E3A5F" stroke-width="0.9"/>
+  <text x="259" y="341" text-anchor="middle" class="mono" font-size="8.7" fill="#93C5FD">Sub: 00000000-0000-0000-0000-000000000000 · Tenant: example.com</text>
+
+  <!-- Arrow 1A -> 1B -->
+  <line x1="474" y1="259" x2="508" y2="259" stroke="#38BDF8" stroke-width="2.2" marker-end="url(#arr-sky)"/>
+
+  <!-- Box 1B: TypeScript Lifecycle Controller & 4-Layer Fencing -->
+  <rect x="514" y="164" width="516" height="190" rx="10" fill="#111C33" stroke="#10B981" stroke-width="1.4"/>
+  <rect x="528" y="175" width="276" height="18" rx="4" fill="#062C22"/>
+  <text x="666" y="187" text-anchor="middle" class="font pill" fill="#6EE7B7">2. TYPESCRIPT CONTROLLER &amp; 4-LAYER FENCING</text>
+  <text x="816" y="187" class="mono code" fill="#94A3B8">Node.js 24 LTS</text>
+  <text x="528" y="210" class="font body-b">• Inventory-First Write (precedes repo or Azure creation):</text>
+  <text x="540" y="227" class="mono code" fill="#A7F3D0">UUIDv7 → PlatformEnvironments · PlatformResources · Operations</text>
+  <text x="528" y="247" class="font body-b">• 4-Layer Concurrency &amp; Serialization:</text>
+  <text x="540" y="264" class="font body">1. GitHub concurrency group (env ID)   2. Azure Blob lease</text>
+  <text x="540" y="280" class="font body">3. Azure Table ETags (optimistic)      4. Monotonic fencing gen</text>
+  <text x="528" y="300" class="font body">• GitHub App mints short-lived token (strict permission check)</text>
+  <text x="528" y="317" class="font body">• Scaffolds app repo &amp; records <tspan class="body-b" fill="#FDE68A">numeric ID + GraphQL node ID</tspan></text>
+  <rect x="528" y="328" width="488" height="19" rx="5" fill="#2A1F0A" stroke="#F59E0B" stroke-width="1"/>
+  <text x="772" y="341" text-anchor="middle" class="mono" font-size="9.2" font-weight="700" fill="#FDE68A">GUARDRAIL: Generated repo workflows stay INERT (PLATFORM_READY != true)</text>
+
+  <!-- Arrow 1B -> 1C -->
+  <line x1="1030" y1="259" x2="1064" y2="259" stroke="#34D399" stroke-width="2.2" marker-end="url(#arr-em)"/>
+
+  <!-- Box 1C: Policy Gates & Secretless Entra OIDC -->
+  <rect x="1070" y="164" width="486" height="190" rx="10" fill="#111C33" stroke="#A78BFA" stroke-width="1.4"/>
+  <rect x="1084" y="175" width="268" height="18" rx="4" fill="#1E1B4B"/>
+  <text x="1218" y="187" text-anchor="middle" class="font pill" fill="#C4B5FD">3. POLICY GATES &amp; EXACT OIDC TRUST</text>
+  <text x="1364" y="187" class="mono code" fill="#94A3B8">0 client secrets</text>
+  <text x="1084" y="210" class="font body-b">• Saved Terraform Plan &amp; Static Gates:</text>
+  <g transform="translate(1094, 219)">
+    <rect x="0" y="0" width="90" height="20" rx="4" fill="#0B1426" stroke="#38BDF8" stroke-width="1"/>
+    <text x="45" y="13" text-anchor="middle" class="mono" font-size="9.3" font-weight="700" fill="#7DD3FC">TFLint</text>
+    <rect x="98" y="0" width="98" height="20" rx="4" fill="#0B1426" stroke="#34D399" stroke-width="1"/>
+    <text x="147" y="13" text-anchor="middle" class="mono" font-size="9.3" font-weight="700" fill="#6EE7B7">Checkov</text>
+    <rect x="204" y="0" width="126" height="20" rx="4" fill="#0B1426" stroke="#A78BFA" stroke-width="1"/>
+    <text x="267" y="13" text-anchor="middle" class="mono" font-size="9.3" font-weight="700" fill="#C4B5FD">Conftest 0.68.2</text>
+    <rect x="338" y="0" width="102" height="20" rx="4" fill="#0B1426" stroke="#F59E0B" stroke-width="1"/>
+    <text x="389" y="13" text-anchor="middle" class="mono" font-size="9.3" font-weight="700" fill="#FDE68A">Gitleaks</text>
+  </g>
+  <text x="1084" y="259" class="font body-b">• Three Isolated Entra Identities (Federated Credentials):</text>
+  <text x="1096" y="276" class="font body">1. <tspan class="body-b">Platform:</tspan> protected <tspan class="mono">platform-operations</tspan> env only</text>
+  <text x="1096" y="292" class="font body">2. <tspan class="body-b">Lifecycle:</tspan> exact <tspan class="mono">lifecycle</tspan> / <tspan class="mono">aks-approval</tspan> / <tspan class="mono">destructive</tspan> subjects</text>
+  <text x="1096" y="308" class="font body">3. <tspan class="body-b">App Repo:</tspan> <tspan class="mono" fill="#6EE7B7">api://AzureADTokenExchange</tspan> scoped to repo + <tspan class="mono">deployment</tspan></text>
+  <rect x="1084" y="328" width="458" height="19" rx="5" fill="#062C22" stroke="#10B981" stroke-width="1"/>
+  <text x="1313" y="341" text-anchor="middle" class="mono" font-size="9.2" font-weight="700" fill="#6EE7B7">APPLY → PROVISION OIDC + RBAC → SET PLATFORM_READY=true → DISPATCH</text>
+
+  <!-- Vertical Connectors Band 1 -> Band 2 -->
+  <path d="M 1313 354 L 1313 374 L 278 374 L 278 394" fill="none" stroke="#38BDF8" stroke-width="2" marker-end="url(#arr-sky)"/>
+  <path d="M 1313 374 L 800 374 L 800 394" fill="none" stroke="#34D399" stroke-width="2" marker-end="url(#arr-em)"/>
+  <path d="M 1313 374 L 1322 374 L 1322 394" fill="none" stroke="#A78BFA" stroke-width="2" marker-end="url(#arr-vio)"/>
+
+  <!-- BAND 2: THREE GOLDEN PATHS & COMMON CONTRACT -->
+  <rect x="28" y="394" width="1544" height="330" rx="14" fill="#0F172A" stroke="#1E3A5F" stroke-width="1.5"/>
+  <rect x="44" y="406" width="468" height="22" rx="6" fill="#062C22" stroke="#10B981" stroke-width="1"/>
+  <text x="278" y="421" text-anchor="middle" class="font sec-title" fill="#6EE7B7">BAND 2 · THREE GOLDEN PATHS &amp; COMMON SERVICE CONTRACT</text>
+  <text x="530" y="421" class="font muted">Versioned Terraform 1.15.8 roots (azurerm 4.80.0) · Disposable workload RGs strictly isolated from shared platform services</text>
+
+  <!-- Golden Path 1: Web App v1 -->
+  <rect x="44" y="440" width="484" height="214" rx="11" fill="#111C33" stroke="#38BDF8" stroke-width="1.5"/>
+  <rect x="44" y="440" width="484" height="38" rx="11" fill="url(#gp-web)"/>
+  <rect x="44" y="464" width="484" height="14" fill="#0284C7"/>
+  <text x="60" y="464" class="font card-title" fill="#041321">web-app-v1 · Azure Web App (App Service)</text>
+  <rect x="382" y="449" width="132" height="20" rx="5" fill="#041321" opacity="0.88"/>
+  <text x="448" y="462" text-anchor="middle" class="font pill" fill="#7DD3FC">AUTO APPROVAL</text>
+
+  <text x="60" y="500" class="font body-b" fill="#7DD3FC">Best for: Fast vertical slice · Managed PaaS runtime · Lowest cost</text>
+  <text x="60" y="520" class="font body">• <tspan class="body-b">Compute:</tspan> Linux App Service Plan (<tspan class="mono">B1</tspan> lab default) + Web App</text>
+  <text x="60" y="538" class="font body">• <tspan class="body-b">Identity:</tspan> System-assigned Managed Identity; scoped deploy RBAC</text>
+  <text x="60" y="556" class="font body">• <tspan class="body-b">Delivery:</tspan> Node.js tests → GitHub OIDC → ZIP deploy to <tspan class="mono">deployment</tspan></text>
+  <text x="60" y="574" class="font body">• <tspan class="body-b">Telemetry:</tspan> Workspace-based Application Insights + health alerts</text>
+  <text x="60" y="592" class="font body">• <tspan class="body-b">Guardrails:</tspan> RG budget + Azure Policy + regional B1 preflight</text>
+  <text x="60" y="610" class="font body">• <tspan class="body-b">Endpoint:</tspan> Native managed <tspan class="mono" fill="#7DD3FC">https://&lt;app&gt;.azurewebsites.net</tspan></text>
+  <rect x="60" y="623" width="452" height="19" rx="4" fill="#0B1426" stroke="#1E3A5F" stroke-width="0.9"/>
+  <text x="286" y="636" text-anchor="middle" class="mono" font-size="8.9" fill="#93C5FD">State key: workloads/github/web-app-v1/&lt;uuidv7&gt;.tfstate</text>
+
+  <!-- Golden Path 2: Container Apps v1 -->
+  <rect x="558" y="440" width="484" height="214" rx="11" fill="#111C33" stroke="#10B981" stroke-width="1.5"/>
+  <rect x="558" y="440" width="484" height="38" rx="11" fill="url(#gp-aca)"/>
+  <rect x="558" y="464" width="484" height="14" fill="#059669"/>
+  <text x="574" y="464" class="font card-title" fill="#022C22">container-app-v1 · Azure Container Apps</text>
+  <rect x="896" y="449" width="132" height="20" rx="5" fill="#022C22" opacity="0.9"/>
+  <text x="962" y="462" text-anchor="middle" class="font pill" fill="#6EE7B7">AUTO APPROVAL</text>
+
+  <text x="574" y="500" class="font body-b" fill="#6EE7B7">Best for: Container contract · Revisions · Scale-to-zero without K8s</text>
+  <text x="574" y="520" class="font body">• <tspan class="body-b">Compute:</tspan> Workload-profiles-v2 env · Consumption (<tspan class="mono">0–3</tspan> replicas)</text>
+  <text x="574" y="538" class="font body">• <tspan class="body-b">Identity:</tspan> Runtime UAMI + ACR ABAC (<tspan class="mono">apps/&lt;repo-id&gt;</tspan> isolation)</text>
+  <text x="574" y="556" class="font body">• <tspan class="body-b">Delivery:</tspan> OIDC build/push → immutable <tspan class="mono">@sha256</tspan> digest revision</text>
+  <text x="574" y="574" class="font body">• <tspan class="body-b">Security:</tspan> Cross-repo ACR pull/push denied by contract test</text>
+  <text x="574" y="592" class="font body">• <tspan class="body-b">Guardrails:</tspan> Microsoft.Quota env check · RG budget · diag settings</text>
+  <text x="574" y="610" class="font body">• <tspan class="body-b">Endpoint:</tspan> Native ACA HTTPS FQDN (port 80 bootstrap → 3000 app)</text>
+  <rect x="574" y="623" width="452" height="19" rx="4" fill="#0B1426" stroke="#065F46" stroke-width="0.9"/>
+  <text x="800" y="636" text-anchor="middle" class="mono" font-size="8.9" fill="#6EE7B7">Cleanup deletes TF state + shared ACR apps/&lt;repo-id&gt; image repo</text>
+
+  <!-- Golden Path 3: AKS Workload v1 -->
+  <rect x="1072" y="440" width="484" height="214" rx="11" fill="#111C33" stroke="#A78BFA" stroke-width="1.5"/>
+  <rect x="1072" y="440" width="484" height="38" rx="11" fill="url(#gp-aks)"/>
+  <rect x="1072" y="464" width="484" height="14" fill="#7C3AED"/>
+  <text x="1088" y="464" class="font card-title" fill="#FFFFFF">aks-workload-v1 · AKS Workload</text>
+  <rect x="1394" y="449" width="148" height="20" rx="5" fill="#1E1B4B" opacity="0.95"/>
+  <text x="1468" y="462" text-anchor="middle" class="font pill" fill="#FDE68A">APPROVAL REQUIRED</text>
+
+  <text x="1088" y="500" class="font body-b" fill="#C4B5FD">Best for: K8s contract · Reviewer gate · Policy &amp; Helm delivery</text>
+  <text x="1088" y="520" class="font body">• <tspan class="body-b">Gate:</tspan> <tspan class="mono">acknowledge_aks_cost</tspan> + protected <tspan class="mono" fill="#FDE68A">aks-approval</tspan> reviewers</text>
+  <text x="1088" y="538" class="font body">• <tspan class="body-b">Cluster:</tspan> Free tier · <tspan class="mono">Standard_B2s</tspan> (<tspan class="mono">1–2</tspan>) · Azure CNI Overlay + <tspan class="body-b">Cilium</tspan></text>
+  <text x="1088" y="556" class="font body">• <tspan class="body-b">AuthZ:</tspan> Azure RBAC (local accounts off) · 1 pre-created namespace</text>
+  <text x="1088" y="574" class="font body">• <tspan class="body-b">Delivery:</tspan> Workload Identity + <tspan class="mono">kubelogin</tspan> + Helm + managed HTTPS</text>
+  <text x="1088" y="592" class="font body">• <tspan class="body-b">Policy:</tspan> <tspan class="body-b">5 deny-mode</tspan> K8s assignments + Container Insights + alerts</text>
+  <text x="1088" y="610" class="font body">• <tspan class="body-b">Node RG:</tspan> Explicit node-RG tracking + merged ownership/expiry tags</text>
+  <rect x="1088" y="623" width="452" height="19" rx="4" fill="#0B1426" stroke="#5B21B6" stroke-width="0.9"/>
+  <text x="1314" y="636" text-anchor="middle" class="mono" font-size="8.9" fill="#C4B5FD">Preflight checks AppRoutingIstioGatewayAPIPreview + BS-family quota</text>
+
+  <!-- Common Contract Strip -->
+  <rect x="44" y="666" width="1512" height="44" rx="9" fill="#0B1426" stroke="#1E3A5F" stroke-width="1.2"/>
+  <rect x="56" y="677" width="184" height="22" rx="5" fill="#132238" stroke="#38BDF8" stroke-width="0.9"/>
+  <text x="148" y="691" text-anchor="middle" class="font pill" fill="#7DD3FC">COMMON CONTRACT</text>
+  <text x="256" y="692" class="font body"><tspan class="body-b">App Probes:</tspan> <tspan class="mono" fill="#6EE7B7">/</tspan> · <tspan class="mono" fill="#6EE7B7">/healthz</tspan> · <tspan class="mono" fill="#6EE7B7">/readyz</tspan> · <tspan class="mono" fill="#6EE7B7">/metadata</tspan></text>
+  <line x1="590" y1="674" x2="590" y2="702" stroke="#1E3A5F" stroke-width="1.2"/>
+  <text x="608" y="692" class="font body"><tspan class="body-b">Shared Platform (not destroyed):</tspan> ACR · Log Analytics · Action Group · Policy Defs</text>
+  <line x1="1124" y1="674" x2="1124" y2="702" stroke="#1E3A5F" stroke-width="1.2"/>
+  <text x="1142" y="692" class="font body"><tspan class="body-b">Optional ADE Adapter:</tspan> <tspan class="mono" fill="#FDE68A">ade/catalog/*-v1</tspan> (no cross-adopt)</text>
+
+  <!-- Vertical transition arrow Band 2 -> Band 3 -->
+  <line x1="800" y1="724" x2="800" y2="742" stroke="#FBBF24" stroke-width="2" marker-end="url(#arr-amb)"/>
+
+  <!-- BAND 3: 9-STATE TTL LIFECYCLE & TWO-PASS DESTRUCTIVE SAFETY -->
+  <rect x="28" y="746" width="1544" height="316" rx="14" fill="#0F172A" stroke="#F87171" stroke-width="1.5"/>
+  <rect x="44" y="758" width="548" height="22" rx="6" fill="url(#safe-hdr)"/>
+  <text x="318" y="773" text-anchor="middle" class="font sec-title" fill="#FFFFFF">BAND 3 · 9-STATE TTL LIFECYCLE &amp; TWO-PASS DELETION SAFETY INVARIANT</text>
+  <text x="608" y="773" class="font muted">15-min scheduled reconciler · Bounded +4/+8/+24h extension (72h max cap) · Fail-closed on mismatch, residual, or expired lease</text>
+
+  <!-- 9 State Boxes Row (x starts at 44, width 1512) -->
+  <!-- State 1 -->
+  <rect x="44" y="794" width="150" height="62" rx="8" fill="#111C33" stroke="#38BDF8" stroke-width="1.3"/>
+  <text x="119" y="814" text-anchor="middle" class="mono state-lbl" fill="#7DD3FC">1. REQUESTED</text>
+  <text x="119" y="831" text-anchor="middle" class="font state-sub">UUIDv7 &amp; inventory</text>
+  <text x="119" y="844" text-anchor="middle" class="font state-sub">written first</text>
+  <line x1="194" y1="825" x2="210" y2="825" stroke="#38BDF8" stroke-width="1.6" marker-end="url(#arr-sky)"/>
+
+  <!-- State 2 -->
+  <rect x="214" y="794" width="150" height="62" rx="8" fill="#111C33" stroke="#38BDF8" stroke-width="1.3"/>
+  <text x="289" y="814" text-anchor="middle" class="mono state-lbl" fill="#7DD3FC">2. REPO_READY</text>
+  <text x="289" y="831" text-anchor="middle" class="font state-sub">Numeric &amp; node ID</text>
+  <text x="289" y="844" text-anchor="middle" class="font state-sub">recorded; inert CI</text>
+  <line x1="364" y1="825" x2="380" y2="825" stroke="#38BDF8" stroke-width="1.6" marker-end="url(#arr-sky)"/>
+
+  <!-- State 3 -->
+  <rect x="384" y="794" width="158" height="62" rx="8" fill="#111C33" stroke="#A78BFA" stroke-width="1.3"/>
+  <text x="463" y="814" text-anchor="middle" class="mono state-lbl" fill="#C4B5FD">3. AZURE_CREATING</text>
+  <text x="463" y="831" text-anchor="middle" class="font state-sub">Policy-passed plan</text>
+  <text x="463" y="844" text-anchor="middle" class="font state-sub">TF apply + OIDC</text>
+  <line x1="542" y1="825" x2="558" y2="825" stroke="#34D399" stroke-width="1.6" marker-end="url(#arr-em)"/>
+
+  <!-- State 4 -->
+  <rect x="562" y="794" width="144" height="62" rx="8" fill="#062C22" stroke="#10B981" stroke-width="1.6"/>
+  <text x="634" y="814" text-anchor="middle" class="mono state-lbl" fill="#6EE7B7">4. ACTIVE</text>
+  <text x="634" y="831" text-anchor="middle" class="font state-sub">HTTPS smoke pass</text>
+  <text x="634" y="844" text-anchor="middle" class="font state-sub">TTL reconcile / +h</text>
+  <line x1="706" y1="825" x2="722" y2="825" stroke="#FBBF24" stroke-width="1.6" marker-end="url(#arr-amb)"/>
+
+  <!-- State 5 -->
+  <rect x="726" y="794" width="146" height="62" rx="8" fill="#2A1F0A" stroke="#F59E0B" stroke-width="1.4"/>
+  <text x="799" y="814" text-anchor="middle" class="mono state-lbl" fill="#FDE68A">5. QUIESCING</text>
+  <text x="799" y="831" text-anchor="middle" class="font state-sub">Disable Actions,</text>
+  <text x="799" y="844" text-anchor="middle" class="font state-sub">cancel &amp; archive</text>
+  <line x1="872" y1="825" x2="888" y2="825" stroke="#FBBF24" stroke-width="1.6" marker-end="url(#arr-amb)"/>
+
+  <!-- State 6 -->
+  <rect x="892" y="794" width="158" height="62" rx="8" fill="#2A1F0A" stroke="#F59E0B" stroke-width="1.4"/>
+  <text x="971" y="814" text-anchor="middle" class="mono state-lbl" fill="#FDE68A">6. AZURE_DELETING</text>
+  <text x="971" y="831" text-anchor="middle" class="font state-sub">Revoke OIDC/RBAC,</text>
+  <text x="971" y="844" text-anchor="middle" class="font state-sub">TF destroy + ACR</text>
+  <line x1="1050" y1="825" x2="1066" y2="825" stroke="#F87171" stroke-width="1.8" marker-end="url(#arr-red)"/>
+
+  <!-- State 7 (Highlighted Safety Gate) -->
+  <rect x="1070" y="790" width="156" height="70" rx="8" fill="#2A1215" stroke="#F87171" stroke-width="2.1"/>
+  <text x="1148" y="811" text-anchor="middle" class="mono state-lbl" fill="#FCA5A5">7. AZURE_ABSENT</text>
+  <text x="1148" y="828" text-anchor="middle" class="font state-sub" fill="#FECACA">2-PASS VERIFIED</text>
+  <text x="1148" y="841" text-anchor="middle" class="font state-sub" fill="#FECACA">Evidence hash set</text>
+  <line x1="1226" y1="825" x2="1242" y2="825" stroke="#F87171" stroke-width="1.8" marker-end="url(#arr-red)"/>
+
+  <!-- State 8 -->
+  <rect x="1246" y="794" width="152" height="62" rx="8" fill="#2A1215" stroke="#FB7185" stroke-width="1.6"/>
+  <text x="1322" y="814" text-anchor="middle" class="mono state-lbl" fill="#FDA4AF">8. REPO_DELETING</text>
+  <text x="1322" y="831" text-anchor="middle" class="font state-sub">Node-ID + owner</text>
+  <text x="1322" y="844" text-anchor="middle" class="font state-sub">match → GH DELETE</text>
+  <line x1="1398" y1="825" x2="1414" y2="825" stroke="#34D399" stroke-width="1.6" marker-end="url(#arr-em)"/>
+
+  <!-- State 9 -->
+  <rect x="1418" y="794" width="138" height="62" rx="8" fill="#132238" stroke="#60A5FA" stroke-width="1.4"/>
+  <text x="1487" y="814" text-anchor="middle" class="mono state-lbl" fill="#BFDBFE">9. DELETED</text>
+  <text x="1487" y="831" text-anchor="middle" class="font state-sub">90d SHA-256</text>
+  <text x="1487" y="844" text-anchor="middle" class="font state-sub">tombstone retained</text>
+
+  <!-- Provisioning Failure Loopback arrow from 3 to 5 -->
+  <path d="M 463 856 L 463 872 L 799 872 L 799 858" fill="none" stroke="#F59E0B" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#arr-amb)"/>
+  <text x="631" y="869" text-anchor="middle" class="font muted" font-size="9.0" fill="#FDE68A">Any provisioning failure enters QUIESCING (no ad-hoc untracked rollback)</text>
+
+  <!-- Lower Safety Contract Cards (3 columns) -->
+  <!-- Card A: Two Independent Checks -->
+  <rect x="44" y="886" width="526" height="158" rx="10" fill="#111C33" stroke="#F87171" stroke-width="1.5"/>
+  <rect x="58" y="896" width="298" height="19" rx="4" fill="#2A1215" stroke="#F87171" stroke-width="0.9"/>
+  <text x="207" y="909" text-anchor="middle" class="font pill" fill="#FCA5A5">NON-NEGOTIABLE: 2 INDEPENDENT ABSENCE PASSES</text>
+  <text x="58" y="932" class="font body">Before entering <tspan class="mono" fill="#FCA5A5">AZURE_ABSENT</tspan>, <tspan class="body-b">all four checks must pass TWICE</tspan> across</text>
+  <text x="58" y="948" class="font body">a reconciliation delay boundary (any residual stays <tspan class="mono">AZURE_DELETING</tspan>):</text>
+  <text x="66" y="968" class="font body">1. <tspan class="mono" fill="#E2E8F0">Terraform state</tspan> contains <tspan class="body-b">0 managed resources</tspan></text>
+  <text x="66" y="986" class="font body">2. Every tracked ID in <tspan class="mono" fill="#E2E8F0">PlatformResources</tspan> is absent</text>
+  <text x="66" y="1004" class="font body">3. Every workload &amp; <tspan class="body-b">AKS managed node RG</tspan> is absent</text>
+  <text x="66" y="1022" class="font body">4. <tspan class="mono" fill="#E2E8F0">Azure Resource Graph</tspan> query by immutable env tag == <tspan class="body-b" fill="#6EE7B7">0</tspan></text>
+
+  <!-- Card B: Immutable GitHub Identity & Fail-Closed -->
+  <rect x="588" y="886" width="490" height="158" rx="10" fill="#111C33" stroke="#F59E0B" stroke-width="1.4"/>
+  <rect x="602" y="896" width="286" height="19" rx="4" fill="#2A1F0A" stroke="#F59E0B" stroke-width="0.9"/>
+  <text x="745" y="909" text-anchor="middle" class="font pill" fill="#FDE68A">IMMUTABLE REPO IDENTITY &amp; FAIL-CLOSED</text>
+  <text x="602" y="932" class="font body">• <tspan class="body-b">Name-only DELETE is forbidden.</tspan> Controller resolves the target via:</text>
+  <text x="614" y="950" class="mono code" fill="#FDE68A">GraphQL node_id → verify numeric_id + allowed_owner + active lease</text>
+  <text x="602" y="971" class="font body">• <tspan class="body-b">Transfer / ID mismatch / inconclusive query:</tspan> blocks <tspan class="mono">DELETE</tspan> &amp; alerts</text>
+  <text x="602" y="989" class="font body">• <tspan class="body-b">ACTIVE repo rename:</tspan> OIDC trust drift → immediate quiesce &amp; revoke</text>
+  <text x="602" y="1007" class="font body">• <tspan class="body-b">Platform destroy guard:</tspan> global <tspan class="mono">platform-admission</tspan> lease blocks</text>
+  <text x="614" y="1023" class="font body">requests &amp; disables ADE admission until zero active envs remain</text>
+
+  <!-- Card C: Lab vs Enterprise Landing Zone Evolution -->
+  <rect x="1096" y="886" width="460" height="158" rx="10" fill="#111C33" stroke="#38BDF8" stroke-width="1.4"/>
+  <rect x="1110" y="896" width="272" height="19" rx="4" fill="#0C2A47" stroke="#38BDF8" stroke-width="0.9"/>
+  <text x="1246" y="909" text-anchor="middle" class="font pill" fill="#7DD3FC">LAB SCOPE → ENTERPRISE LANDING ZONE</text>
+  <text x="1110" y="932" class="font body">• <tspan class="body-b">Lab Default (v1):</tspan> Single sub, EU public HTTPS endpoints, Free AKS</text>
+  <text x="1122" y="948" class="font body">tier, shared ACR/Log Analytics, direct GitHub-hosted runners</text>
+  <text x="1110" y="969" class="font body">• <tspan class="body-b">Production Evolution:</tspan> Multi-subscription CAF vending, Private</text>
+  <text x="1122" y="985" class="font body">Endpoints / Private DNS, WAF + custom TLS, VNet egress control</text>
+  <text x="1110" y="1005" class="font body">• <tspan class="body-b">Private Runners:</tspan> Azure Managed DevOps Pools + delegated subnet</text>
+  <text x="1110" y="1023" class="font body">• <tspan class="body-b">Evidence Retention:</tspan> 90d sanitized tombstone · 7d restricted state</text>
+
+  <!-- Footer -->
+  <text x="800" y="1092" text-anchor="middle" class="font muted" font-size="10.4">Nubenetes Visual Architecture Blueprint · Placeholder Subscription/Tenant IDs Only (example.com) · Sources: Jamonygr/azure-platform-engineering-lab (MIT), Microsoft Learn (Entra WIF, App Service, Container Apps, AKS, ADE, Resource Graph), GitHub Actions OIDC</text>
+</svg>
