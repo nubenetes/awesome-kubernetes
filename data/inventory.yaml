@@ -797288,7 +797288,7 @@ https://github.com/NVIDIA/garak:
   - AI
   - LLMOps
   tags:
-  - '[EMERGING]'
+  - '[ENTERPRISE-STABLE]'
   - '[GPU]'
   - '[LLM]'
   v1_locations:
@@ -797878,7 +797878,7 @@ https://github.com/microsoft/mcp:
   - Forward Deployed Engineering (FDE)
   - MCP Agent Skills and Grounded Cloud Architecture Tooling
   tags:
-  - '[EMERGING]'
+  - '[ENTERPRISE-STABLE]'
   - '[MCP]'
   v1_locations:
   - docs/forward-deployed-engineering.md

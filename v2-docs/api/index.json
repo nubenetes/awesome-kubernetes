@@ -826,8 +826,8 @@
         "[LLM]",
         "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
-        "[GPU]",
         "[ENTERPRISE-STABLE]",
+        "[GPU]",
         "[GUIDE]"
       ],
       "top_resources": [
@@ -11205,49 +11205,6 @@
           "summary": "Official Broadcom/VMware compatibility matrix verifying upgrade paths, component interoperability, and lifecycle alignments across vSphere, vCenter, ESXi, vSAN, NSX, and VCF deployments."
         },
         {
-          "title": "GitHub: kubev2v/forklift",
-          "url": "https://github.com/kubev2v/forklift",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]",
-            "[HYPERVISOR]",
-            "[VIRTUALIZATION]"
-          ],
-          "summary": "Core Kubernetes operator controller orchestrating bulk VMware vSphere, Hyper-V, OpenStack, and oVirt VM migrations into KubeVirt / OpenShift Virtualization with parallel conversions and OPA preflight checks."
-        },
-        {
-          "title": "GitHub: kubev2v/forklift-console-plugin",
-          "url": "https://github.com/kubev2v/forklift-console-plugin",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]",
-            "[VIRTUALIZATION]"
-          ],
-          "summary": "OpenShift Web Console UI plugin enabling guided migration planning, real-time VM disk-transfer telemetry, and wave cutover management."
-        },
-        {
-          "title": "GitHub: kubev2v/migration-planner",
-          "url": "https://github.com/kubev2v/migration-planner",
-          "year": "2026",
-          "stars": 5,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[DE FACTO STANDARD]",
-            "[VIRTUALIZATION]"
-          ],
-          "summary": "Open-source assessment engine ingesting RVTools `.xlsx` exports or lightweight OVA collector agents to produce compatibility findings and migration-readiness reports (powering OpenShift Migration Advisor)."
-        },
-        {
           "title": "Konveyor Forklift (Upstream MTV) Official Documentation",
           "url": "https://kubev2v.github.io/forklift-documentation",
           "year": "2026",
@@ -11260,6 +11217,52 @@
             "[VIRTUALIZATION]"
           ],
           "summary": "Official documentation for the upstream Migration Toolkit for Virtualization (MTV) covering `Provider`, `NetworkMap`, `StorageMap`, and `Plan` CRDs plus cold and warm CBT/VDDK migration workflows."
+        },
+        {
+          "title": "KubeVirt Official User Guide",
+          "url": "https://kubevirt.io/user-guide",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]",
+            "[GPU]",
+            "[HYPERVISOR]",
+            "[VIRTUALIZATION]"
+          ],
+          "summary": "Authoritative upstream documentation covering `VirtualMachine` / `VirtualMachineInstance` APIs, live migration, storage/network attachments, hot-plug devices, and GPU passthrough."
+        },
+        {
+          "title": "Red Hat OpenShift Virtualization Official Portal",
+          "url": "https://www.redhat.com/en/technologies/cloud-computing/openshift/virtualization",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]",
+            "[HYPERVISOR]",
+            "[VIRTUALIZATION]"
+          ],
+          "summary": "Official product hub for running Linux and Windows virtual machines side-by-side with containers on a single Kubernetes platform backed by CNCF Graduated KubeVirt, live migration, and unified RBAC."
+        },
+        {
+          "title": "Harvester",
+          "url": "https://github.com/harvester/harvester",
+          "year": "2025",
+          "stars": 5,
+          "gh_stars": 5232,
+          "gh_license": "Apache-2.0",
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]",
+            "[HYPERVISOR]",
+            "[VIRTUALIZATION]"
+          ],
+          "summary": "Curator Insight showcases Harvester as a modern open-source HCI built on KubeVirt and Longhorn. Live grounding in 2026 confirms Harvester has fully matured into an enterprise-stable alternative to VMware ESXi,..."
         }
       ]
     },
