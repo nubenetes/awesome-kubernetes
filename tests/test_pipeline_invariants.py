@@ -1016,6 +1016,81 @@ class TestPipelineInvariants(unittest.TestCase):
                     f"{rel} must not lead with unclassified '## Standard Reference'",
                 )
 
+    def test_agentic_ai_stack_hub_registered_and_rendered(self):
+        from src.config import NUBENETES_CATEGORIES
+        from src.fast_enrich import DIMENSIONS as FAST_DIMS, DISPLAY_NAMES
+        from src.news_digest import NewsDigestEngine
+
+        slug = "agentic-ai-stack"
+        self.assertIn(slug, NUBENETES_CATEGORIES)
+        self.assertIn(slug, FAST_DIMS["AI"])
+        self.assertEqual(DISPLAY_NAMES.get(slug), "Open-Source Agentic AI Stack")
+        self.assertIn(slug, NewsDigestEngine.DIGEST_CATEGORIES["AI & Agents"])
+
+        for cfg in ("mkdocs.yml", "v2-mkdocs.yml"):
+            with open(os.path.join(REPO_ROOT, cfg), "r", encoding="utf-8") as f:
+                self.assertIn("agentic-ai-stack.md", f.read(), f"{cfg} missing agentic-ai-stack.md")
+
+        expected_urls = [
+            "https://github.com/affaan-m/ECC",
+            "https://github.com/DietrichGebert/ponytail",
+            "https://github.com/codewhale-hq/Codewhale",
+            "https://github.com/BigPizzaV3/CodexPlusPlus",
+            "https://github.com/nanocoai/nanoclaw",
+            "https://github.com/esengine/DeepSeek-Reasonix",
+            "https://github.com/tt-a1i/archify",
+            "https://github.com/mvanhorn/last30days-skill",
+            "https://github.com/emilkowalski/skills",
+            "https://github.com/ayghri/i-have-adhd",
+            "https://github.com/alibaba/open-code-review",
+            "https://github.com/virgiliojr94/book-to-skill",
+            "https://github.com/KnowifyLab/Understand-Anything",
+            "https://github.com/colbymchenry/codegraph",
+            "https://github.com/DeusData/codebase-memory-mcp",
+            "https://github.com/volcengine/OpenViking",
+            "https://github.com/garrytan/gbrain",
+            "https://github.com/rohitg00/agentmemory",
+            "https://github.com/Panniantong/Agent-Reach",
+            "https://github.com/heygen-com/hyperframes",
+            "https://github.com/cheaper-inference/OmniRoute",
+            "https://github.com/koala73/worldmonitor",
+            "https://github.com/headroomlabs-ai/headroom",
+            "https://github.com/tinyfish-io/tinyfish-cookbook",
+        ]
+        expected_pillars_by_file = {
+            "docs/agentic-ai-stack.md": [
+                "1. Agent Harnesses",
+                "2. Agent Skills",
+                "3. Agent Memory and Knowledge Graphs",
+                "4. Agent Tools, Gateways and Context Compression",
+            ],
+            "v2-docs/agentic-ai-stack.md": [
+                "1. Agent Harnesses",
+                "2. Agent Skills",
+                "3. Agent Memory And Knowledge Graphs",
+                "4. Agent Tools Gateways And Context Compression",
+            ],
+        }
+
+        for rel, expected_pillars in expected_pillars_by_file.items():
+            full_path = os.path.join(REPO_ROOT, rel)
+            self.assertTrue(os.path.exists(full_path), f"{rel} does not exist")
+            with open(full_path, "r", encoding="utf-8") as f:
+                txt = f.read()
+            self.assertNotIn("github.com/tt-ali/archify", txt, f"{rel} still contains broken tt-ali/archify typo")
+            for pillar in expected_pillars:
+                self.assertIn(f"## {pillar}", txt, f"{rel} missing pillar heading '## {pillar}'")
+            for url in expected_urls:
+                self.assertIn(url, txt, f"{rel} missing canonical URL {url}")
+            self.assertIn("archived", txt.lower(), f"{rel} missing DeepSeek-Reasonix archive notice")
+
+        with open(os.path.join(REPO_ROOT, "v2-docs/agentic-ai-stack.md"), "r", encoding="utf-8") as f:
+            v2_txt = f.read()
+        self.assertIn("resource_count: 24", v2_txt)
+        self.assertIn("fresh_2025_2026_count: 24", v2_txt)
+        self.assertIn('class="v2-cat-intel"', v2_txt)
+        self.assertIn("The 4-Pillar Open-Source Agentic AI Stack", v2_txt)
+
 
 if __name__ == "__main__":
     unittest.main()

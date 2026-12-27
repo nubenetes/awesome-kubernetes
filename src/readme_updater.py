@@ -96,7 +96,7 @@ ECOSYSTEM_PILLARS = [
     {
         "name": "AI, Agents, MCP and MLOps",
         "categories": (
-            "ai-agents-mcp", "mlops", "ai", "ai-rag-okf", "ai-eng-infra-cloud",
+            "ai-agents-mcp", "agentic-ai-stack", "mlops", "ai", "ai-rag-okf", "ai-eng-infra-cloud",
             "ai-eng-prod-evals", "chatgpt", "enterprise-ai-platforms",
             "ai-eng-core-stack", "ai-eng-app-frameworks", "ai-engineering",
             "forward-deployed-engineering", "AI and Future Operations",

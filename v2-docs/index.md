@@ -98,7 +98,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <a href="/blueprints/" style="text-decoration: none; color: inherit; display: block;">
     <div class="hero-badge-card hero-badge-card--cyan">
       <div class="hero-badge-icon">📐</div>
-      <div class="hero-badge-title">95 Blueprints</div>
+      <div class="hero-badge-title">96 Blueprints</div>
       <div class="hero-badge-subtitle">Vector SVG Gallery</div>
     </div>
   </a>
@@ -135,12 +135,12 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
     2. **Baseline-Mapped Layer**: Verified links mapped into the taxonomy and progressively upgraded during scheduled weekly AI sweeps.
 
     **Verified Inventory & Trust Metrics:**
-    - **V1 Base Archive**: 21,915 total resources indexed since 2018.
-    - **V2 Elite Selection**: 17,719 curated references (80.9% density ratio).
-    - **Verified Online Links**: 13,550 / 17,719 (76.5%)
-    - **Fresh Ecosystem Signal (2025–2026)**: 4,807 recently published or actively maintained resources.
-    - **Deep AI Architectural Summaries**: 12,619 / 17,719 (71.2%) *(+5,100 baseline-mapped entries queued for progressive refresh)*
-    - **GitHub Metadata & SPDX Licenses**: 2,172 / 2,275 (95.5%) repositories tracked (1,681 with verified open-source licenses)
+    - **V1 Base Archive**: 21,936 total resources indexed since 2018.
+    - **V2 Elite Selection**: 17,742 curated references (80.9% density ratio).
+    - **Verified Online Links**: 13,573 / 17,742 (76.5%)
+    - **Fresh Ecosystem Signal (2025–2026)**: 4,830 recently published or actively maintained resources.
+    - **Deep AI Architectural Summaries**: 12,642 / 17,742 (71.3%) *(+5,100 baseline-mapped entries queued for progressive refresh)*
+    - **GitHub Metadata & SPDX Licenses**: 2,195 / 2,298 (95.5%) repositories tracked (1,704 with verified open-source licenses)
     - **CNCF Landscape Projects Tracked**: 64 projects (Graduated, Incubating, Sandbox)
     - **OKF v0.3 & AI Endpoints**: [`/llms.txt`](/llms.txt) · [`/llms-full.txt`](/llms-full.txt) · [`/api/index.json`](/api/index.json) · [`/api/blueprints.json`](/api/blueprints.json)
 
@@ -1730,9 +1730,9 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 ## Visual Architecture Blueprints: Start Here and Track Guide
 
-Nubenetes curates **95 original, vendor-neutral visual architecture blueprints** organized across **7 balanced domain tracks** (**5 flagship panoramas open by default**, **90 deep-dive diagrams folded on demand** to keep the homepage fast and scannable). Instead of marketing slideware, every SVG distills real production trade-offs — CNCF project maturity, FinOps unit economics, Zero-Trust security boundaries, failure modes, and HTTP-200 verified official documentation — and links straight into a full category hub with YAML/CLI manifests, decision matrices, and V1 historical archives. Prefer a visual filterable catalog? Open the **[📐 Visual Architecture Blueprints Gallery](/blueprints/)** to filter all `95` vector diagrams by Cloud, Role, or Track.
+Nubenetes curates **96 original, vendor-neutral visual architecture blueprints** organized across **7 balanced domain tracks** (**5 flagship panoramas open by default**, **91 deep-dive diagrams folded on demand** to keep the homepage fast and scannable). Instead of marketing slideware, every SVG distills real production trade-offs — CNCF project maturity, FinOps unit economics, Zero-Trust security boundaries, failure modes, and HTTP-200 verified official documentation — and links straight into a full category hub with YAML/CLI manifests, decision matrices, and V1 historical archives. Prefer a visual filterable catalog? Open the **[📐 Visual Architecture Blueprints Gallery](/blueprints/)** to filter all `96` vector diagrams by Cloud, Role, or Track.
 
-1. **[Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`18` blueprints) — Master the core DevOps-to-Kubernetes mental model: Docker + K8s container lifecycle, **12 Core Primitives (v1.38 Stable)**, Kubernetes `1.38` (`KEP-4960` / `KEP-3541`), `HPA`/`VPA`/`CA`, **KEDA + Knative event-driven `0→N`**, and Karpenter scaling, VM-to-K8s FinOps thresholds, 9-layer K8s defense-in-depth, **Zero-Trust PKI (`cert-manager` &amp; `SPIFFE/SPIRE`)**, AWS/Azure/GCP 3-tier security isolation + **Azure PaaS/Private AKS Defense-in-Depth**, **CNI &amp; eBPF data planes (`Cilium`/`Calico`/`OVN-K8s`)**, **Azure AGC managed Gateway API on AKS**, and modern Gateway API + Istio Ambient networking.
+1. **[Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`19` blueprints) — Master the core DevOps-to-Kubernetes mental model: Docker + K8s container lifecycle, **12 Core Primitives (v1.38 Stable)**, Kubernetes `1.38` (`KEP-4960` / `KEP-3541`), `HPA`/`VPA`/`CA`, **KEDA + Knative event-driven `0→N`**, **Gold-Standard AWS EKS Auto Mode (`Karpenter`, `KEDA`, `Argo CD`, `LGTM/Alloy`, `RDS Proxy` &amp; `2027 Roadmap`)**, and Karpenter scaling, VM-to-K8s FinOps thresholds, 9-layer K8s defense-in-depth, **Zero-Trust PKI (`cert-manager` &amp; `SPIFFE/SPIRE`)**, AWS/Azure/GCP 3-tier security isolation + **Azure PaaS/Private AKS Defense-in-Depth**, **CNI &amp; eBPF data planes (`Cilium`/`Calico`/`OVN-K8s`)**, **Azure AGC managed Gateway API on AKS**, and modern Gateway API + Istio Ambient networking.
 2. **[Kubernetes Virtualization, Multi-Cluster, Storage and Resilience](#kubernetes-virtualization-multi-cluster-storage-and-resilience)** (`13` blueprints) — Essential for hybrid, on-premises, EU sovereign, and VMware-exit architects: **`VMware vSphere 8 EOGS (Oct 11, 2027) &amp; OpenShift Virtualization Phased Migration Factory`**, **`Microsoft Mar 1, 2027 On-Prem Volume-Discount Removal &amp; FinOps TCO Playbook`**, **`Azure Feb 1, 2027 Price Changes (Legacy VMs ~+25%, 7-Region +8%–17% Hikes &amp; Reservation Exchange Limits)`**, `KubeVirt` vs. `KubeSwift`, `OpenShift Virtualization 5` vs. `SUSE Harvester (RKE2)` vs. `Talos`, **Multi-Tenancy &amp; Hosted Control Planes (`Capsule` vs. `vCluster` vs. `Kamaji` &amp; `HyperShift`)**, Cluster API multi-cloud/hosted control planes, `Rook-Ceph` vs. `Longhorn`/`OpenEBS`, **Azure Storage Architecture (`Blobs`/`ADLS Gen2`/`Files`, `Hot→Archive` FinOps, `ZRS`/`GZRS` &amp; `WORM` Zero-Trust)**, and `Velero`/`VolSync` EU DORA disaster recovery.
 3. **[AI Engineering, Agentic Architectures and RAG](#ai-engineering-agentic-architectures-and-rag)** (`16` blueprints) — Bridge 48 foundational AI concepts into production systems: 9-layer agentic design, Zero-Trust request paths, **`Agent = Model + Harness` (`Microsoft Agent Framework`, Foundry Hosted Agents GA &amp; AKS)**, **Microsoft Foundry Prompt vs. Hosted Agents (`Configure` vs. `Containers/AKS`, `Entra Agent ID` &amp; `Logic Apps` boundary)**, **Shared Business Context (`Azure Databricks Unity Ontology &amp; Metric Views`, `Fabric IQ`, `MCP` &amp; `Purview`)**, permission-aware RAG (`Foundry IQ`), **AWS Production RAG (`62% → 88%` hybrid retrieval evals, inline Bedrock Guardrails, doc ACLs &amp; immutable S3 audit logs)**, Google Cloud and Microsoft Foundry stacks, Kubeflow MCP v0.2, self-hosted K8s GPU inference (`vLLM`/`KServe`/`DRA`/`Kueue`), **NVIDIA Garak (`190+` LLM red-teaming probes for jailbreaks, prompt injection &amp; data leakage)**, **European Enterprise AI Data Sovereignty (`Licensing Tiers`, `SAP Joule`, `Traffic-Light Classification`, `CLOUD Act` &amp; `8 EU Country Compliance Frameworks`)**, and LLM Gateways.
 4. **[Infrastructure as Code, GitOps and Platform Engineering](#infrastructure-as-code-gitops-and-platform-engineering)** (`17` blueprints) — Build repeatable Internal Developer Platforms without Click-Ops: the live-validated GKE reference platform ([`jenkins-2026`](https://github.com/nubenetes/jenkins-2026)), `Terraform/OpenTofu` vs. `Crossplane`/`Kro`, **AI-Authored IaC Comprehension &amp; Critique (`Bicep`, `Terraform`/`OpenTofu`, `Pulumi`/`CDK`, `Crossplane` &amp; `CloudFormation`)**, **Terraform/OpenTofu State Disaster Recovery (`terrafound` vs. `Terraformer`/`aztfexport`)**, `AVM` + AI-generated IaC governance + private Managed DevOps Pools, multi-region Azure `Simulated Stacks` (`terraform-azure-devops` `v1.8.14` + `v2.5.0-agentic` CAF/WAF Dec 2026 & Day-0-to-Decommission SRE blueprint), **GitHub Copilot App + Azure DevOps Repos (`Agent Merge`, signed-in user attribution &amp; ADO branch policy guardrails)**, Ansible, Argo CD v3.6 multi-org `repo-creds`, GitOps Secrets (`ESO`/`Sealed Secrets`/`SOPS`/`CSI`), Progressive Delivery (`Argo Rollouts` vs. `Flux + Flagger`), **Multi-Agent Read-Only GitOps Operations** (`7` agents, zero prod writes), **Kubernetes Policy-as-Code (`CEL`/`Kyverno`/`Gatekeeper`)**, and **Cloud Native Software Supply Chain Security (`SLSA L3`, `Syft`, `Trivy`, `Cosign`)**.
@@ -1742,19 +1742,19 @@ Nubenetes curates **95 original, vendor-neutral visual architecture blueprints**
 
 !!! tip "Where to Start — 4 Recommended Role-Based Learning Paths"
     1. **Cloud Native &amp; Kubernetes Foundations (New to Platform or Full-Stack Refresher):** Start with the open **[DevOps Big Picture](#the-devops-big-picture-from-ls-to-kubectl)** → **[Docker + Kubernetes](#foundations-blueprint-docker-and-kubernetes-packaging-vs-orchestration)** → **[12 Core Primitives (v1.38)](#foundations-blueprint-breaking-down-kubernetes-v138-stable-the-12-core-primitives-and-modern-upgrades)** → **[Pod Lifecycle](#foundations-blueprint-the-complete-kubernetes-pod-lifecycle-manifest-to-termination)** → **[HPA / VPA / Cluster Autoscaler](#kubernetes-autoscaling-blueprint-hpa-vs-vpa-vs-cluster-autoscaler)** → **[Kubernetes Security in 9 Layers](#kubernetes-security-in-9-layers-defense-in-depth-architecture)**.
-    2. **Platform Engineering, IaC &amp; GitOps Architect:** Start with the open **[Nubenetes GKE Reference Platform (`jenkins-2026`)](#nubenetes-reference-platform-jenkins-2026-full-lifecycle-gke-github-actions-iac-and-4-engine-gitops)** → **[Terraform vs. Crossplane](#iac-provisioning-control-planes-compared-terraform-and-opentofu-vs-crossplane-vs-kro-ack-and-aso)** → **[GitOps Secrets (`ESO`/`SOPS`/`CSI`)](#gitops-secrets-management-compared-external-secrets-operator-vs-sealed-secrets-vs-sops-vs-secrets-store-csi)** → **[Argo Rollouts vs. Flagger](#progressive-delivery-and-gitops-engines-argo-cd-and-argo-rollouts-vs-flux-and-flagger)** → **[OpenTelemetry FinOps](#opentelemetry-collector-architecture-and-telemetry-finops-agent-vs-gateway-ebpf-and-tail-sampling)**.
+    2. **Platform Engineering, IaC &amp; GitOps Architect:** Start with the open **[Nubenetes GKE Reference Platform (`jenkins-2026`)](#nubenetes-reference-platform-jenkins-2026-full-lifecycle-gke-github-actions-iac-and-4-engine-gitops)** → **[Terraform vs. Crossplane](#iac-provisioning-control-planes-compared-terraform-and-opentofu-vs-crossplane-vs-kro-ack-and-aso)** → **[GitOps Secrets (`ESO`/`SOPS`/`CSI`)](#gitops-secrets-management-compared-external-secrets-operator-vs-sealed-secrets-vs-sops-vs-secrets-store-csi)** → **[Argo Rollouts vs. Flagger](#progressive-delivery-and-gitops-engines-argo-cd-and-argo-rollouts-vs-flux-and-flagger)** → **[OpenTelemetry FinOps](#opentelemetry-collector-architecture-and-telemetry-finops-agent-vs-gateway-ebpf-and-tail-sampling)** → **[Gold-Standard AWS EKS Auto Mode](#aws-production-blueprint-gold-standard-eks-auto-mode-architecture-karpenter-keda-argo-cd-lgtm-and-2027-roadmap)**.
     3. **AI Engineering &amp; Agentic Systems Architect:** Start with the open **[AI Engineering Big Picture](#the-ai-engineering-big-picture-from-prompts-to-mcp-agents)** → **[Software Engineer vs. AI Engineer](#career-and-architecture-blueprint-software-engineer-vs-ai-engineer-pay-work-evals-guardrails-and-stack)** → **[48-Concept AI Atlas](#ai-concept-atlas-48-ai-agnostic-concepts-across-8-regions-foundations-to-production)** → **[9-Layer Agentic Design](#production-agentic-ai-system-design-the-9-layer-blueprint)** → **[AI Inference &amp; GPU Serving on K8s](#ai-inference-serving-and-gpu-scheduling-on-kubernetes-vllm-kserve-dra-kueue-and-gateway-api)** → **[AI Gateways Compared](#ai-gateways-compared-llm-gateway-vs-api-gateway-vs-ai-proxy)**.
     4. **Enterprise On-Prem, Sovereign &amp; VMware-Exit Architect:** Start in **Track 2** with **[vSphere 8 EOGS (Oct 11, 2027) &amp; OpenShift Virtualization Migration Factory](#vmware-vsphere-8-eogs-oct-11-2027-and-enterprise-virtualization-migration-openshift-virtualization-vs-vcf-and-phased-mtv-factory)** → **[Enterprise K8s Virtualization (`OCP 5` / `Harvester` / `Talos`)](#enterprise-kubernetes-virtualization-and-vmware-exit-platforms-openshift-virtualization-5-vs-suse-harvester-rke2-vs-talos-and-kubevirt)** → **[Cluster API Providers](#cluster-api-infrastructure-providers-dedicated-cloud-and-bare-metal-capa-capz-capg-metal3-and-hosted-control-planes-kamaji-capk)** → **[Rook-Ceph vs. Longhorn](#container-storage-on-kubernetes-rook-ceph-cncf-graduated-and-longhorn-cncf-incubating)** → **[Backup, DR &amp; EU DORA](#kubernetes-backup-disaster-recovery-and-multi-region-resilience-velero-volsync-and-dora-tiers)** → **[CloudNativePG vs. Managed DBaaS](#databases-on-kubernetes-vs-managed-dbaas-cloudnativepg-cncf-incubating-vs-rds-cloud-sql-and-azure-flexible-server)** → **[European AI Data Sovereignty](#sovereign-ai-governance-blueprint-where-your-data-goes-in-europe-ai-licensing-tiers-traffic-light-classification-and-country-compliance)**.
 
     *3-Step Study Loop:* Scan the SVG topology (`30 sec`) → Check the trade-off matrix &amp; production pitfalls (`2 min`) → Adapt the placeholder YAML/CLI reference inside the linked V2 category hub (`5 min`).
 
-    *Navigation Tip:* Use the sticky **On this page** outline in the right sidebar to jump straight to any of the `95` individual blueprints without scrolling through a duplicate table of contents, expand any folded card inline, or click **Open Full-Page Diagram ↗** for full-resolution vector SVG inspection.
+    *Navigation Tip:* Use the sticky **On this page** outline in the right sidebar to jump straight to any of the `96` individual blueprints without scrolling through a duplicate table of contents, expand any folded card inline, or click **Open Full-Page Diagram ↗** for full-resolution vector SVG inspection.
 
 <div class="devops-stack-showcase" markdown="1">
   <div class="devops-stack-guide" markdown="1">
 
 <details class="devops-stack-details" markdown="1">
-<summary class="devops-stack-summary">🧭 Expand Quick Decision Matrix: Which Blueprint Solves Your Architecture Problem? (27 Real Scenarios)</summary>
+<summary class="devops-stack-summary">🧭 Expand Quick Decision Matrix: Which Blueprint Solves Your Architecture Problem? (28 Real Scenarios)</summary>
 
 | Engineering Problem or Question | Start With These Blueprints | Core Architectural Takeaway |
 | :--- | :--- | :--- |
@@ -1785,6 +1785,7 @@ Nubenetes curates **95 original, vendor-neutral visual architecture blueprints**
 | **Preventing senior-engineer burnout, meeting overload &amp; silent attrition** | **[Silent Engineering Attrition &amp; DevEx Retention](#engineering-leadership-blueprint-silent-talent-attrition-protecting-maker-flow-autonomy-and-authentic-recognition)** · **[Beyond Culture Fit Hiring](#engineering-culture-and-hiring-blueprint-beyond-culture-fit-avoiding-yes-men-teams-and-the-dead-sea-effect)** · **[Post-Scrum &amp; AI Factories](#post-scrum-methodologies-and-role-evolution-for-ai-agent-teams)** | High performers rarely quit over pay alone — cap IC meetings (`&lt; 20%`), protect `2+` async maker blocks/wk, replace micromanagement with SLO/ADR autonomy (`DORA`/`DevEx`), and eliminate **performance punishment** before **Risk Silence** sets in. |
 | **Designing an MLOps Engineer role &amp; production ML/LLMOps platform** | **[The MLOps Engineer &amp; Platform Architecture](#role-and-architecture-blueprint-the-mlops-engineer-and-production-mlops-and-llmops-platform)** · **[AI Engineer vs. ML Engineer](#career-and-architecture-blueprint-ai-engineer-vs-ml-engineer)** · **[Kubeflow MCP v0.2](#agentic-mlops-blueprint-kubeflow-mcp-server-v02)** | Build a **6-layer IaC platform** (`MLflow`/Registry, Feature Store, CI/CD/CT, Managed/ACA/AKS serving, LLMOps eval gates, drift &amp; FinOps), keep crisp boundaries vs. Data Science/Data Eng/AI Apps, and track **5 12-month maturity KPIs**. |
 | **Mapping 25+ Microsoft &amp; GitHub AI dev tools across the SDLC** | **[Microsoft Engineering Productivity (8 Workflows)](#ai-era-delivery-blueprint-microsoft-engineering-productivity-ecosystem-across-8-sdlc-workflows-and-mcp-governance)** · **[Copilot CLI PR Review](#human-in-the-loop-pr-review-with-github-copilot-cli-agents-review-first-humans-verify-last)** · **[Foundry Prompt vs. Hosted Agents](#microsoft-foundry-agents-compared-prompt-agents-configure-vs-hosted-agents-code-entra-agent-id-aks-and-logic-apps)** | Group `25+` tools into **8 workflows** (`Copilot`, `Coding Agents`, `IDEs`, `Code Security`, `Foundry`, `DevOps`, `Operations`, `Platform/MCP`) and match code speed 1:1 with `Autofix`, `Secret Protection`, `Foundry Evals`, and `Entra MCP Firewall`. |
+| **Designing a lean, gold-standard production AWS EKS architecture (2026–2027)** | **[Gold-Standard AWS EKS Auto Mode (Dual Diagrams)](#aws-production-blueprint-gold-standard-eks-auto-mode-architecture-karpenter-keda-argo-cd-lgtm-and-2027-roadmap)** · **[How Karpenter Scales Nodes](#node-autoscaling-blueprint-how-karpenter-scales-kubernetes-nodes-6-step-lifecycle)** · **[KEDA 0→N Scaling](#event-driven-and-scale-to-zero-autoscaling-keda-vs-hpa-vs-vpa-vs-knative)** | Pair **EKS Auto Mode** (`Karpenter` Spot+Graviton4, `Gateway API`, `Pod Identity`, Bottlerocket) with **KEDA** RPS/latency scaling, **Argo CD v3.6**, **Kyverno**, **RDS Proxy**, and **self-managed LGTM + Alloy + S3 VPC Endpoints** (`€0.00` NAT tax). |
 
 </details>
 
@@ -2139,6 +2140,50 @@ Nubenetes curates **95 original, vendor-neutral visual architecture blueprints**
 3. **Production Pitfall to Avoid**: Always authenticate KEDA scalers with `TriggerAuthentication` (Workload Identity), cap `maxReplicaCount` to protect downstream RDS/DBs, and keep `VPA` strictly in `Off` mode when HPA/KEDA manages replicas.
 
 👉 [**Explore the full Event-Driven &amp; KEDA ScaledObject blueprint in Autoscaling →**](kubernetes-autoscaling.md#architectural-blueprint-event-driven-and-scale-to-zero-autoscaling-keda-vs-hpa-vs-vpa-vs-knative)
+
+</details>
+
+  </div>
+</div>
+
+### AWS Production Blueprint: Gold-Standard EKS Auto Mode Architecture (Karpenter, KEDA, Argo CD, LGTM and 2027 Roadmap)
+
+!!! info "Dual-Diagram Reference Architecture for Lean Teams — Dec 2026 State of the Art and What Comes Next in 2027"
+    Pair **[AWS Global Accelerator](https://docs.aws.amazon.com/global-accelerator/latest/dg/what-is-global-accelerator.html)** + **[AWS WAF](https://docs.aws.amazon.com/waf/latest/developerguide/waf-chapter.html)** + **[EKS Auto Mode](https://docs.aws.amazon.com/eks/latest/userguide/automode.html)** (built-in **[Karpenter](https://karpenter.sh/docs/)**, Bottlerocket OS, **[Gateway API](https://gateway-api.sigs.k8s.io/)**, **[Pod Identity](https://docs.aws.amazon.com/eks/latest/userguide/pod-identities.html)**) with **[KEDA](https://keda.sh/docs/2.21/)** RPS/latency scaling, **[Argo CD v3.6](https://argo-cd.readthedocs.io/en/stable/operator-manual/applicationset/)**, **[Kyverno](https://kyverno.io/docs/introduction/)**, **[RDS Proxy](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/rds-proxy.html)**, and an isolated **self-managed LGTM stack** fed by **[Grafana Alloy](https://grafana.com/docs/alloy/latest/)** onto S3 via **[VPC Gateway Endpoints](https://docs.aws.amazon.com/vpc/latest/privatelink/gateway-endpoints.html)** (`€0.00` NAT tax). Expand both diagrams below or read the nested layered guide and YAML manifests in **[Amazon Web Services](aws.md#architectural-blueprint-gold-standard-production-kubernetes-on-aws-eks-auto-mode-karpenter-keda-argo-cd-and-self-managed-lgtm-2026-to-2027)**.
+
+<div class="devops-stack-showcase" markdown="1">
+  <div class="devops-stack-toolbar" markdown="1">
+
+<span class="devops-stack-badge">AWS EKS Auto Mode · Built-in Karpenter · KEDA · Argo CD v3.6 · Self-Managed LGTM + Alloy · RDS Proxy · 2026–2027</span>
+
+  <div class="devops-stack-actions" markdown="1">
+
+[🔍 Architecture Topology ↗](images/nubenetes_aws_eks_auto_mode_gold_standard_architecture.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" } [🔍 2026–2027 Upgrades &amp; FinOps ↗](images/nubenetes_aws_eks_auto_mode_2026_2027_evolution_finops.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
+
+  </div>
+  </div>
+  <div class="devops-stack-guide" markdown="1">
+
+<details class="devops-stack-details" markdown="1">
+<summary class="devops-stack-summary">☁️ Expand Gold-Standard AWS EKS Auto Mode Dual Diagrams (Topology + 2026–2027 FinOps &amp; Roadmap)</summary>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![Gold-Standard Production Kubernetes on AWS — EKS Auto Mode Reference Architecture by Nubenetes](images/nubenetes_aws_eks_auto_mode_gold_standard_architecture.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_aws_eks_auto_mode_gold_standard_architecture.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: AWS EKS Auto Mode Architecture Topology" }
+
+</div>
+
+<div class="devops-stack-visual" markdown="1">
+
+[![AWS EKS Auto Mode Gold Standard — Why Each Component, Dec 2026 Upgrades and 2027 Roadmap by Nubenetes](images/nubenetes_aws_eks_auto_mode_2026_2027_evolution_finops.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" }](images/nubenetes_aws_eks_auto_mode_2026_2027_evolution_finops.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: AWS EKS Auto Mode Dec 2026 Upgrades and 2027 Roadmap" }
+
+</div>
+
+1. **EKS Auto Mode + Built-In Karpenter + Gateway API (`~12%` Fee Math)**: Eliminates critical system node groups, Bottlerocket patching, and controller Helm glue while picking `Spot`/`On-Demand` + `AMD64`/`Graviton4` via simple `NodePool` + `nodeSelector`; re-evaluate self-managed Karpenter at `100+` nodes since the `~12%` fee is billed on On-Demand equivalent.
+2. **KEDA + Argo CD v3.6 + Kyverno + RDS Proxy**: Scale on RPS, `p95` latency, or queue depth (avoiding late CPU HPA &amp; CFS throttling), sync fleets with `App of Apps` + `ApplicationSets` (`Server-Side Diff`, `~70%` lower RAM), enforce `Kyverno` + native `CEL`, and absorb connection bursts via **RDS Proxy**.
+3. **Self-Managed LGTM + Grafana Alloy + Zero-NAT S3 &amp; 2027 Roadmap**: Cut SaaS APM bills `60–80%` on a tainted Graviton4 NodePool backed by S3 **VPC Gateway Endpoints** (`€0.00` NAT tax), replace deprecated Promtail with **Alloy** + Tail Sampling, and design today for K8s `1.38/1.39` In-Place Resize, `DRA`, VPC Lattice, and Graviton4/5.
+
+👉 [**Explore the full nested architecture guide, trade-off matrix &amp; YAML manifests in AWS →**](aws.md#architectural-blueprint-gold-standard-production-kubernetes-on-aws-eks-auto-mode-karpenter-keda-argo-cd-and-self-managed-lgtm-2026-to-2027)
 
 </details>
 
@@ -5795,7 +5840,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 
 <div class="v2-tag-heatmap">
 <a class="v2-heat-tag v2-heat-3" href="/tags/#ai" title="59 resources">AI<span class="v2-heat-n">59</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#ai-agents" title="85 resources">Ai-Agents<span class="v2-heat-n">85</span></a>
+<a class="v2-heat-tag v2-heat-3" href="/tags/#ai-agents" title="103 resources">Ai-Agents<span class="v2-heat-n">103</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#ai-driven-defense" title="3 resources">Ai-Driven-Defense<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#ai-factory" title="6 resources">Ai-Factory<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#ai-infrastructure" title="7 resources">Ai-Infrastructure<span class="v2-heat-n">7</span></a>
@@ -5805,7 +5850,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-1" href="/tags/#aiops" title="4 resources">Aiops<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#analytics" title="3 resources">Analytics<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#api" title="4 resources">API<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#architecture" title="8 resources">Architecture<span class="v2-heat-n">8</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#architecture" title="9 resources">Architecture<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#asr" title="4 resources">Asr<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#automation" title="11 resources">Automation<span class="v2-heat-n">11</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#autoscaling" title="4 resources">Autoscaling<span class="v2-heat-n">4</span></a>
@@ -5828,8 +5873,8 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-2" href="/tags/#cuda" title="12 resources">Cuda<span class="v2-heat-n">12</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#data-center" title="4 resources">Data-Center<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#data-engineering" title="6 resources">Data-Engineering<span class="v2-heat-n">6</span></a>
-<a class="v2-heat-tag v2-heat-5" href="/tags/#de-facto-standard" title="1288 resources">De Facto Standard<span class="v2-heat-n">1288</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#devsecops" title="4 resources">Devsecops<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-5" href="/tags/#de-facto-standard" title="1309 resources">De Facto Standard<span class="v2-heat-n">1309</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#devsecops" title="5 resources">Devsecops<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#digital-twin" title="5 resources">Digital-Twin<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#distributed-training" title="3 resources">Distributed-Training<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#dra" title="3 resources">Dra<span class="v2-heat-n">3</span></a>
@@ -5838,14 +5883,14 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-2" href="/tags/#edge-ai" title="9 resources">Edge-Ai<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#edge-computing" title="5 resources">Edge-Computing<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#embeddings" title="4 resources">Embeddings<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-5" href="/tags/#emerging" title="970 resources">Emerging<span class="v2-heat-n">970</span></a>
+<a class="v2-heat-tag v2-heat-5" href="/tags/#emerging" title="971 resources">Emerging<span class="v2-heat-n">971</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#enterprise-ai" title="4 resources">Enterprise-Ai<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-5" href="/tags/#enterprise-stable" title="1391 resources">Enterprise-Stable<span class="v2-heat-n">1391</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#etcd" title="3 resources">Etcd<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#evaluation" title="10 resources">Evaluation<span class="v2-heat-n">10</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#fde" title="11 resources">FDE<span class="v2-heat-n">11</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#fine-tuning" title="5 resources">Fine-Tuning<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#finops" title="11 resources">Finops<span class="v2-heat-n">11</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#finops" title="13 resources">Finops<span class="v2-heat-n">13</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#foundation-models" title="5 resources">Foundation-Models<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#french-content" title="3 resources">French<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#git" title="4 resources">Git<span class="v2-heat-n">4</span></a>
@@ -5857,9 +5902,10 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-1" href="/tags/#gpu-acceleration" title="4 resources">Gpu-Acceleration<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#gpu-optimization" title="3 resources">Gpu-Optimization<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#gpu-orchestration" title="3 resources">Gpu-Orchestration<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-5" href="/tags/#guide" title="1261 resources">Guide<span class="v2-heat-n">1261</span></a>
+<a class="v2-heat-tag v2-heat-5" href="/tags/#guide" title="1262 resources">Guide<span class="v2-heat-n">1262</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#hardware" title="9 resources">Hardware<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#hardware-acceleration" title="6 resources">Hardware-Acceleration<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#harness" title="6 resources">Harness<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#headlamp" title="4 resources">Headlamp<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#healthcare" title="3 resources">Healthcare<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#hpc" title="4 resources">Hpc<span class="v2-heat-n">4</span></a>
@@ -5867,28 +5913,29 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-3" href="/tags/#iac" title="55 resources">IAC<span class="v2-heat-n">55</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#inference-optimization" title="3 resources">Inference-Optimization<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#infrastructure" title="4 resources">Infrastructure<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#knowledge-graph" title="3 resources">Knowledge-Graph<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#kubernetes" title="36 resources">Kubernetes<span class="v2-heat-n">36</span></a>
-<a class="v2-heat-tag v2-heat-4" href="/tags/#legacy" title="676 resources">Legacy<span class="v2-heat-n">676</span></a>
-<a class="v2-heat-tag v2-heat-4" href="/tags/#llm" title="293 resources">LLM<span class="v2-heat-n">293</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#knowledge-graph" title="5 resources">Knowledge-Graph<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-3" href="/tags/#kubernetes" title="37 resources">Kubernetes<span class="v2-heat-n">37</span></a>
+<a class="v2-heat-tag v2-heat-4" href="/tags/#legacy" title="677 resources">Legacy<span class="v2-heat-n">677</span></a>
+<a class="v2-heat-tag v2-heat-4" href="/tags/#llm" title="297 resources">LLM<span class="v2-heat-n">297</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#llm-ops" title="3 resources">Llm-Ops<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#llmops" title="6 resources">Llmops<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#lora" title="3 resources">Lora<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#machine-learning" title="4 resources">Machine-Learning<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-4" href="/tags/#mcp" title="318 resources">MCP<span class="v2-heat-n">318</span></a>
+<a class="v2-heat-tag v2-heat-4" href="/tags/#mcp" title="322 resources">MCP<span class="v2-heat-n">322</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#memory" title="6 resources">Memory<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#memory-management" title="4 resources">Memory-Management<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#metrics" title="3 resources">Metrics<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#microservices" title="6 resources">Microservices<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#mlops" title="100 resources">MLOPS<span class="v2-heat-n">100</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#moe" title="12 resources">Moe<span class="v2-heat-n">12</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#multi-cloud" title="3 resources">Multi-Cloud<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#multimodal" title="10 resources">Multimodal<span class="v2-heat-n">10</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#multimodal" title="11 resources">Multimodal<span class="v2-heat-n">11</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#nemotron" title="3 resources">Nemotron<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#neocloud" title="110 resources">Neocloud<span class="v2-heat-n">110</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#networking" title="14 resources">Networking<span class="v2-heat-n">14</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#observability" title="9 resources">Observability<span class="v2-heat-n">9</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#observability" title="10 resources">Observability<span class="v2-heat-n">10</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#ocr" title="3 resources">Ocr<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#okf" title="7 resources">OKF<span class="v2-heat-n">7</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#okf" title="8 resources">OKF<span class="v2-heat-n">8</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#open-science" title="3 resources">Open-Science<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#open-source" title="5 resources">Open-Source<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#open-weights" title="5 resources">Open-Weights<span class="v2-heat-n">5</span></a>
@@ -5902,20 +5949,21 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-1" href="/tags/#python" title="5 resources">Python<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#pytorch" title="7 resources">Pytorch<span class="v2-heat-n">7</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#quantization" title="3 resources">Quantization<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#rag" title="49 resources">RAG<span class="v2-heat-n">49</span></a>
+<a class="v2-heat-tag v2-heat-3" href="/tags/#rag" title="51 resources">RAG<span class="v2-heat-n">51</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#recommendation-systems" title="3 resources">Recommendation-Systems<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#reinforcement-learning" title="4 resources">Reinforcement-Learning<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#release" title="3 resources">Release<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#research" title="3 resources">Research<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#research" title="4 resources">Research<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#resource-management" title="5 resources">Resource-Management<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#retail" title="3 resources">Retail<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#robotics" title="13 resources">Robotics<span class="v2-heat-n">13</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#rust" title="5 resources">Rust<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#rust" title="7 resources">Rust<span class="v2-heat-n">7</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#scheduling" title="5 resources">Scheduling<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#security" title="35 resources">Security<span class="v2-heat-n">35</span></a>
+<a class="v2-heat-tag v2-heat-3" href="/tags/#security" title="36 resources">Security<span class="v2-heat-n">36</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#serverless" title="9 resources">Serverless<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#service-mesh" title="3 resources">Service-Mesh<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#simulation" title="9 resources">Simulation<span class="v2-heat-n">9</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#skills" title="6 resources">Skills<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#slm" title="3 resources">Slm<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-4" href="/tags/#sovereign-eu" title="205 resources">SOVEREIGN-EU<span class="v2-heat-n">205</span></a>
 <a class="v2-heat-tag v2-heat-4" href="/tags/#spanish-content" title="214 resources">Spanish<span class="v2-heat-n">214</span></a>
@@ -5927,6 +5975,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-1" href="/tags/#threat-intelligence" title="3 resources">Threat-Intelligence<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#tool-calling" title="6 resources">Tool-Calling<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#tooling" title="4 resources">Tooling<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#tools" title="6 resources">Tools<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#transformers" title="4 resources">Transformers<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#tts" title="3 resources">Tts<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#ui" title="4 resources">Ui<span class="v2-heat-n">4</span></a>
@@ -5941,4 +5990,4 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 
 ---
 
-**Reference:** [📐 95 Architecture Blueprints](blueprints.md) · [🗺️ Full Topic Map](topic-map.md) · [📐 Methodology &amp; Maturity Taxonomy](methodology.md) · [🎥 Agentic Video Hub](videos/index.md) · [🤖 llms-full.txt](/llms-full.txt) · [📦 JSON Catalog](/api/index.json)
+**Reference:** [📐 96 Architecture Blueprints](blueprints.md) · [🗺️ Full Topic Map](topic-map.md) · [📐 Methodology &amp; Maturity Taxonomy](methodology.md) · [🎥 Agentic Video Hub](videos/index.md) · [🤖 llms-full.txt](/llms-full.txt) · [📦 JSON Catalog](/api/index.json)

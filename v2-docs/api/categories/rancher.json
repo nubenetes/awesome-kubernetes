@@ -443,19 +443,6 @@
       "summary": "Curator Insight features K3C as a classic lightweight container engine. Live grounding in 2026 confirms that K3C is an archived repository, serving primarily as an intellectual precursor to container daemon simplification and modular containerd patterns."
     },
     {
-      "title": "Keptn Control Plane on k3s",
-      "url": "https://github.com/keptn-sandbox/keptn-on-k3s",
-      "year": "2022",
-      "stars": 2,
-      "gh_stars": 29,
-      "gh_license": "Apache-2.0",
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "A sandbox project demonstrating how to host Keptn's automated cloud-native application delivery and lifecycle control plane directly on a highly efficient K3s edge engine."
-    },
-    {
       "title": "github.com/aws-samples/cdk-k3s-cluster 🌟",
       "url": "https://github.com/aws-samples/aws-cdk-for-k3scluster",
       "year": "2023",
@@ -480,6 +467,19 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "A robust, multi-node Ansible playbook developed to cleanly orchestrate K3s setups, handle system dependencies, bind node components, and extract active kubeconfigs automatically."
+    },
+    {
+      "title": "Keptn Control Plane on k3s",
+      "url": "https://github.com/keptn-sandbox/keptn-on-k3s",
+      "year": "2022",
+      "stars": 2,
+      "gh_stars": 29,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A sandbox project demonstrating how to host Keptn's automated cloud-native application delivery and lifecycle control plane directly on a highly efficient K3s edge engine."
     },
     {
       "title": "Bootstrap RKE Kubernetes Cluster in AWS Environment",

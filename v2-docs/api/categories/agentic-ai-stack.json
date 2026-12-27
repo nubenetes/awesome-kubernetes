@@ -1,0 +1,415 @@
+{
+  "okf_version": "0.3",
+  "slug": "agentic-ai-stack",
+  "title": "Open-Source Agentic AI Stack",
+  "dimension": "AI",
+  "url": "https://nubenetes.com/agentic-ai-stack/",
+  "resource_count": 24,
+  "fresh_2025_2026_count": 24,
+  "top_tags": [
+    "[DE FACTO STANDARD]",
+    "[AI-AGENTS]",
+    "[HARNESS]",
+    "[MEMORY]",
+    "[SKILLS]",
+    "[TOOLS]",
+    "[MCP]",
+    "[LLM]"
+  ],
+  "resources": [
+    {
+      "title": "ECC (Everything Claude Code)",
+      "url": "https://github.com/affaan-m/ECC",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 329973,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[AI-AGENTS]",
+        "[DE FACTO STANDARD]",
+        "[HARNESS]",
+        "[SECURITY]"
+      ],
+      "summary": "Performance optimization harness for AI coding agents written in JavaScript (MIT, verified active Dec 2026). Bundles reusable skills, persistent semantic memory, instincts, security scanning (AgentShield), and research-first workflows across Claude Code, Codex, OpenCode, Cursor, and related CLIs. Strong baseline for DevOps teams standardizing agent rules, guardrails, and token hygiene across repositories."
+    },
+    {
+      "title": "Archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 114488,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[AI-AGENTS]",
+        "[ARCHITECTURE]",
+        "[DE FACTO STANDARD]",
+        "[SKILLS]"
+      ],
+      "summary": "Apache-2.0 Agent Skill in JavaScript (canonical URL tt-a1i/archify, correcting the tt-ali/archify typo; active Dec 2026) that converts any idea, plan, or codebase into interactive diagrams, architecture diagnoses, PR walkthroughs, and story videos across 10 diagram types. Works natively across Claude Code, Codex, Cursor, and compatible SKILL.md harnesses. High leverage for platform architects documenting Kubernetes topologies, blast radius, and design reviews directly from source."
+    },
+    {
+      "title": "Understand-Anything",
+      "url": "https://github.com/KnowifyLab/Understand-Anything",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 97843,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[AI-AGENTS]",
+        "[DE FACTO STANDARD]",
+        "[KNOWLEDGE-GRAPH]",
+        "[MEMORY]"
+      ],
+      "summary": "TypeScript interactive knowledge-graph builder (MIT, formerly Egonex-AI/Understand-Anything, active Dec 2026) that maps unfamiliar codebases into searchable, visual graphs you can inspect and query with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and Antigravity. Focuses on human-understandable teaching graphs rather than raw hairball dependency plots. Speeds up onboarding and incident triage across sprawling multi-service Kubernetes repositories."
+    },
+    {
+      "title": "OmniRoute",
+      "url": "https://github.com/cheaper-inference/OmniRoute",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 96829,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[AI-GATEWAY]",
+        "[DE FACTO STANDARD]",
+        "[FINOPS]",
+        "[TOOLS]"
+      ],
+      "summary": "Open-source TypeScript AI gateway (MIT, formerly diegosouzapw/OmniRoute, active Dec 2026) unifying 541 providers (78 with free access, 311 free models) behind one OpenAI-compatible /v1 endpoint. Adds smart routing, quota-aware fallback, response caching, token compression, and encrypted key management for Claude Code, Codex, Cursor, Cline, and Copilot. High-value FinOps building block for resilient multi-provider routing; verify vendor terms and data-residency rules before routing sensitive enterprise prompts through third-party free tiers."
+    },
+    {
+      "title": "Headroom",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 82650,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[CONTEXT-ENGINEERING]",
+        "[DE FACTO STANDARD]",
+        "[FINOPS]",
+        "[LLM]",
+        "[MCP]",
+        "[TOOLS]"
+      ],
+      "summary": "Python context-compression layer (Apache-2.0, active Dec 2026; available as library, proxy, and MCP server) that shrinks tool outputs, logs, files, RAG chunks, and conversation history before they hit the LLM. Project benchmarks report 21-57% fewer input tokens across agent scenarios and 60-95% reductions on repeated JSON arrays and verbose logs with equivalent answer quality. Essential FinOps and context-efficiency layer for Kubernetes log-analysis agents."
+    },
+    {
+      "title": "CodeGraph",
+      "url": "https://github.com/colbymchenry/codegraph",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 81248,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GRAPHRAG]",
+        "[KNOWLEDGE-GRAPH]",
+        "[LLM]",
+        "[MCP]",
+        "[MEMORY]"
+      ],
+      "summary": "100% local TypeScript semantic code-intelligence engine (MIT, active Dec 2026) that maintains a pre-indexed, auto-syncing code knowledge graph of symbols, calls, and dependencies via Tree-sitter. Integrates natively with Claude Code, Codex, Gemini, Cursor, OpenCode, Antigravity, Kiro, Copilot, and Hermes Agent. Significantly reduces repetitive file-grepping tool calls and LLM input-token spend in active engineering loops."
+    },
+    {
+      "title": "Alibaba Open Code Review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 62058,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[CODE-REVIEW]",
+        "[DE FACTO STANDARD]",
+        "[DEVSECOPS]",
+        "[LLM]",
+        "[SKILLS]"
+      ],
+      "summary": "Battle-tested Go hybrid code-review system (Apache-2.0, active Dec 2026) combining deterministic static-analysis pipelines with LLM agents to deliver precise line-level comments. Includes built-in multi-language rulesets catching NPEs, thread-safety bugs, XSS, and SQL injection, compatible with both OpenAI and Anthropic endpoints. Strong fit for CI/CD DevSecOps gates reviewing agent-generated patches and microservices PRs."
+    },
+    {
+      "title": "Codebase Memory MCP",
+      "url": "https://github.com/DeusData/codebase-memory-mcp",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 50402,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[AI-AGENTS]",
+        "[DE FACTO STANDARD]",
+        "[GRAPHRAG]",
+        "[KNOWLEDGE-GRAPH]",
+        "[MCP]",
+        "[MEMORY]",
+        "[SQLITE]",
+        "[TREE-SITTER]"
+      ],
+      "summary": "Codebase Memory MCP is an advanced code intelligence server that indexes entire repositories into a highly queryable, SQLite-backed knowledge graph utilizing tree-sitter. Curator Insight: It drastically reduces context window consumption for coding agents by enabling structural, semantic, and Cypher-based queries instead of flat file-system grepping. Live Grounding highlights its exceptional performance and privacy, operating entirely locally as a standalone binary while providing critical tooling for multi-agent codebases."
+    },
+    {
+      "title": "NanoClaw",
+      "url": "https://github.com/nanocoai/nanoclaw",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 31352,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[AI-AGENTS]",
+        "[CHATOPS]",
+        "[CONTAINERS]",
+        "[DE FACTO STANDARD]",
+        "[HARNESS]"
+      ],
+      "summary": "Lightweight, self-hosted TypeScript harness (MIT, active Dec 2026) that runs every always-on AI assistant inside its own isolated container. Supports plugging in Claude Code, Codex, Cursor, or OpenCode while connecting to Slack, WhatsApp, Telegram, Discord, and other ChatOps channels (including one-app-per-agent Slack workflows). Well-suited for Kubernetes and SRE teams prototyping sandboxed, chat-driven operational bots."
+    },
+    {
+      "title": "Ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 220232,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[AI-AGENTS]",
+        "[DE FACTO STANDARD]",
+        "[DEVEX]",
+        "[HARNESS]"
+      ],
+      "summary": "Opinionated minimalist agent harness and ruleset in JavaScript (MIT, active Dec 2026) designed to prevent over-engineering and unnecessary code generation. Ships portable skills and Cursor/Claude Code plugin rules that bias agents toward minimal diffs, reusing existing primitives, and pruning bloat. Ideal for platform teams enforcing concise infrastructure-as-code and maintainable pull requests."
+    },
+    {
+      "title": "Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 125613,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[AI-AGENTS]",
+        "[DE FACTO STANDARD]",
+        "[TOOLS]"
+      ],
+      "summary": "Python CLI toolkit (MIT, active Dec 2026) that lets AI agents read and search across Twitter/X, Reddit, YouTube, GitHub, Bilibili, and XiaoHongShu through one unified interface without paid platform API fees. Installs locally into Claude Code, Codex, Cursor, OpenClaw, and WorkBuddy to ground research workflows in live web and community discussions. Useful for engineering intelligence and open-source release monitoring pipelines."
+    },
+    {
+      "title": "HyperFrames (HeyGen)",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 114629,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[AI-AGENTS]",
+        "[DE FACTO STANDARD]",
+        "[MULTIMODAL]",
+        "[TOOLS]"
+      ],
+      "summary": "Open-source TypeScript AI video framework (Apache-2.0, active Dec 2026) by HeyGen that renders deterministic MP4 videos from HTML/CSS projects controlled by people or agents (Claude Code, Codex, or HyperFrames Studio). Enables frame-accurate edits such as title updates, caption changes, and cut adjustments as code. Helpful for developer advocacy, release-note walkthroughs, and automated postmortem explainer media."
+    },
+    {
+      "title": "World Monitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 96259,
+      "gh_license": "AGPL-3.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[MCP]",
+        "[OBSERVABILITY]",
+        "[TOOLS]"
+      ],
+      "summary": "Real-time TypeScript global intelligence dashboard, REST API, and MCP server (AGPL-3.0, active Dec 2026) aggregating attributed OSINT feeds on geopolitics, conflicts, shipping chokepoints, markets, and country risk. Demonstrates a clean pattern for combining live streaming dashboards with structured MCP tools and Gemini CLI extensions. Note the AGPL-3.0 license when adapting components for proprietary services."
+    },
+    {
+      "title": "last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 87944,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[AI-AGENTS]",
+        "[DE FACTO STANDARD]",
+        "[RESEARCH]",
+        "[SKILLS]"
+      ],
+      "summary": "Python Agent Skill (MIT, active Dec 2026) for recency-aware research across Reddit, X, YouTube, TikTok, Hacker News, Polymarket, and 15+ additional community sources. Synthesizes community sentiment, emerging bugs, and real-world adoption signals from the past 30 days into structured agent context. Valuable for SRE and platform engineering evaluations of new CNCF projects, CVEs, and breaking cloud releases."
+    },
+    {
+      "title": "Emil Kowalski Design Engineering Skills",
+      "url": "https://github.com/emilkowalski/skills",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 68540,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[AI-AGENTS]",
+        "[DE FACTO STANDARD]",
+        "[FRONTEND]",
+        "[SKILLS]"
+      ],
+      "summary": "Curated Markdown skill pack (MIT, active Dec 2026) distilling production UI, animation, and interaction-design heuristics for Claude Code, Codex, and Cursor. Guides coding agents toward crisp motion physics, accessible state transitions, and maintainable frontend components without guesswork. Particularly useful when platform teams build Internal Developer Portals (IDPs), status dashboards, or troubleshooting UIs."
+    },
+    {
+      "title": "i-have-adhd",
+      "url": "https://github.com/ayghri/i-have-adhd",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 67900,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[AI-AGENTS]",
+        "[DE FACTO STANDARD]",
+        "[DEVEX]",
+        "[SKILLS]"
+      ],
+      "summary": "Lightweight Python skill and plugin (MIT, active Dec 2026) that restructures verbose coding-agent responses into scannable, action-first, ADHD-friendly output without burying the root cause or next step. Installs cleanly across AGENTS.md-aware harnesses and Claude Code plugins. Great fit for on-call incident summaries where clear executive takeaways and concrete remediation commands matter most."
+    },
+    {
+      "title": "OpenViking",
+      "url": "https://github.com/volcengine/OpenViking",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 44140,
+      "gh_license": "AGPL-3.0",
+      "cncf_status": null,
+      "tags": [
+        "[AI-AGENTS]",
+        "[DE FACTO STANDARD]",
+        "[MEMORY]",
+        "[RAG]"
+      ],
+      "summary": "Self-evolving Python context database (AGPL-3.0, active Dec 2026) by Volcengine that unifies agent memory, knowledge RAG, and reusable skills under one architecture. Targets long-horizon multi-agent platforms that need unified context lifecycle management instead of stitching separate vector, memory, and prompt stores. Verify AGPL-3.0 licensing terms before embedding it into closed-source commercial offerings."
+    },
+    {
+      "title": "Codewhale",
+      "url": "https://github.com/codewhale-hq/Codewhale",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 41310,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[AI-AGENTS]",
+        "[DE FACTO STANDARD]",
+        "[HARNESS]",
+        "[RUST]"
+      ],
+      "summary": "Open-source, model-agnostic coding agent harness written in Rust (MIT, formerly Hmbown/Codewhale, active Dec 2026) supporting terminal, web, and desktop workflows. Implements the Agent Client Protocol (ACP) and multi-agent task decomposition so a single complex engineering job can be split cleanly across parallel sub-agents. Useful for platform engineers seeking an auditable, single-binary Rust runtime without vendor lock-in."
+    },
+    {
+      "title": "book-to-skill",
+      "url": "https://github.com/virgiliojr94/book-to-skill",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 41055,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[AI-AGENTS]",
+        "[CONTEXT-ENGINEERING]",
+        "[DE FACTO STANDARD]",
+        "[SKILLS]"
+      ],
+      "summary": "Python context-engineering tool (MIT, active Dec 2026, backed by 1,200+ CI tests) that converts technical books, runbooks, and long PDFs into structured, on-demand Agent Skills. Enables progressive disclosure so agents load only relevant procedures and reference chapters instead of flooding the context window. Ideal for turning internal SRE playbooks, compliance standards, and cloud architecture guides into portable SKILL.md bundles."
+    },
+    {
+      "title": "GBrain",
+      "url": "https://github.com/garrytan/gbrain",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 34831,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[AI-AGENTS]",
+        "[DE FACTO STANDARD]",
+        "[MCP]",
+        "[MEMORY]",
+        "[OKF]"
+      ],
+      "summary": "TypeScript shared-memory layer (MIT, active Dec 2026) providing cited, cross-agent memory over plain Markdown files via MCP or CLI. Lets you capture an architectural decision or incident correction in Claude Code and reliably recall it in Codex, Cursor, or ChatGPT, emphasizing clean correction tracking over static notes. Pairs naturally with Git-versioned OKF runbooks and ADRs."
+    },
+    {
+      "title": "CodexPlusPlus (Codex++)",
+      "url": "https://github.com/BigPizzaV3/CodexPlusPlus",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 33972,
+      "gh_license": "AGPL-3.0",
+      "cncf_status": null,
+      "tags": [
+        "[AI-AGENTS]",
+        "[DE FACTO STANDARD]",
+        "[HARNESS]",
+        "[LLM]",
+        "[RUST]"
+      ],
+      "summary": "Unified Rust management app and extension harness (AGPL-3.0, active Dec 2026) built on an everything-is-an-extension architecture for CodexApp and 50+ coding agents including Claude Code, Claude Desktop, Gemini CLI, OpenCode, and Zed. Allows extensions to intercept UI elements, commands, tool definitions, agent loop hooks, and LLM request/response payloads, paired with a shared local provider gateway. Note the AGPL-3.0 strong-copyleft license before internal commercial distribution."
+    },
+    {
+      "title": "AgentMemory",
+      "url": "https://github.com/rohitg00/agentmemory",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 31140,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[AI-AGENTS]",
+        "[DE FACTO STANDARD]",
+        "[MEMORY]"
+      ],
+      "summary": "Local-first TypeScript persistent memory system (Apache-2.0, active Dec 2026) designed to share project decisions and history across coding agents such as Claude Code and Codex while keeping state on-machine by default. Reports strong HotpotQA recall benchmarks at compact 400-token budgets (175/200 supporting-sentence recall in project benchmarks). Effective for preserving troubleshooting context across multi-session debugging without cloud data egress."
+    },
+    {
+      "title": "TinyFish Cookbook",
+      "url": "https://github.com/tinyfish-io/tinyfish-cookbook",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 2375,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[AI-AGENTS]",
+        "[EMERGING]",
+        "[GUIDE]",
+        "[TOOLS]"
+      ],
+      "summary": "Open-source TypeScript collection (MIT, active Dec 2026) of sample apps and recipes demonstrating web search, fetch, and browser-agent workflows built with TinyFish. Serves as a practical starter reference for teams learning tool-use orchestration, structured web extraction, and end-to-end agent automation patterns before moving to hardened enterprise runtimes."
+    },
+    {
+      "title": "DeepSeek-Reasonix (Archived)",
+      "url": "https://github.com/esengine/DeepSeek-Reasonix",
+      "year": "2026",
+      "stars": 2,
+      "gh_stars": 35844,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[AI-AGENTS]",
+        "[GOLANG]",
+        "[HARNESS]",
+        "[LEGACY]"
+      ],
+      "summary": "Go-based open-source coding agent harness (MIT, archived and unmaintained as of 2026-11-12, final release v2.61.0). Retained for architectural reference on Go-native agent CLI design and complex multi-step engineering loops. Because issue triage and security fixes have stopped, treat it as a reference codebase or fork candidate rather than a dependency for new production systems."
+    }
+  ]
+}

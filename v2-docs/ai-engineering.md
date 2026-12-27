@@ -20,7 +20,7 @@ search:
 </div>
 
 !!! abstract "Deep-Dive Topic Pages"
-    [Forward Deployed Engineering (FDE)](forward-deployed-engineering.md) · [1. Core AI & Models](ai-eng-core-stack.md) · [2. App Frameworks](ai-eng-app-frameworks.md) · [3. Cloud, Docker & K8s](ai-eng-infra-cloud.md) · [4. Evals & Observability](ai-eng-prod-evals.md) · [RAG, OKF & Knowledge](ai-rag-okf.md) · [AI Agents & MCP](ai-agents-mcp.md) · [Enterprise AI Platforms](enterprise-ai-platforms.md) · [AI Courses Hub](elearning.md)
+    [Forward Deployed Engineering (FDE)](forward-deployed-engineering.md) · [1. Core AI & Models](ai-eng-core-stack.md) · [2. App Frameworks](ai-eng-app-frameworks.md) · [3. Cloud, Docker & K8s](ai-eng-infra-cloud.md) · [4. Evals & Observability](ai-eng-prod-evals.md) · [RAG, OKF & Knowledge](ai-rag-okf.md) · [AI Agents & MCP](ai-agents-mcp.md) · [Open-Source Agentic AI Stack](agentic-ai-stack.md) · [Enterprise AI Platforms](enterprise-ai-platforms.md) · [AI Courses Hub](elearning.md)
 
 ## Architectural Blueprint: Software Engineer vs. AI Engineer — Deterministic Code vs. Probabilistic Systems
 

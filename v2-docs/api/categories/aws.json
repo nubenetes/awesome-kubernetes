@@ -397,19 +397,6 @@
       "summary": "Access Undenied on AWS is a highly sophisticated CLI tool that parses AWS 'Access Denied' errors and CloudTrail events, pointing specifically to the policy boundary or SCP causing the block. Live Grounding confirms its acquisition and active hosting under the Tenable GitHub organization. This remains a cornerstone tool for platform engineers troubleshooting complex IAM evaluation logic."
     },
     {
-      "title": "github.com/infrahouse/infrahouse-toolkit",
-      "url": "https://github.com/infrahouse/infrahouse-toolkit",
-      "year": "2025",
-      "stars": 5,
-      "gh_stars": 75,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "The Infrahouse Toolkit provides operational automation helpers specifically engineered to simplify AWS infrastructure deployment pipelines. It streamlines actions such as dynamic DNS configurations, instance lifecycle hooks, and local environment bootstrapping. Useful for platform teams standardizing custom deployment policies."
-    },
-    {
       "title": "Metabadger",
       "url": "https://github.com/salesforce/metabadger",
       "year": "2025",
@@ -421,6 +408,19 @@
         "[LEGACY]"
       ],
       "summary": "Metabadger is an open-source CLI tool built by Salesforce to automate the hardening of EC2 Instance Metadata Service (IMDS) endpoints by enforcing IMDSv2. It reduces the risk of SSRF (Server-Side Request Forgery) attacks by auditing and updating running instances to reject token-free metadata requests. It is a highly practical compliance tool for security engineering teams."
+    },
+    {
+      "title": "github.com/infrahouse/infrahouse-toolkit",
+      "url": "https://github.com/infrahouse/infrahouse-toolkit",
+      "year": "2025",
+      "stars": 5,
+      "gh_stars": 75,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "The Infrahouse Toolkit provides operational automation helpers specifically engineered to simplify AWS infrastructure deployment pipelines. It streamlines actions such as dynamic DNS configurations, instance lifecycle hooks, and local environment bootstrapping. Useful for platform teams standardizing custom deployment policies."
     },
     {
       "title": "github.com/aws-samples/aws-cdk-stack-builder-tool",

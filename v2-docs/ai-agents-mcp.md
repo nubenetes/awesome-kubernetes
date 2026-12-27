@@ -8,7 +8,7 @@ fresh_2025_2026_count: 554
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai-agents-mcp.md"
-description: "Top AI Agents & MCP resources for 2026, AI-ranked: Claude Academy (Anthropic), Microsoft Agent Framework and more — curated Cloud Native tools, guides and."
+description: "Top AI Agents & MCP resources for 2026, AI-ranked: Claude Academy (Anthropic), Codebase Memory MCP and more — curated Cloud Native tools, guides and references."
 search:
   boost: 2
 ---
@@ -20,7 +20,7 @@ search:
 </div>
 
 !!! abstract "Deep-Dive Topic Pages"
-    [Enterprise AI Platforms](enterprise-ai-platforms.md) · [RAG, OKF & Knowledge](ai-rag-okf.md) · [Core AI & LLMs](ai.md) · [MLOps & GPU Scheduling](mlops.md) · [AI Courses & E-Learning](elearning.md) · [LLMs & Assistants](chatgpt.md)
+    [Open-Source Agentic AI Stack](agentic-ai-stack.md) · [Enterprise AI Platforms](enterprise-ai-platforms.md) · [RAG, OKF & Knowledge](ai-rag-okf.md) · [Core AI & LLMs](ai.md) · [MLOps & GPU Scheduling](mlops.md) · [AI Courses & E-Learning](elearning.md) · [LLMs & Assistants](chatgpt.md)
 
 ## The AI Engineering Big Picture: From Prompts to MCP Agents
 
@@ -419,6 +419,11 @@ Imagine an AI agent triggered to investigate failed **[Azure Pipelines](https://
   <p class="v2-pick-card__desc">Free ($0 / €0.00) with free Skilljar certificates. Official Anthropic developer education portal hosting tracks on Claude Code, Model Context...</p>
 </article>
 <article class="v2-pick-card">
+  <div class="v2-pick-card__head"><span class="v2-pick-card__badge">DE FACTO STANDARD</span><span class="v2-pick-card__meta">⭐ 50k · 2026</span></div>
+  <div class="v2-pick-card__title"><a href="https://github.com/DeusData/codebase-memory-mcp" target="_blank" rel="noopener noreferrer">Codebase Memory MCP</a></div>
+  <p class="v2-pick-card__desc">Codebase Memory MCP is an advanced code intelligence server that indexes entire repositories into a highly queryable, SQLite-backed knowledge...</p>
+</article>
+<article class="v2-pick-card">
   <div class="v2-pick-card__head"><span class="v2-pick-card__badge">DE FACTO STANDARD</span><span class="v2-pick-card__meta">⭐ 22k · 2026</span></div>
   <div class="v2-pick-card__title"><a href="https://github.com/google/adk-python" target="_blank" rel="noopener noreferrer">Google Agent Development Kit (ADK)</a></div>
   <p class="v2-pick-card__desc">Curator Insight: Code-first open-source framework by Google for engineering deterministic and LLM-driven multi-agent systems. Live Grounding:...</p>
@@ -427,11 +432,6 @@ Imagine an AI agent triggered to investigate failed **[Azure Pipelines](https://
   <div class="v2-pick-card__head"><span class="v2-pick-card__badge">DE FACTO STANDARD</span><span class="v2-pick-card__meta">🌟🌟🌟🌟🌟 · 2026</span></div>
   <div class="v2-pick-card__title"><a href="https://huggingface.co/learn/agents-course/en/unit0/introduction" target="_blank" rel="noopener noreferrer">Hugging Face AI Agents Course</a></div>
   <p class="v2-pick-card__desc">Free ($0 / €0.00) with free verified certificate. Complete vendor-neutral hands-on curriculum spanning smolagents, LangGraph, LlamaIndex, tool...</p>
-</article>
-<article class="v2-pick-card">
-  <div class="v2-pick-card__head"><span class="v2-pick-card__badge">DE FACTO STANDARD</span><span class="v2-pick-card__meta">🌟🌟🌟🌟🌟 · 2026</span></div>
-  <div class="v2-pick-card__title"><a href="https://anthropic.skilljar.com/introduction-to-model-context-protocol" target="_blank" rel="noopener noreferrer">Introduction to Model Context Protocol (Anthropic Academy)</a></div>
-  <p class="v2-pick-card__desc">Free ($0 / €0.00) with free certificate. Official hands-on Anthropic course covering MCP server/client architecture, tools, resources, prompts,...</p>
 </article>
 </div>
 
@@ -444,7 +444,7 @@ Imagine an AI agent triggered to investigate failed **[Azure Pipelines](https://
     | [GitHub MCP Server](https://github.com/modelcontextprotocol/servers) | De Facto Standard | 87k | 2026-06 | N/A | Curator Insight: Primary collection of production-grade Model Context Protocol (MCP)... |
     | [AI Agents for Beginners (Microsoft)](https://github.com/microsoft/ai-agents-for-beginners) | De Facto Standard | 79k | 2026-11 | MIT | Curator Insight: Comprehensive multi-lesson engineering curriculum by Microsoft covering... |
     | [Claude Code Best Practice](https://github.com/shanraisshan/claude-code-best-practice) | De Facto Standard | 68k | 2026-10 | MIT | Curator Insight: Curated collection of best practices, system prompts, and architecture... |
-    | [Codebase Memory MCP](https://github.com/DeusData/codebase-memory-mcp) | De Facto Standard | 49k | 2026-11 | MIT | Codebase Memory MCP is an advanced code intelligence server that indexes entire... |
+    | [Codebase Memory MCP](https://github.com/DeusData/codebase-memory-mcp) | De Facto Standard | 50k | 2026-12 | MIT | Codebase Memory MCP is an advanced code intelligence server that indexes entire... |
     | [LocalAI](https://github.com/mudler/LocalAI) | De Facto Standard | 47k | 2026-06 | MIT | Curator Insight: A self-hosted, community-first OpenAI-compatible API gateway running on... |
 
 <div id="curated-resources" class="v2-resources-start"></div>
@@ -1375,7 +1375,7 @@ Live Grounding: Evaluation metrics on the OfficeQA Pro benchmark indicate that t
   - **(2026)** [**Anthropic Cybersecurity Skills**](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) <span class='md-tag md-tag--info'>⭐ 36k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-08-31'>🟢 2026-08</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[MCP]</span> <span class='md-tag md-tag--primary'>[AI-AGENTS]</span> <span class='md-tag v2-tag-hidden' hidden>[CYBERSECURITY]</span> <span class='md-tag v2-tag-hidden' hidden>[DEVSECOPS]</span> <span class='md-tag v2-tag-hidden' hidden>[MITRE]</span> — Anthropic Cybersecurity Skills acts as a foundational, AI-native knowledge base that equips autonomous agents with over 817 structured security playbooks mapped to frameworks like MITRE ATT&CK, NIST CSF 2.0, and D3FEND. Utilizing the emerging `agentskills.io` standard and Model Context Protocol (MCP) servers, it enables progressive disclosure and sub-second discovery for agentic platforms including Claude Code, GitHub Copilot, and Cursor. While exceptionally powerful for automating multi-cloud breach scoping and DevSecOps threat hunting, architects must implement strict RBAC boundaries and sandboxed execution when deploying these red-team capabilities within Kubernetes clusters to prevent unintended privilege escalation.
 ## Developer Tools
 
-  - **(2026)** [**Codebase Memory MCP**](https://github.com/DeusData/codebase-memory-mcp) <span class='md-tag md-tag--info'>⭐ 49k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-11-14'>🟢 2026-11</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[MCP]</span> <span class='md-tag md-tag--primary'>[AI-AGENTS]</span> <span class='md-tag v2-tag-hidden' hidden>[GRAPHRAG]</span> <span class='md-tag v2-tag-hidden' hidden>[KNOWLEDGE-GRAPH]</span> <span class='md-tag v2-tag-hidden' hidden>[SQLITE]</span> <span class='md-tag v2-tag-hidden' hidden>[TREE-SITTER]</span> — Codebase Memory MCP is an advanced code intelligence server that indexes entire repositories into a highly queryable, SQLite-backed knowledge graph utilizing tree-sitter. Curator Insight: It drastically reduces context window consumption for coding agents by enabling structural, semantic, and Cypher-based queries instead of flat file-system grepping. Live Grounding highlights its exceptional performance and privacy, operating entirely locally as a standalone binary while providing critical tooling for multi-agent codebases.
+  - **(2026)** [==Codebase Memory MCP==](https://github.com/DeusData/codebase-memory-mcp) <span class='md-tag md-tag--info'>⭐ 50k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-12-26'>🟢 2026-12</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[MCP]</span> <span class='md-tag md-tag--primary'>[AI-AGENTS]</span> <span class='md-tag v2-tag-hidden' hidden>[GRAPHRAG]</span> <span class='md-tag v2-tag-hidden' hidden>[KNOWLEDGE-GRAPH]</span> <span class='md-tag v2-tag-hidden' hidden>[MEMORY]</span> <span class='md-tag v2-tag-hidden' hidden>[SQLITE]</span> <span class='md-tag v2-tag-hidden' hidden>[TREE-SITTER]</span> — Codebase Memory MCP is an advanced code intelligence server that indexes entire repositories into a highly queryable, SQLite-backed knowledge graph utilizing tree-sitter. Curator Insight: It drastically reduces context window consumption for coding agents by enabling structural, semantic, and Cypher-based queries instead of flat file-system grepping. Live Grounding highlights its exceptional performance and privacy, operating entirely locally as a standalone binary while providing critical tooling for multi-agent codebases.
 ## Frontier Models
 
   - **(2026)** [**GPT-6 and Intelligent UI for Everyone**](https://openai.com/index/gpt-6-for-everyone) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[FRONTIER-MODEL]</span> <span class='md-tag md-tag--primary'>[GENERATIVE-UI]</span> <span class='md-tag v2-tag-hidden' hidden>[GPT-6]</span> — Announces the global rollout of the GPT-6 model family alongside 'Intelligent UI,' transitioning ChatGPT from text-only outputs to dynamically generated interactive interfaces. The system streams native components like calculators, forms, and mini-games directly into the conversational flow, powered by models like GPT-6 Sol and Luna. *Curator Insight*: This represents a paradigm shift from traditional conversational chatbots to headless AI-generated software, redefining front-end development by synthesizing functional UI elements on demand based on runtime reasoning.

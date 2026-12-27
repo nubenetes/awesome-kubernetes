@@ -1,0 +1,92 @@
+# Open-Source Agentic AI Stack: Harnesses, Skills, Memory and Tools
+
+Curated, live-verified collection of **24 open-source GitHub repositories** organized across the four foundational layers of modern Agentic AI engineering — **Harnesses**, **Skills**, **Memory**, and **Tools** — tailored for DevOps, Cloud, and Platform Engineers building reliable production agents and automated incident-response workflows.
+
+1. [Overview and 4-Pillar Architecture](#overview-and-4-pillar-architecture)
+2. [1. Agent Harnesses](#1-agent-harnesses)
+3. [2. Agent Skills](#2-agent-skills)
+4. [3. Agent Memory and Knowledge Graphs](#3-agent-memory-and-knowledge-graphs)
+5. [4. Agent Tools, Gateways and Context Compression](#4-agent-tools-gateways-and-context-compression)
+6. [Weekend Challenge: Kubernetes Failure Investigation Agent](#weekend-challenge-kubernetes-failure-investigation-agent)
+
+## Overview and 4-Pillar Architecture
+
+Shipping reliable AI agents beyond ad-hoc prompts requires separating the foundation model from the surrounding open-source engineering layers. Decomposing an agentic stack into **Harnesses**, **Skills**, **Memory**, and **Tools** lets Platform Engineering and SRE teams swap models independently, enforce container isolation and least-privilege RBAC, curb token waste, and reuse version-controlled capabilities across coding assistants and operational workflows.
+
+```mermaid
+flowchart LR
+    OP["Operator / ChatOps<br/>CLI, Slack, Web"] --> H["1. Agent Harness<br/>Loop, Rules, Sandbox"]
+    H --> S["2. Agent Skills<br/>SKILL.md Workflows"]
+    H --> M["3. Agent Memory<br/>Code Graphs & Docs"]
+    H --> T["4. Tools & Gateways<br/>Compression, Routing, MCP"]
+    T --> K["Kubernetes Cluster<br/>& Git Repositories"]
+```
+
+| Layer | Core Question Answered | Key Trade-Off | Featured Open-Source Repositories |
+| :--- | :--- | :--- | :--- |
+| **1. Harnesses** | How agents execute tasks, isolate sessions, and enforce loops | Runtime overhead and sandboxing vs. velocity and ergonomics | ECC, Ponytail, Codewhale, CodexPlusPlus, NanoClaw, DeepSeek-Reasonix |
+| **2. Skills** | What agents can do via reusable, on-demand domain procedures | Context budget and prompt specificity vs. cross-agent portability | Archify, last30days-skill, Emil Kowalski Skills, i-have-adhd, Open Code Review, book-to-skill |
+| **3. Memory** | How agents retain codebase topology, decisions, and history | Local indexing and sync latency vs. token savings and recall accuracy | Understand-Anything, CodeGraph, Codebase Memory MCP, OpenViking, GBrain, AgentMemory |
+| **4. Tools** | How agents interact with external systems, logs, and LLM APIs | Copyleft/API dependencies and proxy hops vs. FinOps cost reduction and reach | Agent-Reach, HyperFrames, OmniRoute, World Monitor, Headroom, TinyFish Cookbook |
+
+> **Verification Audit (2026-12-27):** Every repository URL below was live-verified (`HTTP 200 OK`) against the GitHub REST API. **Spelling fix:** `tt-ali/archify` returned `404`; the canonical repository is [`tt-a1i/archify`](https://github.com/tt-a1i/archify). **Canonical org transfers resolved:** `Hmbown/Codewhale` → [`codewhale-hq/Codewhale`](https://github.com/codewhale-hq/Codewhale), `Egonex-AI/Understand-Anything` → [`KnowifyLab/Understand-Anything`](https://github.com/KnowifyLab/Understand-Anything), and `diegosouzapw/OmniRoute` → [`cheaper-inference/OmniRoute`](https://github.com/cheaper-inference/OmniRoute). **Maintenance advisory:** [`esengine/DeepSeek-Reasonix`](https://github.com/esengine/DeepSeek-Reasonix) is archived and unmaintained as of `2026-11-12` (final release `v2.61.0`, MIT). **License note:** `CodexPlusPlus`, `OpenViking`, and `World Monitor` use `AGPL-3.0`; review copyleft obligations before commercial SaaS redistribution.
+
+## 1. Agent Harnesses
+
+- **(2026)** [ECC (Everything Claude Code)](https://github.com/affaan-m/ECC) 🌟 - Performance optimization harness for AI coding agents written in JavaScript (`MIT`, verified active Dec 2026). Bundles reusable skills, persistent semantic memory, instincts, security scanning (`AgentShield`), and research-first workflows supporting Claude Code, Codex, OpenCode, Cursor, and related CLIs. Strong starting baseline for DevOps teams standardizing agent rules, guardrails, and token hygiene across repositories.
+- **(2026)** [Ponytail](https://github.com/DietrichGebert/ponytail) 🌟 - Opinionated minimalist agent harness and ruleset in JavaScript (`MIT`, active Dec 2026) designed to prevent over-engineering and unnecessary code generation. Ships portable skills and Cursor/Claude Code plugin rules that bias agents toward minimal diffs, reusing existing primitives, and pruning bloat. Ideal for platform teams enforcing concise infrastructure-as-code and maintainable pull requests.
+- **(2026)** [Codewhale](https://github.com/codewhale-hq/Codewhale) 🌟 - Open-source, model-agnostic coding agent harness written in Rust (`MIT`, formerly `Hmbown/Codewhale`, active Dec 2026) supporting terminal, web, and desktop workflows. Implements the Agent Client Protocol (ACP) and multi-agent task decomposition so a single complex engineering job can be split cleanly across parallel sub-agents. Useful for platform engineers who want an auditable, single-binary Rust runtime without vendor lock-in.
+- **(2026)** [CodexPlusPlus (Codex++)](https://github.com/BigPizzaV3/CodexPlusPlus) 🌟 - Unified Rust management app and extension harness (`AGPL-3.0`, active Dec 2026) built on an "everything is an extension" architecture for CodexApp and 50+ coding agents including Claude Code, Claude Desktop, Gemini CLI, OpenCode, and Zed. Allows extensions to intercept UI elements, commands, tool definitions, agent loop hooks, and LLM request/response payloads, paired with a shared local provider gateway. Note the `AGPL-3.0` strong-copyleft license before internal commercial distribution.
+- **(2026)** [NanoClaw](https://github.com/nanocoai/nanoclaw) 🌟 - Lightweight, self-hosted TypeScript harness (`MIT`, active Dec 2026) that runs every always-on AI assistant inside its own isolated container. Supports plugging in Claude Code, Codex, Cursor, or OpenCode while connecting to Slack, WhatsApp, Telegram, Discord, and other ChatOps channels (including one-app-per-agent Slack workflows). Well-suited for Kubernetes and SRE teams prototyping sandboxed, chat-driven operational bots.
+- **(2026)** [DeepSeek-Reasonix (Archived)](https://github.com/esengine/DeepSeek-Reasonix) - Go-based open-source coding agent harness (`MIT`, **archived and unmaintained as of 2026-11-12**, final release `v2.61.0`). Retained here for architectural reference on Go-native agent CLI design and complex multi-step engineering loops. Because issue triage and security fixes have stopped, treat it as a reference codebase or fork candidate rather than a dependency for new production systems.
+
+## 2. Agent Skills
+
+- **(2026)** [Archify](https://github.com/tt-a1i/archify) 🌟 - Apache-2.0 Agent Skill in JavaScript (canonical URL `tt-a1i/archify`, correcting the `tt-ali/archify` typo; active Dec 2026) that converts any idea, plan, or codebase into interactive diagrams, architecture diagnoses, PR walkthroughs, and story videos across 10 diagram types. Works natively across Claude Code, Codex, Cursor, and compatible `SKILL.md` harnesses. High leverage for platform architects documenting Kubernetes topologies, blast radius, and design reviews directly from source.
+- **(2026)** [last30days-skill](https://github.com/mvanhorn/last30days-skill) 🌟 - Python Agent Skill (`MIT`, active Dec 2026) for recency-aware research across Reddit, X, YouTube, TikTok, Hacker News, Polymarket, and 15+ additional community sources. Synthesizes community sentiment, emerging bugs, and real-world adoption signals from the past 30 days into structured agent context. Valuable for SRE and platform engineering evaluations of new CNCF projects, CVEs, and breaking cloud releases.
+- **(2026)** [Emil Kowalski Design Engineering Skills](https://github.com/emilkowalski/skills) 🌟 - Curated Markdown skill pack (`MIT`, active Dec 2026) distilling production UI, animation, and interaction-design heuristics for Claude Code, Codex, and Cursor. Guides coding agents toward crisp motion physics, accessible state transitions, and maintainable frontend components without guesswork. Particularly useful when platform teams build Internal Developer Portals (IDPs), status dashboards, or troubleshooting UIs.
+- **(2026)** [i-have-adhd](https://github.com/ayghri/i-have-adhd) 🌟 - Lightweight Python skill and plugin (`MIT`, active Dec 2026) that restructures verbose coding-agent responses into scannable, action-first, ADHD-friendly output without burying the root cause or next step. Installs cleanly across `AGENTS.md`-aware harnesses and Claude Code plugins. Great fit for on-call incident summaries where clear executive takeaways and concrete remediation commands matter most.
+- **(2026)** [Alibaba Open Code Review](https://github.com/alibaba/open-code-review) 🌟 - Battle-tested Go hybrid code-review system (`Apache-2.0`, active Dec 2026) combining deterministic static-analysis pipelines with LLM agents to deliver precise line-level comments. Includes built-in multi-language rulesets catching NPEs, thread-safety bugs, XSS, and SQL injection, compatible with both OpenAI and Anthropic endpoints. Strong fit for CI/CD DevSecOps gates reviewing agent-generated patches and microservices PRs.
+- **(2026)** [book-to-skill](https://github.com/virgiliojr94/book-to-skill) 🌟 - Python context-engineering tool (`MIT`, active Dec 2026, backed by 1,200+ CI tests) that converts technical books, runbooks, and long PDFs into structured, on-demand Agent Skills. Enables progressive disclosure so agents load only relevant procedures and reference chapters instead of flooding the context window. Ideal for turning internal SRE playbooks, compliance standards, and cloud architecture guides into portable `SKILL.md` bundles.
+
+## 3. Agent Memory and Knowledge Graphs
+
+- **(2026)** [Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) 🌟 - TypeScript interactive knowledge-graph builder (`MIT`, formerly `Egonex-AI/Understand-Anything`, active Dec 2026) that maps unfamiliar codebases into searchable, visual graphs you can inspect and query with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and Antigravity. Focuses on human-understandable teaching graphs rather than raw hairball dependency plots. Speeds up onboarding and incident triage across sprawling multi-service Kubernetes repositories.
+- **(2026)** [CodeGraph](https://github.com/colbymchenry/codegraph) 🌟 - 100% local TypeScript semantic code-intelligence engine (`MIT`, active Dec 2026) that maintains a pre-indexed, auto-syncing code knowledge graph of symbols, calls, and dependencies via Tree-sitter. Integrates natively with Claude Code, Codex, Gemini, Cursor, OpenCode, Antigravity, Kiro, Copilot, and Hermes Agent. Significantly reduces repetitive file-grepping tool calls and LLM input-token spend in active engineering loops.
+- **(2026)** [Codebase Memory MCP](https://github.com/DeusData/codebase-memory-mcp) 🌟 - High-performance standalone C binary (`MIT`, active Dec 2026) exposing persistent, SQLite-backed code, documentation, configuration, and infrastructure graphs over MCP. Supports structural AST and Cypher-like queries alongside CBM Lens and change-aware test selection across Aider, Claude Code, Codex, and multi-agent workflows. Also cross-listed in [AI Agents and MCP](ai-agents-mcp.md#model-context-protocol-mcp).
+- **(2026)** [OpenViking](https://github.com/volcengine/OpenViking) 🌟 - Self-evolving Python context database (`AGPL-3.0`, active Dec 2026) by Volcengine that unifies agent memory, knowledge RAG, and reusable skills under one architecture. Targets long-horizon multi-agent platforms that need unified context lifecycle management instead of stitching separate vector, memory, and prompt stores. Verify `AGPL-3.0` licensing terms before embedding it into closed-source commercial offerings.
+- **(2026)** [GBrain](https://github.com/garrytan/gbrain) 🌟 - TypeScript shared-memory layer (`MIT`, active Dec 2026) providing cited, cross-agent memory over plain Markdown files via MCP or CLI. Lets you capture an architectural decision or incident correction in Claude Code and reliably recall it in Codex, Cursor, or ChatGPT — emphasizing clean correction tracking over static notes. Pairs naturally with Git-versioned OKF runbooks and ADRs.
+- **(2026)** [AgentMemory](https://github.com/rohitg00/agentmemory) 🌟 - Local-first TypeScript persistent memory system (`Apache-2.0`, active Dec 2026) designed to share project decisions and history across coding agents (such as Claude Code and Codex) while keeping state on-machine by default. Reports strong HotpotQA recall benchmarks at compact 400-token budgets (175/200 supporting-sentence recall in project benchmarks). Effective for preserving troubleshooting context across multi-session debugging without cloud data egress.
+
+## 4. Agent Tools, Gateways and Context Compression
+
+- **(2026)** [Agent-Reach](https://github.com/Panniantong/Agent-Reach) 🌟 - Python CLI toolkit (`MIT`, active Dec 2026) that lets AI agents read and search across Twitter/X, Reddit, YouTube, GitHub, Bilibili, and XiaoHongShu through one unified interface without paid platform API fees. Installs locally into Claude Code, Codex, Cursor, OpenClaw, and WorkBuddy to ground research workflows in live web and community discussions. Useful for engineering intelligence and open-source release monitoring pipelines.
+- **(2026)** [HyperFrames (HeyGen)](https://github.com/heygen-com/hyperframes) 🌟 - Open-source TypeScript AI video framework (`Apache-2.0`, active Dec 2026) by HeyGen that renders deterministic MP4 videos from HTML/CSS projects controlled by people or agents (Claude Code, Codex, or HyperFrames Studio). Enables frame-accurate edits such as title updates, caption changes, and cut adjustments as code. Helpful for developer advocacy, release-note walkthroughs, and automated postmortem explainer media.
+- **(2026)** [OmniRoute](https://github.com/cheaper-inference/OmniRoute) 🌟 - Open-source TypeScript AI gateway (`MIT`, formerly `diegosouzapw/OmniRoute`, active Dec 2026) unifying 541 providers (78 with free access, 311 free models) behind one OpenAI-compatible `/v1` endpoint. Adds smart routing, quota-aware fallback, response caching, token compression, and encrypted key management for Claude Code, Codex, Cursor, Cline, and Copilot. High-value FinOps building block for resilient multi-provider routing and budget control — verify vendor terms and data-residency rules before routing sensitive enterprise prompts through third-party free tiers.
+- **(2026)** [World Monitor](https://github.com/koala73/worldmonitor) 🌟 - Real-time TypeScript global intelligence dashboard, REST API, and MCP server (`AGPL-3.0`, active Dec 2026) aggregating attributed OSINT feeds on geopolitics, conflicts, shipping chokepoints, markets, and country risk. Demonstrates a clean pattern for combining live streaming dashboards with structured MCP tools and Gemini CLI extensions. Note the `AGPL-3.0` license when adapting components for proprietary services.
+- **(2026)** [Headroom](https://github.com/headroomlabs-ai/headroom) 🌟 - Python context-compression layer (`Apache-2.0`, active Dec 2026; available as library, proxy, and MCP server) that shrinks tool outputs, logs, files, RAG chunks, and conversation history before they hit the LLM. Project benchmarks report 21–57% fewer input tokens across agent scenarios and 60–95% reductions on repeated JSON arrays and verbose logs with equivalent answer quality. Essential FinOps and context-efficiency layer for Kubernetes log-analysis agents.
+- **(2026)** [TinyFish Cookbook](https://github.com/tinyfish-io/tinyfish-cookbook) 🌟 - Open-source TypeScript collection (`MIT`, active Dec 2026) of sample apps and recipes demonstrating web search, fetch, and browser-agent workflows built with TinyFish. Serves as a practical starter reference for teams learning tool-use orchestration, structured web extraction, and end-to-end agent automation patterns before moving to hardened enterprise runtimes.
+
+## Weekend Challenge: Kubernetes Failure Investigation Agent
+
+Combine all four pillars to build a safe, **read-only Kubernetes incident-investigation agent** over a weekend without granting destructive cluster permissions:
+
+- **Harness (`NanoClaw` or `Codewhale` / `ECC`)**: Run the agent inside an isolated container with strict iteration limits, Slack/CLI trigger hooks, and human-in-the-loop approval before suggesting any mutating patch.
+- **Skills (`Archify` + `book-to-skill` + `k8s-skills`)**: Package internal SRE runbooks as on-demand skills with `book-to-skill`, generate blast-radius topology diagrams with `Archify`, and enforce tiered command safety (pair with read-only Kubernetes troubleshooting skills from [AI Agents and MCP](ai-agents-mcp.md)).
+- **Memory (`Codebase Memory MCP` + `CodeGraph` + `GBrain`)**: Index Helm charts, Terraform, and GitOps manifests locally so the agent correlates crashing Pods with recent config changes and cites past postmortems stored in Markdown.
+- **Tools (`Headroom` + `OmniRoute` + read-only `kubernetes-mcp-server`)**: Compress noisy `kubectl logs` and JSON event payloads via `Headroom` (60–95% token reduction), route LLM calls with fallback resilience via `OmniRoute`, and expose live cluster state exclusively through read-only RBAC and [Kubernetes Troubleshooting](kubernetes-troubleshooting.md) checks.
+
+```yaml
+# Minimal Read-Only Kubernetes RBAC for an Investigation Agent (Placeholders Only)
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata:
+  name: agentic-triage-readonly
+rules:
+  - apiGroups: ["", "apps", "batch", "networking.k8s.io"]
+    resources: ["pods", "pods/log", "events", "services", "deployments", "replicasets", "statefulsets", "jobs", "ingresses"]
+    verbs: ["get", "list", "watch"]
+  # Never grant access to Secrets, exec, port-forward, or mutating verbs (create/patch/delete).
+```
+
+Cross-referenced hubs: [AI Agents and MCP](ai-agents-mcp.md) · [AI Knowledge and Retrieval (RAG, OKF, GraphRAG)](ai-rag-okf.md) · [AI App Development and Frameworks](ai-eng-app-frameworks.md) · [Forward Deployed Engineering (FDE)](forward-deployed-engineering.md) · [Kubernetes Troubleshooting](kubernetes-troubleshooting.md).
