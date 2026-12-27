@@ -716,6 +716,48 @@ class TestVideoSpotlight(unittest.TestCase):
         ]
         self.assertEqual(raw_iframe_pages, [], f"Found raw <iframe> in: {raw_iframe_pages}")
 
+    def test_video_hub_learning_dimensions_overhaul_invariants(self):
+        import re as _re
+        from pathlib import Path
+
+        hub_md = Path("v2-docs/videos/index.md").read_text(encoding="utf-8")
+        # Upgraded 4-card Learning Dimensions grid with live counts & format quick links
+        self.assertIn('class="nb-vid-dim-grid"', hub_md)
+        self.assertIn('id="nb-vidhub-domain"', hub_md)
+        self.assertIn('class="nb-vidhub-pill-row nb-vidhub-cloud-row"', hub_md)
+        self.assertIn("76 playlists", hub_md)
+        # Ensure MD001 heading hierarchy inside Learning Dimensions cards (<h3>, never <h4>)
+        dim_block = _re.search(r'<div class="nb-vid-dim-grid" markdown="0">(.*?)</div>\s*\n\s*## Top Ranked Videos', hub_md, _re.S)
+        self.assertIsNotNone(dim_block)
+        self.assertIn("<h3", dim_block.group(1))
+        self.assertNotIn("<h4", dim_block.group(1))
+
+        hub_pids = list(dict.fromkeys(_re.findall(r"youtube\.com/playlist\?list=([A-Za-z0-9_-]+)", hub_md)))
+        self.assertGreaterEqual(len(hub_pids), 76)
+        dim_pids = set()
+
+        for sub in ("ai-agents.md", "cloud-native.md", "devops-iac.md", "fundamentals.md"):
+            txt = Path("v2-docs/videos", sub).read_text(encoding="utf-8")
+            # Cross-dimension switcher & clickable stats bar present above .v2-resources-start
+            self.assertIn("nb-viddim-intel", txt, f"Missing dimension intel bar in {sub}")
+            self.assertIn('class="nb-viddim-tabs"', txt, f"Missing dimension tabs in {sub}")
+            self.assertIn('class="v2-resources-start"', txt, f"Missing .v2-resources-start in {sub}")
+            # Consolidated, non-duplicate H2 chapters (<= 12 per page)
+            h2s = [ln[3:].strip() for ln in txt.splitlines() if ln.startswith("## ")]
+            self.assertLessEqual(len(h2s), 12, f"Too many fragmented H2s in {sub}: {len(h2s)}")
+            self.assertEqual(len(h2s), len(set(h2s)), f"Duplicate H2s in {sub}: {h2s}")
+            # Zero malformed /embed/ hrefs and zero double-escaped &amp;amp; entities
+            self.assertEqual(_re.findall(r'href="https://www\.youtube\.com/embed/[^"]*"', txt), [], f"Found /embed/ href in {sub}")
+            self.assertNotIn("&amp;amp;", txt, f"Found double-escaped &amp;amp; in {sub}")
+            # Structured taxonomy tags & actions present
+            self.assertIn('data-vtag="', txt, f"Missing data-vtag taxonomy badges in {sub}")
+            self.assertIn('class="v2-video-copy-btn"', txt, f"Missing Copy Link action in {sub}")
+            self.assertIn('class="v2-video-hub-link"', txt, f"Missing companion V2 Hub link in {sub}")
+            dim_pids.update(_re.findall(r'id="playlist-([A-Za-z0-9_-]+)"', txt))
+
+        missing_pids = [p for p in hub_pids if p not in dim_pids]
+        self.assertEqual(missing_pids, [], f"Hub playlists missing from Learning Dimensions: {missing_pids}")
+
 
 if __name__ == "__main__":
     unittest.main()
