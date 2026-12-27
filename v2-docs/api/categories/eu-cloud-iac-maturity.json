@@ -11,22 +11,28 @@
     "[SOVEREIGN-EU]",
     "[HYPERVISOR]",
     "[GPU]",
-    "[NEOCLOUD]"
+    "[DE FACTO STANDARD]",
+    "[IAC]",
+    "[NEOCLOUD]",
+    "[TERRAFORM]"
   ],
   "resources": [
     {
-      "title": "Proxmox VE Terraform Provider (bpg/proxmox)",
+      "title": "GitHub: bpg/terraform-provider-proxmox",
       "url": "https://github.com/bpg/terraform-provider-proxmox",
       "year": "2026",
-      "stars": 3,
+      "stars": 5,
       "gh_stars": 2333,
       "gh_license": "MPL-2.0",
       "cncf_status": null,
       "tags": [
-        "[EMERGING]",
-        "[HYPERVISOR]"
+        "[DE FACTO STANDARD]",
+        "[HYPERVISOR]",
+        "[IAC]",
+        "[TERRAFORM]",
+        "[VIRTUALIZATION]"
       ],
-      "summary": "Actively maintained declarative provider enabling hyperscaler-grade VM, LXC, SDN, cloud-init, and Ceph/ZFS automation inside private Proxmox data centers."
+      "summary": "Actively maintained Terraform and OpenTofu provider automating Proxmox VE VMs, LXC containers, storage pools, SDN bridges, and cluster resources via declarative IaC."
     },
     {
       "title": "Cluster API Provider Hetzner (CAPH by Syself)",

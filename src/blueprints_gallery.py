@@ -52,7 +52,7 @@ _EU_ONPREM_RE = re.compile(
     r"\b(sovereign|eu\s+dora|dora\s+tiers|dora\s+compliance|dora\s+failover|dora\s+resilience|"
     r"nis2|eu\s+ai\s+act|secnumcloud|bsi\s+c5|ens|on-prem|on-premises|bare-metal|bare\s+metal|"
     r"air-gapped|air\s+gapped|openshift|harvester|talos|vmware|vsphere|kubevirt|kubeswift|"
-    r"neocloud|neoclouds|metal3|active\s+directory|ad\s+ds)\b",
+    r"neocloud|neoclouds|metal3|active\s+directory|ad\s+ds|nutanix|ahv|proxmox)\b",
     re.IGNORECASE,
 )
 _K8S_CNCF_RE = re.compile(
@@ -143,7 +143,7 @@ def _classify_clouds(primary_text: str, full_card_text: str, category_slug: str)
         clouds.append("GCP")
     if (
         category_slug.startswith("eu-")
-        or category_slug in ("kubernetes-on-premise", "vmware-exit-virtualization", "openshift", "ocp5", "ocp4", "rancher")
+        or category_slug in ("kubernetes-on-premise", "vmware-exit-virtualization", "nutanix", "openshift", "ocp5", "ocp4", "rancher")
         or _EU_ONPREM_RE.search(primary_text)
     ):
         clouds.append("EU Sovereign & On-Prem")

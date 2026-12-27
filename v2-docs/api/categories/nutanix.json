@@ -1,0 +1,414 @@
+{
+  "okf_version": "0.3",
+  "slug": "nutanix",
+  "title": "Nutanix Cloud Platform, AHV & NKP",
+  "dimension": "The Container Stack",
+  "url": "https://nubenetes.com/nutanix/",
+  "resource_count": 24,
+  "fresh_2025_2026_count": 24,
+  "top_tags": [
+    "[HYPERVISOR]",
+    "[DE FACTO STANDARD]",
+    "[NUTANIX]",
+    "[VIRTUALIZATION]",
+    "[IAC]",
+    "[KUBERNETES]",
+    "[EMERGING]",
+    "[AI]"
+  ],
+  "resources": [
+    {
+      "title": "GitHub: nutanix-cloud-native/cloud-provider-nutanix",
+      "url": "https://github.com/nutanix-cloud-native/cloud-provider-nutanix",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[HYPERVISOR]",
+        "[KUBERNETES]",
+        "[NUTANIX]"
+      ],
+      "summary": "Official Kubernetes Cloud Controller Manager (CCM) integrating AHV node metadata, topology labels, failure-domain zones, and lifecycle sync with upstream Kubernetes."
+    },
+    {
+      "title": "GitHub: nutanix-cloud-native/cluster-api-provider-nutanix (CAPX)",
+      "url": "https://github.com/nutanix-cloud-native/cluster-api-provider-nutanix",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CAPI]",
+        "[DE FACTO STANDARD]",
+        "[HYPERVISOR]",
+        "[KUBERNETES]",
+        "[NUTANIX]"
+      ],
+      "summary": "Upstream declarative Kubernetes Cluster API infrastructure provider automating AHV tenant cluster provisioning, machine rollouts, scaling, and lifecycle management."
+    },
+    {
+      "title": "GitHub: nutanix-cloud-native/cluster-api-runtime-extensions-nutanix (CAREN)",
+      "url": "https://github.com/nutanix-cloud-native/cluster-api-runtime-extensions-nutanix",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CAPI]",
+        "[DE FACTO STANDARD]",
+        "[HYPERVISOR]",
+        "[KUBERNETES]",
+        "[NUTANIX]"
+      ],
+      "summary": "Runtime extension framework powering composable CAPI addons, CNI/CSI bindings, registry mirrors, and automated day-1 cluster bootstrap policies for Nutanix Kubernetes clusters."
+    },
+    {
+      "title": "GitHub: nutanix-cloud-native/packer-plugin-nutanix",
+      "url": "https://github.com/nutanix-cloud-native/packer-plugin-nutanix",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[HYPERVISOR]",
+        "[IAC]",
+        "[NUTANIX]"
+      ],
+      "summary": "Official HashiCorp Packer builder plugin for automating hardened, golden Linux and Windows VM image pipelines directly on Nutanix AHV clusters."
+    },
+    {
+      "title": "GitHub: nutanix/calm-dsl",
+      "url": "https://github.com/nutanix/calm-dsl",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[GITOPS]",
+        "[HYPERVISOR]",
+        "[IAC]",
+        "[NUTANIX]"
+      ],
+      "summary": "Official Python DSL enabling teams to author, version-control, test, and publish Nutanix Self-Service (Calm) application blueprints through GitOps CI/CD pipelines."
+    },
+    {
+      "title": "GitHub: nutanix/csi-plugin",
+      "url": "https://github.com/nutanix/csi-plugin",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[HYPERVISOR]",
+        "[KUBERNETES]",
+        "[NUTANIX]",
+        "[STORAGE]"
+      ],
+      "summary": "Official Container Storage Interface (CSI) driver exposing Nutanix Volumes (RWO block) and Nutanix Files (RWX shared storage) as dynamic Kubernetes PersistentVolumes."
+    },
+    {
+      "title": "GitHub: nutanix/libvfio-user",
+      "url": "https://github.com/nutanix/libvfio-user",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[HYPERVISOR]",
+        "[NUTANIX]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "Open-source userspace PCI device emulation framework maintained by Nutanix enabling isolated, high-performance virtualized device backends for KVM and cloud-native hypervisors."
+    },
+    {
+      "title": "GitHub: nutanix/ntnx-api-mcp-server (Prism Central v4 MCP Server)",
+      "url": "https://github.com/nutanix/ntnx-api-mcp-server",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI]",
+        "[DE FACTO STANDARD]",
+        "[HYPERVISOR]",
+        "[MCP]",
+        "[NUTANIX]"
+      ],
+      "summary": "Open-source Apache 2.0 Model Context Protocol (MCP) server exposing 1,000+ Nutanix Prism Central v4 API operations to AI agents with live schema resolution, read-only default, audit logging, and air-gap support."
+    },
+    {
+      "title": "GitHub: nutanix/nutanix.ansible",
+      "url": "https://github.com/nutanix/nutanix.ansible",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[ANSIBLE]",
+        "[DE FACTO STANDARD]",
+        "[HYPERVISOR]",
+        "[IAC]",
+        "[NUTANIX]"
+      ],
+      "summary": "Official nutanix.ncp Ansible collection delivering idempotent playbooks for Prism Central, AHV VMs, images, Flow networking, security policies, and Day-2 HCI operations."
+    },
+    {
+      "title": "GitHub: nutanix/terraform-provider-nutanix",
+      "url": "https://github.com/nutanix/terraform-provider-nutanix",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[HYPERVISOR]",
+        "[IAC]",
+        "[NUTANIX]",
+        "[TERRAFORM]"
+      ],
+      "summary": "Official source repository for the Nutanix Terraform provider supporting declarative Nutanix Cloud Platform v4 APIs and drift-free infrastructure delivery."
+    },
+    {
+      "title": "Nutanix Acropolis Operating System (AOS) Distributed Storage",
+      "url": "https://www.nutanix.com/products/acropolis",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[HYPERVISOR]",
+        "[NUTANIX]",
+        "[STORAGE]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "Core Nutanix hyperconverged storage and compute fabric running Controller VMs (CVMs) with RF2/RF3 redundancy, NVMe data locality, inline deduplication, and self-healing recovery."
+    },
+    {
+      "title": "Nutanix AHV Enterprise Hypervisor",
+      "url": "https://www.nutanix.com/products/ahv",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[HYPERVISOR]",
+        "[NUTANIX]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "Commercial KVM-based enterprise HCI hypervisor (Gartner DHI Leader) included with Nutanix Cloud Infrastructure, offering live migration, HA/DRS, VM-centric security, and 24x7 support outside Broadcom VCF licensing."
+    },
+    {
+      "title": "Nutanix Cloud Clusters (NC2) on AWS and Azure",
+      "url": "https://www.nutanix.com/products/nutanix-cloud-clusters",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[HYBRID-CLOUD]",
+        "[HYPERVISOR]",
+        "[NUTANIX]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "Hybrid bare-metal deployment model running AOS/AHV/Prism natively on AWS and Microsoft Azure with unified networking, replication, and elastic burst capacity."
+    },
+    {
+      "title": "Nutanix Cloud Manager (NCM)",
+      "url": "https://www.nutanix.com/products/cloud-manager",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[FINOPS]",
+        "[HYPERVISOR]",
+        "[NUTANIX]"
+      ],
+      "summary": "Governance, self-service automation, intelligent operations, security compliance, and FinOps cost-metering layer atop Prism Central for hybrid private and public clouds."
+    },
+    {
+      "title": "Nutanix Database Service (NDB)",
+      "url": "https://www.nutanix.com/products/database-service",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DATABASES]",
+        "[DE FACTO STANDARD]",
+        "[HYPERVISOR]",
+        "[NUTANIX]"
+      ],
+      "summary": "Hybrid DBaaS control plane automating provisioning, patching, copy-data clones, and snapshots for PostgreSQL, SQL Server, Oracle, MySQL, and MongoDB on AHV and NC2."
+    },
+    {
+      "title": "Nutanix Enterprise AI (NAI)",
+      "url": "https://www.nutanix.com/enterprise-ai",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[AI]",
+        "[DE FACTO STANDARD]",
+        "[GPU]",
+        "[HYPERVISOR]",
+        "[LLM]",
+        "[NUTANIX]"
+      ],
+      "summary": "Private, sovereign GenAI inference platform deploying open-weight LLMs securely across Kubernetes (NKP, EKS, AKS, GKE) and GPU-accelerated AHV clusters with OpenAI-compatible endpoints and RBAC governance."
+    },
+    {
+      "title": "Nutanix Flow Virtual Networking and Network Security",
+      "url": "https://www.nutanix.com/products/flow",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[HYPERVISOR]",
+        "[NETWORKING]",
+        "[NUTANIX]",
+        "[SECURITY]"
+      ],
+      "summary": "Software-defined networking (SDN) and distributed microsegmentation engine delivering overlay VPCs, NAT/VPN gateways, and zero-trust application-centric firewall policies inside AHV."
+    },
+    {
+      "title": "Nutanix Kubernetes Platform (NKP)",
+      "url": "https://www.nutanix.com/products/kubernetes-management-platform",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[HYPERVISOR]",
+        "[KUBERNETES]",
+        "[NUTANIX]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "CNCF-conformant Kubernetes lifecycle and multi-cluster fleet management platform built on Cluster API providing GitOps, observability, air-gapped bundles, and hybrid operations across AHV, AWS, Azure, and bare metal."
+    },
+    {
+      "title": "Nutanix Move Cross-Hypervisor Migration Tool",
+      "url": "https://www.nutanix.com/products/move",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[HYPERVISOR]",
+        "[MIGRATION]",
+        "[NUTANIX]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "Automated, agentless migration engine transferring VMs from VMware ESXi, Microsoft Hyper-V, and public clouds into Nutanix AHV and NC2 with CBT incremental precopy, automatic VirtIO driver injection, and minimal cutover downtime."
+    },
+    {
+      "title": "Nutanix Prism and Prism Central",
+      "url": "https://www.nutanix.com/products/prism",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[HYPERVISOR]",
+        "[NUTANIX]",
+        "[VIRTUALIZATION]"
+      ],
+      "summary": "Unified control plane for 1-click lifecycle management (LCM), anomaly detection, capacity planning, RBAC, and multi-cluster orchestration across AHV and hybrid NC2 clusters."
+    },
+    {
+      "title": "Terraform Registry: Nutanix Official Provider",
+      "url": "https://registry.terraform.io/providers/nutanix/nutanix/latest/docs",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[HYPERVISOR]",
+        "[IAC]",
+        "[NUTANIX]",
+        "[TERRAFORM]"
+      ],
+      "summary": "Canonical Terraform and OpenTofu docs covering v4/v3 resources for AHV VMs, subnets, VPCs, Flow security policies, storage containers, Prism categories, and NDB automation."
+    },
+    {
+      "title": "Nutanix Developer Portal (v4 APIs and SDKs)",
+      "url": "https://www.nutanix.dev",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[HYPERVISOR]"
+      ],
+      "summary": "Official engineering portal featuring Nutanix v4 REST API references, Python/Go SDK guides, Terraform/Ansible labs, and automation tutorials updated continuously."
+    },
+    {
+      "title": "Nutanix Support and Documentation Portal",
+      "url": "https://portal.nutanix.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[HYPERVISOR]"
+      ],
+      "summary": "Official Broadcom-independent Nutanix documentation hub containing compatibility matrices, AOS/AHV release notes, security advisories, upgrade paths, and validated hardware reference architectures."
+    },
+    {
+      "title": "The Nutanix Bible (Deep Architectural Internals)",
+      "url": "https://www.nutanixbible.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[HYPERVISOR]"
+      ],
+      "summary": "Canonical technical reference detailing AHV internals, AOS write/read paths, Curator/Stargate/Medusa services, RF2/RF3 resiliency, Flow networking, Prism Central, and hybrid cloud NC2 designs."
+    }
+  ]
+}

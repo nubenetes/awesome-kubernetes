@@ -1,0 +1,270 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">vSphere 8.0 End of General Support (Oct 2027): Next-Gen DHI Platform Architecture Comparison</title>
+  <desc id="desc">Original dark-slate Nubenetes vector architectural comparison of the top three VMware vSphere 8.0 End of General Support (October 11, 2027) paths based on Gartner Distributed Hybrid Infrastructure (DHI) positioning and core technical capabilities: VMware Cloud Foundation (VCF 9.x), Nutanix Cloud Platform (AHV + AOS + Prism + NKP), and Proxmox Virtual Environment (Debian KVM + LXC + Native Ceph/ZFS), paired with 4 decisive selection filters (Storage Architecture, SDN Requirements, Operational Skill Sets, and Kubernetes Convergence including Red Hat OpenShift Virtualization 5 / KubeVirt).</desc>
+  <defs>
+    <style>
+      .font { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .h1 { font-size: 23.5px; font-weight: 800; fill: #F8FAFC; }
+      .sub { font-size: 12.6px; font-weight: 500; fill: #94A3B8; }
+      .col-title { font-size: 19px; font-weight: 800; fill: #F8FAFC; }
+      .row-label { font-size: 10.1px; font-weight: 800; letter-spacing: 0.7px; }
+      .card-title { font-size: 13.6px; font-weight: 800; fill: #F8FAFC; }
+      .body { font-size: 11.4px; font-weight: 500; fill: #CBD5E1; }
+      .muted { font-size: 10.7px; font-weight: 500; fill: #94A3B8; }
+      .pill { font-size: 10.0px; font-weight: 800; letter-spacing: 0.45px; }
+      .code { font-size: 10.2px; font-weight: 600; fill: #E2E8F0; }
+      .sec-title { font-size: 13.8px; font-weight: 800; fill: #F1F5F9; letter-spacing: 0.35px; }
+    </style>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1E293B"/>
+    </pattern>
+    <linearGradient id="hdr-vcf" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="hdr-ntnx" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="hdr-pve" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#FBBF24"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1600" height="1120" fill="#090E1A" rx="16"/>
+  <rect width="1600" height="1120" fill="url(#dots)" rx="16" opacity="0.65"/>
+
+  <!-- Header Banner -->
+  <rect x="28" y="20" width="1544" height="84" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="33" width="124" height="58" rx="10" fill="#2A1215" stroke="#F87171" stroke-width="1.6"/>
+  <text x="106" y="55" text-anchor="middle" class="font" font-size="10.4" font-weight="900" fill="#FCA5A5">OCT 11, 2027</text>
+  <text x="106" y="74" text-anchor="middle" class="font" font-size="12.5" font-weight="900" fill="#F8FAFC">EOGS</text>
+  <text x="184" y="53" class="font h1">vSphere 8.0 End of General Support (Oct 2027): Next-Gen DHI Platform Comparison</text>
+  <text x="184" y="78" class="font sub">Gartner Distributed Hybrid Infrastructure (DHI) Positioning · Storage, SDN, Migration, Kubernetes and Ops Skill-Set Matrix</text>
+  <rect x="1202" y="37" width="352" height="50" rx="10" fill="#132238" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="1378" y="57" text-anchor="middle" class="font pill" fill="#7DD3FC">NO ONE-SIZE-FITS-ALL ANSWER</text>
+  <text x="1378" y="75" text-anchor="middle" class="font muted" fill="#CBD5E1">STORAGE  ·  SDN  ·  OPS SKILLS  ·  K8S CONVERGENCE</text>
+
+  <!-- COLUMN 1: VMware Cloud Foundation (VCF 9.x) -->
+  <rect x="28" y="120" width="500" height="764" rx="14" fill="#0F172A" stroke="#38BDF8" stroke-width="1.6"/>
+  <rect x="28" y="120" width="500" height="50" rx="14" fill="url(#hdr-vcf)"/>
+  <rect x="28" y="150" width="500" height="20" fill="#0EA5E9"/>
+  <text x="278" y="152" text-anchor="middle" class="font col-title" fill="#041321">VMware Cloud Foundation (VCF 9.x)</text>
+
+  <!-- Vector Stack Graphic: VCF -->
+  <g transform="translate(278, 224)">
+    <polygon points="0,-38 82,-12 0,14 -82,-12" fill="#0C2A47" stroke="#38BDF8" stroke-width="1.5"/>
+    <text x="0" y="-8" text-anchor="middle" class="font mono" font-size="10.2" font-weight="800" fill="#BAE6FD">VCF Ops · vCenter 9</text>
+    <polygon points="0,-8 82,18 0,44 -82,18" fill="#10223A" stroke="#38BDF8" stroke-width="1.4"/>
+    <text x="0" y="21" text-anchor="middle" class="font mono" font-size="10.0" font-weight="700" fill="#7DD3FC">ESXi 9 · vSAN ESA · NSX</text>
+    <polygon points="0,20 82,46 0,72 -82,46" fill="#0B192C" stroke="#0EA5E9" stroke-width="1.2"/>
+    <text x="0" y="50" text-anchor="middle" class="font mono" font-size="9.5" font-weight="600" fill="#94A3B8">NVMe Tiering · FC/iSCSI SAN</text>
+  </g>
+
+  <!-- VCF Row 1 -->
+  <rect x="44" y="308" width="468" height="100" rx="10" fill="#111C33" stroke="#1E3A5F" stroke-width="1.2"/>
+  <rect x="58" y="319" width="144" height="19" rx="5" fill="#0C2A47" stroke="#38BDF8" stroke-width="1"/>
+  <text x="130" y="332" text-anchor="middle" class="font row-label" fill="#7DD3FC">1. MARKET STANDING</text>
+  <text x="58" y="357" class="font card-title">Gartner DHI Leader · Full Private Cloud</text>
+  <text x="58" y="377" class="font body">Deep enterprise footprint, Private AI Foundation and</text>
+  <text x="58" y="394" class="font body">multi-site fleet orchestration; bundled per-core sub.</text>
+
+  <!-- VCF Row 2 -->
+  <rect x="44" y="420" width="468" height="102" rx="10" fill="#111C33" stroke="#1E3A5F" stroke-width="1.2"/>
+  <rect x="58" y="431" width="152" height="19" rx="5" fill="#0C2A47" stroke="#38BDF8" stroke-width="1"/>
+  <text x="134" y="444" text-anchor="middle" class="font row-label" fill="#7DD3FC">2. CORE ARCHITECTURE</text>
+  <text x="58" y="469" class="font card-title">ESXi 9 + vSAN ESA + NSX + NVMe Tiering</text>
+  <text x="58" y="489" class="font body">Unified full-stack private cloud with L2–L7 NSX SDN,</text>
+  <text x="58" y="506" class="font body">vCenter 9, and mature external FC / iSCSI SAN support.</text>
+
+  <!-- VCF Row 3 -->
+  <rect x="44" y="534" width="468" height="102" rx="10" fill="#111C33" stroke="#1E3A5F" stroke-width="1.2"/>
+  <rect x="58" y="545" width="166" height="19" rx="5" fill="#0C2A47" stroke="#38BDF8" stroke-width="1"/>
+  <text x="141" y="558" text-anchor="middle" class="font row-label" fill="#7DD3FC">3. UPGRADE &amp; MIGRATION</text>
+  <text x="58" y="583" class="font card-title">In-Place Upgrade from vSphere 8.0 U3</text>
+  <text x="58" y="603" class="font body">Direct non-disruptive lifecycle (vLCM / VCF Installer),</text>
+  <text x="58" y="620" class="font body">live vMotion, zero guest driver changes or re-IPs.</text>
+
+  <!-- VCF Row 4 -->
+  <rect x="44" y="648" width="468" height="102" rx="10" fill="#111C33" stroke="#1E3A5F" stroke-width="1.2"/>
+  <rect x="58" y="659" width="178" height="19" rx="5" fill="#0C2A47" stroke="#38BDF8" stroke-width="1"/>
+  <text x="147" y="672" text-anchor="middle" class="font row-label" fill="#7DD3FC">4. KUBERNETES, IAC &amp; AI</text>
+  <text x="58" y="697" class="font card-title">VKS (Tanzu) · CAPV · Terraform · VCF Auto</text>
+  <text x="58" y="717" class="font body">Supervisor clusters via VKS, Cluster API (CAPV),</text>
+  <text x="58" y="734" class="font body">vcf / vsphere Terraform providers &amp; Private AI.</text>
+
+  <!-- VCF Row 5 -->
+  <rect x="44" y="762" width="468" height="108" rx="10" fill="#0D223A" stroke="#38BDF8" stroke-width="1.3"/>
+  <rect x="58" y="773" width="154" height="19" rx="5" fill="#0EA5E9" fill-opacity="0.22" stroke="#38BDF8" stroke-width="1"/>
+  <text x="135" y="786" text-anchor="middle" class="font row-label" fill="#BAE6FD">5. BEST TECHNICAL FIT</text>
+  <text x="58" y="811" class="font card-title">Zero-Disruption Continuity, Private AI &amp; SDN</text>
+  <text x="58" y="831" class="font body">Best for deep vSphere/NSX estates, certified legacy</text>
+  <text x="58" y="848" class="font body">ISV appliances, and 3-tier FC SAN reuse investments.</text>
+
+  <!-- COLUMN 2: Nutanix Cloud Platform (AHV + AOS) -->
+  <rect x="550" y="120" width="500" height="764" rx="14" fill="#0F172A" stroke="#34D399" stroke-width="1.8"/>
+  <rect x="550" y="120" width="500" height="50" rx="14" fill="url(#hdr-ntnx)"/>
+  <rect x="550" y="150" width="500" height="20" fill="#10B981"/>
+  <text x="800" y="152" text-anchor="middle" class="font col-title" fill="#032117">Nutanix Cloud Platform (AHV + AOS)</text>
+
+  <!-- Vector Stack Graphic: Nutanix -->
+  <g transform="translate(800, 224)">
+    <polygon points="0,-42 42,-16 -42,-16" fill="#0B3B2B" stroke="#34D399" stroke-width="1.6"/>
+    <text x="0" y="-21" text-anchor="middle" class="font mono" font-size="8.6" font-weight="800" fill="#A7F3D0">PRISM</text>
+    <rect x="-102" y="-4" width="60" height="44" rx="7" fill="#0C2A22" stroke="#34D399" stroke-width="1.4"/>
+    <rect x="-30" y="-4" width="60" height="44" rx="7" fill="#0C2A22" stroke="#34D399" stroke-width="1.4"/>
+    <rect x="42" y="-4" width="60" height="44" rx="7" fill="#0C2A22" stroke="#34D399" stroke-width="1.4"/>
+    <text x="-72" y="15" text-anchor="middle" class="font mono" font-size="9.5" font-weight="800" fill="#6EE7B7">AHV</text>
+    <text x="-72" y="30" text-anchor="middle" class="font mono" font-size="8.8" fill="#CBD5E1">AOS CVM</text>
+    <text x="0" y="15" text-anchor="middle" class="font mono" font-size="9.5" font-weight="800" fill="#6EE7B7">AHV</text>
+    <text x="0" y="30" text-anchor="middle" class="font mono" font-size="8.8" fill="#CBD5E1">AOS CVM</text>
+    <text x="72" y="15" text-anchor="middle" class="font mono" font-size="9.5" font-weight="800" fill="#6EE7B7">AHV</text>
+    <text x="72" y="30" text-anchor="middle" class="font mono" font-size="8.8" fill="#CBD5E1">AOS CVM</text>
+    <line x1="-88" y1="54" x2="88" y2="54" stroke="#34D399" stroke-width="2" stroke-dasharray="4 3"/>
+    <text x="0" y="70" text-anchor="middle" class="font mono" font-size="9.4" font-weight="600" fill="#94A3B8">Distributed RF2/RF3 Fabric · NC2 AWS / Azure</text>
+  </g>
+
+  <!-- Nutanix Row 1 -->
+  <rect x="566" y="308" width="468" height="100" rx="10" fill="#0E211E" stroke="#1E4B3E" stroke-width="1.2"/>
+  <rect x="580" y="319" width="144" height="19" rx="5" fill="#0B3B2B" stroke="#34D399" stroke-width="1"/>
+  <text x="652" y="332" text-anchor="middle" class="font row-label" fill="#6EE7B7">1. MARKET STANDING</text>
+  <text x="580" y="357" class="font card-title">Gartner DHI Leader · Unified Enterprise HCI</text>
+  <text x="580" y="377" class="font body">Top-rated customer satisfaction, commercial 24×7 SLA</text>
+  <text x="580" y="394" class="font body">outside Broadcom lock-in, hybrid NC2 on AWS / Azure.</text>
+
+  <!-- Nutanix Row 2 -->
+  <rect x="566" y="420" width="468" height="102" rx="10" fill="#0E211E" stroke="#1E4B3E" stroke-width="1.2"/>
+  <rect x="580" y="431" width="152" height="19" rx="5" fill="#0B3B2B" stroke="#34D399" stroke-width="1"/>
+  <text x="656" y="444" text-anchor="middle" class="font row-label" fill="#6EE7B7">2. CORE ARCHITECTURE</text>
+  <text x="580" y="469" class="font card-title">AHV (KVM) + AOS Storage + Prism Central</text>
+  <text x="580" y="489" class="font body">Distributed CVM storage fabric (RF2/RF3, NVMe), Flow</text>
+  <text x="580" y="506" class="font body">Virtual Networking (VPCs) &amp; Flow Microsegmentation.</text>
+
+  <!-- Nutanix Row 3 -->
+  <rect x="566" y="534" width="468" height="102" rx="10" fill="#0E211E" stroke="#1E4B3E" stroke-width="1.2"/>
+  <rect x="580" y="545" width="166" height="19" rx="5" fill="#0B3B2B" stroke="#34D399" stroke-width="1"/>
+  <text x="663" y="558" text-anchor="middle" class="font row-label" fill="#6EE7B7">3. UPGRADE &amp; MIGRATION</text>
+  <text x="580" y="583" class="font card-title">Automated Migration via Nutanix Move</text>
+  <text x="580" y="603" class="font body">Agentless ESXi CBT precopy, automatic VirtIO driver</text>
+  <text x="580" y="620" class="font body">injection, IP/MAC retention &amp; minimal cutover time.</text>
+
+  <!-- Nutanix Row 4 -->
+  <rect x="566" y="648" width="468" height="102" rx="10" fill="#0E211E" stroke="#1E4B3E" stroke-width="1.2"/>
+  <rect x="580" y="659" width="178" height="19" rx="5" fill="#0B3B2B" stroke="#34D399" stroke-width="1"/>
+  <text x="669" y="672" text-anchor="middle" class="font row-label" fill="#6EE7B7">4. KUBERNETES, IAC &amp; AI</text>
+  <text x="580" y="697" class="font card-title">NKP · CAPX / CAREN · CSI · Prism v4 MCP</text>
+  <text x="580" y="717" class="font body">Terraform / Ansible / Packer, Nutanix CSI &amp; CCM,</text>
+  <text x="580" y="734" class="font body">NDB, Enterprise AI (NAI) &amp; ntnx-api-mcp-server.</text>
+
+  <!-- Nutanix Row 5 -->
+  <rect x="566" y="762" width="468" height="108" rx="10" fill="#0B2A22" stroke="#34D399" stroke-width="1.3"/>
+  <rect x="580" y="773" width="154" height="19" rx="5" fill="#10B981" fill-opacity="0.22" stroke="#34D399" stroke-width="1"/>
+  <text x="657" y="786" text-anchor="middle" class="font row-label" fill="#A7F3D0">5. BEST TECHNICAL FIT</text>
+  <text x="580" y="811" class="font card-title">1-Click Turnkey HCI &amp; Hybrid Cloud Simplicity</text>
+  <text x="580" y="831" class="font body">Best for scalable distributed HCI + NKP without VMware</text>
+  <text x="580" y="848" class="font body">lock-in (HCI-centric: plan FC SAN refresh carefully).</text>
+
+  <!-- COLUMN 3: Proxmox VE -->
+  <rect x="1072" y="120" width="500" height="764" rx="14" fill="#0F172A" stroke="#FBBF24" stroke-width="1.6"/>
+  <rect x="1072" y="120" width="500" height="50" rx="14" fill="url(#hdr-pve)"/>
+  <rect x="1072" y="150" width="500" height="20" fill="#D97706"/>
+  <text x="1322" y="152" text-anchor="middle" class="font col-title" fill="#1F1102">Proxmox Virtual Environment (PVE)</text>
+
+  <!-- Vector Stack Graphic: Proxmox -->
+  <g transform="translate(1322, 224)">
+    <rect x="-86" y="-34" width="48" height="32" rx="6" fill="#2A1F0A" stroke="#FBBF24" stroke-width="1.4"/>
+    <rect x="-24" y="-34" width="48" height="32" rx="6" fill="#2A1F0A" stroke="#FBBF24" stroke-width="1.4"/>
+    <rect x="38" y="-34" width="48" height="32" rx="6" fill="#2A1F0A" stroke="#FBBF24" stroke-width="1.4"/>
+    <text x="-62" y="-14" text-anchor="middle" class="font mono" font-size="9.2" font-weight="800" fill="#FDE68A">KVM</text>
+    <text x="0" y="-14" text-anchor="middle" class="font mono" font-size="9.2" font-weight="800" fill="#FDE68A">LXC</text>
+    <text x="62" y="-14" text-anchor="middle" class="font mono" font-size="9.2" font-weight="800" fill="#FDE68A">KVM</text>
+    <rect x="-98" y="8" width="196" height="34" rx="7" fill="#1F1A10" stroke="#F59E0B" stroke-width="1.4"/>
+    <text x="0" y="29" text-anchor="middle" class="font mono" font-size="10.0" font-weight="700" fill="#FCD34D">Debian Linux · Ceph / ZFS · SDN</text>
+    <rect x="-78" y="50" width="156" height="22" rx="5" fill="#18181B" stroke="#78716C" stroke-width="1"/>
+    <text x="0" y="65" text-anchor="middle" class="font mono" font-size="8.9" font-weight="600" fill="#D6D3D1">Proxmox Backup Server (PBS)</text>
+  </g>
+
+  <!-- Proxmox Row 1 -->
+  <rect x="1088" y="308" width="468" height="100" rx="10" fill="#1E180E" stroke="#5A4216" stroke-width="1.2"/>
+  <rect x="1102" y="319" width="144" height="19" rx="5" fill="#36250B" stroke="#FBBF24" stroke-width="1"/>
+  <text x="1174" y="332" text-anchor="middle" class="font row-label" fill="#FDE68A">1. MARKET STANDING</text>
+  <text x="1102" y="357" class="font card-title">Top Open-Source Challenger (AGPLv3)</text>
+  <text x="1102" y="377" class="font body">Strong community &amp; Peer Insights momentum, low</text>
+  <text x="1102" y="394" class="font body">per-socket enterprise support, EU sovereign DC staple.</text>
+
+  <!-- Proxmox Row 2 -->
+  <rect x="1088" y="420" width="468" height="102" rx="10" fill="#1E180E" stroke="#5A4216" stroke-width="1.2"/>
+  <rect x="1102" y="431" width="152" height="19" rx="5" fill="#36250B" stroke="#FBBF24" stroke-width="1"/>
+  <text x="1178" y="444" text-anchor="middle" class="font row-label" fill="#FDE68A">2. CORE ARCHITECTURE</text>
+  <text x="1102" y="469" class="font card-title">Debian KVM + LXC + Native Ceph / ZFS</text>
+  <text x="1102" y="489" class="font body">Linux KVM VMs, lightweight LXC system containers,</text>
+  <text x="1102" y="506" class="font body">integrated Ceph/ZFS &amp; EVPN / VXLAN Proxmox SDN.</text>
+
+  <!-- Proxmox Row 3 -->
+  <rect x="1088" y="534" width="468" height="102" rx="10" fill="#1E180E" stroke="#5A4216" stroke-width="1.2"/>
+  <rect x="1102" y="545" width="166" height="19" rx="5" fill="#36250B" stroke="#FBBF24" stroke-width="1"/>
+  <text x="1185" y="558" text-anchor="middle" class="font row-label" fill="#FDE68A">3. UPGRADE &amp; MIGRATION</text>
+  <text x="1102" y="583" class="font card-title">Built-In Native ESXi Import Wizard</text>
+  <text x="1102" y="603" class="font body">Direct ESXi API mount &amp; live-boot VMDK streaming</text>
+  <text x="1102" y="620" class="font body">plus Proxmox Backup Server (PBS) deduplication.</text>
+
+  <!-- Proxmox Row 4 -->
+  <rect x="1088" y="648" width="468" height="102" rx="10" fill="#1E180E" stroke="#5A4216" stroke-width="1.2"/>
+  <rect x="1102" y="659" width="178" height="19" rx="5" fill="#36250B" stroke="#FBBF24" stroke-width="1"/>
+  <text x="1191" y="672" text-anchor="middle" class="font row-label" fill="#FDE68A">4. KUBERNETES, IAC &amp; AI</text>
+  <text x="1102" y="697" class="font card-title">CAPMOX · bpg/proxmox Terraform · Talos</text>
+  <text x="1102" y="717" class="font body">Declarative Cluster API (CAPMOX), OpenTofu / TF</text>
+  <text x="1102" y="734" class="font body">automation, and Talos Linux / RKE2 K8s guest nodes.</text>
+
+  <!-- Proxmox Row 5 -->
+  <rect x="1088" y="762" width="468" height="108" rx="10" fill="#2A1F0A" stroke="#FBBF24" stroke-width="1.3"/>
+  <rect x="1102" y="773" width="154" height="19" rx="5" fill="#D97706" fill-opacity="0.24" stroke="#FBBF24" stroke-width="1"/>
+  <text x="1179" y="786" text-anchor="middle" class="font row-label" fill="#FEF3C7">5. BEST TECHNICAL FIT</text>
+  <text x="1102" y="811" class="font card-title">Lightweight KVM/LXC &amp; Max TCO Reduction</text>
+  <text x="1102" y="831" class="font body">Best for Linux/Windows fleets, EU sovereign private</text>
+  <text x="1102" y="848" class="font body">DCs &amp; DevOps labs backed by Linux / Ceph ops skills.</text>
+
+  <!-- BOTTOM DECISION STRIP: 4 Decisive Selection Filters + Converged K8s Alternative -->
+  <rect x="28" y="898" width="1544" height="202" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="912" width="1512" height="28" rx="6" fill="#132238"/>
+  <text x="60" y="931" class="font sec-title" fill="#BAE6FD">4 Decisive Architecture Filters for 2027 (Plus Converged Kubernetes-Native Alternative: Red Hat OpenShift Virtualization 5 / KubeVirt)</text>
+
+  <!-- Filter 1 -->
+  <rect x="44" y="950" width="366" height="114" rx="9" fill="#111C33" stroke="#334155" stroke-width="1.2"/>
+  <text x="58" y="972" class="font pill" fill="#7DD3FC">FILTER 1 · STORAGE ARCHITECTURE</text>
+  <text x="58" y="994" class="font body">• Reuse 3-tier FC / iSCSI SAN:</text>
+  <text x="68" y="1011" class="font muted" fill="#E2E8F0">VCF 9.x or OpenShift Virt 5 (SAN CSI RWX)</text>
+  <text x="58" y="1032" class="font body">• Greenfield NVMe HCI refresh:</text>
+  <text x="68" y="1049" class="font muted" fill="#6EE7B7">Nutanix AHV (AOS) or Proxmox (Ceph/ZFS)</text>
+
+  <!-- Filter 2 -->
+  <rect x="426" y="950" width="366" height="114" rx="9" fill="#111C33" stroke="#334155" stroke-width="1.2"/>
+  <text x="440" y="972" class="font pill" fill="#6EE7B7">FILTER 2 · SDN &amp; MICROSEGMENTATION</text>
+  <text x="440" y="994" class="font body">• Existing NSX L4–L7 policies: <tspan fill="#7DD3FC" font-weight="700">VCF 9.x</tspan></text>
+  <text x="440" y="1016" class="font body">• Turnkey VPC &amp; Flow security: <tspan fill="#6EE7B7" font-weight="700">Nutanix AHV</tspan></text>
+  <text x="440" y="1038" class="font body">• Open BGP EVPN / VXLAN: <tspan fill="#FDE68A" font-weight="700">Proxmox SDN</tspan></text>
+  <text x="450" y="1053" class="font muted">or K8s OVN-Kubernetes / Cilium eBPF</text>
+
+  <!-- Filter 3 -->
+  <rect x="808" y="950" width="366" height="114" rx="9" fill="#111C33" stroke="#334155" stroke-width="1.2"/>
+  <text x="822" y="972" class="font pill" fill="#FDE68A">FILTER 3 · OPERATIONAL SKILL SETS</text>
+  <text x="822" y="994" class="font body">• vSphere continuity / minimal ramp: <tspan fill="#7DD3FC" font-weight="700">VCF 9.x</tspan></text>
+  <text x="822" y="1016" class="font body">• 1-click GUI + enterprise SLA: <tspan fill="#6EE7B7" font-weight="700">Nutanix Prism</tspan></text>
+  <text x="822" y="1038" class="font body">• Linux / Debian / Ceph ops: <tspan fill="#FDE68A" font-weight="700">Proxmox VE</tspan></text>
+  <text x="822" y="1053" class="font muted">• Platform / GitOps teams: OpenShift / Harvester</text>
+
+  <!-- Filter 4 -->
+  <rect x="1190" y="950" width="366" height="114" rx="9" fill="#171219" stroke="#F87171" stroke-width="1.2"/>
+  <text x="1204" y="972" class="font pill" fill="#FCA5A5">FILTER 4 · KUBERNETES CONVERGENCE</text>
+  <text x="1204" y="994" class="font body">• Hypervisor-first + CAPI K8s:</text>
+  <text x="1214" y="1011" class="font muted" fill="#6EE7B7">Nutanix + NKP (CAPX) · Proxmox + CAPMOX</text>
+  <text x="1204" y="1032" class="font body">• Single K8s API (VMs + Pods + AI):</text>
+  <text x="1214" y="1049" class="font muted" fill="#FCA5A5">OpenShift Virtualization 5 / KubeVirt (CNCF)</text>
+
+  <!-- Footer -->
+  <text x="44" y="1086" class="font muted">Nubenetes Visual Architecture Blueprint · Source alignment: Broadcom Lifecycle &amp; VCF, Nutanix Cloud Platform / AHV / NKP, Proxmox VE / PBS, Red Hat OpenShift Virtualization 5 (KubeVirt)</text>
+  <text x="1556" y="1086" text-anchor="end" class="font mono muted" fill="#7DD3FC">nubenetes.com/nutanix/ · nubenetes.com/vmware-exit-virtualization/</text>
+</svg>

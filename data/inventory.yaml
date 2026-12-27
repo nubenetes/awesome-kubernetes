@@ -752329,15 +752329,15 @@ https://github.com/vmware/terraform-provider-vcd:
   gh_pushed: '2026-10-18T18:13:56Z'
   gh_license: MPL-2.0
 https://github.com/bpg/terraform-provider-proxmox:
-  title: Proxmox VE Terraform Provider (bpg/proxmox)
-  description: "\U0001F31F - Actively maintained declarative provider enabling hyperscaler-grade
-    VM, LXC, SDN, cloud-init, and Ceph/ZFS automation inside private Proxmox data
-    centers."
+  title: 'GitHub: bpg/terraform-provider-proxmox'
+  description: "\U0001F31F - Actively maintained Terraform and OpenTofu provider automating
+    Proxmox VE VMs, LXC containers, storage pools, SDN bridges, and cluster resources
+    via declarative IaC."
   year: '2026'
-  stars: 3
-  ai_summary: Actively maintained declarative provider enabling hyperscaler-grade
-    VM, LXC, SDN, cloud-init, and Ceph/ZFS automation inside private Proxmox data
-    centers.
+  stars: 5
+  ai_summary: Actively maintained Terraform and OpenTofu provider automating Proxmox
+    VE VMs, LXC containers, storage pools, SDN bridges, and cluster resources via
+    declarative IaC.
   language: English
   resource_type: Tool
   complexity: Intermediate
@@ -752350,19 +752350,24 @@ https://github.com/bpg/terraform-provider-proxmox:
   needs_ai_refresh: false
   discovered_at: '2026-11-22T15:58:03.927691+01:00'
   last_ai_eval: null
-  company: null
-  geo_region: null
+  company: Proxmox
+  geo_region: americas
   hierarchy:
   - European Sovereign Cloud & Private DCs
   - IaC Automation & Maturity vs Hyperscalers
   - Portable Hypervisor and Private Cloud IaC Providers
   tags:
-  - '[EMERGING]'
+  - '[DE FACTO STANDARD]'
   - '[HYPERVISOR]'
+  - '[IAC]'
+  - '[TERRAFORM]'
+  - '[VIRTUALIZATION]'
   v1_locations:
   - docs/eu-cloud-iac-maturity.md
+  - docs/vmware-exit-virtualization.md
   v2_locations:
   - eu-cloud-iac-maturity.md
+  - vmware-exit-virtualization.md
   youtube_mosaic: {}
   gh_stars: 2333
   gh_pushed: '2026-11-29T12:16:01Z'
@@ -753191,15 +753196,15 @@ https://www.zerto.com:
   - eu-cloud-resilience-sla.md
   youtube_mosaic: {}
 https://www.proxmox.com/en/products/proxmox-backup-server/overview:
-  title: Proxmox Backup Server (PBS)
-  description: "\U0001F31F - Enterprise deduplicating backup server with client-side
-    encryption, Zstandard compression, and offsite pull/sync replication for zero-license
-    sovereign Proxmox VE estates."
+  title: Proxmox Backup Server (PBS) Official Overview
+  description: "\U0001F31F - Enterprise open-source client-server backup solution
+    delivering incremental deduplicated VM/LXC backups, client-side encryption, and
+    live-restore verification for Proxmox VE clusters."
   year: '2026'
-  stars: 3
-  ai_summary: Enterprise deduplicating backup server with client-side encryption,
-    Zstandard compression, and offsite pull/sync replication for zero-license sovereign
-    Proxmox VE estates.
+  stars: 5
+  ai_summary: Enterprise open-source client-server backup solution delivering incremental
+    deduplicated VM/LXC backups, client-side encryption, and live-restore verification
+    for Proxmox VE clusters.
   language: English
   resource_type: Reference
   complexity: Intermediate
@@ -753212,19 +753217,23 @@ https://www.proxmox.com/en/products/proxmox-backup-server/overview:
   needs_ai_refresh: false
   discovered_at: '2026-11-22T15:58:03.928477+01:00'
   last_ai_eval: null
-  company: null
-  geo_region: null
+  company: Proxmox
+  geo_region: americas
   hierarchy:
   - European Sovereign Cloud & Private DCs
   - RPO, RTO, SLAs, DRP & Replication
   - Virtual Machine Backup CDP and Multi-DC DRaaS
   tags:
-  - '[EMERGING]'
+  - '[BACKUP]'
+  - '[DE FACTO STANDARD]'
   - '[HYPERVISOR]'
+  - '[VIRTUALIZATION]'
   v1_locations:
   - docs/eu-cloud-resilience-sla.md
+  - docs/vmware-exit-virtualization.md
   v2_locations:
   - eu-cloud-resilience-sla.md
+  - vmware-exit-virtualization.md
   youtube_mosaic: {}
 https://cloudnative-pg.io:
   title: CloudNativePG PostgreSQL Operator
@@ -754173,14 +754182,14 @@ https://harvesterhci.io:
   youtube_mosaic: {}
 https://www.nutanix.com/products/ahv:
   title: Nutanix AHV Enterprise Hypervisor
-  description: "\U0001F31F - Turnkey enterprise KVM-based hyperconverged platform
-    providing Prism Central automation and VMware ESXi migration tooling for risk-averse
-    enterprise private data centers."
+  description: "\U0001F31F - Commercial KVM-based enterprise HCI hypervisor (Gartner
+    DHI Leader) included with Nutanix Cloud Infrastructure, offering live migration,
+    HA/DRS, VM-centric security, and 24x7 support outside Broadcom VCF licensing."
   year: '2026'
-  stars: 3
-  ai_summary: Turnkey enterprise KVM-based hyperconverged platform providing Prism
-    Central automation and VMware ESXi migration tooling for risk-averse enterprise
-    private data centers.
+  stars: 5
+  ai_summary: Commercial KVM-based enterprise HCI hypervisor (Gartner DHI Leader)
+    included with Nutanix Cloud Infrastructure, offering live migration, HA/DRS, VM-centric
+    security, and 24x7 support outside Broadcom VCF licensing.
   language: English
   resource_type: Reference
   complexity: Intermediate
@@ -754193,22 +754202,25 @@ https://www.nutanix.com/products/ahv:
   needs_ai_refresh: false
   discovered_at: '2026-11-22T15:58:03.929593+01:00'
   last_ai_eval: null
-  company: null
-  geo_region: null
+  company: Nutanix
+  geo_region: americas
   hierarchy:
   - European Sovereign Cloud & Private DCs
   - Hypervisors, IaaS, K8s & Sovereign AI
   - Traditional Hypervisors and Post-VMware Modernization
   tags:
-  - '[EMERGING]'
+  - '[DE FACTO STANDARD]'
   - '[HYPERVISOR]'
+  - '[NUTANIX]'
   - '[VIRTUALIZATION]'
   v1_locations:
   - docs/eu-cloud-workloads-stack.md
   - docs/vmware-exit-virtualization.md
+  - docs/nutanix.md
   v2_locations:
   - eu-cloud-workloads-stack.md
   - vmware-exit-virtualization.md
+  - nutanix.md
   youtube_mosaic: {}
 https://www.talos.dev:
   title: Talos Linux by Sidero Labs
@@ -802260,29 +802272,963 @@ https://www.pulumi.com/registry/packages/snowflake:
 https://nubenetes.com/argo:
   title: ArgoCD
   description: Declarative GitOps CD for Kubernetes
-  ai_summary: Declarative GitOps CD for Kubernetes
   year: '2026'
   stars: 3
-  status: online
+  ai_summary: Declarative GitOps CD for Kubernetes
   language: English
   resource_type: Reference
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-27T15:49:05.367763+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - Engineering Pipeline
   - Jenkins Alternatives
   - ArgoCD
+  tags:
+  - '[EMERGING]'
   v1_locations:
   - docs/jenkins-alternatives.md
   v2_locations:
   - jenkins-alternatives.md
-  addition_method: manual
-  discovered_at: '2026-12-27T15:49:05.367763+01:00'
-  tags:
-  - '[EMERGING]'
+  youtube_mosaic: {}
 https://nubenetes.com/aws-monitoring:
   title: Managed Prometheus in AWS
   description: ''
+  year: '2026'
+  stars: 3
   ai_summary: 'Managed Prometheus in AWS: Curated technical resource in Prometheus.'
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-27T15:49:05.470549+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
+  hierarchy:
+  - Architectural Foundations
+  - Prometheus
+  - Managed Prometheus in AWS
+  tags:
+  - '[EMERGING]'
+  v1_locations:
+  - docs/prometheus.md
+  v2_locations:
+  - prometheus.md
+  youtube_mosaic: {}
+https://www.nutanix.com/products/acropolis:
+  title: Nutanix Acropolis Operating System (AOS) Distributed Storage
+  description: "\U0001F31F - Core Nutanix hyperconverged storage and compute fabric
+    running Controller VMs (CVMs) with RF2/RF3 redundancy, NVMe data locality, inline
+    deduplication, and self-healing recovery."
+  year: '2026'
+  stars: 5
+  ai_summary: Core Nutanix hyperconverged storage and compute fabric running Controller
+    VMs (CVMs) with RF2/RF3 redundancy, NVMe data locality, inline deduplication,
+    and self-healing recovery.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-27T19:44:39.004130+01:00'
+  last_ai_eval: null
+  company: Nutanix
+  geo_region: americas
+  hierarchy:
+  - The Container Stack
+  - Nutanix Cloud Platform, AHV & NKP
+  - VMware vSphere 8 EOGS Alternatives
+  tags:
+  - '[DE FACTO STANDARD]'
+  - '[HYPERVISOR]'
+  - '[NUTANIX]'
+  - '[STORAGE]'
+  - '[VIRTUALIZATION]'
+  v1_locations:
+  - docs/nutanix.md
+  v2_locations:
+  - nutanix.md
+  youtube_mosaic: {}
+https://www.nutanixbible.com/:
+  title: The Nutanix Bible (Deep Architectural Internals)
+  description: "\U0001F31F - Canonical community-maintained architectural guide detailing
+    AHV internals, AOS read/write paths, Stargate/Curator/Medusa services, RF2/RF3
+    resiliency, Flow networking, Prism Central, and hybrid NC2."
+  year: '2026'
+  stars: 5
+  ai_summary: Canonical community-maintained architectural guide detailing AHV internals,
+    AOS read/write paths, Stargate/Curator/Medusa services, RF2/RF3 resiliency, Flow
+    networking, Prism Central, and hybrid NC2.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-27T19:44:39.004130+01:00'
+  last_ai_eval: null
+  company: Nutanix
+  geo_region: americas
+  hierarchy:
+  - The Container Stack
+  - Nutanix Cloud Platform, AHV & NKP
+  - VMware vSphere 8 EOGS Alternatives
+  tags:
+  - '[GUIDE]'
+  - '[NUTANIX]'
+  - '[VIRTUALIZATION]'
+  v1_locations:
+  - docs/nutanix.md
+  v2_locations:
+  - nutanix.md
+  youtube_mosaic: {}
+https://portal.nutanix.com/:
+  title: Nutanix Support and Documentation Portal
+  description: "\U0001F31F - Official Nutanix documentation and compatibility portal
+    covering AOS/AHV release notes, security advisories, upgrade paths, and validated
+    hardware reference architectures."
+  year: '2026'
+  stars: 5
+  ai_summary: Official Nutanix documentation and compatibility portal covering AOS/AHV
+    release notes, security advisories, upgrade paths, and validated hardware reference
+    architectures.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-27T19:44:39.004130+01:00'
+  last_ai_eval: null
+  company: Nutanix
+  geo_region: americas
+  hierarchy:
+  - The Container Stack
+  - Nutanix Cloud Platform, AHV & NKP
+  - VMware vSphere 8 EOGS Alternatives
+  tags:
+  - '[ENTERPRISE-STABLE]'
+  - '[OFFICIAL-DOCS]'
+  - '[NUTANIX]'
+  - '[VIRTUALIZATION]'
+  v1_locations:
+  - docs/nutanix.md
+  v2_locations:
+  - nutanix.md
+  youtube_mosaic: {}
+https://www.nutanix.com/products/prism:
+  title: Nutanix Prism and Prism Central
+  description: "\U0001F31F - Unified control plane for 1-click lifecycle management
+    (LCM), anomaly detection, capacity planning, RBAC, and multi-cluster orchestration
+    across AHV and hybrid NC2 clusters."
+  year: '2026'
+  stars: 5
+  ai_summary: Unified control plane for 1-click lifecycle management (LCM), anomaly
+    detection, capacity planning, RBAC, and multi-cluster orchestration across AHV
+    and hybrid NC2 clusters.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-27T19:44:39.004130+01:00'
+  last_ai_eval: null
+  company: Nutanix
+  geo_region: americas
+  hierarchy:
+  - The Container Stack
+  - Nutanix Cloud Platform, AHV & NKP
+  - VMware vSphere 8 EOGS Alternatives
+  tags:
+  - '[DE FACTO STANDARD]'
+  - '[HYPERVISOR]'
+  - '[NUTANIX]'
+  - '[VIRTUALIZATION]'
+  v1_locations:
+  - docs/nutanix.md
+  v2_locations:
+  - nutanix.md
+  youtube_mosaic: {}
+https://www.nutanix.com/products/cloud-manager:
+  title: Nutanix Cloud Manager (NCM)
+  description: "\U0001F31F - Governance, self-service automation, intelligent operations,
+    security compliance, and FinOps cost-metering layer atop Prism Central for hybrid
+    private and public clouds."
+  year: '2026'
+  stars: 5
+  ai_summary: Governance, self-service automation, intelligent operations, security
+    compliance, and FinOps cost-metering layer atop Prism Central for hybrid private
+    and public clouds.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-27T19:44:39.004130+01:00'
+  last_ai_eval: null
+  company: Nutanix
+  geo_region: americas
+  hierarchy:
+  - The Container Stack
+  - Nutanix Cloud Platform, AHV & NKP
+  - VMware vSphere 8 EOGS Alternatives
+  tags:
+  - '[DE FACTO STANDARD]'
+  - '[FINOPS]'
+  - '[HYPERVISOR]'
+  - '[NUTANIX]'
+  v1_locations:
+  - docs/nutanix.md
+  v2_locations:
+  - nutanix.md
+  youtube_mosaic: {}
+https://www.nutanix.com/products/flow:
+  title: Nutanix Flow Virtual Networking and Network Security
+  description: "\U0001F31F - Software-defined networking (SDN) and distributed microsegmentation
+    engine delivering overlay VPCs, NAT/VPN gateways, and zero-trust application-centric
+    firewall policies inside AHV."
+  year: '2026'
+  stars: 5
+  ai_summary: Software-defined networking (SDN) and distributed microsegmentation
+    engine delivering overlay VPCs, NAT/VPN gateways, and zero-trust application-centric
+    firewall policies inside AHV.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-27T19:44:39.004130+01:00'
+  last_ai_eval: null
+  company: Nutanix
+  geo_region: americas
+  hierarchy:
+  - The Container Stack
+  - Nutanix Cloud Platform, AHV & NKP
+  - VMware vSphere 8 EOGS Alternatives
+  tags:
+  - '[DE FACTO STANDARD]'
+  - '[HYPERVISOR]'
+  - '[NETWORKING]'
+  - '[NUTANIX]'
+  - '[SECURITY]'
+  v1_locations:
+  - docs/nutanix.md
+  v2_locations:
+  - nutanix.md
+  youtube_mosaic: {}
+https://github.com/nutanix/calm-dsl:
+  title: 'GitHub: nutanix/calm-dsl'
+  description: "\U0001F31F - Official Python DSL enabling teams to author, version-control,
+    test, and publish Nutanix Self-Service (Calm) application blueprints through GitOps
+    CI/CD pipelines."
+  year: '2026'
+  stars: 5
+  ai_summary: Official Python DSL enabling teams to author, version-control, test,
+    and publish Nutanix Self-Service (Calm) application blueprints through GitOps
+    CI/CD pipelines.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-27T19:44:39.004130+01:00'
+  last_ai_eval: null
+  company: Nutanix
+  geo_region: americas
+  hierarchy:
+  - The Container Stack
+  - Nutanix Cloud Platform, AHV & NKP
+  - VMware vSphere 8 EOGS Alternatives
+  tags:
+  - '[DE FACTO STANDARD]'
+  - '[GITOPS]'
+  - '[HYPERVISOR]'
+  - '[IAC]'
+  - '[NUTANIX]'
+  v1_locations:
+  - docs/nutanix.md
+  v2_locations:
+  - nutanix.md
+  youtube_mosaic: {}
+https://www.nutanix.com/products/move:
+  title: Nutanix Move Cross-Hypervisor Migration Tool
+  description: "\U0001F31F - Automated, agentless migration engine transferring VMs
+    from VMware ESXi, Microsoft Hyper-V, and public clouds into Nutanix AHV and NC2
+    with CBT incremental precopy, automatic VirtIO driver injection, and minimal cutover
+    downtime."
+  year: '2026'
+  stars: 5
+  ai_summary: Automated, agentless migration engine transferring VMs from VMware ESXi,
+    Microsoft Hyper-V, and public clouds into Nutanix AHV and NC2 with CBT incremental
+    precopy, automatic VirtIO driver injection, and minimal cutover downtime.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-27T19:44:39.004130+01:00'
+  last_ai_eval: null
+  company: Nutanix
+  geo_region: americas
+  hierarchy:
+  - The Container Stack
+  - Nutanix Cloud Platform, AHV & NKP
+  - VMware vSphere 8 EOGS Alternatives
+  tags:
+  - '[DE FACTO STANDARD]'
+  - '[HYPERVISOR]'
+  - '[MIGRATION]'
+  - '[NUTANIX]'
+  - '[VIRTUALIZATION]'
+  v1_locations:
+  - docs/nutanix.md
+  - docs/vmware-exit-virtualization.md
+  v2_locations:
+  - nutanix.md
+  - vmware-exit-virtualization.md
+  youtube_mosaic: {}
+https://www.nutanix.com/products/nutanix-cloud-clusters:
+  title: Nutanix Cloud Clusters (NC2) on AWS and Azure
+  description: "\U0001F31F - Hybrid bare-metal deployment model running AOS/AHV/Prism
+    natively on AWS and Microsoft Azure with unified networking, replication, and
+    elastic burst capacity."
+  year: '2026'
+  stars: 5
+  ai_summary: Hybrid bare-metal deployment model running AOS/AHV/Prism natively on
+    AWS and Microsoft Azure with unified networking, replication, and elastic burst
+    capacity.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-27T19:44:39.004130+01:00'
+  last_ai_eval: null
+  company: Nutanix
+  geo_region: americas
+  hierarchy:
+  - The Container Stack
+  - Nutanix Cloud Platform, AHV & NKP
+  - VMware vSphere 8 EOGS Alternatives
+  tags:
+  - '[DE FACTO STANDARD]'
+  - '[HYBRID-CLOUD]'
+  - '[HYPERVISOR]'
+  - '[NUTANIX]'
+  - '[VIRTUALIZATION]'
+  v1_locations:
+  - docs/nutanix.md
+  v2_locations:
+  - nutanix.md
+  youtube_mosaic: {}
+https://www.nutanix.com/products/kubernetes-management-platform:
+  title: Nutanix Kubernetes Platform (NKP)
+  description: "\U0001F31F - CNCF-conformant Kubernetes lifecycle and multi-cluster
+    fleet management platform built on Cluster API providing GitOps, observability,
+    air-gapped bundles, and hybrid operations across AHV, AWS, Azure, and bare metal."
+  year: '2026'
+  stars: 5
+  ai_summary: CNCF-conformant Kubernetes lifecycle and multi-cluster fleet management
+    platform built on Cluster API providing GitOps, observability, air-gapped bundles,
+    and hybrid operations across AHV, AWS, Azure, and bare metal.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-27T19:44:39.004130+01:00'
+  last_ai_eval: null
+  company: Nutanix
+  geo_region: americas
+  hierarchy:
+  - The Container Stack
+  - Nutanix Cloud Platform, AHV & NKP
+  - VMware vSphere 8 EOGS Alternatives
+  tags:
+  - '[DE FACTO STANDARD]'
+  - '[HYPERVISOR]'
+  - '[KUBERNETES]'
+  - '[NUTANIX]'
+  - '[VIRTUALIZATION]'
+  v1_locations:
+  - docs/nutanix.md
+  - docs/vmware-exit-virtualization.md
+  v2_locations:
+  - nutanix.md
+  - vmware-exit-virtualization.md
+  youtube_mosaic: {}
+https://github.com/nutanix-cloud-native/cluster-api-provider-nutanix:
+  title: 'GitHub: nutanix-cloud-native/cluster-api-provider-nutanix (CAPX)'
+  description: "\U0001F31F - Upstream declarative Kubernetes Cluster API infrastructure
+    provider automating AHV tenant cluster provisioning, machine rollouts, scaling,
+    and lifecycle management."
+  year: '2026'
+  stars: 5
+  ai_summary: Upstream declarative Kubernetes Cluster API infrastructure provider
+    automating AHV tenant cluster provisioning, machine rollouts, scaling, and lifecycle
+    management.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-27T19:44:39.004130+01:00'
+  last_ai_eval: null
+  company: Nutanix
+  geo_region: americas
+  hierarchy:
+  - The Container Stack
+  - Nutanix Cloud Platform, AHV & NKP
+  - VMware vSphere 8 EOGS Alternatives
+  tags:
+  - '[CAPI]'
+  - '[DE FACTO STANDARD]'
+  - '[HYPERVISOR]'
+  - '[KUBERNETES]'
+  - '[NUTANIX]'
+  v1_locations:
+  - docs/nutanix.md
+  - docs/vmware-exit-virtualization.md
+  v2_locations:
+  - nutanix.md
+  - vmware-exit-virtualization.md
+  youtube_mosaic: {}
+https://github.com/nutanix-cloud-native/cluster-api-runtime-extensions-nutanix:
+  title: 'GitHub: nutanix-cloud-native/cluster-api-runtime-extensions-nutanix (CAREN)'
+  description: "\U0001F31F - Runtime extension framework powering composable CAPI
+    addons, CNI/CSI bindings, registry mirrors, and automated day-1 cluster bootstrap
+    policies for Nutanix Kubernetes clusters."
+  year: '2026'
+  stars: 5
+  ai_summary: Runtime extension framework powering composable CAPI addons, CNI/CSI
+    bindings, registry mirrors, and automated day-1 cluster bootstrap policies for
+    Nutanix Kubernetes clusters.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-27T19:44:39.004130+01:00'
+  last_ai_eval: null
+  company: Nutanix
+  geo_region: americas
+  hierarchy:
+  - The Container Stack
+  - Nutanix Cloud Platform, AHV & NKP
+  - VMware vSphere 8 EOGS Alternatives
+  tags:
+  - '[CAPI]'
+  - '[DE FACTO STANDARD]'
+  - '[HYPERVISOR]'
+  - '[KUBERNETES]'
+  - '[NUTANIX]'
+  v1_locations:
+  - docs/nutanix.md
+  v2_locations:
+  - nutanix.md
+  youtube_mosaic: {}
+https://github.com/nutanix/csi-plugin:
+  title: 'GitHub: nutanix/csi-plugin'
+  description: "\U0001F31F - Official Container Storage Interface (CSI) driver exposing
+    Nutanix Volumes (RWO block) and Nutanix Files (RWX shared storage) as dynamic
+    Kubernetes PersistentVolumes."
+  year: '2026'
+  stars: 5
+  ai_summary: Official Container Storage Interface (CSI) driver exposing Nutanix Volumes
+    (RWO block) and Nutanix Files (RWX shared storage) as dynamic Kubernetes PersistentVolumes.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-27T19:44:39.004130+01:00'
+  last_ai_eval: null
+  company: Nutanix
+  geo_region: americas
+  hierarchy:
+  - The Container Stack
+  - Nutanix Cloud Platform, AHV & NKP
+  - VMware vSphere 8 EOGS Alternatives
+  tags:
+  - '[DE FACTO STANDARD]'
+  - '[HYPERVISOR]'
+  - '[KUBERNETES]'
+  - '[NUTANIX]'
+  - '[STORAGE]'
+  v1_locations:
+  - docs/nutanix.md
+  v2_locations:
+  - nutanix.md
+  youtube_mosaic: {}
+https://github.com/nutanix-cloud-native/cloud-provider-nutanix:
+  title: 'GitHub: nutanix-cloud-native/cloud-provider-nutanix'
+  description: "\U0001F31F - Official Kubernetes Cloud Controller Manager (CCM) integrating
+    AHV node metadata, topology labels, failure-domain zones, and lifecycle sync with
+    upstream Kubernetes."
+  year: '2026'
+  stars: 5
+  ai_summary: Official Kubernetes Cloud Controller Manager (CCM) integrating AHV node
+    metadata, topology labels, failure-domain zones, and lifecycle sync with upstream
+    Kubernetes.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-27T19:44:39.004130+01:00'
+  last_ai_eval: null
+  company: Nutanix
+  geo_region: americas
+  hierarchy:
+  - The Container Stack
+  - Nutanix Cloud Platform, AHV & NKP
+  - VMware vSphere 8 EOGS Alternatives
+  tags:
+  - '[DE FACTO STANDARD]'
+  - '[HYPERVISOR]'
+  - '[KUBERNETES]'
+  - '[NUTANIX]'
+  v1_locations:
+  - docs/nutanix.md
+  v2_locations:
+  - nutanix.md
+  youtube_mosaic: {}
+https://github.com/nutanix/libvfio-user:
+  title: 'GitHub: nutanix/libvfio-user'
+  description: "\U0001F31F - Open-source userspace PCI device emulation framework
+    maintained by Nutanix enabling isolated, high-performance virtualized device backends
+    for KVM and cloud-native hypervisors."
+  year: '2026'
+  stars: 5
+  ai_summary: Open-source userspace PCI device emulation framework maintained by Nutanix
+    enabling isolated, high-performance virtualized device backends for KVM and cloud-native
+    hypervisors.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-27T19:44:39.004130+01:00'
+  last_ai_eval: null
+  company: Nutanix
+  geo_region: americas
+  hierarchy:
+  - The Container Stack
+  - Nutanix Cloud Platform, AHV & NKP
+  - VMware vSphere 8 EOGS Alternatives
+  tags:
+  - '[DE FACTO STANDARD]'
+  - '[HYPERVISOR]'
+  - '[NUTANIX]'
+  - '[VIRTUALIZATION]'
+  v1_locations:
+  - docs/nutanix.md
+  v2_locations:
+  - nutanix.md
+  youtube_mosaic: {}
+https://registry.terraform.io/providers/nutanix/nutanix/latest/docs:
+  title: 'Terraform Registry: Nutanix Official Provider'
+  description: "\U0001F31F - Canonical Terraform and OpenTofu docs covering v4/v3
+    resources for AHV VMs, subnets, VPCs, Flow security policies, storage containers,
+    Prism categories, and NDB automation."
+  year: '2026'
+  stars: 5
+  ai_summary: Canonical Terraform and OpenTofu docs covering v4/v3 resources for AHV
+    VMs, subnets, VPCs, Flow security policies, storage containers, Prism categories,
+    and NDB automation.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-27T19:44:39.004130+01:00'
+  last_ai_eval: null
+  company: Nutanix
+  geo_region: americas
+  hierarchy:
+  - The Container Stack
+  - Nutanix Cloud Platform, AHV & NKP
+  - VMware vSphere 8 EOGS Alternatives
+  tags:
+  - '[DE FACTO STANDARD]'
+  - '[HYPERVISOR]'
+  - '[IAC]'
+  - '[NUTANIX]'
+  - '[TERRAFORM]'
+  v1_locations:
+  - docs/nutanix.md
+  v2_locations:
+  - nutanix.md
+  youtube_mosaic: {}
+https://github.com/nutanix/terraform-provider-nutanix:
+  title: 'GitHub: nutanix/terraform-provider-nutanix'
+  description: "\U0001F31F - Official source repository for the Nutanix Terraform
+    provider supporting declarative Nutanix Cloud Platform v4 APIs and drift-free
+    infrastructure delivery."
+  year: '2026'
+  stars: 5
+  ai_summary: Official source repository for the Nutanix Terraform provider supporting
+    declarative Nutanix Cloud Platform v4 APIs and drift-free infrastructure delivery.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-27T19:44:39.004130+01:00'
+  last_ai_eval: null
+  company: Nutanix
+  geo_region: americas
+  hierarchy:
+  - The Container Stack
+  - Nutanix Cloud Platform, AHV & NKP
+  - VMware vSphere 8 EOGS Alternatives
+  tags:
+  - '[DE FACTO STANDARD]'
+  - '[HYPERVISOR]'
+  - '[IAC]'
+  - '[NUTANIX]'
+  - '[TERRAFORM]'
+  v1_locations:
+  - docs/nutanix.md
+  v2_locations:
+  - nutanix.md
+  youtube_mosaic: {}
+https://github.com/nutanix/nutanix.ansible:
+  title: 'GitHub: nutanix/nutanix.ansible'
+  description: "\U0001F31F - Official nutanix.ncp Ansible collection delivering idempotent
+    playbooks for Prism Central, AHV VMs, images, Flow networking, security policies,
+    and Day-2 HCI operations."
+  year: '2026'
+  stars: 5
+  ai_summary: Official nutanix.ncp Ansible collection delivering idempotent playbooks
+    for Prism Central, AHV VMs, images, Flow networking, security policies, and Day-2
+    HCI operations.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-27T19:44:39.004130+01:00'
+  last_ai_eval: null
+  company: Nutanix
+  geo_region: americas
+  hierarchy:
+  - The Container Stack
+  - Nutanix Cloud Platform, AHV & NKP
+  - VMware vSphere 8 EOGS Alternatives
+  tags:
+  - '[ANSIBLE]'
+  - '[DE FACTO STANDARD]'
+  - '[HYPERVISOR]'
+  - '[IAC]'
+  - '[NUTANIX]'
+  v1_locations:
+  - docs/nutanix.md
+  v2_locations:
+  - nutanix.md
+  youtube_mosaic: {}
+https://github.com/nutanix-cloud-native/packer-plugin-nutanix:
+  title: 'GitHub: nutanix-cloud-native/packer-plugin-nutanix'
+  description: "\U0001F31F - Official HashiCorp Packer builder plugin for automating
+    hardened, golden Linux and Windows VM image pipelines directly on Nutanix AHV
+    clusters."
+  year: '2026'
+  stars: 5
+  ai_summary: Official HashiCorp Packer builder plugin for automating hardened, golden
+    Linux and Windows VM image pipelines directly on Nutanix AHV clusters.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-27T19:44:39.004130+01:00'
+  last_ai_eval: null
+  company: Nutanix
+  geo_region: americas
+  hierarchy:
+  - The Container Stack
+  - Nutanix Cloud Platform, AHV & NKP
+  - VMware vSphere 8 EOGS Alternatives
+  tags:
+  - '[DE FACTO STANDARD]'
+  - '[HYPERVISOR]'
+  - '[IAC]'
+  - '[NUTANIX]'
+  v1_locations:
+  - docs/nutanix.md
+  v2_locations:
+  - nutanix.md
+  youtube_mosaic: {}
+https://www.nutanix.dev/:
+  title: Nutanix Developer Portal (v4 APIs and SDKs)
+  description: "\U0001F31F - Official Nutanix engineering portal featuring v4 REST
+    API references, Python/Go SDK guides, Terraform/Ansible labs, and automation tutorials."
+  year: '2026'
+  stars: 5
+  ai_summary: Official Nutanix engineering portal featuring v4 REST API references,
+    Python/Go SDK guides, Terraform/Ansible labs, and automation tutorials.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-27T19:44:39.004130+01:00'
+  last_ai_eval: null
+  company: Nutanix
+  geo_region: americas
+  hierarchy:
+  - The Container Stack
+  - Nutanix Cloud Platform, AHV & NKP
+  - VMware vSphere 8 EOGS Alternatives
+  tags:
+  - '[OFFICIAL-DOCS]'
+  - '[GUIDE]'
+  - '[NUTANIX]'
+  - '[IAC]'
+  v1_locations:
+  - docs/nutanix.md
+  v2_locations:
+  - nutanix.md
+  youtube_mosaic: {}
+https://github.com/nutanix/ntnx-api-mcp-server:
+  title: 'GitHub: nutanix/ntnx-api-mcp-server (Prism Central v4 MCP Server)'
+  description: "\U0001F31F - Open-source Apache 2.0 Model Context Protocol (MCP) server
+    exposing 1,000+ Nutanix Prism Central v4 API operations to AI agents with live
+    schema resolution, read-only default, audit logging, and air-gap support."
+  year: '2026'
+  stars: 5
+  ai_summary: Open-source Apache 2.0 Model Context Protocol (MCP) server exposing
+    1,000+ Nutanix Prism Central v4 API operations to AI agents with live schema resolution,
+    read-only default, audit logging, and air-gap support.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-27T19:44:39.004130+01:00'
+  last_ai_eval: null
+  company: Nutanix
+  geo_region: americas
+  hierarchy:
+  - The Container Stack
+  - Nutanix Cloud Platform, AHV & NKP
+  - VMware vSphere 8 EOGS Alternatives
+  tags:
+  - '[AI]'
+  - '[DE FACTO STANDARD]'
+  - '[HYPERVISOR]'
+  - '[MCP]'
+  - '[NUTANIX]'
+  v1_locations:
+  - docs/nutanix.md
+  v2_locations:
+  - nutanix.md
+  youtube_mosaic: {}
+https://www.nutanix.com/products/database-service:
+  title: Nutanix Database Service (NDB)
+  description: "\U0001F31F - Hybrid DBaaS control plane automating provisioning, patching,
+    copy-data clones, and snapshots for PostgreSQL, SQL Server, Oracle, MySQL, and
+    MongoDB on AHV and NC2."
+  year: '2026'
+  stars: 5
+  ai_summary: Hybrid DBaaS control plane automating provisioning, patching, copy-data
+    clones, and snapshots for PostgreSQL, SQL Server, Oracle, MySQL, and MongoDB on
+    AHV and NC2.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-27T19:44:39.004130+01:00'
+  last_ai_eval: null
+  company: Nutanix
+  geo_region: americas
+  hierarchy:
+  - The Container Stack
+  - Nutanix Cloud Platform, AHV & NKP
+  - VMware vSphere 8 EOGS Alternatives
+  tags:
+  - '[DATABASES]'
+  - '[DE FACTO STANDARD]'
+  - '[HYPERVISOR]'
+  - '[NUTANIX]'
+  v1_locations:
+  - docs/nutanix.md
+  v2_locations:
+  - nutanix.md
+  youtube_mosaic: {}
+https://www.nutanix.com/enterprise-ai:
+  title: Nutanix Enterprise AI (NAI)
+  description: "\U0001F31F - Private, sovereign GenAI inference platform deploying
+    open-weight LLMs securely across Kubernetes (NKP, EKS, AKS, GKE) and GPU-accelerated
+    AHV clusters with OpenAI-compatible endpoints and RBAC governance."
+  year: '2026'
+  stars: 5
+  ai_summary: Private, sovereign GenAI inference platform deploying open-weight LLMs
+    securely across Kubernetes (NKP, EKS, AKS, GKE) and GPU-accelerated AHV clusters
+    with OpenAI-compatible endpoints and RBAC governance.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-27T19:44:39.004130+01:00'
+  last_ai_eval: null
+  company: Nutanix
+  geo_region: americas
+  hierarchy:
+  - The Container Stack
+  - Nutanix Cloud Platform, AHV & NKP
+  - VMware vSphere 8 EOGS Alternatives
+  tags:
+  - '[AI]'
+  - '[DE FACTO STANDARD]'
+  - '[GPU]'
+  - '[HYPERVISOR]'
+  - '[LLM]'
+  - '[NUTANIX]'
+  v1_locations:
+  - docs/nutanix.md
+  v2_locations:
+  - nutanix.md
+  youtube_mosaic: {}
+https://www.nutanixbible.com:
+  title: The Nutanix Bible (Deep Architectural Internals)
+  description: "\U0001F31F - Canonical technical reference detailing AHV internals,
+    AOS write/read paths, Curator/Stargate/Medusa services, RF2/RF3 resiliency, Flow
+    networking, Prism Central, and hybrid cloud NC2 designs."
+  ai_summary: Canonical technical reference detailing AHV internals, AOS write/read
+    paths, Curator/Stargate/Medusa services, RF2/RF3 resiliency, Flow networking,
+    Prism Central, and hybrid cloud NC2 designs.
   year: '2026'
   stars: 3
   status: online
@@ -802290,14 +803236,69 @@ https://nubenetes.com/aws-monitoring:
   resource_type: Reference
   complexity: Intermediate
   hierarchy:
-  - Architectural Foundations
-  - Prometheus
-  - Managed Prometheus in AWS
+  - The Container Stack
+  - Nutanix Cloud Platform, AHV & NKP
+  - vSphere 8.0 EOGS October 2027 and Nutanix Architecture Overview
   v1_locations:
-  - docs/prometheus.md
+  - docs/nutanix.md
   v2_locations:
-  - prometheus.md
+  - nutanix.md
   addition_method: manual
-  discovered_at: '2026-12-27T15:49:05.470549+01:00'
+  discovered_at: '2026-12-27T19:45:47.931460+01:00'
   tags:
   - '[EMERGING]'
+  - '[HYPERVISOR]'
+https://portal.nutanix.com:
+  title: Nutanix Support and Documentation Portal
+  description: "\U0001F31F - Official Broadcom-independent Nutanix documentation hub
+    containing compatibility matrices, AOS/AHV release notes, security advisories,
+    upgrade paths, and validated hardware reference architectures."
+  ai_summary: Official Broadcom-independent Nutanix documentation hub containing compatibility
+    matrices, AOS/AHV release notes, security advisories, upgrade paths, and validated
+    hardware reference architectures.
+  year: '2026'
+  stars: 3
+  status: online
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  hierarchy:
+  - The Container Stack
+  - Nutanix Cloud Platform, AHV & NKP
+  - vSphere 8.0 EOGS October 2027 and Nutanix Architecture Overview
+  v1_locations:
+  - docs/nutanix.md
+  v2_locations:
+  - nutanix.md
+  addition_method: manual
+  discovered_at: '2026-12-27T19:45:47.931510+01:00'
+  tags:
+  - '[EMERGING]'
+  - '[HYPERVISOR]'
+https://www.nutanix.dev:
+  title: Nutanix Developer Portal (v4 APIs and SDKs)
+  description: "\U0001F31F - Official engineering portal featuring Nutanix v4 REST
+    API references, Python/Go SDK guides, Terraform/Ansible labs, and automation tutorials
+    updated continuously."
+  ai_summary: Official engineering portal featuring Nutanix v4 REST API references,
+    Python/Go SDK guides, Terraform/Ansible labs, and automation tutorials updated
+    continuously.
+  year: '2026'
+  stars: 3
+  status: online
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  hierarchy:
+  - The Container Stack
+  - Nutanix Cloud Platform, AHV & NKP
+  - Infrastructure as Code Prism MCP Server NDB and Enterprise AI
+  v1_locations:
+  - docs/nutanix.md
+  v2_locations:
+  - nutanix.md
+  addition_method: manual
+  discovered_at: '2026-12-27T19:45:47.931795+01:00'
+  tags:
+  - '[EMERGING]'
+  - '[HYPERVISOR]'

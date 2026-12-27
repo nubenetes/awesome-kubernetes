@@ -75,7 +75,7 @@ NUBENETES_CATEGORIES = [
     'neoclouds', 'neoclouds-apac', 'neoclouds-architecture-stack', 'neoclouds-europe',
     'neoclouds-iac-finops-sla', 'neoclouds-latam-africa', 'neoclouds-mena',
     'neoclouds-north-america', 'networking', 
-    'newsfeeds', 'newsql', 'noops', 'nosql', 'oauth', 'ocp3', 'ocp4', 'ocp5', 'openshift-pipelines', 
+    'newsfeeds', 'newsql', 'noops', 'nosql', 'nutanix', 'oauth', 'ocp3', 'ocp4', 'ocp5', 'openshift-pipelines', 
     'openshift', 'oraclecloud', 'other-awesome-lists', 'performance-testing-with-jenkins-and-jmeter', 
     'postman', 'private-cloud-solutions', 'project-management-methodology', 
     'project-management-tools', 'prometheus', 'public-cloud-solutions', 'pulumi', 'python', 

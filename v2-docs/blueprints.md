@@ -4,15 +4,15 @@ okf_version: "0.3"
 name: "Nubenetes Visual Architecture Blueprints Gallery"
 trust: verified
 freshness: active
-description: "Interactive visual catalog of all 102 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints across 49 Category Hubs."
+description: "Interactive visual catalog of all 103 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints across 50 Category Hubs."
 search:
   boost: 3
 ---
 
 # Visual Architecture Blueprints Gallery
 
-!!! info "102 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks and 49 Category Hubs"
-    Browse and filter all **102 Nubenetes vector SVG blueprints** by **Cloud**, **Engineering Role**, **Category Hub**, or **Track** — switch between the visual **Grid** and **Compact** index, or click any diagram to zoom, pan, and step through filtered blueprints with `← / →`. Every card links straight to its full **Category Deep Dive** and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
+!!! info "103 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks and 50 Category Hubs"
+    Browse and filter all **103 Nubenetes vector SVG blueprints** by **Cloud**, **Engineering Role**, **Category Hub**, or **Track** — switch between the visual **Grid** and **Compact** index, or click any diagram to zoom, pan, and step through filtered blueprints with `← / →`. Every card links straight to its full **Category Deep Dive** and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
 
 <div class="nb-bp-gallery" markdown="0">
 <div class="nb-bp-gallery-controls">
@@ -28,7 +28,7 @@ search:
 <select id="nb-bp-track" class="v2-sort-select">
 <option value="all" selected>All 7 Tracks</option>
 <option value="1">1. Foundations, Kubernetes and Multi-Cloud Security (21)</option>
-<option value="2">2. Kubernetes Virtualization, Multi-Cluster, Storage and Resilience (13)</option>
+<option value="2">2. Kubernetes Virtualization, Multi-Cluster, Storage and Resilience (14)</option>
 <option value="3">3. AI Engineering, Agentic Architectures and RAG (16)</option>
 <option value="4">4. Infrastructure as Code, GitOps and Platform Engineering (17)</option>
 <option value="5">5. Observability and AIOps (11)</option>
@@ -39,7 +39,7 @@ search:
 <div class="v2-sort-group">
 <label for="nb-bp-category" class="v2-sort-label">Category</label>
 <select id="nb-bp-category" class="v2-sort-select">
-<option value="all" selected>All 49 Category Hubs</option>
+<option value="all" selected>All 50 Category Hubs</option>
 <option value="ai-agents-mcp">AI Agents &amp; MCP (6)</option>
 <option value="monitoring">Monitoring (6)</option>
 <option value="azure">Azure (5)</option>
@@ -85,6 +85,7 @@ search:
 <option value="jenkins">Jenkins (1)</option>
 <option value="kubernetes-backup-migrations">Kubernetes Backup &amp; Migrations (1)</option>
 <option value="managed-kubernetes-in-public-cloud">Managed Kubernetes (Public Cloud) (1)</option>
+<option value="nutanix">Nutanix Cloud Platform, AHV &amp; NKP (1)</option>
 <option value="openshift">OpenShift (1)</option>
 <option value="serverless">Serverless (1)</option>
 <option value="snowflake">Snowflake AI Data Cloud (1)</option>
@@ -98,22 +99,22 @@ search:
 </div>
 <div class="nb-bp-pill-toolbar" role="toolbar" focusgroup="toolbar wrap" aria-label="Filter blueprints by Cloud, Role, or Format">
 <div class="nb-bp-facet-group" role="group" aria-label="All and Cloud Ecosystems">
-<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">102</span></button>
+<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">103</span></button>
 <span class="nb-bp-facet-label" aria-hidden="true">Cloud:</span>
 <button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; CNCF" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; CNCF</span><span class="v2-pill-count">65</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Azure" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Azure</span><span class="v2-pill-count">43</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="AWS" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">AWS</span><span class="v2-pill-count">29</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="EU Sovereign &amp; On-Prem" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">EU Sovereign &amp; On-Prem</span><span class="v2-pill-count">22</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="EU Sovereign &amp; On-Prem" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">EU Sovereign &amp; On-Prem</span><span class="v2-pill-count">23</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="GCP" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">GCP</span><span class="v2-pill-count">17</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Multi-Cloud &amp; Agnostic" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Multi-Cloud &amp; Agnostic</span><span class="v2-pill-count">6</span></button>
 </div>
 <div class="nb-bp-facet-group" role="group" aria-label="Engineering Roles">
 <span class="nb-bp-facet-label" aria-hidden="true">Role:</span>
 <button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; SRE" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; SRE</span><span class="v2-pill-count">70</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Platform &amp; IaC" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Platform &amp; IaC</span><span class="v2-pill-count">58</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Platform &amp; IaC" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Platform &amp; IaC</span><span class="v2-pill-count">59</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">57</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">48</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="FinOps &amp; Strategy" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">FinOps &amp; Strategy</span><span class="v2-pill-count">35</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="FinOps &amp; Strategy" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">FinOps &amp; Strategy</span><span class="v2-pill-count">36</span></button>
 </div>
 <div class="nb-bp-facet-group" role="group" aria-label="Highlights and Companion Assets">
 <span class="nb-bp-facet-label" aria-hidden="true">Highlights:</span>
@@ -124,7 +125,7 @@ search:
 </div>
 </div>
 <div class="v2-filter-stats">
-<span class="v2-stats-summary" role="status" aria-live="polite">Showing <strong id="nb-bp-visible">102</strong> of <strong>102</strong> blueprints</span>
+<span class="v2-stats-summary" role="status" aria-live="polite">Showing <strong id="nb-bp-visible">103</strong> of <strong>103</strong> blueprints</span>
 <button type="button" id="nb-bp-reset" class="v2-reset-btn" hidden>Reset filters</button>
 </div>
 </div>
@@ -610,7 +611,7 @@ search:
 </div>
 </section>
 <section class="nb-bp-track-section" data-track-section="2">
-<h2>Track 2: Kubernetes Virtualization, Multi-Cluster, Storage and Resilience <span class="nb-bp-track-count">13</span></h2>
+<h2>Track 2: Kubernetes Virtualization, Multi-Cluster, Storage and Resilience <span class="nb-bp-track-count">14</span></h2>
 <div class="nb-bp-grid">
 <article class="nb-bp-card" data-track="2" data-cat="kubernetes-on-premise" data-tags="EU Sovereign &amp; On-Prem|Kubernetes &amp; CNCF|Kubernetes &amp; SRE|AI &amp; MLOps|Multi-Diagram" data-svgs="/images/nubenetes_kubevirt_architecture.svg|/images/nubenetes_kubeswift_architecture.svg" data-bp-title="VM Orchestration on Kubernetes: KubeVirt (CNCF Graduated) and KubeSwift (Cloud Hypervisor MicroVMs)" data-deep-url="/kubernetes-on-premise/#architectural-blueprint-vm-orchestration-on-kubernetes-kubevirt-cncf-graduated-and-kubeswift-cloud-hypervisor" data-home-url="/#vm-orchestration-on-kubernetes-kubevirt-cncf-graduated-and-kubeswift-cloud-hypervisor-microvms" data-search="VM Orchestration on Kubernetes: KubeVirt (CNCF Graduated) and KubeSwift (Cloud Hypervisor MicroVMs) KubeVirt (CNCF Graduated Preferred) · KubeSwift (Cloud Hypervisor v0.34) · MicroVM Pods · Zero-NIC vsock · Tenant CSI KubeVirt (CNCF Graduated) is the preferred production enterprise standard for running Linux and Windows VMs alongside container Pods via libvirt + QEMU/KVM, CDI, Multus/OVN-K, DRA GPUs, live migration, and CAPK. KubeSwift (v0.21 → v0.34, pre-1.0) brings... Kubernetes Virtualization, Multi-Cluster, Storage and Resilience Kubernetes On Premise kubernetes-on-premise EU Sovereign &amp; On-Prem Kubernetes &amp; CNCF Kubernetes &amp; SRE AI &amp; MLOps Multi-Diagram">
 <a class="nb-bp-card__visual" href="/images/nubenetes_kubevirt_architecture.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: VM Orchestration on Kubernetes: KubeVirt (CNCF Graduated) and KubeSwift (Cloud Hypervisor MicroVMs)"><img class="nb-bp-card__img" src="/images/nubenetes_kubevirt_architecture.svg" alt="VM Orchestration on Kubernetes: KubeVirt (CNCF Graduated) and KubeSwift (Cloud Hypervisor MicroVMs)" loading="lazy" decoding="async" /></a>
@@ -695,6 +696,27 @@ search:
 <a class="nb-bp-card__action" href="/vmware-exit-virtualization/#architectural-blueprint-vmware-vsphere-8-eogs-october-11-2027-and-enterprise-virtualization-migration">📖 Deep Dive</a>
 <a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_vmware_vsphere8_eogs_openshift_virtualization.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
 <a class="nb-bp-card__action nb-bp-card__action--home" href="/#vmware-vsphere-8-eogs-oct-11-2027-and-enterprise-virtualization-migration-openshift-virtualization-vs-vcf-and-phased-mtv-factory" title="View in Homepage Track 2">🏠 Track 2</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" data-track="2" data-cat="nutanix" data-tags="EU Sovereign &amp; On-Prem|Platform &amp; IaC|FinOps &amp; Strategy" data-svgs="/images/nubenetes_vsphere8_eogs_vcf9_nutanix_ahv_proxmox_dhi.svg" data-bp-title="vSphere 8.0 End of Support (Oct 2027) Next-Gen DHI Platform Comparison: VMware VCF 9.x vs. Nutanix AHV vs. Proxmox VE" data-deep-url="/nutanix/#architectural-blueprint-vsphere-80-end-of-support-october-2027-vmware-vcf-9x-vs-nutanix-ahv-vs-proxmox-ve-and-nutanix-cloud-platform" data-home-url="/#vsphere-80-end-of-support-oct-2027-next-gen-dhi-platform-comparison-vmware-vcf-9x-vs-nutanix-ahv-vs-proxmox-ve" data-search="vSphere 8.0 End of Support (Oct 2027) Next-Gen DHI Platform Comparison: VMware VCF 9.x vs. Nutanix AHV vs. Proxmox VE vSphere 8.0 EOGS: Oct 2027 · Gartner DHI · VCF 9.x vs. Nutanix AHV vs. Proxmox VE · Storage / SDN / Skills Ahead of VMware vSphere 8.0 End of General Support (October 11, 2027), compare the top three DHI paths head-to-head: VMware Cloud Foundation (VCF 9.x) (Gartner DHI Leader · ESXi 9 + vSAN ESA + NSX + NVMe Tiering), Nutanix Cloud Platform (AHV + AOS + Prism... Kubernetes Virtualization, Multi-Cluster, Storage and Resilience Nutanix Cloud Platform, AHV &amp; NKP nutanix EU Sovereign &amp; On-Prem Platform &amp; IaC FinOps &amp; Strategy">
+<a class="nb-bp-card__visual" href="/images/nubenetes_vsphere8_eogs_vcf9_nutanix_ahv_proxmox_dhi.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: vSphere 8.0 End of Support (Oct 2027) Next-Gen DHI Platform Comparison: VMware VCF 9.x vs. Nutanix AHV vs. Proxmox VE"><img class="nb-bp-card__img" src="/images/nubenetes_vsphere8_eogs_vcf9_nutanix_ahv_proxmox_dhi.svg" alt="vSphere 8.0 End of Support (Oct 2027) Next-Gen DHI Platform Comparison: VMware VCF 9.x vs. Nutanix AHV vs. Proxmox VE" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<button type="button" class="nb-bp-card__cat-chip" data-bp-cat-jump="nutanix" title="Filter blueprints in Nutanix Cloud Platform, AHV &amp; NKP">📂 Nutanix Cloud Platform, AHV &amp; NKP</button>
+<span class="nb-bp-card__badge">vSphere 8.0 EOGS: Oct 2027 · Gartner DHI · VCF 9.x vs. Nutanix AHV vs. Proxmox VE · Storage / SDN / Skills</span>
+</div>
+<h3 class="nb-bp-card__title">vSphere 8.0 End of Support (Oct 2027) Next-Gen DHI Platform Comparison: VMware VCF 9.x vs. Nutanix AHV vs. Proxmox VE</h3>
+<p class="nb-bp-card__summary">Ahead of VMware vSphere 8.0 End of General Support (October 11, 2027), compare the top three DHI paths head-to-head: VMware Cloud Foundation (VCF 9.x) (Gartner DHI Leader · ESXi 9 + vSAN ESA + NSX + NVMe Tiering), Nutanix Cloud Platform (AHV + AOS + Prism...</p>
+<div class="nb-bp-card__tags">
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="EU Sovereign &amp; On-Prem" title="Toggle filter: EU Sovereign &amp; On-Prem">EU Sovereign &amp; On-Prem</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Platform &amp; IaC" title="Toggle filter: Platform &amp; IaC">Platform &amp; IaC</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="FinOps &amp; Strategy" title="Toggle filter: FinOps &amp; Strategy">FinOps &amp; Strategy</button>
+</div>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/nutanix/#architectural-blueprint-vsphere-80-end-of-support-october-2027-vmware-vcf-9x-vs-nutanix-ahv-vs-proxmox-ve-and-nutanix-cloud-platform">📖 Deep Dive</a>
+<a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_vsphere8_eogs_vcf9_nutanix_ahv_proxmox_dhi.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+<a class="nb-bp-card__action nb-bp-card__action--home" href="/#vsphere-80-end-of-support-oct-2027-next-gen-dhi-platform-comparison-vmware-vcf-9x-vs-nutanix-ahv-vs-proxmox-ve" title="View in Homepage Track 2">🏠 Track 2</a>
 </div>
 </div>
 </article>
