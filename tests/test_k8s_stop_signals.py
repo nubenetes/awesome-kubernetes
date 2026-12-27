@@ -159,14 +159,10 @@ class TestK8sStopSignals(unittest.TestCase):
         self.assertIn(".devops-stack-image--k8s-stop-signals", css_txt)
         self.assertIn("aspect-ratio: 1320 / 960;", css_txt)
 
-        with open(os.path.join(REPO_ROOT, "v2-docs/index.md"), "r", encoding="utf-8") as f:
-            index_txt = f.read()
-        self.assertIn("### Kubernetes 1.38 (KEP-4960): Container Stop Signals", index_txt)
-        kep_idx_section = index_txt.split("### Kubernetes 1.38 (KEP-4960): Container Stop Signals", 1)[1].split(
-            "\n### ", 1
-        )[0]
-        self.assertIn('<details class="devops-stack-details"', kep_idx_section)
-        self.assertIn("images/nubenetes_k8s_stop_signals_kep4960.svg", kep_idx_section)
+        with open(os.path.join(REPO_ROOT, "v2-docs/blueprints.md"), "r", encoding="utf-8") as f:
+            bp_txt = f.read()
+        self.assertIn('id="kubernetes-138-kep-4960-container-stop-signals"', bp_txt)
+        self.assertIn("images/nubenetes_k8s_stop_signals_kep4960.svg", bp_txt)
 
         with open(os.path.join(REPO_ROOT, "v2-docs/kubernetes-releases.md"), "r", encoding="utf-8") as f:
             rel_txt = f.read()
@@ -177,7 +173,7 @@ class TestK8sStopSignals(unittest.TestCase):
         self.assertNotIn("<details", kep_rel_section)
         self.assertIn("images/nubenetes_k8s_stop_signals_kep4960.svg", kep_rel_section)
 
-        for txt in (index_txt, rel_txt):
+        for txt in (bp_txt, rel_txt):
             for h in re.findall(r"^#{1,6}\s+(.+)$", txt, re.MULTILINE):
                 if (
                     "KEP-4960" in h

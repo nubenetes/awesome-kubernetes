@@ -22,6 +22,35 @@ except Exception:
 _BLUEPRINTS_START = "## Foundations, Kubernetes and Multi-Cloud Security"
 _BLUEPRINTS_END = "## The Cloud Native Universe We Track"
 
+# Curated foundational folded blueprint anchors shown inline on v2-docs/index.md
+# alongside all open flagship panoramas (keeps homepage fast & TOC clean while
+# /blueprints/, /api/blueprints.json, llms.txt, and Category Hubs retain 100%).
+HOMEPAGE_FEATURED_FOLDED_ANCHORS: frozenset[str] = frozenset({
+    # Track 1 (1 open + 3 folded = 4 of 21)
+    "foundations-blueprint-breaking-down-kubernetes-v138-stable-the-12-core-primitives-and-modern-upgrades",
+    "kubernetes-autoscaling-blueprint-hpa-vs-vpa-vs-cluster-autoscaler",
+    "kubernetes-security-in-9-layers-defense-in-depth-architecture",
+    # Track 2 (3 folded = 3 of 14)
+    "vmware-vsphere-8-eogs-oct-11-2027-and-enterprise-virtualization-migration-openshift-virtualization-vs-vcf-and-phased-mtv-factory",
+    "vsphere-80-end-of-support-oct-2027-next-gen-dhi-platform-comparison-vmware-vcf-9x-vs-nutanix-ahv-vs-proxmox-ve",
+    "kubernetes-multi-tenancy-and-hosted-control-planes-capsule-vs-vcluster-vs-kamaji-and-hypershift",
+    # Track 3 (1 open + 3 folded = 4 of 16)
+    "production-agentic-ai-system-design-the-9-layer-blueprint",
+    "ai-inference-serving-and-gpu-scheduling-on-kubernetes-vllm-kserve-dra-kueue-and-gateway-api",
+    "ai-gateways-compared-llm-gateway-vs-api-gateway-vs-ai-proxy",
+    # Track 4 (2 open + 2 folded = 4 of 19)
+    "iac-provisioning-control-planes-compared-terraform-and-opentofu-vs-crossplane-vs-kro-ack-and-aso",
+    "progressive-delivery-and-gitops-engines-argo-cd-and-argo-rollouts-vs-flux-and-flagger",
+    # Track 5 (2 folded = 2 of 11)
+    "observability-blueprint-7-pillars-grafana-1332-oss-and-ai-observability",
+    "opentelemetry-collector-architecture-and-telemetry-finops-agent-vs-gateway-ebpf-and-tail-sampling",
+    # Track 6 (2 folded = 2 of 14)
+    "system-design-blueprint-8-architecture-patterns-traced-through-one-order",
+    "cloud-data-platforms-and-open-lakehouse-ecosystem-for-devops-sre-kubernetes-and-ai-architects",
+    # Track 7 (2 open + 1 folded = 3 of 10)
+    "post-scrum-methodologies-and-role-evolution-for-ai-agent-teams",
+})
+
 _CROSS_REF_RE = re.compile(
     r"(?:Explore every layer across the Nubenetes V2 hubs|see how this substrate powers|"
     r"jump directly to the \[[^\]]+\]\([^)]+\)|Read the full lane comparison)[^.]*\.",
@@ -301,6 +330,7 @@ def extract_blueprints_catalog(index_md: str) -> List[Dict]:
             outside_details = re.sub(r"<details\b.*?</details>", "", block, flags=re.DOTALL)
             has_outside_img = bool(re.search(r"<img\b|!\[", outside_details))
             is_open = "devops-stack-showcase--open" in block or has_open_attr or has_outside_img
+            on_homepage = bool(is_open or anchor in HOMEPAGE_FEATURED_FOLDED_ANCHORS)
 
             cleaned_info_body = _CROSS_REF_RE.sub("", info_body_full)
             primary_text = f"{title} {badge} {info_hdr} {cleaned_info_body}"
@@ -310,10 +340,15 @@ def extract_blueprints_catalog(index_md: str) -> List[Dict]:
                 "id": f"bp-{len(catalog) + 1:02d}",
                 "title": title,
                 "anchor": anchor,
-                "home_url": f"https://nubenetes.com/#{anchor}",
+                "home_url": (
+                    f"https://nubenetes.com/#{anchor}"
+                    if on_homepage
+                    else f"https://nubenetes.com/blueprints/#{anchor}"
+                ),
                 "track_number": track_number,
                 "track_title": track_title,
                 "is_flagship_open": is_open,
+                "on_homepage": on_homepage,
                 "badge": badge,
                 "category_slug": cat_slug,
                 "category_title": cat_title,
@@ -331,6 +366,95 @@ def extract_blueprints_catalog(index_md: str) -> List[Dict]:
     if len(catalog) < 55:
         raise ValueError(f"Expected >= 55 architecture blueprints, found {len(catalog)}")
     return catalog
+
+
+def build_curated_homepage_markdown(full_index_md: str, catalog: List[Dict]) -> str:
+    """Return a slimmed homepage markdown keeping only open flagships + featured track anchors.
+
+    Also appends a ``/blueprints/?track=N`` bridge link at the bottom of each track and
+    rewrites off-homepage ``#anchor`` links inside Start Here / Learning Paths / Decision
+    Matrix directly to their V2 Category Hub deep-dive URLs so zero homepage anchors break.
+    """
+    if _BLUEPRINTS_START not in full_index_md:
+        return full_index_md
+    start_idx = full_index_md.index(_BLUEPRINTS_START)
+    end_idx = (
+        full_index_md.index(_BLUEPRINTS_END, start_idx)
+        if _BLUEPRINTS_END in full_index_md[start_idx:]
+        else len(full_index_md)
+    )
+    region = full_index_md[start_idx:end_idx]
+
+    on_home_anchors = {bp["anchor"] for bp in catalog if bp.get("on_homepage")}
+    off_home_map = {bp["anchor"]: bp["deep_dive_url"] for bp in catalog if not bp.get("on_homepage")}
+
+    track_matches = list(re.finditer(r"(?m)^## ([^\n]+)$", region))
+    out_parts: List[str] = []
+    if track_matches and track_matches[0].start() > 0:
+        out_parts.append(region[: track_matches[0].start()])
+
+    for t_i, t_m in enumerate(track_matches):
+        track_num = t_i + 1
+        track_title = html.unescape(t_m.group(1).strip())
+        t_header = region[t_m.start() : t_m.end()]
+        t_body_start = t_m.end()
+        t_body_end = track_matches[t_i + 1].start() if t_i + 1 < len(track_matches) else len(region)
+        t_body = region[t_body_start:t_body_end]
+
+        card_matches = list(re.finditer(r"(?m)^### ([^\n]+)$", t_body))
+        if not card_matches:
+            out_parts.append(t_header + t_body)
+            continue
+
+        intro = t_body[: card_matches[0].start()]
+        kept_blocks: List[str] = []
+        track_total = 0
+
+        for c_i, c_m in enumerate(card_matches):
+            raw_title = c_m.group(1).strip()
+            anchor = _slugify_heading(raw_title)
+            c_start = c_m.start()
+            c_end = card_matches[c_i + 1].start() if c_i + 1 < len(card_matches) else len(t_body)
+            block = t_body[c_start:c_end]
+            has_svg = bool(re.search(r"\(((?:/?images/)[^)]+\.svg)\)", block))
+            if has_svg:
+                track_total += 1
+            if not has_svg or anchor in on_home_anchors:
+                kept_blocks.append(block)
+
+        out_parts.append(t_header)
+        out_parts.append(intro)
+        for blk in kept_blocks:
+            out_parts.append(blk)
+        kept_cnt = len(kept_blocks)
+        if track_total > kept_cnt:
+            tt_esc = html.escape(track_title)
+            out_parts.append(
+                f'<p class="v2-mosaic-bridge">📐 Showing <strong>{kept_cnt} of {track_total}</strong> '
+                f'blueprints in <strong>{tt_esc}</strong> — '
+                f'<a href="/blueprints/?track={track_num}"><strong>Explore all {track_total} Track {track_num} '
+                f'Blueprints in the Interactive Gallery &rarr;</strong></a></p>\n\n'
+            )
+
+    curated_md = full_index_md[:start_idx] + "".join(out_parts) + full_index_md[end_idx:]
+
+    # Rewrite any off-homepage #anchor links (Start Here / Paths / Quick Decision Matrix)
+    # straight to their canonical V2 Category Hub deep-dive URLs.
+    if off_home_map:
+        curated_md = re.sub(
+            r"\]\(#([^)\s]+)\)",
+            lambda m: f"]({off_home_map[m.group(1)]})" if m.group(1) in off_home_map else m.group(0),
+            curated_md,
+        )
+        curated_md = re.sub(
+            r'href="#([^"\s]+)"',
+            lambda m: f'href="{html.escape(off_home_map[m.group(1)], quote=True)}"'
+            if m.group(1) in off_home_map
+            else m.group(0),
+            curated_md,
+        )
+
+    return curated_md
 
 
 def render_blueprints_gallery_md(catalog: List[Dict]) -> str:
@@ -365,6 +489,7 @@ def render_blueprints_gallery_md(catalog: List[Dict]) -> str:
     ]
     asset_defs = [
         ("Flagship Open", "⭐ Open Flagships", lambda it: bool(it.get("is_flagship_open"))),
+        ("Homepage Showcase", "🏠 Homepage", lambda it: bool(it.get("on_homepage"))),
         ("Multi-Diagram", "🖼️ Multi-SVG", lambda it: int(it.get("svg_count", 1)) > 1),
         ("Has Companion Video", "📺 Video Series", lambda it: bool(it.get("video_urls"))),
         ("Has GitHub Repo", "🐙 GitHub Repo", lambda it: bool(it.get("repo_urls"))),
@@ -491,6 +616,8 @@ def render_blueprints_gallery_md(catalog: List[Dict]) -> str:
             card_tags = list(item["clouds"]) + list(item["roles"])
             if item.get("is_flagship_open"):
                 card_tags.append("Flagship Open")
+            if item.get("on_homepage"):
+                card_tags.append("Homepage Showcase")
             if int(item.get("svg_count", 1)) > 1:
                 card_tags.append("Multi-Diagram")
             if item.get("video_urls"):
@@ -514,15 +641,17 @@ def render_blueprints_gallery_md(catalog: List[Dict]) -> str:
             ctitle_esc = html.escape(ctitle)
             ctitle_attr = html.escape(ctitle, quote=True)
             anchor_esc = html.escape(item["anchor"], quote=True)
+            track_anchor_esc = html.escape(_slugify_heading(tracks[tnum]["title"]), quote=True)
+            home_href = f"/#{anchor_esc}" if item.get("on_homepage") else f"/#{track_anchor_esc}"
 
             lines.append(
-                f'<article class="nb-bp-card" data-track="{tnum}" '
+                f'<article class="nb-bp-card" id="{anchor_esc}" data-track="{tnum}" '
                 f'data-cat="{cslug_esc}" '
                 f'data-tags="{html.escape(tags_joined, quote=True)}" '
                 f'data-svgs="{html.escape(svgs_joined, quote=True)}" '
                 f'data-bp-title="{title_attr}" '
                 f'data-deep-url="{deep_esc}" '
-                f'data-home-url="/#{anchor_esc}" '
+                f'data-home-url="{home_href}" '
                 f'data-search="{html.escape(search_blob, quote=True)}">'
             )
             lines.append(
@@ -558,10 +687,11 @@ def render_blueprints_gallery_md(catalog: List[Dict]) -> str:
                 f'<a class="nb-bp-card__action nb-bp-card__action--svg" href="{svg_esc}" target="_blank" rel="noopener noreferrer">'
                 f'🔍 SVG{" (" + str(item["svg_count"]) + ")" if item["svg_count"] > 1 else ""} ↗</a>'
             )
-            lines.append(
-                f'<a class="nb-bp-card__action nb-bp-card__action--home" href="/#{anchor_esc}" '
-                f'title="View in Homepage Track {tnum}">🏠 Track {tnum}</a>'
-            )
+            if item.get("on_homepage"):
+                lines.append(
+                    f'<a class="nb-bp-card__action nb-bp-card__action--home" href="/#{anchor_esc}" '
+                    f'title="View in Homepage Track {tnum}">🏠 Track {tnum}</a>'
+                )
             if item["repo_urls"]:
                 repo_esc = html.escape(item["repo_urls"][0], quote=True)
                 lines.append(

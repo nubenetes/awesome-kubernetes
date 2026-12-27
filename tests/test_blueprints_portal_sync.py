@@ -93,20 +93,24 @@ class TestBlueprintsPortalSync(unittest.TestCase):
         self.assertIn(f"any of the `{total}` individual blueprints", self.index_md)
 
         m_open = re.search(
-            r"\*\*(\d+)\s+flagship panoramas open by default\*\*,\s+\*\*(\d+)\s+deep-dive diagrams folded on demand\*\*",
+            r"showcasing\s+\*\*(\d+)\s+homepage highlights\*\*\s+\(\*\*(\d+)\s+flagship panoramas open by default\*\*,\s+\*\*(\d+)\s+foundational track anchors folded on demand\*\*\)",
             self.index_md,
         )
-        self.assertIsNotNone(m_open, "Start Here open/folded summary count line is missing")
-        guide_open = int(m_open.group(1))
-        guide_folded = int(m_open.group(2))
-        self.assertEqual(guide_open + guide_folded, total)
+        self.assertIsNotNone(m_open, "Start Here homepage showcase / open / folded summary count line is missing")
+        guide_home_total = int(m_open.group(1))
+        guide_open = int(m_open.group(2))
+        guide_folded = int(m_open.group(3))
+        self.assertEqual(guide_open + guide_folded, guide_home_total)
+        self.assertGreaterEqual(guide_home_total, 18)
+        self.assertLessEqual(guide_home_total, 30)
+        self.assertLess(guide_home_total, total)
 
-        # Count actual H3 cards and open vs folded cards inside the tracks band.
+        # Count actual H3 cards and open vs folded cards inside the slimmed homepage tracks band.
         tracks_band = self.index_md.split("## Foundations, Kubernetes and Multi-Cloud Security", 1)[1].split(
             "## The Cloud Native Universe We Track", 1
         )[0]
         h3_blocks = re.split(r"^###\s+", tracks_band, flags=re.MULTILINE)[1:]
-        self.assertEqual(len(h3_blocks), total)
+        self.assertEqual(len(h3_blocks), guide_home_total)
 
         actual_open = 0
         for block in h3_blocks:
@@ -116,7 +120,25 @@ class TestBlueprintsPortalSync(unittest.TestCase):
                 actual_open += 1
 
         self.assertEqual(actual_open, guide_open)
-        self.assertEqual(total - actual_open, guide_folded)
+        self.assertEqual(guide_home_total - actual_open, guide_folded)
+        self.assertEqual(sum(1 for bp in blueprints if bp.get("on_homepage")), guide_home_total)
+        self.assertTrue(all(bp.get("on_homepage") for bp in blueprints if bp["is_flagship_open"]))
+
+        # Verify applied stack-specific blueprints stay in /blueprints/ and out of homepage H3 cards.
+        for applied_sub in (
+            "Self-Service Azure Platform Engineering Lab",
+            "Azure DevOps Dual-Pipeline CI and CD",
+        ):
+            bp_match = [bp for bp in blueprints if applied_sub.lower() in bp["title"].lower()]
+            self.assertEqual(len(bp_match), 1)
+            self.assertFalse(bp_match[0]["on_homepage"])
+            self.assertIn(bp_match[0]["anchor"], self.blueprints_md)
+            self.assertNotIn(f"### {bp_match[0]['title']}", self.index_md)
+
+        # Verify per-track /blueprints/?track=N bridge CTAs exist on slimmed tracks.
+        for tnum in range(1, 8):
+            if track_counts[tnum] > sum(1 for bp in blueprints if bp["track_number"] == tnum and bp.get("on_homepage")):
+                self.assertIn(f'/blueprints/?track={tnum}', tracks_band)
 
         # Verify Start-Here numbered track items 1..7 match actual per-track counts.
         start_here = self.index_md.split("## Visual Architecture Blueprints: Start Here and Track Guide", 1)[1].split(
@@ -135,13 +157,28 @@ class TestBlueprintsPortalSync(unittest.TestCase):
         self.assertEqual(listed_sum, total)
 
     def test_start_here_and_decision_matrix_anchors_resolve(self) -> None:
-        """Every internal #anchor link inside Start Here and Quick Decision Matrix resolves on v2-docs/index.md."""
+        """Every internal #anchor and cross-page /<slug>/#<frag> link in Start Here and Decision Matrix resolves."""
         start_here = self.index_md.split("## Visual Architecture Blueprints: Start Here and Track Guide", 1)[1].split(
             "## Foundations, Kubernetes and Multi-Cloud Security", 1
         )[0]
         index_slugs = _extract_heading_slugs(self.index_md)
         broken = [m.group(1) for m in re.finditer(r"\]\(#([^)]+)\)", start_here) if m.group(1) not in index_slugs]
         self.assertEqual(broken, [], f"Broken internal Start-Here / Decision Matrix anchors: {broken}")
+
+        page_slugs_cache: dict[str, set[str]] = {}
+        broken_cross: list[str] = []
+        for m in re.finditer(r"\]\(/([A-Za-z0-9_-]+)/#([^)\s]+)\)", start_here):
+            slug, frag = m.group(1), m.group(2)
+            md_path = os.path.join(V2_DIR, f"{slug}.md")
+            if not os.path.isfile(md_path):
+                broken_cross.append(f"/{slug}/#{frag} (missing page)")
+                continue
+            if md_path not in page_slugs_cache:
+                with open(md_path, "r", encoding="utf-8") as f:
+                    page_slugs_cache[md_path] = _extract_heading_slugs(f.read())
+            if frag not in page_slugs_cache[md_path]:
+                broken_cross.append(f"/{slug}/#{frag} (missing anchor)")
+        self.assertEqual(broken_cross, [], f"Broken cross-page Start-Here / Decision Matrix anchors: {broken_cross}")
 
     def test_all_catalog_svgs_exist_and_parse_and_deep_dives_resolve(self) -> None:
         """Every blueprint in api/blueprints.json points to a valid XML SVG under docs/images and an existing V2 page."""

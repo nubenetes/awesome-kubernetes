@@ -54,6 +54,7 @@ from src.k8s_stop_signals_generator import (
     generate_k8s_stop_signals_svg,
 )
 from src.blueprints_gallery import (
+    build_curated_homepage_markdown,
     extract_blueprints_catalog,
     render_blueprints_gallery_md,
 )
@@ -2868,8 +2869,8 @@ class V2VisionEngine:
             f"{video_spotlight_section}"
             f"{official_radar_section}"
             "## Visual Architecture Blueprints: Start Here and Track Guide\n\n"
-            "Nubenetes curates **{{BP_TOTAL}} original, vendor-neutral visual architecture blueprints** organized across **7 balanced domain tracks** "
-            "(**{{BP_OPEN}} flagship panoramas open by default**, **{{BP_FOLDED}} deep-dive diagrams folded on demand** to keep the homepage fast and scannable). "
+            "Nubenetes curates **{{BP_TOTAL}} original, vendor-neutral visual architecture blueprints** organized across **7 balanced domain tracks** — "
+            "showcasing **{{BP_HOMEPAGE_TOTAL}} homepage highlights** (**{{BP_OPEN}} flagship panoramas open by default**, **{{BP_FOLDED}} foundational track anchors folded on demand**) to keep the homepage fast and scannable. "
             "Instead of marketing slideware, every SVG distills real production trade-offs — CNCF project maturity, FinOps unit economics, Zero-Trust security boundaries, failure modes, and HTTP-200 verified official documentation — and links straight into a full category hub with YAML/CLI manifests, decision matrices, and V1 historical archives. "
             "Prefer a visual filterable catalog? Open the **[📐 Visual Architecture Blueprints Gallery](/blueprints/)** to filter all `{{BP_TOTAL}}` vector diagrams by Cloud, Role, or Track.\n\n"
             "1. **[Foundations, Kubernetes and Multi-Cloud Security](#foundations-kubernetes-and-multi-cloud-security)** (`{{BP_TRACK_1}}` blueprints) — Master the core DevOps-to-Kubernetes mental model: Docker + K8s container lifecycle, **12 Core Primitives (v1.38 Stable)**, Kubernetes `1.38` (`KEP-4960` / `KEP-3541`), `HPA`/`VPA`/`CA`, **KEDA + Knative event-driven `0→N`**, **Gold-Standard AWS EKS Auto Mode (`Karpenter`, `KEDA`, `Argo CD`, `LGTM/Alloy`, `RDS Proxy` &amp; `2027 Roadmap`)**, and Karpenter scaling, VM-to-K8s FinOps thresholds, 9-layer K8s defense-in-depth, **Zero-Trust PKI (`cert-manager` &amp; `SPIFFE/SPIRE`)**, **Active Directory vs. Microsoft Entra ID (`AD DS → Entra ID`, `Intune`/`Conditional Access`, `Cloud Auth` &amp; `Entra Joined`)**, **Secretless Cross-Tenant Azure Auth (`UAMI` + `Multitenant App` + `Workload Identity Federation`)**, AWS/Azure/GCP 3-tier security isolation + **Azure PaaS/Private AKS Defense-in-Depth**, **CNI &amp; eBPF data planes (`Cilium`/`Calico`/`OVN-K8s`)**, **Azure AGC managed Gateway API on AKS**, and modern Gateway API + Istio Ambient networking.\n"
@@ -2885,7 +2886,7 @@ class V2VisionEngine:
             "    3. **AI Engineering &amp; Agentic Systems Architect:** Start with the open **[AI Engineering Big Picture](#the-ai-engineering-big-picture-from-prompts-to-mcp-agents)** → **[Software Engineer vs. AI Engineer](#career-and-architecture-blueprint-software-engineer-vs-ai-engineer-pay-work-evals-guardrails-and-stack)** → **[48-Concept AI Atlas](#ai-concept-atlas-48-ai-agnostic-concepts-across-8-regions-foundations-to-production)** → **[9-Layer Agentic Design](#production-agentic-ai-system-design-the-9-layer-blueprint)** → **[AI Inference &amp; GPU Serving on K8s](#ai-inference-serving-and-gpu-scheduling-on-kubernetes-vllm-kserve-dra-kueue-and-gateway-api)** → **[AI Gateways Compared](#ai-gateways-compared-llm-gateway-vs-api-gateway-vs-ai-proxy)**.\n"
             "    4. **Enterprise On-Prem, Sovereign &amp; VMware-Exit Architect:** Start in **Track 2** with **[vSphere 8 EOGS (Oct 11, 2027) &amp; OpenShift Virtualization Migration Factory](#vmware-vsphere-8-eogs-oct-11-2027-and-enterprise-virtualization-migration-openshift-virtualization-vs-vcf-and-phased-mtv-factory)** → **[VCF 9.x vs. Nutanix AHV vs. Proxmox VE DHI Comparison](#vsphere-80-end-of-support-oct-2027-next-gen-dhi-platform-comparison-vmware-vcf-9x-vs-nutanix-ahv-vs-proxmox-ve)** → **[Enterprise K8s Virtualization (`OCP 5` / `Harvester` / `Talos`)](#enterprise-kubernetes-virtualization-and-vmware-exit-platforms-openshift-virtualization-5-vs-suse-harvester-rke2-vs-talos-and-kubevirt)** → **[Cluster API Providers](#cluster-api-infrastructure-providers-dedicated-cloud-and-bare-metal-capa-capz-capg-metal3-and-hosted-control-planes-kamaji-capk)** → **[Rook-Ceph vs. Longhorn](#container-storage-on-kubernetes-rook-ceph-cncf-graduated-and-longhorn-cncf-incubating)** → **[Backup, DR &amp; EU DORA](#kubernetes-backup-disaster-recovery-and-multi-region-resilience-velero-volsync-and-dora-tiers)** → **[CloudNativePG vs. Managed DBaaS](#databases-on-kubernetes-vs-managed-dbaas-cloudnativepg-cncf-incubating-vs-rds-cloud-sql-and-azure-flexible-server)** → **[European AI Data Sovereignty](#sovereign-ai-governance-blueprint-where-your-data-goes-in-europe-ai-licensing-tiers-traffic-light-classification-and-country-compliance)**.\n\n"
             "    *3-Step Study Loop:* Scan the SVG topology (`30 sec`) → Check the trade-off matrix &amp; production pitfalls (`2 min`) → Adapt the placeholder YAML/CLI reference inside the linked V2 category hub (`5 min`).\n\n"
-            "    *Navigation Tip:* Use the sticky **On this page** outline in the right sidebar to jump straight to any of the `{{BP_TOTAL}}` individual blueprints without scrolling through a duplicate table of contents, expand any folded card inline, or click **Open Full-Page Diagram ↗** for full-resolution vector SVG inspection.\n\n"
+            "    *Navigation Tip:* Use the sticky **On this page** outline in the right sidebar to jump across the `{{BP_HOMEPAGE_TOTAL}}` homepage showcase blueprints without TOC clutter, expand any folded card inline, or open the **[📐 Visual Architecture Blueprints Gallery](/blueprints/)** to inspect any of the `{{BP_TOTAL}}` individual blueprints.\n\n"
             "<div class=\"devops-stack-showcase\" markdown=\"1\">\n"
             "  <div class=\"devops-stack-guide\" markdown=\"1\">\n\n"
             "<details class=\"devops-stack-details\" markdown=\"1\">\n"
@@ -5605,10 +5606,12 @@ class V2VisionEngine:
         # add loading="lazy" decoding="async" to SVG images nested inside folded blocks.
         self._blueprints_catalog = extract_blueprints_catalog(index_md)
         bp_total = len(self._blueprints_catalog)
+        index_md = build_curated_homepage_markdown(index_md, self._blueprints_catalog)
         tracks_band = index_md.split("## Foundations, Kubernetes and Multi-Cloud Security", 1)[1].split(
             "## The Cloud Native Universe We Track", 1
         )[0]
         h3_blocks = re.split(r"^###\s+", tracks_band, flags=re.MULTILINE)[1:]
+        bp_homepage_total = len(h3_blocks)
         bp_open = 0
         for h3_block in h3_blocks:
             has_open_attr = any(re.search(r"\bopen\b", tag) for tag in re.findall(r"<details\b[^>]*>", h3_block))
@@ -5616,13 +5619,14 @@ class V2VisionEngine:
             has_outside_img = bool(re.search(r"<img\b|!\[", outside_block))
             if has_open_attr or has_outside_img:
                 bp_open += 1
-        bp_folded = bp_total - bp_open
+        bp_folded = bp_homepage_total - bp_open
 
         from collections import Counter
         bp_track_counts = Counter(int(bp["track_number"]) for bp in self._blueprints_catalog)
         index_md = (
             index_md
             .replace("{{BP_TOTAL}}", str(bp_total))
+            .replace("{{BP_HOMEPAGE_TOTAL}}", str(bp_homepage_total))
             .replace("{{BP_OPEN}}", str(bp_open))
             .replace("{{BP_FOLDED}}", str(bp_folded))
         )
