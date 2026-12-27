@@ -15,7 +15,7 @@ search:
 # Software Delivery Pipeline. CI/CD
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Engineering%20Pipeline" title="Explore all Engineering Pipeline categories">Engineering Pipeline</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>117</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>31</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-azure-pipelines-anatomy-of-yaml-based-ci-pipelines">📐 2 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 117 Links ↓</a><a class="v2-intel-v1" href="/v1/cicd/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Engineering%20Pipeline" title="Explore all Engineering Pipeline categories">Engineering Pipeline</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>117</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>31</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-azure-pipelines-anatomy-of-yaml-based-ci-pipelines">📐 3 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 117 Links ↓</a><a class="v2-intel-v1" href="/v1/cicd/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="https://www.youtube.com/playlist?list=PLdo13p7J73n4">AI Software Factories (25-Part)</a> · <a href="https://www.youtube.com/playlist?list=PLPVp_aWNumcM">GitOps CI/CD (Jenkins &amp; ArgoCD)</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
@@ -167,6 +167,155 @@ az repos policy build create   --organization "https://dev.azure.com/example-org
 </center>
 
 *Official Documentation &amp; Cross-Linked Hubs: **[GitHub Copilot Docs](https://docs.github.com/en/copilot)** · **[Copilot Surfaces](https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github)** · **[Start Copilot Sessions](https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/start-copilot-sessions)** · **[Azure Repos Branch Policies](https://learn.microsoft.com/en-us/azure/devops/repos/git/branch-policies?view=azure-devops)** · **[Git Repo Permissions](https://learn.microsoft.com/en-us/azure/devops/repos/git/set-git-repository-permissions?view=azure-devops)** · **[Azure DevOps Auditing](https://learn.microsoft.com/en-us/azure/devops/organizations/audit/azure-devops-auditing?view=azure-devops)** · **[Azure DevOps MCP Server](https://learn.microsoft.com/en-us/azure/devops/mcp-server/mcp-server-overview?view=azure-devops)** · [Azure Pipelines YAML Anatomy](cicd.md#architectural-blueprint-azure-pipelines-anatomy-of-yaml-based-ci-pipelines) · [Terraform &amp; Azure DevOps](terraform.md) · [Microsoft Azure](azure.md) · [AI Software Factories](project-management-methodology.md).*
+
+## Architectural Blueprint: Decoupled Dual-Pipeline Azure DevOps CI and CD — Terraform Infrastructure vs. Node and NGINX Linux VM Delivery
+
+!!! info "Maintain Infrastructure State and Application Releases Independently Under Controlled Azure DevOps Pipelines"
+    Bundling **Terraform** provisioning and **Node.js / NPM** application deployments into a single monolithic pipeline couples fast daily code releases to slow, high-blast-radius `.tfstate` mutations. Splitting them into **two path-filtered Azure DevOps YAML pipelines** — **Infrastructure (`azure-pipelines-infra.yml`)** backed by **[Azure Storage remote state](https://learn.microsoft.com/en-us/azure/developer/terraform/store-state-in-azure-storage)** and **[manual approvals](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/approvals)**, and **Application (`azure-pipelines-app.yml`)** publishing immutable **[Pipeline Artifacts](https://learn.microsoft.com/en-us/azure/devops/pipelines/artifacts/pipeline-artifacts)** deployed over private **SSH** to **[NGINX](https://nginx.org/en/docs/beginners_guide.html)** on an **[Azure Linux VM](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/overview)** — isolates risk, prevents unintended VM rebuilds, and enables sub-minute rollbacks.
+
+<center markdown="1">
+
+[![Azure DevOps Dual-Pipeline CI/CD: Decoupled Terraform Infrastructure and NGINX VM Delivery by Nubenetes](/images/nubenetes_azure_devops_dual_pipeline_terraform_nginx_vm.svg)](/images/nubenetes_azure_devops_dual_pipeline_terraform_nginx_vm.svg)
+
+</center>
+
+### Dual-Pipeline Separation Matrix: Infrastructure Pipeline vs. Application Pipeline
+
+| Dimension | 1. Infrastructure Pipeline (`azure-pipelines-infra.yml`) | 2. Application Pipeline (`azure-pipelines-app.yml`) |
+| :--- | :--- | :--- |
+| **Primary Objective** | Provision and govern Azure networking, compute, and security foundations (`RG`, `VNet`, `Subnet`, `NSG`, `Linux VM`, `Bastion`) | Build, package, configure **NGINX**, and release Node.js / SPA builds independently of `.tfstate` |
+| **Trigger and Cadence** | Path-filtered PR/push on `environments/**` and `modules/**` (low frequency, weekly / infra PRs) | Path-filtered CI on `app/**` and `nginx/**` or manual release dispatch (multiple times per day) |
+| **State / Artifact Store** | **[Terraform `azurerm` Backend](https://developer.hashicorp.com/terraform/language/backend/azurerm)** in Azure Storage (`sttfstateprod01/tfstate`) with Blob lease locking | Immutable build output stored in **[Azure Pipeline Artifacts](https://learn.microsoft.com/en-us/azure/devops/pipelines/artifacts/pipeline-artifacts)** (`PublishPipelineArtifact@1`) |
+| **Identity and Security** | **[Entra Workload Identity Federation (OIDC)](https://learn.microsoft.com/en-us/azure/devops/pipelines/library/connect-to-azure)** service connection (zero stored SPN secrets) | Key-based ADO SSH service connection over **private VNet** (**Managed DevOps Pools** / **[Azure Bastion](https://learn.microsoft.com/en-us/azure/bastion/bastion-overview)**) |
+| **Approval Gate** | Protected **[ADO Environment](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/environments)** (`prod-infra`) requiring **[Manual Approval](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/approvals)** of the exact saved `tfplan` | Protected `prod-app` environment with artifact download + HTTPS `/healthz` smoke test |
+| **Execution Stages** | `Init → Validate/Fmt/Scan → Plan (-out=tfplan) → Publish Plan → Manual Approval → Apply Saved Plan` | `npm ci → npm test & build → Publish Artifact → Download → CopyFilesOverSSH@0 → Atomic Symlink + nginx -t && reload` |
+| **Rollback Strategy** | Forward Git revert commit through a fresh reviewed `plan → approve → apply` cycle | Instant repoint of `/var/www/app/current` symlink to the previous `releases/<BuildId>` + `sudo systemctl reload nginx` |
+
+### Normalized Repository Structure and Two Minimal Azure Pipelines YAML Contracts
+
+Use consistent lowercase `snake_case` module directories and per-environment `backend.hcl` / `terraform.tfvars` files instead of mixed casing or a single root `.tfvars` file:
+
+```text
+ado-terraform-nginx-platform/
+├── environments/
+│   ├── dev/   (main.tf, backend.hcl, terraform.tfvars)
+│   ├── qa/    (main.tf, backend.hcl, terraform.tfvars)
+│   └── prod/  (main.tf, backend.hcl, terraform.tfvars)
+├── modules/
+│   ├── azurerm_resource_group/
+│   ├── azurerm_virtual_network/
+│   ├── azurerm_subnet/
+│   └── azurerm_linux_virtual_machine/
+├── app/       (package.json, package-lock.json, src/)
+├── nginx/     (site.conf)
+└── pipelines/
+    ├── azure-pipelines-infra.yml
+    └── azure-pipelines-app.yml
+```
+
+```yaml
+# pipelines/azure-pipelines-infra.yml (placeholder names — zero SPN secrets, saved tfplan)
+trigger:
+  branches: { include: [main] }
+  paths: { include: [environments/**, modules/**] }
+
+stages:
+  - stage: Plan
+    jobs:
+      - job: TerraformPlan
+        pool: { vmImage: ubuntu-latest }
+        steps:
+          - script: |
+              terraform -chdir=environments/prod init -backend-config=backend.hcl
+              terraform -chdir=environments/prod fmt -check -recursive
+              terraform -chdir=environments/prod validate
+              terraform -chdir=environments/prod plan -var-file=terraform.tfvars -out=tfplan
+            displayName: 'Init, Validate and Plan (Entra OIDC)'
+            env: { ARM_USE_OIDC: 'true' }
+          - task: PublishPipelineArtifact@1
+            inputs:
+              targetPath: environments/prod/tfplan
+              artifact: tfplan-prod
+  - stage: Apply
+    dependsOn: Plan
+    jobs:
+      - deployment: TerraformApply
+        environment: prod-infra # Manual Approval check configured in Azure DevOps
+        strategy:
+          runOnce:
+            deploy:
+              steps:
+                - download: current
+                  artifact: tfplan-prod
+                - script: |
+                    terraform -chdir=environments/prod init -backend-config=backend.hcl
+                    terraform -chdir=environments/prod apply -input=false $(Pipeline.Workspace)/tfplan-prod/tfplan
+                  displayName: 'Apply Exact Reviewed Plan'
+                  env: { ARM_USE_OIDC: 'true' }
+```
+
+```yaml
+# pipelines/azure-pipelines-app.yml (placeholder connection — atomic release swap + nginx -t)
+trigger:
+  branches: { include: [main] }
+  paths: { include: [app/**, nginx/**] }
+
+stages:
+  - stage: Build
+    jobs:
+      - job: NodeBuild
+        pool: { vmImage: ubuntu-latest }
+        steps:
+          - script: |
+              cd app
+              npm ci
+              npm test --if-present
+              npm run build
+            displayName: 'Clean Install, Test and Build'
+          - task: PublishPipelineArtifact@1
+            inputs:
+              targetPath: app/dist
+              artifact: web-dist
+  - stage: Deploy
+    dependsOn: Build
+    jobs:
+      - deployment: DeployNginxVM
+        environment: prod-app
+        strategy:
+          runOnce:
+            deploy:
+              steps:
+                - download: current
+                  artifact: web-dist
+                - task: CopyFilesOverSSH@0
+                  inputs:
+                    sshEndpoint: ssh-linux-vm-prod # Private VNet endpoint (example.com)
+                    sourceFolder: $(Pipeline.Workspace)/web-dist
+                    contents: '**'
+                    targetFolder: /var/www/app/releases/$(Build.BuildId)
+                - task: SSH@0
+                  inputs:
+                    sshEndpoint: ssh-linux-vm-prod
+                    runOptions: inline
+                    inline: |
+                      set -euo pipefail
+                      ln -sfn /var/www/app/releases/$(Build.BuildId) /var/www/app/current
+                      sudo nginx -t && sudo systemctl reload nginx
+```
+
+*What to Notice:* Four production pitfalls separate a tutorial workflow from an enterprise-grade deployment:
+1. **Never Run Blind `terraform apply -auto-approve`:** Always publish the exact binary `tfplan` artifact during `Plan`, hold it at the **`prod-infra`** manual approval gate, and apply that exact file so concurrent merges or drift never sneak unreviewed changes into production.
+2. **Eliminate Public Port-22 SSH Exposure (`0.0.0.0/0:22`):** Keep Linux VMs on private subnets without public SSH ingress. Route `CopyFilesOverSSH@0` and `SSH@0` over VNet-delegated **Azure Managed DevOps Pools** (or use **[Azure Bastion](https://learn.microsoft.com/en-us/azure/bastion/bastion-overview)** for interactive troubleshooting).
+3. **Never Overwrite `/var/www/html` In Place Mid-Request:** Writing new static/JS bundles straight over the live docroot causes mixed-asset 404s during deployments and leaves no fast rollback. Stage each build under `releases/<BuildId>`, flip the `current` symlink atomically, validate syntax with `nginx -t`, and reload gracefully (`systemctl reload nginx`).
+4. **Plan the Evolution Beyond a Single VM:** This decoupled dual-pipeline pattern is ideal for learning core CI/CD separation and small single-node workloads. When availability, autoscaling, or OS-patching velocity outgrows one SSH-managed Linux VM, graduate to immutable **Packer + VMSS** images or managed PaaS/containers (**Azure App Service**, **Azure Container Apps**, or **AKS**).
+
+### Official Documentation and References
+
+- **Azure DevOps Pipelines:** **[What Is Azure Pipelines](https://learn.microsoft.com/en-us/azure/devops/pipelines/get-started/what-is-azure-pipelines)** · **[Environments](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/environments)** · **[Approvals and Checks](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/approvals)** · **[Pipeline Artifacts](https://learn.microsoft.com/en-us/azure/devops/pipelines/artifacts/pipeline-artifacts)** · **[`CopyFilesOverSSH@0`](https://learn.microsoft.com/en-us/azure/devops/pipelines/tasks/reference/copy-files-over-ssh-v0)** · **[`SSH@0`](https://learn.microsoft.com/en-us/azure/devops/pipelines/tasks/reference/ssh-v0)** · **[Entra OIDC Service Connection](https://learn.microsoft.com/en-us/azure/devops/pipelines/library/connect-to-azure)**.
+- **Terraform &amp; Azure Infrastructure:** **[Automate Terraform](https://developer.hashicorp.com/terraform/tutorials/automation/automate-terraform)** · **[`azurerm` Remote Backend](https://developer.hashicorp.com/terraform/language/backend/azurerm)** · **[Store Terraform State in Azure Storage](https://learn.microsoft.com/en-us/azure/developer/terraform/store-state-in-azure-storage)** · **[Azure Linux VMs](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/overview)** · **[Azure Bastion](https://learn.microsoft.com/en-us/azure/bastion/bastion-overview)**.
+- **NGINX:** **[NGINX Beginner's Guide](https://nginx.org/en/docs/beginners_guide.html)** — Request routing, configuration validation (`nginx -t`), and graceful reloads.
+
+*Cross-Linked Hubs: [Azure Pipelines YAML Anatomy](cicd.md#architectural-blueprint-azure-pipelines-anatomy-of-yaml-based-ci-pipelines) · [AVM, Terraform and Managed DevOps Pools](terraform.md#architectural-blueprint-avm-terraform-and-github-actions-for-azure) · [Self-Service Azure Platform Engineering Lab](iac.md#architectural-blueprint-self-service-azure-platform-engineering-lab-github-oidc-terraform-golden-paths-and-two-pass-verified-teardown) · [Multi-Region Azure Terraform and Simulated Stacks](terraform.md#architectural-blueprint-multi-region-azure-terraform-and-azure-devops-simulated-stacks-dual-repo-lineage-and-azurerm-v4-modernization) · [Microsoft Azure](azure.md).*
 
 
 

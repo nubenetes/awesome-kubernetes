@@ -61,6 +61,14 @@
 
 </center>
 
+> **Architectural Blueprint — Decoupled Dual-Pipeline Azure DevOps CI/CD (Terraform Infrastructure vs. NPM and NGINX Linux VM Delivery):** Separate slow, high-blast-radius **Terraform** provisioning (`init → validate → saved tfplan → manual approval → apply` with **[Azure Storage remote state](https://learn.microsoft.com/en-us/azure/developer/terraform/store-state-in-azure-storage)** and **[Entra OIDC](https://learn.microsoft.com/en-us/azure/devops/pipelines/library/connect-to-azure)**) from fast daily **Node/NPM** releases (`npm ci → build →` **[Pipeline Artifacts](https://learn.microsoft.com/en-us/azure/devops/pipelines/artifacts/pipeline-artifacts)** `→` private SSH `CopyFilesOverSSH@0` / `SSH@0` atomic symlink swap + `nginx -t && systemctl reload nginx` on an **[Azure Linux VM](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/overview)**). Explore the **[V2 Dual-Pipeline Matrix, Repo Layout and YAML Contracts](/cicd/#architectural-blueprint-decoupled-dual-pipeline-azure-devops-ci-and-cd-terraform-infrastructure-vs-node-and-nginx-linux-vm-delivery)**.
+
+<center markdown="1">
+
+[![Azure DevOps Dual-Pipeline CI/CD: Decoupled Terraform Infrastructure and NGINX VM Delivery by Nubenetes](/images/nubenetes_azure_devops_dual_pipeline_terraform_nginx_vm.svg)](/images/nubenetes_azure_devops_dual_pipeline_terraform_nginx_vm.svg)
+
+</center>
+
 - [DZone: Continuous Integration: Servers and Tools](https://dzone.com/refcardz/continuous-integration-servers) Learning to Utilize DevOps with Servers and Tools
 - [sdtimes.com: CI/CD pipelines are expanding 🌟](https://sdtimes.com/devops/ci-cd-pipelines-are-expanding) The “basic” CI/CD pipeline includes five processes, which are: merge, build, test, package and deploy. All of these are individually defined so readers have a common reference point. The basic pipeline includes sub-pipelines associated with each step, such as moving artifacts from a build into a repository.
 - [devopsonline.co.uk: ChatOps, DevOps, ScrumOps and 5 Other Ops religions](https://web.archive.org/web/20201021000000/https://www.devopsonline.co.uk/chatops-devops-scrumops-and-5-other-ops-religions/)
