@@ -2479,7 +2479,7 @@
       "track_number": 6,
       "track_title": "APIs, Messaging, Streaming and Enterprise Integration",
       "is_flagship_open": false,
-      "badge": "Open Lakehouse · Iceberg & Delta UniForm · Unity & Polaris · Databricks · Snowflake · Fabric · BigQuery · ClickHouse & Trino",
+      "badge": "Open Lakehouse · Iceberg & Delta UniForm · Unity & Polaris · Databricks · Snowflake · Fabric · BigQuery · ClickHouse, Trino & Airflow 3",
       "primary_svg": "/images/nubenetes_cloud_data_lakehouse_platforms_ecosystem.svg",
       "svg_urls": [
         "/images/nubenetes_cloud_data_lakehouse_platforms_ecosystem.svg"

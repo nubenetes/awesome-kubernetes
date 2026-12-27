@@ -12,11 +12,11 @@
     "v1_archive": "https://nubenetes.com/v1/"
   },
   "stats": {
-    "v1_total_inventory": 21979,
-    "v2_total_resources": 17785,
-    "v2_verified_online": 13612,
-    "v2_fresh_2025_2026": 4873,
-    "v2_deep_ai_summaries": 12685,
+    "v1_total_inventory": 21981,
+    "v2_total_resources": 17787,
+    "v2_verified_online": 13614,
+    "v2_fresh_2025_2026": 4875,
+    "v2_deep_ai_summaries": 12687,
     "v2_cncf_projects": 64,
     "v2_categories": 170,
     "v2_architecture_blueprints": 100
@@ -11459,98 +11459,92 @@
       "fresh_2025_2026_count": 12,
       "freshness": "active",
       "top_tags": [
-        "[DATA-PLATFORM]",
-        "[DATABRICKS]",
         "[LAKEHOUSE]",
         "[DE FACTO STANDARD]",
-        "[IAC]",
+        "[DOCUMENTATION]",
+        "[DATA]",
+        "[DATA-PLATFORM]",
+        "[DATABRICKS]",
         "[MCP]",
-        "[CLOUD-AI]",
-        "[ENTERPRISE-STABLE]"
+        "[CLOUD-AI]"
       ],
       "top_resources": [
-        {
-          "title": "MLflow 3 Open-Source AI and LLM Platform",
-          "url": "https://github.com/mlflow/mlflow",
-          "year": "2026",
-          "stars": 1,
-          "gh_stars": 30576,
-          "gh_license": "Apache-2.0",
-          "cncf_status": null,
-          "tags": [
-            "[DATA-PLATFORM]",
-            "[DATABRICKS]",
-            "[DE FACTO STANDARD]",
-            "[LAKEHOUSE]",
-            "[LLM]",
-            "[MLOPS]"
-          ],
-          "summary": "Leading open-source ML and GenAI lifecycle platform (`Apache-2.0`) created at Databricks and deeply integrated with Unity Catalog, providing experiment tracking, OpenTelemetry-compatible GenAI tracing, prompt..."
-        },
         {
           "title": "Delta Lake GitHub Repository",
           "url": "https://github.com/delta-io/delta",
           "year": "2026",
-          "stars": 1,
+          "stars": 5,
           "gh_stars": 9117,
           "gh_license": "Apache-2.0",
           "cncf_status": null,
           "tags": [
-            "[DATA-PLATFORM]",
-            "[DATABRICKS]",
-            "[ENTERPRISE-STABLE]",
-            "[LAKEHOUSE]"
-          ],
-          "summary": "Open-source ACID storage layer (`Apache-2.0`) powering Databricks Bronze/Silver/Gold Medallion tables with optimistic concurrency, deletion vectors, Liquid Clustering (replacing brittle manual partitioning and..."
-        },
-        {
-          "title": "Unity Catalog Open Source",
-          "url": "https://github.com/unitycatalog/unitycatalog",
-          "year": "2026",
-          "stars": 1,
-          "gh_stars": 4462,
-          "gh_license": "Apache-2.0",
-          "cncf_status": null,
-          "tags": [
-            "[DATA-PLATFORM]",
-            "[DATABRICKS]",
+            "[DATA]",
             "[DE FACTO STANDARD]",
             "[LAKEHOUSE]"
           ],
-          "summary": "Open-source multimodal catalog (`Apache-2.0`) unifying governance, fine-grained access control, and discovery across relational tables (Delta, Iceberg), unstructured volumes, ML models, and AI tools/functions. Lets..."
+          "summary": "Open-source ACID storage layer (`Apache-2.0`) powering Databricks Bronze/Silver/Gold Medallion tables with optimistic concurrency, deletion vectors, **Liquid Clustering** (replacing brittle manual partitioning and..."
         },
         {
-          "title": "Databricks Terraform Provider GitHub",
-          "url": "https://github.com/databricks/terraform-provider-databricks",
+          "title": "Azure Databricks First-Party Architecture",
+          "url": "https://learn.microsoft.com/en-us/azure/databricks/introduction",
           "year": "2026",
-          "stars": 1,
-          "gh_stars": 626,
+          "stars": 5,
+          "gh_stars": null,
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[DATA-PLATFORM]",
-            "[DATABRICKS]",
             "[DE FACTO STANDARD]",
-            "[IAC]",
+            "[DOCUMENTATION]",
             "[LAKEHOUSE]"
           ],
-          "summary": "Source repository (`Apache-2.0`/official) for the Databricks Terraform provider featuring account-level vs. workspace-level authentication patterns, OIDC service principals, and upgrade guides for 2-stage Landing..."
+          "summary": "Official Microsoft Learn guide to Azure Databricks, deployed as a native first-party Azure Resource Manager service (`Microsoft.Databricks/workspaces`) with Microsoft Entra ID SSO/SCIM, VNet injection, Private Link,..."
         },
         {
-          "title": "Databricks Python SDK",
-          "url": "https://github.com/databricks/databricks-sdk-py",
+          "title": "Databricks Asset Bundles (DABs) Documentation",
+          "url": "https://docs.databricks.com/aws/en/dev-tools/bundles",
           "year": "2026",
-          "stars": 1,
-          "gh_stars": 581,
-          "gh_license": "Apache-2.0",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[DATA-PLATFORM]",
-            "[DATABRICKS]",
             "[DE FACTO STANDARD]",
+            "[DOCUMENTATION]",
             "[LAKEHOUSE]"
           ],
-          "summary": "Official strongly typed Python SDK (`Apache-2.0`) for automating workspace administration, job orchestration, cluster lifecycle, and custom platform engineering tooling with unified cloud authentication across AWS,..."
+          "summary": "Official GitOps packaging standard (`databricks.yml`) for defining, validating, and deploying Lakeflow/Jobs pipelines, DLT workflows, SQL dashboards, Model Serving endpoints, and permissions across..."
+        },
+        {
+          "title": "Databricks Machine Learning and Mosaic AI Docs",
+          "url": "https://docs.databricks.com/aws/en/machine-learning",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[CLOUD-AI]",
+            "[DE FACTO STANDARD]",
+            "[DOCUMENTATION]",
+            "[LAKEHOUSE]",
+            "[MCP]"
+          ],
+          "summary": "Official guide to Mosaic AI covering governed Model Serving, Vector Search (auto-synced to Delta tables inheriting Unity Catalog ACLs), AI Gateway rate limiting/guardrails, Agent Framework evaluations, and Managed..."
+        },
+        {
+          "title": "Databricks Terraform Provider Documentation",
+          "url": "https://registry.terraform.io/providers/databricks/databricks/latest/docs",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[DE FACTO STANDARD]",
+            "[DOCUMENTATION]",
+            "[LAKEHOUSE]"
+          ],
+          "summary": "Official Terraform and OpenTofu provider registry docs for automating workspaces, Unity Catalog metastores/catalogs/grants, cluster policies, Serverless SQL Warehouses, secret scopes, SCIM groups, and Budget Policies..."
         }
       ]
     },
@@ -11563,17 +11557,17 @@
       "v1_url": "https://nubenetes.com/v1/lakehouse-data-platforms/",
       "api_url": "https://nubenetes.com/api/categories/lakehouse-data-platforms.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/lakehouse-data-platforms.md",
-      "resource_count": 22,
-      "fresh_2025_2026_count": 22,
+      "resource_count": 24,
+      "fresh_2025_2026_count": 24,
       "freshness": "active",
       "top_tags": [
-        "[DATA-PLATFORM]",
         "[LAKEHOUSE]",
         "[DE FACTO STANDARD]",
+        "[DATA]",
+        "[DOCUMENTATION]",
+        "[DATA-PLATFORM]",
         "[ENTERPRISE-STABLE]",
-        "[IAC]",
         "[CLOUD-AI]",
-        "[COMMUNITY-TOOL]",
         "[DATABRICKS]"
       ],
       "top_resources": [
@@ -11581,28 +11575,42 @@
           "title": "ClickHouse Real-Time OLAP",
           "url": "https://github.com/ClickHouse/ClickHouse",
           "year": "2026",
-          "stars": 1,
+          "stars": 5,
           "gh_stars": 51791,
           "gh_license": "Apache-2.0",
           "cncf_status": null,
           "tags": [
-            "[DATA-PLATFORM]",
+            "[DATA]",
             "[DE FACTO STANDARD]",
-            "[IAC]",
             "[LAKEHOUSE]"
           ],
           "summary": "High-performance open-source columnar DBMS (`Apache-2.0`) delivering sub-second aggregations across billions of rows for real-time BI, observability (logs, metrics, OpenTelemetry traces), and security telemetry. Runs..."
         },
         {
+          "title": "Apache Airflow 3 Workflow and Data Orchestrator",
+          "url": "https://github.com/apache/airflow",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": 48095,
+          "gh_license": "Apache-2.0",
+          "cncf_status": null,
+          "tags": [
+            "[DATA]",
+            "[DE FACTO STANDARD]",
+            "[LAKEHOUSE]"
+          ],
+          "summary": "Industry-standard open-source workflow orchestrator (`Apache-2.0`) powering heterogeneous cross-system data and AI pipelines. Airflow 3.x introduces event-driven `@asset` scheduling, an isolated Task Execution API..."
+        },
+        {
           "title": "DuckDB In-Process Analytical SQL Engine",
           "url": "https://github.com/duckdb/duckdb",
           "year": "2026",
-          "stars": 1,
-          "gh_stars": 44498,
+          "stars": 5,
+          "gh_stars": 44499,
           "gh_license": "MIT",
           "cncf_status": null,
           "tags": [
-            "[DATA-PLATFORM]",
+            "[DATA]",
             "[DE FACTO STANDARD]",
             "[LAKEHOUSE]"
           ],
@@ -11612,44 +11620,28 @@
           "title": "Dagster Asset-Centric Data Orchestrator",
           "url": "https://github.com/dagster-io/dagster",
           "year": "2026",
-          "stars": 1,
+          "stars": 5,
           "gh_stars": 16591,
           "gh_license": "Apache-2.0",
           "cncf_status": null,
           "tags": [
-            "[DATA-PLATFORM]",
+            "[DATA]",
             "[DE FACTO STANDARD]",
             "[LAKEHOUSE]"
           ],
           "summary": "Declarative Python orchestrator (`Apache-2.0`) modeling pipelines as typed software-defined data assets with built-in lineage, partitions, freshness SLAs, Kubernetes run launchers, and native integrations for dbt,..."
         },
         {
-          "title": "Apache Doris Real-Time Analytical DB",
-          "url": "https://github.com/apache/doris",
-          "year": "2026",
-          "stars": 1,
-          "gh_stars": 16360,
-          "gh_license": "Apache-2.0",
-          "cncf_status": null,
-          "tags": [
-            "[DATA-PLATFORM]",
-            "[DE FACTO STANDARD]",
-            "[LAKEHOUSE]"
-          ],
-          "summary": "Open-source MPP real-time data warehouse (`Apache-2.0`) uniting high-throughput stream ingestion, inverted full-text indexes, and federated lakehouse querying with straightforward MySQL-protocol compatibility and..."
-        },
-        {
           "title": "dbt (Data Build Tool)",
           "url": "https://github.com/dbt-labs/dbt",
           "year": "2026",
-          "stars": 1,
+          "stars": 5,
           "gh_stars": 14368,
           "gh_license": "Apache-2.0",
           "cncf_status": null,
           "tags": [
-            "[DATA-PLATFORM]",
+            "[DATA]",
             "[DE FACTO STANDARD]",
-            "[IAC]",
             "[LAKEHOUSE]"
           ],
           "summary": "Industry-standard SQL transformation framework bringing software engineering practices—Git version control, modular CTEs, automated schema/data-quality tests, documentation, and CI/CD pull-request checks—to..."
@@ -11849,100 +11841,91 @@
       "fresh_2025_2026_count": 12,
       "freshness": "active",
       "top_tags": [
-        "[DATA-PLATFORM]",
         "[LAKEHOUSE]",
-        "[SNOWFLAKE]",
         "[DE FACTO STANDARD]",
-        "[IAC]",
+        "[DOCUMENTATION]",
+        "[DATA]",
+        "[DATA-PLATFORM]",
         "[LLM]",
-        "[CLOUD-AI]",
-        "[GPU]"
+        "[SNOWFLAKE]",
+        "[CLOUD-AI]"
       ],
       "top_resources": [
         {
-          "title": "Apache Polaris (Incubating)",
-          "url": "https://github.com/apache/polaris",
+          "title": "Apache Polaris Documentation",
+          "url": "https://polaris.apache.org",
           "year": "2026",
-          "stars": 1,
-          "gh_stars": 2158,
-          "gh_license": "Apache-2.0",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[DATA-PLATFORM]",
             "[DE FACTO STANDARD]",
-            "[LAKEHOUSE]",
-            "[SNOWFLAKE]"
+            "[DOCUMENTATION]",
+            "[LAKEHOUSE]"
           ],
-          "summary": "Open-source Apache Iceberg REST Catalog (`Apache-2.0`) enabling multi-engine interoperability with centralized RBAC, credential vending, and cross-cloud governance. Supported closely by Snowflake Open Catalog to..."
+          "summary": "Official docs for Apache Polaris, the open-source Iceberg REST Catalog donated by Snowflake to standardize cross-engine table discovery, RBAC, and short-lived credential vending across Snowflake Open Catalog, Spark,..."
         },
         {
-          "title": "Snowflake Terraform Provider GitHub",
-          "url": "https://github.com/snowflakedb/terraform-provider-snowflake",
+          "title": "dbt Documentation for Snowflake",
+          "url": "https://docs.getdbt.com",
           "year": "2026",
-          "stars": 1,
-          "gh_stars": 704,
-          "gh_license": "MIT",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[DATA-PLATFORM]",
             "[DE FACTO STANDARD]",
-            "[IAC]",
-            "[LAKEHOUSE]",
-            "[SNOWFLAKE]"
+            "[DOCUMENTATION]",
+            "[LAKEHOUSE]"
           ],
-          "summary": "Official repository (`Apache-2.0`) containing provider source code, v1/v2 resource migration guides, key-pair/OIDC Workload Identity authentication setups, and Terraform best practices for separating platform RBAC..."
+          "summary": "Authoritative reference for implementing modular SQL analytics models, automated data-quality tests, CI slim-builds, and semantic documentation on top of Snowflake Virtual Warehouses and Dynamic Tables."
         },
         {
-          "title": "Schemachange Database Change Management",
-          "url": "https://github.com/Snowflake-Labs/schemachange",
+          "title": "Snowflake Cortex AISQL Search and Analyst",
+          "url": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/aisql",
           "year": "2026",
-          "stars": 1,
-          "gh_stars": 683,
-          "gh_license": "Apache-2.0",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[DATA-PLATFORM]",
             "[DE FACTO STANDARD]",
-            "[IAC]",
+            "[DOCUMENTATION]",
             "[LAKEHOUSE]",
-            "[SNOWFLAKE]"
+            "[LLM]"
           ],
-          "summary": "Lightweight Python-based Database DevOps tool (`Apache-2.0`) implementing versioned and repeatable SQL migrations (`V1.1__*.sql`, `R__*.sql`) with Jinja templating for Snowflake CI/CD pipelines alongside Liquibase..."
+          "summary": "Official guide to Snowflake's serverless in-platform GenAI suite covering SQL-native LLM inference (`AISQL`), hybrid vector/keyword RAG (`Cortex Search`), verified YAML semantic models for accurate Text-to-SQL..."
         },
         {
-          "title": "Snowflake CLI (`snow`) Repository",
-          "url": "https://github.com/snowflakedb/snowflake-cli",
+          "title": "Snowflake Native Apache Iceberg Tables",
+          "url": "https://docs.snowflake.com/en/user-guide/tables-iceberg",
           "year": "2026",
-          "stars": 1,
-          "gh_stars": 275,
-          "gh_license": "Apache-2.0",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[DATA-PLATFORM]",
-            "[IAC]",
-            "[LAKEHOUSE]",
-            "[LEGACY]",
-            "[SNOWFLAKE]"
+            "[DE FACTO STANDARD]",
+            "[DOCUMENTATION]",
+            "[LAKEHOUSE]"
           ],
-          "summary": "Official open-source CLI (`Apache-2.0`) replacing legacy SnowSQL for developer and CI/CD workflows—managing SPCS container builds/deploys, Snowflake Native Apps, Snowpark Python functions, Streamlit in Snowflake, and..."
+          "summary": "Official guide to storing Parquet data and Iceberg metadata inside customer-owned AWS S3, Azure ADLS Gen2, or Google Cloud Storage buckets while retaining Snowflake performance, governance, and bi-directional..."
         },
         {
-          "title": "Snowflake Labs MCP Server",
-          "url": "https://github.com/Snowflake-Labs/mcp",
+          "title": "Snowflake Terraform Provider Documentation",
+          "url": "https://registry.terraform.io/providers/snowflakedb/snowflake/latest/docs",
           "year": "2026",
-          "stars": 1,
-          "gh_stars": 302,
-          "gh_license": "Apache-2.0",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[CLOUD-AI]",
-            "[DATA-PLATFORM]",
             "[DE FACTO STANDARD]",
-            "[LAKEHOUSE]",
-            "[MCP]",
-            "[SNOWFLAKE]"
+            "[DOCUMENTATION]",
+            "[LAKEHOUSE]"
           ],
-          "summary": "Official open-source Model Context Protocol (MCP) server (`Apache-2.0`) exposing Snowflake Cortex Search, Cortex Analyst semantic models, and governed SQL execution to external AI agents (Claude, Microsoft Foundry,..."
+          "summary": "Official Terraform and OpenTofu provider registry docs for managing databases, schemas, Virtual Warehouses (`AUTO_SUSPEND`, multi-cluster limits), Resource Monitors, functional RBAC roles, network policies, masking..."
         }
       ]
     },

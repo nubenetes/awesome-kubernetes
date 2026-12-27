@@ -135,12 +135,12 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
     2. **Baseline-Mapped Layer**: Verified links mapped into the taxonomy and progressively upgraded during scheduled weekly AI sweeps.
 
     **Verified Inventory & Trust Metrics:**
-    - **V1 Base Archive**: 21,979 total resources indexed since 2018.
-    - **V2 Elite Selection**: 17,785 curated references (80.9% density ratio).
-    - **Verified Online Links**: 13,612 / 17,785 (76.5%)
-    - **Fresh Ecosystem Signal (2025–2026)**: 4,873 recently published or actively maintained resources.
-    - **Deep AI Architectural Summaries**: 12,685 / 17,785 (71.3%) *(+5,100 baseline-mapped entries queued for progressive refresh)*
-    - **GitHub Metadata & SPDX Licenses**: 2,231 / 2,321 (96.1%) repositories tracked (1,738 with verified open-source licenses)
+    - **V1 Base Archive**: 21,981 total resources indexed since 2018.
+    - **V2 Elite Selection**: 17,787 curated references (80.9% density ratio).
+    - **Verified Online Links**: 13,614 / 17,787 (76.5%)
+    - **Fresh Ecosystem Signal (2025–2026)**: 4,875 recently published or actively maintained resources.
+    - **Deep AI Architectural Summaries**: 12,687 / 17,787 (71.3%) *(+5,100 baseline-mapped entries queued for progressive refresh)*
+    - **GitHub Metadata & SPDX Licenses**: 2,232 / 2,322 (96.1%) repositories tracked (1,741 with verified open-source licenses)
     - **CNCF Landscape Projects Tracked**: 64 projects (Graduated, Incubating, Sandbox)
     - **OKF v0.3 & AI Endpoints**: [`/llms.txt`](/llms.txt) · [`/llms-full.txt`](/llms-full.txt) · [`/api/index.json`](/api/index.json) · [`/api/blueprints.json`](/api/blueprints.json)
 
@@ -5385,7 +5385,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 <div class="devops-stack-showcase" markdown="1">
   <div class="devops-stack-toolbar" markdown="1">
 
-<span class="devops-stack-badge">Open Lakehouse · Iceberg &amp; Delta UniForm · Unity &amp; Polaris · Databricks · Snowflake · Fabric · BigQuery · ClickHouse &amp; Trino</span>
+<span class="devops-stack-badge">Open Lakehouse · Iceberg &amp; Delta UniForm · Unity &amp; Polaris · Databricks · Snowflake · Fabric · BigQuery · ClickHouse, Trino &amp; Airflow 3</span>
 
 [🏛️ Open Full-Page Diagram ↗](images/nubenetes_cloud_data_lakehouse_platforms_ecosystem.svg){: .devops-stack-fullscreen target="_blank" rel="noopener noreferrer" }
 
@@ -5402,7 +5402,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 </div>
 
 1. **DevOps Mental Model (`OLTP → Iceberg/Delta → Catalog → Stateless Compute`)**: Object storage replaces proprietary disk silos, **Apache Iceberg / Delta UniForm** brings ACID + Time Travel to Parquet, **Unity Catalog / Apache Polaris** acts as `etcd`/RBAC, and ephemeral compute suspends to `€0.00`.
-2. **Cloud SaaS vs. On-Premises Sovereign K8s**: Databricks and Snowflake control planes are public-cloud SaaS only; for air-gapped/EU sovereign clusters, run **MinIO/Ceph S3 + Iceberg + Apache Polaris + Trino / ClickHouse Operator / Kubeflow Spark Operator + dbt + Dagster** on Kubernetes.
+2. **Cloud SaaS vs. On-Premises Sovereign K8s &amp; OpenShift 5**: Databricks and Snowflake control planes are public-cloud SaaS only; for air-gapped/EU sovereign clusters, run **MinIO/Ceph S3 + Iceberg + Apache Polaris + Trino / ClickHouse Operator / Kubeflow Spark Operator + dbt + Apache Airflow 3 / Dagster** on Kubernetes or **Red Hat OpenShift 5**.
 3. **Production Pitfall &amp; IaC Rule**: Lock compute + storage in the same region via VPC/PrivateLink endpoints (avoid cross-region egress), manage infrastructure via Terraform/OpenTofu, and standardize on open Iceberg/UniForm tables to prevent vendor lock-in.
 
 👉 [**Explore the full 8-platform comparison matrix in Cloud Data Platforms and Open Lakehouse →**](lakehouse-data-platforms.md#architectural-blueprint-cloud-data-platforms-and-open-lakehouse-for-devops-sre-kubernetes-and-ai-architects)
@@ -6007,20 +6007,22 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-1" href="/tags/#cicd" title="5 resources">Cicd<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#cloud-ai" title="100 resources">CLOUD-AI<span class="v2-heat-n">100</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#code-generation" title="3 resources">Code-Generation<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-6" href="/tags/#community-tool" title="8227 resources">Community-Tool<span class="v2-heat-n">8227</span></a>
+<a class="v2-heat-tag v2-heat-6" href="/tags/#community-tool" title="8225 resources">Community-Tool<span class="v2-heat-n">8225</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#compliance" title="3 resources">Compliance<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#computer-use" title="3 resources">Computer-Use<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#computer-vision" title="5 resources">Computer-Vision<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#cost-optimization" title="4 resources">Cost-Optimization<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#cuda" title="12 resources">Cuda<span class="v2-heat-n">12</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#data" title="21 resources">Data<span class="v2-heat-n">21</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#data-center" title="4 resources">Data-Center<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#data-engineering" title="6 resources">Data-Engineering<span class="v2-heat-n">6</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#data-platform" title="42 resources">Data-Platform<span class="v2-heat-n">42</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#databricks" title="12 resources">Databricks<span class="v2-heat-n">12</span></a>
-<a class="v2-heat-tag v2-heat-5" href="/tags/#de-facto-standard" title="1342 resources">De Facto Standard<span class="v2-heat-n">1342</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#data-platform" title="5 resources">Data-Platform<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#databricks" title="3 resources">Databricks<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-5" href="/tags/#de-facto-standard" title="1345 resources">De Facto Standard<span class="v2-heat-n">1345</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#devsecops" title="5 resources">Devsecops<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#digital-twin" title="5 resources">Digital-Twin<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#distributed-training" title="3 resources">Distributed-Training<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#documentation" title="20 resources">Documentation<span class="v2-heat-n">20</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#dra" title="3 resources">Dra<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-4" href="/tags/#drp-resilience" title="269 resources">DRP-RESILIENCE<span class="v2-heat-n">269</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#ebpf" title="84 resources">EBPF<span class="v2-heat-n">84</span></a>
@@ -6029,7 +6031,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-1" href="/tags/#embeddings" title="4 resources">Embeddings<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-5" href="/tags/#emerging" title="967 resources">Emerging<span class="v2-heat-n">967</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#enterprise-ai" title="4 resources">Enterprise-Ai<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-5" href="/tags/#enterprise-stable" title="1398 resources">Enterprise-Stable<span class="v2-heat-n">1398</span></a>
+<a class="v2-heat-tag v2-heat-5" href="/tags/#enterprise-stable" title="1399 resources">Enterprise-Stable<span class="v2-heat-n">1399</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#etcd" title="3 resources">Etcd<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#evaluation" title="10 resources">Evaluation<span class="v2-heat-n">10</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#fde" title="11 resources">FDE<span class="v2-heat-n">11</span></a>
@@ -6054,12 +6056,12 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-1" href="/tags/#healthcare" title="3 resources">Healthcare<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#hpc" title="4 resources">Hpc<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#hypervisor" title="106 resources">HYPERVISOR<span class="v2-heat-n">106</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#iac" title="68 resources">IAC<span class="v2-heat-n">68</span></a>
+<a class="v2-heat-tag v2-heat-3" href="/tags/#iac" title="55 resources">IAC<span class="v2-heat-n">55</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#inference-optimization" title="3 resources">Inference-Optimization<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#infrastructure" title="4 resources">Infrastructure<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#knowledge-graph" title="5 resources">Knowledge-Graph<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#kubernetes" title="37 resources">Kubernetes<span class="v2-heat-n">37</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#lakehouse" title="42 resources">Lakehouse<span class="v2-heat-n">42</span></a>
+<a class="v2-heat-tag v2-heat-3" href="/tags/#lakehouse" title="44 resources">Lakehouse<span class="v2-heat-n">44</span></a>
 <a class="v2-heat-tag v2-heat-4" href="/tags/#legacy" title="678 resources">Legacy<span class="v2-heat-n">678</span></a>
 <a class="v2-heat-tag v2-heat-4" href="/tags/#llm" title="300 resources">LLM<span class="v2-heat-n">300</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#llm-ops" title="3 resources">Llm-Ops<span class="v2-heat-n">3</span></a>
@@ -6110,7 +6112,6 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-2" href="/tags/#simulation" title="9 resources">Simulation<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#skills" title="6 resources">Skills<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#slm" title="3 resources">Slm<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#snowflake" title="12 resources">Snowflake<span class="v2-heat-n">12</span></a>
 <a class="v2-heat-tag v2-heat-4" href="/tags/#sovereign-eu" title="205 resources">SOVEREIGN-EU<span class="v2-heat-n">205</span></a>
 <a class="v2-heat-tag v2-heat-4" href="/tags/#spanish-content" title="214 resources">Spanish<span class="v2-heat-n">214</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#sre" title="11 resources">SRE<span class="v2-heat-n">11</span></a>

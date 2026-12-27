@@ -72,6 +72,9 @@ LAKEHOUSE_FILTER_KEYWORDS = (
     "snowpark",
     "cortex",
     "mosaic ai",
+    "airflow",
+    "astronomer",
+    "openlineage",
 )
 
 PAGE_PILLAR_ROUTING: Dict[str, List[Tuple[str, Tuple[str, ...]]]] = {
@@ -90,7 +93,7 @@ PAGE_PILLAR_ROUTING: Dict[str, List[Tuple[str, Tuple[str, ...]]]] = {
     "lakehouse-data-platforms": [
         ("formats", ("iceberg", "delta", "hudi", "polaris", "unity catalog", "unitycatalog", "catalog", "nessie", "lakekeeper")),
         ("olap", ("clickhouse", "trino", "starrocks", "doris", "spark-operator", "spark operator", "pinot", "druid")),
-        ("transform", ("duckdb", "dbt", "sqlmesh", "dagster", "airflow", "polars", "datafusion")),
+        ("transform", ("duckdb", "dbt", "sqlmesh", "dagster", "airflow", "polars", "datafusion", "openlineage", "astronomer")),
         ("cloud", ("bigquery", "redshift", "fabric", "onelake", "s3 tables", "lakehouse")),
     ],
 }
@@ -106,7 +109,10 @@ def classify_lakehouse_target(repo_meta: Dict[str, Any]) -> Tuple[str, str]:
         ]
     ).lower()
 
-    if "databricks" in haystack and "snowflake" not in haystack:
+    full_name_lower = str(repo_meta.get("full_name") or "").lower()
+    if any(k in full_name_lower for k in ("airflow", "dagster", "openlineage")) and not any(k in full_name_lower for k in ("databricks", "snowflake")):
+        page_slug = "lakehouse-data-platforms"
+    elif "databricks" in haystack and "snowflake" not in haystack:
         page_slug = "databricks"
     elif any(k in haystack for k in ("snowflake", "snowpark", "cortex analyst", "apache/polaris")):
         page_slug = "snowflake"

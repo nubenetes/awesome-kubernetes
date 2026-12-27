@@ -4,16 +4,16 @@
   "title": "Cloud Data Platforms & Open Lakehouse",
   "dimension": "Data & Advanced Analytics",
   "url": "https://nubenetes.com/lakehouse-data-platforms/",
-  "resource_count": 22,
-  "fresh_2025_2026_count": 22,
+  "resource_count": 24,
+  "fresh_2025_2026_count": 24,
   "top_tags": [
-    "[DATA-PLATFORM]",
     "[LAKEHOUSE]",
     "[DE FACTO STANDARD]",
+    "[DATA]",
+    "[DOCUMENTATION]",
+    "[DATA-PLATFORM]",
     "[ENTERPRISE-STABLE]",
-    "[IAC]",
     "[CLOUD-AI]",
-    "[COMMUNITY-TOOL]",
     "[DATABRICKS]"
   ],
   "resources": [
@@ -21,28 +21,42 @@
       "title": "ClickHouse Real-Time OLAP",
       "url": "https://github.com/ClickHouse/ClickHouse",
       "year": "2026",
-      "stars": 1,
+      "stars": 5,
       "gh_stars": 51791,
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[DATA-PLATFORM]",
+        "[DATA]",
         "[DE FACTO STANDARD]",
-        "[IAC]",
         "[LAKEHOUSE]"
       ],
       "summary": "High-performance open-source columnar DBMS (`Apache-2.0`) delivering sub-second aggregations across billions of rows for real-time BI, observability (logs, metrics, OpenTelemetry traces), and security telemetry. Runs smoothly both on managed cloud and self-hosted on Kubernetes or bare-metal Linux."
     },
     {
+      "title": "Apache Airflow 3 Workflow and Data Orchestrator",
+      "url": "https://github.com/apache/airflow",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 48095,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DATA]",
+        "[DE FACTO STANDARD]",
+        "[LAKEHOUSE]"
+      ],
+      "summary": "Industry-standard open-source workflow orchestrator (`Apache-2.0`) powering heterogeneous cross-system data and AI pipelines. Airflow 3.x introduces event-driven `@asset` scheduling, an isolated Task Execution API decoupling workers from direct Metadata DB access, `KubernetesExecutor` / `@task.kubernetes`, OpenLineage metadata emission, and 1,500+ providers spanning Databricks, Snowflake, Spark, dbt, AWS, Azure, and GCP."
+    },
+    {
       "title": "DuckDB In-Process Analytical SQL Engine",
       "url": "https://github.com/duckdb/duckdb",
       "year": "2026",
-      "stars": 1,
-      "gh_stars": 44498,
+      "stars": 5,
+      "gh_stars": 44499,
       "gh_license": "MIT",
       "cncf_status": null,
       "tags": [
-        "[DATA-PLATFORM]",
+        "[DATA]",
         "[DE FACTO STANDARD]",
         "[LAKEHOUSE]"
       ],
@@ -52,44 +66,28 @@
       "title": "Dagster Asset-Centric Data Orchestrator",
       "url": "https://github.com/dagster-io/dagster",
       "year": "2026",
-      "stars": 1,
+      "stars": 5,
       "gh_stars": 16591,
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[DATA-PLATFORM]",
+        "[DATA]",
         "[DE FACTO STANDARD]",
         "[LAKEHOUSE]"
       ],
       "summary": "Declarative Python orchestrator (`Apache-2.0`) modeling pipelines as typed software-defined data assets with built-in lineage, partitions, freshness SLAs, Kubernetes run launchers, and native integrations for dbt, Databricks, Snowflake, Spark, and Iceberg."
     },
     {
-      "title": "Apache Doris Real-Time Analytical DB",
-      "url": "https://github.com/apache/doris",
-      "year": "2026",
-      "stars": 1,
-      "gh_stars": 16360,
-      "gh_license": "Apache-2.0",
-      "cncf_status": null,
-      "tags": [
-        "[DATA-PLATFORM]",
-        "[DE FACTO STANDARD]",
-        "[LAKEHOUSE]"
-      ],
-      "summary": "Open-source MPP real-time data warehouse (`Apache-2.0`) uniting high-throughput stream ingestion, inverted full-text indexes, and federated lakehouse querying with straightforward MySQL-protocol compatibility and official Kubernetes Operator support."
-    },
-    {
       "title": "dbt (Data Build Tool)",
       "url": "https://github.com/dbt-labs/dbt",
       "year": "2026",
-      "stars": 1,
+      "stars": 5,
       "gh_stars": 14368,
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[DATA-PLATFORM]",
+        "[DATA]",
         "[DE FACTO STANDARD]",
-        "[IAC]",
         "[LAKEHOUSE]"
       ],
       "summary": "Industry-standard SQL transformation framework bringing software engineering practices—Git version control, modular CTEs, automated schema/data-quality tests, documentation, and CI/CD pull-request checks—to Snowflake, Databricks, BigQuery, Redshift, Fabric, Trino, and DuckDB."
@@ -98,61 +96,229 @@
       "title": "Trino Federated SQL Engine",
       "url": "https://github.com/trinodb/trino",
       "year": "2026",
-      "stars": 1,
+      "stars": 5,
       "gh_stars": 13629,
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[DATA-PLATFORM]",
+        "[DATA]",
         "[DE FACTO STANDARD]",
         "[LAKEHOUSE]"
       ],
       "summary": "Distributed ANSI SQL query engine (`Apache-2.0`) that executes fast interactive analytics across Apache Iceberg, Delta Lake, PostgreSQL, Kafka, S3, and MinIO without copying data into a proprietary store. Gold-standard engine for sovereign, air-gapped, and hybrid Kubernetes lakehouses."
     },
     {
-      "title": "StarRocks MPP Lakehouse Engine",
-      "url": "https://github.com/StarRocks/starrocks",
-      "year": "2026",
-      "stars": 1,
-      "gh_stars": 12379,
-      "gh_license": "Apache-2.0",
-      "cncf_status": null,
-      "tags": [
-        "[DATA-PLATFORM]",
-        "[ENTERPRISE-STABLE]",
-        "[LAKEHOUSE]"
-      ],
-      "summary": "Next-generation open-source MPP analytical database (`Apache-2.0`) combining ultra-fast vectorized queries over Iceberg/Hudi/Hive with real-time upserts and materialized views for high-concurrency customer-facing dashboards on Kubernetes."
-    },
-    {
       "title": "Apache Iceberg GitHub",
       "url": "https://github.com/apache/iceberg",
       "year": "2026",
-      "stars": 1,
+      "stars": 5,
       "gh_stars": 9522,
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[DATA-PLATFORM]",
+        "[DATA]",
         "[DE FACTO STANDARD]",
         "[LAKEHOUSE]"
       ],
       "summary": "Primary open-source repository (`Apache-2.0`) implementing the Iceberg table specification, Java/Python libraries, REST catalog client contracts, and connectors. Monitor releases for v3 format features including deletion vectors, variant types, and row lineage across analytical and AI workloads."
     },
     {
+      "title": "Amazon S3 Tables (Managed Iceberg)",
+      "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-tables.html",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[DOCUMENTATION]",
+        "[LAKEHOUSE]"
+      ],
+      "summary": "AWS documentation for S3 Table Buckets providing built-in Apache Iceberg storage with automated compaction, snapshot management, unreferenced file removal, and up to 3x faster query throughput across Athena, EMR, Spark, Redshift, and third-party Iceberg engines."
+    },
+    {
+      "title": "Apache Airflow Official Kubernetes Helm Chart and 3.x Docs",
+      "url": "https://airflow.apache.org/docs/helm-chart/stable/index.html",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[DOCUMENTATION]",
+        "[LAKEHOUSE]"
+      ],
+      "summary": "Official production Helm chart guide for running Apache Airflow on AKS, EKS, GKE, and Red Hat OpenShift (`restricted-v2` non-root SCC compatible), featuring `CeleryKubernetesExecutor` with KEDA autoscaling, GitSync/OCI DAG bundles, OIDC Workload Identity, and parity with managed cloud offerings (`AWS MWAA`, `Google Cloud Composer`, and `Microsoft Fabric Apache Airflow Jobs`)."
+    },
+    {
+      "title": "Apache Iceberg Documentation",
+      "url": "https://iceberg.apache.org/docs/latest",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[DOCUMENTATION]",
+        "[LAKEHOUSE]"
+      ],
+      "summary": "Official specification and engine integration guide for Apache Iceberg, the de facto open table format enabling ACID transactions, hidden partitioning, safe schema evolution, and time travel directly over Parquet files in cloud or on-premises object storage. Essential for multi-engine portability across Snowflake, Databricks, Trino, BigQuery, Redshift, and Spark."
+    },
+    {
+      "title": "Databricks Documentation",
+      "url": "https://docs.databricks.com/aws/en",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
+        "[DOCUMENTATION]",
+        "[LAKEHOUSE]"
+      ],
+      "summary": "Official platform documentation covering the Data Intelligence Platform across AWS, Azure (first-party), and GCP, including Unity Catalog, Delta Lake, Photon, Lakeflow ETL, Serverless SQL Warehouses, Asset Bundles, and Mosaic AI. See the dedicated [Databricks hub](databricks.md) for IaC and FinOps blueprints."
+    },
+    {
+      "title": "Google BigQuery and BigLake Documentation",
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CLOUD-AI]",
+        "[DE FACTO STANDARD]",
+        "[DOCUMENTATION]",
+        "[LAKEHOUSE]"
+      ],
+      "summary": "Official documentation for Google Cloud's serverless, petabyte-scale data warehouse with BigLake multi-cloud Apache Iceberg support, slot-based autoscaling FinOps, and native Vertex AI / BigQuery ML integration requiring zero cluster infrastructure management."
+    },
+    {
+      "title": "Microsoft Fabric and OneLake Overview",
+      "url": "https://learn.microsoft.com/en-us/fabric/fundamentals/microsoft-fabric-overview",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[DOCUMENTATION]",
+        "[LAKEHOUSE]"
+      ],
+      "summary": "Official Microsoft Learn overview of Fabric SaaS unified analytics uniting OneLake (Delta/Iceberg shortcuts), Spark data engineering, SQL data warehousing, Real-Time Intelligence, Power BI Direct Lake, and Fabric IQ semantic ontologies under Azure/Entra governance."
+    },
+    {
+      "title": "Kubeflow Spark Operator for Kubernetes",
+      "url": "https://github.com/kubeflow/spark-operator",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 3165,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DATA]",
+        "[DE FACTO STANDARD]",
+        "[LAKEHOUSE]",
+        "[MLOPS]"
+      ],
+      "summary": "Declarative Kubernetes operator (`Apache-2.0`) managing Apache Spark batch and streaming workloads via `SparkApplication` CRDs with full GitOps/Argo CD compatibility, dynamic executor scaling, and multi-tenant queue support on self-managed or cloud Kubernetes clusters."
+    },
+    {
+      "title": "ClickHouse Operator for Kubernetes",
+      "url": "https://github.com/ClickHouse/clickhouse-operator",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": 334,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DATA]",
+        "[DE FACTO STANDARD]",
+        "[LAKEHOUSE]"
+      ],
+      "summary": "Production-grade Kubernetes Operator (`Apache-2.0`, maintained by Altinity) automating sharded/replicated ClickHouse cluster lifecycle, storage provisioning, rolling upgrades, Prometheus metrics, and ClickHouse Keeper coordination on AKS, EKS, GKE, OpenShift, or on-premises clusters."
+    },
+    {
+      "title": "Apache Doris Real-Time Analytical DB",
+      "url": "https://github.com/apache/doris",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 16360,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DATA]",
+        "[DE FACTO STANDARD]",
+        "[LAKEHOUSE]"
+      ],
+      "summary": "Open-source MPP real-time data warehouse (`Apache-2.0`) uniting high-throughput stream ingestion, inverted full-text indexes, and federated lakehouse querying with straightforward MySQL-protocol compatibility and official Kubernetes Operator support."
+    },
+    {
+      "title": "StarRocks MPP Lakehouse Engine",
+      "url": "https://github.com/StarRocks/starrocks",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 12379,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DATA]",
+        "[ENTERPRISE-STABLE]",
+        "[LAKEHOUSE]"
+      ],
+      "summary": "Next-generation open-source MPP analytical database (`Apache-2.0`) combining ultra-fast vectorized queries over Iceberg/Hudi/Hive with real-time upserts and materialized views for high-concurrency customer-facing dashboards on Kubernetes."
+    },
+    {
       "title": "Apache Hudi GitHub",
       "url": "https://github.com/apache/hudi",
       "year": "2026",
-      "stars": 1,
+      "stars": 4,
       "gh_stars": 6421,
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[DATA-PLATFORM]",
+        "[DATA]",
         "[ENTERPRISE-STABLE]",
         "[LAKEHOUSE]"
       ],
       "summary": "Open-source lakehouse table format (`Apache-2.0`) engineered for high-frequency streaming upserts, record-level indexing, and Copy-on-Write / Merge-on-Read CDC ingestion directly from Kafka and transactional databases. Widely adopted in real-time fintech, ride-sharing, and event-driven architectures."
+    },
+    {
+      "title": "SQLMesh Data Transformation Framework",
+      "url": "https://github.com/SQLMesh/sqlmesh",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": 3400,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DATA]",
+        "[ENTERPRISE-STABLE]",
+        "[LAKEHOUSE]"
+      ],
+      "summary": "Modern open-source transformation engine (`Apache-2.0`) adding automatic column-level lineage, stateful incremental plans, zero-copy virtual data environments for PR previews, and transparent cost reduction compared to full table rebuilds in CI."
+    },
+    {
+      "title": "Amazon Redshift Serverless Documentation",
+      "url": "https://docs.aws.amazon.com/redshift/latest/mgmt/welcome.html",
+      "year": "2026",
+      "stars": 4,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[DOCUMENTATION]",
+        "[ENTERPRISE-STABLE]",
+        "[LAKEHOUSE]"
+      ],
+      "summary": "Official AWS guide to Redshift Provisioned and Serverless SQL analytics featuring tight IAM/VPC integration, Concurrency Scaling, Redshift Spectrum over S3/Glue, and zero-ETL pipelines from Amazon Aurora and DynamoDB."
     },
     {
       "title": "Unity Catalog Open Source",
@@ -171,38 +337,6 @@
       "summary": "Open-source multimodal catalog (`Apache-2.0`) unifying governance, fine-grained access control, and discovery across relational tables (Delta, Iceberg), unstructured volumes, ML models, and AI tools/functions. Lets platform teams standardize open metadata governance across Databricks, Spark, Trino, and DuckDB."
     },
     {
-      "title": "SQLMesh Data Transformation Framework",
-      "url": "https://github.com/SQLMesh/sqlmesh",
-      "year": "2026",
-      "stars": 1,
-      "gh_stars": 3400,
-      "gh_license": "Apache-2.0",
-      "cncf_status": null,
-      "tags": [
-        "[DATA-PLATFORM]",
-        "[ENTERPRISE-STABLE]",
-        "[IAC]",
-        "[LAKEHOUSE]"
-      ],
-      "summary": "Modern open-source transformation engine (`Apache-2.0`) adding automatic column-level lineage, stateful incremental plans, zero-copy virtual data environments for PR previews, and transparent cost reduction compared to full table rebuilds in CI."
-    },
-    {
-      "title": "Kubeflow Spark Operator for Kubernetes",
-      "url": "https://github.com/kubeflow/spark-operator",
-      "year": "2026",
-      "stars": 1,
-      "gh_stars": 3165,
-      "gh_license": "Apache-2.0",
-      "cncf_status": null,
-      "tags": [
-        "[DATA-PLATFORM]",
-        "[ENTERPRISE-STABLE]",
-        "[LAKEHOUSE]",
-        "[MLOPS]"
-      ],
-      "summary": "Declarative Kubernetes operator (`Apache-2.0`) managing Apache Spark batch and streaming workloads via `SparkApplication` CRDs with full GitOps/Argo CD compatibility, dynamic executor scaling, and multi-tenant queue support on self-managed or cloud Kubernetes clusters."
-    },
-    {
       "title": "Apache Polaris (Incubating)",
       "url": "https://github.com/apache/polaris",
       "year": "2026",
@@ -219,83 +353,6 @@
       "summary": "Open-source Apache Iceberg REST Catalog (`Apache-2.0`) enabling multi-engine interoperability with centralized RBAC, credential vending, and cross-cloud governance. Supported closely by Snowflake Open Catalog to eliminate single-engine lock-in over shared Iceberg datasets."
     },
     {
-      "title": "ClickHouse Operator for Kubernetes",
-      "url": "https://github.com/ClickHouse/clickhouse-operator",
-      "year": "2026",
-      "stars": 1,
-      "gh_stars": 334,
-      "gh_license": "Apache-2.0",
-      "cncf_status": null,
-      "tags": [
-        "[DATA-PLATFORM]",
-        "[DE FACTO STANDARD]",
-        "[IAC]",
-        "[LAKEHOUSE]"
-      ],
-      "summary": "Production-grade Kubernetes Operator (`Apache-2.0`, maintained by Altinity) automating sharded/replicated ClickHouse cluster lifecycle, storage provisioning, rolling upgrades, Prometheus metrics, and ClickHouse Keeper coordination on AKS, EKS, GKE, OpenShift, or on-premises clusters."
-    },
-    {
-      "title": "Amazon Redshift Serverless Documentation",
-      "url": "https://docs.aws.amazon.com/redshift/latest/mgmt/welcome.html",
-      "year": "2026",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]",
-        "[DATA-PLATFORM]",
-        "[LAKEHOUSE]"
-      ],
-      "summary": "Official AWS guide to Redshift Provisioned and Serverless SQL analytics featuring tight IAM/VPC integration, Concurrency Scaling, Redshift Spectrum over S3/Glue, and zero-ETL pipelines from Amazon Aurora and DynamoDB."
-    },
-    {
-      "title": "Amazon S3 Tables (Managed Iceberg)",
-      "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-tables.html",
-      "year": "2026",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]",
-        "[DATA-PLATFORM]",
-        "[LAKEHOUSE]"
-      ],
-      "summary": "AWS documentation for S3 Table Buckets providing built-in Apache Iceberg storage with automated compaction, snapshot management, unreferenced file removal, and up to 3x faster query throughput across Athena, EMR, Spark, Redshift, and third-party Iceberg engines."
-    },
-    {
-      "title": "Apache Iceberg Documentation",
-      "url": "https://iceberg.apache.org/docs/latest",
-      "year": "2026",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DATA-PLATFORM]",
-        "[DE FACTO STANDARD]",
-        "[LAKEHOUSE]"
-      ],
-      "summary": "Official specification and engine integration guide for Apache Iceberg, the de facto open table format enabling ACID transactions, hidden partitioning, safe schema evolution, and time travel directly over Parquet files in cloud or on-premises object storage. Essential for multi-engine portability across Snowflake, Databricks, Trino, BigQuery, Redshift, and Spark."
-    },
-    {
-      "title": "Databricks Documentation",
-      "url": "https://docs.databricks.com/aws/en",
-      "year": "2026",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[CLOUD-AI]",
-        "[DATA-PLATFORM]",
-        "[DE FACTO STANDARD]",
-        "[LAKEHOUSE]"
-      ],
-      "summary": "Official platform documentation covering the Data Intelligence Platform across AWS, Azure (first-party), and GCP, including Unity Catalog, Delta Lake, Photon, Lakeflow ETL, Serverless SQL Warehouses, Asset Bundles, and Mosaic AI. See the dedicated Databricks hub for IaC and FinOps blueprints."
-    },
-    {
       "title": "Delta Lake and UniForm Documentation",
       "url": "https://docs.delta.io/index.html",
       "year": "2026",
@@ -310,37 +367,6 @@
         "[LAKEHOUSE]"
       ],
       "summary": "Official docs for Delta Lake, featuring transaction logs, Liquid Clustering, deletion vectors, and Universal Format (UniForm) for zero-copy Iceberg metadata projection from a single set of Parquet files. Core storage layer behind Databricks Lakehouse and Microsoft Fabric OneLake."
-    },
-    {
-      "title": "Google BigQuery and BigLake Documentation",
-      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
-      "year": "2026",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[CLOUD-AI]",
-        "[DATA-PLATFORM]",
-        "[DE FACTO STANDARD]",
-        "[LAKEHOUSE]"
-      ],
-      "summary": "Official documentation for Google Cloud's serverless, petabyte-scale data warehouse with BigLake multi-cloud Apache Iceberg support, slot-based autoscaling FinOps, and native Vertex AI / BigQuery ML integration requiring zero cluster infrastructure management."
-    },
-    {
-      "title": "Microsoft Fabric and OneLake Overview",
-      "url": "https://learn.microsoft.com/en-us/fabric/fundamentals/microsoft-fabric-overview",
-      "year": "2026",
-      "stars": 1,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[DATA-PLATFORM]",
-        "[DE FACTO STANDARD]",
-        "[LAKEHOUSE]"
-      ],
-      "summary": "Official Microsoft Learn overview of Fabric SaaS unified analytics uniting OneLake (Delta/Iceberg shortcuts), Spark data engineering, SQL data warehousing, Real-Time Intelligence, Power BI Direct Lake, and Fabric IQ semantic ontologies under Azure/Entra governance."
     },
     {
       "title": "Snowflake Key Concepts and Architecture",
