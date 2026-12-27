@@ -399,6 +399,7 @@ class V2VisionEngine:
                 ("chatgpt", "LLMs & Assistants"),
             ],
             "agentic-ai-stack": [
+                ("lakehouse-data-platforms", "Cloud Data & Open Lakehouse"),
                 ("ai-agents-mcp", "AI Agents & MCP"),
                 ("ai-rag-okf", "RAG, OKF & Knowledge"),
                 ("ai-eng-app-frameworks", "AI Engineering: App Frameworks"),
@@ -419,6 +420,7 @@ class V2VisionEngine:
             "lakehouse-data-platforms": [
                 ("databricks", "Databricks & Lakehouse Platform"),
                 ("snowflake", "Snowflake AI Data Cloud"),
+                ("agentic-ai-stack", "Open-Source Agentic AI Stack"),
                 ("kubernetes-bigdata", "Kubernetes Big Data"),
                 ("databases", "Databases & CDC"),
                 ("message-queue", "Message Queue & Kafka"),
@@ -432,6 +434,7 @@ class V2VisionEngine:
             "databricks": [
                 ("lakehouse-data-platforms", "Cloud Data Platforms & Open Lakehouse"),
                 ("snowflake", "Snowflake AI Data Cloud"),
+                ("agentic-ai-stack", "Open-Source Agentic AI Stack"),
                 ("azure", "Microsoft Azure"),
                 ("aws", "AWS"),
                 ("terraform", "Terraform / OpenTofu"),
@@ -442,6 +445,7 @@ class V2VisionEngine:
             "snowflake": [
                 ("lakehouse-data-platforms", "Cloud Data Platforms & Open Lakehouse"),
                 ("databricks", "Databricks & Lakehouse Platform"),
+                ("agentic-ai-stack", "Open-Source Agentic AI Stack"),
                 ("databases", "Databases & Liquibase/CDC"),
                 ("terraform", "Terraform / OpenTofu"),
                 ("ai-agents-mcp", "AI Agents & MCP"),
@@ -6291,6 +6295,19 @@ class V2VisionEngine:
                 agentic_stack_overview = render_v2_agentic_stack_overview(load_agentic_stack_registry())
                 _body = agentic_stack_overview + _body
                 assert "The 4-Pillar Open-Source Agentic AI Stack" in _body, "Safety assertion failed: Agentic AI Stack overview skipped in V2 agentic-ai-stack.md!"
+
+            if f_name in ("lakehouse-data-platforms.md", "databricks.md", "snowflake.md"):
+                from src.lakehouse_stack_renderer import (
+                    load_lakehouse_stack_registry,
+                    render_v2_lakehouse_page_matrix,
+                )
+
+                _lh_matrix = render_v2_lakehouse_page_matrix(load_lakehouse_stack_registry(), f_name[:-3])
+                if _lh_matrix:
+                    _body = _lh_matrix + _body
+                    assert "Quick-Comparison Matrix and Automated Living Index" in _body, (
+                        f"Safety assertion failed: Lakehouse matrix skipped in V2 {f_name}!"
+                    )
 
             if f_name == "ocp5.md":
                 ocp5_blueprint = """
