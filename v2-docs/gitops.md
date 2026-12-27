@@ -157,7 +157,7 @@ spec:
 - **[External Secrets Operator (`ESO`)](https://external-secrets.io/latest/)** · **[Bitnami Sealed Secrets](https://github.com/bitnami-labs/sealed-secrets)** · **[Mozilla SOPS](https://getsops.io/)** · **[Secrets Store CSI Driver](https://secrets-store-csi-driver.sigs.k8s.io/)** — Authoritative GitOps secrets management engines.
 - **[Argo Rollouts](https://argoproj.github.io/argo-rollouts/)** · **[Flux CD](https://fluxcd.io/flux/)** · **[Flagger](https://docs.flagger.app/)** — CNCF Graduated GitOps and progressive delivery controllers.
 
-*Cross-Linked Hubs: [Argo CD v3.6 and Multi-Org Auth](argo.md#architectural-blueprint-argo-cd-multi-org-github-app-authentication-repo-creds-and-emu-migrations) · [Zero-Click-Ops CI/CD GitOps](gitops.md#architectural-blueprint-zero-click-ops-ci-and-cd-gitops-backstage-jenkins-job-dsl-and-argo-cd) · [Kubernetes Gateway API](kubernetes-networking.md).*
+*Cross-Linked Hubs: [Argo CD v3.6 and Multi-Org Auth](argo.md#architectural-blueprint-multi-organization-github-app-authentication-in-argo-cd-repo-creds-and-emu-migrations) · [Zero-Click-Ops CI/CD GitOps](gitops.md#architectural-blueprint-zero-click-ops-ci-and-cd-gitops-backstage-jenkins-job-dsl-and-argo-cd) · [Kubernetes Gateway API](kubernetes-networking.md).*
 
 ## Architectural Blueprint: Multi-Agent Kubernetes and IaC Operations (Zero Direct Production Write Under GitOps)
 
@@ -233,7 +233,7 @@ spec:
 - **[RKE2 Enterprise Kubernetes](https://github.com/rancher/rke2)** · **[Claude Code Overview](https://docs.anthropic.com/en/docs/claude-code/overview)** · **[Helm](https://helm.sh/docs/)** · **[GitHub Actions](https://docs.github.com/en/actions)** &amp; **[GHCR](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry)** — On-premises Kubernetes, CI build pipelines, and multi-agent coding runtime.
 - **[HashiCorp Vault](https://developer.hashicorp.com/vault/docs)** · **[External Secrets Operator](https://external-secrets.io/latest/)** · **[Gitleaks](https://github.com/gitleaks/gitleaks)** · **[Zabbix Manual](https://www.zabbix.com/documentation/current/en/manual)** · **[Velero](https://velero.io/docs/)** — Secretless runtime injection, Git leak scanning, monitoring, and backup protection.
 
-*Cross-Linked Hubs: [Argo CD v3.6 and Multi-Org Auth](argo.md#architectural-blueprint-argo-cd-multi-org-github-app-authentication-repo-creds-and-emu-migrations) · [GitOps Secrets Management (`ESO`/`SOPS`/`CSI`)](gitops.md#architectural-blueprint-gitops-secrets-management-compared-eso-vs-sealed-secrets-vs-sops-vs-secrets-store-csi) · [Kubernetes Backup and DR](kubernetes-backup-migrations.md#architectural-blueprint-kubernetes-backup-disaster-recovery-and-multi-region-resilience) · [AI Agents and MCP](ai-agents-mcp.md).*
+*Cross-Linked Hubs: [Argo CD v3.6 and Multi-Org Auth](argo.md#architectural-blueprint-multi-organization-github-app-authentication-in-argo-cd-repo-creds-and-emu-migrations) · [GitOps Secrets Management (`ESO`/`SOPS`/`CSI`)](gitops.md#architectural-blueprint-gitops-secrets-management-compared-eso-vs-sealed-secrets-vs-sops-vs-secrets-store-csi) · [Kubernetes Backup and DR](kubernetes-backup-migrations.md#architectural-blueprint-kubernetes-backup-disaster-recovery-and-multi-region-resilience) · [AI Agents and MCP](ai-agents-mcp.md).*
 
 
 

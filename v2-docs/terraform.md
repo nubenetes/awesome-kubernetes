@@ -118,7 +118,7 @@ module "virtual_network" {
 
 </center>
 
-*Official References &amp; Cross-Linked Hubs: **[Azure Verified Modules](https://azure.github.io/Azure-Verified-Modules/indexes/terraform/)** · **[Azure Managed DevOps Pools](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/overview)** · **[Terraform CLI](https://developer.hashicorp.com/terraform/cli/commands)** · **[OpenTofu](https://opentofu.org/docs/)** · **[GitHub Actions Azure OIDC](https://docs.github.com/en/actions/how-tos/security-for-github-actions/security-hardening-your-deployments/configuring-openid-connect-in-azure)** · [AI Agents in Azure DevOps and AKS](ai-agents-mcp.md#operating-hosted-ai-agents-on-customer-managed-aks-and-azure-devops-public-preview) · [Microsoft Azure](azure.md) · [DevSecOps](devsecops.md) · [GitHub Actions](github-actions.md).*
+*Official References &amp; Cross-Linked Hubs: **[Azure Verified Modules](https://azure.github.io/Azure-Verified-Modules/indexes/terraform/)** · **[Azure Managed DevOps Pools](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/overview)** · **[Terraform CLI](https://developer.hashicorp.com/terraform/cli/commands)** · **[OpenTofu](https://opentofu.org/docs/)** · **[GitHub Actions Azure OIDC](https://docs.github.com/en/actions/how-tos/security-for-github-actions/security-hardening-your-deployments/configuring-openid-connect-in-azure)** · [AI Agents in Azure DevOps and AKS](ai-agents-mcp.md#operating-hosted-ai-agents-on-customer-managed-aks-and-azure-devops-public-preview) · [Microsoft Azure](azure.md) · [DevSecOps](devsecops.md) · [GitHub Actions](cicd.md).*
 
 ## Architectural Blueprint: Multi-Region Azure Terraform and Azure DevOps — Simulated Stacks, Dual-Repo Lineage and azurerm v4 Modernization
 

@@ -34,7 +34,7 @@
      1. [PoC: ActiveMQ 5.x Monitoring with Telegraf Collector, Prometheus and Grafana Dashboard 10702](#poc-activemq-5x-monitoring-with-telegraf-collector-prometheus-and-grafana-dashboard-10702)
          1. [Deployment and Configuration](#deployment-and-configuration)
      2. [PoC: ActiveMQ Artemis Monitoring with Prometheus Metrics Plugin (Micrometer Collector) and Prometheus. Grafana Dashboard not available](#poc-activemq-artemis-monitoring-with-prometheus-metrics-plugin-micrometer-collector-and-prometheus-grafana-dashboard-not-available)
-         1. [Deployment and Configuration](#deployment-and-configuration-1)
+         1. [Deployment and Configuration](#deployment-and-configuration_1)
      3. [Validation of Artemis Broker Monitoring with JMeter](#validation-of-artemis-broker-monitoring-with-jmeter)
          1. [JMeter Example Test Plans](#jmeter-example-test-plans)
 16. [Prometheus and Azure](#prometheus-and-azure)

@@ -188,7 +188,7 @@ spec:
 - **[Talos Linux Website](https://www.talos.dev/)** · **[`siderolabs/talos`](https://github.com/siderolabs/talos)** · **[Cozystack PaaS](https://cozystack.io/)** — Immutable API-driven Kubernetes OS and open-source Talos + KubeVirt + Kamaji PaaS stack.
 - **[Cluster API Provider Proxmox (`CAPMOX`)](https://github.com/ionos-cloud/cluster-api-provider-proxmox)** — Declarative Kubernetes cluster orchestration atop Proxmox VE.
 
-*Cross-Linked Hubs: [OpenShift 5 Resource Hub](ocp5.md) · [Private Cloud Solutions](private-cloud-solutions.md) · [Kubernetes Storage (`Rook-Ceph` vs. `Longhorn`)](kubernetes-storage.md#architectural-blueprint-kubernetes-storage-comparison-rook-ceph-vs-longhorn-openebs-and-cloud-csi-drivers) · [Cluster API Infrastructure Providers](kubernetes-operators-controllers.md#architectural-blueprint-cluster-api-provider-comparison-dedicated-multi-cloud-and-bare-metal-vs-hosted-kaas).*
+*Cross-Linked Hubs: [OpenShift 5 Resource Hub](ocp5.md) · [VMware Exit and Virtualization](vmware-exit-virtualization.md) · [Kubernetes Storage (`Rook-Ceph` vs. `Longhorn`)](kubernetes-storage.md#architectural-blueprint-kubernetes-storage-comparison-rook-ceph-vs-longhorn-openebs-and-cloud-csi-drivers) · [Cluster API Infrastructure Providers](kubernetes-operators-controllers.md#architectural-blueprint-cluster-api-provider-comparison-dedicated-multi-cloud-and-bare-metal-vs-hosted-kaas).*
 
 
 

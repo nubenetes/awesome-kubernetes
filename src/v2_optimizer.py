@@ -2178,9 +2178,32 @@ class V2VisionEngine:
 
 
     def _render_compact_tag_link(self, l: Dict) -> str:
-        orig_file = l.get("original_file", "")
+        orig_file = os.path.basename(str(l.get("original_file", "") or ""))
+        if orig_file.endswith(".md"):
+            orig_slug = orig_file[:-3]
+            if orig_slug in self.redirect_only_merges:
+                orig_file = self.redirect_only_merges[orig_slug] + ".md"
+            elif orig_file == "uncategorized.md":
+                v2_locs = [
+                    os.path.basename(str(loc))
+                    for loc in (l.get("v2_locations") or [])
+                    if str(loc).endswith(".md") and os.path.basename(str(loc)) != "uncategorized.md"
+                ]
+                if v2_locs:
+                    orig_file = v2_locs[0]
+                else:
+                    item_tags = set(l.get("tags") or [])
+                    url_low = str(l.get("url") or "").lower()
+                    if "[GPU]" in item_tags or "[MLOPS]" in item_tags:
+                        orig_file = "mlops.md"
+                    elif "cloud.google.com" in url_low:
+                        orig_file = "GoogleCloudPlatform.md"
+                    elif "[LLM]" in item_tags or "[AI]" in item_tags:
+                        orig_file = "ai.md"
+                    else:
+                        orig_file = "devops.md"
         cat_link = ""
-        if orig_file:
+        if orig_file and orig_file != "uncategorized.md":
             cat_link = f" — *Go to [Section](./{orig_file})*"
 
         year = l.get("year")

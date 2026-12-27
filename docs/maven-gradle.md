@@ -12,7 +12,7 @@
     8. [Other Commands](#other-commands)
     9. [Docker Maven Plugin (fabric8)](#docker-maven-plugin-fabric8)
     10. [Fabric8 Maven Plugin (deprecated)](#fabric8-maven-plugin-deprecated)
-2. [Eclipse JKube (formerly known as Fabric8 Maven Plugin) - Kubernetes & OpenShift Maven and Gradle Plugins](#eclipse-jkube-formerly-known-as-fabric8-maven-plugin---kubernetes--openshift-maven-and-gradle-plugins)
+2. [Eclipse JKube (formerly known as Fabric8 Maven Plugin) - Kubernetes and OpenShift Maven and Gradle Plugins](#eclipse-jkube-formerly-known-as-fabric8-maven-plugin-kubernetes-and-openshift-maven-and-gradle-plugins)
 3. [Gradle](#gradle)
     1. [Gradle Cheat Sheets](#gradle-cheat-sheets)
 4. [SDKMAN](#sdkman)

@@ -27,7 +27,7 @@
     1. [How is OpenShift Container Platform Secured?](#how-is-openshift-container-platform-secured)
     2. [Security Context Constraints](#security-context-constraints)
         1. [Review Security Context Constraints](#review-security-context-constraints)
-    3. [OpenShift Network Model & Network Policy](#openshift-network-model--network-policy)
+    3. [OpenShift Network Model and Network Policy](#openshift-network-model-and-network-policy)
         1. [Network Security Zones](#network-security-zones)
         2. [OpenShift Route and OpenShift Ingress](#openshift-route-and-openshift-ingress)
         3. [OpenShift Egress](#openshift-egress)

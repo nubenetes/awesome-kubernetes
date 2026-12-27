@@ -13,7 +13,7 @@
     1. [Threadumps, Heapdumps and GC Analysis Tools](#threadumps-heapdumps-and-gc-analysis-tools)
 4. [Garbage Collection and Heap Offloading](#garbage-collection-and-heap-offloading)
 5. [Java Tracing Tools. JDK Flight Recorder](#java-tracing-tools-jdk-flight-recorder)
-6. [Cambios importantes en la gestión de memoria de Java 8 de Oracle (2014)](#cambios-importantes-en-la-gestión-de-memoria-de-java-8-de-oracle-2014)
+6. [Cambios importantes en la gestión de memoria de Java 8 de Oracle (2014)](#cambios-importantes-en-la-gestion-de-memoria-de-java-8-de-oracle-2014)
 7. [Slides](#slides)
 8. [Tweets](#tweets)
 
