@@ -307,6 +307,14 @@
 - [dev.to: Your Roadmap to Become a DevOps Engineer in 2021](https://dev.to/kodekloud/your-roadmap-to-become-a-devops-engineer-in-2020-i1n)
 - [techworld-with-nana.com: DevOps Roadmap 🌟](https://www.techworld-with-nana.com/devops-roadmap) A step by step guide outlining the most efficient path to become a DevOps engineer
 
+<center markdown="1">
+
+[![DevOps 2030 Strategic Premise — The Four High-Leverage Specialization Lanes by Nubenetes](images/nubenetes_devops_2030_four_lanes_architecture.svg)](https://dora.dev/research/2025/)
+
+</center>
+
+> **Nubenetes 2030 Strategic Premise ([V2 DevOps 2030 Blueprint](/devops/#architectural-blueprint-devops-2030-the-four-specialization-lanes-and-the-two-lane-mastery-rule) · [DORA 2025](https://dora.dev/research/2025/) · [CNCF Platforms](https://tag-app-delivery.cncf.io/whitepapers/platforms/) · [Google SRE](https://sre.google/sre-book/table-of-contents/)):** By 2030, generalist DevOps splits into **four high-leverage lanes** — **AI-Native DevOps**, **Platform Engineering**, **SRE and Security-as-Code**, and **Architect and Leadership**. Anchor deeply in **one primary lane plus one adjacent lane (two max)** and filter out tool-sprawl noise.
+
 ## APIOps
 
 - [dzone.com: What Is APIOps? How to Be Successful at It](https://dzone.com/articles/what-is-apiops-and-how-to-be-successful-at-apiops) This article compares APIOps to other X-Ops and what you can do in order to make your APIOps journey successful.

@@ -13,6 +13,15 @@ A curated list of awesome references collected since 2018. Microservices archite
 [![container_with_cars](images/container_with_cars.png)](https://www.cncf.io/certification/software-conformance) <br/>
 
 </center>
+
+> **Nubenetes 2030 Strategic Premise ([V2 DevOps 2030 Blueprint](/devops/#architectural-blueprint-devops-2030-the-four-specialization-lanes-and-the-two-lane-mastery-rule) · [DORA 2025](https://dora.dev/research/2025/) · [CNCF Platforms Whitepaper](https://tag-app-delivery.cncf.io/whitepapers/platforms/)):** Generic DevOps is splitting into **four high-leverage specialization lanes by 2030** — **(1) AI-Native DevOps** (governed agents run the pipelines once scripted by hand), **(2) Platform Engineering** (self-service Golden Paths replace reinvented infra), **(3) SRE and Security-as-Code** (reliability and policy become one job), and **(4) Architect and Leadership** (cross-cloud strategy, FinOps `€`, and people over raw YAML). **The Two-Lane Mastery Rule:** Strong profiles anchor deeply in **two lanes max** (`1 primary + 1 adjacent`); the rest is noise.
+
+<center markdown="1">
+
+[![DevOps 2030 Strategic Premise — The Four High-Leverage Specialization Lanes by Nubenetes](images/nubenetes_devops_2030_four_lanes_architecture.svg)](https://dora.dev/research/2025/)
+
+</center>
+
 ---
 
 ## Motivation

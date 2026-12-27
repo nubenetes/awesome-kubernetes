@@ -4,15 +4,15 @@ okf_version: "0.3"
 name: "Nubenetes Visual Architecture Blueprints Gallery"
 trust: verified
 freshness: active
-description: "Interactive visual catalog of all 100 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints."
+description: "Interactive visual catalog of all 101 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints."
 search:
   boost: 3
 ---
 
 # Visual Architecture Blueprints Gallery
 
-!!! info "100 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks"
-    Browse and filter all **100 Nubenetes vector SVG blueprints** by cloud ecosystem, engineering role, or domain track. Every card links directly to its full **Category Deep Dive** (comparison matrix, YAML/CLI patterns, and HTTP-200 official references), full-resolution vector SVG, and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
+!!! info "101 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks"
+    Browse and filter all **101 Nubenetes vector SVG blueprints** by cloud ecosystem, engineering role, or domain track. Every card links directly to its full **Category Deep Dive** (comparison matrix, YAML/CLI patterns, and HTTP-200 official references), full-resolution vector SVG, and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
 
 <div class="nb-bp-gallery" markdown="0">
 <div class="nb-bp-gallery-controls">
@@ -32,27 +32,27 @@ search:
 <option value="4">4. Infrastructure as Code, GitOps and Platform Engineering (17)</option>
 <option value="5">5. Observability and AIOps (11)</option>
 <option value="6">6. APIs, Messaging, Streaming and Enterprise Integration (14)</option>
-<option value="7">7. AI-Era Delivery, Methodologies and Engineering Roles (9)</option>
+<option value="7">7. AI-Era Delivery, Methodologies and Engineering Roles (10)</option>
 </select>
 </div>
 </div>
 <div class="nb-bp-pill-row" role="group" aria-label="Filter blueprints by Cloud, Role, or Companion Asset">
-<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">100</span></button>
+<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">101</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Azure" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Azure</span><span class="v2-pill-count">35</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="AWS" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">AWS</span><span class="v2-pill-count">20</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="GCP" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">GCP</span><span class="v2-pill-count">10</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; CNCF" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; CNCF</span><span class="v2-pill-count">77</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; CNCF" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; CNCF</span><span class="v2-pill-count">78</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="EU Sovereign &amp; On-Prem" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">EU Sovereign &amp; On-Prem</span><span class="v2-pill-count">21</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Platform &amp; IaC" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Platform &amp; IaC</span><span class="v2-pill-count">45</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; SRE" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; SRE</span><span class="v2-pill-count">66</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">83</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">52</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">84</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">53</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="FinOps &amp; Strategy" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">FinOps &amp; Strategy</span><span class="v2-pill-count">17</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Has Companion Video" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">📺 Video Series</span><span class="v2-pill-count">10</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Has GitHub Repo" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">🐙 GitHub Repo</span><span class="v2-pill-count">5</span></button>
 </div>
 <div class="v2-filter-stats">
-<span class="v2-stats-summary">Showing <strong id="nb-bp-visible">100</strong> of <strong>100</strong> blueprints</span>
+<span class="v2-stats-summary">Showing <strong id="nb-bp-visible">101</strong> of <strong>101</strong> blueprints</span>
 <button type="button" id="nb-bp-reset" class="v2-reset-btn" hidden>Reset filters</button>
 </div>
 </div>
@@ -1375,6 +1375,20 @@ search:
 <section class="nb-bp-track-section" data-track-section="7">
 <h2>Track 7: AI-Era Delivery, Methodologies and Engineering Roles</h2>
 <div class="nb-bp-grid">
+<article class="nb-bp-card" data-track="7" data-tags="Kubernetes &amp; CNCF|AI &amp; MLOps|Security &amp; Governance" data-svgs="/images/nubenetes_devops_2030_four_lanes_architecture.svg" data-bp-title="DevOps 2030 Strategic Blueprint: The Four Specialization Lanes and the Two-Lane Mastery Rule" data-deep-url="/devops/#architectural-blueprint-devops-2030-the-four-specialization-lanes-and-the-two-lane-mastery-rule" data-search="DevOps 2030 Strategic Blueprint: The Four Specialization Lanes and the Two-Lane Mastery Rule Unfolded 2030 Premise · 4 Specialization Lanes · Two-Lane Mastery Rule · Zero Ticket-Ops The generalist era of hand-scripting CI Bash, copy-pasting Helm YAML, and chasing ticket queues is ending. Between 2027 and 2030, autonomous agents, declarative control planes, and policy-as-code split Cloud-Native operations into four specialized... AI-Era Delivery, Methodologies and Engineering Roles Kubernetes &amp; CNCF AI &amp; MLOps Security &amp; Governance">
+<a class="nb-bp-card__visual" href="/images/nubenetes_devops_2030_four_lanes_architecture.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: DevOps 2030 Strategic Blueprint: The Four Specialization Lanes and the Two-Lane Mastery Rule"><img class="nb-bp-card__img" src="/images/nubenetes_devops_2030_four_lanes_architecture.svg" alt="DevOps 2030 Strategic Blueprint: The Four Specialization Lanes and the Two-Lane Mastery Rule" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<span class="nb-bp-card__badge">Unfolded 2030 Premise · 4 Specialization Lanes · Two-Lane Mastery Rule · Zero Ticket-Ops</span>
+</div>
+<h3 class="nb-bp-card__title">DevOps 2030 Strategic Blueprint: The Four Specialization Lanes and the Two-Lane Mastery Rule</h3>
+<p class="nb-bp-card__summary">The generalist era of hand-scripting CI Bash, copy-pasting Helm YAML, and chasing ticket queues is ending. Between 2027 and 2030, autonomous agents, declarative control planes, and policy-as-code split Cloud-Native operations into four specialized...</p>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/devops/#architectural-blueprint-devops-2030-the-four-specialization-lanes-and-the-two-lane-mastery-rule">📖 Deep Dive</a>
+<a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_devops_2030_four_lanes_architecture.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
 <article class="nb-bp-card" data-track="7" data-tags="EU Sovereign &amp; On-Prem|Platform &amp; IaC|Kubernetes &amp; SRE|AI &amp; MLOps|Security &amp; Governance|FinOps &amp; Strategy|Has Companion Video" data-svgs="/images/nubenetes_post_scrum_agentic_sdlc_blueprint.svg|/images/nubenetes_kanban_vs_scrum_vs_post_scrum_devops_sre_iac.svg|/images/nubenetes_ai_pm_2027_nine_capabilities.svg|/images/nubenetes_ai_software_factory_8_steps.svg" data-bp-title="Post-Scrum Methodologies and Role Evolution for AI-Agent Teams" data-deep-url="/project-management-methodology/#architectural-blueprint-post-scrum-methodologies-and-role-evolution-for-ai-agent-teams" data-search="Post-Scrum Methodologies and Role Evolution for AI-Agent Teams Kanban WIP · Post-Scrum · AI-DLC · SDD · Software / DevOps / SRE / IaC · DORA As highlighted by Javier Garzás (@javiergarzas), autonomous AI coding agents shift the delivery bottleneck from typing code to Spec-Driven Development (SDD), Context Engineering, WIP-capped PR/.tfplan verification, and platform stability (DORA 2025).... AI-Era Delivery, Methodologies and Engineering Roles EU Sovereign &amp; On-Prem Platform &amp; IaC Kubernetes &amp; SRE AI &amp; MLOps Security &amp; Governance FinOps &amp; Strategy Has Companion Video">
 <a class="nb-bp-card__visual" href="/images/nubenetes_post_scrum_agentic_sdlc_blueprint.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: Post-Scrum Methodologies and Role Evolution for AI-Agent Teams"><img class="nb-bp-card__img" src="/images/nubenetes_post_scrum_agentic_sdlc_blueprint.svg" alt="Post-Scrum Methodologies and Role Evolution for AI-Agent Teams" loading="lazy" decoding="async" /></a>
 <div class="nb-bp-card__body">
