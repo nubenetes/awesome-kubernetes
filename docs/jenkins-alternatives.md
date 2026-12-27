@@ -197,7 +197,7 @@
 
 ### ArgoCD
 
-- [ArgoCD](argocd.md) Declarative GitOps CD for Kubernetes
+- [ArgoCD](argo.md) Declarative GitOps CD for Kubernetes
 
 ### Tekton
 
