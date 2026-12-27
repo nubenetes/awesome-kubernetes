@@ -25,11 +25,11 @@ search:
 ## The 4-Pillar Open-Source Agentic AI Stack (24 Verified Repositories)
 
 !!! info "Decomposing Production Agentic AI for DevOps, Cloud and Platform Engineers"
-    Every repository below was live-verified (`HTTP 200 OK`) against the GitHub REST API on **2026-12-27** and mapped into the four composable layers of modern open-source Agentic AI: **Harnesses** (execution loops & sandboxes), **Skills** (portable `SKILL.md` capabilities), **Memory** (persistent code & decision graphs), and **Tools** (gateways, context compression & external connectors).
+    Every repository below was live-verified (`HTTP 200 OK`) against the GitHub REST API on **2026-12-27** and mapped into the four composable layers of modern open-source Agentic AI: **Harnesses** (execution loops & sandboxes), **Skills** (portable `SKILL.md` capabilities), **Memory** (persistent code & decision graphs), and **Tools** (gateways, context compression & external connectors). Updated monthly via bounded-slot multi-source curation (`6–8` active repos per pillar, max `2` net additions/month across GitHub, Hacker News, MCP Registry, official ecosystems, and practitioner RSS).
 
     - **Spelling fix applied:** `tt-ali/archify` returns `HTTP 404`; the canonical live repository is [**`tt-a1i/archify`**](https://github.com/tt-a1i/archify) (`Apache-2.0`).
     - **Canonical org transfers resolved:** `Hmbown/Codewhale` → [**`codewhale-hq/Codewhale`**](https://github.com/codewhale-hq/Codewhale) · `Egonex-AI/Understand-Anything` → [**`KnowifyLab/Understand-Anything`**](https://github.com/KnowifyLab/Understand-Anything) · `diegosouzapw/OmniRoute` → [**`cheaper-inference/OmniRoute`**](https://github.com/cheaper-inference/OmniRoute).
-    - **Maintenance & license advisories:** [**`esengine/DeepSeek-Reasonix`**](https://github.com/esengine/DeepSeek-Reasonix) is **archived as of 2026-11-12** (final release `v2.61.0`, `MIT`, tagged `[LEGACY]`). Three repositories (`CodexPlusPlus`, `OpenViking`, `World Monitor`) use **`AGPL-3.0`** — review strong-copyleft terms before commercial SaaS redistribution.
+    - **Maintenance & license advisories:** [**`esengine/DeepSeek-Reasonix`**](https://github.com/esengine/DeepSeek-Reasonix) is **archived as of 2026-11-12** (`MIT`, tagged `[LEGACY]`). 3 repositories (`CodexPlusPlus (Codex++)`, `OpenViking`, `World Monitor`) use **`AGPL-3.0`** — review strong-copyleft terms before commercial SaaS redistribution.
 
 ```mermaid
 flowchart LR
@@ -51,7 +51,7 @@ flowchart LR
     | [**codewhale-hq/Codewhale**](https://github.com/codewhale-hq/Codewhale) | `41k` | Rust | `MIT` | Active (`2026-12`) | Model-agnostic Rust agent (terminal/web/desktop) with ACP & multi-agent split |
     | [**BigPizzaV3/CodexPlusPlus**](https://github.com/BigPizzaV3/CodexPlusPlus) | `34k` | Rust | `AGPL-3.0` | Active (`2026-12`) | Unified extension host & local gateway for 50+ coding agents |
     | [**nanocoai/nanoclaw**](https://github.com/nanocoai/nanoclaw) | `31k` | TypeScript | `MIT` | Active (`2026-12`) | Container-isolated always-on assistants with Slack/ChatOps integration |
-    | [**esengine/DeepSeek-Reasonix**](https://github.com/esengine/DeepSeek-Reasonix) | `36k` | Go | `MIT` | **Archived (`2026-11`)** | Reference Go coding-agent architecture (final `v2.61.0`; forkable only) |
+    | [**esengine/DeepSeek-Reasonix**](https://github.com/esengine/DeepSeek-Reasonix) | `36k` | Go | `MIT` | **Archived (`2026-11`)** | Reference Go coding-agent architecture (final v2.61.0; forkable only) |
 
 === "2. Skills (6)"
 
@@ -62,7 +62,7 @@ flowchart LR
     | [**emilkowalski/skills**](https://github.com/emilkowalski/skills) | `69k` | Markdown | `MIT` | Active (`2026-12`) | UI, motion & design-engineering skills for IDPs and platform dashboards |
     | [**ayghri/i-have-adhd**](https://github.com/ayghri/i-have-adhd) | `68k` | Python | `MIT` | Active (`2026-12`) | Action-first, concise output formatting ideal for on-call incident triage |
     | [**alibaba/open-code-review**](https://github.com/alibaba/open-code-review) | `62k` | Go | `Apache-2.0` | Active (`2026-12`) | Hybrid deterministic + LLM code review catching NPE, XSS, SQLi & concurrency |
-    | [**virgiliojr94/book-to-skill**](https://github.com/virgiliojr94/book-to-skill) | `41k` | Python | `MIT` | Active (`2026-12`) | Convert runbooks, PDFs & books into progressive-disclosure `SKILL.md` packs |
+    | [**virgiliojr94/book-to-skill**](https://github.com/virgiliojr94/book-to-skill) | `41k` | Python | `MIT` | Active (`2026-12`) | Convert runbooks, PDFs & books into progressive-disclosure SKILL.md packs |
 
 === "3. Memory (6)"
 
@@ -81,7 +81,7 @@ flowchart LR
     | :--- | ---: | :--- | :--- | :--- | :--- |
     | [**Panniantong/Agent-Reach**](https://github.com/Panniantong/Agent-Reach) | `126k` | Python | `MIT` | Active (`2026-12`) | Unified zero-API-fee web & social search CLI for coding agents |
     | [**heygen-com/hyperframes**](https://github.com/heygen-com/hyperframes) | `115k` | TypeScript | `Apache-2.0` | Active (`2026-12`) | Agent-editable HTML-to-MP4 video framework for release & postmortem media |
-    | [**cheaper-inference/OmniRoute**](https://github.com/cheaper-inference/OmniRoute) | `97k` | TypeScript | `MIT` | Active (`2026-12`) | Unified `/v1` AI gateway: 541 providers, quota fallback, cache & compression |
+    | [**cheaper-inference/OmniRoute**](https://github.com/cheaper-inference/OmniRoute) | `97k` | TypeScript | `MIT` | Active (`2026-12`) | Unified /v1 AI gateway: 541 providers, quota fallback, cache & compression |
     | [**koala73/worldmonitor**](https://github.com/koala73/worldmonitor) | `96k` | TypeScript | `AGPL-3.0` | Active (`2026-12`) | Real-time OSINT intelligence dashboard, REST API & MCP server |
     | [**headroomlabs-ai/headroom**](https://github.com/headroomlabs-ai/headroom) | `83k` | Python | `Apache-2.0` | Active (`2026-12`) | Compresses logs, JSON & RAG chunks (60–95% fewer tokens) as proxy or MCP |
     | [**tinyfish-io/tinyfish-cookbook**](https://github.com/tinyfish-io/tinyfish-cookbook) | `2.4k` | TypeScript | `MIT` | Active (`2026-12`) | Practical starter recipes for web search, fetch & browser-agent flows |
