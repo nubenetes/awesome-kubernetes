@@ -797250,6 +797250,9 @@ https://github.com/ops0-ai/oxid:
   v2_locations:
   - terraform.md
   youtube_mosaic: {}
+  gh_stars: 90
+  gh_pushed: '2026-12-27T10:15:18Z'
+  gh_license: Apache-2.0
 https://github.com/NVIDIA/garak:
   title: NVIDIA Garak (LLM Vulnerability Scanner)
   description: "\U0001F31F - **Free (`$0` / `€0.00`, Apache-2.0)**. Open-source LLM
@@ -797293,6 +797296,9 @@ https://github.com/NVIDIA/garak:
   v2_locations:
   - ai.md
   youtube_mosaic: {}
+  gh_stars: 13420
+  gh_pushed: '2026-12-22T20:49:28Z'
+  gh_license: Apache-2.0
 https://labs.snowops.net:
   title: 'labs.snowops.net: SnowOps Labs, practise Kubernetes troubleshooting on a
     local cluster'
@@ -797366,6 +797372,9 @@ https://github.com/rahulwagh/kubernetes-ip-calculator:
   v2_locations:
   - kubernetes-tools.md
   youtube_mosaic: {}
+  gh_stars: 1
+  gh_pushed: '2026-12-14T08:32:25Z'
+  gh_license: MIT
 https://depot.dev/docs/container-builds/overview:
   title: 'Depot: Remote Container Builds'
   description: '- Hosted build service (commercial) that runs `docker build`, `docker
@@ -797876,6 +797885,9 @@ https://github.com/microsoft/mcp:
   v2_locations:
   - forward-deployed-engineering.md
   youtube_mosaic: {}
+  gh_stars: 3956
+  gh_pushed: '2026-12-25T06:30:19Z'
+  gh_license: MIT
 https://learn.microsoft.com/en-us/training/support/mcp:
   title: Microsoft Learn MCP Server Documentation
   description: "\U0001F31F - Official reference for connecting AI agents directly
@@ -798411,6 +798423,9 @@ https://github.com/kubevirt/containerized-data-importer:
   v2_locations:
   - vmware-exit-virtualization.md
   youtube_mosaic: {}
+  gh_stars: 545
+  gh_pushed: '2026-12-22T18:56:14Z'
+  gh_license: Apache-2.0
 https://github.com/kubevirt/hyperconverged-cluster-operator:
   title: 'GitHub: kubevirt/hyperconverged-cluster-operator (HCO)'
   description: "\U0001F31F - Umbrella operator simplifying single-CR installation,
@@ -798446,6 +798461,9 @@ https://github.com/kubevirt/hyperconverged-cluster-operator:
   v2_locations:
   - vmware-exit-virtualization.md
   youtube_mosaic: {}
+  gh_stars: 193
+  gh_pushed: '2026-12-25T06:16:40Z'
+  gh_license: Apache-2.0
 https://kubev2v.github.io/forklift-documentation:
   title: Konveyor Forklift (Upstream MTV) Official Documentation
   description: "\U0001F31F - Official documentation for the upstream Migration Toolkit
@@ -798519,6 +798537,9 @@ https://github.com/kubev2v/forklift:
   v2_locations:
   - vmware-exit-virtualization.md
   youtube_mosaic: {}
+  gh_stars: 220
+  gh_pushed: '2026-12-27T09:23:27Z'
+  gh_license: Apache-2.0
 https://github.com/kubev2v/forklift-console-plugin:
   title: 'GitHub: kubev2v/forklift-console-plugin'
   description: "\U0001F31F - OpenShift Web Console UI plugin enabling guided migration
@@ -798553,6 +798574,9 @@ https://github.com/kubev2v/forklift-console-plugin:
   v2_locations:
   - vmware-exit-virtualization.md
   youtube_mosaic: {}
+  gh_stars: 11
+  gh_pushed: '2026-12-27T09:13:50Z'
+  gh_license: Apache-2.0
 https://github.com/kubev2v/migration-planner:
   title: 'GitHub: kubev2v/migration-planner'
   description: "\U0001F31F - Open-source assessment engine ingesting RVTools `.xlsx`
@@ -798589,6 +798613,9 @@ https://github.com/kubev2v/migration-planner:
   v2_locations:
   - vmware-exit-virtualization.md
   youtube_mosaic: {}
+  gh_stars: 12
+  gh_pushed: '2026-12-27T07:21:23Z'
+  gh_license: Apache-2.0
 https://www.redhat.com/en/technologies/management/ansible:
   title: Red Hat Ansible Automation Platform
   description: "\U0001F31F - Enterprise automation plane integrating pre/post migration
@@ -798662,6 +798689,9 @@ https://github.com/openshift/oadp-operator:
   v2_locations:
   - vmware-exit-virtualization.md
   youtube_mosaic: {}
+  gh_stars: 95
+  gh_pushed: '2026-12-23T03:23:07Z'
+  gh_license: Apache-2.0
 https://github.com/kubevirt/kubevirt-velero-plugin:
   title: 'GitHub: kubevirt/kubevirt-velero-plugin'
   description: "\U0001F31F - Velero plugin enabling crash-consistent VM and PVC backup/restore
@@ -798698,6 +798728,9 @@ https://github.com/kubevirt/kubevirt-velero-plugin:
   v2_locations:
   - vmware-exit-virtualization.md
   youtube_mosaic: {}
+  gh_stars: 50
+  gh_pushed: '2026-12-21T10:38:23Z'
+  gh_license: Apache-2.0
 https://github.com/nmstate/kubernetes-nmstate:
   title: 'GitHub: nmstate/kubernetes-nmstate'
   description: "\U0001F31F - Declarative Kubernetes operator configuring Linux host
@@ -798733,6 +798766,9 @@ https://github.com/nmstate/kubernetes-nmstate:
   v2_locations:
   - vmware-exit-virtualization.md
   youtube_mosaic: {}
+  gh_stars: 294
+  gh_pushed: '2026-12-02T13:20:35Z'
+  gh_license: Apache-2.0
 https://github.com/openshift/cluster-kube-descheduler-operator:
   title: 'GitHub: openshift/cluster-kube-descheduler-operator'
   description: "\U0001F31F - Cluster rebalancing operator that triggers automated
@@ -798769,6 +798805,9 @@ https://github.com/openshift/cluster-kube-descheduler-operator:
   v2_locations:
   - vmware-exit-virtualization.md
   youtube_mosaic: {}
+  gh_stars: 84
+  gh_pushed: '2026-12-27T08:28:29Z'
+  gh_license: Apache-2.0
 https://docs.harvesterhci.io:
   title: SUSE Harvester HCI Documentation
   description: "\U0001F31F - Official installation, VLAN networking, Longhorn storage,
@@ -799965,27 +800004,36 @@ https://zipline.fast:
     containers, container jobs and OIDC tokens work without changes to the workflow.
     Billed by the millisecond of job time at $0.001 per vCPU-minute, so a job costs
     about 1/5 of what it does on GitHub-hosted runners.'
+  year: '2026'
+  stars: 3
   ai_summary: Managed Linux x86-64 runners for GitHub Actions (commercial). Each job
     gets a new virtual machine with its own kernel, deleted when the job ends, and
     the `runs-on` label sets its size from 2 to 64 vCPU. `actions/cache`, service
     containers, container jobs and OIDC tokens work without changes to the workflow.
     Billed by the millisecond of job time at $0.001 per vCPU-minute, so a job costs
     about 1/5 of what it does on GitHub-hosted runners.
-  year: '2026'
-  stars: 3
-  status: online
   language: English
   resource_type: Reference
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-27T11:57:29.765273+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - Engineering Pipeline
   - Jenkins Alternatives
   - GitHub Actions
+  tags:
+  - '[EMERGING]'
   v1_locations:
   - docs/jenkins-alternatives.md
   v2_locations:
   - jenkins-alternatives.md
-  addition_method: manual
-  discovered_at: '2026-12-27T11:57:29.765273+01:00'
-  tags:
-  - '[EMERGING]'
+  youtube_mosaic: {}
