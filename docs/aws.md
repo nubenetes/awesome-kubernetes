@@ -133,6 +133,14 @@ You can filter by topic using the toolbar above.
 
 - [==vladionescu.me: Scaling containers on AWS in 2022 (comparison)==](https://www.vladionescu.me/posts/scaling-containers-on-aws-in-2022)
 
+<center markdown="1">
+
+[![Gold-Standard Production Kubernetes on AWS — EKS Auto Mode Reference Architecture by Nubenetes](images/nubenetes_aws_eks_auto_mode_gold_standard_architecture.svg)](https://docs.aws.amazon.com/eks/latest/userguide/automode.html)
+
+</center>
+
+> **Architectural Blueprint ([V2 AWS Hub — Dual Diagrams & Nested Guide](/aws/#architectural-blueprint-gold-standard-production-kubernetes-on-aws-eks-auto-mode-karpenter-keda-argo-cd-and-self-managed-lgtm-2026-to-2027) · [EKS Auto Mode Docs](https://docs.aws.amazon.com/eks/latest/userguide/automode.html) · [Karpenter Docs](https://karpenter.sh/docs/)):** Gold-standard December 2026 production Kubernetes on AWS combining **Global Accelerator + WAF + ALB/Gateway API**, **EKS Auto Mode** (built-in Karpenter, Bottlerocket OS, Pod Identity, `~12%` fee breakeven math), **KEDA** latency/RPS scaling, **Argo CD v3.6**, **Kyverno + native CEL**, **self-managed LGTM + Grafana Alloy** backed by S3 VPC Gateway Endpoints (`€0.00` NAT tax), **RDS Proxy**, and the **2027 roadmap** (K8s `1.38/1.39` In-Place Resize & DRA, VPC Lattice, Graviton4/5).
+
 ## AWS Startup Collection. For startups building on AWS
 
 - [bitmovin: Improving Video Quality on the Web](https://medium.com/aws-activate-startup-blog/bitmovin-improving-video-quality-on-the-web-8670039c4334)

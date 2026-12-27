@@ -477,6 +477,148 @@ Ultimately, an AWS landing zone is not merely a multi-account layout—it is the
 
 *Cross-Linked Hubs: [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth) · [Terraform and IaC](terraform.md) · [DevSecOps](devsecops.md).*
 
+## Architectural Blueprint: Gold-Standard Production Kubernetes on AWS (EKS Auto Mode, Karpenter, KEDA, Argo CD and Self-Managed LGTM — 2026 to 2027)
+
+!!! info "Built for Lean Platform Teams — Low Toil, High Security, Predictable EUR Economics and 2027-Ready Primitives"
+    This reference architecture combines **[Amazon EKS Auto Mode](https://docs.aws.amazon.com/eks/latest/userguide/automode.html)** (AWS-managed core controllers, Bottlerocket OS, Pod Identity, native Load Balancing / **[Gateway API](https://gateway-api.sigs.k8s.io/)**, and built-in **[Karpenter](https://karpenter.sh/docs/)**) with **[KEDA](https://keda.sh/docs/2.21/)** event/latency scaling, **[Argo CD](https://argo-cd.readthedocs.io/en/stable/operator-manual/applicationset/)** (`App of Apps` + `ApplicationSets`), **[Kyverno](https://kyverno.io/docs/introduction/)** (+ native CEL admission), a **self-managed LGTM observability stack** fed by **[Grafana Alloy](https://grafana.com/docs/alloy/latest/)** onto S3 via **[VPC Gateway Endpoints](https://docs.aws.amazon.com/vpc/latest/privatelink/gateway-endpoints.html)** (`€0.00` NAT tax), and **[Amazon RDS Proxy](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/rds-proxy.html)** in front of Multi-AZ RDS PostgreSQL.
+
+### 1. Layered Reference Architecture Explained (Nested Categories)
+
+- **1. Global Edge, WAF Protection and Traffic Entry**
+    - **[AWS Global Accelerator](https://docs.aws.amazon.com/global-accelerator/latest/dg/what-is-global-accelerator.html) (Anycast Edge)**
+        - Provides static Anycast IP addresses that route user traffic onto the AWS backbone at the nearest edge location.
+        - Enables fast health-checked failover across Availability Zones or regions without DNS TTL delays.
+    - **[AWS WAF](https://docs.aws.amazon.com/waf/latest/developerguide/waf-chapter.html) (Edge Filtering in Front of ALB / Gateway)**
+        - **Rate Limiting:** Caps requests per client IP to blunt volumetric scraping and burst DDoS attacks.
+        - **SQL Injection (SQLi):** Drops malformed SQL payloads before they ever reach private application Pods or RDS.
+        - **Cross-Site Scripting (XSS):** Filters malicious script injection patterns in URIs, headers, and bodies.
+        - **IP Reputation and Bot Control:** Blocks known scanners, botnets, and suspicious automated traffic early.
+        - **Known Exploits (CVE Managed Rules):** Neutralizes critical payload signatures such as Log4Shell out of the box.
+    - **ALB and EKS Auto Mode Native [Gateway API](https://gateway-api.sigs.k8s.io/)**
+        - Terminates TLS cleanly inside the inbound public subnet and forwards only validated traffic into private EKS Pods.
+        - **December 2026 Upgrade:** Prefer **`Gateway` / `HTTPRoute` / `GRPCRoute`** over the feature-frozen `Ingress` API via **[EKS Auto Mode Networking](https://docs.aws.amazon.com/eks/latest/userguide/auto-networking.html)** — zero separate AWS Load Balancer Controller Helm chart to maintain.
+- **2. AWS-Managed EKS Auto Mode Control Layer and Karpenter Compute**
+    - **Why EKS Auto Mode Instead of Self-Managed Critical Controllers**
+        - Offloads six undifferentiated control-plane add-ons to AWS: **Load Balancing (ALB/NLB/Gateway API)**, **VPC CNI + Network Policies**, **built-in Karpenter**, **CoreDNS**, **EBS CSI (`gp3`)**, and **[EKS Pod Identity](https://docs.aws.amazon.com/eks/latest/userguide/pod-identities.html)**.
+        - Runs immutable **Bottlerocket OS** nodes with SELinux enforcing, zero SSH/SSM attack surface, and an AWS-enforced **21-day maximum node lifetime** for continuous CVE patching.
+        - Removes the need to maintain a separate `2–3` node multi-AZ "critical system" node group with topology spreads just to keep cluster add-ons alive.
+    - **Why Built-In [Karpenter](https://docs.aws.amazon.com/eks/latest/best-practices/karpenter.html) Over Cluster Autoscaler**
+        - Provisions right-sized EC2 instances in sub-minute cycles directly from `kube-scheduler` `Pending` Pod demand rather than waiting on rigid EC2 Auto Scaling Groups.
+        - Lets teams pick **Spot vs. On-Demand** and **AMD64 vs. Graviton4 ARM64** (or both) using declarative `NodePool` constraints and a simple Pod `nodeSelector`.
+        - Continuously **consolidates** underutilized nodes while respecting `PodDisruptionBudgets` (`PDBs`).
+    - **Honest FinOps Math (`~12%` Auto Mode Fee Check)**
+        - EKS Auto Mode charges an additional management fee (roughly **`~12%` on the On-Demand EC2 equivalent rate**), which is **not** discounted by Savings Plans or Reserved Instances.
+        - **Breakeven Guidance:** Strongly net-positive for **lean teams (`1–3` platform engineers, `< 50` nodes)** where saved system-node spend and patching toil outweigh the fee; re-benchmark against classic self-managed Karpenter at **`100+` nodes** or heavy GPU clusters.
+- **3. Event-Driven Autoscaling, GitOps and Policy-as-Code**
+    - **Why [KEDA](https://keda.sh/docs/2.21/) Instead of CPU-Only HPA**
+        - Classic CPU-based HPA reacts **after** saturation; if strict container CPU limits are set, Linux **CFS throttling** stalls requests *before* replacement Pods finish booting.
+        - Scale directly on **request rate (`RPS`)**, **`p95` latency** (via Prometheus/Mimir PromQL), **SQS/Kafka queue lag**, or cron windows — supporting native **`0→N` scale-to-zero** for async workers.
+        - Always set a realistic `maxReplicaCount` so traffic spikes cannot exhaust downstream database connections.
+        - Keep **Metrics Server** deployed solely for baseline `kubectl top` and legacy CPU/memory HPA targets.
+    - **Why [Argo CD](https://argo-cd.readthedocs.io/en/stable/operator-manual/cluster-bootstrapping/) (`App of Apps` + [`ApplicationSets`](https://argo-cd.readthedocs.io/en/stable/operator-manual/applicationset/))**
+        - Establishes Git as the single source of truth for workloads, Helm add-ons, policies, and dashboards with instant drift visibility and alerting.
+        - **`App of Apps` + `ApplicationSets`** stamp consistent clusters and environments without copy-pasting manifests or running click-ops upgrades.
+        - **December 2026 Upgrade (Argo CD v3.6):** Enables **Server-Side Diff by default** (catching admission webhook rejections before sync), cuts controller RAM by **`~70%`**, and adds native health checks for `Kyverno`, `Velero`, `CloudNativePG`, `KServe`, and Gateway API `TLSRoute`.
+    - **[Kyverno](https://kyverno.io/docs/introduction/) + Native CEL + Secrets Management**
+        - Combine **Kubernetes native `CEL ValidatingAdmissionPolicy`** (sub-millisecond in-API-server enforcement) with **Kyverno** for mutation, generation, and Cosign image-signature verification.
+        - Pair with **EKS Pod Identity** (retiring brittle IRSA OIDC thumbprint annotations) and External Secrets Operator synced from AWS Secrets Manager / Parameter Store.
+- **4. Self-Managed LGTM Observability Stack and Grafana Alloy**
+    - **Why Self-Manage 6+ Workloads Despite the Upfront Effort**
+        - Managed SaaS observability per-GB ingest bills routinely outgrow compute spend itself.
+        - Once stabilized via modular Grafana Helm charts, **self-managed LGTM cuts observability spend `60–80%`** with predictable EUR (`€`) unit economics and zero vendor lock-in.
+    - **Recommended Isolation and Telemetry Pipeline**
+        - **Dedicated Tainted NodePool:** Run **`Prometheus`/`Mimir`** (metrics), **`Loki`** (logs), **`Tempo`** (traces), **`Grafana`** (dashboards/alerting), and **Metrics Server** on dedicated **On-Demand Graviton4** nodes so noisy application spikes never blind observability.
+        - **Replace Promtail With [Grafana Alloy](https://grafana.com/docs/alloy/latest/):** Deploy Alloy as a DaemonSet to collect node logs, Prometheus scrapes, and OTel traces in one unified OpenTelemetry-native collector (add Gateway Tail Sampling to cut trace volume **`40–70%`**).
+        - **Object Storage + Zero-NAT Egress:** Persist **[Loki](https://grafana.com/docs/loki/latest/)**, **[Tempo](https://grafana.com/docs/tempo/latest/)**, and **[Mimir](https://grafana.com/docs/mimir/latest/)** blocks on **Amazon S3** routed through **[S3 VPC Gateway Endpoints](https://docs.aws.amazon.com/vpc/latest/privatelink/gateway-endpoints.html)** to eliminate per-GB NAT Gateway processing fees (**`€0.00` NAT tax**).
+        - **Actionable Alerting:** Route SLO burn-rate and health alerts directly to **Microsoft Teams, Slack, or PagerDuty** webhooks.
+- **5. Private Data Tier, Outbound Egress and 2027 Evolution Roadmap**
+    - **Outbound Public Subnet:** Route third-party internet API egress through NAT Gateway, while keeping S3, DynamoDB, and ECR traffic on VPC Endpoints.
+    - **[Amazon RDS Proxy](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/rds-proxy.html) + Multi-AZ RDS PostgreSQL**
+        - Absorbs rapid connection churn when **KEDA** and **Karpenter** scale stateless Pods up and down, preventing `max_connections` exhaustion.
+        - Enables IAM-authenticated database access via **EKS Pod Identity** and speeds Multi-AZ failover recovery.
+    - **What Comes Next in 2027 (4 Shifts to Design for Today)**
+        - **Kubernetes `1.38 / 1.39` Natives:** **In-Place Pod Vertical Scaling (GA)** adjusts CPU/RAM without restarts; **DRA Partitionable Devices (GA)** improves GPU sharing; `KEP-3541` (`StatefulSet Recreate`) and `KEP-4960` (`stopSignal`).
+        - **Expanded Managed Platform Layer:** EKS `NodeClass` `advancedCompute` tuning (kubelet/sysctl without custom AMIs) and continued migration of cluster add-ons and GitOps capabilities off worker nodes.
+        - **VPC Lattice and AI Inference Routing:** Sidecarless multi-cluster connectivity via **Gateway API**, plus **Gateway API Inference Extension** for KV-cache prefix-aware LLM routing with `Kueue`.
+        - **Graviton4/5 Blended FinOps:** Ship multi-arch (`linux/amd64` + `linux/arm64`) container images across apps and LGTM to capture **`~20–30%` better price-performance** in euros (`€`).
+
+### 2. Core Architectural Decision and FinOps Trade-Off Matrix
+
+| Decision Area | Recommended Default (Lean Prod, Dec 2026) | Alternative / When to Switch | Key Trade-Off to Track |
+| :--- | :--- | :--- | :--- |
+| **Compute Management** | **[EKS Auto Mode](https://docs.aws.amazon.com/eks/latest/userguide/automode.html)** (built-in Karpenter + Bottlerocket + Pod Identity) | Classic self-managed Karpenter + Managed Node Groups | **`~12%` On-Demand compute fee** vs. `2–3` critical system nodes + patching/add-on SRE toil |
+| **Ingress / L7 Routing** | **Native [Gateway API](https://gateway-api.sigs.k8s.io/)** (`Gateway` / `HTTPRoute`) | Existing ALB `Ingress` (legacy apps only) | Future-proof multi-cloud standard; classic `Ingress` is feature-frozen |
+| **Workload Autoscaling** | **[KEDA](https://keda.sh/docs/2.21/)** (`RPS`, `p95` latency, queue lag, `0→N`) | Native CPU/RAM HPA (steady, predictable APIs) | Prevents late scaling &amp; CFS throttling; requires Prometheus/Mimir PromQL or queue metrics |
+| **Observability Stack** | **Self-managed LGTM + [Grafana Alloy](https://grafana.com/docs/alloy/latest/) + S3 Gateway Endpoint** | Managed Grafana Cloud / Datadog SaaS | **`60–80%` lower cash spend** once tuned vs. upfront Helm &amp; upgrade ownership |
+| **Database Connectivity** | **[RDS Proxy](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/rds-proxy.html)** + Multi-AZ RDS PostgreSQL | Direct connections (`PgBouncer` sidecar/pool) | Absorbs KEDA burst storms cleanly; adds hourly proxy cost per vCPU |
+
+### 3. Minimal Production Reference Manifests (Placeholders Only)
+
+```yaml
+# 1. Karpenter NodePool (Spot + On-Demand fallback, AMD64 + Graviton4 ARM64)
+apiVersion: karpenter.sh/v1
+kind: NodePool
+metadata:
+  name: apps-general-blended
+spec:
+  template:
+    spec:
+      nodeClassRef:
+        group: eks.amazonaws.com
+        kind: NodeClass
+        name: default
+      requirements:
+        - key: karpenter.sh/capacity-type
+          operator: In
+          values: ["spot", "on-demand"]
+        - key: kubernetes.io/arch
+          operator: In
+          values: ["arm64", "amd64"]
+        - key: eks.amazonaws.com/instance-category
+          operator: In
+          values: ["c", "m", "r"]
+  disruption:
+    consolidationPolicy: WhenEmptyOrUnderutilized
+    consolidateAfter: 30s
+  limits:
+    cpu: "64"
+---
+# 2. KEDA ScaledObject (Scale on HTTP RPS / PromQL — avoid late CPU throttling)
+apiVersion: keda.sh/v1alpha1
+kind: ScaledObject
+metadata:
+  name: api-rps-scaler
+  namespace: app-prod
+spec:
+  scaleTargetRef:
+    name: web-api
+  minReplicaCount: 2
+  maxReplicaCount: 20                 # Protects RDS Proxy connection ceiling
+  cooldownPeriod: 120
+  triggers:
+    - type: prometheus
+      metadata:
+        serverAddress: http://mimir-query-frontend.observability.svc:8080/prometheus
+        query: sum(rate(http_requests_total{app="web-api"}[1m]))
+        threshold: "50"
+```
+
+<center markdown="1">
+
+[![Gold-Standard Production Kubernetes on AWS — EKS Auto Mode Reference Architecture by Nubenetes](/images/nubenetes_aws_eks_auto_mode_gold_standard_architecture.svg)](/images/nubenetes_aws_eks_auto_mode_gold_standard_architecture.svg)
+
+</center>
+
+<center markdown="1">
+
+[![AWS EKS Auto Mode Gold Standard — Why Each Component, Dec 2026 Upgrades and 2027 Roadmap by Nubenetes](/images/nubenetes_aws_eks_auto_mode_2026_2027_evolution_finops.svg)](/images/nubenetes_aws_eks_auto_mode_2026_2027_evolution_finops.svg)
+
+</center>
+
+*Official References (HTTP-200 Verified Documentation):* **[Amazon EKS Auto Mode](https://docs.aws.amazon.com/eks/latest/userguide/automode.html)** · **[EKS Auto Mode Networking](https://docs.aws.amazon.com/eks/latest/userguide/auto-networking.html)** · **[EKS Pod Identity](https://docs.aws.amazon.com/eks/latest/userguide/pod-identities.html)** · **[AWS Karpenter Best Practices](https://docs.aws.amazon.com/eks/latest/best-practices/karpenter.html)** · **[Karpenter Docs](https://karpenter.sh/docs/)** · **[AWS WAF Developer Guide](https://docs.aws.amazon.com/waf/latest/developerguide/waf-chapter.html)** · **[AWS Global Accelerator](https://docs.aws.amazon.com/global-accelerator/latest/dg/what-is-global-accelerator.html)** · **[Amazon RDS Proxy](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/rds-proxy.html)** · **[VPC Gateway Endpoints](https://docs.aws.amazon.com/vpc/latest/privatelink/gateway-endpoints.html)** · **[Grafana Alloy](https://grafana.com/docs/alloy/latest/)** · **[Grafana Loki](https://grafana.com/docs/loki/latest/)** · **[Grafana Tempo](https://grafana.com/docs/tempo/latest/)** · **[Grafana Mimir](https://grafana.com/docs/mimir/latest/)** · **[Argo CD App of Apps](https://argo-cd.readthedocs.io/en/stable/operator-manual/cluster-bootstrapping/)** · **[Argo CD ApplicationSets](https://argo-cd.readthedocs.io/en/stable/operator-manual/applicationset/)** · **[Kyverno Docs](https://kyverno.io/docs/introduction/)** · **[KEDA 2.21 Docs](https://keda.sh/docs/2.21/)** · **[Kubernetes Gateway API](https://gateway-api.sigs.k8s.io/)**.
+
+*Cross-Linked Hubs:* [How Karpenter Scales Kubernetes Nodes](kubernetes-autoscaling.md#architectural-blueprint-how-karpenter-scales-kubernetes-nodes-6-step-lifecycle-and-finops-consolidation) · [Event-Driven Autoscaling: KEDA vs. HPA vs. VPA vs. Knative](kubernetes-autoscaling.md#architectural-blueprint-event-driven-and-scale-to-zero-autoscaling-keda-vs-hpa-vs-vpa-vs-knative) · [Enterprise GitOps with Argo CD v3.6](argo.md#architectural-blueprint-enterprise-gitops-with-argo-cd-v36) · [7 Pillars of Observability with Grafana 13.3.2 OSS](grafana.md#architectural-blueprint-7-pillars-of-observability-with-grafana-1332-oss-and-grafana-cloud) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth).
+
 """,
     "GoogleCloudPlatform.md": """## Architectural Blueprint: GCP Landing Zones (Core vs. Platform)
 

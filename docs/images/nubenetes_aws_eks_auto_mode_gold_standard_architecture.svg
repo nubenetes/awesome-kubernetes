@@ -1,0 +1,357 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">Gold-Standard Production Kubernetes on AWS — EKS Auto Mode Reference Architecture</title>
+  <desc id="desc">Original dark-slate Nubenetes visual architecture blueprint illustrating the gold-standard December 2026 AWS EKS Auto Mode production topology: AWS Global Accelerator, AWS WAF (rate limiting, SQLi, XSS, IP reputation, known exploits), ALB and native Gateway API, AWS-managed EKS Auto Mode controllers (Load Balancing, VPC CNI + Network Policies, Karpenter, CoreDNS, EBS CSI, Pod Identity, Bottlerocket OS), private EKS cluster across Zone A and Zone B with KEDA, Argo CD v3.6, Kyverno (+ CEL VAP), and Grafana Alloy DaemonSets, isolated self-managed LGTM observability stack (Prometheus/Mimir, Loki, Tempo, Grafana 13.3, Metrics Server), NAT Gateway plus Zero-NAT VPC Gateway Endpoints for S3/ECR, Amazon RDS Proxy connection pooling to Multi-AZ RDS PostgreSQL, and alerting to Teams/Slack/PagerDuty.</desc>
+  <defs>
+    <style>
+      .font { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .h1 { font-size: 20px; font-weight: 800; fill: #F8FAFC; }
+      .sub { font-size: 11px; font-weight: 500; fill: #94A3B8; }
+      .band-title { font-size: 10.6px; font-weight: 800; letter-spacing: 0.7px; }
+      .card-title { font-size: 11.4px; font-weight: 800; fill: #F8FAFC; }
+      .pod-title { font-size: 9.8px; font-weight: 800; fill: #F8FAFC; }
+      .pod-sub { font-size: 8.6px; font-weight: 500; fill: #CBD5E1; }
+      .body-sm { font-size: 9.5px; font-weight: 500; fill: #CBD5E1; }
+      .muted { font-size: 9.1px; font-weight: 500; fill: #94A3B8; }
+      .pill { font-size: 9.2px; font-weight: 800; letter-spacing: 0.4px; }
+      .tag { font-size: 8.8px; font-weight: 700; letter-spacing: 0.25px; }
+      .leg { font-size: 9.3px; font-weight: 600; fill: #CBD5E1; }
+    </style>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1E293B"/>
+    </pattern>
+    <linearGradient id="hdr-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2A1C0A"/>
+      <stop offset="50%" stop-color="#101A30"/>
+      <stop offset="100%" stop-color="#0B2942"/>
+    </linearGradient>
+    <linearGradient id="card-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#131D33"/>
+      <stop offset="100%" stop-color="#0E1729"/>
+    </linearGradient>
+    <marker id="arr-sky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F59E0B"/>
+    </marker>
+    <marker id="arr-rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FB7185"/>
+    </marker>
+    <marker id="arr-emerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+    <marker id="arr-violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#A78BFA"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1600" height="1120" fill="#090E1A" rx="16"/>
+  <rect width="1600" height="1120" fill="url(#dots)" rx="16" opacity="0.65"/>
+
+  <!-- ==================== HEADER BANNER (y=18..92) ==================== -->
+  <rect x="28" y="18" width="1544" height="74" rx="12" fill="url(#hdr-bg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="29" width="114" height="52" rx="10" fill="#2A1D0C" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="101" y="51" text-anchor="middle" class="font" font-size="11.4" font-weight="900" fill="#FDE68A">AWS EKS</text>
+  <text x="101" y="69" text-anchor="middle" class="font" font-size="9.8" font-weight="800" fill="#7DD3FC">AUTO MODE</text>
+  <text x="174" y="49" class="font h1">Gold-Standard Production Kubernetes on AWS — EKS Auto Mode Reference Architecture</text>
+  <text x="174" y="72" class="font sub">Global Accelerator + WAF + ALB/Gateway API · Built-in Karpenter &amp; Pod Identity · KEDA · Argo CD v3.6 · Kyverno · LGTM + Alloy · RDS Proxy</text>
+  <rect x="1164" y="35" width="392" height="40" rx="10" fill="#132238" stroke="#34D399" stroke-width="1.4"/>
+  <text x="1360" y="59" text-anchor="middle" class="font pill" fill="#6EE7B7">DEC 2026 STATE OF ART · ZERO-NAT S3 · SPOT + GRAVITON4</text>
+
+  <!-- ==================== TOP: EKS AUTO MODE MANAGED LAYER (y=106..206) ==================== -->
+  <rect x="230" y="106" width="1342" height="100" rx="12" fill="#1A150E" stroke="#F59E0B" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <rect x="246" y="116" width="448" height="21" rx="5" fill="#422006" stroke="#F59E0B" stroke-width="1"/>
+  <text x="470" y="130" text-anchor="middle" class="font band-title" fill="#FDE68A">AWS-MANAGED EKS AUTO MODE LAYER (PATCHED &amp; UPDATED BY AWS)</text>
+  <text x="1554" y="130" text-anchor="end" class="font tag" fill="#FCD34D">NO CRITICAL SYSTEM NODE GROUP · ~12% ON-DEMAND COMPUTE FEE</text>
+
+  <!-- 7 managed capability pills (w=178, gap=10, start x=246) -->
+  <rect x="246" y="146" width="178" height="48" rx="7" fill="#11192E" stroke="#F59E0B" stroke-opacity="0.7" stroke-width="1"/>
+  <text x="335" y="166" text-anchor="middle" class="font pod-title" fill="#FDE68A">ALB / Gateway API</text>
+  <text x="335" y="182" text-anchor="middle" class="font pod-sub">Native L4/L7 LB Controller</text>
+
+  <rect x="434" y="146" width="178" height="48" rx="7" fill="#11192E" stroke="#818CF8" stroke-opacity="0.7" stroke-width="1"/>
+  <text x="523" y="166" text-anchor="middle" class="font pod-title" fill="#C7D2FE">VPC CNI + Policies</text>
+  <text x="523" y="182" text-anchor="middle" class="font pod-sub">Pod IPs &amp; NetworkPolicy</text>
+
+  <rect x="622" y="146" width="178" height="48" rx="7" fill="#11192E" stroke="#FB923C" stroke-opacity="0.8" stroke-width="1.2"/>
+  <text x="711" y="166" text-anchor="middle" class="font pod-title" fill="#FDBA74">Built-in Karpenter</text>
+  <text x="711" y="182" text-anchor="middle" class="font pod-sub">Spot / OD · AMD64 &amp; ARM64</text>
+
+  <rect x="810" y="146" width="178" height="48" rx="7" fill="#11192E" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="1"/>
+  <text x="899" y="166" text-anchor="middle" class="font pod-title" fill="#7DD3FC">CoreDNS</text>
+  <text x="899" y="182" text-anchor="middle" class="font pod-sub">Managed Cluster DNS</text>
+
+  <rect x="998" y="146" width="178" height="48" rx="7" fill="#11192E" stroke="#34D399" stroke-opacity="0.7" stroke-width="1"/>
+  <text x="1087" y="166" text-anchor="middle" class="font pod-title" fill="#6EE7B7">EBS CSI Driver</text>
+  <text x="1087" y="182" text-anchor="middle" class="font pod-sub">gp3 Block Volumes</text>
+
+  <rect x="1186" y="146" width="178" height="48" rx="7" fill="#11192E" stroke="#FB7185" stroke-opacity="0.7" stroke-width="1"/>
+  <text x="1275" y="166" text-anchor="middle" class="font pod-title" fill="#FDA4AF">EKS Pod Identity</text>
+  <text x="1275" y="182" text-anchor="middle" class="font pod-sub">Native IAM Auth (No IRSA)</text>
+
+  <rect x="1374" y="146" width="182" height="48" rx="7" fill="#11192E" stroke="#2DD4BF" stroke-opacity="0.7" stroke-width="1"/>
+  <text x="1465" y="166" text-anchor="middle" class="font pod-title" fill="#5EEAD4">Bottlerocket OS</text>
+  <text x="1465" y="182" text-anchor="middle" class="font pod-sub">No SSH · 21-day max age</text>
+
+  <!-- Control plane dashed arrows down -->
+  <line x1="335" y1="206" x2="335" y2="278" stroke="#F59E0B" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arr-amber)"/>
+  <text x="342" y="250" class="font muted" fill="#FDE68A">configures ALB / Gateway</text>
+  <line x1="711" y1="206" x2="711" y2="278" stroke="#F59E0B" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arr-amber)"/>
+  <text x="719" y="250" class="font muted" fill="#FDE68A">creates, patches &amp; consolidates nodes</text>
+
+  <!-- ==================== FAR LEFT: USER + GLOBAL ACCELERATOR (x=28..206) ==================== -->
+  <rect x="28" y="340" width="80" height="72" rx="10" fill="url(#card-dark)" stroke="#38BDF8" stroke-width="1.2"/>
+  <circle cx="68" cy="364" r="10" fill="#1E3A5F" stroke="#7DD3FC" stroke-width="1.4"/>
+  <path d="M52 389 Q68 375 84 389" fill="none" stroke="#7DD3FC" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="68" y="403" text-anchor="middle" class="font pod-title">User</text>
+
+  <line x1="108" y1="376" x2="124" y2="376" stroke="#38BDF8" stroke-width="2" marker-end="url(#arr-sky)"/>
+
+  <rect x="126" y="324" width="86" height="104" rx="10" fill="#181734" stroke="#818CF8" stroke-width="1.4"/>
+  <text x="169" y="356" text-anchor="middle" class="font pod-title" fill="#C7D2FE">Global</text>
+  <text x="169" y="370" text-anchor="middle" class="font pod-title" fill="#C7D2FE">Accelerator</text>
+  <text x="169" y="390" text-anchor="middle" class="font muted">Anycast IP</text>
+  <text x="169" y="403" text-anchor="middle" class="font muted">AWS Edge</text>
+  <text x="169" y="416" text-anchor="middle" class="font muted">Failover</text>
+
+  <line x1="212" y1="376" x2="254" y2="376" stroke="#38BDF8" stroke-width="2" marker-end="url(#arr-sky)"/>
+
+  <!-- ==================== MAIN AWS VPC CONTAINER (x=230..1410, y=224..996) ==================== -->
+  <rect x="230" y="224" width="1182" height="772" rx="14" fill="#0B1222" stroke="#818CF8" stroke-opacity="0.7" stroke-width="1.6"/>
+  <text x="248" y="246" class="font band-title" fill="#C7D2FE">AMAZON VPC (MULTI-AZ · PRIVATE COMPUTE &amp; DATA · ZERO PUBLIC NODE IPS)</text>
+
+  <!-- ==================== COLUMN 1: INBOUND PUBLIC SUBNET & WAF (x=246..486) ==================== -->
+  <rect x="246" y="280" width="240" height="186" rx="10" fill="#0A1E1D" stroke="#34D399" stroke-opacity="0.7" stroke-width="1.3"/>
+  <text x="366" y="300" text-anchor="middle" class="font band-title" fill="#6EE7B7">INBOUND PUBLIC SUBNET</text>
+
+  <rect x="260" y="324" width="94" height="104" rx="9" fill="#2D1221" stroke="#FB7185" stroke-width="1.4"/>
+  <text x="307" y="362" text-anchor="middle" class="font card-title" fill="#FDA4AF">AWS WAF</text>
+  <text x="307" y="381" text-anchor="middle" class="font muted">Blocks bad</text>
+  <text x="307" y="395" text-anchor="middle" class="font muted">requests at</text>
+  <text x="307" y="409" text-anchor="middle" class="font muted">the edge</text>
+
+  <line x1="354" y1="376" x2="376" y2="376" stroke="#38BDF8" stroke-width="2" marker-end="url(#arr-sky)"/>
+
+  <rect x="378" y="324" width="94" height="104" rx="9" fill="#1E1B4B" stroke="#818CF8" stroke-width="1.4"/>
+  <text x="425" y="356" text-anchor="middle" class="font card-title" fill="#C7D2FE">ALB /</text>
+  <text x="425" y="372" text-anchor="middle" class="font card-title" fill="#C7D2FE">Gateway</text>
+  <text x="425" y="388" text-anchor="middle" class="font card-title" fill="#C7D2FE">API</text>
+  <text x="425" y="409" text-anchor="middle" class="font muted">TLS + L7</text>
+
+  <text x="366" y="452" text-anchor="middle" class="font muted" fill="#6EE7B7">HTTP/HTTPS → HTTPRoute</text>
+
+  <!-- WAF Rules Panel (x=246..486, y=482..750) -->
+  <rect x="246" y="482" width="240" height="270" rx="10" fill="#1F111A" stroke="#FB7185" stroke-opacity="0.7" stroke-width="1.3"/>
+  <text x="262" y="505" class="font band-title" fill="#FDA4AF">AWS WAF RULE GROUPS</text>
+  <line x1="262" y1="514" x2="470" y2="514" stroke="#881337" stroke-width="1"/>
+
+  <rect x="260" y="524" width="212" height="36" rx="6" fill="#2A1221"/>
+  <text x="272" y="540" class="font pod-title" fill="#FDA4AF">Rate Limiting</text>
+  <text x="272" y="553" class="font muted">Request cap per client IP / DDoS</text>
+
+  <rect x="260" y="568" width="212" height="36" rx="6" fill="#2A1221"/>
+  <text x="272" y="584" class="font pod-title" fill="#FDA4AF">SQL Injection (SQLi)</text>
+  <text x="272" y="597" class="font muted">Blocks SQL payloads in URI/body</text>
+
+  <rect x="260" y="612" width="212" height="36" rx="6" fill="#2A1221"/>
+  <text x="272" y="628" class="font pod-title" fill="#FDA4AF">Cross-Site Scripting (XSS)</text>
+  <text x="272" y="641" class="font muted">Filters malicious script injection</text>
+
+  <rect x="260" y="656" width="212" height="36" rx="6" fill="#2A1221"/>
+  <text x="272" y="672" class="font pod-title" fill="#FDA4AF">IP Reputation &amp; Bot Control</text>
+  <text x="272" y="685" class="font muted">Drops known scanners &amp; bad bots</text>
+
+  <rect x="260" y="700" width="212" height="36" rx="6" fill="#2A1221"/>
+  <text x="272" y="716" class="font pod-title" fill="#FDA4AF">Known Exploits (CVE Rules)</text>
+  <text x="272" y="729" class="font muted">Blocks patterns e.g. Log4Shell</text>
+
+  <!-- Arrow ALB -> EKS Cluster -->
+  <line x1="472" y1="376" x2="508" y2="376" stroke="#38BDF8" stroke-width="2" marker-end="url(#arr-sky)"/>
+  <!-- Blocked dot indicator inside WAF -->
+  <circle cx="307" cy="436" r="5" fill="#EF4444"/>
+  <text x="317" y="439" class="font muted" fill="#FCA5A5">blocked</text>
+
+  <!-- ==================== COLUMN 2: PRIVATE SUBNET — EKS CLUSTER (x=510..1128, y=280..978) ==================== -->
+  <rect x="510" y="280" width="618" height="698" rx="12" fill="#0D192B" stroke="#2DD4BF" stroke-opacity="0.7" stroke-width="1.5"/>
+  <text x="528" y="302" class="font band-title" fill="#5EEAD4">PRIVATE SUBNET — AMAZON EKS CLUSTER (K8S v1.36 – v1.38)</text>
+  <text x="1112" y="302" text-anchor="end" class="font tag" fill="#2DD4BF">ZERO PUBLIC IPS</text>
+
+  <!-- Dashed On-Demand burst band top -->
+  <rect x="526" y="316" width="586" height="44" rx="8" fill="#0B1626" stroke="#F59E0B" stroke-opacity="0.5" stroke-width="1.1" stroke-dasharray="5,3"/>
+  <text x="819" y="342" text-anchor="middle" class="font muted" fill="#FDE68A">Karpenter Elastic On-Demand Burst / Fallback Capacity (AMD64 + Graviton4 ARM64)</text>
+
+  <!-- Node Zone A (y=372, h=110) -->
+  <rect x="526" y="372" width="586" height="110" rx="10" fill="url(#card-dark)" stroke="#FB923C" stroke-width="1.3"/>
+  <text x="542" y="393" class="font card-title" fill="#FDBA74">Node · Zone A</text>
+  <text x="1096" y="393" text-anchor="end" class="font tag" fill="#FDBA74">SPOT / ON-DEMAND · GRAVITON4 ARM64</text>
+
+  <rect x="542" y="406" width="124" height="62" rx="7" fill="#0F2544" stroke="#38BDF8" stroke-width="1.1"/>
+  <text x="604" y="433" text-anchor="middle" class="font pod-title">app</text>
+  <text x="604" y="449" text-anchor="middle" class="font pod-sub">Stateless API Pod</text>
+
+  <rect x="678" y="406" width="124" height="62" rx="7" fill="#0F2544" stroke="#38BDF8" stroke-width="1.1"/>
+  <text x="740" y="433" text-anchor="middle" class="font pod-title">app</text>
+  <text x="740" y="449" text-anchor="middle" class="font pod-sub">Stateless Worker</text>
+
+  <rect x="814" y="406" width="136" height="62" rx="7" fill="#2D1221" stroke="#FB7185" stroke-width="1.1"/>
+  <text x="882" y="433" text-anchor="middle" class="font pod-title" fill="#FDA4AF">Kyverno + CEL</text>
+  <text x="882" y="449" text-anchor="middle" class="font pod-sub">Policy &amp; Admission</text>
+
+  <rect x="962" y="406" width="134" height="62" rx="7" fill="#2A1538" stroke="#E879F9" stroke-width="1.2"/>
+  <text x="1029" y="433" text-anchor="middle" class="font pod-title" fill="#F0ABFC">Grafana Alloy</text>
+  <text x="1029" y="449" text-anchor="middle" class="font pod-sub">OTel Collector DS</text>
+
+  <!-- Node Zone B (y=496, h=110) -->
+  <rect x="526" y="496" width="586" height="110" rx="10" fill="url(#card-dark)" stroke="#FB923C" stroke-width="1.3"/>
+  <text x="542" y="517" class="font card-title" fill="#FDBA74">Node · Zone B</text>
+  <text x="1096" y="517" text-anchor="end" class="font tag" fill="#FDBA74">SPOT / ON-DEMAND · AMD64 &amp; ARM64</text>
+
+  <rect x="542" y="530" width="124" height="62" rx="7" fill="#0F2544" stroke="#38BDF8" stroke-width="1.1"/>
+  <text x="604" y="557" text-anchor="middle" class="font pod-title">app</text>
+  <text x="604" y="573" text-anchor="middle" class="font pod-sub">Stateless API Pod</text>
+
+  <rect x="678" y="530" width="124" height="62" rx="7" fill="#0E2E2B" stroke="#2DD4BF" stroke-width="1.1"/>
+  <text x="740" y="557" text-anchor="middle" class="font pod-title" fill="#5EEAD4">KEDA</text>
+  <text x="740" y="573" text-anchor="middle" class="font pod-sub">RPS / p95 / Queue</text>
+
+  <rect x="814" y="530" width="136" height="62" rx="7" fill="#1E1B4B" stroke="#818CF8" stroke-width="1.1"/>
+  <text x="882" y="557" text-anchor="middle" class="font pod-title" fill="#C7D2FE">Argo CD v3.6</text>
+  <text x="882" y="573" text-anchor="middle" class="font pod-sub">App of Apps / Sets</text>
+
+  <rect x="962" y="530" width="134" height="62" rx="7" fill="#2A1538" stroke="#E879F9" stroke-width="1.2"/>
+  <text x="1029" y="557" text-anchor="middle" class="font pod-title" fill="#F0ABFC">Grafana Alloy</text>
+  <text x="1029" y="573" text-anchor="middle" class="font pod-sub">OTel Collector DS</text>
+
+  <!-- Dashed On-Demand burst band bottom -->
+  <rect x="526" y="618" width="586" height="44" rx="8" fill="#0B1626" stroke="#F59E0B" stroke-opacity="0.5" stroke-width="1.1" stroke-dasharray="5,3"/>
+  <text x="819" y="644" text-anchor="middle" class="font muted" fill="#FDE68A">External Secrets Operator (ESO) · cert-manager · Karpenter Consolidation</text>
+
+  <!-- Self-Managed LGTM NodePool (y=684..960, h=276) -->
+  <rect x="526" y="684" width="586" height="276" rx="10" fill="#171422" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="542" y="707" class="font card-title" fill="#FDE68A">Isolated NodePool — Self-Managed LGTM Observability</text>
+  <text x="1096" y="707" text-anchor="end" class="font tag" fill="#FCD34D">TAINTED ON-DEMAND · GRAVITON4</text>
+  <text x="542" y="724" class="font muted">6+ Grafana Helm workloads · Cuts SaaS observability bills 60–80% vs. managed APM</text>
+
+  <!-- 4 LGTM cards (w=132, gap=9, start x=542) -->
+  <rect x="542" y="740" width="132" height="106" rx="8" fill="#21170B" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="608" y="772" text-anchor="middle" class="font card-title" fill="#FDE68A">Prometheus</text>
+  <text x="608" y="788" text-anchor="middle" class="font pod-title" fill="#FCD34D">/ Mimir</text>
+  <text x="608" y="810" text-anchor="middle" class="font pod-sub">Metrics &amp; PromQL</text>
+  <text x="608" y="826" text-anchor="middle" class="font muted">Feeds KEDA &amp; alerts</text>
+
+  <rect x="683" y="740" width="132" height="106" rx="8" fill="#21170B" stroke="#FB923C" stroke-width="1.2"/>
+  <text x="749" y="778" text-anchor="middle" class="font card-title" fill="#FDBA74">Loki</text>
+  <text x="749" y="802" text-anchor="middle" class="font pod-sub">Structured Logs</text>
+  <text x="749" y="818" text-anchor="middle" class="font muted">S3-backed chunks</text>
+
+  <rect x="824" y="740" width="132" height="106" rx="8" fill="#21170B" stroke="#FBBF24" stroke-width="1.2"/>
+  <text x="890" y="778" text-anchor="middle" class="font card-title" fill="#FDE68A">Tempo</text>
+  <text x="890" y="802" text-anchor="middle" class="font pod-sub">OTel Traces</text>
+  <text x="890" y="818" text-anchor="middle" class="font muted">S3-backed spans</text>
+
+  <rect x="965" y="740" width="132" height="106" rx="8" fill="#1E1B4B" stroke="#A78BFA" stroke-width="1.2"/>
+  <text x="1031" y="772" text-anchor="middle" class="font card-title" fill="#C4B5FD">Grafana</text>
+  <text x="1031" y="788" text-anchor="middle" class="font pod-title" fill="#DDD6FE">13.3 OSS</text>
+  <text x="1031" y="810" text-anchor="middle" class="font pod-sub">Panels &amp; Alerting</text>
+  <text x="1031" y="826" text-anchor="middle" class="font muted">Unified correlation</text>
+
+  <!-- Bottom row inside LGTM: Metrics Server + Zero-NAT S3 callout -->
+  <rect x="542" y="862" width="273" height="80" rx="8" fill="#0F2544" stroke="#38BDF8" stroke-width="1.1"/>
+  <text x="678" y="889" text-anchor="middle" class="font pod-title" fill="#7DD3FC">Metrics Server (Baseline HPA)</text>
+  <text x="678" y="908" text-anchor="middle" class="font pod-sub">CPU &amp; memory metrics for core K8s</text>
+  <text x="678" y="924" text-anchor="middle" class="font muted">Always pair with KEDA for RPS / latency</text>
+
+  <rect x="824" y="862" width="273" height="80" rx="8" fill="#0A211C" stroke="#34D399" stroke-width="1.1"/>
+  <text x="960" y="889" text-anchor="middle" class="font pod-title" fill="#6EE7B7">Object Storage Backend (Amazon S3)</text>
+  <text x="960" y="908" text-anchor="middle" class="font pod-sub">Loki, Tempo &amp; Mimir long-term blocks</text>
+  <text x="960" y="924" text-anchor="middle" class="font muted">Via VPC Gateway Endpoint (€0 NAT tax)</text>
+
+  <!-- Telemetry lines from Alloy DaemonSets to LGTM -->
+  <path d="M1096 437 L1118 437 L1118 792 L1097 792" fill="none" stroke="#E879F9" stroke-width="1.8" marker-end="url(#arr-rose)"/>
+  <path d="M1096 561 L1108 561 L1108 776 L890 776 L890 742" fill="none" stroke="#E879F9" stroke-width="1.4" stroke-dasharray="3,3"/>
+
+  <!-- ==================== COLUMN 3: OUTBOUND & PRIVATE DATA TIER (x=1148..1394) ==================== -->
+  <!-- Outbound Public Subnet (y=280..540) -->
+  <rect x="1148" y="280" width="246" height="258" rx="10" fill="#0A1E1D" stroke="#34D399" stroke-opacity="0.7" stroke-width="1.3"/>
+  <text x="1271" y="302" text-anchor="middle" class="font band-title" fill="#6EE7B7">OUTBOUND PUBLIC SUBNET</text>
+
+  <rect x="1166" y="324" width="210" height="74" rx="8" fill="#181734" stroke="#818CF8" stroke-width="1.2"/>
+  <text x="1271" y="355" text-anchor="middle" class="font card-title" fill="#C7D2FE">NAT Gateway</text>
+  <text x="1271" y="375" text-anchor="middle" class="font muted">Outbound external APIs only</text>
+
+  <rect x="1166" y="416" width="210" height="102" rx="8" fill="#0A211C" stroke="#34D399" stroke-width="1.3"/>
+  <text x="1271" y="445" text-anchor="middle" class="font card-title" fill="#6EE7B7">VPC Gateway Endpoints</text>
+  <text x="1271" y="466" text-anchor="middle" class="font body-sm">Amazon S3 (LGTM chunks)</text>
+  <text x="1271" y="483" text-anchor="middle" class="font body-sm">Amazon ECR / DynamoDB</text>
+  <text x="1271" y="504" text-anchor="middle" class="font tag" fill="#34D399">€0.00 NAT DATA-PROCESSING TAX</text>
+
+  <!-- Arrow from EKS -> NAT / Endpoints -->
+  <line x1="1128" y1="361" x2="1164" y2="361" stroke="#38BDF8" stroke-width="1.8" marker-end="url(#arr-sky)"/>
+  <path d="M1097 902 L1271 902 L1271 520" fill="none" stroke="#34D399" stroke-width="1.6" stroke-dasharray="5,3" marker-end="url(#arr-emerald)"/>
+
+  <!-- Private Data Tier (y=600..850) -->
+  <rect x="1148" y="600" width="246" height="250" rx="10" fill="#14182D" stroke="#A78BFA" stroke-opacity="0.7" stroke-width="1.3"/>
+  <text x="1271" y="622" text-anchor="middle" class="font band-title" fill="#C4B5FD">PRIVATE DATA SUBNET</text>
+
+  <rect x="1166" y="644" width="210" height="74" rx="8" fill="#211738" stroke="#A78BFA" stroke-width="1.3"/>
+  <text x="1271" y="674" text-anchor="middle" class="font card-title" fill="#DDD6FE">Amazon RDS Proxy</text>
+  <text x="1271" y="694" text-anchor="middle" class="font muted">Connection pooling &amp; IAM auth</text>
+  <text x="1271" y="708" text-anchor="middle" class="font muted">Absorbs KEDA burst storms</text>
+
+  <line x1="1271" y1="718" x2="1271" y2="748" stroke="#A78BFA" stroke-width="1.8" marker-end="url(#arr-violet)"/>
+
+  <rect x="1166" y="750" width="210" height="80" rx="8" fill="#181734" stroke="#818CF8" stroke-width="1.3"/>
+  <text x="1271" y="782" text-anchor="middle" class="font card-title" fill="#C7D2FE">Amazon RDS</text>
+  <text x="1271" y="800" text-anchor="middle" class="font pod-title" fill="#A5B4FC">PostgreSQL (Multi-AZ)</text>
+  <text x="1271" y="818" text-anchor="middle" class="font muted">Private KMS-encrypted storage</text>
+
+  <!-- Arrow from EKS -> RDS Proxy -->
+  <path d="M1112 560 L1138 560 L1138 681 L1164 681" fill="none" stroke="#A78BFA" stroke-width="1.8" marker-end="url(#arr-violet)"/>
+
+  <!-- ==================== FAR RIGHT: INTERNET & ALERTS (x=1428..1574) ==================== -->
+  <!-- Internet Gateway + External APIs -->
+  <rect x="1428" y="324" width="144" height="74" rx="10" fill="url(#card-dark)" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="1500" y="355" text-anchor="middle" class="font pod-title" fill="#7DD3FC">Internet Gateway</text>
+  <text x="1500" y="373" text-anchor="middle" class="font muted">External SaaS / APIs</text>
+  <line x1="1376" y1="361" x2="1426" y2="361" stroke="#38BDF8" stroke-width="1.8" marker-end="url(#arr-sky)"/>
+
+  <!-- Teams / Slack / PagerDuty Alerts -->
+  <rect x="1428" y="886" width="144" height="82" rx="10" fill="#1E1B4B" stroke="#FB7185" stroke-width="1.4"/>
+  <text x="1500" y="916" text-anchor="middle" class="font card-title" fill="#FDA4AF">Team Alerts</text>
+  <text x="1500" y="936" text-anchor="middle" class="font body-sm">Teams · Slack</text>
+  <text x="1500" y="952" text-anchor="middle" class="font muted">PagerDuty webhooks</text>
+  <path d="M1097 826 L1390 826 L1390 927 L1426 927" fill="none" stroke="#FB7185" stroke-width="1.7" stroke-dasharray="5,3" marker-end="url(#arr-rose)"/>
+
+  <!-- ==================== LEGEND BAR (y=1010..1052) ==================== -->
+  <rect x="28" y="1010" width="1544" height="42" rx="9" fill="#0D1526" stroke="#1E293B" stroke-width="1.2"/>
+  <line x1="48" y1="1031" x2="80" y2="1031" stroke="#38BDF8" stroke-width="2.2"/>
+  <text x="88" y="1035" class="font leg">Data / HTTP Traffic</text>
+
+  <line x1="230" y1="1031" x2="262" y2="1031" stroke="#F59E0B" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <text x="270" y="1035" class="font leg">AWS Control Plane</text>
+
+  <line x1="414" y1="1031" x2="446" y2="1031" stroke="#E879F9" stroke-width="2"/>
+  <text x="454" y="1035" class="font leg">Alloy Logs &amp; OTel Traces</text>
+
+  <line x1="636" y1="1031" x2="668" y2="1031" stroke="#34D399" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <text x="676" y="1035" class="font leg">Zero-NAT S3 / ECR Endpoint</text>
+
+  <line x1="876" y1="1031" x2="908" y2="1031" stroke="#FB7185" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <text x="916" y="1035" class="font leg">Grafana Alert Webhooks</text>
+
+  <circle cx="1096" cy="1031" r="5" fill="#F59E0B"/>
+  <text x="1108" y="1035" class="font leg">Valid Request</text>
+
+  <circle cx="1220" cy="1031" r="5" fill="#EF4444"/>
+  <text x="1232" y="1035" class="font leg">Blocked by WAF</text>
+
+  <line x1="1348" y1="1031" x2="1380" y2="1031" stroke="#A78BFA" stroke-width="2"/>
+  <text x="1388" y="1035" class="font leg">Pooled DB (RDS Proxy)</text>
+
+  <!-- ==================== FOOTER STRIP (y=1066..1104) ==================== -->
+  <rect x="28" y="1066" width="1544" height="36" rx="8" fill="#0B1120" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="48" y="1088" class="font muted"><tspan fill="#7DD3FC" font-weight="800">nubenetes.com/aws/</tspan> · Original Nubenetes Architecture Blueprint (1 of 2) · Gold-Standard AWS EKS Auto Mode Topology · Dec 2026</text>
+  <text x="1552" y="1088" text-anchor="end" class="font muted">Official AWS, Karpenter, KEDA, Argo CD &amp; Grafana Docs Verified · Zero Vendor Lock-In</text>
+</svg>
