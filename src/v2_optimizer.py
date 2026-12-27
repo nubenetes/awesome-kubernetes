@@ -6130,93 +6130,12 @@ class V2VisionEngine:
                 _body = rag_okf_blueprint + _body
 
             if f_name == "agentic-ai-stack.md":
-                agentic_stack_overview = """
-## The 4-Pillar Open-Source Agentic AI Stack (24 Verified Repositories)
+                from src.agentic_stack_renderer import (
+                    load_agentic_stack_registry,
+                    render_v2_agentic_stack_overview,
+                )
 
-!!! info "Decomposing Production Agentic AI for DevOps, Cloud and Platform Engineers"
-    Every repository below was live-verified (`HTTP 200 OK`) against the GitHub REST API on **2026-12-27** and mapped into the four composable layers of modern open-source Agentic AI: **Harnesses** (execution loops & sandboxes), **Skills** (portable `SKILL.md` capabilities), **Memory** (persistent code & decision graphs), and **Tools** (gateways, context compression & external connectors).
-
-    - **Spelling fix applied:** `tt-ali/archify` returns `HTTP 404`; the canonical live repository is [**`tt-a1i/archify`**](https://github.com/tt-a1i/archify) (`Apache-2.0`).
-    - **Canonical org transfers resolved:** `Hmbown/Codewhale` → [**`codewhale-hq/Codewhale`**](https://github.com/codewhale-hq/Codewhale) · `Egonex-AI/Understand-Anything` → [**`KnowifyLab/Understand-Anything`**](https://github.com/KnowifyLab/Understand-Anything) · `diegosouzapw/OmniRoute` → [**`cheaper-inference/OmniRoute`**](https://github.com/cheaper-inference/OmniRoute).
-    - **Maintenance & license advisories:** [**`esengine/DeepSeek-Reasonix`**](https://github.com/esengine/DeepSeek-Reasonix) is **archived as of 2026-11-12** (final release `v2.61.0`, `MIT`, tagged `[LEGACY]`). Three repositories (`CodexPlusPlus`, `OpenViking`, `World Monitor`) use **`AGPL-3.0`** — review strong-copyleft terms before commercial SaaS redistribution.
-
-```mermaid
-flowchart LR
-    OP["Operator / ChatOps<br/>CLI, Slack, Web"] --> H["1. Agent Harness<br/>Loop, Rules, Sandbox"]
-    H --> S["2. Agent Skills<br/>SKILL.md Workflows"]
-    H --> M["3. Agent Memory<br/>Code Graphs & Docs"]
-    H --> T["4. Tools & Gateways<br/>Compression, Routing, MCP"]
-    T --> K["Kubernetes Cluster<br/>& Git Repositories"]
-```
-
-### Quick-Comparison Matrix by Pillar
-
-=== "1. Harnesses (6)"
-
-    | Repository | Stars | Language | License | Status | Best-Fit DevOps / Platform Use Case |
-    | :--- | ---: | :--- | :--- | :--- | :--- |
-    | [**affaan-m/ECC**](https://github.com/affaan-m/ECC) | `330k` | JavaScript | `MIT` | Active (`2026-12`) | Harness performance optimization, skills, memory & AgentShield scanning |
-    | [**DietrichGebert/ponytail**](https://github.com/DietrichGebert/ponytail) | `220k` | JavaScript | `MIT` | Active (`2026-12`) | Minimalist senior-dev ruleset preventing over-engineered diffs & IaC bloat |
-    | [**codewhale-hq/Codewhale**](https://github.com/codewhale-hq/Codewhale) | `41k` | Rust | `MIT` | Active (`2026-12`) | Model-agnostic Rust agent (terminal/web/desktop) with ACP & multi-agent split |
-    | [**BigPizzaV3/CodexPlusPlus**](https://github.com/BigPizzaV3/CodexPlusPlus) | `34k` | Rust | `AGPL-3.0` | Active (`2026-12`) | Unified extension host & local gateway for 50+ coding agents |
-    | [**nanocoai/nanoclaw**](https://github.com/nanocoai/nanoclaw) | `31k` | TypeScript | `MIT` | Active (`2026-12`) | Container-isolated always-on assistants with Slack/ChatOps integration |
-    | [**esengine/DeepSeek-Reasonix**](https://github.com/esengine/DeepSeek-Reasonix) | `36k` | Go | `MIT` | **Archived (`2026-11`)** | Reference Go coding-agent architecture (final `v2.61.0`; forkable only) |
-
-=== "2. Skills (6)"
-
-    | Repository | Stars | Language | License | Status | Best-Fit DevOps / Platform Use Case |
-    | :--- | ---: | :--- | :--- | :--- | :--- |
-    | [**tt-a1i/archify**](https://github.com/tt-a1i/archify) | `114k` | JavaScript | `Apache-2.0` | Active (`2026-12`) | Turn codebases & plans into 10 interactive diagram types & PR walkthroughs |
-    | [**mvanhorn/last30days-skill**](https://github.com/mvanhorn/last30days-skill) | `88k` | Python | `MIT` | Active (`2026-12`) | Recency-aware research across Reddit, X, HN, YouTube & 15+ sources |
-    | [**emilkowalski/skills**](https://github.com/emilkowalski/skills) | `69k` | Markdown | `MIT` | Active (`2026-12`) | UI, motion & design-engineering skills for IDPs and platform dashboards |
-    | [**ayghri/i-have-adhd**](https://github.com/ayghri/i-have-adhd) | `68k` | Python | `MIT` | Active (`2026-12`) | Action-first, concise output formatting ideal for on-call incident triage |
-    | [**alibaba/open-code-review**](https://github.com/alibaba/open-code-review) | `62k` | Go | `Apache-2.0` | Active (`2026-12`) | Hybrid deterministic + LLM code review catching NPE, XSS, SQLi & concurrency |
-    | [**virgiliojr94/book-to-skill**](https://github.com/virgiliojr94/book-to-skill) | `41k` | Python | `MIT` | Active (`2026-12`) | Convert runbooks, PDFs & books into progressive-disclosure `SKILL.md` packs |
-
-=== "3. Memory (6)"
-
-    | Repository | Stars | Language | License | Status | Best-Fit DevOps / Platform Use Case |
-    | :--- | ---: | :--- | :--- | :--- | :--- |
-    | [**KnowifyLab/Understand-Anything**](https://github.com/KnowifyLab/Understand-Anything) | `98k` | TypeScript | `MIT` | Active (`2026-12`) | Interactive teaching knowledge graphs for rapid repo onboarding & triage |
-    | [**colbymchenry/codegraph**](https://github.com/colbymchenry/codegraph) | `81k` | TypeScript | `MIT` | Active (`2026-12`) | Local Tree-sitter pre-indexed symbol graph cutting agent calls & tokens |
-    | [**DeusData/codebase-memory-mcp**](https://github.com/DeusData/codebase-memory-mcp) | `50k` | C | `MIT` | Active (`2026-12`) | Standalone C/SQLite persistent AST+infra graph via MCP & CBM Lens |
-    | [**volcengine/OpenViking**](https://github.com/volcengine/OpenViking) | `44k` | Python | `AGPL-3.0` | Active (`2026-12`) | Self-evolving context database unifying memory, RAG & reusable skills |
-    | [**garrytan/gbrain**](https://github.com/garrytan/gbrain) | `35k` | TypeScript | `MIT` | Active (`2026-12`) | Shared, cited Markdown memory across agents over MCP or CLI |
-    | [**rohitg00/agentmemory**](https://github.com/rohitg00/agentmemory) | `31k` | TypeScript | `Apache-2.0` | Active (`2026-12`) | Local-first cross-agent persistent memory with compact 400-token recall |
-
-=== "4. Tools (6)"
-
-    | Repository | Stars | Language | License | Status | Best-Fit DevOps / Platform Use Case |
-    | :--- | ---: | :--- | :--- | :--- | :--- |
-    | [**Panniantong/Agent-Reach**](https://github.com/Panniantong/Agent-Reach) | `126k` | Python | `MIT` | Active (`2026-12`) | Unified zero-API-fee web & social search CLI for coding agents |
-    | [**heygen-com/hyperframes**](https://github.com/heygen-com/hyperframes) | `115k` | TypeScript | `Apache-2.0` | Active (`2026-12`) | Agent-editable HTML-to-MP4 video framework for release & postmortem media |
-    | [**cheaper-inference/OmniRoute**](https://github.com/cheaper-inference/OmniRoute) | `97k` | TypeScript | `MIT` | Active (`2026-12`) | Unified `/v1` AI gateway: 541 providers, quota fallback, cache & compression |
-    | [**koala73/worldmonitor**](https://github.com/koala73/worldmonitor) | `96k` | TypeScript | `AGPL-3.0` | Active (`2026-12`) | Real-time OSINT intelligence dashboard, REST API & MCP server |
-    | [**headroomlabs-ai/headroom**](https://github.com/headroomlabs-ai/headroom) | `83k` | Python | `Apache-2.0` | Active (`2026-12`) | Compresses logs, JSON & RAG chunks (60–95% fewer tokens) as proxy or MCP |
-    | [**tinyfish-io/tinyfish-cookbook**](https://github.com/tinyfish-io/tinyfish-cookbook) | `2.4k` | TypeScript | `MIT` | Active (`2026-12`) | Practical starter recipes for web search, fetch & browser-agent flows |
-
-??? tip "Weekend Challenge Blueprint: Build a Safe Kubernetes Failure-Investigation Agent"
-    Compose the four pillars into a strictly **read-only** cluster troubleshooting agent (zero destructive verbs, zero Secret access):
-
-    1. **Harness ([`NanoClaw`](https://github.com/nanocoai/nanoclaw) or [`Codewhale`](https://github.com/codewhale-hq/Codewhale) / [`ECC`](https://github.com/affaan-m/ECC))** — Isolate every investigation session inside its own container with bounded loop iterations and Slack/CLI escalation gates.
-    2. **Skills ([`Archify`](https://github.com/tt-a1i/archify) + [`book-to-skill`](https://github.com/virgiliojr94/book-to-skill) + read-only `k8s-skills`)** — Turn internal SRE runbooks into on-demand skills, render blast-radius architecture diagrams, and enforce allow-listed `kubectl` triage commands (see [AI Agents and MCP](ai-agents-mcp.md)).
-    3. **Memory ([`Codebase Memory MCP`](https://github.com/DeusData/codebase-memory-mcp) + [`CodeGraph`](https://github.com/colbymchenry/codegraph) + [`GBrain`](https://github.com/garrytan/gbrain))** — Correlate failing Pods with recent Helm/Terraform/GitOps changes and cite prior postmortem decisions stored in Markdown.
-    4. **Tools ([`Headroom`](https://github.com/headroomlabs-ai/headroom) + [`OmniRoute`](https://github.com/cheaper-inference/OmniRoute) + read-only `kubernetes-mcp-server`)** — Compress noisy `kubectl logs` and JSON event dumps (`60–95%` fewer tokens), route LLM calls with quota-aware fallback, and verify findings against [Kubernetes Troubleshooting](kubernetes-troubleshooting.md).
-
-    ```yaml
-    # Minimal Read-Only Kubernetes RBAC for an Investigation Agent (Placeholders Only)
-    apiVersion: rbac.authorization.k8s.io/v1
-    kind: ClusterRole
-    metadata:
-      name: agentic-triage-readonly
-    rules:
-      - apiGroups: ["", "apps", "batch", "networking.k8s.io"]
-        resources: ["pods", "pods/log", "events", "services", "deployments", "replicasets", "statefulsets", "jobs", "ingresses"]
-        verbs: ["get", "list", "watch"]
-    # Never grant secrets, exec, port-forward, or mutating verbs (create/patch/delete).
-    ```
-
-"""
+                agentic_stack_overview = render_v2_agentic_stack_overview(load_agentic_stack_registry())
                 _body = agentic_stack_overview + _body
                 assert "The 4-Pillar Open-Source Agentic AI Stack" in _body, "Safety assertion failed: Agentic AI Stack overview skipped in V2 agentic-ai-stack.md!"
 

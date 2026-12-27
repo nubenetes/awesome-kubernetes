@@ -2007,6 +2007,19 @@ async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "", dr
             p for p in changed_paths if p.startswith(".github/") or p.startswith("src/") or p in ("mkdocs.yml", "v2-mkdocs.yml")
         ]
         pr_body_txt = pr.body or ""
+        explicit_hold = (HOLD_LABEL in current_labels) or ("<!-- HOLD_FOR_MAINTAINER_REVIEW -->" in pr_body_txt)
+        if explicit_hold:
+            _upsert_pr_comment(
+                pr,
+                "### 🛡️ Nubenetes Safe PR Gatekeeper: ⏸️ Held for Maintainer Review\n\n"
+                "Internal bot PR requests maintainer review for curated roster changes (0 AI tokens). "
+                "Leaving open for 1-click maintainer approval.",
+                dry_run=dry_run,
+                head_sha=head_sha,
+            )
+            _sync_labels(repo, pr, HOLD_LABEL, (APPROVED_LABEL, RETRY_LABEL), dry_run=dry_run)
+            result["decision"] = "HELD"
+            return result
         if disallowed_bot or "Platinum Safety & Mandate Audit: ❌ FAILED" in pr_body_txt:
             _upsert_pr_comment(
                 pr,
