@@ -1,0 +1,315 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">Google Cloud Well-Architected Framework: Agentic AI Reliability — Deconstructing Monolithic Agents, Resilient State, Fault Tolerance, Non-Deterministic Evals and Deterministic Boundaries</title>
+  <desc id="desc">Four-band dark-slate vector blueprint mapping Google Cloud's Well-Architected Framework Agentic AI Perspective Reliability pillar: Band 1 Header, Band 2 Hero Principle 1 comparing fragile monolithic agents vs. deconstructed DDD router-specialist meshes with A2A/MCP, Pub/Sub ambient agents, bulkheads, ephemeral sandboxes, and Saga compensation, Band 3 Principles 2 through 5 (resilient state and scoped memory, fault tolerance and dual circuit breakers, statistical N-run evals and semantic SLOs, rigid deterministic FSM/contract/HITL boundaries), and Band 4 covering all 7 agent components.</desc>
+
+  <defs>
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+      .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+    </style>
+
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#090E1A"/>
+      <stop offset="100%" stop-color="#0B1324"/>
+    </linearGradient>
+
+    <linearGradient id="header-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F1D3A"/>
+      <stop offset="100%" stop-color="#0D1628"/>
+    </linearGradient>
+
+    <linearGradient id="p1-target-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1B30"/>
+      <stop offset="100%" stop-color="#0C1729"/>
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.32"/>
+    </pattern>
+
+    <marker id="arrow-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrow-emerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#34D399"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#FBBF24"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#bg-grad)"/>
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#grid)"/>
+
+  <!-- ==================== BAND 1: HEADER (y=22..92) ==================== -->
+  <rect x="36" y="22" width="1528" height="70" rx="12" fill="url(#header-grad)" stroke="#1E3A5F" stroke-width="1.5"/>
+  <rect x="52" y="33" width="388" height="20" rx="10" fill="#0B2545" stroke="#4285F4" stroke-width="1"/>
+  <text x="246" y="47" class="font-sans" font-size="10" font-weight="700" fill="#93C5FD" text-anchor="middle" letter-spacing="0.7">GOOGLE CLOUD WELL-ARCHITECTED FRAMEWORK · AGENTIC AI PERSPECTIVE</text>
+  <text x="52" y="79" class="font-sans" font-size="19.5" font-weight="800" fill="#F8FAFC">Agentic AI Reliability: Splitting Monolithic Agents, Resilient State, Circuit Breakers &amp; Deterministic Boundaries</text>
+  <rect x="1186" y="38" width="362" height="38" rx="9" fill="#081224" stroke="#334155" stroke-width="1.2"/>
+  <text x="1367" y="61" class="font-mono" font-size="10.8" font-weight="700" fill="#38BDF8" text-anchor="middle">5 PRINCIPLES · 7 COMPONENTS · ADK · A2A · MCP · OTEL</text>
+
+  <!-- ==================== BAND 2: HERO PRINCIPLE 1 (y=106..386) ==================== -->
+  <!-- Left Anti-Pattern: Monolithic Agent -->
+  <rect x="36" y="106" width="460" height="280" rx="13" fill="#181018" stroke="#EF4444" stroke-width="1.6"/>
+  <rect x="52" y="119" width="214" height="21" rx="10" fill="#450A0A" stroke="#EF4444" stroke-width="1"/>
+  <text x="159" y="133" class="font-sans" font-size="10" font-weight="800" fill="#FCA5A5" text-anchor="middle" letter-spacing="0.5">ANTI-PATTERN · FRAGILE BLAST RADIUS</text>
+  <text x="52" y="160" class="font-sans" font-size="15.5" font-weight="800" fill="#FEE2E2">Monolithic "Omniscient" Agent</text>
+  <text x="52" y="178" class="font-sans" font-size="11" fill="#FCA5A5">1 Giant Prompt + 40 Tools + Shared Container &amp; Egress</text>
+
+  <rect x="52" y="191" width="428" height="36" rx="7" fill="#231218" stroke="#7F1D1D" stroke-width="1"/>
+  <text x="66" y="213" class="font-sans" font-size="11" fill="#FECACA">✗  Context rot &amp; "lost-in-the-middle" instruction drop</text>
+
+  <rect x="52" y="234" width="428" height="36" rx="7" fill="#231218" stroke="#7F1D1D" stroke-width="1"/>
+  <text x="66" y="256" class="font-sans" font-size="11" fill="#FECACA">✗  1 sub-agent hallucination corrupts shared root context</text>
+
+  <rect x="52" y="277" width="428" height="44" rx="7" fill="#231218" stroke="#7F1D1D" stroke-width="1"/>
+  <text x="66" y="296" class="font-sans" font-size="11" fill="#FECACA">✗  Runaway retry storm exhausts shared SNAT ports,</text>
+  <text x="84" y="312" class="font-sans" font-size="10.4" fill="#FCA5A5">token quotas &amp; DB pools — starving payment APIs</text>
+
+  <rect x="52" y="331" width="428" height="38" rx="8" fill="#450A0A" stroke="#F87171" stroke-width="1.3"/>
+  <text x="266" y="355" class="font-sans" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">1 Failure Takes Everything Down</text>
+
+  <!-- Center Transition Arrow -->
+  <line x1="504" y1="246" x2="564" y2="246" stroke="#38BDF8" stroke-width="3" marker-end="url(#arrow-cyan)"/>
+  <rect x="502" y="215" width="68" height="22" rx="6" fill="#082F49" stroke="#38BDF8" stroke-width="1.1"/>
+  <text x="536" y="230" class="font-sans" font-size="9.5" font-weight="800" fill="#7DD3FC" text-anchor="middle">DDD SPLIT</text>
+
+  <!-- Right Target: Principle 1 Deconstructed Router-Specialist Mesh -->
+  <rect x="574" y="106" width="990" height="280" rx="13" fill="url(#p1-target-grad)" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="592" y="119" width="32" height="23" rx="6" fill="#0284C7"/>
+  <text x="608" y="135" class="font-sans" font-size="13" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="634" y="136" class="font-sans" font-size="14.5" font-weight="800" fill="#F8FAFC" letter-spacing="0.2">START HERE: DECONSTRUCTED ROUTER-SPECIALIST MESH (BLAST-RADIUS ISOLATION)</text>
+  <rect x="1364" y="118" width="182" height="23" rx="10" fill="#064E3B" stroke="#34D399" stroke-width="1"/>
+  <text x="1455" y="133" class="font-sans" font-size="9.5" font-weight="800" fill="#6EE7B7" text-anchor="middle">PRINCIPLE 1 · RECOMMENDED</text>
+
+  <!-- Top Row inside P1: Router + Planner + EDA Bus -->
+  <rect x="592" y="154" width="248" height="58" rx="9" fill="#0F2342" stroke="#38BDF8" stroke-width="1.3"/>
+  <text x="716" y="176" class="font-sans" font-size="12" font-weight="800" fill="#7DD3FC" text-anchor="middle">Lightweight Intent Router</text>
+  <text x="716" y="193" class="font-sans" font-size="10.2" fill="#CBD5E1" text-anchor="middle">Explicit domain ownership &amp; handoff</text>
+  <text x="716" y="205" class="font-sans" font-size="9.5" fill="#94A3B8" text-anchor="middle">Localized reflect-and-retry or fallback</text>
+
+  <line x1="840" y1="183" x2="866" y2="183" stroke="#38BDF8" stroke-width="1.8" marker-end="url(#arrow-cyan)"/>
+
+  <rect x="870" y="154" width="290" height="58" rx="9" fill="#0F2342" stroke="#60A5FA" stroke-width="1.3"/>
+  <text x="1015" y="176" class="font-sans" font-size="12" font-weight="800" fill="#93C5FD" text-anchor="middle">Planner (Validated Task DAG)</text>
+  <text x="1015" y="193" class="font-sans" font-size="10.2" fill="#CBD5E1" text-anchor="middle">Plan-and-solve over unconstrained ReAct</text>
+  <text x="1015" y="205" class="font-sans" font-size="9.5" fill="#94A3B8" text-anchor="middle">Step-k checkpoint &amp; partial recovery</text>
+
+  <line x1="1160" y1="183" x2="1186" y2="183" stroke="#34D399" stroke-width="1.8" marker-end="url(#arrow-emerald)"/>
+
+  <rect x="1190" y="154" width="356" height="58" rx="9" fill="#0B2228" stroke="#34D399" stroke-width="1.3"/>
+  <text x="1368" y="176" class="font-sans" font-size="12" font-weight="800" fill="#6EE7B7" text-anchor="middle">Event-Driven Bus &amp; Open Contracts</text>
+  <text x="1368" y="193" class="font-sans" font-size="10.2" fill="#CBD5E1" text-anchor="middle">Pub/Sub async ambient agents (no blocking chains)</text>
+  <text x="1368" y="205" class="font-mono" font-size="9.6" fill="#A7F3D0" text-anchor="middle">A2A (peer handoffs) · MCP (vertical tools)</text>
+
+  <!-- Vertical Connectors to 3 Specialists -->
+  <line x1="744" y1="212" x2="744" y2="230" stroke="#38BDF8" stroke-width="1.6" marker-end="url(#arrow-cyan)"/>
+  <line x1="1068" y1="212" x2="1068" y2="230" stroke="#38BDF8" stroke-width="1.6" marker-end="url(#arrow-cyan)"/>
+  <line x1="1392" y1="212" x2="1392" y2="230" stroke="#38BDF8" stroke-width="1.6" marker-end="url(#arrow-cyan)"/>
+
+  <!-- 3 Isolated DDD Specialist Bulkhead Cards -->
+  <rect x="592" y="234" width="306" height="90" rx="9" fill="#0E1B30" stroke="#38BDF8" stroke-width="1.3"/>
+  <text x="608" y="255" class="font-sans" font-size="12.2" font-weight="800" fill="#7DD3FC">Order Specialist (Bulkhead A)</text>
+  <text x="608" y="273" class="font-sans" font-size="10.2" fill="#CBD5E1">Bounded DDD context · Narrow toolset (MCP)</text>
+  <text x="608" y="290" class="font-mono" font-size="9.6" fill="#94A3B8">Dedicated container · Token quota</text>
+  <text x="608" y="306" class="font-mono" font-size="9.6" fill="#7DD3FC">Isolated egress gateway / SNAT pool A</text>
+
+  <rect x="915" y="234" width="306" height="90" rx="9" fill="#0E1B30" stroke="#A78BFA" stroke-width="1.3"/>
+  <text x="931" y="255" class="font-sans" font-size="12.2" font-weight="800" fill="#C4B5FD">Research Specialist (Bulkhead B)</text>
+  <text x="931" y="273" class="font-sans" font-size="10.2" fill="#CBD5E1">Bursty web/RAG calls contained in pool B</text>
+  <text x="931" y="290" class="font-mono" font-size="9.6" fill="#94A3B8">Dedicated container · Token quota</text>
+  <text x="931" y="306" class="font-mono" font-size="9.6" fill="#C4B5FD">Isolated egress gateway / SNAT pool B</text>
+
+  <rect x="1238" y="234" width="308" height="90" rx="9" fill="#0E1B30" stroke="#34D399" stroke-width="1.3"/>
+  <text x="1254" y="255" class="font-sans" font-size="12.2" font-weight="800" fill="#6EE7B7">Payment Specialist (Bulkhead C)</text>
+  <text x="1254" y="273" class="font-sans" font-size="10.2" fill="#CBD5E1">Protected critical path (never starved)</text>
+  <text x="1254" y="290" class="font-mono" font-size="9.6" fill="#94A3B8">Dedicated container · Token quota</text>
+  <text x="1254" y="306" class="font-mono" font-size="9.6" fill="#6EE7B7">Isolated egress gateway / SNAT pool C</text>
+
+  <!-- Bottom Strip inside P1: Ephemeral Tool Sandboxes + Saga Compensation -->
+  <rect x="592" y="334" width="468" height="38" rx="8" fill="#081629" stroke="#334155" stroke-width="1.1"/>
+  <text x="826" y="357" class="font-sans" font-size="10.8" font-weight="700" fill="#CBD5E1" text-anchor="middle">Decoupled Elastic Ephemeral Tool Sandboxes (no orchestrator CPU/RAM starvation)</text>
+
+  <rect x="1076" y="334" width="470" height="38" rx="8" fill="#131B26" stroke="#FBBF24" stroke-width="1.2"/>
+  <text x="1311" y="357" class="font-sans" font-size="10.8" font-weight="700" fill="#FDE68A" text-anchor="middle">Saga Compensating Reversal Handlers (idempotent undo on step-k failure)</text>
+
+  <!-- ==================== BAND 3: PRINCIPLES 2–5 (2x2 GRID, y=404..858) ==================== -->
+  <!-- P2: Top Left (x=36..788, y=404..622) -->
+  <rect x="36" y="404" width="752" height="218" rx="13" fill="#0C1628" stroke="#2DD4BF" stroke-width="1.5"/>
+  <rect x="54" y="418" width="32" height="23" rx="6" fill="#0D9488"/>
+  <text x="70" y="434" class="font-sans" font-size="13" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="96" y="435" class="font-sans" font-size="14.5" font-weight="800" fill="#5EEAD4">RESILIENT STATE &amp; SCALABLE MEMORY</text>
+
+  <rect x="54" y="452" width="348" height="72" rx="8" fill="#0F1F30" stroke="#1E3A40" stroke-width="1.1"/>
+  <text x="68" y="472" class="font-sans" font-size="11.5" font-weight="700" fill="#F8FAFC">Proactive &amp; Adaptive Context Pruning</text>
+  <text x="68" y="490" class="font-sans" font-size="10.2" fill="#CBD5E1">Sliding windows, token-aware summaries &amp; filters;</text>
+  <text x="68" y="506" class="font-sans" font-size="10.2" fill="#94A3B8">shed low-priority history/tool logs on TTFT timeout</text>
+
+  <rect x="420" y="452" width="350" height="72" rx="8" fill="#0F1F30" stroke="#1E3A40" stroke-width="1.1"/>
+  <text x="434" y="472" class="font-sans" font-size="11.5" font-weight="700" fill="#F8FAFC">Managed Lifecycles &amp; Scope Prefixes</text>
+  <text x="434" y="490" class="font-mono" font-size="10" fill="#5EEAD4">ADK: app: · user: · temp: scope taxonomy</text>
+  <text x="434" y="506" class="font-sans" font-size="10.2" fill="#94A3B8">Auto-purge ephemeral scratchpad after invocation</text>
+
+  <rect x="54" y="535" width="348" height="72" rx="8" fill="#0F1F30" stroke="#1E3A40" stroke-width="1.1"/>
+  <text x="68" y="555" class="font-sans" font-size="11.5" font-weight="700" fill="#F8FAFC">Externalized, Segregated Memory Tiers</text>
+  <text x="68" y="573" class="font-sans" font-size="10.2" fill="#CBD5E1">Short-term session vs. distilled long-term facts;</text>
+  <text x="68" y="589" class="font-sans" font-size="10.2" fill="#94A3B8">zero local RAM — targeted retrieval tools only</text>
+
+  <rect x="420" y="535" width="350" height="72" rx="8" fill="#0F1F30" stroke="#1E3A40" stroke-width="1.1"/>
+  <text x="434" y="555" class="font-sans" font-size="11.5" font-weight="700" fill="#F8FAFC">WAL Checkpoints, Rehydration &amp; DLQs</text>
+  <text x="434" y="573" class="font-sans" font-size="10.2" fill="#CBD5E1">Write-ahead checkpoint per step across zones;</text>
+  <text x="434" y="589" class="font-sans" font-size="10.2" fill="#94A3B8">FSM dead-letter queue + event log for node replay</text>
+
+  <!-- P3: Top Right (x=812..1564, y=404..622) -->
+  <rect x="812" y="404" width="752" height="218" rx="13" fill="#0C1628" stroke="#FBBF24" stroke-width="1.5"/>
+  <rect x="830" y="418" width="32" height="23" rx="6" fill="#D97706"/>
+  <text x="846" y="434" class="font-sans" font-size="13" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="872" y="435" class="font-sans" font-size="14.5" font-weight="800" fill="#FDE68A">FAULT TOLERANCE &amp; GRACEFUL DEGRADATION</text>
+
+  <rect x="830" y="452" width="348" height="72" rx="8" fill="#1C1A1C" stroke="#78350F" stroke-width="1.1"/>
+  <text x="844" y="472" class="font-sans" font-size="11.5" font-weight="700" fill="#F8FAFC">Dual Cognitive &amp; Quota Circuit Breakers</text>
+  <text x="844" y="490" class="font-sans" font-size="10.2" fill="#CBD5E1">Cognitive CB stops repetitive tool retry loops;</text>
+  <text x="844" y="506" class="font-sans" font-size="10.2" fill="#FDE68A">Quota CB catches TPM/RPM HTTP 429 at 5% CPU</text>
+
+  <rect x="1196" y="452" width="350" height="72" rx="8" fill="#1C1A1C" stroke="#78350F" stroke-width="1.1"/>
+  <text x="1210" y="472" class="font-sans" font-size="11.5" font-weight="700" fill="#F8FAFC">Hard Loop Bounds &amp; Backpressure</text>
+  <text x="1210" y="490" class="font-mono" font-size="9.8" fill="#FDE68A">max_steps · max_tools · max_handoffs · timeout</text>
+  <text x="1210" y="506" class="font-sans" font-size="10.2" fill="#94A3B8">Inter-agent rate limits protect slow downstream</text>
+
+  <rect x="830" y="535" width="348" height="72" rx="8" fill="#1C1A1C" stroke="#78350F" stroke-width="1.1"/>
+  <text x="844" y="555" class="font-sans" font-size="11.5" font-weight="700" fill="#F8FAFC">Cache-Aware Global Inference Gateway</text>
+  <text x="844" y="573" class="font-sans" font-size="10.2" fill="#CBD5E1">Session affinity keeps prompt-prefix cache hot;</text>
+  <text x="844" y="589" class="font-sans" font-size="10.2" fill="#94A3B8">fail over to pre-validated regional fallback models</text>
+
+  <rect x="1196" y="535" width="350" height="72" rx="8" fill="#1C1A1C" stroke="#78350F" stroke-width="1.1"/>
+  <text x="1210" y="555" class="font-sans" font-size="11.5" font-weight="700" fill="#F8FAFC">Idempotency, Consensus &amp; Fallbacks</text>
+  <text x="1210" y="573" class="font-sans" font-size="10.2" fill="#CBD5E1">idempotency_key (5 retry paths) · Propose-N/Commit-1</text>
+  <text x="1210" y="589" class="font-sans" font-size="10.2" fill="#94A3B8">Semantic errors · RAG → SQL → cache HA fallback</text>
+
+  <!-- P4: Bottom Left (x=36..788, y=640..858) -->
+  <rect x="36" y="640" width="752" height="218" rx="13" fill="#0C1628" stroke="#A78BFA" stroke-width="1.5"/>
+  <rect x="54" y="654" width="32" height="23" rx="6" fill="#7C3AED"/>
+  <text x="70" y="670" class="font-sans" font-size="13" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="96" y="671" class="font-sans" font-size="14.5" font-weight="800" fill="#C4B5FD">NON-DETERMINISTIC VALIDATION &amp; SEMANTIC OBSERVABILITY</text>
+
+  <rect x="54" y="688" width="348" height="72" rx="8" fill="#16142A" stroke="#4C1D95" stroke-width="1.1"/>
+  <text x="68" y="708" class="font-sans" font-size="11.5" font-weight="700" fill="#F8FAFC">Multi-Attempt Statistical Evals</text>
+  <text x="68" y="726" class="font-sans" font-size="10.2" fill="#CBD5E1">1/1 pass hides 4/10 failures — evaluate full</text>
+  <text x="68" y="742" class="font-mono" font-size="9.8" fill="#DDD6FE">trajectories: &gt;=95% over N=20 runs &amp; fallbacks</text>
+
+  <rect x="420" y="688" width="350" height="72" rx="8" fill="#16142A" stroke="#4C1D95" stroke-width="1.1"/>
+  <text x="434" y="708" class="font-sans" font-size="11.5" font-weight="700" fill="#F8FAFC">3-Tier Unhappy-Path Test Pyramid</text>
+  <text x="434" y="726" class="font-sans" font-size="10.2" fill="#CBD5E1">Unit (JSON schema, 429 mocks) → Integration</text>
+  <text x="434" y="742" class="font-sans" font-size="10.2" fill="#94A3B8">(handoff, Saga, resume) → Chaos &amp; hostile inputs</text>
+
+  <rect x="54" y="771" width="348" height="72" rx="8" fill="#16142A" stroke="#4C1D95" stroke-width="1.1"/>
+  <text x="68" y="791" class="font-sans" font-size="11.5" font-weight="700" fill="#F8FAFC">Non-Deterministic Load &amp; Shadowing</text>
+  <text x="68" y="809" class="font-sans" font-size="10.2" fill="#CBD5E1">Stress 2 s → 45 s loops + inline safety gateways;</text>
+  <text x="68" y="825" class="font-sans" font-size="10.2" fill="#94A3B8">live shadow deploys with mocked mutating tools</text>
+
+  <rect x="420" y="771" width="350" height="72" rx="8" fill="#16142A" stroke="#4C1D95" stroke-width="1.1"/>
+  <text x="434" y="791" class="font-sans" font-size="11.5" font-weight="700" fill="#F8FAFC">OTel Traces &amp; Semantic SLIs / SLOs</text>
+  <text x="434" y="809" class="font-sans" font-size="10.2" fill="#CBD5E1">End-to-end trace_id + full prompt/RAG/tool logs;</text>
+  <text x="434" y="825" class="font-sans" font-size="10.2" fill="#94A3B8">error-budget burn triggers failover / rollback</text>
+
+  <!-- P5: Bottom Right (x=812..1564, y=640..858) -->
+  <rect x="812" y="640" width="752" height="218" rx="13" fill="#0C1628" stroke="#34D399" stroke-width="1.5"/>
+  <rect x="830" y="654" width="32" height="23" rx="6" fill="#059669"/>
+  <text x="846" y="670" class="font-sans" font-size="13" font-weight="800" fill="#FFFFFF" text-anchor="middle">5</text>
+  <text x="872" y="671" class="font-sans" font-size="14.5" font-weight="800" fill="#6EE7B7">RIGID DETERMINISTIC BOUNDARIES AROUND PROBABILISTIC LLMs</text>
+
+  <rect x="830" y="688" width="348" height="72" rx="8" fill="#0B1E22" stroke="#065F46" stroke-width="1.1"/>
+  <text x="844" y="708" class="font-sans" font-size="11.5" font-weight="700" fill="#F8FAFC">Deterministic FSM Owns Control Flow</text>
+  <text x="844" y="726" class="font-sans" font-size="10.2" fill="#CBD5E1">State machine / typed events govern workflow;</text>
+  <text x="844" y="742" class="font-sans" font-size="10.2" fill="#94A3B8">LLM reasons strictly inside bounded nodes</text>
+
+  <rect x="1196" y="688" width="350" height="72" rx="8" fill="#0B1E22" stroke="#065F46" stroke-width="1.1"/>
+  <text x="1210" y="708" class="font-sans" font-size="11.5" font-weight="700" fill="#F8FAFC">Tool Contracts: Pre &amp; Post Verification</text>
+  <text x="1210" y="726" class="font-mono" font-size="9.7" fill="#6EE7B7">Pydantic/JSON Schema + pre: status==ACTIVE</text>
+  <text x="1210" y="742" class="font-sans" font-size="10.2" fill="#94A3B8">Post-verify committed tx_id (never trust HTTP 200)</text>
+
+  <rect x="830" y="771" width="348" height="72" rx="8" fill="#0B1E22" stroke="#065F46" stroke-width="1.1"/>
+  <text x="844" y="791" class="font-sans" font-size="11.5" font-weight="700" fill="#F8FAFC">Structural Prompts &amp; Semantic-to-Code</text>
+  <text x="844" y="809" class="font-sans" font-size="10.2" fill="#CBD5E1">XML/MD sections preserve invariants at scale;</text>
+  <text x="844" y="825" class="font-sans" font-size="10.2" fill="#94A3B8">generate SQL / Python for math &amp; aggregations</text>
+
+  <rect x="1196" y="771" width="350" height="72" rx="8" fill="#0B1E22" stroke="#065F46" stroke-width="1.1"/>
+  <text x="1210" y="791" class="font-sans" font-size="11.5" font-weight="700" fill="#F8FAFC">Truth Sync &amp; Point-of-No-Return HITL</text>
+  <text x="1210" y="809" class="font-sans" font-size="10.2" fill="#CBD5E1">Inject live System of Record + Risk Score first;</text>
+  <text x="1210" y="825" class="font-sans" font-size="10.2" fill="#94A3B8">pause irreversible writes + staged idempotency</text>
+
+  <!-- ==================== BAND 4: 7 AGENT COMPONENTS RISK-TO-CONTROL STRIP (y=874..1072) ==================== -->
+  <rect x="36" y="874" width="1528" height="198" rx="13" fill="#0B1324" stroke="#334155" stroke-width="1.4"/>
+  <rect x="54" y="888" width="10" height="19" rx="3" fill="#4285F4"/>
+  <text x="74" y="902" class="font-sans" font-size="13.5" font-weight="800" fill="#BFDBFE" letter-spacing="0.3">7 AGENTIC SYSTEM COMPONENTS — PRIMARY FAILURE MODE → WELL-ARCHITECTED SAFEGUARD</text>
+
+  <!-- 7 Equal Cards: width=204, gap=11 (54 + 7*204 + 6*11 = 54+1428+66=1548) -->
+  <rect x="54" y="918" width="204" height="138" rx="9" fill="#0F1B30" stroke="#38BDF8" stroke-width="1.1"/>
+  <text x="66" y="938" class="font-sans" font-size="11.2" font-weight="800" fill="#7DD3FC">1. Model &amp; Orch</text>
+  <text x="66" y="958" class="font-sans" font-size="9.6" fill="#FCA5A5">Risk: Variance, 429</text>
+  <text x="66" y="972" class="font-sans" font-size="9.6" fill="#FCA5A5">quota, cascade outages</text>
+  <line x1="66" y1="984" x2="246" y2="984" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="66" y="1002" class="font-sans" font-size="9.6" font-weight="700" fill="#6EE7B7">Control: DDD split,</text>
+  <text x="66" y="1016" class="font-sans" font-size="9.6" fill="#CBD5E1">cache-aware gateway,</text>
+  <text x="66" y="1030" class="font-sans" font-size="9.6" fill="#CBD5E1">Quota CB &amp; DAG plan</text>
+
+  <rect x="269" y="918" width="204" height="138" rx="9" fill="#0F1B30" stroke="#60A5FA" stroke-width="1.1"/>
+  <text x="281" y="938" class="font-sans" font-size="11.2" font-weight="800" fill="#93C5FD">2. Goal &amp; Context</text>
+  <text x="281" y="958" class="font-sans" font-size="9.6" fill="#FCA5A5">Risk: Context rot, stale</text>
+  <text x="281" y="972" class="font-sans" font-size="9.6" fill="#FCA5A5">data, hostile prompts</text>
+  <line x1="281" y1="984" x2="461" y2="984" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="281" y="1002" class="font-sans" font-size="9.6" font-weight="700" fill="#6EE7B7">Control: Adaptive</text>
+  <text x="281" y="1016" class="font-sans" font-size="9.6" fill="#CBD5E1">pruning, Truth Sync</text>
+  <text x="281" y="1030" class="font-sans" font-size="9.6" fill="#CBD5E1">(SoR + Feature Store)</text>
+
+  <rect x="484" y="918" width="204" height="138" rx="9" fill="#0F1B30" stroke="#2DD4BF" stroke-width="1.1"/>
+  <text x="496" y="938" class="font-sans" font-size="11.2" font-weight="800" fill="#5EEAD4">3. Memory</text>
+  <text x="496" y="958" class="font-sans" font-size="9.6" fill="#FCA5A5">Risk: RAM loss, races,</text>
+  <text x="496" y="972" class="font-sans" font-size="9.6" fill="#FCA5A5">scratchpad pollution</text>
+  <line x1="496" y1="984" x2="676" y2="984" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="496" y="1002" class="font-sans" font-size="9.6" font-weight="700" fill="#6EE7B7">Control: External</text>
+  <text x="496" y="1016" class="font-sans" font-size="9.6" fill="#CBD5E1">tiers, app:/user:/temp:,</text>
+  <text x="496" y="1030" class="font-sans" font-size="9.6" fill="#CBD5E1">WAL &amp; RAG fallbacks</text>
+
+  <rect x="699" y="918" width="204" height="138" rx="9" fill="#0F1B30" stroke="#FBBF24" stroke-width="1.1"/>
+  <text x="711" y="938" class="font-sans" font-size="11.2" font-weight="800" fill="#FDE68A">4. Agent Tools</text>
+  <text x="711" y="958" class="font-sans" font-size="9.6" fill="#FCA5A5">Risk: Duplicate writes,</text>
+  <text x="711" y="972" class="font-sans" font-size="9.6" fill="#FCA5A5">fake HTTP 200, drift</text>
+  <line x1="711" y1="984" x2="891" y2="984" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="711" y="1002" class="font-sans" font-size="9.6" font-weight="700" fill="#6EE7B7">Control: MCP, schema,</text>
+  <text x="711" y="1016" class="font-sans" font-size="9.6" fill="#CBD5E1">idempotency_key,</text>
+  <text x="711" y="1030" class="font-sans" font-size="9.6" fill="#CBD5E1">pre/post-check &amp; errors</text>
+
+  <rect x="914" y="918" width="204" height="138" rx="9" fill="#0F1B30" stroke="#FB923C" stroke-width="1.1"/>
+  <text x="926" y="938" class="font-sans" font-size="11.2" font-weight="800" fill="#FDBA74">5. Environment</text>
+  <text x="926" y="958" class="font-sans" font-size="9.6" fill="#FCA5A5">Risk: CPU starvation,</text>
+  <text x="926" y="972" class="font-sans" font-size="9.6" fill="#FCA5A5">SNAT port exhaustion</text>
+  <line x1="926" y1="984" x2="1106" y2="984" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="926" y="1002" class="font-sans" font-size="9.6" font-weight="700" fill="#6EE7B7">Control: Isolated</text>
+  <text x="926" y="1016" class="font-sans" font-size="9.6" fill="#CBD5E1">egress/SNAT pools &amp;</text>
+  <text x="926" y="1030" class="font-sans" font-size="9.6" fill="#CBD5E1">elastic tool sandboxes</text>
+
+  <rect x="1129" y="918" width="204" height="138" rx="9" fill="#0F1B30" stroke="#34D399" stroke-width="1.1"/>
+  <text x="1141" y="938" class="font-sans" font-size="11.2" font-weight="800" fill="#6EE7B7">6. Harness</text>
+  <text x="1141" y="958" class="font-sans" font-size="9.6" fill="#FCA5A5">Risk: Infinite ReAct,</text>
+  <text x="1141" y="972" class="font-sans" font-size="9.6" fill="#FCA5A5">path wandering, math</text>
+  <line x1="1141" y1="984" x2="1321" y2="984" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="1141" y="1002" class="font-sans" font-size="9.6" font-weight="700" fill="#6EE7B7">Control: FSM control,</text>
+  <text x="1141" y="1016" class="font-sans" font-size="9.6" fill="#CBD5E1">hard step caps, XML</text>
+  <text x="1141" y="1030" class="font-sans" font-size="9.6" fill="#CBD5E1">prompts &amp; code math</text>
+
+  <rect x="1344" y="918" width="202" height="138" rx="9" fill="#0F1B30" stroke="#A78BFA" stroke-width="1.1"/>
+  <text x="1356" y="938" class="font-sans" font-size="11.2" font-weight="800" fill="#C4B5FD">7. Guardrails &amp; Evals</text>
+  <text x="1356" y="958" class="font-sans" font-size="9.6" fill="#FCA5A5">Risk: 1-run blind spot,</text>
+  <text x="1356" y="972" class="font-sans" font-size="9.6" fill="#FCA5A5">silent semantic drift</text>
+  <line x1="1356" y1="984" x2="1534" y2="984" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="1356" y="1002" class="font-sans" font-size="9.6" font-weight="700" fill="#6EE7B7">Control: N-run evals,</text>
+  <text x="1356" y="1016" class="font-sans" font-size="9.6" fill="#CBD5E1">OTel traces, semantic</text>
+  <text x="1356" y="1030" class="font-sans" font-size="9.6" fill="#CBD5E1">SLOs &amp; HITL gates</text>
+
+  <!-- Footer (y=1096) -->
+  <text x="800" y="1096" class="font-sans" font-size="11" fill="#64748B" text-anchor="middle">Nubenetes Visual Architecture Blueprint · nubenetes.com/GoogleCloudPlatform · Source: Google Cloud Well-Architected Framework (Agentic AI Perspective: Reliability)</text>
+</svg>

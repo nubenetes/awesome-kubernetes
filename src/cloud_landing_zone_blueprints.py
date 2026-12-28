@@ -1219,6 +1219,126 @@ Ultimately, a GCP landing zone is not merely a folder and project tree—it is t
 | **When Each Cloud Wins** | **Ideal** for fully automated GitHub Actions + Terraform IDPs, multi-engine CI/CD labs, ephemeral clusters, and minimal platform glue code | **Ideal** when anchored in AWS IAM, VPC, RDS, Bedrock/SageMaker, and massive Karpenter EC2 Spot fleets | **Ideal** for Microsoft Entra ID organizations, Azure DevOps, Defender/Azure Policy, and Azure Arc hybrid estates |
 
 *Provenance &amp; Official References: **[`nubenetes/jenkins-2026`](https://github.com/nubenetes/jenkins-2026)** · **[`nubenetes/jenkins-2026-gitops-config`](https://github.com/nubenetes/jenkins-2026-gitops-config)** · **[Google Cloud Architecture Framework (`CAF`)](https://cloud.google.com/architecture/framework)** · **[GKE Dataplane V2](https://cloud.google.com/kubernetes-engine/docs/concepts/dataplane-v2)** · **[GKE Gateway API](https://cloud.google.com/kubernetes-engine/docs/concepts/gateway-api)** · **[GKE Node Auto-Provisioning](https://cloud.google.com/kubernetes-engine/docs/how-to/node-auto-provisioning)** · **[Google IAP Overview](https://cloud.google.com/iap/docs/concepts-overview)** · **[Binary Authorization](https://cloud.google.com/binary-authorization/docs/overview)** · **[AWS EKS Auto Mode](https://docs.aws.amazon.com/eks/latest/userguide/automode.html)** · **[Azure AKS Node Autoprovisioning](https://learn.microsoft.com/en-us/azure/aks/node-autoprovision)** · [CI/CD Platform Lifecycle Blueprint](cicd.md#architectural-blueprint-next-generation-cloud-native-platform-lifecycle-extreme-finops-and-multi-engine-gitops).*
+
+## Architectural Blueprint: Google Cloud Well-Architected Framework for Agentic AI Reliability — Deconstructing Monolithic Agents, Resilient State, Fault Tolerance, Non-Deterministic Evals and Deterministic Boundaries
+
+!!! info "Start Here Before Taking Agents to Production: Split Monolithic Agents First"
+    Traditional SRE heuristics break on autonomous AI agents: a `1/1` passing test can still fail `4/10` production trajectories, and a low-latency **`HTTP 200 OK`** at **`5%` cluster CPU** can mask `HTTP 429` **TPM/RPM quota exhaustion**, silent hallucinations, uncommitted backend transactions, or runaway sub-agent **`SNAT` port starvation**. The official **[Google Cloud Well-Architected Framework — Agentic AI Perspective: Reliability](https://docs.cloud.google.com/architecture/framework/perspectives/agentic-ai/reliability)** codifies **5 reliability principles** across **7 agentic system components** — starting with **deconstructing monolithic agents into domain-bounded specialists** so one failure never brings down the entire platform.
+
+<center markdown="1">
+
+[![Google Cloud Well-Architected Framework for Agentic AI Reliability: Deconstructing Monolithic Agents, Resilient State, Circuit Breakers, Non-Deterministic Evals and Deterministic Boundaries by Nubenetes](/images/nubenetes_gcp_waf_agentic_ai_reliability.svg)](/images/nubenetes_gcp_waf_agentic_ai_reliability.svg)
+
+</center>
+
+### 1. Reliability Risks Across the 7 Agentic System Components
+
+| Agent Component | Core Responsibility | Unique Non-Deterministic Failure Modes | Primary Well-Architected Countermeasure |
+| :--- | :--- | :--- | :--- |
+| **1. Model and Orchestration** | Foundational LLM reasoning plus orchestrator or event-driven choreography | Execution variance, regional model outages, `HTTP 429` quota exhaustion, multi-turn latency spikes, tightly coupled multi-agent cascades | DDD decomposition, **cache-aware inference gateway**, Quota CB, plan-and-solve DAG |
+| **2. Goal and Context** | User objective plus active task environment and specialized grounding data | Context window saturation (*lost-in-the-middle*), desynchronization from live systems of record, ambiguous or hostile inputs | Proactive + adaptive pruning, real-time **Truth Sync** (`SoR + Feature Store`) |
+| **3. Memory** | Persisting, retrieving, and recalling state across steps and sessions | State loss on container restarts, concurrent mutation races, volatile scratchpad contaminating long-term facts, retrieval store outages | Externalized segregated tiers, scope prefixes (`app:` / `user:` / `temp:`), WAL checkpoints, RAG fallbacks |
+| **4. Agent Tools** | Web search, code interpreters, and internal enterprise APIs invoked by the agent | Malformed schemas, unverified `HTTP 200` masking uncommitted writes (*logical debt*), silent contract drift, duplicate writes on retry, raw `500` stack traces confusing the LLM | **MCP** contracts, Pydantic/JSON Schema, `idempotency_key`, pre-/post-condition verifiers, semantic error codes |
+| **5. Environment** | Sandboxed VM or container workspace executing agent and tool code | Orchestrator CPU/RAM starvation during bursty tool runs, static provisioning bottlenecks, shared egress / **`SNAT` port exhaustion** | Dedicated containers, isolated egress/`SNAT` pools, decoupled elastic ephemeral tool sandboxes |
+| **6. Harness** | System instructions, prompt templates, control flows, and termination criteria | Infinite `ReAct` or handoff loops, flat prompts dropping invariants, probabilistic math errors, *probabilistic path wandering* | Deterministic **FSM** control flow, hard loop bounds, XML/MD structural prompts, semantic-to-code (`SQL`/`Python`) |
+| **7. Guardrails and Evaluation** | Inline safety interception, HITL breakpoints, continuous evals, and observability | Single-attempt eval blind spots, silent semantic degradation behind `HTTP 200`, missing full-context traces, under-provisioned safety proxies, unapproved irreversible writes | Multi-attempt (`N`-run) statistical evals, **OpenTelemetry** full-context traces, semantic `SLIs`/`SLOs`, **point-of-no-return HITL** |
+
+### 2. Start Here — Principle 1: Deconstruct Monolithic Agents to Contain Blast Radius
+
+Reliability in agentic systems is **inversely proportional to the cognitive scope assigned to a single model**. Apply these seven structural patterns to isolate faults inside a single bounded domain:
+
+1. **DDD Bounded Contexts and Lightweight Router → Specialist Topology**:
+    - Replace any single "omniscient" prompt (or tightly coupled root-plus-sub-agent monolith) with **domain-driven design (DDD)** subdomains behind a lightweight intent router.
+    - Cognitive isolation cuts action-space overload and lets the orchestrator trigger a localized **`reflect-and-retry`** or **domain fallback** without corrupting unrelated contexts.
+2. **Event-Driven Architecture (EDA) and Asynchronous Ambient Agents**:
+    - Replace blocking synchronous chains with persistent message brokers (e.g., Pub/Sub) and background ambient agents (**[Google ADK](https://adk.dev/)**). Decouple-and-buffer semantics survive latency spikes, crashes, and downstream outages without dropping in-flight trajectories.
+3. **Standardized Open Contracts (`A2A` + `MCP`)**:
+    - Standardize horizontal peer-to-peer handoffs on **Agent2Agent (`A2A`)** and vertical tool invocations on **Model Context Protocol (`MCP`)** with structured error envelopes and task states instead of brittle one-off prompt schemas.
+4. **Plan-and-Solve Validated DAGs Over Unconstrained `ReAct` Loops**:
+    - Separate planning from execution: a planner emits an explicit **directed acyclic graph (DAG)** validated against safety guardrails and dependencies *before* running state-altering tools — enabling **step-`k` partial trajectory recovery** rather than restarting from scratch.
+5. **Logical, Token and Network Bulkheads (`SNAT` Port Isolation)**:
+    - Isolate each specialist (or cluster) with dedicated containers, subnets, partitioned token budgets, and **dedicated egress gateways / `SNAT` port pools**. A runaway research agent scraping hundreds of URLs cannot starve a payment specialist's outbound gateway.
+6. **Decoupled Elastic Ephemeral Tool Compute**:
+    - Run agent-written Python scripts, CSV analytics, and bursty parallel API calls inside dynamically scaling ephemeral sandboxes isolated from core orchestrator CPU and RAM.
+7. **Saga Compensating Actions for Distributed State Integrity**:
+    - Pair every state-altering specialist step with an **idempotent compensating reversal handler** executed in reverse order on failure. Place irreversible actions (external notifications, wire transfers) strictly *after* compensable steps or behind a **point-of-no-return HITL gate**.
+
+### 3. Principles 2 to 5 — State, Fault Tolerance, Statistical Evals and Deterministic Boundaries
+
+- **Principle 2 — Build Resilient State Management and Scalable Memory**:
+    - **Proactive and Adaptive Context Pruning**: Apply sliding windows, token-aware summarization, and relevance filters proactively; on `TTFT` timeouts or `HTTP 400` overflows, **adaptively drop** older history/verbose tool outputs before retrying.
+    - **Managed Lifecycles and Explicit Scope Prefixes**: Route mutations through framework-managed state objects (never ad-hoc in-memory dicts) using strict prefixes — e.g., ADK **`app:`**, **`user:`**, and **`temp:`** — so volatile scratchpads auto-purge after each invocation.
+    - **Externalized, Physically Segregated Tiers**: Separate ephemeral short-term session state from distilled, verified long-term memory in external managed stores (zero local RAM); query long-term facts via targeted retrieval tools rather than blindly prepending raw logs.
+    - **Durable WAL Checkpointing, Rehydration and FSM DLQs**: Write-ahead log every model call, tool execution, and state transition to resume mid-task across zonal/regional outages; route exhausted retries or structural FSM faults to a **dead-letter queue (`DLQ`)** pointing at the immutable event store for SRE inspection and exact-node replay.
+- **Principle 3 — Design for Fault Tolerance and Graceful Degradation**:
+    - **Dual-Layer Circuit Breakers**: Pair **Cognitive Circuit Breakers** (halting repetitive identical/near-identical tool failures) with **Quota Circuit Breakers** tied to **`TPM`/`RPM` telemetry** (alerting, throttling background ambient agents, and failing over ahead of `HTTP 429` even at `5%` cluster CPU).
+    - **Hard Deterministic Execution Bounds and Backpressure**: Cap `max_steps`, `max_tool_calls`, `max_handoffs`, and `max_wall_clock_time` on *every* loop (catching path-wandering loops where each step looks slightly different), and enforce inter-agent rate limits/backpressure protecting slower downstream specialists.
+    - **Cache-Aware Global Inference Gateway**: Route all model traffic through a centralized gateway using **session affinity** (preserving hot prompt-prefix caches for lower `TTFT` instead of round-robin thrashing) and automatic failover to **pre-validated** regional/fallback models.
+    - **Transactional Idempotency Across 5 Retry Paths**: Pass a unique **`idempotency_key`** on every state-altering call to deduplicate retries from `reflect-and-retry`, at-least-once broker delivery, checkpoint rehydration, `DLQ` replay, and mid-request gateway failover.
+    - **Selective `N`-Way Consensus, Semantic Errors and Tiered Fallbacks**: For high-consequence non-mutating steps, run **`Propose N` → `Commit 1`** (quorum/verifier across diverse models or prompts; divergence escalates to HITL — never run mutating tools `N` times). Map raw `500`/stack traces into semantic codes (`SYSTEM_ERROR_INVENTORY_UNAVAILABLE`) for the LLM, human-readable templates for users, tiered RAG degradation (`Vector → SQL keyword → disclaimed/refused`), and isolated **read-only semantic cache** fallbacks for provider-wide black-swan outages.
+- **Principle 4 — Validate and Observe Reliability Under Non-Deterministic Conditions**:
+    - **Multi-Attempt Statistical Trajectory Evals**: Evaluate full paths (tool selection, handoffs, intermediate states) across **`N` independent runs** (e.g., **`>= 95%` pass rate over `20` runs**) varying seeds, paraphrases, regions, and fallback models — calibrating `N` to workflow criticality.
+    - **3-Tier Unhappy-Path Test Pyramid**: *Unit* (strict JSON schema adherence, `429`/timeout mocks without external networks) → *Integration* (handoff drift/"telephone game", `503` → HITL, mid-saga reversal, container-kill rehydration, live contract drift) → *Fault Injection and Hostile Inputs* (feeding every production incident back as a regression case).
+    - **Non-Deterministic Load Testing and Live Shadow Deployments**: Stress dynamic `2 s → 45 s` reflection surges, `SNAT` pools, queues, and **inline safety proxies/gateways** so they neither fail-closed into outages nor fail-open into unguarded traffic; mirror live production traffic to **shadow deployments** with mutating/rate-limited tools **mocked**.
+    - **End-to-End OpenTelemetry Tracing and Semantic `SLIs`/`SLOs`**: Propagate a single `trace_id` across agents, gateways, and tools paired with full-context logs (exact prompt, RAG chunks, reasoning, raw tool outputs). Alert and auto-remediate (gateway failover or prompt/version rollback) on **semantic `SLIs`** — hallucination rate, trajectory completion, schema validation failures, and loop-bound breaches.
+- **Principle 5 — Design Rigid Deterministic Boundaries to Constrain Probabilistic Reasoning**:
+    - **Deterministic `FSM` / Event Choreography Owns Business Flow**: Hardcode regulated transitions (`LOCKED → OPENED`) in explicit state machines or typed-event routing; invoke the LLM strictly inside bounded reasoning nodes.
+    - **Tool Verification Contracts (Schema + Pre-/Post-Conditions)**: Enforce Pydantic / JSON Schema validation at the boundary, verify **pre-conditions** (`account_status == ACTIVE`) before dispatch, and verify **post-conditions** (confirming committed `transaction_id` in the backend rather than trusting raw `HTTP 200 OK`).
+    - **Structural Prompting and Semantic-to-Code Translation**: Segment system prompts with XML/Markdown delimiters (`role`, `invariants`, `permitted_tools`, `output_schema`), and translate arithmetic/tabular tasks into deterministic **`SQL`**, **`Python`**, or **`Cypher`** executed in isolated sandboxes.
+    - **Real-Time "Truth Sync" and Point-of-No-Return HITL**: Inject live authoritative state (**System of Record** + low-latency **Feature Store** risk score) immediately before reasoning. Gate irreversible or low-confidence trajectories with durable **pause-to-validate** checkpoints, resuming post-approval dispatch strictly with the **staged `idempotency_key`**.
+
+### Reference Guardrail Contract: Bounded Specialist Agent, Circuit Breakers and Pre/Post-Condition Verifier
+
+```yaml
+# Placeholder-only Google Cloud WAF reliability contract for a DDD-bounded specialist
+agent:
+  name: order-refund-specialist
+  bounded_context: orders.refunds
+  protocols:
+    peer_handoff: a2a/v1
+    tool_runtime: mcp/v1
+  memory_scoping:
+    app_prefix: "app:"      # shared read-only catalog / policy
+    user_prefix: "user:"    # durable customer preferences
+    ephemeral_prefix: "temp:"  # auto-purged after invocation
+  bulkhead:
+    dedicated_egress_pool: snat-pool-orders-example
+    max_concurrent_tool_sandboxes: 10
+  execution_bounds:
+    max_steps: 8
+    max_tool_invocations: 12
+    max_agent_handoffs: 3
+    wall_clock_timeout_sec: 45
+  circuit_breakers:
+    cognitive_tool_repeat_limit: 2     # open after 2 near-identical failing calls
+    quota_tpm_alert_threshold: 0.80    # throttle ambient agents ahead of HTTP 429
+    quota_failover_pool: gemini-fallback-region-example
+  hitl_point_of_no_return:
+    pause_on_actions: [issue_refund, cancel_contract]
+    require_staged_idempotency_key: true
+    dlq_topic: projects/example-project/topics/agent-fsm-dlq
+```
+
+```python
+def execute_verified_refund(order_id: str, amount_eur: float, idempotency_key: str, db, gateway):
+    # Pre-condition verifier (fail fast before consuming backend quota)
+    acct = db.get_account_for_order(order_id)
+    if acct.status != "ACTIVE":
+        return {"error": "SYSTEM_ERROR_ACCOUNT_LOCKED", "action": "ESCALATE_HITL"}
+
+    # Idempotent state-altering call (safe across all 5 agent retry paths)
+    resp = gateway.refund(order_id=order_id, amount_eur=amount_eur, idempotency_key=idempotency_key)
+
+    # Post-condition verifier (never trust raw HTTP 200 OK alone)
+    committed = db.find_refund_by_idempotency_key(idempotency_key)
+    if not committed or not committed.transaction_id:
+        return {"error": "SYSTEM_ERROR_REFUND_UNCONFIRMED", "action": "ROUTE_TO_DLQ"}
+    return {"status": "COMMITTED", "transaction_id": committed.transaction_id, "http_status": resp.status_code}
+```
+
+*Official References (HTTP-200 Verified Google Cloud Architecture Center Documentation):* [Well-Architected Framework: Agentic AI Perspective — Reliability](https://docs.cloud.google.com/architecture/framework/perspectives/agentic-ai/reliability) · [Agentic AI Perspective Overview](https://docs.cloud.google.com/architecture/framework/perspectives/agentic-ai) · [Agentic AI Perspective: Cost Optimization](https://docs.cloud.google.com/architecture/framework/perspectives/agentic-ai/cost-optimization) · [WAF Reliability Pillar](https://docs.cloud.google.com/architecture/framework/reliability) · [Choose a Design Pattern for Your Agentic AI System](https://docs.cloud.google.com/architecture/choose-design-pattern-agentic-ai-system) · [Choose Your Agentic AI Architecture Components](https://docs.cloud.google.com/architecture/choose-agentic-ai-architecture-components) · [Google Agent Development Kit (`ADK`)](https://adk.dev/).
+
+*Cross-Linked Hubs:* [Production AI Agent Architecture on Google Cloud (8-Layer Stack)](ai-agents-mcp.md#architectural-blueprint-enterprise-ai-agent-architecture-on-google-cloud) · [Google Cloud Gemini Cloud Assist AIOps](monitoring.md#architectural-blueprint-google-cloud-gemini-cloud-assist-for-multi-agent-sre-and-proactive-operations) · [AI Agent Harness Architecture (`Model + Harness`)](ai-agents-mcp.md#architectural-blueprint-ai-agent-harness-architecture-model-plus-harness-on-microsoft-agent-framework-foundry-and-aks) · [AI Gateways Compared](api.md#ai-gateways-compared-llm-gateway-vs-api-gateway-vs-ai-proxy).
 """,
     "oraclecloud.md": """## Architectural Blueprint: OCI Landing Zones (Core vs. Platform)
 

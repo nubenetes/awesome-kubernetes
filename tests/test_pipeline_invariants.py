@@ -1699,6 +1699,58 @@ class TestPipelineInvariants(unittest.TestCase):
             self.assertIn(role, bp["roles"])
         self.assertNotIn("AI & MLOps", bp["roles"])
 
+    def test_gcp_waf_agentic_ai_reliability_blueprint_and_curated_link_invariants(self):
+        import xml.etree.ElementTree as ET
+
+        svg_path = os.path.join(
+            REPO_ROOT,
+            "docs",
+            "images",
+            "nubenetes_gcp_waf_agentic_ai_reliability.svg",
+        )
+        self.assertTrue(os.path.isfile(svg_path), "Missing GCP WAF Agentic AI Reliability SVG")
+        ET.parse(svg_path)
+        with open(svg_path, "r", encoding="utf-8") as f:
+            svg_txt = f.read().lower()
+        for forbidden in ("linkedin.com", "lnkd.in"):
+            self.assertNotIn(forbidden, svg_txt)
+
+        target_url = "https://docs.cloud.google.com/architecture/framework/perspectives/agentic-ai/reliability"
+        for rel in ("docs/GoogleCloudPlatform.md", "v2-docs/GoogleCloudPlatform.md"):
+            with open(os.path.join(REPO_ROOT, rel), "r", encoding="utf-8") as f:
+                txt = f.read()
+            self.assertIn(target_url, txt, f"{rel} missing GCP WAF Agentic AI Reliability URL")
+            self.assertIn("monolithic", txt.lower())
+            self.assertIn("SNAT", txt)
+            self.assertIn("idempotency", txt.lower())
+            self.assertIn("OpenTelemetry", txt)
+            self.assertNotIn("lnkd.in", txt)
+            self.assertNotIn("linkedin.com", txt)
+
+        with open(os.path.join(REPO_ROOT, "v2-docs", "GoogleCloudPlatform.md"), "r", encoding="utf-8") as f:
+            v2_gcp = f.read()
+        self.assertIn(
+            "## Architectural Blueprint: Google Cloud Well-Architected Framework for Agentic AI Reliability — Deconstructing Monolithic Agents, Resilient State, Fault Tolerance, Non-Deterministic Evals and Deterministic Boundaries",
+            v2_gcp,
+        )
+        self.assertIn("Deconstruct Monolithic Agents", v2_gcp)
+
+        bp_json_path = os.path.join(REPO_ROOT, "v2-docs", "api", "blueprints.json")
+        with open(bp_json_path, "r", encoding="utf-8") as f:
+            bp_data = json.load(f)
+        self.assertGreaterEqual(bp_data["count"], 110)
+        matches = [
+            bp for bp in bp_data["blueprints"]
+            if "google cloud well-architected framework: agentic ai reliability" in bp["title"].lower()
+        ]
+        self.assertEqual(len(matches), 1, f"Expected 1 GCP WAF Agentic AI Reliability blueprint, found {len(matches)}")
+        bp = matches[0]
+        self.assertEqual(bp["category_slug"], "GoogleCloudPlatform")
+        self.assertFalse(bp["on_homepage"])
+        self.assertIn("GCP", bp["clouds"])
+        for role in ("Kubernetes & SRE", "AI & MLOps", "Security & Governance"):
+            self.assertIn(role, bp["roles"])
+
 
 if __name__ == "__main__":
     unittest.main()
