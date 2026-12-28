@@ -1455,6 +1455,82 @@ class TestPipelineInvariants(unittest.TestCase):
                 bad_pages.append(name)
         self.assertEqual(bad_pages, [], f"V2 pages with excessive blank lines: {bad_pages}")
 
+    def test_foundry_byo_aks_blueprint_and_personal_source_tags(self):
+        import xml.etree.ElementTree as ET
+
+        svg_path = os.path.join(
+            REPO_ROOT,
+            "docs",
+            "images",
+            "nubenetes_microsoft_foundry_byo_aks_kata_agt_mcp.svg",
+        )
+        self.assertTrue(os.path.isfile(svg_path), "Missing Foundry BYO AKS SVG")
+        ET.parse(svg_path)
+        with open(svg_path, "r", encoding="utf-8") as f:
+            svg_txt = f.read().lower()
+        self.assertNotIn("linkedin.com", svg_txt)
+        self.assertNotIn("licdn.com", svg_txt)
+
+        repo_url = "https://github.com/lyantovski/foundry-hosted-agents-on-aks"
+        medium_url = (
+            "https://medium.com/@lioryantovski/"
+            "microsoft-foundry-hosted-agents-on-aks-bring-your-own-aks-cluster-foundry-will-provide-a-control-de64326331a6"
+        )
+
+        v2_ai_path = os.path.join(REPO_ROOT, "v2-docs", "ai-agents-mcp.md")
+        with open(v2_ai_path, "r", encoding="utf-8") as f:
+            ai_md = f.read()
+        for token in (
+            "## Architectural Blueprint: Microsoft Foundry Hosted Agents on Bring-Your-Own AKS",
+            "KataVmIsolation",
+            "foundry-egress-proxy",
+            "delete_order",
+            "standby_pool",
+            repo_url,
+            medium_url,
+        ):
+            self.assertIn(token, ai_md)
+
+        bp_json_path = os.path.join(REPO_ROOT, "v2-docs", "api", "blueprints.json")
+        with open(bp_json_path, "r", encoding="utf-8") as f:
+            bp_data = json.load(f)
+        self.assertGreaterEqual(bp_data["count"], 106)
+        matches = [
+            bp for bp in bp_data["blueprints"]
+            if "bring-your-own aks" in bp["title"].lower() and "kata" in bp["title"].lower()
+        ]
+        self.assertEqual(len(matches), 1, f"Expected 1 Foundry BYO AKS blueprint, found {len(matches)}")
+        bp = matches[0]
+        self.assertFalse(bp["on_homepage"])
+        self.assertIn("Azure", bp["clouds"])
+        self.assertIn("Kubernetes & CNCF", bp["clouds"])
+        self.assertIn("AI & MLOps", bp["roles"])
+        self.assertIn("Security & Governance", bp["roles"])
+        self.assertIn(repo_url, bp["repo_urls"])
+        self.assertIn(repo_url, bp["personal_repo_urls"])
+        self.assertIn(medium_url, bp["medium_article_urls"])
+
+        personal_repo_bps = [b for b in bp_data["blueprints"] if b.get("personal_repo_urls")]
+        medium_bps = [b for b in bp_data["blueprints"] if b.get("medium_article_urls")]
+        self.assertGreaterEqual(len(personal_repo_bps), 3, "Expected >= 3 GitHub Personal Repo blueprints")
+        self.assertGreaterEqual(len(medium_bps), 3, "Expected >= 3 Medium Personal Article blueprints")
+        for expected_repo in (
+            repo_url,
+            "https://github.com/Jamonygr/azure-platform-engineering-lab",
+            "https://github.com/roie9876/azure-fde",
+        ):
+            self.assertTrue(
+                any(expected_repo in b["personal_repo_urls"] for b in personal_repo_bps),
+                f"Missing personal repo {expected_repo} in blueprints.json",
+            )
+
+        gallery_path = os.path.join(REPO_ROOT, "v2-docs", "blueprints.md")
+        with open(gallery_path, "r", encoding="utf-8") as f:
+            gallery_md = f.read()
+        self.assertIn('data-bp-filter="GitHub Personal Repo"', gallery_md)
+        self.assertIn('data-bp-filter="Medium Personal Article"', gallery_md)
+        self.assertIn("✍️ Article ↗", gallery_md)
+
 
 if __name__ == "__main__":
     unittest.main()

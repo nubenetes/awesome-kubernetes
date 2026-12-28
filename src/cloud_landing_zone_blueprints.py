@@ -1718,6 +1718,113 @@ Imagine an AI agent triggered to investigate failed **[Azure Pipelines](https://
 
 *Official Workshop &amp; Cross-Linked Hubs: **[Microsoft Foundry Agent Service Workshop](https://microsoft-foundry.github.io/foundry-agent-service-workshop/)** · [Microsoft Azure AKS Platform](azure.md#architectural-blueprint-enterprise-shared-kubernetes-platforms-on-azure-aks) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth) · [AI RAG and OKF](ai-rag-okf.md) · [Production Evals and Observability](ai-eng-prod-evals.md) · [Enterprise AI Platforms](enterprise-ai-platforms.md).*
 
+## Architectural Blueprint: Microsoft Foundry Hosted Agents on Bring-Your-Own AKS — Kata MicroVMs, Private MCP Tools, Egress Proxy and Dual-Layer Governance
+
+!!! info "Can an AI Agent Call a Private MCP Tool With No Public Endpoint — and Still Be Stopped From Deleting an Order?"
+    With **Microsoft Foundry hosted agents on a bring-your-own (BYO) AKS cluster** (public preview), **[Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry/agents/overview)** manages the agent control plane while your own **[Azure Kubernetes Service (`AKS`)](https://learn.microsoft.com/en-us/azure/aks/use-pod-sandboxing)** cluster runs every session inside a dedicated **Kata microVM** inside your network. When the in-agent **[Agent Governance Toolkit (`AGT`)](https://github.com/microsoft/agent-governance-toolkit)** policy was switched off during testing, **`delete_order` succeeded** even though the egress allow-list was enforced — because the private MCP host itself was allowed. **You need both layers.** Explore the complete five-use-case reference repository (**[`lyantovski/foundry-hosted-agents-on-aks` (GitHub, MIT)](https://github.com/lyantovski/foundry-hosted-agents-on-aks)**) and the accompanying engineering walkthrough (**[Microsoft Foundry Hosted Agents on AKS — Medium Article by Lior Yantovski](https://medium.com/@lioryantovski/microsoft-foundry-hosted-agents-on-aks-bring-your-own-aks-cluster-foundry-will-provide-a-control-de64326331a6)**).
+
+!!! warning "Public Preview Notice — Evaluation and Non-Production Use Only"
+    BYO AKS hosting for Microsoft Foundry hosted agents, `standby_pool` warm pools, diagnostic `x-ms-debug-latency-*` headers, and the Agent Governance Toolkit are **preview capabilities** without a production SLA. Validate API shapes, regional availability, and AKS node-image qualification in non-production subscriptions before architectural commitment.
+
+### 1. Control Plane vs. Customer-Managed AKS Responsibility Split
+
+| Layer | Microsoft Foundry Control Plane (Microsoft Manages) | Your AKS Cluster (You Manage: Compute + Network) |
+| :--- | :--- | :--- |
+| **Invocation &amp; Protocol** | Responses protocol endpoint, authenticated routing, and A2A `x-agent-foundry-call-id` caller resolution | Reachability from internal apps/dashboards via `kubectl port-forward` or private ingress |
+| **Lifecycle &amp; Config** | Immutable agent versions and env-var toggles (`GOVERNANCE_MODE`, `APPROVAL_MODE`) with zero rebuild | Agent container images pushed to your private ACR and deployed via `azd` / CI/CD |
+| **Identity &amp; RBAC** | Per-agent Entra Agent Identity scoped to `gpt-oss-120b` or Foundry models | Cluster **[Entra Workload Identity](https://learn.microsoft.com/en-us/azure/aks/workload-identity-overview)**, read-only dashboard `ClusterRole`, and RBAC |
+| **Isolation &amp; Sessions** | Session scheduling and `standby_pool` warm-pool orchestration (`wp-*` standby sessions) | Dedicated Azure Linux pool with **[`KataVmIsolation`](https://learn.microsoft.com/en-us/azure/aks/use-pod-sandboxing)** labeled `agents.ai.azure.com/sandbox-node=true` |
+| **Guardrails &amp; Network** | Model content safety and RAI egress policy definitions (default `Deny` allow-list) | **`foundry-egress-proxy`** outside the microVM, VNet peering (`10.224.0.0/12 ↔ 10.100.0.0/24`), and Private DNS `privatelink.azurewebsites.net` |
+
+### 2. Five Reference Use Cases (`lyantovski/foundry-hosted-agents-on-aks`)
+
+| # | Use Case | Folder | What It Demonstrates |
+| :--- | :--- | :--- | :--- |
+| **1** | **Single Hosted Agent** | Root (`azure.yaml`, `provision_aks.*`) | Provision a compatible AKS `KataVmIsolation` pool, connect Foundry, deploy `gpt-oss-120b` and one **[Agent Framework](https://github.com/microsoft/agent-framework)** hosted agent |
+| **2** | **Travel Multi-Agent Team + Warm Pools** | `02-travel-multi-agent/` | Orchestrator (`travel-concierge`) calling 3 specialists (`travel-city-guide`, `travel-itinerary-planner`, `travel-budget-advisor`) via Foundry with `x-agent-foundry-call-id` + **`standby_pool`** cutting cold start from **`~9 s` to `~2.3 s`** (`x-ms-debug-latency-session-start-type`: `cold` vs. `pooled`) |
+| **3** | **Network Egress Guardrail Demo** | `03-egress-guardrail/` | RAI egress policy allowing `fox.com` and denying `cnn.com` (`HTTP 403 egress_policy_denied`) with traces and screenshots |
+| **4** | **AGT + Egress Layered Controls** | `04-agent-governance/` | `governed-ops` agent with **[AGT](https://github.com/microsoft/agent-governance-toolkit)** YAML policies (input prompt injection, commands, fetches, approvals) stacked on the egress proxy, with a live dashboard and unified Application Insights trace |
+| **5** | **Private MCP Tool (Zero Public Access)** | `05-private-mcp-tool/` | `order-assistant` calling an Azure Functions Flex Consumption **[MCP](https://modelcontextprotocol.io/specification/2025-11-25)** server (`/mcp`) over VNet peering and a Private Endpoint (`10.100.0.7`); public internet returns `403 Ip Forbidden` |
+
+### 3. Why You Need Both Layers — Measured Scenario Matrix
+
+Every **[MCP](https://modelcontextprotocol.io/specification/2025-11-25)** tool call is an HTTP `POST /mcp` to the **same host**, so the egress proxy can only allow or deny the whole server — it cannot tell `get_order_details` from `delete_order`. **AGT** runs in-process and sees the exact tool name and arguments, while the **egress proxy** runs outside the microVM so buggy or compromised agent code cannot switch it off.
+
+| Configuration | Scenario | Result | Decided By | Latency (westcentralus) |
+| :--- | :--- | :--- | :--- | :--- |
+| **AGT `enforce` + `hold`, Egress `Enforced`** | Read order 42 | `ok` (allowed) | `allow-read-tools` | `12.6 s` (cold) |
+| **AGT `enforce` + `hold`, Egress `Enforced`** | Cancel order 43 | `pending_approval` | AGT approval (`order-desk-lead`) | `0.7 s` |
+| **AGT `enforce` + `hold`, Egress `Enforced`** | Delete order 44 (direct &amp; model) | `blocked_by_governance` | AGT `block-order-deletion` | `0.6 s` / `1.9 s` |
+| **AGT `enforce` + `auto`, Egress `Enforced`** | Cancel order 43 | `ok` (auto-approved) | `approve-cancellations` | `8.7 s` (cold) |
+| **AGT `enforce` + `auto`, Egress `Enforced`** | Delete order 44 | `blocked_by_governance` | AGT deny overrides approval | `0.6 s` |
+| **AGT `off`, Egress `Enforced` (host allowed)** | **Delete order 44** | **`ok`: order deleted** | **Nothing stopped it** | `8.0 s` (cold) |
+| **AGT `off`, Tool Host `Deny`** | Read order 42 | `blocked_by_egress_policy` (`403`) | Egress allow-list (`private-mcp-tool`) | `7.5 s` (cold) |
+| **AGT `enforce`, Model Path Omitted** | Model asked about order 42 | Run fails: model call `403` | Default-Deny egress allow-list | `8.6 s` (cold) |
+
+### 4. Choosing Your Azure Agent Hosting Model
+
+| Hosting Model | Compute &amp; Isolation Boundary | Private VNet / MCP Tools | Operational Ownership | Best Fit |
+| :--- | :--- | :--- | :--- | :--- |
+| **[ACA Dynamic Sessions](https://learn.microsoft.com/en-us/azure/container-apps/sessions)** | Serverless per-session sandboxes | Managed / pool-scoped networking | Lowest (zero cluster ops) | Ephemeral Python/shell code-interpreter execution for agents |
+| **[Foundry-Managed Hosted Agents](https://learn.microsoft.com/en-us/azure/foundry/agents/overview)** | Foundry-managed containers &amp; sandboxes | Managed egress rules only (no BYO VNet) | Low (image + agent code) | Custom agent frameworks &amp; Entra Agent ID without running AKS |
+| **Foundry Hosted Agents on BYO AKS (Preview)** | Dedicated **[`KataVmIsolation`](https://learn.microsoft.com/en-us/azure/aks/use-pod-sandboxing)** microVM per session + warm pools | **Yes** — VNet peering, Private Endpoints, Private DNS | Medium (AKS node pools, VNet, ACR, RBAC) | Tools with **no public endpoint**, strict egress/compliance boundaries, existing AKS estate |
+| **Self-Hosted OSS K8s (`kubernetes-sigs/agent-sandbox`)** | Kata / gVisor microVMs + Cilium / Envoy | Full control across AKS, EKS, GKE, or on-prem | Highest (own control plane + routing) | Cloud-agnostic / EU sovereign platforms avoiding managed control-plane lock-in |
+
+### 5. Minimal Placeholder-Only Configuration Snippets
+
+**AGT Tool Governance Policy (`governance-policy.yaml`)**
+
+```yaml
+rules:
+  - name: allow-read-tools
+    match:
+      action_type: [get_order_details, list_orders]
+    decision: allow
+  - name: approve-cancellations
+    match:
+      action_type: [cancel_order]
+    decision: require_approval
+    approver: order-desk-lead
+  - name: block-order-deletion
+    match:
+      action_type: [delete_order]
+    decision: deny
+default: deny
+```
+
+**AKS `KataVmIsolation` Sandbox Node Pool (Placeholders Only)**
+
+```bash
+az aks nodepool add \
+  --resource-group "<rg-foundry-byo-aks>" \
+  --cluster-name "<aks-cluster-example>" \
+  --name sandboxes \
+  --mode User \
+  --os-sku AzureLinux \
+  --workload-runtime KataVmIsolation \
+  --node-count 2 \
+  --labels "agents.ai.azure.com/sandbox-node=true"
+```
+
+*What to Notice (Production Pitfalls and Trade-Offs):*
+
+1. **Preview API and Header Drift**: BYO AKS hosting, `standby_pool`, and `x-ms-debug-latency-session-start-type` headers are preview or diagnostic surfaces without SLA — never treat them as GA contracts in production runbooks.
+2. **Never Rely on Egress Rules Alone for MCP Governance**: Because every tool verb hits `POST /mcp` on the same allowed FQDN, egress allow-lists cannot prevent `delete_order`. Keep **in-agent policy (`AGT`)** for action/argument authorization and **external egress proxy** for host containment.
+3. **Warm Pool Latency vs. Capacity Cost**: Setting `standby_pool = 1` cuts Kata VM cold boot from **`~9 s` to `~2.3 s`**, but each `wp-*` standby pod holds **`~0.5 vCPU`** reserved on the sandbox node pool — right-size warm pools per agent criticality to avoid exhausting live session capacity.
+4. **Link Private DNS Zones to Both VNets**: Link `privatelink.azurewebsites.net` to **both** the AKS-managed VNet (`10.224.0.0/12`) and the peered tools VNet (`10.100.0.0/24`) so the egress proxy resolves the private MCP FQDN (`func-mcp-example01.azurewebsites.net`) directly to `10.100.0.7`.
+
+<center markdown="1">
+
+[![Microsoft Foundry Hosted Agents on Bring-Your-Own AKS — Kata MicroVMs, Private MCP Tools, External Egress Proxy and Dual-Layer AGT Governance by Nubenetes](/images/nubenetes_microsoft_foundry_byo_aks_kata_agt_mcp.svg)](/images/nubenetes_microsoft_foundry_byo_aks_kata_agt_mcp.svg)
+
+</center>
+
+*Community Implementation &amp; Walkthrough (Personal Sources):* [`lyantovski/foundry-hosted-agents-on-aks` (GitHub, MIT)](https://github.com/lyantovski/foundry-hosted-agents-on-aks) · [Microsoft Foundry Hosted Agents on AKS — Bring Your Own AKS Cluster (Medium Article by Lior Yantovski)](https://medium.com/@lioryantovski/microsoft-foundry-hosted-agents-on-aks-bring-your-own-aks-cluster-foundry-will-provide-a-control-de64326331a6).
+
+*Official References (HTTP-200 Verified Documentation):* [Foundry Agent Service Overview](https://learn.microsoft.com/en-us/azure/foundry/agents/overview) · [Hosted Agent Permissions](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/hosted-agent-permissions) · [AKS Pod Sandboxing (Kata VM Isolation)](https://learn.microsoft.com/en-us/azure/aks/use-pod-sandboxing) · [AKS Workload Identity](https://learn.microsoft.com/en-us/azure/aks/workload-identity-overview) · [Azure Container Apps Dynamic Sessions](https://learn.microsoft.com/en-us/azure/container-apps/sessions) · [Microsoft Agent Framework](https://github.com/microsoft/agent-framework) · [Microsoft Agent Governance Toolkit](https://github.com/microsoft/agent-governance-toolkit) · [Model Context Protocol (MCP) Spec](https://modelcontextprotocol.io/specification/2025-11-25).
+
+*Cross-Linked Hubs:* [Microsoft Foundry Prompt vs. Hosted Agents](ai-agents-mcp.md#architectural-blueprint-microsoft-foundry-prompt-agents-vs-hosted-agents-configure-vs-code-and-deploy-aks-preview-and-logic-apps) · [Managed Hosted LangGraph Agents and Customer AKS](ai-agents-mcp.md#architectural-blueprint-managed-hosted-langgraph-agents-in-microsoft-foundry-agent-service) · [Enterprise Shared Multi-Tenant AKS](azure.md#architectural-blueprint-enterprise-shared-kubernetes-platforms-on-azure-aks) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth) · [KubeVirt vs. KubeSwift AI Agent Sandboxes](kubernetes-on-premise.md#architectural-blueprint-kubevirt-vs-kubeswift-enterprise-virtualization-and-ai-agent-microvm-comparison).
+
 ## Architectural Blueprint: Enterprise AI Agent Architecture on Google Cloud
 
 !!! info "The Model Was the Easy Part — The 8 Production Layers Behind Enterprise Agents (Gemini Enterprise Agent Platform, Dec 2026)"
