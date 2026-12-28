@@ -1840,9 +1840,39 @@ class TestPipelineInvariants(unittest.TestCase):
             self.assertIn("https://brechas.es", stxt)
             self.assertIn("https://github.com/midudev/brechas.es", stxt)
             self.assertIn("MCP", stxt)
+            if rel.startswith("v2-docs/"):
+                self.assertNotIn("[==midudev/brechas.es:", stxt)
+                self.assertNotIn("🌟🌟🌟🌟🌟🌟", stxt)
 
         with open(os.path.join(REPO_ROOT, "v2-docs", "eu-cloud-spain.md"), "r", encoding="utf-8") as f:
             self.assertIn("[SPANISH CONTENT]", f.read())
+
+        with open(os.path.join(REPO_ROOT, "v2-docs", "tags.md"), "r", encoding="utf-8") as f:
+            self.assertNotIn("🌟🌟🌟🌟🌟🌟", f.read())
+
+        from src.inventory_manager import load_inventory
+        inv = load_inventory()
+        self.assertNotIn("https://github.com/midudev/brechas.es", inv)
+        self.assertEqual(inv["https://brechas.es"]["stars"], 5)
+        self.assertGreaterEqual(inv["https://brechas.es"]["gh_stars"], 150)
+        bad_stars = [
+            (u, e.get("stars"))
+            for u, e in inv.items()
+            if isinstance(e, dict) and isinstance(e.get("stars"), (int, float)) and e["stars"] > 5
+        ]
+        self.assertEqual(bad_stars, [], f"Inventory entries with curator stars > 5: {bad_stars}")
+
+        with open(os.path.join(REPO_ROOT, "v2-docs", "index.md"), "r", encoding="utf-8") as f:
+            idx_txt = f.read()
+        self.assertIn('class="nb-cyber-spotlight"', idx_txt)
+        self.assertLess(idx_txt.index('class="nb-cyber-spotlight"'), idx_txt.index("## Trending Now"))
+        for token in (
+            "https://brechas.es",
+            "https://brechas.es/conectar/",
+            "https://github.com/midudev/brechas.es",
+            "/eu-cloud-spain/#national-compliance-and-breach-intelligence",
+        ):
+            self.assertIn(token, idx_txt)
 
         for rel in ("docs/devsecops.md", "docs/ai-agents-mcp.md"):
             with open(os.path.join(REPO_ROOT, rel), "r", encoding="utf-8") as f:

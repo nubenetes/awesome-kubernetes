@@ -6515,3 +6515,145 @@ summary.v2-vid-summary-enhanced {
     outline-offset: 1px;
   }
 }
+
+/* Compact V2 Homepage Spotlight: Spain DevSecOps & Cyber Radar (brechas.es) */
+.nb-cyber-spotlight {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.45rem;
+  align-items: center;
+  margin-block: 0 1.25rem;
+  padding: 0.75rem 1rem;
+  border-radius: 12px;
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  border-inline-start: 4px solid #f59e0b;
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.06), rgba(14, 165, 233, 0.04));
+}
+
+[data-md-color-scheme="slate"] .nb-cyber-spotlight {
+  border-color: rgba(251, 191, 36, 0.35);
+  border-inline-start-color: #fbbf24;
+  background: linear-gradient(135deg, rgba(120, 53, 15, 0.22), rgba(11, 41, 66, 0.55));
+}
+
+@media (min-width: 960px) {
+  .nb-cyber-spotlight {
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 1rem;
+    row-gap: 0.35rem;
+  }
+  .nb-cyber-spotlight__meta {
+    grid-column: 1;
+  }
+  .nb-cyber-spotlight__body {
+    grid-column: 1;
+  }
+  .nb-cyber-spotlight__actions {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    justify-content: flex-end;
+  }
+}
+
+.nb-cyber-spotlight__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.nb-cyber-spotlight__badge {
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #b45309;
+}
+
+[data-md-color-scheme="slate"] .nb-cyber-spotlight__badge {
+  color: #fcd34d;
+}
+
+.nb-cyber-spotlight__chip {
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-size: 0.64rem;
+  font-weight: 700;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  background: rgba(148, 163, 184, 0.12);
+  color: var(--md-default-fg-color--light);
+}
+
+.nb-cyber-spotlight__chip--mcp {
+  border-color: rgba(14, 165, 233, 0.4);
+  background: rgba(14, 165, 233, 0.12);
+  color: var(--md-typeset-a-color);
+}
+
+.nb-cyber-spotlight__body {
+  margin: 0 !important;
+  font-size: 0.78rem;
+  line-height: 1.42;
+}
+
+.nb-cyber-spotlight__title {
+  font-weight: 800;
+  text-decoration: none;
+  margin-inline-end: 0.25rem;
+}
+
+.nb-cyber-spotlight__title:hover {
+  text-decoration: underline;
+}
+
+.nb-cyber-spotlight__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.nb-cyber-spotlight__btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.28rem 0.6rem;
+  border-radius: 7px;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  background: rgba(255, 255, 255, 0.04);
+  color: inherit !important;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-decoration: none !important;
+  white-space: nowrap;
+  transition: border-color 0.18s ease, background 0.18s ease;
+}
+
+.nb-cyber-spotlight__btn:hover,
+.nb-cyber-spotlight__btn:focus-visible {
+  border-color: var(--md-accent-fg-color);
+  background: rgba(14, 165, 233, 0.12);
+}
+
+.nb-cyber-spotlight__btn--primary {
+  border-color: rgba(245, 158, 11, 0.55);
+  background: rgba(245, 158, 11, 0.14);
+}
+
+[data-md-color-scheme="slate"] .nb-cyber-spotlight__btn--primary {
+  border-color: rgba(251, 191, 36, 0.55);
+  background: rgba(251, 191, 36, 0.16);
+}
+
+@media (pointer: coarse) {
+  .nb-cyber-spotlight__btn {
+    min-block-size: 36px;
+    padding: 0.4rem 0.75rem;
+  }
+}
+
+@media (forced-colors: active) {
+  .nb-cyber-spotlight,
+  .nb-cyber-spotlight__btn {
+    border: 2px solid CanvasText;
+  }
+}

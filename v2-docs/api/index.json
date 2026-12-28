@@ -12,11 +12,11 @@
     "v1_archive": "https://nubenetes.com/v1/"
   },
   "stats": {
-    "v1_total_inventory": 22024,
-    "v2_total_resources": 17830,
-    "v2_verified_online": 13655,
-    "v2_fresh_2025_2026": 4918,
-    "v2_deep_ai_summaries": 12729,
+    "v1_total_inventory": 22023,
+    "v2_total_resources": 17829,
+    "v2_verified_online": 13654,
+    "v2_fresh_2025_2026": 4917,
+    "v2_deep_ai_summaries": 12728,
     "v2_cncf_projects": 64,
     "v2_categories": 171,
     "v2_architecture_blueprints": 112
@@ -6937,17 +6937,17 @@
       "v1_url": "https://nubenetes.com/v1/eu-cloud-spain/",
       "api_url": "https://nubenetes.com/api/categories/eu-cloud-spain.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/eu-cloud-spain.md",
-      "resource_count": 21,
-      "fresh_2025_2026_count": 21,
+      "resource_count": 20,
+      "fresh_2025_2026_count": 20,
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
         "[SOVEREIGN-EU]",
-        "[COMPLIANCE]",
-        "[DE FACTO STANDARD]",
         "[DRP-RESILIENCE]",
         "[GPU]",
         "[HYPERVISOR]",
+        "[COMPLIANCE]",
+        "[DE FACTO STANDARD]",
         "[MCP]"
       ],
       "top_resources": [
@@ -6955,9 +6955,9 @@
           "title": "brechas.es: Registro Público de Brechas de Seguridad y Exposición de Datos en España",
           "url": "https://brechas.es",
           "year": "2026",
-          "stars": 152,
-          "gh_stars": null,
-          "gh_license": null,
+          "stars": 5,
+          "gh_stars": 152,
+          "gh_license": "MIT",
           "cncf_status": null,
           "tags": [
             "[COMPLIANCE]",
@@ -6966,24 +6966,7 @@
             "[SECURITY]",
             "[SOVEREIGN-CLOUD]"
           ],
-          "summary": "Curator Insight: Independent, open-source Spanish public security breach and data-exposure registry helping CISOs, GRC architects, and engineers track third-party vendor incidents, supply-chain blast radius, and..."
-        },
-        {
-          "title": "midudev/brechas.es: Open-Source Spanish Data Breach Registry and Remote MCP Server",
-          "url": "https://github.com/midudev/brechas.es",
-          "year": "2026",
-          "stars": 152,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[COMPLIANCE]",
-            "[DE FACTO STANDARD]",
-            "[MCP]",
-            "[SECURITY]",
-            "[SOVEREIGN-CLOUD]"
-          ],
-          "summary": "Curator Insight: Open-source MIT repository behind Spain's citizen security breach registry (brechas.es), combining transparent dataset curation with a modern Astro static frontend and an open Streamable HTTP Model..."
+          "summary": "Curator Insight: Open-source Spanish cybersecurity, DevSecOps, and third-party supply-chain breach registry ([GitHub MIT: midudev/brechas.es](https://github.com/midudev/brechas.es)) helping CISOs, SREs, and GRC..."
         },
         {
           "title": "Acens (Telefonica Group) Cloud Hosting",
@@ -7026,6 +7009,20 @@
             "[SOVEREIGN-EU]"
           ],
           "summary": "Spanish cloud pioneer (IONOS Group) operating ISO 27001 and full-portfolio ENS Alto data centers in Logrono and Madrid with VMware Cloud Director, Enterprise Cloud IaaS, and predictable EUR billing."
+        },
+        {
+          "title": "Arsys Managed Kubernetes",
+          "url": "https://www.arsys.es/cloud/kubernetes",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]",
+            "[SOVEREIGN-EU]"
+          ],
+          "summary": "Managed Kubernetes service hosted in Spain under ENS Alto and European GDPR jurisdiction with native load balancers, block storage, and IONOS Cloud API / Terraform integration."
         }
       ]
     },

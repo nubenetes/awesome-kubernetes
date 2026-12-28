@@ -4,16 +4,16 @@
   "title": "Spain Sovereign Cloud & Private DCs",
   "dimension": "European Sovereign Cloud & Private DCs",
   "url": "https://nubenetes.com/eu-cloud-spain/",
-  "resource_count": 21,
-  "fresh_2025_2026_count": 21,
+  "resource_count": 20,
+  "fresh_2025_2026_count": 20,
   "top_tags": [
     "[EMERGING]",
     "[SOVEREIGN-EU]",
-    "[COMPLIANCE]",
-    "[DE FACTO STANDARD]",
     "[DRP-RESILIENCE]",
     "[GPU]",
     "[HYPERVISOR]",
+    "[COMPLIANCE]",
+    "[DE FACTO STANDARD]",
     "[MCP]"
   ],
   "resources": [
@@ -21,9 +21,9 @@
       "title": "brechas.es: Registro Público de Brechas de Seguridad y Exposición de Datos en España",
       "url": "https://brechas.es",
       "year": "2026",
-      "stars": 152,
-      "gh_stars": null,
-      "gh_license": null,
+      "stars": 5,
+      "gh_stars": 152,
+      "gh_license": "MIT",
       "cncf_status": null,
       "tags": [
         "[COMPLIANCE]",
@@ -32,24 +32,7 @@
         "[SECURITY]",
         "[SOVEREIGN-CLOUD]"
       ],
-      "summary": "Curator Insight: Independent, open-source Spanish public security breach and data-exposure registry helping CISOs, GRC architects, and engineers track third-party vendor incidents, supply-chain blast radius, and regulatory exposure under Spain's ENS, AEPD, GDPR, and NIS2 frameworks. Live Grounding: Indexes 576+ verified incidents across 393 companies and 121 Spanish public institutions (2021-2026) with severity tiers (Muy alto to Bajo), exposed PII taxonomy (DNI, IBAN, health, credentials), supplier-attack clustering, CVE links, AEPD JSON datasets, RSS feed (https://brechas.es/rss.xml), and a zero-auth Streamable HTTP Model Context Protocol server (https://brechas.es/mcp) for AI assistants."
-    },
-    {
-      "title": "midudev/brechas.es: Open-Source Spanish Data Breach Registry and Remote MCP Server",
-      "url": "https://github.com/midudev/brechas.es",
-      "year": "2026",
-      "stars": 152,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMPLIANCE]",
-        "[DE FACTO STANDARD]",
-        "[MCP]",
-        "[SECURITY]",
-        "[SOVEREIGN-CLOUD]"
-      ],
-      "summary": "Curator Insight: Open-source MIT repository behind Spain's citizen security breach registry (brechas.es), combining transparent dataset curation with a modern Astro static frontend and an open Streamable HTTP Model Context Protocol (MCP) interface for programmatic security research and AI-assisted vendor audits. Live Grounding: Actively maintained public repository (midudev/brechas.es, MIT license) exposing structured incident history, supply-chain vendor relations, AEPD report JSON exports, RSS syndication, and documented MCP client integration instructions."
+      "summary": "Curator Insight: Open-source Spanish cybersecurity, DevSecOps, and third-party supply-chain breach registry ([GitHub MIT: midudev/brechas.es](https://github.com/midudev/brechas.es)) helping CISOs, SREs, and GRC architects audit vendor incidents, blast radius, and regulatory exposure under Spain's ENS, AEPD, GDPR, and NIS2 frameworks. Live Grounding: Indexes 576+ verified security breaches across 393 companies and 121 Spanish public institutions (2021-2026) with severity tiers, exposed PII taxonomy (DNI, IBAN, health, credentials), attacked-supplier clustering, CVE references, AEPD JSON datasets, RSS feed (https://brechas.es/rss.xml), and a zero-auth Streamable HTTP Model Context Protocol server (https://brechas.es/mcp) for AI security assistants."
     },
     {
       "title": "Acens (Telefonica Group) Cloud Hosting",
