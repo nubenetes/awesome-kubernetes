@@ -9,12 +9,123 @@ trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/rancher.md"
 description: "Top Rancher resources for 2026, AI-ranked: **k3s**, **k3d** and more — curated Cloud Native tools, guides and references."
+search:
+  boost: 2
 ---
 # SUSE Rancher
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=The%20Container%20Stack" title="Explore all The Container Stack categories">The Container Stack</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>67</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>14</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 67 Links ↓</a><a class="v2-intel-v1" href="/v1/rancher/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=The%20Container%20Stack" title="Explore all The Container Stack categories">The Container Stack</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>67</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>14</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-declarative-on-premises-kubernetes-fleet-management-gitops-cluster-api-and-rke2">📐 1 Blueprint ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 67 Links ↓</a><a class="v2-intel-v1" href="/v1/rancher/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
+
+## Architectural Blueprint: Declarative On-Premises Kubernetes Fleet Management — GitOps, Cluster API and RKE2
+
+!!! info "More Kubernetes Clusters Does Not Require a Bigger DevOps Team — O(1) Declarative Fleet Automation"
+    Combining **[GitOps](https://argo-cd.readthedocs.io/en/stable/)** (**Argo CD** or **[Flux CD](https://fluxcd.io/flux/)**) with **[Kubernetes Cluster API (`CAPI` v1beta2)](https://github.com/kubernetes-sigs/cluster-api)**, the **[RKE2 Provider (`CAPRKE2`)](https://github.com/rancher/cluster-api-provider-rke2)**, **[Rancher Turtles](https://turtles.docs.rancher.com/)**, and centralized **[SUSE Rancher Manager](https://ranchermanager.docs.rancher.com/) + [Prometheus](https://prometheus.io/docs/introduction/overview/) / [Mimir](https://grafana.com/docs/mimir/latest/) / Grafana** transforms cluster provisioning, immutable rolling upgrades, elastic node scaling, and unhealthy-node replacement into reviewed Git commits — running **100% open-source and on-premises** with zero hyperscaler lock-in.
+
+<center markdown="1">
+
+[![Declarative On-Premises Kubernetes Fleet Architecture: GitOps, Cluster API (CAPI) and RKE2 by Nubenetes](/images/nubenetes_capi_gitops_rke2_onprem_fleet.svg){: width="1600" height="1120" }](/images/nubenetes_capi_gitops_rke2_onprem_fleet.svg)
+
+</center>
+
+### High-Level 6-Layer Architecture Breakdown
+
+| Layer | Core Components | Primary Responsibility | Key Failure Mode Eliminated |
+| :--- | :--- | :--- | :--- |
+| **1. GitOps SSOT** | GitLab / GitHub, `ClusterClass`, overlays, Kyverno/Conftest CI, Renovate | Stores desired state for `clusters/{sandbox,stage,prod}/` behind MR/PR approval gates and policy checks | Manual Click-Ops drift, undocumented SSH changes, and untracked cluster versions |
+| **2. GitOps Engine** | **[Argo CD](https://argo-cd.readthedocs.io/en/stable/)** `ApplicationSet` or **[Flux CD](https://fluxcd.io/flux/)** `Kustomization` | Pulls approved YAML continuously, enforces `Sandbox → Stage → Prod` promotion waves, and delivers Day-2 add-ons | Imperative pipeline snowflakes and configuration divergence across datacenters |
+| **3. Management Cluster** | **[CAPI Core](https://cluster-api.sigs.k8s.io/)** + **[`CAPRKE2`](https://github.com/rancher/cluster-api-provider-rke2)** + **[Rancher Turtles](https://turtles.docs.rancher.com/)** | Reconciles `Cluster`, `RKE2ControlPlane`, `MachineDeployment`, and `MachineHealthCheck` CRDs; auto-imports clusters into Rancher | Ad-hoc kubeadm/shell orchestration and brittle manual node lifecycle scripts |
+| **4. Infra Providers** | **[`CAPV`](https://github.com/kubernetes-sigs/cluster-api-provider-vsphere)** (vSphere), **[`CAPO`](https://github.com/kubernetes-sigs/cluster-api-provider-openstack)** (OpenStack), **[`CAPMOX`](https://github.com/ionos-cloud/cluster-api-provider-proxmox)** (Proxmox VE), **Metal3** | Abstracts hypervisor/bare-metal VM creation, IPAM, and cloud-init bootstrapping behind a single Kubernetes API | Vendor-locked automation tied to a single hypervisor or public cloud API |
+| **5. Workload `RKE2` Fleet** | **[RKE2](https://docs.rke2.io/)** (`Sandbox`, `Stage`, `Production ×N`) | Runs CIS-hardened, CNCF-conformant Kubernetes clusters with immutable OS/version rolling replacements (`maxSurge: 1`) | Long-lived "pet" nodes accumulating drift, failed in-place patching, and version skew |
+| **6. Centralized Ops** | **[SUSE Rancher Manager](https://ranchermanager.docs.rancher.com/)**, **[Prometheus](https://prometheus.io/docs/introduction/overview/)**, **[Mimir](https://grafana.com/docs/mimir/latest/)**, Grafana | Provides unified OIDC RBAC, Rancher Fleet governance, remote-write metrics/alerts, and `capi_*` controller SLO visibility | Fragmented dashboards, per-cluster local admin keys, and blind reconciliation stalls |
+
+### Scaling Economics: Imperative Pet Clusters vs. Declarative Fleet Factory
+
+| Lifecycle Dimension | Imperative Scripts / Manual Clusters — `O(N)` Effort | Declarative GitOps + CAPI + RKE2 Fleet — `O(1)` Effort |
+| :--- | :--- | :--- |
+| **Provisioning** | One-off Terraform/Ansible runs + manual post-install tickets per cluster | Single **[`ClusterClass`](https://cluster-api.sigs.k8s.io/user/guide/configuration/cluster-class/)** overlay merged via Git MR produces repeatable HA clusters in minutes |
+| **Kubernetes &amp; OS Upgrades** | Maintenance-window runbooks and fragile in-place package upgrades | Bump `version:` in Git; `RKE2ControlPlane` performs immutable surge, drain, replace, and verification waves |
+| **Elastic Scaling** | Manual hypervisor VM cloning + node join tokens | Adjust `MachineDeployment.spec.replicas` in Git or attach Cluster Autoscaler to CAPI |
+| **Unhealthy Node Replacement** | PagerDuty alert → human SSH triage → manual cordon/drain/rebuild | **`MachineHealthCheck`** automatically detects `NotReady` conditions, cordons, drains, deletes, and replaces the node |
+| **Multi-Hypervisor Portability** | Rewrite automation for vSphere vs. OpenStack vs. Proxmox vs. bare metal | Swap only the `InfrastructureMachineTemplate` (`CAPV`, `CAPO`, `CAPMOX`, or `Metal3`) while keeping GitOps unchanged |
+| **Day-2 Security &amp; Telemetry** | Per-cluster static kubeconfigs and siloed Grafana instances | Centralized OIDC RBAC in Rancher Manager + unified `remote_write` into Prometheus/Mimir/Alertmanager |
+
+### Minimal Placeholder-Only Declarative Fleet Manifest (`CAPI` + `CAPRKE2`)
+
+```yaml
+apiVersion: cluster.x-k8s.io/v1beta2
+kind: Cluster
+metadata:
+  name: prod-dc01-eu
+  namespace: capi-fleet-prod
+spec:
+  clusterNetwork:
+    pods:
+      cidrBlocks: ["10.40.0.0/16"]
+    services:
+      cidrBlocks: ["10.41.0.0/16"]
+  controlPlaneRef:
+    apiVersion: controlplane.cluster.x-k8s.io/v1beta1
+    kind: RKE2ControlPlane
+    name: prod-dc01-eu-cp
+  infrastructureRef:
+    apiVersion: infrastructure.cluster.x-k8s.io/v1beta1
+    kind: VSphereCluster # Swap to OpenStackCluster / ProxmoxCluster / Metal3Cluster
+    name: prod-dc01-eu
+---
+apiVersion: controlplane.cluster.x-k8s.io/v1beta1
+kind: RKE2ControlPlane
+metadata:
+  name: prod-dc01-eu-cp
+  namespace: capi-fleet-prod
+spec:
+  replicas: 3
+  version: v1.32.4+rke2r1
+  rolloutStrategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxSurge: 1
+  serverConfig:
+    profile: cis
+---
+apiVersion: cluster.x-k8s.io/v1beta2
+kind: MachineHealthCheck
+metadata:
+  name: prod-dc01-eu-workers-mhc
+  namespace: capi-fleet-prod
+spec:
+  clusterName: prod-dc01-eu
+  maxUnhealthy: 40% # Circuit breaker against transient SAN/network blips
+  selector:
+    matchLabels:
+      nodepool: workers-general
+  unhealthyConditions:
+    - type: Ready
+      status: "False"
+      timeout: 300s
+    - type: Ready
+      status: Unknown
+      timeout: 300s
+```
+
+### What to Notice — 4 Production Pitfalls and Guardrails
+
+1. **Management Cluster Single Point of Failure (`clusterctl move`):** The management cluster holds reconciliation state for the entire fleet. Back up its `etcd` continuously to off-cluster S3/object storage, keep all GitOps definitions reproducible, and test periodic `clusterctl move` drills to a standby management cluster so losing the control plane never strands production workloads.
+2. **Avoid Runtime Package Downloads During Node Replacement:** If worker replacement relies on live `cloud-init` `apt`/`yum` downloads from the internet, air-gapped or throttled datacenters will break auto-healing. Pre-bake hardened OS + `RKE2` binaries via `image-builder` and mirror all container images in a local Harbor registry.
+3. **Cap `MachineHealthCheck` Blast Radius (`maxUnhealthy: 40%`):** Without a `maxUnhealthy` circuit breaker and realistic `nodeStartupTimeout`, a transient SAN storage glitch or BGP flap can mark an entire worker pool `Unknown` and cause CAPI to delete healthy VMs simultaneously.
+4. **Decouple Telemetry Pipelines From UI Management Auth:** Keep Prometheus/Grafana Alloy `remote_write` metrics flowing directly to centralized **Mimir / Prometheus + Alertmanager** over dedicated service accounts so alerts continue firing even during Rancher Manager UI upgrades.
+
+### Official References (HTTP-200 Verified)
+
+- **[Cluster API (`kubernetes-sigs/cluster-api`)](https://github.com/kubernetes-sigs/cluster-api)** — Official Kubernetes SIG Cluster Lifecycle repository for declarative cluster lifecycle management.
+- **[The Cluster API Book](https://cluster-api.sigs.k8s.io/)** — Authoritative documentation for **[Core Concepts](https://cluster-api.sigs.k8s.io/user/concepts.html)**, **[Quick Start](https://cluster-api.sigs.k8s.io/user/quick-start.html)**, and **[ClusterClass Templates](https://cluster-api.sigs.k8s.io/user/guide/configuration/cluster-class/)**.
+- **[Cluster API Provider RKE2 (`CAPRKE2`)](https://github.com/rancher/cluster-api-provider-rke2)** · **[RKE2 Official Docs](https://docs.rke2.io/)** — CIS-hardened CNCF-conformant Kubernetes bootstrap and control-plane provider.
+- **[Rancher Turtles](https://turtles.docs.rancher.com/)** · **[SUSE Rancher Manager Docs](https://ranchermanager.docs.rancher.com/)** — Native CAPI operator extension integrating fleet provisioning directly with Rancher Manager and Fleet.
+- **Infrastructure Providers:** **[`CAPV` (vSphere)](https://github.com/kubernetes-sigs/cluster-api-provider-vsphere)** · **[`CAPO` (OpenStack)](https://github.com/kubernetes-sigs/cluster-api-provider-openstack)** · **[`CAPMOX` (Proxmox VE)](https://github.com/ionos-cloud/cluster-api-provider-proxmox)**.
+- **GitOps and Observability:** **[Argo CD](https://argo-cd.readthedocs.io/en/stable/)** · **[Flux CD](https://fluxcd.io/flux/)** · **[Prometheus](https://prometheus.io/docs/introduction/overview/)** · **[Grafana Mimir](https://grafana.com/docs/mimir/latest/)**.
+
+*Cross-Linked Hubs: [Cluster API Infrastructure Providers](kubernetes-operators-controllers.md#architectural-blueprint-cluster-api-infrastructure-providers-dedicated-cloud-and-bare-metal-vs-hosted-control-planes) · [Kubernetes Multi-Tenancy and Hosted Control Planes](kubernetes-operators-controllers.md#architectural-blueprint-kubernetes-multi-tenancy-and-hosted-control-planes-capsule-vs-vcluster-vs-kamaji-and-hypershift) · [vSphere 8.0 EOGS DHI Comparison (`VCF 9.x`, `Nutanix AHV`, `Proxmox VE`)](nutanix.md#architectural-blueprint-vsphere-80-end-of-support-october-2027-vmware-vcf-9x-vs-nutanix-ahv-vs-proxmox-ve-and-nutanix-cloud-platform) · [Argo CD v3.6 GitOps](argo.md#architectural-blueprint-enterprise-gitops-with-argo-cd-v36).*
 
 ## Essential Picks
 

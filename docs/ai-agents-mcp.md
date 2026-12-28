@@ -440,6 +440,9 @@ While pairing **[FastAPI](https://fastapi.tiangolo.com/)** with **[LangGraph](ht
   - **(2026)** [Introducing MedChemBench](https://openai.com/index/introducing-medchembench) 🌟 - Multimodal scientific benchmark of 99 medicinal chemistry problems evaluating molecular structure interpretation, experimental reasoning, and compound selection.
 
 ## AI Security and Threat Intelligence
+
+> *See also (EU/Spain Breach and Third-Party Risk Intelligence + Remote MCP):* **[brechas.es — Public Spanish Security Breach Registry and Streamable HTTP MCP Server](/eu-cloud-spain/)** ([brechas.es](https://brechas.es) · [MCP Guide](https://brechas.es/conectar/) · [GitHub `MIT`](https://github.com/midudev/brechas.es)) for live Spanish enterprise/institution breach tracking, supply-chain vendor exposure, and AEPD/ENS/NIS2 compliance verification.
+
   - **(2026)** [PRC-linked influence operations are targeting AI debates in the US](https://openai.com/index/prc-linked-influence-operations-ai-debates) 🌟 - OpenAI's threat intelligence team exposes and disrupts PRC-linked covert influence campaigns attempting to manipulate public opinion on American AI data center infrastructure and tariff policies.
   - **(2026)** [Biodefense in the Intelligence Age](https://openai.com/index/biodefense-in-the-intelligence-age) 🌟 - OpenAI's strategic plan and biological risk evaluation framework for safe deployments of advanced AI systems.
   - **(2026)** [Strengthening Societal Resilience with Rosalind Biodefense](https://openai.com/index/strengthening-societal-resilience-with-rosalind-biodefense) 🌟 - OpenAI announces the launch of its Rosalind Biodefense program leveraging GPT-Rosalind to secure DNA synthesis and accelerate defensive countermeasures.

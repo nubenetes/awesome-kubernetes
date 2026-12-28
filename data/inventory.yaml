@@ -803592,3 +803592,102 @@ https://github.com/Trac-Systems/intercom:
   gh_pushed: '2026-12-19'
   gh_license: MIT
   gh_community_health: active
+https://brechas.es:
+  title: 'brechas.es: Registro Público de Brechas de Seguridad y Exposición de Datos
+    en España'
+  description: Registro público y abierto de brechas de seguridad y filtraciones de
+    datos personales en España (576+ incidentes en empresas e instituciones públicas
+    documentados con nivel de riesgo, tipo de dato expuesto como DNI, IBAN o salud,
+    impacto en cadena de suministro por proveedores atacados, referencias a informes
+    de la AEPD, dataset JSON, canal RSS y servidor remoto Model Context Protocol sin
+    autenticación en https://brechas.es/conectar/).
+  year: '2026'
+  stars: 152
+  ai_summary: 'Curator Insight: Independent, open-source Spanish public security breach
+    and data-exposure registry helping CISOs, GRC architects, and engineers track
+    third-party vendor incidents, supply-chain blast radius, and regulatory exposure
+    under Spain''s ENS, AEPD, GDPR, and NIS2 frameworks. Live Grounding: Indexes 576+
+    verified incidents across 393 companies and 121 Spanish public institutions (2021-2026)
+    with severity tiers (Muy alto to Bajo), exposed PII taxonomy (DNI, IBAN, health,
+    credentials), supplier-attack clustering, CVE links, AEPD JSON datasets, RSS feed
+    (https://brechas.es/rss.xml), and a zero-auth Streamable HTTP Model Context Protocol
+    server (https://brechas.es/mcp) for AI assistants.'
+  language: Spanish
+  resource_type: Platform
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-28T12:22:33.710363+00:00'
+  last_ai_eval: '2026-12-28T12:22:33.710363+00:00'
+  company: brechas.es (Open Source)
+  geo_region: Spain / EU
+  hierarchy:
+  - National Compliance and Breach Intelligence
+  - Data Breach Registries and MCP
+  - Spain AEPD and ENS Risk
+  tags:
+  - '[COMPLIANCE]'
+  - '[DE FACTO STANDARD]'
+  - '[MCP]'
+  - '[SECURITY]'
+  - '[SOVEREIGN-CLOUD]'
+  v1_locations:
+  - docs/eu-cloud-spain.md
+  v2_locations:
+  - eu-cloud-spain.md
+  youtube_mosaic: {}
+  impact_score: 91
+  category: eu-cloud-spain
+https://github.com/midudev/brechas.es:
+  title: 'midudev/brechas.es: Open-Source Spanish Data Breach Registry and Remote
+    MCP Server'
+  description: MIT-licensed Astro and TypeScript source repository powering brechas.es,
+    providing verifiable breach records, vendor supply-chain exposure mappings, AEPD
+    statistical datasets, RSS feeds, and a zero-auth Streamable HTTP MCP endpoint
+    (https://brechas.es/mcp) for AI security and compliance assistants.
+  year: '2026'
+  stars: 152
+  ai_summary: 'Curator Insight: Open-source MIT repository behind Spain''s citizen
+    security breach registry (brechas.es), combining transparent dataset curation
+    with a modern Astro static frontend and an open Streamable HTTP Model Context
+    Protocol (MCP) interface for programmatic security research and AI-assisted vendor
+    audits. Live Grounding: Actively maintained public repository (midudev/brechas.es,
+    MIT license) exposing structured incident history, supply-chain vendor relations,
+    AEPD report JSON exports, RSS syndication, and documented MCP client integration
+    instructions.'
+  language: English
+  resource_type: Software
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-28T12:22:33.710363+00:00'
+  last_ai_eval: '2026-12-28T12:22:33.710363+00:00'
+  company: Open Source Community
+  geo_region: Spain / EU
+  hierarchy:
+  - National Compliance and Breach Intelligence
+  - Data Breach Registries and MCP
+  - Spain AEPD and ENS Risk
+  tags:
+  - '[COMPLIANCE]'
+  - '[DE FACTO STANDARD]'
+  - '[MCP]'
+  - '[SECURITY]'
+  - '[SOVEREIGN-CLOUD]'
+  v1_locations:
+  - docs/eu-cloud-spain.md
+  v2_locations:
+  - eu-cloud-spain.md
+  youtube_mosaic: {}
+  impact_score: 89
+  category: eu-cloud-spain

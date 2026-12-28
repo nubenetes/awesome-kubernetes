@@ -120,6 +120,9 @@ sources:
       - "nutanix/ntnx-api-mcp-server"
       - "nutanix/calm-dsl"
       - "nutanix/libvfio-user"
+      - "kubernetes-sigs/cluster-api"
+      - "rancher/cluster-api-provider-rke2"
+      - "rancher/turtles"
 
   - topic: "Cloud Providers (AWS/Azure/GCP)"
     accounts:
@@ -196,6 +199,7 @@ sources:
       - "https://cleura.com/feed/"
       - "https://gaia-x.eu/feed/"
       - "https://cispe.cloud/feed/"
+      - "https://brechas.es/rss.xml"
     github_repos_watch:
       - "ovh/terraform-provider-ovh"
       - "scaleway/terraform-provider-scaleway"
@@ -228,6 +232,7 @@ sources:
       - "SovereignCloudStack/standards"
       - "apache/cloudstack"
       - "gardener/gardener"
+      - "midudev/brechas.es"
       - "siderolabs/talos"
       - "harvester/harvester"
       - "cloudnative-pg/cloudnative-pg"

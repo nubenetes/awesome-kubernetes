@@ -210,10 +210,19 @@ class TestBlueprintsPortalSync(unittest.TestCase):
             self.assertIn(bp_match[0]["anchor"], self.blueprints_md)
             self.assertNotIn(f"### {bp_match[0]['title']}", self.index_md)
 
-        # Verify per-track /blueprints/?track=N bridge CTAs exist on slimmed tracks.
-        for tnum in range(1, 8):
-            if track_counts[tnum] > sum(1 for bp in blueprints if bp["track_number"] == tnum and bp.get("on_homepage")):
+        # Verify per-track /blueprints/?track=N bridge CTAs exist on slimmed tracks and quicknav lists all 8 tracks.
+        self.assertEqual(len(track_counts), 8)
+        for tnum, cnt in sorted(track_counts.items()):
+            self.assertGreaterEqual(cnt, 8, f"Track {tnum} too small ({cnt})")
+            self.assertLessEqual(cnt, 20, f"Track {tnum} exceeds balance cap ({cnt})")
+            if cnt > sum(1 for bp in blueprints if bp["track_number"] == tnum and bp.get("on_homepage")):
                 self.assertIn(f'/blueprints/?track={tnum}', tracks_band)
+
+        overrides_path = os.path.join(REPO_ROOT, "docs", "overrides", "main.html")
+        with open(overrides_path, "r", encoding="utf-8") as f:
+            overrides_html = f.read()
+        for tnum in range(1, 9):
+            self.assertIn(f'/blueprints/?track={tnum}', overrides_html)
 
         # Verify Start-Here numbered track items 1..7 match actual per-track counts.
         start_here = self.index_md.split("## Visual Architecture Blueprints: Start Here and Track Guide", 1)[1].split(
@@ -311,11 +320,33 @@ class TestBlueprintsPortalSync(unittest.TestCase):
         ):
             self.assertNotIn("AI & MLOps", find_bp(substr)["roles"], f"False AI & MLOps tag on {substr}")
 
-        # Substring cloud/sovereignty leak guards
+        # Substring & prose-mention leak guards across audited catalog
         self.assertNotIn("Azure", find_bp("NVIDIA Garak")["clouds"])
         self.assertNotIn("AWS", find_bp("Gemini Cloud Assist")["clouds"])
         for substr in ("Post-Scrum", "Beyond Culture Fit", "Silent Talent Attrition"):
             self.assertNotIn("EU Sovereign & On-Prem", find_bp(substr)["clouds"], f"False EU DORA tag on {substr}")
+
+        self.assertEqual(find_bp("HPA vs. VPA vs. Cluster Autoscaler")["clouds"], ["Kubernetes & CNCF"])
+        agc_clouds = find_bp("Azure Application Gateway for Containers")["clouds"]
+        self.assertNotIn("AWS", agc_clouds)
+        self.assertNotIn("GCP", agc_clouds)
+        self.assertIn("Azure", agc_clouds)
+        self.assertIn("Kubernetes & CNCF", agc_clouds)
+
+        p2p_bp = find_bp("Cloud-Managed vs. Local-First")
+        self.assertNotIn("GCP", p2p_bp["clouds"])
+        self.assertIn("https://github.com/Trac-Systems/agent-hub", p2p_bp["repo_urls"])
+        self.assertIn("https://github.com/Trac-Systems/intercom", p2p_bp["repo_urls"])
+
+        self.assertNotIn("AWS", find_bp("Post-Scrum Methodologies")["clouds"])
+        self.assertNotIn("AI & MLOps", find_bp("Beyond Culture Fit")["roles"])
+
+        capi_rke2_bp = find_bp("Declarative On-Premises Kubernetes Fleet Management")
+        self.assertTrue(capi_rke2_bp["deep_dive_url"].startswith("/rancher/#"))
+        self.assertIn("https://github.com/kubernetes-sigs/cluster-api", capi_rke2_bp["repo_urls"])
+        self.assertIn("https://github.com/rancher/cluster-api-provider-rke2", capi_rke2_bp["repo_urls"])
+        self.assertIn("EU Sovereign & On-Prem", capi_rke2_bp["clouds"])
+        self.assertIn("Kubernetes & CNCF", capi_rke2_bp["clouds"])
 
         sf_clouds = find_bp("Snowflake AI Data Cloud")["clouds"]
         for c in ("AWS", "Azure", "GCP"):

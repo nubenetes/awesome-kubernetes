@@ -1813,6 +1813,49 @@ class TestPipelineInvariants(unittest.TestCase):
         self.assertIn(agent_hub_url, bp["repo_urls"])
         self.assertEqual(bp["personal_repo_urls"], [])
 
+    def test_capi_rke2_fleet_blueprint_and_brechas_es_integration(self):
+        """Blueprint #112 (GitOps+CAPI+RKE2) and brechas.es (EU Spain + MCP + curation sources) stay synced."""
+        import xml.etree.ElementTree as ET
+
+        svg_path = os.path.join(REPO_ROOT, "docs", "images", "nubenetes_capi_gitops_rke2_onprem_fleet.svg")
+        self.assertTrue(os.path.isfile(svg_path))
+        ET.parse(svg_path)
+        with open(svg_path, "r", encoding="utf-8") as f:
+            svg_txt = f.read().lower()
+        for forbidden in ("linkedin.com", "lnkd.in", "licdn.com"):
+            self.assertNotIn(forbidden, svg_txt)
+
+        for rel in ("docs/rancher.md", "v2-docs/rancher.md"):
+            with open(os.path.join(REPO_ROOT, rel), "r", encoding="utf-8") as f:
+                rtxt = f.read()
+            self.assertIn("nubenetes_capi_gitops_rke2_onprem_fleet.svg", rtxt)
+            self.assertIn("https://github.com/kubernetes-sigs/cluster-api", rtxt)
+            self.assertIn("CAPRKE2", rtxt)
+            if rel.startswith("v2-docs/"):
+                self.assertIn("MachineHealthCheck", rtxt)
+
+        for rel in ("docs/eu-cloud-spain.md", "v2-docs/eu-cloud-spain.md"):
+            with open(os.path.join(REPO_ROOT, rel), "r", encoding="utf-8") as f:
+                stxt = f.read()
+            self.assertIn("https://brechas.es", stxt)
+            self.assertIn("https://github.com/midudev/brechas.es", stxt)
+            self.assertIn("MCP", stxt)
+
+        with open(os.path.join(REPO_ROOT, "v2-docs", "eu-cloud-spain.md"), "r", encoding="utf-8") as f:
+            self.assertIn("[SPANISH CONTENT]", f.read())
+
+        for rel in ("docs/devsecops.md", "docs/ai-agents-mcp.md"):
+            with open(os.path.join(REPO_ROOT, rel), "r", encoding="utf-8") as f:
+                self.assertIn("https://brechas.es", f.read())
+
+        with open(os.path.join(REPO_ROOT, "data", "curation_sources.yaml"), "r", encoding="utf-8") as f:
+            cs_txt = f.read()
+        self.assertIn("https://brechas.es/rss.xml", cs_txt)
+        self.assertIn("midudev/brechas.es", cs_txt)
+        self.assertIn("kubernetes-sigs/cluster-api", cs_txt)
+        self.assertIn("rancher/cluster-api-provider-rke2", cs_txt)
+        self.assertIn("rancher/turtles", cs_txt)
+
 
 if __name__ == "__main__":
     unittest.main()
