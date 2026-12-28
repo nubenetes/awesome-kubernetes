@@ -36,6 +36,7 @@ reset max-width with the following CSS: */
 */
 
 .channel-logo {
+  display: inline-block;
   width: 48px;
   height: 48px;
   object-fit: contain;
@@ -47,6 +48,24 @@ reset max-width with the following CSS: */
 .channel-logo:hover {
   transform: scale(1.15);
   filter: brightness(1.2);
+}
+
+/* V1 YouTube mosaic (Mandate 23 flat 11-per-row width:7% layout):
+   keep every logo (including wide wordmark SVGs like Arsys & Salesforce)
+   centered inside a uniform 1:1 aligned square without wrapping 11-icon rows */
+.md-typeset center a > img[style*="width:7%"]:not(.channel-logo) {
+  display: inline-block;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  vertical-align: middle;
+  margin: 4px 0.35%;
+  border-radius: 6px;
+  transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1), filter 0.2s ease;
+}
+
+.md-typeset center a > img[style*="width:7%"]:not(.channel-logo):hover {
+  transform: scale(1.12);
+  filter: brightness(1.15);
 }
 
 /* Dark-logo fix: invert black-on-transparent logos so they remain visible in dark mode */

@@ -1856,6 +1856,52 @@ class TestPipelineInvariants(unittest.TestCase):
         self.assertIn("rancher/cluster-api-provider-rke2", cs_txt)
         self.assertIn("rancher/turtles", cs_txt)
 
+    def test_youtube_mosaic_v1_v2_alignment_and_svg_css_isolation(self):
+        """V1 & V2 YouTube mosaics stay Mandate-19/23 synced with isolated SVG & Flexbox CSS."""
+        from src.reorganize_mosaic import (
+            build_v1_mosaic_markdown_from_channels,
+            build_v2_mosaic_markdown_from_channels,
+            load_inventory_channels,
+        )
+
+        with open(os.path.join(REPO_ROOT, "docs", "static", "v2_elite.css"), "r", encoding="utf-8") as f:
+            v2_css = f.read()
+        self.assertIn('.md-typeset center img[src$=".svg"]:not(.channel-logo)', v2_css)
+        self.assertNotIn('.md-typeset center img[src$=".svg"] {', v2_css)
+        self.assertIn(".mosaic-cat-block > p:not(.mosaic-cat-label)", v2_css)
+        self.assertIn("display: flex;", v2_css)
+        self.assertIn("flex-wrap: wrap;", v2_css)
+        self.assertIn(".mosaic-cat-block img.channel-logo", v2_css)
+
+        with open(os.path.join(REPO_ROOT, "docs", "static", "extra.css"), "r", encoding="utf-8") as f:
+            v1_css = f.read()
+        self.assertIn('.md-typeset center a > img[style*="width:7%"]:not(.channel-logo)', v1_css)
+        self.assertIn("aspect-ratio: 1 / 1;", v1_css)
+        self.assertIn("object-fit: contain;", v1_css)
+
+        with open(os.path.join(REPO_ROOT, "scripts", "mkdocs_hooks.py"), "r", encoding="utf-8") as f:
+            hooks_txt = f.read()
+        m_assets = re.search(r"_VERSIONED_ASSETS\s*=\s*\(([^)]+)\)", hooks_txt)
+        self.assertIsNotNone(m_assets)
+        self.assertIn('"extra.css"', m_assets.group(1))
+        self.assertIn('"v2_elite.css"', m_assets.group(1))
+
+        channels = load_inventory_channels()
+        self.assertGreaterEqual(len(channels), 140)
+        for ch in channels:
+            img_path = os.path.join(REPO_ROOT, "docs", ch["image"])
+            self.assertTrue(os.path.isfile(img_path), f"Missing mosaic logo: {img_path}")
+
+        with open(os.path.join(REPO_ROOT, "docs", "index.md"), "r", encoding="utf-8") as f:
+            v1_idx = f.read()
+        with open(os.path.join(REPO_ROOT, "v2-docs", "index.md"), "r", encoding="utf-8") as f:
+            v2_idx = f.read()
+
+        expected_v1 = build_v1_mosaic_markdown_from_channels(channels)
+        expected_v2 = build_v2_mosaic_markdown_from_channels(channels)
+        self.assertIn(expected_v1, v1_idx)
+        self.assertIn(expected_v2, v2_idx)
+
 
 if __name__ == "__main__":
     unittest.main()

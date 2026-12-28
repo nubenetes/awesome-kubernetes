@@ -352,19 +352,66 @@ a {
 }
 
 .channel-logo {
+  display: inline-block;
   width: 48px;
   height: 48px;
   object-fit: contain;
   margin: 6px;
-  transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1), filter 0.25s ease;
+  border-radius: 6px;
+  transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1), filter 0.25s ease, box-shadow 0.25s ease;
   vertical-align: middle;
 }
 
 .channel-logo:hover {
   transform: scale(1.15);
-  filter: brightness(1.25);
+  filter: brightness(1.2);
   box-shadow: 0 0 12px var(--md-accent-fg-color);
-  border-radius: 4px;
+  border-radius: 6px;
+}
+
+/* V2 YouTube Mosaic: modern Flexbox packing eliminates whitespace text-node
+   jitter, vertical baseline struts, and wide/SVG aspect-ratio misalignment */
+.mosaic-cat-block {
+  box-sizing: border-box;
+}
+
+.mosaic-cat-block > p:not(.mosaic-cat-label) {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: 0 !important;
+}
+
+.mosaic-cat-block > p:not(.mosaic-cat-label) > a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  flex: 0 0 48px;
+  border-radius: 6px;
+  line-height: 0;
+  background: rgba(255, 255, 255, 0.035);
+}
+
+[data-md-color-scheme="default"] .mosaic-cat-block > p:not(.mosaic-cat-label) > a {
+  background: rgba(15, 23, 42, 0.03);
+}
+
+.mosaic-cat-block img.channel-logo {
+  display: block;
+  width: 48px !important;
+  height: 48px !important;
+  margin: 0 !important;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+.mosaic-cat-block img.channel-logo[src$=".svg"] {
+  padding: 3px;
+  box-sizing: border-box;
 }
 
 /* Dark-logo fix: invert black-on-transparent logos so they remain visible in dark mode */
@@ -2557,7 +2604,7 @@ input[type="text"] {
 .md-typeset center > p {
   margin: 0;
 }
-.md-typeset center img[src$=".svg"] {
+.md-typeset center img[src$=".svg"]:not(.channel-logo) {
   display: block;
   max-width: 100%;
   height: auto;
