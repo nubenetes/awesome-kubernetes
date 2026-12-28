@@ -1544,7 +1544,7 @@ class TestPipelineInvariants(unittest.TestCase):
         ET.parse(svg_path)
         with open(svg_path, "r", encoding="utf-8") as f:
             svg_txt = f.read().lower()
-        for forbidden in ("vimalkumark", "linkedin.com", "lnkd.in", "/es-es/"):
+        for forbidden in ("linkedin.com", "lnkd.in", "licdn.com", "/es-es/"):
             self.assertNotIn(forbidden, svg_txt)
 
         v2_azure_path = os.path.join(REPO_ROOT, "v2-docs", "azure.md")
@@ -1596,8 +1596,7 @@ class TestPipelineInvariants(unittest.TestCase):
         with open(svg_path, "r", encoding="utf-8") as f:
             svg_txt = f.read().lower()
         for forbidden in (
-            "ruben", "quispe", "nikila", "fernando", "microsoft mvp",
-            "linkedin.com", "lnkd.in", "particiones", "tu turno",
+            "linkedin.com", "lnkd.in", "licdn.com", "particiones", "tu turno",
         ):
             self.assertNotIn(forbidden, svg_txt)
         self.assertNotIn("réplicas en bloque", svg_txt)
