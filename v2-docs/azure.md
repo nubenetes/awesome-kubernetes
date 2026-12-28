@@ -15,7 +15,7 @@ search:
 # Microsoft Azure
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Cloud%20Providers%20%28Hyperscalers%29" title="Explore all Cloud Providers (Hyperscalers) categories">Cloud Providers (Hyperscalers)</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>415</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>134</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>1</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-enterprise-shared-kubernetes-platforms-on-azure-aks">📐 5 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 415 Links ↓</a><a class="v2-intel-v1" href="/v1/azure/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Cloud%20Providers%20%28Hyperscalers%29" title="Explore all Cloud Providers (Hyperscalers) categories">Cloud Providers (Hyperscalers)</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>415</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>134</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>1</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-enterprise-shared-kubernetes-platforms-on-azure-aks">📐 6 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 415 Links ↓</a><a class="v2-intel-v1" href="/v1/azure/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="/videos/cloud-native/#azure-kubernetes-service-aks-for-it-admins">AKS for IT Admins (36 Eps · MS Learn)</a> · <a href="/videos/#enterprise-ai-agents-agentic-sre">Azure SRE Agent (30-Part Masterclass)</a> · <a href="https://www.youtube.com/playlist?list=PLCgDGrDt3kNU">Azure Landing Zones 2026 (ALZ)</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
@@ -520,6 +520,114 @@ var credential = new ClientAssertionCredential(
 *References (Community Walkthrough + HTTP-200 Verified Official Microsoft Learn Documentation):* **[Cloudtips: Cross-Tenant Authentication With Azure Container Apps, Managed Identity and Federated Credentials](https://cloudtips.nl/cross-tenant-authentication-with-azure-container-apps-managed-identity-and-federated-credentials-361f02cf17a2)** · **[Configure an App to Trust a Managed Identity](https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation-config-app-trust-managed-identity)** · **[Entra Workload Identity Federation](https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation)** · **[Managed Identities Overview](https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/overview)** · **[Azure Container Apps Managed Identity](https://learn.microsoft.com/en-us/azure/container-apps/managed-identity)** · **[Convert App to Multitenant](https://learn.microsoft.com/en-us/entra/identity-platform/howto-convert-app-to-be-multi-tenant)** · **[Apps and Service Principals](https://learn.microsoft.com/en-us/entra/identity-platform/app-objects-and-service-principals)** · **[OAuth 2.0 Client Credentials Flow](https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-client-creds-grant-flow)** · **[Python `ClientAssertionCredential`](https://learn.microsoft.com/en-us/python/api/azure-identity/azure.identity.clientassertioncredential?view=azure-python)** · **[.NET `ClientAssertionCredential`](https://learn.microsoft.com/en-us/dotnet/api/azure.identity.clientassertioncredential?view=azure-dotnet)** · **[AKS Workload Identity](https://learn.microsoft.com/en-us/azure/aks/workload-identity-overview)** · **[App Service Managed Identity](https://learn.microsoft.com/en-us/azure/app-service/overview-managed-identity)** · **[Automation Account Managed Identity](https://learn.microsoft.com/en-us/azure/automation/enable-managed-identity-for-automation)** · **[Azure RBAC Role Assignments](https://learn.microsoft.com/en-us/azure/role-based-access-control/role-assignments-steps)** · **[Azure Lighthouse Overview](https://learn.microsoft.com/en-us/azure/lighthouse/overview)** · **[Entra Cross-Tenant Access Overview](https://learn.microsoft.com/en-us/entra/external-id/cross-tenant-access-overview)**.
 
 *Cross-Linked Hubs:* [Active Directory vs. Microsoft Entra ID](azure.md#architectural-blueprint-active-directory-vs-microsoft-entra-id-cloud-and-hybrid-identity-mapping-phased-migration-and-zero-trust-controls) · [Azure Defense-in-Depth Security Checklist](azure.md#architectural-blueprint-azure-defense-in-depth-security-checklist-app-service-private-aks-sql-storage-and-cosmos-db) · [Azure Storage Architecture](azure.md#architectural-blueprint-microsoft-azure-storage-architecture-access-tiers-redundancy-and-zero-trust-data-protection) · [Zero-Trust Workload Identity and PKI (cert-manager and SPIFFE/SPIRE)](kubernetes-security.md#architectural-blueprint-zero-trust-workload-identity-and-pki-cert-manager-trust-manager-and-spiffe-spire) · [Microsoft Foundry Prompt vs. Hosted Agents](ai-agents-mcp.md#architectural-blueprint-microsoft-foundry-prompt-agents-vs-hosted-agents-configure-vs-code-and-deploy-aks-preview-and-logic-apps).
+
+## Architectural Blueprint: Azure App Service vs. Azure Container Apps vs. AKS — Choose by What Your Team Can Operate
+
+!!! info "Three Ways to Run the Exact Same Container Image — Ordered From Most Managed to Most Control"
+    **The Problem:** Many teams pick **[Azure Kubernetes Service (`AKS`)](https://learn.microsoft.com/en-us/azure/aks/what-is-aks)** first and count the operational work later. Others outgrow a simple web plan and rebuild under pressure. Because **[Azure App Service](https://learn.microsoft.com/en-us/azure/app-service/overview)**, **[Azure Container Apps (`ACA`)](https://learn.microsoft.com/en-us/azure/container-apps/overview)**, and **AKS** all execute the same OCI container image from **[Azure Container Registry (`ACR`)](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-authentication-managed-identity)**, the deciding factor is **what your team can sustainably operate** — not raw platform capability.
+
+### 1. Categorized Architecture Breakdown (With Nested Decision Details)
+
+- **The Problem and Architecture Overview**
+    - **Premature AKS Complexity**: Adopting Kubernetes for a small stateless API introduces node-pool design, upgrade cadence, CNI/network policy engineering, and cluster add-on overhead before the business needs it.
+    - **Under-Provisioned Rebuild Pressure**: Conversely, forcing event-driven workers or multi-team shared services into an over-packed App Service Plan creates noisy-neighbor outages and rushed migrations later.
+    - **Single-Image Portability**: Build the OCI container image once in CI/CD, push it to a private ACR, and select the runtime strictly along the **Most Managed → Most Control** spectrum.
+- **Services and Their Purpose**
+    - **Azure App Service (Web Apps for Containers — Most Managed)**
+        - Purpose: Steady HTTP web apps, customer portals, and standard REST APIs.
+        - Standout capabilities: Zero-downtime **[deployment slots](https://learn.microsoft.com/en-us/azure/app-service/deploy-staging-slots)** with warm swap, built-in OS/runtime patching, and minimal infrastructure ops.
+    - **Azure Container Apps (`ACA` — Balanced Serverless Containers)**
+        - Purpose: Microservices, internal APIs, background jobs, and event-driven workers.
+        - Standout capabilities: Built-in **[KEDA autoscaling](https://learn.microsoft.com/en-us/azure/container-apps/scale-app)** (`HTTP`, `Service Bus`, `Event Hubs`, `Kafka`), `scale to zero`, and Dapr integration without operating Kubernetes control planes.
+    - **Azure Kubernetes Service (`AKS Automatic` and `AKS Standard` — Most Control)**
+        - Purpose: Full Kubernetes API, custom controllers/operators (CRDs), granular NetworkPolicies, and many workloads sharing one unified platform.
+        - Stepping stone: Evaluate **[AKS Automatic](https://learn.microsoft.com/en-us/azure/aks/intro-aks-automatic)** (pre-configured node autoprovisioning, networking, and security defaults) before building and tuning an **`AKS Standard`** cluster by hand.
+- **Step-by-Step Decision Workflow**
+    - **Step 1 — Kubernetes Primitives**: Need the Kubernetes API, custom controllers, CRDs, or L3–L7 NetworkPolicies? Choose **AKS** (`AKS Automatic` first, `AKS Standard` only when bespoke cluster customization is mandatory).
+    - **Step 2 — Event-Driven or Bursty Containers**: Need queue-based KEDA scaling, Dapr, or bursty microservices? Choose **Azure Container Apps** (`Consumption` scale-to-zero for async jobs; `minReplicas: 1+` where cold starts hurt users).
+    - **Step 3 — Steady Web App or API**: Predictable HTTP traffic needing deployment slots and built-in patching? Choose **Azure App Service** (`Premium v2–v4` with `2+` instances and Private Endpoint for production).
+    - **Step 4 — Unified Delivery and Operations Pipeline**: Regardless of runtime, the CI/CD pipeline pushes to **Azure Container Registry**, the service pulls with a **Managed Identity**, secrets live in **Azure Key Vault**, and logs/metrics flow to **Azure Monitor**.
+- **Example Scenario — Healthcare Provider Workload Split**
+    - **Anti-Pattern**: Planning to run *every* healthcare application on a single AKS cluster.
+    - **Right-Sized Workload Split**:
+        - **Patient Portal** → **Azure App Service** (steady web/API traffic, deployment slots, built-in patching, Private Endpoint).
+        - **Lab-Result Workers** → **Azure Container Apps** (KEDA scaling directly on **Azure Service Bus** queue length, dropping to `0` replicas during quiet hours).
+        - **Shared Clinical Platform** → **AKS** (strictly for the multi-team platform requiring Kubernetes NetworkPolicies and shared controls).
+    - **Outcome**: The platform team operates **one cluster for a clear reason**, not for every app.
+- **Security Controls Across All Three Services**
+    - **Secretless Identity**: Managed Identities for **[ACR image pulls](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-authentication-managed-identity)** and **Azure Key Vault** access (**[Microsoft Entra Workload Identity](https://learn.microsoft.com/en-us/azure/aks/workload-identity-overview)** on AKS).
+    - **Private Ingress Everywhere**: Enabled across all three runtimes; App Service uses **[Private Endpoints](https://learn.microsoft.com/en-us/azure/app-service/overview-private-endpoint)**, Container Apps uses internal VNet-injected environments, and AKS uses Private Clusters / Internal LB / Application Gateway for Containers.
+    - **Least-Privilege RBAC**: Scope distinct identities and role assignments **per workload**, never shared plan-wide or cluster-wide credentials.
+- **Best Practices vs. Common Mistakes**
+    - **Best Practices**:
+        - Start with the **most managed option** that meets the requirement.
+        - Enforce **one security boundary per Container Apps environment**.
+        - Look at **[AKS Automatic](https://learn.microsoft.com/en-us/azure/aks/intro-aks-automatic)** before building a cluster by hand.
+    - **Common Mistakes**:
+        - Choosing **AKS for one small API**.
+        - Packing unrelated apps into **one App Service Plan** (*noisy neighbors* contending for CPU, memory, and SNAT ports).
+        - **Scaling to zero** on synchronous user-facing endpoints where cold starts hurt users.
+- **Scalability, Reliability and Availability Zones**
+    - **Zone Redundancy**: All three services support **Availability Zones (AZs)** in AZ-enabled regions.
+    - **App Service Prerequisite**: Requires **`Premium v2` to `v4`** and **at least 2 instances** (see **[Reliability in Azure App Service](https://learn.microsoft.com/en-us/azure/reliability/reliability-app-service)**).
+    - **Container Apps**: Distributes replicas across AZs inside VNet-integrated environments with built-in KEDA horizontal scaling.
+    - **AKS Responsibility**: Multi-AZ system/user node pools, pod autoscaling (`HPA`/`KEDA`), node pool scaling (NAP/Cluster Autoscaler), and `PodDisruptionBudgets` are **yours to design and maintain**.
+- **Cost Optimization and FinOps Mechanics**
+    - **Container Apps (Consumption)**: **No compute usage charge (`€0.00`) at zero replicas** — ideal for intermittent workers and bursty APIs.
+    - **App Service**: Billed **per App Service Plan** (`24x7` instance hours), so over-provisioned plans waste budget continuously.
+    - **AKS**: Billed **mainly per VM node** (plus optional Standard/Premium control-plane SLA), so idle node capacity costs money around the clock.
+
+!!! quote "Architect's Takeaway"
+    **Pick the least platform that meets the requirement. Control you don't use is still work you own.**
+
+### 2. Improved Decision Workflow Diagram (Mermaid)
+
+```mermaid
+flowchart TD
+    START["Same OCI Image in<br/>Azure Container Registry"] --> Q1{"1. Need K8s API, CRDs<br/>or NetworkPolicies?"}
+    Q1 -- "Yes" --> Q1A{"Need custom CNI, OS<br/>or bespoke node tuning?"}
+    Q1A -- "No (Default)" --> AKSA["AKS Automatic<br/>Managed NAP and Cilium"]
+    Q1A -- "Yes" --> AKSS["AKS Standard<br/>Full Cluster Control"]
+
+    Q1 -- "No" --> Q2{"2. Event-driven, KEDA<br/>or bursty microservices?"}
+    Q2 -- "Yes" --> Q2A{"Cold starts hurt<br/>user-facing latency?"}
+    Q2A -- "No (Async Jobs)" --> ACA0["Container Apps<br/>Consumption (0 to N)"]
+    Q2A -- "Yes (Hot Path)" --> ACA1["Container Apps<br/>minReplicas 1+"]
+
+    Q2 -- "No" --> Q3{"3. Steady web app/API<br/>+ deployment slots?"}
+    Q3 -- "Yes" --> Q3A{"Prod AZ SLA and<br/>Private Endpoint?"}
+    Q3A -- "Yes (Prod)" --> ASP["App Service Premium<br/>v2-v4 (2+ AZ + PE)"]
+    Q3A -- "No (Dev/Test)" --> ASS["App Service Plan<br/>Standard / Basic"]
+    Q3 -- "No" --> SPLIT["Re-evaluate Workload<br/>Split or Serverless Fn"]
+
+    AKSA --> OPS["4. Shared Ops Backbone<br/>Managed / Workload ID<br/>Key Vault + Azure Monitor"]
+    AKSS --> OPS
+    ACA0 --> OPS
+    ACA1 --> OPS
+    ASP --> OPS
+    ASS --> OPS
+```
+
+### 3. Side-by-Side Comparison Matrix
+
+| Dimension | Azure App Service | Azure Container Apps (`ACA`) | AKS Automatic | AKS Standard |
+| :--- | :--- | :--- | :--- | :--- |
+| **Operational Control** | Most managed (lowest ops) | Balanced serverless containers | Managed Kubernetes defaults | Full cluster control (highest ops) |
+| **Primary Workloads** | Steady web apps and REST APIs | Microservices, Dapr, event-driven workers | Multi-workload K8s without manual plumbing | Complex platforms, bespoke CNIs/OS, CRDs |
+| **Scaling and Cold Start** | Rule-based autoscale; warm deployment slots | Built-in **KEDA**; `0 → N` or `minReplicas: 1+` | Pre-configured NAP + HPA / KEDA | Custom node pools, Karpenter/CA, HPA/KEDA |
+| **Availability Zones** | **`Premium v2–v4`**, **`2+` instances** | Built-in AZ spread in VNet environments | Multi-AZ node pools managed by AKS | Multi-AZ node pools you design |
+| **Security &amp; Private Ingress** | **Private Endpoints** + Managed Identity | 1 security boundary per env + internal VNet | **Workload ID** + Cilium NetworkPolicies | **Workload ID**, custom CNI, Private Cluster |
+| **Billing / FinOps Model** | Per **App Service Plan** (`24x7`) | **`€0.00` at `0` replicas** (Consumption) | Per VM node + tier SLA | Per VM node + tier SLA |
+
+<center markdown="1">
+
+[![Azure App Service vs. Azure Container Apps vs. AKS — Choose by What Your Team Can Operate by Nubenetes](/images/nubenetes_azure_app_service_vs_container_apps_vs_aks.svg){: width="1600" height="1120" }](/images/nubenetes_azure_app_service_vs_container_apps_vs_aks.svg)
+
+</center>
+
+*Official References (HTTP-200 Verified English Microsoft Learn Documentation):* [Choose an Azure Compute Service for Containers](https://learn.microsoft.com/en-us/azure/architecture/guide/choose-azure-container-service) · [General Considerations for Choosing an Azure Container Service](https://learn.microsoft.com/en-us/azure/architecture/guide/container-service-general-considerations) · [Compare Azure Container Apps With Other Options](https://learn.microsoft.com/en-us/azure/container-apps/Compare-options) · [Azure App Service Overview](https://learn.microsoft.com/en-us/azure/app-service/overview) · [Deployment Slots in App Service](https://learn.microsoft.com/en-us/azure/app-service/deploy-staging-slots) · [Reliability in Azure App Service (AZs)](https://learn.microsoft.com/en-us/azure/reliability/reliability-app-service) · [App Service Private Endpoints](https://learn.microsoft.com/en-us/azure/app-service/overview-private-endpoint) · [Azure Container Apps Overview](https://learn.microsoft.com/en-us/azure/container-apps/overview) · [Scaling Rules in Container Apps (KEDA)](https://learn.microsoft.com/en-us/azure/container-apps/scale-app) · [What Is AKS Automatic?](https://learn.microsoft.com/en-us/azure/aks/intro-aks-automatic) · [What Is AKS?](https://learn.microsoft.com/en-us/azure/aks/what-is-aks) · [ACR Authentication With Managed Identity](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-authentication-managed-identity) · [Entra Workload Identity With AKS](https://learn.microsoft.com/en-us/azure/aks/workload-identity-overview).
+
+*Cross-Linked Hubs:* [VMs and Docker vs. Serverless Containers vs. Kubernetes (FinOps)](managed-kubernetes-in-public-cloud.md#architectural-blueprint-when-to-switch-from-vms-and-docker-to-serverless-containers-or-kubernetes) · [Enterprise Shared Multi-Tenant AKS](azure.md#architectural-blueprint-enterprise-shared-kubernetes-platforms-on-azure-aks) · [Azure Defense-in-Depth Security Checklist](azure.md#architectural-blueprint-azure-defense-in-depth-security-checklist-app-service-private-aks-sql-storage-and-cosmos-db) · [Self-Service Azure Platform Engineering Lab (3 Golden Paths)](iac.md#architectural-blueprint-self-service-azure-platform-engineering-lab-github-oidc-terraform-golden-paths-and-two-pass-verified-teardown).
 
 ## Essential Picks
 

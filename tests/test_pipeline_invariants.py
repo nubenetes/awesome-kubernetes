@@ -1531,6 +1531,57 @@ class TestPipelineInvariants(unittest.TestCase):
         self.assertIn('data-bp-filter="Medium Personal Article"', gallery_md)
         self.assertIn("✍️ Article ↗", gallery_md)
 
+    def test_azure_container_hosting_decision_blueprint_invariants(self):
+        import xml.etree.ElementTree as ET
+
+        svg_path = os.path.join(
+            REPO_ROOT,
+            "docs",
+            "images",
+            "nubenetes_azure_app_service_vs_container_apps_vs_aks.svg",
+        )
+        self.assertTrue(os.path.isfile(svg_path), "Missing App Service vs Container Apps vs AKS SVG")
+        ET.parse(svg_path)
+        with open(svg_path, "r", encoding="utf-8") as f:
+            svg_txt = f.read().lower()
+        for forbidden in ("vimalkumark", "linkedin.com", "lnkd.in", "/es-es/"):
+            self.assertNotIn(forbidden, svg_txt)
+
+        v2_azure_path = os.path.join(REPO_ROOT, "v2-docs", "azure.md")
+        with open(v2_azure_path, "r", encoding="utf-8") as f:
+            azure_md = f.read()
+        for token in (
+            "## Architectural Blueprint: Azure App Service vs. Azure Container Apps vs. AKS — Choose by What Your Team Can Operate",
+            "```mermaid",
+            "flowchart TD",
+            "https://learn.microsoft.com/en-us/azure/architecture/guide/choose-azure-container-service",
+            "https://learn.microsoft.com/en-us/azure/architecture/guide/container-service-general-considerations",
+            "AKS Automatic",
+            "Private Endpoints",
+            "Consumption",
+        ):
+            self.assertIn(token, azure_md)
+        self.assertNotIn("/es-es/azure/architecture/guide/", azure_md)
+        self.assertNotIn("lnkd.in", azure_md)
+
+        bp_json_path = os.path.join(REPO_ROOT, "v2-docs", "api", "blueprints.json")
+        with open(bp_json_path, "r", encoding="utf-8") as f:
+            bp_data = json.load(f)
+        self.assertGreaterEqual(bp_data["count"], 107)
+        matches = [
+            bp for bp in bp_data["blueprints"]
+            if "app service vs. azure container apps vs. aks" in bp["title"].lower()
+        ]
+        self.assertEqual(len(matches), 1, f"Expected 1 Azure Container Hosting blueprint, found {len(matches)}")
+        bp = matches[0]
+        self.assertEqual(bp["category_slug"], "azure")
+        self.assertFalse(bp["on_homepage"])
+        self.assertIn("Azure", bp["clouds"])
+        self.assertIn("Kubernetes & CNCF", bp["clouds"])
+        for role in ("Platform & IaC", "Kubernetes & SRE", "Security & Governance", "FinOps & Strategy"):
+            self.assertIn(role, bp["roles"])
+        self.assertNotIn("AI & MLOps", bp["roles"])
+
 
 if __name__ == "__main__":
     unittest.main()
