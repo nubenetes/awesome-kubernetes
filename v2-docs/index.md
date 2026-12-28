@@ -766,8 +766,8 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <label for="media-tab-deepdives" class="video-media-tabs__pill video-media-tabs__pill--deepdives">🎬 Nubenetes Deep Dives <span class="video-media-tabs__count">20</span></label>
 </div>
 <div class="video-media-tabs__actions">
-<a href="https://www.youtube.com/playlist?list=PLBMAtCXWYfZA" target="_blank" rel="noopener noreferrer" class="video-media-tabs__action video-media-tabs__action--podcasts">🎧 EN Playlist (28) ↗</a>
-<a href="https://www.youtube.com/playlist?list=PLB-3xSV3dAoU" target="_blank" rel="noopener noreferrer" class="video-media-tabs__action video-media-tabs__action--podcasts">🇪🇸 ES Playlist (30) ↗</a>
+<a href="https://www.youtube.com/playlist?list=PLBMAtCXWYfZA" target="_blank" rel="noopener noreferrer" class="video-media-tabs__action video-media-tabs__action--podcasts">🎧 EN Playlist (31) ↗</a>
+<a href="https://www.youtube.com/playlist?list=PLB-3xSV3dAoU" target="_blank" rel="noopener noreferrer" class="video-media-tabs__action video-media-tabs__action--podcasts">🇪🇸 ES Playlist (32) ↗</a>
 <a href="/videos/" class="video-media-tabs__action video-media-tabs__action--deepdives">🎥 All Video Tracks →</a>
 </div>
 </div>
@@ -2626,6 +2626,30 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 <div class="devops-stack-visual" markdown="1">
 
 [![Cloud Data Platforms and Open Lakehouse Ecosystem Architecture by Nubenetes](images/nubenetes_cloud_data_lakehouse_platforms_ecosystem.svg){: .devops-stack-image .devops-stack-image--agentic-9l loading="lazy" decoding="async" width="1600" height="1120" }](images/nubenetes_cloud_data_lakehouse_platforms_ecosystem.svg){: .devops-stack-link target="_blank" rel="noopener noreferrer" title="Click to open full-page diagram: Cloud Data Platforms and Open Lakehouse" }
+
+</div>
+
+<div class="devops-stack-visual devops-stack-visual--media" markdown="1">
+
+[![Cloud Data Platforms, Open Lakehouse & Apache Airflow 3 (2026-2027) — NotebookLM Deep Dive Podcast (EN) by Nubenetes](images/nubenetes_lakehouse_ecosystem_podcast_cover.webp){: .devops-stack-image .devops-stack-image--16x9 loading="lazy" decoding="async" }](https://www.youtube.com/watch?v=Y91GdY-Zpfo&list=PLBMAtCXWYfZA){: .devops-stack-link .devops-stack-link--video target="_blank" rel="noopener noreferrer" title="Listen to the Open Lakehouse Deep Dive Podcast (EN) on YouTube (@nubenetes)" }
+
+<p class="devops-stack-caption" markdown="1">
+
+🎙️ Click the cover to play the [**Podcast (EN)** ↗](https://www.youtube.com/watch?v=Y91GdY-Zpfo&list=PLBMAtCXWYfZA) · 📺 Or explore the full [**20-Part Open Lakehouse Playlist (`PLDUUxWPCUnQs`)** ↗](https://www.youtube.com/playlist?list=PLDUUxWPCUnQs)
+
+</p>
+
+</div>
+
+<div class="devops-stack-visual devops-stack-visual--media" markdown="1">
+
+[![Plataformas de Datos Cloud, Open Lakehouse y Apache Airflow 3 (ES) — Podcast NotebookLM por Nubenetes](images/nubenetes_lakehouse_ecosystem_podcast_cover_es.webp){: .devops-stack-image .devops-stack-image--16x9 loading="lazy" decoding="async" }](https://www.youtube.com/watch?v=7RjNxZyYCis&list=PLB-3xSV3dAoU){: .devops-stack-link .devops-stack-link--video target="_blank" rel="noopener noreferrer" title="Escuchar el Podcast en Español en YouTube (@nubenetes)" }
+
+<p class="devops-stack-caption" markdown="1">
+
+🎙️ Haz clic en la portada para escuchar el [**Podcast en Español** ↗](https://www.youtube.com/watch?v=7RjNxZyYCis&list=PLB-3xSV3dAoU) dentro de [**Cloud Native Podcasts (Español)** ↗](https://www.youtube.com/playlist?list=PLB-3xSV3dAoU) `[SPANISH CONTENT]`
+
+</p>
 
 </div>
 

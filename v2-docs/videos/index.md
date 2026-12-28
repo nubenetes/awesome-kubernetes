@@ -1,7 +1,7 @@
 # Agentic Video Hub
 
 !!! tip "Nubenetes V2 Elite Portal"
-    You are browsing the AI-Curated V2 Elite Edition (**481** videos and playlists across **4** Learning Dimensions & **76** curated playlist tracks). Looking for the exhaustive list of references? Check out the [**V1 Historical Archive**](/v1/).
+    You are browsing the AI-Curated V2 Elite Edition (**483** videos and playlists across **4** Learning Dimensions & **76** curated playlist tracks). Looking for the exhaustive list of references? Check out the [**V1 Historical Archive**](/v1/).
 
 Welcome to the **Nubenetes Elite Video Hub**. Discover highly-curated architectural video resources organized into logical learning paths:
 
@@ -31,12 +31,12 @@ Welcome to the **Nubenetes Elite Video Hub**. Discover highly-curated architectu
   <article class="nb-vid-dim-card hero-badge-card hero-badge-card--teal">
     <div class="nb-vid-dim-card__head">
       <span class="nb-vid-dim-card__icon" aria-hidden="true">☁️</span>
-      <span class="nb-vid-dim-card__total">138 items</span>
+      <span class="nb-vid-dim-card__total">140 items</span>
     </div>
     <h3 class="nb-vid-dim-card__title"><a class="nb-vid-dim-card__link" href="./cloud-native/">Cloud Native Core</a></h3>
     <p class="nb-vid-dim-card__desc">AKS, EKS, GKE, OpenShift 5, bare-metal GPU clouds, Service Mesh, and Kafka 4.x.</p>
     <p class="nb-vid-dim-card__chapters">Azure Kubernetes Service AKS for IT Admins · Amazon EKS and Kubernetes on AWS</p>
-    <div class="nb-vid-dim-card__chips"><a class="nb-vid-dim-card__chip" href="./cloud-native/?f=PLAYLIST">Playlists <span>22</span></a><a class="nb-vid-dim-card__chip" href="./cloud-native/?f=DEEP-DIVE">Deep Dives <span>39</span></a><a class="nb-vid-dim-card__chip" href="./cloud-native/?f=PODCAST">Podcasts <span>13</span></a><a class="nb-vid-dim-card__chip" href="./cloud-native/?f=SHORT">Shorts <span>64</span></a><a class="nb-vid-dim-card__chip" href="./cloud-native/?f=SPANISH">ES <span>22</span></a></div>
+    <div class="nb-vid-dim-card__chips"><a class="nb-vid-dim-card__chip" href="./cloud-native/?f=PLAYLIST">Playlists <span>24</span></a><a class="nb-vid-dim-card__chip" href="./cloud-native/?f=DEEP-DIVE">Deep Dives <span>39</span></a><a class="nb-vid-dim-card__chip" href="./cloud-native/?f=PODCAST">Podcasts <span>13</span></a><a class="nb-vid-dim-card__chip" href="./cloud-native/?f=SHORT">Shorts <span>64</span></a><a class="nb-vid-dim-card__chip" href="./cloud-native/?f=SPANISH">ES <span>22</span></a></div>
   </article>
   <article class="nb-vid-dim-card hero-badge-card hero-badge-card--pink">
     <div class="nb-vid-dim-card__head">
@@ -248,8 +248,15 @@ Welcome to the **Nubenetes Elite Video Hub**. Discover highly-curated architectu
 
 ## Official Nubenetes NotebookLM Video Playlists
 
-!!! info "67 Curated Architectural Tracks · Verified through December 2026"
-    Explore our modular, AI-synthesized architectural masterclasses and deep dives on the official [**@nubenetes YouTube Channel**](https://www.youtube.com/@nubenetes/playlists). Organized across nine focused engineering domains, each track is continuously updated to reflect 2026 enterprise standards.
+!!! info "69 Curated Architectural Tracks · Verified through December 2026"
+    Explore our modular, AI-synthesized architectural masterclasses and deep dives on the official [**@nubenetes YouTube Channel**](https://www.youtube.com/@nubenetes/playlists). Organized across ten focused engineering domains, each track is continuously updated to reflect 2026 enterprise standards.
+
+### 🏛️ Cloud Data Platforms, Open Lakehouse & Analytics
+
+| Dimension | Curated Playlist | Updated | Focus Area |
+| :--- | :--- | :---: | :--- |
+| **Cloud Data & Open Lakehouse (Iceberg, Airflow 3 & K8s)** | [Nubenetes Cloud Data & Open Lakehouse: Iceberg, ClickHouse, Trino, Airflow 3 & K8s](https://www.youtube.com/playlist?list=PLDUUxWPCUnQs) | `Dec 2026` | 20-part progressive masterclass (7 Long Deep Dives + 1 Two-Host Podcast + 12 Technical Shorts) companion to [Blueprint #98 — Cloud Data Platforms & Open Lakehouse](/lakehouse-data-platforms/#architectural-blueprint-cloud-data-platforms-and-open-lakehouse-for-devops-sre-kubernetes-and-ai-architects): DevOps/SRE analogies, Apache Iceberg v3, Delta UniForm, Apache Hudi, Unity Catalog vs. Apache Polaris, 8-platform comparison, sovereign air-gapped Kubernetes & Red Hat OpenShift 5, Apache Airflow 3 vs. Dagster/Lakeflow/Dynamic Tables, Multi-IaC & Multi-CI/CD, governed MCP semantic layers, EU Data Act (Jan 2027), and EUR (`€`) FinOps. Companion podcasts: [EN (`Y91GdY-Zpfo`)](https://www.youtube.com/watch?v=Y91GdY-Zpfo&list=PLBMAtCXWYfZA) · [ES (`7RjNxZyYCis`)](https://www.youtube.com/watch?v=7RjNxZyYCis&list=PLB-3xSV3dAoU). · [Play in Cloud Native Core](/videos/cloud-native/#playlist-PLDUUxWPCUnQs) |
+| **Databricks Enterprise (Unity Catalog, DABs & Mosaic AI)** | [Nubenetes Databricks Architecture: Unity Catalog, Terraform, DABs, K8s & Mosaic AI](https://www.youtube.com/playlist?list=PLSiV_fcUcoHc) | `Dec 2026` | 17-part progressive masterclass (6 Long Deep Dives + 1 Two-Host Podcast + 10 Technical Shorts) companion to [Blueprint #99 — Databricks Enterprise Reference Architecture](/databricks/#architectural-blueprint-databricks-enterprise-reference-architecture-control-vs-compute-planes-unity-catalog-terraform-dabs-and-mosaic-ai): split Control vs. Compute Planes across AWS, Azure Databricks, and GCP, Delta Lake Liquid Clustering & UniForm Iceberg, Unity Catalog & Metric Views MCP, 2-stage Terraform/OpenTofu/Bicep/Pulumi + DABs (`databricks.yml`), keyless OIDC CI/CD, Airflow 3, AKS/EKS/GKE/OpenShift 5, Mosaic AI, MLflow 3, and DBU FinOps in Euros (`€`). Companion podcasts: [EN (`7FbsjfilPmg`)](https://www.youtube.com/watch?v=7FbsjfilPmg&list=PLBMAtCXWYfZA) · [ES (`ZeWbAaVnEUo`)](https://www.youtube.com/watch?v=ZeWbAaVnEUo&list=PLB-3xSV3dAoU). · [Play in Cloud Native Core](/videos/cloud-native/#playlist-PLSiV_fcUcoHc) |
 
 ### 🤖 Enterprise AI, Agents & Agentic SRE
 
@@ -356,8 +363,8 @@ Welcome to the **Nubenetes Elite Video Hub**. Discover highly-curated architectu
 
 | Dimension | Curated Playlist | Updated | Focus Area |
 | :--- | :--- | :---: | :--- |
-| **Podcasts (English)** | [Cloud Native Podcasts (English)](https://www.youtube.com/playlist?list=PLBMAtCXWYfZA) | `Dec 2026` | Curated deep-dive audio/video masterclasses covering Forward Deployed Engineering (FDE), Software Engineer vs. AI Engineer & DevOps/SRE, Azure SRE Agent, AWS Ops Agent (AWS SRE Agent), GCP Gemini Cloud Assist, AI Software Factories, the 48-Concept AI Atlas, VMs & Docker to Kubernetes FinOps, AI SRE, NVIDIA NVKR, Apache Kafka 4.x, Microsoft Foundry, Kubernetes platforms, OpenShift 4.20/5, P99 latency, eBPF (OBI), Gateway API, and GKE. · [Play in Fundamentals](/videos/fundamentals/#playlist-PLBMAtCXWYfZA) |
-| **Podcasts (Español)** | [Podcasts (Español)](https://www.youtube.com/playlist?list=PLB-3xSV3dAoU) | `Dec 2026` | Masterclasses y análisis arquitectónicos en español: Ingeniería Forward Deployed (FDE), Ingeniero de Software vs. IA y DevOps/SRE, Azure SRE Agent, AWS Ops Agent (AWS SRE Agent), GCP Gemini Cloud Assist, Fábricas de Software con IA, Microsoft Foundry, observabilidad eBPF, OpenShift 4.20 y arquitecturas cloud native enterprise. · [Play in Fundamentals](/videos/fundamentals/#playlist-PLB-3xSV3dAoU) [SPANISH CONTENT] |
+| **Podcasts (English)** | [Cloud Native Podcasts (English)](https://www.youtube.com/playlist?list=PLBMAtCXWYfZA) | `Dec 2026` | Curated deep-dive audio/video masterclasses covering Cloud Data & Open Lakehouse, Databricks Enterprise, Forward Deployed Engineering (FDE), Software Engineer vs. AI Engineer & DevOps/SRE, Azure SRE Agent, AWS Ops Agent (AWS SRE Agent), GCP Gemini Cloud Assist, AI Software Factories, the 48-Concept AI Atlas, VMs & Docker to Kubernetes FinOps, AI SRE, NVIDIA NVKR, Apache Kafka 4.x, Microsoft Foundry, Kubernetes platforms, OpenShift 4.20/5, P99 latency, eBPF (OBI), Gateway API, and GKE. · [Play in Fundamentals](/videos/fundamentals/#playlist-PLBMAtCXWYfZA) |
+| **Podcasts (Español)** | [Podcasts (Español)](https://www.youtube.com/playlist?list=PLB-3xSV3dAoU) | `Dec 2026` | Masterclasses y análisis arquitectónicos en español: Plataformas de Datos Cloud y Open Lakehouse, Databricks Empresarial, Ingeniería Forward Deployed (FDE), Ingeniero de Software vs. IA y DevOps/SRE, Azure SRE Agent, AWS Ops Agent (AWS SRE Agent), GCP Gemini Cloud Assist, Fábricas de Software con IA, Microsoft Foundry, observabilidad eBPF, OpenShift 4.20 y arquitecturas cloud native enterprise. · [Play in Fundamentals](/videos/fundamentals/#playlist-PLB-3xSV3dAoU) [SPANISH CONTENT] |
 | **Awesome Kubernetes & Radar Guide** | [Nubenetes Awesome Kubernetes and Cloud Native Guide](https://www.youtube.com/playlist?list=PLH1sVn4CEfPY) | `Sep 2026` | Curated cloud-native architectural guides, 2026 Nubenetes V2 technology radars, Model Context Protocol (MCP) workflows, and production Kubernetes blueprints. · [Play in AI Agents & MCP](/videos/ai-agents/#playlist-PLH1sVn4CEfPY) |
 | **Cloud Native Tutorials** | [Nubenetes Cloud Native Architecture and Tutorials](https://www.youtube.com/playlist?list=PLQAXmE_Qq4bU) | `Sep 2026` | Foundational cloud-native architectures, split-brain DNS & FQDN routing, Jenkins/Traefik modernization tutorials, and platform engineering blueprints. · [Play in Fundamentals](/videos/fundamentals/#playlist-PLQAXmE_Qq4bU) |
 | **SRE Decision Architecture** | [Nubenetes JevOps and System 1 Decision Models](https://www.youtube.com/playlist?list=PLWwVdOapXzDc) | `Sep 2026` | Reflexive System 1 decision models for cloud-native infrastructure, submillisecond log filtering, John Rood's Law for safe AI failure modes, and production deployment patterns. · [Play in DevOps, IaC & SRE](/videos/devops-iac/#playlist-PLWwVdOapXzDc) |
