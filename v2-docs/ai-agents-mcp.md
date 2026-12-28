@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "AI Agents and Model Context Protocol (MCP) for Kubernetes"
 dimension: "AI"
-resource_count: 556
-fresh_2025_2026_count: 554
+resource_count: 558
+fresh_2025_2026_count: 556
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai-agents-mcp.md"
@@ -15,7 +15,7 @@ search:
 # AI Agents and Model Context Protocol (MCP) for Kubernetes
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=AI" title="Explore all AI categories">AI</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>556</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>554</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>2</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-production-agentic-ai-system-design">📐 7 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 556 Links ↓</a><a class="v2-intel-v1" href="/v1/ai-agents-mcp/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=AI" title="Explore all AI categories">AI</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>558</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>556</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>2</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-production-agentic-ai-system-design">📐 8 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 558 Links ↓</a><a class="v2-intel-v1" href="/v1/ai-agents-mcp/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="/videos/#enterprise-ai-agents-agentic-sre">Azure SRE Agent (30-Part Masterclass)</a> · <a href="https://www.youtube.com/playlist?list=PLa99gsQrC--U">MCP SRE Agents &amp; Security</a> · <a href="https://www.youtube.com/playlist?list=PLdo13p7J73n4">AI Software Factories (25-Part)</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
@@ -495,6 +495,91 @@ az aks nodepool add   --resource-group "<rg-foundry-byo-aks>"   --cluster-name "
 </center>
 
 *Cross-Linked Hubs: **[Google Cloud Platform](GoogleCloudPlatform.md)** · [Microsoft Foundry Hosted Agents](#architectural-blueprint-managed-hosted-langgraph-agents-in-microsoft-foundry-agent-service) · [AI RAG and OKF](ai-rag-okf.md) · [Production Evals and Observability](ai-eng-prod-evals.md) · [Enterprise AI Platforms](enterprise-ai-platforms.md).*
+
+## Architectural Blueprint: Cloud-Managed vs. Local-First and Peer-to-Peer Agentic Reliability — Control-Plane Independence, Owner-Held Fail-Closed Boundaries and Signed Peer Transport
+
+!!! info "Complements Blueprint #110 — Moving Deterministic Guardrails Out of Any Single Cloud Control Plane"
+    The 5 reliability principles in **[Google Cloud Well-Architected Framework: Agentic AI Reliability](GoogleCloudPlatform.md#architectural-blueprint-google-cloud-well-architected-framework-for-agentic-ai-reliability-deconstructing-monolithic-agents-resilient-state-fault-tolerance-non-deterministic-evals-and-deterministic-boundaries)** are rock-solid — yet when circuit breakers, HITL approval queues, idempotency registries, and audit trails all reside inside **one hyperscaler's control plane**, their availability and blast radius couple to that platform staying healthy, reachable, and uncompromised. Open-source stacks like **[`Trac-Systems/agent-hub`](https://github.com/Trac-Systems/agent-hub)** (`MIT`) and **[`Trac-Systems/intercom`](https://github.com/Trac-Systems/intercom)** (`MIT`) move staging, fail-closed checks, secret custody, and signed peer transport **closer to the agent and owner** — making key reliability properties independent of any single cloud provider.
+
+<center markdown="1">
+
+[![Cloud-Managed vs. Local-First and Peer-to-Peer Agentic Reliability: Control-Plane Independence, Owner-Held Fail-Closed Boundaries and Signed Peer Transport by Nubenetes](/images/nubenetes_cloud_vs_local_first_p2p_agentic_reliability.svg){: width="1600" height="1120" }](/images/nubenetes_cloud_vs_local_first_p2p_agentic_reliability.svg)
+
+</center>
+
+### 1. Mapping the 5 Well-Architected Agentic Reliability Principles: Cloud Control Plane vs. Local-First and P2P
+
+| WAF Reliability Principle | Cloud-Managed Control Plane (`GCP WAF / Foundry / Bedrock`) | Local-First and P2P Stack (`Trac AgentHub + Intercom`) | Failure Domain Survived |
+| :--- | :--- | :--- | :--- |
+| **1. Deconstruct Monoliths and Bulkheads** | DDD-bounded specialist services, Pub/Sub ambient agents, dedicated VPC/egress/`SNAT` pools, `A2A` + `MCP` contracts | One isolated app process or digest-pinned `127.0.0.1` container per tool; installed apps survive daemon restarts/updates; direct P2P `Intercom` peers | Central broker outage or hub process crash |
+| **2. Resilient State and Scoped Memory** | External managed DB/Redis, `ADK` `app:`/`user:`/`temp:` scoping, WAL checkpointing, cloud `DLQ`s | Atomic `fsync` + rename `state.json`, per-app `data/` preserved (`data-archive/` on uninstall), replicated `Autobase` peer state | Cloud DB / regional control-plane unavailability |
+| **3. Fault Tolerance, Circuit Breakers and Idempotency** | Cognitive + `TPM`/`RPM` Quota CBs, hard step/wall-clock caps, cache-aware inference gateway, `idempotency_key` + Saga undo | `1 s → 60 s` supervisor restart backoff cap, bounded `agent-hub loop` (`--every`/`--minutes`), `64 KB/s` `3-strike` inbound peer CB, adaptive `PoW <= 16b`, `seenPersistence` replay dedup | Peer floods, replay loops, and transient crashes |
+| **4. Validation, Supply-Chain Verification and Auditability** | `N`-run statistical evals (`N=20`), mocked-tool shadow deploys, Cloud Trace full-context logs, semantic `SLIs`/`SLOs` | Offline `Ed25519` registry signature (`index.json.sig`) + `40-char` SHA / `SHA-512` check, pre-run **[OSV](https://ossf.github.io/osv-schema/)** + reachability scan, local `JSONL` Activity Log (`10 MB` rotate), auto-rollback on failed health check | SaaS telemetry / registry outage or tampered release |
+| **5. Rigid Deterministic and HITL Boundaries** | Deterministic `FSM` workflows, Pydantic + pre-/post-condition checks, Truth Sync, point-of-no-return HITL | Staged `plan → scan → review → confirm` gate, OS keychain secrets hidden from LLM, fail-closed `moneyApproval: "ask"` (blocked on unattended loops), `verifySignature: true` on P2P channels | Unsigned peer spoofing, supply-chain hijack, or unattended spend |
+
+### 2. Inside the Local-First Deterministic Boundary (`Trac AgentHub` + `Intercom`)
+
+- **Per-User `0600` Socket MCP Daemon and Crash-Isolated Supervision ([`Trac-Systems/agent-hub`](https://github.com/Trac-Systems/agent-hub), `MIT`)**:
+    - Connects coding or ops agents (`Claude Code`, `Codex`, `Claude Desktop`, or local `vLLM`/`Ollama` clients) through a thin `stdio` **[MCP](https://modelcontextprotocol.io/specification/2025-11-25)** connector (`agent-hub mcp`) to a single per-user daemon over a `0600` Unix socket (`~/.agent-hub/hub.sock` inside a `0700` folder; named pipe on Windows).
+    - Runs Node `>= 22.13` with zero native dependencies and a single pinned `@modelcontextprotocol/sdk` dependency.
+    - Supervises Node apps, prebuilt Rust/Go binaries, Python venvs, and digest-pinned `127.0.0.1`-only containers — `agent-hub stop` or upgrading the daemon leaves running apps intact and re-attaches on restart.
+- **4-Stage Fail-Closed Install and Supply-Chain Gate (`InstallService`)**:
+    - Verifies offline-signed **`Ed25519`** app list manifests from **[`Trac-Systems/agent-hub-apps`](https://github.com/Trac-Systems/agent-hub-apps)** (`index.json.sig`; invalid signatures are silently rejected) and checks `40-character` Git commit SHAs + `SHA-512` archive digests with **`--ignore-scripts`**.
+    - Runs entry-point reachability + **[OSV](https://ossf.github.io/osv-schema/)** vulnerability scanning, requires an agent review referencing every warning rule ID, requires explicit owner confirmation (`acceptWarnings` for community warnings), and triggers **automatic rollback** if health checks fail.
+- **Owner-Held Keychain Secrets, Bounded Loops and Fail-Closed `moneyTools`**:
+    - Injects secrets strictly into child app process environments via OS keychains (`macOS security`, `Linux secret-tool`, `Windows DPAPI`) — the LLM never reads raw key material or backup passphrases.
+    - `moneyApproval: "ask"` uses MCP elicitation to require live owner sign-off and **fails closed** during unattended `agent-hub loop` runs (`--every` / `--minutes`, capped at `>= 10 min` shorter than the interval, retaining last `50` run records).
+- **Peer-to-Peer Signed Result Transport ([`Trac-Systems/intercom`](https://github.com/Trac-Systems/intercom), `MIT`)**:
+    - Built on Holepunch (**[`Hyperswarm`](https://github.com/holepunchto/hyperswarm)**, `HyperDHT`, `Protomux`, `Autobase`) with an authenticated local `SC-Bridge` WebSocket control surface — **zero central broker**.
+    - Separates three planes: **Subnet** (deterministic replicated state), **Sidechannel** (`ManagedSidechannel` with `verifySignature: true`, `maxReceiveBytes <= 1 MiB`, `64 KB/s` `3-strike` inbound rate limiter, adaptive `PoW <= 16` bits, `seenPersistence` replay dedup, and optional encrypted blind relay), and optional **MSB** value settlement.
+
+### 3. Reference Configuration: Hardened Local-First AgentHub and Signed Intercom Policy
+
+```bash
+# Hardened local-first AgentHub startup (disable daily anonymous counter ping)
+export AGENT_HUB_COUNTER=off
+
+# Verify release archive SHA-256 and inspect source BEFORE running any code
+npm ci --ignore-scripts
+npm link --ignore-scripts
+agent-hub start && agent-hub doctor
+
+# Opt-in time-bounded unattended loop (moneyTools remain fail-closed)
+agent-hub loop example-app --agent claude --every 4h --minutes 45
+```
+
+```javascript
+// Placeholder-only Intercom ManagedSidechannel enforcing signed, bounded peer results
+import { ManagedSidechannel } from './features/sidechannel/managed.js';
+
+const sc = new ManagedSidechannel(peer, {
+  channels: ['verified-results'],
+  channelOptions: {
+    'verified-results': {
+      verifySignature: true,       // drop unsigned or spoofed envelopes
+      maxReceiveBytes: 32_768,     // strict pre-parse body cap (<= 1 MiB ceiling)
+      powDifficulty: 8,
+      powBitsPerKiB: 1,
+      welcomeRequired: true,       // owner-signed admission policy
+    },
+  },
+  seenPersistence: { directory: './stores/peer/seen', hours: 3, maxFileBytes: 65_536 },
+  onMessage(channel, content) {
+    if (content.verified) console.log(channel, content.from, content.message);
+  },
+});
+await sc.start();
+```
+
+### 4. Don't Trust, Verify — Objective Trade-Offs, Hybrid Kubernetes Pattern and Security Pitfalls
+
+1. **Hidden Cloud Inference Dependency**: Running tool verification and audit trails locally still stalls during a cloud outage if the reasoning model is a remote SaaS API. *Fix*: For true offline or air-gapped survivability, pair local-first deterministic boundaries with self-hosted open-weight inference (`vLLM` on sovereign Kubernetes or local `Ollama` / `llama.cpp`).
+2. **Telemetry and Install-Prompt Hygiene (`AGENT_HUB_COUNTER=off`)**: By default, `agent-hub` sends a daily random install ID + version to an external counter endpoint — **set `AGENT_HUB_COUNTER=off`** in enterprise and regulated environments. Never paste third-party README "one-prompt installers" containing social star/fork/posting instructions verbatim into an autonomous shell agent; download, checksum-verify, and inspect the release archive deterministically first.
+3. **Endpoint SPOF and Key Custody vs. Cloud IAM**: Moving verification and `Ed25519` keys to the owner eliminates single-cloud control-plane lock-in, but shifts encrypted key backups (`Keys` page passphrase exports), host patching, and SOC visibility onto the operator. *Best-of-Both Hybrid Pattern*: Deploy **fail-closed local/cluster-resident MCP guardrails and audit logs** (forwarded to your SIEM via OpenTelemetry Filelog) alongside **multi-region model gateways** so neither a single cloud outage nor an individual laptop failure breaks production.
+
+*Official and Open-Source References (HTTP-200 Verified):* [`Trac-Systems/agent-hub` (`MIT`)](https://github.com/Trac-Systems/agent-hub) · [`Trac-Systems/intercom` (`MIT`)](https://github.com/Trac-Systems/intercom) · [`Trac-Systems/agent-hub-apps` (Signed Registry)](https://github.com/Trac-Systems/agent-hub-apps) · [Google Cloud WAF — Agentic AI Reliability](https://docs.cloud.google.com/architecture/framework/perspectives/agentic-ai/reliability) · [Model Context Protocol (MCP) Spec](https://modelcontextprotocol.io/specification/2025-11-25) · [OSV Schema Definitions](https://ossf.github.io/osv-schema/) · [Holepunch `Hyperswarm`](https://github.com/holepunchto/hyperswarm).
+
+*Cross-Linked Hubs:* [Google Cloud WAF: Agentic AI Reliability (Blueprint #110)](GoogleCloudPlatform.md#architectural-blueprint-google-cloud-well-architected-framework-for-agentic-ai-reliability-deconstructing-monolithic-agents-resilient-state-fault-tolerance-non-deterministic-evals-and-deterministic-boundaries) · [Microsoft Foundry Hosted Agents on BYO AKS (Dual-Layer AGT + Egress)](#architectural-blueprint-microsoft-foundry-hosted-agents-on-bring-your-own-aks-kata-microvms-private-mcp-tools-egress-proxy-and-dual-layer-governance) · [AI Agent Harness Architecture (`Model + Harness`)](#architectural-blueprint-ai-agent-harness-architecture-model-plus-harness-on-microsoft-agent-framework-foundry-and-aks) · [European Sovereign AI Governance](eu-sovereign-cloud.md).
 
 ## Essential Picks
 
@@ -1503,6 +1588,14 @@ Live Grounding: Evaluation metrics on the OfficeQA Pro benchmark indicate that t
 ### Time Series Forecasting
 
   - **(2026)** [**Ensemble forecasting with IBM Granite time-series models**](https://huggingface.co/blog/ibm-research/granite-timeseries-ensemble-r1) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--primary'>[APACHE-FLINK]</span> <span class='md-tag v2-tag-hidden' hidden>[FOUNDATION-MODELS]</span> <span class='md-tag v2-tag-hidden' hidden>[STREAMING]</span> <span class='md-tag v2-tag-hidden' hidden>[TIME-SERIES]</span> — IBM Research explores ensemble forecasting techniques using the Granite Time Series foundation models, specifically highlighting the commercial-friendly PatchTST-FM-r2 release. The architecture allows streaming ingestion of real-time telemetry (via Apache Flink on Confluent Cloud) to generate multi-quantile predictions and anomaly detection without requiring task-specific fine-tuning. This stream-native integration shifts advanced forecasting capabilities left, empowering enterprise data scientists to run zero-shot inference over complex continuous data streams.
+## Local-first And P2P Agent Runtimes
+
+### Control-plane-independent Execution
+
+#### MCP Daemons And Signed Swarms
+
+  - **(2026)** [**Trac AgentHub (Trac-Systems/agent-hub)**](https://github.com/Trac-Systems/agent-hub) <span class='md-tag md-tag--info'>⭐ 65</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-12-19'>🟢 2026-12</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[MCP]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag v2-tag-hidden' hidden>[AI]</span> <span class='md-tag v2-tag-hidden' hidden>[SECURITY]</span> <span class='md-tag v2-tag-hidden' hidden>[SRE]</span> — Curator Insight: Local-first MCP daemon and fail-closed agent app supervisor enabling supply-chain verification, secret isolation, owner approval gates, and audit logging without depending on a single cloud control plane. Live Grounding: Runs on Node >=22.13 with a single pinned @modelcontextprotocol/sdk dependency behind a 0600 Unix socket, enforcing Ed25519-signed manifests (Trac-Systems/agent-hub-apps), 40-char commit SHA staging with --ignore-scripts, OSV and entry-point reachability scanning, OS keychain injection, fail-closed moneyTools on unattended agent loops, crash-isolated multi-runtime supervision (Node, binaries, Python, digest-pinned 127.0.0.1 containers), and local JSONL activity logs (set AGENT_HUB_COUNTER=off in enterprise environments).
+  - **(2026)** [**Trac Intercom (Trac-Systems/intercom)**](https://github.com/Trac-Systems/intercom) <span class='md-tag md-tag--info'>⭐ 25</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-12-19'>🟢 2026-12</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[MCP]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag v2-tag-hidden' hidden>[AI]</span> <span class='md-tag v2-tag-hidden' hidden>[SECURITY]</span> <span class='md-tag v2-tag-hidden' hidden>[SRE]</span> — Curator Insight: Peer-to-peer agentic communication and swarm transport complementing local-first MCP runtimes by moving only cryptographically signed, verified results between peers without relying on a central message broker. Live Grounding: Built on the Holepunch stack (Hyperswarm, HyperDHT, Protomux, Autobase) with an authenticated local SC-Bridge WebSocket, exposing Subnet replication, ManagedSidechannel policies (verifySignature, maxReceiveBytes <= 1 MiB, 64 KB/s 3-strike inbound circuit breakers, adaptive PoW up to 16 bits, seenPersistence replay deduplication, optional encrypted blind relay), and optional MSB value settlement.
 ## Multi-agent Systems
 
 ### Ad-tech

@@ -1,0 +1,297 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">Cloud-Managed vs. Local-First and Peer-to-Peer Agentic Reliability — Control-Plane Independence, Owner-Held Fail-Closed Boundaries and Signed Peer Transport</title>
+  <desc id="desc">Four-band dark-slate vector blueprint complementing Google Cloud WAF Agentic AI Reliability (#110): Band 1 Header, Band 2 side-by-side comparison between Model A (single cloud-managed control plane) and Model B (local-first owner-held fail-closed boundary via Trac AgentHub 0600 MCP daemon and Trac Intercom Hyperswarm P2P signed envelopes), Band 3 translating all 5 WAF reliability principles from cloud to local-first/P2P, and Band 4 workload fit plus Verify-the-Verifier production hygiene.</desc>
+
+  <defs>
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+      .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+    </style>
+
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#090E1A"/>
+      <stop offset="100%" stop-color="#0B1324"/>
+    </linearGradient>
+
+    <linearGradient id="header-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F1C36"/>
+      <stop offset="100%" stop-color="#0C1728"/>
+    </linearGradient>
+
+    <linearGradient id="local-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A1E24"/>
+      <stop offset="100%" stop-color="#0B1726"/>
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.32"/>
+    </pattern>
+
+    <marker id="arrow-emerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#34D399"/>
+    </marker>
+    <marker id="arrow-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#38BDF8"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#bg-grad)"/>
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#grid)"/>
+
+  <!-- ==================== BAND 1: HEADER (y=22..92) ==================== -->
+  <rect x="36" y="22" width="1528" height="70" rx="12" fill="url(#header-grad)" stroke="#1E3A5F" stroke-width="1.5"/>
+  <rect x="52" y="33" width="356" height="20" rx="10" fill="#064E3B" stroke="#34D399" stroke-width="1"/>
+  <text x="230" y="47" class="font-sans" font-size="10" font-weight="700" fill="#6EE7B7" text-anchor="middle" letter-spacing="0.7">COMPLEMENTARY AGENTIC RELIABILITY · DON'T TRUST, VERIFY</text>
+  <text x="52" y="79" class="font-sans" font-size="19.5" font-weight="800" fill="#F8FAFC">Cloud-Managed vs. Local-First &amp; P2P Agentic Reliability: Moving Deterministic Boundaries Closer to the Agent</text>
+  <rect x="1186" y="38" width="362" height="38" rx="9" fill="#081224" stroke="#334155" stroke-width="1.2"/>
+  <text x="1367" y="61" class="font-mono" font-size="10.4" font-weight="700" fill="#34D399" text-anchor="middle">CONTROL-PLANE INDEPENDENCE · AGENTHUB · INTERCOM</text>
+
+  <!-- ==================== BAND 2: ARCHITECTURAL CONTRAST (y=106..474) ==================== -->
+  <!-- LEFT: Model A Cloud-Managed Control Plane (x=36..616) -->
+  <rect x="36" y="106" width="580" height="368" rx="13" fill="#0E1729" stroke="#60A5FA" stroke-width="1.5"/>
+  <rect x="54" y="119" width="248" height="21" rx="10" fill="#172554" stroke="#60A5FA" stroke-width="1"/>
+  <text x="178" y="133" class="font-sans" font-size="9.8" font-weight="800" fill="#BFDBFE" text-anchor="middle" letter-spacing="0.4">MODEL A · SINGLE CLOUD CONTROL PLANE</text>
+  <text x="54" y="161" class="font-sans" font-size="15.5" font-weight="800" fill="#F8FAFC">Cloud-Managed Platform (GCP WAF / Foundry / Bedrock)</text>
+  <text x="54" y="179" class="font-sans" font-size="10.8" fill="#94A3B8">Every guardrail routes through one hyperscaler control plane</text>
+
+  <!-- Agent Runtime Box -->
+  <rect x="54" y="192" width="544" height="40" rx="8" fill="#0F2342" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="326" y="216" class="font-sans" font-size="11.6" font-weight="700" fill="#7DD3FC" text-anchor="middle">Agent Runtime (ADK / Foundry Hosted / AgentCore) → Cloud APIs</text>
+
+  <line x1="326" y1="232" x2="326" y2="246" stroke="#38BDF8" stroke-width="1.8" marker-end="url(#arrow-cyan)"/>
+
+  <!-- Centralized Controls Grid inside Model A -->
+  <rect x="54" y="248" width="544" height="104" rx="9" fill="#0B1324" stroke="#3B82F6" stroke-width="1.3" stroke-dasharray="5,3"/>
+  <text x="70" y="268" class="font-sans" font-size="10" font-weight="800" fill="#93C5FD" letter-spacing="0.4">SHARED PROVIDER CONTROL-PLANE DEPENDENCY</text>
+
+  <rect x="70" y="278" width="166" height="30" rx="6" fill="#172554" stroke="#60A5FA" stroke-width="0.9"/>
+  <text x="153" y="297" class="font-sans" font-size="10.2" fill="#E0E7FF" text-anchor="middle">Cognitive &amp; Quota CBs</text>
+
+  <rect x="244" y="278" width="166" height="30" rx="6" fill="#172554" stroke="#60A5FA" stroke-width="0.9"/>
+  <text x="327" y="297" class="font-sans" font-size="10.2" fill="#E0E7FF" text-anchor="middle">HITL Approval Queues</text>
+
+  <rect x="418" y="278" width="164" height="30" rx="6" fill="#172554" stroke="#60A5FA" stroke-width="0.9"/>
+  <text x="500" y="297" class="font-sans" font-size="10.2" fill="#E0E7FF" text-anchor="middle">Idempotency Store</text>
+
+  <rect x="70" y="314" width="250" height="28" rx="6" fill="#172554" stroke="#60A5FA" stroke-width="0.9"/>
+  <text x="195" y="332" class="font-sans" font-size="10.2" fill="#E0E7FF" text-anchor="middle">Inline Safety Proxies &amp; Gateways</text>
+
+  <rect x="330" y="314" width="252" height="28" rx="6" fill="#172554" stroke="#60A5FA" stroke-width="0.9"/>
+  <text x="456" y="332" class="font-sans" font-size="10.2" fill="#E0E7FF" text-anchor="middle">Cloud Trace &amp; Central Audit Logs</text>
+
+  <!-- Strengths Pill -->
+  <rect x="54" y="362" width="544" height="34" rx="7" fill="#0B2228" stroke="#2DD4BF" stroke-width="1"/>
+  <text x="326" y="383" class="font-sans" font-size="10.6" font-weight="700" fill="#5EEAD4" text-anchor="middle">✓  Turnkey Multi-Region Scale · Enterprise IAM · Central SOC / SIEM</text>
+
+  <!-- Amber Limit Box -->
+  <rect x="54" y="406" width="544" height="54" rx="8" fill="#21180F" stroke="#F59E0B" stroke-width="1.3"/>
+  <text x="70" y="425" class="font-sans" font-size="10.2" font-weight="800" fill="#FDE68A">⚠  PRACTICAL LIMIT (SINGLE-PLANE COUPLING)</text>
+  <text x="70" y="443" class="font-sans" font-size="10.4" fill="#FED7AA">Circuit breakers, approvals, idempotency &amp; observability all depend on</text>
+  <text x="70" y="455" class="font-sans" font-size="9.8" fill="#FCD34D">that one cloud control plane staying healthy, reachable &amp; uncompromised.</text>
+
+  <!-- CENTER BRIDGE ARROW (x=624..692) -->
+  <line x1="624" y1="290" x2="690" y2="290" stroke="#34D399" stroke-width="3" marker-end="url(#arrow-emerald)"/>
+  <rect x="622" y="246" width="72" height="34" rx="7" fill="#064E3B" stroke="#34D399" stroke-width="1.2"/>
+  <text x="658" y="261" class="font-sans" font-size="8.7" font-weight="800" fill="#A7F3D0" text-anchor="middle">SHIFT</text>
+  <text x="658" y="273" class="font-sans" font-size="8.7" font-weight="800" fill="#FFFFFF" text-anchor="middle">BOUNDARY</text>
+  <text x="658" y="311" class="font-sans" font-size="9" font-weight="700" fill="#6EE7B7" text-anchor="middle">TO OWNER</text>
+
+  <!-- RIGHT: Model B Local-First & P2P (x=700..1564) -->
+  <rect x="700" y="106" width="864" height="368" rx="13" fill="url(#local-grad)" stroke="#34D399" stroke-width="1.8"/>
+  <rect x="718" y="119" width="286" height="21" rx="10" fill="#064E3B" stroke="#34D399" stroke-width="1"/>
+  <text x="861" y="133" class="font-sans" font-size="9.8" font-weight="800" fill="#6EE7B7" text-anchor="middle" letter-spacing="0.4">MODEL B · LOCAL-FIRST &amp; P2P BOUNDARY</text>
+  <rect x="1318" y="118" width="228" height="23" rx="7" fill="#081224" stroke="#334155" stroke-width="1"/>
+  <text x="1432" y="133" class="font-mono" font-size="9.8" fill="#5EEAD4" text-anchor="middle">~/.agent-hub (0700) · hub.sock (0600)</text>
+  <text x="718" y="161" class="font-sans" font-size="15.5" font-weight="800" fill="#F8FAFC">Owner-Held Fail-Closed Daemon (Trac AgentHub) + Signed P2P (Intercom)</text>
+  <text x="718" y="179" class="font-sans" font-size="10.8" fill="#A7F3D0">Deterministic verification &amp; audit trail stay with the owner — Intercom moves only signed, verified results</text>
+
+  <!-- Top Row inside Model B: Agent -> Connector -> Daemon -->
+  <rect x="718" y="192" width="268" height="50" rx="8" fill="#0E202B" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="852" y="213" class="font-sans" font-size="11.4" font-weight="800" fill="#7DD3FC" text-anchor="middle">Coding / Ops Agent</text>
+  <text x="852" y="230" class="font-mono" font-size="9.6" fill="#CBD5E1" text-anchor="middle">Claude Code · Codex · Local vLLM</text>
+
+  <line x1="986" y1="217" x2="1018" y2="217" stroke="#34D399" stroke-width="1.8" marker-end="url(#arrow-emerald)"/>
+  <text x="1002" y="209" class="font-mono" font-size="8.2" fill="#94A3B8" text-anchor="middle">stdio</text>
+
+  <rect x="1022" y="192" width="232" height="50" rx="8" fill="#0E202B" stroke="#34D399" stroke-width="1.2"/>
+  <text x="1138" y="213" class="font-sans" font-size="11.4" font-weight="800" fill="#6EE7B7" text-anchor="middle">agent-hub mcp</text>
+  <text x="1138" y="230" class="font-mono" font-size="9.5" fill="#CBD5E1" text-anchor="middle">Thin connector · 0600 socket</text>
+
+  <line x1="1254" y1="217" x2="1286" y2="217" stroke="#34D399" stroke-width="1.8" marker-end="url(#arrow-emerald)"/>
+  <text x="1270" y="209" class="font-mono" font-size="8.2" fill="#94A3B8" text-anchor="middle">RPC</text>
+
+  <rect x="1290" y="192" width="256" height="50" rx="8" fill="#082F49" stroke="#38BDF8" stroke-width="1.3"/>
+  <text x="1418" y="213" class="font-sans" font-size="11.4" font-weight="800" fill="#7DD3FC" text-anchor="middle">agent-hub daemon</text>
+  <text x="1418" y="230" class="font-mono" font-size="9.4" fill="#CBD5E1" text-anchor="middle">Node &gt;=22.13 · 1 pinned MCP SDK</text>
+
+  <!-- 3 Local-First Subsystem Cards inside Model B (y=254..368) -->
+  <rect x="718" y="254" width="268" height="114" rx="9" fill="#0E1B2A" stroke="#34D399" stroke-width="1.2"/>
+  <text x="732" y="274" class="font-sans" font-size="11" font-weight="800" fill="#6EE7B7">Staged Fail-Closed Supply Chain</text>
+  <text x="732" y="293" class="font-mono" font-size="9.3" fill="#CBD5E1">• Ed25519 index.json.sig check</text>
+  <text x="732" y="309" class="font-mono" font-size="9.3" fill="#CBD5E1">• 40-char SHA + --ignore-scripts</text>
+  <text x="732" y="325" class="font-mono" font-size="9.3" fill="#CBD5E1">• OSV + reachability scan + review</text>
+  <text x="732" y="341" class="font-mono" font-size="9.3" fill="#CBD5E1">• Owner confirm → health check</text>
+  <text x="732" y="357" class="font-mono" font-size="9.2" fill="#FDE68A">• Auto-rollback · archive data/</text>
+
+  <rect x="998" y="254" width="268" height="114" rx="9" fill="#0E1B2A" stroke="#FBBF24" stroke-width="1.2"/>
+  <text x="1012" y="274" class="font-sans" font-size="11" font-weight="800" fill="#FDE68A">Owner Keychain &amp; Approval Gate</text>
+  <text x="1012" y="293" class="font-mono" font-size="9.3" fill="#CBD5E1">• macOS security / secret-tool /</text>
+  <text x="1012" y="309" class="font-mono" font-size="9.3" fill="#CBD5E1">  DPAPI (secrets hidden from LLM)</text>
+  <text x="1012" y="325" class="font-mono" font-size="9.3" fill="#CBD5E1">• moneyApproval: "ask" (elicit)</text>
+  <text x="1012" y="341" class="font-mono" font-size="9.3" fill="#FCA5A5">• Unattended loop: FAIL-CLOSED</text>
+  <text x="1012" y="357" class="font-mono" font-size="9.2" fill="#6EE7B7">• Bounded --every / --minutes</text>
+
+  <rect x="1278" y="254" width="268" height="114" rx="9" fill="#0E1B2A" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="1292" y="274" class="font-sans" font-size="11" font-weight="800" fill="#7DD3FC">Process Bulkheads &amp; Local Audit</text>
+  <text x="1292" y="293" class="font-mono" font-size="9.3" fill="#CBD5E1">• Node · Rust/Go · Python venvs</text>
+  <text x="1292" y="309" class="font-mono" font-size="9.3" fill="#CBD5E1">• Digest-pinned 127.0.0.1 ctr</text>
+  <text x="1292" y="325" class="font-mono" font-size="9.3" fill="#CBD5E1">• Apps survive hub updates/stop</text>
+  <text x="1292" y="341" class="font-mono" font-size="9.3" fill="#CBD5E1">• Atomic fsync state.json</text>
+  <text x="1292" y="357" class="font-mono" font-size="9.2" fill="#6EE7B7">• Local JSONL Activity Log</text>
+
+  <!-- Intercom P2P Signed Transport Bar (y=380..458) -->
+  <rect x="718" y="380" width="828" height="78" rx="9" fill="#111C33" stroke="#A78BFA" stroke-width="1.4"/>
+  <rect x="734" y="393" width="256" height="20" rx="9" fill="#2E1065" stroke="#A78BFA" stroke-width="1"/>
+  <text x="862" y="407" class="font-sans" font-size="9.5" font-weight="800" fill="#DDD6FE" text-anchor="middle">TRAC INTERCOM · P2P SIGNED TRANSPORT</text>
+  <text x="1006" y="408" class="font-mono" font-size="10" font-weight="700" fill="#C4B5FD">Hyperswarm · HyperDHT · Protomux · SC-Bridge WS (no central broker)</text>
+  <text x="734" y="428" class="font-mono" font-size="9.8" fill="#E2E8F0">ManagedSidechannel: verifySignature: true · maxReceiveBytes &lt;= 1 MiB · 64 KB/s 3-strike inbound CB · PoW &lt;= 16b</text>
+  <text x="734" y="445" class="font-mono" font-size="9.6" fill="#94A3B8">seenPersistence replay dedup · Autobase replicated state · optional encrypted blind relay · Peers exchange signed results only</text>
+
+  <!-- ==================== BAND 3: TRANSLATING 5 WAF PRINCIPLES (y=492..838) ==================== -->
+  <rect x="36" y="492" width="1528" height="346" rx="13" fill="#0B1324" stroke="#334155" stroke-width="1.4"/>
+  <rect x="54" y="506" width="10" height="20" rx="3" fill="#34D399"/>
+  <text x="74" y="521" class="font-sans" font-size="14" font-weight="800" fill="#F8FAFC" letter-spacing="0.2">TRANSLATING ALL 5 WELL-ARCHITECTED AGENTIC RELIABILITY PRINCIPLES: CLOUD CONTROL PLANE → LOCAL-FIRST / P2P</text>
+
+  <!-- 5 Equal Columns: w=292, gap=13 (54 + 5*292 + 4*13 = 54+1460+52=1566 -> use w=288, gap=13: 54+1440+52=1546) -->
+  <!-- P1 -->
+  <rect x="54" y="538" width="288" height="284" rx="10" fill="#0F1B30" stroke="#38BDF8" stroke-width="1.2"/>
+  <rect x="54" y="538" width="288" height="34" rx="10" fill="#0C2A4A"/>
+  <rect x="54" y="562" width="288" height="10" fill="#0C2A4A"/>
+  <text x="68" y="560" class="font-sans" font-size="12" font-weight="800" fill="#7DD3FC">P1 · Split Monoliths &amp; Bulkheads</text>
+  <text x="68" y="591" class="font-sans" font-size="9.5" font-weight="800" fill="#93C5FD">CLOUD WAF (BLUEPRINT #110)</text>
+  <text x="68" y="608" class="font-sans" font-size="10.2" fill="#CBD5E1">• DDD specialist cloud services</text>
+  <text x="68" y="624" class="font-sans" font-size="10.2" fill="#CBD5E1">• Pub/Sub ambient agents</text>
+  <text x="68" y="640" class="font-sans" font-size="10.2" fill="#CBD5E1">• Dedicated VPC/SNAT pools</text>
+  <text x="68" y="656" class="font-sans" font-size="10.2" fill="#CBD5E1">• A2A + MCP contracts</text>
+  <line x1="68" y1="674" x2="328" y2="674" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="68" y="695" class="font-sans" font-size="9.5" font-weight="800" fill="#6EE7B7">LOCAL-FIRST / P2P (AGENTHUB)</text>
+  <text x="68" y="712" class="font-sans" font-size="10.2" fill="#E2E8F0">• 1 isolated app process per tool</text>
+  <text x="68" y="728" class="font-sans" font-size="10.2" fill="#E2E8F0">• Digest-pinned 127.0.0.1 ctr</text>
+  <text x="68" y="744" class="font-sans" font-size="10.2" fill="#E2E8F0">• Apps survive hub restart/update</text>
+  <text x="68" y="760" class="font-sans" font-size="10.2" fill="#E2E8F0">• Intercom P2P peers (no hub SPOF)</text>
+  <rect x="68" y="782" width="260" height="26" rx="6" fill="#064E3B"/>
+  <text x="198" y="799" class="font-sans" font-size="9.6" font-weight="700" fill="#A7F3D0" text-anchor="middle">Survives: Central broker outage</text>
+
+  <!-- P2 -->
+  <rect x="355" y="538" width="288" height="284" rx="10" fill="#0F1B30" stroke="#2DD4BF" stroke-width="1.2"/>
+  <rect x="355" y="538" width="288" height="34" rx="10" fill="#0E2E35"/>
+  <rect x="355" y="562" width="288" height="10" fill="#0E2E35"/>
+  <text x="369" y="560" class="font-sans" font-size="12" font-weight="800" fill="#5EEAD4">P2 · Resilient State &amp; Memory</text>
+  <text x="369" y="591" class="font-sans" font-size="9.5" font-weight="800" fill="#93C5FD">CLOUD WAF (BLUEPRINT #110)</text>
+  <text x="369" y="608" class="font-sans" font-size="10.2" fill="#CBD5E1">• External managed DB / Redis</text>
+  <text x="369" y="624" class="font-sans" font-size="10.2" fill="#CBD5E1">• ADK app: / user: / temp: scope</text>
+  <text x="369" y="640" class="font-sans" font-size="10.2" fill="#CBD5E1">• WAL checkpoint + rehydration</text>
+  <text x="369" y="656" class="font-sans" font-size="10.2" fill="#CBD5E1">• Cloud Pub/Sub FSM DLQ</text>
+  <line x1="369" y1="674" x2="629" y2="674" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="369" y="695" class="font-sans" font-size="9.5" font-weight="800" fill="#6EE7B7">LOCAL-FIRST / P2P (AGENTHUB)</text>
+  <text x="369" y="712" class="font-sans" font-size="10.2" fill="#E2E8F0">• Atomic fsync + rename state.json</text>
+  <text x="369" y="728" class="font-sans" font-size="10.2" fill="#E2E8F0">• Per-app data/ never deleted</text>
+  <text x="369" y="744" class="font-sans" font-size="10.2" fill="#E2E8F0">• data-archive/ on uninstall</text>
+  <text x="369" y="760" class="font-sans" font-size="10.2" fill="#E2E8F0">• Autobase replicated peer state</text>
+  <rect x="369" y="782" width="260" height="26" rx="6" fill="#064E3B"/>
+  <text x="499" y="799" class="font-sans" font-size="9.6" font-weight="700" fill="#A7F3D0" text-anchor="middle">Survives: Cloud DB / region loss</text>
+
+  <!-- P3 -->
+  <rect x="656" y="538" width="288" height="284" rx="10" fill="#0F1B30" stroke="#FBBF24" stroke-width="1.2"/>
+  <rect x="656" y="538" width="288" height="34" rx="10" fill="#3B230B"/>
+  <rect x="656" y="562" width="288" height="10" fill="#3B230B"/>
+  <text x="670" y="560" class="font-sans" font-size="12" font-weight="800" fill="#FDE68A">P3 · Fault Tolerance &amp; CBs</text>
+  <text x="670" y="591" class="font-sans" font-size="9.5" font-weight="800" fill="#93C5FD">CLOUD WAF (BLUEPRINT #110)</text>
+  <text x="670" y="608" class="font-sans" font-size="10.2" fill="#CBD5E1">• Cognitive + TPM/RPM Quota CB</text>
+  <text x="670" y="624" class="font-sans" font-size="10.2" fill="#CBD5E1">• Hard step / wall-clock caps</text>
+  <text x="670" y="640" class="font-sans" font-size="10.2" fill="#CBD5E1">• Cache-aware inference gateway</text>
+  <text x="670" y="656" class="font-sans" font-size="10.2" fill="#CBD5E1">• Idempotency key + Saga undo</text>
+  <line x1="670" y1="674" x2="930" y2="674" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="670" y="695" class="font-sans" font-size="9.5" font-weight="800" fill="#6EE7B7">LOCAL-FIRST / P2P (AGENTHUB)</text>
+  <text x="670" y="712" class="font-sans" font-size="10.2" fill="#E2E8F0">• 1 s → 60 s restart backoff cap</text>
+  <text x="670" y="728" class="font-sans" font-size="10.2" fill="#E2E8F0">• Bounded loop (--minutes limit)</text>
+  <text x="670" y="744" class="font-sans" font-size="10.2" fill="#E2E8F0">• 64 KB/s 3-strike inbound CB</text>
+  <text x="670" y="760" class="font-sans" font-size="10.2" fill="#E2E8F0">• seenPersistence dedup + PoW</text>
+  <rect x="670" y="782" width="260" height="26" rx="6" fill="#064E3B"/>
+  <text x="800" y="799" class="font-sans" font-size="9.6" font-weight="700" fill="#A7F3D0" text-anchor="middle">Survives: Flood, replay &amp; crash</text>
+
+  <!-- P4 -->
+  <rect x="957" y="538" width="288" height="284" rx="10" fill="#0F1B30" stroke="#A78BFA" stroke-width="1.2"/>
+  <rect x="957" y="538" width="288" height="34" rx="10" fill="#231B42"/>
+  <rect x="957" y="562" width="288" height="10" fill="#231B42"/>
+  <text x="971" y="560" class="font-sans" font-size="12" font-weight="800" fill="#C4B5FD">P4 · Verification &amp; Audit</text>
+  <text x="971" y="591" class="font-sans" font-size="9.5" font-weight="800" fill="#93C5FD">CLOUD WAF (BLUEPRINT #110)</text>
+  <text x="971" y="608" class="font-sans" font-size="10.2" fill="#CBD5E1">• N-run statistical evals (N=20)</text>
+  <text x="971" y="624" class="font-sans" font-size="10.2" fill="#CBD5E1">• Shadow deploys (mock writes)</text>
+  <text x="971" y="640" class="font-sans" font-size="10.2" fill="#CBD5E1">• Cloud Trace + full prompt logs</text>
+  <text x="971" y="656" class="font-sans" font-size="10.2" fill="#CBD5E1">• Semantic SLIs/SLOs + rollback</text>
+  <line x1="971" y1="674" x2="1231" y2="674" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="971" y="695" class="font-sans" font-size="9.5" font-weight="800" fill="#6EE7B7">LOCAL-FIRST / P2P (AGENTHUB)</text>
+  <text x="971" y="712" class="font-sans" font-size="10.2" fill="#E2E8F0">• Offline Ed25519 + SHA-512 check</text>
+  <text x="971" y="728" class="font-sans" font-size="10.2" fill="#E2E8F0">• OSV + reachability scan pre-run</text>
+  <text x="971" y="744" class="font-sans" font-size="10.2" fill="#E2E8F0">• Local JSONL log + 10 MB rotate</text>
+  <text x="971" y="760" class="font-sans" font-size="10.2" fill="#E2E8F0">• Auto-rollback on failed health</text>
+  <rect x="971" y="782" width="260" height="26" rx="6" fill="#064E3B"/>
+  <text x="1101" y="799" class="font-sans" font-size="9.6" font-weight="700" fill="#A7F3D0" text-anchor="middle">Survives: Telemetry / SaaS outage</text>
+
+  <!-- P5 -->
+  <rect x="1258" y="538" width="288" height="284" rx="10" fill="#0F1B30" stroke="#34D399" stroke-width="1.2"/>
+  <rect x="1258" y="538" width="288" height="34" rx="10" fill="#064E3B"/>
+  <rect x="1258" y="562" width="288" height="10" fill="#064E3B"/>
+  <text x="1272" y="560" class="font-sans" font-size="12" font-weight="800" fill="#6EE7B7">P5 · Deterministic Boundaries</text>
+  <text x="1272" y="591" class="font-sans" font-size="9.5" font-weight="800" fill="#93C5FD">CLOUD WAF (BLUEPRINT #110)</text>
+  <text x="1272" y="608" class="font-sans" font-size="10.2" fill="#CBD5E1">• Deterministic FSM / workflows</text>
+  <text x="1272" y="624" class="font-sans" font-size="10.2" fill="#CBD5E1">• Pre/post-condition tool checks</text>
+  <text x="1272" y="640" class="font-sans" font-size="10.2" fill="#CBD5E1">• Truth Sync (SoR + risk score)</text>
+  <text x="1272" y="656" class="font-sans" font-size="10.2" fill="#CBD5E1">• Point-of-no-return HITL</text>
+  <line x1="1272" y1="674" x2="1532" y2="674" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="1272" y="695" class="font-sans" font-size="9.5" font-weight="800" fill="#6EE7B7">LOCAL-FIRST / P2P (AGENTHUB)</text>
+  <text x="1272" y="712" class="font-sans" font-size="10.2" fill="#E2E8F0">• Stage → Scan → Review → Confirm</text>
+  <text x="1272" y="728" class="font-sans" font-size="10.2" fill="#E2E8F0">• Owner keychain (LLM blind)</text>
+  <text x="1272" y="744" class="font-sans" font-size="10.2" fill="#E2E8F0">• moneyApproval fail-closed</text>
+  <text x="1272" y="760" class="font-sans" font-size="10.2" fill="#E2E8F0">• verifySignature: true on P2P</text>
+  <rect x="1272" y="782" width="260" height="26" rx="6" fill="#064E3B"/>
+  <text x="1402" y="799" class="font-sans" font-size="9.6" font-weight="700" fill="#A7F3D0" text-anchor="middle">Survives: Unsigned peer / hijack</text>
+
+  <!-- ==================== BAND 4: WORKLOAD FIT & VERIFY-THE-VERIFIER (y=856..1072) ==================== -->
+  <rect x="36" y="856" width="1528" height="216" rx="13" fill="#0C1425" stroke="#334155" stroke-width="1.4"/>
+  <rect x="54" y="870" width="10" height="20" rx="3" fill="#FBBF24"/>
+  <text x="74" y="885" class="font-sans" font-size="13.5" font-weight="800" fill="#FDE68A" letter-spacing="0.3">DECISION GUIDE &amp; "DON'T TRUST, VERIFY" PRODUCTION HYGIENE</text>
+
+  <!-- Card 4A -->
+  <rect x="54" y="902" width="484" height="154" rx="10" fill="#0F1C33" stroke="#60A5FA" stroke-width="1.2"/>
+  <text x="70" y="925" class="font-sans" font-size="12.8" font-weight="800" fill="#93C5FD">When Cloud Control Planes Win</text>
+  <text x="70" y="947" class="font-sans" font-size="10.5" fill="#CBD5E1">• Multi-region enterprise SaaS serving thousands of concurrent users</text>
+  <text x="70" y="965" class="font-sans" font-size="10.5" fill="#CBD5E1">• Centralized IAM, SIEM/SOC compliance &amp; audited cloud billing</text>
+  <text x="70" y="983" class="font-sans" font-size="10.5" fill="#CBD5E1">• Turnkey Model Garden, managed RAG, Cloud Trace &amp; Auto-scaling</text>
+  <text x="70" y="1008" class="font-mono" font-size="9.6" fill="#7DD3FC">Example: GCP Vertex AI / Foundry / Bedrock AgentCore</text>
+  <text x="70" y="1032" class="font-sans" font-size="10" font-weight="700" fill="#94A3B8">Trade-off: Coupled to single-provider control-plane availability</text>
+
+  <!-- Card 4B -->
+  <rect x="558" y="902" width="484" height="154" rx="10" fill="#0C2026" stroke="#34D399" stroke-width="1.2"/>
+  <text x="574" y="925" class="font-sans" font-size="12.8" font-weight="800" fill="#6EE7B7">When Local-First, P2P &amp; Hybrid K8s Win</text>
+  <text x="574" y="947" class="font-sans" font-size="10.5" fill="#CBD5E1">• Sovereign, air-gapped, edge or multi-party swarms (no central SaaS)</text>
+  <text x="574" y="965" class="font-sans" font-size="10.5" fill="#CBD5E1">• Owner-held signing keys, local audit trails &amp; offline staging gates</text>
+  <text x="574" y="983" class="font-sans" font-size="10.5" fill="#CBD5E1">• Hybrid best-of-both: cluster-local MCP guardrails + multi-region LLM</text>
+  <text x="574" y="1008" class="font-mono" font-size="9.6" fill="#5EEAD4">Example: Trac AgentHub + Intercom · K8s + vLLM / Ollama</text>
+  <text x="574" y="1032" class="font-sans" font-size="10" font-weight="700" fill="#94A3B8">Trade-off: Operator owns endpoint backups, revocation &amp; patching</text>
+
+  <!-- Card 4C -->
+  <rect x="1062" y="902" width="484" height="154" rx="10" fill="#1C1616" stroke="#F87171" stroke-width="1.2"/>
+  <text x="1078" y="925" class="font-sans" font-size="12.8" font-weight="800" fill="#FCA5A5">Verify the Verifier — Mandatory Guardrails</text>
+  <text x="1078" y="947" class="font-sans" font-size="10.5" fill="#FECACA">1. Set AGENT_HUB_COUNTER=off to disable daily counter pings</text>
+  <text x="1078" y="965" class="font-sans" font-size="10.5" fill="#FECACA">2. Strip social star/fork/post prompts from enterprise runbooks</text>
+  <text x="1078" y="983" class="font-sans" font-size="10.5" fill="#FECACA">3. Pair local vLLM/Ollama if cloud LLM outages are unacceptable</text>
+  <text x="1078" y="1001" class="font-sans" font-size="10.5" fill="#FECACA">4. Back up encrypted Keys &amp; ship JSONL logs via OTel Filelog</text>
+  <text x="1078" y="1032" class="font-mono" font-size="9.5" fill="#6EE7B7">Verify SHA-256 + Ed25519 + source before running any code</text>
+
+  <!-- Footer (y=1096) -->
+  <text x="800" y="1096" class="font-sans" font-size="11" fill="#64748B" text-anchor="middle">Nubenetes Visual Architecture Blueprint · nubenetes.com/ai-agents-mcp · Sources: Trac-Systems/agent-hub (MIT), Trac-Systems/intercom (MIT) &amp; Google Cloud WAF Reliability</text>
+</svg>

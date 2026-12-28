@@ -236,7 +236,7 @@ def execute_verified_refund(order_id: str, amount_eur: float, idempotency_key: s
 
 *Official References (HTTP-200 Verified Google Cloud Architecture Center Documentation):* [Well-Architected Framework: Agentic AI Perspective — Reliability](https://docs.cloud.google.com/architecture/framework/perspectives/agentic-ai/reliability) · [Agentic AI Perspective Overview](https://docs.cloud.google.com/architecture/framework/perspectives/agentic-ai) · [Agentic AI Perspective: Cost Optimization](https://docs.cloud.google.com/architecture/framework/perspectives/agentic-ai/cost-optimization) · [WAF Reliability Pillar](https://docs.cloud.google.com/architecture/framework/reliability) · [Choose a Design Pattern for Your Agentic AI System](https://docs.cloud.google.com/architecture/choose-design-pattern-agentic-ai-system) · [Choose Your Agentic AI Architecture Components](https://docs.cloud.google.com/architecture/choose-agentic-ai-architecture-components) · [Google Agent Development Kit (`ADK`)](https://adk.dev/).
 
-*Cross-Linked Hubs:* [Production AI Agent Architecture on Google Cloud (8-Layer Stack)](ai-agents-mcp.md#architectural-blueprint-enterprise-ai-agent-architecture-on-google-cloud) · [Google Cloud Gemini Cloud Assist AIOps](monitoring.md#architectural-blueprint-google-cloud-gemini-cloud-assist-for-multi-agent-sre-and-proactive-operations) · [AI Agent Harness Architecture (`Model + Harness`)](ai-agents-mcp.md#architectural-blueprint-ai-agent-harness-architecture-model-plus-harness-on-microsoft-agent-framework-foundry-and-aks) · [AI Gateways Compared](api.md#ai-gateways-compared-llm-gateway-vs-api-gateway-vs-ai-proxy).
+*Cross-Linked Hubs:* [Complementary Blueprint — Cloud-Managed vs. Local-First and P2P Agentic Reliability (Control-Plane Independence)](ai-agents-mcp.md#architectural-blueprint-cloud-managed-vs-local-first-and-peer-to-peer-agentic-reliability-control-plane-independence-owner-held-fail-closed-boundaries-and-signed-peer-transport) · [Production AI Agent Architecture on Google Cloud (8-Layer Stack)](ai-agents-mcp.md#architectural-blueprint-enterprise-ai-agent-architecture-on-google-cloud) · [Google Cloud Gemini Cloud Assist AIOps](monitoring.md#architectural-blueprint-google-cloud-gemini-cloud-assist-for-multi-agent-sre-and-proactive-operations) · [AI Agent Harness Architecture (`Model + Harness`)](ai-agents-mcp.md#architectural-blueprint-ai-agent-harness-architecture-model-plus-harness-on-microsoft-agent-framework-foundry-and-aks) · [AI Gateways Compared](api.md#ai-gateways-compared-llm-gateway-vs-api-gateway-vs-ai-proxy).
 
 ## Essential Picks
 
@@ -490,5 +490,5 @@ def execute_verified_refund(order_id: str, amount_eur: float, idempotency_key: s
 ---
 💡 **Explore Related:** [AWS](./aws.md) | [Azure](./azure.md) | [IBM Cloud](./ibm_cloud.md)
 
-🔗 **See Also:** [MLOps](./mlops.md) | [AI Agents & MCP](./ai-agents-mcp.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [MLOps](./mlops.md)
 

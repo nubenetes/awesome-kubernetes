@@ -142,7 +142,7 @@ _NON_PERSONAL_GITHUB_OWNERS: frozenset[str] = frozenset({
     "gitleaks", "bitnami-labs", "longhorn", "openebs", "rook", "kedacore", "knative",
     "crossplane", "hashicorp", "opentofu", "pulumi", "ansible", "jenkins-x", "jenkinsci",
     "tibcosoftware", "linkedin", "github", "features", "fission-ai", "humanlayer",
-    "indent-com", "org-b-emu", "sindresorhus",
+    "indent-com", "org-b-emu", "sindresorhus", "trac-systems", "holepunchto",
 })
 
 # Word-boundary ecosystem classifiers (eliminates substring leaks such as
