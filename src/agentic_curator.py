@@ -396,10 +396,16 @@ async def evaluate_extracted_assets(raw_assets: List[Dict]) -> Dict[str, Dict]:
     return evaluations
 
 class AgenticCurator:
-    def __init__(self):
-        self.git_controller = RepositoryController(GH_TOKEN, TARGET_REPO)
+    def __init__(self, load_inv: bool = True):
+        self._git_controller = None
         self.docs_dir = "docs"
-        self.inventory = self._load_inventory()
+        self.inventory = self._load_inventory() if load_inv else {}
+
+    @property
+    def git_controller(self):
+        if self._git_controller is None:
+            self._git_controller = RepositoryController(GH_TOKEN, TARGET_REPO)
+        return self._git_controller
 
     def _load_inventory(self) -> Dict:
         from src.inventory_manager import load_inventory
