@@ -389,6 +389,47 @@ class TestBlueprintsPortalSync(unittest.TestCase):
                     missing_md_wh.append((rel_page, fname, attrs))
         self.assertEqual(missing_md_wh, [], f"Markdown diagram SVG embeds missing viewBox width/height: {missing_md_wh}")
 
+    def test_no_linkedin_post_or_shortener_urls_across_all_blueprints(self) -> None:
+        """All blueprint sources, SVGs, gallery, API JSON, and llms manifests exclude social-post and shortener URLs."""
+        rx = re.compile(
+            r"lnkd\.in|licdn\.com|linkedin\.com/(?:posts|feed|safety/go|pulse|search)|HASH_TAG_FROM_FEED",
+            re.IGNORECASE,
+        )
+        violations: list[str] = []
+
+        # Scan blueprint source modules and rendered portal outputs
+        targets: list[tuple[str, str]] = [
+            ("src/cloud_landing_zone_blueprints.py", open(os.path.join(REPO_ROOT, "src/cloud_landing_zone_blueprints.py"), encoding="utf-8").read()),
+            ("v2-docs/blueprints.md", self.blueprints_md),
+            ("v2-docs/index.md", self.index_md),
+            ("v2-docs/api/blueprints.json", json.dumps(self.blueprints_json)),
+            ("v2-docs/llms.txt", self.llms_txt),
+            ("v2-docs/llms-full.txt", self.llms_full_txt),
+        ]
+        v2_opt_txt = open(os.path.join(REPO_ROOT, "src/v2_optimizer.py"), encoding="utf-8").read()
+        if "## Visual Architecture Blueprints: Start Here and Track Guide" in v2_opt_txt and "## The Cloud Native Universe We Track" in v2_opt_txt:
+            bp_band = v2_opt_txt.split("## Visual Architecture Blueprints: Start Here and Track Guide", 1)[1].split(
+                "## The Cloud Native Universe We Track", 1
+            )[0]
+            targets.append(("src/v2_optimizer.py[blueprints]", bp_band))
+
+        for label, content in targets:
+            for m in rx.finditer(content):
+                violations.append(f"{label}: {m.group(0)}")
+
+        all_svgs = sorted({
+            u.rsplit("/", 1)[-1]
+            for bp in self.blueprints_json["blueprints"]
+            for u in bp["svg_urls"]
+        })
+        for fname in all_svgs:
+            with open(os.path.join(IMAGES_DIR, fname), "r", encoding="utf-8") as f:
+                svg_txt = f.read()
+            for m in rx.finditer(svg_txt):
+                violations.append(f"docs/images/{fname}: {m.group(0)}")
+
+        self.assertEqual(violations, [], f"Social-post or shortener URLs found in blueprint assets: {violations}")
+
 
 if __name__ == "__main__":
     unittest.main()
