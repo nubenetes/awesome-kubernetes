@@ -838,6 +838,146 @@ console.log(JSON.stringify(result));
         self.assertEqual(res["secondTitle"], "Beta Azure")
         self.assertEqual(res["secondCounter"], "2 / 3")
 
+    def test_blueprint_right_sidebar_two_level_taxonomy_tree(self):
+        html = """
+        <div class="md-sidebar md-sidebar--secondary"><nav class="md-nav md-nav--secondary"></nav></div>
+        <div class="nb-bp-gallery">
+          <div class="nb-bp-gallery-controls">
+            <input id="nb-bp-search" type="search" />
+            <button type="button" id="nb-bp-search-clear" hidden>&times;</button>
+            <select id="nb-bp-track">
+              <option value="all" selected>All</option>
+              <option value="1">Track 1</option>
+              <option value="2">Track 2</option>
+            </select>
+            <select id="nb-bp-category">
+              <option value="all" selected>All Cats</option>
+              <option value="azure">Azure (2)</option>
+              <option value="aws">AWS (1)</option>
+            </select>
+            <div class="nb-bp-pill-toolbar" role="toolbar">
+              <button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All</span><span class="v2-pill-count">3</span></button>
+              <button type="button" class="nb-bp-pill" data-bp-filter="Azure" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Azure</span><span class="v2-pill-count">2</span></button>
+            </div>
+            <strong id="nb-bp-visible">3</strong>
+            <button type="button" id="nb-bp-reset" hidden>Reset</button>
+          </div>
+          <div id="nb-bp-empty" hidden><button type="button" id="nb-bp-empty-reset">Reset all</button></div>
+          <div id="nb-bp-toc" class="nb-bp-toc" hidden>
+            <span id="nb-bp-toc-total">3</span>
+            <button type="button" id="nb-bp-toc-reset" hidden>Reset</button>
+            <button type="button" id="nb-bp-toc-expand" aria-expanded="false">Expand all</button>
+            <div class="nb-bp-toc__group is-open" data-toc-track-group="1">
+              <button type="button" class="nb-bp-toc__toggle" data-bp-toc-toggle="1" aria-expanded="true"></button>
+              <a href="#track-1" class="nb-bp-toc__track-link" data-bp-toc-track="1"><span data-toc-track-count="1">2</span></a>
+              <ul class="nb-bp-toc__cats" data-toc-cats="1">
+                <li><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="azure" data-bp-toc-cat-track="1" aria-pressed="false"><span data-toc-cat-count="1:azure">1</span></button></li>
+                <li><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="aws" data-bp-toc-cat-track="1" aria-pressed="false"><span data-toc-cat-count="1:aws">1</span></button></li>
+              </ul>
+            </div>
+            <div class="nb-bp-toc__group" data-toc-track-group="2">
+              <button type="button" class="nb-bp-toc__toggle" data-bp-toc-toggle="2" aria-expanded="false"></button>
+              <a href="#track-2" class="nb-bp-toc__track-link" data-bp-toc-track="2"><span data-toc-track-count="2">1</span></a>
+              <ul class="nb-bp-toc__cats" data-toc-cats="2" hidden>
+                <li><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="azure" data-bp-toc-cat-track="2" aria-pressed="false"><span data-toc-cat-count="2:azure">1</span></button></li>
+              </ul>
+            </div>
+            <details class="nb-bp-toc__all-hubs">
+              <summary>All Hubs</summary>
+              <ul>
+                <li><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="azure" aria-pressed="false"><span data-toc-global-cat-count="azure">2</span></button></li>
+                <li><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="aws" aria-pressed="false"><span data-toc-global-cat-count="aws">1</span></button></li>
+              </ul>
+            </details>
+          </div>
+          <section id="track-1" class="nb-bp-track-section" data-track-section="1" tabindex="-1">
+            <article class="nb-bp-card" data-track="1" data-cat="azure" data-tags="Azure" data-search="alpha azure"><h3 class="nb-bp-card__title">Alpha Azure</h3></article>
+            <article class="nb-bp-card" data-track="1" data-cat="aws" data-tags="AWS" data-search="beta aws"><h3 class="nb-bp-card__title">Beta AWS</h3></article>
+          </section>
+          <section id="track-2" class="nb-bp-track-section" data-track-section="2" tabindex="-1">
+            <article class="nb-bp-card" data-track="2" data-cat="azure" data-tags="Azure" data-search="gamma azure"><h3 class="nb-bp-card__title">Gamma Azure</h3></article>
+          </section>
+        </div>
+        """
+        res = self._run_node_harness(
+            """
+            const { doc, history, content } = createEnv(
+              "https://nubenetes.com/blueprints/",
+              """ + json.dumps(html) + """
+            );
+            const sidebar = doc.querySelector(".md-sidebar--secondary");
+            const secNav = sidebar.querySelector(".md-nav--secondary");
+            const toc = secNav.querySelector("#nb-bp-toc");
+            const mounted = Boolean(toc && !toc.hidden && sidebar.classList.contains("nb-bp-sidebar-active"));
+
+            // Nested Track 1 -> Azure filter
+            const t1AzureBtn = toc.querySelector('[data-bp-toc-cat="azure"]');
+            t1AzureBtn.click();
+            const nestedVis = content.querySelector("#nb-bp-visible").textContent;
+            const nestedTotal = toc.querySelector("#nb-bp-toc-total").textContent;
+            const nestedPressed = t1AzureBtn.getAttribute("aria-pressed");
+            const nestedUrl = history.lastUrl;
+
+            // Toggle off by clicking again
+            t1AzureBtn.click();
+            const toggledOffVis = content.querySelector("#nb-bp-visible").textContent;
+
+            // Global hub filter across all tracks
+            const globalAzure = toc.querySelector('[data-bp-toc-global-cat="azure"]');
+            globalAzure.click();
+            const globalVis = content.querySelector("#nb-bp-visible").textContent;
+            const globalUrl = history.lastUrl;
+
+            // Live search sync & zero-count marking
+            const searchEl = content.querySelector("#nb-bp-search");
+            searchEl.value = "alpha";
+            searchEl.dispatchEvent({ type: "input" });
+            const t2CntAfterSearch = toc.querySelector('[data-toc-track-count="2"]').textContent;
+            const awsCatZero = toc.querySelector('[data-bp-toc-cat="aws"]').classList.contains("is-zero");
+
+            // Global hub filter auto-opens Track 2 because it holds an Azure blueprint
+            const expandBtn = toc.querySelector("#nb-bp-toc-expand");
+            const autoExpandedLabel = expandBtn.textContent;
+            // First click collapses all; second click expands all
+            expandBtn.click();
+            const t2Collapsed = !toc.querySelector('[data-toc-track-group="2"]').classList.contains("is-open");
+            const collapsedLabel = expandBtn.textContent;
+            expandBtn.click();
+            const t2Expanded = toc.querySelector('[data-toc-track-group="2"]').classList.contains("is-open");
+            const expandLabel = expandBtn.textContent;
+
+            // Reset button in sidebar clears all filters
+            toc.querySelector("#nb-bp-toc-reset").click();
+            const resetVis = content.querySelector("#nb-bp-visible").textContent;
+            const resetBtnHidden = toc.querySelector("#nb-bp-toc-reset").hidden;
+
+            return {
+              mounted, nestedVis, nestedTotal, nestedPressed, nestedUrl,
+              toggledOffVis, globalVis, globalUrl,
+              t2CntAfterSearch, awsCatZero, autoExpandedLabel, t2Collapsed, collapsedLabel, t2Expanded, expandLabel,
+              resetVis, resetBtnHidden
+            };
+            """
+        )
+        self.assertTrue(res["mounted"])
+        self.assertEqual(res["nestedVis"], "1")
+        self.assertEqual(res["nestedTotal"], "1")
+        self.assertEqual(res["nestedPressed"], "true")
+        self.assertIn("track=1", res["nestedUrl"])
+        self.assertIn("cat=azure", res["nestedUrl"])
+        self.assertEqual(res["toggledOffVis"], "3")
+        self.assertEqual(res["globalVis"], "2")
+        self.assertIn("cat=azure", res["globalUrl"])
+        self.assertEqual(res["t2CntAfterSearch"], "0")
+        self.assertTrue(res["awsCatZero"])
+        self.assertEqual(res["autoExpandedLabel"], "Collapse all")
+        self.assertTrue(res["t2Collapsed"])
+        self.assertEqual(res["collapsedLabel"], "Expand all")
+        self.assertTrue(res["t2Expanded"])
+        self.assertEqual(res["expandLabel"], "Collapse all")
+        self.assertEqual(res["resetVis"], "3")
+        self.assertTrue(res["resetBtnHidden"])
+
     def test_video_provenance_facets_playlist_hash_vidhub_and_theatre_modal(self):
         # 1. Deterministic 3-tier provenance filtering + #playlist- hash expansion
         sub_html = """
