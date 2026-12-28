@@ -905,6 +905,14 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 
 > **Architectural Blueprint ([V2 Azure Hub — Complete Tutorial, CLI, Python/.NET & Decision Matrix](/azure/#architectural-blueprint-secretless-cross-tenant-authentication-on-azure-managed-identities-multitenant-app-registrations-workload-identity-federation-and-azure-container-apps) · [Microsoft Learn: App Trust Managed Identity](https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation-config-app-trust-managed-identity) · [Cloudtips Container Apps Guide](https://cloudtips.nl/cross-tenant-authentication-with-azure-container-apps-managed-identity-and-federated-credentials-361f02cf17a2)):** Secretless cross-tenant authentication combining a **Tenant A User-Assigned Managed Identity**, a **multitenant App Registration (`AzureADMultipleOrgs`)**, a **Federated Identity Credential (`api://AzureADTokenExchange`)**, and a **Tenant B Enterprise Application** with least-privilege RBAC — zero client secrets, zero PFX certificates, `AADSTS` troubleshooting, top 5 enterprise scenarios, and when to prefer direct MI RBAC, Azure Lighthouse, or Entra B2B.
 
+<center markdown="1">
+
+[![Azure App Service vs. Azure Container Apps vs. AKS — Choose by What Your Team Can Operate by Nubenetes](/images/nubenetes_azure_app_service_vs_container_apps_vs_aks.svg)](/images/nubenetes_azure_app_service_vs_container_apps_vs_aks.svg)
+
+</center>
+
+> **Architectural Blueprint ([V2 Azure Hub — Categorized Guide, Mermaid Decision Workflow & Comparison Matrix](/azure/#architectural-blueprint-azure-app-service-vs-azure-container-apps-vs-aks-choose-by-what-your-team-can-operate) · [Microsoft Learn: Choose an Azure Container Service (`en-us`)](https://learn.microsoft.com/en-us/azure/architecture/guide/choose-azure-container-service) · [General Container Considerations (`en-us`)](https://learn.microsoft.com/en-us/azure/architecture/guide/container-service-general-considerations)):** Choose between **App Service**, **Azure Container Apps (`ACA`)**, and **AKS (`AKS Automatic` / `AKS Standard`)** by what your team can operate — includes the healthcare workload-splitting example, shared ACR/Managed Identity/Key Vault/Azure Monitor pipeline, security &amp; AZ rules (`Premium v2–v4` + `2+` instances), FinOps (`€0.00` at zero replicas on Consumption), and common mistakes to avoid.
+
 ## Azure Container Instances
 
 - [azure.microsoft.com: Azure Container Instances](https://azure.microsoft.com/en-us/products/container-instances) Launch containers with hypervisor isolation

@@ -1,0 +1,295 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">App Service vs. Azure Container Apps vs. AKS — Choose by What Your Team Can Operate</title>
+  <desc id="desc">Visual decision architecture comparing Azure App Service, Azure Container Apps, and Azure Kubernetes Service (AKS Automatic and Standard) across operational control, a 4-step decision workflow, a real-world healthcare workload-splitting scenario, shared ACR/Managed Identity/Key Vault/Azure Monitor security pipeline, best practices, common mistakes, and FinOps cost mechanics.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090E1A" />
+      <stop offset="50%" stop-color="#0B1325" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="appGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0C223B" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="acaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#063128" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="aksGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E1B4B" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="spectrum" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#34D399" />
+      <stop offset="100%" stop-color="#A78BFA" />
+    </linearGradient>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#38BDF8" />
+    </marker>
+    <marker id="arrowEmerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#34D399" />
+    </marker>
+    <marker id="arrowViolet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#A78BFA" />
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#64748B" />
+    </marker>
+    <style>
+      .font-sans { font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif; }
+      .font-mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .title { font-size: 26px; font-weight: 800; fill: #F8FAFC; letter-spacing: -0.4px; }
+      .subtitle { font-size: 13px; font-weight: 500; fill: #94A3B8; }
+      .badge-txt { font-size: 10.5px; font-weight: 800; letter-spacing: 0.7px; }
+      .sec-title { font-size: 15.5px; font-weight: 800; fill: #F8FAFC; }
+      .sec-tag { font-size: 11px; font-weight: 700; letter-spacing: 0.4px; }
+      .card-title { font-size: 15px; font-weight: 800; fill: #F8FAFC; }
+      .sub-title { font-size: 12.2px; font-weight: 750; }
+      .body { font-size: 11.7px; font-weight: 500; fill: #CBD5E1; }
+      .body-sm { font-size: 10.9px; font-weight: 500; fill: #CBD5E1; }
+      .muted { font-size: 10.4px; font-weight: 500; fill: #94A3B8; }
+      .mono-sm { font-size: 10.7px; font-weight: 600; fill: #E2E8F0; }
+      .quote { font-size: 13.5px; font-weight: 700; fill: #F8FAFC; font-style: italic; }
+    </style>
+  </defs>
+
+  <!-- Background & Outer Frame -->
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#bg)" />
+  <rect x="16" y="14" width="1568" height="1092" rx="18" fill="none" stroke="#1E293B" stroke-width="1.5" />
+
+  <!-- 1. HEADER -->
+  <g class="font-sans">
+    <rect x="36" y="24" width="150" height="58" rx="12" fill="#0C223B" stroke="#38BDF8" stroke-width="1.8" />
+    <text x="111" y="49" text-anchor="middle" class="badge-txt" fill="#7DD3FC">AZURE COMPUTE</text>
+    <text x="111" y="68" text-anchor="middle" class="badge-txt" fill="#F8FAFC">CONTAINERS</text>
+
+    <text x="204" y="51" class="title">App Service, Container Apps or AKS? Choose by What Your Team Can Operate</text>
+    <text x="204" y="73" class="subtitle">Same OCI Container Image · Most Managed to Most Control · Decision Tree, Healthcare Split, Private Ingress, AZs and FinOps</text>
+
+    <rect x="1310" y="28" width="254" height="50" rx="10" fill="#0F172A" stroke="#334155" stroke-width="1.4" />
+    <text x="1437" y="49" text-anchor="middle" class="badge-txt" fill="#34D399">LEAST PLATFORM THAT FITS</text>
+    <text x="1437" y="67" text-anchor="middle" class="muted">Control unused = work you still own</text>
+  </g>
+
+  <!-- 2. TOP LEFT: 4-STEP DECISION WORKFLOW -->
+  <g class="font-sans">
+    <rect x="36" y="100" width="904" height="284" rx="14" fill="#0F172A" stroke="#334155" stroke-width="1.8" />
+    <text x="58" y="129" class="sec-title">4-Step Container Hosting Decision Workflow</text>
+    <text x="918" y="128" text-anchor="end" class="sec-tag" fill="#7DD3FC">SAME OCI IMAGE IN ACR</text>
+
+    <!-- Step 1 -->
+    <circle cx="76" cy="171" r="14" fill="#4C1D95" stroke="#A78BFA" stroke-width="1.5" />
+    <text x="76" y="176" text-anchor="middle" class="card-title" font-size="12" fill="#EDE9FE">1</text>
+    <rect x="100" y="148" width="490" height="46" rx="9" fill="#131D31" stroke="#A78BFA" stroke-width="1.5" />
+    <text x="116" y="168" class="body" fill="#F8FAFC">Need the <tspan font-weight="700" fill="#DDD6FE">Kubernetes API, custom controllers, or NetworkPolicies</tspan>?</text>
+    <text x="116" y="185" class="muted">Also true for multi-team shared platforms with CRDs / service mesh</text>
+    <line x1="590" y1="171" x2="652" y2="171" stroke="#A78BFA" stroke-width="2.2" marker-end="url(#arrowViolet)" />
+    <text x="621" y="164" text-anchor="middle" class="badge-txt" fill="#DDD6FE" font-size="10">YES</text>
+    <rect x="658" y="148" width="260" height="46" rx="9" fill="#1E1B4B" stroke="#A78BFA" stroke-width="1.6" />
+    <text x="676" y="169" class="sub-title" fill="#EDE9FE">AKS (Evaluate Automatic First)</text>
+    <text x="676" y="185" class="muted">AKS Automatic → AKS Standard if needed</text>
+
+    <!-- Arrow 1 -> 2 -->
+    <line x1="76" y1="185" x2="76" y2="213" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowSlate)" />
+    <text x="90" y="205" class="muted" font-size="9.8">No</text>
+
+    <!-- Step 2 -->
+    <circle cx="76" cy="237" r="14" fill="#064E3B" stroke="#34D399" stroke-width="1.5" />
+    <text x="76" y="242" text-anchor="middle" class="card-title" font-size="12" fill="#D1FAE5">2</text>
+    <rect x="100" y="214" width="490" height="46" rx="9" fill="#131D31" stroke="#34D399" stroke-width="1.5" />
+    <text x="116" y="234" class="body" fill="#F8FAFC"><tspan font-weight="700" fill="#A7F3D0">Event-driven workers, KEDA scaling, or bursty microservices</tspan>?</text>
+    <text x="116" y="251" class="muted">Queue/HTTP scale-to-zero, Dapr sidecars, or revision traffic splitting</text>
+    <line x1="590" y1="237" x2="652" y2="237" stroke="#34D399" stroke-width="2.2" marker-end="url(#arrowEmerald)" />
+    <text x="621" y="230" text-anchor="middle" class="badge-txt" fill="#A7F3D0" font-size="10">YES</text>
+    <rect x="658" y="214" width="260" height="46" rx="9" fill="#063128" stroke="#34D399" stroke-width="1.6" />
+    <text x="676" y="235" class="sub-title" fill="#D1FAE5">Azure Container Apps (ACA)</text>
+    <text x="676" y="251" class="muted">0→N Consumption · minReplicas 1+ if hot</text>
+
+    <!-- Arrow 2 -> 3 -->
+    <line x1="76" y1="251" x2="76" y2="279" stroke="#64748B" stroke-width="1.8" marker-end="url(#arrowSlate)" />
+    <text x="90" y="271" class="muted" font-size="9.8">No</text>
+
+    <!-- Step 3 -->
+    <circle cx="76" cy="303" r="14" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1.5" />
+    <text x="76" y="308" text-anchor="middle" class="card-title" font-size="12" fill="#E0F2FE">3</text>
+    <rect x="100" y="280" width="490" height="46" rx="9" fill="#131D31" stroke="#38BDF8" stroke-width="1.5" />
+    <text x="116" y="300" class="body" fill="#F8FAFC"><tspan font-weight="700" fill="#BAE6FD">Steady HTTP web app or REST API</tspan> with simple ops?</text>
+    <text x="116" y="317" class="muted">Zero-downtime deployment slots, built-in OS/runtime patching</text>
+    <line x1="590" y1="303" x2="652" y2="303" stroke="#38BDF8" stroke-width="2.2" marker-end="url(#arrowCyan)" />
+    <text x="621" y="296" text-anchor="middle" class="badge-txt" fill="#BAE6FD" font-size="10">YES</text>
+    <rect x="658" y="280" width="260" height="46" rx="9" fill="#0C223B" stroke="#38BDF8" stroke-width="1.6" />
+    <text x="676" y="301" class="sub-title" fill="#E0F2FE">Azure App Service</text>
+    <text x="676" y="317" class="muted">Premium v2–v4 (2+ AZ) + Private Endpoint</text>
+
+    <!-- Step 4 Footer Bar -->
+    <rect x="58" y="338" width="860" height="32" rx="7" fill="#131D31" stroke="#334155" stroke-width="1.1" />
+    <text x="74" y="358" class="body-sm"><tspan font-weight="800" fill="#FBBF24">4. Shared Supply Chain:</tspan> CI/CD builds once → pushes to <tspan font-weight="700" fill="#F8FAFC">ACR</tspan> → runtime pulls via <tspan font-weight="700" fill="#F8FAFC">Managed Identity</tspan> → secrets from <tspan font-weight="700" fill="#F8FAFC">Key Vault</tspan> → logs to <tspan font-weight="700" fill="#F8FAFC">Azure Monitor</tspan>.</text>
+  </g>
+
+  <!-- 3. TOP RIGHT: HEALTHCARE WORKLOAD-SPLITTING SCENARIO -->
+  <g class="font-sans">
+    <rect x="960" y="100" width="604" height="284" rx="14" fill="#0F172A" stroke="#334155" stroke-width="1.8" />
+    <text x="982" y="129" class="sec-title">Example: Healthcare Workload Split</text>
+    <text x="1542" y="128" text-anchor="end" class="sec-tag" fill="#FBBF24">DON'T FORCE ALL ON AKS</text>
+
+    <text x="982" y="154" class="body-sm" fill="#94A3B8">Instead of putting every app onto one AKS cluster, split by workload profile:</text>
+
+    <!-- Workload 1 -->
+    <rect x="982" y="168" width="560" height="58" rx="9" fill="#0C223B" stroke="#38BDF8" stroke-width="1.4" />
+    <text x="1000" y="191" class="sub-title" fill="#7DD3FC">Patient Portal (Steady Web / API)</text>
+    <text x="1526" y="191" text-anchor="end" class="badge-txt" fill="#BAE6FD">APP SERVICE</text>
+    <text x="1000" y="212" class="body-sm">Deployment slots for safe swaps · Built-in patching · Premium v3/v4 AZ + Private Endpoint</text>
+
+    <!-- Workload 2 -->
+    <rect x="982" y="236" width="560" height="58" rx="9" fill="#063128" stroke="#34D399" stroke-width="1.4" />
+    <text x="1000" y="259" class="sub-title" fill="#6EE7B7">Lab-Result Workers (Bursty Queue Jobs)</text>
+    <text x="1526" y="259" text-anchor="end" class="badge-txt" fill="#A7F3D0">CONTAINER APPS</text>
+    <text x="1000" y="280" class="body-sm">KEDA scales dynamically on Service Bus queue length · €0.00 compute at 0 replicas off-peak</text>
+
+    <!-- Workload 3 -->
+    <rect x="982" y="304" width="560" height="62" rx="9" fill="#1E1B4B" stroke="#A78BFA" stroke-width="1.4" />
+    <text x="1000" y="327" class="sub-title" fill="#DDD6FE">Shared Clinical Platform (Strict Policy)</text>
+    <text x="1526" y="327" text-anchor="end" class="badge-txt" fill="#EDE9FE">AKS</text>
+    <text x="1000" y="348" class="body-sm">One cluster for a clear reason: NetworkPolicies, custom controllers &amp; multi-team isolation</text>
+  </g>
+
+  <!-- 4. MIDDLE BAND: SPECTRUM COMPARISON (3 CARDS) -->
+  <g class="font-sans">
+    <!-- Spectrum Axis -->
+    <text x="36" y="411" class="badge-txt" fill="#38BDF8">MOST MANAGED (LEAST OPS)</text>
+    <line x1="238" y1="407" x2="1340" y2="407" stroke="url(#spectrum)" stroke-width="4" stroke-linecap="round" />
+    <polygon points="1340,400 1354,407 1340,414" fill="#A78BFA" />
+    <text x="1564" y="411" text-anchor="end" class="badge-txt" fill="#A78BFA">MOST CONTROL (MOST OPS)</text>
+
+    <!-- Card 1: App Service -->
+    <rect x="36" y="426" width="492" height="292" rx="14" fill="url(#appGrad)" stroke="#38BDF8" stroke-width="2" />
+    <text x="60" y="458" class="card-title" fill="#7DD3FC">Azure App Service</text>
+    <text x="504" y="457" text-anchor="end" class="badge-txt" fill="#BAE6FD">WEB APPS &amp; APIS</text>
+    <line x1="60" y1="471" x2="504" y2="471" stroke="#0EA5E9" stroke-opacity="0.35" stroke-width="1" />
+
+    <text x="60" y="497" class="sub-title" fill="#F8FAFC">Purpose &amp; Developer Experience</text>
+    <text x="60" y="516" class="body-sm">• Steady web apps, REST APIs, container-backed CMS/portals</text>
+    <text x="60" y="534" class="body-sm">• Zero-downtime deployment slots &amp; built-in OS patching</text>
+
+    <text x="60" y="562" class="sub-title" fill="#F8FAFC">Scalability &amp; Availability Zones</text>
+    <text x="60" y="581" class="body-sm">• AZ requires <tspan font-weight="700" fill="#7DD3FC">Premium v2–v4</tspan> and <tspan font-weight="700" fill="#7DD3FC">2+ instances</tspan> (3 ideal)</text>
+    <text x="60" y="599" class="body-sm">• Rule-based autoscale (CPU, memory, schedule, queue)</text>
+
+    <text x="60" y="627" class="sub-title" fill="#F8FAFC">Security &amp; Private Ingress</text>
+    <text x="60" y="646" class="body-sm">• <tspan font-weight="700" fill="#7DD3FC">Private Endpoints</tspan> + VNet integration + Managed Identity</text>
+
+    <rect x="60" y="662" width="444" height="40" rx="8" fill="#0B1325" stroke="#0EA5E9" stroke-width="1.2" />
+    <text x="76" y="686" class="body-sm"><tspan font-weight="800" fill="#FBBF24">Billing:</tspan> Per <tspan font-weight="700" fill="#F8FAFC">App Service Plan</tspan> (24×7) · watch noisy neighbors</text>
+
+    <!-- Card 2: Container Apps -->
+    <rect x="554" y="426" width="492" height="292" rx="14" fill="url(#acaGrad)" stroke="#34D399" stroke-width="2" />
+    <text x="578" y="458" class="card-title" fill="#6EE7B7">Azure Container Apps (ACA)</text>
+    <text x="1022" y="457" text-anchor="end" class="badge-txt" fill="#A7F3D0">EVENT-DRIVEN</text>
+    <line x1="578" y1="471" x2="1022" y2="471" stroke="#34D399" stroke-opacity="0.35" stroke-width="1" />
+
+    <text x="578" y="497" class="sub-title" fill="#F8FAFC">Purpose &amp; Developer Experience</text>
+    <text x="578" y="516" class="body-sm">• Microservices, background jobs, Dapr APIs &amp; bursty workers</text>
+    <text x="578" y="534" class="body-sm">• Serverless Kubernetes abstraction — no control-plane ops</text>
+
+    <text x="578" y="562" class="sub-title" fill="#F8FAFC">Scalability &amp; Availability Zones</text>
+    <text x="578" y="581" class="body-sm">• Native <tspan font-weight="700" fill="#6EE7B7">KEDA</tspan> (HTTP, Service Bus, Kafka, Event Hubs)</text>
+    <text x="578" y="599" class="body-sm">• Scale to zero (0→N) or pin minReplicas 1+ · multi-AZ VNet</text>
+
+    <text x="578" y="627" class="sub-title" fill="#F8FAFC">Security &amp; Private Ingress</text>
+    <text x="578" y="646" class="body-sm">• <tspan font-weight="700" fill="#6EE7B7">1 security boundary per Environment</tspan> + internal ingress</text>
+
+    <rect x="578" y="662" width="444" height="40" rx="8" fill="#0B1325" stroke="#34D399" stroke-width="1.2" />
+    <text x="594" y="686" class="body-sm"><tspan font-weight="800" fill="#FBBF24">Billing:</tspan> <tspan font-weight="700" fill="#34D399">€0.00 at 0 replicas</tspan> (Consumption) or Dedicated Profiles</text>
+
+    <!-- Card 3: AKS -->
+    <rect x="1072" y="426" width="492" height="292" rx="14" fill="url(#aksGrad)" stroke="#A78BFA" stroke-width="2" />
+    <text x="1096" y="458" class="card-title" fill="#DDD6FE">AKS (Automatic &amp; Standard)</text>
+    <text x="1540" y="457" text-anchor="end" class="badge-txt" fill="#EDE9FE">FULL KUBERNETES</text>
+    <line x1="1096" y1="471" x2="1540" y2="471" stroke="#A78BFA" stroke-opacity="0.35" stroke-width="1" />
+
+    <text x="1096" y="497" class="sub-title" fill="#F8FAFC">Purpose &amp; Developer Experience</text>
+    <text x="1096" y="516" class="body-sm">• Full K8s API, CRDs, custom operators &amp; many workloads</text>
+    <text x="1096" y="534" class="body-sm">• Start with <tspan font-weight="700" fill="#DDD6FE">AKS Automatic</tspan> before hand-built Standard</text>
+
+    <text x="1096" y="562" class="sub-title" fill="#F8FAFC">Scalability &amp; Availability Zones</text>
+    <text x="1096" y="581" class="body-sm">• Multi-AZ node pools; node scaling (NAP/CA) is yours to design</text>
+    <text x="1096" y="599" class="body-sm">• Pod scaling via HPA / KEDA + PodDisruptionBudgets</text>
+
+    <text x="1096" y="627" class="sub-title" fill="#F8FAFC">Security &amp; Private Ingress</text>
+    <text x="1096" y="646" class="body-sm">• <tspan font-weight="700" fill="#DDD6FE">Workload ID</tspan>, NetworkPolicies, Private Cluster / ILB / AGC</text>
+
+    <rect x="1096" y="662" width="444" height="40" rx="8" fill="#0B1325" stroke="#A78BFA" stroke-width="1.2" />
+    <text x="1112" y="686" class="body-sm"><tspan font-weight="800" fill="#FBBF24">Billing:</tspan> Mainly <tspan font-weight="700" fill="#F8FAFC">per VM node</tspan> (+ tier SLA) — idle nodes cost 24×7</text>
+  </g>
+
+  <!-- 5. SHARED ZERO-TRUST PIPELINE & OBSERVABILITY BACKBONE -->
+  <g class="font-sans">
+    <rect x="36" y="736" width="1528" height="114" rx="14" fill="#0F172A" stroke="#334155" stroke-width="1.8" />
+    <text x="60" y="764" class="sec-title">Shared Zero-Trust Supply Chain &amp; Observability Backbone (All Three Services)</text>
+    <text x="1540" y="763" text-anchor="end" class="sec-tag" fill="#34D399">PRIVATE INGRESS · LEAST-PRIVILEGE RBAC</text>
+
+    <!-- 5 Pipeline Nodes -->
+    <rect x="60" y="780" width="270" height="54" rx="9" fill="#131D31" stroke="#475569" stroke-width="1.3" />
+    <text x="195" y="803" text-anchor="middle" class="sub-title" fill="#F8FAFC">1. CI/CD Build Once</text>
+    <text x="195" y="821" text-anchor="middle" class="muted">GitHub Actions / Azure DevOps</text>
+
+    <line x1="330" y1="807" x2="360" y2="807" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrowCyan)" />
+
+    <rect x="364" y="780" width="270" height="54" rx="9" fill="#0C223B" stroke="#38BDF8" stroke-width="1.3" />
+    <text x="499" y="803" text-anchor="middle" class="sub-title" fill="#7DD3FC">2. Azure Container Registry</text>
+    <text x="499" y="821" text-anchor="middle" class="muted">Signed OCI images · Private ACR</text>
+
+    <line x1="634" y1="807" x2="664" y2="807" stroke="#34D399" stroke-width="2" marker-end="url(#arrowEmerald)" />
+
+    <rect x="668" y="780" width="270" height="54" rx="9" fill="#063128" stroke="#34D399" stroke-width="1.3" />
+    <text x="803" y="803" text-anchor="middle" class="sub-title" fill="#6EE7B7">3. Managed / Workload ID</text>
+    <text x="803" y="821" text-anchor="middle" class="muted">Zero static secrets · AcrPull RBAC</text>
+
+    <line x1="938" y1="807" x2="968" y2="807" stroke="#FBBF24" stroke-width="2" marker-end="url(#arrowCyan)" />
+
+    <rect x="972" y="780" width="270" height="54" rx="9" fill="#1E1B4B" stroke="#A78BFA" stroke-width="1.3" />
+    <text x="1107" y="803" text-anchor="middle" class="sub-title" fill="#DDD6FE">4. Azure Key Vault</text>
+    <text x="1107" y="821" text-anchor="middle" class="muted">Per-workload secrets &amp; certs</text>
+
+    <line x1="1242" y1="807" x2="1272" y2="807" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrowCyan)" />
+
+    <rect x="1276" y="780" width="264" height="54" rx="9" fill="#131D31" stroke="#38BDF8" stroke-width="1.3" />
+    <text x="1408" y="803" text-anchor="middle" class="sub-title" fill="#7DD3FC">5. Azure Monitor</text>
+    <text x="1408" y="821" text-anchor="middle" class="muted">Logs, metrics, alerts &amp; traces</text>
+  </g>
+
+  <!-- 6. BOTTOM BAND: BEST PRACTICES / COMMON MISTAKES / ARCHITECT TAKEAWAY -->
+  <g class="font-sans">
+    <!-- Best Practices -->
+    <rect x="36" y="868" width="510" height="202" rx="14" fill="#052E16" fill-opacity="0.52" stroke="#34D399" stroke-width="1.6" />
+    <text x="58" y="899" class="sec-title" fill="#6EE7B7">Best Practices</text>
+    <text x="58" y="929" class="body">✓ Start with the <tspan font-weight="700" fill="#ECFDF5">most managed option</tspan> that meets the need</text>
+    <text x="58" y="958" class="body">✓ Enforce <tspan font-weight="700" fill="#ECFDF5">one security boundary</tspan> per Container Apps env</text>
+    <text x="58" y="987" class="body">✓ Evaluate <tspan font-weight="700" fill="#ECFDF5">AKS Automatic</tspan> before building AKS by hand</text>
+    <text x="58" y="1016" class="body">✓ Use <tspan font-weight="700" fill="#ECFDF5">Private Ingress</tspan> + least-privilege RBAC per workload</text>
+    <text x="58" y="1045" class="muted">Revisit the choice as traffic, compliance, or team size changes.</text>
+
+    <!-- Common Mistakes -->
+    <rect x="566" y="868" width="510" height="202" rx="14" fill="#4C0519" fill-opacity="0.52" stroke="#FB7185" stroke-width="1.6" />
+    <text x="588" y="899" class="sec-title" fill="#FDA4AF">Common Mistakes to Avoid</text>
+    <text x="588" y="929" class="body">✕ Choosing <tspan font-weight="700" fill="#FFE4E6">AKS for one small API</tspan> or simple web portal</text>
+    <text x="588" y="958" class="body">✕ Packing unrelated apps into <tspan font-weight="700" fill="#FFE4E6">one App Service Plan</tspan></text>
+    <text x="602" y="976" class="muted">(creates CPU, memory, and SNAT noisy-neighbor outages)</text>
+    <text x="588" y="1008" class="body">✕ <tspan font-weight="700" fill="#FFE4E6">Scaling to zero</tspan> on user-facing paths sensitive to cold start</text>
+    <text x="588" y="1038" class="body">✕ Forgetting Premium v2–v4 (2+ instances) for App Service AZs</text>
+
+    <!-- Architect's Takeaway -->
+    <rect x="1096" y="868" width="468" height="202" rx="14" fill="#1E1B4B" fill-opacity="0.72" stroke="#818CF8" stroke-width="1.8" />
+    <text x="1120" y="899" class="sec-title" fill="#C7D2FE">Architect's Takeaway</text>
+    <line x1="1120" y1="912" x2="1540" y2="912" stroke="#818CF8" stroke-opacity="0.35" stroke-width="1" />
+    <text x="1120" y="948" class="quote">“Pick the least platform that</text>
+    <text x="1120" y="972" class="quote">meets the requirement.</text>
+    <text x="1120" y="1004" class="quote" fill="#7DD3FC">Control you don't use is</text>
+    <text x="1120" y="1028" class="quote" fill="#7DD3FC">still work you own.”</text>
+    <text x="1120" y="1055" class="muted">Right-size ops load first, infrastructure spend second.</text>
+  </g>
+
+  <!-- 7. FOOTER -->
+  <text x="800" y="1096" text-anchor="middle" class="font-sans muted">Nubenetes Visual Architecture Blueprint · nubenetes.com/azure · Original Vector SVG (English Microsoft Learn References)</text>
+</svg>
