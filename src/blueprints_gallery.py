@@ -123,6 +123,28 @@ _CROSS_REF_RE = re.compile(
     re.IGNORECASE,
 )
 
+_MEDIUM_PERSONAL_RE = re.compile(
+    r"https://(?:medium\.com/@[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+|[A-Za-z0-9_-]+\.medium\.com/[A-Za-z0-9_.-]+)"
+)
+_NON_PERSONAL_GITHUB_OWNERS: frozenset[str] = frozenset({
+    "nubenetes", "microsoft", "azure", "azure-samples", "google", "googlecloudplatform",
+    "googlecontainertools", "google-gemini", "awslabs", "aws", "kubernetes", "kubernetes-sigs",
+    "cncf", "argoproj", "fluxcd", "istio", "cilium", "projectcalico", "envoyproxy", "grafana",
+    "prometheus", "open-telemetry", "open-gitops", "opencontainers", "containerd", "cri-o",
+    "kubevirt", "kubev2v", "k8snetworkplumbingwg", "nmstate", "openshift", "redhat", "rancher",
+    "harvester", "siderolabs", "clastix", "metal3-io", "ionos-cloud", "kubeswift-io",
+    "cloud-hypervisor", "nutanix", "nutanix-cloud-native", "oci-landing-zones", "apache",
+    "databricks", "snowflake-labs", "snowflakedb", "clickhouse", "starrocks", "trinodb",
+    "duckdb", "dbt-labs", "sqlmesh", "dagster-io", "unitycatalog", "mlflow", "kubeflow",
+    "nvidia", "nvidia-nemo", "nvdli", "openai", "anthropics", "langchain-ai", "pgvector",
+    "vllm-project", "kserve", "llm-d", "kaito-project", "opendatahub-io", "instructlab",
+    "strands-agents", "openlit", "aquasecurity", "anchore", "falcosecurity", "sigstore",
+    "gitleaks", "bitnami-labs", "longhorn", "openebs", "rook", "kedacore", "knative",
+    "crossplane", "hashicorp", "opentofu", "pulumi", "ansible", "jenkins-x", "jenkinsci",
+    "tibcosoftware", "linkedin", "github", "features", "fission-ai", "humanlayer",
+    "indent-com", "org-b-emu", "sindresorhus",
+})
+
 # Word-boundary ecosystem classifiers (eliminates substring leaks such as
 # "aks" in "jailbreaks", "entra" in "centralized", "vpc" in GCP "VPC Service Controls",
 # and Google DORA engineering metrics vs. EU DORA regulation).
@@ -368,7 +390,13 @@ def extract_blueprints_catalog(index_md: str) -> List[Dict]:
                 r"\[[^\]]*🐙[^\]]*\]\((https://github\.com/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+)\)",
                 block,
             )
-            repos = list(dict.fromkeys(nubenetes_repos + tagged_repos))
+            personal_repos = list(dict.fromkeys(
+                f"https://github.com/{m.group(1)}/{m.group(2)}"
+                for m in re.finditer(r"https://github\.com/([A-Za-z0-9_.-]+)/([A-Za-z0-9_.-]+)", block)
+                if m.group(1).lower() not in _NON_PERSONAL_GITHUB_OWNERS
+            ))
+            repos = list(dict.fromkeys(nubenetes_repos + tagged_repos + personal_repos))
+            medium_articles = list(dict.fromkeys(_MEDIUM_PERSONAL_RE.findall(block)))
             videos_found = set(
                 v.replace("&amp;", "&")
                 for v in re.findall(
@@ -423,6 +451,8 @@ def extract_blueprints_catalog(index_md: str) -> List[Dict]:
                 "svg_count": len(svg_urls),
                 "deep_dive_url": deep_url,
                 "repo_urls": repos,
+                "personal_repo_urls": personal_repos,
+                "medium_article_urls": medium_articles,
                 "video_urls": videos,
                 "clouds": _classify_clouds(primary_text, full_card_text, cat_slug),
                 "roles": _classify_roles(primary_text, full_card_text, cat_slug),
@@ -559,6 +589,8 @@ def render_blueprints_gallery_md(catalog: List[Dict]) -> str:
         ("Multi-Diagram", "🖼️ Multi-SVG", lambda it: int(it.get("svg_count", 1)) > 1),
         ("Has Companion Video", "📺 Video Series", lambda it: bool(it.get("video_urls"))),
         ("Has GitHub Repo", "🐙 GitHub Repo", lambda it: bool(it.get("repo_urls"))),
+        ("GitHub Personal Repo", "👤 GitHub Personal Repo", lambda it: bool(it.get("personal_repo_urls"))),
+        ("Medium Personal Article", "✍️ Medium Personal Article", lambda it: bool(it.get("medium_article_urls"))),
     ]
     cloud_counts = {cf: sum(1 for it in catalog if cf in it["clouds"]) for cf in cloud_filters}
     role_counts = {rf: sum(1 for it in catalog if rf in it["roles"]) for rf in role_filters}
@@ -691,11 +723,21 @@ def render_blueprints_gallery_md(catalog: List[Dict]) -> str:
                 card_tags.append("Has Companion Video")
             if item.get("repo_urls"):
                 card_tags.append("Has GitHub Repo")
+            if item.get("personal_repo_urls"):
+                card_tags.append("GitHub Personal Repo")
+            if item.get("medium_article_urls"):
+                card_tags.append("Medium Personal Article")
             tags_joined = "|".join(card_tags)
             svgs_joined = "|".join(item["svg_urls"])
+            extra_source_tokens = " ".join(
+                list(item.get("personal_repo_urls") or [])
+                + list(item.get("medium_article_urls") or [])
+                + (["personal repo"] if item.get("personal_repo_urls") else [])
+                + (["medium article"] if item.get("medium_article_urls") else [])
+            )
             search_blob = (
                 f"{item['title']} {item['badge']} {item['summary']} {item['track_title']} "
-                f"{ctitle} {cslug} {' '.join(card_tags)}"
+                f"{ctitle} {cslug} {' '.join(card_tags)} {extra_source_tokens}"
             )
             lazy_attrs = "" if card_idx <= 2 else ' loading="lazy" decoding="async"'
             title_esc = html.escape(item["title"])
@@ -766,6 +808,11 @@ def render_blueprints_gallery_md(catalog: List[Dict]) -> str:
                 repo_esc = html.escape(item["repo_urls"][0], quote=True)
                 lines.append(
                     f'<a class="nb-bp-card__action" href="{repo_esc}" target="_blank" rel="noopener noreferrer">🐙 Repo ↗</a>'
+                )
+            if item.get("medium_article_urls"):
+                med_esc = html.escape(item["medium_article_urls"][0], quote=True)
+                lines.append(
+                    f'<a class="nb-bp-card__action" href="{med_esc}" target="_blank" rel="noopener noreferrer">✍️ Article ↗</a>'
                 )
             if item["video_urls"]:
                 vid_url = item["video_urls"][0]

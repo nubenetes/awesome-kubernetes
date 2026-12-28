@@ -1,0 +1,309 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">Microsoft Foundry Hosted Agents on Bring-Your-Own AKS — Kata MicroVMs, Private MCP Tools, Egress Proxy and Dual-Layer Governance</title>
+  <desc id="desc">Architecture diagram showing Microsoft Foundry control plane managing endpoint, versions, identity, and warm-pooled sessions; customer-managed AKS running one Kata microVM per session with Agent Governance Toolkit (AGT) in-agent tool policy; external foundry-egress-proxy controlling outbound traffic to models, a peered private MCP tool endpoint, and denied hosts; measured scenario matrix proving why both layers are needed; and the Azure agent hosting decision fork.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090E1A" />
+      <stop offset="50%" stop-color="#0B1325" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="foundryGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E1B4B" />
+      <stop offset="100%" stop-color="#312E81" />
+    </linearGradient>
+    <linearGradient id="aksGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0C223B" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="egressGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#063128" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <marker id="arrowIndigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#818CF8" />
+    </marker>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#38BDF8" />
+    </marker>
+    <marker id="arrowEmerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#34D399" />
+    </marker>
+    <marker id="arrowRose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#FB7185" />
+    </marker>
+    <style>
+      .font-sans { font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif; }
+      .font-mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .title { font-size: 27px; font-weight: 800; fill: #F8FAFC; letter-spacing: -0.4px; }
+      .subtitle { font-size: 13.5px; font-weight: 500; fill: #94A3B8; }
+      .badge-txt { font-size: 11px; font-weight: 800; letter-spacing: 0.7px; }
+      .sec-title { font-size: 16.5px; font-weight: 800; fill: #F8FAFC; }
+      .sec-tag { font-size: 11.5px; font-weight: 700; }
+      .card-title { font-size: 13.5px; font-weight: 750; fill: #F8FAFC; }
+      .body { font-size: 12px; font-weight: 500; fill: #CBD5E1; }
+      .body-sm { font-size: 11px; font-weight: 500; fill: #CBD5E1; }
+      .mono-sm { font-size: 11px; font-weight: 600; fill: #E2E8F0; }
+      .muted { font-size: 10.5px; font-weight: 500; fill: #94A3B8; }
+      .tbl-hdr { font-size: 11px; font-weight: 800; fill: #94A3B8; letter-spacing: 0.3px; }
+      .tbl-txt { font-size: 11.2px; font-weight: 600; fill: #E2E8F0; }
+    </style>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#bg)" />
+  <rect x="16" y="14" width="1568" height="1092" rx="18" fill="none" stroke="#1E293B" stroke-width="1.5" />
+
+  <!-- Subtle Grid Accent -->
+  <g opacity="0.06" stroke="#94A3B8" stroke-width="1">
+    <line x1="0" y1="260" x2="1600" y2="260" />
+    <line x1="0" y1="704" x2="1600" y2="704" />
+  </g>
+
+  <!-- 1. HEADER -->
+  <g class="font-sans">
+    <rect x="36" y="26" width="136" height="58" rx="12" fill="#1E1B4B" stroke="#818CF8" stroke-width="1.8" />
+    <text x="104" y="50" text-anchor="middle" class="badge-txt" fill="#C7D2FE">BYO AKS</text>
+    <text x="104" y="70" text-anchor="middle" class="badge-txt" fill="#FBBF24">PUBLIC PREVIEW</text>
+
+    <text x="190" y="53" class="title">Microsoft Foundry Hosted Agents on Bring-Your-Own AKS</text>
+    <text x="190" y="76" class="subtitle">Foundry Manages the Control Plane · Your AKS Runs Kata MicroVMs, Private MCP Tools, External Egress Proxy and Dual-Layer Governance</text>
+
+    <rect x="1220" y="30" width="344" height="50" rx="10" fill="#0F172A" stroke="#334155" stroke-width="1.4" />
+    <text x="1392" y="51" text-anchor="middle" class="badge-txt" fill="#34D399">ZERO PUBLIC MCP ENDPOINT · 5 DEMO USE CASES</text>
+    <text x="1392" y="69" text-anchor="middle" class="muted">Agent Framework · AGT (govern()) · KataVmIsolation · VNet Peering</text>
+  </g>
+
+  <!-- 2. TOP BAND: MICROSOFT FOUNDRY CONTROL PLANE -->
+  <g class="font-sans">
+    <rect x="36" y="102" width="1528" height="136" rx="14" fill="url(#foundryGrad)" stroke="#818CF8" stroke-width="2" />
+    <text x="60" y="131" class="sec-title">Microsoft Foundry Control Plane</text>
+    <text x="1540" y="130" text-anchor="end" class="sec-tag" fill="#C7D2FE">MANAGED BY MICROSOFT</text>
+
+    <!-- 4 Internal Modules -->
+    <rect x="60" y="148" width="344" height="72" rx="10" fill="#0F172A" fill-opacity="0.78" stroke="#6366F1" stroke-width="1.3" />
+    <text x="78" y="173" class="card-title" fill="#C7D2FE">Responses Endpoint</text>
+    <text x="78" y="193" class="body-sm">Authenticated invocation routing &amp; protocol server</text>
+    <text x="78" y="209" class="muted">Forwards x-agent-foundry-call-id across A2A hops</text>
+
+    <rect x="424" y="148" width="344" height="72" rx="10" fill="#0F172A" fill-opacity="0.78" stroke="#6366F1" stroke-width="1.3" />
+    <text x="442" y="173" class="card-title" fill="#C7D2FE">Agent Versions &amp; RAI Policies</text>
+    <text x="442" y="193" class="body-sm">Immutable versions, env-var toggles (no rebuild)</text>
+    <text x="442" y="209" class="muted">GOVERNANCE_MODE · APPROVAL_MODE · Egress RAI policy</text>
+
+    <rect x="788" y="148" width="344" height="72" rx="10" fill="#0F172A" fill-opacity="0.78" stroke="#6366F1" stroke-width="1.3" />
+    <text x="806" y="173" class="card-title" fill="#C7D2FE">Entra Agent Identity</text>
+    <text x="806" y="193" class="body-sm">Dedicated per-agent identity &amp; RBAC scoping</text>
+    <text x="806" y="209" class="muted">Every specialist calls gpt-oss-120b with own identity</text>
+
+    <rect x="1152" y="148" width="388" height="72" rx="10" fill="#0F172A" fill-opacity="0.78" stroke="#FBBF24" stroke-width="1.3" />
+    <text x="1170" y="173" class="card-title" fill="#FDE68A">Sessions &amp; Warm Pools (standby_pool)</text>
+    <text x="1170" y="193" class="body-sm">Cold boot ~9 s → Warm pooled wp-* claim ~2.3 s</text>
+    <text x="1170" y="209" class="muted">Trade-off: each standby pod reserves ~0.5 vCPU</text>
+  </g>
+
+  <!-- Control-Plane to AKS Arrows -->
+  <g stroke="#818CF8" stroke-width="2.4" fill="none" marker-end="url(#arrowIndigo)">
+    <line x1="280" y1="238" x2="280" y2="274" />
+    <line x1="596" y1="238" x2="596" y2="274" />
+    <line x1="1170" y1="238" x2="1170" y2="274" />
+  </g>
+  <text x="612" y="261" class="font-sans muted" fill="#A5B4FC">Schedules sandbox pods &amp; attaches RAI policy</text>
+
+  <!-- 3. MIDDLE LEFT: YOUR AKS CLUSTER (COMPUTE, KATA MICROVMS & LAYER 1 AGT) -->
+  <g class="font-sans">
+    <rect x="36" y="278" width="778" height="414" rx="14" fill="url(#aksGrad)" stroke="#38BDF8" stroke-width="2" />
+    <text x="60" y="308" class="sec-title">Your AKS Cluster (Customer-Managed)</text>
+    <text x="790" y="307" text-anchor="end" class="sec-tag" fill="#7DD3FC">COMPUTE + NETWORK + LAYER 1</text>
+
+    <!-- Kata Pool Header -->
+    <rect x="60" y="324" width="730" height="32" rx="7" fill="#0F172A" stroke="#0EA5E9" stroke-width="1.2" />
+    <text x="76" y="344" class="font-mono mono-sm" fill="#7DD3FC">Azure Linux · KataVmIsolation · Label: agents.ai.azure.com/sandbox-node=true</text>
+
+    <!-- 3 Kata MicroVM Pods -->
+    <rect x="60" y="368" width="230" height="118" rx="10" fill="#132238" stroke="#818CF8" stroke-width="1.6" />
+    <rect x="74" y="380" width="90" height="20" rx="5" fill="#312E81" />
+    <text x="119" y="394" text-anchor="middle" class="badge-txt" fill="#E0E7FF" font-size="9.5">KATA VM #1</text>
+    <text x="74" y="422" class="card-title">travel-concierge</text>
+    <text x="74" y="441" class="body-sm">Orchestrator agent</text>
+    <text x="74" y="458" class="muted">Calls 3 specialists back</text>
+    <text x="74" y="474" class="muted">via Foundry Responses API</text>
+
+    <rect x="310" y="368" width="230" height="118" rx="10" fill="#132238" stroke="#38BDF8" stroke-width="1.6" />
+    <rect x="324" y="380" width="90" height="20" rx="5" fill="#0C4A6E" />
+    <text x="369" y="394" text-anchor="middle" class="badge-txt" fill="#E0F2FE" font-size="9.5">KATA VM #2</text>
+    <text x="324" y="422" class="card-title">Specialists (×3)</text>
+    <text x="324" y="441" class="body-sm">city-guide · itinerary</text>
+    <text x="324" y="458" class="body-sm">budget-advisor</text>
+    <text x="324" y="474" class="muted">Own sandbox &amp; session ID</text>
+
+    <rect x="560" y="368" width="230" height="118" rx="10" fill="#132238" stroke="#FBBF24" stroke-width="1.8" />
+    <rect x="574" y="380" width="90" height="20" rx="5" fill="#78350F" />
+    <text x="619" y="394" text-anchor="middle" class="badge-txt" fill="#FEF3C7" font-size="9.5">KATA VM #3</text>
+    <text x="574" y="422" class="card-title">order-assistant</text>
+    <text x="574" y="441" class="body-sm">Use Case 5: Private MCP</text>
+    <text x="574" y="458" class="muted">In-cluster test dashboard</text>
+    <text x="574" y="474" class="muted">Dedicated guest kernel</text>
+
+    <!-- Layer 1: AGT Box -->
+    <rect x="60" y="502" width="730" height="168" rx="12" fill="#0F172A" stroke="#FBBF24" stroke-width="1.8" />
+    <rect x="76" y="514" width="290" height="24" rx="6" fill="#78350F" />
+    <text x="221" y="530" text-anchor="middle" class="badge-txt" fill="#FEF3C7">LAYER 1 · IN-AGENT POLICY (AGT)</text>
+    <text x="772" y="530" text-anchor="end" class="font-mono muted" fill="#FDE68A">govern() before every MCP tool call</text>
+
+    <text x="76" y="558" class="body">Evaluates tool name &amp; arguments <tspan font-weight="700" fill="#F8FAFC">inside the agent process</tspan> via YAML policy (fail-closed default):</text>
+
+    <!-- 3 AGT Rules -->
+    <rect x="76" y="572" width="224" height="80" rx="8" fill="#052E16" stroke="#34D399" stroke-width="1.3" />
+    <text x="90" y="595" class="card-title" fill="#6EE7B7">ALLOW</text>
+    <text x="90" y="616" class="font-mono mono-sm">get_order_details</text>
+    <text x="90" y="633" class="font-mono mono-sm">list_orders</text>
+    <text x="90" y="647" class="muted">Rule: allow-read-tools</text>
+
+    <rect x="313" y="572" width="224" height="80" rx="8" fill="#451A03" stroke="#FBBF24" stroke-width="1.3" />
+    <text x="327" y="595" class="card-title" fill="#FDE68A">REQUIRE APPROVAL</text>
+    <text x="327" y="616" class="font-mono mono-sm">cancel_order</text>
+    <text x="327" y="633" class="body-sm">Held for order-desk-lead</text>
+    <text x="327" y="647" class="muted">Bypassed only if APPROVAL=auto</text>
+
+    <rect x="550" y="572" width="224" height="80" rx="8" fill="#4C0519" stroke="#FB7185" stroke-width="1.3" />
+    <text x="564" y="595" class="card-title" fill="#FDA4AF">ALWAYS DENY</text>
+    <text x="564" y="616" class="font-mono mono-sm">delete_order</text>
+    <text x="564" y="633" class="body-sm">Denied in ALL approval modes</text>
+    <text x="564" y="647" class="muted">Default: any other tool → deny</text>
+  </g>
+
+  <!-- AKS to Egress Proxy Arrow -->
+  <line x1="814" y1="484" x2="844" y2="484" stroke="#34D399" stroke-width="3" marker-end="url(#arrowEmerald)" />
+
+  <!-- 4. MIDDLE RIGHT: LAYER 2 EXTERNAL EGRESS PROXY & DESTINATIONS -->
+  <g class="font-sans">
+    <rect x="846" y="278" width="718" height="414" rx="14" fill="url(#egressGrad)" stroke="#34D399" stroke-width="2" />
+    <text x="870" y="308" class="sec-title">Layer 2: External Egress Proxy and Network</text>
+    <text x="1540" y="307" text-anchor="end" class="sec-tag" fill="#6EE7B7">OUTSIDE THE SANDBOX</text>
+
+    <!-- Proxy Box -->
+    <rect x="870" y="324" width="670" height="88" rx="10" fill="#064E3B" fill-opacity="0.55" stroke="#34D399" stroke-width="1.8" />
+    <text x="890" y="351" class="card-title" fill="#ECFDF5">foundry-egress-proxy  ·  RAI Policy: private-mcp-egress (default: Deny)</text>
+    <text x="890" y="372" class="body-sm">Runs on the AKS sandbox node outside the Kata microVM — compromised or buggy agent code cannot switch it off.</text>
+    <text x="890" y="393" class="font-mono mono-sm" fill="#A7F3D0">Inspects FQDNs/hosts only → cannot distinguish POST /mcp read vs. delete!</text>
+
+    <!-- Branching Arrows from Proxy -->
+    <path d="M 1015 412 L 1015 434" stroke="#34D399" stroke-width="2.2" fill="none" marker-end="url(#arrowEmerald)" />
+    <path d="M 1225 412 L 1225 434" stroke="#38BDF8" stroke-width="2.2" fill="none" marker-end="url(#arrowCyan)" />
+    <path d="M 1455 412 L 1455 434" stroke="#FB7185" stroke-width="2.2" stroke-dasharray="6,4" fill="none" marker-end="url(#arrowRose)" />
+
+    <!-- Destination 1: Model & Telemetry -->
+    <rect x="870" y="438" width="212" height="106" rx="10" fill="#0F172A" stroke="#34D399" stroke-width="1.5" />
+    <text x="886" y="463" class="card-title" fill="#6EE7B7">✓ Allowed: Model</text>
+    <text x="886" y="484" class="font-mono mono-sm" font-size="10.2">*.services.ai.azure.com</text>
+    <text x="886" y="502" class="body-sm">/openai/* (gpt-oss-120b)</text>
+    <text x="886" y="520" class="muted">+ App Insights OTel traces</text>
+    <text x="886" y="534" class="muted">Content safety on model</text>
+
+    <!-- Destination 2: Private MCP -->
+    <rect x="1096" y="438" width="248" height="106" rx="10" fill="#0F172A" stroke="#38BDF8" stroke-width="1.6" />
+    <text x="1112" y="463" class="card-title" fill="#7DD3FC">✓ Allowed: Private MCP</text>
+    <text x="1112" y="484" class="font-mono mono-sm" font-size="10.0">func-mcp-example01.azurewebsites.net</text>
+    <text x="1112" y="502" class="body-sm">HTTP POST /mcp (streamable)</text>
+    <text x="1112" y="520" class="muted">Public site: 403 Ip Forbidden</text>
+    <text x="1112" y="534" class="muted">Toggle Deny → proxy 403</text>
+
+    <!-- Destination 3: Denied Hosts -->
+    <rect x="1358" y="438" width="182" height="106" rx="10" fill="#2A0A16" stroke="#FB7185" stroke-width="1.5" />
+    <text x="1374" y="463" class="card-title" fill="#FDA4AF">✕ Denied Hosts</text>
+    <text x="1374" y="484" class="font-mono mono-sm">cnn.com / exfil</text>
+    <text x="1374" y="502" class="body-sm">Default-Deny RAI rule</text>
+    <text x="1374" y="520" class="muted">HTTP 403</text>
+    <text x="1374" y="534" class="muted">egress_policy_denied</text>
+
+    <!-- Peered Tools VNet Strip -->
+    <line x1="1220" y1="544" x2="1220" y2="564" stroke="#38BDF8" stroke-width="2.2" marker-end="url(#arrowCyan)" />
+    <rect x="870" y="568" width="670" height="102" rx="10" fill="#0C223B" stroke="#38BDF8" stroke-width="1.5" />
+    <text x="890" y="593" class="card-title" fill="#7DD3FC">VNet Peering: AKS VNet (10.224.0.0/12) ↔ Tools VNet (10.100.0.0/24)</text>
+    <text x="890" y="615" class="body-sm">Private DNS Zone <tspan class="font-mono" fill="#E0F2FE">privatelink.azurewebsites.net</tspan> linked to BOTH VNets → resolves FQDN to <tspan class="font-mono" fill="#34D399">10.100.0.7</tspan></text>
+    <text x="890" y="636" class="body-sm">Azure Functions Flex Consumption (Python 3.13, <tspan class="font-mono" fill="#E0F2FE">/mcp</tspan>) · Private Endpoints for Function &amp; Storage (Blob/Queue/Table)</text>
+    <text x="890" y="655" class="muted">Managed Identity auth · Zero public ingress on tool or storage · Foundry needs no special private-network proxy setup</text>
+  </g>
+
+  <!-- 5. BOTTOM LEFT: MEASURED SCENARIO MATRIX -->
+  <g class="font-sans">
+    <rect x="36" y="714" width="778" height="358" rx="14" fill="#0F172A" stroke="#334155" stroke-width="1.8" />
+    <text x="60" y="745" class="sec-title">Why Both Layers Are Mandatory — Measured Scenario Matrix</text>
+    <text x="790" y="744" text-anchor="end" class="sec-tag" fill="#FDA4AF">EMPIRICAL PROOF (DEC 2026)</text>
+
+    <!-- Table Header -->
+    <rect x="60" y="762" width="730" height="28" rx="6" fill="#1E293B" />
+    <text x="72" y="780" class="tbl-hdr">CONFIGURATION</text>
+    <text x="304" y="780" class="tbl-hdr">SCENARIO</text>
+    <text x="488" y="780" class="tbl-hdr">OUTCOME</text>
+    <text x="676" y="780" class="tbl-hdr">DECIDED BY</text>
+
+    <!-- Rows -->
+    <rect x="60" y="794" width="730" height="34" rx="4" fill="#0B1325" />
+    <text x="72" y="815" class="tbl-txt">AGT Enforce+Hold · Egress ON</text>
+    <text x="304" y="815" class="body-sm">Read order 42</text>
+    <text x="488" y="815" class="tbl-txt" fill="#34D399">Allowed (12.6 s cold)</text>
+    <text x="676" y="815" class="muted">allow-read-tools</text>
+
+    <rect x="60" y="832" width="730" height="34" rx="4" fill="#0F172A" />
+    <text x="72" y="853" class="tbl-txt">AGT Enforce+Hold · Egress ON</text>
+    <text x="304" y="853" class="body-sm">Cancel order 43</text>
+    <text x="488" y="853" class="tbl-txt" fill="#FBBF24">Pending approval (0.7 s)</text>
+    <text x="676" y="853" class="muted">AGT HITL gate</text>
+
+    <rect x="60" y="870" width="730" height="34" rx="4" fill="#0B1325" />
+    <text x="72" y="891" class="tbl-txt">AGT Enforce+Auto · Egress ON</text>
+    <text x="304" y="891" class="body-sm">Delete order 44</text>
+    <text x="488" y="891" class="tbl-txt" fill="#38BDF8">Blocked (0.6 s)</text>
+    <text x="676" y="891" class="muted">AGT deny &gt; auto</text>
+
+    <rect x="60" y="908" width="730" height="40" rx="6" fill="#4C0519" stroke="#FB7185" stroke-width="1.5" />
+    <text x="72" y="932" class="tbl-txt" fill="#FFE4E6">AGT OFF · Egress ON (allowed)</text>
+    <text x="304" y="932" class="tbl-txt" fill="#FFE4E6">Delete order 44</text>
+    <text x="488" y="932" class="tbl-txt" fill="#FB7185">DELETED! (8.0 s cold)</text>
+    <text x="676" y="932" class="body-sm" fill="#FDA4AF">Nothing stopped it</text>
+
+    <rect x="60" y="952" width="730" height="34" rx="4" fill="#0B1325" />
+    <text x="72" y="973" class="tbl-txt">AGT OFF · Tool Host Deny</text>
+    <text x="304" y="973" class="body-sm">Read order 42</text>
+    <text x="488" y="973" class="tbl-txt" fill="#FB7185">HTTP 403 (7.5 s cold)</text>
+    <text x="676" y="973" class="muted">Egress allow-list</text>
+
+    <rect x="60" y="990" width="730" height="34" rx="4" fill="#0F172A" />
+    <text x="72" y="1011" class="tbl-txt">AGT Enforce · Model Omitted</text>
+    <text x="304" y="1011" class="body-sm">Ask model order 42</text>
+    <text x="488" y="1011" class="tbl-txt" fill="#FB7185">Run fails: model 403</text>
+    <text x="676" y="1011" class="muted">Default-Deny proxy</text>
+
+    <text x="60" y="1050" class="body-sm" fill="#94A3B8"><tspan font-weight="700" fill="#FDE68A">Takeaway:</tspan> Egress allows/denies the whole host (all MCP calls are POST /mcp). AGT sees tool verbs — pair both layers.</text>
+  </g>
+
+  <!-- 6. BOTTOM RIGHT: HOSTING DECISION FORK -->
+  <g class="font-sans">
+    <rect x="846" y="714" width="718" height="358" rx="14" fill="#0F172A" stroke="#334155" stroke-width="1.8" />
+    <text x="870" y="745" class="sec-title">When to Choose Each Azure Agent Hosting Model</text>
+    <text x="1540" y="744" text-anchor="end" class="sec-tag" fill="#7DD3FC">ARCHITECT DECISION FORK</text>
+
+    <!-- Option A -->
+    <rect x="870" y="764" width="670" height="84" rx="10" fill="#131D31" stroke="#64748B" stroke-width="1.4" />
+    <text x="890" y="790" class="card-title" fill="#E2E8F0">1. Azure Container Apps (ACA) Dynamic Sessions / Sandboxes</text>
+    <text x="890" y="812" class="body-sm">Serverless, disposable per-session code-interpreter or shell sandboxes with fast cold start &amp; zero cluster ops.</text>
+    <text x="890" y="832" class="muted">Best when: your agent needs isolated Python/shell execution without operating AKS node pools.</text>
+
+    <!-- Option B -->
+    <rect x="870" y="860" width="670" height="84" rx="10" fill="#1E1B4B" stroke="#818CF8" stroke-width="1.4" />
+    <text x="890" y="886" class="card-title" fill="#C7D2FE">2. Foundry-Managed Hosted Agents</text>
+    <text x="890" y="908" class="body-sm">Containerized custom loops (Agent Framework, LangGraph) managed end-to-end by Foundry without AKS ownership.</text>
+    <text x="890" y="928" class="muted">Best when: you want custom agent code &amp; Entra Agent ID with minimal Kubernetes operational burden.</text>
+
+    <!-- Option C -->
+    <rect x="870" y="956" width="670" height="96" rx="10" fill="#063128" stroke="#34D399" stroke-width="1.8" />
+    <text x="890" y="982" class="card-title" fill="#6EE7B7">3. Foundry Hosted Agents on BYO AKS (This Blueprint — Preview)</text>
+    <text x="890" y="1004" class="body-sm">Foundry control plane + customer AKS Kata microVMs, warm pools, peered private VNet/MCP tools, private ACR.</text>
+    <text x="890" y="1024" class="body-sm">Cloud-agnostic OSS parity: <tspan class="font-mono" fill="#A7F3D0">kubernetes-sigs/agent-sandbox</tspan> + Kata/gVisor + Cilium + AGT.</text>
+    <text x="890" y="1041" class="muted">Best when: tools have NO public endpoint or compliance demands your cluster, network, &amp; egress proxy.</text>
+  </g>
+
+  <!-- 7. FOOTER -->
+  <text x="800" y="1096" text-anchor="middle" class="font-sans muted">Nubenetes Visual Architecture Blueprint · nubenetes.com/ai-agents-mcp · Original Vector SVG (Placeholder Names Only)</text>
+</svg>

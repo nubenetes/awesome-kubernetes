@@ -71,6 +71,14 @@ Shipping a prototype AI agent requires an LLM, a prompt, and a few tool bindings
 
 </center>
 
+<center markdown="1">
+
+[![Microsoft Foundry Hosted Agents on Bring-Your-Own AKS — Kata MicroVMs, Private MCP Tools, Egress Proxy and Dual-Layer Governance by Nubenetes](images/nubenetes_microsoft_foundry_byo_aks_kata_agt_mcp.svg)](images/nubenetes_microsoft_foundry_byo_aks_kata_agt_mcp.svg)
+
+</center>
+
+> **Visual Blueprint — Microsoft Foundry Hosted Agents on Bring-Your-Own AKS (Public Preview):** Explore the co-owned Foundry control plane + customer-managed AKS `KataVmIsolation` architecture, warm pools (`standby_pool`), VNet-peered private MCP tools (`10.100.0.7`), and why pairing in-agent **Agent Governance Toolkit (AGT)** with the external **`foundry-egress-proxy`** is mandatory (`delete_order` succeeded when AGT was switched off). Read the [full V2 blueprint &amp; measured scenario matrix](/ai-agents-mcp/#architectural-blueprint-microsoft-foundry-hosted-agents-on-bring-your-own-aks-kata-microvms-private-mcp-tools-egress-proxy-and-dual-layer-governance), the [5-use-case GitHub repo (`MIT`)](https://github.com/lyantovski/foundry-hosted-agents-on-aks), and [Lior Yantovski's Medium walkthrough](https://medium.com/@lioryantovski/microsoft-foundry-hosted-agents-on-aks-bring-your-own-aks-cluster-foundry-will-provide-a-control-de64326331a6).
+
 **Zero-Trust Request Path, 2026 Enterprise Upgrades and Autonomy Spectrum**:
 
 While pairing **[FastAPI](https://fastapi.tiangolo.com/)** with **[LangGraph](https://langchain-ai.github.io/langgraph/)** provides a clean stateful orchestration foundation, enterprise production systems upgrade the basic request path across five critical controls:
