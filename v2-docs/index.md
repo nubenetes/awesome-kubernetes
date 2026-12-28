@@ -199,15 +199,29 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 
 <div class="trending-section">
 <div class="trending-lane">
-<div class="trending-section__title">🔥 Trending Now — Cloud Native Intelligence <span class="trending-section__updated">Updated Dec 21, 2026</span></div>
+<div class="trending-section__title">🔥 Trending Now — Cloud Native Intelligence <span class="trending-section__updated">Updated Dec 28, 2026</span></div>
 <input type="checkbox" id="trend-expand-now" class="trending-toggle">
 <div class="trending-grid">
 <div class="trending-card">
-  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
-  <div class="trending-card__category"><a href="/kubernetes-backup-migrations/">Data, Messaging &amp; Storage →</a></div>
-  <div class="trending-card__title"><a href="https://github.com/velero-io/velero/releases/tag/v1.19.0">Velero v1.19.0</a></div>
-  <div class="trending-card__meta">2026-12-13 · 10.4k★</div>
-  <div class="trending-card__why">Velero v1.19.0 introduces native CSI Changed Block Tracking (CBT) and block-level incremental backups while deprecating legacy Restic paths.</div>
+  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL <span class="trending-card__new">🆕 NEW</span></div>
+  <div class="trending-card__category"><a href="/lakehouse-data-platforms/">Data, Messaging &amp; Storage →</a></div>
+  <div class="trending-card__title"><a href="https://iceberg.apache.org/docs/latest">Apache Iceberg Documentation</a></div>
+  <div class="trending-card__meta">2026-12-27 · 🌟🌟🌟🌟🌟</div>
+  <div class="trending-card__why">Establishes the foundational standard for open table formats enabling ACID transactions and time travel in cloud native data architectures.</div>
+</div>
+<div class="trending-card">
+  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL <span class="trending-card__new">🆕 NEW</span></div>
+  <div class="trending-card__category"><a href="/nutanix/">Americas →</a></div>
+  <div class="trending-card__title"><a href="https://www.nutanix.com/products/kubernetes-management-platform">Nutanix Kubernetes Platform (NKP)</a></div>
+  <div class="trending-card__meta">2026-12-27 · 🌟🌟🌟🌟🌟</div>
+  <div class="trending-card__why">Nutanix Kubernetes Platform (NKP) delivers enterprise CNCF-conformant multi-cluster fleet management across hybrid infrastructure.</div>
+</div>
+<div class="trending-card">
+  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL <span class="trending-card__new">🆕 NEW</span></div>
+  <div class="trending-card__category"><a href="/vmware-exit-virtualization/">Virtualization &amp; Private Cloud →</a></div>
+  <div class="trending-card__title"><a href="https://www.redhat.com/en/technologies/cloud-computing/openshift/virtualization">Red Hat OpenShift Virtualization Official Portal</a></div>
+  <div class="trending-card__meta">2026-12-25 · 🌟🌟🌟🌟🌟</div>
+  <div class="trending-card__why">Establishes OpenShift Virtualization as a primary enterprise platform for running VMs side-by-side with containers.</div>
 </div>
 <div class="trending-card">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
@@ -221,7 +235,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <div class="trending-card__category"><a href="/kubernetes-operators-controllers/">Kubernetes &amp; Orchestration →</a></div>
   <div class="trending-card__title"><a href="https://github.com/clastix/kamaji">clastix/kamaji: Build and operate Kubernetes at scale with Control-Plane-as-Pods</a></div>
   <div class="trending-card__meta">2026-12-13 · 2.1k★</div>
-  <div class="trending-card__why">Kamaji transforms management clusters into high-density KaaS control plane factories by running tenant control planes as pods.</div>
+  <div class="trending-card__why">Kamaji revolutionizes high-density Kubernetes-as-a-Service by running control planes as lightweight pods.</div>
 </div>
 <div class="trending-card">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
@@ -235,7 +249,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <div class="trending-card__category"><a href="/kubernetes-security/">Security &amp; Compliance →</a></div>
   <div class="trending-card__title"><a href="https://github.com/kyverno/kyverno/releases/tag/v1.20.0">Kyverno v1.20.0</a></div>
   <div class="trending-card__meta">2026-12-13 · 8.4k★</div>
-  <div class="trending-card__why">Kyverno v1.20.0 introduces a major milestone unified CEL-only policy architecture and critical CVE remediation.</div>
+  <div class="trending-card__why">Kyverno v1.20.0 establishes CEL-based policy types as the primary standard, significantly modernizing native admission control.</div>
 </div>
 <div class="trending-card">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
@@ -249,21 +263,28 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <div class="trending-card__category">Spain</div>
   <div class="trending-card__title"><a href="https://www.youtube.com/shorts/f4t9I7E9PNg">When Kubernetes Actually Saves 30–55%: Karpenter Spot, KEDA & OpenCost</a></div>
   <div class="trending-card__meta">2026-12-09 · 🌟🌟🌟🌟🌟</div>
-  <div class="trending-card__why">Defines enterprise financial optimization for large Kubernetes fleets utilizing Karpenter, KEDA, and OpenCost.</div>
+  <div class="trending-card__why">Demonstrates enterprise FinOps efficiency by using Karpenter and KEDA to optimize Kubernetes workloads at scale.</div>
 </div>
-<div class="trending-card">
+<div class="trending-card trending-card--extra">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
   <div class="trending-card__category"><a href="/python/">Python, Java &amp; Developer Ecosystem →</a></div>
   <div class="trending-card__title"><a href="https://simonwillison.net/2026/Dec/1/ty">ty 1.0</a></div>
   <div class="trending-card__meta">2026-12-06 · 🌟🌟🌟</div>
   <div class="trending-card__why">Astral's 1.0 release of ty brings an ultra-fast Rust-based static type checker and language server to the Python ecosystem, drastically accelerating enterprise CI/CD pipelines.</div>
 </div>
-<div class="trending-card">
+<div class="trending-card trending-card--extra">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
-  <div class="trending-card__category"><a href="/kubernetes-on-premise/">Virtualization &amp; Private Cloud →</a></div>
-  <div class="trending-card__title"><a href="https://www.cncf.io/blog/2026/12/03/rebuilding-2500-vm-test-lab-on-kubevirt">Rebuilding a 2,500-VM test lab on KubeVirt: Keeping IPMI provisioning with KubeVirtBMC</a></div>
+  <div class="trending-card__category"><a href="/azure/">Azure →</a></div>
+  <div class="trending-card__title"><a href="https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era">Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era</a></div>
   <div class="trending-card__meta">2026-12-06 · 🌟🌟🌟</div>
-  <div class="trending-card__why">Demonstrates enterprise-scale migration from legacy VMware vSphere to KubeVirt across thousands of VMs, validating cloud-native virtualization at scale.</div>
+  <div class="trending-card__why">General availability of ARM-based Cobalt 200 VMs introduces high-performance custom silicon with native AKS support.</div>
+</div>
+<div class="trending-card trending-card--extra">
+  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
+  <div class="trending-card__category"><a href="/mlops/">MLOps &amp; Data Science →</a></div>
+  <div class="trending-card__title"><a href="https://developer.nvidia.com/blog/keep-distributed-training-running-with-automated-workload-recovery">Keep Distributed Training Running with Automated Workload Recovery</a></div>
+  <div class="trending-card__meta">2026-12-06 · 🌟🌟🌟</div>
+  <div class="trending-card__why">Delivers an Apache 2.0 control-plane service automating failure detection, node isolation, and checkpoint restarts for distributed AI training.</div>
 </div>
 <div class="trending-card trending-card--extra">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
@@ -277,7 +298,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <div class="trending-card__category"><a href="/eu-sovereign-cloud/">European Sovereign Cloud →</a></div>
   <div class="trending-card__title"><a href="https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/production-touch-ledger-ptl-verifiable-records-for-operator/ba-p/4573858">Production Touch Ledger (PTL): Verifiable records for operator transparency in the Sovereign Cloud</a></div>
   <div class="trending-card__meta">2026-12-06 · 🌟🌟🌟</div>
-  <div class="trending-card__why">Microsoft introduces Production Touch Ledger for verifiable audit trails of remote operator access in EU sovereign cloud regions.</div>
+  <div class="trending-card__why">Microsoft's Production Touch Ledger establishes an append-only verifiable audit trail for remote operator access in EU sovereign cloud regions.</div>
 </div>
 <div class="trending-card trending-card--extra">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
@@ -287,32 +308,11 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <div class="trending-card__why">Uniting Slurm batch scheduling with Kubernetes container orchestration on a single GPU fleet directly addresses the core multi-tenant management challenge of modern AI clouds.</div>
 </div>
 <div class="trending-card trending-card--extra">
-  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
-  <div class="trending-card__category"><a href="/elearning/">Certification &amp; Training →</a></div>
-  <div class="trending-card__title"><a href="https://www.nvidia.com/en-us/training/academy/course-detail/?id=course:15140020">NVIDIA AI Enterprise Deployment on BareMetal Kubernetes</a></div>
-  <div class="trending-card__meta">2026-11-25 · 🌟🌟🌟🌟🌟</div>
-  <div class="trending-card__why">Provides essential bare-metal Kubernetes training for deploying NVIDIA AI Enterprise stacks and GPU operators.</div>
-</div>
-<div class="trending-card trending-card--extra">
-  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
-  <div class="trending-card__category"><a href="/ocp5/">OpenShift / Red Hat →</a></div>
-  <div class="trending-card__title"><a href="https://www.redhat.com/en/blog/announcing-red-hat-openshift-5">Announcing Red Hat OpenShift 5</a></div>
-  <div class="trending-card__meta">2026-11-22 · 🌟🌟🌟</div>
-  <div class="trending-card__why">Announces the official engineering launch of OpenShift 5, bringing Kubernetes 1.36, OLM v1, and agentic workflows to enterprise hybrid cloud.</div>
-</div>
-<div class="trending-card trending-card--extra">
-  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
-  <div class="trending-card__category"><a href="/neoclouds-apac/">Asia-Pacific →</a></div>
-  <div class="trending-card__title"><a href="https://www.softbank.jp/en">SoftBank Sovereign AI Data Center Initiative</a></div>
-  <div class="trending-card__meta">2026-11-22 · 🌟🌟🌟</div>
-  <div class="trending-card__why">SoftBank's deployment of Blackwell/GB200 AI factories and distributed AI-RAN compute nodes fundamentally reshapes sovereign telco-cloud infrastructure across Japan.</div>
-</div>
-<div class="trending-card trending-card--extra">
-  <div class="trending-card__impact trending-card__impact--high">🟡 HIGH</div>
-  <div class="trending-card__category"><a href="/cloud-arch-diagrams/">Architecture &amp; Microservices →</a></div>
-  <div class="trending-card__title"><a href="https://github.com/Agents365-ai/drawio-skill">drawio-skill: AI Agent Skill for Editable and CI-Tested Architecture Diagrams</a></div>
-  <div class="trending-card__meta">2026-12-13 · 11.3k★</div>
-  <div class="trending-card__why">Enables AI agents to automatically convert source code, Terraform, and Kubernetes configs into layout-preserving, CI-tested architecture diagrams.</div>
+  <div class="trending-card__impact trending-card__impact--high">🟡 HIGH <span class="trending-card__new">🆕 NEW</span></div>
+  <div class="trending-card__category"><a href="/GoogleCloudPlatform/">GCP, OCI &amp; Others →</a></div>
+  <div class="trending-card__title"><a href="https://docs.cloud.google.com/architecture/framework/perspectives/agentic-ai/reliability">Google Cloud Well-Architected Framework — Agentic AI Perspective: Reliability</a></div>
+  <div class="trending-card__meta">2026-12-28 · 🌟🌟🌟🌟🌟</div>
+  <div class="trending-card__why">Establishes Google Cloud architectural standards for engineering fault-tolerant, production-grade autonomous agent topologies.</div>
 </div>
 </div>
 <label for="trend-expand-now" class="trending-showmore"><span class="trending-showmore__more">▼ Show 7 more</span><span class="trending-showmore__less">▲ Show less</span></label>
@@ -324,37 +324,30 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 <div class="trending-card">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
   <div class="trending-card__category"><a href="/ai-agents-mcp/">AI &amp; Agents →</a></div>
-  <div class="trending-card__title"><a href="https://github.com/microsoft/agent-framework">Microsoft Agent Framework</a></div>
-  <div class="trending-card__meta">2026-11-05 · 14.5k★</div>
-  <div class="trending-card__why">Unifies Semantic Kernel and AutoGen into a core enterprise multi-language SDK and runtime framework.</div>
+  <div class="trending-card__title"><a href="https://github.com/vllm-project/vllm">vLLM on Kubernetes</a></div>
+  <div class="trending-card__meta">2026-11-02 · 96.2k★</div>
+  <div class="trending-card__why">Standardizes memory-efficient LLM serving using PagedAttention natively on Kubernetes clusters.</div>
 </div>
 <div class="trending-card">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
   <div class="trending-card__category"><a href="/terraform/">Infrastructure as Code →</a></div>
   <div class="trending-card__title"><a href="https://github.com/opentofu/opentofu">OpenTofu Official GitHub Repository</a></div>
   <div class="trending-card__meta">2026-11-02 · 30.7k★</div>
-  <div class="trending-card__why">OpenTofu serves as the Linux Foundation-governed open-source standard for IaC, offering native state encryption and addressing critical industry licensing shifts.</div>
+  <div class="trending-card__why">OpenTofu represents a major industry paradigm shift and fork for open-source Infrastructure as Code governance under the Linux Foundation.</div>
 </div>
 <div class="trending-card">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
   <div class="trending-card__category"><a href="/container-managers/">Containers &amp; Runtime →</a></div>
   <div class="trending-card__title"><a href="https://github.com/containerd/containerd">containerd - An open and reliable container runtime</a></div>
   <div class="trending-card__meta">2026-10-31 · 21.4k★</div>
-  <div class="trending-card__why">containerd serves as the core industry-standard container runtime powering modern Kubernetes and cloud-native infrastructure.</div>
+  <div class="trending-card__why">containerd remains the foundational industry-standard container runtime powering the vast majority of modern Kubernetes deployments.</div>
 </div>
 <div class="trending-card">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
   <div class="trending-card__category"><a href="/jenkins-alternatives/">CI/CD &amp; GitOps →</a></div>
   <div class="trending-card__title"><a href="https://github.com/dagger/dagger">dagger/dagger: Dagger is a portable devkit for CICD</a></div>
   <div class="trending-card__meta">2026-11-01 · 16.6k★</div>
-  <div class="trending-card__why">Dagger introduces a portable, BuildKit-backed CI/CD engine that enables writing reliable pipelines in general-purpose languages like Go and TypeScript.</div>
-</div>
-<div class="trending-card">
-  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
-  <div class="trending-card__category"><a href="/kubernetes-autoscaling/">Kubernetes &amp; Orchestration →</a></div>
-  <div class="trending-card__title"><a href="https://github.com/kubernetes/autoscaler/tree/master/cluster-autoscaler">kubernetes: Kubernetes Cluster Autoscaler</a></div>
-  <div class="trending-card__meta">2026-11-05 · 9k★</div>
-  <div class="trending-card__why">Cluster Autoscaler remains the vital core component for dynamically managing cloud infrastructure based on workloads.</div>
+  <div class="trending-card__why">Dagger provides a portable, code-first CI/CD engine built on BuildKit that transforms how teams write reproducible pipelines in general-purpose languages.</div>
 </div>
 <div class="trending-card">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
@@ -363,26 +356,33 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <div class="trending-card__meta">2026-11-05 · 5.4k★</div>
   <div class="trending-card__why">Mirrord fundamentally transforms local Kubernetes development by securely routing remote cluster traffic straight to local processes without rebuilding images.</div>
 </div>
+<div class="trending-card">
+  <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
+  <div class="trending-card__category"><a href="/devops-tools/">DevOps &amp; Culture →</a></div>
+  <div class="trending-card__title"><a href="https://github.com/devtron-labs/devtron">Devtron</a></div>
+  <div class="trending-card__meta">2026-10-30 · 5.6k★</div>
+  <div class="trending-card__why">Consolidates Kubernetes CI/CD, GitOps, and observability into a single open-source platform, directly impacting enterprise cloud-native delivery.</div>
+</div>
 <div class="trending-card trending-card--extra">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
-  <div class="trending-card__category"><a href="/azure/">Azure →</a></div>
-  <div class="trending-card__title"><a href="https://github.com/microsoft/azurelinux">CBL-Mariner</a></div>
-  <div class="trending-card__meta">2026-11-05 · 5.4k★</div>
-  <div class="trending-card__why">Provides a lightweight, container-optimized OS designed for minimal footprint and maximum security inside AKS.</div>
+  <div class="trending-card__category"><a href="/kubernetes/">Kubernetes &amp; Orchestration →</a></div>
+  <div class="trending-card__title"><a href="https://github.com/kubernetes-sigs/kueue">kubernetes-sigs/kueue: Kubernetes-native Job Queueing</a></div>
+  <div class="trending-card__meta">2026-11-05 · 3.1k★</div>
+  <div class="trending-card__why">Kueue introduces essential Kubernetes-native batch scheduling and job queueing for enterprise AI/ML workloads.</div>
 </div>
 <div class="trending-card trending-card--extra">
   <div class="trending-card__impact trending-card__impact--high">🟡 HIGH</div>
-  <div class="trending-card__category"><a href="/ai-agents-mcp/">Asia-Pacific →</a></div>
-  <div class="trending-card__title"><a href="https://github.com/opensandbox-group/OpenSandbox">OpenSandbox</a></div>
-  <div class="trending-card__meta">2026-11-15 · 17.3k★</div>
-  <div class="trending-card__why">OpenSandbox introduces a cloud-native execution sandbox with unified APIs and MCP integration tailored for running untrusted AI agent workloads safely.</div>
+  <div class="trending-card__category"><a href="/azure/">Azure →</a></div>
+  <div class="trending-card__title"><a href="https://github.com/nubenetes/finops-agentic-ai-architectures">FinOps for Agentic-AI Architectures on Azure</a></div>
+  <div class="trending-card__meta">2026-11-15 · 🌟🌟🌟🌟🌟</div>
+  <div class="trending-card__why">Offers an essential TCO benchmark and FinOps framework comparing serverless, agentic, and containerized architectures on Azure.</div>
 </div>
 <div class="trending-card trending-card--extra">
   <div class="trending-card__impact trending-card__impact--high">🟡 HIGH</div>
   <div class="trending-card__category"><a href="/GoogleCloudPlatform/">GCP, OCI &amp; Others →</a></div>
   <div class="trending-card__title"><a href="https://github.com/google/adk-python">Google Agent Development Kit (ADK)</a></div>
   <div class="trending-card__meta">2026-11-05 · 22.1k★</div>
-  <div class="trending-card__why">Delivers an open-source framework by Google with native support for the Model Context Protocol.</div>
+  <div class="trending-card__why">Delivers an open-source, code-first toolkit with native Model Context Protocol support for deterministic multi-agent systems.</div>
 </div>
 <div class="trending-card trending-card--extra">
   <div class="trending-card__impact trending-card__impact--critical">🔴 CRITICAL</div>
@@ -400,10 +400,10 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 <div class="trending-card trending-card--extra">
   <div class="trending-card__impact trending-card__impact--high">🟡 HIGH</div>
-  <div class="trending-card__category"><a href="/kubernetes-security/">Security &amp; Compliance →</a></div>
-  <div class="trending-card__title"><a href="https://github.com/kubescape/kubescape">kubescape</a></div>
-  <div class="trending-card__meta">2026-11-05 · 11.8k★</div>
-  <div class="trending-card__why">Kubescape provides continuous multi-framework configuration scanning and vulnerability management for Kubernetes.</div>
+  <div class="trending-card__category"><a href="/devsecops/">Security &amp; Compliance →</a></div>
+  <div class="trending-card__title"><a href="https://github.com/hashicorp/vault">hashicorp/vault</a></div>
+  <div class="trending-card__meta">2026-11-01 · 36.5k★</div>
+  <div class="trending-card__why">HashiCorp Vault remains the cornerstone enterprise multi-cloud secret manager and Zero Trust credential broker.</div>
 </div>
 </div>
 <label for="trend-expand-rising" class="trending-showmore"><span class="trending-showmore__more">▼ Show 6 more</span><span class="trending-showmore__less">▲ Show less</span></label>
