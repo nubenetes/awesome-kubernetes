@@ -4,15 +4,15 @@ okf_version: "0.3"
 name: "Nubenetes Visual Architecture Blueprints Gallery"
 trust: verified
 freshness: active
-description: "Interactive visual catalog of all 108 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints across 50 Category Hubs."
+description: "Interactive visual catalog of all 109 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints across 50 Category Hubs."
 search:
   boost: 3
 ---
 
 # Visual Architecture Blueprints Gallery
 
-!!! info "108 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks and 50 Category Hubs"
-    Browse and filter all **108 Nubenetes vector SVG blueprints** by **Cloud**, **Engineering Role**, **Category Hub**, or **Track** — switch between the visual **Grid** and **Compact** index, or click any diagram to zoom, pan, and step through filtered blueprints with `← / →`. Every card links straight to its full **Category Deep Dive** and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
+!!! info "109 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks and 50 Category Hubs"
+    Browse and filter all **109 Nubenetes vector SVG blueprints** by **Cloud**, **Engineering Role**, **Category Hub**, or **Track** — switch between the visual **Grid** and **Compact** index, or click any diagram to zoom, pan, and step through filtered blueprints with `← / →`. Every card links straight to its full **Category Deep Dive** and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
 
 <div class="nb-bp-gallery" markdown="0">
 <div class="nb-bp-gallery-controls">
@@ -28,7 +28,7 @@ search:
 <select id="nb-bp-track" class="v2-sort-select">
 <option value="all" selected>All 7 Tracks</option>
 <option value="1">1. Foundations, Kubernetes and Multi-Cloud Security (23)</option>
-<option value="2">2. Kubernetes Virtualization, Multi-Cluster, Storage and Resilience (14)</option>
+<option value="2">2. Kubernetes Virtualization, Multi-Cluster, Storage and Resilience (15)</option>
 <option value="3">3. AI Engineering, Agentic Architectures and RAG (17)</option>
 <option value="4">4. Infrastructure as Code, GitOps and Platform Engineering (19)</option>
 <option value="5">5. Observability and AIOps (11)</option>
@@ -41,7 +41,7 @@ search:
 <select id="nb-bp-category" class="v2-sort-select">
 <option value="all" selected>All 50 Category Hubs</option>
 <option value="ai-agents-mcp">AI Agents &amp; MCP (7)</option>
-<option value="azure">Azure (6)</option>
+<option value="azure">Azure (7)</option>
 <option value="monitoring">Monitoring (6)</option>
 <option value="message-queue">Message Queue (5)</option>
 <option value="ai-engineering">AI Engineering Roadmap (3)</option>
@@ -99,10 +99,10 @@ search:
 </div>
 <div class="nb-bp-pill-toolbar" role="toolbar" focusgroup="toolbar wrap" aria-label="Filter blueprints by Cloud, Role, or Format">
 <div class="nb-bp-facet-group" role="group" aria-label="All and Cloud Ecosystems">
-<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">108</span></button>
+<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">109</span></button>
 <span class="nb-bp-facet-label" aria-hidden="true">Cloud:</span>
 <button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; CNCF" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; CNCF</span><span class="v2-pill-count">68</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Azure" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Azure</span><span class="v2-pill-count">47</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Azure" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Azure</span><span class="v2-pill-count">48</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="AWS" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">AWS</span><span class="v2-pill-count">29</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="EU Sovereign &amp; On-Prem" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">EU Sovereign &amp; On-Prem</span><span class="v2-pill-count">23</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="GCP" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">GCP</span><span class="v2-pill-count">17</span></button>
@@ -110,11 +110,11 @@ search:
 </div>
 <div class="nb-bp-facet-group" role="group" aria-label="Engineering Roles">
 <span class="nb-bp-facet-label" aria-hidden="true">Role:</span>
-<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; SRE" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; SRE</span><span class="v2-pill-count">73</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Platform &amp; IaC" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Platform &amp; IaC</span><span class="v2-pill-count">63</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">59</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; SRE" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; SRE</span><span class="v2-pill-count">74</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Platform &amp; IaC" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Platform &amp; IaC</span><span class="v2-pill-count">64</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">60</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">50</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="FinOps &amp; Strategy" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">FinOps &amp; Strategy</span><span class="v2-pill-count">38</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="FinOps &amp; Strategy" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">FinOps &amp; Strategy</span><span class="v2-pill-count">39</span></button>
 </div>
 <div class="nb-bp-facet-group" role="group" aria-label="Highlights and Companion Assets">
 <span class="nb-bp-facet-label" aria-hidden="true">Highlights:</span>
@@ -128,7 +128,7 @@ search:
 </div>
 </div>
 <div class="v2-filter-stats">
-<span class="v2-stats-summary" role="status" aria-live="polite">Showing <strong id="nb-bp-visible">108</strong> of <strong>108</strong> blueprints</span>
+<span class="v2-stats-summary" role="status" aria-live="polite">Showing <strong id="nb-bp-visible">109</strong> of <strong>109</strong> blueprints</span>
 <button type="button" id="nb-bp-reset" class="v2-reset-btn" hidden>Reset filters</button>
 </div>
 </div>
@@ -642,7 +642,7 @@ search:
 </div>
 </section>
 <section class="nb-bp-track-section" data-track-section="2">
-<h2>Track 2: Kubernetes Virtualization, Multi-Cluster, Storage and Resilience <span class="nb-bp-track-count">14</span></h2>
+<h2>Track 2: Kubernetes Virtualization, Multi-Cluster, Storage and Resilience <span class="nb-bp-track-count">15</span></h2>
 <div class="nb-bp-grid">
 <article class="nb-bp-card" id="vm-orchestration-on-kubernetes-kubevirt-cncf-graduated-and-kubeswift-cloud-hypervisor-microvms" data-track="2" data-cat="kubernetes-on-premise" data-tags="EU Sovereign &amp; On-Prem|Kubernetes &amp; CNCF|Kubernetes &amp; SRE|AI &amp; MLOps|Multi-Diagram" data-svgs="/images/nubenetes_kubevirt_architecture.svg|/images/nubenetes_kubeswift_architecture.svg" data-bp-title="VM Orchestration on Kubernetes: KubeVirt (CNCF Graduated) and KubeSwift (Cloud Hypervisor MicroVMs)" data-deep-url="/kubernetes-on-premise/#architectural-blueprint-vm-orchestration-on-kubernetes-kubevirt-cncf-graduated-and-kubeswift-cloud-hypervisor" data-home-url="/#kubernetes-virtualization-multi-cluster-storage-and-resilience" data-search="VM Orchestration on Kubernetes: KubeVirt (CNCF Graduated) and KubeSwift (Cloud Hypervisor MicroVMs) KubeVirt (CNCF Graduated Preferred) · KubeSwift (Cloud Hypervisor v0.34) · MicroVM Pods · Zero-NIC vsock · Tenant CSI KubeVirt (CNCF Graduated) is the preferred production enterprise standard for running Linux and Windows VMs alongside container Pods via libvirt + QEMU/KVM, CDI, Multus/OVN-K, DRA GPUs, live migration, and CAPK. KubeSwift (v0.21 → v0.34, pre-1.0) brings... Kubernetes Virtualization, Multi-Cluster, Storage and Resilience Kubernetes On Premise kubernetes-on-premise EU Sovereign &amp; On-Prem Kubernetes &amp; CNCF Kubernetes &amp; SRE AI &amp; MLOps Multi-Diagram ">
 <a class="nb-bp-card__visual" href="/images/nubenetes_kubevirt_architecture.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: VM Orchestration on Kubernetes: KubeVirt (CNCF Graduated) and KubeSwift (Cloud Hypervisor MicroVMs)"><img class="nb-bp-card__img" src="/images/nubenetes_kubevirt_architecture.svg" alt="VM Orchestration on Kubernetes: KubeVirt (CNCF Graduated) and KubeSwift (Cloud Hypervisor MicroVMs)" width="1600" height="1120" loading="lazy" decoding="async" /></a>
@@ -906,6 +906,28 @@ search:
 <div class="nb-bp-card__actions">
 <a class="nb-bp-card__action" href="/azure/#architectural-blueprint-microsoft-azure-storage-architecture-access-tiers-redundancy-and-zero-trust-data-protection">📖 Deep Dive</a>
 <a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_azure_storage_architecture_redundancy_security.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" id="azure-blob-storage-top-to-bottom-blueprint-storage-account-containers-block-vs-append-vs-page-blobs-access-tiers-and-zero-trust-non-negotiables" data-track="2" data-cat="azure" data-tags="Azure|Platform &amp; IaC|Kubernetes &amp; SRE|Security &amp; Governance|FinOps &amp; Strategy" data-svgs="/images/nubenetes_azure_blob_storage_top_to_bottom_hierarchy.svg" data-bp-title="Azure Blob Storage Top-to-Bottom Blueprint: Storage Account, Containers, Block vs. Append vs. Page Blobs, Access Tiers and Zero-Trust Non-Negotiables" data-deep-url="/azure/#architectural-blueprint-azure-blob-storage-top-to-bottom-hierarchy-storage-account-containers-block-vs-append-vs-page-blobs-access-tiers-and-zero-trust-non-negotiables" data-home-url="/#kubernetes-virtualization-multi-cluster-storage-and-resilience" data-search="Azure Blob Storage Top-to-Bottom Blueprint: Storage Account, Containers, Block vs. Append vs. Page Blobs, Access Tiers and Zero-Trust Non-Negotiables Azure Blob Storage · Storage Account Boundary · Block, Append &amp; Page Blobs · Hot/Cool/Cold/Archive Tiering FinOps · Entra ID RBAC · Private Link · ZRS/GZRS Resilience · Terraform/Bicep Read Azure Blob Storage from top to bottom: 1. Storage Account (naming, SKU, auth, and firewall boundary) → 2. Containers and 3 Blob Types (BlockBlob unstructured, AppendBlob logs/audits, PageBlob random R/W &amp; legacy VHDs) → 3. Access Tiers (Hot, Cool 30d,... Kubernetes Virtualization, Multi-Cluster, Storage and Resilience Azure azure Azure Platform &amp; IaC Kubernetes &amp; SRE Security &amp; Governance FinOps &amp; Strategy ">
+<a class="nb-bp-card__visual" href="/images/nubenetes_azure_blob_storage_top_to_bottom_hierarchy.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: Azure Blob Storage Top-to-Bottom Blueprint: Storage Account, Containers, Block vs. Append vs. Page Blobs, Access Tiers and Zero-Trust Non-Negotiables"><img class="nb-bp-card__img" src="/images/nubenetes_azure_blob_storage_top_to_bottom_hierarchy.svg" alt="Azure Blob Storage Top-to-Bottom Blueprint: Storage Account, Containers, Block vs. Append vs. Page Blobs, Access Tiers and Zero-Trust Non-Negotiables" width="1600" height="1120" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<button type="button" class="nb-bp-card__cat-chip" data-bp-cat-jump="azure" title="Filter blueprints in Azure">📂 Azure</button>
+<span class="nb-bp-card__badge">Azure Blob Storage · Storage Account Boundary · Block, Append &amp; Page Blobs · Hot/Cool/Cold/Archive Tiering FinOps · Entra ID RBAC · Private Link · ZRS/GZRS Resilience · Terraform/Bicep</span>
+</div>
+<h3 class="nb-bp-card__title">Azure Blob Storage Top-to-Bottom Blueprint: Storage Account, Containers, Block vs. Append vs. Page Blobs, Access Tiers and Zero-Trust Non-Negotiables</h3>
+<p class="nb-bp-card__summary">Read Azure Blob Storage from top to bottom: 1. Storage Account (naming, SKU, auth, and firewall boundary) → 2. Containers and 3 Blob Types (BlockBlob unstructured, AppendBlob logs/audits, PageBlob random R/W &amp; legacy VHDs) → 3. Access Tiers (Hot, Cool 30d,...</p>
+<div class="nb-bp-card__tags">
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Azure" title="Toggle filter: Azure">Azure</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Platform &amp; IaC" title="Toggle filter: Platform &amp; IaC">Platform &amp; IaC</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Kubernetes &amp; SRE" title="Toggle filter: Kubernetes &amp; SRE">Kubernetes &amp; SRE</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Security &amp; Governance" title="Toggle filter: Security &amp; Governance">Security &amp; Governance</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="FinOps &amp; Strategy" title="Toggle filter: FinOps &amp; Strategy">FinOps &amp; Strategy</button>
+</div>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/azure/#architectural-blueprint-azure-blob-storage-top-to-bottom-hierarchy-storage-account-containers-block-vs-append-vs-page-blobs-access-tiers-and-zero-trust-non-negotiables">📖 Deep Dive</a>
+<a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_azure_blob_storage_top_to_bottom_hierarchy.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
 </div>
 </div>
 </article>

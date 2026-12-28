@@ -1,0 +1,305 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">Azure Blob Storage Top-to-Bottom Hierarchy — Storage Account, Containers, Block vs. Append vs. Page Blobs, Access Tiers and Zero-Trust Non-Negotiables</title>
+  <desc id="desc">Five-band top-to-bottom dark-slate vector blueprint showing Layer 1 Storage Account boundary, Layer 2 Containers with Block, Append, and Page Blobs (highlighting that blob-level Access Tiers apply strictly to Block Blobs on Standard GPv2), Layer 3 Access Tiers (Hot, Cool 30d, Cold 90d, Archive 180d), Layer 4 Security and Redundancy non-negotiables (Entra ID RBAC, Private Endpoints, LRS/ZRS/GRS/GZRS), and the most common production misconfigurations by layer.</desc>
+
+  <defs>
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+      .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+    </style>
+
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#090E1A"/>
+      <stop offset="100%" stop-color="#0B1324"/>
+    </linearGradient>
+
+    <linearGradient id="header-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F1C36"/>
+      <stop offset="100%" stop-color="#0E172B"/>
+    </linearGradient>
+
+    <linearGradient id="l1-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D1F3A"/>
+      <stop offset="100%" stop-color="#0F1B30"/>
+    </linearGradient>
+
+    <linearGradient id="tier-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.32"/>
+    </pattern>
+
+    <marker id="arrow-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#64748B"/>
+    </marker>
+    <marker id="arrow-emerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#34D399"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#FBBF24"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#bg-grad)"/>
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#grid)"/>
+
+  <!-- ==================== BAND 1: HEADER (y=22..92) ==================== -->
+  <rect x="36" y="22" width="1528" height="70" rx="12" fill="url(#header-grad)" stroke="#1E3A5F" stroke-width="1.5"/>
+  <rect x="52" y="34" width="292" height="20" rx="10" fill="#0C2A4A" stroke="#38BDF8" stroke-width="1"/>
+  <text x="198" y="48" class="font-sans" font-size="10.5" font-weight="700" fill="#7DD3FC" text-anchor="middle" letter-spacing="0.8">AZURE STORAGE · 4-LAYER MENTAL MODEL</text>
+  <text x="52" y="79" class="font-sans" font-size="22" font-weight="800" fill="#F8FAFC">Azure Blob Storage Top-to-Bottom: Account → Containers &amp; 3 Blob Types → Tiers → Zero-Trust</text>
+  <rect x="1220" y="38" width="328" height="38" rx="9" fill="#0B1629" stroke="#334155" stroke-width="1.2"/>
+  <text x="1384" y="61" class="font-mono" font-size="11.5" font-weight="700" fill="#38BDF8" text-anchor="middle">GPv2 · BLOCK / APPEND / PAGE · RBAC · ZRS/GZRS</text>
+
+  <!-- ==================== BAND 2: LAYER 1 — STORAGE ACCOUNT (y=108..236) ==================== -->
+  <rect x="36" y="108" width="1528" height="128" rx="14" fill="url(#l1-grad)" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="54" y="121" width="34" height="24" rx="6" fill="#0284C7"/>
+  <text x="71" y="137" class="font-sans" font-size="13" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="98" y="138" class="font-sans" font-size="16" font-weight="800" fill="#F8FAFC" letter-spacing="0.3">STORAGE ACCOUNT (THE FOUNDATION — PRIMARY BOUNDARY)</text>
+  <rect x="1156" y="119" width="390" height="26" rx="7" fill="#081224" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="1351" y="136" class="font-mono" font-size="11.5" font-weight="600" fill="#7DD3FC" text-anchor="middle">stproddataexample01.blob.core.windows.net</text>
+  <text x="98" y="156" class="font-sans" font-size="11.5" fill="#94A3B8">Globally unique DNS name (3–24 lowercase letters/numbers) — top-level envelope locking namespace, billing SKU, auth defaults, and network firewall rules</text>
+
+  <!-- 4 Horizontal Sub-Cards inside Layer 1 -->
+  <rect x="54" y="168" width="360" height="54" rx="8" fill="#0B1628" stroke="#1E3A5F" stroke-width="1.1"/>
+  <text x="70" y="188" class="font-sans" font-size="12" font-weight="700" fill="#38BDF8">Naming &amp; Namespace (Immutable)</text>
+  <text x="70" y="206" class="font-sans" font-size="10.8" fill="#CBD5E1">Flat Blob namespace (PITR-ready) vs. ADLS Gen2</text>
+  <text x="70" y="218" class="font-sans" font-size="10.2" fill="#94A3B8">HNS (POSIX ACLs; chosen at account creation)</text>
+
+  <rect x="430" y="168" width="360" height="54" rx="8" fill="#0B1628" stroke="#1E3A5F" stroke-width="1.1"/>
+  <text x="446" y="188" class="font-sans" font-size="12" font-weight="700" fill="#38BDF8">Billing &amp; Account SKU</text>
+  <text x="446" y="206" class="font-sans" font-size="10.8" fill="#CBD5E1">Standard GPv2 (supports Hot/Cool/Cold/Archive)</text>
+  <text x="446" y="218" class="font-sans" font-size="10.2" fill="#94A3B8">vs. Premium BlockBlobStorage (&lt;10 ms SSD, 1 tier)</text>
+
+  <rect x="806" y="168" width="360" height="54" rx="8" fill="#0B1628" stroke="#1E3A5F" stroke-width="1.1"/>
+  <text x="822" y="188" class="font-sans" font-size="12" font-weight="700" fill="#34D399">Auth &amp; Encryption Defaults</text>
+  <text x="822" y="206" class="font-mono" font-size="10.2" fill="#CBD5E1">allowSharedKeyAccess: false · TLS 1.2 min</text>
+  <text x="822" y="218" class="font-mono" font-size="10.0" fill="#94A3B8">allowBlobPublicAccess: false · MMK or CMK</text>
+
+  <rect x="1182" y="168" width="364" height="54" rx="8" fill="#0B1628" stroke="#1E3A5F" stroke-width="1.1"/>
+  <text x="1198" y="188" class="font-sans" font-size="12" font-weight="700" fill="#34D399">Network Firewall Perimeter</text>
+  <text x="1198" y="206" class="font-mono" font-size="10.2" fill="#CBD5E1">publicNetworkAccess: Disabled</text>
+  <text x="1198" y="218" class="font-mono" font-size="10.0" fill="#94A3B8">networkAcls.defaultAction: Deny · NSP ready</text>
+
+  <!-- Arrows from Layer 1 to Layer 2 and Layer 3 -->
+  <line x1="546" y1="236" x2="546" y2="256" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrow-cyan)"/>
+  <line x1="1324" y1="236" x2="1324" y2="256" stroke="#64748B" stroke-width="1.8" stroke-dasharray="5,4" marker-end="url(#arrow-slate)"/>
+  <text x="1334" y="250" class="font-sans" font-size="9.5" font-weight="600" fill="#94A3B8">GPv2 default tier</text>
+
+  <!-- ==================== BAND 3 LEFT: LAYER 2 — CONTAINERS & 3 BLOB TYPES (x=36..1056, y=260..644) ==================== -->
+  <rect x="36" y="260" width="1020" height="384" rx="14" fill="#0C1425" stroke="#334155" stroke-width="1.5"/>
+  <rect x="54" y="273" width="34" height="24" rx="6" fill="#0E7490"/>
+  <text x="71" y="289" class="font-sans" font-size="13" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="98" y="290" class="font-sans" font-size="15.5" font-weight="800" fill="#F8FAFC" letter-spacing="0.3">CONTAINERS (LOGICAL BUCKETS INSIDE THE ACCOUNT)</text>
+  <rect x="756" y="272" width="282" height="24" rx="7" fill="#081224" stroke="#334155" stroke-width="1"/>
+  <text x="897" y="288" class="font-mono" font-size="10.2" fill="#CBD5E1" text-anchor="middle">3–63 chars · x-ms-blob-type immutable</text>
+
+  <!-- Card 2A: Block Blobs -->
+  <rect x="54" y="310" width="316" height="278" rx="11" fill="#0F1C33" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="54" y="310" width="316" height="42" rx="11" fill="#0C2A4A"/>
+  <rect x="54" y="340" width="316" height="12" fill="#0C2A4A"/>
+  <text x="74" y="336" class="font-sans" font-size="15" font-weight="800" fill="#7DD3FC">Block Blobs</text>
+  <rect x="266" y="320" width="90" height="21" rx="10" fill="#0284C7"/>
+  <text x="311" y="334" class="font-mono" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">BlockBlob</text>
+
+  <text x="72" y="374" class="font-sans" font-size="11.5" font-weight="700" fill="#F8FAFC">Unstructured Objects &amp; Streaming</text>
+  <text x="72" y="393" class="font-sans" font-size="10.8" fill="#CBD5E1">• Text, images, video, PDFs, backups</text>
+  <text x="72" y="410" class="font-sans" font-size="10.8" fill="#CBD5E1">• Parquet / Delta / Iceberg data lakes</text>
+  <text x="72" y="427" class="font-sans" font-size="10.8" fill="#CBD5E1">• Static web assets &amp; CI artifacts</text>
+
+  <line x1="72" y1="444" x2="352" y2="444" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="72" y="465" class="font-sans" font-size="10.2" font-weight="700" fill="#7DD3FC">INTERNAL WRITE MECHANICS</text>
+  <text x="72" y="483" class="font-mono" font-size="10.4" fill="#E2E8F0">Max: ~190.7 TiB per blob</text>
+  <text x="72" y="500" class="font-mono" font-size="10.4" fill="#CBD5E1">50,000 × up to 4,000 MiB blocks</text>
+  <text x="72" y="517" class="font-mono" font-size="10.0" fill="#94A3B8">Parallel Put Block + Put Block List</text>
+
+  <rect x="70" y="535" width="284" height="36" rx="7" fill="#082F49" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="212" y="551" class="font-sans" font-size="10.5" font-weight="800" fill="#7DD3FC" text-anchor="middle">ONLY TIERABLE BLOB TYPE ✓</text>
+  <text x="212" y="564" class="font-sans" font-size="9.6" fill="#BAE6FD" text-anchor="middle">Supports Hot · Cool · Cold · Archive →</text>
+
+  <!-- Card 2B: Append Blobs -->
+  <rect x="388" y="310" width="316" height="278" rx="11" fill="#0E1A2E" stroke="#2DD4BF" stroke-width="1.4"/>
+  <rect x="388" y="310" width="316" height="42" rx="11" fill="#0E2E35"/>
+  <rect x="388" y="340" width="316" height="12" fill="#0E2E35"/>
+  <text x="408" y="336" class="font-sans" font-size="15" font-weight="800" fill="#5EEAD4">Append Blobs</text>
+  <rect x="592" y="320" width="98" height="21" rx="10" fill="#0D9488"/>
+  <text x="641" y="334" class="font-mono" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">AppendBlob</text>
+
+  <text x="406" y="374" class="font-sans" font-size="11.5" font-weight="700" fill="#F8FAFC">Logging, Telemetry &amp; Audit Trails</text>
+  <text x="406" y="393" class="font-sans" font-size="10.8" fill="#CBD5E1">• Append-only tail writes (no edits)</text>
+  <text x="406" y="410" class="font-sans" font-size="10.8" fill="#CBD5E1">• Immutable compliance event streams</text>
+  <text x="406" y="427" class="font-sans" font-size="10.8" fill="#CBD5E1">• Multi-writer diagnostic log sinks</text>
+
+  <line x1="406" y1="444" x2="686" y2="444" stroke="#1E3A40" stroke-width="1"/>
+  <text x="406" y="465" class="font-sans" font-size="10.2" font-weight="700" fill="#5EEAD4">INTERNAL WRITE MECHANICS</text>
+  <text x="406" y="483" class="font-mono" font-size="10.4" fill="#E2E8F0">Max: ~195 GiB per blob</text>
+  <text x="406" y="500" class="font-mono" font-size="10.4" fill="#CBD5E1">50,000 × up to 4 MiB append blocks</text>
+  <text x="406" y="517" class="font-mono" font-size="10.0" fill="#94A3B8">Atomic tail-only Append Block op</text>
+
+  <rect x="404" y="535" width="284" height="36" rx="7" fill="#172033" stroke="#475569" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="546" y="551" class="font-sans" font-size="10.2" font-weight="700" fill="#CBD5E1" text-anchor="middle">NO BLOB-LEVEL TIERING</text>
+  <text x="546" y="564" class="font-sans" font-size="9.5" fill="#94A3B8" text-anchor="middle">Cannot move to Cool / Cold / Archive</text>
+
+  <!-- Card 2C: Page Blobs -->
+  <rect x="722" y="310" width="316" height="278" rx="11" fill="#111930" stroke="#A78BFA" stroke-width="1.4"/>
+  <rect x="722" y="310" width="316" height="42" rx="11" fill="#231B42"/>
+  <rect x="722" y="340" width="316" height="12" fill="#231B42"/>
+  <text x="742" y="336" class="font-sans" font-size="15" font-weight="800" fill="#C4B5FD">Page Blobs</text>
+  <rect x="934" y="320" width="90" height="21" rx="10" fill="#7C3AED"/>
+  <text x="979" y="334" class="font-mono" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">PageBlob</text>
+
+  <text x="740" y="374" class="font-sans" font-size="11.5" font-weight="700" fill="#F8FAFC">Random Read/Write &amp; VHD Disks</text>
+  <text x="740" y="393" class="font-sans" font-size="10.8" fill="#CBD5E1">• Legacy unmanaged VHD disk files</text>
+  <text x="740" y="410" class="font-sans" font-size="10.8" fill="#CBD5E1">• Sparse random byte-range updates</text>
+  <text x="740" y="427" class="font-sans" font-size="10.8" fill="#FDE68A">• Modern VMs: Azure Managed Disks</text>
+
+  <line x1="740" y1="444" x2="1020" y2="444" stroke="#2E2650" stroke-width="1"/>
+  <text x="740" y="465" class="font-sans" font-size="10.2" font-weight="700" fill="#C4B5FD">INTERNAL WRITE MECHANICS</text>
+  <text x="740" y="483" class="font-mono" font-size="10.4" fill="#E2E8F0">Max: 8 TiB per blob</text>
+  <text x="740" y="500" class="font-mono" font-size="10.4" fill="#CBD5E1">512-byte aligned pages (sparse)</text>
+  <text x="740" y="517" class="font-mono" font-size="10.0" fill="#94A3B8">In-place random Put Page / Clear</text>
+
+  <rect x="738" y="535" width="284" height="36" rx="7" fill="#172033" stroke="#475569" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="880" y="551" class="font-sans" font-size="10.2" font-weight="700" fill="#CBD5E1" text-anchor="middle">NO BLOB-LEVEL TIERING</text>
+  <text x="880" y="564" class="font-sans" font-size="9.5" fill="#94A3B8" text-anchor="middle">No Hot / Cool / Cold / Archive support</text>
+
+  <!-- Explicit Block-Blobs-Only Routing Channel inside Bottom of Layer 2 (y=592..638) -->
+  <path d="M 212 588 L 212 618 L 1078 618" fill="none" stroke="url(#tier-line)" stroke-width="2.8" marker-end="url(#arrow-cyan)"/>
+  <circle cx="212" cy="588" r="4" fill="#38BDF8"/>
+  <rect x="478" y="604" width="268" height="26" rx="13" fill="#082F49" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="612" y="621" class="font-sans" font-size="10.6" font-weight="800" fill="#7DD3FC" text-anchor="middle" letter-spacing="0.4">BLOCK BLOBS ONLY · GPv2 SET BLOB TIER</text>
+
+  <!-- ==================== BAND 3 RIGHT: LAYER 3 — ACCESS TIERS (x=1084..1564, y=260..644) ==================== -->
+  <rect x="1084" y="260" width="480" height="384" rx="14" fill="#0C1425" stroke="#38BDF8" stroke-width="1.5"/>
+  <rect x="1102" y="273" width="34" height="24" rx="6" fill="#2563EB"/>
+  <text x="1119" y="289" class="font-sans" font-size="13" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="1146" y="290" class="font-sans" font-size="15.5" font-weight="800" fill="#F8FAFC" letter-spacing="0.2">ACCESS TIERS (BLOCK BLOBS)</text>
+  <text x="1102" y="308" class="font-sans" font-size="10.6" fill="#94A3B8">Cost vs. Retrieval Latency — Standard GPv2 Lifecycle Rules</text>
+
+  <!-- Tier 1: Hot -->
+  <rect x="1102" y="320" width="444" height="71" rx="9" fill="#171C2C" stroke="#FB923C" stroke-width="1.5"/>
+  <rect x="1102" y="320" width="8" height="71" rx="4" fill="#FB923C"/>
+  <text x="1124" y="344" class="font-sans" font-size="14" font-weight="800" fill="#FDBA74">Hot Tier</text>
+  <rect x="1420" y="329" width="112" height="20" rx="10" fill="#431407" stroke="#FB923C" stroke-width="1"/>
+  <text x="1476" y="343" class="font-mono" font-size="9.5" font-weight="700" fill="#FED7AA" text-anchor="middle">0d MIN · ONLINE</text>
+  <text x="1124" y="363" class="font-sans" font-size="10.8" fill="#CBD5E1">Frequent reads &amp; active writes · instant ms latency</text>
+  <text x="1124" y="379" class="font-sans" font-size="10.2" fill="#94A3B8">Higher GB/month storage · lowest read/op transaction fees</text>
+
+  <!-- Tier 2: Cool -->
+  <rect x="1102" y="401" width="444" height="71" rx="9" fill="#0F1D32" stroke="#38BDF8" stroke-width="1.5"/>
+  <rect x="1102" y="401" width="8" height="71" rx="4" fill="#38BDF8"/>
+  <text x="1124" y="425" class="font-sans" font-size="14" font-weight="800" fill="#7DD3FC">Cool Tier</text>
+  <rect x="1410" y="410" width="122" height="20" rx="10" fill="#082F49" stroke="#38BDF8" stroke-width="1"/>
+  <text x="1471" y="424" class="font-mono" font-size="9.5" font-weight="700" fill="#BAE6FD" text-anchor="middle">30d MIN · ONLINE</text>
+  <text x="1124" y="444" class="font-sans" font-size="10.8" fill="#CBD5E1">Infrequent reads (short-term backups, staging exports)</text>
+  <text x="1124" y="460" class="font-sans" font-size="10.2" fill="#94A3B8">Lower GB/month storage · higher access fee · 30-day penalty window</text>
+
+  <!-- Tier 3: Cold -->
+  <rect x="1102" y="482" width="444" height="71" rx="9" fill="#0E1A33" stroke="#60A5FA" stroke-width="1.5"/>
+  <rect x="1102" y="482" width="8" height="71" rx="4" fill="#60A5FA"/>
+  <text x="1124" y="506" class="font-sans" font-size="14" font-weight="800" fill="#93C5FD">Cold Tier</text>
+  <rect x="1410" y="491" width="122" height="20" rx="10" fill="#172554" stroke="#60A5FA" stroke-width="1"/>
+  <text x="1471" y="505" class="font-mono" font-size="9.5" font-weight="700" fill="#BFDBFE" text-anchor="middle">90d MIN · ONLINE</text>
+  <text x="1124" y="525" class="font-sans" font-size="10.8" fill="#CBD5E1">Rare reads needing instant ms access (no rehydration)</text>
+  <text x="1124" y="541" class="font-sans" font-size="10.2" fill="#94A3B8">Deeper GB/month savings · 90-day early-deletion charge</text>
+
+  <!-- Tier 4: Archive -->
+  <rect x="1102" y="563" width="444" height="71" rx="9" fill="#131630" stroke="#818CF8" stroke-width="1.5"/>
+  <rect x="1102" y="563" width="8" height="71" rx="4" fill="#818CF8"/>
+  <text x="1124" y="587" class="font-sans" font-size="14" font-weight="800" fill="#A5B4FC">Archive Tier</text>
+  <rect x="1396" y="572" width="136" height="20" rx="10" fill="#1E1B4B" stroke="#818CF8" stroke-width="1"/>
+  <text x="1464" y="586" class="font-mono" font-size="9.5" font-weight="700" fill="#C7D2FE" text-anchor="middle">180d MIN · OFFLINE</text>
+  <text x="1124" y="606" class="font-sans" font-size="10.8" fill="#CBD5E1">Long-term compliance &amp; cold backups (must rehydrate first)</text>
+  <text x="1124" y="622" class="font-sans" font-size="10.2" fill="#94A3B8">Standard &lt;= 15 h · High &lt; 1 h (&lt; 10 GB) to Hot or Cool</text>
+
+  <!-- Vertical Connectors down to Layer 4 -->
+  <line x1="296" y1="644" x2="296" y2="664" stroke="#34D399" stroke-width="2" marker-end="url(#arrow-emerald)"/>
+  <line x1="800" y1="644" x2="800" y2="664" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrow-cyan)"/>
+  <line x1="1304" y1="644" x2="1304" y2="664" stroke="#FBBF24" stroke-width="2" marker-end="url(#arrow-amber)"/>
+
+  <!-- ==================== BAND 4: LAYER 4 — SECURITY & REDUNDANCY (y=668..846) ==================== -->
+  <rect x="36" y="668" width="1528" height="178" rx="14" fill="#0C1526" stroke="#334155" stroke-width="1.5"/>
+  <rect x="54" y="681" width="34" height="24" rx="6" fill="#059669"/>
+  <text x="71" y="697" class="font-sans" font-size="13" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="98" y="698" class="font-sans" font-size="15.5" font-weight="800" fill="#F8FAFC" letter-spacing="0.3">SECURITY &amp; REDUNDANCY (PRODUCTION NON-NEGOTIABLES)</text>
+
+  <!-- Card 4A: Entra ID RBAC -->
+  <rect x="54" y="716" width="484" height="114" rx="10" fill="#0B1B24" stroke="#34D399" stroke-width="1.5"/>
+  <text x="72" y="741" class="font-sans" font-size="14" font-weight="800" fill="#6EE7B7">Microsoft Entra ID RBAC</text>
+  <text x="72" y="761" class="font-sans" font-size="11.2" fill="#E2E8F0">Identity-based data-plane auth — zero shared account keys</text>
+  <text x="72" y="781" class="font-mono" font-size="10.2" fill="#94A3B8">• Storage Blob Data Reader / Contributor / Owner</text>
+  <text x="72" y="798" class="font-mono" font-size="10.2" fill="#94A3B8">• Managed Identity / AKS Workload Identity (OIDC)</text>
+  <text x="72" y="815" class="font-mono" font-size="10.2" fill="#94A3B8">• User Delegation SAS (&lt;= 7d) when links required</text>
+
+  <!-- Card 4B: Private Endpoints -->
+  <rect x="558" y="716" width="484" height="114" rx="10" fill="#0C1B2E" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="576" y="741" class="font-sans" font-size="14" font-weight="800" fill="#7DD3FC">Private Endpoints &amp; DNS</text>
+  <text x="576" y="761" class="font-sans" font-size="11.2" fill="#E2E8F0">VNet network isolation over public internet exposure</text>
+  <text x="576" y="781" class="font-mono" font-size="10.2" fill="#94A3B8">• privatelink.blob.core.windows.net Private DNS</text>
+  <text x="576" y="798" class="font-mono" font-size="10.2" fill="#94A3B8">• publicNetworkAccess: Disabled + Deny default</text>
+  <text x="576" y="815" class="font-mono" font-size="10.2" fill="#94A3B8">• Network Security Perimeter (NSP) exfil guard</text>
+
+  <!-- Card 4C: Redundancy -->
+  <rect x="1062" y="716" width="484" height="114" rx="10" fill="#1C1A19" stroke="#FBBF24" stroke-width="1.5"/>
+  <text x="1080" y="741" class="font-sans" font-size="14" font-weight="800" fill="#FDE68A">Redundancy: LRS · ZRS · GRS · GZRS</text>
+  <text x="1080" y="761" class="font-sans" font-size="11.2" fill="#E2E8F0">Matched to durability nines, AZ outage &amp; failover targets</text>
+  <text x="1080" y="781" class="font-mono" font-size="10.2" fill="#94A3B8">• LRS:  11 nines · 1 DC (dev / recreatable only)</text>
+  <text x="1080" y="798" class="font-mono" font-size="10.2" fill="#FDE68A">• ZRS:  12 nines · 3 AZs sync (RPO=0 prod base)</text>
+  <text x="1080" y="815" class="font-mono" font-size="10.2" fill="#94A3B8">• GRS / GZRS: 16 nines · paired region async (&lt;15m)</text>
+
+  <!-- ==================== BAND 5: TOP PRODUCTION MISCONFIGURATIONS (y=864..1072) ==================== -->
+  <rect x="36" y="864" width="1528" height="208" rx="14" fill="#14111E" stroke="#F87171" stroke-width="1.4" stroke-opacity="0.8"/>
+  <rect x="54" y="877" width="10" height="20" rx="3" fill="#EF4444"/>
+  <text x="74" y="892" class="font-sans" font-size="14.5" font-weight="800" fill="#FCA5A5" letter-spacing="0.3">MOST COMMON PRODUCTION MISCONFIGURATIONS BY LAYER (WHICH BREAKS FIRST?)</text>
+
+  <!-- Pitfall 1 -->
+  <rect x="54" y="908" width="360" height="148" rx="10" fill="#1C1420" stroke="#7F1D1D" stroke-width="1.2"/>
+  <rect x="68" y="920" width="176" height="20" rx="10" fill="#450A0A" stroke="#EF4444" stroke-width="1"/>
+  <text x="156" y="934" class="font-sans" font-size="9.5" font-weight="800" fill="#FCA5A5" text-anchor="middle">#1 SECURITY · LAYER 1</text>
+  <text x="68" y="960" class="font-sans" font-size="13" font-weight="800" fill="#F8FAFC">Shared Keys Left Enabled</text>
+  <text x="68" y="982" class="font-sans" font-size="10.8" fill="#CBD5E1">Leaving 512-bit account keys &amp; public</text>
+  <text x="68" y="998" class="font-sans" font-size="10.8" fill="#CBD5E1">blob access ON bypasses per-caller</text>
+  <text x="68" y="1014" class="font-sans" font-size="10.8" fill="#CBD5E1">Entra audit trails &amp; Conditional Access.</text>
+  <text x="68" y="1040" class="font-mono" font-size="9.8" fill="#6EE7B7">Fix: allowSharedKeyAccess: false</text>
+
+  <!-- Pitfall 2 -->
+  <rect x="430" y="908" width="360" height="148" rx="10" fill="#191625" stroke="#5B21B6" stroke-width="1.2"/>
+  <rect x="444" y="920" width="150" height="20" rx="10" fill="#2E1065" stroke="#A78BFA" stroke-width="1"/>
+  <text x="519" y="934" class="font-sans" font-size="9.5" font-weight="800" fill="#DDD6FE" text-anchor="middle">TYPE DRIFT · LAYER 2</text>
+  <text x="444" y="960" class="font-sans" font-size="13" font-weight="800" fill="#F8FAFC">Wrong Blob Type Chosen</text>
+  <text x="444" y="982" class="font-sans" font-size="10.8" fill="#CBD5E1">Calling Set Blob Tier on Append/Page</text>
+  <text x="444" y="998" class="font-sans" font-size="10.8" fill="#CBD5E1">blobs fails; putting new VM disks on</text>
+  <text x="444" y="1014" class="font-sans" font-size="10.8" fill="#CBD5E1">raw Page VHDs forfeits Managed Disks.</text>
+  <text x="444" y="1040" class="font-mono" font-size="9.8" fill="#6EE7B7">Fix: BlockBlob for tiering; Managed Disks</text>
+
+  <!-- Pitfall 3 -->
+  <rect x="806" y="908" width="360" height="148" rx="10" fill="#1D1916" stroke="#92400E" stroke-width="1.2"/>
+  <rect x="820" y="920" width="176" height="20" rx="10" fill="#451A03" stroke="#F59E0B" stroke-width="1"/>
+  <text x="908" y="934" class="font-sans" font-size="9.5" font-weight="800" fill="#FDE68A" text-anchor="middle">#1 FINOPS BUG · LAYER 3</text>
+  <text x="820" y="960" class="font-sans" font-size="13" font-weight="800" fill="#F8FAFC">Early-Deletion &amp; Tier Churn</text>
+  <text x="820" y="982" class="font-sans" font-size="10.8" fill="#CBD5E1">Auto-tiering &lt;128 KB files or deleting</text>
+  <text x="820" y="998" class="font-sans" font-size="10.8" fill="#CBD5E1">Cool (30d), Cold (90d), Archive (180d)</text>
+  <text x="820" y="1014" class="font-sans" font-size="10.8" fill="#CBD5E1">early costs more than staying in Hot.</text>
+  <text x="820" y="1040" class="font-mono" font-size="9.8" fill="#6EE7B7">Fix: Lifecycle blockBlob + expire versions</text>
+
+  <!-- Pitfall 4 -->
+  <rect x="1182" y="908" width="364" height="148" rx="10" fill="#121C2A" stroke="#1D4ED8" stroke-width="1.2"/>
+  <rect x="1196" y="920" width="176" height="20" rx="10" fill="#172554" stroke="#60A5FA" stroke-width="1"/>
+  <text x="1284" y="934" class="font-sans" font-size="9.5" font-weight="800" fill="#BFDBFE" text-anchor="middle">DR &amp; DNS · LAYER 4</text>
+  <text x="1196" y="960" class="font-sans" font-size="13" font-weight="800" fill="#F8FAFC">LRS Prod &amp; Missing DNS</text>
+  <text x="1196" y="982" class="font-sans" font-size="10.8" fill="#CBD5E1">Stateful prod on LRS has zero AZ fault</text>
+  <text x="1196" y="998" class="font-sans" font-size="10.8" fill="#CBD5E1">tolerance; async GRS is not RPO=0;</text>
+  <text x="1196" y="1014" class="font-sans" font-size="10.8" fill="#CBD5E1">unlinked Private DNS breaks clients.</text>
+  <text x="1196" y="1040" class="font-mono" font-size="9.8" fill="#6EE7B7">Fix: ZRS/GZRS + privatelink DNS link</text>
+
+  <!-- Footer (y=1096) -->
+  <text x="800" y="1096" class="font-sans" font-size="11" fill="#64748B" text-anchor="middle">Nubenetes Visual Architecture Blueprint · nubenetes.com/azure · Verified Against Microsoft Learn Official Azure Storage Documentation (Placeholder Account Names Only)</text>
+</svg>
