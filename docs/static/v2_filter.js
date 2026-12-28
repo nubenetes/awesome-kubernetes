@@ -1698,7 +1698,18 @@
     // Filterable Visual Architecture Blueprints Gallery (/blueprints/).
     function initBlueprintGallery() {
         const gallery = document.querySelector(".nb-bp-gallery");
-        if (!gallery || gallery.dataset.bound === "1") return;
+        if (!gallery) {
+            if (window.__nbBpTocObserver) {
+                try { window.__nbBpTocObserver.disconnect(); } catch (_) {}
+                window.__nbBpTocObserver = null;
+            }
+            const staleSidebar = document.querySelector(".md-sidebar--secondary");
+            if (staleSidebar) staleSidebar.classList.remove("nb-bp-sidebar-active");
+            const staleToc = document.getElementById("nb-bp-toc");
+            if (staleToc) staleToc.remove();
+            return;
+        }
+        if (gallery.dataset.bound === "1") return;
         gallery.dataset.bound = "1";
 
         const searchInput = gallery.querySelector("#nb-bp-search");
@@ -1715,6 +1726,150 @@
         const visibleEl = gallery.querySelector("#nb-bp-visible");
         const cards = Array.from(gallery.querySelectorAll(".nb-bp-card"));
         const trackSections = Array.from(gallery.querySelectorAll(".nb-bp-track-section"));
+
+        const setElHidden = (el, isHidden) => {
+            if (!el) return;
+            el.hidden = Boolean(isHidden);
+            if (isHidden) el.setAttribute("hidden", "");
+            else el.removeAttribute("hidden");
+        };
+
+        // Hydrate the pre-rendered 2-level Track -> Category Hubs tree into Material's right sidebar
+        const tocRoot = gallery.querySelector("#nb-bp-toc") || document.getElementById("nb-bp-toc");
+        const secSidebar = document.querySelector(".md-sidebar--secondary");
+        const secNav = secSidebar ? (secSidebar.querySelector(".md-nav--secondary") || secSidebar) : null;
+        if (tocRoot && secNav) {
+            const existingToc = secNav.querySelector("#nb-bp-toc");
+            if (existingToc && existingToc !== tocRoot) existingToc.remove();
+            secNav.appendChild(tocRoot);
+            setElHidden(tocRoot, false);
+            secSidebar.classList.add("nb-bp-sidebar-active");
+        }
+
+        const tocTotalEl = tocRoot ? tocRoot.querySelector("#nb-bp-toc-total") : null;
+        const tocResetBtn = tocRoot ? tocRoot.querySelector("#nb-bp-toc-reset") : null;
+        const tocExpandBtn = tocRoot ? tocRoot.querySelector("#nb-bp-toc-expand") : null;
+        const tocGroups = tocRoot ? Array.from(tocRoot.querySelectorAll(".nb-bp-toc__group")) : [];
+        const tocTrackLinks = tocRoot ? Array.from(tocRoot.querySelectorAll("[data-bp-toc-track]")) : [];
+        const tocCatBtns = tocRoot ? Array.from(tocRoot.querySelectorAll("[data-bp-toc-cat]")) : [];
+        const tocGlobalCatBtns = tocRoot ? Array.from(tocRoot.querySelectorAll("[data-bp-toc-global-cat]")) : [];
+
+        const tocGroupMap = new Map();
+        tocGroups.forEach(grp => {
+            const t = grp.getAttribute("data-toc-track-group") || "";
+            if (t) tocGroupMap.set(t, grp);
+        });
+        const tocTrackCountMap = new Map();
+        if (tocRoot) {
+            tocRoot.querySelectorAll("[data-toc-track-count]").forEach(el => {
+                tocTrackCountMap.set(el.getAttribute("data-toc-track-count") || "", el);
+            });
+        }
+        const tocCatCountMap = new Map();
+        if (tocRoot) {
+            tocRoot.querySelectorAll("[data-toc-cat-count]").forEach(el => {
+                tocCatCountMap.set(el.getAttribute("data-toc-cat-count") || "", el);
+            });
+        }
+        const tocGlobalCatCountMap = new Map();
+        if (tocRoot) {
+            tocRoot.querySelectorAll("[data-toc-global-cat-count]").forEach(el => {
+                tocGlobalCatCountMap.set(el.getAttribute("data-toc-global-cat-count") || "", el);
+            });
+        }
+
+        const syncExpandAllLabel = () => {
+            if (!tocExpandBtn || !tocGroups.length) return;
+            const allOpen = tocGroups.every(g => g.classList.contains("is-open"));
+            tocExpandBtn.textContent = allOpen ? "Collapse all" : "Expand all";
+            tocExpandBtn.setAttribute("aria-expanded", String(allOpen));
+        };
+
+        const setTocGroupOpen = (tnumStr, open) => {
+            const grp = tocGroupMap.get(String(tnumStr));
+            if (!grp) return;
+            grp.classList.toggle("is-open", Boolean(open));
+            const toggleBtn = grp.querySelector("[data-bp-toc-toggle]");
+            if (toggleBtn) toggleBtn.setAttribute("aria-expanded", String(Boolean(open)));
+            const listEl = grp.querySelector("[data-toc-cats]");
+            setElHidden(listEl, !open);
+            syncExpandAllLabel();
+        };
+
+        const setActiveScrollTrack = (tnumStr) => {
+            const key = String(tnumStr || "");
+            tocTrackLinks.forEach(link => {
+                const isCurr = (link.getAttribute("data-bp-toc-track") || "") === key;
+                link.classList.toggle("is-current", isCurr);
+                if (isCurr) link.setAttribute("aria-current", "true");
+                else link.removeAttribute("aria-current");
+            });
+        };
+
+        const syncBpSidebar = (q, track, cat, groupMap, visibleCount, hasActiveFilter) => {
+            if (!tocRoot) return;
+            if (tocTotalEl) tocTotalEl.textContent = String(visibleCount);
+            setElHidden(tocResetBtn, !hasActiveFilter);
+
+            const trackCounts = new Map();
+            const trackCatCounts = new Map();
+            const globalCatCounts = new Map();
+
+            cards.forEach(card => {
+                const haystack = (card.dataset.search || "").toLowerCase();
+                const cardTrack = card.dataset.track || "";
+                const cardCat = card.dataset.cat || "";
+                const cardTags = (card.dataset.tags || "").split("|");
+                if (!matchesSearchTokens(haystack, q)) return;
+                if (activeTags.size > 0 && !matchesBpGroups(cardTags, groupMap, null)) return;
+
+                const tcKey = `${cardTrack}:${cardCat}`;
+                trackCatCounts.set(tcKey, (trackCatCounts.get(tcKey) || 0) + 1);
+                globalCatCounts.set(cardCat, (globalCatCounts.get(cardCat) || 0) + 1);
+                if (cat === "all" || cardCat === cat) {
+                    trackCounts.set(cardTrack, (trackCounts.get(cardTrack) || 0) + 1);
+                }
+            });
+
+            tocTrackCountMap.forEach((el, tKey) => {
+                el.textContent = String(trackCounts.get(tKey) || 0);
+            });
+            tocCatCountMap.forEach((el, tcKey) => {
+                el.textContent = String(trackCatCounts.get(tcKey) || 0);
+            });
+            tocGlobalCatCountMap.forEach((el, cKey) => {
+                el.textContent = String(globalCatCounts.get(cKey) || 0);
+            });
+
+            tocTrackLinks.forEach(link => {
+                const linkTrack = link.getAttribute("data-bp-toc-track") || "";
+                const isFiltAct = track !== "all" && linkTrack === track;
+                const cnt = trackCounts.get(linkTrack) || 0;
+                link.classList.toggle("is-filter-active", isFiltAct);
+                link.classList.toggle("is-zero", cnt === 0 && !isFiltAct);
+                if (isFiltAct) setTocGroupOpen(linkTrack, true);
+            });
+
+            tocCatBtns.forEach(btn => {
+                const btnCat = btn.getAttribute("data-bp-toc-cat") || "";
+                const btnTrack = btn.getAttribute("data-bp-toc-cat-track") || "";
+                const isAct = cat !== "all" && btnCat === cat && (track === "all" || track === btnTrack);
+                const cnt = trackCatCounts.get(`${btnTrack}:${btnCat}`) || 0;
+                btn.classList.toggle("is-active", isAct);
+                btn.setAttribute("aria-pressed", String(isAct));
+                btn.classList.toggle("is-zero", cnt === 0 && !isAct);
+                if (isAct) setTocGroupOpen(btnTrack, true);
+            });
+
+            tocGlobalCatBtns.forEach(btn => {
+                const btnCat = btn.getAttribute("data-bp-toc-global-cat") || "";
+                const isAct = cat !== "all" && btnCat === cat && track === "all";
+                const cnt = globalCatCounts.get(btnCat) || 0;
+                btn.classList.toggle("is-active", isAct);
+                btn.setAttribute("aria-pressed", String(isAct));
+                btn.classList.toggle("is-zero", cnt === 0 && !isAct);
+            });
+        };
 
         if (pillToolbar) setupToolbarRovingTabindex(pillToolbar);
 
@@ -1834,6 +1989,7 @@
             const hasActiveFilter = Boolean(q || track !== "all" || cat !== "all" || activeTags.size > 0);
             if (resetBtn) resetBtn.hidden = !hasActiveFilter;
             if (emptyEl) emptyEl.hidden = visibleCount > 0;
+            syncBpSidebar(q, track, cat, groupMap, visibleCount, hasActiveFilter);
 
             if (pushUrl) {
                 try {
@@ -1931,6 +2087,88 @@
         if (resetBtn) resetBtn.addEventListener("click", resetAllFilters);
         if (emptyResetBtn) emptyResetBtn.addEventListener("click", resetAllFilters);
 
+        if (tocExpandBtn) {
+            tocExpandBtn.addEventListener("click", () => {
+                const allOpen = tocGroups.every(g => g.classList.contains("is-open"));
+                tocGroups.forEach(grp => {
+                    const t = grp.getAttribute("data-toc-track-group") || "";
+                    if (t) setTocGroupOpen(t, !allOpen);
+                });
+            });
+        }
+        if (tocResetBtn) tocResetBtn.addEventListener("click", resetAllFilters);
+        if (tocRoot) {
+            tocRoot.addEventListener("click", (e) => {
+                const tgt = e.target && e.target.closest ? e.target : null;
+                if (!tgt) return;
+
+                const toggleBtn = tgt.closest("[data-bp-toc-toggle]");
+                if (toggleBtn) {
+                    const tnum = toggleBtn.getAttribute("data-bp-toc-toggle") || "";
+                    const grp = tocGroupMap.get(tnum);
+                    if (grp) setTocGroupOpen(tnum, !grp.classList.contains("is-open"));
+                    return;
+                }
+
+                const trackLink = tgt.closest("[data-bp-toc-track]");
+                if (trackLink) {
+                    e.preventDefault();
+                    const tnum = trackLink.getAttribute("data-bp-toc-track") || "";
+                    setTocGroupOpen(tnum, true);
+                    if (trackSelect && trackSelect.value !== "all" && trackSelect.value !== tnum) {
+                        trackSelect.value = "all";
+                    }
+                    if (catSelect && catSelect.value !== "all") {
+                        const targetCat = catSelect.value;
+                        const hasCatInTrack = cards.some(c => (c.dataset.track || "") === tnum && (c.dataset.cat || "") === targetCat);
+                        if (!hasCatInTrack) catSelect.value = "all";
+                    }
+                    applyGalleryFilters(true);
+                    setActiveScrollTrack(tnum);
+                    const sec = document.getElementById(`track-${tnum}`);
+                    if (sec) {
+                        sec.scrollIntoView({ behavior: "smooth", block: "start" });
+                        try { sec.focus({ preventScroll: true }); } catch (_) {
+                            try { sec.focus(); } catch (__) {}
+                        }
+                    }
+                    return;
+                }
+
+                const catBtn = tgt.closest("[data-bp-toc-cat]");
+                if (catBtn) {
+                    const cslug = catBtn.getAttribute("data-bp-toc-cat") || "all";
+                    const tnum = catBtn.getAttribute("data-bp-toc-cat-track") || "all";
+                    if (catSelect && trackSelect && catSelect.value === cslug && trackSelect.value === tnum) {
+                        catSelect.value = "all";
+                        trackSelect.value = "all";
+                    } else {
+                        if (trackSelect) trackSelect.value = tnum;
+                        if (catSelect) catSelect.value = cslug;
+                        setTocGroupOpen(tnum, true);
+                        setActiveScrollTrack(tnum);
+                    }
+                    applyGalleryFilters(true);
+                    const sec = document.getElementById(`track-${tnum}`);
+                    if (sec) sec.scrollIntoView({ behavior: "smooth", block: "start" });
+                    return;
+                }
+
+                const globalCatBtn = tgt.closest("[data-bp-toc-global-cat]");
+                if (globalCatBtn) {
+                    const cslug = globalCatBtn.getAttribute("data-bp-toc-global-cat") || "all";
+                    if (catSelect && catSelect.value === cslug && (!trackSelect || trackSelect.value === "all")) {
+                        catSelect.value = "all";
+                    } else {
+                        if (trackSelect) trackSelect.value = "all";
+                        if (catSelect) catSelect.value = cslug;
+                    }
+                    applyGalleryFilters(true);
+                    gallery.scrollIntoView({ behavior: "smooth", block: "start" });
+                }
+            });
+        }
+
         const params = new URLSearchParams(window.location.search);
         if (params.get("q") && searchInput) searchInput.value = params.get("q");
         if (params.get("track") && trackSelect) trackSelect.value = params.get("track");
@@ -1946,6 +2184,43 @@
         syncPills();
         if (params.get("q") || params.get("track") || params.get("cat") || activeTags.size > 0 || currentView === "compact") {
             applyGalleryFilters(false);
+        } else {
+            syncBpSidebar("", "all", "all", new Map(), cards.length, false);
+        }
+        setActiveScrollTrack(trackSelect && trackSelect.value !== "all" ? trackSelect.value : "1");
+
+        // Scrollspy: native CSS scroll-target-group when supported, IntersectionObserver fallback otherwise
+        if (window.__nbBpTocObserver) {
+            try { window.__nbBpTocObserver.disconnect(); } catch (_) {}
+            window.__nbBpTocObserver = null;
+        }
+        const supportsScrollTargetGroup =
+            typeof CSS !== "undefined" &&
+            typeof CSS.supports === "function" &&
+            CSS.supports("scroll-target-group: auto");
+        if (tocRoot && supportsScrollTargetGroup) {
+            const syncNativeAria = () => {
+                let currentTrack = "";
+                tocTrackLinks.forEach(link => {
+                    try {
+                        if (link.matches(":target-current")) {
+                            currentTrack = link.getAttribute("data-bp-toc-track") || "";
+                        }
+                    } catch (_) {}
+                });
+                if (currentTrack) setActiveScrollTrack(currentTrack);
+            };
+            document.addEventListener("scrollend", syncNativeAria);
+        } else if (tocRoot && typeof IntersectionObserver !== "undefined" && trackSections.length) {
+            window.__nbBpTocObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const tnum = entry.target.getAttribute("data-track-section") || "";
+                        if (tnum) setActiveScrollTrack(tnum);
+                    }
+                });
+            }, { rootMargin: "-18% 0px -68% 0px", threshold: 0 });
+            trackSections.forEach(sec => window.__nbBpTocObserver.observe(sec));
         }
     }
 

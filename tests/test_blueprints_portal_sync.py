@@ -461,6 +461,26 @@ class TestBlueprintsPortalSync(unittest.TestCase):
 
         self.assertEqual(violations, [], f"Social-post or shortener URLs found in blueprint assets: {violations}")
 
+    def test_blueprints_right_sidebar_taxonomy_tree_synced(self) -> None:
+        """v2-docs/blueprints.md ships a complete 2-level Track -> Category Hubs tree matching api/blueprints.json."""
+        total = self.blueprints_json["count"]
+        self.assertIn('id="nb-bp-toc"', self.blueprints_md)
+        self.assertIn('id="nb-bp-toc-total"', self.blueprints_md)
+        self.assertIn('id="nb-bp-toc-expand"', self.blueprints_md)
+        self.assertIn('id="nb-bp-toc-reset"', self.blueprints_md)
+
+        for tnum in range(1, 9):
+            self.assertIn(f'id="track-{tnum}" class="nb-bp-track-section" data-track-section="{tnum}" tabindex="-1"', self.blueprints_md)
+            self.assertIn(f'data-bp-toc-track="{tnum}"', self.blueprints_md)
+            self.assertIn(f'data-bp-toc-toggle="{tnum}"', self.blueprints_md)
+
+        nested_counts = [int(m) for m in re.findall(r'data-toc-cat-count="\d+:[^"]+">(\d+)<', self.blueprints_md)]
+        self.assertEqual(sum(nested_counts), total, f"Nested sidebar hub counts sum {sum(nested_counts)} != {total}")
+
+        expected_cats = {bp["category_slug"] for bp in self.blueprints_json["blueprints"]}
+        global_cats = set(re.findall(r'data-bp-toc-global-cat="([^"]+)"', self.blueprints_md))
+        self.assertEqual(global_cats, expected_cats, f"Sidebar global hubs mismatch: {global_cats ^ expected_cats}")
+
 
 if __name__ == "__main__":
     unittest.main()

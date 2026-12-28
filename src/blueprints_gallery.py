@@ -560,6 +560,7 @@ def render_blueprints_gallery_md(catalog: List[Dict]) -> str:
     total = len(catalog)
     tracks: Dict[int, Dict] = {}
     cat_meta: Dict[str, Dict] = {}
+    track_cat_meta: Dict[int, Dict[str, Dict]] = {}
     for item in catalog:
         tnum = item["track_number"]
         tracks.setdefault(tnum, {"title": item["track_title"], "items": []})["items"].append(item)
@@ -567,6 +568,8 @@ def render_blueprints_gallery_md(catalog: List[Dict]) -> str:
         ctitle = item.get("category_title") or get_readable_category(cslug)
         entry = cat_meta.setdefault(cslug, {"title": ctitle, "count": 0})
         entry["count"] += 1
+        tcat = track_cat_meta.setdefault(tnum, {}).setdefault(cslug, {"title": ctitle, "count": 0})
+        tcat["count"] += 1
 
     cat_options = sorted(cat_meta.items(), key=lambda kv: (-kv[1]["count"], kv[1]["title"].lower()))
 
@@ -702,12 +705,90 @@ def render_blueprints_gallery_md(catalog: List[Dict]) -> str:
         '</div>',
     ])
 
+    # Pre-rendered sticky right-sidebar 2-level taxonomy tree (Track -> Category Hubs),
+    # hydrated into Material's .md-sidebar--secondary by docs/static/v2_filter.js.
+    lines.extend([
+        '<div id="nb-bp-toc" class="nb-bp-toc" hidden>',
+        '<div class="nb-bp-toc__header">',
+        f'<span class="nb-bp-toc__heading">Tracks &amp; Hubs <span id="nb-bp-toc-total" class="nb-bp-toc__total">{total}</span></span>',
+        '<div class="nb-bp-toc__tools">',
+        '<button type="button" id="nb-bp-toc-reset" class="nb-bp-toc__tool-btn nb-bp-toc__tool-btn--reset" hidden>Reset</button>',
+        '<button type="button" id="nb-bp-toc-expand" class="nb-bp-toc__tool-btn" aria-expanded="false">Expand all</button>',
+        '</div>',
+        '</div>',
+        '<div class="nb-bp-toc__tracks" role="region" aria-label="Blueprint domain tracks and nested category hubs">',
+    ])
+    for tnum in sorted(tracks.keys()):
+        is_first = (tnum == 1)
+        ttitle_esc = html.escape(tracks[tnum]["title"])
+        tcnt = len(tracks[tnum]["items"])
+        tcats = sorted(
+            track_cat_meta.get(tnum, {}).items(),
+            key=lambda kv: (-kv[1]["count"], kv[1]["title"].lower()),
+        )
+        grp_cls = "nb-bp-toc__group is-open" if is_first else "nb-bp-toc__group"
+        exp_str = "true" if is_first else "false"
+        hid_attr = "" if is_first else " hidden"
+        lines.extend([
+            f'<div class="{grp_cls}" data-toc-track-group="{tnum}">',
+            '<div class="nb-bp-toc__track-row">',
+            f'<button type="button" class="nb-bp-toc__toggle" data-bp-toc-toggle="{tnum}" aria-expanded="{exp_str}" aria-controls="nb-bp-toc-cats-{tnum}" aria-label="Toggle Track {tnum} category hubs">&#9656;</button>',
+            f'<a href="#track-{tnum}" class="nb-bp-toc__track-link" data-bp-toc-track="{tnum}">'
+            f'<span class="nb-bp-toc__num">{tnum}.</span>'
+            f'<span class="nb-bp-toc__label">{ttitle_esc}</span>'
+            f'<span class="nb-bp-toc__count" data-toc-track-count="{tnum}">{tcnt}</span>'
+            '</a>',
+            '</div>',
+            f'<ul id="nb-bp-toc-cats-{tnum}" class="nb-bp-toc__cats" data-toc-cats="{tnum}"{hid_attr}>',
+        ])
+        for cslug, cinfo in tcats:
+            cs_esc = html.escape(cslug, quote=True)
+            ct_esc = html.escape(cinfo["title"])
+            ct_attr = html.escape(cinfo["title"], quote=True)
+            ccnt = cinfo["count"]
+            lines.append(
+                '<li class="nb-bp-toc__cat-item">'
+                f'<button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="{cs_esc}" data-bp-toc-cat-track="{tnum}" aria-pressed="false" title="Filter Track {tnum} by {ct_attr} ({ccnt})">'
+                f'<span class="nb-bp-toc__cat-label">{ct_esc}</span>'
+                f'<span class="nb-bp-toc__count" data-toc-cat-count="{tnum}:{cs_esc}">{ccnt}</span>'
+                '</button>'
+                '</li>'
+            )
+        lines.extend([
+            '</ul>',
+            '</div>',
+        ])
+    lines.extend([
+        '</div>',
+        '<details class="nb-bp-toc__all-hubs">',
+        f'<summary class="nb-bp-toc__all-summary">All {len(cat_options)} Category Hubs</summary>',
+        '<ul class="nb-bp-toc__cats nb-bp-toc__cats--global">',
+    ])
+    for cslug, cinfo in cat_options:
+        cs_esc = html.escape(cslug, quote=True)
+        ct_esc = html.escape(cinfo["title"])
+        ct_attr = html.escape(cinfo["title"], quote=True)
+        ccnt = cinfo["count"]
+        lines.append(
+            '<li class="nb-bp-toc__cat-item">'
+            f'<button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="{cs_esc}" aria-pressed="false" title="Filter all tracks by {ct_attr} ({ccnt})">'
+            f'<span class="nb-bp-toc__cat-label">{ct_esc}</span>'
+            f'<span class="nb-bp-toc__count" data-toc-global-cat-count="{cs_esc}">{ccnt}</span>'
+            '</button>'
+            '</li>'
+        )
+    lines.extend([
+        '</ul>',
+        '</details>',
+        '</div>',
+    ])
+
     svg_dims = get_svg_intrinsic_dimensions()
     card_idx = 0
     for tnum in sorted(tracks.keys()):
         ttitle = html.escape(tracks[tnum]["title"])
         titems = tracks[tnum]["items"]
-        lines.append(f'<section class="nb-bp-track-section" data-track-section="{tnum}">')
+        lines.append(f'<section id="track-{tnum}" class="nb-bp-track-section" data-track-section="{tnum}" tabindex="-1">')
         lines.append(f'<h2>Track {tnum}: {ttitle} <span class="nb-bp-track-count">{len(titems)}</span></h2>')
         lines.append('<div class="nb-bp-grid">')
         for item in titems:
