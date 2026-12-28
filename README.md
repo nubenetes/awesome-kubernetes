@@ -236,9 +236,9 @@ Additionally, as of May 2026, Nubenetes has reached the **Platinum Operational T
 <!-- HEART_STATS_START -->
 | Metric | Value |
 | :--- | :--- |
-| **Total Technical Resources (Links)** | **22023+** |
+| **Total Technical Resources (Links)** | **22031+** |
 | **Specialized MD Pages** | **200** |
-| **Total Commits** | **8199+** |
+| **Total Commits** | **8202+** |
 | **Primary AI Engine** | **Google Gemini (Agentic)** |
 <!-- HEART_STATS_END -->
 
@@ -276,7 +276,7 @@ The growth of Nubenetes reflects the acceleration of the Cloud Native ecosystem.
 | 6 | 2023 | 30 | 123 | Maintenance & Refinement |
 | 7 | 2024 | 53 | 218 | Curation Strategy Pivot |
 | 8 | 2025 | 5 | 20 | Stability & Research Phase |
-| 9 | 2026 | 4640 | 19,163 | **Agentic AI Surge** (May 2026 Inception) |
+| 9 | 2026 | 4643 | 19,175 | **Agentic AI Surge** (May 2026 Inception) |
 <!-- ANNUAL_GROWTH_END -->
 
 <!-- ANNUAL_CHART_START -->
@@ -292,8 +292,8 @@ xychart-beta
     title "Nubenetes Annual Growth Metrics (2018–2026)"
     x-axis ["2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"]
     y-axis "Volume (Commits / Estimated New Refs)" 0 --> 20000
-    bar [1445, 586, 8449, 2193, 1660, 123, 218, 20, 19163]
-    bar [350, 142, 2046, 531, 402, 30, 53, 5, 4640]
+    bar [1445, 586, 8449, 2193, 1660, 123, 218, 20, 19175]
+    bar [350, 142, 2046, 531, 402, 30, 53, 5, 4643]
 ```
 <!-- ANNUAL_CHART_END -->
 
@@ -304,7 +304,7 @@ xychart-beta
 | 2026-04 | 25 | 103 | Active Curation |
 | 2026-05 | 2101 | 8,677 | **Agentic Inception (Gemini Era)** |
 | 2026-06 | 853 | 3,522 | Active Curation |
-| 2026-12 | 578 | 2,387 | Active Curation |
+| 2026-12 | 581 | 2,399 | Active Curation |
 | 2026-11 | 394 | 1,627 | Active Curation |
 | 2026-07 | 382 | 1,577 | Active Curation |
 | 2026-10 | 170 | 702 | Active Curation |
@@ -334,7 +334,7 @@ pie title Nubenetes Major Ecosystem Pillars
     "Data, Messaging and Storage" : 972
     "Networking and Service Mesh" : 772
     "FinOps, Agile and Career" : 752
-    "Sovereign Cloud and AI Neoclouds" : 374
+    "Sovereign Cloud and AI Neoclouds" : 382
 ```
 <!-- PILLAR_CHART_END -->
 
@@ -353,7 +353,7 @@ pie title Nubenetes Major Ecosystem Pillars
 | **Data, Messaging and Storage** | 972 | 4.3% | 9 | Cloud Data Platforms (Databricks, Snowflake, Open Lakehouse, Iceberg, ClickHouse, Trino), Relational databases, Crunchy Data, NoSQL, Kafka/NATS/RabbitMQ messaging, YAML |
 | **Networking and Service Mesh** | 772 | 3.4% | 7 | K8s CNI/eBPF/Gateway API networking, Istio, Service Mesh, Cloudflare, caching, reverse proxies and web servers |
 | **FinOps, Agile and Career** | 752 | 3.4% | 13 | Cloud FinOps, Agile/PM tooling, e-learning, interview preparation, recruitment, freelancing, remote engineering |
-| **Sovereign Cloud and AI Neoclouds** | 374 | 1.7% | 20 | European Sovereign Cloud and Private DCs (12 EU/country guides) and Global GPU AI Neoclouds (8 regional/stack guides) |
+| **Sovereign Cloud and AI Neoclouds** | 382 | 1.7% | 20 | European Sovereign Cloud and Private DCs (12 EU/country guides) and Global GPU AI Neoclouds (8 regional/stack guides) |
 <!-- PILLAR_SUMMARY_END -->
 
 #### 2.4.2. Global Linguistic Diversity
@@ -362,7 +362,7 @@ Reflecting Nubenetes' mission of global access while maintaining technical Engli
 <!-- SUB_ECO_CHART_START -->
 ```mermaid
 pie title Linguistic Diversity (Global Access)
-    "English" : 19820
+    "English" : 19827
     "Spanish" : 1321
     "French" : 220
     "Others" : 660
