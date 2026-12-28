@@ -5790,7 +5790,7 @@ class V2VisionEngine:
             "  </div>\n"
             "</div>\n\n"
             "## The Cloud Native Universe We Track\n\n"
-            f"<center markdown=\"1\">\n{mosaic_html}\n</center>\n\n"
+            f"<center markdown=\"1\">\n\n{mosaic_html}\n\n</center>\n\n"
             "<p class=\"v2-mosaic-bridge\">🎬 Want playable deep dives from these creators alongside <strong>@nubenetes</strong> masterclasses and podcasts? <a href=\"/videos/\"><strong>Explore the Agentic Video Hub &rarr;</strong></a></p>\n\n"
             # Label Heatmap: full tag cloud sized by resource count, deep-linking
             # to the matching section on the Technical Tags page (cross-page).
