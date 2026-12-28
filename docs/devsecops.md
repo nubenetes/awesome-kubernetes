@@ -212,6 +212,8 @@
 
 ## Kubernetes Security Compliance Frameworks
 
+> *See also (EU/Spain Breach and Third-Party Risk Intelligence + Remote MCP):* **[brechas.es — Public Spanish Security Breach Registry and Streamable HTTP MCP Server](/eu-cloud-spain/)** ([brechas.es](https://brechas.es) · [MCP Guide](https://brechas.es/conectar/) · [GitHub `MIT`](https://github.com/midudev/brechas.es)) for live Spanish enterprise/institution breach tracking, supply-chain vendor exposure, and AEPD/ENS/NIS2 compliance verification.
+
 - [==armosec.io: Kubernetes Security Compliance Frameworks== 🌟](https://www.armosec.io/blog/kubernetes-security-frameworks-and-guidance)
     - The challenge of administering security and maintaining compliance in a Kubernetes ecosystem is typically the same: an increasingly dynamic, changing landscape, be it new approaches of cyberattacks or adhering to changing regulations. Kubernetes security requires a complex and multifaceted approach since an effective strategy needs to:
         - Ensure clean code

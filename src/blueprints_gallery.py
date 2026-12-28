@@ -92,28 +92,30 @@ def collapse_excess_blank_lines(markdown_text: str) -> str:
 # alongside all open flagship panoramas (keeps homepage fast & TOC clean while
 # /blueprints/, /api/blueprints.json, llms.txt, and Category Hubs retain 100%).
 HOMEPAGE_FEATURED_FOLDED_ANCHORS: frozenset[str] = frozenset({
-    # Track 1 (1 open + 3 folded = 4 of 21)
+    # Track 1 (1 open + 2 folded = 3 of 13)
     "foundations-blueprint-breaking-down-kubernetes-v138-stable-the-12-core-primitives-and-modern-upgrades",
-    "kubernetes-autoscaling-blueprint-hpa-vs-vpa-vs-cluster-autoscaler",
     "kubernetes-security-in-9-layers-defense-in-depth-architecture",
-    # Track 2 (3 folded = 3 of 14)
+    # Track 2 (2 folded = 2 of 10)
+    "kubernetes-autoscaling-blueprint-hpa-vs-vpa-vs-cluster-autoscaler",
+    "kubernetes-cni-and-ebpf-data-planes-compared-cilium-vs-calico-vs-ovn-kubernetes-vs-cloud-cnis",
+    # Track 3 (3 folded = 3 of 16)
     "vmware-vsphere-8-eogs-oct-11-2027-and-enterprise-virtualization-migration-openshift-virtualization-vs-vcf-and-phased-mtv-factory",
     "vsphere-80-end-of-support-oct-2027-next-gen-dhi-platform-comparison-vmware-vcf-9x-vs-nutanix-ahv-vs-proxmox-ve",
     "kubernetes-multi-tenancy-and-hosted-control-planes-capsule-vs-vcluster-vs-kamaji-and-hypershift",
-    # Track 3 (1 open + 3 folded = 4 of 16)
+    # Track 4 (1 open + 3 folded = 4 of 19)
     "production-agentic-ai-system-design-the-9-layer-blueprint",
     "ai-inference-serving-and-gpu-scheduling-on-kubernetes-vllm-kserve-dra-kueue-and-gateway-api",
     "ai-gateways-compared-llm-gateway-vs-api-gateway-vs-ai-proxy",
-    # Track 4 (2 open + 2 folded = 4 of 19)
+    # Track 5 (2 open + 2 folded = 4 of 19)
     "iac-provisioning-control-planes-compared-terraform-and-opentofu-vs-crossplane-vs-kro-ack-and-aso",
     "progressive-delivery-and-gitops-engines-argo-cd-and-argo-rollouts-vs-flux-and-flagger",
-    # Track 5 (2 folded = 2 of 11)
+    # Track 6 (2 folded = 2 of 11)
     "observability-blueprint-7-pillars-grafana-1332-oss-and-ai-observability",
     "opentelemetry-collector-architecture-and-telemetry-finops-agent-vs-gateway-ebpf-and-tail-sampling",
-    # Track 6 (2 folded = 2 of 14)
+    # Track 7 (2 folded = 2 of 14)
     "system-design-blueprint-8-architecture-patterns-traced-through-one-order",
     "cloud-data-platforms-and-open-lakehouse-ecosystem-for-devops-sre-kubernetes-and-ai-architects",
-    # Track 7 (2 open + 1 folded = 3 of 10)
+    # Track 8 (2 open + 1 folded = 3 of 10)
     "post-scrum-methodologies-and-role-evolution-for-ai-agent-teams",
 })
 
@@ -155,9 +157,9 @@ _AZURE_RE = re.compile(
     re.IGNORECASE,
 )
 _AWS_RE = re.compile(
-    r"\b(aws|amazon\s+eks|eks|bedrock|sagemaker|aws\s+vpc|vpc\s+endpoints|karpenter|aws\s+ops\s+agent|"
+    r"\b(aws|amazon\s+eks|eks|bedrock|sagemaker|aws\s+vpc|vpc\s+endpoints|aws\s+ops\s+agent|"
     r"devops\s+agent|aws\s+fis|fault\s+injection\s+service|cloudformation|aws\s+cdk|aws\s+sts|"
-    r"amazon\s+rds|rds|s3\s+tables|redshift|amazon\s+sqs)\b",
+    r"amazon\s+rds|rds|s3\s+tables|redshift|amazon\s+sqs|ebs\s+csi|efs\s+csi)\b",
     re.IGNORECASE,
 )
 _GCP_RE = re.compile(
@@ -173,7 +175,7 @@ _EU_ONPREM_RE = re.compile(
     re.IGNORECASE,
 )
 _K8S_CNCF_RE = re.compile(
-    r"\b(kubernetes|k8s|kubectl|docker|podman|oci\s+image|oci\s+images|oci\s+runtimes|containerd|cri-o|"
+    r"\b(kubernetes|k8s|kubectl|aks|eks|gke|nkp|rke2|k3s|openshift\s+virtualization|docker|podman|oci\s+image|oci\s+images|oci\s+runtimes|containerd|cri-o|"
     r"cncf|gitops|argo\s*cd|argo\s+rollouts|argo\s+workflows|flux|flagger|helm|kustomize|ebpf|"
     r"opentelemetry|otel|istio|cilium|calico|ovn-kubernetes|gateway\s+api|cloudnativepg|"
     r"kafka\s+4|strimzi|crossplane|kro|velero|volsync|rook-ceph|longhorn|openebs|vcluster|"
@@ -192,7 +194,7 @@ _ROLE_PLATFORM_RE = re.compile(
     re.IGNORECASE,
 )
 _ROLE_K8S_SRE_RE = re.compile(
-    r"\b(kubernetes|k8s|kubectl|sre|site\s+reliability|day\s+2\s+operations|observability|"
+    r"\b(kubernetes|k8s|kubectl|aks|eks|gke|nkp|rke2|k3s|sre|site\s+reliability|day\s+2\s+operations|observability|"
     r"opentelemetry|otel|grafana|datadog|prometheus|ebpf|beyla|autoscal\w*|hpa|vpa|keda|karpenter|"
     r"backup|disaster\s+recovery|failover|failback|resiliency|resilience|chaos\s+engineering|"
     r"litmuschaos|chaos\s+mesh|stop\s+signal\w*|pod\s+lifecycle|statefulset|outage|rca|"
@@ -315,7 +317,7 @@ def _classify_roles(primary_text: str, full_card_text: str, category_slug: str) 
         roles.append("Security & Governance")
     if (
         category_slug in ("finops", "project-management-methodology", "interview-questions", "forward-deployed-engineering")
-        or _ROLE_FINOPS_STRATEGY_RE.search(full_card_text)
+        or _ROLE_FINOPS_STRATEGY_RE.search(primary_text)
     ):
         roles.append("FinOps & Strategy")
     if not roles:
@@ -324,7 +326,7 @@ def _classify_roles(primary_text: str, full_card_text: str, category_slug: str) 
 
 
 def extract_blueprints_catalog(index_md: str) -> List[Dict]:
-    """Parse all 7 domain tracks and their Visual Architecture Blueprints from index.md."""
+    """Parse all domain tracks and their Visual Architecture Blueprints from index.md."""
     if _BLUEPRINTS_START not in index_md:
         raise ValueError(f"Could not locate {_BLUEPRINTS_START!r} in index_md")
     start_idx = index_md.index(_BLUEPRINTS_START)

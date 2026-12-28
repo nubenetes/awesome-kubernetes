@@ -25,6 +25,14 @@
 
 ## Rancher: Enterprise management for Kubernetes
 
+<center markdown="1">
+
+[![Declarative On-Premises Kubernetes Fleet Architecture: GitOps, Cluster API (CAPI) and RKE2 by Nubenetes](/images/nubenetes_capi_gitops_rke2_onprem_fleet.svg)](/images/nubenetes_capi_gitops_rke2_onprem_fleet.svg)
+
+</center>
+
+> **Architectural Blueprint — Declarative On-Premises Kubernetes Fleet Management (`GitOps + Cluster API + RKE2`) ([V2 Deep Dive: 6-Layer Fleet Factory, Comparison Matrix and YAML](/rancher/#architectural-blueprint-declarative-on-premises-kubernetes-fleet-management-gitops-cluster-api-and-rke2) · [Cluster API (`kubernetes-sigs/cluster-api`)](https://github.com/kubernetes-sigs/cluster-api) · [CAPRKE2](https://github.com/rancher/cluster-api-provider-rke2) · [Rancher Turtles](https://turtles.docs.rancher.com/)):** Scale from 3 to 50+ hardened on-premises clusters **without scaling platform headcount** by pairing GitLab/GitHub cluster definitions (`ClusterClass` + overlays) and Argo CD / Flux CD reconciliation with a management cluster running **CAPI v1beta2 + CAPRKE2 + Rancher Turtles** over **vSphere (`CAPV`), OpenStack (`CAPO`), Proxmox VE (`CAPMOX`), or bare metal (`Metal3`)**, feeding unified **SUSE Rancher Manager + Prometheus/Mimir/Grafana** telemetry.
+
 - [rancher.com](https://www.rancher.com) Rancher is enterprise management for Kubernetes, an amazing GUI for managing and installing Kubernetes clusters. They have released a number of pieces of software that are part of this ecosystem, for example [Longhorn](https://github.com/longhorn/longhorn) which is a lightweight and reliable distributed block storage system for Kubernetes.
 - [rancher.com: Custom alerts using Prometheus queries](https://www.suse.com/c/rancher_blog/custom-alerts-using-prometheus-queries)
 - [zdnet.com: Rancher Labs closes $40M funding round to "run Kubernetes everywhere"](https://www.zdnet.com/article/rancher-labs-closes-40m-funding-round-to-run-kubernetes-everywhere) The six year-old startup is going after new markets that want to run Kubernetes clusters at the edge.

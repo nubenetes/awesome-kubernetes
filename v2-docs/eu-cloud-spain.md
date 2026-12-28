@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Spain Sovereign Cloud and Private Data Centers"
 dimension: "European Sovereign Cloud & Private DCs"
-resource_count: 19
-fresh_2025_2026_count: 19
+resource_count: 21
+fresh_2025_2026_count: 21
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/eu-cloud-spain.md"
@@ -15,7 +15,7 @@ search:
 # Spain Sovereign Cloud and Private Data Centers
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=European%20Sovereign%20Cloud%20%26%20Private%20DCs" title="Explore all European Sovereign Cloud &amp; Private DCs categories">European Sovereign Cloud &amp; Private DCs</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>19</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>19</strong> Fresh (2025–2026)</a><a class="v2-intel-v1" href="/v1/eu-cloud-spain/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=European%20Sovereign%20Cloud%20%26%20Private%20DCs" title="Explore all European Sovereign Cloud &amp; Private DCs categories">European Sovereign Cloud &amp; Private DCs</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>21</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>21</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 21 Links ↓</a><a class="v2-intel-v1" href="/v1/eu-cloud-spain/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 !!! abstract "Deep-Dive Topic Pages"
@@ -73,6 +73,14 @@ Spain has become one of Europe's top-tier digital sovereignty and interconnectio
 
 <div id="curated-resources" class="v2-resources-start"></div>
 
+## National Compliance And Breach Intelligence
+
+### Data Breach Registries And MCP
+
+#### Spain AEPD And ENS Risk
+
+  - **(2026)** [==brechas.es: Registro Público de Brechas de Seguridad y Exposición de Datos en España==](https://brechas.es) <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span> 🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[MCP]</span> <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag v2-tag-hidden' hidden>[SECURITY]</span> <span class='md-tag v2-tag-hidden' hidden>[SOVEREIGN-CLOUD]</span> — Curator Insight: Independent, open-source Spanish public security breach and data-exposure registry helping CISOs, GRC architects, and engineers track third-party vendor incidents, supply-chain blast radius, and regulatory exposure under Spain's ENS, AEPD, GDPR, and NIS2 frameworks. Live Grounding: Indexes 576+ verified incidents across 393 companies and 121 Spanish public institutions (2021-2026) with severity tiers (Muy alto to Bajo), exposed PII taxonomy (DNI, IBAN, health, credentials), supplier-attack clustering, CVE links, AEPD JSON datasets, RSS feed (https://brechas.es/rss.xml), and a zero-auth Streamable HTTP Model Context Protocol server (https://brechas.es/mcp) for AI assistants.
+  - **(2026)** [==midudev/brechas.es: Open-Source Spanish Data Breach Registry and Remote MCP Server==](https://github.com/midudev/brechas.es) 🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[MCP]</span> <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag v2-tag-hidden' hidden>[SECURITY]</span> <span class='md-tag v2-tag-hidden' hidden>[SOVEREIGN-CLOUD]</span> — Curator Insight: Open-source MIT repository behind Spain's citizen security breach registry (brechas.es), combining transparent dataset curation with a modern Astro static frontend and an open Streamable HTTP Model Context Protocol (MCP) interface for programmatic security research and AI-assisted vendor audits. Live Grounding: Actively maintained public repository (midudev/brechas.es, MIT license) exposing structured incident history, supply-chain vendor relations, AEPD report JSON exports, RSS syndication, and documented MCP client integration instructions.
 ## Spanish Sovereign Cloud And Managed Iaas Providers
 
   - **(2026)** [Acens (Telefonica Group) Cloud Hosting](https://www.acens.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — Spanish business cloud and dedicated server provider offering VMware-backed virtual data centers, corporate backup, and local data residency in Madrid.
@@ -102,5 +110,5 @@ Spain has become one of Europe's top-tier digital sovereignty and interconnectio
 ---
 💡 **Explore Related:** [EU Sovereign Cloud Overview & TCO](./eu-sovereign-cloud.md) | [Germany Sovereign Cloud & Private DCs](./eu-cloud-germany.md) | [France Sovereign Cloud & Private DCs](./eu-cloud-france.md)
 
-🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI Engineering: Cloud & Kubernetes](./ai-eng-infra-cloud.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [Kubernetes Tools](./kubernetes-tools.md)
 
