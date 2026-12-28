@@ -1582,6 +1582,59 @@ class TestPipelineInvariants(unittest.TestCase):
             self.assertIn(role, bp["roles"])
         self.assertNotIn("AI & MLOps", bp["roles"])
 
+    def test_kubernetes_v1_38_ai_agents_dra_dynamic_pods_blueprint_invariants(self):
+        import xml.etree.ElementTree as ET
+
+        svg_path = os.path.join(
+            REPO_ROOT,
+            "docs",
+            "images",
+            "nubenetes_kubernetes_v1_38_ai_agents_gpu_dra_dynamic_pods.svg",
+        )
+        self.assertTrue(os.path.isfile(svg_path), "Missing Kubernetes v1.38 AI Agents SVG")
+        ET.parse(svg_path)
+        with open(svg_path, "r", encoding="utf-8") as f:
+            svg_txt = f.read().lower()
+        for forbidden in ("ruben", "quispe", "linkedin.com", "lnkd.in", "particiones", "tu turno"):
+            self.assertNotIn(forbidden, svg_txt)
+        self.assertNotIn("réplicas en bloque", svg_txt)
+
+        v2_rel_path = os.path.join(REPO_ROOT, "v2-docs", "kubernetes-releases.md")
+        with open(v2_rel_path, "r", encoding="utf-8") as f:
+            rel_md = f.read()
+        for token in (
+            "## Architectural Blueprint: Kubernetes v1.38 (The Lotus of the Heart) for AI Agents and Shared GPUs",
+            "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
+            "DRAPartitionableDevices",
+            "KEP-4815",
+            "KEP-5075",
+            "KEP-5007",
+            "KEP-6276",
+            "KEP-2837",
+            "KEP-5972",
+            "DynamicContainers",
+            "WorkloadWithDeployment",
+            "Agent Substrate",
+        ):
+            self.assertIn(token, rel_md)
+
+        bp_json_path = os.path.join(REPO_ROOT, "v2-docs", "api", "blueprints.json")
+        with open(bp_json_path, "r", encoding="utf-8") as f:
+            bp_data = json.load(f)
+        self.assertGreaterEqual(bp_data["count"], 108)
+        matches = [
+            bp for bp in bp_data["blueprints"]
+            if "lotus of the heart" in bp["title"].lower() and "ai agents" in bp["title"].lower()
+        ]
+        self.assertEqual(len(matches), 1, f"Expected 1 K8s v1.38 AI Agents blueprint, found {len(matches)}")
+        bp = matches[0]
+        self.assertEqual(bp["category_slug"], "kubernetes-releases")
+        self.assertFalse(bp["on_homepage"])
+        self.assertIn("Kubernetes & CNCF", bp["clouds"])
+        self.assertNotIn("GCP", bp["clouds"])
+        self.assertIn("Kubernetes & SRE", bp["roles"])
+        self.assertIn("AI & MLOps", bp["roles"])
+
 
 if __name__ == "__main__":
     unittest.main()

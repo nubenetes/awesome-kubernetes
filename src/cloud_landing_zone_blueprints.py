@@ -5948,6 +5948,91 @@ spec:
 - **[LeaderWorkerSet (LWS) Documentation](https://lws.sigs.k8s.io/docs/overview/)** &amp; **[`kubernetes-sigs/lws` Repository](https://github.com/kubernetes-sigs/lws)** — Coupled multi-pod AI inference group orchestration that benefits from atomic `Recreate` cutovers.
 
 *Cross-Linked Hubs: [KEP-4960 Container Stop Signals (`kubernetes-releases.md`)](kubernetes-releases.md#kubernetes-138-kep-4960-container-stop-signals) · [Kubernetes Pod Lifecycle](kubernetes.md#architectural-blueprint-the-complete-kubernetes-pod-lifecycle-manifest-to-termination) · [Kubernetes Troubleshooting](kubernetes-troubleshooting.md#architectural-blueprint-mapping-pod-failures-across-the-kubernetes-pod-lifecycle).*
+
+## Architectural Blueprint: Kubernetes v1.38 (The Lotus of the Heart) for AI Agents and Shared GPUs — DRA, Gang-Scheduled Deployments, In-Place Resize and Dynamic Pods
+
+!!! info "Your Agent Doesn't Need a New Pod per Task — and Your Model Doesn't Need a Full GPU"
+    **[Kubernetes v1.38 (“The Lotus of the Heart”)](https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/)**, released **December 16, 2026**, ships **69 enhancements** (`12` **Stable**, `28` **Beta**, `29` **Alpha**) — and for the first time, the official release notes explicitly name **AI agents** as the motivation for a core Pod API feature (**Dynamic Pods**, `Alpha`). For years, teams adapted AI agents to Kubernetes; now Kubernetes is beginning to adapt its hardware, scheduling, and Pod primitives to AI agents and shared accelerators.
+
+### 1. Core Terminology Explained
+
+- **[DRA (Dynamic Resource Allocation)](https://kubernetes.io/docs/concepts/resource-management/dynamic-resource-allocation/)**: The modern Kubernetes API (`resource.k8s.io`) for requesting GPUs, TPUs, FPGAs, and specialized NICs flexibly, replacing rigid integer device-plugin counts.
+- **[NVIDIA MIG (Multi-Instance GPU)](https://docs.nvidia.com/datacenter/tesla/mig-user-guide/latest/index.html)**: Hardware partitioning that divides one physical GPU into multiple isolated instances with dedicated compute slices and HBM memory.
+- **Gang Scheduling**: All-or-nothing scheduling that places a coupled group of Pods together — or none at all — so partially placed multi-GPU jobs never waste accelerator capacity.
+- **[Feature Gate](https://kubernetes.io/docs/reference/command-line-tools-reference/feature-gates/)**: A control-plane / kubelet switch toggling `Alpha` (disabled by default, API may break) or `Beta` (enabled by default in recent releases) capabilities.
+
+### 2. What Is New in v1.38, Bottom-to-Top (Hardware to Dynamic Pods)
+
+| # | Capability | Maturity | KEP(s) and Feature Gate(s) | What It Solves | Where to Use It |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **1** | **Partitioned GPUs** (`DRA Partitionable Devices`) | **Stable (GA)** | **`KEP-4815`** · `DRAPartitionableDevices` (locked ON) | A DRA driver advertises overlapping physical slices (on-demand **NVIDIA MIG** instances, multi-host **TPUs**); `kube-scheduler` guarantees no conflicting partitions are allocated simultaneously. | **Plan for production** |
+| **2** | **Shared Capacity** (`DRA Consumable Capacity`) | **Stable (GA)** | **`KEP-5075`** | Multiple independent `ResourceClaims` (even across unrelated Pods or Namespaces) share one physical device's capacity under driver `requestPolicy` limits and distinct-attribute constraints. | **Plan for production** |
+| **3** | **Wait for Hardware** (`DRA Device Binding Conditions`) | **Stable (GA)** | **`KEP-5007`** | `kube-scheduler` holds Pod binding in `PreBind` until fabric-attached GPUs or reprogrammed FPGAs report `BindingConditions` ready (clearing and rescheduling if `BindingFailureConditions` triggers). | **Plan for production** |
+| **4** | **All-or-Nothing Replica Groups** (`Workload-Aware Deployments`) | **Alpha** | **`KEP-6276`** · `WorkloadWithDeployment` + `GenericWorkload` | Native `spec.scheduling` gang scheduling for `Deployments` targeting multi-GPU model servers and disaggregated **prefill/decode** pipelines. **In Alpha, requires `Recreate` strategy** (`RollingUpdate` rejected). | **Lab clusters only** |
+| **5** | **Resize Without Restart** (`Pod-Level Resources` and `In-Place Resize`) | **Stable (GA)** | **`KEP-2837`** and **`KEP-5419`** | Shared Pod budget via `spec.resources` (CPU, memory, hugepages) plus live in-place CPU/memory resize without recreating Pods via `containerd` or `CRI-O` (`UpdatePodSandboxResources`). | **Plan for production** |
+| **6** | **Pods That Grow Dynamically** (`Dynamic Pods`) | **Alpha** | **`KEP-5972`** and **`KEP-6395`** · `DynamicContainers`, `DynamicNodeLocalEphemeralVolumes` | New `pods/dynamic` subresource adds and removes regular containers and node-local ephemeral volumes (`emptyDir`, `configMap`, `secret`) inside an already-running Linux Pod — explicitly motivated by **AI agents spawning short-lived tasks**. | **Lab clusters only** |
+
+### 3. Official Release Data, Evidence Discipline and Extreme-Scale Context
+
+- **Release Breakdown (`69` Enhancements Total)**:
+    - **`12` graduated to Stable (GA)** — ready to plan for production upgrades.
+    - **`28` graduated to Beta** — including `KEP-4960` Container Stop Signals, `KEP-3541` StatefulSet `Recreate`, `KEP-4939` gRPC probe TLS mode, `KEP-5825` CRI List streaming, and `KEP-6404` `ConsistentGetFromCache` API write throughput.
+    - **`29` entered Alpha** — **disabled by default**, APIs may change or be removed; **never enable on production clusters**.
+- **Benchmark Hygiene**: The official Kubernetes v1.38 release blog intentionally publishes **no GPU cost-savings percentages or generic performance-speedup claims** — validate any utilization win against your own inference and agent telemetry.
+- **Extreme-Scale Ecosystem Signal (Dec 17, 2026)**: One day after v1.38 shipped, Google Cloud demonstrated **[Agent Substrate on GKE](https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s)** launching **`1,000,000` concurrent RL/agent sandboxes in under `28 seconds`** on a single cluster (first-party vendor benchmark without external third-party audit).
+
+### 4. Comparing 3 Patterns for Short-Lived AI Agent Tasks
+
+| Execution Pattern | Startup Latency | Isolation Boundary | Maturity in 2026–2027 | Best Fit |
+| :--- | :--- | :--- | :--- | :--- |
+| **1. New Pod / Job per Task** | Slowest (API + scheduling + image pull) | Full Pod / container namespace | **GA (Production)** | Infrequent async batch tasks (`10s+` duration) |
+| **2. Pre-Warmed Sandbox Pool** (`agent-sandbox`, Kata, GKE Agent Substrate) | Fast (sub-second to `~2 s` claim) | Hard guest-kernel / microVM or gVisor boundary | **Recommended Production Boundary** | Untrusted LLM-generated code, shell tools, multi-tenant sandboxes |
+| **3. Long-Lived Pod + `pods/dynamic`** (`DynamicContainers`) | Fastest (zero Pod recreation) | **Shared Pod kernel &amp; netns** unless sandboxed | **Alpha in v1.38 (Lab Only)** | Trusted, short-lived sub-task containers inside lab evaluation clusters |
+
+### 5. Minimal Placeholder-Only YAML (Stable v1.38 Pod-Level Resources + DRA Claim)
+
+```yaml
+apiVersion: v1
+kind: Pod
+metadata:
+  name: inference-worker-example
+spec:
+  # KEP-2837 & KEP-5419 (Stable in v1.38): shared Pod budget, resizable in-place
+  resources:
+    requests:
+      cpu: "2"
+      memory: "8Gi"
+    limits:
+      cpu: "4"
+      memory: "16Gi"
+  resourceClaims:
+    - name: shared-gpu
+      # KEP-4815 / KEP-5075 (Stable in v1.38): partitioned or consumable-capacity DRA claim
+      resourceClaimName: mig-slice-example
+  containers:
+    - name: worker
+      image: registry.example.com/ai/agent-worker:1.0.0
+      resources:
+        claims:
+          - name: shared-gpu
+```
+
+*What to Notice (Production Pitfalls and Architectural Reflection):*
+
+1. **Keep Alpha Features Strictly in Lab Clusters**: `DynamicContainers` (`KEP-5972`), `DynamicNodeLocalEphemeralVolumes` (`KEP-6395`), and `WorkloadWithDeployment` (`KEP-6276`) are **off by default** and their APIs can change across minor versions.
+2. **Alpha Gang Deployments Require `Recreate`**: Under `KEP-6276`, combining `spec.scheduling` gang scheduling with `RollingUpdate` is **rejected at admission** — only `spec.strategy.type: Recreate` is supported in Alpha.
+3. **Verify Runtime and `LimitedSwap` Before Rolling Out In-Place Pod Resize**: `KEP-2837`/`KEP-5419` require a runtime implementing `UpdatePodSandboxResources` (**`containerd`** or **`CRI-O`**). Review the v1.38 **`LimitedSwap` behavior change** before upgrading Linux nodes that run swap.
+4. **Do Not Confuse `DynamicContainers` With Sandboxing**: Adding a container via `pods/dynamic` shares the parent Pod's kernel and network namespace unless wrapped inside a microVM or gVisor runtime (`Kata`, `agent-sandbox`, `Agent Substrate`).
+
+<center markdown="1">
+
+[![Kubernetes v1.38 (The Lotus of the Heart) for AI Agents and Shared GPUs — DRA Partitioning, Gang-Scheduled Deployments, In-Place Resize and Dynamic Pods by Nubenetes](/images/nubenetes_kubernetes_v1_38_ai_agents_gpu_dra_dynamic_pods.svg)](/images/nubenetes_kubernetes_v1_38_ai_agents_gpu_dra_dynamic_pods.svg)
+
+</center>
+
+*Official References (HTTP-200 Verified Documentation):* [Kubernetes v1.38: The Lotus of the Heart (Dec 16, 2026)](https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/) · [Dynamic Resource Allocation (`DRA`)](https://kubernetes.io/docs/concepts/resource-management/dynamic-resource-allocation/) · [Resize Container Resources In-Place](https://kubernetes.io/docs/tasks/configure-pod-container/resize-container-resources/) · [Kubernetes Feature Gates Reference](https://kubernetes.io/docs/reference/command-line-tools-reference/feature-gates/) · [NVIDIA MIG User Guide](https://docs.nvidia.com/datacenter/tesla/mig-user-guide/latest/index.html) · [Google Cloud Blog: Scaling Agent Substrate on GKE — 1M RL Sandboxes in 28s (Dec 17, 2026)](https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s).
+
+*Cross-Linked Hubs:* [KEP-4960 Container Stop Signals](kubernetes-releases.md#kubernetes-138-kep-4960-container-stop-signals) · [KEP-3541 StatefulSet Recreate Strategy](kubernetes-releases.md#architectural-blueprint-kubernetes-138-kep-3541-statefulset-recreate-update-strategy) · [Complete Kubernetes Pod Lifecycle](kubernetes.md#architectural-blueprint-the-complete-kubernetes-pod-lifecycle-manifest-to-termination) · [Microsoft Foundry Hosted Agents on BYO AKS (Kata MicroVMs)](ai-agents-mcp.md#architectural-blueprint-microsoft-foundry-hosted-agents-on-bring-your-own-aks-kata-microvms-private-mcp-tools-egress-proxy-and-dual-layer-governance).
 """,
     "kubernetes-on-premise.md": """## Architectural Blueprint: VM Orchestration on Kubernetes — KubeVirt (CNCF Graduated) and KubeSwift (Cloud Hypervisor)
 

@@ -1,0 +1,230 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">Kubernetes v1.38 (The Lotus of the Heart) for AI Agents and Shared GPUs</title>
+  <desc id="desc">English architecture blueprint detailing Kubernetes v1.38 (released December 16, 2026) capabilities for AI agents and shared GPU infrastructure from hardware up to dynamic Pods: DRA partitionable devices (KEP-4815, Stable), DRA consumable capacity (KEP-5075, Stable), DRA device binding conditions (KEP-5007, Stable), gang scheduling for Deployments (KEP-6276, Alpha), Pod-level resources and in-place resize (KEP-2837 and KEP-5419, Stable), and Dynamic Pods (KEP-5972 and KEP-6395, Alpha), plus key terms, official release counts (69 enhancements: 12 Stable, 28 Beta, 29 Alpha), Google Cloud GKE Agent Substrate benchmark context, and 3 execution patterns for short-lived AI agent tasks.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090E1A" />
+      <stop offset="50%" stop-color="#0B1325" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="stableCard" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#062B24" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="alphaCard" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#291D0B" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#38BDF8" />
+    </marker>
+    <style>
+      .font-sans { font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif; }
+      .font-mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .title { font-size: 26px; font-weight: 800; fill: #F8FAFC; letter-spacing: -0.4px; }
+      .subtitle { font-size: 13px; font-weight: 500; fill: #94A3B8; }
+      .badge-txt { font-size: 10.5px; font-weight: 800; letter-spacing: 0.7px; }
+      .sec-title { font-size: 15.5px; font-weight: 800; fill: #F8FAFC; }
+      .sec-tag { font-size: 11px; font-weight: 700; letter-spacing: 0.4px; }
+      .card-title { font-size: 14.5px; font-weight: 800; fill: #F8FAFC; }
+      .sub-title { font-size: 12.2px; font-weight: 750; }
+      .body { font-size: 11.7px; font-weight: 500; fill: #CBD5E1; }
+      .body-sm { font-size: 10.9px; font-weight: 500; fill: #CBD5E1; }
+      .muted { font-size: 10.4px; font-weight: 500; fill: #94A3B8; }
+      .kpi-num { font-size: 29px; font-weight: 900; }
+    </style>
+  </defs>
+
+  <!-- Canvas Background & Border -->
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#bg)" />
+  <rect x="16" y="14" width="1568" height="1092" rx="18" fill="none" stroke="#1E293B" stroke-width="1.5" />
+
+  <!-- 1. HEADER -->
+  <g class="font-sans">
+    <rect x="36" y="24" width="166" height="58" rx="12" fill="#0C223B" stroke="#38BDF8" stroke-width="1.8" />
+    <text x="119" y="48" text-anchor="middle" class="badge-txt" fill="#7DD3FC">KUBERNETES v1.38</text>
+    <text x="119" y="68" text-anchor="middle" class="badge-txt" fill="#34D399">DEC 16, 2026</text>
+
+    <text x="220" y="51" class="title">Kubernetes v1.38 (“The Lotus of the Heart”) Is Designing for AI Agents</text>
+    <text x="220" y="73" class="subtitle">Your Agent Doesn’t Need a New Pod per Task, and Your Model Doesn’t Need a Full GPU — 6 Key Capabilities Bottom-to-Top</text>
+
+    <rect x="1312" y="28" width="252" height="50" rx="10" fill="#0F172A" stroke="#334155" stroke-width="1.4" />
+    <text x="1438" y="49" text-anchor="middle" class="badge-txt" fill="#34D399">STABLE = PLAN FOR PROD</text>
+    <text x="1438" y="67" text-anchor="middle" class="muted">Alpha = off by default · lab clusters only</text>
+  </g>
+
+  <!-- 2. LEFT/CENTER STACK: 6 NEW CAPABILITIES (BOTTOM-TO-TOP) -->
+  <g class="font-sans">
+    <rect x="36" y="100" width="988" height="672" rx="14" fill="#0F172A" stroke="#334155" stroke-width="1.8" />
+    <text x="58" y="130" class="sec-title">What’s New — Hardware → Scheduler → Pod Runtime (Bottom-to-Top)</text>
+    <text x="1000" y="129" text-anchor="end" class="sec-tag" fill="#7DD3FC">EXACT KEPS &amp; FEATURE GATES</text>
+
+    <!-- Row 1: Partitioned GPUs (Stable) -->
+    <rect x="58" y="148" width="944" height="84" rx="10" fill="url(#stableCard)" stroke="#34D399" stroke-width="1.6" />
+    <rect x="58" y="148" width="52" height="84" rx="10" fill="#065F46" />
+    <text x="84" y="196" text-anchor="middle" class="title" font-size="22" fill="#ECFDF5">1</text>
+    <text x="128" y="176" class="card-title" fill="#6EE7B7">Partitioned GPUs (DRA Partitionable Devices)</text>
+    <rect x="854" y="160" width="132" height="22" rx="6" fill="#064E3B" stroke="#34D399" stroke-width="1.1" />
+    <text x="920" y="175" text-anchor="middle" class="badge-txt" fill="#D1FAE5" font-size="9.6">STABLE · KEP-4815</text>
+    <text x="128" y="199" class="body">A DRA driver advertises overlapping physical slices — on-demand <tspan font-weight="700" fill="#F8FAFC">NVIDIA MIG</tspan> instances or multi-host <tspan font-weight="700" fill="#F8FAFC">TPUs</tspan>.</text>
+    <text x="128" y="218" class="muted">kube-scheduler prevents conflicting allocations · Gate <tspan class="font-mono" fill="#A7F3D0">DRAPartitionableDevices</tspan> locked ON (SIG Scheduling)</text>
+
+    <line x1="84" y1="232" x2="84" y2="246" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrowCyan)" />
+
+    <!-- Row 2: Shared Capacity (Stable) -->
+    <rect x="58" y="250" width="944" height="84" rx="10" fill="url(#stableCard)" stroke="#34D399" stroke-width="1.6" />
+    <rect x="58" y="250" width="52" height="84" rx="10" fill="#065F46" />
+    <text x="84" y="298" text-anchor="middle" class="title" font-size="22" fill="#ECFDF5">2</text>
+    <text x="128" y="278" class="card-title" fill="#6EE7B7">Shared Capacity (DRA Consumable Capacity)</text>
+    <rect x="854" y="262" width="132" height="22" rx="6" fill="#064E3B" stroke="#34D399" stroke-width="1.1" />
+    <text x="920" y="277" text-anchor="middle" class="badge-txt" fill="#D1FAE5" font-size="9.6">STABLE · KEP-5075</text>
+    <text x="128" y="301" class="body">Independent <tspan font-weight="700" fill="#F8FAFC">ResourceClaims</tspan> (even across Pods or Namespaces) consume fractional capacity from the same device.</text>
+    <text x="128" y="320" class="muted">Enforces driver <tspan class="font-mono" fill="#A7F3D0">requestPolicy</tspan> minimums &amp; distinct-attribute constraints without pre-sharing a single claim</text>
+
+    <line x1="84" y1="334" x2="84" y2="348" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrowCyan)" />
+
+    <!-- Row 3: Wait for Hardware (Stable) -->
+    <rect x="58" y="352" width="944" height="84" rx="10" fill="url(#stableCard)" stroke="#34D399" stroke-width="1.6" />
+    <rect x="58" y="352" width="52" height="84" rx="10" fill="#065F46" />
+    <text x="84" y="400" text-anchor="middle" class="title" font-size="22" fill="#ECFDF5">3</text>
+    <text x="128" y="380" class="card-title" fill="#6EE7B7">Wait for Hardware (DRA Device Binding Conditions)</text>
+    <rect x="854" y="364" width="132" height="22" rx="6" fill="#064E3B" stroke="#34D399" stroke-width="1.1" />
+    <text x="920" y="379" text-anchor="middle" class="badge-txt" fill="#D1FAE5" font-size="9.6">STABLE · KEP-5007</text>
+    <text x="128" y="403" class="body">Scheduler pauses Pod binding in <tspan class="font-mono" fill="#F8FAFC">PreBind</tspan> until fabric-attached GPUs or reprogrammed FPGAs report ready.</text>
+    <text x="128" y="422" class="muted">Checks <tspan class="font-mono" fill="#A7F3D0">BindingConditions</tspan> &amp; <tspan class="font-mono" fill="#A7F3D0">BindingFailureConditions</tspan> — clears &amp; reschedules cleanly if prep fails</text>
+
+    <line x1="84" y1="436" x2="84" y2="450" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrowCyan)" />
+
+    <!-- Row 4: All-or-Nothing Replica Groups (Alpha) -->
+    <rect x="58" y="454" width="944" height="84" rx="10" fill="url(#alphaCard)" stroke="#FBBF24" stroke-width="1.6" />
+    <rect x="58" y="454" width="52" height="84" rx="10" fill="#92400E" />
+    <text x="84" y="502" text-anchor="middle" class="title" font-size="22" fill="#FEF3C7">4</text>
+    <text x="128" y="482" class="card-title" fill="#FDE68A">All-or-Nothing Replica Groups (Gang-Scheduled Deployments)</text>
+    <rect x="854" y="466" width="132" height="22" rx="6" fill="#78350F" stroke="#FBBF24" stroke-width="1.1" />
+    <text x="920" y="481" text-anchor="middle" class="badge-txt" fill="#FEF3C7" font-size="9.6">ALPHA · KEP-6276</text>
+    <text x="128" y="505" class="body">Native <tspan class="font-mono" fill="#F8FAFC">spec.scheduling</tspan> for Deployments — built for multi-GPU servers &amp; disaggregated <tspan font-weight="700" fill="#FDE68A">prefill/decode</tspan> pipelines.</text>
+    <text x="128" y="524" class="muted">Gates: <tspan class="font-mono" fill="#FDE68A">WorkloadWithDeployment</tspan> + <tspan class="font-mono" fill="#FDE68A">GenericWorkload</tspan> · Alpha requires <tspan font-weight="700" fill="#FDA4AF">Recreate</tspan> (RollingUpdate rejected)</text>
+
+    <line x1="84" y1="538" x2="84" y2="552" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrowCyan)" />
+
+    <!-- Row 5: Resize Without Restart (Stable) -->
+    <rect x="58" y="556" width="944" height="84" rx="10" fill="url(#stableCard)" stroke="#34D399" stroke-width="1.6" />
+    <rect x="58" y="556" width="52" height="84" rx="10" fill="#065F46" />
+    <text x="84" y="604" text-anchor="middle" class="title" font-size="22" fill="#ECFDF5">5</text>
+    <text x="128" y="584" class="card-title" fill="#6EE7B7">Resize Without Restart (Pod-Level Resources &amp; In-Place Resize)</text>
+    <rect x="814" y="568" width="172" height="22" rx="6" fill="#064E3B" stroke="#34D399" stroke-width="1.1" />
+    <text x="900" y="583" text-anchor="middle" class="badge-txt" fill="#D1FAE5" font-size="9.6">STABLE · KEP-2837 / 5419</text>
+    <text x="128" y="607" class="body">Define one shared Pod budget via <tspan class="font-mono" fill="#F8FAFC">spec.resources</tspan> (CPU, memory, hugepages) &amp; resize live without recreating the Pod.</text>
+    <text x="128" y="626" class="muted">Default ON for Linux · Needs <tspan class="font-mono" fill="#A7F3D0">containerd</tspan> or <tspan class="font-mono" fill="#A7F3D0">CRI-O</tspan> (<tspan class="font-mono">UpdatePodSandboxResources</tspan>) · Check <tspan class="font-mono">LimitedSwap</tspan> notes</text>
+
+    <line x1="84" y1="640" x2="84" y2="654" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrowCyan)" />
+
+    <!-- Row 6: Dynamic Pods (Alpha) -->
+    <rect x="58" y="658" width="944" height="92" rx="10" fill="url(#alphaCard)" stroke="#FBBF24" stroke-width="1.8" />
+    <rect x="58" y="658" width="52" height="92" rx="10" fill="#92400E" />
+    <text x="84" y="710" text-anchor="middle" class="title" font-size="22" fill="#FEF3C7">6</text>
+    <text x="128" y="686" class="card-title" fill="#FDE68A">Pods That Grow Dynamically (Dynamic Pods)</text>
+    <rect x="814" y="670" width="172" height="22" rx="6" fill="#78350F" stroke="#FBBF24" stroke-width="1.1" />
+    <text x="900" y="685" text-anchor="middle" class="badge-txt" fill="#FEF3C7" font-size="9.6">ALPHA · KEP-5972 / 6395</text>
+    <text x="128" y="710" class="body">New <tspan class="font-mono" fill="#F8FAFC">pods/dynamic</tspan> subresource adds/removes containers &amp; node-local volumes (<tspan class="font-mono">emptyDir</tspan>, <tspan class="font-mono">configMap</tspan>, <tspan class="font-mono">secret</tspan>) live.</text>
+    <text x="128" y="732" class="muted">Official blog explicitly cites <tspan font-weight="700" fill="#FDE68A">AI agents running short-lived tasks</tspan> · Gates: <tspan class="font-mono" fill="#FDE68A">DynamicContainers</tspan>, <tspan class="font-mono" fill="#FDE68A">DynamicNodeLocalEphemeralVolumes</tspan></text>
+  </g>
+
+  <!-- 3. RIGHT COLUMN: KEY TERMS + RELEASE TELEMETRY -->
+  <g class="font-sans">
+    <!-- Card A: Key Terms -->
+    <rect x="1044" y="100" width="520" height="316" rx="14" fill="#0F172A" stroke="#334155" stroke-width="1.8" />
+    <text x="1068" y="130" class="sec-title">Key Terms Explained</text>
+    <text x="1540" y="129" text-anchor="end" class="sec-tag" fill="#7DD3FC">PRIMER</text>
+
+    <rect x="1068" y="148" width="472" height="56" rx="8" fill="#131D31" stroke="#38BDF8" stroke-width="1.1" />
+    <text x="1084" y="170" class="sub-title" fill="#7DD3FC">DRA (Dynamic Resource Allocation)</text>
+    <text x="1084" y="189" class="body-sm">Flexible Kubernetes API for GPUs, TPUs, FPGAs &amp; NICs beyond integer limits.</text>
+
+    <rect x="1068" y="214" width="472" height="56" rx="8" fill="#131D31" stroke="#34D399" stroke-width="1.1" />
+    <text x="1084" y="236" class="sub-title" fill="#6EE7B7">NVIDIA MIG (Multi-Instance GPU)</text>
+    <text x="1084" y="255" class="body-sm">Hardware-splits one physical GPU into isolated instances with dedicated memory.</text>
+
+    <rect x="1068" y="280" width="472" height="56" rx="8" fill="#131D31" stroke="#FBBF24" stroke-width="1.1" />
+    <text x="1084" y="302" class="sub-title" fill="#FDE68A">Gang Scheduling</text>
+    <text x="1084" y="321" class="body-sm">Places all coupled Pods together — or none — preventing stranded GPUs.</text>
+
+    <rect x="1068" y="346" width="472" height="54" rx="8" fill="#131D31" stroke="#A78BFA" stroke-width="1.1" />
+    <text x="1084" y="368" class="sub-title" fill="#DDD6FE">Feature Gate</text>
+    <text x="1084" y="387" class="body-sm">Control-plane/kubelet flag toggling Alpha (off by default) or Beta features.</text>
+
+    <!-- Card B: Official v1.38 Numbers & Evidence Hygiene -->
+    <rect x="1044" y="434" width="520" height="338" rx="14" fill="#0F172A" stroke="#334155" stroke-width="1.8" />
+    <text x="1068" y="464" class="sec-title">Official Release Numbers &amp; Reality Check</text>
+    <text x="1540" y="463" text-anchor="end" class="sec-tag" fill="#34D399">v1.38 FACTS</text>
+
+    <!-- 4 Mini KPI Boxes -->
+    <rect x="1068" y="482" width="110" height="74" rx="9" fill="#131D31" stroke="#475569" stroke-width="1.2" />
+    <text x="1123" y="519" text-anchor="middle" class="kpi-num" fill="#F8FAFC">69</text>
+    <text x="1123" y="542" text-anchor="middle" class="muted">Total KEPs</text>
+
+    <rect x="1189" y="482" width="110" height="74" rx="9" fill="#063128" stroke="#34D399" stroke-width="1.2" />
+    <text x="1244" y="519" text-anchor="middle" class="kpi-num" fill="#34D399">12</text>
+    <text x="1244" y="542" text-anchor="middle" class="muted" fill="#A7F3D0">Stable (GA)</text>
+
+    <rect x="1310" y="482" width="110" height="74" rx="9" fill="#0C223B" stroke="#38BDF8" stroke-width="1.2" />
+    <text x="1365" y="519" text-anchor="middle" class="kpi-num" fill="#38BDF8">28</text>
+    <text x="1365" y="542" text-anchor="middle" class="muted" fill="#BAE6FD">Beta</text>
+
+    <rect x="1431" y="482" width="109" height="74" rx="9" fill="#291D0B" stroke="#FBBF24" stroke-width="1.2" />
+    <text x="1485" y="519" text-anchor="middle" class="kpi-num" fill="#FBBF24">29</text>
+    <text x="1485" y="542" text-anchor="middle" class="muted" fill="#FDE68A">Alpha</text>
+
+    <!-- Evidence Bullets -->
+    <rect x="1068" y="574" width="472" height="52" rx="8" fill="#4C0519" fill-opacity="0.45" stroke="#FB7185" stroke-width="1.2" />
+    <text x="1084" y="596" class="body-sm" fill="#FFE4E6"><tspan font-weight="700">Alpha ≠ Production:</tspan> Disabled by default; APIs can break or change.</text>
+    <text x="1084" y="614" class="muted" fill="#FDA4AF">Test Dynamic Pods &amp; gang Deployments strictly in lab clusters.</text>
+
+    <rect x="1068" y="636" width="472" height="52" rx="8" fill="#131D31" stroke="#475569" stroke-width="1.1" />
+    <text x="1084" y="658" class="body-sm"><tspan font-weight="700" fill="#F8FAFC">Zero Upstream Hype Claims:</tspan> Official release blog publishes</text>
+    <text x="1084" y="676" class="muted">no GPU-savings % or speedup numbers — benchmark your own workloads.</text>
+
+    <rect x="1068" y="698" width="472" height="56" rx="8" fill="#1E1B4B" stroke="#818CF8" stroke-width="1.2" />
+    <text x="1084" y="720" class="body-sm" fill="#E0E7FF"><tspan font-weight="700">Extreme-Scale Signal (Dec 17, 2026):</tspan> Google Cloud showed <tspan font-weight="700">Agent</tspan></text>
+    <text x="1084" y="738" class="body-sm" fill="#C7D2FE"><tspan font-weight="700">Substrate on GKE</tspan> — 1M sandboxes &lt;28 s (vendor benchmark, unaudited).</text>
+  </g>
+
+  <!-- 4. BOTTOM BAND: 3 EXECUTION MODELS + TAKEAWAY -->
+  <g class="font-sans">
+    <rect x="36" y="788" width="1528" height="286" rx="14" fill="#0F172A" stroke="#334155" stroke-width="1.8" />
+    <text x="58" y="818" class="sec-title">How Should AI Agents Execute Short-Lived Tasks? (3 Architectural Patterns)</text>
+    <text x="1540" y="817" text-anchor="end" class="sec-tag" fill="#FBBF24">ISOLATION VS. LATENCY</text>
+
+    <!-- Pattern 1 -->
+    <rect x="58" y="836" width="476" height="150" rx="10" fill="#131D31" stroke="#64748B" stroke-width="1.4" />
+    <text x="78" y="863" class="sub-title" fill="#E2E8F0">Pattern 1 · One Pod / Job per Task</text>
+    <text x="78" y="886" class="body-sm">• Fresh Pod lifecycle, clean filesystem &amp; isolated RBAC</text>
+    <text x="78" y="907" class="body-sm">• Pays API, scheduling &amp; cold-boot latency per short task</text>
+    <text x="78" y="928" class="body-sm">• Strongest simplicity for low-frequency batch tool runs</text>
+    <text x="78" y="964" class="muted">Maturity: <tspan fill="#34D399" font-weight="700">GA (Production Today)</tspan> · Best for &lt;10s+ async jobs</text>
+
+    <!-- Pattern 2 -->
+    <rect x="562" y="836" width="476" height="150" rx="10" fill="#063128" fill-opacity="0.72" stroke="#34D399" stroke-width="1.8" />
+    <text x="582" y="863" class="sub-title" fill="#6EE7B7">Pattern 2 · Warm Sandbox Pool (Recommended)</text>
+    <text x="582" y="886" class="body-sm">• Pre-warmed <tspan font-weight="700" fill="#ECFDF5">Kata / gVisor microVMs</tspan> (agent-sandbox, Substrate)</text>
+    <text x="582" y="907" class="body-sm">• Sub-second to ~2 s claim with hard guest-kernel isolation</text>
+    <text x="582" y="928" class="body-sm">• Safe for untrusted LLM-generated code &amp; shell execution</text>
+    <text x="582" y="964" class="muted">Maturity: <tspan fill="#34D399" font-weight="700">Recommended 2026–2027 Production Boundary</tspan></text>
+
+    <!-- Pattern 3 -->
+    <rect x="1066" y="836" width="476" height="150" rx="10" fill="#291D0B" fill-opacity="0.72" stroke="#FBBF24" stroke-width="1.6" />
+    <text x="1086" y="863" class="sub-title" fill="#FDE68A">Pattern 3 · Long-Lived Pod + pods/dynamic</text>
+    <text x="1086" y="886" class="body-sm">• Reuses one running Pod; adds/removes task containers live</text>
+    <text x="1086" y="907" class="body-sm">• Avoids Pod recreation overhead for fast trusted sub-tasks</text>
+    <text x="1086" y="928" class="body-sm">• <tspan fill="#FDA4AF" font-weight="700">Shares Pod kernel/net</tspan> unless wrapped in a sandbox runtime</text>
+    <text x="1086" y="964" class="muted">Maturity: <tspan fill="#FBBF24" font-weight="700">Alpha in v1.38 (Lab Clusters Only)</tspan></text>
+
+    <!-- Takeaway Strip -->
+    <rect x="58" y="1002" width="1484" height="54" rx="10" fill="#1E1B4B" stroke="#818CF8" stroke-width="1.5" />
+    <text x="800" y="1026" text-anchor="middle" class="body" fill="#F8FAFC"><tspan font-weight="800" fill="#C7D2FE">KEY TAKEAWAY:</tspan> For years we adapted AI agents to Kubernetes. With v1.38, Kubernetes starts adapting to AI agents.</text>
+    <text x="800" y="1045" text-anchor="middle" class="body-sm" fill="#CBD5E1">Plan production roadmaps around <tspan font-weight="700" fill="#34D399">Stable</tspan> (DRA partitioning, consumable capacity, binding conditions, Pod-level resize) — keep <tspan font-weight="700" fill="#FBBF24">Alpha</tspan> in lab clusters.</text>
+  </g>
+
+  <!-- 5. FOOTER -->
+  <text x="800" y="1096" text-anchor="middle" class="font-sans muted">Nubenetes Visual Architecture Blueprint · nubenetes.com/kubernetes-releases · Source: Official Kubernetes v1.38 Release Blog (Dec 16, 2026) · Original Vector SVG</text>
+</svg>
