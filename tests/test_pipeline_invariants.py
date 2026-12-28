@@ -1751,6 +1751,69 @@ class TestPipelineInvariants(unittest.TestCase):
         for role in ("Kubernetes & SRE", "AI & MLOps", "Security & Governance"):
             self.assertIn(role, bp["roles"])
 
+    def test_local_first_p2p_agentic_reliability_trac_blueprint_invariants(self):
+        import xml.etree.ElementTree as ET
+
+        svg_path = os.path.join(
+            REPO_ROOT,
+            "docs",
+            "images",
+            "nubenetes_cloud_vs_local_first_p2p_agentic_reliability.svg",
+        )
+        self.assertTrue(os.path.isfile(svg_path), "Missing local-first P2P agentic reliability SVG")
+        ET.parse(svg_path)
+        with open(svg_path, "r", encoding="utf-8") as f:
+            svg_txt = f.read().lower()
+        for forbidden in ("linkedin.com", "lnkd.in"):
+            self.assertNotIn(forbidden, svg_txt)
+
+        agent_hub_url = "https://github.com/Trac-Systems/agent-hub"
+        intercom_url = "https://github.com/Trac-Systems/intercom"
+        for rel in ("docs/ai-agents-mcp.md", "v2-docs/ai-agents-mcp.md"):
+            with open(os.path.join(REPO_ROOT, rel), "r", encoding="utf-8") as f:
+                txt = f.read()
+            self.assertIn(agent_hub_url, txt, f"{rel} missing Trac AgentHub URL")
+            self.assertIn(intercom_url, txt, f"{rel} missing Trac Intercom URL")
+            self.assertIn("Local-First", txt)
+            self.assertIn("Ed25519", txt)
+            self.assertIn("Hyperswarm", txt)
+            self.assertNotIn("lnkd.in", txt)
+
+        with open(os.path.join(REPO_ROOT, "v2-docs", "ai-agents-mcp.md"), "r", encoding="utf-8") as f:
+            v2_ai = f.read()
+        self.assertIn(
+            "## Architectural Blueprint: Cloud-Managed vs. Local-First and Peer-to-Peer Agentic Reliability — Control-Plane Independence, Owner-Held Fail-Closed Boundaries and Signed Peer Transport",
+            v2_ai,
+        )
+        self.assertIn("AGENT_HUB_COUNTER=off", v2_ai)
+        self.assertIn("## Local-first And P2P Agent Runtimes", v2_ai)
+
+        with open(os.path.join(REPO_ROOT, "v2-docs", "GoogleCloudPlatform.md"), "r", encoding="utf-8") as f:
+            v2_gcp = f.read()
+        self.assertIn(
+            "ai-agents-mcp.md#architectural-blueprint-cloud-managed-vs-local-first-and-peer-to-peer-agentic-reliability-control-plane-independence-owner-held-fail-closed-boundaries-and-signed-peer-transport",
+            v2_gcp,
+        )
+
+        bp_json_path = os.path.join(REPO_ROOT, "v2-docs", "api", "blueprints.json")
+        with open(bp_json_path, "r", encoding="utf-8") as f:
+            bp_data = json.load(f)
+        self.assertGreaterEqual(bp_data["count"], 111)
+        matches = [
+            bp for bp in bp_data["blueprints"]
+            if "cloud-managed vs. local-first and peer-to-peer agentic reliability" in bp["title"].lower()
+        ]
+        self.assertEqual(len(matches), 1, f"Expected 1 local-first P2P reliability blueprint, found {len(matches)}")
+        bp = matches[0]
+        self.assertEqual(bp["category_slug"], "ai-agents-mcp")
+        self.assertFalse(bp["on_homepage"])
+        self.assertIn("EU Sovereign & On-Prem", bp["clouds"])
+        self.assertIn("Kubernetes & CNCF", bp["clouds"])
+        for role in ("Kubernetes & SRE", "AI & MLOps", "Security & Governance"):
+            self.assertIn(role, bp["roles"])
+        self.assertIn(agent_hub_url, bp["repo_urls"])
+        self.assertEqual(bp["personal_repo_urls"], [])
+
 
 if __name__ == "__main__":
     unittest.main()

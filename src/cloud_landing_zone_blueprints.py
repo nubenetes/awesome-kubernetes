@@ -1338,7 +1338,7 @@ def execute_verified_refund(order_id: str, amount_eur: float, idempotency_key: s
 
 *Official References (HTTP-200 Verified Google Cloud Architecture Center Documentation):* [Well-Architected Framework: Agentic AI Perspective — Reliability](https://docs.cloud.google.com/architecture/framework/perspectives/agentic-ai/reliability) · [Agentic AI Perspective Overview](https://docs.cloud.google.com/architecture/framework/perspectives/agentic-ai) · [Agentic AI Perspective: Cost Optimization](https://docs.cloud.google.com/architecture/framework/perspectives/agentic-ai/cost-optimization) · [WAF Reliability Pillar](https://docs.cloud.google.com/architecture/framework/reliability) · [Choose a Design Pattern for Your Agentic AI System](https://docs.cloud.google.com/architecture/choose-design-pattern-agentic-ai-system) · [Choose Your Agentic AI Architecture Components](https://docs.cloud.google.com/architecture/choose-agentic-ai-architecture-components) · [Google Agent Development Kit (`ADK`)](https://adk.dev/).
 
-*Cross-Linked Hubs:* [Production AI Agent Architecture on Google Cloud (8-Layer Stack)](ai-agents-mcp.md#architectural-blueprint-enterprise-ai-agent-architecture-on-google-cloud) · [Google Cloud Gemini Cloud Assist AIOps](monitoring.md#architectural-blueprint-google-cloud-gemini-cloud-assist-for-multi-agent-sre-and-proactive-operations) · [AI Agent Harness Architecture (`Model + Harness`)](ai-agents-mcp.md#architectural-blueprint-ai-agent-harness-architecture-model-plus-harness-on-microsoft-agent-framework-foundry-and-aks) · [AI Gateways Compared](api.md#ai-gateways-compared-llm-gateway-vs-api-gateway-vs-ai-proxy).
+*Cross-Linked Hubs:* [Complementary Blueprint — Cloud-Managed vs. Local-First and P2P Agentic Reliability (Control-Plane Independence)](ai-agents-mcp.md#architectural-blueprint-cloud-managed-vs-local-first-and-peer-to-peer-agentic-reliability-control-plane-independence-owner-held-fail-closed-boundaries-and-signed-peer-transport) · [Production AI Agent Architecture on Google Cloud (8-Layer Stack)](ai-agents-mcp.md#architectural-blueprint-enterprise-ai-agent-architecture-on-google-cloud) · [Google Cloud Gemini Cloud Assist AIOps](monitoring.md#architectural-blueprint-google-cloud-gemini-cloud-assist-for-multi-agent-sre-and-proactive-operations) · [AI Agent Harness Architecture (`Model + Harness`)](ai-agents-mcp.md#architectural-blueprint-ai-agent-harness-architecture-model-plus-harness-on-microsoft-agent-framework-foundry-and-aks) · [AI Gateways Compared](api.md#ai-gateways-compared-llm-gateway-vs-api-gateway-vs-ai-proxy).
 """,
     "oraclecloud.md": """## Architectural Blueprint: OCI Landing Zones (Core vs. Platform)
 
@@ -2214,6 +2214,91 @@ az aks nodepool add \
 </center>
 
 *Cross-Linked Hubs: **[Google Cloud Platform](GoogleCloudPlatform.md)** · [Microsoft Foundry Hosted Agents](#architectural-blueprint-managed-hosted-langgraph-agents-in-microsoft-foundry-agent-service) · [AI RAG and OKF](ai-rag-okf.md) · [Production Evals and Observability](ai-eng-prod-evals.md) · [Enterprise AI Platforms](enterprise-ai-platforms.md).*
+
+## Architectural Blueprint: Cloud-Managed vs. Local-First and Peer-to-Peer Agentic Reliability — Control-Plane Independence, Owner-Held Fail-Closed Boundaries and Signed Peer Transport
+
+!!! info "Complements Blueprint #110 — Moving Deterministic Guardrails Out of Any Single Cloud Control Plane"
+    The 5 reliability principles in **[Google Cloud Well-Architected Framework: Agentic AI Reliability](GoogleCloudPlatform.md#architectural-blueprint-google-cloud-well-architected-framework-for-agentic-ai-reliability-deconstructing-monolithic-agents-resilient-state-fault-tolerance-non-deterministic-evals-and-deterministic-boundaries)** are rock-solid — yet when circuit breakers, HITL approval queues, idempotency registries, and audit trails all reside inside **one hyperscaler's control plane**, their availability and blast radius couple to that platform staying healthy, reachable, and uncompromised. Open-source stacks like **[`Trac-Systems/agent-hub`](https://github.com/Trac-Systems/agent-hub)** (`MIT`) and **[`Trac-Systems/intercom`](https://github.com/Trac-Systems/intercom)** (`MIT`) move staging, fail-closed checks, secret custody, and signed peer transport **closer to the agent and owner** — making key reliability properties independent of any single cloud provider.
+
+<center markdown="1">
+
+[![Cloud-Managed vs. Local-First and Peer-to-Peer Agentic Reliability: Control-Plane Independence, Owner-Held Fail-Closed Boundaries and Signed Peer Transport by Nubenetes](/images/nubenetes_cloud_vs_local_first_p2p_agentic_reliability.svg)](/images/nubenetes_cloud_vs_local_first_p2p_agentic_reliability.svg)
+
+</center>
+
+### 1. Mapping the 5 Well-Architected Agentic Reliability Principles: Cloud Control Plane vs. Local-First and P2P
+
+| WAF Reliability Principle | Cloud-Managed Control Plane (`GCP WAF / Foundry / Bedrock`) | Local-First and P2P Stack (`Trac AgentHub + Intercom`) | Failure Domain Survived |
+| :--- | :--- | :--- | :--- |
+| **1. Deconstruct Monoliths and Bulkheads** | DDD-bounded specialist services, Pub/Sub ambient agents, dedicated VPC/egress/`SNAT` pools, `A2A` + `MCP` contracts | One isolated app process or digest-pinned `127.0.0.1` container per tool; installed apps survive daemon restarts/updates; direct P2P `Intercom` peers | Central broker outage or hub process crash |
+| **2. Resilient State and Scoped Memory** | External managed DB/Redis, `ADK` `app:`/`user:`/`temp:` scoping, WAL checkpointing, cloud `DLQ`s | Atomic `fsync` + rename `state.json`, per-app `data/` preserved (`data-archive/` on uninstall), replicated `Autobase` peer state | Cloud DB / regional control-plane unavailability |
+| **3. Fault Tolerance, Circuit Breakers and Idempotency** | Cognitive + `TPM`/`RPM` Quota CBs, hard step/wall-clock caps, cache-aware inference gateway, `idempotency_key` + Saga undo | `1 s → 60 s` supervisor restart backoff cap, bounded `agent-hub loop` (`--every`/`--minutes`), `64 KB/s` `3-strike` inbound peer CB, adaptive `PoW <= 16b`, `seenPersistence` replay dedup | Peer floods, replay loops, and transient crashes |
+| **4. Validation, Supply-Chain Verification and Auditability** | `N`-run statistical evals (`N=20`), mocked-tool shadow deploys, Cloud Trace full-context logs, semantic `SLIs`/`SLOs` | Offline `Ed25519` registry signature (`index.json.sig`) + `40-char` SHA / `SHA-512` check, pre-run **[OSV](https://ossf.github.io/osv-schema/)** + reachability scan, local `JSONL` Activity Log (`10 MB` rotate), auto-rollback on failed health check | SaaS telemetry / registry outage or tampered release |
+| **5. Rigid Deterministic and HITL Boundaries** | Deterministic `FSM` workflows, Pydantic + pre-/post-condition checks, Truth Sync, point-of-no-return HITL | Staged `plan → scan → review → confirm` gate, OS keychain secrets hidden from LLM, fail-closed `moneyApproval: "ask"` (blocked on unattended loops), `verifySignature: true` on P2P channels | Unsigned peer spoofing, supply-chain hijack, or unattended spend |
+
+### 2. Inside the Local-First Deterministic Boundary (`Trac AgentHub` + `Intercom`)
+
+- **Per-User `0600` Socket MCP Daemon and Crash-Isolated Supervision ([`Trac-Systems/agent-hub`](https://github.com/Trac-Systems/agent-hub), `MIT`)**:
+    - Connects coding or ops agents (`Claude Code`, `Codex`, `Claude Desktop`, or local `vLLM`/`Ollama` clients) through a thin `stdio` **[MCP](https://modelcontextprotocol.io/specification/2025-11-25)** connector (`agent-hub mcp`) to a single per-user daemon over a `0600` Unix socket (`~/.agent-hub/hub.sock` inside a `0700` folder; named pipe on Windows).
+    - Runs Node `>= 22.13` with zero native dependencies and a single pinned `@modelcontextprotocol/sdk` dependency.
+    - Supervises Node apps, prebuilt Rust/Go binaries, Python venvs, and digest-pinned `127.0.0.1`-only containers — `agent-hub stop` or upgrading the daemon leaves running apps intact and re-attaches on restart.
+- **4-Stage Fail-Closed Install and Supply-Chain Gate (`InstallService`)**:
+    - Verifies offline-signed **`Ed25519`** app list manifests from **[`Trac-Systems/agent-hub-apps`](https://github.com/Trac-Systems/agent-hub-apps)** (`index.json.sig`; invalid signatures are silently rejected) and checks `40-character` Git commit SHAs + `SHA-512` archive digests with **`--ignore-scripts`**.
+    - Runs entry-point reachability + **[OSV](https://ossf.github.io/osv-schema/)** vulnerability scanning, requires an agent review referencing every warning rule ID, requires explicit owner confirmation (`acceptWarnings` for community warnings), and triggers **automatic rollback** if health checks fail.
+- **Owner-Held Keychain Secrets, Bounded Loops and Fail-Closed `moneyTools`**:
+    - Injects secrets strictly into child app process environments via OS keychains (`macOS security`, `Linux secret-tool`, `Windows DPAPI`) — the LLM never reads raw key material or backup passphrases.
+    - `moneyApproval: "ask"` uses MCP elicitation to require live owner sign-off and **fails closed** during unattended `agent-hub loop` runs (`--every` / `--minutes`, capped at `>= 10 min` shorter than the interval, retaining last `50` run records).
+- **Peer-to-Peer Signed Result Transport ([`Trac-Systems/intercom`](https://github.com/Trac-Systems/intercom), `MIT`)**:
+    - Built on Holepunch (**[`Hyperswarm`](https://github.com/holepunchto/hyperswarm)**, `HyperDHT`, `Protomux`, `Autobase`) with an authenticated local `SC-Bridge` WebSocket control surface — **zero central broker**.
+    - Separates three planes: **Subnet** (deterministic replicated state), **Sidechannel** (`ManagedSidechannel` with `verifySignature: true`, `maxReceiveBytes <= 1 MiB`, `64 KB/s` `3-strike` inbound rate limiter, adaptive `PoW <= 16` bits, `seenPersistence` replay dedup, and optional encrypted blind relay), and optional **MSB** value settlement.
+
+### 3. Reference Configuration: Hardened Local-First AgentHub and Signed Intercom Policy
+
+```bash
+# Hardened local-first AgentHub startup (disable daily anonymous counter ping)
+export AGENT_HUB_COUNTER=off
+
+# Verify release archive SHA-256 and inspect source BEFORE running any code
+npm ci --ignore-scripts
+npm link --ignore-scripts
+agent-hub start && agent-hub doctor
+
+# Opt-in time-bounded unattended loop (moneyTools remain fail-closed)
+agent-hub loop example-app --agent claude --every 4h --minutes 45
+```
+
+```javascript
+// Placeholder-only Intercom ManagedSidechannel enforcing signed, bounded peer results
+import { ManagedSidechannel } from './features/sidechannel/managed.js';
+
+const sc = new ManagedSidechannel(peer, {
+  channels: ['verified-results'],
+  channelOptions: {
+    'verified-results': {
+      verifySignature: true,       // drop unsigned or spoofed envelopes
+      maxReceiveBytes: 32_768,     // strict pre-parse body cap (<= 1 MiB ceiling)
+      powDifficulty: 8,
+      powBitsPerKiB: 1,
+      welcomeRequired: true,       // owner-signed admission policy
+    },
+  },
+  seenPersistence: { directory: './stores/peer/seen', hours: 3, maxFileBytes: 65_536 },
+  onMessage(channel, content) {
+    if (content.verified) console.log(channel, content.from, content.message);
+  },
+});
+await sc.start();
+```
+
+### 4. Don't Trust, Verify — Objective Trade-Offs, Hybrid Kubernetes Pattern and Security Pitfalls
+
+1. **Hidden Cloud Inference Dependency**: Running tool verification and audit trails locally still stalls during a cloud outage if the reasoning model is a remote SaaS API. *Fix*: For true offline or air-gapped survivability, pair local-first deterministic boundaries with self-hosted open-weight inference (`vLLM` on sovereign Kubernetes or local `Ollama` / `llama.cpp`).
+2. **Telemetry and Install-Prompt Hygiene (`AGENT_HUB_COUNTER=off`)**: By default, `agent-hub` sends a daily random install ID + version to an external counter endpoint — **set `AGENT_HUB_COUNTER=off`** in enterprise and regulated environments. Never paste third-party README "one-prompt installers" containing social star/fork/posting instructions verbatim into an autonomous shell agent; download, checksum-verify, and inspect the release archive deterministically first.
+3. **Endpoint SPOF and Key Custody vs. Cloud IAM**: Moving verification and `Ed25519` keys to the owner eliminates single-cloud control-plane lock-in, but shifts encrypted key backups (`Keys` page passphrase exports), host patching, and SOC visibility onto the operator. *Best-of-Both Hybrid Pattern*: Deploy **fail-closed local/cluster-resident MCP guardrails and audit logs** (forwarded to your SIEM via OpenTelemetry Filelog) alongside **multi-region model gateways** so neither a single cloud outage nor an individual laptop failure breaks production.
+
+*Official and Open-Source References (HTTP-200 Verified):* [`Trac-Systems/agent-hub` (`MIT`)](https://github.com/Trac-Systems/agent-hub) · [`Trac-Systems/intercom` (`MIT`)](https://github.com/Trac-Systems/intercom) · [`Trac-Systems/agent-hub-apps` (Signed Registry)](https://github.com/Trac-Systems/agent-hub-apps) · [Google Cloud WAF — Agentic AI Reliability](https://docs.cloud.google.com/architecture/framework/perspectives/agentic-ai/reliability) · [Model Context Protocol (MCP) Spec](https://modelcontextprotocol.io/specification/2025-11-25) · [OSV Schema Definitions](https://ossf.github.io/osv-schema/) · [Holepunch `Hyperswarm`](https://github.com/holepunchto/hyperswarm).
+
+*Cross-Linked Hubs:* [Google Cloud WAF: Agentic AI Reliability (Blueprint #110)](GoogleCloudPlatform.md#architectural-blueprint-google-cloud-well-architected-framework-for-agentic-ai-reliability-deconstructing-monolithic-agents-resilient-state-fault-tolerance-non-deterministic-evals-and-deterministic-boundaries) · [Microsoft Foundry Hosted Agents on BYO AKS (Dual-Layer AGT + Egress)](#architectural-blueprint-microsoft-foundry-hosted-agents-on-bring-your-own-aks-kata-microvms-private-mcp-tools-egress-proxy-and-dual-layer-governance) · [AI Agent Harness Architecture (`Model + Harness`)](#architectural-blueprint-ai-agent-harness-architecture-model-plus-harness-on-microsoft-agent-framework-foundry-and-aks) · [European Sovereign AI Governance](eu-sovereign-cloud.md).
 """,
     "iac.md": """## Architectural Blueprint: Imperative vs. Declarative Cloud Infrastructure Automation
 

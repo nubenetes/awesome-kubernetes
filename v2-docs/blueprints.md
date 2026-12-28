@@ -4,15 +4,15 @@ okf_version: "0.3"
 name: "Nubenetes Visual Architecture Blueprints Gallery"
 trust: verified
 freshness: active
-description: "Interactive visual catalog of all 110 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints across 50 Category Hubs."
+description: "Interactive visual catalog of all 111 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints across 50 Category Hubs."
 search:
   boost: 3
 ---
 
 # Visual Architecture Blueprints Gallery
 
-!!! info "110 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks and 50 Category Hubs"
-    Browse and filter all **110 Nubenetes vector SVG blueprints** by **Cloud**, **Engineering Role**, **Category Hub**, or **Track** — switch between the visual **Grid** and **Compact** index, or click any diagram to zoom, pan, and step through filtered blueprints with `← / →`. Every card links straight to its full **Category Deep Dive** and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
+!!! info "111 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks and 50 Category Hubs"
+    Browse and filter all **111 Nubenetes vector SVG blueprints** by **Cloud**, **Engineering Role**, **Category Hub**, or **Track** — switch between the visual **Grid** and **Compact** index, or click any diagram to zoom, pan, and step through filtered blueprints with `← / →`. Every card links straight to its full **Category Deep Dive** and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
 
 <div class="nb-bp-gallery" markdown="0">
 <div class="nb-bp-gallery-controls">
@@ -29,7 +29,7 @@ search:
 <option value="all" selected>All 7 Tracks</option>
 <option value="1">1. Foundations, Kubernetes and Multi-Cloud Security (23)</option>
 <option value="2">2. Kubernetes Virtualization, Multi-Cluster, Storage and Resilience (15)</option>
-<option value="3">3. AI Engineering, Agentic Architectures and RAG (18)</option>
+<option value="3">3. AI Engineering, Agentic Architectures and RAG (19)</option>
 <option value="4">4. Infrastructure as Code, GitOps and Platform Engineering (19)</option>
 <option value="5">5. Observability and AIOps (11)</option>
 <option value="6">6. APIs, Messaging, Streaming and Enterprise Integration (14)</option>
@@ -40,7 +40,7 @@ search:
 <label for="nb-bp-category" class="v2-sort-label">Category</label>
 <select id="nb-bp-category" class="v2-sort-select">
 <option value="all" selected>All 50 Category Hubs</option>
-<option value="ai-agents-mcp">AI Agents &amp; MCP (7)</option>
+<option value="ai-agents-mcp">AI Agents &amp; MCP (8)</option>
 <option value="azure">Azure (7)</option>
 <option value="monitoring">Monitoring (6)</option>
 <option value="message-queue">Message Queue (5)</option>
@@ -99,21 +99,21 @@ search:
 </div>
 <div class="nb-bp-pill-toolbar" role="toolbar" focusgroup="toolbar wrap" aria-label="Filter blueprints by Cloud, Role, or Format">
 <div class="nb-bp-facet-group" role="group" aria-label="All and Cloud Ecosystems">
-<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">110</span></button>
+<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">111</span></button>
 <span class="nb-bp-facet-label" aria-hidden="true">Cloud:</span>
-<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; CNCF" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; CNCF</span><span class="v2-pill-count">69</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; CNCF" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; CNCF</span><span class="v2-pill-count">70</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Azure" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Azure</span><span class="v2-pill-count">48</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="AWS" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">AWS</span><span class="v2-pill-count">29</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="EU Sovereign &amp; On-Prem" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">EU Sovereign &amp; On-Prem</span><span class="v2-pill-count">23</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="GCP" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">GCP</span><span class="v2-pill-count">18</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="EU Sovereign &amp; On-Prem" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">EU Sovereign &amp; On-Prem</span><span class="v2-pill-count">24</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="GCP" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">GCP</span><span class="v2-pill-count">19</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Multi-Cloud &amp; Agnostic" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Multi-Cloud &amp; Agnostic</span><span class="v2-pill-count">6</span></button>
 </div>
 <div class="nb-bp-facet-group" role="group" aria-label="Engineering Roles">
 <span class="nb-bp-facet-label" aria-hidden="true">Role:</span>
-<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; SRE" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; SRE</span><span class="v2-pill-count">75</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; SRE" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; SRE</span><span class="v2-pill-count">76</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Platform &amp; IaC" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Platform &amp; IaC</span><span class="v2-pill-count">64</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">61</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">51</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">62</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">52</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="FinOps &amp; Strategy" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">FinOps &amp; Strategy</span><span class="v2-pill-count">39</span></button>
 </div>
 <div class="nb-bp-facet-group" role="group" aria-label="Highlights and Companion Assets">
@@ -122,13 +122,13 @@ search:
 <button type="button" class="nb-bp-pill" data-bp-filter="Homepage Showcase" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">🏠 Homepage</span><span class="v2-pill-count">22</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Multi-Diagram" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">🖼️ Multi-SVG</span><span class="v2-pill-count">14</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Has Companion Video" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">📺 Video Series</span><span class="v2-pill-count">12</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Has GitHub Repo" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">🐙 GitHub Repo</span><span class="v2-pill-count">8</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Has GitHub Repo" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">🐙 GitHub Repo</span><span class="v2-pill-count">9</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="GitHub Personal Repo" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">👤 GitHub Personal Repo</span><span class="v2-pill-count">3</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Medium Personal Article" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">✍️ Medium Personal Article</span><span class="v2-pill-count">3</span></button>
 </div>
 </div>
 <div class="v2-filter-stats">
-<span class="v2-stats-summary" role="status" aria-live="polite">Showing <strong id="nb-bp-visible">110</strong> of <strong>110</strong> blueprints</span>
+<span class="v2-stats-summary" role="status" aria-live="polite">Showing <strong id="nb-bp-visible">111</strong> of <strong>111</strong> blueprints</span>
 <button type="button" id="nb-bp-reset" class="v2-reset-btn" hidden>Reset filters</button>
 </div>
 </div>
@@ -956,7 +956,7 @@ search:
 </div>
 </section>
 <section class="nb-bp-track-section" data-track-section="3">
-<h2>Track 3: AI Engineering, Agentic Architectures and RAG <span class="nb-bp-track-count">18</span></h2>
+<h2>Track 3: AI Engineering, Agentic Architectures and RAG <span class="nb-bp-track-count">19</span></h2>
 <div class="nb-bp-grid">
 <article class="nb-bp-card" id="the-ai-engineering-big-picture-from-prompts-to-mcp-agents" data-track="3" data-cat="ai-engineering" data-tags="Azure|AWS|GCP|EU Sovereign &amp; On-Prem|Kubernetes &amp; CNCF|Platform &amp; IaC|Kubernetes &amp; SRE|AI &amp; MLOps|Security &amp; Governance|FinOps &amp; Strategy|Flagship Open|Homepage Showcase" data-svgs="/images/ai-big-picture.svg" data-bp-title="The AI Engineering Big Picture: From Prompts to MCP Agents" data-deep-url="/ai-engineering/" data-home-url="/#the-ai-engineering-big-picture-from-prompts-to-mcp-agents" data-search="The AI Engineering Big Picture: From Prompts to MCP Agents Serverless · Managed Cloud · Hybrid Cloud+K8s · Sovereign K8s · 5 Layers Every AI Engineering journey starts with a single prompt — and before you know it, you are operating stateful MCP and A2A agent fleets with hybrid RAG, zero-trust guardrails, and evaluation gates. Crucially, Ring 4 (AI Platform Layer) is a 4-mode... AI Engineering, Agentic Architectures and RAG AI Engineering Roadmap ai-engineering Azure AWS GCP EU Sovereign &amp; On-Prem Kubernetes &amp; CNCF Platform &amp; IaC Kubernetes &amp; SRE AI &amp; MLOps Security &amp; Governance FinOps &amp; Strategy Flagship Open Homepage Showcase ">
 <a class="nb-bp-card__visual" href="/images/ai-big-picture.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: The AI Engineering Big Picture: From Prompts to MCP Agents"><img class="nb-bp-card__img" src="/images/ai-big-picture.svg" alt="The AI Engineering Big Picture: From Prompts to MCP Agents" width="1164" height="1428" loading="lazy" decoding="async" /></a>
@@ -1186,6 +1186,30 @@ search:
 <div class="nb-bp-card__actions">
 <a class="nb-bp-card__action" href="/GoogleCloudPlatform/#architectural-blueprint-google-cloud-well-architected-framework-for-agentic-ai-reliability-deconstructing-monolithic-agents-resilient-state-fault-tolerance-non-deterministic-evals-and-deterministic-boundaries">📖 Deep Dive</a>
 <a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_gcp_waf_agentic_ai_reliability.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" id="cloud-managed-vs-local-first-and-peer-to-peer-agentic-reliability-control-plane-independence-owner-held-fail-closed-boundaries-and-signed-peer-transport" data-track="3" data-cat="ai-agents-mcp" data-tags="GCP|EU Sovereign &amp; On-Prem|Kubernetes &amp; CNCF|Kubernetes &amp; SRE|AI &amp; MLOps|Security &amp; Governance|Has GitHub Repo" data-svgs="/images/nubenetes_cloud_vs_local_first_p2p_agentic_reliability.svg" data-bp-title="Cloud-Managed vs. Local-First and Peer-to-Peer Agentic Reliability: Control-Plane Independence, Owner-Held Fail-Closed Boundaries and Signed Peer Transport" data-deep-url="/ai-agents-mcp/#architectural-blueprint-cloud-managed-vs-local-first-and-peer-to-peer-agentic-reliability-control-plane-independence-owner-held-fail-closed-boundaries-and-signed-peer-transport" data-home-url="/#ai-engineering-agentic-architectures-and-rag" data-search="Cloud-Managed vs. Local-First and Peer-to-Peer Agentic Reliability: Control-Plane Independence, Owner-Held Fail-Closed Boundaries and Signed Peer Transport Control-Plane Independence · Local-First &amp; P2P Agents · Trac AgentHub &amp; Intercom · Fail-Closed MCP Staging · Zero-Trust Ed25519 Signed Transport · SRE Resilience · Sovereign Edge &amp; Kubernetes Cloud Well-Architected principles stay strong, yet routing circuit breakers, HITL approvals, idempotency, and audit trails through one provider&#x27;s control plane couples reliability to that platform staying up. Trac-Systems/agent-hub (MIT) runs staged... AI Engineering, Agentic Architectures and RAG AI Agents &amp; MCP ai-agents-mcp GCP EU Sovereign &amp; On-Prem Kubernetes &amp; CNCF Kubernetes &amp; SRE AI &amp; MLOps Security &amp; Governance Has GitHub Repo ">
+<a class="nb-bp-card__visual" href="/images/nubenetes_cloud_vs_local_first_p2p_agentic_reliability.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: Cloud-Managed vs. Local-First and Peer-to-Peer Agentic Reliability: Control-Plane Independence, Owner-Held Fail-Closed Boundaries and Signed Peer Transport"><img class="nb-bp-card__img" src="/images/nubenetes_cloud_vs_local_first_p2p_agentic_reliability.svg" alt="Cloud-Managed vs. Local-First and Peer-to-Peer Agentic Reliability: Control-Plane Independence, Owner-Held Fail-Closed Boundaries and Signed Peer Transport" width="1600" height="1120" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<button type="button" class="nb-bp-card__cat-chip" data-bp-cat-jump="ai-agents-mcp" title="Filter blueprints in AI Agents &amp; MCP">📂 AI Agents &amp; MCP</button>
+<span class="nb-bp-card__badge">Control-Plane Independence · Local-First &amp; P2P Agents · Trac AgentHub &amp; Intercom · Fail-Closed MCP Staging · Zero-Trust Ed25519 Signed Transport · SRE Resilience · Sovereign Edge &amp; Kubernetes</span>
+</div>
+<h3 class="nb-bp-card__title">Cloud-Managed vs. Local-First and Peer-to-Peer Agentic Reliability: Control-Plane Independence, Owner-Held Fail-Closed Boundaries and Signed Peer Transport</h3>
+<p class="nb-bp-card__summary">Cloud Well-Architected principles stay strong, yet routing circuit breakers, HITL approvals, idempotency, and audit trails through one provider&#x27;s control plane couples reliability to that platform staying up. Trac-Systems/agent-hub (MIT) runs staged...</p>
+<div class="nb-bp-card__tags">
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="GCP" title="Toggle filter: GCP">GCP</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="EU Sovereign &amp; On-Prem" title="Toggle filter: EU Sovereign &amp; On-Prem">EU Sovereign &amp; On-Prem</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Kubernetes &amp; CNCF" title="Toggle filter: Kubernetes &amp; CNCF">Kubernetes &amp; CNCF</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Kubernetes &amp; SRE" title="Toggle filter: Kubernetes &amp; SRE">Kubernetes &amp; SRE</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="AI &amp; MLOps" title="Toggle filter: AI &amp; MLOps">AI &amp; MLOps</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Security &amp; Governance" title="Toggle filter: Security &amp; Governance">Security &amp; Governance</button>
+</div>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/ai-agents-mcp/#architectural-blueprint-cloud-managed-vs-local-first-and-peer-to-peer-agentic-reliability-control-plane-independence-owner-held-fail-closed-boundaries-and-signed-peer-transport">📖 Deep Dive</a>
+<a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_cloud_vs_local_first_p2p_agentic_reliability.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+<a class="nb-bp-card__action" href="https://github.com/Trac-Systems/agent-hub" target="_blank" rel="noopener noreferrer">🐙 Repo ↗</a>
 </div>
 </div>
 </article>

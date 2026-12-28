@@ -803485,3 +803485,110 @@ https://docs.cloud.google.com/architecture/framework/perspectives/agentic-ai/rel
   youtube_mosaic: {}
   impact_score: 97
   category: GoogleCloudPlatform
+https://github.com/Trac-Systems/agent-hub:
+  title: Trac AgentHub (Trac-Systems/agent-hub)
+  description: Open-source (MIT) local-first MCP daemon and fail-closed agent app
+    supervisor enforcing Ed25519-signed registry checks, 40-char SHA staging with
+    --ignore-scripts, OSV reachability scanning, OS keychain secret isolation, fail-closed
+    moneyTools approval, and local JSONL auditing.
+  year: '2026'
+  stars: 4
+  ai_summary: 'Curator Insight: Local-first MCP daemon and fail-closed agent app supervisor
+    enabling supply-chain verification, secret isolation, owner approval gates, and
+    audit logging without depending on a single cloud control plane. Live Grounding:
+    Runs on Node >=22.13 with a single pinned @modelcontextprotocol/sdk dependency
+    behind a 0600 Unix socket, enforcing Ed25519-signed manifests (Trac-Systems/agent-hub-apps),
+    40-char commit SHA staging with --ignore-scripts, OSV and entry-point reachability
+    scanning, OS keychain injection, fail-closed moneyTools on unattended agent loops,
+    crash-isolated multi-runtime supervision (Node, binaries, Python, digest-pinned
+    127.0.0.1 containers), and local JSONL activity logs (set AGENT_HUB_COUNTER=off
+    in enterprise environments).'
+  language: English
+  resource_type: Software
+  complexity: Advanced
+  is_microservice: true
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-28T11:50:41.059190+00:00'
+  last_ai_eval: '2026-12-28T11:50:41.059190+00:00'
+  company: Trac Systems
+  geo_region: Global
+  hierarchy:
+  - Local-First and P2P Agent Runtimes
+  - Control-Plane-Independent Execution
+  - MCP Daemons and Signed Swarms
+  tags:
+  - '[AI]'
+  - '[ENTERPRISE-STABLE]'
+  - '[LLM]'
+  - '[MCP]'
+  - '[SECURITY]'
+  - '[SRE]'
+  v1_locations:
+  - docs/ai-agents-mcp.md
+  v2_locations:
+  - ai-agents-mcp.md
+  youtube_mosaic: {}
+  impact_score: 88
+  category: ai-agents-mcp
+  gh_stars: 65
+  gh_pushed: '2026-12-19'
+  gh_license: MIT
+  gh_community_health: active
+https://github.com/Trac-Systems/intercom:
+  title: Trac Intercom (Trac-Systems/intercom)
+  description: Open-source (MIT) peer-to-peer agentic communication and swarm stack
+    built on Holepunch (Hyperswarm, HyperDHT, Protomux, Autobase) exchanging cryptographically
+    signed, verified messages and deterministic replicated state directly between
+    peers without a central cloud broker.
+  year: '2026'
+  stars: 4
+  ai_summary: 'Curator Insight: Peer-to-peer agentic communication and swarm transport
+    complementing local-first MCP runtimes by moving only cryptographically signed,
+    verified results between peers without relying on a central message broker. Live
+    Grounding: Built on the Holepunch stack (Hyperswarm, HyperDHT, Protomux, Autobase)
+    with an authenticated local SC-Bridge WebSocket, exposing Subnet replication,
+    ManagedSidechannel policies (verifySignature, maxReceiveBytes <= 1 MiB, 64 KB/s
+    3-strike inbound circuit breakers, adaptive PoW up to 16 bits, seenPersistence
+    replay deduplication, optional encrypted blind relay), and optional MSB value
+    settlement.'
+  language: English
+  resource_type: Software
+  complexity: Advanced
+  is_microservice: true
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-28T11:50:41.059190+00:00'
+  last_ai_eval: '2026-12-28T11:50:41.059190+00:00'
+  company: Trac Systems
+  geo_region: Global
+  hierarchy:
+  - Local-First and P2P Agent Runtimes
+  - Control-Plane-Independent Execution
+  - MCP Daemons and Signed Swarms
+  tags:
+  - '[AI]'
+  - '[ENTERPRISE-STABLE]'
+  - '[LLM]'
+  - '[MCP]'
+  - '[SECURITY]'
+  - '[SRE]'
+  v1_locations:
+  - docs/ai-agents-mcp.md
+  v2_locations:
+  - ai-agents-mcp.md
+  youtube_mosaic: {}
+  impact_score: 85
+  category: ai-agents-mcp
+  gh_stars: 25
+  gh_pushed: '2026-12-19'
+  gh_license: MIT
+  gh_community_health: active
