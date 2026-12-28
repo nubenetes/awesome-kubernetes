@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Germany Sovereign Cloud and Private Data Centers"
 dimension: "European Sovereign Cloud & Private DCs"
-resource_count: 21
-fresh_2025_2026_count: 21
+resource_count: 22
+fresh_2025_2026_count: 22
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/eu-cloud-germany.md"
@@ -15,7 +15,7 @@ search:
 # Germany Sovereign Cloud and Private Data Centers
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=European%20Sovereign%20Cloud%20%26%20Private%20DCs" title="Explore all European Sovereign Cloud &amp; Private DCs categories">European Sovereign Cloud &amp; Private DCs</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>21</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>21</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 21 Links ↓</a><a class="v2-intel-v1" href="/v1/eu-cloud-germany/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=European%20Sovereign%20Cloud%20%26%20Private%20DCs" title="Explore all European Sovereign Cloud &amp; Private DCs categories">European Sovereign Cloud &amp; Private DCs</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>22</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>22</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 22 Links ↓</a><a class="v2-intel-v1" href="/v1/eu-cloud-germany/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 !!! abstract "Deep-Dive Topic Pages"
@@ -81,6 +81,9 @@ Germany represents continental Europe's largest enterprise cloud market, combini
   - **(2026)** [PlusServer Sovereign Cloud Solutions](https://www.plusserver.com/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — German Sovereign Cloud Stack (SCS) contributor delivering ISO 27001 / BSI C5 private clouds, VMware Cloud Director exits, and managed Kubernetes in German DCs.
   - **(2026)** [STACKIT Official Documentation](https://docs.stackit.cloud) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — Technical documentation for STACKIT Kubernetes Engine (SKE), OpenStack compute, Object Storage, Managed PostgreSQL/MariaDB/Redis, and OpenTofu automation.
   - **(2026)** [STACKIT Sovereign Cloud (Schwarz Digits)](https://stackit.com/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — German digital sovereignty cloud built by the Schwarz Group (Lidl/Kaufland), offering BSI C5 Type 2 attestation, true multi-DC German regions, SAP Gardener-based STACKIT Kubernetes Engine (SKE), and EU framework wins.
+## National Compliance And Breach Intelligence
+
+  - **(2026)** [==GDPR Enforcement Tracker (Berlin): German and European Data Breach and Security Fines Database==](https://www.enforcementtracker.com) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag v2-tag-hidden' hidden>[SOVEREIGN-CLOUD]</span> — Curator Insight: Because German statutory GDPR breach filings to BfDI and the 17 state Datenschutzbehorden (LfDI) remain strictly confidential, this Berlin-curated public enforcement database serves as the closest named-organization benchmark for German and EEA data-breach and Article 32 technical-security failures. Live Grounding: Updated continuously with 3,470+ structured GDPR enforcement actions filterable by country, article, fine amount, sector, and cited security deficiency.
 ## German Sovereign Cloud And Managed Kubernetes Providers
 
   - **(2026)** [Cloud&Heat German Green Sovereign Cloud](https://www.cloudandheat.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — Dresden-based German sovereign OpenStack cloud and direct hot-water liquid-cooled AI compute operator designed for ultra-low PUE heat reuse and zero hyperscaler lock-in.
@@ -105,5 +108,5 @@ Germany represents continental Europe's largest enterprise cloud market, combini
 ---
 💡 **Explore Related:** [EU Sovereign Cloud Overview & TCO](./eu-sovereign-cloud.md) | [Spain Sovereign Cloud & Private DCs](./eu-cloud-spain.md) | [France Sovereign Cloud & Private DCs](./eu-cloud-france.md)
 
-🔗 **See Also:** [CI/CD Kubernetes Plugins](./cicd-kubernetes-plugins.md) | [Demos](./demos.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [Demos](./demos.md)
 

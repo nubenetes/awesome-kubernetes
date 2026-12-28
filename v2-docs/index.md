@@ -165,18 +165,26 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </section>
 
-<aside class="nb-cyber-spotlight" aria-label="Featured Spain Cybersecurity and DevSecOps Reference" markdown="0">
+<aside class="nb-cyber-spotlight" aria-label="European and National DevSecOps Breach and Cyber Radar" markdown="0">
   <div class="nb-cyber-spotlight__meta">
-    <span class="nb-cyber-spotlight__badge">🛡️ Spain DevSecOps &amp; Cyber Radar</span>
-    <span class="nb-cyber-spotlight__chip">ENS · AEPD · NIS2</span>
-    <span class="nb-cyber-spotlight__chip nb-cyber-spotlight__chip--mcp">🔌 Remote MCP</span>
+    <span class="nb-cyber-spotlight__badge">🛡️ European &amp; National DevSecOps Breach Radar</span>
+    <span class="nb-cyber-spotlight__chip">1 Pan-EU + 8 Jurisdictions</span>
+    <span class="nb-cyber-spotlight__chip">NIS2 · GDPR · DORA · ENS</span>
+    <span class="nb-cyber-spotlight__chip nb-cyber-spotlight__chip--mcp">🔌 Spain Remote MCP</span>
   </div>
-  <p class="nb-cyber-spotlight__body"><a href="https://brechas.es" target="_blank" rel="noopener noreferrer" class="nb-cyber-spotlight__title">brechas.es — Public Spanish Security Breach &amp; Supply-Chain Exposure Registry ↗</a> Open-source cybersecurity intelligence tracking <strong>576+ verified incidents</strong> across Spanish enterprises and public institutions — mapping third-party vendor blast radius, exposed PII (<code>DNI</code>, <code>IBAN</code>, credentials), and regulatory risk with JSON/RSS feeds and a zero-auth Streamable HTTP MCP server (<code>brechas.es/mcp</code>).</p>
-  <div class="nb-cyber-spotlight__actions">
-    <a href="https://brechas.es" target="_blank" rel="noopener noreferrer" class="nb-cyber-spotlight__btn nb-cyber-spotlight__btn--primary">🌐 brechas.es ↗</a>
-    <a href="https://brechas.es/conectar/" target="_blank" rel="noopener noreferrer" class="nb-cyber-spotlight__btn">🔌 MCP Guide ↗</a>
-    <a href="https://github.com/midudev/brechas.es" target="_blank" rel="noopener noreferrer" class="nb-cyber-spotlight__btn">🐙 GitHub (MIT) ↗</a>
-    <a href="/eu-cloud-spain/#national-compliance-and-breach-intelligence" class="nb-cyber-spotlight__btn">🇪🇸 Spain Hub →</a>
+  <p class="nb-cyber-spotlight__body">Audit real-world enterprise &amp; public-sector data breaches, third-party vendor blast radius, and regulatory enforcement across Europe — anchored by open registries like <a href="https://brechas.es" target="_blank" rel="noopener noreferrer" class="nb-cyber-spotlight__title">brechas.es (Spain + zero-auth MCP) ↗</a>, <a href="https://eurepoc.eu" target="_blank" rel="noopener noreferrer" class="nb-cyber-spotlight__title">EuRepoC (Pan-EU) ↗</a>, and <a href="https://bonjourlafuite.eu.org" target="_blank" rel="noopener noreferrer" class="nb-cyber-spotlight__title">Bonjour la fuite (France) ↗</a>.</p>
+  <div class="nb-cyber-spotlight__actions" role="navigation" aria-label="European and national public breach registries">
+    <a href="https://eurepoc.eu" target="_blank" rel="noopener noreferrer" class="nb-cyber-spotlight__btn nb-cyber-spotlight__btn--eu" title="Pan-European: EuRepoC daily open-access cyber incident &amp; critical infrastructure database">🇪🇺 EU · EuRepoC ↗</a>
+    <a href="https://brechas.es" target="_blank" rel="noopener noreferrer" class="nb-cyber-spotlight__btn nb-cyber-spotlight__btn--primary" title="Spain: 576+ verified breaches, supply-chain exposure, JSON/RSS &amp; zero-auth MCP (midudev/brechas.es)">🇪🇸 ES · brechas.es ↗</a>
+    <a href="https://brechas.es/conectar/" target="_blank" rel="noopener noreferrer" class="nb-cyber-spotlight__btn nb-cyber-spotlight__btn--mcp" title="Connect AI assistants to brechas.es zero-auth Streamable HTTP MCP server &amp; MIT GitHub repo">🔌 MCP</a>
+    <a href="https://bonjourlafuite.eu.org" target="_blank" rel="noopener noreferrer" class="nb-cyber-spotlight__btn" title="France: 886+ documented corporate &amp; public data leaks with open Framagit source &amp; Atom feed">🇫🇷 FR · Bonjour la fuite ↗</a>
+    <a href="https://ukdatabreachtracker.co.uk" target="_blank" rel="noopener noreferrer" class="nb-cyber-spotlight__btn" title="United Kingdom: Independent registry of confirmed UK breaches &amp; ICO enforcement">🇬🇧 UK · Breach Tracker ↗</a>
+    <a href="https://datalekt.nl" target="_blank" rel="noopener noreferrer" class="nb-cyber-spotlight__btn" title="Netherlands &amp; Benelux: Public registry and map of Dutch data leaks &amp; ransomware since 2016">🇳🇱 NL · DataLekt ↗</a>
+    <a href="https://swissthreatwatch.ch" target="_blank" rel="noopener noreferrer" class="nb-cyber-spotlight__btn" title="Switzerland &amp; DACH: Hourly-updated Swiss cyberattack, data breach &amp; cantonal incident register">🇨🇭 CH · Threat Watch ↗</a>
+    <a href="https://www.cyberinfo.no" target="_blank" rel="noopener noreferrer" class="nb-cyber-spotlight__btn" title="Nordics: Zero-account Norwegian &amp; Nordic cyber incident database (Hendelsesdatabase) &amp; threat matrix">🇳🇴 Nordics · Cyberinfo ↗</a>
+    <a href="https://www.enforcementtracker.com" target="_blank" rel="noopener noreferrer" class="nb-cyber-spotlight__btn" title="Germany (Berlin): Searchable database of 3,470+ named GDPR breach &amp; Art. 32 security fines across Germany &amp; EEA">🇩🇪 DE · GDPR Tracker ↗</a>
+    <a href="https://cert-agid.gov.it" target="_blank" rel="noopener noreferrer" class="nb-cyber-spotlight__btn" title="Italy: Official CERT-AGID public portal tracking active Italian data-theft, infostealer &amp; ransomware campaigns">🇮🇹 IT · CERT-AGID ↗</a>
+    <a href="/eu-sovereign-cloud/#pan-european-cyber-and-breach-intelligence" class="nb-cyber-spotlight__btn nb-cyber-spotlight__btn--hub" title="Explore all European Sovereign Cloud &amp; national compliance hubs on Nubenetes">🗺️ EU Hubs →</a>
   </div>
 </aside>
 
@@ -186,11 +194,11 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
     2. **Baseline-Mapped Layer**: Verified links mapped into the taxonomy and progressively upgraded during scheduled weekly AI sweeps.
 
     **Verified Inventory & Trust Metrics:**
-    - **V1 Base Archive**: 22,023 total resources indexed since 2018.
-    - **V2 Elite Selection**: 17,829 curated references (81.0% density ratio).
-    - **Verified Online Links**: 13,654 / 17,829 (76.6%)
-    - **Fresh Ecosystem Signal (2025–2026)**: 4,917 recently published or actively maintained resources.
-    - **Deep AI Architectural Summaries**: 12,728 / 17,829 (71.4%) *(+5,101 baseline-mapped entries queued for progressive refresh)*
+    - **V1 Base Archive**: 22,031 total resources indexed since 2018.
+    - **V2 Elite Selection**: 17,837 curated references (81.0% density ratio).
+    - **Verified Online Links**: 13,662 / 17,837 (76.6%)
+    - **Fresh Ecosystem Signal (2025–2026)**: 4,925 recently published or actively maintained resources.
+    - **Deep AI Architectural Summaries**: 12,736 / 17,837 (71.4%) *(+5,101 baseline-mapped entries queued for progressive refresh)*
     - **GitHub Metadata & SPDX Licenses**: 2,236 / 2,336 (95.7%) repositories tracked (1,745 with verified open-source licenses)
     - **CNCF Landscape Projects Tracked**: 64 projects (Graduated, Incubating, Sandbox)
     - **OKF v0.3 & AI Endpoints**: [`/llms.txt`](/llms.txt) · [`/llms-full.txt`](/llms-full.txt) · [`/api/index.json`](/api/index.json) · [`/api/blueprints.json`](/api/blueprints.json)
@@ -2991,10 +2999,10 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-3" href="/tags/#ai" title="64 resources">AI<span class="v2-heat-n">64</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#ai-agents" title="103 resources">Ai-Agents<span class="v2-heat-n">103</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#ai-driven-defense" title="3 resources">Ai-Driven-Defense<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#ai-factory" title="6 resources">Ai-Factory<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#ai-factory" title="6 resources">Ai-Factory<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#ai-infrastructure" title="7 resources">Ai-Infrastructure<span class="v2-heat-n">7</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#ai-platform" title="10 resources">Ai-Platform<span class="v2-heat-n">10</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#ai-safety" title="6 resources">Ai-Safety<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#ai-safety" title="6 resources">Ai-Safety<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#ai-security" title="3 resources">Ai-Security<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#aiops" title="4 resources">Aiops<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#analytics" title="3 resources">Analytics<span class="v2-heat-n">3</span></a>
@@ -3003,9 +3011,9 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-1" href="/tags/#asr" title="4 resources">Asr<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#automation" title="11 resources">Automation<span class="v2-heat-n">11</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#autoscaling" title="4 resources">Autoscaling<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#aws" title="6 resources">AWS<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#aws" title="6 resources">AWS<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#aws-trainium" title="4 resources">Aws-Trainium<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#azure" title="27 resources">Azure<span class="v2-heat-n">27</span></a>
+<a class="v2-heat-tag v2-heat-3" href="/tags/#azure" title="27 resources">Azure<span class="v2-heat-n">27</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#benchmarking" title="9 resources">Benchmarking<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#capi" title="3 resources">Capi<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-4" href="/tags/#case-study" title="185 resources">Case Study<span class="v2-heat-n">185</span></a>
@@ -3013,35 +3021,35 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-3" href="/tags/#cloud-ai" title="106 resources">CLOUD-AI<span class="v2-heat-n">106</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#code-generation" title="3 resources">Code-Generation<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-6" href="/tags/#community-tool" title="8224 resources">Community-Tool<span class="v2-heat-n">8224</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#compliance" title="4 resources">Compliance<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#compliance" title="12 resources">Compliance<span class="v2-heat-n">12</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#computer-use" title="3 resources">Computer-Use<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#computer-vision" title="5 resources">Computer-Vision<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#computer-vision" title="5 resources">Computer-Vision<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#cuda" title="12 resources">Cuda<span class="v2-heat-n">12</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#data" title="21 resources">Data<span class="v2-heat-n">21</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#data-center" title="4 resources">Data-Center<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#data-engineering" title="6 resources">Data-Engineering<span class="v2-heat-n">6</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#data-platform" title="5 resources">Data-Platform<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#data-engineering" title="6 resources">Data-Engineering<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#data-platform" title="5 resources">Data-Platform<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#databricks" title="3 resources">Databricks<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-5" href="/tags/#de-facto-standard" title="1376 resources">De Facto Standard<span class="v2-heat-n">1376</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#devsecops" title="5 resources">Devsecops<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#digital-twin" title="5 resources">Digital-Twin<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-5" href="/tags/#de-facto-standard" title="1384 resources">De Facto Standard<span class="v2-heat-n">1384</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#devsecops" title="5 resources">Devsecops<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#digital-twin" title="5 resources">Digital-Twin<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#distributed-training" title="3 resources">Distributed-Training<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-2" href="/tags/#documentation" title="29 resources">Documentation<span class="v2-heat-n">29</span></a>
+<a class="v2-heat-tag v2-heat-3" href="/tags/#documentation" title="29 resources">Documentation<span class="v2-heat-n">29</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#dra" title="3 resources">Dra<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-4" href="/tags/#drp-resilience" title="269 resources">DRP-RESILIENCE<span class="v2-heat-n">269</span></a>
+<a class="v2-heat-tag v2-heat-4" href="/tags/#drp-resilience" title="270 resources">DRP-RESILIENCE<span class="v2-heat-n">270</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#ebpf" title="84 resources">EBPF<span class="v2-heat-n">84</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#edge-ai" title="9 resources">Edge-Ai<span class="v2-heat-n">9</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#edge-computing" title="5 resources">Edge-Computing<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#edge-computing" title="5 resources">Edge-Computing<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#embeddings" title="4 resources">Embeddings<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-5" href="/tags/#emerging" title="969 resources">Emerging<span class="v2-heat-n">969</span></a>
 <a class="v2-heat-tag v2-heat-5" href="/tags/#enterprise-stable" title="1403 resources">Enterprise-Stable<span class="v2-heat-n">1403</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#etcd" title="3 resources">Etcd<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#evaluation" title="10 resources">Evaluation<span class="v2-heat-n">10</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#fde" title="11 resources">FDE<span class="v2-heat-n">11</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#fine-tuning" title="5 resources">Fine-Tuning<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#fine-tuning" title="5 resources">Fine-Tuning<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#finops" title="17 resources">Finops<span class="v2-heat-n">17</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#foundation-models" title="5 resources">Foundation-Models<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#french-content" title="3 resources">French<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#foundation-models" title="5 resources">Foundation-Models<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#french-content" title="4 resources">French<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#git" title="4 resources">Git<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#github-actions" title="3 resources">Github-Actions<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#gitops" title="4 resources">GITOPS<span class="v2-heat-n">4</span></a>
@@ -3053,29 +3061,29 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-1" href="/tags/#gpu-orchestration" title="3 resources">Gpu-Orchestration<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-5" href="/tags/#guide" title="1263 resources">Guide<span class="v2-heat-n">1263</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#hardware" title="9 resources">Hardware<span class="v2-heat-n">9</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#hardware-acceleration" title="6 resources">Hardware-Acceleration<span class="v2-heat-n">6</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#harness" title="6 resources">Harness<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#hardware-acceleration" title="6 resources">Hardware-Acceleration<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#harness" title="6 resources">Harness<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#headlamp" title="4 resources">Headlamp<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#healthcare" title="3 resources">Healthcare<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#hpc" title="4 resources">Hpc<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#hypervisor" title="129 resources">HYPERVISOR<span class="v2-heat-n">129</span></a>
+<a class="v2-heat-tag v2-heat-4" href="/tags/#hypervisor" title="129 resources">HYPERVISOR<span class="v2-heat-n">129</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#iac" title="61 resources">IAC<span class="v2-heat-n">61</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#inference-optimization" title="3 resources">Inference-Optimization<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#infrastructure" title="4 resources">Infrastructure<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#knowledge-graph" title="5 resources">Knowledge-Graph<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#knowledge-graph" title="5 resources">Knowledge-Graph<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#kubernetes" title="42 resources">Kubernetes<span class="v2-heat-n">42</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#lakehouse" title="52 resources">Lakehouse<span class="v2-heat-n">52</span></a>
-<a class="v2-heat-tag v2-heat-4" href="/tags/#legacy" title="678 resources">Legacy<span class="v2-heat-n">678</span></a>
+<a class="v2-heat-tag v2-heat-5" href="/tags/#legacy" title="678 resources">Legacy<span class="v2-heat-n">678</span></a>
 <a class="v2-heat-tag v2-heat-4" href="/tags/#llm" title="304 resources">LLM<span class="v2-heat-n">304</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#llm-ops" title="3 resources">Llm-Ops<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#llmops" title="6 resources">Llmops<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#llmops" title="6 resources">Llmops<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#lora" title="3 resources">Lora<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#machine-learning" title="4 resources">Machine-Learning<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-4" href="/tags/#mcp" title="330 resources">MCP<span class="v2-heat-n">330</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#memory" title="6 resources">Memory<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#memory" title="6 resources">Memory<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#memory-management" title="4 resources">Memory-Management<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#metrics" title="3 resources">Metrics<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#microservices" title="6 resources">Microservices<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#microservices" title="6 resources">Microservices<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#mlops" title="102 resources">MLOPS<span class="v2-heat-n">102</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#moe" title="12 resources">Moe<span class="v2-heat-n">12</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#multi-cloud" title="3 resources">Multi-Cloud<span class="v2-heat-n">3</span></a>
@@ -3083,21 +3091,22 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-1" href="/tags/#nemotron" title="3 resources">Nemotron<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#neocloud" title="110 resources">Neocloud<span class="v2-heat-n">110</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#networking" title="15 resources">Networking<span class="v2-heat-n">15</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#norwegian-content" title="2 resources">Norwegian<span class="v2-heat-n">2</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#nutanix" title="21 resources">Nutanix<span class="v2-heat-n">21</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#observability" title="10 resources">Observability<span class="v2-heat-n">10</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#ocr" title="3 resources">Ocr<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#okf" title="8 resources">OKF<span class="v2-heat-n">8</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#open-science" title="3 resources">Open-Science<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#open-source" title="5 resources">Open-Source<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#open-weights" title="5 resources">Open-Weights<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#open-source" title="5 resources">Open-Source<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#open-weights" title="5 resources">Open-Weights<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#openusd" title="3 resources">Openusd<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#optimization" title="5 resources">Optimization<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#optimization" title="5 resources">Optimization<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#orchestration" title="3 resources">Orchestration<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#performance" title="8 resources">Performance<span class="v2-heat-n">8</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#performance-optimization" title="5 resources">Performance-Optimization<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#performance-optimization" title="5 resources">Performance-Optimization<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#platform-engineering" title="4 resources">Platform-Engineering<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#profiling" title="4 resources">Profiling<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#python" title="5 resources">Python<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#python" title="5 resources">Python<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#pytorch" title="7 resources">Pytorch<span class="v2-heat-n">7</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#quantization" title="3 resources">Quantization<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#rag" title="51 resources">RAG<span class="v2-heat-n">51</span></a>
@@ -3105,18 +3114,19 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-1" href="/tags/#reinforcement-learning" title="4 resources">Reinforcement-Learning<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#release" title="3 resources">Release<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#research" title="4 resources">Research<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#resource-management" title="5 resources">Resource-Management<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#resource-management" title="5 resources">Resource-Management<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#retail" title="3 resources">Retail<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#robotics" title="13 resources">Robotics<span class="v2-heat-n">13</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#rust" title="7 resources">Rust<span class="v2-heat-n">7</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#scheduling" title="5 resources">Scheduling<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#security" title="40 resources">Security<span class="v2-heat-n">40</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#scheduling" title="5 resources">Scheduling<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-3" href="/tags/#security" title="48 resources">Security<span class="v2-heat-n">48</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#serverless" title="9 resources">Serverless<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#service-mesh" title="3 resources">Service-Mesh<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#simulation" title="9 resources">Simulation<span class="v2-heat-n">9</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#skills" title="6 resources">Skills<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#skills" title="6 resources">Skills<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#slm" title="3 resources">Slm<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-4" href="/tags/#sovereign-eu" title="205 resources">SOVEREIGN-EU<span class="v2-heat-n">205</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#sovereign-cloud" title="9 resources">Sovereign-Cloud<span class="v2-heat-n">9</span></a>
+<a class="v2-heat-tag v2-heat-4" href="/tags/#sovereign-eu" title="208 resources">SOVEREIGN-EU<span class="v2-heat-n">208</span></a>
 <a class="v2-heat-tag v2-heat-4" href="/tags/#spanish-content" title="215 resources">Spanish<span class="v2-heat-n">215</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#sre" title="14 resources">SRE<span class="v2-heat-n">14</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#storage" title="11 resources">Storage<span class="v2-heat-n">11</span></a>
@@ -3124,9 +3134,9 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-2" href="/tags/#tensorrt" title="9 resources">Tensorrt<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#terraform" title="44 resources">Terraform<span class="v2-heat-n">44</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#threat-intelligence" title="3 resources">Threat-Intelligence<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#tool-calling" title="6 resources">Tool-Calling<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#tool-calling" title="6 resources">Tool-Calling<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#tooling" title="4 resources">Tooling<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#tools" title="6 resources">Tools<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-2" href="/tags/#tools" title="6 resources">Tools<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#transformers" title="4 resources">Transformers<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#tts" title="3 resources">Tts<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#ui" title="4 resources">Ui<span class="v2-heat-n">4</span></a>

@@ -4,15 +4,36 @@
   "title": "Switzerland & Austria (Alpine Sovereign)",
   "dimension": "European Sovereign Cloud & Private DCs",
   "url": "https://nubenetes.com/eu-cloud-switzerland-dach/",
-  "resource_count": 13,
-  "fresh_2025_2026_count": 13,
+  "resource_count": 14,
+  "fresh_2025_2026_count": 14,
   "top_tags": [
     "[EMERGING]",
     "[SOVEREIGN-EU]",
     "[HYPERVISOR]",
-    "[GPU]"
+    "[COMPLIANCE]",
+    "[DE FACTO STANDARD]",
+    "[GPU]",
+    "[SECURITY]",
+    "[SOVEREIGN-CLOUD]"
   ],
   "resources": [
+    {
+      "title": "Swiss Threat Watch: Live Register of Cyberattacks and Data Breaches in Switzerland",
+      "url": "https://swissthreatwatch.ch",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMPLIANCE]",
+        "[DE FACTO STANDARD]",
+        "[SECURITY]",
+        "[SOVEREIGN-CLOUD]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Curator Insight: Independent Swiss cyber-threat intelligence portal delivering hourly-updated monitoring of publicly disclosed cyberattacks, data breaches, ransomware campaigns, and infostealer exposure across Swiss cantons. Live Grounding: Provides an organized attack register, weekly briefings, monthly retrospectives, and regulatory mapping relevant to Swiss FADP (revDSG), FINMA, and DACH/Alpine sovereign cloud operations."
+    },
     {
       "title": "Anexia World Wide Cloud (Austrian HQ)",
       "url": "https://anexia.com/en",

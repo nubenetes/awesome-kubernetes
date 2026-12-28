@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Italy Sovereign Cloud and Private Data Centers"
 dimension: "European Sovereign Cloud & Private DCs"
-resource_count: 12
-fresh_2025_2026_count: 12
+resource_count: 13
+fresh_2025_2026_count: 13
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/eu-cloud-italy.md"
@@ -15,7 +15,7 @@ search:
 # Italy Sovereign Cloud and Private Data Centers
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=European%20Sovereign%20Cloud%20%26%20Private%20DCs" title="Explore all European Sovereign Cloud &amp; Private DCs categories">European Sovereign Cloud &amp; Private DCs</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>12</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>12</strong> Fresh (2025–2026)</a><a class="v2-intel-v1" href="/v1/eu-cloud-italy/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=European%20Sovereign%20Cloud%20%26%20Private%20DCs" title="Explore all European Sovereign Cloud &amp; Private DCs categories">European Sovereign Cloud &amp; Private DCs</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>13</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>13</strong> Fresh (2025–2026)</a><a class="v2-intel-v1" href="/v1/eu-cloud-italy/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 !!! abstract "Deep-Dive Topic Pages"
@@ -68,6 +68,9 @@ Italy enforces one of Europe's clearest regulatory classification models via the
 
 <div id="curated-resources" class="v2-resources-start"></div>
 
+## National Compliance And Breach Intelligence
+
+  - **(2026)** [==CERT-AGID: Portale Pubblico Campagne Malevole, Furti Dati e Incidenti Cyber in Italia==](https://cert-agid.gov.it) <span class='md-tag md-tag--warning'>[ITALIAN CONTENT]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag v2-tag-hidden' hidden>[SOVEREIGN-CLOUD]</span> — Curator Insight: Official Italian public-sector CERT portal (Agenzia per l'Italia Digitale) serving as Italy's most reliable openly crawlable public feed for active ransomware, infostealer, credential-exposure, and data-theft campaigns affecting Italian enterprises and public administrations (where Garante Privacy breach notifications remain confidential). Live Grounding: Publishes weekly campaign digests, verified IOCs, threat-intelligence bulletins, and an open RSS feed (https://cert-agid.gov.it/feed/).
 ## Private Colocation Interconnection And Eurohpc AI In Italy
 
   - **(2026)** [Aruba Global Cloud Data Center (IT3 Milan and IT4 Rome)](https://www.datacenter.it) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Aruba's flagship carrier-neutral, geothermal and hydro-powered Tier IV data center campuses in Ponte San Pietro (Bergamo/Milan) and Tecnopolo Tiburtino (Rome) engineered for sovereign AI and enterprise colocation.
@@ -92,5 +95,5 @@ Italy enforces one of Europe's clearest regulatory classification models via the
 ---
 💡 **Explore Related:** [EU Sovereign Cloud Overview & TCO](./eu-sovereign-cloud.md) | [Spain Sovereign Cloud & Private DCs](./eu-cloud-spain.md) | [Germany Sovereign Cloud & Private DCs](./eu-cloud-germany.md)
 
-🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI Engineering: Cloud & Kubernetes](./ai-eng-infra-cloud.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [Demos](./demos.md)
 

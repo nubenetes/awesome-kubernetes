@@ -803646,3 +803646,359 @@ https://brechas.es:
   category: eu-cloud-spain
   gh_stars: 152
   gh_license: MIT
+https://eurepoc.eu:
+  title: 'EuRepoC: European Repository of Cyber Incidents'
+  description: Open-access pan-European cyber-incident database, interactive dashboard,
+    and Critical Infrastructure Tracker maintained daily by an independent EU research
+    consortium (Heidelberg University, SWP Berlin, Sciences Po, CyberPeace Institute),
+    coding 60+ technical, sector, and attribution variables with RSS syndication (https://eurepoc.eu/feed/).
+  year: '2026'
+  stars: 5
+  ai_summary: 'Curator Insight: Premier open-access pan-European cyber-incident repository
+    serving CISOs, SOC architects, and NIS2/DORA risk leaders tracking geopolitical
+    and critical-infrastructure attacks across the EU. Live Grounding: Maintained
+    daily by an independent European research consortium (Heidelberg University, SWP
+    Berlin, Sciences Po, CyberPeace Institute) coding 60+ structured variables per
+    incident across APTs, critical infrastructure, attribution, and EU media reporting
+    with RSS feed (https://eurepoc.eu/feed/).'
+  language: English
+  resource_type: Platform
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-28T20:51:07.762565+00:00'
+  last_ai_eval: '2026-12-28T20:51:07.762565+00:00'
+  company: EuRepoC Consortium
+  geo_region: European Union
+  hierarchy:
+  - Pan-European Cyber and Breach Intelligence
+  - European Incident Registries
+  tags:
+  - '[COMPLIANCE]'
+  - '[DE FACTO STANDARD]'
+  - '[SECURITY]'
+  - '[SOVEREIGN-CLOUD]'
+  v1_locations:
+  - docs/eu-sovereign-cloud.md
+  v2_locations:
+  - v2-docs/eu-sovereign-cloud.md
+  - eu-sovereign-cloud.md
+  youtube_mosaic: {}
+  impact_score: 93
+  category: eu-sovereign-cloud
+https://bonjourlafuite.eu.org:
+  title: 'Bonjour la fuite: Registre Public des Fuites de Donnees en France'
+  description: 'Chronologie publique et collaborative recensant 886+ fuites de donnees
+    personnelles et cyberincidents touchant les entreprises et administrations francaises
+    avec statut de confirmation, typologie des donnees exposees, flux Atom (https://bonjourlafuite.eu.org/feed.xml)
+    et code source libre sur [Framagit: aeris/bonjour-la-fuite](https://framagit.org/aeris/bonjour-la-fuite).'
+  year: '2026'
+  stars: 5
+  ai_summary: 'Curator Insight: France''s flagship citizen-led, open-source public
+    registry of corporate and public-administration data leaks ([Framagit: aeris/bonjour-la-fuite](https://framagit.org/aeris/bonjour-la-fuite)),
+    directly equivalent in spirit to Spain''s brechas.es for French DevSecOps and
+    SecNumCloud/GDPR supply-chain due diligence. Live Grounding: Tracks 886+ confirmed
+    and credibly claimed French personal-data breaches with exposed-field taxonomies,
+    source citations, GPG-signed submissions, and a live Atom feed (https://bonjourlafuite.eu.org/feed.xml).'
+  language: French
+  resource_type: Platform
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-28T20:51:07.762565+00:00'
+  last_ai_eval: '2026-12-28T20:51:07.762565+00:00'
+  company: Bonjour la fuite (Open Source)
+  geo_region: France / EU
+  hierarchy:
+  - National Compliance and Breach Intelligence
+  - Public Breach and Cyber Incident Registries
+  tags:
+  - '[COMPLIANCE]'
+  - '[DE FACTO STANDARD]'
+  - '[DRP-RESILIENCE]'
+  - '[SECURITY]'
+  - '[SOVEREIGN-CLOUD]'
+  - '[SOVEREIGN-EU]'
+  v1_locations:
+  - docs/eu-cloud-france.md
+  v2_locations:
+  - v2-docs/eu-cloud-france.md
+  - eu-cloud-france.md
+  youtube_mosaic: {}
+  gh_license: MIT
+  impact_score: 92
+  category: eu-cloud-france
+https://ukdatabreachtracker.co.uk:
+  title: 'UK Data Breach Tracker: Public Record of Confirmed UK Breaches and ICO Enforcement'
+  description: Independent public registry tracking confirmed UK organizational data
+    breaches alongside UK ICO fines, enforcement notices, and reprimands searchable
+    by organization, sector, and year with verifiable primary disclosures and RSS
+    feed (https://ukdatabreachtracker.co.uk/feed/).
+  year: '2026'
+  stars: 5
+  ai_summary: 'Curator Insight: Independent UK public record unifying confirmed organizational
+    data breaches with UK ICO fines, enforcement notices, and reprimands for vendor
+    risk, NCSC governance, and UK GDPR compliance teams. Live Grounding: Searchable
+    by organization, sector, and year with primary-source citations, documented methodology,
+    and an actively updated RSS feed (https://ukdatabreachtracker.co.uk/feed/).'
+  language: English
+  resource_type: Platform
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-28T20:51:07.762565+00:00'
+  last_ai_eval: '2026-12-28T20:51:07.762565+00:00'
+  company: UK Data Breach Tracker
+  geo_region: United Kingdom
+  hierarchy:
+  - National Compliance and Breach Intelligence
+  - Public Breach and Cyber Incident Registries
+  tags:
+  - '[COMPLIANCE]'
+  - '[DE FACTO STANDARD]'
+  - '[SECURITY]'
+  - '[SOVEREIGN-CLOUD]'
+  v1_locations:
+  - docs/eu-cloud-uk.md
+  v2_locations:
+  - v2-docs/eu-cloud-uk.md
+  - eu-cloud-uk.md
+  youtube_mosaic: {}
+  impact_score: 90
+  category: eu-cloud-uk
+https://datalekt.nl:
+  title: 'DataLekt.nl: Overzicht van Cyberincidenten en Datalekken in Nederland'
+  description: Onafhankelijk openbaar register en interactieve kaart van publiek bekende
+    datalekken, ransomware-aanvallen en cyberincidenten bij Nederlandse bedrijven,
+    gemeenten en instellingen sinds 2016.
+  year: '2026'
+  stars: 5
+  ai_summary: 'Curator Insight: Independent Dutch public registry and interactive
+    map cataloging publicly disclosed data leaks, ransomware incidents, DDoS disruptions,
+    and regulatory fines across Netherlands enterprises, municipalities, and institutions
+    since 2016. Live Grounding: Supports BIO, NEN 7510, GDPR, and Benelux third-party
+    vendor exposure audits by aggregating verified Dutch media and authority disclosures
+    in one chronological archive.'
+  language: Dutch
+  resource_type: Platform
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-28T20:51:07.762565+00:00'
+  last_ai_eval: '2026-12-28T20:51:07.762565+00:00'
+  company: DataLekt.nl
+  geo_region: Netherlands / Benelux
+  hierarchy:
+  - National Compliance and Breach Intelligence
+  - Public Breach and Cyber Incident Registries
+  tags:
+  - '[COMPLIANCE]'
+  - '[DE FACTO STANDARD]'
+  - '[SECURITY]'
+  - '[SOVEREIGN-CLOUD]'
+  v1_locations:
+  - docs/eu-cloud-benelux.md
+  v2_locations:
+  - v2-docs/eu-cloud-benelux.md
+  - eu-cloud-benelux.md
+  youtube_mosaic: {}
+  impact_score: 89
+  category: eu-cloud-benelux
+https://swissthreatwatch.ch:
+  title: 'Swiss Threat Watch: Live Register of Cyberattacks and Data Breaches in Switzerland'
+  description: Independent hourly-updated Swiss cyber-threat intelligence register
+    and cantonal incident map tracking publicly disclosed cyberattacks, corporate
+    data breaches, ransomware victims, and regulatory exposure across Switzerland.
+  year: '2026'
+  stars: 5
+  ai_summary: 'Curator Insight: Independent Swiss cyber-threat intelligence portal
+    delivering hourly-updated monitoring of publicly disclosed cyberattacks, data
+    breaches, ransomware campaigns, and infostealer exposure across Swiss cantons.
+    Live Grounding: Provides an organized attack register, weekly briefings, monthly
+    retrospectives, and regulatory mapping relevant to Swiss FADP (revDSG), FINMA,
+    and DACH/Alpine sovereign cloud operations.'
+  language: English
+  resource_type: Platform
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-28T20:51:07.762565+00:00'
+  last_ai_eval: '2026-12-28T20:51:07.762565+00:00'
+  company: Swiss Threat Watch
+  geo_region: Switzerland / DACH
+  hierarchy:
+  - National Compliance and Breach Intelligence
+  - Public Breach and Cyber Incident Registries
+  tags:
+  - '[COMPLIANCE]'
+  - '[DE FACTO STANDARD]'
+  - '[SECURITY]'
+  - '[SOVEREIGN-CLOUD]'
+  - '[SOVEREIGN-EU]'
+  v1_locations:
+  - docs/eu-cloud-switzerland-dach.md
+  v2_locations:
+  - v2-docs/eu-cloud-switzerland-dach.md
+  - eu-cloud-switzerland-dach.md
+  youtube_mosaic: {}
+  impact_score: 89
+  category: eu-cloud-switzerland-dach
+https://www.cyberinfo.no:
+  title: 'Cyberinfo.no: Norsk Hendelsesdatabase og Levende Cybersikkerhetsinformasjon'
+  description: Kontofri og reklamefri norsk og nordisk plattform for situasjonsmonitorering
+    med sokbar hendelsesdatabase over cyberangrep, sektorvis trusselmatrise, sikkerhetskart
+    og utnyttede sarbarheter.
+  year: '2026'
+  stars: 5
+  ai_summary: 'Curator Insight: Zero-account, ad-free Norwegian and Nordic situational-awareness
+    cybersecurity platform featuring a searchable incident database (Hendelsesdatabase),
+    sector threat matrix, threat-actor tracking, and exploited-vulnerability summaries.
+    Live Grounding: Continuously updated public resource supporting Nordic critical-infrastructure,
+    public-sector, and sovereign cloud risk teams without paywalls or third-party
+    trackers.'
+  language: Norwegian
+  resource_type: Platform
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-28T20:51:07.762565+00:00'
+  last_ai_eval: '2026-12-28T20:51:07.762565+00:00'
+  company: Cyberinfo.no
+  geo_region: Norway / Nordics
+  hierarchy:
+  - National Compliance and Breach Intelligence
+  - Public Breach and Cyber Incident Registries
+  tags:
+  - '[COMPLIANCE]'
+  - '[DE FACTO STANDARD]'
+  - '[SECURITY]'
+  - '[SOVEREIGN-CLOUD]'
+  - '[SOVEREIGN-EU]'
+  v1_locations:
+  - docs/eu-cloud-nordics.md
+  v2_locations:
+  - v2-docs/eu-cloud-nordics.md
+  - eu-cloud-nordics.md
+  youtube_mosaic: {}
+  impact_score: 89
+  category: eu-cloud-nordics
+https://www.enforcementtracker.com:
+  title: 'GDPR Enforcement Tracker (Berlin): German and European Data Breach and Security
+    Fines Database'
+  description: Berlin-curated searchable public database cataloging 3,470+ named GDPR
+    data-breach and Article 32 technical-security enforcement decisions across Germany's
+    federal/state Datenschutzbehorden (BfDI and 17 LfDI) and the EEA, providing transparent
+    company-level breach jurisprudence where German statutory filings remain confidential.
+  year: '2026'
+  stars: 5
+  ai_summary: 'Curator Insight: Because German statutory GDPR breach filings to BfDI
+    and the 17 state Datenschutzbehorden (LfDI) remain strictly confidential, this
+    Berlin-curated public enforcement database serves as the closest named-organization
+    benchmark for German and EEA data-breach and Article 32 technical-security failures.
+    Live Grounding: Updated continuously with 3,470+ structured GDPR enforcement actions
+    filterable by country, article, fine amount, sector, and cited security deficiency.'
+  language: English
+  resource_type: Platform
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-28T20:51:07.762565+00:00'
+  last_ai_eval: '2026-12-28T20:51:07.762565+00:00'
+  company: CMS Law (Berlin)
+  geo_region: Germany / EU
+  hierarchy:
+  - National Compliance and Breach Intelligence
+  - Public Breach and Cyber Incident Registries
+  tags:
+  - '[COMPLIANCE]'
+  - '[DE FACTO STANDARD]'
+  - '[SECURITY]'
+  - '[SOVEREIGN-CLOUD]'
+  v1_locations:
+  - docs/eu-cloud-germany.md
+  v2_locations:
+  - v2-docs/eu-cloud-germany.md
+  - eu-cloud-germany.md
+  youtube_mosaic: {}
+  impact_score: 92
+  category: eu-cloud-germany
+https://cert-agid.gov.it:
+  title: 'CERT-AGID: Portale Pubblico Campagne Malevole, Furti Dati e Incidenti Cyber
+    in Italia'
+  description: Portale pubblico ufficiale del Computer Emergency Response Team per
+    la Pubblica Amministrazione italiana (AGID) con bollettini continui su campagne
+    ransomware, infostealer, esfiltrazione di credenziali, IOC verificati e feed RSS
+    aperto (https://cert-agid.gov.it/feed/).
+  year: '2026'
+  stars: 5
+  ai_summary: 'Curator Insight: Official Italian public-sector CERT portal (Agenzia
+    per l''Italia Digitale) serving as Italy''s most reliable openly crawlable public
+    feed for active ransomware, infostealer, credential-exposure, and data-theft campaigns
+    affecting Italian enterprises and public administrations (where Garante Privacy
+    breach notifications remain confidential). Live Grounding: Publishes weekly campaign
+    digests, verified IOCs, threat-intelligence bulletins, and an open RSS feed (https://cert-agid.gov.it/feed/).'
+  language: Italian
+  resource_type: Platform
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-28T20:51:07.762565+00:00'
+  last_ai_eval: '2026-12-28T20:51:07.762565+00:00'
+  company: CERT-AGID (Italy)
+  geo_region: Italy / EU
+  hierarchy:
+  - National Compliance and Breach Intelligence
+  - Public Breach and Cyber Incident Registries
+  tags:
+  - '[COMPLIANCE]'
+  - '[DE FACTO STANDARD]'
+  - '[SECURITY]'
+  - '[SOVEREIGN-CLOUD]'
+  v1_locations:
+  - docs/eu-cloud-italy.md
+  v2_locations:
+  - v2-docs/eu-cloud-italy.md
+  - eu-cloud-italy.md
+  youtube_mosaic: {}
+  impact_score: 89
+  category: eu-cloud-italy

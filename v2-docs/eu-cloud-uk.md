@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "United Kingdom Sovereign Cloud and Private Data Centers"
 dimension: "European Sovereign Cloud & Private DCs"
-resource_count: 13
-fresh_2025_2026_count: 13
+resource_count: 14
+fresh_2025_2026_count: 14
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/eu-cloud-uk.md"
@@ -15,7 +15,7 @@ search:
 # United Kingdom Sovereign Cloud and Private Data Centers
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=European%20Sovereign%20Cloud%20%26%20Private%20DCs" title="Explore all European Sovereign Cloud &amp; Private DCs categories">European Sovereign Cloud &amp; Private DCs</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>13</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>13</strong> Fresh (2025–2026)</a><a class="v2-intel-v1" href="/v1/eu-cloud-uk/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=European%20Sovereign%20Cloud%20%26%20Private%20DCs" title="Explore all European Sovereign Cloud &amp; Private DCs categories">European Sovereign Cloud &amp; Private DCs</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>14</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>14</strong> Fresh (2025–2026)</a><a class="v2-intel-v1" href="/v1/eu-cloud-uk/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 !!! abstract "Deep-Dive Topic Pages"
@@ -69,6 +69,9 @@ Although **outside the EU-27 / EEA legal bloc** post-Brexit, the **United Kingdo
 
 <div id="curated-resources" class="v2-resources-start"></div>
 
+## National Compliance And Breach Intelligence
+
+  - **(2026)** [==UK Data Breach Tracker: Public Record of Confirmed UK Breaches and ICO Enforcement==](https://ukdatabreachtracker.co.uk) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag v2-tag-hidden' hidden>[SOVEREIGN-CLOUD]</span> — Curator Insight: Independent UK public record unifying confirmed organizational data breaches with UK ICO fines, enforcement notices, and reprimands for vendor risk, NCSC governance, and UK GDPR compliance teams. Live Grounding: Searchable by organization, sector, and year with primary-source citations, documented methodology, and an actively updated RSS feed (https://ukdatabreachtracker.co.uk/feed/).
 ## London Docklands Slough And Regional UK Colocation And AI Data Centers
 
   - **(2026)** [Crown Hosting Data Centres (UK Cabinet Office and Ark JV)](https://www.crownhostingdc.co.uk) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Joint venture between the UK Cabinet Office and Ark Data Centres providing high-efficiency, security-cleared sovereign colocation halls for UK central government departments and public bodies.
@@ -94,5 +97,5 @@ Although **outside the EU-27 / EEA legal bloc** post-Brexit, the **United Kingdo
 ---
 💡 **Explore Related:** [EU Sovereign Cloud Overview & TCO](./eu-sovereign-cloud.md) | [Spain Sovereign Cloud & Private DCs](./eu-cloud-spain.md) | [Germany Sovereign Cloud & Private DCs](./eu-cloud-germany.md)
 
-🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI Engineering: Cloud & Kubernetes](./ai-eng-infra-cloud.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [Demos](./demos.md)
 

@@ -6,6 +6,8 @@ Curated European Neocloud and Sovereign AI Factory directory mapped directly to 
 2. [Germany, Spain and Italy AI Cloud Hubs](#germany-spain-and-italy-ai-cloud-hubs)
 3. [Nordics, Alpine and UK Neoclouds plus EuroHPC AI Factories](#nordics-alpine-and-uk-neoclouds-plus-eurohpc-ai-factories)
 
+> *See also (European & National DevSecOps Breach and Cyber Radar — 1 Pan-EU + 8 Jurisdictions):* Audit regional supply-chain and data-exposure risk across **[🇪🇺 Pan-EU (`EuRepoC`)](/eu-sovereign-cloud/)**, **[🇪🇸 Spain (`brechas.es` + Remote MCP)](/eu-cloud-spain/)**, **[🇫🇷 France (`Bonjour la fuite`)](/eu-cloud-france/)**, **[🇬🇧 UK (`UK Data Breach Tracker`)](/eu-cloud-uk/)**, **[🇳🇱 Benelux (`DataLekt.nl`)](/eu-cloud-benelux/)**, **[🇨🇭 Switzerland/DACH (`Swiss Threat Watch`)](/eu-cloud-switzerland-dach/)**, **[🇳🇴 Nordics (`Cyberinfo.no`)](/eu-cloud-nordics/)**, **[🇩🇪 Germany (`GDPR Enforcement Tracker`)](/eu-cloud-germany/)**, and **[🇮🇹 Italy (`CERT-AGID`)](/eu-cloud-italy/)**.
+
 ## Netherlands, Benelux and France Neoclouds
 
 - **(2026)** [Nebius AI Cloud (Amsterdam HQ)](https://nebius.com) 🌟 - Amsterdam-headquartered European Neocloud delivering bare-metal and Kubernetes NVIDIA H100/H200/Blackwell InfiniBand clusters with European corporate control and zero US hyperscaler egress fees.

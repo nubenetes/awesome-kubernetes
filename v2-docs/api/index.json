@@ -12,11 +12,11 @@
     "v1_archive": "https://nubenetes.com/v1/"
   },
   "stats": {
-    "v1_total_inventory": 22023,
-    "v2_total_resources": 17829,
-    "v2_verified_online": 13654,
-    "v2_fresh_2025_2026": 4917,
-    "v2_deep_ai_summaries": 12728,
+    "v1_total_inventory": 22031,
+    "v2_total_resources": 17837,
+    "v2_verified_online": 13662,
+    "v2_fresh_2025_2026": 4925,
+    "v2_deep_ai_summaries": 12736,
     "v2_cncf_projects": 64,
     "v2_categories": 171,
     "v2_architecture_blueprints": 112
@@ -6283,17 +6283,36 @@
       "v1_url": "https://nubenetes.com/v1/eu-cloud-benelux/",
       "api_url": "https://nubenetes.com/api/categories/eu-cloud-benelux.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/eu-cloud-benelux.md",
-      "resource_count": 16,
-      "fresh_2025_2026_count": 16,
+      "resource_count": 17,
+      "fresh_2025_2026_count": 17,
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
         "[SOVEREIGN-EU]",
         "[GPU]",
         "[HYPERVISOR]",
-        "[NEOCLOUD]"
+        "[COMPLIANCE]",
+        "[DE FACTO STANDARD]",
+        "[NEOCLOUD]",
+        "[SECURITY]"
       ],
       "top_resources": [
+        {
+          "title": "DataLekt.nl: Overzicht van Cyberincidenten en Datalekken in Nederland",
+          "url": "https://datalekt.nl",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[COMPLIANCE]",
+            "[DE FACTO STANDARD]",
+            "[SECURITY]",
+            "[SOVEREIGN-CLOUD]"
+          ],
+          "summary": "Curator Insight: Independent Dutch public registry and interactive map cataloging publicly disclosed data leaks, ransomware incidents, DDoS disruptions, and regulatory fines across Netherlands enterprises,..."
+        },
         {
           "title": "AMS-IX: Amsterdam Internet Exchange",
           "url": "https://www.ams-ix.net/ams",
@@ -6348,20 +6367,6 @@
             "[SOVEREIGN-EU]"
           ],
           "summary": "Dutch sovereign public cloud (Alkmaar) powered 100% by European OpenStack and Managed Kubernetes, offering ISO 27001 / NEN 7510 / BIO compliance for regulated healthcare and SaaS workloads."
-        },
-        {
-          "title": "Digital Realty Amsterdam Science Park Campus",
-          "url": "https://www.digitalrealty.com/data-centers/emea/amsterdam",
-          "year": "2026",
-          "stars": 3,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[EMERGING]",
-            "[SOVEREIGN-EU]"
-          ],
-          "summary": "Carrier-neutral enterprise colocation cluster offering direct AMS-IX peering, renewable PPAs, and sovereign private-cloud cages inside Amsterdam's interconnection core."
         }
       ]
     },
@@ -6374,18 +6379,38 @@
       "v1_url": "https://nubenetes.com/v1/eu-cloud-france/",
       "api_url": "https://nubenetes.com/api/categories/eu-cloud-france.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/eu-cloud-france.md",
-      "resource_count": 20,
-      "fresh_2025_2026_count": 20,
+      "resource_count": 21,
+      "fresh_2025_2026_count": 21,
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
         "[SOVEREIGN-EU]",
-        "[GPU]",
         "[DRP-RESILIENCE]",
+        "[GPU]",
+        "[COMPLIANCE]",
+        "[DE FACTO STANDARD]",
         "[HYPERVISOR]",
         "[LLM]"
       ],
       "top_resources": [
+        {
+          "title": "Bonjour la fuite: Registre Public des Fuites de Donnees en France",
+          "url": "https://bonjourlafuite.eu.org",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": "MIT",
+          "cncf_status": null,
+          "tags": [
+            "[COMPLIANCE]",
+            "[DE FACTO STANDARD]",
+            "[DRP-RESILIENCE]",
+            "[SECURITY]",
+            "[SOVEREIGN-CLOUD]",
+            "[SOVEREIGN-EU]"
+          ],
+          "summary": "Curator Insight: France's flagship citizen-led, open-source public registry of corporate and public-administration data leaks ([Framagit: aeris/bonjour-la-fuite](https://framagit.org/aeris/bonjour-la-fuite)),..."
+        },
         {
           "title": "3DS OUTSCALE (Dassault Systemes)",
           "url": "https://en.outscale.com",
@@ -6441,20 +6466,6 @@
             "[SOVEREIGN-EU]"
           ],
           "summary": "Independent French company operating sovereign Azure-stack and Microsoft 365 environments within France to address SecNumCloud 3.2 criteria for public administrations."
-        },
-        {
-          "title": "Clever Cloud Sovereign PaaS",
-          "url": "https://www.clever.cloud",
-          "year": "2026",
-          "stars": 3,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[EMERGING]",
-            "[SOVEREIGN-EU]"
-          ],
-          "summary": "French European-owned Platform-as-a-Service (Nantes) automating zero-ops application runtimes, managed PostgreSQL/Redis add-ons, SecNumCloud-aligned deployments, and multi-cloud/on-prem Materia clusters."
         }
       ]
     },
@@ -6467,17 +6478,36 @@
       "v1_url": "https://nubenetes.com/v1/eu-cloud-germany/",
       "api_url": "https://nubenetes.com/api/categories/eu-cloud-germany.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/eu-cloud-germany.md",
-      "resource_count": 21,
-      "fresh_2025_2026_count": 21,
+      "resource_count": 22,
+      "fresh_2025_2026_count": 22,
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
         "[SOVEREIGN-EU]",
         "[HYPERVISOR]",
         "[DRP-RESILIENCE]",
-        "[GPU]"
+        "[COMPLIANCE]",
+        "[DE FACTO STANDARD]",
+        "[GPU]",
+        "[SECURITY]"
       ],
       "top_resources": [
+        {
+          "title": "GDPR Enforcement Tracker (Berlin): German and European Data Breach and Security Fines Database",
+          "url": "https://www.enforcementtracker.com",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[COMPLIANCE]",
+            "[DE FACTO STANDARD]",
+            "[SECURITY]",
+            "[SOVEREIGN-CLOUD]"
+          ],
+          "summary": "Curator Insight: Because German statutory GDPR breach filings to BfDI and the 17 state Datenschutzbehorden (LfDI) remain strictly confidential, this Berlin-curated public enforcement database serves as the closest..."
+        },
         {
           "title": "AWS European Sovereign Cloud (Brandenburg Baseline)",
           "url": "https://aws.amazon.com/compliance/europe-digital-sovereignty",
@@ -6534,20 +6564,6 @@
             "[SOVEREIGN-EU]"
           ],
           "summary": "The world's leading interconnection ecosystem headquartered in Frankfurt, peaking above 17 Tbps and anchoring low-latency peering between German sovereign clouds, international carriers, and European enterprise networks."
-        },
-        {
-          "title": "Delos Cloud (SAP Sovereign Cloud Germany)",
-          "url": "https://www.deloscloud.de",
-          "year": "2026",
-          "stars": 3,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[EMERGING]",
-            "[SOVEREIGN-EU]"
-          ],
-          "summary": "Dedicated German sovereign cloud platform backed by SAP specifically engineered to run public-administration, police, and defense workloads under strict BSI C5 and German legal control."
         }
       ]
     },
@@ -6660,16 +6676,36 @@
       "v1_url": "https://nubenetes.com/v1/eu-cloud-italy/",
       "api_url": "https://nubenetes.com/api/categories/eu-cloud-italy.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/eu-cloud-italy.md",
-      "resource_count": 12,
-      "fresh_2025_2026_count": 12,
+      "resource_count": 13,
+      "fresh_2025_2026_count": 13,
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
         "[SOVEREIGN-EU]",
         "[GPU]",
-        "[DRP-RESILIENCE]"
+        "[COMPLIANCE]",
+        "[DE FACTO STANDARD]",
+        "[DRP-RESILIENCE]",
+        "[SECURITY]",
+        "[SOVEREIGN-CLOUD]"
       ],
       "top_resources": [
+        {
+          "title": "CERT-AGID: Portale Pubblico Campagne Malevole, Furti Dati e Incidenti Cyber in Italia",
+          "url": "https://cert-agid.gov.it",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[COMPLIANCE]",
+            "[DE FACTO STANDARD]",
+            "[SECURITY]",
+            "[SOVEREIGN-CLOUD]"
+          ],
+          "summary": "Curator Insight: Official Italian public-sector CERT portal (Agenzia per l'Italia Digitale) serving as Italy's most reliable openly crawlable public feed for active ransomware, infostealer, credential-exposure, and..."
+        },
         {
           "title": "Agenzia per la Cybersicurezza Nazionale (ACN Italy)",
           "url": "https://www.acn.gov.it/portale/en/home",
@@ -6723,19 +6759,6 @@
             "[SOVEREIGN-EU]"
           ],
           "summary": "Coalition of independent Italian cloud and data center operators (including Seeweb and national specialists) driving open-standards cloud portability and local digital sovereignty across Italy."
-        },
-        {
-          "title": "Equinix Milan IBX Data Centers (ML2–ML5)",
-          "url": "https://www.equinix.com/data-centers/europe-colocation/italy-colocation/milan-data-centers",
-          "year": "2026",
-          "stars": 3,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[EMERGING]"
-          ],
-          "summary": "Neutral Milan colocation campuses offering direct access to MIX, financial trading ecosystems, and private fiber links to Genova/Palermo subsea gateways."
         }
       ]
     },
@@ -6748,16 +6771,37 @@
       "v1_url": "https://nubenetes.com/v1/eu-cloud-nordics/",
       "api_url": "https://nubenetes.com/api/categories/eu-cloud-nordics.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/eu-cloud-nordics.md",
-      "resource_count": 13,
-      "fresh_2025_2026_count": 13,
+      "resource_count": 14,
+      "fresh_2025_2026_count": 14,
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
         "[SOVEREIGN-EU]",
         "[HYPERVISOR]",
-        "[LLM]"
+        "[COMPLIANCE]",
+        "[DE FACTO STANDARD]",
+        "[LLM]",
+        "[SECURITY]",
+        "[SOVEREIGN-CLOUD]"
       ],
       "top_resources": [
+        {
+          "title": "Cyberinfo.no: Norsk Hendelsesdatabase og Levende Cybersikkerhetsinformasjon",
+          "url": "https://www.cyberinfo.no",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[COMPLIANCE]",
+            "[DE FACTO STANDARD]",
+            "[SECURITY]",
+            "[SOVEREIGN-CLOUD]",
+            "[SOVEREIGN-EU]"
+          ],
+          "summary": "Curator Insight: Zero-account, ad-free Norwegian and Nordic situational-awareness cybersecurity platform featuring a searchable incident database (Hendelsesdatabase), sector threat matrix, threat-actor tracking, and..."
+        },
         {
           "title": "Bahnhof Swedish Sovereign Cloud and Bunker Data Centers",
           "url": "https://bahnhof.se",
@@ -6813,21 +6857,6 @@
             "[SOVEREIGN-EU]"
           ],
           "summary": "Official Swedish public-sector digital authority issuing sovereign cloud procurement, security, and Schrems II compliance guidance across Sweden."
-        },
-        {
-          "title": "Elastx: Swedish 3-AZ Sovereign OpenStack Cloud",
-          "url": "https://elastx.se/en",
-          "year": "2026",
-          "stars": 3,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[EMERGING]",
-            "[HYPERVISOR]",
-            "[SOVEREIGN-EU]"
-          ],
-          "summary": "Swedish enterprise cloud running genuine 3-Availability-Zone OpenStack IaaS and Managed Kubernetes across three physically separated Stockholm data centers powered by 100% renewable hydro energy."
         }
       ]
     },
@@ -7035,16 +7064,37 @@
       "v1_url": "https://nubenetes.com/v1/eu-cloud-switzerland-dach/",
       "api_url": "https://nubenetes.com/api/categories/eu-cloud-switzerland-dach.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/eu-cloud-switzerland-dach.md",
-      "resource_count": 13,
-      "fresh_2025_2026_count": 13,
+      "resource_count": 14,
+      "fresh_2025_2026_count": 14,
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
         "[SOVEREIGN-EU]",
         "[HYPERVISOR]",
-        "[GPU]"
+        "[COMPLIANCE]",
+        "[DE FACTO STANDARD]",
+        "[GPU]",
+        "[SECURITY]",
+        "[SOVEREIGN-CLOUD]"
       ],
       "top_resources": [
+        {
+          "title": "Swiss Threat Watch: Live Register of Cyberattacks and Data Breaches in Switzerland",
+          "url": "https://swissthreatwatch.ch",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[COMPLIANCE]",
+            "[DE FACTO STANDARD]",
+            "[SECURITY]",
+            "[SOVEREIGN-CLOUD]",
+            "[SOVEREIGN-EU]"
+          ],
+          "summary": "Curator Insight: Independent Swiss cyber-threat intelligence portal delivering hourly-updated monitoring of publicly disclosed cyberattacks, data breaches, ransomware campaigns, and infostealer exposure across Swiss..."
+        },
         {
           "title": "Anexia World Wide Cloud (Austrian HQ)",
           "url": "https://anexia.com/en",
@@ -7101,19 +7151,6 @@
             "[GPU]"
           ],
           "summary": "Swiss National Supercomputing Centre flagship NVIDIA Grace Hopper (GH200) system powering sovereign Swiss climate, biomedical, and open-weight AI research (Swiss AI Initiative)."
-        },
-        {
-          "title": "Equinix Switzerland IBX Data Centers (Zurich and Geneva)",
-          "url": "https://www.equinix.com/data-centers/europe-colocation/switzerland-colocation",
-          "year": "2026",
-          "stars": 3,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[EMERGING]"
-          ],
-          "summary": "Carrier-neutral Swiss colocation facilities serving Zurich private banking and Geneva international organizations with direct Fabric on-ramps."
         }
       ]
     },
@@ -7126,15 +7163,35 @@
       "v1_url": "https://nubenetes.com/v1/eu-cloud-uk/",
       "api_url": "https://nubenetes.com/api/categories/eu-cloud-uk.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/eu-cloud-uk.md",
-      "resource_count": 13,
-      "fresh_2025_2026_count": 13,
+      "resource_count": 14,
+      "fresh_2025_2026_count": 14,
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
         "[SOVEREIGN-EU]",
-        "[GPU]"
+        "[COMPLIANCE]",
+        "[DE FACTO STANDARD]",
+        "[GPU]",
+        "[SECURITY]",
+        "[SOVEREIGN-CLOUD]"
       ],
       "top_resources": [
+        {
+          "title": "UK Data Breach Tracker: Public Record of Confirmed UK Breaches and ICO Enforcement",
+          "url": "https://ukdatabreachtracker.co.uk",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[COMPLIANCE]",
+            "[DE FACTO STANDARD]",
+            "[SECURITY]",
+            "[SOVEREIGN-CLOUD]"
+          ],
+          "summary": "Curator Insight: Independent UK public record unifying confirmed organizational data breaches with UK ICO fines, enforcement notices, and reprimands for vendor risk, NCSC governance, and UK GDPR compliance teams...."
+        },
         {
           "title": "ANS Group UK Sovereign Cloud and Digital Transformation",
           "url": "https://www.ans.co.uk",
@@ -7190,19 +7247,6 @@
             "[EMERGING]"
           ],
           "summary": "Joint venture between the UK Cabinet Office and Ark Data Centres providing high-efficiency, security-cleared sovereign colocation halls for UK central government departments and public bodies."
-        },
-        {
-          "title": "Equinix UK Data Centers (London Docklands, Slough and Manchester)",
-          "url": "https://www.equinix.com/data-centers/europe-colocation/united-kingdom-colocation/london-data-centers",
-          "year": "2026",
-          "stars": 3,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[EMERGING]"
-          ],
-          "summary": "Neutral British colocation network spanning the Slough Trading Estate low-latency cluster, London Docklands, and Manchester regional resilience nodes."
         }
       ]
     },
@@ -7314,16 +7358,36 @@
       "v1_url": "https://nubenetes.com/v1/eu-sovereign-cloud/",
       "api_url": "https://nubenetes.com/api/categories/eu-sovereign-cloud.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/eu-sovereign-cloud.md",
-      "resource_count": 17,
-      "fresh_2025_2026_count": 17,
+      "resource_count": 18,
+      "fresh_2025_2026_count": 18,
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
         "[SOVEREIGN-EU]",
         "[COMMUNITY-TOOL]",
-        "[HYPERVISOR]"
+        "[COMPLIANCE]",
+        "[DE FACTO STANDARD]",
+        "[HYPERVISOR]",
+        "[SECURITY]",
+        "[SOVEREIGN-CLOUD]"
       ],
       "top_resources": [
+        {
+          "title": "EuRepoC: European Repository of Cyber Incidents",
+          "url": "https://eurepoc.eu",
+          "year": "2026",
+          "stars": 5,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[COMPLIANCE]",
+            "[DE FACTO STANDARD]",
+            "[SECURITY]",
+            "[SOVEREIGN-CLOUD]"
+          ],
+          "summary": "Curator Insight: Premier open-access pan-European cyber-incident repository serving CISOs, SOC architects, and NIS2/DORA risk leaders tracking geopolitical and critical-infrastructure attacks across the EU. Live..."
+        },
         {
           "title": "AWS European Sovereign Cloud (Brandenburg Baseline)",
           "url": "https://aws.amazon.com/compliance/europe-digital-sovereignty",
@@ -7377,20 +7441,6 @@
             "[EMERGING]"
           ],
           "summary": "Trade association of European cloud infrastructure providers driving fair software licensing principles, GDPR Data Protection Code of Conduct compliance, and anti-lock-in cloud portability standards."
-        },
-        {
-          "title": "Data Transfer Agent (DTA): Open-Source Implementation of EN 18235 Trusted Data Transactions",
-          "url": "https://gaia-x.eu/data-transfer-agent-dta-the-open-source-software-component-enabling-the-implementation-of-the-harmonised-european-standard-en-18235-on-trusted-data-transactions-tdt",
-          "year": "2026",
-          "stars": 3,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[EMERGING]",
-            "[SOVEREIGN-EU]"
-          ],
-          "summary": "Gaia-X releases the Apache 2.0 Data Transfer Agent (DTA), a lightweight open-source data plane implementing the European EN 18235 Trusted Data Transactions standard."
         }
       ]
     },

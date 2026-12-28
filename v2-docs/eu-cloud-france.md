@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "France Sovereign Cloud and Private Data Centers"
 dimension: "European Sovereign Cloud & Private DCs"
-resource_count: 20
-fresh_2025_2026_count: 20
+resource_count: 21
+fresh_2025_2026_count: 21
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/eu-cloud-france.md"
@@ -15,7 +15,7 @@ search:
 # France Sovereign Cloud and Private Data Centers
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=European%20Sovereign%20Cloud%20%26%20Private%20DCs" title="Explore all European Sovereign Cloud &amp; Private DCs categories">European Sovereign Cloud &amp; Private DCs</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>20</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>20</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 20 Links ↓</a><a class="v2-intel-v1" href="/v1/eu-cloud-france/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=European%20Sovereign%20Cloud%20%26%20Private%20DCs" title="Explore all European Sovereign Cloud &amp; Private DCs categories">European Sovereign Cloud &amp; Private DCs</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>21</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>21</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 21 Links ↓</a><a class="v2-intel-v1" href="/v1/eu-cloud-france/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 !!! abstract "Deep-Dive Topic Pages"
@@ -83,6 +83,9 @@ France has built Europe's most stringent legal and architectural sovereignty eco
   - **(2026)** [OVHcloud Public Cloud and Bare Metal](https://www.ovhcloud.com/en-ie) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Europe's largest homegrown cloud provider (Roubaix, France) offering 3-AZ Paris region, SecNumCloud-qualified Bare Metal/Hosted Private Cloud, zero egress fees on Public Cloud/Metal, and sovereign S3/KMS.
   - **(2026)** [S3NS Trusted Cloud (Thales and Google)](https://www.s3ns.io/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — French trusted-cloud joint venture coupling Thales sovereign operational control and encryption custody with Google Cloud infrastructure.
   - **(2026)** [Scaleway Cloud Platform (Iliad Group)](https://github.com/scaleway) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — French developer-first sovereign cloud offering 3-AZ Paris/Amsterdam/Warsaw regions, Kubernetes Kapsule and multi-cloud Kosmos, Managed Databases, and one of Europe's largest public catalogs of NVIDIA H100/B200/L4 GPUs and Serverless AI Endpoints.
+## National Compliance And Breach Intelligence
+
+  - **(2026)** [==Bonjour la fuite: Registre Public des Fuites de Donnees en France==](https://bonjourlafuite.eu.org) <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> <span class='md-tag md-tag--warning'>[FRENCH CONTENT]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag v2-tag-hidden' hidden>[DRP-RESILIENCE]</span> <span class='md-tag v2-tag-hidden' hidden>[SECURITY]</span> <span class='md-tag v2-tag-hidden' hidden>[SOVEREIGN-CLOUD]</span> — Curator Insight: France's flagship citizen-led, open-source public registry of corporate and public-administration data leaks ([Framagit: aeris/bonjour-la-fuite](https://framagit.org/aeris/bonjour-la-fuite)), directly equivalent in spirit to Spain's brechas.es for French DevSecOps and SecNumCloud/GDPR supply-chain due diligence. Live Grounding: Tracks 886+ confirmed and credibly claimed French personal-data breaches with exposed-field taxonomies, source citations, GPG-signed submissions, and a live Atom feed (https://bonjourlafuite.eu.org/feed.xml).
 ## Private Colocation Marseille Subsea Hub And Sovereign AI In France
 
   - **(2026)** [DATA4 European Sovereign Data Center Campuses (Paris-Saclay)](https://www.data4group.com/en/european-data-centers-data4-campus) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — French-headquartered hyperscale and sovereign colocation operator anchored by its flagship multi-campus hub in Marcoussis (Paris-Saclay) supplying renewable power and liquid-ready AI capacity.
@@ -103,5 +106,5 @@ France has built Europe's most stringent legal and architectural sovereignty eco
 ---
 💡 **Explore Related:** [EU Sovereign Cloud Overview & TCO](./eu-sovereign-cloud.md) | [Spain Sovereign Cloud & Private DCs](./eu-cloud-spain.md) | [Germany Sovereign Cloud & Private DCs](./eu-cloud-germany.md)
 
-🔗 **See Also:** [Demos](./demos.md) | [DevOps](./devops.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [Demos](./demos.md)
 

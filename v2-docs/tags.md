@@ -16,18 +16,18 @@ search:
   <div class="nb-hub-controls__top">
     <div class="v2-search-wrapper">
       <label for="nb-tags-search" class="visually-hidden">Filter technical tags</label>
-      <input type="search" id="nb-tags-search" class="v2-search-input" placeholder="Filter 149 technical tags (e.g. ebpf, mcp, rag, sovereign, gpu, spanish)..." autocomplete="off" />
+      <input type="search" id="nb-tags-search" class="v2-search-input" placeholder="Filter 151 technical tags (e.g. ebpf, mcp, rag, sovereign, gpu, spanish)..." autocomplete="off" />
       <kbd class="v2-shortcut-hint" aria-hidden="true">/</kbd>
       <button type="button" id="nb-tags-clear" class="v2-search-clear" hidden aria-label="Clear search">&times;</button>
     </div>
-    <span class="nb-hub-status" role="status" aria-live="polite">Showing <strong id="nb-tags-visible">149</strong> of <strong id="nb-tags-total">149</strong> tags</span>
+    <span class="nb-hub-status" role="status" aria-live="polite">Showing <strong id="nb-tags-visible">151</strong> of <strong id="nb-tags-total">151</strong> tags</span>
     <button type="button" id="nb-tags-reset" class="v2-reset-btn" hidden>Reset</button>
   </div>
   <div class="nb-tags-pills" role="toolbar" focusgroup="toolbar wrap" aria-label="Filter tags by taxonomy group">
-    <button type="button" class="v2-pill active" data-tag-filter="all" aria-pressed="true"><span class="v2-pill-label">All Tags</span><span class="v2-pill-count">149</span></button>
+    <button type="button" class="v2-pill active" data-tag-filter="all" aria-pressed="true"><span class="v2-pill-label">All Tags</span><span class="v2-pill-count">151</span></button>
     <button type="button" class="v2-pill" data-tag-filter="maturity" aria-pressed="false"><span class="v2-pill-label">Maturity &amp; Quality</span><span class="v2-pill-count">8</span></button>
-    <button type="button" class="v2-pill" data-tag-filter="domain" aria-pressed="false"><span class="v2-pill-label">Technical Domains</span><span class="v2-pill-count">140</span></button>
-    <button type="button" class="v2-pill" data-tag-filter="language" aria-pressed="false"><span class="v2-pill-label">Languages</span><span class="v2-pill-count">1</span></button>
+    <button type="button" class="v2-pill" data-tag-filter="domain" aria-pressed="false"><span class="v2-pill-label">Technical Domains</span><span class="v2-pill-count">141</span></button>
+    <button type="button" class="v2-pill" data-tag-filter="language" aria-pressed="false"><span class="v2-pill-label">Languages</span><span class="v2-pill-count">2</span></button>
   </div>
 </div>
 
@@ -44,10 +44,10 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 <a class="v2-heat-tag v2-heat-3" href="#ai" data-tag-kind="domain" data-tag-slug="ai" title="64 resources">AI<span class="v2-heat-n">64</span></a>
 <a class="v2-heat-tag v2-heat-3" href="#ai-agents" data-tag-kind="domain" data-tag-slug="ai-agents" title="103 resources">Ai-Agents<span class="v2-heat-n">103</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#ai-driven-defense" data-tag-kind="domain" data-tag-slug="ai-driven-defense" title="3 resources">Ai-Driven-Defense<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#ai-factory" data-tag-kind="domain" data-tag-slug="ai-factory" title="6 resources">Ai-Factory<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#ai-factory" data-tag-kind="domain" data-tag-slug="ai-factory" title="6 resources">Ai-Factory<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#ai-infrastructure" data-tag-kind="domain" data-tag-slug="ai-infrastructure" title="7 resources">Ai-Infrastructure<span class="v2-heat-n">7</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#ai-platform" data-tag-kind="domain" data-tag-slug="ai-platform" title="10 resources">Ai-Platform<span class="v2-heat-n">10</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#ai-safety" data-tag-kind="domain" data-tag-slug="ai-safety" title="6 resources">Ai-Safety<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#ai-safety" data-tag-kind="domain" data-tag-slug="ai-safety" title="6 resources">Ai-Safety<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#ai-security" data-tag-kind="domain" data-tag-slug="ai-security" title="3 resources">Ai-Security<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#aiops" data-tag-kind="domain" data-tag-slug="aiops" title="4 resources">Aiops<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#analytics" data-tag-kind="domain" data-tag-slug="analytics" title="3 resources">Analytics<span class="v2-heat-n">3</span></a>
@@ -56,9 +56,9 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 <a class="v2-heat-tag v2-heat-1" href="#asr" data-tag-kind="domain" data-tag-slug="asr" title="4 resources">Asr<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#automation" data-tag-kind="domain" data-tag-slug="automation" title="11 resources">Automation<span class="v2-heat-n">11</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#autoscaling" data-tag-kind="domain" data-tag-slug="autoscaling" title="4 resources">Autoscaling<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#aws" data-tag-kind="domain" data-tag-slug="aws" title="6 resources">AWS<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#aws" data-tag-kind="domain" data-tag-slug="aws" title="6 resources">AWS<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#aws-trainium" data-tag-kind="domain" data-tag-slug="aws-trainium" title="4 resources">Aws-Trainium<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-2" href="#azure" data-tag-kind="domain" data-tag-slug="azure" title="27 resources">Azure<span class="v2-heat-n">27</span></a>
+<a class="v2-heat-tag v2-heat-3" href="#azure" data-tag-kind="domain" data-tag-slug="azure" title="27 resources">Azure<span class="v2-heat-n">27</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#benchmarking" data-tag-kind="domain" data-tag-slug="benchmarking" title="9 resources">Benchmarking<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#capi" data-tag-kind="domain" data-tag-slug="capi" title="3 resources">Capi<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-4" href="#case-study" data-tag-kind="maturity" data-tag-slug="case-study" title="185 resources">Case Study<span class="v2-heat-n">185</span></a>
@@ -66,35 +66,35 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 <a class="v2-heat-tag v2-heat-3" href="#cloud-ai" data-tag-kind="domain" data-tag-slug="cloud-ai" title="106 resources">CLOUD-AI<span class="v2-heat-n">106</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#code-generation" data-tag-kind="domain" data-tag-slug="code-generation" title="3 resources">Code-Generation<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-6" href="#community-tool" data-tag-kind="maturity" data-tag-slug="community-tool" title="8224 resources">Community-Tool<span class="v2-heat-n">8224</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#compliance" data-tag-kind="domain" data-tag-slug="compliance" title="4 resources">Compliance<span class="v2-heat-n">4</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#compliance" data-tag-kind="domain" data-tag-slug="compliance" title="12 resources">Compliance<span class="v2-heat-n">12</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#computer-use" data-tag-kind="domain" data-tag-slug="computer-use" title="3 resources">Computer-Use<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#computer-vision" data-tag-kind="domain" data-tag-slug="computer-vision" title="5 resources">Computer-Vision<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#computer-vision" data-tag-kind="domain" data-tag-slug="computer-vision" title="5 resources">Computer-Vision<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#cuda" data-tag-kind="domain" data-tag-slug="cuda" title="12 resources">Cuda<span class="v2-heat-n">12</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#data" data-tag-kind="domain" data-tag-slug="data" title="21 resources">Data<span class="v2-heat-n">21</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#data-center" data-tag-kind="domain" data-tag-slug="data-center" title="4 resources">Data-Center<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#data-engineering" data-tag-kind="domain" data-tag-slug="data-engineering" title="6 resources">Data-Engineering<span class="v2-heat-n">6</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#data-platform" data-tag-kind="domain" data-tag-slug="data-platform" title="5 resources">Data-Platform<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#data-engineering" data-tag-kind="domain" data-tag-slug="data-engineering" title="6 resources">Data-Engineering<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#data-platform" data-tag-kind="domain" data-tag-slug="data-platform" title="5 resources">Data-Platform<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#databricks" data-tag-kind="domain" data-tag-slug="databricks" title="3 resources">Databricks<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-5" href="#de-facto-standard" data-tag-kind="maturity" data-tag-slug="de-facto-standard" title="1376 resources">De Facto Standard<span class="v2-heat-n">1376</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#devsecops" data-tag-kind="domain" data-tag-slug="devsecops" title="5 resources">Devsecops<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#digital-twin" data-tag-kind="domain" data-tag-slug="digital-twin" title="5 resources">Digital-Twin<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-5" href="#de-facto-standard" data-tag-kind="maturity" data-tag-slug="de-facto-standard" title="1384 resources">De Facto Standard<span class="v2-heat-n">1384</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#devsecops" data-tag-kind="domain" data-tag-slug="devsecops" title="5 resources">Devsecops<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#digital-twin" data-tag-kind="domain" data-tag-slug="digital-twin" title="5 resources">Digital-Twin<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#distributed-training" data-tag-kind="domain" data-tag-slug="distributed-training" title="3 resources">Distributed-Training<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-2" href="#documentation" data-tag-kind="domain" data-tag-slug="documentation" title="29 resources">Documentation<span class="v2-heat-n">29</span></a>
+<a class="v2-heat-tag v2-heat-3" href="#documentation" data-tag-kind="domain" data-tag-slug="documentation" title="29 resources">Documentation<span class="v2-heat-n">29</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#dra" data-tag-kind="domain" data-tag-slug="dra" title="3 resources">Dra<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-4" href="#drp-resilience" data-tag-kind="domain" data-tag-slug="drp-resilience" title="269 resources">DRP-RESILIENCE<span class="v2-heat-n">269</span></a>
+<a class="v2-heat-tag v2-heat-4" href="#drp-resilience" data-tag-kind="domain" data-tag-slug="drp-resilience" title="270 resources">DRP-RESILIENCE<span class="v2-heat-n">270</span></a>
 <a class="v2-heat-tag v2-heat-3" href="#ebpf" data-tag-kind="domain" data-tag-slug="ebpf" title="84 resources">EBPF<span class="v2-heat-n">84</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#edge-ai" data-tag-kind="domain" data-tag-slug="edge-ai" title="9 resources">Edge-Ai<span class="v2-heat-n">9</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#edge-computing" data-tag-kind="domain" data-tag-slug="edge-computing" title="5 resources">Edge-Computing<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#edge-computing" data-tag-kind="domain" data-tag-slug="edge-computing" title="5 resources">Edge-Computing<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#embeddings" data-tag-kind="domain" data-tag-slug="embeddings" title="4 resources">Embeddings<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-5" href="#emerging" data-tag-kind="maturity" data-tag-slug="emerging" title="969 resources">Emerging<span class="v2-heat-n">969</span></a>
 <a class="v2-heat-tag v2-heat-5" href="#enterprise-stable" data-tag-kind="maturity" data-tag-slug="enterprise-stable" title="1403 resources">Enterprise-Stable<span class="v2-heat-n">1403</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#etcd" data-tag-kind="domain" data-tag-slug="etcd" title="3 resources">Etcd<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#evaluation" data-tag-kind="domain" data-tag-slug="evaluation" title="10 resources">Evaluation<span class="v2-heat-n">10</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#fde" data-tag-kind="domain" data-tag-slug="fde" title="11 resources">FDE<span class="v2-heat-n">11</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#fine-tuning" data-tag-kind="domain" data-tag-slug="fine-tuning" title="5 resources">Fine-Tuning<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#fine-tuning" data-tag-kind="domain" data-tag-slug="fine-tuning" title="5 resources">Fine-Tuning<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#finops" data-tag-kind="domain" data-tag-slug="finops" title="17 resources">Finops<span class="v2-heat-n">17</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#foundation-models" data-tag-kind="domain" data-tag-slug="foundation-models" title="5 resources">Foundation-Models<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#french-content" data-tag-kind="language" data-tag-slug="french-content" title="3 resources">French<span class="v2-heat-n">3</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#foundation-models" data-tag-kind="domain" data-tag-slug="foundation-models" title="5 resources">Foundation-Models<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#french-content" data-tag-kind="language" data-tag-slug="french-content" title="4 resources">French<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#git" data-tag-kind="domain" data-tag-slug="git" title="4 resources">Git<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#github-actions" data-tag-kind="domain" data-tag-slug="github-actions" title="3 resources">Github-Actions<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#gitops" data-tag-kind="domain" data-tag-slug="gitops" title="4 resources">GITOPS<span class="v2-heat-n">4</span></a>
@@ -106,29 +106,29 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 <a class="v2-heat-tag v2-heat-1" href="#gpu-orchestration" data-tag-kind="domain" data-tag-slug="gpu-orchestration" title="3 resources">Gpu-Orchestration<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-5" href="#guide" data-tag-kind="maturity" data-tag-slug="guide" title="1263 resources">Guide<span class="v2-heat-n">1263</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#hardware" data-tag-kind="domain" data-tag-slug="hardware" title="9 resources">Hardware<span class="v2-heat-n">9</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#hardware-acceleration" data-tag-kind="domain" data-tag-slug="hardware-acceleration" title="6 resources">Hardware-Acceleration<span class="v2-heat-n">6</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#harness" data-tag-kind="domain" data-tag-slug="harness" title="6 resources">Harness<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#hardware-acceleration" data-tag-kind="domain" data-tag-slug="hardware-acceleration" title="6 resources">Hardware-Acceleration<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#harness" data-tag-kind="domain" data-tag-slug="harness" title="6 resources">Harness<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#headlamp" data-tag-kind="domain" data-tag-slug="headlamp" title="4 resources">Headlamp<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#healthcare" data-tag-kind="domain" data-tag-slug="healthcare" title="3 resources">Healthcare<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#hpc" data-tag-kind="domain" data-tag-slug="hpc" title="4 resources">Hpc<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-3" href="#hypervisor" data-tag-kind="domain" data-tag-slug="hypervisor" title="129 resources">HYPERVISOR<span class="v2-heat-n">129</span></a>
+<a class="v2-heat-tag v2-heat-4" href="#hypervisor" data-tag-kind="domain" data-tag-slug="hypervisor" title="129 resources">HYPERVISOR<span class="v2-heat-n">129</span></a>
 <a class="v2-heat-tag v2-heat-3" href="#iac" data-tag-kind="domain" data-tag-slug="iac" title="61 resources">IAC<span class="v2-heat-n">61</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#inference-optimization" data-tag-kind="domain" data-tag-slug="inference-optimization" title="3 resources">Inference-Optimization<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#infrastructure" data-tag-kind="domain" data-tag-slug="infrastructure" title="4 resources">Infrastructure<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#knowledge-graph" data-tag-kind="domain" data-tag-slug="knowledge-graph" title="5 resources">Knowledge-Graph<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#knowledge-graph" data-tag-kind="domain" data-tag-slug="knowledge-graph" title="5 resources">Knowledge-Graph<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-3" href="#kubernetes" data-tag-kind="domain" data-tag-slug="kubernetes" title="42 resources">Kubernetes<span class="v2-heat-n">42</span></a>
 <a class="v2-heat-tag v2-heat-3" href="#lakehouse" data-tag-kind="domain" data-tag-slug="lakehouse" title="52 resources">Lakehouse<span class="v2-heat-n">52</span></a>
-<a class="v2-heat-tag v2-heat-4" href="#legacy" data-tag-kind="maturity" data-tag-slug="legacy" title="678 resources">Legacy<span class="v2-heat-n">678</span></a>
+<a class="v2-heat-tag v2-heat-5" href="#legacy" data-tag-kind="maturity" data-tag-slug="legacy" title="678 resources">Legacy<span class="v2-heat-n">678</span></a>
 <a class="v2-heat-tag v2-heat-4" href="#llm" data-tag-kind="domain" data-tag-slug="llm" title="304 resources">LLM<span class="v2-heat-n">304</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#llm-ops" data-tag-kind="domain" data-tag-slug="llm-ops" title="3 resources">Llm-Ops<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#llmops" data-tag-kind="domain" data-tag-slug="llmops" title="6 resources">Llmops<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#llmops" data-tag-kind="domain" data-tag-slug="llmops" title="6 resources">Llmops<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#lora" data-tag-kind="domain" data-tag-slug="lora" title="3 resources">Lora<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#machine-learning" data-tag-kind="domain" data-tag-slug="machine-learning" title="4 resources">Machine-Learning<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-4" href="#mcp" data-tag-kind="domain" data-tag-slug="mcp" title="330 resources">MCP<span class="v2-heat-n">330</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#memory" data-tag-kind="domain" data-tag-slug="memory" title="6 resources">Memory<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#memory" data-tag-kind="domain" data-tag-slug="memory" title="6 resources">Memory<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#memory-management" data-tag-kind="domain" data-tag-slug="memory-management" title="4 resources">Memory-Management<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#metrics" data-tag-kind="domain" data-tag-slug="metrics" title="3 resources">Metrics<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#microservices" data-tag-kind="domain" data-tag-slug="microservices" title="6 resources">Microservices<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#microservices" data-tag-kind="domain" data-tag-slug="microservices" title="6 resources">Microservices<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-3" href="#mlops" data-tag-kind="domain" data-tag-slug="mlops" title="102 resources">MLOPS<span class="v2-heat-n">102</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#moe" data-tag-kind="domain" data-tag-slug="moe" title="12 resources">Moe<span class="v2-heat-n">12</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#multi-cloud" data-tag-kind="domain" data-tag-slug="multi-cloud" title="3 resources">Multi-Cloud<span class="v2-heat-n">3</span></a>
@@ -136,21 +136,22 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 <a class="v2-heat-tag v2-heat-1" href="#nemotron" data-tag-kind="domain" data-tag-slug="nemotron" title="3 resources">Nemotron<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-3" href="#neocloud" data-tag-kind="domain" data-tag-slug="neocloud" title="110 resources">Neocloud<span class="v2-heat-n">110</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#networking" data-tag-kind="domain" data-tag-slug="networking" title="15 resources">Networking<span class="v2-heat-n">15</span></a>
+<a class="v2-heat-tag v2-heat-1" href="#norwegian-content" data-tag-kind="language" data-tag-slug="norwegian-content" title="2 resources">Norwegian<span class="v2-heat-n">2</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#nutanix" data-tag-kind="domain" data-tag-slug="nutanix" title="21 resources">Nutanix<span class="v2-heat-n">21</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#observability" data-tag-kind="domain" data-tag-slug="observability" title="10 resources">Observability<span class="v2-heat-n">10</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#ocr" data-tag-kind="domain" data-tag-slug="ocr" title="3 resources">Ocr<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#okf" data-tag-kind="domain" data-tag-slug="okf" title="8 resources">OKF<span class="v2-heat-n">8</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#open-science" data-tag-kind="domain" data-tag-slug="open-science" title="3 resources">Open-Science<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#open-source" data-tag-kind="domain" data-tag-slug="open-source" title="5 resources">Open-Source<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#open-weights" data-tag-kind="domain" data-tag-slug="open-weights" title="5 resources">Open-Weights<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#open-source" data-tag-kind="domain" data-tag-slug="open-source" title="5 resources">Open-Source<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#open-weights" data-tag-kind="domain" data-tag-slug="open-weights" title="5 resources">Open-Weights<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#openusd" data-tag-kind="domain" data-tag-slug="openusd" title="3 resources">Openusd<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#optimization" data-tag-kind="domain" data-tag-slug="optimization" title="5 resources">Optimization<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#optimization" data-tag-kind="domain" data-tag-slug="optimization" title="5 resources">Optimization<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#orchestration" data-tag-kind="domain" data-tag-slug="orchestration" title="3 resources">Orchestration<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#performance" data-tag-kind="domain" data-tag-slug="performance" title="8 resources">Performance<span class="v2-heat-n">8</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#performance-optimization" data-tag-kind="domain" data-tag-slug="performance-optimization" title="5 resources">Performance-Optimization<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#performance-optimization" data-tag-kind="domain" data-tag-slug="performance-optimization" title="5 resources">Performance-Optimization<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#platform-engineering" data-tag-kind="domain" data-tag-slug="platform-engineering" title="4 resources">Platform-Engineering<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#profiling" data-tag-kind="domain" data-tag-slug="profiling" title="4 resources">Profiling<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#python" data-tag-kind="domain" data-tag-slug="python" title="5 resources">Python<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#python" data-tag-kind="domain" data-tag-slug="python" title="5 resources">Python<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#pytorch" data-tag-kind="domain" data-tag-slug="pytorch" title="7 resources">Pytorch<span class="v2-heat-n">7</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#quantization" data-tag-kind="domain" data-tag-slug="quantization" title="3 resources">Quantization<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-3" href="#rag" data-tag-kind="domain" data-tag-slug="rag" title="51 resources">RAG<span class="v2-heat-n">51</span></a>
@@ -158,18 +159,19 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 <a class="v2-heat-tag v2-heat-1" href="#reinforcement-learning" data-tag-kind="domain" data-tag-slug="reinforcement-learning" title="4 resources">Reinforcement-Learning<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#release" data-tag-kind="domain" data-tag-slug="release" title="3 resources">Release<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#research" data-tag-kind="domain" data-tag-slug="research" title="4 resources">Research<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#resource-management" data-tag-kind="domain" data-tag-slug="resource-management" title="5 resources">Resource-Management<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#resource-management" data-tag-kind="domain" data-tag-slug="resource-management" title="5 resources">Resource-Management<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#retail" data-tag-kind="domain" data-tag-slug="retail" title="3 resources">Retail<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#robotics" data-tag-kind="domain" data-tag-slug="robotics" title="13 resources">Robotics<span class="v2-heat-n">13</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#rust" data-tag-kind="domain" data-tag-slug="rust" title="7 resources">Rust<span class="v2-heat-n">7</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#scheduling" data-tag-kind="domain" data-tag-slug="scheduling" title="5 resources">Scheduling<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-3" href="#security" data-tag-kind="domain" data-tag-slug="security" title="40 resources">Security<span class="v2-heat-n">40</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#scheduling" data-tag-kind="domain" data-tag-slug="scheduling" title="5 resources">Scheduling<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-3" href="#security" data-tag-kind="domain" data-tag-slug="security" title="48 resources">Security<span class="v2-heat-n">48</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#serverless" data-tag-kind="domain" data-tag-slug="serverless" title="9 resources">Serverless<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#service-mesh" data-tag-kind="domain" data-tag-slug="service-mesh" title="3 resources">Service-Mesh<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#simulation" data-tag-kind="domain" data-tag-slug="simulation" title="9 resources">Simulation<span class="v2-heat-n">9</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#skills" data-tag-kind="domain" data-tag-slug="skills" title="6 resources">Skills<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#skills" data-tag-kind="domain" data-tag-slug="skills" title="6 resources">Skills<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#slm" data-tag-kind="domain" data-tag-slug="slm" title="3 resources">Slm<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-4" href="#sovereign-eu" data-tag-kind="domain" data-tag-slug="sovereign-eu" title="205 resources">SOVEREIGN-EU<span class="v2-heat-n">205</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#sovereign-cloud" data-tag-kind="domain" data-tag-slug="sovereign-cloud" title="9 resources">Sovereign-Cloud<span class="v2-heat-n">9</span></a>
+<a class="v2-heat-tag v2-heat-4" href="#sovereign-eu" data-tag-kind="domain" data-tag-slug="sovereign-eu" title="208 resources">SOVEREIGN-EU<span class="v2-heat-n">208</span></a>
 <a class="v2-heat-tag v2-heat-4" href="#spanish-content" data-tag-kind="maturity" data-tag-slug="spanish-content" title="215 resources">Spanish<span class="v2-heat-n">215</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#sre" data-tag-kind="domain" data-tag-slug="sre" title="14 resources">SRE<span class="v2-heat-n">14</span></a>
 <a class="v2-heat-tag v2-heat-2" href="#storage" data-tag-kind="domain" data-tag-slug="storage" title="11 resources">Storage<span class="v2-heat-n">11</span></a>
@@ -177,9 +179,9 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 <a class="v2-heat-tag v2-heat-2" href="#tensorrt" data-tag-kind="domain" data-tag-slug="tensorrt" title="9 resources">Tensorrt<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-3" href="#terraform" data-tag-kind="domain" data-tag-slug="terraform" title="44 resources">Terraform<span class="v2-heat-n">44</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#threat-intelligence" data-tag-kind="domain" data-tag-slug="threat-intelligence" title="3 resources">Threat-Intelligence<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#tool-calling" data-tag-kind="domain" data-tag-slug="tool-calling" title="6 resources">Tool-Calling<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#tool-calling" data-tag-kind="domain" data-tag-slug="tool-calling" title="6 resources">Tool-Calling<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#tooling" data-tag-kind="domain" data-tag-slug="tooling" title="4 resources">Tooling<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-1" href="#tools" data-tag-kind="domain" data-tag-slug="tools" title="6 resources">Tools<span class="v2-heat-n">6</span></a>
+<a class="v2-heat-tag v2-heat-2" href="#tools" data-tag-kind="domain" data-tag-slug="tools" title="6 resources">Tools<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#transformers" data-tag-kind="domain" data-tag-slug="transformers" title="4 resources">Transformers<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#tts" data-tag-kind="domain" data-tag-slug="tts" title="3 resources">Tts<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="#ui" data-tag-kind="domain" data-tag-slug="ui" title="4 resources">Ui<span class="v2-heat-n">4</span></a>
@@ -196,7 +198,7 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 
 ### Maturity and Quality
 
-1. [De Facto Standard](#de-facto-standard) (1376 resources)
+1. [De Facto Standard](#de-facto-standard) (1384 resources)
 1. [Enterprise-Stable](#enterprise-stable) (1403 resources)
 1. [Emerging](#emerging) (969 resources)
 1. [Guide](#guide) (1263 resources)
@@ -207,20 +209,20 @@ Bigger, warmer labels cover more resources. Click any label to jump to its secti
 
 ### Technical Domains
 
-[GPU](#gpu) (415) · [MCP](#mcp) (330) · [LLM](#llm) (304) · [DRP-RESILIENCE](#drp-resilience) (269) · [SOVEREIGN-EU](#sovereign-eu) (205) · [HYPERVISOR](#hypervisor) (129) · [Neocloud](#neocloud) (110) · [CLOUD-AI](#cloud-ai) (106) · [Ai-Agents](#ai-agents) (103) · [MLOPS](#mlops) (102) · [EBPF](#ebpf) (84) · [AI](#ai) (64) · [IAC](#iac) (61) · [Lakehouse](#lakehouse) (52) · [RAG](#rag) (51) · [Virtualization](#virtualization) (45) · [Terraform](#terraform) (44) · [Kubernetes](#kubernetes) (42) · [Security](#security) (40) · [Documentation](#documentation) (29) · [Azure](#azure) (27) · [Data](#data) (21) · [Nutanix](#nutanix) (21) · [Finops](#finops) (17) · [Networking](#networking) (15) · [SRE](#sre) (14) · [Robotics](#robotics) (13) · [Cuda](#cuda) (12) · [Moe](#moe) (12) · [Automation](#automation) (11) · [Ci-Cd](#ci-cd) (11) · [FDE](#fde) (11) · [Multimodal](#multimodal) (11) · [Storage](#storage) (11) · [Ai-Platform](#ai-platform) (10) · [Evaluation](#evaluation) (10) · [Observability](#observability) (10) · [Architecture](#architecture) (9) · [Benchmarking](#benchmarking) (9) · [Edge-Ai](#edge-ai) (9) · [Hardware](#hardware) (9) · [Serverless](#serverless) (9) · [Simulation](#simulation) (9) · [Tensorrt](#tensorrt) (9) · [OKF](#okf) (8) · [Performance](#performance) (8) · [Ai-Infrastructure](#ai-infrastructure) (7) · [Gpt-6](#gpt-6) (7) · [Pytorch](#pytorch) (7) · [Rust](#rust) (7) · [Ai-Factory](#ai-factory) (6) · [Ai-Safety](#ai-safety) (6) · [AWS](#aws) (6) · [Data-Engineering](#data-engineering) (6) · [Hardware-Acceleration](#hardware-acceleration) (6) · [Harness](#harness) (6) · [Llmops](#llmops) (6) · [Memory](#memory) (6) · [Microservices](#microservices) (6) · [Skills](#skills) (6) · [Tool-Calling](#tool-calling) (6) · [Tools](#tools) (6) · [Computer-Vision](#computer-vision) (5) · [Data-Platform](#data-platform) (5) · [Devsecops](#devsecops) (5) · [Digital-Twin](#digital-twin) (5) · [Edge-Computing](#edge-computing) (5) · [Fine-Tuning](#fine-tuning) (5) · [Foundation-Models](#foundation-models) (5) · [Knowledge-Graph](#knowledge-graph) (5) · [Open-Source](#open-source) (5) · [Open-Weights](#open-weights) (5) · [Optimization](#optimization) (5) · [Performance-Optimization](#performance-optimization) (5) · [Python](#python) (5) · [Resource-Management](#resource-management) (5) · [Scheduling](#scheduling) (5) · [Aiops](#aiops) (4) · [API](#api) (4) · [Asr](#asr) (4) · [Autoscaling](#autoscaling) (4) · [Aws-Trainium](#aws-trainium) (4) · [Compliance](#compliance) (4) · [Data-Center](#data-center) (4) · [Embeddings](#embeddings) (4) · [GITOPS](#gitops) (4) · [Git](#git) (4) · [Governance](#governance) (4) · [Gpu-Acceleration](#gpu-acceleration) (4) · [Headlamp](#headlamp) (4) · [Hpc](#hpc) (4) · [Infrastructure](#infrastructure) (4) · [Machine-Learning](#machine-learning) (4) · [Memory-Management](#memory-management) (4) · [Platform-Engineering](#platform-engineering) (4) · [Profiling](#profiling) (4) · [Reinforcement-Learning](#reinforcement-learning) (4) · [Research](#research) (4) · [Tooling](#tooling) (4) · [Transformers](#transformers) (4) · [Ui](#ui) (4) · [Voice-Ai](#voice-ai) (4) · [Waf](#waf) (4) · [Workflow-Automation](#workflow-automation) (4) · [Ai-Driven-Defense](#ai-driven-defense) (3) · [Ai-Security](#ai-security) (3) · [Analytics](#analytics) (3) · [Capi](#capi) (3) · [Code-Generation](#code-generation) (3) · [Computer-Use](#computer-use) (3) · [Databricks](#databricks) (3) · [Distributed-Training](#distributed-training) (3) · [Dra](#dra) (3) · [Etcd](#etcd) (3) · [Github-Actions](#github-actions) (3) · [Gpu-Optimization](#gpu-optimization) (3) · [Gpu-Orchestration](#gpu-orchestration) (3) · [Healthcare](#healthcare) (3) · [Inference-Optimization](#inference-optimization) (3) · [Llm-Ops](#llm-ops) (3) · [Lora](#lora) (3) · [Metrics](#metrics) (3) · [Multi-Cloud](#multi-cloud) (3) · [Nemotron](#nemotron) (3) · [Ocr](#ocr) (3) · [Open-Science](#open-science) (3) · [Openusd](#openusd) (3) · [Orchestration](#orchestration) (3) · [Quantization](#quantization) (3) · [Recommendation-Systems](#recommendation-systems) (3) · [Release](#release) (3) · [Retail](#retail) (3) · [Service-Mesh](#service-mesh) (3) · [Slm](#slm) (3) · [Supply-Chain](#supply-chain) (3) · [Threat-Intelligence](#threat-intelligence) (3) · [Tts](#tts) (3) · [Vlm](#vlm) (3) · [Vulnerability-Management](#vulnerability-management) (3) · [Zero-Trust](#zero-trust) (3)
+[GPU](#gpu) (415) · [MCP](#mcp) (330) · [LLM](#llm) (304) · [DRP-RESILIENCE](#drp-resilience) (270) · [SOVEREIGN-EU](#sovereign-eu) (208) · [HYPERVISOR](#hypervisor) (129) · [Neocloud](#neocloud) (110) · [CLOUD-AI](#cloud-ai) (106) · [Ai-Agents](#ai-agents) (103) · [MLOPS](#mlops) (102) · [EBPF](#ebpf) (84) · [AI](#ai) (64) · [IAC](#iac) (61) · [Lakehouse](#lakehouse) (52) · [RAG](#rag) (51) · [Security](#security) (48) · [Virtualization](#virtualization) (45) · [Terraform](#terraform) (44) · [Kubernetes](#kubernetes) (42) · [Documentation](#documentation) (29) · [Azure](#azure) (27) · [Data](#data) (21) · [Nutanix](#nutanix) (21) · [Finops](#finops) (17) · [Networking](#networking) (15) · [SRE](#sre) (14) · [Robotics](#robotics) (13) · [Compliance](#compliance) (12) · [Cuda](#cuda) (12) · [Moe](#moe) (12) · [Automation](#automation) (11) · [Ci-Cd](#ci-cd) (11) · [FDE](#fde) (11) · [Multimodal](#multimodal) (11) · [Storage](#storage) (11) · [Ai-Platform](#ai-platform) (10) · [Evaluation](#evaluation) (10) · [Observability](#observability) (10) · [Architecture](#architecture) (9) · [Benchmarking](#benchmarking) (9) · [Edge-Ai](#edge-ai) (9) · [Hardware](#hardware) (9) · [Serverless](#serverless) (9) · [Simulation](#simulation) (9) · [Sovereign-Cloud](#sovereign-cloud) (9) · [Tensorrt](#tensorrt) (9) · [OKF](#okf) (8) · [Performance](#performance) (8) · [Ai-Infrastructure](#ai-infrastructure) (7) · [Gpt-6](#gpt-6) (7) · [Pytorch](#pytorch) (7) · [Rust](#rust) (7) · [Ai-Factory](#ai-factory) (6) · [Ai-Safety](#ai-safety) (6) · [AWS](#aws) (6) · [Data-Engineering](#data-engineering) (6) · [Hardware-Acceleration](#hardware-acceleration) (6) · [Harness](#harness) (6) · [Llmops](#llmops) (6) · [Memory](#memory) (6) · [Microservices](#microservices) (6) · [Skills](#skills) (6) · [Tool-Calling](#tool-calling) (6) · [Tools](#tools) (6) · [Computer-Vision](#computer-vision) (5) · [Data-Platform](#data-platform) (5) · [Devsecops](#devsecops) (5) · [Digital-Twin](#digital-twin) (5) · [Edge-Computing](#edge-computing) (5) · [Fine-Tuning](#fine-tuning) (5) · [Foundation-Models](#foundation-models) (5) · [Knowledge-Graph](#knowledge-graph) (5) · [Open-Source](#open-source) (5) · [Open-Weights](#open-weights) (5) · [Optimization](#optimization) (5) · [Performance-Optimization](#performance-optimization) (5) · [Python](#python) (5) · [Resource-Management](#resource-management) (5) · [Scheduling](#scheduling) (5) · [Aiops](#aiops) (4) · [API](#api) (4) · [Asr](#asr) (4) · [Autoscaling](#autoscaling) (4) · [Aws-Trainium](#aws-trainium) (4) · [Data-Center](#data-center) (4) · [Embeddings](#embeddings) (4) · [GITOPS](#gitops) (4) · [Git](#git) (4) · [Governance](#governance) (4) · [Gpu-Acceleration](#gpu-acceleration) (4) · [Headlamp](#headlamp) (4) · [Hpc](#hpc) (4) · [Infrastructure](#infrastructure) (4) · [Machine-Learning](#machine-learning) (4) · [Memory-Management](#memory-management) (4) · [Platform-Engineering](#platform-engineering) (4) · [Profiling](#profiling) (4) · [Reinforcement-Learning](#reinforcement-learning) (4) · [Research](#research) (4) · [Tooling](#tooling) (4) · [Transformers](#transformers) (4) · [Ui](#ui) (4) · [Voice-Ai](#voice-ai) (4) · [Waf](#waf) (4) · [Workflow-Automation](#workflow-automation) (4) · [Ai-Driven-Defense](#ai-driven-defense) (3) · [Ai-Security](#ai-security) (3) · [Analytics](#analytics) (3) · [Capi](#capi) (3) · [Code-Generation](#code-generation) (3) · [Computer-Use](#computer-use) (3) · [Databricks](#databricks) (3) · [Distributed-Training](#distributed-training) (3) · [Dra](#dra) (3) · [Etcd](#etcd) (3) · [Github-Actions](#github-actions) (3) · [Gpu-Optimization](#gpu-optimization) (3) · [Gpu-Orchestration](#gpu-orchestration) (3) · [Healthcare](#healthcare) (3) · [Inference-Optimization](#inference-optimization) (3) · [Llm-Ops](#llm-ops) (3) · [Lora](#lora) (3) · [Metrics](#metrics) (3) · [Multi-Cloud](#multi-cloud) (3) · [Nemotron](#nemotron) (3) · [Ocr](#ocr) (3) · [Open-Science](#open-science) (3) · [Openusd](#openusd) (3) · [Orchestration](#orchestration) (3) · [Quantization](#quantization) (3) · [Recommendation-Systems](#recommendation-systems) (3) · [Release](#release) (3) · [Retail](#retail) (3) · [Service-Mesh](#service-mesh) (3) · [Slm](#slm) (3) · [Supply-Chain](#supply-chain) (3) · [Threat-Intelligence](#threat-intelligence) (3) · [Tts](#tts) (3) · [Vlm](#vlm) (3) · [Vulnerability-Management](#vulnerability-management) (3) · [Zero-Trust](#zero-trust) (3)
 
 ### Language and Format
 
 Resources indexed by their primary source language or document format.
 
-[French](#french-content) (3)
+[French](#french-content) (4) · [Norwegian](#norwegian-content) (2)
 
 <div class="v2-tag-section" data-tag-kind="maturity" data-tag-slug="de-facto-standard" data-tag-name="de facto standard" markdown="1">
 
 ## De Facto Standard {#de-facto-standard}
 
 <details markdown="1">
-<summary>Click to view top 60 of 1376 resources under De Facto Standard</summary>
+<summary>Click to view top 60 of 1384 resources under De Facto Standard</summary>
 
   - **(2026)** [==Google Agent Development Kit (ADK)==](https://github.com/google/adk-python) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI]</span> <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *Go to [Section](./GoogleCloudPlatform.md)*
   - **(2026)** [==github.com/backstage/backstage==](https://github.com/backstage/backstage) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — *Go to [Section](./devops.md)*
@@ -283,7 +285,7 @@ Resources indexed by their primary source language or document format.
   - **(2026)** [==joplin==](https://github.com/laurent22/joplin) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — *Go to [Section](./project-management-tools.md)*
   - **(2025)** [==Skills for Real Engineers==](https://github.com/mattpocock/skills) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — *Go to [Section](./ai.md)*
 
-*... and 1316 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
+*... and 1324 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>
@@ -1400,8 +1402,16 @@ Resources indexed by their primary source language or document format.
 ## Compliance {#compliance}
 
 <details markdown="1">
-<summary>Click to view 4 resources under Compliance</summary>
+<summary>Click to view 12 resources under Compliance</summary>
 
+  - **(2026)** [==DataLekt.nl: Overzicht van Cyberincidenten en Datalekken in Nederland==](https://datalekt.nl) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-CLOUD]</span> <span class='md-tag md-tag--warning'>[DUTCH CONTENT]</span> — *Go to [Section](./eu-cloud-benelux.md)*
+  - **(2026)** [==Bonjour la fuite: Registre Public des Fuites de Donnees en France==](https://bonjourlafuite.eu.org) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-CLOUD]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--warning'>[FRENCH CONTENT]</span> — *Go to [Section](./eu-cloud-france.md)*
+  - **(2026)** [==EuRepoC: European Repository of Cyber Incidents==](https://eurepoc.eu) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-CLOUD]</span> — *Go to [Section](./eu-sovereign-cloud.md)*
+  - **(2026)** [==GDPR Enforcement Tracker (Berlin): German and European Data Breach and Security Fines Database==](https://www.enforcementtracker.com) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-CLOUD]</span> — *Go to [Section](./eu-cloud-germany.md)*
+  - **(2026)** [==CERT-AGID: Portale Pubblico Campagne Malevole, Furti Dati e Incidenti Cyber in Italia==](https://cert-agid.gov.it) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-CLOUD]</span> <span class='md-tag md-tag--warning'>[ITALIAN CONTENT]</span> — *Go to [Section](./eu-cloud-italy.md)*
+  - **(2026)** [==Cyberinfo.no: Norsk Hendelsesdatabase og Levende Cybersikkerhetsinformasjon==](https://www.cyberinfo.no) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-CLOUD]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--warning'>[NORWEGIAN CONTENT]</span> — *Go to [Section](./eu-cloud-nordics.md)*
+  - **(2026)** [==Swiss Threat Watch: Live Register of Cyberattacks and Data Breaches in Switzerland==](https://swissthreatwatch.ch) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-CLOUD]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — *Go to [Section](./eu-cloud-switzerland-dach.md)*
+  - **(2026)** [==UK Data Breach Tracker: Public Record of Confirmed UK Breaches and ICO Enforcement==](https://ukdatabreachtracker.co.uk) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-CLOUD]</span> — *Go to [Section](./eu-cloud-uk.md)*
   - **(2026)** [==brechas.es: Registro Público de Brechas de Seguridad y Exposición de Datos en España==](https://brechas.es) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[MCP]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-CLOUD]</span> <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span> — *Go to [Section](./eu-cloud-spain.md)*
   - **(2026)** [**Fair use benefits everyone**](https://openai.com/index/fair-use-benefits-everyone) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-POLICY]</span> <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[FAIR-USE]</span> <span class='md-tag md-tag--primary'>[LEGAL]</span> — *Go to [Section](./ai-agents-mcp.md)*
   - **(2026)** [**Introducing the Australian Youth Safety Blueprint**](https://openai.com/index/australian-youth-safety-blueprint) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GENAI]</span> <span class='md-tag md-tag--primary'>[GOVERNANCE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[SAFETY]</span> — *Go to [Section](./ai-agents-mcp.md)*
@@ -1676,12 +1686,13 @@ Resources indexed by their primary source language or document format.
 ## DRP-RESILIENCE {#drp-resilience}
 
 <details markdown="1">
-<summary>Click to view top 60 of 269 resources under DRP-RESILIENCE</summary>
+<summary>Click to view top 60 of 270 resources under DRP-RESILIENCE</summary>
 
   - **(2023)** [==github.com/microsoft/ML-For-Beginners: Machine Learning for Beginners' - A Curriculum==](https://github.com/microsoft/ML-For-Beginners) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — *Go to [Section](./ai.md)*
   - **(2026)** [==Amazon SageMaker AI (HyperPod and Managed MLOps)==](https://aws.amazon.com/sagemaker/ai) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> — *Go to [Section](./aws.md)*
   - **(2026)** [==OPA Open Policy Agent 🌟==](https://www.openpolicyagent.org) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — *Go to [Section](./securityascode.md)*
   - **(2026)** [==confluent.io==](https://www.confluent.io) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — *Go to [Section](./message-queue.md)*
+  - **(2026)** [==Bonjour la fuite: Registre Public des Fuites de Donnees en France==](https://bonjourlafuite.eu.org) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-CLOUD]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--warning'>[FRENCH CONTENT]</span> — *Go to [Section](./eu-cloud-france.md)*
   - **(2025)** [==Kasten==](https://www.veeam.com/products/cloud/kubernetes-data-protection.html) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — *Go to [Section](./kubernetes-backup-migrations.md)*
   - **(2026)** [==Pulumi: Infrastructure as Code in Any Programming Language==](https://github.com/pulumi/pulumi) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — *Go to [Section](./iac.md)*
   - **(2025)** [==go-micro==](https://github.com/micro/go-micro) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — *Go to [Section](./golang.md)*
@@ -1737,9 +1748,8 @@ Resources indexed by their primary source language or document format.
   - **(2020)** [**How We Use Git at Microsoft**](https://learn.microsoft.com/en-us/devops/develop/git/what-is-git) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — *Go to [Section](./git.md)*
   - **(2020)** [**Disaster Recovery with AWS Managed Services, Part I: Single Region**](https://aws.amazon.com/blogs/architecture/disaster-recovery-with-aws-managed-services-part-i-single-region) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — *Go to [Section](./aws-backup.md)*
   - **(2020)** [**blog.alexellis.io: Get a public LoadBalancer for your private Kubernetes cluster 🌟**](https://blog.alexellis.io/ingress-for-your-local-kubernetes-cluster) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — *Go to [Section](./kubernetes-networking.md)*
-  - **(2016)** [**Amazon WorkMail – Now Generally Available**](https://aws.amazon.com/blogs/aws/amazon-workmail-now-generally-available) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — *Go to [Section](./aws-newfeatures.md)*
 
-*... and 209 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
+*... and 210 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>
@@ -1999,8 +2009,9 @@ Resources indexed by their primary source language or document format.
 ## French Content {#french-content}
 
 <details markdown="1">
-<summary>Click to view 3 resources under French Content</summary>
+<summary>Click to view 4 resources under French Content</summary>
 
+  - **(2026)** [==Bonjour la fuite: Registre Public des Fuites de Donnees en France==](https://bonjourlafuite.eu.org) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-CLOUD]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--warning'>[FRENCH CONTENT]</span> — *Go to [Section](./eu-cloud-france.md)*
   - **(2021)** [youtube: Ansible for beginners - by XavkiEn](https://www.youtube.com/playlist?list=PLWZKNB9waqIXEL-NIapWwIADPtkspe9vk) <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--warning'>[FRENCH CONTENT]</span> — *Go to [Section](./ansible.md)*
   - **(2021)** [youtube: Exercises / Monitoring : How to install node exporter 🌟](https://www.youtube.com/watch?v=NgRuap0MmZw) <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--warning'>[FRENCH CONTENT]</span> — *Go to [Section](./ansible.md)*
   - **(2021)** [arsouyes.org: PKCS, pem, der, key, crt,...](https://www.arsouyes.org/articles/2021/2021-06-21_PKCS_pem_der_key_crt) <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--warning'>[FRENCH CONTENT]</span> — *Go to [Section](./devsecops.md)*
@@ -3153,6 +3164,20 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
+<div class="v2-tag-section" data-tag-kind="language" data-tag-slug="norwegian-content" data-tag-name="norwegian content" markdown="1">
+
+## Norwegian Content {#norwegian-content}
+
+<details markdown="1">
+<summary>Click to view 2 resources under Norwegian Content</summary>
+
+  - **(2026)** [==Cyberinfo.no: Norsk Hendelsesdatabase og Levende Cybersikkerhetsinformasjon==](https://www.cyberinfo.no) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-CLOUD]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--warning'>[NORWEGIAN CONTENT]</span> — *Go to [Section](./eu-cloud-nordics.md)*
+  - **(2024)** [**learn.microsoft.com/nb-no: Delegate Azure role assignment management to others with conditions**](https://learn.microsoft.com/nb-no/azure/role-based-access-control/delegate-role-assignments-portal?tabs=template) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--warning'>[NORWEGIAN CONTENT]</span> — *Go to [Section](./azure.md)*
+
+</details>
+
+</div>
+
 <div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="nutanix" data-tag-name="nutanix" markdown="1">
 
 ## Nutanix {#nutanix}
@@ -3682,11 +3707,19 @@ Resources indexed by their primary source language or document format.
 ## Security {#security}
 
 <details markdown="1">
-<summary>Click to view 40 resources under Security</summary>
+<summary>Click to view 48 resources under Security</summary>
 
   - **(2026)** [==ECC (Everything Claude Code)==](https://github.com/affaan-m/ECC) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-AGENTS]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[HARNESS]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> — *Go to [Section](./agentic-ai-stack.md)*
   - **(2026)** [==bridgecrewio/checkov: Policy-as-Code Static Analysis for Terraform==](https://github.com/bridgecrewio/checkov) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag md-tag--primary'>[TERRAFORM]</span> — *Go to [Section](./kubernetes-tools.md)*
   - **(2026)** [==aquasecurity/trivy: Unified Security and Misconfiguration Scanner for Terraform==](https://github.com/aquasecurity/trivy) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag md-tag--primary'>[TERRAFORM]</span> — *Go to [Section](./devsecops.md)*
+  - **(2026)** [==DataLekt.nl: Overzicht van Cyberincidenten en Datalekken in Nederland==](https://datalekt.nl) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-CLOUD]</span> <span class='md-tag md-tag--warning'>[DUTCH CONTENT]</span> — *Go to [Section](./eu-cloud-benelux.md)*
+  - **(2026)** [==Bonjour la fuite: Registre Public des Fuites de Donnees en France==](https://bonjourlafuite.eu.org) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-CLOUD]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--warning'>[FRENCH CONTENT]</span> — *Go to [Section](./eu-cloud-france.md)*
+  - **(2026)** [==EuRepoC: European Repository of Cyber Incidents==](https://eurepoc.eu) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-CLOUD]</span> — *Go to [Section](./eu-sovereign-cloud.md)*
+  - **(2026)** [==GDPR Enforcement Tracker (Berlin): German and European Data Breach and Security Fines Database==](https://www.enforcementtracker.com) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-CLOUD]</span> — *Go to [Section](./eu-cloud-germany.md)*
+  - **(2026)** [==CERT-AGID: Portale Pubblico Campagne Malevole, Furti Dati e Incidenti Cyber in Italia==](https://cert-agid.gov.it) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-CLOUD]</span> <span class='md-tag md-tag--warning'>[ITALIAN CONTENT]</span> — *Go to [Section](./eu-cloud-italy.md)*
+  - **(2026)** [==Cyberinfo.no: Norsk Hendelsesdatabase og Levende Cybersikkerhetsinformasjon==](https://www.cyberinfo.no) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-CLOUD]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--warning'>[NORWEGIAN CONTENT]</span> — *Go to [Section](./eu-cloud-nordics.md)*
+  - **(2026)** [==Swiss Threat Watch: Live Register of Cyberattacks and Data Breaches in Switzerland==](https://swissthreatwatch.ch) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-CLOUD]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — *Go to [Section](./eu-cloud-switzerland-dach.md)*
+  - **(2026)** [==UK Data Breach Tracker: Public Record of Confirmed UK Breaches and ICO Enforcement==](https://ukdatabreachtracker.co.uk) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-CLOUD]</span> — *Go to [Section](./eu-cloud-uk.md)*
   - **(2026)** [==Nutanix Flow Virtual Networking and Network Security==](https://www.nutanix.com/products/flow) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> <span class='md-tag md-tag--primary'>[NETWORKING]</span> <span class='md-tag md-tag--primary'>[NUTANIX]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> — *Go to [Section](./nutanix.md)*
   - **(2025)** [==HashiCorp Terraform Language: Ephemeral Resources and Write-Only Arguments==](https://developer.hashicorp.com/terraform/language/resources/ephemeral) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag md-tag--primary'>[TERRAFORM]</span> — *Go to [Section](./terraform.md)*
   - **(2026)** [==brechas.es: Registro Público de Brechas de Seguridad y Exposición de Datos en España==](https://brechas.es) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[MCP]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-CLOUD]</span> <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span> — *Go to [Section](./eu-cloud-spain.md)*
@@ -3819,15 +3852,39 @@ Resources indexed by their primary source language or document format.
 
 </div>
 
+<div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="sovereign-cloud" data-tag-name="sovereign-cloud" markdown="1">
+
+## Sovereign-Cloud {#sovereign-cloud}
+
+<details markdown="1">
+<summary>Click to view 9 resources under Sovereign-Cloud</summary>
+
+  - **(2026)** [==DataLekt.nl: Overzicht van Cyberincidenten en Datalekken in Nederland==](https://datalekt.nl) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-CLOUD]</span> <span class='md-tag md-tag--warning'>[DUTCH CONTENT]</span> — *Go to [Section](./eu-cloud-benelux.md)*
+  - **(2026)** [==Bonjour la fuite: Registre Public des Fuites de Donnees en France==](https://bonjourlafuite.eu.org) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-CLOUD]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--warning'>[FRENCH CONTENT]</span> — *Go to [Section](./eu-cloud-france.md)*
+  - **(2026)** [==EuRepoC: European Repository of Cyber Incidents==](https://eurepoc.eu) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-CLOUD]</span> — *Go to [Section](./eu-sovereign-cloud.md)*
+  - **(2026)** [==GDPR Enforcement Tracker (Berlin): German and European Data Breach and Security Fines Database==](https://www.enforcementtracker.com) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-CLOUD]</span> — *Go to [Section](./eu-cloud-germany.md)*
+  - **(2026)** [==CERT-AGID: Portale Pubblico Campagne Malevole, Furti Dati e Incidenti Cyber in Italia==](https://cert-agid.gov.it) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-CLOUD]</span> <span class='md-tag md-tag--warning'>[ITALIAN CONTENT]</span> — *Go to [Section](./eu-cloud-italy.md)*
+  - **(2026)** [==Cyberinfo.no: Norsk Hendelsesdatabase og Levende Cybersikkerhetsinformasjon==](https://www.cyberinfo.no) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-CLOUD]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--warning'>[NORWEGIAN CONTENT]</span> — *Go to [Section](./eu-cloud-nordics.md)*
+  - **(2026)** [==Swiss Threat Watch: Live Register of Cyberattacks and Data Breaches in Switzerland==](https://swissthreatwatch.ch) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-CLOUD]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — *Go to [Section](./eu-cloud-switzerland-dach.md)*
+  - **(2026)** [==UK Data Breach Tracker: Public Record of Confirmed UK Breaches and ICO Enforcement==](https://ukdatabreachtracker.co.uk) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-CLOUD]</span> — *Go to [Section](./eu-cloud-uk.md)*
+  - **(2026)** [==brechas.es: Registro Público de Brechas de Seguridad y Exposición de Datos en España==](https://brechas.es) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[MCP]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-CLOUD]</span> <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span> — *Go to [Section](./eu-cloud-spain.md)*
+
+</details>
+
+</div>
+
 <div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="sovereign-eu" data-tag-name="sovereign-eu" markdown="1">
 
 ## SOVEREIGN-EU {#sovereign-eu}
 
 <details markdown="1">
-<summary>Click to view top 60 of 205 resources under SOVEREIGN-EU</summary>
+<summary>Click to view top 60 of 208 resources under SOVEREIGN-EU</summary>
 
   - **(2026)** [==Red Hat OpenShift AI (RHOAI)==](https://www.redhat.com/en/products/ai/openshift-ai) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — *Go to [Section](./enterprise-ai-platforms.md)*
   - **(2026)** [==Red Hat OpenShift AI Official Documentation==](https://docs.redhat.com/en/documentation/red_hat_openshift_ai_self-managed) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — *Go to [Section](./enterprise-ai-platforms.md)*
+  - **(2026)** [==Bonjour la fuite: Registre Public des Fuites de Donnees en France==](https://bonjourlafuite.eu.org) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-CLOUD]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--warning'>[FRENCH CONTENT]</span> — *Go to [Section](./eu-cloud-france.md)*
+  - **(2026)** [==Cyberinfo.no: Norsk Hendelsesdatabase og Levende Cybersikkerhetsinformasjon==](https://www.cyberinfo.no) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-CLOUD]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--warning'>[NORWEGIAN CONTENT]</span> — *Go to [Section](./eu-cloud-nordics.md)*
+  - **(2026)** [==Swiss Threat Watch: Live Register of Cyberattacks and Data Breaches in Switzerland==](https://swissthreatwatch.ch) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-CLOUD]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — *Go to [Section](./eu-cloud-switzerland-dach.md)*
   - **(2026)** [==GitHub: OKD4==](https://github.com/okd-project/okd/blob/master/README.md) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — *Go to [Section](./ocp4.md)*
   - **(2023)** [==terraform-hcloud-dualstack-k8s: Hetzner Dual-Stack Kubernetes Cluster==](https://github.com/tibordp/terraform-hcloud-dualstack-k8s) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — *Go to [Section](./terraform.md)*
   - **(2026)** [**How NVIDIA DSX MaxLPS Maximizes AI Factory Throughput and Efficiency**](https://developer.nvidia.com/blog/how-nvidia-dsx-maxlps-maximizes-ai-factory-throughput-and-efficiency) 🌟🌟🌟🌟 <span class='md-tag md-tag--primary'>[AI-FACTORY]</span> <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--primary'>[DSX-MAXLPS]</span> <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> <span class='md-tag md-tag--primary'>[POWER-MANAGEMENT]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — *Go to [Section](./mlops.md)*
@@ -3883,11 +3940,8 @@ Resources indexed by their primary source language or document format.
   - **(2026)** [SAP Gardener Multi-Cloud Kubernetes Fleet Engine](https://gardener.cloud) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — *Go to [Section](./eu-cloud-workloads-stack.md)*
   - **(2026)** [Cloud&Heat German Green Sovereign Cloud](https://www.cloudandheat.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — *Go to [Section](./eu-cloud-germany.md)*
   - **(2026)** [Aruba Cloud (Global Cloud Data Centers)](https://www.arubacloud.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — *Go to [Section](./eu-cloud-italy.md)*
-  - **(2026)** [evroc: European Sovereign Hyperscale Cloud Initiative](https://evroc.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — *Go to [Section](./eu-cloud-nordics.md)*
-  - **(2026)** [Green Mountain Hydro-Powered Data Centers (Norway and UK)](https://greenmountain.no) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — *Go to [Section](./eu-cloud-nordics.md)*
-  - **(2026)** [Leafcloud: Dutch Sustainable Heat-Reuse Cloud](https://www.leaf.cloud) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — *Go to [Section](./neoclouds-europe.md)*
 
-*... and 145 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
+*... and 148 more resources. For the full exhaustive list, search the [V1 Historical Archive](/v1/).*
 </details>
 
 </div>

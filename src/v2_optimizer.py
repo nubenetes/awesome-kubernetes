@@ -1578,6 +1578,14 @@ class V2VisionEngine:
             "it": "[ITALIAN CONTENT]",
             "italian": "[ITALIAN CONTENT]",
             "italiano": "[ITALIAN CONTENT]",
+            "nl": "[DUTCH CONTENT]",
+            "dutch": "[DUTCH CONTENT]",
+            "nederlands": "[DUTCH CONTENT]",
+            "no": "[NORWEGIAN CONTENT]",
+            "nb": "[NORWEGIAN CONTENT]",
+            "nn": "[NORWEGIAN CONTENT]",
+            "norwegian": "[NORWEGIAN CONTENT]",
+            "norsk": "[NORWEGIAN CONTENT]",
             "zh": "[CHINESE CONTENT]",
             "zh-cn": "[CHINESE CONTENT]",
             "zh-tw": "[CHINESE CONTENT]",
@@ -2863,21 +2871,31 @@ class V2VisionEngine:
             "    </div>\n"
             "  </div>\n"
             "</section>\n\n"
-            "<aside class=\"nb-cyber-spotlight\" aria-label=\"Featured Spain Cybersecurity and DevSecOps Reference\" markdown=\"0\">\n"
+            "<aside class=\"nb-cyber-spotlight\" aria-label=\"European and National DevSecOps Breach and Cyber Radar\" markdown=\"0\">\n"
             "  <div class=\"nb-cyber-spotlight__meta\">\n"
-            "    <span class=\"nb-cyber-spotlight__badge\">🛡️ Spain DevSecOps &amp; Cyber Radar</span>\n"
-            "    <span class=\"nb-cyber-spotlight__chip\">ENS · AEPD · NIS2</span>\n"
-            "    <span class=\"nb-cyber-spotlight__chip nb-cyber-spotlight__chip--mcp\">🔌 Remote MCP</span>\n"
+            "    <span class=\"nb-cyber-spotlight__badge\">🛡️ European &amp; National DevSecOps Breach Radar</span>\n"
+            "    <span class=\"nb-cyber-spotlight__chip\">1 Pan-EU + 8 Jurisdictions</span>\n"
+            "    <span class=\"nb-cyber-spotlight__chip\">NIS2 · GDPR · DORA · ENS</span>\n"
+            "    <span class=\"nb-cyber-spotlight__chip nb-cyber-spotlight__chip--mcp\">🔌 Spain Remote MCP</span>\n"
             "  </div>\n"
             "  <p class=\"nb-cyber-spotlight__body\">"
-            "<a href=\"https://brechas.es\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"nb-cyber-spotlight__title\">brechas.es — Public Spanish Security Breach &amp; Supply-Chain Exposure Registry ↗</a> "
-            "Open-source cybersecurity intelligence tracking <strong>576+ verified incidents</strong> across Spanish enterprises and public institutions — mapping third-party vendor blast radius, exposed PII (<code>DNI</code>, <code>IBAN</code>, credentials), and regulatory risk with JSON/RSS feeds and a zero-auth Streamable HTTP MCP server (<code>brechas.es/mcp</code>)."
+            "Audit real-world enterprise &amp; public-sector data breaches, third-party vendor blast radius, and regulatory enforcement across Europe — anchored by open registries like "
+            "<a href=\"https://brechas.es\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"nb-cyber-spotlight__title\">brechas.es (Spain + zero-auth MCP) ↗</a>, "
+            "<a href=\"https://eurepoc.eu\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"nb-cyber-spotlight__title\">EuRepoC (Pan-EU) ↗</a>, and "
+            "<a href=\"https://bonjourlafuite.eu.org\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"nb-cyber-spotlight__title\">Bonjour la fuite (France) ↗</a>."
             "</p>\n"
-            "  <div class=\"nb-cyber-spotlight__actions\">\n"
-            "    <a href=\"https://brechas.es\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"nb-cyber-spotlight__btn nb-cyber-spotlight__btn--primary\">🌐 brechas.es ↗</a>\n"
-            "    <a href=\"https://brechas.es/conectar/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"nb-cyber-spotlight__btn\">🔌 MCP Guide ↗</a>\n"
-            "    <a href=\"https://github.com/midudev/brechas.es\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"nb-cyber-spotlight__btn\">🐙 GitHub (MIT) ↗</a>\n"
-            "    <a href=\"/eu-cloud-spain/#national-compliance-and-breach-intelligence\" class=\"nb-cyber-spotlight__btn\">🇪🇸 Spain Hub →</a>\n"
+            "  <div class=\"nb-cyber-spotlight__actions\" role=\"navigation\" aria-label=\"European and national public breach registries\">\n"
+            "    <a href=\"https://eurepoc.eu\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"nb-cyber-spotlight__btn nb-cyber-spotlight__btn--eu\" title=\"Pan-European: EuRepoC daily open-access cyber incident &amp; critical infrastructure database\">🇪🇺 EU · EuRepoC ↗</a>\n"
+            "    <a href=\"https://brechas.es\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"nb-cyber-spotlight__btn nb-cyber-spotlight__btn--primary\" title=\"Spain: 576+ verified breaches, supply-chain exposure, JSON/RSS &amp; zero-auth MCP (midudev/brechas.es)\">🇪🇸 ES · brechas.es ↗</a>\n"
+            "    <a href=\"https://brechas.es/conectar/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"nb-cyber-spotlight__btn nb-cyber-spotlight__btn--mcp\" title=\"Connect AI assistants to brechas.es zero-auth Streamable HTTP MCP server &amp; MIT GitHub repo\">🔌 MCP</a>\n"
+            "    <a href=\"https://bonjourlafuite.eu.org\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"nb-cyber-spotlight__btn\" title=\"France: 886+ documented corporate &amp; public data leaks with open Framagit source &amp; Atom feed\">🇫🇷 FR · Bonjour la fuite ↗</a>\n"
+            "    <a href=\"https://ukdatabreachtracker.co.uk\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"nb-cyber-spotlight__btn\" title=\"United Kingdom: Independent registry of confirmed UK breaches &amp; ICO enforcement\">🇬🇧 UK · Breach Tracker ↗</a>\n"
+            "    <a href=\"https://datalekt.nl\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"nb-cyber-spotlight__btn\" title=\"Netherlands &amp; Benelux: Public registry and map of Dutch data leaks &amp; ransomware since 2016\">🇳🇱 NL · DataLekt ↗</a>\n"
+            "    <a href=\"https://swissthreatwatch.ch\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"nb-cyber-spotlight__btn\" title=\"Switzerland &amp; DACH: Hourly-updated Swiss cyberattack, data breach &amp; cantonal incident register\">🇨🇭 CH · Threat Watch ↗</a>\n"
+            "    <a href=\"https://www.cyberinfo.no\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"nb-cyber-spotlight__btn\" title=\"Nordics: Zero-account Norwegian &amp; Nordic cyber incident database (Hendelsesdatabase) &amp; threat matrix\">🇳🇴 Nordics · Cyberinfo ↗</a>\n"
+            "    <a href=\"https://www.enforcementtracker.com\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"nb-cyber-spotlight__btn\" title=\"Germany (Berlin): Searchable database of 3,470+ named GDPR breach &amp; Art. 32 security fines across Germany &amp; EEA\">🇩🇪 DE · GDPR Tracker ↗</a>\n"
+            "    <a href=\"https://cert-agid.gov.it\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"nb-cyber-spotlight__btn\" title=\"Italy: Official CERT-AGID public portal tracking active Italian data-theft, infostealer &amp; ransomware campaigns\">🇮🇹 IT · CERT-AGID ↗</a>\n"
+            "    <a href=\"/eu-sovereign-cloud/#pan-european-cyber-and-breach-intelligence\" class=\"nb-cyber-spotlight__btn nb-cyber-spotlight__btn--hub\" title=\"Explore all European Sovereign Cloud &amp; national compliance hubs on Nubenetes\">🗺️ EU Hubs →</a>\n"
             "  </div>\n"
             "</aside>\n\n"
             f"{coverage_info}\n\n"

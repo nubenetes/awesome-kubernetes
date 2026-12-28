@@ -24,6 +24,7 @@ Curated architectural and pre-sales reference hub for European Sovereign Cloud p
 - **(2026)** [EU Artificial Intelligence Act Regulatory Framework](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai) 🌟 - Binding European regulatory framework defining risk tiers, model transparency, training-data governance, and sovereign auditability for foundation models and enterprise AI workloads.
 - **(2026)** [European Commission Data Protection Adequacy Decisions](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en) 🌟 - Authoritative registry governing personal data transfers between the EU/EEA and non-EU third countries including Switzerland and the post-Brexit United Kingdom.
 - **(2026)** [Spain Esquema Nacional de Seguridad (ENS) Portal](https://ens.ccn.cni.es/en) 🌟 - Official Spanish National Cryptologic Center (CCN-CERT) compliance framework governing Basico, Medio, and Alto security certifications mandatory for Spanish public-sector and regulated critical workloads.
+- **(2026)** [EuRepoC: European Repository of Cyber Incidents](https://eurepoc.eu) 🌟 - Open-access pan-European cyber-incident database, interactive dashboard, and Critical Infrastructure Tracker maintained daily by an independent EU research consortium (Heidelberg University, SWP Berlin, Sciences Po, CyberPeace Institute), coding 60+ technical, sector, and attribution variables with RSS syndication (https://eurepoc.eu/feed/).
 
 <center markdown="1">
 

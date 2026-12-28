@@ -4,15 +4,35 @@
   "title": "EU Sovereign Cloud Overview & TCO",
   "dimension": "European Sovereign Cloud & Private DCs",
   "url": "https://nubenetes.com/eu-sovereign-cloud/",
-  "resource_count": 17,
-  "fresh_2025_2026_count": 17,
+  "resource_count": 18,
+  "fresh_2025_2026_count": 18,
   "top_tags": [
     "[EMERGING]",
     "[SOVEREIGN-EU]",
     "[COMMUNITY-TOOL]",
-    "[HYPERVISOR]"
+    "[COMPLIANCE]",
+    "[DE FACTO STANDARD]",
+    "[HYPERVISOR]",
+    "[SECURITY]",
+    "[SOVEREIGN-CLOUD]"
   ],
   "resources": [
+    {
+      "title": "EuRepoC: European Repository of Cyber Incidents",
+      "url": "https://eurepoc.eu",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMPLIANCE]",
+        "[DE FACTO STANDARD]",
+        "[SECURITY]",
+        "[SOVEREIGN-CLOUD]"
+      ],
+      "summary": "Curator Insight: Premier open-access pan-European cyber-incident repository serving CISOs, SOC architects, and NIS2/DORA risk leaders tracking geopolitical and critical-infrastructure attacks across the EU. Live Grounding: Maintained daily by an independent European research consortium (Heidelberg University, SWP Berlin, Sciences Po, CyberPeace Institute) coding 60+ structured variables per incident across APTs, critical infrastructure, attribution, and EU media reporting with RSS feed (https://eurepoc.eu/feed/)."
+    },
     {
       "title": "AWS European Sovereign Cloud (Brandenburg Baseline)",
       "url": "https://aws.amazon.com/compliance/europe-digital-sovereignty",

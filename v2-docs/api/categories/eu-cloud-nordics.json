@@ -4,15 +4,36 @@
   "title": "Nordics Green Cloud & AI Factories",
   "dimension": "European Sovereign Cloud & Private DCs",
   "url": "https://nubenetes.com/eu-cloud-nordics/",
-  "resource_count": 13,
-  "fresh_2025_2026_count": 13,
+  "resource_count": 14,
+  "fresh_2025_2026_count": 14,
   "top_tags": [
     "[EMERGING]",
     "[SOVEREIGN-EU]",
     "[HYPERVISOR]",
-    "[LLM]"
+    "[COMPLIANCE]",
+    "[DE FACTO STANDARD]",
+    "[LLM]",
+    "[SECURITY]",
+    "[SOVEREIGN-CLOUD]"
   ],
   "resources": [
+    {
+      "title": "Cyberinfo.no: Norsk Hendelsesdatabase og Levende Cybersikkerhetsinformasjon",
+      "url": "https://www.cyberinfo.no",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMPLIANCE]",
+        "[DE FACTO STANDARD]",
+        "[SECURITY]",
+        "[SOVEREIGN-CLOUD]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Curator Insight: Zero-account, ad-free Norwegian and Nordic situational-awareness cybersecurity platform featuring a searchable incident database (Hendelsesdatabase), sector threat matrix, threat-actor tracking, and exploited-vulnerability summaries. Live Grounding: Continuously updated public resource supporting Nordic critical-infrastructure, public-sector, and sovereign cloud risk teams without paywalls or third-party trackers."
+    },
     {
       "title": "Bahnhof Swedish Sovereign Cloud and Bunker Data Centers",
       "url": "https://bahnhof.se",

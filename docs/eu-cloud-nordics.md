@@ -28,3 +28,4 @@ Curated regional guide for **Sweden, Finland, Norway, and Iceland** Sovereign Cl
 
 - **(2026)** [Netnod Neutral Nordic Internet Exchange](https://www.netnod.se) 🌟 - Non-profit Swedish foundation operating critical Nordic IXP peering across Stockholm, Copenhagen, Gothenburg, Lulea, and Helsinki plus root DNS infrastructure.
 - **(2026)** [Digg: Swedish Agency for Digital Government](https://www.digg.se/en) 🌟 - Official Swedish public-sector digital authority issuing sovereign cloud procurement, security, and Schrems II compliance guidance across Sweden.
+- **(2026)** [Cyberinfo.no: Norsk Hendelsesdatabase og Levende Cybersikkerhetsinformasjon](https://www.cyberinfo.no) 🌟 - Kontofri og reklamefri norsk og nordisk plattform for situasjonsmonitorering med sokbar hendelsesdatabase over cyberangrep, sektorvis trusselmatrise, sikkerhetskart og utnyttede sarbarheter.
