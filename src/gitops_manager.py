@@ -1,6 +1,6 @@
 import json
 import base64
-from github import Github
+from github import Auth, Github
 from datetime import datetime
 from typing import List, Dict
 
@@ -8,7 +8,8 @@ from src.gemini_utils import SESSION_TRACKER
 
 class RepositoryController:
     def __init__(self, access_token: str, repository_identifier: str):
-        self.github_client = Github(access_token)
+        auth = Auth.Token(access_token) if access_token else None
+        self.github_client = Github(auth=auth, retry=2, timeout=15)
         self.repository = self.github_client.get_repo(repository_identifier)
         # Target canonical trunk ('master') for all PRs and base for short-lived bot branches
         self.default_branch_name = "master"
