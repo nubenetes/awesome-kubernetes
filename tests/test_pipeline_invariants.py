@@ -1595,7 +1595,10 @@ class TestPipelineInvariants(unittest.TestCase):
         ET.parse(svg_path)
         with open(svg_path, "r", encoding="utf-8") as f:
             svg_txt = f.read().lower()
-        for forbidden in ("ruben", "quispe", "linkedin.com", "lnkd.in", "particiones", "tu turno"):
+        for forbidden in (
+            "ruben", "quispe", "nikila", "fernando", "microsoft mvp",
+            "linkedin.com", "lnkd.in", "particiones", "tu turno",
+        ):
             self.assertNotIn(forbidden, svg_txt)
         self.assertNotIn("réplicas en bloque", svg_txt)
 
@@ -1605,18 +1608,27 @@ class TestPipelineInvariants(unittest.TestCase):
         for token in (
             "## Architectural Blueprint: Kubernetes v1.38 (The Lotus of the Heart) for AI Agents and Shared GPUs",
             "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
+            "https://nikila.dev/devops/kubernetes-v1-38-field-guide/",
             "DRAPartitionableDevices",
             "KEP-4815",
             "KEP-5075",
             "KEP-5007",
             "KEP-6276",
             "KEP-2837",
+            "KEP-3157",
+            "KEP-4006",
             "KEP-5972",
+            "KEP-6395",
+            "WatchList",
+            "v5.channel.k8s.io",
+            "--subresource=resize",
             "DynamicContainers",
+            "DynamicNodeLocalEphemeralVolumes",
             "WorkloadWithDeployment",
             "Agent Substrate",
         ):
             self.assertIn(token, rel_md)
+        self.assertNotIn("lnkd.in", rel_md)
 
         bp_json_path = os.path.join(REPO_ROOT, "v2-docs", "api", "blueprints.json")
         with open(bp_json_path, "r", encoding="utf-8") as f:
@@ -1626,12 +1638,13 @@ class TestPipelineInvariants(unittest.TestCase):
             bp for bp in bp_data["blueprints"]
             if "lotus of the heart" in bp["title"].lower() and "ai agents" in bp["title"].lower()
         ]
-        self.assertEqual(len(matches), 1, f"Expected 1 K8s v1.38 AI Agents blueprint, found {len(matches)}")
+        self.assertEqual(len(matches), 1, f"Expected 1 consolidated K8s v1.38 AI blueprint, found {len(matches)}")
         bp = matches[0]
         self.assertEqual(bp["category_slug"], "kubernetes-releases")
         self.assertFalse(bp["on_homepage"])
         self.assertIn("Kubernetes & CNCF", bp["clouds"])
         self.assertNotIn("GCP", bp["clouds"])
+        self.assertIn("Platform & IaC", bp["roles"])
         self.assertIn("Kubernetes & SRE", bp["roles"])
         self.assertIn("AI & MLOps", bp["roles"])
 
