@@ -8,6 +8,14 @@
 
 </center>
 
+> **2026+ Nubenetes Architectural Blueprint — Kubernetes v1.38 ("The Lotus of the Heart", Dec 16, 2026) for AI Agents and Shared GPUs:** `69` enhancements (`12` Stable, `28` Beta, `29` Alpha) — explore Stable **DRA** partitioning/consumable capacity/fabric binding (`KEP-4815`, `KEP-5075`, `KEP-5007`), Stable **Pod-level resources and in-place resize** (`KEP-2837`/`KEP-5419`), and lab-only Alpha **gang-scheduled Deployments** (`KEP-6276`, `Recreate` only) and **Dynamic Pods** (`KEP-5972`/`KEP-6395`) in the **[Kubernetes v1.38 AI Agents and Shared GPUs Blueprint](/kubernetes-releases/#architectural-blueprint-kubernetes-v138-the-lotus-of-the-heart-for-ai-agents-and-shared-gpus-dra-gang-scheduled-deployments-in-place-resize-and-dynamic-pods)** and the **[official v1.38 release blog](https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/)**.
+
+<center markdown="1">
+
+[![Kubernetes v1.38 (The Lotus of the Heart) for AI Agents and Shared GPUs by Nubenetes](/images/nubenetes_kubernetes_v1_38_ai_agents_gpu_dra_dynamic_pods.svg)](/images/nubenetes_kubernetes_v1_38_ai_agents_gpu_dra_dynamic_pods.svg)
+
+</center>
+
 ## Kubernetes Operators and Controllers
   - [Kueue Release v0.14.0](https://github.com/kubernetes-sigs/kueue/releases/tag/v0.14.0) - *(Related to kubernetes-operators-controllers topic)*
 

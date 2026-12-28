@@ -4,15 +4,15 @@ okf_version: "0.3"
 name: "Nubenetes Visual Architecture Blueprints Gallery"
 trust: verified
 freshness: active
-description: "Interactive visual catalog of all 107 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints across 50 Category Hubs."
+description: "Interactive visual catalog of all 108 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints across 50 Category Hubs."
 search:
   boost: 3
 ---
 
 # Visual Architecture Blueprints Gallery
 
-!!! info "107 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks and 50 Category Hubs"
-    Browse and filter all **107 Nubenetes vector SVG blueprints** by **Cloud**, **Engineering Role**, **Category Hub**, or **Track** — switch between the visual **Grid** and **Compact** index, or click any diagram to zoom, pan, and step through filtered blueprints with `← / →`. Every card links straight to its full **Category Deep Dive** and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
+!!! info "108 Original Dark-Slate Vector Architecture Blueprints Across 7 Balanced Domain Tracks and 50 Category Hubs"
+    Browse and filter all **108 Nubenetes vector SVG blueprints** by **Cloud**, **Engineering Role**, **Category Hub**, or **Track** — switch between the visual **Grid** and **Compact** index, or click any diagram to zoom, pan, and step through filtered blueprints with `← / →`. Every card links straight to its full **Category Deep Dive** and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
 
 <div class="nb-bp-gallery" markdown="0">
 <div class="nb-bp-gallery-controls">
@@ -27,7 +27,7 @@ search:
 <label for="nb-bp-track" class="v2-sort-label">Track</label>
 <select id="nb-bp-track" class="v2-sort-select">
 <option value="all" selected>All 7 Tracks</option>
-<option value="1">1. Foundations, Kubernetes and Multi-Cloud Security (22)</option>
+<option value="1">1. Foundations, Kubernetes and Multi-Cloud Security (23)</option>
 <option value="2">2. Kubernetes Virtualization, Multi-Cluster, Storage and Resilience (14)</option>
 <option value="3">3. AI Engineering, Agentic Architectures and RAG (17)</option>
 <option value="4">4. Infrastructure as Code, GitOps and Platform Engineering (19)</option>
@@ -54,6 +54,7 @@ search:
 <option value="kubernetes-autoscaling">Kubernetes Autoscaling (3)</option>
 <option value="kubernetes-on-premise">Kubernetes On Premise (3)</option>
 <option value="kubernetes-operators-controllers">Kubernetes Operators &amp; Controllers (3)</option>
+<option value="kubernetes-releases">Kubernetes Releases (3)</option>
 <option value="kubernetes-security">Kubernetes Security (3)</option>
 <option value="terraform">Terraform (3)</option>
 <option value="ai">AI (2)</option>
@@ -64,7 +65,6 @@ search:
 <option value="finops">FinOps (2)</option>
 <option value="kubernetes">Kubernetes (2)</option>
 <option value="kubernetes-networking">Kubernetes Networking (2)</option>
-<option value="kubernetes-releases">Kubernetes Releases (2)</option>
 <option value="kubernetes-storage">Kubernetes Storage (2)</option>
 <option value="kubernetes-troubleshooting">Kubernetes Troubleshooting (2)</option>
 <option value="mlops">MLOps (2)</option>
@@ -99,9 +99,9 @@ search:
 </div>
 <div class="nb-bp-pill-toolbar" role="toolbar" focusgroup="toolbar wrap" aria-label="Filter blueprints by Cloud, Role, or Format">
 <div class="nb-bp-facet-group" role="group" aria-label="All and Cloud Ecosystems">
-<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">107</span></button>
+<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">108</span></button>
 <span class="nb-bp-facet-label" aria-hidden="true">Cloud:</span>
-<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; CNCF" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; CNCF</span><span class="v2-pill-count">67</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; CNCF" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; CNCF</span><span class="v2-pill-count">68</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Azure" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Azure</span><span class="v2-pill-count">47</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="AWS" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">AWS</span><span class="v2-pill-count">29</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="EU Sovereign &amp; On-Prem" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">EU Sovereign &amp; On-Prem</span><span class="v2-pill-count">23</span></button>
@@ -110,11 +110,11 @@ search:
 </div>
 <div class="nb-bp-facet-group" role="group" aria-label="Engineering Roles">
 <span class="nb-bp-facet-label" aria-hidden="true">Role:</span>
-<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; SRE" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; SRE</span><span class="v2-pill-count">72</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; SRE" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; SRE</span><span class="v2-pill-count">73</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Platform &amp; IaC" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Platform &amp; IaC</span><span class="v2-pill-count">62</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">59</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">49</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="FinOps &amp; Strategy" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">FinOps &amp; Strategy</span><span class="v2-pill-count">37</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">50</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="FinOps &amp; Strategy" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">FinOps &amp; Strategy</span><span class="v2-pill-count">38</span></button>
 </div>
 <div class="nb-bp-facet-group" role="group" aria-label="Highlights and Companion Assets">
 <span class="nb-bp-facet-label" aria-hidden="true">Highlights:</span>
@@ -128,7 +128,7 @@ search:
 </div>
 </div>
 <div class="v2-filter-stats">
-<span class="v2-stats-summary" role="status" aria-live="polite">Showing <strong id="nb-bp-visible">107</strong> of <strong>107</strong> blueprints</span>
+<span class="v2-stats-summary" role="status" aria-live="polite">Showing <strong id="nb-bp-visible">108</strong> of <strong>108</strong> blueprints</span>
 <button type="button" id="nb-bp-reset" class="v2-reset-btn" hidden>Reset filters</button>
 </div>
 </div>
@@ -138,7 +138,7 @@ search:
 <button type="button" id="nb-bp-empty-reset" class="nb-bp-empty__btn">Reset all filters</button>
 </div>
 <section class="nb-bp-track-section" data-track-section="1">
-<h2>Track 1: Foundations, Kubernetes and Multi-Cloud Security <span class="nb-bp-track-count">22</span></h2>
+<h2>Track 1: Foundations, Kubernetes and Multi-Cloud Security <span class="nb-bp-track-count">23</span></h2>
 <div class="nb-bp-grid">
 <article class="nb-bp-card" id="the-devops-big-picture-from-ls-to-kubectl" data-track="1" data-cat="devops" data-tags="Kubernetes &amp; CNCF|Platform &amp; IaC|Kubernetes &amp; SRE|Security &amp; Governance|FinOps &amp; Strategy|Flagship Open|Homepage Showcase" data-svgs="/images/devops-big-picture.svg" data-bp-title="The DevOps Big Picture: From ls to kubectl" data-deep-url="/devops/" data-home-url="/#the-devops-big-picture-from-ls-to-kubectl" data-search="The DevOps Big Picture: From ls to kubectl Provider-Agnostic · 5 Production Layers Every DevOps journey starts with ls — and before you know it, you are debugging pod events with kubectl at scale. Most engineers jump straight into Kubernetes without mastering the layers underneath, yet in production every layer builds on the one before... Foundations, Kubernetes and Multi-Cloud Security DevOps devops Kubernetes &amp; CNCF Platform &amp; IaC Kubernetes &amp; SRE Security &amp; Governance FinOps &amp; Strategy Flagship Open Homepage Showcase ">
 <a class="nb-bp-card__visual" href="/images/devops-big-picture.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: The DevOps Big Picture: From ls to kubectl"><img class="nb-bp-card__img" src="/images/devops-big-picture.svg" alt="The DevOps Big Picture: From ls to kubectl" width="1164" height="1216" /></a>
@@ -260,6 +260,27 @@ search:
 <div class="nb-bp-card__actions">
 <a class="nb-bp-card__action" href="/kubernetes-releases/#architectural-blueprint-kubernetes-138-kep-3541-statefulset-recreate-update-strategy">📖 Deep Dive</a>
 <a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_k8s_statefulset_recreate_kep3541.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" id="kubernetes-v138-the-lotus-of-the-heart-for-ai-agents-and-shared-gpus-dra-partitioning-gang-scheduled-deployments-in-place-resize-and-dynamic-pods" data-track="1" data-cat="kubernetes-releases" data-tags="Kubernetes &amp; CNCF|Kubernetes &amp; SRE|AI &amp; MLOps|FinOps &amp; Strategy" data-svgs="/images/nubenetes_kubernetes_v1_38_ai_agents_gpu_dra_dynamic_pods.svg" data-bp-title="Kubernetes v1.38 (The Lotus of the Heart) for AI Agents and Shared GPUs: DRA Partitioning, Gang-Scheduled Deployments, In-Place Resize and Dynamic Pods" data-deep-url="/kubernetes-releases/#architectural-blueprint-kubernetes-v138-the-lotus-of-the-heart-for-ai-agents-and-shared-gpus-dra-gang-scheduled-deployments-in-place-resize-and-dynamic-pods" data-home-url="/#foundations-kubernetes-and-multi-cloud-security" data-search="Kubernetes v1.38 (The Lotus of the Heart) for AI Agents and Shared GPUs: DRA Partitioning, Gang-Scheduled Deployments, In-Place Resize and Dynamic Pods Kubernetes v1.38 (Dec 16, 2026) · 69 Enhancements · DRA MIG &amp; Capacity (Stable) · In-Place Pod Resize (Stable) · Gang Deployments &amp; Dynamic Pods (Alpha) Kubernetes v1.38 (“The Lotus of the Heart”) explicitly names AI agents in its official release notes as motivation for a new Pod API (Dynamic Pods, Alpha). Hardware sharing matures to Stable via DRA (KEP-4815 MIG/TPU partitioning, KEP-5075 consumable... Foundations, Kubernetes and Multi-Cloud Security Kubernetes Releases kubernetes-releases Kubernetes &amp; CNCF Kubernetes &amp; SRE AI &amp; MLOps FinOps &amp; Strategy ">
+<a class="nb-bp-card__visual" href="/images/nubenetes_kubernetes_v1_38_ai_agents_gpu_dra_dynamic_pods.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: Kubernetes v1.38 (The Lotus of the Heart) for AI Agents and Shared GPUs: DRA Partitioning, Gang-Scheduled Deployments, In-Place Resize and Dynamic Pods"><img class="nb-bp-card__img" src="/images/nubenetes_kubernetes_v1_38_ai_agents_gpu_dra_dynamic_pods.svg" alt="Kubernetes v1.38 (The Lotus of the Heart) for AI Agents and Shared GPUs: DRA Partitioning, Gang-Scheduled Deployments, In-Place Resize and Dynamic Pods" width="1600" height="1120" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<button type="button" class="nb-bp-card__cat-chip" data-bp-cat-jump="kubernetes-releases" title="Filter blueprints in Kubernetes Releases">📂 Kubernetes Releases</button>
+<span class="nb-bp-card__badge">Kubernetes v1.38 (Dec 16, 2026) · 69 Enhancements · DRA MIG &amp; Capacity (Stable) · In-Place Pod Resize (Stable) · Gang Deployments &amp; Dynamic Pods (Alpha)</span>
+</div>
+<h3 class="nb-bp-card__title">Kubernetes v1.38 (The Lotus of the Heart) for AI Agents and Shared GPUs: DRA Partitioning, Gang-Scheduled Deployments, In-Place Resize and Dynamic Pods</h3>
+<p class="nb-bp-card__summary">Kubernetes v1.38 (“The Lotus of the Heart”) explicitly names AI agents in its official release notes as motivation for a new Pod API (Dynamic Pods, Alpha). Hardware sharing matures to Stable via DRA (KEP-4815 MIG/TPU partitioning, KEP-5075 consumable...</p>
+<div class="nb-bp-card__tags">
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Kubernetes &amp; CNCF" title="Toggle filter: Kubernetes &amp; CNCF">Kubernetes &amp; CNCF</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Kubernetes &amp; SRE" title="Toggle filter: Kubernetes &amp; SRE">Kubernetes &amp; SRE</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="AI &amp; MLOps" title="Toggle filter: AI &amp; MLOps">AI &amp; MLOps</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="FinOps &amp; Strategy" title="Toggle filter: FinOps &amp; Strategy">FinOps &amp; Strategy</button>
+</div>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/kubernetes-releases/#architectural-blueprint-kubernetes-v138-the-lotus-of-the-heart-for-ai-agents-and-shared-gpus-dra-gang-scheduled-deployments-in-place-resize-and-dynamic-pods">📖 Deep Dive</a>
+<a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_kubernetes_v1_38_ai_agents_gpu_dra_dynamic_pods.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
 </div>
 </div>
 </article>
