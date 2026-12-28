@@ -199,7 +199,7 @@
       "track_title": "Foundations, Kubernetes and Multi-Cloud Security",
       "is_flagship_open": false,
       "on_homepage": false,
-      "badge": "Kubernetes v1.38 (Dec 16, 2026) · 69 Enhancements · DRA MIG & Capacity (Stable) · In-Place Pod Resize (Stable) · Gang Deployments & Dynamic Pods (Alpha)",
+      "badge": "Platform Engineering · Kubernetes v1.38 (Dec 16, 2026) · DRA, Pod-Level Resize, Streaming Lists & WebSockets (GA) · Gang Deployments, Dynamic Containers & Ephemeral Volumes (Alpha)",
       "category_slug": "kubernetes-releases",
       "category_title": "Kubernetes Releases",
       "primary_svg": "/images/nubenetes_kubernetes_v1_38_ai_agents_gpu_dra_dynamic_pods.svg",
@@ -216,11 +216,12 @@
         "Kubernetes & CNCF"
       ],
       "roles": [
+        "Platform & IaC",
         "Kubernetes & SRE",
         "AI & MLOps",
         "FinOps & Strategy"
       ],
-      "summary": "Kubernetes v1.38 (“The Lotus of the Heart”) explicitly names AI agents in its official release notes as motivation for a new Pod API (Dynamic Pods, Alpha). Hardware sharing matures to Stable via DRA (KEP-4815 MIG/TPU partitioning, KEP-5075 consumable..."
+      "summary": "Kubernetes v1.38 (“The Lotus of the Heart”) explicitly names AI agents in its official release notes as motivation for a new Pod API (Dynamic Pods, Alpha). Hardware sharing and platform reliability mature to Stable (GA) via DRA (KEP-4815 MIG/TPU..."
     },
     {
       "id": "bp-08",
