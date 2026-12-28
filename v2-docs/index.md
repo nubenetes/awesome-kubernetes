@@ -165,18 +165,33 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </div>
 </section>
 
+<aside class="nb-cyber-spotlight" aria-label="Featured Spain Cybersecurity and DevSecOps Reference" markdown="0">
+  <div class="nb-cyber-spotlight__meta">
+    <span class="nb-cyber-spotlight__badge">🛡️ Spain DevSecOps &amp; Cyber Radar</span>
+    <span class="nb-cyber-spotlight__chip">ENS · AEPD · NIS2</span>
+    <span class="nb-cyber-spotlight__chip nb-cyber-spotlight__chip--mcp">🔌 Remote MCP</span>
+  </div>
+  <p class="nb-cyber-spotlight__body"><a href="https://brechas.es" target="_blank" rel="noopener noreferrer" class="nb-cyber-spotlight__title">brechas.es — Public Spanish Security Breach &amp; Supply-Chain Exposure Registry ↗</a> Open-source cybersecurity intelligence tracking <strong>576+ verified incidents</strong> across Spanish enterprises and public institutions — mapping third-party vendor blast radius, exposed PII (<code>DNI</code>, <code>IBAN</code>, credentials), and regulatory risk with JSON/RSS feeds and a zero-auth Streamable HTTP MCP server (<code>brechas.es/mcp</code>).</p>
+  <div class="nb-cyber-spotlight__actions">
+    <a href="https://brechas.es" target="_blank" rel="noopener noreferrer" class="nb-cyber-spotlight__btn nb-cyber-spotlight__btn--primary">🌐 brechas.es ↗</a>
+    <a href="https://brechas.es/conectar/" target="_blank" rel="noopener noreferrer" class="nb-cyber-spotlight__btn">🔌 MCP Guide ↗</a>
+    <a href="https://github.com/midudev/brechas.es" target="_blank" rel="noopener noreferrer" class="nb-cyber-spotlight__btn">🐙 GitHub (MIT) ↗</a>
+    <a href="/eu-cloud-spain/#national-compliance-and-breach-intelligence" class="nb-cyber-spotlight__btn">🇪🇸 Spain Hub →</a>
+  </div>
+</aside>
+
 ??? info "Knowledge Architecture, Trust Signals and AI Coverage Status"
     The Nubenetes Elite Portal operates on a transparent, verifiable dual-layer architecture:
     1. **Deep AI-Synthesized Layer**: Resources with bespoke architectural summaries, trade-offs, and hierarchical indexing.
     2. **Baseline-Mapped Layer**: Verified links mapped into the taxonomy and progressively upgraded during scheduled weekly AI sweeps.
 
     **Verified Inventory & Trust Metrics:**
-    - **V1 Base Archive**: 22,024 total resources indexed since 2018.
-    - **V2 Elite Selection**: 17,830 curated references (81.0% density ratio).
-    - **Verified Online Links**: 13,655 / 17,830 (76.6%)
-    - **Fresh Ecosystem Signal (2025–2026)**: 4,918 recently published or actively maintained resources.
-    - **Deep AI Architectural Summaries**: 12,729 / 17,830 (71.4%) *(+5,101 baseline-mapped entries queued for progressive refresh)*
-    - **GitHub Metadata & SPDX Licenses**: 2,236 / 2,337 (95.7%) repositories tracked (1,745 with verified open-source licenses)
+    - **V1 Base Archive**: 22,023 total resources indexed since 2018.
+    - **V2 Elite Selection**: 17,829 curated references (81.0% density ratio).
+    - **Verified Online Links**: 13,654 / 17,829 (76.6%)
+    - **Fresh Ecosystem Signal (2025–2026)**: 4,917 recently published or actively maintained resources.
+    - **Deep AI Architectural Summaries**: 12,728 / 17,829 (71.4%) *(+5,101 baseline-mapped entries queued for progressive refresh)*
+    - **GitHub Metadata & SPDX Licenses**: 2,236 / 2,336 (95.7%) repositories tracked (1,745 with verified open-source licenses)
     - **CNCF Landscape Projects Tracked**: 64 projects (Graduated, Incubating, Sandbox)
     - **OKF v0.3 & AI Endpoints**: [`/llms.txt`](/llms.txt) · [`/llms-full.txt`](/llms-full.txt) · [`/api/index.json`](/api/index.json) · [`/api/blueprints.json`](/api/blueprints.json)
 
@@ -2998,7 +3013,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-3" href="/tags/#cloud-ai" title="106 resources">CLOUD-AI<span class="v2-heat-n">106</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#code-generation" title="3 resources">Code-Generation<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-6" href="/tags/#community-tool" title="8224 resources">Community-Tool<span class="v2-heat-n">8224</span></a>
-<a class="v2-heat-tag v2-heat-1" href="/tags/#compliance" title="5 resources">Compliance<span class="v2-heat-n">5</span></a>
+<a class="v2-heat-tag v2-heat-1" href="/tags/#compliance" title="4 resources">Compliance<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#computer-use" title="3 resources">Computer-Use<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#computer-vision" title="5 resources">Computer-Vision<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#cuda" title="12 resources">Cuda<span class="v2-heat-n">12</span></a>
@@ -3007,7 +3022,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-1" href="/tags/#data-engineering" title="6 resources">Data-Engineering<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#data-platform" title="5 resources">Data-Platform<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#databricks" title="3 resources">Databricks<span class="v2-heat-n">3</span></a>
-<a class="v2-heat-tag v2-heat-5" href="/tags/#de-facto-standard" title="1377 resources">De Facto Standard<span class="v2-heat-n">1377</span></a>
+<a class="v2-heat-tag v2-heat-5" href="/tags/#de-facto-standard" title="1376 resources">De Facto Standard<span class="v2-heat-n">1376</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#devsecops" title="5 resources">Devsecops<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#digital-twin" title="5 resources">Digital-Twin<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#distributed-training" title="3 resources">Distributed-Training<span class="v2-heat-n">3</span></a>
@@ -3056,7 +3071,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-1" href="/tags/#llmops" title="6 resources">Llmops<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#lora" title="3 resources">Lora<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#machine-learning" title="4 resources">Machine-Learning<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-4" href="/tags/#mcp" title="331 resources">MCP<span class="v2-heat-n">331</span></a>
+<a class="v2-heat-tag v2-heat-4" href="/tags/#mcp" title="330 resources">MCP<span class="v2-heat-n">330</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#memory" title="6 resources">Memory<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#memory-management" title="4 resources">Memory-Management<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#metrics" title="3 resources">Metrics<span class="v2-heat-n">3</span></a>
@@ -3095,7 +3110,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-2" href="/tags/#robotics" title="13 resources">Robotics<span class="v2-heat-n">13</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#rust" title="7 resources">Rust<span class="v2-heat-n">7</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#scheduling" title="5 resources">Scheduling<span class="v2-heat-n">5</span></a>
-<a class="v2-heat-tag v2-heat-3" href="/tags/#security" title="41 resources">Security<span class="v2-heat-n">41</span></a>
+<a class="v2-heat-tag v2-heat-3" href="/tags/#security" title="40 resources">Security<span class="v2-heat-n">40</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#serverless" title="9 resources">Serverless<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#service-mesh" title="3 resources">Service-Mesh<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#simulation" title="9 resources">Simulation<span class="v2-heat-n">9</span></a>

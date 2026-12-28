@@ -1976,7 +1976,7 @@ class V2VisionEngine:
             mat = f"CNCF {cncf_s}" if cncf_s else self._primary_maturity_tag(l).strip("[]").title()
             gh_s = self._format_gh_stars(l.get("gh_stars"))
             gh_p = str(l.get("gh_pushed") or "")[:7]
-            pulse = f"⭐ {gh_s}" if gh_s else ("🌟" * (l.get("stars") or 0))
+            pulse = f"⭐ {gh_s}" if gh_s else ("🌟" * min(max(int(l.get("stars") or 0), 0), 5))
             if gh_s and len(gh_p) == 7 and gh_p[:4].isdigit():
                 pulse += f" · {gh_p}"
             focus = str(l.get("topic") or (l.get("hierarchy") or ["General"])[-1]).replace("|", "-").strip()
@@ -2070,7 +2070,7 @@ class V2VisionEngine:
             title = slug_part.replace('-', ' ').replace('_', ' ').strip().title() or display_url
         if is_gold:
             img = f"    ![Preview]({l.get('social_preview_url')})\n" if l.get('social_preview_url') else ""
-            md += f"??? note \"{title}\"\n{img}    **[Access Resource]({display_url})** {'🌟'*l.get('stars',4)} | Level: {l.get('complexity', 'Beginner')}\n    \n    {l.get('ai_summary', l.get('description', ''))}\n\n"
+            md += f"??? note \"{title}\"\n{img}    **[Access Resource]({display_url})** {'🌟'*min(max(int(l.get('stars', 4) or 0), 0), 5)} | Level: {l.get('complexity', 'Beginner')}\n    \n    {l.get('ai_summary', l.get('description', ''))}\n\n"
         else:
             year = l.get('year')
             year_str = str(year).strip() if year is not None else ""
@@ -2168,7 +2168,7 @@ class V2VisionEngine:
                 tag_html += f" <span class='md-tag md-tag--{color}'>{tag}</span>"
             
             # Apply Visual Highlighting based on stars
-            raw_stars = l.get('stars') or 0
+            raw_stars = min(max(int(l.get('stars') or 0), 0), 5)
             link_content = title
             if raw_stars >= 5:
                 link_content = f"=={link_content}=="
@@ -2228,7 +2228,7 @@ class V2VisionEngine:
         year_str = str(year).strip() if year is not None else ""
         year_prefix = f"**({year_str})** " if year_str and year_str.lower() not in ("n/a", "none", "null", "unknown", "") else ""
 
-        raw_stars = l.get("stars") or 0
+        raw_stars = min(max(int(l.get("stars") or 0), 0), 5)
         stars_str = f" {'🌟' * raw_stars}" if raw_stars > 0 else ""
 
         # Title formatting based on impact
@@ -2517,7 +2517,7 @@ class V2VisionEngine:
                     gh_stars = inv_meta.get("gh_stars") if isinstance(inv_meta, dict) else None
                     metric = _fmt_stars(gh_stars)
                     if not metric:
-                        score = item.get("stars") or 0
+                        score = min(max(int(item.get("stars") or 0), 0), 5)
                         metric = "🌟" * score if score else ""
                     meta = item.get("date", "")
                     if metric:
@@ -2635,7 +2635,7 @@ class V2VisionEngine:
             pulse_md = cards_html
         else:
             trending_pool = sorted([dict(meta, url=url) for url, meta in self.inventory.items() if isinstance(meta, dict) and (meta.get("stars") or 0) >= 4], key=lambda x: (str(x.get("year", "0000")) if str(x.get("year", "")).isdigit() else "0000", -(x.get("stars") or 0)), reverse=True)
-            pulse_md = "## The Agentic Pulse\n" + "\n".join([f"- **({l.get('year', 'N/A')})** [**=={nuclear_strip(l['title'])}==**]({l['url'].strip()}) {'🌟'*l.get('stars',3)}" for l in trending_pool[:5]])
+            pulse_md = "## The Agentic Pulse\n" + "\n".join([f"- **({l.get('year', 'N/A')})** [**=={nuclear_strip(l['title'])}==**]({l['url'].strip()}) {'🌟'*min(max(int(l.get('stars', 3) or 0), 0), 5)}" for l in trending_pool[:5]])
         return pulse_md
 
     async def _write_premium_files(self, data: Dict[str, Dict], mosaic_html: str, videos_html: str):
@@ -2863,6 +2863,23 @@ class V2VisionEngine:
             "    </div>\n"
             "  </div>\n"
             "</section>\n\n"
+            "<aside class=\"nb-cyber-spotlight\" aria-label=\"Featured Spain Cybersecurity and DevSecOps Reference\" markdown=\"0\">\n"
+            "  <div class=\"nb-cyber-spotlight__meta\">\n"
+            "    <span class=\"nb-cyber-spotlight__badge\">🛡️ Spain DevSecOps &amp; Cyber Radar</span>\n"
+            "    <span class=\"nb-cyber-spotlight__chip\">ENS · AEPD · NIS2</span>\n"
+            "    <span class=\"nb-cyber-spotlight__chip nb-cyber-spotlight__chip--mcp\">🔌 Remote MCP</span>\n"
+            "  </div>\n"
+            "  <p class=\"nb-cyber-spotlight__body\">"
+            "<a href=\"https://brechas.es\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"nb-cyber-spotlight__title\">brechas.es — Public Spanish Security Breach &amp; Supply-Chain Exposure Registry ↗</a> "
+            "Open-source cybersecurity intelligence tracking <strong>576+ verified incidents</strong> across Spanish enterprises and public institutions — mapping third-party vendor blast radius, exposed PII (<code>DNI</code>, <code>IBAN</code>, credentials), and regulatory risk with JSON/RSS feeds and a zero-auth Streamable HTTP MCP server (<code>brechas.es/mcp</code>)."
+            "</p>\n"
+            "  <div class=\"nb-cyber-spotlight__actions\">\n"
+            "    <a href=\"https://brechas.es\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"nb-cyber-spotlight__btn nb-cyber-spotlight__btn--primary\">🌐 brechas.es ↗</a>\n"
+            "    <a href=\"https://brechas.es/conectar/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"nb-cyber-spotlight__btn\">🔌 MCP Guide ↗</a>\n"
+            "    <a href=\"https://github.com/midudev/brechas.es\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"nb-cyber-spotlight__btn\">🐙 GitHub (MIT) ↗</a>\n"
+            "    <a href=\"/eu-cloud-spain/#national-compliance-and-breach-intelligence\" class=\"nb-cyber-spotlight__btn\">🇪🇸 Spain Hub →</a>\n"
+            "  </div>\n"
+            "</aside>\n\n"
             f"{coverage_info}\n\n"
             # Altitude fix: surface the fresh, dynamic Trending/Digest BEFORE the
             # signature YouTube mosaic (which now closes the page as a brand showcase).
