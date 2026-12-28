@@ -1648,6 +1648,57 @@ class TestPipelineInvariants(unittest.TestCase):
         self.assertIn("Kubernetes & SRE", bp["roles"])
         self.assertIn("AI & MLOps", bp["roles"])
 
+    def test_azure_blob_storage_top_to_bottom_blueprint_invariants(self):
+        import xml.etree.ElementTree as ET
+
+        svg_path = os.path.join(
+            REPO_ROOT,
+            "docs",
+            "images",
+            "nubenetes_azure_blob_storage_top_to_bottom_hierarchy.svg",
+        )
+        self.assertTrue(os.path.isfile(svg_path), "Missing Azure Blob Storage top-to-bottom SVG")
+        ET.parse(svg_path)
+        with open(svg_path, "r", encoding="utf-8") as f:
+            svg_txt = f.read().lower()
+        for forbidden in ("linkedin.com", "lnkd.in"):
+            self.assertNotIn(forbidden, svg_txt)
+
+        v2_azure_path = os.path.join(REPO_ROOT, "v2-docs", "azure.md")
+        with open(v2_azure_path, "r", encoding="utf-8") as f:
+            azure_md = f.read()
+        for token in (
+            "## Architectural Blueprint: Azure Blob Storage Top-to-Bottom Hierarchy — Storage Account, Containers, Block vs. Append vs. Page Blobs, Access Tiers and Zero-Trust Non-Negotiables",
+            "Block Blobs",
+            "Append Blobs",
+            "Page Blobs",
+            "allowSharedKeyAccess",
+            "privatelink.blob.core.windows.net",
+            "https://learn.microsoft.com/en-us/azure/storage/common/storage-account-overview",
+            "https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blobs-overview",
+            "https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blob-pageblob-overview",
+            "https://learn.microsoft.com/en-us/azure/virtual-machines/managed-disks-overview",
+        ):
+            self.assertIn(token, azure_md)
+        self.assertNotIn("lnkd.in", azure_md)
+
+        bp_json_path = os.path.join(REPO_ROOT, "v2-docs", "api", "blueprints.json")
+        with open(bp_json_path, "r", encoding="utf-8") as f:
+            bp_data = json.load(f)
+        self.assertGreaterEqual(bp_data["count"], 109)
+        matches = [
+            bp for bp in bp_data["blueprints"]
+            if "azure blob storage top-to-bottom blueprint" in bp["title"].lower()
+        ]
+        self.assertEqual(len(matches), 1, f"Expected 1 Azure Blob Storage blueprint, found {len(matches)}")
+        bp = matches[0]
+        self.assertEqual(bp["category_slug"], "azure")
+        self.assertFalse(bp["on_homepage"])
+        self.assertEqual(bp["clouds"], ["Azure"])
+        for role in ("Platform & IaC", "Kubernetes & SRE", "Security & Governance", "FinOps & Strategy"):
+            self.assertIn(role, bp["roles"])
+        self.assertNotIn("AI & MLOps", bp["roles"])
+
 
 if __name__ == "__main__":
     unittest.main()

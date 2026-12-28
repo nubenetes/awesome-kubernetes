@@ -15,7 +15,7 @@ search:
 # Microsoft Azure
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Cloud%20Providers%20%28Hyperscalers%29" title="Explore all Cloud Providers (Hyperscalers) categories">Cloud Providers (Hyperscalers)</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>415</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>134</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>1</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-enterprise-shared-kubernetes-platforms-on-azure-aks">📐 6 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 415 Links ↓</a><a class="v2-intel-v1" href="/v1/azure/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Cloud%20Providers%20%28Hyperscalers%29" title="Explore all Cloud Providers (Hyperscalers) categories">Cloud Providers (Hyperscalers)</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>415</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>134</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>1</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-enterprise-shared-kubernetes-platforms-on-azure-aks">📐 7 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 415 Links ↓</a><a class="v2-intel-v1" href="/v1/azure/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="/videos/cloud-native/#azure-kubernetes-service-aks-for-it-admins">AKS for IT Admins (36 Eps · MS Learn)</a> · <a href="/videos/#enterprise-ai-agents-agentic-sre">Azure SRE Agent (30-Part Masterclass)</a> · <a href="https://www.youtube.com/playlist?list=PLCgDGrDt3kNU">Azure Landing Zones 2026 (ALZ)</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
@@ -274,6 +274,141 @@ az storage account blob-service-properties update \
 *Official References (HTTP-200 Verified Microsoft Learn Documentation):* [Azure Storage Introduction](https://learn.microsoft.com/en-us/azure/storage/common/storage-introduction) · [Blob Storage](https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction) · [ADLS Gen2](https://learn.microsoft.com/en-us/azure/storage/blobs/data-lake-storage-introduction) · [Azure Files](https://learn.microsoft.com/en-us/azure/storage/files/storage-files-introduction) · [Azure File Sync](https://learn.microsoft.com/en-us/azure/storage/file-sync/file-sync-introduction) · [Queue Storage](https://learn.microsoft.com/en-us/azure/storage/queues/storage-queues-introduction) · [Table Storage](https://learn.microsoft.com/en-us/azure/storage/tables/table-storage-overview) · [Access Tiers](https://learn.microsoft.com/en-us/azure/storage/blobs/access-tiers-overview) · [Archive Rehydration](https://learn.microsoft.com/en-us/azure/storage/blobs/archive-rehydrate-overview) · [Lifecycle Management](https://learn.microsoft.com/en-us/azure/storage/blobs/lifecycle-management-overview) · [Data Protection Overview](https://learn.microsoft.com/en-us/azure/storage/blobs/data-protection-overview) · [Soft Delete](https://learn.microsoft.com/en-us/azure/storage/blobs/soft-delete-blob-overview) · [Blob Versioning](https://learn.microsoft.com/en-us/azure/storage/blobs/versioning-overview) · [Point-in-Time Restore](https://learn.microsoft.com/en-us/azure/storage/blobs/point-in-time-restore-overview) · [Immutable Storage (WORM)](https://learn.microsoft.com/en-us/azure/storage/blobs/immutable-storage-overview) · [Storage Redundancy](https://learn.microsoft.com/en-us/azure/storage/common/storage-redundancy) · [DR and Failover Guidance](https://learn.microsoft.com/en-us/azure/storage/common/storage-disaster-recovery-guidance) · [Entra ID Authorization](https://learn.microsoft.com/en-us/azure/storage/blobs/authorize-access-azure-active-directory) · [SAS Overview](https://learn.microsoft.com/en-us/azure/storage/common/storage-sas-overview) · [Prevent Shared Key Auth](https://learn.microsoft.com/en-us/azure/storage/common/shared-key-authorization-prevent) · [Storage Service Encryption](https://learn.microsoft.com/en-us/azure/storage/common/storage-service-encryption) · [Customer-Managed Keys](https://learn.microsoft.com/en-us/azure/storage/common/customer-managed-keys-overview) · [Infrastructure Encryption](https://learn.microsoft.com/en-us/azure/storage/common/infrastructure-encryption-enable) · [Private Endpoints](https://learn.microsoft.com/en-us/azure/storage/common/storage-private-endpoints) · [Network Security](https://learn.microsoft.com/en-us/azure/storage/common/storage-network-security) · [Network Security Perimeter](https://learn.microsoft.com/en-us/azure/private-link/network-security-perimeter-concepts) · [Defender for Storage](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-storage-introduction) · [AKS Azure Files CSI](https://learn.microsoft.com/en-us/azure/aks/azure-csi-files-storage-provision) · [AKS Blob CSI](https://learn.microsoft.com/en-us/azure/aks/azure-blob-csi) · [Azure Container Storage](https://learn.microsoft.com/en-us/azure/storage/container-storage/container-storage-introduction).
 
 *Cross-Linked Hubs:* [Azure Defense-in-Depth Security Checklist](azure.md#architectural-blueprint-azure-defense-in-depth-security-checklist-app-service-private-aks-sql-storage-and-cosmos-db) · [Shared Multi-Tenant AKS Platform](azure.md#architectural-blueprint-enterprise-shared-kubernetes-platforms-on-azure-aks) · [Kubernetes Storage: Rook-Ceph vs. Longhorn, OpenEBS and Cloud CSI](kubernetes-storage.md#architectural-blueprint-kubernetes-storage-comparison-rook-ceph-vs-longhorn-openebs-and-cloud-csi-drivers) · [Kubernetes Backup, DR and DORA WORM Tiers](kubernetes-backup-migrations.md#architectural-blueprint-kubernetes-backup-disaster-recovery-and-multi-region-resilience) · [Azure Service Bus Claim-Check Pattern](message-queue.md#architectural-blueprint-handling-large-payloads-with-the-service-bus-claim-check-pattern).
+
+## Architectural Blueprint: Azure Blob Storage Top-to-Bottom Hierarchy — Storage Account, Containers, Block vs. Append vs. Page Blobs, Access Tiers and Zero-Trust Non-Negotiables
+
+!!! info "Read Azure Blob Storage From Top to Bottom — And Know Which Layer Breaks First in Production"
+    To design or audit **[Azure Blob Storage](https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blobs-overview)** fast, walk strictly from top to bottom: **1. Storage Account** (the primary naming, SKU, auth, and network boundary) → **2. Containers and the 3 Blob Types** (`BlockBlob`, `AppendBlob`, `PageBlob`) → **3. Access Tiers** (`Hot`, `Cool 30d`, `Cold 90d`, `Archive 180d`) → **4. Security and Redundancy Non-Negotiables** (**[Microsoft Entra ID RBAC](https://learn.microsoft.com/en-us/azure/storage/blobs/authorize-access-azure-active-directory)**, **[Private Endpoints](https://learn.microsoft.com/en-us/azure/storage/common/storage-private-endpoints)**, and **`LRS` / `ZRS` / `GRS` / `GZRS`**). While the companion blueprint above maps all four Azure Storage data services (`Blobs`, `Files`, `Queues`, `Tables`), this blueprint zooms into **Blob Storage object internals, the critical `Block Blobs Only` tiering rule, and layer-by-layer production misconfigurations**.
+
+<center markdown="1">
+
+[![Azure Blob Storage Top-to-Bottom Hierarchy: Storage Account, Containers, Block vs. Append vs. Page Blobs, Access Tiers and Zero-Trust Non-Negotiables by Nubenetes](/images/nubenetes_azure_blob_storage_top_to_bottom_hierarchy.svg){: width="1600" height="1120" }](/images/nubenetes_azure_blob_storage_top_to_bottom_hierarchy.svg)
+
+</center>
+
+### 1. Layer 1 — Storage Account (The Primary Boundary)
+
+Every blob, access rule, firewall, and invoice inherits from the **[Storage Account](https://learn.microsoft.com/en-us/azure/storage/common/storage-account-overview)**. Get these five boundary decisions right **before** uploading data:
+
+- **Globally Unique Naming and Endpoints**: `3–24` lowercase letters and numbers only (`https://<account>.blob.core.windows.net`, plus `.dfs.core.windows.net` when Hierarchical Namespace is enabled). Account names cannot be renamed later.
+- **Account Kind and Performance SKU (Billing Envelope)**:
+    - **`Standard general-purpose v2 (GPv2)`** — Recommended default for almost every workload; supports all four blob access tiers (`Hot`, `Cool`, `Cold`, `Archive`) and Lifecycle Management rules.
+    - **`Premium BlockBlobStorage`** — Low-latency SSD (`< 10 ms`) for high-transaction small-object workloads; no `Cool`/`Cold`/`Archive` tiering.
+    - **`Premium PageBlobStorage`** — Dedicated high-IOPS random read/write page blobs (legacy VHD scenarios).
+- **Namespace Topology (Immutable After Creation)**: Flat Blob namespace (supports container-level Point-in-Time Restore `PITR`) vs. **Hierarchical Namespace (`isHnsEnabled: true` / ADLS Gen2)** for real directories, atomic renames, and POSIX ACLs in analytics lakes.
+- **Authentication and Encryption Defaults**: Disable Shared Key authorization (`allowSharedKeyAccess: false`) and anonymous access (`allowBlobPublicAccess: false`), enforce `minimumTlsVersion: TLS1_2`, set `defaultToOAuthAuthentication: true`, and encrypt at rest via platform-managed (`MMK`) or Key Vault Customer-Managed Keys (`CMK`).
+- **Network Firewall Perimeter**: Default to `publicNetworkAccess: Disabled` and `networkAcls.defaultAction: Deny`, exposing data exclusively through VNet Private Endpoints (or tightly scoped service endpoints / NSP rules).
+
+### 2. Layer 2 — Containers and the Three Blob Types (Block vs. Append vs. Page)
+
+Inside an account, **Containers** (`3–63` lowercase alphanumeric/hyphen names) act as logical buckets organizing objects by virtual `/` prefixes. When a client creates a blob, its **`x-ms-blob-type` is locked for the lifetime of that object** — choose accurately up front:
+
+| Blob Type | Internal Write Structure | Max Object Size | Supports Access Tiers (`Hot`/`Cool`/`Cold`/`Archive`)? | Ideal Production Workloads | When Not to Use |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **[Block Blobs](https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blobs-overview) (`BlockBlob`)** | Up to `50,000` blocks (`<= 4,000 MiB` each); parallel `Put Block` + atomic commit via `Put Block List` | `~190.7 TiB` (`4,000 MiB × 50,000`) | **Yes — only tierable blob type** (`Standard GPv2`) | Text, images, video, streaming files, Parquet/Delta/Iceberg data, backups, static web assets | High-concurrency multi-writer tail logging without rewrite coordination |
+| **[Append Blobs](https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blobs-overview) (`AppendBlob`)** | Up to `50,000` append-only blocks (`<= 4 MiB` each); atomic tail-only `Append Block` (no in-place edits) | `~195 GiB` (`4 MiB × 50,000`) | **No** (no blob-level `Cool`/`Cold`/`Archive` tiering) | Logging, telemetry streams, immutable diagnostic and audit trails | Objects requiring edits, random seeks, or Lifecycle `Archive` transitions |
+| **[Page Blobs](https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blob-pageblob-overview) (`PageBlob`)** | Collection of `512-byte` aligned pages supporting sparse random read/write (`Put Page` / `Clear Page`) | `8 TiB` | **No** (no blob-level `Hot`/`Cool`/`Cold`/`Archive` tiering) | Legacy unmanaged VHD files, hypervisor backing pages, sparse random-I/O workloads | New Azure VM OS/data disks — use **[Azure Managed Disks](https://learn.microsoft.com/en-us/azure/virtual-machines/managed-disks-overview)** instead |
+
+### 3. Layer 3 — Access Tiers: Cost vs. Retrieval (Block Blobs Only)
+
+!!! warning "Critical Architectural Correction — Access Tiers Apply Only to Block Blobs"
+    A frequent poster and diagram error draws the tiering arrow from *Containers* or *Page Blobs* directly into *Access Tiers*. In Azure Storage, **blob-level access tiers (`Hot`, `Cool`, `Cold`, `Archive`) apply strictly to `Block Blobs` on `Standard GPv2` accounts** — calling `Set Blob Tier` on an `Append Blob` or `Page Blob` fails (`BlobTierNotSupportedForBlobType`). If you must archive historical logs stored in `Append Blobs`, rotate them into `Block Blobs` first before tiering.
+
+| Access Tier | Minimum Retention Window | Availability Model | Typical Retrieval Latency | Cost Profile (Storage vs. Access) | Best Fit |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **`Hot`** | `0 days` | Online | Milliseconds | Highest GB/month; lowest read, write, and transaction fees | Active apps, streaming media, hot backups, daily transforms |
+| **`Cool`** | **`30 days`** (early-deletion fee if moved/deleted sooner) | Online (`99%` SLA; `99.9%` RA) | Milliseconds | Lower GB/month; higher read and per-10k transaction fees | Infrequently read exports, 30–90 day backups, staging data |
+| **`Cold`** | **`90 days`** (early-deletion fee if moved/deleted sooner) | Online | Milliseconds (no rehydration) | Deeper GB/month savings than `Cool`; higher access/op fees | Rarely read historical data that still needs instant online reads |
+| **`Archive`** | **`180 days`** (early-deletion fee if moved/deleted sooner) | **Offline** (cannot read directly) | **Rehydration required**: `Standard <= 15 h` · `High < 1 h` (`< 10 GB`) | Lowest GB/month storage; rehydration + read egress cost | Multi-year compliance archives, cold DR copies, legal holds |
+
+Use **[Lifecycle Management](https://learn.microsoft.com/en-us/azure/storage/blobs/lifecycle-management-overview)** rules scoped explicitly to `blobTypes: ["blockBlob"]` and always include **[archive rehydration](https://learn.microsoft.com/en-us/azure/storage/blobs/archive-rehydrate-overview)** runbooks (target `Hot` or `Cool`, copying to a separate blob if you need to keep the original in `Archive`).
+
+### 4. Layer 4 — Security and Redundancy Non-Negotiables
+
+- **Identity-Based Access — [Microsoft Entra ID RBAC](https://learn.microsoft.com/en-us/azure/storage/blobs/authorize-access-azure-active-directory)**:
+    - Enforce **[`allowSharedKeyAccess: false`](https://learn.microsoft.com/en-us/azure/storage/common/shared-key-authorization-prevent)** so no workload or developer can use `512-bit` account keys or connection strings.
+    - Assign least-privilege **data-plane RBAC** (`Storage Blob Data Reader`, `Storage Blob Data Contributor`, or `Storage Blob Delegator`) to Managed Identities and AKS Workload Identities.
+    - When external pre-signed URLs are unavoidable, issue revocable Entra-signed **User Delegation SAS** tokens (`<= 7 days`, HTTPS-only).
+- **Network Isolation — [Private Endpoints](https://learn.microsoft.com/en-us/azure/storage/common/storage-private-endpoints)**:
+    - Disable public ingress (`publicNetworkAccess: Disabled`) and terminate traffic over a VNet **Private Endpoint** linked to the **`privatelink.blob.core.windows.net`** Private DNS Zone.
+    - Add a Network Security Perimeter (`NSP`) where strict exfiltration controls are required.
+- **Durability and Failover — [Redundancy Options](https://learn.microsoft.com/en-us/azure/storage/common/storage-redundancy)**:
+    - **`LRS`** (`11` nines, 3 copies inside 1 datacenter) — Dev/test or fully recreatable artifacts only.
+    - **`ZRS`** (`12` nines, synchronous across **3 Availability Zones**, **`RPO = 0`**) — Recommended baseline for zonal-resilient production workloads.
+    - **`GRS` / `RA-GRS`** (`16` nines, `LRS` primary + asynchronous paired region, **`RPO < 15 min`**) — Regional disaster recovery without zonal primary protection.
+    - **`GZRS` / `RA-GZRS`** (`16` nines, 3-AZ synchronous primary + asynchronous paired region) — Enterprise standard for mission-critical production data.
+
+### Reference Bicep: Hardened GPv2 Storage Account and Block-Blob Lifecycle Rule
+
+```bicep
+param storageAccountName string = 'stproddataexample01'
+param location string = resourceGroup().location
+
+resource storageAccount 'Microsoft.Storage/storageAccounts@2023-05-01' = {
+  name: storageAccountName
+  location: location
+  sku: {
+    name: 'Standard_GZRS'
+  }
+  kind: 'StorageV2'
+  properties: {
+    accessTier: 'Hot'
+    minimumTlsVersion: 'TLS1_2'
+    supportsHttpsTrafficOnly: true
+    allowBlobPublicAccess: false
+    allowSharedKeyAccess: false
+    defaultToOAuthAuthentication: true
+    publicNetworkAccess: 'Disabled'
+    networkAcls: {
+      defaultAction: 'Deny'
+      bypass: 'AzureServices'
+    }
+  }
+}
+
+resource lifecycle 'Microsoft.Storage/storageAccounts/managementPolicies@2023-05-01' = {
+  parent: storageAccount
+  name: 'default'
+  properties: {
+    policy: {
+      rules: [
+        {
+          name: 'tier-block-blobs-only'
+          enabled: true
+          type: 'Lifecycle'
+          definition: {
+            filters: {
+              blobTypes: [ 'blockBlob' ]
+              prefixMatch: [ 'exports/' ]
+            }
+            actions: {
+              baseBlob: {
+                tierToCool: { daysAfterModificationGreaterThan: 30 }
+                tierToCold: { daysAfterModificationGreaterThan: 90 }
+                tierToArchive: { daysAfterModificationGreaterThan: 180 }
+              }
+              version: {
+                delete: { daysAfterCreationGreaterThan: 90 }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
+```
+
+### Which Layer Do Teams Misconfigure Most Often in Production?
+
+1. **#1 Most Frequent FinOps Surprise — Layer 3 (Access Tiers and Lifecycle Churn)**: Teams enable aggressive `Cool (30d)` / `Cold (90d)` / `Archive (180d)` transitions across millions of `< 128 KB` high-churn objects or overwrite tiered blobs before their minimum retention window expires. Early-deletion penalties and per-10,000 transaction fees often exceed the GB/month savings. *Fix*: Filter Lifecycle rules to `blockBlob` prefixes with large, aging objects and always expire old Blob Versions.
+2. **#1 Most Frequent Security Finding — Layer 1 (Shared Keys and Public Access Left ON)**: Legacy connection strings keep `allowSharedKeyAccess: true` and `publicNetworkAccess: Enabled`, bypassing per-caller Entra ID audit trails and Conditional Access. *Fix*: Migrate callers to Managed Identity / Workload Identity first, then enforce Azure Policy denying shared keys and public access.
+3. **Layer 2 (Blob Type Mismatch)**: Teams attempt to tier `Append` or `Page` blobs to `Archive`, fight rewrite contention on `BlockBlob` append logs, or keep provisioning raw unmanaged `Page Blob` VHDs instead of **Azure Managed Disks**. *Fix*: Pick `BlockBlob` for anything needing tiering; rotate append logs to `BlockBlob` for long-term retention; use Managed Disks for VMs.
+4. **Layer 4 (Single-AZ `LRS` and Broken Private DNS)**: Stateful production accounts left on `LRS` survive neither a datacenter failure nor a zone outage; teams also forget that `GRS`/`GZRS` replication is **asynchronous (`RPO < 15 min`, not zero)**, or deploy a Private Endpoint without linking the `privatelink.blob.core.windows.net` Private DNS Zone (causing public-IP resolution failures and `403` errors). *Fix*: Default production to `ZRS`/`GZRS` and verify `nslookup` resolves the account FQDN to a private `10.x` / `172.x` / `192.168.x` IP from inside the VNet.
+
+*Official References (HTTP-200 Verified Microsoft Learn Documentation):* [Storage Account Overview](https://learn.microsoft.com/en-us/azure/storage/common/storage-account-overview) · [Introduction to Blob Storage](https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blobs-overview) · [Page Blobs Overview](https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blob-pageblob-overview) · [Access Tiers Overview](https://learn.microsoft.com/en-us/azure/storage/blobs/access-tiers-overview) · [Archive Rehydration Overview](https://learn.microsoft.com/en-us/azure/storage/blobs/archive-rehydrate-overview) · [Lifecycle Management Overview](https://learn.microsoft.com/en-us/azure/storage/blobs/lifecycle-management-overview) · [Authorize Access With Microsoft Entra ID](https://learn.microsoft.com/en-us/azure/storage/blobs/authorize-access-azure-active-directory) · [Prevent Shared Key Authorization](https://learn.microsoft.com/en-us/azure/storage/common/shared-key-authorization-prevent) · [Use Private Endpoints for Azure Storage](https://learn.microsoft.com/en-us/azure/storage/common/storage-private-endpoints) · [Azure Storage Redundancy](https://learn.microsoft.com/en-us/azure/storage/common/storage-redundancy) · [Azure Managed Disks Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/managed-disks-overview).
+
+*Cross-Linked Hubs:* [Microsoft Azure Storage Architecture (4 Core Services, Files, Queues, Tables and WORM)](azure.md#architectural-blueprint-microsoft-azure-storage-architecture-access-tiers-redundancy-and-zero-trust-data-protection) · [Azure Defense-in-Depth Security Checklist](azure.md#architectural-blueprint-azure-defense-in-depth-security-checklist-app-service-private-aks-sql-storage-and-cosmos-db) · [Kubernetes Storage: Rook-Ceph vs. Longhorn, OpenEBS and Cloud CSI](kubernetes-storage.md#architectural-blueprint-kubernetes-storage-comparison-rook-ceph-vs-longhorn-openebs-and-cloud-csi-drivers) · [Azure Service Bus Claim-Check Pattern](message-queue.md#architectural-blueprint-handling-large-payloads-with-the-service-bus-claim-check-pattern).
 
 ## Architectural Blueprint: Active Directory vs. Microsoft Entra ID — Cloud and Hybrid Identity Mapping, Phased Migration and Zero-Trust Controls
 
