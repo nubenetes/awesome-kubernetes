@@ -126,7 +126,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <a class="topic-heatcell th-5" href="/managed-kubernetes-in-public-cloud/" data-dim="Cloud Providers (Hyperscalers)" title="Managed Kubernetes (Public Cloud) — 253 resources"><span class="topic-heatcell__name">Managed Kubernetes (Public Cloud)</span><span class="topic-heatcell__n">253</span></a>
 <a class="topic-heatcell th-5" href="/aws-newfeatures/" data-dim="Cloud Providers (Hyperscalers)" title="AWS New Features — 136 resources"><span class="topic-heatcell__name">AWS New Features</span><span class="topic-heatcell__n">136</span></a>
 <a class="topic-heatcell th-4" href="/aws-security/" data-dim="Cloud Providers (Hyperscalers)" title="AWS Security — 89 resources"><span class="topic-heatcell__name">AWS Security</span><span class="topic-heatcell__n">89</span></a>
-<a class="topic-heatcell th-4" href="/GoogleCloudPlatform/" data-dim="Cloud Providers (Hyperscalers)" title="Google Cloud Platform (GCP) — 78 resources"><span class="topic-heatcell__name">Google Cloud Platform (GCP)</span><span class="topic-heatcell__n">78</span></a>
+<a class="topic-heatcell th-4" href="/GoogleCloudPlatform/" data-dim="Cloud Providers (Hyperscalers)" title="Google Cloud Platform (GCP) — 79 resources"><span class="topic-heatcell__name">Google Cloud Platform (GCP)</span><span class="topic-heatcell__n">79</span></a>
 <a class="topic-heatcell th-4" href="/aws-networking/" data-dim="Cloud Providers (Hyperscalers)" title="AWS Networking — 59 resources"><span class="topic-heatcell__name">AWS Networking</span><span class="topic-heatcell__n">59</span></a>
 <a class="topic-heatcell th-4" href="/aws-miscellaneous/" data-dim="Cloud Providers (Hyperscalers)" title="AWS Miscellaneous — 50 resources"><span class="topic-heatcell__name">AWS Miscellaneous</span><span class="topic-heatcell__n">50</span></a>
 <a class="topic-heatcell th-4" href="/aws-serverless/" data-dim="Cloud Providers (Hyperscalers)" title="AWS Serverless — 48 resources"><span class="topic-heatcell__name">AWS Serverless</span><span class="topic-heatcell__n">48</span></a>
@@ -383,7 +383,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 
 ## Cloud Providers (Hyperscalers)
 
-- **[Google Cloud Platform (GCP)](./GoogleCloudPlatform.md)** <span class="topic-count">78</span>
+- **[Google Cloud Platform (GCP)](./GoogleCloudPlatform.md)** <span class="topic-count">79</span>
 - **[AWS Architecture](./aws-architecture.md)** <span class="topic-count">27</span>
 - **[AWS Backup](./aws-backup.md)** <span class="topic-count">17</span>
 - **[AWS Containers](./aws-containers.md)** <span class="topic-count">16</span>

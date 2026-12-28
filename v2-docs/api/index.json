@@ -12,14 +12,14 @@
     "v1_archive": "https://nubenetes.com/v1/"
   },
   "stats": {
-    "v1_total_inventory": 22019,
-    "v2_total_resources": 17825,
-    "v2_verified_online": 13650,
-    "v2_fresh_2025_2026": 4913,
-    "v2_deep_ai_summaries": 12724,
+    "v1_total_inventory": 22020,
+    "v2_total_resources": 17826,
+    "v2_verified_online": 13651,
+    "v2_fresh_2025_2026": 4914,
+    "v2_deep_ai_summaries": 12725,
     "v2_cncf_projects": 64,
     "v2_categories": 171,
-    "v2_architecture_blueprints": 109
+    "v2_architecture_blueprints": 110
   },
   "dimensions": [
     "AI",
@@ -4641,8 +4641,8 @@
       "v1_url": "https://nubenetes.com/v1/GoogleCloudPlatform/",
       "api_url": "https://nubenetes.com/api/categories/GoogleCloudPlatform.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/GoogleCloudPlatform.md",
-      "resource_count": 78,
-      "fresh_2025_2026_count": 41,
+      "resource_count": 79,
+      "fresh_2025_2026_count": 42,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -4722,21 +4722,24 @@
           "summary": "Google Cloud's flagship enterprise AI platform unifying Model Garden (offering 200+ models including Gemini, Claude, and Llama), Vertex AI Agent Builder, Ray on Vertex AI, and automated evaluation guardrails...."
         },
         {
-          "title": "Google Cloud Generative AI and Vertex AI Reference Architectures",
-          "url": "https://github.com/GoogleCloudPlatform/generative-ai",
+          "title": "Google Cloud Well-Architected Framework — Agentic AI Perspective: Reliability",
+          "url": "https://docs.cloud.google.com/architecture/framework/perspectives/agentic-ai/reliability",
           "year": "2026",
           "stars": 5,
-          "gh_stars": 17847,
-          "gh_license": "Apache-2.0",
+          "gh_stars": null,
+          "gh_license": null,
           "cncf_status": null,
           "tags": [
             "[AI]",
             "[CLOUD-AI]",
             "[DE FACTO STANDARD]",
+            "[DOCUMENTATION]",
             "[GUIDE]",
-            "[LLM]"
+            "[LLM]",
+            "[MCP]",
+            "[SRE]"
           ],
-          "summary": "Curator Insight: Official Google Cloud repository of production notebooks, sample apps, and architectural workflows for Gemini on Vertex AI. Live Grounding: Covers Vertex AI Agent Engine, RAG grounding, function..."
+          "summary": "Curator Insight: Official Google Cloud Well-Architected Framework specification for engineering fault-tolerant, production-grade autonomous AI agents and multi-agent topologies — essential reading for Cloud..."
         }
       ]
     },

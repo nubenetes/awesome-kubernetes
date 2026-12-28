@@ -803428,3 +803428,60 @@ https://github.com/Jamonygr/azure-platform-engineering-lab/blob/main/wiki/README
   category: iac
   gh_license: MIT
   gh_stars: 20
+https://docs.cloud.google.com/architecture/framework/perspectives/agentic-ai/reliability:
+  title: 'Google Cloud Well-Architected Framework — Agentic AI Perspective: Reliability'
+  description: 'Official Google Cloud Architecture Center reliability specification
+    for production AI agents across five pillars and seven agent components: deconstructing
+    monolithic agents into DDD-bounded specialists over A2A/MCP, scoped external memory,
+    dual cognitive and quota circuit breakers, N-run statistical evals, OpenTelemetry
+    semantic SLIs/SLOs, and rigid deterministic FSM and HITL boundaries.'
+  year: '2026'
+  stars: 5
+  ai_summary: 'Curator Insight: Official Google Cloud Well-Architected Framework specification
+    for engineering fault-tolerant, production-grade autonomous AI agents and multi-agent
+    topologies — essential reading for Cloud Architects, AI Engineers, and SREs because
+    traditional HTTP 200 checks and single-run unit tests miss silent hallucinations,
+    runaway loops, TPM/RPM quota collapses at 5% CPU, and shared SNAT exhaustion.
+    Live Grounding: Codifies five pillars across seven agent components, starting
+    with splitting monolithic agents into DDD-bounded specialists over A2A and MCP
+    with event-driven ambient choreography, logical/egress bulkheads, decoupled ephemeral
+    tool sandboxes, and Saga compensating handlers, alongside externalized scoped
+    memory (ADK app:/user:/temp:), WAL checkpointing and FSM dead-letter queues, dual
+    cognitive and quota circuit breakers, cache-aware inference gateway failover,
+    mandatory idempotency keys, multi-attempt statistical trajectory evaluations,
+    OpenTelemetry semantic SLIs/SLOs, and rigid deterministic FSM, pre-/post-condition
+    schema, truth-sync, and point-of-no-return HITL boundaries.'
+  language: English
+  resource_type: Official Docs
+  complexity: Advanced
+  is_microservice: true
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-28T11:27:04.360726+00:00'
+  last_ai_eval: '2026-12-28T11:27:04.360726+00:00'
+  company: Google
+  geo_region: North America
+  hierarchy:
+  - AI Agents and MCP
+  - Cloud AI Platforms
+  - Google Cloud Vertex AI
+  tags:
+  - '[AI]'
+  - '[CLOUD-AI]'
+  - '[DE FACTO STANDARD]'
+  - '[DOCUMENTATION]'
+  - '[GUIDE]'
+  - '[LLM]'
+  - '[MCP]'
+  - '[SRE]'
+  v1_locations:
+  - docs/GoogleCloudPlatform.md
+  v2_locations:
+  - GoogleCloudPlatform.md
+  youtube_mosaic: {}
+  impact_score: 97
+  category: GoogleCloudPlatform
