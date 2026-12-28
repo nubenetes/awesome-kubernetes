@@ -1867,12 +1867,48 @@ class TestPipelineInvariants(unittest.TestCase):
         self.assertIn('class="nb-cyber-spotlight"', idx_txt)
         self.assertLess(idx_txt.index('class="nb-cyber-spotlight"'), idx_txt.index("## Trending Now"))
         for token in (
+            "https://eurepoc.eu",
             "https://brechas.es",
             "https://brechas.es/conectar/",
-            "https://github.com/midudev/brechas.es",
-            "/eu-cloud-spain/#national-compliance-and-breach-intelligence",
+            "https://bonjourlafuite.eu.org",
+            "https://ukdatabreachtracker.co.uk",
+            "https://datalekt.nl",
+            "https://swissthreatwatch.ch",
+            "https://www.cyberinfo.no",
+            "https://www.enforcementtracker.com",
+            "https://cert-agid.gov.it",
+            "/eu-sovereign-cloud/#pan-european-cyber-and-breach-intelligence",
         ):
             self.assertIn(token, idx_txt)
+
+        eu_radar_spec = (
+            ("eu-sovereign-cloud.md", "https://eurepoc.eu", None),
+            ("eu-cloud-spain.md", "https://brechas.es", "[SPANISH CONTENT]"),
+            ("eu-cloud-france.md", "https://bonjourlafuite.eu.org", "[FRENCH CONTENT]"),
+            ("eu-cloud-uk.md", "https://ukdatabreachtracker.co.uk", None),
+            ("eu-cloud-benelux.md", "https://datalekt.nl", "[DUTCH CONTENT]"),
+            ("eu-cloud-switzerland-dach.md", "https://swissthreatwatch.ch", None),
+            ("eu-cloud-nordics.md", "https://www.cyberinfo.no", "[NORWEGIAN CONTENT]"),
+            ("eu-cloud-germany.md", "https://www.enforcementtracker.com", None),
+            ("eu-cloud-italy.md", "https://cert-agid.gov.it", "[ITALIAN CONTENT]"),
+        )
+        for fname, url, lang_tag in eu_radar_spec:
+            self.assertIn(url, inv, f"Missing in inventory: {url}")
+            self.assertLessEqual(inv[url]["stars"], 5)
+            with open(os.path.join(REPO_ROOT, "docs", fname), "r", encoding="utf-8") as f:
+                self.assertIn(url, f.read(), f"Missing {url} in docs/{fname}")
+            with open(os.path.join(REPO_ROOT, "v2-docs", fname), "r", encoding="utf-8") as f:
+                v2_txt = f.read()
+            self.assertIn(url, v2_txt, f"Missing {url} in v2-docs/{fname}")
+            if lang_tag:
+                self.assertIn(lang_tag, v2_txt, f"Missing {lang_tag} in v2-docs/{fname}")
+
+        for xref in ("docs/neoclouds-europe.md", "docs/devsecops.md"):
+            with open(os.path.join(REPO_ROOT, xref), "r", encoding="utf-8") as f:
+                xtxt = f.read()
+            self.assertIn("https://eurepoc.eu", xtxt) if xref.endswith("devsecops.md") else self.assertIn("/eu-sovereign-cloud/", xtxt)
+            self.assertIn("/eu-cloud-france/", xtxt)
+            self.assertIn("/eu-cloud-italy/", xtxt)
 
         for rel in ("docs/devsecops.md", "docs/ai-agents-mcp.md"):
             with open(os.path.join(REPO_ROOT, rel), "r", encoding="utf-8") as f:
@@ -1880,7 +1916,14 @@ class TestPipelineInvariants(unittest.TestCase):
 
         with open(os.path.join(REPO_ROOT, "data", "curation_sources.yaml"), "r", encoding="utf-8") as f:
             cs_txt = f.read()
-        self.assertIn("https://brechas.es/rss.xml", cs_txt)
+        for feed in (
+            "https://brechas.es/rss.xml",
+            "https://eurepoc.eu/feed/",
+            "https://bonjourlafuite.eu.org/feed.xml",
+            "https://ukdatabreachtracker.co.uk/feed/",
+            "https://cert-agid.gov.it/feed/",
+        ):
+            self.assertIn(feed, cs_txt)
         self.assertIn("midudev/brechas.es", cs_txt)
         self.assertIn("kubernetes-sigs/cluster-api", cs_txt)
         self.assertIn("rancher/cluster-api-provider-rke2", cs_txt)

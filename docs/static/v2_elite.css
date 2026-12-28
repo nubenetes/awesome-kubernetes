@@ -6516,14 +6516,14 @@ summary.v2-vid-summary-enhanced {
   }
 }
 
-/* Compact V2 Homepage Spotlight: Spain DevSecOps & Cyber Radar (brechas.es) */
+/* Compact V2 Homepage Spotlight: European & National DevSecOps Breach Radar */
 .nb-cyber-spotlight {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 0.45rem;
+  gap: 0.42rem;
   align-items: center;
   margin-block: 0 1.25rem;
-  padding: 0.75rem 1rem;
+  padding: 0.72rem 0.95rem;
   border-radius: 12px;
   border: 1px solid rgba(245, 158, 11, 0.35);
   border-inline-start: 4px solid #f59e0b;
@@ -6536,23 +6536,19 @@ summary.v2-vid-summary-enhanced {
   background: linear-gradient(135deg, rgba(120, 53, 15, 0.22), rgba(11, 41, 66, 0.55));
 }
 
-@media (min-width: 960px) {
-  .nb-cyber-spotlight {
-    grid-template-columns: minmax(0, 1fr) auto;
-    column-gap: 1rem;
-    row-gap: 0.35rem;
-  }
-  .nb-cyber-spotlight__meta {
-    grid-column: 1;
-  }
-  .nb-cyber-spotlight__body {
-    grid-column: 1;
-  }
-  .nb-cyber-spotlight__actions {
-    grid-column: 2;
-    grid-row: 1 / span 2;
-    justify-content: flex-end;
-  }
+.nb-cyber-spotlight__btn--eu {
+  border-color: rgba(99, 102, 241, 0.45);
+  background: rgba(99, 102, 241, 0.12);
+}
+
+.nb-cyber-spotlight__btn--mcp {
+  border-color: rgba(14, 165, 233, 0.45);
+  background: rgba(14, 165, 233, 0.12);
+}
+
+.nb-cyber-spotlight__btn--hub {
+  border-color: rgba(16, 185, 129, 0.42);
+  background: rgba(16, 185, 129, 0.1);
 }
 
 .nb-cyber-spotlight__meta {

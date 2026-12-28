@@ -4,15 +4,35 @@
   "title": "Italy Sovereign Cloud & Private DCs",
   "dimension": "European Sovereign Cloud & Private DCs",
   "url": "https://nubenetes.com/eu-cloud-italy/",
-  "resource_count": 12,
-  "fresh_2025_2026_count": 12,
+  "resource_count": 13,
+  "fresh_2025_2026_count": 13,
   "top_tags": [
     "[EMERGING]",
     "[SOVEREIGN-EU]",
     "[GPU]",
-    "[DRP-RESILIENCE]"
+    "[COMPLIANCE]",
+    "[DE FACTO STANDARD]",
+    "[DRP-RESILIENCE]",
+    "[SECURITY]",
+    "[SOVEREIGN-CLOUD]"
   ],
   "resources": [
+    {
+      "title": "CERT-AGID: Portale Pubblico Campagne Malevole, Furti Dati e Incidenti Cyber in Italia",
+      "url": "https://cert-agid.gov.it",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMPLIANCE]",
+        "[DE FACTO STANDARD]",
+        "[SECURITY]",
+        "[SOVEREIGN-CLOUD]"
+      ],
+      "summary": "Curator Insight: Official Italian public-sector CERT portal (Agenzia per l'Italia Digitale) serving as Italy's most reliable openly crawlable public feed for active ransomware, infostealer, credential-exposure, and data-theft campaigns affecting Italian enterprises and public administrations (where Garante Privacy breach notifications remain confidential). Live Grounding: Publishes weekly campaign digests, verified IOCs, threat-intelligence bulletins, and an open RSS feed (https://cert-agid.gov.it/feed/)."
+    },
     {
       "title": "Agenzia per la Cybersicurezza Nazionale (ACN Italy)",
       "url": "https://www.acn.gov.it/portale/en/home",

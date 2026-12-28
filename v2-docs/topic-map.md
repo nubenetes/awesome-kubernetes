@@ -155,16 +155,16 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <div class="topic-heatmap__dim">European Sovereign Cloud & Private DCs</div>
 <div class="topic-heatmap__cells">
 <a class="topic-heatcell th-3" href="/eu-cloud-iac-maturity/" data-dim="European Sovereign Cloud &amp; Private DCs" title="IaC Automation & Maturity vs Hyperscalers — 27 resources"><span class="topic-heatcell__name">IaC Automation & Maturity vs Hyperscalers</span><span class="topic-heatcell__n">27</span></a>
-<a class="topic-heatcell th-3" href="/eu-cloud-germany/" data-dim="European Sovereign Cloud &amp; Private DCs" title="Germany Sovereign Cloud & Private DCs — 21 resources"><span class="topic-heatcell__name">Germany Sovereign Cloud & Private DCs</span><span class="topic-heatcell__n">21</span></a>
-<a class="topic-heatcell th-3" href="/eu-cloud-france/" data-dim="European Sovereign Cloud &amp; Private DCs" title="France Sovereign Cloud & Private DCs — 20 resources"><span class="topic-heatcell__name">France Sovereign Cloud & Private DCs</span><span class="topic-heatcell__n">20</span></a>
+<a class="topic-heatcell th-3" href="/eu-cloud-germany/" data-dim="European Sovereign Cloud &amp; Private DCs" title="Germany Sovereign Cloud & Private DCs — 22 resources"><span class="topic-heatcell__name">Germany Sovereign Cloud & Private DCs</span><span class="topic-heatcell__n">22</span></a>
+<a class="topic-heatcell th-3" href="/eu-cloud-france/" data-dim="European Sovereign Cloud &amp; Private DCs" title="France Sovereign Cloud & Private DCs — 21 resources"><span class="topic-heatcell__name">France Sovereign Cloud & Private DCs</span><span class="topic-heatcell__n">21</span></a>
 <a class="topic-heatcell th-3" href="/eu-cloud-spain/" data-dim="European Sovereign Cloud &amp; Private DCs" title="Spain Sovereign Cloud & Private DCs — 20 resources"><span class="topic-heatcell__name">Spain Sovereign Cloud & Private DCs</span><span class="topic-heatcell__n">20</span></a>
-<a class="topic-heatcell th-3" href="/eu-sovereign-cloud/" data-dim="European Sovereign Cloud &amp; Private DCs" title="EU Sovereign Cloud Overview & TCO — 17 resources"><span class="topic-heatcell__name">EU Sovereign Cloud Overview & TCO</span><span class="topic-heatcell__n">17</span></a>
-<a class="topic-heatcell th-3" href="/eu-cloud-benelux/" data-dim="European Sovereign Cloud &amp; Private DCs" title="Netherlands & Benelux Cloud & DCs — 16 resources"><span class="topic-heatcell__name">Netherlands & Benelux Cloud & DCs</span><span class="topic-heatcell__n">16</span></a>
+<a class="topic-heatcell th-3" href="/eu-sovereign-cloud/" data-dim="European Sovereign Cloud &amp; Private DCs" title="EU Sovereign Cloud Overview & TCO — 18 resources"><span class="topic-heatcell__name">EU Sovereign Cloud Overview & TCO</span><span class="topic-heatcell__n">18</span></a>
+<a class="topic-heatcell th-3" href="/eu-cloud-benelux/" data-dim="European Sovereign Cloud &amp; Private DCs" title="Netherlands & Benelux Cloud & DCs — 17 resources"><span class="topic-heatcell__name">Netherlands & Benelux Cloud & DCs</span><span class="topic-heatcell__n">17</span></a>
 <a class="topic-heatcell th-3" href="/eu-cloud-workloads-stack/" data-dim="European Sovereign Cloud &amp; Private DCs" title="Hypervisors, IaaS, K8s & Sovereign AI — 14 resources"><span class="topic-heatcell__name">Hypervisors, IaaS, K8s & Sovereign AI</span><span class="topic-heatcell__n">14</span></a>
-<a class="topic-heatcell th-3" href="/eu-cloud-nordics/" data-dim="European Sovereign Cloud &amp; Private DCs" title="Nordics Green Cloud & AI Factories — 13 resources"><span class="topic-heatcell__name">Nordics Green Cloud & AI Factories</span><span class="topic-heatcell__n">13</span></a>
-<a class="topic-heatcell th-3" href="/eu-cloud-switzerland-dach/" data-dim="European Sovereign Cloud &amp; Private DCs" title="Switzerland & Austria (Alpine Sovereign) — 13 resources"><span class="topic-heatcell__name">Switzerland & Austria (Alpine Sovereign)</span><span class="topic-heatcell__n">13</span></a>
-<a class="topic-heatcell th-3" href="/eu-cloud-uk/" data-dim="European Sovereign Cloud &amp; Private DCs" title="United Kingdom Sovereign Cloud & DCs — 13 resources"><span class="topic-heatcell__name">United Kingdom Sovereign Cloud & DCs</span><span class="topic-heatcell__n">13</span></a>
-<a class="topic-heatcell th-3" href="/eu-cloud-italy/" data-dim="European Sovereign Cloud &amp; Private DCs" title="Italy Sovereign Cloud & Private DCs — 12 resources"><span class="topic-heatcell__name">Italy Sovereign Cloud & Private DCs</span><span class="topic-heatcell__n">12</span></a>
+<a class="topic-heatcell th-3" href="/eu-cloud-nordics/" data-dim="European Sovereign Cloud &amp; Private DCs" title="Nordics Green Cloud & AI Factories — 14 resources"><span class="topic-heatcell__name">Nordics Green Cloud & AI Factories</span><span class="topic-heatcell__n">14</span></a>
+<a class="topic-heatcell th-3" href="/eu-cloud-switzerland-dach/" data-dim="European Sovereign Cloud &amp; Private DCs" title="Switzerland & Austria (Alpine Sovereign) — 14 resources"><span class="topic-heatcell__name">Switzerland & Austria (Alpine Sovereign)</span><span class="topic-heatcell__n">14</span></a>
+<a class="topic-heatcell th-3" href="/eu-cloud-uk/" data-dim="European Sovereign Cloud &amp; Private DCs" title="United Kingdom Sovereign Cloud & DCs — 14 resources"><span class="topic-heatcell__name">United Kingdom Sovereign Cloud & DCs</span><span class="topic-heatcell__n">14</span></a>
+<a class="topic-heatcell th-3" href="/eu-cloud-italy/" data-dim="European Sovereign Cloud &amp; Private DCs" title="Italy Sovereign Cloud & Private DCs — 13 resources"><span class="topic-heatcell__name">Italy Sovereign Cloud & Private DCs</span><span class="topic-heatcell__n">13</span></a>
 <a class="topic-heatcell th-2" href="/eu-cloud-resilience-sla/" data-dim="European Sovereign Cloud &amp; Private DCs" title="RPO, RTO, SLAs, DRP & Replication — 6 resources"><span class="topic-heatcell__name">RPO, RTO, SLAs, DRP & Replication</span><span class="topic-heatcell__n">6</span></a>
 </div>
 </div>
@@ -418,18 +418,18 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 
 ## European Sovereign Cloud & Private DCs
 
-- **[Netherlands & Benelux Cloud & DCs](./eu-cloud-benelux.md)** <span class="topic-count">16</span>
-- **[France Sovereign Cloud & Private DCs](./eu-cloud-france.md)** <span class="topic-count">20</span>
-- **[Germany Sovereign Cloud & Private DCs](./eu-cloud-germany.md)** <span class="topic-count">21</span>
+- **[Netherlands & Benelux Cloud & DCs](./eu-cloud-benelux.md)** <span class="topic-count">17</span>
+- **[France Sovereign Cloud & Private DCs](./eu-cloud-france.md)** <span class="topic-count">21</span>
+- **[Germany Sovereign Cloud & Private DCs](./eu-cloud-germany.md)** <span class="topic-count">22</span>
 - **[IaC Automation & Maturity vs Hyperscalers](./eu-cloud-iac-maturity.md)** <span class="topic-count">27</span>
-- **[Italy Sovereign Cloud & Private DCs](./eu-cloud-italy.md)** <span class="topic-count">12</span>
-- **[Nordics Green Cloud & AI Factories](./eu-cloud-nordics.md)** <span class="topic-count">13</span>
+- **[Italy Sovereign Cloud & Private DCs](./eu-cloud-italy.md)** <span class="topic-count">13</span>
+- **[Nordics Green Cloud & AI Factories](./eu-cloud-nordics.md)** <span class="topic-count">14</span>
 - **[RPO, RTO, SLAs, DRP & Replication](./eu-cloud-resilience-sla.md)** <span class="topic-count">6</span>
 - **[Spain Sovereign Cloud & Private DCs](./eu-cloud-spain.md)** <span class="topic-count">20</span>
-- **[Switzerland & Austria (Alpine Sovereign)](./eu-cloud-switzerland-dach.md)** <span class="topic-count">13</span>
-- **[United Kingdom Sovereign Cloud & DCs](./eu-cloud-uk.md)** <span class="topic-count">13</span>
+- **[Switzerland & Austria (Alpine Sovereign)](./eu-cloud-switzerland-dach.md)** <span class="topic-count">14</span>
+- **[United Kingdom Sovereign Cloud & DCs](./eu-cloud-uk.md)** <span class="topic-count">14</span>
 - **[Hypervisors, IaaS, K8s & Sovereign AI](./eu-cloud-workloads-stack.md)** <span class="topic-count">14</span>
-- **[EU Sovereign Cloud Overview & TCO](./eu-sovereign-cloud.md)** <span class="topic-count">17</span>
+- **[EU Sovereign Cloud Overview & TCO](./eu-sovereign-cloud.md)** <span class="topic-count">18</span>
 
 </section>
 

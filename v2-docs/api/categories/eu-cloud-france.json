@@ -4,17 +4,37 @@
   "title": "France Sovereign Cloud & Private DCs",
   "dimension": "European Sovereign Cloud & Private DCs",
   "url": "https://nubenetes.com/eu-cloud-france/",
-  "resource_count": 20,
-  "fresh_2025_2026_count": 20,
+  "resource_count": 21,
+  "fresh_2025_2026_count": 21,
   "top_tags": [
     "[EMERGING]",
     "[SOVEREIGN-EU]",
-    "[GPU]",
     "[DRP-RESILIENCE]",
+    "[GPU]",
+    "[COMPLIANCE]",
+    "[DE FACTO STANDARD]",
     "[HYPERVISOR]",
     "[LLM]"
   ],
   "resources": [
+    {
+      "title": "Bonjour la fuite: Registre Public des Fuites de Donnees en France",
+      "url": "https://bonjourlafuite.eu.org",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[COMPLIANCE]",
+        "[DE FACTO STANDARD]",
+        "[DRP-RESILIENCE]",
+        "[SECURITY]",
+        "[SOVEREIGN-CLOUD]",
+        "[SOVEREIGN-EU]"
+      ],
+      "summary": "Curator Insight: France's flagship citizen-led, open-source public registry of corporate and public-administration data leaks ([Framagit: aeris/bonjour-la-fuite](https://framagit.org/aeris/bonjour-la-fuite)), directly equivalent in spirit to Spain's brechas.es for French DevSecOps and SecNumCloud/GDPR supply-chain due diligence. Live Grounding: Tracks 886+ confirmed and credibly claimed French personal-data breaches with exposed-field taxonomies, source citations, GPG-signed submissions, and a live Atom feed (https://bonjourlafuite.eu.org/feed.xml)."
+    },
     {
       "title": "3DS OUTSCALE (Dassault Systemes)",
       "url": "https://en.outscale.com",

@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Nordics Green Cloud and AI Factories"
 dimension: "European Sovereign Cloud & Private DCs"
-resource_count: 13
-fresh_2025_2026_count: 13
+resource_count: 14
+fresh_2025_2026_count: 14
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/eu-cloud-nordics.md"
@@ -15,7 +15,7 @@ search:
 # Nordics Green Cloud and AI Factories
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=European%20Sovereign%20Cloud%20%26%20Private%20DCs" title="Explore all European Sovereign Cloud &amp; Private DCs categories">European Sovereign Cloud &amp; Private DCs</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>13</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>13</strong> Fresh (2025–2026)</a><a class="v2-intel-v1" href="/v1/eu-cloud-nordics/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=European%20Sovereign%20Cloud%20%26%20Private%20DCs" title="Explore all European Sovereign Cloud &amp; Private DCs categories">European Sovereign Cloud &amp; Private DCs</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>14</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>14</strong> Fresh (2025–2026)</a><a class="v2-intel-v1" href="/v1/eu-cloud-nordics/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 !!! abstract "Deep-Dive Topic Pages"
@@ -69,6 +69,9 @@ Sweden and Finland (*EU Member States*) together with Norway and Iceland (*EEA G
 
 <div id="curated-resources" class="v2-resources-start"></div>
 
+## National Compliance And Breach Intelligence
+
+  - **(2026)** [==Cyberinfo.no: Norsk Hendelsesdatabase og Levende Cybersikkerhetsinformasjon==](https://www.cyberinfo.no) <span class='md-tag md-tag--warning'>[NORWEGIAN CONTENT]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag v2-tag-hidden' hidden>[SECURITY]</span> <span class='md-tag v2-tag-hidden' hidden>[SOVEREIGN-CLOUD]</span> — Curator Insight: Zero-account, ad-free Norwegian and Nordic situational-awareness cybersecurity platform featuring a searchable incident database (Hendelsesdatabase), sector threat matrix, threat-actor tracking, and exploited-vulnerability summaries. Live Grounding: Continuously updated public resource supporting Nordic critical-infrastructure, public-sector, and sovereign cloud risk teams without paywalls or third-party trackers.
 ## Hydro And Geothermal AI Data Centers And Eurohpc Supercomputing
 
   - **(2026)** [Bulk Infrastructure Nordic Green Data Centers](https://bulkinfrastructure.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Norwegian hyperscale data center and dark-fiber subsea carrier operating Norway's massive renewable-powered NO1 campus and ultra-low-latency transatlantic/Nordic connectivity.
@@ -94,5 +97,5 @@ Sweden and Finland (*EU Member States*) together with Norway and Iceland (*EEA G
 ---
 💡 **Explore Related:** [EU Sovereign Cloud Overview & TCO](./eu-sovereign-cloud.md) | [Spain Sovereign Cloud & Private DCs](./eu-cloud-spain.md) | [Germany Sovereign Cloud & Private DCs](./eu-cloud-germany.md)
 
-🔗 **See Also:** [Demos](./demos.md) | [DevOps](./devops.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [Demos](./demos.md)
 

@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Netherlands and Benelux Cloud and Data Centers"
 dimension: "European Sovereign Cloud & Private DCs"
-resource_count: 16
-fresh_2025_2026_count: 16
+resource_count: 17
+fresh_2025_2026_count: 17
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/eu-cloud-benelux.md"
@@ -15,7 +15,7 @@ search:
 # Netherlands and Benelux Cloud and Data Centers
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=European%20Sovereign%20Cloud%20%26%20Private%20DCs" title="Explore all European Sovereign Cloud &amp; Private DCs categories">European Sovereign Cloud &amp; Private DCs</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>16</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>16</strong> Fresh (2025–2026)</a><a class="v2-intel-v1" href="/v1/eu-cloud-benelux/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=European%20Sovereign%20Cloud%20%26%20Private%20DCs" title="Explore all European Sovereign Cloud &amp; Private DCs categories">European Sovereign Cloud &amp; Private DCs</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>17</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>17</strong> Fresh (2025–2026)</a><a class="v2-intel-v1" href="/v1/eu-cloud-benelux/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 !!! abstract "Deep-Dive Topic Pages"
@@ -70,6 +70,9 @@ The Benelux triangle anchors both **Europe's highest-capacity Internet peering**
 
 <div id="curated-resources" class="v2-resources-start"></div>
 
+## National Compliance And Breach Intelligence
+
+  - **(2026)** [==DataLekt.nl: Overzicht van Cyberincidenten en Datalekken in Nederland==](https://datalekt.nl) <span class='md-tag md-tag--warning'>[DUTCH CONTENT]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag v2-tag-hidden' hidden>[SOVEREIGN-CLOUD]</span> — Curator Insight: Independent Dutch public registry and interactive map cataloging publicly disclosed data leaks, ransomware incidents, DDoS disruptions, and regulatory fines across Netherlands enterprises, municipalities, and institutions since 2016. Live Grounding: Supports BIO, NEN 7510, GDPR, and Benelux third-party vendor exposure audits by aggregating verified Dutch media and authority disclosures in one chronological archive.
 ## FLAP-D Colocation AMS-IX Interconnection And Luxembourg Tier IV Data Centers
 
   - **(2026)** [AMS-IX: Amsterdam Internet Exchange](https://www.ams-ix.net/ams) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — One of the world's largest non-profit neutral peering exchanges anchored in Amsterdam, providing ultra-low-latency European and transatlantic traffic distribution across sovereign clouds and carriers.
@@ -98,5 +101,5 @@ The Benelux triangle anchors both **Europe's highest-capacity Internet peering**
 ---
 💡 **Explore Related:** [EU Sovereign Cloud Overview & TCO](./eu-sovereign-cloud.md) | [Spain Sovereign Cloud & Private DCs](./eu-cloud-spain.md) | [Germany Sovereign Cloud & Private DCs](./eu-cloud-germany.md)
 
-🔗 **See Also:** [European Neoclouds & Country AI Factories](./neoclouds-europe.md) | [AI Agents & MCP](./ai-agents-mcp.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [Demos](./demos.md)
 

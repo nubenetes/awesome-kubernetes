@@ -4,16 +4,35 @@
   "title": "Germany Sovereign Cloud & Private DCs",
   "dimension": "European Sovereign Cloud & Private DCs",
   "url": "https://nubenetes.com/eu-cloud-germany/",
-  "resource_count": 21,
-  "fresh_2025_2026_count": 21,
+  "resource_count": 22,
+  "fresh_2025_2026_count": 22,
   "top_tags": [
     "[EMERGING]",
     "[SOVEREIGN-EU]",
     "[HYPERVISOR]",
     "[DRP-RESILIENCE]",
-    "[GPU]"
+    "[COMPLIANCE]",
+    "[DE FACTO STANDARD]",
+    "[GPU]",
+    "[SECURITY]"
   ],
   "resources": [
+    {
+      "title": "GDPR Enforcement Tracker (Berlin): German and European Data Breach and Security Fines Database",
+      "url": "https://www.enforcementtracker.com",
+      "year": "2026",
+      "stars": 5,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMPLIANCE]",
+        "[DE FACTO STANDARD]",
+        "[SECURITY]",
+        "[SOVEREIGN-CLOUD]"
+      ],
+      "summary": "Curator Insight: Because German statutory GDPR breach filings to BfDI and the 17 state Datenschutzbehorden (LfDI) remain strictly confidential, this Berlin-curated public enforcement database serves as the closest named-organization benchmark for German and EEA data-breach and Article 32 technical-security failures. Live Grounding: Updated continuously with 3,470+ structured GDPR enforcement actions filterable by country, article, fine amount, sector, and cited security deficiency."
+    },
     {
       "title": "AWS European Sovereign Cloud (Brandenburg Baseline)",
       "url": "https://aws.amazon.com/compliance/europe-digital-sovereignty",
