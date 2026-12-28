@@ -152,6 +152,24 @@ stages:
 
 </center>
 
+<center markdown="1">
+
+[![Databricks Enterprise: Unity Catalog, Terraform, DABs & Mosaic AI — NotebookLM Deep Dive Podcast (EN) by Nubenetes](/images/nubenetes_databricks_podcast_cover.webp)](https://www.youtube.com/watch?v=7FbsjfilPmg&list=PLBMAtCXWYfZA)
+
+*🎙️ Click the cover to play the [Deep Dive Podcast (EN)](https://www.youtube.com/watch?v=7FbsjfilPmg&list=PLBMAtCXWYfZA) · 📺 Or watch the full [17-Part Databricks Playlist (`PLSiV_fcUcoHc`)](https://www.youtube.com/playlist?list=PLSiV_fcUcoHc).*
+
+</center>
+
+<center markdown="1">
+
+[![Arquitectura Empresarial de Databricks, Unity Catalog y Mosaic AI (ES) — Podcast NotebookLM por Nubenetes](/images/nubenetes_databricks_podcast_cover_es.webp)](https://www.youtube.com/watch?v=ZeWbAaVnEUo&list=PLB-3xSV3dAoU)
+
+*🎙️ Haz clic en la portada para escuchar el [Podcast en Español](https://www.youtube.com/watch?v=ZeWbAaVnEUo&list=PLB-3xSV3dAoU) dentro de [Cloud Native Podcasts (Español)](https://www.youtube.com/playlist?list=PLB-3xSV3dAoU).*
+
+</center>
+
+**Companion Video Masterclass &amp; Audio Debate (`@nubenetes`)**: [⭐ **17-Part Databricks Playlist (6 Deep Dives + Podcast + 10 Shorts)**](https://www.youtube.com/playlist?list=PLSiV_fcUcoHc) · [🎙️ **Podcast (EN)**](https://www.youtube.com/watch?v=7FbsjfilPmg&list=PLBMAtCXWYfZA) · [🎙️ **Podcast (ES)**](https://www.youtube.com/watch?v=ZeWbAaVnEUo&list=PLB-3xSV3dAoU) · [🎥 **Cloud Data Video Tracks**](/videos/#cloud-data-platforms-open-lakehouse-analytics)
+
 *Official References (HTTP-200 Verified):* **[Databricks Documentation](https://docs.databricks.com/aws/en/)** · **[Azure Databricks Intro](https://learn.microsoft.com/en-us/azure/databricks/introduction/)** · **[Unity Catalog Docs](https://docs.databricks.com/aws/en/data-governance/unity-catalog/)** · **[Unity Catalog OSS](https://github.com/unitycatalog/unitycatalog)** · **[Delta Lake &amp; UniForm](https://docs.delta.io/index.html)** · **[Terraform Provider Docs](https://registry.terraform.io/providers/databricks/databricks/latest/docs)** · **[Asset Bundles (DABs)](https://docs.databricks.com/aws/en/dev-tools/bundles/)** · **[Databricks CI/CD Guide](https://docs.databricks.com/aws/en/dev-tools/ci-cd/)** · **[Databricks GitHub Actions](https://docs.databricks.com/aws/en/dev-tools/ci-cd/github)** · **[Azure Databricks Azure DevOps CI/CD](https://learn.microsoft.com/en-us/azure/databricks/dev-tools/ci-cd/azure-devops)** · **[Azure Databricks Bicep Reference](https://learn.microsoft.com/en-us/azure/templates/microsoft.databricks/workspaces)** · **[Pulumi Databricks](https://www.pulumi.com/registry/packages/databricks/)** · **[Databricks CLI](https://github.com/databricks/cli)** · **[Mosaic AI &amp; ML](https://docs.databricks.com/aws/en/machine-learning)** · **[MLflow 3](https://github.com/mlflow/mlflow)**.
 
 *Cross-Linked Hubs:* [Cloud Data Platforms and Open Lakehouse](lakehouse-data-platforms.md) · [Snowflake AI Data Cloud](snowflake.md) · [Azure Storage &amp; ADLS Gen2](azure.md#architectural-blueprint-microsoft-azure-storage-architecture-access-tiers-redundancy-and-zero-trust-data-protection) · [Terraform / OpenTofu](terraform.md) · [Pulumi](pulumi.md) · [CI/CD Pipelines](cicd.md) · [Jenkins](jenkins.md) · [MLOps Platform Architecture](mlops.md) · [AI Agents and MCP](ai-agents-mcp.md).

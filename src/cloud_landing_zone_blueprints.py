@@ -7249,6 +7249,24 @@ If you already understand Docker, Kubernetes, and PostgreSQL, you already unders
 
 </center>
 
+<center markdown="1">
+
+[![Cloud Data Platforms, Open Lakehouse & Apache Airflow 3 (2026-2027) — NotebookLM Deep Dive Podcast (EN) by Nubenetes](/images/nubenetes_lakehouse_ecosystem_podcast_cover.webp)](https://www.youtube.com/watch?v=Y91GdY-Zpfo&list=PLBMAtCXWYfZA)
+
+*🎙️ Click the cover to play the [Deep Dive Podcast (EN)](https://www.youtube.com/watch?v=Y91GdY-Zpfo&list=PLBMAtCXWYfZA) · 📺 Or watch the full [20-Part Open Lakehouse Playlist (`PLDUUxWPCUnQs`)](https://www.youtube.com/playlist?list=PLDUUxWPCUnQs).*
+
+</center>
+
+<center markdown="1">
+
+[![Plataformas de Datos Cloud, Open Lakehouse y Apache Airflow 3 (ES) — Podcast NotebookLM por Nubenetes](/images/nubenetes_lakehouse_ecosystem_podcast_cover_es.webp)](https://www.youtube.com/watch?v=7RjNxZyYCis&list=PLB-3xSV3dAoU)
+
+*🎙️ Haz clic en la portada para escuchar el [Podcast en Español](https://www.youtube.com/watch?v=7RjNxZyYCis&list=PLB-3xSV3dAoU) dentro de [Cloud Native Podcasts (Español)](https://www.youtube.com/playlist?list=PLB-3xSV3dAoU).*
+
+</center>
+
+**Companion Video Masterclass &amp; Audio Debate (`@nubenetes`)**: [⭐ **20-Part Open Lakehouse Playlist (7 Deep Dives + Podcast + 12 Shorts)**](https://www.youtube.com/playlist?list=PLDUUxWPCUnQs) · [🎙️ **Podcast (EN)**](https://www.youtube.com/watch?v=Y91GdY-Zpfo&list=PLBMAtCXWYfZA) · [🎙️ **Podcast (ES)**](https://www.youtube.com/watch?v=7RjNxZyYCis&list=PLB-3xSV3dAoU) · [🎥 **Cloud Data Video Tracks**](/videos/#cloud-data-platforms-open-lakehouse-analytics)
+
 *Official References (HTTP-200 Verified):* **[Apache Iceberg](https://iceberg.apache.org/docs/latest/)** · **[Delta Lake &amp; UniForm](https://docs.delta.io/index.html)** · **[Apache Hudi](https://hudi.apache.org/docs/overview/)** · **[Unity Catalog OSS](https://github.com/unitycatalog/unitycatalog)** · **[Apache Polaris](https://polaris.apache.org/)** · **[Databricks Docs](https://docs.databricks.com/aws/en/)** · **[Snowflake Docs](https://docs.snowflake.com/en/user-guide/intro-key-concepts)** · **[Microsoft Fabric](https://learn.microsoft.com/en-us/fabric/fundamentals/microsoft-fabric-overview)** · **[Google BigQuery](https://docs.cloud.google.com/bigquery/docs/introduction)** · **[AWS Redshift](https://docs.aws.amazon.com/redshift/latest/mgmt/welcome.html)** · **[Amazon S3 Tables](https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-tables.html)** · **[ClickHouse](https://clickhouse.com/docs)** · **[Trino](https://trino.io/docs/current/)** · **[DuckDB](https://duckdb.org/docs/)** · **[dbt](https://docs.getdbt.com/)** · **[dbt Continuous Integration](https://docs.getdbt.com/docs/deploy/continuous-integration)** · **[Apache Airflow 3 Docs](https://airflow.apache.org/docs/apache-airflow/stable/index.html)** · **[Airflow Helm Chart](https://airflow.apache.org/docs/helm-chart/stable/index.html)** · **[AWS MWAA](https://docs.aws.amazon.com/mwaa/latest/userguide/what-is-mwaa.html)** · **[GCP Cloud Composer](https://cloud.google.com/composer/docs/concepts/overview)** · **[Microsoft Fabric Airflow Jobs](https://learn.microsoft.com/en-us/fabric/data-factory/apache-airflow-jobs-concepts)** · **[OpenTofu](https://opentofu.org/docs/intro/)** · **[Crossplane](https://docs.crossplane.io/latest/)** · **[Atlantis](https://www.runatlantis.io/docs/)** · **[GitHub Actions OIDC](https://docs.github.com/en/actions/security-for-github-actions/security-hardening-your-deployments/about-security-hardening-with-openid-connect)** · **[Azure DevOps Workload Identity](https://learn.microsoft.com/en-us/azure/devops/pipelines/library/connect-to-azure)** · **[GitLab OIDC](https://docs.gitlab.com/ci/cloud_services/)** · **[Jenkins Kubernetes Plugin](https://plugins.jenkins.io/kubernetes/)** · **[Argo CD](https://argo-cd.readthedocs.io/en/stable/)** · **[Flux CD](https://fluxcd.io/flux/)** · **[Red Hat OpenShift 5](https://www.redhat.com/en/technologies/cloud-computing/openshift-5)**.
 
 *Cross-Linked Hubs:* [Databricks and Lakehouse Platform](databricks.md) · [Snowflake AI Data Cloud](snowflake.md) · [Kubernetes Big Data](kubernetes-bigdata.md) · [Databases and CDC](databases.md) · [Message Queue and Kafka](message-queue.md) · [AI Agents and MCP](ai-agents-mcp.md) · [AI RAG and OKF](ai-rag-okf.md) · [Infrastructure as Code](iac.md) · [Terraform / OpenTofu](terraform.md) · [Pulumi](pulumi.md) · [Crossplane](crossplane.md) · [AWS IaC](aws-iac.md) · [CI/CD Pipelines](cicd.md) · [Git &amp; PR Governance](git.md) · [GitOps](gitops.md) · [Argo CD](argo.md) · [Flux CD](flux.md) · [Jenkins](jenkins.md) · [Cloud FinOps](finops.md) · [EU Sovereign Cloud](eu-sovereign-cloud.md).
@@ -7383,6 +7401,24 @@ stages:
 [![Databricks Enterprise Reference Architecture — Control vs Compute Planes, Unity Catalog, Terraform DABs and Mosaic AI by Nubenetes](/images/nubenetes_databricks_lakehouse_architecture_iac_ai.svg)](/images/nubenetes_databricks_lakehouse_architecture_iac_ai.svg)
 
 </center>
+
+<center markdown="1">
+
+[![Databricks Enterprise: Unity Catalog, Terraform, DABs & Mosaic AI — NotebookLM Deep Dive Podcast (EN) by Nubenetes](/images/nubenetes_databricks_podcast_cover.webp)](https://www.youtube.com/watch?v=7FbsjfilPmg&list=PLBMAtCXWYfZA)
+
+*🎙️ Click the cover to play the [Deep Dive Podcast (EN)](https://www.youtube.com/watch?v=7FbsjfilPmg&list=PLBMAtCXWYfZA) · 📺 Or watch the full [17-Part Databricks Playlist (`PLSiV_fcUcoHc`)](https://www.youtube.com/playlist?list=PLSiV_fcUcoHc).*
+
+</center>
+
+<center markdown="1">
+
+[![Arquitectura Empresarial de Databricks, Unity Catalog y Mosaic AI (ES) — Podcast NotebookLM por Nubenetes](/images/nubenetes_databricks_podcast_cover_es.webp)](https://www.youtube.com/watch?v=ZeWbAaVnEUo&list=PLB-3xSV3dAoU)
+
+*🎙️ Haz clic en la portada para escuchar el [Podcast en Español](https://www.youtube.com/watch?v=ZeWbAaVnEUo&list=PLB-3xSV3dAoU) dentro de [Cloud Native Podcasts (Español)](https://www.youtube.com/playlist?list=PLB-3xSV3dAoU).*
+
+</center>
+
+**Companion Video Masterclass &amp; Audio Debate (`@nubenetes`)**: [⭐ **17-Part Databricks Playlist (6 Deep Dives + Podcast + 10 Shorts)**](https://www.youtube.com/playlist?list=PLSiV_fcUcoHc) · [🎙️ **Podcast (EN)**](https://www.youtube.com/watch?v=7FbsjfilPmg&list=PLBMAtCXWYfZA) · [🎙️ **Podcast (ES)**](https://www.youtube.com/watch?v=ZeWbAaVnEUo&list=PLB-3xSV3dAoU) · [🎥 **Cloud Data Video Tracks**](/videos/#cloud-data-platforms-open-lakehouse-analytics)
 
 *Official References (HTTP-200 Verified):* **[Databricks Documentation](https://docs.databricks.com/aws/en/)** · **[Azure Databricks Intro](https://learn.microsoft.com/en-us/azure/databricks/introduction/)** · **[Unity Catalog Docs](https://docs.databricks.com/aws/en/data-governance/unity-catalog/)** · **[Unity Catalog OSS](https://github.com/unitycatalog/unitycatalog)** · **[Delta Lake &amp; UniForm](https://docs.delta.io/index.html)** · **[Terraform Provider Docs](https://registry.terraform.io/providers/databricks/databricks/latest/docs)** · **[Asset Bundles (DABs)](https://docs.databricks.com/aws/en/dev-tools/bundles/)** · **[Databricks CI/CD Guide](https://docs.databricks.com/aws/en/dev-tools/ci-cd/)** · **[Databricks GitHub Actions](https://docs.databricks.com/aws/en/dev-tools/ci-cd/github)** · **[Azure Databricks Azure DevOps CI/CD](https://learn.microsoft.com/en-us/azure/databricks/dev-tools/ci-cd/azure-devops)** · **[Azure Databricks Bicep Reference](https://learn.microsoft.com/en-us/azure/templates/microsoft.databricks/workspaces)** · **[Pulumi Databricks](https://www.pulumi.com/registry/packages/databricks/)** · **[Databricks CLI](https://github.com/databricks/cli)** · **[Mosaic AI &amp; ML](https://docs.databricks.com/aws/en/machine-learning)** · **[MLflow 3](https://github.com/mlflow/mlflow)**.
 

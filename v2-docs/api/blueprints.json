@@ -2870,7 +2870,12 @@
       "svg_count": 1,
       "deep_dive_url": "/lakehouse-data-platforms/#architectural-blueprint-cloud-data-platforms-and-open-lakehouse-for-devops-sre-kubernetes-and-ai-architects",
       "repo_urls": [],
-      "video_urls": [],
+      "video_urls": [
+        "https://www.youtube.com/playlist?list=PLB-3xSV3dAoU",
+        "https://www.youtube.com/playlist?list=PLDUUxWPCUnQs",
+        "https://www.youtube.com/watch?v=7RjNxZyYCis&list=PLB-3xSV3dAoU",
+        "https://www.youtube.com/watch?v=Y91GdY-Zpfo&list=PLBMAtCXWYfZA"
+      ],
       "clouds": [
         "Azure",
         "AWS",
@@ -2905,7 +2910,12 @@
       "svg_count": 1,
       "deep_dive_url": "/databricks/#architectural-blueprint-databricks-enterprise-reference-architecture-control-vs-compute-planes-unity-catalog-terraform-dabs-and-mosaic-ai",
       "repo_urls": [],
-      "video_urls": [],
+      "video_urls": [
+        "https://www.youtube.com/playlist?list=PLB-3xSV3dAoU",
+        "https://www.youtube.com/playlist?list=PLSiV_fcUcoHc",
+        "https://www.youtube.com/watch?v=7FbsjfilPmg&list=PLBMAtCXWYfZA",
+        "https://www.youtube.com/watch?v=ZeWbAaVnEUo&list=PLB-3xSV3dAoU"
+      ],
       "clouds": [
         "Azure",
         "AWS",
