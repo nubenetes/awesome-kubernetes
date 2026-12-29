@@ -4,17 +4,17 @@
   "title": "Nutanix Cloud Platform, AHV & NKP",
   "dimension": "The Container Stack",
   "url": "https://nubenetes.com/nutanix/",
-  "resource_count": 24,
-  "fresh_2025_2026_count": 24,
+  "resource_count": 21,
+  "fresh_2025_2026_count": 21,
   "top_tags": [
-    "[HYPERVISOR]",
     "[DE FACTO STANDARD]",
+    "[HYPERVISOR]",
     "[NUTANIX]",
     "[VIRTUALIZATION]",
     "[IAC]",
     "[KUBERNETES]",
-    "[EMERGING]",
-    "[AI]"
+    "[AI]",
+    "[CAPI]"
   ],
   "resources": [
     {
@@ -367,48 +367,6 @@
         "[TERRAFORM]"
       ],
       "summary": "Canonical Terraform and OpenTofu docs covering v4/v3 resources for AHV VMs, subnets, VPCs, Flow security policies, storage containers, Prism categories, and NDB automation."
-    },
-    {
-      "title": "Nutanix Developer Portal (v4 APIs and SDKs)",
-      "url": "https://www.nutanix.dev",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]",
-        "[HYPERVISOR]"
-      ],
-      "summary": "Official engineering portal featuring Nutanix v4 REST API references, Python/Go SDK guides, Terraform/Ansible labs, and automation tutorials updated continuously."
-    },
-    {
-      "title": "Nutanix Support and Documentation Portal",
-      "url": "https://portal.nutanix.com",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]",
-        "[HYPERVISOR]"
-      ],
-      "summary": "Official Broadcom-independent Nutanix documentation hub containing compatibility matrices, AOS/AHV release notes, security advisories, upgrade paths, and validated hardware reference architectures."
-    },
-    {
-      "title": "The Nutanix Bible (Deep Architectural Internals)",
-      "url": "https://www.nutanixbible.com",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]",
-        "[HYPERVISOR]"
-      ],
-      "summary": "Canonical technical reference detailing AHV internals, AOS write/read paths, Curator/Stargate/Medusa services, RF2/RF3 resiliency, Flow networking, Prism Central, and hybrid cloud NC2 designs."
     }
   ]
 }

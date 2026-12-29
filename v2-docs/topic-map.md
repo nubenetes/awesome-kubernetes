@@ -155,7 +155,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <div class="topic-heatmap__dim">European Sovereign Cloud & Private DCs</div>
 <div class="topic-heatmap__cells">
 <a class="topic-heatcell th-3" href="/eu-cloud-iac-maturity/" data-dim="European Sovereign Cloud &amp; Private DCs" title="IaC Automation & Maturity vs Hyperscalers — 27 resources"><span class="topic-heatcell__name">IaC Automation & Maturity vs Hyperscalers</span><span class="topic-heatcell__n">27</span></a>
-<a class="topic-heatcell th-3" href="/eu-cloud-germany/" data-dim="European Sovereign Cloud &amp; Private DCs" title="Germany Sovereign Cloud & Private DCs — 22 resources"><span class="topic-heatcell__name">Germany Sovereign Cloud & Private DCs</span><span class="topic-heatcell__n">22</span></a>
+<a class="topic-heatcell th-3" href="/eu-cloud-germany/" data-dim="European Sovereign Cloud &amp; Private DCs" title="Germany Sovereign Cloud & Private DCs — 23 resources"><span class="topic-heatcell__name">Germany Sovereign Cloud & Private DCs</span><span class="topic-heatcell__n">23</span></a>
 <a class="topic-heatcell th-3" href="/eu-cloud-france/" data-dim="European Sovereign Cloud &amp; Private DCs" title="France Sovereign Cloud & Private DCs — 21 resources"><span class="topic-heatcell__name">France Sovereign Cloud & Private DCs</span><span class="topic-heatcell__n">21</span></a>
 <a class="topic-heatcell th-3" href="/eu-cloud-spain/" data-dim="European Sovereign Cloud &amp; Private DCs" title="Spain Sovereign Cloud & Private DCs — 20 resources"><span class="topic-heatcell__name">Spain Sovereign Cloud & Private DCs</span><span class="topic-heatcell__n">20</span></a>
 <a class="topic-heatcell th-3" href="/eu-sovereign-cloud/" data-dim="European Sovereign Cloud &amp; Private DCs" title="EU Sovereign Cloud Overview & TCO — 18 resources"><span class="topic-heatcell__name">EU Sovereign Cloud Overview & TCO</span><span class="topic-heatcell__n">18</span></a>
@@ -220,7 +220,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <a class="topic-heatcell th-3" href="/kubernetes-client-libraries/" data-dim="The Container Stack" title="Kubernetes Client Libraries — 36 resources"><span class="topic-heatcell__name">Kubernetes Client Libraries</span><span class="topic-heatcell__n">36</span></a>
 <a class="topic-heatcell th-3" href="/ocp3/" data-dim="The Container Stack" title="OCP 3 — 30 resources"><span class="topic-heatcell__name">OCP 3</span><span class="topic-heatcell__n">30</span></a>
 <a class="topic-heatcell th-3" href="/ocp5/" data-dim="The Container Stack" title="OCP 5 — 26 resources"><span class="topic-heatcell__name">OCP 5</span><span class="topic-heatcell__n">26</span></a>
-<a class="topic-heatcell th-3" href="/nutanix/" data-dim="The Container Stack" title="Nutanix Cloud Platform, AHV & NKP — 24 resources"><span class="topic-heatcell__name">Nutanix Cloud Platform, AHV & NKP</span><span class="topic-heatcell__n">24</span></a>
+<a class="topic-heatcell th-3" href="/nutanix/" data-dim="The Container Stack" title="Nutanix Cloud Platform, AHV & NKP — 21 resources"><span class="topic-heatcell__name">Nutanix Cloud Platform, AHV & NKP</span><span class="topic-heatcell__n">21</span></a>
 <a class="topic-heatcell th-2" href="/kubernetes-bigdata/" data-dim="The Container Stack" title="Kubernetes Big Data — 11 resources"><span class="topic-heatcell__name">Kubernetes Big Data</span><span class="topic-heatcell__n">11</span></a>
 <a class="topic-heatcell th-2" href="/noops/" data-dim="The Container Stack" title="NoOps — 7 resources"><span class="topic-heatcell__name">NoOps</span><span class="topic-heatcell__n">7</span></a>
 </div>
@@ -420,7 +420,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 
 - **[Netherlands & Benelux Cloud & DCs](./eu-cloud-benelux.md)** <span class="topic-count">17</span>
 - **[France Sovereign Cloud & Private DCs](./eu-cloud-france.md)** <span class="topic-count">21</span>
-- **[Germany Sovereign Cloud & Private DCs](./eu-cloud-germany.md)** <span class="topic-count">22</span>
+- **[Germany Sovereign Cloud & Private DCs](./eu-cloud-germany.md)** <span class="topic-count">23</span>
 - **[IaC Automation & Maturity vs Hyperscalers](./eu-cloud-iac-maturity.md)** <span class="topic-count">27</span>
 - **[Italy Sovereign Cloud & Private DCs](./eu-cloud-italy.md)** <span class="topic-count">13</span>
 - **[Nordics Green Cloud & AI Factories](./eu-cloud-nordics.md)** <span class="topic-count">14</span>
@@ -485,7 +485,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 - **[Kubernetes Troubleshooting](./kubernetes-troubleshooting.md)** <span class="topic-count">80</span>
 - **[Kubernetes Tutorials](./kubernetes-tutorials.md)** <span class="topic-count">49</span>
 - **[NoOps](./noops.md)** <span class="topic-count">7</span>
-- **[Nutanix Cloud Platform, AHV & NKP](./nutanix.md)** <span class="topic-count">24</span>
+- **[Nutanix Cloud Platform, AHV & NKP](./nutanix.md)** <span class="topic-count">21</span>
 - **[OCP 3](./ocp3.md)** <span class="topic-count">30</span>
 - **[OCP 4](./ocp4.md)** <span class="topic-count">194</span>
 - **[OCP 5](./ocp5.md)** <span class="topic-count">26</span>

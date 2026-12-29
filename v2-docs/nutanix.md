@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Nutanix Cloud Platform, AHV and Kubernetes (NKP)"
 dimension: "The Container Stack"
-resource_count: 24
-fresh_2025_2026_count: 24
+resource_count: 21
+fresh_2025_2026_count: 21
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/nutanix.md"
@@ -15,7 +15,7 @@ search:
 # Nutanix Cloud Platform, AHV and Kubernetes (NKP)
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=The%20Container%20Stack" title="Explore all The Container Stack categories">The Container Stack</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>24</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>24</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-vsphere-80-end-of-support-october-2027-vmware-vcf-9x-vs-nutanix-ahv-vs-proxmox-ve-and-nutanix-cloud-platform">📐 1 Blueprint ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 24 Links ↓</a><a class="v2-intel-v1" href="/v1/nutanix/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=The%20Container%20Stack" title="Explore all The Container Stack categories">The Container Stack</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>21</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>21</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-vsphere-80-end-of-support-october-2027-vmware-vcf-9x-vs-nutanix-ahv-vs-proxmox-ve-and-nutanix-cloud-platform">📐 1 Blueprint ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 21 Links ↓</a><a class="v2-intel-v1" href="/v1/nutanix/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 !!! abstract "Deep-Dive Topic Pages"
@@ -194,13 +194,6 @@ spec:
 ## European Sovereign Cloud and Private Dcs
 
   - **(2026)** [==Nutanix AHV Enterprise Hypervisor==](https://www.nutanix.com/products/ahv) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> <span class='md-tag md-tag--primary'>[NUTANIX]</span> <span class='md-tag v2-tag-hidden' hidden>[VIRTUALIZATION]</span> — Commercial KVM-based enterprise HCI hypervisor (Gartner DHI Leader) included with Nutanix Cloud Infrastructure, offering live migration, HA/DRS, VM-centric security, and 24x7 support outside Broadcom VCF licensing.
-## Vsphere 8.0 EOGS October 2027 And Nutanix Architecture Overview
-
-  - **(2026)** [Nutanix Support and Documentation Portal](https://portal.nutanix.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — Official Broadcom-independent Nutanix documentation hub containing compatibility matrices, AOS/AHV release notes, security advisories, upgrade paths, and validated hardware reference architectures.
-  - **(2026)** [The Nutanix Bible (Deep Architectural Internals)](https://www.nutanixbible.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — Canonical technical reference detailing AHV internals, AOS write/read paths, Curator/Stargate/Medusa services, RF2/RF3 resiliency, Flow networking, Prism Central, and hybrid cloud NC2 designs.
-## Infrastructure As Code Prism MCP Server NDB And Enterprise AI
-
-  - **(2026)** [Nutanix Developer Portal (v4 APIs and SDKs)](https://www.nutanix.dev) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — Official engineering portal featuring Nutanix v4 REST API references, Python/Go SDK guides, Terraform/Ansible labs, and automation tutorials updated continuously.
 
 ---
 💡 **Explore Related:** [Docker](./docker.md) | [Container Managers](./container-managers.md) | [Serverless](./serverless.md)

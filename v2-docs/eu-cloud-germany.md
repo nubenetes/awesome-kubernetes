@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Germany Sovereign Cloud and Private Data Centers"
 dimension: "European Sovereign Cloud & Private DCs"
-resource_count: 22
-fresh_2025_2026_count: 22
+resource_count: 23
+fresh_2025_2026_count: 23
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/eu-cloud-germany.md"
@@ -15,7 +15,7 @@ search:
 # Germany Sovereign Cloud and Private Data Centers
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=European%20Sovereign%20Cloud%20%26%20Private%20DCs" title="Explore all European Sovereign Cloud &amp; Private DCs categories">European Sovereign Cloud &amp; Private DCs</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>22</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>22</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 22 Links ↓</a><a class="v2-intel-v1" href="/v1/eu-cloud-germany/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=European%20Sovereign%20Cloud%20%26%20Private%20DCs" title="Explore all European Sovereign Cloud &amp; Private DCs categories">European Sovereign Cloud &amp; Private DCs</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>23</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>23</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 23 Links ↓</a><a class="v2-intel-v1" href="/v1/eu-cloud-germany/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 !!! abstract "Deep-Dive Topic Pages"
@@ -72,6 +72,15 @@ Germany represents continental Europe's largest enterprise cloud market, combini
 
 <div id="curated-resources" class="v2-resources-start"></div>
 
+## German Sovereign Cloud And Managed Kubernetes Providers
+
+  - **(2026)** [Cloud&Heat German Green Sovereign Cloud](https://www.cloudandheat.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — Dresden-based German sovereign OpenStack cloud and direct hot-water liquid-cooled AI compute operator designed for ultra-low PUE heat reuse and zero hyperscaler lock-in.
+  - **(2026)** [Delos Cloud (SAP Sovereign Cloud Germany)](https://www.deloscloud.de) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Dedicated German sovereign cloud platform backed by SAP specifically engineered to run public-administration, police, and defense workloads under strict BSI C5 and German legal control.
+  - **(2026)** [gridscale Cloud Platform (OVHcloud Group)](https://gridscale.io/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — German PaaS and IaaS technology platform headquartered in Cologne offering hyperconverged cloud software, sovereign hybrid deployments, and managed Kubernetes modules for European telcos and MSPs.
+  - **(2026)** [noris network Sovereign Cloud and Colocation](https://www.noris.de/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Nuremberg and Munich high-security German IT outsourcing, ISO 27001 / BSI C5 / TISAX certified managed cloud, and Tier III+ private data center operator for banking, healthcare, and Mittelstand workloads.
+  - **(2026)** [secunet Cloud Sovereign Infrastructure](https://www.secunet.cloud/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag v2-tag-hidden' hidden>[HYPERVISOR]</span> — German cybersecurity-backed sovereign cloud platform (incorporating SysEleven) combining BSI-aligned security architecture, OpenStack IaaS, and MetaKube Kubernetes for regulated German sectors.
+  - **(2026)** [SysEleven MetaKube Managed Kubernetes Documentation](https://documentation.syseleven.de) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — Berlin-based OpenStack and CNCF Kubernetes documentation hub covering Kubermatic/MetaKube managed clusters across multi-AZ German sovereign data centers (part of the secunet Group).
+  - **(2026)** [Syself Autopilot](https://syself.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — German-engineered managed Kubernetes platform for running production clusters on Hetzner Cloud and bare-metal servers inside the customer's own Hetzner account, with tested upgrades, automated node recovery, and daily CVE assessment and tracking.
 ## German Sovereign Cloud Providers BSI C5 And High-efficiency Bare Metal
 
   - **(2026)** [AWS European Sovereign Cloud (Brandenburg Baseline)](https://aws.amazon.com/compliance/europe-digital-sovereignty) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Standalone German sovereign cloud region built by AWS to isolate operational control planes inside the EU while retaining full AWS API compatibility — evaluated against German-owned providers under CLOUD Act considerations.
@@ -84,14 +93,6 @@ Germany represents continental Europe's largest enterprise cloud market, combini
 ## National Compliance And Breach Intelligence
 
   - **(2026)** [==GDPR Enforcement Tracker (Berlin): German and European Data Breach and Security Fines Database==](https://www.enforcementtracker.com) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[COMPLIANCE]</span> <span class='md-tag md-tag--primary'>[SECURITY]</span> <span class='md-tag v2-tag-hidden' hidden>[SOVEREIGN-CLOUD]</span> — Curator Insight: Because German statutory GDPR breach filings to BfDI and the 17 state Datenschutzbehorden (LfDI) remain strictly confidential, this Berlin-curated public enforcement database serves as the closest named-organization benchmark for German and EEA data-breach and Article 32 technical-security failures. Live Grounding: Updated continuously with 3,470+ structured GDPR enforcement actions filterable by country, article, fine amount, sector, and cited security deficiency.
-## German Sovereign Cloud And Managed Kubernetes Providers
-
-  - **(2026)** [Cloud&Heat German Green Sovereign Cloud](https://www.cloudandheat.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — Dresden-based German sovereign OpenStack cloud and direct hot-water liquid-cooled AI compute operator designed for ultra-low PUE heat reuse and zero hyperscaler lock-in.
-  - **(2026)** [Delos Cloud (SAP Sovereign Cloud Germany)](https://www.deloscloud.de) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Dedicated German sovereign cloud platform backed by SAP specifically engineered to run public-administration, police, and defense workloads under strict BSI C5 and German legal control.
-  - **(2026)** [gridscale Cloud Platform (OVHcloud Group)](https://gridscale.io/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — German PaaS and IaaS technology platform headquartered in Cologne offering hyperconverged cloud software, sovereign hybrid deployments, and managed Kubernetes modules for European telcos and MSPs.
-  - **(2026)** [noris network Sovereign Cloud and Colocation](https://www.noris.de/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Nuremberg and Munich high-security German IT outsourcing, ISO 27001 / BSI C5 / TISAX certified managed cloud, and Tier III+ private data center operator for banking, healthcare, and Mittelstand workloads.
-  - **(2026)** [secunet Cloud Sovereign Infrastructure](https://www.secunet.cloud/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> <span class='md-tag v2-tag-hidden' hidden>[HYPERVISOR]</span> — German cybersecurity-backed sovereign cloud platform (incorporating SysEleven) combining BSI-aligned security architecture, OpenStack IaaS, and MetaKube Kubernetes for regulated German sectors.
-  - **(2026)** [SysEleven MetaKube Managed Kubernetes Documentation](https://documentation.syseleven.de) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — Berlin-based OpenStack and CNCF Kubernetes documentation hub covering Kubermatic/MetaKube managed clusters across multi-AZ German sovereign data centers (part of the secunet Group).
 ## Private Colocation Interconnection And Eurohpc AI In Germany
 
   - **(2026)** [DE-CIX Frankfurt Internet Exchange](https://www.de-cix.net/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — The world's leading interconnection ecosystem headquartered in Frankfurt, peaking above 17 Tbps and anchoring low-latency peering between German sovereign clouds, international carriers, and European enterprise networks.

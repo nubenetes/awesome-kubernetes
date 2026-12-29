@@ -803235,7 +803235,7 @@ https://www.nutanixbible.com:
   resource_type: Reference
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -803257,6 +803257,7 @@ https://www.nutanixbible.com:
   v2_locations:
   - nutanix.md
   youtube_mosaic: {}
+  duplicate_of: https://www.nutanixbible.com/
 https://portal.nutanix.com:
   title: Nutanix Support and Documentation Portal
   description: "\U0001F31F - Official Broadcom-independent Nutanix documentation hub
@@ -803271,7 +803272,7 @@ https://portal.nutanix.com:
   resource_type: Reference
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -803293,6 +803294,7 @@ https://portal.nutanix.com:
   v2_locations:
   - nutanix.md
   youtube_mosaic: {}
+  duplicate_of: https://portal.nutanix.com/
 https://www.nutanix.dev:
   title: Nutanix Developer Portal (v4 APIs and SDKs)
   description: "\U0001F31F - Official engineering portal featuring Nutanix v4 REST
@@ -803307,7 +803309,7 @@ https://www.nutanix.dev:
   resource_type: Reference
   complexity: Intermediate
   is_microservice: false
-  status: online
+  status: duplicate
   addition_method: manual
   content_hash: null
   health_score: null
@@ -803329,6 +803331,7 @@ https://www.nutanix.dev:
   v2_locations:
   - nutanix.md
   youtube_mosaic: {}
+  duplicate_of: https://www.nutanix.dev/
 https://github.com/Jamonygr/azure-platform-engineering-lab:
   title: 'Jamonygr/azure-platform-engineering-lab: Self-Service Azure Platform Engineering
     Lab (GitHub Actions, OIDC, Terraform and 3 Golden Paths)'
@@ -804039,3 +804042,32 @@ https://www.mergeramp.com:
   v2_locations:
   - git.md
   youtube_mosaic: {}
+https://syself.com:
+  title: Syself Autopilot
+  description: '- German-engineered managed Kubernetes platform for running production
+    clusters on Hetzner Cloud and bare-metal servers inside the customer''s own Hetzner
+    account, with tested upgrades, automated node recovery, and daily CVE assessment
+    and tracking.'
+  ai_summary: German-engineered managed Kubernetes platform for running production
+    clusters on Hetzner Cloud and bare-metal servers inside the customer's own Hetzner
+    account, with tested upgrades, automated node recovery, and daily CVE assessment
+    and tracking.
+  year: '2026'
+  stars: 3
+  status: online
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  hierarchy:
+  - European Sovereign Cloud & Private DCs
+  - Germany Sovereign Cloud & Private DCs
+  - German Sovereign Cloud and Managed Kubernetes Providers
+  v1_locations:
+  - docs/eu-cloud-germany.md
+  v2_locations:
+  - eu-cloud-germany.md
+  addition_method: manual
+  discovered_at: '2026-12-29T21:32:57.252581+01:00'
+  tags:
+  - '[EMERGING]'
+  - '[SOVEREIGN-EU]'

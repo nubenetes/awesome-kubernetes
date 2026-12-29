@@ -196,11 +196,11 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
     2. **Baseline-Mapped Layer**: Verified links mapped into the taxonomy and progressively upgraded during scheduled weekly AI sweeps.
 
     **Verified Inventory & Trust Metrics:**
-    - **V1 Base Archive**: 22,032 total resources indexed since 2018.
-    - **V2 Elite Selection**: 17,838 curated references (81.0% density ratio).
-    - **Verified Online Links**: 13,663 / 17,838 (76.6%)
-    - **Fresh Ecosystem Signal (2025–2026)**: 4,926 recently published or actively maintained resources.
-    - **Deep AI Architectural Summaries**: 12,737 / 17,838 (71.4%) *(+5,101 baseline-mapped entries queued for progressive refresh)*
+    - **V1 Base Archive**: 22,033 total resources indexed since 2018.
+    - **V2 Elite Selection**: 17,839 curated references (81.0% density ratio).
+    - **Verified Online Links**: 13,661 / 17,839 (76.6%)
+    - **Fresh Ecosystem Signal (2025–2026)**: 4,927 recently published or actively maintained resources.
+    - **Deep AI Architectural Summaries**: 12,738 / 17,839 (71.4%) *(+5,101 baseline-mapped entries queued for progressive refresh)*
     - **GitHub Metadata & SPDX Licenses**: 2,236 / 2,336 (95.7%) repositories tracked (1,745 with verified open-source licenses)
     - **CNCF Landscape Projects Tracked**: 64 projects (Graduated, Incubating, Sandbox)
     - **OKF v0.3 & AI Endpoints**: [`/llms.txt`](/llms.txt) · [`/llms-full.txt`](/llms-full.txt) · [`/api/index.json`](/api/index.json) · [`/api/blueprints.json`](/api/blueprints.json)
@@ -3048,7 +3048,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-2" href="/tags/#edge-ai" title="9 resources">Edge-Ai<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#edge-computing" title="5 resources">Edge-Computing<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#embeddings" title="4 resources">Embeddings<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-5" href="/tags/#emerging" title="970 resources">Emerging<span class="v2-heat-n">970</span></a>
+<a class="v2-heat-tag v2-heat-5" href="/tags/#emerging" title="968 resources">Emerging<span class="v2-heat-n">968</span></a>
 <a class="v2-heat-tag v2-heat-5" href="/tags/#enterprise-stable" title="1403 resources">Enterprise-Stable<span class="v2-heat-n">1403</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#etcd" title="3 resources">Etcd<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#evaluation" title="10 resources">Evaluation<span class="v2-heat-n">10</span></a>
@@ -3073,7 +3073,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-1" href="/tags/#headlamp" title="4 resources">Headlamp<span class="v2-heat-n">4</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#healthcare" title="3 resources">Healthcare<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#hpc" title="4 resources">Hpc<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-4" href="/tags/#hypervisor" title="129 resources">HYPERVISOR<span class="v2-heat-n">129</span></a>
+<a class="v2-heat-tag v2-heat-3" href="/tags/#hypervisor" title="126 resources">HYPERVISOR<span class="v2-heat-n">126</span></a>
 <a class="v2-heat-tag v2-heat-3" href="/tags/#iac" title="61 resources">IAC<span class="v2-heat-n">61</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#inference-optimization" title="3 resources">Inference-Optimization<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#infrastructure" title="4 resources">Infrastructure<span class="v2-heat-n">4</span></a>
@@ -3133,7 +3133,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-2" href="/tags/#skills" title="6 resources">Skills<span class="v2-heat-n">6</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#slm" title="3 resources">Slm<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#sovereign-cloud" title="9 resources">Sovereign-Cloud<span class="v2-heat-n">9</span></a>
-<a class="v2-heat-tag v2-heat-4" href="/tags/#sovereign-eu" title="208 resources">SOVEREIGN-EU<span class="v2-heat-n">208</span></a>
+<a class="v2-heat-tag v2-heat-4" href="/tags/#sovereign-eu" title="209 resources">SOVEREIGN-EU<span class="v2-heat-n">209</span></a>
 <a class="v2-heat-tag v2-heat-4" href="/tags/#spanish-content" title="215 resources">Spanish<span class="v2-heat-n">215</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#sre" title="14 resources">SRE<span class="v2-heat-n">14</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#storage" title="11 resources">Storage<span class="v2-heat-n">11</span></a>
