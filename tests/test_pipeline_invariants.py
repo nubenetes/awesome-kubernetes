@@ -1865,18 +1865,28 @@ class TestPipelineInvariants(unittest.TestCase):
         with open(os.path.join(REPO_ROOT, "v2-docs", "index.md"), "r", encoding="utf-8") as f:
             idx_txt = f.read()
         self.assertIn('class="nb-cyber-spotlight"', idx_txt)
+        self.assertIn('<nav class="nb-cyber-spotlight__actions"', idx_txt)
+        import re
+        self.assertEqual(len(re.findall(r'<span class="nb-cyber-pill(?:\s|")', idx_txt)), 9)
+        self.assertNotIn("nb-cyber-spotlight__btn--mcp", idx_txt)
         self.assertLess(idx_txt.index('class="nb-cyber-spotlight"'), idx_txt.index("## Trending Now"))
         for token in (
             "https://eurepoc.eu",
+            "https://eurepoc.eu/database/",
             "https://brechas.es",
             "https://brechas.es/conectar/",
             "https://bonjourlafuite.eu.org",
+            "https://bonjourlafuite.eu.org/feed.xml",
             "https://ukdatabreachtracker.co.uk",
+            "https://ukdatabreachtracker.co.uk/llms.txt",
             "https://datalekt.nl",
+            "https://datalekt.nl/feed/",
             "https://swissthreatwatch.ch",
+            "https://swissthreatwatch.ch/feed.xml",
             "https://www.cyberinfo.no",
             "https://www.enforcementtracker.com",
             "https://cert-agid.gov.it",
+            "https://cert-agid.gov.it/feed/",
             "/eu-sovereign-cloud/#pan-european-cyber-and-breach-intelligence",
         ):
             self.assertIn(token, idx_txt)
@@ -1922,6 +1932,8 @@ class TestPipelineInvariants(unittest.TestCase):
             "https://bonjourlafuite.eu.org/feed.xml",
             "https://ukdatabreachtracker.co.uk/feed/",
             "https://cert-agid.gov.it/feed/",
+            "https://datalekt.nl/feed/",
+            "https://swissthreatwatch.ch/feed.xml",
         ):
             self.assertIn(feed, cs_txt)
         self.assertIn("midudev/brechas.es", cs_txt)

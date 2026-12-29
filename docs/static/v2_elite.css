@@ -6586,6 +6586,26 @@ summary.v2-vid-summary-enhanced {
   color: var(--md-typeset-a-color);
 }
 
+.nb-cyber-spotlight__chip--ai {
+  border-color: rgba(139, 92, 246, 0.42);
+  background: rgba(139, 92, 246, 0.12);
+  color: #6d28d9;
+}
+
+[data-md-color-scheme="slate"] .nb-cyber-spotlight__chip--ai {
+  color: #ddd6fe;
+}
+
+.nb-cyber-spotlight__chip--feed {
+  border-color: rgba(16, 185, 129, 0.4);
+  background: rgba(16, 185, 129, 0.1);
+  color: #047857;
+}
+
+[data-md-color-scheme="slate"] .nb-cyber-spotlight__chip--feed {
+  color: #a7f3d0;
+}
+
 .nb-cyber-spotlight__body {
   margin: 0 !important;
   font-size: 0.78rem;
@@ -6609,10 +6629,114 @@ summary.v2-vid-summary-enhanced {
   gap: 0.4rem;
 }
 
+.nb-cyber-pill {
+  display: inline-flex;
+  align-items: stretch;
+  border-radius: 8px;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  background: rgba(255, 255, 255, 0.04);
+  overflow: hidden;
+  white-space: nowrap;
+  transition: border-color 0.18s ease, background 0.18s ease;
+}
+
+.nb-cyber-pill:hover {
+  border-color: rgba(56, 189, 248, 0.65);
+}
+
+.nb-cyber-pill--eu {
+  border-color: rgba(99, 102, 241, 0.48);
+  background: rgba(99, 102, 241, 0.1);
+}
+
+.nb-cyber-pill--es {
+  border-color: rgba(245, 158, 11, 0.55);
+  background: rgba(245, 158, 11, 0.12);
+}
+
+[data-md-color-scheme="slate"] .nb-cyber-pill--es {
+  border-color: rgba(251, 191, 36, 0.55);
+  background: rgba(251, 191, 36, 0.14);
+}
+
+.nb-cyber-pill__main,
+.nb-cyber-pill__cap {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  min-block-size: 26px;
+  font-size: 0.69rem;
+  font-weight: 700;
+  line-height: 1.1;
+  text-decoration: none !important;
+  color: inherit !important;
+  white-space: nowrap;
+}
+
+.nb-cyber-pill__main {
+  padding: 0.26rem 0.55rem;
+}
+
+.nb-cyber-pill__cap {
+  padding: 0.26rem 0.46rem;
+  font-size: 0.63rem;
+  letter-spacing: 0.02em;
+  border-inline-start: 1px solid rgba(148, 163, 184, 0.28);
+}
+
+.nb-cyber-pill__main:hover,
+a.nb-cyber-pill__cap:hover {
+  background: rgba(14, 165, 233, 0.14);
+}
+
+.nb-cyber-pill__main:focus-visible,
+a.nb-cyber-pill__cap:focus-visible,
+.nb-cyber-spotlight__btn:focus-visible {
+  outline: 2px solid #38bdf8;
+  outline-offset: -2px;
+}
+
+.nb-cyber-pill__cap--mcp {
+  background: rgba(14, 165, 233, 0.18);
+  color: #0369a1 !important;
+}
+
+[data-md-color-scheme="slate"] .nb-cyber-pill__cap--mcp {
+  background: rgba(14, 165, 233, 0.22);
+  color: #7dd3fc !important;
+}
+
+.nb-cyber-pill__cap--ai {
+  background: rgba(139, 92, 246, 0.15);
+  color: #6d28d9 !important;
+}
+
+[data-md-color-scheme="slate"] .nb-cyber-pill__cap--ai {
+  background: rgba(139, 92, 246, 0.22);
+  color: #ddd6fe !important;
+}
+
+.nb-cyber-pill__cap--feed {
+  background: rgba(16, 185, 129, 0.11);
+  color: #047857 !important;
+}
+
+[data-md-color-scheme="slate"] .nb-cyber-pill__cap--feed {
+  background: rgba(16, 185, 129, 0.16);
+  color: #6ee7b7 !important;
+}
+
+.nb-cyber-pill__cap--web {
+  background: rgba(148, 163, 184, 0.12);
+  color: var(--md-default-fg-color--light) !important;
+  cursor: default;
+}
+
 .nb-cyber-spotlight__btn {
   display: inline-flex;
   align-items: center;
-  padding: 0.28rem 0.6rem;
+  min-block-size: 26px;
+  padding: 0.26rem 0.6rem;
   border-radius: 7px;
   border: 1px solid rgba(148, 163, 184, 0.35);
   background: rgba(255, 255, 255, 0.04);
@@ -6624,8 +6748,7 @@ summary.v2-vid-summary-enhanced {
   transition: border-color 0.18s ease, background 0.18s ease;
 }
 
-.nb-cyber-spotlight__btn:hover,
-.nb-cyber-spotlight__btn:focus-visible {
+.nb-cyber-spotlight__btn:hover {
   border-color: var(--md-accent-fg-color);
   background: rgba(14, 165, 233, 0.12);
 }
@@ -6641,15 +6764,18 @@ summary.v2-vid-summary-enhanced {
 }
 
 @media (pointer: coarse) {
-  .nb-cyber-spotlight__btn {
+  .nb-cyber-spotlight__btn,
+  .nb-cyber-pill__main,
+  .nb-cyber-pill__cap {
     min-block-size: 36px;
-    padding: 0.4rem 0.75rem;
+    padding: 0.4rem 0.68rem;
   }
 }
 
 @media (forced-colors: active) {
   .nb-cyber-spotlight,
-  .nb-cyber-spotlight__btn {
+  .nb-cyber-spotlight__btn,
+  .nb-cyber-pill {
     border: 2px solid CanvasText;
   }
 }

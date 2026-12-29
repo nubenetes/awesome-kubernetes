@@ -204,6 +204,8 @@ sources:
       - "https://bonjourlafuite.eu.org/feed.xml"
       - "https://ukdatabreachtracker.co.uk/feed/"
       - "https://cert-agid.gov.it/feed/"
+      - "https://datalekt.nl/feed/"
+      - "https://swissthreatwatch.ch/feed.xml"
     github_repos_watch:
       - "ovh/terraform-provider-ovh"
       - "scaleway/terraform-provider-scaleway"
