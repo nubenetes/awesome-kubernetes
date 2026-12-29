@@ -4,15 +4,15 @@ okf_version: "0.3"
 name: "Nubenetes Visual Architecture Blueprints Gallery"
 trust: verified
 freshness: active
-description: "Interactive visual catalog of all 113 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints across 51 Category Hubs."
+description: "Interactive visual catalog of all 114 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints across 51 Category Hubs."
 search:
   boost: 3
 ---
 
 # Visual Architecture Blueprints Gallery
 
-!!! info "113 Original Dark-Slate Vector Architecture Blueprints Across 8 Balanced Domain Tracks and 51 Category Hubs"
-    Browse and filter all **113 Nubenetes vector SVG blueprints** by **Cloud**, **Engineering Role**, **Category Hub**, or **Track** — switch between the visual **Grid** and **Compact** index, or click any diagram to zoom, pan, and step through filtered blueprints with `← / →`. Every card links straight to its full **Category Deep Dive** and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
+!!! info "114 Original Dark-Slate Vector Architecture Blueprints Across 8 Balanced Domain Tracks and 51 Category Hubs"
+    Browse and filter all **114 Nubenetes vector SVG blueprints** by **Cloud**, **Engineering Role**, **Category Hub**, or **Track** — switch between the visual **Grid** and **Compact** index, or click any diagram to zoom, pan, and step through filtered blueprints with `← / →`. Every card links straight to its full **Category Deep Dive** and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
 
 <div class="nb-bp-gallery" markdown="0">
 <div class="nb-bp-gallery-controls">
@@ -30,7 +30,7 @@ search:
 <option value="1">1. Foundations, Kubernetes and Multi-Cloud Security (13)</option>
 <option value="2">2. Autoscaling, Cloud Container Platforms and Kubernetes Networking (11)</option>
 <option value="3">3. Kubernetes Virtualization, Multi-Cluster, Storage and Resilience (16)</option>
-<option value="4">4. AI Engineering, Agentic Architectures and RAG (19)</option>
+<option value="4">4. AI Engineering, Agentic Architectures and RAG (20)</option>
 <option value="5">5. Infrastructure as Code, GitOps and Platform Engineering (19)</option>
 <option value="6">6. Observability and AIOps (11)</option>
 <option value="7">7. APIs, Messaging, Streaming and Enterprise Integration (14)</option>
@@ -41,7 +41,7 @@ search:
 <label for="nb-bp-category" class="v2-sort-label">Category</label>
 <select id="nb-bp-category" class="v2-sort-select">
 <option value="all" selected>All 51 Category Hubs</option>
-<option value="ai-agents-mcp">AI Agents &amp; MCP (8)</option>
+<option value="ai-agents-mcp">AI Agents &amp; MCP (9)</option>
 <option value="azure">Azure (8)</option>
 <option value="monitoring">Monitoring (6)</option>
 <option value="message-queue">Message Queue (5)</option>
@@ -101,10 +101,10 @@ search:
 </div>
 <div class="nb-bp-pill-toolbar" role="toolbar" focusgroup="toolbar wrap" aria-label="Filter blueprints by Cloud, Role, or Format">
 <div class="nb-bp-facet-group" role="group" aria-label="All and Cloud Ecosystems">
-<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">113</span></button>
+<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">114</span></button>
 <span class="nb-bp-facet-label" aria-hidden="true">Cloud:</span>
 <button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; CNCF" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; CNCF</span><span class="v2-pill-count">85</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Azure" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Azure</span><span class="v2-pill-count">49</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Azure" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Azure</span><span class="v2-pill-count">50</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="AWS" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">AWS</span><span class="v2-pill-count">26</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="EU Sovereign &amp; On-Prem" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">EU Sovereign &amp; On-Prem</span><span class="v2-pill-count">25</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="GCP" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">GCP</span><span class="v2-pill-count">17</span></button>
@@ -112,11 +112,11 @@ search:
 </div>
 <div class="nb-bp-facet-group" role="group" aria-label="Engineering Roles">
 <span class="nb-bp-facet-label" aria-hidden="true">Role:</span>
-<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; SRE" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; SRE</span><span class="v2-pill-count">86</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Platform &amp; IaC" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Platform &amp; IaC</span><span class="v2-pill-count">71</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">63</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">49</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="FinOps &amp; Strategy" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">FinOps &amp; Strategy</span><span class="v2-pill-count">29</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; SRE" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; SRE</span><span class="v2-pill-count">87</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Platform &amp; IaC" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Platform &amp; IaC</span><span class="v2-pill-count">72</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">64</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">50</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="FinOps &amp; Strategy" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">FinOps &amp; Strategy</span><span class="v2-pill-count">30</span></button>
 </div>
 <div class="nb-bp-facet-group" role="group" aria-label="Highlights and Companion Assets">
 <span class="nb-bp-facet-label" aria-hidden="true">Highlights:</span>
@@ -130,7 +130,7 @@ search:
 </div>
 </div>
 <div class="v2-filter-stats">
-<span class="v2-stats-summary" role="status" aria-live="polite">Showing <strong id="nb-bp-visible">113</strong> of <strong>113</strong> blueprints</span>
+<span class="v2-stats-summary" role="status" aria-live="polite">Showing <strong id="nb-bp-visible">114</strong> of <strong>114</strong> blueprints</span>
 <button type="button" id="nb-bp-reset" class="v2-reset-btn" hidden>Reset filters</button>
 </div>
 </div>
@@ -141,7 +141,7 @@ search:
 </div>
 <div id="nb-bp-toc" class="nb-bp-toc" hidden>
 <div class="nb-bp-toc__header">
-<span class="nb-bp-toc__heading">Tracks &amp; Hubs <span id="nb-bp-toc-total" class="nb-bp-toc__total">113</span></span>
+<span class="nb-bp-toc__heading">Tracks &amp; Hubs <span id="nb-bp-toc-total" class="nb-bp-toc__total">114</span></span>
 <div class="nb-bp-toc__tools">
 <button type="button" id="nb-bp-toc-reset" class="nb-bp-toc__tool-btn nb-bp-toc__tool-btn--reset" hidden>Reset</button>
 <button type="button" id="nb-bp-toc-expand" class="nb-bp-toc__tool-btn" aria-expanded="false">Expand all</button>
@@ -197,10 +197,10 @@ search:
 <div class="nb-bp-toc__group" data-toc-track-group="4">
 <div class="nb-bp-toc__track-row">
 <button type="button" class="nb-bp-toc__toggle" data-bp-toc-toggle="4" aria-expanded="false" aria-controls="nb-bp-toc-cats-4" aria-label="Toggle Track 4 category hubs">&#9656;</button>
-<a href="#track-4" class="nb-bp-toc__track-link" data-bp-toc-track="4"><span class="nb-bp-toc__num">4.</span><span class="nb-bp-toc__label">AI Engineering, Agentic Architectures and RAG</span><span class="nb-bp-toc__count" data-toc-track-count="4">19</span></a>
+<a href="#track-4" class="nb-bp-toc__track-link" data-bp-toc-track="4"><span class="nb-bp-toc__num">4.</span><span class="nb-bp-toc__label">AI Engineering, Agentic Architectures and RAG</span><span class="nb-bp-toc__count" data-toc-track-count="4">20</span></a>
 </div>
 <ul id="nb-bp-toc-cats-4" class="nb-bp-toc__cats" data-toc-cats="4" hidden>
-<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="ai-agents-mcp" data-bp-toc-cat-track="4" aria-pressed="false" title="Filter Track 4 by AI Agents &amp; MCP (8)"><span class="nb-bp-toc__cat-label">AI Agents &amp; MCP</span><span class="nb-bp-toc__count" data-toc-cat-count="4:ai-agents-mcp">8</span></button></li>
+<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="ai-agents-mcp" data-bp-toc-cat-track="4" aria-pressed="false" title="Filter Track 4 by AI Agents &amp; MCP (9)"><span class="nb-bp-toc__cat-label">AI Agents &amp; MCP</span><span class="nb-bp-toc__count" data-toc-cat-count="4:ai-agents-mcp">9</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="ai-rag-okf" data-bp-toc-cat-track="4" aria-pressed="false" title="Filter Track 4 by AI RAG &amp; OKF (3)"><span class="nb-bp-toc__cat-label">AI RAG &amp; OKF</span><span class="nb-bp-toc__count" data-toc-cat-count="4:ai-rag-okf">3</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="ai" data-bp-toc-cat-track="4" aria-pressed="false" title="Filter Track 4 by AI (2)"><span class="nb-bp-toc__cat-label">AI</span><span class="nb-bp-toc__count" data-toc-cat-count="4:ai">2</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="ai-engineering" data-bp-toc-cat-track="4" aria-pressed="false" title="Filter Track 4 by AI Engineering Roadmap (1)"><span class="nb-bp-toc__cat-label">AI Engineering Roadmap</span><span class="nb-bp-toc__count" data-toc-cat-count="4:ai-engineering">1</span></button></li>
@@ -276,7 +276,7 @@ search:
 <details class="nb-bp-toc__all-hubs">
 <summary class="nb-bp-toc__all-summary">All 51 Category Hubs</summary>
 <ul class="nb-bp-toc__cats nb-bp-toc__cats--global">
-<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="ai-agents-mcp" aria-pressed="false" title="Filter all tracks by AI Agents &amp; MCP (8)"><span class="nb-bp-toc__cat-label">AI Agents &amp; MCP</span><span class="nb-bp-toc__count" data-toc-global-cat-count="ai-agents-mcp">8</span></button></li>
+<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="ai-agents-mcp" aria-pressed="false" title="Filter all tracks by AI Agents &amp; MCP (9)"><span class="nb-bp-toc__cat-label">AI Agents &amp; MCP</span><span class="nb-bp-toc__count" data-toc-global-cat-count="ai-agents-mcp">9</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="azure" aria-pressed="false" title="Filter all tracks by Azure (8)"><span class="nb-bp-toc__cat-label">Azure</span><span class="nb-bp-toc__count" data-toc-global-cat-count="azure">8</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="monitoring" aria-pressed="false" title="Filter all tracks by Monitoring (6)"><span class="nb-bp-toc__cat-label">Monitoring</span><span class="nb-bp-toc__count" data-toc-global-cat-count="monitoring">6</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="message-queue" aria-pressed="false" title="Filter all tracks by Message Queue (5)"><span class="nb-bp-toc__cat-label">Message Queue</span><span class="nb-bp-toc__count" data-toc-global-cat-count="message-queue">5</span></button></li>
@@ -1203,7 +1203,7 @@ search:
 </div>
 </section>
 <section id="track-4" class="nb-bp-track-section" data-track-section="4" tabindex="-1">
-<h2>Track 4: AI Engineering, Agentic Architectures and RAG <span class="nb-bp-track-count">19</span></h2>
+<h2>Track 4: AI Engineering, Agentic Architectures and RAG <span class="nb-bp-track-count">20</span></h2>
 <div class="nb-bp-grid">
 <article class="nb-bp-card" id="the-ai-engineering-big-picture-from-prompts-to-mcp-agents" data-track="4" data-cat="ai-engineering" data-tags="Azure|AWS|GCP|EU Sovereign &amp; On-Prem|Kubernetes &amp; CNCF|Platform &amp; IaC|Kubernetes &amp; SRE|AI &amp; MLOps|Security &amp; Governance|Flagship Open|Homepage Showcase" data-svgs="/images/ai-big-picture.svg" data-bp-title="The AI Engineering Big Picture: From Prompts to MCP Agents" data-deep-url="/ai-engineering/" data-home-url="/#the-ai-engineering-big-picture-from-prompts-to-mcp-agents" data-search="The AI Engineering Big Picture: From Prompts to MCP Agents Serverless · Managed Cloud · Hybrid Cloud+K8s · Sovereign K8s · 5 Layers Every AI Engineering journey starts with a single prompt — and before you know it, you are operating stateful MCP and A2A agent fleets with hybrid RAG, zero-trust guardrails, and evaluation gates. Crucially, Ring 4 (AI Platform Layer) is a 4-mode... AI Engineering, Agentic Architectures and RAG AI Engineering Roadmap ai-engineering Azure AWS GCP EU Sovereign &amp; On-Prem Kubernetes &amp; CNCF Platform &amp; IaC Kubernetes &amp; SRE AI &amp; MLOps Security &amp; Governance Flagship Open Homepage Showcase ">
 <a class="nb-bp-card__visual" href="/images/ai-big-picture.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: The AI Engineering Big Picture: From Prompts to MCP Agents"><img class="nb-bp-card__img" src="/images/ai-big-picture.svg" alt="The AI Engineering Big Picture: From Prompts to MCP Agents" width="1164" height="1428" loading="lazy" decoding="async" /></a>
@@ -1392,6 +1392,29 @@ search:
 <a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_microsoft_foundry_byo_aks_kata_agt_mcp.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
 <a class="nb-bp-card__action" href="https://github.com/lyantovski/foundry-hosted-agents-on-aks" target="_blank" rel="noopener noreferrer">🐙 Repo ↗</a>
 <a class="nb-bp-card__action" href="https://medium.com/@lioryantovski/microsoft-foundry-hosted-agents-on-aks-bring-your-own-aks-cluster-foundry-will-provide-a-control-de64326331a6" target="_blank" rel="noopener noreferrer">✍️ Article ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" id="self-hosted-multi-agent-azure-landing-zone-assistant-supervisor-pattern-on-microsoft-agent-framework-container-apps-read-only-mcp-and-private-link" data-track="4" data-cat="ai-agents-mcp" data-tags="Azure|Platform &amp; IaC|Kubernetes &amp; SRE|AI &amp; MLOps|Security &amp; Governance|FinOps &amp; Strategy" data-svgs="/images/nubenetes_azure_multi_agent_landing_zone_assistant.svg" data-bp-title="Self-Hosted Multi-Agent Azure Landing Zone Assistant: Supervisor Pattern on Microsoft Agent Framework, Container Apps, Read-Only MCP and Private Link" data-deep-url="/ai-agents-mcp/#architectural-blueprint-self-hosted-multi-agent-azure-landing-zone-assistant-supervisor-pattern-on-microsoft-agent-framework-container-apps-read-only-mcp-and-private-link" data-home-url="/#ai-engineering-agentic-architectures-and-rag" data-search="Self-Hosted Multi-Agent Azure Landing Zone Assistant: Supervisor Pattern on Microsoft Agent Framework, Container Apps, Read-Only MCP and Private Link Self-Hosted Multi-Agent · Microsoft Agent Framework · Supervisor Pattern · Azure Container Apps · Read-Only Azure &amp; GitHub MCP · Azure AI Search · Private Link · GitHub OIDC Run a self-hosted Microsoft Agent Framework 1 Supervisor + 3 Specialist Agents assistant (Infrastructure, Security, and Observability, extensible to FinOps/Cost or Compliance without rewriting existing agents) inside a private Azure Container Apps (ACA)... AI Engineering, Agentic Architectures and RAG AI Agents &amp; MCP ai-agents-mcp Azure Platform &amp; IaC Kubernetes &amp; SRE AI &amp; MLOps Security &amp; Governance FinOps &amp; Strategy ">
+<a class="nb-bp-card__visual" href="/images/nubenetes_azure_multi_agent_landing_zone_assistant.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: Self-Hosted Multi-Agent Azure Landing Zone Assistant: Supervisor Pattern on Microsoft Agent Framework, Container Apps, Read-Only MCP and Private Link"><img class="nb-bp-card__img" src="/images/nubenetes_azure_multi_agent_landing_zone_assistant.svg" alt="Self-Hosted Multi-Agent Azure Landing Zone Assistant: Supervisor Pattern on Microsoft Agent Framework, Container Apps, Read-Only MCP and Private Link" width="1600" height="1120" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<button type="button" class="nb-bp-card__cat-chip" data-bp-cat-jump="ai-agents-mcp" title="Filter blueprints in AI Agents &amp; MCP">📂 AI Agents &amp; MCP</button>
+<span class="nb-bp-card__badge">Self-Hosted Multi-Agent · Microsoft Agent Framework · Supervisor Pattern · Azure Container Apps · Read-Only Azure &amp; GitHub MCP · Azure AI Search · Private Link · GitHub OIDC</span>
+</div>
+<h3 class="nb-bp-card__title">Self-Hosted Multi-Agent Azure Landing Zone Assistant: Supervisor Pattern on Microsoft Agent Framework, Container Apps, Read-Only MCP and Private Link</h3>
+<p class="nb-bp-card__summary">Run a self-hosted Microsoft Agent Framework 1 Supervisor + 3 Specialist Agents assistant (Infrastructure, Security, and Observability, extensible to FinOps/Cost or Compliance without rewriting existing agents) inside a private Azure Container Apps (ACA)...</p>
+<div class="nb-bp-card__tags">
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Azure" title="Toggle filter: Azure">Azure</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Platform &amp; IaC" title="Toggle filter: Platform &amp; IaC">Platform &amp; IaC</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Kubernetes &amp; SRE" title="Toggle filter: Kubernetes &amp; SRE">Kubernetes &amp; SRE</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="AI &amp; MLOps" title="Toggle filter: AI &amp; MLOps">AI &amp; MLOps</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Security &amp; Governance" title="Toggle filter: Security &amp; Governance">Security &amp; Governance</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="FinOps &amp; Strategy" title="Toggle filter: FinOps &amp; Strategy">FinOps &amp; Strategy</button>
+</div>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/ai-agents-mcp/#architectural-blueprint-self-hosted-multi-agent-azure-landing-zone-assistant-supervisor-pattern-on-microsoft-agent-framework-container-apps-read-only-mcp-and-private-link">📖 Deep Dive</a>
+<a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_azure_multi_agent_landing_zone_assistant.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
 </div>
 </div>
 </article>

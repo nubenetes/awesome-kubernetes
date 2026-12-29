@@ -2310,6 +2310,131 @@ az aks nodepool add \
 
 *Cross-Linked Hubs:* [Microsoft Foundry Prompt vs. Hosted Agents](ai-agents-mcp.md#architectural-blueprint-microsoft-foundry-prompt-agents-vs-hosted-agents-configure-vs-code-and-deploy-aks-preview-and-logic-apps) · [Managed Hosted LangGraph Agents and Customer AKS](ai-agents-mcp.md#architectural-blueprint-managed-hosted-langgraph-agents-in-microsoft-foundry-agent-service) · [Enterprise Shared Multi-Tenant AKS](azure.md#architectural-blueprint-enterprise-shared-kubernetes-platforms-on-azure-aks) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth) · [KubeVirt vs. KubeSwift AI Agent Sandboxes](kubernetes-on-premise.md#architectural-blueprint-kubevirt-vs-kubeswift-enterprise-virtualization-and-ai-agent-microvm-comparison).
 
+## Architectural Blueprint: Self-Hosted Multi-Agent Azure Landing Zone Assistant (Supervisor Pattern on Microsoft Agent Framework, Container Apps, Read-Only MCP and Private Link)
+
+!!! info "One Question. Three Specialist Agents. One Supervisor That Decides Who Answers — Entirely Over Private Networking"
+    When an Azure Landing Zone spans Terraform repositories, live networking/RBAC state, security baselines, and observability runbooks, a single monolithic chatbot mixes unrelated prompts and over-grants tools. This **Microsoft Well-Architected Framework (WAF)**-aligned reference architecture runs a **1 Supervisor + 3 Specialist Agents** pattern (**Infrastructure**, **Security**, and **Observability**, with pluggable slots for FinOps/Cost or Compliance) inside a single private **[Azure Container Apps (`ACA`)](https://learn.microsoft.com/en-us/azure/container-apps/overview)** FastAPI service using **[Microsoft Agent Framework (`MAF`)](https://learn.microsoft.com/en-us/agent-framework/overview/)**, read-only **[GitHub MCP](https://github.com/github/github-mcp-server)** and **[Azure MCP](https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/overview)** servers, **[Azure AI Search](https://learn.microsoft.com/en-us/azure/search/search-what-is-azure-search)**, Private Endpoints across every PaaS dependency, and **three zero-secret GitHub Actions OIDC Managed Identities**.
+
+<center markdown="1">
+
+[![Self-Hosted Multi-Agent Azure Landing Zone Assistant Architecture Blueprint by Nubenetes](/images/nubenetes_azure_multi_agent_landing_zone_assistant.svg)](/images/nubenetes_azure_multi_agent_landing_zone_assistant.svg)
+
+</center>
+
+### 1. End-to-End 9-Step Runtime Execution Flow (Supervisor Pattern)
+
+1. **Private User Entry (`Azure Client VPN`)**: A platform engineer connects through **[Azure VPN Gateway Point-to-Site (`P2S`)](https://learn.microsoft.com/en-us/azure/vpn-gateway/point-to-site-about)** with Microsoft Entra ID authentication and private DNS resolution, reaching the React web interface hosted on **[Azure Static Web Apps](https://learn.microsoft.com/en-us/azure/static-web-apps/private-endpoint)** solely over a Private Endpoint (public access disabled).
+2. **Private API Invocation (`POST /api/chat`)**: The UI forwards the prompt inside the VNet to the internal-ingress FastAPI container running on **[Azure Container Apps (`ACA`)](https://learn.microsoft.com/en-us/azure/container-apps/networking)** with zero public ingress.
+3. **Load Conversation History**: **[Microsoft Agent Framework (`MAF`)](https://github.com/microsoft/agent-framework)** loads prior turns for the active session ID. (In single-replica prototypes this sits in memory; in multi-replica production externalize state to Azure Cosmos DB or Redis — see Section 5.)
+4. **Supervisor Routing Decision**: The **Supervisor Router** sends the user question plus condensed history to **[Azure OpenAI / Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure)** (Private Link) asking *which specialist agents should execute, and why*. The model returns a structured selection (for example, `["infrastructure", "security"]`) together with an explicit, auditable routing rationale.
+5. **Scoped Tool Selection per Specialist**: Only the selected specialist agents run (in parallel where independent). Each specialist holds isolated system instructions, a domain-filtered search scope, and only the tools it requires, querying the LLM for which scoped tool calls to invoke.
+6. **Grounded Evidence Gathering (`6.1` Read-Only MCP + `6.2` Private AI Search)**:
+   - **`6.1` Read-Only MCP Tier**: **[GitHub MCP Server](https://github.com/github/github-mcp-server)** reads Landing Zone Terraform IaC definitions; **[Azure MCP Server](https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/overview)** inspects live Azure Landing Zone resources under strict **read-only RBAC** (`Reader`, `Security Reader`, `Monitoring Reader`).
+   - **`6.2` Private Knowledge Retrieval**: Queries **[Azure AI Search](https://learn.microsoft.com/en-us/azure/search/search-what-is-azure-search)** (`knowledge index`) over a Private Endpoint filtered by agent domain (`domain eq 'infra' | 'security' | 'obs'`), grounded in curated CAF/WAF standards and internal ADRs ingested by the companion **ACA Knowledge Job**.
+7. **Per-Agent Synthesis**: Each invoked specialist converts raw Terraform snippets, live resource JSON, and policy passages into a concise, domain-verified technical answer via the LLM.
+8. **Unified Multi-Section Assembly**: The orchestrator merges each specialist's output into a single structured reply — displaying **one clearly labeled section per agent** alongside the Supervisor's **routing rationale** so engineers can verify why each source was consulted.
+9. **Persist Turn and Return**: The completed turn (user prompt, selected agents, rationale, citations, and final reply) is written back to conversation memory and returned privately to the React UI.
+
+### 2. Single-Agent vs. Multi-Agent Trade-Off Matrix
+
+| Dimension | Single Monolithic Agent | Supervisor + 3 Specialists (This Blueprint) | Architectural Guidance |
+| :--- | :--- | :--- | :--- |
+| **Prompt and Context Scoping** | One large system prompt combining networking, security, and observability instructions | Isolated prompts and domain-filtered `Azure AI Search` queries per specialist | Prevents instruction dilution and cross-domain hallucinations as standards grow |
+| **Routing Auditability** | Implicit tool choices buried in one trace | Explicit Supervisor decision list (`selected_agents` + human-readable `rationale`) | Surfaces decision provenance in the UI and OpenTelemetry traces |
+| **Tool Blast Radius** | Single agent holds every MCP server binding | `Infrastructure` gets Terraform + Infra reads; `Security` gets RBAC/Policy reads; `Observability` gets Monitor/Logs | Enforces least privilege alongside **[AI Agent Design Patterns](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/ai-agent-design-patterns)** |
+| **LLM Call Count and Cost** | Fewer calls per turn (lower baseline cost and latency) | Additional routing + per-agent synthesis calls (higher token spend on trivial prompts) | Use a single agent for simple Q&amp;A; adopt multi-agent with a fast routing model for complex cross-domain Landing Zone questions |
+| **Extensibility** | Adding a new domain risks regressing existing prompts | Plug in a `FinOps / Cost` or `Compliance / NIS2` specialist with zero rewrite of existing agents | Scales cleanly across platform teams owning distinct Landing Zone pillars |
+
+### 3. Private Networking, Knowledge Indexing and Three-Identity GitHub OIDC Security Matrix
+
+| Component | Network Boundary | Identity and Authentication | Microsoft WAF / Production Note |
+| :--- | :--- | :--- | :--- |
+| **Azure Static Web Apps (React UI)** | **[Private Endpoint](https://learn.microsoft.com/en-us/azure/static-web-apps/private-endpoint)** (Standard tier, public access off), reached via **[Azure Client VPN](https://learn.microsoft.com/en-us/azure/vpn-gateway/point-to-site-about)** | Entra ID auth for users; **`Web App OIDC UAMI`** for GitHub Actions deploy | Pair with Private DNS zones linked to the hub/VPN VNet |
+| **ACA FastAPI App (Supervisor + 3 Agents)** | VNet-injected **[ACA Environment](https://learn.microsoft.com/en-us/azure/container-apps/networking)** with internal ingress only | Runtime **[Managed Identity](https://learn.microsoft.com/en-us/azure/container-apps/managed-identity)** (ACR pull, Key Vault secrets, AI Search query, read-only Azure RBAC) | Co-locates Supervisor and specialists cleanly for modest teams; split into separate apps only if independent GPU/scaling boundaries emerge |
+| **ACA Knowledge Job (`knowledge-job`)** | Same private **[ACA Environment](https://learn.microsoft.com/en-us/azure/container-apps/jobs)** (manual, webhook, or scheduled cron) | Runtime Managed Identity with index-writer role on Azure AI Search; **`Knowledge OIDC UAMI`** for CI/CD | Keeps batch ingestion decoupled from serving traffic so refreshes never stall `/api/chat` |
+| **Azure AI Search (`knowledge index`)** | **[Private Endpoint](https://learn.microsoft.com/en-us/azure/private-link/private-endpoint-overview)** (no public endpoint) | RBAC data-plane auth via Managed Identity (disable admin keys) | Start with plain-text/BM25 lexical search for small structured docs; upgrade to **[Hybrid Search](https://learn.microsoft.com/en-us/azure/search/hybrid-search-overview)** + **[Semantic Ranking](https://learn.microsoft.com/en-us/azure/search/semantic-search-overview)** as corpus diversity grows |
+| **Azure OpenAI / Microsoft Foundry** | Private Link endpoint + VNet egress control | Managed Identity / Entra token (no static API keys) | Enable **[Prompt Shields](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/concepts/jailbreak-detection)** to block indirect prompt injection hidden in Terraform comments or Azure resource tags |
+| **Azure Key Vault and ACR** | **[Key Vault Private Link](https://learn.microsoft.com/en-us/azure/key-vault/general/private-link-service)** + **[ACR Private Link](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-private-endpoints)** | Managed Identity pull (`AcrPull`, `Key Vault Secrets User`) | Zero admin credentials or long-lived registry passwords anywhere |
+| **GitHub Actions CI/CD (3 Workflows)** | Federated OIDC exchange (no client secrets) | **3 separate Entra UAMIs**: `FastAPI OIDC`, `Knowledge OIDC`, `Web App OIDC` ([GitHub OIDC](https://learn.microsoft.com/en-us/azure/developer/github/connect-from-azure-openid-connect)) | Isolates deployment blast radius: a compromised UI workflow cannot push backend containers or modify indexer jobs |
+
+### 4. Minimal Placeholder-Only Reference Configuration (MAF Supervisor and Private ACA Terraform)
+
+Minimal **[Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/overview/)** Supervisor routing pattern with explicit rationale logging and parallel specialist execution (placeholder endpoints only):
+
+```python
+import asyncio
+from pydantic import BaseModel
+
+class RoutingDecision(BaseModel):
+    agents: list[str]   # Subset of: ["infrastructure", "security", "observability"]
+    rationale: str      # Surfaced to the UI and OpenTelemetry trace
+
+async def handle_chat(session_id: str, question: str, memory_store, router_llm, specialists: dict) -> dict:
+    history = await memory_store.load(session_id)  # Step 3: Cosmos DB / Redis in production
+    decision: RoutingDecision = await router_llm.route(question=question, history=history)  # Step 4
+
+    async def run_specialist(name: str) -> tuple[str, str]:
+        agent = specialists[name]  # Scoped prompt + domain search filter + read-only MCP tools
+        return name, await agent.run(question=question, history=history, max_tool_steps=4)  # Steps 5-7
+
+    selected = [name for name in decision.agents if name in specialists]
+    results = dict(await asyncio.gather(*(run_specialist(n) for n in selected)))  # Step 8
+    reply = {"routing_rationale": decision.rationale, "sections": results}
+    await memory_store.save(session_id, question, reply)  # Step 9
+    return reply
+```
+
+Minimal Terraform (`azurerm`) skeleton for a private ACA Environment, scheduled Knowledge Job, and strict read-only Azure MCP runtime role assignment (placeholder IDs only):
+
+```hcl
+resource "azurerm_container_app_environment" "lz_ai" {
+  name                           = "cae-lz-assistant-prod"
+  location                       = "westeurope"
+  resource_group_name            = "rg-lz-assistant-prod"
+  infrastructure_subnet_id       = "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-net/providers/Microsoft.Network/virtualNetworks/vnet-ai/subnets/snet-aca"
+  internal_load_balancer_enabled = true
+}
+
+resource "azurerm_container_app_job" "knowledge_sync" {
+  name                         = "caj-lz-knowledge-sync"
+  location                     = azurerm_container_app_environment.lz_ai.location
+  resource_group_name          = azurerm_container_app_environment.lz_ai.resource_group_name
+  container_app_environment_id = azurerm_container_app_environment.lz_ai.id
+  replica_timeout_in_seconds   = 600
+
+  schedule_trigger_config {
+    cron_expression = "0 3 * * *"
+  }
+
+  template {
+    container {
+      name   = "knowledge-indexer"
+      image  = "acrlzexample.azurecr.io/knowledge-job:sha-placeholder"
+      cpu    = 0.5
+      memory = "1Gi"
+    }
+  }
+}
+
+resource "azurerm_role_assignment" "azure_mcp_reader" {
+  scope                = "/providers/Microsoft.Management/managementGroups/mg-landing-zones"
+  role_definition_name = "Reader" # Never Contributor/Owner for a read-only assistant
+  principal_id         = "11111111-2222-3333-4444-555555555555"
+}
+```
+
+### 5. What to Notice — Microsoft Well-Architected Production Upgrades and Common Pitfalls
+
+1. **Use Azure OpenAI / Microsoft Foundry Over Private Link Plus Prompt Shields**: Routing internal Terraform snippets, subscription IDs, or security findings to a public LLM API breaks data-boundary governance. Deploy models inside **[Azure OpenAI / Microsoft Foundry](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/architecture/baseline-microsoft-foundry-chat)** behind a Private Endpoint and enable **[Prompt Shields](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/concepts/jailbreak-detection)** against indirect prompt injection hidden inside repository docs or resource tags.
+2. **Externalize Conversation Memory Before Scaling ACA Replicas**: In-process FastAPI memory drops turns whenever ACA scales horizontally (`> 1` replica), restarts containers, or rolls revisions. Move session history to Azure Cosmos DB or Azure Cache for Redis with TTL and per-user partition keys before production rollout.
+3. **Lock Azure MCP to Read-Only RBAC and Isolate GitHub MCP Tokens**: Grant the runtime identity strictly `Reader`, `Security Reader`, and `Monitoring Reader` across target Landing Zone management groups — never `Contributor` — and issue read-only repository scopes to **[GitHub MCP](https://github.com/github/github-mcp-server)** stored in Key Vault via Private Link.
+4. **Control Multi-Agent Token Cost and Latency**: Supervisor + 3 specialists multiplies LLM round-trips compared to a single agent. Use a smaller, lower-cost model tier for Step 4 routing, cap `max_tool_steps` per specialist, invoke selected specialists concurrently (`asyncio.gather`), and log per-turn token spend via OpenTelemetry to Azure Monitor.
+5. **Plan the Azure AI Search Upgrade Path Early**: Plain-text/BM25 lexical search works well as a fast baseline for concise, well-tagged standards (`domain="infra" | "security" | "obs"`). As ADRs and runbooks diversify, upgrade to **[Hybrid Search](https://learn.microsoft.com/en-us/azure/search/hybrid-search-overview)** plus **[Semantic Ranking](https://learn.microsoft.com/en-us/azure/search/semantic-search-overview)** and trigger the **ACA Knowledge Job** automatically on documentation repo merges so answers never reflect retired policies.
+
+*Official Microsoft and Open-Source References (HTTP-200 Verified):* [Microsoft Agent Framework Overview](https://learn.microsoft.com/en-us/agent-framework/overview/) · [`microsoft/agent-framework` (GitHub)](https://github.com/microsoft/agent-framework) · [Azure AI Agent Design Patterns](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/ai-agent-design-patterns) · [Baseline Microsoft Foundry Chat Architecture](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/architecture/baseline-microsoft-foundry-chat) · [Azure Well-Architected Framework for AI](https://learn.microsoft.com/en-us/azure/well-architected/ai/) · [Azure Landing Zones (CAF)](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/) · [Azure Container Apps Overview](https://learn.microsoft.com/en-us/azure/container-apps/overview) · [ACA Jobs](https://learn.microsoft.com/en-us/azure/container-apps/jobs) · [ACA Networking](https://learn.microsoft.com/en-us/azure/container-apps/networking) · [ACA Managed Identities](https://learn.microsoft.com/en-us/azure/container-apps/managed-identity) · [Azure Static Web Apps Private Endpoints](https://learn.microsoft.com/en-us/azure/static-web-apps/private-endpoint) · [Azure Point-to-Site VPN](https://learn.microsoft.com/en-us/azure/vpn-gateway/point-to-site-about) · [Azure AI Search Overview](https://learn.microsoft.com/en-us/azure/search/search-what-is-azure-search) · [Hybrid Search](https://learn.microsoft.com/en-us/azure/search/hybrid-search-overview) · [Semantic Ranking](https://learn.microsoft.com/en-us/azure/search/semantic-search-overview) · [Azure MCP Server Overview](https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/overview) · [`microsoft/mcp` (GitHub)](https://github.com/microsoft/mcp) · [`github/github-mcp-server` (GitHub)](https://github.com/github/github-mcp-server) · [Azure OpenAI / Foundry Models](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure) · [Azure AI Content Safety Prompt Shields](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/concepts/jailbreak-detection) · [Azure Private Endpoint Overview](https://learn.microsoft.com/en-us/azure/private-link/private-endpoint-overview) · [Key Vault Private Link](https://learn.microsoft.com/en-us/azure/key-vault/general/private-link-service) · [ACR Private Link](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-private-endpoints) · [GitHub Actions OIDC With Azure](https://learn.microsoft.com/en-us/azure/developer/github/connect-from-azure-openid-connect).
+
+*Cross-Linked Hubs:* [AI Agent Harness Architecture (`Model + Harness`)](#architectural-blueprint-ai-agent-harness-architecture-model-plus-harness-on-microsoft-agent-framework-foundry-and-aks) · [Microsoft Foundry Hosted Agents on BYO AKS](#architectural-blueprint-microsoft-foundry-hosted-agents-on-bring-your-own-aks-kata-microvms-private-mcp-tools-egress-proxy-and-dual-layer-governance) · [Azure Architecture and Landing Zones](azure.md) · [Terraform and IaC Governance](terraform.md) · [Enterprise RAG and AI Search](ai-rag-okf.md) · [Observability and Monitoring](monitoring.md).
+
 ## Architectural Blueprint: Enterprise AI Agent Architecture on Google Cloud
 
 !!! info "The Model Was the Easy Part — The 8 Production Layers Behind Enterprise Agents (Gemini Enterprise Agent Platform, Dec 2026)"

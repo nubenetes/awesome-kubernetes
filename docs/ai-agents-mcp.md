@@ -79,6 +79,14 @@ Shipping a prototype AI agent requires an LLM, a prompt, and a few tool bindings
 
 > **Visual Blueprint — Microsoft Foundry Hosted Agents on Bring-Your-Own AKS (Public Preview):** Explore the co-owned Foundry control plane + customer-managed AKS `KataVmIsolation` architecture, warm pools (`standby_pool`), VNet-peered private MCP tools (`10.100.0.7`), and why pairing in-agent **Agent Governance Toolkit (AGT)** with the external **`foundry-egress-proxy`** is mandatory (`delete_order` succeeded when AGT was switched off). Read the [full V2 blueprint &amp; measured scenario matrix](/ai-agents-mcp/#architectural-blueprint-microsoft-foundry-hosted-agents-on-bring-your-own-aks-kata-microvms-private-mcp-tools-egress-proxy-and-dual-layer-governance), the [5-use-case GitHub repo (`MIT`)](https://github.com/lyantovski/foundry-hosted-agents-on-aks), and [Lior Yantovski's Medium walkthrough](https://medium.com/@lioryantovski/microsoft-foundry-hosted-agents-on-aks-bring-your-own-aks-cluster-foundry-will-provide-a-control-de64326331a6).
 
+<center markdown="1">
+
+[![Self-Hosted Multi-Agent Azure Landing Zone Assistant Architecture Blueprint by Nubenetes](images/nubenetes_azure_multi_agent_landing_zone_assistant.svg)](images/nubenetes_azure_multi_agent_landing_zone_assistant.svg)
+
+</center>
+
+> **Visual Blueprint — Self-Hosted Multi-Agent Azure Landing Zone Assistant (Supervisor Pattern on MAF, Private ACA &amp; Read-Only MCP):** Explore how a **1 Supervisor + 3 Specialist Agents** pattern (**Infrastructure**, **Security**, **Observability**) runs inside private **Azure Container Apps** behind **Azure Client VPN** and a private **Static Web Apps** UI, querying read-only **GitHub MCP** (Terraform), read-only **Azure MCP** (`Reader` RBAC), and a private **Azure AI Search** index populated by an **ACA Knowledge Job**, deployed via **3 zero-secret GitHub Actions OIDC Managed Identities**. Read the [full V2 blueprint, security matrix &amp; Terraform IaC](/ai-agents-mcp/#architectural-blueprint-self-hosted-multi-agent-azure-landing-zone-assistant-supervisor-pattern-on-microsoft-agent-framework-container-apps-read-only-mcp-and-private-link), [Microsoft Agent Framework Overview](https://learn.microsoft.com/en-us/agent-framework/overview/), and [Azure AI Agent Design Patterns](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/ai-agent-design-patterns).
+
 **Zero-Trust Request Path, 2026 Enterprise Upgrades and Autonomy Spectrum**:
 
 While pairing **[FastAPI](https://fastapi.tiangolo.com/)** with **[LangGraph](https://langchain-ai.github.io/langgraph/)** provides a clean stateful orchestration foundation, enterprise production systems upgrade the basic request path across five critical controls:
