@@ -804008,25 +804008,34 @@ https://www.mergeramp.com:
     own, including private repositories on the GitHub Team plan. It works through
     GitHub auto-merge: in strict mode, each pull request is updated with the latest
     base branch and must pass its required checks before GitHub merges it.'
+  year: '2026'
+  stars: 3
   ai_summary: 'GitHub App that adds a merge queue to repositories without GitHub''s
     own, including private repositories on the GitHub Team plan. It works through
     GitHub auto-merge: in strict mode, each pull request is updated with the latest
     base branch and must pass its required checks before GitHub merges it.'
-  year: '2026'
-  stars: 3
-  status: online
   language: English
   resource_type: Reference
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T10:53:50.923921+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - Architectural Foundations
   - Git
   - GitHub bots
+  tags:
+  - '[EMERGING]'
   v1_locations:
   - docs/git.md
   v2_locations:
   - git.md
-  addition_method: manual
-  discovered_at: '2026-12-29T10:53:50.923921+01:00'
-  tags:
-  - '[EMERGING]'
+  youtube_mosaic: {}
