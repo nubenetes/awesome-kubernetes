@@ -129,6 +129,8 @@
 - [==mattias.engineer/courses/kubernetes/helm: Kubernetes-101: Helm== 🌟](https://mattias.engineer/courses/kubernetes/helm)
   - **(2026)** [Helm v4.3.2 Patch Release](https://github.com/helm/helm/releases/tag/v4.3.2) 🌟 - Patch release for Helm 4 fixing custom OCI registry HTTP transport conflicts with APM instrumentation, CLI help text, and Go/Kubernetes dependency bumps.
   - **(2026)** [Helm v4.3.1 Patch Release](https://github.com/helm/helm/releases/tag/v4.3.1) 🌟 - Patch release for Helm 4 resolving CRD wait hook behavior and updating Go 1.27.2 and oras-go v2 dependencies to remediate critical CVEs.
+- [alexandre-vazquez.com: Helm values.schema.json: Validate Values the Right Way](https://alexandre-vazquez.com/helm-values-schema/) How Helm validates the merged values against a JSON Schema draft-07 file during install, upgrade, template and lint, and how to build one: required fields, enums, patterns, `additionalProperties`, `$ref` definitions and `if/then/else` conditionals. Also covers VS Code autocompletion through the Red Hat YAML extension, `helm lint` in CI, generating a first draft with the helm-values-schema-json plugin, and common mistakes.
+- [alexandre-vazquez.com: Helm Chart Testing: 5 Layers From Lint to CI](https://alexandre-vazquez.com/helm-chart-testing-best-practices/) Splits chart testing into five layers and what each one catches: `helm lint` and yamllint, kubeconform against a target Kubernetes version and CRD schemas, helm-unittest (with Terratest as the alternative), integration tests with chart-testing (`ct`) on kind, and security and policy checks with Conftest (OPA), Trivy and Polaris. Includes a decision matrix and a minimum testing stack for CI pipelines.
 
 ## Helm Plugins
 
