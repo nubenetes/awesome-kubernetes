@@ -23,6 +23,8 @@ Curated country guide for German Sovereign Cloud platforms, **BSI C5 Type 2** an
 - **(2026)** [Delos Cloud (SAP Sovereign Cloud Germany)](https://www.deloscloud.de) 🌟 - Dedicated German sovereign cloud platform backed by SAP specifically engineered to run public-administration, police, and defense workloads under strict BSI C5 and German legal control.
 - **(2026)** [AWS European Sovereign Cloud (Brandenburg Baseline)](https://aws.amazon.com/compliance/europe-digital-sovereignty) 🌟 - Standalone German sovereign cloud region built by AWS to isolate operational control planes inside the EU while retaining full AWS API compatibility — evaluated against German-owned providers under CLOUD Act considerations.
 
+- [Syself Autopilot](https://syself.com) - German-engineered managed Kubernetes platform for running production clusters on Hetzner Cloud and bare-metal servers inside the customer's own Hetzner account, with tested upgrades, automated node recovery, and daily CVE assessment and tracking.
+
 ## Private Colocation, Interconnection and EuroHPC AI in Germany
 
 - **(2026)** [DE-CIX Frankfurt Internet Exchange](https://www.de-cix.net/en) 🌟 - The world's leading interconnection ecosystem headquartered in Frankfurt, peaking above 17 Tbps and anchoring low-latency peering between German sovereign clouds, international carriers, and European enterprise networks.
