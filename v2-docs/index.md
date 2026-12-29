@@ -2702,7 +2702,7 @@ Capabilities often overlap—and some platforms cover more than one role—but s
 
 <p class="devops-stack-caption" markdown="1">
 
-🎙️ Click the cover to play the [**Podcast (EN)** ↗](https://www.youtube.com/watch?v=Y91GdY-Zpfo&list=PLBMAtCXWYfZA) · 📺 Or explore the full [**20-Part Open Lakehouse Playlist (`PLDUUxWPCUnQs`)** ↗](https://www.youtube.com/playlist?list=PLDUUxWPCUnQs)
+🎙️ Click the cover to play the [**Podcast (EN)** ↗](https://www.youtube.com/watch?v=Y91GdY-Zpfo&list=PLBMAtCXWYfZA) · 📺 Or explore the full [**21-Part Open Lakehouse Playlist (`PLDUUxWPCUnQs`)** ↗](https://www.youtube.com/playlist?list=PLDUUxWPCUnQs)
 
 </p>
 
