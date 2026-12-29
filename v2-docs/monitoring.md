@@ -15,7 +15,7 @@ search:
 # Monitoring and Performance. Prometheus, Grafana, APMs and more
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Platform%20%26%20Site%20Reliability" title="Explore all Platform &amp; Site Reliability categories">Platform &amp; Site Reliability</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>185</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>32</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-7-pillars-of-observability-with-datadog-llm-observability-and-bits-ai">📐 6 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 185 Links ↓</a><a class="v2-intel-v1" href="/v1/monitoring/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Platform%20%26%20Site%20Reliability" title="Explore all Platform &amp; Site Reliability categories">Platform &amp; Site Reliability</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>185</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>32</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-7-pillars-of-observability-with-datadog-llm-observability-and-bits-ai">📐 7 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 185 Links ↓</a><a class="v2-intel-v1" href="/v1/monitoring/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="/videos/#enterprise-ai-agents-agentic-sre">Azure SRE Agent (30-Part Masterclass)</a> · <a href="https://www.youtube.com/playlist?list=PLRTV86SuuRbk">OpenTelemetry eBPF (OBI)</a> · <a href="https://www.youtube.com/playlist?list=PLcUy0RRCT9fg">Enterprise Observability Platforms</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
@@ -336,6 +336,111 @@ processors:
 - **[Grafana Beyla eBPF Auto-Instrumentation](https://grafana.com/docs/beyla/latest/)** — Zero-code `eBPF` HTTP/gRPC span and RED metric generation natively exported via OpenTelemetry `OTLP`.
 
 *Cross-Linked Hubs: [7 Pillars with Grafana 13.3.2 OSS](grafana.md#architectural-blueprint-7-pillars-of-observability-with-grafana-1332-oss-and-grafana-cloud) · [Datadog and Bits AI](monitoring.md#architectural-blueprint-7-pillars-of-observability-with-datadog-llm-observability-and-bits-ai) · [FinOps Architecture](finops.md).*
+
+## Architectural Blueprint: End-to-End Distributed Tracing Across Hybrid Azure Workloads (W3C Trace Context, OpenTelemetry, APIM, Functions, Service Bus and Logic Apps)
+
+!!! info "Core Observability Standard: If You Cannot Trace a Transaction End-to-End in Under 2 Minutes, Observability Is Incomplete"
+    When a business transaction crosses **Azure API Management (APIM)**, **Azure Functions**, an **Azure Service Bus** queue or topic, and **Azure Logic Apps Standard** — and fails at hop 4 or 5 — engineers routinely lose hours stitching timestamps across four separate log blades. Standardizing on **W3C Trace Context (`traceparent` / `tracestate` / `baggage`) + OpenTelemetry** across both synchronous HTTP and asynchronous messaging boundaries unifies every hop under a single correlated **`operation_Id`**, turning multi-service outages into single-click root-cause analysis on the **Application Map** and **End-to-End Transaction Diagnostics** waterfall.
+
+<center markdown="1">
+
+[![End-to-End Distributed Tracing Across Hybrid Azure Workloads with W3C Trace Context and OpenTelemetry by Nubenetes](/images/nubenetes_azure_e2e_distributed_tracing_w3c_otel.svg){: width="1600" height="1120" }](/images/nubenetes_azure_e2e_distributed_tracing_w3c_otel.svg)
+
+</center>
+
+### 5-Hop Correlation Architecture Matrix (Plus Hybrid AKS / On-Prem Extension)
+
+| Hop and Service | Boundary Type | Context Propagation Mechanism | Telemetry Enrichment and Key Config | What It Surfaces in Application Insights |
+| :--- | :--- | :--- | :--- | :--- |
+| **1. Client App** *(Web / Mobile / Partner API)* | Synchronous HTTP ingress | Generates or forwards W3C `traceparent` + `tracestate` headers via browser/mobile OTel SDK | Avoid injecting PII into `baggage`; restrict client-originated sampling flags at untrusted edges | True end-to-end user-perceived latency and initial `operation_Id` anchor |
+| **2. Azure API Management (APIM)** | Synchronous HTTP gateway | App Insights logger with `correlationProtocol: W3C`, propagating `traceparent` downstream | Set `alwaysLog: allErrors`, forward `X-Correlation-Id`, and log safe headers (never `Authorization`) | Gateway duration, throttling (`429`), backend timeouts, and policy failures |
+| **3. Azure Functions** *(`.NET 8/9+` Isolated / Python / Node)* | Synchronous HTTP → Async producer | **[Azure Monitor OpenTelemetry Distro](https://learn.microsoft.com/en-us/azure/azure-functions/opentelemetry-howto)** inherits inbound `traceparent` and injects context into outbound SDK calls | Stamp `Activity.Current?.SetTag("order.id", id)`, `correlation.id`, and `tenant.id` on spans &amp; logs | Compute execution time, downstream dependency failures, and searchable business IDs |
+| **4. Azure Service Bus Queue / Topic** | **Asynchronous messaging boundary** | AMQP `ApplicationProperties["Diagnostic-Id"]` / `traceparent` written automatically by Azure SDK | Emit `messaging.operation.type=process` **Span Links** in batch consumers; alert on DLQ &amp; retries | Queue dwell time, retry spikes, lock expirations, and Dead-Letter Queue (`DLQ`) causes |
+| **5. Azure Logic Apps Standard** | Asynchronous workflow orchestration | **App Insights v2 (Enhanced Telemetry)** correlates Service Bus trigger context with workflow actions | Enable v2 OpenTelemetry integration in host settings so hop 5 retains the parent `operation_Id` | Failing action step (`502`/`504`), connector retry storms, and exact run-history link |
+| **Hybrid / AKS / On-Prem Microservices** *(extension)* | Sync HTTP / gRPC / Async OTLP | Standard W3C `traceparent` exported via **`OTLP`** to a two-tier **[OpenTelemetry Collector](https://opentelemetry.io/docs/collector/)** | Use `loadbalancing` hashed by `traceID` + **Tail Sampling** (`100%` errors/slow traces) to Azure Monitor | Unified hybrid Application Map spanning Azure PaaS, AKS pods, and on-prem services |
+
+### W3C `traceparent` Anatomy and Async Span Links Mechanics
+
+```text
+traceparent: 00-4bf92f3577b34da6a3ce929d0e0e4736-00f067aa0ba902b7-01
+             │  │                                │                └─ trace-flags (01 = sampled, 00 = not sampled)
+             │  │                                └─ parent-id (16 hex chars / 8 bytes: caller hop span ID)
+             │  └─ trace-id (32 hex chars / 16 bytes: global transaction ID / App Insights operation_Id)
+             └─ version (00 = current W3C Trace Context specification)
+```
+
+- **Synchronous HTTP (`APIM → Functions`)**: Uses direct **parent-child** span relationships where each hop replaces `parent-id` with its own span ID while keeping `trace-id` immutable.
+- **Asynchronous Messaging (`Functions → Service Bus → Logic Apps`)**: Messages decouple producer and consumer clocks. Single-message consumers can link cleanly under `operation_Id`; **batch-receive consumers** pulling 10–50 messages at once MUST attach **OpenTelemetry Span Links** referencing each message's `traceparent` instead of pretending all 50 producers share one parent span.
+
+### Reference Policies, OpenTelemetry Enrichment and `< 5s` KQL Triage
+
+```xml
+<!-- Azure API Management (APIM) inbound policy: preserve W3C traceparent + safe correlation header -->
+<inbound>
+    <base />
+    <set-variable name="correlationId" value="@{
+        var incoming = context.Request.Headers.GetValueOrDefault(&quot;X-Correlation-Id&quot;, &quot;&quot;);
+        return string.IsNullOrWhiteSpace(incoming) ? context.RequestId.ToString() : incoming;
+    }" />
+    <set-header name="X-Correlation-Id" exists-action="override">
+        <value>@((string)context.Variables[&quot;correlationId&quot;])</value>
+    </set-header>
+    <!-- Configure the APIM Application Insights logger with correlationProtocol: W3C -->
+</inbound>
+```
+
+```csharp
+// Azure Functions (.NET 8/9+ Isolated Worker) with Azure Monitor OpenTelemetry Distro
+// Program.cs: builder.Services.AddOpenTelemetry().UseAzureMonitor();
+using System.Diagnostics;
+
+public static void StampBusinessContext(string orderId, string correlationId, string tenantId)
+{
+    var activity = Activity.Current;
+    if (activity is null) return;
+
+    // Allow-listed synthetic identifiers only — never attach raw PII or put these on metrics
+    activity.SetTag("order.id", orderId);
+    activity.SetTag("correlation.id", correlationId);
+    activity.SetTag("tenant.id", tenantId);
+}
+```
+
+```kusto
+// Application Insights / Log Analytics KQL: full 5-hop trace correlation in < 5 seconds
+let targetOrderId = "ORD-2026-88412";
+let traceIds = union requests, dependencies, traces, exceptions
+    | where timestamp > ago(24h)
+    | where tostring(customDimensions["order.id"]) == targetOrderId
+    | distinct operation_Id;
+union requests, dependencies, exceptions
+| where timestamp > ago(24h)
+| where operation_Id in (traceIds)
+| project timestamp, cloud_RoleName, itemType, name, resultCode, success, duration, operation_Id, operation_ParentId
+| order by timestamp asc
+```
+
+### What to Notice: 5 Production Pitfalls
+
+1. **Logic Apps Standard Legacy Telemetry Breaks Hop 5**: Without enabling **[Application Insights v2 (Enhanced Telemetry)](https://learn.microsoft.com/en-us/azure/logic-apps/enable-enhanced-telemetry-standard-workflows)** on Logic Apps Standard, workflows often start a fresh `operation_Id` on Service Bus triggers and split the Application Map into two disconnected islands.
+2. **Independent Adaptive Sampling Split-Brain**: Turning on uncoordinated local adaptive sampling inside APIM, Functions, and Logic Apps randomly drops intermediate spans and produces broken orphan traces. Standardize on **W3C `trace-flags` parent-based sampling** or route hybrid/AKS workloads through an **OTel Collector Tail-Sampling Gateway** (`100%` errors and slow traces, `5–10%` healthy baseline).
+3. **High-Cardinality Metric Explosion**: Never copy unbounded business identifiers (`order.id`, `correlation.id`, `user.id`) onto **metrics** (Azure Monitor custom metrics or Prometheus labels). Attach them exclusively to **trace spans and structured logs**, keeping metric dimensions bounded and predictable.
+4. **Zero-PII Telemetry Hygiene**: Restrict `customDimensions` and W3C `baggage` to allow-listed synthetic IDs (`order.id`, `correlation.id`, `tenant.id`). Never propagate emails, IBANs, national IDs, or bearer tokens inside tracing headers or span attributes.
+5. **Service Bus Batching and Dead-Letter Queue (DLQ) Blind Spots**: Monitor `DeadLetterReason` and delivery-count retry spikes alongside Application Map error edges; for batch consumers, use **OpenTelemetry Span Links** so poison messages remain individually traceable back to the originating HTTP request.
+
+### Official Documentation and References (1)
+
+- **[W3C Trace Context Specification](https://www.w3.org/TR/trace-context/)** &amp; **[W3C Baggage Specification](https://www.w3.org/TR/baggage/)** — Canonical wire formats for `traceparent`, `tracestate`, and cross-service context propagation.
+- **[OpenTelemetry Context Propagation](https://opentelemetry.io/docs/concepts/context-propagation/)** &amp; **[Messaging Spans Semantic Conventions](https://opentelemetry.io/docs/specs/semconv/messaging/messaging-spans/)** — Vendor-neutral propagation APIs and asynchronous producer/consumer Span Link rules.
+- **[OpenTelemetry Collector Overview](https://opentelemetry.io/docs/collector/)** — Hybrid AKS/on-premises `OTLP` collection, redaction, and tail-sampling gateway architecture.
+- **[Azure Monitor Application Insights Overview](https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview)**, **[OpenTelemetry Configuration](https://learn.microsoft.com/en-us/azure/azure-monitor/app/opentelemetry-configuration)** &amp; **[Add and Modify OpenTelemetry Data](https://learn.microsoft.com/en-us/azure/azure-monitor/app/opentelemetry-add-modify)** — Native Azure Monitor OpenTelemetry Distro setup and custom span enrichment.
+- **[Application Map in Azure Monitor](https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-map)** &amp; **[End-to-End Transaction Diagnostics](https://learn.microsoft.com/en-us/azure/azure-monitor/app/failures-performance-transactions?tabs=transaction-search)** — Single-click topology bottleneck spotting and correlated waterfall triage.
+- **[Azure API Management Integration with Application Insights](https://learn.microsoft.com/en-us/azure/api-management/api-management-howto-app-insights)** — Enabling W3C correlation protocol on APIM loggers and sampling controls.
+- **[Use OpenTelemetry with Azure Functions](https://learn.microsoft.com/en-us/azure/azure-functions/opentelemetry-howto)** — Instrumenting Azure Functions with OpenTelemetry and propagating trace context.
+- **[End-to-End Tracing in Azure Service Bus](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-end-to-end-tracing)** — AMQP diagnostic context propagation across queues, topics, and asynchronous consumers.
+- **[Enable Enhanced Telemetry (App Insights v2) for Standard Logic Apps](https://learn.microsoft.com/en-us/azure/logic-apps/enable-enhanced-telemetry-standard-workflows)** &amp; **[Monitor Logic Apps Workflows and Diagnostic Data](https://learn.microsoft.com/en-us/azure/logic-apps/monitor-workflows-collect-diagnostic-data)** — Preserving correlated traces through workflow triggers and actions.
+
+*Cross-Linked Hubs: [OpenTelemetry Collector and Telemetry FinOps](monitoring.md#architectural-blueprint-opentelemetry-collector-architecture-and-telemetry-finops) · [Azure Cloud Architecture](azure.md) · [Message Queues and Event Brokers](message-queue.md) · [Serverless Architectures](serverless.md) · [API Design and Gateways](api.md).*
 
 ## Essential Picks
 

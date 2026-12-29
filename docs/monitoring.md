@@ -439,6 +439,14 @@ done
 
 ## Distributed Tracing. OpenTelemetry and Jaeger
 
+> **Architecture Blueprint (V2 Deep Dive):** Explore **[End-to-End Distributed Tracing Across Hybrid Azure Workloads (W3C Trace Context + OpenTelemetry)](/monitoring/#architectural-blueprint-end-to-end-distributed-tracing-across-hybrid-azure-workloads-w3c-trace-context-opentelemetry-apim-functions-service-bus-and-logic-apps)** covering **Client App → Azure API Management → Azure Functions → Azure Service Bus → Azure Logic Apps Standard** with Application Map, Span Links, custom dimensions, `< 5s` KQL triage, and official **[W3C Trace Context](https://www.w3.org/TR/trace-context/)**, **[OpenTelemetry](https://opentelemetry.io/docs/concepts/context-propagation/)**, and **[Azure Service Bus tracing](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-end-to-end-tracing)** documentation.
+
+<center markdown="1">
+
+[![End-to-End Distributed Tracing Across Hybrid Azure Workloads with W3C Trace Context and OpenTelemetry by Nubenetes](/images/nubenetes_azure_e2e_distributed_tracing_w3c_otel.svg)](/images/nubenetes_azure_e2e_distributed_tracing_w3c_otel.svg)
+
+</center>
+
 - [Microservice Observability with Distributed Tracing: **OpenTelemetry.io** 🌟](https://opentelemetry.io) (**OpenTracing.io + OpenCensus.io = OpenTelemetry.io**)
 - [**Jaeger** 🌟](https://www.jaegertracing.io)
     - [Jaeger Demo1](https://github.com/obitech/micro-obs)

@@ -1,0 +1,404 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">End-to-End Distributed Tracing Across Hybrid Azure Workloads</title>
+  <desc id="desc">Nubenetes architecture blueprint showing W3C Trace Context and OpenTelemetry correlation across Client App, Azure API Management, Azure Functions, Azure Service Bus Queue, Azure Logic Apps Standard, hybrid AKS OTel Collector, and Azure Monitor Application Insights for sub-2-minute root cause analysis.</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A"/>
+      <stop offset="55%" stop-color="#0C1425"/>
+      <stop offset="100%" stop-color="#080D18"/>
+    </linearGradient>
+    <linearGradient id="headerGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#111C33"/>
+      <stop offset="60%" stop-color="#0F2238"/>
+      <stop offset="100%" stop-color="#101B31"/>
+    </linearGradient>
+    <linearGradient id="syncZoneGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0E223A" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#0B1628" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="asyncZoneGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1B1936" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#0F1327" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="aiGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#111B30"/>
+      <stop offset="100%" stop-color="#0B1221"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#18253F" stroke-width="0.7" stroke-opacity="0.55"/>
+    </pattern>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#FBBF24"/>
+    </marker>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#A78BFA"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#2DD4BF"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#F87171"/>
+    </marker>
+    <style>
+      text { font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif; }
+      .mono { font-family: "JetBrains Mono", "Fira Code", "Cascadia Code", monospace; }
+    </style>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#bgGrad)"/>
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#grid)"/>
+
+  <!-- BAND 1: Header Banner (y=24..116) -->
+  <rect x="32" y="24" width="1536" height="92" rx="14" fill="url(#headerGrad)" stroke="#1F3558" stroke-width="1.4"/>
+  <rect x="52" y="39" width="448" height="22" rx="11" fill="#0B2D48" stroke="#38BDF8" stroke-width="1"/>
+  <text x="68" y="54" fill="#7DD3FC" font-size="11.5" font-weight="700" letter-spacing="0.9">NUBENETES ARCHITECTURE BLUEPRINT · TRACK 6 · OBSERVABILITY &amp; AIOPS</text>
+  <text x="52" y="83" fill="#F8FAFC" font-size="25.5" font-weight="800" letter-spacing="-0.3">End-to-End Distributed Tracing Across Hybrid Azure Workloads</text>
+  <text x="52" y="104" fill="#94A3B8" font-size="13.5" font-weight="500">W3C Trace Context + OpenTelemetry Correlation Across Synchronous HTTP &amp; Asynchronous Integration Boundaries</text>
+
+  <!-- Right Header Metric Pills -->
+  <rect x="1282" y="42" width="264" height="56" rx="10" fill="#0A192F" stroke="#2DD4BF" stroke-width="1.2"/>
+  <circle cx="1308" cy="70" r="8" fill="#134E4A" stroke="#2DD4BF" stroke-width="1.5"/>
+  <path d="M 1308 65.5 L 1308 70 L 1311.5 72" fill="none" stroke="#5EEAD4" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="1328" y="64" fill="#99F6E4" font-size="11" font-weight="700" letter-spacing="0.7">TARGET MTTR</text>
+  <text x="1328" y="85" fill="#F0FDFA" font-size="19" font-weight="800">&lt; 2 MIN RCA</text>
+
+  <!-- BAND 2: W3C Trace Context & Business Context Wire Strip (y=130..208) -->
+  <rect x="32" y="130" width="1536" height="78" rx="12" fill="#0D1629" stroke="#25385A" stroke-width="1.2"/>
+  <text x="52" y="153" fill="#38BDF8" font-size="11" font-weight="700" letter-spacing="0.9">W3C TRACEPARENT HEADER ANATOMY</text>
+  <text x="318" y="153" fill="#64748B" font-size="11" font-weight="600">Standardized across HTTP headers &amp; Service Bus AMQP properties</text>
+
+  <!-- Version segment -->
+  <rect x="52" y="163" width="68" height="32" rx="6" fill="#102A43" stroke="#38BDF8" stroke-width="1"/>
+  <text x="86" y="180" text-anchor="middle" fill="#7DD3FC" font-size="13.5" font-weight="700" class="mono">00</text>
+  <text x="86" y="191" text-anchor="middle" fill="#64748B" font-size="8.5" font-weight="600">VERSION</text>
+
+  <text x="128" y="184" text-anchor="middle" fill="#475569" font-size="16" font-weight="700" class="mono">-</text>
+
+  <!-- Trace ID segment -->
+  <rect x="136" y="163" width="356" height="32" rx="6" fill="#0D2F2C" stroke="#2DD4BF" stroke-width="1.1"/>
+  <text x="314" y="180" text-anchor="middle" fill="#5EEAD4" font-size="13.2" font-weight="700" class="mono">4bf92f3577b34da6a3ce929d0e0e4736</text>
+  <text x="314" y="191" text-anchor="middle" fill="#64748B" font-size="8.5" font-weight="600">TRACE-ID (16 BYTES · GLOBAL TRANSACTION ID / OPERATION_ID)</text>
+
+  <text x="500" y="184" text-anchor="middle" fill="#475569" font-size="16" font-weight="700" class="mono">-</text>
+
+  <!-- Parent ID segment -->
+  <rect x="508" y="163" width="212" height="32" rx="6" fill="#231D42" stroke="#A78BFA" stroke-width="1"/>
+  <text x="614" y="180" text-anchor="middle" fill="#C4B5FD" font-size="13.2" font-weight="700" class="mono">00f067aa0ba902b7</text>
+  <text x="614" y="191" text-anchor="middle" fill="#64748B" font-size="8.5" font-weight="600">PARENT-ID (8 BYTES · HOP SPAN ID)</text>
+
+  <text x="728" y="184" text-anchor="middle" fill="#475569" font-size="16" font-weight="700" class="mono">-</text>
+
+  <!-- Trace flags segment -->
+  <rect x="736" y="163" width="84" height="32" rx="6" fill="#322610" stroke="#FBBF24" stroke-width="1"/>
+  <text x="778" y="180" text-anchor="middle" fill="#FDE68A" font-size="13.5" font-weight="700" class="mono">01</text>
+  <text x="778" y="191" text-anchor="middle" fill="#94A3B8" font-size="8.5" font-weight="600">SAMPLED</text>
+
+  <!-- Vertical Divider -->
+  <line x1="846" y1="145" x2="846" y2="195" stroke="#25385A" stroke-width="1.2"/>
+
+  <!-- Right Pill: Custom Span Dimensions & Baggage -->
+  <text x="870" y="153" fill="#FBBF24" font-size="11" font-weight="700" letter-spacing="0.9">CUSTOM SPAN DIMENSIONS &amp; W3C BAGGAGE (SPANS / LOGS ONLY)</text>
+  <rect x="870" y="163" width="234" height="32" rx="6" fill="#172033" stroke="#334155" stroke-width="1"/>
+  <text x="987" y="183" text-anchor="middle" fill="#E2E8F0" font-size="11.5" font-weight="600" class="mono">order.id=ORD-2026-88412</text>
+  <rect x="1114" y="163" width="166" height="32" rx="6" fill="#172033" stroke="#334155" stroke-width="1"/>
+  <text x="1197" y="183" text-anchor="middle" fill="#E2E8F0" font-size="11.5" font-weight="600" class="mono">correlation.id</text>
+  <rect x="1290" y="163" width="126" height="32" rx="6" fill="#172033" stroke="#334155" stroke-width="1"/>
+  <text x="1353" y="183" text-anchor="middle" fill="#E2E8F0" font-size="11.5" font-weight="600" class="mono">tenant.id</text>
+  <rect x="1426" y="163" width="120" height="32" rx="6" fill="#3B1520" stroke="#F87171" stroke-width="1"/>
+  <text x="1486" y="183" text-anchor="middle" fill="#FCA5A5" font-size="11" font-weight="700">NO PII / METRICS</text>
+
+  <!-- BAND 3: Primary 5-Hop Topology (y=224..568) -->
+  <!-- Zone 1: Synchronous HTTP Boundary (Hops 1-3) -->
+  <rect x="32" y="224" width="908" height="278" rx="14" fill="url(#syncZoneGrad)" stroke="#1E4B78" stroke-width="1.3" stroke-dasharray="7 5"/>
+  <rect x="52" y="236" width="388" height="22" rx="11" fill="#0B2D48" stroke="#38BDF8" stroke-width="1"/>
+  <text x="68" y="251" fill="#7DD3FC" font-size="11" font-weight="700" letter-spacing="0.8">SYNCHRONOUS HTTP BOUNDARY · W3C traceparent HEADER</text>
+  <text x="920" y="251" text-anchor="end" fill="#64748B" font-size="10.5" font-weight="600">Parent-child span inheritance</text>
+
+  <!-- Zone 2: Asynchronous Messaging Boundary (Hops 4-5) -->
+  <rect x="964" y="224" width="604" height="278" rx="14" fill="url(#asyncZoneGrad)" stroke="#4C3D8C" stroke-width="1.3" stroke-dasharray="7 5"/>
+  <rect x="984" y="236" width="446" height="22" rx="11" fill="#231D42" stroke="#A78BFA" stroke-width="1"/>
+  <text x="1000" y="251" fill="#C4B5FD" font-size="11" font-weight="700" letter-spacing="0.8">ASYNC MESSAGING BOUNDARY · AMQP Diagnostic-Id + SPAN LINKS</text>
+
+  <!-- HOP 1: Client App (x=54..274, y=274..480) -->
+  <rect x="54" y="274" width="220" height="206" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5"/>
+  <circle cx="80" cy="298" r="14" fill="#0EA5E9"/>
+  <text x="80" y="303" text-anchor="middle" fill="#04101D" font-size="13" font-weight="800">1</text>
+  <text x="104" y="303" fill="#7DD3FC" font-size="11" font-weight="700" letter-spacing="0.7">INGRESS ORIGIN</text>
+  <!-- Browser/Mobile Vector Icon -->
+  <rect x="132" y="319" width="52" height="36" rx="5" fill="#132238" stroke="#38BDF8" stroke-width="1.6"/>
+  <line x1="132" y1="329" x2="184" y2="329" stroke="#38BDF8" stroke-width="1.2"/>
+  <circle cx="139" cy="324" r="1.5" fill="#38BDF8"/>
+  <circle cx="145" cy="324" r="1.5" fill="#38BDF8"/>
+  <rect x="174" y="330" width="20" height="30" rx="3" fill="#0F172A" stroke="#7DD3FC" stroke-width="1.6"/>
+  <line x1="181" y1="355" x2="187" y2="355" stroke="#7DD3FC" stroke-width="1.4" stroke-linecap="round"/>
+
+  <text x="164" y="384" text-anchor="middle" fill="#F8FAFC" font-size="16" font-weight="700">Client App</text>
+  <text x="164" y="403" text-anchor="middle" fill="#94A3B8" font-size="11.5">Web / Mobile / Partner API</text>
+  <rect x="70" y="418" width="188" height="48" rx="7" fill="#111D34" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="164" y="436" text-anchor="middle" fill="#CBD5E1" font-size="10.5">Browser / Mobile OTel SDK</text>
+  <text x="164" y="453" text-anchor="middle" fill="#7DD3FC" font-size="10" class="mono">init trace-id + tracestate</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="276" y1="364" x2="366" y2="364" stroke="#38BDF8" stroke-width="2.2" marker-end="url(#arrowCyan)"/>
+  <text x="321" y="332" text-anchor="middle" fill="#E0F2FE" font-size="10.5" font-weight="700">1. HTTP Request</text>
+  <text x="321" y="347" text-anchor="middle" fill="#7DD3FC" font-size="9.5" class="mono">traceparent</text>
+  <text x="321" y="382" text-anchor="middle" fill="#94A3B8" font-size="9.5">+ tracestate</text>
+
+  <!-- HOP 2: Azure API Management (x=372..592, y=274..480) -->
+  <rect x="372" y="274" width="220" height="206" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5"/>
+  <circle cx="398" cy="298" r="14" fill="#0EA5E9"/>
+  <text x="398" y="303" text-anchor="middle" fill="#04101D" font-size="13" font-weight="800">2</text>
+  <text x="422" y="303" fill="#7DD3FC" font-size="11" font-weight="700" letter-spacing="0.7">API GATEWAY</text>
+  <!-- APIM Cloud Gateway Vector Icon -->
+  <path d="M 462 352 C 448 352 444 334 456 329 C 458 317 476 313 485 322 C 495 316 508 325 506 335 C 516 337 516 352 502 352 Z" fill="#132A45" stroke="#38BDF8" stroke-width="1.7"/>
+  <circle cx="482" cy="339" r="5" fill="#0EA5E9"/>
+  <circle cx="468" cy="343" r="3" fill="#7DD3FC"/>
+  <circle cx="496" cy="343" r="3" fill="#7DD3FC"/>
+
+  <text x="482" y="384" text-anchor="middle" fill="#F8FAFC" font-size="15.5" font-weight="700">Azure API Management</text>
+  <text x="482" y="403" text-anchor="middle" fill="#94A3B8" font-size="11.5">(APIM) · Policy &amp; Routing</text>
+  <rect x="388" y="418" width="188" height="48" rx="7" fill="#111D34" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="482" y="436" text-anchor="middle" fill="#CBD5E1" font-size="10.2" class="mono">correlationProtocol: W3C</text>
+  <text x="482" y="453" text-anchor="middle" fill="#7DD3FC" font-size="10" class="mono">alwaysLog: allErrors</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="594" y1="364" x2="684" y2="364" stroke="#38BDF8" stroke-width="2.2" marker-end="url(#arrowCyan)"/>
+  <text x="639" y="332" text-anchor="middle" fill="#E0F2FE" font-size="10.5" font-weight="700">2. Ingress &amp;</text>
+  <text x="639" y="347" text-anchor="middle" fill="#7DD3FC" font-size="9.5">Propagate W3C</text>
+  <text x="639" y="382" text-anchor="middle" fill="#94A3B8" font-size="9.5">Correlation ID</text>
+
+  <!-- HOP 3: Azure Functions (x=690..918, y=274..480) -->
+  <rect x="690" y="274" width="228" height="206" rx="12" fill="#0F172A" stroke="#FBBF24" stroke-width="1.5"/>
+  <circle cx="716" cy="298" r="14" fill="#F59E0B"/>
+  <text x="716" y="303" text-anchor="middle" fill="#1B1202" font-size="13" font-weight="800">3</text>
+  <text x="740" y="303" fill="#FDE68A" font-size="11" font-weight="700" letter-spacing="0.7">COMPUTE &amp; ENRICH</text>
+  <!-- Functions Lightning Vector Icon -->
+  <path d="M 786 322 L 771 339 L 786 356" fill="none" stroke="#38BDF8" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 822 322 L 837 339 L 822 356" fill="none" stroke="#38BDF8" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="807,315 793,341 804,341 799,361 816,334 805,334" fill="#FBBF24"/>
+
+  <text x="804" y="384" text-anchor="middle" fill="#F8FAFC" font-size="16" font-weight="700">Azure Functions</text>
+  <text x="804" y="403" text-anchor="middle" fill="#94A3B8" font-size="11">.NET 8/9+ Isolated · Py · Node</text>
+  <rect x="706" y="418" width="196" height="48" rx="7" fill="#1A1F33" stroke="#5B4616" stroke-width="1"/>
+  <text x="804" y="436" text-anchor="middle" fill="#FDE68A" font-size="10.2" class="mono">Azure Monitor OTel Distro</text>
+  <text x="804" y="453" text-anchor="middle" fill="#CBD5E1" font-size="9.6" class="mono">SetTag("order.id", id)</text>
+
+  <!-- Arrow 3 -> 4 (Crossing Sync -> Async boundary!) -->
+  <line x1="920" y1="364" x2="982" y2="364" stroke="#FBBF24" stroke-width="2.3" marker-end="url(#arrowAmber)"/>
+  <text x="951" y="317" text-anchor="middle" fill="#FDE68A" font-size="9.5" font-weight="700">3. Enqueue</text>
+  <text x="951" y="331" text-anchor="middle" fill="#FCD34D" font-size="8.8">Context</text>
+  <text x="951" y="344" text-anchor="middle" fill="#CBD5E1" font-size="8.5" class="mono">AMQP</text>
+  <text x="951" y="382" text-anchor="middle" fill="#94A3B8" font-size="8.7">Diagnostic</text>
+  <text x="951" y="394" text-anchor="middle" fill="#94A3B8" font-size="8.7">Properties</text>
+
+  <!-- HOP 4: Azure Service Bus Queue / Topic (x=988..1224, y=274..480) -->
+  <rect x="988" y="274" width="236" height="206" rx="12" fill="#0F172A" stroke="#A78BFA" stroke-width="1.5"/>
+  <circle cx="1014" cy="298" r="14" fill="#8B5CF6"/>
+  <text x="1014" y="303" text-anchor="middle" fill="#F5F3FF" font-size="13" font-weight="800">4</text>
+  <text x="1038" y="303" fill="#C4B5FD" font-size="11" font-weight="700" letter-spacing="0.7">ASYNC BROKER</text>
+  <!-- Service Bus Queue Vector Icon -->
+  <rect x="1072" y="320" width="68" height="36" rx="4" fill="#1C1938" stroke="#A78BFA" stroke-width="1.7"/>
+  <line x1="1084" y1="331" x2="1128" y2="331" stroke="#C4B5FD" stroke-width="3.2" stroke-linecap="round"/>
+  <line x1="1084" y1="340" x2="1128" y2="340" stroke="#8B5CF6" stroke-width="3.2" stroke-linecap="round"/>
+  <line x1="1084" y1="349" x2="1114" y2="349" stroke="#6D28D9" stroke-width="3.2" stroke-linecap="round"/>
+
+  <text x="1106" y="384" text-anchor="middle" fill="#F8FAFC" font-size="15.5" font-weight="700">Azure Service Bus</text>
+  <text x="1106" y="403" text-anchor="middle" fill="#94A3B8" font-size="11.5">Queue / Topic + DLQ Alerts</text>
+  <rect x="1004" y="418" width="204" height="48" rx="7" fill="#1A1633" stroke="#4C3D8C" stroke-width="1"/>
+  <text x="1106" y="436" text-anchor="middle" fill="#DDD6FE" font-size="10" class="mono">Diagnostic-Id / traceparent</text>
+  <text x="1106" y="453" text-anchor="middle" fill="#C4B5FD" font-size="9.6">Batch consumers: Span Links</text>
+
+  <!-- Arrow 4 -> 5 -->
+  <line x1="1226" y1="364" x2="1310" y2="364" stroke="#A78BFA" stroke-width="2.2" marker-end="url(#arrowPurple)"/>
+  <text x="1268" y="330" text-anchor="middle" fill="#EDE9FE" font-size="10" font-weight="700">4. Trigger w/</text>
+  <text x="1268" y="344" text-anchor="middle" fill="#C4B5FD" font-size="9.5">Diagnostic</text>
+  <text x="1268" y="357" text-anchor="middle" fill="#C4B5FD" font-size="9.5">Context</text>
+  <text x="1268" y="382" text-anchor="middle" fill="#94A3B8" font-size="9.2">Retry / DLQ</text>
+
+  <!-- HOP 5: Azure Logic Apps Standard (x=1316..1546, y=274..480) -->
+  <rect x="1316" y="274" width="230" height="206" rx="12" fill="#0F172A" stroke="#2DD4BF" stroke-width="1.5"/>
+  <circle cx="1342" cy="298" r="14" fill="#14B8A6"/>
+  <text x="1342" y="303" text-anchor="middle" fill="#042F2E" font-size="13" font-weight="800">5</text>
+  <text x="1366" y="303" fill="#99F6E4" font-size="11" font-weight="700" letter-spacing="0.7">WORKFLOW ORCH.</text>
+  <!-- Logic Apps Workflow Vector Icon -->
+  <path d="M 1408 320 C 1400 320 1400 356 1408 356" fill="none" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M 1454 320 C 1462 320 1462 356 1454 356" fill="none" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round"/>
+  <rect x="1424" y="320" width="14" height="10" rx="2" fill="#2DD4BF"/>
+  <path d="M 1431 330 L 1431 337 L 1419 337 L 1419 343 M 1431 337 L 1443 337 L 1443 343" fill="none" stroke="#94A3B8" stroke-width="1.6"/>
+  <rect x="1412" y="343" width="14" height="10" rx="2" fill="#4ADE80"/>
+  <rect x="1436" y="343" width="14" height="10" rx="2" fill="#F87171"/>
+
+  <text x="1431" y="384" text-anchor="middle" fill="#F8FAFC" font-size="15.2" font-weight="700">Logic Apps Standard</text>
+  <text x="1431" y="403" text-anchor="middle" fill="#94A3B8" font-size="11.3">Async Processing &amp; Actions</text>
+  <rect x="1332" y="418" width="198" height="48" rx="7" fill="#0D2625" stroke="#1E5D58" stroke-width="1"/>
+  <text x="1431" y="436" text-anchor="middle" fill="#5EEAD4" font-size="10.1" class="mono">App Insights v2 (OTel)</text>
+  <text x="1431" y="453" text-anchor="middle" fill="#CBD5E1" font-size="9.6">Correlates trigger + actions</text>
+
+  <!-- Compact Hybrid / AKS Extension Strip (y=512..556) -->
+  <rect x="290" y="512" width="668" height="42" rx="10" fill="#0E1F2F" stroke="#0EA5E9" stroke-width="1.1"/>
+  <rect x="304" y="523" width="108" height="20" rx="6" fill="#0C4A6E"/>
+  <text x="358" y="537" text-anchor="middle" fill="#BAE6FD" font-size="9.8" font-weight="700" letter-spacing="0.6">HYBRID / AKS</text>
+  <text x="424" y="537" fill="#E2E8F0" font-size="11.4" font-weight="600">AKS / On-Prem Microservices → OTel Collector (OTLP) → Tail Sampling + Same</text>
+  <text x="890" y="537" fill="#5EEAD4" font-size="11" font-weight="700" class="mono">trace-id</text>
+  <line x1="804" y1="482" x2="804" y2="510" stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+  <!-- Dashed Downward OTel Span Arrows from Hops 1..5 -> Azure Monitor Panel (y=480..586) -->
+  <!-- Hop 1 -> Panel -->
+  <path d="M 164 480 L 164 568 L 410 568 L 410 584" fill="none" stroke="#2DD4BF" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrowTeal)"/>
+  <!-- Hop 2 -> Panel -->
+  <path d="M 482 480 L 482 508 M 482 556 L 482 584" fill="none" stroke="#2DD4BF" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrowTeal)"/>
+  <!-- Hop 3 -> Panel (via Hybrid strip) -->
+  <path d="M 804 554 L 804 584" fill="none" stroke="#2DD4BF" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrowTeal)"/>
+  <!-- Hop 4 -> Panel -->
+  <path d="M 1106 480 L 1106 584" fill="none" stroke="#2DD4BF" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrowTeal)"/>
+  <!-- Hop 5 -> Panel -->
+  <path d="M 1431 480 L 1431 568 L 1220 568 L 1220 584" fill="none" stroke="#2DD4BF" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrowTeal)"/>
+
+  <!-- Span Emission Label Pill -->
+  <rect x="978" y="541" width="256" height="22" rx="11" fill="#0D2A29" stroke="#2DD4BF" stroke-width="1"/>
+  <text x="1106" y="556" text-anchor="middle" fill="#99F6E4" font-size="10.2" font-weight="700">Emit OpenTelemetry Spans (OTLP / Distro)</text>
+
+  <!-- BAND 4: Azure Monitor / Application Insights Panel (y=588..892) -->
+  <rect x="32" y="588" width="1536" height="304" rx="14" fill="url(#aiGrad)" stroke="#2DD4BF" stroke-width="1.5"/>
+  <!-- Panel Header -->
+  <circle cx="68" cy="620" r="16" fill="#2E1A47" stroke="#A78BFA" stroke-width="1.4"/>
+  <!-- Lightbulb Vector Icon -->
+  <path d="M 68 610 C 62 610 59 614.5 59 619 C 59 622 61 624 63 626 L 63 629 L 73 629 L 73 626 C 75 624 77 622 77 619 C 77 614.5 74 610 68 610 Z" fill="#C4B5FD"/>
+  <rect x="64" y="630" width="8" height="3" rx="1" fill="#94A3B8"/>
+
+  <text x="96" y="618" fill="#F8FAFC" font-size="19" font-weight="800">Azure Monitor / Application Insights</text>
+  <text x="96" y="637" fill="#94A3B8" font-size="12">Workspace-based Log Analytics · Unified Transaction Diagnostics &amp; Application Map · All 5 Hops Share One</text>
+  <text x="720" y="637" fill="#5EEAD4" font-size="11.5" font-weight="700" class="mono">operation_Id</text>
+  <rect x="1290" y="603" width="256" height="28" rx="8" fill="#0D2F2C" stroke="#2DD4BF" stroke-width="1"/>
+  <text x="1418" y="621" text-anchor="middle" fill="#99F6E4" font-size="10.8" font-weight="700" class="mono">traceparent = 00-4bf92f35...01</text>
+
+  <line x1="52" y1="650" x2="1548" y2="650" stroke="#1E3554" stroke-width="1"/>
+
+  <!-- Left Sub-Panel: Application Map (x=54..730, y=664..874) -->
+  <rect x="54" y="664" width="676" height="210" rx="11" fill="#0A111F" stroke="#25385A" stroke-width="1.1"/>
+  <text x="72" y="688" fill="#7DD3FC" font-size="12.5" font-weight="700" letter-spacing="0.5">APPLICATION MAP — LIVE TOPOLOGY &amp; BOTTLENECK VIEW</text>
+  <rect x="572" y="672" width="142" height="22" rx="6" fill="#3B1520" stroke="#F87171" stroke-width="1"/>
+  <text x="643" y="687" text-anchor="middle" fill="#FCA5A5" font-size="10" font-weight="700">RETRY SPIKE · STEP 5</text>
+
+  <!-- Mini Node Graph inside Application Map -->
+  <!-- Node 1 -->
+  <circle cx="108" cy="756" r="24" fill="#0F2942" stroke="#38BDF8" stroke-width="2"/>
+  <text x="108" y="754" text-anchor="middle" fill="#F8FAFC" font-size="10.5" font-weight="700">Client</text>
+  <text x="108" y="767" text-anchor="middle" fill="#7DD3FC" font-size="9">HTTP</text>
+  <line x1="132" y1="756" x2="206" y2="756" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrowCyan)"/>
+  <text x="169" y="746" text-anchor="middle" fill="#94A3B8" font-size="9.5" class="mono">18 ms</text>
+
+  <!-- Node 2 -->
+  <circle cx="234" cy="756" r="24" fill="#0F2942" stroke="#38BDF8" stroke-width="2"/>
+  <text x="234" y="754" text-anchor="middle" fill="#F8FAFC" font-size="10.5" font-weight="700">APIM</text>
+  <text x="234" y="767" text-anchor="middle" fill="#7DD3FC" font-size="9">200 OK</text>
+  <line x1="258" y1="756" x2="332" y2="756" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrowCyan)"/>
+  <text x="295" y="746" text-anchor="middle" fill="#94A3B8" font-size="9.5" class="mono">42 ms</text>
+
+  <!-- Node 3 -->
+  <circle cx="360" cy="756" r="24" fill="#2A210D" stroke="#FBBF24" stroke-width="2"/>
+  <text x="360" y="754" text-anchor="middle" fill="#F8FAFC" font-size="10.2" font-weight="700">Func</text>
+  <text x="360" y="767" text-anchor="middle" fill="#FDE68A" font-size="9">202</text>
+  <line x1="384" y1="756" x2="458" y2="756" stroke="#FBBF24" stroke-width="2" marker-end="url(#arrowAmber)"/>
+  <text x="421" y="746" text-anchor="middle" fill="#FDE68A" font-size="9.5" class="mono">610 ms</text>
+
+  <!-- Node 4 -->
+  <circle cx="486" cy="756" r="24" fill="#211A3D" stroke="#A78BFA" stroke-width="2"/>
+  <text x="486" y="754" text-anchor="middle" fill="#F8FAFC" font-size="10" font-weight="700">SvcBus</text>
+  <text x="486" y="767" text-anchor="middle" fill="#C4B5FD" font-size="8.6">Queue</text>
+  <line x1="510" y1="756" x2="594" y2="756" stroke="#F87171" stroke-width="2.2" marker-end="url(#arrowRed)"/>
+  <text x="552" y="746" text-anchor="middle" fill="#FCA5A5" font-size="9.5" font-weight="700" class="mono">Retry x3</text>
+
+  <!-- Node 5 (Failure highlight) -->
+  <circle cx="626" cy="756" r="28" fill="#3B1520" stroke="#F87171" stroke-width="2.6"/>
+  <text x="626" y="752" text-anchor="middle" fill="#FEE2E2" font-size="10.2" font-weight="800">LogicApp</text>
+  <text x="626" y="767" text-anchor="middle" fill="#FCA5A5" font-size="9.2" font-weight="700">FAIL 502</text>
+
+  <!-- DLQ mini badge below SvcBus -->
+  <line x1="486" y1="780" x2="486" y2="810" stroke="#F87171" stroke-width="1.3" stroke-dasharray="3 3"/>
+  <rect x="424" y="810" width="124" height="24" rx="5" fill="#2A121B" stroke="#F87171" stroke-width="1"/>
+  <text x="486" y="826" text-anchor="middle" fill="#FCA5A5" font-size="9.8" font-weight="700">DLQ Alert: 12 msgs</text>
+
+  <!-- Mini summary line -->
+  <text x="72" y="858" fill="#94A3B8" font-size="11">Single-click drill-down surfaces latency bottlenecks, dependency 5xx failures &amp; queue wait times without stitching 4 log blades.</text>
+
+  <!-- Right Sub-Panel: End-to-End Transaction Diagnostics Waterfall (x=752..1546, y=664..874) -->
+  <rect x="752" y="664" width="794" height="210" rx="11" fill="#0A111F" stroke="#25385A" stroke-width="1.1"/>
+  <text x="772" y="688" fill="#5EEAD4" font-size="12.5" font-weight="700" letter-spacing="0.5">END-TO-END TRANSACTION DIAGNOSTICS WATERFALL</text>
+  <text x="1528" y="688" text-anchor="end" fill="#94A3B8" font-size="10.5" class="mono">order.id = "ORD-2026-88412"</text>
+
+  <!-- Waterfall header time ruler -->
+  <line x1="974" y1="704" x2="1526" y2="704" stroke="#1F304D" stroke-width="1"/>
+  <text x="974" y="700" fill="#64748B" font-size="9" class="mono">0 ms</text>
+  <text x="1158" y="700" fill="#64748B" font-size="9" class="mono">250 ms</text>
+  <text x="1342" y="700" fill="#64748B" font-size="9" class="mono">650 ms</text>
+  <text x="1526" y="700" text-anchor="end" fill="#64748B" font-size="9" class="mono">1,120 ms</text>
+
+  <!-- Span 1: Client -> APIM -->
+  <text x="772" y="724" fill="#E2E8F0" font-size="10.6" font-weight="600">1. POST /orders (Client)</text>
+  <rect x="974" y="713" width="54" height="14" rx="3" fill="#38BDF8"/>
+  <text x="1036" y="724" fill="#7DD3FC" font-size="9.5" class="mono">18 ms · 202</text>
+
+  <!-- Span 2: APIM -->
+  <text x="772" y="747" fill="#E2E8F0" font-size="10.6" font-weight="600">2. APIM Gateway Inbound</text>
+  <rect x="984" y="736" width="66" height="14" rx="3" fill="#0EA5E9"/>
+  <text x="1058" y="747" fill="#7DD3FC" font-size="9.5" class="mono">24 ms · W3C pass</text>
+
+  <!-- Span 3: Azure Functions -->
+  <text x="772" y="770" fill="#E2E8F0" font-size="10.6" font-weight="600">3. Function: OrderIngest</text>
+  <rect x="1014" y="759" width="112" height="14" rx="3" fill="#FBBF24"/>
+  <text x="1134" y="770" fill="#FDE68A" font-size="9.5" class="mono">42 ms · customDims stamped</text>
+
+  <!-- Span 4: Service Bus Queue Wait (Async Link) -->
+  <text x="772" y="793" fill="#E2E8F0" font-size="10.6" font-weight="600">4. Service Bus (Async Link)</text>
+  <rect x="1126" y="782" width="224" height="14" rx="3" fill="#8B5CF6" fill-opacity="0.7" stroke="#C4B5FD" stroke-width="1" stroke-dasharray="4 2"/>
+  <text x="1238" y="793" text-anchor="middle" fill="#EDE9FE" font-size="9.2" class="mono">queue wait 610 ms</text>
+
+  <!-- Span 5: Logic App Standard (FAIL) -->
+  <text x="772" y="816" fill="#FCA5A5" font-size="10.6" font-weight="700">5. Logic App: FulfillOrder</text>
+  <rect x="1350" y="805" width="174" height="14" rx="3" fill="#EF4444"/>
+  <text x="1437" y="816" text-anchor="middle" fill="#FEF2F2" font-size="9.2" font-weight="700" class="mono">FAIL 502 · 426 ms</text>
+
+  <!-- KQL Bar inside Waterfall -->
+  <rect x="772" y="832" width="754" height="30" rx="6" fill="#0F1C30" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="786" y="851" fill="#38BDF8" font-size="10.5" font-weight="700" class="mono">KQL:</text>
+  <text x="822" y="851" fill="#CBD5E1" font-size="10.3" class="mono">union requests, dependencies, exceptions | where customDimensions["order.id"] == "ORD-2026-88412"</text>
+
+  <!-- BAND 5: Bottom 3-Column Production Guardrails Strip (y=912..1094) -->
+  <!-- Card 1: Sync vs. Async & Span Links -->
+  <rect x="32" y="912" width="496" height="182" rx="12" fill="#0E1729" stroke="#2D3E63" stroke-width="1.2"/>
+  <rect x="32" y="912" width="496" height="5" rx="3" fill="#A78BFA"/>
+  <text x="54" y="944" fill="#C4B5FD" font-size="13.5" font-weight="800">1. Sync vs. Async &amp; OTel Span Links</text>
+  <text x="54" y="970" fill="#CBD5E1" font-size="12">• HTTP hops propagate direct parent-child</text>
+  <text x="66" y="989" fill="#94A3B8" font-size="11.5">W3C <tspan class="mono" fill="#7DD3FC">traceparent</tspan> &amp; <tspan class="mono" fill="#7DD3FC">tracestate</tspan> headers.</text>
+  <text x="54" y="1014" fill="#CBD5E1" font-size="12">• Service Bus carries <tspan class="mono" fill="#C4B5FD">Diagnostic-Id</tspan> /</text>
+  <text x="66" y="1033" fill="#94A3B8" font-size="11.5"><tspan class="mono" fill="#C4B5FD">traceparent</tspan> in AMQP application properties.</text>
+  <text x="54" y="1058" fill="#CBD5E1" font-size="12">• Batch consumers attach <tspan font-weight="700" fill="#F8FAFC">OTel Span Links</tspan></text>
+  <text x="66" y="1077" fill="#94A3B8" font-size="11.5">so multi-message batches never break trace trees.</text>
+
+  <!-- Card 2: Sampling Consistency & Logic Apps v2 -->
+  <rect x="552" y="912" width="496" height="182" rx="12" fill="#0E1729" stroke="#2D3E63" stroke-width="1.2"/>
+  <rect x="552" y="912" width="496" height="5" rx="3" fill="#FBBF24"/>
+  <text x="574" y="944" fill="#FDE68A" font-size="13.5" font-weight="800">2. Sampling Consistency &amp; Logic Apps v2</text>
+  <text x="574" y="970" fill="#CBD5E1" font-size="12">• Avoid independent per-service adaptive</text>
+  <text x="586" y="989" fill="#94A3B8" font-size="11.5">sampling — it drops middle hops (orphan traces).</text>
+  <text x="574" y="1014" fill="#CBD5E1" font-size="12">• Use <tspan font-weight="700" fill="#F8FAFC">W3C Parent-Based Sampling</tspan> or an OTel</text>
+  <text x="586" y="1033" fill="#94A3B8" font-size="11.5">Collector Tail-Sampling Gateway (100% errors).</text>
+  <text x="574" y="1058" fill="#CBD5E1" font-size="12">• Enable <tspan font-weight="700" fill="#5EEAD4">App Insights v2 (OTel)</tspan> on Logic Apps</text>
+  <text x="586" y="1077" fill="#94A3B8" font-size="11.5">Standard to keep hop 5 on the same <tspan class="mono" fill="#5EEAD4">operation_Id</tspan>.</text>
+
+  <!-- Card 3: Custom Dimensions vs. Metrics & PII -->
+  <rect x="1072" y="912" width="496" height="182" rx="12" fill="#0E1729" stroke="#2D3E63" stroke-width="1.2"/>
+  <rect x="1072" y="912" width="496" height="5" rx="3" fill="#2DD4BF"/>
+  <text x="1094" y="944" fill="#99F6E4" font-size="13.5" font-weight="800">3. Custom Dimensions, Cardinality &amp; PII</text>
+  <text x="1094" y="970" fill="#CBD5E1" font-size="12">• Stamp <tspan class="mono" fill="#7DD3FC">order.id</tspan>, <tspan class="mono" fill="#7DD3FC">correlation.id</tspan> &amp; <tspan class="mono" fill="#7DD3FC">tenant.id</tspan></text>
+  <text x="1106" y="989" fill="#94A3B8" font-size="11.5">on <tspan font-weight="700" fill="#F8FAFC">trace spans &amp; structured logs</tspan> only.</text>
+  <text x="1094" y="1014" fill="#CBD5E1" font-size="12">• <tspan font-weight="700" fill="#FCA5A5">Never</tspan> attach unbounded IDs to Prometheus /</text>
+  <text x="1106" y="1033" fill="#94A3B8" font-size="11.5">Azure Monitor metrics (cardinality cost spike).</text>
+  <text x="1094" y="1058" fill="#CBD5E1" font-size="12">• Allow-list synthetic IDs only — never copy</text>
+  <text x="1106" y="1077" fill="#94A3B8" font-size="11.5">email, IBAN, national ID, or bearer tokens to spans.</text>
+</svg>

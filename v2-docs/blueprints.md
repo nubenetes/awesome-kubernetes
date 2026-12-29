@@ -4,15 +4,15 @@ okf_version: "0.3"
 name: "Nubenetes Visual Architecture Blueprints Gallery"
 trust: verified
 freshness: active
-description: "Interactive visual catalog of all 116 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints across 51 Category Hubs."
+description: "Interactive visual catalog of all 117 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints across 51 Category Hubs."
 search:
   boost: 3
 ---
 
 # Visual Architecture Blueprints Gallery
 
-!!! info "116 Original Dark-Slate Vector Architecture Blueprints Across 8 Balanced Domain Tracks and 51 Category Hubs"
-    Browse and filter all **116 Nubenetes vector SVG blueprints** by **Cloud**, **Engineering Role**, **Category Hub**, or **Track** — switch between the visual **Grid** and **Compact** index, or click any diagram to zoom, pan, and step through filtered blueprints with `← / →`. Every card links straight to its full **Category Deep Dive** and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
+!!! info "117 Original Dark-Slate Vector Architecture Blueprints Across 8 Balanced Domain Tracks and 51 Category Hubs"
+    Browse and filter all **117 Nubenetes vector SVG blueprints** by **Cloud**, **Engineering Role**, **Category Hub**, or **Track** — switch between the visual **Grid** and **Compact** index, or click any diagram to zoom, pan, and step through filtered blueprints with `← / →`. Every card links straight to its full **Category Deep Dive** and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
 
 <div class="nb-bp-gallery" markdown="0">
 <div class="nb-bp-gallery-controls">
@@ -32,7 +32,7 @@ search:
 <option value="3">3. Kubernetes Virtualization, Multi-Cluster, Storage and Resilience (16)</option>
 <option value="4">4. AI Engineering, Agentic Architectures and RAG (20)</option>
 <option value="5">5. Infrastructure as Code, GitOps and Platform Engineering (19)</option>
-<option value="6">6. Observability and AIOps (11)</option>
+<option value="6">6. Observability and AIOps (12)</option>
 <option value="7">7. APIs, Messaging, Streaming and Enterprise Integration (15)</option>
 <option value="8">8. AI-Era Delivery, Methodologies and Engineering Roles (11)</option>
 </select>
@@ -43,7 +43,7 @@ search:
 <option value="all" selected>All 51 Category Hubs</option>
 <option value="ai-agents-mcp">AI Agents &amp; MCP (9)</option>
 <option value="azure">Azure (8)</option>
-<option value="monitoring">Monitoring (6)</option>
+<option value="monitoring">Monitoring (7)</option>
 <option value="message-queue">Message Queue (5)</option>
 <option value="ai-engineering">AI Engineering Roadmap (3)</option>
 <option value="ai-rag-okf">AI RAG &amp; OKF (3)</option>
@@ -101,18 +101,18 @@ search:
 </div>
 <div class="nb-bp-pill-toolbar" role="toolbar" focusgroup="toolbar wrap" aria-label="Filter blueprints by Cloud, Role, or Format">
 <div class="nb-bp-facet-group" role="group" aria-label="All and Cloud Ecosystems">
-<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">116</span></button>
+<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">117</span></button>
 <span class="nb-bp-facet-label" aria-hidden="true">Cloud:</span>
-<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; CNCF" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; CNCF</span><span class="v2-pill-count">85</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Azure" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Azure</span><span class="v2-pill-count">51</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; CNCF" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; CNCF</span><span class="v2-pill-count">86</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Azure" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Azure</span><span class="v2-pill-count">52</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="AWS" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">AWS</span><span class="v2-pill-count">27</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="EU Sovereign &amp; On-Prem" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">EU Sovereign &amp; On-Prem</span><span class="v2-pill-count">26</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="EU Sovereign &amp; On-Prem" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">EU Sovereign &amp; On-Prem</span><span class="v2-pill-count">27</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="GCP" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">GCP</span><span class="v2-pill-count">17</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Multi-Cloud &amp; Agnostic" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Multi-Cloud &amp; Agnostic</span><span class="v2-pill-count">6</span></button>
 </div>
 <div class="nb-bp-facet-group" role="group" aria-label="Engineering Roles">
 <span class="nb-bp-facet-label" aria-hidden="true">Role:</span>
-<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; SRE" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; SRE</span><span class="v2-pill-count">87</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; SRE" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; SRE</span><span class="v2-pill-count">88</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Platform &amp; IaC" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Platform &amp; IaC</span><span class="v2-pill-count">74</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">66</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">52</span></button>
@@ -130,7 +130,7 @@ search:
 </div>
 </div>
 <div class="v2-filter-stats">
-<span class="v2-stats-summary" role="status" aria-live="polite">Showing <strong id="nb-bp-visible">116</strong> of <strong>116</strong> blueprints</span>
+<span class="v2-stats-summary" role="status" aria-live="polite">Showing <strong id="nb-bp-visible">117</strong> of <strong>117</strong> blueprints</span>
 <button type="button" id="nb-bp-reset" class="v2-reset-btn" hidden>Reset filters</button>
 </div>
 </div>
@@ -141,7 +141,7 @@ search:
 </div>
 <div id="nb-bp-toc" class="nb-bp-toc" hidden>
 <div class="nb-bp-toc__header">
-<span class="nb-bp-toc__heading">Tracks &amp; Hubs <span id="nb-bp-toc-total" class="nb-bp-toc__total">116</span></span>
+<span class="nb-bp-toc__heading">Tracks &amp; Hubs <span id="nb-bp-toc-total" class="nb-bp-toc__total">117</span></span>
 <div class="nb-bp-toc__tools">
 <button type="button" id="nb-bp-toc-reset" class="nb-bp-toc__tool-btn nb-bp-toc__tool-btn--reset" hidden>Reset</button>
 <button type="button" id="nb-bp-toc-expand" class="nb-bp-toc__tool-btn" aria-expanded="false">Expand all</button>
@@ -232,10 +232,10 @@ search:
 <div class="nb-bp-toc__group" data-toc-track-group="6">
 <div class="nb-bp-toc__track-row">
 <button type="button" class="nb-bp-toc__toggle" data-bp-toc-toggle="6" aria-expanded="false" aria-controls="nb-bp-toc-cats-6" aria-label="Toggle Track 6 category hubs">&#9656;</button>
-<a href="#track-6" class="nb-bp-toc__track-link" data-bp-toc-track="6"><span class="nb-bp-toc__num">6.</span><span class="nb-bp-toc__label">Observability and AIOps</span><span class="nb-bp-toc__count" data-toc-track-count="6">11</span></a>
+<a href="#track-6" class="nb-bp-toc__track-link" data-bp-toc-track="6"><span class="nb-bp-toc__num">6.</span><span class="nb-bp-toc__label">Observability and AIOps</span><span class="nb-bp-toc__count" data-toc-track-count="6">12</span></a>
 </div>
 <ul id="nb-bp-toc-cats-6" class="nb-bp-toc__cats" data-toc-cats="6" hidden>
-<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="monitoring" data-bp-toc-cat-track="6" aria-pressed="false" title="Filter Track 6 by Monitoring (6)"><span class="nb-bp-toc__cat-label">Monitoring</span><span class="nb-bp-toc__count" data-toc-cat-count="6:monitoring">6</span></button></li>
+<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="monitoring" data-bp-toc-cat-track="6" aria-pressed="false" title="Filter Track 6 by Monitoring (7)"><span class="nb-bp-toc__cat-label">Monitoring</span><span class="nb-bp-toc__count" data-toc-cat-count="6:monitoring">7</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="chaos-engineering" data-bp-toc-cat-track="6" aria-pressed="false" title="Filter Track 6 by Chaos Engineering (2)"><span class="nb-bp-toc__cat-label">Chaos Engineering</span><span class="nb-bp-toc__count" data-toc-cat-count="6:chaos-engineering">2</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="kubernetes-troubleshooting" data-bp-toc-cat-track="6" aria-pressed="false" title="Filter Track 6 by Kubernetes Troubleshooting (2)"><span class="nb-bp-toc__cat-label">Kubernetes Troubleshooting</span><span class="nb-bp-toc__count" data-toc-cat-count="6:kubernetes-troubleshooting">2</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="grafana" data-bp-toc-cat-track="6" aria-pressed="false" title="Filter Track 6 by Grafana (1)"><span class="nb-bp-toc__cat-label">Grafana</span><span class="nb-bp-toc__count" data-toc-cat-count="6:grafana">1</span></button></li>
@@ -278,7 +278,7 @@ search:
 <ul class="nb-bp-toc__cats nb-bp-toc__cats--global">
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="ai-agents-mcp" aria-pressed="false" title="Filter all tracks by AI Agents &amp; MCP (9)"><span class="nb-bp-toc__cat-label">AI Agents &amp; MCP</span><span class="nb-bp-toc__count" data-toc-global-cat-count="ai-agents-mcp">9</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="azure" aria-pressed="false" title="Filter all tracks by Azure (8)"><span class="nb-bp-toc__cat-label">Azure</span><span class="nb-bp-toc__count" data-toc-global-cat-count="azure">8</span></button></li>
-<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="monitoring" aria-pressed="false" title="Filter all tracks by Monitoring (6)"><span class="nb-bp-toc__cat-label">Monitoring</span><span class="nb-bp-toc__count" data-toc-global-cat-count="monitoring">6</span></button></li>
+<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="monitoring" aria-pressed="false" title="Filter all tracks by Monitoring (7)"><span class="nb-bp-toc__cat-label">Monitoring</span><span class="nb-bp-toc__count" data-toc-global-cat-count="monitoring">7</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="message-queue" aria-pressed="false" title="Filter all tracks by Message Queue (5)"><span class="nb-bp-toc__cat-label">Message Queue</span><span class="nb-bp-toc__count" data-toc-global-cat-count="message-queue">5</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="ai-engineering" aria-pressed="false" title="Filter all tracks by AI Engineering Roadmap (3)"><span class="nb-bp-toc__cat-label">AI Engineering Roadmap</span><span class="nb-bp-toc__count" data-toc-global-cat-count="ai-engineering">3</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="ai-rag-okf" aria-pressed="false" title="Filter all tracks by AI RAG &amp; OKF (3)"><span class="nb-bp-toc__cat-label">AI RAG &amp; OKF</span><span class="nb-bp-toc__count" data-toc-global-cat-count="ai-rag-okf">3</span></button></li>
@@ -2084,7 +2084,7 @@ search:
 </div>
 </section>
 <section id="track-6" class="nb-bp-track-section" data-track-section="6" tabindex="-1">
-<h2>Track 6: Observability and AIOps <span class="nb-bp-track-count">11</span></h2>
+<h2>Track 6: Observability and AIOps <span class="nb-bp-track-count">12</span></h2>
 <div class="nb-bp-grid">
 <article class="nb-bp-card" id="observability-blueprint-7-pillars-grafana-1332-oss-and-ai-observability" data-track="6" data-cat="grafana" data-tags="Kubernetes &amp; CNCF|Kubernetes &amp; SRE|AI &amp; MLOps|Homepage Showcase" data-svgs="/images/nubenetes_observability_7_pillars_grafana_13.svg" data-bp-title="Observability Blueprint: 7 Pillars, Grafana 13.3.2 OSS and AI Observability" data-deep-url="/grafana/#architectural-blueprint-7-pillars-of-observability-with-grafana-1332-oss-and-grafana-cloud" data-home-url="/#observability-blueprint-7-pillars-grafana-1332-oss-and-ai-observability" data-search="Observability Blueprint: 7 Pillars, Grafana 13.3.2 OSS and AI Observability 7 Pillars · Grafana 13.3.2 OSS · Grafana Cloud · OTel GenAI · OpenLIT · AI for Obs Modern Cloud Native monitoring spans 7 unified pillars via Grafana Alloy and OpenTelemetry: Metrics (Mimir), Logs (Loki), Traces (Tempo), Profiling (Pyroscope), RUM &amp; Synthetics (Faro / k6), eBPF (Beyla), and AI Telemetry (OTel GenAI / OpenLIT). Pair... Observability and AIOps Grafana grafana Kubernetes &amp; CNCF Kubernetes &amp; SRE AI &amp; MLOps Homepage Showcase ">
 <a class="nb-bp-card__visual" href="/images/nubenetes_observability_7_pillars_grafana_13.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: Observability Blueprint: 7 Pillars, Grafana 13.3.2 OSS and AI Observability"><img class="nb-bp-card__img" src="/images/nubenetes_observability_7_pillars_grafana_13.svg" alt="Observability Blueprint: 7 Pillars, Grafana 13.3.2 OSS and AI Observability" width="1600" height="1020" loading="lazy" decoding="async" /></a>
@@ -2170,6 +2170,27 @@ search:
 <a class="nb-bp-card__action" href="/monitoring/#architectural-blueprint-opentelemetry-collector-architecture-and-telemetry-finops">📖 Deep Dive</a>
 <a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_opentelemetry_collector_finops_pipeline.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
 <a class="nb-bp-card__action nb-bp-card__action--home" href="/#opentelemetry-collector-architecture-and-telemetry-finops-agent-vs-gateway-ebpf-and-tail-sampling" title="View in Homepage Track 6">🏠 Track 6</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" id="end-to-end-distributed-tracing-across-hybrid-azure-workloads-w3c-trace-context-opentelemetry-apim-functions-service-bus-and-logic-apps" data-track="6" data-cat="monitoring" data-tags="Azure|EU Sovereign &amp; On-Prem|Kubernetes &amp; CNCF|Kubernetes &amp; SRE" data-svgs="/images/nubenetes_azure_e2e_distributed_tracing_w3c_otel.svg" data-bp-title="End-to-End Distributed Tracing Across Hybrid Azure Workloads: W3C Trace Context, OpenTelemetry, APIM, Functions, Service Bus and Logic Apps" data-deep-url="/monitoring/#architectural-blueprint-end-to-end-distributed-tracing-across-hybrid-azure-workloads-w3c-trace-context-opentelemetry-apim-functions-service-bus-and-logic-apps" data-home-url="/#observability-and-aiops" data-search="End-to-End Distributed Tracing Across Hybrid Azure Workloads: W3C Trace Context, OpenTelemetry, APIM, Functions, Service Bus and Logic Apps W3C Trace Context · OpenTelemetry · Azure APIM · Functions · Service Bus · Logic Apps Standard · Application Map · &lt; 2 Min RCA Standardizing on W3C Trace Context (traceparent) + OpenTelemetry across Azure API Management (APIM), Azure Functions, Azure Service Bus, and Azure Logic Apps Standard (plus hybrid AKS/on-prem OTLP services) unifies all 5 hops under one operationId inside... Observability and AIOps Monitoring monitoring Azure EU Sovereign &amp; On-Prem Kubernetes &amp; CNCF Kubernetes &amp; SRE ">
+<a class="nb-bp-card__visual" href="/images/nubenetes_azure_e2e_distributed_tracing_w3c_otel.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: End-to-End Distributed Tracing Across Hybrid Azure Workloads: W3C Trace Context, OpenTelemetry, APIM, Functions, Service Bus and Logic Apps"><img class="nb-bp-card__img" src="/images/nubenetes_azure_e2e_distributed_tracing_w3c_otel.svg" alt="End-to-End Distributed Tracing Across Hybrid Azure Workloads: W3C Trace Context, OpenTelemetry, APIM, Functions, Service Bus and Logic Apps" width="1600" height="1120" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<button type="button" class="nb-bp-card__cat-chip" data-bp-cat-jump="monitoring" title="Filter blueprints in Monitoring">📂 Monitoring</button>
+<span class="nb-bp-card__badge">W3C Trace Context · OpenTelemetry · Azure APIM · Functions · Service Bus · Logic Apps Standard · Application Map · &lt; 2 Min RCA</span>
+</div>
+<h3 class="nb-bp-card__title">End-to-End Distributed Tracing Across Hybrid Azure Workloads: W3C Trace Context, OpenTelemetry, APIM, Functions, Service Bus and Logic Apps</h3>
+<p class="nb-bp-card__summary">Standardizing on W3C Trace Context (traceparent) + OpenTelemetry across Azure API Management (APIM), Azure Functions, Azure Service Bus, and Azure Logic Apps Standard (plus hybrid AKS/on-prem OTLP services) unifies all 5 hops under one operationId inside...</p>
+<div class="nb-bp-card__tags">
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Azure" title="Toggle filter: Azure">Azure</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="EU Sovereign &amp; On-Prem" title="Toggle filter: EU Sovereign &amp; On-Prem">EU Sovereign &amp; On-Prem</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Kubernetes &amp; CNCF" title="Toggle filter: Kubernetes &amp; CNCF">Kubernetes &amp; CNCF</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Kubernetes &amp; SRE" title="Toggle filter: Kubernetes &amp; SRE">Kubernetes &amp; SRE</button>
+</div>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/monitoring/#architectural-blueprint-end-to-end-distributed-tracing-across-hybrid-azure-workloads-w3c-trace-context-opentelemetry-apim-functions-service-bus-and-logic-apps">📖 Deep Dive</a>
+<a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_azure_e2e_distributed_tracing_w3c_otel.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
 </div>
 </div>
 </article>
