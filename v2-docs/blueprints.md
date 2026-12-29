@@ -4,15 +4,15 @@ okf_version: "0.3"
 name: "Nubenetes Visual Architecture Blueprints Gallery"
 trust: verified
 freshness: active
-description: "Interactive visual catalog of all 115 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints across 51 Category Hubs."
+description: "Interactive visual catalog of all 116 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints across 51 Category Hubs."
 search:
   boost: 3
 ---
 
 # Visual Architecture Blueprints Gallery
 
-!!! info "115 Original Dark-Slate Vector Architecture Blueprints Across 8 Balanced Domain Tracks and 51 Category Hubs"
-    Browse and filter all **115 Nubenetes vector SVG blueprints** by **Cloud**, **Engineering Role**, **Category Hub**, or **Track** — switch between the visual **Grid** and **Compact** index, or click any diagram to zoom, pan, and step through filtered blueprints with `← / →`. Every card links straight to its full **Category Deep Dive** and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
+!!! info "116 Original Dark-Slate Vector Architecture Blueprints Across 8 Balanced Domain Tracks and 51 Category Hubs"
+    Browse and filter all **116 Nubenetes vector SVG blueprints** by **Cloud**, **Engineering Role**, **Category Hub**, or **Track** — switch between the visual **Grid** and **Compact** index, or click any diagram to zoom, pan, and step through filtered blueprints with `← / →`. Every card links straight to its full **Category Deep Dive** and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
 
 <div class="nb-bp-gallery" markdown="0">
 <div class="nb-bp-gallery-controls">
@@ -33,7 +33,7 @@ search:
 <option value="4">4. AI Engineering, Agentic Architectures and RAG (20)</option>
 <option value="5">5. Infrastructure as Code, GitOps and Platform Engineering (19)</option>
 <option value="6">6. Observability and AIOps (11)</option>
-<option value="7">7. APIs, Messaging, Streaming and Enterprise Integration (14)</option>
+<option value="7">7. APIs, Messaging, Streaming and Enterprise Integration (15)</option>
 <option value="8">8. AI-Era Delivery, Methodologies and Engineering Roles (11)</option>
 </select>
 </div>
@@ -49,6 +49,7 @@ search:
 <option value="ai-rag-okf">AI RAG &amp; OKF (3)</option>
 <option value="api">API (3)</option>
 <option value="cicd">CI/CD (3)</option>
+<option value="databases">Databases (3)</option>
 <option value="devops">DevOps (3)</option>
 <option value="gitops">GitOps (3)</option>
 <option value="iac">IaC (3)</option>
@@ -63,7 +64,6 @@ search:
 <option value="argo">Argo (2)</option>
 <option value="aws">AWS (2)</option>
 <option value="chaos-engineering">Chaos Engineering (2)</option>
-<option value="databases">Databases (2)</option>
 <option value="finops">FinOps (2)</option>
 <option value="GoogleCloudPlatform">Google Cloud Platform (GCP) (2)</option>
 <option value="kubernetes">Kubernetes (2)</option>
@@ -101,10 +101,10 @@ search:
 </div>
 <div class="nb-bp-pill-toolbar" role="toolbar" focusgroup="toolbar wrap" aria-label="Filter blueprints by Cloud, Role, or Format">
 <div class="nb-bp-facet-group" role="group" aria-label="All and Cloud Ecosystems">
-<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">115</span></button>
+<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">116</span></button>
 <span class="nb-bp-facet-label" aria-hidden="true">Cloud:</span>
 <button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; CNCF" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; CNCF</span><span class="v2-pill-count">85</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Azure" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Azure</span><span class="v2-pill-count">50</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Azure" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Azure</span><span class="v2-pill-count">51</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="AWS" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">AWS</span><span class="v2-pill-count">27</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="EU Sovereign &amp; On-Prem" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">EU Sovereign &amp; On-Prem</span><span class="v2-pill-count">26</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="GCP" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">GCP</span><span class="v2-pill-count">17</span></button>
@@ -113,9 +113,9 @@ search:
 <div class="nb-bp-facet-group" role="group" aria-label="Engineering Roles">
 <span class="nb-bp-facet-label" aria-hidden="true">Role:</span>
 <button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; SRE" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; SRE</span><span class="v2-pill-count">87</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Platform &amp; IaC" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Platform &amp; IaC</span><span class="v2-pill-count">73</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">65</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">51</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Platform &amp; IaC" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Platform &amp; IaC</span><span class="v2-pill-count">74</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">66</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">52</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="FinOps &amp; Strategy" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">FinOps &amp; Strategy</span><span class="v2-pill-count">31</span></button>
 </div>
 <div class="nb-bp-facet-group" role="group" aria-label="Highlights and Companion Assets">
@@ -130,7 +130,7 @@ search:
 </div>
 </div>
 <div class="v2-filter-stats">
-<span class="v2-stats-summary" role="status" aria-live="polite">Showing <strong id="nb-bp-visible">115</strong> of <strong>115</strong> blueprints</span>
+<span class="v2-stats-summary" role="status" aria-live="polite">Showing <strong id="nb-bp-visible">116</strong> of <strong>116</strong> blueprints</span>
 <button type="button" id="nb-bp-reset" class="v2-reset-btn" hidden>Reset filters</button>
 </div>
 </div>
@@ -141,7 +141,7 @@ search:
 </div>
 <div id="nb-bp-toc" class="nb-bp-toc" hidden>
 <div class="nb-bp-toc__header">
-<span class="nb-bp-toc__heading">Tracks &amp; Hubs <span id="nb-bp-toc-total" class="nb-bp-toc__total">115</span></span>
+<span class="nb-bp-toc__heading">Tracks &amp; Hubs <span id="nb-bp-toc-total" class="nb-bp-toc__total">116</span></span>
 <div class="nb-bp-toc__tools">
 <button type="button" id="nb-bp-toc-reset" class="nb-bp-toc__tool-btn nb-bp-toc__tool-btn--reset" hidden>Reset</button>
 <button type="button" id="nb-bp-toc-expand" class="nb-bp-toc__tool-btn" aria-expanded="false">Expand all</button>
@@ -244,12 +244,12 @@ search:
 <div class="nb-bp-toc__group" data-toc-track-group="7">
 <div class="nb-bp-toc__track-row">
 <button type="button" class="nb-bp-toc__toggle" data-bp-toc-toggle="7" aria-expanded="false" aria-controls="nb-bp-toc-cats-7" aria-label="Toggle Track 7 category hubs">&#9656;</button>
-<a href="#track-7" class="nb-bp-toc__track-link" data-bp-toc-track="7"><span class="nb-bp-toc__num">7.</span><span class="nb-bp-toc__label">APIs, Messaging, Streaming and Enterprise Integration</span><span class="nb-bp-toc__count" data-toc-track-count="7">14</span></a>
+<a href="#track-7" class="nb-bp-toc__track-link" data-bp-toc-track="7"><span class="nb-bp-toc__num">7.</span><span class="nb-bp-toc__label">APIs, Messaging, Streaming and Enterprise Integration</span><span class="nb-bp-toc__count" data-toc-track-count="7">15</span></a>
 </div>
 <ul id="nb-bp-toc-cats-7" class="nb-bp-toc__cats" data-toc-cats="7" hidden>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="message-queue" data-bp-toc-cat-track="7" aria-pressed="false" title="Filter Track 7 by Message Queue (5)"><span class="nb-bp-toc__cat-label">Message Queue</span><span class="nb-bp-toc__count" data-toc-cat-count="7:message-queue">5</span></button></li>
+<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="databases" data-bp-toc-cat-track="7" aria-pressed="false" title="Filter Track 7 by Databases (3)"><span class="nb-bp-toc__cat-label">Databases</span><span class="nb-bp-toc__count" data-toc-cat-count="7:databases">3</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="api" data-bp-toc-cat-track="7" aria-pressed="false" title="Filter Track 7 by API (2)"><span class="nb-bp-toc__cat-label">API</span><span class="nb-bp-toc__count" data-toc-cat-count="7:api">2</span></button></li>
-<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="databases" data-bp-toc-cat-track="7" aria-pressed="false" title="Filter Track 7 by Databases (2)"><span class="nb-bp-toc__cat-label">Databases</span><span class="nb-bp-toc__count" data-toc-cat-count="7:databases">2</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="lakehouse-data-platforms" data-bp-toc-cat-track="7" aria-pressed="false" title="Filter Track 7 by Cloud Data Platforms &amp; Open Lakehouse (1)"><span class="nb-bp-toc__cat-label">Cloud Data Platforms &amp; Open Lakehouse</span><span class="nb-bp-toc__count" data-toc-cat-count="7:lakehouse-data-platforms">1</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="databricks" data-bp-toc-cat-track="7" aria-pressed="false" title="Filter Track 7 by Databricks &amp; Lakehouse Platform (1)"><span class="nb-bp-toc__cat-label">Databricks &amp; Lakehouse Platform</span><span class="nb-bp-toc__count" data-toc-cat-count="7:databricks">1</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="introduction" data-bp-toc-cat-track="7" aria-pressed="false" title="Filter Track 7 by Introduction (1)"><span class="nb-bp-toc__cat-label">Introduction</span><span class="nb-bp-toc__count" data-toc-cat-count="7:introduction">1</span></button></li>
@@ -284,6 +284,7 @@ search:
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="ai-rag-okf" aria-pressed="false" title="Filter all tracks by AI RAG &amp; OKF (3)"><span class="nb-bp-toc__cat-label">AI RAG &amp; OKF</span><span class="nb-bp-toc__count" data-toc-global-cat-count="ai-rag-okf">3</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="api" aria-pressed="false" title="Filter all tracks by API (3)"><span class="nb-bp-toc__cat-label">API</span><span class="nb-bp-toc__count" data-toc-global-cat-count="api">3</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="cicd" aria-pressed="false" title="Filter all tracks by CI/CD (3)"><span class="nb-bp-toc__cat-label">CI/CD</span><span class="nb-bp-toc__count" data-toc-global-cat-count="cicd">3</span></button></li>
+<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="databases" aria-pressed="false" title="Filter all tracks by Databases (3)"><span class="nb-bp-toc__cat-label">Databases</span><span class="nb-bp-toc__count" data-toc-global-cat-count="databases">3</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="devops" aria-pressed="false" title="Filter all tracks by DevOps (3)"><span class="nb-bp-toc__cat-label">DevOps</span><span class="nb-bp-toc__count" data-toc-global-cat-count="devops">3</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="gitops" aria-pressed="false" title="Filter all tracks by GitOps (3)"><span class="nb-bp-toc__cat-label">GitOps</span><span class="nb-bp-toc__count" data-toc-global-cat-count="gitops">3</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="iac" aria-pressed="false" title="Filter all tracks by IaC (3)"><span class="nb-bp-toc__cat-label">IaC</span><span class="nb-bp-toc__count" data-toc-global-cat-count="iac">3</span></button></li>
@@ -298,7 +299,6 @@ search:
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="argo" aria-pressed="false" title="Filter all tracks by Argo (2)"><span class="nb-bp-toc__cat-label">Argo</span><span class="nb-bp-toc__count" data-toc-global-cat-count="argo">2</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="aws" aria-pressed="false" title="Filter all tracks by AWS (2)"><span class="nb-bp-toc__cat-label">AWS</span><span class="nb-bp-toc__count" data-toc-global-cat-count="aws">2</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="chaos-engineering" aria-pressed="false" title="Filter all tracks by Chaos Engineering (2)"><span class="nb-bp-toc__cat-label">Chaos Engineering</span><span class="nb-bp-toc__count" data-toc-global-cat-count="chaos-engineering">2</span></button></li>
-<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="databases" aria-pressed="false" title="Filter all tracks by Databases (2)"><span class="nb-bp-toc__cat-label">Databases</span><span class="nb-bp-toc__count" data-toc-global-cat-count="databases">2</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="finops" aria-pressed="false" title="Filter all tracks by FinOps (2)"><span class="nb-bp-toc__cat-label">FinOps</span><span class="nb-bp-toc__count" data-toc-global-cat-count="finops">2</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="GoogleCloudPlatform" aria-pressed="false" title="Filter all tracks by Google Cloud Platform (GCP) (2)"><span class="nb-bp-toc__cat-label">Google Cloud Platform (GCP)</span><span class="nb-bp-toc__count" data-toc-global-cat-count="GoogleCloudPlatform">2</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="kubernetes" aria-pressed="false" title="Filter all tracks by Kubernetes (2)"><span class="nb-bp-toc__cat-label">Kubernetes</span><span class="nb-bp-toc__count" data-toc-global-cat-count="kubernetes">2</span></button></li>
@@ -2337,7 +2337,7 @@ search:
 </div>
 </section>
 <section id="track-7" class="nb-bp-track-section" data-track-section="7" tabindex="-1">
-<h2>Track 7: APIs, Messaging, Streaming and Enterprise Integration <span class="nb-bp-track-count">14</span></h2>
+<h2>Track 7: APIs, Messaging, Streaming and Enterprise Integration <span class="nb-bp-track-count">15</span></h2>
 <div class="nb-bp-grid">
 <article class="nb-bp-card" id="system-design-blueprint-8-architecture-patterns-traced-through-one-order" data-track="7" data-cat="introduction" data-tags="Multi-Cloud &amp; Agnostic|Platform &amp; IaC|Homepage Showcase|Medium Personal Article" data-svgs="/images/nubenetes_eight_architecture_patterns_one_order.svg" data-bp-title="System Design Blueprint: 8 Architecture Patterns Traced Through One Order" data-deep-url="/introduction/#architectural-blueprint-8-software-architecture-patterns-traced-through-one-order" data-home-url="/#system-design-blueprint-8-architecture-patterns-traced-through-one-order" data-search="System Design Blueprint: 8 Architecture Patterns Traced Through One Order 8 Architecture Patterns · Modular Monolith · Microservices · Event-Driven · Serverless · CQRS · Hexagonal · Microkernel Trace the exact same customer order (Order #7311) across eight foundational patterns—Layered, Modular Monolith, Microservices, Event-Driven, Serverless, CQRS + Event Sourcing, Hexagonal (Ports &amp; Adapters), and Microkernel—plus the Scale Ladder showing when... APIs, Messaging, Streaming and Enterprise Integration Introduction introduction Multi-Cloud &amp; Agnostic Platform &amp; IaC Homepage Showcase Medium Personal Article https://medium.com/@sandeepsharmaster/modernize-your-cloud-microservices-apps-hexagonal-architecture-769696494c0 medium article">
 <a class="nb-bp-card__visual" href="/images/nubenetes_eight_architecture_patterns_one_order.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: System Design Blueprint: 8 Architecture Patterns Traced Through One Order"><img class="nb-bp-card__img" src="/images/nubenetes_eight_architecture_patterns_one_order.svg" alt="System Design Blueprint: 8 Architecture Patterns Traced Through One Order" width="1600" height="1320" loading="lazy" decoding="async" /></a>
@@ -2564,6 +2564,27 @@ search:
 <div class="nb-bp-card__actions">
 <a class="nb-bp-card__action" href="/databases/#architectural-blueprint-databases-on-kubernetes-cloudnativepg-vs-managed-cloud-dbaas">📖 Deep Dive</a>
 <a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_cloudnativepg_vs_managed_dbaas.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" id="azure-horizondb-for-agentic-ai-and-hybrid-rag-unified-postgresql-17-diskann-bm25-apache-age-graph-and-keyless-ai-model-management" data-track="7" data-cat="databases" data-tags="Azure|Platform &amp; IaC|AI &amp; MLOps|Security &amp; Governance" data-svgs="/images/nubenetes_azure_horizondb_agentic_rag_postgres_architecture.svg" data-bp-title="Azure HorizonDB for Agentic AI and Hybrid RAG: Unified PostgreSQL 17, DiskANN, BM25, Apache AGE Graph and Keyless AI Model Management" data-deep-url="/databases/#architectural-blueprint-azure-horizondb-for-agentic-ai-and-hybrid-rag-unified-postgresql-17-diskann-bm25-apache-age-graph-and-keyless-ai-model-management" data-home-url="/#apis-messaging-streaming-and-enterprise-integration" data-search="Azure HorizonDB for Agentic AI and Hybrid RAG: Unified PostgreSQL 17, DiskANN, BM25, Apache AGE Graph and Keyless AI Model Management Azure HorizonDB · PostgreSQL 17 · DiskANN + BM25 · Cohere Rerank v4.0 · GPT-5.4 · Apache AGE Graph · Keyless AI Model Mgmt · Foundry Hosted Agents · Private Link Azure HorizonDB eliminates separate vector databases and sync ETL for transactional + agentic AI workloads by combining disaggregated PostgreSQL 17 storage/compute with DiskANN vector search, pgtextsearch BM25, Apache AGE graphs, pgdurable AI pipelines,... APIs, Messaging, Streaming and Enterprise Integration Databases databases Azure Platform &amp; IaC AI &amp; MLOps Security &amp; Governance ">
+<a class="nb-bp-card__visual" href="/images/nubenetes_azure_horizondb_agentic_rag_postgres_architecture.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: Azure HorizonDB for Agentic AI and Hybrid RAG: Unified PostgreSQL 17, DiskANN, BM25, Apache AGE Graph and Keyless AI Model Management"><img class="nb-bp-card__img" src="/images/nubenetes_azure_horizondb_agentic_rag_postgres_architecture.svg" alt="Azure HorizonDB for Agentic AI and Hybrid RAG: Unified PostgreSQL 17, DiskANN, BM25, Apache AGE Graph and Keyless AI Model Management" width="1600" height="1120" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<button type="button" class="nb-bp-card__cat-chip" data-bp-cat-jump="databases" title="Filter blueprints in Databases">📂 Databases</button>
+<span class="nb-bp-card__badge">Azure HorizonDB · PostgreSQL 17 · DiskANN + BM25 · Cohere Rerank v4.0 · GPT-5.4 · Apache AGE Graph · Keyless AI Model Mgmt · Foundry Hosted Agents · Private Link</span>
+</div>
+<h3 class="nb-bp-card__title">Azure HorizonDB for Agentic AI and Hybrid RAG: Unified PostgreSQL 17, DiskANN, BM25, Apache AGE Graph and Keyless AI Model Management</h3>
+<p class="nb-bp-card__summary">Azure HorizonDB eliminates separate vector databases and sync ETL for transactional + agentic AI workloads by combining disaggregated PostgreSQL 17 storage/compute with DiskANN vector search, pgtextsearch BM25, Apache AGE graphs, pgdurable AI pipelines,...</p>
+<div class="nb-bp-card__tags">
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Azure" title="Toggle filter: Azure">Azure</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Platform &amp; IaC" title="Toggle filter: Platform &amp; IaC">Platform &amp; IaC</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="AI &amp; MLOps" title="Toggle filter: AI &amp; MLOps">AI &amp; MLOps</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Security &amp; Governance" title="Toggle filter: Security &amp; Governance">Security &amp; Governance</button>
+</div>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/databases/#architectural-blueprint-azure-horizondb-for-agentic-ai-and-hybrid-rag-unified-postgresql-17-diskann-bm25-apache-age-graph-and-keyless-ai-model-management">📖 Deep Dive</a>
+<a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_azure_horizondb_agentic_rag_postgres_architecture.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
 </div>
 </div>
 </article>

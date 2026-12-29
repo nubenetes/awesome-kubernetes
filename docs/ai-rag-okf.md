@@ -156,6 +156,8 @@ Architectural analysis, decision framework, and curated 2026 reference hub for *
 
 ## Vector Databases, Hybrid Search and RAG Evaluation
 
+> **Single-Engine Azure PostgreSQL 17 Option — Azure HorizonDB:** When transactional OLTP, hybrid `DiskANN` + `pg_textsearch` BM25 + `Cohere-rerank-v4.0-fast` retrieval, `Apache AGE` GraphRAG, and persistent agent memory belong in one managed database (no separate vector DB sync), see the **[V2 Azure HorizonDB Blueprint](/databases/#architectural-blueprint-azure-horizondb-for-agentic-ai-and-hybrid-rag-unified-postgresql-17-diskann-bm25-apache-age-graph-and-keyless-ai-model-management)** ([Hybrid Search](https://learn.microsoft.com/en-us/azure/horizondb/ai/hybrid-search) · [AI Model Management](https://learn.microsoft.com/en-us/azure/horizondb/ai/ai-model-management)).
+
 - **(2026)** [NVIDIA DLI: Evaluating RAG and Semantic Search Systems (`S-FX-32`)](https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-32+V1) 🌟 - **`$30` (~`€27.60`)**, `3h`, Technical - Intermediate. Practical workshop implementing domain-aware semantic search benchmarks, automated test sets, and LLM-as-a-Judge RAG evaluation pipelines.
 
 - **(2026)** [GitHub: qdrant/qdrant](https://github.com/qdrant/qdrant) 🌟 - High-performance Rust vector and hybrid search engine featuring binary/scalar quantization, sparse + dense fusion, payload filtering, and native Kubernetes horizontal sharding.

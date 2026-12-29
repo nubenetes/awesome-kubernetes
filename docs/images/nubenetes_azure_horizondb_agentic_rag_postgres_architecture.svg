@@ -1,0 +1,435 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">Azure HorizonDB Agentic Architecture: Unified PostgreSQL 17, Hybrid Search, Graph and AI Model Management</title>
+  <desc id="desc">Dark-slate Nubenetes reference architecture mirroring a 9-step Azure HorizonDB-centered agentic fault and operations desk workflow inside an Azure VNet with Microsoft Entra ID PKCE authentication, FastAPI on Azure Container Apps, two Microsoft Foundry hosted agents (agent_read and agent_propose), read-write and read-only Private Endpoints, a durable azure_ai pipeline running on pg_durable, keyless AI Model Management (gpt-5.4, text-embedding-3-small, Cohere-rerank-v4.0-fast), DiskANN and pg_textsearch BM25 hybrid search, Apache AGE property graph, and SECURITY DEFINER transactional core tables.</desc>
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090E1A"/>
+      <stop offset="52%" stop-color="#0B1324"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0E1D3A"/>
+      <stop offset="55%" stop-color="#13254A"/>
+      <stop offset="100%" stop-color="#0D1B36"/>
+    </linearGradient>
+    <linearGradient id="regionGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D182D"/>
+      <stop offset="100%" stop-color="#0A1324"/>
+    </linearGradient>
+    <linearGradient id="hdbGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#161D3B"/>
+      <stop offset="100%" stop-color="#101830"/>
+    </linearGradient>
+    <linearGradient id="aimmGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#172544"/>
+    </linearGradient>
+
+    <filter id="softShadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrowEmerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#34D399"/>
+    </marker>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#A78BFA"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#FBBF24"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#60A5FA"/>
+    </marker>
+
+    <style>
+      .font { font-family: Inter, 'Segoe UI', system-ui, -apple-system, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, monospace; }
+      .title { font-size: 25.5px; font-weight: 800; fill: #F8FAFC; letter-spacing: -0.3px; }
+      .subtitle { font-size: 12.6px; font-weight: 500; fill: #CBD5E1; }
+      .badgeText { font-size: 10.2px; font-weight: 700; letter-spacing: 0.4px; }
+      .zoneTitle { font-size: 13px; font-weight: 800; fill: #F8FAFC; letter-spacing: 0.2px; }
+      .cardTitle { font-size: 12.2px; font-weight: 700; fill: #F8FAFC; }
+      .cardTitleSm { font-size: 11.2px; font-weight: 700; fill: #F8FAFC; }
+      .body { font-size: 10.5px; font-weight: 500; fill: #CBD5E1; }
+      .bodySm { font-size: 9.8px; font-weight: 500; fill: #94A3B8; }
+      .tiny { font-size: 9.2px; font-weight: 600; }
+      .stepNum { font-size: 10px; font-weight: 800; fill: #090E1A; }
+    </style>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#bgGrad)"/>
+  <g stroke="#1E293B" stroke-width="0.6" opacity="0.25">
+    <path d="M0 160 H1600 M0 320 H1600 M0 480 H1600 M0 640 H1600 M0 800 H1600 M0 960 H1600"/>
+    <path d="M200 0 V1120 M400 0 V1120 M600 0 V1120 M800 0 V1120 M1000 0 V1120 M1200 0 V1120 M1400 0 V1120"/>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- HEADER BANNER (y=20..98)                                  -->
+  <!-- ========================================================= -->
+  <g filter="url(#softShadow)">
+    <rect x="28" y="20" width="1544" height="78" rx="14" fill="url(#headerGrad)" stroke="#334155" stroke-width="1.4"/>
+    <rect x="28" y="20" width="8" height="78" rx="4" fill="#38BDF8"/>
+  </g>
+  <text x="52" y="52" class="font title">Azure HorizonDB Agentic Architecture: Unified PostgreSQL 17 &amp; Hybrid RAG</text>
+  <text x="52" y="75" class="font subtitle">Nubenetes Fault &amp; Ops Desk Reference — OLTP + DiskANN Vector + BM25 + Cohere Rerank + Apache AGE Graph + Keyless AI Model Management</text>
+
+  <g>
+    <rect x="1088" y="32" width="162" height="24" rx="12" fill="#0F2942" stroke="#38BDF8" stroke-width="1.1"/>
+    <text x="1169" y="48" text-anchor="middle" class="font badgeText" fill="#7DD3FC">PG 17 + DISKANN</text>
+
+    <rect x="1260" y="32" width="150" height="24" rx="12" fill="#1E1B4B" stroke="#A78BFA" stroke-width="1.1"/>
+    <text x="1335" y="48" text-anchor="middle" class="font badgeText" fill="#C4B5FD">KEYLESS AIMM</text>
+
+    <rect x="1420" y="32" width="136" height="24" rx="12" fill="#064E3B" stroke="#34D399" stroke-width="1.1"/>
+    <text x="1488" y="48" text-anchor="middle" class="font badgeText" fill="#6EE7B7">SEC. DEFINER</text>
+
+    <text x="1554" y="80" text-anchor="end" class="font tiny" fill="#94A3B8">NUBENETES ARCHITECTURE BLUEPRINT · MICROSOFT AZURE HORIZONDB + FOUNDRY</text>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- FAR-LEFT: ENTRA ID & ENGINEER IN BROWSER (x=28..204)      -->
+  <!-- ========================================================= -->
+  <g filter="url(#softShadow)">
+    <rect x="28" y="156" width="176" height="148" rx="12" fill="#12213D" stroke="#60A5FA" stroke-width="1.35"/>
+    <rect x="28" y="156" width="176" height="32" rx="12" fill="#172E5C"/>
+    <rect x="28" y="176" width="176" height="12" fill="#172E5C"/>
+    <text x="116" y="176" text-anchor="middle" class="font cardTitleSm" fill="#BAE6FD">Microsoft Entra ID</text>
+    <text x="42" y="210" class="font bodySm">• User tokens (PKCE)</text>
+    <text x="42" y="230" class="font bodySm">• Managed identity</text>
+    <text x="42" y="250" class="font bodySm">• Agent identities</text>
+    <rect x="42" y="264" width="148" height="24" rx="5" fill="#0B1930" stroke="#38BDF8" stroke-width="0.9"/>
+    <text x="116" y="280" text-anchor="middle" class="font tiny" fill="#7DD3FC">Zero Static DB Secrets</text>
+  </g>
+
+  <!-- sign in arrow -->
+  <line x1="116" y1="416" x2="116" y2="308" stroke="#60A5FA" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arrowBlue)"/>
+  <text x="108" y="366" text-anchor="end" class="font tiny" fill="#93C5FD">sign in</text>
+
+  <!-- Engineer in browser -->
+  <g filter="url(#softShadow)">
+    <rect x="28" y="418" width="176" height="156" rx="12" fill="#111E35" stroke="#38BDF8" stroke-width="1.35"/>
+    <rect x="28" y="418" width="176" height="32" rx="12" fill="#0E3454"/>
+    <rect x="28" y="438" width="176" height="12" fill="#0E3454"/>
+    <text x="116" y="438" text-anchor="middle" class="font cardTitleSm" fill="#E0F2FE">Engineer in Browser</text>
+    <rect x="86" y="464" width="60" height="36" rx="5" fill="#0F172A" stroke="#38BDF8" stroke-width="1.1"/>
+    <rect x="94" y="472" width="44" height="20" rx="2" fill="#1E3A5F"/>
+    <line x1="78" y1="504" x2="154" y2="504" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+    <text x="116" y="527" text-anchor="middle" class="font bodySm">Web UI served by API</text>
+    <text x="116" y="544" text-anchor="middle" class="font bodySm">OAuth2 PKCE sign-in</text>
+    <text x="116" y="561" text-anchor="middle" class="font tiny" fill="#6EE7B7">Human-in-the-Loop Gate</text>
+  </g>
+
+  <!-- Legend pill box at bottom-left -->
+  <rect x="28" y="616" width="176" height="170" rx="11" fill="#0E1729" stroke="#334155" stroke-width="1"/>
+  <text x="42" y="638" class="font tiny" fill="#CBD5E1">FLOW LEGEND (1 → 9)</text>
+  <line x1="42" y1="654" x2="72" y2="654" stroke="#34D399" stroke-width="2"/>
+  <text x="80" y="658" class="font tiny" fill="#94A3B8">User / Write Path</text>
+  <line x1="42" y1="678" x2="72" y2="678" stroke="#38BDF8" stroke-width="2"/>
+  <text x="80" y="682" class="font tiny" fill="#94A3B8">Read / Hybrid Query</text>
+  <line x1="42" y1="702" x2="72" y2="702" stroke="#A78BFA" stroke-width="2"/>
+  <text x="80" y="706" class="font tiny" fill="#94A3B8">AI Pipeline / AIMM</text>
+  <line x1="42" y1="726" x2="72" y2="726" stroke="#60A5FA" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <text x="80" y="730" class="font tiny" fill="#94A3B8">Entra Token Issuance</text>
+  <line x1="42" y1="750" x2="72" y2="750" stroke="#FBBF24" stroke-width="2"/>
+  <text x="80" y="754" class="font tiny" fill="#94A3B8">Agent Invocation / Rsp</text>
+  <text x="42" y="775" class="font tiny" fill="#64748B">Region: Sweden Central</text>
+
+  <!-- ========================================================= -->
+  <!-- OUTER AZURE REGION CONTAINER (x=224..1572, y=112..944)    -->
+  <!-- ========================================================= -->
+  <rect x="224" y="112" width="1348" height="832" rx="14" fill="url(#regionGrad)" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="246" y="135" class="font zoneTitle" fill="#93C5FD">AZURE REGION (E.G., SWEDEN CENTRAL) · DISAGGREGATED COMPUTE &amp; DATABASE-AS-A-LOG STORAGE</text>
+  <text x="1554" y="135" text-anchor="end" class="font tiny" fill="#94A3B8">Private Link Enforced · No Public DB Exposure</text>
+
+  <!-- ========================================================= -->
+  <!-- MIDDLE VNET BOX (x=242..684, y=150..926)                  -->
+  <!-- ========================================================= -->
+  <rect x="242" y="150" width="442" height="776" rx="12" fill="#0F1C33" stroke="#38BDF8" stroke-width="1.35"/>
+  <text x="260" y="173" class="font cardTitle" fill="#7DD3FC">VNet · 172.20.0.0/16 (Placeholder CIDR)</text>
+
+  <!-- snet-aca -->
+  <rect x="258" y="190" width="410" height="236" rx="10" fill="#132440" stroke="#60A5FA" stroke-width="1.15" stroke-dasharray="5 3"/>
+  <text x="274" y="211" class="mono tiny" fill="#93C5FD">snet-aca · Azure Container Apps Environment</text>
+
+  <!-- FastAPI App -->
+  <rect x="282" y="232" width="362" height="168" rx="10" fill="#182B4B" stroke="#A78BFA" stroke-width="1.5"/>
+  <rect x="282" y="232" width="362" height="32" rx="10" fill="#2E1B5E"/>
+  <rect x="282" y="252" width="362" height="12" fill="#2E1B5E"/>
+  <text x="463" y="253" text-anchor="middle" class="font cardTitle" fill="#EDE9FE">FastAPI App · ca-opsdesk-api</text>
+  <text x="300" y="286" class="font body">• Managed identity: <tspan class="mono" fill="#BAE6FD">id-opsdesk-api</tspan></text>
+  <text x="300" y="307" class="font body">• PostgreSQL role: <tspan class="mono" fill="#6EE7B7">api_writer</tspan></text>
+  <text x="300" y="328" class="font body">• Serves React/HTML UI + PKCE callbacks</text>
+  <text x="300" y="349" class="font body">• Invokes Foundry agents &amp; persists human</text>
+  <text x="310" y="366" class="font body">approvals atomically via <tspan class="mono" fill="#FDE68A">SECURITY DEFINER</tspan></text>
+  <rect x="300" y="376" width="144" height="17" rx="4" fill="#064E3B"/>
+  <text x="372" y="388" text-anchor="middle" class="font tiny" fill="#6EE7B7">WRITE PATH · pe-hdb-rw</text>
+
+  <!-- Entra token dotted arrows into ACA & Agents -->
+  <path d="M 204 205 L 402 205 L 402 230" fill="none" stroke="#60A5FA" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#arrowBlue)"/>
+  <text x="304" y="199" text-anchor="middle" class="font tiny" fill="#93C5FD">token</text>
+  <path d="M 204 222 L 266 222 L 266 540 L 272 540" fill="none" stroke="#60A5FA" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#arrowBlue)"/>
+
+  <!-- Step (1) & (8) arrows from Browser -> FastAPI -->
+  <path d="M 204 452 L 232 452 L 232 296 L 280 296" fill="none" stroke="#34D399" stroke-width="2" marker-end="url(#arrowEmerald)"/>
+  <circle cx="232" cy="390" r="10" fill="#34D399"/>
+  <text x="232" y="394" text-anchor="middle" class="font stepNum">1</text>
+  <rect x="148" y="370" width="72" height="16" rx="4" fill="#064E3B"/>
+  <text x="184" y="381" text-anchor="middle" class="font" font-size="8.6" font-weight="700" fill="#A7F3D0">submit fault</text>
+
+  <path d="M 204 494 L 244 494 L 244 338 L 280 338" fill="none" stroke="#34D399" stroke-width="2" marker-end="url(#arrowEmerald)"/>
+  <circle cx="244" cy="462" r="10" fill="#34D399"/>
+  <text x="244" y="466" text-anchor="middle" class="font stepNum">8</text>
+  <rect x="158" y="476" width="60" height="16" rx="4" fill="#064E3B"/>
+  <text x="188" y="487" text-anchor="middle" class="font" font-size="8.6" font-weight="700" fill="#A7F3D0">approve</text>
+
+  <!-- Step (4) invoke & Step (6) diagnosis between snet-aca and snet-agents -->
+  <line x1="364" y1="400" x2="364" y2="508" stroke="#FBBF24" stroke-width="2" marker-end="url(#arrowAmber)"/>
+  <circle cx="364" cy="454" r="10" fill="#FBBF24"/>
+  <text x="364" y="458" text-anchor="middle" class="font stepNum">4</text>
+  <text x="378" y="450" class="font tiny" fill="#FDE68A">invoke</text>
+  <text x="378" y="463" class="font" font-size="8.5" fill="#94A3B8">(Foundry Consumer)</text>
+
+  <line x1="560" y1="508" x2="560" y2="400" stroke="#FBBF24" stroke-width="2" marker-end="url(#arrowAmber)"/>
+  <circle cx="560" cy="454" r="10" fill="#FBBF24"/>
+  <text x="560" y="458" text-anchor="middle" class="font stepNum">6</text>
+  <text x="574" y="450" class="font tiny" fill="#FDE68A">diagnosis</text>
+  <text x="574" y="463" class="font" font-size="8.5" fill="#94A3B8">(structured data)</text>
+
+  <!-- snet-agents -->
+  <rect x="258" y="492" width="410" height="236" rx="10" fill="#13213B" stroke="#FBBF24" stroke-width="1.15" stroke-dasharray="5 3"/>
+  <text x="274" y="513" class="mono tiny" fill="#FDE68A">snet-agents · Foundry Agent Network Injection</text>
+
+  <!-- Hosted Agent A -->
+  <rect x="276" y="532" width="180" height="148" rx="9" fill="#172440" stroke="#38BDF8" stroke-width="1.35"/>
+  <rect x="276" y="532" width="180" height="28" rx="9" fill="#0C4A6E"/>
+  <rect x="276" y="548" width="180" height="12" fill="#0C4A6E"/>
+  <text x="366" y="550" text-anchor="middle" class="font cardTitleSm" fill="#BAE6FD">Hosted Agent A</text>
+  <text x="366" y="578" text-anchor="middle" class="font cardTitle" fill="#F8FAFC">fault-desk</text>
+  <text x="366" y="598" text-anchor="middle" class="font bodySm">Hybrid search + graph</text>
+  <text x="366" y="613" text-anchor="middle" class="font bodySm">root-cause diagnosis</text>
+  <rect x="292" y="628" width="148" height="20" rx="4" fill="#083344"/>
+  <text x="366" y="641" text-anchor="middle" class="mono tiny" fill="#7DD3FC">role: agent_read</text>
+  <text x="366" y="667" text-anchor="middle" class="font" font-size="8.6" fill="#94A3B8">READ-ONLY · pe-hdb-ro</text>
+
+  <!-- Hosted Agent B -->
+  <rect x="472" y="532" width="180" height="148" rx="9" fill="#172440" stroke="#A78BFA" stroke-width="1.35"/>
+  <rect x="472" y="532" width="180" height="28" rx="9" fill="#312E81"/>
+  <rect x="472" y="548" width="180" height="12" fill="#312E81"/>
+  <text x="562" y="550" text-anchor="middle" class="font cardTitleSm" fill="#DDD6FE">Hosted Agent B</text>
+  <text x="562" y="578" text-anchor="middle" class="font cardTitle" fill="#F8FAFC">parts-planner</text>
+  <text x="562" y="598" text-anchor="middle" class="font bodySm">Stock, substitutes &amp;</text>
+  <text x="562" y="613" text-anchor="middle" class="font bodySm">1 pending proposal</text>
+  <rect x="488" y="628" width="148" height="20" rx="4" fill="#2E1065"/>
+  <text x="562" y="641" text-anchor="middle" class="mono tiny" fill="#C4B5FD">role: agent_propose</text>
+  <text x="562" y="667" text-anchor="middle" class="font" font-size="8.6" fill="#94A3B8">NO TABLE INSERT/UPDATE</text>
+
+  <!-- Responses API label upward to Foundry Project -->
+  <path d="M 652 570 L 674 570 L 674 188 L 704 188" fill="none" stroke="#A78BFA" stroke-width="1.6" marker-end="url(#arrowPurple)"/>
+  <text x="662" y="708" text-anchor="end" class="font tiny" fill="#C4B5FD">Both agents call Foundry Responses API ↑</text>
+
+  <!-- snet-pe -->
+  <rect x="258" y="750" width="410" height="156" rx="10" fill="#0D2428" stroke="#34D399" stroke-width="1.2" stroke-dasharray="5 3"/>
+  <text x="274" y="772" class="mono tiny" fill="#6EE7B7">snet-pe · Private Endpoints (Zero Public Network)</text>
+
+  <rect x="276" y="790" width="180" height="96" rx="9" fill="#0A1F25" stroke="#34D399" stroke-width="1.35"/>
+  <text x="366" y="818" text-anchor="middle" class="mono cardTitle" fill="#A7F3D0">pe-hdb-rw</text>
+  <text x="366" y="838" text-anchor="middle" class="font bodySm">Read-Write Primary</text>
+  <text x="366" y="854" text-anchor="middle" class="font bodySm">Compute Endpoint</text>
+  <text x="366" y="874" text-anchor="middle" class="font tiny" fill="#6EE7B7">api_writer / agent_propose</text>
+
+  <rect x="472" y="790" width="180" height="96" rx="9" fill="#0A1F25" stroke="#38BDF8" stroke-width="1.35"/>
+  <text x="562" y="818" text-anchor="middle" class="mono cardTitle" fill="#BAE6FD">pe-hdb-ro</text>
+  <text x="562" y="838" text-anchor="middle" class="font bodySm">Read-Only Replica</text>
+  <text x="562" y="854" text-anchor="middle" class="font bodySm">Compute Pool Endpoint</text>
+  <text x="562" y="874" text-anchor="middle" class="font tiny" fill="#7DD3FC">agent_read (Isolated QPS)</text>
+
+  <!-- ========================================================= -->
+  <!-- TOP-RIGHT: EXTERNAL MICROSOFT FOUNDRY PROJECT             -->
+  <!-- ========================================================= -->
+  <g filter="url(#softShadow)">
+    <rect x="706" y="150" width="848" height="68" rx="11" fill="#1E1B4B" stroke="#A78BFA" stroke-width="1.35"/>
+    <text x="728" y="178" class="font cardTitle" fill="#EDE9FE">Microsoft Foundry Project — <tspan class="mono" fill="#C4B5FD">gpt-5.4</tspan> Deployment (Agent Reasoning &amp; Tool Choice)</text>
+    <text x="728" y="199" class="font bodySm">Powers Hosted Agents A &amp; B via Responses API — kept separate from HorizonDB AI Model Management so multi-turn agent loops never stall DB compute.</text>
+    <rect x="1408" y="164" width="130" height="22" rx="6" fill="#0F172A" stroke="#A78BFA" stroke-width="0.9"/>
+    <text x="1473" y="179" text-anchor="middle" class="font tiny" fill="#DDD6FE">EXTERNAL TO DB</text>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- MAIN RIGHT: AZURE HORIZONDB CLUSTER (x=706..1554, 232..926)-->
+  <!-- ========================================================= -->
+  <g filter="url(#softShadow)">
+    <rect x="706" y="232" width="848" height="694" rx="13" fill="url(#hdbGrad)" stroke="#38BDF8" stroke-width="1.6"/>
+  </g>
+  <rect x="706" y="232" width="848" height="36" rx="13" fill="#0F2C4C"/>
+  <rect x="706" y="254" width="848" height="14" fill="#0F2C4C"/>
+  <text x="726" y="255" class="font zoneTitle" fill="#BAE6FD">AZURE HORIZONDB CLUSTER · POSTGRESQL 17 · DATABASE <tspan class="mono" fill="#FDE68A">postgres</tspan></text>
+  <text x="1536" y="255" text-anchor="end" class="font tiny" fill="#7DD3FC">Example: 1 Node × 2 vCores · Scale-Out Read Pools</text>
+
+  <!-- STEP 2 -> INTAKE -> STEP 3 -> PIPELINE (y=282..374) -->
+  <rect x="726" y="284" width="222" height="76" rx="9" fill="#0E2623" stroke="#34D399" stroke-width="1.3"/>
+  <text x="837" y="308" text-anchor="middle" class="mono cardTitleSm" fill="#A7F3D0">ops.submit_fault_report</text>
+  <text x="837" y="328" text-anchor="middle" class="font tiny" fill="#6EE7B7">SECURITY DEFINER</text>
+  <text x="837" y="346" text-anchor="middle" class="font bodySm">Validates &amp; persists raw report</text>
+
+  <path d="M 644 274 L 694 274 L 694 322 L 724 322" fill="none" stroke="#34D399" stroke-width="2" marker-end="url(#arrowEmerald)"/>
+  <circle cx="694" cy="300" r="10" fill="#34D399"/>
+  <text x="694" y="304" text-anchor="middle" class="font stepNum">2</text>
+  <text x="702" y="289" class="font tiny" fill="#6EE7B7">intake</text>
+
+  <line x1="948" y1="322" x2="988" y2="322" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrowCyan)"/>
+
+  <rect x="992" y="284" width="188" height="76" rx="9" fill="#132642" stroke="#38BDF8" stroke-width="1.3"/>
+  <text x="1086" y="311" text-anchor="middle" class="mono cardTitleSm" fill="#BAE6FD">ops.fault_reports</text>
+  <text x="1086" y="331" text-anchor="middle" class="font bodySm">OLTP source table</text>
+  <text x="1086" y="347" text-anchor="middle" class="font tiny" fill="#94A3B8">WAL-backed ACID durability</text>
+
+  <line x1="1180" y1="322" x2="1248" y2="322" stroke="#A78BFA" stroke-width="2" marker-end="url(#arrowPurple)"/>
+  <circle cx="1212" cy="308" r="10" fill="#A78BFA"/>
+  <text x="1212" y="312" text-anchor="middle" class="font stepNum">3</text>
+  <text x="1212" y="337" text-anchor="middle" class="font tiny" fill="#C4B5FD">on_change</text>
+
+  <rect x="1252" y="284" width="282" height="76" rx="9" fill="#211A47" stroke="#A78BFA" stroke-width="1.4"/>
+  <text x="1393" y="307" text-anchor="middle" class="font cardTitleSm" fill="#EDE9FE">azure_ai pipeline: <tspan class="mono">fault_pipeline</tspan></text>
+  <text x="1393" y="327" text-anchor="middle" class="font bodySm">on_change + <tspan class="mono" fill="#CBD5E1">pg_cron</tspan> catch-up</text>
+  <text x="1393" y="345" text-anchor="middle" class="font tiny" fill="#6EE7B7">Executes durably on pg_durable</text>
+
+  <!-- AI MODEL MANAGEMENT (AIMM) BOX (y=380..576) -->
+  <rect x="726" y="380" width="808" height="196" rx="11" fill="url(#aimmGrad)" stroke="#A78BFA" stroke-width="1.4"/>
+  <text x="744" y="403" class="font cardTitle" fill="#DDD6FE">AI Model Management (AIMM) — Managed Models · Keyless · <tspan class="mono" fill="#FDE68A">database postgres</tspan> Only</text>
+
+  <!-- 3 Model Cards -->
+  <rect x="744" y="418" width="388" height="44" rx="7" fill="#111A36" stroke="#A78BFA" stroke-width="1"/>
+  <text x="760" y="437" class="mono cardTitleSm" fill="#C4B5FD">default-chat: gpt-5.4</text>
+  <text x="760" y="453" class="font bodySm">Structured field extraction inside SQL pipelines</text>
+
+  <rect x="744" y="470" width="388" height="44" rx="7" fill="#111A36" stroke="#38BDF8" stroke-width="1"/>
+  <text x="760" y="489" class="mono cardTitleSm" fill="#7DD3FC">default-embedding: text-embedding-3-small</text>
+  <text x="760" y="505" class="font bodySm">1536 dims · Powers semantic vector search</text>
+
+  <rect x="744" y="522" width="388" height="44" rx="7" fill="#111A36" stroke="#34D399" stroke-width="1"/>
+  <text x="760" y="541" class="mono cardTitleSm" fill="#6EE7B7">default-reranker: Cohere-rerank-v4.0-fast</text>
+  <text x="760" y="557" class="font bodySm">Cross-encoder · Reorders fused top-30 candidates</text>
+
+  <!-- Pipeline steps explanation on right side of AIMM -->
+  <rect x="1152" y="418" width="364" height="44" rx="7" fill="#1C1940" stroke="#64748B" stroke-width="0.8"/>
+  <text x="1166" y="437" class="mono tiny" fill="#DDD6FE">ai.extract_step(transcript)</text>
+  <text x="1166" y="452" class="font bodySm">component, symptom, error_code, part_numbers</text>
+
+  <rect x="1152" y="470" width="364" height="44" rx="7" fill="#0F2640" stroke="#64748B" stroke-width="0.8"/>
+  <text x="1166" y="489" class="mono tiny" fill="#BAE6FD">ai.embed_step(transcript)</text>
+  <text x="1166" y="504" class="font bodySm">Generates 1536-d vector automatically on write</text>
+
+  <rect x="1152" y="522" width="364" height="44" rx="7" fill="#0D2C26" stroke="#34D399" stroke-width="0.9"/>
+  <text x="1166" y="541" class="font tiny" fill="#A7F3D0">PIPELINE OUTPUT → ENRICHED ROW</text>
+  <text x="1166" y="556" class="font bodySm">Columns + vector persisted in <tspan class="mono" fill="#6EE7B7">ops.fault_search</tspan></text>
+
+  <line x1="1132" y1="440" x2="1150" y2="440" stroke="#A78BFA" stroke-width="1.5" marker-end="url(#arrowPurple)"/>
+  <line x1="1132" y1="492" x2="1150" y2="492" stroke="#38BDF8" stroke-width="1.5" marker-end="url(#arrowCyan)"/>
+  <line x1="1393" y1="360" x2="1393" y2="416" stroke="#A78BFA" stroke-width="1.8" marker-end="url(#arrowPurple)"/>
+
+  <!-- HYBRID + GRAPH RETRIEVAL TIER (y=594..782) -->
+  <rect x="726" y="594" width="346" height="186" rx="10" fill="#132642" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="744" y="618" class="font cardTitle" fill="#BAE6FD">Typed Read Functions (pe-hdb-ro)</text>
+  <text x="744" y="642" class="mono bodySm" fill="#E2E8F0">• search_faults(query_text)</text>
+  <text x="744" y="661" class="mono bodySm" fill="#E2E8F0">• faults_by_error_code(code)</text>
+  <text x="744" y="680" class="mono bodySm" fill="#E2E8F0">• part_options(component_id)</text>
+  <text x="744" y="699" class="mono bodySm" fill="#E2E8F0">• part_availability(part_id)</text>
+  <text x="744" y="718" class="mono bodySm" fill="#E2E8F0">• component_parts_graph(id)</text>
+  <rect x="744" y="732" width="310" height="34" rx="6" fill="#0B1930" stroke="#38BDF8" stroke-width="0.9"/>
+  <text x="756" y="747" class="font tiny" fill="#7DD3FC">ai.embed(query) → hybrid fusion top 30</text>
+  <text x="756" y="760" class="font tiny" fill="#6EE7B7">→ ai.rank(default-reranker) cross-encoder</text>
+
+  <!-- Step (5) arrow from Agents -> Typed Read Functions -->
+  <path d="M 652 642 L 694 642 L 694 686 L 724 686" fill="none" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrowCyan)"/>
+  <circle cx="694" cy="664" r="10" fill="#38BDF8"/>
+  <text x="694" y="668" text-anchor="middle" class="font stepNum">5</text>
+
+  <!-- ops.fault_search -->
+  <rect x="1116" y="594" width="418" height="88" rx="10" fill="#10253B" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="1136" y="618" class="mono cardTitle" fill="#7DD3FC">ops.fault_search</text>
+  <text x="1136" y="639" class="font body">• <tspan font-weight="700" fill="#F8FAFC">DiskANN</tspan> vector index (1536d + advanced filtering)</text>
+  <text x="1136" y="657" class="font body">• <tspan font-weight="700" fill="#F8FAFC">pg_textsearch</tspan> BM25 full-text lexical index</text>
+  <text x="1136" y="674" class="font body">• <tspan font-weight="700" fill="#F8FAFC">B-tree</tspan> index on <tspan class="mono">error_code</tspan> &amp; structured keys</text>
+
+  <line x1="1072" y1="638" x2="1114" y2="638" stroke="#38BDF8" stroke-width="1.8" marker-end="url(#arrowCyan)"/>
+  <line x1="1468" y1="566" x2="1468" y2="592" stroke="#34D399" stroke-width="1.8" marker-end="url(#arrowEmerald)"/>
+
+  <!-- Apache AGE Graph -->
+  <rect x="1116" y="694" width="418" height="86" rx="10" fill="#1B1940" stroke="#A78BFA" stroke-width="1.4"/>
+  <text x="1136" y="718" class="font cardTitle" fill="#DDD6FE">Apache AGE Property Graph — <tspan class="mono">parts_graph</tspan></text>
+  <text x="1136" y="740" class="font body">• GraphRAG traversal via Cypher + SQL:</text>
+  <text x="1146" y="758" class="mono tiny" fill="#C4B5FD">USES · SUPPLIED_BY · SUBSTITUTED_BY</text>
+  <text x="1136" y="772" class="font bodySm">Rebuilt cleanly from transactional core tables</text>
+
+  <line x1="1072" y1="736" x2="1114" y2="736" stroke="#A78BFA" stroke-width="1.8" marker-end="url(#arrowPurple)"/>
+
+  <!-- GOVERNED TRANSACTIONAL CORE (y=798..910) -->
+  <rect x="726" y="798" width="346" height="110" rx="10" fill="#0E2823" stroke="#34D399" stroke-width="1.4"/>
+  <text x="744" y="821" class="font cardTitle" fill="#A7F3D0">SECURITY DEFINER Mutation Functions</text>
+  <text x="744" y="844" class="mono bodySm" fill="#F8FAFC">• propose_repair() <tspan fill="#94A3B8">(agent_propose)</tspan></text>
+  <text x="744" y="864" class="mono bodySm" fill="#F8FAFC">• record_decision() <tspan fill="#94A3B8">(api_writer)</tspan></text>
+  <text x="744" y="884" class="mono bodySm" fill="#F8FAFC">• approve_and_reserve() <tspan fill="#94A3B8">(api_writer)</tspan></text>
+  <text x="744" y="901" class="font tiny" fill="#6EE7B7">Typed validation · Zero raw agent table writes</text>
+
+  <line x1="1072" y1="853" x2="1114" y2="853" stroke="#34D399" stroke-width="2" marker-end="url(#arrowEmerald)"/>
+
+  <rect x="1116" y="798" width="418" height="110" rx="10" fill="#10213A" stroke="#60A5FA" stroke-width="1.4"/>
+  <text x="1136" y="821" class="font cardTitle" fill="#BAE6FD">Transactional Core (ACID PostgreSQL 17)</text>
+  <text x="1136" y="844" class="mono bodySm" fill="#E2E8F0">repair_proposals · approvals · inventory</text>
+  <text x="1136" y="864" class="mono bodySm" fill="#E2E8F0">reservations · work_orders · audit_log</text>
+  <text x="1136" y="888" class="font bodySm">Single atomic commit binds agent proposal +</text>
+  <text x="1136" y="902" class="font bodySm">human decision + reservation + immutable audit row.</text>
+
+  <!-- Step (7) one pending proposal & Step (9) record_decision -->
+  <path d="M 652 682 L 694 682 L 694 834 L 724 834" fill="none" stroke="#FBBF24" stroke-width="1.8" marker-end="url(#arrowAmber)"/>
+  <circle cx="694" cy="796" r="10" fill="#FBBF24"/>
+  <text x="694" y="800" text-anchor="middle" class="font stepNum">7</text>
+
+  <path d="M 644 368 L 694 368 L 694 878 L 724 878" fill="none" stroke="#34D399" stroke-width="2" marker-end="url(#arrowEmerald)"/>
+  <circle cx="694" cy="878" r="10" fill="#34D399"/>
+  <text x="694" y="882" text-anchor="middle" class="font stepNum">9</text>
+
+  <!-- Subtle rebuild arrow core -> AGE graph -->
+  <line x1="1325" y1="798" x2="1325" y2="782" stroke="#A78BFA" stroke-width="1.5" stroke-dasharray="3 2" marker-end="url(#arrowPurple)"/>
+
+  <!-- ========================================================= -->
+  <!-- BOTTOM 3-COLUMN SUMMARY STRIP (y=956..1064)               -->
+  <!-- ========================================================= -->
+  <g filter="url(#softShadow)">
+    <rect x="28" y="956" width="500" height="108" rx="12" fill="#111C33" stroke="#38BDF8" stroke-width="1.3"/>
+    <rect x="28" y="956" width="500" height="6" rx="3" fill="#38BDF8"/>
+    <text x="48" y="984" class="font cardTitle" fill="#7DD3FC">1. Single-Engine Consolidation</text>
+    <text x="48" y="1006" class="font body">• One PostgreSQL 17 engine unites <tspan font-weight="700" fill="#F8FAFC">OLTP + DiskANN</tspan></text>
+    <text x="58" y="1023" class="font body"><tspan font-weight="700" fill="#F8FAFC">+ BM25 + Apache AGE Graph + AI Pipelines</tspan>.</text>
+    <text x="48" y="1044" class="font bodySm">Eliminates separate vector DBs &amp; brittle sync ETL jobs.</text>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <rect x="550" y="956" width="500" height="108" rx="12" fill="#111C33" stroke="#34D399" stroke-width="1.3"/>
+    <rect x="550" y="956" width="500" height="6" rx="3" fill="#34D399"/>
+    <text x="570" y="984" class="font cardTitle" fill="#6EE7B7">2. Keyless Least-Privilege Security</text>
+    <text x="570" y="1006" class="font body">• Split <tspan class="mono" fill="#BAE6FD">agent_read</tspan> (<tspan class="mono">pe-hdb-ro</tspan>), <tspan class="mono" fill="#C4B5FD">agent_propose</tspan>,</text>
+    <text x="580" y="1023" class="font body">&amp; <tspan class="mono" fill="#6EE7B7">api_writer</tspan> behind <tspan class="mono">SECURITY DEFINER</tspan> functions.</text>
+    <text x="570" y="1044" class="font bodySm">Zero static DB passwords · Human PKCE required to reserve.</text>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <rect x="1072" y="956" width="500" height="108" rx="12" fill="#111C33" stroke="#A78BFA" stroke-width="1.3"/>
+    <rect x="1072" y="956" width="500" height="6" rx="3" fill="#A78BFA"/>
+    <text x="1092" y="984" class="font cardTitle" fill="#C4B5FD">3. When to Use HorizonDB vs. Alternatives</text>
+    <text x="1092" y="1006" class="font body">• <tspan font-weight="700" fill="#F8FAFC">HorizonDB:</tspan> Transactional + RAG + Graph in Azure.</text>
+    <text x="1092" y="1023" class="font body">• <tspan font-weight="700" fill="#F8FAFC">Foundry IQ:</tspan> SharePoint/OneLake doc ACL trimming.</text>
+    <text x="1092" y="1044" class="font bodySm"><tspan font-weight="700" fill="#CBD5E1">CloudNativePG:</tspan> Sovereign K8s / multi-cloud portability.</text>
+  </g>
+
+  <!-- Footer bar (y=1074..1096, bottom_pad=24) -->
+  <rect x="28" y="1074" width="1544" height="22" rx="6" fill="#0B1324" stroke="#1E293B" stroke-width="0.9"/>
+  <text x="44" y="1089" class="font tiny" fill="#94A3B8">nubenetes.com/databases/ · Azure HorizonDB Unified PostgreSQL 17, Hybrid DiskANN + BM25, Apache AGE Graph &amp; Keyless AI Model Management</text>
+  <text x="1556" y="1089" text-anchor="end" class="font tiny" fill="#64748B">PostgreSQL 17 · DiskANN · pg_textsearch · pg_durable · Apache AGE · Microsoft Foundry</text>
+</svg>
