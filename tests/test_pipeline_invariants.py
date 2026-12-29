@@ -1975,6 +1975,28 @@ class TestPipelineInvariants(unittest.TestCase):
         self.assertIn(expected_v1, v1_idx)
         self.assertIn(expected_v2, v2_idx)
 
+    def test_v2_optimizer_slugify_matches_markdown_without_markdown_import(self):
+        from markdown.extensions.toc import slugify as md_slugify
+        from src.v2_optimizer import _slugify_toc_heading
+
+        with open(os.path.join(REPO_ROOT, "src", "v2_optimizer.py"), "r", encoding="utf-8") as f:
+            src_txt = f.read()
+        self.assertIsNone(
+            re.search(r"^\s*(?:from\s+markdown\b|import\s+markdown\b)", src_txt, re.MULTILINE),
+            "src/v2_optimizer.py must not import third-party 'markdown' (absent on slim 04.1/04.2/01.3/01.4 CI runners)",
+        )
+
+        samples = [
+            "Architectural Blueprint: Snowflake & Iceberg",
+            "Podcasts (Español) — Autenticación Cross-Tenant",
+            "CI/CD & GitOps: 2026 -- Production Guide",
+            "žlutý kůň úpěl ďábelské ódy",
+            "Multi-Cloud 3-Tier Security (AWS, Azure, GCP)",
+            "Azure App Service vs. Container Apps vs. AKS?",
+        ]
+        for s in samples:
+            self.assertEqual(_slugify_toc_heading(s, "-"), md_slugify(s, "-"), f"Mismatch for {s!r}")
+
 
 if __name__ == "__main__":
     unittest.main()
