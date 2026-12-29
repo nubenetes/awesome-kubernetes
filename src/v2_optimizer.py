@@ -6,6 +6,7 @@ import json
 import math
 import hashlib
 import asyncio
+import unicodedata
 import yaml
 from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode, quote
 try:
@@ -69,6 +70,13 @@ from src.v2_video_portal import (
     is_short_video,
     to_embed_url,
 )
+
+
+def _slugify_toc_heading(value: str, separator: str = "-") -> str:
+    """Pure-stdlib equivalent of markdown.extensions.toc.slugify (zero third-party deps)."""
+    norm = unicodedata.normalize("NFKD", value).encode("ascii", "ignore").decode("ascii")
+    norm = re.sub(r"[^\w\s-]", "", norm).strip().lower()
+    return re.sub(rf"[{re.escape(separator)}\s]+", separator, norm)
 
 
 def nuclear_strip(text: str) -> str:
@@ -7099,7 +7107,6 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
             md = deduplicate_markdown_headings(md)
 
             if "{{__BP_FIRST_ANCHOR__}}" in md:
-                from markdown.extensions.toc import slugify as _md_slugify
                 _body_for_ids = md.split("\n---\n", 1)[1] if md.startswith("---\n") and "\n---\n" in md else md
                 _in_fence = False
                 _heading_ids = []
@@ -7115,7 +7122,7 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
                         continue
                     _htxt = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", _hm.group(2))
                     _htxt = re.sub(r"[`*_~]", "", _htxt).strip()
-                    _slug = _md_slugify(_htxt, "-")
+                    _slug = _slugify_toc_heading(_htxt, "-")
                     if _slug:
                         _heading_ids.append(_slug)
                 _id_set = set(_heading_ids)
