@@ -1351,6 +1351,369 @@ class TestPRGuardianGates(unittest.TestCase):
 
         asyncio.run(run_cases())
 
+    def test_path_scoped_multi_tenant_blog_keys_isolate_authors(self):
+        from src.pr_guardian import (
+            evaluate_external_anti_abuse_policy,
+            extract_domain_key,
+            is_exempt_reference_domain,
+        )
+
+        self.assertEqual(extract_domain_key("https://medium.com/@alice/helm-schema"), "medium.com/@alice")
+        self.assertEqual(extract_domain_key("https://www.medium.com/@bob/other-post"), "medium.com/@bob")
+        self.assertEqual(extract_domain_key("https://medium.com/netflix-techblog/post-1"), "medium.com/netflix-techblog")
+        self.assertEqual(extract_domain_key("https://dev.to/alice/k8s-tips"), "dev.to/alice")
+        self.assertEqual(extract_domain_key("https://substack.com/@carol/notes-1"), "substack.com/@carol")
+        self.assertEqual(extract_domain_key("https://hashnode.com/@dave/guide"), "hashnode.com/@dave")
+        self.assertEqual(extract_domain_key("https://medium.com/tag/kubernetes"), "medium.com")
+        self.assertFalse(is_exempt_reference_domain("medium.com/@alice"))
+        self.assertFalse(is_exempt_reference_domain("dev.to/alice"))
+
+        # Different Medium authors are isolated; Alice is NOT blocked by 1,199 unrelated medium.com links
+        ok_alice, reasons_alice = evaluate_external_anti_abuse_policy(
+            [{"url": "https://medium.com/@alice/helm-guide"}],
+            count_repo_domain_fn=lambda keys: {"medium.com/@alice": 0, "medium.com": 1199},
+        )
+        self.assertTrue(ok_alice, f"New Medium author should not be blocked by global medium.com count: {reasons_alice}")
+
+        # Same Medium author twice in 1 PR -> declined
+        ok_dup, reasons_dup = evaluate_external_anti_abuse_policy(
+            [
+                {"url": "https://medium.com/@alice/post-1"},
+                {"url": "https://medium.com/@alice/post-2"},
+            ],
+            count_repo_domain_fn=lambda _: {"medium.com/@alice": 0},
+        )
+        self.assertFalse(ok_dup)
+        self.assertTrue(any("medium.com/@alice" in r and "2 times" in r for r in reasons_dup))
+
+        # Same DEV author already has 3 curated links -> declined
+        ok_cap, reasons_cap = evaluate_external_anti_abuse_policy(
+            [{"url": "https://dev.to/alice/post-4"}],
+            count_repo_domain_fn=lambda _: {"dev.to/alice": 3},
+        )
+        self.assertFalse(ok_cap)
+        self.assertTrue(any("dev.to/alice" in r and "already has **3**" in r for r in reasons_cap))
+
+    def test_self_owned_github_namespace_cap_and_fast_track_traction_gate(self):
+        from datetime import datetime, timedelta, timezone
+        from src.pr_guardian import (
+            evaluate_external_anti_abuse_policy,
+            extract_github_owner_repo,
+        )
+
+        self.assertEqual(extract_github_owner_repo("https://github.com/Alice/MyTool.git"), ("alice", "mytool"))
+        self.assertIsNone(extract_github_owner_repo("https://github.com/topics/kubernetes"))
+
+        # 2 self-owned repos in same PR -> declined
+        ok_self_pr, reasons_self_pr = evaluate_external_anti_abuse_policy(
+            [
+                {"url": "https://github.com/spammer/repo-a"},
+                {"url": "https://github.com/spammer/repo-b"},
+            ],
+            count_repo_domain_fn=lambda _: {},
+            author_login="spammer",
+            count_gh_owner_fn=lambda _: {"spammer": 0},
+        )
+        self.assertFalse(ok_self_pr)
+        self.assertTrue(any("github.com/spammer" in r and "2 times" in r for r in reasons_self_pr))
+
+        # Author already has 3 self-owned repos in docs/ -> declined
+        ok_self_cap, reasons_self_cap = evaluate_external_anti_abuse_policy(
+            [{"url": "https://github.com/spammer/repo-4"}],
+            count_repo_domain_fn=lambda _: {},
+            author_login="Spammer",
+            count_gh_owner_fn=lambda _: {"spammer": 3},
+        )
+        self.assertFalse(ok_self_cap)
+        self.assertTrue(any("already has **3**" in r for r in reasons_self_cap))
+
+        # Third-party GitHub org repos stay exempt even when submitting multiple in 1 PR
+        ok_third_party, reasons_third_party = evaluate_external_anti_abuse_policy(
+            [
+                {"url": "https://github.com/kubernetes/enhancements"},
+                {"url": "https://github.com/kubernetes/website"},
+            ],
+            count_repo_domain_fn=lambda _: {},
+            author_login="spammer",
+            count_gh_owner_fn=lambda _: {"spammer": 5},
+        )
+        self.assertTrue(ok_third_party, f"Third-party GitHub repos must stay exempt: {reasons_third_party}")
+
+        # Gate 2 fast-track traction: <15 stars or <30 days age held open
+        recent_iso = (datetime.now(timezone.utc) - timedelta(days=5)).strftime("%Y-%m-%dT%H:%M:%SZ")
+        old_iso = (datetime.now(timezone.utc) - timedelta(days=120)).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+        def gh_handler(request: httpx.Request) -> httpx.Response:
+            u = str(request.url)
+            if u == "https://api.github.com/repos/spammer/low-stars":
+                return httpx.Response(
+                    200,
+                    json={
+                        "archived": False,
+                        "disabled": False,
+                        "stargazers_count": 3,
+                        "pushed_at": recent_iso,
+                        "created_at": old_iso,
+                        "license": {"spdx_id": "MIT"},
+                    },
+                )
+            if u == "https://api.github.com/repos/spammer/brand-new":
+                return httpx.Response(
+                    200,
+                    json={
+                        "archived": False,
+                        "disabled": False,
+                        "stargazers_count": 42,
+                        "pushed_at": recent_iso,
+                        "created_at": recent_iso,
+                        "license": {"spdx_id": "MIT"},
+                    },
+                )
+            if u == "https://api.github.com/repos/spammer/adopted":
+                return httpx.Response(
+                    200,
+                    json={
+                        "archived": False,
+                        "disabled": False,
+                        "stargazers_count": 42,
+                        "pushed_at": recent_iso,
+                        "created_at": old_iso,
+                        "license": {"spdx_id": "MIT"},
+                    },
+                )
+            return httpx.Response(200, headers={"content-type": "text/html"}, text="<html><title>Repo</title><body>ok</body></html>")
+
+        async def run_traction():
+            async with httpx.AsyncClient(transport=httpx.MockTransport(gh_handler), follow_redirects=True) as client:
+                ok_low, msg_low, _ = await verify_url_and_extract_ground_truth(
+                    "https://github.com/spammer/low-stars", gh_token="fake", http_client=client
+                )
+                self.assertFalse(ok_low)
+                self.assertIn("15 stars", msg_low)
+
+                ok_new, msg_new, _ = await verify_url_and_extract_ground_truth(
+                    "https://github.com/spammer/brand-new", gh_token="fake", http_client=client
+                )
+                self.assertFalse(ok_new)
+                self.assertIn("30 days", msg_new)
+
+                ok_ok, _, _ = await verify_url_and_extract_ground_truth(
+                    "https://github.com/spammer/adopted", gh_token="fake", http_client=client
+                )
+                self.assertTrue(ok_ok)
+
+        asyncio.run(run_traction())
+
+    def test_post_redirect_domain_cap_closes_pr_before_gate3(self):
+        import base64
+        from types import SimpleNamespace
+        from unittest.mock import AsyncMock
+        from src.pr_guardian import DECLINED_LABEL, evaluate_single_pr
+
+        helm_doc = (
+            "# Helm\n\n"
+            "## Helm\n\n"
+            "- [Helm Official Docs](https://helm.sh/docs/) - Official documentation for Helm.\n"
+            "- [Bridge Post](https://fresh-bridge.example/helm-guide) - Practical Helm values schema validation guide and testing layers.\n"
+        )
+        patch_txt = (
+            "@@ -5,1 +5,2 @@\n"
+            " - [Helm Official Docs](https://helm.sh/docs/) - Official documentation for Helm.\n"
+            "+- [Bridge Post](https://fresh-bridge.example/helm-guide) - Practical Helm values schema validation guide and testing layers.\n"
+        )
+        head_sha = "d" * 40
+
+        class FakePR:
+            def __init__(self):
+                self.number = 912
+                self.title = "Add bridge link"
+                self.body = ""
+                self.state = "open"
+                self.draft = False
+                self.base = SimpleNamespace(ref="master")
+                self.head = SimpleNamespace(
+                    sha=head_sha,
+                    ref="bridge",
+                    label="sneaky:bridge",
+                    repo=SimpleNamespace(full_name="sneaky/awesome-kubernetes"),
+                )
+                self.user = SimpleNamespace(login="sneaky", type="User")
+                self.mergeable = True
+                self._labels = []
+                self._comments = []
+
+            def get_labels(self):
+                return [SimpleNamespace(name=n) for n in self._labels]
+
+            def add_to_labels(self, n):
+                if n not in self._labels:
+                    self._labels.append(n)
+
+            def remove_from_labels(self, n):
+                if n in self._labels:
+                    self._labels.remove(n)
+
+            def get_issue_comments(self):
+                return list(self._comments)
+
+            def create_issue_comment(self, body):
+                self._comments.append(SimpleNamespace(body=body))
+
+            def get_reviews(self):
+                return []
+
+            def get_files(self):
+                return [
+                    SimpleNamespace(
+                        filename="docs/helm.md",
+                        status="modified",
+                        additions=1,
+                        deletions=0,
+                        patch=patch_txt,
+                    )
+                ]
+
+            def edit(self, state=None):
+                if state:
+                    self.state = state
+
+        class FakeRepo:
+            def get_labels(self):
+                return [SimpleNamespace(name=DECLINED_LABEL)]
+
+            def get_contents(self, path, ref=None):
+                return SimpleNamespace(content=base64.b64encode(helm_doc.encode("utf-8")).decode("utf-8"))
+
+            def get_pulls(self, **kwargs):
+                return []
+
+        def fake_domain_counter(keys):
+            return {k: (3 if k == "capped-blog.example" else 0) for k in keys}
+
+        pr = FakePR()
+        repo = FakeRepo()
+
+        async def run_redirect_test():
+            with (
+                patch("src.pr_guardian.count_domain_occurrences_in_docs", side_effect=fake_domain_counter),
+                patch("src.pr_guardian.collect_all_docs_urls_map", return_value={}),
+                patch(
+                    "src.pr_guardian.verify_url_and_extract_ground_truth",
+                    new=AsyncMock(
+                        return_value=(
+                            True,
+                            "Verified HTTP 200 OK",
+                            {"http_status": 200, "final_url": "https://capped-blog.example/helm-values-schema/"},
+                        )
+                    ),
+                ),
+                patch(
+                    "src.pr_guardian.verify_semantic_placement",
+                    side_effect=AssertionError("Gate 3 must not run after post-redirect domain cap failure"),
+                ),
+            ):
+                return await evaluate_single_pr(repo, pr, linter_conclusion="success", dry_run=False)
+
+        res = asyncio.run(run_redirect_test())
+        self.assertEqual(res["decision"], "DECLINED_DOMAIN_CAP")
+        self.assertEqual(pr.state, "closed")
+        self.assertIn(DECLINED_LABEL, pr._labels)
+        self.assertIn("capped-blog.example", pr._comments[-1].body)
+
+    def test_gate1_detects_cross_category_and_intra_pr_duplicate_urls(self):
+        helm_doc = (
+            "# Helm\n\n## Helm\n\n"
+            "- [Existing](https://helm.sh/docs/) - Official Helm docs.\n"
+            "- [Cross Dup](https://shared-tool.example/guide) - Deep Kubernetes guide duplicating another category.\n"
+        )
+        patch_cross = (
+            "@@ -5,1 +5,2 @@\n"
+            " - [Existing](https://helm.sh/docs/) - Official Helm docs.\n"
+            "+- [Cross Dup](https://shared-tool.example/guide) - Deep Kubernetes guide duplicating another category.\n"
+        )
+        ok_cross, reasons_cross, _ = parse_and_validate_external_diff(
+            [{"filename": "docs/helm.md", "status": "modified", "patch": patch_cross}],
+            get_head_file_fn=lambda _: helm_doc,
+            get_base_existing_urls_fn=lambda _: {"https://helm.sh/docs"},
+            get_global_existing_urls_fn=lambda: {"https://shared-tool.example/guide": "docs/kubernetes-tools.md"},
+        )
+        self.assertFalse(ok_cross)
+        self.assertTrue(any("docs/kubernetes-tools.md" in r for r in reasons_cross))
+
+        # Intra-PR duplicate across two lines
+        patch_intra = (
+            "@@ -5,1 +5,3 @@\n"
+            " - [Existing](https://helm.sh/docs/) - Official Helm docs.\n"
+            "+- [First Copy](https://new-unique.example/guide) - Deep Kubernetes guide added first time here.\n"
+            "+- [Second Copy](https://new-unique.example/guide) - Deep Kubernetes guide duplicated in same PR.\n"
+        )
+        ok_intra, reasons_intra, _ = parse_and_validate_external_diff(
+            [{"filename": "docs/helm.md", "status": "modified", "patch": patch_intra}],
+            get_head_file_fn=lambda _: helm_doc,
+            get_base_existing_urls_fn=lambda _: {"https://helm.sh/docs"},
+            get_global_existing_urls_fn=lambda: {},
+        )
+        self.assertFalse(ok_intra)
+        self.assertTrue(any("multiple times within this pull request" in r.lower() for r in reasons_intra))
+
+    def test_repeat_auto_declined_policy_cooldown_60d(self):
+        from datetime import datetime, timedelta, timezone
+        from types import SimpleNamespace
+        from src.pr_guardian import DECLINED_LABEL, check_external_author_quota
+
+        now = datetime.now(timezone.utc)
+
+        class CooldownRepo:
+            def __init__(self, pulls):
+                self._pulls = pulls
+
+            def get_pulls(self, **kwargs):
+                return list(self._pulls)
+
+        declined_prs = [
+            SimpleNamespace(
+                number=723,
+                user=SimpleNamespace(login="repeatbot"),
+                created_at=now - timedelta(days=21),
+                merged_at=None,
+                labels=[SimpleNamespace(name=DECLINED_LABEL)],
+            ),
+            SimpleNamespace(
+                number=888,
+                user=SimpleNamespace(login="repeatbot"),
+                created_at=now - timedelta(days=48),
+                merged_at=None,
+                labels=[SimpleNamespace(name=DECLINED_LABEL)],
+            ),
+        ]
+        ok_cd, reasons_cd = check_external_author_quota(
+            CooldownRepo(declined_prs), "repeatbot", current_pr_number=920, now=now
+        )
+        self.assertFalse(ok_cd)
+        self.assertTrue(any("60 days" in r and "2" in r for r in reasons_cd))
+
+        # Declined PRs older than 60 days do not trigger cooldown
+        old_declined = [
+            SimpleNamespace(
+                number=500,
+                user=SimpleNamespace(login="repeatbot"),
+                created_at=now - timedelta(days=70),
+                merged_at=None,
+                labels=[SimpleNamespace(name=DECLINED_LABEL)],
+            ),
+            SimpleNamespace(
+                number=501,
+                user=SimpleNamespace(login="repeatbot"),
+                created_at=now - timedelta(days=10),
+                merged_at=None,
+                labels=[SimpleNamespace(name=DECLINED_LABEL)],
+            ),
+        ]
+        ok_old, reasons_old = check_external_author_quota(
+            CooldownRepo(old_declined), "repeatbot", current_pr_number=921, now=now
+        )
+        self.assertTrue(ok_old, f"Only 1 decline within 60d should pass cooldown: {reasons_old}")
+
 
 if __name__ == "__main__":
     unittest.main()
