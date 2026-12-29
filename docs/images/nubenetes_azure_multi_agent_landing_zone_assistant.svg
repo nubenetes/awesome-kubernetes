@@ -1,0 +1,510 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">Self-Hosted Multi-Agent Azure Landing Zone Assistant Architecture Blueprint</title>
+  <desc id="desc">Dark-slate architecture diagram showing a private multi-agent Azure Landing Zone assistant powered by Microsoft Agent Framework inside Azure Container Apps with a Supervisor router and three specialist agents (Infrastructure, Security, Observability), read-only GitHub MCP and Azure MCP, private Azure AI Search knowledge indexing job, Azure OpenAI via Private Link with Prompt Shields, Azure Client VPN with private Static Web Apps UI, and three zero-secret GitHub Actions OIDC Entra User-Assigned Managed Identities.</desc>
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090E1A"/>
+      <stop offset="52%" stop-color="#0B1324"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0E1D3A"/>
+      <stop offset="55%" stop-color="#112447"/>
+      <stop offset="100%" stop-color="#0D1B36"/>
+    </linearGradient>
+    <linearGradient id="panelGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111C33"/>
+      <stop offset="100%" stop-color="#0D1629"/>
+    </linearGradient>
+    <linearGradient id="mafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#16233E"/>
+      <stop offset="100%" stop-color="#101B31"/>
+    </linearGradient>
+    <linearGradient id="supGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E3A5F"/>
+      <stop offset="100%" stop-color="#272152"/>
+    </linearGradient>
+    <linearGradient id="acaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11283B"/>
+      <stop offset="100%" stop-color="#0E1E30"/>
+    </linearGradient>
+    <linearGradient id="entraGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#172442"/>
+      <stop offset="100%" stop-color="#121C34"/>
+    </linearGradient>
+
+    <filter id="softShadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#A78BFA"/>
+    </marker>
+    <marker id="arrowEmerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#34D399"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#FBBF24"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#60A5FA"/>
+    </marker>
+    <marker id="arrowRose" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#FB7185"/>
+    </marker>
+
+    <style>
+      .font { font-family: Inter, 'Segoe UI', system-ui, -apple-system, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, monospace; }
+      .title { font-size: 27px; font-weight: 800; fill: #F8FAFC; letter-spacing: -0.3px; }
+      .subtitle { font-size: 13.5px; font-weight: 500; fill: #CBD5E1; }
+      .badgeText { font-size: 11px; font-weight: 700; letter-spacing: 0.45px; }
+      .zoneTitle { font-size: 14px; font-weight: 800; fill: #F8FAFC; letter-spacing: 0.3px; }
+      .zoneSub { font-size: 11px; font-weight: 500; fill: #94A3B8; }
+      .cardTitle { font-size: 13px; font-weight: 700; fill: #F8FAFC; }
+      .cardTitleSm { font-size: 12px; font-weight: 700; fill: #F8FAFC; }
+      .body { font-size: 11px; font-weight: 500; fill: #CBD5E1; }
+      .bodySm { font-size: 10.2px; font-weight: 500; fill: #94A3B8; }
+      .stepNum { font-size: 10.5px; font-weight: 800; fill: #090E1A; }
+      .footTitle { font-size: 12.5px; font-weight: 800; fill: #F8FAFC; }
+      .footBody { font-size: 10.6px; font-weight: 500; fill: #CBD5E1; }
+      .tiny { font-size: 9.8px; font-weight: 600; }
+    </style>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#bgGrad)"/>
+
+  <!-- Subtle architectural grid -->
+  <g stroke="#1E293B" stroke-width="0.6" opacity="0.28">
+    <path d="M0 160 H1600 M0 320 H1600 M0 480 H1600 M0 640 H1600 M0 800 H1600 M0 960 H1600"/>
+    <path d="M200 0 V1120 M400 0 V1120 M600 0 V1120 M800 0 V1120 M1000 0 V1120 M1200 0 V1120 M1400 0 V1120"/>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- HEADER BANNER (y=20..104)                                 -->
+  <!-- ========================================================= -->
+  <g filter="url(#softShadow)">
+    <rect x="28" y="20" width="1544" height="84" rx="14" fill="url(#headerGrad)" stroke="#334155" stroke-width="1.4"/>
+    <rect x="28" y="20" width="8" height="84" rx="4" fill="#38BDF8"/>
+  </g>
+  <text x="54" y="54" class="font title">Self-Hosted Multi-Agent Azure Landing Zone Assistant</text>
+  <text x="54" y="79" class="font subtitle">Supervisor Pattern on Microsoft Agent Framework · Private Azure Container Apps · Read-Only Azure &amp; GitHub MCP · Private Link · Zero-Secret GitHub OIDC</text>
+
+  <!-- Header pills -->
+  <g>
+    <rect x="1096" y="34" width="144" height="26" rx="13" fill="#0F2942" stroke="#38BDF8" stroke-width="1.1"/>
+    <text x="1168" y="51" text-anchor="middle" class="font badgeText" fill="#7DD3FC">PRIVATE LINK ONLY</text>
+
+    <rect x="1250" y="34" width="156" height="26" rx="13" fill="#1E1B4B" stroke="#A78BFA" stroke-width="1.1"/>
+    <text x="1328" y="51" text-anchor="middle" class="font badgeText" fill="#C4B5FD">1 SUPERVISOR + 3 AGENTS</text>
+
+    <rect x="1416" y="34" width="140" height="26" rx="13" fill="#064E3B" stroke="#34D399" stroke-width="1.1"/>
+    <text x="1486" y="51" text-anchor="middle" class="font badgeText" fill="#6EE7B7">ZERO CLIENT SECRETS</text>
+
+    <text x="1554" y="83" text-anchor="end" class="font tiny" fill="#94A3B8">NUBENETES ARCHITECTURE BLUEPRINT · MICROSOFT WAF / CAF ALIGNED</text>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- LEFT PLANE: PRIVATE ACCESS & RUNTIME EXECUTION (x=28..890)-->
+  <!-- ========================================================= -->
+  <g filter="url(#softShadow)">
+    <rect x="28" y="120" width="862" height="765" rx="14" fill="url(#panelGrad)" stroke="#1E3A5F" stroke-width="1.5"/>
+  </g>
+  <rect x="28" y="120" width="862" height="38" rx="14" fill="#13223D"/>
+  <rect x="28" y="144" width="862" height="14" fill="#13223D"/>
+  <circle cx="50" cy="139" r="5.5" fill="#38BDF8"/>
+  <text x="64" y="144" class="font zoneTitle">PRIVATE ACCESS &amp; RUNTIME EXECUTION PLANE (9-STEP REQUEST LIFECYCLE)</text>
+  <text x="872" y="143" text-anchor="end" class="font zoneSub">VNet-Injected · No Public Ingress</text>
+
+  <!-- Top Strip: End User -> VPN -> Static Web App -> POST /api/chat -->
+  <g>
+    <!-- End User -->
+    <rect x="48" y="174" width="142" height="72" rx="10" fill="#17253F" stroke="#38BDF8" stroke-width="1.2"/>
+    <circle cx="80" cy="200" r="10" fill="#0EA5E9" opacity="0.22" stroke="#38BDF8" stroke-width="1.3"/>
+    <circle cx="80" cy="197" r="4" fill="#38BDF8"/>
+    <path d="M72 208 C72 202, 88 202, 88 208" fill="none" stroke="#38BDF8" stroke-width="1.4"/>
+    <text x="100" y="201" class="font cardTitleSm">End User</text>
+    <text x="60" y="224" class="font bodySm">Platform / Cloud</text>
+    <text x="60" y="237" class="font bodySm">Architect Query</text>
+
+    <!-- Arrow 1 -->
+    <line x1="190" y1="210" x2="254" y2="210" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrowCyan)"/>
+    <circle cx="220" cy="196" r="10" fill="#38BDF8"/>
+    <text x="220" y="200" text-anchor="middle" class="font stepNum">1</text>
+    <text x="222" y="226" text-anchor="middle" class="font tiny" fill="#7DD3FC">Ask Question</text>
+
+    <!-- Azure Client VPN -->
+    <rect x="258" y="174" width="166" height="72" rx="10" fill="#132638" stroke="#22D3EE" stroke-width="1.2"/>
+    <rect x="272" y="188" width="22" height="22" rx="5" fill="#083344" stroke="#22D3EE" stroke-width="1.1"/>
+    <path d="M278 199 V195 C278 192, 288 192, 288 195 V199 M276 199 H290 V206 H276 Z" fill="none" stroke="#22D3EE" stroke-width="1.2"/>
+    <text x="302" y="202" class="font cardTitleSm">Azure Client VPN</text>
+    <text x="272" y="223" class="font bodySm">Point-to-Site (P2S) Tunnel</text>
+    <text x="272" y="236" class="font bodySm">Entra ID Auth + Private DNS</text>
+
+    <!-- Arrow VPN -> SWA -->
+    <line x1="424" y1="210" x2="472" y2="210" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrowCyan)"/>
+
+    <!-- Static Web Apps -->
+    <rect x="476" y="174" width="218" height="72" rx="10" fill="#17253F" stroke="#60A5FA" stroke-width="1.3"/>
+    <rect x="490" y="188" width="24" height="20" rx="4" fill="#1E3A8A" stroke="#60A5FA" stroke-width="1.1"/>
+    <text x="502" y="202" text-anchor="middle" class="mono tiny" fill="#93C5FD">&lt;/&gt;</text>
+    <text x="522" y="202" class="font cardTitleSm">Azure Static Web Apps</text>
+    <text x="490" y="223" class="font bodySm">React Chat UI (Standard Tier)</text>
+    <rect x="490" y="229" width="136" height="12" rx="4" fill="#0B3B2E"/>
+    <text x="558" y="238" text-anchor="middle" class="font" font-size="8.7" font-weight="700" fill="#6EE7B7">PRIVATE ENDPOINT · NO PUBLIC</text>
+
+    <!-- Arrow 2: POST /api/chat -->
+    <line x1="694" y1="210" x2="800" y2="210" stroke="#34D399" stroke-width="2"/>
+    <line x1="800" y1="210" x2="800" y2="262" stroke="#34D399" stroke-width="2" marker-end="url(#arrowEmerald)"/>
+    <circle cx="745" cy="196" r="10" fill="#34D399"/>
+    <text x="745" y="200" text-anchor="middle" class="font stepNum">2</text>
+    <rect x="706" y="217" width="84" height="17" rx="4" fill="#064E3B" stroke="#34D399" stroke-width="0.9"/>
+    <text x="748" y="229" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#6EE7B7">POST /api/chat</text>
+  </g>
+
+  <!-- Main Container: Python FastAPI + Microsoft Agent Framework (MAF) -->
+  <rect x="48" y="266" width="822" height="598" rx="13" fill="url(#mafGrad)" stroke="#818CF8" stroke-width="1.6"/>
+  <rect x="48" y="266" width="822" height="36" rx="13" fill="#1E2148"/>
+  <rect x="48" y="288" width="822" height="14" fill="#1E2148"/>
+  <rect x="64" y="275" width="18" height="18" rx="4" fill="#312E81" stroke="#A78BFA" stroke-width="1"/>
+  <rect x="67" y="278" width="5" height="5" fill="#F87171"/>
+  <rect x="74" y="278" width="5" height="5" fill="#34D399"/>
+  <rect x="67" y="285" width="5" height="5" fill="#38BDF8"/>
+  <rect x="74" y="285" width="5" height="5" fill="#FBBF24"/>
+  <text x="90" y="289" class="font cardTitle">Python FastAPI Container · Microsoft Agent Framework (MAF) inside Private ACA</text>
+  <text x="854" y="288" text-anchor="end" class="mono tiny" fill="#C4B5FD">Single Container App · Internal Ingress Only</text>
+
+  <!-- Conversation Memory Bar (Steps 3 & 9) -->
+  <rect x="70" y="316" width="778" height="60" rx="9" fill="#161E36" stroke="#A78BFA" stroke-width="1.2"/>
+  <circle cx="96" cy="346" r="10" fill="#A78BFA"/>
+  <text x="96" y="350" text-anchor="middle" class="font stepNum">3</text>
+  <text x="114" y="341" class="font cardTitleSm">Load Turn History</text>
+  <text x="114" y="357" class="font bodySm">Fetch prior chat messages</text>
+
+  <rect x="314" y="325" width="272" height="42" rx="7" fill="#231D4B" stroke="#C4B5FD" stroke-width="1"/>
+  <text x="450" y="343" text-anchor="middle" class="font cardTitleSm" fill="#DDD6FE">Conversation Memory Store</text>
+  <text x="450" y="359" text-anchor="middle" class="font tiny" fill="#A5B4FC">WAF Upgrade: Cosmos DB / Redis for multi-replica ACA</text>
+
+  <line x1="276" y1="346" x2="310" y2="346" stroke="#A78BFA" stroke-width="1.7" marker-end="url(#arrowPurple)"/>
+  <line x1="588" y1="346" x2="626" y2="346" stroke="#A78BFA" stroke-width="1.7" marker-end="url(#arrowPurple)"/>
+
+  <circle cx="642" cy="346" r="10" fill="#A78BFA"/>
+  <text x="642" y="350" text-anchor="middle" class="font stepNum">9</text>
+  <text x="660" y="341" class="font cardTitleSm">Store Turn &amp; Return</text>
+  <text x="660" y="357" class="font bodySm">Persist reply + routing trace</text>
+
+  <!-- Supervisor Router Box (Step 4) -->
+  <rect x="70" y="394" width="778" height="82" rx="10" fill="url(#supGrad)" stroke="#60A5FA" stroke-width="1.4"/>
+  <circle cx="96" cy="435" r="11" fill="#60A5FA"/>
+  <text x="96" y="439" text-anchor="middle" class="font stepNum">4</text>
+  <text x="118" y="422" class="font cardTitle" fill="#F8FAFC">Supervisor Router Agent (Orchestrator)</text>
+  <text x="118" y="441" class="font body">Sends prompt + history to LLM: <tspan font-style="italic" fill="#BAE6FD">"Which specialist agents should run, and why?"</tspan></text>
+  <text x="118" y="459" class="font bodySm">Emits structured JSON selection + explicit routing rationale (auditable in UI and telemetry) · Fast routing model option cuts token cost</text>
+
+  <rect x="650" y="408" width="180" height="54" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.1"/>
+  <text x="740" y="427" text-anchor="middle" class="font tiny" fill="#7DD3FC">ROUTING OUTPUT</text>
+  <text x="740" y="442" text-anchor="middle" class="mono" font-size="9.6" fill="#E2E8F0">["infra", "security"]</text>
+  <text x="740" y="455" text-anchor="middle" class="font" font-size="9.5" fill="#94A3B8">+ rationale logged</text>
+
+  <!-- Arrows down from Supervisor to 3 specialists + pluggable -->
+  <line x1="168" y1="476" x2="168" y2="500" stroke="#38BDF8" stroke-width="1.8" marker-end="url(#arrowCyan)"/>
+  <line x1="364" y1="476" x2="364" y2="500" stroke="#34D399" stroke-width="1.8" marker-end="url(#arrowEmerald)"/>
+  <line x1="560" y1="476" x2="560" y2="500" stroke="#FBBF24" stroke-width="1.8" marker-end="url(#arrowAmber)"/>
+  <line x1="756" y1="476" x2="756" y2="500" stroke="#64748B" stroke-width="1.4" stroke-dasharray="4 3"/>
+
+  <!-- 3 Specialist Agents + 1 Pluggable Slot -->
+  <!-- Infrastructure Agent -->
+  <rect x="70" y="504" width="186" height="114" rx="10" fill="#10253F" stroke="#38BDF8" stroke-width="1.4"/>
+  <rect x="70" y="504" width="186" height="24" rx="10" fill="#0C4A6E"/>
+  <rect x="70" y="518" width="186" height="10" fill="#0C4A6E"/>
+  <text x="163" y="520" text-anchor="middle" class="font badgeText" fill="#BAE6FD">INFRASTRUCTURE AGENT</text>
+  <text x="82" y="546" class="font bodySm">• Scoped system prompt</text>
+  <text x="82" y="562" class="font bodySm">• GitHub MCP (Terraform IaC)</text>
+  <text x="82" y="578" class="font bodySm">• Azure MCP (VNets, Hubs, RGs)</text>
+  <text x="82" y="594" class="font bodySm">• Filter: <tspan class="mono" fill="#7DD3FC">domain="infra"</tspan></text>
+  <text x="82" y="609" class="font tiny" fill="#38BDF8">Steps 5 → 6.1 / 6.2 → 7</text>
+
+  <!-- Security Agent -->
+  <rect x="270" y="504" width="186" height="114" rx="10" fill="#0D2824" stroke="#34D399" stroke-width="1.4"/>
+  <rect x="270" y="504" width="186" height="24" rx="10" fill="#065F46"/>
+  <rect x="270" y="518" width="186" height="10" fill="#065F46"/>
+  <text x="363" y="520" text-anchor="middle" class="font badgeText" fill="#A7F3D0">SECURITY AGENT</text>
+  <text x="282" y="546" class="font bodySm">• Scoped system prompt</text>
+  <text x="282" y="562" class="font bodySm">• Azure MCP (RBAC, Policy, PE)</text>
+  <text x="282" y="578" class="font bodySm">• Key Vault / NSG / WAF checks</text>
+  <text x="282" y="594" class="font bodySm">• Filter: <tspan class="mono" fill="#6EE7B7">domain="security"</tspan></text>
+  <text x="282" y="609" class="font tiny" fill="#34D399">Steps 5 → 6.1 / 6.2 → 7</text>
+
+  <!-- Observability Agent -->
+  <rect x="470" y="504" width="186" height="114" rx="10" fill="#2A200E" stroke="#FBBF24" stroke-width="1.4"/>
+  <rect x="470" y="504" width="186" height="24" rx="10" fill="#78350F"/>
+  <rect x="470" y="518" width="186" height="10" fill="#78350F"/>
+  <text x="563" y="520" text-anchor="middle" class="font badgeText" fill="#FDE68A">OBSERVABILITY AGENT</text>
+  <text x="482" y="546" class="font bodySm">• Scoped system prompt</text>
+  <text x="482" y="562" class="font bodySm">• Azure MCP (Monitor, Alerts)</text>
+  <text x="482" y="578" class="font bodySm">• Log Analytics &amp; SRE runbooks</text>
+  <text x="482" y="594" class="font bodySm">• Filter: <tspan class="mono" fill="#FCD34D">domain="obs"</tspan></text>
+  <text x="482" y="609" class="font tiny" fill="#FBBF24">Steps 5 → 6.1 / 6.2 → 7</text>
+
+  <!-- Pluggable 4th Agent Slot -->
+  <rect x="670" y="504" width="178" height="114" rx="10" fill="#131C30" stroke="#64748B" stroke-width="1.4" stroke-dasharray="6 4"/>
+  <text x="759" y="534" text-anchor="middle" class="font cardTitleSm" fill="#CBD5E1">+ Pluggable Specialist</text>
+  <text x="759" y="554" text-anchor="middle" class="font bodySm">Zero rewrite of existing</text>
+  <text x="759" y="569" text-anchor="middle" class="font bodySm">agents or Supervisor:</text>
+  <text x="759" y="589" text-anchor="middle" class="font tiny" fill="#94A3B8">• FinOps / Cost Agent</text>
+  <text x="759" y="604" text-anchor="middle" class="font tiny" fill="#94A3B8">• Compliance / NIS2 Agent</text>
+
+  <!-- Step 5 note strip -->
+  <rect x="70" y="628" width="778" height="26" rx="6" fill="#18233C" stroke="#334155" stroke-width="0.9"/>
+  <circle cx="88" cy="641" r="9" fill="#A78BFA"/>
+  <text x="88" y="645" text-anchor="middle" class="font stepNum">5</text>
+  <text x="105" y="645" class="font bodySm">Each selected specialist asks the LLM: <tspan font-style="italic" fill="#E2E8F0">"Which scoped tools shall I invoke?"</tspan> — parallel execution with capped tool iterations</text>
+
+  <!-- Arrows down to MCP Tier & AI Search -->
+  <line x1="255" y1="654" x2="255" y2="674" stroke="#38BDF8" stroke-width="1.8" marker-end="url(#arrowCyan)"/>
+  <line x1="650" y1="654" x2="650" y2="674" stroke="#A78BFA" stroke-width="1.8" marker-end="url(#arrowPurple)"/>
+
+  <!-- 6.1 MCP Tier -->
+  <rect x="70" y="678" width="414" height="84" rx="10" fill="#122138" stroke="#38BDF8" stroke-width="1.3"/>
+  <circle cx="94" cy="698" r="10.5" fill="#38BDF8"/>
+  <text x="94" y="702" text-anchor="middle" class="font" font-size="9.3" font-weight="800" fill="#090E1A">6.1</text>
+  <text x="112" y="702" class="font cardTitleSm">Read-Only MCP Tool Tier</text>
+  <rect x="84" y="712" width="184" height="40" rx="7" fill="#0F172A" stroke="#475569" stroke-width="1"/>
+  <text x="96" y="729" class="font cardTitleSm" fill="#E2E8F0">GitHub MCP Server</text>
+  <text x="96" y="744" class="font tiny" fill="#94A3B8">Reads Landing Zone Terraform</text>
+
+  <rect x="282" y="712" width="188" height="40" rx="7" fill="#0F172A" stroke="#34D399" stroke-width="1"/>
+  <text x="294" y="729" class="font cardTitleSm" fill="#A7F3D0">Azure MCP Server</text>
+  <text x="294" y="744" class="font tiny" fill="#6EE7B7">Live resources · Reader RBAC</text>
+
+  <!-- 6.2 Azure AI Search -->
+  <rect x="500" y="678" width="348" height="84" rx="10" fill="#181F3A" stroke="#A78BFA" stroke-width="1.3"/>
+  <circle cx="524" cy="698" r="10.5" fill="#A78BFA"/>
+  <text x="524" y="702" text-anchor="middle" class="font" font-size="9.3" font-weight="800" fill="#090E1A">6.2</text>
+  <text x="542" y="702" class="font cardTitleSm">Azure AI Search (knowledge index)</text>
+  <text x="514" y="724" class="font bodySm">Baseline: Plain-text / BM25 lexical search (Private Endpoint)</text>
+  <text x="514" y="740" class="font bodySm">Upgrade: Hybrid vector + semantic reranking + domain filter</text>
+  <rect x="734" y="688" width="102" height="16" rx="4" fill="#0B3B2E"/>
+  <text x="785" y="699" text-anchor="middle" class="font" font-size="8.6" font-weight="700" fill="#6EE7B7">PRIVATE ENDPOINT</text>
+
+  <!-- Step 7, 8 & Azure OpenAI / Key Vault bar -->
+  <rect x="70" y="778" width="256" height="72" rx="9" fill="#112238" stroke="#60A5FA" stroke-width="1.2"/>
+  <circle cx="94" cy="799" r="9.5" fill="#60A5FA"/>
+  <text x="94" y="803" text-anchor="middle" class="font stepNum">7</text>
+  <text x="110" y="803" class="font cardTitleSm">Azure OpenAI / Foundry</text>
+  <text x="84" y="823" class="font bodySm">Per-agent synthesis + Prompt Shields</text>
+  <text x="84" y="838" class="font tiny" fill="#6EE7B7">Private Link · Jailbreak/Injection Guard</text>
+
+  <line x1="326" y1="814" x2="352" y2="814" stroke="#34D399" stroke-width="1.8" marker-end="url(#arrowEmerald)"/>
+
+  <rect x="356" y="778" width="276" height="72" rx="9" fill="#0E2A25" stroke="#34D399" stroke-width="1.2"/>
+  <circle cx="380" cy="799" r="9.5" fill="#34D399"/>
+  <text x="380" y="803" text-anchor="middle" class="font stepNum">8</text>
+  <text x="396" y="803" class="font cardTitleSm">Combine Specialist Results</text>
+  <text x="370" y="823" class="font bodySm">Single unified reply: 1 section / agent</text>
+  <text x="370" y="838" class="font tiny" fill="#6EE7B7">+ visible Supervisor routing rationale</text>
+
+  <rect x="646" y="778" width="202" height="72" rx="9" fill="#231B35" stroke="#FB7185" stroke-width="1.2"/>
+  <text x="660" y="801" class="font cardTitleSm" fill="#FECDD3">Azure Key Vault</text>
+  <text x="660" y="820" class="font bodySm">Secrets &amp; certs via Managed ID</text>
+  <text x="660" y="838" class="font tiny" fill="#6EE7B7">Private Endpoint · No Public Net</text>
+
+  <!-- ========================================================= -->
+  <!-- TOP-RIGHT PLANE: ZERO-SECRET CI/CD & OIDC (x=912..1572)   -->
+  <!-- ========================================================= -->
+  <g filter="url(#softShadow)">
+    <rect x="912" y="120" width="660" height="365" rx="14" fill="url(#entraGrad)" stroke="#334155" stroke-width="1.5"/>
+  </g>
+  <rect x="912" y="120" width="660" height="38" rx="14" fill="#17284A"/>
+  <rect x="912" y="144" width="660" height="14" fill="#17284A"/>
+  <circle cx="934" cy="139" r="5.5" fill="#34D399"/>
+  <text x="948" y="144" class="font zoneTitle">ZERO-SECRET CI/CD &amp; IDENTITY PLANE (GITHUB OIDC)</text>
+  <text x="1554" y="143" text-anchor="end" class="font zoneSub">3 Dedicated Entra UAMIs</text>
+
+  <!-- Microsoft Entra ID Container -->
+  <rect x="932" y="172" width="620" height="82" rx="10" fill="#101B33" stroke="#60A5FA" stroke-width="1.2"/>
+  <text x="946" y="191" class="font tiny" fill="#93C5FD">MICROSOFT ENTRA ID — 3 LEAST-PRIVILEGE USER-ASSIGNED MANAGED IDENTITIES (NO CLIENT SECRETS)</text>
+
+  <rect x="946" y="201" width="188" height="42" rx="7" fill="#182C4C" stroke="#38BDF8" stroke-width="1"/>
+  <text x="1040" y="219" text-anchor="middle" class="font cardTitleSm">FastAPI OIDC UAMI</text>
+  <text x="1040" y="234" text-anchor="middle" class="font tiny" fill="#7DD3FC">ACR Push + ACA App Deploy</text>
+
+  <rect x="1148" y="201" width="188" height="42" rx="7" fill="#1D264A" stroke="#A78BFA" stroke-width="1"/>
+  <text x="1242" y="219" text-anchor="middle" class="font cardTitleSm">Knowledge OIDC UAMI</text>
+  <text x="1242" y="234" text-anchor="middle" class="font tiny" fill="#C4B5FD">ACR Push + ACA Job Deploy</text>
+
+  <rect x="1350" y="201" width="188" height="42" rx="7" fill="#10322D" stroke="#34D399" stroke-width="1"/>
+  <text x="1444" y="219" text-anchor="middle" class="font cardTitleSm">Web App OIDC UAMI</text>
+  <text x="1444" y="234" text-anchor="middle" class="font tiny" fill="#6EE7B7">Static Web App Deploy</text>
+
+  <!-- Federated arrows Entra <-> GitHub Actions -->
+  <line x1="1040" y1="243" x2="1040" y2="274" stroke="#FB7185" stroke-width="1.5" stroke-dasharray="4 3" marker-start="url(#arrowRose)" marker-end="url(#arrowRose)"/>
+  <line x1="1242" y1="243" x2="1242" y2="274" stroke="#FB7185" stroke-width="1.5" stroke-dasharray="4 3" marker-start="url(#arrowRose)" marker-end="url(#arrowRose)"/>
+  <line x1="1444" y1="243" x2="1444" y2="274" stroke="#FB7185" stroke-width="1.5" stroke-dasharray="4 3" marker-start="url(#arrowRose)" marker-end="url(#arrowRose)"/>
+
+  <!-- GitHub Actions Box -->
+  <rect x="932" y="278" width="620" height="80" rx="10" fill="#11192D" stroke="#94A3B8" stroke-width="1.2"/>
+  <text x="946" y="297" class="font tiny" fill="#CBD5E1">GITHUB ACTIONS — WORKLOAD IDENTITY FEDERATION (SHORT-LIVED OIDC TOKENS)</text>
+
+  <rect x="946" y="307" width="188" height="40" rx="7" fill="#1B263B" stroke="#38BDF8" stroke-width="1"/>
+  <text x="1040" y="325" text-anchor="middle" class="font cardTitleSm">FastAPI Workflow</text>
+  <text x="1040" y="339" text-anchor="middle" class="font tiny" fill="#94A3B8">Build &amp; Push Docker Image</text>
+
+  <rect x="1148" y="307" width="188" height="40" rx="7" fill="#1B263B" stroke="#A78BFA" stroke-width="1"/>
+  <text x="1242" y="325" text-anchor="middle" class="font cardTitleSm">Knowledge Workflow</text>
+  <text x="1242" y="339" text-anchor="middle" class="font tiny" fill="#94A3B8">Build &amp; Push Indexer Image</text>
+
+  <rect x="1350" y="307" width="188" height="40" rx="7" fill="#1B263B" stroke="#34D399" stroke-width="1"/>
+  <text x="1444" y="325" text-anchor="middle" class="font cardTitleSm">Web App Workflow</text>
+  <text x="1444" y="339" text-anchor="middle" class="font tiny" fill="#94A3B8">Deploy React UI to SWA</text>
+
+  <!-- Arrows down to ACR / SWA -->
+  <line x1="1040" y1="358" x2="1040" y2="390" stroke="#60A5FA" stroke-width="2" marker-end="url(#arrowBlue)"/>
+  <line x1="1242" y1="358" x2="1242" y2="390" stroke="#60A5FA" stroke-width="2" marker-end="url(#arrowBlue)"/>
+  <line x1="1444" y1="358" x2="1444" y2="390" stroke="#34D399" stroke-width="1.8" stroke-dasharray="5 3" marker-end="url(#arrowEmerald)"/>
+
+  <!-- Azure Container Registry (ACR) -->
+  <rect x="932" y="394" width="404" height="74" rx="10" fill="#10223A" stroke="#38BDF8" stroke-width="1.3"/>
+  <text x="946" y="414" class="font cardTitleSm">Azure Container Registry (ACR · Private Link)</text>
+  <rect x="946" y="423" width="178" height="34" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-width="0.9"/>
+  <text x="1035" y="444" text-anchor="middle" class="mono tiny" fill="#7DD3FC">fastapi-maf:sha</text>
+  <rect x="1142" y="423" width="178" height="34" rx="6" fill="#0F172A" stroke="#A78BFA" stroke-width="0.9"/>
+  <text x="1231" y="444" text-anchor="middle" class="mono tiny" fill="#C4B5FD">knowledge-job:sha</text>
+
+  <!-- SWA deploy note card -->
+  <rect x="1350" y="394" width="202" height="74" rx="10" fill="#0E2823" stroke="#34D399" stroke-width="1.2"/>
+  <text x="1451" y="418" text-anchor="middle" class="font cardTitleSm" fill="#A7F3D0">Static Web App</text>
+  <text x="1451" y="436" text-anchor="middle" class="font bodySm">Deployment via OIDC</text>
+  <text x="1451" y="452" text-anchor="middle" class="font tiny" fill="#6EE7B7">Private Endpoint Access</text>
+
+  <!-- Pull Arrows from ACR -> ACA Env -->
+  <line x1="1035" y1="468" x2="1035" y2="578" stroke="#FBBF24" stroke-width="2" marker-end="url(#arrowAmber)"/>
+  <rect x="1008" y="514" width="54" height="17" rx="4" fill="#451A03" stroke="#FBBF24" stroke-width="0.9"/>
+  <text x="1035" y="526" text-anchor="middle" class="font" font-size="9.2" font-weight="700" fill="#FDE68A">MI Pull</text>
+
+  <line x1="1231" y1="468" x2="1231" y2="578" stroke="#FBBF24" stroke-width="2" marker-end="url(#arrowAmber)"/>
+  <rect x="1204" y="514" width="54" height="17" rx="4" fill="#451A03" stroke="#FBBF24" stroke-width="0.9"/>
+  <text x="1231" y="526" text-anchor="middle" class="font" font-size="9.2" font-weight="700" fill="#FDE68A">MI Pull</text>
+
+  <!-- ========================================================= -->
+  <!-- BOTTOM-RIGHT PLANE: PRIVATE ACA & INDEXING (x=912..1572)  -->
+  <!-- ========================================================= -->
+  <g filter="url(#softShadow)">
+    <rect x="912" y="505" width="660" height="380" rx="14" fill="url(#acaGrad)" stroke="#334155" stroke-width="1.5"/>
+  </g>
+  <rect x="912" y="505" width="660" height="38" rx="14" fill="#132D42"/>
+  <rect x="912" y="529" width="660" height="14" fill="#132D42"/>
+  <circle cx="934" cy="524" r="5.5" fill="#FBBF24"/>
+  <text x="948" y="529" class="font zoneTitle">PRIVATE ACA ENVIRONMENT &amp; KNOWLEDGE INDEXING PIPELINE</text>
+  <text x="1554" y="528" text-anchor="end" class="font zoneSub">Batch Standards Sync</text>
+
+  <!-- ACA Environment Dashed Box -->
+  <rect x="932" y="558" width="620" height="146" rx="11" fill="#0B1F30" stroke="#FBBF24" stroke-width="1.3" stroke-dasharray="6 4"/>
+  <text x="946" y="576" class="font tiny" fill="#FDE68A">AZURE CONTAINER APPS (ACA) ENVIRONMENT — INTERNAL LOAD BALANCER · VNET-INJECTED</text>
+
+  <!-- FastAPI App inside ACA -->
+  <rect x="948" y="588" width="174" height="96" rx="9" fill="#132944" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="1035" y="612" text-anchor="middle" class="font cardTitleSm">fastapi-app</text>
+  <text x="1035" y="630" text-anchor="middle" class="font bodySm">Supervisor + 3 Agents</text>
+  <text x="1035" y="646" text-anchor="middle" class="font bodySm">Read-Only MCP Client</text>
+  <rect x="968" y="656" width="134" height="18" rx="4" fill="#0C4A6E"/>
+  <text x="1035" y="668" text-anchor="middle" class="font" font-size="9" font-weight="700" fill="#BAE6FD">ZOOMED ON LEFT ←</text>
+
+  <!-- Knowledge Container inside ACA -->
+  <rect x="1144" y="588" width="174" height="96" rx="9" fill="#1E1B3A" stroke="#A78BFA" stroke-width="1.4"/>
+  <text x="1231" y="612" text-anchor="middle" class="font cardTitleSm">knowledge-container</text>
+  <text x="1231" y="630" text-anchor="middle" class="font bodySm">Parse LZ Docs &amp; ADRs</text>
+  <text x="1231" y="646" text-anchor="middle" class="font bodySm">Chunk + Domain Tagging</text>
+  <rect x="1162" y="656" width="138" height="18" rx="4" fill="#2E1065"/>
+  <text x="1231" y="668" text-anchor="middle" class="font" font-size="9" font-weight="700" fill="#DDD6FE">INDEXES STANDARDS</text>
+
+  <!-- Knowledge Job -->
+  <rect x="1364" y="588" width="172" height="58" rx="9" fill="#142C3D" stroke="#34D399" stroke-width="1.3"/>
+  <text x="1450" y="611" text-anchor="middle" class="font cardTitleSm">knowledge-job</text>
+  <text x="1450" y="629" text-anchor="middle" class="font bodySm">ACA Job (Manual / Cron)</text>
+
+  <line x1="1364" y1="617" x2="1322" y2="617" stroke="#FBBF24" stroke-width="1.8" marker-end="url(#arrowAmber)"/>
+  <text x="1343" y="609" text-anchor="middle" class="font" font-size="8.8" font-weight="700" fill="#FDE68A">runs</text>
+
+  <!-- DevOps trigger -->
+  <rect x="1384" y="656" width="132" height="36" rx="7" fill="#17253F" stroke="#60A5FA" stroke-width="1.1"/>
+  <text x="1450" y="672" text-anchor="middle" class="font cardTitleSm" font-size="11">DevOps / Webhook</text>
+  <text x="1450" y="685" text-anchor="middle" class="font" font-size="8.9" fill="#94A3B8">Triggers refresh</text>
+  <line x1="1450" y1="656" x2="1450" y2="646" stroke="#34D399" stroke-width="1.6" marker-end="url(#arrowEmerald)"/>
+
+  <!-- Arrow from knowledge-container -> Azure AI Search -->
+  <line x1="1231" y1="684" x2="1231" y2="732" stroke="#A78BFA" stroke-width="2" marker-end="url(#arrowPurple)"/>
+  <rect x="1172" y="704" width="118" height="17" rx="4" fill="#2E1065" stroke="#A78BFA" stroke-width="0.9"/>
+  <text x="1231" y="716" text-anchor="middle" class="font" font-size="9.1" font-weight="700" fill="#DDD6FE">Upload via PE</text>
+
+  <!-- Arrow from fastapi-app -> Azure AI Search -->
+  <line x1="1035" y1="684" x2="1035" y2="732" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrowCyan)"/>
+  <rect x="976" y="704" width="118" height="17" rx="4" fill="#0C4A6E" stroke="#38BDF8" stroke-width="0.9"/>
+  <text x="1035" y="716" text-anchor="middle" class="font" font-size="9.1" font-weight="700" fill="#BAE6FD">Query via PE</text>
+
+  <!-- Azure AI Search Box -->
+  <rect x="932" y="736" width="388" height="72" rx="10" fill="#181F3A" stroke="#A78BFA" stroke-width="1.4"/>
+  <text x="950" y="760" class="font cardTitle">Azure AI Search — Landing Zone Knowledge Index</text>
+  <text x="950" y="779" class="font bodySm">Tagged Markdown / ADR standards (`infra`, `security`, `obs`)</text>
+  <text x="950" y="795" class="font tiny" fill="#6EE7B7">Baseline: Plain-Text / BM25 → Upgrade: Hybrid Vector + Semantic Ranker</text>
+
+  <!-- Source Docs card -->
+  <rect x="1338" y="736" width="214" height="72" rx="10" fill="#152236" stroke="#475569" stroke-width="1.2"/>
+  <text x="1354" y="760" class="font cardTitleSm">Standards Sources</text>
+  <text x="1354" y="779" class="font bodySm">• CAF / WAF Guidelines</text>
+  <text x="1354" y="795" class="font bodySm">• Internal ADRs &amp; Runbooks</text>
+
+  <!-- Dashed Private Endpoint Shield Strip -->
+  <rect x="932" y="822" width="620" height="44" rx="9" fill="#062B22" stroke="#34D399" stroke-width="1.2" stroke-dasharray="5 3"/>
+  <text x="1242" y="841" text-anchor="middle" class="font badgeText" fill="#6EE7B7">ZERO PUBLIC NETWORK EXPOSURE — PRIVATE ENDPOINTS ENFORCED</text>
+  <text x="1242" y="857" text-anchor="middle" class="font tiny" fill="#A7F3D0">ACA Ingress · Azure AI Search · Azure Key Vault · ACR · Static Web Apps · Azure OpenAI / Foundry</text>
+
+  <!-- Subtle connector showing fastapi-app zoomed into left plane -->
+  <path d="M948 636 C910 636, 898 560, 870 560" fill="none" stroke="#818CF8" stroke-width="1.5" stroke-dasharray="5 4"/>
+
+  <!-- ========================================================= -->
+  <!-- BOTTOM STRIP: 3-COLUMN WAF DECISION & HARDENING (902..1096)-->
+  <!-- ========================================================= -->
+  <g filter="url(#softShadow)">
+    <rect x="28" y="902" width="500" height="162" rx="12" fill="#111C33" stroke="#38BDF8" stroke-width="1.3"/>
+    <rect x="28" y="902" width="500" height="6" rx="3" fill="#38BDF8"/>
+    <text x="48" y="932" class="font footTitle" fill="#7DD3FC">Single-Agent vs. Multi-Agent Trade-Off</text>
+    <text x="48" y="955" class="font footBody">• <tspan font-weight="700" fill="#F8FAFC">Isolated Context:</tspan> Each agent holds scoped prompts &amp; docs.</text>
+    <text x="48" y="977" class="font footBody">• <tspan font-weight="700" fill="#F8FAFC">Routing Transparency:</tspan> Supervisor logs why agents ran.</text>
+    <text x="48" y="999" class="font footBody">• <tspan font-weight="700" fill="#F8FAFC">Extensibility:</tspan> Add Cost/Compliance without rewrites.</text>
+    <text x="48" y="1021" class="font footBody">• <tspan font-weight="700" fill="#FBBF24">Cost Trade-Off:</tspan> More LLM calls/turn → keep single agent</text>
+    <text x="60" y="1039" class="font bodySm">for simple Q&amp;A; run Supervisor + parallel specialists for complex LZ ops.</text>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <rect x="550" y="902" width="500" height="162" rx="12" fill="#111C33" stroke="#34D399" stroke-width="1.3"/>
+    <rect x="550" y="902" width="500" height="6" rx="3" fill="#34D399"/>
+    <text x="570" y="932" class="font footTitle" fill="#6EE7B7">Zero-Trust Network &amp; Identity Invariants</text>
+    <text x="570" y="955" class="font footBody">• <tspan font-weight="700" fill="#F8FAFC">VPN-Only UI:</tspan> Static Web App reachable over P2S VPN + PE.</text>
+    <text x="570" y="977" class="font footBody">• <tspan font-weight="700" fill="#F8FAFC">3 OIDC UAMIs:</tspan> Separate CI/CD blast radii, 0 client secrets.</text>
+    <text x="570" y="999" class="font footBody">• <tspan font-weight="700" fill="#F8FAFC">Read-Only MCP:</tspan> Azure MCP bound to Reader / Security Reader</text>
+    <text x="582" y="1017" class="font bodySm">/ Monitoring Reader only — never Contributor or Owner.</text>
+    <text x="570" y="1039" class="font footBody">• <tspan font-weight="700" fill="#F8FAFC">Secrets Hygiene:</tspan> Key Vault PE + Managed Identity pulls.</text>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <rect x="1072" y="902" width="500" height="162" rx="12" fill="#111C33" stroke="#A78BFA" stroke-width="1.3"/>
+    <rect x="1072" y="902" width="500" height="6" rx="3" fill="#A78BFA"/>
+    <text x="1092" y="932" class="font footTitle" fill="#C4B5FD">Microsoft WAF Production Upgrades</text>
+    <text x="1092" y="955" class="font footBody">• <tspan font-weight="700" fill="#F8FAFC">LLM Private Link:</tspan> Azure OpenAI / Foundry + Prompt Shields</text>
+    <text x="1104" y="973" class="font bodySm">blocks indirect injection from repo READMEs or resource tags.</text>
+    <text x="1092" y="995" class="font footBody">• <tspan font-weight="700" fill="#F8FAFC">External Memory:</tspan> Cosmos DB / Redis before &gt;1 ACA replica.</text>
+    <text x="1092" y="1017" class="font footBody">• <tspan font-weight="700" fill="#F8FAFC">Hybrid RAG:</tspan> Move BM25 → Hybrid Vector + Semantic Ranker.</text>
+    <text x="1092" y="1039" class="font footBody">• <tspan font-weight="700" fill="#F8FAFC">OTel Tracing:</tspan> Capture routing, MCP latency &amp; token spend.</text>
+  </g>
+
+  <!-- Footer bar (ends at y=1096, bottom_pad=24) -->
+  <rect x="28" y="1074" width="1544" height="22" rx="6" fill="#0B1324" stroke="#1E293B" stroke-width="0.9"/>
+  <text x="44" y="1089" class="font tiny" fill="#94A3B8">nubenetes.com/ai-agents-mcp/ · Self-Hosted Multi-Agent Azure Landing Zone Assistant (Supervisor Pattern)</text>
+  <text x="1556" y="1089" text-anchor="end" class="font tiny" fill="#64748B">Microsoft Agent Framework · ACA · Azure &amp; GitHub MCP · AI Search · Private Link · GitHub OIDC</text>
+</svg>
