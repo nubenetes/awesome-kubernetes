@@ -88,10 +88,15 @@ jobs:
       - name: Checkout Trusted Master Code Only
         if: steps.queue_check.outputs.has_actionable == 'true'
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        timeout-minutes: 3
+        env:
+          # Abort stalled HTTPS fetches (<1 KB/s for 45s) so actions/checkout's built-in retry recovers automatically.
+          GIT_HTTP_LOW_SPEED_LIMIT: '1000'
+          GIT_HTTP_LOW_SPEED_TIME: '45'
         with:
           repository: ${{ github.repository }}
           ref: master
-          fetch-depth: 0
+          fetch-depth: 1
 
       - name: Python Environment
         if: steps.queue_check.outputs.has_actionable == 'true'
