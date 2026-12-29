@@ -63,6 +63,14 @@
 
 </center>
 
+> **2026+ Nubenetes Architectural Blueprint — Azure HorizonDB Unified PostgreSQL 17, Hybrid Search, Graph and AI Model Management:** Consolidate ACID relational tables, **[DiskANN](https://learn.microsoft.com/en-us/azure/horizondb/ai/vector-index-diskann)** vector search, **`pg_textsearch` BM25**, **[Apache AGE](https://learn.microsoft.com/en-us/azure/horizondb/graph/age-overview)** graphs, **`pg_durable`** AI pipelines, and keyless **[AI Model Management](https://learn.microsoft.com/en-us/azure/horizondb/ai/ai-model-management)** (`text-embedding-3-small`, `Cohere-rerank-v4.0-fast`, `gpt-5.4`) into one managed platform with RW/RO Private Endpoints and `SECURITY DEFINER` agent roles. Explore the **[V2 Azure HorizonDB 9-Step Workflow and SQL Reference](/databases/#architectural-blueprint-azure-horizondb-for-agentic-ai-and-hybrid-rag-unified-postgresql-17-diskann-bm25-apache-age-graph-and-keyless-ai-model-management)** and [official HorizonDB docs](https://learn.microsoft.com/en-us/azure/horizondb/overview/overview).
+
+<center markdown="1">
+
+[![Azure HorizonDB Agentic Architecture — Unified PostgreSQL 17, Hybrid DiskANN + BM25, Apache AGE Graph and Keyless AI Model Management by Nubenetes](images/nubenetes_azure_horizondb_agentic_rag_postgres_architecture.svg)](images/nubenetes_azure_horizondb_agentic_rag_postgres_architecture.svg)
+
+</center>
+
 - [thenewstack.io: How Database Load Balancing Completes the 3-Tiered Architecture 🌟](https://thenewstack.io/database-load-balancing-and-the-delusion-of-3-tiered-architecture)
 - [sqlshack.com: SQL Database on Kubernetes: Considerations and Best Practices 🌟](https://www.sqlshack.com/sql-database-on-kubernetes-considerations-and-best-practices)
 - [theregister.com: 75% of databases to be cloud-hosted by 2022, says Gartner while dishing on the weak points of each provider](https://www.theregister.com/software/2020/12/02/75-of-databases-to-be-cloud-hosted-by-2022-says-gartner-while-dishing-on-the-weak-points-of-each-provider/495782)

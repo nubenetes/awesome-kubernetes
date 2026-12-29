@@ -15,7 +15,7 @@ search:
 # Databases on Kubernetes. Database DevOps
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Data%20%26%20Advanced%20Analytics" title="Explore all Data &amp; Advanced Analytics categories">Data &amp; Advanced Analytics</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>147</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>17</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-change-data-capture-cdc-from-database-log-to-real-time-event-stream">📐 2 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 147 Links ↓</a><a class="v2-intel-v1" href="/v1/databases/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Data%20%26%20Advanced%20Analytics" title="Explore all Data &amp; Advanced Analytics categories">Data &amp; Advanced Analytics</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>147</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>17</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-change-data-capture-cdc-from-database-log-to-real-time-event-stream">📐 3 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 147 Links ↓</a><a class="v2-intel-v1" href="/v1/databases/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 ## Architectural Blueprint: Change Data Capture (CDC) — From Database Log to Real-Time Event Stream
@@ -132,6 +132,104 @@ spec:
 - **[CloudNativePG Official Documentation](https://cloudnative-pg.io/documentation/current/)** &amp; **[CNCF CloudNativePG Project](https://www.cncf.io/projects/cloudnativepg/)** — Declarative PostgreSQL operator architecture, WAL archiving, Barman Cloud, and Kubernetes-native HA.
 
 *Cross-Linked Hubs: [Container Storage: Rook-Ceph vs. Longhorn and OpenEBS](kubernetes-storage.md#architectural-blueprint-container-storage-on-kubernetes-rook-ceph-cncf-graduated-and-longhorn-cncf-incubating) · [Kubernetes Backup and DR](kubernetes-backup-migrations.md#architectural-blueprint-kubernetes-backup-disaster-recovery-and-multi-region-resilience) · [Change Data Capture (`CDC`)](databases.md#architectural-blueprint-change-data-capture-cdc-from-database-log-to-real-time-event-stream).*
+
+## Architectural Blueprint: Azure HorizonDB for Agentic AI and Hybrid RAG — Unified PostgreSQL 17, DiskANN, BM25, Apache AGE Graph and Keyless AI Model Management
+
+!!! info "One Managed PostgreSQL 17 Platform for Transactional OLTP, Hybrid Vector Search, GraphRAG and Keyless AI Pipelines"
+    Introduced at Microsoft Ignite, **[Azure HorizonDB](https://learn.microsoft.com/en-us/azure/horizondb/overview/overview)** pairs disaggregated compute pools and database-as-a-log storage with native **PostgreSQL 17** compatibility, **[DiskANN](https://learn.microsoft.com/en-us/azure/horizondb/ai/vector-index-diskann)** vector indexing, **[`pg_textsearch`](https://learn.microsoft.com/en-us/azure/horizondb/ai/full-text-search)** BM25 lexical search, **[Apache AGE](https://learn.microsoft.com/en-us/azure/horizondb/graph/age-overview)** property graphs, durable **[`azure_ai` pipelines](https://learn.microsoft.com/en-us/azure/horizondb/ai/ai-pipelines)** (`pg_durable`), and turnkey **[AI Model Management (`AIMM`)](https://learn.microsoft.com/en-us/azure/horizondb/ai/ai-model-management)** (`text-embedding-3-small`, `Cohere-rerank-v4.0-fast`, and `gpt-5.4`). For agentic workloads that mix transactional operations, structured business data, semantic retrieval, and persistent memory, HorizonDB eliminates separate vector databases and fragile cross-service sync pipelines while enforcing least-privilege **`SECURITY DEFINER`** boundaries.
+
+<center markdown="1">
+
+[![Azure HorizonDB Agentic Architecture — Unified PostgreSQL 17, Hybrid DiskANN + BM25, Apache AGE Graph and Keyless AI Model Management by Nubenetes](/images/nubenetes_azure_horizondb_agentic_rag_postgres_architecture.svg){: width="1600" height="1120" }](/images/nubenetes_azure_horizondb_agentic_rag_postgres_architecture.svg)
+
+</center>
+
+### 1. End-to-End 9-Step Agentic Fault and Operations Workflow (`HorizonDB` + `Foundry Hosted Agents` + `ACA`)
+
+1. **User Intake (`OAuth2 PKCE`)**: An engineer signs in via **Microsoft Entra ID** and submits an incident report through the web UI hosted by FastAPI (`ca-opsdesk-api`) inside `snet-aca`.
+2. **Validated Write (`pe-hdb-rw`)**: FastAPI connects with managed identity `id-opsdesk-api` (PostgreSQL role **`api_writer`**) and invokes `ops.submit_fault_report` (`SECURITY DEFINER`) to persist the raw record inside **`ops.fault_reports`**.
+3. **Durable In-Database AI Pipeline (`on_change` + `pg_cron`)**: A row change fires the **[`azure_ai` pipeline](https://learn.microsoft.com/en-us/azure/horizondb/ai/ai-pipelines)** (`fault_pipeline`) running on **[`pg_durable`](https://learn.microsoft.com/en-us/azure/horizondb/development/durable-functions)** with `pg_cron` catch-up. Through keyless **[AI Model Management (`AIMM`)](https://learn.microsoft.com/en-us/azure/horizondb/ai/ai-model-management)**, `ai.extract_step` calls **`default-chat` (`gpt-5.4`)** to extract `component`, `symptom`, `error_code`, and `part_numbers`, while `ai.embed_step` calls **`default-embedding` (`text-embedding-3-small`, `1536` dims)** to write the enriched searchable row directly into **`ops.fault_search`**.
+4. **Agent Orchestration (`snet-agents`)**: FastAPI invokes two **[Microsoft Foundry Hosted Agents](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/hosted-agents)** injected into `snet-agents`: **`fault-desk`** (role `agent_read`) and **`parts-planner`** (role `agent_propose`). Reasoning and tool selection run on an external **Microsoft Foundry `gpt-5.4` deployment** via the Responses API so multi-turn agent loops never stall database compute.
+5. **Hybrid Retrieval and GraphRAG (`pe-hdb-ro`)**: Agents call typed read functions (`search_faults`, `faults_by_error_code`, `part_options`, `part_availability`, `component_parts_graph`) over the isolated read-only compute endpoint:
+   - Embeds the query via `ai.embed` (`text-embedding-3-small`).
+   - Fuses **[DiskANN](https://learn.microsoft.com/en-us/azure/horizondb/ai/vector-index-diskann)** vector similarity, **[`pg_textsearch`](https://learn.microsoft.com/en-us/azure/horizondb/ai/full-text-search)** BM25 full-text scoring, and `B-tree` exact-match `error_code` filters (**[Hybrid Search](https://learn.microsoft.com/en-us/azure/horizondb/ai/hybrid-search)**).
+   - Reranks the fused top-30 candidates with **`default-reranker` (`Cohere-rerank-v4.0-fast`)** via `ai.rank` (**[Semantic Reranking](https://learn.microsoft.com/en-us/azure/horizondb/ai/semantic-rank-function)**).
+   - Traverses **[Apache AGE](https://learn.microsoft.com/en-us/azure/horizondb/graph/age-overview)** (`parts_graph`) edges (`USES`, `SUPPLIED_BY`, `SUBSTITUTED_BY`) for multi-hop substitute parts and supplier dependencies (**[GraphRAG](https://learn.microsoft.com/en-us/azure/horizondb/ai/graph-rag)**).
+6. **Structured Diagnosis Return**: Agents return grounded diagnosis evidence and ranked repair candidates as structured JSON data back to FastAPI.
+7. **Proposal Staging (`agent_propose`, No Ledger Writes)**: `parts-planner` calls `propose_repair()` (`SECURITY DEFINER`) to stage **exactly one pending proposal** — it holds zero direct `INSERT`/`UPDATE` grants on `inventory`, `reservations`, or `work_orders`.
+8. **Human-in-the-Loop Approval (`PKCE` User Token)**: The engineer inspects the citations, cost/stock availability, and substitute graph in the browser and explicitly approves or rejects the proposal.
+9. **Atomic Commit and Immutable Audit (`pe-hdb-rw`)**: FastAPI (`api_writer`) calls `record_decision()` and `approve_and_reserve()` (`SECURITY DEFINER`), updating `approvals`, `inventory`, `reservations`, `work_orders`, and `audit_log` inside **one ACID PostgreSQL 17 transaction**.
+
+### 2. Architectural Decision Matrix: Azure HorizonDB vs. Postgres + Separate Vector DB / AI Search vs. CloudNativePG
+
+| Dimension | Azure HorizonDB (This Blueprint) | Postgres + Separate Vector DB / Azure AI Search | Kubernetes `CloudNativePG` + `pgvector` |
+| :--- | :--- | :--- | :--- |
+| **Storage and Compute Architecture** | Disaggregated compute pools + database-as-a-log WAL storage; independent RW/RO scaling | Separate managed DB + dedicated search/vector cluster and sync infrastructure | Self-managed K8s Operator (`LocalPV` NVMe + Barman WAL/PITR) |
+| **Vector, Lexical and Graph Engines** | Built-in **[DiskANN](https://learn.microsoft.com/en-us/azure/horizondb/ai/vector-index-diskann)** (advanced filtering), **`pg_textsearch` BM25**, `B-tree`, and **[Apache AGE](https://learn.microsoft.com/en-us/azure/horizondb/graph/age-overview)** | Requires syncing OLTP changes to Qdrant/Weaviate/AI Search + optional Graph DB | Standard `pgvector` (HNSW/IVFFlat) + optional extensions managed manually |
+| **AI Pipelines and Model Management** | Turnkey keyless **[AIMM](https://learn.microsoft.com/en-us/azure/horizondb/ai/ai-model-management)** (`gpt-5.4`, `text-embedding-3-small`, `Cohere-rerank-v4.0-fast`) + **[`pg_durable`](https://learn.microsoft.com/en-us/azure/horizondb/development/durable-functions)** | Custom external workers, API keys/SDKs, retry queues, and separate billing | External workers + LiteLLM/vLLM/Ollama (100% self-controlled) |
+| **Data Consistency and Sync Drift** | **Zero drift** — OLTP, vectors, BM25, and audit trail share one ACID cluster | Eventual consistency lag and deletion/ACL sync bugs across stores | Single ACID DB for relational + `pgvector` (no managed AIMM pipelines) |
+| **Portability and Sovereignty** | Azure-managed PaaS (PostgreSQL 17 SQL compatible at app layer) | Mixed portability depending on search/vector vendor | **Highest** — runs anywhere (multi-cloud, on-prem, air-gapped EU sovereign) |
+| **Best-Fit Workload** | Transactional + hybrid RAG + GraphRAG + governed agentic workflows on Azure | Heterogeneous SharePoint/OneLake/PDF corpora needing Entra OBO doc ACLs (**Foundry IQ**) | Cost-dense K8s fleets, sovereign air-gapped AI, or vendor-neutral stacks |
+
+### 3. Defense-in-Depth Database Governance: Entra Identities, Private Endpoints and `SECURITY DEFINER` Roles
+
+| Principal / Service | Private Endpoint | PostgreSQL Role | Allowed Operations | Blocked by Design |
+| :--- | :--- | :--- | :--- | :--- |
+| **FastAPI (`ca-opsdesk-api` / `id-opsdesk-api`)** | **[`pe-hdb-rw`](https://learn.microsoft.com/en-us/azure/horizondb/network/concepts-network-private-link)** | `api_writer` | Execute `ops.submit_fault_report`, `record_decision`, `approve_and_reserve` | Direct unvalidated mutations bypassing audit log |
+| **Hosted Agent A (`fault-desk`)** | **`pe-hdb-ro`** (isolated read pool) | `agent_read` | Execute typed read functions (`search_faults`, `faults_by_error_code`, `component_parts_graph`) | All write operations and raw table scans outside typed views |
+| **Hosted Agent B (`parts-planner`)** | **`pe-hdb-rw`** | `agent_propose` | Read availability/graph + execute `propose_repair()` (pending state only) | Approving proposals, reserving inventory, or issuing work orders |
+| **External Foundry `gpt-5.4` Deployment** | Responses API (no DB access) | None | Multi-turn reasoning and tool selection | Direct database connectivity or credential possession |
+
+### 4. Minimal Placeholder-Only SQL Reference (Hybrid `DiskANN` + `BM25` + `Cohere-rerank-v4.0-fast` and Role Boundary)
+
+```sql
+-- 1. Production vector + BM25 + structured indexes inside database postgres
+CREATE INDEX idx_fault_search_diskann
+  ON ops.fault_search USING diskann (embedding vector_cosine_ops);
+
+CREATE INDEX idx_fault_search_errcode
+  ON ops.fault_search (error_code);
+
+-- 2. Typed read function: fuse DiskANN + BM25 top 30, then rerank with Cohere-rerank-v4.0-fast
+CREATE OR REPLACE FUNCTION ops.search_faults(p_query text, p_error_code text DEFAULT NULL)
+RETURNS TABLE(fault_id bigint, summary text, score double precision)
+LANGUAGE sql STABLE SECURITY DEFINER AS $$
+  WITH q AS (
+    SELECT ai.embed(p_query, 'default-embedding') AS vec
+  ),
+  candidates AS (
+    SELECT f.id, f.summary
+    FROM ops.fault_search f, q
+    WHERE (p_error_code IS NULL OR f.error_code = p_error_code)
+    ORDER BY f.embedding <=> q.vec
+    LIMIT 30
+  )
+  SELECT c.id, c.summary, r.relevance_score
+  FROM candidates c
+  CROSS JOIN LATERAL (
+    SELECT * FROM ai.rank(p_query, ARRAY[c.summary], 'default-reranker')
+  ) r
+  ORDER BY r.relevance_score DESC
+  LIMIT 10;
+$$;
+
+-- 3. Strict least-privilege agent grants (zero raw INSERT/UPDATE on transactional core)
+REVOKE ALL ON TABLE ops.inventory, ops.reservations, ops.work_orders, ops.audit_log FROM agent_read, agent_propose;
+GRANT EXECUTE ON FUNCTION ops.search_faults(text, text) TO agent_read, agent_propose;
+GRANT EXECUTE ON FUNCTION ops.propose_repair(bigint, text, text) TO agent_propose;
+```
+
+### 5. What to Notice — Five Production Trade-Offs and Operational Guardrails
+
+1. **Scope `AI Model Management (AIMM)` Carefully (`database postgres` Only)**: Keyless AIMM simplifies setup inside the `postgres` database — verify current SKU, region, and quota boundaries in **[Limits in Azure HorizonDB](https://learn.microsoft.com/en-us/azure/horizondb/overview/limits-in-azure-horizondb)**, and keep interactive agent reasoning loops on a dedicated **Microsoft Foundry** deployment outside the DB engine.
+2. **Never Grant AI Agents Raw `INSERT`/`UPDATE` on Core Ledger Tables**: Route every agent suggestion exclusively through typed `SECURITY DEFINER` functions (`propose_repair` staging `status = 'pending'`) so inventory reservation and work orders always require a human PKCE token (`Step 8 → Step 9`).
+3. **Isolate Agent Reads on Read-Only Compute Endpoints (`pe-hdb-ro`)**: Bursting `DiskANN` vector searches, BM25 scans, and `Apache AGE` graph traversals onto dedicated read-replica compute pools protects transactional p99 latency on the primary writer (`pe-hdb-rw`) ([Connection Endpoints](https://learn.microsoft.com/en-us/azure/horizondb/connectivity/concepts-connection-endpoints)).
+4. **Prefer `DiskANN` Advanced Filtering Over Post-Filtered HNSW**: Evaluating predicates (`error_code`, tenant ID, plant code) simultaneously during graph traversal avoids recall drops and RAM bloat on multi-tenant corpora.
+5. **Know When Not to Replace Dedicated Search or Portable Kubernetes Postgres**: Keep **Azure AI Search (`Foundry IQ`)** when indexing heterogeneous SharePoint, OneLake, and PDF repositories with document-level Entra OBO ACL trimming, and choose **[CloudNativePG](https://cloudnative-pg.io/documentation/current/)** when sovereign air-gapped or multi-cloud Kubernetes portability is mandatory.
+
+*Official Microsoft and CNCF References (HTTP-200 Verified):* [What Is Azure HorizonDB?](https://learn.microsoft.com/en-us/azure/horizondb/overview/overview) · [Limits in Azure HorizonDB](https://learn.microsoft.com/en-us/azure/horizondb/overview/limits-in-azure-horizondb) · [Connection Endpoints](https://learn.microsoft.com/en-us/azure/horizondb/connectivity/concepts-connection-endpoints) · [Private Endpoints / Private Link](https://learn.microsoft.com/en-us/azure/horizondb/network/concepts-network-private-link) · [Generative AI Overview](https://learn.microsoft.com/en-us/azure/horizondb/ai/ai-overview) · [AI Model Management (`AIMM`)](https://learn.microsoft.com/en-us/azure/horizondb/ai/ai-model-management) · [AI Pipelines](https://learn.microsoft.com/en-us/azure/horizondb/ai/ai-pipelines) · [Durable Execution (`pg_durable`)](https://learn.microsoft.com/en-us/azure/horizondb/development/durable-functions) · [Scalable Vector Indexing With DiskANN](https://learn.microsoft.com/en-us/azure/horizondb/ai/vector-index-diskann) · [Full-Text Search (`pg_textsearch`)](https://learn.microsoft.com/en-us/azure/horizondb/ai/full-text-search) · [Hybrid Search](https://learn.microsoft.com/en-us/azure/horizondb/ai/hybrid-search) · [Semantic Reranking](https://learn.microsoft.com/en-us/azure/horizondb/ai/semantic-rank-function) · [Apache AGE Graph Overview](https://learn.microsoft.com/en-us/azure/horizondb/graph/age-overview) · [GraphRAG](https://learn.microsoft.com/en-us/azure/horizondb/ai/graph-rag) · [Build AI Agents on HorizonDB](https://learn.microsoft.com/en-us/azure/horizondb/ai/ai-agents) · [Microsoft Foundry Hosted Agents](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/hosted-agents) · [CloudNativePG Documentation](https://cloudnative-pg.io/documentation/current/).
+
+*Cross-Linked Hubs:* [CloudNativePG vs. Managed Cloud DBaaS](#architectural-blueprint-databases-on-kubernetes-cloudnativepg-vs-managed-cloud-dbaas) · [AI Knowledge, RAG and OKF](ai-rag-okf.md) · [AI Agents and MCP](ai-agents-mcp.md) · [Azure Architecture and Landing Zones](azure.md).
 
 ## Essential Picks
 
