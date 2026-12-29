@@ -816,6 +816,7 @@ Automate them.
     - [help.github.com: Enabling required status checks:](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/managing-a-branch-protection-rule)
         - Select Require status checks to pass before merging
         - Choose (create) a status check, that always fails
+- [MergeRamp](https://www.mergeramp.com/) - GitHub App that adds a merge queue to repositories without GitHub's own, including private repositories on the GitHub Team plan. It works through GitHub auto-merge: in strict mode, each pull request is updated with the latest base branch and must pass its required checks before GitHub merges it.
 
 #### Bors GitHub bot
 
