@@ -123,6 +123,24 @@ jobs:
 
 </center>
 
+<center markdown="1">
+
+[![Snowflake AI Data Cloud: Iceberg, SPCS K8s, IaC & Cortex AI — NotebookLM Deep Dive Podcast (EN) by Nubenetes](/images/nubenetes_snowflake_podcast_cover.webp)](https://www.youtube.com/watch?v=oxq3T-_cDXA&list=PLBMAtCXWYfZA)
+
+*🎙️ Click the cover to play the [Deep Dive Podcast (EN)](https://www.youtube.com/watch?v=oxq3T-_cDXA&list=PLBMAtCXWYfZA) · 📺 Or watch the full [17-Part Snowflake Playlist (`PLWWYjsdvUwVE`)](https://www.youtube.com/playlist?list=PLWWYjsdvUwVE).*
+
+</center>
+
+<center markdown="1">
+
+[![Snowflake AI Data Cloud: Iceberg, SPCS Kubernetes, IaC y Cortex AI (ES) — Podcast NotebookLM por Nubenetes](/images/nubenetes_snowflake_podcast_cover_es.webp)](https://www.youtube.com/watch?v=xq0R3D11G4g&list=PLB-3xSV3dAoU)
+
+*🎙️ Haz clic en la portada para escuchar el [Podcast en Español](https://www.youtube.com/watch?v=xq0R3D11G4g&list=PLB-3xSV3dAoU) dentro de [Cloud Native Podcasts (Español)](https://www.youtube.com/playlist?list=PLB-3xSV3dAoU).*
+
+</center>
+
+**Companion Video Masterclass &amp; Audio Debate (`@nubenetes`)**: [⭐ **17-Part Snowflake Playlist (6 Deep Dives + Podcast + 10 Shorts)**](https://www.youtube.com/playlist?list=PLWWYjsdvUwVE) · [🎙️ **Podcast (EN)**](https://www.youtube.com/watch?v=oxq3T-_cDXA&list=PLBMAtCXWYfZA) · [🎙️ **Podcast (ES)**](https://www.youtube.com/watch?v=xq0R3D11G4g&list=PLB-3xSV3dAoU) · [🎥 **Cloud Data Video Tracks**](/videos/#cloud-data-platforms-open-lakehouse-analytics)
+
 *Official References (HTTP-200 Verified):* **[Snowflake Key Concepts](https://docs.snowflake.com/en/user-guide/intro-key-concepts)** · **[Native Apache Iceberg Tables](https://docs.snowflake.com/en/user-guide/tables-iceberg)** · **[Apache Polaris Docs](https://polaris.apache.org/)** · **[Snowpark Container Services (SPCS)](https://docs.snowflake.com/en/developer-guide/snowpark-container-services/overview)** · **[Terraform Provider Docs](https://registry.terraform.io/providers/snowflakedb/snowflake/latest/docs)** · **[Snowflake CLI Docs](https://docs.snowflake.com/en/developer-guide/snowflake-cli/index)** · **[Snowflake Git Integration](https://docs.snowflake.com/en/developer-guide/git/git-overview)** · **[Pulumi Snowflake](https://www.pulumi.com/registry/packages/snowflake/)** · **[Snowflake CLI (`snow`)](https://github.com/snowflakedb/snowflake-cli)** · **[Schemachange](https://github.com/Snowflake-Labs/schemachange)** · **[dbt Docs](https://docs.getdbt.com/)** · **[dbt Continuous Integration](https://docs.getdbt.com/docs/deploy/continuous-integration)** · **[Cortex AISQL &amp; Analyst](https://docs.snowflake.com/en/user-guide/snowflake-cortex/aisql)** · **[Snowflake Labs MCP Server](https://github.com/Snowflake-Labs/mcp)**.
 
 *Cross-Linked Hubs:* [Cloud Data Platforms and Open Lakehouse](lakehouse-data-platforms.md) · [Databricks and Lakehouse Platform](databricks.md) · [Databases and Liquibase/CDC](databases.md) · [Terraform / OpenTofu](terraform.md) · [Pulumi](pulumi.md) · [CI/CD Pipelines](cicd.md) · [GitOps](gitops.md) · [Cloud FinOps](finops.md) · [AI Agents and MCP](ai-agents-mcp.md).

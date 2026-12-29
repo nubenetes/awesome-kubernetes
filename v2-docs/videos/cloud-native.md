@@ -5,19 +5,19 @@
     <a class="nb-viddim-tab" href="/videos/">🎥 Video Hub</a>
     <a class="nb-viddim-tab" href="/videos/ai-agents/">🤖 AI Agents &amp; MCP <span class="nb-viddim-tab__n">179</span></a>
     <a class="nb-viddim-tab" href="/videos/devops-iac/">🛠️ DevOps, IaC &amp; SRE <span class="nb-viddim-tab__n">143</span></a>
-    <a class="nb-viddim-tab nb-viddim-tab--active" href="/videos/cloud-native/" aria-current="page">☁️ Cloud Native Core <span class="nb-viddim-tab__n">140</span></a>
+    <a class="nb-viddim-tab nb-viddim-tab--active" href="/videos/cloud-native/" aria-current="page">☁️ Cloud Native Core <span class="nb-viddim-tab__n">142</span></a>
     <a class="nb-viddim-tab" href="/videos/fundamentals/">🏁 Fundamentals <span class="nb-viddim-tab__n">21</span></a>
   </nav>
   <div class="v2-cat-intel__stats">
-    <a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>140</strong> Total</a>
-    <a class="v2-intel-chip v2-intel-chip--dim" href="?f=NUBENETES#curated-resources" data-intel-filter="NUBENETES"><strong>116</strong> @nubenetes</a>
+    <a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>142</strong> Total</a>
+    <a class="v2-intel-chip v2-intel-chip--dim" href="?f=NUBENETES#curated-resources" data-intel-filter="NUBENETES"><strong>118</strong> @nubenetes</a>
     <a class="v2-intel-chip" href="?f=VENDOR#curated-resources" data-intel-filter="VENDOR"><strong>12</strong> Vendor</a>
-    <a class="v2-intel-chip v2-intel-chip--fresh" href="?f=PLAYLIST#curated-resources" data-intel-filter="PLAYLIST"><strong>24</strong> Playlists</a>
+    <a class="v2-intel-chip v2-intel-chip--fresh" href="?f=PLAYLIST#curated-resources" data-intel-filter="PLAYLIST"><strong>26</strong> Playlists</a>
     <a class="v2-intel-chip" href="?f=PODCAST#curated-resources" data-intel-filter="PODCAST"><strong>13</strong> Podcasts</a>
     <a class="v2-intel-chip" href="?f=DEEP-DIVE#curated-resources" data-intel-filter="DEEP-DIVE"><strong>39</strong> Deep Dives</a>
     <a class="v2-intel-chip" href="?f=SHORT#curated-resources" data-intel-filter="SHORT"><strong>64</strong> Shorts</a>
     <a class="v2-intel-chip v2-intel-chip--cncf" href="?f=SPANISH#curated-resources" data-intel-filter="SPANISH"><strong>22</strong> Spanish</a>
-    <a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Search &amp; Filter 140 ↓</a>
+    <a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Search &amp; Filter 142 ↓</a>
     <a class="v2-intel-v1" href="/blueprints/">📐 Blueprints →</a>
   </div>
 </div>
@@ -264,6 +264,53 @@
     </center>
 
     <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="PLAYLIST">[PLAYLIST]</span><span class="md-tag" data-vtag="AZURE">[AZURE]</span><span class="md-tag" data-vtag="AWS">[AWS]</span><span class="md-tag" data-vtag="GCP">[GCP]</span><span class="md-tag" data-vtag="OPENSHIFT">[OPENSHIFT]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/videoseries?list=PLSiV_fcUcoHc" data-yt-raw="https://www.youtube.com/playlist?list=PLSiV_fcUcoHc" data-yt-title="Nubenetes Databricks Architecture: Unity Catalog, Terraform, DABs, K8s &amp; Mosaic AI" data-yt-short="0">▶ Play Playlist</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#playlist-PLSiV_fcUcoHc">🔗 Copy Link</button><a href="/ocp5/" class="v2-video-hub-link">📂 OpenShift 5 Hub →</a><a href="https://www.youtube.com/playlist?list=PLSiV_fcUcoHc" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="playlist-PLWWYjsdvUwVE" class="v2-video-anchor"></div>
+
+??? note "🎬 Nubenetes Snowflake Architecture: Warehouses, Iceberg, SPCS Kubernetes, IaC & Cortex AI"
+    !!! info "Architectural Summary"
+        17-part progressive masterclass (6 Long Deep Dives + 1 Two-Host Podcast + 10 Technical Shorts) companion to Blueprint #100 — Snowflake AI Data Cloud Reference Architecture: 3-layer shared-data SaaS architecture, native Apache Iceberg tables & Apache Polaris REST Catalog, Snowpark Container Services (SPCS) managed Kubernetes vs. AKS/EKS/GKE/OpenShift 5, zero-ACCOUNTADMIN Multi-IaC (Terraform, OpenTofu, Pulumi), snow CLI, Schemachange, dbt Slim CI, Zero-Copy Clone PR pipelines, Snowflake Native Git, Apache Airflow 3 vs. Dynamic Tables, Cortex AI & MCP, and Credit FinOps in Euros.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLWWYjsdvUwVE" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLWWYjsdvUwVE" data-watch-url="https://www.youtube.com/playlist?list=PLWWYjsdvUwVE" data-thumb="" data-channel="nubenetes" data-format="playlist" data-duration-sec="-1" data-year="2026" data-tags="NUBENETES|PLAYLIST|AZURE|AWS|GCP|OPENSHIFT" data-hub-url="/ocp5/" data-hub-label="OpenShift 5 Hub" data-takeaway="17-part progressive masterclass (6 Long Deep Dives + 1 Two-Host Podcast + 10 Technical Shorts) companion to Blueprint #100 — Snowflake AI Data Cloud Reference…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes Snowflake Architecture: Warehouses, Iceberg, SPCS Kubernetes, IaC &amp; Cortex AI</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease; z-index: 2;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="PLAYLIST">[PLAYLIST]</span><span class="md-tag" data-vtag="AZURE">[AZURE]</span><span class="md-tag" data-vtag="AWS">[AWS]</span><span class="md-tag" data-vtag="GCP">[GCP]</span><span class="md-tag" data-vtag="OPENSHIFT">[OPENSHIFT]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/videoseries?list=PLWWYjsdvUwVE" data-yt-raw="https://www.youtube.com/playlist?list=PLWWYjsdvUwVE" data-yt-title="Nubenetes Snowflake Architecture: Warehouses, Iceberg, SPCS Kubernetes, IaC &amp; Cortex AI" data-yt-short="0">▶ Play Playlist</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#playlist-PLWWYjsdvUwVE">🔗 Copy Link</button><a href="/ocp5/" class="v2-video-hub-link">📂 OpenShift 5 Hub →</a><a href="https://www.youtube.com/playlist?list=PLWWYjsdvUwVE" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+
+<div id="playlist-PLXtR-bPJqsng" class="v2-video-anchor"></div>
+
+??? note "🎬 Nubenetes Azure Cross-Tenant Identity: Secretless Managed Identity & Workload Federation"
+    !!! info "Architectural Summary"
+        12-part progressive masterclass (5 Long Deep Dives + 1 Two-Host Podcast + 6 Technical Shorts) companion to Blueprint #102 — Secretless Cross-Tenant Authentication on Azure: User-Assigned Managed Identities (UAMI), Multitenant App Registrations (AzureADMultipleOrgs), Entra Workload Identity Federation (api://AzureADTokenExchange), Azure Container Apps, Functions, Automation Accounts, and AKS, Python/.NET ClientAssertionCredential auto-refresh, 5 enterprise scenarios, Azure Lighthouse vs. Entra B2B decision rules, AADSTS troubleshooting, and €0.00 token-exchange FinOps.
+
+    <center markdown="1">
+
+    <div class="video-lazy-container" role="button" tabindex="0" data-video-id="playlist-PLXtR-bPJqsng" data-video-url="https://www.youtube-nocookie.com/embed/videoseries?list=PLXtR-bPJqsng" data-watch-url="https://www.youtube.com/playlist?list=PLXtR-bPJqsng" data-thumb="https://img.youtube.com/vi/jwASueLUzhI/hqdefault.jpg" data-channel="nubenetes" data-format="playlist" data-duration-sec="-1" data-year="2026" data-tags="NUBENETES|PLAYLIST|AZURE|KUBERNETES|FINOPS|SECURITY" data-hub-url="/finops/" data-hub-label="FinOps Hub" data-takeaway="12-part progressive masterclass (5 Long Deep Dives + 1 Two-Host Podcast + 6 Technical Shorts) companion to Blueprint #102 — Secretless Cross-Tenant Authentication…" style="position: relative; width: 720px; max-width: 100%; aspect-ratio: 16/9; background: #090e1a; border-radius: 8px; overflow: hidden; cursor: pointer; border: 1px solid var(--md-typeset-table-color);">
+      <img src="https://img.youtube.com/vi/jwASueLUzhI/hqdefault.jpg" alt="Nubenetes Azure Cross-Tenant Identity: Secretless Managed Identity &amp; Workload Federation" width="720" height="405" loading="lazy" decoding="async" class="video-lazy-playlist-bg" />
+      <div class="video-lazy-playlist-poster">
+        <span class="video-lazy-playlist-badge">@nubenetes · Curated Architectural Playlist</span>
+        <div class="video-lazy-playlist-title">Nubenetes Azure Cross-Tenant Identity: Secretless Managed Identity &amp; Workload Federation</div>
+        <span class="video-lazy-playlist-hint">Click to load interactive player (youtube-nocookie.com)</span>
+      </div>
+      <div class="video-lazy-play-btn" style="position: absolute; top: 50%; right: 24px; transform: translateY(-50%); width: 68px; height: 48px; background: rgba(0, 0, 0, 0.78); border-radius: 12px; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease; z-index: 2;">
+        <svg viewBox="0 0 24 24" style="width: 30px; height: 30px; fill: #fff; transition: fill 0.3s;"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+
+    </center>
+
+    <div class="v2-video-card-footer"><div class="v2-video-card-tags"><span class="md-tag" data-vtag="NUBENETES">[@NUBENETES]</span><span class="md-tag" data-vtag="PLAYLIST">[PLAYLIST]</span><span class="md-tag" data-vtag="AZURE">[AZURE]</span><span class="md-tag" data-vtag="KUBERNETES">[KUBERNETES]</span><span class="md-tag" data-vtag="FINOPS">[FINOPS]</span><span class="md-tag" data-vtag="SECURITY">[SECURITY &amp; IAM]</span></div><div class="v2-video-card-actions"><button type="button" class="v2-inline-watch" data-yt-embed="https://www.youtube-nocookie.com/embed/videoseries?list=PLXtR-bPJqsng" data-yt-raw="https://www.youtube.com/playlist?list=PLXtR-bPJqsng" data-yt-title="Nubenetes Azure Cross-Tenant Identity: Secretless Managed Identity &amp; Workload Federation" data-yt-short="0">▶ Play Playlist</button><button type="button" class="v2-video-copy-btn" data-copy-anchor="#playlist-PLXtR-bPJqsng">🔗 Copy Link</button><a href="/finops/" class="v2-video-hub-link">📂 FinOps Hub →</a><a href="https://www.youtube.com/playlist?list=PLXtR-bPJqsng" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
 
 <div id="playlist-PLNtKxnT9mK7g" class="v2-video-anchor"></div>
 

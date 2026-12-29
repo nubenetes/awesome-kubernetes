@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Git and Patterns for Managing Source Code Branches. Merge BOTs"
 dimension: "Architectural Foundations"
-resource_count: 364
-fresh_2025_2026_count: 28
+resource_count: 365
+fresh_2025_2026_count: 29
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/git.md"
@@ -15,7 +15,7 @@ search:
 # Git and Patterns for Managing Source Code Branches. Merge BOTs
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Architectural%20Foundations" title="Explore all Architectural Foundations categories">Architectural Foundations</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>364</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>28</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-human-in-the-loop-pr-review-with-github-copilot-cli-agents-review-first-humans-verify-last">📐 1 Blueprint ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 364 Links ↓</a><a class="v2-intel-v1" href="/v1/git/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Architectural%20Foundations" title="Explore all Architectural Foundations categories">Architectural Foundations</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>365</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>29</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-human-in-the-loop-pr-review-with-github-copilot-cli-agents-review-first-humans-verify-last">📐 1 Blueprint ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 365 Links ↓</a><a class="v2-intel-v1" href="/v1/git/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 ## Architectural Blueprint: Human-in-the-Loop PR Review With GitHub Copilot CLI (Agents Review First, Humans Verify Last)
@@ -763,6 +763,10 @@ Assists developers from specification to implementation, verification, and code 
   - [levelup.gitconnected.com: Top 30 Git Commands You Should Know To Master Git CLI](https://levelup.gitconnected.com/top-30-git-commands-you-should-know-to-master-git-cli-f04e041779bc) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for levelup.gitconnected.com: Top 30 Git Commands You Should Know To Master Git CLI covering Git Distributed Version-Control System in Git (levelup.gitconnected.com).
   - [dzone.com: Top 20 git commands with examples 🌟](https://dzone.com/articles/top-20-git-commands-with-examples)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone.com: Top 20 git commands with examples 🌟 covering Git Distributed Version-Control System in Git (dzone.com).
   - [learn.gitkraken.com/courses/git-foundations: Foundations of Git - Certification' Course | Enroll for free](https://learn.gitkraken.com/courses/git-foundations)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for learn.gitkraken.com/courses/git-foundations: Foundations of Git - Certification' Course | Enroll for free covering Git Distributed Version-Control System in Git (learn.gitkraken.com).
+## Github Bots
+
+  - **(2026)** [MergeRamp](https://www.mergeramp.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — GitHub App that adds a merge queue to repositories without GitHub's own, including private repositories on the GitHub Team plan. It works through GitHub auto-merge: in strict mode, each pull request is updated with the latest base branch and must pass its required checks before GitHub merges it.
+  - [stackoverflow.com: Bot to automatically reverse GitHub pull request merges](https://stackoverflow.com/questions/27820309/bot-to-automatically-reverse-github-pull-request-merges)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for stackoverflow.com: Bot to automatically reverse GitHub pull request merges covering GitHub bots in Git (stackoverflow.com).
 ## Feature Flags Feature Toggles
 
   - [#FeatureFlags](https://x.com/i/jf/onboarding/web?redirect_after_login=%2Fhashtag%2Ffeatureflag&mode=login) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for #FeatureFlags covering Feature Flags Feature Toggles in Git (x.com).
@@ -842,9 +846,6 @@ Assists developers from specification to implementation, verification, and code 
 ## Gitea
 
   - [itnext.io: Setup a Private Git-Repository in Kubernetes with Gitea](https://itnext.io/setup-a-private-git-repository-in-kubernetes-with-gitea-64f5ea1e5070) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Setup a Private Git-Repository in Kubernetes with Gitea covering Gitea in Git (itnext.io).
-## Github Bots
-
-  - [stackoverflow.com: Bot to automatically reverse GitHub pull request merges](https://stackoverflow.com/questions/27820309/bot-to-automatically-reverse-github-pull-request-merges)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for stackoverflow.com: Bot to automatically reverse GitHub pull request merges covering GitHub bots in Git (stackoverflow.com).
 ## Github Code Scanner
 
   - [analyticsindiamag.com: GitHub launches code scanner to flag security vulnerabilities](https://analyticsindiamag.com/ai-news-updates/github-launches-code-scanner-to-flag-security-vulnerabilities) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for analyticsindiamag.com: GitHub launches code scanner to flag security vulnerabilities covering GitHub Code Scanner in Git (analyticsindiamag.com).

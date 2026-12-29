@@ -15,6 +15,8 @@ VIDEO_SPOTLIGHT_START = "<!-- VIDEO_SPOTLIGHT_START -->"
 VIDEO_SPOTLIGHT_END = "<!-- VIDEO_SPOTLIGHT_END -->"
 
 PLAYLIST_DATES = {
+    "PLXtR-bPJqsng": "Dec 2026",
+    "PLWWYjsdvUwVE": "Dec 2026",
     "PLSiV_fcUcoHc": "Dec 2026",
     "PLDUUxWPCUnQs": "Dec 2026",
     "PLYLndwQDYq9I": "Dec 2026",
@@ -43,7 +45,7 @@ PLAYLIST_DATES = {
     "PLEy77ddIvsH4": "Nov 2026",
     "PLPshE-mkC590": "Nov 2026",
     "PLE9XanQNEMZs": "Dec 2026",
-    "PLXDBfnEd7RX8": "Nov 2026",
+    "PLXDBfnEd7RX8": "Dec 2026",
     "PLF-sI1t2ehbs": "Dec 2026",
     "PLIHPlQVunY48": "Dec 2026",
     "PLCvH88mzNLo8": "Nov 2026",
@@ -80,7 +82,7 @@ PLAYLIST_DATES = {
     "PLY9afYE9hx70": "Sep 2026",
     "PLKhyB4rhIIjw": "Sep 2026",
     "PLMgCx_Yg_x48": "Sep 2026",
-    "PLVaF5eQPP4Uc": "Sep 2026",
+    "PLVaF5eQPP4Uc": "Dec 2026",
     "PLPVp_aWNumcM": "Sep 2026",
     "PLBMAtCXWYfZA": "Dec 2026",
     "PLB-3xSV3dAoU": "Dec 2026",
@@ -235,6 +237,46 @@ HUB_PLAYLIST_SUPPLEMENT: list[dict] = [
             "keyless OIDC CI/CD, Airflow 3, AKS/EKS/GKE/OpenShift 5, Mosaic AI, MLflow 3, and DBU FinOps in Euros."
         ),
         "video_order": 2,
+        "year": "2026",
+        "company": "Nubenetes",
+        "source_provenance": "Official @nubenetes YouTube Channel",
+        "is_nubenetes": True,
+        "stars": 5,
+    },
+    {
+        "raw_url": "https://www.youtube.com/playlist?list=PLWWYjsdvUwVE",
+        "title": "Nubenetes Snowflake Architecture: Warehouses, Iceberg, SPCS Kubernetes, IaC & Cortex AI",
+        "category": "Cloud Data Platforms",
+        "technology": "Snowflake Enterprise Architecture",
+        "summary": (
+            "17-part progressive masterclass (6 Long Deep Dives + 1 Two-Host Podcast + 10 Technical Shorts) "
+            "companion to Blueprint #100 — Snowflake AI Data Cloud Reference Architecture: 3-layer shared-data "
+            "SaaS architecture, native Apache Iceberg tables & Apache Polaris REST Catalog, Snowpark Container "
+            "Services (SPCS) managed Kubernetes vs. AKS/EKS/GKE/OpenShift 5, zero-ACCOUNTADMIN Multi-IaC "
+            "(Terraform, OpenTofu, Pulumi), snow CLI, Schemachange, dbt Slim CI, Zero-Copy Clone PR pipelines, "
+            "Snowflake Native Git, Apache Airflow 3 vs. Dynamic Tables, Cortex AI & MCP, and Credit FinOps in Euros."
+        ),
+        "video_order": 3,
+        "year": "2026",
+        "company": "Nubenetes",
+        "source_provenance": "Official @nubenetes YouTube Channel",
+        "is_nubenetes": True,
+        "stars": 5,
+    },
+    {
+        "raw_url": "https://www.youtube.com/playlist?list=PLXtR-bPJqsng",
+        "title": "Nubenetes Azure Cross-Tenant Identity: Secretless Managed Identity & Workload Federation",
+        "category": "Cloud Native",
+        "technology": "Microsoft Azure and Entra ID",
+        "summary": (
+            "12-part progressive masterclass (5 Long Deep Dives + 1 Two-Host Podcast + 6 Technical Shorts) "
+            "companion to Blueprint #102 — Secretless Cross-Tenant Authentication on Azure: User-Assigned Managed "
+            "Identities (UAMI), Multitenant App Registrations (AzureADMultipleOrgs), Entra Workload Identity "
+            "Federation (api://AzureADTokenExchange), Azure Container Apps, Functions, Automation Accounts, and AKS, "
+            "Python/.NET ClientAssertionCredential auto-refresh, 5 enterprise scenarios, Azure Lighthouse vs. Entra B2B "
+            "decision rules, AADSTS troubleshooting, and €0.00 token-exchange FinOps."
+        ),
+        "video_order": 4,
         "year": "2026",
         "company": "Nubenetes",
         "source_provenance": "Official @nubenetes YouTube Channel",
@@ -2821,7 +2863,7 @@ def generate_v2_videos():
         "",
         "## Official Nubenetes NotebookLM Video Playlists",
         "",
-        '!!! info "69 Curated Architectural Tracks · Verified through December 2026"',
+        '!!! info "71 Curated Architectural Tracks · Verified through December 2026"',
         '    Explore our modular, AI-synthesized architectural masterclasses and deep dives on the official [**@nubenetes YouTube Channel**](https://www.youtube.com/@nubenetes/playlists). Organized across ten focused engineering domains, each track is continuously updated to reflect 2026 enterprise standards.',
         "",
         "### 🏛️ Cloud Data Platforms, Open Lakehouse & Analytics",
@@ -2830,6 +2872,7 @@ def generate_v2_videos():
         "| :--- | :--- | :---: | :--- |",
         '| **Cloud Data & Open Lakehouse (Iceberg, Airflow 3 & K8s)** | [Nubenetes Cloud Data & Open Lakehouse: Iceberg, ClickHouse, Trino, Airflow 3 & K8s](https://www.youtube.com/playlist?list=PLDUUxWPCUnQs) | `Dec 2026` | 20-part progressive masterclass (7 Long Deep Dives + 1 Two-Host Podcast + 12 Technical Shorts) companion to [Blueprint #98 — Cloud Data Platforms & Open Lakehouse](/lakehouse-data-platforms/#architectural-blueprint-cloud-data-platforms-and-open-lakehouse-for-devops-sre-kubernetes-and-ai-architects): DevOps/SRE analogies, Apache Iceberg v3, Delta UniForm, Apache Hudi, Unity Catalog vs. Apache Polaris, 8-platform comparison, sovereign air-gapped Kubernetes & Red Hat OpenShift 5, Apache Airflow 3 vs. Dagster/Lakeflow/Dynamic Tables, Multi-IaC & Multi-CI/CD, governed MCP semantic layers, EU Data Act (Jan 2027), and EUR (`€`) FinOps. Companion podcasts: [EN (`Y91GdY-Zpfo`)](https://www.youtube.com/watch?v=Y91GdY-Zpfo&list=PLBMAtCXWYfZA) · [ES (`7RjNxZyYCis`)](https://www.youtube.com/watch?v=7RjNxZyYCis&list=PLB-3xSV3dAoU). |',
         '| **Databricks Enterprise (Unity Catalog, DABs & Mosaic AI)** | [Nubenetes Databricks Architecture: Unity Catalog, Terraform, DABs, K8s & Mosaic AI](https://www.youtube.com/playlist?list=PLSiV_fcUcoHc) | `Dec 2026` | 17-part progressive masterclass (6 Long Deep Dives + 1 Two-Host Podcast + 10 Technical Shorts) companion to [Blueprint #99 — Databricks Enterprise Reference Architecture](/databricks/#architectural-blueprint-databricks-enterprise-reference-architecture-control-vs-compute-planes-unity-catalog-terraform-dabs-and-mosaic-ai): split Control vs. Compute Planes across AWS, Azure Databricks, and GCP, Delta Lake Liquid Clustering & UniForm Iceberg, Unity Catalog & Metric Views MCP, 2-stage Terraform/OpenTofu/Bicep/Pulumi + DABs (`databricks.yml`), keyless OIDC CI/CD, Airflow 3, AKS/EKS/GKE/OpenShift 5, Mosaic AI, MLflow 3, and DBU FinOps in Euros (`€`). Companion podcasts: [EN (`7FbsjfilPmg`)](https://www.youtube.com/watch?v=7FbsjfilPmg&list=PLBMAtCXWYfZA) · [ES (`ZeWbAaVnEUo`)](https://www.youtube.com/watch?v=ZeWbAaVnEUo&list=PLB-3xSV3dAoU). |',
+        '| **Snowflake Enterprise (Warehouses, Iceberg, SPCS K8s & Cortex AI)** | [Nubenetes Snowflake Architecture: Warehouses, Iceberg, SPCS Kubernetes, IaC & Cortex AI](https://www.youtube.com/playlist?list=PLWWYjsdvUwVE) | `Dec 2026` | 17-part progressive masterclass (6 Long Deep Dives + 1 Two-Host Podcast + 10 Technical Shorts) companion to [Blueprint #100 — Snowflake AI Data Cloud Reference Architecture](/snowflake/#architectural-blueprint-snowflake-enterprise-reference-architecture-shared-data-warehouses-iceberg-snowpark-container-services-terraform-and-cortex-ai): 3-layer shared-data SaaS architecture, native Apache Iceberg tables & Apache Polaris REST Catalog, Snowpark Container Services (SPCS) managed Kubernetes vs. AKS/EKS/GKE/OpenShift 5, zero-`ACCOUNTADMIN` Multi-IaC (Terraform, OpenTofu, Pulumi), `snow` CLI, Schemachange, `dbt` Slim CI, Zero-Copy Clone PR pipelines, Snowflake Native Git, Apache Airflow 3 vs. Dynamic Tables, Cortex AI & MCP, and Credit FinOps in Euros (`€`). Companion podcasts: [EN (`oxq3T-_cDXA`)](https://www.youtube.com/watch?v=oxq3T-_cDXA&list=PLBMAtCXWYfZA) · [ES (`xq0R3D11G4g`)](https://www.youtube.com/watch?v=xq0R3D11G4g&list=PLB-3xSV3dAoU). |',
         "",
         "### 🤖 Enterprise AI, Agents & Agentic SRE",
         "",
@@ -2861,7 +2904,7 @@ def generate_v2_videos():
         '| **VMs & Docker to Kubernetes (FinOps & Migration)** | [Nubenetes VMs & Docker to Kubernetes: FinOps, Serverless & Migration](https://www.youtube.com/playlist?list=PLfL-UbeVCZqs) | `Dec 2026` | 28-part masterclass (1 Deep Dive Podcast + 6 deep dives + 21 Technical Shorts) companion to [`/managed-kubernetes-in-public-cloud/`](/managed-kubernetes-in-public-cloud/): when to stay on 1–2 VMs with Docker Engine / Podman and per-repo Bitbucket Pipelines, when to use Serverless Containers (ACA, Cloud Run, Fargate), and when to graduate to Managed Kubernetes (AKS, EKS, GKE, OpenShift, K3s & Talos Linux)—covering EUR FinOps crossover math, Cross-AZ/NAT taxes, blind CPU limits, stateful CDC/MirrorMaker 2 cutovers, OIDC/Cosign/Kyverno DevSecOps, AI GPUs, and the 10-point CTO Scorecard. |',
         '| **Azure Red Hat OpenShift (ARO HCP)** | [Nubenetes Azure Red Hat OpenShift (ARO) with Hosted Control Planes (HCP)](https://www.youtube.com/playlist?list=PLU_tovQ-veEc) | `Nov 2026` | 12-part engineering series (5 deep dives + 7 Shorts) on Azure Red Hat OpenShift (ARO) with Hosted Control Planes (HCP) GA: decoupled control-plane architecture, FinOps cost savings, workload isolation & governance, ARO vs AKS vs Container Apps, Isovalent eBPF/Cilium networking, and MCP AI integration. |',
         "| **NVIDIA Kubernetes Engine (NVKE)** | [Nubenetes NVIDIA Kubernetes Engine (NVKE): Bare-Metal GPU Cloud Guide](https://www.youtube.com/playlist?list=PLPVDu1Q58BQM) | `Nov 2026` | Architectural deep dives and production engineering guide on NVIDIA Kubernetes Engine (NVKE) for self-hosted bare-metal GPU clouds: nvkectl kind-to-management-to-tenant cluster factory on Kubernetes 1.36.3 & Ubuntu 26.04/24.04 LTS, 13-module Go 1.27.4 workspace, PostgreSQL workflow_outbox + Temporal, CAPI v1.13.6 + CAPNICo v0.1.0, nvke-agent gRPC port 15005, TPM + SPIFFE/SPIRE 1.14.1, OVN-Kubernetes 2.4.2, and NVKR/AICR/CRE/NVSentinel DSX OS. |",
-        "| **Red Hat OpenShift 5** | [Nubenetes Red Hat OpenShift 5: Architecture, AI & Virtualization Guide](https://www.youtube.com/playlist?list=PLXDBfnEd7RX8) | `Nov 2026` | Comprehensive architectural guide, technical deep dives, and production reference companion to [`/ocp5/`](/ocp5/): Kubernetes 1.36 and CRI-O 1.36 core, non-disruptive in-place updates from 4.22, 3-year release lifecycle, OpenShift Lightspeed autonomous AI triage, Model Context Protocol (MCP) server & gateway GA, OpenShift Virtualization 5 with QEMU Change Block Tracking (CBT) backups, Confidential Containers (CoCo) with hardware TEEs, and O-Cloud Manager edge deployments. |",
+        "| **Red Hat OpenShift 5** | [Nubenetes Red Hat OpenShift 5: Architecture, AI & Virtualization Guide](https://www.youtube.com/playlist?list=PLXDBfnEd7RX8) | `Dec 2026` | Comprehensive architectural guide, technical deep dives, and production reference companion to [`/ocp5/`](/ocp5/): Kubernetes 1.36 and CRI-O 1.36 core, non-disruptive in-place updates from 4.22, 3-year release lifecycle, OpenShift Lightspeed autonomous AI triage, Model Context Protocol (MCP) server & gateway GA, OpenShift Virtualization 5 with QEMU Change Block Tracking (CBT) backups, Confidential Containers (CoCo) with hardware TEEs, and O-Cloud Manager edge deployments. |",
         "| **Kubernetes Autoscaling Strategy** | [Nubenetes Kubernetes Autoscaling: HPA, VPA, KEDA, Knative & Karpenter Guide](https://www.youtube.com/playlist?list=PLF-sI1t2ehbs) | `Dec 2026` | Comprehensive architectural guide, decision matrix, and production engineering reference companion to [`/kubernetes-autoscaling/`](/kubernetes-autoscaling/): Layer 1 (Workload: HPA, VPA in-place resizing, KEDA, Knative KPA, predictive ML) and Layer 2 (Infrastructure: Cluster Autoscaler, Karpenter group-less provisioning, active consolidation, and PDB anti-conflict rules). |",
         "| **Azure Container Strategy** | [Nubenetes Azure Container Strategy: ACI, Container Apps and AKS Architecture](https://www.youtube.com/playlist?list=PLUlxI33bzjWQ) | `Dec 2026` | Architectural decision guide and engineering deep dive on Azure Container Strategy: Azure Container Instances (ACI), Azure Container Apps (ACA), and Azure Kubernetes Service (AKS Standard and AKS Automatic). Covers the 5 decision dimensions (Control, Operations, Scale, Networking, Portability), KEDA queue scaling, Karpenter NAP, Envoy ingress, subnet delegation, persistent volumes, and FinOps idle-compute economics. |",
         "| **Enterprise Kubernetes Platforms** | [Nubenetes Enterprise Kubernetes Platforms: AKS, OpenShift, Tanzu and Rancher](https://www.youtube.com/playlist?list=PLAs2nHm8nh2A) | `Dec 2026` | Strategic evaluation and multi-distribution matrix companion to [`/managed-kubernetes-in-public-cloud/`](/managed-kubernetes-in-public-cloud/) across cloud, hybrid on-premises, edge, and private data centers: AKS Standard/Automatic, AKS Local (Azure Arc / Azure Stack HCI), Red Hat OpenShift (ARO), VMware Tanzu (VKS), and SUSE Rancher (RKE2 fleet management). |",
@@ -2890,6 +2933,7 @@ def generate_v2_videos():
         "",
         "| Dimension | Curated Playlist | Updated | Focus Area |",
         "| :--- | :--- | :---: | :--- |",
+        '| **Azure Cross-Tenant Identity (Secretless UAMI & WIF)** | [Nubenetes Azure Cross-Tenant Identity: Secretless Managed Identity & Workload Federation](https://www.youtube.com/playlist?list=PLXtR-bPJqsng) | `Dec 2026` | 12-part progressive masterclass (5 Long Deep Dives + 1 Two-Host Podcast + 6 Technical Shorts) companion to [Blueprint #102 — Secretless Cross-Tenant Authentication on Azure](/azure/#architectural-blueprint-secretless-cross-tenant-authentication-on-azure-managed-identities-multitenant-app-registrations-workload-identity-federation-and-azure-container-apps): User-Assigned Managed Identities (UAMI), Multitenant App Registrations (`AzureADMultipleOrgs`), Entra Workload Identity Federation (`api://AzureADTokenExchange`), Azure Container Apps, Functions, Automation Accounts & AKS, Python/.NET `ClientAssertionCredential`, 5 enterprise scenarios (ISV SaaS, M&A, SOC/FinOps & AI Agents), Azure Lighthouse vs. Entra B2B decision rules, `AADSTS` fixes, and `€0.00` token-exchange FinOps. Companion podcasts: [EN (`mAe2wUp4dUE`)](https://www.youtube.com/watch?v=mAe2wUp4dUE&list=PLBMAtCXWYfZA) · [ES (`cFwPqIiMjBA`)](https://www.youtube.com/watch?v=cFwPqIiMjBA&list=PLB-3xSV3dAoU). |',
         "| **Microsoft Entra Resource Policy & Terraform** | [Nubenetes Microsoft Entra Resource Policy: Policies as Code & Terraform](https://www.youtube.com/playlist?list=PLIft90MRSSsI) | `Nov 2026` | 5-part engineering series (2 deep dives + 3 Shorts) on Microsoft Entra Resource Policy and Policies as Code with Terraform (`azuread`, `msgraph`, `azapi`): preventative identity guardrails, stopping misconfigurations and rogue admins, declarative CI/CD workflows, and safe policy rollouts. |",
         "| **NVIDIA NVKR: Supply Chain, SBOM & Release Factory** | [Nubenetes NVIDIA Kubernetes Recipes (NVKR): Supply Chain, SBOM & Release Guide](https://www.youtube.com/playlist?list=PLc06IRjYpC80) | `Nov 2026` | Architectural deep dive and Shorts on NVIDIA Kubernetes Recipes (`dsx-ai-factory/nvkr`): Go 1.27.4 `Definition → Run → Release` pipeline for NVKE and AICR, dependency DAG Plan inspection (`bin/nvkr run plan`/`graph`), Packer KVM QCOW2 node images, catalog-pinned Syft CycloneDX 1.5 offline SBOMs, Sigstore Cosign attestations, and `bin/nvkr release verify` policy enforcement. |",
         "| **Storage Compliance and IaC** | [Nubenetes Azure Storage WORM and ERP Compliance (Spain Central)](https://www.youtube.com/playlist?list=PLc2WtEw1pojo) | `Oct 2026` | Immutable WORM storage architecture on Azure Blob Storage (Terraform, Bicep, Ansible) in Spain Central for Commercial Code Art. 30, Anti-Fraud Law 11/2021, and VeriFactu compliance with 75%+ FinOps lifecycle savings. [SPANISH CONTENT] |",
@@ -2936,8 +2980,8 @@ def generate_v2_videos():
         "",
         "| Dimension | Curated Playlist | Updated | Focus Area |",
         "| :--- | :--- | :---: | :--- |",
-        "| **Podcasts (English)** | [Cloud Native Podcasts (English)](https://www.youtube.com/playlist?list=PLBMAtCXWYfZA) | `Dec 2026` | Curated deep-dive audio/video masterclasses covering Cloud Data & Open Lakehouse, Databricks Enterprise, Forward Deployed Engineering (FDE), Software Engineer vs. AI Engineer & DevOps/SRE, Azure SRE Agent, AWS Ops Agent (AWS SRE Agent), GCP Gemini Cloud Assist, AI Software Factories, the 48-Concept AI Atlas, VMs & Docker to Kubernetes FinOps, AI SRE, NVIDIA NVKR, Apache Kafka 4.x, Microsoft Foundry, Kubernetes platforms, OpenShift 4.20/5, P99 latency, eBPF (OBI), Gateway API, and GKE. |",
-        "| **Podcasts (Español)** | [Podcasts (Español)](https://www.youtube.com/playlist?list=PLB-3xSV3dAoU) | `Dec 2026` | Masterclasses y análisis arquitectónicos en español: Plataformas de Datos Cloud y Open Lakehouse, Databricks Empresarial, Ingeniería Forward Deployed (FDE), Ingeniero de Software vs. IA y DevOps/SRE, Azure SRE Agent, AWS Ops Agent (AWS SRE Agent), GCP Gemini Cloud Assist, Fábricas de Software con IA, Microsoft Foundry, observabilidad eBPF, OpenShift 4.20 y arquitecturas cloud native enterprise. [SPANISH CONTENT] |",
+        "| **Podcasts (English)** | [Cloud Native Podcasts (English)](https://www.youtube.com/playlist?list=PLBMAtCXWYfZA) | `Dec 2026` | Curated deep-dive audio/video masterclasses covering Azure Cross-Tenant Identity (Secretless UAMI & WIF), Snowflake Enterprise, Cloud Data & Open Lakehouse, Databricks Enterprise, Forward Deployed Engineering (FDE), Software Engineer vs. AI Engineer & DevOps/SRE, Azure SRE Agent, AWS Ops Agent (AWS SRE Agent), GCP Gemini Cloud Assist, AI Software Factories, the 48-Concept AI Atlas, VMs & Docker to Kubernetes FinOps, AI SRE, NVIDIA NVKR, Apache Kafka 4.x, Microsoft Foundry, Kubernetes platforms, OpenShift 4.20/5, P99 latency, eBPF (OBI), Gateway API, and GKE. |",
+        "| **Podcasts (Español)** | [Podcasts (Español)](https://www.youtube.com/playlist?list=PLB-3xSV3dAoU) | `Dec 2026` | Masterclasses y análisis arquitectónicos en español: Autenticación Cross-Tenant Sin Secretos en Azure, Snowflake Empresarial, Plataformas de Datos Cloud y Open Lakehouse, Databricks Empresarial, Ingeniería Forward Deployed (FDE), Ingeniero de Software vs. IA y DevOps/SRE, Azure SRE Agent, AWS Ops Agent (AWS SRE Agent), GCP Gemini Cloud Assist, Fábricas de Software con IA, Microsoft Foundry, observabilidad eBPF, OpenShift 4.20 y arquitecturas cloud native enterprise. [SPANISH CONTENT] |",
         "| **Awesome Kubernetes & Radar Guide** | [Nubenetes Awesome Kubernetes and Cloud Native Guide](https://www.youtube.com/playlist?list=PLH1sVn4CEfPY) | `Sep 2026` | Curated cloud-native architectural guides, 2026 Nubenetes V2 technology radars, Model Context Protocol (MCP) workflows, and production Kubernetes blueprints. |",
         "| **Cloud Native Tutorials** | [Nubenetes Cloud Native Architecture and Tutorials](https://www.youtube.com/playlist?list=PLQAXmE_Qq4bU) | `Sep 2026` | Foundational cloud-native architectures, split-brain DNS & FQDN routing, Jenkins/Traefik modernization tutorials, and platform engineering blueprints. |",
         "| **SRE Decision Architecture** | [Nubenetes JevOps and System 1 Decision Models](https://www.youtube.com/playlist?list=PLWwVdOapXzDc) | `Sep 2026` | Reflexive System 1 decision models for cloud-native infrastructure, submillisecond log filtering, John Rood's Law for safe AI failure modes, and production deployment patterns. |",
@@ -2946,6 +2990,8 @@ def generate_v2_videos():
 
     # Dynamically append any newly discovered @nubenetes playlists from inventory
     known_playlist_ids = {
+        "PLXtR-bPJqsng",
+        "PLWWYjsdvUwVE",
         "PLSiV_fcUcoHc",
         "PLDUUxWPCUnQs",
         "PLYLndwQDYq9I",
@@ -3119,6 +3165,7 @@ def get_category_video_tracks() -> dict:
             {"title": "Microsoft Foundry on AKS", "url": "https://www.youtube.com/playlist?list=PLTnJqweOdjPU", "updated": "Nov 2026"},
         ],
         "azure": [
+            {"title": "Azure Cross-Tenant Identity (WIF)", "url": "https://www.youtube.com/playlist?list=PLXtR-bPJqsng", "updated": "Dec 2026"},
             {"title": "AKS for IT Admins (36 Eps · MS Learn)", "url": "/videos/cloud-native/#azure-kubernetes-service-aks-for-it-admins", "updated": "Nov 2026"},
             {"title": "Azure SRE Agent (30-Part Masterclass)", "url": "/videos/#enterprise-ai-agents-agentic-sre", "updated": "Dec 2026"},
             {"title": "Azure Landing Zones 2026 (ALZ)", "url": "https://www.youtube.com/playlist?list=PLCgDGrDt3kNU", "updated": "Oct 2026"},
@@ -3174,7 +3221,7 @@ def get_category_video_tracks() -> dict:
             {"title": "AKS for IT Admins (36 Eps · MS Learn)", "url": "/videos/cloud-native/#azure-kubernetes-service-aks-for-it-admins", "updated": "Nov 2026"},
         ],
         "ocp5": [
-            {"title": "Red Hat OpenShift 5 Guide", "url": "https://www.youtube.com/playlist?list=PLXDBfnEd7RX8", "updated": "Nov 2026"},
+            {"title": "Red Hat OpenShift 5 Guide", "url": "https://www.youtube.com/playlist?list=PLXDBfnEd7RX8", "updated": "Dec 2026"},
             {"title": "ARO with Hosted Control Planes (HCP)", "url": "https://www.youtube.com/playlist?list=PLU_tovQ-veEc", "updated": "Nov 2026"},
         ],
         "ocp4": [
@@ -3182,7 +3229,7 @@ def get_category_video_tracks() -> dict:
             {"title": "OpenShift Legacy & Air-Gapped", "url": "https://www.youtube.com/playlist?list=PLOb7y_S6Kcd8", "updated": "Sep 2026"},
         ],
         "openshift": [
-            {"title": "Red Hat OpenShift 5 Guide", "url": "https://www.youtube.com/playlist?list=PLXDBfnEd7RX8", "updated": "Nov 2026"},
+            {"title": "Red Hat OpenShift 5 Guide", "url": "https://www.youtube.com/playlist?list=PLXDBfnEd7RX8", "updated": "Dec 2026"},
             {"title": "ARO with Hosted Control Planes (HCP)", "url": "https://www.youtube.com/playlist?list=PLU_tovQ-veEc", "updated": "Nov 2026"},
             {"title": "OpenShift 4.20 (Day 0 to Day 2)", "url": "https://www.youtube.com/playlist?list=PLDbL5Dh24a5g", "updated": "Oct 2026"},
         ],

@@ -16,7 +16,7 @@ search:
 
 <div class="v2-cat-intel" markdown="0">
 <div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Cloud%20Providers%20%28Hyperscalers%29" title="Explore all Cloud Providers (Hyperscalers) categories">Cloud Providers (Hyperscalers)</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>415</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>134</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>1</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-active-directory-vs-microsoft-entra-id-cloud-and-hybrid-identity-mapping-phased-migration-and-zero-trust-controls">📐 7 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 415 Links ↓</a><a class="v2-intel-v1" href="/v1/azure/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
-<div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="/videos/cloud-native/#azure-kubernetes-service-aks-for-it-admins">AKS for IT Admins (36 Eps · MS Learn)</a> · <a href="/videos/#enterprise-ai-agents-agentic-sre">Azure SRE Agent (30-Part Masterclass)</a> · <a href="https://www.youtube.com/playlist?list=PLCgDGrDt3kNU">Azure Landing Zones 2026 (ALZ)</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
+<div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="https://www.youtube.com/playlist?list=PLXtR-bPJqsng">Azure Cross-Tenant Identity (WIF)</a> · <a href="/videos/cloud-native/#azure-kubernetes-service-aks-for-it-admins">AKS for IT Admins (36 Eps · MS Learn)</a> · <a href="/videos/#enterprise-ai-agents-agentic-sre">Azure SRE Agent (30-Part Masterclass)</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
 ## Architectural Blueprint: Azure Landing Zones (Core vs. Platform)
@@ -651,6 +651,24 @@ var credential = new ClientAssertionCredential(
 [![Secretless Cross-Tenant Authentication on Azure — Managed Identities, Multitenant Apps and Entra Workload Identity Federation by Nubenetes](/images/nubenetes_azure_cross_tenant_managed_identity_federation.svg){: width="1600" height="1120" }](/images/nubenetes_azure_cross_tenant_managed_identity_federation.svg)
 
 </center>
+
+<center markdown="1">
+
+[![Secretless Cross-Tenant Azure Auth: Managed Identity & WIF — NotebookLM Deep Dive Podcast (EN) by Nubenetes](/images/nubenetes_azure_cross_tenant_wif_podcast_cover.webp)](https://www.youtube.com/watch?v=mAe2wUp4dUE&list=PLBMAtCXWYfZA)
+
+*🎙️ Click the cover to play the [Deep Dive Podcast (EN)](https://www.youtube.com/watch?v=mAe2wUp4dUE&list=PLBMAtCXWYfZA) · 📺 Or watch the full [12-Part Azure Cross-Tenant Identity Playlist (`PLXtR-bPJqsng`)](https://www.youtube.com/playlist?list=PLXtR-bPJqsng).*
+
+</center>
+
+<center markdown="1">
+
+[![Autenticación Cross-Tenant Sin Secretos en Azure (ES) — Podcast NotebookLM por Nubenetes](/images/nubenetes_azure_cross_tenant_wif_podcast_cover_es.webp)](https://www.youtube.com/watch?v=cFwPqIiMjBA&list=PLB-3xSV3dAoU)
+
+*🎙️ Haz clic en la portada para escuchar el [Podcast en Español](https://www.youtube.com/watch?v=cFwPqIiMjBA&list=PLB-3xSV3dAoU) dentro de [Cloud Native Podcasts (Español)](https://www.youtube.com/playlist?list=PLB-3xSV3dAoU).*
+
+</center>
+
+**Companion Video Masterclass &amp; Audio Debate (`@nubenetes`)**: [⭐ **12-Part Azure Cross-Tenant Identity Playlist (5 Deep Dives + Podcast + 6 Shorts)**](https://www.youtube.com/playlist?list=PLXtR-bPJqsng) · [🎙️ **Podcast (EN)**](https://www.youtube.com/watch?v=mAe2wUp4dUE&list=PLBMAtCXWYfZA) · [🎙️ **Podcast (ES)**](https://www.youtube.com/watch?v=cFwPqIiMjBA&list=PLB-3xSV3dAoU) · [🎥 **Zero-Trust IAM Video Tracks**](/videos/#zero-trust-security-iam-software-supply-chain)
 
 *References (Community Walkthrough + HTTP-200 Verified Official Microsoft Learn Documentation):* **[Cloudtips: Cross-Tenant Authentication With Azure Container Apps, Managed Identity and Federated Credentials](https://cloudtips.nl/cross-tenant-authentication-with-azure-container-apps-managed-identity-and-federated-credentials-361f02cf17a2)** · **[Configure an App to Trust a Managed Identity](https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation-config-app-trust-managed-identity)** · **[Entra Workload Identity Federation](https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation)** · **[Managed Identities Overview](https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/overview)** · **[Azure Container Apps Managed Identity](https://learn.microsoft.com/en-us/azure/container-apps/managed-identity)** · **[Convert App to Multitenant](https://learn.microsoft.com/en-us/entra/identity-platform/howto-convert-app-to-be-multi-tenant)** · **[Apps and Service Principals](https://learn.microsoft.com/en-us/entra/identity-platform/app-objects-and-service-principals)** · **[OAuth 2.0 Client Credentials Flow](https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-client-creds-grant-flow)** · **[Python `ClientAssertionCredential`](https://learn.microsoft.com/en-us/python/api/azure-identity/azure.identity.clientassertioncredential?view=azure-python)** · **[.NET `ClientAssertionCredential`](https://learn.microsoft.com/en-us/dotnet/api/azure.identity.clientassertioncredential?view=azure-dotnet)** · **[AKS Workload Identity](https://learn.microsoft.com/en-us/azure/aks/workload-identity-overview)** · **[App Service Managed Identity](https://learn.microsoft.com/en-us/azure/app-service/overview-managed-identity)** · **[Automation Account Managed Identity](https://learn.microsoft.com/en-us/azure/automation/enable-managed-identity-for-automation)** · **[Azure RBAC Role Assignments](https://learn.microsoft.com/en-us/azure/role-based-access-control/role-assignments-steps)** · **[Azure Lighthouse Overview](https://learn.microsoft.com/en-us/azure/lighthouse/overview)** · **[Entra Cross-Tenant Access Overview](https://learn.microsoft.com/en-us/entra/external-id/cross-tenant-access-overview)**.
 

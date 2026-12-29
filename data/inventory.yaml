@@ -804002,3 +804002,31 @@ https://cert-agid.gov.it:
   youtube_mosaic: {}
   impact_score: 89
   category: eu-cloud-italy
+https://www.mergeramp.com:
+  title: MergeRamp
+  description: '- GitHub App that adds a merge queue to repositories without GitHub''s
+    own, including private repositories on the GitHub Team plan. It works through
+    GitHub auto-merge: in strict mode, each pull request is updated with the latest
+    base branch and must pass its required checks before GitHub merges it.'
+  ai_summary: 'GitHub App that adds a merge queue to repositories without GitHub''s
+    own, including private repositories on the GitHub Team plan. It works through
+    GitHub auto-merge: in strict mode, each pull request is updated with the latest
+    base branch and must pass its required checks before GitHub merges it.'
+  year: '2026'
+  stars: 3
+  status: online
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  hierarchy:
+  - Architectural Foundations
+  - Git
+  - GitHub bots
+  v1_locations:
+  - docs/git.md
+  v2_locations:
+  - git.md
+  addition_method: manual
+  discovered_at: '2026-12-29T10:53:50.923921+01:00'
+  tags:
+  - '[EMERGING]'
