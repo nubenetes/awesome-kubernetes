@@ -1,0 +1,322 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">AKS Ephemeral OS Disks: Local Host NVMe vs. Remote Managed OS Disks</title>
+  <desc id="desc">Architecture blueprint illustrating AKS Ephemeral OS Disks inside a physical Azure host server rack across NvmeDisk, ResourceDisk, and CacheDisk placement modes, bypassed network latency versus durable Azure Disk CSI, Azure Files CSI, and Azure Container Storage, the silent Managed OS Disk fallback rule by VM SKU, lifecycle wipe boundaries, and zero-downtime node pool migration.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090E1A" />
+      <stop offset="50%" stop-color="#0B1325" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="headerBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0C223B" />
+      <stop offset="55%" stop-color="#111C38" />
+      <stop offset="100%" stop-color="#063128" />
+    </linearGradient>
+    <linearGradient id="hostGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0C223B" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="nvmeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#063128" />
+      <stop offset="100%" stop-color="#0B1E23" />
+    </linearGradient>
+    <linearGradient id="remoteGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E1B4B" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="warnGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2B161B" />
+      <stop offset="50%" stop-color="#241B10" />
+      <stop offset="100%" stop-color="#082A24" />
+    </linearGradient>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#38BDF8" />
+    </marker>
+    <marker id="arrowEmerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#34D399" />
+    </marker>
+    <marker id="arrowRose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#FB7185" />
+    </marker>
+    <style>
+      .font-sans { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+      .font-mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .h-title { font-size: 31px; font-weight: 800; fill: #F8FAFC; letter-spacing: -0.4px; }
+      .h-sub { font-size: 14.5px; font-weight: 500; fill: #CBD5E1; }
+      .sec-label { font-size: 11.5px; font-weight: 800; letter-spacing: 1.1px; text-transform: uppercase; }
+      .card-title { font-size: 18px; font-weight: 700; fill: #F8FAFC; }
+      .sub-title { font-size: 14.5px; font-weight: 700; fill: #E2E8F0; }
+      .body { font-size: 13px; fill: #CBD5E1; }
+      .small { font-size: 11.8px; fill: #94A3B8; }
+      .mono-sm { font-size: 11.5px; fill: #7DD3FC; }
+      .badge-txt { font-size: 11.2px; font-weight: 700; }
+    </style>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#bg)" />
+
+  <!-- Subtle Blueprint Grid -->
+  <g stroke="#1E293B" stroke-width="1" opacity="0.28">
+    <line x1="0" y1="120" x2="1600" y2="120" />
+    <line x1="0" y1="600" x2="1600" y2="600" />
+    <line x1="0" y1="792" x2="1600" y2="792" />
+    <line x1="800" y1="120" x2="800" y2="1080" opacity="0.18" />
+  </g>
+
+  <!-- 1. TOP HEADER (y=24..112) -->
+  <g class="font-sans">
+    <rect x="36" y="24" width="1528" height="88" rx="14" fill="url(#headerBar)" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.5" />
+    <rect x="58" y="40" width="232" height="22" rx="11" fill="#0369A1" fill-opacity="0.45" stroke="#38BDF8" stroke-width="1" />
+    <text x="174" y="55" text-anchor="middle" class="badge-txt" fill="#BAE6FD">NUBENETES · AKS STORAGE</text>
+    <text x="58" y="94" class="h-title">AKS Ephemeral OS Disks: Local Host NVMe vs. Remote Managed OS Disks</text>
+    <text x="1540" y="61" text-anchor="end" class="font-mono" font-size="12" fill="#34D399" font-weight="700">€0.00 OS DISK COST · SUB-MS LOCAL I/O</text>
+    <text x="1540" y="88" text-anchor="end" class="h-sub">Direct PCIe/NVMe placement on Azure host vs. network-attached storage</text>
+  </g>
+
+  <!-- 2. MAIN ARCHITECTURE SPLIT (y=130..588) -->
+  <!-- LEFT/CENTER: Physical Azure Host Server Rack -->
+  <g class="font-sans">
+    <rect x="36" y="130" width="972" height="458" rx="16" fill="url(#hostGrad)" stroke="#38BDF8" stroke-width="1.8" />
+    <rect x="58" y="148" width="430" height="24" rx="12" fill="#075985" fill-opacity="0.55" stroke="#38BDF8" stroke-width="1" />
+    <text x="273" y="164" text-anchor="middle" class="sec-label" fill="#BAE6FD">INSIDE PHYSICAL AZURE HOST SERVER RACK</text>
+    <text x="984" y="165" text-anchor="end" class="font-mono" font-size="11.5" fill="#94A3B8">Single Hypervisor · Zero Remote Network Hops</text>
+
+    <!-- Stylized Server Rack Blade Visual (far left) -->
+    <g transform="translate(58, 192)">
+      <rect x="0" y="0" width="132" height="286" rx="10" fill="#090E1A" stroke="#334155" stroke-width="1.6" />
+      <text x="66" y="22" text-anchor="middle" class="badge-txt" fill="#94A3B8">AZURE RACK</text>
+      <rect x="12" y="34" width="108" height="28" rx="4" fill="#131D31" stroke="#334155" />
+      <circle cx="24" cy="48" r="3" fill="#22C55E" /><circle cx="34" cy="48" r="3" fill="#38BDF8" />
+      <rect x="48" y="44" width="60" height="8" rx="2" fill="#1E293B" />
+
+      <rect x="12" y="70" width="108" height="28" rx="4" fill="#131D31" stroke="#334155" />
+      <circle cx="24" cy="84" r="3" fill="#22C55E" /><circle cx="34" cy="84" r="3" fill="#38BDF8" />
+      <rect x="48" y="80" width="60" height="8" rx="2" fill="#1E293B" />
+
+      <!-- Highlighted Active Host Blade -->
+      <rect x="8" y="106" width="116" height="58" rx="6" fill="#0C3147" stroke="#38BDF8" stroke-width="2" />
+      <circle cx="22" cy="124" r="3.5" fill="#34D399" /><circle cx="33" cy="124" r="3.5" fill="#38BDF8" />
+      <text x="72" y="128" text-anchor="middle" class="badge-txt" fill="#F8FAFC">HOST BLADE</text>
+      <text x="66" y="148" text-anchor="middle" class="font-mono" font-size="10" fill="#7DD3FC">AKS Node VM</text>
+
+      <rect x="12" y="172" width="108" height="28" rx="4" fill="#131D31" stroke="#334155" />
+      <circle cx="24" cy="186" r="3" fill="#22C55E" /><circle cx="34" cy="186" r="3" fill="#38BDF8" />
+      <rect x="48" y="182" width="60" height="8" rx="2" fill="#1E293B" />
+
+      <rect x="12" y="208" width="108" height="28" rx="4" fill="#131D31" stroke="#334155" />
+      <circle cx="24" cy="222" r="3" fill="#22C55E" /><circle cx="34" cy="222" r="3" fill="#38BDF8" />
+      <rect x="48" y="218" width="60" height="8" rx="2" fill="#1E293B" />
+
+      <rect x="12" y="244" width="108" height="28" rx="4" fill="#131D31" stroke="#334155" />
+      <circle cx="24" cy="258" r="3" fill="#22C55E" /><circle cx="34" cy="258" r="3" fill="#38BDF8" />
+      <rect x="48" y="254" width="60" height="8" rx="2" fill="#1E293B" />
+    </g>
+
+    <!-- Connector Rack Blade -> AKS Worker Node VM -->
+    <line x1="186" y1="327" x2="220" y2="327" stroke="#38BDF8" stroke-width="2.4" marker-end="url(#arrowCyan)" />
+
+    <!-- AKS Worker Node VM Box -->
+    <rect x="224" y="192" width="332" height="286" rx="12" fill="#0E1729" stroke="#60A5FA" stroke-width="1.7" />
+    <text x="244" y="220" class="card-title">AKS Worker Node VM</text>
+    <text x="244" y="239" class="small">Linux (Ubuntu / Azure Linux) · System &amp; Stateless Pools</text>
+
+    <rect x="244" y="254" width="292" height="48" rx="8" fill="#172554" stroke="#60A5FA" stroke-opacity="0.7" />
+    <text x="260" y="275" class="sub-title" fill="#DBEAFE">Stateless Pods &amp; Containers</text>
+    <text x="260" y="293" class="small">APIs, gateways, workers, emptyDir (bounded sizeLimit)</text>
+
+    <rect x="244" y="314" width="292" height="48" rx="8" fill="#0B2A3E" stroke="#38BDF8" stroke-opacity="0.7" />
+    <text x="260" y="335" class="sub-title" fill="#BAE6FD">kubelet + containerd</text>
+    <text x="260" y="353" class="font-mono" font-size="11" fill="#7DD3FC">/var/lib/containerd · /var/lib/kubelet · PLEG</text>
+
+    <rect x="244" y="374" width="292" height="48" rx="8" fill="#132238" stroke="#334155" />
+    <text x="260" y="395" class="sub-title">OS Image &amp; Node Logs</text>
+    <text x="260" y="413" class="font-mono" font-size="11" fill="#94A3B8">OCI layers · /var/log/pods · default 128 GB Linux</text>
+
+    <rect x="244" y="434" width="292" height="30" rx="6" fill="#064E3B" fill-opacity="0.4" stroke="#34D399" stroke-opacity="0.6" />
+    <text x="390" y="454" text-anchor="middle" class="badge-txt" fill="#6EE7B7">Stateful Pods use CSI (never OS Disk / hostPath)</text>
+
+    <!-- Local Direct PCIe Bus Arrow -->
+    <g>
+      <line x1="556" y1="335" x2="628" y2="335" stroke="#34D399" stroke-width="4" marker-end="url(#arrowEmerald)" marker-start="url(#arrowEmerald)" />
+      <rect x="562" y="287" width="60" height="36" rx="6" fill="#064E3B" stroke="#34D399" stroke-width="1.2" />
+      <text x="592" y="303" text-anchor="middle" class="badge-txt" fill="#A7F3D0">PCIe</text>
+      <text x="592" y="317" text-anchor="middle" class="font-mono" font-size="9.5" fill="#6EE7B7">LOCAL</text>
+      <text x="592" y="356" text-anchor="middle" class="small" fill="#6EE7B7">Sub-ms</text>
+    </g>
+
+    <!-- Ephemeral OS Disk & 3 Placement Modes -->
+    <rect x="632" y="192" width="354" height="286" rx="12" fill="url(#nvmeGrad)" stroke="#34D399" stroke-width="2" />
+    <text x="652" y="220" class="card-title" fill="#ECFDF5">Ephemeral OS Disk (Host Local)</text>
+    <text x="652" y="239" class="small" fill="#A7F3D0">3 Azure Local Placement Modes (Auto-Selected by SKU)</text>
+
+    <!-- Mode 1: NvmeDisk -->
+    <rect x="652" y="256" width="314" height="62" rx="8" fill="#052E25" stroke="#34D399" stroke-width="1.3" />
+    <text x="668" y="278" class="font-mono" font-size="13" font-weight="700" fill="#6EE7B7">1. NvmeDisk</text>
+    <rect x="852" y="263" width="102" height="20" rx="10" fill="#047857" />
+    <text x="903" y="277" text-anchor="middle" class="badge-txt" fill="#ECFDF5">FASTEST · v6</text>
+    <text x="668" y="298" class="body">Direct local NVMe (e.g., <tspan class="font-mono" fill="#E2E8F0">Ddsv6 / Edsv6</tspan>)</text>
+    <text x="668" y="313" class="small">Max IOPS &amp; throughput · Ideal for AI/containerd bursts</text>
+
+    <!-- Mode 2: ResourceDisk -->
+    <rect x="652" y="328" width="314" height="62" rx="8" fill="#0B2229" stroke="#38BDF8" stroke-width="1.2" />
+    <text x="668" y="350" class="font-mono" font-size="13" font-weight="700" fill="#7DD3FC">2. ResourceDisk</text>
+    <rect x="862" y="335" width="92" height="20" rx="10" fill="#0369A1" />
+    <text x="908" y="349" text-anchor="middle" class="badge-txt" fill="#E0F2FE">v5 d-SERIES</text>
+    <text x="668" y="370" class="body">Local temp SSD (e.g., <tspan class="font-mono" fill="#E2E8F0">D4ds_v5: 150 GiB</tspan>)</text>
+    <text x="668" y="385" class="small">OS image must fit temp disk · Wipe on stop/deallocate</text>
+
+    <!-- Mode 3: CacheDisk -->
+    <rect x="652" y="400" width="314" height="62" rx="8" fill="#172033" stroke="#64748B" stroke-width="1.2" />
+    <text x="668" y="422" class="font-mono" font-size="13" font-weight="700" fill="#CBD5E1">3. CacheDisk</text>
+    <rect x="862" y="407" width="92" height="20" rx="10" fill="#334155" />
+    <text x="908" y="421" text-anchor="middle" class="badge-txt" fill="#E2E8F0">LEGACY v3/v4</text>
+    <text x="668" y="442" class="body">VM OS cache (e.g., <tspan class="font-mono" fill="#E2E8F0">D4s_v3: 100 GiB</tspan>)</text>
+    <text x="668" y="457" class="small">Shares cache with Premium data disk read caching</text>
+
+    <!-- 4 Value Pills at Bottom of Host Box -->
+    <g transform="translate(58, 502)">
+      <rect x="0" y="0" width="218" height="64" rx="10" fill="#052E25" stroke="#34D399" stroke-opacity="0.65" />
+      <text x="16" y="25" class="sub-title" fill="#6EE7B7">✓ Lower R/W Latency</text>
+      <text x="16" y="46" class="small">Direct host bus · No network hop</text>
+
+      <rect x="234" y="0" width="224" height="64" rx="10" fill="#0C2A42" stroke="#38BDF8" stroke-opacity="0.65" />
+      <text x="250" y="25" class="sub-title" fill="#7DD3FC">✓ Faster Boot &amp; Scale</text>
+      <text x="250" y="46" class="small">~35–60s node boot &amp; reimage</text>
+
+      <rect x="474" y="0" width="220" height="64" rx="10" fill="#052E25" stroke="#34D399" stroke-opacity="0.65" />
+      <text x="490" y="25" class="sub-title" fill="#6EE7B7">✓ €0.00 OS Disk Cost</text>
+      <text x="490" y="46" class="small">Saves ~€9.50–€19 / node / month</text>
+
+      <rect x="710" y="0" width="218" height="64" rx="10" fill="#1E293B" stroke="#818CF8" stroke-opacity="0.65" />
+      <text x="726" y="25" class="sub-title" fill="#C7D2FE">✓ No P10 Throttle</text>
+      <text x="726" y="46" class="small">Avoids 500 IOPS PLEG timeouts</text>
+    </g>
+  </g>
+
+  <!-- NETWORK BOUNDARY BRIDGE (x=1008..1096) -->
+  <g class="font-sans">
+    <!-- Blocked OS Disk path (top) -->
+    <line x1="1008" y1="295" x2="1096" y2="295" stroke="#FB7185" stroke-width="2.2" stroke-dasharray="6,6" />
+    <circle cx="1052" cy="295" r="16" fill="#4C0519" stroke="#FB7185" stroke-width="2" />
+    <text x="1052" y="301" text-anchor="middle" font-size="16" font-weight="800" fill="#FECDD3">✕</text>
+    <text x="1052" y="261" text-anchor="middle" class="badge-txt" fill="#FDA4AF">OS DISK</text>
+    <text x="1052" y="274" text-anchor="middle" class="badge-txt" fill="#FDA4AF">BYPASSED</text>
+
+    <!-- Active CSI Persistent Data path (bottom) -->
+    <line x1="1008" y1="448" x2="1094" y2="448" stroke="#34D399" stroke-width="2.8" marker-end="url(#arrowEmerald)" />
+    <rect x="1014" y="405" width="76" height="32" rx="6" fill="#064E3B" stroke="#34D399" stroke-width="1" />
+    <text x="1052" y="419" text-anchor="middle" class="badge-txt" fill="#A7F3D0">CSI / PVC</text>
+    <text x="1052" y="432" text-anchor="middle" class="font-mono" font-size="9.5" fill="#6EE7B7">DURABLE</text>
+  </g>
+
+  <!-- RIGHT: External Durable Azure Storage Fabric -->
+  <g class="font-sans">
+    <rect x="1098" y="130" width="466" height="458" rx="16" fill="url(#remoteGrad)" stroke="#818CF8" stroke-width="1.8" />
+    <rect x="1120" y="148" width="330" height="24" rx="12" fill="#312E81" stroke="#818CF8" stroke-width="1" />
+    <text x="1285" y="164" text-anchor="middle" class="sec-label" fill="#C7D2FE">EXTERNAL DURABLE STORAGE (NETWORK)</text>
+
+    <!-- Remote Managed OS Disk (Comparison) -->
+    <rect x="1120" y="192" width="422" height="90" rx="10" fill="#2A121D" stroke="#FB7185" stroke-opacity="0.7" stroke-dasharray="5,4" />
+    <text x="1138" y="218" class="sub-title" fill="#FECDD3">Remote Managed OS Disk (Fallback Only)</text>
+    <text x="1138" y="238" class="body">Travels over DC network to remote Azure Storage</text>
+    <text x="1138" y="256" class="small">Use only for diskless SKUs, CMK ADE, or stateful node OS state.</text>
+    <text x="1138" y="272" class="font-mono" font-size="11" fill="#FDA4AF">P10 (128 GB): 500 IOPS baseline · Higher bill · Slower reboot</text>
+
+    <!-- Durable CSI Targets Header -->
+    <text x="1120" y="313" class="sec-label" fill="#6EE7B7">PERSIST CRITICAL &amp; STATEFUL DATA HERE (PVCs / PAAS)</text>
+
+    <!-- Azure Disk CSI -->
+    <rect x="1120" y="328" width="422" height="60" rx="10" fill="#0B2239" stroke="#38BDF8" stroke-opacity="0.75" />
+    <text x="1138" y="352" class="sub-title" fill="#BAE6FD">Azure Disk CSI (RWO · Block)</text>
+    <text x="1138" y="372" class="small"><tspan class="font-mono" fill="#7DD3FC">managed-csi-premium</tspan> / Premium SSD v2 · DBs, queues, WALs</text>
+
+    <!-- Azure Files CSI -->
+    <rect x="1120" y="398" width="422" height="60" rx="10" fill="#062E2A" stroke="#34D399" stroke-opacity="0.75" />
+    <text x="1138" y="422" class="sub-title" fill="#A7F3D0">Azure Files CSI (RWX · Shared)</text>
+    <text x="1138" y="442" class="small"><tspan class="font-mono" fill="#6EE7B7">azurefile-csi</tspan> (SMB 3.1.1 / NFS 4.1) · Multi-pod shared files</text>
+
+    <!-- Azure Container Storage -->
+    <rect x="1120" y="468" width="422" height="50" rx="10" fill="#1E1B4B" stroke="#A78BFA" stroke-opacity="0.75" />
+    <text x="1138" y="490" class="sub-title" fill="#DDD6FE">Azure Container Storage (acstor)</text>
+    <text x="1138" y="507" class="small">Local NVMe pools &amp; Elastic SAN orchestration for stateful K8s</text>
+
+    <!-- Azure Blob / Managed DBs -->
+    <rect x="1120" y="528" width="422" height="44" rx="10" fill="#172033" stroke="#64748B" />
+    <text x="1138" y="555" class="body"><tspan font-weight="700" fill="#E2E8F0">Blob CSI / Managed PaaS:</tspan> Object data, PostgreSQL Flex, backups</text>
+  </g>
+
+  <!-- 3. MIDDLE STRIP: THE #1 PRODUCTION TRAP — SILENT FALLBACK RULE (y=606..782) -->
+  <g class="font-sans">
+    <rect x="36" y="606" width="1528" height="174" rx="14" fill="url(#warnGrad)" stroke="#F59E0B" stroke-opacity="0.75" stroke-width="1.6" />
+    <rect x="58" y="622" width="450" height="22" rx="11" fill="#78350F" stroke="#FBBF24" stroke-width="1" />
+    <text x="283" y="637" text-anchor="middle" class="sec-label" fill="#FDE68A">THE #1 AKS TRAP: SILENT FALLBACK TO MANAGED OS DISK</text>
+    <text x="1540" y="638" text-anchor="end" class="font-mono" font-size="12" fill="#FDE68A">Rule: OS Disk Size (128 GB default Linux) &lt;= max(Cache, Local Temp/NVMe)</text>
+
+    <!-- Pill 1: Diskless FAIL -->
+    <rect x="58" y="658" width="484" height="104" rx="10" fill="#2A1219" stroke="#FB7185" stroke-width="1.5" />
+    <text x="78" y="685" class="sub-title" fill="#FECDD3">✕ Standard_D2s_v5 / D4s_v5 (No "d"!) </text>
+    <text x="78" y="707" class="font-mono" font-size="12" fill="#FDA4AF">0 GiB Cache · 0 GiB Local Temp Disk</text>
+    <text x="78" y="730" class="body">If <tspan class="font-mono">os_disk_type</tspan> is omitted, AKS <tspan font-weight="700" fill="#FFE4E6">silently falls back</tspan></text>
+    <text x="78" y="748" class="body">to a remote P10 Managed OS Disk (extra bill + latency).</text>
+
+    <!-- Pill 2: Undersized Temp WARN -->
+    <rect x="558" y="658" width="484" height="104" rx="10" fill="#261E0D" stroke="#FBBF24" stroke-width="1.5" />
+    <text x="578" y="685" class="sub-title" fill="#FDE68A">⚠ Standard_D2ds_v5 (Undersized Temp)</text>
+    <text x="578" y="707" class="font-mono" font-size="12" fill="#FCD34D">75 GiB Temp SSD &lt; 128 GB Default Linux OS</text>
+    <text x="578" y="730" class="body"><tspan font-weight="700" fill="#FEF3C7">Silently falls back</tspan> to Managed Disk at default 128 GB!</text>
+    <text x="578" y="748" class="body">Set <tspan class="font-mono" fill="#FDE68A">--node-osdisk-size 64</tspan> or upgrade to <tspan class="font-mono" fill="#FDE68A">D4ds_v5</tspan>.</text>
+
+    <!-- Pill 3: Sized Ephemeral PASS -->
+    <rect x="1058" y="658" width="484" height="104" rx="10" fill="#052E25" stroke="#34D399" stroke-width="1.6" />
+    <text x="1078" y="685" class="sub-title" fill="#A7F3D0">✓ Standard_D4ds_v5 / D4ds_v6 (Recommended)</text>
+    <text x="1078" y="707" class="font-mono" font-size="12" fill="#6EE7B7">150 GiB Temp SSD (v5) / Local NVMe (v6) &gt;= 128 GB</text>
+    <text x="1078" y="730" class="body">Fits default 128 GB OS natively. <tspan font-weight="700" fill="#ECFDF5">Always set explicitly:</tspan></text>
+    <text x="1078" y="748" class="font-mono" font-size="11.8" fill="#6EE7B7">os_disk_type = "Ephemeral" (fails fast instead of fallback)</text>
+  </g>
+
+  <!-- 4. BOTTOM 3-COLUMN PRODUCTION ENGINEERING BAR (y=798..1068) -->
+  <g class="font-sans">
+    <!-- Col 1: Key Benefits & Best Fit -->
+    <rect x="36" y="798" width="496" height="270" rx="14" fill="#0E1729" stroke="#34D399" stroke-opacity="0.65" stroke-width="1.5" />
+    <text x="60" y="830" class="card-title" fill="#6EE7B7">1. Benefits and Best-Fit Pools</text>
+    <line x1="60" y1="844" x2="508" y2="844" stroke="#34D399" stroke-opacity="0.3" />
+    <text x="60" y="874" class="body">• <tspan font-weight="700" fill="#F8FAFC">System + Stateless User Pools:</tspan> Default choice for</text>
+    <text x="72" y="893" class="small">CoreDNS, Ingress, APIs, workers, and Karpenter/NAP pools.</text>
+    <text x="60" y="924" class="body">• <tspan font-weight="700" fill="#F8FAFC">Eliminates Image-Pull Stalls:</tspan> Fast local unpack for</text>
+    <text x="72" y="943" class="small">large AI/ML and JVM images without P10 IOPS caps.</text>
+    <text x="60" y="974" class="body">• <tspan font-weight="700" fill="#F8FAFC">Instant Node FinOps:</tspan> €0.00/mo OS disk bill per node</text>
+    <text x="72" y="993" class="small">(~€9.50–€19/mo saved per 128 GB P10/E10 disk avoided).</text>
+    <text x="60" y="1024" class="body">• <tspan font-weight="700" fill="#F8FAFC">Faster Autoscaling &amp; Upgrades:</tspan> Shorter surge &amp;</text>
+    <text x="72" y="1043" class="small">reimage windows reduce blue-green cluster upgrade times.</text>
+
+    <!-- Col 2: Ephemeral Lifecycle & Failure Boundary -->
+    <rect x="552" y="798" width="496" height="270" rx="14" fill="#0E1729" stroke="#FB7185" stroke-opacity="0.65" stroke-width="1.5" />
+    <text x="576" y="830" class="card-title" fill="#FDA4AF">2. Lifecycle Wipe and Caveats</text>
+    <line x1="576" y1="844" x2="1024" y2="844" stroke="#FB7185" stroke-opacity="0.3" />
+    <text x="576" y="874" class="body">• <tspan font-weight="700" fill="#FFE4E6">Data Is Permanently Wiped</tspan> on node delete, scale-down,</text>
+    <text x="588" y="893" class="small">reimage, upgrade, deallocate, or physical host heal.</text>
+    <text x="576" y="924" class="body">• <tspan font-weight="700" fill="#FFE4E6">DiskPressure Risk:</tspan> Unbounded <tspan class="font-mono" fill="#FCA5A5">emptyDir</tspan> shares the OS</text>
+    <text x="588" y="943" class="small">disk — always declare <tspan class="font-mono" fill="#FCA5A5">sizeLimit</tspan> and ship logs off-node.</text>
+    <text x="576" y="974" class="body">• <tspan font-weight="700" fill="#FFE4E6">Encryption Nuance:</tspan> No Azure Disk Encryption (ADE) —</text>
+    <text x="588" y="993" class="small">use <tspan class="font-mono" fill="#CBD5E1">EncryptionAtHost</tspan> (CMK/PMK) for OS/temp at-rest.</text>
+    <text x="576" y="1024" class="body">• <tspan font-weight="700" fill="#FFE4E6">Snapshots Unsupported:</tspan> Cannot stop/snapshot node VM</text>
+    <text x="588" y="1043" class="small">OS disks — treat every AKS node strictly as cattle.</text>
+
+    <!-- Col 3: IaC & Zero-Downtime Migration -->
+    <rect x="1068" y="798" width="496" height="270" rx="14" fill="#0E1729" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1.5" />
+    <text x="1092" y="830" class="card-title" fill="#7DD3FC">3. IaC and Zero-Downtime Migration</text>
+    <line x1="1092" y1="844" x2="1540" y2="844" stroke="#38BDF8" stroke-opacity="0.3" />
+    <text x="1092" y="874" class="body">• <tspan font-weight="700" fill="#F8FAFC">Immutable Setting:</tspan> <tspan class="font-mono" fill="#7DD3FC">os_disk_type</tspan> cannot be changed</text>
+    <text x="1104" y="893" class="small">in-place on an existing AKS node pool.</text>
+    <text x="1092" y="924" class="body">• <tspan font-weight="700" fill="#F8FAFC">Step 1 (Add):</tspan> Provision parallel pool with <tspan class="font-mono" fill="#7DD3FC">D4ds_v5/v6</tspan></text>
+    <text x="1104" y="943" class="small">and explicit <tspan class="font-mono" fill="#7DD3FC">--node-osdisk-type Ephemeral</tspan>.</text>
+    <text x="1092" y="974" class="body">• <tspan font-weight="700" fill="#F8FAFC">Step 2 (Shift):</tspan> Cordon &amp; drain legacy pool (<tspan class="font-mono" fill="#7DD3FC">PDB</tspan>-safe);</text>
+    <text x="1104" y="993" class="small">verify PVCs reattach cleanly across AZs.</text>
+    <text x="1092" y="1024" class="body">• <tspan font-weight="700" fill="#F8FAFC">Step 3 (Verify):</tspan> Audit with <tspan class="font-mono" fill="#7DD3FC">az aks nodepool show</tspan></text>
+    <text x="1104" y="1043" class="small">(<tspan class="font-mono" fill="#6EE7B7">osDiskType: Ephemeral</tspan>) before deleting legacy pool.</text>
+  </g>
+
+  <!-- 5. FOOTER (y=1096) -->
+  <text x="800" y="1096" text-anchor="middle" class="font-sans small">Nubenetes Visual Architecture Blueprint · nubenetes.com/azure · Original Vector SVG (Verified English Microsoft Learn &amp; Terraform References)</text>
+</svg>
