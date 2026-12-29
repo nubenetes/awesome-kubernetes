@@ -928,6 +928,110 @@ flowchart TD
 *Official References (HTTP-200 Verified English Microsoft Learn Documentation):* [Choose an Azure Compute Service for Containers](https://learn.microsoft.com/en-us/azure/architecture/guide/choose-azure-container-service) · [General Considerations for Choosing an Azure Container Service](https://learn.microsoft.com/en-us/azure/architecture/guide/container-service-general-considerations) · [Compare Azure Container Apps With Other Options](https://learn.microsoft.com/en-us/azure/container-apps/Compare-options) · [Azure App Service Overview](https://learn.microsoft.com/en-us/azure/app-service/overview) · [Deployment Slots in App Service](https://learn.microsoft.com/en-us/azure/app-service/deploy-staging-slots) · [Reliability in Azure App Service (AZs)](https://learn.microsoft.com/en-us/azure/reliability/reliability-app-service) · [App Service Private Endpoints](https://learn.microsoft.com/en-us/azure/app-service/overview-private-endpoint) · [Azure Container Apps Overview](https://learn.microsoft.com/en-us/azure/container-apps/overview) · [Scaling Rules in Container Apps (KEDA)](https://learn.microsoft.com/en-us/azure/container-apps/scale-app) · [What Is AKS Automatic?](https://learn.microsoft.com/en-us/azure/aks/intro-aks-automatic) · [What Is AKS?](https://learn.microsoft.com/en-us/azure/aks/what-is-aks) · [ACR Authentication With Managed Identity](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-authentication-managed-identity) · [Entra Workload Identity With AKS](https://learn.microsoft.com/en-us/azure/aks/workload-identity-overview).
 
 *Cross-Linked Hubs:* [VMs and Docker vs. Serverless Containers vs. Kubernetes (FinOps)](managed-kubernetes-in-public-cloud.md#architectural-blueprint-when-to-switch-from-vms-and-docker-to-serverless-containers-or-kubernetes) · [Enterprise Shared Multi-Tenant AKS](azure.md#architectural-blueprint-enterprise-shared-kubernetes-platforms-on-azure-aks) · [Azure Defense-in-Depth Security Checklist](azure.md#architectural-blueprint-azure-defense-in-depth-security-checklist-app-service-private-aks-sql-storage-and-cosmos-db) · [Self-Service Azure Platform Engineering Lab (3 Golden Paths)](iac.md#architectural-blueprint-self-service-azure-platform-engineering-lab-github-oidc-terraform-golden-paths-and-two-pass-verified-teardown).
+
+## Architectural Blueprint: AKS Ephemeral OS Disks vs. Remote Managed OS Disks — Local Host NVMe Placement, VM SKU Sizing and Durable CSI Storage
+
+!!! info "Sub-Millisecond Local Host Storage and Zero OS Disk Bill — Without Falling Into AKS's Silent Managed-Disk Fallback"
+    Many teams assume **[Azure Kubernetes Service (`AKS`)](https://learn.microsoft.com/en-us/azure/aks/cluster-configuration)** always provisions remote **[Azure Managed Disks](https://learn.microsoft.com/en-us/azure/virtual-machines/managed-disks-overview)** for worker node OS disks unless manually overridden — while others assume they already run **[Ephemeral OS Disks](https://learn.microsoft.com/en-us/azure/virtual-machines/ephemeral-os-disks)**. In reality, AKS **defaults to Ephemeral OS Disks automatically only when** your requested OS disk size (`128 GB` Linux default) fits inside the VM SKU's local cache or temporary/NVMe disk — and **silently falls back** to a slower, billed remote Managed OS Disk whenever it does not. Always declare `os_disk_type = "Ephemeral"` explicitly in Terraform or CLI so undersized SKUs fail fast at plan/deploy time instead of regressing silently in production.
+
+### 1. How Ephemeral OS Disks Work Inside the Physical Azure Host Rack (3 Placement Modes)
+
+When configured as Ephemeral, the node's OS disk lives directly on the **physical Azure host server running your AKS worker VM** rather than traversing the data-center network to remote Azure Storage. That keeps `/var/lib/containerd` image unpacks, `/var/lib/kubelet` state, and container rootfs I/O on the local PCIe/host bus with **zero network hops** and **€0.00 additional OS disk storage cost**.
+
+Azure automatically selects one of three local placement modes depending on the VM generation and SKU:
+
+| Placement Mode | Typical VM Generation / SKUs | Backing Host Hardware | Engineering Trade-Off |
+| :--- | :--- | :--- | :--- |
+| **`NvmeDisk`** *(Fastest)* | **v6** (`Standard_D4ds_v6`, `D4lds_v6`, `Edsv6`) | Direct local NVMe SSD | Highest IOPS and throughput; best fit for heavy `containerd` pulls and AI/ML node pools. |
+| **`ResourceDisk`** | **v4/v5 `d`-series** (`Standard_D4ds_v5`, `E4ds_v5`) | Local temporary SSD | Predictable temp disk (`150 GiB` on `D4ds_v5`); wipes immediately on stop/deallocate/reimage. |
+| **`CacheDisk`** *(Legacy)* | **v3/v4** (`Standard_D4s_v3`, `DSv3` with cache) | Host OS disk cache | Shares host cache with Premium data disk read-caching; verify cache size `>= os_disk_size_gb`. |
+
+### 2. Ephemeral vs. Remote Managed OS Disks (Side-by-Side Matrix)
+
+| Dimension | Ephemeral OS Disk (Local Host) | Remote Managed OS Disk (Network-Attached) |
+| :--- | :--- | :--- |
+| **Physical Location** | Local NVMe / temp SSD / OS cache on host blade | Remote Azure Storage cluster over DC network |
+| **Read/Write Latency &amp; IOPS** | **Sub-millisecond** local bus; no `P10` (`500 IOPS`) throttle | Network hop; `P10` (`128 GB`) baseline throttles heavy image unpacks |
+| **Node Boot, Reimage &amp; Scale-Out** | **~35–60s** faster autoscaling, surge upgrades &amp; self-heal | Slower provisioning &amp; restart during cluster upgrades |
+| **OS Disk Storage Cost** | **`€0.00` / node / month** (included in VM SKU) | `~€9.50–€19` / node / month per `128 GB` `E10`/`P10` disk |
+| **Persistence / Reboot Wipe** | **Permanently wiped** on delete, scale-down, reimage, deallocate, or host heal | Survives stop/deallocate and host replacement |
+| **VM Snapshots &amp; ADE** | Not supported (use **`EncryptionAtHost`** instead) | Supported (OS snapshots &amp; CMK/ADE if mandated) |
+| **Ideal AKS Workloads** | System pools, stateless APIs, ingress, batch, `Karpenter`/`NAP` | Legacy diskless SKUs or compliance-mandated ADE pools |
+
+### 3. VM SKU Sizing Cheatsheet (Avoiding Silent Fallback)
+
+AKS follows one deterministic rule: **`requested os_disk_size_gb <= max(VM OS Cache, Local Temp/NVMe Capacity)`**.
+
+| Azure VM SKU | `"d"` Local Temp / NVMe? | Approx. Local Capacity | Default `128 GB` Linux OS Disk | Fix / Recommendation |
+| :--- | :---: | :---: | :--- | :--- |
+| **`Standard_D2s_v5` / `D4s_v5`** | No (`s_v5` is diskless) | `0 GiB` | **Silently falls back to Managed OS Disk** | Switch to **`D4ds_v5`** or **`D4ds_v6`** |
+| **`Standard_D2ds_v5`** | Yes (temp SSD) | `75 GiB` | **Silently falls back to Managed OS Disk** (`75 < 128`) | Either set `--node-osdisk-size 64` or upgrade to **`D4ds_v5`** |
+| **`Standard_D4ds_v5`** | Yes (temp SSD) | `150 GiB` | **Ephemeral (`ResourceDisk`)** | Solid general-purpose v5 default (`os_disk_size_gb = 128`) |
+| **`Standard_D4ds_v6`** | Yes (local NVMe) | `>= 150 GiB` NVMe | **Ephemeral (`NvmeDisk`)** | Preferred 2026 default for fast `containerd` &amp; AI pools |
+
+*Where Stateful &amp; Critical Data MUST Live:* Never write durable state to the node OS disk or unbacked `hostPath`. Route persistent pod data over CSI to **[Azure Disk CSI (`managed-csi-premium` / Premium SSD v2)](https://learn.microsoft.com/en-us/azure/aks/azure-csi-disk-storage-provision)** (`RWO`), **[Azure Files CSI (`azurefile-csi` SMB 3.1.1 / NFS 4.1)](https://learn.microsoft.com/en-us/azure/aks/azure-csi-files-storage-provision)** (`RWX`), **[Azure Container Storage (`acstor`)](https://learn.microsoft.com/en-us/azure/storage/container-storage/container-storage-introduction)** for high-density local NVMe/Elastic SAN pools, or managed PaaS databases.
+
+### 4. Declarative Terraform, Azure CLI and Zero-Downtime Migration
+
+Because `os_disk_type` is **immutable** on an existing AKS node pool, enforce it explicitly in **[Terraform (`azurerm_kubernetes_cluster_node_pool`)](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/kubernetes_cluster_node_pool)** and migrate legacy Managed-OS pools via parallel blue-green replacement:
+
+```hcl
+resource "azurerm_kubernetes_cluster_node_pool" "stateless_ephemeral" {
+  name                         = "stateless"
+  kubernetes_cluster_id        = azurerm_kubernetes_cluster.example.id
+  vm_size                      = "Standard_D4ds_v5" # 150 GiB temp SSD >= 128 GB OS disk
+  os_disk_type                 = "Ephemeral"        # Fails fast instead of silent fallback
+  os_disk_size_gb              = 128
+  enable_host_encryption       = true               # EncryptionAtHost (replaces ADE)
+  auto_scaling_enabled         = true
+  min_count                    = 2
+  max_count                    = 10
+  zones                        = ["1", "2", "3"]
+  temporary_name_for_rotation  = "statelessrot"
+}
+```
+
+```bash
+# 1. Create parallel Ephemeral node pool (placeholder names)
+az aks nodepool add \
+  --resource-group rg-aks-example \
+  --cluster-name aks-example \
+  --name stateless2 \
+  --node-vm-size Standard_D4ds_v5 \
+  --node-osdisk-type Ephemeral \
+  --node-osdisk-size 128 \
+  --enable-encryption-at-host
+
+# 2. Verify osDiskType is truly Ephemeral (not silently Managed)
+az aks nodepool show \
+  --resource-group rg-aks-example \
+  --cluster-name aks-example \
+  --name stateless2 \
+  --query "{osDiskType:osDiskType, osDiskSizeGB:osDiskSizeGB, vmSize:vmSize}"
+
+# 3. Cordon & drain legacy Managed-OS pool respecting PDBs, then remove it
+kubectl cordon -l agentpool=legacy
+kubectl drain -l agentpool=legacy --ignore-daemonsets --delete-emptydir-data
+az aks nodepool delete --resource-group rg-aks-example --cluster-name aks-example --name legacy
+```
+
+### 5. What to Notice — 5 Production Pitfalls
+
+1. **Silent Fallback on Diskless or Undersized SKUs:** Dropping `os_disk_type` on `Standard_D4s_v5` (`0 GiB`) or `Standard_D2ds_v5` (`75 GiB` with `128 GB` OS disk) silently bills you for remote `P10` Managed OS Disks with slower reboots.
+2. **Permanent Wipe on Any Node Lifecycle Event:** Delete, scale-down, `az aks nodepool upgrade`, reimage, or physical host hardware heal permanently wipes the OS disk — treat every AKS node strictly as cattle and verify PDBs + PVC reattachment during drains.
+3. **Unbounded `emptyDir` Causing `DiskPressure` Evictions:** Container scratch volumes (`emptyDir`) share space on the ephemeral OS disk. Always declare `sizeLimit` on `emptyDir` mounts and ship container logs off-node immediately.
+4. **Heavy Image Caches &amp; Windows Nodes:** Windows Server node pools and large GPU/AI container images can quickly saturate `64–128 GB` OS disks — verify `>= 150–256 GiB` local NVMe capacity before cutting over.
+5. **Encryption &amp; Snapshot Limits:** Azure Disk Encryption (ADE) and OS disk snapshots are unsupported on Ephemeral OS Disks. Enable **`EncryptionAtHost`** (PMK or CMK via Disk Encryption Set) for encryption at rest across OS and temp storage.
+
+<center markdown="1">
+
+[![AKS Ephemeral OS Disks: Local Host NVMe vs. Remote Managed OS Disks by Nubenetes](/images/nubenetes_aks_ephemeral_os_disk_architecture.svg)](/images/nubenetes_aks_ephemeral_os_disk_architecture.svg)
+
+</center>
+
+*Official References (HTTP-200 Verified):* [AKS Cluster &amp; Node OS Disk Configuration](https://learn.microsoft.com/en-us/azure/aks/cluster-configuration) · [Ephemeral OS Disks for Azure VMs](https://learn.microsoft.com/en-us/azure/virtual-machines/ephemeral-os-disks) · [Deploy Ephemeral OS Disks](https://learn.microsoft.com/en-us/azure/virtual-machines/ephemeral-os-disks-deploy) · [AKS Storage Concepts](https://learn.microsoft.com/en-us/azure/aks/concepts-storage) · [Azure Disk CSI Driver](https://learn.microsoft.com/en-us/azure/aks/azure-csi-disk-storage-provision) · [Azure Files CSI Driver](https://learn.microsoft.com/en-us/azure/aks/azure-csi-files-storage-provision) · [AKS Storage Best Practices](https://learn.microsoft.com/en-us/azure/aks/operator-best-practices-storage) · [Manage AKS Node Pools](https://learn.microsoft.com/en-us/azure/aks/manage-node-pools) · [Azure Container Storage](https://learn.microsoft.com/en-us/azure/storage/container-storage/container-storage-introduction) · [Azure Managed Disks Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/managed-disks-overview) · [Ddsv5 VM Sizes](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/general-purpose/ddsv5-series) · [Ddsv6 VM Sizes](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/general-purpose/ddsv6-series) · [Terraform `azurerm_kubernetes_cluster_node_pool`](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/kubernetes_cluster_node_pool).
+
+*Cross-Linked Hubs:* [App Service vs. Container Apps vs. AKS](azure.md#architectural-blueprint-azure-app-service-vs-azure-container-apps-vs-aks-choose-by-what-your-team-can-operate) · [Enterprise Shared Multi-Tenant AKS](azure.md#architectural-blueprint-enterprise-shared-kubernetes-platforms-on-azure-aks) · [Microsoft Azure Storage Architecture](azure.md#architectural-blueprint-microsoft-azure-storage-architecture-access-tiers-redundancy-and-zero-trust-data-protection) · [Kubernetes Storage](kubernetes-storage.md) · [Cloud FinOps](finops.md).
 """,
     "aws.md": """## Architectural Blueprint: AWS Landing Zones (Core vs. Platform)
 

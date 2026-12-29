@@ -4,15 +4,15 @@ okf_version: "0.3"
 name: "Nubenetes Visual Architecture Blueprints Gallery"
 trust: verified
 freshness: active
-description: "Interactive visual catalog of all 112 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints across 51 Category Hubs."
+description: "Interactive visual catalog of all 113 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints across 51 Category Hubs."
 search:
   boost: 3
 ---
 
 # Visual Architecture Blueprints Gallery
 
-!!! info "112 Original Dark-Slate Vector Architecture Blueprints Across 8 Balanced Domain Tracks and 51 Category Hubs"
-    Browse and filter all **112 Nubenetes vector SVG blueprints** by **Cloud**, **Engineering Role**, **Category Hub**, or **Track** — switch between the visual **Grid** and **Compact** index, or click any diagram to zoom, pan, and step through filtered blueprints with `← / →`. Every card links straight to its full **Category Deep Dive** and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
+!!! info "113 Original Dark-Slate Vector Architecture Blueprints Across 8 Balanced Domain Tracks and 51 Category Hubs"
+    Browse and filter all **113 Nubenetes vector SVG blueprints** by **Cloud**, **Engineering Role**, **Category Hub**, or **Track** — switch between the visual **Grid** and **Compact** index, or click any diagram to zoom, pan, and step through filtered blueprints with `← / →`. Every card links straight to its full **Category Deep Dive** and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
 
 <div class="nb-bp-gallery" markdown="0">
 <div class="nb-bp-gallery-controls">
@@ -28,7 +28,7 @@ search:
 <select id="nb-bp-track" class="v2-sort-select">
 <option value="all" selected>All 8 Tracks</option>
 <option value="1">1. Foundations, Kubernetes and Multi-Cloud Security (13)</option>
-<option value="2">2. Autoscaling, Cloud Container Platforms and Kubernetes Networking (10)</option>
+<option value="2">2. Autoscaling, Cloud Container Platforms and Kubernetes Networking (11)</option>
 <option value="3">3. Kubernetes Virtualization, Multi-Cluster, Storage and Resilience (16)</option>
 <option value="4">4. AI Engineering, Agentic Architectures and RAG (19)</option>
 <option value="5">5. Infrastructure as Code, GitOps and Platform Engineering (19)</option>
@@ -42,7 +42,7 @@ search:
 <select id="nb-bp-category" class="v2-sort-select">
 <option value="all" selected>All 51 Category Hubs</option>
 <option value="ai-agents-mcp">AI Agents &amp; MCP (8)</option>
-<option value="azure">Azure (7)</option>
+<option value="azure">Azure (8)</option>
 <option value="monitoring">Monitoring (6)</option>
 <option value="message-queue">Message Queue (5)</option>
 <option value="ai-engineering">AI Engineering Roadmap (3)</option>
@@ -101,10 +101,10 @@ search:
 </div>
 <div class="nb-bp-pill-toolbar" role="toolbar" focusgroup="toolbar wrap" aria-label="Filter blueprints by Cloud, Role, or Format">
 <div class="nb-bp-facet-group" role="group" aria-label="All and Cloud Ecosystems">
-<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">112</span></button>
+<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">113</span></button>
 <span class="nb-bp-facet-label" aria-hidden="true">Cloud:</span>
-<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; CNCF" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; CNCF</span><span class="v2-pill-count">84</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Azure" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Azure</span><span class="v2-pill-count">48</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; CNCF" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; CNCF</span><span class="v2-pill-count">85</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Azure" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Azure</span><span class="v2-pill-count">49</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="AWS" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">AWS</span><span class="v2-pill-count">26</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="EU Sovereign &amp; On-Prem" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">EU Sovereign &amp; On-Prem</span><span class="v2-pill-count">25</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="GCP" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">GCP</span><span class="v2-pill-count">17</span></button>
@@ -112,11 +112,11 @@ search:
 </div>
 <div class="nb-bp-facet-group" role="group" aria-label="Engineering Roles">
 <span class="nb-bp-facet-label" aria-hidden="true">Role:</span>
-<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; SRE" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; SRE</span><span class="v2-pill-count">85</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Platform &amp; IaC" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Platform &amp; IaC</span><span class="v2-pill-count">70</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; SRE" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; SRE</span><span class="v2-pill-count">86</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Platform &amp; IaC" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Platform &amp; IaC</span><span class="v2-pill-count">71</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">63</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">49</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="FinOps &amp; Strategy" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">FinOps &amp; Strategy</span><span class="v2-pill-count">28</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="FinOps &amp; Strategy" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">FinOps &amp; Strategy</span><span class="v2-pill-count">29</span></button>
 </div>
 <div class="nb-bp-facet-group" role="group" aria-label="Highlights and Companion Assets">
 <span class="nb-bp-facet-label" aria-hidden="true">Highlights:</span>
@@ -130,7 +130,7 @@ search:
 </div>
 </div>
 <div class="v2-filter-stats">
-<span class="v2-stats-summary" role="status" aria-live="polite">Showing <strong id="nb-bp-visible">112</strong> of <strong>112</strong> blueprints</span>
+<span class="v2-stats-summary" role="status" aria-live="polite">Showing <strong id="nb-bp-visible">113</strong> of <strong>113</strong> blueprints</span>
 <button type="button" id="nb-bp-reset" class="v2-reset-btn" hidden>Reset filters</button>
 </div>
 </div>
@@ -141,7 +141,7 @@ search:
 </div>
 <div id="nb-bp-toc" class="nb-bp-toc" hidden>
 <div class="nb-bp-toc__header">
-<span class="nb-bp-toc__heading">Tracks &amp; Hubs <span id="nb-bp-toc-total" class="nb-bp-toc__total">112</span></span>
+<span class="nb-bp-toc__heading">Tracks &amp; Hubs <span id="nb-bp-toc-total" class="nb-bp-toc__total">113</span></span>
 <div class="nb-bp-toc__tools">
 <button type="button" id="nb-bp-toc-reset" class="nb-bp-toc__tool-btn nb-bp-toc__tool-btn--reset" hidden>Reset</button>
 <button type="button" id="nb-bp-toc-expand" class="nb-bp-toc__tool-btn" aria-expanded="false">Expand all</button>
@@ -166,11 +166,11 @@ search:
 <div class="nb-bp-toc__group" data-toc-track-group="2">
 <div class="nb-bp-toc__track-row">
 <button type="button" class="nb-bp-toc__toggle" data-bp-toc-toggle="2" aria-expanded="false" aria-controls="nb-bp-toc-cats-2" aria-label="Toggle Track 2 category hubs">&#9656;</button>
-<a href="#track-2" class="nb-bp-toc__track-link" data-bp-toc-track="2"><span class="nb-bp-toc__num">2.</span><span class="nb-bp-toc__label">Autoscaling, Cloud Container Platforms and Kubernetes Networking</span><span class="nb-bp-toc__count" data-toc-track-count="2">10</span></a>
+<a href="#track-2" class="nb-bp-toc__track-link" data-bp-toc-track="2"><span class="nb-bp-toc__num">2.</span><span class="nb-bp-toc__label">Autoscaling, Cloud Container Platforms and Kubernetes Networking</span><span class="nb-bp-toc__count" data-toc-track-count="2">11</span></a>
 </div>
 <ul id="nb-bp-toc-cats-2" class="nb-bp-toc__cats" data-toc-cats="2" hidden>
+<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="azure" data-bp-toc-cat-track="2" aria-pressed="false" title="Filter Track 2 by Azure (3)"><span class="nb-bp-toc__cat-label">Azure</span><span class="nb-bp-toc__count" data-toc-cat-count="2:azure">3</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="kubernetes-autoscaling" data-bp-toc-cat-track="2" aria-pressed="false" title="Filter Track 2 by Kubernetes Autoscaling (3)"><span class="nb-bp-toc__cat-label">Kubernetes Autoscaling</span><span class="nb-bp-toc__count" data-toc-cat-count="2:kubernetes-autoscaling">3</span></button></li>
-<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="azure" data-bp-toc-cat-track="2" aria-pressed="false" title="Filter Track 2 by Azure (2)"><span class="nb-bp-toc__cat-label">Azure</span><span class="nb-bp-toc__count" data-toc-cat-count="2:azure">2</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="kubernetes-networking" data-bp-toc-cat-track="2" aria-pressed="false" title="Filter Track 2 by Kubernetes Networking (2)"><span class="nb-bp-toc__cat-label">Kubernetes Networking</span><span class="nb-bp-toc__count" data-toc-cat-count="2:kubernetes-networking">2</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="aws" data-bp-toc-cat-track="2" aria-pressed="false" title="Filter Track 2 by AWS (1)"><span class="nb-bp-toc__cat-label">AWS</span><span class="nb-bp-toc__count" data-toc-cat-count="2:aws">1</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="managed-kubernetes-in-public-cloud" data-bp-toc-cat-track="2" aria-pressed="false" title="Filter Track 2 by Managed Kubernetes (Public Cloud) (1)"><span class="nb-bp-toc__cat-label">Managed Kubernetes (Public Cloud)</span><span class="nb-bp-toc__count" data-toc-cat-count="2:managed-kubernetes-in-public-cloud">1</span></button></li>
@@ -277,7 +277,7 @@ search:
 <summary class="nb-bp-toc__all-summary">All 51 Category Hubs</summary>
 <ul class="nb-bp-toc__cats nb-bp-toc__cats--global">
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="ai-agents-mcp" aria-pressed="false" title="Filter all tracks by AI Agents &amp; MCP (8)"><span class="nb-bp-toc__cat-label">AI Agents &amp; MCP</span><span class="nb-bp-toc__count" data-toc-global-cat-count="ai-agents-mcp">8</span></button></li>
-<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="azure" aria-pressed="false" title="Filter all tracks by Azure (7)"><span class="nb-bp-toc__cat-label">Azure</span><span class="nb-bp-toc__count" data-toc-global-cat-count="azure">7</span></button></li>
+<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="azure" aria-pressed="false" title="Filter all tracks by Azure (8)"><span class="nb-bp-toc__cat-label">Azure</span><span class="nb-bp-toc__count" data-toc-global-cat-count="azure">8</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="monitoring" aria-pressed="false" title="Filter all tracks by Monitoring (6)"><span class="nb-bp-toc__cat-label">Monitoring</span><span class="nb-bp-toc__count" data-toc-global-cat-count="monitoring">6</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="message-queue" aria-pressed="false" title="Filter all tracks by Message Queue (5)"><span class="nb-bp-toc__cat-label">Message Queue</span><span class="nb-bp-toc__count" data-toc-global-cat-count="message-queue">5</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="ai-engineering" aria-pressed="false" title="Filter all tracks by AI Engineering Roadmap (3)"><span class="nb-bp-toc__cat-label">AI Engineering Roadmap</span><span class="nb-bp-toc__count" data-toc-global-cat-count="ai-engineering">3</span></button></li>
@@ -608,7 +608,7 @@ search:
 </div>
 </section>
 <section id="track-2" class="nb-bp-track-section" data-track-section="2" tabindex="-1">
-<h2>Track 2: Autoscaling, Cloud Container Platforms and Kubernetes Networking <span class="nb-bp-track-count">10</span></h2>
+<h2>Track 2: Autoscaling, Cloud Container Platforms and Kubernetes Networking <span class="nb-bp-track-count">11</span></h2>
 <div class="nb-bp-grid">
 <article class="nb-bp-card" id="kubernetes-autoscaling-blueprint-hpa-vs-vpa-vs-cluster-autoscaler" data-track="2" data-cat="kubernetes-autoscaling" data-tags="Kubernetes &amp; CNCF|Kubernetes &amp; SRE|Homepage Showcase" data-svgs="/images/nubenetes_kubernetes_hpa_vpa_cluster_autoscaler.svg" data-bp-title="Kubernetes Autoscaling Blueprint: HPA vs. VPA vs. Cluster Autoscaler" data-deep-url="/kubernetes-autoscaling/#architectural-blueprint-kubernetes-autoscaling-hpa-vs-vpa-vs-cluster-autoscaler" data-home-url="/#kubernetes-autoscaling-blueprint-hpa-vs-vpa-vs-cluster-autoscaler" data-search="Kubernetes Autoscaling Blueprint: HPA vs. VPA vs. Cluster Autoscaler Kubernetes Autoscaling · HPA (More Pods) · VPA (Bigger Pods) · Cluster Autoscaler (More Nodes) · KEDA &amp; Karpenter All three Kubernetes autoscalers scale differently: HPA adds pod replicas for spiky stateless traffic (ceil(2 × 90 ÷ 60) = 3), VPA right-sizes pod CPU/memory requests (Recommender → Updater → Admission Controller, complemented by In-Place Pod Resize), and... Autoscaling, Cloud Container Platforms and Kubernetes Networking Kubernetes Autoscaling kubernetes-autoscaling Kubernetes &amp; CNCF Kubernetes &amp; SRE Homepage Showcase ">
 <a class="nb-bp-card__visual" href="/images/nubenetes_kubernetes_hpa_vpa_cluster_autoscaler.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: Kubernetes Autoscaling Blueprint: HPA vs. VPA vs. Cluster Autoscaler"><img class="nb-bp-card__img" src="/images/nubenetes_kubernetes_hpa_vpa_cluster_autoscaler.svg" alt="Kubernetes Autoscaling Blueprint: HPA vs. VPA vs. Cluster Autoscaler" width="1600" height="1130" loading="lazy" decoding="async" /></a>
@@ -764,6 +764,28 @@ search:
 <div class="nb-bp-card__actions">
 <a class="nb-bp-card__action" href="/azure/#architectural-blueprint-azure-app-service-vs-azure-container-apps-vs-aks-choose-by-what-your-team-can-operate">📖 Deep Dive</a>
 <a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_azure_app_service_vs_container_apps_vs_aks.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" id="aks-ephemeral-os-disks-blueprint-local-host-nvme-node-pools-vs-remote-managed-os-disks" data-track="2" data-cat="azure" data-tags="Azure|Kubernetes &amp; CNCF|Platform &amp; IaC|Kubernetes &amp; SRE|FinOps &amp; Strategy" data-svgs="/images/nubenetes_aks_ephemeral_os_disk_architecture.svg" data-bp-title="AKS Ephemeral OS Disks Blueprint: Local Host NVMe Node Pools vs. Remote Managed OS Disks" data-deep-url="/azure/#architectural-blueprint-aks-ephemeral-os-disks-vs-remote-managed-os-disks-local-host-nvme-placement-vm-sku-sizing-and-durable-csi-storage" data-home-url="/#autoscaling-cloud-container-platforms-and-kubernetes-networking" data-search="AKS Ephemeral OS Disks Blueprint: Local Host NVMe Node Pools vs. Remote Managed OS Disks Azure AKS · Ephemeral OS Disks · NvmeDisk · ResourceDisk · D4ds_v5 &amp; Ddsv6 · CSI Storage · Terraform · FinOps Ephemeral OS Disks place AKS worker OS images directly on the physical Azure host&#x27;s local NVMe (NvmeDisk), temporary SSD (ResourceDisk), or OS cache (CacheDisk) instead of remote network-attached storage — eliminating P10 500 IOPS containerd stalls,... Autoscaling, Cloud Container Platforms and Kubernetes Networking Azure azure Azure Kubernetes &amp; CNCF Platform &amp; IaC Kubernetes &amp; SRE FinOps &amp; Strategy ">
+<a class="nb-bp-card__visual" href="/images/nubenetes_aks_ephemeral_os_disk_architecture.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: AKS Ephemeral OS Disks Blueprint: Local Host NVMe Node Pools vs. Remote Managed OS Disks"><img class="nb-bp-card__img" src="/images/nubenetes_aks_ephemeral_os_disk_architecture.svg" alt="AKS Ephemeral OS Disks Blueprint: Local Host NVMe Node Pools vs. Remote Managed OS Disks" width="1600" height="1120" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<button type="button" class="nb-bp-card__cat-chip" data-bp-cat-jump="azure" title="Filter blueprints in Azure">📂 Azure</button>
+<span class="nb-bp-card__badge">Azure AKS · Ephemeral OS Disks · NvmeDisk · ResourceDisk · D4ds_v5 &amp; Ddsv6 · CSI Storage · Terraform · FinOps</span>
+</div>
+<h3 class="nb-bp-card__title">AKS Ephemeral OS Disks Blueprint: Local Host NVMe Node Pools vs. Remote Managed OS Disks</h3>
+<p class="nb-bp-card__summary">Ephemeral OS Disks place AKS worker OS images directly on the physical Azure host&#x27;s local NVMe (NvmeDisk), temporary SSD (ResourceDisk), or OS cache (CacheDisk) instead of remote network-attached storage — eliminating P10 500 IOPS containerd stalls,...</p>
+<div class="nb-bp-card__tags">
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Azure" title="Toggle filter: Azure">Azure</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Kubernetes &amp; CNCF" title="Toggle filter: Kubernetes &amp; CNCF">Kubernetes &amp; CNCF</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Platform &amp; IaC" title="Toggle filter: Platform &amp; IaC">Platform &amp; IaC</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Kubernetes &amp; SRE" title="Toggle filter: Kubernetes &amp; SRE">Kubernetes &amp; SRE</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="FinOps &amp; Strategy" title="Toggle filter: FinOps &amp; Strategy">FinOps &amp; Strategy</button>
+</div>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/azure/#architectural-blueprint-aks-ephemeral-os-disks-vs-remote-managed-os-disks-local-host-nvme-placement-vm-sku-sizing-and-durable-csi-storage">📖 Deep Dive</a>
+<a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_aks_ephemeral_os_disk_architecture.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
 </div>
 </div>
 </article>
