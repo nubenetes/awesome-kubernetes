@@ -799,6 +799,24 @@ var credential = new ClientAssertionCredential(
 
 </center>
 
+<center markdown="1">
+
+[![Secretless Cross-Tenant Azure Auth: Managed Identity & WIF — NotebookLM Deep Dive Podcast (EN) by Nubenetes](/images/nubenetes_azure_cross_tenant_wif_podcast_cover.webp)](https://www.youtube.com/watch?v=mAe2wUp4dUE&list=PLBMAtCXWYfZA)
+
+*🎙️ Click the cover to play the [Deep Dive Podcast (EN)](https://www.youtube.com/watch?v=mAe2wUp4dUE&list=PLBMAtCXWYfZA) · 📺 Or watch the full [12-Part Azure Cross-Tenant Identity Playlist (`PLXtR-bPJqsng`)](https://www.youtube.com/playlist?list=PLXtR-bPJqsng).*
+
+</center>
+
+<center markdown="1">
+
+[![Autenticación Cross-Tenant Sin Secretos en Azure (ES) — Podcast NotebookLM por Nubenetes](/images/nubenetes_azure_cross_tenant_wif_podcast_cover_es.webp)](https://www.youtube.com/watch?v=cFwPqIiMjBA&list=PLB-3xSV3dAoU)
+
+*🎙️ Haz clic en la portada para escuchar el [Podcast en Español](https://www.youtube.com/watch?v=cFwPqIiMjBA&list=PLB-3xSV3dAoU) dentro de [Cloud Native Podcasts (Español)](https://www.youtube.com/playlist?list=PLB-3xSV3dAoU).*
+
+</center>
+
+**Companion Video Masterclass &amp; Audio Debate (`@nubenetes`)**: [⭐ **12-Part Azure Cross-Tenant Identity Playlist (5 Deep Dives + Podcast + 6 Shorts)**](https://www.youtube.com/playlist?list=PLXtR-bPJqsng) · [🎙️ **Podcast (EN)**](https://www.youtube.com/watch?v=mAe2wUp4dUE&list=PLBMAtCXWYfZA) · [🎙️ **Podcast (ES)**](https://www.youtube.com/watch?v=cFwPqIiMjBA&list=PLB-3xSV3dAoU) · [🎥 **Zero-Trust IAM Video Tracks**](/videos/#zero-trust-security-iam-software-supply-chain)
+
 *References (Community Walkthrough + HTTP-200 Verified Official Microsoft Learn Documentation):* **[Cloudtips: Cross-Tenant Authentication With Azure Container Apps, Managed Identity and Federated Credentials](https://cloudtips.nl/cross-tenant-authentication-with-azure-container-apps-managed-identity-and-federated-credentials-361f02cf17a2)** · **[Configure an App to Trust a Managed Identity](https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation-config-app-trust-managed-identity)** · **[Entra Workload Identity Federation](https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation)** · **[Managed Identities Overview](https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/overview)** · **[Azure Container Apps Managed Identity](https://learn.microsoft.com/en-us/azure/container-apps/managed-identity)** · **[Convert App to Multitenant](https://learn.microsoft.com/en-us/entra/identity-platform/howto-convert-app-to-be-multi-tenant)** · **[Apps and Service Principals](https://learn.microsoft.com/en-us/entra/identity-platform/app-objects-and-service-principals)** · **[OAuth 2.0 Client Credentials Flow](https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-client-creds-grant-flow)** · **[Python `ClientAssertionCredential`](https://learn.microsoft.com/en-us/python/api/azure-identity/azure.identity.clientassertioncredential?view=azure-python)** · **[.NET `ClientAssertionCredential`](https://learn.microsoft.com/en-us/dotnet/api/azure.identity.clientassertioncredential?view=azure-dotnet)** · **[AKS Workload Identity](https://learn.microsoft.com/en-us/azure/aks/workload-identity-overview)** · **[App Service Managed Identity](https://learn.microsoft.com/en-us/azure/app-service/overview-managed-identity)** · **[Automation Account Managed Identity](https://learn.microsoft.com/en-us/azure/automation/enable-managed-identity-for-automation)** · **[Azure RBAC Role Assignments](https://learn.microsoft.com/en-us/azure/role-based-access-control/role-assignments-steps)** · **[Azure Lighthouse Overview](https://learn.microsoft.com/en-us/azure/lighthouse/overview)** · **[Entra Cross-Tenant Access Overview](https://learn.microsoft.com/en-us/entra/external-id/cross-tenant-access-overview)**.
 
 *Cross-Linked Hubs:* [Active Directory vs. Microsoft Entra ID](azure.md#architectural-blueprint-active-directory-vs-microsoft-entra-id-cloud-and-hybrid-identity-mapping-phased-migration-and-zero-trust-controls) · [Azure Defense-in-Depth Security Checklist](azure.md#architectural-blueprint-azure-defense-in-depth-security-checklist-app-service-private-aks-sql-storage-and-cosmos-db) · [Azure Storage Architecture](azure.md#architectural-blueprint-microsoft-azure-storage-architecture-access-tiers-redundancy-and-zero-trust-data-protection) · [Zero-Trust Workload Identity and PKI (cert-manager and SPIFFE/SPIRE)](kubernetes-security.md#architectural-blueprint-zero-trust-workload-identity-and-pki-cert-manager-trust-manager-and-spiffe-spire) · [Microsoft Foundry Prompt vs. Hosted Agents](ai-agents-mcp.md#architectural-blueprint-microsoft-foundry-prompt-agents-vs-hosted-agents-configure-vs-code-and-deploy-aks-preview-and-logic-apps).
@@ -8299,6 +8317,24 @@ jobs:
 [![Snowflake AI Data Cloud Reference Architecture — 3-Layer Warehouses, Iceberg, SPCS Managed Kubernetes, Cortex AI and FinOps by Nubenetes](/images/nubenetes_snowflake_architecture_spcs_iac_cortex.svg)](/images/nubenetes_snowflake_architecture_spcs_iac_cortex.svg)
 
 </center>
+
+<center markdown="1">
+
+[![Snowflake AI Data Cloud: Iceberg, SPCS K8s, IaC & Cortex AI — NotebookLM Deep Dive Podcast (EN) by Nubenetes](/images/nubenetes_snowflake_podcast_cover.webp)](https://www.youtube.com/watch?v=oxq3T-_cDXA&list=PLBMAtCXWYfZA)
+
+*🎙️ Click the cover to play the [Deep Dive Podcast (EN)](https://www.youtube.com/watch?v=oxq3T-_cDXA&list=PLBMAtCXWYfZA) · 📺 Or watch the full [17-Part Snowflake Playlist (`PLWWYjsdvUwVE`)](https://www.youtube.com/playlist?list=PLWWYjsdvUwVE).*
+
+</center>
+
+<center markdown="1">
+
+[![Snowflake AI Data Cloud: Iceberg, SPCS Kubernetes, IaC y Cortex AI (ES) — Podcast NotebookLM por Nubenetes](/images/nubenetes_snowflake_podcast_cover_es.webp)](https://www.youtube.com/watch?v=xq0R3D11G4g&list=PLB-3xSV3dAoU)
+
+*🎙️ Haz clic en la portada para escuchar el [Podcast en Español](https://www.youtube.com/watch?v=xq0R3D11G4g&list=PLB-3xSV3dAoU) dentro de [Cloud Native Podcasts (Español)](https://www.youtube.com/playlist?list=PLB-3xSV3dAoU).*
+
+</center>
+
+**Companion Video Masterclass &amp; Audio Debate (`@nubenetes`)**: [⭐ **17-Part Snowflake Playlist (6 Deep Dives + Podcast + 10 Shorts)**](https://www.youtube.com/playlist?list=PLWWYjsdvUwVE) · [🎙️ **Podcast (EN)**](https://www.youtube.com/watch?v=oxq3T-_cDXA&list=PLBMAtCXWYfZA) · [🎙️ **Podcast (ES)**](https://www.youtube.com/watch?v=xq0R3D11G4g&list=PLB-3xSV3dAoU) · [🎥 **Cloud Data Video Tracks**](/videos/#cloud-data-platforms-open-lakehouse-analytics)
 
 *Official References (HTTP-200 Verified):* **[Snowflake Key Concepts](https://docs.snowflake.com/en/user-guide/intro-key-concepts)** · **[Native Apache Iceberg Tables](https://docs.snowflake.com/en/user-guide/tables-iceberg)** · **[Apache Polaris Docs](https://polaris.apache.org/)** · **[Snowpark Container Services (SPCS)](https://docs.snowflake.com/en/developer-guide/snowpark-container-services/overview)** · **[Terraform Provider Docs](https://registry.terraform.io/providers/snowflakedb/snowflake/latest/docs)** · **[Snowflake CLI Docs](https://docs.snowflake.com/en/developer-guide/snowflake-cli/index)** · **[Snowflake Git Integration](https://docs.snowflake.com/en/developer-guide/git/git-overview)** · **[Pulumi Snowflake](https://www.pulumi.com/registry/packages/snowflake/)** · **[Snowflake CLI (`snow`)](https://github.com/snowflakedb/snowflake-cli)** · **[Schemachange](https://github.com/Snowflake-Labs/schemachange)** · **[dbt Docs](https://docs.getdbt.com/)** · **[dbt Continuous Integration](https://docs.getdbt.com/docs/deploy/continuous-integration)** · **[Cortex AISQL &amp; Analyst](https://docs.snowflake.com/en/user-guide/snowflake-cortex/aisql)** · **[Snowflake Labs MCP Server](https://github.com/Snowflake-Labs/mcp)**.
 

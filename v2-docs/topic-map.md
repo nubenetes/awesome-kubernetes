@@ -71,7 +71,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <div class="topic-heatmap__cells">
 <a class="topic-heatcell th-6" href="/kubernetes/" data-dim="Architectural Foundations" title="Kubernetes — 668 resources"><span class="topic-heatcell__name">Kubernetes</span><span class="topic-heatcell__n">668</span></a>
 <a class="topic-heatcell th-5" href="/demos/" data-dim="Architectural Foundations" title="Demos — 370 resources"><span class="topic-heatcell__name">Demos</span><span class="topic-heatcell__n">370</span></a>
-<a class="topic-heatcell th-5" href="/git/" data-dim="Architectural Foundations" title="Git — 364 resources"><span class="topic-heatcell__name">Git</span><span class="topic-heatcell__n">364</span></a>
+<a class="topic-heatcell th-5" href="/git/" data-dim="Architectural Foundations" title="Git — 365 resources"><span class="topic-heatcell__name">Git</span><span class="topic-heatcell__n">365</span></a>
 <a class="topic-heatcell th-5" href="/introduction/" data-dim="Architectural Foundations" title="Introduction — 229 resources"><span class="topic-heatcell__name">Introduction</span><span class="topic-heatcell__n">229</span></a>
 <a class="topic-heatcell th-5" href="/linux/" data-dim="Architectural Foundations" title="Linux — 202 resources"><span class="topic-heatcell__name">Linux</span><span class="topic-heatcell__n">202</span></a>
 <a class="topic-heatcell th-5" href="/cheatsheets/" data-dim="Architectural Foundations" title="Cheatsheets — 190 resources"><span class="topic-heatcell__name">Cheatsheets</span><span class="topic-heatcell__n">190</span></a>
@@ -331,7 +331,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 - **[Customer](./customer.md)** <span class="topic-count">35</span>
 - **[Demos](./demos.md)** <span class="topic-count">370</span>
 - **[FAQ](./faq.md)** <span class="topic-count">22</span>
-- **[Git](./git.md)** <span class="topic-count">364</span>
+- **[Git](./git.md)** <span class="topic-count">365</span>
 - **[Introduction](./introduction.md)** <span class="topic-count">229</span>
 - **[Kubernetes](./kubernetes.md)** <span class="topic-count">668</span>
 - **[Linux](./linux.md)** <span class="topic-count">202</span>

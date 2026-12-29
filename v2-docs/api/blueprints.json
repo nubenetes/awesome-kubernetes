@@ -337,7 +337,12 @@
       "repo_urls": [],
       "personal_repo_urls": [],
       "medium_article_urls": [],
-      "video_urls": [],
+      "video_urls": [
+        "https://www.youtube.com/playlist?list=PLB-3xSV3dAoU",
+        "https://www.youtube.com/playlist?list=PLXtR-bPJqsng",
+        "https://www.youtube.com/watch?v=cFwPqIiMjBA&list=PLB-3xSV3dAoU",
+        "https://www.youtube.com/watch?v=mAe2wUp4dUE&list=PLBMAtCXWYfZA"
+      ],
       "clouds": [
         "Azure",
         "Kubernetes & CNCF"
@@ -3404,7 +3409,12 @@
       "repo_urls": [],
       "personal_repo_urls": [],
       "medium_article_urls": [],
-      "video_urls": [],
+      "video_urls": [
+        "https://www.youtube.com/playlist?list=PLB-3xSV3dAoU",
+        "https://www.youtube.com/playlist?list=PLWWYjsdvUwVE",
+        "https://www.youtube.com/watch?v=oxq3T-_cDXA&list=PLBMAtCXWYfZA",
+        "https://www.youtube.com/watch?v=xq0R3D11G4g&list=PLB-3xSV3dAoU"
+      ],
       "clouds": [
         "Azure",
         "AWS",

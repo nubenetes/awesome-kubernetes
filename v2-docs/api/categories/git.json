@@ -4,8 +4,8 @@
   "title": "Git",
   "dimension": "Architectural Foundations",
   "url": "https://nubenetes.com/git/",
-  "resource_count": 364,
-  "fresh_2025_2026_count": 28,
+  "resource_count": 365,
+  "fresh_2025_2026_count": 29,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[GUIDE]",
@@ -608,6 +608,19 @@
       "summary": "A highly robust Python-based merge bot for GitLab. Implements a strict 'not-by-default' merge pipeline strategy, testing rebased target branches in isolation prior to master commits. Essential for keeping high-throughput GitLab monorepos permanently green."
     },
     {
+      "title": "MergeRamp",
+      "url": "https://www.mergeramp.com",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "GitHub App that adds a merge queue to repositories without GitHub's own, including private repositories on the GitHub Team plan. It works through GitHub auto-merge: in strict mode, each pull request is updated with the latest base branch and must pass its required checks before GitHub merges it."
+    },
+    {
       "title": "Jenkins Plugin: Bitbucket Push and Pull Request",
       "url": "https://plugins.jenkins.io/bitbucket-push-and-pull-request",
       "year": "2025",
@@ -671,20 +684,6 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "A specialized extension plugin for Jenkins Git integration that automates pre-build branch merging. This enables immediate testing of incoming pull request commits against target branch heads before running main pipelines. Essential for verifying integration compatibility before deployment."
-    },
-    {
-      "title": "Automatic branch merging",
-      "url": "https://confluence.atlassian.com/bitbucketserver/automatic-branch-merging-776639993.html",
-      "year": "2021",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]",
-        "[GUIDE]"
-      ],
-      "summary": "Official Atlassian documentation explaining Bitbucket Server's automated downstream cascading merge capabilities. It executes safe automated merges from release branches down to main after successful builds, resolving merge conflicts cleanly inside structured enterprise environments."
     }
   ]
 }
