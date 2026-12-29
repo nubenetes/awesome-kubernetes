@@ -98,9 +98,21 @@ MAX_EXISTING_LINKS_PER_NON_EXEMPT_DOMAIN_IN_REPO = 3
 MAX_EXTERNAL_MERGED_PRS_PER_AUTHOR_7D = 1
 MAX_EXTERNAL_MERGED_PRS_PER_AUTHOR_30D = 2
 MAX_EXTERNAL_CREATED_PRS_PER_AUTHOR_24H = 3
+MAX_EXTERNAL_DECLINED_PRS_PER_AUTHOR_60D = 2
+MAX_SELF_OWNED_GH_REPOS_PER_PR = 1
+MAX_SELF_OWNED_GH_REPOS_IN_REPO = 3
+MIN_GH_STARS_FOR_AUTO_MERGE = 15
+MIN_GH_REPO_AGE_DAYS_FOR_AUTO_MERGE = 30
 MIN_DESCRIPTION_CHARS = 15
 MIN_AI_CONFIDENCE = 0.85
 MAX_GH_INACTIVE_DAYS = 365 * 4 + 5  # 4 years (+ leap day grace)
+
+PATH_SCOPED_BLOG_RESERVED_SEGMENTS = {
+    "medium.com": {"p", "m", "tag", "tags", "topic", "topics", "search", "about", "creators", "membership"},
+    "dev.to": {"t", "tags", "search", "top", "latest", "about", "pod", "videos", "listings"},
+    "substack.com": {"p", "inbox", "discover", "search", "about", "home", "note"},
+    "hashnode.com": {"n", "explore", "search", "bookmarks", "about", "hackathons"},
+}
 
 # Major open-source forges, foundations, and official vendor documentation hubs
 # exempt from personal/commercial blog domain caps.
@@ -229,15 +241,23 @@ def classify_pr_actor(
 
 
 def extract_domain_key(url: str) -> str:
-    """Return canonical domain key for anti-abuse/quota tracking (preserving per-user blog subdomains)."""
+    """Return canonical domain key for anti-abuse/quota tracking (preserving per-user blog subdomains and paths)."""
     try:
-        host = (urlparse(url).netloc or "").lower().split(":")[0].strip(".")
+        parsed = urlparse(url)
+        host = (parsed.netloc or "").lower().split(":")[0].strip(".")
     except Exception:
         return ""
     if not host:
         return ""
     if host.startswith("www."):
         host = host[4:]
+
+    # Multi-tenant publishing platforms scoped by first path segment (e.g. medium.com/@alice, dev.to/bob)
+    if host in PATH_SCOPED_BLOG_RESERVED_SEGMENTS:
+        seg = next((s.lower() for s in (parsed.path or "").split("/") if s), "")
+        if seg and seg not in PATH_SCOPED_BLOG_RESERVED_SEGMENTS[host]:
+            return f"{host}/{seg}"
+        return host
 
     for exempt in EXEMPT_REFERENCE_DOMAINS:
         if host == exempt or host.endswith(f".{exempt}"):
@@ -254,6 +274,85 @@ def extract_domain_key(url: str) -> str:
     if last_two in TWO_PART_PUBLIC_SUFFIXES and len(parts) >= 3:
         return ".".join(parts[-3:])
     return last_two
+
+
+def extract_github_owner_repo(url: str) -> Optional[Tuple[str, str]]:
+    """Return lowercase (owner, repo) for a GitHub repository URL, or None for non-repo/non-GitHub URLs."""
+    m = GITHUB_REPO_RE.match(sanitize_trailing_slashes(url or ""))
+    if not m:
+        return None
+    owner, repo_name = m.group(1).lower(), m.group(2).lower()
+    if owner in GITHUB_NON_REPO_OWNERS:
+        return None
+    if repo_name.endswith(".git"):
+        repo_name = repo_name[:-4]
+    if not owner or not repo_name:
+        return None
+    return owner, repo_name
+
+
+def count_github_owner_repos_in_docs(
+    target_owners: Set[str],
+    docs_dir: Optional[str] = None,
+) -> Dict[str, int]:
+    """Count unique curated `owner/repo` repositories across `docs/*.md` for each requested lowercase GitHub owner."""
+    normalized_targets = {o.strip().lower() for o in target_owners if o and o.strip()}
+    counts: Dict[str, int] = {o: 0 for o in normalized_targets}
+    if not counts:
+        return counts
+
+    base_dir = docs_dir or os.path.join(os.getcwd(), "docs")
+    if not os.path.isdir(base_dir):
+        return counts
+
+    seen_per_owner: Dict[str, Set[str]] = {o: set() for o in counts}
+    for entry in os.listdir(base_dir):
+        if not entry.endswith(".md"):
+            continue
+        full_path = os.path.join(base_dir, entry)
+        if not os.path.isfile(full_path):
+            continue
+        try:
+            with open(full_path, "r", encoding="utf-8", errors="ignore") as f:
+                text = f.read()
+        except Exception as e:
+            log_event(f"[WARN] Failed reading '{full_path}' for GitHub owner count: {str(e)[:80]}")
+            continue
+        for _, raw_url in RAW_BRACKET_LINK_RE.findall(text):
+            gh = extract_github_owner_repo(raw_url)
+            if gh and gh[0] in seen_per_owner:
+                seen_per_owner[gh[0]].add(f"{gh[0]}/{gh[1]}")
+
+    for owner, repos in seen_per_owner.items():
+        counts[owner] = len(repos)
+    return counts
+
+
+def collect_all_docs_urls_map(docs_dir: Optional[str] = None) -> Dict[str, str]:
+    """Map normalized curated URL -> `docs/<file>.md` across all V1 category pages (for cross-category dedup)."""
+    url_map: Dict[str, str] = {}
+    base_dir = docs_dir or os.path.join(os.getcwd(), "docs")
+    if not os.path.isdir(base_dir):
+        return url_map
+
+    for entry in sorted(os.listdir(base_dir)):
+        if not entry.endswith(".md"):
+            continue
+        full_path = os.path.join(base_dir, entry)
+        if not os.path.isfile(full_path):
+            continue
+        rel_path = f"docs/{entry}"
+        try:
+            with open(full_path, "r", encoding="utf-8", errors="ignore") as f:
+                text = f.read()
+        except Exception as e:
+            log_event(f"[WARN] Failed reading '{full_path}' for global URL map: {str(e)[:80]}")
+            continue
+        for _, raw_url in RAW_BRACKET_LINK_RE.findall(text):
+            norm = normalize_url(raw_url)
+            if norm and norm not in url_map:
+                url_map[norm] = rel_path
+    return url_map
 
 
 def is_exempt_reference_domain(domain_key: str) -> bool:
@@ -303,20 +402,24 @@ def count_domain_occurrences_in_docs(
 def evaluate_external_anti_abuse_policy(
     candidates: List[Dict[str, Any]],
     count_repo_domain_fn: Optional[Callable[[Set[str]], Dict[str, int]]] = None,
+    author_login: str = "",
+    count_gh_owner_fn: Optional[Callable[[Set[str]], Dict[str, int]]] = None,
 ) -> Tuple[bool, List[str]]:
     """
     Deterministic 0-token anti-abuse & editorial balance policy for external PRs:
-    - Max 1 link per non-exempt (personal/commercial/blog) domain per PR.
+    - Max 1 link per non-exempt (personal/commercial/blog or path-scoped Medium/DEV/Substack/Hashnode) domain per PR.
     - Max 3 total curated links per non-exempt domain across the entire `docs/` archive.
+    - Max 1 self-owned GitHub repo (`github.com/<author>/*`) per PR and max 3 across `docs/`.
     Returns (passed, denial_reasons).
     """
     denial_reasons: List[str] = []
     non_exempt_per_pr: Dict[str, List[str]] = {}
     for cand in candidates:
-        dk = extract_domain_key(cand.get("url", ""))
+        effective_url = cand.get("effective_url") or cand.get("url", "")
+        dk = extract_domain_key(effective_url)
         cand["domain_key"] = dk
         if dk and not is_exempt_reference_domain(dk):
-            non_exempt_per_pr.setdefault(dk, []).append(cand["url"])
+            non_exempt_per_pr.setdefault(dk, []).append(effective_url)
 
     for dk, urls in non_exempt_per_pr.items():
         if len(urls) > MAX_LINKS_PER_NON_EXEMPT_DOMAIN_PER_PR:
@@ -345,6 +448,40 @@ def evaluate_external_anti_abuse_policy(
                     "so the archive stays balanced around top industry references)."
                 )
 
+    # Self-owned GitHub namespace cap (`github.com/<author_login>/*`)
+    author_lower = (author_login or "").strip().lower()
+    if author_lower:
+        self_owned_repos: Set[str] = set()
+        for cand in candidates:
+            effective_url = cand.get("effective_url") or cand.get("url", "")
+            gh = extract_github_owner_repo(effective_url)
+            if gh and gh[0] == author_lower:
+                self_owned_repos.add(f"{gh[0]}/{gh[1]}")
+
+        if len(self_owned_repos) > MAX_SELF_OWNED_GH_REPOS_PER_PR:
+            denial_reasons.append(
+                f"GitHub namespace `github.com/{author_lower}` appears **{len(self_owned_repos)} times** in this PR "
+                f"(automated limit: max **{MAX_SELF_OWNED_GH_REPOS_PER_PR}** self-owned repository per PR to prevent "
+                "bulk self-promotion)."
+            )
+
+        if self_owned_repos and count_gh_owner_fn is not None:
+            try:
+                owner_counts = count_gh_owner_fn({author_lower})
+            except Exception as e:
+                log_event(f"[WARN] Repo-wide GitHub owner count failed: {str(e)[:100]}")
+                owner_counts = {}
+            existing_gh = int(owner_counts.get(author_lower, 0))
+            if existing_gh >= MAX_SELF_OWNED_GH_REPOS_IN_REPO or (
+                existing_gh + len(self_owned_repos) > MAX_SELF_OWNED_GH_REPOS_IN_REPO
+            ):
+                denial_reasons.append(
+                    f"GitHub namespace `github.com/{author_lower}` already has **{existing_gh}** curated "
+                    f"repository reference(s) in Nubenetes (adding {len(self_owned_repos)} would reach "
+                    f"{existing_gh + len(self_owned_repos)}; automated cap is **{MAX_SELF_OWNED_GH_REPOS_IN_REPO}** "
+                    "self-owned GitHub repositories per author)."
+                )
+
     return (len(denial_reasons) == 0), denial_reasons
 
 
@@ -359,6 +496,7 @@ def check_external_author_quota(
     - Max 1 merged external PR per author in 7 days.
     - Max 2 merged external PRs per author in 30 days.
     - Max 3 opened PRs per author in 24 hours (anti-spam burst protection).
+    - Cooldown if author has >= 2 policy-declined PRs in the last 60 days.
     """
     login_lower = (author_login or "").strip().lower()
     if not login_lower:
@@ -372,11 +510,13 @@ def check_external_author_quota(
     cutoff_24h = ref_now - timedelta(hours=24)
     cutoff_7d = ref_now - timedelta(days=7)
     cutoff_30d = ref_now - timedelta(days=30)
-    scan_cutoff = ref_now - timedelta(days=35)
+    cutoff_60d = ref_now - timedelta(days=60)
+    scan_cutoff = ref_now - timedelta(days=65)
 
     created_24h = 0
     merged_7d = 0
     merged_30d = 0
+    declined_60d = 0
 
     try:
         pulls_iter = get_pulls_fn(state="all", base="master", sort="created", direction="desc")
@@ -408,6 +548,10 @@ def check_external_author_quota(
                     merged_7d += 1
                 if merged_at >= cutoff_30d:
                     merged_30d += 1
+            elif created_at is None or created_at >= cutoff_60d:
+                p_labels = {getattr(lbl, "name", "") for lbl in (getattr(p, "labels", None) or [])}
+                if DECLINED_LABEL in p_labels:
+                    declined_60d += 1
     except Exception as e:
         log_event(f"[WARN] Author quota check skipped for '{author_login}': {str(e)[:100]}")
         return True, []
@@ -427,6 +571,12 @@ def check_external_author_quota(
         reasons.append(
             f"Contributor `@{author_login}` already has **{merged_30d}** merged PR(s) in the last 30 days "
             f"(automated limit: **{MAX_EXTERNAL_MERGED_PRS_PER_AUTHOR_30D}** merged external PRs / 30 days)."
+        )
+    if declined_60d >= MAX_EXTERNAL_DECLINED_PRS_PER_AUTHOR_60D:
+        reasons.append(
+            f"Contributor `@{author_login}` has **{declined_60d}** automatically policy-declined PR(s) in the "
+            f"last 60 days (automated repeat-decline cooldown limit: **{MAX_EXTERNAL_DECLINED_PRS_PER_AUTHOR_60D}** "
+            "/ 60 days)."
         )
 
     return (len(reasons) == 0), reasons
@@ -711,6 +861,7 @@ def parse_and_validate_external_diff(
     get_head_file_fn: Callable[[str], Optional[str]],
     get_base_existing_urls_fn: Callable[[str], Set[str]],
     valid_categories: Optional[Set[str]] = None,
+    get_global_existing_urls_fn: Optional[Callable[[], Dict[str, str]]] = None,
 ) -> Tuple[bool, List[str], List[Dict[str, Any]]]:
     """
     Gate 1 (0 AI tokens): Enforce strict structural protection and link syntax rules
@@ -719,6 +870,8 @@ def parse_and_validate_external_diff(
     """
     reasons: List[str] = []
     candidates: List[Dict[str, Any]] = []
+    seen_in_pr: Dict[str, str] = {}
+    global_urls_map: Optional[Dict[str, str]] = None
     allowed_cats = valid_categories if valid_categories is not None else set(NUBENETES_CATEGORIES)
 
     if not files_meta:
@@ -931,10 +1084,29 @@ def parse_and_validate_external_diff(
                     f"Entry `[{cand['title']}]({cand['url']})` in `{filepath}` is missing a descriptive technical "
                     f"summary (minimum {MIN_DESCRIPTION_CHARS} chars explaining architectural value — Mandate 4)."
                 )
+            if cand["normalized_url"] in seen_in_pr:
+                reasons.append(
+                    f"Duplicate URL `{cand['url']}` appears multiple times within this Pull Request (Mandate 24)."
+                )
+            else:
+                seen_in_pr[cand["normalized_url"]] = filepath
             if cand["normalized_url"] in existing_base_urls:
                 reasons.append(
                     f"Duplicate URL `{cand['url']}` is already curated in `{filepath}` (Mandate 24)."
                 )
+            elif get_global_existing_urls_fn is not None:
+                if global_urls_map is None:
+                    try:
+                        global_urls_map = get_global_existing_urls_fn() or {}
+                    except Exception as e:
+                        log_event(f"[WARN] Global docs URL lookup failed: {str(e)[:100]}")
+                        global_urls_map = {}
+                other_file = global_urls_map.get(cand["normalized_url"], "")
+                if other_file and other_file != filepath:
+                    reasons.append(
+                        f"Duplicate URL `{cand['url']}` is already curated in `{other_file}` "
+                        "(Mandate 24 — cross-category duplicates require maintainer review)."
+                    )
             ctx = _extract_section_context(head_content, cand["line_no"]) if head_content else {
                 "h1_title": slug,
                 "section_path": "(Unknown Section)",
@@ -1061,8 +1233,11 @@ async def verify_url_and_extract_ground_truth(
                             ground_truth,
                         )
                     pushed_at = repo_data.get("pushed_at") or ""
+                    created_at = repo_data.get("created_at") or ""
+                    stars = int(repo_data.get("stargazers_count", 0) or 0)
                     ground_truth["gh_pushed_at"] = pushed_at
-                    ground_truth["gh_stars"] = repo_data.get("stargazers_count", 0)
+                    ground_truth["gh_created_at"] = created_at
+                    ground_truth["gh_stars"] = stars
                     ground_truth["gh_topics"] = repo_data.get("topics") or []
                     lic_obj = repo_data.get("license") or {}
                     lic_spdx = str(lic_obj.get("spdx_id") or lic_obj.get("name") or "NONE").upper()
@@ -1090,6 +1265,29 @@ async def verify_url_and_extract_ground_truth(
                                 )
                         except Exception as e:
                             log_event(f"[WARN] Failed parsing pushed_at '{pushed_at}': {str(e)[:80]}")
+
+                    if stars < MIN_GH_STARS_FOR_AUTO_MERGE:
+                        return (
+                            False,
+                            f"Repository `{owner}/{repo_name}` currently has {stars} GitHub stars "
+                            f"(automated fast-track requires >= {MIN_GH_STARS_FOR_AUTO_MERGE} stars to verify "
+                            "community adoption); held open for maintainer review.",
+                            ground_truth,
+                        )
+
+                    if created_at:
+                        try:
+                            created_dt = datetime.fromisoformat(created_at.replace("Z", "+00:00"))
+                            repo_age_days = (datetime.now(timezone.utc) - created_dt).days
+                            if repo_age_days < MIN_GH_REPO_AGE_DAYS_FOR_AUTO_MERGE:
+                                return (
+                                    False,
+                                    f"Repository `{owner}/{repo_name}` was created less than "
+                                    f"{MIN_GH_REPO_AGE_DAYS_FOR_AUTO_MERGE} days ago; held open for maintainer review.",
+                                    ground_truth,
+                                )
+                        except Exception as e:
+                            log_event(f"[WARN] Failed parsing created_at '{created_at}': {str(e)[:80]}")
 
                     if repo_data.get("description"):
                         ground_truth["meta_description"] = str(repo_data["description"]).strip()[:350]
@@ -2074,8 +2272,9 @@ async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "", dr
                 f"contributions are subject to contributor velocity limits:\n\n"
                 f"{bullets}\n\n"
                 f"**Policy thresholds:** max **{MAX_EXTERNAL_MERGED_PRS_PER_AUTHOR_7D}** merged external PR per 7 days, "
-                f"max **{MAX_EXTERNAL_MERGED_PRS_PER_AUTHOR_30D}** per 30 days, and max "
-                f"**{MAX_EXTERNAL_CREATED_PRS_PER_AUTHOR_24H}** opened PRs per 24 hours.\n\n"
+                f"max **{MAX_EXTERNAL_MERGED_PRS_PER_AUTHOR_30D}** per 30 days, max "
+                f"**{MAX_EXTERNAL_CREATED_PRS_PER_AUTHOR_24H}** opened PRs per 24 hours, and cooldown after "
+                f"**{MAX_EXTERNAL_DECLINED_PRS_PER_AUTHOR_60D}** policy-declined PRs in 60 days.\n\n"
                 f"*This Pull Request has been automatically closed (0 AI tokens consumed). If you believe an "
                 f"exception is warranted, please wait for the quota window to reset.*",
                 dry_run=dry_run,
@@ -2092,7 +2291,10 @@ async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "", dr
 
     # Gate 1: Zero-token structural & syntax sieve
     g1_ok, g1_reasons, candidates = parse_and_validate_external_diff(
-        files_meta, fetch_head_file, fetch_base_urls
+        files_meta,
+        fetch_head_file,
+        fetch_base_urls,
+        get_global_existing_urls_fn=collect_all_docs_urls_map,
     )
     if not g1_ok:
         bullets = "\n".join(f"- {r}" for r in g1_reasons)
@@ -2116,6 +2318,8 @@ async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "", dr
         domain_ok, domain_reasons = evaluate_external_anti_abuse_policy(
             candidates,
             count_repo_domain_fn=count_domain_occurrences_in_docs,
+            author_login=author_login,
+            count_gh_owner_fn=count_github_owner_repos_in_docs,
         )
         if not domain_ok:
             bullets = "\n".join(f"- {r}" for r in domain_reasons)
@@ -2200,6 +2404,54 @@ async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "", dr
         _sync_labels(repo, pr, HOLD_LABEL, (APPROVED_LABEL, RETRY_LABEL), dry_run=dry_run)
         result["decision"] = "HELD_GATE_2"
         return result
+
+    # Gate 2.5 (0 AI tokens): Re-check domain & self-owned GitHub caps on resolved final_url after redirects
+    if not is_preverified:
+        has_cross_boundary_redirect = False
+        redirected_candidates: List[Dict[str, Any]] = []
+        for cand in candidates:
+            orig_url = cand.get("url", "")
+            final_url = (cand.get("ground_truth") or {}).get("final_url") or ""
+            if final_url:
+                if (
+                    extract_domain_key(final_url) != extract_domain_key(orig_url)
+                    or extract_github_owner_repo(final_url) != extract_github_owner_repo(orig_url)
+                ):
+                    has_cross_boundary_redirect = True
+            redirected_candidates.append({"url": final_url or orig_url})
+
+        if has_cross_boundary_redirect:
+            redir_ok, redir_reasons = evaluate_external_anti_abuse_policy(
+                redirected_candidates,
+                count_repo_domain_fn=count_domain_occurrences_in_docs,
+                author_login=author_login,
+                count_gh_owner_fn=count_github_owner_repos_in_docs,
+            )
+            if not redir_ok:
+                bullets = "\n".join(f"- {r}" for r in redir_reasons)
+                _upsert_pr_comment(
+                    pr,
+                    f"### 🛡️ Nubenetes Safe PR Gatekeeper: ⛔ Automatically Declined (Domain & Editorial Balance Policy)\n\n"
+                    f"Thank you @{author_login} for contributing to **Nubenetes**. After following HTTP redirects, "
+                    f"one or more destination URLs exceeded our per-domain or self-owned namespace limits:\n\n"
+                    f"{bullets}\n\n"
+                    f"**Policy thresholds (non-official/personal domains and self-owned GitHub repos):** max "
+                    f"**{MAX_LINKS_PER_NON_EXEMPT_DOMAIN_PER_PR}** link per PR, and max "
+                    f"**{MAX_EXISTING_LINKS_PER_NON_EXEMPT_DOMAIN_IN_REPO}** curated links across the repository "
+                    f"(official OSS forges and Cloud Native/cloud vendor docs are exempt).\n\n"
+                    f"*This Pull Request has been automatically closed (0 AI tokens consumed). A repository maintainer "
+                    f"may still reopen manually if an exception is warranted.*",
+                    dry_run=dry_run,
+                    head_sha=head_sha,
+                )
+                _sync_labels(repo, pr, DECLINED_LABEL, (APPROVED_LABEL, RETRY_LABEL), dry_run=dry_run)
+                if not dry_run:
+                    try:
+                        pr.edit(state="closed")
+                    except Exception as e:
+                        log_event(f"[WARN] Failed closing redirect-capped PR #{pr.number}: {str(e)[:100]}")
+                result["decision"] = "DECLINED_DOMAIN_CAP"
+                return result
 
     # Gate 3: Free / Micro-token semantic category & section placement check
     g3_ok, g3_reasons, verdicts, provider_used = await verify_semantic_placement(candidates)
