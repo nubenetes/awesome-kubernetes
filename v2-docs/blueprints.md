@@ -4,15 +4,15 @@ okf_version: "0.3"
 name: "Nubenetes Visual Architecture Blueprints Gallery"
 trust: verified
 freshness: active
-description: "Interactive visual catalog of all 114 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints across 51 Category Hubs."
+description: "Interactive visual catalog of all 115 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints across 51 Category Hubs."
 search:
   boost: 3
 ---
 
 # Visual Architecture Blueprints Gallery
 
-!!! info "114 Original Dark-Slate Vector Architecture Blueprints Across 8 Balanced Domain Tracks and 51 Category Hubs"
-    Browse and filter all **114 Nubenetes vector SVG blueprints** by **Cloud**, **Engineering Role**, **Category Hub**, or **Track** — switch between the visual **Grid** and **Compact** index, or click any diagram to zoom, pan, and step through filtered blueprints with `← / →`. Every card links straight to its full **Category Deep Dive** and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
+!!! info "115 Original Dark-Slate Vector Architecture Blueprints Across 8 Balanced Domain Tracks and 51 Category Hubs"
+    Browse and filter all **115 Nubenetes vector SVG blueprints** by **Cloud**, **Engineering Role**, **Category Hub**, or **Track** — switch between the visual **Grid** and **Compact** index, or click any diagram to zoom, pan, and step through filtered blueprints with `← / →`. Every card links straight to its full **Category Deep Dive** and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
 
 <div class="nb-bp-gallery" markdown="0">
 <div class="nb-bp-gallery-controls">
@@ -34,7 +34,7 @@ search:
 <option value="5">5. Infrastructure as Code, GitOps and Platform Engineering (19)</option>
 <option value="6">6. Observability and AIOps (11)</option>
 <option value="7">7. APIs, Messaging, Streaming and Enterprise Integration (14)</option>
-<option value="8">8. AI-Era Delivery, Methodologies and Engineering Roles (10)</option>
+<option value="8">8. AI-Era Delivery, Methodologies and Engineering Roles (11)</option>
 </select>
 </div>
 <div class="v2-sort-group">
@@ -57,6 +57,7 @@ search:
 <option value="kubernetes-operators-controllers">Kubernetes Operators &amp; Controllers (3)</option>
 <option value="kubernetes-releases">Kubernetes Releases (3)</option>
 <option value="kubernetes-security">Kubernetes Security (3)</option>
+<option value="project-management-methodology">Project Management Methodology (3)</option>
 <option value="terraform">Terraform (3)</option>
 <option value="ai">AI (2)</option>
 <option value="argo">Argo (2)</option>
@@ -70,7 +71,6 @@ search:
 <option value="kubernetes-storage">Kubernetes Storage (2)</option>
 <option value="kubernetes-troubleshooting">Kubernetes Troubleshooting (2)</option>
 <option value="mlops">MLOps (2)</option>
-<option value="project-management-methodology">Project Management Methodology (2)</option>
 <option value="ai-eng-infra-cloud">AI Engineering: Cloud &amp; Kubernetes (1)</option>
 <option value="ansible">Ansible (1)</option>
 <option value="lakehouse-data-platforms">Cloud Data Platforms &amp; Open Lakehouse (1)</option>
@@ -101,22 +101,22 @@ search:
 </div>
 <div class="nb-bp-pill-toolbar" role="toolbar" focusgroup="toolbar wrap" aria-label="Filter blueprints by Cloud, Role, or Format">
 <div class="nb-bp-facet-group" role="group" aria-label="All and Cloud Ecosystems">
-<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">114</span></button>
+<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">115</span></button>
 <span class="nb-bp-facet-label" aria-hidden="true">Cloud:</span>
 <button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; CNCF" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; CNCF</span><span class="v2-pill-count">85</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Azure" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Azure</span><span class="v2-pill-count">50</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="AWS" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">AWS</span><span class="v2-pill-count">26</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="EU Sovereign &amp; On-Prem" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">EU Sovereign &amp; On-Prem</span><span class="v2-pill-count">25</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="AWS" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">AWS</span><span class="v2-pill-count">27</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="EU Sovereign &amp; On-Prem" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">EU Sovereign &amp; On-Prem</span><span class="v2-pill-count">26</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="GCP" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">GCP</span><span class="v2-pill-count">17</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Multi-Cloud &amp; Agnostic" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Multi-Cloud &amp; Agnostic</span><span class="v2-pill-count">6</span></button>
 </div>
 <div class="nb-bp-facet-group" role="group" aria-label="Engineering Roles">
 <span class="nb-bp-facet-label" aria-hidden="true">Role:</span>
 <button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; SRE" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; SRE</span><span class="v2-pill-count">87</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Platform &amp; IaC" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Platform &amp; IaC</span><span class="v2-pill-count">72</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">64</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">50</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="FinOps &amp; Strategy" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">FinOps &amp; Strategy</span><span class="v2-pill-count">30</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Platform &amp; IaC" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Platform &amp; IaC</span><span class="v2-pill-count">73</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">65</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">51</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="FinOps &amp; Strategy" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">FinOps &amp; Strategy</span><span class="v2-pill-count">31</span></button>
 </div>
 <div class="nb-bp-facet-group" role="group" aria-label="Highlights and Companion Assets">
 <span class="nb-bp-facet-label" aria-hidden="true">Highlights:</span>
@@ -130,7 +130,7 @@ search:
 </div>
 </div>
 <div class="v2-filter-stats">
-<span class="v2-stats-summary" role="status" aria-live="polite">Showing <strong id="nb-bp-visible">114</strong> of <strong>114</strong> blueprints</span>
+<span class="v2-stats-summary" role="status" aria-live="polite">Showing <strong id="nb-bp-visible">115</strong> of <strong>115</strong> blueprints</span>
 <button type="button" id="nb-bp-reset" class="v2-reset-btn" hidden>Reset filters</button>
 </div>
 </div>
@@ -141,7 +141,7 @@ search:
 </div>
 <div id="nb-bp-toc" class="nb-bp-toc" hidden>
 <div class="nb-bp-toc__header">
-<span class="nb-bp-toc__heading">Tracks &amp; Hubs <span id="nb-bp-toc-total" class="nb-bp-toc__total">114</span></span>
+<span class="nb-bp-toc__heading">Tracks &amp; Hubs <span id="nb-bp-toc-total" class="nb-bp-toc__total">115</span></span>
 <div class="nb-bp-toc__tools">
 <button type="button" id="nb-bp-toc-reset" class="nb-bp-toc__tool-btn nb-bp-toc__tool-btn--reset" hidden>Reset</button>
 <button type="button" id="nb-bp-toc-expand" class="nb-bp-toc__tool-btn" aria-expanded="false">Expand all</button>
@@ -260,12 +260,12 @@ search:
 <div class="nb-bp-toc__group" data-toc-track-group="8">
 <div class="nb-bp-toc__track-row">
 <button type="button" class="nb-bp-toc__toggle" data-bp-toc-toggle="8" aria-expanded="false" aria-controls="nb-bp-toc-cats-8" aria-label="Toggle Track 8 category hubs">&#9656;</button>
-<a href="#track-8" class="nb-bp-toc__track-link" data-bp-toc-track="8"><span class="nb-bp-toc__num">8.</span><span class="nb-bp-toc__label">AI-Era Delivery, Methodologies and Engineering Roles</span><span class="nb-bp-toc__count" data-toc-track-count="8">10</span></a>
+<a href="#track-8" class="nb-bp-toc__track-link" data-bp-toc-track="8"><span class="nb-bp-toc__num">8.</span><span class="nb-bp-toc__label">AI-Era Delivery, Methodologies and Engineering Roles</span><span class="nb-bp-toc__count" data-toc-track-count="8">11</span></a>
 </div>
 <ul id="nb-bp-toc-cats-8" class="nb-bp-toc__cats" data-toc-cats="8" hidden>
+<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="project-management-methodology" data-bp-toc-cat-track="8" aria-pressed="false" title="Filter Track 8 by Project Management Methodology (3)"><span class="nb-bp-toc__cat-label">Project Management Methodology</span><span class="nb-bp-toc__count" data-toc-cat-count="8:project-management-methodology">3</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="ai-engineering" data-bp-toc-cat-track="8" aria-pressed="false" title="Filter Track 8 by AI Engineering Roadmap (2)"><span class="nb-bp-toc__cat-label">AI Engineering Roadmap</span><span class="nb-bp-toc__count" data-toc-cat-count="8:ai-engineering">2</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="devops" data-bp-toc-cat-track="8" aria-pressed="false" title="Filter Track 8 by DevOps (2)"><span class="nb-bp-toc__cat-label">DevOps</span><span class="nb-bp-toc__count" data-toc-cat-count="8:devops">2</span></button></li>
-<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="project-management-methodology" data-bp-toc-cat-track="8" aria-pressed="false" title="Filter Track 8 by Project Management Methodology (2)"><span class="nb-bp-toc__cat-label">Project Management Methodology</span><span class="nb-bp-toc__count" data-toc-cat-count="8:project-management-methodology">2</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="forward-deployed-engineering" data-bp-toc-cat-track="8" aria-pressed="false" title="Filter Track 8 by Forward Deployed Engineering (FDE) (1)"><span class="nb-bp-toc__cat-label">Forward Deployed Engineering (FDE)</span><span class="nb-bp-toc__count" data-toc-cat-count="8:forward-deployed-engineering">1</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="git" data-bp-toc-cat-track="8" aria-pressed="false" title="Filter Track 8 by Git (1)"><span class="nb-bp-toc__cat-label">Git</span><span class="nb-bp-toc__count" data-toc-cat-count="8:git">1</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="interview-questions" data-bp-toc-cat-track="8" aria-pressed="false" title="Filter Track 8 by Interview Questions (1)"><span class="nb-bp-toc__cat-label">Interview Questions</span><span class="nb-bp-toc__count" data-toc-cat-count="8:interview-questions">1</span></button></li>
@@ -292,6 +292,7 @@ search:
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="kubernetes-operators-controllers" aria-pressed="false" title="Filter all tracks by Kubernetes Operators &amp; Controllers (3)"><span class="nb-bp-toc__cat-label">Kubernetes Operators &amp; Controllers</span><span class="nb-bp-toc__count" data-toc-global-cat-count="kubernetes-operators-controllers">3</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="kubernetes-releases" aria-pressed="false" title="Filter all tracks by Kubernetes Releases (3)"><span class="nb-bp-toc__cat-label">Kubernetes Releases</span><span class="nb-bp-toc__count" data-toc-global-cat-count="kubernetes-releases">3</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="kubernetes-security" aria-pressed="false" title="Filter all tracks by Kubernetes Security (3)"><span class="nb-bp-toc__cat-label">Kubernetes Security</span><span class="nb-bp-toc__count" data-toc-global-cat-count="kubernetes-security">3</span></button></li>
+<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="project-management-methodology" aria-pressed="false" title="Filter all tracks by Project Management Methodology (3)"><span class="nb-bp-toc__cat-label">Project Management Methodology</span><span class="nb-bp-toc__count" data-toc-global-cat-count="project-management-methodology">3</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="terraform" aria-pressed="false" title="Filter all tracks by Terraform (3)"><span class="nb-bp-toc__cat-label">Terraform</span><span class="nb-bp-toc__count" data-toc-global-cat-count="terraform">3</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="ai" aria-pressed="false" title="Filter all tracks by AI (2)"><span class="nb-bp-toc__cat-label">AI</span><span class="nb-bp-toc__count" data-toc-global-cat-count="ai">2</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="argo" aria-pressed="false" title="Filter all tracks by Argo (2)"><span class="nb-bp-toc__cat-label">Argo</span><span class="nb-bp-toc__count" data-toc-global-cat-count="argo">2</span></button></li>
@@ -305,7 +306,6 @@ search:
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="kubernetes-storage" aria-pressed="false" title="Filter all tracks by Kubernetes Storage (2)"><span class="nb-bp-toc__cat-label">Kubernetes Storage</span><span class="nb-bp-toc__count" data-toc-global-cat-count="kubernetes-storage">2</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="kubernetes-troubleshooting" aria-pressed="false" title="Filter all tracks by Kubernetes Troubleshooting (2)"><span class="nb-bp-toc__cat-label">Kubernetes Troubleshooting</span><span class="nb-bp-toc__count" data-toc-global-cat-count="kubernetes-troubleshooting">2</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="mlops" aria-pressed="false" title="Filter all tracks by MLOps (2)"><span class="nb-bp-toc__cat-label">MLOps</span><span class="nb-bp-toc__count" data-toc-global-cat-count="mlops">2</span></button></li>
-<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="project-management-methodology" aria-pressed="false" title="Filter all tracks by Project Management Methodology (2)"><span class="nb-bp-toc__cat-label">Project Management Methodology</span><span class="nb-bp-toc__count" data-toc-global-cat-count="project-management-methodology">2</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="ai-eng-infra-cloud" aria-pressed="false" title="Filter all tracks by AI Engineering: Cloud &amp; Kubernetes (1)"><span class="nb-bp-toc__cat-label">AI Engineering: Cloud &amp; Kubernetes</span><span class="nb-bp-toc__count" data-toc-global-cat-count="ai-eng-infra-cloud">1</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="ansible" aria-pressed="false" title="Filter all tracks by Ansible (1)"><span class="nb-bp-toc__cat-label">Ansible</span><span class="nb-bp-toc__count" data-toc-global-cat-count="ansible">1</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="lakehouse-data-platforms" aria-pressed="false" title="Filter all tracks by Cloud Data Platforms &amp; Open Lakehouse (1)"><span class="nb-bp-toc__cat-label">Cloud Data Platforms &amp; Open Lakehouse</span><span class="nb-bp-toc__count" data-toc-global-cat-count="lakehouse-data-platforms">1</span></button></li>
@@ -2648,7 +2648,7 @@ search:
 </div>
 </section>
 <section id="track-8" class="nb-bp-track-section" data-track-section="8" tabindex="-1">
-<h2>Track 8: AI-Era Delivery, Methodologies and Engineering Roles <span class="nb-bp-track-count">10</span></h2>
+<h2>Track 8: AI-Era Delivery, Methodologies and Engineering Roles <span class="nb-bp-track-count">11</span></h2>
 <div class="nb-bp-grid">
 <article class="nb-bp-card" id="devops-2030-strategic-blueprint-the-four-specialization-lanes-and-the-two-lane-mastery-rule" data-track="8" data-cat="devops" data-tags="Kubernetes &amp; CNCF|Platform &amp; IaC|Kubernetes &amp; SRE|AI &amp; MLOps|Security &amp; Governance|FinOps &amp; Strategy|Flagship Open|Homepage Showcase" data-svgs="/images/nubenetes_devops_2030_four_lanes_architecture.svg" data-bp-title="DevOps 2030 Strategic Blueprint: The Four Specialization Lanes and the Two-Lane Mastery Rule" data-deep-url="/devops/#architectural-blueprint-devops-2030-the-four-specialization-lanes-and-the-two-lane-mastery-rule" data-home-url="/#devops-2030-strategic-blueprint-the-four-specialization-lanes-and-the-two-lane-mastery-rule" data-search="DevOps 2030 Strategic Blueprint: The Four Specialization Lanes and the Two-Lane Mastery Rule Unfolded 2030 Premise · 4 Specialization Lanes · Two-Lane Mastery Rule · Zero Ticket-Ops The generalist era of hand-scripting CI Bash, copy-pasting Helm YAML, and chasing ticket queues is ending. Between 2027 and 2030, autonomous agents, declarative control planes, and policy-as-code split Cloud-Native operations into four specialized... AI-Era Delivery, Methodologies and Engineering Roles DevOps devops Kubernetes &amp; CNCF Platform &amp; IaC Kubernetes &amp; SRE AI &amp; MLOps Security &amp; Governance FinOps &amp; Strategy Flagship Open Homepage Showcase ">
 <a class="nb-bp-card__visual" href="/images/nubenetes_devops_2030_four_lanes_architecture.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: DevOps 2030 Strategic Blueprint: The Four Specialization Lanes and the Two-Lane Mastery Rule"><img class="nb-bp-card__img" src="/images/nubenetes_devops_2030_four_lanes_architecture.svg" alt="DevOps 2030 Strategic Blueprint: The Four Specialization Lanes and the Two-Lane Mastery Rule" width="1600" height="1120" loading="lazy" decoding="async" /></a>
@@ -2696,6 +2696,29 @@ search:
 <a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_post_scrum_agentic_sdlc_blueprint.svg" target="_blank" rel="noopener noreferrer">🔍 SVG (4) ↗</a>
 <a class="nb-bp-card__action nb-bp-card__action--home" href="/#post-scrum-methodologies-and-role-evolution-for-ai-agent-teams" title="View in Homepage Track 8">🏠 Track 8</a>
 <a class="nb-bp-card__action" href="https://www.youtube.com/playlist?list=PLB-3xSV3dAoU" target="_blank" rel="noopener noreferrer">📺 Series ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" id="from-agile-sdlc-to-adlc-the-5-level-progression-closed-loop-artifact-chain-and-risk-tiered-autonomy" data-track="8" data-cat="project-management-methodology" data-tags="AWS|EU Sovereign &amp; On-Prem|Platform &amp; IaC|AI &amp; MLOps|Security &amp; Governance|FinOps &amp; Strategy" data-svgs="/images/nubenetes_sdlc_to_adlc_5_level_progression_artifact_chain.svg" data-bp-title="From Agile SDLC to ADLC: The 5-Level Progression, Closed-Loop Artifact Chain and Risk-Tiered Autonomy" data-deep-url="/project-management-methodology/#architectural-blueprint-from-agile-sdlc-to-agentic-development-lifecycle-adlc-the-5-level-progression-closed-loop-artifact-chain-and-risk-tiered-autonomy" data-home-url="/#ai-era-delivery-methodologies-and-engineering-roles" data-search="From Agile SDLC to ADLC: The 5-Level Progression, Closed-Loop Artifact Chain and Risk-Tiered Autonomy SDLC → ADLC · 5-Level Progression · 6-Stage Artifact Chain · Anthropic AI-Native SDLC · AWS AI-DLC · DORA · Risk-Capped Autonomy Moving from traditional Agile SDLC (Level 1: 6 sprint phases) to ADLC (Level 5: 3 continuous loops) is a deliberate progression — not a binary switch. Grounded in Anthropic&#x27;s AI-Native SDLC Playbook, AWS AI-DLC, DORA 2025, NIST AI RMF, and EU AI Act... AI-Era Delivery, Methodologies and Engineering Roles Project Management Methodology project-management-methodology AWS EU Sovereign &amp; On-Prem Platform &amp; IaC AI &amp; MLOps Security &amp; Governance FinOps &amp; Strategy ">
+<a class="nb-bp-card__visual" href="/images/nubenetes_sdlc_to_adlc_5_level_progression_artifact_chain.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: From Agile SDLC to ADLC: The 5-Level Progression, Closed-Loop Artifact Chain and Risk-Tiered Autonomy"><img class="nb-bp-card__img" src="/images/nubenetes_sdlc_to_adlc_5_level_progression_artifact_chain.svg" alt="From Agile SDLC to ADLC: The 5-Level Progression, Closed-Loop Artifact Chain and Risk-Tiered Autonomy" width="1600" height="1120" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<button type="button" class="nb-bp-card__cat-chip" data-bp-cat-jump="project-management-methodology" title="Filter blueprints in Project Management Methodology">📂 Project Management Methodology</button>
+<span class="nb-bp-card__badge">SDLC → ADLC · 5-Level Progression · 6-Stage Artifact Chain · Anthropic AI-Native SDLC · AWS AI-DLC · DORA · Risk-Capped Autonomy</span>
+</div>
+<h3 class="nb-bp-card__title">From Agile SDLC to ADLC: The 5-Level Progression, Closed-Loop Artifact Chain and Risk-Tiered Autonomy</h3>
+<p class="nb-bp-card__summary">Moving from traditional Agile SDLC (Level 1: 6 sprint phases) to ADLC (Level 5: 3 continuous loops) is a deliberate progression — not a binary switch. Grounded in Anthropic&#x27;s AI-Native SDLC Playbook, AWS AI-DLC, DORA 2025, NIST AI RMF, and EU AI Act...</p>
+<div class="nb-bp-card__tags">
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="AWS" title="Toggle filter: AWS">AWS</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="EU Sovereign &amp; On-Prem" title="Toggle filter: EU Sovereign &amp; On-Prem">EU Sovereign &amp; On-Prem</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Platform &amp; IaC" title="Toggle filter: Platform &amp; IaC">Platform &amp; IaC</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="AI &amp; MLOps" title="Toggle filter: AI &amp; MLOps">AI &amp; MLOps</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Security &amp; Governance" title="Toggle filter: Security &amp; Governance">Security &amp; Governance</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="FinOps &amp; Strategy" title="Toggle filter: FinOps &amp; Strategy">FinOps &amp; Strategy</button>
+</div>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/project-management-methodology/#architectural-blueprint-from-agile-sdlc-to-agentic-development-lifecycle-adlc-the-5-level-progression-closed-loop-artifact-chain-and-risk-tiered-autonomy">📖 Deep Dive</a>
+<a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_sdlc_to_adlc_5_level_progression_artifact_chain.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
 </div>
 </div>
 </article>

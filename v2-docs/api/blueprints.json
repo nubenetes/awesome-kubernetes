@@ -2,7 +2,7 @@
   "okf_version": "0.3",
   "portal": "Nubenetes V2 Visual Architecture Blueprints",
   "gallery_url": "https://nubenetes.com/blueprints/",
-  "count": 114,
+  "count": 115,
   "blueprints": [
     {
       "id": "bp-01",
@@ -3573,6 +3573,40 @@
     },
     {
       "id": "bp-107",
+      "title": "From Agile SDLC to ADLC: The 5-Level Progression, Closed-Loop Artifact Chain and Risk-Tiered Autonomy",
+      "anchor": "from-agile-sdlc-to-adlc-the-5-level-progression-closed-loop-artifact-chain-and-risk-tiered-autonomy",
+      "home_url": "https://nubenetes.com/blueprints/#from-agile-sdlc-to-adlc-the-5-level-progression-closed-loop-artifact-chain-and-risk-tiered-autonomy",
+      "track_number": 8,
+      "track_title": "AI-Era Delivery, Methodologies and Engineering Roles",
+      "is_flagship_open": false,
+      "on_homepage": false,
+      "badge": "SDLC → ADLC · 5-Level Progression · 6-Stage Artifact Chain · Anthropic AI-Native SDLC · AWS AI-DLC · DORA · Risk-Capped Autonomy",
+      "category_slug": "project-management-methodology",
+      "category_title": "Project Management Methodology",
+      "primary_svg": "/images/nubenetes_sdlc_to_adlc_5_level_progression_artifact_chain.svg",
+      "svg_urls": [
+        "/images/nubenetes_sdlc_to_adlc_5_level_progression_artifact_chain.svg"
+      ],
+      "svg_count": 1,
+      "deep_dive_url": "/project-management-methodology/#architectural-blueprint-from-agile-sdlc-to-agentic-development-lifecycle-adlc-the-5-level-progression-closed-loop-artifact-chain-and-risk-tiered-autonomy",
+      "repo_urls": [],
+      "personal_repo_urls": [],
+      "medium_article_urls": [],
+      "video_urls": [],
+      "clouds": [
+        "AWS",
+        "EU Sovereign & On-Prem"
+      ],
+      "roles": [
+        "Platform & IaC",
+        "AI & MLOps",
+        "Security & Governance",
+        "FinOps & Strategy"
+      ],
+      "summary": "Moving from traditional Agile SDLC (Level 1: 6 sprint phases) to ADLC (Level 5: 3 continuous loops) is a deliberate progression — not a binary switch. Grounded in Anthropic's AI-Native SDLC Playbook, AWS AI-DLC, DORA 2025, NIST AI RMF, and EU AI Act..."
+    },
+    {
+      "id": "bp-108",
       "title": "Career and Architecture Blueprint: Software Engineer vs. AI Engineer (Pay, Work, Evals, Guardrails and Stack)",
       "anchor": "career-and-architecture-blueprint-software-engineer-vs-ai-engineer-pay-work-evals-guardrails-and-stack",
       "home_url": "https://nubenetes.com/#career-and-architecture-blueprint-software-engineer-vs-ai-engineer-pay-work-evals-guardrails-and-stack",
@@ -3614,7 +3648,7 @@
       "summary": "Software Engineers and AI Engineers share roughly 70–80% of the same engineering core (Python/TypeScript, APIs, databases, Docker/Kubernetes, CI/CD, security, and system design). The true boundary is deterministic code vs. probabilistic systems: AI..."
     },
     {
-      "id": "bp-108",
+      "id": "bp-109",
       "title": "Career and Architecture Blueprint: AI Engineer vs. ML Engineer",
       "anchor": "career-and-architecture-blueprint-ai-engineer-vs-ml-engineer",
       "home_url": "https://nubenetes.com/blueprints/#career-and-architecture-blueprint-ai-engineer-vs-ml-engineer",
@@ -3648,7 +3682,7 @@
       "summary": "ML Engineers build and optimize the model and GPU compute layer (PyTorch, Hugging Face Transformers, PEFT, Kubeflow Trainer, KubeRay, vLLM, KServe), whereas AI Engineers build the product and agentic layer (LlamaIndex, Qdrant, LangGraph, Google ADK, MCP,..."
     },
     {
-      "id": "bp-109",
+      "id": "bp-110",
       "title": "Role and Architecture Blueprint: The MLOps Engineer and Production MLOps and LLMOps Platform",
       "anchor": "role-and-architecture-blueprint-the-mlops-engineer-and-production-mlops-and-llmops-platform",
       "home_url": "https://nubenetes.com/blueprints/#role-and-architecture-blueprint-the-mlops-engineer-and-production-mlops-and-llmops-platform",
@@ -3683,7 +3717,7 @@
       "summary": "The MLOps Engineer builds and operates the cloud platform that turns ML and GenAI experiments into reproducible, deployable, observable, secure, and cost-aware production systems. Aligned with Azure MLOps v2, Google Cloud MLOps CD/CT, AWS SageMaker..."
     },
     {
-      "id": "bp-110",
+      "id": "bp-111",
       "title": "Forward Deployed Engineering (FDE) and AI-Assisted Field Workflows: Embedded Delivery, Upstream Productization and Azure FDE",
       "anchor": "forward-deployed-engineering-fde-and-ai-assisted-field-workflows-embedded-delivery-upstream-productization-and-azure-fde",
       "home_url": "https://nubenetes.com/blueprints/#forward-deployed-engineering-fde-and-ai-assisted-field-workflows-embedded-delivery-upstream-productization-and-azure-fde",
@@ -3725,7 +3759,7 @@
       "summary": "A forward deployed engineer (FDE) embeds directly with a client to scope, customize, integrate, and ship a product into production — closing the gap between raw capabilities and messy enterprise environments while feeding lessons back upstream. Pair the..."
     },
     {
-      "id": "bp-111",
+      "id": "bp-112",
       "title": "Human-in-the-Loop PR Review With GitHub Copilot CLI: Agents Review First, Humans Verify Last",
       "anchor": "human-in-the-loop-pr-review-with-github-copilot-cli-agents-review-first-humans-verify-last",
       "home_url": "https://nubenetes.com/blueprints/#human-in-the-loop-pr-review-with-github-copilot-cli-agents-review-first-humans-verify-last",
@@ -3757,7 +3791,7 @@
       "summary": "Clear accumulating PR queues directly from the terminal with GitHub Copilot CLI: let the agent perform the first-pass diff review against .github/copilot-instructions.md and AGENTS.md, mount the PR branch locally (gh pr checkout ), verify the live..."
     },
     {
-      "id": "bp-112",
+      "id": "bp-113",
       "title": "AI-Era Delivery Blueprint: Microsoft Engineering Productivity Ecosystem Across 8 SDLC Workflows and MCP Governance",
       "anchor": "ai-era-delivery-blueprint-microsoft-engineering-productivity-ecosystem-across-8-sdlc-workflows-and-mcp-governance",
       "home_url": "https://nubenetes.com/blueprints/#ai-era-delivery-blueprint-microsoft-engineering-productivity-ecosystem-across-8-sdlc-workflows-and-mcp-governance",
@@ -3790,7 +3824,7 @@
       "summary": "Cut through Microsoft's overlapping AI developer tooling by mapping 25+ capabilities across 8 workflows: GitHub Copilot (App, CLI, Code Review, SDK), Coding Agents (Cloud Agent, Jira, Linear), IDEs (VS Code, Visual Studio 2026, Codespaces), Code Security..."
     },
     {
-      "id": "bp-113",
+      "id": "bp-114",
       "title": "Engineering Culture and Hiring Blueprint: Beyond Culture Fit — Avoiding Yes-Men Teams and the Dead Sea Effect",
       "anchor": "engineering-culture-and-hiring-blueprint-beyond-culture-fit-avoiding-yes-men-teams-and-the-dead-sea-effect",
       "home_url": "https://nubenetes.com/blueprints/#engineering-culture-and-hiring-blueprint-beyond-culture-fit-avoiding-yes-men-teams-and-the-dead-sea-effect",
@@ -3820,7 +3854,7 @@
       "summary": "Hiring someone just because they feel familiar breeds echo chambers — especially in IT consulting and enterprise engineering, where \"culture fit\" often quietly translates to \"don't challenge leadership or client SOWs.\" Grounded in Lauren Rivera's Kellogg..."
     },
     {
-      "id": "bp-114",
+      "id": "bp-115",
       "title": "Engineering Leadership Blueprint: Silent Talent Attrition — Protecting Maker Flow, Autonomy and Authentic Recognition",
       "anchor": "engineering-leadership-blueprint-silent-talent-attrition-protecting-maker-flow-autonomy-and-authentic-recognition",
       "home_url": "https://nubenetes.com/blueprints/#engineering-leadership-blueprint-silent-talent-attrition-protecting-maker-flow-autonomy-and-authentic-recognition",

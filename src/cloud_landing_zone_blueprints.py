@@ -4867,6 +4867,90 @@ spec:
 *Official and Research References (HTTP-200 Verified):* **[DX — DevEx: What Actually Drives Productivity](https://getdx.com/research/devex-what-actually-drives-productivity/)** · **[Martin Fowler — Developer Effectiveness](https://martinfowler.com/articles/developer-effectiveness.html)** · **[DORA — Well-Being](https://dora.dev/capabilities/well-being/)** · **[DORA — Job Satisfaction](https://dora.dev/capabilities/job-satisfaction/)** · **[DORA — Transformational Leadership](https://dora.dev/capabilities/transformational-leadership/)** · **[DORA — Learning Culture](https://dora.dev/capabilities/learning-culture/)** · **[DORA — Generative Organizational Culture](https://dora.dev/capabilities/generative-organizational-culture/)** · **[DORA — Team Experimentation](https://dora.dev/capabilities/team-experimentation/)** · **[DORA Research](https://dora.dev/research/)** · **[Google SRE Book — Eliminating Toil](https://sre.google/sre-book/eliminating-toil/)** · **[Google re:Work — Research Behind Great Managers](https://rework.withgoogle.com/intl/en/guides/managers-research-behind-great-managers)** · **[Google re:Work — Understanding Team Effectiveness](https://rework.withgoogle.com/intl/en/guides/understanding-team-effectiveness)** · **[GitLab Handbook — All-Remote Meetings](https://handbook.gitlab.com/handbook/company/culture/all-remote/meetings/)** · **[Atlassian Team Playbook — Working Agreements](https://www.atlassian.com/team-playbook/plays/working-agreements)**.
 
 *Cross-Linked Hubs:* [Beyond Culture Fit — Anti-Echo-Chamber Hiring](interview-questions.md#architectural-blueprint-beyond-culture-fit-anti-echo-chamber-hiring-generative-it-culture-and-the-dead-sea-effect) · [Post-Scrum Methodologies and AI-Agent Teams](project-management-methodology.md#architectural-blueprint-post-scrum-methodologies-and-role-evolution-for-ai-agent-teams) · [Human-in-the-Loop PR Review With GitHub Copilot CLI](git.md#architectural-blueprint-human-in-the-loop-pr-review-with-github-copilot-cli-agents-review-first-humans-verify-last) · [Software Engineer vs. AI Engineer](ai-engineering.md#architectural-blueprint-software-engineer-vs-ai-engineer-deterministic-code-vs-probabilistic-systems).
+
+## Architectural Blueprint: From Agile SDLC to Agentic Development Lifecycle (ADLC) — The 5-Level Progression, Closed-Loop Artifact Chain and Risk-Tiered Autonomy
+
+!!! info "Moving From SDLC to ADLC Is Not a Switch — It Is a Progression Where People Stay in the Loop at Every Level"
+    Most diagrams leap straight from traditional sprints to autonomous agents with zero people in the loop — skipping the three middle stages where real Agile teams build verification habits and operational trust. This **working operational maturity model** (not a formal ISO industry standard) maps the step-by-step compression from **6 sprint phases (`Level 1: Agile SDLC`)** into **3 continuous artifact-linked loops (`Level 5: ADLC`)**, grounded in **[Anthropic's AI-Native SDLC Playbook](https://claude.com/resources/articles/the-ai-native-sdlc-playbook)**, **[AWS AI-DLC](https://aws.amazon.com/blogs/devops/ai-driven-development-life-cycle/)**, **[DORA Research](https://dora.dev/research/2025/)**, **[NIST AI RMF](https://www.nist.gov/itl/ai-risk-management-framework)**, and **[EU AI Act](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)** human-oversight guidance. **Phases merge. Accountability does not. And risk — not hype — decides which level a system should target.**
+
+<center markdown="1">
+
+[![From Agile SDLC to ADLC — 5-Level Progression and Closed-Loop Artifact Chain by Nubenetes](/images/nubenetes_sdlc_to_adlc_5_level_progression_artifact_chain.svg)](/images/nubenetes_sdlc_to_adlc_5_level_progression_artifact_chain.svg)
+
+</center>
+
+### 1. The 5-Level SDLC-to-ADLC Progression Matrix (6 Sprint Phases to 3 Continuous Loops)
+
+| Maturity Level | Active Phases | What Merges | AI Role | Human Role (Accountability) | Prerequisite to Advance |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Level 1: Agile SDLC** | `6` (`Plan · Design · Build · Test · Deploy · Maintain`) | None — timeboxed sprints | No operational role | Performs 100% of backlog, design, coding, QA, review, release, and maintenance | Reliable version control, CI builds, and automated unit tests |
+| **Level 2: AI-Assisted** | `6` (unchanged) | None — same sprint handoffs | Suggests user stories, inline code, unit tests, and PR summaries | Accepts or rejects suggestions; owns every commit, review, deploy, and incident | Versioned repo rules ([`AGENTS.md`](https://agents.md/) / [`CLAUDE.md`](https://code.claude.com/docs/en/best-practices)) + deterministic CI |
+| **Level 3: AI-Built** | `5` (`Plan+Design · Build · Test · Deploy · Maintain`) | **`Plan + Design`** merge into one executable spec step | Drafts `spec.md`, implements application code, and generates test suite | Challenges and approves the spec; reviews generated PR diffs; executes deployments | **[Spec-Driven Development](https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html)** ([`spec-kit`](https://github.com/github/spec-kit)) + SAST/policy-as-code + WIP-capped PR reviews |
+| **Level 4: AI-Led** | `4` (`Plan+Design · Build+Test · Deploy · Maintain`) | **`Build + Test`** merge too | **Separate agents** build, test, and adversarially review diffs and security findings | Approves spec and production release; resolves edge-case agent errors and trade-offs | Immutable artifact chain + separate builder/reviewer identities + **[SLSA](https://slsa.dev/)** attestations *(permanent ceiling for high-risk systems)* |
+| **Level 5: ADLC** | `3` (`Plan+Design · Build+Test+Deploy* · Maintain`) | **`Deploy*`** merges in *(pre-approved low-risk paths only)* | Detects prod anomalies, drafts fixes, builds/tests/reviews, auto-deploys low-risk changes | Sets goals, SLOs, and policy limits; retains **named human approval** for all high-risk work | Automated canary + SLO rollback ([Argo Rollouts](https://argo-rollouts.readthedocs.io/en/stable/)) + closed-loop **[OTel GenAI](https://opentelemetry.io/docs/specs/semconv/gen-ai/)** signals |
+
+### 2. The 6-Stage Closed-Loop Artifact Chain (What Holds ADLC Together)
+
+As outlined in **[Anthropic's AI-Native SDLC Playbook](https://claude.com/resources/articles/the-ai-native-sdlc-playbook)**, phase compression only works when every step writes a durable, version-controlled record consumed by the next step. **Break this chain and you do not have ADLC — you have faster code that nobody can explain or audit.**
+
+| Stage | Versioned Artifact | AI Action | Human Accountability Gate | Failure Mode if Omitted |
+| :--- | :--- | :--- | :--- | :--- |
+| **1. Intent** | `intent.md` (issue / RFC) | Synthesizes prod signals, user feedback, and constraints into a draft goal | Product Owner accepts business objective and scope boundaries | Agents optimize the wrong problem at machine speed (*feature factory*) |
+| **2. Spec** | `spec.md` (acceptance / EARS) | Drafts contracts, non-functional budgets, and edge-case criteria | Product Owner + Architect challenge assumptions and correct gaps | Ambiguity explodes into silent hallucinations and rework downstream |
+| **3. Plan** | `plan.md` (task &amp; rollback graph) | Proposes sequenced changes, migration steps, and test strategy | Engineer challenges blast radius, dependencies, and rollback safety | Monolithic unreviewable PRs and unsafe schema/infra mutations |
+| **4. Code and Tests** | Pull Request + CI Eval Suite | Writes code, IaC, unit/integration tests, and runs verification suites | Engineer steers, corrects design drift, and inspects failing assertions | Unverified code that compiles but violates domain invariants |
+| **5. Review Evidence** | Reviewer Attestation + Provenance | Independent reviewer agent audits diff, SAST, policy, and spec fidelity | **Named person approves†** (`CODEOWNERS`, mandatory for all high-risk changes) | Self-approving agent loops and un-auditable compliance gaps |
+| **6. Production Signal** | OTel Traces / SLO Burn / Incidents | Detects anomalies, correlates traces/commits, and proposes root cause | Engineer decides remediation priority — feeding **Stage 1 (`next intent`)** | Open-loop delivery blind to silent regressions and drift |
+
+### 3. Why Level 5 Is Not the Goal for Every System — Risk-Tiered Autonomy Ceiling Matrix
+
+| Workload Risk Tier | Example Systems | Target ADLC Level | Release Gate Mechanism | Regulatory / Governance Anchor |
+| :--- | :--- | :--- | :--- | :--- |
+| **Low-Risk / Internal** | Internal dashboards, developer docs, non-critical UI copy | **Level 5 (ADLC)** | Automated progressive canary + SLO auto-rollback ([Argo Rollouts](https://argo-rollouts.readthedocs.io/en/stable/)) | **[DORA 2025](https://dora.dev/research/2025/)** stability guardrails + Git audit trail |
+| **Medium-Risk / Standard Product** | Customer-facing stateless APIs, internal batch workflows | **Level 4 / 5 Hybrid (path-split)** | `Low-risk` docs/config auto-deploy (`L5`); `core logic` requires human PR approval (`L4`) | **[GitHub Rulesets](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets)** + **[SLSA](https://slsa.dev/)** / **[in-toto](https://in-toto.io/)** |
+| **High-Risk Infrastructure and Data** | Production Terraform/IAM, Kubernetes control planes, DB schemas | **Level 4 (AI-Led)** | Separate agents draft + review `.tfplan`/diff; **named SRE/architect signs off** | **[AWS Labs `aidlc-workflows`](https://github.com/awslabs/aidlc-workflows)** + policy-as-code gates |
+| **Regulated / Safety-Critical** | **Credit decision engines**, core payments, healthcare diagnostics, identity | **Level 4 Permanent Ceiling** | Mandatory dual-control named human approval + immutable artifact retention | **[EU AI Act (Art. 14 oversight)](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)** · **[NIST AI RMF](https://www.nist.gov/itl/ai-risk-management-framework)** · **[AWS FinServ AI-DLC](https://aws.amazon.com/blogs/industries/ai-driven-development-lifecycle-for-financial-services/)** |
+
+### 4. Minimal Placeholder-Only Governance Contract (`adlc-governance-policy.yaml`)
+
+```yaml
+# Conceptual policy contract enforcing the 6-stage ADLC artifact chain and risk-capped gates
+apiVersion: governance.example.com/v1
+kind: ADLCPolicy
+metadata:
+  name: platform-service-adlc-policy
+spec:
+  artifactChain:
+    required: ["intent.md", "spec.md", "plan.md", "pr_eval_evidence", "review_attestation", "otel_signal_link"]
+    blockMergeIfMissing: true
+    immutableProvenance: "slsa-in-toto-v1"
+  separationOfDuties:
+    builderAgentIdentity: "spiffe://example.com/agents/builder"
+    reviewerAgentIdentity: "spiffe://example.com/agents/reviewer"
+    forbidSelfApproval: true
+  riskTiers:
+    - matchPaths: ["docs/**", "dashboards/internal/**"]
+      targetLevel: 5
+      autoDeploy: true
+      canaryRollbackOn: "error_rate > 0.01 OR p95_latency_ms > 500"
+    - matchPaths: ["services/credit-engine/**", "infra/iam/**", "migrations/**"]
+      targetLevel: 4 # Permanent ceiling — risk decides
+      autoDeploy: false
+      requiredHumanApprovers: 2
+      requireNamedCodeowner: true
+```
+
+### 5. What to Notice — Five Production Anti-Patterns When Moving From SDLC to ADLC
+
+1. **Jumping Directly From Level 1 to Level 5**: Teams without `AGENTS.md` contracts, fast CI, and spec discipline cannot jump straight to autonomous loops — as **[DORA 2025](https://dora.dev/research/2025/)** confirms, raw AI coding speed without verification stability degrades delivery outcomes.
+2. **Keeping Specs Inside Ephemeral Chat Windows**: Generating code from unversioned prompts breaks the `Intent → Spec → Plan → Code` chain. Persist Markdown artifacts alongside code inside Git (see **[GitHub Spec Kit](https://github.com/github/spec-kit)** and **[Claude Code Best Practices](https://code.claude.com/docs/en/best-practices)**).
+3. **Allowing the Builder Agent to Review Its Own PR**: Self-review shares the same blind spots and hallucinated assumptions. Isolate builder, test, and adversarial reviewer agents with distinct identities and fail-closed **[GitHub Rulesets](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets)**.
+4. **Treating Level 5 as a Universal Vanity Metric**: Pushing a **credit decision engine**, payment ledger, or IAM boundary to auto-deploy violates least-privilege risk governance ([NIST AI RMF](https://www.nist.gov/itl/ai-risk-management-framework), [EU AI Act](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)). **Level 4 is the right permanent home** for high-risk systems.
+5. **Uncapped Agent WIP Flooding Human Reviewers**: Even at Level 4, humans must meaningfully review high-risk evidence. Cap active PR/spec review WIP (`2–3` per reviewer) and instrument review latency + AI cost per merged change with **[OpenTelemetry GenAI](https://opentelemetry.io/docs/specs/semconv/gen-ai/)**.
+
+*Official and Research References (HTTP-200 Verified):* **[Anthropic — The AI-Native SDLC Playbook](https://claude.com/resources/articles/the-ai-native-sdlc-playbook)** · **[Anthropic — Scaling Agentic Coding Across Your Organization](https://resources.anthropic.com/scaling-agentic-coding)** · **[Anthropic — Building Effective Agents](https://www.anthropic.com/research/building-effective-agents)** · **[Claude Code Overview](https://code.claude.com/docs/en/overview)** · **[Claude Code Best Practices](https://code.claude.com/docs/en/best-practices)** · **[AWS DevOps — AI-Driven Development Lifecycle (`AI-DLC`)](https://aws.amazon.com/blogs/devops/ai-driven-development-life-cycle/)** · **[AWS Labs `aidlc-workflows` (GitHub)](https://github.com/awslabs/aidlc-workflows)** · **[AWS Financial Services — AI-DLC for Regulated Workloads](https://aws.amazon.com/blogs/industries/ai-driven-development-lifecycle-for-financial-services/)** · **[GitHub Spec Kit (`github/spec-kit`)](https://github.com/github/spec-kit)** · **[GitHub Copilot on GitHub](https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github)** · **[GitHub Repository Rulesets](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets)** · **[`AGENTS.md` Standard](https://agents.md/)** · **[Martin Fowler — Spec-Driven Development Tools](https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html)** · **[DORA 2025 Research Report](https://dora.dev/research/2025/)** · **[DORA Research](https://dora.dev/research/)** · **[NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)** · **[European Commission — EU AI Act Framework](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)** · **[SLSA Framework](https://slsa.dev/)** · **[in-toto Attestations](https://in-toto.io/)** · **[OpenTelemetry GenAI Semantic Conventions](https://opentelemetry.io/docs/specs/semconv/gen-ai/)** · **[Argo Rollouts Progressive Delivery](https://argo-rollouts.readthedocs.io/en/stable/)**.
+
+*Cross-Linked Hubs:* [Post-Scrum Methodologies and AI-Agent Teams](#architectural-blueprint-post-scrum-methodologies-and-role-evolution-for-ai-agent-teams) · [Microsoft AI Engineering Productivity (8 SDLC Workflows)](devops.md#architectural-blueprint-microsoft-ai-engineering-productivity-ecosystem-8-sdlc-workflows-validation-gates-and-agent-governance) · [Human-in-the-Loop PR Review With GitHub Copilot CLI](git.md#architectural-blueprint-human-in-the-loop-pr-review-with-github-copilot-cli-agents-review-first-humans-verify-last) · [CI/CD Pipelines](cicd.md) · [AI Engineering](ai-engineering.md) · [AI Agents and MCP](ai-agents-mcp.md).
 """,
     "kubernetes-security.md": """## Architectural Blueprint: Kubernetes Security in 9 Layers (Defense-in-Depth)
 
