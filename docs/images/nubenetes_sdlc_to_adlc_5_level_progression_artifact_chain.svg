@@ -1,0 +1,474 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">From Agile SDLC to ADLC: The 5-Level Progression and Closed-Loop Artifact Chain</title>
+  <desc id="desc">Dark-slate architecture blueprint illustrating the five-level progression from Level 1 Agile SDLC (6 sprint phases, 100% human) through Levels 2, 3, and 4 (AI-Assisted, AI-Built, AI-Led) to Level 5 ADLC (3 merged continuous phases with low-risk auto-deploy only), anchored by the 6-stage closed-loop artifact chain (Intent, Spec, Plan, Code and Tests, Review Evidence, Production Signal) and risk-tiered governance ceilings.</desc>
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090E1A"/>
+      <stop offset="52%" stop-color="#0B1324"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0E1D3A"/>
+      <stop offset="55%" stop-color="#132548"/>
+      <stop offset="100%" stop-color="#0E1B36"/>
+    </linearGradient>
+    <linearGradient id="panelGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111C33"/>
+      <stop offset="100%" stop-color="#0D1629"/>
+    </linearGradient>
+    <linearGradient id="adlcGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E223A"/>
+      <stop offset="100%" stop-color="#131B36"/>
+    </linearGradient>
+
+    <filter id="softShadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrowEmerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#34D399"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#FBBF24"/>
+    </marker>
+
+    <style>
+      .font { font-family: Inter, 'Segoe UI', system-ui, -apple-system, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, monospace; }
+      .title { font-size: 27px; font-weight: 800; fill: #F8FAFC; letter-spacing: -0.3px; }
+      .subtitle { font-size: 13px; font-weight: 500; fill: #CBD5E1; }
+      .badgeText { font-size: 10.6px; font-weight: 700; letter-spacing: 0.4px; }
+      .zoneTitle { font-size: 14px; font-weight: 800; fill: #F8FAFC; letter-spacing: 0.25px; }
+      .zoneSub { font-size: 11px; font-weight: 500; fill: #94A3B8; }
+      .cardTitle { font-size: 13.5px; font-weight: 800; fill: #F8FAFC; }
+      .body { font-size: 11px; font-weight: 500; fill: #CBD5E1; }
+      .bodySm { font-size: 10.4px; font-weight: 500; fill: #94A3B8; }
+      .tiny { font-size: 9.6px; font-weight: 600; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#bgGrad)"/>
+  <g stroke="#1E293B" stroke-width="0.6" opacity="0.26">
+    <path d="M0 160 H1600 M0 320 H1600 M0 480 H1600 M0 640 H1600 M0 800 H1600 M0 960 H1600"/>
+    <path d="M200 0 V1120 M400 0 V1120 M600 0 V1120 M800 0 V1120 M1000 0 V1120 M1200 0 V1120 M1400 0 V1120"/>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- HEADER BANNER (y=20..100)                                 -->
+  <!-- ========================================================= -->
+  <g filter="url(#softShadow)">
+    <rect x="28" y="20" width="1544" height="80" rx="14" fill="url(#headerGrad)" stroke="#334155" stroke-width="1.4"/>
+    <rect x="28" y="20" width="8" height="80" rx="4" fill="#38BDF8"/>
+  </g>
+  <text x="54" y="53" class="font title">From Agile SDLC to ADLC: 5-Level Progression &amp; Artifact Chain</text>
+  <text x="54" y="77" class="font subtitle">A Progression, Not a Switch — Six Sprint Phases Compress Into Three Continuous Loops, Accountability Never Merges, and Risk Decides the Ceiling</text>
+
+  <g>
+    <rect x="1084" y="33" width="176" height="24" rx="12" fill="#0F2942" stroke="#38BDF8" stroke-width="1.1"/>
+    <text x="1172" y="49" text-anchor="middle" class="font badgeText" fill="#7DD3FC">6 PHASES → 3 LOOPS</text>
+
+    <rect x="1270" y="33" width="144" height="24" rx="12" fill="#064E3B" stroke="#34D399" stroke-width="1.1"/>
+    <text x="1342" y="49" text-anchor="middle" class="font badgeText" fill="#6EE7B7">HUMANS IN ALL 5</text>
+
+    <rect x="1424" y="33" width="132" height="24" rx="12" fill="#3B1D12" stroke="#FBBF24" stroke-width="1.1"/>
+    <text x="1490" y="49" text-anchor="middle" class="font badgeText" fill="#FDE68A">RISK-CAPPED</text>
+
+    <text x="1554" y="81" text-anchor="end" class="font tiny" fill="#94A3B8">NUBENETES OPERATING MODEL · GROUNDED IN ANTHROPIC AI-NATIVE SDLC, AWS AI-DLC &amp; DORA</text>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- TOP LEFT: LEVEL 1 — AGILE SDLC (x=28..742, y=114..456)    -->
+  <!-- ========================================================= -->
+  <g filter="url(#softShadow)">
+    <rect x="28" y="114" width="714" height="342" rx="14" fill="url(#panelGrad)" stroke="#475569" stroke-width="1.4"/>
+  </g>
+  <rect x="28" y="114" width="714" height="38" rx="14" fill="#172338"/>
+  <rect x="28" y="138" width="714" height="14" fill="#172338"/>
+  <circle cx="50" cy="133" r="5.5" fill="#94A3B8"/>
+  <text x="64" y="138" class="font zoneTitle">LEVEL 1: AGILE SDLC</text>
+  <text x="724" y="137" text-anchor="end" class="font zoneSub">Six Distinct Phases · Iterated in Sprints</text>
+
+  <!-- L1 Donut -->
+  <g>
+    <path d="M 216.38 178.17 A 122 122 0 0 1 312.32 233.55 L 272.06 259.70 A 74 74 0 0 0 213.87 226.10 Z" fill="#334155" stroke="#64748B" stroke-width="1.2"/>
+    <text x="259.0" y="212.1" text-anchor="middle" class="font" font-size="10.2" font-weight="800" fill="#94A3B8">1</text>
+    <text x="259.0" y="225.1" text-anchor="middle" class="font" font-size="11.5" font-weight="700" fill="#F1F5F9">Plan</text>
+    <path d="M 318.70 244.61 A 122 122 0 0 1 318.70 355.39 L 275.93 333.60 A 74 74 0 0 0 275.93 266.40 Z" fill="#2D3B50" stroke="#64748B" stroke-width="1.2"/>
+    <text x="308.0" y="297.0" text-anchor="middle" class="font" font-size="10.2" font-weight="800" fill="#94A3B8">2</text>
+    <text x="308.0" y="310.0" text-anchor="middle" class="font" font-size="11.5" font-weight="700" fill="#F1F5F9">Design</text>
+    <path d="M 312.32 366.45 A 122 122 0 0 1 216.38 421.83 L 213.87 373.90 A 74 74 0 0 0 272.06 340.30 Z" fill="#263449" stroke="#64748B" stroke-width="1.2"/>
+    <text x="259.0" y="381.9" text-anchor="middle" class="font" font-size="10.2" font-weight="800" fill="#94A3B8">3</text>
+    <text x="259.0" y="394.9" text-anchor="middle" class="font" font-size="11.5" font-weight="700" fill="#F1F5F9">Build</text>
+    <path d="M 203.62 421.83 A 122 122 0 0 1 107.68 366.45 L 147.94 340.30 A 74 74 0 0 0 206.13 373.90 Z" fill="#263449" stroke="#64748B" stroke-width="1.2"/>
+    <text x="161.0" y="381.9" text-anchor="middle" class="font" font-size="10.2" font-weight="800" fill="#94A3B8">4</text>
+    <text x="161.0" y="394.9" text-anchor="middle" class="font" font-size="11.5" font-weight="700" fill="#F1F5F9">Test</text>
+    <path d="M 101.30 355.39 A 122 122 0 0 1 101.30 244.61 L 144.07 266.40 A 74 74 0 0 0 144.07 333.60 Z" fill="#2D3B50" stroke="#64748B" stroke-width="1.2"/>
+    <text x="112.0" y="297.0" text-anchor="middle" class="font" font-size="10.2" font-weight="800" fill="#94A3B8">5</text>
+    <text x="112.0" y="310.0" text-anchor="middle" class="font" font-size="11.5" font-weight="700" fill="#F1F5F9">Deploy</text>
+    <path d="M 107.68 233.55 A 122 122 0 0 1 203.62 178.17 L 206.13 226.10 A 74 74 0 0 0 147.94 259.70 Z" fill="#334155" stroke="#64748B" stroke-width="1.2"/>
+    <text x="161.0" y="212.1" text-anchor="middle" class="font" font-size="10.2" font-weight="800" fill="#94A3B8">6</text>
+    <text x="161.0" y="225.1" text-anchor="middle" class="font" font-size="11.5" font-weight="700" fill="#F1F5F9">Maintain</text>
+    <circle cx="210" cy="300" r="66" fill="#0B1324" stroke="#334155" stroke-width="1"/>
+    <text x="210" y="292" text-anchor="middle" class="font" font-size="15" font-weight="800" fill="#F8FAFC">6 Phases</text>
+    <text x="210" y="310" text-anchor="middle" class="font" font-size="11" fill="#94A3B8">iterated in</text>
+    <text x="210" y="325" text-anchor="middle" class="font" font-size="11" fill="#94A3B8">timeboxed sprints</text>
+  </g>
+
+  <!-- L1 Role Cards -->
+  <g>
+    <text x="366" y="190" class="font cardTitle">Baseline Operating Model</text>
+    <text x="366" y="209" class="font bodySm">Manual handoffs between backlog tickets, design docs, PRs, QA &amp; release.</text>
+
+    <rect x="366" y="226" width="352" height="76" rx="9" fill="#18233A" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="380" y="238" width="60" height="17" rx="4" fill="#F1F5F9"/>
+    <text x="410" y="250" text-anchor="middle" class="font" font-size="9.5" font-weight="800" fill="#090E1A">PEOPLE</text>
+    <text x="380" y="274" class="font body">Do 100% of discovery, backlog writing, design, coding,</text>
+    <text x="380" y="290" class="font body">testing, code review, deployment &amp; incident maintenance.</text>
+
+    <rect x="366" y="314" width="352" height="58" rx="9" fill="#121A2B" stroke="#475569" stroke-width="1"/>
+    <rect x="380" y="326" width="34" height="17" rx="4" fill="#334155"/>
+    <text x="397" y="338" text-anchor="middle" class="font" font-size="9.5" font-weight="800" fill="#CBD5E1">AI</text>
+    <text x="424" y="338" class="font body" fill="#94A3B8">No operational role in delivery phases.</text>
+    <text x="380" y="359" class="font bodySm">Bottleneck: manual coding speed &amp; cross-phase queue waits.</text>
+
+    <rect x="366" y="384" width="352" height="50" rx="8" fill="#141F33" stroke="#334155" stroke-width="0.9"/>
+    <text x="380" y="405" class="font tiny" fill="#94A3B8">TYPICAL CADENCE</text>
+    <text x="380" y="422" class="font body">1–2 week Sprints · Human-speed tickets &amp; handoffs</text>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- CENTER PROGRESSION BRIDGE (x=750..850, y=114..456)        -->
+  <!-- ========================================================= -->
+  <g>
+    <rect x="752" y="138" width="96" height="296" rx="12" fill="#0E1A30" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="4 3"/>
+    <text x="800" y="160" text-anchor="middle" class="font tiny" fill="#7DD3FC">EVOLUTION</text>
+
+    <rect x="768" y="176" width="64" height="28" rx="7" fill="#334155"/>
+    <text x="800" y="194" text-anchor="middle" class="font badgeText" fill="#F1F5F9">L1 SDLC</text>
+    <text x="800" y="216" text-anchor="middle" class="font" font-size="13" font-weight="800" fill="#38BDF8">↓</text>
+
+    <rect x="768" y="222" width="64" height="28" rx="7" fill="#1E3A5F"/>
+    <text x="800" y="240" text-anchor="middle" class="font badgeText" fill="#BAE6FD">L2 Assist</text>
+    <text x="800" y="262" text-anchor="middle" class="font" font-size="13" font-weight="800" fill="#38BDF8">↓</text>
+
+    <rect x="768" y="268" width="64" height="28" rx="7" fill="#1E3A8A"/>
+    <text x="800" y="286" text-anchor="middle" class="font badgeText" fill="#BFDBFE">L3 Built</text>
+    <text x="800" y="308" text-anchor="middle" class="font" font-size="13" font-weight="800" fill="#A78BFA">↓</text>
+
+    <rect x="768" y="314" width="64" height="28" rx="7" fill="#312E81"/>
+    <text x="800" y="332" text-anchor="middle" class="font badgeText" fill="#DDD6FE">L4 Led</text>
+    <text x="800" y="354" text-anchor="middle" class="font" font-size="13" font-weight="800" fill="#34D399">↓</text>
+
+    <rect x="768" y="360" width="64" height="28" rx="7" fill="#065F46" stroke="#34D399" stroke-width="1"/>
+    <text x="800" y="378" text-anchor="middle" class="font badgeText" fill="#A7F3D0">L5 ADLC</text>
+
+    <text x="800" y="408" text-anchor="middle" class="font" font-size="9" font-weight="700" fill="#94A3B8">Don't skip</text>
+    <text x="800" y="421" text-anchor="middle" class="font" font-size="9" font-weight="700" fill="#94A3B8">L2 → L4</text>
+
+    <line x1="742" y1="284" x2="752" y2="284" stroke="#38BDF8" stroke-width="2"/>
+    <line x1="848" y1="284" x2="858" y2="284" stroke="#34D399" stroke-width="2" marker-end="url(#arrowEmerald)"/>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- TOP RIGHT: LEVEL 5 — ADLC (x=858..1572, y=114..456)       -->
+  <!-- ========================================================= -->
+  <g filter="url(#softShadow)">
+    <rect x="858" y="114" width="714" height="342" rx="14" fill="url(#adlcGrad)" stroke="#38BDF8" stroke-width="1.5"/>
+  </g>
+  <rect x="858" y="114" width="714" height="38" rx="14" fill="#0E2947"/>
+  <rect x="858" y="138" width="714" height="14" fill="#0E2947"/>
+  <circle cx="880" cy="133" r="5.5" fill="#34D399"/>
+  <text x="894" y="138" class="font zoneTitle">LEVEL 5: ADLC (AGENTIC DEVELOPMENT LIFECYCLE)</text>
+  <text x="1554" y="137" text-anchor="end" class="font zoneSub" fill="#7DD3FC">Three Merged Phases · One Continuous Loop</text>
+
+  <!-- L5 Donut -->
+  <g>
+    <path d="M 1050.81 176.47 A 124 124 0 0 1 1159.20 334.18 L 1109.21 319.85 A 72 72 0 0 0 1046.28 228.27 Z" fill="#0E4B73" stroke="#38BDF8" stroke-width="1.7"/>
+    <text x="1122.4" y="247.4" text-anchor="middle" class="font" font-size="11.5" font-weight="800" fill="#F8FAFC">Plan + Design</text>
+    <path d="M 1153.28 350.44 A 124 124 0 0 1 916.30 291.35 L 968.18 294.98 A 72 72 0 0 0 1105.78 329.29 Z" fill="#064E3B" stroke="#34D399" stroke-width="1.7"/>
+    <text x="1016.3" y="393.1" text-anchor="middle" class="font" font-size="11.5" font-weight="800" fill="#F8FAFC">Build + Test</text>
+    <text x="1016.3" y="407.1" text-anchor="middle" class="font" font-size="10.5" font-weight="700" fill="#E2E8F0">+ Deploy*</text>
+    <path d="M 918.71 274.22 A 124 124 0 0 1 1033.51 176.17 L 1036.23 228.10 A 72 72 0 0 0 969.57 285.03 Z" fill="#312E81" stroke="#A78BFA" stroke-width="1.7"/>
+    <text x="975.7" y="222.7" text-anchor="middle" class="font" font-size="11.5" font-weight="800" fill="#F8FAFC">Maintain</text>
+    <text x="975.7" y="236.7" text-anchor="middle" class="font" font-size="10.5" font-weight="700" fill="#E2E8F0">(Signals)</text>
+    <circle cx="1040" cy="300" r="64" fill="#091324" stroke="#38BDF8" stroke-width="1.1"/>
+    <text x="1040" y="292" text-anchor="middle" class="font" font-size="15" font-weight="800" fill="#F8FAFC">3 Phases</text>
+    <text x="1040" y="310" text-anchor="middle" class="font" font-size="11" fill="#7DD3FC">one continuous</text>
+    <text x="1040" y="325" text-anchor="middle" class="font" font-size="11" fill="#7DD3FC">artifact-linked loop</text>
+  </g>
+
+  <!-- L5 Role Cards -->
+  <g>
+    <text x="1196" y="190" class="font cardTitle">Target State (Low-Risk Systems Only)</text>
+    <text x="1196" y="209" class="font bodySm">Continuous flow driven by versioned artifacts, evals &amp; policy guardrails.</text>
+
+    <rect x="1196" y="226" width="354" height="76" rx="9" fill="#18253F" stroke="#F8FAFC" stroke-width="1"/>
+    <rect x="1210" y="238" width="60" height="17" rx="4" fill="#F1F5F9"/>
+    <text x="1240" y="250" text-anchor="middle" class="font" font-size="9.5" font-weight="800" fill="#090E1A">PEOPLE</text>
+    <text x="1210" y="274" class="font body">Set goals, SLOs, risk budgets &amp; guardrails; challenge specs;</text>
+    <text x="1210" y="290" class="font body">retain <tspan font-weight="700" fill="#FDE68A">named human approval</tspan> for every high-risk release.</text>
+
+    <rect x="1196" y="314" width="354" height="68" rx="9" fill="#0C243B" stroke="#38BDF8" stroke-width="1.1"/>
+    <rect x="1210" y="326" width="34" height="17" rx="4" fill="#0284C7"/>
+    <text x="1227" y="338" text-anchor="middle" class="font" font-size="9.5" font-weight="800" fill="#F8FAFC">AI</text>
+    <text x="1254" y="338" class="font body">Detects prod anomalies &amp; drafts fixes end-to-end;</text>
+    <text x="1210" y="357" class="font body">separate agents build, test, review &amp; auto-deploy</text>
+    <text x="1210" y="372" class="font bodySm" fill="#6EE7B7">pre-approved low-risk paths only (canary + SLO abort).</text>
+
+    <rect x="1196" y="394" width="354" height="40" rx="8" fill="#2A1E0B" stroke="#FBBF24" stroke-width="0.9"/>
+    <text x="1210" y="418" class="font tiny" fill="#FDE68A">*High-risk / regulated releases ALWAYS keep a separate human gate.</text>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- MIDDLE STRIP: LEVELS 2, 3, 4 (y=470..682)                 -->
+  <!-- ========================================================= -->
+  <text x="32" y="492" class="font zoneTitle" fill="#E2E8F0">THE THREE MIDDLE STEPS MOST DIAGRAMS SKIP — WHERE AGILE TEAMS ACTUALLY BUILD TRUST</text>
+  <text x="1568" y="492" text-anchor="end" class="font zoneSub">Skipping Straight From L1 → L5 Breaks Traceability &amp; Review Stability</text>
+
+  <!-- Level 2 -->
+  <g filter="url(#softShadow)">
+    <rect x="28" y="504" width="498" height="178" rx="12" fill="#111C33" stroke="#38BDF8" stroke-width="1.3"/>
+    <rect x="28" y="504" width="498" height="34" rx="12" fill="#102C4A"/>
+    <rect x="28" y="526" width="498" height="12" fill="#102C4A"/>
+    <text x="46" y="526" class="font cardTitle" fill="#BAE6FD">Level 2: AI-Assisted</text>
+    <text x="510" y="526" text-anchor="end" class="font tiny" fill="#7DD3FC">NO PHASES MERGE (6 PHASES)</text>
+
+    <rect x="46" y="550" width="56" height="16" rx="4" fill="#F1F5F9"/>
+    <text x="74" y="561.5" text-anchor="middle" class="font" font-size="8.8" font-weight="800" fill="#090E1A">PEOPLE</text>
+    <text x="110" y="562" class="font body">Do all phase work; accept or reject AI suggestions;</text>
+    <text x="46" y="580" class="font body">own every commit, PR review, release &amp; incident response.</text>
+
+    <rect x="46" y="592" width="32" height="16" rx="4" fill="#0284C7"/>
+    <text x="62" y="603.5" text-anchor="middle" class="font" font-size="8.8" font-weight="800" fill="#F8FAFC">AI</text>
+    <text x="86" y="604" class="font body">Suggests user stories, inline code, unit tests &amp; PR notes.</text>
+
+    <rect x="46" y="624" width="462" height="44" rx="7" fill="#0C172B" stroke="#334155" stroke-width="0.9"/>
+    <text x="60" y="642" class="font tiny" fill="#7DD3FC">PREREQUISITE TO ADVANCE → LEVEL 3</text>
+    <text x="60" y="658" class="font bodySm">Versioned repo instructions (<tspan class="mono" fill="#CBD5E1">AGENTS.md</tspan> / <tspan class="mono" fill="#CBD5E1">CLAUDE.md</tspan>) + fast deterministic CI tests.</text>
+  </g>
+
+  <line x1="526" y1="593" x2="548" y2="593" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrowCyan)"/>
+
+  <!-- Level 3 -->
+  <g filter="url(#softShadow)">
+    <rect x="551" y="504" width="498" height="178" rx="12" fill="#111C33" stroke="#818CF8" stroke-width="1.3"/>
+    <rect x="551" y="504" width="498" height="34" rx="12" fill="#1E2554"/>
+    <rect x="551" y="526" width="498" height="12" fill="#1E2554"/>
+    <text x="569" y="526" class="font cardTitle" fill="#C7D2FE">Level 3: AI-Built</text>
+    <text x="1033" y="526" text-anchor="end" class="font tiny" fill="#A5B4FC">PLAN + DESIGN MERGE (5 PHASES)</text>
+
+    <rect x="569" y="550" width="56" height="16" rx="4" fill="#F1F5F9"/>
+    <text x="597" y="561.5" text-anchor="middle" class="font" font-size="8.8" font-weight="800" fill="#090E1A">PEOPLE</text>
+    <text x="633" y="562" class="font body">Approve the executable spec, review generated PR diffs,</text>
+    <text x="569" y="580" class="font body">challenge architecture decisions, and trigger deployments.</text>
+
+    <rect x="569" y="592" width="32" height="16" rx="4" fill="#0284C7"/>
+    <text x="585" y="603.5" text-anchor="middle" class="font" font-size="8.8" font-weight="800" fill="#F8FAFC">AI</text>
+    <text x="609" y="604" class="font body">Drafts spec (<tspan class="mono" fill="#BAE6FD">spec.md</tspan>), implements code &amp; writes test suite.</text>
+
+    <rect x="569" y="624" width="462" height="44" rx="7" fill="#0C172B" stroke="#334155" stroke-width="0.9"/>
+    <text x="583" y="642" class="font tiny" fill="#A5B4FC">PREREQUISITE TO ADVANCE → LEVEL 4</text>
+    <text x="583" y="658" class="font bodySm">Spec-Driven Development (<tspan class="mono" fill="#CBD5E1">SDD</tspan>) + SAST/policy-as-code + WIP-capped PR reviews.</text>
+  </g>
+
+  <line x1="1049" y1="593" x2="1071" y2="593" stroke="#34D399" stroke-width="2" marker-end="url(#arrowEmerald)"/>
+
+  <!-- Level 4 -->
+  <g filter="url(#softShadow)">
+    <rect x="1074" y="504" width="498" height="178" rx="12" fill="#111C33" stroke="#34D399" stroke-width="1.3"/>
+    <rect x="1074" y="504" width="498" height="34" rx="12" fill="#0A3B31"/>
+    <rect x="1074" y="526" width="498" height="12" fill="#0A3B31"/>
+    <text x="1092" y="526" class="font cardTitle" fill="#A7F3D0">Level 4: AI-Led</text>
+    <text x="1556" y="526" text-anchor="end" class="font tiny" fill="#6EE7B7">BUILD + TEST MERGE TOO (4 PHASES)</text>
+
+    <rect x="1092" y="550" width="56" height="16" rx="4" fill="#F1F5F9"/>
+    <text x="1120" y="561.5" text-anchor="middle" class="font" font-size="8.8" font-weight="800" fill="#090E1A">PEOPLE</text>
+    <text x="1156" y="562" class="font body">Approve spec &amp; production release; resolve subtle agent</text>
+    <text x="1092" y="580" class="font body">edge-case mistakes, risk exceptions &amp; cross-system trade-offs.</text>
+
+    <rect x="1092" y="592" width="32" height="16" rx="4" fill="#0284C7"/>
+    <text x="1108" y="603.5" text-anchor="middle" class="font" font-size="8.8" font-weight="800" fill="#F8FAFC">AI</text>
+    <text x="1132" y="604" class="font body"><tspan font-weight="700" fill="#F8FAFC">Separate agents</tspan> build, test &amp; adversarially review PRs.</text>
+
+    <rect x="1092" y="624" width="462" height="44" rx="7" fill="#2A1E0B" stroke="#FBBF24" stroke-width="0.9"/>
+    <text x="1106" y="642" class="font tiny" fill="#FDE68A">PERMANENT CEILING FOR HIGH-RISK SYSTEMS</text>
+    <text x="1106" y="658" class="font bodySm" fill="#FDE68A">Credit decision engines, core payments, IAM &amp; healthcare stay at Level 4.</text>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- ARTIFACT CHAIN PANEL (y=696..952)                         -->
+  <!-- ========================================================= -->
+  <g filter="url(#softShadow)">
+    <rect x="28" y="696" width="1544" height="256" rx="14" fill="url(#panelGrad)" stroke="#334155" stroke-width="1.4"/>
+  </g>
+  <text x="46" y="724" class="font zoneTitle">THE 6-STAGE CLOSED-LOOP ARTIFACT CHAIN THAT HOLDS ADLC TOGETHER</text>
+  <text x="1554" y="724" text-anchor="end" class="font zoneSub" fill="#7DD3FC">Break This Chain = Faster Code Nobody Can Explain (Anthropic AI-Native SDLC Playbook)</text>
+
+    <g>
+      <rect x="43" y="742" width="234" height="154" rx="10" fill="#0F192E" stroke="#38BDF8" stroke-width="1.35"/>
+      <rect x="43" y="742" width="234" height="36" rx="10" fill="#0C3B5E"/>
+      <rect x="43" y="766" width="234" height="12" fill="#0C3B5E"/>
+      <circle cx="63" cy="760" r="10" fill="#38BDF8"/>
+      <text x="63" y="764" text-anchor="middle" class="font" font-size="10.5" font-weight="800" fill="#090E1A">1</text>
+      <text x="80" y="764" class="font" font-size="12.5" font-weight="800" fill="#F8FAFC">Intent</text>
+      <text x="267" y="763" text-anchor="end" class="mono" font-size="8.9" fill="#CBD5E1">intent.md</text>
+
+      <rect x="54" y="787" width="212" height="45" rx="6" fill="#0C2238" stroke="#38BDF8" stroke-width="0.7" opacity="0.95"/>
+      <rect x="61" y="794" width="24" height="13" rx="3" fill="#0284C7"/>
+      <text x="73" y="803.5" text-anchor="middle" class="font" font-size="8.4" font-weight="800" fill="#F8FAFC">AI</text>
+      <text x="91" y="804" class="font" font-size="10.2" fill="#E2E8F0">Synthesizes telemetry</text>
+      <text x="61" y="822" class="font" font-size="10.2" fill="#CBD5E1">&amp; drafts goal</text>
+
+      <rect x="54" y="840" width="212" height="46" rx="6" fill="#1C2438" stroke="#F8FAFC" stroke-width="0.6" opacity="0.95"/>
+      <rect x="61" y="847" width="46" height="13" rx="3" fill="#E2E8F0"/>
+      <text x="84" y="856.5" text-anchor="middle" class="font" font-size="8.2" font-weight="800" fill="#090E1A">PEOPLE</text>
+      <text x="113" y="857" class="font" font-size="10.1" font-weight="700" fill="#F8FAFC">Product Owner</text>
+      <text x="61" y="875" class="font" font-size="10.2" fill="#CBD5E1">accepts intent</text>
+    </g>
+    <line x1="277" y1="819" x2="297" y2="819" stroke="#38BDF8" stroke-width="2.1" marker-end="url(#arrowCyan)"/>
+    <g>
+      <rect x="299" y="742" width="234" height="154" rx="10" fill="#0F192E" stroke="#60A5FA" stroke-width="1.35"/>
+      <rect x="299" y="742" width="234" height="36" rx="10" fill="#172E5C"/>
+      <rect x="299" y="766" width="234" height="12" fill="#172E5C"/>
+      <circle cx="319" cy="760" r="10" fill="#60A5FA"/>
+      <text x="319" y="764" text-anchor="middle" class="font" font-size="10.5" font-weight="800" fill="#090E1A">2</text>
+      <text x="336" y="764" class="font" font-size="12.5" font-weight="800" fill="#F8FAFC">Spec</text>
+      <text x="523" y="763" text-anchor="end" class="mono" font-size="8.9" fill="#CBD5E1">spec.md (EARS)</text>
+
+      <rect x="310" y="787" width="212" height="45" rx="6" fill="#0C2238" stroke="#38BDF8" stroke-width="0.7" opacity="0.95"/>
+      <rect x="317" y="794" width="24" height="13" rx="3" fill="#0284C7"/>
+      <text x="329" y="803.5" text-anchor="middle" class="font" font-size="8.4" font-weight="800" fill="#F8FAFC">AI</text>
+      <text x="347" y="804" class="font" font-size="10.2" fill="#E2E8F0">Drafts contracts,</text>
+      <text x="317" y="822" class="font" font-size="10.2" fill="#CBD5E1">constraints &amp; tests</text>
+
+      <rect x="310" y="840" width="212" height="46" rx="6" fill="#1C2438" stroke="#F8FAFC" stroke-width="0.6" opacity="0.95"/>
+      <rect x="317" y="847" width="46" height="13" rx="3" fill="#E2E8F0"/>
+      <text x="340" y="856.5" text-anchor="middle" class="font" font-size="8.2" font-weight="800" fill="#090E1A">PEOPLE</text>
+      <text x="369" y="857" class="font" font-size="10.1" font-weight="700" fill="#F8FAFC">PO + Architect</text>
+      <text x="317" y="875" class="font" font-size="10.2" fill="#CBD5E1">challenge &amp; correct</text>
+    </g>
+    <line x1="533" y1="819" x2="553" y2="819" stroke="#38BDF8" stroke-width="2.1" marker-end="url(#arrowCyan)"/>
+    <g>
+      <rect x="555" y="742" width="234" height="154" rx="10" fill="#0F192E" stroke="#818CF8" stroke-width="1.35"/>
+      <rect x="555" y="742" width="234" height="36" rx="10" fill="#232258"/>
+      <rect x="555" y="766" width="234" height="12" fill="#232258"/>
+      <circle cx="575" cy="760" r="10" fill="#818CF8"/>
+      <text x="575" y="764" text-anchor="middle" class="font" font-size="10.5" font-weight="800" fill="#090E1A">3</text>
+      <text x="592" y="764" class="font" font-size="12.5" font-weight="800" fill="#F8FAFC">Plan</text>
+      <text x="779" y="763" text-anchor="end" class="mono" font-size="8.9" fill="#CBD5E1">plan.md</text>
+
+      <rect x="566" y="787" width="212" height="45" rx="6" fill="#0C2238" stroke="#38BDF8" stroke-width="0.7" opacity="0.95"/>
+      <rect x="573" y="794" width="24" height="13" rx="3" fill="#0284C7"/>
+      <text x="585" y="803.5" text-anchor="middle" class="font" font-size="8.4" font-weight="800" fill="#F8FAFC">AI</text>
+      <text x="603" y="804" class="font" font-size="10.2" fill="#E2E8F0">Proposes task graph</text>
+      <text x="573" y="822" class="font" font-size="10.2" fill="#CBD5E1">&amp; rollback steps</text>
+
+      <rect x="566" y="840" width="212" height="46" rx="6" fill="#1C2438" stroke="#F8FAFC" stroke-width="0.6" opacity="0.95"/>
+      <rect x="573" y="847" width="46" height="13" rx="3" fill="#E2E8F0"/>
+      <text x="596" y="856.5" text-anchor="middle" class="font" font-size="8.2" font-weight="800" fill="#090E1A">PEOPLE</text>
+      <text x="625" y="857" class="font" font-size="10.1" font-weight="700" fill="#F8FAFC">Engineer challenges</text>
+      <text x="573" y="875" class="font" font-size="10.2" fill="#CBD5E1">blast radius</text>
+    </g>
+    <line x1="789" y1="819" x2="809" y2="819" stroke="#38BDF8" stroke-width="2.1" marker-end="url(#arrowCyan)"/>
+    <g>
+      <rect x="811" y="742" width="234" height="154" rx="10" fill="#0F192E" stroke="#A78BFA" stroke-width="1.35"/>
+      <rect x="811" y="742" width="234" height="36" rx="10" fill="#2E1A5E"/>
+      <rect x="811" y="766" width="234" height="12" fill="#2E1A5E"/>
+      <circle cx="831" cy="760" r="10" fill="#A78BFA"/>
+      <text x="831" y="764" text-anchor="middle" class="font" font-size="10.5" font-weight="800" fill="#090E1A">4</text>
+      <text x="848" y="764" class="font" font-size="12.5" font-weight="800" fill="#F8FAFC">Code + Tests</text>
+      <text x="1035" y="763" text-anchor="end" class="mono" font-size="8.9" fill="#CBD5E1">PR + Eval Suite</text>
+
+      <rect x="822" y="787" width="212" height="45" rx="6" fill="#0C2238" stroke="#38BDF8" stroke-width="0.7" opacity="0.95"/>
+      <rect x="829" y="794" width="24" height="13" rx="3" fill="#0284C7"/>
+      <text x="841" y="803.5" text-anchor="middle" class="font" font-size="8.4" font-weight="800" fill="#F8FAFC">AI</text>
+      <text x="859" y="804" class="font" font-size="10.2" fill="#E2E8F0">Writes code &amp; runs</text>
+      <text x="829" y="822" class="font" font-size="10.2" fill="#CBD5E1">CI tests + evals</text>
+
+      <rect x="822" y="840" width="212" height="46" rx="6" fill="#1C2438" stroke="#F8FAFC" stroke-width="0.6" opacity="0.95"/>
+      <rect x="829" y="847" width="46" height="13" rx="3" fill="#E2E8F0"/>
+      <text x="852" y="856.5" text-anchor="middle" class="font" font-size="8.2" font-weight="800" fill="#090E1A">PEOPLE</text>
+      <text x="881" y="857" class="font" font-size="10.1" font-weight="700" fill="#F8FAFC">Engineer steers</text>
+      <text x="829" y="875" class="font" font-size="10.2" fill="#CBD5E1">&amp; corrects errors</text>
+    </g>
+    <line x1="1045" y1="819" x2="1065" y2="819" stroke="#38BDF8" stroke-width="2.1" marker-end="url(#arrowCyan)"/>
+    <g>
+      <rect x="1067" y="742" width="234" height="154" rx="10" fill="#0F192E" stroke="#34D399" stroke-width="1.35"/>
+      <rect x="1067" y="742" width="234" height="36" rx="10" fill="#064E3B"/>
+      <rect x="1067" y="766" width="234" height="12" fill="#064E3B"/>
+      <circle cx="1087" cy="760" r="10" fill="#34D399"/>
+      <text x="1087" y="764" text-anchor="middle" class="font" font-size="10.5" font-weight="800" fill="#090E1A">5</text>
+      <text x="1104" y="764" class="font" font-size="12.5" font-weight="800" fill="#F8FAFC">Review Evidence</text>
+      <text x="1291" y="763" text-anchor="end" class="mono" font-size="8.9" fill="#CBD5E1">Attestation</text>
+
+      <rect x="1078" y="787" width="212" height="45" rx="6" fill="#0C2238" stroke="#38BDF8" stroke-width="0.7" opacity="0.95"/>
+      <rect x="1085" y="794" width="24" height="13" rx="3" fill="#0284C7"/>
+      <text x="1097" y="803.5" text-anchor="middle" class="font" font-size="8.4" font-weight="800" fill="#F8FAFC">AI</text>
+      <text x="1115" y="804" class="font" font-size="10.2" fill="#E2E8F0">Separate agent</text>
+      <text x="1085" y="822" class="font" font-size="10.2" fill="#CBD5E1">reviews diff &amp; SAST</text>
+
+      <rect x="1078" y="840" width="212" height="46" rx="6" fill="#1C2438" stroke="#F8FAFC" stroke-width="0.6" opacity="0.95"/>
+      <rect x="1085" y="847" width="46" height="13" rx="3" fill="#E2E8F0"/>
+      <text x="1108" y="856.5" text-anchor="middle" class="font" font-size="8.2" font-weight="800" fill="#090E1A">PEOPLE</text>
+      <text x="1137" y="857" class="font" font-size="10.1" font-weight="700" fill="#F8FAFC">Named person</text>
+      <text x="1085" y="875" class="font" font-size="10.2" fill="#CBD5E1">approves†</text>
+    </g>
+    <line x1="1301" y1="819" x2="1321" y2="819" stroke="#38BDF8" stroke-width="2.1" marker-end="url(#arrowCyan)"/>
+    <g>
+      <rect x="1323" y="742" width="234" height="154" rx="10" fill="#0F192E" stroke="#FBBF24" stroke-width="1.35"/>
+      <rect x="1323" y="742" width="234" height="36" rx="10" fill="#5C3409"/>
+      <rect x="1323" y="766" width="234" height="12" fill="#5C3409"/>
+      <circle cx="1343" cy="760" r="10" fill="#FBBF24"/>
+      <text x="1343" y="764" text-anchor="middle" class="font" font-size="10.5" font-weight="800" fill="#090E1A">6</text>
+      <text x="1360" y="764" class="font" font-size="12.5" font-weight="800" fill="#F8FAFC">Prod Signal</text>
+      <text x="1547" y="763" text-anchor="end" class="mono" font-size="8.9" fill="#CBD5E1">OTel / SLOs</text>
+
+      <rect x="1334" y="787" width="212" height="45" rx="6" fill="#0C2238" stroke="#38BDF8" stroke-width="0.7" opacity="0.95"/>
+      <rect x="1341" y="794" width="24" height="13" rx="3" fill="#0284C7"/>
+      <text x="1353" y="803.5" text-anchor="middle" class="font" font-size="8.4" font-weight="800" fill="#F8FAFC">AI</text>
+      <text x="1371" y="804" class="font" font-size="10.2" fill="#E2E8F0">Detects anomaly &amp;</text>
+      <text x="1341" y="822" class="font" font-size="10.2" fill="#CBD5E1">suggests root cause</text>
+
+      <rect x="1334" y="840" width="212" height="46" rx="6" fill="#1C2438" stroke="#F8FAFC" stroke-width="0.6" opacity="0.95"/>
+      <rect x="1341" y="847" width="46" height="13" rx="3" fill="#E2E8F0"/>
+      <text x="1364" y="856.5" text-anchor="middle" class="font" font-size="8.2" font-weight="800" fill="#090E1A">PEOPLE</text>
+      <text x="1393" y="857" class="font" font-size="10.1" font-weight="700" fill="#F8FAFC">Engineer decides</text>
+      <text x="1341" y="875" class="font" font-size="10.2" fill="#CBD5E1">the fix</text>
+    </g>
+
+  <!-- Closed Feedback Loop Arrow (6 -> 1) -->
+  <path d="M 1440 896 L 1440 924 L 160 924 L 160 899" fill="none" stroke="#FBBF24" stroke-width="2.2" marker-end="url(#arrowAmber)"/>
+  <rect x="556" y="912" width="488" height="24" rx="12" fill="#2A1E0B" stroke="#FBBF24" stroke-width="1.1"/>
+  <text x="800" y="928" text-anchor="middle" class="font badgeText" fill="#FDE68A">↻  WHAT HAPPENS IN PRODUCTION BECOMES THE NEXT INTENT  (CLOSED LOOP)</text>
+
+  <!-- ========================================================= -->
+  <!-- BOTTOM GOVERNANCE LAWS (y=964..1064)                      -->
+  <!-- ========================================================= -->
+  <g filter="url(#softShadow)">
+    <rect x="28" y="964" width="760" height="100" rx="12" fill="#111C33" stroke="#34D399" stroke-width="1.3"/>
+    <rect x="28" y="964" width="8" height="100" rx="4" fill="#34D399"/>
+    <text x="52" y="991" class="font cardTitle" fill="#6EE7B7">Law 1 — Phases Merge (6 → 3). Accountability Doesn't.</text>
+    <text x="52" y="1014" class="font body">• Working operational maturity model (not an ISO standard) — keep <tspan font-weight="700" fill="#F8FAFC">builder ≠ reviewer</tspan> agent separation.</text>
+    <text x="52" y="1034" class="font body">• Every artifact links immutably in Git + SLSA/in-toto attestations; high-risk changes require a <tspan font-weight="700" fill="#F8FAFC">named human approver†</tspan>.</text>
+    <text x="52" y="1052" class="font bodySm" fill="#94A3B8">†Aligns with EU AI Act Art. 14 human oversight, NIST AI RMF, and DORA stability-first guardrails.</text>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <rect x="812" y="964" width="760" height="100" rx="12" fill="#111C33" stroke="#FBBF24" stroke-width="1.3"/>
+    <rect x="812" y="964" width="8" height="100" rx="4" fill="#FBBF24"/>
+    <text x="836" y="991" class="font cardTitle" fill="#FDE68A">Law 2 — Level 5 Is Not the Goal for Every System. Risk Decides.</text>
+    <text x="836" y="1014" class="font body">• <tspan font-weight="700" fill="#6EE7B7">Low-Risk (Internal Dashboards, Docs):</tspan> Target <tspan class="mono" fill="#6EE7B7">Level 5</tspan> with automated canary + SLO rollback.</text>
+    <text x="836" y="1034" class="font body">• <tspan font-weight="700" fill="#BAE6FD">Medium-Risk (Core SaaS APIs):</tspan> Hybrid <tspan class="mono" fill="#BAE6FD">Level 4 / 5</tspan> path-split (auto low-risk, gated core paths).</text>
+    <text x="836" y="1052" class="font body">• <tspan font-weight="700" fill="#FDE68A">Regulated (Credit Engines, Payments, IAM):</tspan> Stay at <tspan class="mono" fill="#FDE68A">Level 4</tspan> permanently with human release sign-off.</text>
+  </g>
+
+  <!-- Footer bar (y=1074..1096, bottom_pad=24) -->
+  <rect x="28" y="1074" width="1544" height="22" rx="6" fill="#0B1324" stroke="#1E293B" stroke-width="0.9"/>
+  <text x="44" y="1089" class="font tiny" fill="#94A3B8">nubenetes.com/project-management-methodology/ · From Agile SDLC to ADLC (5-Level Progression &amp; Closed-Loop Artifact Chain)</text>
+  <text x="1556" y="1089" text-anchor="end" class="font tiny" fill="#64748B">Anthropic AI-Native SDLC · AWS AI-DLC · DORA Research · NIST AI RMF · EU AI Act · SLSA</text>
+</svg>
