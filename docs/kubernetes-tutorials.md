@@ -94,6 +94,7 @@
     - [udemy.com: Containers 101 (free)](https://www.udemy.com/course/containers-101) Building and deploying containerize applications with Kubernetes, Docker and Helm
 - [devopswithkubernetes.com](https://courses.mooc.fi/org/uh-cs/courses/devops-with-kubernetes) Introductory course to Kubernetes with K3s and GKE
 - [itplaybook.org: Kubernetes Deep Dive](https://itplaybook.org/courses/kubernetes-deep-dive/index.html) Text course with audio narration in 14 chapters, from cluster architecture and workloads to security, operators, observability and managed Kubernetes. Chapter 1 is free; the rest needs a membership.
+- [oncallready.dev: CKA Exam Drilling](https://oncallready.dev/learn/cka-exam-drilling/) Eight lessons and 42 kubectl labs for the Certified Kubernetes Administrator (CKA) exam on a simulated cluster, with three mock exams. Labs are graded on the final state of the cluster. The lessons and the first lab are free; the other labs and the mock exams are paid.
 
 ## K8s Diagrams
 
