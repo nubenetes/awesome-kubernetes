@@ -808,7 +808,7 @@ class TestPRGuardianGates(unittest.TestCase):
         self.assertIn("GEMINI_FREE_PR_KEY", wf_text)
         self.assertIn('PR_GUARDIAN_ALLOW_PAID_FALLBACK: "false"', wf_text)
         self.assertIn("checks: read", wf_text)
-        self.assertIn("cron: '23 */6 * * *'", wf_text)
+        self.assertIn("cron: '23 */2 * * *'", wf_text)
         self.assertIn("LINTER_CONCLUSION: ${{ github.event.workflow_run.conclusion || '' }}", wf_text)
         self.assertNotIn("markdownlint-cli2", wf_text)
 
@@ -1713,6 +1713,235 @@ class TestPRGuardianGates(unittest.TestCase):
             CooldownRepo(old_declined), "repeatbot", current_pr_number=921, now=now
         )
         self.assertTrue(ok_old, f"Only 1 decline within 60d should pass cooldown: {reasons_old}")
+
+    def test_stage1_stale_queued_check_run_recovery(self):
+        import base64
+        from datetime import datetime, timedelta, timezone
+        from types import SimpleNamespace
+        from unittest.mock import AsyncMock
+        from src.pr_guardian import (
+            HOLD_LABEL,
+            _inspect_stage1_linter_check_run,
+            evaluate_single_pr,
+        )
+
+        now = datetime(2026, 12, 30, 19, 30, 0, tzinfo=timezone.utc)
+        fresh_dt = now - timedelta(minutes=5)
+        stale_dt = now - timedelta(minutes=30)
+        stale_naive = stale_dt.replace(tzinfo=None)
+        stale_iso = stale_dt.strftime("%Y-%m-%dT%H:%M:%SZ")
+        old_running_dt = now - timedelta(minutes=60)
+
+        def make_repo(check_runs):
+            security_doc = (
+                "# Kubernetes Security\n\n"
+                "## Admission Control\n\n"
+                "- [Kyverno](https://kyverno.io) - Policy engine for Kubernetes.\n"
+                "- [Stale Queue Tool](https://stale-queue.example/gate) - Kubernetes manifest validator for admission gates.\n"
+            )
+            return SimpleNamespace(
+                get_labels=lambda: [SimpleNamespace(name=HOLD_LABEL)],
+                get_contents=lambda path, ref=None: SimpleNamespace(
+                    content=base64.b64encode(security_doc.encode("utf-8")).decode("utf-8")
+                ),
+                get_pulls=lambda **kwargs: [],
+                get_commit=lambda sha: SimpleNamespace(get_check_runs=lambda check_name=None: list(check_runs)),
+            )
+
+        # 1. Direct helper checks
+        state, detail = _inspect_stage1_linter_check_run(
+            make_repo([SimpleNamespace(id=1, status="queued", conclusion=None, started_at=fresh_dt)]),
+            "a" * 40,
+            now=now,
+        )
+        self.assertEqual((state, detail), ("in_progress", "queued"))
+
+        for ts in (stale_dt, stale_naive, stale_iso):
+            state, detail = _inspect_stage1_linter_check_run(
+                make_repo([SimpleNamespace(id=2, status="queued", conclusion=None, started_at=ts)]),
+                "a" * 40,
+                now=now,
+            )
+            self.assertEqual(state, "unrun")
+            self.assertEqual(detail, "queued_stale_30m")
+
+        # Actively running in_progress job is never bypassed even after 60 min
+        state, detail = _inspect_stage1_linter_check_run(
+            make_repo([SimpleNamespace(id=3, status="in_progress", conclusion=None, started_at=old_running_dt)]),
+            "a" * 40,
+            now=now,
+        )
+        self.assertEqual((state, detail), ("in_progress", "in_progress"))
+
+        # 2. End-to-end evaluate_single_pr checks
+        patch_txt = (
+            "@@ -5,1 +5,2 @@\n"
+            " - [Kyverno](https://kyverno.io) - Policy engine for Kubernetes.\n"
+            "+- [Stale Queue Tool](https://stale-queue.example/gate) - Kubernetes manifest validator for admission gates.\n"
+        )
+
+        class FakePR:
+            def __init__(self, author="newcontrib", repo_name="newcontrib/awesome-kubernetes"):
+                self.number = 906
+                self.title = "Add stale-queue-tool"
+                self.body = ""
+                self.state = "open"
+                self.draft = False
+                self.base = SimpleNamespace(ref="master")
+                self.head = SimpleNamespace(
+                    sha="d" * 40,
+                    ref="add-stale",
+                    label=f"{author}:add-stale",
+                    repo=SimpleNamespace(full_name=repo_name),
+                )
+                self.user = SimpleNamespace(login=author, type="User")
+                self.mergeable = True
+                self._labels = []
+                self._comments = []
+
+            def get_labels(self):
+                return [SimpleNamespace(name=lbl) for lbl in self._labels]
+
+            def add_to_labels(self, lbl):
+                if lbl not in self._labels:
+                    self._labels.append(lbl)
+
+            def remove_from_labels(self, lbl):
+                if lbl in self._labels:
+                    self._labels.remove(lbl)
+
+            def get_issue_comments(self):
+                return list(self._comments)
+
+            def create_issue_comment(self, body):
+                self._comments.append(SimpleNamespace(body=body, edit=lambda b: None))
+
+            def get_reviews(self):
+                return []
+
+            def get_files(self):
+                return [
+                    SimpleNamespace(
+                        filename="docs/kubernetes-security.md",
+                        status="modified",
+                        additions=1,
+                        deletions=0,
+                        patch=patch_txt,
+                    )
+                ]
+
+            def create_review(self, **kwargs):
+                return SimpleNamespace(id=1)
+
+            def merge(self, **kwargs):
+                return SimpleNamespace(merged=True, sha="cafef00d1234", message="Merged")
+
+        async def run_cases():
+            # Fresh queued check run waits as PENDING_LINTER
+            pr_fresh = FakePR()
+            real_fresh_dt = datetime.now(timezone.utc) - timedelta(minutes=5)
+            repo_fresh = make_repo([SimpleNamespace(id=1, status="queued", conclusion=None, started_at=real_fresh_dt)])
+            with patch.dict("os.environ", {"PR_NUMBER": "all_open"}):
+                res_fresh = await evaluate_single_pr(repo_fresh, pr_fresh, linter_conclusion="", dry_run=False)
+            self.assertEqual(res_fresh["decision"], "PENDING_LINTER")
+            self.assertEqual(pr_fresh._labels, [])
+            self.assertEqual(pr_fresh._comments, [])
+
+            # Stale queued check run lets external PR proceed through Gates 1-4 and merge
+            pr_ext = FakePR(author="newcontrib", repo_name="newcontrib/awesome-kubernetes")
+            real_stale_dt = datetime.now(timezone.utc) - timedelta(minutes=30)
+            repo_stale = make_repo([SimpleNamespace(id=2, status="queued", conclusion=None, started_at=real_stale_dt)])
+            with (
+                patch(
+                    "src.pr_guardian.verify_url_and_extract_ground_truth",
+                    new=AsyncMock(return_value=(True, "Verified HTTP 200 OK", {"http_status": 200})),
+                ),
+                patch(
+                    "src.pr_guardian.verify_semantic_placement",
+                    new=AsyncMock(
+                        return_value=(
+                            True,
+                            [],
+                            [{"passed": True, "confidence": 0.95}],
+                            "Gemini Free Tier (€0.00)",
+                        )
+                    ),
+                ),
+                patch.dict("os.environ", {"PR_NUMBER": "all_open"}),
+            ):
+                res_ext = await evaluate_single_pr(repo_stale, pr_ext, linter_conclusion="", dry_run=False)
+            self.assertEqual(res_ext["decision"], "MERGED")
+            self.assertTrue(res_ext["merged"])
+
+            # Stale queued check run still holds maintainer PR on scheduled sweep
+            pr_maint = FakePR(author="inafev", repo_name="nubenetes/awesome-kubernetes")
+            with patch.dict("os.environ", {"PR_NUMBER": "all_open"}):
+                res_maint = await evaluate_single_pr(repo_stale, pr_maint, linter_conclusion="", dry_run=False)
+            self.assertEqual(res_maint["decision"], "PENDING_LINTER")
+            self.assertEqual(pr_maint._labels, [])
+
+        asyncio.run(run_cases())
+
+    def test_workflow_run_piggybacks_open_unheld_external_prs_without_inheriting_linter_conclusion(self):
+        import tempfile
+        from types import SimpleNamespace
+        from unittest.mock import AsyncMock
+        from src.pr_guardian import HOLD_LABEL, _resolve_target_prs, async_main
+
+        def make_pr(number, sha, author, repo_name, ref="patch-1", draft=False, labels=()):
+            return SimpleNamespace(
+                number=number,
+                draft=draft,
+                labels=[SimpleNamespace(name=lbl) for lbl in labels],
+                user=SimpleNamespace(login=author, type="User"),
+                head=SimpleNamespace(
+                    sha=sha,
+                    ref=ref,
+                    repo=SimpleNamespace(full_name=repo_name),
+                ),
+            )
+
+        trigger_sha = "1" * 40
+        pr_trigger = make_pr(910, trigger_sha, "inafev", "nubenetes/awesome-kubernetes", ref="fix/ci")
+        pr_ext_ok = make_pr(904, "2" * 40, "ext1", "ext1/awesome-kubernetes")
+        pr_ext_draft = make_pr(905, "3" * 40, "ext2", "ext2/awesome-kubernetes", draft=True)
+        pr_ext_held = make_pr(906, "4" * 40, "ext3", "ext3/awesome-kubernetes", labels=(HOLD_LABEL,))
+        pr_other_maint = make_pr(907, "5" * 40, "inafev", "nubenetes/awesome-kubernetes", ref="feat/other")
+
+        fake_repo = SimpleNamespace(
+            get_pulls=lambda **kwargs: [pr_ext_ok, pr_ext_draft, pr_ext_held, pr_other_maint, pr_trigger]
+        )
+
+        with patch.dict("os.environ", {"PR_NUMBER": "", "WORKFLOW_HEAD_SHA": trigger_sha}):
+            resolved = _resolve_target_prs(fake_repo)
+        self.assertEqual([p.number for p in resolved], [910, 904])
+
+        # Verify async_main passes linter_conclusion ONLY to the triggering PR SHA
+        seen_calls = []
+
+        async def fake_eval(repo, pr, linter_conclusion="", dry_run=False):
+            seen_calls.append((pr.number, linter_conclusion))
+            return {"pr_number": pr.number, "decision": "SKIPPED", "merged": False}
+
+        fake_gh = SimpleNamespace(get_repo=lambda name: fake_repo)
+        with tempfile.NamedTemporaryFile(suffix=".json") as tmp:
+            with (
+                patch("src.pr_guardian.GH_TOKEN", "dummy-token"),
+                patch("src.pr_guardian.Github", return_value=fake_gh),
+                patch("src.pr_guardian.evaluate_single_pr", new=AsyncMock(side_effect=fake_eval)),
+                patch.dict(
+                    "os.environ",
+                    {
+                        "PR_NUMBER": "",
+                        "WORKFLOW_HEAD_SHA": trigger_sha,
+                        "LINTER_CONCLUSION": "success",
+                        "GATEKEEPER_OUTPUT_FILE": tmp.name,
+                    },
+                ),
+            ):
+                asyncio.run(async_main())
+
+        self.assertEqual(seen_calls, [(910, "success"), (904, "")])
 
 
 if __name__ == "__main__":

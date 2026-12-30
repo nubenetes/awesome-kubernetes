@@ -106,6 +106,7 @@ MIN_GH_REPO_AGE_DAYS_FOR_AUTO_MERGE = 30
 MIN_DESCRIPTION_CHARS = 15
 MIN_AI_CONFIDENCE = 0.85
 MAX_GH_INACTIVE_DAYS = 365 * 4 + 5  # 4 years (+ leap day grace)
+STAGE1_QUEUED_STALE_MINUTES = 25
 
 PATH_SCOPED_BLOG_RESERVED_SEGMENTS = {
     "medium.com": {"p", "m", "tag", "tags", "topic", "topics", "search", "about", "creators", "membership"},
@@ -818,7 +819,9 @@ def _check_markdown_inline_lint(added_line: str, filepath: str) -> List[str]:
     return issues
 
 
-def _inspect_stage1_linter_check_run(repo: Any, head_sha: str) -> Tuple[str, str]:
+def _inspect_stage1_linter_check_run(
+    repo: Any, head_sha: str, now: Optional[datetime] = None
+) -> Tuple[str, str]:
     """
     Query GitHub Check Runs API for Stage 1 (`lint`) on `head_sha`.
     Returns (state, detail) where state is one of:
@@ -838,6 +841,25 @@ def _inspect_stage1_linter_check_run(repo: Any, head_sha: str) -> Tuple[str, str
     status = (getattr(latest, "status", "") or "").strip().lower()
     concl = (getattr(latest, "conclusion", "") or "").strip().lower()
     if status != "completed":
+        if status in ("queued", "waiting", "pending", ""):
+            queued_ts = getattr(latest, "started_at", None) or getattr(latest, "created_at", None)
+            queued_dt: Optional[datetime] = None
+            if isinstance(queued_ts, str) and queued_ts.strip():
+                try:
+                    queued_dt = datetime.fromisoformat(queued_ts.strip().replace("Z", "+00:00"))
+                except ValueError:
+                    queued_dt = None
+            elif isinstance(queued_ts, datetime):
+                queued_dt = queued_ts
+            if queued_dt is not None and queued_dt.tzinfo is None:
+                queued_dt = queued_dt.replace(tzinfo=timezone.utc)
+            ref_now = now or datetime.now(timezone.utc)
+            if ref_now.tzinfo is None:
+                ref_now = ref_now.replace(tzinfo=timezone.utc)
+            if queued_dt is not None:
+                age_seconds = (ref_now - queued_dt).total_seconds()
+                if age_seconds >= STAGE1_QUEUED_STALE_MINUTES * 60:
+                    return "unrun", f"queued_stale_{int(age_seconds // 60)}m"
         return "in_progress", status or "queued"
     if concl == "success":
         return "success", "success"
@@ -2545,12 +2567,31 @@ def _resolve_target_prs(repo: Any) -> List[Any]:
         return [repo.get_pull(int(pr_input))]
 
     if head_sha:
+        open_prs = list(repo.get_pulls(state="open", base="master", sort="created", direction="asc"))
         matched = [
-            pr for pr in repo.get_pulls(state="open", base="master")
-            if (pr.head.sha or "").strip() == head_sha
+            pr for pr in open_prs
+            if (getattr(getattr(pr, "head", None), "sha", "") or "").strip() == head_sha
         ]
-        log_event(f"[*] Matched {len(matched)} open PR(s) for head SHA {head_sha[:12]}.")
-        return matched
+        matched_ids = {getattr(pr, "number", None) for pr in matched}
+        piggybacked: List[Any] = []
+        for pr in open_prs:
+            if getattr(pr, "number", None) in matched_ids or getattr(pr, "draft", False):
+                continue
+            labels = {getattr(lbl, "name", "") for lbl in (getattr(pr, "labels", None) or [])}
+            if HOLD_LABEL in labels:
+                continue
+            author_login = getattr(getattr(pr, "user", None), "login", "") or ""
+            head_obj = getattr(pr, "head", None)
+            head_repo = getattr(head_obj, "repo", None) if head_obj else None
+            head_repo_name = getattr(head_repo, "full_name", "") if head_repo else ""
+            head_ref = getattr(head_obj, "ref", "") or ""
+            if classify_pr_actor(author_login, head_repo_name, head_ref) == "external":
+                piggybacked.append(pr)
+        log_event(
+            f"[*] Matched {len(matched)} open PR(s) for head SHA {head_sha[:12]} "
+            f"(piggybacking {len(piggybacked)} open unheld external PR(s))."
+        )
+        return matched + piggybacked
 
     log_event("[!] Neither PR_NUMBER nor WORKFLOW_HEAD_SHA matched an open PR.")
     return []
@@ -2563,6 +2604,7 @@ async def async_main() -> None:
 
     dry_run = (os.getenv("DRY_RUN") or "false").strip().lower() == "true"
     linter_conclusion = (os.getenv("LINTER_CONCLUSION") or "").strip().lower()
+    workflow_head_sha = (os.getenv("WORKFLOW_HEAD_SHA") or "").strip()
     output_file = (os.getenv("GATEKEEPER_OUTPUT_FILE") or "gatekeeper_result.json").strip()
 
     gh = Github(GH_TOKEN)
@@ -2572,7 +2614,15 @@ async def async_main() -> None:
     results: List[Dict[str, Any]] = []
     for pr in target_prs:
         try:
-            res = await evaluate_single_pr(repo, pr, linter_conclusion=linter_conclusion, dry_run=dry_run)
+            pr_sha = (getattr(getattr(pr, "head", None), "sha", "") or "").strip()
+            pr_linter_conclusion = (
+                linter_conclusion
+                if (not workflow_head_sha or pr_sha == workflow_head_sha)
+                else ""
+            )
+            res = await evaluate_single_pr(
+                repo, pr, linter_conclusion=pr_linter_conclusion, dry_run=dry_run
+            )
             results.append(res)
             if res.get("merged") and len(target_prs) > 1:
                 # Brief pause so GitHub recomputes mergeability of remaining open PRs against updated master
