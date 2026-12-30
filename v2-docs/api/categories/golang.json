@@ -189,6 +189,19 @@
       "summary": "Curator Insight defines Kratos as a heavy-duty microservice framework for Go, designed for highly scalable web-scale systems. Live Grounding highlights its extensive use of gRPC/Protobuf-first code generation, integrated observability, and pluggable service discovery protocols."
     },
     {
+      "title": "github.com/iawia002/lux 🌟",
+      "url": "https://github.com/iawia002/lux",
+      "year": "N/A",
+      "stars": 0,
+      "gh_stars": 31817,
+      "gh_license": "MIT",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]"
+      ],
+      "summary": "Curator Insight describes Lux (formerly Annie) as a fast, concurrent video downloader written in Go supporting multiple global media platforms. Live Grounding shows its vast popularity due to its high speed, multiple output formats, and clean concurrent implementation."
+    },
+    {
       "title": "quii/learn-go-with-tests",
       "url": "https://github.com/quii/learn-go-with-tests",
       "year": "N/A",
@@ -201,19 +214,6 @@
         "[GUIDE]"
       ],
       "summary": "An elite educational resource teaching Go fundamentals strictly through Test-Driven Development (TDD). Combines theoretical language semantics with highly disciplined, production-grade engineering habits."
-    },
-    {
-      "title": "github.com/iawia002/lux 🌟",
-      "url": "https://github.com/iawia002/lux",
-      "year": "N/A",
-      "stars": 0,
-      "gh_stars": 31817,
-      "gh_license": "MIT",
-      "cncf_status": null,
-      "tags": [
-        "[DE FACTO STANDARD]"
-      ],
-      "summary": "Curator Insight describes Lux (formerly Annie) as a fast, concurrent video downloader written in Go supporting multiple global media platforms. Live Grounding shows its vast popularity due to its high speed, multiple output formats, and clean concurrent implementation."
     },
     {
       "title": "gnet",

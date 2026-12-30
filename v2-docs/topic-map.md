@@ -51,7 +51,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <div class="topic-heatmap__row" data-dim="AI">
 <div class="topic-heatmap__dim">AI</div>
 <div class="topic-heatmap__cells">
-<a class="topic-heatcell th-6" href="/ai-agents-mcp/" data-dim="AI" title="AI Agents & MCP — 558 resources"><span class="topic-heatcell__name">AI Agents & MCP</span><span class="topic-heatcell__n">558</span></a>
+<a class="topic-heatcell th-6" href="/ai-agents-mcp/" data-dim="AI" title="AI Agents & MCP — 559 resources"><span class="topic-heatcell__name">AI Agents & MCP</span><span class="topic-heatcell__n">559</span></a>
 <a class="topic-heatcell th-5" href="/mlops/" data-dim="AI" title="MLOps — 153 resources"><span class="topic-heatcell__name">MLOps</span><span class="topic-heatcell__n">153</span></a>
 <a class="topic-heatcell th-5" href="/ai/" data-dim="AI" title="AI — 127 resources"><span class="topic-heatcell__name">AI</span><span class="topic-heatcell__n">127</span></a>
 <a class="topic-heatcell th-4" href="/ai-rag-okf/" data-dim="AI" title="AI RAG & OKF — 63 resources"><span class="topic-heatcell__name">AI RAG & OKF</span><span class="topic-heatcell__n">63</span></a>
@@ -306,7 +306,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 ## AI
 
 - **[Open-Source Agentic AI Stack](./agentic-ai-stack.md)** <span class="topic-count">24</span>
-- **[AI Agents & MCP](./ai-agents-mcp.md)** <span class="topic-count">558</span>
+- **[AI Agents & MCP](./ai-agents-mcp.md)** <span class="topic-count">559</span>
 - **[AI Engineering: App Frameworks](./ai-eng-app-frameworks.md)** <span class="topic-count">8</span>
 - **[AI Engineering: Core AI & Models](./ai-eng-core-stack.md)** <span class="topic-count">15</span>
 - **[AI Engineering: Cloud & Kubernetes](./ai-eng-infra-cloud.md)** <span class="topic-count">54</span>

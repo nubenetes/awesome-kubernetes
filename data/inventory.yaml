@@ -804048,10 +804048,46 @@ https://syself.com:
     clusters on Hetzner Cloud and bare-metal servers inside the customer''s own Hetzner
     account, with tested upgrades, automated node recovery, and daily CVE assessment
     and tracking.'
+  year: '2026'
+  stars: 3
   ai_summary: German-engineered managed Kubernetes platform for running production
     clusters on Hetzner Cloud and bare-metal servers inside the customer's own Hetzner
     account, with tested upgrades, automated node recovery, and daily CVE assessment
     and tracking.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-29T21:32:57.252581+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
+  hierarchy:
+  - European Sovereign Cloud & Private DCs
+  - Germany Sovereign Cloud & Private DCs
+  - German Sovereign Cloud and Managed Kubernetes Providers
+  tags:
+  - '[EMERGING]'
+  - '[SOVEREIGN-EU]'
+  v1_locations:
+  - docs/eu-cloud-germany.md
+  v2_locations:
+  - eu-cloud-germany.md
+  youtube_mosaic: {}
+https://agentparts.dev/data/mcp-without-api-keys:
+  title: Testing five remote MCP servers without API keys
+  description: '- Compares HTTP status with application-level checks on five public
+    MCP reads. An AWS service catalog example shows how a client must handle both
+    a single availability value and a map keyed by region.'
+  ai_summary: Compares HTTP status with application-level checks on five public MCP
+    reads. An AWS service catalog example shows how a client must handle both a single
+    availability value and a map keyed by region.
   year: '2026'
   stars: 3
   status: online
@@ -804059,15 +804095,15 @@ https://syself.com:
   resource_type: Reference
   complexity: Intermediate
   hierarchy:
-  - European Sovereign Cloud & Private DCs
-  - Germany Sovereign Cloud & Private DCs
-  - German Sovereign Cloud and Managed Kubernetes Providers
+  - AI
+  - AI Agents & MCP
+  - Model Context Protocol MCP
   v1_locations:
-  - docs/eu-cloud-germany.md
+  - docs/ai-agents-mcp.md
   v2_locations:
-  - eu-cloud-germany.md
+  - ai-agents-mcp.md
   addition_method: manual
-  discovered_at: '2026-12-29T21:32:57.252581+01:00'
+  discovered_at: '2026-12-30T09:21:03.433744+01:00'
   tags:
   - '[EMERGING]'
-  - '[SOVEREIGN-EU]'
+  - '[MCP]'
