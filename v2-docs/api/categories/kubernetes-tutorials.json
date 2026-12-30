@@ -4,16 +4,16 @@
   "title": "Kubernetes Tutorials",
   "dimension": "The Container Stack",
   "url": "https://nubenetes.com/kubernetes-tutorials/",
-  "resource_count": 49,
-  "fresh_2025_2026_count": 21,
+  "resource_count": 50,
+  "fresh_2025_2026_count": 22,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[GUIDE]",
     "[DE FACTO STANDARD]",
     "[ENTERPRISE-STABLE]",
+    "[EMERGING]",
     "[DRP-RESILIENCE]",
     "[EBPF]",
-    "[EMERGING]",
     "[HYPERVISOR]"
   ],
   "resources": [
@@ -260,6 +260,19 @@
         "[EMERGING]"
       ],
       "summary": "Text course with audio narration in 14 chapters, from cluster architecture and workloads to security, operators, observability and managed Kubernetes. Chapter 1 is free; the rest needs a membership."
+    },
+    {
+      "title": "oncallready.dev: CKA Exam Drilling",
+      "url": "https://oncallready.dev/learn/cka-exam-drilling",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Eight lessons and 42 kubectl labs for the Certified Kubernetes Administrator (CKA) exam on a simulated cluster, with three mock exams. Labs are graded on the final state of the cluster. The lessons and the first lab are free; the other labs and the mock exams are paid."
     },
     {
       "title": "dev.to: Let's Learn Kubernetes Series' Articles",

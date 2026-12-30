@@ -804085,9 +804085,47 @@ https://agentparts.dev/data/mcp-without-api-keys:
   description: '- Compares HTTP status with application-level checks on five public
     MCP reads. An AWS service catalog example shows how a client must handle both
     a single availability value and a map keyed by region.'
+  year: '2026'
+  stars: 3
   ai_summary: Compares HTTP status with application-level checks on five public MCP
     reads. An AWS service catalog example shows how a client must handle both a single
     availability value and a map keyed by region.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-30T09:21:03.433744+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
+  hierarchy:
+  - AI
+  - AI Agents & MCP
+  - Model Context Protocol MCP
+  tags:
+  - '[EMERGING]'
+  - '[MCP]'
+  v1_locations:
+  - docs/ai-agents-mcp.md
+  v2_locations:
+  - ai-agents-mcp.md
+  youtube_mosaic: {}
+https://oncallready.dev/learn/cka-exam-drilling:
+  title: 'oncallready.dev: CKA Exam Drilling'
+  description: Eight lessons and 42 kubectl labs for the Certified Kubernetes Administrator
+    (CKA) exam on a simulated cluster, with three mock exams. Labs are graded on the
+    final state of the cluster. The lessons and the first lab are free; the other
+    labs and the mock exams are paid.
+  ai_summary: Eight lessons and 42 kubectl labs for the Certified Kubernetes Administrator
+    (CKA) exam on a simulated cluster, with three mock exams. Labs are graded on the
+    final state of the cluster. The lessons and the first lab are free; the other
+    labs and the mock exams are paid.
   year: '2026'
   stars: 3
   status: online
@@ -804095,15 +804133,14 @@ https://agentparts.dev/data/mcp-without-api-keys:
   resource_type: Reference
   complexity: Intermediate
   hierarchy:
-  - AI
-  - AI Agents & MCP
-  - Model Context Protocol MCP
+  - The Container Stack
+  - Kubernetes Tutorials
+  - Online Training
   v1_locations:
-  - docs/ai-agents-mcp.md
+  - docs/kubernetes-tutorials.md
   v2_locations:
-  - ai-agents-mcp.md
+  - kubernetes-tutorials.md
   addition_method: manual
-  discovered_at: '2026-12-30T09:21:03.433744+01:00'
+  discovered_at: '2026-12-31T00:02:13.590740+01:00'
   tags:
   - '[EMERGING]'
-  - '[MCP]'

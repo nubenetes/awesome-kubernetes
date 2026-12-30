@@ -212,7 +212,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <a class="topic-heatcell th-4" href="/rancher/" data-dim="The Container Stack" title="Rancher — 67 resources"><span class="topic-heatcell__name">Rancher</span><span class="topic-heatcell__n">67</span></a>
 <a class="topic-heatcell th-4" href="/kubernetes-autoscaling/" data-dim="The Container Stack" title="Kubernetes Autoscaling — 67 resources"><span class="topic-heatcell__name">Kubernetes Autoscaling</span><span class="topic-heatcell__n">67</span></a>
 <a class="topic-heatcell th-4" href="/serverless/" data-dim="The Container Stack" title="Serverless — 64 resources"><span class="topic-heatcell__name">Serverless</span><span class="topic-heatcell__n">64</span></a>
-<a class="topic-heatcell th-4" href="/kubernetes-tutorials/" data-dim="The Container Stack" title="Kubernetes Tutorials — 49 resources"><span class="topic-heatcell__name">Kubernetes Tutorials</span><span class="topic-heatcell__n">49</span></a>
+<a class="topic-heatcell th-4" href="/kubernetes-tutorials/" data-dim="The Container Stack" title="Kubernetes Tutorials — 50 resources"><span class="topic-heatcell__name">Kubernetes Tutorials</span><span class="topic-heatcell__n">50</span></a>
 <a class="topic-heatcell th-4" href="/vmware-exit-virtualization/" data-dim="The Container Stack" title="VMware Exit & Enterprise Virtualization — 42 resources"><span class="topic-heatcell__name">VMware Exit & Enterprise Virtualization</span><span class="topic-heatcell__n">42</span></a>
 <a class="topic-heatcell th-4" href="/kubernetes-backup-migrations/" data-dim="The Container Stack" title="Kubernetes Backup & Migrations — 41 resources"><span class="topic-heatcell__name">Kubernetes Backup & Migrations</span><span class="topic-heatcell__n">41</span></a>
 <a class="topic-heatcell th-4" href="/kubernetes-alternatives/" data-dim="The Container Stack" title="Kubernetes Alternatives — 39 resources"><span class="topic-heatcell__name">Kubernetes Alternatives</span><span class="topic-heatcell__n">39</span></a>
@@ -483,7 +483,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 - **[Kubernetes Storage](./kubernetes-storage.md)** <span class="topic-count">85</span>
 - **[Kubernetes Tools](./kubernetes-tools.md)** <span class="topic-count">650</span>
 - **[Kubernetes Troubleshooting](./kubernetes-troubleshooting.md)** <span class="topic-count">80</span>
-- **[Kubernetes Tutorials](./kubernetes-tutorials.md)** <span class="topic-count">49</span>
+- **[Kubernetes Tutorials](./kubernetes-tutorials.md)** <span class="topic-count">50</span>
 - **[NoOps](./noops.md)** <span class="topic-count">7</span>
 - **[Nutanix Cloud Platform, AHV & NKP](./nutanix.md)** <span class="topic-count">21</span>
 - **[OCP 3](./ocp3.md)** <span class="topic-count">30</span>
