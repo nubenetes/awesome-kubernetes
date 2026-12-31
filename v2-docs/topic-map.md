@@ -196,7 +196,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <div class="topic-heatmap__row" data-dim="The Container Stack">
 <div class="topic-heatmap__dim">The Container Stack</div>
 <div class="topic-heatmap__cells">
-<a class="topic-heatcell th-6" href="/kubernetes-tools/" data-dim="The Container Stack" title="Kubernetes Tools — 650 resources"><span class="topic-heatcell__name">Kubernetes Tools</span><span class="topic-heatcell__n">650</span></a>
+<a class="topic-heatcell th-6" href="/kubernetes-tools/" data-dim="The Container Stack" title="Kubernetes Tools — 651 resources"><span class="topic-heatcell__name">Kubernetes Tools</span><span class="topic-heatcell__n">651</span></a>
 <a class="topic-heatcell th-5" href="/ocp4/" data-dim="The Container Stack" title="OCP 4 — 194 resources"><span class="topic-heatcell__name">OCP 4</span><span class="topic-heatcell__n">194</span></a>
 <a class="topic-heatcell th-5" href="/docker/" data-dim="The Container Stack" title="Docker — 181 resources"><span class="topic-heatcell__name">Docker</span><span class="topic-heatcell__n">181</span></a>
 <a class="topic-heatcell th-5" href="/kubernetes-operators-controllers/" data-dim="The Container Stack" title="Kubernetes Operators & Controllers — 139 resources"><span class="topic-heatcell__name">Kubernetes Operators & Controllers</span><span class="topic-heatcell__n">139</span></a>
@@ -481,7 +481,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 - **[Kubernetes Operators & Controllers](./kubernetes-operators-controllers.md)** <span class="topic-count">139</span>
 - **[Kubernetes Releases](./kubernetes-releases.md)** <span class="topic-count">71</span>
 - **[Kubernetes Storage](./kubernetes-storage.md)** <span class="topic-count">85</span>
-- **[Kubernetes Tools](./kubernetes-tools.md)** <span class="topic-count">650</span>
+- **[Kubernetes Tools](./kubernetes-tools.md)** <span class="topic-count">651</span>
 - **[Kubernetes Troubleshooting](./kubernetes-troubleshooting.md)** <span class="topic-count">80</span>
 - **[Kubernetes Tutorials](./kubernetes-tutorials.md)** <span class="topic-count">50</span>
 - **[NoOps](./noops.md)** <span class="topic-count">7</span>

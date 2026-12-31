@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Kubernetes Plugins, Tools, Extensions and Projects"
 dimension: "The Container Stack"
-resource_count: 650
-fresh_2025_2026_count: 344
+resource_count: 651
+fresh_2025_2026_count: 345
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-tools.md"
@@ -15,7 +15,7 @@ search:
 # Kubernetes Plugins, Tools, Extensions and Projects
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=The%20Container%20Stack" title="Explore all The Container Stack categories">The Container Stack</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>650</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>344</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>24</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 650 Links ↓</a><a class="v2-intel-v1" href="/v1/kubernetes-tools/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=The%20Container%20Stack" title="Explore all The Container Stack categories">The Container Stack</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>651</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>345</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>24</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 651 Links ↓</a><a class="v2-intel-v1" href="/v1/kubernetes-tools/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 ## Essential Picks
@@ -1554,6 +1554,15 @@ search:
 ### Legacy Storage
 
   - **(2016)** [fstab/cifs](https://github.com/fstab/cifs) <span class='md-tag md-tag--info'>⭐ 215</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — A legacy FlexVolume plugin built to mount remote CIFS/SMB storage shares directly into pods. Although superseded by modern CSI standards, it serves as a valuable historical reference for older storage configuration engines.
+## CICD (7)
+
+### Github Actions
+
+  - **(2021)** [Gama: Terminal UI for GitHub Actions](https://github.com/termkit/gama) <span class='md-tag md-tag--info'>⭐ 482</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2025-11-08'>🟢 2025-11</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ GPL-3.0</span> 🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — Terminal UI built to monitor and coordinate GitHub Actions workloads from the CLI. Classified as legacy under MVQ parameters because the repository has been inactive since late 2021 and was superseded by official GitHub CLI `run` commands.
+### Supply Chain Security (1)
+
+  - **(2021)** [tektoncd/chains](https://github.com/tektoncd/chains) <span class='md-tag md-tag--info'>⭐ 280</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-28'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A custom controller from the Tekton project that handles supply chain security by signing tasks and pipeline run artifacts. Integrated with Sigstore, it generates cryptographic proof and provenance data to secure continuous delivery pipelines.
+  - **(2026)** [OOPS](https://github.com/wellCh4n/oops) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — Open-source (Apache-2.0) multi-cluster Kubernetes PaaS and application delivery platform designed for both humans and AI agents. Builds and deploys StatefulSet workloads from Git, ZIP archives, or prebuilt container images via Buildah pipelines and Traefik IngressRoute CRDs, with live SSE build/pod logs, browser terminals, Prometheus resource alerts, isolated K8s sandboxes, and a built-in stateless Streamable HTTP MCP server (`/mcp`), OpenAPI, and CLI skill sharing the same RBAC permissions.
 ## Network
 
 ### CNI and Overlay
@@ -1600,14 +1609,6 @@ search:
 ### Paas Frameworks
 
   - **(2020)** [theketchio/ketch 🌟](https://github.com/theketchio/ketch) <span class='md-tag md-tag--info'>⭐ 661</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2025-04-09'>🟢 2025-04</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An application-focused interface that delivers PaaS-like abstractions directly on top of raw Kubernetes API layers. Ketch handles networking, domain configurations, and ingress controls through unified application interfaces.
-## CICD (7)
-
-### Github Actions
-
-  - **(2021)** [Gama: Terminal UI for GitHub Actions](https://github.com/termkit/gama) <span class='md-tag md-tag--info'>⭐ 482</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2025-11-08'>🟢 2025-11</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ GPL-3.0</span> 🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — Terminal UI built to monitor and coordinate GitHub Actions workloads from the CLI. Classified as legacy under MVQ parameters because the repository has been inactive since late 2021 and was superseded by official GitHub CLI `run` commands.
-### Supply Chain Security (1)
-
-  - **(2021)** [tektoncd/chains](https://github.com/tektoncd/chains) <span class='md-tag md-tag--info'>⭐ 280</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-28'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A custom controller from the Tekton project that handles supply chain security by signing tasks and pipeline run artifacts. Integrated with Sigstore, it generates cryptographic proof and provenance data to secure continuous delivery pipelines.
 ## Containers and Orchestration
 
   - **(2021)** [**technology.doximity.com: Buildpacks vs Dockerfiles 🌟**](https://technology.doximity.com/articles/buildpacks-vs-dockerfiles) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — Contrasts declarative Cloud Native Buildpacks (CNB) with manual imperative Dockerfile structures. Analyzes the security, consistency, and build speed tradeoffs, arguing that CNBs represent a superior approach to packaging corporate applications at scale.

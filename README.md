@@ -236,9 +236,9 @@ Additionally, as of May 2026, Nubenetes has reached the **Platinum Operational T
 <!-- HEART_STATS_START -->
 | Metric | Value |
 | :--- | :--- |
-| **Total Technical Resources (Links)** | **22035+** |
+| **Total Technical Resources (Links)** | **22036+** |
 | **Specialized MD Pages** | **200** |
-| **Total Commits** | **8243+** |
+| **Total Commits** | **8246+** |
 | **Primary AI Engine** | **Google Gemini (Agentic)** |
 <!-- HEART_STATS_END -->
 
@@ -249,7 +249,7 @@ Top 10 categories by link volume in the exhaustive V1 archive.
 | Category (Markdown Page) | Total Links |
 | :--- | :---: |
 | [Kubernetes](docs/kubernetes.md) | 1322 |
-| [Kubernetes Tools](docs/kubernetes-tools.md) | 855 |
+| [Kubernetes Tools](docs/kubernetes-tools.md) | 856 |
 | [Terraform](docs/terraform.md) | 796 |
 | [Azure](docs/azure.md) | 679 |
 | [Demos](docs/demos.md) | 623 |
@@ -276,7 +276,7 @@ The growth of Nubenetes reflects the acceleration of the Cloud Native ecosystem.
 | 6 | 2023 | 30 | 123 | Maintenance & Refinement |
 | 7 | 2024 | 53 | 218 | Curation Strategy Pivot |
 | 8 | 2025 | 5 | 20 | Stability & Research Phase |
-| 9 | 2026 | 4684 | 19,344 | **Agentic AI Surge** (May 2026 Inception) |
+| 9 | 2026 | 4687 | 19,357 | **Agentic AI Surge** (May 2026 Inception) |
 <!-- ANNUAL_GROWTH_END -->
 
 <!-- ANNUAL_CHART_START -->
@@ -292,8 +292,8 @@ xychart-beta
     title "Nubenetes Annual Growth Metrics (2018–2026)"
     x-axis ["2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"]
     y-axis "Volume (Commits / Estimated New Refs)" 0 --> 20000
-    bar [1445, 586, 8449, 2193, 1660, 123, 218, 20, 19344]
-    bar [350, 142, 2046, 531, 402, 30, 53, 5, 4684]
+    bar [1445, 586, 8449, 2193, 1660, 123, 218, 20, 19357]
+    bar [350, 142, 2046, 531, 402, 30, 53, 5, 4687]
 ```
 <!-- ANNUAL_CHART_END -->
 
@@ -304,7 +304,7 @@ xychart-beta
 | 2026-04 | 25 | 103 | Active Curation |
 | 2026-05 | 2101 | 8,677 | **Agentic Inception (Gemini Era)** |
 | 2026-06 | 853 | 3,522 | Active Curation |
-| 2026-12 | 622 | 2,568 | Active Curation |
+| 2026-12 | 625 | 2,581 | Active Curation |
 | 2026-11 | 394 | 1,627 | Active Curation |
 | 2026-07 | 382 | 1,577 | Active Curation |
 | 2026-10 | 170 | 702 | Active Curation |
@@ -322,7 +322,7 @@ This distribution is calculated dynamically from `data/inventory.yaml` across in
 <!-- PILLAR_CHART_START -->
 ```mermaid
 pie title Nubenetes Major Ecosystem Pillars
-    "Kubernetes and Containers" : 5697
+    "Kubernetes and Containers" : 5698
     "Hyperscalers and Public Cloud" : 2423
     "Foundations, Linux and Demos" : 2222
     "CI/CD, Git and GitOps" : 2059
@@ -341,7 +341,7 @@ pie title Nubenetes Major Ecosystem Pillars
 <!-- PILLAR_SUMMARY_START -->
 | Ecosystem Pillar | Indexed Refs | Share | Pages | Scope and Key Domains |
 | :--- | :---: | :---: | :---: | :--- |
-| **Kubernetes and Containers** | 5,697 | 25.4% | 32 | Core K8s, tools, operators, autoscaling, storage, Helm, Kustomize, Docker, OpenShift (OCP 3/4/5), VMware Exit and Virtualization, Nutanix AHV/NKP, Rancher, Managed K8s, Serverless |
+| **Kubernetes and Containers** | 5,698 | 25.4% | 32 | Core K8s, tools, operators, autoscaling, storage, Helm, Kustomize, Docker, OpenShift (OCP 3/4/5), VMware Exit and Virtualization, Nutanix AHV/NKP, Rancher, Managed K8s, Serverless |
 | **Hyperscalers and Public Cloud** | 2,423 | 10.8% | 30 | AWS (core + specialized sub-hubs), Azure, GCP, IBM Cloud, OCI, DigitalOcean, Edge Computing, Architecture Diagrams |
 | **Foundations, Linux and Demos** | 2,222 | 9.9% | 10 | Cloud Native introductions, Linux internals, live demos and boilerplates, cheatsheets, curated awesome lists |
 | **CI/CD, Git and GitOps** | 2,059 | 9.2% | 14 | Git workflows, Argo CD, Flux, Tekton, Jenkins and alternatives, OpenShift Pipelines, SonarQube, OCI registries |
@@ -362,7 +362,7 @@ Reflecting Nubenetes' mission of global access while maintaining technical Engli
 <!-- SUB_ECO_CHART_START -->
 ```mermaid
 pie title Linguistic Diversity (Global Access)
-    "English" : 19831
+    "English" : 19832
     "Spanish" : 1322
     "French" : 220
     "Others" : 661

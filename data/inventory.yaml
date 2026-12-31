@@ -804122,25 +804122,67 @@ https://oncallready.dev/learn/cka-exam-drilling:
     (CKA) exam on a simulated cluster, with three mock exams. Labs are graded on the
     final state of the cluster. The lessons and the first lab are free; the other
     labs and the mock exams are paid.
+  year: '2026'
+  stars: 3
   ai_summary: Eight lessons and 42 kubectl labs for the Certified Kubernetes Administrator
     (CKA) exam on a simulated cluster, with three mock exams. Labs are graded on the
     final state of the cluster. The lessons and the first lab are free; the other
     labs and the mock exams are paid.
-  year: '2026'
-  stars: 3
-  status: online
   language: English
   resource_type: Reference
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-31T00:02:13.590740+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - The Container Stack
   - Kubernetes Tutorials
   - Online Training
+  tags:
+  - '[EMERGING]'
   v1_locations:
   - docs/kubernetes-tutorials.md
   v2_locations:
   - kubernetes-tutorials.md
+  youtube_mosaic: {}
+https://github.com/wellCh4n/oops:
+  title: OOPS
+  description: '- Open-source (Apache-2.0) multi-cluster Kubernetes PaaS and application
+    delivery platform designed for both humans and AI agents. Builds and deploys StatefulSet
+    workloads from Git, ZIP archives, or prebuilt container images via Buildah pipelines
+    and Traefik IngressRoute CRDs, with live SSE build/pod logs, browser terminals,
+    Prometheus resource alerts, isolated K8s sandboxes, and a built-in stateless Streamable
+    HTTP MCP server (`/mcp`), OpenAPI, and CLI skill sharing the same RBAC permissions.'
+  ai_summary: Open-source (Apache-2.0) multi-cluster Kubernetes PaaS and application
+    delivery platform designed for both humans and AI agents. Builds and deploys StatefulSet
+    workloads from Git, ZIP archives, or prebuilt container images via Buildah pipelines
+    and Traefik IngressRoute CRDs, with live SSE build/pod logs, browser terminals,
+    Prometheus resource alerts, isolated K8s sandboxes, and a built-in stateless Streamable
+    HTTP MCP server (`/mcp`), OpenAPI, and CLI skill sharing the same RBAC permissions.
+  year: '2026'
+  stars: 3
+  status: online
+  language: English
+  resource_type: Tool
+  complexity: Intermediate
+  hierarchy:
+  - The Container Stack
+  - Kubernetes Tools
+  - CICD Tools
+  v1_locations:
+  - docs/kubernetes-tools.md
+  v2_locations:
+  - kubernetes-tools.md
   addition_method: manual
-  discovered_at: '2026-12-31T00:02:13.590740+01:00'
+  discovered_at: '2026-12-31T06:19:52.938350+01:00'
   tags:
   - '[EMERGING]'
+  - '[MCP]'
