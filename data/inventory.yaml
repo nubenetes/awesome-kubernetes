@@ -804236,10 +804236,47 @@ https://quorumproof.com/tools/rds-sql-extended-support-calculator:
     RDS Extended Support fees for MySQL and PostgreSQL from vCPUs, node count (including
     Multi-AZ standbys and read replicas) and the regional vCPU-hour rate you enter,
     for Years 1-2 and Year 3.'
+  year: '2026'
+  stars: 3
   ai_summary: Calculator that runs in the browser and estimates yearly Amazon RDS
     Extended Support fees for MySQL and PostgreSQL from vCPUs, node count (including
     Multi-AZ standbys and read replicas) and the regional vCPU-hour rate you enter,
     for Years 1-2 and Year 3.
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-31T14:38:17.784546+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
+  hierarchy:
+  - Cloud Providers (Hyperscalers)
+  - AWS
+  - AWS Calculator
+  tags:
+  - '[EMERGING]'
+  v1_locations:
+  - docs/aws.md
+  v2_locations:
+  - aws.md
+  youtube_mosaic: {}
+https://depot.dev/docs/registry/overview:
+  title: 'Depot: Depot Registry'
+  description: '- Hosted private registry (commercial) for container images and other
+    OCI artifacts. It accepts pushes from any tool that uses the Docker CLI, limits
+    access per repository with registry tokens, serves layers from a global CDN, and
+    can copy images straight to another registry with `depot push`.'
+  ai_summary: Hosted private registry (commercial) for container images and other
+    OCI artifacts. It accepts pushes from any tool that uses the Docker CLI, limits
+    access per repository with registry tokens, serves layers from a global CDN, and
+    can copy images straight to another registry with `depot push`.
   year: '2026'
   stars: 3
   status: online
@@ -804247,14 +804284,14 @@ https://quorumproof.com/tools/rds-sql-extended-support-calculator:
   resource_type: Reference
   complexity: Intermediate
   hierarchy:
-  - Cloud Providers (Hyperscalers)
-  - AWS
-  - AWS Calculator
+  - Engineering Pipeline
+  - Registries
+  - Other Alternatives
   v1_locations:
-  - docs/aws.md
+  - docs/registries.md
   v2_locations:
-  - aws.md
+  - registries.md
   addition_method: manual
-  discovered_at: '2026-12-31T14:38:17.784546+01:00'
+  discovered_at: '2026-12-31T22:17:33.289136+01:00'
   tags:
   - '[EMERGING]'

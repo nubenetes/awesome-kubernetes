@@ -12,11 +12,11 @@
     "v1_archive": "https://nubenetes.com/v1/"
   },
   "stats": {
-    "v1_total_inventory": 22038,
-    "v2_total_resources": 17844,
-    "v2_verified_online": 13666,
-    "v2_fresh_2025_2026": 4932,
-    "v2_deep_ai_summaries": 12743,
+    "v1_total_inventory": 22039,
+    "v2_total_resources": 17845,
+    "v2_verified_online": 13667,
+    "v2_fresh_2025_2026": 4933,
+    "v2_deep_ai_summaries": 12744,
     "v2_cncf_projects": 64,
     "v2_categories": 171,
     "v2_architecture_blueprints": 117
@@ -12932,14 +12932,15 @@
       "v1_url": "https://nubenetes.com/v1/registries/",
       "api_url": "https://nubenetes.com/api/categories/registries.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/registries.md",
-      "resource_count": 42,
-      "fresh_2025_2026_count": 11,
+      "resource_count": 43,
+      "fresh_2025_2026_count": 12,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[LEGACY]",
         "[DE FACTO STANDARD]",
-        "[GUIDE]"
+        "[GUIDE]",
+        "[EMERGING]"
       ],
       "top_resources": [
         {

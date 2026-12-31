@@ -236,9 +236,9 @@ Additionally, as of May 2026, Nubenetes has reached the **Platinum Operational T
 <!-- HEART_STATS_START -->
 | Metric | Value |
 | :--- | :--- |
-| **Total Technical Resources (Links)** | **22038+** |
+| **Total Technical Resources (Links)** | **22039+** |
 | **Specialized MD Pages** | **200** |
-| **Total Commits** | **8252+** |
+| **Total Commits** | **8255+** |
 | **Primary AI Engine** | **Google Gemini (Agentic)** |
 <!-- HEART_STATS_END -->
 
@@ -276,7 +276,7 @@ The growth of Nubenetes reflects the acceleration of the Cloud Native ecosystem.
 | 6 | 2023 | 30 | 123 | Maintenance & Refinement |
 | 7 | 2024 | 53 | 218 | Curation Strategy Pivot |
 | 8 | 2025 | 5 | 20 | Stability & Research Phase |
-| 9 | 2026 | 4693 | 19,382 | **Agentic AI Surge** (May 2026 Inception) |
+| 9 | 2026 | 4696 | 19,394 | **Agentic AI Surge** (May 2026 Inception) |
 <!-- ANNUAL_GROWTH_END -->
 
 <!-- ANNUAL_CHART_START -->
@@ -292,8 +292,8 @@ xychart-beta
     title "Nubenetes Annual Growth Metrics (2018–2026)"
     x-axis ["2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"]
     y-axis "Volume (Commits / Estimated New Refs)" 0 --> 20000
-    bar [1445, 586, 8449, 2193, 1660, 123, 218, 20, 19382]
-    bar [350, 142, 2046, 531, 402, 30, 53, 5, 4693]
+    bar [1445, 586, 8449, 2193, 1660, 123, 218, 20, 19394]
+    bar [350, 142, 2046, 531, 402, 30, 53, 5, 4696]
 ```
 <!-- ANNUAL_CHART_END -->
 
@@ -304,7 +304,7 @@ xychart-beta
 | 2026-04 | 25 | 103 | Active Curation |
 | 2026-05 | 2101 | 8,677 | **Agentic Inception (Gemini Era)** |
 | 2026-06 | 853 | 3,522 | Active Curation |
-| 2026-12 | 631 | 2,606 | Active Curation |
+| 2026-12 | 634 | 2,618 | Active Curation |
 | 2026-11 | 394 | 1,627 | Active Curation |
 | 2026-07 | 382 | 1,577 | Active Curation |
 | 2026-10 | 170 | 702 | Active Curation |
@@ -325,7 +325,7 @@ pie title Nubenetes Major Ecosystem Pillars
     "Kubernetes and Containers" : 5699
     "Hyperscalers and Public Cloud" : 2424
     "Foundations, Linux and Demos" : 2222
-    "CI/CD, Git and GitOps" : 2059
+    "CI/CD, Git and GitOps" : 2060
     "SRE, Observability and Platform Eng" : 1825
     "Developer Ecosystem and APIs" : 1660
     "AI, Agents, MCP and MLOps" : 1336
@@ -344,7 +344,7 @@ pie title Nubenetes Major Ecosystem Pillars
 | **Kubernetes and Containers** | 5,699 | 25.4% | 32 | Core K8s, tools, operators, autoscaling, storage, Helm, Kustomize, Docker, OpenShift (OCP 3/4/5), VMware Exit and Virtualization, Nutanix AHV/NKP, Rancher, Managed K8s, Serverless |
 | **Hyperscalers and Public Cloud** | 2,424 | 10.8% | 30 | AWS (core + specialized sub-hubs), Azure, GCP, IBM Cloud, OCI, DigitalOcean, Edge Computing, Architecture Diagrams |
 | **Foundations, Linux and Demos** | 2,222 | 9.9% | 10 | Cloud Native introductions, Linux internals, live demos and boilerplates, cheatsheets, curated awesome lists |
-| **CI/CD, Git and GitOps** | 2,059 | 9.2% | 14 | Git workflows, Argo CD, Flux, Tekton, Jenkins and alternatives, OpenShift Pipelines, SonarQube, OCI registries |
+| **CI/CD, Git and GitOps** | 2,060 | 9.2% | 14 | Git workflows, Argo CD, Flux, Tekton, Jenkins and alternatives, OpenShift Pipelines, SonarQube, OCI registries |
 | **SRE, Observability and Platform Eng** | 1,825 | 8.1% | 13 | Monitoring, Prometheus, Grafana, K8s observability, SRE, DevOps, Developer Portals, Chaos Engineering, QA and TestOps |
 | **Developer Ecosystem and APIs** | 1,660 | 7.4% | 25 | Python, Go, Java and JVM tuning, JavaScript, .NET, REST/gRPC/OpenAPI, Postman, VS Code, Chrome DevTools |
 | **AI, Agents, MCP and MLOps** | 1,336 | 6.0% | 13 | AI Agents and MCP, AI Engineering 2026 Roadmap, Forward Deployed Engineering (FDE), RAG and OKF, Enterprise AI Platforms, LLM Evals, AI Infra, MLOps |
@@ -362,7 +362,7 @@ Reflecting Nubenetes' mission of global access while maintaining technical Engli
 <!-- SUB_ECO_CHART_START -->
 ```mermaid
 pie title Linguistic Diversity (Global Access)
-    "English" : 19834
+    "English" : 19835
     "Spanish" : 1322
     "French" : 220
     "Others" : 661

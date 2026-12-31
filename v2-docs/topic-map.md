@@ -247,7 +247,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <a class="topic-heatcell th-4" href="/jenkins-alternatives/" data-dim="Engineering Pipeline" title="Jenkins Alternatives — 87 resources"><span class="topic-heatcell__name">Jenkins Alternatives</span><span class="topic-heatcell__n">87</span></a>
 <a class="topic-heatcell th-4" href="/argo/" data-dim="Engineering Pipeline" title="Argo — 62 resources"><span class="topic-heatcell__name">Argo</span><span class="topic-heatcell__n">62</span></a>
 <a class="topic-heatcell th-4" href="/openshift-pipelines/" data-dim="Engineering Pipeline" title="OpenShift Pipelines — 45 resources"><span class="topic-heatcell__name">OpenShift Pipelines</span><span class="topic-heatcell__n">45</span></a>
-<a class="topic-heatcell th-4" href="/registries/" data-dim="Engineering Pipeline" title="Registries — 42 resources"><span class="topic-heatcell__name">Registries</span><span class="topic-heatcell__n">42</span></a>
+<a class="topic-heatcell th-4" href="/registries/" data-dim="Engineering Pipeline" title="Registries — 43 resources"><span class="topic-heatcell__name">Registries</span><span class="topic-heatcell__n">43</span></a>
 <a class="topic-heatcell th-3" href="/cicd-kubernetes-plugins/" data-dim="Engineering Pipeline" title="CI/CD Kubernetes Plugins — 33 resources"><span class="topic-heatcell__name">CI/CD Kubernetes Plugins</span><span class="topic-heatcell__n">33</span></a>
 <a class="topic-heatcell th-3" href="/flux/" data-dim="Engineering Pipeline" title="Flux — 27 resources"><span class="topic-heatcell__name">Flux</span><span class="topic-heatcell__n">27</span></a>
 <a class="topic-heatcell th-3" href="/tekton/" data-dim="Engineering Pipeline" title="Tekton — 16 resources"><span class="topic-heatcell__name">Tekton</span><span class="topic-heatcell__n">16</span></a>
@@ -524,7 +524,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 - **[Jenkins](./jenkins.md)** <span class="topic-count">312</span>
 - **[Keptn](./keptn.md)** <span class="topic-count">9</span>
 - **[OpenShift Pipelines](./openshift-pipelines.md)** <span class="topic-count">45</span>
-- **[Registries](./registries.md)** <span class="topic-count">42</span>
+- **[Registries](./registries.md)** <span class="topic-count">43</span>
 - **[SonarQube](./sonarqube.md)** <span class="topic-count">14</span>
 - **[Tekton](./tekton.md)** <span class="topic-count">16</span>
 

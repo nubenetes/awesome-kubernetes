@@ -4,13 +4,14 @@
   "title": "Registries",
   "dimension": "Engineering Pipeline",
   "url": "https://nubenetes.com/registries/",
-  "resource_count": 42,
-  "fresh_2025_2026_count": 11,
+  "resource_count": 43,
+  "fresh_2025_2026_count": 12,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[LEGACY]",
     "[DE FACTO STANDARD]",
-    "[GUIDE]"
+    "[GUIDE]",
+    "[EMERGING]"
   ],
   "resources": [
     {
@@ -129,6 +130,19 @@
         "[LEGACY]"
       ],
       "summary": "An archived community plugin targeting Windows Active Directory single sign-on (SSO) authentication within Sonatype Nexus. Live grounding confirms it is obsolete, unmaintained, and legacy. Useful primarily as vintage integration code, modern Nexus deployments utilize modern OIDC and LDAP endpoints."
+    },
+    {
+      "title": "Depot: Depot Registry",
+      "url": "https://depot.dev/docs/registry/overview",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "Hosted private registry (commercial) for container images and other OCI artifacts. It accepts pushes from any tool that uses the Docker CLI, limits access per repository with registry tokens, serves layers from a global CDN, and can copy images straight to another registry with `depot push`."
     },
     {
       "title": "github.com/quay",
