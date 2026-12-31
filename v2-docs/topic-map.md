@@ -122,7 +122,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <div class="topic-heatmap__dim">Cloud Providers (Hyperscalers)</div>
 <div class="topic-heatmap__cells">
 <a class="topic-heatcell th-6" href="/azure/" data-dim="Cloud Providers (Hyperscalers)" title="Azure — 415 resources"><span class="topic-heatcell__name">Azure</span><span class="topic-heatcell__n">415</span></a>
-<a class="topic-heatcell th-6" href="/aws/" data-dim="Cloud Providers (Hyperscalers)" title="AWS — 400 resources"><span class="topic-heatcell__name">AWS</span><span class="topic-heatcell__n">400</span></a>
+<a class="topic-heatcell th-6" href="/aws/" data-dim="Cloud Providers (Hyperscalers)" title="AWS — 401 resources"><span class="topic-heatcell__name">AWS</span><span class="topic-heatcell__n">401</span></a>
 <a class="topic-heatcell th-5" href="/managed-kubernetes-in-public-cloud/" data-dim="Cloud Providers (Hyperscalers)" title="Managed Kubernetes (Public Cloud) — 253 resources"><span class="topic-heatcell__name">Managed Kubernetes (Public Cloud)</span><span class="topic-heatcell__n">253</span></a>
 <a class="topic-heatcell th-5" href="/aws-newfeatures/" data-dim="Cloud Providers (Hyperscalers)" title="AWS New Features — 136 resources"><span class="topic-heatcell__name">AWS New Features</span><span class="topic-heatcell__n">136</span></a>
 <a class="topic-heatcell th-4" href="/aws-security/" data-dim="Cloud Providers (Hyperscalers)" title="AWS Security — 89 resources"><span class="topic-heatcell__name">AWS Security</span><span class="topic-heatcell__n">89</span></a>
@@ -402,7 +402,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 - **[AWS Storage](./aws-storage.md)** <span class="topic-count">26</span>
 - **[AWS Tools & Scripts](./aws-tools-scripts.md)** <span class="topic-count">45</span>
 - **[AWS Training](./aws-training.md)** <span class="topic-count">17</span>
-- **[AWS](./aws.md)** <span class="topic-count">400</span>
+- **[AWS](./aws.md)** <span class="topic-count">401</span>
 - **[Azure](./azure.md)** <span class="topic-count">415</span>
 - **[Cloud Asset Inventory](./cloud-asset-inventory.md)** <span class="topic-count">11</span>
 - **[DigitalOcean](./digitalocean.md)** <span class="topic-count">14</span>

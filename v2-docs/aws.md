@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Public Cloud Provider. Amazon Web Services"
 dimension: "Cloud Providers (Hyperscalers)"
-resource_count: 400
-fresh_2025_2026_count: 172
+resource_count: 401
+fresh_2025_2026_count: 173
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/aws.md"
@@ -15,7 +15,7 @@ search:
 # Public Cloud Provider. Amazon Web Services
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Cloud%20Providers%20%28Hyperscalers%29" title="Explore all Cloud Providers (Hyperscalers) categories">Cloud Providers (Hyperscalers)</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>400</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>172</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-aws-3-tier-architecture-security-checklist">📐 2 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 400 Links ↓</a><a class="v2-intel-v1" href="/v1/aws/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Cloud%20Providers%20%28Hyperscalers%29" title="Explore all Cloud Providers (Hyperscalers) categories">Cloud Providers (Hyperscalers)</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>401</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>173</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-aws-3-tier-architecture-security-checklist">📐 2 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 401 Links ↓</a><a class="v2-intel-v1" href="/v1/aws/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="https://www.youtube.com/playlist?list=PLZOsodxc3GIM">AWS Emulator &amp; Terraform CI/CD</a> · <a href="https://www.youtube.com/playlist?list=PLfL-UbeVCZqs">VMs &amp; Docker to K8s FinOps</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
@@ -994,6 +994,9 @@ spec:
 ## Artificial Intelligence
 
   - **(2026)** [Amazon CodeWhisperer](https://aws.amazon.com/q/developer) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Amazon Q Developer (formerly CodeWhisperer) is AWS's flagship generative AI-assisted programming agent. It generates real-time, context-aware code suggestions while performing security scanning and structural code upgrades. Live grounding demonstrates its evolution into a highly secure, enterprise-compliant workspace tool with advanced reference tracking mechanisms.
+## AWS Calculator
+
+  - **(2026)** [AWS RDS Extended Support Pricing Calculator](https://quorumproof.com/tools/rds-sql-extended-support-calculator) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Calculator that runs in the browser and estimates yearly Amazon RDS Extended Support fees for MySQL and PostgreSQL from vCPUs, node count (including Multi-AZ standbys and read replicas) and the regional vCPU-hour rate you enter, for Years 1-2 and Year 3.
 ## AWS Data And AI Agents
 
   - **(2026)** [AWS helps agents do more with your data](https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — AWS re:Invent 2026 launch introducing AWS Context enterprise context graphs, Aurora PostgreSQL branching/data groups, zero-ETL S3 Tables Iceberg replication, and Athena powered by DuckDB.

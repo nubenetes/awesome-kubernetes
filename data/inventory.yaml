@@ -804200,24 +804200,61 @@ https://github.com/chideat/valkey-operator:
   description: Open-source Kubernetes operator for Valkey supporting Cluster (with
     online slot rebalancing), Sentinel failover, and replica topologies, declarative
     ACLs, cert-manager TLS, data-safe rolling upgrades, and Prometheus observability.
+  year: '2026'
+  stars: 3
   ai_summary: Open-source Kubernetes operator for Valkey supporting Cluster (with
     online slot rebalancing), Sentinel failover, and replica topologies, declarative
     ACLs, cert-manager TLS, data-safe rolling upgrades, and Prometheus observability.
-  year: '2026'
-  stars: 3
-  status: online
   language: English
   resource_type: Tool
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-31T10:51:25.532614+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - The Container Stack
   - Kubernetes Operators & Controllers
   - Introduction
+  tags:
+  - '[EMERGING]'
   v1_locations:
   - docs/kubernetes-operators-controllers.md
   v2_locations:
   - kubernetes-operators-controllers.md
+  youtube_mosaic: {}
+https://quorumproof.com/tools/rds-sql-extended-support-calculator:
+  title: AWS RDS Extended Support Pricing Calculator
+  description: '- Calculator that runs in the browser and estimates yearly Amazon
+    RDS Extended Support fees for MySQL and PostgreSQL from vCPUs, node count (including
+    Multi-AZ standbys and read replicas) and the regional vCPU-hour rate you enter,
+    for Years 1-2 and Year 3.'
+  ai_summary: Calculator that runs in the browser and estimates yearly Amazon RDS
+    Extended Support fees for MySQL and PostgreSQL from vCPUs, node count (including
+    Multi-AZ standbys and read replicas) and the regional vCPU-hour rate you enter,
+    for Years 1-2 and Year 3.
+  year: '2026'
+  stars: 3
+  status: online
+  language: English
+  resource_type: Reference
+  complexity: Intermediate
+  hierarchy:
+  - Cloud Providers (Hyperscalers)
+  - AWS
+  - AWS Calculator
+  v1_locations:
+  - docs/aws.md
+  v2_locations:
+  - aws.md
   addition_method: manual
-  discovered_at: '2026-12-31T10:51:25.532614+01:00'
+  discovered_at: '2026-12-31T14:38:17.784546+01:00'
   tags:
   - '[EMERGING]'
