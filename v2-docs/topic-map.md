@@ -199,7 +199,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <a class="topic-heatcell th-6" href="/kubernetes-tools/" data-dim="The Container Stack" title="Kubernetes Tools — 651 resources"><span class="topic-heatcell__name">Kubernetes Tools</span><span class="topic-heatcell__n">651</span></a>
 <a class="topic-heatcell th-5" href="/ocp4/" data-dim="The Container Stack" title="OCP 4 — 194 resources"><span class="topic-heatcell__name">OCP 4</span><span class="topic-heatcell__n">194</span></a>
 <a class="topic-heatcell th-5" href="/docker/" data-dim="The Container Stack" title="Docker — 181 resources"><span class="topic-heatcell__name">Docker</span><span class="topic-heatcell__n">181</span></a>
-<a class="topic-heatcell th-5" href="/kubernetes-operators-controllers/" data-dim="The Container Stack" title="Kubernetes Operators & Controllers — 139 resources"><span class="topic-heatcell__name">Kubernetes Operators & Controllers</span><span class="topic-heatcell__n">139</span></a>
+<a class="topic-heatcell th-5" href="/kubernetes-operators-controllers/" data-dim="The Container Stack" title="Kubernetes Operators & Controllers — 140 resources"><span class="topic-heatcell__name">Kubernetes Operators & Controllers</span><span class="topic-heatcell__n">140</span></a>
 <a class="topic-heatcell th-4" href="/helm/" data-dim="The Container Stack" title="Helm — 99 resources"><span class="topic-heatcell__name">Helm</span><span class="topic-heatcell__n">99</span></a>
 <a class="topic-heatcell th-4" href="/kubernetes-storage/" data-dim="The Container Stack" title="Kubernetes Storage — 85 resources"><span class="topic-heatcell__name">Kubernetes Storage</span><span class="topic-heatcell__n">85</span></a>
 <a class="topic-heatcell th-4" href="/kubernetes-based-devel/" data-dim="The Container Stack" title="Kubernetes Local Dev — 81 resources"><span class="topic-heatcell__name">Kubernetes Local Dev</span><span class="topic-heatcell__n">81</span></a>
@@ -478,7 +478,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 - **[Kubernetes Client Libraries](./kubernetes-client-libraries.md)** <span class="topic-count">36</span>
 - **[Kubernetes Monitoring](./kubernetes-monitoring.md)** <span class="topic-count">78</span>
 - **[Kubernetes On Premise](./kubernetes-on-premise.md)** <span class="topic-count">77</span>
-- **[Kubernetes Operators & Controllers](./kubernetes-operators-controllers.md)** <span class="topic-count">139</span>
+- **[Kubernetes Operators & Controllers](./kubernetes-operators-controllers.md)** <span class="topic-count">140</span>
 - **[Kubernetes Releases](./kubernetes-releases.md)** <span class="topic-count">71</span>
 - **[Kubernetes Storage](./kubernetes-storage.md)** <span class="topic-count">85</span>
 - **[Kubernetes Tools](./kubernetes-tools.md)** <span class="topic-count">651</span>

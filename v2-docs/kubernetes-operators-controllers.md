@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Kubernetes Operators and Controllers"
 dimension: "The Container Stack"
-resource_count: 139
-fresh_2025_2026_count: 69
+resource_count: 140
+fresh_2025_2026_count: 70
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-operators-controllers.md"
@@ -15,7 +15,7 @@ search:
 # Kubernetes Operators and Controllers
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=The%20Container%20Stack" title="Explore all The Container Stack categories">The Container Stack</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>139</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>69</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>3</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-cluster-api-infrastructure-providers-dedicated-cloud-and-bare-metal-vs-hosted-control-planes">📐 3 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 139 Links ↓</a><a class="v2-intel-v1" href="/v1/kubernetes-operators-controllers/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=The%20Container%20Stack" title="Explore all The Container Stack categories">The Container Stack</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>140</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>70</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>3</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-cluster-api-infrastructure-providers-dedicated-cloud-and-bare-metal-vs-hosted-control-planes">📐 3 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 140 Links ↓</a><a class="v2-intel-v1" href="/v1/kubernetes-operators-controllers/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 ## Architectural Blueprint: Cluster API Infrastructure Providers — Dedicated Cloud and Bare-Metal vs. Hosted Control Planes
@@ -557,6 +557,9 @@ spec:
 ## Cloudnativepg
 
   - **(2026)** [CloudNativePG v1.31.0-rc2](https://github.com/cloudnative-pg/cloudnative-pg/releases/tag/v1.31.0-rc2) <span class='md-tag md-tag--info'>⭐ 9.7k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-12-13'>🟢 2026-12</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — Second release candidate for CloudNativePG 1.31 introducing ECDSA P-384 default cluster certificates, 5-second liveness probe termination grace periods, and stricter synchronous failover quorum checks.
+## Introduction (1)
+
+  - **(2026)** [Valkey Operator](https://github.com/chideat/valkey-operator) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Open-source Kubernetes operator for Valkey supporting Cluster (with online slot rebalancing), Sentinel failover, and replica topologies, declarative ACLs, cert-manager TLS, data-safe rolling upgrades, and Prometheus observability.
 ## KAI Scheduler
 
   - **(2026)** [KAI Scheduler v0.14.13](https://github.com/kai-scheduler/KAI-Scheduler/releases/tag/v0.14.13) <span class='md-tag md-tag--info'>⭐ 1.7k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-12-13'>🟢 2026-12</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — Maintenance release of the CNCF Sandbox Kubernetes-native GPU scheduler enabling gang scheduling, topology-aware placement, and fractional GPU sharing for AI workloads.

@@ -196,12 +196,12 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
     2. **Baseline-Mapped Layer**: Verified links mapped into the taxonomy and progressively upgraded during scheduled weekly AI sweeps.
 
     **Verified Inventory & Trust Metrics:**
-    - **V1 Base Archive**: 22,036 total resources indexed since 2018.
-    - **V2 Elite Selection**: 17,842 curated references (81.0% density ratio).
-    - **Verified Online Links**: 13,664 / 17,842 (76.6%)
-    - **Fresh Ecosystem Signal (2025–2026)**: 4,930 recently published or actively maintained resources.
-    - **Deep AI Architectural Summaries**: 12,741 / 17,842 (71.4%) *(+5,101 baseline-mapped entries queued for progressive refresh)*
-    - **GitHub Metadata & SPDX Licenses**: 2,236 / 2,337 (95.7%) repositories tracked (1,745 with verified open-source licenses)
+    - **V1 Base Archive**: 22,037 total resources indexed since 2018.
+    - **V2 Elite Selection**: 17,843 curated references (81.0% density ratio).
+    - **Verified Online Links**: 13,665 / 17,843 (76.6%)
+    - **Fresh Ecosystem Signal (2025–2026)**: 4,931 recently published or actively maintained resources.
+    - **Deep AI Architectural Summaries**: 12,742 / 17,843 (71.4%) *(+5,101 baseline-mapped entries queued for progressive refresh)*
+    - **GitHub Metadata & SPDX Licenses**: 2,236 / 2,338 (95.6%) repositories tracked (1,745 with verified open-source licenses)
     - **CNCF Landscape Projects Tracked**: 64 projects (Graduated, Incubating, Sandbox)
     - **OKF v0.3 & AI Endpoints**: [`/llms.txt`](/llms.txt) · [`/llms-full.txt`](/llms-full.txt) · [`/api/index.json`](/api/index.json) · [`/api/blueprints.json`](/api/blueprints.json)
 
@@ -3048,7 +3048,7 @@ Every technical label across Nubenetes, sized by how many resources carry it. Cl
 <a class="v2-heat-tag v2-heat-2" href="/tags/#edge-ai" title="9 resources">Edge-Ai<span class="v2-heat-n">9</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#edge-computing" title="5 resources">Edge-Computing<span class="v2-heat-n">5</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#embeddings" title="4 resources">Embeddings<span class="v2-heat-n">4</span></a>
-<a class="v2-heat-tag v2-heat-5" href="/tags/#emerging" title="971 resources">Emerging<span class="v2-heat-n">971</span></a>
+<a class="v2-heat-tag v2-heat-5" href="/tags/#emerging" title="972 resources">Emerging<span class="v2-heat-n">972</span></a>
 <a class="v2-heat-tag v2-heat-5" href="/tags/#enterprise-stable" title="1403 resources">Enterprise-Stable<span class="v2-heat-n">1403</span></a>
 <a class="v2-heat-tag v2-heat-1" href="/tags/#etcd" title="3 resources">Etcd<span class="v2-heat-n">3</span></a>
 <a class="v2-heat-tag v2-heat-2" href="/tags/#evaluation" title="10 resources">Evaluation<span class="v2-heat-n">10</span></a>

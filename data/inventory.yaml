@@ -804161,12 +804161,48 @@ https://github.com/wellCh4n/oops:
     and Traefik IngressRoute CRDs, with live SSE build/pod logs, browser terminals,
     Prometheus resource alerts, isolated K8s sandboxes, and a built-in stateless Streamable
     HTTP MCP server (`/mcp`), OpenAPI, and CLI skill sharing the same RBAC permissions.'
+  year: '2026'
+  stars: 3
   ai_summary: Open-source (Apache-2.0) multi-cluster Kubernetes PaaS and application
     delivery platform designed for both humans and AI agents. Builds and deploys StatefulSet
     workloads from Git, ZIP archives, or prebuilt container images via Buildah pipelines
     and Traefik IngressRoute CRDs, with live SSE build/pod logs, browser terminals,
     Prometheus resource alerts, isolated K8s sandboxes, and a built-in stateless Streamable
     HTTP MCP server (`/mcp`), OpenAPI, and CLI skill sharing the same RBAC permissions.
+  language: English
+  resource_type: Tool
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2026-12-31T06:19:52.938350+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
+  hierarchy:
+  - The Container Stack
+  - Kubernetes Tools
+  - CICD Tools
+  tags:
+  - '[EMERGING]'
+  - '[MCP]'
+  v1_locations:
+  - docs/kubernetes-tools.md
+  v2_locations:
+  - kubernetes-tools.md
+  youtube_mosaic: {}
+https://github.com/chideat/valkey-operator:
+  title: Valkey Operator
+  description: Open-source Kubernetes operator for Valkey supporting Cluster (with
+    online slot rebalancing), Sentinel failover, and replica topologies, declarative
+    ACLs, cert-manager TLS, data-safe rolling upgrades, and Prometheus observability.
+  ai_summary: Open-source Kubernetes operator for Valkey supporting Cluster (with
+    online slot rebalancing), Sentinel failover, and replica topologies, declarative
+    ACLs, cert-manager TLS, data-safe rolling upgrades, and Prometheus observability.
   year: '2026'
   stars: 3
   status: online
@@ -804175,14 +804211,13 @@ https://github.com/wellCh4n/oops:
   complexity: Intermediate
   hierarchy:
   - The Container Stack
-  - Kubernetes Tools
-  - CICD Tools
+  - Kubernetes Operators & Controllers
+  - Introduction
   v1_locations:
-  - docs/kubernetes-tools.md
+  - docs/kubernetes-operators-controllers.md
   v2_locations:
-  - kubernetes-tools.md
+  - kubernetes-operators-controllers.md
   addition_method: manual
-  discovered_at: '2026-12-31T06:19:52.938350+01:00'
+  discovered_at: '2026-12-31T10:51:25.532614+01:00'
   tags:
   - '[EMERGING]'
-  - '[MCP]'
