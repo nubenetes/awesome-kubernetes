@@ -1,0 +1,335 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">Top 20 Microsoft Foundry Components — Complete Enterprise AI Stack Capability Map</title>
+  <desc id="desc">Dark-slate Nubenetes architecture diagram organizing all 20 Microsoft Foundry components across 6 composable enterprise AI domains flanking a central integration spine: Model Supply and Inference, Agent Runtime and Hosting, Tools Memory Orchestration and Foundry IQ, Enterprise Knowledge and Retrieval, Workspaces Connections and Prototyping, and Observability Safety and Governance.</desc>
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A"/>
+      <stop offset="55%" stop-color="#0C1426"/>
+      <stop offset="100%" stop-color="#090E1A"/>
+    </linearGradient>
+    <linearGradient id="spineGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="28%" stop-color="#A78BFA"/>
+      <stop offset="58%" stop-color="#34D399"/>
+      <stop offset="82%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#FB7185"/>
+    </linearGradient>
+    <linearGradient id="footerGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#111C33"/>
+      <stop offset="50%" stop-color="#13223D"/>
+      <stop offset="100%" stop-color="#111C33"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.35"/>
+    </pattern>
+    <filter id="glowSoft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    text { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+    .pill { font-size: 11px; font-weight: 700; letter-spacing: 1.4px; }
+    .h1 { font-size: 29px; font-weight: 800; fill: #F8FAFC; }
+    .sub { font-size: 13px; font-weight: 500; fill: #94A3B8; }
+    .domTitle { font-size: 13.5px; font-weight: 800; letter-spacing: 0.4px; }
+    .domCount { font-size: 10.5px; font-weight: 700; letter-spacing: 0.8px; }
+    .num { font-size: 12.5px; font-weight: 800; fill: #090E1A; }
+    .cardTitle { font-size: 14px; font-weight: 700; fill: #F1F5F9; }
+    .cardDesc { font-size: 11.4px; font-weight: 450; fill: #94A3B8; }
+    .tag { font-size: 9.8px; font-weight: 700; letter-spacing: 0.4px; }
+    .spineTxt { font-size: 9px; font-weight: 800; letter-spacing: 1.8px; fill: #090E1A; }
+    .footLabel { font-size: 11.5px; font-weight: 800; letter-spacing: 0.8px; fill: #38BDF8; }
+    .footText { font-size: 12.8px; font-weight: 500; fill: #E2E8F0; }
+  </style>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#bgGrad)"/>
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#grid)"/>
+
+  <!-- Header (y=24..100) -->
+  <rect x="520" y="24" width="560" height="24" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="800" y="40" text-anchor="middle" class="pill" fill="#38BDF8">MICROSOFT FOUNDRY · COMPLETE 20-COMPONENT ARCHITECTURE MAP</text>
+  <text x="800" y="77" text-anchor="middle" class="h1">Top 20 Microsoft Foundry Components</text>
+  <text x="800" y="99" text-anchor="middle" class="sub">The Model Is Only One Piece — Grouping Models, Agent Runtime, Tools &amp; Memory, Foundry IQ, Workspaces, Observability &amp; Governance</text>
+
+  <!-- Central Microsoft Foundry Integration Spine (x=792..808, y=114..1024) -->
+  <rect x="792" y="114" width="16" height="910" rx="8" fill="url(#spineGrad)" opacity="0.92" filter="url(#glowSoft)"/>
+  <g transform="translate(800, 569) rotate(-90)">
+    <text x="0" y="3" text-anchor="middle" class="spineTxt">MICROSOFT FOUNDRY · UNIFIED ENTERPRISE AI PLATFORM SPINE · ENTRA ID · OPENTELEMETRY · CONTROL PLANE</text>
+  </g>
+
+  <!-- Spine Connectors -->
+  <g stroke-width="2" stroke-linecap="round">
+    <line x1="784" y1="248" x2="792" y2="248" stroke="#38BDF8"/>
+    <line x1="784" y1="486" x2="792" y2="486" stroke="#A78BFA"/>
+    <line x1="784" y1="807" x2="792" y2="807" stroke="#34D399"/>
+    <line x1="808" y1="204" x2="816" y2="204" stroke="#2DD4BF"/>
+    <line x1="808" y1="442" x2="816" y2="442" stroke="#FBBF24"/>
+    <line x1="808" y1="807" x2="816" y2="807" stroke="#FB7185"/>
+  </g>
+  <g>
+    <circle cx="800" cy="248" r="4.5" fill="#F8FAFC" stroke="#38BDF8" stroke-width="1.8"/>
+    <circle cx="800" cy="486" r="4.5" fill="#F8FAFC" stroke="#A78BFA" stroke-width="1.8"/>
+    <circle cx="800" cy="807" r="4.5" fill="#F8FAFC" stroke="#34D399" stroke-width="1.8"/>
+    <circle cx="800" cy="204" r="4.5" fill="#F8FAFC" stroke="#2DD4BF" stroke-width="1.8"/>
+    <circle cx="800" cy="442" r="4.5" fill="#F8FAFC" stroke="#FBBF24" stroke-width="1.8"/>
+    <circle cx="800" cy="807" r="4.5" fill="#F8FAFC" stroke="#FB7185" stroke-width="1.8"/>
+  </g>
+
+  <!-- ==================== LEFT COLUMN (x=32..784, w=752) ==================== -->
+
+  <!-- DOMAIN 1: Model Supply & Inference (y=114..382, sky #38BDF8) -->
+  <g>
+    <rect x="32" y="114" width="752" height="268" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-width="1.4" stroke-opacity="0.75"/>
+    <path d="M 44 114 H 772 A 12 12 0 0 1 784 126 V 148 H 32 V 126 A 12 12 0 0 1 44 114 Z" fill="#0C223B"/>
+    <line x1="32" y1="148" x2="784" y2="148" stroke="#38BDF8" stroke-width="0.9" stroke-opacity="0.45"/>
+    <text x="50" y="136" class="domTitle" fill="#7DD3FC">DOMAIN 1 · MODEL SUPPLY &amp; INFERENCE</text>
+    <rect x="650" y="121" width="118" height="20" rx="10" fill="#0B3554" stroke="#38BDF8" stroke-width="0.8"/>
+    <text x="709" y="135" text-anchor="middle" class="domCount" fill="#7DD3FC">COMPONENTS 01–03</text>
+
+    <!-- 01 -->
+    <rect x="48" y="158" width="720" height="64" rx="9" fill="#131F35" stroke="#1E3A5F" stroke-width="1"/>
+    <rect x="60" y="172" width="36" height="36" rx="8" fill="#38BDF8"/>
+    <text x="78" y="195" text-anchor="middle" class="num">01</text>
+    <text x="110" y="185" class="cardTitle">Foundry Models</text>
+    <text x="110" y="205" class="cardDesc">First-party, partner, open, reasoning, multimodal &amp; specialized AI models sold and hosted on Azure.</text>
+    <rect x="668" y="168" width="88" height="19" rx="9.5" fill="#0C2942" stroke="#38BDF8" stroke-width="0.7"/>
+    <text x="712" y="181" text-anchor="middle" class="tag" fill="#7DD3FC">MODEL LAYER</text>
+
+    <!-- 02 -->
+    <rect x="48" y="232" width="720" height="64" rx="9" fill="#131F35" stroke="#1E3A5F" stroke-width="1"/>
+    <rect x="60" y="246" width="36" height="36" rx="8" fill="#38BDF8"/>
+    <text x="78" y="269" text-anchor="middle" class="num">02</text>
+    <text x="110" y="259" class="cardTitle">Model Catalog</text>
+    <text x="110" y="279" class="cardDesc">Discover, benchmark &amp; compare models from Microsoft, OpenAI, Anthropic, Meta &amp; partner providers.</text>
+    <rect x="668" y="242" width="88" height="19" rx="9.5" fill="#0C2942" stroke="#38BDF8" stroke-width="0.7"/>
+    <text x="712" y="255" text-anchor="middle" class="tag" fill="#7DD3FC">DISCOVERY</text>
+
+    <!-- 03 -->
+    <rect x="48" y="306" width="720" height="64" rx="9" fill="#131F35" stroke="#1E3A5F" stroke-width="1"/>
+    <rect x="60" y="320" width="36" height="36" rx="8" fill="#38BDF8"/>
+    <text x="78" y="343" text-anchor="middle" class="num">03</text>
+    <text x="110" y="333" class="cardTitle">Model Deployments &amp; Inference</text>
+    <text x="110" y="353" class="cardDesc">Managed endpoints with Global Standard, Data Zone &amp; PTU tiers for scalable production inference.</text>
+    <rect x="668" y="316" width="88" height="19" rx="9.5" fill="#0C2942" stroke="#38BDF8" stroke-width="0.7"/>
+    <text x="712" y="329" text-anchor="middle" class="tag" fill="#7DD3FC">SERVING / PTU</text>
+  </g>
+
+  <!-- DOMAIN 2: Agent Runtime & Hosting (y=396..576, violet #A78BFA) -->
+  <g>
+    <rect x="32" y="396" width="752" height="180" rx="12" fill="#0F172A" stroke="#A78BFA" stroke-width="1.4" stroke-opacity="0.75"/>
+    <path d="M 44 396 H 772 A 12 12 0 0 1 784 408 V 430 H 32 V 408 A 12 12 0 0 1 44 396 Z" fill="#1E173B"/>
+    <line x1="32" y1="430" x2="784" y2="430" stroke="#A78BFA" stroke-width="0.9" stroke-opacity="0.45"/>
+    <text x="50" y="418" class="domTitle" fill="#C4B5FD">DOMAIN 2 · AGENT RUNTIME &amp; HOSTING</text>
+    <rect x="650" y="403" width="118" height="20" rx="10" fill="#2D1E57" stroke="#A78BFA" stroke-width="0.8"/>
+    <text x="709" y="417" text-anchor="middle" class="domCount" fill="#C4B5FD">COMPONENTS 04–05</text>
+
+    <!-- 04 -->
+    <rect x="48" y="440" width="720" height="58" rx="9" fill="#161830" stroke="#3B2F63" stroke-width="1"/>
+    <rect x="60" y="451" width="36" height="36" rx="8" fill="#A78BFA"/>
+    <text x="78" y="474" text-anchor="middle" class="num">04</text>
+    <text x="110" y="464" class="cardTitle">Foundry Agent Service</text>
+    <text x="110" y="483" class="cardDesc">Build &amp; operate managed AI agents with threads, tool loops, identities &amp; enterprise governance.</text>
+    <rect x="658" y="450" width="98" height="19" rx="9.5" fill="#251D44" stroke="#A78BFA" stroke-width="0.7"/>
+    <text x="707" y="463" text-anchor="middle" class="tag" fill="#C4B5FD">MANAGED AGENT</text>
+
+    <!-- 05 -->
+    <rect x="48" y="506" width="720" height="58" rx="9" fill="#161830" stroke="#3B2F63" stroke-width="1"/>
+    <rect x="60" y="517" width="36" height="36" rx="8" fill="#A78BFA"/>
+    <text x="78" y="540" text-anchor="middle" class="num">05</text>
+    <text x="110" y="530" class="cardTitle">Hosted Agents</text>
+    <text x="110" y="549" class="cardDesc">Run custom-code agents (LangGraph, MAF, CrewAI) in managed containers &amp; enterprise VNet controls.</text>
+    <rect x="658" y="516" width="98" height="19" rx="9.5" fill="#251D44" stroke="#A78BFA" stroke-width="0.7"/>
+    <text x="707" y="529" text-anchor="middle" class="tag" fill="#C4B5FD">CUSTOM CODE</text>
+  </g>
+
+  <!-- DOMAIN 3: Tools, Memory, Orchestration & Foundry IQ (y=590..1024, emerald #34D399) -->
+  <g>
+    <rect x="32" y="590" width="752" height="434" rx="12" fill="#0F172A" stroke="#34D399" stroke-width="1.4" stroke-opacity="0.75"/>
+    <path d="M 44 590 H 772 A 12 12 0 0 1 784 602 V 624 H 32 V 602 A 12 12 0 0 1 44 590 Z" fill="#0B2B26"/>
+    <line x1="32" y1="624" x2="784" y2="624" stroke="#34D399" stroke-width="0.9" stroke-opacity="0.45"/>
+    <text x="50" y="612" class="domTitle" fill="#6EE7B7">DOMAIN 3 · TOOLS, MEMORY, ORCHESTRATION &amp; FOUNDRY IQ</text>
+    <rect x="650" y="597" width="118" height="20" rx="10" fill="#0B3E35" stroke="#34D399" stroke-width="0.8"/>
+    <text x="709" y="611" text-anchor="middle" class="domCount" fill="#6EE7B7">COMPONENTS 06–10</text>
+
+    <!-- 06 -->
+    <rect x="48" y="636" width="720" height="66" rx="9" fill="#0F2126" stroke="#1B4D45" stroke-width="1"/>
+    <rect x="60" y="651" width="36" height="36" rx="8" fill="#34D399"/>
+    <text x="78" y="674" text-anchor="middle" class="num">06</text>
+    <text x="110" y="663" class="cardTitle">Agent Tools &amp; MCP Integration</text>
+    <text x="110" y="683" class="cardDesc">Connect agents to APIs, Azure Functions, enterprise systems &amp; Model Context Protocol (MCP) servers.</text>
+    <rect x="668" y="647" width="88" height="19" rx="9.5" fill="#0C352E" stroke="#34D399" stroke-width="0.7"/>
+    <text x="712" y="660" text-anchor="middle" class="tag" fill="#6EE7B7">MCP / APIS</text>
+
+    <!-- 07 -->
+    <rect x="48" y="712" width="720" height="66" rx="9" fill="#0F2126" stroke="#1B4D45" stroke-width="1"/>
+    <rect x="60" y="727" width="36" height="36" rx="8" fill="#34D399"/>
+    <text x="78" y="750" text-anchor="middle" class="num">07</text>
+    <text x="110" y="739" class="cardTitle">Toolboxes</text>
+    <text x="110" y="759" class="cardDesc">Package, discover &amp; govern reusable agent tools behind one unified MCP endpoint &amp; auth contract.</text>
+    <rect x="668" y="723" width="88" height="19" rx="9.5" fill="#0C352E" stroke="#34D399" stroke-width="0.7"/>
+    <text x="712" y="736" text-anchor="middle" class="tag" fill="#6EE7B7">TOOL CATALOG</text>
+
+    <!-- 08 -->
+    <rect x="48" y="788" width="720" height="66" rx="9" fill="#0F2126" stroke="#1B4D45" stroke-width="1"/>
+    <rect x="60" y="803" width="36" height="36" rx="8" fill="#34D399"/>
+    <text x="78" y="826" text-anchor="middle" class="num">08</text>
+    <text x="110" y="815" class="cardTitle">Agent Memory</text>
+    <text x="110" y="835" class="cardDesc">Persistent procedural, user &amp; session context across interactions with scoped TTL retention policies.</text>
+    <rect x="668" y="799" width="88" height="19" rx="9.5" fill="#0C352E" stroke="#34D399" stroke-width="0.7"/>
+    <text x="712" y="812" text-anchor="middle" class="tag" fill="#6EE7B7">STATE / TTL</text>
+
+    <!-- 09 -->
+    <rect x="48" y="864" width="720" height="66" rx="9" fill="#0F2126" stroke="#1B4D45" stroke-width="1"/>
+    <rect x="60" y="879" width="36" height="36" rx="8" fill="#34D399"/>
+    <text x="78" y="902" text-anchor="middle" class="num">09</text>
+    <text x="110" y="891" class="cardTitle">Agent Orchestration, Routines &amp; Workflows</text>
+    <text x="110" y="911" class="cardDesc">Coordinate multi-agent handoffs, deterministic state steps, approval gates &amp; scheduled routines.</text>
+    <rect x="668" y="875" width="88" height="19" rx="9.5" fill="#0C352E" stroke="#34D399" stroke-width="0.7"/>
+    <text x="712" y="888" text-anchor="middle" class="tag" fill="#6EE7B7">MULTI-AGENT</text>
+
+    <!-- 10 -->
+    <rect x="48" y="940" width="720" height="66" rx="9" fill="#0F2126" stroke="#1B4D45" stroke-width="1"/>
+    <rect x="60" y="955" width="36" height="36" rx="8" fill="#34D399"/>
+    <text x="78" y="978" text-anchor="middle" class="num">10</text>
+    <text x="110" y="967" class="cardTitle">Foundry IQ</text>
+    <text x="110" y="987" class="cardDesc">Unified enterprise knowledge layer delivering permission-aware agentic retrieval across org data.</text>
+    <rect x="668" y="951" width="88" height="19" rx="9.5" fill="#0C352E" stroke="#34D399" stroke-width="0.7"/>
+    <text x="712" y="964" text-anchor="middle" class="tag" fill="#6EE7B7">KNOWLEDGE IQ</text>
+  </g>
+
+  <!-- ==================== RIGHT COLUMN (x=816..1568, w=752) ==================== -->
+
+  <!-- DOMAIN 4: Enterprise Knowledge & Retrieval (y=114..294, teal #2DD4BF) -->
+  <g>
+    <rect x="816" y="114" width="752" height="180" rx="12" fill="#0F172A" stroke="#2DD4BF" stroke-width="1.4" stroke-opacity="0.75"/>
+    <path d="M 828 114 H 1556 A 12 12 0 0 1 1568 126 V 148 H 816 V 126 A 12 12 0 0 1 828 114 Z" fill="#0A2B2E"/>
+    <line x1="816" y1="148" x2="1568" y2="148" stroke="#2DD4BF" stroke-width="0.9" stroke-opacity="0.45"/>
+    <text x="834" y="136" class="domTitle" fill="#5EEAD4">DOMAIN 4 · ENTERPRISE KNOWLEDGE &amp; RETRIEVAL</text>
+    <rect x="1434" y="121" width="118" height="20" rx="10" fill="#0E3E42" stroke="#2DD4BF" stroke-width="0.8"/>
+    <text x="1493" y="135" text-anchor="middle" class="domCount" fill="#5EEAD4">COMPONENTS 11–12</text>
+
+    <!-- 11 -->
+    <rect x="832" y="158" width="720" height="58" rx="9" fill="#0E2027" stroke="#184C52" stroke-width="1"/>
+    <rect x="844" y="169" width="36" height="36" rx="8" fill="#2DD4BF"/>
+    <text x="862" y="192" text-anchor="middle" class="num">11</text>
+    <text x="894" y="182" class="cardTitle">Knowledge Bases &amp; RAG</text>
+    <text x="894" y="201" class="cardDesc">Ground answers in trusted SharePoint, Azure SQL, Fabric &amp; enterprise documents with citations.</text>
+    <rect x="1446" y="168" width="94" height="19" rx="9.5" fill="#0B3439" stroke="#2DD4BF" stroke-width="0.7"/>
+    <text x="1493" y="181" text-anchor="middle" class="tag" fill="#5EEAD4">GROUNDING</text>
+
+    <!-- 12 -->
+    <rect x="832" y="224" width="720" height="58" rx="9" fill="#0E2027" stroke="#184C52" stroke-width="1"/>
+    <rect x="844" y="235" width="36" height="36" rx="8" fill="#2DD4BF"/>
+    <text x="862" y="258" text-anchor="middle" class="num">12</text>
+    <text x="894" y="248" class="cardTitle">Hybrid &amp; Vector Retrieval</text>
+    <text x="894" y="267" class="cardDesc">Combine keyword (BM25), vector, hybrid, semantic reranking &amp; multi-query agentic retrieval.</text>
+    <rect x="1446" y="234" width="94" height="19" rx="9.5" fill="#0B3439" stroke="#2DD4BF" stroke-width="0.7"/>
+    <text x="1493" y="247" text-anchor="middle" class="tag" fill="#5EEAD4">AI SEARCH</text>
+  </g>
+
+  <!-- DOMAIN 5: Workspaces, Connections & Prototyping (y=308..576, amber #FBBF24) -->
+  <g>
+    <rect x="816" y="308" width="752" height="268" rx="12" fill="#0F172A" stroke="#FBBF24" stroke-width="1.4" stroke-opacity="0.75"/>
+    <path d="M 828 308 H 1556 A 12 12 0 0 1 1568 320 V 342 H 816 V 320 A 12 12 0 0 1 828 308 Z" fill="#2B210B"/>
+    <line x1="816" y1="342" x2="1568" y2="342" stroke="#FBBF24" stroke-width="0.9" stroke-opacity="0.45"/>
+    <text x="834" y="330" class="domTitle" fill="#FDE68A">DOMAIN 5 · WORKSPACES, CONNECTIONS &amp; PROTOTYPING</text>
+    <rect x="1434" y="315" width="118" height="20" rx="10" fill="#42320F" stroke="#FBBF24" stroke-width="0.8"/>
+    <text x="1493" y="329" text-anchor="middle" class="domCount" fill="#FDE68A">COMPONENTS 13–15</text>
+
+    <!-- 13 -->
+    <rect x="832" y="352" width="720" height="64" rx="9" fill="#1F1C14" stroke="#574316" stroke-width="1"/>
+    <rect x="844" y="366" width="36" height="36" rx="8" fill="#FBBF24"/>
+    <text x="862" y="389" text-anchor="middle" class="num">13</text>
+    <text x="894" y="379" class="cardTitle">Foundry Projects</text>
+    <text x="894" y="399" class="cardDesc">Organize agents, models, files, evaluations, connections &amp; workload-scoped RBAC boundaries.</text>
+    <rect x="1450" y="362" width="90" height="19" rx="9.5" fill="#35280D" stroke="#FBBF24" stroke-width="0.7"/>
+    <text x="1495" y="375" text-anchor="middle" class="tag" fill="#FDE68A">WORKSPACE</text>
+
+    <!-- 14 -->
+    <rect x="832" y="426" width="720" height="64" rx="9" fill="#1F1C14" stroke="#574316" stroke-width="1"/>
+    <rect x="844" y="440" width="36" height="36" rx="8" fill="#FBBF24"/>
+    <text x="862" y="463" text-anchor="middle" class="num">14</text>
+    <text x="894" y="453" class="cardTitle">Connections &amp; Secrets</text>
+    <text x="894" y="473" class="cardDesc">Keyless Entra ID &amp; Key Vault connections to Azure resources, enterprise data, APIs &amp; external tools.</text>
+    <rect x="1450" y="436" width="90" height="19" rx="9.5" fill="#35280D" stroke="#FBBF24" stroke-width="0.7"/>
+    <text x="1495" y="449" text-anchor="middle" class="tag" fill="#FDE68A">ENTRA / KV</text>
+
+    <!-- 15 -->
+    <rect x="832" y="500" width="720" height="64" rx="9" fill="#1F1C14" stroke="#574316" stroke-width="1"/>
+    <rect x="844" y="514" width="36" height="36" rx="8" fill="#FBBF24"/>
+    <text x="862" y="537" text-anchor="middle" class="num">15</text>
+    <text x="894" y="527" class="cardTitle">Playgrounds &amp; Prototyping</text>
+    <text x="894" y="547" class="cardDesc">Experiment rapidly with models, system prompts, agent tools &amp; parameters prior to CI/CD release.</text>
+    <rect x="1450" y="510" width="90" height="19" rx="9.5" fill="#35280D" stroke="#FBBF24" stroke-width="0.7"/>
+    <text x="1495" y="523" text-anchor="middle" class="tag" fill="#FDE68A">SANDBOX</text>
+  </g>
+
+  <!-- DOMAIN 6: Observability, Safety & Governance (y=590..1024, rose #FB7185) -->
+  <g>
+    <rect x="816" y="590" width="752" height="434" rx="12" fill="#0F172A" stroke="#FB7185" stroke-width="1.4" stroke-opacity="0.75"/>
+    <path d="M 828 590 H 1556 A 12 12 0 0 1 1568 602 V 624 H 816 V 602 A 12 12 0 0 1 828 590 Z" fill="#2E131D"/>
+    <line x1="816" y1="624" x2="1568" y2="624" stroke="#FB7185" stroke-width="0.9" stroke-opacity="0.45"/>
+    <text x="834" y="612" class="domTitle" fill="#FDA4AF">DOMAIN 6 · OBSERVABILITY, SAFETY &amp; GOVERNANCE</text>
+    <rect x="1434" y="597" width="118" height="20" rx="10" fill="#471B2A" stroke="#FB7185" stroke-width="0.8"/>
+    <text x="1493" y="611" text-anchor="middle" class="domCount" fill="#FDA4AF">COMPONENTS 16–20</text>
+
+    <!-- 16 -->
+    <rect x="832" y="636" width="720" height="66" rx="9" fill="#231420" stroke="#5A2334" stroke-width="1"/>
+    <rect x="844" y="651" width="36" height="36" rx="8" fill="#FB7185"/>
+    <text x="862" y="674" text-anchor="middle" class="num">16</text>
+    <text x="894" y="663" class="cardTitle">Evaluations</text>
+    <text x="894" y="683" class="cardDesc">Measure quality, groundedness, safety, tool use, task completion &amp; policy compliance in CI and prod.</text>
+    <rect x="1446" y="647" width="94" height="19" rx="9.5" fill="#3B1825" stroke="#FB7185" stroke-width="0.7"/>
+    <text x="1493" y="660" text-anchor="middle" class="tag" fill="#FDA4AF">EVAL GATES</text>
+
+    <!-- 17 -->
+    <rect x="832" y="712" width="720" height="66" rx="9" fill="#231420" stroke="#5A2334" stroke-width="1"/>
+    <rect x="844" y="727" width="36" height="36" rx="8" fill="#FB7185"/>
+    <text x="862" y="750" text-anchor="middle" class="num">17</text>
+    <text x="894" y="739" class="cardTitle">Tracing</text>
+    <text x="894" y="759" class="cardDesc">Capture OpenTelemetry spans across model calls, agent actions, tool calls, retries &amp; latency paths.</text>
+    <rect x="1446" y="723" width="94" height="19" rx="9.5" fill="#3B1825" stroke="#FB7185" stroke-width="0.7"/>
+    <text x="1493" y="736" text-anchor="middle" class="tag" fill="#FDA4AF">OTEL SPANS</text>
+
+    <!-- 18 -->
+    <rect x="832" y="788" width="720" height="66" rx="9" fill="#231420" stroke="#5A2334" stroke-width="1"/>
+    <rect x="844" y="803" width="36" height="36" rx="8" fill="#FB7185"/>
+    <text x="862" y="826" text-anchor="middle" class="num">18</text>
+    <text x="894" y="815" class="cardTitle">Monitoring &amp; AI Operations</text>
+    <text x="894" y="835" class="cardDesc">Track production token usage, latency, failures, quality drift &amp; continuous AI Ops health signals.</text>
+    <rect x="1446" y="799" width="94" height="19" rx="9.5" fill="#3B1825" stroke="#FB7185" stroke-width="0.7"/>
+    <text x="1493" y="812" text-anchor="middle" class="tag" fill="#FDA4AF">AI OPS / SLO</text>
+
+    <!-- 19 -->
+    <rect x="832" y="864" width="720" height="66" rx="9" fill="#231420" stroke="#5A2334" stroke-width="1"/>
+    <rect x="844" y="879" width="36" height="36" rx="8" fill="#FB7185"/>
+    <text x="862" y="902" text-anchor="middle" class="num">19</text>
+    <text x="894" y="891" class="cardTitle">Guardrails, Content Safety &amp; Red Teaming</text>
+    <text x="894" y="911" class="cardDesc">Protect systems via prompt/output filtering, policy controls &amp; automated adversarial red teaming.</text>
+    <rect x="1446" y="875" width="94" height="19" rx="9.5" fill="#3B1825" stroke="#FB7185" stroke-width="0.7"/>
+    <text x="1493" y="888" text-anchor="middle" class="tag" fill="#FDA4AF">SAFETY / RT</text>
+
+    <!-- 20 -->
+    <rect x="832" y="940" width="720" height="66" rx="9" fill="#231420" stroke="#5A2334" stroke-width="1"/>
+    <rect x="844" y="955" width="36" height="36" rx="8" fill="#FB7185"/>
+    <text x="862" y="978" text-anchor="middle" class="num">20</text>
+    <text x="894" y="967" class="cardTitle">Management, Governance &amp; Control Plane</text>
+    <text x="894" y="987" class="cardDesc">Unify projects, deployments, Entra identity, RBAC, Azure Policy, private networking &amp; fleet visibility.</text>
+    <rect x="1446" y="951" width="94" height="19" rx="9.5" fill="#3B1825" stroke="#FB7185" stroke-width="0.7"/>
+    <text x="1493" y="964" text-anchor="middle" class="tag" fill="#FDA4AF">CONTROL PLANE</text>
+  </g>
+
+  <!-- Bottom Takeaway Banner (y=1036..1096) -->
+  <rect x="32" y="1036" width="1536" height="60" rx="10" fill="url(#footerGrad)" stroke="#38BDF8" stroke-width="1.2" stroke-opacity="0.7"/>
+  <rect x="48" y="1051" width="166" height="30" rx="6" fill="#0B3554" stroke="#38BDF8" stroke-width="0.9"/>
+  <text x="131" y="1070" text-anchor="middle" class="footLabel">NUBENETES TAKEAWAY</text>
+  <text x="232" y="1071" class="footText">The model is only one piece of enterprise AI — connect Foundry Projects, Foundry IQ, MCP Toolboxes, OpenTelemetry Tracing, Evaluations &amp; Control Plane policies from Day 1.</text>
+  <text x="1552" y="1071" text-anchor="end" font-size="11" font-weight="700" fill="#64748B">nubenetes.com</text>
+</svg>
