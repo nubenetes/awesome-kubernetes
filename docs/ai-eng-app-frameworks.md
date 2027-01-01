@@ -23,7 +23,7 @@ Deep-dive technical guide for **Pillar 2 of the 2026 AI Engineering Stack**: age
 | **[Google ADK](https://github.com/google/adk-python)** | Python | Code-first deterministic and dynamic agents, native A2A and Vertex AI deploy | Portable multi-agent systems targeting Vertex AI Agent Engine or GKE |
 | **[Microsoft Agent Framework](https://github.com/microsoft/agent-framework)** | Python / .NET | Unifies Semantic Kernel and AutoGen, enterprise Azure AI Foundry integration | Enterprise .NET/Python copilots with Entra ID and OTel telemetry |
 | **[AWS Strands Agents SDK](https://github.com/strands-agents/harness-sdk)** | Python / TS | Model-driven lightweight agent loop with native Bedrock and MCP tooling | Serverless microVM agents on Bedrock AgentCore and Amazon EKS |
-| **[Vercel AI SDK](https://sdk.vercel.ai)** | TypeScript | Unified provider abstraction, React/Next.js streaming UI primitives | Full-stack TypeScript web apps and generative UI interfaces |
+| **[Vercel AI SDK](https://ai-sdk.dev)** | TypeScript | Unified provider abstraction, React/Next.js streaming UI primitives | Full-stack TypeScript web apps and generative UI interfaces |
 
 ## Vector Databases, Hybrid Search and SQL
 
@@ -42,12 +42,12 @@ REST APIs (`16.7%`) and TypeScript (`16.6%`) form the application contract betwe
 
 ## Curated References and Frameworks
 
-- **(2026)** [LangChain and LangGraph Documentation](https://python.langchain.com) 🌟 - Industry-wide Python/TypeScript framework for stateful agent graphs, tool orchestration, and RAG pipelines.
-- **(2026)** [PydanticAI Official Documentation](https://ai.pydantic.dev) 🌟 - Model-agnostic Python agent framework built by the Pydantic team with type-safe outputs and native OTel tracing.
-- **(2026)** [LlamaIndex Documentation](https://docs.llamaindex.ai) 🌟 - Data-framework specializing in document ingestion, agentic RAG workflows, and structured knowledge indexing.
+- **(2026)** [LangChain and LangGraph Documentation](https://docs.langchain.com/oss/python/langchain/overview) 🌟 - Industry-wide Python/TypeScript framework for stateful agent graphs, tool orchestration, and RAG pipelines.
+- **(2026)** [PydanticAI Official Documentation](https://pydantic.dev/docs/ai/overview) 🌟 - Model-agnostic Python agent framework built by the Pydantic team with type-safe outputs and native OTel tracing.
+- **(2026)** [LlamaIndex Documentation](https://developers.llamaindex.ai/llamaparse) 🌟 - Data-framework specializing in document ingestion, agentic RAG workflows, and structured knowledge indexing.
 - **(2026)** [Haystack by deepset](https://haystack.deepset.ai) 🌟 - Modular open-source orchestration framework for production hybrid search and customizable RAG pipelines.
 - **(2026)** [Qdrant Vector Database Documentation](https://qdrant.tech/documentation) 🌟 - High-performance Rust vector search engine supporting hybrid dense/sparse queries and payload filtering.
-- **(2026)** [Model Context Protocol (MCP) Specification](https://modelcontextprotocol.io) 🌟 - Open standard connecting AI applications and agents to external tools, APIs, and data sources.
+- **(2026)** [Model Context Protocol (MCP) Specification](https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro) 🌟 - Open standard connecting AI applications and agents to external tools, APIs, and data sources.
   - **(2026)** [LangGraph Runtime v1.2.25](https://github.com/langchain-ai/langgraph/releases/tag/1.2.25) 🌟 - Fixes live tool-event streaming via stream_mode='tools' and ensures deterministic message ID assignment prior to checkpoint persistence.
   - **(2026)** [LangGraph Runtime v1.2.24](https://github.com/langchain-ai/langgraph/releases/tag/1.2.24) 🌟 - Targeted patch fixing message-clearing sentinel handling in delta reducers and None checkpoint recovery in DeltaChannel.
   - **(2026)** [LangGraph Runtime v1.2.23](https://github.com/langchain-ai/langgraph/releases/tag/1.2.23) 🌟 - Aligns Send-dispatched tool-call state semantics with standard graph edges and eliminates race conditions in dynamic schemas.
