@@ -6,7 +6,7 @@ Operating distributed edge fleets at scale requires a clear boundary between **c
 
 - **Fleet Identity and Attestation**: Workload identity with [SPIFFE and SPIRE](https://spiffe.io/docs/latest/spiffe-about/overview/), mutual TLS (mTLS), and hardware root-of-trust (TPM / Secure Boot).
 - **Connectivity and Mesh**: Encrypted edge-to-cloud tunnels via [WireGuard](https://www.wireguard.com/), private backhaul, and zero-trust edge access via [Cloudflare One](https://developers.cloudflare.com/cloudflare-one/).
-- **Policy and Supply Chain Compliance**: Declarative admission guardrails with [Open Policy Agent (OPA)](https://www.openpolicyagent.org/docs/latest/) and [Kyverno](https://kyverno.io/docs/introduction/), signed container images, and SBOM verification.
+- **Policy and Supply Chain Compliance**: Declarative admission guardrails with [Open Policy Agent (OPA)](https://www.openpolicyagent.org/docslatest/) and [Kyverno](https://kyverno.io/docs/introduction/), signed container images, and SBOM verification.
 
 **Edge Platform Plane (Distributed Runtime and Enablement)** — Delivers lightweight, resilient runtimes, fleet GitOps, and local AI inference capabilities across heterogeneous edge hardware:
 
