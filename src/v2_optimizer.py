@@ -2904,11 +2904,18 @@ class V2VisionEngine:
             "  </a>\n"
             "</div>\n\n"
             f"<div class=\"nb-hero-omnisearch\" role=\"search\" aria-label=\"Portal quick search\" markdown=\"0\">\n"
-            f"  <button type=\"button\" id=\"nb-hero-search-trigger\" class=\"nb-hero-omnisearch__trigger\" aria-label=\"Open global search across all Nubenetes hubs\">\n"
-            f"    <span class=\"nb-hero-omnisearch__icon\" aria-hidden=\"true\">🔍</span>\n"
-            f"    <span class=\"nb-hero-omnisearch__placeholder\">Search {total_v2:,} curated resources, {{{{BP_TOTAL}}}} blueprints &amp; videos…</span>\n"
-            f"    <kbd class=\"nb-hero-omnisearch__kbd\" aria-hidden=\"true\">⌘K</kbd>\n"
-            f"  </button>\n"
+            f"  <div class=\"nb-hero-omnisearch__row\">\n"
+            f"    <button type=\"button\" id=\"nb-hero-search-trigger\" class=\"nb-hero-omnisearch__trigger\" aria-label=\"Open global search across all Nubenetes hubs\">\n"
+            f"      <span class=\"nb-hero-omnisearch__icon\" aria-hidden=\"true\">🔍</span>\n"
+            f"      <span class=\"nb-hero-omnisearch__placeholder\">Search {total_v2:,} curated resources, {{{{BP_TOTAL}}}} blueprints &amp; videos…</span>\n"
+            f"      <kbd class=\"nb-hero-omnisearch__kbd\" aria-hidden=\"true\">⌘K</kbd>\n"
+            f"    </button>\n"
+            f"    <button type=\"button\" id=\"nb-hero-advisor-trigger\" class=\"nb-hero-omnisearch__advisor-btn\" aria-label=\"Ask Nubenetes AI Architect Advisor in any language\" aria-haspopup=\"dialog\" aria-controls=\"nb-advisor-dialog\">\n"
+            f"      <span aria-hidden=\"true\">✨</span>\n"
+            f"      <span>Ask AI Advisor</span>\n"
+            f"      <kbd class=\"nb-hero-omnisearch__kbd\" aria-hidden=\"true\">⌘J</kbd>\n"
+            f"    </button>\n"
+            f"  </div>\n"
             f"  <div class=\"nb-hero-omnisearch__chips\" aria-label=\"Popular searches\">\n"
             f"    <span class=\"nb-hero-omnisearch__hint\">Quick jump:</span>\n"
             f"    <button type=\"button\" class=\"nb-hero-omnisearch__chip\" data-hero-q=\"MCP\">MCP</button>\n"
@@ -2916,6 +2923,13 @@ class V2VisionEngine:
             f"    <button type=\"button\" class=\"nb-hero-omnisearch__chip\" data-hero-q=\"OpenShift 5\">OpenShift 5</button>\n"
             f"    <button type=\"button\" class=\"nb-hero-omnisearch__chip\" data-hero-q=\"Cilium\">Cilium</button>\n"
             f"    <button type=\"button\" class=\"nb-hero-omnisearch__chip\" data-hero-q=\"FinOps\">FinOps</button>\n"
+            f"    <button type=\"button\" class=\"nb-hero-omnisearch__chip nb-hero-omnisearch__chip--ai\" data-advisor-q=\"Compare Cilium vs Calico vs Istio Ambient for production Kubernetes\">✨ Cilium vs Istio</button>\n"
+            f"    <button type=\"button\" class=\"nb-hero-omnisearch__chip nb-hero-omnisearch__chip--ai\" data-advisor-q=\"Recommend an open-source MCP and RAG stack for enterprise AI agents\">✨ MCP &amp; RAG Stack</button>\n"
+            f"    <button type=\"button\" class=\"nb-hero-omnisearch__chip nb-hero-omnisearch__chip--ai\" data-advisor-q=\"We are a small SRE team in Europe exiting VMware under DORA — recommend an Apache-2.0 stack and blueprint\">✨ VMware Exit (EU)</button>\n"
+            f"  </div>\n"
+            f"  <div class=\"nb-hero-omnisearch__ai-pitch\">\n"
+            f"    <span class=\"nb-hero-omnisearch__ai-badge\">✨ New · AI Architect</span>\n"
+            f"    <span>Overwhelmed by {total_v2:,} links? Describe your stack, team size or compliance needs in <strong>any language</strong> for ranked picks, trade-offs &amp; SVG blueprints.</span>\n"
             f"  </div>\n"
             f"</div>\n\n"
             "## Explore the Ecosystem\n\n"
@@ -8577,6 +8591,7 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
                 "llms_full_txt": "https://nubenetes.com/llms-full.txt",
                 "api_index": "https://nubenetes.com/api/index.json",
                 "api_blueprints": "https://nubenetes.com/api/blueprints.json",
+                "api_advisor_index": "https://nubenetes.com/api/advisor-index.json",
                 "api_category_template": "https://nubenetes.com/api/categories/{slug}.json",
                 "v1_archive": "https://nubenetes.com/v1/",
             },
@@ -8599,6 +8614,8 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
             api_json_str,
             f"[API Catalog] Generated {os.path.join(V2_DIR, 'api', 'index.json')} ({len(categories_json)} categories)",
         )
+        from src.v2_advisor_index import write_advisor_index
+        write_advisor_index(V2_DIR, categories_json, blueprints_catalog)
 
     async def _sync_enterprise_navigation(self, data: Dict[str, Dict]) -> bool:
         try:

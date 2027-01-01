@@ -8,6 +8,7 @@
     "llms_full_txt": "https://nubenetes.com/llms-full.txt",
     "api_index": "https://nubenetes.com/api/index.json",
     "api_blueprints": "https://nubenetes.com/api/blueprints.json",
+    "api_advisor_index": "https://nubenetes.com/api/advisor-index.json",
     "api_category_template": "https://nubenetes.com/api/categories/{slug}.json",
     "v1_archive": "https://nubenetes.com/v1/"
   },

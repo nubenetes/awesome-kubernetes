@@ -37,11 +37,18 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
 </div>
 
 <div class="nb-hero-omnisearch" role="search" aria-label="Portal quick search" markdown="0">
-  <button type="button" id="nb-hero-search-trigger" class="nb-hero-omnisearch__trigger" aria-label="Open global search across all Nubenetes hubs">
-    <span class="nb-hero-omnisearch__icon" aria-hidden="true">🔍</span>
-    <span class="nb-hero-omnisearch__placeholder">Search 18,296 curated resources, 133 blueprints &amp; videos…</span>
-    <kbd class="nb-hero-omnisearch__kbd" aria-hidden="true">⌘K</kbd>
-  </button>
+  <div class="nb-hero-omnisearch__row">
+    <button type="button" id="nb-hero-search-trigger" class="nb-hero-omnisearch__trigger" aria-label="Open global search across all Nubenetes hubs">
+      <span class="nb-hero-omnisearch__icon" aria-hidden="true">🔍</span>
+      <span class="nb-hero-omnisearch__placeholder">Search 18,296 curated resources, 133 blueprints &amp; videos…</span>
+      <kbd class="nb-hero-omnisearch__kbd" aria-hidden="true">⌘K</kbd>
+    </button>
+    <button type="button" id="nb-hero-advisor-trigger" class="nb-hero-omnisearch__advisor-btn" aria-label="Ask Nubenetes AI Architect Advisor in any language" aria-haspopup="dialog" aria-controls="nb-advisor-dialog">
+      <span aria-hidden="true">✨</span>
+      <span>Ask AI Advisor</span>
+      <kbd class="nb-hero-omnisearch__kbd" aria-hidden="true">⌘J</kbd>
+    </button>
+  </div>
   <div class="nb-hero-omnisearch__chips" aria-label="Popular searches">
     <span class="nb-hero-omnisearch__hint">Quick jump:</span>
     <button type="button" class="nb-hero-omnisearch__chip" data-hero-q="MCP">MCP</button>
@@ -49,6 +56,13 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
     <button type="button" class="nb-hero-omnisearch__chip" data-hero-q="OpenShift 5">OpenShift 5</button>
     <button type="button" class="nb-hero-omnisearch__chip" data-hero-q="Cilium">Cilium</button>
     <button type="button" class="nb-hero-omnisearch__chip" data-hero-q="FinOps">FinOps</button>
+    <button type="button" class="nb-hero-omnisearch__chip nb-hero-omnisearch__chip--ai" data-advisor-q="Compare Cilium vs Calico vs Istio Ambient for production Kubernetes">✨ Cilium vs Istio</button>
+    <button type="button" class="nb-hero-omnisearch__chip nb-hero-omnisearch__chip--ai" data-advisor-q="Recommend an open-source MCP and RAG stack for enterprise AI agents">✨ MCP &amp; RAG Stack</button>
+    <button type="button" class="nb-hero-omnisearch__chip nb-hero-omnisearch__chip--ai" data-advisor-q="We are a small SRE team in Europe exiting VMware under DORA — recommend an Apache-2.0 stack and blueprint">✨ VMware Exit (EU)</button>
+  </div>
+  <div class="nb-hero-omnisearch__ai-pitch">
+    <span class="nb-hero-omnisearch__ai-badge">✨ New · AI Architect</span>
+    <span>Overwhelmed by 18,296 links? Describe your stack, team size or compliance needs in <strong>any language</strong> for ranked picks, trade-offs &amp; SVG blueprints.</span>
   </div>
 </div>
 

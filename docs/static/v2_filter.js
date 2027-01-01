@@ -411,6 +411,13 @@
             vidLink.textContent = "\uD83C\uDFAC Video Hub";
             actions.appendChild(vidLink);
         }
+        const advBtn = document.createElement("button");
+        advBtn.type = "button";
+        advBtn.className = "nb-search-rescue__btn";
+        advBtn.setAttribute("data-nb-rescue-advisor", "1");
+        advBtn.textContent = "\u2728 Ask AI Advisor";
+        advBtn.addEventListener("click", () => openAdvisorWithLazyLoad({ query: q, autoSubmit: true }));
+        actions.appendChild(advBtn);
         rescue.appendChild(actions);
     }
 
@@ -2925,13 +2932,181 @@
         document.head.appendChild(script);
     }
 
-    // Press Cmd/Ctrl+K anywhere to toggle global search, or "/" outside form inputs
-    // to jump to the local filter box (falling back to global search when absent).
+    function resolveAdvisorScriptSrc() {
+        const filterScript = document.querySelector('script[src*="v2_filter.js"]');
+        const baseSrc = filterScript ? filterScript.getAttribute("src") : "/static/v2_filter.js";
+        return baseSrc.replace("v2_filter.js", "v2_advisor.js");
+    }
+
+    function prefetchAdvisorScript() {
+        if (window.__nbAdvisorPrefetched || window.__nbAdvisorLoaded || window.__nbAdvisorLoading) return;
+        window.__nbAdvisorPrefetched = true;
+        try {
+            const link = document.createElement("link");
+            link.rel = "prefetch";
+            link.as = "script";
+            link.href = resolveAdvisorScriptSrc();
+            document.head.appendChild(link);
+        } catch (_) {}
+    }
+
+    function openAdvisorWithLazyLoad(opts) {
+        const options = opts || {};
+        if (window.NubenetesAdvisor && typeof window.NubenetesAdvisor.open === "function") {
+            window.NubenetesAdvisor.open(options);
+            return;
+        }
+        window.__nbAdvisorPendingOpen = options;
+        if (window.__nbAdvisorLoading) return;
+        window.__nbAdvisorLoading = true;
+        const script = document.createElement("script");
+        script.src = resolveAdvisorScriptSrc();
+        script.async = true;
+        script.onload = function () {
+            window.__nbAdvisorLoaded = true;
+            window.__nbAdvisorLoading = false;
+            if (window.__nbAdvisorPendingOpen && window.NubenetesAdvisor && typeof window.NubenetesAdvisor.open === "function") {
+                const pending = window.__nbAdvisorPendingOpen;
+                window.__nbAdvisorPendingOpen = null;
+                window.NubenetesAdvisor.open(pending);
+            }
+        };
+        script.onerror = function () {
+            window.__nbAdvisorLoading = false;
+        };
+        document.head.appendChild(script);
+    }
+
+    function initAdvisorTriggers() {
+        const pathname = (window.location && window.location.pathname) ? String(window.location.pathname) : "/";
+        if (pathname.startsWith("/v1/")) return;
+
+        // Mount Ask AI trigger in the sticky top header (.md-header__inner) to keep .nb-quicknav strictly 1-row.
+        if (!document.getElementById("nb-advisor-open")) {
+            const headerInner = document.querySelector(".md-header__inner");
+            if (headerInner) {
+                const headerBtn = document.createElement("button");
+                headerBtn.type = "button";
+                headerBtn.id = "nb-advisor-open";
+                headerBtn.className = "nb-header-advisor-btn";
+                headerBtn.setAttribute("aria-label", "Open Nubenetes AI Architect Advisor (Ctrl+J or Cmd+J)");
+                headerBtn.setAttribute("title", "Ask Nubenetes AI Architect in any language — compare tools, licenses, CNCF maturity & SVG blueprints (Cmd/Ctrl+J)");
+                headerBtn.setAttribute("aria-haspopup", "dialog");
+                headerBtn.setAttribute("aria-controls", "nb-advisor-dialog");
+
+                const iconSpan = document.createElement("span");
+                iconSpan.setAttribute("aria-hidden", "true");
+                iconSpan.textContent = "\u2728";
+                const labelSpan = document.createElement("span");
+                labelSpan.className = "nb-header-advisor-btn__label";
+                labelSpan.textContent = "Ask AI";
+                const kbdSpan = document.createElement("kbd");
+                kbdSpan.className = "nb-header-advisor-btn__kbd";
+                kbdSpan.setAttribute("aria-hidden", "true");
+                kbdSpan.textContent = "\u2318J";
+
+                headerBtn.appendChild(iconSpan);
+                headerBtn.appendChild(labelSpan);
+                headerBtn.appendChild(kbdSpan);
+
+                const searchBox = headerInner.querySelector ? headerInner.querySelector(".md-search") : null;
+                if (searchBox && searchBox.parentNode === headerInner && typeof headerInner.insertBefore === "function") {
+                    headerInner.insertBefore(headerBtn, searchBox);
+                } else {
+                    headerInner.appendChild(headerBtn);
+                }
+            }
+        }
+
+        // Mount contextual Ask AI Advisor chip on every V2 Category Hub Intelligence Bar (.v2-cat-intel__stats).
+        const statsBar = document.querySelector(".v2-cat-intel__stats");
+        if (statsBar && !statsBar.querySelector("[data-nb-hub-advisor]")) {
+            const hubAdvBtn = document.createElement("button");
+            hubAdvBtn.type = "button";
+            hubAdvBtn.className = "v2-intel-chip v2-intel-chip--advisor";
+            hubAdvBtn.setAttribute("data-nb-hub-advisor", "1");
+            hubAdvBtn.setAttribute("aria-haspopup", "dialog");
+            hubAdvBtn.setAttribute("aria-controls", "nb-advisor-dialog");
+            hubAdvBtn.setAttribute("title", "Ask Nubenetes AI Architect about this hub in any language");
+            hubAdvBtn.textContent = "\u2728 Ask AI Advisor";
+            const v1Chip = statsBar.querySelector(".v2-intel-v1");
+            if (v1Chip && v1Chip.parentNode === statsBar && typeof statsBar.insertBefore === "function") {
+                statsBar.insertBefore(hubAdvBtn, v1Chip);
+            } else {
+                statsBar.appendChild(hubAdvBtn);
+            }
+        }
+
+        const openBtns = Array.from(document.querySelectorAll("#nb-advisor-open, #nb-hero-advisor-trigger, #nb-guide-advisor-btn, [data-nb-hub-advisor]"));
+        openBtns.forEach(function (btn) {
+            if (btn.dataset.nbAdvisorBound === "1") return;
+            btn.dataset.nbAdvisorBound = "1";
+            btn.addEventListener("pointerenter", prefetchAdvisorScript, { once: true });
+            btn.addEventListener("focusin", prefetchAdvisorScript, { once: true });
+            btn.addEventListener("click", function () {
+                if (btn.id === "nb-guide-advisor-btn") {
+                    const guidePop = document.getElementById("nb-pop-guide");
+                    if (guidePop && typeof guidePop.hidePopover === "function") {
+                        try { guidePop.hidePopover(); } catch (_) {}
+                    }
+                }
+                openAdvisorWithLazyLoad({});
+            });
+        });
+
+        const chips = Array.from(document.querySelectorAll("[data-advisor-q]"));
+        chips.forEach(function (chip) {
+            if (chip.dataset.nbAdvisorBound === "1") return;
+            chip.dataset.nbAdvisorBound = "1";
+            chip.addEventListener("pointerenter", prefetchAdvisorScript, { once: true });
+            chip.addEventListener("focusin", prefetchAdvisorScript, { once: true });
+            chip.addEventListener("click", function () {
+                const q = chip.getAttribute("data-advisor-q") || "";
+                openAdvisorWithLazyLoad({ query: q, autoSubmit: Boolean(q) });
+            });
+        });
+
+        if (window.NubenetesAdvisor && typeof window.NubenetesAdvisor.syncPageContext === "function") {
+            window.NubenetesAdvisor.syncPageContext();
+        }
+
+        try {
+            const href = (window.location && window.location.href) ? String(window.location.href) : "";
+            const search = (window.location && window.location.search) ? String(window.location.search) : "";
+            if (search && search.indexOf("ask=") !== -1 && window.__nbAdvisorLastAskHref !== href) {
+                const params = new URLSearchParams(search);
+                const askQ = (params.get("ask") || "").trim();
+                if (askQ) {
+                    window.__nbAdvisorLastAskHref = href;
+                    openAdvisorWithLazyLoad({ query: askQ, autoSubmit: true });
+                }
+            }
+        } catch (_) {}
+    }
+
+    // Press Cmd/Ctrl+K anywhere to toggle global search, Cmd/Ctrl+J (or Cmd/Ctrl+Shift+K)
+    // to open the AI Architect Advisor, or "/" outside form inputs to jump to local filter.
     function bindSlashShortcutOnce() {
         if (window.__v2SlashShortcutBound) return;
         window.__v2SlashShortcutBound = true;
         document.addEventListener("keydown", function (e) {
-            if ((e.metaKey || e.ctrlKey) && !e.altKey && !e.shiftKey && String(e.key || "").toLowerCase() === "k") {
+            const keyLower = String(e.key || "").toLowerCase();
+            if ((e.metaKey || e.ctrlKey) && !e.altKey && (
+                (!e.shiftKey && keyLower === "j") || (e.shiftKey && keyLower === "k")
+            )) {
+                const pathname = (window.location && window.location.pathname) ? String(window.location.pathname) : "/";
+                if (!pathname.startsWith("/v1/")) {
+                    e.preventDefault();
+                    const dlg = document.getElementById("nb-advisor-dialog");
+                    if (dlg && dlg.open && typeof dlg.close === "function") {
+                        dlg.close();
+                    } else {
+                        openAdvisorWithLazyLoad({});
+                    }
+                    return;
+                }
+            }
+            if ((e.metaKey || e.ctrlKey) && !e.altKey && !e.shiftKey && keyLower === "k") {
                 e.preventDefault();
                 const searchModalToggle = document.getElementById("__search");
                 if (searchModalToggle && searchModalToggle.checked) {
@@ -6597,6 +6772,7 @@
         initLazyVideos();
         openTargetVideoFromHash();
         ensureAiAtlasLoaded();
+        initAdvisorTriggers();
     }
 
     bindTagClicksOnce();

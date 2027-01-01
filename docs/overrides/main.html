@@ -30,6 +30,7 @@
     <span class="nb-quicknav__group">
       <button class="nb-quicknav__link nb-quicknav__btn" popovertarget="nb-pop-guide" type="button">🧭 Portal Guide <span class="nb-quicknav__caret" aria-hidden="true">▾</span></button>
       <div class="nb-quicknav__menu" id="nb-pop-guide" popover>
+        <button class="nb-quicknav__menu-item-btn" id="nb-guide-advisor-btn" type="button" aria-haspopup="dialog" aria-controls="nb-advisor-dialog">✨ AI Architect Advisor (⌘J)</button>
         <a href="/blueprints/">📐 Architecture Blueprints (133)</a>
         <a href="/topic-map/">🗺️ Topic Map</a>
         <a href="/other-awesome-lists/">⭐ Awesome Lists</a>
@@ -313,6 +314,9 @@
 -#}
 {% block extrahead %}
   {{ super() }}
+  {% set _nb_adv = config.extra.advisor if (config.extra and config.extra.advisor) else {} %}
+  <meta name="nb-advisor-endpoint" content="{{ (_nb_adv.endpoint or '') | e }}">
+  <meta name="nb-advisor-max-eur" content="{{ (_nb_adv.max_monthly_eur or '3.00') | e }}">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
