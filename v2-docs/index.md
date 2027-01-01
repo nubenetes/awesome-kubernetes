@@ -132,22 +132,22 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   <div class="nb-premise-2030__header">
     <span class="nb-premise-2030__kicker">Nubenetes 2027–2030 Strategic Premise</span>
     <h2 id="nb-premise-2030-heading" class="nb-premise-2030__title">Generic DevOps Is Splitting Into Four Lanes — Master Two Max, or Fade Into Noise.</h2>
-    <p class="nb-premise-2030__lead">The generalist era of hand-scripting CI YAML and patching drift by ticket is closing. From 2027 to 2030, autonomous agents, declarative control planes, and policy-as-code separate high-leverage Cloud-Native engineering into four distinct disciplines. <strong>Nubenetes is organized around this exact shift:</strong> build deep mastery in <strong>one primary lane</strong> plus <strong>one adjacent multiplier</strong> — and ignore the hype outside your pair.</p>
+    <p class="nb-premise-2030__lead">In 2027, generalist DevOps stops being one job. Autonomous agents, declarative control planes, and policy-as-code split Cloud-Native engineering into four distinct disciplines — and teams hire for one or two of them. <strong>Nubenetes is organized around this exact shift:</strong> go deep in <strong>one primary lane</strong> and stay solid in <strong>one adjacent multiplier</strong>.</p>
   </div>
   <div class="nb-premise-2030__grid">
     <article class="nb-premise-lane nb-premise-lane--cyan">
       <h3 class="nb-premise-lane__title"><span class="nb-premise-lane__num">01</span>AI-Native DevOps</h3>
-      <p class="nb-premise-lane__desc">Governed AI agents and MCP servers execute the pipelines you once scripted by hand. Humans own harness design, eval gates, keyless OIDC limits, and high-risk PR verification.</p>
+      <p class="nb-premise-lane__desc">Governed AI agents and MCP servers execute deploys, rollbacks, and drift remediation you once scripted by hand. Humans set their guardrails — harness design, eval gates, and keyless OIDC limits — and verify high-risk changes.</p>
       <footer class="nb-premise-lane__links"><a href="/cicd/">CI/CD →</a><a href="/ai-agents-mcp/">AI &amp; MCP →</a><a href="/gitops/">GitOps →</a></footer>
     </article>
     <article class="nb-premise-lane nb-premise-lane--teal">
       <h3 class="nb-premise-lane__title"><span class="nb-premise-lane__num">02</span>Platform Engineering</h3>
-      <p class="nb-premise-lane__desc">Build self-service Internal Developer Platforms and Golden Paths so every product team consumes Kubernetes, GPUs, and cloud infra as an API instead of reinventing YAML.</p>
+      <p class="nb-premise-lane__desc">Build self-service Internal Developer Platforms and paved-road Golden Paths so product teams ship on Kubernetes, GPUs, and cloud infra as an API — without waiting on a ticket or reinventing YAML.</p>
       <footer class="nb-premise-lane__links"><a href="/developerportals/">IDP →</a><a href="/crossplane/">Crossplane →</a><a href="/iac/">IaC →</a></footer>
     </article>
     <article class="nb-premise-lane nb-premise-lane--amber">
       <h3 class="nb-premise-lane__title"><span class="nb-premise-lane__num">03</span>SRE &amp; Security-as-Code</h3>
-      <p class="nb-premise-lane__desc">Reliability and policy-as-code become one job: SLO error budgets, eBPF and OTel FinOps, governed AIOps SRE agents, CEL/Kyverno enforcement, SLSA L3, and DORA resilience.</p>
+      <p class="nb-premise-lane__desc">Reliability, security, and compliance-as-code converge into one job owned by one team: SLO error budgets, eBPF and OTel FinOps, governed AIOps SRE agents, CEL/Kyverno enforcement, SLSA L3, and DORA resilience.</p>
       <footer class="nb-premise-lane__links"><a href="/sre/">SRE →</a><a href="/securityascode/">Policy →</a><a href="/monitoring/">OTel →</a></footer>
     </article>
     <article class="nb-premise-lane nb-premise-lane--indigo">
@@ -157,7 +157,7 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
     </article>
   </div>
   <div class="nb-premise-2030__rule">
-    <p class="nb-premise-2030__rule-text"><strong>The Two-Lane Mastery Rule:</strong> Elite 2030 profiles anchor in <strong>two lanes max</strong> (<code>1 primary + 1 adjacent</code>). Chasing zero lanes gets automated; chasing all four creates shallow noise.</p>
+    <p class="nb-premise-2030__rule-text"><strong>The Two-Lane Mastery Rule:</strong> Go deep in <strong>one primary lane</strong> and stay solid in <strong>a second</strong> (<code>2 lanes max</code>). Chasing zero lanes gets automated; trying to cover all four is how you end up covering none.</p>
     <div class="nb-premise-2030__actions">
       <a href="#devops-2030-strategic-blueprint-the-four-specialization-lanes-and-the-two-lane-mastery-rule" class="nb-premise-2030__btn nb-premise-2030__btn--primary">📐 Jump to Open 2030 Blueprint ↓</a>
       <a href="/devops/#architectural-blueprint-devops-2030-the-four-specialization-lanes-and-the-two-lane-mastery-rule" class="nb-premise-2030__btn">📖 Deep Dive &amp; Charter YAML →</a>
