@@ -1,0 +1,306 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A"/>
+      <stop offset="55%" stop-color="#0D1426"/>
+      <stop offset="100%" stop-color="#090E1A"/>
+    </linearGradient>
+    <linearGradient id="hdr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#450A0A"/>
+      <stop offset="45%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#064E3B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#EF4444"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+    <marker id="arrPurple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#C084FC"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FBBF24"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1600" height="1120" fill="url(#bg)"/>
+
+  <!-- HEADER BANNER (y=24..128) -->
+  <rect x="36" y="24" width="1528" height="104" rx="14" fill="url(#hdr)" stroke="#334155" stroke-width="1.5"/>
+  <rect x="36" y="24" width="1528" height="4" rx="2" fill="url(#accent)"/>
+
+  <text x="66" y="52" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.8" font-weight="700" letter-spacing="1.8" fill="#FCA5A5">NUBENETES ARCHITECTURE BLUEPRINT · OPENSHIFT &amp; KUBERNETES · SELF-HOSTED AI SOFTWARE FACTORY v1.1.0</text>
+  <text x="66" y="86" font-family="DejaVu Sans, Arial, sans-serif" font-size="29.5" font-weight="800" fill="#F8FAFC">Self-Hosted AI Software Factory: Per-Epic Sandboxes, OpenShell, Tekton &amp; vLLM</text>
+  <text x="66" y="112" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#CBD5E1"><tspan fill="#94A3B8" font-weight="700">BEFORE:</tspan> ephemeral sandbox per run (lost session, notes &amp; cache)   →   <tspan fill="#6EE7B7" font-weight="700">NOW (v1.1.0):</tspan> 1 persistent sandbox + shared PVC per Epic, zero cross-Epic bleed</text>
+
+  <rect x="1256" y="42" width="280" height="28" rx="14" fill="#1E3A8A" stroke="#60A5FA" stroke-width="1.2"/>
+  <text x="1396" y="60" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#DBEAFE">Tekton · OpenShell · vLLM · OpenCode</text>
+  <rect x="1256" y="78" width="280" height="28" rx="14" fill="#064E3B" stroke="#34D399" stroke-width="1.2"/>
+  <text x="1396" y="96" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#A7F3D0">Zero Agent GitHub Token Boundary</text>
+
+  <!-- COL 1: GITHUB CONTROL PLANE (x=36..292, y=146..732) -->
+  <rect x="36" y="146" width="256" height="586" rx="14" fill="#0F172A" stroke="#64748B" stroke-width="1.6"/>
+  <rect x="36" y="146" width="256" height="38" rx="14" fill="#1E293B"/>
+  <rect x="36" y="170" width="256" height="14" fill="#1E293B"/>
+  <text x="164" y="171" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#F8FAFC">GitHub Control Plane</text>
+
+  <!-- Epic #100 -->
+  <rect x="54" y="202" width="220" height="142" rx="10" fill="#111C33" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="70" y="226" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#7DD3FC">Epic #100  (open)</text>
+  <text x="70" y="244" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#94A3B8">label: requirements · max 3 open</text>
+  <rect x="70" y="256" width="188" height="24" rx="5" fill="#0C4A6E"/>
+  <text x="164" y="272" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="700" fill="#E0F2FE">Task #101 → Pipeline</text>
+  <rect x="70" y="286" width="188" height="22" rx="5" fill="#1E293B"/>
+  <text x="164" y="301" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="10.8" fill="#CBD5E1">Task #102 (queued)</text>
+  <rect x="70" y="313" width="188" height="22" rx="5" fill="#1E293B"/>
+  <text x="164" y="328" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="10.8" fill="#CBD5E1">Task #103 (queued)</text>
+
+  <!-- Epic #200 -->
+  <rect x="54" y="368" width="220" height="132" rx="10" fill="#111C33" stroke="#2DD4BF" stroke-width="1.4"/>
+  <text x="70" y="392" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#5EEAD4">Epic #200  (open)</text>
+  <text x="70" y="410" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#94A3B8">label: requirements · parallel</text>
+  <rect x="70" y="424" width="188" height="28" rx="5" fill="#115E59"/>
+  <text x="164" y="442" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="700" fill="#CCFBF1">Task #201 → Pipeline</text>
+  <rect x="70" y="458" width="188" height="28" rx="5" fill="#115E59"/>
+  <text x="164" y="476" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="700" fill="#CCFBF1">Task #202 → Pipeline</text>
+
+  <!-- GitHub Token / PR Boundary Box -->
+  <rect x="54" y="534" width="220" height="178" rx="10" fill="#052E24" stroke="#10B981" stroke-width="1.4"/>
+  <text x="164" y="562" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.8" font-weight="800" fill="#6EE7B7">Push &amp; Pull Request</text>
+  <text x="164" y="586" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.2" fill="#D1FAE5">Executed ONLY by Tekton</text>
+  <text x="164" y="604" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.2" fill="#D1FAE5">publish step using short-lived</text>
+  <text x="164" y="622" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.2" fill="#D1FAE5">GitHub App token.</text>
+  <line x1="76" y1="638" x2="252" y2="638" stroke="#047857" stroke-width="1"/>
+  <text x="164" y="660" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#FCA5A5">✕ Never by the coding agent</text>
+  <text x="164" y="680" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#A7F3D0">Human approval gates merge</text>
+  <text x="164" y="698" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.2" fill="#6EE7B7">PR close triggers next scan</text>
+
+  <!-- CLUSTER PERIMETER (x=316..1564, y=146..732) -->
+  <rect x="316" y="146" width="1248" height="586" rx="14" fill="#0B1222" stroke="#38BDF8" stroke-width="1.6" stroke-dasharray="8 5"/>
+  <text x="338" y="170" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="800" letter-spacing="1.4" fill="#7DD3FC">KUBERNETES / OPENSHIFT CLUSTER  (SELF-HOSTED · ZERO EXTERNAL LLM DATA LEAKAGE)</text>
+
+  <!-- COL 2: TEKTON PIPELINES + vLLM (x=336..680, y=184..714) -->
+  <rect x="336" y="184" width="344" height="398" rx="12" fill="#0F172A" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="354" y="208" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#DBEAFE">Tekton Pipelines  (ns: agents)</text>
+  <rect x="352" y="220" width="312" height="44" rx="7" fill="#172554" stroke="#60A5FA" stroke-width="1"/>
+  <text x="508" y="239" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#BAE6FD">Route → EventListener (HMAC + CEL)</text>
+  <text x="508" y="255" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.8" fill="#93C5FD">Allow: OWNER / MEMBER / COLLABORATOR · skip forks</text>
+
+  <!-- Track #101 -->
+  <rect x="352" y="280" width="312" height="72" rx="8" fill="#111C33" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="366" y="302" font-family="DejaVu Sans Mono, monospace" font-size="11.2" font-weight="700" fill="#7DD3FC">PipelineRun · Task #101 (Epic #100)</text>
+  <text x="366" y="324" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.4" fill="#CBD5E1">prepare → plan → </text>
+  <rect x="466" y="311" width="54" height="19" rx="4" fill="#581C87" stroke="#C084FC" stroke-width="0.9"/>
+  <text x="493" y="324" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="700" fill="#F3E8FF">agent</text>
+  <text x="526" y="324" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.4" fill="#CBD5E1"> → verify → publish</text>
+  <text x="366" y="343" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.8" fill="#94A3B8">fetch-skills (OCI) · build/test · opens PR</text>
+
+  <!-- Track #201 -->
+  <rect x="352" y="378" width="312" height="72" rx="8" fill="#111C33" stroke="#2DD4BF" stroke-width="1.2"/>
+  <text x="366" y="400" font-family="DejaVu Sans Mono, monospace" font-size="11.2" font-weight="700" fill="#5EEAD4">PipelineRun · Task #201 (Epic #200)</text>
+  <text x="366" y="422" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.4" fill="#CBD5E1">prepare → plan → </text>
+  <rect x="466" y="409" width="54" height="19" rx="4" fill="#581C87" stroke="#C084FC" stroke-width="0.9"/>
+  <text x="493" y="422" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="700" fill="#F3E8FF">agent</text>
+  <text x="526" y="422" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.4" fill="#CBD5E1"> → verify → publish</text>
+  <text x="366" y="441" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.8" fill="#94A3B8">Shares Epic #200 sandbox &amp; PVC volume</text>
+
+  <!-- Track #202 -->
+  <rect x="352" y="468" width="312" height="72" rx="8" fill="#111C33" stroke="#2DD4BF" stroke-width="1.2"/>
+  <text x="366" y="490" font-family="DejaVu Sans Mono, monospace" font-size="11.2" font-weight="700" fill="#5EEAD4">PipelineRun · Task #202 (Epic #200)</text>
+  <text x="366" y="512" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.4" fill="#CBD5E1">prepare → plan → </text>
+  <rect x="466" y="499" width="54" height="19" rx="4" fill="#581C87" stroke="#C084FC" stroke-width="0.9"/>
+  <text x="493" y="512" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="700" fill="#F3E8FF">agent</text>
+  <text x="526" y="512" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.4" fill="#CBD5E1"> → verify → publish</text>
+  <text x="366" y="531" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.8" fill="#94A3B8">Concurrent task reuses warm Maven/npm cache</text>
+
+  <text x="508" y="566" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="700" fill="#93C5FD">+ PR Conflict Scan &amp; Agent Retry CronJobs</text>
+
+  <!-- vLLM GPU Node Box (ns: ai) -->
+  <rect x="336" y="600" width="344" height="114" rx="12" fill="#1E1B4B" stroke="#A855F7" stroke-width="1.6"/>
+  <text x="356" y="628" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#F3E8FF">Model on vLLM  (ns: ai · GPU Node)</text>
+  <text x="356" y="652" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#DDD6FE">• Open-weight coding LLM (e.g., Qwen)</text>
+  <text x="356" y="672" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#DDD6FE">• Continuous batching serves parallel agents</text>
+  <text x="356" y="692" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.2" fill="#C4B5FD">• In-cluster only — zero cloud API tokens</text>
+
+  <!-- Arrows GitHub -> Tekton -->
+  <line x1="274" y1="268" x2="346" y2="306" stroke="#38BDF8" stroke-width="2.2" marker-end="url(#arrBlue)"/>
+  <line x1="274" y1="438" x2="346" y2="414" stroke="#2DD4BF" stroke-width="2.2" marker-end="url(#arrGreen)"/>
+  <line x1="274" y1="472" x2="346" y2="504" stroke="#2DD4BF" stroke-width="2.2" marker-end="url(#arrGreen)"/>
+
+  <!-- COL 3: OPENSHELL GATEWAY (x=702..868, y=184..714) -->
+  <rect x="702" y="184" width="166" height="530" rx="12" fill="#1A1033" stroke="#A855F7" stroke-width="1.6"/>
+  <text x="785" y="218" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="800" fill="#F3E8FF">OpenShell</text>
+  <text x="785" y="238" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#D8B4FE">Gateway</text>
+  <text x="785" y="255" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="9.8" fill="#C4B5FD">ns: openshell</text>
+
+  <rect x="720" y="276" width="130" height="58" rx="8" fill="#3B0764" stroke="#C084FC" stroke-width="1.1"/>
+  <text x="785" y="300" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="800" fill="#F3E8FF">&gt;_</text>
+  <text x="785" y="320" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="#E9D5FF">Epic #100 lookup</text>
+
+  <rect x="720" y="408" width="130" height="72" rx="8" fill="#3B0764" stroke="#C084FC" stroke-width="1.1"/>
+  <text x="785" y="434" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="15" font-weight="800" fill="#F3E8FF">&gt;_</text>
+  <text x="785" y="454" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="#E9D5FF">Epic #200 lookup</text>
+  <text x="785" y="469" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.5" fill="#D8B4FE">reuses live pod</text>
+
+  <text x="785" y="544" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#E9D5FF">Finds or starts</text>
+  <text x="785" y="562" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#E9D5FF">the Epic's</text>
+  <text x="785" y="580" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#E9D5FF">sandbox pod</text>
+  <line x1="726" y1="600" x2="844" y2="600" stroke="#6B21A8" stroke-width="1"/>
+  <text x="785" y="624" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="#C4B5FD">OpenShift Agent</text>
+  <text x="785" y="640" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="#C4B5FD">Sandbox Operator</text>
+  <text x="785" y="664" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.8" fill="#A78BFA">Enforces egress</text>
+  <text x="785" y="680" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="9.8" fill="#A78BFA">on every socket</text>
+
+  <!-- Arrows Tekton -> OpenShell -->
+  <line x1="664" y1="316" x2="716" y2="305" stroke="#C084FC" stroke-width="2" marker-end="url(#arrPurple)"/>
+  <line x1="664" y1="418" x2="716" y2="432" stroke="#C084FC" stroke-width="2" marker-end="url(#arrPurple)"/>
+  <line x1="664" y1="504" x2="716" y2="462" stroke="#C084FC" stroke-width="2" marker-end="url(#arrPurple)"/>
+
+  <!-- COL 4: PER-EPIC AGENT SANDBOXES (x=890..1234, y=184..714) -->
+  <text x="1062" y="205" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="800" fill="#E2E8F0">Agent Sandboxes  (1 Pod / Epic)</text>
+
+  <!-- Sandbox Epic #100 -->
+  <rect x="890" y="220" width="344" height="176" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-width="1.6"/>
+  <rect x="890" y="220" width="344" height="34" rx="12" fill="#0C4A6E"/>
+  <rect x="890" y="240" width="344" height="14" fill="#0C4A6E"/>
+  <text x="908" y="242" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="800" fill="#E0F2FE">Sandbox · Epic #100  (one pod)</text>
+  <rect x="910" y="272" width="304" height="58" rx="8" fill="#172554" stroke="#60A5FA" stroke-width="1.2"/>
+  <text x="1062" y="297" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="800" fill="#BAE6FD">agent #101  (OpenCode)</text>
+  <text x="1062" y="317" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.8" fill="#93C5FD">status: starts · reads/writes /sandbox</text>
+  <text x="1062" y="362" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.8" fill="#94A3B8">No GitHub token · No internet access</text>
+  <text x="1062" y="380" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.4" fill="#7DD3FC">Optional agent: claude-code (same policy)</text>
+
+  <!-- Hourly Scan CronJob -->
+  <rect x="916" y="416" width="292" height="58" rx="29" fill="#451A03" stroke="#FBBF24" stroke-width="1.4"/>
+  <text x="1062" y="442" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="800" fill="#FDE68A">⏱  Hourly Scan CronJob</text>
+  <text x="1062" y="460" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#FCD34D">stops idle sandboxes · keeps PVC intact</text>
+
+  <!-- Sandbox Epic #200 -->
+  <rect x="890" y="492" width="344" height="222" rx="12" fill="#0F172A" stroke="#2DD4BF" stroke-width="1.6"/>
+  <rect x="890" y="492" width="344" height="34" rx="12" fill="#134E4A"/>
+  <rect x="890" y="512" width="344" height="14" fill="#134E4A"/>
+  <text x="908" y="514" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="800" fill="#CCFBF1">Sandbox · Epic #200  (one pod)</text>
+  <rect x="910" y="544" width="304" height="56" rx="8" fill="#0D2824" stroke="#34D399" stroke-width="1.2"/>
+  <text x="1062" y="568" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="800" fill="#D1FAE5">agent #201  (works)</text>
+  <text x="1062" y="587" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#6EE7B7">shares notes &amp; build cache with #202</text>
+  <rect x="910" y="614" width="304" height="56" rx="8" fill="#0D2824" stroke="#34D399" stroke-width="1.2"/>
+  <text x="1062" y="638" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="800" fill="#D1FAE5">agent #202  (works)</text>
+  <text x="1062" y="657" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#6EE7B7">inherits warm Maven/npm cache &amp; context</text>
+  <text x="1062" y="696" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.4" fill="#99F6E4">Single pod survives across tasks until Epic closes</text>
+
+  <!-- Arrows OpenShell -> Sandboxes -->
+  <line x1="850" y1="305" x2="886" y2="305" stroke="#C084FC" stroke-width="2" marker-end="url(#arrPurple)"/>
+  <line x1="850" y1="450" x2="886" y2="575" stroke="#C084FC" stroke-width="2" marker-end="url(#arrPurple)"/>
+
+  <!-- COL 5: SHARED VOLUMES (PVC @ /sandbox) (x=1256..1544, y=184..714) -->
+  <text x="1400" y="205" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="800" fill="#6EE7B7">Shared PVCs  (/sandbox)</text>
+
+  <!-- PVC Epic #100 -->
+  <rect x="1256" y="220" width="288" height="176" rx="12" fill="#052E24" stroke="#10B981" stroke-width="1.6"/>
+  <text x="1400" y="246" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.8" font-weight="800" fill="#A7F3D0">PVC · sandbox-epic-100</text>
+  <rect x="1276" y="262" width="248" height="32" rx="6" fill="#064E3B"/>
+  <text x="1400" y="282" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="11" fill="#D1FAE5">sessions/  (#101)</text>
+  <rect x="1276" y="302" width="248" height="32" rx="6" fill="#064E3B"/>
+  <text x="1400" y="322" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="11" fill="#D1FAE5">notes/     (shared)</text>
+  <rect x="1276" y="342" width="248" height="32" rx="6" fill="#064E3B"/>
+  <text x="1400" y="362" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="11" fill="#D1FAE5">cache/     (Maven, npm)</text>
+
+  <!-- Hard Isolation Barrier -->
+  <rect x="1256" y="424" width="288" height="42" rx="8" fill="#450A0A" stroke="#EF4444" stroke-width="1.5"/>
+  <text x="1400" y="449" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.2" font-weight="800" fill="#FECACA">✕  NOTHING SHARED BETWEEN EPICS</text>
+
+  <!-- PVC Epic #200 -->
+  <rect x="1256" y="492" width="288" height="222" rx="12" fill="#052E24" stroke="#10B981" stroke-width="1.6"/>
+  <text x="1400" y="518" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.8" font-weight="800" fill="#A7F3D0">PVC · sandbox-epic-200</text>
+  <rect x="1276" y="538" width="248" height="40" rx="6" fill="#064E3B"/>
+  <text x="1400" y="562" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="11" fill="#D1FAE5">sessions/  (#201, #202)</text>
+  <rect x="1276" y="588" width="248" height="40" rx="6" fill="#064E3B"/>
+  <text x="1400" y="612" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="11" fill="#D1FAE5">notes/     (shared memory)</text>
+  <rect x="1276" y="638" width="248" height="40" rx="6" fill="#064E3B"/>
+  <text x="1400" y="662" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="11" fill="#D1FAE5">cache/     (Maven, npm)</text>
+  <text x="1400" y="698" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="#6EE7B7">ReadWriteOnce · cleaned on Epic close</text>
+
+  <!-- Arrows Sandboxes <-> PVCs -->
+  <line x1="1234" y1="308" x2="1252" y2="308" stroke="#34D399" stroke-width="2.4" marker-end="url(#arrGreen)"/>
+  <line x1="1234" y1="603" x2="1252" y2="603" stroke="#34D399" stroke-width="2.4" marker-end="url(#arrGreen)"/>
+
+  <!-- BAND 2: OPENSHELL EGRESS POLICY BAR (y=748..872) -->
+  <rect x="36" y="748" width="1528" height="124" rx="14" fill="#0F172A" stroke="#10B981" stroke-width="1.8"/>
+  <rect x="36" y="748" width="1528" height="36" rx="14" fill="#064E3B"/>
+  <rect x="36" y="770" width="1528" height="14" fill="#064E3B"/>
+  <text x="62" y="772" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#ECFDF5">OPENSHELL EGRESS POLICY: THE ONLY WAY OUT  (ns: openshell)</text>
+  <text x="1538" y="772" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#A7F3D0">Identical for every sandbox · What is not on the allow-list is blocked</text>
+
+  <!-- Allowed -->
+  <text x="62" y="809" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.2" font-weight="800" fill="#6EE7B7">ALLOWED:</text>
+  <rect x="148" y="794" width="268" height="32" rx="16" fill="#064E3B" stroke="#34D399" stroke-width="1.2"/>
+  <text x="282" y="814" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#D1FAE5">✓ Model on vLLM (GPU Node)</text>
+
+  <rect x="430" y="794" width="248" height="32" rx="16" fill="#064E3B" stroke="#34D399" stroke-width="1.2"/>
+  <text x="554" y="814" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#D1FAE5">✓ Maven Central (Libraries)</text>
+
+  <rect x="692" y="794" width="252" height="32" rx="16" fill="#064E3B" stroke="#34D399" stroke-width="1.2"/>
+  <text x="818" y="814" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#D1FAE5">✓ npm Registry (Read-Only)</text>
+
+  <!-- Blocked -->
+  <text x="974" y="809" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.2" font-weight="800" fill="#FCA5A5">BLOCKED:</text>
+  <rect x="1062" y="794" width="230" height="32" rx="16" fill="#450A0A" stroke="#EF4444" stroke-width="1.2"/>
+  <text x="1177" y="814" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#FECACA">✕ GitHub (No Token)</text>
+
+  <rect x="1306" y="794" width="232" height="32" rx="16" fill="#450A0A" stroke="#EF4444" stroke-width="1.2"/>
+  <text x="1422" y="814" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#FECACA">✕ Everything Else (Internet)</text>
+
+  <text x="800" y="854" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#94A3B8">Enforced on network connections outside the agent config — even prompt-injected commands cannot bypass OpenShell's allow-list</text>
+
+  <!-- BAND 3: LIFECYCLE STEPPER (y=888..942) -->
+  <rect x="36" y="888" width="1528" height="54" rx="10" fill="#111C33" stroke="#334155" stroke-width="1.3"/>
+  <text x="60" y="920" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.2" font-weight="800" fill="#7DD3FC">LIFECYCLE:</text>
+  <rect x="152" y="901" width="160" height="28" rx="14" fill="#1E3A8A" stroke="#60A5FA" stroke-width="1"/>
+  <text x="232" y="919" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#EFF6FF">1. Start</text>
+  <text x="328" y="920" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#64748B">→</text>
+  <rect x="344" y="901" width="160" height="28" rx="14" fill="#1E293B" stroke="#475569" stroke-width="1"/>
+  <text x="424" y="919" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#E2E8F0">2. Work</text>
+  <text x="520" y="920" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#64748B">→</text>
+  <rect x="536" y="901" width="160" height="28" rx="14" fill="#1E293B" stroke="#475569" stroke-width="1"/>
+  <text x="616" y="919" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#E2E8F0">3. Cut Off</text>
+  <text x="712" y="920" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#64748B">→</text>
+  <rect x="728" y="901" width="160" height="28" rx="14" fill="#1E293B" stroke="#475569" stroke-width="1"/>
+  <text x="808" y="919" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#E2E8F0">4. Continue</text>
+  <text x="904" y="920" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#64748B">→</text>
+  <rect x="920" y="901" width="190" height="28" rx="14" fill="#451A03" stroke="#FBBF24" stroke-width="1"/>
+  <text x="1015" y="919" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#FDE68A">5. Sleep (CronJob)</text>
+  <text x="1126" y="920" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#64748B">→</text>
+  <rect x="1142" y="901" width="160" height="28" rx="14" fill="#1E293B" stroke="#475569" stroke-width="1"/>
+  <text x="1222" y="919" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#E2E8F0">6. Next Task</text>
+  <text x="1318" y="920" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#64748B">→</text>
+  <rect x="1334" y="901" width="206" height="28" rx="14" fill="#064E3B" stroke="#34D399" stroke-width="1"/>
+  <text x="1437" y="919" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#A7F3D0">7. Epic Closed (Teardown)</text>
+
+  <!-- BAND 4: 3 GUARDRAIL CARDS (y=958..1054) -->
+  <rect x="36" y="958" width="492" height="96" rx="12" fill="#052E24" stroke="#10B981" stroke-width="1.3"/>
+  <text x="58" y="986" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="800" fill="#6EE7B7">🛡  Zero-Credential Agent Boundary</text>
+  <text x="58" y="1010" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#D1FAE5">GitHub App token lives exclusively in Tekton's publish</text>
+  <text x="58" y="1030" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#A7F3D0">step — sandboxes cannot push, merge, or exfiltrate repos.</text>
+
+  <rect x="554" y="958" width="492" height="96" rx="12" fill="#172554" stroke="#38BDF8" stroke-width="1.3"/>
+  <text x="576" y="986" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="800" fill="#7DD3FC">💾  Warm Cache &amp; Shared Epic Memory</text>
+  <text x="576" y="1010" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#E0F2FE">One PVC per Epic keeps sessions, notes, and Maven/npm</text>
+  <text x="576" y="1030" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#BAE6FD">caches warm across retries while isolating unrelated Epics.</text>
+
+  <rect x="1072" y="958" width="492" height="96" rx="12" fill="#1E1B4B" stroke="#A78BFA" stroke-width="1.3"/>
+  <text x="1094" y="986" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="800" fill="#DDD6FE">✓  Trust-Boundary Hardening</text>
+  <text x="1094" y="1010" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#E0E7FF">HMAC + CEL author_association filter blocks fork/stranger</text>
+  <text x="1094" y="1030" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#C4B5FD">triggers; every generated PR requires human approval.</text>
+
+  <!-- FOOTER BAR (y=1068..1096) -->
+  <rect x="36" y="1068" width="1528" height="28" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <text x="56" y="1086" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="600" fill="#94A3B8">Nubenetes Architecture Blueprint  ·  AI Software Factory v1.1.0  ·  OpenShift · Kubernetes · Tekton · OpenShell · Agent Sandbox · vLLM</text>
+  <text x="1544" y="1086" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#38BDF8">nubenetes.com/blueprints/</text>
+</svg>

@@ -5553,6 +5553,138 @@ spec:
 </center>
 
 *Cross-Linked Hubs: **Reference Repo [`nubenetes/openshift-4-20-installation-day0-day2`](https://github.com/nubenetes/openshift-4-20-installation-day0-day2)** · [Unified FQDN and 6-Engine Ingress/Mesh Showdown](servicemesh.md#architectural-blueprint-unified-fqdn-the-dual-plane-boundary-trap-and-6-engine-ingress-and-service-mesh-showdown) · [Traefik Proxy v3 vs. Kubernetes Gateway API](kubernetes-networking.md#architectural-blueprint-traefik-proxy-v3-vs-kubernetes-gateway-api-on-red-hat-openshift-and-multi-cloud) · [Istio Service Mesh](istio.md) · [Kubernetes Security in 9 Layers](kubernetes-security.md#architectural-blueprint-kubernetes-security-in-9-layers-defense-in-depth).*
+
+## Architectural Blueprint: Self-Hosted AI Software Factory on Kubernetes and OpenShift (Per-Epic Agent Sandboxes, OpenShell Egress Policy, Tekton and vLLM)
+
+!!! info "100% In-Cluster AI Software Factory (`v1.1.0`) — Per-Epic Persistent Sandboxes, Shared PVC Memory, Default-Deny OpenShell Egress and Zero Agent GitHub Tokens"
+    **[`ai-software-factory` v1.1.0](https://github.com/piomin/ai-software-factory)** (live **[showcase repository](https://github.com/piomin/ai-software-factory-showcase)**) turns GitHub issues, comments, and PR reviews into verified pull requests running entirely inside a **Kubernetes / [OpenShift](https://docs.openshift.com/)** cluster using **[Tekton Triggers](https://tekton.dev/docs/triggers/)**, **[OpenCode](https://opencode.ai/)** (or optional Claude Code), **[vLLM](https://docs.vllm.ai/en/latest/)** on GPU nodes, and **[OpenShell](https://docs.nvidia.com/openshell/about/overview)** sandboxes managed by the **[Agent Sandbox operator](https://github.com/kubernetes-sigs/agent-sandbox)**. Its `v1.1.0` architecture upgrades from ephemeral per-run sandboxes to **one persistent sandbox pod and shared `/sandbox` PVC per Epic issue** — keeping sessions, notes, and Maven/npm caches warm across retries and parallel sub-tasks while strictly isolating separate Epics.
+
+<center markdown="1">
+
+[![Self-Hosted AI Software Factory v1.1.0 on Kubernetes and OpenShift: Per-Epic Persistent Sandboxes, OpenShell Egress Policy, Tekton and vLLM by Nubenetes](/images/nubenetes_ai_software_factory_k8s_openshift_openshell_tekton_vllm.svg)](/images/nubenetes_ai_software_factory_k8s_openshift_openshell_tekton_vllm.svg)
+
+</center>
+
+### 1. Before (`v1.0`) vs. Now (`v1.1.0`) — Per-Epic Persistent Sandbox Evolution
+
+| Capability | Before (`v1.0` Ephemeral Runs) | Now (`v1.1.0` Per-Epic Persistent Sandbox) |
+| :--- | :--- | :--- |
+| **Sandbox Scope** | Every pipeline run spawned a brand-new sandbox pod and destroyed it on exit | **One persistent sandbox pod per `requirements` Epic issue** shared by all its child task runs |
+| **Agent Memory and Notes** | Sessions and task notes were discarded whenever a run timed out or finished | Stored on the Epic's **[PersistentVolumeClaim](https://kubernetes.io/docs/concepts/storage/persistent-volumes/)** at `/sandbox` (`sessions/` + shared `notes/`) |
+| **Build Dependency Cache** | Cold `Maven` / `npm` downloads on every single task run | Warm shared `cache/` directory on `/sandbox` cuts build/verify latency across retries and sub-tasks |
+| **Cross-Epic Isolation** | Isolated per run | **Hard isolation per Epic** — separate sandbox pod and separate `ReadWriteOnce` PVC; nothing shared between Epics |
+| **Idle Resource Control** | Pods exited immediately after each run | **Hourly scan `CronJob`** scales/stops idle sandboxes while keeping the Epic's PVC intact until Epic closure |
+
+### 2. Four Event-Driven Tekton Pipelines and Security Gates
+
+| Pipeline | Trigger Event | 7-Stage Flow and Automation Scope | Hard Trust Gate |
+| :--- | :--- | :--- | :--- |
+| **`issue-agent`** | `issues` / `opened` | `print-event → fetch-skills (OCI) → prepare → plan → agent → verify → publish` (posts plan comment, opens PR) | `author_association` in `OWNER` / `MEMBER` / `COLLABORATOR` or the factory GitHub App; skips `manual` / `requirements` labels |
+| **`issue-comment-agent`** | Issue comment starting with `@ai` | Answers technical questions or plans, branches, implements, verifies, and opens a PR | Ignores bots, forks, and closed issues; human approval required for merge |
+| **`pr-comment-agent`** | PR review or review comment | Reads full PR conversation, applies requested fixes to the PR branch, verifies, and replies | Same CEL `author_association` filter + Tekton `publish` holds the short-lived GitHub App token |
+| **`requirements-agent`** | Hourly `requirements-scan` `CronJob` | Compares open `requirements` Epic issues against repo code and creates dependency-ordered task issues (**max 3 open**) | Paired with `agent-retry` and `pr-conflict-scan` CronJobs for resilient unattended orchestration |
+
+### 3. OpenShell Sandbox Egress Policy (Default-Deny Boundary)
+
+| Destination | Policy Decision | Operational Purpose |
+| :--- | :--- | :--- |
+| **Model on `vLLM` (`ns: ai`, GPU node)** | **ALLOWED** | Private in-cluster LLM inference with continuous batching — zero external LLM API traffic |
+| **Maven Central** | **ALLOWED** | Read-only Java/Spring Boot library resolution into `/sandbox/cache` |
+| **npm Registry (Read-Only)** | **ALLOWED** | Read-only frontend dependency resolution into `/sandbox/cache` |
+| **GitHub (`api.github.com` / `git`)** | **BLOCKED** | Coding agent holds **zero GitHub token**; only Tekton's `publish` step pushes branches and opens PRs |
+| **Everything Else (Internet / Internal Services)** | **BLOCKED** | Enforced on the network connection outside the agent config — even prompt-injected commands fail closed |
+
+### 4. Placeholder-Only Manifests (Per-Epic PVC, OpenShell Egress and Tekton CEL Gate)
+
+```yaml
+# 1. Per-Epic persistent volume (separate PVC per Epic — zero cross-Epic sharing)
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: sandbox-epic-100
+  namespace: openshell
+  labels:
+    app.kubernetes.io/part-of: ai-software-factory
+    factory.example.com/epic-issue: "100"
+spec:
+  accessModes:
+    - ReadWriteOnce
+  resources:
+    requests:
+      storage: 10Gi
+---
+# 2. Illustrative OpenShell default-deny egress allow-list (identical across sandboxes; GitHub omitted)
+apiVersion: openshell.example.com/v1alpha1
+kind: SandboxEgressPolicy
+metadata:
+  name: coding-agent-default-deny
+  namespace: openshell
+spec:
+  defaultAction: deny
+  allow:
+    - host: vllm-service.ai.svc.cluster.local
+      port: 8000
+      protocol: http
+    - host: repo.maven.apache.org
+      port: 443
+      protocol: https
+      methods: ["GET", "HEAD"]
+    - host: registry.npmjs.org
+      port: 443
+      protocol: https
+      methods: ["GET", "HEAD"]
+```
+
+```yaml
+# 3. Tekton EventListener CEL interceptor blocking forks, strangers, and unauthorized labels
+apiVersion: triggers.tekton.dev/v1beta1
+kind: EventListener
+metadata:
+  name: github-factory-listener
+  namespace: agents
+spec:
+  triggers:
+    - name: issue-opened-trigger
+      interceptors:
+        - ref:
+            name: github
+          params:
+            - name: secretRef
+              value:
+                secretName: github-webhook-secret-placeholder
+                secretKey: secretToken
+            - name: eventTypes
+              value: ["issues"]
+        - ref:
+            name: cel
+          params:
+            - name: filter
+              value: >-
+                body.action == 'opened' &&
+                body.issue.state == 'open' &&
+                body.sender.type != 'Bot' &&
+                body.issue.author_association in ['OWNER', 'MEMBER', 'COLLABORATOR'] &&
+                !body.issue.labels.exists(l, l.name in ['manual', 'requirements'])
+```
+
+*What to Notice (Production Pitfalls and Guardrails):*
+
+1. **Public Repo Prompt Injection via Issue Triggers:** Never wire a webhook straight into an agent without HMAC validation and a strict CEL `author_association` allow-list (`OWNER`, `MEMBER`, `COLLABORATOR`) — otherwise any stranger opening an issue on a public repo can execute tasks on your GPU nodes.
+2. **Cross-Epic State Bleed and Orphaned PVCs:** Sharing one giant PVC across unrelated Epics leaks context, notes, and conflicting branch artifacts between workstreams. Keep one PVC per Epic and automate PVC cleanup when the Epic closes.
+3. **Unbounded Cache Bloat on Long-Lived Epics:** Persistent `Maven`/`npm` caches save minutes per run, but long-lived Epics with multiple dependency upgrades can fill small `ReadWriteOnce` volumes. Cap quotas and alert above `80%` PVC usage.
+4. **Never Give the Coding Agent a GitHub Push Token:** Agent-level deny rules only match command prefixes. Enforce network-level **OpenShell** default-deny egress (`GitHub` blocked) and keep the short-lived **GitHub App** installation token strictly inside Tekton's `publish` step.
+5. **GPU Starvation Without Concurrency Caps:** Running parallel coding agents against one GPU node saturates VRAM quickly. Combine **[vLLM](https://docs.vllm.ai/en/latest/)** continuous batching with a `ResourceQuota` on `ns: agents` and the max-3-open-tasks rule in `requirements-agent`.
+
+### Official Documentation and Reference Repositories
+
+- **[`piomin/ai-software-factory` (GitHub)](https://github.com/piomin/ai-software-factory)** — Self-hosted AI Software Factory (`v1.1.0`) source repository: Tekton pipelines, CronJobs, OpenShell policies, OCI skills, and sandbox operator wiring.
+- **[`piomin/ai-software-factory-showcase` (GitHub)](https://github.com/piomin/ai-software-factory-showcase)** — Live multi-module Spring Boot + Vue 3 showcase repository demonstrating issue-to-PR delivery with `AGENTS.md` and `kubeconform` validation.
+- **[NVIDIA OpenShell Overview](https://docs.nvidia.com/openshell/about/overview)** · **[Kubernetes Agent Sandbox (`kubernetes-sigs/agent-sandbox`)](https://github.com/kubernetes-sigs/agent-sandbox)** — Isolated sandbox pod lifecycle and network-enforced egress control.
+- **[Tekton Documentation](https://tekton.dev/docs/)** · **[Tekton Triggers](https://tekton.dev/docs/triggers/)** — Kubernetes-native CI pipelines, HMAC verification, and CEL webhook interceptors.
+- **[vLLM Documentation](https://docs.vllm.ai/en/latest/)** · **[OpenCode](https://opencode.ai/)** — High-throughput continuous-batching GPU inference and terminal coding agent runtime.
+- **[Red Hat OpenShift Documentation](https://docs.openshift.com/)** · **[Kubernetes Persistent Volumes](https://kubernetes.io/docs/concepts/storage/persistent-volumes/)** — Cluster platform, Routes, RBAC, and `ReadWriteOnce` PVC persistence.
+
+*Cross-Linked Hubs:* [Post-Scrum Methodologies and AI Software Factories](project-management-methodology.md#architectural-blueprint-post-scrum-methodologies-and-role-evolution-for-ai-agent-teams) · [From Agile SDLC to ADLC](project-management-methodology.md#architectural-blueprint-from-agile-sdlc-to-agentic-development-lifecycle-adlc-the-5-level-progression-closed-loop-artifact-chain-and-risk-tiered-autonomy) · [AI Inference Serving and GPU Scheduling on Kubernetes](ai-eng-infra-cloud.md#architectural-blueprint-ai-inference-serving-and-gpu-scheduling-on-kubernetes) · [Human-in-the-Loop PR Review With GitHub Copilot CLI](git.md#architectural-blueprint-human-in-the-loop-pr-review-with-github-copilot-cli-agents-review-first-humans-verify-last) · [Red Hat OpenShift 4.20 Data Plane Evolution](openshift.md#architectural-blueprint-red-hat-openshift-420-data-plane-evolution-ovn-kubernetes-gateway-api-and-istio-ambient-mesh).
 """,
     "servicemesh.md": """## Architectural Blueprint: Unified FQDN, the Dual-Plane Boundary Trap and 6-Engine Ingress and Service Mesh Showdown
 

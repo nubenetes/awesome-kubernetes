@@ -4,15 +4,15 @@ okf_version: "0.3"
 name: "Nubenetes Visual Architecture Blueprints Gallery"
 trust: verified
 freshness: active
-description: "Interactive visual catalog of all 124 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints across 51 Category Hubs."
+description: "Interactive visual catalog of all 125 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints across 51 Category Hubs."
 search:
   boost: 3
 ---
 
 # Visual Architecture Blueprints Gallery
 
-!!! info "124 Original Dark-Slate Vector Architecture Blueprints Across 8 Balanced Domain Tracks and 51 Category Hubs"
-    Browse and filter all **124 Nubenetes vector SVG blueprints** by **Cloud**, **Engineering Role**, **Category Hub**, or **Track** — switch between the visual **Grid** and **Compact** index, or click any diagram to zoom, pan, and step through filtered blueprints with `← / →`. Every card links straight to its full **Category Deep Dive** and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
+!!! info "125 Original Dark-Slate Vector Architecture Blueprints Across 8 Balanced Domain Tracks and 51 Category Hubs"
+    Browse and filter all **125 Nubenetes vector SVG blueprints** by **Cloud**, **Engineering Role**, **Category Hub**, or **Track** — switch between the visual **Grid** and **Compact** index, or click any diagram to zoom, pan, and step through filtered blueprints with `← / →`. Every card links straight to its full **Category Deep Dive** and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
 
 <div class="nb-bp-gallery" markdown="0">
 <div class="nb-bp-gallery-controls">
@@ -34,7 +34,7 @@ search:
 <option value="5">5. Infrastructure as Code, GitOps and Platform Engineering (20)</option>
 <option value="6">6. Observability and AIOps (12)</option>
 <option value="7">7. APIs, Messaging, Streaming and Enterprise Integration (15)</option>
-<option value="8">8. AI-Era Delivery, Methodologies and Engineering Roles (12)</option>
+<option value="8">8. AI-Era Delivery, Methodologies and Engineering Roles (13)</option>
 </select>
 </div>
 <div class="v2-sort-group">
@@ -72,6 +72,7 @@ search:
 <option value="kubernetes-storage">Kubernetes Storage (2)</option>
 <option value="kubernetes-troubleshooting">Kubernetes Troubleshooting (2)</option>
 <option value="mlops">MLOps (2)</option>
+<option value="openshift">OpenShift (2)</option>
 <option value="ai-eng-infra-cloud">AI Engineering: Cloud &amp; Kubernetes (1)</option>
 <option value="ansible">Ansible (1)</option>
 <option value="lakehouse-data-platforms">Cloud Data Platforms &amp; Open Lakehouse (1)</option>
@@ -87,7 +88,6 @@ search:
 <option value="kubernetes-backup-migrations">Kubernetes Backup &amp; Migrations (1)</option>
 <option value="managed-kubernetes-in-public-cloud">Managed Kubernetes (Public Cloud) (1)</option>
 <option value="nutanix">Nutanix Cloud Platform, AHV &amp; NKP (1)</option>
-<option value="openshift">OpenShift (1)</option>
 <option value="rancher">Rancher (1)</option>
 <option value="serverless">Serverless (1)</option>
 <option value="snowflake">Snowflake AI Data Cloud (1)</option>
@@ -101,21 +101,21 @@ search:
 </div>
 <div class="nb-bp-pill-toolbar" role="toolbar" focusgroup="toolbar wrap" aria-label="Filter blueprints by Cloud, Role, or Format">
 <div class="nb-bp-facet-group" role="group" aria-label="All and Cloud Ecosystems">
-<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">124</span></button>
+<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">125</span></button>
 <span class="nb-bp-facet-label" aria-hidden="true">Cloud:</span>
-<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; CNCF" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; CNCF</span><span class="v2-pill-count">88</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; CNCF" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; CNCF</span><span class="v2-pill-count">89</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Azure" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Azure</span><span class="v2-pill-count">57</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="AWS" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">AWS</span><span class="v2-pill-count">28</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="EU Sovereign &amp; On-Prem" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">EU Sovereign &amp; On-Prem</span><span class="v2-pill-count">29</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="EU Sovereign &amp; On-Prem" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">EU Sovereign &amp; On-Prem</span><span class="v2-pill-count">30</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="GCP" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">GCP</span><span class="v2-pill-count">18</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Multi-Cloud &amp; Agnostic" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Multi-Cloud &amp; Agnostic</span><span class="v2-pill-count">7</span></button>
 </div>
 <div class="nb-bp-facet-group" role="group" aria-label="Engineering Roles">
 <span class="nb-bp-facet-label" aria-hidden="true">Role:</span>
-<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; SRE" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; SRE</span><span class="v2-pill-count">91</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Platform &amp; IaC" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Platform &amp; IaC</span><span class="v2-pill-count">77</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; SRE" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; SRE</span><span class="v2-pill-count">92</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Platform &amp; IaC" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Platform &amp; IaC</span><span class="v2-pill-count">78</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">72</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">54</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">55</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="FinOps &amp; Strategy" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">FinOps &amp; Strategy</span><span class="v2-pill-count">31</span></button>
 </div>
 <div class="nb-bp-facet-group" role="group" aria-label="Highlights and Companion Assets">
@@ -124,13 +124,13 @@ search:
 <button type="button" class="nb-bp-pill" data-bp-filter="Homepage Showcase" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">🏠 Homepage</span><span class="v2-pill-count">23</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Multi-Diagram" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">🖼️ Multi-SVG</span><span class="v2-pill-count">14</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Has Companion Video" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">📺 Video Series</span><span class="v2-pill-count">14</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Has GitHub Repo" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">🐙 GitHub Repo</span><span class="v2-pill-count">15</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="GitHub Personal Repo" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">👤 GitHub Personal Repo</span><span class="v2-pill-count">4</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Has GitHub Repo" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">🐙 GitHub Repo</span><span class="v2-pill-count">16</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="GitHub Personal Repo" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">👤 GitHub Personal Repo</span><span class="v2-pill-count">5</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Medium Personal Article" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">✍️ Medium Personal Article</span><span class="v2-pill-count">3</span></button>
 </div>
 </div>
 <div class="v2-filter-stats">
-<span class="v2-stats-summary" role="status" aria-live="polite">Showing <strong id="nb-bp-visible">124</strong> of <strong>124</strong> blueprints</span>
+<span class="v2-stats-summary" role="status" aria-live="polite">Showing <strong id="nb-bp-visible">125</strong> of <strong>125</strong> blueprints</span>
 <button type="button" id="nb-bp-reset" class="v2-reset-btn" hidden>Reset filters</button>
 </div>
 </div>
@@ -141,7 +141,7 @@ search:
 </div>
 <div id="nb-bp-toc" class="nb-bp-toc" hidden>
 <div class="nb-bp-toc__header">
-<span class="nb-bp-toc__heading">Tracks &amp; Hubs <span id="nb-bp-toc-total" class="nb-bp-toc__total">124</span></span>
+<span class="nb-bp-toc__heading">Tracks &amp; Hubs <span id="nb-bp-toc-total" class="nb-bp-toc__total">125</span></span>
 <div class="nb-bp-toc__tools">
 <button type="button" id="nb-bp-toc-reset" class="nb-bp-toc__tool-btn nb-bp-toc__tool-btn--reset" hidden>Reset</button>
 <button type="button" id="nb-bp-toc-expand" class="nb-bp-toc__tool-btn" aria-expanded="false">Expand all</button>
@@ -261,7 +261,7 @@ search:
 <div class="nb-bp-toc__group" data-toc-track-group="8">
 <div class="nb-bp-toc__track-row">
 <button type="button" class="nb-bp-toc__toggle" data-bp-toc-toggle="8" aria-expanded="false" aria-controls="nb-bp-toc-cats-8" aria-label="Toggle Track 8 category hubs">&#9656;</button>
-<a href="#track-8" class="nb-bp-toc__track-link" data-bp-toc-track="8"><span class="nb-bp-toc__num">8.</span><span class="nb-bp-toc__label">AI-Era Delivery, Methodologies and Engineering Roles</span><span class="nb-bp-toc__count" data-toc-track-count="8">12</span></a>
+<a href="#track-8" class="nb-bp-toc__track-link" data-bp-toc-track="8"><span class="nb-bp-toc__num">8.</span><span class="nb-bp-toc__label">AI-Era Delivery, Methodologies and Engineering Roles</span><span class="nb-bp-toc__count" data-toc-track-count="8">13</span></a>
 </div>
 <ul id="nb-bp-toc-cats-8" class="nb-bp-toc__cats" data-toc-cats="8" hidden>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="project-management-methodology" data-bp-toc-cat-track="8" aria-pressed="false" title="Filter Track 8 by Project Management Methodology (3)"><span class="nb-bp-toc__cat-label">Project Management Methodology</span><span class="nb-bp-toc__count" data-toc-cat-count="8:project-management-methodology">3</span></button></li>
@@ -271,6 +271,7 @@ search:
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="forward-deployed-engineering" data-bp-toc-cat-track="8" aria-pressed="false" title="Filter Track 8 by Forward Deployed Engineering (FDE) (1)"><span class="nb-bp-toc__cat-label">Forward Deployed Engineering (FDE)</span><span class="nb-bp-toc__count" data-toc-cat-count="8:forward-deployed-engineering">1</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="interview-questions" data-bp-toc-cat-track="8" aria-pressed="false" title="Filter Track 8 by Interview Questions (1)"><span class="nb-bp-toc__cat-label">Interview Questions</span><span class="nb-bp-toc__count" data-toc-cat-count="8:interview-questions">1</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="mlops" data-bp-toc-cat-track="8" aria-pressed="false" title="Filter Track 8 by MLOps (1)"><span class="nb-bp-toc__cat-label">MLOps</span><span class="nb-bp-toc__count" data-toc-cat-count="8:mlops">1</span></button></li>
+<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="openshift" data-bp-toc-cat-track="8" aria-pressed="false" title="Filter Track 8 by OpenShift (1)"><span class="nb-bp-toc__cat-label">OpenShift</span><span class="nb-bp-toc__count" data-toc-cat-count="8:openshift">1</span></button></li>
 </ul>
 </div>
 </div>
@@ -308,6 +309,7 @@ search:
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="kubernetes-storage" aria-pressed="false" title="Filter all tracks by Kubernetes Storage (2)"><span class="nb-bp-toc__cat-label">Kubernetes Storage</span><span class="nb-bp-toc__count" data-toc-global-cat-count="kubernetes-storage">2</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="kubernetes-troubleshooting" aria-pressed="false" title="Filter all tracks by Kubernetes Troubleshooting (2)"><span class="nb-bp-toc__cat-label">Kubernetes Troubleshooting</span><span class="nb-bp-toc__count" data-toc-global-cat-count="kubernetes-troubleshooting">2</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="mlops" aria-pressed="false" title="Filter all tracks by MLOps (2)"><span class="nb-bp-toc__cat-label">MLOps</span><span class="nb-bp-toc__count" data-toc-global-cat-count="mlops">2</span></button></li>
+<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="openshift" aria-pressed="false" title="Filter all tracks by OpenShift (2)"><span class="nb-bp-toc__cat-label">OpenShift</span><span class="nb-bp-toc__count" data-toc-global-cat-count="openshift">2</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="ai-eng-infra-cloud" aria-pressed="false" title="Filter all tracks by AI Engineering: Cloud &amp; Kubernetes (1)"><span class="nb-bp-toc__cat-label">AI Engineering: Cloud &amp; Kubernetes</span><span class="nb-bp-toc__count" data-toc-global-cat-count="ai-eng-infra-cloud">1</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="ansible" aria-pressed="false" title="Filter all tracks by Ansible (1)"><span class="nb-bp-toc__cat-label">Ansible</span><span class="nb-bp-toc__count" data-toc-global-cat-count="ansible">1</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="lakehouse-data-platforms" aria-pressed="false" title="Filter all tracks by Cloud Data Platforms &amp; Open Lakehouse (1)"><span class="nb-bp-toc__cat-label">Cloud Data Platforms &amp; Open Lakehouse</span><span class="nb-bp-toc__count" data-toc-global-cat-count="lakehouse-data-platforms">1</span></button></li>
@@ -323,7 +325,6 @@ search:
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="kubernetes-backup-migrations" aria-pressed="false" title="Filter all tracks by Kubernetes Backup &amp; Migrations (1)"><span class="nb-bp-toc__cat-label">Kubernetes Backup &amp; Migrations</span><span class="nb-bp-toc__count" data-toc-global-cat-count="kubernetes-backup-migrations">1</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="managed-kubernetes-in-public-cloud" aria-pressed="false" title="Filter all tracks by Managed Kubernetes (Public Cloud) (1)"><span class="nb-bp-toc__cat-label">Managed Kubernetes (Public Cloud)</span><span class="nb-bp-toc__count" data-toc-global-cat-count="managed-kubernetes-in-public-cloud">1</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="nutanix" aria-pressed="false" title="Filter all tracks by Nutanix Cloud Platform, AHV &amp; NKP (1)"><span class="nb-bp-toc__cat-label">Nutanix Cloud Platform, AHV &amp; NKP</span><span class="nb-bp-toc__count" data-toc-global-cat-count="nutanix">1</span></button></li>
-<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="openshift" aria-pressed="false" title="Filter all tracks by OpenShift (1)"><span class="nb-bp-toc__cat-label">OpenShift</span><span class="nb-bp-toc__count" data-toc-global-cat-count="openshift">1</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="rancher" aria-pressed="false" title="Filter all tracks by Rancher (1)"><span class="nb-bp-toc__cat-label">Rancher</span><span class="nb-bp-toc__count" data-toc-global-cat-count="rancher">1</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="serverless" aria-pressed="false" title="Filter all tracks by Serverless (1)"><span class="nb-bp-toc__cat-label">Serverless</span><span class="nb-bp-toc__count" data-toc-global-cat-count="serverless">1</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="snowflake" aria-pressed="false" title="Filter all tracks by Snowflake AI Data Cloud (1)"><span class="nb-bp-toc__cat-label">Snowflake AI Data Cloud</span><span class="nb-bp-toc__count" data-toc-global-cat-count="snowflake">1</span></button></li>
@@ -2818,7 +2819,7 @@ search:
 </div>
 </section>
 <section id="track-8" class="nb-bp-track-section" data-track-section="8" tabindex="-1">
-<h2>Track 8: AI-Era Delivery, Methodologies and Engineering Roles <span class="nb-bp-track-count">12</span></h2>
+<h2>Track 8: AI-Era Delivery, Methodologies and Engineering Roles <span class="nb-bp-track-count">13</span></h2>
 <div class="nb-bp-grid">
 <article class="nb-bp-card" id="devops-2030-strategic-blueprint-the-four-specialization-lanes-and-the-two-lane-mastery-rule" data-track="8" data-cat="devops" data-tags="Kubernetes &amp; CNCF|Platform &amp; IaC|Kubernetes &amp; SRE|AI &amp; MLOps|Security &amp; Governance|FinOps &amp; Strategy|Flagship Open|Homepage Showcase" data-svgs="/images/nubenetes_devops_2030_four_lanes_architecture.svg" data-bp-title="DevOps 2030 Strategic Blueprint: The Four Specialization Lanes and the Two-Lane Mastery Rule" data-deep-url="/devops/#architectural-blueprint-devops-2030-the-four-specialization-lanes-and-the-two-lane-mastery-rule" data-home-url="/#devops-2030-strategic-blueprint-the-four-specialization-lanes-and-the-two-lane-mastery-rule" data-search="DevOps 2030 Strategic Blueprint: The Four Specialization Lanes and the Two-Lane Mastery Rule Unfolded 2030 Premise · 4 Specialization Lanes · Two-Lane Mastery Rule · Zero Ticket-Ops The generalist era of hand-scripting CI Bash, copy-pasting Helm YAML, and chasing ticket queues is ending. Between 2027 and 2030, autonomous agents, declarative control planes, and policy-as-code split Cloud-Native operations into four specialized... AI-Era Delivery, Methodologies and Engineering Roles DevOps devops Kubernetes &amp; CNCF Platform &amp; IaC Kubernetes &amp; SRE AI &amp; MLOps Security &amp; Governance FinOps &amp; Strategy Flagship Open Homepage Showcase ">
 <a class="nb-bp-card__visual" href="/images/nubenetes_devops_2030_four_lanes_architecture.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: DevOps 2030 Strategic Blueprint: The Four Specialization Lanes and the Two-Lane Mastery Rule"><img class="nb-bp-card__img" src="/images/nubenetes_devops_2030_four_lanes_architecture.svg" alt="DevOps 2030 Strategic Blueprint: The Four Specialization Lanes and the Two-Lane Mastery Rule" width="1600" height="1120" loading="lazy" decoding="async" /></a>
@@ -2889,6 +2890,29 @@ search:
 <div class="nb-bp-card__actions">
 <a class="nb-bp-card__action" href="/project-management-methodology/#architectural-blueprint-from-agile-sdlc-to-agentic-development-lifecycle-adlc-the-5-level-progression-closed-loop-artifact-chain-and-risk-tiered-autonomy">📖 Deep Dive</a>
 <a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_sdlc_to_adlc_5_level_progression_artifact_chain.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" id="self-hosted-ai-software-factory-on-kubernetes-and-openshift-per-epic-persistent-sandboxes-openshell-egress-policy-tekton-and-vllm" data-track="8" data-cat="openshift" data-tags="EU Sovereign &amp; On-Prem|Kubernetes &amp; CNCF|Platform &amp; IaC|Kubernetes &amp; SRE|AI &amp; MLOps|Has GitHub Repo|GitHub Personal Repo" data-svgs="/images/nubenetes_ai_software_factory_k8s_openshift_openshell_tekton_vllm.svg" data-bp-title="Self-Hosted AI Software Factory on Kubernetes and OpenShift: Per-Epic Persistent Sandboxes, OpenShell Egress Policy, Tekton and vLLM" data-deep-url="/openshift/#architectural-blueprint-self-hosted-ai-software-factory-on-kubernetes-and-openshift-per-epic-agent-sandboxes-openshell-egress-policy-tekton-and-vllm" data-home-url="/#ai-era-delivery-methodologies-and-engineering-roles" data-search="Self-Hosted AI Software Factory on Kubernetes and OpenShift: Per-Epic Persistent Sandboxes, OpenShell Egress Policy, Tekton and vLLM OpenShift &amp; K8s · AI Software Factory v1.1.0 · Per-Epic Sandbox &amp; PVC · OpenShell Policy · Tekton · vLLM · OpenCode ai-software-factory v1.1.0 (showcase repo) turns GitHub issues/comments/PR reviews into PRs inside Kubernetes / OpenShift with Tekton Triggers, OpenCode, in-cluster vLLM, and OpenShell sandboxes. v1.1.0 introduces one persistent sandbox pod + shared... AI-Era Delivery, Methodologies and Engineering Roles OpenShift openshift EU Sovereign &amp; On-Prem Kubernetes &amp; CNCF Platform &amp; IaC Kubernetes &amp; SRE AI &amp; MLOps Has GitHub Repo GitHub Personal Repo https://github.com/piomin/ai-software-factory https://github.com/piomin/ai-software-factory-showcase personal repo">
+<a class="nb-bp-card__visual" href="/images/nubenetes_ai_software_factory_k8s_openshift_openshell_tekton_vllm.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: Self-Hosted AI Software Factory on Kubernetes and OpenShift: Per-Epic Persistent Sandboxes, OpenShell Egress Policy, Tekton and vLLM"><img class="nb-bp-card__img" src="/images/nubenetes_ai_software_factory_k8s_openshift_openshell_tekton_vllm.svg" alt="Self-Hosted AI Software Factory on Kubernetes and OpenShift: Per-Epic Persistent Sandboxes, OpenShell Egress Policy, Tekton and vLLM" width="1600" height="1120" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<button type="button" class="nb-bp-card__cat-chip" data-bp-cat-jump="openshift" title="Filter blueprints in OpenShift">📂 OpenShift</button>
+<span class="nb-bp-card__badge">OpenShift &amp; K8s · AI Software Factory v1.1.0 · Per-Epic Sandbox &amp; PVC · OpenShell Policy · Tekton · vLLM · OpenCode</span>
+</div>
+<h3 class="nb-bp-card__title">Self-Hosted AI Software Factory on Kubernetes and OpenShift: Per-Epic Persistent Sandboxes, OpenShell Egress Policy, Tekton and vLLM</h3>
+<p class="nb-bp-card__summary">ai-software-factory v1.1.0 (showcase repo) turns GitHub issues/comments/PR reviews into PRs inside Kubernetes / OpenShift with Tekton Triggers, OpenCode, in-cluster vLLM, and OpenShell sandboxes. v1.1.0 introduces one persistent sandbox pod + shared...</p>
+<div class="nb-bp-card__tags">
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="EU Sovereign &amp; On-Prem" title="Toggle filter: EU Sovereign &amp; On-Prem">EU Sovereign &amp; On-Prem</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Kubernetes &amp; CNCF" title="Toggle filter: Kubernetes &amp; CNCF">Kubernetes &amp; CNCF</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Platform &amp; IaC" title="Toggle filter: Platform &amp; IaC">Platform &amp; IaC</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Kubernetes &amp; SRE" title="Toggle filter: Kubernetes &amp; SRE">Kubernetes &amp; SRE</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="AI &amp; MLOps" title="Toggle filter: AI &amp; MLOps">AI &amp; MLOps</button>
+</div>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/openshift/#architectural-blueprint-self-hosted-ai-software-factory-on-kubernetes-and-openshift-per-epic-agent-sandboxes-openshell-egress-policy-tekton-and-vllm">📖 Deep Dive</a>
+<a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_ai_software_factory_k8s_openshift_openshell_tekton_vllm.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+<a class="nb-bp-card__action" href="https://github.com/piomin/ai-software-factory" target="_blank" rel="noopener noreferrer">🐙 Repo ↗</a>
 </div>
 </div>
 </article>
