@@ -90,7 +90,7 @@
 
 </center>
 
-> **Architectural Blueprint — Azure Observability Skills Plugin in VS Code &amp; GitHub Copilot**: Available on the **[Azure Skills Marketplace (`GitHub-Copilot-for-Azure`)](https://github.com/microsoft/GitHub-Copilot-for-Azure)** ([Ignite 2026 Announcement](https://techcommunity.microsoft.com/blog/appsonazureblog/announcing-azure-observability-skills-plugin-at-ignite-2026/4573940)), this plugin brings in-flow troubleshooting directly into **[GitHub Copilot in VS Code](https://code.visualstudio.com/docs/copilot/overview)** on top of **[Azure Monitor](https://learn.microsoft.com/en-us/azure/azure-monitor/overview)**, **[Application Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview)**, **[Log Analytics](https://learn.microsoft.com/en-us/azure/azure-monitor/logs/log-analytics-overview)**, **[Container Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/containers/container-insights-overview)**, **[Azure MCP Server](https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/overview)**, and **[Microsoft Foundry](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview)** guidance — removing manual skill/MCP/KQL assembly across a closed **`Detect → Investigate → Remediate → Validate`** recovery loop under full RBAC control.
+> **Architectural Blueprint — Azure Observability Skills Plugin in VS Code &amp; GitHub Copilot**: Available on the **[Azure Skills Marketplace (`GitHub-Copilot-for-Azure`)](https://github.com/microsoft/GitHub-Copilot-for-Azure)** ([Ignite 2026 Announcement](https://techcommunity.microsoft.com/blog/appsonazureblog/announcing-azure-observability-skills-plugin-at-ignite-2026/4573940)), this plugin brings in-flow troubleshooting directly into **[GitHub Copilot in VS Code](https://code.visualstudio.com/docs/copilot/overview)** on top of **[Azure Monitor](https://learn.microsoft.com/en-us/azure/azure-monitor/fundamentals/overview)**, **[Application Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview)**, **[Log Analytics](https://learn.microsoft.com/en-us/azure/azure-monitor/logs/log-analytics-overview)**, **[Container Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/containers/kubernetes-monitoring-overview)**, **[Azure MCP Server](https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/overview)**, and **[Microsoft Foundry](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview)** guidance — removing manual skill/MCP/KQL assembly across a closed **`Detect → Investigate → Remediate → Validate`** recovery loop under full RBAC control.
 
 <center markdown="1">
 
@@ -117,7 +117,7 @@
 > **2026+ Nubenetes Architectural Blueprint — Google Cloud Gemini Cloud Assist**: Multi-agent SRE lifecycle spanning Application Design Center (`ADC → Terraform`), ranked source-linked **[Investigations](https://docs.cloud.google.com/cloud-assist/investigations)**, **[Proactive Alert and Cost Optimization Agents](https://docs.cloud.google.com/cloud-assist/proactive-cost-optimization)** (Private Preview for Premium Support), Two-Mode Identity (**End-User IAM** vs. dedicated **Agent Identity** service account), **VPC Service Controls**, Cloud Audit Logs, and **MCP Agents-as-Tools** (`ask_cloud_assist`, `design_infra`, `investigate_issue`). Explore the **[V2 Gemini Cloud Assist Blueprint](/monitoring/#architectural-blueprint-google-cloud-gemini-cloud-assist-for-multi-agent-sre-and-proactive-operations)** · **[30-Part Video Masterclass (`PLfkep3Pg5NfA`)](https://www.youtube.com/playlist?list=PLfkep3Pg5NfA)** · **[Official GCP Docs](https://cloud.google.com/products/gemini/cloud-assist)**.
 
   - [Monitoring Distributed Systems - Google SRE Book](https://sre.google/sre-book/monitoring-distributed-systems) 🌟 - This chapter from the Google SRE book provides fundamental principles and best practices for building robust monitoring and alerting systems within distributed environments. It outlines guidelines on what constitutes an actionable alert that should interrupt a human and strategies for handling less critical issues.
-  - [Monitor your Azure cloud estate - Cloud Adoption Framework](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/manage/monitor) - *(Related to azure topic)*
+  - [Monitor your Azure cloud estate - Cloud Adoption Framework](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/management/monitor) - *(Related to azure topic)*
 
 - [Wikipedia: Application Performance Index](https://en.wikipedia.org/wiki/Apdex)
 - [Observability vs Monitoring](https://middleware.io/blog/observability-vs-monitoring)
@@ -155,7 +155,7 @@
 - [thenewstack.io: CI Observability for Effective Change Management 🌟](https://thenewstack.io/ci-observability-for-effective-change-management)
 - [thenewstack.io: Monitor Your Containers with Sysdig](https://thenewstack.io/monitor-your-containers-with-sysdig)
 - [thenewstack.io: Applying Basic vs. Advanced Monitoring Techniques](https://thenewstack.io/applying-basic-vs-advanced-monitoring-techniques)
-- [cloudforecast.io: cAdvisor and Kubernetes Monitoring Guide 🌟](https://cloudforecast.io/blog/cadvisor-and-kubernetes-monitoring-guide)
+- [cloudforecast.io: cAdvisor and Kubernetes Monitoring Guide 🌟](https://www.cloudforecast.io/blog/cadvisor-and-kubernetes-monitoring-guide)
 - [hmh.engineering: Musings on microservice observability!](https://hmh.engineering/musings-on-microservice-observability-f7052ac42f04)
 - [stackoverflow.blog: Observability is key to the future of software (and your DevOps career)](https://stackoverflow.blog/2021/09/08/observability-is-key-to-the-future-of-software-and-your-devops-career) Observability platforms enable you to easily figure out what’s happening with every request and to identify the cause of issues fast. Learning the principles of observability and OpenTelemetry will set you apart from the crowd and provide you with a skill set that will be in increasing demand as more companies perform cloud migrations.
 - [forbes.com: Who Should Own The Job Of Observability In DevOps?](https://www.forbes.com/councils/forbestechcouncil/2021/09/03/who-should-own-the-job-of-observability-in-devops/?streamIndex=0)
@@ -299,7 +299,6 @@ OpenShift Cluster Monitoring components cannot be extended since they are read o
     - [dzone: Kibana Tutorial: Part 2 - Creating Visualizations](https://logz.io/blog/kibana-tutorial-2)
 - [dzone: Getting Started With Kibana Advanced Searches](https://dzone.com/articles/getting-started-with-kibana-advanced-searches)
 - [dzone: Kibana Hacks: 5 Tips and Tricks](https://dzone.com/articles/kibana-hacks-5-tips-and-tricks)
-- [juanonlab.com: Dashboards de Kibana](https://www.juanonlab.com/blog/es/dashboards-de-kibana)
 - [dev.to: Beginner's guide to understanding the relevance of your search with Elasticsearch and Kibana](https://dev.to/lisahjung/beginner-s-guide-to-understanding-the-relevance-of-your-search-with-elasticsearch-and-kibana-29n6)
 
 ## Prometheus and Grafana Interactive Learning
@@ -316,7 +315,6 @@ OpenShift Cluster Monitoring components cannot be extended since they are read o
 - [amazon.com: Stepping up for a truly open source Elasticsearch](https://aws.amazon.com/blogs/opensource/stepping-up-for-a-truly-open-source-elasticsearch)
 - [Store NGINX access logs in Elasticsearch with Logging operator 🌟](https://banzaicloud.com/docs/one-eye/logging-operator/quickstarts/es-nginx) This guide describes how to collect application and container logs in Kubernetes using the Logging operator, and how to send them to Elasticsearch.
     - [Rancher Logging Operator 🌟](https://rancher.com/docs/rancher/v2.x/en/logging/v2.5)
-- [blog.streammonkey.com: How We Serverlessly Migrated 1.58 Billion Elasticsearch Documents](https://blog.streammonkey.com/how-we-serverlessly-migrated-1-58-billion-elasticsearch-documents-33ad3d0d7c4f)
 - [youtube: ELK for beginners - by XavkiEn 🌟](https://www.youtube.com/playlist?list=PLWZKNB9waqIX00uj5q4nX_TOFiX3if1z3)
 - [blog.bigdataboutique.com: Tuning Elasticsearch: The Ideal Java Heap Size](https://bigdataboutique.com/blog/tuning-elasticsearch-the-ideal-java-heap-size-2toq2j)
 - [javatechonline.com: How To Monitor Spring Boot Microservices Using ELK Stack?](https://javatechonline.com/how-to-monitor-spring-boot-microservices-using-elk-stack)
@@ -435,7 +433,7 @@ done
 - [Debugging Java Applications On OpenShift and Kubernetes](https://www.redhat.com/en/blog/debugging-java-applications-on-openshift-kubernetes)
 - [Remote Debugging of Java Applications on OpenShift](https://www.redhat.com/en/blog/remote-debugging-java-applications-openshift)
 - [VisualVM: JVisualVM to an Openshift pod](https://fedidat.com/250-jvisualvm-openshift-pod)
-- [redhat.com: How do I analyze a Java heap dump?](https://access.redhat.com/solutions/18301)
+- [redhat.com: How do I analyze a Java heap dump?](https://access.redhat.com/kb/18301)
 
 ## Distributed Tracing. OpenTelemetry and Jaeger
 
@@ -494,7 +492,6 @@ done
 - [Dzone: Zipkin vs. Jaeger: Getting Started With Tracing](https://dzone.com/articles/zipkin-vs-jaeger-getting-started-with-tracing) Learn about Zipkin and Jaeger, how they work to add request tracing to your logging routine, and how to choose which one is the right fit for you.
 - [opensource.com: Distributed tracing in a microservices world](https://opensource.com/article/18/9/distributed-tracing-microservices-world) What is distributed tracing and why is it so important in a microservices environment?
 - [opensource.com: 3 open source distributed tracing tools](https://opensource.com/article/18/9/distributed-tracing-tools) Find performance issues quickly with these tools, which provide a graphical view of what's happening across complex software systems.
-- [newrelic.com: OpenTracing, OpenCensus, OpenTelemetry, and New Relic (Best overview of OpenTelemetry)](https://newrelic.com/blog/dem/opentelemetry-opentracing-opencensus)
 - There’s no OpenTelemetry UI, instead Jaeger UI (or any APM like Dynatrace or New Relic) can be used as “Tracing backend + Visualization frontend + Data mining platform” of OpenTelemetry API/SDK.
 - [thenewstack.io: Tracing: Why Logs Aren’t Enough to Debug Your Microservices 🌟](https://thenewstack.io/tracing-why-logs-arent-enough-to-debug-your-microservices)
 
@@ -546,7 +543,7 @@ done
 - [dzone.com: 14 best performance testing tools and APM solutions](https://dzone.com/articles/14-best-performance-testing-tools-and-apm-solution)
 - Exception Tracking:
     - [sentry.io](https://sentry.io/welcome/)
-    - **(2026)** [LogBrew](https://logbrew.co) - Hosted observability tool for error tracking, logs, metrics, and distributed tracing. Errors are grouped into issues, and each issue links to its stack trace, logs, trace, release, and affected users. It ingests OTLP logs, traces, and metrics from any OpenTelemetry SDK or Collector, so a cluster that already runs the Collector can export to it without a new agent. A hosted MCP server and CLI let AI coding agents read the same issues and logs.
+    - **(2026)** [LogBrew](https://logbrew.co/en) - Hosted observability tool for error tracking, logs, metrics, and distributed tracing. Errors are grouped into issues, and each issue links to its stack trace, logs, trace, release, and affected users. It ingests OTLP logs, traces, and metrics from any OpenTelemetry SDK or Collector, so a cluster that already runs the Collector can export to it without a new agent. A hosted MCP server and CLI let AI coding agents read the same issues and logs.
     - APMs like Dynatrace, etc.
 - APM Tools:
     - [datadoghq.com](https://www.datadoghq.com)
@@ -554,7 +551,7 @@ done
     - [honeycomb.io](https://www.honeycomb.io)
     - [lightstep.com](https://lightstep.com)
     - [skywalking.apache.org 🌟](https://skywalking.apache.org)
-        - [tetrate.io: SkyWalking 8.4 provides infrastucture monitoring for VMs](https://tetrate.io/blog/27835-revision-v1)
+        - [tetrate.io: SkyWalking 8.4 provides infrastucture monitoring for VMs](https://tetrate.io/blog/skywalking-8-4)
         - [thenewstack.io: End-User Tracing in a SkyWalking-Observed Browser](https://thenewstack.io/end-user-tracing-in-a-skywalking-observed-browser)
     - [AppDynamics 🌟](https://www.splunk.com/en_us/appdynamics-joins-splunk.html?301=appdynamics)
     - [New Relic 🌟](https://newrelic.com)
@@ -584,10 +581,10 @@ done
 
 ### Dynatrace APM
 
-- [adictosaltrabajo.com: Monitorización y análisis de rendimiento de aplicaciones con Dynatrace APM](https://adictosaltrabajo.com/2016/10/26/monitorizacion-y-analisis-de-rendimiento-de-aplicaciones-con-dynatrace)
+- [adictosaltrabajo.com: Monitorización y análisis de rendimiento de aplicaciones con Dynatrace APM](https://beyondtechnotes.com/2016/10/26/monitorizacion-y-analisis-de-rendimiento-de-aplicaciones-con-dynatrace)
 - [dynatrace.com: openshift monitoring](https://www.dynatrace.com/hub/detail/red-hat-openshift)
 - [dynatrace.com: Dynatrace monitoring for Kubernetes and OpenShift](https://www.dynatrace.com/technologies/kubernetes-monitoring)
-- [dynatrace.com: Deploy OneAgent on OpenShift Container Platform](https://docs.dynatrace.com/docs/ingest-from/setup-on-container-platforms/kubernetes/legacy/deploy-oneagent-operator-openshift-legacy)
+- [dynatrace.com: Deploy OneAgent on OpenShift Container Platform](https://docs.dynatrace.com/latest/ingest/setup-on-container-platforms/kubernetes/deploy-oneagent-operator-openshift-legacy)
 - [Successful Kubernetes Monitoring – Three Pitfalls to Avoid](https://www.dynatrace.com/news/blog/what-is-kubernetes-2)
 - [My Dynatrace proof of concept 🌟](https://github.com/nubenetes/awesome-kubernetes/blob/master/pdf/dynatrace_demo.pdf)
 - [Tutorial: Guide to automated SRE-driven performance engineering 🌟](https://www.dynatrace.com/news/blog/guide-to-automated-sre-driven-performance-engineering-analysis)
@@ -645,7 +642,7 @@ OpenShift 3|Prometheus JMX Exporter|**Grafana Dashboard not available**, [ref1](
 
 ## Krossboard Converged Kubernetes usage analytics
 
-- [Krossboard](https://krossboard.app) All in one single place, Krossboard tracks the usage of all your clusters over time, it helps forecast capacity scale up/down, thereby enabling you to easily anticipate and master operations costs.
+- [Krossboard](https://github.com/krossboard) All in one single place, Krossboard tracks the usage of all your clusters over time, it helps forecast capacity scale up/down, thereby enabling you to easily anticipate and master operations costs.
 - [Krossboard: A centralized usage analytics approach for multiple Kubernetes](https://rodrigue-chakode.medium.com/in-search-of-converged-usage-analytics-for-multiple-managed-kubernetes-c5108cb7f0e1)
 
 ## Instana APM
@@ -654,7 +651,6 @@ OpenShift 3|Prometheus JMX Exporter|**Grafana Dashboard not available**, [ref1](
 
 ## Monitoring Etcd
 
-- [rancher.com: Monitor Etcd with Prometheus and Grafana using Rancher](https://www.suse.com/c/rancher_blog/monitor-etcd-with-prometheus-and-grafana-using-rancher)
 
 ## Zabbix
 
@@ -675,14 +671,13 @@ OpenShift 3|Prometheus JMX Exporter|**Grafana Dashboard not available**, [ref1](
 - [OS Query](https://github.com/osquery/osquery) SQL powered operating system instrumentation, monitoring, and analytics.
 - [Glances](https://github.com/nicolargo/glances) Glances an Eye on your system. A top/htop alternative for GNU/Linux, BSD, Mac OS and Windows operating systems. It is written in Python and uses libraries to grab information from your system. It is based on an open architecture where developers can add new plugins or exports modules.
 - [TDengine](https://github.com/taosdata/TDengine) is an open-sourced big data platform under GNU AGPL v3.0, designed and optimized for the Internet of Things (IoT), Connected Cars, Industrial IoT, and IT Infrastructure and Application Monitoring.
-- [stackpulse.com: Automated Kubernetes Pod Restarting Analysis with StackPulse](https://stackpulse.com/blog/automated-kubernetes-pod-restarting-analysis-with-stackpulse)
 - [Checkly](https://www.checklyhq.com) is the API & E2E monitoring platform for the modern stack: programmable, flexible and loving JavaScript.
     - [hashicorp.com: Monitoring as Code with Terraform Cloud and Checkly](https://www.hashicorp.com/blog/monitoring-as-code-with-terraform-cloud-and-checkly)
 - [network-king.net: IoT use in healthcare grows but has some pitfalls](https://network-king.net/iot-use-in-healthcare-grows-but-has-its-pitfalls)
 - [Zebrium](https://www.zebrium.com) Monitoring detects problems, Zebrium finds root cause
 Resolve your software incidents 10x faster
 - [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) A fancy self-hosted monitoring tool. Uptime Kuma is an open source monitoring tool that can be used to monitor the service uptime along with few other stats like Ping Status, Avg. Response time, uptime etc.
-- [fclairamb/solidping](https://github.com/fclairamb/solidping) Open-source uptime and synthetic monitoring in Go: 40+ check types including Kubernetes and gRPC, private agents, status pages, Helm chart.
+- [fclairamb/solidping](https://github.com/solidping/solidping) Open-source uptime and synthetic monitoring in Go: 40+ check types including Kubernetes and gRPC, private agents, status pages, Helm chart.
 - [Nightingale: Self-hosted alerting engine for existing metrics, logs, and databases](https://github.com/ccfos/nightingale) - Apache-2.0 alerting engine that evaluates PromQL, log, and SQL rules against data sources you already run, including Prometheus, VictoriaMetrics, Elasticsearch, Loki, and ClickHouse. Events can be muted, subscribed, label-rewritten, and routed through conditional notification pipelines to Slack, PagerDuty, Discord, email, Telegram, and webhooks. Official site: https://n9e.io/
 
 ## Other Awesome Lists
