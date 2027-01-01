@@ -349,6 +349,14 @@
 
 ### OpenShift GitOps
 
+> **Visual Architecture Blueprint (OpenShift GitOps 1.23):** Red Hat promotes **Amazon EKS, Azure AKS, and Google GKE to GA** via an official OCI Helm chart (`registry.redhat.io`, no OLM required), rebases on **Argo CD 3.6** (Server-Side Diff default for `ServerSideApply=true`, OCI ApplicationSet generators, virtual-scrolling Resources Explorer), expands **Argo CD Agent** (Self-Registration GA, custom labels, hot-reloadable TLS, runtime-switchable debug, SPIFFE/SPIRE Tech Preview), and previews **OpenShift Lightspeed** AI-assisted root-cause diagnosis. Official release notes: **[What's New in OpenShift GitOps 1.23 (Red Hat Developer)](https://developers.redhat.com/blog/2026/12/17/whats-new-openshift-gitops-123)**.
+
+<center markdown="1">
+
+[![Red Hat OpenShift GitOps 1.23: Multi-Cloud Kubernetes GA (EKS, AKS, GKE), Argo CD Agent, Argo CD 3.6 and OpenShift Lightspeed AI Diagnosis by Nubenetes](/images/nubenetes_openshift_gitops_123_multicloud_argocd_agent_lightspeed.svg)](/images/nubenetes_openshift_gitops_123_multicloud_argocd_agent_lightspeed.svg)
+
+</center>
+
 - [blog.openshift.com: Introduction to GitOps with OpenShift](https://www.redhat.com/en/blog/introduction-to-gitops-with-openshift)
 - [learn.openshift.com: GitOps introduction](https://learn.openshift.com/introduction/gitops-introduction)
 - [blog.openshift.com: is it too late to integrate GitOps?](https://www.redhat.com/en/blog/is-it-too-late-to-integrate-gitops)

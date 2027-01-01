@@ -4,15 +4,15 @@ okf_version: "0.3"
 name: "Nubenetes Visual Architecture Blueprints Gallery"
 trust: verified
 freshness: active
-description: "Interactive visual catalog of all 121 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints across 51 Category Hubs."
+description: "Interactive visual catalog of all 122 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints across 51 Category Hubs."
 search:
   boost: 3
 ---
 
 # Visual Architecture Blueprints Gallery
 
-!!! info "121 Original Dark-Slate Vector Architecture Blueprints Across 8 Balanced Domain Tracks and 51 Category Hubs"
-    Browse and filter all **121 Nubenetes vector SVG blueprints** by **Cloud**, **Engineering Role**, **Category Hub**, or **Track** — switch between the visual **Grid** and **Compact** index, or click any diagram to zoom, pan, and step through filtered blueprints with `← / →`. Every card links straight to its full **Category Deep Dive** and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
+!!! info "122 Original Dark-Slate Vector Architecture Blueprints Across 8 Balanced Domain Tracks and 51 Category Hubs"
+    Browse and filter all **122 Nubenetes vector SVG blueprints** by **Cloud**, **Engineering Role**, **Category Hub**, or **Track** — switch between the visual **Grid** and **Compact** index, or click any diagram to zoom, pan, and step through filtered blueprints with `← / →`. Every card links straight to its full **Category Deep Dive** and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
 
 <div class="nb-bp-gallery" markdown="0">
 <div class="nb-bp-gallery-controls">
@@ -31,7 +31,7 @@ search:
 <option value="2">2. Autoscaling, Cloud Container Platforms and Kubernetes Networking (11)</option>
 <option value="3">3. Kubernetes Virtualization, Multi-Cluster, Storage and Resilience (16)</option>
 <option value="4">4. AI Engineering, Agentic Architectures and RAG (20)</option>
-<option value="5">5. Infrastructure as Code, GitOps and Platform Engineering (19)</option>
+<option value="5">5. Infrastructure as Code, GitOps and Platform Engineering (20)</option>
 <option value="6">6. Observability and AIOps (12)</option>
 <option value="7">7. APIs, Messaging, Streaming and Enterprise Integration (15)</option>
 <option value="8">8. AI-Era Delivery, Methodologies and Engineering Roles (11)</option>
@@ -45,13 +45,13 @@ search:
 <option value="ai-agents-mcp">AI Agents &amp; MCP (10)</option>
 <option value="monitoring">Monitoring (7)</option>
 <option value="message-queue">Message Queue (5)</option>
+<option value="gitops">GitOps (4)</option>
 <option value="ai-engineering">AI Engineering Roadmap (3)</option>
 <option value="ai-rag-okf">AI RAG &amp; OKF (3)</option>
 <option value="api">API (3)</option>
 <option value="cicd">CI/CD (3)</option>
 <option value="databases">Databases (3)</option>
 <option value="devops">DevOps (3)</option>
-<option value="gitops">GitOps (3)</option>
 <option value="iac">IaC (3)</option>
 <option value="kubernetes-autoscaling">Kubernetes Autoscaling (3)</option>
 <option value="kubernetes-on-premise">Kubernetes On Premise (3)</option>
@@ -101,21 +101,21 @@ search:
 </div>
 <div class="nb-bp-pill-toolbar" role="toolbar" focusgroup="toolbar wrap" aria-label="Filter blueprints by Cloud, Role, or Format">
 <div class="nb-bp-facet-group" role="group" aria-label="All and Cloud Ecosystems">
-<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">121</span></button>
+<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">122</span></button>
 <span class="nb-bp-facet-label" aria-hidden="true">Cloud:</span>
-<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; CNCF" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; CNCF</span><span class="v2-pill-count">86</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Azure" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Azure</span><span class="v2-pill-count">56</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="AWS" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">AWS</span><span class="v2-pill-count">27</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="EU Sovereign &amp; On-Prem" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">EU Sovereign &amp; On-Prem</span><span class="v2-pill-count">28</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="GCP" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">GCP</span><span class="v2-pill-count">17</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; CNCF" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; CNCF</span><span class="v2-pill-count">87</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Azure" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Azure</span><span class="v2-pill-count">57</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="AWS" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">AWS</span><span class="v2-pill-count">28</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="EU Sovereign &amp; On-Prem" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">EU Sovereign &amp; On-Prem</span><span class="v2-pill-count">29</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="GCP" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">GCP</span><span class="v2-pill-count">18</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Multi-Cloud &amp; Agnostic" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Multi-Cloud &amp; Agnostic</span><span class="v2-pill-count">6</span></button>
 </div>
 <div class="nb-bp-facet-group" role="group" aria-label="Engineering Roles">
 <span class="nb-bp-facet-label" aria-hidden="true">Role:</span>
-<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; SRE" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; SRE</span><span class="v2-pill-count">89</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Platform &amp; IaC" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Platform &amp; IaC</span><span class="v2-pill-count">76</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">70</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">53</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; SRE" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; SRE</span><span class="v2-pill-count">90</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Platform &amp; IaC" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Platform &amp; IaC</span><span class="v2-pill-count">77</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">71</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">54</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="FinOps &amp; Strategy" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">FinOps &amp; Strategy</span><span class="v2-pill-count">31</span></button>
 </div>
 <div class="nb-bp-facet-group" role="group" aria-label="Highlights and Companion Assets">
@@ -124,13 +124,13 @@ search:
 <button type="button" class="nb-bp-pill" data-bp-filter="Homepage Showcase" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">🏠 Homepage</span><span class="v2-pill-count">23</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Multi-Diagram" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">🖼️ Multi-SVG</span><span class="v2-pill-count">14</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Has Companion Video" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">📺 Video Series</span><span class="v2-pill-count">14</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Has GitHub Repo" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">🐙 GitHub Repo</span><span class="v2-pill-count">14</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="GitHub Personal Repo" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">👤 GitHub Personal Repo</span><span class="v2-pill-count">3</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Has GitHub Repo" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">🐙 GitHub Repo</span><span class="v2-pill-count">15</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="GitHub Personal Repo" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">👤 GitHub Personal Repo</span><span class="v2-pill-count">4</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Medium Personal Article" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">✍️ Medium Personal Article</span><span class="v2-pill-count">3</span></button>
 </div>
 </div>
 <div class="v2-filter-stats">
-<span class="v2-stats-summary" role="status" aria-live="polite">Showing <strong id="nb-bp-visible">121</strong> of <strong>121</strong> blueprints</span>
+<span class="v2-stats-summary" role="status" aria-live="polite">Showing <strong id="nb-bp-visible">122</strong> of <strong>122</strong> blueprints</span>
 <button type="button" id="nb-bp-reset" class="v2-reset-btn" hidden>Reset filters</button>
 </div>
 </div>
@@ -141,7 +141,7 @@ search:
 </div>
 <div id="nb-bp-toc" class="nb-bp-toc" hidden>
 <div class="nb-bp-toc__header">
-<span class="nb-bp-toc__heading">Tracks &amp; Hubs <span id="nb-bp-toc-total" class="nb-bp-toc__total">121</span></span>
+<span class="nb-bp-toc__heading">Tracks &amp; Hubs <span id="nb-bp-toc-total" class="nb-bp-toc__total">122</span></span>
 <div class="nb-bp-toc__tools">
 <button type="button" id="nb-bp-toc-reset" class="nb-bp-toc__tool-btn nb-bp-toc__tool-btn--reset" hidden>Reset</button>
 <button type="button" id="nb-bp-toc-expand" class="nb-bp-toc__tool-btn" aria-expanded="false">Expand all</button>
@@ -215,11 +215,11 @@ search:
 <div class="nb-bp-toc__group" data-toc-track-group="5">
 <div class="nb-bp-toc__track-row">
 <button type="button" class="nb-bp-toc__toggle" data-bp-toc-toggle="5" aria-expanded="false" aria-controls="nb-bp-toc-cats-5" aria-label="Toggle Track 5 category hubs">&#9656;</button>
-<a href="#track-5" class="nb-bp-toc__track-link" data-bp-toc-track="5"><span class="nb-bp-toc__num">5.</span><span class="nb-bp-toc__label">Infrastructure as Code, GitOps and Platform Engineering</span><span class="nb-bp-toc__count" data-toc-track-count="5">19</span></a>
+<a href="#track-5" class="nb-bp-toc__track-link" data-bp-toc-track="5"><span class="nb-bp-toc__num">5.</span><span class="nb-bp-toc__label">Infrastructure as Code, GitOps and Platform Engineering</span><span class="nb-bp-toc__count" data-toc-track-count="5">20</span></a>
 </div>
 <ul id="nb-bp-toc-cats-5" class="nb-bp-toc__cats" data-toc-cats="5" hidden>
+<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="gitops" data-bp-toc-cat-track="5" aria-pressed="false" title="Filter Track 5 by GitOps (4)"><span class="nb-bp-toc__cat-label">GitOps</span><span class="nb-bp-toc__count" data-toc-cat-count="5:gitops">4</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="cicd" data-bp-toc-cat-track="5" aria-pressed="false" title="Filter Track 5 by CI/CD (3)"><span class="nb-bp-toc__cat-label">CI/CD</span><span class="nb-bp-toc__count" data-toc-cat-count="5:cicd">3</span></button></li>
-<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="gitops" data-bp-toc-cat-track="5" aria-pressed="false" title="Filter Track 5 by GitOps (3)"><span class="nb-bp-toc__cat-label">GitOps</span><span class="nb-bp-toc__count" data-toc-cat-count="5:gitops">3</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="iac" data-bp-toc-cat-track="5" aria-pressed="false" title="Filter Track 5 by IaC (3)"><span class="nb-bp-toc__cat-label">IaC</span><span class="nb-bp-toc__count" data-toc-cat-count="5:iac">3</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="terraform" data-bp-toc-cat-track="5" aria-pressed="false" title="Filter Track 5 by Terraform (3)"><span class="nb-bp-toc__cat-label">Terraform</span><span class="nb-bp-toc__count" data-toc-cat-count="5:terraform">3</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="argo" data-bp-toc-cat-track="5" aria-pressed="false" title="Filter Track 5 by Argo (2)"><span class="nb-bp-toc__cat-label">Argo</span><span class="nb-bp-toc__count" data-toc-cat-count="5:argo">2</span></button></li>
@@ -281,13 +281,13 @@ search:
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="ai-agents-mcp" aria-pressed="false" title="Filter all tracks by AI Agents &amp; MCP (10)"><span class="nb-bp-toc__cat-label">AI Agents &amp; MCP</span><span class="nb-bp-toc__count" data-toc-global-cat-count="ai-agents-mcp">10</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="monitoring" aria-pressed="false" title="Filter all tracks by Monitoring (7)"><span class="nb-bp-toc__cat-label">Monitoring</span><span class="nb-bp-toc__count" data-toc-global-cat-count="monitoring">7</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="message-queue" aria-pressed="false" title="Filter all tracks by Message Queue (5)"><span class="nb-bp-toc__cat-label">Message Queue</span><span class="nb-bp-toc__count" data-toc-global-cat-count="message-queue">5</span></button></li>
+<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="gitops" aria-pressed="false" title="Filter all tracks by GitOps (4)"><span class="nb-bp-toc__cat-label">GitOps</span><span class="nb-bp-toc__count" data-toc-global-cat-count="gitops">4</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="ai-engineering" aria-pressed="false" title="Filter all tracks by AI Engineering Roadmap (3)"><span class="nb-bp-toc__cat-label">AI Engineering Roadmap</span><span class="nb-bp-toc__count" data-toc-global-cat-count="ai-engineering">3</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="ai-rag-okf" aria-pressed="false" title="Filter all tracks by AI RAG &amp; OKF (3)"><span class="nb-bp-toc__cat-label">AI RAG &amp; OKF</span><span class="nb-bp-toc__count" data-toc-global-cat-count="ai-rag-okf">3</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="api" aria-pressed="false" title="Filter all tracks by API (3)"><span class="nb-bp-toc__cat-label">API</span><span class="nb-bp-toc__count" data-toc-global-cat-count="api">3</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="cicd" aria-pressed="false" title="Filter all tracks by CI/CD (3)"><span class="nb-bp-toc__cat-label">CI/CD</span><span class="nb-bp-toc__count" data-toc-global-cat-count="cicd">3</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="databases" aria-pressed="false" title="Filter all tracks by Databases (3)"><span class="nb-bp-toc__cat-label">Databases</span><span class="nb-bp-toc__count" data-toc-global-cat-count="databases">3</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="devops" aria-pressed="false" title="Filter all tracks by DevOps (3)"><span class="nb-bp-toc__cat-label">DevOps</span><span class="nb-bp-toc__count" data-toc-global-cat-count="devops">3</span></button></li>
-<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="gitops" aria-pressed="false" title="Filter all tracks by GitOps (3)"><span class="nb-bp-toc__cat-label">GitOps</span><span class="nb-bp-toc__count" data-toc-global-cat-count="gitops">3</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="iac" aria-pressed="false" title="Filter all tracks by IaC (3)"><span class="nb-bp-toc__cat-label">IaC</span><span class="nb-bp-toc__count" data-toc-global-cat-count="iac">3</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="kubernetes-autoscaling" aria-pressed="false" title="Filter all tracks by Kubernetes Autoscaling (3)"><span class="nb-bp-toc__cat-label">Kubernetes Autoscaling</span><span class="nb-bp-toc__count" data-toc-global-cat-count="kubernetes-autoscaling">3</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="kubernetes-on-premise" aria-pressed="false" title="Filter all tracks by Kubernetes On Premise (3)"><span class="nb-bp-toc__cat-label">Kubernetes On Premise</span><span class="nb-bp-toc__count" data-toc-global-cat-count="kubernetes-on-premise">3</span></button></li>
@@ -1741,7 +1741,7 @@ search:
 </div>
 </section>
 <section id="track-5" class="nb-bp-track-section" data-track-section="5" tabindex="-1">
-<h2>Track 5: Infrastructure as Code, GitOps and Platform Engineering <span class="nb-bp-track-count">19</span></h2>
+<h2>Track 5: Infrastructure as Code, GitOps and Platform Engineering <span class="nb-bp-track-count">20</span></h2>
 <div class="nb-bp-grid">
 <article class="nb-bp-card" id="nubenetes-reference-platform-jenkins-2026-full-lifecycle-gke-github-actions-iac-and-4-engine-gitops" data-track="5" data-cat="GoogleCloudPlatform" data-tags="Azure|AWS|GCP|Kubernetes &amp; CNCF|Platform &amp; IaC|Kubernetes &amp; SRE|AI &amp; MLOps|FinOps &amp; Strategy|Flagship Open|Homepage Showcase|Multi-Diagram|Has GitHub Repo" data-svgs="/images/nubenetes_nextgen_platform_lifecycle_finops_multiengine_gitops.svg|/images/nubenetes_gke_caf_iac_lifecycle_vs_eks_aks.svg" data-bp-title="Nubenetes Reference Platform (jenkins-2026): Full-Lifecycle GKE, GitHub Actions IaC and 4-Engine GitOps" data-deep-url="/GoogleCloudPlatform/#architectural-blueprint-full-lifecycle-gke-reference-platform-caf-github-actions-iac-and-gke-vs-eks-vs-aks" data-home-url="/#nubenetes-reference-platform-jenkins-2026-full-lifecycle-gke-github-actions-iac-and-4-engine-gitops" data-search="Nubenetes Reference Platform (jenkins-2026): Full-Lifecycle GKE, GitHub Actions IaC and 4-Engine GitOps Live-Tested on GCP · 34 GHA IaC Workflows · 4 CI Engines · Argo CD · Backstage IDP · 4 Grafanas · k6 &amp; FinOps Built and battle-tested over a full month of live provisioning and load testing with Claude Code Opus 4.8 (plus Gemini Google AI Ultra contributions), where real Google Cloud infrastructure and compute was the primary engineering investment (backed by 28... Infrastructure as Code, GitOps and Platform Engineering Google Cloud Platform (GCP) GoogleCloudPlatform Azure AWS GCP Kubernetes &amp; CNCF Platform &amp; IaC Kubernetes &amp; SRE AI &amp; MLOps FinOps &amp; Strategy Flagship Open Homepage Showcase Multi-Diagram Has GitHub Repo ">
 <a class="nb-bp-card__visual" href="/images/nubenetes_nextgen_platform_lifecycle_finops_multiengine_gitops.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: Nubenetes Reference Platform (jenkins-2026): Full-Lifecycle GKE, GitHub Actions IaC and 4-Engine GitOps"><img class="nb-bp-card__img" src="/images/nubenetes_nextgen_platform_lifecycle_finops_multiengine_gitops.svg" alt="Nubenetes Reference Platform (jenkins-2026): Full-Lifecycle GKE, GitHub Actions IaC and 4-Engine GitOps" width="1600" height="1120" loading="lazy" decoding="async" /></a>
@@ -1927,6 +1927,33 @@ search:
 <div class="nb-bp-card__actions">
 <a class="nb-bp-card__action" href="/argo/#architectural-blueprint-enterprise-gitops-with-argo-cd-v36">📖 Deep Dive</a>
 <a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_argocd_36_architecture.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" id="red-hat-openshift-gitops-123-multi-cloud-eks-aks-and-gke-ga-argo-cd-agent-and-lightspeed" data-track="5" data-cat="gitops" data-tags="Azure|AWS|GCP|EU Sovereign &amp; On-Prem|Kubernetes &amp; CNCF|Platform &amp; IaC|Kubernetes &amp; SRE|AI &amp; MLOps|Security &amp; Governance|Has GitHub Repo|GitHub Personal Repo" data-svgs="/images/nubenetes_openshift_gitops_123_multicloud_argocd_agent_lightspeed.svg" data-bp-title="Red Hat OpenShift GitOps 1.23: Multi-Cloud EKS, AKS and GKE GA, Argo CD Agent and Lightspeed" data-deep-url="/gitops/#architectural-blueprint-red-hat-openshift-gitops-123-multi-cloud-eks-aks-and-gke-ga-argo-cd-agent-argo-cd-36-and-openshift-lightspeed" data-home-url="/#infrastructure-as-code-gitops-and-platform-engineering" data-search="Red Hat OpenShift GitOps 1.23: Multi-Cloud EKS, AKS and GKE GA, Argo CD Agent and Lightspeed OpenShift GitOps 1.23 · EKS/AKS/GKE GA · OCI Helm · Argo CD Agent · Argo CD 3.6 · Lightspeed TP Red Hat OpenShift GitOps 1.23 promotes Amazon EKS, Azure AKS and Google GKE to GA via an official OCI Helm chart from registry.redhat.io (no OLM needed), rebases on Argo CD 3.6 (Server-Side Diff default for SSA=true, OCI ApplicationSet generators,... Infrastructure as Code, GitOps and Platform Engineering GitOps gitops Azure AWS GCP EU Sovereign &amp; On-Prem Kubernetes &amp; CNCF Platform &amp; IaC Kubernetes &amp; SRE AI &amp; MLOps Security &amp; Governance Has GitHub Repo GitHub Personal Repo https://github.com/redhat-developer/gitops-operator personal repo">
+<a class="nb-bp-card__visual" href="/images/nubenetes_openshift_gitops_123_multicloud_argocd_agent_lightspeed.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: Red Hat OpenShift GitOps 1.23: Multi-Cloud EKS, AKS and GKE GA, Argo CD Agent and Lightspeed"><img class="nb-bp-card__img" src="/images/nubenetes_openshift_gitops_123_multicloud_argocd_agent_lightspeed.svg" alt="Red Hat OpenShift GitOps 1.23: Multi-Cloud EKS, AKS and GKE GA, Argo CD Agent and Lightspeed" width="1600" height="1120" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<button type="button" class="nb-bp-card__cat-chip" data-bp-cat-jump="gitops" title="Filter blueprints in GitOps">📂 GitOps</button>
+<span class="nb-bp-card__badge">OpenShift GitOps 1.23 · EKS/AKS/GKE GA · OCI Helm · Argo CD Agent · Argo CD 3.6 · Lightspeed TP</span>
+</div>
+<h3 class="nb-bp-card__title">Red Hat OpenShift GitOps 1.23: Multi-Cloud EKS, AKS and GKE GA, Argo CD Agent and Lightspeed</h3>
+<p class="nb-bp-card__summary">Red Hat OpenShift GitOps 1.23 promotes Amazon EKS, Azure AKS and Google GKE to GA via an official OCI Helm chart from registry.redhat.io (no OLM needed), rebases on Argo CD 3.6 (Server-Side Diff default for SSA=true, OCI ApplicationSet generators,...</p>
+<div class="nb-bp-card__tags">
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Azure" title="Toggle filter: Azure">Azure</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="AWS" title="Toggle filter: AWS">AWS</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="GCP" title="Toggle filter: GCP">GCP</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="EU Sovereign &amp; On-Prem" title="Toggle filter: EU Sovereign &amp; On-Prem">EU Sovereign &amp; On-Prem</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Kubernetes &amp; CNCF" title="Toggle filter: Kubernetes &amp; CNCF">Kubernetes &amp; CNCF</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Platform &amp; IaC" title="Toggle filter: Platform &amp; IaC">Platform &amp; IaC</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Kubernetes &amp; SRE" title="Toggle filter: Kubernetes &amp; SRE">Kubernetes &amp; SRE</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="AI &amp; MLOps" title="Toggle filter: AI &amp; MLOps">AI &amp; MLOps</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Security &amp; Governance" title="Toggle filter: Security &amp; Governance">Security &amp; Governance</button>
+</div>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/gitops/#architectural-blueprint-red-hat-openshift-gitops-123-multi-cloud-eks-aks-and-gke-ga-argo-cd-agent-argo-cd-36-and-openshift-lightspeed">📖 Deep Dive</a>
+<a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_openshift_gitops_123_multicloud_argocd_agent_lightspeed.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+<a class="nb-bp-card__action" href="https://github.com/redhat-developer/gitops-operator" target="_blank" rel="noopener noreferrer">🐙 Repo ↗</a>
 </div>
 </div>
 </article>
