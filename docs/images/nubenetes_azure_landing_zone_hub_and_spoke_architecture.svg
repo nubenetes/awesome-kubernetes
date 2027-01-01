@@ -1,0 +1,306 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">Azure Landing Zone Architecture and Hub-and-Spoke Network Design</title>
+  <desc id="desc">Dark-slate Nubenetes architecture diagram showing the Microsoft Cloud Adoption Framework (CAF) Azure Landing Zone hierarchy from Tenant Root through an Intermediate Root Management Group into Platform (Connectivity, Identity, Security, Management), Landing Zones (Dev, Pre-Prod, Prod workload subscriptions), Sandbox, and Decommissioned Management Groups, plus a Hub-and-Spoke VNet network topology with Azure Firewall UDR inspection, Azure Bastion, VPN or ExpressRoute Gateway, and a 3-tier private workload spoke with Application Gateway WAF v2, Internal Load Balancer, Azure Database for PostgreSQL, and Azure Key Vault.</desc>
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A"/>
+      <stop offset="55%" stop-color="#0C1426"/>
+      <stop offset="100%" stop-color="#090E1A"/>
+    </linearGradient>
+    <linearGradient id="footerGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#111C33"/>
+      <stop offset="50%" stop-color="#13223D"/>
+      <stop offset="100%" stop-color="#111C33"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.35"/>
+    </pattern>
+    <marker id="arrowSky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrowEm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FBBF24"/>
+    </marker>
+  </defs>
+
+  <style>
+    text { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+    .pill { font-size: 11px; font-weight: 700; letter-spacing: 1.4px; }
+    .h1 { font-size: 28px; font-weight: 800; fill: #F8FAFC; }
+    .sub { font-size: 12.6px; font-weight: 500; fill: #94A3B8; }
+    .bandTitle { font-size: 12.5px; font-weight: 800; letter-spacing: 0.7px; }
+    .mgTitle { font-size: 13.5px; font-weight: 800; }
+    .cardTitle { font-size: 13px; font-weight: 700; fill: #F1F5F9; }
+    .cardDesc { font-size: 11px; font-weight: 450; fill: #94A3B8; }
+    .miniLabel { font-size: 10px; font-weight: 700; letter-spacing: 0.5px; }
+    .envPill { font-size: 10.5px; font-weight: 700; }
+    .footLabel { font-size: 11.5px; font-weight: 800; letter-spacing: 0.8px; fill: #38BDF8; }
+    .footText { font-size: 12.2px; font-weight: 500; fill: #E2E8F0; }
+  </style>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#bgGrad)"/>
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#grid)"/>
+
+  <!-- Header (y=24..98) -->
+  <rect x="520" y="24" width="560" height="23" rx="11.5" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="800" y="39.5" text-anchor="middle" class="pill" fill="#38BDF8">MICROSOFT AZURE · CAF LANDING ZONE &amp; HUB-AND-SPOKE</text>
+  <text x="800" y="75" text-anchor="middle" class="h1">Azure Landing Zone Architecture &amp; Hub-and-Spoke Network Design</text>
+  <text x="800" y="96" text-anchor="middle" class="sub">Tenant Root → Intermediate Root MG → Platform &amp; Workload Subscriptions → Peered Hub-and-Spoke with UDR Firewall Inspection &amp; 3-Tier Private Spoke</text>
+
+  <!-- ==================== BAND 1: MANAGEMENT GROUP & SUBSCRIPTION HIERARCHY ==================== -->
+  <rect x="32" y="108" width="1536" height="358" rx="12" fill="#0C1322" stroke="#334155" stroke-width="1.3"/>
+  <text x="50" y="131" class="bandTitle" fill="#CBD5E1">LAYER 1 · MANAGEMENT GROUP &amp; SUBSCRIPTION HIERARCHY (MICROSOFT CAF)</text>
+  <text x="1550" y="131" text-anchor="end" class="miniLabel" fill="#64748B">RBAC · AZURE POLICY · FINOPS BUDGETS</text>
+
+  <!-- Tenant Root Group -->
+  <rect x="635" y="120" width="330" height="36" rx="8" fill="#1E293B" stroke="#94A3B8" stroke-width="1.3"/>
+  <text x="800" y="143" text-anchor="middle" font-size="13.5" font-weight="800" fill="#F8FAFC">Tenant Root Group</text>
+
+  <!-- Arrow Tenant Root -> Intermediate Root -->
+  <line x1="800" y1="156" x2="800" y2="168" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrowSky)"/>
+
+  <!-- Intermediate Root Management Group (CAF Best Practice) -->
+  <rect x="460" y="170" width="680" height="40" rx="8" fill="#0F243D" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="645" y="195" text-anchor="middle" font-size="13" font-weight="800" fill="#7DD3FC">Intermediate Root Management Group</text>
+  <rect x="820" y="179" width="302" height="22" rx="11" fill="#2A200D" stroke="#FBBF24" stroke-width="0.9"/>
+  <text x="971" y="194" text-anchor="middle" font-size="9.8" font-weight="700" fill="#FDE68A">CAF RULE: KEEP PLATFORM/LZ BELOW TENANT ROOT</text>
+
+  <!-- Distribution bus to 4 Level-1 MGs -->
+  <line x1="800" y1="210" x2="800" y2="223" stroke="#64748B" stroke-width="1.8"/>
+  <line x1="338" y1="223" x2="1453" y2="223" stroke="#64748B" stroke-width="1.8"/>
+  <line x1="338" y1="223" x2="338" y2="236" stroke="#38BDF8" stroke-width="1.8" marker-end="url(#arrowSky)"/>
+  <line x1="880" y1="223" x2="880" y2="236" stroke="#34D399" stroke-width="1.8" marker-end="url(#arrowEm)"/>
+  <line x1="1235" y1="223" x2="1235" y2="236" stroke="#FBBF24" stroke-width="1.8" marker-end="url(#arrowAmber)"/>
+  <line x1="1453" y1="223" x2="1453" y2="236" stroke="#FB7185" stroke-width="1.8"/>
+
+  <!-- MG 1: Platform (x=48..628, w=580, y=236..452) -->
+  <rect x="48" y="236" width="580" height="216" rx="10" fill="#0F1B30" stroke="#38BDF8" stroke-width="1.3"/>
+  <path d="M 58 236 H 618 A 10 10 0 0 1 628 246 V 268 H 48 V 246 A 10 10 0 0 1 58 236 Z" fill="#0C2A45"/>
+  <text x="64" y="257" class="mgTitle" fill="#7DD3FC">Platform MG</text>
+  <text x="612" y="256" text-anchor="end" class="miniLabel" fill="#7DD3FC">4 DEDICATED SUBSCRIPTIONS</text>
+
+  <!-- 2x2 Platform Sub Grid -->
+  <rect x="64" y="280" width="268" height="74" rx="8" fill="#132238" stroke="#38BDF8" stroke-width="1"/>
+  <text x="78" y="302" class="cardTitle">Connectivity Sub</text>
+  <text x="78" y="320" class="cardDesc">Hub VNet, Azure Firewall, Bastion,</text>
+  <text x="78" y="336" class="cardDesc">VPN / ExpressRoute &amp; Private DNS</text>
+  <rect x="242" y="287" width="80" height="17" rx="8.5" fill="#0C3554" stroke="#38BDF8" stroke-width="0.7"/>
+  <text x="282" y="299" text-anchor="middle" font-size="8.8" font-weight="700" fill="#7DD3FC">HUB OWNER</text>
+
+  <rect x="344" y="280" width="268" height="74" rx="8" fill="#132238" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="358" y="302" class="cardTitle">Identity Sub</text>
+  <text x="358" y="320" class="cardDesc">Entra integration, Domain Controllers</text>
+  <text x="358" y="336" class="cardDesc">or Entra DS &amp; hybrid identity agents</text>
+
+  <rect x="64" y="366" width="268" height="74" rx="8" fill="#132238" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="78" y="388" class="cardTitle">Security Sub</text>
+  <text x="78" y="406" class="cardDesc">Defender for Cloud, Sentinel SIEM,</text>
+  <text x="78" y="422" class="cardDesc">CSPM &amp; central security automation</text>
+
+  <rect x="344" y="366" width="268" height="74" rx="8" fill="#132238" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="358" y="388" class="cardTitle">Management Sub</text>
+  <text x="358" y="406" class="cardDesc">Azure Monitor, Log Analytics, Update</text>
+  <text x="358" y="422" class="cardDesc">Manager, Backup &amp; Automation</text>
+
+  <!-- MG 2: Landing Zones (x=644..1116, w=472, y=236..452) -->
+  <rect x="644" y="236" width="472" height="216" rx="10" fill="#0D1F24" stroke="#34D399" stroke-width="1.3"/>
+  <path d="M 654 236 H 1106 A 10 10 0 0 1 1116 246 V 268 H 644 V 246 A 10 10 0 0 1 654 236 Z" fill="#0B332C"/>
+  <text x="660" y="257" class="mgTitle" fill="#6EE7B7">Landing Zones MG (Corp / Online)</text>
+  <text x="1100" y="256" text-anchor="end" class="miniLabel" fill="#6EE7B7">ISOLATED PER ENV</text>
+
+  <!-- Workload A -->
+  <rect x="660" y="280" width="212" height="160" rx="8" fill="#10292B" stroke="#34D399" stroke-width="1"/>
+  <text x="766" y="302" text-anchor="middle" class="cardTitle" fill="#6EE7B7">Workload A (Corp)</text>
+  <text x="766" y="318" text-anchor="middle" font-size="10" fill="#94A3B8">3 isolated subscriptions</text>
+  <rect x="676" y="330" width="180" height="27" rx="6" fill="#0F3A33" stroke="#34D399" stroke-width="0.9"/>
+  <text x="766" y="348" text-anchor="middle" class="envPill" fill="#A7F3D0">Dev Subscription (Spoke below)</text>
+  <rect x="676" y="365" width="180" height="27" rx="6" fill="#112E30" stroke="#2DD4BF" stroke-width="0.8"/>
+  <text x="766" y="383" text-anchor="middle" class="envPill" fill="#99F6E4">Pre-Prod Subscription</text>
+  <rect x="676" y="400" width="180" height="27" rx="6" fill="#112E30" stroke="#34D399" stroke-width="0.8"/>
+  <text x="766" y="418" text-anchor="middle" class="envPill" fill="#A7F3D0">Prod Subscription</text>
+
+  <!-- Workload B -->
+  <rect x="888" y="280" width="212" height="160" rx="8" fill="#10292B" stroke="#1E4D45" stroke-width="1"/>
+  <text x="994" y="302" text-anchor="middle" class="cardTitle">Workload B (Online)</text>
+  <text x="994" y="318" text-anchor="middle" font-size="10" fill="#94A3B8">3 isolated subscriptions</text>
+  <rect x="904" y="330" width="180" height="27" rx="6" fill="#112E30" stroke="#2DD4BF" stroke-width="0.8"/>
+  <text x="994" y="348" text-anchor="middle" class="envPill" fill="#99F6E4">Dev Subscription</text>
+  <rect x="904" y="365" width="180" height="27" rx="6" fill="#112E30" stroke="#2DD4BF" stroke-width="0.8"/>
+  <text x="994" y="383" text-anchor="middle" class="envPill" fill="#99F6E4">Pre-Prod Subscription</text>
+  <rect x="904" y="400" width="180" height="27" rx="6" fill="#112E30" stroke="#34D399" stroke-width="0.8"/>
+  <text x="994" y="418" text-anchor="middle" class="envPill" fill="#A7F3D0">Prod Subscription</text>
+
+  <!-- MG 3: Sandbox (x=1132..1338, w=206, y=236..452) -->
+  <rect x="1132" y="236" width="206" height="216" rx="10" fill="#1E1B12" stroke="#FBBF24" stroke-width="1.3"/>
+  <path d="M 1142 236 H 1328 A 10 10 0 0 1 1338 246 V 268 H 1132 V 246 A 10 10 0 0 1 1142 236 Z" fill="#362A0D"/>
+  <text x="1235" y="257" text-anchor="middle" class="mgTitle" fill="#FDE68A">Sandbox MG</text>
+  <rect x="1148" y="284" width="174" height="150" rx="8" fill="#262013" stroke="#574316" stroke-width="1"/>
+  <text x="1235" y="310" text-anchor="middle" class="cardTitle" fill="#FDE68A">R&amp;D Subscriptions</text>
+  <text x="1235" y="334" text-anchor="middle" class="cardDesc">Experimentation &amp; PoCs</text>
+  <text x="1235" y="354" text-anchor="middle" class="cardDesc">Strict FinOps budget cap</text>
+  <text x="1235" y="374" text-anchor="middle" class="cardDesc">No Hub VNet peering</text>
+  <text x="1235" y="394" text-anchor="middle" class="cardDesc">No production data</text>
+  <text x="1235" y="416" text-anchor="middle" font-size="10" font-weight="700" fill="#FBBF24">ISOLATED BOUNDARY</text>
+
+  <!-- MG 4: Decommissioned (x=1354..1552, w=198, y=236..452) -->
+  <rect x="1354" y="236" width="198" height="216" rx="10" fill="#22141B" stroke="#FB7185" stroke-width="1.3"/>
+  <path d="M 1364 236 H 1542 A 10 10 0 0 1 1552 246 V 268 H 1354 V 246 A 10 10 0 0 1 1364 236 Z" fill="#3D1724"/>
+  <text x="1453" y="257" text-anchor="middle" class="mgTitle" fill="#FDA4AF">Decommissioned</text>
+  <rect x="1370" y="284" width="166" height="150" rx="8" fill="#2B1620" stroke="#5A2334" stroke-width="1"/>
+  <text x="1453" y="310" text-anchor="middle" class="cardTitle" fill="#FDA4AF">Quarantine MG</text>
+  <text x="1453" y="334" text-anchor="middle" class="cardDesc">Deny-all Azure Policy</text>
+  <text x="1453" y="354" text-anchor="middle" class="cardDesc">Disable public ingress</text>
+  <text x="1453" y="374" text-anchor="middle" class="cardDesc">Drain &amp; archive audit</text>
+  <text x="1453" y="394" text-anchor="middle" class="cardDesc">Before final cancel</text>
+  <text x="1453" y="416" text-anchor="middle" font-size="10" font-weight="700" fill="#FB7185">DENY POLICY ACTIVE</text>
+
+  <!-- Vertical Connectors Band 1 -> Band 2 -->
+  <line x1="200" y1="452" x2="200" y2="484" stroke="#38BDF8" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#arrowSky)"/>
+  <rect x="212" y="458" width="174" height="18" rx="9" fill="#0B2239" stroke="#38BDF8" stroke-width="0.8"/>
+  <text x="299" y="470.5" text-anchor="middle" font-size="9" font-weight="700" fill="#7DD3FC">DEPLOYS HUB IN CONNECTIVITY</text>
+
+  <line x1="766" y1="452" x2="766" y2="484" stroke="#34D399" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#arrowEm)"/>
+  <rect x="778" y="458" width="186" height="18" rx="9" fill="#0A2E27" stroke="#34D399" stroke-width="0.8"/>
+  <text x="871" y="470.5" text-anchor="middle" font-size="9" font-weight="700" fill="#6EE7B7">DEPLOYS SPOKE IN WORKLOAD SUB</text>
+
+  <!-- ==================== BAND 2: HUB-AND-SPOKE NETWORK TOPOLOGY ==================== -->
+  <rect x="32" y="484" width="1536" height="540" rx="12" fill="#0C1322" stroke="#334155" stroke-width="1.3"/>
+  <text x="50" y="506" class="bandTitle" fill="#CBD5E1">LAYER 2 · HUB-AND-SPOKE VNET TOPOLOGY (NON-TRANSITIVE PEERING + CENTRALIZED UDR INSPECTION)</text>
+  <text x="1550" y="506" text-anchor="end" class="miniLabel" fill="#64748B">ZERO PUBLIC PAAS · PRIVATE ENDPOINTS</text>
+
+  <!-- LEFT: HUB VNET (x=48..588, w=540, y=520..1008) -->
+  <rect x="48" y="520" width="540" height="488" rx="10" fill="#0D1B2E" stroke="#38BDF8" stroke-width="1.5"/>
+  <path d="M 58 520 H 578 A 10 10 0 0 1 588 530 V 554 H 48 V 530 A 10 10 0 0 1 58 520 Z" fill="#0C2A45"/>
+  <text x="64" y="542" font-size="13.5" font-weight="800" fill="#7DD3FC">Hub VNet (Connectivity Sub · 10.0.0.0/16)</text>
+  <text x="572" y="541" text-anchor="end" class="miniLabel" fill="#7DD3FC">SHARED EGRESS</text>
+
+  <!-- Hub Subnet 1: Azure Firewall -->
+  <rect x="66" y="568" width="504" height="94" rx="8" fill="#132238" stroke="#38BDF8" stroke-width="1.1"/>
+  <rect x="80" y="582" width="136" height="22" rx="6" fill="#0B3554" stroke="#38BDF8" stroke-width="0.8"/>
+  <text x="148" y="597" text-anchor="middle" font-size="10" font-weight="700" fill="#7DD3FC">AzureFirewallSubnet</text>
+  <text x="230" y="598" class="cardTitle">Azure Firewall (Standard / Premium)</text>
+  <text x="80" y="624" class="cardDesc">L4/L7 inspection, FQDN egress allowlists, TLS inspection &amp; IDPS.</text>
+  <text x="80" y="644" font-size="10.8" font-weight="600" fill="#7DD3FC">Private VIP: 10.0.1.4 (Next hop for Spoke UDR 0.0.0.0/0 &amp; East-West)</text>
+
+  <!-- Hub Subnet 2: Azure Bastion -->
+  <rect x="66" y="676" width="504" height="94" rx="8" fill="#132238" stroke="#1E3A5F" stroke-width="1"/>
+  <rect x="80" y="690" width="136" height="22" rx="6" fill="#0B3554" stroke="#38BDF8" stroke-width="0.8"/>
+  <text x="148" y="705" text-anchor="middle" font-size="10" font-weight="700" fill="#7DD3FC">AzureBastionSubnet</text>
+  <text x="230" y="706" class="cardTitle">Azure Bastion (Standard / Premium)</text>
+  <text x="80" y="732" class="cardDesc">Browser/CLI SSH &amp; RDP over TLS 443 without public IPs on VMs.</text>
+  <text x="80" y="752" font-size="10.8" fill="#94A3B8">Centralized admin jump boundary across all peered Workload spokes.</text>
+
+  <!-- Hub Subnet 3: VPN / ExpressRoute Gateway -->
+  <rect x="66" y="784" width="504" height="94" rx="8" fill="#132238" stroke="#1E3A5F" stroke-width="1"/>
+  <rect x="80" y="798" width="136" height="22" rx="6" fill="#0B3554" stroke="#38BDF8" stroke-width="0.8"/>
+  <text x="148" y="813" text-anchor="middle" font-size="10" font-weight="700" fill="#7DD3FC">GatewaySubnet</text>
+  <text x="230" y="814" class="cardTitle">VPN Gateway / ExpressRoute Gateway</text>
+  <text x="80" y="840" class="cardDesc">Encrypted S2S IPsec / P2S VPN or private ExpressRoute to on-premises.</text>
+  <text x="80" y="860" font-size="10.8" fill="#94A3B8">Shared hybrid transit via allow_gateway_transit = true (Hub side).</text>
+
+  <!-- Hub Subnet 4: Private DNS & Resolver -->
+  <rect x="66" y="892" width="504" height="98" rx="8" fill="#132238" stroke="#1E3A5F" stroke-width="1"/>
+  <rect x="80" y="906" width="136" height="22" rx="6" fill="#0B3554" stroke="#38BDF8" stroke-width="0.8"/>
+  <text x="148" y="921" text-anchor="middle" font-size="10" font-weight="700" fill="#7DD3FC">PrivateDNSResolver</text>
+  <text x="230" y="922" class="cardTitle">Azure Private DNS Zones &amp; Resolver</text>
+  <text x="80" y="948" class="cardDesc">privatelink.postgres.database.azure.com · privatelink.vaultcore.azure.net</text>
+  <text x="80" y="968" font-size="10.8" fill="#94A3B8">Linked centrally across Hub &amp; spokes so PaaS resolves to private IPs.</text>
+
+  <!-- CENTER BRIDGE: PEERING + UDR BOX (x=588..772, w=184) -->
+  <line x1="590" y1="620" x2="770" y2="620" stroke="#38BDF8" stroke-width="2.4" marker-start="url(#arrowSky)" marker-end="url(#arrowEm)"/>
+  <rect x="604" y="576" width="152" height="34" rx="7" fill="#0F172A" stroke="#38BDF8" stroke-width="1"/>
+  <text x="680" y="591" text-anchor="middle" font-size="10.5" font-weight="800" fill="#7DD3FC">VNet Peering</text>
+  <text x="680" y="604" text-anchor="middle" font-size="9.2" font-weight="700" fill="#FDE68A">NON-TRANSITIVE</text>
+
+  <!-- UDR Enforcement Box -->
+  <rect x="602" y="654" width="156" height="218" rx="9" fill="#231D0E" stroke="#FBBF24" stroke-width="1.3"/>
+  <text x="680" y="677" text-anchor="middle" font-size="11" font-weight="800" fill="#FDE68A">UDR ENFORCEMENT</text>
+  <line x1="616" y1="686" x2="744" y2="686" stroke="#FBBF24" stroke-width="0.8" stroke-opacity="0.5"/>
+  <text x="680" y="707" text-anchor="middle" font-size="10.5" font-weight="700" fill="#F8FAFC">0.0.0.0/0 →</text>
+  <text x="680" y="724" text-anchor="middle" font-size="10.5" font-weight="700" fill="#7DD3FC">10.0.1.4 (Firewall)</text>
+  <line x1="616" y1="736" x2="744" y2="736" stroke="#FBBF24" stroke-width="0.6" stroke-opacity="0.35"/>
+  <text x="680" y="757" text-anchor="middle" font-size="9.8" fill="#E2E8F0">10.0.0.0/8 → Hub FW</text>
+  <text x="680" y="773" text-anchor="middle" font-size="9.5" fill="#94A3B8">(Spoke-to-Spoke</text>
+  <text x="680" y="787" text-anchor="middle" font-size="9.5" fill="#94A3B8">east-west inspection)</text>
+  <line x1="616" y1="799" x2="744" y2="799" stroke="#FBBF24" stroke-width="0.6" stroke-opacity="0.35"/>
+  <text x="680" y="819" text-anchor="middle" font-size="9.5" font-weight="700" fill="#6EE7B7">NSG Per Subnet</text>
+  <text x="680" y="836" text-anchor="middle" font-size="9.2" fill="#94A3B8">Least-privilege L4</text>
+  <text x="680" y="852" text-anchor="middle" font-size="9.2" fill="#94A3B8">subnet isolation</text>
+
+  <!-- Peering flags callout -->
+  <rect x="602" y="892" width="156" height="98" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="680" y="914" text-anchor="middle" font-size="9.8" font-weight="800" fill="#CBD5E1">PEERING FLAGS</text>
+  <text x="680" y="936" text-anchor="middle" font-size="9.3" font-family="monospace" fill="#7DD3FC">allow_forwarded_</text>
+  <text x="680" y="949" text-anchor="middle" font-size="9.3" font-family="monospace" fill="#7DD3FC">traffic = true</text>
+  <text x="680" y="968" text-anchor="middle" font-size="9.3" font-family="monospace" fill="#6EE7B7">use_remote_</text>
+  <text x="680" y="981" text-anchor="middle" font-size="9.3" font-family="monospace" fill="#6EE7B7">gateways = true</text>
+
+  <!-- RIGHT: SPOKE VNET (x=772..1552, w=780, y=520..1008) -->
+  <rect x="772" y="520" width="780" height="488" rx="10" fill="#0B1E20" stroke="#34D399" stroke-width="1.5"/>
+  <path d="M 782 520 H 1542 A 10 10 0 0 1 1552 530 V 554 H 772 V 530 A 10 10 0 0 1 782 520 Z" fill="#0B332C"/>
+  <text x="788" y="542" font-size="13.5" font-weight="800" fill="#6EE7B7">Spoke VNet (Workload A · Dev Sub · 10.10.0.0/16)</text>
+  <text x="1536" y="541" text-anchor="end" class="miniLabel" fill="#6EE7B7">3-TIER PRIVATE SPOKE</text>
+
+  <!-- Tier 1: Frontend Subnet -->
+  <rect x="790" y="568" width="744" height="104" rx="8" fill="#0F262A" stroke="#34D399" stroke-width="1.1"/>
+  <rect x="804" y="582" width="166" height="22" rx="6" fill="#0C3B32" stroke="#34D399" stroke-width="0.8"/>
+  <text x="887" y="597" text-anchor="middle" font-size="10" font-weight="700" fill="#6EE7B7">Frontend · 10.10.1.0/24</text>
+  <text x="984" y="598" class="cardTitle">Application Gateway (WAF v2) → Web / API Tier</text>
+  <rect x="804" y="616" width="212" height="44" rx="6" fill="#133339" stroke="#2DD4BF" stroke-width="0.9"/>
+  <text x="910" y="636" text-anchor="middle" font-size="11.2" font-weight="700" fill="#F1F5F9">Application Gateway WAF v2</text>
+  <text x="910" y="652" text-anchor="middle" font-size="9.5" fill="#99F6E4">L7 TLS, OWASP CRS &amp; path routing</text>
+  <line x1="1016" y1="638" x2="1046" y2="638" stroke="#34D399" stroke-width="1.8" marker-end="url(#arrowEm)"/>
+  <rect x="1048" y="616" width="470" height="44" rx="6" fill="#112A32" stroke="#34D399" stroke-width="0.9"/>
+  <text x="1283" y="636" text-anchor="middle" font-size="11.2" font-weight="700" fill="#F1F5F9">Modern Compute: App Service / Container Apps / AKS / VMSS</text>
+  <text x="1283" y="652" text-anchor="middle" font-size="9.5" fill="#94A3B8">Prefer managed PaaS &amp; containers over raw IaaS VMs where OS control isn't required</text>
+
+  <!-- Tier 1 -> Tier 2 arrow -->
+  <line x1="1162" y1="672" x2="1162" y2="684" stroke="#34D399" stroke-width="1.8" marker-end="url(#arrowEm)"/>
+
+  <!-- Tier 2: Backend Subnet -->
+  <rect x="790" y="684" width="744" height="104" rx="8" fill="#0F262A" stroke="#2DD4BF" stroke-width="1"/>
+  <rect x="804" y="698" width="166" height="22" rx="6" fill="#0C3B32" stroke="#2DD4BF" stroke-width="0.8"/>
+  <text x="887" y="713" text-anchor="middle" font-size="10" font-weight="700" fill="#5EEAD4">Backend · 10.10.2.0/24</text>
+  <text x="984" y="714" class="cardTitle">Internal Load Balancer → Private API &amp; Worker Tier</text>
+  <rect x="804" y="732" width="212" height="44" rx="6" fill="#133339" stroke="#2DD4BF" stroke-width="0.9"/>
+  <text x="910" y="752" text-anchor="middle" font-size="11.2" font-weight="700" fill="#F1F5F9">Internal Load Balancer</text>
+  <text x="910" y="768" text-anchor="middle" font-size="9.5" fill="#99F6E4">Standard L4, private IP, zero egress</text>
+  <line x1="1016" y1="754" x2="1046" y2="754" stroke="#34D399" stroke-width="1.8" marker-end="url(#arrowEm)"/>
+  <rect x="1048" y="732" width="470" height="44" rx="6" fill="#112A32" stroke="#2DD4BF" stroke-width="0.9"/>
+  <text x="1283" y="752" text-anchor="middle" font-size="11.2" font-weight="700" fill="#F1F5F9">Private APIs &amp; Workers: AKS / Container Apps / VMSS</text>
+  <text x="1283" y="768" text-anchor="middle" font-size="9.5" fill="#94A3B8">No direct internet ingress; egress forced through Hub Azure Firewall via UDR</text>
+
+  <!-- Tier 2 -> Tier 3 arrow -->
+  <line x1="1162" y1="788" x2="1162" y2="800" stroke="#34D399" stroke-width="1.8" marker-end="url(#arrowEm)"/>
+
+  <!-- Tier 3: Database Subnet -->
+  <rect x="790" y="800" width="744" height="98" rx="8" fill="#0F262A" stroke="#38BDF8" stroke-width="1"/>
+  <rect x="804" y="814" width="166" height="22" rx="6" fill="#0C2A45" stroke="#38BDF8" stroke-width="0.8"/>
+  <text x="887" y="829" text-anchor="middle" font-size="10" font-weight="700" fill="#7DD3FC">Database · 10.10.3.0/24</text>
+  <text x="984" y="830" class="cardTitle">Azure Database for PostgreSQL (Flexible Server PaaS)</text>
+  <text x="804" y="858" class="cardDesc">Private VNet integration / Private Endpoint only (publicNetworkAccess: Disabled) · Zone-redundant HA · Automated PITR backups</text>
+  <text x="804" y="878" font-size="10.8" fill="#7DD3FC">Authenticated via Microsoft Entra ID Managed Identity — no static database passwords in app configs.</text>
+
+  <!-- Key Vault & Shared Security Bar -->
+  <rect x="790" y="910" width="366" height="80" rx="8" fill="#1E1B12" stroke="#FBBF24" stroke-width="1.1"/>
+  <text x="806" y="934" class="cardTitle" fill="#FDE68A">Azure Key Vault (Private Endpoint)</text>
+  <text x="806" y="955" class="cardDesc">Secrets, encryption keys &amp; WAF TLS certs</text>
+  <text x="806" y="974" font-size="10.2" font-weight="600" fill="#FBBF24">RBAC authorization + disable public access</text>
+
+  <rect x="1168" y="910" width="366" height="80" rx="8" fill="#141830" stroke="#A78BFA" stroke-width="1.1"/>
+  <text x="1184" y="934" class="cardTitle" fill="#C4B5FD">Telemetry &amp; Governance Link</text>
+  <text x="1184" y="955" class="cardDesc">Logs/metrics shipped to Management Sub</text>
+  <text x="1184" y="974" font-size="10.2" font-weight="600" fill="#A78BFA">Azure Monitor · Defender · Azure Policy</text>
+
+  <!-- Bottom Takeaway Banner (y=1036..1096) -->
+  <rect x="32" y="1036" width="1536" height="60" rx="10" fill="url(#footerGrad)" stroke="#38BDF8" stroke-width="1.2" stroke-opacity="0.7"/>
+  <rect x="48" y="1051" width="166" height="30" rx="6" fill="#0B3554" stroke="#38BDF8" stroke-width="0.9"/>
+  <text x="131" y="1070" text-anchor="middle" class="footLabel">NUBENETES TAKEAWAY</text>
+  <text x="232" y="1071" class="footText">Insert a CAF Intermediate Root MG, isolate Dev/Pre-Prod/Prod subscriptions, force egress &amp; spoke-to-spoke traffic via Hub Firewall UDRs, and isolate PaaS/DB tiers with Private Endpoints.</text>
+  <text x="1552" y="1071" text-anchor="end" font-size="11" font-weight="700" fill="#64748B">nubenetes.com</text>
+</svg>
