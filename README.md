@@ -911,11 +911,11 @@ Cost per automated workflow run on the `master` trunk branch (post-December 2026
 
 | Execution Type | Frequency | New Links | Model Tier | Cost per Run (EUR) |
 | :--- | :--- | :---: | :--- | :---: |
-| **Monthly Agentic Curation (`01.1`)** | 1/month | Up to 150 | Free-First (GitHub Models / Free Key) -> `gemini-2.5-flash` / `lite` | **€0.00–€0.12** (Hard cap **€1.00**) |
-| **Weekly Intelligence Digest (`09`)** | 1/week | Incremental | Free-First -> `gemini-2.5-flash` | **€0.00–€0.04** (Hard cap **€0.25**) |
-| **Quarterly Link Cleaner (`02.1`)** | 1/quarter | 21,800+ health | Local Cache + `gemini-2.5-flash` (capped rescue) | **€0.00–€0.20** (Hard cap **€0.75**) |
+| **Monthly Agentic Curation (`01.1`)** | 1/month | Up to 150 | Free-First (`GEMINI_FREE_PR_KEY` €0.00) -> `GEMINI_COST_OPTIMAL` dynamic Lite-first | **€0.00–€0.12** (Hard cap **€1.00**) |
+| **Weekly Intelligence Digest (`09`)** | 1/week | Incremental | Free-First (`GEMINI_FREE_PR_KEY` €0.00) -> `GEMINI_COST_OPTIMAL` dynamic Lite-first | **€0.00–€0.04** (Hard cap **€0.25**) |
+| **Quarterly Link Cleaner (`02.1`)** | 1/quarter | 21,800+ health | Local Cache + `GEMINI_COST_OPTIMAL` dynamic Lite-first (capped rescue) | **€0.00–€0.20** (Hard cap **€0.75**) |
 | **V2 Elite Sync (`04.1` / `04.2`)** | Per merge | Derived V2 | Deterministic `--render-only` | **€0.00** (Zero AI tokens) |
-| **Safe PR Gatekeeper (`07.1`)** | Per PR event | 1-3 | GitHub Models / `GEMINI_FREE_PR_KEY` | **€0.00** |
+| **Safe PR Gatekeeper (`07.1`)** | Per PR event | 1-3 | `GEMINI_FREE_PR_KEY` (evergreen `-latest` + self-healing fallback) | **€0.00** |
 
 #### 3. Monthly Operational Footprint (OPEX)
 Projected monthly budget for 24/7 autonomous maintenance with December 2026 FinOps controls active.
@@ -1049,8 +1049,8 @@ Following a December 2026 cost-spike incident, Nubenetes underwent a full FinOps
 
 | FinOps Lever / Feature | Status | Exact Setting / Location | Cost Justification |
 | :--- | :--- | :--- | :--- |
-| **1. Free-First AI Cascade** | **Enabled** | `GEMINI_FREE_FIRST=true` (`models: read` + `GEMINI_FREE_PR_KEY`) in `01.1`, `01.2`, `03.2`, `03.3`, `09` | Routes non-grounded calls through GitHub Models (`€0.00`) and `GEMINI_FREE_PR_KEY` (`€0.00`) before touching Pay-As-You-Go (`GEMINI_API_KEY_1`). |
-| **2. Cheaper Model Pinning** | **Pinned** | `GEMINI_FAST_MODEL=gemini-2.5-flash` (`€0.30/€2.40`) and `GEMINI_LITE_MODEL=gemini-2.5-flash-lite` (`€0.12/€0.45`) | Replaces `gemini-4-hydrogen` (`€1.45/€7.15`) and `gemini-4-carbon` (`€3.80/€19.00`), cutting unit token prices by **3x–15x**; Lite handles triage, FastPass, rebuttals, and heading placement. |
+| **1. Free-First AI Cascade** | **Enabled** | `GEMINI_FREE_FIRST=true` + `DISABLE_GITHUB_MODELS=true` (`GEMINI_FREE_PR_KEY`, €0.00) in `01.1`–`01.4`, `02.1`, `03.2`, `03.3`, `09` | Skips retired `models.github.ai` (July 30, 2026) and dynamically discovers accessible Free-Tier Lite/Fast models via `x-goog-api-key` (`€0.00`, auto-evicting `404` / `limit: 0` models) before touching Pay-As-You-Go (`GEMINI_API_KEY_1`). |
+| **2. Self-Evolving Cost-Optimal Discovery** | **Enabled** | `GEMINI_COST_OPTIMAL=true` (zero static `gemini-2.5-*` pins) in `01.1`–`01.4`, `02.1`, `03.2`, `03.3`, `09` | Replaces brittle version pins with live `/v1beta/models` auto-discovery that filters `_DEPRECATED_MODELS`, prefers lowest-cost Lite tiers first (`gemini-2.5-flash-lite` `€0.12/€0.45` on legacy keys, `gemini-3.5-flash-lite` `€0.30/€2.40` / `gemini-flash-lite-latest`, auto-adopting future Gen-4+/5+ Lite models), and keeps `gemini-helium` / `gemini-4-hydrogen` (`€1.45/€7.15`) as resilient Fast fallbacks. |
 | **3. Two-Stage Triage Funnel** | **Enabled** | `CURATION_TWO_STAGE_TRIAGE=true` (`_triage_assets_fast` in `src/agentic_curator.py`, batch 50) | Filters Title + URL + 200-char snippet via Free/Lite **before** downloading full HTML or running Stage-2 `Curator` (eliminates ~50–70% noise at near-zero cost). |
 | **4. Source and Volume Selectivity** | **Enabled** | `RSS_MAX_PER_FEED=5`, `CURATION_MAX_LINKS=150`, undated RSS skipped, `117` redundant/0%-yield feeds removed from `data/curation_sources.yaml` | Eliminated `108` duplicate `releases.atom` feeds, `4` `commits/main.atom` feeds, `3` press/0%-yield feeds, pre-releases (`alpha`/`beta`/`rc`), roundup/hiring noise, and repeated repo releases. |
 | **5. Compact Scoring Mandates** | **Enabled** | `get_scoring_mandates()` in `src/mandate_ingestor.py` | Compresses injected mandates from `~8,838` tokens (all 61 mandates) to `~450` tokens (8 evaluation mandates), saving **~94% input tokens** per call. |

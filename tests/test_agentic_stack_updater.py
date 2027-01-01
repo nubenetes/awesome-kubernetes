@@ -259,6 +259,45 @@ class TestAgenticStackUpdater(unittest.TestCase):
         self.assertEqual(out["decision"], "HELD")
         mock_labels.assert_called_once()
 
+    def test_editorial_review_skips_retired_github_models_and_uses_valid_gemini_kwargs(self):
+        import os
+        from unittest.mock import AsyncMock
+        from src.agentic_stack_updater import editorial_review_candidates
+
+        shortlist = [
+            {
+                "meta": {
+                    "full_name": "acme/new-agent-tool",
+                    "stargazers_count": 5000,
+                    "language": "Rust",
+                    "license_spdx": "Apache-2.0",
+                    "description": "Fast agentic CLI tool.",
+                },
+                "pillar_id": "harnesses",
+                "score": {"total": 85},
+                "source_families": ["github"],
+            }
+        ]
+        captured = {}
+
+        async def _fake_gemini(prompt, **kwargs):
+            captured.update(kwargs)
+            return [{"full_name": "acme/new-agent-tool", "decision": "SKIP", "rationale": "Test"}]
+
+        with (
+            patch.dict(os.environ, {"GEMINI_FREE_PR_KEY": "free_k", "DISABLE_GITHUB_MODELS": "true"}, clear=False),
+            patch("src.agentic_stack_updater._fetch_readme_snippet", new=AsyncMock(return_value="README")),
+            patch("src.agentic_stack_updater.httpx.AsyncClient", side_effect=AssertionError("GitHub Models must not be called")),
+            patch("src.gemini_utils.call_gemini_with_retry", side_effect=_fake_gemini),
+        ):
+            approved, provider = asyncio.run(editorial_review_candidates(shortlist, self.registry, MagicMock()))
+        self.assertEqual(approved, [])
+        self.assertIn("Flash-Lite", provider)
+        self.assertTrue(captured.get("prefer_lite"))
+        self.assertTrue(captured.get("prefer_flash"))
+        self.assertTrue(captured.get("allow_free_tier"))
+        self.assertNotIn("use_lite", captured)
+
 
 if __name__ == "__main__":
     unittest.main()

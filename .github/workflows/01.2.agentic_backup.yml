@@ -52,9 +52,9 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           BACKUP_FILE: ${{ github.event.inputs.backup_file }}
           HISTORICAL_MODE: ${{ github.event.inputs.historical_mode }}
+          DISABLE_GITHUB_MODELS: 'true'
           GEMINI_FREE_FIRST: 'true'
-          GEMINI_FAST_MODEL: 'gemini-2.5-flash'
-          GEMINI_LITE_MODEL: 'gemini-2.5-flash-lite'
+          GEMINI_COST_OPTIMAL: 'true'
           GEMINI_MAX_COST_EUR: '1.00'
           GEMINI_MAX_CALLS: '250'
           GEMINI_MAX_GROUNDED_CALLS: '10'

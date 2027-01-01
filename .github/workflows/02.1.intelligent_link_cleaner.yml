@@ -70,10 +70,12 @@ jobs:
         env:
           GEMINI_API_KEY_1: ${{ secrets.GEMINI_API_KEY_1 }}
           GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_FREE_PR_KEY: ${{ secrets.GEMINI_FREE_PR_KEY }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           FORCE_FULL_CHECK: ${{ github.event.inputs.force_full_check || 'false' }}
-          GEMINI_FAST_MODEL: 'gemini-2.5-flash'
-          GEMINI_LITE_MODEL: 'gemini-2.5-flash-lite'
+          DISABLE_GITHUB_MODELS: 'true'
+          GEMINI_FREE_FIRST: 'true'
+          GEMINI_COST_OPTIMAL: 'true'
           GEMINI_MAX_COST_EUR: '0.75'
           GEMINI_MAX_CALLS: '150'
           GEMINI_MAX_GROUNDED_CALLS: '25'

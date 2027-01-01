@@ -28,7 +28,7 @@ class TestV2Advisor(unittest.TestCase):
         fg = data.get("finops_guard") or {}
         self.assertEqual(fg.get("max_monthly_eur"), 3.0)
         self.assertEqual(fg.get("currency"), "EUR")
-        self.assertEqual(fg.get("allowed_model"), "gemini-2.5-flash-lite")
+        self.assertEqual(fg.get("allowed_model"), "gemini-flash-lite-latest")
         self.assertFalse(fg.get("grounding_enabled"))
         self.assertEqual(fg.get("thinking_budget"), 0)
 
@@ -192,11 +192,17 @@ assert.equal(resolveCaps({{ MAX_MONTHLY_EUR: "abc" }}).monthlyCapMicros, 0);
 assert.equal(resolveCaps({{ MAX_MONTHLY_EUR: "-1.00" }}).monthlyCapMicros, 0);
 assert.equal(parseCapMicros("2.50", 3_000_000, 3_000_000), 2_500_000);
 
-// 2. Dynamic Lite/Flash allowed; expensive Pro/Frontier/unknown models strictly fail with MODEL_FORBIDDEN
-assert.ok(estimateWorstCaseMicros(2000, "gemini-3.8-flash-lite") > 0);
+// 2. Dynamic Lite/Flash/Helium allowed; expensive Pro/Frontier/unknown models strictly fail with MODEL_FORBIDDEN
+assert.ok(estimateWorstCaseMicros(2000, "gemini-3.5-flash-lite") > 0);
 assert.ok(estimateWorstCaseMicros(2000, "gemini-flash-lite-latest") > 0);
 assert.ok(estimateWorstCaseMicros(2000, "gemini-2.5-flash-lite") > 0);
+assert.ok(estimateWorstCaseMicros(2000, "gemini-helium") > 0);
 assert.ok(estimateWorstCaseMicros(2000, "gemini-flash-latest") > 0);
+// Modern Gen-3.5+ Lite output rate is conservatively 2500 micros/1k (€2.50/1M) vs legacy Gen-2.5 1000 micros/1k
+assert.ok(
+  computeActualUsageMicros({{ promptTokenCount: 1000, candidatesTokenCount: 1000, totalTokenCount: 2000 }}, "gemini-3.5-flash-lite", 9999) === 2850,
+  "gemini-3.5-flash-lite must bill 350/2500 micros per 1k"
+);
 assert.throws(() => estimateWorstCaseMicros(2000, "gemini-4-carbon"), (e) => e.code === "MODEL_FORBIDDEN");
 assert.throws(() => estimateWorstCaseMicros(2000, "gemini-4-neon"), (e) => e.code === "MODEL_FORBIDDEN");
 assert.throws(() => estimateWorstCaseMicros(2000, "gemini-3.1-pro-preview"), (e) => e.code === "MODEL_FORBIDDEN");

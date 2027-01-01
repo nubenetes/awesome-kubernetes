@@ -544,14 +544,22 @@ async def editorial_review_lakehouse(
         try:
             from src.gemini_utils import call_gemini_with_retry
 
-            raw = await call_gemini_with_retry(prompt, use_lite=True)
+            raw = await call_gemini_with_retry(
+                prompt,
+                response_format="json",
+                prefer_flash=True,
+                prefer_lite=True,
+                use_grounding=False,
+                allow_free_tier=True,
+                role="Stack-Editorial-Lite",
+            )
             if isinstance(raw, list):
                 decisions = raw
             elif isinstance(raw, str):
                 m = re.search(r"\[.*\]", raw, re.DOTALL)
                 if m:
                     decisions = json.loads(m.group(0))
-            provider = "Gemini Flash-Lite fallback"
+            provider = "Gemini Flash-Lite (Free-First / Cost-Optimal)"
         except Exception as e:
             log_event(f"[WARN] Lakehouse Gemini fallback failed: {str(e)[:120]}")
 

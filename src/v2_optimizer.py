@@ -8779,7 +8779,6 @@ if __name__ == "__main__":
             f.write(f"    \"{tag_name}\" : {count}\n")
         f.write("```\n\n</details>\n\n")
         
-        from src.gemini_utils import SESSION_TRACKER
         f.write(SESSION_TRACKER.get_intelligence_report())
         f.write("\n\n---\n**Detailed Architectural Audit and Decision Matrix follow in comments.**\n")
 

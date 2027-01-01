@@ -677,8 +677,37 @@ class TestPipelineInvariants(unittest.TestCase):
                 m = re.search(r"GEMINI_MAX_COST_EUR:\s*(?:\$\{\{[^}]*\|\|\s*)?'([0-9.]+)'", txt)
                 self.assertIsNotNone(m, f"Could not parse GEMINI_MAX_COST_EUR default in {wf_name}")
                 self.assertLessEqual(float(m.group(1)), 1.00, f"{wf_name} cost cap exceeds 1.00 EUR")
-                if wf_name in ("01.1.agentic_cron.yml", "03.2.agentic_v2_ai.yml", "03.3.agentic_v2_videos.yml", "09.weekly_digest.yml"):
-                    self.assertIn("GEMINI_FAST_MODEL: 'gemini-2.5-flash'", txt, f"{wf_name} must pin gemini-2.5-flash")
+                self.assertIn(
+                    "GEMINI_COST_OPTIMAL: 'true'",
+                    txt,
+                    f"{wf_name} must enable GEMINI_COST_OPTIMAL dynamic Lite-first discovery",
+                )
+                self.assertIn(
+                    "DISABLE_GITHUB_MODELS: 'true'",
+                    txt,
+                    f"{wf_name} must disable retired GitHub Models by default",
+                )
+                for banned in ("'gemini-2.5-flash'", "'gemini-2.0-", "'gemini-4-argon'", "'gemini-3.8-flash-lite'"):
+                    self.assertNotIn(banned, txt, f"{wf_name} must not hardcode deprecated/nonexistent {banned}")
+
+    def test_agentic_curator_evaluate_no_session_tracker_unbound_local(self):
+        import asyncio
+        from unittest.mock import AsyncMock, MagicMock, patch
+        import src.agentic_curator as curator_mod
+
+        fake_curator = MagicMock()
+        fake_curator.inventory = {}
+        fake_curator._save_inventory = MagicMock()
+        sample_assets = [{"url": "https://example.com/k8s-tool", "title": "K8s Tool", "source_type": "rss"}]
+        with (
+            patch.dict(os.environ, {"CURATION_TWO_STAGE_TRIAGE": "false"}),
+            patch.object(curator_mod, "AgenticCurator", return_value=fake_curator),
+            patch.object(curator_mod, "_deep_fetch_content", new=AsyncMock(return_value=("K8s content", {}))),
+            patch.object(curator_mod, "call_gemini_with_retry", new=AsyncMock(return_value=[])),
+            patch("src.inventory_manager.save_inventory"),
+        ):
+            res = asyncio.run(curator_mod.evaluate_extracted_assets(sample_assets))
+        self.assertIsInstance(res, dict)
 
     def test_scoring_mandates_compact_and_debate_guardrails(self):
         import asyncio

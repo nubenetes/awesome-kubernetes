@@ -191,9 +191,9 @@ jobs:
           RSS_MAX_PER_FEED: '5'
           CURATION_TWO_STAGE_TRIAGE: 'true'
           ENABLE_DEBATE: 'false'
+          DISABLE_GITHUB_MODELS: 'true'
           GEMINI_FREE_FIRST: 'true'
-          GEMINI_FAST_MODEL: 'gemini-2.5-flash'
-          GEMINI_LITE_MODEL: 'gemini-2.5-flash-lite'
+          GEMINI_COST_OPTIMAL: 'true'
           GEMINI_MAX_COST_EUR: ${{ github.event.inputs.max_cost_eur || '1.00' }}
           GEMINI_MAX_CALLS: '250'
           GEMINI_MAX_GROUNDED_CALLS: '10'
