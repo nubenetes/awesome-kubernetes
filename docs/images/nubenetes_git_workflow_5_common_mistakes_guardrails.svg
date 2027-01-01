@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A"/>
+      <stop offset="55%" stop-color="#0D1426"/>
+      <stop offset="100%" stop-color="#090E1A"/>
+    </linearGradient>
+    <linearGradient id="hdr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#431407"/>
+      <stop offset="42%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0C4A6E"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F97316"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1600" height="1120" fill="url(#bg)"/>
+
+  <!-- HEADER BANNER (y=24..128) -->
+  <rect x="36" y="24" width="1528" height="104" rx="14" fill="url(#hdr)" stroke="#334155" stroke-width="1.5"/>
+  <rect x="36" y="24" width="1528" height="4" rx="2" fill="url(#accentBar)"/>
+
+  <!-- Git Diamond Emblem -->
+  <g transform="translate(72, 46)">
+    <rect x="10" y="10" width="40" height="40" rx="8" transform="rotate(45 30 30)" fill="#EA580C" stroke="#FDBA74" stroke-width="1.5"/>
+    <line x1="22" y1="18" x2="36" y2="32" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+    <line x1="22" y1="18" x2="22" y2="42" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="22" cy="18" r="4.2" fill="#FFFFFF"/>
+    <circle cx="22" cy="42" r="4.2" fill="#FFFFFF"/>
+    <circle cx="36" cy="32" r="4.2" fill="#FFFFFF"/>
+  </g>
+
+  <text x="150" y="54" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#FDBA74">NUBENETES ARCHITECTURE BLUEPRINT · GIT · VERSION CONTROL &amp; CI/CD HYGIENE</text>
+  <text x="150" y="88" font-family="DejaVu Sans, Arial, sans-serif" font-size="31" font-weight="800" fill="#F8FAFC">Git Workflow Discipline: 5 Common Mistakes to Avoid</text>
+  <text x="150" y="113" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="500" fill="#CBD5E1">Atomic Commits  ·  Protected main &amp; PRs  ·  Safe Shared History  ·  Staged Diff Audits  ·  Verified Conflict Resolution</text>
+
+  <!-- Header Right Badges -->
+  <rect x="1220" y="42" width="314" height="30" rx="15" fill="#1E293B" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="1377" y="62" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#BAE6FD">5 Anti-Patterns  →  Safe Patterns</text>
+  <rect x="1220" y="80" width="314" height="28" rx="14" fill="#064E3B" stroke="#34D399" stroke-width="1.2"/>
+  <text x="1377" y="99" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#A7F3D0">--force-with-lease  ·  git reflog  ·  Rulesets</text>
+
+  <!-- COLUMN HEADERS (y=142..166) -->
+  <text x="118" y="160" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="800" letter-spacing="1.2" fill="#94A3B8">COMMON MISTAKE &amp; ENGINEERING IMPACT</text>
+  <text x="582" y="160" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="800" letter-spacing="1.2" fill="#FCA5A5">✗  ANTI-PATTERN (AVOID)</text>
+  <text x="1038" y="160" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="800" letter-spacing="1.2" fill="#6EE7B7">✓  SAFE PRODUCTION PATTERN</text>
+
+  <!-- ROW 01 (y=174..304, h=130) -->
+  <rect x="36" y="174" width="1528" height="130" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1.4"/>
+  <circle cx="78" cy="239" r="24" fill="#1E3A8A" stroke="#60A5FA" stroke-width="1.8"/>
+  <text x="78" y="246" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="800" fill="#EFF6FF">01</text>
+
+  <text x="118" y="210" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="800" fill="#F8FAFC">Oversized Monolithic Commits</text>
+  <text x="118" y="236" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">Bundling unrelated features, refactors &amp; fixes slows</text>
+  <text x="118" y="256" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">code review, breaks git bisect, and makes rolling</text>
+  <text x="118" y="276" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">back a single faulty change risky.</text>
+
+  <rect x="562" y="192" width="438" height="94" rx="9" fill="#2A0F14" stroke="#EF4444" stroke-width="1.4"/>
+  <text x="582" y="217" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#FCA5A5">✗  UNREVIEWABLE &amp; HARD TO REVERT</text>
+  <text x="582" y="244" font-family="DejaVu Sans Mono, monospace" font-size="13" fill="#FECACA">git commit -m "Massive changes"</text>
+  <text x="582" y="269" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#F87171">42 files changed · mixed formatting + logic + bugfix</text>
+
+  <rect x="1018" y="192" width="526" height="94" rx="9" fill="#052E24" stroke="#10B981" stroke-width="1.4"/>
+  <text x="1038" y="217" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#6EE7B7">✓  ATOMIC, SINGLE-INTENT COMMITS</text>
+  <text x="1038" y="243" font-family="DejaVu Sans Mono, monospace" font-size="12.5" fill="#D1FAE5">git add -p   # stage one logical hunk</text>
+  <text x="1038" y="268" font-family="DejaVu Sans Mono, monospace" font-size="12.5" fill="#A7F3D0">git commit -m "feat(auth): validate JWT audience"</text>
+
+  <!-- ROW 02 (y=318..448, h=130) -->
+  <rect x="36" y="318" width="1528" height="130" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1.4"/>
+  <circle cx="78" cy="383" r="24" fill="#1E3A8A" stroke="#60A5FA" stroke-width="1.8"/>
+  <text x="78" y="390" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="800" fill="#EFF6FF">02</text>
+
+  <text x="118" y="354" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="800" fill="#F8FAFC">Pushing Directly to main</text>
+  <text x="118" y="380" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">Bypassing short-lived branches and Pull Requests</text>
+  <text x="118" y="400" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">skips peer review, automated CI checks, security</text>
+  <text x="118" y="420" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">scans, and traceable change approval on trunk.</text>
+
+  <rect x="562" y="336" width="438" height="94" rx="9" fill="#2A0F14" stroke="#EF4444" stroke-width="1.4"/>
+  <text x="582" y="361" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#FCA5A5">✗  UNREVIEWED TRUNK MUTATION</text>
+  <text x="582" y="388" font-family="DejaVu Sans Mono, monospace" font-size="13" fill="#FECACA">git push origin main</text>
+  <text x="582" y="413" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#F87171">No PR review · no CI status gate · breaks trunk builds</text>
+
+  <rect x="1018" y="336" width="526" height="94" rx="9" fill="#052E24" stroke="#10B981" stroke-width="1.4"/>
+  <text x="1038" y="361" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#6EE7B7">✓  BRANCH + PR + GITHUB RULESETS</text>
+  <text x="1038" y="387" font-family="DejaVu Sans Mono, monospace" font-size="12.5" fill="#D1FAE5">git switch -c feat/payment-timeout</text>
+  <text x="1038" y="412" font-family="DejaVu Sans Mono, monospace" font-size="12.5" fill="#A7F3D0">git push -u origin feat/payment-timeout  # open PR</text>
+
+  <!-- ROW 03 (y=462..592, h=130) -->
+  <rect x="36" y="462" width="1528" height="130" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1.4"/>
+  <circle cx="78" cy="527" r="24" fill="#1E3A8A" stroke="#60A5FA" stroke-width="1.8"/>
+  <text x="78" y="534" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="800" fill="#EFF6FF">03</text>
+
+  <text x="118" y="498" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="800" fill="#F8FAFC">Rewriting Shared History</text>
+  <text x="118" y="524" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">Running rebase or --amend on commits teammates</text>
+  <text x="118" y="544" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">already pulled alters SHAs, triggers diverged</text>
+  <text x="118" y="564" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">conflicts, and risks overwriting unseen commits.</text>
+
+  <rect x="562" y="480" width="438" height="94" rx="9" fill="#2A0F14" stroke="#EF4444" stroke-width="1.4"/>
+  <text x="582" y="505" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#FCA5A5">✗  SHARED SHA CHURN &amp; BLIND FORCE</text>
+  <text x="582" y="531" font-family="DejaVu Sans Mono, monospace" font-size="12.5" fill="#FECACA">git rebase -i HEAD~3  # on shared branch</text>
+  <text x="582" y="556" font-family="DejaVu Sans Mono, monospace" font-size="12.5" fill="#F87171">git push --force      # overwrites others</text>
+
+  <rect x="1018" y="480" width="526" height="94" rx="9" fill="#052E24" stroke="#10B981" stroke-width="1.4"/>
+  <text x="1038" y="505" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#6EE7B7">✓  REVERT SHARED · LEASE PRIVATE · REFLOG</text>
+  <text x="1038" y="531" font-family="DejaVu Sans Mono, monospace" font-size="12.5" fill="#D1FAE5">git revert &lt;sha&gt;                     # shared branch</text>
+  <text x="1038" y="556" font-family="DejaVu Sans Mono, monospace" font-size="12.5" fill="#A7F3D0">git push --force-with-lease          # private only</text>
+
+  <!-- ROW 04 (y=606..736, h=130) -->
+  <rect x="36" y="606" width="1528" height="130" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1.4"/>
+  <circle cx="78" cy="671" r="24" fill="#1E3A8A" stroke="#60A5FA" stroke-width="1.8"/>
+  <text x="78" y="678" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="800" fill="#EFF6FF">04</text>
+
+  <text x="118" y="642" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="800" fill="#F8FAFC">Not Reviewing Staged Changes</text>
+  <text x="118" y="668" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">Blindly running git add . stages stray debug logs,</text>
+  <text x="118" y="688" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">local .env secrets, build outputs, or unintended</text>
+  <text x="118" y="708" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">edits that pollute history or leak credentials.</text>
+
+  <rect x="562" y="624" width="438" height="94" rx="9" fill="#2A0F14" stroke="#EF4444" stroke-width="1.4"/>
+  <text x="582" y="649" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#FCA5A5">✗  BLIND STAGING &amp; SECRET LEAK RISK</text>
+  <text x="582" y="676" font-family="DejaVu Sans Mono, monospace" font-size="13" fill="#FECACA">git add . &amp;&amp; git commit -m "fix"</text>
+  <text x="582" y="701" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#F87171">May stage .env, tmp/, console.log, or unrelated files</text>
+
+  <rect x="1018" y="624" width="526" height="94" rx="9" fill="#052E24" stroke="#10B981" stroke-width="1.4"/>
+  <text x="1038" y="649" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#6EE7B7">✓  TARGETED STAGING + STAGED DIFF AUDIT</text>
+  <text x="1038" y="675" font-family="DejaVu Sans Mono, monospace" font-size="12.5" fill="#D1FAE5">git status &amp;&amp; git add src/   # or git add -p</text>
+  <text x="1038" y="700" font-family="DejaVu Sans Mono, monospace" font-size="12.5" fill="#A7F3D0">git diff --staged            # inspect exact delta</text>
+
+  <!-- ROW 05 (y=750..880, h=130) -->
+  <rect x="36" y="750" width="1528" height="130" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1.4"/>
+  <circle cx="78" cy="815" r="24" fill="#1E3A8A" stroke="#60A5FA" stroke-width="1.8"/>
+  <text x="78" y="822" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="800" fill="#EFF6FF">05</text>
+
+  <text x="118" y="786" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="800" fill="#F8FAFC">Unverified Conflict Resolution</text>
+  <text x="118" y="812" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">Zero Git conflict markers does not guarantee valid</text>
+  <text x="118" y="832" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">code — semantic clashes, dropped imports, and</text>
+  <text x="118" y="852" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">stale logic slip silently past syntactic merges.</text>
+
+  <rect x="562" y="768" width="438" height="94" rx="9" fill="#2A0F14" stroke="#EF4444" stroke-width="1.4"/>
+  <text x="582" y="793" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#FCA5A5">✗  DELETE MARKERS &amp; PUSH UNTESTED</text>
+  <text x="582" y="820" font-family="DejaVu Sans Mono, monospace" font-size="12.5" fill="#FECACA">git merge feat/api  # accept &amp; commit blind</text>
+  <text x="582" y="845" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#F87171">Broken build, missing validation, or silent regression</text>
+
+  <rect x="1018" y="768" width="526" height="94" rx="9" fill="#052E24" stroke="#10B981" stroke-width="1.4"/>
+  <text x="1038" y="793" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#6EE7B7">✓  DIFF, BUILD &amp; RUN TESTS BEFORE COMMIT</text>
+  <text x="1038" y="819" font-family="DejaVu Sans Mono, monospace" font-size="12.5" fill="#D1FAE5">git diff --check   # verify zero stray markers</text>
+  <text x="1038" y="844" font-family="DejaVu Sans Mono, monospace" font-size="12.5" fill="#A7F3D0">npm run build &amp;&amp; npm test &amp;&amp; git commit</text>
+
+  <!-- BOTTOM GUARDRAILS & RECOVERY STRIP (y=902..1054, h=152) -->
+  <rect x="36" y="902" width="492" height="152" rx="12" fill="#172554" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="60" y="933" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#7DD3FC">↺  Safe Rewrites &amp; Local Recovery</text>
+  <text x="60" y="960" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.2" fill="#E2E8F0">• Private PR branch rewrite: always use</text>
+  <text x="72" y="980" font-family="DejaVu Sans Mono, monospace" font-size="12" fill="#BAE6FD">git push --force-with-lease</text>
+  <text x="60" y="1005" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.2" fill="#E2E8F0">• Lost commit after bad reset/rebase? Run</text>
+  <text x="72" y="1025" font-family="DejaVu Sans Mono, monospace" font-size="12" fill="#BAE6FD">git reflog  →  git checkout -b rescue &lt;sha&gt;</text>
+  <text x="60" y="1044" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#93C5FD">Recovers local HEAD moves before garbage collection</text>
+
+  <rect x="554" y="902" width="492" height="152" rx="12" fill="#1E1B4B" stroke="#A78BFA" stroke-width="1.5"/>
+  <text x="578" y="933" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#DDD6FE">🛡  Control-Plane Guardrails (Rulesets)</text>
+  <text x="578" y="960" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.2" fill="#E2E8F0">• Enforce on main — do not rely on memory:</text>
+  <text x="590" y="982" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#E0E7FF">– Block direct pushes &amp; force-pushes to trunk</text>
+  <text x="590" y="1004" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#E0E7FF">– Require Pull Request review + CI status checks</text>
+  <text x="590" y="1026" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#E0E7FF">– Enable secret scanning &amp; push protection</text>
+  <text x="578" y="1044" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#C4B5FD">Pair with local ~/.gitconfig: pull.ff=only, zdiff3</text>
+
+  <rect x="1072" y="902" width="492" height="152" rx="12" fill="#0F172A" stroke="#34D399" stroke-width="1.5"/>
+  <text x="1096" y="933" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#A7F3D0">★  Key Engineering Principle</text>
+  <text x="1096" y="960" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.2" fill="#E2E8F0">Git is not just a transport tool to push code.</text>
+  <text x="1096" y="982" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.2" fill="#E2E8F0">Clean, reviewed, atomic history is what unlocks:</text>
+  <text x="1108" y="1004" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#A7F3D0">✓ Fast peer &amp; AI-assisted PR reviews</text>
+  <text x="1108" y="1025" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#A7F3D0">✓ Deterministic git bisect &amp; surgical git revert</text>
+  <text x="1096" y="1044" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#6EE7B7">✓ Confident recovery when production changes fail</text>
+
+  <!-- FOOTER BAR (y=1068..1096) -->
+  <rect x="36" y="1068" width="1528" height="28" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <text x="56" y="1086" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="600" fill="#94A3B8">Nubenetes Architecture Blueprint  ·  Git Workflow Discipline  ·  Atomic Commits · Trunk-Based PRs · Safe History &amp; Recovery</text>
+  <text x="1544" y="1086" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#38BDF8">nubenetes.com/blueprints/</text>
+</svg>

@@ -4,15 +4,15 @@ okf_version: "0.3"
 name: "Nubenetes Visual Architecture Blueprints Gallery"
 trust: verified
 freshness: active
-description: "Interactive visual catalog of all 122 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints across 51 Category Hubs."
+description: "Interactive visual catalog of all 123 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints across 51 Category Hubs."
 search:
   boost: 3
 ---
 
 # Visual Architecture Blueprints Gallery
 
-!!! info "122 Original Dark-Slate Vector Architecture Blueprints Across 8 Balanced Domain Tracks and 51 Category Hubs"
-    Browse and filter all **122 Nubenetes vector SVG blueprints** by **Cloud**, **Engineering Role**, **Category Hub**, or **Track** — switch between the visual **Grid** and **Compact** index, or click any diagram to zoom, pan, and step through filtered blueprints with `← / →`. Every card links straight to its full **Category Deep Dive** and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
+!!! info "123 Original Dark-Slate Vector Architecture Blueprints Across 8 Balanced Domain Tracks and 51 Category Hubs"
+    Browse and filter all **123 Nubenetes vector SVG blueprints** by **Cloud**, **Engineering Role**, **Category Hub**, or **Track** — switch between the visual **Grid** and **Compact** index, or click any diagram to zoom, pan, and step through filtered blueprints with `← / →`. Every card links straight to its full **Category Deep Dive** and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
 
 <div class="nb-bp-gallery" markdown="0">
 <div class="nb-bp-gallery-controls">
@@ -34,7 +34,7 @@ search:
 <option value="5">5. Infrastructure as Code, GitOps and Platform Engineering (20)</option>
 <option value="6">6. Observability and AIOps (12)</option>
 <option value="7">7. APIs, Messaging, Streaming and Enterprise Integration (15)</option>
-<option value="8">8. AI-Era Delivery, Methodologies and Engineering Roles (11)</option>
+<option value="8">8. AI-Era Delivery, Methodologies and Engineering Roles (12)</option>
 </select>
 </div>
 <div class="v2-sort-group">
@@ -65,6 +65,7 @@ search:
 <option value="aws">AWS (2)</option>
 <option value="chaos-engineering">Chaos Engineering (2)</option>
 <option value="finops">FinOps (2)</option>
+<option value="git">Git (2)</option>
 <option value="GoogleCloudPlatform">Google Cloud Platform (GCP) (2)</option>
 <option value="kubernetes">Kubernetes (2)</option>
 <option value="kubernetes-networking">Kubernetes Networking (2)</option>
@@ -79,7 +80,6 @@ search:
 <option value="docker">Docker (1)</option>
 <option value="eu-sovereign-cloud">EU Sovereign Cloud Overview &amp; TCO (1)</option>
 <option value="forward-deployed-engineering">Forward Deployed Engineering (FDE) (1)</option>
-<option value="git">Git (1)</option>
 <option value="grafana">Grafana (1)</option>
 <option value="interview-questions">Interview Questions (1)</option>
 <option value="introduction">Introduction (1)</option>
@@ -101,20 +101,20 @@ search:
 </div>
 <div class="nb-bp-pill-toolbar" role="toolbar" focusgroup="toolbar wrap" aria-label="Filter blueprints by Cloud, Role, or Format">
 <div class="nb-bp-facet-group" role="group" aria-label="All and Cloud Ecosystems">
-<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">122</span></button>
+<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">123</span></button>
 <span class="nb-bp-facet-label" aria-hidden="true">Cloud:</span>
 <button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; CNCF" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; CNCF</span><span class="v2-pill-count">87</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Azure" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Azure</span><span class="v2-pill-count">57</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="AWS" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">AWS</span><span class="v2-pill-count">28</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="EU Sovereign &amp; On-Prem" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">EU Sovereign &amp; On-Prem</span><span class="v2-pill-count">29</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="GCP" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">GCP</span><span class="v2-pill-count">18</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Multi-Cloud &amp; Agnostic" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Multi-Cloud &amp; Agnostic</span><span class="v2-pill-count">6</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Multi-Cloud &amp; Agnostic" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Multi-Cloud &amp; Agnostic</span><span class="v2-pill-count">7</span></button>
 </div>
 <div class="nb-bp-facet-group" role="group" aria-label="Engineering Roles">
 <span class="nb-bp-facet-label" aria-hidden="true">Role:</span>
 <button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; SRE" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; SRE</span><span class="v2-pill-count">90</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Platform &amp; IaC" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Platform &amp; IaC</span><span class="v2-pill-count">77</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">71</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">72</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">54</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="FinOps &amp; Strategy" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">FinOps &amp; Strategy</span><span class="v2-pill-count">31</span></button>
 </div>
@@ -130,7 +130,7 @@ search:
 </div>
 </div>
 <div class="v2-filter-stats">
-<span class="v2-stats-summary" role="status" aria-live="polite">Showing <strong id="nb-bp-visible">122</strong> of <strong>122</strong> blueprints</span>
+<span class="v2-stats-summary" role="status" aria-live="polite">Showing <strong id="nb-bp-visible">123</strong> of <strong>123</strong> blueprints</span>
 <button type="button" id="nb-bp-reset" class="v2-reset-btn" hidden>Reset filters</button>
 </div>
 </div>
@@ -141,7 +141,7 @@ search:
 </div>
 <div id="nb-bp-toc" class="nb-bp-toc" hidden>
 <div class="nb-bp-toc__header">
-<span class="nb-bp-toc__heading">Tracks &amp; Hubs <span id="nb-bp-toc-total" class="nb-bp-toc__total">122</span></span>
+<span class="nb-bp-toc__heading">Tracks &amp; Hubs <span id="nb-bp-toc-total" class="nb-bp-toc__total">123</span></span>
 <div class="nb-bp-toc__tools">
 <button type="button" id="nb-bp-toc-reset" class="nb-bp-toc__tool-btn nb-bp-toc__tool-btn--reset" hidden>Reset</button>
 <button type="button" id="nb-bp-toc-expand" class="nb-bp-toc__tool-btn" aria-expanded="false">Expand all</button>
@@ -261,14 +261,14 @@ search:
 <div class="nb-bp-toc__group" data-toc-track-group="8">
 <div class="nb-bp-toc__track-row">
 <button type="button" class="nb-bp-toc__toggle" data-bp-toc-toggle="8" aria-expanded="false" aria-controls="nb-bp-toc-cats-8" aria-label="Toggle Track 8 category hubs">&#9656;</button>
-<a href="#track-8" class="nb-bp-toc__track-link" data-bp-toc-track="8"><span class="nb-bp-toc__num">8.</span><span class="nb-bp-toc__label">AI-Era Delivery, Methodologies and Engineering Roles</span><span class="nb-bp-toc__count" data-toc-track-count="8">11</span></a>
+<a href="#track-8" class="nb-bp-toc__track-link" data-bp-toc-track="8"><span class="nb-bp-toc__num">8.</span><span class="nb-bp-toc__label">AI-Era Delivery, Methodologies and Engineering Roles</span><span class="nb-bp-toc__count" data-toc-track-count="8">12</span></a>
 </div>
 <ul id="nb-bp-toc-cats-8" class="nb-bp-toc__cats" data-toc-cats="8" hidden>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="project-management-methodology" data-bp-toc-cat-track="8" aria-pressed="false" title="Filter Track 8 by Project Management Methodology (3)"><span class="nb-bp-toc__cat-label">Project Management Methodology</span><span class="nb-bp-toc__count" data-toc-cat-count="8:project-management-methodology">3</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="ai-engineering" data-bp-toc-cat-track="8" aria-pressed="false" title="Filter Track 8 by AI Engineering Roadmap (2)"><span class="nb-bp-toc__cat-label">AI Engineering Roadmap</span><span class="nb-bp-toc__count" data-toc-cat-count="8:ai-engineering">2</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="devops" data-bp-toc-cat-track="8" aria-pressed="false" title="Filter Track 8 by DevOps (2)"><span class="nb-bp-toc__cat-label">DevOps</span><span class="nb-bp-toc__count" data-toc-cat-count="8:devops">2</span></button></li>
+<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="git" data-bp-toc-cat-track="8" aria-pressed="false" title="Filter Track 8 by Git (2)"><span class="nb-bp-toc__cat-label">Git</span><span class="nb-bp-toc__count" data-toc-cat-count="8:git">2</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="forward-deployed-engineering" data-bp-toc-cat-track="8" aria-pressed="false" title="Filter Track 8 by Forward Deployed Engineering (FDE) (1)"><span class="nb-bp-toc__cat-label">Forward Deployed Engineering (FDE)</span><span class="nb-bp-toc__count" data-toc-cat-count="8:forward-deployed-engineering">1</span></button></li>
-<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="git" data-bp-toc-cat-track="8" aria-pressed="false" title="Filter Track 8 by Git (1)"><span class="nb-bp-toc__cat-label">Git</span><span class="nb-bp-toc__count" data-toc-cat-count="8:git">1</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="interview-questions" data-bp-toc-cat-track="8" aria-pressed="false" title="Filter Track 8 by Interview Questions (1)"><span class="nb-bp-toc__cat-label">Interview Questions</span><span class="nb-bp-toc__count" data-toc-cat-count="8:interview-questions">1</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="mlops" data-bp-toc-cat-track="8" aria-pressed="false" title="Filter Track 8 by MLOps (1)"><span class="nb-bp-toc__cat-label">MLOps</span><span class="nb-bp-toc__count" data-toc-cat-count="8:mlops">1</span></button></li>
 </ul>
@@ -301,6 +301,7 @@ search:
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="aws" aria-pressed="false" title="Filter all tracks by AWS (2)"><span class="nb-bp-toc__cat-label">AWS</span><span class="nb-bp-toc__count" data-toc-global-cat-count="aws">2</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="chaos-engineering" aria-pressed="false" title="Filter all tracks by Chaos Engineering (2)"><span class="nb-bp-toc__cat-label">Chaos Engineering</span><span class="nb-bp-toc__count" data-toc-global-cat-count="chaos-engineering">2</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="finops" aria-pressed="false" title="Filter all tracks by FinOps (2)"><span class="nb-bp-toc__cat-label">FinOps</span><span class="nb-bp-toc__count" data-toc-global-cat-count="finops">2</span></button></li>
+<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="git" aria-pressed="false" title="Filter all tracks by Git (2)"><span class="nb-bp-toc__cat-label">Git</span><span class="nb-bp-toc__count" data-toc-global-cat-count="git">2</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="GoogleCloudPlatform" aria-pressed="false" title="Filter all tracks by Google Cloud Platform (GCP) (2)"><span class="nb-bp-toc__cat-label">Google Cloud Platform (GCP)</span><span class="nb-bp-toc__count" data-toc-global-cat-count="GoogleCloudPlatform">2</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="kubernetes" aria-pressed="false" title="Filter all tracks by Kubernetes (2)"><span class="nb-bp-toc__cat-label">Kubernetes</span><span class="nb-bp-toc__count" data-toc-global-cat-count="kubernetes">2</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="kubernetes-networking" aria-pressed="false" title="Filter all tracks by Kubernetes Networking (2)"><span class="nb-bp-toc__cat-label">Kubernetes Networking</span><span class="nb-bp-toc__count" data-toc-global-cat-count="kubernetes-networking">2</span></button></li>
@@ -315,7 +316,6 @@ search:
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="docker" aria-pressed="false" title="Filter all tracks by Docker (1)"><span class="nb-bp-toc__cat-label">Docker</span><span class="nb-bp-toc__count" data-toc-global-cat-count="docker">1</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="eu-sovereign-cloud" aria-pressed="false" title="Filter all tracks by EU Sovereign Cloud Overview &amp; TCO (1)"><span class="nb-bp-toc__cat-label">EU Sovereign Cloud Overview &amp; TCO</span><span class="nb-bp-toc__count" data-toc-global-cat-count="eu-sovereign-cloud">1</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="forward-deployed-engineering" aria-pressed="false" title="Filter all tracks by Forward Deployed Engineering (FDE) (1)"><span class="nb-bp-toc__cat-label">Forward Deployed Engineering (FDE)</span><span class="nb-bp-toc__count" data-toc-global-cat-count="forward-deployed-engineering">1</span></button></li>
-<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="git" aria-pressed="false" title="Filter all tracks by Git (1)"><span class="nb-bp-toc__cat-label">Git</span><span class="nb-bp-toc__count" data-toc-global-cat-count="git">1</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="grafana" aria-pressed="false" title="Filter all tracks by Grafana (1)"><span class="nb-bp-toc__cat-label">Grafana</span><span class="nb-bp-toc__count" data-toc-global-cat-count="grafana">1</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="interview-questions" aria-pressed="false" title="Filter all tracks by Interview Questions (1)"><span class="nb-bp-toc__cat-label">Interview Questions</span><span class="nb-bp-toc__count" data-toc-global-cat-count="interview-questions">1</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="introduction" aria-pressed="false" title="Filter all tracks by Introduction (1)"><span class="nb-bp-toc__cat-label">Introduction</span><span class="nb-bp-toc__count" data-toc-global-cat-count="introduction">1</span></button></li>
@@ -2799,7 +2799,7 @@ search:
 </div>
 </section>
 <section id="track-8" class="nb-bp-track-section" data-track-section="8" tabindex="-1">
-<h2>Track 8: AI-Era Delivery, Methodologies and Engineering Roles <span class="nb-bp-track-count">11</span></h2>
+<h2>Track 8: AI-Era Delivery, Methodologies and Engineering Roles <span class="nb-bp-track-count">12</span></h2>
 <div class="nb-bp-grid">
 <article class="nb-bp-card" id="devops-2030-strategic-blueprint-the-four-specialization-lanes-and-the-two-lane-mastery-rule" data-track="8" data-cat="devops" data-tags="Kubernetes &amp; CNCF|Platform &amp; IaC|Kubernetes &amp; SRE|AI &amp; MLOps|Security &amp; Governance|FinOps &amp; Strategy|Flagship Open|Homepage Showcase" data-svgs="/images/nubenetes_devops_2030_four_lanes_architecture.svg" data-bp-title="DevOps 2030 Strategic Blueprint: The Four Specialization Lanes and the Two-Lane Mastery Rule" data-deep-url="/devops/#architectural-blueprint-devops-2030-the-four-specialization-lanes-and-the-two-lane-mastery-rule" data-home-url="/#devops-2030-strategic-blueprint-the-four-specialization-lanes-and-the-two-lane-mastery-rule" data-search="DevOps 2030 Strategic Blueprint: The Four Specialization Lanes and the Two-Lane Mastery Rule Unfolded 2030 Premise · 4 Specialization Lanes · Two-Lane Mastery Rule · Zero Ticket-Ops The generalist era of hand-scripting CI Bash, copy-pasting Helm YAML, and chasing ticket queues is ending. Between 2027 and 2030, autonomous agents, declarative control planes, and policy-as-code split Cloud-Native operations into four specialized... AI-Era Delivery, Methodologies and Engineering Roles DevOps devops Kubernetes &amp; CNCF Platform &amp; IaC Kubernetes &amp; SRE AI &amp; MLOps Security &amp; Governance FinOps &amp; Strategy Flagship Open Homepage Showcase ">
 <a class="nb-bp-card__visual" href="/images/nubenetes_devops_2030_four_lanes_architecture.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: DevOps 2030 Strategic Blueprint: The Four Specialization Lanes and the Two-Lane Mastery Rule"><img class="nb-bp-card__img" src="/images/nubenetes_devops_2030_four_lanes_architecture.svg" alt="DevOps 2030 Strategic Blueprint: The Four Specialization Lanes and the Two-Lane Mastery Rule" width="1600" height="1120" loading="lazy" decoding="async" /></a>
@@ -2988,6 +2988,25 @@ search:
 <div class="nb-bp-card__actions">
 <a class="nb-bp-card__action" href="/git/#architectural-blueprint-human-in-the-loop-pr-review-with-github-copilot-cli-agents-review-first-humans-verify-last">📖 Deep Dive</a>
 <a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_github_copilot_cli_pr_review_human_in_the_loop.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" id="git-workflow-discipline-5-common-git-mistakes-to-avoid-and-recovery-guardrails" data-track="8" data-cat="git" data-tags="Multi-Cloud &amp; Agnostic|Security &amp; Governance" data-svgs="/images/nubenetes_git_workflow_5_common_mistakes_guardrails.svg" data-bp-title="Git Workflow Discipline: 5 Common Git Mistakes to Avoid and Recovery Guardrails" data-deep-url="/git/#architectural-blueprint-git-workflow-discipline-5-common-mistakes-to-avoid-and-production-recovery-guardrails" data-home-url="/#ai-era-delivery-methodologies-and-engineering-roles" data-search="Git Workflow Discipline: 5 Common Git Mistakes to Avoid and Recovery Guardrails Git Workflow · Atomic Commits · Protected main &amp; PRs · --force-with-lease · git reflog · Post-Conflict Tests Prevent the five everyday Git anti-patterns that slow reviews, break git bisect, leak stray files, and corrupt shared branches: keep commits atomic (git add -p + git diff --staged), protect main with GitHub Rulesets, use git revert on shared history... AI-Era Delivery, Methodologies and Engineering Roles Git git Multi-Cloud &amp; Agnostic Security &amp; Governance ">
+<a class="nb-bp-card__visual" href="/images/nubenetes_git_workflow_5_common_mistakes_guardrails.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: Git Workflow Discipline: 5 Common Git Mistakes to Avoid and Recovery Guardrails"><img class="nb-bp-card__img" src="/images/nubenetes_git_workflow_5_common_mistakes_guardrails.svg" alt="Git Workflow Discipline: 5 Common Git Mistakes to Avoid and Recovery Guardrails" width="1600" height="1120" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<button type="button" class="nb-bp-card__cat-chip" data-bp-cat-jump="git" title="Filter blueprints in Git">📂 Git</button>
+<span class="nb-bp-card__badge">Git Workflow · Atomic Commits · Protected main &amp; PRs · --force-with-lease · git reflog · Post-Conflict Tests</span>
+</div>
+<h3 class="nb-bp-card__title">Git Workflow Discipline: 5 Common Git Mistakes to Avoid and Recovery Guardrails</h3>
+<p class="nb-bp-card__summary">Prevent the five everyday Git anti-patterns that slow reviews, break git bisect, leak stray files, and corrupt shared branches: keep commits atomic (git add -p + git diff --staged), protect main with GitHub Rulesets, use git revert on shared history...</p>
+<div class="nb-bp-card__tags">
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Multi-Cloud &amp; Agnostic" title="Toggle filter: Multi-Cloud &amp; Agnostic">Multi-Cloud &amp; Agnostic</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Security &amp; Governance" title="Toggle filter: Security &amp; Governance">Security &amp; Governance</button>
+</div>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/git/#architectural-blueprint-git-workflow-discipline-5-common-mistakes-to-avoid-and-production-recovery-guardrails">📖 Deep Dive</a>
+<a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_git_workflow_5_common_mistakes_guardrails.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
 </div>
 </div>
 </article>

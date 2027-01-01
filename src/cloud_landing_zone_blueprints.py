@@ -8568,6 +8568,95 @@ gh pr merge 42 --squash --delete-branch
 *Official References (HTTP-200 Verified Training and Documentation):* **[Microsoft Learn (~40 min) — Foundations of Agentic AI in GitHub (EN)](https://learn.microsoft.com/en-us/training/modules/foundations-agentic-ai/)** · **[Fundamentos de la IA Agéntica en GitHub (ES)](https://learn.microsoft.com/es-es/training/modules/foundations-agentic-ai/)** · [GitHub Copilot CLI Concepts](https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-cli) · [Use GitHub Copilot CLI](https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/overview) · [Copilot Code Review](https://docs.github.com/en/copilot/how-tos/use-copilot-agents/use-code-review) · [Copilot on GitHub](https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github) · [Repository Custom Instructions](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/add-custom-instructions/add-repository-instructions) · [`gh pr checkout`](https://cli.github.com/manual/gh_pr_checkout) · [`gh pr diff`](https://cli.github.com/manual/gh_pr_diff) · [`gh pr merge`](https://cli.github.com/manual/gh_pr_merge) · [GitHub Rulesets](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets) · [`CODEOWNERS`](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners) · [GitHub Copilot](https://github.com/features/copilot).
 
 *Cross-Linked Hubs:* [Post-Scrum Methodologies and AI Software Factories (Human Verification Bottleneck)](project-management-methodology.md#architectural-blueprint-post-scrum-methodologies-and-role-evolution-for-ai-agent-teams) · [GitHub Copilot App With Azure DevOps Repos Governance](cicd.md#architectural-blueprint-github-copilot-app-with-azure-devops-repos-agent-merge-governance-and-branch-policy-guardrails) · [AI Agent Harness Architecture (Model Plus Harness)](ai-agents-mcp.md#architectural-blueprint-ai-agent-harness-architecture-model-plus-harness-on-microsoft-agent-framework-foundry-and-aks).
+
+## Architectural Blueprint: Git Workflow Discipline — 5 Common Mistakes to Avoid and Production Recovery Guardrails
+
+!!! info "Git Is Not Just a Push Tool — Disciplined History Powers Fast Reviews, Surgical Rollbacks and Safe AI-Assisted Delivery"
+    Knowing basic Git commands does not prevent expensive team bottlenecks, broken builds, or leaked credentials. Five recurring mistakes — **oversized monolithic commits**, **pushing directly to `main`**, **rewriting shared history**, **committing without reviewing staged diffs**, and **resolving conflicts without verification** — erode review speed, break **`git bisect`**, and block clean rollbacks. Combining disciplined local habits with **`--force-with-lease`**, **`git reflog`**, and non-bypassable **[GitHub Rulesets](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets)** turns Git history into a reliable engineering safety net.
+
+<center markdown="1">
+
+[![Git Workflow Discipline: 5 Common Mistakes to Avoid and Production Recovery Guardrails by Nubenetes](/images/nubenetes_git_workflow_5_common_mistakes_guardrails.svg)](/images/nubenetes_git_workflow_5_common_mistakes_guardrails.svg)
+
+</center>
+
+### 1. The 5 Common Git Mistakes vs. Safe Production Patterns
+
+| Mistake | Production Risk | Anti-Pattern | Production Safe Pattern and Control-Plane Guardrail |
+| :--- | :--- | :--- | :--- |
+| **01. Oversized Monolithic Commits** | Slows peer and AI review, masks root-cause changes during **[`git bisect`](https://git-scm.com/docs/git-bisect)**, and makes reverting one faulty change risky | `git commit -m "Massive changes"` bundling 40+ unrelated edits | Stage single logical hunks via **[`git add -p`](https://git-scm.com/docs/git-add)** and write scoped **[Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)** (`feat(auth): validate JWT audience`) |
+| **02. Pushing Directly to `main`** | Bypasses code review, CI builds, security scanning, and auditable approval on the protected trunk | `git push origin main` | Work on short-lived branches (`git switch -c feat/...`), open **[Pull Requests](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests)**, and enforce **[GitHub Rulesets](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets)** |
+| **03. Rewriting Shared History** | Altering commits teammates already pulled rewrites SHAs, triggers diverged conflicts, and risks overwriting unseen commits | `git rebase -i HEAD~3` or `git commit --amend` followed by bare `git push --force` on shared branches | Use **[`git revert`](https://git-scm.com/docs/git-revert)** on shared branches; reserve rebasing for private branches pushed with **[`git push --force-with-lease`](https://git-scm.com/docs/git-push)** |
+| **04. Committing Without Reviewing Staged Diffs** | Blind staging accidentally commits `.env` secrets, temporary logs, build artifacts, or unintended edits | `git add . && git commit -m "fix"` without inspecting staged contents | Run `git status`, stage explicit paths (`git add src/` or `-p`), and inspect the exact payload with **[`git diff --staged`](https://git-scm.com/docs/git-diff)** |
+| **05. Resolving Conflicts Without Verification** | Removing conflict markers does not guarantee working logic — dropped imports, stale guards, and semantic clashes slip through silently | `git merge feat/api`, delete conflict markers, commit and push untested | Run `git diff --check` (zero leftover markers), inspect merged diff, **build/compile**, and execute the **relevant test suite** before committing |
+
+### 2. Safe History Rewrite and Recovery Matrix
+
+| Scenario | Safe Command Path | Why It Is Safe | Hard Rule |
+| :--- | :--- | :--- | :--- |
+| **Local Unpushed Commits** | `git commit --amend` or **[`git rebase -i HEAD~N`](https://git-scm.com/docs/git-rebase)** | Nobody else holds these commit SHAs yet | Clean up WIP noise before opening or sharing a PR |
+| **Private Pushed PR Branch** | `git push --force-with-lease` | Refuses the push if the remote branch advanced with commits you have not fetched | Never use bare `--force`; confirm no teammate is committing on the same branch |
+| **Shared `main` or Team Branch** | **[`git revert <sha>`](https://git-scm.com/docs/git-revert)** | Adds a new inverse commit preserving linear shared history and auditability | Block force-pushes and direct commits with repository Rulesets |
+| **Lost Commit After Bad Reset or Rebase** | **[`git reflog`](https://git-scm.com/docs/git-reflog)** → `git switch -c rescue/<topic> <sha>` | Local `HEAD` movements remain recorded until garbage collection expires them | Run `git reflog` immediately before aggressive cleanup or `git gc` |
+
+### 3. Practical Daily Runbook (`bash`) and Safe `~/.gitconfig` Defaults
+
+```bash
+# 1. Start a clean short-lived branch from up-to-date trunk
+git switch main && git pull --ff-only origin main
+git switch -c feat/payment-timeout
+
+# 2. Stage atomically and audit the exact diff before committing
+git status
+git add -p src/payments/
+git diff --staged
+git commit -m "feat(payments): enforce 10s upstream gateway timeout"
+
+# 3. Private branch rewrite safety (never use bare --force)
+git rebase origin/main
+git push --force-with-lease origin feat/payment-timeout
+
+# 4. Shared branch rollback (preserves teammate history)
+git revert <commit-sha>
+
+# 5. Recover a lost local commit after an accidental reset or rebase
+git reflog -n 15
+git switch -c rescue/recovered-work <lost-sha>
+
+# 6. Post-conflict verification before committing a merge or rebase
+git diff --check
+npm run build && npm test && git commit
+```
+
+```ini
+# Recommended ~/.gitconfig safety defaults (local developer hygiene)
+[pull]
+    ff = only
+[fetch]
+    prune = true
+[merge]
+    conflictStyle = zdiff3
+[rerere]
+    enabled = true
+```
+
+*What to Notice (Production Pitfalls and Guardrails):*
+
+1. **Monolithic AI-Generated PRs:** Coding agents make it effortless to generate 1,500-line multi-file diffs in one prompt — enforce small, single-intent commits and scoped PRs so reviewers (and `git revert` / `git bisect`) can still isolate defects quickly.
+2. **Relying on Developer Memory Instead of Control Planes:** Humans forget branch habits under incident pressure. Enable **[GitHub Rulesets](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets)** (block direct pushes and force-pushes to `main`, require PR reviews, require CI checks, and turn on secret-scanning push protection).
+3. **Bare `git push --force` Clobbering Teammate or Bot Commits:** Automated sync bots and co-authors routinely push commits onto open PR branches. Using **`--force-with-lease`** fails safely instead of silently erasing unseen remote work — and **`git reflog`** recovers local mistakes when a reset or rebase goes wrong.
+4. **Silent Leaks From Blind `git add .`:** Even with a `.gitignore`, debug prints, temporary configs, or unintended file edits sneak into commits. Always check `git status` and `git diff --staged` before running **[`git commit`](https://git-scm.com/docs/git-commit)**.
+5. **Clean Conflict Markers Do Not Prove Correct Code:** Two non-overlapping edits can pass conflict resolution syntactically while breaking an interface, test assertion, or business rule. Treat every conflict resolution as unverified code until `git diff --check`, compilation, and automated tests pass green.
+
+### Official Documentation and References
+
+- **[Pro Git Book — Branching and Rebasing](https://git-scm.com/book/en/v2/Git-Branching-Rebasing)** — Canonical guide to the golden rule of rebasing (never rewrite commits pushed to public repositories).
+- **[`git commit`](https://git-scm.com/docs/git-commit)** · **[`git add`](https://git-scm.com/docs/git-add)** · **[`git diff`](https://git-scm.com/docs/git-diff)** — Official manuals for atomic patch staging (`-p`), staged diff inspection (`--staged`), and clean commits.
+- **[`git rebase`](https://git-scm.com/docs/git-rebase)** · **[`git push` (`--force-with-lease`)](https://git-scm.com/docs/git-push)** · **[`git revert`](https://git-scm.com/docs/git-revert)** — Safe history rewriting on private branches vs. non-destructive rollbacks on shared branches.
+- **[`git reflog`](https://git-scm.com/docs/git-reflog)** · **[`git bisect`](https://git-scm.com/docs/git-bisect)** — Recovering lost local commits and binary-searching atomic commit histories to pinpoint regressions.
+- **[GitHub Rulesets](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets)** · **[About Pull Requests](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests)** · **[Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/)** — Control-plane trunk protection, peer review workflows, and structured commit messaging.
+
+*Cross-Linked Hubs:* [Human-in-the-Loop PR Review With GitHub Copilot CLI](git.md#architectural-blueprint-human-in-the-loop-pr-review-with-github-copilot-cli-agents-review-first-humans-verify-last) · [GitHub Copilot App With Azure DevOps Repos Governance](cicd.md#architectural-blueprint-github-copilot-app-with-azure-devops-repos-agent-merge-governance-and-branch-policy-guardrails) · [From Agile SDLC to ADLC](project-management-methodology.md#architectural-blueprint-from-agile-sdlc-to-agentic-development-lifecycle-adlc-the-5-level-progression-closed-loop-artifact-chain-and-risk-tiered-autonomy) · [Multi-Agent Kubernetes and IaC Operations Under GitOps](gitops.md#architectural-blueprint-multi-agent-kubernetes-and-iac-operations-zero-direct-production-write-under-gitops).
 """,
     "interview-questions.md": """## Architectural Blueprint: Beyond Culture Fit — Anti-Echo-Chamber Hiring, Generative IT Culture and the Dead Sea Effect
 
