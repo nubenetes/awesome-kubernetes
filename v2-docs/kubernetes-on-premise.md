@@ -180,7 +180,7 @@ spec:
 - **Want Turnkey Open-Source Appliance HCI With Low Memory Overhead?**: Adopt **[SUSE Harvester (`RKE2` + `KubeVirt` + `Longhorn`)](https://harvesterhci.io/)** inside Rancher multi-cluster environments.
 - **Want Immutable Zero-SSH Bare Metal &amp; Sovereign Cloud Density?**: Pair **[Talos Linux](https://github.com/siderolabs/talos)** + **KubeVirt** + **`Rook-Ceph`** (or **[Cozystack](https://cozystack.io/)** with `Kamaji`) to eliminate hypervisor licensing while automating multi-tenant `KaaS` ([Cluster API Providers](kubernetes-operators-controllers.md#architectural-blueprint-cluster-api-infrastructure-providers-dedicated-cloud-and-bare-metal-vs-hosted-control-planes)).
 
-### Official Documentation and References (1)
+### Official Documentation and References
 
 - **[Red Hat OpenShift Virtualization](https://www.redhat.com/en/technologies/cloud-computing/openshift/virtualization)** · **[OpenShift 5 Overview](https://www.redhat.com/en/technologies/cloud-computing/openshift-5)** · **[What is New in OpenShift Virtualization 5](https://www.redhat.com/en/blog/unlocking-next-generation-workloads-whats-new-red-hat-openshift-virtualization-5)** · **[`openshift/hypershift`](https://github.com/openshift/hypershift)** — Red Hat OCP 5 virtualization, Autopilot Day-1, Hyper-V direct migration, and HyperShift HCPs.
 - **[`kubev2v/forklift` (Konveyor Forklift / MTV)](https://github.com/kubev2v/forklift)** — Upstream migration toolkit moving VMware vSphere, Hyper-V, and OpenStack VMs onto KubeVirt.
@@ -254,7 +254,7 @@ spec:
   - **(2020)** [youtube: OpenShift Commons En Vivo - KubeInit con Maria Bracho, Scott McCarty, and Carlos Camacho (Red Hat, Spanish) 🌟](https://www.youtube.com/watch?v=9_6H7Ahsdm4) 🎥 <button type='button' class='v2-inline-watch' data-yt-embed='https://www.youtube-nocookie.com/embed/9_6H7Ahsdm4' data-yt-raw='https://www.youtube.com/watch?v=9_6H7Ahsdm4' data-yt-short='0' data-yt-title='youtube: OpenShift Commons En Vivo - KubeInit con Maria Bracho, Scott McCarty, and Carlos Camacho (Red Hat, Spanish) 🌟'>▶ Watch</button> <span class='md-tag md-tag--primary'>[🎓 OFFICIAL VIDEO]</span> <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A video presentation detailing the internal architecture of KubeInit. Red Hat engineers demonstrate dynamic provisioning of nested virtual environments to accelerate local sandbox deployments of enterprise OpenShift platforms.
 ### Bootstrapping
 
-#### Guides (1)
+#### Guides
 
   - **(2021)** [mirantis.com: How to install Kubernetes with Kubeadm: A quick and dirty guide](https://www.mirantis.com/blog/how-install-kubernetes-kubeadm)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Mirantis' architectural guide to installing Kubernetes utilizing Kubeadm. Outlines exact host configurations, networking kernel parameter modifications, and container runtime configs needed to establish a conformant control plane.
   - **(2018)** [Setting Up a Kubernetes Cluster on Ubuntu 18.04](https://loves.cloud/setting-up-a-kubernetes-cluster-on-ubuntu-18-04)  <span class='md-tag md-tag--critical'>[LEGACY]</span> — An early tutorial detailing step-by-step master and worker initialization on legacy Ubuntu 18.04 using Kubeadm. Explains system preparation, Docker daemon runtime configuration, and initial CNI deployment steps.
@@ -353,7 +353,7 @@ spec:
 ### AI and GPU Computing
 
   - **(2022)** [dev.to/saintdle: Deploying Nvidia GPU enabled Tanzu Kubernetes Clusters](https://dev.to/saintdle/deploying-nvidia-gpu-enabled-tanzu-kubernetes-clusters-40ma) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — A detailed engineering walkthrough detailing the enablement of Nvidia GPU acceleration within guest Tanzu Kubernetes Grid (TKG) clusters on vSphere. Covers vGPU profiles, driver configuration, and assigning hardware-accelerated nodes to support AI/ML and deep learning workloads.
-### Bare Metal (1)
+### Bare Metal
 
   - **(2021)** [thenewstack.io: Provision Bare-Metal Kubernetes with the Cluster API](https://thenewstack.io/provision-bare-metal-kubernetes-with-the-cluster-api) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A deep dive into utilizing Cluster API for declarative provisioning on physical hardware. The guide details how Cluster API Provider BYOH (Bring Your Own Host) and Metal3 bridge the gap between bare-metal lifecycle management and cloud-like declarative workflows, orchestrating native bare-metal nodes through Kubernetes CRDs.
 ### Hybrid Cloud

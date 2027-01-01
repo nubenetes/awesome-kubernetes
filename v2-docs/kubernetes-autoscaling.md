@@ -232,7 +232,7 @@ spec:
 * **Architectural Trade-offs**: While providing seamless vertical autoscaling integration, cluster administrators must rigorously define `PriorityClass` hierarchies and resource quotas to prevent cascading eviction storms when system-wide node utilization peaks.
 ## Infrastructure and Platform
 
-### Autoscaling (1)
+### Autoscaling
 
 #### Event-driven Scaling
 

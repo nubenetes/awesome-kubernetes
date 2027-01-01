@@ -261,7 +261,7 @@ acme.platform_ops/                 # Collection (Distribute across teams &amp; S
   - **(2021)** [ansible.com: What's new in Ansible Automation Platform 2: automation content navigator](https://www.redhat.com/en/blog/whats-new-in-ansible-automation-platform-2-automation-content-navigator) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[IAC]</span> — Red Hat's Ansible Automation Platform 2 introduces the automation content navigator, providing a modernized terminal-based interface for authoring and troubleshooting playbooks. It standardizes execution environments by packaging collections and dependencies into container images, ensuring parity across local developer machines and CI/CD pipelines. This architecture eliminates 'works on my machine' syndromes in configuration management. It natively integrates with container platforms, enabling seamless execution of orchestration tasks inside Kubernetes pods.
 ## Automation and Orchestration
 
-### Ansible (1)
+### Ansible
 
 #### Reference Projects
 
@@ -285,7 +285,7 @@ acme.platform_ops/                 # Collection (Distribute across teams &amp; S
     - **(2021)** [developers.redhat.com: Set up mod_cluster for Red Hat JBoss Web Server with Ansible](https://developers.redhat.com/articles/2021/09/28/set-modcluster-red-hat-jboss-web-server-ansible) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Guides system engineers on configuring mod_cluster web server components inside Red Hat JBoss environments. Shows how to dynamically balance traffic routing paths using automated playbooks.
     - **(2021)** [dlford.io: Orchestrate Your Systems with Ansible Playbooks - How to Home Lab Part 10 🌟](https://www.dlford.io/ansible-orchestration-how-to-home-lab-part-10)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Practical blueprint for orchestrating home lab infrastructures using modular Ansible playbooks. Curator Insight highlights its step-by-step approach to mapping variables, while Live Grounding validates its continued relevance for self-hosted DevOps environments using decoupled role directories.
 
-### Configuration Management (1)
+### Configuration Management
 
   - **(2026)** [==AWX==](https://github.com/ansible/awx) <span class='md-tag md-tag--info'>⭐ 15k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-06-12'>🟢 2026-06</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — AWX serves as the open-source upstream project for Ansible Automation Platform/Tower. Written in Django and React, it provides a web-based user interface, REST API, and task engine to centrally manage Ansible inventories, credentials, playbooks, and scheduling in containerized environments.
   - **(2024)** [**docs.ansible.com: kubernetes.core.k8s – Manage Kubernetes objects**](https://docs.ansible.com/projects/ansible/latest/collections/kubernetes/core/k8s_module.html) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Official documentation for the cornerstone `kubernetes.core.k8s` module. It allows direct, declarative definition of Kubernetes objects inside Ansible playbooks using native YAML manifest definitions, enabling a blended hybrid orchestration pattern.
@@ -374,7 +374,7 @@ acme.platform_ops/                 # Collection (Distribute across teams &amp; S
   - **(2021)** [maquinasvirtuales.eu: Docker Swarm: Instalar Ansible AWX](https://www.maquinasvirtuales.eu/docker-swarm-instalar-ansible-awx)  <span class='md-tag md-tag--critical'>[LEGACY]</span> — Spanish language guide detailing the installation and configuration of Ansible AWX on Docker Swarm. Since modern AWX development has strictly pivoted to Kubernetes/AWX Operator, this resource serves primarily as a legacy reference for swarm-based topologies.
 ## Cloud Native and Orchestration
 
-### Kubernetes (1)
+### Kubernetes
 
 #### Bootstrap and Cluster Ops
 
@@ -389,7 +389,7 @@ acme.platform_ops/                 # Collection (Distribute across teams &amp; S
   - **(2023)** [intellipaat.com: Ansible vs Kubernetes vs Docker](https://intellipaat.com/blog/ansible-vs-kubernetes-vs-docker)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Comparative breakdown defining the roles of Ansible, Docker, and Kubernetes in a modern platform ecosystem. Outlines physical setup layers, container virtualization, and orchestration scheduling.
 ## Automation
 
-### Infrastructure As Code (1)
+### Infrastructure As Code
 
 #### Ansible Introduction
 
@@ -417,7 +417,7 @@ acme.platform_ops/                 # Collection (Distribute across teams &amp; S
   - **(2020)** [openshift.com: Ansible and OpenShift: Connecting for Success 🌟](https://www.redhat.com/en/blog/ansible-and-openshift-connecting-for-success)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Focuses on Red Hat's strategy for scaling hybrid deployments through OpenShift and Ansible integrations. It discusses using Ansible to handle Day-2 cluster operations, such as external storage provisioning and network switch configurations. Essential for hybrid enterprise architectures.
   - **(2020)** [opensource.com: Automate your container orchestration with Ansible modules for Kubernetes 🌟](https://opensource.com/article/20/9/ansible-modules-kubernetes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Details the deployment of Kubernetes manifests directly using Ansible's native modules (k8s module). It demonstrates how to orchestrate complex Helm charts and resource configurations programmatically. This bridges the divide between standard IaC pipelines and cluster environments.
   - **(2020)** [theregister.com: Juggling Ansible, OpenShift and K8s? This is for you: Red Hat couples automation to cluster management](https://www.theregister.com/software/2020/10/14/juggling-ansible-openshift-and-k8s-this-is-for-you-red-hat-couples-automation-to-cluster-management/656846) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An analytical piece detailing how architects manage complex workflows across bare-metal systems, OpenShift, and standard Kubernetes clusters. It underscores how Ansible bridges the gaps that cloud-native orchestration engines cannot directly reach, minimizing system isolation and manual intervention.
-### Configuration Management (2)
+### Configuration Management
 
 #### Ansible Networking
 
@@ -456,7 +456,7 @@ acme.platform_ops/                 # Collection (Distribute across teams &amp; S
 
 ### Video Courses
 
-#### Ansible (2)
+#### Ansible
 
   - **(2023)** [youtube playlist: Ansible Tutorial - by Infra Xpertzz 🌟](https://www.youtube.com/playlist?list=PLOwxB_PX3s3WSfhzVtwhxXwy7QpkmtnzR) 📚 <button type='button' class='v2-inline-watch' data-yt-embed='https://www.youtube-nocookie.com/embed/videoseries?list=PLOwxB_PX3s3WSfhzVtwhxXwy7QpkmtnzR' data-yt-raw='https://www.youtube.com/playlist?list=PLOwxB_PX3s3WSfhzVtwhxXwy7QpkmtnzR' data-yt-short='0' data-yt-title='youtube playlist: Ansible Tutorial - by Infra Xpertzz 🌟'>▶ Playlist</button>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Video-driven learning path focusing on task controls and failure remediation. Teaches handlers, block-rescue operations, and robust error management patterns within unstable systems.
   - **(2022)** [youtube playlist: Ansible Tutorial - by Thetips4you 🌟](https://www.youtube.com/playlist?list=PLVx1qovxj-al0Knm1A0eEXfGyd5kCi16p) 📚 <button type='button' class='v2-inline-watch' data-yt-embed='https://www.youtube-nocookie.com/embed/videoseries?list=PLVx1qovxj-al0Knm1A0eEXfGyd5kCi16p' data-yt-raw='https://www.youtube.com/playlist?list=PLVx1qovxj-al0Knm1A0eEXfGyd5kCi16p' data-yt-short='0' data-yt-title='youtube playlist: Ansible Tutorial - by Thetips4you 🌟'>▶ Playlist</button>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — An extensive video tutorial series mapping out foundational DevOps patterns using Ansible. Progresses from single-target ad-hoc commands to complex corporate role orchestration.
@@ -464,7 +464,7 @@ acme.platform_ops/                 # Collection (Distribute across teams &amp; S
   - **(2021)** [youtube: Exercises / Monitoring : How to install node exporter 🌟](https://www.youtube.com/watch?v=NgRuap0MmZw) 🎥 <button type='button' class='v2-inline-watch' data-yt-embed='https://www.youtube-nocookie.com/embed/NgRuap0MmZw' data-yt-raw='https://www.youtube.com/watch?v=NgRuap0MmZw' data-yt-short='0' data-yt-title='youtube: Exercises / Monitoring : How to install node exporter 🌟'>▶ Watch</button> <span class='md-tag md-tag--warning'>[FRENCH CONTENT]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Practical lab illustrating the deployment of Prometheus Node Exporter. Details how to utilize modular Ansible roles to dynamically configure, enable, and monitor Linux targets.
 ## Cloud Infrastructure
 
-### Ansible (3)
+### Ansible
 
   - **(2024)** [Public Cloud Guides 🌟](https://docs.ansible.com/projects/ansible/latest/scenario_guides/cloud_guides.html) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Official scenario guides showing how to use Ansible to provision, manage, and orchestrate resources across AWS, Azure, Google Cloud, and other major hyper-scalers using native cloud modules.
 ### AWS
@@ -489,7 +489,7 @@ acme.platform_ops/                 # Collection (Distribute across teams &amp; S
 ## Books
 
   - [redhat.com: The Automated Enterprise](https://www.redhat.com/en/engage/automated-enterprise-e-book) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for redhat.com: The Automated Enterprise covering Books in Ansible (redhat.com).
-## Kubernetes (2)
+## Kubernetes
 
   - **(2021)** [ansible.com: Fast vs Easy: Benchmarking Ansible Operators for Kubernetes](https://www.redhat.com/en/blog/fast-vs-easy-benchmarking-ansible-operators-for-kubernetes) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — This benchmark study analyzes Ansible-based Kubernetes Operators versus Go and Helm alternatives. It compares reconciliation latency, operational memory consumption, and execution complexity, demonstrating that while Ansible operators provide rapid developer velocity and utilize familiar YAML logic, Go operators excel at higher scaling metrics.
 ## System Administration

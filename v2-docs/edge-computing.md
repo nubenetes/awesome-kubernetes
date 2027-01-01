@@ -91,7 +91,7 @@ Ultimately, an enterprise edge architecture is not merely distributed hardware�
 ### Embedded Systems
 
   - **(2026)** [**Run AI Models for Edge Application Development with Just a Few Commands**](https://developer.nvidia.com/blog/run-ai-models-for-edge-application-development-with-just-a-few-commands) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag v2-tag-hidden' hidden>[AI-PLATFORM]</span> <span class='md-tag v2-tag-hidden' hidden>[EDGE-AI]</span> <span class='md-tag v2-tag-hidden' hidden>[INFERENCE]</span> <span class='md-tag v2-tag-hidden' hidden>[TENSORRT]</span> — This NVIDIA engineering guide accelerates edge AI prototyping by utilizing TensorRT Edge-LLM on high-memory platforms like the 64GB Jetson Orin. It reduces the operational friction of compiling and serving quantized models at the edge by abstracting complex GPU memory management and engine building into a few declarative commands. For Cloud-Native platform teams, orchestrating these pre-optimized inference containers via Kubernetes (using the NVIDIA GPU Operator) ensures high-performance, localized agentic AI capabilities, though it inherently couples the architecture to a proprietary hardware and software stack.
-## Edge AI (1)
+## Edge AI
 
   - **(2026)** [Choosing QuePaxa, an unusual consensus algorithm](https://blog.cloudflare.com/choosing-quepaxa) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Why Cloudflare Research selected the QuePaxa consensus algorithm over Raft or Paxos to power Meerkat, its experimental global control-plane service.
   - **(2026)** [Enabling Real-Time AI for Scientific Instruments with GPU-Native Data Acquisition](https://developer.nvidia.com/blog/enabling-real-time-ai-for-scientific-instruments-with-gpu-native-data-acquisition) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — Technical overview of NVIDIA DAQIRI for GPUDirect network packet ingestion, hardware reordering on ConnectX-7 NICs, and sub-5-microsecond real-time instrument inference.
@@ -121,7 +121,7 @@ Ultimately, an enterprise edge architecture is not merely distributed hardware�
 ### Microshift
 
   - **(2021)** [developers.redhat.com: Bring your Kubernetes workloads to the edge](https://developers.redhat.com/articles/2021/11/22/bring-your-kubernetes-workloads-edge) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A guide on scaling down and adapting standard containerized workloads to small, resource-constrained edge computing environments. It outlines storage optimizations and minimized memory footprint topologies.
-## Architecture (1)
+## Architecture
 
   - **(2022)** [Red Hat's approach to Edge Computing 🌟](https://www.redhat.com/en/solutions/edge-computing-approach) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> — Analyzes Red Hat's edge computing framework using lightweight OpenShift single-node configurations and MicroShift. It details how the architecture addresses low-latency processing, disconnected operations, and remote automated lifecycle management. This framework enables enterprise microservices to deploy seamlessly from core data centers to resource-constrained IoT gateways.
 ## Monitoring

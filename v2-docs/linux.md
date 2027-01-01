@@ -180,7 +180,7 @@ search:
   - **(2026)** [**tecmint.com: How to Control Systemd Services on Remote Linux Server**](https://www.tecmint.com/control-systemd-services-on-remote-linux-server) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Step-by-step tutorial on executing remote service operations using systemctl over SSH channels. Essential knowledge for maintaining distributed, multi-node Linux system environments without utilizing bloated management agents.
 ### Command Line
 
-#### Text Processing (1)
+#### Text Processing
 
   - **(2026)** [linuxteck.com: 12 basic cat command in Linux with examples](https://www.linuxteck.com/basic-cat-command-in-linux-with-examples) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Practical usage scenarios of the foundational cat utility, detailing flag variations like -n for line numbering and file concatenations. Evaluates fundamental text-streaming constructs and system pipeline operations.
   - **(2026)** [tecmint.com: Different Ways to Use Column Command in Linux](https://www.tecmint.com/linux-column-command) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Demonstrates real-world formatting techniques using the column command-line tool. Solves readability issues when visualizing dense, unstructured CSV/TSV log outputs in minimal CLI environments.
@@ -188,7 +188,7 @@ search:
   - **(2026)** [**CLImagic**](https://www.youtube.com/user/climagic) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — A platform and social presence showcasing the power of command-line tools, text-processing utilities, and shell syntax gymnastics. Offers practical one-liners that enhance daily terminal productivity and workflow efficiency.
   - **(2026)** [**opensource.com: How to use the Linux grep command**](https://opensource.com/article/21/3/grep-cheat-sheet) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Comprehensive guide and cheat sheet for grep syntax, covering recursive searching, exclusion criteria, and basic regular expressions. Fundamental text-processing utility crucial for searching through high-volume application logs.
   - **(2026)** [**tecmint.com: How to Run Commands from Standard Input Using Tee and Xargs in Linux**](https://www.tecmint.com/pipe-command-output-to-other-commands) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Explores the powerful concurrency and output-splitting capabilities of xargs and tee. Demonstrates how to design resilient pipeline architectures for bulk file processing and systems automation.
-### Linux Kernel (1)
+### Linux Kernel
 
   - **(2026)** [==LWN.net==](https://lwn.net) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — The premier journal for Linux kernel development, systems programming, and open-source community dynamics. Renowned for its unparalleled technical depth, LWN offers deep architectural analysis of kernel patches, filesystems, and security mechanisms.
   - **(2026)** [==redhat.com: World domination with cgroups part 8: down and dirty with cgroup v2==](https://www.redhat.com/en/blog/world-domination-cgroups-part-8-down-and-dirty-cgroup-v2) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Deep architectural analysis of cgroup v2, detailing the unified resource hierarchy model, memory pressure stalls (PSI), and unified controllers. Essential reading for system engineers developing container orchestrators and high-density microservices systems.
@@ -244,7 +244,7 @@ search:
   - **(2026)** [**systemcodegeeks.com**](https://www.systemcodegeeks.com) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A specialized portal focused on systems architecture, development, and operational design patterns for backend engineers. Offers articles detailing the performance optimization of core infrastructure services and software integrations.
   - **(2026)** [**Timezone Bullshit**](https://blog.wesleyac.com/posts/timezone-bullshit) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — A technical exploration of the systemic complexities and failure modes inherent to international timezones and UTC serialization. Essential reading for system designers building distributed microservices tracking strict historical audit logs.
   - **(2026)** [metacpan.org: a2p - Awk to Perl translator](https://metacpan.org/pod/App::a2p) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — The classic a2p (Awk-to-Perl) translator utility documentation. Retained for historical compatibility and migrating legacy log-parsing pipelines into more robust Perl frameworks.
-## Networking (1)
+## Networking
 
 ### Diagnostics
 
@@ -298,7 +298,7 @@ search:
   - **(2025)** [tecmint.com 🌟](https://www.tecmint.com) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Educational Linux ecosystem portal offering high-quality command line, tool setup, and server administration guides designed for system administrators and DevOps engineers.
   - **(2025)** [unixmen.com 🌟](https://www.unixmen.com) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Linux and UNIX ecosystem repository hosting comprehensive system configuration walkthroughs, software integrations, and general operating system guides for infrastructure engineers.
   - **(2025)** [==The Linux Foundation==](https://www.linuxfoundation.org) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Official landing portal for the Linux Foundation, the leading non-profit organization promoting open-source software, standards, and cloud-native computing development globally.
-### Networking (2)
+### Networking
 
 #### SSH Security
 
@@ -327,7 +327,7 @@ search:
 
   - **(2020)** [opensource.com: Bypass your Linux firewall with SSH over HTTP](https://opensource.com/article/20/7/linux-shellhub) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — Describes tunneling SSH payloads over HTTP using modern tools such as ShellHub. Enables administrators to bypass strict corporate firewalls and access remote terminals securely over HTTPS ports.
   - **(2021)** [Túneles SSH](https://atareao.es/ubuntu/tuneles-ssh) <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Practical guide in Spanish focusing on local, remote, and dynamic SSH port forwarding. Clarifies complex traffic redirection patterns to bypass firewall obstacles and secure local development setups.
-### Operating Systems (1)
+### Operating Systems
 
 #### Linux Distributions
 
@@ -343,7 +343,7 @@ search:
     - **(2021)** [zdnet.com: Red Hat introduces free RHEL for open-source, non-profit organizations](https://www.zdnet.com/article/free-red-hat-enterprise-linux-for-open-source-non-profit-organizations) 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Informative piece detailing Red Hat's expansion of free RHEL access to non-profit groups, open-source communities, and scientific organizations to mitigate negative sentiment following the pivot from CentOS Linux.
     - **(2021)** [infoworld.com: Red Hat’s crime against CentOS](https://www.infoworld.com/article/2261531/red-hats-crime-against-centos.html) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Opinionated analysis of Red Hat's decision to discontinue the traditional stable downstream CentOS Linux release model in favor of the upstream CentOS Stream, triggering massive fragmentation in the enterprise Linux landscape.
 
-### Security (1)
+### Security
 
 #### SSLTLS
 
@@ -368,7 +368,7 @@ search:
   - **(2021)** [opensource.com: Linux tips for using cron to schedule tasks](https://opensource.com/article/21/11/cron-linux)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Explains the syntactic composition of crontabs, scheduling structures, and environment constraints. Crucial for designing local host cleanups, log rotations, and scheduled backup strategies outside dedicated cloud orchestration planes.
 ## Performance
 
-### Monitoring (1)
+### Monitoring
 
   - **(2022)** [itsfoss.com: 5 htop Alternatives to Enhance Your Linux System Monitoring Experience](https://itsfoss.com/htop-alternatives)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Evaluates advanced alternative monitoring frameworks like `btop`, `glances`, and `gtop`. Discusses graphic layouts, remote API telemetry integration, and individual performance profiling capabilities.
   - **(2021)** [linuxteck.com: 13 Top command in Linux (Monitor Linux Server Processes) 🌟](https://www.linuxteck.com/13-top-command-in-linux)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Provides deep-dive instructions for interacting with the native `top` interface. Outlines memory tracking, swapping processes, sorting states, and prioritizing kernel runtime executions dynamically during service brownouts.
@@ -379,7 +379,7 @@ search:
   - **(2026)** [github.com/vpshostreview/vhr-vps-benchmark](https://github.com/vpshostreview/vhr-vps-benchmark) <span class='md-tag md-tag--info'>⭐ 3</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-16'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[LINUX]</span> — Open-source MIT-licensed Linux shell benchmarking suite designed for rapid reproducibility across virtual private servers and cloud worker nodes.
 - **Telemetry Coverage**: Measures single- and multi-core CPU throughput, memory bandwidth, NVMe/disk IOPS, and network transfer speeds with optional automated report publishing.
 - **Cloud-Native Use Case**: Useful for qualifying bare-metal and VPS instances prior to provisioning lightweight Kubernetes distributions such as k3s or k0s.
-## Text Processing (2)
+## Text Processing
 
 ### Comparison
 
@@ -407,13 +407,13 @@ search:
 
   - **(2026)** [busybox.net](https://www.busybox.net) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Known as the 'Swiss Army Knife of Embedded Linux,' BusyBox aggregates tiny versions of many common UNIX utilities into a single, highly-optimized executable. This approach minimizes disk and memory overhead, making it ideal for distroless Docker base images, initramfs platforms, and minimal IoT architectures.
   - **(2022)** [genbeta.com: BusyBox, el ejecutable que agrupa casi 200 utilidades Unix de línea de comandos (y que puedes usar también en Windows o Android)](https://www.genbeta.com/herramientas/busybox-ejecutable-que-agrupa-casi-200-utilidades-gnu-linea-comandos-que-puedes-usar-tambien-windows-android)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A comprehensive technical overview of BusyBox, detailing its architecture and utility compilation strategy. Explores how it delivers complete, lightweight POSIX environments on Android, recovery disks, and container deployments.
-## Virtualization (1)
+## Virtualization
 
   - **(2026)** [Guestfish](https://libguestfs.org/guestfish.1.html) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An interactive command-line shell that enables safe, direct manipulation of virtual machine disk images without running the actual virtual machine. Allows direct filesystem edits, configuration injects, and recovery procedures across VM formats.
   - **(2022)** [redhat.com: How to customize VM and cloud images with guestfish](https://www.redhat.com/en/blog/customize-vm-cloud-images-guestfish) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Explains how to integrate `guestfish` pipelines into cloud image provisioning scripts. Details the automated modification of network configurations, credential injection, and software installations within raw VM images.
-## Command Line (1)
+## Command Line
 
-### Productivity (1)
+### Productivity
 
   - **(2022)** [opensource.com: Record your terminal session with Asciinema](https://opensource.com/article/22/1/record-terminal-session-asciinema)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Guides teams on utilizing `asciinema` to record text-based terminal outputs instead of bulky, pixelated video captures. Facilitates interactive, copy-pasteable documentation sharing for technical runs, tutorials, and engineering handovers.
   - **(2021)** [itsfoss.com/exa](https://itsfoss.com/exa)  <span class='md-tag md-tag--critical'>[LEGACY]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Curator insight outlines `exa` as a rust-based colorized replacement for the traditional `ls` command. Live grounding signals that `exa` is now archived and deprecated; modern systems deploy `eza` to preserve safe directory printing and performance traits.
@@ -429,7 +429,7 @@ search:
 
   - **(2021)** [opensource.com: Check used disk space on Linux with du](https://opensource.com/article/21/7/check-disk-space-linux-du)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A baseline guide illustrating how to audit file systems with the `du` command. Demonstrates parsing options like `--max-depth` and human-readable flags to quickly diagnose partition saturation events, an indispensable skill for maintaining container hosts and database nodes.
   - **(2021)** [tecmint.com: 10 Useful du (Disk Usage) Commands to Find Disk Usage of Files and Directories](https://www.tecmint.com/check-linux-disk-usage-of-files-and-directories)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Curates advanced `du` patterns to locate bulky log files or system dumps. Features patterns for sorting output, excluding active directories, and identifying the largest consumers of block storage directly from the terminal console.
-### Data Transfer (1)
+### Data Transfer
 
   - **(2021)** [tecmint.com: 10 Practical Examples of Rsync Command in Linux](https://www.tecmint.com/rsync-local-remote-file-synchronization-commands)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Highlights the power of the `rsync` protocol for remote file transfers, delta-transfers, and local directory mirroring. Demonstrates optimization arguments such as `-z` (compression) and `--partial` to guarantee robust synchronization over flakey WAN pipelines.
 ### File Search
@@ -443,13 +443,13 @@ search:
 ### Java JVM
 
   - **(2021)** [opensource.com: Check Java processes on Linux with the jps command](https://opensource.com/article/21/10/check-java-jps)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Details the `jps` utility embedded in the Java Development Kit (JDK), which locates active JVM-based processes and outputs corresponding main-class declarations. Essential for cloud-native setups running microservice frameworks like Spring Boot or Apache Kafka.
-### Networking (3)
+### Networking
 
   - **(2021)** [linuxshelltips.com: How to Kill Running Linux Process on Particular Port](https://www.linuxshelltips.com/kill-linux-process-with-port)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Explores standard methodologies to locate and terminate processes holding network ports hostage using `lsof`, `fuser`, and `kill` signals. Necessary for developer-level local debugging when mock-servers or microservices fail to release sockets cleanly.
 ### Signals
 
   - **(2021)** [tecmint.com: How to Kill Linux Process Using Kill, Pkill and Killall](https://www.tecmint.com/how-to-kill-a-process-in-linux)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Examines the Linux signal paradigm, emphasizing difference between soft terminate signals (SIGTERM/15) and uncatchable kills (SIGKILL/9). Guides admins through selective targeting using name-based patterns (pkill/killall) or process-tree traversal.
-## Security (2)
+## Security
 
 ### Auditing
 

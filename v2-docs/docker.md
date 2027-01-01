@@ -136,7 +136,7 @@ search:
   - **(2021)** [freecodecamp.org: A Beginner-Friendly Introduction to Containers, VMs and Docker](https://www.freecodecamp.org/news/a-beginner-friendly-introduction-to-containers-vms-and-docker-79a9e3e119b)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — Compares physical hypervisors, virtual machines, and container engines (Docker). Details namespace isolation and cgroups that allow containerized applications to run securely on shared Linux kernels.
 ### Continuous Integration
 
-#### Image Building (1)
+#### Image Building
 
   - **(2026)** [==kaniko==](https://github.com/GoogleContainerTools/kaniko) <span class='md-tag md-tag--info'>⭐ 16k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2025-06-03'>🟢 2025-06</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — Kaniko is an open-source tool developed by Google to build container images from Dockerfiles inside containerized environments (like Kubernetes) without requiring a privileged Docker daemon. It executes each instruction in the Dockerfile entirely in user space, avoiding risky Docker-in-Docker (DinD) security practices. Kaniko remains a de facto standard tool for secure, isolated cloud-native CI/CD build environments.
   - **(2026)** [altoros.com: Streamlining the Creation of Docker Images with Cloud Native Buildpacks](https://www.altoros.com/blog/streamlining-the-creation-of-docker-images-with-cloud-native-buildpacks)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — This article provides an analytical look at how Cloud Native Buildpacks optimize and automate container image creation within corporate CI/CD pipelines. It explains how decoupling the container packaging definition from standard Dockerfiles reduces security misconfigurations and ensures consistent base OS updates. This is highly useful for organizations scaling up microservice deployments.
@@ -299,7 +299,7 @@ search:
 ### Container Builds
 
   - **(2026)** [==buildkit==](https://docs.docker.com/build) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — Docker's next-generation container image building engine, designed to replace the legacy builder. It introduces high-performance features including concurrent stage execution, efficient caching via import/export, and secret-mounting without leaving traces in image history.
-### Docker (1)
+### Docker
 
 #### Foundations
 
@@ -323,7 +323,7 @@ search:
   - **(2021)** [thenewstack.io: The Time to Decide on Docker Desktop Has Arrived](https://thenewstack.io/the-time-to-decide-on-docker-desktop-has-arrived)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Strategic evaluation analyzing how Docker Desktop's commercial subscription timeline impacts enterprise operations, helping organizations choose between purchasing licenses or migrating to open-source alternatives.
   - **(2021)** [zdnet.com: Docker changes its subscription plans, usage rules, and product line](https://www.zdnet.com/article/docker-changes-its-subscription-plans-usage-rules-and-product-line)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Analyzes the commercial licensing adjustments made by Docker Inc. in 2021. Outlines the transition to paid tiers (Pro, Team, Business) for large enterprise users of Docker Desktop.
   - **(2021)** [linuxadictos.com: Docker presenta nuevas capacidades para desarrolladores](https://www.linuxadictos.com/docker-presenta-nuevas-capacidades-para-desarrolladores.html) <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Outlines historical advancements in the Docker developer ecosystem, analyzing features like multi-architecture build mechanisms and enhanced orchestration tooling.
-### Image Engineering (1)
+### Image Engineering
 
 #### Dockerfile Specs
 
@@ -338,7 +338,7 @@ search:
 ### Container Engines
 
   - **(2020)** [**martinheinz.dev: It's Time to Forget About Docker 🌟**](https://martinheinz.dev/blog/35) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Critically examines the OCI (Open Container Initiative) layer architecture to dismantle the assumption that the Docker daemon is required for packaging applications. Promotes alternative tooling such as Podman, Buildah, and Skopeo to improve daemonless security and run containers without root privileges.
-### Container Architecture (1)
+### Container Architecture
 
   - **(2021)** [opensource.com: What is a container image?](https://opensource.com/article/21/8/container-image)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Anatomy of an OCI container image. Details the layout of read-only file layers, manifest specifications, metadata config, and how the union filesystem constructs a cohesive runtime state.
 ### Docker Networking and Volumes
@@ -364,11 +364,11 @@ search:
   - **(2026)** [codesolid.com: How To Use Docker and Docker Compose With Python](https://codesolid.com/how-to-use-docker-with-python)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — This tutorial outlines the process of containerizing Python-based workloads (Flask, Django, or FastAPI) and managing them with Docker Compose. It guides the reader through structuring multi-stage Dockerfiles to optimize image layers, implementing virtual environment packaging, and handling dependency caching. It serves as an architectural blueprint for packaging Python backends cleanly and consistently.
 ## Platform
 
-### Container Engines (1)
+### Container Engines
 
   - **(2026)** [==podman==](https://podman.io) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Podman delivers a daemonless container engine framework for executing, managing, and building OCI containers. Rootless orchestration patterns are native to Podman, allowing seamless integration with Linux systemd configurations.
   - **(2022)** [blog.logrocket.com: Top Docker alternatives for 2022](https://blog.logrocket.com/docker-alternatives) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An analytical framework evaluating OCI runtime alternatives to standard Docker. Key trade-offs focused on security profiles, developer experience, and system-level dependencies for engines like Podman, Buildah, and Kaniko.
-### Container Security (1)
+### Container Security
 
   - **(2026)** [==buildah==](https://buildah.io) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Buildah specializes in crafting OCI-compliant container images without requiring a background container daemon. It enables fine-grained Layer management, dramatically reducing the security footprint of target images by keeping build tools outside the final layers.
   - **(2026)** [itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps](https://www.techtarget.com/news/ITPro-Today-Network-Computing-IoT-World-Today-combine-with-TechTarget/846589) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — The 2021 Accelerate State of DevOps report from Google Cloud’s DORA group provides insight into the best practices of elite development teams. [devops.com: summary 1](https://devops.com/google-dora-report-shows-modest-devops-gains) - [dzone: summary 2](https://dzone.com/articles/googles-state-of-devops-2021-report-what-sres-need)
@@ -386,9 +386,9 @@ search:
   - **(2021)** [dev.to: How to run docker on Windows without Docker Desktop](https://dev.to/_nicolas_louis_/how-to-run-docker-on-windows-without-docker-desktop-hik)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — Shows how to run the Docker Engine on Windows using a native WSL2 Ubuntu distribution instead of Docker Desktop. Helps developers avoid licensing costs on corporate Windows machines.
   - **(2026)** [==**GitHub build-push-action**==](https://github.com/docker/build-push-action) <span class='md-tag md-tag--info'>⭐ 5.4k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-30'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — The industry standard GitHub Action for building and pushing container images. Supports Docker Buildx, multi-platform builds, cache importing/exporting configurations, and native OCI-compliant registry deployments.
   - **(2025)** [**DockSTARTer**](https://github.com/GhostWriters/DockSTARTer) <span class='md-tag md-tag--info'>⭐ 2.6k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-21'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — A user-friendly CLI utility designed to simplify the configuration and installation of self-hosted server software via structured Docker Compose patterns. Serves as a solid entry point for containerization concepts in local server and edge hardware topologies.
-## Containerization (1)
+## Containerization
 
-### Docker (2)
+### Docker
 
   - **(2022)** [==itnext.io: Software development in containers — a cookbook 🌟🌟🌟==](https://itnext.io/software-development-in-containers-a-cookbook-2ba14d07e535) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Duplicate reference for the Docker container development cookbook, providing practical multi-stage build and environment isolation recipes for container-native engineering teams.
 ### Fundamentals
@@ -415,7 +415,7 @@ search:
   - [docker.com: Top Questions for Getting Started with Docker 🌟](https://www.docker.com/blog/top-questions-for-getting-started-with-docker)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for docker.com: Top Questions for Getting Started with Docker 🌟 covering Introduction and Tutorials in Docker (docker.com).
   - [dzone: Components of Container Management](https://dzone.com/articles/components-of-container-management)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: Components of Container Management covering Introduction and Tutorials in Docker (dzone.com).
   - [pawelurbanek.com: asdf and Docker for Managing Local Development Dependencies](https://pawelurbanek.com/asdf-docker-development)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for pawelurbanek.com: asdf and Docker for Managing Local Development Dependencies covering Introduction and Tutorials in Docker (pawelurbanek.com).
-## Docker Compose (1)
+## Docker Compose
 
   - **(2026)** [Visual docker-compose.yml file generator 🌟](https://www.containertoolkit.io) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — Visual docker-compose.yml file generator 🌟: Curated technical resource in Docker.
   - [docker.com: Announcing the Compose Specification 🌟](https://www.docker.com/blog/announcing-the-compose-specification)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for docker.com: Announcing the Compose Specification 🌟 covering Docker Compose in Docker (docker.com).

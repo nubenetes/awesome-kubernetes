@@ -69,7 +69,7 @@ search:
 
 ## Software Engineering
 
-### Python (1)
+### Python
 
 #### Static Analysis
 
@@ -234,7 +234,7 @@ Live Grounding: Deep-dives into subclassing mechanics, resolving method chains v
 
   - **(2021)** [developers.redhat.com: Generating pseudorandom numbers in Python](https://developers.redhat.com/articles/2021/11/04/generating-pseudorandom-numbers-python)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Curator Insight: Contrasts pseudorandom generation techniques against high-entropy secure alternatives in standard Python library spaces.
 Live Grounding: Compares standard deterministic algorithms (`random`) with cryptographically strong modules (`secrets`), detailing risks in key generation and security token architecture.
-### Data Structures (1)
+### Data Structures
 
   - **(2022)** [towardsdatascience.com: How to Implement a Linked List in Python](https://towardsdatascience.com/python-linked-lists-c3622205da81)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Curator Insight: Demonstrates implementing custom singly and doubly linked list data collections in Python.
 Live Grounding: Constructs object-oriented linked nodes, manual pointer mapping pathways, and discusses performance metrics compared against native sequential structures.
@@ -308,7 +308,7 @@ Live Grounding: Assesses PyScript's interface layer, detailing direct DOM manipu
 ### Concurrent Programming
 
   - **(2015)** [How To Deadlock Your Python With getaddrinfo()](https://emptysqua.re/blog/getaddrinfo-deadlock) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — In-depth technical analysis explaining threading blockages and deadlocks caused by concurrent calls to glibc DNS resolution. Crucial for engineering reliable microservices on POSIX environments.
-### Web Frameworks (1)
+### Web Frameworks
 
   - **(2015)** [Awesome Django. A curated list of awesome Django apps, projects and resources](https://gitlab.com/rosarior/awesome-django)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A comprehensive, curated catalog targeting Django extensions, applications, utility libraries, and pedagogical materials designed to scale monolithic web applications.
 ## Programming Languages
@@ -325,7 +325,7 @@ Live Grounding: Assesses PyScript's interface layer, detailing direct DOM manipu
   - **(2021)** [**pandastutor.com 🌟**](https://pandastutor.com) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Curator Insight highlights Pandas Tutor as a visual execution environment demonstrating intermediate steps in data transformations. Live Grounding shows that visual profiling tools significantly accelerate debugging of complex, nested method chains in modern collaborative workflows.
   - **(2017)** [oreilly.com: how to use pivot tables in Pandas step-by-step](https://www.oreilly.com/learning/pivot-tables) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Curator Insight reviews multi-dimensional aggregation methods using Pandas pivot tables. Live Grounding confirms pivot operations remain core practices for in-memory data processing, acting as an essential preprocessing step before feeding structured datasets into visualization or modeling workflows.
   - **(2015)** [Reshaping in Pandas – Pivot, Pivot-Table, Stack and Unstack explained with Pictures](https://nikolaygrozev.wordpress.com/2015/07/01/reshaping-in-pandas-pivot-pivot-table-stack-and-unstack-explained-with-pictures) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Curator Insight provides visual breakdowns of Pandas reshaping primitives, including pivoting, stacking, and unstacking. Live Grounding highlights that mastering multi-indexed object reshaping remains a critical step for data engineers formatting real-time telemetry datasets.
-### Tooling (1)
+### Tooling
 
   - **(2023)** [**Getting Started with Data Wrangler in VS Code**](https://code.visualstudio.com/docs/datascience/data-wrangler) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Curator Insight outlines VS Code's visual data preparation extension. Live Grounding shows that Data Wrangler bridges the visual gap in exploratory data analysis (EDA), generating reproducible Python code in Pandas and Polars dialects directly inside Jupyter environments.
   - **(2024)** [pyxll-jupyter: Integration for Jupyter notebooks and Microsoft Excel](https://github.com/pyxll/pyxll-jupyter) <span class='md-tag md-tag--info'>⭐ 162</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-02-20'>🟢 2026-02</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — Curator Insight showcases PyXLL-Jupyter as an extension that runs Jupyter notebooks directly inside Excel sheets. Live Grounding confirms it serves as a critical bridge in corporate financial modeling, allowing analysts to enrich spreadsheet data using high-powered Python libraries.
@@ -350,7 +350,7 @@ Live Grounding: Assesses PyScript's interface layer, detailing direct DOM manipu
 Live Grounding: Synthesizes programmatic data mining, parsing web crawler paths via Pandas, and deploying light ML models to perform semantic content categorization at scale.
 ### Python Data Science
 
-#### Pandas (1)
+#### Pandas
 
   - **(2021)** [towardsdatascience.com: 7 Must-Know Data Wrangling Operations with Python Pandas](https://towardsdatascience.com/7-must-know-data-wrangling-operations-with-python-pandas-849438a90d15)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical deep dive into high-efficiency Pandas data-wrangling techniques. Covers aggregation, filtering, melting, pivoting, merging, and masking complex datasets for upstream analytical and ML training pipelines.
   - **(2021)** [towardsdatascience.com: There is more to ‘pandas.read_csv()’ than meets the eye](https://towardsdatascience.com/there-is-more-to-pandas-read-csv-than-meets-the-eye-8654cb2b3a03)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Explores advanced configuration options of `pandas.read_csv()`. Focuses on memory-optimized chunking, custom date parsers, specifying dtypes for memory reduction, and handling corrupted row sequences.
@@ -375,7 +375,7 @@ Live Grounding: Explains object-relational abstraction mechanisms, parameterized
 ### Generative AI
 
   - **(2023)** [==github.com/gventuri/pandas-ai==](https://github.com/sinaptik-ai/pandas-ai) <span class='md-tag md-tag--info'>⭐ 24k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2025-10-28'>🟢 2025-10</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — Curator Insight showcases PandasAI as a framework translating natural language queries directly into executable Pandas transformations. Live Grounding emphasizes its utility for quick analytical interfaces, while highlighting that enterprise environments must apply strict sandboxing to isolate LLM-generated code paths.
-### Machine Learning (1)
+### Machine Learning
 
   - **(2022)** [**realpython.com: Machine Learning With Python 🌟🌟🌟**](https://realpython.com/learning-paths/machine-learning-python) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Curator Insight details a curated learning path covering classic machine learning pipelines in Python. Live Grounding confirms this as a premier resource, guiding developers through preprocessing, training, and testing utilizing scikit-learn inside professional software engineering contexts.
 ## Software Development
@@ -390,7 +390,7 @@ Live Grounding: Explains object-relational abstraction mechanisms, parameterized
   - **(2021)** [freecodecamp.org: The Python Handbook 🌟](https://www.freecodecamp.org/news/the-python-handbook)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An all-encompassing developer manual for Python programming. Covers variable scoping, data structures, classes, standard library exceptions, file system interactions, and virtual environments from a production developer's perspective.
   - **(2021)** [makeuseof.com: 7 Vital Commands to Get Started With Python for Beginners](https://www.makeuseof.com/python-for-beginners)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Introduces critical foundational commands and tools required to initialize, build, and debug early-stage Python scripts, focusing on run environments and package setups.
   - **(2018)** [digitalocean.com: How To Code in Python 3 🌟](https://www.digitalocean.com/community/tutorial-series/how-to-code-in-python-3)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Comprehensive multi-part instructional series covering fundamental to advanced Python programming paradigms, including variables, control structures, list manipulations, object orientation, and error handling. Highly stable reference for standardizing engineering skills.
-#### Data Structures (2)
+#### Data Structures
 
   - **(2021)** [freecodecamp.org: Dictionary Comprehension in Python – Explained with Examples 🌟](https://www.freecodecamp.org/news/dictionary-comprehension-in-python-explained-with-examples)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Detailed study of dictionary comprehension techniques. Covers high-efficiency mapping transformations, conditional structures, nested evaluations, and memory advantages over standard manual loops.
   - **(2021)** [freecodecamp.org: Python List Methods – append( ) vs extend( ) in Python Explained with Code Examples](https://www.freecodecamp.org/news/python-list-methods-append-vs-extend)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Evaluates mutating functions of list elements. Demonstrates complexity and memory allocations comparing single-object inclusion with `append()` versus sequence concatenation with `extend()` to prevent performance bottlenecks.
@@ -431,7 +431,7 @@ Live Grounding: Explains object-relational abstraction mechanisms, parameterized
 ### Python Database
 
   - **(2021)** [kdnuggets.com: How To Build A Database Using Python](https://www.kdnuggets.com/2021/09/build-database-using-python.html)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Guides backend engineers on instantiating relational databases using standard library `sqlite3`. Covers schema definitions, transactional execution loops, mapping queries, and processing raw record payloads securely.
-### Python Ecosystem (1)
+### Python Ecosystem
 
   - **(2021)** [genbeta.com: Python se convierte en el lenguaje de programación más popular según el índice TIOBE: adiós al largo reinado de C](https://www.genbeta.com/actualidad/python-se-convierte-lista-tiobe-lenguaje-popular-red-superando-incluso-a-c) <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Article in Spanish covering Python's rise to the number one spot on the TIOBE Index. Discusses trends across data science, web development, and educational adoption driving Python's ecosystem dominance.
 ### Python GUI
@@ -450,7 +450,7 @@ Live Grounding: Explains object-relational abstraction mechanisms, parameterized
   - **(2018)** [**Boto**](https://github.com/boto/boto) <span class='md-tag md-tag--info'>⭐ 6.4k</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2024-01-12'>🕒 2024</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — Curator Insight introduces the early Boto library for AWS programmatic scripting. Live Grounding confirms the library is fully deprecated and obsolete, replaced completely by Boto3; developers must prioritize migration to eliminate compatibility issues with modern AWS endpoints.
   - **(2015)** [**Migrating to Boto3**](https://aws.amazon.com/es/blogs/developer/migrating-to-boto3) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Curator Insight outlines the definitive transition guide from early Boto v2 to the modern Boto3 framework. Live Grounding demonstrates that Boto3 is the fundamental backend library for programmatic cloud orchestration, leveraging AWS-designed schemas to autogenerate modern client models.
   - **(2021)** [dashbird.io: Explaining boto3: how to use any AWS service with python](https://dashbird.io/blog/boto3-aws-python) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Curator Insight breaks down client and resource abstractions within Boto3. Live Grounding shows that understanding these SDK constructs is critical for deploying high-performance serverless structures, minimizing resource leaks in high-scale lambda processing.
-### Data Engineering (1)
+### Data Engineering
 
   - **(2021)** [**huyenchip.com: Why data scientists shouldn’t need to know Kubernetes**](https://huyenchip.com/2021/09/13/data-science-infrastructure.html) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> — Curator Insight presents an argument for abstracting infrastructure layer complexities away from data science personas. Live Grounding confirms that modern MLOps architectures emphasize platform engineering teams, deploying orchestration platforms that expose abstract pipelines while silently managing underlying Kubernetes workloads.
 ### DevOps
@@ -506,7 +506,7 @@ Live Grounding: Explains object-relational abstraction mechanisms, parameterized
 
   - **(2021)** [kdnuggets.com: How to Deploy a Flask API in Kubernetes and Connect it with Other Micro-services](https://www.kdnuggets.com/2021/02/deploy-flask-api-kubernetes-connect-micro-services.html) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Outlines best practices for packaging and launching Flask API services into multi-container Kubernetes pods. Discusses internal service DNS mapping, secure configuration secrets management, and health/liveness probes setups.
   - **(2021)** [mherman.org: Scaling Flask with Kubernetes 🌟](https://mherman.org/presentations/flask-kubernetes) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Architectural case study detailing horizontal scaling of Python Flask APIs inside Kubernetes clusters. Reviews setup of ingress layers, resource requests/limits, Horizontal Pod Autoscalers, and persistent data layers.
-### Automation (1)
+### Automation
 
   - **(2022)** [devopscube.com: Python For DevOps: Guide for DevOps Engineers](https://devopscube.com/python-for-devops)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Evaluates Python's application in infrastructure orchestration, continuous integration, and systems configuration. Identifies high-value uses of built-in libraries like subprocess alongside industry tools like boto3 for automated AWS infrastructure pipelines. Crucial for platform reliability operations.
 ### Dependency Management
@@ -518,10 +518,10 @@ Live Grounding: Explains object-relational abstraction mechanisms, parameterized
 ### Package Packaging
 
   - **(2020)** [wheel replaces Python's eggs](https://wheel.readthedocs.io/en/stable) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--critical'>[LEGACY]</span> — The official standard documentation outlining how the 'wheel' format serves as the definitive replacement for legacy 'egg' distributions. Analyzes binary precompilation speed benefits and security advantages for production CI pipelines.
-### System Administration (1)
+### System Administration
 
   - **(2017)** [Installing and Configuring Django Web Framework with Virtual Environments in CentOS/Debian](https://www.tecmint.com/install-and-configure-django-web-framework-in-centos-debian-ubuntu)  <span class='md-tag md-tag--critical'>[LEGACY]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — System administration guide outlining manual virtual environment and package installation of Django on Debian and CentOS bare-metal servers. Important for auditing legacy non-containerized enterprise application systems.
-### Systems Architecture (1)
+### Systems Architecture
 
   - **(2023)** [freecodecamp.org: How to Create Microservices with FastAPI](https://www.freecodecamp.org/news/how-to-create-microservices-with-fastapi) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Explains how to decompose complex monolithic business systems into highly fast, isolated microservices using FastAPI. Covers async cross-service communication patterns, serialization improvements, and centralized exception handling.
 ## Platform Engineering
@@ -536,7 +536,7 @@ Live Grounding: Architecturally separates dynamic dependencies defined in `setup
 
   - **(2021)** [freecodecamp.org: How to SSH into a Docker Container – Secure Shell vs Docker Attach](https://www.freecodecamp.org/news/how-to-ssh-into-a-docker-container-secure-shell-vs-docker-attach)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Curator Insight: Explores interactive host operations inside isolated containers, contrasting direct SSH keys with Docker engine tooling.
 Live Grounding: Evaluates the system-level differences of mounting SSH services inside Docker layers versus executing debug loops via `docker exec` and `docker attach` methods.
-### Dependency Management (1)
+### Dependency Management
 
   - **(2022)** [freecodecamp.org: How to Set Up a Virtual Environment in Python – And Why It's Useful](https://www.freecodecamp.org/news/how-to-setup-virtual-environments-in-python)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Curator Insight: Guides engineers through virtual machine/environment isolation patterns via Python's native `venv` toolkit.
 Live Grounding: Prevents host dependency mutation, explains lock file scopes, and explores paths to segregate testing tools from core runtime environments.
@@ -548,15 +548,15 @@ Live Grounding: Outlines configurations for zsh shell environments, poetry depen
 
   - **(2021)** [thenewstack.io: Guido van Rossum’s Ambitious Plans for Improving Python Performance](https://thenewstack.io/guido-van-rossums-ambitious-plans-for-improving-python-performance) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Curator Insight: Analyzes the planned compiler optimizations and structural runtime revisions designed by Guido van Rossum to accelerate CPython.
 Live Grounding: Evaluates the bytecode specialization mechanisms, tier-based optimization paths, and modern JIT integration designed to double standard runtime performance.
-### System Administration (2)
+### System Administration
 
   - **(2022)** [redhat.com: Writing and unit testing a Python application to query the RPM database](https://www.redhat.com/en/blog/query-rpm-database-python) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Curator Insight: Demonstrates querying and validating installed Red Hat Package Manager (RPM) states using Python's native ecosystem.
 Live Grounding: Explores system-level database hooks, mock execution paradigms, and writing unit tests to safely parse packages without system sub-processing.
-## DevOps (1)
+## DevOps
 
 ### Python Cloud
 
-#### Kubernetes (1)
+#### Kubernetes
 
   - **(2021)** [returngis.net: Gestionar recursos de Kubernetes con Python](https://www.returngis.net/2021/08/gestionar-recursos-de-kubernetes-con-python) <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Practical walkthrough in Spanish showing how to programmatically interact with Kubernetes API engines. Explores resource configuration deployments and namespace watching using the official python-kubernetes client SDK.
   - **(2021)** [trstringer.com: Debug a Python Application Running in Kubernetes 🌟](https://trstringer.com/debug-python-kubernetes) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Diagnostic blueprint details the usage of `rpdb` and port forwarding to hook remote debuggers into active Python processes running in Kubernetes microservices pods, avoiding continuous redeployment cycles.
@@ -595,10 +595,10 @@ Live Grounding: Details search implementations, algorithmic sorting complexities
 ### OSINT
 
   - **(2023)** [TWINT - Twitter Intelligence Tool](https://github.com/twintproject/twint) <span class='md-tag md-tag--info'>⭐ 16k</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2023-02-23'>🕒 2023</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — Curator Insight highlights Twint as an advanced tool designed to extract social datasets without API authentication. Live Grounding confirms that due to aggressive structural mutations and API restrictions on Twitter/X, Twint is largely non-functional, serving as an indicator of the end of unauthenticated scrapers.
-### Python (2)
+### Python
 
   - **(2018)** [coursereport.com: A Beginner’s Guide to Python for Cybersecurity](https://www.coursereport.com/blog/python-for-cyber-security-with-flatiron-school) 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Curator Insight introduces python scripting constructs for penetration testing, log parsing, and security tooling. Live Grounding highlights Python's continuous dominance in security automation, where SecOps and SOAR workflows leverage standard modules to parse IOCs and coordinate rapid incident response tasks.
-## Data Engineering (2)
+## Data Engineering
 
 ### Python Pipelines
 

@@ -361,7 +361,7 @@ npm run build && npm test && git commit
   - **(2013)** [paulhammant.com: What is Trunk-Based Development?](https://paulhammant.com/2013/04/05/what-is-trunk-based-development)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — An foundational architectural essay by Paul Hammant detailing Trunk-Based Development mechanics. He argues that delayed integrations cause system-wide delivery bottlenecks, explaining why high-performing systems rely on dynamic runtime toggling and direct-to-main trunk pushes.
   - **(2012)** [Git-flow cheatsheet](https://danielkummer.github.io/git-flow-cheatsheet/index.html)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — An interactive, visual cheatsheet summarizing standard `git-flow` command line operations. Provides developers with quick, copy-pasteable snippets for initializing, executing, and finalizing feature, release, and hotfix branches.
   - **(2010)** [nvie.com: Feature Branches. A successful Git branching model](https://nvie.com/posts/a-successful-git-branching-model)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — An extract of Vincent Driessen's GitFlow detailing feature branch mechanics. It outlines the conventions for branching off and merging back into the `develop` line, providing a structured approach for isolation that is best suited for scheduled release cycles.
-#### Git Operations (1)
+#### Git Operations
 
   - **(2018)** [Atlassian Git Cheatsheet](https://www.atlassian.com/git/tutorials/atlassian-git-cheatsheet)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Atlassian's reference cheatsheet detailing basic and advanced Git operations. Provides quick access to commands for cloning, staging, merging, rebasing, and troubleshooting common version-control issues.
   - **(2014)** [Removing the last commit](https://gist.github.com/CrookedNumber/8964442)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A practical troubleshooting guide mapping out strategies to revert or reset the latest Git commit. Explains the critical differences between `--soft`, `--mixed`, and `--hard` reset commands for local and remote recovery workflows.
@@ -435,18 +435,18 @@ npm run build && npm test && git commit
   - **(2023)** [about.gitlab.com: Why small merge requests are key to a great review 🌟](https://about.gitlab.com/blog/iteration-and-code-review)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Analyzes productivity advantages of using small, isolated merge requests. Illustrates how reducing code change surface areas results in higher-quality reviews, rapid QA approvals, and decreased defect leakage.
 ## DevOps
 
-### Version Control (1)
+### Version Control
 
 #### Git Tutorials
 
   - **(2023)** [freecodecamp.org: Learn Git Fundamentals – A Handbook on Day-to-Day Development Tasks 🌟](https://www.freecodecamp.org/news/learn-git-basics)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An in-depth learning handbook covering foundational mechanics of Git, explaining index systems, tree conflicts resolution, commit histories, remote repository synchronization, and merge operations.
   - **(2020)** [dev.to: Git Explained - The Basics](https://dev.to/milu_franz/git-explained-the-basics-igc)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Introductory guide breaking down directory zones (working directory, staging area, git directory) and mapping baseline command flows for development environments onboarding.
   - **(2016)** [tutorialzine.com: Learn git in 30 minutes 🌟](https://tutorialzine.com/2016/06/learn-git-in-30-minutes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Rapid technical introduction designed to fast-track basic command utilization, teaching working tree concepts, git stage operations, staging file modifications, branch management, and remote repository handshakes.
-#### Git Operations (2)
+#### Git Operations
 
   - **(2020)** [9 awesome git tricks](https://tychoish.com/post/9-awesome-git-tricks)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical review of nine advanced command configurations, parsing custom terminal log layouts, git cherry-pick tricks, and patch commits selection techniques to improve developer efficiency.
   - **(2016)** [opensource.com: How to restore older file versions in Git](https://opensource.com/life/16/7/how-restore-older-file-versions-git)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Focuses on file restoration mechanisms, demonstrating commands like git checkout, git restore, and git reset to recover historical files safely and manage state inconsistencies.
-#### Git Workflows (1)
+#### Git Workflows
 
   - **(2021)** [3 Git Commands I Use Every Day](https://dev.to/gonedark/3-git-commands-i-use-every-day)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Examines daily developer command workflows, optimizing git stashing, quick rebases, and clean branch updates to reduce development cycles and streamline collaboration.
   - **(2020)** [dev.to: Git Concepts I Wish I Knew Years Ago 🌟](https://dev.to/g_abud/advanced-git-reference-1o9j)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Examines the underlying architecture of Git, explaining blobs, commits, trees, and refs, helping developers troubleshoot merge conflicts with a conceptual understanding of data storage.
@@ -462,7 +462,7 @@ npm run build && npm test && git commit
   - **(2022)** [blog.kubesimplify.com: Moving code between GIT repositories with Copybara | Daniele Polencic](https://blog.kubesimplify.com/moving-code-between-git-repositories-with-copybara) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Evaluates Google's Copybara system for transferring and transforming code layouts between disparate Git repositories. Highly valuable for orchestrating multi-repo synchronization pipelines, especially when bridging public open-source forks with secure internal codebases.
   - **(2022)** [sapling-scm.com](https://sapling-scm.com/docs/introduction) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Sapling is Meta’s Git-compatible source control management system engineered specifically for massive monolithic repositories. Integrates client-side logic with deep server-side virtual file optimizations to provide rapid execution on filesystems with millions of files.
   - **(2020)** [opensource.com: 6 best practices for managing Git repos](https://opensource.com/article/20/7/git-repos-best-practices)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — A corporate guide outlining governance practices for managing Git repositories. Advocates for micro-commits, atomic changes, automated static security scans, standardized branching models, and clean pull request lifecycles.
-### Continuous Integration (1)
+### Continuous Integration
 
 #### Jenkins Plugins
 
@@ -490,7 +490,7 @@ npm run build && npm test && git commit
   - **(2014)** [Rultor, a Merging Bot](https://www.yegor256.com/2014/07/24/rultor-automated-merging.html) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A philosophical and architectural essay framing the necessity of automated merging bots. Argues that manual merging introduces critical continuous integration vulnerabilities and details how systems like Rultor resolve this operational anti-pattern.
   - **(2025)** [Jenkins-X UpdateBOT](https://github.com/jenkins-x/updatebot) <span class='md-tag md-tag--info'>⭐ 40</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A dynamic automation component within the Jenkins-X ecosystem. It monitors downstream project dependencies and automatically creates, updates, and merges pull requests across microservices' configuration and manifest repositories.
   - **(2021)** [containerjournal.com: GitLab Brings Kubernetes Operator to Red Hat OpenShift](https://cloudnativenow.com/features/gitlab-brings-kubernetes-operator-to-red-hat-openshift) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — The GitLab Kubernetes Operator on Red Hat OpenShift automates the lifecycle management of self-hosted GitLab instances. By leveraging the Operator SDK, it provides native integration with OpenShift security contexts, automated upgrades, and scale-out capabilities for enterprise-grade GitOps engines.
-### CICD (1)
+### CICD
 
 #### Branch Protection
 
@@ -502,7 +502,7 @@ npm run build && npm test && git commit
   - **(2021)** [build5nines.com: Configuring Manual Triggers in GitHub Actions with `workflow_dispatch`](https://build5nines.com/configuring-manual-triggers-in-github-actions-with-workflow_dispatch)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A granular guide to declaring human-in-the-loop manual overrides in GitHub Actions using the `workflow_dispatch` event trigger. Discusses configuration of strict typing parameters and dynamic input options in the YAML configuration matrix. Assists in restricting dangerous execution actions in production environments.
 ### Container Orchestration
 
-#### CICD (2)
+#### CICD
 
   - **(2023)** [github.com: RedHat Actions 🌟](https://github.com/redhat-actions) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — The main organizational hub housing Red Hat's official actions for OpenShift deployment. These components standardize cluster authentication, CLI installation, and container orchestration tasks directly in pipeline code. Acts as the primary bridge for enterprise Kubernetes pipeline operations.
   - **(2021)** [openshift.com: Deploying to OpenShift using GitHub Actions](https://www.redhat.com/en/blog/deploying-to-openshift-using-github-actions) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A step-by-step technical blueprint showing the integration of OpenShift API endpoints within automated GitHub pipelines. Highlights OAuth-based login processes, image registry configuration, and seamless rolling updates. Essential for maintaining secure hybrid-cloud application states.
@@ -520,7 +520,7 @@ npm run build && npm test && git commit
     - **(2018)** [Microsoft Visual Studio Team Services (VSTS)](https://www.dotnetcurry.com/visualstudio/1322/what-is-visual-studio-team-system-vsts) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Details the architectural features of Microsoft's Visual Studio Team Services (VSTS) before its transition to Azure DevOps. Focuses on classical application lifecycle management (ALM) mechanisms and pipeline integration schemas.
     - **(2018)** [Microsoft Visual Studio Team Services (VSTS) Tutorial: The Cloud ALM Platform](https://www.softwaretestinghelp.com/microsoft-vsts-tutorial-1)  <span class='md-tag md-tag--critical'>[LEGACY]</span> — A fundamental tutorial documenting task management and build execution models inside legacy VSTS configurations. Serves as a migration reference for enterprise architects aiming to port legacy environments to modern Azure DevOps structures.
 
-### Chatops (1)
+### Chatops
 
   - **(2021)** [BitBucket Bot for Microsoft Teams](https://techcommunity.microsoft.com/blog/microsoftteamsblog/new-bitbucket-bot-for-microsoft-teams/218212) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — The official Microsoft Teams integration for Bitbucket Server and Cloud. Relays rich contextual alerts regarding repository updates, commit feedback, and pull requests directly to team channels to collapse developer communication latency.
   - **(2022)** [Code Dog](https://code-dog.app) 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An automated code-review bot that provides static analysis feedback and structural code reviews directly on pull requests. Uses rule-based engines to identify code smells, potential bugs, and syntax inconsistencies across popular languages.
@@ -569,14 +569,14 @@ npm run build && npm test && git commit
   - **(2021)** [dev.to: Introduction to Git and GitHub](https://dev.to/estherwanjiru/introduction-to-git-and-github-25ei)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Direct guide for engineers starting with version control, covering essential commands, setting up SSH auth tokens, and navigating remote interfaces.
   - **(2021)** [dev.to: Learn how to use Git and GitHub in a team like a pro](https://dev.to/colocodes/learn-how-to-use-git-and-github-in-a-team-like-a-pro-2dk7)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Focuses on best-practice development operations inside multi-person engineering branches. Describes clean feature-branching architectures, tracking issues, and utilizing labels during production cycles.
   - **(2021)** [infoworld.com: GitHub introduces code review controls 🌟](https://www.infoworld.com/article/2270808/github-introduces-code-review-controls.html)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — News analysis highlighting automated policy settings that enable team managers to establish strict PR review parameters, bypass permissions, and automate reviewer assignments.
-### Automation (1)
+### Automation
 
   - **(2018)** [github.com: Branch Cleanup Action 🌟](https://github.com/jessfraz/branch-cleanup-action) <span class='md-tag md-tag--info'>⭐ 422</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — An automated GitHub Action designed to delete merged branches. Classified as legacy under MVQ protocols due to years of inactivity, since native GitHub repositories now support automatic head branch deletion.
   - **(2015)** [github.com/rakyll/fake-it-til-you-make-it](https://github.com/rakyll/fake-it-til-you-make-it) <span class='md-tag md-tag--info'>⭐ 174</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2024-07-26'>🕒 2024</span>  <span class='md-tag md-tag--critical'>[LEGACY]</span> — A shell-based contribution graphic simulation script. Evaluated as a legacy tool under Minimum Viable Quality metrics due to lack of active commits since 2015. Retained only to showcase historical Git metadata manipulation patterns.
   - **(2021)** [freecodecamp.org: How to Build Your First JavaScript GitHub Action](https://www.freecodecamp.org/news/build-your-first-javascript-github-action)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A programming tutorial detailing the creation of custom JavaScript actions. Explores parsing event contexts, using `@actions/core` APIs, handling input/output boundaries, and distributing modular components via the marketplace.
-### Version Control (2)
+### Version Control
 
-#### Git Workflows (2)
+#### Git Workflows
 
   - **(2022)** [freecodecamp.org: How to Create and Sync Git and GitHub Repositories](https://www.freecodecamp.org/news/create-and-sync-git-and-github-repositories)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A step-by-step tutorial on local Git repository creation and remote GitHub synchronization. Highlights configuration mechanics, SSH public key handshakes, remote origin linking, and secure upstream pushing procedures.
   - **(2022)** [freecodecamp.org: How to Fork a GitHub Repository – A Complete Workflow](https://www.freecodecamp.org/news/how-to-fork-a-github-repository)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A full-scale workflow study of Git's forking model. Outlines how to set up upstream tracking references, execute rebase tasks, and coordinate complex code integrations to prevent synchronization drift on highly distributed projects.
@@ -585,7 +585,7 @@ npm run build && npm test && git commit
 
   - **(2022)** [infoq.com: GitHub Codespaces Can Now Be Templated to Improve Performance](https://www.infoq.com/news/2022/02/github-codespaces-templates)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Highly detailed architectural update explaining the utilization of pre-built templates inside GitHub Codespaces. By pre-building workspace snapshots, teams bypass complex dependencies and image extraction phases during startup.
   - **(2021)** [dev.to: 10 Fun Things You Can Do With GitHub.dev 😎](https://dev.to/lostintangent/10-awesome-things-you-can-do-with-github-dev-5fm7)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Hands-on exploration outlining the capabilities of using github.dev, a quick browser-based VS Code environment loaded instantly by hitting the '.' key on any repository interface.
-### Configuration Management (1)
+### Configuration Management
 
   - **(2023)** [freecodecamp.org: How to Build a GitHub Template Repository for Scaffolding with React, Vite, and TailwindCSS](https://www.freecodecamp.org/news/create-a-github-template-repository-with-react-vite-and-tailwindcss)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Documents the construction of standardized scaffolding templates. Guides users on configuring a GitHub template repository utilizing React, Vite, and TailwindCSS to establish zero-friction, repeatable starting environments for front-end engineers.
   - **(2021)** [freecodecamp.org: How to Use the .github Repository](https://www.freecodecamp.org/news/how-to-use-the-dot-github-repository)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — An implementation guide for the special `.github` repository, standardizing organization-wide default assets. Demonstrates how hosting issue templates, pull request layouts, and code ownership rules globally simplifies governance across hundreds of decentralized sub-repositories.
@@ -612,7 +612,7 @@ npm run build && npm test && git commit
   - **(2021)** [returngis.net: Migrar un repositorio de un BitBucket Server local a GitHub](https://www.returngis.net/2021/11/migrar-un-repositorio-de-un-bitbucket-server-local-a-github)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Step-by-step practical migration blueprint describing git clone command loops, mirroring repository history, and exporting branch policies from local BitBucket instances to GitHub Cloud.
   - **(2025)** [==githubnext.com: GitHub Copilot Workspace==](https://githubnext.com/projects/copilot-workspace) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — An agentic development environment by GitHub Next designed to orchestrate software changes using autonomous developer agents.
 Assists developers from specification to implementation, verification, and code generation across complex repositories.
-## Github (1)
+## Github
 
   - **(2026)** [cloudsavvyit.com: How To Properly Fork a Github Repository](https://www.howtogeek.com/devops/how-to-properly-fork-a-github-repository) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — cloudsavvyit.com: How To Properly Fork a Github Repository: Curated technical resource in Git.
   - **(2026)** [cloudsavvyit.com: How to Use Github Actions to Automate Your Repository Builds](https://www.howtogeek.com/devops/how-to-use-github-actions-to-automate-your-repository-builds) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — cloudsavvyit.com: How to Use Github Actions to Automate Your Repository Builds: Curated technical resource in Git.
@@ -634,7 +634,7 @@ Assists developers from specification to implementation, verification, and code 
   - [dev.to: Git and GitHub: The Complete Guides - Chapter 6: GitHub Merging](https://dev.to/warakateng/git-and-github-the-complete-guides-chapter-6-2c74) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dev.to: Git and GitHub: The Complete Guides - Chapter 6: GitHub Merging covering GitHub in Git (dev.to).
   - [itnext.io: Build & Ship: GitHub Container Registry & Kubernetes](https://itnext.io/build-ship-github-container-registry-kubernetes-aa06029b3f21) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: Build & Ship: GitHub Container Registry & Kubernetes covering GitHub in Git (itnext.io).
   - [python.plainenglish.io: Who Writes Better Code: GitHub CoPilot or GPT-3?](https://python.plainenglish.io/who-writes-better-code-github-copilot-or-gpt-3-9e7441650c9b) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for python.plainenglish.io: Who Writes Better Code: GitHub CoPilot or GPT-3? covering GitHub CoPilot VS GPT-3 in Git (python.plainenglish.io).
-## CICD (3)
+## CICD
 
 ### Kubernetes and Containers
 
@@ -658,7 +658,7 @@ Assists developers from specification to implementation, verification, and code 
 ### Software Distribution
 
   - **(2021)** [blog.shreyaspatil.dev: Automate library publishing to Maven Central with GitHub Actions Workflow Dispatch](https://blog.shreyaspatil.dev/automate-library-publishing-to-maven-central-with-github-actions-workflow-dispatch)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Details how to configure automated deployment pipelines to Maven Central. Uses the `workflow_dispatch` event trigger to securely run parameterized release pipelines and push Java/Kotlin dependencies.
-## Version Control (3)
+## Version Control
 
 ### Container Registries
 
@@ -752,7 +752,7 @@ Assists developers from specification to implementation, verification, and code 
   - **(2023)** [backhub.co](https://www.backhub.co)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Analyzes BackHub (acquired by Rewind), an enterprise backup system for GitHub repositories. Highlights automated daily backups, metadata recovery (issues, PRs, milestones), and secure offsite storage paths complying with modern risk-mitigation standards.
   - **(2022)** [dev.to: 3 Ways to Backup Your Code (Even If You Don’t Know Git)](https://dev.to/github/3-ways-to-backup-your-code-even-if-you-dont-know-git-1o5l)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Evaluates simple backup patterns ranging from manual zip compression and cloud storage synchronizations to primary Git remotes. Tailored for beginners seeking data resilience strategies prior to adopting complex CI/CD tooling.
   - **(2021)** [devops.com: Make GitHub Backups Part of Your Development Process](https://devops.com/make-github-backups-part-of-your-development-process)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Examines the strategic importance of automated repository backups within enterprise CI/CD processes. Emphasizes risk mitigation around cloud service outages, compromised developer credentials, and accidental branch deletions.
-## Github Actions (1)
+## Github Actions
 
   - **(2026)** [github.blog: Container signing added to the Publish Docker Container workflow for GitHub Actions](https://blog.github.com/changelog/2021-12-06-container-signing-added-to-the-publish-docker-container-workflow-for-github-actions) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — We have added support for [sigstore](https://www.sigstore.dev) container signing to the default GitHub Actions starter workflow for publishing container images. New workflows on public repositories will use this by default. If you have an existing workflow, you will need to update your workflow to take advantage of this capability.
   - **(2026)** [github.blog: GitHub Actions: Control permissions for GITHUB_TOKEN 🌟](https://blog.github.com/changelog/2021-04-20-github-actions-control-permissions-for-github_token) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — github.blog: GitHub Actions: Control permissions for GITHUB_TOKEN 🌟: Curated technical resource in Git.
@@ -765,10 +765,10 @@ Assists developers from specification to implementation, verification, and code 
   - [docker.com: Docker Github Actions](https://www.docker.com/blog/docker-github-actions)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for docker.com: Docker Github Actions covering GitHub Actions in Git (docker.com).
 ## DevOps and SRE
 
-### Continuous Delivery (1)
+### Continuous Delivery
 
   - **(2017)** [**Auto-merge between release branches**](https://gitlab.com/gitlab-org/gitlab/-/issues/2785) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[AUTOMATION]</span> <span class='md-tag md-tag--primary'>[CI-CD]</span> <span class='md-tag v2-tag-hidden' hidden>[DEV-DX]</span> <span class='md-tag v2-tag-hidden' hidden>[GIT]</span> <span class='md-tag v2-tag-hidden' hidden>[RELEASE-ENGINEERING]</span> — This feature proposal outlines the implementation of cascading auto-merges across GitLab release branches to streamline multi-version software maintenance. By automating the forward-propagation of commits from older release lines to the mainline branch, platform teams can significantly reduce developer toil and eliminate manual cherry-picking errors. While this pattern heavily optimizes release engineering workflows, it mandates rigorous automated testing and CI/CD pipelines to securely handle merge conflicts and maintain branch stability.
-### Continuous Integration (2)
+### Continuous Integration
 
   - **(2017)** [**Provide merge bot functionality**](https://gitlab.com/gitlab-org/gitlab/-/issues/14595) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[AUTOMATION]</span> <span class='md-tag md-tag--primary'>[CI-CD]</span> <span class='md-tag v2-tag-hidden' hidden>[GIT]</span> <span class='md-tag v2-tag-hidden' hidden>[MERGE-QUEUE]</span> — GitLab issue #14595 tracks the architectural evolution of automated merge bot capabilities, directly addressing the semantic merge conflicts that frequently plague high-velocity repositories. By implementing a serialized merge queue, the platform guarantees that interleaved code changes are comprehensively validated against the target branch prior to final integration. This orchestration paradigm effectively eliminates mainline pipeline failures, thereby substantially reducing SRE incident response toil while optimizing Developer Experience (DX) through asynchronous branch integration.
 ## Git Distributed Version-control System
@@ -817,7 +817,7 @@ Assists developers from specification to implementation, verification, and code 
 ### Developer Platform
 
   - **(2021)** [youtube: GitHub Masterclass (Spanish) 🌟](https://www.youtube.com/playlist?list=PL0pgb_7nDofA1hJpkpPf4qHQTYZbPVT5M) 📚 <button type='button' class='v2-inline-watch' data-yt-embed='https://www.youtube-nocookie.com/embed/videoseries?list=PL0pgb_7nDofA1hJpkpPf4qHQTYZbPVT5M' data-yt-raw='https://www.youtube.com/playlist?list=PL0pgb_7nDofA1hJpkpPf4qHQTYZbPVT5M' data-yt-short='0' data-yt-title='youtube: GitHub Masterclass (Spanish) 🌟'>▶ Playlist</button> <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A video course in Spanish explaining Git and GitHub mechanics. Covers foundational commit management, remote synchronization, branch isolation, push/pull requests, and basic repository management.
-### Software Engineering (1)
+### Software Engineering
 
   - **(2023)** [github.com/Lightning-AI/engineering-class: Lightning Bits: Engineering' for Researchers 🌟](https://github.com/Lightning-AI/engineering-class) <span class='md-tag md-tag--info'>⭐ 133</span>  <span class='md-tag md-tag--critical'>[LEGACY]</span> — An educational repository addressing the gap between raw AI/ML research scripts and production-grade deployments. Synthesizes software hygiene patterns, testing foundations, Docker containerization, and clean architectural paradigms for machine learning practitioners.
 ## Standard Reference

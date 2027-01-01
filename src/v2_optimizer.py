@@ -88,13 +88,21 @@ def nuclear_strip(text: str) -> str:
     return text.replace("==", "")
 
 
-def deduplicate_markdown_headings(md: str) -> str:
-    """Ensure every ATX heading in a rendered Markdown document is case-insensitively unique (MD024)."""
+def deduplicate_markdown_headings(md: str, siblings_only: bool = False) -> str:
+    """Ensure ATX headings in a rendered Markdown document are case-insensitively unique (MD024).
+
+    When ``siblings_only=True``, uniqueness is scoped to siblings at the same
+    heading level under the same parent section (matching markdownlint MD024
+    ``{"siblings_only": true}``) so repeated subheadings like
+    ``### Official Documentation and References`` across different chapters do
+    not acquire artificial ``(1)``, ``(2)`` suffixes.
+    """
     if not md:
         return md
     lines = md.splitlines()
     out = []
     seen: Set[str] = set()
+    seen_by_level: Dict[int, Set[str]] = {lv: set() for lv in range(1, 7)}
     idx = 0
 
     # Preserve leading YAML frontmatter untouched
@@ -136,19 +144,28 @@ def deduplicate_markdown_headings(md: str) -> str:
             continue
 
         hashes, raw_title = hm.group(1), hm.group(2)
+        level = min(6, len(hashes))
         clean_title = re.sub(r"\s+#+$", "", raw_title).strip()
         norm = clean_title.lower()
-        if norm not in seen:
-            seen.add(norm)
+
+        if siblings_only:
+            for deeper in range(level + 1, 7):
+                seen_by_level[deeper].clear()
+            scope = seen_by_level[level]
+        else:
+            scope = seen
+
+        if norm not in scope:
+            scope.add(norm)
             out.append(f"{hashes} {clean_title}")
             continue
 
         counter = 1
         candidate = f"{clean_title} ({counter})"
-        while candidate.lower() in seen:
+        while candidate.lower() in scope:
             counter += 1
             candidate = f"{clean_title} ({counter})"
-        seen.add(candidate.lower())
+        scope.add(candidate.lower())
         out.append(f"{hashes} {candidate}")
 
     trailing_nl = "\n" if md.endswith("\n") else ""
@@ -6900,17 +6917,21 @@ class V2VisionEngine:
             else:
                 child_items.sort(key=lambda pair: pair[0])
 
+            local_used: Set[str] = set()
+            if depth == -1 and info.get("long_title"):
+                local_used.add(str(info["long_title"]).strip().lower())
+
             for name, subnode in child_items:
                 clean_name = clean_toc_text(name)
-                
-                # Mandate 30: MD024 - Deduplicate headings to prevent Linter errors
+
+                # Mandate 30: MD024 (siblings_only) - Deduplicate only sibling headings
                 h_name = clean_name
                 counter = 1
-                while h_name in used_headers:
+                while h_name.lower() in local_used:
                     h_name = f"{clean_name} ({counter})"
                     counter += 1
-                used_headers.add(h_name)
-                
+                local_used.add(h_name.lower())
+
                 slug = f"{base_slug}-{h_name.lower().replace(' ', '-')}"
                 # MD025: Ensure only one H1. Main title is H1, so internal headers start at H2 (depth + 3)
                 header_level = min(6, depth + 3) 
@@ -7791,7 +7812,7 @@ Widely shared infographics claiming *"8 Free AI Courses from NVIDIA"* cite outda
                 if cross:
                     md += f"🔗 **See Also:** {' | '.join(cross)}\n\n"
             
-            md = deduplicate_markdown_headings(md)
+            md = deduplicate_markdown_headings(md, siblings_only=True)
 
             if "{{__BP_FIRST_ANCHOR__}}" in md:
                 _body_for_ids = md.split("\n---\n", 1)[1] if md.startswith("---\n") and "\n---\n" in md else md

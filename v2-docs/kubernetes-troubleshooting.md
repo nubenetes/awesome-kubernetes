@@ -190,14 +190,14 @@ istioctl proxy-status
 az aks mesh upgrade complete --resource-group rg-example --name aks-prod
 ```
 
-### What to Notice (1)
+### What to Notice
 
 1. **Validate PDB Math Against Single-Replica Deployments:** Switching `maxUnavailable` to `minAvailable` fixes drain deadlocks *only* when `minAvailable &lt; spec.replicas` (`disruptionsAllowed >= 1`). A `1`-replica Deployment paired with `minAvailable: 1` still blocks node drains indefinitely.
 2. **Namespace Relabels Alone Never Upgrade Running Sidecars:** Updating `istio.io/rev=asm-1-29` updates admission injection *only for newly scheduled pods* — already-running ingress proxies (such as Kong) and backend pods must undergo `kubectl rollout restart`.
 3. **Never Retire the Previous Istio Revision Early:** Keep both `asm-1-27` and `asm-1-29` active during **[canary mesh upgrades](https://learn.microsoft.com/en-us/azure/aks/istio-upgrade)** and wait until `istioctl proxy-status` shows `0` workloads attached to the old revision before running `az aks mesh upgrade complete`.
 4. **Correlate Infra Events With Sidecar xDS on Cluster-Wide `503`s:** When healthy application containers return cluster-wide `503`s after maintenance, inspect Kubernetes eviction/drain events alongside Envoy `istioctl proxy-status` rather than debugging application code in isolation.
 
-### Official Documentation and References (1)
+### Official Documentation and References
 
 - **[Microsoft Learn: Upgrade the Istio-Based Service Mesh Add-On for AKS](https://learn.microsoft.com/en-us/azure/aks/istio-upgrade)** &amp; **[Istio Add-On Overview](https://learn.microsoft.com/en-us/azure/aks/istio-about)** — Official dual-revision canary upgrade workflow (`start` → relabel &amp; restart → `complete`) for `asm-1-*` revisions.
 - **[Upgrade an AKS Cluster](https://learn.microsoft.com/en-us/azure/aks/upgrade-aks-cluster)** &amp; **[Kubernetes Pod Disruption Budgets](https://kubernetes.io/docs/concepts/workloads/pods/disruptions/)** — How `minAvailable`, `maxUnavailable`, and `disruptionsAllowed` govern eviction during node maintenance.
@@ -319,7 +319,7 @@ az aks mesh upgrade complete --resource-group rg-example --name aks-prod
 ### Security
 
   - **(2020)** [youtube: 3 Ways to Detect Evil "Latest" Image Tags in Kubernetes - Kubevious](https://www.youtube.com/watch?v=93RlMqO4glM) 🎥 <button type='button' class='v2-inline-watch' data-yt-embed='https://www.youtube-nocookie.com/embed/93RlMqO4glM' data-yt-raw='https://www.youtube.com/watch?v=93RlMqO4glM' data-yt-short='0' data-yt-title='youtube: 3 Ways to Detect Evil &quot;Latest&quot; Image Tags in Kubernetes - Kubevious'>▶ Watch</button>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Using the 'latest' container image tag in production is a critical antipattern that breaks deployment reproducibility and introduces security risks. This guide uses Kubevious to outline three automated detection techniques to intercept and block these non-deterministic tags in deployment pipelines. It emphasizes implementing admission controllers to enforce strict version tagging.
-## Observability (1)
+## Observability
 
 ### Debugging
 
@@ -347,7 +347,7 @@ az aks mesh upgrade complete --resource-group rg-example --name aks-prod
 ### Deployments
 
   - **(2021)** [StatusBay](https://github.com/similarweb/statusbay) <span class='md-tag md-tag--info'>⭐ 387</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2024-07-02'>🕒 2024</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An active deployment monitoring tool that provides real-time visibility into Kubernetes deployment sequences. By aggregating event logs and state transitions, StatusBay offers clean diagnostic traces for failed releases, improving post-mortem analysis.
-### Networking (1)
+### Networking
 
   - **(2024)** [kubetools.io: Kubeshark – API Traffic Analyzer for Kubernetes](https://kubetools.io/mastering-kubernetes-debugging-and-troubleshooting-with-kubeshark-real-time-visibility-query-language-service-map-and-integrations) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[EBPF]</span> — An advanced network analyzer for Kubernetes (formerly API Tap) that captures and decrypts cluster traffic in real-time. Leverages modern eBPF and packet capture technologies to trace service-to-service communication.
 ### Troubleshooting Platforms

@@ -177,7 +177,7 @@ kubectl get pdb -A
 
 ## Resilience
 
-### Chaos Engineering (1)
+### Chaos Engineering
 
 #### Kubernetes Tools
 

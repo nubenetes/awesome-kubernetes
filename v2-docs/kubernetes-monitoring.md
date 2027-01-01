@@ -110,16 +110,16 @@ description: "Top Kubernetes Monitoring resources for 2026, AI-ranked: kube-prom
 
   - **(2026)** [**Building a Custom Metrics Exporter for Kubernetes**](https://kubernetes.io/blog/2026/07/14/custom-metrics-exporter-kubernetes) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[AUTOSCALING]</span> <span class='md-tag v2-tag-hidden' hidden>[METRICS]</span> <span class='md-tag v2-tag-hidden' hidden>[SRE]</span> — A comprehensive guide on designing and deploying a custom metrics exporter for Kubernetes. By bridging the gap between application-specific signals (e.g., queue length) and the Horizontal Pod Autoscaler (HPA), it enables business-aware elasticity. Highly recommended for SREs designing dynamic scaling topologies.
   - **(2026)** [**Kubernetes v1.37: Metrics API graduates to stable**](https://kubernetes.io/blog/2026/08/27/kubernetes-v1-37-metrics-api-ga) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[API]</span> <span class='md-tag md-tag--primary'>[AUTOSCALING]</span> <span class='md-tag v2-tag-hidden' hidden>[METRICS]</span> — Details the graduation of the `metrics.k8s.io` API to stable (v1) in Kubernetes v1.37. This solidifies the foundational API for HPA and resource consumption tracking, ensuring enterprise-grade backward compatibility. A critical milestone for operators relying on standardized telemetry for automated scaling logic.
-### Observability (1)
+### Observability
 
   - **(2026)** [**Kubernetes v1.37: Native Histograms Graduates to Beta**](https://kubernetes.io/blog/2026/09/11/kubernetes-v1-37-native-histograms-beta) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[MCP]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag v2-tag-hidden' hidden>[KUBERNETES]</span> <span class='md-tag v2-tag-hidden' hidden>[METRICS]</span> <span class='md-tag v2-tag-hidden' hidden>[MONITORING]</span> <span class='md-tag v2-tag-hidden' hidden>[OBSERVABILITY]</span> <span class='md-tag v2-tag-hidden' hidden>[PERFORMANCE]</span> <span class='md-tag v2-tag-hidden' hidden>[SRE]</span> — The graduation of Native Histograms (KEP-5808) to Beta in Kubernetes v1.37 marks a structural shift in cloud-native observability, natively addressing the cardinality crisis of classic Prometheus metrics. While initial curator insights highlight the default enablement of this feature, live MCP grounding confirms it introduces dynamic exponential bucketing that drives a ~10x reduction in time-series storage footprint. Architecturally, this dual-exposition mechanism allows 2026 platform teams to dramatically increase the resolution of critical control plane latencies—essential for high-frequency AI and GPU scheduler profiling—without breaking backward compatibility with existing PromQL alerts.
 ## Cloud Native Platforms
 
   - **(2026)** [==kube-prometheus==](https://github.com/prometheus-operator/kube-prometheus) <span class='md-tag md-tag--info'>⭐ 7.8k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-21'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — The reference monitoring deployment for Kubernetes. Orchestrates the Prometheus Operator, Grafana, Alertmanager, and a collection of native exporters designed to monitor master control plane components.
   - **(2026)** [prometheus-community/kube-prometheus-stack 🌟🌟](https://artifacthub.io/packages/helm/prometheus-community/kube-prometheus-stack) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — The standard Helm chart package representing the Kubernetes Prometheus Operator stack. Streamlines deployment of custom resources like ServiceMonitors and PrometheusRules.
-## Kubernetes (1)
+## Kubernetes
 
-### Monitoring (1)
+### Monitoring
 
   - **(2022)** [==blog.devops.dev: Prometheus metrics within Kubernetes — an aerial view | Joseph Esrig==](https://blog.devops.dev/prometheus-metrics-within-kubernetes-an-ariel-view-d1d3b7d75418) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — This architectural overview examines Prometheus metrics collection within Kubernetes clusters, covering ServiceMonitors, PodMonitors, and scraping topologies via the Prometheus Operator. It details how time-series data is ingested from microservice pods and infrastructure components for observability. The trade-off requires careful cardinality management to prevent metric storage bloat. It is a foundational reference for cloud-native monitoring and alerting stacks.
 ### Resource Management
@@ -179,7 +179,7 @@ description: "Top Kubernetes Monitoring resources for 2026, AI-ranked: kube-prom
 
   - **(2023)** [rcarrata.com: Network Observability Deep Dive in Kubernetes with NetObserv Operator](https://rcarrata.github.io/observability/netobserv-1) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[EBPF]</span> — Provides an architectural deep dive into NetObserv Operator, a network observability solution leveraging eBPF to capture flow telemetry directly inside the Linux kernel. Solves container network performance tracking, bandwidth hotspots, and multi-tenant isolation issues without sidecars.
   - **(2022)** [blog.palark.com: Service communication monitoring in Kubernetes with NetFlow](https://palark.com/blog/kubernetes-services-interaction-monitoring-with-netflow) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Outlines technical patterns to capture and map container-to-container network interaction patterns using NetFlow/IPFIX protocols. It details how to leverage low-overhead agents to translate raw kernel TCP/UDP exchanges into structured microservices maps.
-### Cluster Monitoring (1)
+### Cluster Monitoring
 
   - **(2021)** [blog.fourninecloud.com: Kubernetes monitoring — How to monitor using prometheus?](https://blog.fourninecloud.com/kubernetes-monitoring-how-to-monitor-using-prometheus-f2eff767f6bb)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A beginner-to-intermediate tutorial demonstrating how to install, configure, and operate a Prometheus instance on a Kubernetes cluster. Outlines basic service discovery configurations, exporter architectures, and Prometheus-operator customization patterns.
 ### Ebpf-based Telemetry
@@ -188,10 +188,10 @@ description: "Top Kubernetes Monitoring resources for 2026, AI-ranked: kube-prom
 ### Reliability Engineering
 
   - **(2023)** [isovalent.com: What are the 4 Golden Signals for Monitoring Kubernetes?](https://isovalent.com/blog/post/what-are-the-4-golden-signals-for-monitoring-kubernetes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[EBPF]</span> — Analyzes the implementation of Google's 'Four Golden Signals' within Kubernetes, highlighting how eBPF-powered tools like Cilium provide transparent application level metrics (latency, traffic, errors, saturation) without relying on traditional sidecar architectures.
-### Resource Management (1)
+### Resource Management
 
   - **(2021)** [aws.amazon.com: Using Prometheus to Avoid Disasters with Kubernetes CPU Limits 🌟](https://aws.amazon.com/blogs/containers/using-prometheus-to-avoid-disasters-with-kubernetes-cpu-limits) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical deep dive into using Prometheus metric queries to track CFS (Completely Fair Scheduler) throttle time within AWS EKS. Demonstrates how micro-throttling hurts API tail-latencies and how to safely size resources to eliminate runtime CPU limit bottlenecks.
-### Telemetry Protocols (1)
+### Telemetry Protocols
 
   - **(2023)** [opentelemetry.io: Creating a Kubernetes Cluster with Runtime Observability](https://opentelemetry.io/blog/2023/k8s-runtime-observability) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Detailed technical blueprint for configuring modern OpenTelemetry collectors and instrumentation operators directly within a cluster. Demonstrates standard practices for unifying tracing, logs, and metrics pipelines into a scalable, open-source standard observability ecosystem.
 ## Kubernetes Logging
@@ -212,10 +212,10 @@ description: "Top Kubernetes Monitoring resources for 2026, AI-ranked: kube-prom
 ### Alert Engineering
 
   - **(2023)** [dev.to/mikeyglitz: Proactive Kubernetes Monitoring with Alerting](https://dev.to/mikeyglitz/proactive-kubernetes-monitoring-with-alerting-58en)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Offers actionable guidance on moving from reactive firefighting to proactive alerts in production. Instructs readers on designing Alertmanager routing keys, building non-flapping alert thresholds, and writing actionable runbooks attached to notifications.
-### Cluster Monitoring (2)
+### Cluster Monitoring
 
   - **(2022)** [adamtheautomator.com: Utilizing Grafana & Prometheus Kubernetes Cluster Monitoring 🌟](https://adamtheautomator.com/prometheus-kubernetes)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A comprehensive technical walkthrough on manual and Helm-based deployments of Prometheus and Grafana. Details how to import community dashboards, configure custom scraping target paths, and orchestrate baseline alerts to streamline daily cluster operations.
-### Command Line Tools (1)
+### Command Line Tools
 
   - **(2022)** [middlewareinventory.com: Get CPU and Memory Usage of NODES and PODS – Kubectl 🌟](https://www.middlewareinventory.com/blog/cpu-memory-usage-nodes-k8s)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A quick-reference guide focused on using native 'kubectl top' commands and JSONPath querying to extract direct, real-time node and pod resource usage statistics. Useful for rapid ad-hoc troubleshooting loops where formal Prometheus monitoring endpoints are inaccessible.
 ## Advanced Telemetry and Finops
@@ -223,7 +223,7 @@ description: "Top Kubernetes Monitoring resources for 2026, AI-ranked: kube-prom
 ### Cost Management
 
   - **(2023)** [loft.sh: Kubernetes Cost Monitoring with Prometheus & Grafana](https://www.vcluster.com/blog/kubernetes-cost-monitoring-with-prometheus-and-grafana)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Explains how to harness native Prometheus resource allocation metrics combined with community tools like Kubecost to model cluster spending. Provides strategies for isolating workloads, dividing costs by namespace or tenant, and building real-time cost transparency dashboards in multi-tenant environments.
-### Log Aggregation (1)
+### Log Aggregation
 
   - **(2022)** [dev.to: Monitoring Kubernetes cluster logs and metrics using Grafana, Prometheus and Loki](https://dev.to/leroykayanda/kubernetes-monitoring-using-grafana-3dhc)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A practical implementation guide to bootstrapping the PLG (Prometheus, Loki, Grafana) observability stack. Focuses on Promtail configuration for cluster log collection, metric ingestion via Prometheus, and crafting unified correlation panels inside Grafana.
 ### Troubleshooting Stacks
@@ -231,7 +231,7 @@ description: "Top Kubernetes Monitoring resources for 2026, AI-ranked: kube-prom
   - **(2022)** [anaisurl.com: Full Tutorial: Monitoring and Troubleshooting stack with Prometheus, Grafana, Loki and Komodor 🌟](https://anaisurl.com/full-tutorial-monitoring)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Guides readers through deploying a cohesive, modern cloud-native observability stack. Integrates Prometheus metric collections with Grafana dashboarding, Loki-based log aggregation, and Komodor's specialized Kubernetes troubleshooting platform to build rapid root-cause workflows.
 ## Cluster Telemetry Stacks
 
-### Cluster Monitoring (3)
+### Cluster Monitoring
 
   - **(2022)** [sysdig.com: Monitoring Kubernetes in Production](https://www.sysdig.com/blog/monitoring-kubernetes) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A comprehensive production playbook for running observability systems inside highly available, scale-out Kubernetes environments. It addresses data scraping performance bottlenecks, long-term metric storage strategies (using Cortex/Thanos), and operational guidelines for sizing Prometheus resources to survive high-cardinality label spikes.
   - **(2021)** [thenewstack.io: 12 Critical Kubernetes Health Conditions You Need to Monitor](https://thenewstack.io/12-critical-kubernetes-health-conditions-you-need-to-monitor)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Synthesizes twelve key health metrics and warning events across the cluster runtime, pinpointing latent issues like Out-Of-Memory (OOM) kills, disk pressure, CrashLoopBackOffs, API latency degradation, and certificate expirations before they escalate into service outages.

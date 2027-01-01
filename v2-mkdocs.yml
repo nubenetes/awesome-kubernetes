@@ -209,7 +209,6 @@ nav:
     - "Cloud Architecture Diagrams": cloud-arch-diagrams.md
     - "Customer": customer.md
     - "Demos": demos.md
-    - "DevOps Tools": devops-tools.md
     - "FAQ": faq.md
     - "Git": git.md
     - "Introduction": introduction.md

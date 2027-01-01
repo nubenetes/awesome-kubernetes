@@ -132,7 +132,7 @@ description: "Top QA resources for 2026, AI-ranked: Awesome Test Automation, JUn
 ### Multi-cloud Strategies
 
   - **(2022)** [thenewstack.io: Optimizing App Performance in a Multicloud Stack](https://thenewstack.io/optimizing-app-performance-in-a-multicloud-stack) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An architectural review addressing latency and replication bottlenecks across multi-cloud environments. Proposes specific patterns for distributed edge-caches, multi-cluster database setups, and smart load balancers.
-## Quality Assurance (1)
+## Quality Assurance
 
 ### Automated Testing
 
@@ -153,7 +153,7 @@ description: "Top QA resources for 2026, AI-ranked: Awesome Test Automation, JUn
   - **(2021)** [thenewstack.io: Google Introduces ClusterFuzzLite Security Tool for CI/CD](https://thenewstack.io/google-introduces-clusterfuzzlite-security-tool-for-ci-cd)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Architectural review covering Google's release of ClusterFuzzLite, highlighting its strategic value in shifting fuzz testing left directly into GitHub Actions or other CI runners.
   - **(2024)** [Semgrep](https://semgrep.dev) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--critical'>[LEGACY]</span> — Fast, open-source static analysis engine for searching code, finding bugs, and enforcing dependency policies. Syntactically aware engine makes it highly customizable and much faster than legacy AST scanners.
   - **(2023)** [Metabob](https://metabob.com) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — AI-assisted static code analysis platform designed to detect complex logical anomalies and security vulnerabilities in repositories using graph-based neural representations of code syntax.
-### CICD (1)
+### CICD
 
   - **(2021)** [meetup.com: A single open-source security scanner for most languages on Jenkins](https://www.meetup.com/es-es/jenkins-online-meetup/events/276135789)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Detailed talk recording and presentation outline exploring the integration of unified open-source security static analysis tools within classic Jenkins automation pipelines.
 ## Tools

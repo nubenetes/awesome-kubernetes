@@ -117,7 +117,7 @@ description: "Top Helm resources for 2026, AI-ranked: Artifact Hub, Helm and mor
   - **(2023)** [==itnext.io: Reference Other Values in Helm Chart Values File==](https://itnext.io/reference-other-values-in-helm-chart-values-file-19d44d9276c7) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — This technical note addresses the challenge of referencing other values within Helm chart `values.yaml` files, a known limitation of standard Helm templating engines. It outlines workaround patterns utilizing helper templates and Go template functions to achieve dynamic configuration inheritance. Architectural trade-offs involve increased template complexity versus configuration DRYness. It is valuable for maintainers of large-scale enterprise Helm charts.
 ## Cloud Native
 
-### Application Delivery (1)
+### Application Delivery
 
 #### Helm Plugins
 
@@ -196,7 +196,7 @@ description: "Top Helm resources for 2026, AI-ranked: Artifact Hub, Helm and mor
 ## Automation and Orchestration
 
   - **(2026)** [==Helm==](https://github.com/helm/helm) <span class='md-tag md-tag--info'>⭐ 30k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-30'>🟢 2026-10</span> <span class='md-tag md-tag--success'>[CNCF GRADUATED]</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Official Go implementation of the Helm client, acting as the package manager for Kubernetes. Helm manages complex application definitions through charts, providing repeatable deployments, in-place upgrades, and robust rollback capabilities.
-## Observability (1)
+## Observability
 
   - **(2023)** [==sstarcher/helm-exporter==](https://github.com/sstarcher/helm-exporter) <span class='md-tag md-tag--info'>⭐ 307</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-19'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A Prometheus exporter designed to surface real-time metrics for deployed Helm releases. It monitors charts metadata, tracking status, revisions, and health states across namespaces to empower advanced alert rules.
 ## Architectural Foundations
@@ -232,7 +232,7 @@ description: "Top Helm resources for 2026, AI-ranked: Artifact Hub, Helm and mor
 ## Observability and Monitoring
 
   - **(2026)** [prometheus-community.github.io: Prometheus Community Kubernetes Helm Charts 🌟](https://prometheus-community.github.io/helm-charts)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — The official Prometheus community Helm charts registry, housing the essential kube-prometheus-stack. This remains the absolute industry standard for managing Prometheus, Grafana dashboards, Alertmanager definitions, and metrics-collector sidecars.
-## Application Delivery (2)
+## Application Delivery
 
   - **(2024)** [Choerodon Nexus3 🌟](https://artifacthub.io/packages/helm/choerodon/nexus3) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An active Helm package designed to configure and orchestrate Sonatype Nexus3 instances. It handles data persistence, ingress routing, and performance tuning configurations optimized for enterprise container workloads.
 ## Cloud Native Architecture

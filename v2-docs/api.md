@@ -244,7 +244,7 @@ Before decoupling workflows across message brokers or event buses, engineer thes
   - **(2023)** [==freecodecamp.org: REST API Best Practices – REST Endpoint Design Examples 🌟==](https://www.freecodecamp.org/news/rest-api-best-practices-rest-endpoint-design-examples) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A comprehensive blueprint for designing RESTful API endpoints using industry-standard conventions. It explains semantic HTTP verbs (GET, POST, PUT, DELETE), logical plural resource naming, status code mappings, and pagination practices. Adhering to these standards ensures intuitive consumption and predictable API performance.
 ### API Gateways
 
-#### Architecture Comparisons (1)
+#### Architecture Comparisons
 
   - **(2022)** [==infoq.com: Modern API Development and Deployment, from API Gateways to Sidecars==](https://www.infoq.com/presentations/api-design-implement-document) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A technical presentation addressing modern patterns in API deployment, tracing the evolution from monolithic centralized API gateways to lightweight sidecar proxies in a service mesh. The speaker explains how sidecar patterns decouple security, routing, and observability from the application code, delegating these duties directly to container proxy layers (such as Envoy). This shift optimizes latency and simplifies localized team deployments.
   - **(2023)** [**blog.hubspot.com: API Gateway vs. Load Balancer: What's The Difference?**](https://blog.hubspot.com/website/api-gateway-vs-load-balancer) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Contracts the key functional boundaries between an API Gateway and a traditional Load Balancer. While a load balancer acts on Layer 4 or Layer 7 to distribute incoming raw network traffic uniformly across targets, an API gateway is application-aware, performing protocol translation, rate-limiting, authentication, and request orchestration. This clarification is key when designing layered public-facing ingress networks.
@@ -332,7 +332,7 @@ Before decoupling workflows across message brokers or event buses, engineer thes
   - **(2021)** [**thenewstack.io: AsyncAPI Could Be the Default API Format for Event-Driven Architectures**](https://thenewstack.io/asyncapi-could-be-the-default-api-format-for-event-driven-architectures) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Examines the industry shift toward AsyncAPI as the default specification for event networks. Outlines how standardizing AsyncAPI structures provides OpenAPI-style interface validation to queues and message streams.
 ## Software Engineering
 
-### API Design (1)
+### API Design
 
 #### Industry Surveys
 
@@ -365,7 +365,7 @@ Before decoupling workflows across message brokers or event buses, engineer thes
   - **(2022)** [**thenewstack.io: Developer, Beware: The 3 API Security Risks You Can’t Overlook**](https://thenewstack.io/developer-beware-the-3-api-security-risks-you-cant-overlook) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Highlights three critical, often-overlooked API vulnerabilities: Broken Object Level Authorization (BOLA), logging/monitoring failures, and missing rate limit configurations.
 ## API Testing
 
-### Implementation (1)
+### Implementation
 
   - **(2021)** [**opensource.com: 3 ways to test your API with Python**](https://opensource.com/article/21/9/unit-test-python) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Demonstrates three simple patterns to unit-test and contract-test web endpoints utilizing native Python libraries, unittest structures, and the popular pytest platform.
 ### Performance
@@ -376,7 +376,7 @@ Before decoupling workflows across message brokers or event buses, engineer thes
   - **(2023)** [**dev.to: Top 15 Automated API Testing Tools**](https://dev.to/katalon/top-15-automated-api-testing-tools-lasted-update-32ip) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — A marketplace evaluation of 15 automated API testing frameworks. Details features of suites like Katalon, Postman, SoapUI, and Newman, helping teams choose testing tooling based on their workflow requirements.
 ### Concepts
 
-#### Introduction (1)
+#### Introduction
 
   - **(2021)** [youtube: API Testing Part 1- API Core Concepts](https://www.youtube.com/watch?v=b0D_bkcT4a4) 🎥 <button type='button' class='v2-inline-watch' data-yt-embed='https://www.youtube-nocookie.com/embed/b0D_bkcT4a4' data-yt-raw='https://www.youtube.com/watch?v=b0D_bkcT4a4' data-yt-short='0' data-yt-title='youtube: API Testing Part 1- API Core Concepts'>▶ Watch</button> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Video guide introducing core API testing ideas, highlighting payload verification, contract checks, header evaluation, and fundamental client-server assertion steps.
   - **(2020)** [softwaretestingportal.com: API Testing, Key Terminologies and more...](https://www.softwaretestingportal.com/2020/03/31/api-testing) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An entry-level guide to testing terminologies. Covers verification patterns, HTTP return code checks, payload matching, and mock assertions for backend integration cycles.
@@ -399,7 +399,7 @@ Before decoupling workflows across message brokers or event buses, engineer thes
   - **(2026)** [portal.dev](https://dev.epicgames.com/documentation) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Build beautiful API documentation. Portal lets you create, publish, and maintain your API docs with ease.
   - [Dzone: How to Create a REST API With Spring Boot](https://dzone.com/articles/how-to-create-rest-api-with-spring-boot)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Dzone: How to Create a REST API With Spring Boot covering Related in API (dzone.com).
   - [Dzone: Step-By-Step Spring Boot RESTful Web Service Complete Example](https://dzone.com/articles/spring-boot-restful-web-service-complete-example)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Dzone: Step-By-Step Spring Boot RESTful Web Service Complete Example covering Related in API (dzone.com).
-## API Management (1)
+## API Management
 
 ### API Discovery
 
@@ -422,7 +422,7 @@ Before decoupling workflows across message brokers or event buses, engineer thes
 
   - **(2021)** [apifriends.com: What are the different types of APIs? 🌟](https://blog.axway.com/learning-center/apis/basics/different-types-apis) 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Curator Insight identifies this as a categorization guide. Live Grounding reveals a deep breakdown of open, partner, and internal APIs, along with architectural styles like REST, GraphQL, and gRPC. It is a key reference for establishing service-to-service governance rules.
   - **(2022)** [axway.com: What is API Management?](https://blog.axway.com/learning-center/apis/api-management/what-is-api-management) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Curator Insight focuses on the operational oversight of APIs. Live Grounding confirms the resource details the full lifecycle of API management, including policy enforcement, rate limiting, and analytics. It provides architects with foundational criteria for evaluating enterprise-grade API gateways.
-## Graphql (1)
+## Graphql
 
   - [blog.dream11engineering.com: Lessons learned from running GraphQL at scale](https://blog.dream11engineering.com/lessons-learned-from-running-graphql-at-scale-2ad60b3cefeb) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.dream11engineering.com: Lessons learned from running GraphQL at scale covering GraphQL in API (blog.dream11engineering.com).
   - [medium.datadriveninvestor.com: Everything You Wanted to Know About GraphQL (But Were Afraid to Ask)](https://medium.datadriveninvestor.com/everything-you-wanted-to-know-about-graphql-but-were-afraid-to-ask-ad66980116cb) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for medium.datadriveninvestor.com: Everything You Wanted to Know About GraphQL (But Were Afraid to Ask) covering GraphQL in API (medium.datadriveninvestor.com).

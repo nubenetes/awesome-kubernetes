@@ -96,7 +96,7 @@ Deploying a Gateway API `HTTPRoute` matching `billing.corp.internal` makes **Nor
 
 ## Cloud Native Infrastructure
 
-### Service Mesh (1)
+### Service Mesh
 
 #### Linkerd
 
@@ -170,7 +170,7 @@ Deploying a Gateway API `HTTPRoute` matching `billing.corp.internal` makes **Nor
   - **(2020)** [infoq.com: Adoption of Cloud Native Architecture, Part 3: Service Orchestration and Service Mesh](https://www.infoq.com/articles/cloud-native-architecture-adoption-part3) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Analyzes evolution of enterprise service orchestration, detailing how meshes take over where basic container scheduling falls short. Explores routing, discovery patterns, and traffic policies in multi-language microservices topologies.
 ## Infrastructure
 
-### Service Mesh (2)
+### Service Mesh
 
   - **(2026)** [==infoq.com: Service Mesh Ultimate Guide:==](https://www.infoq.com/articles/service-mesh-ultimate-guide) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A highly detailed, definitive guide analyzing the core architecture of service meshes. It breaks down control plane and data plane dynamics, explaining how sidecar and ambient topologies manage security, routing, and deep service observability.
   - **(2021)** [**thenewstack.io: Zero-Trust Security with Service Mesh**](https://thenewstack.io/zero-trust-security-with-service-mesh) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — This article explores how a service mesh constructs a zero-trust network topology within Kubernetes. By utilizing cryptographic service identity certificates, active namespace isolation, and strict SPIFFE/SPIRE integrations, it implements seamless mutual TLS authentication (mTLS) across the cluster.
@@ -180,9 +180,9 @@ Deploying a Gateway API `HTTPRoute` matching `billing.corp.internal` makes **Nor
 ### Networking
 
   - **(2025)** [==Application Gateway for Containers with AKS Overlay Networking and VNet Flow Logs==](https://blog.cloudtrooper.net/2025/04/02/application-gateway-for-containers-a-not-so-gentle-intro-4) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A deep-dive technical investigation of Azure's next-generation Application Gateway for Containers (AGC) running atop AKS Overlay Networking. Details the setup, logging mechanics, and network telemetry capture.
-## Networking (1)
+## Networking
 
-### Service Mesh (3)
+### Service Mesh
 
   - **(2022)** [==itnext.io: Stupid Simple Service Mesh — What, When, Why 🌟==](https://itnext.io/stupid-simple-service-mesh-what-when-why-e9be9e5f4d41) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[SERVICE-MESH]</span> — A conceptual breakdown of service mesh architectures, demystifying traffic management, mutual TLS, and observability sidecars. It addresses the trade-offs between operational complexity and enterprise security requirements in microservice topologies. The article serves as an introductory compass for teams evaluating service mesh adoption.
 ### Ingress and Gateway
@@ -194,14 +194,14 @@ Deploying a Gateway API `HTTPRoute` matching `billing.corp.internal` makes **Nor
   - **(2023)** [==learnk8s.io: Load balancing and scaling long-lived connections in Kubernetes 🌟🌟🌟==](https://learnkube.com/kubernetes-long-lived-connections) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — An exceptional, highly-detailed exploration of how Kubernetes handles long-lived connections such as gRPC, HTTP/2, and WebSockets. Analyzes why standard iptables-based kube-proxy L4 load balancing fails to distribute traffic evenly, causing backend starvation. Live Grounding highlights that resolving these issues requires client-side load balancing, proxy-assisted gRPC routing, or active connection-termination intervals.
 ## Cloud Native Networking
 
-### Data Plane (1)
+### Data Plane
 
   - **(2025)** [xDS REST and gRPC protocol](https://www.envoyproxy.io/docs/envoy/latest/api-docs/xds_protocol)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — The formal specification detailing Envoy's suite of discovery services (xDS), utilizing gRPC and REST for dynamic resource configuration. It outlines the core mechanics of Listener (LDS), Route (RDS), Cluster (CDS), and Endpoint (EDS) discovery APIs. This protocol defines how modern cloud-native proxies continuously pull real-time configuration updates from centralized control planes without data plane interruption.
   - **(2021)** [Examining Load Balancing Algorithms with Envoy](https://blog.envoyproxy.io/examining-load-balancing-algorithms-with-envoy-1be643ea121c) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A technical evaluation of core load balancing mechanisms built into the Envoy proxy. The guide dissects active versus passive routing behaviors, highlighting the performance profiles of Round Robin, Weighted Least Request, and Ring Hash algorithms under dynamic microservice topologies. It provides critical architecture insights for configuring Envoy to manage asymmetric backend loads and minimize tail latencies.
 ### Control Plane
 
   - **(2022)** [solo.io: Why the control plane matters. Control planes are different than data planes. Separating the control plane from data plane 🌟](https://www.solo.io/blog/why-the-control-plane-matters) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An architectural exploration contrasting the duties of the data plane (e.g., raw proxy packet forwarding via Envoy) against the control plane (e.g., Istio, Solo.io Gloo Mesh). It demonstrates how a centralized control plane acts as the brain, translating operator-defined policies into dynamic xDS configuration streams. This separation ensures scalability, administrative decoupling, and resilient policy distribution.
-### Service Mesh (4)
+### Service Mesh
 
   - **(2024)** [openservicemesh.io](https://openservicemesh.io)  <span class='md-tag md-tag--critical'>[LEGACY]</span> — Open Service Mesh (OSM) was an SMI-compliant, lightweight service mesh built on the Envoy data plane. Initially championed by Microsoft and donated to the CNCF, the project was officially archived, with its core paradigms and learnings absorbed into the Kubernetes Gateway API and ambient mesh patterns. This resource serves as a key historical reference for lightweight mesh designs.
 ### Service Proxy
@@ -228,11 +228,11 @@ Deploying a Gateway API `HTTPRoute` matching `billing.corp.internal` makes **Nor
 
   - [cncf.io: Networking with a service mesh: use cases, best practices, and' comparison of top mesh options](https://www.cncf.io/blog/2021/07/15/networking-with-a-service-mesh-use-cases-best-practices-and-comparison-of-top-mesh-options)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for cncf.io: Networking with a service mesh: use cases, best practices, and' comparison of top mesh options covering Introduction in Servicemesh (cncf.io).
   - [cncf.io: Service Mesh Is Still Hard](https://www.cncf.io/blog/2020/10/26/service-mesh-is-still-hard)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for cncf.io: Service Mesh Is Still Hard covering Introduction in Servicemesh (cncf.io).
-### Linkerd Service Mesh (1)
+### Linkerd Service Mesh
 
   - [cncf.io: Protocol detection and opaque ports in Linkerd](https://www.cncf.io/blog/2021/03/10/protocol-detection-and-opaque-ports-in-linkerd)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for cncf.io: Protocol detection and opaque ports in Linkerd covering Linkerd Service Mesh in Servicemesh (cncf.io).
   - [cncf.io: Why Linkerd doesn’t use Envoy](https://www.cncf.io/blog/2020/12/11/why-linkerd-doesnt-use-envoy)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for cncf.io: Why Linkerd doesn’t use Envoy covering Linkerd Service Mesh in Servicemesh (cncf.io).
-### Consul Connect (1)
+### Consul Connect
 
   - [consul Connect](https://developer.hashicorp.com/consul/docs/connect)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for consul Connect covering Consul Connect in Servicemesh (developer.hashicorp.com).
 ## Observability

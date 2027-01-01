@@ -103,7 +103,7 @@ search:
   - **(2022)** [==slo-libsonnet==](https://github.com/metalmatze/slo-libsonnet) <span class='md-tag md-tag--info'>⭐ 118</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A modular Jsonnet library designed for defining and generating Prometheus-based SLOs, multi-window burn rates, and dashboards using a modular configuration-as-code pattern. Highly compatible with kube-prometheus.
 ### Metrics
 
-#### Prometheus (1)
+#### Prometheus
 
   - **(2023)** [==blog.devops.dev: How to Monitor your Application using Prometheus 🌟==](https://blog.devops.dev/deploying-and-monitoring-an-application-using-prometheus-on-kubernetes-cluster-483773f789f) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A comprehensive guide on establishing application observability pipelines via Prometheus operators on Kubernetes. It covers scrape interval tuning, pod annotation strategies, and alert rule configuration. The article bridges the gap between raw application runtimes and centralized monitoring planes.
   - **(2023)** [==blog.devops.dev: Monitoring a Spring Boot application in Kubernetes with Prometheus 🌟==](https://blog.devops.dev/monitoring-a-spring-boot-application-in-kubernetes-with-prometheus-a2d4ec7f9922) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[MICROSERVICES]</span> — An implementation reference for scraping Micrometer metrics exposed by Spring Boot applications deployed inside Kubernetes clusters using Prometheus. It demonstrates Custom Resource configurations and ServiceMonitor definitions to automate dynamic target discovery. Production architectures benefit from its standardized approach to JVM telemetry and health aggregation.
@@ -112,7 +112,7 @@ search:
 
   - **(2021)** [==Alertmanager 0.23.0-rc.0 with awscloud SNS support is available for testing. There are also bugfixes and features for amtool==](https://github.com/prometheus/alertmanager/releases/tag/v0.23.0-rc.0) <span class='md-tag md-tag--info'>⭐ 8.7k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-22'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Release analysis of Alertmanager's v0.23 release cycle, detailing the addition of native AWS SNS integrations. Outlines the operational workflow for forwarding alerts straight to mobile endpoints, email, and lambda tasks.
   - **(2023)** [==karma 🌟==](https://github.com/prymitive/karma) <span class='md-tag md-tag--info'>⭐ 2.7k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-23'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A highly functional and responsive dashboard for Prometheus Alertmanager alerts. Enables deep filtering and cluster aggregation across diverse Alertmanager nodes, dramatically improving SRE triage workflows.
-### Prometheus (2)
+### Prometheus
 
   - **(2026)** [==github.com/prometheus/prometheus==](https://github.com/prometheus/prometheus) <span class='md-tag md-tag--info'>⭐ 67k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-25'>🟢 2026-10</span> <span class='md-tag md-tag--success'>[CNCF GRADUATED]</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Source codebase for Prometheus, the benchmark cloud-native telemetry engine. Employs active scraping mechanics over HTTP alongside a custom-built local TSDB to deliver sub-second querying speeds and powerful alerting capabilities.
   - **(2026)** [Prometheus Third Party Exporters](https://prometheus.io/docs/instrumenting/exporters) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An extensive inventory tracking community and third-party metrics exporters for Prometheus. Bridges native non-instrumented services (e.g., databases, physical hardware) to the Prometheus pull framework.
@@ -213,9 +213,9 @@ search:
   - **(2025)** [Promitor 🌟](https://promitor.io)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An Azure Monitor collector that translates native Microsoft cloud diagnostics into a standard Prometheus-compatible API format, linking closed-source telemetry with open tools.
 ## Cloud Native Infrastructure
 
-### Observability (1)
+### Observability
 
-#### Prometheus (3)
+#### Prometheus
 
   - **(2026)** [==Pushgateway==](https://github.com/prometheus/pushgateway) <span class='md-tag md-tag--info'>⭐ 3.4k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-22'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Official GitHub repository for Prometheus Pushgateway. Designed to allow ephemeral, short-lived, or batch jobs to push metrics to an intermediate gateway, which Prometheus then scrapes. Note that official guidelines advise against using Pushgateway for standard applications due to structural state issues.
   - **(2026)** [**prometheus.io**](https://prometheus.io)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — The official homepage for Prometheus, the graduated CNCF monitoring system. Prometheus utilizes a pull model over HTTP, a multi-dimensional data model with time-series metrics identified by key-value pairs, dynamic target discovery (Kubernetes API integration), and the specialized query language PromQL.
@@ -278,7 +278,7 @@ search:
   - **(2026)** [==maven.apache.org==](https://maven.apache.org) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — The official documentation gateway to Apache Maven, the foundational software project management and comprehension tool. Standardizes Java project build lifecycles through declarative Project Object Model (POM) XML configurations.
 ## Architectural Foundations
 
-### Prometheus (4)
+### Prometheus
 
 #### Introduction
 
@@ -322,7 +322,7 @@ search:
 ## Prometheus Demo
 
   - **(2026)** [Prometheus Demo: prometheus.demo.do.prometheus.io 🌟](https://prometheus.io/community) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Prometheus Demo: prometheus.demo.do.prometheus.io 🌟: Curated technical resource in Prometheus.
-## Prometheus Exporters. Plug-in Architecture And Extensibility With Prometheus Exporters Collectors (1)
+## Prometheus Exporters. Plug-in Architecture And Extensibility With Prometheus Exporters Collectors
 
   - **(2026)** [exporterhub.io 🌟](https://github.com/NexClipper/exporterhub.io) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Exporterhub is a curated List of Prometheus Exporters
 ## Cloud Providers hyperscalers

@@ -607,7 +607,7 @@ spec:
   - **(2026)** [AWS helps agents do more with your data](https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — AWS re:Invent 2026 launch introducing AWS Context enterprise context graphs, Aurora PostgreSQL branching/data groups, zero-ETL S3 Tables Iceberg replication, and Athena powered by DuckDB.
 ## Cloud Computing
 
-### AWS (1)
+### AWS
 
 #### Learning and News
 
@@ -656,7 +656,7 @@ spec:
   - **(2022)** [linkedin: Sharing My Top 10 resources to use while preparing for AWS Certification Exams](https://www.linkedin.com/pulse/sharing-my-top-10-resources-use-while-preparing-aws-exams-semaan)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A curated checklist on LinkedIn highlighting ten top-tier learning resources for passing AWS certifications. Evaluates official documentation, third-party sandboxes, video bootcamps, and practice test platforms to optimize self-directed study schedules.
   - **(2022)** [portal.tutorialsdojo.com: AWS Digital Courses (free)](https://portal.tutorialsdojo.com/product-category/aws/aws-digital-courses-2)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Features free, highly rated, detailed AWS digital courses hosted on Tutorials Dojo. Renowned for realistic exam simulations, conceptual cheat sheets, and deep architecture breakdowns that help engineers pass AWS Associate and Professional certifications.
   - **(2016)** [aws.amazon.com: First AWS Certification Study Guide Now Available](https://aws.amazon.com/es/about-aws/whats-new/2016/10/first-aws-certification-study-guide-now-available)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Historical announcement of the first official AWS Certified Solutions Architect - Associate Study Guide. While highly informative on classical concepts, modern practitioners must supplement it with current AWS documentation to address the evolved features of modern cloud services.
-#### Infrastructure As Code (1)
+#### Infrastructure As Code
 
   - **(2022)** [youtube.com: AWS Cloud Complete Bootcamp Course - CloudFormation | freeCodeCamp 🌟](https://www.youtube.com/watch?v=zA8guDqfv40) 🎥 <button type='button' class='v2-inline-watch' data-yt-embed='https://www.youtube-nocookie.com/embed/zA8guDqfv40' data-yt-raw='https://www.youtube.com/watch?v=zA8guDqfv40' data-yt-short='0' data-yt-title='youtube.com: AWS Cloud Complete Bootcamp Course - CloudFormation | freeCodeCamp 🌟'>▶ Watch</button>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A comprehensive, open-access video bootcamp by freeCodeCamp focusing on AWS CloudFormation. Teaches declarative resource provisioning, nested templates, drift detection, and deployment strategies for managing large AWS architectures as code.
   - **(2021)** [New digital course and lab: AWS Cloud Development Kit (CDK) Primer](https://aws.amazon.com/about-aws/whats-new/2021/01/new-digital-course-and-lab-aws-cloud-development-kit-cdk-primer)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Introduction to the AWS Cloud Development Kit (CDK) framework. Teaches developers how to define cloud infrastructure using familiar programming languages (TypeScript, Python) rather than declarative JSON or YAML, maximizing code reusability and CI/CD integration.
@@ -666,7 +666,7 @@ spec:
   - **(2026)** [serverlessland.com](https://serverlessland.com) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — The premier AWS-managed serverless knowledge hub. It serves as an architectural repository for designing events, writing Lambda configurations, orchestrating Step Functions, and keeping abreast of serverless pattern trends globally.
   - **(2023)** [awscerts.slack.com](https://awscerts.slack.com)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A dedicated global Slack community focusing on AWS Certifications. Serves as a peer-to-peer discussion hub where developers and architects share study tips, ask technical questions, and exchange real-world infrastructure experience.
   - **(2023)** [Schedule an Exam](https://aws.amazon.com/certification/certification-prep/testing)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Official AWS portal dedicated to scheduling cloud certification exams via Pearson VUE. Provides essential administrative details, policy guidelines, accommodations request forms, and localized testing options.
-### Training (1)
+### Training
 
   - **(2023)** [acloudguru.com](https://www.pluralsight.com/cloud-guru)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A premier e-learning platform (now part of Pluralsight) specializing in cloud computing, DevOps, and container certifications (AWS, Azure, GCP, Kubernetes). Provides hands-on sandbox environments and deep technical pathways designed to train enterprise-grade engineering organizations.
   - **(2022)** [twitch.tv/acloudguruofficial](https://www.twitch.tv/acloudguruofficial)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Interactive live streaming channel by A Cloud Guru. Features technical walkthroughs, Q&A sessions, real-time live-labs, and exam prep discussions, serving as a live community resource for DevOps engineers and cloud architects.
@@ -675,10 +675,10 @@ spec:
 ### Stateful Storage
 
   - **(2026)** [**Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)**](https://openai.com/index/scaling-storage-one-billion-users-part-two) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--primary'>[CACHING]</span> <span class='md-tag v2-tag-hidden' hidden>[DATABASES]</span> <span class='md-tag v2-tag-hidden' hidden>[MULTI-TENANCY]</span> — Curator Insight: OpenAI reveals the architectural decisions behind scaling ChatGPT to over 1 billion users. Live Grounding evidence shows they achieved 12x faster read speeds by integrating a reliable multi-tenancy layer, global caching mechanisms, and Azure Cosmos DB for their Habitat platform. This serves as a definitive case study in extreme-scale stateful storage and globally distributed database management.
-### AWS Infrastructure (1)
+### AWS Infrastructure
 
   - **(2023)** [==awstip.com: Increase Security and Efficiency with a 3-Tier Cloud Architecture==](https://awstip.com/increase-security-and-efficiency-with-a-3-tier-cloud-architecture-bf5e835cd55a) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[IAC]</span> — This technical blueprint illustrates the secure implementation of a classic three-tier web application architecture inside Amazon Web Services. It segregates workloads into public presentation layers, private application tiers, and isolated database subnets protected by strict security groups and network ACLs. Production trade-offs center around operational complexity versus fine-grained security boundary enforcement. The topology natively maps to cloud-native ingress controllers and microservice deployment boundaries on managed Kubernetes (EKS).
-### AWS (2)
+### AWS
 
   - **(2026)** [**Profiling TorchNeuron (Part 1): System-level profiling on AWS Trainium.**](https://huggingface.co/blog/amazon/profiling-torchneuron-part-1) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> <span class='md-tag v2-tag-hidden' hidden>[AWS-TRAINIUM]</span> <span class='md-tag v2-tag-hidden' hidden>[OBSERVABILITY]</span> <span class='md-tag v2-tag-hidden' hidden>[PERFORMANCE-PROFILING]</span> <span class='md-tag v2-tag-hidden' hidden>[PYTORCH]</span> <span class='md-tag v2-tag-hidden' hidden>[TORCHNEURON]</span> — This architectural guide provides deep-dive system-level profiling methodologies for PyTorch workloads executing on AWS Trainium and Inferentia hardware via the TorchNeuron backend. While highly specialized to the AWS silicon ecosystem, it equips ML platform engineers with essential observability patterns using `neuron-top` and `neuron-monitor` to debug hardware utilization bottlenecks and resolve host-device execution stalls. For Kubernetes environments such as Amazon EKS, these node-level metrics directly complement the AWS Neuron Device Plugin, enabling SREs to refine Dynamic Resource Allocation (DRA) scheduling and maximize inference throughput for large-scale language models.
 ### Case Studies
@@ -686,13 +686,13 @@ spec:
   - **(2019)** [aws.amazon.com: Trainline Case Study](https://aws.amazon.com/solutions/case-studies) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> — Architectural case study mapping Trainline's migrations onto AWS using ECS containerized deployments and RDS clusters. Demonstrates successful reduction in database locking periods and outlines zero-downtime blue/green microservice delivery strategies.
 ## Cloud Providers
 
-### AWS (3)
+### AWS
 
 #### Architecture and Design
 
   - **(2026)** [**All the numbers: Amazon Prime Day 2026 powered by AWS**](https://aws.amazon.com/blogs/aws/all-the-numbers-amazon-prime-day-2026-powered-by-aws) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> <span class='md-tag md-tag--primary'>[DYNAMODB]</span> <span class='md-tag v2-tag-hidden' hidden>[HYPER-SCALE]</span> <span class='md-tag v2-tag-hidden' hidden>[PERFORMANCE]</span> <span class='md-tag v2-tag-hidden' hidden>[RESILIENCE]</span> — Live Grounding via the October 2026 AWS release reveals staggering infrastructure telemetry, including 2.3 trillion daily Lambda invocations and DynamoDB peaking at 192 million requests per second. **Curator Insight:** This operational data functions as a premier resilience case study for cloud architects, proving the extreme viability of serverless scaling at a global enterprise threshold. Although the architecture relies entirely on AWS-native primitives like ECS on Fargate and Graviton chips rather than open-source Kubernetes, the observed Day-2 hyper-scale patterns provide critical benchmarking models for distributed cloud-native SRE engineering.
   - **(2026)** [**Announcing AWS Well-Architected Agent, an AI-powered intelligence to optimize your cloud environment (preview)**](https://aws.amazon.com/blogs/aws/announcing-aws-well-architected-agent-an-ai-powered-intelligence-to-optimize-your-cloud-environment-preview) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[AI-AGENTS]</span> <span class='md-tag md-tag--primary'>[CLOUD-POSTURE]</span> <span class='md-tag v2-tag-hidden' hidden>[FINOPS]</span> <span class='md-tag v2-tag-hidden' hidden>[WELL-ARCHITECTED]</span> — Curator Insight: Automating architectural audits against best practices dramatically reduces cloud debt and security risks. Live Grounding: AWS unveils the Well-Architected Agent in preview, deploying generative AI to autonomously analyze cloud environments and provide actionable, context-aware remediation strategies. This intelligent agent bridges the gap between static framework guidelines and dynamic, automated cloud posture management.
-#### Finops (1)
+#### Finops
 
   - **(2021)** [Understanding your AWS Cost Datasets: A Cheat Sheet](https://aws.amazon.com/blogs/aws-cloud-financial-management/understanding-your-aws-cost-datasets-a-cheat-sheet) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A comprehensive analytical cheat sheet parsing AWS Cost and Usage Reports (CUR), Cost Explorer datasets, and billing systems, designed to help financial engineers evaluate raw operational metrics.
   - **(2020)** [Announcing General Availability of AWS Cost Anomaly Detection](https://aws.amazon.com/blogs/aws-cloud-financial-management/announcing-general-availability-of-aws-cost-anomaly-detection)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Introduces AWS Cost Anomaly Detection, which applies machine learning algorithms to proactively flag unexpected spending patterns, alerting teams via Slack or SNS before runaway processes drain resources.
@@ -718,7 +718,7 @@ spec:
 
   - **(2024)** [Amazon Managed Service for Grafana](https://aws.amazon.com/grafana)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Managed visualization console offering direct enterprise integrations with SSO and IAM setups. Allows telemetry aggregation from diverse cloud datasources (S3, Prometheus, CloudWatch, Opensearch) under unified dynamic views.
   - **(2021)** [infoq.com: AWS Introduces Amazon Managed Service for Grafana and Amazon Managed Service for Prometheus](https://www.infoq.com/news/2021/01/aws-grafana-prometheus)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Architectural breakdown of AWS's entry into cloud-native managed open-source telemetry tools. Reviews integration advantages, storage strategies, and price efficiencies compared to self-hosted instances on EC2.
-### Case Studies (1)
+### Case Studies
 
   - **(2021)** [How BT uses Amazon CloudWatch to monitor millions of devices](https://aws.amazon.com/blogs/mt/how-bt-uses-amazon-cloudwatch-to-monitor-millions-of-devices) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> — Deep-dives into an enterprise architecture deployed by BT utilizing Amazon CloudWatch to ingest, structure, and analyze telemetry streams originating from millions of physical client network units globally.
 ### Enterprise Observability
@@ -762,7 +762,7 @@ spec:
 
   - **(2023)** [aws.amazon.com/well-architected-tool: AWS Well-Architected Tool](https://aws.amazon.com/well-architected-tool) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Overview of AWS's native tool designed to assess cloud workloads. Integrates with the Well-Architected Framework to systematically audit infrastructure and highlight configuration risks.
   - **(2023)** [infoq.com: AWS Updates the Well-Architected Framework](https://www.infoq.com/news/2023/04/aws-well-architected-framework)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Analyzes key revisions to the AWS Well-Architected Framework. Reviews shifts in security baseline configurations, serverless deployment guidelines, and the sustainability assessment pillar.
-#### Cloud Governance (1)
+#### Cloud Governance
 
   - **(2023)** [Maintain visibility over the use of cloud architecture patterns](https://aws.amazon.com/blogs/architecture/maintain-visibility-over-the-use-of-cloud-architecture-patterns)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Outlines frameworks and tools to track, map, and enforce specific cloud architecture patterns across decentralized developer teams, helping prevent systemic configuration drift.
   - **(2023)** [Strategies for consolidating AWS environments](https://aws.amazon.com/de/blogs/mt/strategies-for-consolidating-aws-environments) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Details architectural strategies for consolidating multi-account AWS environments. Explores AWS Organizations setups, control tower governance, and billing unification across enterprise structures.
@@ -787,7 +787,7 @@ spec:
 ### Cloud Security Posture
 
   - **(2024)** [==github: ElectricEye==](https://github.com/jonrau1/ElectricEye/blob/master/README.md) <span class='md-tag md-tag--info'>⭐ 1k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-02-09'>🟢 2026-02</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — An automated cloud security assessment framework designed to continually monitor AWS environments for configuration drift, vulnerabilities, and deviations from industry standards. Outputs findings directly to AWS Security Hub.
-### Cloud Governance (2)
+### Cloud Governance
 
   - **(2022)** [How to use AWS Config and CloudTrail to find who made changes to a resource](https://aws.amazon.com/blogs/mt/how-to-use-aws-config-and-cloudtrail-to-find-who-made-changes-to-a-resource)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Demonstrates how to correlate events from AWS Config history with CloudTrail api audit logs. Provides an audit mechanism to pinpoint precise user identities, timestamps, and parameters related to unauthorized resource alterations.
 ## AWS Architecture Blog Official Blog AWS Labs AWS Quick Start
@@ -833,7 +833,7 @@ spec:
   - **(2026)** [When Missing Telemetry Is the Signal](https://opentelemetry.io/blog/2026/when-missing-telemetry-is-the-signal) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Architectural patterns for detecting silent telemetry pipeline failures versus genuine low-traffic intervals using synthetic probes and cross-stage OpenTelemetry metric reconciliation.
 ## Cloud-native Provisioning
 
-### CICD (1)
+### CICD
 
 #### AWS DevOps
 
@@ -857,7 +857,7 @@ spec:
   - **(2026)** [OpenAI and Broadcom Unveil LLM-Optimized Inference Chip](https://openai.com/index/openai-broadcom-jalapeno-inference-chip) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — OpenAI and Broadcom debut Jalapeño, a custom Intelligence Processor ASIC built specifically for LLM inference workloads.
 ## Application Development
 
-### Container Orchestration (1)
+### Container Orchestration
 
 #### App Runner
 
@@ -877,14 +877,14 @@ spec:
   - [itnext.io: AWS CDK for EKS — Handling Helm Charts](https://itnext.io/aws-cdk-for-eks-handling-helm-charts-aa002afedde4) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: AWS CDK for EKS — Handling Helm Charts covering Cloud Development Kit CDK in AWS (itnext.io).
 ## Cloud Native
 
-### AWS (4)
+### AWS
 
   - **(2025)** [**TorchNeuron: Running HF Models on AWS Trainium is Easier Than Ever**](https://huggingface.co/blog/hf-torchneuron) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[AWS-TRAINIUM]</span> <span class='md-tag v2-tag-hidden' hidden>[AWS]</span> <span class='md-tag v2-tag-hidden' hidden>[HARDWARE-ACCELERATION]</span> — This technical guide explores the integration of TorchNeuron with Hugging Face, simplifying the deployment of transformer models onto AWS Trainium accelerators. It covers the compilation pipeline, tracing mechanisms, and optimized execution strategies that maximize the utilization of NeuronCores. This architecture offers cloud architects a highly cost-effective and performant alternative to standard GPU-based inference and training clusters in AWS.
   - **(2024)** [AWS Organizations: The Key to Managing Your Cloud Infrastructure Effectively](https://awsfundamentals.com/blog/aws-organizations-the-key-to-managing-your-cloud-infrastructure-effectively)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Explores core configuration benefits of AWS Organizations for multi-account governance. Highlights service control policies (SCPs), unified billing, and secure programmatic account instantiation using IaC.
 ### Kubernetes
 
   - **(2022)** [aws-quickstart.github.io: Rancher on the AWS Cloud. Quick Start Reference Deployment](https://aws-quickstart.github.io/quickstart-eks-rancher) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Official AWS Quick Start reference guide for standing up Rancher on AWS. This architecture installs Rancher on an Amazon EKS cluster, giving enterprise operations teams a unified interface to govern multiple downstream clusters, enforce unified RBAC models, and manage complex multi-tenant environments.
-## Application Integration (1)
+## Application Integration
 
 ### Messaging Services
 
@@ -900,30 +900,30 @@ spec:
 ### Community Resources
 
   - **(2023)** [AWS Forums](https://repost.aws) 🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — A legacy discussion forum resource for AWS developers troubleshooting infrastructure configurations and billing queries. Note: The platform has largely migrated to AWS Re:Post for community support.
-## Kubernetes (1)
+## Kubernetes
 
 ### Cluster Architecture
 
   - **(2026)** [**Announcing etcd 3.7.0-beta.0 | Kubernetes**](https://kubernetes.io/blog/2026/05/20/etcd-370-beta) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Curator Insight: Synchronized with the primary project announcement, the official Kubernetes blog highlights the integration benefits of etcd v3.7.0-beta.0 for cluster orchestrators. Live Grounding validates that the RangeStream capability directly alleviates serialization bottlenecks inside the Kubernetes API server when listing large resource collections. This post serves as a crucial engineering guide for cluster administrators preparing to test and validate next-generation state storage under heavy workload scenarios.
-### Finops (2)
+### Finops
 
   - **(2022)** [thenewstack.io: 7 Tips for Cutting Down Your AWS Kubernetes Bill](https://thenewstack.io/kubernetes/7-tips-for-cutting-down-your-aws-kubernetes-bill)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Evaluates architectural techniques to trim EKS clusters expenditures, describing auto-scalers (Karpenter), spot instances usage, strict namespace limits, and FinOps practices to optimize CPU allocation.
-## Operations (1)
+## Operations
 
-### Observability (1)
+### Observability
 
   - **(2026)** [**Ontology-Driven Observability: Building an End-to-End Knowledge Graph at Netflix Scale**](https://netflixtechblog.com/ontology-driven-observability-building-an-end-to-end-knowledge-graph-at-netflix-scale-421392cf5adf) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[AI-AGENTS]</span> <span class='md-tag md-tag--primary'>[GRAPHRAG]</span> <span class='md-tag v2-tag-hidden' hidden>[KNOWLEDGE-GRAPH]</span> <span class='md-tag v2-tag-hidden' hidden>[OBSERVABILITY]</span> — The Unified Data Architecture (UDA) establishes a semantic foundation for observability at Netflix scale by translating conceptual domain models into an end-to-end Knowledge Graph. This ontology-driven approach enables specialized AI agents, such as AutoRCA, to seamlessly coordinate incident investigations across distributed systems. By providing a common semantic model, UDA transcends traditional disconnected telemetry, allowing intelligent systems to natively reason about complex operational relationships.
 ### Local Environment Setup
 
   - **(2023)** [DevOps Made Easy: Install AWS CLI, ECS CLI, Docker & Terraform Using Chocolatey](https://dev.to/aws-builders/devops-made-easy-install-aws-cli-ecs-cli-docker-terraform-using-chocolatey-2lld)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — A step-by-step local workstation bootstrapping guide using the Windows Chocolatey package manager. Instructs how to quickly establish consistent local administration tooling, installing docker-cli, terraform, aws-cli, and ecs-cli to prepare for cloud resource management.
-## Infrastructure As Code (2)
+## Infrastructure As Code
 
 ### AWS CDK
 
   - **(2026)** [CDK](https://aws.amazon.com/cdk) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Curator Insight highlights the AWS Cloud Development Kit (CDK) for defining cloud infrastructure using familiar programming languages. Live Grounding confirms AWS CDK v2 is the undisputed standard for modern AWS programmatic provisioning, drastically reducing CloudFormation boilerplate via high-level, reusable constructs.
   - **(2023)** [Announcing CDK Migrate: A single command to migrate to the AWS CDK](https://aws.amazon.com/blogs/devops/announcing-cdk-migrate-a-single-command-to-migrate-to-the-aws-cdk) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--critical'>[LEGACY]</span> — Curator Insight details the native CDK CLI capability to ingest deployed CloudFormation stacks or raw resources and output fully functional CDK code. Live Grounding demonstrates its extreme usefulness in technical debt remediation, shifting old legacy infrastructure into managed, programmatically modeled code bases.
   - **(2023)** [freecodecamp.org: AWS CDK v2 Tutorial – How to Create a Three-Tier Serverless Application](https://www.freecodecamp.org/news/aws-cdk-v2-three-tier-serverless-application)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Curator Insight is a comprehensive, hands-on tutorial for constructing API Gateway, Lambda, and DynamoDB stacks via CDK v2. Live Grounding proves this three-tier serverless pattern remains the gold standard blueprint for robust, scalable web services in AWS.
-### CICD (2)
+### CICD
 
   - **(2025)** [RunsOn: Self-hosted GitHub Actions Runners in AWS](https://runs-on.com)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An innovative open-source self-hosting solution that provisions fast, secure, on-demand EC2 single-use runners for GitHub Actions on AWS. Offers extreme cost reductions (up to 10x) utilizing EC2 spot instances with minimal boot delays.
 ### Alternative IaC
@@ -979,7 +979,7 @@ spec:
 
   - **(2026)** [Introducing enhanced custom event buses in Amazon EventBridge for enterprise-scale event-driven applications](https://aws.amazon.com/blogs/aws/introducing-enhanced-custom-event-buses-in-amazon-eventbridge-for-enterprise-scale-event-driven-applications) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — AWS launches enhanced custom event buses for Amazon EventBridge, explicitly designed for enterprise-scale event-driven architectures.
   - [faun.pub: Implementing Event Driven Architecture With AWS EventBridge — Event-Driven Messaging Pattern](https://faun.pub/implementing-event-driven-architecture-with-aws-eventbridge-event-driven-messaging-pattern-9d29262bfade) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — **(2026)** [Introducing enhanced custom event buses in Amazon EventBridge for enterprise-scale event-driven applications](https://aws.amazon.com/blogs/aws/introducing-enhanced-custom-event-buses-in-amazon-eventbridge-for-enterprise-scale-event-driven-applications) 🌟 - AWS launches enhanced custom event buses for Amazon EventBridge, explicitly designed for enterprise-scale event-driven architectures.
-## CICD (3)
+## CICD
 
 ### Cloud-native Delivery
 
@@ -992,7 +992,7 @@ spec:
   - [New usage examples have been added to the CLI for CodePipeline API Reference](https://docs.aws.amazon.com/cli/latest/reference/codepipeline) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for New usage examples have been added to the CLI for CodePipeline API Reference covering AWS CLI and AWS SDK in AWS (docs.aws.amazon.com).
 ## Networking and Security
 
-### Identity and Access (1)
+### Identity and Access
 
   - **(2022)** [dev.to: Automatic API Key rotation for Amazon Managed Grafana](https://dev.to/aws-heroes/automatic-api-key-rotation-for-amazon-managed-grafana-2h68)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — Curator Insight details the step-by-step automation of rotating Grafana API keys using AWS Lambda and Secrets Manager. Live Grounding validates this as a vital security standard, preventing persistent credential leaks and enforcing compliance policies across enterprise monitoring setups.
 ### Remote Access

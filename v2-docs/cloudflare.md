@@ -68,7 +68,7 @@ description: "Curated, AI-ranked Cloudflare resources for the 2026 Cloud Native 
 ### Kubernetes Security
 
   - **(2026)** [blog.cloudflare.com: Guest Blog: k8s tunnels with Kudelski Security](https://blog.cloudflare.com/guest-blog-zero-trust-access-kubernetes) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An exploration detailing the security mechanics of wrapping Kubernetes API infrastructure within Cloudflare Zero Trust Tunnels, establishing end-to-end encrypted private topologies without dynamic ingress exposure.
-## Networking (1)
+## Networking
 
   - **(2026)** [How we found a bug in the hyper HTTP library](https://blog.cloudflare.com/hyper-bug) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for How we found a bug in the hyper HTTP library covering Networking in Cloudflare (blog.cloudflare.com).
   - **(2026)** [How we saved 100 terabytes of memory by optimizing 1.1.1.1's DNS cache](https://blog.cloudflare.com/dns-cache-memory-optimization-1111) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for How we saved 100 terabytes of memory by optimizing 1.1.1.1's DNS cache covering Networking in Cloudflare (blog.cloudflare.com).

@@ -202,7 +202,7 @@ resource "aws_devopsagent_agent_space" "platform_prod" {
 aws sts get-caller-identity --query Account --output text
 ```
 
-### What to Notice (Safe Rollout Playbook and Operational Pitfalls) (1)
+### What to Notice (Safe Rollout Playbook and Operational Pitfalls)
 
 - **Verify `aws:ResourceTag` support on tag-based IAM policies**: Not every AWS read API supports resource tag condition keys (e.g., AWS updated its docs example on Dec 9, 2026 to actions that support `aws:ResourceTag`) — test scoped policies before production cutover.
 - **Check the FinOps Specialist KMS encryption split**: During preview (`us-east-1` only, 1:1 mapping in the same account/Region), your Agent Space **CMK** encrypts AWS Ops Agent's *activity record*, while conversations stored inside AWS Ops Agent for FinOps use a **service-managed key**.
@@ -264,7 +264,7 @@ gcloud projects add-iam-policy-binding prod-platform-example   --member="user:sr
 protoPayload.serviceName="geminicloudassist.googleapis.com"
 ```
 
-### What to Notice (Safe Rollout Playbook and Operational Pitfalls) (2)
+### What to Notice (Safe Rollout Playbook and Operational Pitfalls)
 
 - **Confirm Premium Support gating upfront**: As of **April 10, 2026**, creating, running, and editing **Investigations** — and accessing **Proactive Alert / Cost Optimization Agents** (Private Preview) — requires a **Google Cloud Premium Support** contract or account-team preview access.
 - **Separate End-User IAM from Agent Identity service accounts**: Never over-privilege the dedicated autonomous service account used by **[Proactive Mode](https://docs.cloud.google.com/cloud-assist/proactive-agents-setup)**; audit both `geminicloudassist.googleapis.com` and `cloudaicompanion` API entries in Logs Explorer.
@@ -428,7 +428,7 @@ union requests, dependencies, exceptions
 4. **Zero-PII Telemetry Hygiene**: Restrict `customDimensions` and W3C `baggage` to allow-listed synthetic IDs (`order.id`, `correlation.id`, `tenant.id`). Never propagate emails, IBANs, national IDs, or bearer tokens inside tracing headers or span attributes.
 5. **Service Bus Batching and Dead-Letter Queue (DLQ) Blind Spots**: Monitor `DeadLetterReason` and delivery-count retry spikes alongside Application Map error edges; for batch consumers, use **OpenTelemetry Span Links** so poison messages remain individually traceable back to the originating HTTP request.
 
-### Official Documentation and References (1)
+### Official Documentation and References
 
 - **[W3C Trace Context Specification](https://www.w3.org/TR/trace-context/)** &amp; **[W3C Baggage Specification](https://www.w3.org/TR/baggage/)** — Canonical wire formats for `traceparent`, `tracestate`, and cross-service context propagation.
 - **[OpenTelemetry Context Propagation](https://opentelemetry.io/docs/concepts/context-propagation/)** &amp; **[Messaging Spans Semantic Conventions](https://opentelemetry.io/docs/specs/semconv/messaging/messaging-spans/)** — Vendor-neutral propagation APIs and asynchronous producer/consumer Span Link rules.
@@ -613,13 +613,13 @@ union requests, dependencies, exceptions
   - **(2026)** [cloudforecast.io: cAdvisor and Kubernetes Monitoring Guide 🌟](https://www.cloudforecast.io/blog/cadvisor-and-kubernetes-monitoring-guide) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — cloudforecast.io: cAdvisor and Kubernetes Monitoring Guide 🌟: Curated technical resource in Monitoring.
 ## Cloud Native
 
-### Observability (1)
+### Observability
 
-#### Infrastructure Monitoring (1)
+#### Infrastructure Monitoring
 
   - **(2026)** [==Glances==](https://github.com/nicolargo/glances) <span class='md-tag md-tag--info'>⭐ 33k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-06-13'>🟢 2026-06</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A Python-based CLI and web tool providing real-time system resource visualization. Glances remains a beloved utility for terminal-driven infrastructure debugging and fast diagnostics on container platforms in 2026, without needing heavy visualization suites.
   - **(2026)** [==Netdata==](https://github.com/netdata/netdata) <span class='md-tag md-tag--info'>⭐ 79k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-06-14'>🟢 2026-06</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ GPL-3.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — An ultra-high-performance, zero-configuration system monitoring agent boasting over 79k stars on GitHub. Netdata provides real-time, per-second metrics directly from physical hosts, virtual machines, and container endpoints, making it a stellar edge diagnostics tool in 2026.
-#### Distributed Tracing (1)
+#### Distributed Tracing
 
   - **(2026)** [==Grafana Tempo==](https://github.com/grafana/tempo) <span class='md-tag md-tag--info'>⭐ 5.6k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-11-01'>🟢 2026-11</span> <span class='md-tag md-tag--critical' title='Restrictive or strong-copyleft license'>⚖️ AGPL-3.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A high-scale, cost-effective distributed tracing backend designed to work exclusively with object storage like S3 or GCS. In 2026, Tempo has consolidated its position as the premier choice for large-scale enterprise tracing, deeply integrated with Grafana Loki and Mimir to correlate logs, metrics, and traces.
   - **(2021)** [opensource.com: Get started with distributed tracing using Grafana Tempo](https://opensource.com/article/21/2/tempo-distributed-tracing)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — A practical hands-on guide for bootstrapping distributed tracing with Grafana Tempo. It highlights how eliminating complex storage backends like Cassandra or Elasticsearch reduces infrastructure operational costs. 2026 best practices emphasize using Tempo alongside standard OpenTelemetry collectors.
@@ -632,7 +632,7 @@ union requests, dependencies, exceptions
 
   - **(2021)** [Elastic APM Server Docker image](https://github.com/sls-dev1/openshift-elastic-apm-server)  <span class='md-tag md-tag--critical'>[LEGACY]</span> — A Dockerized configuration tailored to deploy Elastic APM Server on Red Hat OpenShift. While still relevant for highly restricted, air-gapped legacy OpenShift setups, modern 2026 deployments prefer using the official Elastic Cloud on Kubernetes (ECK) operator for automated scaling and lifecycle management.
   - **(2021)** [Mininimum elasticsearch requirement is 6.2.x or higher](https://www.elastic.co/support/matrix) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--critical'>[LEGACY]</span> — A technical specification denoting the minimum Elasticsearch requirement (6.2.x) for early Elastic APM deployments. From a 2026 engineering perspective, this represents a legacy baseline; contemporary systems rely heavily on Elasticsearch 8.x+ or OpenSearch to leverage advanced vector-search and schema-on-read capabilities.
-#### Opentelemetry (1)
+#### Opentelemetry
 
   - **(2021)** [thenewstack.io: How OpenTelemetry Works with Kubernetes](https://thenewstack.io/how-opentelemetry-works-with-kubernetes) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical deep-dive explaining OpenTelemetry deployment inside Kubernetes environments using collector agents. In 2026, the architectural standard utilizes the OpenTelemetry Operator to automatically inject instrumentation sidecars or daemons, simplifying distributed telemetry pipelines across microservices.
   - **(2021)** [thenewstack.io: OpenTelemetry Gaining Traction from Companies and Vendors](https://thenewstack.io/opentelemetry-gaining-traction-from-companies-and-vendors)  <span class='md-tag md-tag--critical'>[LEGACY]</span> — Traces the massive industry shift and vendor adoption toward OpenTelemetry (OTel). While early articles focused on initial vendor buy-in, 2026 live grounding confirms OpenTelemetry as the absolute de facto standard for multi-language instrumentation, rendering older proprietary tracing agents largely legacy.
@@ -669,7 +669,7 @@ union requests, dependencies, exceptions
 
 ### Kubernetes
 
-#### Observability (2)
+#### Observability
 
   - **(2024)** [==github.com/prometheus-operator==](https://github.com/prometheus-operator) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — The foundational open-source Prometheus Operator repository, automating the deployment, scaling, configuration, and maintenance of Prometheus instances inside Kubernetes clusters. Curator Insight: Kubernetes-native operator configurations. Live Grounding: The industry standard framework for implementing declarative, declarative-driven metrics infrastructure on Kubernetes.
   - **(2023)** [sysdig.com: Kubernetes Monitoring with Prometheus, the ultimate guide 🌟](https://www.sysdig.com/blog/kubernetes-monitoring-prometheus) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — The ultimate operational reference guide for configuring Prometheus to pull performance metrics from Kubernetes clusters. Covers kube-state-metrics, cAdvisor, node-exporter, and Alertmanager routing. Curator Insight: Masterguide for Prometheus in Kubernetes. Live Grounding: The industry standard framework for implementing native CNCF observability stacks.
@@ -692,7 +692,7 @@ union requests, dependencies, exceptions
 ### CICD
 
   - **(2021)** [==Jenkins pipeline shared library for the project Elastic APM 🌟==](https://github.com/elastic/apm-pipeline-library) <span class='md-tag md-tag--info'>⭐ 10</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2024-10-16'>🕒 2024</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — A Jenkins Pipeline Shared Library designed to standardize Elastic APM component deployments. While modern GitOps (e.g., ArgoCD) has largely replaced Jenkins for cloud-native delivery, this Groovy library remains highly valuable for organizations maintaining complex, legacy Jenkins-centric pipelines.
-### Observability (3)
+### Observability
 
   - **(2023)** [intellipaat.com: Top 10 DevOps Monitoring Tools](https://intellipaat.com/blog/devops-monitoring-tools)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A comparison review of the top 10 DevOps monitoring systems, including Prometheus, Nagios, Grafana, Datadog, and ELK Stack. Curator Insight: Broad overview of tool options. Live Grounding: Good entry-level comparison matrix for engineering managers planning initial tool stacks.
   - **(2023)** [thenewstack.io: CI Observability for Effective Change Management 🌟](https://thenewstack.io/ci-observability-for-effective-change-management)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Looks closely at the growing sub-discipline of CI Observability, tracing execution states and bottleneck points in dynamic builds, test suites, and multi-stage pipelines. Curator Insight: Innovative expansion of observability into pipelines. Live Grounding: Key reference for reducing flaky tests and ensuring stable integration gates.
@@ -726,9 +726,9 @@ union requests, dependencies, exceptions
 ### Compute
 
   - **(2023)** [The Hidden CPU Throttling Crisis in Kubernetes Clusters](https://www.kubenatives.com/p/the-hidden-cpu-throttling-crisis) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Investigates latency spikes caused by the Linux CFS (Completely Fair Scheduler) quota enforcement mechanism in Kubernetes. Highlights how kernel bugs throttle containerized workloads even when usage is far below limits, providing remediation strategies such as adjusting quotas or using CPU pins.
-## Site Reliability Engineering (1)
+## Site Reliability Engineering
 
-### Observability (4)
+### Observability
 
 #### Terminology
 
@@ -757,7 +757,7 @@ union requests, dependencies, exceptions
   - **(2021)** [github.com/antonarhipov/awesome-apm: Awesome APM](https://github.com/antonarhipov/awesome-apm)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A curated catalog of application performance monitoring (APM) tools, open-source agents, telemetry protocols, and platform engines. It indexes distributed tracing setups, heap profiling engines, and instrumentation libraries across mainstream programming frameworks.
 ## Architectural Foundations
 
-### Monitoring (1)
+### Monitoring
 
 #### Monitoring And Observability
 
@@ -779,7 +779,7 @@ union requests, dependencies, exceptions
   - [dzone.com: APM Tools Comparison](https://dzone.com/articles/apm-tools-comparison-which-one-should-you-choose)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone.com: APM Tools Comparison covering Application Performance Management APM in Monitoring (dzone.com).
   - [dzone.com: Java Performance Monitoring: 5 Open Source Tools You Should Know](https://dzone.com/articles/java-performance-monitoring-5-open-source-tools-you-should-know)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone.com: Java Performance Monitoring: 5 Open Source Tools You Should Know covering Application Performance Management APM in Monitoring (dzone.com).
   - [Dzone: 14 Best Performance Testing Tools and APM Solutions](https://dzone.com/articles/14-best-performance-testing-tools-and-apm-solution)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Dzone: 14 Best Performance Testing Tools and APM Solutions covering Application Performance Management APM in Monitoring (dzone.com).
-#### Opensearch (1)
+#### Opensearch
 
   - [logz.io: Logz.io Announces Support for OpenSearch; A Community-driven Open' Source Fork of Elasticsearch and Kibana](https://logz.io/news-posts/logz-io-announces-support-for-opensearch-a-community-driven-open-source-fork-of-elasticsearch-and-kibana)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for logz.io: Logz.io Announces Support for OpenSearch; A Community-driven Open' Source Fork of Elasticsearch and Kibana covering OpenSearch in Monitoring (logz.io).
   - [logz.io: OpenSearch Is Now Generally Available!](https://logz.io/blog/opensearch-1-0-ga-generally-available-elasticsearch-kibana-fork)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for logz.io: OpenSearch Is Now Generally Available! covering OpenSearch in Monitoring (logz.io).
@@ -808,10 +808,10 @@ union requests, dependencies, exceptions
   - [cncf.io: Monitoring micro-front ends on Kubernetes with NGINX 🌟](https://www.cncf.io/blog/2023/02/01/monitoring-micro-front-ends-on-kubernetes-with-nginx)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for cncf.io: Monitoring micro-front ends on Kubernetes with NGINX 🌟 covering Monitoring micro-front ends on kubernetes with NGINX in Monitoring (cncf.io).
   - [dzone.com: The Keys to Performance Tuning and Testing](https://dzone.com/articles/the-keys-to-performance-tuning-and-testing)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone.com: The Keys to Performance Tuning and Testing covering Performance in Monitoring (dzone.com).
   - [Dzone: Zipkin vs. Jaeger: Getting Started With Tracing](https://dzone.com/articles/zipkin-vs-jaeger-getting-started-with-tracing)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Dzone: Zipkin vs. Jaeger: Getting Started With Tracing covering Microservice Observability with Distributed Tracing. OpenTelemetry.io in Monitoring (dzone.com).
-### Kubernetes (1)
+### Kubernetes
 
   - [dzone.com: Performance Patterns in Microservices-Based Integrations](https://dzone.com/articles/performance-patterns-in-microservices-based-integr-1)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone.com: Performance Patterns in Microservices-Based Integrations covering Kubernetes Patterns and Antipatterns. Service Discovery in Kubernetes (dzone.com).
-## Application Performance Management APM (1)
+## Application Performance Management APM
 
   - **(2025)** [**Azure App Service Auto-Heal: Capturing Relevant Data During Performance Issues**](https://techcommunity.microsoft.com/blog/appsonazureblog/azure-app-service-auto-heal-capturing-relevant-data-during-performance-issues/4390351) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — A technical breakdown of the Azure App Service Auto-Heal capability, showing how to trigger automated mitigation actions during performance regressions. It explains how to collect diagnostic artifacts, such as thread dumps, memory dumps, and profiler traces, right before an instance restarts. This proactive debugging practice prevents transient microservice failures from escalating into major outages.
   - **(2026)** [LogBrew](https://logbrew.co/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — Hosted observability tool for error tracking, logs, metrics, and distributed tracing. Errors are grouped into issues, and each issue links to its stack trace, logs, trace, release, and affected users. It ingests OTLP logs, traces, and metrics from any OpenTelemetry SDK or Collector, so a cluster that already runs the Collector can export to it without a new agent. A hosted MCP server and CLI let AI coding agents read the same issues and logs.
@@ -823,7 +823,7 @@ union requests, dependencies, exceptions
   - **(2026)** [dynatrace.com: Deploy OneAgent on OpenShift Container Platform](https://docs.dynatrace.com/latest/ingest/setup-on-container-platforms/kubernetes/deploy-oneagent-operator-openshift-legacy) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — dynatrace.com: Deploy OneAgent on OpenShift Container Platform: Curated technical resource in Monitoring.
 ## Systems Design
 
-### Observability (5)
+### Observability
 
   - **(2022)** [learnsteps.com: Logging Infrastructure System Design](https://www.learnsteps.com/logging-infrastructure-system-design) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Structural system architecture deep-dive covering high-volume log collection, queuing, indexing, and durable storage tiers (such as ELK, Grafana Loki, or OpenSearch). Curator Insight: Deep blueprint on logging pipeline design. Live Grounding: Essential reading for scaling logging clusters without sacrificing lookup speeds or bloating cloud storage costs.
   - **(2022)** [learnsteps.com: Monitoring Infrastructure System Design](https://www.learnsteps.com/monitoring-infrastructure-system-design) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Architectural breakdown of designing an end-to-end monitoring infrastructure from scratch. Examines the selection of pull vs. push telemetry models, buffer queues (like Kafka), and time-series databases (TSDBs). Curator Insight: High-level overview of system design for monitoring platforms. Live Grounding: Serves as a great architectural primer for platform engineering teams building internal metrics systems.

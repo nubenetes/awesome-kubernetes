@@ -128,7 +128,7 @@ description: "Top YAML resources for 2026, AI-ranked: Polaris, KubeLinter and mo
   - **(2026)** [**How to Pretty-Print Your Kubernetes YAML as KYAML and Why You'd Want To**](https://kubernetes.io/blog/2026/08/11/how-to-pretty-print-kubernetes-yaml-as-kyaml) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[KUSTOMIZE]</span> <span class='md-tag v2-tag-hidden' hidden>[TOOLING]</span> <span class='md-tag v2-tag-hidden' hidden>[YAML]</span> — The Kubernetes CLI SIG introduces KYAML, a strict, deterministic dialect of YAML designed to eliminate pervasive indentation and type-coercion footguns without abandoning the existing parser ecosystem. Grounded in KEP 5295 (Stable in Kubernetes v1.37), this standard enforces explicit quoting and bracketed structures, rendering manifests syntactically closer to JSON while natively retaining comments. For 2026 Cloud Architects and AI-driven GitOps workflows, adopting `kubectl get -o kyaml` drastically reduces silent templating failures across Helm and ensures maximum predictability when provisioning declarative infrastructure.
 ### IDE Integration
 
-#### Validation (1)
+#### Validation
 
   - **(2020)** [**developers.redhat.com: How to configure YAML schema to make editing files easier**](https://developers.redhat.com/blog/2020/11/25/how-to-configure-yaml-schema-to-make-editing-files-easier) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — A Red Hat developer tutorial detailing how to configure local JSON/YAML schemas inside IDEs like VS Code and IntelliJ. It shows how pointing schemas to cloud sources enables real-time syntax checking and autocomplete. This is a highly practical way to speed up Kubernetes engineering tasks.
 ### Python Integration
@@ -156,7 +156,7 @@ description: "Top YAML resources for 2026, AI-ranked: Polaris, KubeLinter and mo
 #### CLI Operations
 
   - **(2021)** [==Kubectl output options 🌟==](https://gist.github.com/so0k/42313dbb3b547a0f51a547bb968696ba) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — A curated technical guide detailing advanced kubectl formatting options. It covers jsonpath extractions, custom columns, and Go templating recipes. This cheat sheet is incredibly valuable for platform engineers querying complex cluster statuses directly from the command line.
-#### Configuration Management (1)
+#### Configuration Management
 
   - **(2021)** [**k8syaml.com 🌟**](https://k8syaml.com) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — An interactive web environment designed to generate clean, standard Kubernetes manifests based on best-practice configurations. It enables operators to construct and validate resources without writing boilerplate templates from scratch.
   - **(2020)** [**boxunix.com: A Better Way of Organizing Your Kubernetes Manifest Files 🌟**](https://boxunix.com/2020/05/15/a-better-way-of-organizing-your-kubernetes-manifest-files) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — A tactical blog post detailing file hierarchy designs for managing Kubernetes manifests. It compares simple raw file naming to directory segmentation, Kustomize overrides, and Helm charts. This serves as a helpful guide for platform engineers standardizing GitOps setups.
@@ -165,7 +165,7 @@ description: "Top YAML resources for 2026, AI-ranked: Polaris, KubeLinter and mo
 
   - **(2022)** [**Kapitan**](https://kapitan.dev) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — An open-source configuration management engine built to generate clean declarative configurations (Kubernetes manifests, Terraform, Ansible) using Python and Jsonnet. Kapitan simplifies managing configurations for multiple environments by using a single source of truth.
   - **(2022)** [**ytt**](https://get-ytt.io) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — A structured, command-line template engine designed to process YAML files as semantic AST objects rather than raw strings. Developed by VMware Carvel, ytt uses Python-like Starlark code to safely patch, template, and validate complex cloud-native resource manifests.
-#### Validation (2)
+#### Validation
 
   - **(2021)** [**instrumenta/kubeval**](https://github.com/instrumenta/kubeval) <span class='md-tag md-tag--info'>⭐ 3.2k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-01-29'>🟢 2026-01</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — A historic CLI tool used to validate Kubernetes configuration manifests against JSON schemas. Although it is archived and has been largely replaced by Kubeconform, Kubeval remains an important reference point in the evolution of Kubernetes configuration testing.
 #### Policy Enforcement
@@ -216,7 +216,7 @@ description: "Top YAML resources for 2026, AI-ranked: Polaris, KubeLinter and mo
 
 ### Ansible
 
-#### YAML Syntax (1)
+#### YAML Syntax
 
   - **(2022)** [**docs.ansible.com: YAML anchors and aliases: sharing variable values**](https://docs.ansible.com/projects/ansible/latest/user_guide/playbooks_advanced_syntax.html) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Official Ansible documentation showing how playbooks use YAML anchors and aliases. It demonstrates how to share variable lists, task setups, and connection settings across playbooks. This is a core best practice for maintaining massive infrastructure inventories.
 ## Introduction. Templating YAML Files

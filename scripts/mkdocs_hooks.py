@@ -103,3 +103,70 @@ def on_env(env, *, config, files, **kwargs):
         )
         files.remove(f)
     return env
+
+
+def on_post_build(config, **kwargs):
+    """Minify versioned CSS/JS assets in-place after build without renaming.
+
+    ``mkdocs-minify-plugin`` renames outputs to ``.min.css`` / ``.min.js`` and
+    fails to match our ``?v=<version>-<sha256[:8]>`` URLs emitted by
+    ``on_config``. Minifying directly inside ``site_dir`` keeps exact filenames
+    and cache-busting hashes intact.
+    """
+    site_dir = config.get("site_dir") if config else None
+    if not site_dir or not os.path.isdir(site_dir):
+        return
+
+    css_targets = ("static/extra.css", "static/v2_elite.css")
+    js_targets = ("static/v2_filter.js", "static/ai_atlas.js")
+
+    try:
+        import csscompressor
+    except Exception as exc:
+        log.warning("csscompressor unavailable; skipping CSS minification: %s", exc)
+        csscompressor = None
+
+    try:
+        import jsmin as _jsmin
+    except Exception as exc:
+        log.warning("jsmin unavailable; skipping JS minification: %s", exc)
+        _jsmin = None
+
+    if csscompressor is not None:
+        for rel in css_targets:
+            full = os.path.join(site_dir, rel)
+            if not os.path.isfile(full):
+                continue
+            try:
+                with open(full, "r", encoding="utf-8") as fh:
+                    src = fh.read()
+                minified = csscompressor.compress(src)
+                if minified and len(minified) < len(src):
+                    with open(full, "w", encoding="utf-8") as fh:
+                        fh.write(minified)
+                    log.info(
+                        "Minified CSS %s: %d -> %d bytes (saved %d bytes)",
+                        rel, len(src), len(minified), len(src) - len(minified),
+                    )
+            except Exception as exc:
+                log.warning("Failed to minify CSS %s: %s", rel, exc)
+
+    if _jsmin is not None:
+        for rel in js_targets:
+            full = os.path.join(site_dir, rel)
+            if not os.path.isfile(full):
+                continue
+            try:
+                with open(full, "r", encoding="utf-8") as fh:
+                    src = fh.read()
+                # Preserve ES6 template literals enclosed in backticks.
+                minified = _jsmin.jsmin(src, quote_chars="'\"`")
+                if minified and len(minified) < len(src):
+                    with open(full, "w", encoding="utf-8") as fh:
+                        fh.write(minified)
+                    log.info(
+                        "Minified JS %s: %d -> %d bytes (saved %d bytes)",
+                        rel, len(src), len(minified), len(src) - len(minified),
+                    )
+            except Exception as exc:
+                log.warning("Failed to minify JS %s: %s", rel, exc)

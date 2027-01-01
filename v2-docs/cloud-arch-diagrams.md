@@ -155,7 +155,7 @@ description: "Top Cloud Architecture Diagrams resources for 2026, AI-ranked: Pla
 ## AI Diagramming Tools
 
   - **(2026)** [drawio-skill: AI Agent Skill for Editable and CI-Tested Architecture Diagrams](https://github.com/Agents365-ai/drawio-skill) <span class='md-tag md-tag--info'>⭐ 11k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-12-13'>🟢 2026-12</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — MIT-licensed Agent Skill and optional MCP server that transforms natural language, source code, Terraform, Kubernetes, SQL, OpenAPI, and GraphQL into layout-preserving, CI-tested draw.io diagrams.
-## AWS (1)
+## AWS
 
   - **(2026)** [diagrams.net: Use Cloudcraft to export your AWS architecture to a .drawio diagram](https://www.drawio.com/docs/integrations/drawio-aws-cloudcraft) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — diagrams.net: Use Cloudcraft to export your AWS architecture to a .drawio diagram: Curated technical resource in Cloud Architecture Diagrams.
 ## Container Orchestration
