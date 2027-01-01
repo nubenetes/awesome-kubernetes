@@ -7500,3 +7500,76 @@ a.nb-cyber-pill__cap:focus-visible,
     border: 1px solid CanvasText;
   }
 }
+
+/* ============================================================================
+   Wave 5 — True Twin Left Sidebar (#nb-pri-toc.nb-bp-toc) &
+   Contextual Active State on Top Quick-Nav
+   ============================================================================ */
+
+@media screen and (min-width: 76.25em) {
+  .md-sidebar--primary.nb-pri-sidebar-active {
+    width: 15.2rem;
+  }
+
+  .md-sidebar--primary.nb-pri-sidebar-active .md-sidebar__scrollwrap {
+    overscroll-behavior: contain;
+  }
+
+  .md-sidebar--primary.nb-pri-sidebar-active .md-nav--primary > .md-nav__title,
+  .md-sidebar--primary.nb-pri-sidebar-active .md-nav--primary > .md-nav__source,
+  .md-sidebar--primary.nb-pri-sidebar-active .md-nav--primary > .md-nav__list {
+    display: none !important;
+  }
+}
+
+@media screen and (max-width: 76.1875em) {
+  #nb-pri-toc {
+    display: none !important;
+  }
+}
+
+.nb-pri-toc__group-btn {
+  width: 100%;
+  border-top: 0;
+  border-right: 0;
+  border-bottom: 0;
+  background: transparent;
+  font-family: inherit;
+  font-size: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.nb-pri-toc .nb-bp-toc__cat-link .nb-pri-nav-count {
+  margin-inline-start: 0;
+  padding: 0 5px;
+  font-size: 0.6rem;
+  font-weight: 700;
+  background: rgba(148, 163, 184, 0.16);
+}
+
+.nb-pri-toc .nb-bp-toc__cat-link.is-active .nb-pri-nav-count {
+  background: rgba(14, 165, 233, 0.24);
+  color: var(--md-typeset-a-color);
+}
+
+.nb-pri-toc .nb-bp-toc__track-link.is-current .nb-bp-toc__count {
+  background: rgba(14, 165, 233, 0.24);
+  color: var(--md-typeset-a-color);
+}
+
+.nb-quicknav__btn.is-active {
+  border-color: rgba(14, 165, 233, 0.62);
+  background: color-mix(in srgb, var(--md-accent-fg-color) 22%, transparent);
+  color: var(--md-typeset-a-color) !important;
+  font-weight: 700;
+  box-shadow: inset 0 -2px 0 var(--md-accent-fg-color);
+}
+
+.nb-quicknav__subtrigger.is-active,
+.nb-quicknav__menu a.is-active {
+  background: rgba(14, 165, 233, 0.16);
+  border-inline-start: 2px solid var(--md-accent-fg-color);
+  color: var(--md-typeset-a-color) !important;
+  font-weight: 700;
+}

@@ -558,6 +558,119 @@
     }
 
     const NB_CAT_COUNTS_STORAGE_KEY = "nb_v2_cat_counts_v1";
+    const NB_PRI_OPEN_STORAGE_KEY = "nb_v2_pri_open_groups_v1";
+
+    function loadPriOpenGroupsMap() {
+        if (window.__nbPriOpenGroups && typeof window.__nbPriOpenGroups === "object") {
+            return window.__nbPriOpenGroups;
+        }
+        try {
+            if (typeof sessionStorage !== "undefined" && sessionStorage && typeof sessionStorage.getItem === "function") {
+                const raw = sessionStorage.getItem(NB_PRI_OPEN_STORAGE_KEY);
+                if (raw) {
+                    const parsed = JSON.parse(raw);
+                    if (parsed && typeof parsed === "object") {
+                        window.__nbPriOpenGroups = parsed;
+                        return parsed;
+                    }
+                }
+            }
+        } catch (_) {}
+        window.__nbPriOpenGroups = {};
+        return window.__nbPriOpenGroups;
+    }
+
+    function savePriOpenGroupsMap(map) {
+        window.__nbPriOpenGroups = map;
+        try {
+            if (typeof sessionStorage !== "undefined" && sessionStorage && typeof sessionStorage.setItem === "function") {
+                sessionStorage.setItem(NB_PRI_OPEN_STORAGE_KEY, JSON.stringify(map));
+            }
+        } catch (_) {}
+    }
+
+    function normalizePathname(hrefOrPath) {
+        if (!hrefOrPath) return "";
+        const raw = String(hrefOrPath).trim();
+        if (!raw || raw.startsWith("#") || /^mailto:/i.test(raw) || /^javascript:/i.test(raw)) return "";
+        try {
+            const origin = (window.location && window.location.origin) ? window.location.origin : "https://nubenetes.com";
+            const basePath = (window.location && window.location.pathname) ? window.location.pathname : "/";
+            const parsed = new URL(raw, origin + basePath);
+            if (parsed.origin !== origin) return "";
+            const trimmed = parsed.pathname.replace(/^\/+|\/+$/g, "");
+            return trimmed ? `/${trimmed}/` : "/";
+        } catch (_) {
+            return "";
+        }
+    }
+
+    function syncQuickNavActiveState() {
+        const quickNav = document.querySelector(".nb-quicknav");
+        if (!quickNav) return;
+
+        quickNav.querySelectorAll(".nb-quicknav__btn").forEach(btn => btn.classList.remove("is-active"));
+        quickNav.querySelectorAll(".nb-quicknav__subtrigger").forEach(btn => btn.classList.remove("is-active"));
+        quickNav.querySelectorAll("a").forEach(a => {
+            a.classList.remove("is-active");
+            a.removeAttribute("aria-current");
+        });
+
+        const currPath = normalizePathname(window.location ? window.location.pathname : "");
+        if (!currPath || currPath === "/") return;
+
+        const DOMAIN_MENUS = new Set([
+            "nb-pop-blueprints", "nb-pop-digest", "nb-pop-videos", "nb-pop-k8s",
+            "nb-pop-delivery", "nb-pop-iac", "nb-pop-cloud", "nb-pop-net",
+            "nb-pop-sec", "nb-pop-obs", "nb-pop-aidata", "nb-pop-dev"
+        ]);
+
+        let bestBtn = null;
+        let bestScore = 0;
+
+        quickNav.querySelectorAll(".nb-quicknav__group").forEach(grp => {
+            const topBtn = grp.querySelector(".nb-quicknav__btn");
+            const popTarget = topBtn ? (topBtn.getAttribute("popovertarget") || "") : "";
+            let groupScore = 0;
+
+            grp.querySelectorAll("a[href]").forEach(a => {
+                if (a.classList.contains("nb-quicknav__menu-muted")) return;
+                const rawHref = a.getAttribute("href") || "";
+                if (rawHref.includes("#")) return;
+                if (normalizePathname(rawHref) !== currPath) return;
+
+                a.classList.add("is-active");
+                a.setAttribute("aria-current", "page");
+
+                let subWrap = null;
+                let cur = a.parentElement;
+                while (cur && cur !== grp) {
+                    if (cur.classList && cur.classList.contains("nb-quicknav__subwrap")) {
+                        subWrap = cur;
+                        break;
+                    }
+                    cur = cur.parentElement;
+                }
+                if (subWrap) {
+                    const subTrig = Array.from(subWrap.children).find(c => c.classList && c.classList.contains("nb-quicknav__subtrigger"));
+                    if (subTrig) subTrig.classList.add("is-active");
+                }
+
+                let score = 1;
+                if (currPath === "/blueprints/" && popTarget === "nb-pop-blueprints") score = 4;
+                else if (subWrap) score = 3;
+                else if (DOMAIN_MENUS.has(popTarget)) score = 2;
+                if (score > groupScore) groupScore = score;
+            });
+
+            if (topBtn && groupScore > bestScore) {
+                bestScore = groupScore;
+                bestBtn = topBtn;
+            }
+        });
+
+        if (bestBtn) bestBtn.classList.add("is-active");
+    }
 
     function loadCategoryCountsMap() {
         if (window.__nbCatCountsMap && typeof window.__nbCatCountsMap === "object") {
@@ -647,8 +760,9 @@
         if (!priSidebar) return;
         const priNav = priSidebar.querySelector("nav.md-nav--primary") || priSidebar.querySelector(".md-nav--primary");
         if (!priNav) return;
-        if (priNav.querySelector("#nb-pri-nav-tools")) {
-            scrollActivePrimaryNavIntoView(priNav);
+        if (priNav.querySelector("#nb-pri-toc")) {
+            if (typeof priNav.__nbRefreshActiveState === "function") priNav.__nbRefreshActiveState();
+            else scrollActivePrimaryNavIntoView(priNav);
             return;
         }
 
@@ -657,8 +771,14 @@
         const topItems = Array.from(rootList.children).filter(c => c.tagName === "LI");
         if (topItems.length < 3) return;
 
+        const currPath = normalizePathname(window.location ? window.location.pathname : "");
+        const savedOpenMap = loadPriOpenGroupsMap();
+        const META_GROUPS = new Set(["Portal Guide", "Agentic Video Hub", "Intelligence Digest"]);
+
         const groups = [];
         const entries = [];
+        let totalLeafCount = 0;
+
         topItems.forEach(li => {
             const isNested = li.classList.contains("md-nav__item--nested");
             const toggle = isNested
@@ -667,9 +787,27 @@
             const childNav = isNested
                 ? Array.from(li.children).find(c => c.tagName === "NAV" && !c.classList.contains("md-nav--secondary")) || null
                 : null;
-            const labelEl = Array.from(li.children).find(c => c.tagName === "LABEL" || c.tagName === "A") || null;
-            const labelText = labelEl ? (labelEl.textContent || "").trim() : "";
-            const labelHref = (labelEl && labelEl.tagName === "A") ? (labelEl.getAttribute("href") || "") : "";
+
+            let labelEl = Array.from(li.children).find(c => c.tagName === "LABEL" || c.tagName === "A") || null;
+            let groupIndexLink = null;
+            if (isNested) {
+                const containerDiv = Array.from(li.children).find(c => c.tagName === "DIV" && c.classList.contains("md-nav__container"));
+                if (containerDiv) {
+                    groupIndexLink = Array.from(containerDiv.children).find(c => c.tagName === "A") || null;
+                    if (!labelEl && groupIndexLink) labelEl = groupIndexLink;
+                }
+            }
+
+            const labelText = (groupIndexLink ? (groupIndexLink.textContent || "") : (labelEl ? (labelEl.textContent || "") : "")).trim();
+            const labelHref = groupIndexLink
+                ? (groupIndexLink.getAttribute("href") || "")
+                : ((!isNested && labelEl && labelEl.tagName === "A") ? (labelEl.getAttribute("href") || "") : "");
+            const normHref = normalizePathname(labelHref);
+            const isV1Switch = Boolean(
+                (!isNested && labelEl && labelEl.tagName === "A")
+                && (labelEl.getAttribute("data-nb-v1-switch") === "1" || labelHref === "https://nubenetes.com/v1/" || labelHref === "/v1/")
+            );
+
             const childrenMeta = [];
             if (childNav) {
                 const subUl = Array.from(childNav.children).find(c => c.tagName === "UL");
@@ -680,40 +818,98 @@
                         const txt = subA ? (subA.textContent || "").trim() : (subLi.textContent || "").trim();
                         const href = subA ? (subA.getAttribute("href") || "") : "";
                         const slug = resolveNavCategorySlug(href);
+                        const chNorm = normalizePathname(href);
                         childrenMeta.push({
                             li: subLi,
                             link: subA || null,
-                            text: `${txt} ${slug.replace(/-/g, " ")}`.toLowerCase()
+                            title: txt,
+                            href,
+                            slug,
+                            normHref: chNorm,
+                            text: `${txt} ${slug.replace(/-/g, " ")}`.toLowerCase(),
+                            twinLi: null,
+                            twinLink: null
                         });
                     });
                 }
             }
+            if (isNested) totalLeafCount += childrenMeta.length;
+            else totalLeafCount += 1;
+
+            const isQuickAccess = !isNested || META_GROUPS.has(labelText);
             const entry = {
                 li,
                 isNested,
+                isQuickAccess,
+                groupKey: labelText,
                 toggle,
                 childNav,
                 link: (!isNested && labelEl && labelEl.tagName === "A") ? labelEl : null,
+                groupIndexHref: groupIndexLink ? (groupIndexLink.getAttribute("href") || "") : "",
+                labelText,
+                labelHref,
+                normHref,
+                isV1Switch,
                 text: `${labelText} ${resolveNavCategorySlug(labelHref).replace(/-/g, " ")}`.toLowerCase(),
-                children: childrenMeta
+                children: childrenMeta,
+                grpDiv: null,
+                toggleBtn: null,
+                headerLinkOrBtn: null,
+                countEl: null,
+                subUl: null
             };
             entries.push(entry);
             if (isNested && toggle) groups.push(entry);
         });
         if (groups.length === 0) return;
 
-        // Mount sticky mini-search + Expand/Collapse toggle above rootList
-        const tools = document.createElement("div");
-        tools.id = "nb-pri-nav-tools";
-        tools.className = "nb-pri-nav-tools";
+        // Build twin #nb-pri-toc matching /blueprints/ (#nb-bp-toc) 1:1
+        const priToc = document.createElement("div");
+        priToc.id = "nb-pri-toc";
+        priToc.className = "nb-bp-toc nb-pri-toc";
 
-        const searchWrap = document.createElement("div");
-        searchWrap.className = "nb-pri-nav-tools__search";
+        const headerEl = document.createElement("div");
+        headerEl.id = "nb-pri-nav-tools";
+        headerEl.className = "nb-bp-toc__header";
+
+        const headingSpan = document.createElement("span");
+        headingSpan.className = "nb-bp-toc__heading";
+        headingSpan.appendChild(document.createTextNode("Portal Hubs "));
+        const totalBadge = document.createElement("span");
+        totalBadge.id = "nb-pri-toc-total";
+        totalBadge.className = "nb-bp-toc__total";
+        totalBadge.textContent = String(totalLeafCount);
+        headingSpan.appendChild(totalBadge);
+        headerEl.appendChild(headingSpan);
+
+        const toolsRow = document.createElement("div");
+        toolsRow.className = "nb-bp-toc__tools";
+
+        const resetBtn = document.createElement("button");
+        resetBtn.type = "button";
+        resetBtn.id = "nb-pri-nav-reset";
+        resetBtn.className = "nb-bp-toc__tool-btn nb-bp-toc__tool-btn--reset";
+        resetBtn.textContent = "Reset";
+        resetBtn.hidden = true;
+        resetBtn.setAttribute("hidden", "");
+        toolsRow.appendChild(resetBtn);
+
+        const collapseBtn = document.createElement("button");
+        collapseBtn.type = "button";
+        collapseBtn.id = "nb-pri-nav-collapse";
+        collapseBtn.className = "nb-bp-toc__tool-btn";
+        toolsRow.appendChild(collapseBtn);
+
+        headerEl.appendChild(toolsRow);
+        priToc.appendChild(headerEl);
+
+        const filterWrap = document.createElement("div");
+        filterWrap.className = "nb-bp-toc__filter";
 
         const filterInput = document.createElement("input");
         filterInput.type = "search";
         filterInput.id = "nb-pri-nav-filter";
-        filterInput.className = "nb-pri-nav-tools__input";
+        filterInput.className = "nb-bp-toc__filter-input";
         filterInput.setAttribute("placeholder", "Filter hubs\u2026");
         filterInput.setAttribute("aria-label", "Filter category hubs");
         filterInput.setAttribute("autocomplete", "off");
@@ -721,35 +917,39 @@
         const clearBtn = document.createElement("button");
         clearBtn.type = "button";
         clearBtn.id = "nb-pri-nav-clear";
-        clearBtn.className = "nb-pri-nav-tools__clear";
+        clearBtn.className = "nb-bp-toc__filter-clear";
         clearBtn.setAttribute("aria-label", "Clear category filter");
         clearBtn.textContent = "\u00d7";
         clearBtn.hidden = true;
         clearBtn.setAttribute("hidden", "");
 
-        searchWrap.appendChild(filterInput);
-        searchWrap.appendChild(clearBtn);
-        tools.appendChild(searchWrap);
+        filterWrap.appendChild(filterInput);
+        filterWrap.appendChild(clearBtn);
+        priToc.appendChild(filterWrap);
 
-        const row = document.createElement("div");
-        row.className = "nb-pri-nav-tools__row";
-        const collapseBtn = document.createElement("button");
-        collapseBtn.type = "button";
-        collapseBtn.id = "nb-pri-nav-collapse";
-        collapseBtn.className = "nb-pri-nav-tools__btn";
-        row.appendChild(collapseBtn);
-        tools.appendChild(row);
+        const tracksWrap = document.createElement("div");
+        tracksWrap.className = "nb-bp-toc__tracks";
+        tracksWrap.setAttribute("role", "region");
+        tracksWrap.setAttribute("aria-label", "Portal Hubs");
 
-        priNav.insertBefore(tools, rootList);
+        const showZones = entries.length >= 5;
+        const quickEntries = showZones ? entries.filter(e => e.isQuickAccess) : entries;
+        const dimEntries = showZones ? entries.filter(e => !e.isQuickAccess) : [];
 
-        const emptyNote = document.createElement("div");
-        emptyNote.id = "nb-pri-nav-empty";
-        emptyNote.className = "nb-pri-nav-empty";
-        emptyNote.textContent = "No matching category hubs.";
-        emptyNote.hidden = true;
-        emptyNote.setAttribute("hidden", "");
-        if (rootList.nextSibling) priNav.insertBefore(emptyNote, rootList.nextSibling);
-        else priNav.appendChild(emptyNote);
+        const makeZoneLabel = (title, countVal) => {
+            const z = document.createElement("div");
+            z.className = "nb-bp-toc__zone-label";
+            const t = document.createElement("span");
+            t.textContent = title;
+            z.appendChild(t);
+            if (typeof countVal === "number") {
+                const c = document.createElement("span");
+                c.className = "nb-bp-toc__count";
+                c.textContent = String(countVal);
+                z.appendChild(c);
+            }
+            return z;
+        };
 
         const syncCollapseBtn = () => {
             const openCount = groups.filter(g => Boolean(g.toggle && g.toggle.checked)).length;
@@ -757,7 +957,223 @@
             collapseBtn.textContent = shouldCollapse ? "Collapse all" : "Expand all";
             collapseBtn.setAttribute("aria-expanded", String(shouldCollapse));
         };
-        syncCollapseBtn();
+
+        const setEntryOpen = (entry, open, persist) => {
+            const isOpen = Boolean(open);
+            if (entry.grpDiv) entry.grpDiv.classList.toggle("is-open", isOpen);
+            if (entry.toggleBtn) entry.toggleBtn.setAttribute("aria-expanded", String(isOpen));
+            if (entry.subUl) {
+                entry.subUl.hidden = !isOpen;
+                if (isOpen) entry.subUl.removeAttribute("hidden");
+                else entry.subUl.setAttribute("hidden", "");
+            }
+            if (entry.toggle) entry.toggle.checked = isOpen;
+            if (entry.childNav) entry.childNav.setAttribute("aria-expanded", String(isOpen));
+            if (persist && entry.groupKey) {
+                savedOpenMap[entry.groupKey] = isOpen;
+                savePriOpenGroupsMap(savedOpenMap);
+            }
+        };
+
+        const renderEntryInto = (entry, parentWrap) => {
+            const grpDiv = document.createElement("div");
+            grpDiv.className = "nb-bp-toc__group";
+            entry.grpDiv = grpDiv;
+
+            const rowDiv = document.createElement("div");
+            rowDiv.className = "nb-bp-toc__track-row";
+
+            if (!entry.isNested) {
+                const spacer = document.createElement("span");
+                spacer.className = "nb-bp-toc__spacer";
+                spacer.setAttribute("aria-hidden", "true");
+                rowDiv.appendChild(spacer);
+
+                const a = document.createElement("a");
+                a.className = "nb-bp-toc__track-link";
+                a.setAttribute("href", entry.labelHref || "#");
+                if (entry.isV1Switch) a.setAttribute("data-nb-v1-switch", "1");
+                if (currPath && entry.normHref && entry.normHref === currPath && !entry.isV1Switch) {
+                    a.classList.add("is-current");
+                    a.setAttribute("aria-current", "page");
+                }
+                const lbl = document.createElement("span");
+                lbl.className = "nb-bp-toc__label";
+                lbl.textContent = entry.labelText;
+                a.appendChild(lbl);
+                rowDiv.appendChild(a);
+                grpDiv.appendChild(rowDiv);
+                entry.headerLinkOrBtn = a;
+                parentWrap.appendChild(grpDiv);
+                return;
+            }
+
+            grpDiv.setAttribute("data-pri-group", entry.groupKey);
+            const hasActiveChild = Boolean(currPath && entry.children.some(ch => ch.normHref === currPath));
+            const isIdxActive = Boolean(currPath && entry.normHref && entry.normHref === currPath);
+            const hasSaved = Object.prototype.hasOwnProperty.call(savedOpenMap, entry.groupKey);
+            const initOpen = hasActiveChild || isIdxActive || Boolean(entry.toggle && entry.toggle.checked) || (hasSaved ? Boolean(savedOpenMap[entry.groupKey]) : false);
+
+            const toggleBtn = document.createElement("button");
+            toggleBtn.type = "button";
+            toggleBtn.className = "nb-bp-toc__toggle";
+            toggleBtn.setAttribute("aria-expanded", String(initOpen));
+            toggleBtn.setAttribute("aria-label", `Toggle ${entry.labelText}`);
+            toggleBtn.textContent = "\u25b8";
+            rowDiv.appendChild(toggleBtn);
+            entry.toggleBtn = toggleBtn;
+
+            const countSpan = document.createElement("span");
+            countSpan.className = "nb-bp-toc__count";
+            countSpan.setAttribute("data-pri-group-count", "1");
+            countSpan.textContent = String(entry.children.length);
+            entry.countEl = countSpan;
+
+            let hdrEl;
+            if (entry.groupIndexHref) {
+                hdrEl = document.createElement("a");
+                hdrEl.className = "nb-bp-toc__track-link";
+                hdrEl.setAttribute("href", entry.groupIndexHref);
+            } else {
+                hdrEl = document.createElement("button");
+                hdrEl.type = "button";
+                hdrEl.className = "nb-bp-toc__track-link nb-pri-toc__group-btn";
+                hdrEl.addEventListener("click", () => {
+                    const nextOpen = !(entry.toggle && entry.toggle.checked);
+                    setEntryOpen(entry, nextOpen, true);
+                    syncCollapseBtn();
+                });
+            }
+            if (isIdxActive || hasActiveChild) {
+                hdrEl.classList.add("is-current");
+                if (isIdxActive) hdrEl.setAttribute("aria-current", "page");
+            }
+            const lbl = document.createElement("span");
+            lbl.className = "nb-bp-toc__label";
+            lbl.textContent = entry.labelText;
+            hdrEl.appendChild(lbl);
+            hdrEl.appendChild(countSpan);
+            rowDiv.appendChild(hdrEl);
+            entry.headerLinkOrBtn = hdrEl;
+            grpDiv.appendChild(rowDiv);
+
+            const subUl = document.createElement("ul");
+            subUl.className = entry.children.length > 22
+                ? "nb-bp-toc__cats nb-bp-toc__cats--scrollable"
+                : "nb-bp-toc__cats";
+            entry.subUl = subUl;
+
+            entry.children.forEach(ch => {
+                const subLi = document.createElement("li");
+                subLi.className = "nb-bp-toc__cat-item";
+                const subA = document.createElement("a");
+                subA.className = "nb-bp-toc__cat-link";
+                subA.setAttribute("href", ch.href || "#");
+                if (currPath && ch.normHref === currPath) {
+                    subA.classList.add("is-active");
+                    subA.setAttribute("aria-current", "page");
+                }
+                const clbl = document.createElement("span");
+                clbl.className = "nb-bp-toc__cat-label";
+                clbl.textContent = ch.title;
+                subA.appendChild(clbl);
+                subLi.appendChild(subA);
+                subUl.appendChild(subLi);
+                ch.twinLi = subLi;
+                ch.twinLink = subA;
+            });
+
+            grpDiv.appendChild(subUl);
+            parentWrap.appendChild(grpDiv);
+
+            toggleBtn.addEventListener("click", () => {
+                const nextOpen = !(entry.toggle && entry.toggle.checked);
+                setEntryOpen(entry, nextOpen, true);
+                syncCollapseBtn();
+            });
+
+            setEntryOpen(entry, initOpen, false);
+        };
+
+        if (showZones) {
+            if (quickEntries.length > 0) {
+                tracksWrap.appendChild(makeZoneLabel("Quick Access"));
+                quickEntries.forEach(e => renderEntryInto(e, tracksWrap));
+            }
+            if (dimEntries.length > 0) {
+                tracksWrap.appendChild(makeZoneLabel("Dimensions", dimEntries.length));
+                dimEntries.forEach(e => renderEntryInto(e, tracksWrap));
+            }
+        } else {
+            entries.forEach(e => renderEntryInto(e, tracksWrap));
+        }
+
+        priToc.appendChild(tracksWrap);
+
+        const emptyNote = document.createElement("div");
+        emptyNote.id = "nb-pri-nav-empty";
+        emptyNote.className = "nb-pri-nav-empty";
+        emptyNote.textContent = "No matching category hubs.";
+        emptyNote.hidden = true;
+        emptyNote.setAttribute("hidden", "");
+        priToc.appendChild(emptyNote);
+
+        priNav.insertBefore(priToc, rootList);
+        priSidebar.classList.add("nb-pri-sidebar-active");
+
+        const refreshActiveState = () => {
+            const p = normalizePathname(window.location ? window.location.pathname : "");
+            let activeEl = null;
+            entries.forEach(entry => {
+                if (!entry.isNested) {
+                    const isCurr = Boolean(p && entry.normHref && entry.normHref === p && !entry.isV1Switch);
+                    if (entry.headerLinkOrBtn) {
+                        entry.headerLinkOrBtn.classList.toggle("is-current", isCurr);
+                        if (isCurr) {
+                            entry.headerLinkOrBtn.setAttribute("aria-current", "page");
+                            activeEl = entry.headerLinkOrBtn;
+                        } else {
+                            entry.headerLinkOrBtn.removeAttribute("aria-current");
+                        }
+                    }
+                    return;
+                }
+                let hasAct = false;
+                entry.children.forEach(ch => {
+                    const isAct = Boolean(p && ch.normHref === p);
+                    if (ch.twinLink) {
+                        ch.twinLink.classList.toggle("is-active", isAct);
+                        if (isAct) {
+                            ch.twinLink.setAttribute("aria-current", "page");
+                            activeEl = ch.twinLink;
+                        } else {
+                            ch.twinLink.removeAttribute("aria-current");
+                        }
+                    }
+                    if (isAct) hasAct = true;
+                });
+                const idxAct = Boolean(p && entry.normHref && entry.normHref === p);
+                if (entry.headerLinkOrBtn) {
+                    entry.headerLinkOrBtn.classList.toggle("is-current", idxAct || hasAct);
+                    if (idxAct) {
+                        entry.headerLinkOrBtn.setAttribute("aria-current", "page");
+                        if (!activeEl) activeEl = entry.headerLinkOrBtn;
+                    } else {
+                        entry.headerLinkOrBtn.removeAttribute("aria-current");
+                    }
+                }
+                if (hasAct || idxAct) {
+                    setEntryOpen(entry, true, false);
+                }
+            });
+            syncCollapseBtn();
+            if (activeEl) {
+                const runScroll = () => keepSidebarLinkVisible(activeEl);
+                if (typeof requestAnimationFrame === "function") requestAnimationFrame(runScroll);
+                else runScroll();
+            }
+        };
+        priNav.__nbRefreshActiveState = refreshActiveState;
 
         let wasFiltering = false;
         let savedCheckedMap = new Map();
@@ -770,12 +1186,9 @@
         };
 
         const restoreToggles = () => {
-            savedCheckedMap.forEach((checked, toggle) => {
-                toggle.checked = checked;
-            });
             groups.forEach(g => {
-                if (g.childNav && g.toggle) {
-                    g.childNav.setAttribute("aria-expanded", String(Boolean(g.toggle.checked)));
+                if (g.toggle && savedCheckedMap.has(g.toggle)) {
+                    setEntryOpen(g, Boolean(savedCheckedMap.get(g.toggle)), false);
                 }
             });
         };
@@ -783,15 +1196,27 @@
         const applyNavFilter = () => {
             const q = (filterInput.value || "").trim().toLowerCase();
             clearBtn.hidden = !q;
-            if (q) clearBtn.removeAttribute("hidden");
-            else clearBtn.setAttribute("hidden", "");
+            resetBtn.hidden = !q;
+            if (q) {
+                clearBtn.removeAttribute("hidden");
+                resetBtn.removeAttribute("hidden");
+            } else {
+                clearBtn.setAttribute("hidden", "");
+                resetBtn.setAttribute("hidden", "");
+            }
 
             if (!q) {
                 priNav.classList.remove("is-pri-filtering");
                 entries.forEach(entry => {
                     entry.li.classList.remove("is-pri-nav-hidden");
-                    entry.children.forEach(ch => ch.li.classList.remove("is-pri-nav-hidden"));
+                    if (entry.grpDiv) entry.grpDiv.classList.remove("is-toc-search-hidden");
+                    if (entry.countEl) entry.countEl.textContent = String(entry.children.length);
+                    entry.children.forEach(ch => {
+                        ch.li.classList.remove("is-pri-nav-hidden");
+                        if (ch.twinLi) ch.twinLi.classList.remove("is-toc-search-hidden");
+                    });
                 });
+                totalBadge.textContent = String(totalLeafCount);
                 if (wasFiltering) {
                     restoreToggles();
                     wasFiltering = false;
@@ -808,36 +1233,49 @@
             }
             priNav.classList.add("is-pri-filtering");
 
+            let visibleLeaves = 0;
             let visibleAny = false;
             entries.forEach(entry => {
                 if (!entry.isNested) {
                     const hit = matchesSearchTokens(entry.text, q);
                     entry.li.classList.toggle("is-pri-nav-hidden", !hit);
-                    if (hit) visibleAny = true;
+                    if (entry.grpDiv) entry.grpDiv.classList.toggle("is-toc-search-hidden", !hit);
+                    if (hit) {
+                        visibleAny = true;
+                        visibleLeaves++;
+                    }
                     return;
                 }
                 const grpHit = matchesSearchTokens(entry.text, q);
-                let anyChildHit = false;
+                let matchedChildren = 0;
                 entry.children.forEach(ch => {
                     const hit = grpHit || matchesSearchTokens(ch.text, q);
                     ch.li.classList.toggle("is-pri-nav-hidden", !hit);
-                    if (hit) anyChildHit = true;
+                    if (ch.twinLi) ch.twinLi.classList.toggle("is-toc-search-hidden", !hit);
+                    if (hit) matchedChildren++;
                 });
-                const showGrp = grpHit || anyChildHit;
+                const showGrp = grpHit || matchedChildren > 0;
                 entry.li.classList.toggle("is-pri-nav-hidden", !showGrp);
+                if (entry.grpDiv) entry.grpDiv.classList.toggle("is-toc-search-hidden", !showGrp);
+                if (entry.countEl) entry.countEl.textContent = String(matchedChildren);
                 if (showGrp) {
                     visibleAny = true;
-                    if (entry.toggle) {
-                        entry.toggle.checked = anyChildHit;
-                        if (entry.childNav) entry.childNav.setAttribute("aria-expanded", String(anyChildHit));
-                    }
+                    visibleLeaves += matchedChildren;
+                    setEntryOpen(entry, matchedChildren > 0, false);
                 }
             });
 
+            totalBadge.textContent = String(visibleLeaves);
             emptyNote.hidden = visibleAny;
             if (visibleAny) emptyNote.setAttribute("hidden", "");
             else emptyNote.removeAttribute("hidden");
             syncCollapseBtn();
+        };
+
+        const clearFilter = () => {
+            filterInput.value = "";
+            applyNavFilter();
+            if (typeof filterInput.focus === "function") filterInput.focus();
         };
 
         filterInput.addEventListener("input", applyNavFilter);
@@ -852,55 +1290,55 @@
                 for (let i = 0; i < entries.length; i++) {
                     const en = entries[i];
                     if (en.li.classList.contains("is-pri-nav-hidden")) continue;
-                    if (!en.isNested && en.link) {
-                        targetLink = en.link;
+                    if (!en.isNested && en.headerLinkOrBtn) {
+                        targetLink = en.headerLinkOrBtn;
                         break;
                     }
-                    const ch = en.children.find(c => !c.li.classList.contains("is-pri-nav-hidden") && c.link);
+                    const ch = en.children.find(c => !c.li.classList.contains("is-pri-nav-hidden") && c.twinLink);
                     if (ch) {
-                        targetLink = ch.link;
+                        targetLink = ch.twinLink;
                         break;
                     }
                 }
                 if (targetLink && typeof targetLink.click === "function") targetLink.click();
             }
         });
-        clearBtn.addEventListener("click", () => {
-            filterInput.value = "";
-            applyNavFilter();
-            if (typeof filterInput.focus === "function") filterInput.focus();
-        });
+        clearBtn.addEventListener("click", clearFilter);
+        resetBtn.addEventListener("click", clearFilter);
         collapseBtn.addEventListener("click", () => {
             const openCount = groups.filter(g => Boolean(g.toggle && g.toggle.checked)).length;
             const targetOpen = openCount < Math.min(2, groups.length);
-            groups.forEach(g => {
-                if (g.toggle) {
-                    g.toggle.checked = targetOpen;
-                    if (g.childNav) g.childNav.setAttribute("aria-expanded", String(targetOpen));
-                }
-            });
+            groups.forEach(g => setEntryOpen(g, targetOpen, true));
             syncCollapseBtn();
         });
         groups.forEach(g => {
-            if (g.toggle) g.toggle.addEventListener("change", syncCollapseBtn);
+            if (g.toggle) {
+                g.toggle.addEventListener("change", () => {
+                    setEntryOpen(g, Boolean(g.toggle.checked), true);
+                    syncCollapseBtn();
+                });
+            }
         });
 
         // Hydrate discrete category resource counts from /api/index.json (cached in sessionStorage)
         loadCategoryCountsMap().then(countsMap => {
             if (!countsMap) return;
-            const allLinks = rootList.querySelectorAll("a");
-            allLinks.forEach(a => {
-                if (a.querySelector(".nb-pri-nav-count")) return;
-                const slug = resolveNavCategorySlug(a.getAttribute("href") || "");
-                if (!slug || !Object.prototype.hasOwnProperty.call(countsMap, slug)) return;
-                const badge = document.createElement("span");
-                badge.className = "nb-pri-nav-count";
-                badge.textContent = String(countsMap[slug]);
-                a.appendChild(badge);
-            });
+            const hydrateIn = (container) => {
+                container.querySelectorAll("a").forEach(a => {
+                    if (a.querySelector(".nb-pri-nav-count")) return;
+                    const slug = resolveNavCategorySlug(a.getAttribute("href") || "");
+                    if (!slug || !Object.prototype.hasOwnProperty.call(countsMap, slug)) return;
+                    const badge = document.createElement("span");
+                    badge.className = "nb-bp-toc__count nb-pri-nav-count";
+                    badge.textContent = String(countsMap[slug]);
+                    a.appendChild(badge);
+                });
+            };
+            hydrateIn(priToc);
+            hydrateIn(rootList);
         });
 
-        scrollActivePrimaryNavIntoView(priNav);
+        refreshActiveState();
         syncCollapseBtn();
     }
 
@@ -6071,8 +6509,9 @@
         initDigestFilter();
         initTagsIndexFilter();
         initHomepageHeroAndQuerySearch();
-        syncContextualV1Bridge();
         initPrimaryNavSidebar();
+        syncContextualV1Bridge();
+        syncQuickNavActiveState();
         initUniversalRightSidebarToc();
         initMobileTocDrawer();
         initResponsiveTables();
