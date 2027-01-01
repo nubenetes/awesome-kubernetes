@@ -251183,10 +251183,11 @@ https://github.com/prowler-cloud/prowler:
   description: ''
   year: '2026'
   stars: 5
-  ai_summary: An industry-standard tool for Cloud Security Posture Management (CSPM).
-    It systematically audits multi-cloud infrastructures against CIS benchmarks, GDPR,
-    and PCI-DSS rules, outputting detailed security posture reviews and compliance
-    logs.
+  ai_summary: Open-source Apache-2.0 multi-cloud CSPM platform (v5.55+, 15.5k+ stars)
+    delivering 191 Azure checks (25 frameworks including BSI C5, CIS, and ENS) and
+    144 Microsoft 365 checks (10 frameworks) alongside AWS, GCP, Kubernetes, and sovereign/custom
+    clouds (Bleu, GCC High, China, AzureCustom, M365Custom) with OCSF/SARIF reporting
+    across CLI, local dashboard, self-hosted web app, and GitHub Actions.
   language: Python
   resource_type: Tool
   complexity: Intermediate
@@ -251207,10 +251208,13 @@ https://github.com/prowler-cloud/prowler:
   - Compliance & Audit
   tags:
   - '[DE FACTO STANDARD]'
+  - '[SOVEREIGN-EU]'
   v1_locations:
   - docs/devsecops.md
+  - docs/azure.md
   v2_locations:
   - devsecops.md
+  - azure.md
   youtube_mosaic: {}
   gh_license: Apache-2.0
   gh_pushed: '2026-10-25'
@@ -817670,3 +817674,38 @@ https://github.com/NexClipper/exporterhub.io:
   v2_locations:
   - prometheus.md
   youtube_mosaic: {}
+https://github.com/maester365/maester:
+  title: Maester — Microsoft Entra ID and M365 Security Test Automation Framework
+  description: MIT-licensed PowerShell Pester testing framework (maester.dev) providing
+    deep Conditional Access, EIDSCA, CISA SCuBA, and custom tenant security assertions
+    that pair cleanly with Prowler cross-cloud CSPM.
+  year: '2026'
+  stars: 5
+  ai_summary: Open-source MIT PowerShell Pester test automation framework focused
+    on Microsoft Entra ID and Microsoft 365 security posture (Conditional Access,
+    EIDSCA, CISA SCuBA, and custom tenant assertions). Complements Prowler by layering
+    deep Microsoft identity checks on top of cross-cloud CSPM reporting.
+  language: PowerShell
+  resource_type: Tool
+  complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: 0d4f201053423d8c70836bdc2ed9183a18800e6ea08f527c4c59b11b99799350
+  health_score: 100.0
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2027-01-01T14:15:00Z'
+  last_ai_eval: null
+  company: null
+  geo_region: null
+  hierarchy: []
+  tags:
+  - '[DE FACTO STANDARD]'
+  v1_locations:
+  - docs/azure.md
+  v2_locations:
+  - azure.md
+  youtube_mosaic: {}
+  badges:
+  - '[ENTERPRISE-STABLE]'

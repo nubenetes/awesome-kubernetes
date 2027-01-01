@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Microsoft Azure"
 dimension: "Cloud Providers (Hyperscalers)"
-resource_count: 409
-fresh_2025_2026_count: 137
+resource_count: 411
+fresh_2025_2026_count: 139
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/azure.md"
@@ -15,7 +15,7 @@ search:
 # Microsoft Azure
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Cloud%20Providers%20%28Hyperscalers%29" title="Explore all Cloud Providers (Hyperscalers) categories">Cloud Providers (Hyperscalers)</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>409</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>137</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>1</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-active-directory-vs-microsoft-entra-id-cloud-and-hybrid-identity-mapping-phased-migration-and-zero-trust-controls">📐 12 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 409 Links ↓</a><a class="v2-intel-v1" href="/v1/azure/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Cloud%20Providers%20%28Hyperscalers%29" title="Explore all Cloud Providers (Hyperscalers) categories">Cloud Providers (Hyperscalers)</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>411</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>139</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>1</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-active-directory-vs-microsoft-entra-id-cloud-and-hybrid-identity-mapping-phased-migration-and-zero-trust-controls">📐 12 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 411 Links ↓</a><a class="v2-intel-v1" href="/v1/azure/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="https://www.youtube.com/playlist?list=PLXtR-bPJqsng">Azure Cross-Tenant Identity (WIF)</a> · <a href="/videos/cloud-native/#azure-kubernetes-service-aks-for-it-admins">AKS for IT Admins (36 Eps · MS Learn)</a> · <a href="/videos/#enterprise-ai-agents-agentic-sre">Azure SRE Agent (30-Part Masterclass)</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
@@ -1234,12 +1234,12 @@ az aks nodepool delete --resource-group rg-aks-example --cluster-name aks-exampl
     | :--- | :--- | :---: | :---: | :---: | :--- |
     | [Windows Package Manager CLI (aka winget)](https://github.com/microsoft/winget-cli) | De Facto Standard | 27k | 2026-11 | MIT | The official open-source repository for winget-cli, Microsoft's Windows Package Manager.... |
     | [Microsoft REST API Guidelines 🌟🌟🌟](https://github.com/microsoft/api-guidelines/blob/vNext/Guidelines.md) | De Facto Standard | 23k | 2026-10 | N/A | The comprehensive standards document establishing design specifications for REST APIs... |
+    | [github.com/prowler-cloud/prowler 🌟🌟](https://github.com/prowler-cloud/prowler) | De Facto Standard | 15k | 2026-10 | Apache-2.0 | Open-source Apache-2.0 multi-cloud CSPM platform (v5.55+, 15.5k+ stars) delivering 191... |
     | [Microsoft Agent Framework](https://github.com/microsoft/agent-framework) | De Facto Standard | 15k | 2026-11 | MIT | Curator Insight: Open-source multi-language SDK and runtime (Python and .NET) by Microsoft... |
     | [dahlbyk/posh-git](https://github.com/dahlbyk/posh-git) | De Facto Standard | 8.3k | 2024-09 | MIT | A highly popular PowerShell module integrating comprehensive Git status details and robust... |
     | [Azure Search OpenAI Demo (Enterprise RAG on Azure AI Foundry)](https://github.com/Azure-Samples/azure-search-openai-demo) | De Facto Standard | 7.8k | 2026-11 | MIT | Curator Insight: Flagship production reference architecture for building grounded... |
     | [github.com/microsoft/CBL-Mariner](https://github.com/microsoft/azurelinux) | De Facto Standard | 5.4k | 2026-11 | MIT | Official repository for Azure Linux (formerly CBL-Mariner), a lightweight,... |
     | [Bicep](https://github.com/Azure/bicep) | De Facto Standard | 3.7k | 2026-11 | MIT | The premier declarative DSL for provisioning Azure resources. Bicep simplifies the... |
-    | [Microsoft/azure-pipelines-tasks](https://github.com/Microsoft/azure-pipelines-tasks) | De Facto Standard | 3.7k | 2026-10 | MIT | The official open-source repository containing the task libraries that run on Azure... |
 
 <div id="curated-resources" class="v2-resources-start"></div>
 
@@ -1479,6 +1479,23 @@ az aks nodepool delete --resource-group rg-aks-example --cluster-name aks-exampl
 ### ARM Templates
 
   - **(2020)** [thomasmaurer.ch: Learn how to deploy and manage Azure resources with ARM templates](https://www.thomasmaurer.ch/2020/12/learn-how-to-deploy-and-manage-azure-resources-with-arm-templates)  <span class='md-tag md-tag--critical'>[LEGACY]</span> — A legacy introductory guide for writing declarative Azure Resource Manager (ARM) JSON templates. Although heavily succeeded by Bicep, it provides foundational syntax structure rules.
+## Security (1)
+
+### Cloud Posture
+
+  - **(2026)** [==github.com/prowler-cloud/prowler 🌟🌟==](https://github.com/prowler-cloud/prowler) <span class='md-tag md-tag--info'>⭐ 15k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-25'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Open-source Apache-2.0 multi-cloud CSPM platform (v5.55+, 15.5k+ stars) delivering 191 Azure checks (25 frameworks including BSI C5, CIS, and ENS) and 144 Microsoft 365 checks (10 frameworks) alongside AWS, GCP, Kubernetes, and sovereign/custom clouds (Bleu, GCC High, China, AzureCustom, M365Custom) with OCSF/SARIF reporting across CLI, local dashboard, self-hosted web app, and GitHub Actions.
+### Network Security
+
+  - **(2024)** [==github.com/nicolgit/azure-firewall-mon: az-firewall-mon==](https://github.com/nicolgit/azure-firewall-mon) <span class='md-tag md-tag--info'>⭐ 91</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-04-17'>🟢 2026-04</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Real-time log viewer utility for Azure Firewall. Parses JSON diagnostic streams directly from Log Analytics, providing colorized output detailing connection actions (allow/deny) on live terminals.
+### Threat Hunting
+
+  - **(2025)** [==github.com/JPCERTCC/LogonTracer==](https://github.com/JPCERTCC/LogonTracer) <span class='md-tag md-tag--info'>⭐ 3.3k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-08-02'>🟢 2026-08</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Incident response tool mapping Active Directory authentication logs onto Neo4j graph databases. Visually identifies anomalous domain login correlations, pass-the-hash movements, and identity exploitation attacks.
+### Secrets Management
+
+  - **(2025)** [Four Methods to Access Azure Key Vault from Azure Kubernetes Service (AKS)](https://techcommunity.microsoft.com/discussions/azurepartners/four-methods-to-access-azure-key-vault-from-azure-kubernetes-service-aks/4376662)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Explores key architectural patterns for integrating Azure Key Vault (AKV) with Azure Kubernetes Service (AKS). Reviews Azure AD Workload Identity federation, the Secrets Store CSI Driver, and AKS-native mechanisms. Enables engineering teams to eliminate static cloud credentials from cluster runtime contexts.
+### Identity and Access (1)
+
+  - **(2024)** [From Zero to Hero with Identity and Access Control in Azure Kubernetes Service](https://techcommunity.microsoft.com/blog/startupsatmicrosoftblog/from-zero-to-hero-with-identity-and-access-control-in-azure-kubernetes-service/4386350) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A comprehensive handbook for architecting identity boundaries in Azure Kubernetes Service (AKS). It details the integration of Entra ID with native Kubernetes RBAC to eliminate static credentials. Utilizing managed identities ensures secure, audit-compliant interactions with external Azure cloud assets.
 ## Cloud Application Platforms
 
 ### Azure App Service
@@ -1509,7 +1526,7 @@ az aks nodepool delete --resource-group rg-aks-example --cluster-name aks-exampl
 
   - **(2026)** [Which Azure Network is Cheaper?](https://blog.cloudtrooper.net/2026/01/16/which-azure-network-is-cheaper) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — This cost-analysis guide scrutinizes the pricing structures of Azure networking patterns, contrasting VNet Peering, Private Link, Virtual WAN, and ExpressRoute. It provides system architects with actionable formulas to optimize egress and internal data transfer fees, which are critical for high-throughput, multi-region distributed microservices.
   - **(2025)** [A Guide to Azure Data Transfer Pricing](https://techcommunity.microsoft.com/blog/AzureNetworkingBlog/a-guide-to-azure-data-transfer-pricing/4374538)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A deep analysis of the financial implications of Azure data transit. The guide breaks down costs associated with intra-region, inter-region, availability zone traversal, and internet egress. It is highly valuable for designing cost-efficient microservices that utilize high-frequency data synchronizations.
-#### Security (1)
+#### Security (2)
 
   - **(2025)** [Azure Network Security Perimeter Concepts](https://learn.microsoft.com/en-us/azure/private-link/network-security-perimeter-concepts) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An official conceptual reference for Azure Network Security Perimeters (NSP). This architecture allows enterprises to group PaaS resources—such as Azure Key Vault and Storage—and enforce access boundaries based on network identity, preventing data exfiltration and streamlining complex subnet-based network isolation policies.
   - **(2025)** [Building a DDoS Response Plan with Azure DDoS Protection](https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/building-a-ddos-response-plan/4372256)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A technical operational playbook on structuring a rapid-response plan using Azure DDoS Protection. It details integration with Azure Firewall, Web Application Firewall (WAF), and automated telemetry routing to mitigate distributed attack vectors while ensuring business continuity for microservice APIs.
@@ -1577,20 +1594,6 @@ az aks nodepool delete --resource-group rg-aks-example --cluster-name aks-exampl
 ### Network Architecture
 
   - **(2023)** [blog.cloudtrooper.net: Deploy (Azure) Network-as-Code as a champ](https://blog.cloudtrooper.net/2023/06/08/deploy-azure-network-as-code-as-a-champ) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Evaluates production architectures for deploying Network-as-Code (NaC) in Azure using modular frameworks. Discusses the trade-offs of handling complex Hub-Spoke topologies, routing tables, and security boundaries programmatically rather than imperatively.
-## Security (2)
-
-### Network Security
-
-  - **(2024)** [==github.com/nicolgit/azure-firewall-mon: az-firewall-mon==](https://github.com/nicolgit/azure-firewall-mon) <span class='md-tag md-tag--info'>⭐ 91</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-04-17'>🟢 2026-04</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Real-time log viewer utility for Azure Firewall. Parses JSON diagnostic streams directly from Log Analytics, providing colorized output detailing connection actions (allow/deny) on live terminals.
-### Threat Hunting
-
-  - **(2025)** [==github.com/JPCERTCC/LogonTracer==](https://github.com/JPCERTCC/LogonTracer) <span class='md-tag md-tag--info'>⭐ 3.3k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-08-02'>🟢 2026-08</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Incident response tool mapping Active Directory authentication logs onto Neo4j graph databases. Visually identifies anomalous domain login correlations, pass-the-hash movements, and identity exploitation attacks.
-### Secrets Management
-
-  - **(2025)** [Four Methods to Access Azure Key Vault from Azure Kubernetes Service (AKS)](https://techcommunity.microsoft.com/discussions/azurepartners/four-methods-to-access-azure-key-vault-from-azure-kubernetes-service-aks/4376662)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Explores key architectural patterns for integrating Azure Key Vault (AKV) with Azure Kubernetes Service (AKS). Reviews Azure AD Workload Identity federation, the Secrets Store CSI Driver, and AKS-native mechanisms. Enables engineering teams to eliminate static cloud credentials from cluster runtime contexts.
-### Identity and Access (1)
-
-  - **(2024)** [From Zero to Hero with Identity and Access Control in Azure Kubernetes Service](https://techcommunity.microsoft.com/blog/startupsatmicrosoftblog/from-zero-to-hero-with-identity-and-access-control-in-azure-kubernetes-service/4386350) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A comprehensive handbook for architecting identity boundaries in Azure Kubernetes Service (AKS). It details the integration of Entra ID with native Kubernetes RBAC to eliminate static credentials. Utilizing managed identities ensures secure, audit-compliant interactions with external Azure cloud assets.
 ## Architecture and Microservices
 
 ### Infrastructure As Code (4)
@@ -1773,6 +1776,9 @@ az aks nodepool delete --resource-group rg-aks-example --cluster-name aks-exampl
 ## API Design
 
   - **(2026)** [==Microsoft REST API Guidelines 🌟🌟🌟==](https://github.com/microsoft/api-guidelines/blob/vNext/Guidelines.md) <span class='md-tag md-tag--info'>⭐ 23k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-30'>🟢 2026-10</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — The comprehensive standards document establishing design specifications for REST APIs across Microsoft platforms. It defines explicit protocols for HTTP methods, error handling, versioning, pagination, and JSON schemas. This serves as a highly robust benchmark for software engineers designing public-facing and microservices-based API endpoints.
+## Azure Security (1)
+
+  - **(2026)** [==Maester — Microsoft Entra ID and M365 Security Test Automation Framework==](https://github.com/maester365/maester) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Open-source MIT PowerShell Pester test automation framework focused on Microsoft Entra ID and Microsoft 365 security posture (Conditional Access, EIDSCA, CISA SCuBA, and custom tenant assertions). Complements Prowler by layering deep Microsoft identity checks on top of cross-cloud CSPM reporting.
 ## Cloud And Infrastructure
 
   - **(2026)** [==FinOps for Agentic-AI Architectures on Azure==](https://github.com/nubenetes/finops-agentic-ai-architectures) <span class='md-tag md-tag--success' title='Last GitHub push: 2026-11-15'>🟢 2026-11</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag v2-tag-hidden' hidden>[AI]</span> <span class='md-tag v2-tag-hidden' hidden>[AZURE]</span> <span class='md-tag v2-tag-hidden' hidden>[FINOPS]</span> <span class='md-tag v2-tag-hidden' hidden>[KUBERNETES]</span> — Curator Insight: End-to-end FinOps benchmark and stdlib-only Python TCO calculator comparing Azure Functions Flex Consumption (A), Microsoft Foundry Agent Service (B), AKS Automatic (C), Container Apps + Service Bus Premium + APIM (D), and Per-Seat SaaS (S) across P1-P3 profiles and 16 EU/US regions. Live Grounding: Covers the 4-zone, 9-step deterministic guardrail pattern (pseudonym vault usr_7K2, deterministic verifier, single-use permit hash, Merkle WORM audit sealing), multi-agent and 191k/2.0M/275k AKS tipping points, DEV/PRE/PRO Private Link parity with AVM, and a 12-video @nubenetes curriculum (playlist PLLvKIaVqVF78).

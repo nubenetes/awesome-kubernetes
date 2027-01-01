@@ -4,15 +4,15 @@ okf_version: "0.3"
 name: "Nubenetes Visual Architecture Blueprints Gallery"
 trust: verified
 freshness: active
-description: "Interactive visual catalog of all 132 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints across 51 Category Hubs."
+description: "Interactive visual catalog of all 133 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints across 51 Category Hubs."
 search:
   boost: 3
 ---
 
 # Visual Architecture Blueprints Gallery
 
-!!! info "132 Original Dark-Slate Vector Architecture Blueprints Across 8 Balanced Domain Tracks and 51 Category Hubs"
-    Browse and filter all **132 Nubenetes vector SVG blueprints** by **Cloud**, **Engineering Role**, **Category Hub**, or **Track** — switch between the visual **Grid** and **Compact** index, or click any diagram to zoom, pan, and step through filtered blueprints with `← / →`. Every card links straight to its full **Category Deep Dive** and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
+!!! info "133 Original Dark-Slate Vector Architecture Blueprints Across 8 Balanced Domain Tracks and 51 Category Hubs"
+    Browse and filter all **133 Nubenetes vector SVG blueprints** by **Cloud**, **Engineering Role**, **Category Hub**, or **Track** — switch between the visual **Grid** and **Compact** index, or click any diagram to zoom, pan, and step through filtered blueprints with `← / →`. Every card links straight to its full **Category Deep Dive** and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
 
 <div class="nb-bp-gallery" markdown="0">
 <div class="nb-bp-gallery-controls">
@@ -27,7 +27,7 @@ search:
 <label for="nb-bp-track" class="v2-sort-label">Track</label>
 <select id="nb-bp-track" class="v2-sort-select">
 <option value="all" selected>All 8 Tracks</option>
-<option value="1">1. Foundations, Kubernetes and Multi-Cloud Security (19)</option>
+<option value="1">1. Foundations, Kubernetes and Multi-Cloud Security (20)</option>
 <option value="2">2. Autoscaling, Cloud Container Platforms and Kubernetes Networking (14)</option>
 <option value="3">3. Kubernetes Virtualization, Multi-Cluster, Storage and Resilience (16)</option>
 <option value="4">4. AI Engineering, Agentic Architectures and RAG (20)</option>
@@ -65,6 +65,7 @@ search:
 <option value="argo">Argo (2)</option>
 <option value="aws">AWS (2)</option>
 <option value="chaos-engineering">Chaos Engineering (2)</option>
+<option value="devsecops">DevSecOps (2)</option>
 <option value="finops">FinOps (2)</option>
 <option value="git">Git (2)</option>
 <option value="GoogleCloudPlatform">Google Cloud Platform (GCP) (2)</option>
@@ -77,7 +78,6 @@ search:
 <option value="ansible">Ansible (1)</option>
 <option value="lakehouse-data-platforms">Cloud Data Platforms &amp; Open Lakehouse (1)</option>
 <option value="databricks">Databricks &amp; Lakehouse Platform (1)</option>
-<option value="devsecops">DevSecOps (1)</option>
 <option value="docker">Docker (1)</option>
 <option value="eu-sovereign-cloud">EU Sovereign Cloud Overview &amp; TCO (1)</option>
 <option value="forward-deployed-engineering">Forward Deployed Engineering (FDE) (1)</option>
@@ -101,20 +101,20 @@ search:
 </div>
 <div class="nb-bp-pill-toolbar" role="toolbar" focusgroup="toolbar wrap" aria-label="Filter blueprints by Cloud, Role, or Format">
 <div class="nb-bp-facet-group" role="group" aria-label="All and Cloud Ecosystems">
-<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">132</span></button>
+<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">133</span></button>
 <span class="nb-bp-facet-label" aria-hidden="true">Cloud:</span>
-<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; CNCF" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; CNCF</span><span class="v2-pill-count">92</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Azure" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Azure</span><span class="v2-pill-count">60</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="AWS" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">AWS</span><span class="v2-pill-count">28</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="EU Sovereign &amp; On-Prem" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">EU Sovereign &amp; On-Prem</span><span class="v2-pill-count">30</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="GCP" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">GCP</span><span class="v2-pill-count">18</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; CNCF" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; CNCF</span><span class="v2-pill-count">93</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Azure" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Azure</span><span class="v2-pill-count">61</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="AWS" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">AWS</span><span class="v2-pill-count">29</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="EU Sovereign &amp; On-Prem" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">EU Sovereign &amp; On-Prem</span><span class="v2-pill-count">31</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="GCP" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">GCP</span><span class="v2-pill-count">19</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Multi-Cloud &amp; Agnostic" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Multi-Cloud &amp; Agnostic</span><span class="v2-pill-count">10</span></button>
 </div>
 <div class="nb-bp-facet-group" role="group" aria-label="Engineering Roles">
 <span class="nb-bp-facet-label" aria-hidden="true">Role:</span>
-<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; SRE" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; SRE</span><span class="v2-pill-count">95</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Platform &amp; IaC" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Platform &amp; IaC</span><span class="v2-pill-count">83</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">77</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; SRE" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; SRE</span><span class="v2-pill-count">96</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Platform &amp; IaC" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Platform &amp; IaC</span><span class="v2-pill-count">84</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">78</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">60</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="FinOps &amp; Strategy" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">FinOps &amp; Strategy</span><span class="v2-pill-count">33</span></button>
 </div>
@@ -124,13 +124,13 @@ search:
 <button type="button" class="nb-bp-pill" data-bp-filter="Homepage Showcase" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">🏠 Homepage</span><span class="v2-pill-count">23</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Multi-Diagram" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">🖼️ Multi-SVG</span><span class="v2-pill-count">14</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Has Companion Video" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">📺 Video Series</span><span class="v2-pill-count">14</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Has GitHub Repo" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">🐙 GitHub Repo</span><span class="v2-pill-count">18</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="GitHub Personal Repo" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">👤 GitHub Personal Repo</span><span class="v2-pill-count">7</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Has GitHub Repo" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">🐙 GitHub Repo</span><span class="v2-pill-count">19</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="GitHub Personal Repo" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">👤 GitHub Personal Repo</span><span class="v2-pill-count">8</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Medium Personal Article" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">✍️ Medium Personal Article</span><span class="v2-pill-count">3</span></button>
 </div>
 </div>
 <div class="v2-filter-stats">
-<span class="v2-stats-summary" role="status" aria-live="polite">Showing <strong id="nb-bp-visible">132</strong> of <strong>132</strong> blueprints</span>
+<span class="v2-stats-summary" role="status" aria-live="polite">Showing <strong id="nb-bp-visible">133</strong> of <strong>133</strong> blueprints</span>
 <button type="button" id="nb-bp-reset" class="v2-reset-btn" hidden>Reset filters</button>
 </div>
 </div>
@@ -141,7 +141,7 @@ search:
 </div>
 <div id="nb-bp-toc" class="nb-bp-toc" hidden>
 <div class="nb-bp-toc__header">
-<span class="nb-bp-toc__heading">Tracks &amp; Hubs <span id="nb-bp-toc-total" class="nb-bp-toc__total">132</span></span>
+<span class="nb-bp-toc__heading">Tracks &amp; Hubs <span id="nb-bp-toc-total" class="nb-bp-toc__total">133</span></span>
 <div class="nb-bp-toc__tools">
 <button type="button" id="nb-bp-toc-reset" class="nb-bp-toc__tool-btn nb-bp-toc__tool-btn--reset" hidden>Reset</button>
 <button type="button" id="nb-bp-toc-expand" class="nb-bp-toc__tool-btn" aria-expanded="false">Expand all</button>
@@ -151,7 +151,7 @@ search:
 <div class="nb-bp-toc__group is-open" data-toc-track-group="1">
 <div class="nb-bp-toc__track-row">
 <button type="button" class="nb-bp-toc__toggle" data-bp-toc-toggle="1" aria-expanded="true" aria-controls="nb-bp-toc-cats-1" aria-label="Toggle Track 1 category hubs">&#9656;</button>
-<a href="#track-1" class="nb-bp-toc__track-link" data-bp-toc-track="1"><span class="nb-bp-toc__num">1.</span><span class="nb-bp-toc__label">Foundations, Kubernetes and Multi-Cloud Security</span><span class="nb-bp-toc__count" data-toc-track-count="1">19</span></a>
+<a href="#track-1" class="nb-bp-toc__track-link" data-bp-toc-track="1"><span class="nb-bp-toc__num">1.</span><span class="nb-bp-toc__label">Foundations, Kubernetes and Multi-Cloud Security</span><span class="nb-bp-toc__count" data-toc-track-count="1">20</span></a>
 </div>
 <ul id="nb-bp-toc-cats-1" class="nb-bp-toc__cats" data-toc-cats="1">
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="azure" data-bp-toc-cat-track="1" aria-pressed="false" title="Filter Track 1 by Azure (6)"><span class="nb-bp-toc__cat-label">Azure</span><span class="nb-bp-toc__count" data-toc-cat-count="1:azure">6</span></button></li>
@@ -161,6 +161,7 @@ search:
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="kubernetes-security" data-bp-toc-cat-track="1" aria-pressed="false" title="Filter Track 1 by Kubernetes Security (2)"><span class="nb-bp-toc__cat-label">Kubernetes Security</span><span class="nb-bp-toc__count" data-toc-cat-count="1:kubernetes-security">2</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="aws" data-bp-toc-cat-track="1" aria-pressed="false" title="Filter Track 1 by AWS (1)"><span class="nb-bp-toc__cat-label">AWS</span><span class="nb-bp-toc__count" data-toc-cat-count="1:aws">1</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="devops" data-bp-toc-cat-track="1" aria-pressed="false" title="Filter Track 1 by DevOps (1)"><span class="nb-bp-toc__cat-label">DevOps</span><span class="nb-bp-toc__count" data-toc-cat-count="1:devops">1</span></button></li>
+<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="devsecops" data-bp-toc-cat-track="1" aria-pressed="false" title="Filter Track 1 by DevSecOps (1)"><span class="nb-bp-toc__cat-label">DevSecOps</span><span class="nb-bp-toc__count" data-toc-cat-count="1:devsecops">1</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="docker" data-bp-toc-cat-track="1" aria-pressed="false" title="Filter Track 1 by Docker (1)"><span class="nb-bp-toc__cat-label">Docker</span><span class="nb-bp-toc__count" data-toc-cat-count="1:docker">1</span></button></li>
 </ul>
 </div>
@@ -304,6 +305,7 @@ search:
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="argo" aria-pressed="false" title="Filter all tracks by Argo (2)"><span class="nb-bp-toc__cat-label">Argo</span><span class="nb-bp-toc__count" data-toc-global-cat-count="argo">2</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="aws" aria-pressed="false" title="Filter all tracks by AWS (2)"><span class="nb-bp-toc__cat-label">AWS</span><span class="nb-bp-toc__count" data-toc-global-cat-count="aws">2</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="chaos-engineering" aria-pressed="false" title="Filter all tracks by Chaos Engineering (2)"><span class="nb-bp-toc__cat-label">Chaos Engineering</span><span class="nb-bp-toc__count" data-toc-global-cat-count="chaos-engineering">2</span></button></li>
+<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="devsecops" aria-pressed="false" title="Filter all tracks by DevSecOps (2)"><span class="nb-bp-toc__cat-label">DevSecOps</span><span class="nb-bp-toc__count" data-toc-global-cat-count="devsecops">2</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="finops" aria-pressed="false" title="Filter all tracks by FinOps (2)"><span class="nb-bp-toc__cat-label">FinOps</span><span class="nb-bp-toc__count" data-toc-global-cat-count="finops">2</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="git" aria-pressed="false" title="Filter all tracks by Git (2)"><span class="nb-bp-toc__cat-label">Git</span><span class="nb-bp-toc__count" data-toc-global-cat-count="git">2</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="GoogleCloudPlatform" aria-pressed="false" title="Filter all tracks by Google Cloud Platform (GCP) (2)"><span class="nb-bp-toc__cat-label">Google Cloud Platform (GCP)</span><span class="nb-bp-toc__count" data-toc-global-cat-count="GoogleCloudPlatform">2</span></button></li>
@@ -316,7 +318,6 @@ search:
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="ansible" aria-pressed="false" title="Filter all tracks by Ansible (1)"><span class="nb-bp-toc__cat-label">Ansible</span><span class="nb-bp-toc__count" data-toc-global-cat-count="ansible">1</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="lakehouse-data-platforms" aria-pressed="false" title="Filter all tracks by Cloud Data Platforms &amp; Open Lakehouse (1)"><span class="nb-bp-toc__cat-label">Cloud Data Platforms &amp; Open Lakehouse</span><span class="nb-bp-toc__count" data-toc-global-cat-count="lakehouse-data-platforms">1</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="databricks" aria-pressed="false" title="Filter all tracks by Databricks &amp; Lakehouse Platform (1)"><span class="nb-bp-toc__cat-label">Databricks &amp; Lakehouse Platform</span><span class="nb-bp-toc__count" data-toc-global-cat-count="databricks">1</span></button></li>
-<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="devsecops" aria-pressed="false" title="Filter all tracks by DevSecOps (1)"><span class="nb-bp-toc__cat-label">DevSecOps</span><span class="nb-bp-toc__count" data-toc-global-cat-count="devsecops">1</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="docker" aria-pressed="false" title="Filter all tracks by Docker (1)"><span class="nb-bp-toc__cat-label">Docker</span><span class="nb-bp-toc__count" data-toc-global-cat-count="docker">1</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="eu-sovereign-cloud" aria-pressed="false" title="Filter all tracks by EU Sovereign Cloud Overview &amp; TCO (1)"><span class="nb-bp-toc__cat-label">EU Sovereign Cloud Overview &amp; TCO</span><span class="nb-bp-toc__count" data-toc-global-cat-count="eu-sovereign-cloud">1</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="forward-deployed-engineering" aria-pressed="false" title="Filter all tracks by Forward Deployed Engineering (FDE) (1)"><span class="nb-bp-toc__cat-label">Forward Deployed Engineering (FDE)</span><span class="nb-bp-toc__count" data-toc-global-cat-count="forward-deployed-engineering">1</span></button></li>
@@ -335,7 +336,7 @@ search:
 </details>
 </div>
 <section id="track-1" class="nb-bp-track-section" data-track-section="1" tabindex="-1">
-<h2>Track 1: Foundations, Kubernetes and Multi-Cloud Security <span class="nb-bp-track-count">19</span></h2>
+<h2>Track 1: Foundations, Kubernetes and Multi-Cloud Security <span class="nb-bp-track-count">20</span></h2>
 <div class="nb-bp-grid">
 <article class="nb-bp-card" id="the-devops-big-picture-from-ls-to-kubectl" data-track="1" data-cat="devops" data-tags="Kubernetes &amp; CNCF|Platform &amp; IaC|Kubernetes &amp; SRE|Security &amp; Governance|Flagship Open|Homepage Showcase" data-svgs="/images/devops-big-picture.svg" data-bp-title="The DevOps Big Picture: From ls to kubectl" data-deep-url="/devops/" data-home-url="/#the-devops-big-picture-from-ls-to-kubectl" data-search="The DevOps Big Picture: From ls to kubectl Provider-Agnostic · 5 Production Layers Every DevOps journey starts with ls — and before you know it, you are debugging pod events with kubectl at scale. Most engineers jump straight into Kubernetes without mastering the layers underneath, yet in production every layer builds on the one before... Foundations, Kubernetes and Multi-Cloud Security DevOps devops Kubernetes &amp; CNCF Platform &amp; IaC Kubernetes &amp; SRE Security &amp; Governance Flagship Open Homepage Showcase ">
 <a class="nb-bp-card__visual" href="/images/devops-big-picture.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: The DevOps Big Picture: From ls to kubectl"><img class="nb-bp-card__img" src="/images/devops-big-picture.svg" alt="The DevOps Big Picture: From ls to kubectl" width="1164" height="1216" /></a>
@@ -733,6 +734,32 @@ search:
 <div class="nb-bp-card__actions">
 <a class="nb-bp-card__action" href="/ai-agents-mcp/#architectural-blueprint-top-20-microsoft-foundry-components-complete-enterprise-ai-stack-capability-map">📖 Deep Dive</a>
 <a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_microsoft_foundry_top_20_components_capability_map.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" id="multi-cloud-cspm-blueprint-prowler-open-source-security-for-azure-microsoft-365-sovereign-clouds-and-kubernetes-plus-maester-pairing" data-track="1" data-cat="devsecops" data-tags="Azure|AWS|GCP|EU Sovereign &amp; On-Prem|Kubernetes &amp; CNCF|Platform &amp; IaC|Kubernetes &amp; SRE|Security &amp; Governance|Has GitHub Repo|GitHub Personal Repo" data-svgs="/images/nubenetes_prowler_multicloud_azure_m365_cspm_architecture.svg" data-bp-title="Multi-Cloud CSPM Blueprint: Prowler Open-Source Security for Azure, Microsoft 365, Sovereign Clouds and Kubernetes (Plus Maester Pairing)" data-deep-url="/devsecops/#architectural-blueprint-open-source-multi-cloud-security-posture-with-prowler-azure-microsoft-365-sovereign-clouds-kubernetes-and-maester-pairing" data-home-url="/#foundations-kubernetes-and-multi-cloud-security" data-search="Multi-Cloud CSPM Blueprint: Prowler Open-Source Security for Azure, Microsoft 365, Sovereign Clouds and Kubernetes (Plus Maester Pairing) Prowler v5.55 · Apache-2.0 · Azure (191 Checks) · M365 (144 Checks) · Bleu / GCC High / China · BSI C5 · AKS · Kubernetes · Maester Prowler (prowler-cloud/prowler) (Apache-2.0, 15.5k+ stars, v5.55+) consolidates Azure (191 checks / 25 frameworks), Microsoft 365 (144 checks / 10 frameworks), Sovereign &amp; Custom Clouds (Bleu, GCC High, China, AzureCustom, M365Custom), AWS, GCP, and... Foundations, Kubernetes and Multi-Cloud Security DevSecOps devsecops Azure AWS GCP EU Sovereign &amp; On-Prem Kubernetes &amp; CNCF Platform &amp; IaC Kubernetes &amp; SRE Security &amp; Governance Has GitHub Repo GitHub Personal Repo https://github.com/prowler-cloud/prowler https://github.com/maester365/maester personal repo">
+<a class="nb-bp-card__visual" href="/images/nubenetes_prowler_multicloud_azure_m365_cspm_architecture.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: Multi-Cloud CSPM Blueprint: Prowler Open-Source Security for Azure, Microsoft 365, Sovereign Clouds and Kubernetes (Plus Maester Pairing)"><img class="nb-bp-card__img" src="/images/nubenetes_prowler_multicloud_azure_m365_cspm_architecture.svg" alt="Multi-Cloud CSPM Blueprint: Prowler Open-Source Security for Azure, Microsoft 365, Sovereign Clouds and Kubernetes (Plus Maester Pairing)" width="1600" height="1120" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<button type="button" class="nb-bp-card__cat-chip" data-bp-cat-jump="devsecops" title="Filter blueprints in DevSecOps">📂 DevSecOps</button>
+<span class="nb-bp-card__badge">Prowler v5.55 · Apache-2.0 · Azure (191 Checks) · M365 (144 Checks) · Bleu / GCC High / China · BSI C5 · AKS · Kubernetes · Maester</span>
+</div>
+<h3 class="nb-bp-card__title">Multi-Cloud CSPM Blueprint: Prowler Open-Source Security for Azure, Microsoft 365, Sovereign Clouds and Kubernetes (Plus Maester Pairing)</h3>
+<p class="nb-bp-card__summary">Prowler (prowler-cloud/prowler) (Apache-2.0, 15.5k+ stars, v5.55+) consolidates Azure (191 checks / 25 frameworks), Microsoft 365 (144 checks / 10 frameworks), Sovereign &amp; Custom Clouds (Bleu, GCC High, China, AzureCustom, M365Custom), AWS, GCP, and...</p>
+<div class="nb-bp-card__tags">
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Azure" title="Toggle filter: Azure">Azure</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="AWS" title="Toggle filter: AWS">AWS</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="GCP" title="Toggle filter: GCP">GCP</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="EU Sovereign &amp; On-Prem" title="Toggle filter: EU Sovereign &amp; On-Prem">EU Sovereign &amp; On-Prem</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Kubernetes &amp; CNCF" title="Toggle filter: Kubernetes &amp; CNCF">Kubernetes &amp; CNCF</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Platform &amp; IaC" title="Toggle filter: Platform &amp; IaC">Platform &amp; IaC</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Kubernetes &amp; SRE" title="Toggle filter: Kubernetes &amp; SRE">Kubernetes &amp; SRE</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Security &amp; Governance" title="Toggle filter: Security &amp; Governance">Security &amp; Governance</button>
+</div>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/devsecops/#architectural-blueprint-open-source-multi-cloud-security-posture-with-prowler-azure-microsoft-365-sovereign-clouds-kubernetes-and-maester-pairing">📖 Deep Dive</a>
+<a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_prowler_multicloud_azure_m365_cspm_architecture.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+<a class="nb-bp-card__action" href="https://github.com/prowler-cloud/prowler" target="_blank" rel="noopener noreferrer">🐙 Repo ↗</a>
 </div>
 </div>
 </article>

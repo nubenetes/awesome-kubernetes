@@ -175,9 +175,10 @@
       "gh_license": "Apache-2.0",
       "cncf_status": null,
       "tags": [
-        "[DE FACTO STANDARD]"
+        "[DE FACTO STANDARD]",
+        "[SOVEREIGN-EU]"
       ],
-      "summary": "An industry-standard tool for Cloud Security Posture Management (CSPM). It systematically audits multi-cloud infrastructures against CIS benchmarks, GDPR, and PCI-DSS rules, outputting detailed security posture reviews and compliance logs."
+      "summary": "Open-source Apache-2.0 multi-cloud CSPM platform (v5.55+, 15.5k+ stars) delivering 191 Azure checks (25 frameworks including BSI C5, CIS, and ENS) and 144 Microsoft 365 checks (10 frameworks) alongside AWS, GCP, Kubernetes, and sovereign/custom clouds (Bleu, GCC High, China, AzureCustom, M365Custom) with OCSF/SARIF reporting across CLI, local dashboard, self-hosted web app, and GitHub Actions."
     },
     {
       "title": "infosecwriteups.com: How I Discovered Thousands of Open Databases on AWS",
