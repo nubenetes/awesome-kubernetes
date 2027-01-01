@@ -3,17 +3,17 @@ type: curation-hub
 okf_version: "0.3"
 name: "Docker Registries. Quay, Nexus, JFrog Artifactory, Harbor and more"
 dimension: "Engineering Pipeline"
-resource_count: 44
-fresh_2025_2026_count: 12
+resource_count: 43
+fresh_2025_2026_count: 11
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/registries.md"
-description: "Top Registries resources for 2026, AI-ranked: GitHub: Nexus-CLI, Depot: Depot Registry and more — curated Cloud Native tools, guides and references."
+description: "Top Registries resources for 2026, AI-ranked: GitHub: Nexus-CLI, Harbor and more — curated Cloud Native tools, guides and references."
 ---
 # Docker Registries. Quay, Nexus, JFrog Artifactory, Harbor and more
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Engineering%20Pipeline" title="Explore all Engineering Pipeline categories">Engineering Pipeline</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>44</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>12</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>1</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 44 Links ↓</a><a class="v2-intel-v1" href="/v1/registries/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Engineering%20Pipeline" title="Explore all Engineering Pipeline categories">Engineering Pipeline</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>43</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>11</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>1</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 43 Links ↓</a><a class="v2-intel-v1" href="/v1/registries/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 ## Essential Picks
@@ -153,9 +153,6 @@ description: "Top Registries resources for 2026, AI-ranked: GitHub: Nexus-CLI, D
 ### Secops
 
   - **(2020)** [openshift.com: Keep Your Applications Secure With Automatic Rebuilds](https://www.redhat.com/en/blog/keep-your-applications-secure-with-automatic-rebuilds)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Detailed technical guide illustrating how to configure OpenShift's image change triggers and ImageStreams to drive automatic rebuilds of downstream containers when upstream base images update or fix security issues. This methodology tightens SecOps loops, ensuring immediate mitigation of CVEs. It integrates container registry security alerts directly with native cluster build systems.
-## Other Alternatives
-
-  - **(2026)** [Depot: Depot Registry](https://depot.dev/docs/registry/overview) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Hosted private registry (commercial) for container images and other OCI artifacts. It accepts pushes from any tool that uses the Docker CLI, limits access per repository with registry tokens, serves layers from a global CDN, and can copy images straight to another registry with `depot push`.
 ## DevOps Platform Choices
 
   - **(2022)** [jfrog.com: GitHub vs JFrog: Who Can do the Job for DevOps?](https://jfrog.com/blog/github-vs-jfrog-who-can-do-the-job-for-devops)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A comparative analysis evaluating the technical capabilities, package registry performance, and CI/CD tools of GitHub (Actions and Packages) versus JFrog's dedicated artifact management ecosystem. It highlights differences in granular access, performance scalability, and enterprise regulatory support. The article advises when to rely on a hybrid model or dedicated artifact platform.

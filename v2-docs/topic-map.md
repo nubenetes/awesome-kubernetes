@@ -51,7 +51,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <div class="topic-heatmap__row" data-dim="AI">
 <div class="topic-heatmap__dim">AI</div>
 <div class="topic-heatmap__cells">
-<a class="topic-heatcell th-6" href="/ai-agents-mcp/" data-dim="AI" title="AI Agents & MCP — 545 resources"><span class="topic-heatcell__name">AI Agents & MCP</span><span class="topic-heatcell__n">545</span></a>
+<a class="topic-heatcell th-6" href="/ai-agents-mcp/" data-dim="AI" title="AI Agents & MCP — 544 resources"><span class="topic-heatcell__name">AI Agents & MCP</span><span class="topic-heatcell__n">544</span></a>
 <a class="topic-heatcell th-5" href="/mlops/" data-dim="AI" title="MLOps — 154 resources"><span class="topic-heatcell__name">MLOps</span><span class="topic-heatcell__n">154</span></a>
 <a class="topic-heatcell th-5" href="/ai/" data-dim="AI" title="AI — 121 resources"><span class="topic-heatcell__name">AI</span><span class="topic-heatcell__n">121</span></a>
 <a class="topic-heatcell th-4" href="/ai-rag-okf/" data-dim="AI" title="AI RAG & OKF — 61 resources"><span class="topic-heatcell__name">AI RAG & OKF</span><span class="topic-heatcell__n">61</span></a>
@@ -69,7 +69,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <div class="topic-heatmap__row" data-dim="Architectural Foundations">
 <div class="topic-heatmap__dim">Architectural Foundations</div>
 <div class="topic-heatmap__cells">
-<a class="topic-heatcell th-6" href="/kubernetes/" data-dim="Architectural Foundations" title="Kubernetes — 669 resources"><span class="topic-heatcell__name">Kubernetes</span><span class="topic-heatcell__n">669</span></a>
+<a class="topic-heatcell th-6" href="/kubernetes/" data-dim="Architectural Foundations" title="Kubernetes — 668 resources"><span class="topic-heatcell__name">Kubernetes</span><span class="topic-heatcell__n">668</span></a>
 <a class="topic-heatcell th-5" href="/demos/" data-dim="Architectural Foundations" title="Demos — 363 resources"><span class="topic-heatcell__name">Demos</span><span class="topic-heatcell__n">363</span></a>
 <a class="topic-heatcell th-5" href="/git/" data-dim="Architectural Foundations" title="Git — 338 resources"><span class="topic-heatcell__name">Git</span><span class="topic-heatcell__n">338</span></a>
 <a class="topic-heatcell th-5" href="/introduction/" data-dim="Architectural Foundations" title="Introduction — 225 resources"><span class="topic-heatcell__name">Introduction</span><span class="topic-heatcell__n">225</span></a>
@@ -122,7 +122,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <div class="topic-heatmap__dim">Cloud Providers (Hyperscalers)</div>
 <div class="topic-heatmap__cells">
 <a class="topic-heatcell th-6" href="/azure/" data-dim="Cloud Providers (Hyperscalers)" title="Azure — 409 resources"><span class="topic-heatcell__name">Azure</span><span class="topic-heatcell__n">409</span></a>
-<a class="topic-heatcell th-6" href="/aws/" data-dim="Cloud Providers (Hyperscalers)" title="AWS — 402 resources"><span class="topic-heatcell__name">AWS</span><span class="topic-heatcell__n">402</span></a>
+<a class="topic-heatcell th-6" href="/aws/" data-dim="Cloud Providers (Hyperscalers)" title="AWS — 401 resources"><span class="topic-heatcell__name">AWS</span><span class="topic-heatcell__n">401</span></a>
 <a class="topic-heatcell th-5" href="/managed-kubernetes-in-public-cloud/" data-dim="Cloud Providers (Hyperscalers)" title="Managed Kubernetes (Public Cloud) — 250 resources"><span class="topic-heatcell__name">Managed Kubernetes (Public Cloud)</span><span class="topic-heatcell__n">250</span></a>
 <a class="topic-heatcell th-5" href="/aws-newfeatures/" data-dim="Cloud Providers (Hyperscalers)" title="AWS New Features — 136 resources"><span class="topic-heatcell__name">AWS New Features</span><span class="topic-heatcell__n">136</span></a>
 <a class="topic-heatcell th-4" href="/aws-security/" data-dim="Cloud Providers (Hyperscalers)" title="AWS Security — 88 resources"><span class="topic-heatcell__name">AWS Security</span><span class="topic-heatcell__n">88</span></a>
@@ -198,7 +198,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <div class="topic-heatmap__cells">
 <a class="topic-heatcell th-6" href="/kubernetes-tools/" data-dim="The Container Stack" title="Kubernetes Tools — 647 resources"><span class="topic-heatcell__name">Kubernetes Tools</span><span class="topic-heatcell__n">647</span></a>
 <a class="topic-heatcell th-5" href="/ocp4/" data-dim="The Container Stack" title="OCP 4 — 193 resources"><span class="topic-heatcell__name">OCP 4</span><span class="topic-heatcell__n">193</span></a>
-<a class="topic-heatcell th-5" href="/docker/" data-dim="The Container Stack" title="Docker — 180 resources"><span class="topic-heatcell__name">Docker</span><span class="topic-heatcell__n">180</span></a>
+<a class="topic-heatcell th-5" href="/docker/" data-dim="The Container Stack" title="Docker — 179 resources"><span class="topic-heatcell__name">Docker</span><span class="topic-heatcell__n">179</span></a>
 <a class="topic-heatcell th-5" href="/kubernetes-operators-controllers/" data-dim="The Container Stack" title="Kubernetes Operators & Controllers — 140 resources"><span class="topic-heatcell__name">Kubernetes Operators & Controllers</span><span class="topic-heatcell__n">140</span></a>
 <a class="topic-heatcell th-4" href="/helm/" data-dim="The Container Stack" title="Helm — 97 resources"><span class="topic-heatcell__name">Helm</span><span class="topic-heatcell__n">97</span></a>
 <a class="topic-heatcell th-4" href="/kubernetes-storage/" data-dim="The Container Stack" title="Kubernetes Storage — 81 resources"><span class="topic-heatcell__name">Kubernetes Storage</span><span class="topic-heatcell__n">81</span></a>
@@ -212,7 +212,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <a class="topic-heatcell th-4" href="/kubernetes-autoscaling/" data-dim="The Container Stack" title="Kubernetes Autoscaling — 68 resources"><span class="topic-heatcell__name">Kubernetes Autoscaling</span><span class="topic-heatcell__n">68</span></a>
 <a class="topic-heatcell th-4" href="/serverless/" data-dim="The Container Stack" title="Serverless — 63 resources"><span class="topic-heatcell__name">Serverless</span><span class="topic-heatcell__n">63</span></a>
 <a class="topic-heatcell th-4" href="/rancher/" data-dim="The Container Stack" title="Rancher — 56 resources"><span class="topic-heatcell__name">Rancher</span><span class="topic-heatcell__n">56</span></a>
-<a class="topic-heatcell th-4" href="/kubernetes-tutorials/" data-dim="The Container Stack" title="Kubernetes Tutorials — 50 resources"><span class="topic-heatcell__name">Kubernetes Tutorials</span><span class="topic-heatcell__n">50</span></a>
+<a class="topic-heatcell th-4" href="/kubernetes-tutorials/" data-dim="The Container Stack" title="Kubernetes Tutorials — 48 resources"><span class="topic-heatcell__name">Kubernetes Tutorials</span><span class="topic-heatcell__n">48</span></a>
 <a class="topic-heatcell th-4" href="/vmware-exit-virtualization/" data-dim="The Container Stack" title="VMware Exit & Enterprise Virtualization — 42 resources"><span class="topic-heatcell__name">VMware Exit & Enterprise Virtualization</span><span class="topic-heatcell__n">42</span></a>
 <a class="topic-heatcell th-4" href="/kubernetes-backup-migrations/" data-dim="The Container Stack" title="Kubernetes Backup & Migrations — 42 resources"><span class="topic-heatcell__name">Kubernetes Backup & Migrations</span><span class="topic-heatcell__n">42</span></a>
 <a class="topic-heatcell th-4" href="/kubernetes-alternatives/" data-dim="The Container Stack" title="Kubernetes Alternatives — 40 resources"><span class="topic-heatcell__name">Kubernetes Alternatives</span><span class="topic-heatcell__n">40</span></a>
@@ -230,7 +230,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <div class="topic-heatmap__cells">
 <a class="topic-heatcell th-5" href="/message-queue/" data-dim="Data &amp; Advanced Analytics" title="Message Queue — 226 resources"><span class="topic-heatcell__name">Message Queue</span><span class="topic-heatcell__n">226</span></a>
 <a class="topic-heatcell th-5" href="/databases/" data-dim="Data &amp; Advanced Analytics" title="Databases — 148 resources"><span class="topic-heatcell__name">Databases</span><span class="topic-heatcell__n">148</span></a>
-<a class="topic-heatcell th-4" href="/yaml/" data-dim="Data &amp; Advanced Analytics" title="YAML — 72 resources"><span class="topic-heatcell__name">YAML</span><span class="topic-heatcell__n">72</span></a>
+<a class="topic-heatcell th-4" href="/yaml/" data-dim="Data &amp; Advanced Analytics" title="YAML — 71 resources"><span class="topic-heatcell__name">YAML</span><span class="topic-heatcell__n">71</span></a>
 <a class="topic-heatcell th-4" href="/crunchydata/" data-dim="Data &amp; Advanced Analytics" title="Crunchy Data — 62 resources"><span class="topic-heatcell__name">Crunchy Data</span><span class="topic-heatcell__n">62</span></a>
 <a class="topic-heatcell th-3" href="/nosql/" data-dim="Data &amp; Advanced Analytics" title="NoSQL — 35 resources"><span class="topic-heatcell__name">NoSQL</span><span class="topic-heatcell__n">35</span></a>
 <a class="topic-heatcell th-3" href="/lakehouse-data-platforms/" data-dim="Data &amp; Advanced Analytics" title="Cloud Data Platforms & Open Lakehouse — 26 resources"><span class="topic-heatcell__name">Cloud Data Platforms & Open Lakehouse</span><span class="topic-heatcell__n">26</span></a>
@@ -244,10 +244,10 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <a class="topic-heatcell th-5" href="/jenkins/" data-dim="Engineering Pipeline" title="Jenkins — 313 resources"><span class="topic-heatcell__name">Jenkins</span><span class="topic-heatcell__n">313</span></a>
 <a class="topic-heatcell th-5" href="/gitops/" data-dim="Engineering Pipeline" title="GitOps — 122 resources"><span class="topic-heatcell__name">GitOps</span><span class="topic-heatcell__n">122</span></a>
 <a class="topic-heatcell th-5" href="/cicd/" data-dim="Engineering Pipeline" title="CI/CD — 117 resources"><span class="topic-heatcell__name">CI/CD</span><span class="topic-heatcell__n">117</span></a>
-<a class="topic-heatcell th-4" href="/jenkins-alternatives/" data-dim="Engineering Pipeline" title="Jenkins Alternatives — 87 resources"><span class="topic-heatcell__name">Jenkins Alternatives</span><span class="topic-heatcell__n">87</span></a>
+<a class="topic-heatcell th-4" href="/jenkins-alternatives/" data-dim="Engineering Pipeline" title="Jenkins Alternatives — 86 resources"><span class="topic-heatcell__name">Jenkins Alternatives</span><span class="topic-heatcell__n">86</span></a>
 <a class="topic-heatcell th-4" href="/argo/" data-dim="Engineering Pipeline" title="Argo — 62 resources"><span class="topic-heatcell__name">Argo</span><span class="topic-heatcell__n">62</span></a>
 <a class="topic-heatcell th-4" href="/openshift-pipelines/" data-dim="Engineering Pipeline" title="OpenShift Pipelines — 45 resources"><span class="topic-heatcell__name">OpenShift Pipelines</span><span class="topic-heatcell__n">45</span></a>
-<a class="topic-heatcell th-4" href="/registries/" data-dim="Engineering Pipeline" title="Registries — 44 resources"><span class="topic-heatcell__name">Registries</span><span class="topic-heatcell__n">44</span></a>
+<a class="topic-heatcell th-4" href="/registries/" data-dim="Engineering Pipeline" title="Registries — 43 resources"><span class="topic-heatcell__name">Registries</span><span class="topic-heatcell__n">43</span></a>
 <a class="topic-heatcell th-3" href="/cicd-kubernetes-plugins/" data-dim="Engineering Pipeline" title="CI/CD Kubernetes Plugins — 33 resources"><span class="topic-heatcell__name">CI/CD Kubernetes Plugins</span><span class="topic-heatcell__n">33</span></a>
 <a class="topic-heatcell th-3" href="/flux/" data-dim="Engineering Pipeline" title="Flux — 27 resources"><span class="topic-heatcell__name">Flux</span><span class="topic-heatcell__n">27</span></a>
 <a class="topic-heatcell th-3" href="/tekton/" data-dim="Engineering Pipeline" title="Tekton — 16 resources"><span class="topic-heatcell__name">Tekton</span><span class="topic-heatcell__n">16</span></a>
@@ -306,7 +306,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 ## AI
 
 - **[Open-Source Agentic AI Stack](./agentic-ai-stack.md)** <span class="topic-count">24</span>
-- **[AI Agents & MCP](./ai-agents-mcp.md)** <span class="topic-count">545</span>
+- **[AI Agents & MCP](./ai-agents-mcp.md)** <span class="topic-count">544</span>
 - **[AI Engineering: App Frameworks](./ai-eng-app-frameworks.md)** <span class="topic-count">7</span>
 - **[AI Engineering: Core AI & Models](./ai-eng-core-stack.md)** <span class="topic-count">13</span>
 - **[AI Engineering: Cloud & Kubernetes](./ai-eng-infra-cloud.md)** <span class="topic-count">53</span>
@@ -333,7 +333,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 - **[FAQ](./faq.md)** <span class="topic-count">21</span>
 - **[Git](./git.md)** <span class="topic-count">338</span>
 - **[Introduction](./introduction.md)** <span class="topic-count">225</span>
-- **[Kubernetes](./kubernetes.md)** <span class="topic-count">669</span>
+- **[Kubernetes](./kubernetes.md)** <span class="topic-count">668</span>
 - **[Linux](./linux.md)** <span class="topic-count">201</span>
 - **[Matrix Table](./matrix-table.md)** <span class="topic-count">4</span>
 - **[Other Awesome Lists](./other-awesome-lists.md)** <span class="topic-count">122</span>
@@ -402,7 +402,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 - **[AWS Storage](./aws-storage.md)** <span class="topic-count">26</span>
 - **[AWS Tools & Scripts](./aws-tools-scripts.md)** <span class="topic-count">45</span>
 - **[AWS Training](./aws-training.md)** <span class="topic-count">17</span>
-- **[AWS](./aws.md)** <span class="topic-count">402</span>
+- **[AWS](./aws.md)** <span class="topic-count">401</span>
 - **[Azure](./azure.md)** <span class="topic-count">409</span>
 - **[Cloud Asset Inventory](./cloud-asset-inventory.md)** <span class="topic-count">11</span>
 - **[DigitalOcean](./digitalocean.md)** <span class="topic-count">12</span>
@@ -467,7 +467,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 ## The Container Stack
 
 - **[Container Managers](./container-managers.md)** <span class="topic-count">78</span>
-- **[Docker](./docker.md)** <span class="topic-count">180</span>
+- **[Docker](./docker.md)** <span class="topic-count">179</span>
 - **[Helm](./helm.md)** <span class="topic-count">97</span>
 - **[kubectl Commands](./kubectl-commands.md)** <span class="topic-count">38</span>
 - **[Kubernetes Alternatives](./kubernetes-alternatives.md)** <span class="topic-count">40</span>
@@ -483,7 +483,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 - **[Kubernetes Storage](./kubernetes-storage.md)** <span class="topic-count">81</span>
 - **[Kubernetes Tools](./kubernetes-tools.md)** <span class="topic-count">647</span>
 - **[Kubernetes Troubleshooting](./kubernetes-troubleshooting.md)** <span class="topic-count">80</span>
-- **[Kubernetes Tutorials](./kubernetes-tutorials.md)** <span class="topic-count">50</span>
+- **[Kubernetes Tutorials](./kubernetes-tutorials.md)** <span class="topic-count">48</span>
 - **[NoOps](./noops.md)** <span class="topic-count">6</span>
 - **[Nutanix Cloud Platform, AHV & NKP](./nutanix.md)** <span class="topic-count">19</span>
 - **[OCP 3](./ocp3.md)** <span class="topic-count">32</span>
@@ -507,7 +507,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 - **[Message Queue](./message-queue.md)** <span class="topic-count">226</span>
 - **[NoSQL](./nosql.md)** <span class="topic-count">35</span>
 - **[Snowflake AI Data Cloud](./snowflake.md)** <span class="topic-count">14</span>
-- **[YAML](./yaml.md)** <span class="topic-count">72</span>
+- **[YAML](./yaml.md)** <span class="topic-count">71</span>
 
 </section>
 
@@ -520,11 +520,11 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 - **[CI/CD](./cicd.md)** <span class="topic-count">117</span>
 - **[Flux](./flux.md)** <span class="topic-count">27</span>
 - **[GitOps](./gitops.md)** <span class="topic-count">122</span>
-- **[Jenkins Alternatives](./jenkins-alternatives.md)** <span class="topic-count">87</span>
+- **[Jenkins Alternatives](./jenkins-alternatives.md)** <span class="topic-count">86</span>
 - **[Jenkins](./jenkins.md)** <span class="topic-count">313</span>
 - **[Keptn](./keptn.md)** <span class="topic-count">9</span>
 - **[OpenShift Pipelines](./openshift-pipelines.md)** <span class="topic-count">45</span>
-- **[Registries](./registries.md)** <span class="topic-count">44</span>
+- **[Registries](./registries.md)** <span class="topic-count">43</span>
 - **[SonarQube](./sonarqube.md)** <span class="topic-count">14</span>
 - **[Tekton](./tekton.md)** <span class="topic-count">16</span>
 

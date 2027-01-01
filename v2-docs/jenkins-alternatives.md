@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Jenkins Alternatives for Continuous Integration and Continuous Deployment"
 dimension: "Engineering Pipeline"
-resource_count: 87
-fresh_2025_2026_count: 48
+resource_count: 86
+fresh_2025_2026_count: 47
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/jenkins-alternatives.md"
@@ -13,7 +13,7 @@ description: "Top Jenkins Alternatives resources for 2026, AI-ranked: kubeflow, 
 # Jenkins Alternatives for Continuous Integration and Continuous Deployment
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Engineering%20Pipeline" title="Explore all Engineering Pipeline categories">Engineering Pipeline</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>87</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>48</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 87 Links ↓</a><a class="v2-intel-v1" href="/v1/jenkins-alternatives/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Engineering%20Pipeline" title="Explore all Engineering Pipeline categories">Engineering Pipeline</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>86</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>47</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 86 Links ↓</a><a class="v2-intel-v1" href="/v1/jenkins-alternatives/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 ## Essential Picks
@@ -219,10 +219,6 @@ description: "Top Jenkins Alternatives resources for 2026, AI-ranked: kubeflow, 
 
   - **(2026)** [harness.io: AutoStopping Rules For Kubernetes Clusters](https://www.harness.io/blog/cloud-autostopping-complements-kubernetes-cluster-autoscaling-cost-savings) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Harness Intelligent Cloud AutoStopping Rules help manage your resources automatically to make sure that they run only when used, never when idle.
   - [GitLab CI](https://dzone.com/articles/gitlab-ci-with-docker-environment-variable-quirks)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for GitLab CI covering Alternatives in Jenkins Alternatives (dzone.com).
-## Github Actions
-
-  - **(2026)** [Zipline](https://zipline.fast) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Managed Linux x86-64 runners for GitHub Actions (commercial). Each job gets a new virtual machine with its own kernel, deleted when the job ends, and the `runs-on` label sets its size from 2 to 64 vCPU. `actions/cache`, service containers, container jobs and OIDC tokens work without changes to the workflow. Billed by the millisecond of job time at $0.001 per vCPU-minute, so a job costs about 1/5 of what it does on GitHub-hosted runners.
-  - [proandroiddev.com: Improving CI/CD pipeline for Android via Fastlane and GitHub Actions](https://proandroiddev.com/improving-ci-cd-pipeline-for-android-via-fastlane-and-github-actions-a635162d2c53) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for proandroiddev.com: Improving CI/CD pipeline for Android via Fastlane and GitHub Actions covering GitHub Actions in Jenkins Alternatives (proandroiddev.com).
 ## Argocd
 
   - **(2026)** [ArgoCD](https://nubenetes.com/argo) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Declarative GitOps CD for Kubernetes
@@ -249,6 +245,9 @@ description: "Top Jenkins Alternatives resources for 2026, AI-ranked: kubeflow, 
 ## CICD and DevOps
 
   - **(2023)** [harness.io: Migrating CD Jenkins Pipelines To Harness Using Helm](https://www.harness.io/blog/how-to-migrate-off-jenkins-the-road-to-modern-ci-cd) 🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> <span class='md-tag md-tag--secondary'>[GUIDE]</span> — This migration guide details the process of transitioning continuous delivery pipelines from legacy Jenkins servers to Harness, leveraging Helm charts for standardized deployments. It highlights the elimination of imperative pipeline maintenance in favor of declarative, template-driven delivery models. Architectural trade-offs include platform migration friction versus drastically improved deployment velocity and governance. It assists organizations modernizing their CI/CD toolchains.
+## Github Actions
+
+  - [proandroiddev.com: Improving CI/CD pipeline for Android via Fastlane and GitHub Actions](https://proandroiddev.com/improving-ci-cd-pipeline-for-android-via-fastlane-and-github-actions-a635162d2c53) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for proandroiddev.com: Improving CI/CD pipeline for Android via Fastlane and GitHub Actions covering GitHub Actions in Jenkins Alternatives (proandroiddev.com).
 ## Introduction And Comparisons
 
   - [dzone: Jenkins vs GitLab CI: Battle of CI/CD Tools](https://dzone.com/articles/jenkins-vs-gitlab-ci-battle-of-cicd-tools)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: Jenkins vs GitLab CI: Battle of CI/CD Tools covering Introduction and Comparisons in Jenkins Alternatives (dzone.com).

@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Kubernetes Tutorials"
 dimension: "The Container Stack"
-resource_count: 50
-fresh_2025_2026_count: 22
+resource_count: 48
+fresh_2025_2026_count: 20
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-tutorials.md"
@@ -13,7 +13,7 @@ description: "Top Kubernetes Tutorials resources for 2026, AI-ranked: Build Your
 # Kubernetes Tutorials
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=The%20Container%20Stack" title="Explore all The Container Stack categories">The Container Stack</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>50</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>22</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 50 Links ↓</a><a class="v2-intel-v1" href="/v1/kubernetes-tutorials/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=The%20Container%20Stack" title="Explore all The Container Stack categories">The Container Stack</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>48</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>20</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 48 Links ↓</a><a class="v2-intel-v1" href="/v1/kubernetes-tutorials/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 ## Essential Picks
@@ -132,10 +132,6 @@ description: "Top Kubernetes Tutorials resources for 2026, AI-ranked: Build Your
 ## Cloud-native Infrastructure
 
   - **(2024)** [**wardviaene/kubernetes-course**](https://github.com/wardviaene/kubernetes-course) <span class='md-tag md-tag--info'>⭐ 1.7k</span> <span class='md-tag md-tag--info' title='Last GitHub push: 2023-03-17'>🕒 2023</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Accompanying codebase for Ward Viaene's comprehensive Kubernetes course, demonstrating deployments, configurations, microservice communication patterns, and cloud migrations. (Live Grounding: Widely trusted community-backed repository illustrating production-grade YAML configurations).
-## Architectural Foundations
-
-  - **(2026)** [itplaybook.org: Kubernetes Deep Dive](https://itplaybook.org/courses/kubernetes-deep-dive/index.html) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Text course with audio narration in 14 chapters, from cluster architecture and workloads to security, operators, observability and managed Kubernetes. Chapter 1 is free; the rest needs a membership.
-  - [Pods](https://www.educative.io/courses/learn-kubernetes/pods)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for Pods in the Kubernetes Tutorials ecosystem (educative.io).
 ## Platform Engineering
 
 ### Kubernetes Gitops and Packaging
@@ -153,9 +149,9 @@ description: "Top Kubernetes Tutorials resources for 2026, AI-ranked: Build Your
 ## Container Orchestration (1)
 
   - **(2026)** [AKS Labs - Introduction](https://azure-samples.github.io/aks-labs/docs/intro) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[EBPF]</span> — Hands-on, engineer-designed technical playground for AKS configurations. Deep dives into Advanced CNI options, Cilium-driven security schemas, network boundaries, and workload identity bindings.
-## Online Training
+## Architectural Foundations
 
-  - **(2026)** [oncallready.dev: CKA Exam Drilling](https://oncallready.dev/learn/cka-exam-drilling) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Eight lessons and 42 kubectl labs for the Certified Kubernetes Administrator (CKA) exam on a simulated cluster, with three mock exams. Labs are graded on the final state of the cluster. The lessons and the first lab are free; the other labs and the mock exams are paid.
+  - [Pods](https://www.educative.io/courses/learn-kubernetes/pods)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for Pods in the Kubernetes Tutorials ecosystem (educative.io).
 ## Cloud Native Infrastructure
 
   - **(2022)** [Implementing Istio From Start To Finish](https://www.cloudnativedeepdive.com/implementing-istio-from-start-to-finish)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A comprehensive implementation roadmap designed to guide engineering teams through the planning, deployment, and optimization stages of building an enterprise-grade Istio platform from the ground up.

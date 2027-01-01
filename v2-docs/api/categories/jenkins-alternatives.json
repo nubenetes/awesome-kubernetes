@@ -4,16 +4,16 @@
   "title": "Jenkins Alternatives",
   "dimension": "Engineering Pipeline",
   "url": "https://nubenetes.com/jenkins-alternatives/",
-  "resource_count": 87,
-  "fresh_2025_2026_count": 48,
+  "resource_count": 86,
+  "fresh_2025_2026_count": 47,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[DE FACTO STANDARD]",
     "[GUIDE]",
     "[LEGACY]",
-    "[EMERGING]",
     "[CASE STUDY]",
     "[DRP-RESILIENCE]",
+    "[EMERGING]",
     "[ENTERPRISE-STABLE]"
   ],
   "resources": [
@@ -226,19 +226,6 @@
         "[EMERGING]"
       ],
       "summary": "Harness Intelligent Cloud AutoStopping Rules help manage your resources automatically to make sure that they run only when used, never when idle."
-    },
-    {
-      "title": "Zipline",
-      "url": "https://zipline.fast",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]"
-      ],
-      "summary": "Managed Linux x86-64 runners for GitHub Actions (commercial). Each job gets a new virtual machine with its own kernel, deleted when the job ends, and the `runs-on` label sets its size from 2 to 64 vCPU. `actions/cache`, service containers, container jobs and OIDC tokens work without changes to the workflow. Billed by the millisecond of job time at $0.001 per vCPU-minute, so a job costs about 1/5 of what it does on GitHub-hosted runners."
     },
     {
       "title": "harness.io: Migrating CD Jenkins Pipelines To Harness Using Helm",
@@ -670,6 +657,19 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "The official Terraform provider for managing Octopus Deploy resources. Enables infrastructure teams to programmatically construct projects, target deployment environments, tenants, and target resources."
+    },
+    {
+      "title": "shuttleOps",
+      "url": "https://www.shuttleops.io",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[LEGACY]"
+      ],
+      "summary": "A no-code cloud delivery platform engineered to streamline application builds and deployments. It has largely exited the market or pivoted, leaving it as a legacy reference for visual-oriented deployment orchestrators."
     }
   ]
 }

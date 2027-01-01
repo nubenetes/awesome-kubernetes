@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Kubernetes"
 dimension: "Architectural Foundations"
-resource_count: 669
-fresh_2025_2026_count: 112
+resource_count: 668
+fresh_2025_2026_count: 111
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes.md"
@@ -15,7 +15,7 @@ search:
 # Kubernetes
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Architectural%20Foundations" title="Explore all Architectural Foundations categories">Architectural Foundations</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>669</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>112</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>5</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-breaking-down-kubernetes-v138-stable-the-12-core-primitives-modern-upgrades-and-when-to-skip-kubernetes">📐 2 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 669 Links ↓</a><a class="v2-intel-v1" href="/v1/kubernetes/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Architectural%20Foundations" title="Explore all Architectural Foundations categories">Architectural Foundations</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>668</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>111</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>5</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-breaking-down-kubernetes-v138-stable-the-12-core-primitives-modern-upgrades-and-when-to-skip-kubernetes">📐 2 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 668 Links ↓</a><a class="v2-intel-v1" href="/v1/kubernetes/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="/videos/cloud-native/#azure-kubernetes-service-aks-for-it-admins">AKS for IT Admins (36 Eps · MS Learn)</a> · <a href="https://www.youtube.com/playlist?list=PLfL-UbeVCZqs">VMs &amp; Docker to K8s FinOps (28-Part)</a> · <a href="https://www.youtube.com/playlist?list=PLcgcGU_pGpv8">Multi-Distro Kubernetes &amp; Ingress</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
@@ -1596,11 +1596,6 @@ spec:
   - **(2026)** [pixelstech.net: Build a Kubectl Plugin from Scratch](https://www.pixelstech.net/article/1606901393-build-a-kubectl-plugin-from-scratch) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — pixelstech.net: Build a Kubectl Plugin from Scratch: Curated technical resource in Kubernetes.
   - [faun.pub: Spying on Kubernetes Pods with kubespy](https://faun.pub/spying-on-kubernetes-pods-with-kubespy-3043a3ed044b) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for faun.pub: Spying on Kubernetes Pods with kubespy covering Kubectl Plugins in Kubernetes (faun.pub).
   - [itnext.io: 6 kubectl plugins you must try](https://itnext.io/6-kubectl-plugins-you-must-try-1411dcbcf950) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnext.io: 6 kubectl plugins you must try covering Kubectl Plugins in Kubernetes (itnext.io).
-## Kubernetes Jobs And Cron Jobs
-
-  - **(2026)** [jarbaslabs.dev: Kubernetes CronJob Schedule & Timezone Checker](https://jarbaslabs.dev/cron/kubernetes-cronjob) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Browser-only checker for a CronJob spec.schedule: lets you pick an IANA spec.timeZone, lists the next 10 runs, flags CRON_TZ/TZ prefixes in the schedule (not supported) and outputs the CronJob YAML.
-  - [blog.devgenius.io: K8s — Why Use Job Instead of Pod Directly?](https://blog.devgenius.io/k8s-why-use-job-instead-of-pod-directly-48cf4e24a0df) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.devgenius.io: K8s — Why Use Job Instead of Pod Directly? covering Kubernetes Jobs and Cron Jobs in Kubernetes (blog.devgenius.io).
-  - [blog.devops.dev: Understanding Jobs and CronJobs in Kubernetes](https://blog.devops.dev/understanding-jobs-and-cronjobs-in-kubernetes-9db379562da) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.devops.dev: Understanding Jobs and CronJobs in Kubernetes covering Kubernetes Jobs and Cron Jobs in Kubernetes (blog.devops.dev).
 ## Application Delivery
 
 ### Core Mechanics
@@ -1829,6 +1824,10 @@ spec:
 
   - [itnexst.io: Docker and Kubernetes — root vs. privileged](https://itnext.io/docker-and-kubernetes-root-vs-privileged-9d2a37453dec) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for itnexst.io: Docker and Kubernetes — root vs. privileged covering Docker and Kubernetes in Kubernetes (itnext.io).
   - [containerjournal.com: Best of 2020: How Docker and Kubernetes Work Together](https://cloudnativenow.com/topics/cloudnativedevelopment/how-docker-and-kubernetes-work-together)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for containerjournal.com: Best of 2020: How Docker and Kubernetes Work Together covering Docker and Kubernetes in Kubernetes (cloudnativenow.com).
+## Kubernetes Jobs And Cron Jobs
+
+  - [blog.devgenius.io: K8s — Why Use Job Instead of Pod Directly?](https://blog.devgenius.io/k8s-why-use-job-instead-of-pod-directly-48cf4e24a0df) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.devgenius.io: K8s — Why Use Job Instead of Pod Directly? covering Kubernetes Jobs and Cron Jobs in Kubernetes (blog.devgenius.io).
+  - [blog.devops.dev: Understanding Jobs and CronJobs in Kubernetes](https://blog.devops.dev/understanding-jobs-and-cronjobs-in-kubernetes-9db379562da) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.devops.dev: Understanding Jobs and CronJobs in Kubernetes covering Kubernetes Jobs and Cron Jobs in Kubernetes (blog.devops.dev).
 ## Kubernetes Secrets
 
   - [faun.pub: Encrypting Kubernetes Secrets at Rest](https://faun.pub/encrypting-kubernetes-secrets-at-rest-1b835e228c6a) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for faun.pub: Encrypting Kubernetes Secrets at Rest covering Kubernetes Secrets in Kubernetes (faun.pub).

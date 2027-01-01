@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "YAML and JSON. Templating YAML with YAML Processors. Static Checking of Kubernetes YAML Files"
 dimension: "Data & Advanced Analytics"
-resource_count: 72
-fresh_2025_2026_count: 17
+resource_count: 71
+fresh_2025_2026_count: 16
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/yaml.md"
@@ -13,7 +13,7 @@ description: "Top YAML resources for 2026, AI-ranked: Polaris, KubeLinter and mo
 # YAML and JSON. Templating YAML with YAML Processors. Static Checking of Kubernetes YAML Files
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Data%20%26%20Advanced%20Analytics" title="Explore all Data &amp; Advanced Analytics categories">Data &amp; Advanced Analytics</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>72</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>17</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 72 Links ↓</a><a class="v2-intel-v1" href="/v1/yaml/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Data%20%26%20Advanced%20Analytics" title="Explore all Data &amp; Advanced Analytics categories">Data &amp; Advanced Analytics</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>71</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>16</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 71 Links ↓</a><a class="v2-intel-v1" href="/v1/yaml/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 ## Essential Picks
@@ -248,9 +248,6 @@ description: "Top YAML resources for 2026, AI-ranked: Polaris, KubeLinter and mo
 ## Introduction. Templating YAML Files (1)
 
   - **(2026)** [kubernetestutorials.com: Kubernetes : Introduction to YAML 🌟](https://kubernetes.io/docs/concepts/configuration/organize-cluster-access-kubeconfig) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — kubernetestutorials.com: Kubernetes : Introduction to YAML 🌟: Curated technical resource in YAML.
-## YAML Validators (1)
-
-  - **(2026)** [flashjson.dev: Kubernetes YAML Validator](https://flashjson.dev/k8s-yaml-validator) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Browser-based checker for common manifest mistakes: outdated apiVersion, selectors that don't match pod labels, invalid resource quantities and unquoted env values, plus warnings for unpinned images, missing requests or memory limits, and missing probes. Handles multi-document files. It does not validate against the full Kubernetes schema.
 ## Architectural Foundations
 
 ### Git
