@@ -1617,6 +1617,326 @@ console.log(JSON.stringify(result));
         self.assertIn("ai-agents", res2["domOpts"])
         self.assertEqual(res2["domVis"], "1")
 
+    def test_universal_right_sidebar_toc_on_curation_hubs(self):
+        hub_html = """
+        <div class="md-sidebar md-sidebar--primary"><nav class="md-nav md-nav--primary"><ul class="md-nav__list"><li><a href="#sec-a">Mobile TOC</a></li></ul></nav></div>
+        <div class="md-sidebar md-sidebar--secondary"><nav class="md-nav md-nav--secondary"><label class="md-nav__title">On this page</label><ul class="md-nav__list" data-md-component="toc"><li><a href="#old">Old</a></li></ul></nav></div>
+        <h1>Kubernetes</h1>
+        <h2 id="bp-one">Architectural Blueprint: Core Primitives</h2>
+        <h3 id="bp-one-sub">Mental Model</h3>
+        <h2 id="essential-picks">Essential Picks</h2>
+        <div class="v2-top-picks">
+          <article class="v2-pick-card"><div class="v2-pick-card__title">Pick 1</div></article>
+          <article class="v2-pick-card"><div class="v2-pick-card__title">Pick 2</div></article>
+        </div>
+        <div id="curated-resources" class="v2-resources-start"></div>
+        <h2 id="sec-alpha">Platform Engineering</h2>
+        <h3 id="sub-delivery">Application Delivery (1)</h3>
+        <ul>
+          <li><strong>(2026)</strong> <a href="https://example.com/argo">Argo CD</a> <span class="md-tag">[DE FACTO STANDARD]</span></li>
+          <li><strong>(2026)</strong> <a href="https://example.com/flux">Flux CD</a> <span class="md-tag">[CNCF GRADUATED]</span></li>
+        </ul>
+        <h2 id="sec-beta">Networking</h2>
+        <h3 id="sub-ebpf">eBPF Data Planes</h3>
+        <ul>
+          <li><strong>(2025)</strong> <a href="https://example.com/cilium">Cilium</a> <span class="md-tag">[CNCF GRADUATED]</span></li>
+        </ul>
+        <h2 id="sec-gamma">Legacy Ops</h2>
+        <ul>
+          <li><strong>(2020)</strong> <a href="https://example.com/old">Legacy Tool</a> <span class="md-tag">[LEGACY]</span></li>
+        </ul>
+        """
+        res = self._run_node_harness(
+            """
+            const { doc, history, content } = createEnv(
+              "https://nubenetes.com/kubernetes/",
+              """ + json.dumps(hub_html) + """
+            );
+            const secSidebar = doc.querySelector(".md-sidebar--secondary");
+            const secNav = secSidebar.querySelector(".md-nav--secondary");
+            const priSidebar = doc.querySelector(".md-sidebar--primary");
+            const priNav = priSidebar ? priSidebar.querySelector(".md-nav__list") : null;
+            const toc = secNav.querySelector("#nb-page-toc");
+            const mounted = Boolean(toc && secSidebar.classList.contains("nb-bp-sidebar-active"));
+            const nativeSuppressed = secNav.querySelector(".md-nav__title").classList.contains("nb-native-toc-suppressed") &&
+              secNav.querySelector("ul").classList.contains("nb-native-toc-suppressed");
+            const mobileUntouched = !priNav.classList.contains("nb-native-toc-suppressed");
+
+            const zoneLabels = toc.querySelectorAll(".nb-bp-toc__zone-label").map(z => z.children[0].textContent);
+            const bpLink = toc.querySelector('[data-page-toc-link="bp-one"]');
+            const bpShortened = bpLink ? bpLink.textContent : "";
+            const bpStartsCollapsed = !toc.querySelector('[data-page-toc-group="0-0"]').classList.contains("is-open");
+
+            const deliveryLink = toc.querySelector('[data-page-toc-link="sub-delivery"]');
+            const deliveryLabel = deliveryLink ? deliveryLink.querySelector(".nb-bp-toc__cat-label").textContent : "";
+            const firstPostOpen = toc.querySelector('[data-page-toc-group="1-0"]').classList.contains("is-open");
+            const initialTotal = toc.querySelector("#nb-page-toc-total").textContent;
+
+            // Live search narrows to Cilium -> Networking count = 1, Platform Engineering = 0 (.is-zero), Reset visible, Networking auto-opens
+            const searchInput = content.querySelector("#v2-search-input");
+            searchInput.value = "cilium";
+            searchInput.dispatchEvent({ type: "input", target: searchInput });
+            const filteredTotal = toc.querySelector("#nb-page-toc-total").textContent;
+            const alphaZero = toc.querySelector('[data-page-toc-link="sec-alpha"]').classList.contains("is-zero");
+            const betaCount = toc.querySelector('[data-page-toc-link="sec-beta"] .nb-bp-toc__count').textContent;
+            const betaAutoOpen = toc.querySelector('[data-page-toc-group="1-1"]').classList.contains("is-open");
+            const resetVisible = !toc.querySelector("#nb-page-toc-reset").hidden;
+
+            // Clicking hidden Platform Engineering link auto-resets filters and reveals Platform Engineering
+            toc.querySelector('[data-page-toc-link="sec-alpha"]').click();
+            const restoredAfterHiddenClick = toc.querySelector("#nb-page-toc-total").textContent;
+
+            // Sort + Flatten, then clicking a TOC link exits flat view cleanly
+            content.querySelector('.v2-seg-btn[data-sort="newest"]').click();
+            content.querySelector(".v2-flat-toggle").click();
+            const flatActiveBefore = Boolean(content.querySelector(".v2-flat-results-wrap"));
+            toc.querySelector('[data-page-toc-link="sec-beta"]').click();
+            const flatExitedAfterClick = !content.querySelector(".v2-flat-results-wrap");
+
+            // Expand all / Collapse all toggle
+            const expBtn = toc.querySelector("#nb-page-toc-expand");
+            expBtn.click();
+            const allExpandedText = expBtn.textContent;
+            expBtn.click();
+            const allCollapsedText = expBtn.textContent;
+
+            // Reset button in sidebar resets sort/search cleanly
+            toc.querySelector("#nb-page-toc-reset").click();
+            const resetHiddenAfter = toc.querySelector("#nb-page-toc-reset").hidden;
+            const totalAfterReset = toc.querySelector("#nb-page-toc-total").textContent;
+
+            return {
+              mounted, nativeSuppressed, mobileUntouched, zoneLabels, bpShortened, bpStartsCollapsed,
+              deliveryLabel, firstPostOpen, initialTotal, filteredTotal, alphaZero, betaCount,
+              betaAutoOpen, resetVisible, restoredAfterHiddenClick, flatActiveBefore, flatExitedAfterClick,
+              allExpandedText, allCollapsedText, resetHiddenAfter, totalAfterReset
+            };
+            """
+        )
+        self.assertTrue(res["mounted"])
+        self.assertTrue(res["nativeSuppressed"])
+        self.assertTrue(res["mobileUntouched"])
+        self.assertEqual(res["zoneLabels"], ["Architecture & Overview", "Curated Resources"])
+        self.assertIn("📐 Core Primitives", res["bpShortened"])
+        self.assertTrue(res["bpStartsCollapsed"])
+        self.assertEqual(res["deliveryLabel"], "Application Delivery")
+        self.assertTrue(res["firstPostOpen"])
+        self.assertEqual(res["initialTotal"], "4")
+        self.assertEqual(res["filteredTotal"], "1")
+        self.assertTrue(res["alphaZero"])
+        self.assertEqual(res["betaCount"], "1")
+        self.assertTrue(res["betaAutoOpen"])
+        self.assertTrue(res["resetVisible"])
+        self.assertEqual(res["restoredAfterHiddenClick"], "4")
+        self.assertTrue(res["flatActiveBefore"])
+        self.assertTrue(res["flatExitedAfterClick"])
+        self.assertEqual(res["allExpandedText"], "Collapse all")
+        self.assertEqual(res["allCollapsedText"], "Expand all")
+        self.assertTrue(res["resetHiddenAfter"])
+        self.assertEqual(res["totalAfterReset"], "4")
+
+    def test_universal_right_sidebar_toc_on_tags_topic_map_videos_and_digests(self):
+        # 1. /tags/ 2-level grouping by data-tag-kind + click auto-opens <details>
+        tags_html = """
+        <div class="md-sidebar md-sidebar--secondary"><nav class="md-nav md-nav--secondary"></nav></div>
+        <h1>Technical Tags Index</h1>
+        <div class="nb-tags-controls">
+          <input type="search" id="nb-tags-search" />
+          <button type="button" id="nb-tags-clear" hidden>&times;</button>
+          <span id="nb-tags-visible">0</span>
+          <span id="nb-tags-total">0</span>
+          <button type="button" id="nb-tags-reset" hidden>Reset</button>
+          <div class="nb-tags-pills" role="toolbar">
+            <button type="button" class="v2-pill active" data-tag-filter="all" aria-pressed="true"><span class="v2-pill-count">0</span></button>
+            <button type="button" class="v2-pill" data-tag-filter="maturity" aria-pressed="false"><span class="v2-pill-count">0</span></button>
+            <button type="button" class="v2-pill" data-tag-filter="domain" aria-pressed="false"><span class="v2-pill-count">0</span></button>
+            <button type="button" class="v2-pill" data-tag-filter="language" aria-pressed="false"><span class="v2-pill-count">0</span></button>
+          </div>
+        </div>
+        <div id="nb-tags-empty" hidden><button type="button" id="nb-tags-empty-reset">Reset</button></div>
+        <h2>Label Heatmap</h2>
+        <div class="v2-tag-heatmap">
+          <a class="v2-heat-tag" href="#de-facto" data-tag-kind="maturity" data-tag-slug="de-facto">De Facto<span class="v2-heat-n">100</span></a>
+          <a class="v2-heat-tag" href="#ebpf" data-tag-kind="domain" data-tag-slug="ebpf">eBPF<span class="v2-heat-n">84</span></a>
+          <a class="v2-heat-tag" href="#spanish" data-tag-kind="language" data-tag-slug="spanish">Spanish<span class="v2-heat-n">20</span></a>
+        </div>
+        <div class="v2-tag-section" data-tag-kind="maturity" data-tag-slug="de-facto" data-tag-name="de facto"><h2 id="de-facto">De Facto</h2><details><summary>Open</summary><ul><li>Item</li></ul></details></div>
+        <div class="v2-tag-section" data-tag-kind="domain" data-tag-slug="ebpf" data-tag-name="ebpf"><h2 id="ebpf">eBPF</h2><details><summary>Open</summary><ul><li>Item</li></ul></details></div>
+        <div class="v2-tag-section" data-tag-kind="language" data-tag-slug="spanish" data-tag-name="spanish"><h2 id="spanish">Spanish</h2><details><summary>Open</summary><ul><li>Item</li></ul></details></div>
+        """
+        r_tags = self._run_node_harness(
+            """
+            const { doc, content } = createEnv("https://nubenetes.com/tags/", """ + json.dumps(tags_html) + """);
+            const toc = doc.querySelector("#nb-page-toc");
+            const labels = toc.querySelectorAll(".nb-bp-toc__label").map(el => el.textContent);
+            const initTotal = toc.querySelector("#nb-page-toc-total").textContent;
+            const input = content.querySelector("#nb-tags-search");
+            input.value = "ebpf";
+            input.dispatchEvent({ type: "input", target: input });
+            const filteredTotal = toc.querySelector("#nb-page-toc-total").textContent;
+            const resetShown = !toc.querySelector("#nb-page-toc-reset").hidden;
+            toc.querySelector('[data-page-toc-link="ebpf"]').click();
+            const ebpfDetailsOpen = content.querySelector('.v2-tag-section[data-tag-slug="ebpf"] details').open;
+            toc.querySelector("#nb-page-toc-reset").click();
+            const resetTotal = toc.querySelector("#nb-page-toc-total").textContent;
+            return { labels, initTotal, filteredTotal, resetShown, ebpfDetailsOpen, resetTotal };
+            """
+        )
+        self.assertEqual(r_tags["labels"], ["Label Heatmap", "Maturity & Quality", "Technical Domains", "Languages"])
+        self.assertEqual(r_tags["initTotal"], "3")
+        self.assertEqual(r_tags["filteredTotal"], "1")
+        self.assertTrue(r_tags["resetShown"])
+        self.assertTrue(r_tags["ebpfDetailsOpen"])
+        self.assertEqual(r_tags["resetTotal"], "3")
+
+        # 2. /topic-map/ live dimension & category sync
+        tm_html = """
+        <div class="md-sidebar md-sidebar--secondary"><nav class="md-nav md-nav--secondary"></nav></div>
+        <h1>Topic Map</h1>
+        <div class="nb-tm-controls">
+          <input type="search" id="nb-tm-search" />
+          <button type="button" id="nb-tm-clear" hidden>&times;</button>
+          <span id="nb-tm-visible">0</span><span id="nb-tm-total">0</span>
+          <button type="button" id="nb-tm-reset" hidden>Reset</button>
+          <div class="nb-tm-pills" role="toolbar">
+            <button type="button" class="v2-pill active" data-tm-dim="all" aria-pressed="true"><span class="v2-pill-count">0</span></button>
+            <button type="button" class="v2-pill" data-tm-dim="AI" aria-pressed="false"><span class="v2-pill-count">0</span></button>
+          </div>
+        </div>
+        <div id="nb-tm-empty" hidden><button type="button" id="nb-tm-empty-reset">Reset</button></div>
+        <h2>Resource Density Heatmap</h2>
+        <div class="topic-heatmap"><div class="topic-heatmap__row" data-dim="AI"><a class="topic-heatcell" href="/ai/">AI</a></div></div>
+        <h2>Full Category Directory</h2>
+        <div class="topic-map-grid">
+          <section class="topic-map-dim" data-dim="AI"><h2>AI</h2><ul><li><a href="./ai.md">AI</a></li></ul></section>
+          <section class="topic-map-dim" data-dim="Cloud"><h2>Cloud</h2><ul><li><a href="./aws.md">AWS</a></li><li><a href="./azure.md">Azure</a></li></ul></section>
+        </div>
+        """
+        r_tm = self._run_node_harness(
+            """
+            const { doc, content } = createEnv("https://nubenetes.com/topic-map/", """ + json.dumps(tm_html) + """);
+            const toc = doc.querySelector("#nb-page-toc");
+            const initTotal = toc.querySelector("#nb-page-toc-total").textContent;
+            content.querySelector('[data-tm-dim="AI"]').click();
+            const aiTotal = toc.querySelector("#nb-page-toc-total").textContent;
+            const cloudZero = toc.querySelector('[data-page-toc-link="cloud"]').classList.contains("is-zero");
+            toc.querySelector("#nb-page-toc-reset").click();
+            const restored = toc.querySelector("#nb-page-toc-total").textContent;
+            return { initTotal, aiTotal, cloudZero, restored };
+            """
+        )
+        self.assertEqual(r_tm["initTotal"], "3")
+        self.assertEqual(r_tm["aiTotal"], "1")
+        self.assertTrue(r_tm["cloudZero"])
+        self.assertEqual(r_tm["restored"], "3")
+
+        # 3. /videos/ catalog table sync
+        vh_html = """
+        <div class="md-sidebar md-sidebar--secondary"><nav class="md-nav md-nav--secondary"></nav></div>
+        <h1>Agentic Video Hub</h1>
+        <div class="nb-vidhub-controls">
+          <input type="search" id="nb-vidhub-search" />
+          <button type="button" id="nb-vidhub-clear" hidden>&times;</button>
+          <span id="nb-vidhub-visible">0</span><span id="nb-vidhub-total">0</span>
+          <button type="button" id="nb-vidhub-reset" hidden>Reset</button>
+          <div class="nb-vidhub-pill-row" role="toolbar">
+            <button type="button" class="nb-vidhub-pill active" data-vh-filter="all" aria-pressed="true"><span class="v2-pill-count">0</span></button>
+            <button type="button" class="nb-vidhub-pill" data-vh-filter="vendor" aria-pressed="false"><span class="v2-pill-count">0</span></button>
+          </div>
+        </div>
+        <div id="nb-vidhub-empty" hidden><button type="button" id="nb-vidhub-empty-reset">Reset</button></div>
+        <h2>Official Cloud Vendor Video Courses</h2>
+        <table><tr><th>Provider</th><th>Playlist</th></tr><tr><td>Microsoft</td><td><a href="https://www.youtube.com/playlist?list=PL1">AKS</a></td></tr></table>
+        <h2>Official Nubenetes Playlists</h2>
+        <h3>AI Agents</h3>
+        <table><tr><th>Dimension</th><th>Playlist</th></tr><tr><td>MCP</td><td><a href="https://www.youtube.com/playlist?list=PL2">MCP</a></td></tr></table>
+        """
+        r_vh = self._run_node_harness(
+            """
+            const { doc, content } = createEnv("https://nubenetes.com/videos/", """ + json.dumps(vh_html) + """);
+            const toc = doc.querySelector("#nb-page-toc");
+            const initTotal = toc.querySelector("#nb-page-toc-total").textContent;
+            content.querySelector('[data-vh-filter="vendor"]').click();
+            const vendorTotal = toc.querySelector("#nb-page-toc-total").textContent;
+            toc.querySelector("#nb-page-toc-reset").click();
+            const resetTotal = toc.querySelector("#nb-page-toc-total").textContent;
+            return { initTotal, vendorTotal, resetTotal };
+            """
+        )
+        self.assertEqual(r_vh["initTotal"], "2")
+        self.assertEqual(r_vh["vendorTotal"], "1")
+        self.assertEqual(r_vh["resetTotal"], "2")
+
+        # 4. /videos/ai-agents/ chapter links sync & reset subtopic select
+        vd_html = """
+        <div class="md-sidebar md-sidebar--secondary"><nav class="md-nav md-nav--secondary"></nav></div>
+        <h1>AI Agents and MCP</h1>
+        <div id="curated-resources" class="v2-resources-start"></div>
+        <h2 id="chap-ai">AI Engineering</h2>
+        <div id="video-v1" class="v2-video-anchor"></div>
+        <details class="note"><summary>🎬 ⭐ @nubenetes · Video One (5:00)</summary><div class="video-lazy-container" data-video-id="v1" data-channel="nubenetes" data-format="deep-dive" data-duration-sec="300"></div></details>
+        <h2 id="chap-sec">Security</h2>
+        <div id="video-v2" class="v2-video-anchor"></div>
+        <details class="note"><summary>🎬 ⭐ @nubenetes · Video Two (6:00)</summary><div class="video-lazy-container" data-video-id="v2" data-channel="nubenetes" data-format="deep-dive" data-duration-sec="360"></div></details>
+        """
+        r_vd = self._run_node_harness(
+            """
+            const { doc, content } = createEnv("https://nubenetes.com/videos/ai-agents/", """ + json.dumps(vd_html) + """);
+            const toc = doc.querySelector("#nb-page-toc");
+            const heading = toc.querySelector(".nb-bp-toc__heading").textContent;
+            const sel = content.querySelector(".v2-subtopic-select");
+            sel.value = "security";
+            sel.dispatchEvent({ type: "change" });
+            const filteredTotal = toc.querySelector("#nb-page-toc-total").textContent;
+            toc.querySelector('[data-page-toc-link="chap-ai"]').click();
+            const restoredSelect = sel.value;
+            const restoredTotal = toc.querySelector("#nb-page-toc-total").textContent;
+            return { heading, filteredTotal, restoredSelect, restoredTotal };
+            """
+        )
+        self.assertIn("Video Chapters", r_vd["heading"])
+        self.assertEqual(r_vd["filteredTotal"], "1")
+        self.assertEqual(r_vd["restoredSelect"], "all")
+        self.assertEqual(r_vd["restoredTotal"], "2")
+
+        # 5. /tech-digest/ live impact filter sync
+        dg_html = """
+        <div class="md-sidebar md-sidebar--secondary"><nav class="md-nav md-nav--secondary"></nav></div>
+        <h1>Intelligence Digest</h1>
+        <div class="nb-digest-controls">
+          <input type="search" id="nb-digest-search" />
+          <button type="button" id="nb-digest-clear" hidden>&times;</button>
+          <span id="nb-digest-visible">0</span><span id="nb-digest-total">0</span>
+          <button type="button" id="nb-digest-reset" hidden>Reset</button>
+          <div class="nb-digest-pills" role="toolbar">
+            <button type="button" class="v2-pill active" data-digest-impact="all" aria-pressed="true"><span class="v2-pill-count">0</span></button>
+            <button type="button" class="v2-pill" data-digest-impact="critical" aria-pressed="false"><span class="v2-pill-count">0</span></button>
+          </div>
+        </div>
+        <div id="nb-digest-empty" hidden><button type="button" id="nb-digest-empty-reset">Reset</button></div>
+        <h2>Kubernetes</h2>
+        <table><tr><th>Item</th><th>Impact</th></tr><tr><td>CVE Fix</td><td>🔴 Critical</td></tr></table>
+        <h2>AI</h2>
+        <table><tr><th>Item</th><th>Impact</th></tr><tr><td>Minor Note</td><td>Medium</td></tr></table>
+        """
+        r_dg = self._run_node_harness(
+            """
+            const { doc, content } = createEnv("https://nubenetes.com/tech-digest/", """ + json.dumps(dg_html) + """);
+            const toc = doc.querySelector("#nb-page-toc");
+            const initTotal = toc.querySelector("#nb-page-toc-total").textContent;
+            content.querySelector('[data-digest-impact="critical"]').click();
+            const critTotal = toc.querySelector("#nb-page-toc-total").textContent;
+            const aiZero = toc.querySelector('[data-page-toc-link="ai"]').classList.contains("is-zero");
+            toc.querySelector("#nb-page-toc-reset").click();
+            const restored = toc.querySelector("#nb-page-toc-total").textContent;
+            return { initTotal, critTotal, aiZero, restored };
+            """
+        )
+        self.assertEqual(r_dg["initTotal"], "2")
+        self.assertEqual(r_dg["critTotal"], "1")
+        self.assertTrue(r_dg["aiZero"])
+        self.assertEqual(r_dg["restored"], "2")
+
     def test_css_and_js_compatibility_guards(self):
         css = ELITE_CSS.read_text(encoding="utf-8")
         for token in (
@@ -1640,6 +1960,9 @@ console.log(JSON.stringify(result));
             ".nb-digest-controls",
             ".nb-tags-controls",
             ".nb-hub-empty",
+            ".nb-bp-toc__cat-link",
+            ".nb-bp-toc__zone-label",
+            ".nb-native-toc-suppressed",
             ".video-lazy-playlist-bg",
             "overscroll-behavior: contain",
             "@media (pointer: coarse)",
@@ -1660,6 +1983,8 @@ console.log(JSON.stringify(result));
             "initTopicMapFilter",
             "initDigestFilter",
             "initTagsIndexFilter",
+            "initUniversalRightSidebarToc",
+            "nb-page-toc",
             ".v2-resources-start",
             "focusgroup=\"toolbar wrap\"",
         ):

@@ -4820,11 +4820,29 @@ a.v2-intel-chip--cncf:hover {
   border: 1px solid rgba(148, 163, 184, 0.25);
 }
 
-/* Sticky interactive 2-level right-sidebar taxonomy tree on /blueprints/ */
+/* Sticky interactive 2-level right-sidebar taxonomy tree on /blueprints/ and all V2 pages */
+@media screen and (min-width: 60em) {
+  .md-sidebar--secondary.nb-bp-sidebar-active {
+    width: 14.2rem;
+  }
+}
+
 @media screen and (min-width: 76.25em) {
   .md-sidebar--secondary.nb-bp-sidebar-active {
     width: 15.2rem;
   }
+}
+
+.md-sidebar--secondary.nb-bp-sidebar-active .md-sidebar__scrollwrap {
+  overscroll-behavior: contain;
+}
+
+.md-sidebar--secondary.nb-bp-sidebar-active .nb-native-toc-suppressed {
+  display: none !important;
+}
+
+.md-content__inner :is(h2, h3)[id] {
+  scroll-margin-top: 5.2rem;
 }
 
 .nb-bp-track-section {
@@ -4906,6 +4924,27 @@ a.v2-intel-chip--cncf:hover {
   color: var(--md-typeset-a-color);
 }
 
+.nb-bp-toc__zone-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 7px 4px 3px;
+  margin-top: 6px;
+  border-top: 1px solid rgba(148, 163, 184, 0.18);
+  font-size: 0.61rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--md-default-fg-color--light);
+}
+
+.nb-bp-toc__zone-label:first-child {
+  margin-top: 0;
+  border-top: 0;
+  padding-top: 2px;
+}
+
 .nb-bp-toc__tracks {
   scroll-target-group: auto;
   display: flex;
@@ -4917,6 +4956,12 @@ a.v2-intel-chip--cncf:hover {
   display: flex;
   align-items: center;
   gap: 2px;
+}
+
+.nb-bp-toc__spacer {
+  flex: 0 0 20px;
+  width: 20px;
+  height: 24px;
 }
 
 .nb-bp-toc__toggle {
@@ -5003,9 +5048,17 @@ a.v2-intel-chip--cncf:hover {
   margin: 2px 0 6px 14px;
   padding: 0 0 0 8px;
   border-inline-start: 1px solid rgba(148, 163, 184, 0.24);
+  scroll-target-group: auto;
   display: flex;
   flex-direction: column;
   gap: 2px;
+}
+
+.nb-bp-toc__cats--scrollable {
+  max-height: 260px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding-inline-end: 2px;
 }
 
 .nb-bp-toc__cats[hidden] {
@@ -5017,6 +5070,7 @@ a.v2-intel-chip--cncf:hover {
 }
 
 .nb-bp-toc__cat-btn,
+.nb-bp-toc__cat-link,
 .nb-bp-toc__global-cat-btn {
   width: 100%;
   display: flex;
@@ -5032,11 +5086,13 @@ a.v2-intel-chip--cncf:hover {
   font-weight: 500;
   font-family: inherit;
   text-align: left;
+  text-decoration: none;
   cursor: pointer;
   transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease;
 }
 
 .nb-bp-toc__cat-btn:hover,
+.nb-bp-toc__cat-link:hover,
 .nb-bp-toc__global-cat-btn:hover {
   background: rgba(148, 163, 184, 0.1);
   color: var(--md-default-fg-color);
@@ -5044,6 +5100,7 @@ a.v2-intel-chip--cncf:hover {
 
 .nb-bp-toc__cat-btn.is-active,
 .nb-bp-toc__cat-btn[aria-pressed="true"],
+.nb-bp-toc__cat-link:is(:target-current, .is-current, .is-active),
 .nb-bp-toc__global-cat-btn.is-active,
 .nb-bp-toc__global-cat-btn[aria-pressed="true"] {
   border-color: rgba(14, 165, 233, 0.48);
@@ -5053,6 +5110,7 @@ a.v2-intel-chip--cncf:hover {
 }
 
 .nb-bp-toc__cat-btn.is-active .nb-bp-toc__count,
+.nb-bp-toc__cat-link:is(:target-current, .is-current, .is-active) .nb-bp-toc__count,
 .nb-bp-toc__global-cat-btn.is-active .nb-bp-toc__count {
   background: rgba(14, 165, 233, 0.24);
   color: var(--md-typeset-a-color);
@@ -5068,6 +5126,7 @@ a.v2-intel-chip--cncf:hover {
 
 .nb-bp-toc__track-link.is-zero,
 .nb-bp-toc__cat-btn.is-zero,
+.nb-bp-toc__cat-link.is-zero,
 .nb-bp-toc__global-cat-btn.is-zero {
   opacity: 0.4;
 }
@@ -5107,6 +5166,7 @@ a.v2-intel-chip--cncf:hover {
 .nb-bp-toc__toggle:focus-visible,
 .nb-bp-toc__track-link:focus-visible,
 .nb-bp-toc__cat-btn:focus-visible,
+.nb-bp-toc__cat-link:focus-visible,
 .nb-bp-toc__global-cat-btn:focus-visible,
 .nb-bp-toc__tool-btn:focus-visible,
 .nb-bp-toc__all-summary:focus-visible {
@@ -5120,6 +5180,7 @@ a.v2-intel-chip--cncf:hover {
 
 [data-md-color-scheme="slate"] .nb-bp-toc__cat-btn.is-active,
 [data-md-color-scheme="slate"] .nb-bp-toc__cat-btn[aria-pressed="true"],
+[data-md-color-scheme="slate"] .nb-bp-toc__cat-link:is(:target-current, .is-current, .is-active),
 [data-md-color-scheme="slate"] .nb-bp-toc__global-cat-btn.is-active,
 [data-md-color-scheme="slate"] .nb-bp-toc__global-cat-btn[aria-pressed="true"] {
   background: rgba(56, 189, 248, 0.18);
@@ -5131,6 +5192,7 @@ a.v2-intel-chip--cncf:hover {
   .nb-bp-card__cat-chip,
   .nb-bp-card__tag,
   .nb-bp-toc__cat-btn,
+  .nb-bp-toc__cat-link,
   .nb-bp-toc__global-cat-btn,
   .nb-bp-toc__tool-btn {
     min-block-size: 36px;
@@ -5142,6 +5204,7 @@ a.v2-intel-chip--cncf:hover {
   .nb-bp-pill[aria-pressed="true"],
   .nb-bp-empty__btn,
   .nb-bp-toc__cat-btn[aria-pressed="true"],
+  .nb-bp-toc__cat-link:is(:target-current, .is-current, .is-active),
   .nb-bp-toc__global-cat-btn[aria-pressed="true"],
   .nb-bp-toc__tool-btn--reset {
     background: Highlight;

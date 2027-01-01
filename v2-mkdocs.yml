@@ -151,6 +151,7 @@ markdown_extensions:
   - md_in_html
   - toc:
       permalink: true
+      toc_depth: 3
   - pymdownx.tabbed:
       alternate_style: true
   - pymdownx.mark
