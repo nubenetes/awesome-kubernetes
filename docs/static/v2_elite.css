@@ -8172,7 +8172,8 @@ a.nb-start-track__chip:hover {
 }
 
 .nb-advisor-dialog {
-  width: min(38rem, 100dvw);
+  position: fixed;
+  width: min(var(--nb-advisor-w, 46rem), 100dvw);
   max-width: 100dvw;
   height: 100svh;
   max-height: 100svh;
@@ -8183,6 +8184,84 @@ a.nb-start-track__chip:hover {
   background: var(--md-default-bg-color);
   color: var(--md-default-fg-color);
   box-shadow: -12px 0 40px rgba(0, 0, 0, 0.42);
+}
+
+.nb-advisor-dialog.is-expanded {
+  width: min(84rem, 94dvw);
+  height: min(90svh, 58rem);
+  max-height: 92svh;
+  margin: auto;
+  border: 1px solid rgba(56, 189, 248, 0.36);
+  border-radius: 16px;
+  box-shadow: 0 24px 64px rgba(2, 6, 23, 0.62);
+}
+
+@media screen and (max-width: 48em) {
+  .nb-advisor-dialog.is-expanded {
+    width: 100dvw;
+    height: 100svh;
+    max-height: 100svh;
+    border-radius: 0;
+  }
+}
+
+.nb-advisor-resize-handle {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-start: 0;
+  inline-size: 9px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: ew-resize;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+  z-index: 6;
+}
+
+.nb-advisor-resize-handle::after {
+  content: "";
+  position: absolute;
+  inset-block-start: 50%;
+  inset-inline-start: 2px;
+  inline-size: 3px;
+  block-size: 46px;
+  border-radius: 999px;
+  transform: translateY(-50%);
+  background: rgba(148, 163, 184, 0.28);
+  transition: background 0.15s, block-size 0.15s;
+}
+
+.nb-advisor-resize-handle:hover::after,
+.nb-advisor-resize-handle:focus-visible::after,
+.nb-advisor-resize-handle.is-dragging::after {
+  background: rgba(56, 189, 248, 0.92);
+  block-size: 64px;
+}
+
+.nb-advisor-resize-handle:focus-visible {
+  outline: 2px solid var(--md-accent-fg-color);
+  outline-offset: -2px;
+}
+
+.nb-advisor-dialog.is-expanded .nb-advisor-resize-handle {
+  display: none;
+}
+
+@media screen and (max-width: 48em) {
+  .nb-advisor-resize-handle {
+    display: none;
+  }
+}
+
+.nb-advisor-sr-live {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: clip;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 [data-md-color-scheme="slate"] .nb-advisor-dialog {
@@ -8357,10 +8436,14 @@ a.nb-start-track__chip:hover {
 .nb-advisor-messages {
   flex: 1 1 auto;
   overflow-y: auto;
-  padding: 0.9rem 1rem;
+  padding: 0.95rem 1.05rem;
   display: flex;
   flex-direction: column;
-  gap: 0.85rem;
+  gap: 0.9rem;
+  container: advisor-msg / inline-size;
+  position: relative;
+  scrollbar-gutter: stable;
+  overscroll-behavior: contain;
 }
 
 .nb-advisor-welcome {
@@ -8414,11 +8497,175 @@ a.nb-start-track__chip:hover {
   line-height: 1.5;
 }
 
+.nb-advisor-left-col {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  min-inline-size: 0;
+}
+
+.nb-advisor-narrative-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  min-inline-size: 0;
+}
+
+.nb-advisor-narrative-bar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.4rem;
+}
+
+.nb-advisor-clarifiers-host {
+  min-inline-size: 0;
+}
+
+.nb-advisor-copy-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.nb-advisor-copy-btn {
+  min-block-size: 26px;
+  display: inline-flex;
+  align-items: center;
+  padding: 0.14rem 0.52rem;
+  border-radius: 7px;
+  border: 1px solid rgba(148, 163, 184, 0.34);
+  background: rgba(15, 23, 42, 0.08);
+  color: inherit;
+  font-size: 0.65rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.nb-advisor-copy-btn:hover,
+.nb-advisor-copy-btn:focus-visible {
+  border-color: rgba(56, 189, 248, 0.72);
+  background: rgba(56, 189, 248, 0.16);
+  outline: none;
+}
+
+.nb-advisor-copy-tip {
+  font-size: 0.64rem;
+  font-weight: 700;
+  color: #10b981;
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+
+.nb-advisor-copy-btn[data-failed] + .nb-advisor-copy-tip {
+  color: #f59e0b;
+}
+
+.nb-advisor-copy-btn[data-copied] + .nb-advisor-copy-tip,
+.nb-advisor-copy-btn[data-failed] + .nb-advisor-copy-tip {
+  opacity: 1;
+}
+
 .nb-advisor-narrative {
-  padding: 0.7rem 0.85rem;
+  padding: 0.78rem 0.92rem;
   border-radius: 12px;
   border: 1px solid rgba(148, 163, 184, 0.22);
   background: rgba(148, 163, 184, 0.06);
+  min-inline-size: 0;
+}
+
+.nb-advisor-table-wrap {
+  overflow-x: auto;
+  max-inline-size: 100%;
+  margin: 0.55rem 0;
+  border-radius: 8px;
+  border: 1px solid rgba(148, 163, 184, 0.26);
+}
+
+.nb-advisor-table {
+  inline-size: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.74rem;
+}
+
+.nb-advisor-table thead {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 1;
+  background: rgba(30, 41, 59, 0.92);
+  color: #f8fafc;
+}
+
+.nb-advisor-table th,
+.nb-advisor-table td {
+  padding: 0.38rem 0.55rem;
+  text-align: left;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.18);
+  vertical-align: top;
+}
+
+.nb-advisor-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.nb-advisor-codeblock {
+  margin: 0.55rem 0;
+  border-radius: 9px;
+  border: 1px solid rgba(56, 189, 248, 0.26);
+  background: #0b1120;
+  color: #e2e8f0;
+  overflow: clip;
+}
+
+.nb-advisor-codeblock__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.28rem 0.65rem;
+  background: rgba(30, 41, 59, 0.85);
+  border-bottom: 1px solid rgba(148, 163, 184, 0.18);
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: #94a3b8;
+}
+
+.nb-advisor-codeblock .nb-advisor-copy-btn {
+  border-color: rgba(148, 163, 184, 0.38);
+  background: rgba(15, 23, 42, 0.55);
+  color: #e2e8f0;
+}
+
+.nb-advisor-codeblock pre {
+  margin: 0;
+  padding: 0.6rem 0.78rem;
+  overflow-x: auto;
+  font-size: 0.74rem;
+  line-height: 1.45;
+  color: #e2e8f0;
+}
+
+.nb-advisor-scroll-btn {
+  position: relative;
+  margin-block: -2.05rem 0.35rem;
+  align-self: center;
+  z-index: 5;
+  padding: 0.28rem 0.78rem;
+  border-radius: 999px;
+  border: 1px solid rgba(56, 189, 248, 0.65);
+  background: #0f172a;
+  color: #e2e8f0;
+  font-size: 0.68rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+}
+
+.nb-advisor-scroll-btn:hover,
+.nb-advisor-scroll-btn:focus-visible {
+  background: #1e293b;
+  outline: none;
 }
 
 .nb-advisor-md-p,
@@ -8481,12 +8728,51 @@ a.nb-start-track__chip:hover {
 }
 
 .nb-advisor-bp-thumb {
-  width: 78px;
-  height: 52px;
-  object-fit: cover;
+  width: 124px;
+  height: 84px;
+  object-fit: contain;
+  padding: 2px;
+  border: 1px solid rgba(56, 189, 248, 0.22);
   border-radius: 6px;
   flex-shrink: 0;
   background: #0b1120;
+}
+
+@container advisor-msg (inline-size >= 56rem) {
+  .nb-advisor-msg--assistant {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.95fr);
+    gap: 1.1rem;
+    align-items: start;
+  }
+
+  .nb-advisor-cards {
+    position: sticky;
+    inset-block-start: 0;
+    min-inline-size: 0;
+  }
+
+  .nb-advisor-narrative {
+    font-size: 0.86rem;
+    line-height: 1.62;
+    padding: 0.9rem 1.05rem;
+  }
+
+  .nb-advisor-welcome {
+    max-inline-size: 54rem;
+    margin-inline: auto;
+  }
+
+  .nb-advisor-starters {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.55rem;
+  }
+
+  .nb-advisor-bp-thumb {
+    width: 150px;
+    height: 100px;
+  }
 }
 
 .nb-advisor-bp-title {
@@ -8662,7 +8948,10 @@ a.nb-start-track__chip:hover {
   .nb-advisor-icon-btn,
   .nb-advisor-filter-btn,
   .nb-advisor-handoff-btn,
-  .nb-advisor-clarifier-chip {
+  .nb-advisor-clarifier-chip,
+  .nb-advisor-copy-btn,
+  .nb-advisor-expand-btn,
+  .nb-advisor-scroll-btn {
     min-block-size: 38px;
   }
 }
@@ -8673,6 +8962,11 @@ a.nb-start-track__chip:hover {
   .nb-advisor-bp-card,
   .nb-advisor-filter-btn,
   .nb-advisor-handoff-btn,
+  .nb-advisor-copy-btn,
+  .nb-advisor-expand-btn,
+  .nb-advisor-scroll-btn,
+  .nb-advisor-table-wrap,
+  .nb-advisor-codeblock,
   .nb-hero-omnisearch__advisor-btn,
   .nb-advisor-new-btn,
   .nb-advisor-stop-btn,
@@ -8762,6 +9056,33 @@ textarea.nb-advisor-input {
 
 .nb-advisor-md-list--ol {
   list-style-type: decimal;
+}
+
+.nb-advisor-expand-btn {
+  min-block-size: 32px;
+  padding: 0 0.56rem;
+  border-radius: 8px;
+  border: 1px solid rgba(148, 163, 184, 0.34);
+  background: transparent;
+  color: inherit;
+  font-size: 0.68rem;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.nb-advisor-expand-btn:hover,
+.nb-advisor-expand-btn:focus-visible,
+.nb-advisor-expand-btn[aria-pressed="true"] {
+  border-color: rgba(56, 189, 248, 0.8);
+  background: rgba(56, 189, 248, 0.16);
+  outline: none;
+}
+
+@media screen and (max-width: 42em) {
+  .nb-advisor-expand-btn {
+    display: none;
+  }
 }
 
 .nb-advisor-new-btn {

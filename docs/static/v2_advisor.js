@@ -65,6 +65,10 @@
             archiveNote: "Need niche/historical tools?",
             v1Label: "Open V1 Exhaustive Archive",
             copyPrompt: "Copy Grounded Prompt",
+            copyAnswer: "Copy Answer",
+            copyCode: "Copy",
+            copyFailed: "Copy failed",
+            jumpLatest: "Latest",
             copied: "Copied!",
             shareQ: "Share Question",
             linkCopied: "Link Copied!",
@@ -85,6 +89,10 @@
             archiveNote: "¿Buscas herramientas de nicho o históricas?",
             v1Label: "Abrir archivo exhaustivo V1",
             copyPrompt: "Copiar prompt con contexto",
+            copyAnswer: "Copiar respuesta",
+            copyCode: "Copiar",
+            copyFailed: "Error al copiar",
+            jumpLatest: "Ir al final",
             copied: "¡Copiado!",
             shareQ: "Compartir pregunta",
             linkCopied: "¡Enlace copiado!",
@@ -105,6 +113,10 @@
             archiveNote: "Besoin d'outils historiques ou de niche ?",
             v1Label: "Ouvrir l'archive V1",
             copyPrompt: "Copier le prompt enrichi",
+            copyAnswer: "Copier la réponse",
+            copyCode: "Copier",
+            copyFailed: "Échec",
+            jumpLatest: "Dernier",
             copied: "Copié !",
             shareQ: "Partager la question",
             linkCopied: "Lien copié !",
@@ -125,6 +137,10 @@
             archiveNote: "Nischen- oder historische Tools gesucht?",
             v1Label: "V1-Archiv öffnen",
             copyPrompt: "Prompt mit Kontext kopieren",
+            copyAnswer: "Antwort kopieren",
+            copyCode: "Kopieren",
+            copyFailed: "Fehler",
+            jumpLatest: "Nach unten",
             copied: "Kopiert!",
             shareQ: "Frage teilen",
             linkCopied: "Link kopiert!",
@@ -145,6 +161,10 @@
             archiveNote: "Precisa de ferramentas históricas ou de nicho?",
             v1Label: "Abrir arquivo V1",
             copyPrompt: "Copiar prompt com contexto",
+            copyAnswer: "Copiar resposta",
+            copyCode: "Copiar",
+            copyFailed: "Falhou",
+            jumpLatest: "Ir ao final",
             copied: "Copiado!",
             shareQ: "Compartilhar pergunta",
             linkCopied: "Link copiado!",
@@ -165,6 +185,7 @@
         indexPromise: null,
         catCache: new Map(),
         history: [],
+        turns: [],
         filters: {
             boostPage: true,
             prodOnly: false,
@@ -176,10 +197,201 @@
         lastQuery: "",
         lastContext: null,
         busy: false,
+        expanded: false,
+        customWidth: 0,
+        autoScroll: true,
         dialog: null,
         els: {},
         abortCtrl: null
     };
+
+    var SESSION_KEY = "nb_advisor_session_v1";
+    var copyTimers = (typeof WeakMap === "function") ? new WeakMap() : null;
+    var lastCopyAnnouncement = "";
+
+    function safeSessionGet(key) {
+        try {
+            if (typeof window !== "undefined" && window.sessionStorage) {
+                return (window.sessionStorage.getItem(key) || "").trim();
+            }
+        } catch (_) {}
+        return "";
+    }
+
+    function safeSessionSet(key, val) {
+        try {
+            if (typeof window !== "undefined" && window.sessionStorage) {
+                if (val) window.sessionStorage.setItem(key, val);
+                else window.sessionStorage.removeItem(key);
+            }
+        } catch (_) {}
+    }
+
+    function legacyCopyText(text) {
+        try {
+            if (typeof document === "undefined" || typeof document.execCommand !== "function" || !document.body) {
+                return false;
+            }
+            var prev = document.activeElement;
+            var ta = document.createElement("textarea");
+            ta.value = text;
+            ta.setAttribute("readonly", "");
+            ta.style.position = "fixed";
+            ta.style.insetBlockStart = "0";
+            ta.style.opacity = "0";
+            document.body.appendChild(ta);
+            ta.select();
+            var ok = false;
+            try {
+                ok = document.execCommand("copy");
+            } finally {
+                if (ta.parentNode) ta.parentNode.removeChild(ta);
+                if (prev && typeof prev.focus === "function") {
+                    try { prev.focus({ preventScroll: true }); } catch (_) {}
+                }
+            }
+            return ok;
+        } catch (_) {
+            return false;
+        }
+    }
+
+    function reportCopyStatus(btn, tipEl, ok, copiedMsg, failedMsg) {
+        if (copyTimers) {
+            var prevT = copyTimers.get(btn);
+            if (prevT) clearTimeout(prevT);
+        }
+        btn.removeAttribute("data-copied");
+        btn.removeAttribute("data-failed");
+        var msg = ok ? (copiedMsg || "Copied!") : (failedMsg || "Copy failed");
+        if (msg === lastCopyAnnouncement) msg += "\u00A0";
+        lastCopyAnnouncement = msg;
+        btn.setAttribute(ok ? "data-copied" : "data-failed", "");
+        if (tipEl) tipEl.textContent = msg;
+        var tid = setTimeout(function () {
+            btn.removeAttribute("data-copied");
+            btn.removeAttribute("data-failed");
+            if (tipEl) tipEl.textContent = "";
+        }, 1800);
+        if (copyTimers) copyTimers.set(btn, tid);
+    }
+
+    function copyWithStatus(btn, tipEl, text, copiedMsg, failedMsg) {
+        var str = String(text || "");
+        if (!str) return;
+        if (typeof navigator !== "undefined" && navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+            navigator.clipboard.writeText(str).then(function () {
+                reportCopyStatus(btn, tipEl, true, copiedMsg, failedMsg);
+            }).catch(function () {
+                reportCopyStatus(btn, tipEl, legacyCopyText(str), copiedMsg, failedMsg);
+            });
+        } else {
+            reportCopyStatus(btn, tipEl, legacyCopyText(str), copiedMsg, failedMsg);
+        }
+    }
+
+    function announceLive(msg) {
+        if (!state.els.liveRegion) return;
+        state.els.liveRegion.textContent = "";
+        setTimeout(function () {
+            if (state.els.liveRegion) state.els.liveRegion.textContent = String(msg || "");
+        }, 20);
+    }
+
+    function clampPanelWidth(px) {
+        var vw = (typeof window !== "undefined" && window.innerWidth) ? window.innerWidth : 1280;
+        var maxW = Math.max(480, Math.floor(vw * 0.92));
+        var minW = Math.min(560, maxW);
+        return Math.max(minW, Math.min(maxW, Math.round(Number(px) || 736)));
+    }
+
+    function applyPanelWidth(px, persist) {
+        if (!state.dialog) return;
+        if (!px) {
+            state.customWidth = 0;
+            if (state.dialog.style && typeof state.dialog.style.removeProperty === "function") {
+                state.dialog.style.removeProperty("--nb-advisor-w");
+            }
+            if (persist) safeStorageSet("nb_advisor_width", "");
+            return;
+        }
+        var clamped = clampPanelWidth(px);
+        state.customWidth = clamped;
+        if (state.dialog.style && typeof state.dialog.style.setProperty === "function") {
+            state.dialog.style.setProperty("--nb-advisor-w", clamped + "px");
+        }
+        if (persist) safeStorageSet("nb_advisor_width", String(clamped));
+    }
+
+    function setExpandedMode(expanded, announce) {
+        state.expanded = Boolean(expanded);
+        if (state.dialog && state.dialog.classList) {
+            state.dialog.classList.toggle("is-expanded", state.expanded);
+        }
+        if (state.els.expandBtn) {
+            state.els.expandBtn.setAttribute("aria-pressed", state.expanded ? "true" : "false");
+            state.els.expandBtn.textContent = state.expanded ? "⤡ Dock" : "⤢ Studio";
+            state.els.expandBtn.setAttribute(
+                "aria-label",
+                state.expanded ? "Dock AI Architect panel to the right" : "Expand AI Architect into 2-column Studio view"
+            );
+        }
+        safeStorageSet("nb_advisor_expanded", state.expanded ? "1" : "0");
+        if (announce) {
+            announceLive(state.expanded ? "Expanded to 2-column Studio view." : "Docked to side panel view.");
+        }
+    }
+
+    function toggleExpanded() {
+        setExpandedMode(!state.expanded, true);
+    }
+
+    function isNearBottom(el) {
+        if (!el) return true;
+        return (el.scrollHeight - el.scrollTop - el.clientHeight) <= 72;
+    }
+
+    function scrollMessagesIfAllowed(force) {
+        var el = state.els.messages;
+        if (!el) return;
+        if (force || state.autoScroll) {
+            el.scrollTop = el.scrollHeight;
+            state.autoScroll = true;
+            if (state.els.scrollBtn) state.els.scrollBtn.hidden = true;
+        } else if (state.els.scrollBtn) {
+            state.els.scrollBtn.hidden = false;
+        }
+    }
+
+    function compactContextForSession(ctx) {
+        if (!ctx) return { lang: "en", blueprints: [], candidates: [], videos: [], categories: [], clarifiers: [] };
+        return {
+            lang: ctx.lang || "en",
+            blueprints: (ctx.blueprints || []).slice(0, 2),
+            candidates: (ctx.candidates || []).slice(0, 5),
+            videos: (ctx.videos || []).slice(0, 2),
+            categories: (ctx.categories || []).slice(0, 2).map(function (c) {
+                return { slug: c.slug, title: c.title, url: c.url, v1: c.v1 };
+            }),
+            clarifiers: (ctx.clarifiers || []).slice(0, 4)
+        };
+    }
+
+    function persistSession() {
+        try {
+            var payload = {
+                turns: state.turns.slice(-8),
+                history: state.history.slice(-16),
+                lastQuery: state.lastQuery || "",
+                lastContext: state.lastContext ? {
+                    prevQuery: state.lastContext.prevQuery || "",
+                    prevCandidates: (state.lastContext.prevCandidates || []).slice(0, 4)
+                } : null,
+                filters: state.filters
+            };
+            safeSessionSet(SESSION_KEY, JSON.stringify(payload));
+        } catch (_) {}
+    }
 
     function readMeta(name, fallback) {
         try {
@@ -826,20 +1038,129 @@
         }
     }
 
-    function renderSafeMarkdownInto(container, markdownText) {
+    function parseMarkdownTableCells(rowLine) {
+        var trimmed = String(rowLine || "").trim();
+        if (trimmed.startsWith("|")) trimmed = trimmed.slice(1);
+        if (trimmed.endsWith("|")) trimmed = trimmed.slice(0, -1);
+        return trimmed.split("|").map(function (c) { return c.trim(); });
+    }
+
+    function renderSafeMarkdownInto(container, markdownText, langCode) {
         while (container.firstChild) container.removeChild(container.firstChild);
+        var L = LANG_LABELS[langCode || "en"] || LANG_LABELS.en;
         var lines = String(markdownText || "").replace(new RegExp("\\r\\n", "g"), "\n").split("\n");
         var currentList = null;
         var currentListTag = "";
         var orderedRe = new RegExp("^\\d+\\.\\s+");
+        var fenceRe = new RegExp("^```([A-Za-z0-9_+.-]*)\\s*$");
+        var tableSepRe = new RegExp("^\\|?\\s*:?-{2,}:?(?:\\s*\\|\\s*:?-{2,}:?)+\\s*\\|?$");
 
         for (var i = 0; i < lines.length; i += 1) {
-            var line = lines[i].trim();
+            var rawLine = lines[i];
+            var line = rawLine.trim();
+
+            // Fenced code blocks (handles unclosed fences smoothly during live SSE streaming)
+            var fenceMatch = fenceRe.exec(line);
+            if (fenceMatch) {
+                currentList = null;
+                currentListTag = "";
+                var codeLang = fenceMatch[1] || "code";
+                var codeLines = [];
+                var j = i + 1;
+                while (j < lines.length && !lines[j].trim().startsWith("```")) {
+                    codeLines.push(lines[j]);
+                    j += 1;
+                }
+                i = j;
+                var codeWrap = document.createElement("div");
+                codeWrap.className = "nb-advisor-codeblock";
+                var bar = document.createElement("div");
+                bar.className = "nb-advisor-codeblock__bar";
+                var langSpan = document.createElement("span");
+                langSpan.textContent = codeLang;
+                var copyWrap = document.createElement("span");
+                copyWrap.className = "nb-advisor-copy-wrap";
+                var cBtn = document.createElement("button");
+                cBtn.type = "button";
+                cBtn.className = "nb-advisor-copy-btn";
+                cBtn.textContent = L.copyCode || "Copy";
+                var cTip = document.createElement("span");
+                cTip.className = "nb-advisor-copy-tip";
+                if (typeof cTip.setAttribute === "function") cTip.setAttribute("role", "status");
+                var codeText = codeLines.join("\n");
+                if (typeof cBtn.addEventListener === "function") {
+                    (function (btnEl, tipEl, txt) {
+                        btnEl.addEventListener("click", function () {
+                            copyWithStatus(btnEl, tipEl, txt, L.copied, L.copyFailed);
+                        });
+                    })(cBtn, cTip, codeText);
+                }
+                copyWrap.appendChild(cBtn);
+                copyWrap.appendChild(cTip);
+                bar.appendChild(langSpan);
+                bar.appendChild(copyWrap);
+                codeWrap.appendChild(bar);
+                var pre = document.createElement("pre");
+                if (typeof pre.setAttribute === "function") pre.setAttribute("tabindex", "0");
+                var codeEl = document.createElement("code");
+                codeEl.textContent = codeText;
+                pre.appendChild(codeEl);
+                codeWrap.appendChild(pre);
+                container.appendChild(codeWrap);
+                continue;
+            }
+
             if (!line) {
                 currentList = null;
                 currentListTag = "";
                 continue;
             }
+
+            // GFM comparison tables
+            if (line.indexOf("|") !== -1 && (i + 1) < lines.length && tableSepRe.test(lines[i + 1].trim())) {
+                currentList = null;
+                currentListTag = "";
+                var headerCells = parseMarkdownTableCells(line);
+                var tWrap = document.createElement("div");
+                tWrap.className = "nb-advisor-table-wrap";
+                if (typeof tWrap.setAttribute === "function") {
+                    tWrap.setAttribute("tabindex", "0");
+                    tWrap.setAttribute("role", "region");
+                    tWrap.setAttribute("aria-label", "Architecture comparison table");
+                }
+                var tbl = document.createElement("table");
+                tbl.className = "nb-advisor-table";
+                var thead = document.createElement("thead");
+                var htr = document.createElement("tr");
+                for (var hc = 0; hc < headerCells.length; hc += 1) {
+                    var th = document.createElement("th");
+                    if (typeof th.setAttribute === "function") th.setAttribute("scope", "col");
+                    appendInlineMarkdown(th, headerCells[hc]);
+                    htr.appendChild(th);
+                }
+                thead.appendChild(htr);
+                tbl.appendChild(thead);
+
+                var tbody = document.createElement("tbody");
+                var r = i + 2;
+                while (r < lines.length && lines[r].trim() && lines[r].trim().indexOf("|") !== -1) {
+                    var rowCells = parseMarkdownTableCells(lines[r]);
+                    var tr = document.createElement("tr");
+                    for (var tc = 0; tc < headerCells.length; tc += 1) {
+                        var td = document.createElement("td");
+                        appendInlineMarkdown(td, rowCells[tc] || "");
+                        tr.appendChild(td);
+                    }
+                    tbody.appendChild(tr);
+                    r += 1;
+                }
+                i = r - 1;
+                tbl.appendChild(tbody);
+                tWrap.appendChild(tbl);
+                container.appendChild(tWrap);
+                continue;
+            }
+
             if (line.startsWith("> ")) {
                 currentList = null;
                 currentListTag = "";
@@ -1281,23 +1602,120 @@
             handoff.appendChild(ext);
         });
         cardHost.appendChild(handoff);
+    }
 
-        // 5. Clarifying follow-up chips
-        if (ctx.clarifiers && ctx.clarifiers.length > 0) {
-            var cWrap = document.createElement("div");
-            cWrap.className = "nb-advisor-clarifiers";
-            ctx.clarifiers.forEach(function (cText) {
-                var cb = document.createElement("button");
-                cb.type = "button";
-                cb.className = "nb-advisor-clarifier-chip";
-                cb.textContent = "↳ " + cText;
-                cb.addEventListener("click", function () {
-                    submitQuery(cText);
-                });
-                cWrap.appendChild(cb);
+    function renderFollowupChips(clarifiersHost, ctx) {
+        if (!clarifiersHost) return;
+        while (clarifiersHost.firstChild) clarifiersHost.removeChild(clarifiersHost.firstChild);
+        if (!ctx || !ctx.clarifiers || ctx.clarifiers.length === 0) return;
+        var cWrap = document.createElement("div");
+        cWrap.className = "nb-advisor-clarifiers";
+        ctx.clarifiers.forEach(function (cText) {
+            var cb = document.createElement("button");
+            cb.type = "button";
+            cb.className = "nb-advisor-clarifier-chip";
+            cb.textContent = "↳ " + cText;
+            cb.addEventListener("click", function () {
+                submitQuery(cText);
             });
-            cardHost.appendChild(cWrap);
+            cWrap.appendChild(cb);
+        });
+        clarifiersHost.appendChild(cWrap);
+    }
+
+    function buildAssistantTurnDom(L) {
+        var bubble = appendMessageBubble("assistant", "");
+        var leftCol = document.createElement("div");
+        leftCol.className = "nb-advisor-left-col";
+        var narrativeWrap = document.createElement("div");
+        narrativeWrap.className = "nb-advisor-narrative-wrap";
+        var narrativeBar = document.createElement("div");
+        narrativeBar.className = "nb-advisor-narrative-bar";
+        narrativeBar.hidden = true;
+        var copyWrap = document.createElement("span");
+        copyWrap.className = "nb-advisor-copy-wrap";
+        var copyAnsBtn = document.createElement("button");
+        copyAnsBtn.type = "button";
+        copyAnsBtn.className = "nb-advisor-copy-btn";
+        copyAnsBtn.textContent = "📋 " + (L.copyAnswer || "Copy Answer");
+        var copyAnsTip = document.createElement("span");
+        copyAnsTip.className = "nb-advisor-copy-tip";
+        copyAnsTip.setAttribute("role", "status");
+        copyWrap.appendChild(copyAnsBtn);
+        copyWrap.appendChild(copyAnsTip);
+        narrativeBar.appendChild(copyWrap);
+        var narrativeEl = document.createElement("div");
+        narrativeEl.className = "nb-advisor-narrative";
+        narrativeWrap.appendChild(narrativeEl);
+        narrativeWrap.appendChild(narrativeBar);
+        var clarifiersHost = document.createElement("div");
+        clarifiersHost.className = "nb-advisor-clarifiers-host";
+        leftCol.appendChild(narrativeWrap);
+        leftCol.appendChild(clarifiersHost);
+        var cardsHost = document.createElement("div");
+        cardsHost.className = "nb-advisor-cards";
+        bubble.appendChild(leftCol);
+        bubble.appendChild(cardsHost);
+        return {
+            bubble: bubble,
+            narrativeEl: narrativeEl,
+            narrativeBar: narrativeBar,
+            copyAnsBtn: copyAnsBtn,
+            copyAnsTip: copyAnsTip,
+            clarifiersHost: clarifiersHost,
+            cardsHost: cardsHost
+        };
+    }
+
+    function bindCopyAnswer(turnDom, mdText, L) {
+        if (!turnDom || !turnDom.copyAnsBtn || !turnDom.narrativeBar) return;
+        turnDom.copyAnsBtn.textContent = "📋 " + (L.copyAnswer || "Copy Answer");
+        turnDom.copyAnsBtn.onclick = function () {
+            copyWithStatus(turnDom.copyAnsBtn, turnDom.copyAnsTip, mdText, L.copied, L.copyFailed);
+        };
+        turnDom.narrativeBar.hidden = false;
+    }
+
+    function restoreSessionIfPresent() {
+        var raw = safeSessionGet(SESSION_KEY);
+        if (!raw || !state.els.messages) return false;
+        var parsed;
+        try {
+            parsed = JSON.parse(raw);
+        } catch (_) {
+            return false;
         }
+        if (!parsed || !Array.isArray(parsed.turns) || parsed.turns.length === 0) return false;
+        while (state.els.messages.firstChild) state.els.messages.removeChild(state.els.messages.firstChild);
+        state.turns = parsed.turns.slice(-8);
+        state.history = Array.isArray(parsed.history) ? parsed.history.slice(-16) : [];
+        state.lastQuery = String(parsed.lastQuery || "");
+        state.lastContext = parsed.lastContext || null;
+        if (parsed.filters && typeof parsed.filters === "object") {
+            Object.keys(state.filters).forEach(function (k) {
+                if (Object.prototype.hasOwnProperty.call(parsed.filters, k)) {
+                    state.filters[k] = Boolean(parsed.filters[k]);
+                }
+            });
+            updateFilterButtons();
+        }
+        var lastMode = resolveActiveMode();
+        state.turns.forEach(function (t) {
+            if (!t || !t.query) return;
+            var ctx = t.ctx || { lang: "en" };
+            var L = LANG_LABELS[ctx.lang] || LANG_LABELS.en;
+            appendMessageBubble("user", t.query);
+            var dom = buildAssistantTurnDom(L);
+            renderSafeMarkdownInto(dom.narrativeEl, t.cleanMd || "", ctx.lang);
+            bindCopyAnswer(dom, t.cleanMd || "", L);
+            renderFollowupChips(dom.clarifiersHost, ctx);
+            appendResultCards(dom.cardsHost, t.query, ctx);
+            if (t.modeUsed) lastMode = t.modeUsed;
+        });
+        setStatusPill(lastMode);
+        if (state.els.newBtn) state.els.newBtn.hidden = false;
+        scrollMessagesIfAllowed(true);
+        return true;
     }
 
     function appendMessageBubble(role, text) {
@@ -1418,9 +1836,13 @@
             state.abortCtrl.abort();
         }
         state.history = [];
+        state.turns = [];
         state.lastQuery = "";
         state.lastContext = null;
         state.busy = false;
+        state.autoScroll = true;
+        safeSessionSet(SESSION_KEY, "");
+        if (state.els.scrollBtn) state.els.scrollBtn.hidden = true;
         if (state.els.sendBtn) state.els.sendBtn.disabled = false;
         if (state.els.stopBtn) state.els.stopBtn.hidden = true;
         if (state.els.newBtn) state.els.newBtn.hidden = true;
@@ -1451,15 +1873,13 @@
         if (state.els.sendBtn) state.els.sendBtn.disabled = true;
         if (state.els.stopBtn) state.els.stopBtn.hidden = false;
 
+        state.autoScroll = true;
+        if (state.els.scrollBtn) state.els.scrollBtn.hidden = true;
         appendMessageBubble("user", query);
-        var assistantBubble = appendMessageBubble("assistant", "");
-        var narrativeEl = document.createElement("div");
-        narrativeEl.className = "nb-advisor-narrative";
+        var turnDom = buildAssistantTurnDom(LANG_LABELS.en);
+        var narrativeEl = turnDom.narrativeEl;
+        var cardsHost = turnDom.cardsHost;
         narrativeEl.textContent = "🔍 Scanning 171 V2 hubs & 133 blueprints…";
-        assistantBubble.appendChild(narrativeEl);
-        var cardsHost = document.createElement("div");
-        cardsHost.className = "nb-advisor-cards";
-        assistantBubble.appendChild(cardsHost);
 
         if (state.abortCtrl && typeof state.abortCtrl.abort === "function") {
             state.abortCtrl.abort();
@@ -1483,23 +1903,33 @@
                     ctx.clarifiers = parsed.followups;
                 }
                 setStatusPill(modeUsed);
-                renderSafeMarkdownInto(narrativeEl, cleanMd);
+                renderSafeMarkdownInto(narrativeEl, cleanMd, ctx.lang);
+                bindCopyAnswer(turnDom, cleanMd, L);
+                renderFollowupChips(turnDom.clarifiersHost, ctx);
                 appendResultCards(cardsHost, query, ctx);
                 state.history.push({ role: "user", text: query });
                 state.history.push({ role: "assistant", text: cleanMd.slice(0, 800) });
+                state.turns.push({
+                    query: query,
+                    cleanMd: cleanMd,
+                    modeUsed: modeUsed,
+                    ctx: compactContextForSession(ctx)
+                });
+                if (state.turns.length > 8) state.turns = state.turns.slice(-8);
                 state.lastContext = { prevQuery: query, prevCandidates: (ctx.candidates || []).slice(0, 4) };
+                persistSession();
                 state.busy = false;
                 if (state.els.sendBtn) state.els.sendBtn.disabled = false;
                 if (state.els.stopBtn) state.els.stopBtn.hidden = true;
                 if (state.els.newBtn) state.els.newBtn.hidden = false;
-                state.els.messages.scrollTop = state.els.messages.scrollHeight;
+                scrollMessagesIfAllowed(false);
             };
 
             if (byokKey) {
                 return streamFromByokGemini(byokKey, query, ctx, function (delta) {
                     var liveParsed = extractDynamicFollowups(delta);
-                    renderSafeMarkdownInto(narrativeEl, liveParsed.cleanMarkdown);
-                    state.els.messages.scrollTop = state.els.messages.scrollHeight;
+                    renderSafeMarkdownInto(narrativeEl, liveParsed.cleanMarkdown, ctx.lang);
+                    scrollMessagesIfAllowed(false);
                 }, signal).then(function (res) {
                     if (res && res.fullText) finishTurn(res.fullText, "byok");
                     else finishTurn(buildLocalSynthesisMarkdown(query, ctx, ""), "local");
@@ -1518,8 +1948,8 @@
             if (endpoint) {
                 return streamFromWorker(endpoint, query, ctx, function (delta) {
                     var liveParsed = extractDynamicFollowups(delta);
-                    renderSafeMarkdownInto(narrativeEl, liveParsed.cleanMarkdown);
-                    state.els.messages.scrollTop = state.els.messages.scrollHeight;
+                    renderSafeMarkdownInto(narrativeEl, liveParsed.cleanMarkdown, ctx.lang);
+                    scrollMessagesIfAllowed(false);
                 }, signal).then(function (res) {
                     if (res && res.fullText) finishTurn(res.fullText, "edge");
                     else finishTurn(buildLocalSynthesisMarkdown(query, ctx, ""), "local");
@@ -1578,6 +2008,18 @@
         dialog.setAttribute("closedby", "any");
         dialog.setAttribute("aria-labelledby", "nb-advisor-title");
 
+        var resizeHandle = document.createElement("button");
+        resizeHandle.type = "button";
+        resizeHandle.id = "nb-advisor-resize-handle";
+        resizeHandle.className = "nb-advisor-resize-handle";
+        resizeHandle.setAttribute("aria-label", "Resize AI Architect panel. Use Left and Right arrow keys to adjust width. Double-click to reset.");
+        dialog.appendChild(resizeHandle);
+
+        var liveRegion = document.createElement("div");
+        liveRegion.className = "nb-advisor-sr-live";
+        liveRegion.setAttribute("aria-live", "polite");
+        dialog.appendChild(liveRegion);
+
         var header = document.createElement("header");
         header.className = "nb-advisor-header";
 
@@ -1609,6 +2051,16 @@
         newBtn.textContent = "↺ New";
         newBtn.addEventListener("click", resetConversation);
         actions.appendChild(newBtn);
+
+        var expandBtn = document.createElement("button");
+        expandBtn.type = "button";
+        expandBtn.id = "nb-advisor-expand-btn";
+        expandBtn.className = "nb-advisor-expand-btn";
+        expandBtn.setAttribute("aria-pressed", "false");
+        expandBtn.setAttribute("aria-label", "Expand AI Architect into 2-column Studio view");
+        expandBtn.textContent = "⤢ Studio";
+        expandBtn.addEventListener("click", toggleExpanded);
+        actions.appendChild(expandBtn);
 
         var settingsBtn = document.createElement("button");
         settingsBtn.type = "button";
@@ -1718,7 +2170,23 @@
         var messages = document.createElement("div");
         messages.className = "nb-advisor-messages";
         messages.setAttribute("aria-live", "polite");
+        messages.addEventListener("scroll", function () {
+            var near = isNearBottom(messages);
+            state.autoScroll = near;
+            if (near && state.els.scrollBtn) state.els.scrollBtn.hidden = true;
+        });
         dialog.appendChild(messages);
+
+        var scrollBtn = document.createElement("button");
+        scrollBtn.type = "button";
+        scrollBtn.id = "nb-advisor-scroll-bottom";
+        scrollBtn.className = "nb-advisor-scroll-btn";
+        scrollBtn.hidden = true;
+        scrollBtn.textContent = "↓ " + (LANG_LABELS.en.jumpLatest || "Latest");
+        scrollBtn.addEventListener("click", function () {
+            scrollMessagesIfAllowed(true);
+        });
+        dialog.appendChild(scrollBtn);
 
         // Form composer (multi-line textarea: Enter sends, Shift+Enter newline)
         var form = document.createElement("form");
@@ -1792,22 +2260,70 @@
             });
         }
 
+        // Drag-to-resize & keyboard resize on the left edge handle
+        var dragState = { active: false, startX: 0, startW: 0 };
+        resizeHandle.addEventListener("pointerdown", function (event) {
+            if (event.button !== 0 || state.expanded) return;
+            dragState.active = true;
+            dragState.startX = event.clientX;
+            dragState.startW = dialog.getBoundingClientRect().width;
+            resizeHandle.classList.add("is-dragging");
+            if (typeof resizeHandle.setPointerCapture === "function") {
+                try { resizeHandle.setPointerCapture(event.pointerId); } catch (_) {}
+            }
+        });
+        resizeHandle.addEventListener("pointermove", function (event) {
+            if (!dragState.active) return;
+            var delta = dragState.startX - event.clientX;
+            applyPanelWidth(dragState.startW + delta, false);
+        });
+        var endDrag = function () {
+            if (!dragState.active) return;
+            dragState.active = false;
+            resizeHandle.classList.remove("is-dragging");
+            if (state.customWidth) safeStorageSet("nb_advisor_width", String(state.customWidth));
+        };
+        resizeHandle.addEventListener("lostpointercapture", endDrag);
+        resizeHandle.addEventListener("pointerup", endDrag);
+        resizeHandle.addEventListener("pointercancel", endDrag);
+        resizeHandle.addEventListener("dblclick", function () {
+            applyPanelWidth(0, true);
+            announceLive("Panel width reset to default.");
+        });
+        resizeHandle.addEventListener("keydown", function (event) {
+            if (state.expanded) return;
+            if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+                event.preventDefault();
+                var curW = state.customWidth || dialog.getBoundingClientRect().width || 736;
+                var nextW = curW + (event.key === "ArrowLeft" ? 32 : -32);
+                applyPanelWidth(nextW, true);
+            }
+        });
+
         document.body.appendChild(dialog);
         state.dialog = dialog;
         state.els = {
             statusPill: statusPill,
             newBtn: newBtn,
+            expandBtn: expandBtn,
+            liveRegion: liveRegion,
             settingsBtn: settingsBtn,
             settingsPanel: settingsPanel,
             filterBtns: filterBtns,
             messages: messages,
+            scrollBtn: scrollBtn,
             input: input,
             stopBtn: stopBtn,
             sendBtn: sendBtn
         };
+        var savedW = parseInt(safeStorageGet("nb_advisor_width"), 10);
+        if (Number.isFinite(savedW) && savedW >= 480) applyPanelWidth(savedW, false);
+        if (safeStorageGet("nb_advisor_expanded") === "1") setExpandedMode(true, false);
         setStatusPill(resolveActiveMode());
         syncPageContext();
-        renderWelcomeIfEmpty();
+        if (!restoreSessionIfPresent()) {
+            renderWelcomeIfEmpty();
+        }
         return dialog;
     }
 
@@ -1824,6 +2340,7 @@
         var options = opts || {};
         var dialog = ensureDialogBuilt();
         syncPageContext();
+        if (options.expand) setExpandedMode(true, false);
         setStatusPill(resolveActiveMode());
         if (!dialog.open && typeof dialog.showModal === "function") {
             dialog.showModal();
@@ -1846,6 +2363,7 @@
     window.NubenetesAdvisor = {
         open: open,
         close: close,
+        toggleExpanded: toggleExpanded,
         syncPageContext: syncPageContext,
         _retrieveContextForTest: retrieveFromIndex,
         _detectLanguageForTest: detectQueryLanguage,

@@ -3091,6 +3091,19 @@
         window.__v2SlashShortcutBound = true;
         document.addEventListener("keydown", function (e) {
             const keyLower = String(e.key || "").toLowerCase();
+            if ((e.metaKey || e.ctrlKey) && !e.altKey && e.shiftKey && keyLower === "j") {
+                const pathname = (window.location && window.location.pathname) ? String(window.location.pathname) : "/";
+                if (!pathname.startsWith("/v1/")) {
+                    e.preventDefault();
+                    const dlg = document.getElementById("nb-advisor-dialog");
+                    if (dlg && dlg.open && window.NubenetesAdvisor && typeof window.NubenetesAdvisor.toggleExpanded === "function") {
+                        window.NubenetesAdvisor.toggleExpanded();
+                    } else {
+                        openAdvisorWithLazyLoad({ expand: true });
+                    }
+                    return;
+                }
+            }
             if ((e.metaKey || e.ctrlKey) && !e.altKey && (
                 (!e.shiftKey && keyLower === "j") || (e.shiftKey && keyLower === "k")
             )) {
