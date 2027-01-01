@@ -1425,6 +1425,55 @@ def _extract_html_metadata(html_text: str) -> Dict[str, str]:
         }
 
 
+async def _ssrf_request_hook(request: httpx.Request) -> None:
+    ok_hop, reason_hop = _validate_url_ssrf_safe(str(request.url), resolve_dns=True)
+    if not ok_hop:
+        raise httpx.RequestError(f"SSRF blocked: {reason_hop}", request=request)
+
+
+def _build_ssrf_safe_async_client(timeout: float = 12.0) -> httpx.AsyncClient:
+    """Create an httpx.AsyncClient enforcing per-hop DNS/IP SSRF checks on every redirect."""
+    client = httpx.AsyncClient(
+        follow_redirects=True,
+        timeout=timeout,
+        event_hooks={"request": [_ssrf_request_hook]},
+    )
+    client._nubenetes_ssrf_guarded = True  # type: ignore[attr-defined]
+    return client
+
+
+COMMERCIAL_PAYWALL_ADMISSION_RE = re.compile(
+    r"(?:"
+    r"\(\s*commercial\s*\)|"
+    r"\b(?:needs|requires)\s+(?:a\s+)?(?:paid|premium|pro)?\s*(?:membership|subscription|license|paid\s+plan)\b|"
+    r"\b(?:other|remaining|rest(?:\s+of\s+the)?)\s+(?:labs?|chapters?|lessons?|exams?|modules?)\b"
+    r"[^.;\n]{0,40}\b(?:are|require|need)\s+(?:paid|a?\s*membership|a?\s*subscription)\b|"
+    r"\bbilled\s+by\s+the\b|"
+    r"\bper\s+vcpu-minute\b|"
+    r"\bfree\s+trial\s+(?:only|available)\b|"
+    r"\bpaid\s+tier\s+required\b"
+    r")",
+    re.IGNORECASE,
+)
+
+
+def check_external_commercial_paywall(candidates: List[Dict[str, Any]]) -> Tuple[bool, List[str]]:
+    """Hold external PRs promoting self-declared commercial/paid/membership-gated web URLs (0 AI tokens)."""
+    reasons: List[str] = []
+    for c in candidates:
+        url = c.get("url", "")
+        if not url or is_exempt_reference_domain(extract_domain_key(url)):
+            continue
+        haystack = f"{c.get('title', '')} {c.get('description', '')}"
+        match = COMMERCIAL_PAYWALL_ADMISSION_RE.search(haystack)
+        if match:
+            reasons.append(
+                f"URL `{url}` self-declares commercial, paid, or membership-gated access "
+                f"(matched `{match.group(0).strip()}`); held open for maintainer review."
+            )
+    return (len(reasons) == 0), reasons
+
+
 async def verify_url_and_extract_ground_truth(
     url: str,
     gh_token: Optional[str] = None,
@@ -1450,7 +1499,8 @@ async def verify_url_and_extract_ground_truth(
     }
 
     owns_client = http_client is None
-    ssrf_ok, ssrf_reason = _validate_url_ssrf_safe(url, resolve_dns=owns_client)
+    enforce_dns = owns_client or bool(getattr(http_client, "_nubenetes_ssrf_guarded", False))
+    ssrf_ok, ssrf_reason = _validate_url_ssrf_safe(url, resolve_dns=enforce_dns)
     if not ssrf_ok:
         return (
             False,
@@ -1458,16 +1508,7 @@ async def verify_url_and_extract_ground_truth(
             ground_truth,
         )
 
-    async def _ssrf_request_hook(request: httpx.Request) -> None:
-        ok_hop, reason_hop = _validate_url_ssrf_safe(str(request.url), resolve_dns=True)
-        if not ok_hop:
-            raise httpx.RequestError(f"SSRF blocked: {reason_hop}", request=request)
-
-    client = http_client or httpx.AsyncClient(
-        follow_redirects=True,
-        timeout=12.0,
-        event_hooks={"request": [_ssrf_request_hook]},
-    )
+    client = http_client or _build_ssrf_safe_async_client(timeout=12.0)
 
     try:
         # 1. GitHub API Grounding (if github.com/<owner>/<repo>)
@@ -2839,6 +2880,30 @@ async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "", dr
             result["decision"] = "DECLINED_SEO_FARM"
             return result
 
+        paywall_ok, paywall_reasons = check_external_commercial_paywall(candidates)
+        if not paywall_ok:
+            bullets = "\n".join(f"- {r}" for r in paywall_reasons)
+            notice = _format_policy_enforcement_notice(
+                "NUB-SEC-08",
+                "HELD FOR REVIEW",
+                "; ".join(paywall_reasons),
+                "DO NOT AUTO-MERGE (human or AI agent). External PR promotes a self-declared commercial, paid, or membership-gated product/course (Mandate 63).",
+            )
+            _upsert_pr_comment(
+                pr,
+                f"{notice}\n"
+                f"### 🛡️ Nubenetes Safe PR Gatekeeper: ⏸️ Held for Maintainer Review (Commercial / Paywall Policy)\n\n"
+                f"Thank you @{author_login} for contributing to **Nubenetes**! Automated approval is reserved "
+                f"for open technical documentation and free/open-source references:\n\n"
+                f"{bullets}\n\n"
+                f"*Leaving open for maintainer review (0 AI tokens consumed).*",
+                dry_run=dry_run,
+                head_sha=head_sha,
+            )
+            _sync_labels(repo, pr, HOLD_LABEL, (APPROVED_LABEL, RETRY_LABEL), dry_run=dry_run)
+            result["decision"] = "HELD_COMMERCIAL_PAYWALL"
+            return result
+
     # Zero-Token Pre-Verified Merge Fast-Path (e.g., scheduled/dispatched sweep after fork workflow_run approval)
     if APPROVED_LABEL in current_labels and ((head_sha and evaluated_sha == head_sha) or has_sha_approval):
         log_event(f"[*] PR #{pr.number} already verified at SHA {head_sha[:8]}; completing 0-token merge...")
@@ -2868,7 +2933,7 @@ async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "", dr
 
     # Gate 2: Zero-token live URL & GitHub metadata probe
     g2_reasons: List[str] = []
-    async with httpx.AsyncClient(follow_redirects=True, timeout=12.0) as http_client:
+    async with _build_ssrf_safe_async_client(timeout=12.0) as http_client:
         probe_tasks = [
             verify_url_and_extract_ground_truth(c["url"], gh_token=GH_TOKEN, http_client=http_client)
             for c in candidates

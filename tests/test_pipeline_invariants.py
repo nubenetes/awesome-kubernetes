@@ -513,7 +513,8 @@ class TestPipelineInvariants(unittest.TestCase):
         self.assertNotIn("pull_request_target", triggers, "Must use workflow_run rather than pull_request_target")
         self.assertNotIn("pull_request.head.ref", guardian_txt, "Stage 2 must NEVER check out untrusted PR code")
         self.assertIn("ref: master", guardian_txt)
-        self.assertEqual(guardian_yaml.get("permissions", {}).get("models"), "read")
+        self.assertNotIn("models", guardian_yaml.get("permissions", {}))
+        self.assertIn('DISABLE_GITHUB_MODELS: "true"', guardian_txt)
         self.assertEqual(guardian_yaml.get("permissions", {}).get("actions"), "write")
         self.assertIn("gh workflow run", guardian_txt, "07.1 must actively dispatch downstream only on real merge")
 
