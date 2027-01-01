@@ -201,6 +201,7 @@ class TestGeminiRetryResilience(unittest.TestCase):
     def setUp(self):
         gemini_utils.THROTTLED_MODELS.clear()
         gemini_utils.NO_THINKING_CONFIG_MODELS.clear()
+        gemini_utils._MINIMAL_UNSUPPORTED_MODELS.clear()
         gemini_utils._FREE_TIER_COOLDOWN.clear()
         gemini_utils.DISCOVERED_FREE_MODELS.clear()
         gemini_utils._FREE_DISCOVERY_KEY_ID = None
@@ -210,6 +211,7 @@ class TestGeminiRetryResilience(unittest.TestCase):
     def tearDown(self):
         gemini_utils.THROTTLED_MODELS.clear()
         gemini_utils.NO_THINKING_CONFIG_MODELS.clear()
+        gemini_utils._MINIMAL_UNSUPPORTED_MODELS.clear()
         gemini_utils._FREE_TIER_COOLDOWN.clear()
         gemini_utils.DISCOVERED_FREE_MODELS.clear()
         gemini_utils._FREE_DISCOVERY_KEY_ID = None
@@ -745,10 +747,102 @@ class TestGeminiRetryResilience(unittest.TestCase):
         self.assertEqual(len(captured_payloads), 2)
         # Grounding downgraded to empty tools list because cap (5) was already reached
         self.assertEqual(captured_payloads[0]["tools"], [])
-        self.assertEqual(captured_payloads[0]["generationConfig"]["thinkingConfig"]["thinkingBudget"], 0)
+        self.assertEqual(captured_payloads[0]["generationConfig"]["thinkingConfig"], {"thinkingLevel": "LOW"})
         # Second attempt retried without generationConfig and cached model
         self.assertNotIn("generationConfig", captured_payloads[1])
         self.assertIn("gemini-4-hydrogen", gemini_utils.NO_THINKING_CONFIG_MODELS)
+
+    def test_thinking_level_minimal_low_fallback_grounded_free_downgrade_and_null_candidate(self):
+        self.assertEqual(gemini_utils._build_thinking_config("gemini-2.5-flash-lite", 0), {"thinkingBudget": 0})
+        self.assertEqual(gemini_utils._build_thinking_config("gemini-3.5-flash-lite", 0), {"thinkingLevel": "MINIMAL"})
+        self.assertEqual(gemini_utils._build_thinking_config("gemini-helium", 0), {"thinkingLevel": "MINIMAL"})
+        self.assertEqual(gemini_utils._build_thinking_config("gemini-4-hydrogen", 0), {"thinkingLevel": "LOW"})
+        self.assertEqual(gemini_utils._extract_candidate_text({"candidates": [{"content": None, "finishReason": "SAFETY"}]}), "")
+
+        # 1. MINIMAL -> LOW downgrade without stripping thinkingConfig
+        seen_tcfgs = []
+
+        def _post_minimal_400(url, **kwargs):
+            payload = kwargs.get("json", {})
+            tcfg = (payload.get("generationConfig") or {}).get("thinkingConfig")
+            seen_tcfgs.append(tcfg)
+            if tcfg == {"thinkingLevel": "MINIMAL"}:
+                return (400, {"error": {"message": "thinkingLevel MINIMAL is not supported for this model"}})
+            return (200, {"candidates": [{"content": {"parts": [{"text": '[{"ok": true}]'}]}}]})
+
+        res, _ = self._run_call(
+            _post_minimal_400,
+            max_retries=0,
+            prefer_flash=True,
+            catalog_entries=[{"name": "models/gemini-5.0-flash-lite", "inputTokenLimit": 1048576, "outputTokenLimit": 65536}],
+        )
+        self.assertEqual(res, [{"ok": True}])
+        self.assertEqual(seen_tcfgs, [{"thinkingLevel": "MINIMAL"}, {"thinkingLevel": "LOW"}])
+        self.assertIn("gemini-5.0-flash-lite", gemini_utils._MINIMAL_UNSUPPORTED_MODELS)
+        self.assertNotIn("gemini-5.0-flash-lite", gemini_utils.NO_THINKING_CONFIG_MODELS)
+
+        # 2. Grounding cap downgrade happens BEFORE Free-Tier check so downgraded calls run at €0.00
+        gemini_utils.SESSION_TRACKER.reset()
+        gemini_utils.SESSION_TRACKER.grounded_calls = 5
+
+        class _FakeResp:
+            def __init__(self, code, payload):
+                self.status_code = code
+                self._payload = payload
+                self.text = json.dumps(payload)
+
+            def json(self):
+                return self._payload
+
+        class _FakeFreeClient:
+            async def __aenter__(self):
+                return self
+
+            async def __aexit__(self, *args):
+                return False
+
+            async def get(self, url, **kwargs):
+                return _FakeResp(200, {"models": [{"name": "models/gemini-3.5-flash-lite", "supportedGenerationMethods": ["generateContent"], "inputTokenLimit": 1048576}]})
+
+            async def post(self, url, **kwargs):
+                hdrs = kwargs.get("headers") or {}
+                if hdrs.get("x-goog-api-key") == "free_k":
+                    return _FakeResp(200, {"candidates": [{"content": {"parts": [{"text": '{"ok": "free_after_downgrade"}'}]}}], "usageMetadata": {"promptTokenCount": 50, "candidatesTokenCount": 10}})
+                raise AssertionError(f"Paid key should not be hit after grounding downgrade: {url}")
+
+        with patch.dict(os.environ, {"GEMINI_FREE_FIRST": "true", "GEMINI_FREE_PR_KEY": "free_k", "GEMINI_MAX_GROUNDED_CALLS": "5"}, clear=False), \
+             patch.object(gemini_utils, "GEMINI_API_KEYS", ["paid_k"]), \
+             patch.object(gemini_utils, "GEMINI_API_KEYS_DATA", [{"key": "paid_k", "type": "PAY-AS-YOU-GO", "label": "Paid"}]), \
+             patch("src.gemini_utils.httpx.AsyncClient", return_value=_FakeFreeClient()):
+            res_free = asyncio.run(call_gemini_with_retry.__wrapped__("hello", response_format="json", prefer_flash=True, use_grounding=True, role="Curator"))
+        self.assertEqual(res_free, {"ok": "free_after_downgrade"})
+        self.assertEqual(gemini_utils.SESSION_TRACKER.estimated_cost_eur(), 0.0)
+
+        # 3. GEMINI_COST_OPTIMAL=true blocks Frontier escalation on grounded prefer_flash=True calls
+        gemini_utils.SESSION_TRACKER.reset()
+        gemini_utils.THROTTLED_MODELS.clear()
+        attempted_urls = []
+
+        def _post_all_503(url, **kwargs):
+            attempted_urls.append(url)
+            if "gemini-4-carbon" in url:
+                raise AssertionError("GEMINI_COST_OPTIMAL must not escalate grounded prefer_flash calls to gemini-4-carbon")
+            return (503, {})
+
+        with patch.dict(os.environ, {"GEMINI_COST_OPTIMAL": "true", "GEMINI_FREE_FIRST": "false"}, clear=False):
+            with self.assertRaises(gemini_utils.GeminiQuotaExhausted):
+                self._run_call(
+                    _post_all_503,
+                    max_retries=0,
+                    prefer_flash=True,
+                    catalog_entries=[
+                        {"name": "models/gemini-3.5-flash-lite", "inputTokenLimit": 1048576, "outputTokenLimit": 65536},
+                        {"name": "models/gemini-helium", "inputTokenLimit": 1048576, "outputTokenLimit": 65536},
+                        {"name": "models/gemini-4-carbon", "inputTokenLimit": 1048576, "outputTokenLimit": 65536},
+                    ],
+                )
+        self.assertTrue(len(attempted_urls) >= 2)
+        self.assertFalse(any("gemini-4-carbon" in u for u in attempted_urls))
 
     def test_spend_cap_429_fails_fast_with_exit_42_without_sleep(self):
         calls = []

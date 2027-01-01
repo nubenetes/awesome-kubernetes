@@ -709,6 +709,39 @@ class TestPipelineInvariants(unittest.TestCase):
             res = asyncio.run(curator_mod.evaluate_extracted_assets(sample_assets))
         self.assertIsInstance(res, dict)
 
+    def test_get_github_activity_handles_null_license_and_fragments(self):
+        import asyncio
+        from unittest.mock import patch
+        import httpx
+        import src.agentic_curator as curator_mod
+
+        seen = []
+
+        class _FakeClient:
+            async def __aenter__(self):
+                return self
+
+            async def __aexit__(self, *args):
+                return False
+
+            async def get(self, url, headers=None, timeout=10.0):
+                seen.append(url)
+                return httpx.Response(
+                    200,
+                    json={
+                        "stargazers_count": 42,
+                        "pushed_at": "2026-12-15T10:00:00Z",
+                        "license": None,
+                    },
+                )
+
+        with patch("src.agentic_curator.httpx.AsyncClient", return_value=_FakeClient()):
+            meta = asyncio.run(curator_mod._get_github_activity("https://github.com/org/repo.git#readme"))
+        self.assertEqual(seen, ["https://api.github.com/repos/org/repo"])
+        self.assertEqual(meta["gh_stars"], 42)
+        self.assertEqual(meta["gh_pushed"], "2026-12-15T10:00:00Z")
+        self.assertEqual(meta["gh_license"], "N/A")
+
     def test_scoring_mandates_compact_and_debate_guardrails(self):
         import asyncio
         import tempfile

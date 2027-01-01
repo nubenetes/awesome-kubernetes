@@ -33,7 +33,9 @@ def get_best_category_match(suggested: str) -> str:
 async def _get_github_activity(url: str) -> Dict:
     match = re.search(r'github\.com/([^/]+/[^/]+)', url)
     if not match: return {}
-    repo = match.group(1)
+    repo = match.group(1).split('#')[0].split('?')[0].rstrip('/')
+    if repo.endswith(".git"):
+        repo = repo[:-4]
     api_url = f"https://api.github.com/repos/{repo}"
     headers = {"Authorization": f"token {GH_TOKEN}"} if GH_TOKEN else {}
     try:
@@ -41,10 +43,12 @@ async def _get_github_activity(url: str) -> Dict:
             resp = await client.get(api_url, headers=headers, timeout=10.0)
             if resp.status_code == 200:
                 data = resp.json()
+                lic = data.get("license")
+                lic_id = (lic.get("spdx_id") or "N/A") if isinstance(lic, dict) else "N/A"
                 return {
-                    "gh_stars": data.get("stargazers_count"),
+                    "gh_stars": data.get("stargazers_count", 0),
                     "gh_pushed": data.get("pushed_at"),
-                    "gh_license": data.get("license", {}).get("spdx_id", "N/A")
+                    "gh_license": lic_id,
                 }
     except Exception as e:
         log_event(f"[WARN] fetch GitHub activity for {url}: {str(e)[:100]}")
