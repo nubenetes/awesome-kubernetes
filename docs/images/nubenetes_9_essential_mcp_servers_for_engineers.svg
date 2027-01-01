@@ -1,0 +1,290 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" role="img" aria-labelledby="title desc">
+  <title id="title">9 Essential MCP Servers Every Engineer Should Know — Browser, Code, Docs, Design and Production</title>
+  <desc id="desc">Dark-slate Nubenetes architecture diagram organizing 9 essential Model Context Protocol (MCP) servers into 4 practical engineering categories: Browser and Web (Playwright MCP, Chrome DevTools MCP), Code and Files (GitHub MCP, Filesystem MCP), Production and Data (Sentry MCP, Supabase MCP), and Docs and Design (Notion MCP, Context7 MCP, Figma MCP), with a bottom Zero-Trust MCP governance guardrail strip.</desc>
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A"/>
+      <stop offset="55%" stop-color="#0C1426"/>
+      <stop offset="100%" stop-color="#090E1A"/>
+    </linearGradient>
+    <linearGradient id="govGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1E1320"/>
+      <stop offset="50%" stop-color="#141C31"/>
+      <stop offset="100%" stop-color="#102032"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.35"/>
+    </pattern>
+    <marker id="arrSky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrVi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#A78BFA"/>
+    </marker>
+    <marker id="arrEm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+    <marker id="arrAm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FBBF24"/>
+    </marker>
+  </defs>
+
+  <style>
+    text { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+    .pill { font-size: 11px; font-weight: 700; letter-spacing: 1.4px; }
+    .h1 { font-size: 29px; font-weight: 800; fill: #F8FAFC; }
+    .sub { font-size: 12.8px; font-weight: 500; fill: #94A3B8; }
+    .catTitle { font-size: 14px; font-weight: 800; letter-spacing: 0.5px; }
+    .catSub { font-size: 10.5px; font-weight: 700; letter-spacing: 0.7px; }
+    .num { font-size: 12.5px; font-weight: 800; fill: #090E1A; }
+    .srvTitle { font-size: 15.5px; font-weight: 800; fill: #F8FAFC; }
+    .srvMeta { font-size: 10.4px; font-weight: 600; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .srvDesc { font-size: 11.7px; font-weight: 450; fill: #CBD5E1; }
+    .srvUse { font-size: 10.8px; font-weight: 500; fill: #94A3B8; }
+    .nodeTxt { font-size: 10.5px; font-weight: 700; fill: #F1F5F9; }
+    .tag { font-size: 9.2px; font-weight: 700; letter-spacing: 0.4px; }
+    .govTitle { font-size: 11.5px; font-weight: 800; letter-spacing: 0.9px; fill: #FDA4AF; }
+    .chipTitle { font-size: 11px; font-weight: 800; fill: #F8FAFC; }
+    .chipSub { font-size: 9.6px; font-weight: 500; fill: #94A3B8; }
+  </style>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#bgGrad)"/>
+  <rect x="0" y="0" width="1600" height="1120" fill="url(#grid)"/>
+
+  <!-- Header (y=24..98) -->
+  <rect x="515" y="24" width="570" height="23" rx="11.5" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="800" y="39.5" text-anchor="middle" class="pill" fill="#38BDF8">MODEL CONTEXT PROTOCOL (MCP) · ENGINEERING &amp; DEVSECOPS TOOLKIT</text>
+  <text x="800" y="75" text-anchor="middle" class="h1">9 Essential MCP Servers Every Engineer Should Know</text>
+  <text x="800" y="96" text-anchor="middle" class="sub">Standardizing How AI Agents Connect to Browsers, Repositories, Live Documentation, Design Systems, Telemetry &amp; Databases</text>
+
+  <!-- ==================== LEFT COLUMN (x=32..1040, w=1008) ==================== -->
+
+  <!-- CATEGORY 1: Browser & Web (y=112..392, sky #38BDF8) -->
+  <g>
+    <rect x="32" y="112" width="1008" height="280" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-width="1.4" stroke-opacity="0.8"/>
+    <path d="M 44 112 H 1028 A 12 12 0 0 1 1040 124 V 148 H 32 V 124 A 12 12 0 0 1 44 112 Z" fill="#0C243D"/>
+    <text x="50" y="135" class="catTitle" fill="#7DD3FC">1 · BROWSER &amp; WEB — INTERACTING WITH LIVE APPLICATIONS</text>
+    <text x="1022" y="134" text-anchor="end" class="catSub" fill="#7DD3FC">2 SERVERS</text>
+
+    <!-- 01 Playwright MCP -->
+    <rect x="48" y="162" width="480" height="214" rx="10" fill="#131F35" stroke="#1E3A5F" stroke-width="1.1"/>
+    <rect x="64" y="177" width="34" height="34" rx="8" fill="#38BDF8"/>
+    <text x="81" y="199" text-anchor="middle" class="num">01</text>
+    <text x="110" y="191" class="srvTitle">Playwright MCP</text>
+    <text x="110" y="207" class="srvMeta" fill="#7DD3FC">Microsoft · github.com/microsoft/playwright-mcp</text>
+    <rect x="444" y="178" width="68" height="19" rx="9.5" fill="#0C2C46" stroke="#38BDF8" stroke-width="0.7"/>
+    <text x="478" y="191" text-anchor="middle" class="tag" fill="#7DD3FC">STDIO</text>
+    <text x="64" y="236" class="srvDesc">Drives real browsers via structured accessibility snapshots</text>
+    <text x="64" y="254" class="srvDesc">for reliable navigation, forms, and E2E UI verification.</text>
+    <!-- Mini Flow -->
+    <rect x="64" y="274" width="448" height="50" rx="8" fill="#0B1526" stroke="#38BDF8" stroke-width="0.8" stroke-opacity="0.5"/>
+    <rect x="86" y="285" width="110" height="28" rx="6" fill="#0C2942" stroke="#38BDF8" stroke-width="0.8"/>
+    <text x="141" y="303" text-anchor="middle" class="nodeTxt">AI Agent</text>
+    <line x1="196" y1="299" x2="246" y2="299" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrSky)"/>
+    <rect x="248" y="285" width="242" height="28" rx="6" fill="#0C2942" stroke="#38BDF8" stroke-width="0.8"/>
+    <text x="369" y="303" text-anchor="middle" class="nodeTxt">Browser · Forms · E2E Snapshot</text>
+    <text x="64" y="352" class="srvUse">Best for: E2E testing, web automation &amp; UI flow verification.</text>
+
+    <!-- 02 Chrome DevTools MCP -->
+    <rect x="544" y="162" width="480" height="214" rx="10" fill="#131F35" stroke="#1E3A5F" stroke-width="1.1"/>
+    <rect x="560" y="177" width="34" height="34" rx="8" fill="#38BDF8"/>
+    <text x="577" y="199" text-anchor="middle" class="num">02</text>
+    <text x="606" y="191" class="srvTitle">Chrome DevTools MCP</text>
+    <text x="606" y="207" class="srvMeta" fill="#7DD3FC">Google · github.com/ChromeDevTools/chrome-devtools-mcp</text>
+    <rect x="940" y="178" width="68" height="19" rx="9.5" fill="#0C2C46" stroke="#38BDF8" stroke-width="0.7"/>
+    <text x="974" y="191" text-anchor="middle" class="tag" fill="#7DD3FC">STDIO</text>
+    <text x="560" y="236" class="srvDesc">Connects agents directly to Chrome DevTools for live</text>
+    <text x="560" y="254" class="srvDesc">network requests, console errors, DOM &amp; LCP traces.</text>
+    <!-- Mini Flow -->
+    <rect x="560" y="274" width="448" height="50" rx="8" fill="#0B1526" stroke="#38BDF8" stroke-width="0.8" stroke-opacity="0.5"/>
+    <rect x="582" y="285" width="110" height="28" rx="6" fill="#0C2942" stroke="#38BDF8" stroke-width="0.8"/>
+    <text x="637" y="303" text-anchor="middle" class="nodeTxt">AI Agent</text>
+    <line x1="692" y1="299" x2="742" y2="299" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrSky)"/>
+    <rect x="744" y="285" width="242" height="28" rx="6" fill="#0C2942" stroke="#38BDF8" stroke-width="0.8"/>
+    <text x="865" y="303" text-anchor="middle" class="nodeTxt">Network · Console · Core Web Vitals</text>
+    <text x="560" y="352" class="srvUse">Best for: Frontend debugging, slow pages &amp; trace audits.</text>
+  </g>
+
+  <!-- CATEGORY 2: Code & Files (y=408..688, violet #A78BFA) -->
+  <g>
+    <rect x="32" y="408" width="1008" height="280" rx="12" fill="#0F172A" stroke="#A78BFA" stroke-width="1.4" stroke-opacity="0.8"/>
+    <path d="M 44 408 H 1028 A 12 12 0 0 1 1040 420 V 444 H 32 V 420 A 12 12 0 0 1 44 408 Z" fill="#1E173B"/>
+    <text x="50" y="431" class="catTitle" fill="#C4B5FD">2 · CODE &amp; FILES — REPOSITORIES &amp; LOCAL WORKSPACES</text>
+    <text x="1022" y="430" text-anchor="end" class="catSub" fill="#C4B5FD">2 SERVERS</text>
+
+    <!-- 03 GitHub MCP -->
+    <rect x="48" y="458" width="480" height="214" rx="10" fill="#161830" stroke="#3B2F63" stroke-width="1.1"/>
+    <rect x="64" y="473" width="34" height="34" rx="8" fill="#A78BFA"/>
+    <text x="81" y="495" text-anchor="middle" class="num">03</text>
+    <text x="110" y="487" class="srvTitle">GitHub MCP</text>
+    <text x="110" y="503" class="srvMeta" fill="#C4B5FD">GitHub · github.com/github/github-mcp-server</text>
+    <rect x="436" y="474" width="76" height="19" rx="9.5" fill="#251D44" stroke="#A78BFA" stroke-width="0.7"/>
+    <text x="474" y="487" text-anchor="middle" class="tag" fill="#C4B5FD">REMOTE / RO</text>
+    <text x="64" y="532" class="srvDesc">Interacts with repositories, issues, pull requests,</text>
+    <text x="64" y="550" class="srvDesc">code reviews &amp; GitHub Actions workflows via scoped auth.</text>
+    <rect x="64" y="570" width="448" height="50" rx="8" fill="#101226" stroke="#A78BFA" stroke-width="0.8" stroke-opacity="0.5"/>
+    <rect x="86" y="581" width="110" height="28" rx="6" fill="#251D44" stroke="#A78BFA" stroke-width="0.8"/>
+    <text x="141" y="599" text-anchor="middle" class="nodeTxt">AI Agent</text>
+    <line x1="196" y1="595" x2="246" y2="595" stroke="#A78BFA" stroke-width="2" marker-end="url(#arrVi)"/>
+    <rect x="248" y="581" width="242" height="28" rx="6" fill="#251D44" stroke="#A78BFA" stroke-width="0.8"/>
+    <text x="369" y="599" text-anchor="middle" class="nodeTxt">Repos · PRs · Issues · Actions CI</text>
+    <text x="64" y="648" class="srvUse">Best for: PR reviews, issue triage &amp; CI failure analysis.</text>
+
+    <!-- 04 Filesystem MCP -->
+    <rect x="544" y="458" width="480" height="214" rx="10" fill="#161830" stroke="#3B2F63" stroke-width="1.1"/>
+    <rect x="560" y="473" width="34" height="34" rx="8" fill="#A78BFA"/>
+    <text x="577" y="495" text-anchor="middle" class="num">04</text>
+    <text x="606" y="487" class="srvTitle">Filesystem MCP</text>
+    <text x="606" y="503" class="srvMeta" fill="#C4B5FD">MCP Ref · modelcontextprotocol/servers</text>
+    <rect x="932" y="474" width="76" height="19" rx="9.5" fill="#251D44" stroke="#A78BFA" stroke-width="0.7"/>
+    <text x="970" y="487" text-anchor="middle" class="tag" fill="#C4B5FD">PINNED ROOT</text>
+    <text x="560" y="532" class="srvDesc">Provides controlled read, write, edit &amp; search access</text>
+    <text x="560" y="550" class="srvDesc">inside explicitly allowlisted local project directories.</text>
+    <rect x="560" y="570" width="448" height="50" rx="8" fill="#101226" stroke="#A78BFA" stroke-width="0.8" stroke-opacity="0.5"/>
+    <rect x="582" y="581" width="110" height="28" rx="6" fill="#251D44" stroke="#A78BFA" stroke-width="0.8"/>
+    <text x="637" y="599" text-anchor="middle" class="nodeTxt">AI Agent</text>
+    <line x1="692" y1="595" x2="742" y2="595" stroke="#A78BFA" stroke-width="2" marker-end="url(#arrVi)"/>
+    <rect x="744" y="581" width="242" height="28" rx="6" fill="#251D44" stroke="#A78BFA" stroke-width="0.8"/>
+    <text x="865" y="599" text-anchor="middle" class="nodeTxt">/workspace/repo (Never $HOME)</text>
+    <text x="560" y="648" class="srvUse">Best for: Local refactors &amp; structured file edits.</text>
+  </g>
+
+  <!-- CATEGORY 3: Production & Data (y=704..984, emerald #34D399) -->
+  <g>
+    <rect x="32" y="704" width="1008" height="280" rx="12" fill="#0F172A" stroke="#34D399" stroke-width="1.4" stroke-opacity="0.8"/>
+    <path d="M 44 704 H 1028 A 12 12 0 0 1 1040 716 V 740 H 32 V 716 A 12 12 0 0 1 44 704 Z" fill="#0B2B26"/>
+    <text x="50" y="727" class="catTitle" fill="#6EE7B7">3 · PRODUCTION &amp; DATA — OBSERVABILITY &amp; DATABASES</text>
+    <text x="1022" y="726" text-anchor="end" class="catSub" fill="#6EE7B7">2 SERVERS</text>
+
+    <!-- 05 Sentry MCP -->
+    <rect x="48" y="754" width="480" height="214" rx="10" fill="#0F2126" stroke="#1B4D45" stroke-width="1.1"/>
+    <rect x="64" y="769" width="34" height="34" rx="8" fill="#34D399"/>
+    <text x="81" y="791" text-anchor="middle" class="num">05</text>
+    <text x="110" y="783" class="srvTitle">Sentry MCP</text>
+    <text x="110" y="799" class="srvMeta" fill="#6EE7B7">Sentry · mcp.sentry.dev</text>
+    <rect x="436" y="770" width="76" height="19" rx="9.5" fill="#0C352E" stroke="#34D399" stroke-width="0.7"/>
+    <text x="474" y="783" text-anchor="middle" class="tag" fill="#6EE7B7">OAUTH HTTP</text>
+    <text x="64" y="828" class="srvDesc">Queries production errors, stack traces, regressions &amp;</text>
+    <text x="64" y="846" class="srvDesc">performance data with AI-assisted root-cause context.</text>
+    <rect x="64" y="866" width="448" height="50" rx="8" fill="#0A171B" stroke="#34D399" stroke-width="0.8" stroke-opacity="0.5"/>
+    <rect x="86" y="877" width="136" height="28" rx="6" fill="#0C352E" stroke="#34D399" stroke-width="0.8"/>
+    <text x="154" y="895" text-anchor="middle" class="nodeTxt">Error Spike</text>
+    <line x1="222" y1="891" x2="272" y2="891" stroke="#34D399" stroke-width="2" marker-end="url(#arrEm)"/>
+    <rect x="274" y="877" width="216" height="28" rx="6" fill="#0C352E" stroke="#34D399" stroke-width="0.8"/>
+    <text x="382" y="895" text-anchor="middle" class="nodeTxt">Stack Trace → Root Cause ✓</text>
+    <text x="64" y="944" class="srvUse">Best for: Incident triage, crash debugging &amp; regressions.</text>
+
+    <!-- 06 Supabase MCP -->
+    <rect x="544" y="754" width="480" height="214" rx="10" fill="#0F2126" stroke="#1B4D45" stroke-width="1.1"/>
+    <rect x="560" y="769" width="34" height="34" rx="8" fill="#34D399"/>
+    <text x="577" y="791" text-anchor="middle" class="num">06</text>
+    <text x="606" y="783" class="srvTitle">Supabase MCP</text>
+    <text x="606" y="799" class="srvMeta" fill="#6EE7B7">Supabase · supabase.com/docs/guides/ai-tools/mcp</text>
+    <rect x="932" y="770" width="76" height="19" rx="9.5" fill="#0C352E" stroke="#34D399" stroke-width="0.7"/>
+    <text x="970" y="783" text-anchor="middle" class="tag" fill="#6EE7B7">READ-ONLY</text>
+    <text x="560" y="828" class="srvDesc">Inspects PostgreSQL schemas, runs SQL queries, reviews</text>
+    <text x="560" y="846" class="srvDesc">logs &amp; drafts migrations (keep prod strictly --read-only).</text>
+    <rect x="560" y="866" width="448" height="50" rx="8" fill="#0A171B" stroke="#34D399" stroke-width="0.8" stroke-opacity="0.5"/>
+    <rect x="582" y="877" width="110" height="28" rx="6" fill="#0C352E" stroke="#34D399" stroke-width="0.8"/>
+    <text x="637" y="895" text-anchor="middle" class="nodeTxt">SQL Query</text>
+    <line x1="692" y1="891" x2="742" y2="891" stroke="#34D399" stroke-width="2" marker-end="url(#arrEm)"/>
+    <rect x="744" y="877" width="242" height="28" rx="6" fill="#0C352E" stroke="#34D399" stroke-width="0.8"/>
+    <text x="865" y="895" text-anchor="middle" class="nodeTxt">Postgres Schema · Migrations · Logs</text>
+    <text x="560" y="944" class="srvUse">Best for: Backend dev, schema audits &amp; read-only queries.</text>
+  </g>
+
+  <!-- ==================== RIGHT COLUMN (x=1056..1568, w=512) ==================== -->
+
+  <!-- CATEGORY 4: Docs & Design (y=112..984, amber #FBBF24) -->
+  <g>
+    <rect x="1056" y="112" width="512" height="872" rx="12" fill="#0F172A" stroke="#FBBF24" stroke-width="1.4" stroke-opacity="0.8"/>
+    <path d="M 1068 112 H 1556 A 12 12 0 0 1 1568 124 V 148 H 1056 V 124 A 12 12 0 0 1 1068 112 Z" fill="#2B210B"/>
+    <text x="1074" y="135" class="catTitle" fill="#FDE68A">4 · DOCS &amp; DESIGN</text>
+    <text x="1550" y="134" text-anchor="end" class="catSub" fill="#FDE68A">3 SERVERS</text>
+
+    <!-- 07 Notion MCP -->
+    <rect x="1072" y="162" width="480" height="262" rx="10" fill="#1F1C14" stroke="#574316" stroke-width="1.1"/>
+    <rect x="1088" y="178" width="34" height="34" rx="8" fill="#FBBF24"/>
+    <text x="1105" y="200" text-anchor="middle" class="num">07</text>
+    <text x="1134" y="192" class="srvTitle">Notion MCP</text>
+    <text x="1134" y="208" class="srvMeta" fill="#FDE68A">Notion · developers.notion.com/guides/mcp/overview</text>
+    <rect x="1460" y="179" width="76" height="19" rx="9.5" fill="#35280D" stroke="#FBBF24" stroke-width="0.7"/>
+    <text x="1498" y="192" text-anchor="middle" class="tag" fill="#FDE68A">OAUTH HTTP</text>
+    <text x="1088" y="242" class="srvDesc">Searches, reads &amp; updates team Notion pages, runbooks,</text>
+    <text x="1088" y="261" class="srvDesc">architecture specs &amp; structured project databases.</text>
+    <rect x="1088" y="286" width="448" height="62" rx="8" fill="#17140D" stroke="#FBBF24" stroke-width="0.8" stroke-opacity="0.5"/>
+    <rect x="1116" y="303" width="150" height="28" rx="6" fill="#35280D" stroke="#FBBF24" stroke-width="0.8"/>
+    <text x="1191" y="321" text-anchor="middle" class="nodeTxt">Wiki / Runbook</text>
+    <line x1="1266" y1="317" x2="1340" y2="317" stroke="#FBBF24" stroke-width="2" marker-start="url(#arrAm)" marker-end="url(#arrAm)"/>
+    <rect x="1342" y="303" width="166" height="28" rx="6" fill="#35280D" stroke="#FBBF24" stroke-width="0.8"/>
+    <text x="1425" y="321" text-anchor="middle" class="nodeTxt">Structured Database</text>
+    <text x="1088" y="384" class="srvUse">Best for: Team knowledge bases, postmortems &amp; specs.</text>
+
+    <!-- 08 Context7 MCP -->
+    <rect x="1072" y="438" width="480" height="262" rx="10" fill="#1F1C14" stroke="#574316" stroke-width="1.1"/>
+    <rect x="1088" y="454" width="34" height="34" rx="8" fill="#FBBF24"/>
+    <text x="1105" y="476" text-anchor="middle" class="num">08</text>
+    <text x="1134" y="468" class="srvTitle">Context7 MCP</text>
+    <text x="1134" y="484" class="srvMeta" fill="#FDE68A">Upstash · github.com/upstash/context7</text>
+    <rect x="1460" y="455" width="76" height="19" rx="9.5" fill="#35280D" stroke="#FBBF24" stroke-width="0.7"/>
+    <text x="1498" y="468" text-anchor="middle" class="tag" fill="#FDE68A">LIVE DOCS</text>
+    <text x="1088" y="518" class="srvDesc">Pulls up-to-date, version-specific documentation and code</text>
+    <text x="1088" y="537" class="srvDesc">examples directly into agent context before generation.</text>
+    <rect x="1088" y="562" width="448" height="62" rx="8" fill="#17140D" stroke="#FBBF24" stroke-width="0.8" stroke-opacity="0.5"/>
+    <rect x="1116" y="579" width="150" height="28" rx="6" fill="#35280D" stroke="#FBBF24" stroke-width="0.8"/>
+    <text x="1191" y="597" text-anchor="middle" class="nodeTxt">Exact Version Docs</text>
+    <line x1="1266" y1="593" x2="1340" y2="593" stroke="#FBBF24" stroke-width="2" marker-end="url(#arrAm)"/>
+    <rect x="1342" y="579" width="166" height="28" rx="6" fill="#35280D" stroke="#FBBF24" stroke-width="0.8"/>
+    <text x="1425" y="597" text-anchor="middle" class="nodeTxt">Fresh Prompt Context</text>
+    <text x="1088" y="660" class="srvUse">Best for: Fast-moving SDKs &amp; stopping stale API calls.</text>
+
+    <!-- 09 Figma MCP -->
+    <rect x="1072" y="714" width="480" height="254" rx="10" fill="#1F1C14" stroke="#574316" stroke-width="1.1"/>
+    <rect x="1088" y="730" width="34" height="34" rx="8" fill="#FBBF24"/>
+    <text x="1105" y="752" text-anchor="middle" class="num">09</text>
+    <text x="1134" y="744" class="srvTitle">Figma MCP</text>
+    <text x="1134" y="760" class="srvMeta" fill="#FDE68A">Figma · developers.figma.com/docs/figma-mcp-server/</text>
+    <rect x="1460" y="731" width="76" height="19" rx="9.5" fill="#35280D" stroke="#FBBF24" stroke-width="0.7"/>
+    <text x="1498" y="744" text-anchor="middle" class="tag" fill="#FDE68A">DEV MODE</text>
+    <text x="1088" y="794" class="srvDesc">Feeds Figma Dev Mode design tokens, layout trees &amp;</text>
+    <text x="1088" y="813" class="srvDesc">component specs straight into your IDE coding agent.</text>
+    <rect x="1088" y="838" width="448" height="62" rx="8" fill="#17140D" stroke="#FBBF24" stroke-width="0.8" stroke-opacity="0.5"/>
+    <rect x="1106" y="855" width="112" height="28" rx="6" fill="#35280D" stroke="#FBBF24" stroke-width="0.8"/>
+    <text x="1162" y="873" text-anchor="middle" class="nodeTxt">Design File</text>
+    <line x1="1218" y1="869" x2="1248" y2="869" stroke="#FBBF24" stroke-width="2" marker-end="url(#arrAm)"/>
+    <rect x="1250" y="855" width="124" height="28" rx="6" fill="#42320F" stroke="#FBBF24" stroke-width="0.9"/>
+    <text x="1312" y="873" text-anchor="middle" class="nodeTxt">Figma MCP</text>
+    <line x1="1374" y1="869" x2="1404" y2="869" stroke="#FBBF24" stroke-width="2" marker-end="url(#arrAm)"/>
+    <rect x="1406" y="855" width="112" height="28" rx="6" fill="#35280D" stroke="#FBBF24" stroke-width="0.8"/>
+    <text x="1462" y="873" text-anchor="middle" class="nodeTxt">IDE Code</text>
+    <text x="1088" y="936" class="srvUse">Best for: Design-to-code UI fidelity &amp; token consistency.</text>
+  </g>
+
+  <!-- ==================== BOTTOM ZERO-TRUST MCP GOVERNANCE STRIP (y=1000..1096) ==================== -->
+  <rect x="32" y="1000" width="1536" height="96" rx="10" fill="url(#govGrad)" stroke="#FB7185" stroke-width="1.2" stroke-opacity="0.75"/>
+  <text x="50" y="1024" class="govTitle">ZERO-TRUST MCP GUARDRAILS — MORE TOOLS DO NOT AUTOMATICALLY MEAN BETTER AGENTS</text>
+  <text x="1550" y="1024" text-anchor="end" font-size="10.8" font-weight="700" fill="#64748B">nubenetes.com</text>
+
+  <!-- 5 Chips (w=288, gap=16) -->
+  <rect x="48" y="1036" width="288" height="48" rx="8" fill="#131B2E" stroke="#38BDF8" stroke-width="0.9"/>
+  <text x="64" y="1057" class="chipTitle">1. Least-Privilege / Read-Only</text>
+  <text x="64" y="1073" class="chipSub">Default prod DB &amp; GitHub MCP to RO</text>
+
+  <rect x="352" y="1036" width="288" height="48" rx="8" fill="#131B2E" stroke="#A78BFA" stroke-width="0.9"/>
+  <text x="368" y="1057" class="chipTitle">2. OAuth / Entra OIDC Auth</text>
+  <text x="368" y="1073" class="chipSub">Per-user attribution; no shared PATs</text>
+
+  <rect x="656" y="1036" width="288" height="48" rx="8" fill="#131B2E" stroke="#34D399" stroke-width="0.9"/>
+  <text x="672" y="1057" class="chipTitle">3. Workspace Root Pinning</text>
+  <text x="672" y="1073" class="chipSub">Never expose $HOME, .ssh or .env files</text>
+
+  <rect x="960" y="1036" width="288" height="48" rx="8" fill="#131B2E" stroke="#FBBF24" stroke-width="0.9"/>
+  <text x="976" y="1057" class="chipTitle">4. Indirect Injection Defense</text>
+  <text x="976" y="1073" class="chipSub">Treat web, issue &amp; trace text untrusted</text>
+
+  <rect x="1264" y="1036" width="288" height="48" rx="8" fill="#131B2E" stroke="#FB7185" stroke-width="0.9"/>
+  <text x="1280" y="1057" class="chipTitle">5. HITL Approval on Writes</text>
+  <text x="1280" y="1073" class="chipSub">Gate SQL migrations, merges &amp; deletes</text>
+</svg>

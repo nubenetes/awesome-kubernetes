@@ -4,15 +4,15 @@ okf_version: "0.3"
 name: "Nubenetes Visual Architecture Blueprints Gallery"
 trust: verified
 freshness: active
-description: "Interactive visual catalog of all 130 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints across 51 Category Hubs."
+description: "Interactive visual catalog of all 131 original Nubenetes Cloud Native, Kubernetes, Agentic AI, Sovereign Cloud, GitOps, and Platform Engineering vector SVG architecture blueprints across 51 Category Hubs."
 search:
   boost: 3
 ---
 
 # Visual Architecture Blueprints Gallery
 
-!!! info "130 Original Dark-Slate Vector Architecture Blueprints Across 8 Balanced Domain Tracks and 51 Category Hubs"
-    Browse and filter all **130 Nubenetes vector SVG blueprints** by **Cloud**, **Engineering Role**, **Category Hub**, or **Track** — switch between the visual **Grid** and **Compact** index, or click any diagram to zoom, pan, and step through filtered blueprints with `← / →`. Every card links straight to its full **Category Deep Dive** and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
+!!! info "131 Original Dark-Slate Vector Architecture Blueprints Across 8 Balanced Domain Tracks and 51 Category Hubs"
+    Browse and filter all **131 Nubenetes vector SVG blueprints** by **Cloud**, **Engineering Role**, **Category Hub**, or **Track** — switch between the visual **Grid** and **Compact** index, or click any diagram to zoom, pan, and step through filtered blueprints with `← / →`. Every card links straight to its full **Category Deep Dive** and machine-readable **[`/api/blueprints.json`](/api/blueprints.json)** / **[`/llms-full.txt`](/llms-full.txt)** endpoints.
 
 <div class="nb-bp-gallery" markdown="0">
 <div class="nb-bp-gallery-controls">
@@ -34,14 +34,14 @@ search:
 <option value="5">5. Infrastructure as Code, GitOps and Platform Engineering (20)</option>
 <option value="6">6. Observability and AIOps (12)</option>
 <option value="7">7. APIs, Messaging, Streaming and Enterprise Integration (15)</option>
-<option value="8">8. AI-Era Delivery, Methodologies and Engineering Roles (14)</option>
+<option value="8">8. AI-Era Delivery, Methodologies and Engineering Roles (15)</option>
 </select>
 </div>
 <div class="v2-sort-group">
 <label for="nb-bp-category" class="v2-sort-label">Category</label>
 <select id="nb-bp-category" class="v2-sort-select">
 <option value="all" selected>All 51 Category Hubs</option>
-<option value="ai-agents-mcp">AI Agents &amp; MCP (12)</option>
+<option value="ai-agents-mcp">AI Agents &amp; MCP (13)</option>
 <option value="azure">Azure (12)</option>
 <option value="monitoring">Monitoring (7)</option>
 <option value="message-queue">Message Queue (5)</option>
@@ -101,21 +101,21 @@ search:
 </div>
 <div class="nb-bp-pill-toolbar" role="toolbar" focusgroup="toolbar wrap" aria-label="Filter blueprints by Cloud, Role, or Format">
 <div class="nb-bp-facet-group" role="group" aria-label="All and Cloud Ecosystems">
-<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">130</span></button>
+<button type="button" class="nb-bp-pill active" data-bp-filter="all" data-bp-group="all" aria-pressed="true"><span class="v2-pill-label">All Blueprints</span><span class="v2-pill-count">131</span></button>
 <span class="nb-bp-facet-label" aria-hidden="true">Cloud:</span>
 <button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; CNCF" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; CNCF</span><span class="v2-pill-count">92</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Azure" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Azure</span><span class="v2-pill-count">60</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="AWS" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">AWS</span><span class="v2-pill-count">28</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="EU Sovereign &amp; On-Prem" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">EU Sovereign &amp; On-Prem</span><span class="v2-pill-count">30</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="GCP" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">GCP</span><span class="v2-pill-count">18</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Multi-Cloud &amp; Agnostic" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Multi-Cloud &amp; Agnostic</span><span class="v2-pill-count">8</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Multi-Cloud &amp; Agnostic" data-bp-group="cloud" aria-pressed="false"><span class="v2-pill-label">Multi-Cloud &amp; Agnostic</span><span class="v2-pill-count">9</span></button>
 </div>
 <div class="nb-bp-facet-group" role="group" aria-label="Engineering Roles">
 <span class="nb-bp-facet-label" aria-hidden="true">Role:</span>
 <button type="button" class="nb-bp-pill" data-bp-filter="Kubernetes &amp; SRE" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Kubernetes &amp; SRE</span><span class="v2-pill-count">95</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Platform &amp; IaC" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Platform &amp; IaC</span><span class="v2-pill-count">82</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">76</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">58</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Security &amp; Governance" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">Security &amp; Governance</span><span class="v2-pill-count">77</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="AI &amp; MLOps" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">AI &amp; MLOps</span><span class="v2-pill-count">59</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="FinOps &amp; Strategy" data-bp-group="role" aria-pressed="false"><span class="v2-pill-label">FinOps &amp; Strategy</span><span class="v2-pill-count">32</span></button>
 </div>
 <div class="nb-bp-facet-group" role="group" aria-label="Highlights and Companion Assets">
@@ -124,13 +124,13 @@ search:
 <button type="button" class="nb-bp-pill" data-bp-filter="Homepage Showcase" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">🏠 Homepage</span><span class="v2-pill-count">23</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Multi-Diagram" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">🖼️ Multi-SVG</span><span class="v2-pill-count">14</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Has Companion Video" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">📺 Video Series</span><span class="v2-pill-count">14</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="Has GitHub Repo" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">🐙 GitHub Repo</span><span class="v2-pill-count">17</span></button>
-<button type="button" class="nb-bp-pill" data-bp-filter="GitHub Personal Repo" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">👤 GitHub Personal Repo</span><span class="v2-pill-count">6</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="Has GitHub Repo" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">🐙 GitHub Repo</span><span class="v2-pill-count">18</span></button>
+<button type="button" class="nb-bp-pill" data-bp-filter="GitHub Personal Repo" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">👤 GitHub Personal Repo</span><span class="v2-pill-count">7</span></button>
 <button type="button" class="nb-bp-pill" data-bp-filter="Medium Personal Article" data-bp-group="asset" aria-pressed="false"><span class="v2-pill-label">✍️ Medium Personal Article</span><span class="v2-pill-count">3</span></button>
 </div>
 </div>
 <div class="v2-filter-stats">
-<span class="v2-stats-summary" role="status" aria-live="polite">Showing <strong id="nb-bp-visible">130</strong> of <strong>130</strong> blueprints</span>
+<span class="v2-stats-summary" role="status" aria-live="polite">Showing <strong id="nb-bp-visible">131</strong> of <strong>131</strong> blueprints</span>
 <button type="button" id="nb-bp-reset" class="v2-reset-btn" hidden>Reset filters</button>
 </div>
 </div>
@@ -141,7 +141,7 @@ search:
 </div>
 <div id="nb-bp-toc" class="nb-bp-toc" hidden>
 <div class="nb-bp-toc__header">
-<span class="nb-bp-toc__heading">Tracks &amp; Hubs <span id="nb-bp-toc-total" class="nb-bp-toc__total">130</span></span>
+<span class="nb-bp-toc__heading">Tracks &amp; Hubs <span id="nb-bp-toc-total" class="nb-bp-toc__total">131</span></span>
 <div class="nb-bp-toc__tools">
 <button type="button" id="nb-bp-toc-reset" class="nb-bp-toc__tool-btn nb-bp-toc__tool-btn--reset" hidden>Reset</button>
 <button type="button" id="nb-bp-toc-expand" class="nb-bp-toc__tool-btn" aria-expanded="false">Expand all</button>
@@ -262,13 +262,14 @@ search:
 <div class="nb-bp-toc__group" data-toc-track-group="8">
 <div class="nb-bp-toc__track-row">
 <button type="button" class="nb-bp-toc__toggle" data-bp-toc-toggle="8" aria-expanded="false" aria-controls="nb-bp-toc-cats-8" aria-label="Toggle Track 8 category hubs">&#9656;</button>
-<a href="#track-8" class="nb-bp-toc__track-link" data-bp-toc-track="8"><span class="nb-bp-toc__num">8.</span><span class="nb-bp-toc__label">AI-Era Delivery, Methodologies and Engineering Roles</span><span class="nb-bp-toc__count" data-toc-track-count="8">14</span></a>
+<a href="#track-8" class="nb-bp-toc__track-link" data-bp-toc-track="8"><span class="nb-bp-toc__num">8.</span><span class="nb-bp-toc__label">AI-Era Delivery, Methodologies and Engineering Roles</span><span class="nb-bp-toc__count" data-toc-track-count="8">15</span></a>
 </div>
 <ul id="nb-bp-toc-cats-8" class="nb-bp-toc__cats" data-toc-cats="8" hidden>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="project-management-methodology" data-bp-toc-cat-track="8" aria-pressed="false" title="Filter Track 8 by Project Management Methodology (4)"><span class="nb-bp-toc__cat-label">Project Management Methodology</span><span class="nb-bp-toc__count" data-toc-cat-count="8:project-management-methodology">4</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="ai-engineering" data-bp-toc-cat-track="8" aria-pressed="false" title="Filter Track 8 by AI Engineering Roadmap (2)"><span class="nb-bp-toc__cat-label">AI Engineering Roadmap</span><span class="nb-bp-toc__count" data-toc-cat-count="8:ai-engineering">2</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="devops" data-bp-toc-cat-track="8" aria-pressed="false" title="Filter Track 8 by DevOps (2)"><span class="nb-bp-toc__cat-label">DevOps</span><span class="nb-bp-toc__count" data-toc-cat-count="8:devops">2</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="git" data-bp-toc-cat-track="8" aria-pressed="false" title="Filter Track 8 by Git (2)"><span class="nb-bp-toc__cat-label">Git</span><span class="nb-bp-toc__count" data-toc-cat-count="8:git">2</span></button></li>
+<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="ai-agents-mcp" data-bp-toc-cat-track="8" aria-pressed="false" title="Filter Track 8 by AI Agents &amp; MCP (1)"><span class="nb-bp-toc__cat-label">AI Agents &amp; MCP</span><span class="nb-bp-toc__count" data-toc-cat-count="8:ai-agents-mcp">1</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="forward-deployed-engineering" data-bp-toc-cat-track="8" aria-pressed="false" title="Filter Track 8 by Forward Deployed Engineering (FDE) (1)"><span class="nb-bp-toc__cat-label">Forward Deployed Engineering (FDE)</span><span class="nb-bp-toc__count" data-toc-cat-count="8:forward-deployed-engineering">1</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="interview-questions" data-bp-toc-cat-track="8" aria-pressed="false" title="Filter Track 8 by Interview Questions (1)"><span class="nb-bp-toc__cat-label">Interview Questions</span><span class="nb-bp-toc__count" data-toc-cat-count="8:interview-questions">1</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__cat-btn" data-bp-toc-cat="mlops" data-bp-toc-cat-track="8" aria-pressed="false" title="Filter Track 8 by MLOps (1)"><span class="nb-bp-toc__cat-label">MLOps</span><span class="nb-bp-toc__count" data-toc-cat-count="8:mlops">1</span></button></li>
@@ -279,7 +280,7 @@ search:
 <details class="nb-bp-toc__all-hubs">
 <summary class="nb-bp-toc__all-summary">All 51 Category Hubs</summary>
 <ul class="nb-bp-toc__cats nb-bp-toc__cats--global">
-<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="ai-agents-mcp" aria-pressed="false" title="Filter all tracks by AI Agents &amp; MCP (12)"><span class="nb-bp-toc__cat-label">AI Agents &amp; MCP</span><span class="nb-bp-toc__count" data-toc-global-cat-count="ai-agents-mcp">12</span></button></li>
+<li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="ai-agents-mcp" aria-pressed="false" title="Filter all tracks by AI Agents &amp; MCP (13)"><span class="nb-bp-toc__cat-label">AI Agents &amp; MCP</span><span class="nb-bp-toc__count" data-toc-global-cat-count="ai-agents-mcp">13</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="azure" aria-pressed="false" title="Filter all tracks by Azure (12)"><span class="nb-bp-toc__cat-label">Azure</span><span class="nb-bp-toc__count" data-toc-global-cat-count="azure">12</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="monitoring" aria-pressed="false" title="Filter all tracks by Monitoring (7)"><span class="nb-bp-toc__cat-label">Monitoring</span><span class="nb-bp-toc__count" data-toc-global-cat-count="monitoring">7</span></button></li>
 <li class="nb-bp-toc__cat-item"><button type="button" class="nb-bp-toc__global-cat-btn" data-bp-toc-global-cat="message-queue" aria-pressed="false" title="Filter all tracks by Message Queue (5)"><span class="nb-bp-toc__cat-label">Message Queue</span><span class="nb-bp-toc__count" data-toc-global-cat-count="message-queue">5</span></button></li>
@@ -2905,7 +2906,7 @@ search:
 </div>
 </section>
 <section id="track-8" class="nb-bp-track-section" data-track-section="8" tabindex="-1">
-<h2>Track 8: AI-Era Delivery, Methodologies and Engineering Roles <span class="nb-bp-track-count">14</span></h2>
+<h2>Track 8: AI-Era Delivery, Methodologies and Engineering Roles <span class="nb-bp-track-count">15</span></h2>
 <div class="nb-bp-grid">
 <article class="nb-bp-card" id="devops-2030-strategic-blueprint-the-four-specialization-lanes-and-the-two-lane-mastery-rule" data-track="8" data-cat="devops" data-tags="Kubernetes &amp; CNCF|Platform &amp; IaC|Kubernetes &amp; SRE|AI &amp; MLOps|Security &amp; Governance|FinOps &amp; Strategy|Flagship Open|Homepage Showcase" data-svgs="/images/nubenetes_devops_2030_four_lanes_architecture.svg" data-bp-title="DevOps 2030 Strategic Blueprint: The Four Specialization Lanes and the Two-Lane Mastery Rule" data-deep-url="/devops/#architectural-blueprint-devops-2030-the-four-specialization-lanes-and-the-two-lane-mastery-rule" data-home-url="/#devops-2030-strategic-blueprint-the-four-specialization-lanes-and-the-two-lane-mastery-rule" data-search="DevOps 2030 Strategic Blueprint: The Four Specialization Lanes and the Two-Lane Mastery Rule Unfolded 2030 Premise · 4 Specialization Lanes · Two-Lane Mastery Rule · Zero Ticket-Ops The generalist era of hand-scripting CI Bash, copy-pasting Helm YAML, and chasing ticket queues is ending. Between 2027 and 2030, autonomous agents, declarative control planes, and policy-as-code split Cloud-Native operations into four specialized... AI-Era Delivery, Methodologies and Engineering Roles DevOps devops Kubernetes &amp; CNCF Platform &amp; IaC Kubernetes &amp; SRE AI &amp; MLOps Security &amp; Governance FinOps &amp; Strategy Flagship Open Homepage Showcase ">
 <a class="nb-bp-card__visual" href="/images/nubenetes_devops_2030_four_lanes_architecture.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: DevOps 2030 Strategic Blueprint: The Four Specialization Lanes and the Two-Lane Mastery Rule"><img class="nb-bp-card__img" src="/images/nubenetes_devops_2030_four_lanes_architecture.svg" alt="DevOps 2030 Strategic Blueprint: The Four Specialization Lanes and the Two-Lane Mastery Rule" width="1600" height="1120" loading="lazy" decoding="async" /></a>
@@ -3181,6 +3182,27 @@ search:
 <div class="nb-bp-card__actions">
 <a class="nb-bp-card__action" href="/devops/#architectural-blueprint-microsoft-ai-engineering-productivity-ecosystem-8-sdlc-workflows-validation-gates-and-agent-governance">📖 Deep Dive</a>
 <a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_microsoft_engineering_productivity_25_ai_tools_sdlc.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+</div>
+</div>
+</article>
+<article class="nb-bp-card" id="9-essential-mcp-servers-every-engineer-should-know-browser-code-docs-design-production-and-zero-trust-guardrails" data-track="8" data-cat="ai-agents-mcp" data-tags="Multi-Cloud &amp; Agnostic|AI &amp; MLOps|Security &amp; Governance|Has GitHub Repo|GitHub Personal Repo" data-svgs="/images/nubenetes_9_essential_mcp_servers_for_engineers.svg" data-bp-title="9 Essential MCP Servers Every Engineer Should Know: Browser, Code, Docs, Design, Production and Zero-Trust Guardrails" data-deep-url="/ai-agents-mcp/#architectural-blueprint-9-essential-mcp-servers-every-engineer-should-know-browser-code-docs-design-and-production" data-home-url="/#ai-era-delivery-methodologies-and-engineering-roles" data-search="9 Essential MCP Servers Every Engineer Should Know: Browser, Code, Docs, Design, Production and Zero-Trust Guardrails MCP · Playwright · Chrome DevTools · GitHub · Filesystem · Notion · Context7 · Figma · Sentry · Supabase · Zero-Trust Guardrails The Model Context Protocol (MCP) bridges AI agents to daily tools across 4 engineering categories: Browser/Web (Playwright, Chrome DevTools), Code/Files (GitHub, Filesystem), Docs/Design (Notion, Context7, Figma), and Production/Data (Sentry, Supabase).... AI-Era Delivery, Methodologies and Engineering Roles AI Agents &amp; MCP ai-agents-mcp Multi-Cloud &amp; Agnostic AI &amp; MLOps Security &amp; Governance Has GitHub Repo GitHub Personal Repo https://github.com/ChromeDevTools/chrome-devtools-mcp https://github.com/modelcontextprotocol/servers https://github.com/upstash/context7 personal repo">
+<a class="nb-bp-card__visual" href="/images/nubenetes_9_essential_mcp_servers_for_engineers.svg" target="_blank" rel="noopener noreferrer" title="Inspect diagram: 9 Essential MCP Servers Every Engineer Should Know: Browser, Code, Docs, Design, Production and Zero-Trust Guardrails"><img class="nb-bp-card__img" src="/images/nubenetes_9_essential_mcp_servers_for_engineers.svg" alt="9 Essential MCP Servers Every Engineer Should Know: Browser, Code, Docs, Design, Production and Zero-Trust Guardrails" width="1600" height="1120" loading="lazy" decoding="async" /></a>
+<div class="nb-bp-card__body">
+<div class="nb-bp-card__badges">
+<button type="button" class="nb-bp-card__cat-chip" data-bp-cat-jump="ai-agents-mcp" title="Filter blueprints in AI Agents &amp; MCP">📂 AI Agents &amp; MCP</button>
+<span class="nb-bp-card__badge">MCP · Playwright · Chrome DevTools · GitHub · Filesystem · Notion · Context7 · Figma · Sentry · Supabase · Zero-Trust Guardrails</span>
+</div>
+<h3 class="nb-bp-card__title">9 Essential MCP Servers Every Engineer Should Know: Browser, Code, Docs, Design, Production and Zero-Trust Guardrails</h3>
+<p class="nb-bp-card__summary">The Model Context Protocol (MCP) bridges AI agents to daily tools across 4 engineering categories: Browser/Web (Playwright, Chrome DevTools), Code/Files (GitHub, Filesystem), Docs/Design (Notion, Context7, Figma), and Production/Data (Sentry, Supabase)....</p>
+<div class="nb-bp-card__tags">
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Multi-Cloud &amp; Agnostic" title="Toggle filter: Multi-Cloud &amp; Agnostic">Multi-Cloud &amp; Agnostic</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="AI &amp; MLOps" title="Toggle filter: AI &amp; MLOps">AI &amp; MLOps</button>
+<button type="button" class="nb-bp-card__tag" data-bp-tag-jump="Security &amp; Governance" title="Toggle filter: Security &amp; Governance">Security &amp; Governance</button>
+</div>
+<div class="nb-bp-card__actions">
+<a class="nb-bp-card__action" href="/ai-agents-mcp/#architectural-blueprint-9-essential-mcp-servers-every-engineer-should-know-browser-code-docs-design-and-production">📖 Deep Dive</a>
+<a class="nb-bp-card__action nb-bp-card__action--svg" href="/images/nubenetes_9_essential_mcp_servers_for_engineers.svg" target="_blank" rel="noopener noreferrer">🔍 SVG ↗</a>
+<a class="nb-bp-card__action" href="https://github.com/microsoft/playwright-mcp" target="_blank" rel="noopener noreferrer">🐙 Repo ↗</a>
 </div>
 </div>
 </article>

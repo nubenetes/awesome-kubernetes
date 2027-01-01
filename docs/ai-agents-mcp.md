@@ -197,6 +197,15 @@ While pairing **[FastAPI](https://fastapi.tiangolo.com/)** with **[LangGraph](ht
   - **(2026)** [Strands Harness Python v0.7.0](https://github.com/strands-agents/harness-sdk/releases/tag/harness-python/v0.7.0) 🌟 - Preassembled Python agent harness (strands-harness) v0.7.0 providing one-line agent instantiation with context compaction, overflow recovery, MCP routing, and sandboxed tools.
 
 ## Model Context Protocol (MCP)
+
+> **Visual Architecture Blueprint (9 Essential MCP Servers for Engineers):** Connect AI agents across **Browser and Web** (`Playwright`, `Chrome DevTools`), **Code and Files** (`GitHub`, `Filesystem`), **Docs and Design** (`Notion`, `Context7`, `Figma`), and **Production and Data** (`Sentry`, `Supabase`) — hardened with read-only prod profiles, pinned workspace roots, OAuth, and HITL write gates. Explore the full matrix and Zero-Trust `mcp.json` in the **[V2 9 Essential MCP Servers Deep Dive](/ai-agents-mcp/#architectural-blueprint-9-essential-mcp-servers-every-engineer-should-know-browser-code-docs-design-and-production)** and **[official MCP docs](https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro)**.
+
+<center markdown="1">
+
+[![9 Essential MCP Servers Every Engineer Should Know — Browser, Code, Docs, Design and Production by Nubenetes](/images/nubenetes_9_essential_mcp_servers_for_engineers.svg)](/images/nubenetes_9_essential_mcp_servers_for_engineers.svg)
+
+</center>
+
   - **(2026)** [==Introduction to Model Context Protocol (Anthropic Academy)==](https://anthropic.skilljar.com/introduction-to-model-context-protocol) 🌟 - **Free (`$0` / `€0.00`)** with free certificate. Official hands-on Anthropic Academy course on designing, implementing, and testing MCP servers and clients (tools, resources, prompts, and transports).
   - [Announcing Azure MCP Server 2.0 Stable Release for Self-Hosted Agentic Cloud Automation](https://devblogs.microsoft.com/azure-sdk/announcing-azure-mcp-server-2-0-stable-release) 🌟 - This blog post announces the stable release of Azure MCP Server 2.0, an open-source software that implements the Model Context Protocol (MCP) specification. It allows AI agents and developer tools to interact with Azure resources through a standardized tool interface. The key advancement in version 2.0 is the support for self-hosted, remote MCP server deployment, enabling flexible integration into developer workflows for local development, tool integrations, and centralized team/enterprise scenarios with consistent policy and security controls.
   - [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) - A curated list of resources related to MCP (Machine Cognitive Progression) servers, focusing on AI and related technologies.
