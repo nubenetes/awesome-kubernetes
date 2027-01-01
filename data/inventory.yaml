@@ -821182,24 +821182,33 @@ https://github.com/maester365/maester:
   description: "\U0001F31F - MIT-licensed PowerShell Pester testing framework (`maester.dev`)
     providing deep Conditional Access, EIDSCA, CISA SCuBA, and custom tenant security
     assertions that pair cleanly with Prowler's cross-cloud CSPM risk register."
+  year: '2026'
+  stars: 3
   ai_summary: MIT-licensed PowerShell Pester testing framework (`maester.dev`) providing
     deep Conditional Access, EIDSCA, CISA SCuBA, and custom tenant security assertions
     that pair cleanly with Prowler's cross-cloud CSPM risk register.
-  year: '2026'
-  stars: 3
-  status: online
   language: English
   resource_type: Tool
   complexity: Intermediate
+  is_microservice: false
+  status: online
+  addition_method: manual
+  content_hash: null
+  health_score: null
+  last_checked: null
+  needs_ai_refresh: false
+  discovered_at: '2027-01-01T15:23:24.740540+01:00'
+  last_ai_eval: null
+  company: null
+  geo_region: null
   hierarchy:
   - Cloud Providers (Hyperscalers)
   - Azure
   - Azure Security
+  tags:
+  - '[EMERGING]'
   v1_locations:
   - docs/azure.md
   v2_locations:
   - azure.md
-  addition_method: manual
-  discovered_at: '2027-01-01T15:23:24.740540+01:00'
-  tags:
-  - '[EMERGING]'
+  youtube_mosaic: {}
