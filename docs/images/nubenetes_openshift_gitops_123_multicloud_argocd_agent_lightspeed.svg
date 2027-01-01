@@ -1,0 +1,269 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A"/>
+      <stop offset="55%" stop-color="#0D1426"/>
+      <stop offset="100%" stop-color="#090E1A"/>
+    </linearGradient>
+    <linearGradient id="hdr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#450A0A"/>
+      <stop offset="45%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#0C4A6E"/>
+    </linearGradient>
+    <linearGradient id="bus" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7F1D1D"/>
+      <stop offset="50%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#EF4444"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2DD4BF"/>
+    </marker>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#A78BFA"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F87171"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1600" height="1120" fill="url(#bg)"/>
+
+  <!-- Subtle grid dots -->
+  <g fill="#1E293B" opacity="0.55">
+    <circle cx="80" cy="180" r="1.2"/><circle cx="240" cy="180" r="1.2"/><circle cx="400" cy="180" r="1.2"/><circle cx="560" cy="180" r="1.2"/>
+    <circle cx="720" cy="180" r="1.2"/><circle cx="880" cy="180" r="1.2"/><circle cx="1040" cy="180" r="1.2"/><circle cx="1200" cy="180" r="1.2"/>
+    <circle cx="1360" cy="180" r="1.2"/><circle cx="1520" cy="180" r="1.2"/>
+    <circle cx="80" cy="555" r="1.2"/><circle cx="400" cy="555" r="1.2"/><circle cx="720" cy="555" r="1.2"/><circle cx="1040" cy="555" r="1.2"/><circle cx="1360" cy="555" r="1.2"/>
+  </g>
+
+  <!-- HEADER BANNER (y=24..136) -->
+  <rect x="36" y="24" width="1528" height="112" rx="14" fill="url(#hdr)" stroke="#334155" stroke-width="1.5"/>
+  <rect x="36" y="24" width="1528" height="4" rx="2" fill="url(#accentLine)"/>
+
+  <text x="68" y="54" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#FCA5A5">NUBENETES ARCHITECTURE BLUEPRINT · GITOPS · MULTI-CLOUD KUBERNETES</text>
+  <text x="68" y="92" font-family="DejaVu Sans, Arial, sans-serif" font-size="33" font-weight="800" fill="#F8FAFC">Red Hat OpenShift GitOps 1.23</text>
+  <text x="68" y="119" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="500" fill="#CBD5E1">Multi-Cloud Kubernetes GA (EKS · AKS · GKE via OCI Helm)  ·  Argo CD Agent  ·  Argo CD 3.6  ·  OpenShift Lightspeed AI Diagnosis</text>
+
+  <!-- Header Badges -->
+  <rect x="1152" y="48" width="186" height="30" rx="15" fill="#064E3B" stroke="#34D399" stroke-width="1.2"/>
+  <text x="1245" y="68" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#A7F3D0">EKS · AKS · GKE: GA</text>
+
+  <rect x="1352" y="48" width="182" height="30" rx="15" fill="#1E3A8A" stroke="#60A5FA" stroke-width="1.2"/>
+  <text x="1443" y="68" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#BFDBFE">ARGO CD 3.6 ENGINE</text>
+
+  <rect x="1152" y="88" width="382" height="28" rx="14" fill="#3B0764" stroke="#C084FC" stroke-width="1.2"/>
+  <text x="1343" y="106" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E9D5FF">TECH PREVIEW: LIGHTSPEED AI DIAGNOSIS  ·  SPIFFE / SPIRE</text>
+
+  <!-- BAND 1: HUB CONTROL PLANE & LIGHTSPEED (y=156..420) -->
+  <!-- Left Panel: Hub Control Plane -->
+  <rect x="36" y="156" width="908" height="264" rx="14" fill="#0F172A" stroke="#3B82F6" stroke-width="1.8"/>
+  <rect x="36" y="156" width="908" height="40" rx="14" fill="#172554"/>
+  <rect x="36" y="182" width="908" height="14" fill="#172554"/>
+  <text x="60" y="182" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="800" fill="#DBEAFE">1. Hub Control Plane — OpenShift GitOps 1.23 (Argo CD 3.6 + Agent Principal)</text>
+  <rect x="812" y="165" width="114" height="22" rx="11" fill="#065F46" stroke="#34D399" stroke-width="1"/>
+  <text x="869" y="180" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#A7F3D0">CORE ENGINE</text>
+
+  <!-- 2x2 Inner Feature Cards -->
+  <!-- Card 1A -->
+  <rect x="58" y="214" width="424" height="90" rx="10" fill="#111C33" stroke="#334155" stroke-width="1.3"/>
+  <rect x="58" y="214" width="6" height="90" rx="3" fill="#EF4444"/>
+  <text x="80" y="240" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#F8FAFC">Server-Side Diff (Default for SSA=true)</text>
+  <text x="80" y="263" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#CBD5E1">Replaces legacy Structured-Merge Diff (removed in 3.6).</text>
+  <text x="80" y="282" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#94A3B8">Dry-run validates webhooks; stage SSA apps before upgrade.</text>
+
+  <!-- Card 1B -->
+  <rect x="498" y="214" width="424" height="90" rx="10" fill="#111C33" stroke="#334155" stroke-width="1.3"/>
+  <rect x="498" y="214" width="6" height="90" rx="3" fill="#38BDF8"/>
+  <text x="520" y="240" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#F8FAFC">OCI ApplicationSet Generators</text>
+  <text x="520" y="263" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#CBD5E1">Pull manifests, Helm charts &amp; tags straight from OCI</text>
+  <text x="520" y="282" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#94A3B8">registries alongside Git repos — no extra polling glue.</text>
+
+  <!-- Card 1C -->
+  <rect x="58" y="316" width="424" height="86" rx="10" fill="#111C33" stroke="#334155" stroke-width="1.3"/>
+  <rect x="58" y="316" width="6" height="86" rx="3" fill="#2DD4BF"/>
+  <text x="80" y="342" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#F8FAFC">Virtual Scrolling &amp; Resources Explorer</text>
+  <text x="80" y="365" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#CBD5E1">Lazy loading + virtual lists keep large fleets responsive.</text>
+  <text x="80" y="384" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#94A3B8">Global Resources Explorer searches across all clusters.</text>
+
+  <!-- Card 1D -->
+  <rect x="498" y="316" width="424" height="86" rx="10" fill="#111C33" stroke="#334155" stroke-width="1.3"/>
+  <rect x="498" y="316" width="6" height="86" rx="3" fill="#F59E0B"/>
+  <text x="520" y="342" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#F8FAFC">Argo CD Agent Principal (Hub Broker)</text>
+  <text x="520" y="365" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#CBD5E1">Replaces hub-to-spoke admin kubeconfig fan-out with</text>
+  <text x="520" y="384" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#94A3B8">mTLS agent-initiated gRPC streams &amp; scoped sync.</text>
+
+  <!-- Right Panel: OpenShift Lightspeed AI Diagnosis -->
+  <rect x="968" y="156" width="596" height="264" rx="14" fill="#0F172A" stroke="#A855F7" stroke-width="1.8"/>
+  <rect x="968" y="156" width="596" height="40" rx="14" fill="#3B0764"/>
+  <rect x="968" y="182" width="596" height="14" fill="#3B0764"/>
+  <text x="992" y="182" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="800" fill="#F3E8FF">2. OpenShift Lightspeed AI Diagnosis</text>
+  <rect x="1418" y="165" width="128" height="22" rx="11" fill="#581C87" stroke="#D8B4FE" stroke-width="1"/>
+  <text x="1482" y="180" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#F3E8FF">TECH PREVIEW</text>
+
+  <!-- Correlation Funnel -->
+  <rect x="992" y="214" width="166" height="62" rx="8" fill="#1E1B4B" stroke="#818CF8" stroke-width="1.2"/>
+  <text x="1075" y="241" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#E0E7FF">K8s Events</text>
+  <text x="1075" y="260" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#A5B4FC">Warning · BackOff</text>
+
+  <rect x="1183" y="214" width="166" height="62" rx="8" fill="#1E1B4B" stroke="#818CF8" stroke-width="1.2"/>
+  <text x="1266" y="241" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#E0E7FF">Pod Status</text>
+  <text x="1266" y="260" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#A5B4FC">CrashLoop · Pending</text>
+
+  <rect x="1374" y="214" width="166" height="62" rx="8" fill="#1E1B4B" stroke="#818CF8" stroke-width="1.2"/>
+  <text x="1457" y="241" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#E0E7FF">Container Logs</text>
+  <text x="1457" y="260" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#A5B4FC">Runtime · Init Errors</text>
+
+  <!-- Funnel Arrows -->
+  <line x1="1075" y1="276" x2="1190" y2="306" stroke="#A78BFA" stroke-width="2" marker-end="url(#arrowPurple)"/>
+  <line x1="1266" y1="276" x2="1266" y2="304" stroke="#A78BFA" stroke-width="2" marker-end="url(#arrowPurple)"/>
+  <line x1="1457" y1="276" x2="1342" y2="306" stroke="#A78BFA" stroke-width="2" marker-end="url(#arrowPurple)"/>
+
+  <!-- AI Analysis Output -->
+  <rect x="992" y="310" width="548" height="92" rx="10" fill="#1A1033" stroke="#A855F7" stroke-width="1.4"/>
+  <text x="1014" y="336" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#F3E8FF">Correlated Root-Cause Summary &amp; Ranked Fixes (In-Console)</text>
+  <text x="1014" y="359" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#D8B4FE">1. Identifies probable root cause across failing resources in seconds</text>
+  <text x="1014" y="378" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#CBD5E1">2. Proposes ranked resolution steps · Human approves every Git PR</text>
+  <text x="1014" y="395" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.8" fill="#94A3B8">Advisory only — never mutates live cluster state directly</text>
+
+  <!-- Hub -> Transport Connector -->
+  <line x1="490" y1="420" x2="490" y2="452" stroke="#38BDF8" stroke-width="2.5" marker-end="url(#arrowBlue)"/>
+  <line x1="710" y1="420" x2="710" y2="452" stroke="#38BDF8" stroke-width="2.5" marker-end="url(#arrowBlue)"/>
+  <text x="600" y="440" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#7DD3FC">mTLS gRPC STREAM</text>
+
+  <!-- BAND 2: ARGO CD AGENT TRANSPORT BUS (y=456..540) -->
+  <rect x="36" y="456" width="1528" height="84" rx="14" fill="url(#bus)" stroke="#60A5FA" stroke-width="1.6"/>
+  <text x="64" y="483" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" letter-spacing="0.8" fill="#F8FAFC">3. ARGO CD AGENT MULTI-CLUSTER TRANSPORT &amp; IDENTITY LAYER</text>
+  <text x="1536" y="483" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#E0F2FE">Zero Inbound Spoke Firewall Holes · Hub/Spoke Event Sync</text>
+
+  <!-- 5 Capability Chips -->
+  <rect x="64" y="497" width="246" height="30" rx="15" fill="#064E3B" stroke="#34D399" stroke-width="1.2"/>
+  <text x="187" y="516" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#A7F3D0">✓ Self-Registration (GA)</text>
+
+  <rect x="328" y="497" width="256" height="30" rx="15" fill="#0F172A" stroke="#60A5FA" stroke-width="1.2"/>
+  <text x="456" y="516" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#DBEAFE">Custom Agent Labels</text>
+
+  <rect x="602" y="497" width="276" height="30" rx="15" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="740" y="516" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#BAE6FD">Hot-Reloadable TLS Certs</text>
+
+  <rect x="896" y="497" width="286" height="30" rx="15" fill="#0F172A" stroke="#FBBF24" stroke-width="1.2"/>
+  <text x="1039" y="516" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FDE68A">Runtime-Switchable Debug</text>
+
+  <rect x="1200" y="497" width="336" height="30" rx="15" fill="#3B0764" stroke="#C084FC" stroke-width="1.2"/>
+  <text x="1368" y="516" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E9D5FF">SPIFFE / SPIRE Workload ID (TP)</text>
+
+  <!-- Bus -> 4 Spokes Connectors -->
+  <line x1="218" y1="540" x2="218" y2="572" stroke="#F87171" stroke-width="2.5" marker-end="url(#arrowRed)"/>
+  <line x1="606" y1="540" x2="606" y2="572" stroke="#38BDF8" stroke-width="2.5" marker-end="url(#arrowBlue)"/>
+  <line x1="994" y1="540" x2="994" y2="572" stroke="#38BDF8" stroke-width="2.5" marker-end="url(#arrowBlue)"/>
+  <line x1="1382" y1="540" x2="1382" y2="572" stroke="#2DD4BF" stroke-width="2.5" marker-end="url(#arrowTeal)"/>
+
+  <!-- BAND 3: 4 MULTI-CLOUD SPOKE CLUSTERS (y=576..776) -->
+  <!-- Spoke 1: OpenShift -->
+  <rect x="36" y="576" width="364" height="200" rx="14" fill="#0F172A" stroke="#EF4444" stroke-width="1.8"/>
+  <rect x="36" y="576" width="364" height="40" rx="14" fill="#450A0A"/>
+  <rect x="36" y="602" width="364" height="14" fill="#450A0A"/>
+  <text x="58" y="602" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="800" fill="#FEE2E2">Red Hat OpenShift</text>
+  <rect x="292" y="585" width="90" height="22" rx="11" fill="#7F1D1D" stroke="#FCA5A5" stroke-width="1"/>
+  <text x="337" y="600" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FEE2E2">NATIVE GA</text>
+
+  <text x="58" y="644" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FCA5A5">Install: Operator Lifecycle (OLM)</text>
+  <text x="58" y="670" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#CBD5E1">• Integrated Console &amp; OpenShift OAuth</text>
+  <text x="58" y="694" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#CBD5E1">• Routes, SCCs &amp; Operator-managed upgrades</text>
+  <text x="58" y="718" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#CBD5E1">• OpenShift Lightspeed AI panel (TP)</text>
+  <rect x="58" y="736" width="320" height="26" rx="6" fill="#1E293B"/>
+  <text x="218" y="753" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="600" fill="#E2E8F0">Argo CD Agent · On-Prem / Hybrid / ROSA / ARO</text>
+
+  <!-- Spoke 2: Amazon EKS -->
+  <rect x="424" y="576" width="364" height="200" rx="14" fill="#0F172A" stroke="#F59E0B" stroke-width="1.8"/>
+  <rect x="424" y="576" width="364" height="40" rx="14" fill="#451A03"/>
+  <rect x="424" y="602" width="364" height="14" fill="#451A03"/>
+  <text x="446" y="602" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="800" fill="#FEF3C7">Amazon EKS</text>
+  <rect x="652" y="585" width="118" height="22" rx="11" fill="#065F46" stroke="#34D399" stroke-width="1"/>
+  <text x="711" y="600" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#A7F3D0">GA · OCI HELM</text>
+
+  <text x="446" y="644" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FCD34D">Install: registry.redhat.io OCI Chart</text>
+  <text x="446" y="670" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#CBD5E1">• No OLM required — standard Helm deploy</text>
+  <text x="446" y="694" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#CBD5E1">• Configure ALB/Gateway, EBS CSI &amp; IRSA</text>
+  <text x="446" y="718" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#CBD5E1">• Explicit RBAC &amp; external OIDC / IdP SSO</text>
+  <rect x="446" y="736" width="320" height="26" rx="6" fill="#1E293B"/>
+  <text x="606" y="753" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="600" fill="#E2E8F0">Argo CD Agent · Red Hat Supported on EKS</text>
+
+  <!-- Spoke 3: Azure AKS -->
+  <rect x="812" y="576" width="364" height="200" rx="14" fill="#0F172A" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="812" y="576" width="364" height="40" rx="14" fill="#0C4A6E"/>
+  <rect x="812" y="602" width="364" height="14" fill="#0C4A6E"/>
+  <text x="834" y="602" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="800" fill="#E0F2FE">Azure AKS</text>
+  <rect x="1040" y="585" width="118" height="22" rx="11" fill="#065F46" stroke="#34D399" stroke-width="1"/>
+  <text x="1099" y="600" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#A7F3D0">GA · OCI HELM</text>
+
+  <text x="834" y="644" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#7DD3FC">Install: registry.redhat.io OCI Chart</text>
+  <text x="834" y="670" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#CBD5E1">• No OLM required — standard Helm deploy</text>
+  <text x="834" y="694" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#CBD5E1">• Configure AGC/Ingress, Azure Disk &amp; WI</text>
+  <text x="834" y="718" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#CBD5E1">• Entra ID OIDC SSO &amp; AKS RBAC bindings</text>
+  <rect x="834" y="736" width="320" height="26" rx="6" fill="#1E293B"/>
+  <text x="994" y="753" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="600" fill="#E2E8F0">Argo CD Agent · Red Hat Supported on AKS</text>
+
+  <!-- Spoke 4: Google GKE -->
+  <rect x="1200" y="576" width="364" height="200" rx="14" fill="#0F172A" stroke="#2DD4BF" stroke-width="1.8"/>
+  <rect x="1200" y="576" width="364" height="40" rx="14" fill="#134E4A"/>
+  <rect x="1200" y="602" width="364" height="14" fill="#134E4A"/>
+  <text x="1222" y="602" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="800" fill="#CCFBF1">Google GKE</text>
+  <rect x="1428" y="585" width="118" height="22" rx="11" fill="#065F46" stroke="#34D399" stroke-width="1"/>
+  <text x="1487" y="600" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#A7F3D0">GA · OCI HELM</text>
+
+  <text x="1222" y="644" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#5EEAD4">Install: registry.redhat.io OCI Chart</text>
+  <text x="1222" y="670" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#CBD5E1">• No OLM required — standard Helm deploy</text>
+  <text x="1222" y="694" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#CBD5E1">• Configure GKE Gateway, PD CSI &amp; WI</text>
+  <text x="1222" y="718" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#CBD5E1">• Cloud Identity / Dex OIDC &amp; K8s RBAC</text>
+  <rect x="1222" y="736" width="320" height="26" rx="6" fill="#1E293B"/>
+  <text x="1382" y="753" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="600" fill="#E2E8F0">Argo CD Agent · Red Hat Supported on GKE</text>
+
+  <!-- BAND 4: OPERATING MODES (y=798..912) -->
+  <rect x="36" y="798" width="752" height="114" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="62" y="828" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="800" fill="#7DD3FC">ARGO CD AGENT — MANAGED MODE (Centralized Platform Ownership)</text>
+  <text x="62" y="853" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#E2E8F0">Hub Principal owns Application CRs, AppProjects &amp; RBAC → replicates manifests to spokes.</text>
+  <text x="62" y="876" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#94A3B8">Best for: Central platform teams enforcing uniform GitOps policies across EKS, AKS, GKE &amp; OpenShift.</text>
+  <text x="62" y="896" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#38BDF8">Authority: Hub (Write)  →  Spoke (Execute &amp; Report Status)</text>
+
+  <rect x="812" y="798" width="752" height="114" rx="12" fill="#0F172A" stroke="#2DD4BF" stroke-width="1.5"/>
+  <text x="838" y="828" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="800" fill="#5EEAD4">ARGO CD AGENT — AUTONOMOUS MODE (Edge / Regulated Sovereignty)</text>
+  <text x="838" y="853" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#E2E8F0">Each spoke owns local Application CRs &amp; reconciles autonomously; Hub aggregates read-only status.</text>
+  <text x="838" y="876" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#94A3B8">Best for: Air-gapped, sovereign, or business-unit clusters requiring disconnected survival &amp; autonomy.</text>
+  <text x="838" y="896" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#2DD4BF">Authority: Spoke (Local Write)  →  Hub (Federated Visibility)</text>
+
+  <!-- BAND 5: UPGRADE GUARDRAILS STRIP (y=930..1054) -->
+  <rect x="36" y="930" width="492" height="124" rx="12" fill="#1C1917" stroke="#F59E0B" stroke-width="1.4"/>
+  <text x="60" y="958" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#FDE68A">⚠  Guardrail 1: Server-Side Diff Migration</text>
+  <text x="60" y="982" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#E7E5E4">Argo CD 3.6 removes legacy Structured-Merge Diff and</text>
+  <text x="60" y="1001" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#E7E5E4">defaults SSA=true apps to Server-Side Diff. Test CRD</text>
+  <text x="60" y="1020" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#E7E5E4">and webhook-mutated apps in staging before upgrading.</text>
+  <text x="60" y="1040" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.8" fill="#FBBF24">Check API server dry-run CPU &amp; AdmissionWebhook timeouts</text>
+
+  <rect x="554" y="930" width="492" height="124" rx="12" fill="#1E1B4B" stroke="#A78BFA" stroke-width="1.4"/>
+  <text x="578" y="958" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#DDD6FE">◈  Guardrail 2: Separate GA vs. Tech Preview</text>
+  <text x="578" y="982" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#E2E8F0">Production SLOs may rely on GA capabilities (EKS/AKS/GKE</text>
+  <text x="578" y="1001" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#E2E8F0">OCI Helm, Agent Self-Registration, Argo CD 3.6 core).</text>
+  <text x="578" y="1020" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#E2E8F0">Gate Lightspeed &amp; SPIFFE/SPIRE strictly to pilot clusters.</text>
+  <text x="578" y="1040" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.8" fill="#C4B5FD">Zero production SLA assumptions on Tech Preview flags</text>
+
+  <rect x="1072" y="930" width="492" height="124" rx="12" fill="#0F172A" stroke="#34D399" stroke-width="1.4"/>
+  <text x="1096" y="958" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#A7F3D0">✓  Guardrail 3: Day-2 Non-OpenShift Checklist</text>
+  <text x="1096" y="982" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#E2E8F0">Without OpenShift OAuth, Routes, or OLM, configure</text>
+  <text x="1096" y="1001" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#E2E8F0">explicit Ingress/Gateway TLS, cloud IdP OIDC, StorageClass,</text>
+  <text x="1096" y="1020" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#E2E8F0">pull secrets (registry.redhat.io) &amp; hot-reloadable certs.</text>
+  <text x="1096" y="1040" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.8" fill="#6EE7B7">Automate Helm value overlays via GitOps per cloud target</text>
+
+  <!-- FOOTER BAR (y=1068..1094) -->
+  <rect x="36" y="1068" width="1528" height="28" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <text x="56" y="1086" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="600" fill="#94A3B8">Nubenetes Architecture Blueprint  ·  OpenShift GitOps 1.23 · Argo CD 3.6 · Argo CD Agent · OpenShift Lightspeed (TP) · SPIFFE/SPIRE (TP)</text>
+  <text x="1544" y="1086" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#38BDF8">nubenetes.com/blueprints/</text>
+</svg>

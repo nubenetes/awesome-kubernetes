@@ -15,7 +15,7 @@ search:
 # GitOps
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Engineering%20Pipeline" title="Explore all Engineering Pipeline categories">Engineering Pipeline</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>122</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>20</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>1</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-gitops-secrets-management-compared-eso-vs-sealed-secrets-vs-sops-vs-secrets-store-csi">📐 3 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 122 Links ↓</a><a class="v2-intel-v1" href="/v1/gitops/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Engineering%20Pipeline" title="Explore all Engineering Pipeline categories">Engineering Pipeline</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>122</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>20</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>1</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-red-hat-openshift-gitops-123-multi-cloud-eks-aks-and-gke-ga-argo-cd-agent-argo-cd-36-and-openshift-lightspeed">📐 4 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 122 Links ↓</a><a class="v2-intel-v1" href="/v1/gitops/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="https://www.youtube.com/playlist?list=PLYbmzkhLGOtI">ArgoCD &amp; GitOps Automation</a> · <a href="https://www.youtube.com/playlist?list=PLMiMCcgzkPpw">Jenkins Pure GitOps</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
@@ -234,6 +234,103 @@ spec:
 - **[HashiCorp Vault](https://developer.hashicorp.com/vault/docs)** · **[External Secrets Operator](https://external-secrets.io/latest/)** · **[Gitleaks](https://github.com/gitleaks/gitleaks)** · **[Zabbix Manual](https://www.zabbix.com/documentation/current/en/manual)** · **[Velero](https://velero.io/docs/)** — Secretless runtime injection, Git leak scanning, monitoring, and backup protection.
 
 *Cross-Linked Hubs: [Argo CD v3.6 and Multi-Org Auth](argo.md#architectural-blueprint-multi-organization-github-app-authentication-in-argo-cd-repo-creds-and-emu-migrations) · [GitOps Secrets Management (`ESO`/`SOPS`/`CSI`)](gitops.md#architectural-blueprint-gitops-secrets-management-compared-eso-vs-sealed-secrets-vs-sops-vs-secrets-store-csi) · [Kubernetes Backup and DR](kubernetes-backup-migrations.md#architectural-blueprint-kubernetes-backup-disaster-recovery-and-multi-region-resilience) · [AI Agents and MCP](ai-agents-mcp.md).*
+
+## Architectural Blueprint: Red Hat OpenShift GitOps 1.23 (Multi-Cloud EKS, AKS and GKE GA, Argo CD Agent, Argo CD 3.6 and OpenShift Lightspeed)
+
+!!! info "One Enterprise GitOps Control Plane Across OpenShift, Amazon EKS, Azure AKS and Google GKE — With Argo CD Agent and AI-Assisted Diagnosis"
+    **[Red Hat OpenShift GitOps 1.23](https://developers.redhat.com/blog/2026/12/17/whats-new-openshift-gitops-123)** moves multi-cloud Kubernetes support out of preview: **Amazon EKS, Azure AKS and Google GKE reach General Availability (`GA`)** via an official **OCI Helm chart** pulled from `registry.redhat.io` (no **OLM** required on non-OpenShift clusters). Combined with the **[Argo CD 3.6](https://github.com/argoproj/argo-cd/releases/tag/v3.6.0)** rebase, **[Argo CD Agent](https://argocd-agent.readthedocs.io/latest/)** (`Self-Registration GA`, custom labels, hot-reloadable TLS, runtime-switchable debug, and **SPIFFE/SPIRE** Tech Preview), and **OpenShift Lightspeed** AI-assisted troubleshooting (**Tech Preview**), platform teams can standardize multi-cloud GitOps without hub-to-spoke admin kubeconfig sprawl.
+
+<center markdown="1">
+
+[![Red Hat OpenShift GitOps 1.23: Multi-Cloud Kubernetes GA (EKS, AKS, GKE), Argo CD Agent, Argo CD 3.6 and OpenShift Lightspeed AI Diagnosis by Nubenetes](/images/nubenetes_openshift_gitops_123_multicloud_argocd_agent_lightspeed.svg){: width="1600" height="1120" }](/images/nubenetes_openshift_gitops_123_multicloud_argocd_agent_lightspeed.svg)
+
+</center>
+
+### 1. Capability and Release Maturity Matrix (OpenShift GitOps 1.23)
+
+| Capability Area | What Changed in OpenShift GitOps 1.23 | Maturity | Production Guidance |
+| :--- | :--- | :--- | :--- |
+| **Multi-Cloud Kubernetes (`EKS`, `AKS`, `GKE`)** | Official **OCI Helm chart** from `registry.redhat.io` deploys OpenShift GitOps directly without **Operator Lifecycle Manager (`OLM`)** | **GA** | Configure Ingress/Gateway, StorageClass, pull secret, explicit RBAC, and cloud IdP OIDC SSO in GitOps Helm overlays |
+| **Argo CD 3.6 Diff Engine** | **[Server-Side Diff](https://argo-cd.readthedocs.io/en/stable/user-guide/diff-strategies/)** becomes default when `ServerSideApply=true`; legacy Structured-Merge Diff is removed | **GA** | Test webhook-mutated and CRD-heavy applications in staging first; monitor API server dry-run latency |
+| **OCI `ApplicationSet` Generators** | **[OCI ApplicationSet Generators](https://argo-cd.readthedocs.io/en/stable/operator-manual/applicationset/Generators-OCI/)** discover tags/artifacts directly from OCI registries alongside Git | **GA** | Pin immutable digests/semver ranges and enforce registry auth via `repo-creds` or workload identity |
+| **Scale UI and Global Explorer** | UI **virtual scrolling**, lazy loading, and a cluster-wide **Resources Explorer** reduce browser stalls on large fleets | **GA** | Pair with RBAC scoping so platform engineers search across authorized namespaces and clusters only |
+| **Argo CD Agent Self-Registration** | Spokes register automatically with the hub Principal over agent-initiated **mTLS gRPC** streams (no inbound spoke firewall holes) | **GA** | Enforce bootstrap token/CA rotation policies and limit each spoke's namespace/project blast radius |
+| **Agent Operability (`Labels`, `TLS`, `Debug`)** | Custom agent labels for routing/targeting, **hot-reloadable TLS certificates** (no pod restart), and **runtime-switchable debug logging** | **GA** | Use labels for environment/region targeting in `ApplicationSets`; turn debug logging off after incident triage |
+| **SPIFFE / SPIRE Workload Identity** | Cryptographic, short-lived **[SPIFFE/SPIRE](https://spiffe.io/docs/latest/spiffe-about/overview/)** workload identities replace long-lived static mTLS certificates between Principal and Agents | **Tech Preview** | Evaluate in non-production pilot clusters; do not tie regulated production SLAs to Tech Preview flags yet |
+| **OpenShift Lightspeed AI Diagnosis** | Correlates Kubernetes **events**, **pod status**, and **container logs** directly in the console to report probable root cause and ranked fixes | **Tech Preview** | Treat output as read-only advisory triage; verify changes via Git PR and staging before production sync |
+
+### 2. Argo CD Agent Operating Modes: Managed vs. Autonomous
+
+| Operating Dimension | Managed Mode (Centralized Platform Control) | Autonomous Mode (Sovereign / Edge Autonomy) |
+| :--- | :--- | :--- |
+| **Where `Application` CRs Live** | Owned centrally on the **Hub (Principal)** cluster and replicated down to spokes | Owned locally on each **Spoke (Agent)** cluster; Hub receives read-only status/health |
+| **Disconnected Resilience** | Hub outage pauses central spec updates; existing workloads keep running on spokes | Spokes continue reconciling local Git repos and applying updates even if disconnected from Hub |
+| **RBAC and Blast Radius** | Central platform team enforces uniform `AppProjects`, sync policies, and SSO across clouds | Business units or sovereign teams keep local write authority without granting Hub write access |
+| **Best-Fit Fleet Profile** | Standardized enterprise **EKS**, **AKS**, **GKE**, and **OpenShift** app platforms | Air-gapped, edge, regulated EU sovereign, or loosely coupled multi-tenant business units |
+
+### 3. Placeholder-Only Configuration Patterns (OCI Helm and Argo CD 3.6)
+
+```bash
+# 1. Authenticate to Red Hat's OCI registry and install OpenShift GitOps 1.23 on EKS / AKS / GKE (no OLM)
+helm registry login registry.redhat.io   --username "<REDHAT_SERVICE_ACCOUNT_NAME>"   --password-stdin < /path/to/registry-token.txt
+
+# Pin an explicit 1.23.x chart version and supply cloud-specific Ingress, RBAC, StorageClass, and OIDC overrides
+helm upgrade --install openshift-gitops   oci://registry.redhat.io/openshift-gitops-1/gitops-operator-helm-chart   --version "<1.23.x-CHART-VERSION>"   --namespace openshift-gitops   --create-namespace   -f values-cloud-overlay.example.yaml
+```
+
+```yaml
+# 2. Argo CD 3.6 ApplicationSet OCI Generator with Server-Side Apply (uses Server-Side Diff by default in 3.6)
+apiVersion: argoproj.io/v1alpha1
+kind: ApplicationSet
+metadata:
+  name: multicloud-platform-addons
+  namespace: openshift-gitops
+spec:
+  goTemplate: true
+  generators:
+    - oci:
+        repository: oci://registry.example.com/platform/addons-bundle
+        # Match immutable release tags published by CI (never track mutable 'latest' in production)
+        tagRegex: "^v[0-9]+\.[0-9]+\.[0-9]+$"
+  template:
+    metadata:
+      name: "addon-{{.tag}}"
+    spec:
+      project: platform-multicloud
+      source:
+        repoURL: oci://registry.example.com/platform
+        chart: addons-bundle
+        targetRevision: "{{.tag}}"
+      destination:
+        name: "{{.clusterName}}"
+        namespace: platform-system
+      syncPolicy:
+        syncOptions:
+          - CreateNamespace=true
+          - ServerSideApply=true
+          # Legacy Structured-Merge Diff is removed in Argo CD 3.6; validate CRD webhooks in staging
+```
+
+*What to Notice:* On **EKS**, **AKS**, and **GKE**, the OCI Helm chart eliminates the OLM dependency, so every cluster baseline must explicitly declare its **Ingress/Gateway API**, **StorageClass**, **cloud IdP OIDC**, and **`registry.redhat.io` pull secret** via GitOps overlays.
+
+### 4. Production Upgrade Pitfalls to Check First
+
+1. **Ignoring the Structured-Merge Diff removal in Argo CD 3.6:** Applications using `ServerSideApply=true` switch to **Server-Side Diff** by default. Mutating admission webhooks, defaulted CRD fields, or strict API-server dry-run timeouts can surface unexpected `OutOfSync` diffs immediately after upgrade — run a staging dry-run audit first.
+2. **Assuming OpenShift defaults exist on EKS, AKS, or GKE:** Non-OpenShift clusters do not ship OpenShift Routes, built-in OpenShift OAuth, or OLM operator subscriptions. Omitting explicit Ingress/Gateway TLS, StorageClass, and OIDC RBAC values causes silent post-install login or persistence failures.
+3. **Mixing GA and Tech Preview in production SLOs:** Separate **GA** foundations (EKS/AKS/GKE OCI Helm, Argo CD 3.6 core, Agent Self-Registration, hot-reloadable TLS) from **Tech Preview** features (**OpenShift Lightspeed AI diagnosis** and **SPIFFE/SPIRE** agent identity).
+4. **Leaving runtime debug logging enabled:** Runtime-switchable debug flags in **Argo CD Agent** speed up live incident triage without pod restarts, but leaving verbose debug logs on permanently inflates SIEM/log ingestion bills and risks leaking sensitive metadata.
+5. **Treating AI diagnosis as automated remediation:** **OpenShift Lightspeed** accelerates triage by correlating events, pod status, and container logs into ranked options, but production state changes must still pass through Git pull requests, policy checks, and Argo CD reconciliation.
+
+### Official Documentation and References (2)
+
+- **[What's New in OpenShift GitOps 1.23 (Red Hat Developer)](https://developers.redhat.com/blog/2026/12/17/whats-new-openshift-gitops-123)** — Primary release overview covering GA EKS/AKS/GKE OCI Helm support, Argo CD 3.6, Argo CD Agent enhancements, and OpenShift Lightspeed diagnosis.
+- **[Red Hat Developer GitOps Operator (`github.com/redhat-developer/gitops-operator`)](https://github.com/redhat-developer/gitops-operator)** — Upstream operator repository behind OpenShift GitOps.
+- **[Argo CD v3.6.0 Release Notes](https://github.com/argoproj/argo-cd/releases/tag/v3.6.0)** · **[Argo CD Official Documentation](https://argo-cd.readthedocs.io/en/stable/)** — Core control plane changes, scale improvements, and upgrade guidance.
+- **[Argo CD Diff Strategies (Server-Side Diff)](https://argo-cd.readthedocs.io/en/stable/user-guide/diff-strategies/)** · **[ApplicationSet OCI Generators](https://argo-cd.readthedocs.io/en/stable/operator-manual/applicationset/Generators-OCI/)** — Reference docs for webhook-safe SSA diffing and OCI-native manifest delivery.
+- **[Argo CD Agent Documentation](https://argocd-agent.readthedocs.io/latest/)** · **[`argoproj-labs/argocd-agent` Repository](https://github.com/argoproj-labs/argocd-agent)** — Hub-and-spoke Principal/Agent architecture, Managed vs. Autonomous modes, self-registration, and TLS operations.
+- **[SPIFFE / SPIRE Architecture Overview](https://spiffe.io/docs/latest/spiffe-about/overview/)** — Open standard for cryptographic workload identity underpinning Argo CD Agent's Tech Preview identity integration.
+
+*Cross-Linked Hubs: [Argo CD v3.6 Enterprise GitOps](argo.md#architectural-blueprint-enterprise-gitops-with-argo-cd-v36) · [Argo CD Multi-Org GitHub App Auth](argo.md#architectural-blueprint-multi-organization-github-app-authentication-in-argo-cd-repo-creds-and-emu-migrations) · [OpenShift 4.20 Data Plane Evolution](openshift.md#architectural-blueprint-red-hat-openshift-420-data-plane-evolution-ovn-kubernetes-gateway-api-and-istio-ambient-mesh) · [Zero-Trust Workload Identity and SPIFFE/SPIRE](kubernetes-security.md#architectural-blueprint-zero-trust-workload-identity-and-pki-cert-manager-trust-manager-and-spiffe-spire).*
 
 ## Essential Picks
 
