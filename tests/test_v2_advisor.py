@@ -69,6 +69,26 @@ class TestV2Advisor(unittest.TestCase):
         self.assertNotIn("Optional Edge Worker Endpoint Override", adv_txt)
         self.assertNotIn('safeStorageGet("nb_advisor_endpoint")', adv_txt)
 
+        # Studio workbench, resize handle, rich Markdown, Copy Answer & session persistence invariants
+        for marker in (
+            "nb-advisor-expand-btn",
+            "nb-advisor-resize-handle",
+            "nb_advisor_session_v1",
+            "copyAnswer",
+            "toggleExpanded",
+        ):
+            self.assertIn(marker, adv_txt)
+        css_txt = ELITE_CSS.read_text(encoding="utf-8")
+        for css_marker in (
+            ".nb-advisor-dialog.is-expanded",
+            "@container advisor-msg",
+            ".nb-advisor-resize-handle",
+            "-webkit-user-select: none",
+            ".nb-advisor-table-wrap",
+            ".nb-advisor-codeblock",
+        ):
+            self.assertIn(css_marker, css_txt)
+
         # #nb-guide-advisor-btn lives inside #nb-pop-guide
         guide_m = re.search(r'<div class="nb-quicknav__menu" id="nb-pop-guide" popover>(.*?)</div>', main_txt, re.DOTALL)
         self.assertIsNotNone(guide_m)
@@ -320,6 +340,9 @@ class MockNode {
     return ch;
   }
   get firstChild() { return this.childNodes[0] || null; }
+  setAttribute(k, v) { this[k] = String(v); }
+  getAttribute(k) { return this[k]; }
+  addEventListener() {}
   querySelectorAll(sel) {
     const out = [];
     const walk = (n) => {
@@ -525,6 +548,23 @@ vm.runInContext(src, ctx);
   const ols = box.querySelectorAll("ol");
   assert.equal(ols.length, 1);
   assert.equal(ols[0].querySelectorAll("li").length, 2);
+
+  // 4b. Safe GFM tables and fenced code blocks (closed and streaming-unclosed)
+  const tblBox = new MockNode("div");
+  adv._renderSafeMarkdownForTest(
+    tblBox,
+    "| Tool | License |\n| --- | --- |\n| [Cilium](https://cilium.io) | **Apache-2.0** <script>alert(1)</script> |\n\n```yaml\napiVersion: v1\nkind: <script>alert(1)</script>\n```\n\n```bash\nkubectl get pods"
+  );
+  assert.equal(tblBox.querySelectorAll("script").length, 0);
+  assert.equal(tblBox.querySelectorAll("table").length, 1);
+  assert.equal(tblBox.querySelectorAll("thead").length, 1);
+  assert.equal(tblBox.querySelectorAll("th").length, 2);
+  assert.equal(tblBox.querySelectorAll("tbody").length, 1);
+  assert.equal(tblBox.querySelectorAll("td").length, 2);
+  assert.equal(tblBox.querySelectorAll("a")[0].href, "https://cilium.io");
+  assert.equal(tblBox.querySelectorAll("pre").length, 2);
+  assert.equal(tblBox.querySelectorAll("code").length, 2);
+  assert.ok(tblBox.querySelectorAll("code")[1].textContent.includes("kubectl get pods"));
 
   // 5. Multi-turn memory keeps Turn-1 top candidate in scope on vague follow-up question
   const resTurn2 = await adv._retrieveContextForTest(
