@@ -2150,6 +2150,117 @@ class TestPipelineInvariants(unittest.TestCase):
         self.assertTrue(is_bad)
         self.assertEqual(reason, "hijacked_spam_content")
 
+    def test_gitops_manager_atomic_commit_and_concise_audit_summary(self):
+        import tempfile
+        from types import SimpleNamespace
+        from unittest.mock import MagicMock, patch
+        from src.gitops_manager import RepositoryController
+
+        # 1. Verify _commit_updates_atomically batches updates & deletions into 1 tree + 1 commit
+        ctrl = RepositoryController.__new__(RepositoryController)
+        fake_repo = MagicMock()
+        fake_ref = MagicMock()
+        fake_ref.object.sha = "base-sha-1"
+        fake_parent = MagicMock()
+        fake_parent.tree.sha = "base-tree-sha"
+        fake_repo.get_git_ref.return_value = fake_ref
+        fake_repo.get_git_commit.return_value = fake_parent
+        fake_repo.get_git_tree.return_value = SimpleNamespace(
+            tree=[
+                SimpleNamespace(path="docs/old.md", type="blob"),
+                SimpleNamespace(path="docs/a.md", type="blob"),
+            ]
+        )
+        fake_repo.create_git_blob.side_effect = [
+            SimpleNamespace(sha="blob-1"),
+            SimpleNamespace(sha="blob-2"),
+        ]
+        fake_repo.create_git_tree.return_value = SimpleNamespace(sha="new-tree-sha")
+        fake_repo.create_git_commit.return_value = SimpleNamespace(sha="new-commit-sha-123456")
+        ctrl.repository = fake_repo
+
+        ok = ctrl._commit_updates_atomically(
+            "bot/test-atomic",
+            {"docs/a.md": "new a", "docs/b.md": "new b", "docs/old.md": None, "docs/missing.md": None},
+            "chore: atomic test",
+        )
+        self.assertTrue(ok)
+        self.assertEqual(fake_repo.create_git_blob.call_count, 2)
+        self.assertEqual(fake_repo.create_git_tree.call_count, 1)
+        tree_elems = fake_repo.create_git_tree.call_args.args[0]
+        self.assertEqual([e._identity["path"] for e in tree_elems], ["docs/a.md", "docs/b.md", "docs/old.md"])
+        self.assertEqual(fake_repo.create_git_commit.call_count, 1)
+        fake_ref.edit.assert_called_once_with(sha="new-commit-sha-123456")
+
+        # 2. Verify apply_multi_file_changes posts <=1 concise summary comment for 2,500 rows & writes artifact
+        posted_comments = []
+        created_prs = []
+
+        def fake_create_pull(title, body, head, base):
+            pr = SimpleNamespace(
+                html_url="https://github.com/nubenetes/awesome-kubernetes/pull/999",
+                create_issue_comment=lambda msg: posted_comments.append(msg),
+            )
+            created_prs.append((title, body, head, base))
+            return pr
+
+        fake_repo2 = MagicMock()
+        fake_repo2.get_branch.return_value = SimpleNamespace(commit=SimpleNamespace(sha="base-sha"))
+        fake_repo2.create_pull.side_effect = fake_create_pull
+        ctrl2 = RepositoryController.__new__(RepositoryController)
+        ctrl2.repository = fake_repo2
+        ctrl2.default_branch_name = "master"
+
+        rows = [
+            {
+                "status": "INCLUDED" if i < 2 else "FILTERED",
+                "impact_score": 80 if i < 2 else 10,
+                "language": "EN",
+                "type": "Reference",
+                "post_date": "2027-01-01",
+                "source": "Health Checker",
+                "reason": "OK" if i < 2 else ("hijacked_spam_content" if i == 2 else "Dead: 404"),
+                "title": f"Resource {i}",
+                "url": f"https://example.com/resource-{i}",
+            }
+            for i in range(2500)
+        ]
+
+        orig_cwd = os.getcwd()
+        with tempfile.TemporaryDirectory() as tmpdir:
+            try:
+                os.chdir(tmpdir)
+                with (
+                    patch.dict("os.environ", {"GITHUB_RUN_ID": "12345"}),
+                    patch.object(ctrl2, "_commit_updates_atomically", return_value=True),
+                ):
+                    huge_safety = (
+                        "<!-- SAFETY_GUARD_STATUS: FAIL -->\n"
+                        "## 🛡️ Platinum Safety & Mandate Audit: ❌ FAILED\n"
+                        "### 🔴 Critical Failures\n- bad\n"
+                        "### 🟡 Warnings & Recommendations\n" + ("- warn line\n" * 4000)
+                    )
+                    pr_url = ctrl2.apply_multi_file_changes(
+                        {"docs/a.md": "hello"},
+                        {"total_extracted": 2500, "full_report": rows},
+                        safety_report=huge_safety,
+                    )
+                self.assertEqual(pr_url, "https://github.com/nubenetes/awesome-kubernetes/pull/999")
+                self.assertTrue(os.path.isfile("audit_matrix_report.md"))
+                self.assertTrue(os.path.isfile("safety_audit_report.md"))
+                with open("audit_matrix_report.md", "r", encoding="utf-8") as f:
+                    artifact_txt = f.read()
+                self.assertIn("https://example.com/resource-2499", artifact_txt)
+            finally:
+                os.chdir(orig_cwd)
+
+        self.assertIn("<!-- SAFETY_GUARD_STATUS: FAIL -->", created_prs[0][1])
+        self.assertEqual(len(posted_comments), 2)  # 1 safety summary + 1 audit matrix summary
+        self.assertIn("Audit Matrix Summary", posted_comments[1])
+        self.assertIn("Showing **50** of **2500** rows", posted_comments[1])
+        self.assertIn("Dead: 404", posted_comments[1])
+        self.assertIn("hijacked_spam_content", posted_comments[1])
+
 
 if __name__ == "__main__":
     unittest.main()

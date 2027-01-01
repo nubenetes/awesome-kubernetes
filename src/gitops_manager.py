@@ -1,10 +1,12 @@
 import json
 import base64
-from github import Auth, Github
+from collections import Counter
+from github import Auth, Github, InputGitTreeElement
 from datetime import datetime
 from typing import List, Dict
 
 from src.gemini_utils import SESSION_TRACKER
+from src.logger import log_event
 
 class RepositoryController:
     def __init__(self, access_token: str, repository_identifier: str):
@@ -51,6 +53,87 @@ class RepositoryController:
             except Exception as e:
                 print(f"Error in historical chunk for {file_path}: {e}")
 
+    def _commit_updates_atomically(self, branch_name: str, updates: dict, commit_message: str) -> bool:
+        """Apply all file additions, updates, and deletions in a single Git Data API commit."""
+        try:
+            git_ref = self.repository.get_git_ref(f"heads/{branch_name}")
+            parent_commit = self.repository.get_git_commit(git_ref.object.sha)
+            base_tree = parent_commit.tree
+
+            existing_paths = set()
+            if any(v is None for v in updates.values()):
+                tree_listing = self.repository.get_git_tree(base_tree.sha, recursive=True)
+                existing_paths = {item.path for item in tree_listing.tree if item.type == "blob"}
+
+            tree_elements = []
+            for file_path, content in updates.items():
+                if content is None:
+                    if file_path in existing_paths:
+                        tree_elements.append(
+                            InputGitTreeElement(path=file_path, mode="100644", type="blob", sha=None)
+                        )
+                    continue
+                blob = self.repository.create_git_blob(content, "utf-8")
+                tree_elements.append(
+                    InputGitTreeElement(path=file_path, mode="100644", type="blob", sha=blob.sha)
+                )
+
+            if not tree_elements:
+                return True
+
+            new_tree = self.repository.create_git_tree(tree_elements, base_tree=base_tree)
+            new_commit = self.repository.create_git_commit(commit_message, new_tree, [parent_commit])
+            git_ref.edit(sha=new_commit.sha)
+            log_event(f"[+] Committed {len(tree_elements)} file(s) atomically to '{branch_name}' ({new_commit.sha[:12]}).")
+            return True
+        except Exception as e:
+            log_event(f"[WARN] Atomic commit failed, falling back to per-file commits: {str(e)[:120]}")
+            return False
+
+    def _build_concise_safety_comment(self, safety_report: str) -> str:
+        """Write full safety report to disk when huge and return a single concise PR comment."""
+        report_file = "safety_audit_report.md"
+        try:
+            with open(report_file, "w", encoding="utf-8") as f:
+                f.write(safety_report)
+        except Exception as e:
+            log_event(f"[WARN] Failed writing '{report_file}': {str(e)[:100]}")
+
+        sections = []
+        warning_count = 0
+        capture = None
+        for line in safety_report.splitlines():
+            if line.startswith("### "):
+                if any(
+                    hdr in line
+                    for hdr in (
+                        "High-Value Pending Reviews",
+                        "License & Compliance Dashboard",
+                        "Critical Failures",
+                    )
+                ):
+                    capture = line
+                    sections.append(line)
+                elif "Warnings & Recommendations" in line:
+                    capture = None
+                else:
+                    capture = None
+                continue
+            if capture is not None:
+                sections.append(line)
+            elif line.startswith("- "):
+                warning_count += 1
+
+        summary = "## 🛡️ Safety & Mandate Audit (Summary)\n\n"
+        if sections:
+            summary += "\n".join(sections).strip() + "\n\n"
+        if warning_count:
+            summary += f"- **🟡 Warnings & Recommendations**: {warning_count} item(s) omitted for brevity.\n"
+        summary += f"\n> Full report saved as workflow artifact `{report_file}`.\n"
+        if len(summary) > 59000:
+            summary = summary[:58500] + f"\n\n... *(truncated; see workflow artifact `{report_file}`)*\n"
+        return summary
+
     def apply_multi_file_changes(self, updates: dict, metrics: dict, safety_report: str = "") -> str:
         import os
         timestamp_slug = datetime.now().strftime("%Y%m%d-%H%M")
@@ -63,7 +146,7 @@ class RepositoryController:
         try:
             self._create_feature_branch(branch_name)
         except Exception as e:
-            print(f"[WARN] Branch creation failed, retrying with unique suffix: {str(e)[:100]}")
+            log_event(f"[WARN] Branch creation failed, retrying with unique suffix: {str(e)[:100]}")
             if run_id:
                 branch_name = f"bot/knowledge-update-run-{run_id}-{id(updates)}"
             else:
@@ -77,30 +160,35 @@ class RepositoryController:
                 "status": "Audit Only"
             }, indent=2)
 
-        for file_path, content in updates.items():
-            if content is None:
-                try:
-                    file_meta = self.repository.get_contents(file_path, ref=branch_name)
-                    self.repository.delete_file(file_path, f"chore: remove {file_path}", file_meta.sha, branch=branch_name)
-                except Exception: pass
-                continue
+        atomic_msg = f"chore(curation): apply {len(updates)} knowledge update(s) [{timestamp_slug}]"
+        if not self._commit_updates_atomically(branch_name, updates, atomic_msg):
+            for file_path, content in updates.items():
+                if content is None:
+                    try:
+                        file_meta = self.repository.get_contents(file_path, ref=branch_name)
+                        self.repository.delete_file(file_path, f"chore: remove {file_path}", file_meta.sha, branch=branch_name)
+                    except Exception as e:
+                        log_event(f"[WARN] Failed deleting {file_path} on '{branch_name}': {str(e)[:100]}")
+                    continue
 
-            try:
-                commit_signature = f"chore: update {file_path} [{timestamp_slug}]"
                 try:
-                    file_meta = self.repository.get_contents(file_path, ref=branch_name)
-                    self.repository.update_file(
-                        path=file_path, message=commit_signature, content=content,
-                        sha=file_meta.sha, branch=branch_name
-                    )
-                except Exception as e:
-                    if "404" in str(e):
-                        self.repository.create_file(
-                            path=file_path, message=f"chore: create {file_path}",
-                            content=content, branch=branch_name
+                    commit_signature = f"chore: update {file_path} [{timestamp_slug}]"
+                    try:
+                        file_meta = self.repository.get_contents(file_path, ref=branch_name)
+                        self.repository.update_file(
+                            path=file_path, message=commit_signature, content=content,
+                            sha=file_meta.sha, branch=branch_name
                         )
-            except Exception as e:
-                print(f"Error processing {file_path}: {e}")
+                    except Exception as e:
+                        if "404" in str(e):
+                            self.repository.create_file(
+                                path=file_path, message=f"chore: create {file_path}",
+                                content=content, branch=branch_name
+                            )
+                        else:
+                            log_event(f"[WARN] Failed updating {file_path} on '{branch_name}': {str(e)[:100]}")
+                except Exception as e:
+                    log_event(f"[WARN] Error processing {file_path}: {str(e)[:100]}")
 
         # --- REPORT CONSTRUCTION ---
         full_report = metrics.get('full_report', [])
@@ -188,17 +276,9 @@ class RepositoryController:
             else:
                 raise e
 
-        # 1. Safety Report (if huge)
+        # 1. Safety Report (single concise summary comment when huge; full report written to artifact)
         if not safety_in_body:
-            log_header = "## 🛡️ Safety & Mandate Audit (Detailed)\n"
-            current_chunk = log_header
-            for line in safety_report.splitlines():
-                if len(current_chunk) + len(line) > 60000:
-                    pr.create_issue_comment(current_chunk)
-                    current_chunk = log_header + line + "\n"
-                else:
-                    current_chunk += line + "\n"
-            pr.create_issue_comment(current_chunk)
+            pr.create_issue_comment(self._build_concise_safety_comment(safety_report))
 
         # 2. X.com Extraction Audit Trail
         x_audit = metrics.get('x_audit', [])
@@ -213,16 +293,74 @@ class RepositoryController:
                     current_log += entry + "\n"
             pr.create_issue_comment(current_log)
 
-        # 3. Split Audit Matrix into Comments
-        current_comment = header_table
-        part = 1
-        for row in all_rows:
-            if len(current_comment) + len(row) > 60000:
-                pr.create_issue_comment(f"### 📋 Audit Matrix (Part {part})\n<details><summary>📋 Clic para expandir Audit Matrix</summary>\n\n{current_comment}\n\n</details>")
-                current_comment = header_table + row
-                part += 1
-            else:
-                current_comment += row
-        pr.create_issue_comment(f"### 📋 Audit Matrix (Part {part})\n<details><summary>📋 Clic para expandir Audit Matrix</summary>\n\n{current_comment}\n\n</details>")
+        # 3. Write full Audit Matrix to artifact file & post ONE concise summary comment
+        matrix_artifact = "audit_matrix_report.md"
+        try:
+            with open(matrix_artifact, "w", encoding="utf-8") as f:
+                f.write(f"# Audit Matrix ({len(all_rows)} rows)\n\n")
+                f.write(header_table)
+                f.writelines(all_rows)
+        except Exception as e:
+            log_event(f"[WARN] Failed writing '{matrix_artifact}': {str(e)[:100]}")
+
+        reason_counts = Counter(
+            str(item.get("reason", "Unknown")).strip() or "Unknown"
+            for item in sorted_report
+            if item.get("status") != "INCLUDED"
+        )
+        top_reasons_md = ""
+        if reason_counts:
+            top_reasons_md = "#### Top Filter / Duplicate Reasons\n| Reason | Count |\n| :--- | :---: |\n"
+            for r_txt, r_cnt in reason_counts.most_common(10):
+                top_reasons_md += f"| {r_txt} | {r_cnt} |\n"
+            top_reasons_md += "\n"
+
+        max_sample_rows = 50
+        sample_indices = [
+            i for i, item in enumerate(sorted_report) if item.get("status") == "INCLUDED"
+        ]
+        if len(sample_indices) < max_sample_rows:
+            notable = [
+                i
+                for i, item in enumerate(sorted_report)
+                if item.get("status") != "INCLUDED"
+                and any(
+                    kw in str(item.get("reason", "")).lower()
+                    for kw in ("resurrect", "hijack", "parked", "generic_redirect", "soft_404", "404", "410", "spam")
+                )
+            ]
+            for i in notable:
+                if i not in sample_indices:
+                    sample_indices.append(i)
+                if len(sample_indices) >= max_sample_rows:
+                    break
+        if len(sample_indices) < max_sample_rows:
+            seen_idx = set(sample_indices)
+            for i in range(len(all_rows)):
+                if i not in seen_idx:
+                    sample_indices.append(i)
+                if len(sample_indices) >= max_sample_rows:
+                    break
+        sample_rows_md = "".join(all_rows[i] for i in sorted(sample_indices[:max_sample_rows]))
+
+        artifact_note = (
+            f"\n> Showing **{min(len(all_rows), max_sample_rows)}** of **{len(all_rows)}** rows. "
+            f"Download the full matrix from workflow artifact `{matrix_artifact}`.\n"
+            if len(all_rows) > max_sample_rows
+            else ""
+        )
+        summary_comment = (
+            "### 📋 Audit Matrix Summary\n\n"
+            f"| Metric | Count |\n| :--- | :---: |\n"
+            f"| ✅ INCLUDED | {counts.get('INCLUDED', 0)} |\n"
+            f"| 👯 DUPLICATE | {counts.get('DUPLICATE', 0)} |\n"
+            f"| 🛡️ FILTERED | {counts.get('FILTERED', 0)} |\n"
+            f"| **Total Rows** | **{len(all_rows)}** |\n\n"
+            f"{top_reasons_md}"
+            f"<details><summary>📋 Expand sample rows ({min(len(all_rows), max_sample_rows)}/{len(all_rows)})</summary>\n\n"
+            f"{header_table}{sample_rows_md}\n</details>\n"
+            f"{artifact_note}"
+        )
+        pr.create_issue_comment(summary_comment[:64000])
 
         return pr.html_url
