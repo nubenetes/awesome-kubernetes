@@ -1,0 +1,19 @@
+name = "nubenetes-v2-advisor-proxy"
+main = "src/index.mjs"
+compatibility_date = "2026-12-01"
+workers_dev = true
+preview_urls = false
+
+[vars]
+MAX_MONTHLY_EUR = "3.00"
+MAX_DAILY_EUR = "0.15"
+ALLOWED_ORIGINS = "https://nubenetes.com"
+ALLOW_LOCAL_DEV = "false"
+
+[[durable_objects.bindings]]
+name = "FINOPS_LEDGER"
+class_name = "FinOpsBudgetLedger"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["FinOpsBudgetLedger"]

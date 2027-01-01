@@ -1072,6 +1072,12 @@ Following a December 2026 cost-spike incident, Nubenetes underwent a full FinOps
 | `09. Weekly Intelligence Digest` | Weekly Mon | **€0.25** | `80` | `0` |
 | `04.1` / `04.2` / `07.1` | Publish / PR Gatekeeper | **€0.00** (`04.1`/`04.2` zero-AI; `07.1` Free Tier only) | `0` paid | `0` |
 
+#### 5. V2 AI Architect Advisor Hard Monthly Ceiling (`<= €3.00/month`)
+
+The Nubenetes V2 portal ships a **Progressive Hybrid AI Architect Advisor** (`docs/static/v2_advisor.js` lazy-loaded on demand via `Cmd/Ctrl+J`, sticky header `Ask AI`, Portal Guide menu leaf, Hero Omnisearch, and zero-match Search Rescue):
+- **Layer 1 (€0.00 Static Retrieval + Option C Handoff)**: Deterministic client-side hybrid retrieval over `v2-docs/api/advisor-index.json` and partitioned `/api/categories/{slug}.json` files, with Architect Guardrail filters (`Production-Ready`, `Permissive FOSS`, `CNCF Only`, `2025-2026 Fresh`), English-default multilingual detection, consultative synthesis, optional BYOK / Chrome Prompt API support, and 1-click grounded prompt handoff.
+- **Layer 2 (Optional Cloudflare Worker + Atomic Durable Object — `workers/advisor-proxy/`)**: Free-First cascade using an isolated unbilled Google AI Studio project (`GEMINI_FREE_API_KEY`, `€0.00/month` real spend) falling back only if configured to `GEMINI_API_KEY` guarded by a serialized SQLite-backed `FinOpsBudgetLedger` Durable Object enforcing integer micro-euro accounting (`ABSOLUTE_MAX_MONTHLY_MICROS = 3_000_000`, hard-clamped `<= €3.00/month`), two-phase worst-case pre-call reservations, crash-fail-closed settlement (`> 90s` or missing `usageMetadata` bills 100% of `worstCaseMicros`), daily smooth-pacing sub-cap (`€0.15/day`), dynamic `/v1beta/models` Lite/Flash auto-discovery (`MODEL_FORBIDDEN` on all Pro/Frontier models, `0` grounding tools), 24h Edge Cache, zero-secret / zero-identity guided deploy script (`workers/advisor-proxy/deploy_case_b.sh`), and graceful degradation back to Layer 1 (`€0.00`) whenever capped or offline.
+
 ---
 
 ## 8. The Agentic AI Engine

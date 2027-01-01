@@ -2412,7 +2412,7 @@ class TestPipelineInvariants(unittest.TestCase):
         has_js = importlib.util.find_spec("jsmin") is not None
         has_node = shutil.which("node") is not None
 
-        targets = ("extra.css", "v2_elite.css", "v2_filter.js", "ai_atlas.js", "extra.js")
+        targets = ("extra.css", "v2_elite.css", "v2_filter.js", "ai_atlas.js", "v2_advisor.js", "extra.js")
         with tempfile.TemporaryDirectory() as tmpdir:
             static_dst = os.path.join(tmpdir, "static")
             js_dst = os.path.join(tmpdir, "javascript")
