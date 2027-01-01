@@ -1266,6 +1266,10 @@
                 noResultsSpan.hidden = visibleCount !== 0;
             }, 150);
 
+            if (typeof window.__nbSyncPageToc === "function") {
+                window.__nbSyncPageToc();
+            }
+
             if (pushUrl) {
                 syncUrlState();
             }
@@ -1355,6 +1359,15 @@
                 videoView = "list";
                 clearVideoCardsView();
                 syncVideoViewButtons();
+                updateFilters(false);
+            }
+        };
+
+        filterContainer.__exitFlatView = function () {
+            if (flatView) {
+                flatView = false;
+                clearFlatView();
+                syncSortButtons();
                 updateFilters(false);
             }
         };
@@ -2820,6 +2833,7 @@
             if (visibleEl) visibleEl.textContent = String(visibleCount);
             if (resetBtn) resetBtn.hidden = !(q || activeFilter !== "all" || activeCloud !== "all" || activeDomain !== "all");
             if (emptyEl) emptyEl.hidden = visibleCount !== 0;
+            if (typeof window.__nbSyncPageToc === "function") window.__nbSyncPageToc();
             if (pushUrl) syncUrl(q);
         };
 
@@ -3072,6 +3086,7 @@
             if (visibleEl) visibleEl.textContent = String(visibleCount);
             if (resetBtn) resetBtn.hidden = !(q || activeDim !== "all");
             if (emptyEl) emptyEl.hidden = visibleCount !== 0;
+            if (typeof window.__nbSyncPageToc === "function") window.__nbSyncPageToc();
             if (pushUrl) syncUrl(q);
         };
 
@@ -3264,6 +3279,7 @@
             if (visibleEl) visibleEl.textContent = String(visibleCount);
             if (resetBtn) resetBtn.hidden = !(q || activeImpact !== "all");
             if (emptyEl) emptyEl.hidden = visibleCount !== 0;
+            if (typeof window.__nbSyncPageToc === "function") window.__nbSyncPageToc();
             if (pushUrl) syncUrl(q);
         };
 
@@ -3464,6 +3480,7 @@
             if (visibleEl) visibleEl.textContent = String(visibleCount);
             if (resetBtn) resetBtn.hidden = !isFiltering;
             if (emptyEl) emptyEl.hidden = visibleCount !== 0;
+            if (typeof window.__nbSyncPageToc === "function") window.__nbSyncPageToc();
             if (pushUrl) syncUrl(q);
         };
 
@@ -3747,6 +3764,1074 @@
         window.addEventListener("hashchange", openTargetVideoFromHash);
     }
 
+    // Unified self-maintaining right-sidebar TOC (#nb-page-toc) for all non-/blueprints/ V2 pages.
+    // Built deterministically from the rendered DOM so every automated workflow (04.1, 03.3, 07.1, 09)
+    // automatically inherits the collapsible 2-level design, live filter counts, and scrollspy.
+    function initUniversalRightSidebarToc() {
+        if (window.__nbPageTocObserver) {
+            try { window.__nbPageTocObserver.disconnect(); } catch (_) {}
+            window.__nbPageTocObserver = null;
+        }
+        if (window.__nbPageTocScrollEnd && typeof document.removeEventListener === "function") {
+            document.removeEventListener("scrollend", window.__nbPageTocScrollEnd);
+            window.__nbPageTocScrollEnd = null;
+        }
+        window.__nbSyncPageToc = null;
+
+        const stalePageToc = document.getElementById("nb-page-toc");
+        if (stalePageToc) stalePageToc.remove();
+
+        // /blueprints/ owns #nb-bp-toc and .nb-bp-sidebar-active.
+        if (document.querySelector(".nb-bp-gallery")) {
+            document.querySelectorAll(".nb-native-toc-suppressed").forEach(el => {
+                el.classList.remove("nb-native-toc-suppressed");
+            });
+            return;
+        }
+
+        const contentArea = document.querySelector(".md-content__inner");
+        const secSidebar = document.querySelector(".md-sidebar--secondary");
+        if (!contentArea || !secSidebar) return;
+
+        const secNav = secSidebar.querySelector(".md-nav--secondary") || secSidebar;
+        Array.from(secNav.children || []).forEach(ch => {
+            if (ch && ch.classList) ch.classList.remove("nb-native-toc-suppressed");
+        });
+
+        const BLOCKED_ANCESTORS = new Set(["ARTICLE", "DIALOG", "DETAILS", "ASIDE", "NAV"]);
+        const BLOCKED_HEADING_CLASSES = [
+            "nb-bp-card__title",
+            "nb-vid-card-chapter",
+            "nb-vid-card__title",
+            "nb-vid-dim-card__title",
+            "nb-premise-lane__title",
+            "v2-pick-card__title"
+        ];
+
+        const isContentSectionHeading = (el) => {
+            if (!el || (el.tagName !== "H2" && el.tagName !== "H3")) return false;
+            if (el.classList && BLOCKED_HEADING_CLASSES.some(cls => el.classList.contains(cls))) {
+                return false;
+            }
+            let cur = el.parentElement;
+            while (cur && cur !== contentArea) {
+                if (BLOCKED_ANCESTORS.has(cur.tagName)) return false;
+                if (cur.classList && (
+                    cur.classList.contains("v2-video-cards-wrap") ||
+                    cur.classList.contains("v2-flat-results-wrap") ||
+                    cur.classList.contains("admonition")
+                )) {
+                    return false;
+                }
+                cur = cur.parentElement;
+            }
+            return true;
+        };
+
+        const extractRawHeadingText = (el) => {
+            const clone = el.cloneNode(true);
+            if (clone.querySelectorAll) {
+                clone.querySelectorAll(".headerlink").forEach(a => a.remove());
+                clone.querySelectorAll(".nb-bp-track-count").forEach(s => s.remove());
+            }
+            return (clone.textContent || "").replace(/\s+/g, " ").trim();
+        };
+
+        const cleanTocDisplayLabel = (rawText, isBlueprintZone) => {
+            let label = String(rawText || "").replace(/\s+\(\d+\)$/, "").trim();
+            if (isBlueprintZone) {
+                if (label.startsWith("Architectural Blueprint: ")) {
+                    label = "📐 " + label.slice("Architectural Blueprint: ".length);
+                } else if (label.startsWith("Foundations Blueprint: ")) {
+                    label = "📐 " + label.slice("Foundations Blueprint: ".length);
+                } else if (label.startsWith("Career and Architecture Blueprint: ")) {
+                    label = "📐 " + label.slice("Career and Architecture Blueprint: ".length);
+                }
+            }
+            return label || rawText;
+        };
+
+        const slugifyHeading = (text) => {
+            const s = String(text || "")
+                .toLowerCase()
+                .replace(/&/g, " and ")
+                .replace(/[^a-z0-9\s-]/g, "")
+                .trim()
+                .replace(/\s+/g, "-");
+            return s || "section";
+        };
+
+        const usedIds = new Set();
+        const ensureHeadingId = (el, rawText, preferredSlug) => {
+            let id = el.id || "";
+            if (!id) {
+                const base = slugifyHeading(preferredSlug || rawText);
+                id = base;
+                let n = 2;
+                while (usedIds.has(id)) {
+                    id = `${base}-${n++}`;
+                }
+                el.id = id;
+            }
+            usedIds.add(id);
+            if (el.getAttribute("tabindex") === null) {
+                el.setAttribute("tabindex", "-1");
+            }
+            return id;
+        };
+
+        const getDocumentOrderList = (root) => {
+            const out = [];
+            const walk = (node) => {
+                const kids = node.children || [];
+                for (let i = 0; i < kids.length; i++) {
+                    const ch = kids[i];
+                    out.push(ch);
+                    walk(ch);
+                }
+            };
+            walk(root);
+            return out;
+        };
+
+        const docNodes = getDocumentOrderList(contentArea);
+        const nodeIndexMap = new Map();
+        docNodes.forEach((el, idx) => nodeIndexMap.set(el, idx));
+
+        const collectRangeElements = (startEl, stopElsSet, predicate) => {
+            const startIdx = nodeIndexMap.get(startEl);
+            if (startIdx === undefined) return [];
+            const found = [];
+            for (let i = startIdx + 1; i < docNodes.length; i++) {
+                const cur = docNodes[i];
+                if (stopElsSet.has(cur)) break;
+                if (predicate(cur)) found.push(cur);
+            }
+            return found;
+        };
+
+        const countVisible = (els) => {
+            let cnt = 0;
+            for (let i = 0; i < els.length; i++) {
+                if (!els[i].classList.contains("v2-filtered-hidden")) cnt++;
+            }
+            return cnt;
+        };
+
+        const isInsideHiddenWrap = (el) => {
+            if (!el) return false;
+            if (el.classList && el.classList.contains("v2-filtered-hidden")) return true;
+            if (typeof el.closest === "function") {
+                const tagSec = el.closest(".v2-tag-section");
+                if (tagSec && tagSec.classList.contains("v2-filtered-hidden")) return true;
+                const tmSec = el.closest(".topic-map-dim");
+                if (tmSec && tmSec.classList.contains("v2-filtered-hidden")) return true;
+            }
+            return false;
+        };
+
+        const allContentHeadings = docNodes.filter(isContentSectionHeading);
+        const isTagsPage = Boolean(contentArea.querySelector(".nb-tags-controls") && contentArea.querySelectorAll(".v2-tag-section").length > 0);
+        const isTopicMapPage = Boolean(contentArea.querySelector(".nb-tm-controls") && contentArea.querySelectorAll(".topic-map-dim").length > 0);
+        const isDigestPage = Boolean(contentArea.querySelector(".nb-digest-controls"));
+        const isVideoHubPage = Boolean(contentArea.querySelector(".nb-vidhub-controls"));
+
+        let descriptor = null;
+
+        if (isTagsPage) {
+            const tagSections = Array.from(contentArea.querySelectorAll(".v2-tag-section"));
+            const heatTags = Array.from(contentArea.querySelectorAll(".v2-heat-tag"));
+            const heatCountMap = new Map();
+            heatTags.forEach(a => {
+                const slug = a.getAttribute("data-tag-slug") || (a.getAttribute("href") || "").replace(/^#/, "");
+                const nEl = a.querySelector(".v2-heat-n");
+                if (slug && nEl) {
+                    const n = parseInt((nEl.textContent || "").trim(), 10);
+                    if (Number.isFinite(n)) heatCountMap.set(slug, n);
+                }
+            });
+
+            const kindDefs = [
+                { kind: "maturity", label: "Maturity & Quality", openByDefault: true },
+                { kind: "domain", label: "Technical Domains", openByDefault: false },
+                { kind: "language", label: "Languages", openByDefault: false }
+            ];
+            const kindBuckets = new Map();
+            kindDefs.forEach(kd => kindBuckets.set(kd.kind, []));
+            tagSections.forEach(sec => {
+                const k = sec.getAttribute("data-tag-kind") || "domain";
+                if (!kindBuckets.has(k)) kindBuckets.set(k, []);
+                kindBuckets.get(k).push(sec);
+            });
+
+            const groups = [];
+            let gIdx = 1;
+            const firstHeatH2 = allContentHeadings.find(h => h.tagName === "H2" && extractRawHeadingText(h).toLowerCase().includes("heatmap"));
+            if (firstHeatH2) {
+                const raw = extractRawHeadingText(firstHeatH2);
+                const id = ensureHeadingId(firstHeatH2, raw);
+                groups.push({
+                    id,
+                    num: String(gIdx++),
+                    label: cleanTocDisplayLabel(raw, false),
+                    fullTitle: raw,
+                    targetEl: firstHeatH2,
+                    openByDefault: false,
+                    scrollable: false,
+                    isDynamicCount: true,
+                    getCount: () => countVisible(heatTags),
+                    onNavigate: null,
+                    children: []
+                });
+            }
+
+            let anyOpenAssigned = false;
+            kindDefs.forEach(kd => {
+                const secs = kindBuckets.get(kd.kind) || [];
+                if (secs.length === 0) return;
+                const firstH2 = secs[0].querySelector("h2") || secs[0];
+                const firstId = ensureHeadingId(firstH2, extractRawHeadingText(firstH2), secs[0].getAttribute("data-tag-slug") || kd.kind);
+                const children = secs.map(sec => {
+                    const slug = sec.getAttribute("data-tag-slug") || "";
+                    const h2 = sec.querySelector("h2") || sec;
+                    const raw = extractRawHeadingText(h2) || sec.getAttribute("data-tag-name") || slug;
+                    const id = ensureHeadingId(h2, raw, slug);
+                    let resCount = heatCountMap.has(slug) ? heatCountMap.get(slug) : null;
+                    if (resCount === null) {
+                        const sum = sec.querySelector("summary");
+                        const m = sum ? (sum.textContent || "").match(/of\s+(\d+)\s+resources/i) : null;
+                        resCount = m ? parseInt(m[1], 10) : sec.querySelectorAll("li").length;
+                    }
+                    return {
+                        id,
+                        label: cleanTocDisplayLabel(raw, false),
+                        fullTitle: raw,
+                        targetEl: h2,
+                        isDynamicCount: true,
+                        getCount: () => (sec.classList.contains("v2-filtered-hidden") ? 0 : resCount),
+                        onNavigate: () => {
+                            const det = sec.querySelector("details");
+                            if (det) det.open = true;
+                        }
+                    };
+                });
+                const shouldOpen = kd.openByDefault || (!anyOpenAssigned && groups.every(g => g.children.length === 0));
+                if (shouldOpen) anyOpenAssigned = true;
+                groups.push({
+                    id: `tag-group-${kd.kind}`,
+                    hrefId: firstId,
+                    num: String(gIdx++),
+                    label: kd.label,
+                    fullTitle: kd.label,
+                    targetEl: firstH2,
+                    openByDefault: shouldOpen,
+                    scrollable: secs.length > 25,
+                    isDynamicCount: true,
+                    getCount: () => countVisible(secs),
+                    onNavigate: null,
+                    children
+                });
+            });
+
+            descriptor = {
+                headingText: "Tags Index",
+                getResetBtn: () => contentArea.querySelector("#nb-tags-reset"),
+                getTotalCount: () => countVisible(tagSections),
+                zones: [{ label: "", getZoneCount: null, groups }]
+            };
+        } else if (isTopicMapPage) {
+            const heatCells = Array.from(contentArea.querySelectorAll(".topic-heatcell"));
+            const dirSections = Array.from(contentArea.querySelectorAll(".topic-map-dim"));
+            const allDirLis = [];
+            dirSections.forEach(sec => allDirLis.push(...Array.from(sec.querySelectorAll("li"))));
+
+            const heatH2 = allContentHeadings.find(h => h.tagName === "H2" && extractRawHeadingText(h).toLowerCase().includes("heatmap"));
+            const dirH2 = allContentHeadings.find(h => h.tagName === "H2" && extractRawHeadingText(h).toLowerCase().includes("directory"));
+            const groups = [];
+            let gIdx = 1;
+            if (heatH2) {
+                const raw = extractRawHeadingText(heatH2);
+                const id = ensureHeadingId(heatH2, raw);
+                groups.push({
+                    id,
+                    num: String(gIdx++),
+                    label: cleanTocDisplayLabel(raw, false),
+                    fullTitle: raw,
+                    targetEl: heatH2,
+                    openByDefault: false,
+                    scrollable: false,
+                    isDynamicCount: true,
+                    getCount: () => countVisible(heatCells),
+                    onNavigate: null,
+                    children: []
+                });
+            }
+
+            const firstDirH2 = dirH2 || (dirSections[0] ? (dirSections[0].querySelector("h2") || dirSections[0]) : null);
+            if (firstDirH2) {
+                const dirRaw = dirH2 ? extractRawHeadingText(dirH2) : "Full Category Directory";
+                const dirId = ensureHeadingId(firstDirH2, dirRaw);
+                const children = dirSections.map(sec => {
+                    const h2 = sec.querySelector("h2") || sec;
+                    const raw = extractRawHeadingText(h2) || sec.getAttribute("data-dim") || "Dimension";
+                    const id = ensureHeadingId(h2, raw);
+                    const lis = Array.from(sec.querySelectorAll("li"));
+                    return {
+                        id,
+                        label: cleanTocDisplayLabel(raw, false),
+                        fullTitle: raw,
+                        targetEl: h2,
+                        isDynamicCount: true,
+                        getCount: () => countVisible(lis),
+                        onNavigate: null
+                    };
+                });
+                groups.push({
+                    id: dirId,
+                    num: String(gIdx++),
+                    label: cleanTocDisplayLabel(dirRaw, false),
+                    fullTitle: dirRaw,
+                    targetEl: firstDirH2,
+                    openByDefault: true,
+                    scrollable: false,
+                    isDynamicCount: true,
+                    getCount: () => countVisible(allDirLis),
+                    onNavigate: null,
+                    children
+                });
+            }
+
+            descriptor = {
+                headingText: "Topic Directory",
+                getResetBtn: () => contentArea.querySelector("#nb-tm-reset"),
+                getTotalCount: () => countVisible(allDirLis),
+                zones: [{ label: "", getZoneCount: null, groups }]
+            };
+        } else if (isDigestPage) {
+            const h2s = allContentHeadings.filter(h => h.tagName === "H2");
+            const h2StopSet = new Set(h2s);
+            const allRowsSet = new Set();
+            const groups = h2s.map((h2, idx) => {
+                const raw = extractRawHeadingText(h2);
+                const id = ensureHeadingId(h2, raw);
+                const rows = collectRangeElements(h2, h2StopSet, el => el.tagName === "TR" && !el.querySelector("th"));
+                rows.forEach(r => allRowsSet.add(r));
+                return {
+                    id,
+                    num: String(idx + 1),
+                    label: cleanTocDisplayLabel(raw, false),
+                    fullTitle: raw,
+                    targetEl: h2,
+                    openByDefault: false,
+                    scrollable: false,
+                    isDynamicCount: rows.length > 0,
+                    getCount: rows.length > 0 ? () => countVisible(rows) : null,
+                    onNavigate: null,
+                    children: []
+                };
+            });
+            const allRows = Array.from(allRowsSet);
+
+            descriptor = {
+                headingText: "Digest Domains",
+                getResetBtn: () => contentArea.querySelector("#nb-digest-reset"),
+                getTotalCount: () => (allRows.length > 0 ? countVisible(allRows) : groups.length),
+                zones: [{ label: "", getZoneCount: null, groups }]
+            };
+        } else if (isVideoHubPage) {
+            const h2StopSet = new Set(allContentHeadings.filter(h => h.tagName === "H2"));
+            const anyHeadingStopSet = new Set(allContentHeadings);
+            const allCatalogRowsSet = new Set();
+            const groups = [];
+            let curGroup = null;
+            let gIdx = 1;
+            let firstOpenAssigned = false;
+
+            const buildVideoHubRangeCounter = (headingEl, stopSet, collectGlobal) => {
+                const rows = collectRangeElements(headingEl, stopSet, el => el.tagName === "TR" && !el.querySelector("th"));
+                if (rows.length > 0) {
+                    if (collectGlobal) rows.forEach(r => allCatalogRowsSet.add(r));
+                    return { isDynamicCount: true, getCount: () => countVisible(rows) };
+                }
+                const dimCards = collectRangeElements(headingEl, stopSet, el => el.classList && el.classList.contains("nb-vid-dim-card"));
+                if (dimCards.length > 0) {
+                    const n = dimCards.length;
+                    return { isDynamicCount: false, getCount: () => n };
+                }
+                const drawers = collectRangeElements(headingEl, stopSet, el => el.tagName === "DETAILS" && el.classList.contains("video-recent-details"));
+                if (drawers.length > 0) {
+                    const n = drawers.length;
+                    return { isDynamicCount: false, getCount: () => n };
+                }
+                return { isDynamicCount: false, getCount: null };
+            };
+
+            allContentHeadings.forEach(h => {
+                const raw = extractRawHeadingText(h);
+                const id = ensureHeadingId(h, raw);
+                if (h.tagName === "H2" || !curGroup) {
+                    const counter = buildVideoHubRangeCounter(h, h2StopSet, true);
+                    curGroup = {
+                        id,
+                        num: String(gIdx++),
+                        label: cleanTocDisplayLabel(raw, false),
+                        fullTitle: raw,
+                        targetEl: h,
+                        openByDefault: false,
+                        scrollable: false,
+                        isDynamicCount: counter.isDynamicCount,
+                        getCount: counter.getCount,
+                        onNavigate: null,
+                        children: []
+                    };
+                    groups.push(curGroup);
+                } else {
+                    const counter = buildVideoHubRangeCounter(h, anyHeadingStopSet, false);
+                    curGroup.children.push({
+                        id,
+                        label: cleanTocDisplayLabel(raw, false),
+                        fullTitle: raw,
+                        targetEl: h,
+                        isDynamicCount: counter.isDynamicCount,
+                        getCount: counter.getCount,
+                        onNavigate: null
+                    });
+                    if (!firstOpenAssigned) {
+                        curGroup.openByDefault = true;
+                        firstOpenAssigned = true;
+                    }
+                }
+            });
+
+            const allCatalogRows = Array.from(allCatalogRowsSet);
+            descriptor = {
+                headingText: "Video Hub",
+                getResetBtn: () => contentArea.querySelector("#nb-vidhub-reset"),
+                getTotalCount: () => (allCatalogRows.length > 0 ? countVisible(allCatalogRows) : groups.length),
+                zones: [{ label: "", getZoneCount: null, groups }]
+            };
+        } else {
+            // Mode 5: Curation Hubs, Video Learning Dimensions, Homepage /, /methodology/, etc.
+            if (allContentHeadings.length === 0) {
+                secSidebar.classList.remove("nb-bp-sidebar-active");
+                return;
+            }
+            const resourcesStart = contentArea.querySelector(".v2-resources-start");
+            const filterContainer = contentArea.querySelector(".v2-filter-container");
+            const pathname = (window.location && window.location.pathname) ? window.location.pathname : "";
+            const isVideoDimPage = Boolean(
+                filterContainer &&
+                contentArea.querySelector("details.note") &&
+                (pathname.includes("/videos/") || contentArea.querySelectorAll("ul > li").length === 0)
+            );
+            const h1El = contentArea.querySelector("h1");
+            const h1Text = h1El ? (h1El.textContent || "") : "";
+            const headingText = isVideoDimPage
+                ? "Video Chapters"
+                : (h1Text.includes("Nubenetes Elite Portal (V2)") ? "Portal Overview" : "On This Page");
+
+            const boundaryIdx = resourcesStart ? nodeIndexMap.get(resourcesStart) : undefined;
+            const preHeadings = [];
+            const postHeadings = [];
+            allContentHeadings.forEach(h => {
+                const hIdx = nodeIndexMap.get(h);
+                if (boundaryIdx !== undefined && hIdx !== undefined && hIdx < boundaryIdx) {
+                    preHeadings.push(h);
+                } else {
+                    postHeadings.push(h);
+                }
+            });
+
+            const preH2Stop = new Set(preHeadings.filter(h => h.tagName === "H2"));
+            if (resourcesStart) preH2Stop.add(resourcesStart);
+
+            const preGroups = [];
+            let curPre = null;
+            preHeadings.forEach(h => {
+                const raw = extractRawHeadingText(h);
+                const id = ensureHeadingId(h, raw);
+                if (h.tagName === "H2" || !curPre) {
+                    const pickCards = collectRangeElements(h, preH2Stop, el => el.classList && el.classList.contains("v2-pick-card"));
+                    curPre = {
+                        id,
+                        num: "",
+                        label: cleanTocDisplayLabel(raw, true),
+                        fullTitle: raw,
+                        targetEl: h,
+                        openByDefault: false,
+                        scrollable: false,
+                        isDynamicCount: false,
+                        getCount: pickCards.length > 0 ? () => pickCards.length : null,
+                        onNavigate: null,
+                        children: []
+                    };
+                    preGroups.push(curPre);
+                } else {
+                    curPre.children.push({
+                        id,
+                        label: cleanTocDisplayLabel(raw, true),
+                        fullTitle: raw,
+                        targetEl: h,
+                        isDynamicCount: false,
+                        getCount: null,
+                        onNavigate: null
+                    });
+                }
+            });
+            preGroups.forEach(g => {
+                if (!g.getCount && g.children.length > 0) {
+                    const childCount = g.children.length;
+                    g.getCount = () => childCount;
+                }
+            });
+
+            const isFilterableItem = (el) => {
+                if (isVideoDimPage) {
+                    return el.tagName === "DETAILS" && el.classList.contains("note");
+                }
+                if (el.tagName !== "LI") return false;
+                if (!el.querySelector || !el.querySelector("a[href]")) return false;
+                if (typeof el.closest === "function" && (
+                    el.closest(".v2-filter-container") ||
+                    el.closest(".v2-top-picks") ||
+                    el.closest(".v2-flat-results-wrap")
+                )) {
+                    return false;
+                }
+                return true;
+            };
+
+            const postH2Stop = new Set(postHeadings.filter(h => h.tagName === "H2"));
+            const postAnyStop = new Set(postHeadings);
+            const allPostItemsSet = new Set();
+            const postGroups = [];
+            let curPost = null;
+            let firstPostOpenAssigned = false;
+
+            postHeadings.forEach(h => {
+                const raw = extractRawHeadingText(h);
+                const id = ensureHeadingId(h, raw);
+                if (h.tagName === "H2" || !curPost) {
+                    let grpCounter = { isDynamicCount: false, getCount: null };
+                    if (filterContainer) {
+                        const items = collectRangeElements(h, postH2Stop, isFilterableItem);
+                        items.forEach(it => allPostItemsSet.add(it));
+                        if (items.length > 0) {
+                            grpCounter = { isDynamicCount: true, getCount: () => countVisible(items) };
+                        }
+                    }
+                    curPost = {
+                        id,
+                        num: "",
+                        label: cleanTocDisplayLabel(raw, false),
+                        fullTitle: raw,
+                        targetEl: h,
+                        openByDefault: false,
+                        scrollable: false,
+                        isDynamicCount: grpCounter.isDynamicCount,
+                        getCount: grpCounter.getCount,
+                        onNavigate: null,
+                        children: []
+                    };
+                    postGroups.push(curPost);
+                } else {
+                    let childCounter = { isDynamicCount: false, getCount: null };
+                    if (filterContainer) {
+                        const items = collectRangeElements(h, postAnyStop, isFilterableItem);
+                        items.forEach(it => allPostItemsSet.add(it));
+                        if (items.length > 0) {
+                            childCounter = { isDynamicCount: true, getCount: () => countVisible(items) };
+                        }
+                    }
+                    curPost.children.push({
+                        id,
+                        label: cleanTocDisplayLabel(raw, false),
+                        fullTitle: raw,
+                        targetEl: h,
+                        isDynamicCount: childCounter.isDynamicCount,
+                        getCount: childCounter.getCount,
+                        onNavigate: null
+                    });
+                    if (!firstPostOpenAssigned) {
+                        curPost.openByDefault = true;
+                        firstPostOpenAssigned = true;
+                    }
+                }
+            });
+
+            if (!filterContainer) {
+                postGroups.forEach(g => {
+                    if (!g.getCount && g.children.length > 0) {
+                        const childCount = g.children.length;
+                        g.getCount = () => childCount;
+                    }
+                });
+            }
+
+            const allPostItems = filterContainer ? Array.from(allPostItemsSet) : [];
+            const fallbackPostItems = (filterContainer && allPostItems.length === 0)
+                ? collectRangeElements(filterContainer, new Set(), isFilterableItem)
+                : [];
+            const totalPostPool = allPostItems.length > 0 ? allPostItems : fallbackPostItems;
+
+            const shouldSplitZones = (
+                preGroups.length > 0 &&
+                postGroups.length > 0 &&
+                (preGroups.length > 1 || !preGroups[0].label.toLowerCase().includes("essential picks"))
+            );
+
+            let zones;
+            if (shouldSplitZones) {
+                postGroups.forEach((g, idx) => { g.num = String(idx + 1); });
+                zones = [
+                    {
+                        label: "Architecture & Overview",
+                        isDynamicCount: false,
+                        getZoneCount: () => preGroups.length,
+                        groups: preGroups
+                    },
+                    {
+                        label: "Curated Resources",
+                        isDynamicCount: Boolean(filterContainer),
+                        getZoneCount: filterContainer ? () => countVisible(totalPostPool) : () => postGroups.length,
+                        groups: postGroups
+                    }
+                ];
+            } else {
+                const combined = preGroups.concat(postGroups);
+                combined.forEach((g, idx) => { g.num = String(idx + 1); });
+                zones = [{ label: "", isDynamicCount: false, getZoneCount: null, groups: combined }];
+            }
+
+            descriptor = {
+                headingText,
+                getResetBtn: () => filterContainer ? filterContainer.querySelector(".v2-reset-btn") : null,
+                getTotalCount: () => filterContainer
+                    ? countVisible(totalPostPool)
+                    : zones.reduce((acc, z) => acc + z.groups.length, 0),
+                zones
+            };
+        }
+
+        const totalGroupsCount = descriptor.zones.reduce((acc, z) => acc + z.groups.length, 0);
+        if (totalGroupsCount === 0) {
+            secSidebar.classList.remove("nb-bp-sidebar-active");
+            return;
+        }
+
+        const collapsibleGroups = [];
+        descriptor.zones.forEach(z => {
+            z.groups.forEach(g => {
+                if (g.children && g.children.length > 0) collapsibleGroups.push(g);
+            });
+        });
+        const hasAnyCollapsible = collapsibleGroups.length > 0;
+
+        // Build #nb-page-toc using the exact .nb-bp-toc visual language from /blueprints/.
+        const tocEl = document.createElement("div");
+        tocEl.id = "nb-page-toc";
+        tocEl.className = "nb-bp-toc";
+
+        const headerEl = document.createElement("div");
+        headerEl.className = "nb-bp-toc__header";
+
+        const headingSpan = document.createElement("span");
+        headingSpan.className = "nb-bp-toc__heading";
+        headingSpan.appendChild(document.createTextNode(descriptor.headingText + " "));
+        const totalBadge = document.createElement("span");
+        totalBadge.id = "nb-page-toc-total";
+        totalBadge.className = "nb-bp-toc__total";
+        totalBadge.textContent = String(descriptor.getTotalCount());
+        headingSpan.appendChild(totalBadge);
+        headerEl.appendChild(headingSpan);
+
+        const toolsEl = document.createElement("div");
+        toolsEl.className = "nb-bp-toc__tools";
+
+        const resetToolBtn = document.createElement("button");
+        resetToolBtn.type = "button";
+        resetToolBtn.id = "nb-page-toc-reset";
+        resetToolBtn.className = "nb-bp-toc__tool-btn nb-bp-toc__tool-btn--reset";
+        resetToolBtn.textContent = "Reset";
+        resetToolBtn.hidden = true;
+        toolsEl.appendChild(resetToolBtn);
+
+        let expandToolBtn = null;
+        if (hasAnyCollapsible) {
+            expandToolBtn = document.createElement("button");
+            expandToolBtn.type = "button";
+            expandToolBtn.id = "nb-page-toc-expand";
+            expandToolBtn.className = "nb-bp-toc__tool-btn";
+            expandToolBtn.textContent = "Expand all";
+            expandToolBtn.setAttribute("aria-expanded", "false");
+            toolsEl.appendChild(expandToolBtn);
+        }
+        headerEl.appendChild(toolsEl);
+        tocEl.appendChild(headerEl);
+
+        const tracksWrap = document.createElement("div");
+        tracksWrap.className = "nb-bp-toc__tracks";
+        tracksWrap.setAttribute("role", "region");
+        tracksWrap.setAttribute("aria-label", descriptor.headingText);
+
+        const zoneRefs = [];
+        const groupRefs = [];
+        const groupRefByKey = new Map();
+        const itemRefById = new Map();
+        const targetEntries = [];
+
+        descriptor.zones.forEach((zone, zIdx) => {
+            if (zone.label) {
+                const zLabel = document.createElement("div");
+                zLabel.className = "nb-bp-toc__zone-label";
+                const zText = document.createElement("span");
+                zText.textContent = zone.label;
+                zLabel.appendChild(zText);
+                let zBadge = null;
+                if (typeof zone.getZoneCount === "function") {
+                    zBadge = document.createElement("span");
+                    zBadge.className = "nb-bp-toc__count";
+                    zBadge.textContent = String(zone.getZoneCount());
+                    zLabel.appendChild(zBadge);
+                }
+                tracksWrap.appendChild(zLabel);
+                zoneRefs.push({ zone, badgeEl: zBadge });
+            }
+
+            zone.groups.forEach((grp, gIdx) => {
+                const grpKey = `${zIdx}-${gIdx}`;
+                const hasChildren = Boolean(grp.children && grp.children.length > 0);
+                const grpDiv = document.createElement("div");
+                grpDiv.className = (hasChildren && grp.openByDefault) ? "nb-bp-toc__group is-open" : "nb-bp-toc__group";
+                grpDiv.setAttribute("data-page-toc-group", grpKey);
+
+                const rowDiv = document.createElement("div");
+                rowDiv.className = "nb-bp-toc__track-row";
+
+                let toggleBtn = null;
+                if (hasChildren) {
+                    toggleBtn = document.createElement("button");
+                    toggleBtn.type = "button";
+                    toggleBtn.className = "nb-bp-toc__toggle";
+                    toggleBtn.setAttribute("data-page-toc-toggle", grpKey);
+                    toggleBtn.setAttribute("aria-expanded", String(Boolean(grp.openByDefault)));
+                    toggleBtn.setAttribute("aria-controls", `nb-page-toc-sub-${grpKey}`);
+                    toggleBtn.setAttribute("aria-label", `Toggle ${grp.fullTitle}`);
+                    toggleBtn.textContent = "▸";
+                    rowDiv.appendChild(toggleBtn);
+                } else if (hasAnyCollapsible) {
+                    const spacer = document.createElement("span");
+                    spacer.className = "nb-bp-toc__spacer";
+                    spacer.setAttribute("aria-hidden", "true");
+                    rowDiv.appendChild(spacer);
+                }
+
+                const hrefId = grp.hrefId || grp.id;
+                const link = document.createElement("a");
+                link.className = "nb-bp-toc__track-link";
+                link.setAttribute("href", `#${hrefId}`);
+                link.setAttribute("data-page-toc-link", hrefId);
+                link.setAttribute("data-page-toc-group-key", grpKey);
+                link.setAttribute("title", grp.fullTitle);
+
+                if (grp.num) {
+                    const numSpan = document.createElement("span");
+                    numSpan.className = "nb-bp-toc__num";
+                    numSpan.textContent = `${grp.num}.`;
+                    link.appendChild(numSpan);
+                }
+                const lblSpan = document.createElement("span");
+                lblSpan.className = "nb-bp-toc__label";
+                lblSpan.textContent = grp.label;
+                link.appendChild(lblSpan);
+
+                let countBadge = null;
+                if (typeof grp.getCount === "function") {
+                    countBadge = document.createElement("span");
+                    countBadge.className = "nb-bp-toc__count";
+                    countBadge.textContent = String(grp.getCount());
+                    link.appendChild(countBadge);
+                }
+                rowDiv.appendChild(link);
+                grpDiv.appendChild(rowDiv);
+
+                let subUl = null;
+                const childRefs = [];
+                if (hasChildren) {
+                    subUl = document.createElement("ul");
+                    subUl.id = `nb-page-toc-sub-${grpKey}`;
+                    subUl.className = grp.scrollable ? "nb-bp-toc__cats nb-bp-toc__cats--scrollable" : "nb-bp-toc__cats";
+                    if (!grp.openByDefault) {
+                        subUl.hidden = true;
+                        subUl.setAttribute("hidden", "");
+                    }
+                    grp.children.forEach(ch => {
+                        const li = document.createElement("li");
+                        li.className = "nb-bp-toc__cat-item";
+                        const chLink = document.createElement("a");
+                        chLink.className = "nb-bp-toc__cat-link";
+                        chLink.setAttribute("href", `#${ch.id}`);
+                        chLink.setAttribute("data-page-toc-link", ch.id);
+                        chLink.setAttribute("data-page-toc-group-key", grpKey);
+                        chLink.setAttribute("title", ch.fullTitle);
+
+                        const chLbl = document.createElement("span");
+                        chLbl.className = "nb-bp-toc__cat-label";
+                        chLbl.textContent = ch.label;
+                        chLink.appendChild(chLbl);
+
+                        let chBadge = null;
+                        if (typeof ch.getCount === "function") {
+                            chBadge = document.createElement("span");
+                            chBadge.className = "nb-bp-toc__count";
+                            chBadge.textContent = String(ch.getCount());
+                            chLink.appendChild(chBadge);
+                        }
+                        li.appendChild(chLink);
+                        subUl.appendChild(li);
+
+                        const cRef = { item: ch, link: chLink, badgeEl: chBadge, grpKey };
+                        childRefs.push(cRef);
+                        itemRefById.set(ch.id, cRef);
+                        targetEntries.push({ id: ch.id, targetEl: ch.targetEl, link: chLink, grpKey });
+                    });
+                    grpDiv.appendChild(subUl);
+                }
+
+                tracksWrap.appendChild(grpDiv);
+                const gRef = {
+                    grpKey,
+                    grp,
+                    grpDiv,
+                    toggleBtn,
+                    subUl,
+                    link,
+                    badgeEl: countBadge,
+                    hasChildren,
+                    childRefs
+                };
+                groupRefs.push(gRef);
+                groupRefByKey.set(grpKey, gRef);
+                if (!itemRefById.has(hrefId)) {
+                    itemRefById.set(hrefId, { item: grp, link, badgeEl: countBadge, grpKey });
+                }
+                if (grp.targetEl && !hasChildren) {
+                    targetEntries.push({ id: hrefId, targetEl: grp.targetEl, link, grpKey });
+                } else if (grp.targetEl && !targetEntries.some(te => te.targetEl === grp.targetEl)) {
+                    targetEntries.push({ id: hrefId, targetEl: grp.targetEl, link, grpKey });
+                }
+            });
+        });
+
+        tocEl.appendChild(tracksWrap);
+
+        // Hide native Material TOC items inside .md-sidebar--secondary (leaving mobile primary nav untouched).
+        Array.from(secNav.children || []).forEach(ch => {
+            if (ch && ch.id !== "nb-page-toc" && ch.classList) {
+                ch.classList.add("nb-native-toc-suppressed");
+            }
+        });
+        secNav.appendChild(tocEl);
+        secSidebar.classList.add("nb-bp-sidebar-active");
+
+        const collapsibleRefs = groupRefs.filter(r => r.hasChildren);
+        const allLinks = Array.from(tocEl.querySelectorAll("[data-page-toc-link]"));
+
+        const syncExpandBtn = () => {
+            if (!expandToolBtn || !collapsibleRefs.length) return;
+            const allOpen = collapsibleRefs.every(r => r.grpDiv.classList.contains("is-open"));
+            expandToolBtn.textContent = allOpen ? "Collapse all" : "Expand all";
+            expandToolBtn.setAttribute("aria-expanded", String(allOpen));
+        };
+
+        const setGroupOpen = (grpKey, open) => {
+            const ref = groupRefByKey.get(grpKey);
+            if (!ref || !ref.hasChildren || !ref.subUl) return;
+            ref.grpDiv.classList.toggle("is-open", Boolean(open));
+            if (ref.toggleBtn) ref.toggleBtn.setAttribute("aria-expanded", String(Boolean(open)));
+            ref.subUl.hidden = !open;
+            if (open) ref.subUl.removeAttribute("hidden");
+            else ref.subUl.setAttribute("hidden", "");
+            syncExpandBtn();
+        };
+
+        const setActiveLink = (activeId) => {
+            allLinks.forEach(a => {
+                const isCurr = (a.getAttribute("data-page-toc-link") || "") === activeId;
+                a.classList.toggle("is-current", isCurr);
+                if (isCurr) a.setAttribute("aria-current", "true");
+                else a.removeAttribute("aria-current");
+            });
+        };
+
+        const syncPageTocState = () => {
+            const rb = descriptor.getResetBtn();
+            const isFilterActive = Boolean(rb && !rb.hidden);
+            resetToolBtn.hidden = !isFilterActive;
+            if (isFilterActive) resetToolBtn.removeAttribute("hidden");
+            else resetToolBtn.setAttribute("hidden", "");
+
+            totalBadge.textContent = String(descriptor.getTotalCount());
+
+            zoneRefs.forEach(zr => {
+                if (zr.badgeEl && typeof zr.zone.getZoneCount === "function") {
+                    zr.badgeEl.textContent = String(zr.zone.getZoneCount());
+                }
+            });
+
+            const activeDynamicCollapsible = [];
+            groupRefs.forEach(ref => {
+                if (ref.badgeEl && typeof ref.grp.getCount === "function") {
+                    const cnt = ref.grp.getCount();
+                    ref.badgeEl.textContent = String(cnt);
+                    const isZero = Boolean(ref.grp.isDynamicCount && cnt === 0);
+                    ref.link.classList.toggle("is-zero", isZero);
+                    if (ref.hasChildren && ref.grp.isDynamicCount && cnt > 0) {
+                        activeDynamicCollapsible.push(ref.grpKey);
+                    }
+                }
+                ref.childRefs.forEach(cRef => {
+                    if (cRef.badgeEl && typeof cRef.item.getCount === "function") {
+                        const cnt = cRef.item.getCount();
+                        cRef.badgeEl.textContent = String(cnt);
+                        cRef.link.classList.toggle("is-zero", Boolean(cRef.item.isDynamicCount && cnt === 0));
+                    }
+                });
+            });
+
+            if (isFilterActive && activeDynamicCollapsible.length >= 1 && activeDynamicCollapsible.length <= 3) {
+                activeDynamicCollapsible.forEach(k => setGroupOpen(k, true));
+            }
+        };
+
+        tocEl.addEventListener("click", (e) => {
+            const tgt = e.target;
+            if (!tgt || !tgt.closest) return;
+
+            if (tgt.closest("#nb-page-toc-reset")) {
+                const rb = descriptor.getResetBtn();
+                if (rb) rb.click();
+                return;
+            }
+
+            if (tgt.closest("#nb-page-toc-expand")) {
+                const shouldOpen = !collapsibleRefs.every(r => r.grpDiv.classList.contains("is-open"));
+                collapsibleRefs.forEach(r => setGroupOpen(r.grpKey, shouldOpen));
+                return;
+            }
+
+            const toggleBtn = tgt.closest("[data-page-toc-toggle]");
+            if (toggleBtn) {
+                const key = toggleBtn.getAttribute("data-page-toc-toggle") || "";
+                const ref = groupRefByKey.get(key);
+                if (ref) setGroupOpen(key, !ref.grpDiv.classList.contains("is-open"));
+                return;
+            }
+
+            const anchor = tgt.closest("[data-page-toc-link]");
+            if (anchor) {
+                if ((e.button !== undefined && e.button !== 0) || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) {
+                    return;
+                }
+                e.preventDefault();
+                const linkId = anchor.getAttribute("data-page-toc-link") || "";
+                const grpKey = anchor.getAttribute("data-page-toc-group-key") || "";
+                const ref = itemRefById.get(linkId);
+                if (!ref) return;
+
+                const fc = contentArea.querySelector(".v2-filter-container");
+                if (fc && typeof fc.__exitFlatView === "function") fc.__exitFlatView();
+                if (fc && typeof fc.__exitCardsView === "function") fc.__exitCardsView();
+
+                const subSel = contentArea.querySelector(".v2-subtopic-select");
+                if (subSel && subSel.value && subSel.value !== "all") {
+                    subSel.value = "all";
+                    if (typeof subSel.dispatchEvent === "function") {
+                        subSel.dispatchEvent({ type: "change" });
+                    }
+                }
+
+                const targetEl = ref.item.targetEl;
+                if (isInsideHiddenWrap(targetEl)) {
+                    const rb = descriptor.getResetBtn();
+                    if (rb) rb.click();
+                }
+
+                if (grpKey) setGroupOpen(grpKey, true);
+                if (typeof ref.item.onNavigate === "function") ref.item.onNavigate();
+
+                try {
+                    const url = new URL(window.location.href);
+                    url.hash = `#${linkId}`;
+                    window.history.replaceState(null, "", url.pathname + url.search + url.hash);
+                } catch (_) {
+                    // Ignore sandboxed history errors.
+                }
+
+                setActiveLink(linkId);
+                if (targetEl && typeof targetEl.scrollIntoView === "function") {
+                    targetEl.scrollIntoView({ behavior: "smooth", block: "start" });
+                }
+                if (targetEl && typeof targetEl.focus === "function") {
+                    try {
+                        targetEl.focus({ preventScroll: true });
+                    } catch (_) {
+                        try { targetEl.focus(); } catch (__) {}
+                    }
+                }
+            }
+        });
+
+        window.__nbSyncPageToc = syncPageTocState;
+        syncExpandBtn();
+        syncPageTocState();
+
+        const hashId = (window.location && window.location.hash) ? window.location.hash.slice(1) : "";
+        if (hashId && itemRefById.has(hashId)) {
+            setActiveLink(hashId);
+            setGroupOpen(itemRefById.get(hashId).grpKey, true);
+        } else if (allLinks.length > 0) {
+            setActiveLink(allLinks[0].getAttribute("data-page-toc-link") || "");
+        }
+
+        // Scrollspy: native CSS scroll-target-group when supported, IntersectionObserver fallback otherwise.
+        const supportsScrollTargetGroup =
+            typeof CSS !== "undefined" &&
+            typeof CSS.supports === "function" &&
+            CSS.supports("scroll-target-group: auto");
+        if (supportsScrollTargetGroup) {
+            const onScrollEnd = () => {
+                let currentId = "";
+                for (let i = 0; i < allLinks.length; i++) {
+                    try {
+                        if (allLinks[i].matches(":target-current")) {
+                            currentId = allLinks[i].getAttribute("data-page-toc-link") || "";
+                        }
+                    } catch (_) {}
+                }
+                if (currentId) setActiveLink(currentId);
+            };
+            window.__nbPageTocScrollEnd = onScrollEnd;
+            document.addEventListener("scrollend", onScrollEnd);
+        } else if (typeof IntersectionObserver !== "undefined" && targetEntries.length > 0) {
+            const linkByTargetEl = new Map();
+            targetEntries.forEach(te => {
+                if (te.targetEl && !linkByTargetEl.has(te.targetEl)) {
+                    linkByTargetEl.set(te.targetEl, te.id);
+                }
+            });
+            window.__nbPageTocObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const hitId = linkByTargetEl.get(entry.target);
+                        if (hitId) setActiveLink(hitId);
+                    }
+                });
+            }, { rootMargin: "-16% 0px -70% 0px", threshold: 0 });
+            linkByTargetEl.forEach((_id, el) => window.__nbPageTocObserver.observe(el));
+        }
+    }
+
     function init() {
         initFilterWidget();
         initBlueprintGallery();
@@ -3755,6 +4840,7 @@
         initTopicMapFilter();
         initDigestFilter();
         initTagsIndexFilter();
+        initUniversalRightSidebarToc();
         initLazyVideos();
         openTargetVideoFromHash();
         ensureAiAtlasLoaded();
