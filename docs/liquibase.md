@@ -29,7 +29,7 @@
 
 ## Liquibase vs. Flyway
 
-- [liquibase.org: Liquibase vs. Flyway](https://www.liquibase.com/liquibase-vs-flyway)
+- [liquibase.org: Liquibase vs. Flyway](https://www.liquibase.com/resources/whitepapers/liquibase-vs-flyway-comparison-guide)
 - [medium: Database version control — Liquibase versus Flyway](https://medium.com/@ruxijitianu/database-version-control-liquibase-versus-flyway-9872d43ee5a4)
 
 ## PlanetScale
