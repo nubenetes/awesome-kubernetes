@@ -7714,6 +7714,102 @@ spec:
 *Official References (HTTP-200 Verified Documentation):* [Kubernetes v1.38: The Lotus of the Heart (Dec 16, 2026)](https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/) · [Dynamic Resource Allocation (`DRA`)](https://kubernetes.io/docs/concepts/resource-management/dynamic-resource-allocation/) · [Resize Container Resources In-Place](https://kubernetes.io/docs/tasks/configure-pod-container/resize-container-resources/) · [Kubernetes Feature Gates Reference](https://kubernetes.io/docs/reference/command-line-tools-reference/feature-gates/) · [KEP-3157 Streaming Lists (`WatchList`)](https://github.com/kubernetes/enhancements/issues/3157) · [KEP-4006 WebSocket Streaming](https://github.com/kubernetes/enhancements/issues/4006) · [KEP-5972 Dynamic Containers](https://github.com/kubernetes/enhancements/issues/5972) · [KEP-6395 Dynamic Ephemeral Volumes](https://github.com/kubernetes/enhancements/issues/6395) · [NVIDIA MIG User Guide](https://docs.nvidia.com/datacenter/tesla/mig-user-guide/latest/index.html) · [Google Cloud Blog: Scaling Agent Substrate on GKE — 1M RL Sandboxes in 28s (Dec 17, 2026)](https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s) · [Kubernetes v1.38 Platform Engineering Field Guide for AI Workloads (Nikila Fernando)](https://nikila.dev/devops/kubernetes-v1-38-field-guide/).
 
 *Cross-Linked Hubs:* [KEP-4960 Container Stop Signals](kubernetes-releases.md#kubernetes-138-kep-4960-container-stop-signals) · [KEP-3541 StatefulSet Recreate Strategy](kubernetes-releases.md#architectural-blueprint-kubernetes-138-kep-3541-statefulset-recreate-update-strategy) · [Complete Kubernetes Pod Lifecycle](kubernetes.md#architectural-blueprint-the-complete-kubernetes-pod-lifecycle-manifest-to-termination) · [Microsoft Foundry Hosted Agents on BYO AKS (Kata MicroVMs)](ai-agents-mcp.md#architectural-blueprint-microsoft-foundry-hosted-agents-on-bring-your-own-aks-kata-microvms-private-mcp-tools-egress-proxy-and-dual-layer-governance).
+
+## Architectural Blueprint: Kubernetes 1.35 cgroup v2 Gate and In-Place Pod Resize GA (Two Doors, Node-Pool Preflight and JVM Gotchas)
+
+!!! info "Kubernetes 1.35+ Has Two Doors — cgroup v2 Unlocks Zero-Restart In-Place Pod Resize GA While Legacy cgroup v1 Nodes Fail Kubelet Boot"
+    **[Kubernetes v1.35](https://kubernetes.io/blog/2025/12/17/kubernetes-v1-35-release/)** promotes **[In-Place Pod Resize (`KEP-1287`)](https://kubernetes.io/docs/tasks/configure-pod-container/resize-container-resources/)** to **General Availability (`GA`)** and enables **`failCgroupV1: true`** by default in upstream `kubelet` (*managed cloud providers may differ*). One command run across **every node pool** before your upgrade window — **`stat -fc %T /sys/fs/cgroup`** — decides whether you are performing a routine upgrade (**`cgroup2fs`**) or an **OS / node-pool migration** (**`tmpfs`**).
+
+<center markdown="1">
+
+[![Kubernetes 1.35+ cgroup v2 Gate and In-Place Pod Resize GA — Two Doors, Node-Pool Preflight and JVM Gotchas by Nubenetes](/images/nubenetes_k8s_135_cgroup_v2_in_place_pod_resize_two_doors.svg)](/images/nubenetes_k8s_135_cgroup_v2_in_place_pod_resize_two_doors.svg)
+
+</center>
+
+### 1. Door 1 (`cgroup v2`) vs. Door 2 (Legacy `cgroup v1`) in Kubernetes 1.35+
+
+| Dimension | Door 1: Live `cgroup v2` Node | Door 2: Legacy `cgroup v1` Node |
+| :--- | :--- | :--- |
+| **`stat -fc %T /sys/fs/cgroup`** | **`cgroup2fs`** | **`tmpfs`** |
+| **Common Node OS Images** | Ubuntu 22.04/24.04 LTS, **[Amazon Linux 2023](https://docs.aws.amazon.com/eks/latest/userguide/al2023.html)**, RHEL 9, Bottlerocket | Amazon Linux 2, CentOS 7, Oracle Linux 7 |
+| **Kubelet and `kubeadm` Behavior** | Normal boot; `InPlacePodVerticalScaling` active by default | `failCgroupV1: true` blocks `kubelet` boot (`Active: failed`); `kubeadm` join/upgrade emits a **hard preflight error** |
+| **Pod Resize Experience** | Patch `--subresource resize` → direct write to `memory.max` / `cpu.max` → **`restartCount: 0`**, same PID &amp; IP (`≈ seconds`) | Must recreate pod (delete → reschedule → pull → cold start → readiness probe, `≈ minutes`) or node never enters `Ready` |
+| **Required Action** | Validate container runtime (`containerd` 2.x / `CRI-O`) and configure JVM `resizePolicy` | **Perform an OS / node-pool migration** before upgrading; use `failCgroupV1: false` only as a temporary bridge |
+
+### 2. Kubernetes `cgroup v2` and In-Place Pod Resize Timeline (`v1.25` to `v1.38`)
+
+| Version | Milestone | Operational Impact |
+| :--- | :--- | :--- |
+| **`v1.25`** | **`cgroup v2` Stable / Default** | Unified hierarchy reached GA across Linux worker nodes |
+| **`v1.27`** | **In-Place Pod Resize Alpha** | `KEP-1287` introduced `--subresource resize` behind feature gate |
+| **`v1.31`** | **`cgroup v1` Maintenance Mode** | Upstream stopped investing in new `cgroup v1` features |
+| **`v1.33`** | **[In-Place Pod Resize Beta](https://kubernetes.io/blog/2025/05/16/kubernetes-v1-33-in-place-pod-resize-beta/)** | Enabled by default on `cgroup v2` clusters for testing &amp; staging |
+| **`v1.35`** | **Resize GA + `failCgroupV1: true`** | Zero-restart pod resize GA; upstream `kubelet` refuses `cgroup v1` boot by default |
+| **`v1.38`** | **Pod-Level In-Place Resize GA** | Shared Pod-level CPU/memory budgets resize in place (see **[v1.38 blueprint](kubernetes-releases.md#architectural-blueprint-kubernetes-v138-the-lotus-of-the-heart-for-ai-agents-and-shared-gpus-dra-gang-scheduled-deployments-in-place-resize-and-dynamic-pods)**) |
+
+### 3. Placeholder-Only Preflight CLI, Resize Patch and JVM-Safe YAML
+
+```bash
+# 1. Run across EVERY node pool (oldest AND newest autoscaled AMIs) before upgrading to 1.35+
+stat -fc %T /sys/fs/cgroup
+# Expected: cgroup2fs   (if tmpfs -> migrate that node pool off AL2 / CentOS 7 / OL7 first)
+
+# 2. Resize a running Pod in place (zero restart for CPU; memory depends on resizePolicy)
+kubectl patch pod payments-api \
+  --subresource resize \
+  -p '{"spec":{"containers":[{"name":"app","resources":{"limits":{"memory":"2Gi"}}}]}}'
+
+# 3. Confirm completion (same PID, same Pod IP, restartCount: 0 when NotRequired)
+kubectl get pod payments-api -o jsonpath='{.status.resize}{"\n"}{.status.containerStatuses[0].restartCount}{"\n"}'
+```
+
+```yaml
+# 1. JVM-safe resizePolicy: live CPU resize / startup boost, restart cleanly on memory changes
+apiVersion: v1
+kind: Pod
+metadata:
+  name: payments-api
+spec:
+  containers:
+    - name: app
+      image: registry.example.com/payments/api:1.4.0
+      resources:
+        requests:
+          cpu: "500m"
+          memory: "1Gi"
+        limits:
+          cpu: "2"
+          memory: "1Gi"
+      resizePolicy:
+        - resourceName: cpu
+          restartPolicy: NotRequired       # Live cpu.max update (ideal for startup CPU boost)
+        - resourceName: memory
+          restartPolicy: RestartContainer  # Recalculates JVM -Xmx cleanly at container boot
+---
+# 2. Temporary escape hatch ONLY — buy time during OS migration, never a permanent state
+apiVersion: kubelet.config.k8s.io/v1beta1
+kind: KubeletConfiguration
+failCgroupV1: false
+```
+
+*What to Notice (Production Upgrade and JVM Pitfalls):*
+
+1. **Audit Every Node Pool — Not Just the Oldest Node:** Checking only one legacy node misses mixed fleets where a newer autoscaled node group or Karpenter `EC2NodeClass` still launches an older `Amazon Linux 2` (`tmpfs`) AMI. Run `stat -fc %T /sys/fs/cgroup` once per node pool/template.
+2. **Older JVMs (`< 8u372` / `< 11.0.16`) OOMKill Under `cgroup v2`:** Pre-fix JDK builds cannot read `cgroup v2` `memory.max`, fall back to full physical host memory for heap ergonomics, and get `OOMKilled` right after migrating off `cgroup v1`. Upgrade container base JDK images before switching node OSes.
+3. **`-Xmx` Is Fixed at JVM Boot:** Increasing `memory.max` in place does not expand an already-initialized Java heap. Set `resizePolicy` → `RestartContainer` for `memory` on JVM workloads, and reserve restart-free in-place resize for `cpu` (e.g., **[GKE CPU startup boost](https://cloud.google.com/blog/products/containers-kubernetes/gke-cpu-startup-boost-faster-pod-starts-lower-costs)** patterns).
+4. **Do Not Leave `failCgroupV1: false` Permanently:** It is strictly a short-lived migration bridge. Plan node-pool replacement to **[Amazon Linux 2023](https://docs.aws.amazon.com/eks/latest/userguide/al2023.html)**, Ubuntu 22.04/24.04 LTS, RHEL 9, or Bottlerocket ahead of subsequent 1.36–1.38 upgrades.
+5. **Check Managed Provider Overrides and Runtime Compatibility:** Upstream defaults (`failCgroupV1: true`) can differ from managed control planes (EKS, AKS, GKE). Verify runtime (`containerd` 2.x / `CRI-O`), CNI, and `iptables`/nftables compatibility (especially on newer host LTS images) in staging first.
+
+### Official Documentation and References
+
+- **[Kubernetes v1.35 Release Blog](https://kubernetes.io/blog/2025/12/17/kubernetes-v1-35-release/)** — Official announcement covering In-Place Pod Resize GA and `cgroup v1` default failure behavior.
+- **[About cgroups v2 (Kubernetes Docs)](https://kubernetes.io/docs/concepts/architecture/cgroups/)** — Unified hierarchy requirements, detection command (`stat -fc %T /sys/fs/cgroup`), and runtime prerequisites.
+- **[Resize CPU and Memory Resources Assigned to Containers](https://kubernetes.io/docs/tasks/configure-pod-container/resize-container-resources/)** · **[KEP-1287: In-Place Update of Pod Resources](https://github.com/kubernetes/enhancements/tree/master/keps/sig-node/1287-in-place-update-pod-resources)** — Official `--subresource resize` task guide, `resizePolicy`, and design spec.
+- **[Kubelet Configuration (`v1beta1`)](https://kubernetes.io/docs/reference/config-api/kubelet-config.v1beta1/)** · **[`kubelet` CLI Reference](https://kubernetes.io/docs/reference/command-line-tools-reference/kubelet/)** — `failCgroupV1` configuration semantics and migration flags.
+- **[Kubernetes v1.33: In-Place Pod Resize Beta](https://kubernetes.io/blog/2025/05/16/kubernetes-v1-33-in-place-pod-resize-beta/)** — Beta graduation history leading into v1.35 GA.
+- **[Amazon EKS — Amazon Linux 2023 Guide](https://docs.aws.amazon.com/eks/latest/userguide/al2023.html)** · **[GKE CPU Startup Boost: Faster Pod Starts, Lower Costs](https://cloud.google.com/blog/products/containers-kubernetes/gke-cpu-startup-boost-faster-pod-starts-lower-costs)** — Managed node-OS migration and startup CPU burst patterns for JVM workloads.
+
+*Cross-Linked Hubs:* [Kubernetes v1.38 (The Lotus of the Heart) — Pod-Level In-Place Resize and DRA](kubernetes-releases.md#architectural-blueprint-kubernetes-v138-the-lotus-of-the-heart-for-ai-agents-and-shared-gpus-dra-gang-scheduled-deployments-in-place-resize-and-dynamic-pods) · [Kubernetes Autoscaling — HPA vs. VPA vs. Cluster Autoscaler](kubernetes-autoscaling.md#architectural-blueprint-kubernetes-autoscaling-hpa-vs-vpa-vs-cluster-autoscaler) · [Complete Kubernetes Pod Lifecycle](kubernetes.md#architectural-blueprint-the-complete-kubernetes-pod-lifecycle-manifest-to-termination) · [KEP-3541 StatefulSet Recreate Strategy](kubernetes-releases.md#architectural-blueprint-kubernetes-138-kep-3541-statefulset-recreate-update-strategy).
 """,
     "kubernetes-on-premise.md": """## Architectural Blueprint: VM Orchestration on Kubernetes — KubeVirt (CNCF Graduated) and KubeSwift (Cloud Hypervisor)
 

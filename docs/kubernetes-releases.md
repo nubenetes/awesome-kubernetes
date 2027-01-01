@@ -16,6 +16,14 @@
 
 </center>
 
+> **2026+ Nubenetes Architectural Blueprint — Kubernetes 1.35+ `cgroup v2` Gate and In-Place Pod Resize GA (`KEP-1287`):** Upstream `v1.35` pairs zero-restart **[In-Place Pod Resize GA](https://kubernetes.io/docs/tasks/configure-pod-container/resize-container-resources/)** with **`failCgroupV1: true`** by default (*managed providers may differ*). Run `stat -fc %T /sys/fs/cgroup` on every node pool before upgrading, upgrade older JVMs past `8u372` / `11.0.16`, and set `resizePolicy: RestartContainer` for JVM `memory`. Explore the **[full Two Doors blueprint &amp; YAML](/kubernetes-releases/#architectural-blueprint-kubernetes-135-cgroup-v2-gate-and-in-place-pod-resize-ga-two-doors-node-pool-preflight-and-jvm-gotchas)** and **[official `cgroup v2` docs](https://kubernetes.io/docs/concepts/architecture/cgroups/)**.
+
+<center markdown="1">
+
+[![Kubernetes 1.35+ cgroup v2 Gate and In-Place Pod Resize GA — Two Doors, Node-Pool Preflight and JVM Gotchas by Nubenetes](/images/nubenetes_k8s_135_cgroup_v2_in_place_pod_resize_two_doors.svg)](/images/nubenetes_k8s_135_cgroup_v2_in_place_pod_resize_two_doors.svg)
+
+</center>
+
 ## Kubernetes Operators and Controllers
   - [Kueue Release v0.14.0](https://github.com/kubernetes-sigs/kueue/releases/tag/v0.14.0) - *(Related to kubernetes-operators-controllers topic)*
 

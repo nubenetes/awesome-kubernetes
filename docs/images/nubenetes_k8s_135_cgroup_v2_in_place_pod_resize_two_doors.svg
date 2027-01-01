@@ -1,0 +1,205 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A"/>
+      <stop offset="55%" stop-color="#0D1426"/>
+      <stop offset="100%" stop-color="#090E1A"/>
+    </linearGradient>
+    <linearGradient id="hdr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#450A0A"/>
+      <stop offset="48%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#064E3B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#EF4444"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <marker id="arrSky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F87171"/>
+    </marker>
+    <marker id="arrGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1600" height="1120" fill="url(#bg)"/>
+
+  <!-- HEADER BANNER (y=24..128) -->
+  <rect x="36" y="24" width="1528" height="104" rx="14" fill="url(#hdr)" stroke="#334155" stroke-width="1.5"/>
+  <rect x="36" y="24" width="1528" height="4" rx="2" fill="url(#accent)"/>
+
+  <text x="66" y="52" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.8" font-weight="700" letter-spacing="1.8" fill="#7DD3FC">NUBENETES ARCHITECTURE BLUEPRINT · KUBERNETES v1.35+ · CGROUP v2 &amp; IN-PLACE POD RESIZE</text>
+  <text x="66" y="87" font-family="DejaVu Sans, Arial, sans-serif" font-size="30" font-weight="800" fill="#F8FAFC">Kubernetes 1.35+ Has Two Doors: cgroup v2 Decides Which One Opens</text>
+  <text x="66" y="113" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#CBD5E1"><tspan fill="#6EE7B7" font-weight="700">Door 1:</tspan> resizes pods with zero restarts (In-Place Resize GA)   ·   <tspan fill="#FCA5A5" font-weight="700">Door 2:</tspan> fails kubelet boot on legacy cgroup v1 nodes (failCgroupV1: true)</text>
+
+  <rect x="1220" y="42" width="314" height="28" rx="14" fill="#1E293B" stroke="#64748B" stroke-width="1.2"/>
+  <text x="1377" y="60" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#E2E8F0">Upstream Defaults · Providers May Differ</text>
+  <rect x="1220" y="78" width="314" height="28" rx="14" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="1377" y="96" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="11.2" font-weight="700" fill="#BAE6FD">stat -fc %T /sys/fs/cgroup</text>
+
+  <!-- BAND 1: CONTROL PLANE RESIZE FLOW & DECISION GATE (y=146..292) -->
+  <rect x="36" y="146" width="1528" height="146" rx="14" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Terminal Patch -->
+  <rect x="58" y="164" width="448" height="110" rx="10" fill="#0B1325" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="76" y="187" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#7DD3FC">PATCH SUBRESOURCE  (zsh · prod-cluster)</text>
+  <text x="76" y="210" font-family="DejaVu Sans Mono, monospace" font-size="11.4" fill="#E2E8F0">$ kubectl patch pod payments-api \</text>
+  <text x="76" y="229" font-family="DejaVu Sans Mono, monospace" font-size="11.4" fill="#E2E8F0">    --subresource resize -p \</text>
+  <text x="76" y="248" font-family="DejaVu Sans Mono, monospace" font-size="10.8" fill="#A7F3D0">    '{"spec":{"containers":[{"name":"app",</text>
+  <text x="76" y="264" font-family="DejaVu Sans Mono, monospace" font-size="10.8" fill="#A7F3D0">    "resources":{"limits":{"memory":"2Gi"}}}]}}'</text>
+
+  <line x1="506" y1="219" x2="546" y2="219" stroke="#38BDF8" stroke-width="2.2" marker-end="url(#arrSky)"/>
+
+  <!-- kube-apiserver -->
+  <rect x="552" y="172" width="186" height="94" rx="10" fill="#172554" stroke="#60A5FA" stroke-width="1.5"/>
+  <text x="645" y="205" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="800" fill="#EFF6FF">kube-apiserver</text>
+  <text x="645" y="228" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#BAE6FD">{authn} · {rbac}</text>
+  <text x="645" y="246" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#93C5FD">{resize subresource}</text>
+
+  <line x1="738" y1="219" x2="778" y2="219" stroke="#38BDF8" stroke-width="2.2" marker-end="url(#arrSky)" marker-start="url(#arrSky)"/>
+
+  <!-- etcd -->
+  <rect x="784" y="178" width="136" height="82" rx="10" fill="#1E1B4B" stroke="#A78BFA" stroke-width="1.5"/>
+  <text x="852" y="210" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="800" fill="#F3E8FF">etcd</text>
+  <text x="852" y="232" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#DDD6FE">desired: 2Gi</text>
+  <text x="852" y="249" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="#C4B5FD">pod spec delta</text>
+
+  <line x1="920" y1="219" x2="968" y2="219" stroke="#38BDF8" stroke-width="2.2" marker-end="url(#arrSky)"/>
+
+  <!-- Decision Gate -->
+  <rect x="974" y="164" width="566" height="110" rx="10" fill="#111C33" stroke="#FBBF24" stroke-width="1.6"/>
+  <text x="1257" y="191" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#FDE68A">DECISION GATE: kubelet start  (failCgroupV1: true)</text>
+  <rect x="1084" y="202" width="346" height="28" rx="6" fill="#0F172A" stroke="#64748B" stroke-width="1"/>
+  <text x="1257" y="220" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="11.8" font-weight="700" fill="#E2E8F0">$ stat -fc %T /sys/fs/cgroup</text>
+  <rect x="996" y="238" width="248" height="26" rx="13" fill="#450A0A" stroke="#EF4444" stroke-width="1"/>
+  <text x="1120" y="255" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#FECACA">↙ tmpfs (cgroup v1) → DOOR 2</text>
+  <rect x="1270" y="238" width="248" height="26" rx="13" fill="#064E3B" stroke="#34D399" stroke-width="1"/>
+  <text x="1394" y="255" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#A7F3D0">cgroup2fs ✓ → DOOR 1 ↘</text>
+
+  <!-- Gate Arrows to Two Doors -->
+  <line x1="650" y1="292" x2="412" y2="310" stroke="#F87171" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#arrRed)"/>
+  <line x1="1280" y1="292" x2="1188" y2="310" stroke="#34D399" stroke-width="2.2" marker-end="url(#arrGreen)"/>
+
+  <!-- BAND 2 LEFT: DOOR 2 — LEGACY cgroup v1 (x=36..788, y=312..694) -->
+  <rect x="36" y="312" width="752" height="382" rx="14" fill="#0F172A" stroke="#EF4444" stroke-width="1.8"/>
+  <rect x="36" y="312" width="752" height="44" rx="14" fill="#450A0A"/>
+  <rect x="36" y="342" width="752" height="14" fill="#450A0A"/>
+  <text x="62" y="340" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="800" fill="#FEE2E2">DOOR 2 · Legacy cgroup v1 Node</text>
+  <rect x="572" y="323" width="194" height="22" rx="11" fill="#7F1D1D" stroke="#FCA5A5" stroke-width="1"/>
+  <text x="669" y="338" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.4" font-weight="700" fill="#FEE2E2">✕  KUBELET FAILS BOOT</text>
+
+  <text x="62" y="384" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#FCA5A5">Common OS Images Returning tmpfs (cgroup v1 by default):</text>
+  <rect x="62" y="396" width="214" height="30" rx="15" fill="#2A0F14" stroke="#EF4444" stroke-width="1"/>
+  <text x="169" y="416" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.8" font-weight="700" fill="#FECACA">Amazon Linux 2</text>
+  <rect x="290" y="396" width="176" height="30" rx="15" fill="#2A0F14" stroke="#EF4444" stroke-width="1"/>
+  <text x="378" y="416" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.8" font-weight="700" fill="#FECACA">CentOS 7</text>
+  <rect x="480" y="396" width="206" height="30" rx="15" fill="#2A0F14" stroke="#EF4444" stroke-width="1"/>
+  <text x="583" y="416" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.8" font-weight="700" fill="#FECACA">Oracle Linux 7</text>
+
+  <!-- Terminal Failure -->
+  <rect x="62" y="442" width="700" height="72" rx="9" fill="#1C0D12" stroke="#EF4444" stroke-width="1.3"/>
+  <text x="82" y="469" font-family="DejaVu Sans Mono, monospace" font-size="12" fill="#E2E8F0">$ systemctl status kubelet   # illustrative</text>
+  <text x="82" y="495" font-family="DejaVu Sans Mono, monospace" font-size="12.5" font-weight="700" fill="#F87171">● Active: failed   →   node never returns Ready (cgroup v1 disabled)</text>
+
+  <!-- kubeadm hard error -->
+  <rect x="62" y="530" width="700" height="68" rx="9" fill="#2A0F14" stroke="#EF4444" stroke-width="1.3"/>
+  <text x="82" y="556" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#FCA5A5">✕  kubeadm preflight (join · upgrade) → Hard Error</text>
+  <text x="82" y="579" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#FEE2E2">You are NOT doing an in-place upgrade — you are doing an OS / node-pool migration.</text>
+
+  <!-- Escape Hatch -->
+  <rect x="62" y="612" width="700" height="64" rx="9" fill="#451A03" stroke="#F59E0B" stroke-width="1.4"/>
+  <text x="82" y="638" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="800" fill="#FDE68A">⚠  Temporary Escape Hatch Only:  failCgroupV1: false</text>
+  <text x="82" y="660" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.8" fill="#FEF3C7">Set in KubeletConfiguration solely to buy migration time — move to AL2023 / Ubuntu LTS / RHEL 9.</text>
+
+  <!-- BAND 2 RIGHT: DOOR 1 — LIVE cgroup v2 (x=812..1564, y=312..694) -->
+  <rect x="812" y="312" width="752" height="382" rx="14" fill="#0F172A" stroke="#10B981" stroke-width="1.8"/>
+  <rect x="812" y="312" width="752" height="44" rx="14" fill="#064E3B"/>
+  <rect x="812" y="342" width="752" height="14" fill="#064E3B"/>
+  <text x="838" y="340" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="800" fill="#ECFDF5">DOOR 1 · Live cgroup v2 Node</text>
+  <rect x="1334" y="323" width="208" height="22" rx="11" fill="#047857" stroke="#6EE7B7" stroke-width="1"/>
+  <text x="1438" y="338" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.4" font-weight="700" fill="#D1FAE5">✓  ZERO-RESTART RESIZE</text>
+
+  <text x="838" y="384" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#6EE7B7">Modern OS Images Returning cgroup2fs (kernel 5.15+ · containerd 2.x):</text>
+  <rect x="838" y="396" width="212" height="30" rx="15" fill="#052E24" stroke="#10B981" stroke-width="1"/>
+  <text x="944" y="416" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.6" font-weight="700" fill="#D1FAE5">Ubuntu 22.04 / 24.04</text>
+  <rect x="1064" y="396" width="224" height="30" rx="15" fill="#052E24" stroke="#10B981" stroke-width="1"/>
+  <text x="1176" y="416" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.6" font-weight="700" fill="#D1FAE5">Amazon Linux 2023</text>
+  <rect x="1302" y="396" width="236" height="30" rx="15" fill="#052E24" stroke="#10B981" stroke-width="1"/>
+  <text x="1420" y="416" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.6" font-weight="700" fill="#D1FAE5">RHEL 9 · Bottlerocket</text>
+
+  <!-- Cgroup write box -->
+  <rect x="838" y="442" width="700" height="72" rx="9" fill="#052E24" stroke="#10B981" stroke-width="1.3"/>
+  <text x="858" y="467" font-family="DejaVu Sans Mono, monospace" font-size="11.5" fill="#A7F3D0">../kubepods.slice/../memory.max  →  2147483648   (1Gi → 2Gi live)</text>
+  <text x="858" y="494" font-family="DejaVu Sans Mono, monospace" font-size="11.5" fill="#A7F3D0">../kubepods.slice/../cpu.max     →  200000 100000 (2 cores live)</text>
+
+  <!-- Live Status Box -->
+  <rect x="838" y="530" width="700" height="58" rx="9" fill="#065F46" stroke="#34D399" stroke-width="1.4"/>
+  <text x="1188" y="564" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.8" font-weight="800" fill="#ECFDF5">PodResizeInProgress → Done   ·   restartCount: 0   ·   Same PID · Same Pod IP</text>
+
+  <!-- JVM Gotchas Box -->
+  <rect x="838" y="602" width="700" height="74" rx="9" fill="#451A03" stroke="#F59E0B" stroke-width="1.4"/>
+  <text x="858" y="627" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.8" font-weight="800" fill="#FDE68A">⚠  JVM Gotchas After Switching to cgroup v2:</text>
+  <text x="858" y="647" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#FEF3C7">1. Older JVMs (&lt; 8u372 / &lt; 11.0.16) cannot read cgroup v2 → size heap from host RAM → OOMKilled.</text>
+  <text x="858" y="665" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#FEF3C7">2. -Xmx is fixed at boot → set resizePolicy: RestartContainer for memory (CPU resizes live).</text>
+
+  <!-- BAND 3: BEFORE VS AFTER RESIZE COMPARISON (y=714..892) -->
+  <rect x="36" y="714" width="1528" height="178" rx="14" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+  <text x="62" y="742" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="800" letter-spacing="1.2" fill="#CBD5E1">RESIZING A POD  ·  BEFORE vs. AFTER (IN-PLACE POD RESIZE GA — KEP-1287)</text>
+
+  <!-- Row Before -->
+  <rect x="62" y="756" width="1476" height="54" rx="9" fill="#2A0F14" stroke="#EF4444" stroke-width="1.2"/>
+  <text x="82" y="788" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="800" fill="#FCA5A5">Before 1.35 (Recreate):</text>
+  <text x="278" y="788" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.2" fill="#FEE2E2">edit limits  →  delete pod  →  re-schedule  →  image pull  →  cold start  →  readiness probe  →  ready</text>
+  <rect x="1296" y="768" width="224" height="30" rx="15" fill="#7F1D1D"/>
+  <text x="1408" y="787" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#FECACA">≈ minutes · cache lost</text>
+
+  <!-- Row After -->
+  <rect x="62" y="822" width="1476" height="54" rx="9" fill="#052E24" stroke="#10B981" stroke-width="1.4"/>
+  <text x="82" y="854" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="800" fill="#6EE7B7">1.35+ &amp; cgroup v2 (Live):</text>
+  <text x="278" y="854" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.2" fill="#D1FAE5">patch --subresource resize  →  kubelet  →  cgroup write  →  done   (no reschedule · no pull · no cold start)</text>
+  <rect x="1296" y="834" width="224" height="30" rx="15" fill="#065F46"/>
+  <text x="1408" y="853" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#A7F3D0">≈ seconds · 0 restarts</text>
+
+  <!-- BAND 4: VERSION TIMELINE & PREFLIGHT REMINDER (y=912..1054) -->
+  <rect x="36" y="912" width="1528" height="142" rx="14" fill="#0F172A" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="62" y="940" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="800" letter-spacing="1.2" fill="#7DD3FC">KUBERNETES CGROUP v2 &amp; IN-PLACE POD RESIZE TIMELINE (v1.25 → v1.35+)</text>
+
+  <!-- 5 Timeline Milestones -->
+  <rect x="62" y="954" width="262" height="48" rx="9" fill="#172554" stroke="#60A5FA" stroke-width="1.2"/>
+  <text x="193" y="975" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#DBEAFE">v1.25</text>
+  <text x="193" y="993" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#93C5FD">cgroup v2 stable / default</text>
+  <line x1="324" y1="978" x2="354" y2="978" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrSky)"/>
+
+  <rect x="360" y="954" width="262" height="48" rx="9" fill="#172554" stroke="#60A5FA" stroke-width="1.2"/>
+  <text x="491" y="975" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#DBEAFE">v1.27</text>
+  <text x="491" y="993" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#93C5FD">In-place resize Alpha</text>
+  <line x1="622" y1="978" x2="652" y2="978" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrSky)"/>
+
+  <rect x="658" y="954" width="262" height="48" rx="9" fill="#451A03" stroke="#FBBF24" stroke-width="1.2"/>
+  <text x="789" y="975" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#FEF3C7">v1.31</text>
+  <text x="789" y="993" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#FCD34D">cgroup v1 maintenance mode</text>
+  <line x1="920" y1="978" x2="950" y2="978" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrSky)"/>
+
+  <rect x="956" y="954" width="262" height="48" rx="9" fill="#1E3A8A" stroke="#60A5FA" stroke-width="1.2"/>
+  <text x="1087" y="975" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#DBEAFE">v1.33</text>
+  <text x="1087" y="993" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#93C5FD">In-place resize Beta</text>
+  <line x1="1218" y1="978" x2="1248" y2="978" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrSky)"/>
+
+  <rect x="1254" y="954" width="284" height="48" rx="9" fill="#064E3B" stroke="#34D399" stroke-width="1.6"/>
+  <text x="1396" y="975" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#ECFDF5">v1.35</text>
+  <text x="1396" y="993" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#A7F3D0">Resize GA + failCgroupV1: true</text>
+
+  <!-- Preflight Strip -->
+  <rect x="62" y="1012" width="1476" height="30" rx="6" fill="#1E1B4B"/>
+  <text x="800" y="1031" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.6" font-weight="700" fill="#E0E7FF">Preflight Rule: Run  stat -fc %T /sys/fs/cgroup  on EVERY node pool (oldest AND newest autoscaled AMIs) before your 1.35+ upgrade window.</text>
+
+  <!-- FOOTER BAR (y=1068..1096) -->
+  <rect x="36" y="1068" width="1528" height="28" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <text x="56" y="1086" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="600" fill="#94A3B8">Nubenetes Architecture Blueprint  ·  Kubernetes 1.35+  ·  cgroup v2 Preflight · In-Place Pod Resize GA (KEP-1287) · JVM Gotchas</text>
+  <text x="1544" y="1086" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#38BDF8">nubenetes.com/blueprints/</text>
+</svg>
