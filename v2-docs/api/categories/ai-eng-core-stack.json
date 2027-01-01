@@ -4,13 +4,13 @@
   "title": "AI Engineering: Core AI & Models",
   "dimension": "AI",
   "url": "https://nubenetes.com/ai-eng-core-stack/",
-  "resource_count": 15,
-  "fresh_2025_2026_count": 15,
+  "resource_count": 13,
+  "fresh_2025_2026_count": 13,
   "top_tags": [
     "[EMERGING]",
-    "[LLM]",
     "[DE FACTO STANDARD]",
     "[GPU]",
+    "[LLM]",
     "[COMMUNITY-TOOL]",
     "[GUIDE]"
   ],
@@ -71,19 +71,6 @@
       "summary": "Fixes OpenTelemetry 1.46 logging compatibility and documents CSRF security considerations when using Pydantic's Json type."
     },
     {
-      "title": "Anthropic Prompt Engineering Overview",
-      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]"
-      ],
-      "summary": "Official technical guide covering XML structuring, chain-of-thought, tool schemas, and evaluation-driven prompting."
-    },
-    {
       "title": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
       "url": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile",
       "year": "2026",
@@ -135,20 +122,6 @@
         "[EMERGING]"
       ],
       "summary": "IBM Research fine-tunes a 20B open-weight model with a dual-role LoRA adapter and render-repair loop to generate brand-compliant slide decks."
-    },
-    {
-      "title": "Pydantic Documentation and Validation Guide",
-      "url": "https://pydantic.dev/docs",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]",
-        "[LLM]"
-      ],
-      "summary": "Industry-standard Python type validation and JSON schema generation library powering modern LLM structured outputs."
     },
     {
       "title": "PyTorch Official Tutorials",

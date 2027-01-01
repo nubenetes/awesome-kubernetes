@@ -4,8 +4,8 @@
   "title": "Databases",
   "dimension": "Data & Advanced Analytics",
   "url": "https://nubenetes.com/databases/",
-  "resource_count": 149,
-  "fresh_2025_2026_count": 22,
+  "resource_count": 148,
+  "fresh_2025_2026_count": 21,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[GUIDE]",
@@ -252,20 +252,6 @@
         "[EMERGING]"
       ],
       "summary": "rockset.com: Sequoia Capital: Why We Moved from Elasticsearch to Rockset: Curated technical resource in Databases."
-    },
-    {
-      "title": "Tabularis: Open Source Desktop Client for Modern Databases with AI and MCP Integration",
-      "url": "https://github.com/TabularisDB/tabularis",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]",
-        "[MCP]"
-      ],
-      "summary": "*(Related to kubernetes-tools topic)*"
     },
     {
       "title": "tusacentral.com: MySQL on Kubernetes demystified",
@@ -673,6 +659,21 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Deconstructs patterns for building a robust message queue inside PostgreSQL. Leverages native SKIP LOCKED and SELECT FOR UPDATE syntax to process high-throughput transactional queues without external brokers."
+    },
+    {
+      "title": "blog.crunchydata.com: Using Kubernetes? Chances Are You Need a Database 🌟",
+      "url": "https://www.crunchydata.com/blog/using-kubernetes-chances-are-you-need-a-database",
+      "year": "2022",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[CASE STUDY]",
+        "[COMMUNITY-TOOL]",
+        "[GUIDE]"
+      ],
+      "summary": "Examines why PostgreSQL is standardizing on Kubernetes. Explains how the Crunchy Data PostgreSQL Operator implements high availability, automated back-ups, pgBackRest integration, and localized failovers for microservice application stacks."
     }
   ]
 }

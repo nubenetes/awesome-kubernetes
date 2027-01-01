@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Core AI, Python and Foundation Models Stack (AI Engineering Pillar 1)"
 dimension: "AI"
-resource_count: 15
-fresh_2025_2026_count: 15
+resource_count: 13
+fresh_2025_2026_count: 13
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai-eng-core-stack.md"
@@ -15,7 +15,7 @@ search:
 # Core AI, Python and Foundation Models Stack (AI Engineering Pillar 1)
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=AI" title="Explore all AI categories">AI</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>15</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>15</strong> Fresh (2025–2026)</a><a class="v2-intel-v1" href="/v1/ai-eng-core-stack/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=AI" title="Explore all AI categories">AI</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>13</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>13</strong> Fresh (2025–2026)</a><a class="v2-intel-v1" href="/v1/ai-eng-core-stack/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 !!! abstract "Deep-Dive Topic Pages"
@@ -147,11 +147,6 @@ While 80%+ of AI applications start with prompting and [RAG](/ai-rag-okf/), **[P
 ## Production Python For AI Systems (1)
 
   - **(2026)** [FastAPI 0.165.2](https://github.com/fastapi/fastapi/releases/tag/0.165.2) <span class='md-tag md-tag--info'>⭐ 105k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-12-11'>🟢 2026-12</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — Fixes OpenTelemetry 1.46 logging compatibility and documents CSRF security considerations when using Pydantic's Json type.
-## Curated References And Learning Resources
-
-  - **(2026)** [Anthropic Prompt Engineering Overview](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Official technical guide covering XML structuring, chain-of-thought, tool schemas, and evaluation-driven prompting.
-  - **(2026)** [Pydantic Documentation and Validation Guide](https://pydantic.dev/docs) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — Industry-standard Python type validation and JSON schema generation library powering modern LLM structured outputs.
-  - **(2026)** [PyTorch Official Tutorials](https://pytorch.org/tutorials) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Foundational tensor, autograd, distributed training, and model optimization tutorials.
 ## GPU Programming And CUDA Kernels
 
   - **(2026)** [Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile](https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — Technical guide to CUDA 13.5 Tile/SIMT interoperability, enabling tile-based GPU kernels to invoke cuFFTDx and NVSHMEM device libraries inside a single kernel.
@@ -162,6 +157,9 @@ While 80%+ of AI applications start with prompting and [RAG](/ai-rag-okf/), **[P
   - **(2026)** [DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency](https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Pure-RL post-training of Qwen3.8-27B on 1,200 long-horizon agent tasks using RadixArk's Miles framework, hitting 37% MFU and doubling Terminal-Bench 4.1 pass@1 (5.6% to 12.0%).
   - **(2026)** [Palette: Teaching a Small Model to Build Decks in Your Design Language](https://huggingface.co/blog/ibm-research/palette-deck-building) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — IBM Research fine-tunes a 20B open-weight model with a dual-role LoRA adapter and render-repair loop to generate brand-compliant slide decks.
   - **(2026)** [TorchCodec 1.0: The Media Layer of PyTorch](https://pytorch.org/blog/torchcodec-1-0-the-media-layer-of-pytorch) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — GA release of PyTorch's unified video, audio, and image decoding/encoding library featuring hardware-accelerated NVDEC GPU support and stable, GIL-releasing low-level pipeline APIs.
+## Curated References And Learning Resources
+
+  - **(2026)** [PyTorch Official Tutorials](https://pytorch.org/tutorials) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Foundational tensor, autograd, distributed training, and model optimization tutorials.
 ## Prompt Engineering Structured Outputs And Defense
 
   - **(2026)** [Decision Models in Hugging Face](https://huggingface.co/blog/decision) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Hugging Face introduces the Decision Model interface (`DecisionPipeline`, `AutoModelForDecision`, `/v1/systemone`) to replace slow generative JSON routing with single-pass calibrated probabilities.

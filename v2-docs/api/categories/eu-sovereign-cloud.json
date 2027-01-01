@@ -4,15 +4,14 @@
   "title": "EU Sovereign Cloud Overview & TCO",
   "dimension": "European Sovereign Cloud & Private DCs",
   "url": "https://nubenetes.com/eu-sovereign-cloud/",
-  "resource_count": 18,
-  "fresh_2025_2026_count": 18,
+  "resource_count": 14,
+  "fresh_2025_2026_count": 14,
   "top_tags": [
     "[EMERGING]",
     "[SOVEREIGN-EU]",
     "[COMMUNITY-TOOL]",
     "[COMPLIANCE]",
     "[DE FACTO STANDARD]",
-    "[HYPERVISOR]",
     "[SECURITY]",
     "[SOVEREIGN-CLOUD]"
   ],
@@ -46,46 +45,6 @@
         "[SOVEREIGN-EU]"
       ],
       "summary": "Standalone German sovereign cloud region built by AWS to isolate operational control planes inside the EU while retaining full AWS API compatibility — evaluated against German-owned providers under CLOUD Act considerations."
-    },
-    {
-      "title": "Bleu Trusted Cloud (Capgemini and Orange)",
-      "url": "https://www.bleucloud.fr/engagements-rse",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]",
-        "[SOVEREIGN-EU]"
-      ],
-      "summary": "Independent French company operating sovereign Azure-stack and Microsoft 365 environments within France to address SecNumCloud 3.2 criteria for public administrations."
-    },
-    {
-      "title": "CCN-CERT Esquema Nacional de Seguridad (ENS)",
-      "url": "https://ens.ccn.cni.es/en/home",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]"
-      ],
-      "summary": "Authoritative Spanish cybersecurity standard (Basico, Medio, Alto) required for government agencies, healthcare, banking suppliers, and regulated digital services in Spain."
-    },
-    {
-      "title": "CISPE: Cloud Infrastructure Services Providers in Europe",
-      "url": "https://www.cispe.cloud",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]"
-      ],
-      "summary": "Trade association of European cloud infrastructure providers driving fair software licensing principles, GDPR Data Protection Code of Conduct compliance, and anti-lock-in cloud portability standards."
     },
     {
       "title": "Data Transfer Agent (DTA): Open-Source Implementation of EN 18235 Trusted Data Transactions",
@@ -221,21 +180,6 @@
         "[EMERGING]"
       ],
       "summary": "French trusted-cloud joint venture coupling Thales sovereign operational control and encryption custody with Google Cloud infrastructure."
-    },
-    {
-      "title": "Sovereign Cloud Stack (SCS)",
-      "url": "https://sovereigncloudstack.org",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]",
-        "[HYPERVISOR]",
-        "[SOVEREIGN-EU]"
-      ],
-      "summary": "Open-source European reference stack (OpenStack, Kubernetes, Ceph, IaC standards) backed by OSBA and adopted by German and European sovereign providers such as PlusServer, STACKIT partners, and Cleura to prevent vendor lock-in."
     },
     {
       "title": "cloud-mercato.com: Public Cloud Reference 🌟",

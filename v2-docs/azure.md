@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Microsoft Azure"
 dimension: "Cloud Providers (Hyperscalers)"
-resource_count: 415
-fresh_2025_2026_count: 143
+resource_count: 409
+fresh_2025_2026_count: 137
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/azure.md"
@@ -15,7 +15,7 @@ search:
 # Microsoft Azure
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Cloud%20Providers%20%28Hyperscalers%29" title="Explore all Cloud Providers (Hyperscalers) categories">Cloud Providers (Hyperscalers)</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>415</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>143</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>1</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-active-directory-vs-microsoft-entra-id-cloud-and-hybrid-identity-mapping-phased-migration-and-zero-trust-controls">📐 8 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 415 Links ↓</a><a class="v2-intel-v1" href="/v1/azure/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Cloud%20Providers%20%28Hyperscalers%29" title="Explore all Cloud Providers (Hyperscalers) categories">Cloud Providers (Hyperscalers)</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>409</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>137</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>1</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-active-directory-vs-microsoft-entra-id-cloud-and-hybrid-identity-mapping-phased-migration-and-zero-trust-controls">📐 8 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 409 Links ↓</a><a class="v2-intel-v1" href="/v1/azure/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="https://www.youtube.com/playlist?list=PLXtR-bPJqsng">Azure Cross-Tenant Identity (WIF)</a> · <a href="/videos/cloud-native/#azure-kubernetes-service-aks-for-it-admins">AKS for IT Admins (36 Eps · MS Learn)</a> · <a href="/videos/#enterprise-ai-agents-agentic-sre">Azure SRE Agent (30-Part Masterclass)</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
@@ -1644,11 +1644,6 @@ az aks nodepool delete --resource-group rg-aks-example --cluster-name aks-exampl
   - **(2026)** [Announcing Public Preview of Terraform Export from the Azure Portal](https://techcommunity.microsoft.com/blog/azure-deployments-blog/announcing-public-preview-of-terraform-export-from-the-azure-portal/4409889) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *(Related to terraform topic)*
   - **(2026)** [techcommunity.microsoft.com: ARM Template Specs now GA!](https://techcommunity.microsoft.com/blog/azure-deployments-blog/arm-template-specs-now-ga/2402618) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — techcommunity.microsoft.com: ARM Template Specs now GA!: Curated technical resource in Azure.
   - [docs.microsoft.com: Azure Resource Manager template specs](https://learn.microsoft.com/en-us/azure/azure-resource-manager/templates/template-specs)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for docs.microsoft.com: Azure Resource Manager template specs covering ARM Templates in Azure (learn.microsoft.com).
-## Azure AD And RBAC. Azure Tenant And Azure Subscription. Service Principal SPN. Microsoft Entra
-
-  - **(2026)** [devtoolhub.com: Azure Managed Identity vs Service Principal: Which to Use](https://devtoolhub.com/azure-managed-identity-vs-service-principal) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — A managed identity is a service principal that Azure manages. Compares secret handling, role assignment and CLI setup for each, covers the default Contributor role that `az webapp identity assign` grants, and GitHub OIDC federated credentials for CI.
-  - **(2026)** [learn.microsoft.com: Subscriptions, licenses, accounts, and tenants for Microsoft's cloud offerings](https://learn.microsoft.com/en-us/microsoft-365/tenant/subscriptions-licenses-accounts-and-tenants-for-microsoft-cloud-offerings?view=o365-worldwide) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — learn.microsoft.com: Subscriptions, licenses, accounts, and tenants for Microsoft's cloud offerings: Curated technical resource in Azure.
-  - [stackoverflow.com: What is the difference between an Azure tenant and' Azure subscription?](https://stackoverflow.com/questions/47307368/what-is-the-difference-between-an-azure-tenant-and-azure-subscription)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for stackoverflow.com: What is the difference between an Azure tenant and' Azure subscription? covering Azure AD and RBAC. Azure Tenant and Azure Subscription. Service Principal SPN. Microsoft Entra in Azure (stackoverflow.com).
 ## Azure Landing Zones
 
   - **(2026)** [Announcing General Availability of Terraform Azure Verified Modules for Platform Landing Zone (ALZ)](https://techcommunity.microsoft.com/blog/azure-deployments-blog/announcing-general-availability-of-terraform-azure-verified-modules-for-platform/4366027) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — *(Related to terraform topic)*
@@ -1735,22 +1730,18 @@ az aks nodepool delete --resource-group rg-aks-example --cluster-name aks-exampl
 ### Network Security (2)
 
   - **(2024)** [learn.microsoft.com: Azure network security overview](https://learn.microsoft.com/en-us/azure/security/fundamentals/network-overview) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Comprehensive structural baseline for cloud perimeter security, private links, virtual firewalls, and application gateways. Forms the backbone of Azure's architectural recommendations for implementing defense-in-depth security.
+## Azure AD And RBAC. Azure Tenant And Azure Subscription. Service Principal SPN. Microsoft Entra
+
+  - **(2026)** [devtoolhub.com: Azure Managed Identity vs Service Principal: Which to Use](https://devtoolhub.com/azure-managed-identity-vs-service-principal) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — A managed identity is a service principal that Azure manages. Compares secret handling, role assignment and CLI setup for each, covers the default Contributor role that `az webapp identity assign` grants, and GitHub OIDC federated credentials for CI.
+  - [stackoverflow.com: What is the difference between an Azure tenant and' Azure subscription?](https://stackoverflow.com/questions/47307368/what-is-the-difference-between-an-azure-tenant-and-azure-subscription)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for stackoverflow.com: What is the difference between an Azure tenant and' Azure subscription? covering Azure AD and RBAC. Azure Tenant and Azure Subscription. Service Principal SPN. Microsoft Entra in Azure (stackoverflow.com).
 ## Azure Bicep (1)
 
   - **(2026)** [techcommunity.microsoft.com: Announcing public preview of Bicep templates support for Microsoft Graph](https://techcommunity.microsoft.com/blog/azure-deployments-blog/announcing-public-preview-of-bicep-templates-support-for-microsoft-graph/4141772) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — techcommunity.microsoft.com: Announcing public preview of Bicep templates support for Microsoft Graph: Curated technical resource in Azure.
   - [faun.pub: From Terraform to Azure Bicep: What You Need to Know about syntax](https://camargo-wes.medium.com/from-terraform-to-azure-bicep-what-you-need-to-know-bb1c404b7603) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for faun.pub: From Terraform to Azure Bicep: What You Need to Know about syntax covering Azure Bicep in Azure (camargo-wes.medium.com).
-## Azure CLI. AZ CLI
-
-  - **(2026)** [Announcing Public Preview of the next generation of Azure CLI and Azure PowerShell](https://techcommunity.microsoft.com/blog/azuretoolsblog/announcing-public-preview-of-the-next-generation-of-azure-cli-and-azure-powershe/4573824) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Public preview announcement of Microsoft's next-generation Azure CLI and Azure PowerShell (azclips) built on a unified command engine with named profiles and agent-ready design.
-  - [docs.microsoft.com: Expand virtual hard disks on a Linux VM with the Azure CLI](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/expand-disks)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for docs.microsoft.com: Expand virtual hard disks on a Linux VM with the Azure CLI covering Azure CLI. AZ CLI in Azure (learn.microsoft.com).
 ## Azure Container Apps
 
   - **(2026)** [Deploying an AI Application on Azure Container Apps](https://techcommunity.microsoft.com/blog/azureinfrastructureblog/deploying-an-ai-application-on-azure-container-apps/4572612) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Incremental production-readiness blueprint for packaging and securing AI applications such as Streamlit prototypes on Azure Container Apps.
   - [Azure Container Apps](https://azure.microsoft.com/en-us/products/container-apps)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Azure Container Apps covering Azure Container Apps in Azure (azure.microsoft.com).
-## Azure Functions
-
-  - **(2026)** [No public doors: Shipping containerized Azure functions through a fully private DevOps pipeline](https://techcommunity.microsoft.com/blog/azureinfrastructureblog/no-public-doors-shipping-containerized-azure-functions-through-a-fully-private-d/4577800) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Step-by-step security architecture for building, pushing, and deploying containerized Azure Functions into locked-down VNets with zero public PaaS endpoints.
-  - **(2021)** [azurebrains.com: Despliega tu Azure Function App con Terraform y Azure DevOps 🌟](https://blog.azurebrains.com/2021/03/25/despliega-azure-function-terraform-azuredevops) <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for azurebrains.com: Despliega tu Azure Function App con Terraform y Azure DevOps 🌟 covering Azure Functions in Azure (blog.azurebrains.com).
 ## Azure Load Testing
 
   - **(2026)** [Azure Load Testing](https://azure.microsoft.com/en-us/products/app-testing) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Azure Load Testing: Curated technical resource in Azure.
@@ -1759,10 +1750,6 @@ az aks nodepool delete --resource-group rg-aks-example --cluster-name aks-exampl
 
   - **(2026)** [Designing GitHub Actions Runners on Private AKS with a Secured Azure Virtual WAN Hub](https://techcommunity.microsoft.com/blog/azureinfrastructureblog/designing-github-actions-runners-on-private-aks-with-a-secured-azure-virtual-wan/4574649) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Reference architecture for hosting ephemeral GitHub Actions Runner Controller (ARC) runners on a private AKS cluster behind a secured Azure Virtual WAN hub and Azure Firewall.
   - [Azure Virtual WAN introduces its first SaaS offering](https://azure.microsoft.com/en-us/blog/azure-virtual-wan-introduces-its-first-saas-offering)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Azure Virtual WAN introduces its first SaaS offering covering Azure Virtual WAN. vWAN in Azure (azure.microsoft.com).
-## Microsoft Graph Powershell SDK
-
-  - **(2026)** [techtarget.com: Get up to speed with PowerShell and the Microsoft Graph API](https://www.techtarget.com/news/Get-up-to-speed-with-PowerShell-and-the-Microsoft-Graph-API/861981) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — **Microsoft plans to retire technologies that admins depend on to handle Office 365 and other cloud services via PowerShell. Learn how to start with this newer management method.**
-  - [docs.microsoft.com: Microsoft Graph migration](https://learn.microsoft.com/en-us/cli/azure/microsoft-graph-migration?view=azure-cli-latest&tabs=powershell)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for docs.microsoft.com: Microsoft Graph migration covering Microsoft Graph PowerShell SDK in Azure (learn.microsoft.com).
 ## Architecture
 
   - **(2025)** [learn.microsoft.com: Mission-critical workloads](https://learn.microsoft.com/en-us/azure/well-architected/mission-critical/mission-critical-overview) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Well-Architected guidance focusing on baseline patterns for mission-critical enterprise workloads. Outlines structural patterns for failure-domain isolation, operational health modeling, and continuous validation methodologies.
@@ -1775,15 +1762,9 @@ az aks nodepool delete --resource-group rg-aks-example --cluster-name aks-exampl
 ## Azure Monitor
 
   - **(2026)** [Monitor your Azure cloud estate - Cloud Adoption Framework](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/management/monitor) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — This Microsoft Learn article outlines how to plan, configure, and optimize monitoring for Azure cloud environments. It covers integrating data from other clouds, on-premises, and edge locations, and details monitoring responsibilities based on deployment models (IaaS, PaaS, SaaS). The article emphasizes defining a monitoring strategy to detect, diagnose, and predict issues.
-## Microsoft Sentinel
-
-  - **(2026)** [Autonomous AI Cyberattacks: Architecting Cyber Defense with Azure](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/autonomous-ai-cyberattacks-architecting-cyber-defense-with-azure/4574658) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Reference architecture for a human-governed Autonomous Cyber Defense Framework integrating Microsoft Sentinel, Defender XDR, Security Copilot, Entra, and Foundry agents.
 ## Sandbox Environments
 
   - **(2026)** [Azure Sandbox](https://learn.microsoft.com/en-us/azure/architecture/guide/azure-sandbox/azure-sandbox) <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A highly structured framework for rapidly spinning up isolated, secure development environments (sandboxes) on Azure. The architecture features pre-configured networking, automated lifecycle policies to prevent cost overrun, and mock workloads. It is perfect for developers to safely test cloud-native architectures and PoCs.
-## Secure DevOps Kit For Azure
-
-  - **(2026)** [ismiletechnologies.com: Secure DevOps Kit For Azure(AzSK)](https://ismiletechnologies.com/devsecops/secure-devops-kit-azureazsk) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — ismiletechnologies.com: Secure DevOps Kit For Azure(AzSK): Curated technical resource in Azure.
 ## Artificial Intelligence
 
 ### Generative AI
@@ -1859,12 +1840,18 @@ az aks nodepool delete --resource-group rg-aks-example --cluster-name aks-exampl
 ## Azure API Management
 
   - [azure.microsoft.com: Azure API Management](https://azure.microsoft.com/en-us/products/api-management) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for azure.microsoft.com: Azure API Management covering Azure API Management in Azure (azure.microsoft.com).
+## Azure CLI. AZ CLI
+
+  - [docs.microsoft.com: Expand virtual hard disks on a Linux VM with the Azure CLI](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/expand-disks)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for docs.microsoft.com: Expand virtual hard disks on a Linux VM with the Azure CLI covering Azure CLI. AZ CLI in Azure (learn.microsoft.com).
 ## Azure Container Instances
 
   - [azure.microsoft.com: Azure Container Instances](https://azure.microsoft.com/en-us/products/container-instances) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for azure.microsoft.com: Azure Container Instances covering Azure Container Instances in Azure (azure.microsoft.com).
 ## Azure Extended Zones
 
   - [Azure Extended Zones: Azure Extended Zones are small-footprint extensions of Azure to serve low latency or data residency workloads](https://learn.microsoft.com/en-us/azure/extended-zones) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Azure Extended Zones: Azure Extended Zones are small-footprint extensions of Azure to serve low latency or data residency workloads covering Azure Extended Zones in Azure (learn.microsoft.com).
+## Azure Functions
+
+  - **(2021)** [azurebrains.com: Despliega tu Azure Function App con Terraform y Azure DevOps 🌟](https://blog.azurebrains.com/2021/03/25/despliega-azure-function-terraform-azuredevops) <span class='md-tag md-tag--warning'>[SPANISH CONTENT]</span> 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for azurebrains.com: Despliega tu Azure Function App con Terraform y Azure DevOps 🌟 covering Azure Functions in Azure (blog.azurebrains.com).
 ## Azure Naming Convention
 
   - [docs.microsoft.com: Define your naming convention](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/azure-best-practices/resource-naming) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — [seifbassem.com: Azure Naming Tool](https://blog.seifbassem.com/blogs/posts/azure-naming-tool)
@@ -1895,6 +1882,9 @@ az aks nodepool delete --resource-group rg-aks-example --cluster-name aks-exampl
 ## Microservices
 
   - **(2020)** [techcommunity.microsoft.com: Building a path to success for microservices and .NET Core - Project Tye + GitHub Actions](https://techcommunity.microsoft.com/blog/appsonazureblog/building-a-path-to-success-for-microservices-and-net-core---project-tye--github-/1502270)  <span class='md-tag md-tag--critical'>[LEGACY]</span> — Explores local microservice discovery and container orchestration using Microsoft's experimental Project Tye alongside GitHub Actions. While Project Tye is legacy, it represents a core structural stage in .NET microservices evolution.
+## Microsoft Graph Powershell SDK
+
+  - [docs.microsoft.com: Microsoft Graph migration](https://learn.microsoft.com/en-us/cli/azure/microsoft-graph-migration?view=azure-cli-latest&tabs=powershell)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for docs.microsoft.com: Microsoft Graph migration covering Microsoft Graph PowerShell SDK in Azure (learn.microsoft.com).
 ## Modern Workplace
 
   - **(2022)** [techcommunity.microsoft.com: Use PowerShell to retrieve all assigned Intune policies and applications per Azure AD group!](https://techcommunity.microsoft.com/discussions/microsoft-intune/use-powershell-to-retrieve-all-assigned-intune-policies-and-applications-per-azu/3217498) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Provides script patterns querying the unified Microsoft Graph endpoint to audit active Intune configuration policy rules, profile objects, and custom group assignments for reporting compliance.

@@ -4,8 +4,8 @@
   "title": "Google Cloud Platform (GCP)",
   "dimension": "Cloud Providers (Hyperscalers)",
   "url": "https://nubenetes.com/GoogleCloudPlatform/",
-  "resource_count": 76,
-  "fresh_2025_2026_count": 39,
+  "resource_count": 75,
+  "fresh_2025_2026_count": 38,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[GUIDE]",
@@ -167,20 +167,6 @@
         "[MLOPS]"
       ],
       "summary": "Curator Insight: Official Google Cloud repository containing production MLOps pipelines, custom distributed training jobs, and model serving examples on Vertex AI. Live Grounding: Demonstrates Kubeflow-based Vertex AI Pipelines, Ray on Vertex AI, and GPU/TPU workload portability with Google Kubernetes Engine (GKE)."
-    },
-    {
-      "title": "Google Cloud Vertex AI and Gemini Enterprise Agent Platform",
-      "url": "https://cloud.google.com/gemini/platform",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[CLOUD-AI]",
-        "[EMERGING]"
-      ],
-      "summary": "Google Cloud's unified enterprise AI platform featuring Model Garden, Vertex AI Agent Builder, managed Agent Engine runtime, Grounding with Google Search, and seamless portability to GKE."
     },
     {
       "title": "What's new with Google Cloud",
@@ -696,6 +682,19 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Details the operational release of GKE on Microsoft Azure and the standardized Multi-cloud API. Analyzes how GKE clusters on AWS and Azure are provisioned, updated, and consolidated using unified control plane paradigms."
+    },
+    {
+      "title": "cloud.google.com: Cloud DNS explained!",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/cloud-dns-explained",
+      "year": "2021",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A technical breakdown of Cloud DNS, Google Cloud's high-performance, resilient, global Domain Name System. Details private DNS zones, split-horizon configurations, and integration with VPC networks, which together ensure robust service discovery within enterprise infrastructures."
     }
   ]
 }

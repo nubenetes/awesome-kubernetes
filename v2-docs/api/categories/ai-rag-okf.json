@@ -4,8 +4,8 @@
   "title": "AI RAG & OKF",
   "dimension": "AI",
   "url": "https://nubenetes.com/ai-rag-okf/",
-  "resource_count": 62,
-  "fresh_2025_2026_count": 62,
+  "resource_count": 61,
+  "fresh_2025_2026_count": 61,
   "top_tags": [
     "[EMERGING]",
     "[RAG]",
@@ -263,6 +263,20 @@
         "[LLM]"
       ],
       "summary": "Stateful Agent OS enabling LLMs to explicitly manage their own tiered memory hierarchy (in-context core memory vs archival recall storage) across long-running autonomous tasks."
+    },
+    {
+      "title": "Ragas v0.4.4",
+      "url": "https://github.com/vibrantlabsai/ragas/releases/tag/v0.4.4",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": 16600,
+      "gh_license": "Apache-2.0",
+      "cncf_status": null,
+      "tags": [
+        "[DE FACTO STANDARD]",
+        "[RAG]"
+      ],
+      "summary": "Critical security and compatibility release for the Ragas RAG/agent evaluation library fixing SSRF CVE-2026-6587 and restoring langchain-community 0.4 and Claude/OpenAI support."
     },
     {
       "title": "GitHub: deepset-ai/haystack",
@@ -554,34 +568,6 @@
       "summary": "Independent evaluation of Papr's open-weights code embedding models (0.6B and 4B) against Qwen3-Embedding baselines, 1-bit TurboQuant compression, and BM25 hybrid search in Qdrant."
     },
     {
-      "title": "Foundry IQ: now managed for you in every Foundry project",
-      "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/foundry-iq-now-managed-for-you-in-every-foundry-project/4573316",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[CLOUD-AI]",
-        "[EMERGING]"
-      ],
-      "summary": "Announcement and setup guide for managed Foundry IQ, embedding Azure AI Search agentic retrieval and parallel query planning directly into Microsoft Foundry projects."
-    },
-    {
-      "title": "GitHub: explodinggradients/ragas",
-      "url": "https://github.com/vibrantlabsai/ragas",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]",
-        "[RAG]"
-      ],
-      "summary": "De facto open-source evaluation framework for measuring RAG and agentic retrieval quality across faithfulness, answer relevancy, context precision, and context recall in CI/CD pipelines."
-    },
-    {
       "title": "Google Cloud: How the Open Knowledge Format Can Improve Data Sharing (OKF v0.1)",
       "url": "https://cloud.google.com/blog/products/data-analytics/how-the-open-knowledge-format-can-improve-data-sharing",
       "year": "2026",
@@ -725,6 +711,20 @@
         "[EMERGING]"
       ],
       "summary": "This video details a Zero-Trust RAG architecture designed to prevent enterprise AI data leaks by utilizing Microsoft Foundry IQ, Azure AI Search document-level security trimming, and Microsoft Entra ID OAuth 2.0 On-Behalf-Of (OBO) delegated tokens. It enforces ACL and RBAC filtering directly across data sources like ADLS Gen2, Blob Storage, and SharePoint prior to prompt assembly, ensuring users only retrieve data they are explicitly authorized to access."
+    },
+    {
+      "title": "Improving Developer Experience in the Age of Agents",
+      "url": "https://weaviate.io/blog/developer-experience-agentic-age",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]",
+        "[RAG]"
+      ],
+      "summary": "Empirical engineering analysis by Weaviate on adapting technical documentation, SDK guidance, and Markdown endpoints for AI coding agents."
     }
   ]
 }

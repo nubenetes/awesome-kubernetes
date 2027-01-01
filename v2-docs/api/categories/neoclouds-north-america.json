@@ -4,8 +4,8 @@
   "title": "North America Neoclouds (US & Canada)",
   "dimension": "Neoclouds & GPU AI Clouds",
   "url": "https://nubenetes.com/neoclouds-north-america/",
-  "resource_count": 19,
-  "fresh_2025_2026_count": 19,
+  "resource_count": 17,
+  "fresh_2025_2026_count": 17,
   "top_tags": [
     "[EMERGING]",
     "[GPU]",
@@ -161,21 +161,6 @@
       "summary": "Vertically integrated US and Canadian data center operator transforming 100% renewable grid-connected substations in Texas and British Columbia into H100/H200 and Blackwell clusters."
     },
     {
-      "title": "Lambda Cloud and 1-Click Clusters",
-      "url": "https://lambda.com",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]",
-        "[GPU]",
-        "[NEOCLOUD]"
-      ],
-      "summary": "San Jose AI compute specialist offering reserved NVIDIA HGX/Blackwell InfiniBand clusters, deep-learning stack images, and clean per-hour pricing vs AWS/Azure."
-    },
-    {
       "title": "Modal: Serverless Python GPU Cloud",
       "url": "https://modal.com",
       "year": "2026",
@@ -203,19 +188,6 @@
         "[NEOCLOUD]"
       ],
       "summary": "Decentralized and multi-Neocloud GPU aggregation platform orchestrating on-demand H100/H200/B200 clusters and distributed reinforcement-learning training across verified global providers."
-    },
-    {
-      "title": "QScale High-Density Computing Campuses (Quebec, Canada)",
-      "url": "https://www.qscale.com",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]"
-      ],
-      "summary": "Clean Canadian hydro-powered supercomputing and AI campus operator in Levis (Quebec) pairing zero-water cooling with circular greenhouse heat recovery under PIPEDA/Quebec Law 25 governance."
     },
     {
       "title": "RunPod: Global Pod and Serverless GPU Cloud",

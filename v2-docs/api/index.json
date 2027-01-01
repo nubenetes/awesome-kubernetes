@@ -12,11 +12,11 @@
     "v1_archive": "https://nubenetes.com/v1/"
   },
   "stats": {
-    "v1_total_inventory": 22433,
-    "v2_total_resources": 18239,
-    "v2_verified_online": 14061,
-    "v2_fresh_2025_2026": 5327,
-    "v2_deep_ai_summaries": 12965,
+    "v1_total_inventory": 22434,
+    "v2_total_resources": 18240,
+    "v2_verified_online": 13735,
+    "v2_fresh_2025_2026": 5328,
+    "v2_deep_ai_summaries": 12966,
     "v2_cncf_projects": 64,
     "v2_categories": 171,
     "v2_architecture_blueprints": 117
@@ -153,8 +153,8 @@
       "v1_url": "https://nubenetes.com/v1/ai-agents-mcp/",
       "api_url": "https://nubenetes.com/api/categories/ai-agents-mcp.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai-agents-mcp.md",
-      "resource_count": 547,
-      "fresh_2025_2026_count": 545,
+      "resource_count": 545,
+      "fresh_2025_2026_count": 543,
       "freshness": "active",
       "top_tags": [
         "[MCP]",
@@ -252,8 +252,8 @@
       "v1_url": "https://nubenetes.com/v1/ai-eng-app-frameworks/",
       "api_url": "https://nubenetes.com/api/categories/ai-eng-app-frameworks.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai-eng-app-frameworks.md",
-      "resource_count": 8,
-      "fresh_2025_2026_count": 7,
+      "resource_count": 7,
+      "fresh_2025_2026_count": 6,
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
@@ -341,14 +341,14 @@
       "v1_url": "https://nubenetes.com/v1/ai-eng-core-stack/",
       "api_url": "https://nubenetes.com/api/categories/ai-eng-core-stack.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai-eng-core-stack.md",
-      "resource_count": 15,
-      "fresh_2025_2026_count": 15,
+      "resource_count": 13,
+      "fresh_2025_2026_count": 13,
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
-        "[LLM]",
         "[DE FACTO STANDARD]",
         "[GPU]",
+        "[LLM]",
         "[COMMUNITY-TOOL]",
         "[GUIDE]"
       ],
@@ -409,17 +409,18 @@
           "summary": "Fixes OpenTelemetry 1.46 logging compatibility and documents CSRF security considerations when using Pydantic's Json type."
         },
         {
-          "title": "Anthropic Prompt Engineering Overview",
-          "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview",
+          "title": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
+          "url": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile",
           "year": "2026",
           "stars": 3,
           "gh_stars": null,
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[EMERGING]"
+            "[EMERGING]",
+            "[GPU]"
           ],
-          "summary": "Official technical guide covering XML structuring, chain-of-thought, tool schemas, and evaluation-driven prompting."
+          "summary": "Technical guide to CUDA 13.5 Tile/SIMT interoperability, enabling tile-based GPU kernels to invoke cuFFTDx and NVSHMEM device libraries inside a single kernel."
         }
       ]
     },
@@ -432,8 +433,8 @@
       "v1_url": "https://nubenetes.com/v1/ai-eng-infra-cloud/",
       "api_url": "https://nubenetes.com/api/categories/ai-eng-infra-cloud.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai-eng-infra-cloud.md",
-      "resource_count": 54,
-      "fresh_2025_2026_count": 54,
+      "resource_count": 53,
+      "fresh_2025_2026_count": 53,
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
@@ -536,13 +537,12 @@
       "v1_url": "https://nubenetes.com/v1/ai-eng-prod-evals/",
       "api_url": "https://nubenetes.com/api/categories/ai-eng-prod-evals.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai-eng-prod-evals.md",
-      "resource_count": 32,
-      "fresh_2025_2026_count": 32,
+      "resource_count": 24,
+      "fresh_2025_2026_count": 24,
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
         "[LLM]",
-        "[CLOUD-AI]",
         "[NEOCLOUD]",
         "[DE FACTO STANDARD]",
         "[GPU]",
@@ -592,31 +592,31 @@
           "summary": "Latest minor release of the OpenTelemetry-native AI observability, tracing, and evaluation server with new span APIs and CLI diagnostics."
         },
         {
-          "title": "Agent Optimizer in Microsoft Foundry: From Evaluation to a Better Agent",
-          "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/agent-optimizer-in-microsoft-foundry-from-evaluation-to-a-better-agent/4576836",
+          "title": "Arize Phoenix Documentation",
+          "url": "https://arize.com/docs/phoenix",
           "year": "2026",
           "stars": 3,
           "gh_stars": null,
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[CLOUD-AI]",
             "[EMERGING]"
           ],
-          "summary": "Walkthrough of Microsoft Foundry Agent Optimizer for automated evaluation-driven tuning of agent instructions, tool descriptions, and model selection."
+          "summary": "Open-source AI observability, OpenTelemetry tracing, and evaluation platform for debugging multi-step tool calls and retrieval drift in customer environments."
         },
         {
-          "title": "Anthropic: Demystifying Evals for AI Agents",
-          "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
+          "title": "AutoFA: Towards Targeted AI Improvement",
+          "url": "https://huggingface.co/blog/nvidia/autofa",
           "year": "2026",
           "stars": 3,
           "gh_stars": null,
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[EMERGING]"
+            "[EMERGING]",
+            "[GPU]"
           ],
-          "summary": "Engineering patterns for designing deterministic graders, model-based judges, and agent test suites."
+          "summary": "NVIDIA's open-source evaluation diagnostic toolkit pairing a fixed taxonomy judge with an agentic coding loop that generates reusable Python detectors to uncover root-cause model and benchmark failures."
         }
       ]
     },
@@ -716,8 +716,8 @@
       "v1_url": "https://nubenetes.com/v1/ai-rag-okf/",
       "api_url": "https://nubenetes.com/api/categories/ai-rag-okf.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai-rag-okf.md",
-      "resource_count": 62,
-      "fresh_2025_2026_count": 62,
+      "resource_count": 61,
+      "fresh_2025_2026_count": 61,
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
@@ -818,17 +818,17 @@
       "v1_url": "https://nubenetes.com/v1/ai/",
       "api_url": "https://nubenetes.com/api/categories/ai.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai.md",
-      "resource_count": 129,
-      "fresh_2025_2026_count": 85,
+      "resource_count": 121,
+      "fresh_2025_2026_count": 77,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[EMERGING]",
         "[LLM]",
-        "[CLOUD-AI]",
         "[DE FACTO STANDARD]",
         "[ENTERPRISE-STABLE]",
         "[GPU]",
+        "[CLOUD-AI]",
         "[GUIDE]"
       ],
       "top_resources": [
@@ -1005,8 +1005,8 @@
       "v1_url": "https://nubenetes.com/v1/enterprise-ai-platforms/",
       "api_url": "https://nubenetes.com/api/categories/enterprise-ai-platforms.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/enterprise-ai-platforms.md",
-      "resource_count": 29,
-      "fresh_2025_2026_count": 29,
+      "resource_count": 28,
+      "fresh_2025_2026_count": 28,
       "freshness": "active",
       "top_tags": [
         "[CLOUD-AI]",
@@ -1405,16 +1405,16 @@
       "v1_url": "https://nubenetes.com/v1/cheatsheets/",
       "api_url": "https://nubenetes.com/api/categories/cheatsheets.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/cheatsheets.md",
-      "resource_count": 192,
-      "fresh_2025_2026_count": 76,
+      "resource_count": 191,
+      "fresh_2025_2026_count": 75,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
         "[LEGACY]",
+        "[EMERGING]",
         "[DRP-RESILIENCE]",
         "[CASE STUDY]"
       ],
@@ -1854,8 +1854,8 @@
       "v1_url": "https://nubenetes.com/v1/git/",
       "api_url": "https://nubenetes.com/api/categories/git.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/git.md",
-      "resource_count": 341,
-      "fresh_2025_2026_count": 57,
+      "resource_count": 338,
+      "fresh_2025_2026_count": 54,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -1945,8 +1945,8 @@
       "v1_url": "https://nubenetes.com/v1/introduction/",
       "api_url": "https://nubenetes.com/api/categories/introduction.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/introduction.md",
-      "resource_count": 227,
-      "fresh_2025_2026_count": 5,
+      "resource_count": 225,
+      "fresh_2025_2026_count": 3,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -1956,7 +1956,7 @@
         "[GUIDE]",
         "[DRP-RESILIENCE]",
         "[HYPERVISOR]",
-        "[EMERGING]"
+        "[CASE STUDY]"
       ],
       "top_resources": [
         {
@@ -2037,8 +2037,8 @@
       "v1_url": "https://nubenetes.com/v1/kubernetes/",
       "api_url": "https://nubenetes.com/api/categories/kubernetes.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes.md",
-      "resource_count": 674,
-      "fresh_2025_2026_count": 116,
+      "resource_count": 669,
+      "fresh_2025_2026_count": 112,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -2127,8 +2127,8 @@
       "v1_url": "https://nubenetes.com/v1/linux/",
       "api_url": "https://nubenetes.com/api/categories/linux.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/linux.md",
-      "resource_count": 202,
-      "fresh_2025_2026_count": 72,
+      "resource_count": 201,
+      "fresh_2025_2026_count": 71,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -2651,8 +2651,8 @@
       "v1_url": "https://nubenetes.com/v1/devops/",
       "api_url": "https://nubenetes.com/api/categories/devops.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/devops.md",
-      "resource_count": 234,
-      "fresh_2025_2026_count": 54,
+      "resource_count": 235,
+      "fresh_2025_2026_count": 55,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -2828,14 +2828,14 @@
       "v1_url": "https://nubenetes.com/v1/monitoring/",
       "api_url": "https://nubenetes.com/api/categories/monitoring.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/monitoring.md",
-      "resource_count": 184,
-      "fresh_2025_2026_count": 39,
+      "resource_count": 183,
+      "fresh_2025_2026_count": 38,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
         "[LEGACY]",
+        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[EBPF]",
@@ -3901,8 +3901,8 @@
       "v1_url": "https://nubenetes.com/v1/devsecops/",
       "api_url": "https://nubenetes.com/api/categories/devsecops.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/devsecops.md",
-      "resource_count": 358,
-      "fresh_2025_2026_count": 118,
+      "resource_count": 354,
+      "fresh_2025_2026_count": 114,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -4541,8 +4541,8 @@
       "v1_url": "https://nubenetes.com/v1/terraform/",
       "api_url": "https://nubenetes.com/api/categories/terraform.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/terraform.md",
-      "resource_count": 436,
-      "fresh_2025_2026_count": 123,
+      "resource_count": 433,
+      "fresh_2025_2026_count": 120,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -4646,8 +4646,8 @@
       "v1_url": "https://nubenetes.com/v1/GoogleCloudPlatform/",
       "api_url": "https://nubenetes.com/api/categories/GoogleCloudPlatform.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/GoogleCloudPlatform.md",
-      "resource_count": 76,
-      "fresh_2025_2026_count": 39,
+      "resource_count": 75,
+      "fresh_2025_2026_count": 38,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -5527,8 +5527,8 @@
       "v1_url": "https://nubenetes.com/v1/azure/",
       "api_url": "https://nubenetes.com/api/categories/azure.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/azure.md",
-      "resource_count": 415,
-      "fresh_2025_2026_count": 143,
+      "resource_count": 409,
+      "fresh_2025_2026_count": 137,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -6378,8 +6378,8 @@
       "v1_url": "https://nubenetes.com/v1/eu-cloud-france/",
       "api_url": "https://nubenetes.com/api/categories/eu-cloud-france.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/eu-cloud-france.md",
-      "resource_count": 21,
-      "fresh_2025_2026_count": 21,
+      "resource_count": 20,
+      "fresh_2025_2026_count": 20,
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
@@ -6453,8 +6453,8 @@
           "summary": "Official French National Cybersecurity Agency (ANSSI) sovereign cloud standard (v3.2) imposing strict technical security, European operational staff residency, and non-EU equity/control caps against extraterritorial..."
         },
         {
-          "title": "Bleu Trusted Cloud (Capgemini and Orange)",
-          "url": "https://www.bleucloud.fr/engagements-rse",
+          "title": "Clever Cloud Sovereign PaaS",
+          "url": "https://www.clever.cloud",
           "year": "2026",
           "stars": 3,
           "gh_stars": null,
@@ -6464,7 +6464,7 @@
             "[EMERGING]",
             "[SOVEREIGN-EU]"
           ],
-          "summary": "Independent French company operating sovereign Azure-stack and Microsoft 365 environments within France to address SecNumCloud 3.2 criteria for public administrations."
+          "summary": "French European-owned Platform-as-a-Service (Nantes) automating zero-ops application runtimes, managed PostgreSQL/Redis add-ons, SecNumCloud-aligned deployments, and multi-cloud/on-prem Materia clusters."
         }
       ]
     },
@@ -6477,8 +6477,8 @@
       "v1_url": "https://nubenetes.com/v1/eu-cloud-germany/",
       "api_url": "https://nubenetes.com/api/categories/eu-cloud-germany.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/eu-cloud-germany.md",
-      "resource_count": 23,
-      "fresh_2025_2026_count": 23,
+      "resource_count": 20,
+      "fresh_2025_2026_count": 20,
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
@@ -6575,8 +6575,8 @@
       "v1_url": "https://nubenetes.com/v1/eu-cloud-iac-maturity/",
       "api_url": "https://nubenetes.com/api/categories/eu-cloud-iac-maturity.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/eu-cloud-iac-maturity.md",
-      "resource_count": 27,
-      "fresh_2025_2026_count": 27,
+      "resource_count": 26,
+      "fresh_2025_2026_count": 26,
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
@@ -6965,8 +6965,8 @@
       "v1_url": "https://nubenetes.com/v1/eu-cloud-spain/",
       "api_url": "https://nubenetes.com/api/categories/eu-cloud-spain.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/eu-cloud-spain.md",
-      "resource_count": 20,
-      "fresh_2025_2026_count": 20,
+      "resource_count": 18,
+      "fresh_2025_2026_count": 18,
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
@@ -7011,20 +7011,6 @@
           "summary": "Spanish business cloud and dedicated server provider offering VMware-backed virtual data centers, corporate backup, and local data residency in Madrid."
         },
         {
-          "title": "Alhambra IT Sovereign Cloud and Security",
-          "url": "https://www.alhambrait.com/encuentro-ia-organizaciones",
-          "year": "2026",
-          "stars": 3,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[EMERGING]",
-            "[SOVEREIGN-EU]"
-          ],
-          "summary": "Spanish managed cloud and cybersecurity specialist operating private and sovereign IaaS platforms with ENS Alto certification, zero hyperscaler egress surprises, tailored SLA contracts, and active-active Madrid DCs."
-        },
-        {
           "title": "Arsys Enterprise Cloud and Private Cloud",
           "url": "https://www.arsys.es/cloud",
           "year": "2026",
@@ -7051,6 +7037,21 @@
             "[SOVEREIGN-EU]"
           ],
           "summary": "Managed Kubernetes service hosted in Spain under ENS Alto and European GDPR jurisdiction with native load balancers, block storage, and IONOS Cloud API / Terraform integration."
+        },
+        {
+          "title": "Barcelona Supercomputing Center: MareNostrum 5",
+          "url": "https://www.bsc.es/marenostrum/marenostrum-5",
+          "year": "2026",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[EMERGING]",
+            "[GPU]",
+            "[NEOCLOUD]"
+          ],
+          "summary": "European EuroHPC pre-exascale supercomputer hosted in Barcelona powered by thousands of NVIDIA Hopper H100 GPUs, anchoring Spain's AI Factory and sovereign foundation model ecosystem (Salamandra / ALIA)."
         }
       ]
     },
@@ -7258,8 +7259,8 @@
       "v1_url": "https://nubenetes.com/v1/eu-cloud-workloads-stack/",
       "api_url": "https://nubenetes.com/api/categories/eu-cloud-workloads-stack.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/eu-cloud-workloads-stack.md",
-      "resource_count": 15,
-      "fresh_2025_2026_count": 15,
+      "resource_count": 13,
+      "fresh_2025_2026_count": 13,
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
@@ -7357,8 +7358,8 @@
       "v1_url": "https://nubenetes.com/v1/eu-sovereign-cloud/",
       "api_url": "https://nubenetes.com/api/categories/eu-sovereign-cloud.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/eu-sovereign-cloud.md",
-      "resource_count": 18,
-      "fresh_2025_2026_count": 18,
+      "resource_count": 14,
+      "fresh_2025_2026_count": 14,
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
@@ -7366,7 +7367,6 @@
         "[COMMUNITY-TOOL]",
         "[COMPLIANCE]",
         "[DE FACTO STANDARD]",
-        "[HYPERVISOR]",
         "[SECURITY]",
         "[SOVEREIGN-CLOUD]"
       ],
@@ -7402,8 +7402,8 @@
           "summary": "Standalone German sovereign cloud region built by AWS to isolate operational control planes inside the EU while retaining full AWS API compatibility — evaluated against German-owned providers under CLOUD Act..."
         },
         {
-          "title": "Bleu Trusted Cloud (Capgemini and Orange)",
-          "url": "https://www.bleucloud.fr/engagements-rse",
+          "title": "Data Transfer Agent (DTA): Open-Source Implementation of EN 18235 Trusted Data Transactions",
+          "url": "https://gaia-x.eu/data-transfer-agent-dta-the-open-source-software-component-enabling-the-implementation-of-the-harmonised-european-standard-en-18235-on-trusted-data-transactions-tdt",
           "year": "2026",
           "stars": 3,
           "gh_stars": null,
@@ -7413,11 +7413,11 @@
             "[EMERGING]",
             "[SOVEREIGN-EU]"
           ],
-          "summary": "Independent French company operating sovereign Azure-stack and Microsoft 365 environments within France to address SecNumCloud 3.2 criteria for public administrations."
+          "summary": "Gaia-X releases the Apache 2.0 Data Transfer Agent (DTA), a lightweight open-source data plane implementing the European EN 18235 Trusted Data Transactions standard."
         },
         {
-          "title": "CCN-CERT Esquema Nacional de Seguridad (ENS)",
-          "url": "https://ens.ccn.cni.es/en/home",
+          "title": "EU Artificial Intelligence Act Regulatory Framework",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
           "year": "2026",
           "stars": 3,
           "gh_stars": null,
@@ -7426,11 +7426,11 @@
           "tags": [
             "[EMERGING]"
           ],
-          "summary": "Authoritative Spanish cybersecurity standard (Basico, Medio, Alto) required for government agencies, healthcare, banking suppliers, and regulated digital services in Spain."
+          "summary": "Binding European regulatory framework defining risk tiers, model transparency, training-data governance, and sovereign auditability for foundation models and enterprise AI workloads."
         },
         {
-          "title": "CISPE: Cloud Infrastructure Services Providers in Europe",
-          "url": "https://www.cispe.cloud",
+          "title": "EU NIS2 Directive Official Policy Portal",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/nis2-directive",
           "year": "2026",
           "stars": 3,
           "gh_stars": null,
@@ -7439,7 +7439,7 @@
           "tags": [
             "[EMERGING]"
           ],
-          "summary": "Trade association of European cloud infrastructure providers driving fair software licensing principles, GDPR Data Protection Code of Conduct compliance, and anti-lock-in cloud portability standards."
+          "summary": "Official European Commission cybersecurity framework governing supply-chain security, 24-hour incident reporting, and encrypted backup resilience across critical infrastructure and cloud MSPs."
         }
       ]
     },
@@ -7452,15 +7452,15 @@
       "v1_url": "https://nubenetes.com/v1/neoclouds-apac/",
       "api_url": "https://nubenetes.com/api/categories/neoclouds-apac.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/neoclouds-apac.md",
-      "resource_count": 18,
-      "fresh_2025_2026_count": 18,
+      "resource_count": 13,
+      "fresh_2025_2026_count": 13,
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
         "[GPU]",
         "[NEOCLOUD]",
-        "[LLM]",
         "[MLOPS]",
+        "[LLM]",
         "[SOVEREIGN-EU]"
       ],
       "top_resources": [
@@ -7524,17 +7524,18 @@
           "summary": "Government of India national program empaneling tens of thousands of subsidized domestic GPUs (across Yotta, E2E, Neysa, Jio, Tata) to democratize Indian AI development."
         },
         {
-          "title": "Macquarie Data Centres Sovereign AI Campuses (Australia)",
-          "url": "https://www.macquariedatacentres.com",
+          "title": "NEXTDC Australian AI-Ready Tier IV Data Centers",
+          "url": "https://www.nextdc.com",
           "year": "2026",
           "stars": 3,
           "gh_stars": null,
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[EMERGING]"
+            "[EMERGING]",
+            "[GPU]"
           ],
-          "summary": "Australian sovereign data center operator (Sydney IC3 Super West and Canberra Bunker campuses) certified to Australian Government ISM / IRAP Strategic levels for defence and enterprise AI."
+          "summary": "Australia's premier IRAP-certified sovereign data center operator deploying high-density direct-to-chip liquid cooling across Sydney (S3/S4) and Melbourne (M3/M4) for NVIDIA AI Factories."
         }
       ]
     },
@@ -7547,17 +7548,17 @@
       "v1_url": "https://nubenetes.com/v1/neoclouds-architecture-stack/",
       "api_url": "https://nubenetes.com/api/categories/neoclouds-architecture-stack.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/neoclouds-architecture-stack.md",
-      "resource_count": 24,
-      "fresh_2025_2026_count": 24,
+      "resource_count": 23,
+      "fresh_2025_2026_count": 23,
       "freshness": "active",
       "top_tags": [
         "[GPU]",
         "[EMERGING]",
         "[NEOCLOUD]",
         "[DE FACTO STANDARD]",
-        "[LLM]",
         "[ENTERPRISE-STABLE]",
         "[GUIDE]",
+        "[LLM]",
         "[MLOPS]"
       ],
       "top_resources": [
@@ -7648,8 +7649,8 @@
       "v1_url": "https://nubenetes.com/v1/neoclouds-europe/",
       "api_url": "https://nubenetes.com/api/categories/neoclouds-europe.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/neoclouds-europe.md",
-      "resource_count": 28,
-      "fresh_2025_2026_count": 28,
+      "resource_count": 26,
+      "fresh_2025_2026_count": 26,
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
@@ -7839,8 +7840,8 @@
       "v1_url": "https://nubenetes.com/v1/neoclouds-latam-africa/",
       "api_url": "https://nubenetes.com/api/categories/neoclouds-latam-africa.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/neoclouds-latam-africa.md",
-      "resource_count": 17,
-      "fresh_2025_2026_count": 17,
+      "resource_count": 15,
+      "fresh_2025_2026_count": 15,
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
@@ -7907,18 +7908,17 @@
           "summary": "Pan-African technology group rolling out sovereign fiber, cybersecurity, and clean-energy AI infrastructure across South Africa, Kenya, Nigeria, Egypt, and Morocco."
         },
         {
-          "title": "Cirion Technologies LatAm Fiber and Cloud DCs",
-          "url": "https://www.ciriontechnologies.com/en",
+          "title": "Digital Realty Sao Paulo Hyperscale AI Campuses",
+          "url": "https://www.digitalrealty.com/data-centers/americas/sao-paulo",
           "year": "2026",
           "stars": 3,
           "gh_stars": null,
           "gh_license": null,
           "cncf_status": null,
           "tags": [
-            "[EMERGING]",
-            "[GPU]"
+            "[EMERGING]"
           ],
-          "summary": "Pan-regional Latin American fiber and 18-data-center network providing direct subsea backhaul (Brazil/Chile/Argentina/Peru) for sovereign enterprise GPU pods and regional inference POPs."
+          "summary": "High-density carrier-neutral Sao Paulo campuses connecting Latin American AI workloads into IX.br (PTT Metro) and transatlantic/regional financial networks."
         }
       ]
     },
@@ -8026,8 +8026,8 @@
       "v1_url": "https://nubenetes.com/v1/neoclouds-north-america/",
       "api_url": "https://nubenetes.com/api/categories/neoclouds-north-america.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/neoclouds-north-america.md",
-      "resource_count": 19,
-      "fresh_2025_2026_count": 19,
+      "resource_count": 17,
+      "fresh_2025_2026_count": 17,
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
@@ -8122,8 +8122,8 @@
       "v1_url": "https://nubenetes.com/v1/neoclouds/",
       "api_url": "https://nubenetes.com/api/categories/neoclouds.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/neoclouds.md",
-      "resource_count": 23,
-      "fresh_2025_2026_count": 23,
+      "resource_count": 21,
+      "fresh_2025_2026_count": 21,
       "freshness": "active",
       "top_tags": [
         "[EMERGING]",
@@ -8525,8 +8525,8 @@
       "v1_url": "https://nubenetes.com/v1/kubernetes-networking/",
       "api_url": "https://nubenetes.com/api/categories/kubernetes-networking.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-networking.md",
-      "resource_count": 150,
-      "fresh_2025_2026_count": 32,
+      "resource_count": 149,
+      "fresh_2025_2026_count": 31,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -8703,15 +8703,15 @@
       "v1_url": "https://nubenetes.com/v1/servicemesh/",
       "api_url": "https://nubenetes.com/api/categories/servicemesh.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/servicemesh.md",
-      "resource_count": 68,
-      "fresh_2025_2026_count": 14,
+      "resource_count": 67,
+      "fresh_2025_2026_count": 13,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
         "[ENTERPRISE-STABLE]",
         "[DE FACTO STANDARD]",
-        "[EMERGING]",
         "[LEGACY]",
+        "[EMERGING]",
         "[EBPF]",
         "[GUIDE]",
         "[SERVICE-MESH]"
@@ -8971,8 +8971,8 @@
       "v1_url": "https://nubenetes.com/v1/docker/",
       "api_url": "https://nubenetes.com/api/categories/docker.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/docker.md",
-      "resource_count": 183,
-      "fresh_2025_2026_count": 65,
+      "resource_count": 180,
+      "fresh_2025_2026_count": 62,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -10250,8 +10250,8 @@
       "v1_url": "https://nubenetes.com/v1/kubernetes-tools/",
       "api_url": "https://nubenetes.com/api/categories/kubernetes-tools.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-tools.md",
-      "resource_count": 649,
-      "fresh_2025_2026_count": 347,
+      "resource_count": 647,
+      "fresh_2025_2026_count": 345,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -10611,18 +10611,18 @@
       "v1_url": "https://nubenetes.com/v1/nutanix/",
       "api_url": "https://nubenetes.com/api/categories/nutanix.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/nutanix.md",
-      "resource_count": 21,
-      "fresh_2025_2026_count": 21,
+      "resource_count": 19,
+      "fresh_2025_2026_count": 19,
       "freshness": "active",
       "top_tags": [
-        "[HYPERVISOR]",
         "[DE FACTO STANDARD]",
+        "[HYPERVISOR]",
         "[NUTANIX]",
         "[VIRTUALIZATION]",
         "[IAC]",
         "[KUBERNETES]",
         "[CAPI]",
-        "[EMERGING]"
+        "[TERRAFORM]"
       ],
       "top_resources": [
         {
@@ -11177,8 +11177,8 @@
       "v1_url": "https://nubenetes.com/v1/serverless/",
       "api_url": "https://nubenetes.com/api/categories/serverless.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/serverless.md",
-      "resource_count": 64,
-      "fresh_2025_2026_count": 10,
+      "resource_count": 63,
+      "fresh_2025_2026_count": 9,
       "freshness": "active",
       "top_tags": [
         "[ENTERPRISE-STABLE]",
@@ -11187,8 +11187,8 @@
         "[GUIDE]",
         "[CASE STUDY]",
         "[DRP-RESILIENCE]",
-        "[EMERGING]",
-        "[LEGACY]"
+        "[LEGACY]",
+        "[LLM]"
       ],
       "top_resources": [
         {
@@ -11458,8 +11458,8 @@
       "v1_url": "https://nubenetes.com/v1/databases/",
       "api_url": "https://nubenetes.com/api/categories/databases.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/databases.md",
-      "resource_count": 149,
-      "fresh_2025_2026_count": 22,
+      "resource_count": 148,
+      "fresh_2025_2026_count": 21,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -11752,8 +11752,8 @@
       "v1_url": "https://nubenetes.com/v1/message-queue/",
       "api_url": "https://nubenetes.com/api/categories/message-queue.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/message-queue.md",
-      "resource_count": 227,
-      "fresh_2025_2026_count": 36,
+      "resource_count": 226,
+      "fresh_2025_2026_count": 35,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -11842,8 +11842,8 @@
       "v1_url": "https://nubenetes.com/v1/nosql/",
       "api_url": "https://nubenetes.com/api/categories/nosql.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/nosql.md",
-      "resource_count": 36,
-      "fresh_2025_2026_count": 12,
+      "resource_count": 35,
+      "fresh_2025_2026_count": 11,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -11931,8 +11931,8 @@
       "v1_url": "https://nubenetes.com/v1/snowflake/",
       "api_url": "https://nubenetes.com/api/categories/snowflake.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/snowflake.md",
-      "resource_count": 15,
-      "fresh_2025_2026_count": 15,
+      "resource_count": 14,
+      "fresh_2025_2026_count": 14,
       "freshness": "active",
       "top_tags": [
         "[LAKEHOUSE]",
@@ -13351,8 +13351,8 @@
       "v1_url": "https://nubenetes.com/v1/api/",
       "api_url": "https://nubenetes.com/api/categories/api.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/api.md",
-      "resource_count": 120,
-      "fresh_2025_2026_count": 25,
+      "resource_count": 119,
+      "fresh_2025_2026_count": 24,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -13441,14 +13441,14 @@
       "v1_url": "https://nubenetes.com/v1/devel-sites/",
       "api_url": "https://nubenetes.com/api/categories/devel-sites.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/devel-sites.md",
-      "resource_count": 36,
-      "fresh_2025_2026_count": 11,
+      "resource_count": 35,
+      "fresh_2025_2026_count": 10,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
-        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[DE FACTO STANDARD]",
+        "[EMERGING]",
         "[LLM]"
       ],
       "top_resources": [
@@ -13492,19 +13492,6 @@
           "summary": "An extensive frontend development roadmap repository, detailing system tools, CSS architectures, modern frameworks (React, Vue, Angular), and build systems (Vite, Webpack) required for client engineering."
         },
         {
-          "title": "GitHub Copilot",
-          "url": "https://github.com/features/copilot?ref=copilot_redirect",
-          "year": "2026",
-          "stars": 3,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[EMERGING]"
-          ],
-          "summary": "GitHub Copilot: Curated technical resource in Developer Sites."
-        },
-        {
           "title": "softwarecollections.org",
           "url": "https://www.redhat.com/en",
           "year": "2026",
@@ -13516,6 +13503,20 @@
             "[EMERGING]"
           ],
           "summary": "Software Collections give you the power to build, install, and use multiple versions of software on the same system, without affecting system-wide installed packages."
+        },
+        {
+          "title": "hipertextual.com: Así es Devin, la inteligencia artificial que programa software de principio a fin",
+          "url": "https://hipertextual.com/tecnologia/devin-inteligencia-artificial-programa-software",
+          "year": "2024",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[COMMUNITY-TOOL]",
+            "[LLM]"
+          ],
+          "summary": "Overview of Cognition's Devin AI agent, demonstrating complete software development automation. Discusses autonomous debugging, repository management, and deployment capabilities representing the cutting-edge..."
         }
       ]
     },
@@ -13928,8 +13929,8 @@
       "v1_url": "https://nubenetes.com/v1/java_frameworks/",
       "api_url": "https://nubenetes.com/api/categories/java_frameworks.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/java_frameworks.md",
-      "resource_count": 168,
-      "fresh_2025_2026_count": 28,
+      "resource_count": 169,
+      "fresh_2025_2026_count": 29,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
@@ -15376,15 +15377,15 @@
       "v1_url": "https://nubenetes.com/v1/newsfeeds/",
       "api_url": "https://nubenetes.com/api/categories/newsfeeds.json",
       "provenance": "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/newsfeeds.md",
-      "resource_count": 30,
-      "fresh_2025_2026_count": 3,
+      "resource_count": 29,
+      "fresh_2025_2026_count": 2,
       "freshness": "active",
       "top_tags": [
         "[COMMUNITY-TOOL]",
-        "[EMERGING]",
         "[AGENTIC-READINESS]",
         "[AI-ECOSYSTEM]",
         "[CYBERSECURITY]",
+        "[EMERGING]",
         "[ENTERPRISE-STABLE]",
         "[GUIDE]",
         "[LEGACY]"
@@ -15422,19 +15423,6 @@
           "summary": "Explore GitHub’s latest transparency data and learn more about policy updates affecting developers and open source."
         },
         {
-          "title": "Octoverse 2026: Commits and Pushes Reach New Highs as Developers Build With Agents",
-          "url": "https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents",
-          "year": "2026",
-          "stars": 3,
-          "gh_stars": null,
-          "gh_license": null,
-          "cncf_status": null,
-          "tags": [
-            "[EMERGING]"
-          ],
-          "summary": "The 2026 Octoverse report demonstrates record-breaking platform growth and the systemic impact of AI coding agents across global software engineering."
-        },
-        {
           "title": "AWS Forums",
           "url": "https://repost.aws",
           "year": "2023",
@@ -15459,6 +15447,19 @@
             "[COMMUNITY-TOOL]"
           ],
           "summary": "A widely-used content aggregator tool used by FinOps engineers to curate technology updates, track major cloud provider releases, and aggregate performance engineering best practices in a single feed."
+        },
+        {
+          "title": "Kube Events",
+          "url": "https://kube.events",
+          "year": "2023",
+          "stars": 3,
+          "gh_stars": null,
+          "gh_license": null,
+          "cncf_status": null,
+          "tags": [
+            "[COMMUNITY-TOOL]"
+          ],
+          "summary": "A community event calendar mapping meetups and conferences across the CNCF and Kubernetes ecosystem, focusing on platform engineering, container tuning, and cloud-native cost management sessions."
         }
       ]
     },

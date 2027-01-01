@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "DevSecOps and Security. Container"
 dimension: "Hardened Infrastructure"
-resource_count: 358
-fresh_2025_2026_count: 118
+resource_count: 354
+fresh_2025_2026_count: 114
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/devsecops.md"
@@ -15,7 +15,7 @@ search:
 # DevSecOps and Security. Container
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Hardened%20Infrastructure" title="Explore all Hardened Infrastructure categories">Hardened Infrastructure</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>358</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>118</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>2</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-cloud-native-software-supply-chain-security-slsa-l3-syft-trivy-cosign-and-kyverno">📐 1 Blueprint ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 358 Links ↓</a><a class="v2-intel-v1" href="/v1/devsecops/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Hardened%20Infrastructure" title="Explore all Hardened Infrastructure categories">Hardened Infrastructure</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>354</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>114</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>2</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-cloud-native-software-supply-chain-security-slsa-l3-syft-trivy-cosign-and-kyverno">📐 1 Blueprint ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 354 Links ↓</a><a class="v2-intel-v1" href="/v1/devsecops/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="https://www.youtube.com/playlist?list=PLc06IRjYpC80">NVIDIA NVKR: SBOM &amp; Cosign Factory</a> · <a href="https://www.youtube.com/playlist?list=PLa99gsQrC--U">MCP SRE Agents &amp; Security</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
@@ -683,7 +683,6 @@ spec:
 
   - **(2026)** [GitHub Code Security Risk Assessment: Free Vulnerability Scanning](https://blog.github.com/security/application-security/how-exposed-is-your-code-find-out-in-minutes-for-free) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — This blog post from GitHub introduces the Code Security Risk Assessment, a free, one-click tool that scans up to 20 active repositories for vulnerabilities using CodeQL. It provides a dashboard summarizing findings by severity, language, detected rules, and vulnerable repositories, aiming to help organizations quickly identify and prioritize code security risks.
   - **(2026)** [How GitHub maintains compliance for open source dependencies](https://blog.github.com/enterprise-software/governance-and-compliance/how-github-maintains-compliance-for-open-source-dependencies) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — An inside look at how GitHub's OSPO deploys the GitHub License Compliance product to manage dependency risks at scale.
-  - **(2026)** [Staying Evergreen: How we automated secure access and repo hygiene in a shared org](https://blog.github.com/engineering/platform-security/staying-evergreen-how-we-automated-secure-access-and-repo-hygiene-in-a-shared-org) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — A technical deep-dive into Evergreen, a GitHub App built to automate outside collaborator access reviews and archive stale repositories.
   - **(2026)** [The wfx CI secret stealer: how it works, how to check your repos, and how to make it fail next time](https://www.vshn.ch/en/blog/the-wfx-ci-secret-stealer-how-it-works-how-to-check-your-repos-and-how-to-make-it-fail-next-time) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Forensic breakdown of the November 2026 wfx-loot supply-chain attack across 61,000+ GitHub repositories, detailing its probe PRs, three payload injection variants, automated log-deletion traces, custom repository scanning (e.g., K8up), and preventative GitHub Actions hardening.
   - **(2026)** [wfx-loot: Stolen GitHub tokens pushed a CI secret stealer into 60,000+ repositories (November 2026)](https://www.chainguard.dev/unchained/wfx-loot-stolen-github-tokens-pushed-a-ci-secret-stealer-into-60-000-repositories-november-2026) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Analysis of the November 2026 wfx-loot supply chain attack in which hijacked GitHub tokens were used to probe over 60,000 repositories and deploy self-erasing CI/CD secret stealers.
 ## Log4j Log4shell (1)
@@ -788,10 +787,6 @@ spec:
 ### Web Security
 
   - **(2022)** [permission.site](https://permission.site)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An interactive security validation platform that allows engineers to test how various browser APIs, iframe permissions, and Content Security Policies (CSP) behave, enabling precise verification of client-side web application security postures.
-## Azure Security
-
-  - **(2026)** [From Exposure to Fix: Connecting Microsoft Perception to Your Image Pipeline](https://techcommunity.microsoft.com/blog/azureinfrastructureblog/from-exposure-to-fix-connecting-microsoft-perception-to-your-image-pipeline/4574765) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Part 2 implementation guide wiring Microsoft Perception security playbooks and Defender Advanced Hunting to Azure Resource Graph and Azure Compute Gallery golden image rebuild pipelines.
-  - **(2026)** [Microsoft Perception for Azure Platform Teams: How Multi-Agent Security Works](https://techcommunity.microsoft.com/blog/azureinfrastructureblog/microsoft-perception-for-azure-platform-teams-how-multi-agent-security-works/4574740) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Part 1 architectural overview of Microsoft Perception (GA), detailing how red, blue, and green security agent teams, Defender URBAC, and scoped agent identities operate for Azure infrastructure teams.
 ## Container Security Best Practices (1)
 
   - **(2026)** [Chainguard is now self-serve and free to start](https://www.chainguard.dev/unchained/chainguard-is-now-self-serve-and-free-to-start) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Introduction of Chainguard Starter (free) and Team ($500/month) self-serve plans for hardened containers, screened libraries, and agent sandboxes.
@@ -816,15 +811,15 @@ spec:
 ## Architectural Foundations
 
   - **(2026)** [infracloud.io: Multicluster GitOps with ArgoCD](https://www.improving.com/thoughts/blogs/all) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — infracloud.io: Multicluster GitOps with ArgoCD: Curated technical resource in Demos.
+## Azure Security
+
+  - **(2026)** [Microsoft Perception for Azure Platform Teams: How Multi-Agent Security Works](https://techcommunity.microsoft.com/blog/azureinfrastructureblog/microsoft-perception-for-azure-platform-teams-how-multi-agent-security-works/4574740) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Part 1 architectural overview of Microsoft Perception (GA), detailing how red, blue, and green security agent teams, Defender URBAC, and scoped agent identities operate for Azure infrastructure teams.
 ## Bitwarden
 
   - **(2026)** [Varlock is joining Cloudflare](https://blog.cloudflare.com/varlock-joins-cloudflare) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Cloudflare acquires MIT-licensed Varlock to standardize declarative .env.schema secrets validation and integrate with Cloudflare Secrets Store across local, production, and AI agent workflows.
 ## CICD (4)
 
   - **(2026)** [iximiuz.com: The need for slimmer containers. Scanning official Python images with Snyk](https://labs.iximiuz.com/blog/thick-container-vulnerabilities) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — iximiuz.com: The need for slimmer containers. Scanning official Python images with Snyk: Curated technical resource in DevSecOps.
-## Container Signing. Secure Containers With Notary Or Cosign
-
-  - **(2026)** [github.blog: Safeguard your containers with new container signing capability in GitHub Actions (cosign)](https://blog.github.com/security/supply-chain-security/safeguard-container-signing-capability-actions) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — github.blog: Safeguard your containers with new container signing capability in GitHub Actions (cosign): Curated technical resource in DevSecOps.
 ## Git Credential Manager Core
 
   - **(2026)** [Git Credential Manager Core: Building a universal authentication experience](https://blog.github.com/open-source/git/git-credential-manager-core-building-a-universal-authentication-experience) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Git Credential Manager Core: Building a universal authentication experience: Curated technical resource in DevSecOps.
@@ -837,9 +832,6 @@ spec:
 ## Pentesting
 
   - **(2026)** [Adapting to AI penetration testing orchestrators: The Modern Security Model](https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — Cloudforce One incident response analysis of LLM-driven penetration testing frameworks like ARTEX and recommended countermeasures for cloud infrastructure.
-## Secrets Management (2)
-
-  - **(2026)** [thorsten-hans.com: Encrypt your Kubernetes Secrets with Mozilla SOPS](https://thorsten-hans.com/encrypt-your-kubernetes-secrets-with-mozilla-sops) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — By default, Kubernetes Secrets (secrets) are stored with base64 encoding in YAML files. The lack of encryption for secrets often leads to the question of how to store secrets securely. Obviously, you don’t want to put your sensitive configuration data into a git repository, because it is just encoded. echo <base64_representation> | base64 -d.
 ## Sigstore
 
   - **(2026)** [No, not RSA-2048: The small-order Ed25519 bug that made Sigstore certificates last forever](https://www.chainguard.dev/unchained/no-not-rsa-2048-the-small-order-ed25519-bug-that-made-sigstore-certificates-last-forever) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Post-mortem of CWE-347/GHSA-2j42-fv92-333f in Sigstore Go, Rust, and Python verifiers where missing Ed25519 key validation broke keyless certificate expiration.

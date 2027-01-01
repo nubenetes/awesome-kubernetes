@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Cloud AI, Containers and Kubernetes Deployment (AI Engineering Pillar 3)"
 dimension: "AI"
-resource_count: 54
-fresh_2025_2026_count: 54
+resource_count: 53
+fresh_2025_2026_count: 53
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai-eng-infra-cloud.md"
@@ -15,7 +15,7 @@ search:
 # Cloud AI, Containers and Kubernetes Deployment (AI Engineering Pillar 3)
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=AI" title="Explore all AI categories">AI</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>54</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>54</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>1</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-ai-inference-serving-and-gpu-scheduling-on-kubernetes">📐 1 Blueprint ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 54 Links ↓</a><a class="v2-intel-v1" href="/v1/ai-eng-infra-cloud/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=AI" title="Explore all AI categories">AI</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>53</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>53</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>1</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-ai-inference-serving-and-gpu-scheduling-on-kubernetes">📐 1 Blueprint ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 53 Links ↓</a><a class="v2-intel-v1" href="/v1/ai-eng-infra-cloud/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 !!! abstract "Deep-Dive Topic Pages"
@@ -229,7 +229,6 @@ When unit economics, privacy, or sovereignty require self-hosted models on **Kub
   - **(2026)** [LiteLLM Proxy Documentation](https://docs.litellm.ai) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — Unified OpenAI-compatible AI gateway supporting 100+ providers, budget limits, and fallbacks.
   - **(2026)** [PyTorch Foundation Projects Featured in the Cloud Native AI Stack at KubeCon + CloudNativeCon North America 2026](https://pytorch.org/blog/pytorch-foundation-projects-featured-in-the-cloud-native-ai-stack-at-kubecon-cloudnativecon-north-america-2026) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[LLM]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> — Architectural recap of how PyTorch, DeepSpeed, KubeRay, vLLM, and llm-d integrate with CNCF projects like graduated Kubeflow to power production Kubernetes AI training and agentic inference.
   - **(2026)** [Redact secrets from LLM prompts: inside Pookie's design](https://blog.ovhcloud.com/en/posts/redact-secrets-llm-proxy-design) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — Deep architectural dive into OVHcloud's Pookie LLM redaction proxy covering keyed HMAC placeholders, key splitting, AEAD-bound Redis caching, and streaming re-hydration.
-  - **(2026)** [vLLM Official Documentation](https://docs.vllm.ai/en/latest) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — High-throughput, memory-efficient LLM inference and serving engine for Kubernetes and GPU clusters.
 ## Cloud AI Hardware And Silicon Infrastructure
 
   - **(2026)** [First-Ever Measured Vera Rubin NVL72 Silicon Performance Stats](https://wf.coreweave.com/blog/nvidia-vera-rubin-nvl72-on-coreweave-10x-more-tokens-per-megawatt-than-blackwell) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — Live silicon benchmarks showing NVIDIA Vera Rubin NVL72 delivering 10x tokens-per-second per megawatt over GB200 NVL72 on DeepSeek R1.

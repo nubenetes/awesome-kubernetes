@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "APIs with SOAP, REST and gRPC"
 dimension: "Developer Ecosystem"
-resource_count: 120
-fresh_2025_2026_count: 25
+resource_count: 119
+fresh_2025_2026_count: 24
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/api.md"
@@ -15,7 +15,7 @@ search:
 # APIs with SOAP, REST and gRPC
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Developer%20Ecosystem" title="Explore all Developer Ecosystem categories">Developer Ecosystem</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>120</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>25</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--bp" href="#ai-gateways-compared-llm-gateway-vs-api-gateway-vs-ai-proxy">📐 3 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 120 Links ↓</a><a class="v2-intel-v1" href="/v1/api/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Developer%20Ecosystem" title="Explore all Developer Ecosystem categories">Developer Ecosystem</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>119</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>24</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--bp" href="#ai-gateways-compared-llm-gateway-vs-api-gateway-vs-ai-proxy">📐 3 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 119 Links ↓</a><a class="v2-intel-v1" href="/v1/api/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 ## AI Gateways Compared: LLM Gateway vs API Gateway vs AI Proxy
@@ -384,10 +384,6 @@ Before decoupling workflows across message brokers or event buses, engineer thes
 ## Engineering
 
   - **(2026)** [**Beyond API Compatibility: Building a Tool to Measure the Blast Radius of Library Changes**](https://netflixtechblog.com/beyond-api-compatibility-building-a-tool-to-measure-the-blast-radius-of-library-changes-9474f2fd4f90) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[API-DESIGN]</span> <span class='md-tag md-tag--primary'>[PLATFORM-ENGINEERING]</span> <span class='md-tag v2-tag-hidden' hidden>[STATIC-ANALYSIS]</span> — Quasar introduces a proactive approach to platform engineering by measuring the blast radius of library modifications prior to release. Built upon the SCIP (Semantic Code Information Protocol), the tool connects proposed API changes with observed code references across disparate consumer repositories. This capability empowers producers to assess consumer impact and resolve breaking changes before they degrade production environments.
-## API Design (2)
-
-  - **(2026)** [From 2,500 requests to 24: Rebuilding star history without the stargazers](https://blog.github.com/engineering/architecture-optimization/from-2500-requests-to-24-rebuilding-star-history-without-the-stargazers) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — How GitHub redesigned its repository star history API to provide trends without requiring unbounded database queries.
-  - **(2026)** [Idempotency when you don’t control the other end](https://stackoverflow.blog/2026/11/24/idempotency-when-you-don-t-control-the-other-end) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Practical distributed-integration patterns for enforcing caller-side idempotency and duplicate prevention when calling third-party ERP and accounting APIs that lack Idempotency-Key support.
 ## Openapi Specification Originally Known As The Swagger Specification
 
   - **(2026)** [OpenAPI](https://openapis.org) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — evolved from the [Swagger](https://swagger.io) project. Swagger started out as a specification for documenting RESTful APIs. Later on, tools to generate client and server code and generating of test cases were added. While the original Swagger Specification was donated to the Linux Foundation and renamed the OpenAPI, Swagger remains one of the most widely used open-source toolsets for developing OpenAPIs.
@@ -403,6 +399,9 @@ Before decoupling workflows across message brokers or event buses, engineer thes
 ## AI Apis
 
   - **(2026)** [Introducing GPT-Live in the API](https://openai.com/index/introducing-gpt-live-1-in-the-api) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Introducing GPT-Live in the API covering AI APIs in API (openai.com).
+## API Design (2)
+
+  - **(2026)** [Idempotency when you don’t control the other end](https://stackoverflow.blog/2026/11/24/idempotency-when-you-don-t-control-the-other-end) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Practical distributed-integration patterns for enforcing caller-side idempotency and duplicate prevention when calling third-party ERP and accounting APIs that lack Idempotency-Key support.
 ## Architecture
 
   - **(2026)** [Rapid API:](https://rapidapi.com)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A leading enterprise Hub and Gateway solution for API discovery, testing, and monetization. Provides uniform control planes to aggregate heterogeneous upstream microservice APIs, enforce consolidated security policies, and manage global tenant billing workflows.

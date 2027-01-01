@@ -51,30 +51,30 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <div class="topic-heatmap__row" data-dim="AI">
 <div class="topic-heatmap__dim">AI</div>
 <div class="topic-heatmap__cells">
-<a class="topic-heatcell th-6" href="/ai-agents-mcp/" data-dim="AI" title="AI Agents & MCP — 547 resources"><span class="topic-heatcell__name">AI Agents & MCP</span><span class="topic-heatcell__n">547</span></a>
+<a class="topic-heatcell th-6" href="/ai-agents-mcp/" data-dim="AI" title="AI Agents & MCP — 545 resources"><span class="topic-heatcell__name">AI Agents & MCP</span><span class="topic-heatcell__n">545</span></a>
 <a class="topic-heatcell th-5" href="/mlops/" data-dim="AI" title="MLOps — 154 resources"><span class="topic-heatcell__name">MLOps</span><span class="topic-heatcell__n">154</span></a>
-<a class="topic-heatcell th-5" href="/ai/" data-dim="AI" title="AI — 129 resources"><span class="topic-heatcell__name">AI</span><span class="topic-heatcell__n">129</span></a>
-<a class="topic-heatcell th-4" href="/ai-rag-okf/" data-dim="AI" title="AI RAG & OKF — 62 resources"><span class="topic-heatcell__name">AI RAG & OKF</span><span class="topic-heatcell__n">62</span></a>
-<a class="topic-heatcell th-4" href="/ai-eng-infra-cloud/" data-dim="AI" title="AI Engineering: Cloud & Kubernetes — 54 resources"><span class="topic-heatcell__name">AI Engineering: Cloud & Kubernetes</span><span class="topic-heatcell__n">54</span></a>
+<a class="topic-heatcell th-5" href="/ai/" data-dim="AI" title="AI — 121 resources"><span class="topic-heatcell__name">AI</span><span class="topic-heatcell__n">121</span></a>
+<a class="topic-heatcell th-4" href="/ai-rag-okf/" data-dim="AI" title="AI RAG & OKF — 61 resources"><span class="topic-heatcell__name">AI RAG & OKF</span><span class="topic-heatcell__n">61</span></a>
+<a class="topic-heatcell th-4" href="/ai-eng-infra-cloud/" data-dim="AI" title="AI Engineering: Cloud & Kubernetes — 53 resources"><span class="topic-heatcell__name">AI Engineering: Cloud & Kubernetes</span><span class="topic-heatcell__n">53</span></a>
 <a class="topic-heatcell th-3" href="/chatgpt/" data-dim="AI" title="ChatGPT — 33 resources"><span class="topic-heatcell__name">ChatGPT</span><span class="topic-heatcell__n">33</span></a>
-<a class="topic-heatcell th-3" href="/ai-eng-prod-evals/" data-dim="AI" title="AI Engineering: Evals & Observability — 32 resources"><span class="topic-heatcell__name">AI Engineering: Evals & Observability</span><span class="topic-heatcell__n">32</span></a>
-<a class="topic-heatcell th-3" href="/enterprise-ai-platforms/" data-dim="AI" title="Enterprise AI Platforms — 29 resources"><span class="topic-heatcell__name">Enterprise AI Platforms</span><span class="topic-heatcell__n">29</span></a>
+<a class="topic-heatcell th-3" href="/enterprise-ai-platforms/" data-dim="AI" title="Enterprise AI Platforms — 28 resources"><span class="topic-heatcell__name">Enterprise AI Platforms</span><span class="topic-heatcell__n">28</span></a>
 <a class="topic-heatcell th-3" href="/agentic-ai-stack/" data-dim="AI" title="Open-Source Agentic AI Stack — 24 resources"><span class="topic-heatcell__name">Open-Source Agentic AI Stack</span><span class="topic-heatcell__n">24</span></a>
+<a class="topic-heatcell th-3" href="/ai-eng-prod-evals/" data-dim="AI" title="AI Engineering: Evals & Observability — 24 resources"><span class="topic-heatcell__name">AI Engineering: Evals & Observability</span><span class="topic-heatcell__n">24</span></a>
 <a class="topic-heatcell th-3" href="/forward-deployed-engineering/" data-dim="AI" title="Forward Deployed Engineering (FDE) — 18 resources"><span class="topic-heatcell__name">Forward Deployed Engineering (FDE)</span><span class="topic-heatcell__n">18</span></a>
-<a class="topic-heatcell th-3" href="/ai-eng-core-stack/" data-dim="AI" title="AI Engineering: Core AI & Models — 15 resources"><span class="topic-heatcell__name">AI Engineering: Core AI & Models</span><span class="topic-heatcell__n">15</span></a>
+<a class="topic-heatcell th-3" href="/ai-eng-core-stack/" data-dim="AI" title="AI Engineering: Core AI & Models — 13 resources"><span class="topic-heatcell__name">AI Engineering: Core AI & Models</span><span class="topic-heatcell__n">13</span></a>
 <a class="topic-heatcell th-2" href="/ai-engineering/" data-dim="AI" title="AI Engineering Roadmap — 9 resources"><span class="topic-heatcell__name">AI Engineering Roadmap</span><span class="topic-heatcell__n">9</span></a>
-<a class="topic-heatcell th-2" href="/ai-eng-app-frameworks/" data-dim="AI" title="AI Engineering: App Frameworks — 8 resources"><span class="topic-heatcell__name">AI Engineering: App Frameworks</span><span class="topic-heatcell__n">8</span></a>
+<a class="topic-heatcell th-2" href="/ai-eng-app-frameworks/" data-dim="AI" title="AI Engineering: App Frameworks — 7 resources"><span class="topic-heatcell__name">AI Engineering: App Frameworks</span><span class="topic-heatcell__n">7</span></a>
 </div>
 </div>
 <div class="topic-heatmap__row" data-dim="Architectural Foundations">
 <div class="topic-heatmap__dim">Architectural Foundations</div>
 <div class="topic-heatmap__cells">
-<a class="topic-heatcell th-6" href="/kubernetes/" data-dim="Architectural Foundations" title="Kubernetes — 674 resources"><span class="topic-heatcell__name">Kubernetes</span><span class="topic-heatcell__n">674</span></a>
+<a class="topic-heatcell th-6" href="/kubernetes/" data-dim="Architectural Foundations" title="Kubernetes — 669 resources"><span class="topic-heatcell__name">Kubernetes</span><span class="topic-heatcell__n">669</span></a>
 <a class="topic-heatcell th-5" href="/demos/" data-dim="Architectural Foundations" title="Demos — 363 resources"><span class="topic-heatcell__name">Demos</span><span class="topic-heatcell__n">363</span></a>
-<a class="topic-heatcell th-5" href="/git/" data-dim="Architectural Foundations" title="Git — 341 resources"><span class="topic-heatcell__name">Git</span><span class="topic-heatcell__n">341</span></a>
-<a class="topic-heatcell th-5" href="/introduction/" data-dim="Architectural Foundations" title="Introduction — 227 resources"><span class="topic-heatcell__name">Introduction</span><span class="topic-heatcell__n">227</span></a>
-<a class="topic-heatcell th-5" href="/linux/" data-dim="Architectural Foundations" title="Linux — 202 resources"><span class="topic-heatcell__name">Linux</span><span class="topic-heatcell__n">202</span></a>
-<a class="topic-heatcell th-5" href="/cheatsheets/" data-dim="Architectural Foundations" title="Cheatsheets — 192 resources"><span class="topic-heatcell__name">Cheatsheets</span><span class="topic-heatcell__n">192</span></a>
+<a class="topic-heatcell th-5" href="/git/" data-dim="Architectural Foundations" title="Git — 338 resources"><span class="topic-heatcell__name">Git</span><span class="topic-heatcell__n">338</span></a>
+<a class="topic-heatcell th-5" href="/introduction/" data-dim="Architectural Foundations" title="Introduction — 225 resources"><span class="topic-heatcell__name">Introduction</span><span class="topic-heatcell__n">225</span></a>
+<a class="topic-heatcell th-5" href="/linux/" data-dim="Architectural Foundations" title="Linux — 201 resources"><span class="topic-heatcell__name">Linux</span><span class="topic-heatcell__n">201</span></a>
+<a class="topic-heatcell th-5" href="/cheatsheets/" data-dim="Architectural Foundations" title="Cheatsheets — 191 resources"><span class="topic-heatcell__name">Cheatsheets</span><span class="topic-heatcell__n">191</span></a>
 <a class="topic-heatcell th-5" href="/other-awesome-lists/" data-dim="Architectural Foundations" title="Other Awesome Lists — 122 resources"><span class="topic-heatcell__name">Other Awesome Lists</span><span class="topic-heatcell__n">122</span></a>
 <a class="topic-heatcell th-4" href="/cloud-arch-diagrams/" data-dim="Architectural Foundations" title="Cloud Architecture Diagrams — 47 resources"><span class="topic-heatcell__name">Cloud Architecture Diagrams</span><span class="topic-heatcell__n">47</span></a>
 <a class="topic-heatcell th-3" href="/customer/" data-dim="Architectural Foundations" title="Customer — 35 resources"><span class="topic-heatcell__name">Customer</span><span class="topic-heatcell__n">35</span></a>
@@ -86,8 +86,8 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <div class="topic-heatmap__row" data-dim="Platform &amp; Site Reliability">
 <div class="topic-heatmap__dim">Platform & Site Reliability</div>
 <div class="topic-heatmap__cells">
-<a class="topic-heatcell th-5" href="/devops/" data-dim="Platform &amp; Site Reliability" title="DevOps — 234 resources"><span class="topic-heatcell__name">DevOps</span><span class="topic-heatcell__n">234</span></a>
-<a class="topic-heatcell th-5" href="/monitoring/" data-dim="Platform &amp; Site Reliability" title="Monitoring — 184 resources"><span class="topic-heatcell__name">Monitoring</span><span class="topic-heatcell__n">184</span></a>
+<a class="topic-heatcell th-5" href="/devops/" data-dim="Platform &amp; Site Reliability" title="DevOps — 235 resources"><span class="topic-heatcell__name">DevOps</span><span class="topic-heatcell__n">235</span></a>
+<a class="topic-heatcell th-5" href="/monitoring/" data-dim="Platform &amp; Site Reliability" title="Monitoring — 183 resources"><span class="topic-heatcell__name">Monitoring</span><span class="topic-heatcell__n">183</span></a>
 <a class="topic-heatcell th-5" href="/prometheus/" data-dim="Platform &amp; Site Reliability" title="Prometheus — 141 resources"><span class="topic-heatcell__name">Prometheus</span><span class="topic-heatcell__n">141</span></a>
 <a class="topic-heatcell th-4" href="/project-management-methodology/" data-dim="Platform &amp; Site Reliability" title="Project Management Methodology — 88 resources"><span class="topic-heatcell__name">Project Management Methodology</span><span class="topic-heatcell__n">88</span></a>
 <a class="topic-heatcell th-4" href="/developerportals/" data-dim="Platform &amp; Site Reliability" title="Developer Portals — 78 resources"><span class="topic-heatcell__name">Developer Portals</span><span class="topic-heatcell__n">78</span></a>
@@ -106,8 +106,8 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <div class="topic-heatmap__row" data-dim="Hardened Infrastructure">
 <div class="topic-heatmap__dim">Hardened Infrastructure</div>
 <div class="topic-heatmap__cells">
-<a class="topic-heatcell th-6" href="/terraform/" data-dim="Hardened Infrastructure" title="Terraform — 436 resources"><span class="topic-heatcell__name">Terraform</span><span class="topic-heatcell__n">436</span></a>
-<a class="topic-heatcell th-5" href="/devsecops/" data-dim="Hardened Infrastructure" title="DevSecOps — 358 resources"><span class="topic-heatcell__name">DevSecOps</span><span class="topic-heatcell__n">358</span></a>
+<a class="topic-heatcell th-6" href="/terraform/" data-dim="Hardened Infrastructure" title="Terraform — 433 resources"><span class="topic-heatcell__name">Terraform</span><span class="topic-heatcell__n">433</span></a>
+<a class="topic-heatcell th-5" href="/devsecops/" data-dim="Hardened Infrastructure" title="DevSecOps — 354 resources"><span class="topic-heatcell__name">DevSecOps</span><span class="topic-heatcell__n">354</span></a>
 <a class="topic-heatcell th-5" href="/kubernetes-security/" data-dim="Hardened Infrastructure" title="Kubernetes Security — 206 resources"><span class="topic-heatcell__name">Kubernetes Security</span><span class="topic-heatcell__n">206</span></a>
 <a class="topic-heatcell th-5" href="/ansible/" data-dim="Hardened Infrastructure" title="Ansible — 193 resources"><span class="topic-heatcell__name">Ansible</span><span class="topic-heatcell__n">193</span></a>
 <a class="topic-heatcell th-4" href="/iac/" data-dim="Hardened Infrastructure" title="IaC — 80 resources"><span class="topic-heatcell__name">IaC</span><span class="topic-heatcell__n">80</span></a>
@@ -121,12 +121,12 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <div class="topic-heatmap__row" data-dim="Cloud Providers (Hyperscalers)">
 <div class="topic-heatmap__dim">Cloud Providers (Hyperscalers)</div>
 <div class="topic-heatmap__cells">
-<a class="topic-heatcell th-6" href="/azure/" data-dim="Cloud Providers (Hyperscalers)" title="Azure — 415 resources"><span class="topic-heatcell__name">Azure</span><span class="topic-heatcell__n">415</span></a>
+<a class="topic-heatcell th-6" href="/azure/" data-dim="Cloud Providers (Hyperscalers)" title="Azure — 409 resources"><span class="topic-heatcell__name">Azure</span><span class="topic-heatcell__n">409</span></a>
 <a class="topic-heatcell th-6" href="/aws/" data-dim="Cloud Providers (Hyperscalers)" title="AWS — 402 resources"><span class="topic-heatcell__name">AWS</span><span class="topic-heatcell__n">402</span></a>
 <a class="topic-heatcell th-5" href="/managed-kubernetes-in-public-cloud/" data-dim="Cloud Providers (Hyperscalers)" title="Managed Kubernetes (Public Cloud) — 250 resources"><span class="topic-heatcell__name">Managed Kubernetes (Public Cloud)</span><span class="topic-heatcell__n">250</span></a>
 <a class="topic-heatcell th-5" href="/aws-newfeatures/" data-dim="Cloud Providers (Hyperscalers)" title="AWS New Features — 136 resources"><span class="topic-heatcell__name">AWS New Features</span><span class="topic-heatcell__n">136</span></a>
 <a class="topic-heatcell th-4" href="/aws-security/" data-dim="Cloud Providers (Hyperscalers)" title="AWS Security — 88 resources"><span class="topic-heatcell__name">AWS Security</span><span class="topic-heatcell__n">88</span></a>
-<a class="topic-heatcell th-4" href="/GoogleCloudPlatform/" data-dim="Cloud Providers (Hyperscalers)" title="Google Cloud Platform (GCP) — 76 resources"><span class="topic-heatcell__name">Google Cloud Platform (GCP)</span><span class="topic-heatcell__n">76</span></a>
+<a class="topic-heatcell th-4" href="/GoogleCloudPlatform/" data-dim="Cloud Providers (Hyperscalers)" title="Google Cloud Platform (GCP) — 75 resources"><span class="topic-heatcell__name">Google Cloud Platform (GCP)</span><span class="topic-heatcell__n">75</span></a>
 <a class="topic-heatcell th-4" href="/aws-networking/" data-dim="Cloud Providers (Hyperscalers)" title="AWS Networking — 58 resources"><span class="topic-heatcell__name">AWS Networking</span><span class="topic-heatcell__n">58</span></a>
 <a class="topic-heatcell th-4" href="/aws-miscellaneous/" data-dim="Cloud Providers (Hyperscalers)" title="AWS Miscellaneous — 50 resources"><span class="topic-heatcell__name">AWS Miscellaneous</span><span class="topic-heatcell__n">50</span></a>
 <a class="topic-heatcell th-4" href="/aws-serverless/" data-dim="Cloud Providers (Hyperscalers)" title="AWS Serverless — 48 resources"><span class="topic-heatcell__name">AWS Serverless</span><span class="topic-heatcell__n">48</span></a>
@@ -154,16 +154,16 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <div class="topic-heatmap__row" data-dim="European Sovereign Cloud &amp; Private DCs">
 <div class="topic-heatmap__dim">European Sovereign Cloud & Private DCs</div>
 <div class="topic-heatmap__cells">
-<a class="topic-heatcell th-3" href="/eu-cloud-iac-maturity/" data-dim="European Sovereign Cloud &amp; Private DCs" title="IaC Automation & Maturity vs Hyperscalers — 27 resources"><span class="topic-heatcell__name">IaC Automation & Maturity vs Hyperscalers</span><span class="topic-heatcell__n">27</span></a>
-<a class="topic-heatcell th-3" href="/eu-cloud-germany/" data-dim="European Sovereign Cloud &amp; Private DCs" title="Germany Sovereign Cloud & Private DCs — 23 resources"><span class="topic-heatcell__name">Germany Sovereign Cloud & Private DCs</span><span class="topic-heatcell__n">23</span></a>
-<a class="topic-heatcell th-3" href="/eu-cloud-france/" data-dim="European Sovereign Cloud &amp; Private DCs" title="France Sovereign Cloud & Private DCs — 21 resources"><span class="topic-heatcell__name">France Sovereign Cloud & Private DCs</span><span class="topic-heatcell__n">21</span></a>
-<a class="topic-heatcell th-3" href="/eu-cloud-spain/" data-dim="European Sovereign Cloud &amp; Private DCs" title="Spain Sovereign Cloud & Private DCs — 20 resources"><span class="topic-heatcell__name">Spain Sovereign Cloud & Private DCs</span><span class="topic-heatcell__n">20</span></a>
-<a class="topic-heatcell th-3" href="/eu-sovereign-cloud/" data-dim="European Sovereign Cloud &amp; Private DCs" title="EU Sovereign Cloud Overview & TCO — 18 resources"><span class="topic-heatcell__name">EU Sovereign Cloud Overview & TCO</span><span class="topic-heatcell__n">18</span></a>
+<a class="topic-heatcell th-3" href="/eu-cloud-iac-maturity/" data-dim="European Sovereign Cloud &amp; Private DCs" title="IaC Automation & Maturity vs Hyperscalers — 26 resources"><span class="topic-heatcell__name">IaC Automation & Maturity vs Hyperscalers</span><span class="topic-heatcell__n">26</span></a>
+<a class="topic-heatcell th-3" href="/eu-cloud-france/" data-dim="European Sovereign Cloud &amp; Private DCs" title="France Sovereign Cloud & Private DCs — 20 resources"><span class="topic-heatcell__name">France Sovereign Cloud & Private DCs</span><span class="topic-heatcell__n">20</span></a>
+<a class="topic-heatcell th-3" href="/eu-cloud-germany/" data-dim="European Sovereign Cloud &amp; Private DCs" title="Germany Sovereign Cloud & Private DCs — 20 resources"><span class="topic-heatcell__name">Germany Sovereign Cloud & Private DCs</span><span class="topic-heatcell__n">20</span></a>
+<a class="topic-heatcell th-3" href="/eu-cloud-spain/" data-dim="European Sovereign Cloud &amp; Private DCs" title="Spain Sovereign Cloud & Private DCs — 18 resources"><span class="topic-heatcell__name">Spain Sovereign Cloud & Private DCs</span><span class="topic-heatcell__n">18</span></a>
 <a class="topic-heatcell th-3" href="/eu-cloud-benelux/" data-dim="European Sovereign Cloud &amp; Private DCs" title="Netherlands & Benelux Cloud & DCs — 17 resources"><span class="topic-heatcell__name">Netherlands & Benelux Cloud & DCs</span><span class="topic-heatcell__n">17</span></a>
-<a class="topic-heatcell th-3" href="/eu-cloud-workloads-stack/" data-dim="European Sovereign Cloud &amp; Private DCs" title="Hypervisors, IaaS, K8s & Sovereign AI — 15 resources"><span class="topic-heatcell__name">Hypervisors, IaaS, K8s & Sovereign AI</span><span class="topic-heatcell__n">15</span></a>
+<a class="topic-heatcell th-3" href="/eu-sovereign-cloud/" data-dim="European Sovereign Cloud &amp; Private DCs" title="EU Sovereign Cloud Overview & TCO — 14 resources"><span class="topic-heatcell__name">EU Sovereign Cloud Overview & TCO</span><span class="topic-heatcell__n">14</span></a>
 <a class="topic-heatcell th-3" href="/eu-cloud-nordics/" data-dim="European Sovereign Cloud &amp; Private DCs" title="Nordics Green Cloud & AI Factories — 14 resources"><span class="topic-heatcell__name">Nordics Green Cloud & AI Factories</span><span class="topic-heatcell__n">14</span></a>
 <a class="topic-heatcell th-3" href="/eu-cloud-switzerland-dach/" data-dim="European Sovereign Cloud &amp; Private DCs" title="Switzerland & Austria (Alpine Sovereign) — 14 resources"><span class="topic-heatcell__name">Switzerland & Austria (Alpine Sovereign)</span><span class="topic-heatcell__n">14</span></a>
 <a class="topic-heatcell th-3" href="/eu-cloud-uk/" data-dim="European Sovereign Cloud &amp; Private DCs" title="United Kingdom Sovereign Cloud & DCs — 14 resources"><span class="topic-heatcell__name">United Kingdom Sovereign Cloud & DCs</span><span class="topic-heatcell__n">14</span></a>
+<a class="topic-heatcell th-3" href="/eu-cloud-workloads-stack/" data-dim="European Sovereign Cloud &amp; Private DCs" title="Hypervisors, IaaS, K8s & Sovereign AI — 13 resources"><span class="topic-heatcell__name">Hypervisors, IaaS, K8s & Sovereign AI</span><span class="topic-heatcell__n">13</span></a>
 <a class="topic-heatcell th-3" href="/eu-cloud-italy/" data-dim="European Sovereign Cloud &amp; Private DCs" title="Italy Sovereign Cloud & Private DCs — 13 resources"><span class="topic-heatcell__name">Italy Sovereign Cloud & Private DCs</span><span class="topic-heatcell__n">13</span></a>
 <a class="topic-heatcell th-2" href="/eu-cloud-resilience-sla/" data-dim="European Sovereign Cloud &amp; Private DCs" title="RPO, RTO, SLAs, DRP & Replication — 6 resources"><span class="topic-heatcell__name">RPO, RTO, SLAs, DRP & Replication</span><span class="topic-heatcell__n">6</span></a>
 </div>
@@ -171,21 +171,21 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <div class="topic-heatmap__row" data-dim="Neoclouds &amp; GPU AI Clouds">
 <div class="topic-heatmap__dim">Neoclouds & GPU AI Clouds</div>
 <div class="topic-heatmap__cells">
-<a class="topic-heatcell th-3" href="/neoclouds-europe/" data-dim="Neoclouds &amp; GPU AI Clouds" title="European Neoclouds & Country AI Factories — 28 resources"><span class="topic-heatcell__name">European Neoclouds & Country AI Factories</span><span class="topic-heatcell__n">28</span></a>
-<a class="topic-heatcell th-3" href="/neoclouds-architecture-stack/" data-dim="Neoclouds &amp; GPU AI Clouds" title="GPU Fabrics, InfiniBand, Slurm vs K8s & Storage — 24 resources"><span class="topic-heatcell__name">GPU Fabrics, InfiniBand, Slurm vs K8s & Storage</span><span class="topic-heatcell__n">24</span></a>
-<a class="topic-heatcell th-3" href="/neoclouds/" data-dim="Neoclouds &amp; GPU AI Clouds" title="Neoclouds Overview, Sovereign Overlap & TCO — 23 resources"><span class="topic-heatcell__name">Neoclouds Overview, Sovereign Overlap & TCO</span><span class="topic-heatcell__n">23</span></a>
-<a class="topic-heatcell th-3" href="/neoclouds-north-america/" data-dim="Neoclouds &amp; GPU AI Clouds" title="North America Neoclouds (US & Canada) — 19 resources"><span class="topic-heatcell__name">North America Neoclouds (US & Canada)</span><span class="topic-heatcell__n">19</span></a>
-<a class="topic-heatcell th-3" href="/neoclouds-apac/" data-dim="Neoclouds &amp; GPU AI Clouds" title="Asia-Pacific Neoclouds & AI Clouds — 18 resources"><span class="topic-heatcell__name">Asia-Pacific Neoclouds & AI Clouds</span><span class="topic-heatcell__n">18</span></a>
-<a class="topic-heatcell th-3" href="/neoclouds-latam-africa/" data-dim="Neoclouds &amp; GPU AI Clouds" title="Latin America & Africa AI Cloud Hubs — 17 resources"><span class="topic-heatcell__name">Latin America & Africa AI Cloud Hubs</span><span class="topic-heatcell__n">17</span></a>
+<a class="topic-heatcell th-3" href="/neoclouds-europe/" data-dim="Neoclouds &amp; GPU AI Clouds" title="European Neoclouds & Country AI Factories — 26 resources"><span class="topic-heatcell__name">European Neoclouds & Country AI Factories</span><span class="topic-heatcell__n">26</span></a>
+<a class="topic-heatcell th-3" href="/neoclouds-architecture-stack/" data-dim="Neoclouds &amp; GPU AI Clouds" title="GPU Fabrics, InfiniBand, Slurm vs K8s & Storage — 23 resources"><span class="topic-heatcell__name">GPU Fabrics, InfiniBand, Slurm vs K8s & Storage</span><span class="topic-heatcell__n">23</span></a>
+<a class="topic-heatcell th-3" href="/neoclouds/" data-dim="Neoclouds &amp; GPU AI Clouds" title="Neoclouds Overview, Sovereign Overlap & TCO — 21 resources"><span class="topic-heatcell__name">Neoclouds Overview, Sovereign Overlap & TCO</span><span class="topic-heatcell__n">21</span></a>
+<a class="topic-heatcell th-3" href="/neoclouds-north-america/" data-dim="Neoclouds &amp; GPU AI Clouds" title="North America Neoclouds (US & Canada) — 17 resources"><span class="topic-heatcell__name">North America Neoclouds (US & Canada)</span><span class="topic-heatcell__n">17</span></a>
 <a class="topic-heatcell th-3" href="/neoclouds-mena/" data-dim="Neoclouds &amp; GPU AI Clouds" title="Middle East & GCC Sovereign AI Factories — 15 resources"><span class="topic-heatcell__name">Middle East & GCC Sovereign AI Factories</span><span class="topic-heatcell__n">15</span></a>
+<a class="topic-heatcell th-3" href="/neoclouds-latam-africa/" data-dim="Neoclouds &amp; GPU AI Clouds" title="Latin America & Africa AI Cloud Hubs — 15 resources"><span class="topic-heatcell__name">Latin America & Africa AI Cloud Hubs</span><span class="topic-heatcell__n">15</span></a>
+<a class="topic-heatcell th-3" href="/neoclouds-apac/" data-dim="Neoclouds &amp; GPU AI Clouds" title="Asia-Pacific Neoclouds & AI Clouds — 13 resources"><span class="topic-heatcell__name">Asia-Pacific Neoclouds & AI Clouds</span><span class="topic-heatcell__n">13</span></a>
 <a class="topic-heatcell th-2" href="/neoclouds-iac-finops-sla/" data-dim="Neoclouds &amp; GPU AI Clouds" title="Neocloud IaC Maturity, GPU FinOps & SLAs — 10 resources"><span class="topic-heatcell__name">Neocloud IaC Maturity, GPU FinOps & SLAs</span><span class="topic-heatcell__n">10</span></a>
 </div>
 </div>
 <div class="topic-heatmap__row" data-dim="Networking &amp; Service Mesh">
 <div class="topic-heatmap__dim">Networking & Service Mesh</div>
 <div class="topic-heatmap__cells">
-<a class="topic-heatcell th-5" href="/kubernetes-networking/" data-dim="Networking &amp; Service Mesh" title="Kubernetes Networking — 150 resources"><span class="topic-heatcell__name">Kubernetes Networking</span><span class="topic-heatcell__n">150</span></a>
-<a class="topic-heatcell th-4" href="/servicemesh/" data-dim="Networking &amp; Service Mesh" title="Service Mesh — 68 resources"><span class="topic-heatcell__name">Service Mesh</span><span class="topic-heatcell__n">68</span></a>
+<a class="topic-heatcell th-5" href="/kubernetes-networking/" data-dim="Networking &amp; Service Mesh" title="Kubernetes Networking — 149 resources"><span class="topic-heatcell__name">Kubernetes Networking</span><span class="topic-heatcell__n">149</span></a>
+<a class="topic-heatcell th-4" href="/servicemesh/" data-dim="Networking &amp; Service Mesh" title="Service Mesh — 67 resources"><span class="topic-heatcell__name">Service Mesh</span><span class="topic-heatcell__n">67</span></a>
 <a class="topic-heatcell th-4" href="/istio/" data-dim="Networking &amp; Service Mesh" title="Istio — 62 resources"><span class="topic-heatcell__name">Istio</span><span class="topic-heatcell__n">62</span></a>
 <a class="topic-heatcell th-4" href="/networking/" data-dim="Networking &amp; Service Mesh" title="Networking — 45 resources"><span class="topic-heatcell__name">Networking</span><span class="topic-heatcell__n">45</span></a>
 <a class="topic-heatcell th-3" href="/caching/" data-dim="Networking &amp; Service Mesh" title="Caching — 35 resources"><span class="topic-heatcell__name">Caching</span><span class="topic-heatcell__n">35</span></a>
@@ -196,9 +196,9 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <div class="topic-heatmap__row" data-dim="The Container Stack">
 <div class="topic-heatmap__dim">The Container Stack</div>
 <div class="topic-heatmap__cells">
-<a class="topic-heatcell th-6" href="/kubernetes-tools/" data-dim="The Container Stack" title="Kubernetes Tools — 649 resources"><span class="topic-heatcell__name">Kubernetes Tools</span><span class="topic-heatcell__n">649</span></a>
+<a class="topic-heatcell th-6" href="/kubernetes-tools/" data-dim="The Container Stack" title="Kubernetes Tools — 647 resources"><span class="topic-heatcell__name">Kubernetes Tools</span><span class="topic-heatcell__n">647</span></a>
 <a class="topic-heatcell th-5" href="/ocp4/" data-dim="The Container Stack" title="OCP 4 — 193 resources"><span class="topic-heatcell__name">OCP 4</span><span class="topic-heatcell__n">193</span></a>
-<a class="topic-heatcell th-5" href="/docker/" data-dim="The Container Stack" title="Docker — 183 resources"><span class="topic-heatcell__name">Docker</span><span class="topic-heatcell__n">183</span></a>
+<a class="topic-heatcell th-5" href="/docker/" data-dim="The Container Stack" title="Docker — 180 resources"><span class="topic-heatcell__name">Docker</span><span class="topic-heatcell__n">180</span></a>
 <a class="topic-heatcell th-5" href="/kubernetes-operators-controllers/" data-dim="The Container Stack" title="Kubernetes Operators & Controllers — 140 resources"><span class="topic-heatcell__name">Kubernetes Operators & Controllers</span><span class="topic-heatcell__n">140</span></a>
 <a class="topic-heatcell th-4" href="/helm/" data-dim="The Container Stack" title="Helm — 97 resources"><span class="topic-heatcell__name">Helm</span><span class="topic-heatcell__n">97</span></a>
 <a class="topic-heatcell th-4" href="/kubernetes-storage/" data-dim="The Container Stack" title="Kubernetes Storage — 81 resources"><span class="topic-heatcell__name">Kubernetes Storage</span><span class="topic-heatcell__n">81</span></a>
@@ -210,7 +210,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <a class="topic-heatcell th-4" href="/openshift/" data-dim="The Container Stack" title="OpenShift — 76 resources"><span class="topic-heatcell__name">OpenShift</span><span class="topic-heatcell__n">76</span></a>
 <a class="topic-heatcell th-4" href="/kubernetes-releases/" data-dim="The Container Stack" title="Kubernetes Releases — 70 resources"><span class="topic-heatcell__name">Kubernetes Releases</span><span class="topic-heatcell__n">70</span></a>
 <a class="topic-heatcell th-4" href="/kubernetes-autoscaling/" data-dim="The Container Stack" title="Kubernetes Autoscaling — 68 resources"><span class="topic-heatcell__name">Kubernetes Autoscaling</span><span class="topic-heatcell__n">68</span></a>
-<a class="topic-heatcell th-4" href="/serverless/" data-dim="The Container Stack" title="Serverless — 64 resources"><span class="topic-heatcell__name">Serverless</span><span class="topic-heatcell__n">64</span></a>
+<a class="topic-heatcell th-4" href="/serverless/" data-dim="The Container Stack" title="Serverless — 63 resources"><span class="topic-heatcell__name">Serverless</span><span class="topic-heatcell__n">63</span></a>
 <a class="topic-heatcell th-4" href="/rancher/" data-dim="The Container Stack" title="Rancher — 56 resources"><span class="topic-heatcell__name">Rancher</span><span class="topic-heatcell__n">56</span></a>
 <a class="topic-heatcell th-4" href="/kubernetes-tutorials/" data-dim="The Container Stack" title="Kubernetes Tutorials — 50 resources"><span class="topic-heatcell__name">Kubernetes Tutorials</span><span class="topic-heatcell__n">50</span></a>
 <a class="topic-heatcell th-4" href="/vmware-exit-virtualization/" data-dim="The Container Stack" title="VMware Exit & Enterprise Virtualization — 42 resources"><span class="topic-heatcell__name">VMware Exit & Enterprise Virtualization</span><span class="topic-heatcell__n">42</span></a>
@@ -220,7 +220,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <a class="topic-heatcell th-3" href="/kubernetes-client-libraries/" data-dim="The Container Stack" title="Kubernetes Client Libraries — 36 resources"><span class="topic-heatcell__name">Kubernetes Client Libraries</span><span class="topic-heatcell__n">36</span></a>
 <a class="topic-heatcell th-3" href="/ocp3/" data-dim="The Container Stack" title="OCP 3 — 32 resources"><span class="topic-heatcell__name">OCP 3</span><span class="topic-heatcell__n">32</span></a>
 <a class="topic-heatcell th-3" href="/ocp5/" data-dim="The Container Stack" title="OCP 5 — 26 resources"><span class="topic-heatcell__name">OCP 5</span><span class="topic-heatcell__n">26</span></a>
-<a class="topic-heatcell th-3" href="/nutanix/" data-dim="The Container Stack" title="Nutanix Cloud Platform, AHV & NKP — 21 resources"><span class="topic-heatcell__name">Nutanix Cloud Platform, AHV & NKP</span><span class="topic-heatcell__n">21</span></a>
+<a class="topic-heatcell th-3" href="/nutanix/" data-dim="The Container Stack" title="Nutanix Cloud Platform, AHV & NKP — 19 resources"><span class="topic-heatcell__name">Nutanix Cloud Platform, AHV & NKP</span><span class="topic-heatcell__n">19</span></a>
 <a class="topic-heatcell th-2" href="/kubernetes-bigdata/" data-dim="The Container Stack" title="Kubernetes Big Data — 11 resources"><span class="topic-heatcell__name">Kubernetes Big Data</span><span class="topic-heatcell__n">11</span></a>
 <a class="topic-heatcell th-2" href="/noops/" data-dim="The Container Stack" title="NoOps — 6 resources"><span class="topic-heatcell__name">NoOps</span><span class="topic-heatcell__n">6</span></a>
 </div>
@@ -228,14 +228,14 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <div class="topic-heatmap__row" data-dim="Data &amp; Advanced Analytics">
 <div class="topic-heatmap__dim">Data & Advanced Analytics</div>
 <div class="topic-heatmap__cells">
-<a class="topic-heatcell th-5" href="/message-queue/" data-dim="Data &amp; Advanced Analytics" title="Message Queue — 227 resources"><span class="topic-heatcell__name">Message Queue</span><span class="topic-heatcell__n">227</span></a>
-<a class="topic-heatcell th-5" href="/databases/" data-dim="Data &amp; Advanced Analytics" title="Databases — 149 resources"><span class="topic-heatcell__name">Databases</span><span class="topic-heatcell__n">149</span></a>
+<a class="topic-heatcell th-5" href="/message-queue/" data-dim="Data &amp; Advanced Analytics" title="Message Queue — 226 resources"><span class="topic-heatcell__name">Message Queue</span><span class="topic-heatcell__n">226</span></a>
+<a class="topic-heatcell th-5" href="/databases/" data-dim="Data &amp; Advanced Analytics" title="Databases — 148 resources"><span class="topic-heatcell__name">Databases</span><span class="topic-heatcell__n">148</span></a>
 <a class="topic-heatcell th-4" href="/yaml/" data-dim="Data &amp; Advanced Analytics" title="YAML — 73 resources"><span class="topic-heatcell__name">YAML</span><span class="topic-heatcell__n">73</span></a>
 <a class="topic-heatcell th-4" href="/crunchydata/" data-dim="Data &amp; Advanced Analytics" title="Crunchy Data — 62 resources"><span class="topic-heatcell__name">Crunchy Data</span><span class="topic-heatcell__n">62</span></a>
-<a class="topic-heatcell th-3" href="/nosql/" data-dim="Data &amp; Advanced Analytics" title="NoSQL — 36 resources"><span class="topic-heatcell__name">NoSQL</span><span class="topic-heatcell__n">36</span></a>
+<a class="topic-heatcell th-3" href="/nosql/" data-dim="Data &amp; Advanced Analytics" title="NoSQL — 35 resources"><span class="topic-heatcell__name">NoSQL</span><span class="topic-heatcell__n">35</span></a>
 <a class="topic-heatcell th-3" href="/lakehouse-data-platforms/" data-dim="Data &amp; Advanced Analytics" title="Cloud Data Platforms & Open Lakehouse — 26 resources"><span class="topic-heatcell__name">Cloud Data Platforms & Open Lakehouse</span><span class="topic-heatcell__n">26</span></a>
 <a class="topic-heatcell th-3" href="/databricks/" data-dim="Data &amp; Advanced Analytics" title="Databricks & Lakehouse Platform — 15 resources"><span class="topic-heatcell__name">Databricks & Lakehouse Platform</span><span class="topic-heatcell__n">15</span></a>
-<a class="topic-heatcell th-3" href="/snowflake/" data-dim="Data &amp; Advanced Analytics" title="Snowflake AI Data Cloud — 15 resources"><span class="topic-heatcell__name">Snowflake AI Data Cloud</span><span class="topic-heatcell__n">15</span></a>
+<a class="topic-heatcell th-3" href="/snowflake/" data-dim="Data &amp; Advanced Analytics" title="Snowflake AI Data Cloud — 14 resources"><span class="topic-heatcell__name">Snowflake AI Data Cloud</span><span class="topic-heatcell__n">14</span></a>
 </div>
 </div>
 <div class="topic-heatmap__row" data-dim="Engineering Pipeline">
@@ -243,7 +243,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <div class="topic-heatmap__cells">
 <a class="topic-heatcell th-5" href="/jenkins/" data-dim="Engineering Pipeline" title="Jenkins — 313 resources"><span class="topic-heatcell__name">Jenkins</span><span class="topic-heatcell__n">313</span></a>
 <a class="topic-heatcell th-5" href="/gitops/" data-dim="Engineering Pipeline" title="GitOps — 122 resources"><span class="topic-heatcell__name">GitOps</span><span class="topic-heatcell__n">122</span></a>
-<a class="topic-heatcell th-4" href="/cicd/" data-dim="Engineering Pipeline" title="CI/CD — 117 resources"><span class="topic-heatcell__name">CI/CD</span><span class="topic-heatcell__n">117</span></a>
+<a class="topic-heatcell th-5" href="/cicd/" data-dim="Engineering Pipeline" title="CI/CD — 117 resources"><span class="topic-heatcell__name">CI/CD</span><span class="topic-heatcell__n">117</span></a>
 <a class="topic-heatcell th-4" href="/jenkins-alternatives/" data-dim="Engineering Pipeline" title="Jenkins Alternatives — 87 resources"><span class="topic-heatcell__name">Jenkins Alternatives</span><span class="topic-heatcell__n">87</span></a>
 <a class="topic-heatcell th-4" href="/argo/" data-dim="Engineering Pipeline" title="Argo — 62 resources"><span class="topic-heatcell__name">Argo</span><span class="topic-heatcell__n">62</span></a>
 <a class="topic-heatcell th-4" href="/openshift-pipelines/" data-dim="Engineering Pipeline" title="OpenShift Pipelines — 45 resources"><span class="topic-heatcell__name">OpenShift Pipelines</span><span class="topic-heatcell__n">45</span></a>
@@ -260,13 +260,13 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <div class="topic-heatmap__cells">
 <a class="topic-heatcell th-5" href="/python/" data-dim="Developer Ecosystem" title="Python — 248 resources"><span class="topic-heatcell__name">Python</span><span class="topic-heatcell__n">248</span></a>
 <a class="topic-heatcell th-5" href="/visual-studio/" data-dim="Developer Ecosystem" title="Visual Studio — 194 resources"><span class="topic-heatcell__name">Visual Studio</span><span class="topic-heatcell__n">194</span></a>
-<a class="topic-heatcell th-5" href="/java_frameworks/" data-dim="Developer Ecosystem" title="Java Frameworks — 168 resources"><span class="topic-heatcell__name">Java Frameworks</span><span class="topic-heatcell__n">168</span></a>
-<a class="topic-heatcell th-5" href="/api/" data-dim="Developer Ecosystem" title="API — 120 resources"><span class="topic-heatcell__name">API</span><span class="topic-heatcell__n">120</span></a>
+<a class="topic-heatcell th-5" href="/java_frameworks/" data-dim="Developer Ecosystem" title="Java Frameworks — 169 resources"><span class="topic-heatcell__name">Java Frameworks</span><span class="topic-heatcell__n">169</span></a>
+<a class="topic-heatcell th-5" href="/api/" data-dim="Developer Ecosystem" title="API — 119 resources"><span class="topic-heatcell__name">API</span><span class="topic-heatcell__n">119</span></a>
 <a class="topic-heatcell th-4" href="/golang/" data-dim="Developer Ecosystem" title="Golang — 72 resources"><span class="topic-heatcell__name">Golang</span><span class="topic-heatcell__n">72</span></a>
 <a class="topic-heatcell th-4" href="/java-and-java-performance-optimization/" data-dim="Developer Ecosystem" title="Java Performance & JVM Tuning — 55 resources"><span class="topic-heatcell__name">Java Performance & JVM Tuning</span><span class="topic-heatcell__n">55</span></a>
 <a class="topic-heatcell th-4" href="/maven-gradle/" data-dim="Developer Ecosystem" title="Maven & Gradle — 52 resources"><span class="topic-heatcell__name">Maven & Gradle</span><span class="topic-heatcell__n">52</span></a>
 <a class="topic-heatcell th-4" href="/javascript/" data-dim="Developer Ecosystem" title="JavaScript — 37 resources"><span class="topic-heatcell__name">JavaScript</span><span class="topic-heatcell__n">37</span></a>
-<a class="topic-heatcell th-3" href="/devel-sites/" data-dim="Developer Ecosystem" title="Developer Sites — 36 resources"><span class="topic-heatcell__name">Developer Sites</span><span class="topic-heatcell__n">36</span></a>
+<a class="topic-heatcell th-3" href="/devel-sites/" data-dim="Developer Ecosystem" title="Developer Sites — 35 resources"><span class="topic-heatcell__name">Developer Sites</span><span class="topic-heatcell__n">35</span></a>
 <a class="topic-heatcell th-3" href="/dotnet/" data-dim="Developer Ecosystem" title=".NET — 27 resources"><span class="topic-heatcell__name">.NET</span><span class="topic-heatcell__n">27</span></a>
 <a class="topic-heatcell th-3" href="/mkdocs/" data-dim="Developer Ecosystem" title="MkDocs — 24 resources"><span class="topic-heatcell__name">MkDocs</span><span class="topic-heatcell__n">24</span></a>
 <a class="topic-heatcell th-3" href="/postman/" data-dim="Developer Ecosystem" title="Postman — 19 resources"><span class="topic-heatcell__name">Postman</span><span class="topic-heatcell__n">19</span></a>
@@ -288,7 +288,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 <a class="topic-heatcell th-4" href="/recruitment/" data-dim="Career &amp; Industry" title="Recruitment — 62 resources"><span class="topic-heatcell__name">Recruitment</span><span class="topic-heatcell__n">62</span></a>
 <a class="topic-heatcell th-4" href="/interview-questions/" data-dim="Career &amp; Industry" title="Interview Questions — 50 resources"><span class="topic-heatcell__name">Interview Questions</span><span class="topic-heatcell__n">50</span></a>
 <a class="topic-heatcell th-4" href="/freelancing/" data-dim="Career &amp; Industry" title="Freelancing — 37 resources"><span class="topic-heatcell__name">Freelancing</span><span class="topic-heatcell__n">37</span></a>
-<a class="topic-heatcell th-3" href="/newsfeeds/" data-dim="Career &amp; Industry" title="Newsfeeds — 30 resources"><span class="topic-heatcell__name">Newsfeeds</span><span class="topic-heatcell__n">30</span></a>
+<a class="topic-heatcell th-3" href="/newsfeeds/" data-dim="Career &amp; Industry" title="Newsfeeds — 29 resources"><span class="topic-heatcell__name">Newsfeeds</span><span class="topic-heatcell__n">29</span></a>
 <a class="topic-heatcell th-3" href="/workfromhome/" data-dim="Career &amp; Industry" title="Work From Home — 22 resources"><span class="topic-heatcell__name">Work From Home</span><span class="topic-heatcell__n">22</span></a>
 <a class="topic-heatcell th-2" href="/appointment-scheduling/" data-dim="Career &amp; Industry" title="Appointment Scheduling — 11 resources"><span class="topic-heatcell__name">Appointment Scheduling</span><span class="topic-heatcell__n">11</span></a>
 <a class="topic-heatcell th-2" href="/remote-tech-jobs/" data-dim="Career &amp; Industry" title="Remote Tech Jobs — 8 resources"><span class="topic-heatcell__name">Remote Tech Jobs</span><span class="topic-heatcell__n">8</span></a>
@@ -306,16 +306,16 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 ## AI
 
 - **[Open-Source Agentic AI Stack](./agentic-ai-stack.md)** <span class="topic-count">24</span>
-- **[AI Agents & MCP](./ai-agents-mcp.md)** <span class="topic-count">547</span>
-- **[AI Engineering: App Frameworks](./ai-eng-app-frameworks.md)** <span class="topic-count">8</span>
-- **[AI Engineering: Core AI & Models](./ai-eng-core-stack.md)** <span class="topic-count">15</span>
-- **[AI Engineering: Cloud & Kubernetes](./ai-eng-infra-cloud.md)** <span class="topic-count">54</span>
-- **[AI Engineering: Evals & Observability](./ai-eng-prod-evals.md)** <span class="topic-count">32</span>
+- **[AI Agents & MCP](./ai-agents-mcp.md)** <span class="topic-count">545</span>
+- **[AI Engineering: App Frameworks](./ai-eng-app-frameworks.md)** <span class="topic-count">7</span>
+- **[AI Engineering: Core AI & Models](./ai-eng-core-stack.md)** <span class="topic-count">13</span>
+- **[AI Engineering: Cloud & Kubernetes](./ai-eng-infra-cloud.md)** <span class="topic-count">53</span>
+- **[AI Engineering: Evals & Observability](./ai-eng-prod-evals.md)** <span class="topic-count">24</span>
 - **[AI Engineering Roadmap](./ai-engineering.md)** <span class="topic-count">9</span>
-- **[AI RAG & OKF](./ai-rag-okf.md)** <span class="topic-count">62</span>
-- **[AI](./ai.md)** <span class="topic-count">129</span>
+- **[AI RAG & OKF](./ai-rag-okf.md)** <span class="topic-count">61</span>
+- **[AI](./ai.md)** <span class="topic-count">121</span>
 - **[ChatGPT](./chatgpt.md)** <span class="topic-count">33</span>
-- **[Enterprise AI Platforms](./enterprise-ai-platforms.md)** <span class="topic-count">29</span>
+- **[Enterprise AI Platforms](./enterprise-ai-platforms.md)** <span class="topic-count">28</span>
 - **[Forward Deployed Engineering (FDE)](./forward-deployed-engineering.md)** <span class="topic-count">18</span>
 - **[MLOps](./mlops.md)** <span class="topic-count">154</span>
 
@@ -326,15 +326,15 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 ## Architectural Foundations
 
 - **[About](./about.md)** <span class="topic-count">16</span>
-- **[Cheatsheets](./cheatsheets.md)** <span class="topic-count">192</span>
+- **[Cheatsheets](./cheatsheets.md)** <span class="topic-count">191</span>
 - **[Cloud Architecture Diagrams](./cloud-arch-diagrams.md)** <span class="topic-count">47</span>
 - **[Customer](./customer.md)** <span class="topic-count">35</span>
 - **[Demos](./demos.md)** <span class="topic-count">363</span>
 - **[FAQ](./faq.md)** <span class="topic-count">21</span>
-- **[Git](./git.md)** <span class="topic-count">341</span>
-- **[Introduction](./introduction.md)** <span class="topic-count">227</span>
-- **[Kubernetes](./kubernetes.md)** <span class="topic-count">674</span>
-- **[Linux](./linux.md)** <span class="topic-count">202</span>
+- **[Git](./git.md)** <span class="topic-count">338</span>
+- **[Introduction](./introduction.md)** <span class="topic-count">225</span>
+- **[Kubernetes](./kubernetes.md)** <span class="topic-count">669</span>
+- **[Linux](./linux.md)** <span class="topic-count">201</span>
 - **[Matrix Table](./matrix-table.md)** <span class="topic-count">4</span>
 - **[Other Awesome Lists](./other-awesome-lists.md)** <span class="topic-count">122</span>
 
@@ -347,9 +347,9 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 - **[Chaos Engineering](./chaos-engineering.md)** <span class="topic-count">35</span>
 - **[Developer Portals](./developerportals.md)** <span class="topic-count">78</span>
 - **[DevOps Tools](./devops-tools.md)** <span class="topic-count">39</span>
-- **[DevOps](./devops.md)** <span class="topic-count">234</span>
+- **[DevOps](./devops.md)** <span class="topic-count">235</span>
 - **[Grafana](./grafana.md)** <span class="topic-count">46</span>
-- **[Monitoring](./monitoring.md)** <span class="topic-count">184</span>
+- **[Monitoring](./monitoring.md)** <span class="topic-count">183</span>
 - **[Performance Testing (Jenkins & JMeter)](./performance-testing-with-jenkins-and-jmeter.md)** <span class="topic-count">50</span>
 - **[Project Management Methodology](./project-management-methodology.md)** <span class="topic-count">88</span>
 - **[Project Management Tools](./project-management-tools.md)** <span class="topic-count">26</span>
@@ -368,14 +368,14 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 
 - **[Ansible](./ansible.md)** <span class="topic-count">193</span>
 - **[Crossplane](./crossplane.md)** <span class="topic-count">11</span>
-- **[DevSecOps](./devsecops.md)** <span class="topic-count">358</span>
+- **[DevSecOps](./devsecops.md)** <span class="topic-count">354</span>
 - **[IaC](./iac.md)** <span class="topic-count">80</span>
 - **[Kubernetes Security](./kubernetes-security.md)** <span class="topic-count">206</span>
 - **[Kustomize](./kustomize.md)** <span class="topic-count">22</span>
 - **[Liquibase](./liquibase.md)** <span class="topic-count">11</span>
 - **[Pulumi](./pulumi.md)** <span class="topic-count">21</span>
 - **[Security as Code](./securityascode.md)** <span class="topic-count">72</span>
-- **[Terraform](./terraform.md)** <span class="topic-count">436</span>
+- **[Terraform](./terraform.md)** <span class="topic-count">433</span>
 
 </section>
 
@@ -383,7 +383,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 
 ## Cloud Providers (Hyperscalers)
 
-- **[Google Cloud Platform (GCP)](./GoogleCloudPlatform.md)** <span class="topic-count">76</span>
+- **[Google Cloud Platform (GCP)](./GoogleCloudPlatform.md)** <span class="topic-count">75</span>
 - **[AWS Architecture](./aws-architecture.md)** <span class="topic-count">26</span>
 - **[AWS Backup](./aws-backup.md)** <span class="topic-count">17</span>
 - **[AWS Containers](./aws-containers.md)** <span class="topic-count">16</span>
@@ -403,7 +403,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 - **[AWS Tools & Scripts](./aws-tools-scripts.md)** <span class="topic-count">45</span>
 - **[AWS Training](./aws-training.md)** <span class="topic-count">17</span>
 - **[AWS](./aws.md)** <span class="topic-count">402</span>
-- **[Azure](./azure.md)** <span class="topic-count">415</span>
+- **[Azure](./azure.md)** <span class="topic-count">409</span>
 - **[Cloud Asset Inventory](./cloud-asset-inventory.md)** <span class="topic-count">11</span>
 - **[DigitalOcean](./digitalocean.md)** <span class="topic-count">12</span>
 - **[Edge Computing](./edge-computing.md)** <span class="topic-count">19</span>
@@ -419,17 +419,17 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 ## European Sovereign Cloud & Private DCs
 
 - **[Netherlands & Benelux Cloud & DCs](./eu-cloud-benelux.md)** <span class="topic-count">17</span>
-- **[France Sovereign Cloud & Private DCs](./eu-cloud-france.md)** <span class="topic-count">21</span>
-- **[Germany Sovereign Cloud & Private DCs](./eu-cloud-germany.md)** <span class="topic-count">23</span>
-- **[IaC Automation & Maturity vs Hyperscalers](./eu-cloud-iac-maturity.md)** <span class="topic-count">27</span>
+- **[France Sovereign Cloud & Private DCs](./eu-cloud-france.md)** <span class="topic-count">20</span>
+- **[Germany Sovereign Cloud & Private DCs](./eu-cloud-germany.md)** <span class="topic-count">20</span>
+- **[IaC Automation & Maturity vs Hyperscalers](./eu-cloud-iac-maturity.md)** <span class="topic-count">26</span>
 - **[Italy Sovereign Cloud & Private DCs](./eu-cloud-italy.md)** <span class="topic-count">13</span>
 - **[Nordics Green Cloud & AI Factories](./eu-cloud-nordics.md)** <span class="topic-count">14</span>
 - **[RPO, RTO, SLAs, DRP & Replication](./eu-cloud-resilience-sla.md)** <span class="topic-count">6</span>
-- **[Spain Sovereign Cloud & Private DCs](./eu-cloud-spain.md)** <span class="topic-count">20</span>
+- **[Spain Sovereign Cloud & Private DCs](./eu-cloud-spain.md)** <span class="topic-count">18</span>
 - **[Switzerland & Austria (Alpine Sovereign)](./eu-cloud-switzerland-dach.md)** <span class="topic-count">14</span>
 - **[United Kingdom Sovereign Cloud & DCs](./eu-cloud-uk.md)** <span class="topic-count">14</span>
-- **[Hypervisors, IaaS, K8s & Sovereign AI](./eu-cloud-workloads-stack.md)** <span class="topic-count">15</span>
-- **[EU Sovereign Cloud Overview & TCO](./eu-sovereign-cloud.md)** <span class="topic-count">18</span>
+- **[Hypervisors, IaaS, K8s & Sovereign AI](./eu-cloud-workloads-stack.md)** <span class="topic-count">13</span>
+- **[EU Sovereign Cloud Overview & TCO](./eu-sovereign-cloud.md)** <span class="topic-count">14</span>
 
 </section>
 
@@ -437,14 +437,14 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 
 ## Neoclouds & GPU AI Clouds
 
-- **[Asia-Pacific Neoclouds & AI Clouds](./neoclouds-apac.md)** <span class="topic-count">18</span>
-- **[GPU Fabrics, InfiniBand, Slurm vs K8s & Storage](./neoclouds-architecture-stack.md)** <span class="topic-count">24</span>
-- **[European Neoclouds & Country AI Factories](./neoclouds-europe.md)** <span class="topic-count">28</span>
+- **[Asia-Pacific Neoclouds & AI Clouds](./neoclouds-apac.md)** <span class="topic-count">13</span>
+- **[GPU Fabrics, InfiniBand, Slurm vs K8s & Storage](./neoclouds-architecture-stack.md)** <span class="topic-count">23</span>
+- **[European Neoclouds & Country AI Factories](./neoclouds-europe.md)** <span class="topic-count">26</span>
 - **[Neocloud IaC Maturity, GPU FinOps & SLAs](./neoclouds-iac-finops-sla.md)** <span class="topic-count">10</span>
-- **[Latin America & Africa AI Cloud Hubs](./neoclouds-latam-africa.md)** <span class="topic-count">17</span>
+- **[Latin America & Africa AI Cloud Hubs](./neoclouds-latam-africa.md)** <span class="topic-count">15</span>
 - **[Middle East & GCC Sovereign AI Factories](./neoclouds-mena.md)** <span class="topic-count">15</span>
-- **[North America Neoclouds (US & Canada)](./neoclouds-north-america.md)** <span class="topic-count">19</span>
-- **[Neoclouds Overview, Sovereign Overlap & TCO](./neoclouds.md)** <span class="topic-count">23</span>
+- **[North America Neoclouds (US & Canada)](./neoclouds-north-america.md)** <span class="topic-count">17</span>
+- **[Neoclouds Overview, Sovereign Overlap & TCO](./neoclouds.md)** <span class="topic-count">21</span>
 
 </section>
 
@@ -455,9 +455,9 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 - **[Caching](./caching.md)** <span class="topic-count">35</span>
 - **[Cloudflare](./cloudflare.md)** <span class="topic-count">34</span>
 - **[Istio](./istio.md)** <span class="topic-count">62</span>
-- **[Kubernetes Networking](./kubernetes-networking.md)** <span class="topic-count">150</span>
+- **[Kubernetes Networking](./kubernetes-networking.md)** <span class="topic-count">149</span>
 - **[Networking](./networking.md)** <span class="topic-count">45</span>
-- **[Service Mesh](./servicemesh.md)** <span class="topic-count">68</span>
+- **[Service Mesh](./servicemesh.md)** <span class="topic-count">67</span>
 - **[Web Servers](./web-servers.md)** <span class="topic-count">22</span>
 
 </section>
@@ -467,7 +467,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 ## The Container Stack
 
 - **[Container Managers](./container-managers.md)** <span class="topic-count">78</span>
-- **[Docker](./docker.md)** <span class="topic-count">183</span>
+- **[Docker](./docker.md)** <span class="topic-count">180</span>
 - **[Helm](./helm.md)** <span class="topic-count">97</span>
 - **[kubectl Commands](./kubectl-commands.md)** <span class="topic-count">38</span>
 - **[Kubernetes Alternatives](./kubernetes-alternatives.md)** <span class="topic-count">40</span>
@@ -481,17 +481,17 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 - **[Kubernetes Operators & Controllers](./kubernetes-operators-controllers.md)** <span class="topic-count">140</span>
 - **[Kubernetes Releases](./kubernetes-releases.md)** <span class="topic-count">70</span>
 - **[Kubernetes Storage](./kubernetes-storage.md)** <span class="topic-count">81</span>
-- **[Kubernetes Tools](./kubernetes-tools.md)** <span class="topic-count">649</span>
+- **[Kubernetes Tools](./kubernetes-tools.md)** <span class="topic-count">647</span>
 - **[Kubernetes Troubleshooting](./kubernetes-troubleshooting.md)** <span class="topic-count">80</span>
 - **[Kubernetes Tutorials](./kubernetes-tutorials.md)** <span class="topic-count">50</span>
 - **[NoOps](./noops.md)** <span class="topic-count">6</span>
-- **[Nutanix Cloud Platform, AHV & NKP](./nutanix.md)** <span class="topic-count">21</span>
+- **[Nutanix Cloud Platform, AHV & NKP](./nutanix.md)** <span class="topic-count">19</span>
 - **[OCP 3](./ocp3.md)** <span class="topic-count">32</span>
 - **[OCP 4](./ocp4.md)** <span class="topic-count">193</span>
 - **[OCP 5](./ocp5.md)** <span class="topic-count">26</span>
 - **[OpenShift](./openshift.md)** <span class="topic-count">76</span>
 - **[Rancher](./rancher.md)** <span class="topic-count">56</span>
-- **[Serverless](./serverless.md)** <span class="topic-count">64</span>
+- **[Serverless](./serverless.md)** <span class="topic-count">63</span>
 - **[VMware Exit & Enterprise Virtualization](./vmware-exit-virtualization.md)** <span class="topic-count">42</span>
 
 </section>
@@ -501,12 +501,12 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 ## Data & Advanced Analytics
 
 - **[Crunchy Data](./crunchydata.md)** <span class="topic-count">62</span>
-- **[Databases](./databases.md)** <span class="topic-count">149</span>
+- **[Databases](./databases.md)** <span class="topic-count">148</span>
 - **[Databricks & Lakehouse Platform](./databricks.md)** <span class="topic-count">15</span>
 - **[Cloud Data Platforms & Open Lakehouse](./lakehouse-data-platforms.md)** <span class="topic-count">26</span>
-- **[Message Queue](./message-queue.md)** <span class="topic-count">227</span>
-- **[NoSQL](./nosql.md)** <span class="topic-count">36</span>
-- **[Snowflake AI Data Cloud](./snowflake.md)** <span class="topic-count">15</span>
+- **[Message Queue](./message-queue.md)** <span class="topic-count">226</span>
+- **[NoSQL](./nosql.md)** <span class="topic-count">35</span>
+- **[Snowflake AI Data Cloud](./snowflake.md)** <span class="topic-count">14</span>
 - **[YAML](./yaml.md)** <span class="topic-count">73</span>
 
 </section>
@@ -536,14 +536,14 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 
 - **[Chrome DevTools](./ChromeDevTools.md)** <span class="topic-count">7</span>
 - **[Angular](./angular.md)** <span class="topic-count">4</span>
-- **[API](./api.md)** <span class="topic-count">120</span>
-- **[Developer Sites](./devel-sites.md)** <span class="topic-count">36</span>
+- **[API](./api.md)** <span class="topic-count">119</span>
+- **[Developer Sites](./devel-sites.md)** <span class="topic-count">35</span>
 - **[.NET](./dotnet.md)** <span class="topic-count">27</span>
 - **[Embedded Servlet Containers](./embedded-servlet-containers.md)** <span class="topic-count">2</span>
 - **[Golang](./golang.md)** <span class="topic-count">72</span>
 - **[Java Performance & JVM Tuning](./java-and-java-performance-optimization.md)** <span class="topic-count">55</span>
 - **[Java App Servers](./java_app_servers.md)** <span class="topic-count">11</span>
-- **[Java Frameworks](./java_frameworks.md)** <span class="topic-count">168</span>
+- **[Java Frameworks](./java_frameworks.md)** <span class="topic-count">169</span>
 - **[JavaScript](./javascript.md)** <span class="topic-count">37</span>
 - **[Linux Dev Environment](./linux-dev-env.md)** <span class="topic-count">19</span>
 - **[Low-Code & No-Code](./lowcode-nocode.md)** <span class="topic-count">9</span>
@@ -567,7 +567,7 @@ Each tile is a category; the warmer the colour, the more AI-curated resources it
 - **[Freelancing](./freelancing.md)** <span class="topic-count">37</span>
 - **[HR](./hr.md)** <span class="topic-count">3</span>
 - **[Interview Questions](./interview-questions.md)** <span class="topic-count">50</span>
-- **[Newsfeeds](./newsfeeds.md)** <span class="topic-count">30</span>
+- **[Newsfeeds](./newsfeeds.md)** <span class="topic-count">29</span>
 - **[Recruitment](./recruitment.md)** <span class="topic-count">62</span>
 - **[Remote Tech Jobs](./remote-tech-jobs.md)** <span class="topic-count">8</span>
 - **[Work From Home](./workfromhome.md)** <span class="topic-count">22</span>

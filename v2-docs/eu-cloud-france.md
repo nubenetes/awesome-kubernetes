@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "France Sovereign Cloud and Private Data Centers"
 dimension: "European Sovereign Cloud & Private DCs"
-resource_count: 21
-fresh_2025_2026_count: 21
+resource_count: 20
+fresh_2025_2026_count: 20
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/eu-cloud-france.md"
@@ -15,7 +15,7 @@ search:
 # France Sovereign Cloud and Private Data Centers
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=European%20Sovereign%20Cloud%20%26%20Private%20DCs" title="Explore all European Sovereign Cloud &amp; Private DCs categories">European Sovereign Cloud &amp; Private DCs</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>21</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>21</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 21 Links ↓</a><a class="v2-intel-v1" href="/v1/eu-cloud-france/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=European%20Sovereign%20Cloud%20%26%20Private%20DCs" title="Explore all European Sovereign Cloud &amp; Private DCs categories">European Sovereign Cloud &amp; Private DCs</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>20</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>20</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 20 Links ↓</a><a class="v2-intel-v1" href="/v1/eu-cloud-france/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 !!! abstract "Deep-Dive Topic Pages"
@@ -99,7 +99,6 @@ France has built Europe's most stringent legal and architectural sovereignty eco
   - **(2026)** [Hexatrust: French and European Cybersecurity and Trusted Cloud Alliance](https://www.hexatrust.com/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Industrial alliance unifying vetted French and European sovereign cloud, Zero-Trust IAM, encryption, and cybersecurity software vendors for sovereign architectures.
 ## French Sovereign Cloud And Secnumcloud Providers
 
-  - **(2026)** [Bleu Trusted Cloud (Capgemini and Orange)](https://www.bleucloud.fr/engagements-rse) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Independent French company operating sovereign Azure-stack and Microsoft 365 environments within France to address SecNumCloud 3.2 criteria for public administrations.
   - **(2026)** [Ikoula French Cloud and Dedicated Servers](https://www.ikoula.com/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Independent French cloud and bare-metal provider operating owned green data centers in Reims and Eppes with ISO 27001 compliance and custom sovereign private cloud infrastructure.
   - **(2026)** [Scaleway Engineering Blog](https://www.scaleway.com/en/blog) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Official engineering blog covering Scaleway's sovereign cloud architecture, European AI Factories, Kubernetes Kapsule upgrades, and EU Data Act compliance.
 

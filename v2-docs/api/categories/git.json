@@ -4,8 +4,8 @@
   "title": "Git",
   "dimension": "Architectural Foundations",
   "url": "https://nubenetes.com/git/",
-  "resource_count": 341,
-  "fresh_2025_2026_count": 57,
+  "resource_count": 338,
+  "fresh_2025_2026_count": 54,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[GUIDE]",
@@ -569,19 +569,6 @@
       "summary": "cloudsavvyit.com: Should You Use HTTPS or SSH For Git? 🌟: Curated technical resource in Git."
     },
     {
-      "title": "GitHub Copilot",
-      "url": "https://github.com/features/copilot?ref=copilot_redirect",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]"
-      ],
-      "summary": "GitHub Copilot: Curated technical resource in Developer Sites."
-    },
-    {
       "title": "github.blog: Container signing added to the Publish Docker Container workflow for GitHub Actions",
       "url": "https://blog.github.com/changelog/2021-12-06-container-signing-added-to-the-publish-docker-container-workflow-for-github-actions",
       "year": "2026",
@@ -632,6 +619,19 @@
         "[EMERGING]"
       ],
       "summary": "github.blog: GitHub Actions: Improvements to GitHub Actions starter experience: Curated technical resource in Git."
+    },
+    {
+      "title": "github.blog: GitHub brings supply chain security features to the Go community",
+      "url": "https://blog.github.com/security/supply-chain-security/github-supply-chain-security-features-go-community",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "github.blog: GitHub brings supply chain security features to the Go community: Curated technical resource in Git."
     },
     {
       "title": "github.blog: GitHub CLI allows you to close, reopen, and add metadata to issues and pull requests",

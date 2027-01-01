@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Kubernetes Networking"
 dimension: "Networking & Service Mesh"
-resource_count: 150
-fresh_2025_2026_count: 32
+resource_count: 149
+fresh_2025_2026_count: 31
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-networking.md"
@@ -15,7 +15,7 @@ search:
 # Kubernetes Networking
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Networking%20%26%20Service%20Mesh" title="Explore all Networking &amp; Service Mesh categories">Networking &amp; Service Mesh</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>150</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>32</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-kubernetes-cni-and-ebpf-data-planes-compared-cilium-vs-calico-vs-ovn-kubernetes-vs-cloud-cnis">📐 2 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 150 Links ↓</a><a class="v2-intel-v1" href="/v1/kubernetes-networking/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Networking%20%26%20Service%20Mesh" title="Explore all Networking &amp; Service Mesh categories">Networking &amp; Service Mesh</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>149</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>31</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-kubernetes-cni-and-ebpf-data-planes-compared-cilium-vs-calico-vs-ovn-kubernetes-vs-cloud-cnis">📐 2 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 149 Links ↓</a><a class="v2-intel-v1" href="/v1/kubernetes-networking/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="https://www.youtube.com/playlist?list=PLMgCx_Yg_x48">Gateway API &amp; Traefik Ingress Mesh</a> · <a href="https://www.youtube.com/playlist?list=PLWGYAgXdQh44">Istio Ambient Mesh &amp; Gateway API</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
@@ -460,7 +460,6 @@ spec:
 
   - **(2026)** [ithands-on.com: Kubernetes 101 : Changing a service type](https://kubernetes.io/docs/tutorials/services/connect-applications-service) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — If we realize that our service, a ClusterIP doesn't suit our needs anymore, we could change its type to a  nodePort service for example.
   - **(2026)** [searchitoperations.techtarget.com: Differences between Kubernetes Ingress vs. load balancer](https://www.techtarget.com/news/Differences-between-Kubernetes-Ingress-vs-load-balancer/862340) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — To manage Kubernetes cluster traffic, admins have a few choices. Compare Kubernetes Ingress vs. load balancers, as well as the NodePort and ClusterIP service types.
-  - **(2026)** [suse.com: NGINX Guest Blog: NGINX Kubernetes Ingress Controller 🌟](https://www.suse.com/blog/nginx-guest-blog-kubernetes-ingress-controller) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — suse.com: NGINX Guest Blog: NGINX Kubernetes Ingress Controller 🌟: Curated technical resource in Kubernetes Networking.
   - [blog.devgenius.io: K8s — ipvs Mode Introduction](https://blog.devgenius.io/k8s-ipvs-mode-introduction-6457a02cd91a) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.devgenius.io: K8s — ipvs Mode Introduction covering Introduction in Kubernetes Networking (blog.devgenius.io).
   - [blog.devops.dev: Demystifying Kubernetes:Understanding Ingress, Configuration, and Best Practices](https://blog.devops.dev/demystifying-kubernetes-understanding-ingress-configuration-and-best-practices-fb34e33e5f5f) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.devops.dev: Demystifying Kubernetes:Understanding Ingress, Configuration, and Best Practices covering Introduction in Kubernetes Networking (blog.devops.dev).
   - [blog.devops.dev: Networking in Kubernetes](https://blog.devops.dev/networking-in-kubernetes-55dcf794b9cd) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.devops.dev: Networking in Kubernetes covering Introduction in Kubernetes Networking (blog.devops.dev).
@@ -545,5 +544,5 @@ spec:
 ---
 💡 **Explore Related:** [Networking](./networking.md) | [Service Mesh](./servicemesh.md) | [Istio](./istio.md)
 
-🔗 **See Also:** [AI](./ai.md) | [Terraform](./terraform.md)
+🔗 **See Also:** [Terraform](./terraform.md) | [AI Agents & MCP](./ai-agents-mcp.md)
 

@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Latin America and Africa AI Cloud Hubs"
 dimension: "Neoclouds & GPU AI Clouds"
-resource_count: 17
-fresh_2025_2026_count: 17
+resource_count: 15
+fresh_2025_2026_count: 15
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/neoclouds-latam-africa.md"
@@ -15,7 +15,7 @@ search:
 # Latin America and Africa AI Cloud Hubs
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Neoclouds%20%26%20GPU%20AI%20Clouds" title="Explore all Neoclouds &amp; GPU AI Clouds categories">Neoclouds &amp; GPU AI Clouds</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>17</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>17</strong> Fresh (2025–2026)</a><a class="v2-intel-v1" href="/v1/neoclouds-latam-africa/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Neoclouds%20%26%20GPU%20AI%20Clouds" title="Explore all Neoclouds &amp; GPU AI Clouds categories">Neoclouds &amp; GPU AI Clouds</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>15</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>15</strong> Fresh (2025–2026)</a><a class="v2-intel-v1" href="/v1/neoclouds-latam-africa/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 !!! abstract "Deep-Dive Topic Pages"
@@ -57,7 +57,6 @@ Enterprise AI deployments across **Latin America** and **Africa** historically e
 ## Latin America Renewable AI Data Centers And Subsea Hubs
 
   - **(2026)** [Ascenty Carrier-Neutral Data Centers (Brazil, Chile, Mexico, Colombia)](https://ascenty.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Latin America's largest colocation footprint (30+ Tier III+ data centers interconnected by proprietary fiber) hosting cloud on-ramps and private enterprise AI racks.
-  - **(2026)** [Cirion Technologies LatAm Fiber and Cloud DCs](https://www.ciriontechnologies.com/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — Pan-regional Latin American fiber and 18-data-center network providing direct subsea backhaul (Brazil/Chile/Argentina/Peru) for sovereign enterprise GPU pods and regional inference POPs.
   - **(2026)** [Digital Realty Sao Paulo Hyperscale AI Campuses](https://www.digitalrealty.com/data-centers/americas/sao-paulo) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — High-density carrier-neutral Sao Paulo campuses connecting Latin American AI workloads into IX.br (PTT Metro) and transatlantic/regional financial networks.
   - **(2026)** [Elea Data Centers: Sustainable Edge and AI Hubs (Brazil)](https://eleadatacenters.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> — Brazilian carrier-neutral data center network launching Rio AI City and Sao Paulo high-density facilities running 100% hydro renewable energy under LGPD compliance.
   - **(2026)** [IX.br (Brazil Internet Exchange / PTT Metro)](https://ix.br) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — One of the world's highest-traffic national Internet Exchange systems interconnecting 35+ Brazilian metropolitan peering points for sub-10ms sovereign cloud and AI inference routing.
@@ -73,7 +72,6 @@ Enterprise AI deployments across **Latin America** and **Africa** historically e
   - **(2026)** [Cassava Technologies: Continental African Infrastructure](https://www.cassavatechnologies.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> — Pan-African technology group rolling out sovereign fiber, cybersecurity, and clean-energy AI infrastructure across South Africa, Kenya, Nigeria, Egypt, and Morocco.
   - **(2026)** [Liquid Intelligent Technologies Pan-African Fiber](https://liquid.tech) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Over 110,000 km continental fiber backbone interconnecting East-West-South African cloud regions and powering distributed AI Factory edge-to-core transit.
   - **(2026)** [MTN Group Cloud and Enterprise Infrastructure](https://www.mtn.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Africa's largest mobile network and enterprise infrastructure operator partnering on sovereign fintech, localized AI inference, and national telecom cloud platforms.
-  - **(2026)** [Raxio Group Tier III African Data Centers](https://www.raxiogroup.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> — Carrier-neutral Tier III colocation builder delivering sovereign low-latency infrastructure across emerging East, West, and Central African markets (Uganda, Ethiopia, Cote d'Ivoire, DRC, Angola).
   - **(2026)** [Teraco Data Environments and NAPAfrica (South Africa)](https://www.teraco.co.za) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Africa's largest vendor-neutral data center and interconnection platform (Johannesburg, Cape Town, Durban) backed by utility-scale solar wheeling for regional cloud and AI pods.
 
 ---

@@ -4,12 +4,11 @@
   "title": "AI Engineering: Evals & Observability",
   "dimension": "AI",
   "url": "https://nubenetes.com/ai-eng-prod-evals/",
-  "resource_count": 32,
-  "fresh_2025_2026_count": 32,
+  "resource_count": 24,
+  "fresh_2025_2026_count": 24,
   "top_tags": [
     "[EMERGING]",
     "[LLM]",
-    "[CLOUD-AI]",
     "[NEOCLOUD]",
     "[DE FACTO STANDARD]",
     "[GPU]",
@@ -57,33 +56,6 @@
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "Latest minor release of the OpenTelemetry-native AI observability, tracing, and evaluation server with new span APIs and CLI diagnostics."
-    },
-    {
-      "title": "Agent Optimizer in Microsoft Foundry: From Evaluation to a Better Agent",
-      "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/agent-optimizer-in-microsoft-foundry-from-evaluation-to-a-better-agent/4576836",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[CLOUD-AI]",
-        "[EMERGING]"
-      ],
-      "summary": "Walkthrough of Microsoft Foundry Agent Optimizer for automated evaluation-driven tuning of agent instructions, tool descriptions, and model selection."
-    },
-    {
-      "title": "Anthropic: Demystifying Evals for AI Agents",
-      "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]"
-      ],
-      "summary": "Engineering patterns for designing deterministic graders, model-based judges, and agent test suites."
     },
     {
       "title": "Arize Phoenix Documentation",
@@ -289,21 +261,6 @@
       "summary": "Open-source npm evaluation harness for running coding agents like Claude Code and Codex against APIs, SDKs, MCP servers, and documentation."
     },
     {
-      "title": "Let the LLM Judge, Let Code Do the Math: Using a Rubric to Size Work Consistently",
-      "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/let-the-llm-judge-let-code-do-the-math-using-a-rubric-to-size-work-consistently/4575343",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[CLOUD-AI]",
-        "[EMERGING]",
-        "[LLM]"
-      ],
-      "summary": "Architectural pattern separating qualitative LLM checklist judgment from deterministic code-based weighted scoring using Microsoft Foundry rubric evaluators."
-    },
-    {
       "title": "LifeVal: Measuring AI progress on the tasks that matter in everyday life",
       "url": "https://openai.com/index/lifeval",
       "year": "2026",
@@ -315,20 +272,6 @@
         "[EMERGING]"
       ],
       "summary": "Evaluation benchmark and research paper (LifeVal) measuring how well personal AI agents complete real-world multi-step tasks across browsers, computer-use tools, and connectors."
-    },
-    {
-      "title": "Observe and improve agents built outside Foundry",
-      "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/observe-and-improve-agents-built-outside-foundry/4574508",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[CLOUD-AI]",
-        "[EMERGING]"
-      ],
-      "summary": "Step-by-step walkthrough for instrumenting external agents with OpenTelemetry GenAI attributes to detect production gaps and build regression tests in Microsoft Foundry."
     },
     {
       "title": "OpenTelemetry GenAI Semantic Conventions",
@@ -357,61 +300,6 @@
         "[LLM]"
       ],
       "summary": "Open-source LLM evaluation and automated red-teaming harness built for CI/CD pipelines."
-    },
-    {
-      "title": "Ragas Documentation",
-      "url": "https://docs.ragas.io/en/stable",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]",
-        "[RAG]"
-      ],
-      "summary": "Open-source evaluation toolkit specifically targeting RAG retrieval and generation quality."
-    },
-    {
-      "title": "Same harness, new model: how Microsoft-Decision-1.1 improved our agent's decisions",
-      "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/same-harness-new-model-how-microsoft-decision-1-1-improved-our-agent%E2%80%99s-decisions/4577926",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]"
-      ],
-      "summary": "Empirical 435-case evaluation demonstrating how upgrading to Microsoft-Decision-1.1 in a frozen agent harness improved policy gating and intent routing accuracy."
-    },
-    {
-      "title": "Turn Agent Insights into Improvements",
-      "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/turn-agent-insights-into-improvements/4575204",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[CLOUD-AI]",
-        "[EMERGING]"
-      ],
-      "summary": "Deep dive into Microsoft Foundry Insights Optimization for converting production agent trace anomalies into evaluated instruction and tool-description proposals."
-    },
-    {
-      "title": "Turn Human Feedback into a Reusable Quality Bar for AI Agents",
-      "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/turn-human-feedback-into-a-reusable-quality-bar-for-ai-agents/4574554",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[CLOUD-AI]",
-        "[EMERGING]"
-      ],
-      "summary": "Guide to Microsoft Foundry's human-in-the-loop evaluation workflow for converting reviewed production conversations into reusable golden test cases and rubrics."
     },
     {
       "title": "Use NVIDIA NeMo to Turn Agent Failures into Tests and Harness Fixes",

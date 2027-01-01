@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Cloud Based Integration and Messaging. Data Processing and Streaming (aka Data Pipeline). Open Data Hub"
 dimension: "Data & Advanced Analytics"
-resource_count: 227
-fresh_2025_2026_count: 36
+resource_count: 226
+fresh_2025_2026_count: 35
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/message-queue.md"
@@ -15,7 +15,7 @@ search:
 # Cloud Based Integration and Messaging. Data Processing and Streaming (aka Data Pipeline). Open Data Hub
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Data%20%26%20Advanced%20Analytics" title="Explore all Data &amp; Advanced Analytics categories">Data &amp; Advanced Analytics</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>227</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>36</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>1</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-modern-apache-kafka-4x-on-kubernetes">📐 5 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 227 Links ↓</a><a class="v2-intel-v1" href="/v1/message-queue/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Data%20%26%20Advanced%20Analytics" title="Explore all Data &amp; Advanced Analytics categories">Data &amp; Advanced Analytics</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>226</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>35</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>1</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-modern-apache-kafka-4x-on-kubernetes">📐 5 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 226 Links ↓</a><a class="v2-intel-v1" href="/v1/message-queue/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="https://www.youtube.com/playlist?list=PLLNGug_lQ4z8">Apache Kafka 4.x: KRaft &amp; Tiered Storage</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
@@ -741,11 +741,6 @@ To avoid category errors, architects must evaluate BWCE across **two orthogonal 
 ### Scalability
 
   - **(2021)** [shopify.engineering: Capturing Every Change From Shopify’s Sharded Monolith](https://shopify.engineering/capturing-every-change-shopify-sharded-monolith) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--secondary'>[CASE STUDY]</span> — This engineering case study details how Shopify captured transactional data changes across thousands of sharded MySQL databases. It describes the design of their highly scalable CDC ingestion architecture, focusing on reliability, throughput optimization, and multi-tenant event routing at scale.
-## Apache Airflow (1)
-
-  - **(2026)** [docs.astronomer.io: Dynamically generating DAGs in Airflow](https://www.astronomer.io/docs/airflow/dynamically-generating-dags) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — How to load DAGs from YAML files in Airflow dynamically?
-  - [blog.devgenius.io: Send information from Databricks to Airflow](https://blog.devgenius.io/send-information-from-databricks-to-airflow-810a7d49ff81) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.devgenius.io: Send information from Databricks to Airflow covering Apache Airflow in Message Queue (blog.devgenius.io).
-  - [dzone: Apache Airflow Architecture on OpenShift](https://dzone.com/articles/apache-airflow-architecture-on-openshift)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: Apache Airflow Architecture on OpenShift covering Apache Airflow in Message Queue (dzone.com).
 ## Message Queue In Kubernetes. Event-driven Messaging. Real-time Data Streaming
 
   - [blog.direktiv.io: Event driven orchestration with Knative (part 1)](https://blog.direktiv.io/event-driven-orchestration-with-knative-part-1-fbdcc0e2ea03) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.direktiv.io: Event driven orchestration with Knative (part 1) covering Message Queue in Kubernetes. Event-driven Messaging. Real-Time Data Streaming in Message Queue (blog.direktiv.io).
@@ -817,6 +812,10 @@ To avoid category errors, architects must evaluate BWCE across **two orthogonal 
   - **(2020)** [A development roadmap for Open Data Hub](https://developers.redhat.com/blog/2020/06/22/a-development-roadmap-for-open-data-hub)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — This roadmap article discusses the technical evolution of the Open Data Hub platform. It reviews integration strategies for OpenShift Serverless (Knative) for dynamic scaling, advanced Triton and Seldon Core model serving architectures, and metadata tracking systems, transforming monolithic pipelines into resilient microservices.
   - **(2020)** [Open Data Hub](https://opendatahub.io) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> — Open Data Hub (ODH) is an open-source, blueprint AI/ML platform built on OpenShift. It integrates projects like JupyterHub, Kubeflow, Apache Spark, and Prometheus. In 2026, ODH stands as the foundation of Red Hat OpenShift AI, demonstrating high enterprise stability for automating large-scale machine learning workflows, model serving, and data pipelines on Kubernetes.
   - **(2020)** [Open Data Hub 0.6 brings component updates and Kubeflow architecture](https://developers.redhat.com/blog/2020/05/07/open-data-hub-0-6-brings-component-updates-and-kubeflow-architecture) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> — This article outlines the release of Open Data Hub 0.6, highlighting the alignment of its components with the Kubeflow architecture on OpenShift. It details operator-driven deployments of JupyterHub, Kubeflow Pipelines, and Apache Spark, establishing standardized declarative patterns for building cloud-native data science workspaces.
+## Apache Airflow (1)
+
+  - [blog.devgenius.io: Send information from Databricks to Airflow](https://blog.devgenius.io/send-information-from-databricks-to-airflow-810a7d49ff81) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for blog.devgenius.io: Send information from Databricks to Airflow covering Apache Airflow in Message Queue (blog.devgenius.io).
+  - [dzone: Apache Airflow Architecture on OpenShift](https://dzone.com/articles/apache-airflow-architecture-on-openshift)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: Apache Airflow Architecture on OpenShift covering Apache Airflow in Message Queue (dzone.com).
 ## Message Brokers (1)
 
   - [Dzone: Introduction to Message Brokers. Part 1: Apache Kafka vs. RabbitMQ](https://dzone.com/articles/introduction-to-message-brokers-part-1-apache-kafk)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Dzone: Introduction to Message Brokers. Part 1: Apache Kafka vs. RabbitMQ covering Message Brokers in Message Queue (dzone.com).

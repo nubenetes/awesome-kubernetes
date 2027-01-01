@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Development and Frameworks. Websites for web developers"
 dimension: "Developer Ecosystem"
-resource_count: 36
-fresh_2025_2026_count: 11
+resource_count: 35
+fresh_2025_2026_count: 10
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/devel-sites.md"
@@ -13,7 +13,7 @@ description: "Top Developer Sites resources for 2026, AI-ranked: Build Your Own 
 # Development and Frameworks. Websites for web developers
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Developer%20Ecosystem" title="Explore all Developer Ecosystem categories">Developer Ecosystem</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>36</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>11</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 36 Links ↓</a><a class="v2-intel-v1" href="/v1/devel-sites/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Developer%20Ecosystem" title="Explore all Developer Ecosystem categories">Developer Ecosystem</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>35</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>10</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 35 Links ↓</a><a class="v2-intel-v1" href="/v1/devel-sites/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 ## Essential Picks
@@ -94,9 +94,6 @@ description: "Top Developer Sites resources for 2026, AI-ranked: Build Your Own 
 
   - **(2026)** [ddev.com](https://ddev.com)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — DDEV is an open-source local development tool built on Docker that abstracts container complexity for PHP, Node.js, and Python CMS environments. Live grounding confirms its extensive use in enterprise web development, offering automated local SSL, seamless DB migrations, and platform integrations. It remains a key standard for teams looking to mirror production architectures locally with minimal overhead.
   - **(2022)** [opensource.com: 16 reasons DDEV will be your new favorite web development environment](https://opensource.com/article/22/12/ddev)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — This foundational guide details DDEV's architecture and outlines several core operational reasons to adopt it for local developer environments. The resource highlights zero-config SSL, automated multisite networking, and seamless cross-platform orchestration. It acts as a clear migration roadmap from customized Docker Compose layouts to a standardized, team-wide orchestration abstraction layer.
-## AI Programming
-
-  - **(2026)** [GitHub Copilot](https://github.com/features/copilot?ref=copilot_redirect) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — GitHub Copilot: Curated technical resource in Developer Sites.
 ## Artificial Intelligence
 
   - **(2026)** [Amazon CodeWhisperer](https://aws.amazon.com/q/developer) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Amazon Q Developer (formerly CodeWhisperer) is AWS's flagship generative AI-assisted programming agent. It generates real-time, context-aware code suggestions while performing security scanning and structural code upgrades. Live grounding demonstrates its evolution into a highly secure, enterprise-compliant workspace tool with advanced reference tracking mechanisms.

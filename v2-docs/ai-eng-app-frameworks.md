@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "AI App Development, Agent Frameworks and Retrieval (AI Engineering Pillar 2)"
 dimension: "AI"
-resource_count: 8
-fresh_2025_2026_count: 7
+resource_count: 7
+fresh_2025_2026_count: 6
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/ai-eng-app-frameworks.md"
@@ -15,7 +15,7 @@ search:
 # AI App Development, Agent Frameworks and Retrieval (AI Engineering Pillar 2)
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=AI" title="Explore all AI categories">AI</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>8</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>7</strong> Fresh (2025–2026)</a><a class="v2-intel-v1" href="/v1/ai-eng-app-frameworks/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=AI" title="Explore all AI categories">AI</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>7</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>6</strong> Fresh (2025–2026)</a><a class="v2-intel-v1" href="/v1/ai-eng-app-frameworks/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 !!! abstract "Deep-Dive Topic Pages"
@@ -105,7 +105,6 @@ REST APIs (`16.7%`) and TypeScript (`16.6%`) form the application contract betwe
   - **(2026)** [Haystack by deepset](https://haystack.deepset.ai) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Modular open-source orchestration framework for production hybrid search and customizable RAG pipelines.
   - **(2026)** [LangChain and LangGraph Documentation](https://docs.langchain.com/oss/python/langchain/overview) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Industry-wide Python/TypeScript framework for stateful agent graphs, tool orchestration, and RAG pipelines.
   - **(2026)** [LlamaIndex Documentation](https://developers.llamaindex.ai/llamaparse) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[RAG]</span> — Data-framework specializing in document ingestion, agentic RAG workflows, and structured knowledge indexing.
-  - **(2026)** [PydanticAI Official Documentation](https://pydantic.dev/docs/ai/overview) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Model-agnostic Python agent framework built by the Pydantic team with type-safe outputs and native OTel tracing.
   - **(2026)** [Qdrant Vector Database Documentation](https://qdrant.tech/documentation) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[RAG]</span> — High-performance Rust vector search engine supporting hybrid dense/sparse queries and payload filtering.
 ## AI Agents MCP
 

@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Spain Sovereign Cloud and Private Data Centers"
 dimension: "European Sovereign Cloud & Private DCs"
-resource_count: 20
-fresh_2025_2026_count: 20
+resource_count: 18
+fresh_2025_2026_count: 18
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/eu-cloud-spain.md"
@@ -15,7 +15,7 @@ search:
 # Spain Sovereign Cloud and Private Data Centers
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=European%20Sovereign%20Cloud%20%26%20Private%20DCs" title="Explore all European Sovereign Cloud &amp; Private DCs categories">European Sovereign Cloud &amp; Private DCs</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>20</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>20</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 20 Links ↓</a><a class="v2-intel-v1" href="/v1/eu-cloud-spain/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=European%20Sovereign%20Cloud%20%26%20Private%20DCs" title="Explore all European Sovereign Cloud &amp; Private DCs categories">European Sovereign Cloud &amp; Private DCs</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>18</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>18</strong> Fresh (2025–2026)</a><a class="v2-intel-v1" href="/v1/eu-cloud-spain/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 !!! abstract "Deep-Dive Topic Pages"
@@ -76,7 +76,6 @@ Spain has become one of Europe's top-tier digital sovereignty and interconnectio
 ## Spanish Sovereign Cloud And Managed Iaas Providers
 
   - **(2026)** [Acens (Telefonica Group) Cloud Hosting](https://www.acens.com) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[DRP-RESILIENCE]</span> — Spanish business cloud and dedicated server provider offering VMware-backed virtual data centers, corporate backup, and local data residency in Madrid.
-  - **(2026)** [Alhambra IT Sovereign Cloud and Security](https://www.alhambrait.com/encuentro-ia-organizaciones) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Spanish managed cloud and cybersecurity specialist operating private and sovereign IaaS platforms with ENS Alto certification, zero hyperscaler egress surprises, tailored SLA contracts, and active-active Madrid DCs.
   - **(2026)** [Arsys Enterprise Cloud and Private Cloud](https://www.arsys.es/cloud) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Spanish cloud pioneer (IONOS Group) operating ISO 27001 and full-portfolio ENS Alto data centers in Logrono and Madrid with VMware Cloud Director, Enterprise Cloud IaaS, and predictable EUR billing.
   - **(2026)** [Arsys Managed Kubernetes](https://www.arsys.es/cloud/kubernetes) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Managed Kubernetes service hosted in Spain under ENS Alto and European GDPR jurisdiction with native load balancers, block storage, and IONOS Cloud API / Terraform integration.
   - **(2026)** [cdmon Sovereign Spanish Infrastructure](https://www.cdmon.com/en) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Independent 100% Spanish-owned cloud server, VPS, and managed platform provider headquartered in Catalonia with local Spanish customer data residency.
@@ -100,7 +99,6 @@ Spain has become one of Europe's top-tier digital sovereignty and interconnectio
 ## Spanish National Compliance And Supercomputing
 
   - **(2026)** [Barcelona Supercomputing Center: MareNostrum 5](https://www.bsc.es/marenostrum/marenostrum-5) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[NEOCLOUD]</span> <span class='md-tag md-tag--primary'>[GPU]</span> — European EuroHPC pre-exascale supercomputer hosted in Barcelona powered by thousands of NVIDIA Hopper H100 GPUs, anchoring Spain's AI Factory and sovereign foundation model ecosystem (Salamandra / ALIA).
-  - **(2026)** [CCN-CERT Esquema Nacional de Seguridad (ENS)](https://ens.ccn.cni.es/en/home) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Authoritative Spanish cybersecurity standard (Basico, Medio, Alto) required for government agencies, healthcare, banking suppliers, and regulated digital services in Spain.
 
 ---
 💡 **Explore Related:** [EU Sovereign Cloud Overview & TCO](./eu-sovereign-cloud.md) | [Germany Sovereign Cloud & Private DCs](./eu-cloud-germany.md) | [France Sovereign Cloud & Private DCs](./eu-cloud-france.md)

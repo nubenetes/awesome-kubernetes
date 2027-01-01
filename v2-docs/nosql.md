@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "NoSQL Databases and NewSQL"
 dimension: "Data & Advanced Analytics"
-resource_count: 36
-fresh_2025_2026_count: 12
+resource_count: 35
+fresh_2025_2026_count: 11
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/nosql.md"
@@ -13,7 +13,7 @@ description: "Top NoSQL resources for 2026, AI-ranked: MongoDB and Kubernetes, M
 # NoSQL Databases and NewSQL
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Data%20%26%20Advanced%20Analytics" title="Explore all Data &amp; Advanced Analytics categories">Data &amp; Advanced Analytics</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>36</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>12</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 36 Links ↓</a><a class="v2-intel-v1" href="/v1/nosql/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Data%20%26%20Advanced%20Analytics" title="Explore all Data &amp; Advanced Analytics categories">Data &amp; Advanced Analytics</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>35</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>11</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 35 Links ↓</a><a class="v2-intel-v1" href="/v1/nosql/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 ## Essential Picks
@@ -101,7 +101,6 @@ description: "Top NoSQL resources for 2026, AI-ranked: MongoDB and Kubernetes, M
   - **(2021)** [dev.to: NoSQL Database Design for E-Commerce Apps in 2021](https://dev.to/danielkolb/nosql-database-design-for-e-commerce-apps-in-2021-390e) 🌟🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Pragmatic application of document-oriented schemas to modern digital commerce platforms. Discusses design patterns for cart state retention, product catalog nesting, and denormalization workflows optimized for low-latency retrieval.
 ## Mongodb Tools And Mongodb As A Service
 
-  - **(2026)** [Connecting to your MongoDB at MongoLab](https://studio3t.com/knowledge-base/3t-build/3t-desktop-ide/connect-to-mongodb-atlas) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Connecting to your MongoDB at MongoLab: Curated technical resource in NoSQL.
   - **(2026)** [MongoLab: Fully managed MongoDB-as-a-Service](https://www.mongodb.com/products/platform/atlas-database) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — MongoLab: Fully managed MongoDB-as-a-Service: Curated technical resource in NoSQL.
   - [code.likeagirl.io: Docker: Setup Simple Application with MongoDB for Data Storage](https://code.likeagirl.io/docker-setup-simple-application-with-mongodb-for-data-storage-272bdb3036ad) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for code.likeagirl.io: Docker: Setup Simple Application with MongoDB for Data Storage covering MongoDB Tools and MongoDB as a Service in NoSQL (code.likeagirl.io).
   - **(2015)** [MongoDB Tutorial – A Scalable NoSQL DB](https://www.javacodegeeks.com/2015/09/mongodb-a-scalable-nosql-db.html)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for MongoDB Tutorial – A Scalable NoSQL DB covering MongoDB Tools and MongoDB as a Service in NoSQL (javacodegeeks.com).

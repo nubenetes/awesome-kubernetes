@@ -4,8 +4,8 @@
   "title": "Docker",
   "dimension": "The Container Stack",
   "url": "https://nubenetes.com/docker/",
-  "resource_count": 183,
-  "fresh_2025_2026_count": 65,
+  "resource_count": 180,
+  "fresh_2025_2026_count": 62,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[GUIDE]",
@@ -531,19 +531,6 @@
       "summary": "Hosted build service (commercial) that runs `docker build`, `docker buildx bake` and Compose builds on remote BuildKit builders. The layer cache persists on NVMe storage and is shared between developers and CI jobs, and multi-platform images build on native x86 and Arm machines instead of under QEMU emulation."
     },
     {
-      "title": "docker.com: Year in Review: The Most Viewed Docker Blog Posts of 2020 Part 1 🌟",
-      "url": "https://www.docker.com/blog/dockercon-2020-top-rated-sessions-the-fundamentals",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]"
-      ],
-      "summary": "docker.com: Year in Review: The Most Viewed Docker Blog Posts of 2020 Part 1 🌟: Curated technical resource in Docker."
-    },
-    {
       "title": "itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps",
       "url": "https://www.techtarget.com/news/ITPro-Today-Network-Computing-IoT-World-Today-combine-with-TechTarget/846589",
       "year": "2026",
@@ -581,32 +568,6 @@
         "[EMERGING]"
       ],
       "summary": "iximiuz.com: How To Publish a Port of a Running Container 🌟: Curated technical resource in Docker."
-    },
-    {
-      "title": "iximiuz.com: Learning Containers From The Bottom Up | Ivan Velichko 🌟🌟🌟",
-      "url": "https://labs.iximiuz.com/blog/container-learning-path",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]"
-      ],
-      "summary": "Efficient Learning Path to Grasp Containers Fundamentals"
-    },
-    {
-      "title": "iximiuz.com: What Actually Happens When You Publish a Container Port 🌟",
-      "url": "https://labs.iximiuz.com/blog/docker-publish-container-ports",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]"
-      ],
-      "summary": "\"Port publishing\" seems to be a term coined by Docker. But \"port forwarding\" aka \"port mapping - as a form of socket redirection - was a well-known trick well before the invention of containers. How are the two different?"
     },
     {
       "title": "Visual docker-compose.yml file generator 🌟",
@@ -673,6 +634,45 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Technical documentation and implementation reference for blog.devgenius.io: Container — Namespace Introduction covering Introduction and Tutorials in Docker (blog.devgenius.io)."
+    },
+    {
+      "title": "blog.devgenius.io: DevOps in K8s — Write Dockerfile Efficiently 🌟",
+      "url": "https://blog.devgenius.io/devops-in-k8s-write-dockerfile-efficiently-37eaedf87163?gi=251c8ac7dade",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for blog.devgenius.io: DevOps in K8s — Write Dockerfile Efficiently 🌟 covering How To Build a Smaller Docker Image and write dockerfiles efficiently in Docker (blog.devgenius.io)."
+    },
+    {
+      "title": "faun.pub: Dockerfile Best Practices for Developers | Pavan Belagatti",
+      "url": "https://faun.pub/dockerfile-best-practices-for-developers-87a2c19b4abe?gi=686e2f18c1de",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for faun.pub: Dockerfile Best Practices for Developers | Pavan Belagatti covering Docker Best Practices in Docker (faun.pub)."
+    },
+    {
+      "title": "grafana.com: Docker Integration for Grafana Cloud",
+      "url": "https://grafana.com/docs/grafana-cloud/observe-and-act/monitor-infrastructure/integrations/integration-reference/integration-docker",
+      "year": "N/A",
+      "stars": 1,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Technical documentation and implementation reference for grafana.com: Docker Integration for Grafana Cloud covering Introduction and Tutorials in Docker (grafana.com)."
     }
   ]
 }

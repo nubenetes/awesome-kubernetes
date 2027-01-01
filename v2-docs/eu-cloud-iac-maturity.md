@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "IaC Automation and Portability on European Sovereign Clouds"
 dimension: "European Sovereign Cloud & Private DCs"
-resource_count: 27
-fresh_2025_2026_count: 27
+resource_count: 26
+fresh_2025_2026_count: 26
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/eu-cloud-iac-maturity.md"
@@ -15,7 +15,7 @@ search:
 # IaC Automation and Portability on European Sovereign Clouds
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=European%20Sovereign%20Cloud%20%26%20Private%20DCs" title="Explore all European Sovereign Cloud &amp; Private DCs categories">European Sovereign Cloud &amp; Private DCs</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>27</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>27</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 27 Links ↓</a><a class="v2-intel-v1" href="/v1/eu-cloud-iac-maturity/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=European%20Sovereign%20Cloud%20%26%20Private%20DCs" title="Explore all European Sovereign Cloud &amp; Private DCs categories">European Sovereign Cloud &amp; Private DCs</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>26</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>26</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 26 Links ↓</a><a class="v2-intel-v1" href="/v1/eu-cloud-iac-maturity/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 !!! abstract "Deep-Dive Topic Pages"
@@ -120,7 +120,6 @@ terraform {
 
   - **(2026)** [==GitHub: bpg/terraform-provider-proxmox==](https://github.com/bpg/terraform-provider-proxmox) <span class='md-tag md-tag--info'>⭐ 2.3k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-11-29'>🟢 2026-11</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MPL-2.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> <span class='md-tag md-tag--primary'>[IAC]</span> <span class='md-tag v2-tag-hidden' hidden>[TERRAFORM]</span> <span class='md-tag v2-tag-hidden' hidden>[VIRTUALIZATION]</span> — Actively maintained Terraform and OpenTofu provider automating Proxmox VE VMs, LXC containers, storage pools, SDN bridges, and cluster resources via declarative IaC.
   - **(2026)** [OpenStack Standard Terraform Provider](https://github.com/terraform-provider-openstack/terraform-provider-openstack) <span class='md-tag md-tag--info'>⭐ 479</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-11-27'>🟢 2026-11</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MPL-2.0</span> 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> — Universal open-source IaC provider enabling write-once infrastructure modules across European OpenStack sovereign clouds (Cleura, Elastx, Stackscale, City Cloud, OVH/STACKIT OpenStack layers).
-  - **(2026)** [Kube-Hetzner: Production Talos/K3s Terraform Module](https://github.com/mysticaltech/terraform-hcloud-kube-hetzner) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Battle-tested OpenTofu/Terraform module deploying HA auto-upgrading Kubernetes clusters with MicroOS/k3s on Hetzner Cloud at a fraction of hyperscaler EKS/AKS cost.
   - **(2026)** [VMware Cloud Director (VCD) Terraform Provider](https://github.com/vmware/terraform-provider-vcd) <span class='md-tag md-tag--info'>⭐ 159</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-18'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MPL-2.0</span> 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[SOVEREIGN-EU]</span> — Standardized IaC provider widely compatible with Spanish and European VCSP clouds (Arsys, Gigas, Alhambra IT, Telefonica Tech VDC, Acens) running vCD NSX-T Edge Gateways and OrgVDCs.
 ## Crossplane And Cluster API CAPI Multi-cloud Control Planes
 

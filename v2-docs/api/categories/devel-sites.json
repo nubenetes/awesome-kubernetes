@@ -4,13 +4,13 @@
   "title": "Developer Sites",
   "dimension": "Developer Ecosystem",
   "url": "https://nubenetes.com/devel-sites/",
-  "resource_count": 36,
-  "fresh_2025_2026_count": 11,
+  "resource_count": 35,
+  "fresh_2025_2026_count": 10,
   "top_tags": [
     "[COMMUNITY-TOOL]",
-    "[EMERGING]",
     "[ENTERPRISE-STABLE]",
     "[DE FACTO STANDARD]",
+    "[EMERGING]",
     "[LLM]"
   ],
   "resources": [
@@ -52,19 +52,6 @@
         "[ENTERPRISE-STABLE]"
       ],
       "summary": "An extensive frontend development roadmap repository, detailing system tools, CSS architectures, modern frameworks (React, Vue, Angular), and build systems (Vite, Webpack) required for client engineering."
-    },
-    {
-      "title": "GitHub Copilot",
-      "url": "https://github.com/features/copilot?ref=copilot_redirect",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]"
-      ],
-      "summary": "GitHub Copilot: Curated technical resource in Developer Sites."
     },
     {
       "title": "softwarecollections.org",

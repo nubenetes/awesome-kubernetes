@@ -4,8 +4,8 @@
   "title": "DevOps",
   "dimension": "Platform & Site Reliability",
   "url": "https://nubenetes.com/devops/",
-  "resource_count": 234,
-  "fresh_2025_2026_count": 54,
+  "resource_count": 235,
+  "fresh_2025_2026_count": 55,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[EMERGING]",
@@ -361,6 +361,19 @@
       "summary": "bmc.com: DevOps Metrics for Optimizing CI/CD Pipelines: Curated technical resource in DevOps."
     },
     {
+      "title": "Don't stop early: Case-folding source code at memory speed",
+      "url": "https://blog.github.com/engineering/architecture-optimization/dont-stop-early-case-folding-source-code-at-memory-speed",
+      "year": "2026",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[EMERGING]"
+      ],
+      "summary": "How a branch-free loop and byte-space arithmetic let GitHub case-fold every byte of code search at >45 GiB/s on a single core."
+    },
+    {
       "title": "From pledge to practice: Building a more inclusive open source ecosystem",
       "url": "https://blog.github.com/open-source/from-pledge-to-practice-building-a-more-inclusive-open-source-ecosystem",
       "year": "2026",
@@ -677,19 +690,6 @@
         "[DRP-RESILIENCE]"
       ],
       "summary": "A technical essay discussing optimal commit message hygiene and atomic commits. Argues that purposeful, structured histories are critical for tracking down regression roots and ensuring easy codebase traversability."
-    },
-    {
-      "title": "github.com/Qovery/Torii",
-      "url": "https://github.com/Qovery/Torii",
-      "year": "2024",
-      "stars": 1,
-      "gh_stars": 178,
-      "gh_license": "GPL-3.0",
-      "cncf_status": null,
-      "tags": [
-        "[COMMUNITY-TOOL]"
-      ],
-      "summary": "Torii is an open-source developer portal construction kit designed by Qovery. It provides customizable building blocks to easily curate, expose, and manage developer-facing interfaces, bridging complex infrastructure with human-readable operational catalogs."
     }
   ]
 }

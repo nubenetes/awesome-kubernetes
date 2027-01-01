@@ -4,8 +4,8 @@
   "title": "Message Queue",
   "dimension": "Data & Advanced Analytics",
   "url": "https://nubenetes.com/message-queue/",
-  "resource_count": 227,
-  "fresh_2025_2026_count": 36,
+  "resource_count": 226,
+  "fresh_2025_2026_count": 35,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[GUIDE]",
@@ -450,19 +450,6 @@
       "summary": "davidxiang.com: Kafka As A Database? Yes Or No: Curated technical resource in Message Queue."
     },
     {
-      "title": "docs.astronomer.io: Dynamically generating DAGs in Airflow",
-      "url": "https://www.astronomer.io/docs/airflow/dynamically-generating-dags",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]"
-      ],
-      "summary": "How to load DAGs from YAML files in Airflow dynamically?"
-    },
-    {
       "title": "Hazelcast JET",
       "url": "https://github.com/hazelcast/hazelcast-jet",
       "year": "2026",
@@ -670,6 +657,19 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "A comprehensive playbook for tuning Kafka consumers to prevent head-of-line blocking and partition rebalance storms in high-throughput clusters. It details proper session timeout windows, fetch size parameters, and threading behaviors crucial for maintaining consistent low-latency ingestion pipelines."
+    },
+    {
+      "title": "strimzi.io: Using HTTP Bridge as a Kubernetes sidecar",
+      "url": "https://strimzi.io/blog/2021/08/18/using-http-bridge-as-a-kubernetes-sidecar",
+      "year": "2021",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "Architectural breakdown of deploying the Strimzi HTTP Bridge as a sidecar alongside non-Java microservices. This pattern allows lightweight containers to interact with Kafka endpoints via standard HTTP REST APIs, avoiding massive native SDK dependencies."
     }
   ]
 }

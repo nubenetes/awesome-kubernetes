@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "DevOps"
 dimension: "Platform & Site Reliability"
-resource_count: 234
-fresh_2025_2026_count: 54
+resource_count: 235
+fresh_2025_2026_count: 55
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/devops.md"
@@ -15,7 +15,7 @@ search:
 # DevOps
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Platform%20%26%20Site%20Reliability" title="Explore all Platform &amp; Site Reliability categories">Platform &amp; Site Reliability</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>234</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>54</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>2</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-devops-2030-the-four-specialization-lanes-and-the-two-lane-mastery-rule">📐 3 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 234 Links ↓</a><a class="v2-intel-v1" href="/v1/devops/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Platform%20%26%20Site%20Reliability" title="Explore all Platform &amp; Site Reliability categories">Platform &amp; Site Reliability</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>235</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>55</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>2</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-devops-2030-the-four-specialization-lanes-and-the-two-lane-mastery-rule">📐 3 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 235 Links ↓</a><a class="v2-intel-v1" href="/v1/devops/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 ## The DevOps Big Picture: From ls to kubectl
@@ -658,6 +658,14 @@ spec:
 ### Vendor Integration
 
   - **(2021)** [infoq.com: How External IT Providers Can Adopt DevOps Practices 🌟](https://www.infoq.com/news/2021/08/external-IT-providers-devops)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Analyzes how to integrate third-party providers with internal delivery pipelines. Covers using standardized APIs, establishing clear service level agreements (SLAs), and sharing observability metrics to maintain high reliability across vendors.
+## Architectural Foundations
+
+### Uncategorized
+
+#### Best Practices (1)
+
+  - **(2026)** [Don't stop early: Case-folding source code at memory speed](https://blog.github.com/engineering/architecture-optimization/dont-stop-early-case-folding-source-code-at-memory-speed) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — How a branch-free loop and byte-space arithmetic let GitHub case-fold every byte of code search at >45 GiB/s on a single core.
+  - **(2026)** [From pledge to practice: Building a more inclusive open source ecosystem](https://blog.github.com/open-source/from-pledge-to-practice-building-a-more-inclusive-open-source-ecosystem) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — GitHub reviews its progress on open-source accessibility goals, introducing practical tools like the AI-powered GitHub Accessibility Scanner and the Figma Accessibility Annotation Toolkit.
 ## Culture
 
 ### Career Transition
@@ -709,9 +717,6 @@ spec:
 ## AI and Agents
 
   - **(2025)** [Development Environments for Cloud Agents](https://cursor.com/blog/cloud-agent-development-environments) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> <span class='md-tag md-tag--primary'>[LLM]</span> — Analysis of building custom sandboxes and isolated development runtimes for LLM-based autonomous cloud agents. Discusses secure API mocking, resource isolation, and state rollbacks.
-## Architectural Foundations
-
-  - **(2026)** [From pledge to practice: Building a more inclusive open source ecosystem](https://blog.github.com/open-source/from-pledge-to-practice-building-a-more-inclusive-open-source-ecosystem) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — GitHub reviews its progress on open-source accessibility goals, introducing practical tools like the AI-powered GitHub Accessibility Scanner and the Figma Accessibility Annotation Toolkit.
 ## Career and Interview Preparation
 
   - **(2026)** [learnsteps.com: DevOps Interview Questions: How will you design your cloud VPC and subnets?](https://www.learnsteps.com/devops-interview-questions-how-will-you-design-your-cloud-vpc-and-subnets) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An architectural scenario walkthrough evaluating VPC partition layout designs. Focuses on address planning, NAT placements, security group hierarchies, and transit routing rules within high-availability clouds.

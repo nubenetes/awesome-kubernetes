@@ -4,8 +4,8 @@
   "title": "Serverless",
   "dimension": "The Container Stack",
   "url": "https://nubenetes.com/serverless/",
-  "resource_count": 64,
-  "fresh_2025_2026_count": 10,
+  "resource_count": 63,
+  "fresh_2025_2026_count": 9,
   "top_tags": [
     "[ENTERPRISE-STABLE]",
     "[COMMUNITY-TOOL]",
@@ -13,8 +13,8 @@
     "[GUIDE]",
     "[CASE STUDY]",
     "[DRP-RESILIENCE]",
-    "[EMERGING]",
-    "[LEGACY]"
+    "[LEGACY]",
+    "[LLM]"
   ],
   "resources": [
     {
@@ -533,19 +533,6 @@
       "summary": "Repository showcasing the capabilities of the Dapr Workflow engine, enabling developers to build stateful orchestrations directly in application code. Curator insights point out its lightweight nature compared to heavy workflow engines. Live 2026 validation indicates Dapr Workflow is widely deployed for low-latency orchestrations."
     },
     {
-      "title": "winderresearch.com: A Comparison of Serverless Frameworks for Kubernetes: OpenFaas, OpenWhisk, Fission, Kubeless and more",
-      "url": "https://winder.ai/a-comparison-of-serverless-frameworks-for-kubernetes",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]"
-      ],
-      "summary": "winderresearch.com: A Comparison of Serverless Frameworks for Kubernetes: OpenFaas, OpenWhisk, Fission, Kubeless and more: Curated technical resource in Serverless."
-    },
-    {
       "title": "economictimes.indiatimes.com: Thoughtworks XConf Tech Talk Series: Serverless vs. Kubernetes when deploying microservices",
       "url": "https://economictimes.indiatimes.com/tech/technology/thoughtworks-xconf-tech-talk-series-serverless-vs-kubernetes-when-deploying-microservices/articleshow/89085544.cms",
       "year": "2022",
@@ -676,6 +663,20 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Architectural breakdown of building serverless APIs using AWS API Gateway and Lambda functions. It addresses routing, API security, and AWS integrations. While the foundational principles remain sound in 2026, modern enterprise patterns have heavily adopted container-packaged Lambdas (OCI) over raw zip deployments for complex API backends."
+    },
+    {
+      "title": "thenewstack.io: TriggerMesh: Open Sourcing Event-Driven Applications",
+      "url": "https://thenewstack.io/triggermesh-open-sourcing-event-driven-applications",
+      "year": "2020",
+      "stars": 3,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]",
+        "[DRP-RESILIENCE]"
+      ],
+      "summary": "Strategic overview of TriggerMesh's transition to open-source event-driven application integration utilizing Knative. Curator insights focus on its multi-cloud connectivity. Live 2026 grounding shows that although TriggerMesh underwent corporate restructuring and licensing shifts, its codebase remains a key reference for cloud-native integration paradigms."
     }
   ]
 }

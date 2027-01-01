@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Service Mesh"
 dimension: "Networking & Service Mesh"
-resource_count: 68
-fresh_2025_2026_count: 14
+resource_count: 67
+fresh_2025_2026_count: 13
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/servicemesh.md"
@@ -13,7 +13,7 @@ description: "Top Service Mesh resources for 2026, AI-ranked: Linkerd, Kubernete
 # Service Mesh
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Networking%20%26%20Service%20Mesh" title="Explore all Networking &amp; Service Mesh categories">Networking &amp; Service Mesh</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>68</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>14</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 68 Links ↓</a><a class="v2-intel-v1" href="/v1/servicemesh/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Networking%20%26%20Service%20Mesh" title="Explore all Networking &amp; Service Mesh categories">Networking &amp; Service Mesh</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>67</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>13</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 67 Links ↓</a><a class="v2-intel-v1" href="/v1/servicemesh/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="https://www.youtube.com/playlist?list=PLWGYAgXdQh44">Istio Ambient Mesh &amp; Gateway API</a> · <a href="https://www.youtube.com/playlist?list=PLI0K_-6LrXgM">Service Mesh vs Kernel eBPF (OBI)</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
@@ -192,10 +192,6 @@ Deploying a Gateway API `HTTPRoute` matching `billing.corp.internal` makes **Nor
 ## Networking and Security
 
   - **(2023)** [==learnk8s.io: Load balancing and scaling long-lived connections in Kubernetes 🌟🌟🌟==](https://learnkube.com/kubernetes-long-lived-connections) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> — An exceptional, highly-detailed exploration of how Kubernetes handles long-lived connections such as gRPC, HTTP/2, and WebSockets. Analyzes why standard iptables-based kube-proxy L4 load balancing fails to distribute traffic evenly, causing backend starvation. Live Grounding highlights that resolving these issues requires client-side load balancing, proxy-assisted gRPC routing, or active connection-termination intervals.
-## Linkerd Service Mesh
-
-  - **(2026)** [buoyant.io: Go directly to namespace jail: Locking down network traffic between Kubernetes namespaces](https://buoyant.io/blog/locking-down-network-traffic-between-kubernetes-namespaces) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — buoyant.io: Go directly to namespace jail: Locking down network traffic between Kubernetes namespaces: Curated technical resource in Service Mesh.
-  - **(2026)** [buoyant.io: Upgrading to Linkerd 2.12: Zero-trust-ready route-based policy, Gateway API, access logging](https://buoyant.io/the-runbook) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — In this webinar, you'll hear all about the Linkerd 2.12 release and what you need to know to upgrade. This massive release introduces route-based policy to Linkerd, allowing users to define and enforce authorization policies based on HTTP paths or gRPC methods in a fully zero-trust way. It also introduces support for iptables-nft and Apache-style access logging, authorizes all probes by default (even in default-deny clusters), and includes a host of other improvements and performance enhancements.
 ## Cloud Native Networking
 
 ### Data Plane (1)
@@ -220,6 +216,9 @@ Deploying a Gateway API `HTTPRoute` matching `billing.corp.internal` makes **Nor
 ## Consul Connect
 
   - **(2026)** [Consul 2.1.0: Advancing secure, resilient connectivity for modern and agentic applications](https://www.hashicorp.com/blog/consul-210-advancing-secure-resilient-connectivity-for-modern-and-agentic-applica) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Consul 2.1.0 modernizes transparent-proxy redirection with atomic nftables, adds localized DNS resilience, expands API Gateway HTTP/2/gRPC support, and introduces Agentic Runtime Fabric.
+## Linkerd Service Mesh
+
+  - **(2026)** [buoyant.io: Go directly to namespace jail: Locking down network traffic between Kubernetes namespaces](https://buoyant.io/blog/locking-down-network-traffic-between-kubernetes-namespaces) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — buoyant.io: Go directly to namespace jail: Locking down network traffic between Kubernetes namespaces: Curated technical resource in Service Mesh.
 ## Service Mesh And API Gateways
 
   - **(2026)** [medianova.com: Service Mesh vs. API Gateway](https://www.medianova.com/en/blog/service-mesh-vs-api-gateway) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — medianova.com: Service Mesh vs. API Gateway: Curated technical resource in Service Mesh.
@@ -246,5 +245,5 @@ Deploying a Gateway API `HTTPRoute` matching `billing.corp.internal` makes **Nor
 ---
 💡 **Explore Related:** [Networking](./networking.md) | [Kubernetes Networking](./kubernetes-networking.md) | [Istio](./istio.md)
 
-🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI](./ai.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [Azure](./azure.md)
 

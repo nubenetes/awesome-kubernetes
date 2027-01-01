@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Java and Java Programming Models. Open Source Microservices Frameworks"
 dimension: "Developer Ecosystem"
-resource_count: 168
-fresh_2025_2026_count: 28
+resource_count: 169
+fresh_2025_2026_count: 29
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/java_frameworks.md"
@@ -15,7 +15,7 @@ search:
 # Java and Java Programming Models. Open Source Microservices Frameworks
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Developer%20Ecosystem" title="Explore all Developer Ecosystem categories">Developer Ecosystem</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>168</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>28</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 168 Links ↓</a><a class="v2-intel-v1" href="/v1/java_frameworks/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Developer%20Ecosystem" title="Explore all Developer Ecosystem categories">Developer Ecosystem</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>169</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>29</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 169 Links ↓</a><a class="v2-intel-v1" href="/v1/java_frameworks/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 ## Essential Picks
@@ -356,6 +356,9 @@ search:
 ### Spring Cloud (1)
 
   - [dzone: Spring Cloud Config Server on Kubernetes (Part 1)](https://dzone.com/articles/spring-cloud-config-server-on-kubernetes-part-1)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: Spring Cloud Config Server on Kubernetes (Part 1) covering Spring Cloud in Java_Frameworks (dzone.com).
+## Introduction (1)
+
+  - **(2026)** [GitHub Welcomes the OpenJDK Project!](https://blog.github.com/news-insights/company-news/github-welcomes-the-openjdk-project) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — GitHub Welcomes the OpenJDK Project!: Curated technical resource in Java Frameworks.
 ## Lombok
 
   - **(2026)** [adictosaltrabajo.com: Cómo reducir el código repetitivo con Lombok](https://beyondtechnotes.com/2016/02/03/como-reducir-el-codigo-repetitivo-con-lombok) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — adictosaltrabajo.com: Cómo reducir el código repetitivo con Lombok: Curated technical resource in Java Frameworks.

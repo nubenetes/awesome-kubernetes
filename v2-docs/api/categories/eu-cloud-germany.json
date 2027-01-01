@@ -4,8 +4,8 @@
   "title": "Germany Sovereign Cloud & Private DCs",
   "dimension": "European Sovereign Cloud & Private DCs",
   "url": "https://nubenetes.com/eu-cloud-germany/",
-  "resource_count": 23,
-  "fresh_2025_2026_count": 23,
+  "resource_count": 20,
+  "fresh_2025_2026_count": 20,
   "top_tags": [
     "[EMERGING]",
     "[SOVEREIGN-EU]",
@@ -89,20 +89,6 @@
         "[SOVEREIGN-EU]"
       ],
       "summary": "The world's leading interconnection ecosystem headquartered in Frankfurt, peaking above 17 Tbps and anchoring low-latency peering between German sovereign clouds, international carriers, and European enterprise networks."
-    },
-    {
-      "title": "Delos Cloud (SAP Sovereign Cloud Germany)",
-      "url": "https://www.deloscloud.de/index.html",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]",
-        "[SOVEREIGN-EU]"
-      ],
-      "summary": "Dedicated German sovereign cloud platform backed by SAP specifically engineered to run public-administration, police, and defense workloads under strict BSI C5 and German legal control."
     },
     {
       "title": "Digital Realty Frankfurt Data Center Campus",
@@ -231,21 +217,6 @@
       "summary": "Nuremberg and Munich high-security German IT outsourcing, ISO 27001 / BSI C5 / TISAX certified managed cloud, and Tier III+ private data center operator for banking, healthcare, and Mittelstand workloads."
     },
     {
-      "title": "Open Telekom Cloud (T-Systems)",
-      "url": "https://www.t-cloud-public.com/en",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]",
-        "[HYPERVISOR]",
-        "[SOVEREIGN-EU]"
-      ],
-      "summary": "German OpenStack-based sovereign public cloud operated by T-Systems in Magdeburg and Biere with BSI C5 compliance, strict German data residency, and CCE Managed Kubernetes."
-    },
-    {
       "title": "PlusServer Sovereign Cloud Solutions",
       "url": "https://www.plusserver.com/en",
       "year": "2026",
@@ -318,21 +289,6 @@
         "[SOVEREIGN-EU]"
       ],
       "summary": "German digital sovereignty cloud built by the Schwarz Group (Lidl/Kaufland), offering BSI C5 Type 2 attestation, true multi-DC German regions, SAP Gardener-based STACKIT Kubernetes Engine (SKE), and EU framework wins."
-    },
-    {
-      "title": "SysEleven MetaKube Managed Kubernetes Documentation",
-      "url": "https://documentation.syseleven.de/en/discover",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]",
-        "[HYPERVISOR]",
-        "[SOVEREIGN-EU]"
-      ],
-      "summary": "Berlin-based OpenStack and CNCF Kubernetes documentation hub covering Kubermatic/MetaKube managed clusters across multi-AZ German sovereign data centers (part of the secunet Group)."
     },
     {
       "title": "Syself Autopilot",

@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Monitoring and Performance. Prometheus, Grafana, APMs and more"
 dimension: "Platform & Site Reliability"
-resource_count: 184
-fresh_2025_2026_count: 39
+resource_count: 183
+fresh_2025_2026_count: 38
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/monitoring.md"
@@ -15,7 +15,7 @@ search:
 # Monitoring and Performance. Prometheus, Grafana, APMs and more
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Platform%20%26%20Site%20Reliability" title="Explore all Platform &amp; Site Reliability categories">Platform &amp; Site Reliability</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>184</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>39</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-7-pillars-of-observability-with-datadog-llm-observability-and-bits-ai">📐 7 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 184 Links ↓</a><a class="v2-intel-v1" href="/v1/monitoring/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Platform%20%26%20Site%20Reliability" title="Explore all Platform &amp; Site Reliability categories">Platform &amp; Site Reliability</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>183</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>38</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-7-pillars-of-observability-with-datadog-llm-observability-and-bits-ai">📐 7 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 183 Links ↓</a><a class="v2-intel-v1" href="/v1/monitoring/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="/videos/#enterprise-ai-agents-agentic-sre">Azure SRE Agent (30-Part Masterclass)</a> · <a href="https://www.youtube.com/playlist?list=PLRTV86SuuRbk">OpenTelemetry eBPF (OBI)</a> · <a href="https://www.youtube.com/playlist?list=PLcUy0RRCT9fg">Enterprise Observability Platforms</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
@@ -843,9 +843,6 @@ union requests, dependencies, exceptions
 ## Monitoring And Observability (1)
 
   - **(2026)** [cloudforecast.io: cAdvisor and Kubernetes Monitoring Guide 🌟](https://www.cloudforecast.io/blog/cadvisor-and-kubernetes-monitoring-guide) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — cloudforecast.io: cAdvisor and Kubernetes Monitoring Guide 🌟: Curated technical resource in Monitoring.
-## Other Tools
-
-  - **(2026)** [fclairamb/solidping](https://github.com/solidping/solidping) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Open-source uptime and synthetic monitoring in Go: 40+ check types including Kubernetes and gRPC, private agents, status pages, Helm chart.
 ## Systems Design
 
 ### Observability (5)
@@ -889,5 +886,5 @@ union requests, dependencies, exceptions
 ---
 💡 **Explore Related:** [SRE](./sre.md) | [DevOps](./devops.md) | [Prometheus](./prometheus.md)
 
-🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI](./ai.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [Azure](./azure.md)
 

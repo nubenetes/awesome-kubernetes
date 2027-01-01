@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Linux and SSH"
 dimension: "Architectural Foundations"
-resource_count: 202
-fresh_2025_2026_count: 72
+resource_count: 201
+fresh_2025_2026_count: 71
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/linux.md"
@@ -15,7 +15,7 @@ search:
 # Linux and SSH
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Architectural%20Foundations" title="Explore all Architectural Foundations categories">Architectural Foundations</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>202</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>72</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 202 Links ↓</a><a class="v2-intel-v1" href="/v1/linux/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Architectural%20Foundations" title="Explore all Architectural Foundations categories">Architectural Foundations</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>201</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>71</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 201 Links ↓</a><a class="v2-intel-v1" href="/v1/linux/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 ## Essential Picks
@@ -425,9 +425,6 @@ search:
 ## Rocky Linux
 
   - **(2026)** [cloudsavvyit.com: Is Rocky Linux the new CentOS?](https://www.howtogeek.com/devops/is-rocky-linux-the-new-centos) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — cloudsavvyit.com: Is Rocky Linux the new CentOS?: Curated technical resource in Linux.
-## SSH
-
-  - **(2026)** [iximiuz.com: A Visual Guide to SSH Tunnels: Local and Remote Port Forwarding 🌟](https://labs.iximiuz.com/tutorials/ssh-tunnels) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — iximiuz.com: A Visual Guide to SSH Tunnels: Local and Remote Port Forwarding 🌟: Curated technical resource in Linux.
 ## Storage
 
   - **(2026)** [Rclone 🌟🌟🌟](https://rclone.org) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Rclone acts as an open-source command-line tool designed for managing and syncing file systems across over 40 cloud storage providers. It supports complex operations such as server-side transfers, encryption, and mounting remote storage systems directly as local file systems.

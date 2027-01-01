@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Kubernetes Plugins, Tools, Extensions and Projects"
 dimension: "The Container Stack"
-resource_count: 649
-fresh_2025_2026_count: 347
+resource_count: 647
+fresh_2025_2026_count: 345
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/kubernetes-tools.md"
@@ -15,7 +15,7 @@ search:
 # Kubernetes Plugins, Tools, Extensions and Projects
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=The%20Container%20Stack" title="Explore all The Container Stack categories">The Container Stack</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>649</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>347</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>23</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 649 Links ↓</a><a class="v2-intel-v1" href="/v1/kubernetes-tools/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=The%20Container%20Stack" title="Explore all The Container Stack categories">The Container Stack</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>647</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>345</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>23</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 647 Links ↓</a><a class="v2-intel-v1" href="/v1/kubernetes-tools/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 ## Essential Picks
@@ -1486,21 +1486,9 @@ search:
 ### Control Plane (1)
 
   - **(2024)** [KubeStellar Console 🌟](https://console.kubestellar.io) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A management dashboard interface tailored for KubeStellar. It simplifies the visualization of multi-cluster synchronization, workload distribution profiles, and edge deployment topologies, enabling unified control-plane governance across hybrid architectures.
-## CICD (5)
-
-### Github Actions
-
-  - **(2021)** [Gama: Terminal UI for GitHub Actions](https://github.com/termkit/gama) <span class='md-tag md-tag--info'>⭐ 482</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2025-11-08'>🟢 2025-11</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ GPL-3.0</span> 🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — Terminal UI built to monitor and coordinate GitHub Actions workloads from the CLI. Classified as legacy under MVQ parameters because the repository has been inactive since late 2021 and was superseded by official GitHub CLI `run` commands.
-### Supply Chain Security (1)
-
-  - **(2021)** [tektoncd/chains](https://github.com/tektoncd/chains) <span class='md-tag md-tag--info'>⭐ 280</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-28'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A custom controller from the Tekton project that handles supply chain security by signing tasks and pipeline run artifacts. Integrated with Sigstore, it generates cryptographic proof and provenance data to secure continuous delivery pipelines.
-  - **(2026)** [github.com/krateoplatformops/krateo](https://github.com/krateo-platformops/krateo) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Krateo Platformops is an open-source tool that allows users to create any desired resource on various infrastructures. It acts as a centralized control plane, allowing users to monitor and control resources.
-  - **(2026)** [github.com/mohanedmoh/treebind](https://github.com/treebind/treebind) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Alpha Kubernetes operator that syncs a Git repository and an application's files, in both directions, through a shared PVC. A `Treebind` resource names the repository, an existing PVC and the sync policy; a sync agent pulls changes, commits the application's edits and can push them. Conflicts and rejected pushes are reported as `Synced` and `Conflict` conditions, events and Prometheus metrics. Deleting a Treebind never touches the volume.
-  - **(2026)** [KUDO: The Kubernetes Universal Declarative Operator 🌟](https://github.com/kudobuilder/kudo) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — KUDO is a toolkit that makes it easy to build Kubernetes Operators, in most cases just using YAML.
-  - **(2026)** [OOPS](https://github.com/wellCh4n/oops) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — Open-source (Apache-2.0) multi-cluster Kubernetes PaaS and application delivery platform designed for both humans and AI agents. Builds and deploys StatefulSet workloads from Git, ZIP archives, or prebuilt container images via Buildah pipelines and Traefik IngressRoute CRDs, with live SSE build/pod logs, browser terminals, Prometheus resource alerts, isolated K8s sandboxes, and a built-in stateless Streamable HTTP MCP server (`/mcp`), OpenAPI, and CLI skill sharing the same RBAC permissions.
 ## Deployment and Delivery
 
-### CICD (6)
+### CICD (5)
 
   - **(2025)** [**action-tmate: Debug GitHub Actions via SSH**](https://github.com/mxschmitt/action-tmate) <span class='md-tag md-tag--info'>⭐ 3.5k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-05-29'>🟢 2026-05</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — An essential interactive troubleshooting tool that opens a secure tmate SSH session directly into active GitHub Actions runners, enabling real-time terminal diagnostics of failing pipeline runs.
   - **(2025)** [PMEase QuickBuild](https://www.pmease.com) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--critical'>[LEGACY]</span> — A powerful commercial build and configuration management tool geared towards large enterprises. Combines high-capacity agents, visual dependency chains, and precise audit trails for legacy and cloud-native workloads.
@@ -1510,6 +1498,17 @@ search:
 
   - **(2025)** [Canine: A Developer-friendly PaaS for Kubernetes](https://canine.sh)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A developer-centric, lightweight PaaS layer running directly on top of Kubernetes. Canine simplifies native container deployments and configurations, reducing cognitive load and shortening inner-loop development iterations.
   - **(2025)** [Devtron Labs: Devtron provides a 'seamless,’ 'implementation agnostic uniform interface' across Kubernetes Life Cycle integrated with most Opensource and commercial tools](https://devtron.ai) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — An open-source, tool-agnostic application management platform for Kubernetes. Unifies discrete CI/CD workflows, GitOps, observability tooling, and cluster resource debugging into a single visual interface, drastically lowering cognitive load.
+## CICD (6)
+
+### Github Actions
+
+  - **(2021)** [Gama: Terminal UI for GitHub Actions](https://github.com/termkit/gama) <span class='md-tag md-tag--info'>⭐ 482</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2025-11-08'>🟢 2025-11</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ GPL-3.0</span> 🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — Terminal UI built to monitor and coordinate GitHub Actions workloads from the CLI. Classified as legacy under MVQ parameters because the repository has been inactive since late 2021 and was superseded by official GitHub CLI `run` commands.
+### Supply Chain Security (1)
+
+  - **(2021)** [tektoncd/chains](https://github.com/tektoncd/chains) <span class='md-tag md-tag--info'>⭐ 280</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-10-28'>🟢 2026-10</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — A custom controller from the Tekton project that handles supply chain security by signing tasks and pipeline run artifacts. Integrated with Sigstore, it generates cryptographic proof and provenance data to secure continuous delivery pipelines.
+  - **(2026)** [github.com/krateoplatformops/krateo](https://github.com/krateo-platformops/krateo) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Krateo Platformops is an open-source tool that allows users to create any desired resource on various infrastructures. It acts as a centralized control plane, allowing users to monitor and control resources.
+  - **(2026)** [KUDO: The Kubernetes Universal Declarative Operator 🌟](https://github.com/kudobuilder/kudo) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — KUDO is a toolkit that makes it easy to build Kubernetes Operators, in most cases just using YAML.
+  - **(2026)** [OOPS](https://github.com/wellCh4n/oops) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — Open-source (Apache-2.0) multi-cluster Kubernetes PaaS and application delivery platform designed for both humans and AI agents. Builds and deploys StatefulSet workloads from Git, ZIP archives, or prebuilt container images via Buildah pipelines and Traefik IngressRoute CRDs, with live SSE build/pod logs, browser terminals, Prometheus resource alerts, isolated K8s sandboxes, and a built-in stateless Streamable HTTP MCP server (`/mcp`), OpenAPI, and CLI skill sharing the same RBAC permissions.
 ## Development
 
 ### Local Cluster
@@ -1553,17 +1552,6 @@ search:
 ### Legacy Storage
 
   - **(2016)** [fstab/cifs](https://github.com/fstab/cifs) <span class='md-tag md-tag--info'>⭐ 215</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — A legacy FlexVolume plugin built to mount remote CIFS/SMB storage shares directly into pods. Although superseded by modern CSI standards, it serves as a valuable historical reference for older storage configuration engines.
-## AI
-
-### AI Agents and MCP
-
-  - **(2026)** [Kube-Ray](https://github.com/kuberay-project/kuberay) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> — A toolkit to run Ray applications on Kubernetes.
-### Llmops
-
-  - **(2026)** [Cursor Bugbot Effort Levels Documentation](https://docs.grok.com/build/agents-window/bugbot) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Documentation for Cursor's Bugbot, introducing 'effort levels' for users on usage-based plans. These levels can be configured via the Bugbot dashboard.
-### Other Tools
-
-  - **(2026)** [Tabularis: Open Source Desktop Client for Modern Databases with AI and MCP Integration](https://github.com/TabularisDB/tabularis) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[MCP]</span> — *(Related to kubernetes-tools topic)*
 ## Network
 
 ### CNI and Overlay
@@ -1601,6 +1589,14 @@ search:
 ## Virtualization (1)
 
   - **(2026)** [**kubevirt**](https://github.com/kubevirt/kubevirt) <span class='md-tag md-tag--info'>⭐ 7.2k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-11-05'>🟢 2026-11</span> <span class='md-tag md-tag--success'>[CNCF GRADUATED]</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> <span class='md-tag md-tag--primary'>[HYPERVISOR]</span> <span class='md-tag md-tag--primary'>[VIRTUALIZATION]</span> — KubeVirt is a graduated CNCF project that allows virtual machines to run natively alongside standard container workloads on Kubernetes. By utilizing KVM virtualization inside Pods, it helps enterprises transition legacy virtual machine applications to modern cloud-native platforms. It has become the de facto standard for hyperconverged infrastructure setups, allowing unified management of containers and VMs.
+## AI
+
+### AI Agents and MCP
+
+  - **(2026)** [Kube-Ray](https://github.com/kuberay-project/kuberay) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[MLOPS]</span> — A toolkit to run Ray applications on Kubernetes.
+### Llmops
+
+  - **(2026)** [Cursor Bugbot Effort Levels Documentation](https://docs.grok.com/build/agents-window/bugbot) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Documentation for Cursor's Bugbot, introducing 'effort levels' for users on usage-based plans. These levels can be configured via the Bugbot dashboard.
 ## Application Migration
 
   - **(2020)** [**konveyor 🌟**](https://konveyor.io) 🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> — An open-source application modernization platform that helps developers migrate legacy virtual machines, stateful services, and bare-metal workloads to Kubernetes. It provides discovery, analysis, and execution tools for large-scale container migrations.

@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Google Cloud Platform"
 dimension: "Cloud Providers (Hyperscalers)"
-resource_count: 76
-fresh_2025_2026_count: 39
+resource_count: 75
+fresh_2025_2026_count: 38
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/GoogleCloudPlatform.md"
@@ -15,7 +15,7 @@ search:
 # Google Cloud Platform
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Cloud%20Providers%20%28Hyperscalers%29" title="Explore all Cloud Providers (Hyperscalers) categories">Cloud Providers (Hyperscalers)</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>76</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>39</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-google-cloud-well-architected-framework-for-agentic-ai-reliability-deconstructing-monolithic-agents-resilient-state-fault-tolerance-non-deterministic-evals-and-deterministic-boundaries">📐 2 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 76 Links ↓</a><a class="v2-intel-v1" href="/v1/GoogleCloudPlatform/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Cloud%20Providers%20%28Hyperscalers%29" title="Explore all Cloud Providers (Hyperscalers) categories">Cloud Providers (Hyperscalers)</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>75</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>38</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-google-cloud-well-architected-framework-for-agentic-ai-reliability-deconstructing-monolithic-agents-resilient-state-fault-tolerance-non-deterministic-evals-and-deterministic-boundaries">📐 2 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 75 Links ↓</a><a class="v2-intel-v1" href="/v1/GoogleCloudPlatform/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="https://www.youtube.com/playlist?list=PLNtKxnT9mK7g">Google Cloud (GCP) &amp; GKE Architecture</a> · <a href="https://www.youtube.com/playlist?list=PLPVp_aWNumcM">GitOps CI/CD on GKE (jenkins-2026)</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
@@ -461,9 +461,6 @@ def execute_verified_refund(order_id: str, amount_eur: float, idempotency_key: s
 ## Public Cloud Providers
 
   - **(2026)** [github.com/GoogleCloudPlatform](https://github.com/GoogleCloudPlatform) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — The master landing organization for Google Cloud Platform's open-source projects, APIs, and CLI utilities. Holds structural frameworks, SDKs, and enterprise infrastructure design tools.
-## Vertex AI And Agent Builder
-
-  - **(2026)** [Google Cloud Vertex AI and Gemini Enterprise Agent Platform](https://cloud.google.com/gemini/platform) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> <span class='md-tag md-tag--primary'>[CLOUD-AI]</span> — Google Cloud's unified enterprise AI platform featuring Model Garden, Vertex AI Agent Builder, managed Agent Engine runtime, Grounding with Google Search, and seamless portability to GKE.
 ## Googlecloudplatform
 
 ### Anthos. Googles Hybrid And Multi-cloud Platform

@@ -4,8 +4,8 @@
   "title": "AI Engineering: Cloud & Kubernetes",
   "dimension": "AI",
   "url": "https://nubenetes.com/ai-eng-infra-cloud/",
-  "resource_count": 54,
-  "fresh_2025_2026_count": 54,
+  "resource_count": 53,
+  "fresh_2025_2026_count": 53,
   "top_tags": [
     "[EMERGING]",
     "[GPU]",
@@ -729,8 +729,8 @@
       "summary": "Architecture of Together Compiler (TKCC), a continual agentic optimization loop with a Tiered Persistent Engine that hot-reloads LLM forward passes in production."
     },
     {
-      "title": "vLLM Official Documentation",
-      "url": "https://docs.vllm.ai/en/latest",
+      "title": "vLLM Singapore Meetup: Faster Prefill, Agent-Written Kernels and the Road to Vera Rubin",
+      "url": "https://pytorch.org/blog/vllm-singapore-meetup-faster-prefill-agent-written-kernels-and-the-road-to-vera-rubin",
       "year": "2026",
       "stars": 3,
       "gh_stars": null,
@@ -741,7 +741,7 @@
         "[GPU]",
         "[LLM]"
       ],
-      "summary": "High-throughput, memory-efficient LLM inference and serving engine for Kubernetes and GPU clusters."
+      "summary": "Technical recap from Inferact, NVIDIA, and Alibaba Cloud covering pipeline parallelism for faster LLM prefill, agent-written GPU kernels, vLLM-Omni multimodal serving, and NVIDIA Vera Rubin readiness."
     }
   ]
 }

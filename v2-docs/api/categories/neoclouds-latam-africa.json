@@ -4,8 +4,8 @@
   "title": "Latin America & Africa AI Cloud Hubs",
   "dimension": "Neoclouds & GPU AI Clouds",
   "url": "https://nubenetes.com/neoclouds-latam-africa/",
-  "resource_count": 17,
-  "fresh_2025_2026_count": 17,
+  "resource_count": 15,
+  "fresh_2025_2026_count": 15,
   "top_tags": [
     "[EMERGING]",
     "[NEOCLOUD]",
@@ -69,20 +69,6 @@
         "[NEOCLOUD]"
       ],
       "summary": "Pan-African technology group rolling out sovereign fiber, cybersecurity, and clean-energy AI infrastructure across South Africa, Kenya, Nigeria, Egypt, and Morocco."
-    },
-    {
-      "title": "Cirion Technologies LatAm Fiber and Cloud DCs",
-      "url": "https://www.ciriontechnologies.com/en",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]",
-        "[GPU]"
-      ],
-      "summary": "Pan-regional Latin American fiber and 18-data-center network providing direct subsea backhaul (Brazil/Chile/Argentina/Peru) for sovereign enterprise GPU pods and regional inference POPs."
     },
     {
       "title": "Digital Realty Sao Paulo Hyperscale AI Campuses",
@@ -191,20 +177,6 @@
         "[NEOCLOUD]"
       ],
       "summary": "Pan-Latin American hyperscale operator delivering Delta Cube liquid-cooled AI campuses across Sao Paulo, Queretaro (Mexico), Santiago (Chile), and Bogota."
-    },
-    {
-      "title": "Raxio Group Tier III African Data Centers",
-      "url": "https://www.raxiogroup.com",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]",
-        "[NEOCLOUD]"
-      ],
-      "summary": "Carrier-neutral Tier III colocation builder delivering sovereign low-latency infrastructure across emerging East, West, and Central African markets (Uganda, Ethiopia, Cote d'Ivoire, DRC, Angola)."
     },
     {
       "title": "Scala Data Centers: Hyperscale Sustainable AI Campuses (LatAm)",

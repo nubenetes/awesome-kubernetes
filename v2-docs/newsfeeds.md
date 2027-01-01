@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Forums and Communities"
 dimension: "Career & Industry"
-resource_count: 30
-fresh_2025_2026_count: 3
+resource_count: 29
+fresh_2025_2026_count: 2
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/newsfeeds.md"
@@ -13,7 +13,7 @@ description: "Top Newsfeeds resources for 2026, AI-ranked: September 2026 AI Upd
 # Forums and Communities
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Career%20%26%20Industry" title="Explore all Career &amp; Industry categories">Career &amp; Industry</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>30</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>3</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 30 Links ↓</a><a class="v2-intel-v1" href="/v1/newsfeeds/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Career%20%26%20Industry" title="Explore all Career &amp; Industry categories">Career &amp; Industry</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>29</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>2</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 29 Links ↓</a><a class="v2-intel-v1" href="/v1/newsfeeds/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 <div id="curated-resources" class="v2-resources-start"></div>
@@ -44,7 +44,6 @@ description: "Top Newsfeeds resources for 2026, AI-ranked: September 2026 AI Upd
 ## Stack Overflow Collectives
 
   - **(2026)** [Developer policy update: Transparency, state policy, and what’s ahead](https://blog.github.com/news-insights/policy-news-and-insights/developer-policy-update-transparency-state-policy-and-whats-ahead) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Explore GitHub’s latest transparency data and learn more about policy updates affecting developers and open source.
-  - **(2026)** [Octoverse 2026: Commits and Pushes Reach New Highs as Developers Build With Agents](https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — The 2026 Octoverse report demonstrates record-breaking platform growth and the systemic impact of AI coding agents across global software engineering.
   - [Go Collective](https://stackoverflow.com/collectives/go)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — [GitLab Collective](https://stackoverflow.com/collectives/gitlab) [Google Cloud Collective](https://stackoverflow.com/collectives/google-cloud) etc **(2026)** [Developer policy update: Transparency, state policy, and what’s ahead](https://github.blog/news-insights/policy-news-and-insights/developer-policy-update-transparency-state-policy-and-whats-ahead) 🌟 - Explore GitHub’s latest transparency data and learn more about policy updates affecting developers and open source.
   - [Stack Overflow Collectives 🌟](https://stackoverflow.com/collectives)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Stack Overflow Collectives 🌟 covering Stack Overflow Collectives in Newsfeeds (stackoverflow.com).
 ## Finops and Cloud Cost

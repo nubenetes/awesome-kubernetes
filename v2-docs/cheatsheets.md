@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Cheat Sheets"
 dimension: "Architectural Foundations"
-resource_count: 192
-fresh_2025_2026_count: 76
+resource_count: 191
+fresh_2025_2026_count: 75
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/cheatsheets.md"
@@ -15,7 +15,7 @@ search:
 # Cheat Sheets
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Architectural%20Foundations" title="Explore all Architectural Foundations categories">Architectural Foundations</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>192</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>76</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 192 Links ↓</a><a class="v2-intel-v1" href="/v1/cheatsheets/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Architectural%20Foundations" title="Explore all Architectural Foundations categories">Architectural Foundations</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>191</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>75</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 191 Links ↓</a><a class="v2-intel-v1" href="/v1/cheatsheets/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 ## Essential Picks
@@ -431,15 +431,14 @@ search:
 ## Developer Tooling
 
   - **(2025)** [**QuickRef.ME - Quick Reference Cheat Sheets**](https://quickref.me/index.html) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — QuickRef.ME offers highly organized cheat sheets covering major programming languages, CLI utilities, databases, and platform architectures. It serves as a rapid reference dashboard that reduces lookup overhead during continuous programming cycles.
-## Packer And Terraform Cheat Sheets
-
-  - **(2026)** [searchitoperations.techtarget.com: Terraform cheat sheet: Notable commands, HCL and more](https://www.techtarget.com/news/Terraform-cheat-sheet-Notable-commands-HCL-and-more/862361) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Terraform has a lot going on. This cheat sheet rounds up the essentials, from configuration settings to the key commands for managing the Terraform directory.
-  - **(2026)** [thedevopsblog.co.uk: Terraform Cheat Sheet](https://developer.hashicorp.com/terraform/cli) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — thedevopsblog.co.uk: Terraform Cheat Sheet: Curated technical resource in Cheatsheets.
-  - [dzone: Terraform Cheat Sheet](https://dzone.com/articles/terraform-cli-cheat-sheet)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: Terraform Cheat Sheet covering Packer and Terraform Cheat Sheets in Cheatsheets (dzone.com).
 ## Prometheus Cheat Sheets
 
   - **(2026)** [iximiuz.com: Prometheus Cheat Sheet - How to Join Multiple Metrics (Vector Matching) 🌟](https://labs.iximiuz.com/blog/prometheus-vector-matching) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — iximiuz.com: Prometheus Cheat Sheet - How to Join Multiple Metrics (Vector Matching) 🌟: Curated technical resource in Cheatsheets.
   - **(2026)** [iximiuz.com: Prometheus Cheat Sheet - Moving Average, Max, Min, etc (Aggregation Over Time)](https://labs.iximiuz.com/blog/prometheus-functions-agg-over-time) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Building anomaly detection with Prometheus requires the use of *_over_time function. But what do these functions do concretely?
+## Packer And Terraform Cheat Sheets
+
+  - **(2026)** [searchitoperations.techtarget.com: Terraform cheat sheet: Notable commands, HCL and more](https://www.techtarget.com/news/Terraform-cheat-sheet-Notable-commands-HCL-and-more/862361) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Terraform has a lot going on. This cheat sheet rounds up the essentials, from configuration settings to the key commands for managing the Terraform directory.
+  - [dzone: Terraform Cheat Sheet](https://dzone.com/articles/terraform-cli-cheat-sheet)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: Terraform Cheat Sheet covering Packer and Terraform Cheat Sheets in Cheatsheets (dzone.com).
 ## Containers
 
   - **(2025)** [cheatsheetseries.owasp.org: Docker Security Cheat Sheet 🌟🌟](https://cheatsheetseries.owasp.org/cheatsheets/Docker_Security_Cheat_Sheet.html) <span class='md-tag md-tag--critical'>[ADVANCED LEVEL]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span>  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — The gold-standard security reference outlining precise configuration structures for Docker environments. Covers namespaces, read-only filesystems, network configurations, and active runtime protection policies.
@@ -522,5 +521,5 @@ search:
 ---
 💡 **Explore Related:** [Introduction](./introduction.md) | [FAQ](./faq.md) | [Kubernetes](./kubernetes.md)
 
-🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI](./ai.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [Azure](./azure.md)
 

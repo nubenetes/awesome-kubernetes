@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Snowflake AI Data Cloud: Virtual Warehouses, Iceberg, Containers, IaC and Cortex AI"
 dimension: "Data & Advanced Analytics"
-resource_count: 15
-fresh_2025_2026_count: 15
+resource_count: 14
+fresh_2025_2026_count: 14
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/snowflake.md"
@@ -15,7 +15,7 @@ search:
 # Snowflake AI Data Cloud: Virtual Warehouses, Iceberg, Containers, IaC and Cortex AI
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Data%20%26%20Advanced%20Analytics" title="Explore all Data &amp; Advanced Analytics categories">Data &amp; Advanced Analytics</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>15</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>15</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-snowflake-enterprise-reference-architecture-shared-data-warehouses-iceberg-snowpark-container-services-terraform-and-cortex-ai">📐 1 Blueprint ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 15 Links ↓</a><a class="v2-intel-v1" href="/v1/snowflake/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Data%20%26%20Advanced%20Analytics" title="Explore all Data &amp; Advanced Analytics categories">Data &amp; Advanced Analytics</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>14</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>14</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-snowflake-enterprise-reference-architecture-shared-data-warehouses-iceberg-snowpark-container-services-terraform-and-cortex-ai">📐 1 Blueprint ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 14 Links ↓</a><a class="v2-intel-v1" href="/v1/snowflake/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 !!! abstract "Deep-Dive Topic Pages"
@@ -240,7 +240,6 @@ jobs:
   - **(2026)** [==Snowflake CLI (`snow`) Repository==](https://github.com/snowflakedb/snowflake-cli) <span class='md-tag md-tag--info'>⭐ 275</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-12-23'>🟢 2026-12</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--critical'>[LEGACY]</span> <span class='md-tag md-tag--primary'>[DATA]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — Official open-source CLI (`Apache-2.0`) replacing legacy SnowSQL for developer and CI/CD workflows—managing SPCS container builds/deploys, Snowflake Native Apps, Snowpark Python functions, Streamlit in Snowflake, and declarative Git deployments.
   - **(2026)** [**Pulumi Snowflake Provider (Python, TypeScript, Go and .NET)**](https://www.pulumi.com/registry/packages/snowflake) 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — Official Pulumi registry documentation for managing Snowflake databases, Virtual Warehouses, Resource Monitors, masking policies, and functional RBAC roles in Python, TypeScript, Go, or .NET with automated PR previews and policy-as-code checks.
   - **(2026)** [**Schemachange Database Change Management**](https://github.com/Snowflake-Labs/schemachange) <span class='md-tag md-tag--info'>⭐ 683</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-12-26'>🟢 2026-12</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ Apache-2.0</span> 🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> <span class='md-tag md-tag--primary'>[DATA]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — Lightweight Python-based Database DevOps tool (`Apache-2.0`) implementing versioned and repeatable SQL migrations (`V1.1__*.sql`, `R__*.sql`) with Jinja templating for Snowflake CI/CD pipelines alongside Liquibase and Flyway.
-  - **(2026)** [Snowflake CLI (`snow`) CI/CD, Git and SPCS Automation Guide](https://docs.snowflake.com/en/developer-guide/snowflake-cli) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Official documentation for the `snow` CLI covering headless CI/CD authentication (RSA key-pair/OIDC), SPCS container image builds and service deployments, Snowflake Native Apps, Snowpark functions, and automated Zero-Copy Clone PR previews.
 ## 1. Multi-cluster Shared-data Architecture And Open Iceberg Tables
 
   - **(2026)** [==Apache Polaris Documentation==](https://polaris.apache.org) 🌟🌟🌟🌟🌟 <span class='md-tag md-tag--success'>[DE FACTO STANDARD]</span> <span class='md-tag md-tag--primary'>[DOCUMENTATION]</span> <span class='md-tag md-tag--primary'>[LAKEHOUSE]</span> — Official docs for Apache Polaris, the open-source Iceberg REST Catalog donated by Snowflake to standardize cross-engine table discovery, RBAC, and short-lived credential vending across Snowflake Open Catalog, Spark, Trino, Flink, and PyIceberg.
@@ -258,5 +257,5 @@ jobs:
 ---
 💡 **Explore Related:** [Cloud Data Platforms & Open Lakehouse](./lakehouse-data-platforms.md) | [Databricks & Lakehouse Platform](./databricks.md) | [Databases](./databases.md)
 
-🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI Engineering: Evals & Observability](./ai-eng-prod-evals.md)
+🔗 **See Also:** [AI Agents & MCP](./ai-agents-mcp.md) | [AI RAG & OKF](./ai-rag-okf.md)
 

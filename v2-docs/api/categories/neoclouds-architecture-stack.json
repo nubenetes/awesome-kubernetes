@@ -4,16 +4,16 @@
   "title": "GPU Fabrics, InfiniBand, Slurm vs K8s & Storage",
   "dimension": "Neoclouds & GPU AI Clouds",
   "url": "https://nubenetes.com/neoclouds-architecture-stack/",
-  "resource_count": 24,
-  "fresh_2025_2026_count": 24,
+  "resource_count": 23,
+  "fresh_2025_2026_count": 23,
   "top_tags": [
     "[GPU]",
     "[EMERGING]",
     "[NEOCLOUD]",
     "[DE FACTO STANDARD]",
-    "[LLM]",
     "[ENTERPRISE-STABLE]",
     "[GUIDE]",
+    "[LLM]",
     "[MLOPS]"
   ],
   "resources": [
@@ -181,22 +181,6 @@
         "[NEOCLOUD]"
       ],
       "summary": "192 GB HBM3 per-GPU accelerator powering TensorWave and Oracle/Crusoe clusters to host whole 70B–405B models with minimal tensor-parallelism splitting overhead."
-    },
-    {
-      "title": "AMD ROCm Open Software Stack Documentation",
-      "url": "https://rocm.docs.amd.com/en/latest",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]",
-        "[GPU]",
-        "[LLM]",
-        "[NEOCLOUD]"
-      ],
-      "summary": "Official open-source GPU compute documentation covering HIP, RCCL collective communications, PyTorch integration, and vLLM acceleration on AMD Neocloud hardware."
     },
     {
       "title": "DDN EXAScaler Lustre High-Performance Storage",

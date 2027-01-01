@@ -4,8 +4,8 @@
   "title": "Enterprise AI Platforms",
   "dimension": "AI",
   "url": "https://nubenetes.com/enterprise-ai-platforms/",
-  "resource_count": 29,
-  "fresh_2025_2026_count": 29,
+  "resource_count": 28,
+  "fresh_2025_2026_count": 28,
   "top_tags": [
     "[CLOUD-AI]",
     "[DE FACTO STANDARD]",
@@ -472,20 +472,6 @@
         "[MLOPS]"
       ],
       "summary": "Curator Insight: Upstream open-source Kubernetes operator that powers Red Hat OpenShift AI (RHOAI). Live Grounding: Orchestrates the full lifecycle of enterprise AI/ML components on OpenShift and Kubernetes, including KServe model serving, vLLM inference runtimes, Data Science Pipelines, KubeRay distributed computing, Kueue quota scheduling, and TrustyAI observability."
-    },
-    {
-      "title": "Google Cloud Vertex AI and Gemini Enterprise Agent Platform",
-      "url": "https://cloud.google.com/gemini/platform",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[CLOUD-AI]",
-        "[EMERGING]"
-      ],
-      "summary": "Google Cloud's unified enterprise AI platform featuring Model Garden, Vertex AI Agent Builder, managed Agent Engine runtime, Grounding with Google Search, and seamless portability to GKE."
     },
     {
       "title": "Microsoft Foundry Agent Service Overview",

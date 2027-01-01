@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Introduction. Microservice Architecture. From Java EE To Cloud Native. Openshift VS Kubernetes"
 dimension: "Architectural Foundations"
-resource_count: 227
-fresh_2025_2026_count: 5
+resource_count: 225
+fresh_2025_2026_count: 3
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/introduction.md"
@@ -15,7 +15,7 @@ search:
 # Introduction. Microservice Architecture. From Java EE To Cloud Native. Openshift VS Kubernetes
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Architectural%20Foundations" title="Explore all Architectural Foundations categories">Architectural Foundations</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>227</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>5</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-8-software-architecture-patterns-traced-through-one-order">📐 1 Blueprint ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 227 Links ↓</a><a class="v2-intel-v1" href="/v1/introduction/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Architectural%20Foundations" title="Explore all Architectural Foundations categories">Architectural Foundations</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>225</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>3</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-8-software-architecture-patterns-traced-through-one-order">📐 1 Blueprint ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 225 Links ↓</a><a class="v2-intel-v1" href="/v1/introduction/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 </div>
 
 ## Vision 2026
@@ -1295,8 +1295,6 @@ graph TD
   - [faun.pub: Understanding the Differences Between Event-Driven, Message-Driven, and Microservices Architectures with AWS Services](https://faun.pub/what-is-difference-of-event-driven-architecture-message-driven-architecture-and-microservices-f5623e51f868) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for faun.pub: Understanding the Differences Between Event-Driven, Message-Driven, and Microservices Architectures with AWS Services covering Understanding the Differences Between Event-Driven Message-Driven and Microservices Architectures in Introduction (faun.pub).
 ## Standard Reference
 
-  - **(2026)** [geeksforgeeks.org: Microservice Architecture – Introduction, Challeneges & Best Practices](https://www.geeksforgeeks.org/system-design/what-is-microservice-architecture-and-why-to-use-them) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — geeksforgeeks.org: Microservice Architecture – Introduction, Challeneges & Best Practices: Curated technical resource in Introduction.
-  - **(2026)** [Modernize legacy applications with containers, microservices](https://www.techtarget.com/news/Modernize-legacy-applications-with-containers-microservices/868779) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — To break down monolithic apps and modernize them for cloud deployment, enterprise development teams continue to turn to containers and microservices.
   - **(2026)** [welivesecurity.com: La ofuscación de código: un arte que reina en la ciberseguridad](https://www.eset.com/blog/es/hogar/seguridad-digital/ofuscacion-de-codigo-arte-ciberseguridad) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Conoce esta táctica que dificulta la comprensión de código fuente a personas no autorizadas, o malintencionadas, y fortalece la protección de sistemas sensibles.
   - [levelup.gitconnected.com: Do you know Distributed Job Scheduling in Microservices Architecture? 🌟](https://levelup.gitconnected.com/do-you-know-distributed-job-scheduling-in-microservices-architecture-44082adad8ac) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for levelup.gitconnected.com: Do you know Distributed Job Scheduling in Microservices Architecture? 🌟 in the Introduction ecosystem (levelup.gitconnected.com).
   - [cncf.io: How to justify infrastructure replacement to your manager](https://www.cncf.io/blog/2021/10/29/how-to-justify-infrastructure-replacement-to-your-manager)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for cncf.io: How to justify infrastructure replacement to your manager in the Introduction ecosystem (cncf.io).

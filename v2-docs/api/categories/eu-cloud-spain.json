@@ -4,8 +4,8 @@
   "title": "Spain Sovereign Cloud & Private DCs",
   "dimension": "European Sovereign Cloud & Private DCs",
   "url": "https://nubenetes.com/eu-cloud-spain/",
-  "resource_count": 20,
-  "fresh_2025_2026_count": 20,
+  "resource_count": 18,
+  "fresh_2025_2026_count": 18,
   "top_tags": [
     "[EMERGING]",
     "[SOVEREIGN-EU]",
@@ -49,20 +49,6 @@
       "summary": "Spanish business cloud and dedicated server provider offering VMware-backed virtual data centers, corporate backup, and local data residency in Madrid."
     },
     {
-      "title": "Alhambra IT Sovereign Cloud and Security",
-      "url": "https://www.alhambrait.com/encuentro-ia-organizaciones",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]",
-        "[SOVEREIGN-EU]"
-      ],
-      "summary": "Spanish managed cloud and cybersecurity specialist operating private and sovereign IaaS platforms with ENS Alto certification, zero hyperscaler egress surprises, tailored SLA contracts, and active-active Madrid DCs."
-    },
-    {
       "title": "Arsys Enterprise Cloud and Private Cloud",
       "url": "https://www.arsys.es/cloud",
       "year": "2026",
@@ -104,19 +90,6 @@
         "[NEOCLOUD]"
       ],
       "summary": "European EuroHPC pre-exascale supercomputer hosted in Barcelona powered by thousands of NVIDIA Hopper H100 GPUs, anchoring Spain's AI Factory and sovereign foundation model ecosystem (Salamandra / ALIA)."
-    },
-    {
-      "title": "CCN-CERT Esquema Nacional de Seguridad (ENS)",
-      "url": "https://ens.ccn.cni.es/en/home",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]"
-      ],
-      "summary": "Authoritative Spanish cybersecurity standard (Basico, Medio, Alto) required for government agencies, healthcare, banking suppliers, and regulated digital services in Spain."
     },
     {
       "title": "cdmon Sovereign Spanish Infrastructure",

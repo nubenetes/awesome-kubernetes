@@ -4,8 +4,8 @@
   "title": "Neoclouds Overview, Sovereign Overlap & TCO",
   "dimension": "Neoclouds & GPU AI Clouds",
   "url": "https://nubenetes.com/neoclouds/",
-  "resource_count": 23,
-  "fresh_2025_2026_count": 23,
+  "resource_count": 21,
+  "fresh_2025_2026_count": 21,
   "top_tags": [
     "[EMERGING]",
     "[GPU]",
@@ -151,21 +151,6 @@
       "summary": "Flagship North American NVIDIA Exemplar Cloud Partner operating bare-metal Kubernetes, SUNK (Slurm on Kubernetes), and InfiniBand NDR/X800 GPU fabrics across the US, UK, and Europe."
     },
     {
-      "title": "Crusoe Cloud: Clean-Energy AI Infrastructure",
-      "url": "https://www.crusoe.ai",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]",
-        "[GPU]",
-        "[NEOCLOUD]"
-      ],
-      "summary": "Energy-first AI cloud co-locating gigawatt-scale NVIDIA and AMD GPU clusters at curtailed renewable and stranded energy sites across North America and Iceland."
-    },
-    {
       "title": "Epoch AI: Compute Trends and AI Factory Economics",
       "url": "https://epoch.ai",
       "year": "2026",
@@ -177,21 +162,6 @@
         "[EMERGING]"
       ],
       "summary": "Research institute tracking frontier training cluster scaling, power envelopes, accelerator FLOP/watt ratios, and capital efficiency across global AI data centers."
-    },
-    {
-      "title": "Lambda Cloud and 1-Click Clusters",
-      "url": "https://lambda.com",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]",
-        "[GPU]",
-        "[NEOCLOUD]"
-      ],
-      "summary": "San Jose AI compute specialist offering reserved NVIDIA HGX/Blackwell InfiniBand clusters, deep-learning stack images, and clean per-hour pricing vs AWS/Azure."
     },
     {
       "title": "MLCommons: MLPerf Training and Inference Benchmarks",

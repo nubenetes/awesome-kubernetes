@@ -4,13 +4,13 @@
   "title": "Monitoring",
   "dimension": "Platform & Site Reliability",
   "url": "https://nubenetes.com/monitoring/",
-  "resource_count": 184,
-  "fresh_2025_2026_count": 39,
+  "resource_count": 183,
+  "fresh_2025_2026_count": 38,
   "top_tags": [
     "[COMMUNITY-TOOL]",
     "[DE FACTO STANDARD]",
-    "[EMERGING]",
     "[LEGACY]",
+    "[EMERGING]",
     "[ENTERPRISE-STABLE]",
     "[GUIDE]",
     "[EBPF]",
@@ -317,19 +317,6 @@
         "[EMERGING]"
       ],
       "summary": "dynatrace.com: Deploy OneAgent on OpenShift Container Platform: Curated technical resource in Monitoring."
-    },
-    {
-      "title": "fclairamb/solidping",
-      "url": "https://github.com/solidping/solidping",
-      "year": "2026",
-      "stars": 3,
-      "gh_stars": null,
-      "gh_license": null,
-      "cncf_status": null,
-      "tags": [
-        "[EMERGING]"
-      ],
-      "summary": "Open-source uptime and synthetic monitoring in Go: 40+ check types including Kubernetes and gRPC, private agents, status pages, Helm chart."
     },
     {
       "title": "Krossboard",
@@ -672,6 +659,19 @@
         "[COMMUNITY-TOOL]"
       ],
       "summary": "Platform behind core JVM diagnostic tools such as GCEasy, FastThread, and HeapHero. Provides automated analysis of GC logs, thread dumps, and heap dumps to resolve memory leaks and performance bottlenecks."
+    },
+    {
+      "title": "Zipkin",
+      "url": "https://zipkin.io",
+      "year": "2026",
+      "stars": 0,
+      "gh_stars": null,
+      "gh_license": null,
+      "cncf_status": null,
+      "tags": [
+        "[COMMUNITY-TOOL]"
+      ],
+      "summary": "A dedicated distribution of the Zipkin tracing framework, focused on light-overhead propagation of Span IDs and trace context across REST and gRPC microservice boundaries."
     }
   ]
 }

@@ -3,8 +3,8 @@ type: curation-hub
 okf_version: "0.3"
 name: "Hashicorp Terraform and Packer. Kubernetes Boilerplates"
 dimension: "Hardened Infrastructure"
-resource_count: 436
-fresh_2025_2026_count: 123
+resource_count: 433
+fresh_2025_2026_count: 120
 trust: verified
 freshness: active
 provenance: "https://github.com/nubenetes/awesome-kubernetes/blob/master/docs/terraform.md"
@@ -15,7 +15,7 @@ search:
 # Hashicorp Terraform and Packer. Kubernetes Boilerplates
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Hardened%20Infrastructure" title="Explore all Hardened Infrastructure categories">Hardened Infrastructure</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>436</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>123</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>2</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-avm-terraform-and-github-actions-for-azure">📐 3 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 436 Links ↓</a><a class="v2-intel-v1" href="/v1/terraform/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Hardened%20Infrastructure" title="Explore all Hardened Infrastructure categories">Hardened Infrastructure</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>433</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>120</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>2</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-avm-terraform-and-github-actions-for-azure">📐 3 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 433 Links ↓</a><a class="v2-intel-v1" href="/v1/terraform/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="https://www.youtube.com/playlist?list=PLVaF5eQPP4Uc">Terraform &amp; Azure DevOps (26-Part)</a> · <a href="https://www.youtube.com/playlist?list=PLNKD2Ya-t0zM">Azure Verified Modules (AVM) Labs</a> · <a href="https://www.youtube.com/playlist?list=PLC-ZWbf-4aBg">Azure Naming Tool v5 &amp; CAF</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
@@ -1012,11 +1012,6 @@ terraform {
 
   - **(2025)** [Automate Terraform Testing with Azure DevOps Pipelines](https://skundunotes.com/2025/01/22/automate-terraform-testing-with-azure-devops-pipelines)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Detailed technical blueprint demonstrating the integration of automated security verification and configuration syntax checks inside Azure DevOps release steps for HashiCorp Terraform.
   - [dzone: Manage Multiple Environments With Terraform Workspaces](https://dzone.com/articles/manage-multiple-environments-with-terraform-worksp)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for dzone: Manage Multiple Environments With Terraform Workspaces covering Terraform and CICD. Terraform Workspaces in Terraform (dzone.com).
-## Terraform With Azure
-
-  - **(2026)** [techcommunity.microsoft.com: Introducing Azure Verified Modules! 🌟](https://techcommunity.microsoft.com/blog/azure-deployments-blog/introducing-azure-verified-modules/4045946) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — techcommunity.microsoft.com: Introducing Azure Verified Modules! 🌟: Curated technical resource in Terraform.
-  - **(2026)** [techcommunity.microsoft.com: Terraform on Azure February 2024 Update](https://techcommunity.microsoft.com/blog/azure-deployments-blog/terraform-on-azure-february-2024-update/4070567) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — techcommunity.microsoft.com: Terraform on Azure February 2024 Update: Curated technical resource in Terraform.
-  - [awstip.com: Deploying Azure Infrastructure with Terraform](https://awstip.com/deploying-azure-infrastructure-with-terraform-e34046c65d0f) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for awstip.com: Deploying Azure Infrastructure with Terraform covering Terraform with Azure in Terraform (awstip.com).
 ## Azure Terrafy And Azapi Terraform Provider
 
   - **(2026)** [Announcing Azure Terrafy and AzAPI Terraform Provider Previews](https://techcommunity.microsoft.com/blog/azure-deployments-blog/announcing-azure-terrafy-and-azapi-terraform-provider-previews/3270937) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — On Azure, businesses may choose many flavors of IaC tooling to manage their Azure resources including HashiCorp Terraform, Bicep, ARM templates, Ansible and many more. We encourage you to choose the IaC tool that best suits your needs. Our mission is to ensure that no matter which tool you choose, you have the best experience and integration with Azure.
@@ -1034,6 +1029,10 @@ terraform {
   - [towardsaws.com: Terraform Basics: Creating Custom AWS VPC, Subnets, and Route Tables](https://towardsaws.com/terraform-basics-creating-custom-aws-vpc-subnets-and-route-tables-4e7075135e99) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for towardsaws.com: Terraform Basics: Creating Custom AWS VPC, Subnets, and Route Tables covering Terraform and AWS in Terraform (towardsaws.com).
   - [Dzone: how to deploy apps effortlessly with **packer and terraform**](https://dzone.com/articles/how-to-deploy-apps-effortlessly-with-packer-and-te)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Dzone: how to deploy apps effortlessly with **packer and terraform** covering Terraform and AWS in Terraform (dzone.com).
   - [Dzone: terraform with AWS](https://dzone.com/articles/terraform-with-aws)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for Dzone: terraform with AWS covering Terraform and AWS in Terraform (dzone.com).
+## Terraform With Azure
+
+  - **(2026)** [techcommunity.microsoft.com: Terraform on Azure February 2024 Update](https://techcommunity.microsoft.com/blog/azure-deployments-blog/terraform-on-azure-february-2024-update/4070567) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — techcommunity.microsoft.com: Terraform on Azure February 2024 Update: Curated technical resource in Terraform.
+  - [awstip.com: Deploying Azure Infrastructure with Terraform](https://awstip.com/deploying-azure-infrastructure-with-terraform-e34046c65d0f) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and implementation reference for awstip.com: Deploying Azure Infrastructure with Terraform covering Terraform with Azure in Terraform (awstip.com).
 ## AWS (3)
 
 ### EKS
@@ -1058,9 +1057,6 @@ terraform {
 ## Gruntwork Terragrunt
 
   - **(2026)** [Terragrunt v1.2.4](https://github.com/gruntwork-io/terragrunt/releases/tag/v1.2.4) <span class='md-tag md-tag--info'>⭐ 10k</span> <span class='md-tag md-tag--success' title='Last GitHub push: 2026-12-12'>🟢 2026-12</span> <span class='md-tag md-tag--info' title='Open-source license'>⚖️ MIT</span> 🌟🌟🌟 <span class='md-tag md-tag--success'>[ENTERPRISE-STABLE]</span> — Latest Gruntwork Terragrunt release expanding configuration tips, validation, offline caching, Azure auth, and OpenTofu/Terraform compatibility.
-## Managing Secrets In Your Terraform Code
-
-  - **(2026)** [HashiCorp Terraform Language: Ephemeral Resources and Write-Only Arguments](https://developer.hashicorp.com/terraform/language/manage-sensitive-data/ephemeral) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Official specification for Terraform `ephemeral` blocks, ephemeral input/output variables, and provider `write-only` attributes (introduced in Terraform 1.10–1.11), guaranteeing that short-lived credentials, tokens, and secrets never persist in `.tfstate` or plan artifacts.
 ## Terraform Cloud HCP Terraform
 
   - **(2026)** [Terraform introduces tfpolicy support for Stacks, SCIM support, and more](https://www.hashicorp.com/blog/terraform-introduces-tfpolicy-support-for-stacks-scim-support-and-more) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — HCP Terraform and Terraform Enterprise announce GA of HCL-native tfpolicy for Terraform Stacks, multi-deployment orchestration, agent-ready JSON CLI workflows, and SCIM 2.0.
@@ -1119,7 +1115,6 @@ terraform {
   - [cloudbuild.co.uk: Part 8: Terraform with Azure - Deploy terraform.tfvars' file](https://cloudbuild.co.uk/part-8-terraform-with-azure-deploy-a-terraform-tfvars-file)  <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for cloudbuild.co.uk: Part 8: Terraform with Azure - Deploy terraform.tfvars' file in the Terraform ecosystem (cloudbuild.co.uk).
 ## Standard Reference
 
-  - **(2026)** [HashiCorp Terraform Language: Continuous Validation Check Blocks](https://developer.hashicorp.com/terraform/language/validate) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — Official documentation on Terraform `check` blocks and custom conditions (`precondition`/`postcondition`), providing non-blocking continuous health assertions and post-deployment infrastructure verification using scoped data sources.
   - **(2026)** [nilebits.com: Understanding Terraform Drift Detection and Remediation 🌟](https://www.nilebits.com/blog/terraform-drift-detection) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — nilebits.com: Understanding Terraform Drift Detection and Remediation 🌟: Curated technical resource in Terraform.
   - **(2026)** [scalefactory.com: Failing faster with terraform](https://scalefactory.com/failing-faster-with-terraform) 🌟🌟🌟 <span class='md-tag md-tag--warning'>[EMERGING]</span> — **Terraform validation rules**. Terraform is an extremely powerful tool, but with great power comes great opportunity to break stuff, or whatever Uncle Ben said. With a single command a developer can deploy hundreds of resources in an instant, and when that developer inevitably configured the inputs wrong Terraform makes it easy to patch or rollback that mistake. But you know what’s better than recovering from mistakes? Never making the mistake in the first place.
   - [aws.plainenglish.io: The Automation Fellowship: Packer, Terraform, and Ansible — PART III](https://aws.plainenglish.io/the-automation-fellowship-packer-terraform-and-ansible-part-iii-73571ef103e1) 🌟 <span class='md-tag md-tag--info'>[COMMUNITY-TOOL]</span> — Technical documentation and architectural reference for aws.plainenglish.io: The Automation Fellowship: Packer, Terraform, and Ansible — PART III in the Terraform ecosystem (aws.plainenglish.io).
