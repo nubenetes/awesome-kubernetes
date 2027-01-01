@@ -15,7 +15,7 @@ search:
 # Microsoft Azure
 
 <div class="v2-cat-intel" markdown="0">
-<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Cloud%20Providers%20%28Hyperscalers%29" title="Explore all Cloud Providers (Hyperscalers) categories">Cloud Providers (Hyperscalers)</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>409</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>137</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>1</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-active-directory-vs-microsoft-entra-id-cloud-and-hybrid-identity-mapping-phased-migration-and-zero-trust-controls">📐 11 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 409 Links ↓</a><a class="v2-intel-v1" href="/v1/azure/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
+<div class="v2-cat-intel__stats"><a class="v2-intel-chip v2-intel-chip--dim" href="/topic-map/?dim=Cloud%20Providers%20%28Hyperscalers%29" title="Explore all Cloud Providers (Hyperscalers) categories">Cloud Providers (Hyperscalers)</a><a class="v2-intel-chip" href="#curated-resources" data-intel-filter="all"><strong>409</strong> Curated</a><a class="v2-intel-chip v2-intel-chip--fresh" href="?f=FRESH-2025-2026#curated-resources" data-intel-filter="FRESH"><strong>137</strong> Fresh (2025–2026)</a><a class="v2-intel-chip v2-intel-chip--cncf" href="?f=CNCF#curated-resources" data-intel-filter="CNCF"><strong>1</strong> CNCF</a><a class="v2-intel-chip v2-intel-chip--bp" href="#architectural-blueprint-active-directory-vs-microsoft-entra-id-cloud-and-hybrid-identity-mapping-phased-migration-and-zero-trust-controls">📐 12 Blueprints ↓</a><a class="v2-intel-chip v2-intel-chip--jump" href="#curated-resources">⚡ Filter 409 Links ↓</a><a class="v2-intel-v1" href="/v1/azure/" target="_blank" rel="noopener">📚 V1 Archive ↗</a></div>
 <div class="v2-cat-intel__media">🎥 <strong>Companion Masterclasses:</strong> <a href="https://www.youtube.com/playlist?list=PLXtR-bPJqsng">Azure Cross-Tenant Identity (WIF)</a> · <a href="/videos/cloud-native/#azure-kubernetes-service-aks-for-it-admins">AKS for IT Admins (36 Eps · MS Learn)</a> · <a href="/videos/#enterprise-ai-agents-agentic-sre">Azure SRE Agent (30-Part Masterclass)</a> · <a class="v2-intel-media__all" href="/videos/">Video Hub →</a></div>
 </div>
 
@@ -62,6 +62,90 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 [![Enterprise Azure Landing Zone Architecture by Nubenetes comparing Core Landing Zone, Platform Landing Zone, and Workload Landing Zones](/images/nubenetes_azure_landing_zones_core_vs_platform.jpg)](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/)
 
 </center>
+
+## Architectural Blueprint: Azure Landing Zone Architecture and Hub-and-Spoke Network Design
+
+!!! info "Governance First, Network Second — Align Management Groups, Dedicated Platform Subscriptions and Hub-and-Spoke UDRs"
+    A production-ready Azure estate is not just a pile of deployed resources — it combines **[Microsoft CAF Management Group hierarchy](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/design-area/resource-org-management-groups#management-groups-in-the-azure-landing-zone-architecture)** (always with an **Intermediate Root MG** below Tenant Root), **4 dedicated Platform subscriptions**, **environment-isolated Workload subscriptions (`Dev` / `Pre-Prod` / `Prod`)**, and a **[Hub-and-Spoke network topology](https://learn.microsoft.com/en-us/azure/architecture/networking/architecture/hub-spoke)** enforcing **non-transitive VNet peering + User-Defined Routes (`UDR`s) through Azure Firewall** in front of 3-tier private spokes.
+
+<center markdown="1">
+
+[![Azure Landing Zone Architecture and Hub-and-Spoke Network Design by Nubenetes](/images/nubenetes_azure_landing_zone_hub_and_spoke_architecture.svg){: width="1600" height="1120" }](/images/nubenetes_azure_landing_zone_hub_and_spoke_architecture.svg)
+
+</center>
+
+### 1. The 5 Core Building Blocks of an Enterprise Azure Landing Zone
+
+| Building Block | Canonical CAF Components | Production Role and Design Rule |
+| :--- | :--- | :--- |
+| **1. Management Group Hierarchy** | `Tenant Root` → **`Intermediate Root MG`** → `Platform`, `Landing Zones` (`Corp` / `Online`), `Sandbox`, `Decommissioned` | Inherit **Azure Policy**, **Entra RBAC**, and **FinOps budgets** cleanly; keep Platform &amp; Landing Zones *below* an Intermediate Root MG (never directly under Tenant Root). |
+| **2. Platform Management Subscriptions** | **`Connectivity`**, **`Identity`**, **`Security`**, **`Management`** (4 dedicated subs) | Separate blast radius, RBAC ownership, and chargeback for Hub networking, hybrid identity, Defender/Sentinel SIEM, and Azure Monitor/Log Analytics. |
+| **3. Workload Subscription Strategy** | Dedicated **`Dev`**, **`Pre-Prod`**, and **`Prod`** subscriptions per workload (e.g., Workload A, Workload B) | Subscriptions are the true unit of management, policy isolation, and quota scale — never mix `Dev` and `Prod` resources in a single subscription. |
+| **4. Hub-and-Spoke VNet Topology** | **Hub VNet** (`AzureFirewallSubnet`, `AzureBastionSubnet`, `GatewaySubnet`, Private DNS) ↔ **Peered Spoke VNets** + **UDRs** | VNet peering is **non-transitive** — attach **User-Defined Routes (`0.0.0.0/0` and `10.0.0.0/8` → Firewall IP)** so all egress and spoke-to-spoke traffic passes through **[Azure Firewall](https://learn.microsoft.com/en-us/azure/firewall/overview)**. |
+| **5. Application, Data and Secrets Infrastructure** | **[Application Gateway (WAF v2)](https://learn.microsoft.com/en-us/azure/application-gateway/overview)**, **[Internal Load Balancer](https://learn.microsoft.com/en-us/azure/load-balancer/load-balancer-overview)**, **[PostgreSQL PaaS](https://learn.microsoft.com/en-us/azure/postgresql/overview)**, **[Key Vault](https://learn.microsoft.com/en-us/azure/key-vault/general/overview)** | Segment spokes into Frontend, Backend, and Database subnets; prefer managed PaaS/containers (**App Service**, **Container Apps**, **AKS**) over raw IaaS VMs where OS control is unnecessary. |
+
+### 2. Hub VNet vs. Spoke VNet and Legacy vs. Modern Spoke Design
+
+| Dimension | Hub VNet (`Connectivity` Sub) | Workload Spoke VNet (`Dev` / `Pre-Prod` / `Prod`) |
+| :--- | :--- | :--- |
+| **Primary Address Space** | Compact central transit CIDR (e.g., `10.0.0.0/16`) | Non-overlapping workload CIDR (e.g., `10.10.0.0/16`) |
+| **Core Subnets** | `AzureFirewallSubnet`, `AzureBastionSubnet`, `GatewaySubnet`, Private DNS Resolver | `Frontend` (`10.10.1.0/24`), `Backend` (`10.10.2.0/24`), `Database` (`10.10.3.0/24`) |
+| **Ingress / Egress Model** | Shared hybrid VPN/ExpressRoute, Bastion admin jump, central Firewall egress | **App Gateway (WAF v2)** at frontend edge; **Internal LB** at backend; Firewall UDR egress |
+| **Compute Pattern (Modern vs. Legacy)** | Managed platform appliances only (zero workload compute) | **Modern:** App Service / Container Apps / AKS / VMSS · **Legacy:** Standalone IaaS VMs only when required |
+| **Data and Secrets Posture** | Central `privatelink.*` Private DNS Zones linked across VNets | **PostgreSQL Flexible Server** &amp; **Key Vault** on Private Endpoints (`publicNetworkAccess: Disabled`) |
+
+### 3. Placeholder-Only Terraform (`hcl`) — Hub-Spoke Peering and Firewall UDR
+
+```hcl
+# Force all spoke egress & east-west traffic through Hub Azure Firewall (placeholder CIDRs)
+resource "azurerm_route_table" "spoke_default" {
+  name                = "rt-spoke-workload-a-dev"
+  location            = var.location
+  resource_group_name = azurerm_resource_group.spoke_net.name
+
+  route {
+    name                   = "default-to-hub-firewall"
+    address_prefix         = "0.0.0.0/0"
+    next_hop_type          = "VirtualAppliance"
+    next_hop_in_ip_address = "10.0.1.4" # Hub Azure Firewall private IP
+  }
+
+  route {
+    name                   = "rfc1918-to-hub-firewall"
+    address_prefix         = "10.0.0.0/8"
+    next_hop_type          = "VirtualAppliance"
+    next_hop_in_ip_address = "10.0.1.4"
+  }
+}
+
+# Non-transitive Hub-to-Spoke peering flags (paired with Hub-side allow_gateway_transit = true)
+resource "azurerm_virtual_network_peering" "spoke_to_hub" {
+  name                      = "peer-spoke-to-hub"
+  resource_group_name       = azurerm_resource_group.spoke_net.name
+  virtual_network_name      = azurerm_virtual_network.spoke.name
+  remote_virtual_network_id = data.azurerm_virtual_network.hub.id
+  allow_forwarded_traffic   = true
+  use_remote_gateways       = true
+}
+```
+
+*What to Notice (5 Production Pitfalls):*
+
+1. **Attaching Platform or Landing Zone MGs Directly Under Tenant Root:** Always insert a CAF **Intermediate Root Management Group** (`Enterprise Root`) below Tenant Root so tenant-level experiments, acquisitions, or exemptions never collide with root-scoped policy assignments.
+2. **Assuming VNet Peering Is Transitive:** Azure VNet peering is strictly non-transitive. Without **User-Defined Routes (`UDR`s)** pointing `0.0.0.0/0` and RFC1918 ranges to the Hub **Azure Firewall**, spoke-to-spoke routing fails or bypasses centralized inspection.
+3. **Collapsing Connectivity, Identity, Security and Management Into One Subscription:** Keep all 4 Platform subscriptions separate to preserve least-privilege RBAC, clean ownership boundaries, and FinOps cost attribution.
+4. **Defaulting Every Spoke Tier to Standalone IaaS VMs:** Modern Azure Landing Zone spokes should default to **App Service**, **Azure Container Apps**, or **AKS** behind **Application Gateway (WAF v2)** and **Internal Load Balancer**, reserving VMs/VMSS strictly for workloads needing OS-level control.
+5. **Exposing PostgreSQL PaaS or Key Vault Publicly:** Disable public network access on **Azure Database for PostgreSQL** and **Azure Key Vault**, bind Private Endpoints to Hub-linked Private DNS Zones, and authenticate via **Entra ID Managed Identities** rather than static secrets.
+
+### Official Documentation and References
+
+- **[Management Groups in the Azure Landing Zone Architecture (CAF)](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/design-area/resource-org-management-groups#management-groups-in-the-azure-landing-zone-architecture)** *(Primary Reference)* — Canonical Intermediate Root MG hierarchy, Platform/Landing Zones/Sandbox/Decommissioned structure, and policy inheritance.
+- **[What Is an Azure Landing Zone? (CAF)](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/)** · **[Network Topology and Connectivity Design Area](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/design-area/network-topology-and-connectivity)** — Enterprise design areas and Hub-and-Spoke vs. Virtual WAN guidance.
+- **[Hub-Spoke Network Topology in Azure](https://learn.microsoft.com/en-us/azure/architecture/networking/architecture/hub-spoke)** · **[Azure Virtual Network Traffic Routing (UDRs)](https://learn.microsoft.com/en-us/azure/virtual-network/virtual-networks-udr-overview)** — Non-transitive peering mechanics, route table precedence, and spoke-to-spoke firewall transit.
+- **[Azure Firewall Overview](https://learn.microsoft.com/en-us/azure/firewall/overview)** · **[Azure Bastion Overview](https://learn.microsoft.com/en-us/azure/bastion/bastion-overview)** · **[Azure VPN Gateway Overview](https://learn.microsoft.com/en-us/azure/vpn-gateway/vpn-gateway-about-vpngateways)** — Shared Hub security, admin jump, and hybrid transit services.
+- **[Azure Application Gateway Overview](https://learn.microsoft.com/en-us/azure/application-gateway/overview)** · **[Azure Load Balancer Overview](https://learn.microsoft.com/en-us/azure/load-balancer/load-balancer-overview)** · **[Azure Database for PostgreSQL](https://learn.microsoft.com/en-us/azure/postgresql/overview)** · **[Azure Key Vault Overview](https://learn.microsoft.com/en-us/azure/key-vault/general/overview)** — Spoke L7/L4 traffic management, managed PostgreSQL PaaS, and centralized secrets.
+
+*Cross-Linked Hubs: [Azure Landing Zones (Core vs. Platform)](#architectural-blueprint-azure-landing-zones-core-vs-platform) · [Azure Defense-in-Depth Security Checklist](#architectural-blueprint-azure-defense-in-depth-security-checklist-app-service-private-aks-sql-storage-and-cosmos-db) · [Azure AuthN vs. AuthZ and RBAC Triad](#architectural-blueprint-azure-authentication-vs-authorization-and-the-azure-rbac-triad-control-plane-vs-data-plane-scope-hierarchy-and-least-privilege) · [Azure App Service vs. Container Apps vs. AKS](#architectural-blueprint-azure-app-service-vs-azure-container-apps-vs-aks-choose-by-what-your-team-can-operate) · [Microsoft CAF for AI Agents](ai-agents-mcp.md#architectural-blueprint-microsoft-cloud-adoption-framework-caf-for-ai-agents-azure-landing-zone-architecture-and-enterprise-governance).*
 
 ## Architectural Blueprint: Enterprise Shared Kubernetes Platforms on Azure (AKS)
 
@@ -745,7 +829,7 @@ resource blobReaderAssignment 'Microsoft.Authorization/roleAssignments@2022-04-0
 4. **Subscription-Scope Sprawl and the 4,000 Assignment Limit:** Over-scoping widens blast radius, while thousands of ungrouped per-resource user assignments can exhaust Azure's **`4,000` role assignments per subscription** quota.
 5. **Automation Race Conditions and Missing ABAC Guardrails:** Always declare `principalType: 'ServicePrincipal'` when assigning RBAC to freshly provisioned Managed Identities, and adopt **Azure ABAC Conditions** to scope delegated admins or restrict reads to specific blob containers or tags.
 
-### Official Documentation and References
+### Official Documentation and References (1)
 
 - **[Azure RBAC Overview](https://learn.microsoft.com/en-us/azure/role-based-access-control/overview)** &amp; **[Azure RBAC Best Practices](https://learn.microsoft.com/en-us/azure/role-based-access-control/best-practices)** — Core authorization model, least-privilege design, and group-based assignment guidance.
 - **[Understand Scope for Azure RBAC](https://learn.microsoft.com/en-us/azure/role-based-access-control/scope-overview)** — Inheritance rules across Management Groups, Subscriptions, Resource Groups, and individual resources.
@@ -817,7 +901,7 @@ az rest --method GET   --url "https://graph.microsoft.com/v1.0/identity/conditio
 4. **Forgetting Break-Glass Exclusions on Sibling Managed Policies:** Although `Block high-risk service principals` skips user accounts, sibling Microsoft-managed policies (`MFA for admins`, `Phishing-resistant MFA for admins`, `Block legacy authentication`) must exclude emergency-access break-glass accounts.
 5. **Treating Token Blocking as a Substitute for Secretless Identity:** Automated risk blocking is a safety net, not the end state. Migrate Azure workloads to **Managed Identities** and CI/CD pipelines to **Workload Identity Federation (`OIDC`)** so there are zero static secrets left to leak.
 
-### Official Documentation and References (1)
+### Official Documentation and References (2)
 
 - **[Microsoft-Managed Conditional Access Policies](https://learn.microsoft.com/en-us/entra/identity/conditional-access/managed-policies)** *(Primary Reference)* — Authoritative specification of `Block high-risk service principals`, `Report-only` auto-enablement, scope limits, `Policy impact`, sign-in/audit logs, and companion managed policies.
 - **[Conditional Access for Workload Identities](https://learn.microsoft.com/en-us/entra/identity/conditional-access/workload-identity)** — Targeting service principals, exclusions, and custom security attribute filters in Conditional Access.
@@ -897,7 +981,7 @@ spec:
 4. **Deploying Only One Provisioning Agent:** A single Cloud Sync agent creates a single point of failure; install `>= 2` active agents across separate hosts for automatic failover.
 5. **Overlooking Guided Migration Tool Blockers:** Review device-sync flags, custom Connect sync rules, cross-forest references, and PTA/AD FS dependencies using the **[Migration FAQ](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/cloud-sync-migration-faq)** before scheduling cutover.
 
-### Official Documentation and References (2)
+### Official Documentation and References (3)
 
 - **[Microsoft Entra Connect Sync vs. Cloud Sync Decision Guide](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/connect-to-cloud-sync-decision-guide)** *(Primary Reference)* — Authoritative 31-row feature parity matrix covering scale limits, writeback, device sync, PTA/AD FS, and coexistence.
 - **[What Is Microsoft Entra Cloud Sync?](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/what-is-cloud-sync)** &amp; **[Cloud Sync Prerequisites](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/how-to-prerequisites)** — Lightweight agent architecture, multi-agent HA, and deployment requirements.

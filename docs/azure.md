@@ -253,6 +253,14 @@ Ultimately, an Azure landing zone is not merely a topology of cloud resources—
 
 </center>
 
+> **Visual Architecture Blueprint (Azure Landing Zone and Hub-and-Spoke Network Design):** Align Management Groups (**Tenant Root → Intermediate Root MG → Platform / Landing Zones / Sandbox / Decommissioned**), **4 dedicated Platform subscriptions**, **Dev/Pre-Prod/Prod workload subscriptions**, and **Hub-and-Spoke peering with UDR Firewall inspection** in front of 3-tier private spokes. Explore the full deep dive and Terraform peering/UDR baseline in the **[V2 Azure Landing Zone Deep Dive](/azure/#architectural-blueprint-azure-landing-zone-architecture-and-hub-and-spoke-network-design)** and **[official CAF Management Groups docs](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/design-area/resource-org-management-groups#management-groups-in-the-azure-landing-zone-architecture)**.
+
+<center markdown="1">
+
+[![Azure Landing Zone Architecture and Hub-and-Spoke Network Design by Nubenetes](/images/nubenetes_azure_landing_zone_hub_and_spoke_architecture.svg)](/images/nubenetes_azure_landing_zone_hub_and_spoke_architecture.svg)
+
+</center>
+
 **Architecting Shared Kubernetes Platforms on Azure (AKS)** — Treating Kubernetes as an internal platform product across dozens of teams rests on five pillars ([Enterprise Kubernetes Platform on Azure Diagram](images/nubenetes_azure_shared_aks_platform.svg)):
 
 - **Platform Engineering and IDP**: Self-service onboarding via [Backstage](https://backstage.io/docs/overview/what-is-backstage/), [Azure Verified Modules (AVM)](https://azure.github.io/Azure-Verified-Modules/), [Azure Bicep](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/overview), and standardized Golden Paths (`App`, `Data`, `AI`, `APIs`).
