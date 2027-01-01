@@ -12,7 +12,6 @@
 ## Introduction
 
 - [MkDocs](https://www.mkdocs.org)
-- [websites that use MkDocs](https://www.wappalyzer.com/technologies/documentation-tools/mkdocs):
     - [docs.traefik.io](https://doc.traefik.io/traefik)
     - [fastapi.tiangolo.com](https://fastapi.tiangolo.com)
     - [www.electron.build](https://www.electron.build)
@@ -34,7 +33,7 @@
 - [dev.to: How we made the __markdown toolbar__](https://dev.to/devteam/how-we-made-the-markdown-toolbar-4f09)
 - [r-bloggers.com: How to use R Markdown (part one)](https://www.r-bloggers.com/2022/02/how-to-use-r-markdown-part-one) R Markdown is a dynamic file format that allows you to make documents containing normal text alongside chunks of embedded R code.
 - [opensource.com: An introduction to Markdown](https://opensource.com/article/19/9/introduction-markdown)
-- [github.blog: Include diagrams in your Markdown files with Mermaid](https://github.blog/developer-skills/github/include-diagrams-markdown-files-mermaid) A picture tells a thousand words. Now you can quickly create and edit diagrams in markdown using words with Mermaid support in your Markdown files.
+- [github.blog: Include diagrams in your Markdown files with Mermaid](https://blog.github.com/developer-skills/github/include-diagrams-markdown-files-mermaid) A picture tells a thousand words. Now you can quickly create and edit diagrams in markdown using words with Mermaid support in your Markdown files.
 - [theverge.com: Google Docs is getting more Markdown support](https://www.theverge.com/2022/3/29/23002138/google-docs-markdown-support-formatting-update)
 - [popsci.com: Google’s expanded Markdown feature could change how you work](https://www.popsci.com/diy/use-markdown-google) Google has expanded support for Markdown in Google Docs, Slides, and Drawings, and if you don’t understand what that means, that’s ok. If you do, you probably have had one of two reactions: “Cool, but that’s not enough” or “I’ll never use that.” You might be right in either case, but you should give Markdown a chance. You might just have the perfect use for it.
 - [==readme.so==](https://readme.so) The easiest way to create a README
@@ -44,7 +43,7 @@
 
 - [pages.github.com](https://pages.github.com)
 - [opensource.com: How to create a documentation site with Docsify and GitHub Pages](https://opensource.com/article/20/7/docsify-github-pages)
-- [Access control for GitHub Pages](https://github.blog/changelog/2021-01-21-access-control-for-github-pages)
+- [Access control for GitHub Pages](https://blog.github.com/changelog/2021-01-21-access-control-for-github-pages)
 - [dev.to: How to View Build Logs for GitHub Pages](https://dev.to/github/visualize-github-pages-build-logs-1mc1)
 
 ## GitBook
