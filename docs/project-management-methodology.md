@@ -73,6 +73,14 @@
 
 > **Visual Blueprint — Spec-Driven Development (SDD) in AI-DLC:** Move beyond ephemeral chat prompting (`Prompt → Generate → Review → Fix → Repeat`) to a version-controlled **7-stage SDD pipeline** (`Intent → Requirements → Specification → Design → Tasks → Implementation → Validation`). Compare **[GitHub Spec Kit](https://github.com/github/spec-kit)**, **[BMAD Method](https://github.com/bmad-code-org/BMAD-METHOD)**, and **[OpenSpec](https://github.com/Fission-AI/OpenSpec)** — backed by executable schemas, requirement-linked tests, and same-PR spec updates to prevent drift and avoid *"Waterfall in a hoodie"*. Explore the **[full V2 matrix &amp; CI anti-drift contract](/project-management-methodology/#architectural-blueprint-spec-driven-development-sdd-fixing-the-missing-engineering-layer-in-ai-dlc)**.
 
+<center markdown="1">
+
+[![AI-Led SAP S/4HANA Migration With Palantir AIP — Architecture, Plan vs. Execution Reality and Consulting Disruption by Nubenetes](/images/nubenetes_sap_palantir_aip_s4hana_migration_architecture.svg)](/images/nubenetes_sap_palantir_aip_s4hana_migration_architecture.svg)
+
+</center>
+
+> **Visual Blueprint — AI-Led SAP S/4HANA Migration With Palantir AIP (GA Dec 2026):** Examine how **[SAP Data Migration Acceleration by Palantir](https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/)** pairs **SAP Data Accelerator**, **SAP Cloud Connector**, and a certified ABAP add-on ([Palantir SAP Architecture](https://www.palantir.com/docs/foundry/sap/architecture)) with **Signavio**, **LeanIX**, and **Cloud ALM** — compressing discovery from months to minutes while still requiring Clean Core execution, data cleansing, EU residency checks, and honest licensing-vs-SI TCO. Explore the **[full V2 matrix &amp; `erp-ai-migration-gate.yaml`](/project-management-methodology/#architectural-blueprint-ai-led-sap-s4hana-migration-with-palantir-aip-architecture-plan-vs-execution-reality-and-consulting-disruption)**.
+
 - [dzone: Project Management Methodology: A Beginner's Guide](https://dzone.com/articles/best-emerging-project-management-methodologies-in) Using a specific methodology can help a Project Manager steer a project in the right direction and work in a structured manner.
 - [dzone: A Complete Guide to the Project Management Lifecycle](https://dzone.com/articles/a-complete-guide-to-project-management-life-cycle) If you know about the product management lifecycle but aren't familiar with each of its phases, take a look at how they break down.
 - [dzone: Top 40 Project Management Terms and Concepts of 2019](https://dzone.com/articles/top-40-project-management-terms-and-concepts-of-20)
