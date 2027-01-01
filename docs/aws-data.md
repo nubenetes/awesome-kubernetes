@@ -14,7 +14,7 @@
 
 ## AWS Data Lake
 
-- [Building a Data Lake on AWS](https://aws.amazon.com/solutions/guidance/data-lakes-on-aws) AWS provides a highly scalable, flexible, secure, and cost-effective solution for your organization to build a Data Lake – a data repository for both structured and unstructured data that is designed to be easily accessible for on-demand data analytics enabling you to answer questions as they arise.
+- [Building a Data Lake on AWS](https://docs.aws.amazon.com/solutions/data-lakes-on-aws) AWS provides a highly scalable, flexible, secure, and cost-effective solution for your organization to build a Data Lake – a data repository for both structured and unstructured data that is designed to be easily accessible for on-demand data analytics enabling you to answer questions as they arise.
   - **(2026)** [Amazon Aurora PostgreSQL now supports direct querying of Apache Iceberg and Parquet data in your data lake](https://aws.amazon.com/blogs/aws/amazon-aurora-postgresql-now-supports-direct-querying-of-apache-iceberg-and-parquet-data-in-your-data-lake) 🌟 - Amazon Aurora PostgreSQL extends its query engine to directly query Apache Iceberg and Parquet formats natively stored in S3 data lakes.
   - **(2026)** [Amazon S3 Tables now offer managed migration of Apache Hive tables to Apache Iceberg](https://aws.amazon.com/blogs/aws/amazon-s3-tables-now-offer-managed-migration-of-apache-hive-tables-to-apache-iceberg) 🌟 - API-driven managed migration (`s3tables:StartTableMigration`) converting AWS Glue Parquet Hive tables into Apache Iceberg tables in Amazon S3 Tables with zero ETL pipelines or provisioned compute.
 

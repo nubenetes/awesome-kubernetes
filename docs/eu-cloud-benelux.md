@@ -14,7 +14,7 @@ Curated regional guide for **Netherlands, Belgium, and Luxembourg** Sovereign Cl
 - **(2026)** [Cyso Cloud Sovereign Dutch OpenStack and Kubernetes](https://cyso.com) 🌟 - Dutch sovereign public cloud (Alkmaar) powered 100% by European OpenStack and Managed Kubernetes, offering ISO 27001 / NEN 7510 / BIO compliance for regulated healthcare and SaaS workloads.
 - **(2026)** [Leafcloud Sustainable European Kubernetes and GPU Cloud](https://leafcloud.com) 🌟 - Amsterdam-based green OpenStack and Managed Kubernetes cloud installing compute nodes directly inside urban district heating loops to eliminate traditional data-center cooling waste.
 - **(2026)** [TransIP Euro-Compliant VPS and Cloud Storage (team.blue)](https://www.transip.eu) 🌟 - Netherlands-based European IaaS operator (part of team.blue) providing predictable EUR-billed VPS, HA-IP load balancing, private networks, and Dutch data residency for developers and agencies.
-- **(2026)** [Proximus NXT Sovereign Cloud and Telco IT (Belgium and Luxembourg)](https://www.proximusnxt.be/en) 🌟 - Belgian enterprise sovereign ICT and cloud champion delivering multi-DC private clouds, SecNumCloud/DORA-aligned banking platforms, and NATO/EU institutional connectivity across Brussels and Luxembourg.
+- **(2026)** [Proximus NXT Sovereign Cloud and Telco IT (Belgium and Luxembourg)](https://www.proximus.be/en/id_companies-and-public-sector/companies-and-public-sector.html) 🌟 - Belgian enterprise sovereign ICT and cloud champion delivering multi-DC private clouds, SecNumCloud/DORA-aligned banking platforms, and NATO/EU institutional connectivity across Brussels and Luxembourg.
 
 ## FLAP-D Colocation, AMS-IX Interconnection and Luxembourg Tier IV Data Centers
 

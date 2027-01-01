@@ -18,7 +18,7 @@ Curated country guide for French Sovereign Cloud champions, **ANSSI SecNumCloud 
 - **(2026)** [Clever Cloud Sovereign PaaS](https://www.clever.cloud) 🌟 - French European-owned Platform-as-a-Service (Nantes) automating zero-ops application runtimes, managed PostgreSQL/Redis add-ons, SecNumCloud-aligned deployments, and multi-cloud/on-prem Materia clusters.
 - **(2026)** [Cloud Temple Sovereign IaaS](https://www.cloud-temple.com/en) 🌟 - French SecNumCloud-certified trusted IaaS specializing in critical enterprise workloads, sovereign OpenShift/Kubernetes hosting, and ultra-regulated healthcare/banking environments.
 - **(2026)** [Ikoula French Cloud and Dedicated Servers](https://www.ikoula.com/en) 🌟 - Independent French cloud and bare-metal provider operating owned green data centers in Reims and Eppes with ISO 27001 compliance and custom sovereign private cloud infrastructure.
-- **(2026)** [Bleu Trusted Cloud (Capgemini and Orange)](https://www.bleucloud.fr/en) 🌟 - Independent French company operating sovereign Azure-stack and Microsoft 365 environments within France to address SecNumCloud 3.2 criteria for public administrations.
+- **(2026)** [Bleu Trusted Cloud (Capgemini and Orange)](https://www.bleucloud.fr/engagements-rse) 🌟 - Independent French company operating sovereign Azure-stack and Microsoft 365 environments within France to address SecNumCloud 3.2 criteria for public administrations.
 - **(2026)** [S3NS Trusted Cloud (Thales and Google)](https://www.s3ns.io/en) 🌟 - French trusted-cloud joint venture coupling Thales sovereign operational control and encryption custody with Google Cloud infrastructure.
 
 ## Private Colocation, Marseille Subsea Hub and Sovereign AI in France

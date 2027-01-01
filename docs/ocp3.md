@@ -25,7 +25,7 @@
 - [developers.redhat.com: Handling Angular environments in continuous delivery with Red Hat OpenShift](https://developers.redhat.com/blog/2019/11/27/handling-angular-environments-in-continuous-delivery-with-red-hat-openshift)
 - [developers.redhat.com: Customizing OpenShift project creation 🌟](https://developers.redhat.com/blog/2020/02/05/customizing-openshift-project-creation)
 - [developers.redhat.com: Testing memory-based horizontal pod autoscaling on OpenShift 🌟](https://developers.redhat.com/blog/2020/03/19/testing-memory-based-horizontal-pod-autoscaling-on-openshift)
-- [How to Run HA Elasticsearch (ELK) on Red Hat OpenShift](https://portworx.com/run-ha-elasticsearch-elk-red-hat-openshift)
+- [How to Run HA Elasticsearch (ELK) on Red Hat OpenShift](https://portworx.com/blog/run-ha-elasticsearch-elk-red-hat-openshift)
 
 ## OpenShift Cheat Sheets
 
@@ -75,14 +75,14 @@
 - [Red Hat Communities of Practice](https://github.com/redhat-cop)
     - [OpenShift Toolkit 🌟](https://github.com/redhat-cop/openshift-toolkit)
     - [OpenShift Playbooks](https://github.com/redhat-cop/openshift-playbooks)
-- [**Uncontained.io**](https://uncontained.io) began as a project in the Red Hat Container Community of Practice to share knowledge about OpenShift adoption with members of Red Hat’s Consulting organization.
+- [**Uncontained.io**](https://github.com/redhat-cop/uncontained.io) began as a project in the Red Hat Container Community of Practice to share knowledge about OpenShift adoption with members of Red Hat’s Consulting organization.
     - [uncontained.io/articles/openshift-ha-installation](https://uncontained.io/articles/openshift-ha-installation/ )
-    - [uncontained.io/articles/openshift-and-the-org](https://uncontained.io/articles/openshift-and-the-org) 
+    - [uncontained.io/articles/openshift-and-the-org](https://github.com/redhat-cop/uncontained.io) 
     - [**v1.uncontained.io**: Red Hat Consulting DevOps And OpenShift Playbooks 🌟](https://v1.uncontained.io) Red Hat Consulting DevOps and OpenShift Playbooks are guides for implementing DevOps technical practices and container automation approaches using Red Hat commercial open source products, including OpenShift Enterprise 3. They are intended to reflect real-world experience delivering solutions through these processes and technologies.
 
 ## Identity Management
 
-- [GitHub redhat-cop: Ansible Role 🌟](https://github.com/redhat-cop/infra-ansible)
+- [GitHub redhat-cop: Ansible Role 🌟](https://github.com/oybed/infra-ansible)
 
 ## Quota Management
 

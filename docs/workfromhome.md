@@ -25,7 +25,7 @@
 ## Alternatives
 
 - [Google meet](https://workspace.google.com/products/meet) Alternative to Zoom
-- [Rocket Chat](https://www.rocket.chat) Alternative to Slack
+- [Rocket Chat](https://rocketchat.com) Alternative to Slack
 - [Mattermost](https://mattermost.com) Alternative to Slack
 - [Microsoft Teams](https://www.microsoft.com/microsoft-365/microsoft-teams/group-chat-software) Alternative to Slack and Zoom
 - [atlassian.com/remote](https://www.atlassian.com/solutions/distributed) Free collaboration tools to kickstart remote teamwork

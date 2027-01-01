@@ -67,7 +67,7 @@
 
 ### Nexus as a Docker repo
 
-- [Docker Registry](https://help.sonatype.com/en/sonatype-nexus-repository.html/formats/docker-registry)
+- [Docker Registry](https://help.sonatype.com/en/404-page.html)
 - [blog.sonatype.com: Using Nexus 3 as Your Repository – Part 3: Docker Images 🌟](https://www.sonatype.com/blog/using-sonatype-nexus-repository-3-part-3-docker-images)
 - [sonatype: how to delete docker images from Nexus Repository Manager](https://support.sonatype.com/hc/en-us/articles/360009696054-How-to-delete-docker-images-from-Nexus-Repository-Manager)
 - [hackermoon.com: cleanup old docker images from nexus repository](https://hackernoon.com/cleanup-old-docker-images-from-nexus-repository-617b1004dad8)
@@ -79,7 +79,7 @@
 ### SSL/TLS Certificates
 
 - [support.sonatype.com: SSL Certificate Guide](https://support.sonatype.com/hc/en-us/articles/213465768-SSL-Certificate-Guide)
-- [help.sonatype.com: Inbound SSL - Configuring to Serve Content via HTTPS](https://help.sonatype.com/en/sonatype-nexus-repository.html/security/configuring-ssl?_ga=2.250230211.411976214.1575978022-1513910029.1575978022)
+- [help.sonatype.com: Inbound SSL - Configuring to Serve Content via HTTPS](https://help.sonatype.com/en/404-page.html?_ga=2.250230211.411976214.1575978022-1513910029.1575978022)
 
 #### Add Insecure Registry to Docker
 
@@ -98,7 +98,6 @@
 ### Nexus 3 Configuration as Code
 
 - [github.com/samrocketman/nexus3-config-as-code](https://github.com/samrocketman/nexus3-config-as-code) 
-- [blog.mimacom.com/automate-nexus](https://blog.mimacom.com/automate-nexus) 
 - [github.com/cinhtau/sonatype-nexus-waffle](https://github.com/cinhtau/sonatype-nexus-waffle) 
 
 ### Nexus CLI
@@ -129,7 +128,6 @@
 - [nicholasamorim/ansible-role-harbor](https://github.com/nicholasamorim/ansible-role-harbor)
 - [mramanathan/ansible-harbor](https://github.com/mramanathan/ansible-harbor) Ansible playbook to install and setup Harbor
 - [galaxy.ansible.com/mkgin/vmware-harbor](https://galaxy.ansible.com/mkgin/vmware-harbor) An Ansible role Installs Harbor from VMware as the dependancies from Docker.
-- [freesoft.dev: Ansible Role: Harbor API Codifying](https://freesoft.dev/program/126957220) An Ansible Role to manage Harbor API
 
 ## Other Alternatives
 

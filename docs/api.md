@@ -45,14 +45,13 @@
 - [wikipedia: API Application Programming Interface](https://simple.wikipedia.org/wiki/Application_programming_interface)
 - [postman.com: What is an API?](https://www.postman.com/what-is-an-api)
 - [==github.com/public-apis/public-apis: Try Public APIs for free== 🌟](https://github.com/public-apis/public-apis) **A collective list of free APIs. Explore popular APIs and see them work in Postman.**
-- [apifriends.com: What is an API?](https://apifriends.com/api-management/what-is-an-api)
-- [axway.com: What is API Management?](https://www.axway.com/en/products/api-management/what-is-api-management)
+- [apifriends.com: What is an API?](https://blog.axway.com/learning-center/apis/basics/what-is-an-api)
+- [axway.com: What is API Management?](https://blog.axway.com/learning-center/apis/api-management/what-is-api-management)
 - [mulesoft.com: APIs versus web services](https://blogs.mulesoft.com/dev-guides/apis-versus-web-services)
 - [Youtube Playlist: Introduction to APIs](https://www.youtube.com/playlist?list=PLM-7VG-sgbtBBnWb2Jc5kufgtWYEmiMAw)
 - [==Devdocs.io API Documentation== 🌟](https://devdocs.io)
 - [thenewstack.io: 5 Ways to Succeed with an API Gateway](https://thenewstack.io/5-ways-to-succeed-with-an-api-gateway)
 - [redhat.com: An Architect's guide to APIs: SOAP, REST, GraphQL, and gRPC 🌟](https://www.redhat.com/en/blog/apis-soap-rest-graphql-grpc) There are many strategies for data exchange. Here's a primer on four essentials.
-- [amazicworld.com: Why APIs can’t be missed when it comes to DevOps](https://amazicworld.com/why-apis-cant-be-missed-when-it-comes-to-devops)
 - [medium: API Gateway Part 1](https://medium.com/easyread/api-gateway-part-1-7901ba703f9) Understanding how API Gateway Works
     - [medium: API Gateway Part 2](https://medium.com/easyread/api-gateway-part-2-7264ee5be187)
 - [rapidapi.com: API vs Microservices [What’s the Difference?]](https://rapidapi.com/blog/api-vs-microservices-whats-the-differences)
@@ -103,7 +102,6 @@
 
 ## Python FastAPI
 
-- [writersbyte.com: Introduction to APIs with Python FastAPI](https://writersbyte.com/introduction-to-apis-with-python-fastapi)
 
 ## Python REST APIs with flask
 
@@ -127,7 +125,7 @@
 
 ## Types of API Protocols. Interprocess Communication in Microservices
 
-- [apifriends.com: What are the different types of APIs? 🌟](https://apifriends.com/api-creation/different-types-apis) Types of API Protocols: SOAP, REST and RPC
+- [apifriends.com: What are the different types of APIs? 🌟](https://blog.axway.com/learning-center/apis/basics/different-types-apis) Types of API Protocols: SOAP, REST and RPC
 
 ### SOAP API Protocol (Simple Object Access Protocol)
 
@@ -165,10 +163,10 @@
 
 #### OpenAPI Specification (originally known as the Swagger Specification)
 
-- [OpenAPI](https://www.openapis.org) evolved from the [Swagger](https://swagger.io) project. Swagger started out as a specification for documenting RESTful APIs. Later on, tools to generate client and server code and generating of test cases were added. While the original Swagger Specification was donated to the Linux Foundation and renamed the OpenAPI, Swagger remains one of the most widely used open-source toolsets for developing OpenAPIs.
-- [OpenAPI](https://www.openapis.org) (f.k.a Swagger) has introduced a set of standardized specifications for REST APIs that, among many things, allows producers and consumers of APIs to work together in designing an API before even writing a single line of code! This design-first approach has improved the experience of API developers by giving them the opportunity to use tools like [OpenAPI generator](https://openapi-generator.tech) which takes an OpenAPI definition and generates scaffolding code for backenders, making the development of APIs much faster.
+- [OpenAPI](https://openapis.org) evolved from the [Swagger](https://swagger.io) project. Swagger started out as a specification for documenting RESTful APIs. Later on, tools to generate client and server code and generating of test cases were added. While the original Swagger Specification was donated to the Linux Foundation and renamed the OpenAPI, Swagger remains one of the most widely used open-source toolsets for developing OpenAPIs.
+- [OpenAPI](https://openapis.org) (f.k.a Swagger) has introduced a set of standardized specifications for REST APIs that, among many things, allows producers and consumers of APIs to work together in designing an API before even writing a single line of code! This design-first approach has improved the experience of API developers by giving them the opportunity to use tools like [OpenAPI generator](https://openapi-generator.tech) which takes an OpenAPI definition and generates scaffolding code for backenders, making the development of APIs much faster.
 - [Wikipedia: OpenAPI Specification 🌟](https://en.wikipedia.org/wiki/OpenAPI_Specification)
-- [OpenAPI FAQ. What is OpenAPI Specification (OAS)? OpenAPI Specification](https://www.openapis.org/faq) The OAS defines a standard, programming language-agnostic interface description for REST APIs, which allows both humans and computers to discover and understand the capabilities of a service without requiring access to source code, additional documentation, or inspection of network traffic.
+- [OpenAPI FAQ. What is OpenAPI Specification (OAS)? OpenAPI Specification](https://openapis.org/faq) The OAS defines a standard, programming language-agnostic interface description for REST APIs, which allows both humans and computers to discover and understand the capabilities of a service without requiring access to source code, additional documentation, or inspection of network traffic.
 
 ### RPC API Protocol (Remote Procedure Call)
 
@@ -183,7 +181,6 @@
 - [nordicapis.com: Using gRPC to Connect a Microservices Ecosystem](https://nordicapis.com/using-grpc-to-connect-a-microservices-ecosystem)
 - [cncf.io: Think gRPC, when you are architecting modern microservices!](https://www.cncf.io/blog/2021/07/19/think-grpc-when-you-are-architecting-modern-microservices)
 - [itnext.io: A minimalist guide to gRPC](https://itnext.io/a-minimalist-guide-to-grpc-e4d556293422?gi=13c87e226bba) REST API is good but is it really the best option that we have?
-- [==gendocu.com: RPC API Developer Portal==](https://gendocu.com)
 - [==medium.com/javarevisited: Microservices communication using gRPC Protocol==](https://medium.com/javarevisited/microservices-communication-using-grpc-protocol-dc3a2f8b648d)
 - [blog.getambassador.io: Implementing gRPC-Web with Emissary-ingress](https://blog.getambassador.io/implementing-grpc-web-with-emissary-ingress-22aa0d86aac) you'll learn how to implement gRPC-Web (a JavaScript implementation of gRPC for browser clients) with Emissary-ingress — an Envoy-based API gateway and Ingress controller
 
@@ -270,7 +267,7 @@
 ### GraphQL
 
 - [GraphQL](https://graphql.org) A query language for your API
-- [How is the OpenAPI Specification different from GraphQL?](https://www.openapis.org/faq) How are screws better than nails? Both are useful tools that solve similar problems in slightly different ways. OpenAPI Specification offers a declarative contract that defines the structure of API requests and responses as discrete operations. GraphQL prefers an interface style that is more like querying a database and is best suited to graph databases.
+- [How is the OpenAPI Specification different from GraphQL?](https://openapis.org/faq) How are screws better than nails? Both are useful tools that solve similar problems in slightly different ways. OpenAPI Specification offers a declarative contract that defines the structure of API requests and responses as discrete operations. GraphQL prefers an interface style that is more like querying a database and is best suited to graph databases.
 - [Hasura Launches Beta of GraphQL-Based Remote Joins Tool](https://devops.com/hansura-launches-beta-of-graphql-based-remote-joins-tool)
 - [thenewstack.io: Why Backend Developers Should Fall in Love with GraphQL too](https://thenewstack.io/why-backend-developers-should-fall-in-love-with-graphql-too)
 - [blog.dream11engineering.com: Lessons learned from running GraphQL at scale](https://blog.dream11engineering.com/lessons-learned-from-running-graphql-at-scale-2ad60b3cefeb?gi=28b251ce63b6)
@@ -302,7 +299,7 @@
   - [Public APIs Directory](https://publicapis.io) - A curated directory of over 1000 free public REST APIs for developers to discover and integrate into their projects. It allows browsing by category, comparing alternatives, and accessing code examples.
 
 - [free-web-services.com](https://free-web-services.com)
-- [programmableweb.com](https://www.programmableweb.com)
+- [programmableweb.com](https://www.apiscene.io)
 - [any-api.com](https://marketplace.apilayer.com)
 - [Rapid API](https://rapidapi.com)
 
@@ -327,7 +324,7 @@
 - [Dzone: Step-By-Step Spring Boot RESTful Web Service Complete Example](https://dzone.com/articles/spring-boot-restful-web-service-complete-example)
 - [Creando un API REST en Java (parte 1)](https://www.oscarblancarteblog.com/2018/06/25/creando-un-api-rest-en-java-parte-1)
 - [dev.to: Rapid API Creation with AWS Amplify](https://dev.to/fllstck/rapid-api-creation-with-aws-amplify-3c8i)
-- [portal.dev](https://portal.dev) Build beautiful API documentation. Portal lets you create, publish, and maintain your API docs with ease.
+- [portal.dev](https://dev.epicgames.com/documentation) Build beautiful API documentation. Portal lets you create, publish, and maintain your API docs with ease.
 - [openapi-comment-parser](https://github.com/bee-travels/openapi-comment-parser) A clean and simple way to document your code for generating OpenAPI (Swagger) specs.
     - [IBM creates an open source tool to simplify API documentation](https://www.techrepublic.com/article/ibm-creates-an-open-source-tool-to-simplify-api-documentation)
 
@@ -486,5 +483,5 @@
   - **(2026)** [Decisions API is now generally available with new updates](https://openai.com/index/decisions-api) 🌟 - The Decisions API evaluates text, images, and JSON to return typed answers 10x faster than the Responses API, classifying content and prioritizing workflows.
 
 ## API Design
-  - **(2026)** [From 2,500 requests to 24: Rebuilding star history without the stargazers](https://github.blog/engineering/architecture-optimization/from-2500-requests-to-24-rebuilding-star-history-without-the-stargazers) 🌟 - How GitHub redesigned its repository star history API to provide trends without requiring unbounded database queries.
+  - **(2026)** [From 2,500 requests to 24: Rebuilding star history without the stargazers](https://blog.github.com/engineering/architecture-optimization/from-2500-requests-to-24-rebuilding-star-history-without-the-stargazers) 🌟 - How GitHub redesigned its repository star history API to provide trends without requiring unbounded database queries.
   - **(2026)** [Idempotency when you don’t control the other end](https://stackoverflow.blog/2026/11/24/idempotency-when-you-don-t-control-the-other-end) 🌟 - Practical distributed-integration patterns for enforcing caller-side idempotency and duplicate prevention when calling third-party ERP and accounting APIs that lack Idempotency-Key support.

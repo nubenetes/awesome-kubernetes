@@ -42,7 +42,7 @@ Containerizing AI services (`11.5%`) requires balancing image size, security, an
 
 </center>
 
-> **2026+ Nubenetes Architectural Blueprint — AI Inference Serving and GPU Scheduling on Kubernetes:** Self-host open-weight LLMs efficiently using **[Gateway API Inference Extension](https://gateway-api-inference-extension.sigs.k8s.io/)** (`InferencePool` KV-cache &amp; LoRA routing), **[vLLM](https://docs.vllm.ai/en/latest/)** / **[KServe](https://kserve.github.io/website/)** / `llm-d` with `LeaderWorkerSet` multi-node serving, **[Kueue](https://kueue.sigs.k8s.io/docs/overview/)** gang queueing, and Kubernetes **[Dynamic Resource Allocation (`DRA`)](https://kubernetes.io/docs/concepts/scheduling-eviction/dynamic-resource-allocation/)** scaled on `TTFT`, `TPOT`, and `KV-Cache %`. See the **[V2 AI Inference Blueprint](/ai-eng-infra-cloud/#architectural-blueprint-ai-inference-serving-and-gpu-scheduling-on-kubernetes)**.
+> **2026+ Nubenetes Architectural Blueprint — AI Inference Serving and GPU Scheduling on Kubernetes:** Self-host open-weight LLMs efficiently using **[Gateway API Inference Extension](https://gateway-api-inference-extension.sigs.k8s.io/)** (`InferencePool` KV-cache &amp; LoRA routing), **[vLLM](https://docs.vllm.ai/en/latest)** / **[KServe](https://kserve.github.io/website/)** / `llm-d` with `LeaderWorkerSet` multi-node serving, **[Kueue](https://kueue.sigs.k8s.io/docs/overview/)** gang queueing, and Kubernetes **[Dynamic Resource Allocation (`DRA`)](https://kubernetes.io/docs/concepts/scheduling-eviction/dynamic-resource-allocation/)** scaled on `TTFT`, `TPOT`, and `KV-Cache %`. See the **[V2 AI Inference Blueprint](/ai-eng-infra-cloud/#architectural-blueprint-ai-inference-serving-and-gpu-scheduling-on-kubernetes)**.
 
 When unit economics, privacy, or air-gapped sovereignty require self-hosted models on **Kubernetes (`14.9%`)**, AI Engineers deploy:
 
@@ -55,7 +55,7 @@ When unit economics, privacy, or air-gapped sovereignty require self-hosted mode
 
 ## Curated References and Deployment Guides
 
-- **(2026)** [vLLM Official Documentation](https://docs.vllm.ai) 🌟 - High-throughput, memory-efficient LLM inference and serving engine for Kubernetes and GPU clusters.
+- **(2026)** [vLLM Official Documentation](https://docs.vllm.ai/en/latest) 🌟 - High-throughput, memory-efficient LLM inference and serving engine for Kubernetes and GPU clusters.
 - **(2026)** [LiteLLM Proxy Documentation](https://docs.litellm.ai) 🌟 - Unified OpenAI-compatible AI gateway supporting 100+ providers, budget limits, and fallbacks.
 - **(2026)** [Kubernetes Gateway API Inference Extension](https://gateway-api-inference-extension.sigs.k8s.io) 🌟 - Official Kubernetes SIGs standard for LLM-aware routing, LoRA adapter selection, and KV-cache load balancing.
 - **(2026)** [Docker GenAI and LLM Guides](https://www.docker.com/solutions/docker-for-ai) 🌟 - Official Docker patterns for containerizing LLM stacks, local Model Runner workflows, and Compose agent templates.

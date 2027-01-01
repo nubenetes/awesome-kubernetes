@@ -12,7 +12,6 @@
 - In @ChromeDevTools Network, the Copy menu is powerful for replaying network requests. Copy as Fetch API code, cURL and a Node.js fetch that includes cookie data:
 - [digitalocean.com: How To Debug Node.js with the Built-In Debugger and Chrome DevTools](https://www.digitalocean.com/community/tutorials/how-to-debug-node-js-with-the-built-in-debugger-and-chrome-devtools)
 - [dev.to: My 12 Favorite Chrome Extensions as a Web Developer](https://dev.to/otomer/my-12-favorite-chrome-extensions-as-a-web-developer-56eg)
-- [blog.bitsrc.io: Google Chrome Hidden Features Every Developer Should Know](https://blog.bitsrc.io/google-chrome-experimental-features-for-developers-a9a7cc9d1b30)
 
 <center markdown="1">
 
@@ -22,12 +21,12 @@
 
 ## Firefox DevTools
 
-- [Firefox DevTools](https://firefox-source-docs.mozilla.org/devtools-user/tools_toolbox/index.html)
+- [Firefox DevTools](https://source.firefox.dev/docs/devtools-user/tools_toolbox/index.html)
 - Tip: Firefox has a really nice JSON viewer built in. Transforms JSON files (and API responses) into an easy to browse & search tree.
 
 <center markdown="1">
 
-[![firefox viewer built in](images/firefox_json_viewer_built_in.jpg)](https://firefox-source-docs.mozilla.org/devtools-user/tools_toolbox/index.html)
+[![firefox viewer built in](images/firefox_json_viewer_built_in.jpg)](https://source.firefox.dev/docs/devtools-user/tools_toolbox/index.html)
 
 </center>
 

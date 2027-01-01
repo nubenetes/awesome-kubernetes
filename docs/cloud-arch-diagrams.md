@@ -33,7 +33,7 @@
 - [redhat.com: Design professional enterprise architecture diagrams with this open source tool (diagrams.net)](https://www.redhat.com/en/blog/design-enterprise-architecture-diagrams) Walk step-by-step through creating enterprise architecture diagrams like an expert in this DevConf workshop.
 - [kubernetes.io: Diagram Guide - Mermaid JavaScript library 🌟](https://kubernetes.io/docs/contribute/style/diagram-guide)
 - [mingrammer/diagrams](https://github.com/mingrammer/diagrams) 🎨 Diagram as Code for prototyping cloud system architectures
-    - [navveenbalani.dev: Code To Custom Cloud Architecture Diagrams](https://navveenbalani.dev/index.php/articles/code-to-custom-cloud-architecture-diagrams)
+    - [navveenbalani.dev: Code To Custom Cloud Architecture Diagrams](https://navveenbalani.dev/articles/code-to-custom-cloud-architecture-diagrams)
 - [github.com/dcasati/kubernetes-PlantUML](https://github.com/dcasati/kubernetes-PlantUML) Kubernetes diagrams using VS Code. Kubernetes-PlantUML contains the PlantUML sprites, macros and stereotypes for creating PlantUML diagrams with the Kubernetes components. This work is based on the official Kubernetes Icons Set.
 - [excalidraw.com](https://excalidraw.com)
 - [diagrams.mingrammer.com: Diagram as Code](https://diagrams.mingrammer.com) Diagrams lets you draw the cloud system architecture in Python code.
@@ -62,7 +62,7 @@
 
 - [AWS Architecture Icons](https://aws.amazon.com/architecture/icons) The official AWS icon set for building architecture diagrams
 - [cloudcraft.co](https://www.cloudcraft.co)
-    - [diagrams.net: Use Cloudcraft to export your AWS architecture to a .drawio diagram](https://www.drawio.com/blog/drawio-aws-cloudcraft)
+    - [diagrams.net: Use Cloudcraft to export your AWS architecture to a .drawio diagram](https://www.drawio.com/docs/integrations/drawio-aws-cloudcraft)
 - [hava.io](https://www.hava.io)
 - [draw.io](https://app.diagrams.net)
 - [==Lucidchart==](https://lucid.co/lucidchart)

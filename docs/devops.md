@@ -87,7 +87,7 @@
 - [devopscube.com](https://devopscube.com)
 - [devopszone.info](https://www.devopszone.info)
 - [devopsdigest.com](https://www.devopsdigest.com)
-- [Top 15 DevOps blogs to read and follow](https://www.techtarget.com/it-infrastructure/feature/Top-15-DevOps-blogs-to-read-and-follow)
+- [Top 15 DevOps blogs to read and follow](https://www.techtarget.com/news/Top-15-DevOps-blogs-to-read-and-follow/863574)
 - [devopstips.net](https://devopstips.net)
 - [devopslearners.com](https://devopslearners.com)
 - [orange-quarter.com: Upskill yourself with these 5 DevOps resources](https://orange-quarter.com/upskill-yourself-with-these-5-devops-resources)
@@ -127,7 +127,7 @@
 ## State of DevOps. Google's DevOps Research and Assessment (DORA)
 
 - [cloud.google.com: State of DevOps 2021 🌟](https://cloud.google.com/blog/products/devops-sre/announcing-dora-2021-accelerate-state-of-devops-report) 2021 Accelerate State of DevOps report addresses burnout, team performance
-- [itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps](https://www.techtarget.com/it-strategy/answer/ITPro-Today-Network-Computing-IoT-World-Today-combine-with-TechTarget) The 2021 Accelerate State of DevOps report from Google Cloud’s DORA group provides insight into the best practices of elite development teams. [devops.com: summary 1](https://devops.com/google-dora-report-shows-modest-devops-gains) - [dzone: summary 2](https://dzone.com/articles/googles-state-of-devops-2021-report-what-sres-need)
+- [itprotoday.com: Google DORA Report Details Best Practices to Speed DevOps](https://www.techtarget.com/news/ITPro-Today-Network-Computing-IoT-World-Today-combine-with-TechTarget/846589) The 2021 Accelerate State of DevOps report from Google Cloud’s DORA group provides insight into the best practices of elite development teams. [devops.com: summary 1](https://devops.com/google-dora-report-shows-modest-devops-gains) - [dzone: summary 2](https://dzone.com/articles/googles-state-of-devops-2021-report-what-sres-need)
 
 ## Configuration Drift
 
@@ -171,8 +171,7 @@
 - [DevOps for beginners: Where to start learning and focusing](https://enterprisersproject.com/article/2020/6/devops-beginners-where-start) Where to start with DevOps? Let's explore how to get going with this cross-functional way of working that breaks down walls, improves speed of delivery, and increases experimentation.
 - [contino.io: How to Make Enterprise Container Strategies That Last (Part One) 🌟](https://www.contino.io/insights/how-to-make-enterprise-container-strategies-that-last-part-one)
 - [scaledagileframework.com: DevOps 🌟🌟](https://www.scaledagileframework.com/devops)
-- [containerjournal.com: How the Rise of Containers Will Drive DevOps](https://cloudnativenow.com/topics/cloudnativedevelopment/how-the-rise-of-containers-will-drive-devops)
-- [itprotoday.com: Is the DevOps Model Killing the Developer? In a Word, No](https://www.techtarget.com/it-strategy/answer/ITPro-Today-Network-Computing-IoT-World-Today-combine-with-TechTarget) The rise of the DevOps model means that app environments are moving faster and running on a larger scale than they did a decade ago.
+- [itprotoday.com: Is the DevOps Model Killing the Developer? In a Word, No](https://www.techtarget.com/news/ITPro-Today-Network-Computing-IoT-World-Today-combine-with-TechTarget/846589) The rise of the DevOps model means that app environments are moving faster and running on a larger scale than they did a decade ago.
 - [enterprisersproject.com: 3 DevOps skills IT leaders need for the next normal](https://enterprisersproject.com/article/2020/7/3-devops-skills-it-leaders-need-next-normal)
 - [medium: How to Become a DevOps Engineer in 2020 (Tj Blogumas)](https://medium.com/better-programming/how-to-become-a-devops-engineer-in-2020-7618492a09d8)
 - [medium: How to Become a DevOps Engineer in 2020 (Shane Shown)](https://medium.com/swlh/how-to-become-an-devops-engineer-in-2020-80b8740d5a52)
@@ -181,13 +180,12 @@
 - [Hating code of others](https://statemanagement.substack.com/p/hating-the-code-of-others) We struggle to appreciate the meaning and intent of other people's work because we fail to understand the deeply personal and subjective quality of software development.
 - [BBVA - DevOps: qué es y cómo mejorar los procesos gracias a esta estrategia](https://www.bbva.com/es/innovacion/devops-que-es-y-como-mejorar-los-procesos-gracias-a-esta-estrategia)
 - [dzone: DevOps Guide: Implementing Four-Eyes Principle With Process Automation Tooling](https://dzone.com/articles/devops-guide-implementing-four-eyes-principle-with) With great power comes great responsibility. More and more organisations are moving towards a DevOps based organisational model, putting more and more respon...
-- [cloudsavvyit.com: A Beginner’s Introduction To DevOps Principles](https://www.cloudsavvyit.com/3233/a-beginners-introduction-to-devops-principles)
 - [learnsteps.com: DevOps Interview Question: How will you set up a CI/CD pipeline? 🌟](https://www.learnsteps.com/devops-interview-question-how-will-you-set-up-a-ci-cd-pipeline)
 - [devops.com: Survey Surfaces High Reliance on DevOps to Build and Deploy APIs](https://devops.com/survey-surfaces-high-reliance-on-devops-to-build-and-deploy-apis)
 - [computing.co.uk: CloudBees gets busy with security, visibility and control as DevOps evolves](https://www.computing.co.uk/news/4020521/cloudbees-busy-security-visibility-control-devops-evolves) CEO Sacha Labourey: 'DevOps is a pretty good proxy for what needs to happen in any organisation'
 - [acloudguru.com: 5 Reasons to NOT Move to DevOps 🌟](https://www.pluralsight.com/resources/blog/cloud/5-reasons-to-not-move-to-devops)
 - [forbes: Why No One Understands Agile, SCRUM & DevOps & Why Perfect Technology Abstractions Are Sure To Fail](https://www.forbes.com/sites/steveandriole/2020/10/01/why-no-one-understands-agile-scrum--devops--why-perfect-technology-abstractions-are-sure-to-fail)
-- [github.blog: What is DevOps? A guide to common methods and misconceptions 🌟](https://github.blog/enterprise-software/devops/devops-definition)
+- [github.blog: What is DevOps? A guide to common methods and misconceptions 🌟](https://blog.github.com/enterprise-software/devops/devops-definition)
 - [thenewstack.io: From DevOps to DevApps 🌟](https://thenewstack.io/from-devops-to-devapps)
 - [thenewstack.io: The Future of Ops Careers 🌟🌟](https://thenewstack.io/the-future-of-ops-careers)
 - [cloudtweaks.com: DevOps - Secure & scalable CI/CD pipeline with AWS 🌟](https://cloudtweaks.com/2019/05/devops-secure-and-scalable-ci-cd-pipeline-with-aws) Devops is a union of software development and operations. It is a culture that the company imbibes in the agile development process.
@@ -199,7 +197,7 @@
 - [infoq.com: Puppet Releases Its 2020 State of DevOps Report 🌟](https://www.infoq.com/news/2020/11/2020-devops-report)
 - [informationweek.com: What's Holding DevOps Back?](https://www.informationweek.com/software-services/what-s-holding-devops-back-) DevOps teams are at different stages of maturity. However, there are some common challenges they face along the way.
 - [opensource.com: Create a DevOps culture with open source principles](https://opensource.com/article/20/12/remote-devops) Now that more workforces are remote, DevOps teams can maximize their collaboration and productivity by following open source principles.
-- [github.blog: How to make DevOps your competitive advantage](https://github.blog/enterprise-software/devops/how-to-make-devops-your-competitive-advantage)
+- [github.blog: How to make DevOps your competitive advantage](https://blog.github.com/enterprise-software/devops/how-to-make-devops-your-competitive-advantage)
 - [opensource.com: 3 critical DevOps concepts we explored in 2020 🌟](https://opensource.com/article/20/12/devops) In 2020, Opensource.com's top DevOps articles focused on testing, software methodologies, and the most important part: the people.
 - [sysadmin.prod.acquia-sites.com: 10 container guides for sysadmins](https://sysadmin.prod.acquia-sites.com/sysadmin/container-guides-2020) Containers continue their quest to take over the world, and these 10 articles help you manage this technology.
 - [devops.com: Unlocking Your DevOps Automation Mindset 🌟](https://devops.com/unlocking-your-devops-automation-mindset)
@@ -238,11 +236,10 @@
 - [redhat.com: Tales from the field: A system administrator's guide to IT automation](https://www.redhat.com/en/blog/it-automation-book) Download this collection of short stories about the excitement, frustrations, and challenges associated with learning IT automation.
 - [forbes.com: DevOps: What You Need To Know 🌟](https://www.forbes.com/sites/tomtaulli/2021/07/16/devops-what-you-need-to-know)  The future of DevOps according to CloudBees' CEO: **"no company should re-write code that you can repeat through automation.”**
 - [zdnet.com: Stop calling DevOps teams 'DevOps teams' 🌟🌟](https://www.zdnet.com/article/stop-calling-devops-teams-devops-teams) Latest Puppet survey finds DevOps teams actually have a variety of roles that are more in line with business goals.
-- [puppet.com: The 2021 State of DevOps Report is here! 🌟](https://puppet.com/resources/report/2021-state-of-devops-report)
+- [puppet.com: The 2021 State of DevOps Report is here! 🌟](https://www.puppet.com/resources/state-of-devops-report)
 - [devops.com: Yeah, You’re Doing DevOps](https://devops.com/yeah-youre-doing-devops)
 - [infoq.com: How External IT Providers Can Adopt DevOps Practices 🌟](https://www.infoq.com/news/2021/08/external-IT-providers-devops)
 - [chaossearch.io: 9 Essential DevOps Tools for 2021](https://www.chaossearch.io/blog/essential-devops-tools)
-- [devopsonline.co.uk: The role of Automation in DevOps](https://www.devopsonline.co.uk/the-role-of-automation-in-devops)
 - [sqlshack.com: 6 Reasons why you can’t have DevOps without Test Automation 🌟](https://www.sqlshack.com/6-reasons-why-you-cant-have-devops-without-test-automation)
 - [forbes.com: Who Should Own The Job Of Observability In DevOps?](https://www.forbes.com/councils/forbestechcouncil/2021/09/03/who-should-own-the-job-of-observability-in-devops/?streamIndex=0)
 - [dev.to: DevOps Is Not Automation](https://dev.to/run-x/devops-is-not-automation-2amo)
@@ -255,8 +252,8 @@
 - [dev.to: DEV-OPS](https://dev.to/attaullahshafiq10/dev-ops-59dm)
     - Its a culture, concept, process and approach that merges software requirement gathering, software development, testing, quality assurance, system configurations, product deployment and operations. Organizations building or improving software products are moving towards a DevOps approach where development, testing, security, quality assurance and operations are getting merged within a large team and those technical resources work side by side to achieve higher return on investment
     - DevOps is one of the most broad topics within software dev because it lacks boundaries and limitations. Many technologies, tools, concepts, processes and ideas converge to give a good DevOps pipeline and DevOps process resulting in agile planning, continuous integration, continuous delivery, and high level monitoring of your enterprise level software systems. Hence, devops is not a single role or even a team's work that deals with all the technologies and processes. It a mixture of culture, traditions and process.
-- [==github.blog: 5 DevOps tips to speed up your developer workflow== 🌟](https://github.blog/developer-skills/5-devops-tips-to-speed-up-your-developer-workflow) From learning YAML to scripting with Bash, here are a few simple tips for developers who want to speed up their workflows.
-- [valuecoders.com: Why Should You Adopt DevOps To Deliver Business Value Rapidly?](https://www.valuecoders.com/blog/devops/devops-for-enterprises-growth)
+- [==github.blog: 5 DevOps tips to speed up your developer workflow== 🌟](https://blog.github.com/developer-skills/5-devops-tips-to-speed-up-your-developer-workflow) From learning YAML to scripting with Bash, here are a few simple tips for developers who want to speed up their workflows.
+- [valuecoders.com: Why Should You Adopt DevOps To Deliver Business Value Rapidly?](https://www.valuecoders.com/blog/devops-for-enterprise-growth)
 - [==blog.udemy.com: Becoming a DevOps Engineer: Understanding the Role and Responsibilities==](https://blog.udemy.com/devops-engineer) The title “DevOps Engineer” itself is confusing, and no one can agree on what precisely a DevOps Engineer is (or does). So, for now, let’s list some typical activities you might have in this role:
     - Providing leadership and guidance for reducing the time it takes to deploy a software change.
     - Managing CI (continuous integration) systems and pipelines.
@@ -266,7 +263,7 @@
     - Managing and enhancing logging and monitoring systems.
     - Providing developers with self-service tools for provisioning systems, deploying code, and running tests.
 - [==freecodecamp.org: DevOps Engineering Course for Beginners==](https://www.freecodecamp.org/news/devops-engineering-course-for-beginners)
-- [bmc.com: DevOps Metrics for Optimizing CI/CD Pipelines](https://www.bmc.com/blogs/devops-ci-cd-metrics)
+- [bmc.com: DevOps Metrics for Optimizing CI/CD Pipelines](https://www.bmc.com/resources/topics/devops-ci-cd-metrics.html)
 - [==simform.com: How to Implement DevOps for Enterprise?==](https://www.simform.com/blog/devops-for-enterprise) This blog focuses on how to implement DevOps for enterprise-level organizations.
 - [calcalistech.com: “DevOps is a culture, it's not a job description”](https://www.calcalistech.com/ctechnews/article/s1mlpunf9)
 - [reviewnprep.com: DevOps Basics](https://reviewnprep.com/blog/devops-basics)
@@ -325,7 +322,7 @@
 
 ## Serverless DevOps
 
-- [searchitoperations.techtarget.com: Tips and tools to achieve a serverless DevOps workflow](https://www.techtarget.com/it-infrastructure/tip/Tips-and-tools-to-achieve-a-serverless-DevOps-workflow) Serverless functions bring the benefits of event-driven computing to a CI/CD pipeline -- but to get there, DevOps teams might need to lean heavily on services and tools from the major cloud computing providers.
+- [searchitoperations.techtarget.com: Tips and tools to achieve a serverless DevOps workflow](https://www.techtarget.com/news/Tips-and-tools-to-achieve-a-serverless-DevOps-workflow/865418) Serverless functions bring the benefits of event-driven computing to a CI/CD pipeline -- but to get there, DevOps teams might need to lean heavily on services and tools from the major cloud computing providers.
 
 ## DevOps as a Service (DaaS)
 
@@ -499,7 +496,6 @@ Resolve your software incidents 10x faster
 
 	[![Programmer Move](images/programmer-move.jpg)](https://www.tecmint.com)
 
-	[![DevOps Gene Kim](images/term_devops.jpg)](https://itrevolution.com/author/gene-kim)
 
 	[![DevOps to no ops](images/devops-to-no-ops.jpg)](https://www.dynatrace.com)
 
@@ -511,7 +507,7 @@ Resolve your software incidents 10x faster
 
 	[![DevOps dilbert](images/dilbert_devops.jpg)](https://dilbert.com)
 
-	[![DevOps vs Agile](images/devops_vs_agile.jpg)](https://www.cognizant.com/InsightsWhitepapers/Jumpstarting-DevOps-with-Continuous-Testing-codex1719.pdf)
+	[![DevOps vs Agile](images/devops_vs_agile.jpg)](https://www.cognizant.com/us/en/insights)
 
 	[![DevOps capgemini](images/why_devops_capgemini.png)](https://www.capgemini.com/insights/expert-perspectives)
 

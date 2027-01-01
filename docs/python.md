@@ -62,9 +62,7 @@
 - [Setting up Python on OSX: UPDATED](https://staticnat.com/setting-up-python-on-osx)
 - [Python 3.4 Programming Tutorials - YouTube](https://www.youtube.com/playlist?list=PL6gx4Cwl9DGAcbMi1sH6oAMk4JHw91mC_)
     - [A beginner's guide to web development with Python 2.7 / Django 1.7](https://www.tangowithdjango.com)
-    - [The Bottom-Line Single Main Difference Between Python 2 and 3](https://migrateup.com/main-difference-python-3)
 - [Don't Make Us Say We Told You So: virtualenv for New Pythonistas](https://pyvideo.org/video/3460/dont-make-us-say-we-told-you-so-virtualenv-for)
-- [commandlinefu.com: pip install into current directory without virtualenv](https://www.commandlinefu.com/commands/view/17656/pip-install-into-current-directory-without-virtualenv)
 - [Talk Python To Me Podcast. Episode #36: Python IDEs with the PyCharm team](https://talkpython.fm/episodes/show/36/python-ides-with-the-pycharm-team)
 - [My top 5 ‘new’ Python modules of 2015](https://blog.rtwilson.com/my-top-5-new-python-modules-of-2015)
 - [reddit.com: Modules every python developer should know](https://www.reddit.com/r/Python/comments/3yg2u4/modules_every_python_developer_should_know)
@@ -94,7 +92,7 @@
 - [digitalocean.com: How To Use the Python Map Function 🌟](https://www.digitalocean.com/community/tutorials/how-to-use-the-python-map-function)
 - [thenextweb.com: 6 practical tricks every Python developer should have](https://thenextweb.com/news/6-practical-tricks-every-python-developer-should-have)
 - [digitalocean.com: How To Code in Python 3 🌟](https://www.digitalocean.com/community/tutorial-series/how-to-code-in-python-3)
-- [tryolabs.com: Top 10 Python libraries of 2020](https://tryolabs.com/blog/2020/12/21/top-10-python-libraries-of-2020)
+- [tryolabs.com: Top 10 Python libraries of 2020](https://tryolabs.com/blog/top-10-python-libraries-of-2020)
 - [blog.logrocket.com: Django REST framework alternatives](https://blog.logrocket.com/django-rest-framework-alternatives)
 - [towardsdatascience.com: Unexpected Size of Python Objects in Memory](https://towardsdatascience.com/the-strange-size-of-python-objects-in-memory-ce87bdfbb97f) How much memory does a Python object take on memory?
 - [aigents.co: Data Structures and Python 🌟](https://aigents.co/data-science-blog/coding-tutorial/data-structures-and-python)
@@ -125,7 +123,6 @@
 - [opensource.com: Parse command-line arguments with argparse in Python](https://opensource.com/article/21/8/python-argparse) Use the argparse module to enable options in your Python applications.
 - [tecadmin.net: How To Read, Write & Parse CSV in Python](https://tecadmin.net/read-write-csv-in-python)
 - [freecodecamp.org: Python List Methods – append( ) vs extend( ) in Python Explained with Code Examples](https://www.freecodecamp.org/news/python-list-methods-append-vs-extend)
-- [writersbyte.com: 4 key Python Data Structures every beginner must know](https://writersbyte.com/4-key-python-data-structures-e-very-beginner-must-know)
 - [geeksforgeeks.org: Top 10 Advance Python Concepts That You Must Know](https://www.geeksforgeeks.org/blogs/top-10-advance-python-concepts-that-you-must-know)
 - [freecodecamp.org: Dictionary Comprehension in Python – Explained with Examples 🌟](https://www.freecodecamp.org/news/dictionary-comprehension-in-python-explained-with-examples)
 - [developers.redhat.com: Learn Python: Tutorials and updates from Red Hat experts](https://developers.redhat.com/topics/python) Python is a popular programming language for data science, machine learning, and web development.
@@ -140,7 +137,6 @@
 - [treyhunner.com: How to flatten a list in Python](https://treyhunner.com/2021/11/how-to-flatten-a-list-in-python)
 - [makeuseof.com: 7 Vital Commands to Get Started With Python for Beginners](https://www.makeuseof.com/python-for-beginners)
 - [freecodecamp.org: Python Sets – Explained with Examples](https://www.freecodecamp.org/news/python-set-operations-explained-with-examples)
-- [aigents.co: Pro Python Tips for Data Analysts](https://aigents.co/data-science-blog/coding-tutorial/pro-python-tips-for-data-analysts)
 - [dev.to: Creating a blockchain in 60 lines of Python](https://dev.to/imjoseangel/creating-a-blockchain-in-60-lines-of-python-2hlc)
 - [medium.com: Learn about Exceptions in Python](https://medium.com/@andreas.soularidis/learn-about-exceptions-in-python-fef309f66a78)
 - [towardsdatascience.com: Master Class Inheritance in Python 🌟](https://towardsdatascience.com/master-class-inheritance-in-python-c46bfda63374) Understand Python Inheritance using an intuitive example
@@ -207,11 +203,11 @@
 - [PyWhatKit](https://github.com/Ankit404butfound/PyWhatKit) is a Python library with various helpful features. It's easy-to-use and does not require you to do any additional setup. Currently, it is one of the most popular library for WhatsApp and YouTube automation.
 - [medium.com/@connect.hashblock: Learn how you can create a chatbot in Python](https://medium.com/@connect.hashblock/learn-how-you-can-create-a-chatbot-in-python-da136467309b)
 - [freecodecamp.org: Learn Data Structures and Algorithms – Introduction and Learning Resources](https://www.freecodecamp.org/news/learn-data-structures-and-algorithms)
-- [adicode.ml: Take your web development to next level with these python libraries](https://adicode.ml/python-libraries-for-webdevelopment)
+- [adicode.ml: Take your web development to next level with these python libraries](https://github.com/adi-code)
 - [freecodecamp.org: How to Use PyScript – A Python Frontend Framework 🌟](https://www.freecodecamp.org/news/pyscript-python-front-end-framework) Python is popular for web development, often used on the backend w/ frameworks like Django & Flask. But there's a newer framework called PyScript that lets you use Python on the web with regular HTML.
 - [realpython.com: How to Get a List of All Files in a Directory With Python](https://realpython.com/get-all-files-in-directory-python)
 - [freecodecamp.org: Python For Loop - For i in Range Example](https://www.freecodecamp.org/news/python-for-loop-for-i-in-range-example)
-- [github.blog: Why Python keeps growing, explained](https://github.blog/developer-skills/programming-languages-and-frameworks/why-python-keeps-growing-explained) A deep dive into why more people are using Python than ever, its key use cases, and why it’s still so popular 30-plus years after it was first released.
+- [github.blog: Why Python keeps growing, explained](https://blog.github.com/developer-skills/programming-languages-and-frameworks/why-python-keeps-growing-explained) A deep dive into why more people are using Python than ever, its key use cases, and why it’s still so popular 30-plus years after it was first released.
 - [realpython.com: Evaluate Expressions Dynamically With Python eval() (Overview)](https://realpython.com/videos/python-eval-overview)
 - [realpython.com: Splitting, Concatenating, and Joining Strings in Python Quiz](https://realpython.com/quizzes/python-split-strings)
 - [medium.com/@terminalsandcoffee: Mastering Python: How to Generate a List of Dictionaries for Files in Your Working Directory with One Script](https://medium.com/@terminalsandcoffee/mastering-python-how-to-generate-a-list-of-dictionaries-for-files-in-your-working-directory-with-7cab8b485e69)
@@ -229,7 +225,6 @@
 - [anaconda.com: Why Data Scientists Should Be Excited About Python in Excel](https://www.anaconda.com/blog/why-data-scientists-should-be-excited-about-python-in-excel)
 - [testdriven.io: Clean Code in Python](https://testdriven.io/blog/clean-code-python)
 - [python.plainenglish.io: REST: A Quick Guide to Building Scalable and Flexible Systems Using HTTP](https://python.plainenglish.io/rest-a-quick-guide-to-building-scalable-and-flexible-systems-using-http-62154841eefd?gi=02af2628bebb) The characteristics of a RESTful systems, HTTP methods used to interact with resources, and HTTP status codes.
-- [hub.tinztwins.de: 7 Hidden Python Tips for 2024](https://hub.tinztwins.de/7-hidden-python-tips-for-2024) Boost your work pace and advance your Python expertise
 - [medium.com/bitgrit-data-science-publication: latexify: Writing LaTeX with Python](https://medium.com/bitgrit-data-science-publication/latexify-writing-latex-with-python-6c0fa4b2e9d5) Generate LaTeX expression from Python code.
     - [pypi.org/project/latexify-py](https://pypi.org/project/latexify-py)
 - [freecodecamp.org: How to Build an Online Banking System – Python Object-Oriented Programming Tutorial](https://www.freecodecamp.org/news/how-to-build-an-online-banking-system-python-oop-tutorial)
@@ -246,7 +241,7 @@
 
 ## Thoth
 
-- [Project Thoth](https://thoth-station.ninja) Using Artificial Intelligence to analyse and recommend software stacks for Python applications.
+- [Project Thoth](https://github.com/thoth-station) Using Artificial Intelligence to analyse and recommend software stacks for Python applications.
 - [developers.redhat.com: Thoth prescriptions for resolving Python dependencies](https://developers.redhat.com/articles/2021/09/22/thoth-prescriptions-resolving-python-dependencies) One of Thoth's major offerings is a cloud-based resolver, which examines the packages and libraries requested by an application and determines the best way to resolve them so that they work together in the target environment.
 
 ## Python Books
@@ -262,15 +257,13 @@
 - [realpython.com: Fun With Django's New Postgres Features](https://realpython.com/learning-paths/django-web-development)
 - [realpython.com: Deploying a Django App to AWS Elastic Beanstalk](https://realpython.com/learning-paths/django-web-development)
 - [TaskBuster Django Tutorial, made with Django 1.8 and Python 3](https://www.marinamele.com/taskbuster-django-tutorial)
-- [TDD with Django, from scratch: a beginner's intro to testing and web development](https://www.pyvideo.org/video/3509/tdd-with-django-from-scratch-a-beginners-intro)
+- [TDD with Django, from scratch: a beginner's intro to testing and web development](https://www.youtube.com/watch?v=ZT4v9w2q57A)
 - [Django Development With Docker Compose and Machine](https://realpython.com/learning-paths/django-web-development)
 - [Installing and Configuring Django Web Framework with Virtual Environments in CentOS/Debian](https://www.tecmint.com/install-and-configure-django-web-framework-in-centos-debian-ubuntu)
 - [realpython.com: Development and Deployment of Cookiecutter-Django via Docker](https://realpython.com/learning-paths/django-web-development) A Cookiecutter template for creating production-ready Django projects quickly.
 - [github.com: Django app + RESTful API for automatic billing](https://github.com/silverapp/silver)
 - [CodingEntrepreneurs youtube channel](https://www.youtube.com/user/CodingEntrepreneurs)
     - [Interested in Learn Django 1.9? Check out my free series on YouTube](https://www.youtube.com/playlist?list=PLEsfXFp6DpzQFqfCur9CJ4QnKQTVXUsRy)
-- [Getting Started with Django REST Framework (DRF) and AngularJS (Part 1)](https://engineroom.trackmaven.com/blog/getting-started-drf-angularjs-part-1)
-    - [Getting Started with Django REST Framework (DRF) and AngularJS (Part 2)](https://engineroom.trackmaven.com/blog/getting-started-drf-angularjs-part-2)
     - [Part 2 Supplementary Code](https://github.com/TrackMaven/getting-started-with-drf-angular/tree/part-2)
 - [webcodegeeks.com: Python Django Tutorial](https://www.webcodegeeks.com/python/python-django-tutorial)
 - [digitalocean.com: Building a REST API With Django REST Framework](https://www.digitalocean.com/community/tech-talks/building-a-rest-api-with-django-rest-framework)
@@ -406,7 +399,6 @@
 
 ## Jython
 
-- [Jython is a language that makes it easy to create projects with libraries from Python and Java.](https://www.oraclejavamagazine-digital.com/javamagazine_twitter/20151112?pg=43)
 
 ## Eclipse IDE
 

@@ -29,7 +29,7 @@
 - [cybernews.com: Trouble in paradise: IT professionals unhappy with cloud services](https://cybernews.com/cloud/trouble-in-paradise-it-professionals-unhappy-with-cloud-services) Only 8% of IT professionals surveyed around the globe believe they are getting the most from the cloud. A staggering 76% said they think their company is hitting a 'wall' as many of the daily tools were not designed to unify a multi-cloud, multi-tool world. 73% of the respondents agreed that they'd reached a point where they are struggling with efficiency scaling cloud efforts. Complexities with cloud adoption have increased, meaning that many business units and engineers within an organization decide to find isolated local solutions. That translates to companies having thousands of 'islands of automation' across teams, business units, subsidiaries, and locations. **Close to 63% of respondents said cyber threats specifically targeting cloud services were the main obstacle to cloud adoption.** Unsurprisingly, 60% said that the lack of security solutions protecting cross-platform environments was the critical hindrance for smoother general cloud adoption.
 - [medium.com/adeo-tech: Multi-Cloud Kubernetes Survival Guide 🌟](https://medium.com/adeo-tech/multi-cloud-kubernetes-survival-guide-49eee9aa58e2)
 - [acloudguru.com: Multicloud Fluency: 6 reasons you should learn multiple clouds](https://www.pluralsight.com/resources/blog/cloud/why-learn-multiple-cloud-platforms)
-- [digitalisationworld.com: Multicloud: Two truths and a lie](https://digitalisationworld.com/blogs/57435/multicloud-two-truths-and-a-lie)
+- [digitalisationworld.com: Multicloud: Two truths and a lie](https://digitalinfrastructure.news/blogs/4466-multicloud-two-truths-and-a-lie)
 - [nextgov.com: Why smart multicloud policies are a golden ticket to modernizing IT infrastructure](https://www.nextgov.com/ideas/2023/11/why-smart-multicloud-policies-are-golden-ticket-modernizing-it-infrastructure/392232)
 
 ## Public Cloud Services Comparison
@@ -62,13 +62,12 @@
 ## Kubernetes as a Service
 
 - [Dzone: 5 Hosted Kubernetes Platforms](https://dzone.com/articles/5-hosted-kubernetes-platforms) With the number of services for Kubernetes increasing at a fast pace, we take a look at five such services and compare them.
-- [Pivotal.io: Pivotal Container Service (PKS), owned by VMware](https://pivotal.io/platform/pivotal-container-service) Enterprise-Grade Kubernetes
+- [Pivotal.io: Pivotal Container Service (PKS), owned by VMware](https://www.vmware.com/products/app-platform/tanzu) Enterprise-Grade Kubernetes
 - [Digital Ocean Kubernetes](https://www.digitalocean.com/products/kubernetes)
     - [Digital Ocean pricing](https://www.digitalocean.com/pricing)
 - [AWS Kubernetes pricing](https://aws.amazon.com/es/eks/pricing)
 - [Azure Kubernetes pricing](https://azure.microsoft.com/es-es/pricing/details/kubernetes-service)
 - [Google cloud kubernetes pricing](https://cloud.google.com/kubernetes-engine/pricing)
-- [Rackspace.com: Managed Kubernetes](https://www.rackspace.com/cloud/kubernetes)
 
 ## IoT Cloud
 
@@ -101,7 +100,6 @@
 
 ## Podcasts
 
-- [hablemosdenube.com](https://www.hablemosdenube.com)
 
 ## Images
 

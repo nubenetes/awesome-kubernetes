@@ -40,7 +40,7 @@ AI Engineers route across both proprietary frontier APIs and self-hosted or serv
 | **[Anthropic](https://www.anthropic.com) (Claude)** | Long-context instruction adherence, coding, tool use, MCP native ecosystem | Software engineering agents, document synthesis, deterministic workflows |
 | **[Google DeepMind](https://deepmind.google/technologies/gemini/) (Gemini)** | Massive context windows (1M+ tokens), native multimodal video/audio, Google Search grounding | Full-repo analysis, Cache-Augmented Generation (CAG), multimodal RAG |
 | **[Mistral AI](https://mistral.ai)** | European sovereignty, compact high-efficiency models, code and enterprise deployment | EU-regulated deployments, edge/private VPC inference |
-| **[Meta Llama](https://www.llama.com) / [DeepSeek](https://www.deepseek.com) / [Qwen](https://qwenlm.github.io)** | Open weights (`Apache-2.0` / permissive), self-hostable via `vLLM` / `SGLang`, fine-tunable with LoRA | High-volume 24/7 inference, air-gapped sovereign clusters, specialized distilled models |
+| **[Meta Llama](https://dev.meta.ai) / [DeepSeek](https://www.deepseek.com) / [Qwen](https://qwenlm.github.io)** | Open weights (`Apache-2.0` / permissive), self-hostable via `vLLM` / `SGLang`, fine-tunable with LoRA | High-volume 24/7 inference, air-gapped sovereign clusters, specialized distilled models |
 
 ## Prompt Engineering, Structured Outputs and Defense
 
@@ -63,11 +63,11 @@ While 80%+ of AI applications start with prompting and [RAG](ai-rag-okf.md), **P
 
 ## Curated References and Learning Resources
 
-- **(2026)** [Pydantic Documentation and Validation Guide](https://docs.pydantic.dev) 🌟 - Industry-standard Python type validation and JSON schema generation library powering modern LLM structured outputs.
+- **(2026)** [Pydantic Documentation and Validation Guide](https://pydantic.dev/docs) 🌟 - Industry-standard Python type validation and JSON schema generation library powering modern LLM structured outputs.
 - **(2026)** [FastAPI Official Documentation](https://fastapi.tiangolo.com) 🌟 - High-performance async Python web framework used across production AI APIs, SSE streaming, and microservices.
 - **(2026)** [Hugging Face LLM Course](https://huggingface.co/learn/llm-course/chapter1/1) 🌟 - Free, hands-on curriculum covering Transformers, tokenizers, fine-tuning (`PEFT`/`LoRA`), and model evaluation.
 - **(2026)** [Build a Large Language Model (From Scratch) — Sebastian Raschka](https://github.com/rasbt/LLMs-from-scratch) 🌟 - Step-by-step PyTorch implementation of tokenization, attention, pretraining, and instruction fine-tuning.
-- **(2026)** [Anthropic Prompt Engineering Overview](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview) 🌟 - Official technical guide covering XML structuring, chain-of-thought, tool schemas, and evaluation-driven prompting.
+- **(2026)** [Anthropic Prompt Engineering Overview](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) 🌟 - Official technical guide covering XML structuring, chain-of-thought, tool schemas, and evaluation-driven prompting.
 - **(2026)** [OpenAI Cookbook](https://github.com/openai/openai-cookbook) 🌟 - Canonical collection of production notebooks and guides for structured outputs, embeddings, and reasoning workflows.
 - **(2026)** [PyTorch Official Tutorials](https://pytorch.org/tutorials/) 🌟 - Foundational tensor, autograd, distributed training, and model optimization tutorials.
   - **(2026)** [LLMs-from-Scratch Commit b5b9b92 (Latest 2026 Update)](https://github.com/rasbt/LLMs-from-scratch/commit/b5b9b92639fe58c3469ea5b8298abc4d6d170ee8) 🌟 - Recent December 2026 maintenance and codebase commit in Sebastian Raschka's PyTorch LLMs-from-scratch repository (commit #1,103) supporting first-principles LLM implementation.

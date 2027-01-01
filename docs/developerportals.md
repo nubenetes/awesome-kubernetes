@@ -34,8 +34,6 @@
 
 ## Introduction
 
-- [Layering domains and microservices using API Gateways](https://kislayverma.com/software-architecture/layering-domains-and-microservices-using-api-gateways)
-- [blog.oliverjumpertz.dev: The 10 Most Valuable Lessons I Learned As A Developer](https://blog.oliverjumpertz.dev/the-10-most-valuable-lessons-i-learned-as-a-developer)
 - [genbeta.com: 32.000 desarrolladores responden sobre plataformas y lenguajes de programación: JavaScript, AWS, GitHub y Windows, los más usados](https://www.genbeta.com/desarrollo/32-000-desarrolladores-responden-plataformas-lenguajes-programacion-javascript-aws-github-windows-usados)
 - [github.com/readme/guides: Functional Programming 101](https://github.com/readme/guides/functional-programming-basics)
 - [==medium.com/apache-apisix: 10 most common use cases of an API Gateway==](https://medium.com/apache-apisix/10-most-use-cases-of-an-api-gateway-in-api-led-architecture-f4d7fa160dcf)
@@ -43,16 +41,15 @@
 
 ## HTTPs for Developers
 
-- [howhttps.works](https://howhttps.works)
+- [howhttps.works](https://dnsimple.com/comics/how-https-works)
 - [dev.to: HTTPS for Developers 🌟](https://dev.to/tiangolo/https-for-developers-1774)
 
 ## API Landscape and API Marketplaces
-  - [Cursor AI Fundamentals Course](https://cursor.com/es/learn) - *(Related to ai topic)*
+  - [Cursor AI Fundamentals Course](https://docs.grok.com/build/agents-window/learn) - *(Related to ai topic)*
   - [Extend your coding agent with .NET Skills](https://devblogs.microsoft.com/dotnet/extend-your-coding-agent-with-dotnet-skills) - *(Related to ai topic)*
   - [Claude 101: Free Guides to Master Claude](https://claude101.com) - *(Related to ai topic)*
   - [Public APIs Directory](https://publicapis.io) - *(Related to api topic)*
 
-- [API Landscape](https://www.apidays.co/api-landscape)
 
 ### API Marketplaces
 
@@ -67,8 +64,8 @@
 ### Apis.guru Large Archive of Sample OpenAPI Descriptions
 
 ## API Managers with API Gateways and Developer Portals
-  - [GitHub for Beginners: Getting Started with OSS Contributions](https://github.blog/developer-skills/github/github-for-beginners-getting-started-with-oss-contributions) - *(Related to git topic)*
-  - [GitHub Copilot CLI for Beginners: Getting Started](https://github.blog/ai-and-ml/github-copilot/github-copilot-cli-for-beginners-getting-started-with-github-copilot-cli) - *(Related to ai topic)*
+  - [GitHub for Beginners: Getting Started with OSS Contributions](https://blog.github.com/developer-skills/github/github-for-beginners-getting-started-with-oss-contributions) - *(Related to git topic)*
+  - [GitHub Copilot CLI for Beginners: Getting Started](https://blog.github.com/ai-and-ml/github-copilot/github-copilot-cli-for-beginners-getting-started-with-github-copilot-cli) - *(Related to ai topic)*
   - [Open Source Friday: Spec Kit - What it is, the problems it solves, and how clear specs make collaboration work](https://www.youtube.com/live/2IArMAhkJcE?si=_LlIjakRXHUzERjy) - *(Related to kubernetes-tutorials topic)*
   - [Using Workspaces for AI Changes Across Multiple Repos](https://ettema.dev/posts/ai-multi-repo-workspaces) - *(Related to ai topic)*
   - [Claude Code Best Practice](https://github.com/shanraisshan/claude-code-best-practice) - *(Related to ai-agents-mcp topic)*
@@ -91,7 +88,6 @@
 - [3scale API Manager](https://www.redhat.com/en/technologies/jboss-middleware/3scale)
 - [Red Hat 3scale API Management](https://www.redhat.com/en/technologies/jboss-middleware/3scale)
 - [Red Hat 3Scale API Management @Youtube](https://www.youtube.com/watch?v=kBBBhpKIv9I)
-- [OpenShift Ecosystem: API Management on Red Hat OpenShift with 3scale](https://www.redhat.com/en/blog/openshift-ecosystem-api-management-on-red-hat-openshift-with-3scale)
 - [Adding API Gateway Policies Now Easier With Red Hat 3scale API Management](https://developers.redhat.com/blog/2018/05/30/3scale-api-gateway-policies)
 - [Install Red Hat 3scale and configure tenants with 7 simple commands](https://developers.redhat.com/blog/2019/09/09/install-3scale-multitenant-in-7-commands)
 - [developers.redhat.com: New custom metrics and air gapped (restricted networks) installation in Red Hat 3scale API Management 2.9](https://developers.redhat.com/blog/2020/10/29/new-custom-metrics-and-air-gapped-installation-in-red-hat-3scale-api-management-2-9) The 3scale Operator now fully supports air gapped installation for 3scale API Management on OpenShift. Air gapped or restricted networks are isolated from the Internet and physically isolated from any other network. Secure environments such as government agencies and financial institutions typically require an air gapped installation for Red Hat Integration on OpenShift.
@@ -135,9 +131,8 @@
 
 ### Axway API Manager
 
-- [Axway API Management](https://www.axway.com/en/products/api-management/full-lifecycle-api-management)
+- [Axway API Management](https://blog.axway.com/learning-center/apis/basics/full-lifecycle-api-management)
 - [Axway API Management @Youtube](https://www.youtube.com/channel/UCsRNLDnXvgtz6qsleSlVcqQ)
-- [axway.com/digitize](https://axway.com/digitize)
 
 ### MuleSoft API Manager
 
@@ -146,7 +141,6 @@
 
 ### Gloo Federation API Gateway Management
 
-- [solo.io: [Tutorial] Securing APIs with OIDC Using Keycloak](https://www.solo.io/blog/tutorial-gloo-integration-with-keycloak) how to integrate the Gloo API gateway with Keycloack in Kubernetes
 
 ### Backstage Developer Portal
 
@@ -215,9 +209,7 @@
 - [Wikipedia: PSD2 - the Revised Payment Services Directive](https://en.wikipedia.org/wiki/Payment_Services_Directive)
     - [berlin-group.org: PSD2 Access to Bank Accounts](https://www.berlin-group.org/psd2-access-to-bank-accounts)
 - [openbankingtracker.com](https://www.openbankingtracker.com)
-- [Santander APIs](https://developerhub.santander.com)
 - [BBVA API Market](https://www.bbvaapimarket.com/es)
-- [CaixaBank API Store](https://apistore.caixabank.com)
 - [Deutsche Bank API Program](https://developer.db.com)
 - [TSB API Developer Portal](https://apis.developer.tsb.co.uk)
 - [ING Developer Portal](https://developer.ing.com/openbanking)

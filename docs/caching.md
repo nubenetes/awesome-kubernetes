@@ -96,7 +96,7 @@
 
 - [Nginxconf 2014. When Dynamic Becomes Static:The Next Step in Web Caching Techniques: Wim Godden](https://www.youtube.com/watch?v=OssIuHbgzJY)
 - [Nginx: a caching, thumbnailing, reverse proxying image server? 🌟](https://charlesleifer.com/blog/nginx-a-caching-thumbnailing-reverse-proxying-image-server-)
-- [highscalability.com: Building nginx and Tarantool based services 🌟](https://highscalability.com/blog/2016/2/17/building-nginx-and-tarantool-based-services.html)
+- [highscalability.com: Building nginx and Tarantool based services 🌟](https://highscalability.com/building-nginx-and-tarantool-based-services)
 
 ## Tau Git-Native CDN PaaS
 

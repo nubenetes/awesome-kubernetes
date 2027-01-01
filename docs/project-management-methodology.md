@@ -51,7 +51,7 @@
 
 </center>
 
-> **Post-Scrum, Kanban Flow &amp; AI-Agent Role Evolution Across Software, DevOps, SRE &amp; IaC (2025–2026)**: Grounded in [Javier Garzás's analysis (`Scrum ya tiene sustitutos`)](https://javiergarzas.com/scrum-ya-tiene-sustitutos-metodologias-de-ia) ([`@javiergarzas`](https://www.youtube.com/@javiergarzas)), **[The Kanban Guide](https://kanbanguides.org/english/)** ([ProKanban](https://prokanban.org/), [Kanban vs. Scrum](https://www.atlassian.com/agile/kanban/kanban-vs-scrum)), [AWS AI-DLC (`Bolts` &amp; `Mob Elaboration`)](https://aws.amazon.com/blogs/devops/ai-driven-development-life-cycle/) ([`awslabs/aidlc-workflows`](https://github.com/awslabs/aidlc-workflows)), [Anthropic AI-Native SDLC](https://www.anthropic.com/engineering/building-effective-agents) ([Context Engineering](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)), **[Spec-Driven Development (`SDD`)](https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html)** ([Thoughtworks Tech Radar](https://www.thoughtworks.com/radar/techniques/spec-driven-development), [GitHub Spec Kit](https://github.com/github/spec-kit), [AWS Kiro](https://kiro.dev/) + [EARS](https://alistairmavin.com/ears/), [OpenSpec](https://github.com/Fission-AI/OpenSpec), [Tessl](https://tessl.io/)), and [DORA 2025 research](https://dora.dev/research/2025/). While rigid 2-week [Scrum](https://scrumguides.org/scrum-guide.html) sprints break under hour-long AI agent PRs and unplanned ops work, **Kanban continuous pull + strict WIP limits (`2–3`) on `Spec`, `PR`, and `.tfplan` Review** pair naturally with **[OpenGitOps](https://opengitops.dev/)** ([Argo CD](https://argo-cd.readthedocs.io/en/stable/), [Flux](https://fluxcd.io/flux/)), **[Google SRE](https://sre.google/sre-book/table-of-contents/)** ([eliminating toil](https://sre.google/sre-book/eliminating-toil/) &amp; [Error Budgets](https://sre.google/workbook/error-budget-policy/)), and **IaC policy gates** ([Terraform](https://developer.hashicorp.com/terraform/docs)/[OpenTofu](https://opentofu.org/docs/)/[Crossplane](https://docs.crossplane.io/latest/) + [Checkov](https://www.checkov.io/)/[Trivy](https://trivy.dev/)/[OPA](https://www.openpolicyagent.org/docs/latest/)/[Kyverno](https://kyverno.io/docs/introduction/)) alongside [`AGENTS.md`](https://agents.md/), [`SKILL.md`](https://agentskills.io/), [`MCP`](https://modelcontextprotocol.io/introduction), [Promptfoo](https://www.promptfoo.dev/docs/intro/), [DeepEval](https://docs.confident-ai.com/), [Backstage](https://backstage.io/docs/overview/what-is-backstage/), and [OpenCost](https://www.opencost.io/docs/).
+> **Post-Scrum, Kanban Flow &amp; AI-Agent Role Evolution Across Software, DevOps, SRE &amp; IaC (2025–2026)**: Grounded in [Javier Garzás's analysis (`Scrum ya tiene sustitutos`)](https://javiergarzas.com/2026/11/scrum-ya-tiene-sustitutos-metodologias-de-ia.html) ([`@javiergarzas`](https://www.youtube.com/@javiergarzas)), **[The Kanban Guide](https://kanbanguides.org/english/)** ([ProKanban](https://prokanban.org/), [Kanban vs. Scrum](https://www.atlassian.com/agile/kanban/kanban-vs-scrum)), [AWS AI-DLC (`Bolts` &amp; `Mob Elaboration`)](https://aws.amazon.com/blogs/devops/ai-driven-development-life-cycle/) ([`awslabs/aidlc-workflows`](https://github.com/awslabs/aidlc-workflows)), [Anthropic AI-Native SDLC](https://www.anthropic.com/engineering/building-effective-agents) ([Context Engineering](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)), **[Spec-Driven Development (`SDD`)](https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html)** ([Thoughtworks Tech Radar](https://www.thoughtworks.com/radar/techniques/spec-driven-development), [GitHub Spec Kit](https://github.com/github/spec-kit), [AWS Kiro](https://kiro.dev/) + [EARS](https://alistairmavin.com/ears/), [OpenSpec](https://github.com/Fission-AI/OpenSpec), [Tessl](https://tessl.io/)), and [DORA 2025 research](https://dora.dev/research/2025/). While rigid 2-week [Scrum](https://scrumguides.org/scrum-guide.html) sprints break under hour-long AI agent PRs and unplanned ops work, **Kanban continuous pull + strict WIP limits (`2–3`) on `Spec`, `PR`, and `.tfplan` Review** pair naturally with **[OpenGitOps](https://opengitops.dev/)** ([Argo CD](https://argo-cd.readthedocs.io/en/stable/), [Flux](https://fluxcd.io/flux/)), **[Google SRE](https://sre.google/sre-book/table-of-contents/)** ([eliminating toil](https://sre.google/sre-book/eliminating-toil/) &amp; [Error Budgets](https://sre.google/workbook/error-budget-policy/)), and **IaC policy gates** ([Terraform](https://developer.hashicorp.com/terraform/docs)/[OpenTofu](https://opentofu.org/docs/)/[Crossplane](https://docs.crossplane.io/latest/) + [Checkov](https://www.checkov.io/)/[Trivy](https://trivy.dev/)/[OPA](https://www.openpolicyagent.org/docslatest/)/[Kyverno](https://kyverno.io/docs/introduction/)) alongside [`AGENTS.md`](https://agents.md/), [`SKILL.md`](https://agentskills.io/), [`MCP`](https://modelcontextprotocol.io/introduction), [Promptfoo](https://www.promptfoo.dev/docs/intro/), [DeepEval](https://docs.confident-ai.com/), [Backstage](https://backstage.io/docs/overview/what-is-backstage/), and [OpenCost](https://www.opencost.io/docs/).
 >
 > **The 2027 AI Product Manager Update (9 Core Capabilities &amp; 3 Converging Roles)**: Complemented by [Javier Garzás's 2027 AI-PM analysis (`YouTube ES`)](https://www.youtube.com/watch?v=5eXJgkE77w4), his [66-posting AI-PM Competency Radar (`Strategy · Building · Technology · Quality · Business · People`)](https://javiergarzas.com/radar-ia-product-manager), and *[Methodologies After Scrum](https://javiergarzas.com/metodologias-despues-de-scrum)* alongside [Sonar (`State of Code 2026`: `42% -> 65%` AI code)](https://www.sonarsource.com/), [Anthropic Research (`~80%` human-wait bottleneck &amp; `44/100` non-coding Claude Code sessions)](https://www.anthropic.com/research), Meta/Reuters (`+220%` code diffs vs. `+36%` user impact), [Nielsen Norman Group Synthetic Users guardrails](https://www.nngroup.com/articles/synthetic-users/), [Lenny's Newsletter](https://www.lennysnewsletter.com/), and [TrueUp](https://www.trueup.io/). Details the 9 market-demanded capabilities — **AI Evals, Classic + Synthetic Discovery, Post-Scrum (`SDD`/Kanban/`E2AD`), Human + Agent Coordination, [Claude Code](https://docs.anthropic.com/en/docs/claude-code/overview)/[Codex](https://openai.com/codex/)/[Cursor](https://cursor.com/) beyond coding, the 3 converging roles (`AI-PM`, `AI Engineer`, `Forward Deployed Engineer / FDE`), Strategy/Roadmap prioritization, Peer AI Guilds, and Direct Hands-On Prototyping** — in the [V2 Project Management Blueprint](/project-management-methodology/#the-2027-ai-product-manager-9-core-capabilities-and-the-3-converging-roles).
 >
@@ -68,14 +68,12 @@
 - [dzone: Project Management Methodology: A Beginner's Guide](https://dzone.com/articles/best-emerging-project-management-methodologies-in) Using a specific methodology can help a Project Manager steer a project in the right direction and work in a structured manner.
 - [dzone: A Complete Guide to the Project Management Lifecycle](https://dzone.com/articles/a-complete-guide-to-project-management-life-cycle) If you know about the product management lifecycle but aren't familiar with each of its phases, take a look at how they break down.
 - [dzone: Top 40 Project Management Terms and Concepts of 2019](https://dzone.com/articles/top-40-project-management-terms-and-concepts-of-20)
-- [blog.scrumstudy.com: Scrum and Kanban, alike or different?](https://blog.scrumstudy.com/scrum-and-kanban-alike-or-different-2)
 - [scrum.org: What Happens To The Sprint Backlog Items That Are Not Done?](https://www.scrum.org/resources/blog/vlog-what-happens-sprint-backlog-items-are-not-done)
 - [cio.com: Agile vs. waterfall: Project methodologies compared](https://www.cio.com/article/194093/agile-vs-waterfall-project-methodologies-compared.html) Agile and waterfall each offer unique benefits and drawbacks. Here are the pros and cons of each method, and how to know which is right for your organization’s projects.
 - [scrum.org: Make Sure You Don’t Build High Performing Teams Just to Deliver Wrong Things Faster](https://www.scrum.org/resources/blog/make-sure-you-dont-build-high-performing-teams-just-deliver-wrong-things-faster)
 - [enterprisersproject.com: Scrum and Kanban: 3 realities CIOs should know](https://enterprisersproject.com/article/2020/10/scrum-kanban-3-realities-cios) Agile methodologies can make all the difference in your digital transformation, but successful adoption requires culture change. Consider this expert advice on scrum and Kanban.
 - [forbes.com: Explaining Agile 🌟](https://www.forbes.com/sites/stevedenning/2016/09/08/explaining-agile)
 - [scrum.org: Minimum Viable Product Considered Harmful 🌟](https://www.scrum.org/resources/blog/minimum-viable-product-considered-harmful)
-- [agilecheetah.com: Why So Many Developers are Fed Up with Agile](https://agilecheetah.com/why-so-many-developers-are-fed-up-with-agile-pt-3)
 - [age-of-product.com: Scrum 2021: Getting You Started as Scrum Master or Product Owner](https://age-of-product.com/scrum-2021)
 - [scrum.org: Scrum 2021: Getting You Started as Scrum Master or Product Owner](https://www.scrum.org/resources/blog/scrum-2021-getting-you-started-scrum-master-or-product-owner)
 - [scrum.org: Kanban Guide for Scrum Teams](https://www.scrum.org/resources/kanban-guide-scrum-teams) The Kanban Guide for Scrum Teams helps you add professional flow concepts to improve your value delivery.
@@ -90,7 +88,6 @@
 - [carlos-piqueres.medium.com: Product Backlog vs Sprint Backlog](https://carlos-piqueres.medium.com/product-backlog-vs-sprint-backlog-c951f972e979)
 - [skamille.medium.com: How New Managers Fail Individual Contributors](https://skamille.medium.com/how-new-managers-fail-individual-contributors-839a13bda1c5)
 - [blog.pragmaticengineer.com: How Big Tech Runs Tech Projects and the Curious Absence of Scrum](https://blog.pragmaticengineer.com/project-management-at-big-tech)
-- [acumen.io: Can Kanban scale for teams of over 50 developers? When should you consider moving to Scrum?](https://www.acumen.io/blog/can-kanban-scale-for-teams-of-over-50-developers-when-should-you-consider-moving-to-scrum)
 - [infoq.com: Better Metrics for Building High Performance Teams](https://www.infoq.com/articles/better-metrics-team-performance)
 - [==noidea.dog/glue: Being Glue==](https://www.noidea.dog/glue)
 - [hbr.org: The Real Value of Middle Managers](https://hbr.org/2021/06/the-real-value-of-middle-managers)
@@ -119,7 +116,7 @@
 - [betterprogramming.pub: The Importance of Code Ownership 🌟](https://betterprogramming.pub/the-underestimated-importance-of-clear-code-ownership-baed758e47b8) Well-owned code is well-maintained code
 - [infoworld.com: What to do when your devops team is downsized](https://www.infoworld.com/article/2337651/what-to-do-when-your-devops-team-is-downsized.html) Five tips to help you manage the emotional and practical repercussions when colleagues are let go.
 - [bootcamp.uxdesign.cc: A quick win to prepare for every meeting using templates](https://bootcamp.uxdesign.cc/a-quick-win-to-prepare-for-every-meeting-using-templates-d2359c849433)
-- [huryn.substack.com: 3 Ways to Create 10X Better Product Roadmaps](https://huryn.substack.com/p/3-ways-to-create-10x-better-product)
+- [huryn.substack.com: 3 Ways to Create 10X Better Product Roadmaps](https://www.productcompass.pm/p/3-ways-to-create-10x-better-product)
 - [jchyip.medium.com: My critique of “the Spotify Model”: Part 1](https://jchyip.medium.com/my-critique-of-the-spotify-model-part-1-197d335ef7af)
 - [hbr.org: How to Give Tough Feedback That Helps People Grow](https://hbr.org/2015/08/how-to-give-tough-feedback-that-helps-people-grow)
 - [medium.com/@tom-neal: CTO Checklist](https://medium.com/@tom-neal/cto-checklist-1a2ef3d6502)
@@ -178,7 +175,6 @@
 - [visual-paradigm.com: Scrum vs Waterfall vs Agile vs Lean vs Kanban](https://www.visual-paradigm.com/scrum/scrum-vs-waterfall-vs-agile-vs-lean-vs-kanban)
 - [What's the Difference? Agile vs Scrum vs Waterfall vs Kanban](https://www.smartsheet.com/agile-vs-scrum-vs-waterfall-vs-kanban)
 - [lucidchart.com: Agile vs. Waterfall vs. Kanban vs. Scrum: What’s the Difference?](https://lucid.co/blog/agile-vs-waterfall-vs-kanban-vs-scrum)
-- [rethinkagile.org: 5 reasons why Agile is better than Waterfall](https://www.rethinkagile.org/post/5-reasons-why-agile-is-better-than-waterfall)
 
 ### Waterfall vs Agile
 
@@ -211,7 +207,6 @@
 ## MVP Minimum Viable Product
 
 - [Minimum Viable Product](https://en.wikipedia.org/wiki/Minimum_viable_product)
-- [gazafatonarioit.com: Entiende el MVP (Producto Mínimo Viable) y por qué prefiero Producto que se pueda probar, utilizar y adorar más temprano](https://www.gazafatonarioit.com/2020/09/entiende-el-mvp-producto-minimo-viable.html)
 - [blog.hubspot.es: MVP: 3 pasos para desarrollar un Producto mínimo viable](https://blog.hubspot.es/sales/producto-minimo-viable)
 - [bloo.media: Producto Mínimo Viable ¿Qué es y cómo crearlo?](https://bloo.media/blog/producto-minimo-viable-mvp)
 - [blog.asmartbear.com: I hate MVPs. So do your customers. Make it SLC instead 🌟](https://blog.asmartbear.com/slc.html)
@@ -235,8 +230,6 @@
 
 - [en.wikipedia.org: Kiss up kick down](https://en.wikipedia.org/wiki/Kiss_up_kick_down)
 - [lavanguardia.com: Los estilos de liderazgo más apreciados por los empleados](https://www.lavanguardia.com/vivo/20211113/7856878/cualidades-mas-valoran-empleados-jefe-pmv.html)
-- [businessinsider.es: "Estoy atrapado en unos hábitos poco saludables y me siento abrumado por todo lo que tengo que hacer, ¿cómo puedo aprender a decir no?"](https://www.businessinsider.es/desarrollo-profesional/tan-dificil-decir-no-jefe-965459)
-- [businessinsider.es: Así es como tu educación te ha moldeado sutilmente para que nunca consigas ascender en el trabajo](https://www.businessinsider.es/desarrollo-profesional/razon-nunca-consigues-ascender-trabajo-conseguir-mejor-sueldo-970737)
 - [euroresidentes.com: La intimidación verbal en la empresa](https://www.euroresidentes.com/empresa/exito-empresarial/la-intimidacin-verbal-en-la-empresa)
 - [isprox.com: 16 Estilos de liderazgo: ¿cuál es más efectivo?](https://isprox.com/es/16-estilos-liderazgo-cual-es-mas-efectivo)
 
@@ -275,7 +268,7 @@
 
 	![scrum vs kanban](images/scrum_vs_kanban.jfif)
 
-	[![burnout](images/burnout.jfif)](https://puppet.com/resources/report/2015-state-devops-report)
+	[![burnout](images/burnout.jfif)](https://www.puppet.com/resources/history-of-devops-reports)
 
 	[![promotion driven development](images/promotions_at_big_tech.jfif)](https://www.reddit.com/r/ExperiencedDevs/comments/pw6vuv/promotion_driven_development)
 
