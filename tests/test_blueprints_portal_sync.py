@@ -224,15 +224,21 @@ class TestBlueprintsPortalSync(unittest.TestCase):
         for tnum in range(1, 9):
             self.assertIn(f'/blueprints/?track={tnum}', overrides_html)
 
-        # Verify Start-Here numbered track items 1..7 match actual per-track counts.
+        # Verify Start-Here 2x4 track cards match actual per-track counts and list all blueprints.
         start_here = self.index_md.split("## Visual Architecture Blueprints: Start Here and Track Guide", 1)[1].split(
             "## Foundations, Kubernetes and Multi-Cloud Security", 1
         )[0]
-        listed_tracks = re.findall(r"^(\d+)\.\s+\*\*\[([^\]]+)\]\(#([^)]+)\)\*\*\s+\(`(\d+)`\s+blueprints\)", start_here, re.MULTILINE)
+        listed_tracks = re.findall(
+            r'<article class="nb-start-track" data-start-track="(\d+)">.*?'
+            r'<a class="nb-start-track__title" href="#([^"]+)">([^<]+)</a>.*?'
+            r'data-start-track-count="\d+">(\d+)\s+blueprints</span>',
+            start_here,
+            re.DOTALL,
+        )
         self.assertEqual(len(listed_tracks), len(track_counts))
         index_slugs = _extract_heading_slugs(self.index_md)
         listed_sum = 0
-        for idx_str, _label, anchor, count_str in listed_tracks:
+        for idx_str, anchor, _label, count_str in listed_tracks:
             track_num = int(idx_str)
             track_cnt = int(count_str)
             self.assertIn(anchor, index_slugs, f"Track {track_num} anchor #{anchor} missing from index.md")
@@ -240,19 +246,43 @@ class TestBlueprintsPortalSync(unittest.TestCase):
             listed_sum += track_cnt
         self.assertEqual(listed_sum, total)
 
+        # Ensure every blueprint appears as a clickable <li> link inside track drawers, with no h2/h3/h4 tags.
+        drawer_blocks = re.findall(
+            r'<details class="nb-start-track__details">(.*?)</details>',
+            start_here,
+            re.DOTALL,
+        )
+        self.assertEqual(len(drawer_blocks), len(track_counts))
+        drawer_li_count = sum(len(re.findall(r'<li><a href="[^"]+">', blk)) for blk in drawer_blocks)
+        self.assertEqual(drawer_li_count, total)
+        tracks_wrap = start_here.split('<div class="nb-start-tracks-wrap"', 1)[1].split('<div class="nb-role-paths"', 1)[0]
+        role_paths = start_here.split('<div class="nb-role-paths"', 1)[1].split('*Navigation Tip:*', 1)[0]
+        self.assertIsNone(re.search(r"<h[2-4]\b", tracks_wrap + role_paths, re.IGNORECASE))
+
+        # Verify dynamic Quick Decision Matrix count matches actual table rows.
+        m_dm = re.search(r"Quick Decision Matrix:.*?\((\d+)\s+Real Scenarios\)", start_here)
+        self.assertIsNotNone(m_dm, "Quick Decision Matrix dynamic scenario count missing")
+        dm_rows = len(re.findall(r"(?m)^\| \*\*", start_here.split("Quick Decision Matrix:", 1)[1]))
+        self.assertEqual(int(m_dm.group(1)), dm_rows)
+
     def test_start_here_and_decision_matrix_anchors_resolve(self) -> None:
-        """Every internal #anchor and cross-page /<slug>/#<frag> link in Start Here and Decision Matrix resolves."""
+        """Every internal #anchor and cross-page /<slug>/#<frag> link (MD or HTML) in Start Here resolves."""
         start_here = self.index_md.split("## Visual Architecture Blueprints: Start Here and Track Guide", 1)[1].split(
             "## Foundations, Kubernetes and Multi-Cloud Security", 1
         )[0]
         index_slugs = _extract_heading_slugs(self.index_md)
-        broken = [m.group(1) for m in re.finditer(r"\]\(#([^)]+)\)", start_here) if m.group(1) not in index_slugs]
+        internal_refs = [m.group(1) for m in re.finditer(r"\]\(#([^)\s]+)\)", start_here)]
+        internal_refs.extend(m.group(1) for m in re.finditer(r'href="#([^"\s]+)"', start_here))
+        broken = [ref for ref in internal_refs if ref not in index_slugs]
         self.assertEqual(broken, [], f"Broken internal Start-Here / Decision Matrix anchors: {broken}")
 
         page_slugs_cache: dict[str, set[str]] = {}
         broken_cross: list[str] = []
-        for m in re.finditer(r"\]\(/([A-Za-z0-9_-]+)/#([^)\s]+)\)", start_here):
-            slug, frag = m.group(1), m.group(2)
+        cross_refs = [(m.group(1), m.group(2)) for m in re.finditer(r"\]\(/([A-Za-z0-9_-]+)/#([^)\s]+)\)", start_here)]
+        cross_refs.extend(
+            (m.group(1), m.group(2)) for m in re.finditer(r'href="/([A-Za-z0-9_-]+)/#([^"\s]+)"', start_here)
+        )
+        for slug, frag in cross_refs:
             md_path = os.path.join(V2_DIR, f"{slug}.md")
             if not os.path.isfile(md_path):
                 broken_cross.append(f"/{slug}/#{frag} (missing page)")

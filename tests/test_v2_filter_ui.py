@@ -2669,6 +2669,111 @@ console.log(JSON.stringify({ k8s: runV1("/v1/kubernetes/"), chef: runV1("/v1/che
         self.assertTrue(res["bpBtnActive"])
         self.assertFalse(res["bpGuideActive"])
 
+    def test_wave6_start_here_tracks_toggle_and_decision_matrix_filter(self) -> None:
+        """Wave 6: Expand/Collapse all tracks toggle stays synced, and Quick Decision Matrix filters live."""
+        html_fixture = """
+        <div class="nb-start-tracks-wrap">
+          <div class="nb-start-tracks-bar">
+            <button type="button" id="nb-start-tracks-toggle" aria-expanded="false">Expand all 2 tracks</button>
+          </div>
+          <div class="nb-start-tracks-grid">
+            <article class="nb-start-track" data-start-track="1">
+              <details class="nb-start-track__details"><summary>Browse 1</summary><ul><li><a href="#a">A</a></li></ul></details>
+            </article>
+            <article class="nb-start-track" data-start-track="2">
+              <details class="nb-start-track__details"><summary>Browse 2</summary><ul><li><a href="#b">B</a></li></ul></details>
+            </article>
+          </div>
+        </div>
+        <details class="devops-stack-details">
+          <summary>Quick Decision Matrix</summary>
+          <div id="nb-dm-controls">
+            <input id="nb-dm-search" type="search" />
+            <button type="button" id="nb-dm-clear" hidden>&times;</button>
+            <span id="nb-dm-status">Showing <strong>3</strong> of 3 scenarios</span>
+            <button type="button" id="nb-dm-reset" hidden>Reset</button>
+          </div>
+          <p id="nb-dm-empty" hidden>No matches</p>
+          <table>
+            <tbody>
+              <tr><td>Exiting VMware vSphere 8</td><td>OCP Virt</td><td>Plan MTV migration</td></tr>
+              <tr><td>RAG demo fails security</td><td>AWS RAG</td><td>Hybrid retrieval evals</td></tr>
+              <tr><td>Azure Feb 2027 price hikes</td><td>Azure FinOps</td><td>Resize retiring VMs</td></tr>
+            </tbody>
+          </table>
+        </details>
+        """
+        res = self._run_node_harness(
+            """
+            const { doc } = createEnv("https://nubenetes.com/", """ + json.dumps(html_fixture) + """);
+            const toggle = doc.getElementById("nb-start-tracks-toggle");
+            const dList = doc.querySelector(".nb-start-tracks-wrap").querySelectorAll("details");
+
+            // Expand all
+            toggle.click();
+            const expandedAll = dList.every(d => d.open);
+            const expandedLabel = toggle.textContent;
+            const expandedAria = toggle.getAttribute("aria-expanded");
+
+            // Manually closing one track resets toggle label to Expand
+            dList[0].open = false;
+            dList[0].dispatchEvent({ type: "toggle" });
+            const partialLabel = toggle.textContent;
+            const partialAria = toggle.getAttribute("aria-expanded");
+
+            // Decision Matrix filter
+            const dmInput = doc.getElementById("nb-dm-search");
+            const dmRows = doc.querySelector("tbody").querySelectorAll("tr");
+            const dmStatus = doc.getElementById("nb-dm-status");
+            const dmEmpty = doc.getElementById("nb-dm-empty");
+            const dmClear = doc.getElementById("nb-dm-clear");
+            const dmReset = doc.getElementById("nb-dm-reset");
+
+            dmInput.value = "vmware";
+            dmInput.dispatchEvent({ type: "input" });
+            const hitVisible = dmRows.filter(r => !r.hidden).length;
+            const hitStatus = dmStatus.textContent;
+            const clearShown = !dmClear.hidden && !dmReset.hidden;
+
+            dmInput.value = "nonexistent-xyz";
+            dmInput.dispatchEvent({ type: "input" });
+            const zeroVisible = dmRows.filter(r => !r.hidden).length;
+            const emptyShown = !dmEmpty.hidden;
+
+            // Escape clears filter
+            dmInput.dispatchEvent({ type: "keydown", key: "Escape", preventDefault() {} });
+            const escVisible = dmRows.filter(r => !r.hidden).length;
+            const escEmptyHidden = dmEmpty.hidden;
+
+            // Reset button also clears
+            dmInput.value = "azure";
+            dmInput.dispatchEvent({ type: "input" });
+            const azureVisible = dmRows.filter(r => !r.hidden).length;
+            dmReset.click();
+            const resetVisible = dmRows.filter(r => !r.hidden).length;
+
+            return {
+              expandedAll, expandedLabel, expandedAria, partialLabel, partialAria,
+              hitVisible, hitStatus, clearShown, zeroVisible, emptyShown,
+              escVisible, escEmptyHidden, azureVisible, resetVisible
+            };
+            """
+        )
+        self.assertTrue(res["expandedAll"])
+        self.assertEqual(res["expandedLabel"], "Collapse all 2 tracks")
+        self.assertEqual(res["expandedAria"], "true")
+        self.assertEqual(res["partialLabel"], "Expand all 2 tracks")
+        self.assertEqual(res["partialAria"], "false")
+        self.assertEqual(res["hitVisible"], 1)
+        self.assertIn("1", res["hitStatus"])
+        self.assertTrue(res["clearShown"])
+        self.assertEqual(res["zeroVisible"], 0)
+        self.assertTrue(res["emptyShown"])
+        self.assertEqual(res["escVisible"], 3)
+        self.assertTrue(res["escEmptyHidden"])
+        self.assertEqual(res["azureVisible"], 1)
+        self.assertEqual(res["resetVisible"], 3)
+
 
 if __name__ == "__main__":
     unittest.main()
