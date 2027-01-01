@@ -76,6 +76,55 @@ reset max-width with the following CSS: */
   filter: invert(1) brightness(1.2);
 }
 
+/* Contextual V1 Archive -> V2 Elite Portal Hub Bridge */
+.nb-v1-v2-bridge {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  margin: 0.75rem 0 1.25rem;
+  padding: 0.6rem 0.9rem;
+  border-radius: 8px;
+  border: 1px solid rgba(14, 165, 233, 0.35);
+  background: rgba(14, 165, 233, 0.08);
+  font-size: 0.8rem;
+  line-height: 1.4;
+}
+
+[data-md-color-scheme="slate"] .nb-v1-v2-bridge {
+  border-color: rgba(56, 189, 248, 0.4);
+  background: rgba(14, 165, 233, 0.12);
+}
+
+.nb-v1-v2-bridge__btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.32rem 0.72rem;
+  border-radius: 6px;
+  background: #0284c7;
+  color: #ffffff !important;
+  font-weight: 600;
+  font-size: 0.76rem;
+  text-decoration: none !important;
+  white-space: nowrap;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.nb-v1-v2-bridge__btn:hover {
+  background: #0369a1;
+  transform: translateY(-1px);
+}
+
+[data-md-color-scheme="slate"] .nb-v1-v2-bridge__btn {
+  background: #0ea5e9;
+  color: #082f49 !important;
+}
+
+[data-md-color-scheme="slate"] .nb-v1-v2-bridge__btn:hover {
+  background: #38bdf8;
+}
+
 
 
 

@@ -36,6 +36,22 @@ description: "AI-curated, high-density Cloud Native & Kubernetes portal: Enterpr
   </a>
 </div>
 
+<div class="nb-hero-omnisearch" role="search" aria-label="Portal quick search" markdown="0">
+  <button type="button" id="nb-hero-search-trigger" class="nb-hero-omnisearch__trigger" aria-label="Open global search across all Nubenetes hubs">
+    <span class="nb-hero-omnisearch__icon" aria-hidden="true">🔍</span>
+    <span class="nb-hero-omnisearch__placeholder">Search 18,296 curated resources, 133 blueprints &amp; videos…</span>
+    <kbd class="nb-hero-omnisearch__kbd" aria-hidden="true">⌘K</kbd>
+  </button>
+  <div class="nb-hero-omnisearch__chips" aria-label="Popular searches">
+    <span class="nb-hero-omnisearch__hint">Quick jump:</span>
+    <button type="button" class="nb-hero-omnisearch__chip" data-hero-q="MCP">MCP</button>
+    <button type="button" class="nb-hero-omnisearch__chip" data-hero-q="eBPF">eBPF</button>
+    <button type="button" class="nb-hero-omnisearch__chip" data-hero-q="OpenShift 5">OpenShift 5</button>
+    <button type="button" class="nb-hero-omnisearch__chip" data-hero-q="Cilium">Cilium</button>
+    <button type="button" class="nb-hero-omnisearch__chip" data-hero-q="FinOps">FinOps</button>
+  </div>
+</div>
+
 ## Explore the Ecosystem
 
 <div class="hero-badge-row">
