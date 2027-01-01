@@ -210,11 +210,16 @@
     }
 
     function getConfiguredEndpoint() {
-        var override = safeStorageGet("nb_advisor_endpoint");
-        if (override && isSafeUrl(override)) return override;
+        safeStorageSet("nb_advisor_endpoint", "");
         var meta = readMeta("nb-advisor-endpoint", "");
         if (meta && isSafeUrl(meta)) return meta;
         return "";
+    }
+
+    function resolveActiveMode() {
+        if (getByokKey()) return "byok";
+        if (getConfiguredEndpoint()) return "edge";
+        return "local";
     }
 
     function getMaxMonthlyEur() {
@@ -1490,6 +1495,26 @@
                 state.els.messages.scrollTop = state.els.messages.scrollHeight;
             };
 
+            if (byokKey) {
+                return streamFromByokGemini(byokKey, query, ctx, function (delta) {
+                    var liveParsed = extractDynamicFollowups(delta);
+                    renderSafeMarkdownInto(narrativeEl, liveParsed.cleanMarkdown);
+                    state.els.messages.scrollTop = state.els.messages.scrollHeight;
+                }, signal).then(function (res) {
+                    if (res && res.fullText) finishTurn(res.fullText, "byok");
+                    else finishTurn(buildLocalSynthesisMarkdown(query, ctx, ""), "local");
+                }).catch(function (err) {
+                    if (err && err.name === "AbortError") {
+                        state.busy = false;
+                        if (state.els.sendBtn) state.els.sendBtn.disabled = false;
+                        if (state.els.stopBtn) state.els.stopBtn.hidden = true;
+                        narrativeEl.textContent = L.stopped;
+                        return;
+                    }
+                    finishTurn(buildLocalSynthesisMarkdown(query, ctx, L.offlineFallback), "local");
+                });
+            }
+
             if (endpoint) {
                 return streamFromWorker(endpoint, query, ctx, function (delta) {
                     var liveParsed = extractDynamicFollowups(delta);
@@ -1509,26 +1534,6 @@
                     var isCap = err && (err.status === 429 || String(err.reason || "").indexOf("cap") !== -1);
                     var notice = isCap ? L.capFallback : L.offlineFallback;
                     finishTurn(buildLocalSynthesisMarkdown(query, ctx, notice), isCap ? "capped" : "local");
-                });
-            }
-
-            if (byokKey) {
-                return streamFromByokGemini(byokKey, query, ctx, function (delta) {
-                    var liveParsed = extractDynamicFollowups(delta);
-                    renderSafeMarkdownInto(narrativeEl, liveParsed.cleanMarkdown);
-                    state.els.messages.scrollTop = state.els.messages.scrollHeight;
-                }, signal).then(function (res) {
-                    if (res && res.fullText) finishTurn(res.fullText, "byok");
-                    else finishTurn(buildLocalSynthesisMarkdown(query, ctx, ""), "local");
-                }).catch(function (err) {
-                    if (err && err.name === "AbortError") {
-                        state.busy = false;
-                        if (state.els.sendBtn) state.els.sendBtn.disabled = false;
-                        if (state.els.stopBtn) state.els.stopBtn.hidden = true;
-                        narrativeEl.textContent = L.stopped;
-                        return;
-                    }
-                    finishTurn(buildLocalSynthesisMarkdown(query, ctx, L.offlineFallback), "local");
                 });
             }
 
@@ -1635,19 +1640,10 @@
         byokLabel.textContent = "Optional BYOK Gemini API Key (stored only in your browser):";
         var byokInput = document.createElement("input");
         byokInput.type = "password";
-        byokInput.placeholder = "AIza... (leave empty for free instant mode)";
+        byokInput.placeholder = "AIza... (optional — leave empty to use Nubenetes AI)";
         byokInput.value = getByokKey();
         byokLabel.appendChild(byokInput);
         settingsPanel.appendChild(byokLabel);
-
-        var epLabel = document.createElement("label");
-        epLabel.textContent = "Optional Edge Worker Endpoint Override (https://...):";
-        var epInput = document.createElement("input");
-        epInput.type = "url";
-        epInput.placeholder = readMeta("nb-advisor-endpoint", "https://.../api/advisor/chat");
-        epInput.value = safeStorageGet("nb_advisor_endpoint");
-        epLabel.appendChild(epInput);
-        settingsPanel.appendChild(epLabel);
 
         var sBtnRow = document.createElement("div");
         sBtnRow.className = "nb-advisor-settings-actions";
@@ -1657,9 +1653,18 @@
         saveBtn.textContent = "Save Locally";
         saveBtn.addEventListener("click", function () {
             safeStorageSet("nb_advisor_byok", byokInput.value.trim());
-            var epVal = epInput.value.trim();
-            safeStorageSet("nb_advisor_endpoint", (epVal && isSafeUrl(epVal)) ? epVal : "");
-            setStatusPill(getConfiguredEndpoint() ? "edge" : (getByokKey() ? "byok" : "local"));
+            setStatusPill(resolveActiveMode());
+            settingsPanel.hidden = true;
+            settingsBtn.setAttribute("aria-expanded", "false");
+        });
+        var clearKeyBtn = document.createElement("button");
+        clearKeyBtn.type = "button";
+        clearKeyBtn.className = "nb-advisor-handoff-btn";
+        clearKeyBtn.textContent = "Clear Key";
+        clearKeyBtn.addEventListener("click", function () {
+            byokInput.value = "";
+            safeStorageSet("nb_advisor_byok", "");
+            setStatusPill(resolveActiveMode());
             settingsPanel.hidden = true;
             settingsBtn.setAttribute("aria-expanded", "false");
         });
@@ -1673,6 +1678,7 @@
             settingsBtn.setAttribute("aria-expanded", "false");
         });
         sBtnRow.appendChild(saveBtn);
+        sBtnRow.appendChild(clearKeyBtn);
         sBtnRow.appendChild(clearBtn);
         settingsPanel.appendChild(sBtnRow);
         dialog.appendChild(settingsPanel);
@@ -1799,7 +1805,7 @@
             stopBtn: stopBtn,
             sendBtn: sendBtn
         };
-        setStatusPill(getConfiguredEndpoint() ? "edge" : (getByokKey() ? "byok" : "local"));
+        setStatusPill(resolveActiveMode());
         syncPageContext();
         renderWelcomeIfEmpty();
         return dialog;
@@ -1818,7 +1824,7 @@
         var options = opts || {};
         var dialog = ensureDialogBuilt();
         syncPageContext();
-        setStatusPill(getConfiguredEndpoint() ? "edge" : (getByokKey() ? "byok" : "local"));
+        setStatusPill(resolveActiveMode());
         if (!dialog.open && typeof dialog.showModal === "function") {
             dialog.showModal();
         }
