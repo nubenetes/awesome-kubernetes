@@ -133,5 +133,4 @@
 
 - [uber/kraken](https://github.com/uber/kraken) P2P Docker registry capable of distributing TBs of data in seconds
 - [medium.com/swlh: Deploy Your Private Docker Registry as a Pod in Kubernetes](https://medium.com/swlh/deploy-your-private-docker-registry-as-a-pod-in-kubernetes-f6a489bf0180) you'll deploy a TLS-enabled Private Docker Registry as a Pod. This will help you to push your custom-built images to the registry, which later can be pulled by any of the worker nodes.
-- [Depot: Depot Registry](https://depot.dev/docs/registry/overview) - Hosted private registry (commercial) for container images and other OCI artifacts. It accepts pushes from any tool that uses the Docker CLI, limits access per repository with registry tokens, serves layers from a global CDN, and can copy images straight to another registry with `depot push`.
 

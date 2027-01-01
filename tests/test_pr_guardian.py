@@ -2365,6 +2365,182 @@ class TestPRGuardianGates(unittest.TestCase):
             "web.dev",
         )
 
+    def test_seo_farm_detector_and_policy_enforcement_banners(self):
+        from datetime import datetime, timedelta, timezone
+        from types import SimpleNamespace
+        from src.pr_guardian import (
+            DECLINED_LABEL,
+            HOLD_LABEL,
+            check_external_seo_farm_profile,
+            evaluate_single_pr,
+        )
+
+        # 1. Fork-farm account submitting non-OSS commercial web URL -> blocked
+        farm_repos = [
+            SimpleNamespace(fork=True, name=f"awesome-list-{i}" if i < 12 else f"repo-{i}")
+            for i in range(30)
+        ]
+        farm_user = SimpleNamespace(
+            login="seo-farmer",
+            type="User",
+            created_at=datetime.now(timezone.utc) - timedelta(days=120),
+            get_repos=lambda **kw: farm_repos,
+        )
+        ok_farm, reason_farm = check_external_seo_farm_profile(
+            farm_user, [{"url": "https://lead-magnet.example/calc"}]
+        )
+        self.assertFalse(ok_farm)
+        self.assertIn("backlink-farming", reason_farm.lower())
+
+        # Small brand-new fork farm (5/5 forks, 3 awesome*) -> blocked
+        tiny_farm_user = SimpleNamespace(
+            login="tiny-farmer",
+            type="User",
+            get_repos=lambda **kw: [
+                SimpleNamespace(fork=True, name="awesome-a"),
+                SimpleNamespace(fork=True, name="awesome-b"),
+                SimpleNamespace(fork=True, name="awesome-c"),
+                SimpleNamespace(fork=True, name="tool-d"),
+                SimpleNamespace(fork=True, name="tool-e"),
+            ],
+        )
+        ok_tiny, _ = check_external_seo_farm_profile(
+            tiny_farm_user, [{"url": "https://flash-calc.example/"}]
+        )
+        self.assertFalse(ok_tiny)
+
+        # Genuine OSS GitHub repo submitted by same profile -> exempt here
+        ok_oss, _ = check_external_seo_farm_profile(
+            farm_user, [{"url": "https://github.com/org/real-oss-tool"}]
+        )
+        self.assertTrue(ok_oss)
+
+        # Legitimate developer profile (40% forks, 18 original repos) -> allowed
+        real_dev_repos = [SimpleNamespace(fork=(i < 12), name=f"proj-{i}") for i in range(30)]
+        real_dev = SimpleNamespace(
+            login="real-dev",
+            type="User",
+            get_repos=lambda **kw: real_dev_repos,
+        )
+        ok_dev, _ = check_external_seo_farm_profile(
+            real_dev, [{"url": "https://my-deep-post.example/k8s"}]
+        )
+        self.assertTrue(ok_dev)
+
+        # 2. End-to-end evaluate_single_pr emits NUB-SEC-03 banner & auto-closes SEO farm PR
+        posted = []
+        pr_state = {"state": "open"}
+        patch_txt = (
+            "@@ -10,1 +10,2 @@\n"
+            " - [Azure Workload Identity Overview](https://learn.microsoft.com/en-us/azure/aks/workload-identity-overview)\n"
+            "+- [Cron Calc](https://lead-magnet.example/calc) Browser-only checker and lead magnet calculator for schedules.\n"
+        )
+        fake_pr = SimpleNamespace(
+            number=950,
+            state="open",
+            draft=False,
+            mergeable=True,
+            title="add calc",
+            body="adding my calculator",
+            user=farm_user,
+            head=SimpleNamespace(
+                sha="e" * 40,
+                ref="add-calc",
+                label="seo-farmer:add-calc",
+                repo=SimpleNamespace(full_name="seo-farmer/awesome-kubernetes"),
+            ),
+            base=SimpleNamespace(ref="master"),
+            get_files=lambda: [
+                SimpleNamespace(filename="docs/azure.md", status="modified", additions=1, deletions=0, patch=patch_txt)
+            ],
+            get_labels=lambda: [],
+            get_reviews=lambda: [],
+            get_issue_comments=lambda: [],
+            create_issue_comment=lambda body: posted.append(body),
+            edit=lambda **kw: pr_state.update(kw),
+        )
+        import base64
+        head_content = (
+            SAMPLE_AZURE_DOC
+            + "\n- [Cron Calc](https://lead-magnet.example/calc) Browser-only checker and lead magnet calculator for schedules.\n"
+        ).encode("utf-8")
+        base_content = SAMPLE_AZURE_DOC.encode("utf-8")
+        fake_repo = SimpleNamespace(
+            full_name="nubenetes/awesome-kubernetes",
+            get_contents=lambda path, ref=None: SimpleNamespace(
+                content=base64.b64encode(
+                    head_content if ref == fake_pr.head.sha else base_content
+                ).decode("ascii"),
+                decoded_content=head_content if ref == fake_pr.head.sha else base_content,
+            ),
+            get_pulls=lambda **kw: [],
+            get_commit=lambda sha: SimpleNamespace(
+                get_check_runs=lambda check_name="lint": [
+                    SimpleNamespace(id=1, status="completed", conclusion="success")
+                ]
+            ),
+        )
+        with (
+            patch("src.pr_guardian._sync_labels") as mock_sync,
+            patch("src.pr_guardian.count_domain_occurrences_in_docs", return_value={}),
+            patch("src.pr_guardian.count_github_owner_repos_in_docs", return_value={}),
+            patch("src.pr_guardian.collect_all_docs_urls_map", return_value={}),
+        ):
+            res = asyncio.run(evaluate_single_pr(fake_repo, fake_pr, linter_conclusion="success"))
+
+        self.assertEqual(res["decision"], "DECLINED_SEO_FARM")
+        self.assertEqual(pr_state["state"], "closed")
+        self.assertEqual(mock_sync.call_args.args[2], DECLINED_LABEL)
+        self.assertIn("<!-- NUBENETES_POLICY_BLOCK: NUB-SEC-03 | ACTION: AUTO-DECLINED & CLOSED -->", posted[0])
+        self.assertIn("[!CAUTION]", posted[0])
+        self.assertIn("DO NOT MERGE", posted[0])
+
+        # 3. Verify NUB-SEC-04 banner emitted for new account (< 30d)
+        posted_new = []
+        new_user = SimpleNamespace(
+            login="brand-new-bot",
+            type="User",
+            created_at=datetime.now(timezone.utc) - timedelta(days=2),
+        )
+        fake_pr_new = SimpleNamespace(
+            number=951,
+            state="open",
+            draft=False,
+            mergeable=True,
+            title="add link",
+            body="",
+            user=new_user,
+            head=SimpleNamespace(
+                sha="f" * 40,
+                ref="patch-1",
+                label="brand-new-bot:patch-1",
+                repo=SimpleNamespace(full_name="brand-new-bot/awesome-kubernetes"),
+            ),
+            base=SimpleNamespace(ref="master"),
+            get_files=lambda: [
+                SimpleNamespace(filename="docs/azure.md", status="modified", additions=1, deletions=0, patch=patch_txt)
+            ],
+            get_labels=lambda: [],
+            get_reviews=lambda: [],
+            get_issue_comments=lambda: [],
+            create_issue_comment=lambda body: posted_new.append(body),
+        )
+        with patch("src.pr_guardian._sync_labels") as mock_sync_new:
+            res_new = asyncio.run(evaluate_single_pr(fake_repo, fake_pr_new, linter_conclusion="success"))
+        self.assertEqual(res_new["decision"], "HELD_NEW_ACCOUNT")
+        self.assertEqual(mock_sync_new.call_args.args[2], HOLD_LABEL)
+        self.assertIn("<!-- NUBENETES_POLICY_BLOCK: NUB-SEC-04 | ACTION: HELD FOR REVIEW -->", posted_new[0])
+
+        # 4. Verify Mandate 63 & No-Bypass documentation exist in GEMINI.md and AGENTS.md
+        with open("GEMINI.md", "r", encoding="utf-8") as f:
+            gemini_txt = f.read()
+        with open("AGENTS.md", "r", encoding="utf-8") as f:
+            agents_txt = f.read()
+        self.assertIn("63. **Anti-SEO Backlink-Farming", gemini_txt)
+        self.assertIn("NUB-SEC-03", gemini_txt)
+        self.assertIn("NUBENETES_POLICY_BLOCK", agents_txt)
+        self.assertIn("NUB-SEC-03", agents_txt)
+
 
 if __name__ == "__main__":
     unittest.main()

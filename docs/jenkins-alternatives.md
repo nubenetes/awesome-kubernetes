@@ -108,7 +108,6 @@
 - [yokawasa/action-setup-kube-tools](https://github.com/yokawasa/action-setup-kube-tools) A GitHub Action that setupKubernetes tools (kubectl, kustomize, helm, kubeval, conftest, yq) and cache them on the runner. It is like a typescriptversion of stefanprodan/kube-tools with no command input param, but it's very fast as it installs the tools asynchronously.
 - [summerwind/actions-runner-controller](https://github.com/actions/actions-runner-controller) This controller operatesself-hosted runners for GitHub Actions on your Kubernetes cluster.
 - [towardsdatascience.com: Jenkins for CI Is Dead: Why Do People Hate It and What’s the Alternative? GitHub actions](https://towardsdatascience.com/jenkins-for-ci-is-dead-why-do-people-hate-it-and-whats-the-alternative-8d8b6b88fdba) How toautomatically build your Docker images; a case study.
-- [Zipline](https://zipline.fast) - Managed Linux x86-64 runners for GitHub Actions (commercial). Each job gets a new virtual machine with its own kernel, deleted when the job ends, and the `runs-on` label sets its size from 2 to 64 vCPU. `actions/cache`, service containers, container jobs and OIDC tokens work without changes to the workflow. Billed by the millisecond of job time at $0.001 per vCPU-minute, so a job costs about 1/5 of what it does on GitHub-hosted runners.
 
 ### Ketpn
 

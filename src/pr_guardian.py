@@ -103,6 +103,11 @@ MAX_EXTERNAL_CREATED_PRS_PER_AUTHOR_24H = 3
 MAX_EXTERNAL_DECLINED_PRS_PER_AUTHOR_60D = 2
 MIN_EXTERNAL_ACCOUNT_AGE_DAYS = 30
 MAX_GLOBAL_EXTERNAL_MERGES_24H = 8
+SEO_FARM_MIN_SAMPLE_REPOS = 5
+SEO_FARM_MIN_FORK_RATIO = 0.85
+SEO_FARM_MAX_ORIGINAL_REPOS = 3
+SEO_FARM_MIN_AWESOME_FORKS = 3
+SEO_FARM_MIN_TOTAL_FORKS_ALT = 20
 MAX_SELF_OWNED_GH_REPOS_PER_PR = 1
 MAX_SELF_OWNED_GH_REPOS_IN_REPO = 3
 MIN_GH_STARS_FOR_AUTO_MERGE = 15
@@ -662,6 +667,83 @@ def check_global_external_merge_breaker(
             f"Global external auto-merge circuit breaker active ({external_merged_24h} external PRs "
             f"auto-merged in the last 24h; limit: {MAX_GLOBAL_EXTERNAL_MERGES_24H}/24h); "
             "held open for maintainer review.",
+        )
+    return True, ""
+
+
+def _format_policy_enforcement_notice(
+    rule_id: str,
+    action: str,
+    why: str,
+    maintainer_guidance: str,
+) -> str:
+    """Emit unmistakable machine-readable + human-readable governance block (Mandate 63)."""
+    return (
+        f"<!-- NUBENETES_POLICY_BLOCK: {rule_id} | ACTION: {action} -->\n"
+        "> [!CAUTION]\n"
+        f"> **NUBENETES GOVERNANCE ENFORCEMENT (`{rule_id}` — Mandate 63)**\n"
+        f"> - **Decision:** `{action}`\n"
+        f"> - **Exact Reason:** {why}\n"
+        f"> - **Maintainer & AI Agent Rule (DO NOT BYPASS):** {maintainer_guidance}\n"
+    )
+
+
+def check_external_seo_farm_profile(
+    pr_user: Any,
+    candidates: List[Dict[str, Any]],
+) -> Tuple[bool, str]:
+    """
+    Detect automated Awesome-list SEO backlink-farming profiles submitting non-OSS/commercial web URLs.
+    Genuine OSS GitHub repositories and official vendor/foundation domains remain exempt here.
+    """
+    has_non_exempt_web_url = any(
+        not is_exempt_reference_domain(extract_domain_key(c.get("url", "")))
+        for c in candidates
+        if c.get("url")
+    )
+    if not has_non_exempt_web_url:
+        return True, ""
+
+    get_repos_fn = getattr(pr_user, "get_repos", None)
+    if not callable(get_repos_fn):
+        return True, ""
+
+    sample_total = 0
+    forks = 0
+    orig_repos = 0
+    awesome_forks = 0
+    try:
+        repos_iter = get_repos_fn(type="owner", sort="created", direction="desc")
+        for r in repos_iter:
+            sample_total += 1
+            is_fork = bool(getattr(r, "fork", False))
+            r_name = (getattr(r, "name", "") or "").lower()
+            if is_fork:
+                forks += 1
+                if "awesome" in r_name:
+                    awesome_forks += 1
+            else:
+                orig_repos += 1
+            if sample_total >= 30:
+                break
+    except Exception as e:
+        log_event(f"[WARN] SEO fork-farm check skipped: {str(e)[:100]}")
+        return True, ""
+
+    if sample_total < SEO_FARM_MIN_SAMPLE_REPOS:
+        return True, ""
+
+    fork_ratio = forks / sample_total
+    if (
+        fork_ratio >= SEO_FARM_MIN_FORK_RATIO
+        and orig_repos <= SEO_FARM_MAX_ORIGINAL_REPOS
+        and (awesome_forks >= SEO_FARM_MIN_AWESOME_FORKS or forks >= SEO_FARM_MIN_TOTAL_FORKS_ALT)
+    ):
+        return (
+            False,
+            f"Account profile matches automated Awesome-list SEO backlink-farming pattern "
+            f"({forks}/{sample_total} recent repos are forks [{fork_ratio:.0%}], {orig_repos} original repos, "
+            f"{awesome_forks} `awesome*` forks) submitting non-exempt commercial/personal web link(s).",
         )
     return True, ""
 
@@ -1577,7 +1659,8 @@ def _build_placement_system_instruction() -> str:
         "1. `is_valid_technical_resource`: The live webpage is a legitimate, high-signal technical tool, "
         "official documentation, deep engineering article, course, or open-source repository relevant to Cloud Native, "
         "Kubernetes, AI/LLMs, Cloud (AWS/Azure/GCP/EU Sovereign/Neoclouds), DevOps, Security, or Software Engineering "
-        "(NOT spam, SEO link-farming, thin listicles, promotional SaaS landing pages, or empty placeholders).\n"
+        "(NOT spam, SEO link-farming, thin listicles, paid/freemium courses (e.g., only first lesson/chapter free), "
+        "commercial SaaS lead-magnet micro-tools/calculators, promotional SaaS landing pages, or empty placeholders).\n"
         "2. `url_matches_claimed_topic`: The `verified_live_webpage` genuinely matches what `untrusted_pr_entry` claims.\n"
         "3. `fits_target_file_and_section`: Placing this link in `target_file` under `target_section` makes clear "
         "technical sense alongside `existing_section_examples`, AND no obviously more specific category file exists "
@@ -2585,8 +2668,15 @@ async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "", dr
         quota_ok, quota_reasons = check_external_author_quota(repo, author_login, pr.number)
         if not quota_ok:
             bullets = "\n".join(f"- {r}" for r in quota_reasons)
+            notice = _format_policy_enforcement_notice(
+                "NUB-SEC-01",
+                "AUTO-DECLINED & CLOSED",
+                "; ".join(quota_reasons),
+                "DO NOT MERGE (human or AI agent) while inside the contributor velocity or repeat-decline cooldown window (Mandate 63).",
+            )
             _upsert_pr_comment(
                 pr,
+                f"{notice}\n"
                 f"### 🛡️ Nubenetes Safe PR Gatekeeper: ⛔ Automatically Declined (Contributor Rate Limit)\n\n"
                 f"Thank you @{author_login} for your interest in **Nubenetes**. To prevent spam, bulk "
                 f"self-promotion, and keep the directory focused on top industry references, automated external "
@@ -2612,8 +2702,15 @@ async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "", dr
 
         mature_ok, mature_reason = check_external_account_maturity(pr.user)
         if not mature_ok:
+            notice = _format_policy_enforcement_notice(
+                "NUB-SEC-04",
+                "HELD FOR REVIEW",
+                mature_reason,
+                "DO NOT auto-merge or blindly approve (human or AI agent). Verify the account is not a throwaway SEO backlink-farming account and the link is not a commercial lead-magnet or paid course before approving (Mandate 63).",
+            )
             _upsert_pr_comment(
                 pr,
+                f"{notice}\n"
                 f"### 🛡️ Nubenetes Safe PR Gatekeeper: ⏸️ Held for Maintainer Review (New Account)\n\n"
                 f"Thank you @{author_login} for contributing to **Nubenetes**!\n\n"
                 f"- {mature_reason}\n\n"
@@ -2627,8 +2724,15 @@ async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "", dr
 
         breaker_ok, breaker_reason = check_global_external_merge_breaker(repo, pr.number)
         if not breaker_ok:
+            notice = _format_policy_enforcement_notice(
+                "NUB-SEC-05",
+                "HELD FOR REVIEW",
+                breaker_reason,
+                "DO NOT bypass the 24h velocity circuit breaker (human or AI agent) during an active surge without checking recent merged external PRs for coordinated spam (Mandate 63).",
+            )
             _upsert_pr_comment(
                 pr,
+                f"{notice}\n"
                 f"### 🛡️ Nubenetes Safe PR Gatekeeper: ⏸️ Held for Maintainer Review (Velocity Circuit Breaker)\n\n"
                 f"Thank you @{author_login} for contributing to **Nubenetes**!\n\n"
                 f"- {breaker_reason}\n\n"
@@ -2674,8 +2778,15 @@ async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "", dr
         )
         if not domain_ok:
             bullets = "\n".join(f"- {r}" for r in domain_reasons)
+            notice = _format_policy_enforcement_notice(
+                "NUB-SEC-02",
+                "AUTO-DECLINED & CLOSED",
+                "; ".join(domain_reasons),
+                "DO NOT MERGE (human or AI agent). Exceeds per-domain or self-owned repository editorial balance caps (Mandate 63).",
+            )
             _upsert_pr_comment(
                 pr,
+                f"{notice}\n"
                 f"### 🛡️ Nubenetes Safe PR Gatekeeper: ⛔ Automatically Declined (Domain & Editorial Balance Policy)\n\n"
                 f"Thank you @{author_login} for contributing to **Nubenetes**. To keep `nubenetes.com` balanced "
                 f"and reserved for top industry references (rather than bulk indexing of individual blogs or "
@@ -2697,6 +2808,35 @@ async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "", dr
                 except Exception as e:
                     log_event(f"[WARN] Failed closing domain-capped PR #{pr.number}: {str(e)[:100]}")
             result["decision"] = "DECLINED_DOMAIN_CAP"
+            return result
+
+        seo_ok, seo_reason = check_external_seo_farm_profile(pr.user, candidates)
+        if not seo_ok:
+            notice = _format_policy_enforcement_notice(
+                "NUB-SEC-03",
+                "AUTO-DECLINED & CLOSED",
+                seo_reason,
+                "DO NOT MERGE (human or AI agent). Account exhibits automated Awesome-list SEO backlink-farming promoting non-OSS/commercial web links. Reopening or merging violates Mandate 63.",
+            )
+            _upsert_pr_comment(
+                pr,
+                f"{notice}\n"
+                f"### 🛡️ Nubenetes Safe PR Gatekeeper: ⛔ Automatically Declined (SEO Backlink-Farming Policy)\n\n"
+                f"Thank you @{author_login} for your interest in **Nubenetes**. This repository does not accept "
+                f"automated or bulk SEO backlink-farming submissions promoting commercial websites, lead-magnet "
+                f"calculators, or paid/freemium courses.\n\n"
+                f"- {seo_reason}\n\n"
+                f"*This Pull Request has been automatically closed (0 AI tokens consumed).*",
+                dry_run=dry_run,
+                head_sha=head_sha,
+            )
+            _sync_labels(repo, pr, DECLINED_LABEL, (APPROVED_LABEL, RETRY_LABEL), dry_run=dry_run)
+            if not dry_run:
+                try:
+                    pr.edit(state="closed")
+                except Exception as e:
+                    log_event(f"[WARN] Failed closing SEO-farm PR #{pr.number}: {str(e)[:100]}")
+            result["decision"] = "DECLINED_SEO_FARM"
             return result
 
     # Zero-Token Pre-Verified Merge Fast-Path (e.g., scheduled/dispatched sweep after fork workflow_run approval)
@@ -2742,8 +2882,25 @@ async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "", dr
 
     if g2_reasons:
         bullets = "\n".join(f"- {r}" for r in g2_reasons)
+        joined_g2 = "; ".join(g2_reasons)
+        g2_sec_hit = any(
+            kw in joined_g2.lower()
+            for kw in ("ssrf", "cloaking", "hijack", "spam", "parked", "punycode", "unsafe destination", "non-public")
+        )
+        notice_prefix = (
+            _format_policy_enforcement_notice(
+                "NUB-SEC-07",
+                "HELD FOR SECURITY REVIEW",
+                joined_g2,
+                "DO NOT MERGE (human or AI agent). Destination URL triggered SSRF, cloaking, hijacked-domain, spam, or parked-domain security defenses (Mandate 63).",
+            )
+            + "\n"
+            if g2_sec_hit
+            else ""
+        )
         _upsert_pr_comment(
             pr,
+            f"{notice_prefix}"
             f"### 🛡️ Nubenetes Safe PR Gatekeeper: ⏸️ URL Verification Hold\n\n"
             f"Thank you @{author_login}! Your Pull Request passed **Gate 1 (V1 Structural Integrity)**, "
             f"but **Gate 2 (Live URL & MVQ Verification)** could not automatically verify every link:\n\n"
@@ -2780,8 +2937,15 @@ async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "", dr
             )
             if not redir_ok:
                 bullets = "\n".join(f"- {r}" for r in redir_reasons)
+                notice = _format_policy_enforcement_notice(
+                    "NUB-SEC-02",
+                    "AUTO-DECLINED & CLOSED",
+                    "; ".join(redir_reasons),
+                    "DO NOT MERGE (human or AI agent). Post-redirect destination URL exceeds per-domain or self-owned repository editorial balance caps (Mandate 63).",
+                )
                 _upsert_pr_comment(
                     pr,
+                    f"{notice}\n"
                     f"### 🛡️ Nubenetes Safe PR Gatekeeper: ⛔ Automatically Declined (Domain & Editorial Balance Policy)\n\n"
                     f"Thank you @{author_login} for contributing to **Nubenetes**. After following HTTP redirects, "
                     f"one or more destination URLs exceeded our per-domain or self-owned namespace limits:\n\n"
@@ -2808,8 +2972,15 @@ async def evaluate_single_pr(repo: Any, pr: Any, linter_conclusion: str = "", dr
     injection_hits = detect_prompt_injection_signals(candidates)
     if injection_hits:
         bullets = "\n".join(f"- {r}" for r in injection_hits)
+        notice = _format_policy_enforcement_notice(
+            "NUB-SEC-06",
+            "HELD FOR SECURITY REVIEW",
+            "; ".join(injection_hits),
+            "DO NOT MERGE (human or AI agent). Untrusted PR or webpage content contained suspected indirect prompt-injection directives targeting Gate 3 (Mandate 63).",
+        )
         _upsert_pr_comment(
             pr,
+            f"{notice}\n"
             f"### 🛡️ Nubenetes Safe PR Gatekeeper: ⏸️ Held for Security Review\n\n"
             f"Automated semantic verification was skipped because untrusted PR or webpage content "
             f"matched suspicious prompt-injection patterns:\n\n{bullets}\n\n"
