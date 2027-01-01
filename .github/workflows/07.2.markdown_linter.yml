@@ -33,7 +33,7 @@ jobs:
           node-version: '24'
 
       - name: Install markdownlint
-        run: npm install -g markdownlint-cli2
+        run: npm install -g markdownlint-cli2@0.25.0
 
       - name: Run Markdown Linter
         run: |
