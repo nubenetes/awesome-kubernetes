@@ -15,23 +15,13 @@
 
 - [Awesome Test Automation](https://github.com/atinfo/awesome-test-automation)
 - [Awesome Software Quality](https://github.com/ligurio/sqa-wiki)
-- [softwaretestguideforu.com: What is system testing? How to perform system testing?](https://www.softwaretestguideforu.com/2020/06/what-is-system-testinghow-to-perform.html)
 - [linkedin.com/pulse: Importance of API Automation Testing 🌟](https://www.linkedin.com/pulse/importance-api-automation-testing-manish-saini)
 - [thenewstack.io: Optimizing App Performance in a Multicloud Stack](https://thenewstack.io/optimizing-app-performance-in-a-multicloud-stack)
-- [botplayautomation.com: Automation Testing Implementation Guide](https://www.botplayautomation.com/post/what-is-automation-testing-the-need-for-automation-testing-automation-testing-implementation-guide)
-- [botplayautomation.com: Types of Software Testing](https://www.botplayautomation.com/post/types-of-software-testing)
-- [botplayautomation.com: Automation & Manual Testing Best Practices](https://www.botplayautomation.com/post/best-practices-to-follow-in-software-testing-manual-and-automation-testing)
-- [botplayautomation.com: How to write a Software Test Plan?](https://www.botplayautomation.com/post/how-to-write-a-test-plan)
-- [blog.thundra.io: 4 Software Testing Roles](https://blog.thundra.io/4-software-testing-roles)
 - [lambdatest.com: TestNG vs JUnit : Which testing framework should you choose?](https://www.testmuai.com/blog/testng-vs-junit-which-testing-framework-should-you-choose)
-- [botplayautomation.com: Common mistakes test teams make in automation testing and how to fix them](https://www.botplayautomation.com/post/common-mistakes-test-teams-make-in-automation-testing-and-how-to-fix-them)
 the #1 test automation community.
-- [botplayautomation.com: Automation Test Plan](https://www.botplayautomation.com/post/automation-test-plan)
 - [devops.com: Continuous Testing Practices (Part 1) 🌟](https://devops.com/continuous-testing-practices-part-1)
     - [devops.com: Continuous Testing Practices – Part 2 🌟](https://devops.com/continuous-testing-practices-part-2)
-- [boozangfromthetrenches.com: Root Cause Analysis in Test Automation](https://boozangfromthetrenches.com/root-cause-analysis-in-test-automation/9)
 - [copyconstruct.medium.com: Testing in Production, the safe way 🌟🌟🌟](https://copyconstruct.medium.com/testing-in-production-the-safe-way-18ca102d0ef1)
-- [blog.thundra.io: How to Fix Your Failing End-to-End Tests?](https://blog.thundra.io/how-to-fix-your-failing-end-to-end-tests)
 - [itnext.io: Software Development Is Misunderstood 🌟](https://itnext.io/software-development-is-misunderstood-quality-is-fastest-way-to-get-code-into-production-f1f5a0792c69?gi=8270d093aa9a) Quality is fastest way to get code into production. **Non-developers focus on creating code, developers focus on creating maintainable code**
 - [dzone: Checklist for API Verification 🌟](https://dzone.com/articles/checklist-for-api-verification) These days where Applications talk to each other using API, the verification of any message between the applications/microservices needs to be verified. This checklist includes some best practices for API verification.
 - [thenewstack.io: 7 Benefits of Testing in Isolation](https://thenewstack.io/7-benefits-of-testing-in-isolation)
@@ -51,9 +41,8 @@ the #1 test automation community.
 ## Blogs
 
 - https://automationqahub.com/
-- https://www.botplayautomation.com/
 - https://www.lambdatest.com/
-  - **(2026)** [Your alt text passes automated checks. That doesn't mean it's any good.](https://github.blog/engineering/user-experience/your-alt-text-passes-automated-checks-that-doesnt-mean-its-any-good) 🌟 - Building a plugin for the GitHub Accessibility Scanner to ensure qualitative alt text evaluation.
+  - **(2026)** [Your alt text passes automated checks. That doesn't mean it's any good.](https://blog.github.com/engineering/user-experience/your-alt-text-passes-automated-checks-that-doesnt-mean-its-any-good) 🌟 - Building a plugin for the GitHub Accessibility Scanner to ensure qualitative alt text evaluation.
   - **(2026)** [Greptile takes bug detection beyond code review with GPT-6 Astra](https://openai.com/index/greptile-code-review-codex-astra) 🌟 - Greptile uses GPT-6 Astra for automated UI testing, Daybreak for security, and Codex to minimize developer rework.
 
 ## Testing Frameworks
@@ -62,7 +51,6 @@ the #1 test automation community.
     - [lambdatest.com](https://www.testmuai.com/blog/junit5-extensions) A Comprehensive Guide On JUnit 5 Extensions
 - [TestNG](https://testng.org)
 - [Spock Framework](https://spockframework.org)
-- [testsvision.com: 6 Popular Automation Testing Frameworks & Tools](https://testsvision.com/6-popular-automation-testing-frameworks-tools)
 - [opensource.com: Perform unit tests using GoogleTest and CTest](https://opensource.com/article/22/1/unit-testing-googletest-ctest) Using unit tests will likely improve your code's quality and do so without disturbing your workflow.
 
 ## Release Testing
@@ -105,7 +93,6 @@ the #1 test automation community.
 ## Performance Testing
 
 - [devops.com: Best Practices for Application Performance Testing](https://devops.com/best-practices-for-application-performance-testing)
-- [softwarequickguide.com: What is performance testing and performance testing tools](https://softwarequickguide.com/what-is-performance-testing-and-performance-testing-tools)
 
 ## Kubernetes conformance testing tools
 
@@ -115,8 +102,6 @@ the #1 test automation community.
 
 ## Codeless Automation Testing
 
-- [botplayautomation.com](https://www.botplayautomation.com)
-- [botplayautomation.com: Benefits of Codeless (no code) Automation Testing](https://www.botplayautomation.com/post/benefits-of-codeless-automation-testing)
 
 ## Images
 
